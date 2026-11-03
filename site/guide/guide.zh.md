@@ -310,6 +310,16 @@ Polyhedraverse 是肖像画廊：按家族排列的每一个形状，一次一�
 
 **✂ 黄金截角**（论文 #88）把正多面体的每个顶点截去同样深度 x。放一个正十二面体、正二十面体、立方体、正四面体或正八面体，点条带中的 **✂ 黄金截角**；其他立体没有这个按钮。每个顶点变成金色正多边形，每个面变成立体颜色的截角多边形。拖动滑块，或点停靠点：**小黄金截角**（原边长）、**阿基米德**（所有边相等）、**大黄金截角**（顶点边长）；在两个黄金停靠点，长/短为 φ，并显示名称（正八面体上是 DICTO 的 **Unborn Axes** 和 **Icosaxes**）。**立体** 在五种之间切换。链接 [polyhedraverse.dictospheres.com/?open=goldencut:DODECAHEDRON](https://polyhedraverse.dictospheres.com/?open=goldencut:DODECAHEDRON) 可直接打开（加 `:lesser`、`:archimedean` 或 `:greater`）。
 
+## Dual-Pair Cycles
+
+**Dual-Pair Cycles**（论文 #91，来自 DICTO 的问题：柏拉图立体如何穿过各维度与它们的对偶相遇）在 3D+ 列表的 Polyhedraverse 栏中，也可从 **✂ 黄金截角** 一点即达。选一对：**正十二面体–正二十面体**、**立方体–正八面体** 或 **正四面体**（与它的极）。三种视图：
+
+- **扫描**：从对偶（左）到立体（右）的一条长滑块，九个站等距排列；在站之间自由拖动，靠近一个站就停在站上。**截** 显示立体被 μ 倍对偶截出的形（立体平面上的面为绿色，对偶平面上的为紫色），**包** 显示两者的凸包；站名随切换而变（截时的立方八面体在包时是菱形十二面体）。黄金站为金色：黄金截角立体，以及立方体–正八面体上 DICTO 的 **Icosaxes** 和 **Unborn Axes**。∞ 播放器逐站播放扫描。
+- **嵌套循环**：每个站在下一个站之内，当前站为金色实体，外面的是透明水晶；∞ 影片每一圈不停向内（▶）或向外（◀）缩放，条带显示整个循环、哪些环节相切以及闭合系数。正十二面体–正二十面体：DICTO 经过 **OG** 的极 Dharma 循环（在 φ³ 闭合，OG 可换成 **Lesser** 或 **Greater Golden OG**）与黄金循环（φ）；立方体–正八面体：立方体 ⊂ RD ⊂ 2 TO ⊂ 2 立方体（2）与黄金循环（φ）；正四面体：黄金循环（φ⁶）。
+- **4D 切片**（立方体–正八面体与正四面体）：在 4 维蜂巢中移动的切片，并附一张显示其位置的小图。立方体一侧是截半超立方体蜂巢（黄金截角立方体与正八面体），正八面体一侧是正二十四胞体蜂巢（在 1/φ² 处为 Icosaxes 与 Unborn Axes）；正四面体用超立方体蜂巢。
+
+链接 [polyhedraverse.dictospheres.com/?open=dualcycles:DI:cycle](https://polyhedraverse.dictospheres.com/?open=dualcycles:DI:cycle) 直接打开（`DI`、`CO` 或 `TT`，再加 `sweep`、`cycle` 或 `slice`）。
+
 ## HexOct 套件
 
 **HexOct 套件**（DICTO 的块中排第一）逐块放置 HexOct 瓦片：点已放的瓦片，在那一侧加下一块；或选一种填充，点显示下一块位置的透明瓦片。**瓦片**选择一对，c 瓦片和 h 瓦片一起：**HexOct #75** 或 HexOct family（论文 #86）的一对 **A · HexOct 3/8**, **B · HexOct −1/8 (whole octahedra)**, **C · HexOct −1/8**, **D · HexOct −11/24**, **E · HexOct 1/10**，每种瓦片都是一个整体。切换时保留你的搭建，并以新的一对重画。链接 [polyhedraverse.dictospheres.com/?open=hexoctkit:3C:A](https://polyhedraverse.dictospheres.com/?open=hexoctkit:3C:A) 以 3C 填充和 A 对打开套件。

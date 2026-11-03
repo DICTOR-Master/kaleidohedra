@@ -310,6 +310,16 @@ DICTO의 Polyhedraverse 칸 맨 위에서 **검색**으로 이름, 가족, 면 �
 
 **✂ 황금 절단**(논문 #88)은 정다면체의 모든 꼭짓점을 같은 깊이 x로 자릅니다. 정십이면체, 정이십면체, 정육면체, 정사면체, 정팔면체 중 하나를 놓고 스트립의 **✂ 황금 절단**을 탭하세요. 다른 입체에는 버튼이 없습니다. 각 꼭짓점은 금색 정다각형이, 각 면은 입체 색의 깎은 다각형이 됩니다. 슬라이더를 움직이거나 멈춤점을 탭하세요: **작은 황금 절단**(원래 변이 김), **아르키메데스**(모든 변이 같음), **큰 황금 절단**(꼭짓점 변이 김). 두 황금 멈춤점에서 긴/짧은 비는 φ이고 이름이 표시됩니다(정팔면체에서는 DICTO의 **Unborn Axes**와 **Icosaxes**). **입체**로 다섯 가지를 바꿉니다. 링크 [polyhedraverse.dictospheres.com/?open=goldencut:DODECAHEDRON](https://polyhedraverse.dictospheres.com/?open=goldencut:DODECAHEDRON)로 바로 엽니다(`:lesser`, `:archimedean`, `:greater`를 붙여서).
 
+## Dual-Pair Cycles
+
+**Dual-Pair Cycles**(논문 #91, 정다면체가 차원을 거쳐 쌍대와 어떻게 만나는가라는 DICTO의 질문에서)는 3D+ 목록의 Polyhedraverse 칸에 있고, **✂ 황금 절단**에서도 한 번 탭으로 열립니다. 쌍을 고르세요: **정십이면체–정이십면체**, **정육면체–정팔면체**, **정사면체**(그 극과). 세 가지 보기:
+
+- **스윕**: 쌍대(왼쪽)에서 입체(오른쪽)까지의 긴 슬라이더, 아홉 정거장이 같은 간격. 사이는 자유롭게, 정거장 가까이에서는 그 정거장에 멈춥니다. **자르기**는 입체를 쌍대의 μ배로 자른 모양(입체의 평면 위 면은 초록, 쌍대의 평면 위 면은 보라), **감싸기**는 둘의 껍질. 이름이 전환을 따릅니다(자르기의 육팔면체가 감싸기에서는 마름모 십이면체). 황금 정거장은 금색: 황금 절단 입체와, 정육면체–정팔면체에서는 DICTO의 **Icosaxes**와 **Unborn Axes**. ∞ 플레이어가 정거장마다 재생합니다.
+- **겹친 순환**: 각 정거장이 다음 정거장 안에, 지금 정거장은 금색 고체, 바깥은 투명한 수정. ∞ 필름이 한 바퀴마다 끝없이 안으로(▶) 또는 밖으로(◀) 줌하고, 띠가 순환 전체, 닿는 연결, 닫히는 계수를 보여 줍니다. 정십이면체–정이십면체: **OG**를 지나는 DICTO의 극 Dharma 순환(φ³에서 닫힘, OG를 **Lesser** 또는 **Greater Golden OG**로 바꿀 수 있음)과 황금 순환(φ); 정육면체–정팔면체: 정육면체 ⊂ RD ⊂ 2 TO ⊂ 2 정육면체(2)와 황금 순환(φ); 정사면체: 황금 순환(φ⁶).
+- **4D 단면**(정육면체–정팔면체와 정사면체): 4차원 벌집 속을 움직이는 단면과 그 위치를 보여 주는 작은 그림. 정육면체 쪽은 깎은 정팔포체 벌집(황금 절단 정육면체와 정팔면체), 정팔면체 쪽은 정이십사포체 벌집(1/φ²에서 Icosaxes와 Unborn Axes), 정사면체는 정팔포체 벌집.
+
+링크 [polyhedraverse.dictospheres.com/?open=dualcycles:DI:cycle](https://polyhedraverse.dictospheres.com/?open=dualcycles:DI:cycle)로 바로 엽니다(`DI`, `CO`, `TT` 다음에 `sweep`, `cycle`, `slice`).
+
 ## HexOct 키트
 
 **HexOct 키트**(DICTO의 조각 맨 앞)는 HexOct 타일을 하나씩 놓습니다. 놓인 타일을 탭하면 그쪽에 다음 타일을 붙이고, 채우기를 고르면 다음 자리를 보여 주는 투명한 타일을 탭해 놓습니다. **타일**로 쌍(c 타일과 h 타일 함께)을 고릅니다: **HexOct #75** 또는 HexOct family(논문 #86)의 쌍 **A · HexOct 3/8**, **B · HexOct −1/8 (whole octahedra)**, **C · HexOct −1/8**, **D · HexOct −11/24**, **E · HexOct 1/10**, 모든 타일이 하나의 입체입니다. 바꿔도 만든 것은 그대로 두고 새 쌍으로 다시 그립니다. 링크 [polyhedraverse.dictospheres.com/?open=hexoctkit:3C:A](https://polyhedraverse.dictospheres.com/?open=hexoctkit:3C:A)는 3C 채우기, 쌍 A로 키트를 엽니다.

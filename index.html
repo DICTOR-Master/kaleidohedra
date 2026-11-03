@@ -983,6 +983,73 @@
     .gcut-track input[type=range] { position: relative; z-index: 1; display: block; }
     .gcut-tick { position: absolute; top: 50%; width: 4px; height: 30px; margin-top: -15px; transform: translateX(-50%); border-radius: 2px; background: #f2c14e; pointer-events: none; z-index: 0; }
     .gcut-tick-archimedean { background: var(--accent); }
+    .poly-gcut .gcut-dpc { border-color: rgba(var(--accent-rgb), 0.7); }
+    /* Dual-Pair Cycles (world-dual-cycles.js, paper #91): the station's name gold when golden, the numbers line, the views and cut /
+       wrap as segmented rows, the pairs (short names on phones), the ∞ player left of the long slider on wide screens (its own row on
+       phones), every station a tick (gold for golden) with its name above in staggered rows (ticks only on phones). */
+    #worlddualcycles-panel { width: min(980px, calc(100vw - 16px)); }
+    .dpc-panel [hidden] { display: none !important; }
+    .dpc-name { text-align: center; color: var(--accent); font: 700 var(--text-m, 16px) var(--font-ui); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8); }
+    .dpc-name.gold { color: #f2c14e; }
+    .dpc-cap { text-align: center; color: #d8ffcc; font: 500 var(--text-s)/1.35 var(--font-ui); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8); }
+    .dpc-row { align-items: center; gap: 6px; }
+    .dpc-seg { display: inline-flex; border: 1px solid rgba(255, 255, 255, 0.25); border-radius: var(--radius-s); overflow: hidden; }
+    .w4d-row .dpc-seg button { border: 0; border-radius: 0; }
+    .dpc-panel [aria-pressed="true"] { background: rgba(var(--accent-rgb), 0.35); border-color: var(--accent-strong); color: #fff; font-weight: 700; }
+    .dpc-panel .dpc-chip.gold { border-color: rgba(217, 165, 32, 0.8); }
+    .dpc-panel .dpc-chip.gold[aria-pressed="true"] { background: rgba(217, 165, 32, 0.35); border-color: #f2c14e; }
+    .w4d-row .dpc-pair { min-height: var(--touch); padding: 6px 14px; font-weight: 600; }
+    .dpc-short { display: none; }
+    .dpc-play { display: flex; flex-direction: column; gap: 4px; align-items: stretch; }
+    .dpc-track-wrap { min-width: 0; }
+    @media (min-width: 700px) { .dpc-play { flex-direction: row; align-items: flex-end; } .dpc-player { flex: none; } .dpc-track-wrap { flex: 1 1 auto; } }
+    .dpc-track { position: relative; }
+    .dpc-labels { position: relative; height: 18px; margin: 0 0 2px; }
+    .dpc-label { position: absolute; transform: translateX(-50%); white-space: nowrap; background: none; border: 0; padding: 0 2px; cursor: pointer;
+      color: #d8ffcc; font: 500 12px/18px var(--font-ui); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9); touch-action: manipulation; }
+    .dpc-label.gold { color: #f2c14e; font-weight: 700; }
+    .dpc-label.now { color: #fff; font-weight: 700; }
+    .dpc-label.gold.now { color: #ffe08a; }
+    .dpc-rail { position: relative; display: block; }
+    .dpc-rail input[type=range] { position: relative; z-index: 1; display: block; }
+    .dpc-ticks { position: absolute; inset: 0; pointer-events: none; }
+    .dpc-tick { position: absolute; top: 50%; width: 4px; height: 30px; margin-top: -15px; transform: translateX(-50%); border-radius: 2px; background: var(--accent); z-index: 0; }
+    .dpc-tick.gold { background: #f2c14e; }
+    .dpc-strip { display: flex; align-items: flex-start; overflow-x: auto; padding: 18px 4px 2px; scrollbar-width: thin; }
+    .dpc-dot { flex: none; display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 44px; max-width: 96px; padding: 0 2px; background: none; border: 0;
+      color: #d8ffcc; font: 500 11px/1.2 var(--font-ui); text-align: center; cursor: pointer; touch-action: manipulation; }
+    .dpc-dot i { display: block; width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--accent); background: rgba(0, 0, 0, 0.45); }
+    .dpc-dot.now i { background: #f2c14e; border-color: #ffe08a; }
+    .dpc-dot.now span { color: #f2c14e; font-weight: 700; }
+    .dpc-dot.closing i { border-style: dashed; }
+    .dpc-dot b { color: #f2c14e; font: 700 11px var(--font-ui); }
+    .dpc-link { flex: 1 1 32px; min-width: 18px; height: 3px; margin-top: 10px; position: relative; background: repeating-linear-gradient(90deg, var(--accent) 0 6px, transparent 6px 11px); }
+    .dpc-link.touch { background: #f2c14e; }
+    .dpc-link em { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); color: var(--accent); font: 500 11px var(--font-ui); font-style: normal; white-space: nowrap; }
+    .dpc-link.touch em { color: #f2c14e; }
+    .dpc-inset { display: none; position: fixed; top: 136px; left: 16px; z-index: 900; }
+    .dpc-inset.visible { display: block; }
+    .dpc-inset [hidden] { display: none !important; }
+    .dpc-inset-og { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 10px; background: rgba(10, 12, 20, 0.78); border: 1px solid #d9a520;
+      border-radius: var(--radius-m); color: #f2c14e; font: 700 12px var(--font-ui); cursor: pointer; touch-action: manipulation; max-width: 170px; }
+    .dpc-inset-og canvas { --wire: #f2c14e; --wire-rgb: 242, 193, 78; }
+    .dpc-inset-note { color: #d8ffcc; font: 500 11px/1.3 var(--font-ui); text-align: center; }
+    .dpc-diagram { padding: 8px; background: rgba(10, 12, 20, 0.78); border: 1px solid rgba(var(--accent-rgb), 0.5); border-radius: var(--radius-m); color: #d8ffcc; font: 500 11px/1.3 var(--font-ui); max-width: 236px; }
+    .dpc-dia-title { text-align: center; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+    .dpc-diagram svg { display: block; }
+    .dpc-cell-a { fill: rgba(94, 226, 51, 0.22); stroke: #5ee233; stroke-width: 1; }
+    .dpc-cell-b { fill: rgba(154, 108, 240, 0.45); stroke: #9a6cf0; stroke-width: 1; }
+    .dpc-dia-slice { stroke: #f2c14e; stroke-width: 3; }
+    .dpc-dia-h { fill: #f2c14e; font: 700 13px var(--font-ui); }
+    .dpc-dia-ax { fill: #d8ffcc; font: 500 12px var(--font-ui); }
+    .dpc-dia-note { margin-top: 4px; }
+    @media (max-width: 600px) {
+      .dpc-long { display: none; } .dpc-short { display: inline; }
+      .dpc-labels { display: none; }
+      .dpc-dot span { display: none; } .dpc-dot.now span, .dpc-dot.closing span { display: block; }
+      .dpc-inset { top: 150px; left: 8px; transform: scale(0.6); transform-origin: top left; }
+      .dpc-inset-og { display: none !important; }
+    }
     .poly-shape.pinned { box-shadow: inset 0 -3px 0 var(--accent-strong); }
     /* The running build name (D3b), where 1D's toggle sits (never shown together): one line, a tap for
        all of it; clear of the tools column on the right. */

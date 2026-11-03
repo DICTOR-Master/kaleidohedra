@@ -310,6 +310,16 @@ DICTO の Polyhedraverse の欄の上部では、**検索** で名前、ファ�
 
 **✂ 黄金カット**（論文 #88）は正多面体の各頂点を同じ深さ x で切ります。正十二面体、正二十面体、立方体、正四面体、正八面体のどれかを 1 つ置き、ストリップの **✂ 黄金カット** をタップします。ほかの立体にはボタンが出ません。各頂点は金色の正多角形に、各面は立体の色の切頂多角形になります。スライダーを動かすか、止まる点をタップします：**小黄金カット**（元の辺が長い）、**アルキメデス**（すべての辺が等しい）、**大黄金カット**（頂点側の辺が長い）。二つの黄金の点では長/短が φ になり、その名前が出ます（正八面体では DICTO の **Unborn Axes** と **Icosaxes**）。**立体** で 5 つを切り替えます。[polyhedraverse.dictospheres.com/?open=goldencut:DODECAHEDRON](https://polyhedraverse.dictospheres.com/?open=goldencut:DODECAHEDRON) で直接開きます（`:lesser`、`:archimedean`、`:greater` を付けて）。
 
+## Dual-Pair Cycles
+
+**Dual-Pair Cycles**（論文 #91。正多面体が次元を通してその双対とどう出会うかという DICTO の問いから）は 3D+ の一覧の Polyhedraverse の欄にあり、**✂ 黄金カット** からもひとタップで開きます。組を選びます：**正十二面体–正二十面体**、**立方体–正八面体**、**正四面体**（その極と）。三つの見方：
+
+- **スイープ**：双対（左）から立体（右）までの長いスライダー。九つの駅が等間隔に並び、その間は自由に動かせ、駅の近くでは駅に止まります。**切る** は立体を双対の μ 倍で切った形（立体の面の平面は緑、双対の平面は紫）、**包む** は両方の包。駅の名前は切り替えに従います（切るの立方八面体は包むでは菱形十二面体）。黄金の駅は金色：黄金カットの立体と、立方体–正八面体では DICTO の **Icosaxes** と **Unborn Axes**。∞ プレーヤーが駅から駅へ再生します。
+- **入れ子の循環**：各駅が次の駅の中にあり、今の駅は金色の実体、その外側は透けた水晶。∞ のフィルムは一巡ごとに内へ（▶）または外へ（◀）ずっとズームし、帯が循環全体、接する所、閉じる係数を示します。正十二面体–正二十面体：**OG** を通る DICTO の極 Dharma 循環（φ³ で閉じる。OG は **Lesser Golden OG** や **Greater Golden OG** に替えられる）と黄金循環（φ）。立方体–正八面体：立方体 ⊂ RD ⊂ 2 TO ⊂ 2 立方体（2）と黄金循環（φ）。正四面体：黄金循環（φ⁶）。
+- **4D 断面**（立方体–正八面体と正四面体）：4 次元ハニカムの中を動く断面と、その位置を示す小さな図。立方体の側は修正正八胞体ハニカム（黄金カット立方体と正八面体）、正八面体の側は正二十四胞体ハニカム（1/φ² で Icosaxes と Unborn Axes）、正四面体は正八胞体ハニカム。
+
+リンク [polyhedraverse.dictospheres.com/?open=dualcycles:DI:cycle](https://polyhedraverse.dictospheres.com/?open=dualcycles:DI:cycle) で直接開きます（`DI`、`CO`、`TT` のあとに `sweep`、`cycle`、`slice`）。
+
 ## HexOct キット
 
 **HexOct キット**（DICTO のピースの最初）は HexOct タイルを一つずつ置きます。置いたタイルをタップするとその側に次を足し、充填を選ぶと次の場所を示す透けたタイルをタップして置けます。**タイル** で組を選びます（c タイルと h タイルの両方）：**HexOct #75** か HexOct family（論文 #86）の組 **A · HexOct 3/8**, **B · HexOct −1/8 (whole octahedra)**, **C · HexOct −1/8**, **D · HexOct −11/24**, **E · HexOct 1/10**。どのタイルも一つの立体です。切り替えても作品はそのまま、新しい組で描き直されます。リンク [polyhedraverse.dictospheres.com/?open=hexoctkit:3C:A](https://polyhedraverse.dictospheres.com/?open=hexoctkit:3C:A) で 3C の充填、組 A のキットが開きます。

@@ -352,7 +352,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     // one wrapping row: the solid, the three stops, Close (on a wide screen one line, so the panel stays low); the name and numbers above
     return `<div class="gcut-name" data-gcut-name>${gcut.title(L)}</div>`
       + `<div class="poly-star-caption" data-gcut-caption>${gcut.caption(L)}</div>`
-      + `<div class="poly-golden poly-star poly-gcut gcut-stops" role="group" aria-label="${t('poly.gcut.title', L)}"><label>${t('poly.gcut.solid', L)} <select data-gcut-solid>${GCUT_SOLIDS.map((k) => `<option value="${k}"${k === key ? ' selected' : ''}>${t(`ar.solid.${k}`, L)}</option>`).join('')}</select></label>${GCUT_STOPS.map((s) => `<button type="button" class="gcut-stop gcut-stop-${s}" data-gcut-stop="${s}" aria-pressed="${s === now}">${gcutStopLabel(s, L)}</button>`).join('')}<button type="button" data-gcut-off title="${t('poly.gcut.close.title', L)}">${t('poly.vac.close', L)}</button></div>`
+      + `<div class="poly-golden poly-star poly-gcut gcut-stops" role="group" aria-label="${t('poly.gcut.title', L)}"><label>${t('poly.gcut.solid', L)} <select data-gcut-solid>${GCUT_SOLIDS.map((k) => `<option value="${k}"${k === key ? ' selected' : ''}>${t(`ar.solid.${k}`, L)}</option>`).join('')}</select></label>${GCUT_STOPS.map((s) => `<button type="button" class="gcut-stop gcut-stop-${s}" data-gcut-stop="${s}" aria-pressed="${s === now}">${gcutStopLabel(s, L)}</button>`).join('')}<button type="button" class="gcut-dpc" data-gcut-dpc title="${t('poly.gcut.dpc.title', L)}">${t('poly.gcut.dpc', L)}</button><button type="button" data-gcut-off title="${t('poly.gcut.close.title', L)}">${t('poly.vac.close', L)}</button></div>`
       + `<label class="gcut-slider-row"><span class="gcut-track"><input type="range" min="${GCUT_X_MIN}" max="${GCUT_X_MAX}" step="any" value="${gcut.x}" data-gcut-x aria-label="${t('poly.gcut.x', L)}">${GCUT_STOPS.map((s) => `<i class="gcut-tick gcut-tick-${s}" aria-hidden="true" style="left:calc(${GCUT_THUMB / 2}px + ${gcutFrac(gcutStopX(key, s)).toFixed(5)} * (100% - ${GCUT_THUMB}px))"></i>`).join('')}</span></label>`;
   }
   // The solid picker (the five in D·I·C·T·O order): the same stop (or the same x between stops) on another of the five, where the
@@ -1152,6 +1152,8 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     if ('gcut' in b.dataset) { const n = gcutTarget(); if (!n || !gcutStart(n)) return; selection = null; rebuild(); renderPanel(); fitView?.(gcut.reach * 1.12, true); return; }
     if (b.dataset.gcutStop) { gcut.setStop(b.dataset.gcutStop); const s = stripBody.querySelector('[data-gcut-x]'); if (s) s.value = gcut.x; gcutReadouts(); return; }
     if ('gcutOff' in b.dataset) { gcutReset(); return; }
+    // Dual-Pair Cycles (DICTO 2026-11-03, #91): beside the cut's slider, the world of this solid with its dual (D·I, C·O, T·T).
+    if ('gcutDpc' in b.dataset) { const k = gcut.key; openAction(`tool:dualCycles:${k === 'tetrahedron' ? 'TT' : k === 'cube' || k === 'octahedron' ? 'CO' : 'DI'}`); return; }
     if ('vacAristotle' in b.dataset) { openAction(`tool:aristotleWorld:${aristotleKey()}`); return; }
     if ('starLayer' in b.dataset) { starStep.toggleLayer(); renderPanel(); return; }
     if (rcpAct(b)) return;
