@@ -356,4 +356,19 @@ theorem wR4_eq_wRootZ {σ : ℤ → ZMod 3} {k : ℤ} {T : ℕ → List (List �
   unfold wR4
   exact wRoot4_eq_wRootZ (mirA v) g1 g2 s1 s2 s3 s4 hT hN
 
+/-! ## Arcs of up to eight edges -/
+
+/-- **Atoms of arcs with at most eight edges lie in bilayers `k`, `k + 1` and `k + 2`.** (For lengths 18 and 20.) -/
+theorem arc_layer8 {τ : ℤ → ZMod 3} {k : ℤ} {a b : ℤ × ℤ} {i : ℕ} (hi : i ≤ 8) {l : List Atom}
+    (hl : l ∈ FarPaths τ k a b i) {y : Atom} (hy : y ∈ l) : k ≤ y.1 ∧ y.1 ≤ k + 2 := by
+  have h := path_ht hl hy
+  have hfar := hl.2.2.2.2.2 y hy
+  have hu : (y.2.2.val : ℤ) ≤ 1 := by have := y.2.2.isLt; omega
+  have hu0 : (0 : ℤ) ≤ y.2.2.val := by positivity
+  simp only [ht, upA] at h
+  unfold IsFar at hfar
+  constructor
+  · rcases hfar with h1 | ⟨h1, -⟩ <;> omega
+  · simp at h; omega
+
 end LoopEqualityProof
