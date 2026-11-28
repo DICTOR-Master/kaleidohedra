@@ -575,3 +575,8 @@ studies/2026-11-15-polygon-bijection/data/law24/law-drop6.txt (six-crossing term
 Theorem 5 (b) of #102 (line 16: "CHECK l=18 law = Theorem 5 of #102 ... ok"; line 7: l = 20 law, equal to #102); the drop
 fails first at l = 22. Six-crossing terms at 18 and 20 have a side of minimal size (Lemmas 17, 18). Remaining terms: four
 crossing points, (R, F) = (6, 8), (8, 6) at 18; (6, 10), (8, 8), (10, 6) at 20 (A != 0 needs >= 6 bonds per side).
+Where the l = 16 kernel time goes (jobs l18-prof16, l18-split16, 28 Nov): Data16.lean alone 9.5 min, peak 6.5 GB; 539 of
+~570 s are kernel type checking. Each kind alone (Mathlib import included): root weights wr (918 checks) 288 s, 5.1 GB;
+completeness pc (486) 150 s, 4.6 GB; far asymmetries af (102) 102 s, 4.2 GB, i.e. about 1 s per far check. At 18 the far
+side has 131 classes per letter (17 at 16) and arcs of up to 8 edges, so the same encoding scales by well over an order of
+magnitude: the new checker must cut the per-check kernel cost first in the far evaluation (aF4) and the root weights (wR4).
