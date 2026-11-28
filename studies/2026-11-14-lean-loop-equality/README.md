@@ -606,3 +606,4 @@ Remaining for l = 18 (each a milestone): completeness pieces by tables; arcs of 
 (non-zero: Theorem 5 (b) states the change under a flip, not invariance); regrouping and completeness at 18.
 29 Nov: decision 4 done: arc_layer8 (arcs of at most 8 edges stay in bilayers k..k+2), from path_ht; law18 branch, full build.
 29 Nov: preflight v16b on the submitted commit ff45c20, in its own copy: FINAL ok (28 theorems, standard axioms, three kernels accept).
+29 Nov: Palomar automated review of ff45c20: no problems identified (mechanical verification passed, editorial checks no blocking problem); DICTO registered the entry.
