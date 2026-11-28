@@ -569,3 +569,9 @@ scope (commit 63222b2). Numbers now on file: comparator v14 (commit a3482af): co
 peak 9.2 GB; preflight v14 clean build 9000 jobs, 28.5 min, peak 9.8 GB (logs palomar-loop-v14-comparator,
 palomar-loop-preflight-v14 on the build host); length 18 sizing: l16/shapes18_size.out (s = 8: 5,376 anchored meeting
 pairs, 524 sets, 131 classes; s = 6 control 384 / 17). Preflight v15 and negative controls on 63222b2 running.
+Theorem 5 (b) plan (DICTO agreed all four decisions, 28 Nov): l = 18 first; Boolean checker proved equal once (control:
+reproduce l = 16 faster); arc_layer for 8-edge arcs. Decision 3 (only four-crossing terms needed) holds from #102's study data:
+studies/2026-11-15-polygon-bijection/data/law24/law-drop6.txt (six-crossing terms dropped) gives at l = 18 and l = 20 exactly
+Theorem 5 (b) of #102 (line 16: "CHECK l=18 law = Theorem 5 of #102 ... ok"; line 7: l = 20 law, equal to #102); the drop
+fails first at l = 22. Six-crossing terms at 18 and 20 have a side of minimal size (Lemmas 17, 18). Remaining terms: four
+crossing points, (R, F) = (6, 8), (8, 6) at 18; (6, 10), (8, 8), (10, 6) at 20 (A != 0 needs >= 6 bonds per side).
