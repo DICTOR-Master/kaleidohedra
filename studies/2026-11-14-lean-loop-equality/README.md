@@ -591,3 +591,10 @@ containment; the real one adds Nodup (then the table is exactly the enumerator's
 Next: the proved version: (1) Nat encoding injective and nbrs/ext commute with it; (2) table check => table = arcList up to
 order; (3) translation (farPaths_translate); (4) the same for root weights (wR4) and completeness (pc); control: all of l = 16
 re-proved with the new checker, timed against today's 9.5 min / 6.5 GB; then l = 18.
+29 Nov: ArcTable.lean (branch law18 of the entry, commit 2dd9dbe; full build 9001 jobs; standard axioms): ext commutes
+with lattice translation (ext_posA); integer keys keyZ, injective on |x|, |y| <= 200 (keyZ_inj); disjointness by keys;
+arc lists, meeting counts and far asymmetries from one table per (letter, length) (arcList_keys, meet4_eq_meetZ,
+aF4_eq_aFZ). Control (l18/gen_far16_tab.py): all 102 far values of Data16 re-proved through the tables in 7.5 s total
+(library load included) against ~100 s; a wrong value and a corrupted table entry are both rejected. Pilot 3 (tables on
+the library's own atoms, no keys) took 27 s, so the keys earn their proof.
+Next: root weights (wR4, 918 checks, 288 s) by the same tables (mirror side), then completeness pieces (pc, 150 s).
