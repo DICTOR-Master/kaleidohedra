@@ -580,3 +580,14 @@ Where the l = 16 kernel time goes (jobs l18-prof16, l18-split16, 28 Nov): Data16
 completeness pc (486) 150 s, 4.6 GB; far asymmetries af (102) 102 s, 4.2 GB, i.e. about 1 s per far check. At 18 the far
 side has 131 classes per letter (17 at 16) and arcs of up to 8 edges, so the same encoding scales by well over an order of
 magnitude: the new checker must cut the per-check kernel cost first in the far evaluation (aF4) and the root weights (wR4).
+Encoding pilots for Theorem 5 (b) (28 Nov, l18/pilot_nat.py, l18/pilot_tab.py; same 102 far values as Data16, all agree):
+- current af checks: ~99 s kernel (102 s file, 2.7 s header), 4.2 GB;
+- pilot 1, Nat-coded atoms (offset 129 = 3 * 43, sites by Nat % 3, neighbours generated): 24.4 s kernel, 1.8 GB (4x);
+- pilot 2, arcs enumerated once per (letter, length) from the origin as literal tables grouped by end point, each checked
+  once against the enumerator; shape checks translate and read the tables: about 2 s kernel for the 102 checks plus the 4
+  table checks, 1.6 GB (about 50x). Micro-profile: re-enumerating arcs per shape was the cost (2 steps ~0.1 s).
+Controls: a changed value rejected; a corrupted table entry rejected by its table check. The pilot's table check is length +
+containment; the real one adds Nodup (then the table is exactly the enumerator's set).
+Next: the proved version: (1) Nat encoding injective and nbrs/ext commute with it; (2) table check => table = arcList up to
+order; (3) translation (farPaths_translate); (4) the same for root weights (wR4) and completeness (pc); control: all of l = 16
+re-proved with the new checker, timed against today's 9.5 min / 6.5 GB; then l = 18.
