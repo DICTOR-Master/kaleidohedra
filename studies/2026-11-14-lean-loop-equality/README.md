@@ -605,3 +605,4 @@ Remaining for l = 18 (each a milestone): completeness pieces by tables; arcs of 
 ((2,6), (4,4), (6,2)); arc_layer for arcs reaching a third bilayer; letter locality for bilayers k-2..k+1; the change law
 (non-zero: Theorem 5 (b) states the change under a flip, not invariance); regrouping and completeness at 18.
 29 Nov: decision 4 done: arc_layer8 (arcs of at most 8 edges stay in bilayers k..k+2), from path_ht; law18 branch, full build.
+29 Nov: preflight v16b on the submitted commit ff45c20, in its own copy: FINAL ok (28 theorems, standard axioms, three kernels accept).
