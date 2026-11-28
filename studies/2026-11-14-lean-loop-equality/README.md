@@ -563,3 +563,9 @@ Split16), completeness in one piece per start point of the second arc. First ver
 clean build FINAL ok in 28.5 min, peak 9.8 GB (registry runner: 16 GB, 5.5 h budget). Negative control (l <= 17 -> 18)
 rejected. #125 draft updated to scope 2 (Lemmas 17-20, Theorem 21, Figures 1-2, checks table); draft PDF in the reading folder.
 Not pushed anywhere: the entry has no public remote on the build host; DICTO's go needed.
+Second (Fable) review of #125 and the entry (28 Nov): approve after must-fixes; all findings judged and applied.
+Entry: polysThrough_finite compared (28 theorems), Challenge docstring and formalization.yaml scope brought to the
+scope (commit 63222b2). Numbers now on file: comparator v14 (commit a3482af): con-ron 23,856 declarations, 17.4 min, job
+peak 9.2 GB; preflight v14 clean build 9000 jobs, 28.5 min, peak 9.8 GB (logs palomar-loop-v14-comparator,
+palomar-loop-preflight-v14 on the build host); length 18 sizing: l16/shapes18_size.out (s = 8: 5,376 anchored meeting
+pairs, 524 sets, 131 classes; s = 6 control 384 / 17). Preflight v15 and negative controls on 63222b2 running.
