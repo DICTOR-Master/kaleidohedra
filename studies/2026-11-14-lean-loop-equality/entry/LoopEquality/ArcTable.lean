@@ -255,4 +255,105 @@ theorem aF4_eq_aFZ {σ : ℤ → ZMod 3} {k : ℤ} {T : ℕ → List (List ℤ)}
   unfold aF4 aFZ
   rw [meet4_eq_meetZ g3 g4 s3 s4 s7 s8 hT hN, meet4_eq_meetZ g1 g2 s1 s2 s5 s6 hT hN]
 
+/-! ## Root weights from tables -/
+
+/-- Decoding a key on the box: bilayer, sublayer, planar coordinates. -/
+def kjZ (z : ℤ) : ℤ := (z + 262144) / 524288
+def kuZ (z : ℤ) : ℤ := (z - kjZ z * 524288) % 2
+def kxyZ (z : ℤ) : ℤ := (z - kjZ z * 524288 - kuZ z) / 2
+def kxZ (z : ℤ) : ℤ := (kxyZ z + 256) / 512
+def kyZ (z : ℤ) : ℤ := kxyZ z - kxZ z * 512
+
+theorem decode_keyZ {a : Atom} (ha : InBox a) :
+    kjZ (keyZ a) = a.1 ∧ kuZ (keyZ a) = ((a.2.2 : ℕ) : ℤ) ∧ kxZ (keyZ a) = a.2.1.1 ∧ kyZ (keyZ a) = a.2.1.2 := by
+  obtain ⟨j, ⟨x, y⟩, u⟩ := a
+  unfold InBox at ha; simp only [abs_le] at ha
+  have hu := u.isLt
+  have h1 : kjZ (keyZ (j, (x, y), u)) = j := by unfold kjZ keyZ; dsimp only; omega
+  have h2 : kuZ (keyZ (j, (x, y), u)) = ((u : ℕ) : ℤ) := by unfold kuZ; rw [h1]; unfold keyZ; dsimp only; omega
+  have h3 : kxyZ (keyZ (j, (x, y), u)) = x * 512 + y := by unfold kxyZ; rw [h1, h2]; unfold keyZ; dsimp only; omega
+  have h4 : kxZ (keyZ (j, (x, y), u)) = x := by unfold kxZ; rw [h3]; omega
+  refine ⟨h1, h2, h4, ?_⟩
+  unfold kyZ; rw [h3, h4]; ring
+
+/-- `typB` read from a key. -/
+def typZ (w : Atom) (z : ℤ) : Bool :=
+  kjZ z == w.1 && kuZ z == ((w.2.2 : ℕ) : ℤ) && ((kxZ z - w.2.1.1) % 3 == 0) && ((kyZ z - w.2.1.2) % 3 == 0)
+
+theorem typZ_keyZ (w : Atom) {a : Atom} (ha : InBox a) : typZ w (keyZ a) = typB w a := by
+  obtain ⟨h1, h2, h3, h4⟩ := decode_keyZ ha
+  unfold typZ typB
+  rw [h1, h2, h3, h4]
+  have e : ((((a.2.2 : ℕ) : ℤ) == ((w.2.2 : ℕ) : ℤ)) = (a.2.2 == w.2.2)) := by
+    rw [Bool.eq_iff_iff, beq_iff_eq, beq_iff_eq]
+    exact ⟨fun h => Fin.ext (by exact_mod_cast h), fun h => by rw [h]⟩
+  rw [e]
+
+theorem weight_pairs_key (w : Atom) (L₁ L₂ : List (List Atom)) (h₁ : ∀ l ∈ L₁, ∀ y ∈ l, InBox y)
+    (h₂ : ∀ l ∈ L₂, ∀ y ∈ l, InBox y) :
+    (((L₁ ×ˢ L₂).filter (fun x => disjB x.1 x.2)).map (fun x => ((x.1 ++ x.2).countP (typB w) : ℤ))).sum =
+      ((((L₁.map (List.map keyZ)) ×ˢ (L₂.map (List.map keyZ))).filter (fun x => disjZ x.1 x.2)).map
+        (fun x => ((x.1 ++ x.2).countP (typZ w) : ℤ))).sum := by
+  rw [product_map_map, List.filter_map, List.map_map]
+  have hf : (L₁ ×ˢ L₂).filter ((fun x => disjZ x.1 x.2) ∘ Prod.map (List.map keyZ) (List.map keyZ)) =
+      (L₁ ×ˢ L₂).filter (fun x => disjB x.1 x.2) := by
+    apply List.filter_congr
+    rintro ⟨x, y⟩ hxy
+    rw [List.mem_product] at hxy
+    simp only [Function.comp_apply, Prod.map_fst, Prod.map_snd]
+    rw [disjB_eq_disjZ (h₁ x hxy.1) (h₂ y hxy.2)]
+  rw [hf]
+  congr 1
+  apply List.map_congr_left
+  rintro ⟨x, y⟩ hxy
+  have hxy' := List.mem_product.mp (List.mem_filter.mp hxy).1
+  simp only [Function.comp_apply, Prod.map_fst, Prod.map_snd, ← List.map_append, List.countP_map]
+  congr 1
+  apply List.countP_congr
+  intro z hz
+  rcases List.mem_append.mp hz with hz | hz
+  · rw [Function.comp_apply, typZ_keyZ w (h₁ x hxy'.1 z hz)]
+  · rw [Function.comp_apply, typZ_keyZ w (h₂ y hxy'.2 z hz)]
+
+/-- The weighted root count of `wRoot4`, read from the tables. -/
+def wRootZ (k : ℤ) (T : ℕ → List (List ℤ)) (a b c d : ℤ × ℤ) (w : Atom) : ℤ :=
+  ([2, 4].map (fun i => ((((arcsZ k (T i) a b) ×ˢ (arcsZ k (T (6 - i)) c d)).filter
+    (fun x => disjZ x.1 x.2)).map (fun x => ((x.1 ++ x.2).countP (typZ w) : ℤ))).sum)).sum
+
+theorem wRoot4_eq_wRootZ {τ : ℤ → ZMod 3} {k : ℤ} {a b c d : ℤ × ℤ} {T : ℕ → List (List ℤ)} (w : Atom)
+    (hb : GoodVec b) (hd : GoodVec d) (hbS : SmallP 100 b) (hdS : SmallP 100 d)
+    (hab : SmallP 100 (a - b)) (hcd : SmallP 100 (c - d))
+    (hT : ∀ i ∈ [2, 4], (ext τ k i [upA k (0, 0)]).map (List.map keyZ) = T i)
+    (hN : ∀ i ∈ [2, 4], ∀ l ∈ ext τ k i [upA k (0, 0)], ∀ y ∈ l, SmallP 100 y.2.1) :
+    wRoot4 τ k a b c d w = wRootZ k T a b c d w := by
+  have hS : ∀ i ∈ [2, 4], ∀ l ∈ ext τ k i [upA k (0, 0)], ∀ y ∈ l, InBox y := by
+    intro i hi l hl y hy
+    have h := hN i hi l hl y hy
+    unfold InBox; unfold SmallP at h
+    exact ⟨by linarith [h.1], by linarith [h.2]⟩
+  unfold wRoot4 wRootZ
+  congr 1
+  apply List.map_congr_left
+  intro i hi
+  have hi' : 6 - i ∈ [2, 4] := by simp at hi; rcases hi with rfl | rfl <;> simp
+  rw [weight_pairs_key w _ _ (arcList_inBox hb hbS (hN i hi)) (arcList_inBox hd hdS (hN (6 - i) hi')),
+    arcList_keys hb hab (hT i hi) (hS i hi), arcList_keys hd hcd (hT (6 - i) hi') (hS (6 - i) hi')]
+
+/-- What `wR4_eq_wRootZ` needs of a shape. -/
+def OkR (m : (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ)) : Prop :=
+  GoodVec m.2.1 ∧ GoodVec m.2.2.2 ∧ SmallP 100 m.2.1 ∧ SmallP 100 m.2.2.2 ∧
+  SmallP 100 (m.1 - m.2.1) ∧ SmallP 100 (m.2.2.1 - m.2.2.2)
+
+instance (m : (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ)) : Decidable (OkR m) := by
+  unfold OkR GoodVec; infer_instance
+
+theorem wR4_eq_wRootZ {σ : ℤ → ZMod 3} {k : ℤ} {T : ℕ → List (List ℤ)} {v : Atom}
+    {m : (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ)}
+    (hT : ∀ i ∈ [2, 4], (ext (mirS σ) (-k) i [upA (-k) (0, 0)]).map (List.map keyZ) = T i)
+    (hN : ∀ i ∈ [2, 4], ∀ l ∈ ext (mirS σ) (-k) i [upA (-k) (0, 0)], ∀ y ∈ l, SmallP 100 y.2.1) (h : OkR m) :
+    wR4 σ k v m = wRootZ (-k) T m.1 m.2.1 m.2.2.1 m.2.2.2 (mirA v) := by
+  obtain ⟨g1, g2, s1, s2, s3, s4⟩ := h
+  unfold wR4
+  exact wRoot4_eq_wRootZ (mirA v) g1 g2 s1 s2 s3 s4 hT hN
+
 end LoopEqualityProof

@@ -598,3 +598,9 @@ aF4_eq_aFZ). Control (l18/gen_far16_tab.py): all 102 far values of Data16 re-pro
 (library load included) against ~100 s; a wrong value and a corrupted table entry are both rejected. Pilot 3 (tables on
 the library's own atoms, no keys) took 27 s, so the keys earn their proof.
 Next: root weights (wR4, 918 checks, 288 s) by the same tables (mirror side), then completeness pieces (pc, 150 s).
+29 Nov: root weights from the tables (ArcTable: decode_keyZ, typZ_keyZ, weight_pairs_key, wRoot4_eq_wRootZ, wR4_eq_wRootZ;
+law18 commit after full build 9001 jobs). Control (l18/gen_root16_tab.py): all 918 root weights of Data16 through the tables
+in 20 s total against 288 s; a wrong value rejected. Far (102) and root (918) together: about 25 s against 390 s.
+Remaining for l = 18 (each a milestone): completeness pieces by tables; arcs of up to 6 edges and linkages of 8 edges
+((2,6), (4,4), (6,2)); arc_layer for arcs reaching a third bilayer; letter locality for bilayers k-2..k+1; the change law
+(non-zero: Theorem 5 (b) states the change under a flip, not invariance); regrouping and completeness at 18.
