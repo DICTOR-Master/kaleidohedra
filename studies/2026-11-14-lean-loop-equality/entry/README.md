@@ -71,7 +71,10 @@ and the count is proved at every single site, not on average.
   ClosedWalks, LocalFormula, Explicit, Fibonacci, Axioms; for Corollary A: Twist,
   Surgery, Polygons, TheoremA, CorollaryA1, Relabel, FlipRuns, Locality, Assembly,
   Finiteness, EverySite, Witness; for Theorem B: Linkage, Product, Degree, Parts,
-  Transfer, Counting, TheoremB, Pairings, BSym).
+  Transfer, Counting, TheoremB, Pairings, BSym; for Theorem 5 (a): Split, MinRoot,
+  Pairing14, Fourteen, FourPoint, Meet, Path, Enum, PathPairs, ArcCounts,
+  Matching, Mt, Regroup, Sixteen, Weighted, ShapeVal, ArcLen, Height,
+  LetterLocal, Complete16, Final16, Split16, Data16, Law16).
 - `comparator.json`: the 28 compared theorems and the permitted axioms.
 - `formalization.yaml`: metadata (v0.4).
 
@@ -106,9 +109,61 @@ The proof follows #102, Section 2, with two changes.
    α = (3 − √5)/2; steps follow Jagodzinski's rule. If the stacking had a period
    p, then ⌊(np+2)α⌋ = nc for all n, forcing pα = c and √5 rational.
 
+6. **Corollary A** (`Twist` to `Witness`). Flipping the c/h letter of bilayer k
+   is the same as turning the far side of the cut at k (the vertical bonds of
+   bilayer k) a half-turn. A polygon that crosses the cut at most
+   twice is turned with it, by the half-turn about the midpoint of its two
+   crossing points (the idea of Whitney's 2-isomorphism theorem, 1933); this is
+   a bijection that keeps the length and the crossing profile (`TheoremA`).
+   Polygons through a site lie in a finite window of bilayers (`Locality`), so
+   every stacking is reached from diamond by finitely many flips inside the
+   window, and the counts agree at every site, profile by profile
+   (`corollaryA_everySite_profile`).
+7. **Theorem B** (`Linkage` to `BSym`). A polygon crossing the cut at the set P
+   of crossing points splits into a root linkage and a far linkage with ends P;
+   the polygons through v with crossing set P are the pairs of linkages whose
+   pairings close into one cycle. After the flip the far linkages are the
+   half-turned ones, so the change of the count is a finite sum of products of
+   root counts through v and far counts (`theoremB`), and, symmetrised under the
+   half-turn g, 2 · Δ = −Σ A_w · A_f (`theoremB_symmetric`).
+8. **Theorem 5 (a) to length 17** (`Split` to `Law16`). By locality and the
+   finite chain of flips of step 6, it suffices that one flip at any bilayer k
+   leaves the count at length l unchanged at every site (`theorem5a_of_law`).
+   The network is bipartite, so odd lengths have no polygons. A polygon with
+   four or more crossings has at least 4 bonds on each side, so for l < 12 every
+   polygon crosses each cut at most twice and step 6 applies
+   (`theorem5a_short`). For l = 12, 14, 16 only four crossing points occur, and
+   by Theorem B the change is the sum of the terms W · A_f (root count through v
+   times far asymmetry; `flip_of_sum`). Two lemmas remove the terms with a side
+   of minimal size: a far linkage with as many edges as crossing points has
+   A_f = 0 (`Af_min`), and the terms whose root linkage is minimal cancel in
+   pairs under a half-turn combined with the swap of the middle points, the root
+   side read through the mirror of the stacking (`minRoot_zero`). This settles
+   l = 12 and l = 14 (`flipLaw_14`). At l = 16 the remaining terms have 6 bonds
+   on each side, i.e. pairs of arcs of 2 and 4 bonds:
+   * locality of the asymmetry: A_f(P) = meet(gP) − meet(P), the number of pairs
+     of far arcs that share an atom (`fc_four`, `Af_four`);
+   * arcs are simple paths, listed by a verified enumerator (`ext`, `mem_ext`,
+     `ext_nodup`, `arcList`), so W and A_f are computable counts (`Wc_four`,
+     `Af_four_enum`);
+   * arcs of at most 4 bonds stay in bilayers k and k + 1 (`arc_layer`; on the
+     root side k − 1 and k by the mirror), so the terms depend only on the
+     letters of bilayers k − 1, k, k + 1 (`G16_congr`) and are evaluated on
+     two-letter stackings (`G16_eq_b`);
+   * the sum over crossing sets is regrouped by lattice translation, with v
+     moved instead (`regroup`, `sum16_regroup`, `sum_through_eq_weighted`);
+   * completeness: every translation class with a non-zero term has a
+     representative among 17 listed shapes per far letter, found from the 384
+     anchored meeting pairs (`candQuads`, `G16_complete`, `G16b_complete`).
+   The kernel then evaluates the listed shapes in 1,507 small checks
+   (`Data16`: 102 far asymmetries, 918 root weights, 486 completeness pieces,
+   and the shape sums), giving a zero change at l = 16 (`flipLaw_16`) and
+   `theorem5a_upto17`.
+
 Computational components: the values for m ≤ 34, the Domb comparison for n < 10,
-the Ihara–Bass comparison for m ≤ 12 and the word check for positions < 100 are
-kernel evaluations (`decide`, `decide +kernel`). No `native_decide`, no `sorry`
+the Ihara–Bass comparison for m ≤ 12, the word check for positions < 100 and the
+length-16 certificates of step 8 (`Data16`, with Lean's time limit lifted for
+them) are kernel evaluations (`decide`, `decide +kernel`). No `native_decide`, no `sorry`
 outside `Challenge.lean`; `#print axioms` gives only `propext`,
 `Classical.choice` and `Quot.sound` (module `LoopEquality.Axioms`).
 
