@@ -73,6 +73,15 @@ zeta function.
   below the cut by a finite sum over crossing sets, each term counted in the
   stacking before the flip: pairs of linkages below and above the cut that close
   into one cycle, with the upper linkage half-turned or not.
+* `corollaryA_profile`, `corollaryA_everySite_profile`: Corollary A profile by
+  profile (the number of crossings at each bilayer), as #102 states it.
+* `theoremB_symmetric`: Theorem B in the form of #102's formula, twice the change
+  as minus a sum of products of the two halves' asymmetries under the half-turn,
+  indexed by the crossing sets of polygons through the site.
+* `theorem5a_short`, `theorem5a_upto17`: Theorem 5 (a) of #102 to length 17. At
+  every site of every stacking the polygons through the site of each length up
+  to 17 are as many as at diamond's site; `polysThrough_finite`: these polygons
+  are finitely many.
 -/
 
 namespace DictoLoopEquality
@@ -600,6 +609,11 @@ theorem theorem5a_short {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {v : Atom} (
 `l ≤ 17` edges are as many, length by length, as at diamond's site `(0, (0, 0), 0)`. -/
 theorem theorem5a_upto17 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {v : Atom} (hv : IsSite σ v) {l : ℕ} (hl : l ≤ 17) :
     (polysThrough σ v l).ncard = (polysThrough diamond (0, (0, 0), 0) l).ncard := by
+  sorry
+
+/-- **Finitely many polygons.** For every stacking, site and length, the polygons through the site with `l` edges are
+finitely many, so the counts in `theoremB`, `theoremB_symmetric` and Theorem 5 (a) are counts of finite sets. -/
+theorem polysThrough_finite (σ : ℤ → ZMod 3) (v : Atom) (l : ℕ) : (polysThrough σ v l).Finite := by
   sorry
 
 end DictoLoopEquality

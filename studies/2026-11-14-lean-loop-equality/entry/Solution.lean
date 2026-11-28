@@ -767,4 +767,10 @@ theorem theorem5a_upto17 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {v : Atom} 
   rw [polysThrough_eq_proof, polysThrough_eq_proof]
   exact LoopEqualityProof.theorem5a_upto17 hσ hv hl
 
+/-- **Finitely many polygons.** For every stacking, site and length, the polygons through the site with `l` edges are
+finitely many, so the counts in `theoremB`, `theoremB_symmetric` and Theorem 5 (a) are counts of finite sets. -/
+theorem polysThrough_finite (σ : ℤ → ZMod 3) (v : Atom) (l : ℕ) : (polysThrough σ v l).Finite := by
+  rw [polysThrough_eq_proof]
+  exact LoopEqualityProof.polys_finite σ v l
+
 end DictoLoopEquality

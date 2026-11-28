@@ -20,8 +20,11 @@ project:
     the same in every stacking and at every site, finitely many and not all
     absent, also profile by profile (the half-turn surgery of Theorem A and
     Corollary A, with locality), and Theorem B, the flip formula, in counting
-    form and in #102's symmetrised form. This formalises Theorem 1, Corollary A
-    and Theorem B of DICTO's paper #102.
+    form and in the form of #102's formula; and Theorem 5 (a) of #102 to length
+    17: at every site of every stacking the polygons through the site of each
+    length up to 17 are as many as at diamond's site, and finitely many. This
+    formalises Theorem 1, Corollary A, Theorem B and Theorem 5 (a) of DICTO's
+    paper #102.
   authors:
     - "DICTO"
   license: "Apache-2.0"
@@ -172,8 +175,13 @@ status:
     count loop_count_eq; the closed-walk counts at every atom (W_closed); the
     general local loop formula for (q+1)-regular graphs with equal closed-walk
     counts; the fifteen nonzero values of #102 for m <= 34; the Fibonacci
-    stacking (stacking, Jagodzinski types, aperiodicity, loop corollary).
-    Not formalised: the identity of loopCount with #102's Ihara-Bass series for
+    stacking (stacking, Jagodzinski types, aperiodicity, loop corollary);
+    Corollary A of #102 (every stacking, every site, profile by profile, with
+    finiteness and a witness); Theorem B of #102 in counting form and in the
+    form of its formula; Theorem 5 (a) of #102 for l <= 17, with finiteness of
+    all polygons through a site.
+    Not formalised: Theorem 5 (b) of #102 (the laws at lengths 18 and 20) and
+    diamond's polygon numbers themselves; the identity of loopCount with #102's Ihara-Bass series for
     all m (checked for m <= 12); Bala's identity between the chain form and
     Domb's closed form for all n (checked for n < 10); the equality of the
     cut-and-project and substitution forms of the Fibonacci word at every

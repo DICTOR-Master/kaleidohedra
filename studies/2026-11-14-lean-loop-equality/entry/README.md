@@ -50,7 +50,8 @@ them. Then:
   asymmetries under the half-turn (`theoremB_symmetric`).
 * **Theorem 5 (a) of #102 to length 17** (`theorem5a_short`, `theorem5a_upto17`).
   At every site of every stacking the polygons through the site with l ≤ 17 edges
-  are as many as at diamond's site, length by length.
+  are as many as at diamond's site, length by length; they are finitely many
+  (`polysThrough_finite`).
 
 The non-backtracking loops are the rooted cycles counted by the Ihara zeta
 function. For finite or periodic graphs, loop counts are usually reached through
@@ -60,7 +61,7 @@ and the count is proved at every single site, not on average.
 ## Files
 
 - `Challenge.lean`: the statement surface (definitions and statements, every
-  proof `sorry`), 27 compared theorems; read this first.
+  proof `sorry`), 28 compared theorems; read this first.
 - `Solution.lean`: the same definitions and statements with proofs. Each proof
   transfers a theorem of the proof library (namespace `LoopEqualityProof`, whose
   definitions are copies of the Challenge's) by definitional unfolding, with
@@ -71,7 +72,7 @@ and the count is proved at every single site, not on average.
   Surgery, Polygons, TheoremA, CorollaryA1, Relabel, FlipRuns, Locality, Assembly,
   Finiteness, EverySite, Witness; for Theorem B: Linkage, Product, Degree, Parts,
   Transfer, Counting, TheoremB, Pairings, BSym).
-- `comparator.json`: the 27 compared theorems and the permitted axioms.
+- `comparator.json`: the 28 compared theorems and the permitted axioms.
 - `formalization.yaml`: metadata (v0.4).
 
 ## Proof account
