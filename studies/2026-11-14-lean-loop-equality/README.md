@@ -608,3 +608,8 @@ Remaining for l = 18 (each a milestone): completeness pieces by tables; arcs of 
 29 Nov: preflight v16b on the submitted commit ff45c20, in its own copy: FINAL ok (28 theorems, standard axioms, three kernels accept).
 29 Nov: Palomar automated review of ff45c20: no problems identified (mechanical verification passed, editorial checks no blocking problem); DICTO registered the entry.
 30 Nov: alerts cleared for this study's jobs (palomar-loop v2-v13 comparators and negative controls, preflight-full, lean-pilot-m0/-10, l18-prof16/-split16: all recorded above; v13-comparator = the 54 GB OOM, superseded by the split Data16; preflight-v16 = stopped by me, rerun as v16b, FINAL ok).
+30 Nov (law18 branch, full builds, standard axioms): FlipChange.lean flip_change: the change of the count under one flip is
+minus the sum of the W * Af terms, any length (flip_of_sum is its zero case). Eighteen.lean: G18 (four crossing points, sides
+(6,8) or (8,6)), G18_translate, G18_support, term18 and sumWc_18_iff (every other term at 18 is minimal-root, killed by
+minRoot_zero, or zero), T18 (shift window radius 16), sum18_regroup. Next: shape values at 18 (wR/aF over arcs of 2+4 / 2+6, 4+4,
+6+2 edges, from the tables), letter locality for bilayers k-2..k+2, completeness by tables, then the change law per flip.
