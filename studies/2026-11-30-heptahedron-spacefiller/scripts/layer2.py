@@ -52,20 +52,20 @@ def spawn(pieces):
             new.append((T, t + 2 / 3 * (T[m] - T[0])))
     return new
 def key(T, t): return tuple(np.round(np.concatenate([np.array(T).ravel(), t]), 6))
-names = sys.argv[1:] or ['icosahedron']
+DEPTH = int(sys.argv[1]); names = sys.argv[2:] or ['icosahedron']
 S = solids(); res = {}
 for nm in names:
     tets = S[nm]
     if nm == 'dodecahedron': assert len(tets) == 60, len(tets)
-    L0 = [(T, O) for T in tets]
-    L1 = list({key(*p): p for p in spawn(L0)}.values())
-    L2 = list({key(*p): p for p in spawn(L1)}.values())
-    have = {key(*p) for p in L0 + L1}
-    L2 = [p for p in L2 if key(*p) not in have]
+    L0 = [(T, O) for T in tets]; layers = [L0]; have = {key(*p) for p in L0}
+    for _ in range(DEPTH):
+        nxt = [p for p in {key(*p): p for p in spawn(layers[-1])}.values() if key(*p) not in have]
+        have |= {key(*p) for p in nxt}; layers.append(nxt)
     geo = lambda p: cut(p[0]) + p[1]
-    prev = [geo(p) for p in L0 + L1]; new = [geo(p) for p in L2]
+    prev = [geo(p) for Lr in layers[:-1] for p in Lr]; new = [geo(p) for p in layers[-1]]
     o1 = max(ov(a, b) for a in new for b in prev)
     o2 = max(ov(a, b) for a, b in itertools.combinations(new, 2))
-    res[nm] = (len(L0), len(L1), len(L2), o1, o2)
-    print(f"{nm}: body {len(L0)}, layer 1 {len(L1)}, layer 2 {len(L2)}; overlap of layer 2 with inner layers {o1:.3f}, within layer 2 {o2:.3f}", flush=True)
-print("FINAL ok" if all(v[3] < 1e-7 and v[4] < 1e-7 for v in res.values()) else "FINAL FAIL (layer 2 overlaps)")
+    L1, L2 = layers[1], layers[-1]
+    res[nm] = ([len(Lr) for Lr in layers], o1, o2)
+    print(f"{nm}: layers {[len(Lr) for Lr in layers]}; overlap of the outer shell with inner layers {o1:.3f}, within it {o2:.3f}", flush=True)
+print("FINAL ok" if all(v[1] < 1e-7 and v[2] < 1e-7 for v in res.values()) else "FINAL FAIL (outer shell overlaps)")

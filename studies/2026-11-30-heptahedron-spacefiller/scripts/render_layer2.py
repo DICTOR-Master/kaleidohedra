@@ -5,15 +5,15 @@ nm, OUT = sys.argv[1], sys.argv[2]
 src = open(__file__.replace('render_layer2.py', 'render_cleo.py')).read(); src = src[:src.index('fcc = ')]
 sys.argv = [sys.argv[0], OUT, '/tmp/dicto-logo.png']; exec(src)
 L = open(__file__.replace('render_layer2.py', 'layer2.py')).read(); L = L[:L.index('names = sys.argv')]
-exec(L)
+exec(L.replace('DEPTH = int(sys.argv[1]); ', ''))
 tets = solids()[nm]
-L0 = [(T, O) for T in tets]
-L1 = list({key(*p): p for p in spawn(L0)}.values())
-have = {key(*p) for p in L0 + L1}
-L2 = [p for p in {key(*p): p for p in spawn(L1)}.values() if key(*p) not in have]
+L0 = [(T, O) for T in tets]; layers = [L0]; have = {key(*p) for p in L0}
+for _ in range(3):
+    nxt = [p for p in {key(*p): p for p in spawn(layers[-1])}.values() if key(*p) not in have]
+    have |= {key(*p) for p in nxt}; layers.append(nxt)
 geo = lambda p: cut(p[0]) + p[1]
-LG = np.array([0.74, 0.77, 0.81])
-pieces = [(geo(p), RED) for p in L0] + [(geo(p), SLATE) for p in L1] + [(geo(p), LG) for p in L2]
+COLS = [RED, SLATE, np.array([0.74, 0.77, 0.81]), np.array([0.58, 0.62, 0.68])]
+pieces = [(geo(p), COLS[i]) for i, Lr in enumerate(layers) for p in Lr]
 lim = np.linalg.norm(np.vstack([g for g, _ in pieces]), axis=1).max() * 1.04
 im = render(pieces, view(np.array([0.45, -1.0, 0.6])), lim, O)
-im.save(OUT); print(nm, len(L0), len(L1), len(L2), 'FINAL ok')
+im.save(OUT); print(nm, [len(Lr) for Lr in layers], 'FINAL ok')
