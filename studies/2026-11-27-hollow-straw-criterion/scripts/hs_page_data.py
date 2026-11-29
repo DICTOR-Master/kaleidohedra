@@ -77,7 +77,7 @@ names_ = json.load(open(os.path.join(os.path.expanduser('~'), 'k-mix/aequi/names
 dname = names_[DIE - 1] if names_ else f'die {DIE}'; cname = {'GPc_1_1': 'C60', 'GPc_2_0': 'C80', 'GP_2_1': 'C140'}.get(CORE, CORE)
 title = f'{dname} into {cname}' if SWAP else f'{cname} into {dname}'
 exact = (f'Proved in exact arithmetic (both solids\' planes rounded to 10<sup>\u22129</sup>): the start is {dname}, the end {cname}, every intermediate solid lies inside the next, and the only changes are the {len(ev)} swaps.'
-         if SWAP else f'Proved in exact arithmetic ({cname}\'s planes rounded to 10<sup>\u22129</sup>, the die\'s fair depths to 15 digits): the start is {cname}, the end the die, every intermediate solid lies inside the next, and the only changes are the {len(ev)} swaps.')
+         if SWAP else f'Proved in exact arithmetic ({cname}\'s planes rounded to 10<sup>\u22129</sup>, the Aequus\'s fair depths to 15 digits): the start is {cname}, the end the Aequus, every intermediate solid lies inside the next, and the only changes are the {len(ev)} swaps.')
 out = dict(title=title, inner=(dname if SWAP else cname), outer=(cname if SWAP else dname), nswaps=len(ev), exact=exact, colour=col, legend=legend, swaps=[dict(lam=t) for t in ev], frames=frames, straws=straws,
            checks=dict(nested_frames=bool(nested), straws_volume_ok=bool(vol_ok)))
 json.dump(out, open(os.environ['OUT'], 'w'), separators=(',', ':'))

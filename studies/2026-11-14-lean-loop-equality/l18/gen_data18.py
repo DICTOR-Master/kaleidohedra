@@ -3,6 +3,8 @@
 # Definitions mirrored from the Lean library through l18/law18_terms.py (which reproduces #102's law at 18 in all 112 cases).
 # Every value written here is re-checked by Lean's kernel (decide +kernel); a wrong value only makes the build fail.
 # Usage: gen_data18.py law18_terms.py OUTDIR
+# The heavy data modules are chained (Data16 -> Data18T -> Data18C -> Data18V) so that a parallel build never compiles two
+# of them at once (an unchained clean build peaked at 54 GB, 30 Nov).
 import sys, os
 src = open(sys.argv[1]).read(); src = src[:src.index("LAW = {")]
 g = {}; exec(compile(src, "law18_terms", "exec"), g)
@@ -44,7 +46,7 @@ for (x, y) in PAT:
 U = sorted(tuple(sorted(S)) for S in U)
 assert len(U) == 131 and max(abs(c) for q in U for p in q for c in p) <= 50
 # ---- Data18T
-T = [HDR("LoopEquality.CodeU", "# Length-18 data: the shape list and the arc tables")]
+T = [HDR("LoopEquality.CodeU", "# Length-18 data: the shape list and the arc tables").replace("public import LoopEquality.CodeU\n", "public import LoopEquality.CodeU\npublic import LoopEquality.Data16\n")]
 T.append("def U18 : List ((ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ)) := [\n  " + ",\n  ".join(Q(q) for q in U) + "]")
 T.append("def Z18 : Finset (Finset (ℤ × ℤ)) := (U18.map toSet).toFinset")
 T.append("def u18ok (q : (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ)) : Bool :=\n  dist4B q && decide (GoodPt q.1) && decide (GoodPt q.2.1) && decide (GoodPt q.2.2.1) && decide (GoodPt q.2.2.2) &&\n    decide (nrm (toSet q) = toSet q)")
@@ -87,7 +89,7 @@ for (x, y) in PAT:
     for n, Ln in ((6, [2, 4]), (8, [2, 4, 6])):
         alls = []
         for i in Ln:
-            N = len(F[i]); c = max(1, 138 // len(F[n - i]))
+            N = len(F[i]); c = max(1, 30 // len(F[n - i]))   # small pieces: con-ron runs many in parallel (30 Nov)
             starts = list(range(0, N, c)); names = []
             for a in starts:
                 cc = min(c, N - a); nmc = f"ch_{nm(x, y)}_{n}_{i}_{a}"; names.append(nmc); npieces += 1
@@ -107,9 +109,9 @@ for (x, y) in PAT:
 C.append("end LoopEqualityProof\n")
 open(os.path.join(OUT, "Data18C.lean"), "w").write("\n\n".join(C))
 # ---- Data18V: rows and final sums
-CH = 15
+CH = 5   # small row chunks: con-ron runs many in parallel (30 Nov)
 chunks = [U[i:i + CH] for i in range(0, len(U), CH)]
-V = [HDR("LoopEquality.Data18T", "# Length-18 data: rows of root weights and far asymmetries, and the sums")]
+V = [HDR("LoopEquality.Data18C", "# Length-18 data: rows of root weights and far asymmetries, and the sums")]
 for c, ch in enumerate(chunks):
     V.append(f"def U18c{c} : List ((ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ)) := [" + ", ".join(Q(q) for q in ch) + "]")
 V.append("theorem U18_split : U18 = " + " ++ ".join(f"U18c{c}" for c in range(len(chunks))) + " := rfl")
