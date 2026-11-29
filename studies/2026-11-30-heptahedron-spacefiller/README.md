@@ -68,3 +68,4 @@ Gabbrielli-Jiao-Torquato 2012; plus the earlier list (Conway-Torquato 2006, Grun
 None states the three-corner cut for a general tetrahedron or the Cleo-Icos case. Framing for #122: credited regular case
 (Conway-Torquato); "every tetrahedron, by an affine map" stated as a corollary "not found stated" (no novelty claim);
 DICTO's Cleo-Icos instance with its exact tiling and renders.
+DICTO 30 Nov: the tetrahedron itself 'was well known in classical times' (the icosahedron as 20 pyramids from its centre). Naming for #122: Cleo-Icos (DICTO's name) = the classical centre-to-face pyramid of the icosahedron, stated at first use; what may not have been scoped is its three-corner cut filling space.
