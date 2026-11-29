@@ -22,5 +22,9 @@ group exactly into such pieces on a periodic block of side 4 (32 pieces, exact c
 PRIOR ART (open): Goldberg, On the space-filling heptahedra, Geom. Dedicata 7 (1978) 175-184, doi 10.1007/BF00181630: not freely
 available (Internet Archive: no copy; scholar.archive.org behind a browser check); DICTO to borrow/copy. Also Goldberg 1976
 (10.1007/BF00150781), 1977 (10.1007/BF00181585). Until read: no claim of novelty.
+Sources checked (30 Nov): Cromwell, Polyhedra (CUP 1997, archive.org polyhedra0000crom, read by DICTO, search "Goldberg"): Goldberg only
+in Ch. 6 (his tristable deltahedra, Fig. 6.3, with Wunderlich's and Mason's models), nothing on space-filling heptahedra. Still to
+try: Springer's preview of Goldberg 1978; Grunbaum and Shephard, Tilings with congruent tiles, Bull. AMS 3 (1980) 951-973 (free on
+the AMS site in a browser).
 
 Figure: figures/heptahedron-spacefiller.png (scripts/render.py): (a) the piece, (b) 32 pieces pulled apart, (c) assembled.
