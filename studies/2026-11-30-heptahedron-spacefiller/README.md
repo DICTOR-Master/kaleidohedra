@@ -186,3 +186,13 @@ construction. Angles agree: half tetrahedral + half octahedral dihedral = 90 deg
 honeycomb of icosahedra, and their angle (half of arccos(-sqrt5/3)) is independent of pi and the T/O angles, so at any edge
 the I angles must pair among I pieces (base + cut = 180 deg); mixed I tilings not excluded, none constructed. Open: replace the
 scaled stars by heptahedra (pit filling as in the shells) to get T + O heptahedra only.
+REVERSE BRIDGE (30 Nov, DICTO 'break down golden Penrose or other aperiodic tiles into heptahedra to make the bridge go the other
+way'; argument from the Lean M1 coordinates, exact). In u, v, w the regular DICTO Heptahedron is half the cube [0,4]^3 cut by
+u+v+w <= 6, and it is also the corner tetrahedron u, v, w >= 0, u+v+w <= 6 (legs 6) with its three far corners cut at 1/3. Every
+parallelepiped is an affine image of the cube, so EVERY parallelepiped, cut through its centre by the plane parallel to the three
+vertices next to a corner, splits into two congruent halves (point reflection), each a tetrahedron (that corner's three edges
+extended to 1.5 times) with three corners cut at 1/3: a DICTO-type heptahedron. Applied to the two golden rhombohedra
+(Ammann-Kramer-Neri 3D Penrose tiling, cut along their three-fold axis): every 3D Penrose tiling becomes a tiling by two
+heptahedron shapes (half prolate, half oblate). Honest scope: aperiodicity needs the matching rules (the half-pieces alone can
+also tile periodically, as every such heptahedron does). To render and to check the literature (rhombohedra cut by central
+hexagonal planes).
