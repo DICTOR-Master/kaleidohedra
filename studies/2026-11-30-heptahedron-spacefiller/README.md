@@ -206,3 +206,11 @@ NON-PERIODICALLY (the tiling has icosahedral order, no translation symmetry). Ho
 these pieces non-periodic) needs matching rules, as for the rhombohedra themselves; each piece alone can also tile periodically.
 Figures: golden-heptahedra.png (each piece in its rhombohedron and in its tetrahedron), penrose-heptahedra.png (243 pieces).
 Credit: the icosahedral tiling and its rhombohedra (Ammann; Kramer-Neri 1984; Levine-Steinhardt; de Bruijn's method).
+APERIODIC MONOTILE QUESTION (30 Nov, DICTO "wondering whether there is the possibility of the monotile that can tile space
+aperiodically hiding in here"). IMPOSSIBLE (proved, exact scope): no unmodified three-corner-cut tetrahedron is an aperiodic
+monotile: each is an affine half-cube and tiles periodically (Lean M1 + affine map). POSSIBLE / OPEN: a keyed or decorated heptahedron
+forcing ICOSAHEDRAL order. Blocker: matching rules for the two-piece set first (half-prolate, half-oblate; Ammann-type decorations
+carried to the halves), then whether one keyed piece can play both roles. Prior art (one web search, 30 Nov): 3D strongly aperiodic
+monotile claimed Sept 2026, "Chair44" (Tsiokos, arXiv 2609.19214: a seven-cube chair with square-pyramid features, tilings with
+finite symmetry groups), matching rules follow-up arXiv 2609.23783; weakly aperiodic: Schmitt-Conway-Danzer biprism (screw axis),
+3D Socolar-Taylor. Not checked by us; an icosahedral-order monotile would be a different kind (theirs is cubic-based). AIM 3 (one piece).
