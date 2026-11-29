@@ -47,3 +47,17 @@ result for space-fillers is a different Debrunner 1980 paper (Zerlegungsgleichhe
 35 (1980), to be opened before citing).
 
 Figure: figures/heptahedron-spacefiller.png (scripts/render.py): (a) the piece, (b) 32 pieces pulled apart, (c) assembled.
+
+CLEO-ICOS VERSION (DICTO 30 Nov "is it possible that a heptahedron based on cleo icosa could also fill space"; "its a
+longer one that can fill the icosahedron with 20"): the Cleo-Icos (#29) = the pyramid from the centre of an icosahedron of
+edge 1 to a face (face edge 1, edges from the centre = circumradius sin(2pi/5); 20 fill the icosahedron). Its three face
+corners cut at one third (parallel to the opposite faces), centre corner kept: a heptahedron (3 triangles, 3 pentagons,
+1 hexagon) of volume phi^2 at scale 3, with the Cleo-Icos's three mirror planes. IT FILLS SPACE: the affine map sending the
+regular tetrahedron (0,0,0),(3,3,0),(3,0,3),(0,3,3) to the Cleo-Icos (centre, face corners) at scale 3 carries the exactly
+checked tiling of tiling_exact.py (translations and point reflections) to a tiling by this piece and its point reflection,
+which is congruent to it by a rotation (mirror symmetry). In general every tetrahedron gives such a filling (affine image);
+Dehn: cutting corners parallel to the opposite faces at fractions c1..ck leaves (1 - sum c) times the tetrahedron's Dehn
+invariant, zero iff sum c = 1 (Cleo-Icos: centre edges at 72 deg = 2pi/5 drop out; face edges at half the icosahedron's
+dihedral angle). Figure: figures/cleo-icos-heptahedron.png (scripts/render_cleo.py; panel (a) the piece inside its
+Cleo-Icos as glass). The general affine statement is likely known (it follows at once from Conway-Torquato's case): no
+novelty claim before a check.
