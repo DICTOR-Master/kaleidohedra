@@ -1,5 +1,16 @@
 # The three-corner-cut tetrahedron fills space (30 Nov 2026)
 
+KNOWN (found 30 Nov after DICTO's question on the pyrochlore link): J. H. Conway and S. Torquato, Packing, tiling, and covering with
+tetrahedra, PNAS 103 (2006) 10612-10617 (open: PMC1502280), Covering Problem section: the truncated tetrahedra of the primitive
+Welsh tessellation are tetrahedra of edge 3e with small tetrahedra of edge e removed, volume 23v; "the object of volume 24v
+obtained by replacing just one of them exactly tiles space" = this shape (one small tetrahedron put back; 24v = 8 here). Stated in
+one sentence there, no figure, name or proof; used for their covering density 9/8. FULL CREDIT to Conway and Torquato. Also:
+Gabbrielli, Jiao, Torquato, PRE 86 (2012) 041141: the quarter-cubic honeycomb = the cristobalite (crs) tiling; Conway-Torquato
+truncated-tetrahedron packing density 23/24, each truncated tetrahedron with its tetrahedral hole.
+OURS (as far as these sources show): the exact check and renders; the Dehn-invariant ratio theorem (c = e/k forced for k cut
+corners, so e/3 is the only possibility for three); the k = 2, 3, 4 family all filling space; the pyrochlore reading (checked:
+every vertex in exactly two small tetrahedra, scripts in study); the 'only from tetrahedra' answer to Aristotle (#122).
+
 DICTO's shape (from his search conversation, 30 Nov; DICTO "no this is it i believe"): a regular tetrahedron of edge 3 with three of
 its four corners cut at depth 1 (cut tetrahedra of edge 1): a heptahedron with 3 triangles, 3 pentagons, 1 hexagon, 10 vertices,
 15 edges; equivalently the uniform truncated tetrahedron with one small tetrahedron put back.
@@ -21,7 +32,7 @@ group exactly into such pieces on a periodic block of side 4 (32 pieces, exact c
 
 PRIOR ART (open): Goldberg, On the space-filling heptahedra, Geom. Dedicata 7 (1978) 175-184, doi 10.1007/BF00181630: not freely
 available (Internet Archive: no copy; scholar.archive.org behind a browser check); DICTO to borrow/copy. Also Goldberg 1976
-(10.1007/BF00150781), 1977 (10.1007/BF00181585). Until read: no claim of novelty.
+(10.1007/BF00150781), 1977 (10.1007/BF00181585). Until read: no claim of novelty. (Superseded: the shape is in Conway-Torquato 2006, see top.)
 Sources checked (30 Nov): Cromwell, Polyhedra (CUP 1997, archive.org polyhedra0000crom, read by DICTO, search "Goldberg"): Goldberg only
 in Ch. 6 (his tristable deltahedra, Fig. 6.3, with Wunderlich's and Mason's models), nothing on space-filling heptahedra. MathWorld Heptahedron and Space-Filling Polyhedron pages (read by DICTO 30 Nov): no
 space-filling heptahedra; Goldberg mentioned for his hexahedra only (so the search conversation's "16 of 34 heptahedron types" is
