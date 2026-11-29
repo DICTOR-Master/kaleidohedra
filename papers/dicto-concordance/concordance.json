@@ -6485,6 +6485,11 @@
     "study": "studies/2026-11-27-protocol-vacuus-solids (protocol.py, rt_dehn_exact.py)",
     "goes_to": "Vacuus-Solids paper (Section 8 or 10, near misses / open questions); space-filling test of the RT member",
     "status": "exact"
+   },
+   {
+    "result": "Three-corner-cut tetrahedron (edge e, cuts e/3; 3 triangles, 3 pentagons, 1 hexagon) fills space with congruent copies, half turned by a half-turn (exact: quarter-cubic honeycomb with each small tetrahedron glued to one truncated tetrahedron); the Dehn invariant (6e - 6kc) (x) arccos(1/3) forces c = e/k for k cut corners, so e/3 is the only possible ratio. Prior art open: Goldberg 1978 (space-filling heptahedra) not yet read.",
+    "study": "2026-11-30-heptahedron-spacefiller",
+    "goes_to": "to be chosen by DICTO (new short note, or #122 Aristotle next version)"
    }
   ]
  },

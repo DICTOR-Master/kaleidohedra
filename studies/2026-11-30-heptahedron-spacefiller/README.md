@@ -1,0 +1,23 @@
+# The three-corner-cut tetrahedron fills space (30 Nov 2026)
+
+DICTO's shape (from his search conversation, 30 Nov; DICTO "no this is it i believe"): a regular tetrahedron of edge 3 with three of
+its four corners cut at depth 1 (cut tetrahedra of edge 1): a heptahedron with 3 triangles, 3 pentagons, 1 hexagon, 10 vertices,
+15 edges; equivalently the uniform truncated tetrahedron with one small tetrahedron put back.
+
+RESULT (exact, scripts/tiling_exact.py, data/tiling_exact.out, FINAL ok): it fills space. Copies of H on the fcc lattice of cube
+side 4 and copies of its point reflection through (2,2,2) (= H turned by a half-turn, since H has mirror planes) on the same
+lattice: volume 8 each, two per fcc cell of volume 16; each piece separated by a face plane from all 340 neighbours checked.
+This is the quarter-cubic honeycomb (truncated tetrahedra + tetrahedra, 1:1) with each small tetrahedron glued to one truncated
+tetrahedron (a translation-invariant matching). Control: the truncated tetrahedron alone fails the volume test (23/3).
+
+WHY ONE THIRD (Dehn invariant, by hand, to be written out in the paper): cutting regular tetrahedra of edge c from k corners of a
+regular tetrahedron of edge e gives Dehn invariant (6e - 6kc) (x) arccos(1/3); arccos(1/3)/pi is irrational, so it vanishes only at
+c = e/k. Space-fillers have Dehn invariant 0 (Debrunner 1980, to be opened), so k = 3 forces c = e/3, the shape here. k = 4 gives
+e/4 = the truncated tetrahedron of Damasceno et al. (reported in DICTO's search conversation; source to be opened). k = 2 (c = e/2):
+LEAD, not tested.
+
+PRIOR ART (open): Goldberg, On the space-filling heptahedra, Geom. Dedicata 7 (1978) 175-184, doi 10.1007/BF00181630: not freely
+available (Internet Archive: no copy; scholar.archive.org behind a browser check); DICTO to borrow/copy. Also Goldberg 1976
+(10.1007/BF00150781), 1977 (10.1007/BF00181585). Until read: no claim of novelty.
+
+Figure: figures/heptahedron-spacefiller.png (scripts/render.py): (a) the piece, (b) 32 pieces pulled apart, (c) assembled.
