@@ -70,3 +70,12 @@ None states the three-corner cut for a general tetrahedron or the Cleo-Icos case
 DICTO's Cleo-Icos instance with its exact tiling and renders.
 DICTO 30 Nov: the tetrahedron itself 'was well known in classical times' (the icosahedron as 20 pyramids from its centre). Naming for #122: Cleo-Icos (DICTO's name) = the classical centre-to-face pyramid of the icosahedron, stated at first use; what may not have been scoped is its three-corner cut filling space.
 DICTO 30 Nov: 'it is the tetrahedron of aristotles time' — restated to him: the near-regular tetrahedron (face edge 1, centre edges 0.951) that 20 of fill the icosahedron, the near miss behind Aristotle's claim (20 REGULAR tetrahedra round a point almost close up: Conway-Torquato 2006, Lagarias-Zong 2012); its three-corner cut fills space. Story for #122 next version (Aristotle paper). CONFIRMED by DICTO 30 Nov ("yes").
+SOURCE (opened 30 Nov, library copy Lagarias-Zong-2012-Mysteries-packing-regular-tetrahedra.pdf, Notices AMS 59 (2012)
+1540-1549, p. 1541): Thomas Bradwardine (c. 1290-1349), Geometria Speculativa, "stated that there are differing opinions
+whether the assertion of Averroes that twelve tetrahedra fill space is correct, that others assert that twenty regular
+tetrahedra (locally) fill space. He observed that a regular icosahedron can be subdivided around its centroid into twenty
+congruent tetrahedra. But he could not decide if the tetrahedra in this subdivision were regular tetrahedra." These twenty
+are the Cleo-Icos. Lagarias-Zong (Fig. 5 and text): twenty regular tetrahedra can touch at a point without overlap, with small
+gaps (the centroid-vertex distance is shorter than the edge). For #122: Bradwardine's tetrahedron, three corners cut at a
+third, fills space. Conway-Torquato 2006 also give "Twenty regular tetrahedra about a shared vertex. The gaps amount to 1.54
+steradians" (read 30 Nov).
