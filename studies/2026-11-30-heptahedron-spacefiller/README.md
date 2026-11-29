@@ -79,3 +79,4 @@ are the Cleo-Icos. Lagarias-Zong (Fig. 5 and text): twenty regular tetrahedra ca
 gaps (the centroid-vertex distance is shorter than the edge). For #122: Bradwardine's tetrahedron, three corners cut at a
 third, fills space. Conway-Torquato 2006 also give "Twenty regular tetrahedra about a shared vertex. The gaps amount to 1.54
 steradians" (read 30 Nov).
+DICTO's READING (30 Nov, his words tidied): 'a possible reading of that is that Bradwardine perhaps was wondering whether in Aristotle's time Cleo-Icos were thought of as regular tetrahedra.' For #122: present as DICTO's reading, next to the source's own words; the source says only that others asserted twenty regular tetrahedra fill space locally and that Bradwardine could not decide whether the icosahedron's twenty were regular.
