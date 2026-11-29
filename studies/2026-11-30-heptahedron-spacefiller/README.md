@@ -13,8 +13,11 @@ tetrahedron (a translation-invariant matching). Control: the truncated tetrahedr
 WHY ONE THIRD (Dehn invariant, by hand, to be written out in the paper): cutting regular tetrahedra of edge c from k corners of a
 regular tetrahedron of edge e gives Dehn invariant (6e - 6kc) (x) arccos(1/3); arccos(1/3)/pi is irrational, so it vanishes only at
 c = e/k. Space-fillers have Dehn invariant 0 (Debrunner 1980, to be opened), so k = 3 forces c = e/3, the shape here. k = 4 gives
-e/4 = the truncated tetrahedron of Damasceno et al. (reported in DICTO's search conversation; source to be opened). k = 2 (c = e/2):
-LEAD, not tested.
+e/4 = the truncated tetrahedron of Damasceno et al. (reported in DICTO's search conversation; source to be opened).
+k = 2 (c = e/2), TESTED (scripts/k2_cover.py, data/k2_cover.out): the piece is the octahedron of the octahedron-tetrahedron honeycomb
+with two corner tetrahedra on faces meeting at one vertex, a hexahedron (2 rhombi, 2 trapezoids, 2 triangles); the honeycomb's cells
+group exactly into such pieces on a periodic block of side 4 (32 pieces, exact cover), so it fills space. Very likely known
+(simple grouping of a classical honeycomb; Goldberg 1977 hexahedra to check). So k = 2, 3, 4 all fill space at c = e/k.
 
 PRIOR ART (open): Goldberg, On the space-filling heptahedra, Geom. Dedicata 7 (1978) 175-184, doi 10.1007/BF00181630: not freely
 available (Internet Archive: no copy; scholar.archive.org behind a browser check); DICTO to borrow/copy. Also Goldberg 1976
