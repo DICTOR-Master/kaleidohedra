@@ -100,3 +100,13 @@ evidence about Goldberg's list ("Graph A" as defined does not fit our 3 triangle
 tetrahedra (regular; Cleo-Icos) do not fill space alone (Dehn invariant not zero), and the three cuts are what cancel it;
 our exact check rules out voids (volume + pairwise disjointness). The regular case remains Conway-Torquato's.
 DICTO 30 Nov (his idea, open): twenty heptahedra round the icosahedron centre = truncated icosahedron with 12 shallow pentagonal pits; 'maybe some combination of outward pentagonal pyramids and excavated might combine'. First facts (icosahedron edge 3): bump (outer cap) height 0.5257, pit depth 0.4253 = R/(3 sqrt5); ratio sqrt5 - 1, so a bump does not fit a pit; D(bump)+D(pit) = D(double pyramid) = (5/3) D(Cleo-Icos), not zero. Open: is any mix (a bumps, b pits) of Dehn invariant zero beyond the plain pitted solid (exact Dehn computation, cheap) and does any such body tile.
+BUMPS AND PITS, Dehn (30 Nov, DICTO "cleo-icos bumps and pits dehn next"). Body = 20 heptahedra round the centre; at each of the
+12 vertices one of: pit (nothing added), flat (inner pyramid filled: truncated-icosahedron vertex), full (inner + outer: the
+icosahedron's tip). A cap without its pit filled would seal a void, so these are the only solid choices. Icosahedron edge 3,
+all edge lengths rational where the angle is not a rational multiple of pi; delta = icosahedron dihedral (138.19 deg),
+theta = hexagon-pentagon dihedral of the truncated icosahedron (142.62 deg). Exactly: D(full vertex) = 5 corners = (5/3) D(Cleo-
+Icos) = 1 (x) 7.5 delta; D(flat) = D(truncated icosahedron)/12 = 1 (x) (5 theta + 2.5 delta). So with a flat and b full vertices:
+D = 1 (x) (5a theta + (2.5a + 7.5b) delta). Zero iff 5a theta + (2.5a+7.5b) delta is a rational multiple of pi. PSLQ (80 digits):
+no integer relation among theta, delta, pi with coefficients up to 10^8 (numerical, NOT a proof). So, on that evidence, only the
+all-pits body (a = b = 0) has Dehn invariant zero; every mix of pits with flat or full vertices does not, and cannot tile.
+Exact step still open: Q-independence of theta, delta, pi (delta/pi irrational is classical).
