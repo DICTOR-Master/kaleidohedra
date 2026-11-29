@@ -23,7 +23,9 @@ PRIOR ART (open): Goldberg, On the space-filling heptahedra, Geom. Dedicata 7 (1
 available (Internet Archive: no copy; scholar.archive.org behind a browser check); DICTO to borrow/copy. Also Goldberg 1976
 (10.1007/BF00150781), 1977 (10.1007/BF00181585). Until read: no claim of novelty.
 Sources checked (30 Nov): Cromwell, Polyhedra (CUP 1997, archive.org polyhedra0000crom, read by DICTO, search "Goldberg"): Goldberg only
-in Ch. 6 (his tristable deltahedra, Fig. 6.3, with Wunderlich's and Mason's models), nothing on space-filling heptahedra. Still to
+in Ch. 6 (his tristable deltahedra, Fig. 6.3, with Wunderlich's and Mason's models), nothing on space-filling heptahedra. MathWorld Heptahedron and Space-Filling Polyhedron pages (read by DICTO 30 Nov): no
+space-filling heptahedra; Goldberg mentioned for his hexahedra only (so the search conversation's "16 of 34 heptahedron types" is
+NOT confirmed from MathWorld; source unknown, not to be quoted). Still to
 try: Springer's preview of Goldberg 1978; Grunbaum and Shephard, Tilings with congruent tiles, Bull. AMS 3 (1980) 951-973 (free on
 the AMS site in a browser).
 
