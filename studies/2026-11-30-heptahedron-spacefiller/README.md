@@ -61,3 +61,10 @@ invariant, zero iff sum c = 1 (Cleo-Icos: centre edges at 72 deg = 2pi/5 drop ou
 dihedral angle). Figure: figures/cleo-icos-heptahedron.png (scripts/render_cleo.py; panel (a) the piece inside its
 Cleo-Icos as glass). The general affine statement is likely known (it follows at once from Conway-Torquato's case): no
 novelty claim before a check.
+DICTO 30 Nov: "It is a slightly unusual modern tetrahedron so may not have been scoped." Sources checked for the general
+affine statement and the Cleo-Icos case (30 Nov, one web search): arXiv 2312.01654 (tetrahedra tiling problem: Hill family,
+a new family, <= 40 sporadic tetrahedra); MathWorld Space-Filling Tetrahedron (Sommerville 1922, four tetrahedra; Edmonds);
+Gabbrielli-Jiao-Torquato 2012; plus the earlier list (Conway-Torquato 2006, Grunbaum-Shephard 1980, MathWorld, Cromwell).
+None states the three-corner cut for a general tetrahedron or the Cleo-Icos case. Framing for #122: credited regular case
+(Conway-Torquato); "every tetrahedron, by an affine map" stated as a corollary "not found stated" (no novelty claim);
+DICTO's Cleo-Icos instance with its exact tiling and renders.
