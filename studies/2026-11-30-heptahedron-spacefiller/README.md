@@ -93,3 +93,9 @@ of space-filling heptahedra, 6 vertices, 11 edges, 7 faces (6 triangles, 1 trape
 10-II; the 6-X hexahedron. NOT on the page: the integer coordinates, "list of 56", any link to truncated tetrahedra, and
 section 3 of the notes (where the two errors are). So the 7-XXIV facts are faithful; the truncated-tetrahedron framing and
 section 3 are the distorted part.
+30 Nov: DICTO's second notes (sources/goldberg-graph-A-novelty-check-AI-unverified.md; AI-generated, his own header flags
+the wrong face count, the self-contradicting Sommerville list, and uncited catalog claims). Read in full. Not usable as
+evidence about Goldberg's list ("Graph A" as defined does not fit our 3 triangles + 3 pentagons + 1 hexagon; "Types
+7-XLIX to 7-LII" and the "two recipes" are uncited). Usable only as a criterion we already meet by proof: our parent
+tetrahedra (regular; Cleo-Icos) do not fill space alone (Dehn invariant not zero), and the three cuts are what cancel it;
+our exact check rules out voids (volume + pairwise disjointness). The regular case remains Conway-Torquato's.
