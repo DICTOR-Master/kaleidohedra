@@ -80,3 +80,10 @@ gaps (the centroid-vertex distance is shorter than the edge). For #122: Bradward
 third, fills space. Conway-Torquato 2006 also give "Twenty regular tetrahedra about a shared vertex. The gaps amount to 1.54
 steradians" (read 30 Nov).
 DICTO's READING (30 Nov, his words tidied): 'a possible reading of that is that Bradwardine perhaps was wondering whether in Aristotle's time Cleo-Icos were thought of as regular tetrahedra.' For #122: present as DICTO's reading, next to the source's own words; the source says only that others asserted twenty regular tetrahedra fill space locally and that Bradwardine could not decide whether the icosahedron's twenty were regular.
+30 Nov: DICTO's notes goldberg-7-XXIV.md (copy: sources/goldberg-7-XXIV-AI-summary-unverified.md; its own header: an
+AI-generated summary, not verified against Goldberg 1978). Read in full. It describes Goldberg's Type 7-XXIV as 6 triangles +
+1 trapezoid, 6 vertices, 11 edges (half of the ten-of-diamonds decahedron): NOT our shape (3 triangles, 3 pentagons, 1
+hexagon; 10 vertices, 15 edges). Its section 3 has two errors we can show: a three-corner cut gives 3 triangles (not 4),
+3 pentagons and 1 hexagon; and "such heptahedra only fill space when derived from Sommerville or Hill tetrahedra" is
+contradicted by Conway-Torquato 2006 and our exact check (regular tetrahedron), and by the affine argument (every
+tetrahedron). So it does not settle whether Goldberg's list contains our shape; Goldberg 1978 stays unread.
