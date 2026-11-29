@@ -152,3 +152,10 @@ TWO SHELLS (30 Nov, DICTO 'one more level of shell render of platonic solids'; s
 THREE SHELLS (30 Nov, DICTO 'They are exactly their core shapes - one more shell/hull please'; layer2.py depth 3 FINAL ok for all five; figures/three-shells-platonic.png). Shells = 1, 3, 6, 10 x body (triangular numbers); totals 1, 4, 10, 20 x body (tetrahedral numbers): D 60/180/360/600, I 20/60/120/200, C 24/72/144/240, T 4/12/24/40, O 8/24/48/80. No overlaps anywhere. DICTO's observation: the clusters keep their core shapes (to check exactly: hull of n shells = core shape scaled). Tetrahedral totals suggest each cluster is a growing scaled copy (volume ~ n^3). OEIS: the shell counts are body x triangular numbers (likely not new); check the exact claim first.
 NAME (DICTO 30 Nov): 'These are literally the DICTO Heptahedrons!' — the five pieces (D, I = Cleo-Icos, C, T, O).
 NAME corrected (DICTO 30 Nov): 'DICTO Heptahedra' (singular DICTO Heptahedron).
+LEAN PLAN, PILOT 1 (30 Nov, DICTO "start now in small ways on compute machines"; scripts/lean_pilot_labels.py, FINAL ok).
+Method for M1 (the regular DICTO Heptahedron piece tiles R^3): every face of both pieces (H0 and its point reflection HI0)
+has normal (+-1,+-1,+-1), and the piece containing a point is a function of the four slab labels floor(f_i/2),
+f = (x+y+z, x-y-z, -x+y-z, -x-y+z): 4000 random points, 0 uncovered, 0 in two pieces, 0 label clashes (388 labels).
+So in Lean: piece = halfspace intersection with these forms (Challenge, geometric); proof = cover + disjoint interiors via the
+integer labels (periodic mod the fcc lattice -> a finite table, decide +kernel). Next (M1 step 2): the label table mod the
+lattice and its exact check in Python, then the Lean skeleton in its own new module (ls first, no clobber).
