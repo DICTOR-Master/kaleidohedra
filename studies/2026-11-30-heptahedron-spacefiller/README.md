@@ -197,3 +197,12 @@ heptahedron shapes (half prolate, half oblate). Honest scope: aperiodicity needs
 also tile periodically, as every such heptahedron does). To render and to check the literature (rhombohedra cut by central
 hexagonal planes).
 GOLDEN RHOMBOHEDRA RENDER (30 Nov; scripts/render_golden.py FINAL ok: prolate (cos +1/sqrt5) and oblate (cos -1/sqrt5), each half 10 vertices, equal half volumes; figures/golden-rhombohedra-halves.png). First render; Tuesday: add the whole rhombohedron as glass and a patch of 3D Penrose tiling cut into halves.
+HEPTAHEDRA TILING APERIODICALLY (30 Nov, DICTO "so we have heptahedra that can tile aperiodically, not make aperiodic tiles periodic
+again"). scripts/penrose_hepta.py (FINAL ok): an icosahedral (3D Penrose, Ammann-Kramer-Neri) tiling by cut-and-project from
+Z^6 (de Bruijn / Kramer-Neri dual method; generic offset); 643 prolate + 398 oblate golden rhombohedra (ratio 1.616, near phi);
+each cut through its centre into two congruent heptahedra (3 triangles, 3 pentagons, 1 hexagon); no overlaps (LP) and a ball of
+radius 4 covered exactly once (1559/1559 sample points). So two heptahedron shapes (half-prolate, half-oblate) tile space
+NON-PERIODICALLY (the tiling has icosahedral order, no translation symmetry). Honest scope: forcing aperiodicity (every tiling by
+these pieces non-periodic) needs matching rules, as for the rhombohedra themselves; each piece alone can also tile periodically.
+Figures: golden-heptahedra.png (each piece in its rhombohedron and in its tetrahedron), penrose-heptahedra.png (243 pieces).
+Credit: the icosahedral tiling and its rhombohedra (Ammann; Kramer-Neri 1984; Levine-Steinhardt; de Bruijn's method).
