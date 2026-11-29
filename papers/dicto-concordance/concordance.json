@@ -6487,7 +6487,7 @@
     "status": "exact"
    },
    {
-    "result": "Three-corner-cut tetrahedron (edge e, cuts e/3) fills space: KNOWN, Conway & Torquato PNAS 103 (2006) 10612 ('the object of volume 24v obtained by replacing just one of them exactly tiles space'), full credit. Ours: exact check and renders; Dehn invariant (6e - 6kc) (x) arccos(1/3) forces c = e/k (k cut corners); k = 2, 3, 4 all fill space; pyrochlore reading (each pyrochlore tetrahedron fused with one cage); the 'only from tetrahedra' answer to Aristotle.",
+    "result": "Three-corner-cut tetrahedron (edge e, cuts e/3) fills space: KNOWN, Conway & Torquato PNAS 103 (2006) 10612 ('the object of volume 24v obtained by replacing just one of them exactly tiles space'), full credit. Ours: exact check and renders; Dehn invariant (6e - 6kc) (x) arccos(1/3) forces c = e/k (k cut corners); k = 2, 3, 4 all fill space; pyrochlore reading (each pyrochlore tetrahedron fused with one cage); the 'only from tetrahedra' answer to Aristotle. Cleo-Icos case (DICTO 30 Nov): the classical centre pyramid of the icosahedron (the near-regular tetrahedron of the twenty-round-a-point near miss behind Aristotle's claim), three face corners cut at 1/3, fills space (affine image); the general 'every tetrahedron' step not found stated (no novelty claim).",
     "study": "2026-11-30-heptahedron-spacefiller",
     "goes_to": "#122 next version (DICTO 30 Nov)"
    },
