@@ -636,3 +636,4 @@ Running: job l18-entry-check (full preflight with the 29-theorem entry, negative
 30 Nov: ACCEPTANCE (4 cores, 16 GB cap): three kernels accept 29 theorems (con-ron peak 12.1 GB, comparator 3768 s); control law18 42->41 rejected ('Const does not match'). PUSHED (DICTO 'push ok if complete'): public main = fbd82e8 (full fbd82e8c3b172f14490fc6b8024c6dbd5c86ba51).
 30 Nov: DICTO submitted fbd82e8 to Palomar (29 theorems).
 30 Nov: Palomar: fbd82e8 mechanically verified (DICTO); editorial report awaited.
+30 Nov: Palomar review of fbd82e8 asked: note 'polygons' not 'loops'; proof account to cover length 18. Fixed: README step 9 + certificates (c906e31, README only). Pushed public main = c906e31826bd291082e8edb1abcb59f0ce88a0da.
