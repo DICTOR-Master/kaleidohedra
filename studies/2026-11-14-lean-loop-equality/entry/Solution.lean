@@ -773,4 +773,27 @@ theorem polysThrough_finite (σ : ℤ → ZMod 3) (v : Atom) (l : ℕ) : (polysT
   rw [polysThrough_eq_proof]
   exact LoopEqualityProof.polys_finite σ v l
 
+/-- The c/h letter of bilayer `j` as a number: `1` for h (the bilayers below and above have the same position),
+`0` for c. -/
+def hLetter (σ : ℤ → ZMod 3) (j : ℤ) : ℤ := if σ (j - 1) = σ (j + 1) then 1 else 0
+
+/-- #102's law term at length 18 for the site `v`: for the lower atom of bilayer `j`,
+`12 h_{j-2} + 30 h_{j-1} + 42 h_j + 24 h_{j+1}`; for the upper atom the mirror image. -/
+def law18 (σ : ℤ → ZMod 3) (v : Atom) : ℤ :=
+  if v.2.2 = 0 then 12 * hLetter σ (v.1 - 2) + 30 * hLetter σ (v.1 - 1) + 42 * hLetter σ v.1 + 24 * hLetter σ (v.1 + 1)
+  else 12 * hLetter σ (v.1 + 2) + 30 * hLetter σ (v.1 + 1) + 42 * hLetter σ v.1 + 24 * hLetter σ (v.1 - 1)
+
+/-- **Theorem 5 (b) of #102 at length 18.** At every site `v` of every stacking, the number of polygons of length 18
+through `v` is diamond's number minus #102's law term: for the lower atom of bilayer `j`,
+`p₁₈(v) = p₁₈(diamond) - 12 h_{j-2} - 30 h_{j-1} - 42 h_j - 24 h_{j+1}`, and the mirror image for the upper atom. -/
+theorem theorem5b_18 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {v : Atom} (hv : IsSite σ v) :
+    ((polysThrough σ v 18).ncard : ℤ) = (polysThrough diamond (0, (0, 0), 0) 18).ncard - law18 σ v := by
+  rw [polysThrough_eq_proof, polysThrough_eq_proof]
+  have hL : ∀ j, hLetter σ j = LoopEqualityProof.hexI σ j := by
+    intro j; unfold hLetter LoopEqualityProof.hexI LoopEqualityProof.IsHex; split_ifs <;> simp_all
+  have e : law18 σ v = LoopEqualityProof.Phi σ v := by
+    unfold law18 LoopEqualityProof.Phi; simp only [hL]
+  rw [e]
+  exact LoopEqualityProof.theorem5b_18 hσ hv
+
 end DictoLoopEquality

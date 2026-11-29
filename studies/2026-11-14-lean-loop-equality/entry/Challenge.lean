@@ -82,6 +82,10 @@ zeta function.
   every site of every stacking the polygons through the site of each length up
   to 17 are as many as at diamond's site; `polysThrough_finite`: these polygons
   are finitely many.
+* `theorem5b_18`: Theorem 5 (b) of #102 at length 18. At every site of every
+  stacking the polygons of length 18 through the site are diamond's number minus
+  #102's law term `law18` (coefficients 12, 30, 42, 24 on the c/h letters of the
+  four bilayers around the site).
 -/
 
 namespace DictoLoopEquality
@@ -614,6 +618,23 @@ theorem theorem5a_upto17 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {v : Atom} 
 /-- **Finitely many polygons.** For every stacking, site and length, the polygons through the site with `l` edges are
 finitely many, so the counts in `theoremB`, `theoremB_symmetric` and Theorem 5 (a) are counts of finite sets. -/
 theorem polysThrough_finite (σ : ℤ → ZMod 3) (v : Atom) (l : ℕ) : (polysThrough σ v l).Finite := by
+  sorry
+
+/-- The c/h letter of bilayer `j` as a number: `1` for h (the bilayers below and above have the same position),
+`0` for c. -/
+def hLetter (σ : ℤ → ZMod 3) (j : ℤ) : ℤ := if σ (j - 1) = σ (j + 1) then 1 else 0
+
+/-- #102's law term at length 18 for the site `v`: for the lower atom of bilayer `j`,
+`12 h_{j-2} + 30 h_{j-1} + 42 h_j + 24 h_{j+1}`; for the upper atom the mirror image. -/
+def law18 (σ : ℤ → ZMod 3) (v : Atom) : ℤ :=
+  if v.2.2 = 0 then 12 * hLetter σ (v.1 - 2) + 30 * hLetter σ (v.1 - 1) + 42 * hLetter σ v.1 + 24 * hLetter σ (v.1 + 1)
+  else 12 * hLetter σ (v.1 + 2) + 30 * hLetter σ (v.1 + 1) + 42 * hLetter σ v.1 + 24 * hLetter σ (v.1 - 1)
+
+/-- **Theorem 5 (b) of #102 at length 18.** At every site `v` of every stacking, the number of polygons of length 18
+through `v` is diamond's number minus #102's law term: for the lower atom of bilayer `j`,
+`p₁₈(v) = p₁₈(diamond) - 12 h_{j-2} - 30 h_{j-1} - 42 h_j - 24 h_{j+1}`, and the mirror image for the upper atom. -/
+theorem theorem5b_18 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {v : Atom} (hv : IsSite σ v) :
+    ((polysThrough σ v 18).ncard : ℤ) = (polysThrough diamond (0, (0, 0), 0) 18).ncard - law18 σ v := by
   sorry
 
 end DictoLoopEquality

@@ -52,6 +52,11 @@ them. Then:
   At every site of every stacking the polygons through the site with l ≤ 17 edges
   are as many as at diamond's site, length by length; they are finitely many
   (`polysThrough_finite`).
+* **Theorem 5 (b) of #102 at length 18** (`theorem5b_18`). At every site of every
+  stacking the polygons of length 18 through the site are diamond's number minus
+  #102's law term `law18`: for the lower atom of bilayer j,
+  `12 h_{j-2} + 30 h_{j-1} + 42 h_j + 24 h_{j+1}` (h = 1 for the letter h), and the
+  mirror image for the upper atom.
 
 The non-backtracking loops are the rooted cycles counted by the Ihara zeta
 function. For finite or periodic graphs, loop counts are usually reached through
@@ -61,7 +66,7 @@ and the count is proved at every single site, not on average.
 ## Files
 
 - `Challenge.lean`: the statement surface (definitions and statements, every
-  proof `sorry`), 28 compared theorems; read this first.
+  proof `sorry`), 29 compared theorems; read this first.
 - `Solution.lean`: the same definitions and statements with proofs. Each proof
   transfers a theorem of the proof library (namespace `LoopEqualityProof`, whose
   definitions are copies of the Challenge's) by definitional unfolding, with
@@ -71,11 +76,14 @@ and the count is proved at every single site, not on average.
   ClosedWalks, LocalFormula, Explicit, Fibonacci, Axioms; for Corollary A: Twist,
   Surgery, Polygons, TheoremA, CorollaryA1, Relabel, FlipRuns, Locality, Assembly,
   Finiteness, EverySite, Witness; for Theorem B: Linkage, Product, Degree, Parts,
-  Transfer, Counting, TheoremB, Pairings, BSym; for Theorem 5 (a): Split, MinRoot,
+  Transfer, Counting, TheoremB, Pairings, BSym; for Theorem 5 (b) at 18: ArcTable,
+  FlipChange, Eighteen, Mt18, ShapeVal18, LetterLocal18, Complete18, CandTable,
+  Prep18, Val18, Check18, CheckU, Cand2, CodeU, Data18T, Data18C, Data18V,
+  Law18a–Law18e; for Theorem 5 (a): Split, MinRoot,
   Pairing14, Fourteen, FourPoint, Meet, Path, Enum, PathPairs, ArcCounts,
   Matching, Mt, Regroup, Sixteen, Weighted, ShapeVal, ArcLen, Height,
   LetterLocal, Complete16, Final16, Split16, Data16, Law16).
-- `comparator.json`: the 28 compared theorems and the permitted axioms.
+- `comparator.json`: the 29 compared theorems and the permitted axioms.
 - `formalization.yaml`: metadata (v0.4).
 
 ## Proof account
@@ -188,7 +196,7 @@ outside `Challenge.lean`; `#print axioms` gives only `propext`,
 the cut-and-project = substitution identity of the Fibonacci word at every
 position (classical, Morse–Hedlund 1940, Lothaire 2002); #102 Corollaries 1–3
 and Lemma 2 (c); Theorem A for four or more crossings (its symmetric cases),
-Theorem 5 (b), the laws at lengths 18 and 20; equality of the vertical and slanted bond walk counts (not
+Theorem 5 (b) at length 20; equality of the vertical and slanted bond walk counts (not
 needed).
 
 ## Literature and novelty

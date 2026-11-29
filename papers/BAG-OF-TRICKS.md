@@ -49,3 +49,14 @@ computational time and energy". Build one fundamental sector of a symmetric cons
 (found as the orthogonal maps permuting the corners); control ONCE that the copied whole equals a direct full build (or that the copies
 tile exactly); afterwards measure on the sector only and multiply by orbit sizes. First use: studies/2026-11-27-protocol-vacuus-solids
 (scripts/protocol.py sym_group, sector vs direct walls for the eleven special Vacuus-Solids).
+
+## Kernel computation at scale (Loop Equality, Theorem 5 (b) at 18; 30 Nov 2026)
+- Enumerate once, read many times: build each table of arcs from the origin once per letter pattern, check it with one
+  `decide +kernel` against the enumerator, and read every other start point by translation (a proved lemma), instead of
+  re-enumerating per query. Far checks: ~100 s -> ~2 s at length 16.
+- Find meetings from the common element, not by trying every shift: two arcs meet after a shift only if an atom of one
+  equals a shifted atom of the other, which fixes the shift. Completeness check: 59 min / 18 GB -> 11 min / 6 GB.
+- Compare sets as integers: sort the point codes and pack them into one integer; set membership becomes an integer lookup
+  in a list (proof: sorting is a permutation, packing is injective on the range).
+- Module-system trap: `decide +kernel` cannot unfold imported definitions that are not exported; use own definitions for
+  anything the kernel must evaluate, and test evaluation inside a `module` file, not a plain file.

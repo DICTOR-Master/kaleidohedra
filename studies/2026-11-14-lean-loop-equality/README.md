@@ -619,3 +619,16 @@ minRoot_zero, or zero), T18 (shift window radius 16), sum18_regroup. Next: shape
 30 Nov: CandTable.lean (headEndZ, headPosZ, candZ from the key tables; candQuadsN_sub: every candQuadsN candidate is in candZ); full build, standard axioms.
 30 Nov: l18/law18_terms.py (job l18-law-terms, output l18/law18_terms.out): the Lean pipeline's own definitions (candidate classes, shapeValRS (6,8)+(8,6), flip_change sign) give exactly #102's Theorem 5 (b) change at 18 for all 4 x 4 letter patterns and 7 root-side kinds (112 cases): 42 (lower, bilayer 0), 24 (lower, -1), 30 (upper, -1), 12 (upper, -2), 0 otherwise, times the change of h0; 131 shape classes per far pattern. FINAL ok. Next: Data18 (kernel data through the tables) and Law18 (assembly and induction over flips).
 30 Nov: Prep18.lean (ext_congr: ext from far atoms reads only far letters; arcList_congr; sum_range_eqG, meetCountL_eqG, wRootL_eqG: full sums = sums over even lengths [2,4] / [2,4,6]). Data18 pilot (l18/pilot18.py): table checks ~3 s (483 paths at length 6), one value < 0.3 s, one completeness slice 32 s and ~14 GB: completeness must be split per start point.
+30 Nov: THEOREM 5 (b) AT LENGTH 18 PROVED IN LEAN (law18 branch; library commit 5ff62e4 full build, standard axioms; entry
+commit with theorem5b_18 as the 29th compared theorem). Chain: flip_change -> sumWc_18_iff (Eighteen) -> sum18_regroup ->
+G18_complete (Complete18, CandTable, Cand2, CodeU) -> shape_sum18 (ShapeVal18) -> shapeVal18_eq (Val18, tables) ->
+Data18 kernel sums (all 80 = #102's law, cross-checked in l18/law18_terms.py) -> sumG18_val (Law18c) -> flip18 (Law18d) ->
+F18 = p18 + Phi invariant under every flip (and mirror, shift, relabel) -> corollaryF18 -> theorem5b_18 (Law18e):
+p18(v) = p18(diamond) - Phi(v), Phi = 12 h_{j-2} + 30 h_{j-1} + 42 h_j + 24 h_{j+1} (lower atom; mirror for upper).
+Data18 build: Data18T 93 s / 4.0 GB, Data18C 684 s / 6.0 GB, Data18V 639 s / 5.1 GB.
+Methods (also in BAG-OF-TRICKS): (1) arc tables checked once per letter pattern, read by translation (ArcTable); (2) meeting
+pairs from common atoms instead of trying every shift (Cand2: 59 min / 18 GB -> 11 min / 6 GB); (3) four-point classes as
+one integer code via insertion sort, so the class test is an integer lookup (CodeU); (4) LESSON: in Lean's module system
+`decide +kernel` cannot unfold imported definitions whose bodies are not exported (Mathlib's List.insertionSort,
+List.mergeSort): evaluated code must use our own definitions (isort); test kernel evaluation inside a `module` file.
+Running: job l18-entry-check (full preflight with the 29-theorem entry, negative control 42 -> 41).

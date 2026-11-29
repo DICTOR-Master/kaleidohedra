@@ -22,9 +22,11 @@ project:
     Corollary A, with locality), and Theorem B, the flip formula, in counting
     form and in the form of #102's formula; and Theorem 5 (a) of #102 to length
     17: at every site of every stacking the polygons through the site of each
-    length up to 17 are as many as at diamond's site, and finitely many. This
-    formalises Theorem 1, Corollary A, Theorem B and Theorem 5 (a) of DICTO's
-    paper #102.
+    length up to 17 are as many as at diamond's site, and finitely many; and
+    Theorem 5 (b) of #102 at length 18: the polygons of length 18 through a site
+    are diamond's number minus #102's law term 12, 30, 42, 24 on the c/h letters
+    of the four bilayers around the site. This formalises Theorem 1, Corollary A,
+    Theorem B, Theorem 5 (a) and Theorem 5 (b) at length 18 of DICTO's paper #102.
   authors:
     - "DICTO"
   license: "Apache-2.0"
@@ -45,7 +47,8 @@ sources:
     relationship: "formalizes"
     note: >-
       Theorem 1 (the Loop Equality), its explicit count and listed values, and
-      the closed-walk Proposition are formalised. Corollary A, Theorem B and Theorem 5 (a) for l <= 17 are
+      the closed-walk Proposition are formalised. Corollary A, Theorem B, Theorem 5 (a) for l <= 17 and
+      Theorem 5 (b) at l = 18 are
       in Version 6 of the paper (doi:10.5281/zenodo.24241321, section 5). The conjecture is from
       DICTO's paper #74 (doi:10.5281/zenodo.23730421).
     license: "CC-BY-SA-4.0"
@@ -179,9 +182,10 @@ status:
     Corollary A of #102 (every stacking, every site, profile by profile, with
     finiteness and a witness); Theorem B of #102 in counting form and in the
     form of its formula; Theorem 5 (a) of #102 for l <= 17, with finiteness of
-    all polygons through a site.
-    Not formalised: Theorem 5 (b) of #102 (the laws at lengths 18 and 20) and
-    diamond's polygon numbers themselves; the identity of loopCount with #102's Ihara-Bass series for
+    all polygons through a site; Theorem 5 (b) of #102 at l = 18, relative to
+    diamond (the change from diamond's number, at every site of every stacking).
+    Not formalised: Theorem 5 (b) of #102 at length 20 and diamond's polygon
+    numbers themselves (349236 at length 18 is Guttmann and Jensen's count); the identity of loopCount with #102's Ihara-Bass series for
     all m (checked for m <= 12); Bala's identity between the chain form and
     Domb's closed form for all n (checked for n < 10); the equality of the
     cut-and-project and substitution forms of the Fibonacci word at every
