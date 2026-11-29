@@ -165,3 +165,12 @@ on a plane f_i = even constant; (B) a label cell is non-empty iff a+b+c+d in {-3
 (12 in H0-copies, 12 in HI0-copies). Hence the tiling: disjoint interiors, closures cover R^3. NEGATIVE CONTROL (all four corners
 cut, the uniform truncated tetrahedron): FINAL FAIL as required. This finite table is the Lean certificate: next the Lean
 skeleton (new module; Challenge: piece as 7 halfspaces, statement "the copies tile R^3"; Solution: labels + decide +kernel).
+LEAN M1 DONE (30 Nov; project ~/lean/dicto-heptahedra on the build host, commit 6e64587; mirror lean/Regular.lean).
+KEY FACT (found writing it): in u = -x+y+z, v = x-y+z, w = x+y-z the regular DICTO Heptahedron is the cube 0 <= u,v,w <= 4 cut
+by u+v+w <= 6: HALF A CUBE CUT THROUGH ITS CENTRE BY THE HEXAGONAL PLANE (3 triangles at the far corners, 3 pentagons, 1 hexagon);
+its point reflection is the other half; the fcc lattice becomes 4Z^3. So every DICTO Heptahedron is an affine image of half a
+cube (all tetrahedra are affine images of each other). Lean: H0, HI0 as seven half-spaces; HI0_eq_reflect; cover (every point in a
+translate of H0 or HI0 by fcc); disjoint (interiors of different pieces disjoint); fcc_u, eq_of_window. Axioms: propext,
+Classical.choice, Quot.sound only; no sorry, no native_decide. NEGATIVE CONTROL: H0 with f1 <= 5 instead of 6: cover fails to
+compile (errors). Check the half-cube description against the literature before any claim (it may be how Conway-Torquato's
+piece is usually seen). Next: M2 affine (any tetrahedron), M3 the five, Palomar entry layout (Challenge/Solution/comparator).
