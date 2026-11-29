@@ -159,3 +159,9 @@ f = (x+y+z, x-y-z, -x+y-z, -x-y+z): 4000 random points, 0 uncovered, 0 in two pi
 So in Lean: piece = halfspace intersection with these forms (Challenge, geometric); proof = cover + disjoint interiors via the
 integer labels (periodic mod the fcc lattice -> a finite table, decide +kernel). Next (M1 step 2): the label table mod the
 lattice and its exact check in Python, then the Lean skeleton in its own new module (ls first, no clobber).
+LEAN M1 STEP 2 (30 Nov; scripts/lean_table_exact.py, FINAL ok; integers and fractions only). (A) every face of H0 and HI0 lies
+on a plane f_i = even constant; (B) a label cell is non-empty iff a+b+c+d in {-3,-2,-1}; (C) fcc translations shift labels by
+(2,0,0,-2), (2,0,-2,0), (2,-2,0,0), so 24 label classes (b,c,d in {0,1}); (D) each of the 24 cells lies in exactly one piece
+(12 in H0-copies, 12 in HI0-copies). Hence the tiling: disjoint interiors, closures cover R^3. NEGATIVE CONTROL (all four corners
+cut, the uniform truncated tetrahedron): FINAL FAIL as required. This finite table is the Lean certificate: next the Lean
+skeleton (new module; Challenge: piece as 7 halfspaces, statement "the copies tile R^3"; Solution: labels + decide +kernel).
