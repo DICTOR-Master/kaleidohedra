@@ -175,3 +175,14 @@ Classical.choice, Quot.sound only; no sorry, no native_decide. NEGATIVE CONTROL:
 compile (errors). Check the half-cube description against the literature before any claim (it may be how Conway-Torquato's
 piece is usually seen). Next: M2 affine (any tetrahedron), M3 the five, Palomar entry layout (Challenge/Solution/comparator).
 FACES MEETING (30 Nov, DICTO 'could any sides of the five heptahedra meet with each other'; scripts/face_match.py): all five solids at edge 3: 17 distinct face shapes; only ONE shared between different pieces: the regular hexagon of side 1 (outer face) of the T, O and I heptahedra. So T, O, I pieces can meet hexagon to hexagon (cf. the cantic cubic honeycomb of truncated tetrahedra, truncated octahedra and cuboctahedra). With each solid scaled freely, more matches may exist (similar faces): open. Whether mixed assemblies tile: open (dihedral angles to check).
+MIXED T + O (30 Nov, DICTO 'investigate immediately and cheaply'; argument, no compute). Take the classical tetrahedral-
+octahedral honeycomb (edge 3); cut every cell into its centre pyramids (4 per tetrahedron = T-pyramids, 8 per octahedron =
+O-pyramids); cut each pyramid's three outer corners at 1/3. Every point lies in one pyramid, and there either in its DICTO
+Heptahedron or in one corner; the corners at a honeycomb vertex X together are X + (star(X) - X)/3, a one-third copy of the
+union of the pyramids containing X (24 T- and 24 O-pyramids: a cuboctahedron of edge 1 dented by the scaled pyramids missing X).
+So: a TILING of space by T-heptahedra, O-heptahedra and these scaled stars, in which T and O heptahedra meet hexagon to hexagon
+(the tetrahedron and octahedron sharing a face: both pyramids on it have that face cut at its corners as outer face). Exact by
+construction. Angles agree: half tetrahedral + half octahedral dihedral = 90 deg (70.53 + 109.47 = 180). I-heptahedra: no
+honeycomb of icosahedra, and their angle (half of arccos(-sqrt5/3)) is independent of pi and the T/O angles, so at any edge
+the I angles must pair among I pieces (base + cut = 180 deg); mixed I tilings not excluded, none constructed. Open: replace the
+scaled stars by heptahedra (pit filling as in the shells) to get T + O heptahedra only.
