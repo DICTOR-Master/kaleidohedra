@@ -87,3 +87,9 @@ hexagon; 10 vertices, 15 edges). Its section 3 has two errors we can show: a thr
 3 pentagons and 1 hexagon; and "such heptahedra only fill space when derived from Sommerville or Hill tetrahedra" is
 contradicted by Conway-Torquato 2006 and our exact check (regular tetrahedron), and by the affine argument (every
 tetrahedron). So it does not settle whether Goldberg's list contains our shape; Goldberg 1978 stays unread.
+Checked against Wikipedia "Ten-of-diamonds decahedron" (read 30 Nov, revision of 22 June 2026): CONFIRMED there: Goldberg
+1978 (Geom. Dedicata 7(2) 175-184) names the half-model "triply truncated quadrilateral prism", type 7-XXIV, 24th in his list
+of space-filling heptahedra, 6 vertices, 11 edges, 7 faces (6 triangles, 1 trapezoid); the decahedron is Goldberg 1982's
+10-II; the 6-X hexahedron. NOT on the page: the integer coordinates, "list of 56", any link to truncated tetrahedra, and
+section 3 of the notes (where the two errors are). So the 7-XXIV facts are faithful; the truncated-tetrahedron framing and
+section 3 are the distorted part.
