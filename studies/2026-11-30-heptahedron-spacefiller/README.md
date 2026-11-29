@@ -128,3 +128,14 @@ The Mackay growth is the nearest idea (icosahedral shells from near-regular tetr
 Goldberg 1978, crystallographic cluster literature (Bergman, Frank-Kasper) in depth.
 GAPS (30 Nov, DICTO 'is there empty space between the layers'; scripts/gaps80.py): yes. Over each of the 20 hexagons of the body there is an empty well, open to the outside straight above the hexagon centre (empty to distance 4 along the normal), and partly roofed: of 304 outward rays over one face, 151 pass through empty space and then hit a piece further out (the three groups at the face's corners overhang the hexagon's edges). No sealed cavity found on these rays (not a full connectivity proof). Convex hull 269.094 vs pieces 209.443 (includes outer concavities). Open: the exact shape of the well; whether one piece (heptahedron, Cleo-Icos, or a small tetrahedron) fills it.
 X-RAY (30 Nov, DICTO 'x ray or resonant, 3D wave scan'): scripts/xray80.py, figures/xray-80.png: six slices along Resonus planes (parallel to one face) through the well over a hexagon. Seen: below the face, three wedge-shaped slots between the body and the groups, opening to the outside; at the face, the hexagon ringed by the groups with the same three slots; above it a Y-shaped empty channel that narrows to a central triangle (still open at 1.30 above). The well = central triangular shaft + three side slots, all open to the outside.
+DODECAHEDRON ANALOGUE (30 Nov, DICTO "try a similar set of operations on a dodecahedron"). Piece: the centre-to-face pentagonal
+pyramid of the dodecahedron (12 fill it), each of its 5 base corners cut by a plane parallel to the plane through the centre and
+the corner's two neighbours (so each removed corner is a similar copy of t_v = (O, v, v-, v+), scale c_v). Angles (dodecahedron
+with vertices (+-1,+-1,+-1) etc.; 60 digits): base edges alpha/2 = 58.28 deg; lateral 120 deg (drops); in t_v the diagonal edge
+beta = alpha/2 + pi/4 (PSLQ relation [4,0,-4,-1]), the edges O v+- gamma = 37.76 deg. Lengths s = sqrt5 - 1, diagonal 2, R = sqrt3.
+Dehn: D(pyramid) = 5(sqrt5 - 1) (x) alpha/2; D(t_v) = 2 sqrt5 (x) alpha/2 + 2 sqrt3 (x) gamma (the rational-length parts cancel).
+Splitting R over a Q-basis containing 1, sqrt5, sqrt3: the rational component of D(cut piece) is -5 (x) alpha/2 whatever the
+c_v, and alpha/pi is irrational (classical: the dodecahedron's Dehn invariant is not zero). So this analogue NEVER has Dehn
+invariant zero and cannot tile, for any cut sizes (exact, given the one numerically found relation for beta, which is exact:
+to verify symbolically). The icosahedron case works because its pieces are tetrahedra, whose corners are similar copies.
+Next idea (open): dodecahedron pieces that are tetrahedra (its 60 or 120 tetrahedral pieces) with the same corner cut.
