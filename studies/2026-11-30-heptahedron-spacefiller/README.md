@@ -119,3 +119,10 @@ filled at once, 20 + 60 heptahedra (render figures/five-in-each-pit.png, scripts
 carries a pit (the group is the pitted body's own five-piece fan), so the growth repeats: a candidate icosahedral growth rule.
 Gaps remain between groups (seen in the render). Open: what the gaps are; whether repeating fills space or gives a
 quasicrystal-like cluster (link to the 600-cell core of 20 Cleo-Icos).
+PRIOR ART (30 Nov, two web searches; DICTO "prior art"). Not found stated: the pitted truncated icosahedron, five heptahedra
+filling each pit, the 80-piece growth. Related, credited if used: excavated dodecahedron (pentagonal pits in a dodecahedron) and
+excavated icosahedron (Wikipedia; our #123 family); Mackay icosahedron (55-atom cluster, growth continuing the fcc packing of the
+twenty strained tetrahedra of the icosahedron; Doye thesis notes, doye.chem.ox.ac.uk); hard truncated tetrahedra forming
+icosahedral twins by seeded growth (a dodecahedral super-cluster of 100 TTs; PMC9712591 / RSC Nanoscale Horiz. 2022 d1nh00599e).
+The Mackay growth is the nearest idea (icosahedral shells from near-regular tetrahedra); a direct comparison is open. Not checked:
+Goldberg 1978, crystallographic cluster literature (Bergman, Frank-Kasper) in depth.
