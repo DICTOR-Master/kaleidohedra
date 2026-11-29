@@ -638,3 +638,4 @@ Running: job l18-entry-check (full preflight with the 29-theorem entry, negative
 30 Nov: Palomar: fbd82e8 mechanically verified (DICTO); editorial report awaited.
 30 Nov: Palomar review of fbd82e8 asked: note 'polygons' not 'loops'; proof account to cover length 18. Fixed: README step 9 + certificates (c906e31, README only). Pushed public main = c906e31826bd291082e8edb1abcb59f0ce88a0da.
 30 Nov: DICTO submitted c906e31 to Palomar (verification run 46271465843).
+30 Nov: Palomar review of c906e31: no problems identified; registration offered; DICTO registering (29 theorems, Theorem 5(b) at 18).
