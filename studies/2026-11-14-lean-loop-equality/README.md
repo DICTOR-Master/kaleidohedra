@@ -607,3 +607,4 @@ Remaining for l = 18 (each a milestone): completeness pieces by tables; arcs of 
 29 Nov: decision 4 done: arc_layer8 (arcs of at most 8 edges stay in bilayers k..k+2), from path_ht; law18 branch, full build.
 29 Nov: preflight v16b on the submitted commit ff45c20, in its own copy: FINAL ok (28 theorems, standard axioms, three kernels accept).
 29 Nov: Palomar automated review of ff45c20: no problems identified (mechanical verification passed, editorial checks no blocking problem); DICTO registered the entry.
+30 Nov: alerts cleared for this study's jobs (palomar-loop v2-v13 comparators and negative controls, preflight-full, lean-pilot-m0/-10, l18-prof16/-split16: all recorded above; v13-comparator = the 54 GB OOM, superseded by the split Data16; preflight-v16 = stopped by me, rerun as v16b, FINAL ok).
