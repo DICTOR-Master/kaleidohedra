@@ -110,3 +110,12 @@ D = 1 (x) (5a theta + (2.5a + 7.5b) delta). Zero iff 5a theta + (2.5a+7.5b) delt
 no integer relation among theta, delta, pi with coefficients up to 10^8 (numerical, NOT a proof). So, on that evidence, only the
 all-pits body (a = b = 0) has Dehn invariant zero; every mix of pits with flat or full vertices does not, and cannot tile.
 Exact step still open: Q-independence of theta, delta, pi (delta/pi irrational is classical).
+FIVE IN EACH PIT (30 Nov, DICTO "how groups of five heptahedra sunk into those pits would look"). Fact (scripts/sink5.py, LP +
+hull volumes, FINAL ok): the pit at vertex V is the translate by (2/3)V of the tip at the centre of the five Cleo-Icos round the
+radius OV (pit walls are parallel to the faces through O, since each corner was cut parallel to its opposite face). So the five
+heptahedra round OV, moved out by (2/3)V, fill the pit exactly with their uncut tips (pit volume 0.243920915 = filled), with no
+overlap among the five, with the pitted body, or between groups at neighbouring or next-but-one vertices: all twelve pits
+filled at once, 20 + 60 heptahedra (render figures/five-in-each-pit.png, scripts/render_sunk.py). Each group's outer face again
+carries a pit (the group is the pitted body's own five-piece fan), so the growth repeats: a candidate icosahedral growth rule.
+Gaps remain between groups (seen in the render). Open: what the gaps are; whether repeating fills space or gives a
+quasicrystal-like cluster (link to the 600-cell core of 20 Cleo-Icos).
