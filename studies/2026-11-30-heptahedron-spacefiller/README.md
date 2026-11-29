@@ -196,3 +196,4 @@ extended to 1.5 times) with three corners cut at 1/3: a DICTO-type heptahedron. 
 heptahedron shapes (half prolate, half oblate). Honest scope: aperiodicity needs the matching rules (the half-pieces alone can
 also tile periodically, as every such heptahedron does). To render and to check the literature (rhombohedra cut by central
 hexagonal planes).
+GOLDEN RHOMBOHEDRA RENDER (30 Nov; scripts/render_golden.py FINAL ok: prolate (cos +1/sqrt5) and oblate (cos -1/sqrt5), each half 10 vertices, equal half volumes; figures/golden-rhombohedra-halves.png). First render; Tuesday: add the whole rhombohedron as glass and a patch of 3D Penrose tiling cut into halves.
