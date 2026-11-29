@@ -613,3 +613,4 @@ minus the sum of the W * Af terms, any length (flip_of_sum is its zero case). Ei
 (6,8) or (8,6)), G18_translate, G18_support, term18 and sumWc_18_iff (every other term at 18 is minimal-root, killed by
 minRoot_zero, or zero), T18 (shift window radius 16), sum18_regroup. Next: shape values at 18 (wR/aF over arcs of 2+4 / 2+6, 4+4,
 6+2 edges, from the tables), letter locality for bilayers k-2..k+2, completeness by tables, then the change law per flip.
+30 Nov: Mt18.lean (Grs: four-point terms with fixed side lengths, any length; Grs_mt; G18_split) and ShapeVal18.lean (wRL, aFL, shapeValRS; sum_through_eq_weightedL for n <= 8 with window T18; shape_sum18 = (6,8) value + (8,6) value), generated from the length-16 proofs (l18/gen_sv18.py); law18 branch, full builds, standard axioms. Next: letter locality at 18, completeness at 18, kernel data, change law.
