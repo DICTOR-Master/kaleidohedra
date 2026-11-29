@@ -632,3 +632,5 @@ one integer code via insertion sort, so the class test is an integer lookup (Cod
 `decide +kernel` cannot unfold imported definitions whose bodies are not exported (Mathlib's List.insertionSort,
 List.mergeSort): evaluated code must use our own definitions (isort); test kernel evaluation inside a `module` file.
 Running: job l18-entry-check (full preflight with the 29-theorem entry, negative control 42 -> 41).
+30 Nov: l18-entry-check OOM-killed (54.2 GB peak) in the clean build: Data16, Data18T/C/V compiled in parallel. Fix: chained imports Data16 -> Data18T -> Data18C -> Data18V (gen_data18.py), entry commit on law18; rerun l18-entry-check2. Lesson: heavy kernel-data modules must be chained, or a parallel build sums their memory (Palomar's runner has 16 GB).
+30 Nov: ACCEPTANCE (4 cores, 16 GB cap): three kernels accept 29 theorems (con-ron peak 12.1 GB, comparator 3768 s); control law18 42->41 rejected ('Const does not match'). PUSHED (DICTO 'push ok if complete'): public main = fbd82e8 (full fbd82e8c3b172f14490fc6b8024c6dbd5c86ba51).
