@@ -115,6 +115,7 @@ def render(pieces, R, lim, center, glass=None):
     img = Image.fromarray((col * 255).astype(np.uint8)).resize((W1, H1), Image.LANCZOS)
     return img
 fcc = [np.array(t) for t in itertools.product(range(-8, 9, 2), repeat=3) if sum(t) % 4 == 0]
+RED = np.array([58, 112, 205]) / 255   # 1 Dec: the Cleo-Icos piece in the icosahedron blue (this script's own figure only)
 C0 = aff(np.array([[2.0, 2.0, 2.0]]))[0]
 cluster = []
 H0 = np.array([T[0]] + [2 / 3 * T[c] + 1 / 3 * T[d] for c in (1, 2, 3) for d in range(4) if d != c]); HI0 = 4 - H0

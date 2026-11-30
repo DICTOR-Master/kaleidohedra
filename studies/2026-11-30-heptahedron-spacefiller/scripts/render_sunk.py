@@ -7,6 +7,7 @@ OUT, LOGO = sys.argv[1], sys.argv[2]
 src = open(__file__.replace('render_sunk.py', 'render_cleo.py')).read()
 src = src[:src.index('fcc = ')]
 sys.argv = [sys.argv[0], OUT, LOGO]; exec(src)
+RED = np.array([58, 112, 205]) / 255   # 1 Dec: Cleo-Icos pieces in the icosahedron blue
 P = (1 + 5 ** 0.5) / 2
 I = []
 for s1 in (1, -1):
