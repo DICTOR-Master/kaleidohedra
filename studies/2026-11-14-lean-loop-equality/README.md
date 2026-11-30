@@ -639,3 +639,8 @@ Running: job l18-entry-check (full preflight with the 29-theorem entry, negative
 30 Nov: Palomar review of fbd82e8 asked: note 'polygons' not 'loops'; proof account to cover length 18. Fixed: README step 9 + certificates (c906e31, README only). Pushed public main = c906e31826bd291082e8edb1abcb59f0ce88a0da.
 30 Nov: DICTO submitted c906e31 to Palomar (verification run 46271465843).
 30 Nov: Palomar review of c906e31: no problems identified; registration offered; DICTO registering (29 theorems, Theorem 5(b) at 18).
+1 Dec: LENGTH-20 PILOT (DICTO "yes start the length 20 pilot now"): l18/law20_terms.py (output l18/law20_terms.out): the Lean
+pipeline's own definitions with side splits (6,10), (8,8), (10,6) and far classes of 6, 8 and 10 edges (536 per far pattern, window
+radius 20) give exactly #102's Theorem 5 (b) change at 20 (204, 12 lower; 114, 30 upper; 0 otherwise, times the change of h0) for all
+4 x 4 letter patterns and 7 root-side kinds: 112/112, about 4 min per far pattern. Open before Lean: the (4,12)/(12,4) terms (assumed
+zero as at 18; the 12-edge far classes alone exceed 280 s, so a job), and the data size at 20 against the 16 GB runner.
