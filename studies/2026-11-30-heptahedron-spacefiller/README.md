@@ -326,3 +326,8 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
 - DICTO: "how much space do these fill in their hull forms" (`scripts/fill_pct.py`, numerical). Every body is 8/9 of its solid (each
   corner cut removes 1/27 of a piece). Body / convex hull: D 90.063%, I 94.706%, C 93.506% (= 72/77 exactly), T 100%, O 100%;
   Catalan 89.897-94.953%; Archimedean 88.969-91.139%. Full list in the script output.
+- DICTO: "the 3-shell hulls too" (`scripts/fill_shells.py [DMAX names...]`, numerical). Build = body + shells 1..d (1+3+6+10 = 20 bodies at
+  d = 3). Fill of the convex hull at d = 0, 1, 2, 3: all 23 solids fall together, d1 76.8-78.7%, d2 70.0-70.6%, d3 65.85-66.12% (T and O
+  identical at every depth). Deeper (T, C, D): d7 58.62-58.66%. Trend towards about one half: the pieces grow as the tetrahedral numbers
+  (d+1)(d+2)(d+3)/6 bodies, the hull roughly as the solid scaled by 1 + 2d/3, ratio (1/6)(8/9)/(8/27) = 1/2. Heuristic, not proved;
+  the missing half is the triangular windows between shells.
