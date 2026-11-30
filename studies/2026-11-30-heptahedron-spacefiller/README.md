@@ -343,3 +343,11 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   Pattern (T, O; C to d2): windows take Te(d) = 1, 4, 10, 20 bodies; build + windows = 5, 14, 30, 55 bodies, the square pyramidal
   numbers: filled shell d holds (d+1)^2 bodies = triangular (d+1)(d+2)/2 grown + triangular d(d+1)/2 in the windows. Not proved.
   Open: C at d3 (a wider candidate set: other rotations of the piece?); D and I (growth module has rank 6: needs a bounded search).
+- DICTO: "try the dodecahedron and icosahedron windows too" (`scripts/fill_windows_any.py SOLID D RES combo`; grid (2 RES)^3, voxel test
+  plus an LP overlap check of every placed piece; numerical). Growth steps of D and I span a rank-6 module, so candidates come from a
+  bounded search around placed pieces. One growth step alone places nothing (D, I at d1: 0 pieces). With the sums of a piece's own
+  three steps allowed (these reach its Proposition 3 partner, the piece turned, which with it makes the rhombohedron) both fill:
+    I: d1 +1 body (nothing open inside 0.8 of the hull), d2 +4, d3 +10 (0.005% open inside 0.9);
+    D: d1 +1, d2 +4 (0.07% open inside 0.9). Control: O d2 +4 again, same as the lattice pilot. No overlaps, no LP rejections.
+  So D, I follow the same 1, 4, 10 pattern as T and O (square pyramidal totals). C at d3 still open: this coarse grid reads the cube
+  build 3.5% high (faces on grid planes), so its d3 result (+4) is not reliable; the lattice pilot gave +8 with holes.
