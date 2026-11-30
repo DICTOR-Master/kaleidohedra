@@ -367,3 +367,4 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   shell as the build grows.
 - 18 Catalan/Archimedean window fills + renders: compute job fill18. Pilot: triakis tetrahedron needs the turned pieces
   (-T; the solid is not centrally symmetric), then d2 +4 bodies, nothing open inside 0.8.
+- 1 Dec: EXACT (scripts/exact_pits.py, Q(sqrt5), separating planes verified exactly): pits and shells to 3, all five Platonic solids, 0 overlapping pairs (D: 68910 near pairs at d3), counts exact; control (move 1/2) fails with 48 overlapping pairs.
