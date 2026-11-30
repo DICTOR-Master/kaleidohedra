@@ -677,3 +677,9 @@ order), meetCountL_sym, wRootL_sym (with KeepsType: typB kept); instances isSym_
 negS tau); keepsType_rot/mir/neg. Standard axioms only. Negative control: claiming the half-turn is a symmetry from sigma to sigma
 (not to negS sigma) fails. Next (milestone 3): orbit representatives at l = 18 as the control (the reduced data must reproduce the
 registered Theorem 5 (b) at 18), then the l = 20 data and law.
+1 Dec: LENGTH 20, MILESTONE 3a (branch law20): LoopEquality/ShapeSym.lean (mirror l20/): ColSym (a column symmetry for sigma at k
+and for mirS sigma at -k, fixing the origin, keeping atom kinds); colSym_rot, colSym_mir; shapeValRS_sym: shapeValRS sigma k (0,0)
+v r s is unchanged when the four points are rotated or mirrored (v with equal coordinates mod 3, true at sites). Standard axioms.
+Negative control: centre (3, 0) instead of (0, 0) fails. The length-20 lemmas moved to namespace LoopEqualityProof.Sym20 (names
+clashed with the library when imported together). Next (3b): the class list is closed under the 12 maps; orbit representatives
+with multiplicities; kernel check at l = 18 that the reduced sums equal the registered ones.

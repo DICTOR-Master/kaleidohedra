@@ -17,7 +17,7 @@ of the negated stacking `negS σ`. Each lifts to atoms (`liftA`) and commutes wi
 With Claude (Anthropic).
 -/
 
-namespace LoopEqualityProof
+namespace LoopEqualityProof.Sym20
 
 /-- A third of a turn about the origin. -/
 def rotP (p : ℤ × ℤ) : ℤ × ℤ := (-p.1 - p.2, p.1)
@@ -147,4 +147,4 @@ theorem bond_neg {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {v w : Atom} :
     · intro h; exact absurd ((isSite_neg σ v).mp h.1) hv
     · intro h; exact absurd h.1 hv
 
-end LoopEqualityProof
+end LoopEqualityProof.Sym20

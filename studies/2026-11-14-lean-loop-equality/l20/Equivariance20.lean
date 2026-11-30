@@ -18,7 +18,7 @@ symmetries from `τ` to itself, the half-turn from `τ` to the negated stacking 
 With Claude (Anthropic).
 -/
 
-namespace LoopEqualityProof
+namespace LoopEqualityProof.Sym20
 
 /-- A symmetry of the far side of bilayer `k`, from `τ` to `τ'`, acting on planar points by `f`. -/
 structure IsSym (τ τ' : ℤ → ZMod 3) (k : ℤ) (f : ℤ × ℤ → ℤ × ℤ) (g : Atom → Atom) : Prop where
@@ -76,7 +76,7 @@ theorem isSym_neg {σ : ℤ → ZMod 3} (hσ : IsStacking σ) (k : ℤ) : IsSym 
   ⟨liftA_injective negP_injective, liftA_surjective (fun p => ⟨-p, neg_neg p⟩), fun _ => rfl, isFar_liftA negP,
     fun _ _ => bond_neg hσ⟩
 
-lemma product_map_map {α β : Type*} (M : α → β) (A B : List α) :
+lemma product_map_map20 {α β : Type*} (M : α → β) (A B : List α) :
     (A.map M).product (B.map M) = (A.product B).map (Prod.map M M) := by
   simp only [List.product, List.flatMap_map, List.map_flatMap, List.map_map]
   rfl
@@ -92,7 +92,7 @@ theorem meetCountL_sym (h : IsSym τ τ' k f g) (a b c d : ℤ × ℤ) (s : ℕ)
   refine Finset.sum_congr rfl fun i _ => ?_
   congr 1
   change (List.filter _ (List.product _ _)).length = (List.filter _ (List.product _ _)).length
-  rw [(((arcList_perm h a b i).product (arcList_perm h c d (s - i))).filter _).length_eq, product_map_map,
+  rw [(((arcList_perm h a b i).product (arcList_perm h c d (s - i))).filter _).length_eq, product_map_map20,
     List.filter_map, List.length_map]
   congr 2; funext x; simp [Function.comp, Prod.map, disjB_map h.inj]
 
@@ -105,7 +105,7 @@ theorem wRootL_sym (h : IsSym τ τ' k f g) (ht : KeepsType g) (a b c d : ℤ ×
   unfold wRootL
   refine Finset.sum_congr rfl fun i _ => ?_
   change (List.map _ (List.filter _ (List.product _ _))).sum = (List.map _ (List.filter _ (List.product _ _))).sum
-  rw [((((arcList_perm h a b i).product (arcList_perm h c d (s - i))).filter _).map _).sum_eq, product_map_map,
+  rw [((((arcList_perm h a b i).product (arcList_perm h c d (s - i))).filter _).map _).sum_eq, product_map_map20,
     List.filter_map, List.map_map]
   congr 1
   rw [show (fun x : List Atom × List Atom => (disjB x.1 x.2)) ∘ Prod.map (List.map g) (List.map g) =
@@ -130,4 +130,4 @@ lemma keepsType_neg : KeepsType (liftA negP) := by
   rw [Bool.eq_iff_iff]; simp only [Bool.and_eq_true, beq_iff_eq]
   constructor <;> rintro ⟨⟨⟨h1, h2⟩, h3⟩, h4⟩ <;> exact ⟨⟨⟨h1, h2⟩, by omega⟩, by omega⟩
 
-end LoopEqualityProof
+end LoopEqualityProof.Sym20
