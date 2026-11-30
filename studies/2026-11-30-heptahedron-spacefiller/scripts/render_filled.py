@@ -7,7 +7,7 @@ src = open(__file__.replace('render_filled.py', 'render_cleo.py')).read(); src =
 sys.argv = [sys.argv[0], OUT, '/tmp/dicto-logo.png']; exec(src)
 d = pickle.load(open(DUMPF, 'rb'))
 EC = {'dodecahedron': (138, 92, 196), 'icosahedron': (58, 112, 205), 'cube': (72, 142, 72), 'tetrahedron': (205, 62, 40), 'octahedron': (232, 200, 82)}
-base = np.array(EC[nm]) / 255; grey = np.array([0.80, 0.80, 0.80])
+base = np.array(EC[nm]) / 255 if nm in EC else np.array([0.42, 0.47, 0.55]); grey = np.array([0.80, 0.80, 0.80])
 B = [(g, base) for g in d['build']]; F = [(g, grey) for g in d['fill']]
 lim = np.linalg.norm(np.vstack([g for g, _ in B + F]), axis=1).max() * 1.04
 V = view(np.array([0.45, -1.0, 0.6]))

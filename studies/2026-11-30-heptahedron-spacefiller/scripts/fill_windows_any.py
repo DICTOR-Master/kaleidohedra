@@ -8,7 +8,16 @@ import sys, numpy as np
 from scipy.spatial import ConvexHull
 NM, D = sys.argv[1], int(sys.argv[2]); RES = int(sys.argv[3]) if len(sys.argv) > 3 else 40
 exec(open('layer2.py').read().split('def spawn')[0].replace('DEPTH = int(sys.argv[1]); ', ''))
-tets = [np.array(T, float) for T in solids()[NM]]; NB = len(tets)
+PLAT = solids()
+if NM in PLAT: tets = PLAT[NM]
+else:                                                   # Catalan (7) and Archimedean (11): pieces as in shells_any.py
+    _a = sys.argv; sys.argv = ['x', '0']; _s = open('shells_any.py').read(); exec(_s[:_s.index('D = int(sys.argv[1])')]); sys.argv = _a
+    tets = cat_tets(NM) if NM in [k.split(' (')[0] for k in ARCH] else arch_tets(NM)
+tets = [np.array(T, float) for T in tets]; NB = len(tets)
+import os
+if os.environ.get('INV'):                               # also the pieces turned through the centre (-T: a rotated copy of the same piece)
+    have_k = {tuple(np.round(np.sort(cut(list(T)), 0).ravel(), 6)) for T in tets}
+    tets = tets + [-T for T in tets if tuple(np.round(np.sort(cut(list(-T)), 0).ravel(), 6)) not in have_k]
 gens = np.unique(np.round([2 / 3 * (T[m] - T[0]) for T in tets for m in (1, 2, 3)], 9), axis=0); gens = np.r_[gens, -gens]
 import itertools
 COMBO = len(sys.argv) > 4 and sys.argv[4] == 'combo'   # also sums c1 g1 + c2 g2 + c3 g3 (c in -1, 0, 1) of a placed piece's own steps,

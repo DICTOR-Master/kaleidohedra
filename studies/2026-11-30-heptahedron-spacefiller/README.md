@@ -360,3 +360,10 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   pieces (grey) | cut-away (far half). CORRECTION to the fill percentages above: the window pieces fill the windows but their kept
   corners stick out past the build hull (by 1/9 of its inradius for I, C, T, O; 14.3% for D). The ~98% figures were coverage of the OLD
   build hull. The filled build fills its OWN convex hull: D 71.75% (d2), I 81.95%, C 77.36%, T 84.11%, O 84.11% (d3). Numerical.
+- DICTO: "do the spikes interfere with the next layer or do they fill around" (`scripts/spikes_next.py`, exact-in-floats LP overlap).
+  Window pieces of shell d against the new pieces of shell d+1: no clash for any of the five (T, O, C, I: d2 -> d3; D: d1 -> d2;
+  deepest overlap <= 3e-9, i.e. touching only). Every window piece of d is again a window piece at d+1 (16/16 T, 32/32 O, 96/96 C,
+  80/80 I, 60/60 D): the spikes fit around the next shell, and the fill only adds, never moves. So window filling can run shell by
+  shell as the build grows.
+- 18 Catalan/Archimedean window fills + renders: compute job fill18. Pilot: triakis tetrahedron needs the turned pieces
+  (-T; the solid is not centrally symmetric), then d2 +4 bodies, nothing open inside 0.8.
