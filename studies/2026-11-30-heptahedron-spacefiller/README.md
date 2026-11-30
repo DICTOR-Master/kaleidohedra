@@ -226,3 +226,14 @@ PR open, ~3000 lines of tiling code unsubmitted); an equilateral-triangle tiling
 Our niche: 3D (and 4D) polyhedral tilings with exact proofs (DICTO Heptahedra M1, M2a; Dehn Canon; 600-cell work). Not verified
 beyond search; to check Mathlib's tiling definitions before writing our own (reuse, do not duplicate). Community rule stands: no
 AI-drafted text to Lean community venues.
+HULLS, TWO PIECES (30 Nov, DICTO "start with hulls idea"; scripts/hulls_pairs.py FINAL ok). Each DICTO Heptahedron is exactly half
+of the parallelepiped on (2/3)(X_i - O) (Lean M2a), so piece + point reflection = a parallelepiped hull (space-filling). The hulls:
+  O: a CUBE (edges equal, 90 deg): the octahedron's DICTO Heptahedron is half a cube.
+  I: the PROLATE GOLDEN RHOMBOHEDRON (equal edges, 63.435 deg = arccos(1/sqrt5); exact: centre-to-vertex vectors of an icosahedron
+     face): THE CLEO-ICOS DICTO HEPTAHEDRON IS HALF OF THE 3D PENROSE PROLATE TILE. The gold pieces of penrose-heptahedra.png are
+     Cleo-Icos heptahedra (edge of the rhombohedron = (2/3) R of the icosahedron).
+  T: the rhombohedron with 109.471 deg (the body-centred-cubic primitive cell).
+  C: parallelepiped, edges 1, sqrt3, sqrt3 (cube edge 3 units scaled), angles 54.74, 54.74, 70.53 deg.
+  D: parallelepiped, edges 1.3764, 1.7321, 1.7321, angles 37.38, 37.38, 41.81 deg.
+The oblate golden half (116.565 deg) = the same cut of the tetrahedron on the centre and three icosahedron vertices pairwise
+non-adjacent (a face of the great icosahedron): a second icosahedral piece, partner of the Cleo-Icos.
