@@ -238,7 +238,7 @@ okD = (len(events) == len(need_set) and all(e['one_floor_swap'] for e in events)
        and {tuple(e['gained'][0]) for e in events} == need_set and {tuple(e['lost'][0]) for e in events} == lose_set)
 pr(f'(D) exactly the {len(need_set)} needed neighbour changes, one swap per event:', okD)
 json.dump(dict(core=CORE, die=DIE, rho=RHO, scale=str(scale), sigma=[int(x) for x in sig], events=events, A=[okA, okAend], C=okC, D=okD, det=okdet),
-          open(os.path.join(HERE, f'../data/exact_{"rev_" if SWAP else ""}{CORE}_{DIE}_rho{RHO}.json'), 'w'))
+          open(os.path.join(HERE, f'../data/exact_{"rev_" if SWAP else ""}{os.path.splitext(os.path.basename(CORE.replace("FILE:", "")))[0]}_{DIE}_rho{RHO}.json'), 'w'))
 good = okA and okAend and okC and okD and okdet and all(e['state_ok'] for e in events)
 pr('RESULT:', (f"DICTO's Hollow-straw transformation die {DIE} -> {CORE} (reverse) is EXACT (both solids' planes rounded to 1e-9)" if SWAP else f"DICTO's Hollow-straw transformation {CORE} -> die {DIE} is EXACT (core planes rounded to 1e-9; die with its 15-digit depth stand-ins)") if good else 'NOT certified: see above')
 pr('FINAL ok' if good else 'FINAL FAIL')

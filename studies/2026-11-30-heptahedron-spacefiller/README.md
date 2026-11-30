@@ -287,3 +287,4 @@ dodecahedron = body + all cut corners, so plug at corner X = the corners cut at 
 per hull face): 12 face-centre plugs of volume 0.150751 (the whole corner union, inside the hull) and 20 vertex plugs of 0.149071
 (trimmed); body + plugs = hull exactly (43.416408 + 4.790441 = 48.206849), no overlap. Body + plugs = a solid with a flat face
 under every hull face, for the straws. hs_general.py / hs_exact.py: CORE=FILE:<planes.json> option added (existing names unchanged).
+DICTO 30 Nov: plugs 'could cap an adjacent face too' — option: extend each plug into a thin cap over its whole hull face (the 12 face-direction hull faces are mostly the pieces' flat hexagons with the pit at the centre), so each straw starts from one complete face. Decide after the hull -> Kuo #90 pilot (job hsx-dodeca-hull).
