@@ -277,3 +277,13 @@ DICTO 30 Nov: the shell renders 'look just like my sculptures made of bottle cap
 DICTO 30 Nov: 'I would construct these as shells, not solid' — sculpture = a single shell of the growth, hollow inside.
 SINGLE SHELL (30 Nov, for the site; scripts/render_single_shell.py, figures/single-shell.png): the icosahedron family's shell 3 alone (200 pieces), whole and cut open. CORRECTION: a single shell is NOT closed: it has small triangular windows right through it (the gaps x-rayed earlier); only the next shell covers them. Said wrongly in chat on 30 Nov ('each shell is a complete closed layer').
 D to shell 7 (job FINAL ok): 180, 360, 600, 900, 1260, 1680, 2160 = (n+1)(n+2)/2 x 60, no overlaps, hulls keep the core's directions; all five solids hold to 7 shells. Render figures/shells-4-dodecahedron.png (1260 pieces).
+DODECAHEDRON HULL -> AEQUI PILOT (30 Nov, DICTO "start a pilot for the dodecahedron: a suitable Aequus or Goldberg to match one of
+its hulls and gaps"; scripts/dodeca_match_pilot.py, dodeca_hull_planes.py). The hull of the dodecahedron cluster (0..3 shells) has
+32 faces: 12 facing the dodecahedron's faces + 20 facing its vertices = the face directions of C60 (Goldberg GP(1,1)). 14 Aequi
+have 32 faces, among them Kuo #90 (the C60 <-> Kuo #90 hollow-straw pair, proved exact for the canonical C60). CORRECTION: the
+hulls are not exact scaled copies (depth ratio 0.868 at 0 shells, 0.818 at 3); only the face directions are kept.
+PLUGS (DICTO "we need plugs in the hull holes for the straws to attach to"; scripts/plugs.py FINAL ok): the hull lies inside the
+dodecahedron = body + all cut corners, so plug at corner X = the corners cut at X, trimmed by the hull. 32 plugs (one per pit and
+per hull face): 12 face-centre plugs of volume 0.150751 (the whole corner union, inside the hull) and 20 vertex plugs of 0.149071
+(trimmed); body + plugs = hull exactly (43.416408 + 4.790441 = 48.206849), no overlap. Body + plugs = a solid with a flat face
+under every hull face, for the straws. hs_general.py / hs_exact.py: CORE=FILE:<planes.json> option added (existing names unchanged).

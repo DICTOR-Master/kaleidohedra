@@ -23,6 +23,8 @@ def pr(*a): print(*a, flush=True)
 CORE = os.environ.get('CORE', 'GPc_1_1'); DICE = [int(x) for x in os.environ.get('DICE', '1').split(',')]
 RHO = [float(x) for x in os.environ.get('RHO', '0.5,0.7,0.9').split(',')]; NG = int(os.environ.get('NG', 300)); NST = int(os.environ.get('NST', 200))
 def core_planes(name):
+    if name.startswith('FILE:'):                               # 30 Nov: planes a (a.x = 1) from a json list, e.g. a DICTO Heptahedra hull
+        return np.array(json.load(open(name[5:])), float)
     if name == 'C116':
         d = json.load(open(os.path.join(ST, '2026-11-24-aequi-vacuus-scutoids/data/c116/pairing.json'))); P = np.array(d['P']); out = []
         for f in d['faces']:
