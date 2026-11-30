@@ -5,6 +5,7 @@
 import sys, itertools, numpy as np
 from scipy.spatial import ConvexHull
 from scipy.optimize import linprog
+exec(open('axis_corner.py').read())   # 1 Dec fix (Fable review): cut every tile at its three-fold corner
 P = (1 + 5 ** 0.5) / 2
 def zono_tiles(vs, h):
     vs = [np.array(v, float) for v in vs]; n = len(vs); L = [np.append(v, hh) for v, hh in zip(vs, h)]; out = []
@@ -14,7 +15,7 @@ def zono_tiles(vs, h):
         out.append((off, [vs[i], vs[j], vs[k]]))
     return out
 def halves(o, E):
-    A = np.array(E).T
+    o, E = axis_corner(o, E); A = np.array(E).T
     H = [o + A @ np.array(p, float) for p in itertools.product((0, 1), repeat=3) if sum(p) <= 1]
     H += [o + A @ ((np.array(p) + np.array(q)) / 2) for p in itertools.product((0, 1), repeat=3) for q in itertools.product((0, 1), repeat=3)
           if sum(p) == 1 and sum(q) == 2 and sum(abs(a - b) for a, b in zip(p, q)) == 1]
@@ -52,7 +53,8 @@ for name, vs in cases.items():
             sgn = np.sign((E[0] @ E[1]) * (E[0] @ E[2]) * (E[1] @ E[2]))
             key = 'prolate' if abs(np.linalg.det(np.array(E))) > 0.6 * np.linalg.norm(E[0]) ** 3 else 'oblate'
         kinds[key] = kinds.get(key, 0) + 1
-    print(f"{name}: {len(tiles)} parallelepipeds {kinds} -> {len(pieces)} heptahedra; volume {vp:.6f} = zonohedron {vz:.6f}; overlap {worst:.1e}")
+    shp = {kept_key(*axis_corner(o, E)) for o, E in tiles}
+    print(f"{name}: {len(tiles)} parallelepipeds {kinds}, {len(shp)} heptahedron shapes -> {len(pieces)} heptahedra; volume {vp:.6f} = zonohedron {vz:.6f}; overlap {worst:.1e}")
     store[name] = (pieces, tiles)
 np.save('/tmp/zono_names.npy', np.array(list(store)))
 for k, (name, (pieces, tiles)) in enumerate(store.items()):
