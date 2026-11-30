@@ -656,3 +656,12 @@ pieces) to stay under the 16 GB runner, as Data18C was. The binding risk is the 
 the comparator took 63 min; if that scales with the data (x 7-9), length 20 does not fit 16 GB whatever the split. Next: measure
 how con-ron's peak scales (pilot on part of the l = 20 data) and use the letter symmetry (patterns 10/20 and 12/21 give equal
 counts) and translation to cut the data before any Lean build.
+1 Dec: LENGTH-20 FEASIBILITY (DICTO yes to items 1-3). (1) Replay scaling from the logs: comparator at 28 theorems (no l = 18
+data) peak 9.2 GB / 17 min; at 29 (with it) con-ron 12.1 GB / 63 min: the l = 18 data cost about 2.9 GB and 46 min. Unreduced
+l = 20 data (x 7-9) projects to 30-35 GB and 6-7 h: over the runner (16 GB, 5.5 h). (2) Symmetry (l18/data20_orbits.py): the
+point group of the start atom's column, rotations (x, y) -> (-x - y, x) and the mirror (x, y) -> (y, x), keeps every position
+class and bond (checked), and the half-turn (x, y) -> (-x, -y) maps letter pattern b to -b: together 12 maps. Orbits at l = 20:
+table paths 13914 -> 1162, meeting pairs 554784 -> 46232 (both x 12.0, exactly the group order). Reduced l = 20 data is smaller
+than the unreduced l = 18 data (2058 paths, 62304 pairs), so it projects to about +2 GB and under an hour: within the runner.
+(3) Not triggered. Cost: a Lean symmetry layer (the 12 maps preserve the network of sigma and of -sigma, and the arc tables,
+meeting counts and root weights are equivariant), then the data generated over orbit representatives.
