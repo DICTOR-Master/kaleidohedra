@@ -10,7 +10,7 @@ TITLE = os.environ.get('TITLE', 'The exchange'); CAPS = os.environ.get('CAPS', '
 J = json.load(open(DATA)); fr = J['frames']; col = J['colour']
 def hexc(h): return np.array([int(h[1 + 2 * i:3 + 2 * i], 16) for i in range(3)]) / 255
 swap_lam = SWAPLAM
-want = [0.0, swap_lam / 2, swap_lam, 1.0]; pick = [min(fr, key=lambda f: abs(f['lam'] - w)) for w in want[:2]] + [min([f for f in fr if f['lam'] > swap_lam], key=lambda f: f['lam']), fr[-1]]
+want = [float(x) for x in os.environ.get('LAMS', '0,0.3333,0.6667,1').split(',')]; pick = [min(fr, key=lambda f: abs(f['lam'] - w)) for w in want]
 def pieces(f):
     V = np.array(f['v']); out = []
     for k, face in enumerate(f['f']):
@@ -25,7 +25,7 @@ def slabs(f):
     V = np.array(f['v']); c = V.mean(0)
     return [(np.vstack([P, c[None, :]]), cl) for P, cl in pieces(f)]
 Rv = view(np.array([0.35, -1.0, 0.5])); lim = max(np.linalg.norm(np.array(f['v']), axis=1).max() for f in pick) * 1.05
-ims = [render(slabs(f), Rv, lim, np.zeros(3)) for f in pick]
+ims = [render(slabs(f), Rv, np.linalg.norm(np.array(f['v']), axis=1).max() * 1.05, np.zeros(3)) for f in pick]   # each scaled to the same size: shape, not growth
 s = 0.5; w2, h2 = int(W1 * s), int(H1 * s)
 W, Hh = 4 * w2 + 40, h2 + 200
 cv = Image.new('RGB', (W, Hh), 'white'); d = ImageDraw.Draw(cv)
