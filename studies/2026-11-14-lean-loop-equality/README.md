@@ -665,3 +665,9 @@ table paths 13914 -> 1162, meeting pairs 554784 -> 46232 (both x 12.0, exactly t
 than the unreduced l = 18 data (2058 paths, 62304 pairs), so it projects to about +2 GB and under an hour: within the runner.
 (3) Not triggered. Cost: a Lean symmetry layer (the 12 maps preserve the network of sigma and of -sigma, and the arc tables,
 meeting counts and root weights are equivariant), then the data generated over orbit representatives.
+1 Dec: LENGTH 20, MILESTONE 1 (branch law20 of the entry repo, not pushed): LoopEquality/Symmetry20.lean (mirror l20/). rotP (x, y) ->
+(-x - y, x), mirP (x, y) -> (y, x), negP p -> -p with negS (negated letters); liftA to atoms. Proved: triD and shortVecs kept;
+sites kept (negP: sites of negS sigma); nbr_rot, nbr_mir, nbr_neg (nbr of the image = image of nbr; neg for stackings);
+bond_rot, bond_mir, bond_neg (iff). Standard axioms only. Negative control: a wrong rotation (x, y) -> (-x - y, y) breaks it
+(errors). Next (milestone 2): equivariance of ext / arcList / meetCountL / wRootL under the 12 maps (far atoms and letters
+carried along), then orbit representatives at l = 18 as the control.
