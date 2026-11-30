@@ -37,6 +37,11 @@ for name, Vs in ARCH11.items():
         vs = list(vs); Cf = V[vs].mean(0); nside = len(vs)
         lab = {3: 'triangle', 4: 'square', 5: 'pentagon', 6: 'hexagon', 8: 'octagon', 10: 'decagon'}[nside]
         add('Archimedean', name, [[np.zeros(3), Cf, V[a], V[b]] for a, b in itertools.combinations(vs, 2) if abs(np.linalg.norm(V[a] - V[b]) - L) < 1e-9], lambda T, lab=lab: f'{lab} face')
+# the six Catalan solids without triangle faces (1 Dec; catalan6.py: faces split through the insphere contact point)
+import os, pickle
+if os.path.exists('/tmp/catalan6_tets.pkl'):
+    for name, tets in pickle.load(open('/tmp/catalan6_tets.pkl', 'rb')).items():
+        add('Catalan', name, [[np.array(x, float) for x in T] for T in tets], lambda T: 'face split (insphere point)')
 # the two snub Archimedean solids (1 Dec; vertices from snubs.py, saved to /tmp/snubs_vertices.npy)
 import os
 if os.path.exists('/tmp/snubs_vertices.npy'):

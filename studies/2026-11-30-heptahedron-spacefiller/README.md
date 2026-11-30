@@ -381,3 +381,12 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   pieces, body fills 91.43% of its hull; snub dodecahedron 140, 89.75%. Shell 1 exact counts, no overlaps (LP); shells to 3 as job
   snubs-shells. Theorem 7 covers both. Colours restored on DICTO's word ("restore color figs"): render_arch.py back to the face
   palette (triangle gold, square slate, pentagon brown, ...); figures snubs-bodies.png, archimedean6-bodies.png.
+- 1 Dec: HALF-CUBE COMBINATIONS (DICTO "could the heptahedra combinations generate new classes of solids ... proceed with half cube
+  combinations"; scripts/halfcube_convex.py). Every piece is an affine half cube, so convex unions of whole and half cubes (each
+  cube whole or halved by one of its 4 hexagonal centre planes) give, stretched, a family for each piece. Faces of such a union lie
+  on grid planes and centre planes, so it is an integer box cut by diagonal halfspaces at centre-plane values; exactness tested per
+  cube on 216 jittered sample points, classified up to the 48 cube symmetries. Pilot, boxes up to 2: 8 shapes: the half cube
+  (1 half cube), the cube (2), a quarter of the truncated octahedron (2; 4 triangles + 4 hexagons, not uniform: edges 1/2, 1/sqrt2),
+  the half truncated octahedron (4; 4 triangles, 1 square, 4 hexagons, 1 octagon; cut through the centre across a 4-fold axis), the
+  truncated octahedron (8), and the boxes 1x1x2, 1x2x2, 2x2x2. Numerical (sampling), vertices exact. Next: boxes up to 3-4 need a
+  pruned search (the plain product grows as 8^8 per box).
