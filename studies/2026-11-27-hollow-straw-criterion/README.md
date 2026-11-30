@@ -103,3 +103,4 @@ appearing/vanishing edges (swaps) close with one triangle; wall quads split alon
 share walls exactly. Result: straws = shell to 1e-6 for the held reverse (3.076695 vs 3.076697) at any frame count; C60 -> Kuo #90
 to 1e-11; C140 -> Kuomu #906 to 6e-6. hs_page_data.py now uses loft_labelled (old loft kept for the other pages until they are
 regenerated and checked). Deploy of the six regenerated pages: awaiting DICTO's word.
+DEPLOYED 30 Nov (DICTO 'deploy when ready'): k-mix master c471715d6: six pairs regenerated with loft_labelled (straws = shell to <0.003%), Kuo #90 into C60 added to the bridging menu (7 languages). Build check (fresh clone): six pair files in dist, menu entry present, C116 data unchanged (control). Checked on Vercel after CI.
