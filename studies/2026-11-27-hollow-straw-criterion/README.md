@@ -91,3 +91,15 @@ APP (28 Nov, DICTO "deploy yes" + "reverse direction deploy too"): Scutoid-Frust
 C80 -> Nioku #209 and back, C140 -> Kuomu #906 and back (page data hs_page_data.py, frames nested, straws within 0.5% of the shell).
 HELD: Kuo #90 -> C60 (reverse): straws closed but 1.0% short of the shell at 61 and at 241 frames (not spacing); find the cause
 before it goes in.
+28 Nov shelf-hollow-straw job (read 30 Nov): FINAL ok — Kaleidohedra build with /hollow-straw/, /amber/, /aequi/; bridging family entry; thumbnail and page status 200, no errors.
+ROOT CAUSE FOUND AND FIXED (30 Nov; DICTO "go and try to find out root cause"). The held Kuo #90 -> C60 reverse was 1.0% short in
+straw volume. Diagnostics (scripts/diag_short.py, diag_frames.py, diag_faces.py, diag_interval.py, diag_hull.py, diag_labelled.py):
+the deficit does not refine away (-0.95% at 61 frames, -1.05% at 970), is spread evenly over all frame intervals (about 0.75% of
+each interval's growth), and is not at the swap (all six swaps at lam = 0.1514, faces change smoothly). Convex-hull pieces of the
+same frames converge to the shell (+0.11% -> +0.03%), and Monte Carlo per-face volumes agree with them. ROOT CAUSE: the shared
+stitch straw_loft.loft() pairs the vertices of consecutive face outlines by edge angle, and some side strips cross (a first-order
+error). FIX: straw_loft.loft_labelled() stitches by the planes: each edge labelled by its neighbouring plane, matched by label;
+appearing/vanishing edges (swaps) close with one triangle; wall quads split along a label-fixed diagonal, so neighbouring straws
+share walls exactly. Result: straws = shell to 1e-6 for the held reverse (3.076695 vs 3.076697) at any frame count; C60 -> Kuo #90
+to 1e-11; C140 -> Kuomu #906 to 6e-6. hs_page_data.py now uses loft_labelled (old loft kept for the other pages until they are
+regenerated and checked). Deploy of the six regenerated pages: awaiting DICTO's word.

@@ -12,7 +12,7 @@ g = {'__file__': os.path.join(HERE, 'hs_general.py'), '__name__': 'hsg'}
 os.environ.setdefault('DICE', os.environ.get('DIE', '90'))
 exec(src[:src.index('res = []')].replace("done_ = set()", "done_ = set()").split('OUTJ =')[0], g)
 sys.path.insert(0, os.path.join(ST, '2026-11-24-aequi-vacuus-scutoids/scripts'))
-from straw_loft import loft
+from straw_loft import loft, loft_labelled  # 30 Nov: labelled stitch (root-cause fix of the 1% short straws)
 import aequus_solid as AS
 A = g['A']; core_planes, poly, float_resin = g['core_planes'], g['poly'], g['float_resin']
 CORE = os.environ.get('CORE', 'GPc_1_1'); DIE = int(os.environ.get('DIE', '90')); RHO = float(os.environ.get('RHO', '0.7'))
@@ -61,7 +61,7 @@ F = [solid(l) for l in grid]
 frames = [dict(lam=float(l), v=np.round(P, 6).tolist(), f=[[int(i) for i in fc] for fc in faces]) for l, (P, faces, _, _) in zip(grid, F)]
 straws = []; vtot = 0
 for k in range(NF):
-    V, T = loft(F, k, 0.0)
+    V, T = loft_labelled(F, k, 0.0)
     vtot += np.einsum('ij,ij->i', V[T[:, 0]], np.cross(V[T[:, 1]], V[T[:, 2]])).sum() / 6
     fn = np.cross(V[T[:, 1]] - V[T[:, 0]], V[T[:, 2]] - V[T[:, 0]]); fl = np.linalg.norm(fn, axis=1); good = fl > 1e-14; fn[good] /= fl[good][:, None]
     adj = collections.defaultdict(list)
