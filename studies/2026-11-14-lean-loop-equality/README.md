@@ -690,3 +690,9 @@ sites, neighbours, bonds), keeps kinds, and shapeValRS_tr3: shape values are inv
 control (translation by 2 instead of 3) fails. With shapeValRS_sym this makes the value of a class depend only on its orbit.
 Next (3b ii): orbit list with multiplicities as kernel data and the sum identity sum over Z18 = sum over orbits x size, then the
 reduced l = 18 sums against the registered law.
+1 Dec: LENGTH 20, MILESTONE 3b part (ii) (branch law20, commit c12775b): LoopEquality/OrbitSum.lean (mirror l20/). valS: the value
+of a four-point set (sum over translates of G18, as in shape_sum18), so independent of the order of the points; valS_colSym
+(rotation, mirror; ClassK kept by classK_rot, classK_mir) and valS_tr3 (translations by 3): the value of a class depends only on
+its orbit; sum_orbits: a sum over a disjoint union of orbits = sum over representatives x orbit sizes. Standard axioms; negative
+control (a shift by (1, 0) claimed to keep classes) fails. Next, 3c: kernel data for l = 18 (27 orbit representatives per
+pattern, their orbits as explicit images, Z18 = disjoint union checked by decide) and the reduced sums against the registered law.
