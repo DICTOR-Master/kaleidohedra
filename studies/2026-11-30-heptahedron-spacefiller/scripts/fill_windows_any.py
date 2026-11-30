@@ -67,4 +67,7 @@ print(f"  hull covered: build {100 * cov0:.3f}% -> after filling {100 * cov1:.3f
 for f in (0.6, 0.8, 0.9):
     Hs = ConvexHull(f * hullD.points[hullD.vertices]); inS = ((np.stack([X, Y, Z], -1).reshape(-1, 3) + jit) @ Hs.equations[:, :3].T + Hs.equations[:, 3] < 0).all(1).reshape(X.shape)
     print(f"  uncovered inside the hull scaled by {f}: {100 * (occ[inS] == 0).mean():.3f}%")
+import os, pickle
+if os.environ.get('DUMP'):
+    pickle.dump({'build': [geo(i, t) for i, t in have], 'fill': [geo(i, t) for i, t in added]}, open(os.environ['DUMP'], 'wb'))
 print("FINAL ok" if ov0 == 0 and ov1 == 0 else "FINAL FAIL (overlap)")

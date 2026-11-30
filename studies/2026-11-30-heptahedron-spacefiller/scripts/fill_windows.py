@@ -75,4 +75,7 @@ cen = np.vstack([geo(i, t) for i, t in have]).mean(0)
 for f in (0.6, 0.8, 0.9):
     Hs = ConvexHull(cen + f * (hullD.points[hullD.vertices] - cen)); inS = inside(Hs, P).reshape(X.shape)
     print(f"  uncovered inside the hull scaled by {f}: {100 * (occ[inS] == 0).mean():.3f}%")
+import os, pickle
+if os.environ.get('DUMP'):
+    pickle.dump({'build': [geo(i, t) for i, t in have], 'fill': [geo(i, t) for i, t in addl]}, open(os.environ['DUMP'], 'wb'))
 print("FINAL ok" if ov0 == 0 and ov1 == 0 else "FINAL FAIL (overlap)")

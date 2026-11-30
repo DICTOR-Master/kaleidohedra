@@ -356,3 +356,7 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   all candidates chosen together, exact LP overlap cuts; with pieces allowed past the hull exactly 240 chosen pieces = 10 bodies have
   their centroid inside). Box widened (hull + 5 units) in `fill_windows.py` (same guard in `fill_windows_any.py`); greedy rerun:
   C d3 +10 bodies, 98.119% of the hull covered, nothing open inside 0.9. So all five Platonic solids follow 1, 4, 10 (D to d2).
+- Renders of the filled shells (`scripts/render_filled.py`, figures/filled-shells-*.png; D at d2, others d3): build | build + window
+  pieces (grey) | cut-away (far half). CORRECTION to the fill percentages above: the window pieces fill the windows but their kept
+  corners stick out past the build hull (by 1/9 of its inradius for I, C, T, O; 14.3% for D). The ~98% figures were coverage of the OLD
+  build hull. The filled build fills its OWN convex hull: D 71.75% (d2), I 81.95%, C 77.36%, T 84.11%, O 84.11% (d3). Numerical.
