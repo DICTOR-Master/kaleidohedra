@@ -16,8 +16,12 @@ for nm in ['dodecahedron', 'icosahedron', 'cube', 'tetrahedron', 'octahedron']:
     res = set()
     for X in corners:
         tip = X + (np.zeros(3) - X) / 3
-        inside = (hull.equations[:, :3] @ tip + hull.equations[:, 3] < -1e-9).all()
-        on = np.isclose(np.abs(hull.equations[:, :3] @ tip + hull.equations[:, 3]).min(), 0, atol=1e-9)
-        res.add('pit (tip inside the hull)' if inside and not on else ('flat (tip on the hull)' if on else 'bump (tip outside the hull)'))
+        d = hull.equations[:, :3] @ tip + hull.equations[:, 3]
+        inside = (d < -1e-9).all()
+        # 1 Dec fix: a tip on the hull was read as flat; it is flat only if it lies on one hull plane (inside a flat face or on an
+        # edge between coplanar cuts); on three or more independent planes it is a hull vertex, i.e. a bump.
+        planes = np.unique(np.round(hull.equations[np.abs(d) < 1e-9], 9), axis=0)
+        rank = np.linalg.matrix_rank(planes[:, :3]) if len(planes) else 0
+        res.add('pit (tip inside the hull)' if inside else ('bump (tip is a hull vertex)' if rank >= 3 else 'flat (tip on a hull face)'))
     print(f"{nm:12s} body volume {vb:.6f}, convex hull {vh:.6f} -> {'CONVEX' if abs(vb - vh) < 1e-9 else 'not convex'}; corners: {res}")
 print("FINAL ok" if len(S) == 5 else "FINAL FAIL")

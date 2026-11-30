@@ -9,16 +9,14 @@ A = open('archimedean11.py').read(); exec(A[:A.index('allok = True; summary')])
 L2 = open('layer2.py').read(); exec(L2.split('def spawn')[0].replace('DEPTH = int(sys.argv[1]); ', ''))
 PLAT = solids()
 def tkey(T):
+    # T[0] is the kept corner (the centre): it stays first; only the three cut corners are permuted (1 Dec fix: the earlier key
+    # permuted all four corners and so merged pieces whose kept corners differ, e.g. the octahedron piece and the cuboctahedron
+    # square piece). Mirror images share a key: classes are up to similarity including reflection.
     T = [np.array(x, float) for x in T]; best = None
-    for p in itertools.permutations(range(4)):
-        Q = [T[i] for i in p]; e = [np.linalg.norm(Q[i] - Q[j]) for i, j in itertools.combinations(range(4), 2)]; m = max(e)
+    for p in itertools.permutations((1, 2, 3)):
+        Q = [T[0]] + [T[i] for i in p]; e = [np.linalg.norm(Q[i] - Q[j]) for i, j in itertools.combinations(range(4), 2)]; m = max(e)
         k = tuple(round(x / m, 6) for x in e); best = k if best is None or k < best else best
-    v = np.linalg.det(np.array([T[1] - T[0], T[2] - T[0], T[3] - T[0]]))
     return best
-def mirror_sym(T):
-    T = [np.array(x, float) for x in T]; base = tkey(T)
-    M = [np.array([-x[0], x[1], x[2]]) for x in T]           # a mirror image has the same edge lengths; chirality only shows for scalene orders
-    return True
 rows = []
 def add(group, solid, tets, label_of):
     for T in tets: rows.append((group, solid, label_of(T), tkey(T)))
@@ -54,9 +52,10 @@ ids = {k: i + 1 for i, k in enumerate(sorted(bykey, key=lambda k: min(r[0] + r[1
 shared = {k: v for k, v in bykey.items() if len({(r[0], r[1]) for r in v}) > 1}
 KNOWN = {}
 for (g, s_, lab, k), n_ in pieces.items():
-    if g == 'Regular tetrahedron': KNOWN[k] = 'shape known (Conway-Torquato); role new'
-    if g == 'Platonic' and s_ == 'octahedron': KNOWN[k] = 'shape known (Steinhaus); role new'
-status = lambda k: KNOWN.get(k, 'new in this role; shape not found stated')
+    if g == 'Regular tetrahedron': KNOWN[k] = 'known (Conway-Torquato)'
+    if g == 'Platonic' and s_ == 'octahedron': KNOWN[k] = 'half cube, known (Steinhaus)'
+    if g == 'Platonic' and s_ == 'icosahedron': KNOWN[k] = 'prolate rhombohedron half (check Hafner-Budin)'
+status = lambda k: KNOWN.get(k, 'not found stated')
 out = [dict(piece=ids[k], group=g, solid=s, source=lab, count=n, edges_over_longest=list(k), shared_with=[f"{r[0]} {r[1]}" for r in bykey[k] if (r[0], r[1]) != (g, s)], status=status(k))
        for (g, s, lab, k), n in pieces.items()]
 json.dump(out, open('/tmp/piece_table.json', 'w'), indent=1)

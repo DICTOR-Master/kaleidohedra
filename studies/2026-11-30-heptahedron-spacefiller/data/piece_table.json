@@ -6,15 +6,15 @@
   "source": "face-centre split",
   "count": 60,
   "edges_over_longest": [
-   0.607062,
-   0.607062,
    0.794654,
-   0.713644,
    1.0,
-   1.0
+   1.0,
+   0.607062,
+   0.607062,
+   0.713644
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 34,
@@ -33,7 +33,7 @@
   "shared_with": [
    "Penrose (3D) prolate golden rhombohedron"
   ],
-  "status": "new in this role; shape not found stated"
+  "status": "prolate rhombohedron half (check Hafner-Budin)"
  },
  {
   "piece": 35,
@@ -43,17 +43,17 @@
   "count": 24,
   "edges_over_longest": [
    0.5,
-   0.707107,
-   0.707107,
    0.866025,
    0.866025,
+   0.707107,
+   0.707107,
    1.0
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
-  "piece": 37,
+  "piece": 38,
   "group": "Platonic",
   "solid": "tetrahedron",
   "source": "face pyramid",
@@ -67,10 +67,10 @@
    1.0
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
-  "piece": 1,
+  "piece": 37,
   "group": "Platonic",
   "solid": "octahedron",
   "source": "face pyramid",
@@ -83,10 +83,8 @@
    1.0,
    1.0
   ],
-  "shared_with": [
-   "Archimedean cuboctahedron"
-  ],
-  "status": "shape known (Steinhaus); role new"
+  "shared_with": [],
+  "status": "half cube, known (Steinhaus)"
  },
  {
   "piece": 32,
@@ -96,14 +94,14 @@
   "count": 12,
   "edges_over_longest": [
    0.367423,
-   0.6,
-   0.6,
    0.612372,
    0.612372,
+   0.6,
+   0.6,
    1.0
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 29,
@@ -113,14 +111,14 @@
   "count": 24,
   "edges_over_longest": [
    0.75,
-   0.75,
-   0.75,
    0.866025,
    0.866025,
+   0.75,
+   0.75,
    1.0
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 31,
@@ -130,14 +128,14 @@
   "count": 24,
   "edges_over_longest": [
    0.507306,
-   0.585786,
-   0.585786,
    0.707107,
    0.707107,
+   0.585786,
+   0.585786,
    1.0
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 26,
@@ -146,15 +144,15 @@
   "source": "face pyramid",
   "count": 48,
   "edges_over_longest": [
+   0.867295,
+   0.915554,
+   1.0,
    0.54199,
    0.725024,
-   0.867295,
-   0.88377,
-   0.915554,
-   1.0
+   0.88377
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 28,
@@ -163,15 +161,15 @@
   "source": "face pyramid",
   "count": 60,
   "edges_over_longest": [
-   0.633044,
-   0.633044,
    0.974154,
-   0.713644,
    1.0,
-   1.0
+   1.0,
+   0.633044,
+   0.633044,
+   0.713644
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 30,
@@ -180,15 +178,15 @@
   "source": "face pyramid",
   "count": 60,
   "edges_over_longest": [
-   0.580179,
-   0.580179,
    0.81298,
-   1.0,
    0.951057,
-   0.951057
+   0.951057,
+   0.580179,
+   0.580179,
+   1.0
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 27,
@@ -197,15 +195,15 @@
   "source": "face pyramid",
   "count": 120,
   "edges_over_longest": [
+   0.92101,
+   0.937962,
+   1.0,
    0.33767,
    0.530418,
-   0.92101,
-   0.623748,
-   0.937962,
-   1.0
+   0.623748
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 24,
@@ -214,15 +212,15 @@
   "source": "triangle face",
   "count": 12,
   "edges_over_longest": [
-   0.492366,
-   0.492366,
    0.870388,
-   0.852803,
    1.0,
-   1.0
+   1.0,
+   0.492366,
+   0.492366,
+   0.852803
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 25,
@@ -232,14 +230,14 @@
   "count": 24,
   "edges_over_longest": [
    0.522233,
-   0.852803,
-   0.852803,
    1.0,
    1.0,
+   0.852803,
+   0.852803,
    0.852803
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 22,
@@ -248,15 +246,15 @@
   "source": "square face",
   "count": 24,
   "edges_over_longest": [
-   0.447214,
-   0.447214,
    0.894427,
-   0.632456,
    1.0,
-   1.0
+   1.0,
+   0.447214,
+   0.447214,
+   0.632456
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 23,
@@ -265,15 +263,15 @@
   "source": "hexagon face",
   "count": 48,
   "edges_over_longest": [
-   0.632456,
-   0.632456,
    0.774597,
-   0.632456,
    1.0,
-   1.0
+   1.0,
+   0.632456,
+   0.632456,
+   0.632456
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 10,
@@ -282,15 +280,15 @@
   "source": "triangle face",
   "count": 24,
   "edges_over_longest": [
-   0.324569,
-   0.324569,
    0.945862,
-   0.562169,
    1.0,
-   1.0
+   1.0,
+   0.324569,
+   0.324569,
+   0.562169
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 11,
@@ -299,15 +297,15 @@
   "source": "octagon face",
   "count": 48,
   "edges_over_longest": [
-   0.562169,
-   0.73451,
+   0.678598,
+   1.0,
    1.0,
    0.73451,
-   1.0,
-   0.678598
+   0.73451,
+   0.562169
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 12,
@@ -316,15 +314,15 @@
   "source": "square face",
   "count": 48,
   "edges_over_longest": [
-   0.305102,
-   0.305102,
    0.95232,
-   0.431479,
    1.0,
-   1.0
+   1.0,
+   0.305102,
+   0.305102,
+   0.431479
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 13,
@@ -333,15 +331,15 @@
   "source": "hexagon face",
   "count": 48,
   "edges_over_longest": [
-   0.431479,
-   0.431479,
    0.902123,
-   0.431479,
    1.0,
-   1.0
+   1.0,
+   0.431479,
+   0.431479,
+   0.431479
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 14,
@@ -350,15 +348,15 @@
   "source": "octagon face",
   "count": 48,
   "edges_over_longest": [
-   0.431479,
-   0.563754,
+   0.825943,
+   1.0,
    1.0,
    0.563754,
-   1.0,
-   0.825943
+   0.563754,
+   0.431479
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 17,
@@ -367,15 +365,15 @@
   "source": "pentagon face",
   "count": 60,
   "edges_over_longest": [
-   0.343279,
-   0.343279,
    0.939234,
-   0.403548,
    1.0,
-   1.0
+   1.0,
+   0.343279,
+   0.343279,
+   0.403548
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 18,
@@ -384,15 +382,15 @@
   "source": "hexagon face",
   "count": 120,
   "edges_over_longest": [
-   0.403548,
-   0.403548,
    0.914958,
-   0.403548,
    1.0,
-   1.0
+   1.0,
+   0.403548,
+   0.403548,
+   0.403548
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 15,
@@ -401,15 +399,15 @@
   "source": "decagon face",
   "count": 120,
   "edges_over_longest": [
-   0.336763,
-   0.544894,
+   0.838505,
+   1.0,
    1.0,
    0.544894,
-   1.0,
-   0.838505
+   0.544894,
+   0.336763
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 16,
@@ -418,15 +416,15 @@
   "source": "triangle face",
   "count": 60,
   "edges_over_longest": [
-   0.19443,
-   0.19443,
    0.980916,
-   0.336763,
    1.0,
-   1.0
+   1.0,
+   0.19443,
+   0.19443,
+   0.336763
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 19,
@@ -435,15 +433,15 @@
   "source": "decagon face",
   "count": 120,
   "edges_over_longest": [
-   0.262992,
-   0.42553,
+   0.904944,
+   1.0,
    1.0,
    0.42553,
-   1.0,
-   0.904944
+   0.42553,
+   0.262992
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 20,
@@ -452,15 +450,15 @@
   "source": "hexagon face",
   "count": 120,
   "edges_over_longest": [
-   0.262992,
-   0.262992,
    0.964798,
-   0.262992,
    1.0,
-   1.0
+   1.0,
+   0.262992,
+   0.262992,
+   0.262992
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 21,
@@ -469,51 +467,49 @@
   "source": "square face",
   "count": 120,
   "edges_over_longest": [
-   0.185964,
-   0.185964,
    0.982557,
-   0.262992,
    1.0,
-   1.0
+   1.0,
+   0.185964,
+   0.185964,
+   0.262992
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
-  "piece": 2,
+  "piece": 1,
   "group": "Archimedean",
   "solid": "cuboctahedron",
   "source": "triangle face",
   "count": 24,
   "edges_over_longest": [
-   0.57735,
-   0.57735,
    0.816497,
    1.0,
    1.0,
+   0.57735,
+   0.57735,
    1.0
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
-  "piece": 1,
+  "piece": 2,
   "group": "Archimedean",
   "solid": "cuboctahedron",
   "source": "square face",
   "count": 24,
   "edges_over_longest": [
    0.707107,
-   0.707107,
-   0.707107,
    1.0,
    1.0,
+   0.707107,
+   0.707107,
    1.0
   ],
-  "shared_with": [
-   "Platonic octahedron"
-  ],
-  "status": "shape known (Steinhaus); role new"
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 3,
@@ -522,15 +518,15 @@
   "source": "pentagon face",
   "count": 60,
   "edges_over_longest": [
-   0.525731,
-   0.525731,
    0.850651,
-   0.618034,
    1.0,
-   1.0
+   1.0,
+   0.525731,
+   0.525731,
+   0.618034
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 4,
@@ -539,15 +535,15 @@
   "source": "triangle face",
   "count": 60,
   "edges_over_longest": [
-   0.356822,
-   0.356822,
    0.934172,
-   0.618034,
    1.0,
-   1.0
+   1.0,
+   0.356822,
+   0.356822,
+   0.618034
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 8,
@@ -556,15 +552,15 @@
   "source": "triangle face",
   "count": 24,
   "edges_over_longest": [
-   0.412698,
-   0.412698,
    0.910868,
-   0.714813,
    1.0,
-   1.0
+   1.0,
+   0.412698,
+   0.412698,
+   0.714813
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 9,
@@ -573,15 +569,15 @@
   "source": "square face",
   "count": 72,
   "edges_over_longest": [
-   0.505449,
-   0.505449,
    0.862856,
-   0.714813,
    1.0,
-   1.0
+   1.0,
+   0.505449,
+   0.505449,
+   0.714813
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 5,
@@ -590,15 +586,15 @@
   "source": "pentagon face",
   "count": 60,
   "edges_over_longest": [
-   0.380954,
-   0.380954,
    0.924594,
-   0.447838,
    1.0,
-   1.0
+   1.0,
+   0.380954,
+   0.380954,
+   0.447838
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 6,
@@ -607,15 +603,15 @@
   "source": "triangle face",
   "count": 60,
   "edges_over_longest": [
-   0.258559,
-   0.258559,
    0.965995,
-   0.447838,
    1.0,
-   1.0
+   1.0,
+   0.258559,
+   0.258559,
+   0.447838
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 7,
@@ -624,15 +620,15 @@
   "source": "square face",
   "count": 120,
   "edges_over_longest": [
-   0.316669,
-   0.316669,
    0.948536,
-   0.447838,
    1.0,
-   1.0
+   1.0,
+   0.316669,
+   0.316669,
+   0.447838
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
   "piece": 34,
@@ -651,7 +647,7 @@
   "shared_with": [
    "Platonic icosahedron"
   ],
-  "status": "new in this role; shape not found stated"
+  "status": "prolate rhombohedron half (check Hafner-Budin)"
  },
  {
   "piece": 33,
@@ -668,10 +664,10 @@
    1.0
   ],
   "shared_with": [],
-  "status": "new in this role; shape not found stated"
+  "status": "not found stated"
  },
  {
-  "piece": 38,
+  "piece": 39,
   "group": "Regular tetrahedron",
   "solid": "regular tetrahedron",
   "source": "corner kept, three cut",
@@ -685,6 +681,6 @@
    1.0
   ],
   "shared_with": [],
-  "status": "shape known (Conway-Torquato); role new"
+  "status": "known (Conway-Torquato)"
  }
 ]
