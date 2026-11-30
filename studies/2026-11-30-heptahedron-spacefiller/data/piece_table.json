@@ -1,0 +1,598 @@
+[
+ {
+  "piece": 34,
+  "group": "Platonic",
+  "solid": "dodecahedron",
+  "source": "face-centre split",
+  "count": 60,
+  "edges_over_longest": [
+   0.607062,
+   0.607062,
+   0.794654,
+   0.713644,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 35,
+  "group": "Platonic",
+  "solid": "icosahedron",
+  "source": "face pyramid",
+  "count": 20,
+  "edges_over_longest": [
+   0.951057,
+   0.951057,
+   0.951057,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 33,
+  "group": "Platonic",
+  "solid": "cube",
+  "source": "face-centre split",
+  "count": 24,
+  "edges_over_longest": [
+   0.5,
+   0.707107,
+   0.707107,
+   0.866025,
+   0.866025,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 36,
+  "group": "Platonic",
+  "solid": "tetrahedron",
+  "source": "face pyramid",
+  "count": 4,
+  "edges_over_longest": [
+   0.612372,
+   0.612372,
+   0.612372,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 1,
+  "group": "Platonic",
+  "solid": "octahedron",
+  "source": "face pyramid",
+  "count": 8,
+  "edges_over_longest": [
+   0.707107,
+   0.707107,
+   0.707107,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "shared_with": [
+   "Archimedean cuboctahedron"
+  ]
+ },
+ {
+  "piece": 32,
+  "group": "Catalan",
+  "solid": "triakis tetrahedron",
+  "source": "face pyramid",
+  "count": 12,
+  "edges_over_longest": [
+   0.367423,
+   0.6,
+   0.6,
+   0.612372,
+   0.612372,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 29,
+  "group": "Catalan",
+  "solid": "tetrakis hexahedron",
+  "source": "face pyramid",
+  "count": 24,
+  "edges_over_longest": [
+   0.75,
+   0.75,
+   0.75,
+   0.866025,
+   0.866025,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 31,
+  "group": "Catalan",
+  "solid": "triakis octahedron",
+  "source": "face pyramid",
+  "count": 24,
+  "edges_over_longest": [
+   0.507306,
+   0.585786,
+   0.585786,
+   0.707107,
+   0.707107,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 26,
+  "group": "Catalan",
+  "solid": "disdyakis dodecahedron",
+  "source": "face pyramid",
+  "count": 48,
+  "edges_over_longest": [
+   0.54199,
+   0.725024,
+   0.867295,
+   0.88377,
+   0.915554,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 28,
+  "group": "Catalan",
+  "solid": "pentakis dodecahedron",
+  "source": "face pyramid",
+  "count": 60,
+  "edges_over_longest": [
+   0.633044,
+   0.633044,
+   0.974154,
+   0.713644,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 30,
+  "group": "Catalan",
+  "solid": "triakis icosahedron",
+  "source": "face pyramid",
+  "count": 60,
+  "edges_over_longest": [
+   0.580179,
+   0.580179,
+   0.81298,
+   1.0,
+   0.951057,
+   0.951057
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 27,
+  "group": "Catalan",
+  "solid": "disdyakis triacontahedron",
+  "source": "face pyramid",
+  "count": 120,
+  "edges_over_longest": [
+   0.33767,
+   0.530418,
+   0.92101,
+   0.623748,
+   0.937962,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 24,
+  "group": "Archimedean",
+  "solid": "truncated tetrahedron",
+  "source": "triangle face",
+  "count": 12,
+  "edges_over_longest": [
+   0.492366,
+   0.492366,
+   0.870388,
+   0.852803,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 25,
+  "group": "Archimedean",
+  "solid": "truncated tetrahedron",
+  "source": "hexagon face",
+  "count": 24,
+  "edges_over_longest": [
+   0.522233,
+   0.852803,
+   0.852803,
+   1.0,
+   1.0,
+   0.852803
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 22,
+  "group": "Archimedean",
+  "solid": "truncated octahedron",
+  "source": "square face",
+  "count": 24,
+  "edges_over_longest": [
+   0.447214,
+   0.447214,
+   0.894427,
+   0.632456,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 23,
+  "group": "Archimedean",
+  "solid": "truncated octahedron",
+  "source": "hexagon face",
+  "count": 48,
+  "edges_over_longest": [
+   0.632456,
+   0.632456,
+   0.774597,
+   0.632456,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 10,
+  "group": "Archimedean",
+  "solid": "truncated cube",
+  "source": "triangle face",
+  "count": 24,
+  "edges_over_longest": [
+   0.324569,
+   0.324569,
+   0.945862,
+   0.562169,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 11,
+  "group": "Archimedean",
+  "solid": "truncated cube",
+  "source": "octagon face",
+  "count": 48,
+  "edges_over_longest": [
+   0.562169,
+   0.73451,
+   1.0,
+   0.73451,
+   1.0,
+   0.678598
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 12,
+  "group": "Archimedean",
+  "solid": "truncated cuboctahedron",
+  "source": "square face",
+  "count": 48,
+  "edges_over_longest": [
+   0.305102,
+   0.305102,
+   0.95232,
+   0.431479,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 13,
+  "group": "Archimedean",
+  "solid": "truncated cuboctahedron",
+  "source": "hexagon face",
+  "count": 48,
+  "edges_over_longest": [
+   0.431479,
+   0.431479,
+   0.902123,
+   0.431479,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 14,
+  "group": "Archimedean",
+  "solid": "truncated cuboctahedron",
+  "source": "octagon face",
+  "count": 48,
+  "edges_over_longest": [
+   0.431479,
+   0.563754,
+   1.0,
+   0.563754,
+   1.0,
+   0.825943
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 17,
+  "group": "Archimedean",
+  "solid": "truncated icosahedron",
+  "source": "pentagon face",
+  "count": 60,
+  "edges_over_longest": [
+   0.343279,
+   0.343279,
+   0.939234,
+   0.403548,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 18,
+  "group": "Archimedean",
+  "solid": "truncated icosahedron",
+  "source": "hexagon face",
+  "count": 120,
+  "edges_over_longest": [
+   0.403548,
+   0.403548,
+   0.914958,
+   0.403548,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 15,
+  "group": "Archimedean",
+  "solid": "truncated dodecahedron",
+  "source": "decagon face",
+  "count": 120,
+  "edges_over_longest": [
+   0.336763,
+   0.544894,
+   1.0,
+   0.544894,
+   1.0,
+   0.838505
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 16,
+  "group": "Archimedean",
+  "solid": "truncated dodecahedron",
+  "source": "triangle face",
+  "count": 60,
+  "edges_over_longest": [
+   0.19443,
+   0.19443,
+   0.980916,
+   0.336763,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 19,
+  "group": "Archimedean",
+  "solid": "truncated icosidodecahedron",
+  "source": "decagon face",
+  "count": 120,
+  "edges_over_longest": [
+   0.262992,
+   0.42553,
+   1.0,
+   0.42553,
+   1.0,
+   0.904944
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 20,
+  "group": "Archimedean",
+  "solid": "truncated icosidodecahedron",
+  "source": "hexagon face",
+  "count": 120,
+  "edges_over_longest": [
+   0.262992,
+   0.262992,
+   0.964798,
+   0.262992,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 21,
+  "group": "Archimedean",
+  "solid": "truncated icosidodecahedron",
+  "source": "square face",
+  "count": 120,
+  "edges_over_longest": [
+   0.185964,
+   0.185964,
+   0.982557,
+   0.262992,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 2,
+  "group": "Archimedean",
+  "solid": "cuboctahedron",
+  "source": "triangle face",
+  "count": 24,
+  "edges_over_longest": [
+   0.57735,
+   0.57735,
+   0.816497,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 1,
+  "group": "Archimedean",
+  "solid": "cuboctahedron",
+  "source": "square face",
+  "count": 24,
+  "edges_over_longest": [
+   0.707107,
+   0.707107,
+   0.707107,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "shared_with": [
+   "Platonic octahedron"
+  ]
+ },
+ {
+  "piece": 3,
+  "group": "Archimedean",
+  "solid": "icosidodecahedron",
+  "source": "pentagon face",
+  "count": 60,
+  "edges_over_longest": [
+   0.525731,
+   0.525731,
+   0.850651,
+   0.618034,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 4,
+  "group": "Archimedean",
+  "solid": "icosidodecahedron",
+  "source": "triangle face",
+  "count": 60,
+  "edges_over_longest": [
+   0.356822,
+   0.356822,
+   0.934172,
+   0.618034,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 8,
+  "group": "Archimedean",
+  "solid": "rhombicuboctahedron",
+  "source": "triangle face",
+  "count": 24,
+  "edges_over_longest": [
+   0.412698,
+   0.412698,
+   0.910868,
+   0.714813,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 9,
+  "group": "Archimedean",
+  "solid": "rhombicuboctahedron",
+  "source": "square face",
+  "count": 72,
+  "edges_over_longest": [
+   0.505449,
+   0.505449,
+   0.862856,
+   0.714813,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 5,
+  "group": "Archimedean",
+  "solid": "rhombicosidodecahedron",
+  "source": "pentagon face",
+  "count": 60,
+  "edges_over_longest": [
+   0.380954,
+   0.380954,
+   0.924594,
+   0.447838,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 6,
+  "group": "Archimedean",
+  "solid": "rhombicosidodecahedron",
+  "source": "triangle face",
+  "count": 60,
+  "edges_over_longest": [
+   0.258559,
+   0.258559,
+   0.965995,
+   0.447838,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ },
+ {
+  "piece": 7,
+  "group": "Archimedean",
+  "solid": "rhombicosidodecahedron",
+  "source": "square face",
+  "count": 120,
+  "edges_over_longest": [
+   0.316669,
+   0.316669,
+   0.948536,
+   0.447838,
+   1.0,
+   1.0
+  ],
+  "shared_with": []
+ }
+]
