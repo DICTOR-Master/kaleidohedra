@@ -33,6 +33,7 @@ cases = {
   'Kepler rhombic dodecahedron (T-hulls)': [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)],
   'Bilinski golden rhombic dodecahedron': [(0, 1, P), (0, -1, P), (1, P, 0), (-1, P, 0)],
   'rhombic triacontahedron': [(0, 1, P), (0, -1, P), (1, P, 0), (-1, P, 0), (P, 0, 1), (P, 0, -1)],
+  'rhombic icosahedron': [(0, 1, P), (0, -1, P), (1, P, 0), (-1, P, 0), (P, 0, 1)],
 }
 ok = True; store = {}
 rng = np.random.default_rng(3)

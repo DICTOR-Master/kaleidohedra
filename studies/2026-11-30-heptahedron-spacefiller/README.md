@@ -248,3 +248,4 @@ Ranks so far: 2 pieces (parallelepiped: cube from O, prolate golden from I, 109.
 Bilinski dodecahedra, both space-fillers); 40 pieces (triacontahedron). Next ranks: rhombic icosahedron (5+5), Kepler-RD clusters
 into the truncated octahedron?, the 3D Penrose 'ranks' by inflation. Credit: the classical dissections of these zonohedra into
 rhombohedra (Kepler; Bilinski 1960; Coxeter).
+RANK 20 (30 Nov): rhombic icosahedron = 5 prolate + 5 oblate golden rhombohedra = 10 Cleo-Icos + 10 oblate heptahedra (exact, zono_hulls.py). Golden zonohedra on n of the 6 five-fold axes: 2 C(n,3) heptahedra = 2, 8, 20, 40 for n = 3..6 (2 x the tetrahedral numbers 1, 4, 10, 20, the same numbers as the shell totals). The triacontahedron (n = 6) is the largest golden zonohedron; beyond it the ranks need repeated directions or the Penrose inflation.
