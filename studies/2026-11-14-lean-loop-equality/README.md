@@ -644,3 +644,7 @@ pipeline's own definitions with side splits (6,10), (8,8), (10,6) and far classe
 radius 20) give exactly #102's Theorem 5 (b) change at 20 (204, 12 lower; 114, 30 upper; 0 otherwise, times the change of h0) for all
 4 x 4 letter patterns and 7 root-side kinds: 112/112, about 4 min per far pattern. Open before Lean: the (4,12)/(12,4) terms (assumed
 zero as at 18; the 12-edge far classes alone exceed 280 s, so a job), and the data size at 20 against the 16 GB runner.
+1 Dec: LENGTH-20 ZERO CHECK (job law20zero; first run OOM at 10 GB on the small host, rerun with a 40 GB cage): the four-point terms
+with side splits (4,12) and (12,4) sum to zero in all 112 cases (1632 far classes of up to 12 edges per far pattern; output
+l18/law20_zero.out). So at length 20 the change under a flip is exactly the (6,10) + (8,8) + (10,6) terms, which give #102's law
+(112/112, l18/law20_terms.out). Next for Lean at 20: data size of the tables and classes against Palomar's 16 GB runner.
