@@ -648,3 +648,11 @@ zero as at 18; the 12-edge far classes alone exceed 280 s, so a job), and the da
 with side splits (4,12) and (12,4) sum to zero in all 112 cases (1632 far classes of up to 12 edges per far pattern; output
 l18/law20_zero.out). So at length 20 the change under a flip is exactly the (6,10) + (8,8) + (10,6) terms, which give #102's law
 (112/112, l18/law20_terms.out). Next for Lean at 20: data size of the tables and classes against Palomar's 16 GB runner.
+1 Dec: LENGTH-20 DATA SIZE (DICTO "start the length 20 data size check for Palomar"; l18/data20_size.py, same definitions):
+l = 18 -> 20: arc-table paths 2058 -> 13914 (x 6.8; new 8-edge arcs, 2406-3522 per letter pattern), candidate meeting pairs
+62304 -> 554784 (x 8.9; 123120 per pattern at far length 10), four-point classes 592 -> 2736 (x 4.6), sums 160 -> 240.
+Linear estimates from the l = 18 builds: tables ~27 GB, completeness ~53 GB, values ~35 GB, so each must be split (3, 5, 3
+pieces) to stay under the 16 GB runner, as Data18C was. The binding risk is the whole replay: at 18 con-ron peaked at 12.1 GB and
+the comparator took 63 min; if that scales with the data (x 7-9), length 20 does not fit 16 GB whatever the split. Next: measure
+how con-ron's peak scales (pilot on part of the l = 20 data) and use the letter symmetry (patterns 10/20 and 12/21 give equal
+counts) and translation to cut the data before any Lean build.
