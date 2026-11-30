@@ -104,3 +104,13 @@ share walls exactly. Result: straws = shell to 1e-6 for the held reverse (3.0766
 to 1e-11; C140 -> Kuomu #906 to 6e-6. hs_page_data.py now uses loft_labelled (old loft kept for the other pages until they are
 regenerated and checked). Deploy of the six regenerated pages: awaiting DICTO's word.
 DEPLOYED 30 Nov (DICTO 'deploy when ready'): k-mix master c471715d6: six pairs regenerated with loft_labelled (straws = shell to <0.003%), Kuo #90 into C60 added to the bridging menu (7 languages). Build check (fresh clone): six pair files in dist, menu entry present, C116 data unchanged (control). Checked on Vercel after CI.
+30 Nov, DODECAHEDRON HULL -> Kuo #90 (job hsx-dodeca-hull; core = the 32-plane hull of the dodecahedron DICTO-Heptahedra body):
+(A) both ends exact and closed with the right patterns; (B) 24 events, every state between events exact and closed; (C) nested;
+(D) exactly the 24 needed neighbour changes, one swap per event; FAILED only "no corner degenerates (det)". PROBLEMS FOUND IN THE
+CHECKER (DICTO: "this is where we find out the problems that need to be addressed"):
+ 1. the degeneracy test looked for det roots from the current time to lam = 1, also AFTER a corner had died at a swap (harmless
+    there); FIXED: tested over each corner's own lifetime (born -> death), as the nesting test (C) already was. Rerun + control.
+ 2. OPEN: simultaneous events (here all 24 at lam = 0.709744583329; C60 <-> Kuo #90: 6 at 0.1514) are processed one four-plane set
+    at a time at the same instant ("two different four-plane sets meet at the same lam" path): the state between them is taken AT
+    the event, not between events. The earlier pair certificates share this. Fix: group all four-plane sets at the same algebraic
+    lam into one event and test the state just after it; rerun every pair.

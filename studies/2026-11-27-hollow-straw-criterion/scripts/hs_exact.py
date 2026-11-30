@@ -189,7 +189,7 @@ while True:
     cands = []
     for L in labs:
         Nv, det = corner_polys(L)
-        if roots_in(det, lam0, Fr(1)): okdet = False
+        # (30 Nov) degeneracy is checked over each corner's own lifetime, below (a root after the corner has gone is harmless)
         for c in range(NF):
             if c in L: continue
             f = padd(vdot(row(c), Nv), pneg(det))
@@ -218,6 +218,7 @@ while True:
     # (C) nesting on the lifetimes of the corners that die here
     for L in labs - labs1:
         Nv, det = corner_polys(L); sdet = peval(det, (born[L] + first[0]) / 2).sign()
+        if roots_in(det, born[L], first[0]): okdet = False; pr('  degenerate corner during its life:', sorted(L))
         for p in L:
             g = vdot([[Dk[p][i]] for i in range(3)], Nv)
             if roots_in(g, born[L], hi) or (peval(g, (born[L] + first[0]) / 2) * Q(sdet)).sign() >= 0: okC = False; pr('  NOT growing: corner', sorted(L), 'plane', p)
@@ -227,6 +228,7 @@ while True:
 labsE, pairsE, okE = state(Fr(1))
 for L in labsE:        # nesting on the lifetimes of the corners alive at the end
     Nv, det = corner_polys(L); sdet = peval(det, (born[L] + 1) / 2).sign()
+    if roots_in(det, born[L], Fr(1)): okdet = False; pr('  degenerate corner during its life:', sorted(L))
     for p in L:
         g = vdot([[Dk[p][i]] for i in range(3)], Nv)
         if roots_in(g, born[L], Fr(1)) or (peval(g, (born[L] + 1) / 2) * Q(sdet)).sign() >= 0: okC = False; pr('  NOT growing: corner', sorted(L), 'plane', p)
