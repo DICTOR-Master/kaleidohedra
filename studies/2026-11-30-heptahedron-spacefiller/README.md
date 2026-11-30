@@ -317,3 +317,12 @@ right for O (flat, exact truncated octahedron, 11.313708) and WRONG for T. Catal
 strictly inside) unaffected. (2) The octahedron piece and the cuboctahedron square-face piece are the SAME tetrahedron with a
 DIFFERENT corner kept (right angles at the cut corner F, not at O): different heptahedra. piece_table.py's key ignored the kept
 corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate half).
+
+## 1 Dec: tetrahedron body = diamond Voronoi cell; fill percentages
+
+- Referee lead checked (`scripts/diamond_vor.py`): the tetrahedron body (four cut face pyramids) has the same face counts (12 triangles,
+  4 hexagons), vertex radii (12 at 0.957427 R, 4 at R) and volume/R^3 (1.539601) as the Voronoi cell of diamond, the triakis truncated
+  tetrahedron (a known space-filler). Invariant match, numerical; credit needed in #126.
+- DICTO: "how much space do these fill in their hull forms" (`scripts/fill_pct.py`, numerical). Every body is 8/9 of its solid (each
+  corner cut removes 1/27 of a piece). Body / convex hull: D 90.063%, I 94.706%, C 93.506% (= 72/77 exactly), T 100%, O 100%;
+  Catalan 89.897-94.953%; Archimedean 88.969-91.139%. Full list in the script output.
