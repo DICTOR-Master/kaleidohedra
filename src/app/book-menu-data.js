@@ -54,6 +54,7 @@ export const TOOLS_SHELF = [
   { id: 'bridging', label: 'wiz.books.bridging', sub: 'wiz.books.bridgingSub', glyph: '◎', thumb: 'bridging', pieces: [   // thumbnail: C60 into Kuo #90 (DICTO 28 Nov)
     { label: 'wiz.books.hollowStraw', href: '/hollow-straw/' },
     { label: 'wiz.books.hsC60', href: '/hollow-straw/?d=c60-kuo90' },
+    { label: 'wiz.books.hsC60r', href: '/hollow-straw/?d=kuo90-c60' },
     { label: 'wiz.books.hsC80', href: '/hollow-straw/?d=c80-nioku209' },
     { label: 'wiz.books.hsC80r', href: '/hollow-straw/?d=nioku209-c80' },
     { label: 'wiz.books.hsC140', href: '/hollow-straw/?d=c140-kuomu906' },
