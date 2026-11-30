@@ -683,3 +683,10 @@ v r s is unchanged when the four points are rotated or mirrored (v with equal co
 Negative control: centre (3, 0) instead of (0, 0) fails. The length-20 lemmas moved to namespace LoopEqualityProof.Sym20 (names
 clashed with the library when imported together). Next (3b): the class list is closed under the 12 maps; orbit representatives
 with multiplicities; kernel check at l = 18 that the reduced sums equal the registered ones.
+1 Dec: LENGTH 20, MILESTONE 3b part (i): orbits and translations. l18/orbits18.py: the l = 18 classes (131 per far pattern) are
+closed under the column's D3 after nrm; 27 orbits per pattern (17 of size 6, 9 of size 3, 1 of size 2); the half-turn maps the
+classes of pattern b onto those of -b. Lean (ShapeSym, commit 33886dd): tr3 (translation by (3i, 3j)) is a symmetry (isSym_tr3:
+sites, neighbours, bonds), keeps kinds, and shapeValRS_tr3: shape values are invariant under it; standard axioms; negative
+control (translation by 2 instead of 3) fails. With shapeValRS_sym this makes the value of a class depend only on its orbit.
+Next (3b ii): orbit list with multiplicities as kernel data and the sum identity sum over Z18 = sum over orbits x size, then the
+reduced l = 18 sums against the registered law.
