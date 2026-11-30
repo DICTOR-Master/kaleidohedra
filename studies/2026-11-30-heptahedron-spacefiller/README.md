@@ -309,3 +309,11 @@ PIECE TABLE (30 Nov, DICTO 'are any of the heptahedra shared across shapes or gr
 PIECE TABLE v2 (30 Nov, DICTO 'so we have a table of how many possibly new heptahedra'): + the 3D Penrose halves (prolate, oblate) + the regular-tetrahedron piece; status column. 38 distinct pieces up to scale; shared: octahedron = cuboctahedron square (the half cube, known: Steinhaus) and icosahedron (Cleo-Icos) = Penrose prolate half; known: the regular piece (Conway-Torquato) and the half cube; POSSIBLY NEW (not found stated): 36 of 38. Credit checks still open (Goldberg 1978, Wolfram demos).
 Status wording (DICTO 'they all appear to be new in the specific context'): all 38 new in this role; two SHAPES known and credited (regular piece, Conway-Torquato; half cube, Steinhaus).
 18-SOLID SHELLS (job shells-ac FINAL ok): 7 Catalan + 11 Archimedean to 3 shells: counts (d+1)(d+2)/2 x body exactly, no overlaps, mixed-shape Archimedean shells included.
+CORRECTIONS FROM THE REFEREE PANEL (1 Dec; verified on the build host). (1) The TETRAHEDRON body is NOT the Archimedean truncated
+tetrahedron: volume 2.828427 (= its hull) vs 2.710576; hull 16 vertices; the inner tips 2X/3 are hull vertices: low triangular
+BUMPS (height R/9) on the triangles; a convex "triakis truncated tetrahedron" (referee: possibly the Voronoi cell of diamond; to
+check). Cause: pit_or_bump.py counted a tip ON the hull as flat, but a bump tip is a hull vertex. The 30 Nov "CORRECTION" line was
+right for O (flat, exact truncated octahedron, 11.313708) and WRONG for T. Catalan/Archimedean classifications (all "pit", tip
+strictly inside) unaffected. (2) The octahedron piece and the cuboctahedron square-face piece are the SAME tetrahedron with a
+DIFFERENT corner kept (right angles at the cut corner F, not at O): different heptahedra. piece_table.py's key ignored the kept
+corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate half).
