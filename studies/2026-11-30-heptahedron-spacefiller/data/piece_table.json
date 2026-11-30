@@ -1,6 +1,6 @@
 [
  {
-  "piece": 40,
+  "piece": 50,
   "group": "Platonic",
   "solid": "dodecahedron",
   "source": "face-centre split",
@@ -17,7 +17,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 38,
+  "piece": 48,
   "group": "Platonic",
   "solid": "icosahedron",
   "source": "face pyramid",
@@ -36,7 +36,7 @@
   "status": "prolate rhombohedron half (check Hafner-Budin)"
  },
  {
-  "piece": 39,
+  "piece": 49,
   "group": "Platonic",
   "solid": "cube",
   "source": "face-centre split",
@@ -53,7 +53,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 42,
+  "piece": 52,
   "group": "Platonic",
   "solid": "tetrahedron",
   "source": "face pyramid",
@@ -70,7 +70,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 41,
+  "piece": 51,
   "group": "Platonic",
   "solid": "octahedron",
   "source": "face pyramid",
@@ -87,7 +87,7 @@
   "status": "half cube, known (Steinhaus)"
  },
  {
-  "piece": 36,
+  "piece": 46,
   "group": "Catalan",
   "solid": "triakis tetrahedron",
   "source": "face pyramid",
@@ -104,7 +104,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 33,
+  "piece": 43,
   "group": "Catalan",
   "solid": "tetrakis hexahedron",
   "source": "face pyramid",
@@ -121,7 +121,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 35,
+  "piece": 45,
   "group": "Catalan",
   "solid": "triakis octahedron",
   "source": "face pyramid",
@@ -138,7 +138,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 30,
+  "piece": 34,
   "group": "Catalan",
   "solid": "disdyakis dodecahedron",
   "source": "face pyramid",
@@ -155,7 +155,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 32,
+  "piece": 40,
   "group": "Catalan",
   "solid": "pentakis dodecahedron",
   "source": "face pyramid",
@@ -172,7 +172,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 34,
+  "piece": 44,
   "group": "Catalan",
   "solid": "triakis icosahedron",
   "source": "face pyramid",
@@ -189,7 +189,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 31,
+  "piece": 35,
   "group": "Catalan",
   "solid": "disdyakis triacontahedron",
   "source": "face pyramid",
@@ -631,6 +631,176 @@
   "status": "not found stated"
  },
  {
+  "piece": 41,
+  "group": "Catalan",
+  "solid": "rhombic dodecahedron",
+  "source": "face split (insphere point)",
+  "count": 48,
+  "edges_over_longest": [
+   0.707107,
+   0.866025,
+   1.0,
+   0.5,
+   0.707107,
+   0.866025
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 42,
+  "group": "Catalan",
+  "solid": "rhombic triacontahedron",
+  "source": "face split (insphere point)",
+  "count": 120,
+  "edges_over_longest": [
+   0.850651,
+   0.910593,
+   1.0,
+   0.32492,
+   0.525731,
+   0.618034
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 32,
+  "group": "Catalan",
+  "solid": "deltoidal icositetrahedron",
+  "source": "face split (insphere point)",
+  "count": 48,
+  "edges_over_longest": [
+   0.862856,
+   1.0,
+   1.0,
+   0.505449,
+   0.505449,
+   0.765367
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 33,
+  "group": "Catalan",
+  "solid": "deltoidal icositetrahedron",
+  "source": "face split (insphere point)",
+  "count": 48,
+  "edges_over_longest": [
+   0.862856,
+   0.94729,
+   1.0,
+   0.390944,
+   0.505449,
+   0.59198
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 30,
+  "group": "Catalan",
+  "solid": "deltoidal hexecontahedron",
+  "source": "face split (insphere point)",
+  "count": 120,
+  "edges_over_longest": [
+   0.948536,
+   0.981926,
+   1.0,
+   0.253886,
+   0.316669,
+   0.360003
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 31,
+  "group": "Catalan",
+  "solid": "deltoidal hexecontahedron",
+  "source": "face split (insphere point)",
+  "count": 120,
+  "edges_over_longest": [
+   0.924594,
+   0.974759,
+   1.0,
+   0.308676,
+   0.380954,
+   0.540182
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 38,
+  "group": "Catalan",
+  "solid": "pentagonal icositetrahedron",
+  "source": "face split (insphere point)",
+  "count": 48,
+  "edges_over_longest": [
+   0.85034,
+   0.941697,
+   1.0,
+   0.404617,
+   0.526233,
+   0.61885
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 39,
+  "group": "Catalan",
+  "solid": "pentagonal icositetrahedron",
+  "source": "face split (insphere point)",
+  "count": 72,
+  "edges_over_longest": [
+   0.902987,
+   1.0,
+   1.0,
+   0.429668,
+   0.429668,
+   0.462909
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 36,
+  "group": "Catalan",
+  "solid": "pentagonal hexecontahedron",
+  "source": "face split (insphere point)",
+  "count": 180,
+  "edges_over_longest": [
+   0.963472,
+   1.0,
+   1.0,
+   0.267808,
+   0.267808,
+   0.275315
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 37,
+  "group": "Catalan",
+  "solid": "pentagonal hexecontahedron",
+  "source": "face split (insphere point)",
+  "count": 120,
+  "edges_over_longest": [
+   0.918861,
+   0.953698,
+   1.0,
+   0.255408,
+   0.39458,
+   0.459454
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
   "piece": 1,
   "group": "Archimedean (snub)",
   "solid": "snub cube",
@@ -699,7 +869,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 38,
+  "piece": 48,
   "group": "Penrose (3D)",
   "solid": "prolate golden rhombohedron",
   "source": "half (hexagonal cut)",
@@ -718,7 +888,7 @@
   "status": "prolate rhombohedron half (check Hafner-Budin)"
  },
  {
-  "piece": 37,
+  "piece": 47,
   "group": "Penrose (3D)",
   "solid": "oblate golden rhombohedron",
   "source": "half (hexagonal cut)",
@@ -735,7 +905,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 43,
+  "piece": 53,
   "group": "Regular tetrahedron",
   "solid": "regular tetrahedron",
   "source": "corner kept, three cut",

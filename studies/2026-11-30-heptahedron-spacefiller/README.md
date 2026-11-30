@@ -390,3 +390,11 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   the half truncated octahedron (4; 4 triangles, 1 square, 4 hexagons, 1 octagon; cut through the centre across a 4-fold axis), the
   truncated octahedron (8), and the boxes 1x1x2, 1x2x2, 2x2x2. Numerical (sampling), vertices exact. Next: boxes up to 3-4 need a
   pruned search (the plain product grows as 8^8 per box).
+- 1 Dec: THE OTHER SIX CATALANS (DICTO "yes add the other 6 Catalans"; scripts/catalan6.py, job catalan6, render_catalan13.py):
+  polars of the cuboctahedron, icosidodecahedron, rhombicuboctahedron, rhombicosidodecahedron and the two snubs; faces split through
+  the insphere contact point. Rhombic dodecahedron 48 pieces, 1 shape (no mirror plane); rhombic triacontahedron 120, 1 (no mirror);
+  deltoidal icositetrahedron 96, 2 (one with, one without a mirror plane); deltoidal hexecontahedron 240, 2 (neither); pentagonal
+  icositetrahedron 120, 2; pentagonal hexecontahedron 300, 2 (one with, one without). Bodies fill 89.3-91.7% of their hulls. Shell
+  1 exact counts, no overlaps (largest LP depth 2.7e-11) for all six. 10 new pieces: the table now has 53 distinct pieces from 31
+  solids + Penrose halves + the regular piece, one shared. Pieces without a mirror plane tile with their mirror images (Corollary 2).
+  Figure catalan13-bodies.png (all 13 Catalan solids, colour by face kind).
