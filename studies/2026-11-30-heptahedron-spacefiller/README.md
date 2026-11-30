@@ -331,3 +331,15 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   identical at every depth). Deeper (T, C, D): d7 58.62-58.66%. Trend towards about one half: the pieces grow as the tetrahedral numbers
   (d+1)(d+2)(d+3)/6 bodies, the hull roughly as the solid scaled by 1 + 2d/3, ratio (1/6)(8/9)/(8/27) = 1/2. Heuristic, not proved;
   the missing half is the triangular windows between shells.
+- DICTO: "can we try filling in the spaces as they are built? can it be done with the same pieces?" and "if these windows alone were
+  filled how much is left inside the hulls?" (`scripts/fill_windows.py SOLID D [inv] [order]`; voxel pilot, grid 1/8 unit, jittered;
+  numerical). Candidates = the body's own pieces in their own orientations (T: also turned through the centre, -T, a rotated copy, as
+  the two cell kinds of diamond), moved by the module of growth steps 2/3 (X - O); greedy from the centre, no overlap allowed.
+  Bodies added to fill the windows, and hull share left uncovered (all of it at the hull edge unless noted):
+    T (with -T): d1 +1 (2.53% left), d2 +4 (2.12%), d3 +10 (1.70%), d4 +20 (1.40%); without -T nothing fits (d2: 0 pieces).
+    O: d1 +1 (2.31%), d2 +4 (1.93%), d3 +10 (1.55%), d4 +20 (1.27%).
+    C: d1 +1 (3.79%), d2 +4 (2.54%), d3 +8 only (8.20%; 2.35% of the hull scaled by 0.8 stays open; three placing orders give the
+       same result, so no allowed candidate fits those holes).
+  Pattern (T, O; C to d2): windows take Te(d) = 1, 4, 10, 20 bodies; build + windows = 5, 14, 30, 55 bodies, the square pyramidal
+  numbers: filled shell d holds (d+1)^2 bodies = triangular (d+1)(d+2)/2 grown + triangular d(d+1)/2 in the windows. Not proved.
+  Open: C at d3 (a wider candidate set: other rotations of the piece?); D and I (growth module has rank 6: needs a bounded search).
