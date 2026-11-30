@@ -671,3 +671,9 @@ sites kept (negP: sites of negS sigma); nbr_rot, nbr_mir, nbr_neg (nbr of the im
 bond_rot, bond_mir, bond_neg (iff). Standard axioms only. Negative control: a wrong rotation (x, y) -> (-x - y, y) breaks it
 (errors). Next (milestone 2): equivariance of ext / arcList / meetCountL / wRootL under the 12 maps (far atoms and letters
 carried along), then orbit representatives at l = 18 as the control.
+1 Dec: LENGTH 20, MILESTONE 2 (branch law20): LoopEquality/Equivariance20.lean (mirror l20/). IsSym tau tau' k f g (bijection of
+atoms, upA k p -> upA k (f p), farness kept, bonds of tau to bonds of tau'); farPaths_map, arcList_perm (arc lists equal up to
+order), meetCountL_sym, wRootL_sym (with KeepsType: typB kept); instances isSym_rot, isSym_mir (tau to tau), isSym_neg (tau to
+negS tau); keepsType_rot/mir/neg. Standard axioms only. Negative control: claiming the half-turn is a symmetry from sigma to sigma
+(not to negS sigma) fails. Next (milestone 3): orbit representatives at l = 18 as the control (the reduced data must reproduce the
+registered Theorem 5 (b) at 18), then the l = 20 data and law.
