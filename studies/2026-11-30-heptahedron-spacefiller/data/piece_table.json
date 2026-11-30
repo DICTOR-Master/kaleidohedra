@@ -1,6 +1,6 @@
 [
  {
-  "piece": 36,
+  "piece": 40,
   "group": "Platonic",
   "solid": "dodecahedron",
   "source": "face-centre split",
@@ -17,7 +17,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 34,
+  "piece": 38,
   "group": "Platonic",
   "solid": "icosahedron",
   "source": "face pyramid",
@@ -36,7 +36,7 @@
   "status": "prolate rhombohedron half (check Hafner-Budin)"
  },
  {
-  "piece": 35,
+  "piece": 39,
   "group": "Platonic",
   "solid": "cube",
   "source": "face-centre split",
@@ -53,7 +53,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 38,
+  "piece": 42,
   "group": "Platonic",
   "solid": "tetrahedron",
   "source": "face pyramid",
@@ -70,7 +70,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 37,
+  "piece": 41,
   "group": "Platonic",
   "solid": "octahedron",
   "source": "face pyramid",
@@ -87,7 +87,7 @@
   "status": "half cube, known (Steinhaus)"
  },
  {
-  "piece": 32,
+  "piece": 36,
   "group": "Catalan",
   "solid": "triakis tetrahedron",
   "source": "face pyramid",
@@ -104,7 +104,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 29,
+  "piece": 33,
   "group": "Catalan",
   "solid": "tetrakis hexahedron",
   "source": "face pyramid",
@@ -121,7 +121,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 31,
+  "piece": 35,
   "group": "Catalan",
   "solid": "triakis octahedron",
   "source": "face pyramid",
@@ -138,7 +138,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 26,
+  "piece": 30,
   "group": "Catalan",
   "solid": "disdyakis dodecahedron",
   "source": "face pyramid",
@@ -155,7 +155,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 28,
+  "piece": 32,
   "group": "Catalan",
   "solid": "pentakis dodecahedron",
   "source": "face pyramid",
@@ -172,7 +172,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 30,
+  "piece": 34,
   "group": "Catalan",
   "solid": "triakis icosahedron",
   "source": "face pyramid",
@@ -189,7 +189,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 27,
+  "piece": 31,
   "group": "Catalan",
   "solid": "disdyakis triacontahedron",
   "source": "face pyramid",
@@ -206,7 +206,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 24,
+  "piece": 28,
   "group": "Archimedean",
   "solid": "truncated tetrahedron",
   "source": "triangle face",
@@ -223,7 +223,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 25,
+  "piece": 29,
   "group": "Archimedean",
   "solid": "truncated tetrahedron",
   "source": "hexagon face",
@@ -240,7 +240,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 22,
+  "piece": 26,
   "group": "Archimedean",
   "solid": "truncated octahedron",
   "source": "square face",
@@ -257,7 +257,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 23,
+  "piece": 27,
   "group": "Archimedean",
   "solid": "truncated octahedron",
   "source": "hexagon face",
@@ -274,7 +274,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 10,
+  "piece": 14,
   "group": "Archimedean",
   "solid": "truncated cube",
   "source": "triangle face",
@@ -291,7 +291,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 11,
+  "piece": 15,
   "group": "Archimedean",
   "solid": "truncated cube",
   "source": "octagon face",
@@ -308,7 +308,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 12,
+  "piece": 16,
   "group": "Archimedean",
   "solid": "truncated cuboctahedron",
   "source": "square face",
@@ -325,7 +325,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 13,
+  "piece": 17,
   "group": "Archimedean",
   "solid": "truncated cuboctahedron",
   "source": "hexagon face",
@@ -342,7 +342,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 14,
+  "piece": 18,
   "group": "Archimedean",
   "solid": "truncated cuboctahedron",
   "source": "octagon face",
@@ -359,7 +359,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 17,
+  "piece": 21,
   "group": "Archimedean",
   "solid": "truncated icosahedron",
   "source": "pentagon face",
@@ -376,7 +376,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 18,
+  "piece": 22,
   "group": "Archimedean",
   "solid": "truncated icosahedron",
   "source": "hexagon face",
@@ -393,7 +393,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 15,
+  "piece": 19,
   "group": "Archimedean",
   "solid": "truncated dodecahedron",
   "source": "decagon face",
@@ -410,7 +410,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 16,
+  "piece": 20,
   "group": "Archimedean",
   "solid": "truncated dodecahedron",
   "source": "triangle face",
@@ -427,7 +427,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 19,
+  "piece": 23,
   "group": "Archimedean",
   "solid": "truncated icosidodecahedron",
   "source": "decagon face",
@@ -444,7 +444,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 20,
+  "piece": 24,
   "group": "Archimedean",
   "solid": "truncated icosidodecahedron",
   "source": "hexagon face",
@@ -461,7 +461,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 21,
+  "piece": 25,
   "group": "Archimedean",
   "solid": "truncated icosidodecahedron",
   "source": "square face",
@@ -478,7 +478,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 1,
+  "piece": 5,
   "group": "Archimedean",
   "solid": "cuboctahedron",
   "source": "triangle face",
@@ -495,7 +495,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 2,
+  "piece": 6,
   "group": "Archimedean",
   "solid": "cuboctahedron",
   "source": "square face",
@@ -512,7 +512,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 3,
+  "piece": 7,
   "group": "Archimedean",
   "solid": "icosidodecahedron",
   "source": "pentagon face",
@@ -529,7 +529,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 4,
+  "piece": 8,
   "group": "Archimedean",
   "solid": "icosidodecahedron",
   "source": "triangle face",
@@ -546,7 +546,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 8,
+  "piece": 12,
   "group": "Archimedean",
   "solid": "rhombicuboctahedron",
   "source": "triangle face",
@@ -563,7 +563,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 9,
+  "piece": 13,
   "group": "Archimedean",
   "solid": "rhombicuboctahedron",
   "source": "square face",
@@ -580,7 +580,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 5,
+  "piece": 9,
   "group": "Archimedean",
   "solid": "rhombicosidodecahedron",
   "source": "pentagon face",
@@ -597,7 +597,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 6,
+  "piece": 10,
   "group": "Archimedean",
   "solid": "rhombicosidodecahedron",
   "source": "triangle face",
@@ -614,7 +614,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 7,
+  "piece": 11,
   "group": "Archimedean",
   "solid": "rhombicosidodecahedron",
   "source": "square face",
@@ -631,7 +631,75 @@
   "status": "not found stated"
  },
  {
-  "piece": 34,
+  "piece": 1,
+  "group": "Archimedean (snub)",
+  "solid": "snub cube",
+  "source": "triangle face",
+  "count": 32,
+  "edges_over_longest": [
+   1.0,
+   1.0,
+   1.0,
+   0.744206,
+   0.744206,
+   0.744206
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 2,
+  "group": "Archimedean (snub)",
+  "solid": "snub cube",
+  "source": "square face",
+  "count": 24,
+  "edges_over_longest": [
+   0.85034,
+   1.0,
+   1.0,
+   0.526233,
+   0.526233,
+   0.744206
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 3,
+  "group": "Archimedean (snub)",
+  "solid": "snub dodecahedron",
+  "source": "triangle face",
+  "count": 80,
+  "edges_over_longest": [
+   1.0,
+   1.0,
+   1.0,
+   0.463857,
+   0.463857,
+   0.463857
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 4,
+  "group": "Archimedean (snub)",
+  "solid": "snub dodecahedron",
+  "source": "pentagon face",
+  "count": 60,
+  "edges_over_longest": [
+   0.918861,
+   1.0,
+   1.0,
+   0.39458,
+   0.39458,
+   0.463857
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 38,
   "group": "Penrose (3D)",
   "solid": "prolate golden rhombohedron",
   "source": "half (hexagonal cut)",
@@ -650,7 +718,7 @@
   "status": "prolate rhombohedron half (check Hafner-Budin)"
  },
  {
-  "piece": 33,
+  "piece": 37,
   "group": "Penrose (3D)",
   "solid": "oblate golden rhombohedron",
   "source": "half (hexagonal cut)",
@@ -667,7 +735,7 @@
   "status": "not found stated"
  },
  {
-  "piece": 39,
+  "piece": 43,
   "group": "Regular tetrahedron",
   "solid": "regular tetrahedron",
   "source": "corner kept, three cut",

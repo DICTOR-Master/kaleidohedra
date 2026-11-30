@@ -37,6 +37,19 @@ for name, Vs in ARCH11.items():
         vs = list(vs); Cf = V[vs].mean(0); nside = len(vs)
         lab = {3: 'triangle', 4: 'square', 5: 'pentagon', 6: 'hexagon', 8: 'octagon', 10: 'decagon'}[nside]
         add('Archimedean', name, [[np.zeros(3), Cf, V[a], V[b]] for a, b in itertools.combinations(vs, 2) if abs(np.linalg.norm(V[a] - V[b]) - L) < 1e-9], lambda T, lab=lab: f'{lab} face')
+# the two snub Archimedean solids (1 Dec; vertices from snubs.py, saved to /tmp/snubs_vertices.npy)
+import os
+if os.path.exists('/tmp/snubs_vertices.npy'):
+    for name, V in zip(['snub cube', 'snub dodecahedron'], np.load('/tmp/snubs_vertices.npy', allow_pickle=True)):
+        V = np.array(V, float); h = ConvexHull(V); fac = {}
+        for s_, e in zip(h.simplices, h.equations): fac.setdefault(tuple(np.round(e, 7)), set()).update(s_)
+        L = min(np.linalg.norm(V[a_] - V[b_]) for a_, b_ in itertools.combinations(range(len(V)), 2))
+        for vs in fac.values():
+            vs = sorted(vs); lab = {3: 'triangle', 4: 'square', 5: 'pentagon'}[len(vs)]
+            if len(vs) == 3: add('Archimedean (snub)', name, [[np.zeros(3)] + [V[i] for i in vs]], lambda T, lab=lab: f'{lab} face')
+            else:
+                Cf = V[vs].mean(0)
+                add('Archimedean (snub)', name, [[np.zeros(3), Cf, V[a_], V[b_]] for a_, b_ in itertools.combinations(vs, 2) if abs(np.linalg.norm(V[a_] - V[b_]) - L) < 1e-7], lambda T, lab=lab: f'{lab} face')
 # Penrose halves and the regular-tetrahedron piece (credited)
 def unit2(v): v = np.array(v, float); return v / np.linalg.norm(v) * 2.0
 for nm, E in (('prolate golden rhombohedron', [unit2((0, 1, P)), unit2((1, P, 0)), unit2((P, 0, 1))]), ('oblate golden rhombohedron', [unit2((0, 1, P)), unit2((P, 0, -1)), unit2((-1, -P, 0))])):

@@ -373,3 +373,11 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
 - 1 Dec: job fill18 stopped on DICTO's word (Theorem 7 proves the window filling for every solid). Done before the stop: 12 of 18 Catalan/Archimedean solids at d2, all +4 bodies, nothing open inside 0.8 of the hull; renders for those in fr_*.png on the compute host.
 - 1 Dec: #126 v1 published (10.5281/zenodo.24698638). Lean: Tiling.lean (corollary2 assembled: cover + disjoint topological interiors; interior points satisfy the strict inequalities). Palomar entry: github.com/DICTOR-Master/dicto-heptahedra-lean, main 1e74124 (7 compared theorems: par_eq_union, half2_eq_refl, cutTet_eq_half1, half1/half2_shift_cone, window_cover, corollary2); preflight in a clean copy FINAL ok (clean build, source rules, standard axioms, comparator with three kernels 'Your solution is okay!'; negative control Challenge cut 3/5 rejected 'Const does not match ... cutTet'). Lesson: symlinked .lake/packages break the sandboxed comparator ('already exists'); use real (hard-linked) package copies.
 - 1 Dec: DICTO submitted the entry (1e74124) to Palomar; report awaited.
+- 1 Dec: SNUBS (DICTO "why aren't snub Archimedean solids included ... add the snubs"; scripts/snubs.py, render_snubs.py). Vertices as
+  the orbit of one point under O / I with all edges equal (least squares): snub cube 24 vertices, 32 triangles + 6 squares; snub
+  dodecahedron 60 vertices, 80 triangles + 12 pentagons; both chiral. Pieces: 2 shapes each (all triangle pyramids congruent, since
+  every face is regular and all vertices on one sphere; my earlier guess of 3 was wrong), all four with a mirror plane (achiral
+  pieces; the chirality is in the arrangement), none in the earlier table: table now 43 distinct pieces (one shared). Snub cube 56
+  pieces, body fills 91.43% of its hull; snub dodecahedron 140, 89.75%. Shell 1 exact counts, no overlaps (LP); shells to 3 as job
+  snubs-shells. Theorem 7 covers both. Colours restored on DICTO's word ("restore color figs"): render_arch.py back to the face
+  palette (triangle gold, square slate, pentagon brown, ...); figures snubs-bodies.png, archimedean6-bodies.png.
