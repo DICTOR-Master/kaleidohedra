@@ -58,7 +58,7 @@ try:
     fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 34); fr = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 26)
 except OSError:
     fb = fr = ImageFont.load_default()
-caps = [('(a) tetrahedron: 4 heptahedra round the centre', 'a pit at each vertex'), ('(b) its pits filled', f'4 + 12 heptahedra, {"no overlaps" if okT else "OVERLAPS"}'),
+caps = [('(a) tetrahedron: 4 heptahedra round the centre', 'the truncated tetrahedron itself (flat triangles)'), ('(b) three more on each triangle', f'4 + 12 heptahedra, {"no overlaps" if okT else "OVERLAPS"}'),
         ('(c) cube: 24 heptahedra round the centre', 'pits at face centres and vertices'), ('(d) its pits filled', f'24 + 24 + 48 heptahedra, {"no overlaps" if okC else "OVERLAPS"}')]
 for k, (im, (t1, t2)) in enumerate(zip(ims, caps)):
     x, y = (k % 2) * W1, 60 + (k // 2) * (H1 + 150)

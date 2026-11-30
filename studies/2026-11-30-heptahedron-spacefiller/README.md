@@ -249,3 +249,14 @@ Bilinski dodecahedra, both space-fillers); 40 pieces (triacontahedron). Next ran
 into the truncated octahedron?, the 3D Penrose 'ranks' by inflation. Credit: the classical dissections of these zonohedra into
 rhombohedra (Kepler; Bilinski 1960; Coxeter).
 RANK 20 (30 Nov): rhombic icosahedron = 5 prolate + 5 oblate golden rhombohedra = 10 Cleo-Icos + 10 oblate heptahedra (exact, zono_hulls.py). Golden zonohedra on n of the 6 five-fold axes: 2 C(n,3) heptahedra = 2, 8, 20, 40 for n = 3..6 (2 x the tetrahedral numbers 1, 4, 10, 20, the same numbers as the shell totals). The triacontahedron (n = 6) is the largest golden zonohedron; beyond it the ranks need repeated directions or the Penrose inflation.
+CORRECTION (30 Nov; scripts/pit_or_bump.py). The tetrahedron and octahedron bodies are NOT pitted: the inner tip of each corner
+region lies exactly on the flat face, and each body is convex: 4 T-heptahedra = the Archimedean TRUNCATED TETRAHEDRON (volume
+2.828427 = hull), 8 O-heptahedra = the TRUNCATED OCTAHEDRON (11.313708 = hull). Earlier lines here calling them "pitted" and
+"square-pyramid pits" are wrong; for T and O the moved groups sit as caps on the flat triangles/squares (the cover checks stand as
+cover statements). Pitted (tip inside the hull): icosahedron, dodecahedron, cube bodies. Captions of octahedron-pits.png and
+tetrahedron-cube-pits.png corrected and re-rendered.
+LEAD (another AI's answer pasted by DICTO, unverified): the cube cut through its centre perpendicular to a main diagonal (regular
+hexagon section) into two halves, eight of which assemble into a truncated octahedron, is classical (H. Steinhaus, Mathematical
+Snapshots; Matematicas Visuales page). Consistent with the line above (O-heptahedron = half cube). Credit at point of use after
+checking the edition/page. Same answer: icosahedron-golden rhombohedra dissections studied by Hafner, Kabai, Coxeter (to check for
+the Cleo-Icos = half prolate rhombohedron statement).

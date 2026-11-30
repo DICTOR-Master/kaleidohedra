@@ -43,8 +43,8 @@ try:
     fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 34); fr = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 26)
 except OSError:
     fb = fr = ImageFont.load_default()
-for k, (im, t1, t2) in enumerate(((pa, '(a) eight heptahedra round the centre', 'a pit at each of the six vertices'),
-                                   (pb, '(b) all six pits filled', f'8 + 24 heptahedra, {"no overlaps" if ok else "OVERLAPS"}'))):
+for k, (im, t1, t2) in enumerate(((pa, '(a) eight heptahedra round the centre', 'the truncated octahedron itself (flat squares)'),
+                                   (pb, '(b) four more on each square', f'8 + 24 heptahedra, {"no overlaps" if ok else "OVERLAPS"}'))):
     canvas.paste(im, (k * W1, 60)); d.text((k * W1 + 40, 1070), t1, fill=(30, 30, 30), font=fb); d.text((k * W1 + 40, 1115), t2, fill=(90, 90, 90), font=fr)
 d.text((40, 12), 'The octahedron version', fill=(30, 30, 30), font=fb)
 try:
