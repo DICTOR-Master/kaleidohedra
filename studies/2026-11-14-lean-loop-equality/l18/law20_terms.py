@@ -84,6 +84,8 @@ L20 = 20
 # side splits (r root, s far) with r + s = l - 4, both >= 6 (at 18 only (6,8), (8,6) survive: minimal-root and short-far terms vanish);
 # EXTRA=1 also evaluates the (4, s) and (r, 4) terms to confirm they vanish at 20.
 SPL = [(6, 10), (8, 8), (10, 6)] + ([(4, 12), (12, 4)] if os.environ.get('EXTRA') else [])
+ZERO = os.environ.get('SPLITS')                          # ZERO mode: only the given splits, whose sum must vanish (e.g. SPLITS="4,12;12,4")
+if ZERO: SPL = [tuple(map(int, x.split(','))) for x in ZERO.split(';')]
 LAW = {(0, 0): 204, (-1, 0): 12, (-1, 1): 114, (-2, 1): 30}     # #102 Theorem 5 (b), l = 20: 30, 114, 204, 12 at h_{k-2..k+1}
 kinds = [(j, u) for j in (0, -1, -2, -3) for u in (0, 1) if not (j == 0 and u == 1)]
 PATS = [(1, 0), (1, 2), (2, 0), (2, 1)]
@@ -107,9 +109,9 @@ for b1, b2 in FAR:
             v = (j, s_, s_, u)
             parts = {rs: sum(shapeVal(arcsR, arcsF, v, rs[0], rs[1], tuple(sorted(S))) for S in Z) for rs in SPL}
             change = -sum(parts.values())
-            want = -LAW.get((j, u), 0) * (h0n - h0)
+            want = 0 if ZERO else -LAW.get((j, u), 0) * (h0n - h0)
             good = change == want; ok &= good
             print(f"far {b1}{b2} root {a1}{a2} v=(bilayer {j}, {'upper' if u else 'lower'}): change {change:6d}, law {want:6d}  parts {parts}  ({time.time() - t0:.0f} s)",
                   "" if good else "  MISMATCH", flush=True)
 print("classes per far pattern:", nZ)
-print("FINAL ok" if ok else "FINAL FAIL (change differs from #102's law at 20)")
+print("FINAL ok" if ok else ("FINAL FAIL (the split terms do not vanish)" if ZERO else "FINAL FAIL (change differs from #102's law at 20)"))
