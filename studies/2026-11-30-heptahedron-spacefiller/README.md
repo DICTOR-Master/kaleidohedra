@@ -272,3 +272,4 @@ x-y-z = 0 mod 4 and likewise -x+y-z, -x-y+z, ARE free (0/4000 crossed): three {1
 Above a free plane the half-tiling can be turned or shifted and still tiles (pieces need not meet face to face), so the piece
 tiles space in infinitely many ways, layer by layer. OPEN: whether the turns that make the c/h stacking letters carry the
 diamond -> stacking network and pyrochlore -> its stacked versions (#102). Next test: one hcp-type turn, then the networks.
+SEVEN SHELLS (30 Nov, job hepta-shells7, shells_deep.py): T, O, C, I to shell 7: every shell n = (n+1)(n+2)/2 x body exactly (I: 60, 120, 200, 300, 420, 560, 720), overlaps 0 (largest 3e-14, rounding), every hull has the core's face directions; D running. Totals after n shells = body x C(n+3,3) (tetrahedral numbers): I 700 at 4, 2400 at 7. Supports an unbounded growth (not a proof; proof = the shell lemma, Tuesday). Render figures/shells-4-7.png (element colours, alternate shells lighter).
