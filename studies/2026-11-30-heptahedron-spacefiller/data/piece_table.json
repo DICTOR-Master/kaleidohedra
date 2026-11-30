@@ -1,6 +1,6 @@
 [
  {
-  "piece": 34,
+  "piece": 36,
   "group": "Platonic",
   "solid": "dodecahedron",
   "source": "face-centre split",
@@ -13,10 +13,11 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
-  "piece": 35,
+  "piece": 34,
   "group": "Platonic",
   "solid": "icosahedron",
   "source": "face pyramid",
@@ -29,10 +30,13 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [
+   "Penrose (3D) prolate golden rhombohedron"
+  ],
+  "status": "not found stated"
  },
  {
-  "piece": 33,
+  "piece": 35,
   "group": "Platonic",
   "solid": "cube",
   "source": "face-centre split",
@@ -45,10 +49,11 @@
    0.866025,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
-  "piece": 36,
+  "piece": 37,
   "group": "Platonic",
   "solid": "tetrahedron",
   "source": "face pyramid",
@@ -61,7 +66,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 1,
@@ -79,7 +85,8 @@
   ],
   "shared_with": [
    "Archimedean cuboctahedron"
-  ]
+  ],
+  "status": "known (Steinhaus)"
  },
  {
   "piece": 32,
@@ -95,7 +102,8 @@
    0.612372,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 29,
@@ -111,7 +119,8 @@
    0.866025,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 31,
@@ -127,7 +136,8 @@
    0.707107,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 26,
@@ -143,7 +153,8 @@
    0.915554,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 28,
@@ -159,7 +170,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 30,
@@ -175,7 +187,8 @@
    0.951057,
    0.951057
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 27,
@@ -191,7 +204,8 @@
    0.937962,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 24,
@@ -207,7 +221,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 25,
@@ -223,7 +238,8 @@
    1.0,
    0.852803
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 22,
@@ -239,7 +255,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 23,
@@ -255,7 +272,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 10,
@@ -271,7 +289,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 11,
@@ -287,7 +306,8 @@
    1.0,
    0.678598
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 12,
@@ -303,7 +323,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 13,
@@ -319,7 +340,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 14,
@@ -335,7 +357,8 @@
    1.0,
    0.825943
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 17,
@@ -351,7 +374,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 18,
@@ -367,7 +391,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 15,
@@ -383,7 +408,8 @@
    1.0,
    0.838505
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 16,
@@ -399,7 +425,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 19,
@@ -415,7 +442,8 @@
    1.0,
    0.904944
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 20,
@@ -431,7 +459,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 21,
@@ -447,7 +476,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 2,
@@ -463,7 +493,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 1,
@@ -481,7 +512,8 @@
   ],
   "shared_with": [
    "Platonic octahedron"
-  ]
+  ],
+  "status": "known (Steinhaus)"
  },
  {
   "piece": 3,
@@ -497,7 +529,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 4,
@@ -513,7 +546,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 8,
@@ -529,7 +563,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 9,
@@ -545,7 +580,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 5,
@@ -561,7 +597,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 6,
@@ -577,7 +614,8 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
  },
  {
   "piece": 7,
@@ -593,6 +631,60 @@
    1.0,
    1.0
   ],
-  "shared_with": []
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 34,
+  "group": "Penrose (3D)",
+  "solid": "prolate golden rhombohedron",
+  "source": "half (hexagonal cut)",
+  "count": 1,
+  "edges_over_longest": [
+   0.951057,
+   0.951057,
+   0.951057,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "shared_with": [
+   "Platonic icosahedron"
+  ],
+  "status": "not found stated"
+ },
+ {
+  "piece": 33,
+  "group": "Penrose (3D)",
+  "solid": "oblate golden rhombohedron",
+  "source": "half (hexagonal cut)",
+  "count": 1,
+  "edges_over_longest": [
+   0.587785,
+   0.587785,
+   0.587785,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "shared_with": [],
+  "status": "not found stated"
+ },
+ {
+  "piece": 38,
+  "group": "Regular tetrahedron",
+  "solid": "regular tetrahedron",
+  "source": "corner kept, three cut",
+  "count": 1,
+  "edges_over_longest": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "shared_with": [],
+  "status": "known (Conway-Torquato)"
  }
 ]

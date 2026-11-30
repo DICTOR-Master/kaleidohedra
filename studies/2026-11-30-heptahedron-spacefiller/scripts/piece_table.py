@@ -39,6 +39,11 @@ for name, Vs in ARCH11.items():
         vs = list(vs); Cf = V[vs].mean(0); nside = len(vs)
         lab = {3: 'triangle', 4: 'square', 5: 'pentagon', 6: 'hexagon', 8: 'octagon', 10: 'decagon'}[nside]
         add('Archimedean', name, [[np.zeros(3), Cf, V[a], V[b]] for a, b in itertools.combinations(vs, 2) if abs(np.linalg.norm(V[a] - V[b]) - L) < 1e-9], lambda T, lab=lab: f'{lab} face')
+# Penrose halves and the regular-tetrahedron piece (credited)
+def unit2(v): v = np.array(v, float); return v / np.linalg.norm(v) * 2.0
+for nm, E in (('prolate golden rhombohedron', [unit2((0, 1, P)), unit2((1, P, 0)), unit2((P, 0, 1))]), ('oblate golden rhombohedron', [unit2((0, 1, P)), unit2((P, 0, -1)), unit2((-1, -P, 0))])):
+    add('Penrose (3D)', nm, [[np.zeros(3)] + [1.5 * e for e in E]], lambda T: 'half (hexagonal cut)')
+add('Regular tetrahedron', 'regular tetrahedron', [[np.zeros(3), np.array([3., 3, 0]), np.array([3., 0, 3]), np.array([0., 3, 3])]], lambda T: 'corner kept, three cut')
 # distinct pieces per (group, solid, label)
 from collections import OrderedDict, defaultdict
 pieces = OrderedDict()
@@ -47,9 +52,15 @@ bykey = defaultdict(list)
 for (g, s, lab, k), n in pieces.items(): bykey[k].append((g, s, lab, n))
 ids = {k: i + 1 for i, k in enumerate(sorted(bykey, key=lambda k: min(r[0] + r[1] for r in bykey[k])))}
 shared = {k: v for k, v in bykey.items() if len({(r[0], r[1]) for r in v}) > 1}
-out = [dict(piece=ids[k], group=g, solid=s, source=lab, count=n, edges_over_longest=list(k), shared_with=[f"{r[0]} {r[1]}" for r in bykey[k] if (r[0], r[1]) != (g, s)])
+KNOWN = {}
+for (g, s_, lab, k), n_ in pieces.items():
+    if g == 'Regular tetrahedron': KNOWN[k] = 'known (Conway-Torquato)'
+    if g == 'Platonic' and s_ == 'octahedron': KNOWN[k] = 'known (Steinhaus)'
+status = lambda k: KNOWN.get(k, 'not found stated')
+out = [dict(piece=ids[k], group=g, solid=s, source=lab, count=n, edges_over_longest=list(k), shared_with=[f"{r[0]} {r[1]}" for r in bykey[k] if (r[0], r[1]) != (g, s)], status=status(k))
        for (g, s, lab, k), n in pieces.items()]
 json.dump(out, open('/tmp/piece_table.json', 'w'), indent=1)
 print(f"distinct pieces (up to scale): {len(bykey)}; rows: {len(pieces)}; shared across solids: {len(shared)}")
 for k, v in shared.items(): print(f"  piece {ids[k]} shared by: " + '; '.join(f'{r[0]} {r[1]} ({r[2]}, {r[3]})' for r in v))
+print(f"possibly new (not found stated): {sum(1 for k in bykey if k not in KNOWN)} of {len(bykey)}")
 print("FINAL ok" if len(bykey) > 10 else "FINAL FAIL")
