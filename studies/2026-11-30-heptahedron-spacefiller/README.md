@@ -260,3 +260,4 @@ hexagon section) into two halves, eight of which assemble into a truncated octah
 Snapshots; Matematicas Visuales page). Consistent with the line above (O-heptahedron = half cube). Credit at point of use after
 checking the edition/page. Same answer: icosahedron-golden rhombohedra dissections studied by Hafner, Kabai, Coxeter (to check for
 the Cleo-Icos = half prolate rhombohedron statement).
+DICTO 30 Nov (framing for the paper): 'I think it's natural that we find classical figures within our overall structure... this is how a higher law settles local issues.' Classical figures (Steinhaus half-cube/TO, Kepler and Bilinski dodecahedra, triacontahedron, Conway-Torquato piece, Ammann rhombohedra) appear as instances of the one law (three corners at 1/3); AIM 2 (geometry gives laws).
