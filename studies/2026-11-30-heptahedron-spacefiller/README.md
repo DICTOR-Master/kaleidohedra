@@ -237,3 +237,14 @@ of the parallelepiped on (2/3)(X_i - O) (Lean M2a), so piece + point reflection 
   D: parallelepiped, edges 1.3764, 1.7321, 1.7321, angles 37.38, 37.38, 41.81 deg.
 The oblate golden half (116.565 deg) = the same cut of the tetrahedron on the centre and three icosahedron vertices pairwise
 non-adjacent (a face of the great icosahedron): a second icosahedral piece, partner of the Cleo-Icos.
+BIGGER HULLS (30 Nov, DICTO "head on up the ranks of the bigger hulls"; scripts/zono_hulls.py FINAL ok, render_zono.py,
+figures/zonohedral-hulls.png). A zonohedron is tiled by parallelepipeds (one per triple of its vectors, standard fine zonotopal
+tiling); each parallelepiped = two heptahedra (Lean M2a). Exact (volume equal to the zonohedron's, no overlaps by LP):
+  Kepler's rhombic dodecahedron (space-filler) = 4 rhombohedra of 109.47 deg (the T-hull) = 8 T-heptahedra;
+  Bilinski's golden rhombic dodecahedron (space-filler) = 2 prolate + 2 oblate golden rhombohedra = 4 Cleo-Icos heptahedra
+    + 4 oblate halves;
+  rhombic triacontahedron = 10 + 10 = 20 Cleo-Icos heptahedra + 20 oblate halves.
+Ranks so far: 2 pieces (parallelepiped: cube from O, prolate golden from I, 109.47 rhombohedron from T); 8 pieces (Kepler and
+Bilinski dodecahedra, both space-fillers); 40 pieces (triacontahedron). Next ranks: rhombic icosahedron (5+5), Kepler-RD clusters
+into the truncated octahedron?, the 3D Penrose 'ranks' by inflation. Credit: the classical dissections of these zonohedra into
+rhombohedra (Kepler; Bilinski 1960; Coxeter).
