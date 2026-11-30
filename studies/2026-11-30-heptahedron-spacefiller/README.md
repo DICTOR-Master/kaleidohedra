@@ -351,3 +351,8 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
     D: d1 +1, d2 +4 (0.07% open inside 0.9). Control: O d2 +4 again, same as the lattice pilot. No overlaps, no LP rejections.
   So D, I follow the same 1, 4, 10 pattern as T and O (square pyramidal totals). C at d3 still open: this coarse grid reads the cube
   build 3.5% high (faces on grid planes), so its d3 result (+4) is not reliable; the lattice pilot gave +8 with holes.
+- DICTO: "fix the cube at 3 shells". The stall was a fault of the pilot, not the geometry: the voxel box was the hull + 2 units, so
+  candidates poking slightly past it were rejected as off-grid before being tested. Found with an ILP version (`scripts/fill_cube_ilp.py`:
+  all candidates chosen together, exact LP overlap cuts; with pieces allowed past the hull exactly 240 chosen pieces = 10 bodies have
+  their centroid inside). Box widened (hull + 5 units) in `fill_windows.py` (same guard in `fill_windows_any.py`); greedy rerun:
+  C d3 +10 bodies, 98.119% of the hull covered, nothing open inside 0.9. So all five Platonic solids follow 1, 4, 10 (D to d2).

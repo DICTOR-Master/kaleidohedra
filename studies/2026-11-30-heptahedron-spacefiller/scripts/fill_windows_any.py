@@ -20,7 +20,7 @@ for d in range(1, D + 1):
     nx = {(i, rk(np.array(t) + 2 / 3 * (tets[i][m] - tets[i][0]))) for i, t in lay[-1] for m in (1, 2, 3)} - have
     have |= nx; lay.append(nx)
 geo = lambda i, t: cut(list(tets[i])) + np.array(t)
-hullD = ConvexHull(np.vstack([geo(i, t) for i, t in have])); R = np.abs(hullD.points).max() * 1.05
+hullD = ConvexHull(np.vstack([geo(i, t) for i, t in have])); R = np.abs(hullD.points).max() * 1.05 + 3 * np.linalg.norm(gens, axis=1).max()   # wide box: see fill_windows.py fix
 h = R / RES; N = RES; jit = np.array([0.0123, 0.0371, 0.0219]) * h
 eqD = hullD.equations
 def vox(i, t):

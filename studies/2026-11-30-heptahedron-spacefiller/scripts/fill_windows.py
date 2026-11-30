@@ -27,7 +27,7 @@ for d in range(1, D + 1):
     have |= nx; lay.append(nx)
 if INV: tets = tets + [-T for T in tets]
 geo = lambda i, t: cut(list(tets[i])) + np.array(t) * u
-hullD = ConvexHull(np.vstack([geo(i, t) for i, t in have])); R = np.abs(hullD.points).max() + 2 * u
+hullD = ConvexHull(np.vstack([geo(i, t) for i, t in have])); R = np.abs(hullD.points).max() + 5 * u   # 1 Dec fix: +2u cut off candidates near the edge (cube d3 "stall")
 N = int(np.ceil(R / h)); ax_ = (np.arange(-N, N) + 0.5) * h
 X, Y, Z = np.meshgrid(ax_, ax_, ax_, indexing='ij'); P = np.stack([X, Y, Z], -1).reshape(-1, 3) + jit
 inside = lambda H, Q: (Q @ H.equations[:, :3].T + H.equations[:, 3] < 0).all(1)
