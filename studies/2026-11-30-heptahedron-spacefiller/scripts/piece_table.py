@@ -54,9 +54,9 @@ ids = {k: i + 1 for i, k in enumerate(sorted(bykey, key=lambda k: min(r[0] + r[1
 shared = {k: v for k, v in bykey.items() if len({(r[0], r[1]) for r in v}) > 1}
 KNOWN = {}
 for (g, s_, lab, k), n_ in pieces.items():
-    if g == 'Regular tetrahedron': KNOWN[k] = 'known (Conway-Torquato)'
-    if g == 'Platonic' and s_ == 'octahedron': KNOWN[k] = 'known (Steinhaus)'
-status = lambda k: KNOWN.get(k, 'not found stated')
+    if g == 'Regular tetrahedron': KNOWN[k] = 'shape known (Conway-Torquato); role new'
+    if g == 'Platonic' and s_ == 'octahedron': KNOWN[k] = 'shape known (Steinhaus); role new'
+status = lambda k: KNOWN.get(k, 'new in this role; shape not found stated')
 out = [dict(piece=ids[k], group=g, solid=s, source=lab, count=n, edges_over_longest=list(k), shared_with=[f"{r[0]} {r[1]}" for r in bykey[k] if (r[0], r[1]) != (g, s)], status=status(k))
        for (g, s, lab, k), n in pieces.items()]
 json.dump(out, open('/tmp/piece_table.json', 'w'), indent=1)

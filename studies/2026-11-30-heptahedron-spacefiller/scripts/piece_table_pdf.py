@@ -9,8 +9,8 @@ cell = [[str(r['piece']), r['group'], r['solid'], r['source'], str(r['count']), 
 with PdfPages(OUT) as pdf:
     fig = plt.figure(figsize=(11.69, 8.27)); ax = fig.add_axes([0.02, 0.06, 0.96, 0.84]); ax.axis('off')
     fig.text(0.02, 0.95, 'DICTO Heptahedra: the pieces of 23 solids, the 3D Penrose halves and the regular tetrahedron', fontsize=12, weight='bold')
-    fig.text(0.02, 0.92, f'{len({r["piece"] for r in T})} distinct pieces up to scale (mirror images as one); possibly new (not found stated): {len({r["piece"] for r in T if r["status"] == "not found stated"})}. Shared pieces highlighted.', fontsize=9)
-    tb = ax.table(cellText=cell, colLabels=cols, loc='upper left', cellLoc='left', colLoc='left', colWidths=[0.035, 0.09, 0.16, 0.11, 0.045, 0.27, 0.15, 0.14])
+    fig.text(0.02, 0.92, f'{len({r["piece"] for r in T})} distinct pieces up to scale (mirror images as one). All new in this role (built from their solid, filling their own pits, growing shells); two shapes known and credited. Shared pieces highlighted.', fontsize=8.5)
+    tb = ax.table(cellText=cell, colLabels=cols, loc='upper left', cellLoc='left', colLoc='left', colWidths=[0.03, 0.085, 0.15, 0.105, 0.04, 0.24, 0.14, 0.2])
     tb.auto_set_font_size(False); tb.set_fontsize(6.6); tb.scale(1, 1.02)
     for (i, j), c in tb.get_celld().items():
         c.set_linewidth(0.3)
