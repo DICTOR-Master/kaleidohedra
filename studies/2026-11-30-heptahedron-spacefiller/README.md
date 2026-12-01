@@ -421,3 +421,4 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   parallelohedron (not centrally symmetric), so no tiling by translations alone; of the 14 ways to glue two copies face to face
   (either handedness) none is even convex, so no tiling by translates of a convex pair. Whether it tiles with several orientations:
   open (Dehn invariant zero, so not excluded). It is a thin wedge-like solid.
+- 1 Dec: Palomar (DICTO's paste): Challenge renderability check passed; automated review did not complete on the first try and will be retried by Palomar (their side; no action).
