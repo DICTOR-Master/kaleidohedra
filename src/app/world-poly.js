@@ -834,6 +834,41 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     commit();
     return true;
   }
+  // DICTO Heptahedra grow move (DICTO 2026-12-01: pits would only fill the wrong way round). On a cut triangle of a
+  // heptahedron: a copy of the same piece, not turned, moved by v - O, where O is the piece's centre corner and v the
+  // triangle's corner on an edge from O, i.e. by (2/3)(X - O) for the cut corner X. The copies round a corner X fill the
+  // pit at X exactly, and applied again they build the next shell (#126 study: sink_dodeca.py, layer2.py). A pit filler
+  // meets its neighbours pentagon against part of a triangle, never whole face on whole face, so face attach cannot seat it.
+  const isHepta = (id) => !!POLYHEDRA[id]?.hepta;
+  const faceVerts = (f) => f.vertices ?? f;
+  function growFace(n, fi) {
+    const spec = POLYHEDRA[n.shape];
+    if (!isHepta(n.shape) || fi == null || faceVerts(spec.faces[fi]).length !== 3) return null;
+    const small = new Set(spec.faces.map(faceVerts).filter((f) => f.length === 3 || f.length === 6).flat());
+    const o = spec.vertices.findIndex((_, k) => !small.has(k));
+    const v = faceVerts(spec.faces[fi]).find((k) => spec.edges.some(([a, b]) => (a === o && b === k) || (a === k && b === o)));
+    return o < 0 || v == null ? null : { o, v };
+  }
+  function growHepta(n, fi) {
+    const g = growFace(n, fi); if (!g) return false;
+    const spec = POLYHEDRA[n.shape], P = worldPoints(n);
+    const q = new THREE.Quaternion(...n.transform.quaternion);
+    const pos = new THREE.Vector3(...n.transform.position).add(P[g.v].clone().sub(P[g.o]));
+    const pts = spec.vertices.map((v) => new THREE.Vector3(...v).applyQuaternion(q).add(pos));
+    const eps = 1e-6 * edgeLength(spec);
+    const same = (x) => x.shape === n.shape && worldPoints(x).every((p) => pts.some((r) => p.distanceTo(r) < 1e3 * eps));
+    if (nodes.some(same)) { showHudPrompt(t('poly.grow.there', lang()), 3000); return false; }
+    const clash = nodes.some((x) => { const xs = POLYHEDRA[x.shape];
+      return isConvex(spec) && isConvex(xs) ? convexOverlap(spec, pts, xs, worldPoints(x), eps) : clashes(n.shape, pos.toArray(), q.toArray()); });
+    if (clash) { showHudPrompt(t('poly.noRoom', lang()), 3000); return false; }
+    const node = { id: `n${nextId++}`, shape: n.shape, transform: { position: pos.toArray(), quaternion: q.toArray() }, material: getMaterial() };
+    nodes.push(node);
+    connections.push({ nodeA: n.id, vertexA: fi, nodeB: node.id, vertexB: fi, kind: 'grow' });
+    selection = null;
+    commit();
+    refitIfGrown();
+    return true;
+  }
   const attachAt = (id, sel) => (sel.corner != null ? attachCorner(id, sel.node, sel.corner) : attach(id, sel.node, sel.face));
   // Attach shape `id` on face fi of node n, the best fit first; false if it doesn't fit there.
   let lastTurns = null;   // the last face-attached piece's clean turns, for ⟳ Turn
@@ -1135,6 +1170,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     stripBody.innerHTML = `<div class="poly-shapes">${offer.map((id) => { const pinned = isFavourite(id); return `<button type="button" class="poly-shape${id === chosen ? ' chosen' : ''}${pinned ? ' pinned' : ''}" data-shape="${id}" title="${polyShapeName(id).replaceAll('_', ' ')} · ${t(pinned ? 'poly.unpinHint' : 'poly.pinHint', L)}"><canvas></canvas></button>`; }).join('')}
       ${selection ? `<button type="button" class="poly-more" data-more>${t('poly.more', L)}</button>` : ''}
       ${selection && selection.face != null && FOURD.has(selection.node.shape) ? `<button type="button" class="poly-more" data-duoprism>${t('poly.duoprism', L)}</button>` : ''}
+      ${selection && selection.face != null && growFace(selection.node, selection.face) ? `<button type="button" class="poly-more" data-grow title="${t('poly.grow.title', L)}">${t('poly.grow', L)}</button>` : ''}
       ${lastTurns && nodes.some((x) => x.id === lastTurns.node) ? `<button type="button" class="poly-more" data-turn>${t('poly.turn', L)}</button>` : ''}
       ${selection && REWRITE_TARGET[selection.node.shape] ? `<button type="button" class="poly-more" data-transform>${t('poly.transform', L, { name: polyShapeName(REWRITE_TARGET[selection.node.shape]).replaceAll('_', ' ') })}</button>` : ''}
       ${chosen ? `<button type="button" class="poly-clear" data-clear title="${t('poly.clear', L, { name: polyShapeName(chosen).replaceAll('_', ' ') })}">✕</button>` : ''}</div>${isGolden ? goldenRow(L) : ''}${hasRcp ? rcpRow(L) : ''}${kitOn() ? `<div class="poly-golden poly-kit-row"><span>${t(kitDone() ? 'poly.kit.done' : 'poly.kit', L, { name: KITS13[view.kit].label })}</span>${kitCells() ? `<button type="button" data-cells aria-pressed="${!!view.cells}" title="${t('poly.cells.title', L)}">${t('poly.cells', L)}</button>` : ''}${kitIco() ? `<button type="button" data-pacioli aria-pressed="${!!view.pacioli}" title="${t('poly.pacioli.title', L)}">${t('poly.pacioli', L)}</button>` : ''}<button type="button" data-kit-off title="${t('poly.kit.off', L)}">✕</button></div>` : ''}${hasHintRow || hasBestRow ? `<div class="poly-golden">${hasHintRow ? `<button type="button" data-hints aria-pressed="${view.hints && !view.bestFits}" title="${t('poly.hints.title', L)}">${t('poly.hints', L)}</button>` : ''}${hasBestRow ? `<button type="button" data-best aria-pressed="${view.bestFits}" title="${t('poly.best.title', L)}">${t('poly.best', L)}</button>` : ''}${hasCopy ? `<button type="button" class="poly-copy-build" data-copy-build title="${t('poly.copyBuild.title', L)}">${t('poly.copyBuild', L)}</button>` : ''}</div>${hasBestRow && view.bestFits ? bestRow(L) : ''}` : ''}${hasParts ? `<label class="poly-golden">${t('poly.parts', L)} <select data-parts>${PART_VIEWS.filter((v) => v === 'solid' || nodes.some((n) => PART_PICK[n.shape]?.[v])).map((v) => `<option value="${v}"${v === view.parts ? ' selected' : ''}>${t(`poly.parts.${v}`, L)}</option>`).join('')}</select></label>` : ''}${hasStar ? starRow(L) : ''}${hasVac ? vacEntry(L) : ''}${hasGcut ? gcutEntry(L) : ''}`;
@@ -1200,6 +1236,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     if ('bestPick' in b.dataset) { placeSlot(Number(b.dataset.bestPick)); return; }
     if ('transform' in b.dataset && selection) { transform(selection.node); return; }
     if ('duoprism' in b.dataset && selection) { duoprism(selection.node, selection.face); return; }
+    if ('grow' in b.dataset && selection) { growHepta(selection.node, selection.face); return; }
     if ('goldenNext' in b.dataset) { if (!takeAssembly(withNextSafePiece({ nodes, connections }))) showHudPrompt(t('poly.golden.none', lang()), 3000); return; }
     if ('goldenStep' in b.dataset) {
       const r = withNextRecipePiece({ nodes, connections }, recipe);
