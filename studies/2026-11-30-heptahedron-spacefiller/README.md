@@ -398,3 +398,12 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   1 exact counts, no overlaps (largest LP depth 2.7e-11) for all six. 10 new pieces: the table now has 53 distinct pieces from 31
   solids + Penrose halves + the regular piece, one shared. Pieces without a mirror plane tile with their mirror images (Corollary 2).
   Figure catalan13-bodies.png (all 13 Catalan solids, colour by face kind).
+- 1 Dec: B1NR RINGS ON THE BODIES (DICTO "an interesting connection with my B1NR work ... the ring build first"; render_rings.py).
+  Exact by construction: neighbouring hexagons of a body share the middle third of a solid edge, so the midpoint of the shared
+  hexagon edge is the solid's edge midpoint = a vertex of its rectification. One ring per hexagon (its inscribed circle) passes
+  through its 3 tie points, and neighbouring rings touch there: icosahedron body (20 Cleo-Icos heptahedra) = 20 rings tied at the
+  30 vertices of the icosidodecahedron (his ID ring build), the pentagonal gaps over the 12 pentagonal pits; octahedron body = 8
+  rings at the 12 cuboctahedron vertices, square gaps over the 6 squares. Hexagon side 1: tie points 3/2 apart = the ID edge.
+  DICTO: "they all just miss the extra long remaining limb of the heptahedra" (the rings and caps carry the outer cut face only;
+  the long limb to the kept corner at the centre is what a hollow ring/cap shell leaves out). To discuss: what physical part
+  could be the limb (a bottle neck?).
