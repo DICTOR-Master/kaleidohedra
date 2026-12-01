@@ -56,7 +56,9 @@ import { t, tn, tFor } from './i18n.js';
 import { polyShapeEdges, polyShapeName } from './poly-shapes.js';
 import { FAMILY_META, familyIds, familiesFor, pairPartners } from '../krp-core/src/polyhedra/families.js';
 import { TRANSITIONAL_IDS } from '../krp-core/src/polyhedra/transitional.js';
-import { POLYHEDRA, KITS13, KIT13_ADDITION_IDS, mosseriSadocTile, REULEAUX_ADDITION_IDS, HEPTA_ADDITION_IDS, STAR_CORES_SOLID_IDS, KAGEMUSHA_CREST_IDS, STAR_CORES_SHAPE_IDS, NARCISSUS_IDS } from '../krp-core/src/polyhedra/index.js';
+import { POLYHEDRA, KITS13 as KITS13_BASE, KIT13_ADDITION_IDS, mosseriSadocTile, REULEAUX_ADDITION_IDS, HEPTA_ADDITION_IDS, STAR_CORES_SOLID_IDS, KAGEMUSHA_CREST_IDS, STAR_CORES_SHAPE_IDS, NARCISSUS_IDS } from '../krp-core/src/polyhedra/index.js';
+import { HEPTA_KITS } from './hepta-moves.js';
+const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS }; // + the DICTO Heptahedra recipes (DICTO 2026-12-02), listed in their own family
 import { hexoctPreviewEdges } from './hexoct-geometry.js';
 import { mandalaPreviewEdges } from './mandala-geometry.js';
 import { bitruncPreviewEdges } from './world-bitrunc.js';
@@ -1432,7 +1434,9 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
           <span class="dim-wizard-row-text"><span class="dim-wizard-label">${k.label}</span><span class="dim-wizard-desc">${tn('wiz.poly.kitCount', L, k.entries.length)}</span></span>
         </button>`).join('');
     const kits = key === DICTO_POLY.key && !picker ? [['cleo', 'wiz.poly.kitsCleo'], ['sets', 'wiz.poly.kitsSets'], ['stars', 'wiz.poly.kitsStars'], ['13', 'wiz.poly.kits'], ['octet', 'wiz.poly.kitsOctet']].map(([g, title]) => `<div class="poly-section" data-section="kits-${g}"><div class="poly-section-title">${t(title, L)}</div>
-          <div class="dim-wizard-grid dicto-block" style="${style}">${kitCards(g)}</div></div>`).join('') : '';
+          <div class="dim-wizard-grid dicto-block" style="${style}">${kitCards(g)}</div></div>`).join('')
+      : key === 'DICTO_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-hepta"><div class="poly-section-title">${t('wiz.poly.kitsHepta', L)}</div>
+          <div class="dim-wizard-grid dicto-block" style="${style}">${kitCards('hepta')}</div></div>` : '';
     bodyEl.innerHTML = `
       ${back(L)}
       <div class="dim-wizard-sub"><b>${polyLabel(key)}</b> · ${t('wiz.poly.shapes', L)}</div>

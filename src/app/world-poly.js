@@ -6,7 +6,9 @@
 // Saved in Polyhedraverse's own form (krp-core assembly: nodes with a shape and a transform), so a
 // build moves between this world and the old site by Export/Import.
 import * as THREE from 'three';
-import { POLYHEDRA, isFaceEligibleForAttach, HEXA_PARTS, DODECA13_PARTS, KITS13 } from '../krp-core/src/polyhedra/index.js';
+import { POLYHEDRA, isFaceEligibleForAttach, HEXA_PARTS, DODECA13_PARTS, KITS13 as KITS13_BASE } from '../krp-core/src/polyhedra/index.js';
+import { HEPTA_KITS } from './hepta-moves.js';
+import { isHeptaBuild, heptaRuleSlots, orderedKitSlot } from './hepta-rules.js';
 import { facesCongruent } from '../krp-core/src/polyhedra/core.js';
 import { faceAttachOptions } from '../krp-core/src/assembly/faceAttach.js';
 import { rankFaceAttachOptions, isConvex, convexOverlap } from '../krp-core/src/assembly/faceRegistration.js';
@@ -48,6 +50,8 @@ import { GCUT_SOLIDS, GCUT_IDS, GCUT_STOPS, X_MIN as GCUT_X_MIN, X_MAX as GCUT_X
 
 export { polyShapeEdges, polyShapeName } from './poly-shapes.js';
 
+// The 13s kits and, for the DICTO Heptahedra (DICTO 2026-12-02), the exact build recipes as kits taken one step at a time.
+const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS };
 const STORAGE_KEY = storageKey('poly-world');
 const EDGE_COLOR = 0x0b1220;
 const DEFAULT_SHAPE = 'DODECAHEDRON';
@@ -395,7 +399,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   // ---- best fits (DICTO 2026-10-13: "a helper outline, possible placements, and offer best matches only"): for any build, the
   // three places where a piece closes the most faces flush (krp-core bestFits.js), drawn as ghosts in rank colours and listed in
   // the panel with their names. Worked out a moment after each change, so the screen never waits on it.
-  const BEST_COLOURS = [0xffc857, 0x4dd0e1, 0xc792ea];
+  const BEST_COLOURS = [0xffc857, 0x4dd0e1, 0xc792ea, 0xf08fc0, 0x9fb4c8, 0xffa07a, 0xe8e8e8]; // DICTO Heptahedra: six rule moves + the mirror (light grey)
   let bestState = { key: '', slots: [], glow: new Map(), busy: false };
   function bestHints() {
     const key = JSON.stringify([chosen, nodes.map((n) => [n.shape, n.transform])]);
@@ -404,7 +408,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       setTimeout(() => {
         const last = nodes.at(-1);
         let slots = [];
-        try { slots = bestFits(nodes, POLYHEDRA, { near: last?.transform.position, chosen, preferred: queue(), count: 3, maxFaces: 8 }); } catch (err) { console.warn('best fits', err); }
+        try { slots = isHeptaBuild(nodes) ? heptaRuleSlots(nodes, POLYHEDRA, { count: 6 }) : bestFits(nodes, POLYHEDRA, { near: last?.transform.position, chosen, preferred: queue(), count: 3, maxFaces: 8 }); } catch (err) { console.warn('best fits', err); }
         bestState = { key, slots: slots.map((sl, i) => ({ ...sl, colour: BEST_COLOURS[i] })), glow: glowFor(slots), busy: false };
         if (active && view.bestFits) { rebuild(); renderPanel(); }
       }, 30);
@@ -419,6 +423,10 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     const key = JSON.stringify([view.kit, nodes.map((n) => [n.shape, n.transform])]);
     if (kitCache.key === key) return kitCache;
     const kit = KITS13[view.kit], kinds = [...new Set(kit.entries.map((e) => e.shape))];
+    if (kit.ordered) { // a recipe (DICTO Heptahedra): only its next step, as a ghost to tap
+      kitCache = { key, slots: orderedKitSlot(nodes, POLYHEDRA, kit, kitFrame(nodes, POLYHEDRA, kit)).map((sl) => ({ ...sl, colour: KIT_COLOURS[0] })), glow: new Map() };
+      return kitCache;
+    }
     const slots = kitSlots(nodes, POLYHEDRA, kit, { near: nodes.at(-1)?.transform.position, cap: 12 })
       .map((sl) => ({ ...sl, colour: KIT_COLOURS[kinds.indexOf(sl.shape) % KIT_COLOURS.length] }));
     kitCache = { key, slots, glow: new Map() };
@@ -1110,7 +1118,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     const st = bestHints();
     if (st.busy) return `<div class="poly-golden poly-best-status">${t('poly.best.finding', L)}</div>`;
     if (!st.slots.length) return `<div class="poly-golden poly-best-status">${t('poly.best.none', L)}</div>`;
-    return `<div class="poly-golden poly-best">${st.slots.map((sl, i) => `<button type="button" data-best-pick="${i}" style="border-color:#${sl.colour.toString(16).padStart(6, '0')};color:#${sl.colour.toString(16).padStart(6, '0')}">${polyShapeName(sl.shape).replaceAll('_', ' ')} · ${t(sl.closes === 1 ? 'poly.best.closes1' : 'poly.best.closes', L, { n: sl.closes })}</button>`).join('')}</div>`;
+    return `<div class="poly-golden poly-best">${st.slots.map((sl, i) => `<button type="button" data-best-pick="${i}" style="border-color:#${sl.colour.toString(16).padStart(6, '0')};color:#${sl.colour.toString(16).padStart(6, '0')}">${sl.move ? t(`poly.hepta.${sl.move}`, L) : `${polyShapeName(sl.shape).replaceAll('_', ' ')} · ${t(sl.closes === 1 ? 'poly.best.closes1' : 'poly.best.closes', L, { n: sl.closes })}`}</button>`).join('')}</div>`;
   }
   function renderPanel() {
     disposers.forEach((d) => d()); disposers = [];
@@ -1120,8 +1128,10 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     const hasHintRow = active && !spherical && hasHints();
     const hasBestRow = active && !spherical && nodes.length > 0;
     const hasCopy = hasBestRow && hasAttached(nodes, connections);
-    const hasStar = !!starTarget() || (active && starStep.on);
-    const hasVac = !!vacTarget() || (active && vacuus.on);
+    // DICTO 2026-12-02: a DICTO Heptahedra build offers only its own moves; Star step and DICTO Vacuus stay out of it.
+    const heptaOnly = isHeptaBuild(nodes);
+    const hasStar = !heptaOnly && (!!starTarget() || (active && starStep.on));
+    const hasVac = !heptaOnly && (!!vacTarget() || (active && vacuus.on));
     const hasGcut = !!gcutTarget() || (active && gcut.on);
     const show = active && !spherical && (selection || chosen || isGolden || hasParts || hasRcp || hasHintRow || hasBestRow || hasStar || hasVac || hasGcut);
     panel.classList.toggle('visible', Boolean(show));
