@@ -407,3 +407,13 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   DICTO: "they all just miss the extra long remaining limb of the heptahedra" (the rings and caps carry the outer cut face only;
   the long limb to the kept corner at the centre is what a hollow ring/cap shell leaves out). To discuss: what physical part
   could be the limb (a bottle neck?).
+- 1 Dec: HALF-CUBE SEARCH, boxes up to 4 (job halfcube, scripts/halfcube_search.py, 475 s): 24 convex unions of whole and half
+  cubes up to symmetry: 20 boxes and the 4 shapes of the pilot (half cube; quarter, half and whole truncated octahedron). Nothing new
+  beyond 2x2x2: a slanted face must cut every cube it crosses through its centre, which only small shapes allow. So one cube grid
+  gives no new convex classes.
+- 1 Dec: MIXING PIECES OF DIFFERENT SOLIDS (DICTO "try mixing pieces from different solids"; scripts/mix_pieces.py; piece_reps.pkl
+  from piece_table.py): faces of the 53 pieces matched up to scale and reflection (1234 face matchings between pieces of different
+  solids), piece B scaled and glued on the other side, union kept if convex. Exactly one convex two-piece solid: the triakis
+  tetrahedron piece + the tetrahedron piece (mirror image) on a pentagon: 4 triangles + 4 hexagons, 12 vertices, not uniform
+  (shortest distances 0.189, 0.192, 0.208, ...; dihedral angles 35.3 to 144.7 degrees), so a new irregular truncated-tetrahedron-type
+  solid, Dehn invariant zero (sum of two zero ones). Whether it tiles space: open. The other 1231 gluings are non-convex.

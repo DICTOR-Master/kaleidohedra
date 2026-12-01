@@ -18,8 +18,11 @@ def tkey(T):
         k = tuple(round(x / m, 6) for x in e); best = k if best is None or k < best else best
     return best
 rows = []
+REP = {}
 def add(group, solid, tets, label_of):
-    for T in tets: rows.append((group, solid, label_of(T), tkey(T)))
+    for T in tets:
+        k = tkey(T); rows.append((group, solid, label_of(T), k))
+        REP.setdefault(k, (group, solid, label_of(T), [np.array(x, float) for x in T]))
 names_p = {'dodecahedron': 'D', 'icosahedron': 'I', 'cube': 'C', 'tetrahedron': 'T', 'octahedron': 'O'}
 for nm in ['dodecahedron', 'icosahedron', 'cube', 'tetrahedron', 'octahedron']:
     add('Platonic', nm, PLAT[nm], lambda T: 'face pyramid' if nm in ('icosahedron', 'tetrahedron', 'octahedron') else 'face-centre split')
@@ -77,6 +80,7 @@ status = lambda k: KNOWN.get(k, 'not found stated')
 out = [dict(piece=ids[k], group=g, solid=s, source=lab, count=n, edges_over_longest=list(k), shared_with=[f"{r[0]} {r[1]}" for r in bykey[k] if (r[0], r[1]) != (g, s)], status=status(k))
        for (g, s, lab, k), n in pieces.items()]
 json.dump(out, open('/tmp/piece_table.json', 'w'), indent=1)
+import pickle; pickle.dump({ids[k]: v for k, v in REP.items()}, open('/tmp/piece_reps.pkl', 'wb'))   # one tetrahedron per piece (kept corner first)
 print(f"distinct pieces (up to scale): {len(bykey)}; rows: {len(pieces)}; shared across solids: {len(shared)}")
 for k, v in shared.items(): print(f"  piece {ids[k]} shared by: " + '; '.join(f'{r[0]} {r[1]} ({r[2]}, {r[3]})' for r in v))
 print(f"possibly new (not found stated): {sum(1 for k in bykey if k not in KNOWN)} of {len(bykey)}")
