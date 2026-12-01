@@ -56,7 +56,7 @@ import { t, tn, tFor } from './i18n.js';
 import { polyShapeEdges, polyShapeName } from './poly-shapes.js';
 import { FAMILY_META, familyIds, familiesFor, pairPartners } from '../krp-core/src/polyhedra/families.js';
 import { TRANSITIONAL_IDS } from '../krp-core/src/polyhedra/transitional.js';
-import { POLYHEDRA, KITS13, KIT13_ADDITION_IDS, mosseriSadocTile, REULEAUX_ADDITION_IDS, STAR_CORES_SOLID_IDS, KAGEMUSHA_CREST_IDS, STAR_CORES_SHAPE_IDS, NARCISSUS_IDS } from '../krp-core/src/polyhedra/index.js';
+import { POLYHEDRA, KITS13, KIT13_ADDITION_IDS, mosseriSadocTile, REULEAUX_ADDITION_IDS, HEPTA_ADDITION_IDS, STAR_CORES_SOLID_IDS, KAGEMUSHA_CREST_IDS, STAR_CORES_SHAPE_IDS, NARCISSUS_IDS } from '../krp-core/src/polyhedra/index.js';
 import { hexoctPreviewEdges } from './hexoct-geometry.js';
 import { mandalaPreviewEdges } from './mandala-geometry.js';
 import { bitruncPreviewEdges } from './world-bitrunc.js';
@@ -754,7 +754,7 @@ const R_LATTICES = LATTICES_3D.filter((l) => !SHARED_WORLDS.includes(l.key));
 // above them in DICTO's livery; 4D Polytopes waits for D5.
 // DICTO Transitional Shells first: DICTO's newest work at the top (DICTO 2026-10-08), in DICTO's livery.
 // The Reuleaux Platonic Solids next (DICTO 2026-10-23: DICTO's paper #45, in DICTO's livery).
-const POLY_FAMILIES = ['DICTO_TRANSITIONAL', 'REULEAUX_PLATONIC', 'PLATONIC', 'ARCHIMEDEAN', 'CATALAN', 'JOHNSON', 'DELTAHEDRA', 'PRISMS', 'ANTIPRISMS', 'STELLATIONS', 'PARALLELOHEDRA', 'SPACE_FILLING_PAIRS', 'BRIDGES_3D', 'APERIODIC', 'MOSSERI_SADOC', 'MISCELLANEOUS'];
+const POLY_FAMILIES = ['DICTO_TRANSITIONAL', 'REULEAUX_PLATONIC', 'DICTO_HEPTAHEDRA', 'PLATONIC', 'ARCHIMEDEAN', 'CATALAN', 'JOHNSON', 'DELTAHEDRA', 'PRISMS', 'ANTIPRISMS', 'STELLATIONS', 'PARALLELOHEDRA', 'SPACE_FILLING_PAIRS', 'BRIDGES_3D', 'APERIODIC', 'MOSSERI_SADOC', 'MISCELLANEOUS'];
 // DICTO's own work, shown in DICTO's livery (silver) at the top of its app's block (DICTO 2026-10-09);
 // it still opens in its app. Lattices and worlds by key, single pieces by action, and DICTO's
 // Polyhedraverse pieces gathered from across its families.
@@ -768,7 +768,7 @@ const DICTO_POLY = { key: 'DICTO_PIECES', label: "DICTO's pieces", ids: [...NARC
 export const DICTO_PIECE_IDS = DICTO_POLY.ids;
 // The shape a face was tapped on, while picking: its space-filling partners come first (as the old site).
 let partnerIds = [];
-const gold = (id) => (DICTO_POLY.ids.includes(id) || TRANSITIONAL_IDS.includes(id) || REULEAUX_ADDITION_IDS.includes(id) ? ' dicto-gold' : '');
+const gold = (id) => (DICTO_POLY.ids.includes(id) || TRANSITIONAL_IDS.includes(id) || REULEAUX_ADDITION_IDS.includes(id) || HEPTA_ADDITION_IDS.includes(id) ? ' dicto-gold' : '');
 const polyIds = (key) => (key === 'PARTNERS' ? partnerIds : key === DICTO_POLY.key ? DICTO_POLY.ids.filter((id) => polyShapeName(id) !== id) : key === 'FAVOURITES' ? favourites() : key === 'RECENT' ? recent() : key === 'STARS' ? STAR_POLYHEDRON_IDS : familyIds(key));
 const polyLabel = (key) => (key === 'PARTNERS' ? t('poly.d.pairs', getSettings().language) : key === DICTO_POLY.key ? DICTO_POLY.label : key === 'FAVOURITES' ? t('wiz.poly.favourites', getSettings().language) : key === 'RECENT' ? t('wiz.poly.recent', getSettings().language) : key === 'STARS' ? 'Kepler–Poinsot' : FAMILY_META[key].label);
 // ---- the shape browser (step D4, DICTO 2026-10-09: inside DICTO) ----
@@ -1546,6 +1546,8 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     // The Reuleaux Platonic Solids (DICTO 2026-10-23): DICTO's idea, paper #45, its DICTO DOI, and the world with the film.
     const rl = POLYHEDRA[id]?.reuleaux;
     if (rl) out.push(`<div class="poly-credit" data-credit="reuleaux">${t('pv.detail.reuleaux', L, { solid: t(`rl.src.${rl.source}`, L) })} <button type="button" data-reuleaux>Kaleidohedra</button></div>`);
+    // The DICTO Heptahedra (DICTO 2026-11-30): paper #126, its DICTO DOI, the construction and Conway and Torquato's credit.
+    if (POLYHEDRA[id]?.hepta) out.push(`<div class="poly-credit" data-credit="hepta">${t('pv.detail.hepta', L)}</div>`);
     return out.join('');
   }
 

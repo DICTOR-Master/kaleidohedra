@@ -13,6 +13,8 @@ export function polyShapeEdges(id) {
   if (s.curved) { const S = s.curved.seams, out = []; for (let i = 0; i < S.length; i += 6) out.push([[S[i], S[i + 1], S[i + 2]], [S[i + 3], S[i + 4], S[i + 5]]]); return out; }
   return s.edges.map(([a, b]) => [s.vertices[a], s.vertices[b]]);
 }
-// The Reuleaux Platonic Solids (DICTO 2026-10-21, #45) by the names Kaleidohedra's Reuleaux world gives them, in the chosen language.
+// The Reuleaux Platonic Solids (DICTO 2026-10-21, #45) by the names Kaleidohedra's Reuleaux world gives them, and the DICTO
+// Heptahedra (DICTO 2026-11-30, #126) with their solids' names, in the chosen language.
 export const polyShapeName = (id, L = getSettings().language) => (polytope4D(id) ? polytopeTitle(polytope4D(id))
-  : getAnySpec(id)?.reuleaux ? t(`rl.name.${getAnySpec(id).reuleaux.key}`, L) : getAnySpec(id)?.name ?? id);
+  : getAnySpec(id)?.reuleaux ? t(`rl.name.${getAnySpec(id).reuleaux.key}`, L)
+  : getAnySpec(id)?.hepta ? t(`hepta.name.${getAnySpec(id).hepta.key}`, L) : getAnySpec(id)?.name ?? id);
