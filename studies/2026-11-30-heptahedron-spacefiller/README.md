@@ -417,3 +417,7 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   tetrahedron piece + the tetrahedron piece (mirror image) on a pentagon: 4 triangles + 4 hexagons, 12 vertices, not uniform
   (shortest distances 0.189, 0.192, 0.208, ...; dihedral angles 35.3 to 144.7 degrees), so a new irregular truncated-tetrahedron-type
   solid, Dehn invariant zero (sum of two zero ones). Whether it tiles space: open. The other 1231 gluings are non-convex.
+- 1 Dec: THE MIXED SOLID, TILING TEST (scripts/tile_mixed.py) AND RENDER (render_mixed.py, figures/mixed-solid.png). Not a
+  parallelohedron (not centrally symmetric), so no tiling by translations alone; of the 14 ways to glue two copies face to face
+  (either handedness) none is even convex, so no tiling by translates of a convex pair. Whether it tiles with several orientations:
+  open (Dehn invariant zero, so not excluded). It is a thin wedge-like solid.

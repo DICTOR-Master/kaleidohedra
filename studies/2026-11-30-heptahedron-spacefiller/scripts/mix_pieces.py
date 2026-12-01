@@ -64,6 +64,7 @@ for (ka, A), (kb, B) in itertools.combinations_with_replacement(sorted(pieces.it
                 for (e1, i1), (e2, i2) in itertools.combinations(fac.items(), 2):
                     if len(i1 & i2) >= 2: DIH.append(round(float(np.degrees(np.arccos(-np.dot(e1[:3], e2[:3])))), 3))
                 found[key][-1] += (E[:4], sorted(set(DIH)))
+                if len(found[key]) == 1: pickle.dump({'A': VA, 'B': VBp, 'names': (A[1], B[1])}, open('/tmp/mixed_M.pkl', 'wb'))
 print(f"face pairs tried (with matchings): {tried}; convex two-piece solids from different solids: {sum(len(v) for v in found.values())}, {len(found)} distinct shapes")
 for key, lst in sorted(found.items(), key=lambda x: (len(x[0][0]), x[0][1])):
     kinds = {k: key[0].count(k) for k in sorted(set(key[0]))}
