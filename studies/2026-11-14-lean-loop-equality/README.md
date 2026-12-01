@@ -696,3 +696,11 @@ of a four-point set (sum over translates of G18, as in shape_sum18), so independ
 its orbit; sum_orbits: a sum over a disjoint union of orbits = sum over representatives x orbit sizes. Standard axioms; negative
 control (a shift by (1, 0) claimed to keep classes) fails. Next, 3c: kernel data for l = 18 (27 orbit representatives per
 pattern, their orbits as explicit images, Z18 = disjoint union checked by decide) and the reduced sums against the registered law.
+1 Dec: LENGTH 20, MILESTONE 3c (a): THE LENGTH-18 CONTROL PASSES (branch law20). Orbits18.lean (l20/gen_orbits18.py from the
+registered U18): 131 classes in 27 orbits; orb18_members (every witness: member = representative mapped by one of the six column
+maps, then translated by (3i, 3j)) and orb18_perm (the members are exactly U18) by kernel, 4 s, 3.9 GB. Reduced18.lean
+(l20/gen_reduced18.py): 80 theorems R18_*: for every root/far letter pattern and site kind, the sum over the 27 representatives of
+orbit size x the table value combZ (rowW ..) (rowA ..) = coefK j u * dHex a1 b1, #102's law; build 16 min (shared with two leftover
+duplicate processes from my first launches, stopped on DICTO's word), peak 6.2 GB; standard axioms; negative control (law + 1 in
+one case) rejected. Still to do for milestone 3: the assembly theorem, full sum over U18 = reduced sum (from orb18_* + valS
+invariance + shapeVal18_eq), so the reduced data can replace the full data in the proof chain.
