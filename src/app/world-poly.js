@@ -8,7 +8,7 @@
 import * as THREE from 'three';
 import { POLYHEDRA, isFaceEligibleForAttach, HEXA_PARTS, DODECA13_PARTS, KITS13 as KITS13_BASE } from '../krp-core/src/polyhedra/index.js';
 import { HEPTA_KITS } from './hepta-moves.js';
-import { isHeptaBuild, heptaRuleSlots, orderedKitSlot } from './hepta-rules.js';
+import { isHeptaBuild, heptaRuleSlots, heptaFaceSlots, orderedKitSlot } from './hepta-rules.js';
 import { facesCongruent } from '../krp-core/src/polyhedra/core.js';
 import { faceAttachOptions } from '../krp-core/src/assembly/faceAttach.js';
 import { rankFaceAttachOptions, isConvex, convexOverlap } from '../krp-core/src/assembly/faceRegistration.js';
@@ -399,6 +399,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   // ---- best fits (DICTO 2026-10-13: "a helper outline, possible placements, and offer best matches only"): for any build, the
   // three places where a piece closes the most faces flush (krp-core bestFits.js), drawn as ghosts in rank colours and listed in
   // the panel with their names. Worked out a moment after each change, so the screen never waits on it.
+  const HEPTA_MOVE_COLOURS = { turn: 0xffc857, flip: 0x4dd0e1, slide: 0xc792ea, mirror: 0xe8e8e8, pit: 0xf08fc0 };
   const BEST_COLOURS = [0xffc857, 0x4dd0e1, 0xc792ea, 0xf08fc0, 0x9fb4c8, 0xffa07a, 0xe8e8e8]; // DICTO Heptahedra: six rule moves + the mirror (light grey)
   let bestState = { key: '', slots: [], glow: new Map(), busy: false };
   function bestHints() {
@@ -464,7 +465,32 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   const kitDone = () => kitOn() && nodes.length >= KITS13[view.kit].entries.length && !kitHints().slots.length;
   // Outlines of a kit on screen: the pieces go see-through and taps go to the outlines (✕ on the kit row hands them back).
   const kitGuiding = () => kitOn() && view.hints && !view.bestFits && kitHints().slots.length > 0;
+  // DICTO 2026-12-02 (play-test: "too many options ... it should just go from where you select the position", "shouldn't show an
+  // option till you tap"): a DICTO Heptahedra build shows nothing until a face is tapped; then the one piece the rule puts there
+  // (a further tap on that face: the next such piece, after the last: none); a tap on the ghost places it.
+  let heptaPick = null; // { key: 'nodeId:face', slots, i }
+  const heptaTapMode = () => isHeptaBuild(nodes) && !kitOn();
+  function heptaNext() {
+    heptaPick.i++;
+    if (heptaPick.i >= heptaPick.slots.length) heptaPick = null;
+    else { const sl = heptaPick.slots[heptaPick.i]; showHudPrompt(`${t(`poly.hepta.${sl.move}`, lang())} · ${heptaPick.i + 1}/${heptaPick.slots.length}`, 2500); }
+    rebuild(); renderPanel();
+  }
+  // one floating button above the build's note while a ghost shows (the side panel may be closed on a PC): Place, its move named
+  let heptaPlaceBtn = null;
+  function syncHeptaPlace() {
+    if (!heptaPlaceBtn) {
+      heptaPlaceBtn = document.createElement('button'); heptaPlaceBtn.type = 'button'; heptaPlaceBtn.dataset.heptaPlace = '1';
+      heptaPlaceBtn.style.cssText = 'position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:901;display:none;color:#eaf6ff;background:rgba(0,0,0,0.6);border:2px solid;border-radius:8px;padding:8px 18px;font:var(--text-m)/1.4 var(--font-ui);cursor:pointer';
+      heptaPlaceBtn.addEventListener('click', (e) => { e.stopPropagation(); placeSlot(0); });
+      document.body.append(heptaPlaceBtn);
+    }
+    const sl = active && heptaPick ? heptaPick.slots[heptaPick.i] : null;
+    heptaPlaceBtn.style.display = sl ? 'block' : 'none';
+    if (sl) { heptaPlaceBtn.style.borderColor = `#${sl.colour.toString(16).padStart(6, '0')}`; heptaPlaceBtn.textContent = t('poly.hepta.place', lang(), { move: t(`poly.hepta.${sl.move}`, lang()) }); }
+  }
   function hints() {
+    if (heptaTapMode()) return heptaPick ? { slots: [heptaPick.slots[heptaPick.i]], glow: new Map() } : { slots: [], glow: new Map() };
     if (view.bestFits) return nodes.length ? bestHints() : { slots: [], glow: new Map() };
     if (kitOn()) return view.hints ? kitHints() : { slots: [], glow: new Map() };
     if (!view.hints || !hasHints()) return { slots: [], glow: new Map() };
@@ -592,6 +618,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
 
   function rebuild() {
     clearGroup();
+    syncHeptaPlace();
     starStep.setVisible(active);
     vacuus.setVisible(active);
     gcut.setVisible(active);
@@ -905,7 +932,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     commit();
   }
 
-  function commit() { if (starStep.on) starStep.reset(); if (vacuus.on) { vacuus.reset(); vacShape = null; } if (gcut.on) { gcut.reset(); gcutNode = null; } save(); rebuild(); onChange(); renderPanel(); renderName(); }
+  function commit() { heptaPick = null; if (starStep.on) starStep.reset(); if (vacuus.on) { vacuus.reset(); vacShape = null; } if (gcut.on) { gcut.reset(); gcutNode = null; } save(); rebuild(); onChange(); renderPanel(); renderName(); }
   function handleTap(hit, mode) {
     const kind = hit.object.userData.poly;
     if (kind === 'outline') {
@@ -915,12 +942,30 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       refitIfGrown();
       return true;
     }
-    if (kind === 'ghost') { if (mode === 'chisel' || mode === 'paint') return false; return placeSlot(hit.object.userData.slot); }
+    if (kind === 'ghost') {
+      if (mode === 'chisel' || mode === 'paint') return false;
+      // a heptahedra build (DICTO 2026-12-02, "1 first"): a click on the ghost is a click on the face it covers: the next option,
+      // after the last none; only the Place button places it, so no click on the build ever leaves a stray piece
+      if (heptaTapMode() && heptaPick) { heptaNext(); return true; }
+      return placeSlot(hit.object.userData.slot);
+    }
     if (kind !== 'piece' && kind !== 'sphere') return false;
     const rec = kind === 'sphere' ? { node: hit.object.userData.node, face: null } : faceOwner[hit.faceIndex];
     const n = rec?.node;
     if (!n) return false;
     if (mode === 'chisel') { remove(n); return true; }
+    if (mode !== 'paint' && heptaTapMode() && rec.face != null) {
+      const key = `${n.id}:${rec.face}`;
+      if (heptaPick?.key === key) { heptaNext(); return true; }
+      else {
+        const slots = heptaFaceSlots(nodes, POLYHEDRA, nodes.indexOf(n), rec.face).map((sl) => ({ ...sl, colour: HEPTA_MOVE_COLOURS[sl.move] }));
+        heptaPick = slots.length ? { key, slots, i: 0 } : null;
+        if (!slots.length) showHudPrompt(t('poly.hepta.none', lang()), 2500);
+      }
+      if (heptaPick) { const sl = heptaPick.slots[heptaPick.i]; showHudPrompt(`${t(`poly.hepta.${sl.move}`, lang())}${heptaPick.slots.length > 1 ? ` · ${heptaPick.i + 1}/${heptaPick.slots.length}` : ''}`, 2500); }
+      rebuild(); renderPanel(); refitIfGrown();
+      return true;
+    }
     if (mode === 'paint') {
       const m = getMaterial();
       if (n.material === m) return false;
@@ -1126,8 +1171,8 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     const hasParts = active && !spherical && nodes.some((n) => PART_PICK[n.shape]);
     const hasRcp = active && !spherical && rcpRoot() && nodes.length === 1;
     const hasHintRow = active && !spherical && hasHints();
-    const hasBestRow = active && !spherical && nodes.length > 0;
-    const hasCopy = hasBestRow && hasAttached(nodes, connections);
+    const hasBestRow = active && !spherical && nodes.length > 0 && !heptaTapMode(); // heptahedra: tap a face instead
+    const hasCopy = active && !spherical && nodes.length > 0 && hasAttached(nodes, connections); // kept in a heptahedra build too
     // DICTO 2026-12-02: a DICTO Heptahedra build offers only its own moves; Star step and DICTO Vacuus stay out of it.
     const heptaOnly = isHeptaBuild(nodes);
     const hasStar = !heptaOnly && (!!starTarget() || (active && starStep.on));
@@ -1147,7 +1192,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       ${selection && selection.face != null && FOURD.has(selection.node.shape) ? `<button type="button" class="poly-more" data-duoprism>${t('poly.duoprism', L)}</button>` : ''}
       ${lastTurns && nodes.some((x) => x.id === lastTurns.node) ? `<button type="button" class="poly-more" data-turn>${t('poly.turn', L)}</button>` : ''}
       ${selection && REWRITE_TARGET[selection.node.shape] ? `<button type="button" class="poly-more" data-transform>${t('poly.transform', L, { name: polyShapeName(REWRITE_TARGET[selection.node.shape]).replaceAll('_', ' ') })}</button>` : ''}
-      ${chosen ? `<button type="button" class="poly-clear" data-clear title="${t('poly.clear', L, { name: polyShapeName(chosen).replaceAll('_', ' ') })}">✕</button>` : ''}</div>${isGolden ? goldenRow(L) : ''}${hasRcp ? rcpRow(L) : ''}${kitOn() ? `<div class="poly-golden poly-kit-row"><span>${t(kitDone() ? 'poly.kit.done' : 'poly.kit', L, { name: KITS13[view.kit].label })}</span>${kitCells() ? `<button type="button" data-cells aria-pressed="${!!view.cells}" title="${t('poly.cells.title', L)}">${t('poly.cells', L)}</button>` : ''}${kitIco() ? `<button type="button" data-pacioli aria-pressed="${!!view.pacioli}" title="${t('poly.pacioli.title', L)}">${t('poly.pacioli', L)}</button>` : ''}<button type="button" data-kit-off title="${t('poly.kit.off', L)}">✕</button></div>` : ''}${hasHintRow || hasBestRow ? `<div class="poly-golden">${hasHintRow ? `<button type="button" data-hints aria-pressed="${view.hints && !view.bestFits}" title="${t('poly.hints.title', L)}">${t('poly.hints', L)}</button>` : ''}${hasBestRow ? `<button type="button" data-best aria-pressed="${view.bestFits}" title="${t('poly.best.title', L)}">${t('poly.best', L)}</button>` : ''}${hasCopy ? `<button type="button" class="poly-copy-build" data-copy-build title="${t('poly.copyBuild.title', L)}">${t('poly.copyBuild', L)}</button>` : ''}</div>${hasBestRow && view.bestFits ? bestRow(L) : ''}` : ''}${hasParts ? `<label class="poly-golden">${t('poly.parts', L)} <select data-parts>${PART_VIEWS.filter((v) => v === 'solid' || nodes.some((n) => PART_PICK[n.shape]?.[v])).map((v) => `<option value="${v}"${v === view.parts ? ' selected' : ''}>${t(`poly.parts.${v}`, L)}</option>`).join('')}</select></label>` : ''}${hasStar ? starRow(L) : ''}${hasVac ? vacEntry(L) : ''}${hasGcut ? gcutEntry(L) : ''}`;
+      ${chosen ? `<button type="button" class="poly-clear" data-clear title="${t('poly.clear', L, { name: polyShapeName(chosen).replaceAll('_', ' ') })}">✕</button>` : ''}</div>${isGolden ? goldenRow(L) : ''}${hasRcp ? rcpRow(L) : ''}${kitOn() ? `<div class="poly-golden poly-kit-row"><span>${t(kitDone() ? 'poly.kit.done' : 'poly.kit', L, { name: KITS13[view.kit].label })}</span>${kitCells() ? `<button type="button" data-cells aria-pressed="${!!view.cells}" title="${t('poly.cells.title', L)}">${t('poly.cells', L)}</button>` : ''}${kitIco() ? `<button type="button" data-pacioli aria-pressed="${!!view.pacioli}" title="${t('poly.pacioli.title', L)}">${t('poly.pacioli', L)}</button>` : ''}<button type="button" data-kit-off title="${t('poly.kit.off', L)}">✕</button></div>` : ''}${hasHintRow || hasBestRow || hasCopy ? `<div class="poly-golden">${hasHintRow ? `<button type="button" data-hints aria-pressed="${view.hints && !view.bestFits}" title="${t('poly.hints.title', L)}">${t('poly.hints', L)}</button>` : ''}${hasBestRow ? `<button type="button" data-best aria-pressed="${view.bestFits}" title="${t('poly.best.title', L)}">${t('poly.best', L)}</button>` : ''}${hasCopy ? `<button type="button" class="poly-copy-build" data-copy-build title="${t('poly.copyBuild.title', L)}">${t('poly.copyBuild', L)}</button>` : ''}</div>${hasBestRow && view.bestFits ? bestRow(L) : ''}` : ''}${hasParts ? `<label class="poly-golden">${t('poly.parts', L)} <select data-parts>${PART_VIEWS.filter((v) => v === 'solid' || nodes.some((n) => PART_PICK[n.shape]?.[v])).map((v) => `<option value="${v}"${v === view.parts ? ' selected' : ''}>${t(`poly.parts.${v}`, L)}</option>`).join('')}</select></label>` : ''}${hasStar ? starRow(L) : ''}${hasVac ? vacEntry(L) : ''}${hasGcut ? gcutEntry(L) : ''}`;
     stripBody.querySelectorAll('.poly-shape canvas').forEach((cv) => disposers.push(mountWireframePreview(cv, polyShapeEdges(cv.parentElement.dataset.shape), 34)));
   }
   panel.addEventListener('change', (e) => {

@@ -75,6 +75,61 @@ export function heptaRuleSlots(nodes, specs, { count = 6 } = {}) {
   return [...out.filter((s) => s.move !== 'mirror'), ...out.filter((s) => s.move === 'mirror')];
 }
 
+// The pit move (DICTO 2026-12-02, "will I be able to place in the pits" -> "yes to 7"; studies/2026-11-30-heptahedron-spacefiller
+// FIVE IN EACH PIT): the pit at a cut corner X is filled by a copy moved by (2/3)(X − O), not turned. The corner of the cut triangle
+// on the edge O–X is P = (2X + O)/3, so the move is P − O: the kept corner goes to P. Outside the one-centre rule, like the mirror.
+const pits = new Map();
+function pitMoves(spec) {
+  if (!pits.has(spec)) {
+    const V = spec.vertices, kept = V.findIndex((_, i) => spec.faces.every((f) => !f.includes(i) || f.length === 5));
+    const nextTo = (f, i) => { const k = f.indexOf(i); return k < 0 ? [] : [f[(k + 1) % f.length], f[(k - 1 + f.length) % f.length]]; };
+    const nb = new Set(spec.faces.flatMap((f) => nextTo(f, kept)));
+    pits.set(spec, spec.faces.filter((f) => f.length === 3).map((f) => f.find((i) => nb.has(i)))
+      .map((i) => ({ move: 'pit', position: sub(V[i], V[kept]), quaternion: [0, 0, 0, 1] })));
+  }
+  return pits.get(spec);
+}
+// a point is in a placed convex piece (with a small margin inwards)
+function inPiece(spec, P, x) {
+  const c = [0, 1, 2].map((k) => P.reduce((s, v) => s + v[k], 0) / P.length);
+  return spec.faces.every((f) => {
+    const n = cross(sub(P[f[1]], P[f[0]]), sub(P[f[2]], P[f[0]])), side = dot(n, sub(c, P[f[0]])) > 0 ? 1 : -1;
+    return side * dot(n, sub(x, P[f[0]])) > 1e-9 * norm(n);
+  });
+}
+/** DICTO 2026-12-02 ("nothing should show till you tap"): the pieces the rule puts on face `face` of build piece `k`, the rule's moves
+ *  first, then the mirror and the pit move; each free of the build. [{ shape, position, quaternion, move, from: [] }]. */
+export function heptaFaceSlots(nodes, specs, k, face) {
+  const n = nodes[k], spec = specs[n.shape]; if (!spec || !isHeptaShape(n.shape)) return [];
+  const P0 = placeVertices(spec.vertices, n.transform.position, n.transform.quaternion), f = spec.faces[face];
+  const fc = [0, 1, 2].map((d) => f.reduce((s, i) => s + P0[i][d], 0) / f.length);
+  const c0 = [0, 1, 2].map((d) => P0.reduce((s, v) => s + v[d], 0) / P0.length);
+  let nrm = cross(sub(P0[f[1]], P0[f[0]]), sub(P0[f[2]], P0[f[0]])); if (dot(nrm, sub(fc, c0)) < 0) nrm = nrm.map((x) => -x);
+  const edge = norm(sub(P0[f[1]], P0[f[0]])), out = nrm.map((x) => (x / norm(nrm)) * edge * 1e-3);
+  // sample points just outside the face: its middle and halfway to each corner (a partial contact still catches one)
+  const samples = [fc, ...f.map((i) => fc.map((x, d) => (x + P0[i][d]) / 2))].map((p) => p.map((x, d) => x + out[d]));
+  const built = nodes.map((b) => { const s = specs[b.shape]; return { b, s, solid: placedSolid(s, b.transform.position, b.transform.quaternion), r: Math.max(...s.vertices.map((v) => norm(v))) }; });
+  const seen = new Set(built.map(({ b, s }) => keyOf(s, b.transform)));
+  const centres = heptaCentres(nodes, specs), r = Math.max(...spec.vertices.map((v) => norm(v)));
+  const res = [];
+  for (const m of [...HEPTA_MOVES[n.shape], ...pitMoves(spec)]) {
+    const t = apply(n.transform, m), kk = keyOf(spec, t);
+    if (seen.has(kk)) continue;
+    const P = placeVertices(spec.vertices, t.position, t.quaternion);
+    if (!samples.some((x) => inPiece(spec, P, x))) continue; // not on the tapped face
+    if (m.move !== 'mirror' && m.move !== 'pit') {
+      const ax = axisOf(spec, t), tol = 1e-4 * norm(sub(ax[1], ax[0]));
+      if (!centres.some((c) => onLine(ax, c, tol))) continue; // off the rule: its axis misses the centre
+    }
+    const mine = placedSolid(spec, t.position, t.quaternion);
+    if (built.some((x) => norm(sub(x.b.transform.position, t.position)) < x.r + r + 1e-6 && solidsOverlap(x.solid, mine))) continue;
+    seen.add(kk);
+    res.push({ shape: n.shape, position: t.position, quaternion: t.quaternion, move: m.move, closes: 0, from: [] });
+  }
+  const rank = { turn: 0, flip: 0, slide: 0, mirror: 1, pit: 2 };
+  return res.sort((a, b) => rank[a.move] - rank[b.move]);
+}
+
 /** An ordered kit (a recipe): only its next step, lined up with the build by `frame` (kitFrame). */
 export function orderedKitSlot(nodes, specs, kit, frame) {
   if (!frame) return [];
