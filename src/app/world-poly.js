@@ -8,7 +8,7 @@
 import * as THREE from 'three';
 import { POLYHEDRA, isFaceEligibleForAttach, HEXA_PARTS, DODECA13_PARTS, KITS13 as KITS13_BASE } from '../krp-core/src/polyhedra/index.js';
 import { HEPTA_KITS } from './hepta-moves.js';
-import { isHeptaBuild, heptaRuleSlots, heptaNextSkinPiece, heptaSkin, orderedKitSlot } from './hepta-rules.js';
+import { isHeptaBuild, heptaRuleSlots, heptaNextSkinPiece, heptaSkinPieceAt, heptaSkin, orderedKitSlot } from './hepta-rules.js';
 import { facesCongruent } from '../krp-core/src/polyhedra/core.js';
 import { faceAttachOptions } from '../krp-core/src/assembly/faceAttach.js';
 import { rankFaceAttachOptions, isConvex, convexOverlap } from '../krp-core/src/assembly/faceRegistration.js';
@@ -475,7 +475,9 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   // alternately", "never more than two types of ghost and then only after first skin complete"): two ghosts, the first piece of a
   // star skin (the last skin's pieces flipped hexagon to hexagon) and of a pit skin (moved one growth step, #126); a click on one
   // chooses that kind, and the skin then shows one ghost until it is complete. Choosing in turn builds both alternately.
-  const heptaTapMode = () => isHeptaBuild(nodes) && !kitOn();
+  // a heptahedra recipe, once finished, carries on with skins (DICTO 2026-12-02: "not offered pits on dodecahedron, still seems
+  // like old construction": a build started from the D body recipe offered nothing after it)
+  const heptaTapMode = () => isHeptaBuild(nodes) && (!kitOn() || (KITS13[view.kit]?.group === 'hepta' && !kitHints().slots.length));
   const hepta = { planKey: '', plan: [] };
   function heptaPlan() {
     const k = nodes[0] ? JSON.stringify([nodes[0].shape, nodes[0].transform]) : '';
@@ -484,8 +486,19 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   }
   const heptaState = () => heptaSkin(nodes, POLYHEDRA, heptaPlan());
   let heptaGhost = { key: '', slots: [] };
+  // a touched side (DICTO 2026-12-02: "it won't ... even highlight side I touch"): it lights up, and when a piece of the skin on
+  // offer goes on it, that piece is the ghost (still one ghost); it lasts until the build changes
+  let heptaTouch = null; // { key, glowKey, slot }
   function heptaHints() {
     const key = JSON.stringify([nodes.map((n) => [n.shape, n.transform]), heptaPlan()]);
+    if (heptaTouch && heptaTouch.key !== key) heptaTouch = null;
+    if (heptaTouch) {
+      const slots = heptaTouch.slot ? [heptaTouch.slot] : heptaGhostFor(key).slots;
+      return { slots, glow: new Map([[heptaTouch.glowKey, heptaTouch.slot ? 0 : -1]]) };
+    }
+    return { slots: heptaGhostFor(key).slots, glow: new Map() };
+  }
+  function heptaGhostFor(key) {
     if (heptaGhost.key !== key) {
       const sk = heptaState(), slots = [];
       for (const kind of sk?.choose ? ['star', 'pits'] : [null]) {
@@ -494,7 +507,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       }
       heptaGhost = { key, slots };
     }
-    return { slots: heptaGhost.slots, glow: new Map() };
+    return heptaGhost;
   }
   function hints() {
     if (heptaTapMode()) return heptaHints();
@@ -551,7 +564,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     for (const [k, i] of glow) {
       const [id, fi] = k.split(':'), n = nodes.find((x) => x.id === id);
       if (!n) continue;
-      const P = worldPoints(n), f = POLYHEDRA[n.shape].faces[+fi], col = slots[i].colour ?? HINT_COLOURS[slots[i].shape] ?? theme().strongHex;
+      const P = worldPoints(n), f = POLYHEDRA[n.shape].faces[+fi], col = slots[i] ? (slots[i].colour ?? HINT_COLOURS[slots[i].shape] ?? theme().strongHex) : 0x9aa5b2; // no slot: a touched side with nothing of the skin on it
       const nrm = P[f[1]].clone().sub(P[f[0]]).cross(P[f[2]].clone().sub(P[f[0]])).normalize().multiplyScalar(0.004);
       const pos = softOn() || POLYHEDRA[n.shape].curved ? softFace(n, +fi) : [];
       if (!pos.length) for (let j = 1; j + 1 < f.length; j++) for (const v of [f[0], f[j], f[j + 1]]) { const x = P[v].clone().add(nrm); pos.push(x.x, x.y, x.z); }
@@ -963,9 +976,16 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     const n = rec?.node;
     if (!n) return false;
     if (mode === 'chisel') { remove(n); return true; }
-    if (mode !== 'paint' && heptaTapMode()) { // a click on the build places nothing: it says where the skin stands
-      const sk = heptaState();
-      if (sk) showHudPrompt(skinProgress(sk), 2500);
+    if (mode !== 'paint' && heptaTapMode()) { // a click on the build places nothing: it lights the side and moves the ghost there
+      const sk = heptaState(), k = nodes.indexOf(n);
+      const key = JSON.stringify([nodes.map((x) => [x.shape, x.transform]), heptaPlan()]);
+      let sl = null;
+      if (sk && !sk.choose) sl = heptaSkinPieceAt(nodes, POLYHEDRA, hepta.plan, k, rec.face);
+      else if (sk?.choose) for (const kind of ['star', 'pits']) { sl = heptaSkinPieceAt(nodes, POLYHEDRA, [...hepta.plan, kind], k, rec.face); if (sl) { sl = { ...sl, choose: kind }; break; } }
+      if (sl) sl = { ...sl, colour: sl.choose === 'pits' ? SKIN_COLOURS[3] : sl.choose === 'star' ? SKIN_COLOURS[1] : SKIN_COLOURS[sl.skin % SKIN_COLOURS.length], label: skinName(sl.skin, sl.kind) };
+      heptaTouch = { key, glowKey: `${n.id}:${rec.face}`, slot: sl };
+      if (sk) showHudPrompt(sl ? `${sl.label}: ${t('poly.hepta.here', lang())}` : `${skinProgress(sk)} · ${t('poly.hepta.notHere', lang())}`, 3000);
+      rebuild(); renderPanel();
       return true;
     }
     if (mode === 'paint') {

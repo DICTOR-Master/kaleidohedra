@@ -44,6 +44,14 @@ g = await ghosts(); console.log(`(4) ghosts after the body: ${g.length}`); asser
 await page.mouse.click(g[0].x, g[0].y); await page.waitForTimeout(900);
 const g2 = await ghosts(); console.log(`    clicked the first: pieces ${await count()}, ghosts ${g2.length}, note "${await hud()}"`); assert.equal(await count(), 25); assert.equal(g2.length, 1);
 await page.screenshot({ path: `${SHOTS}/skin-3-star-started.png` });
+// (4b) DICTO: "highlight side I touch": click a side of the build; the note says whether the ghost moved there
+{ let best = null, bd = -1; const gs = await ghosts();
+  for (let k = 0; k < 6; k++) for (const f of await probe('faces', k)) { if ((await probe('facing', k, f)) < 0.3) continue; const q = await probe('face', k, f); const d = Math.min(...gs.map((g) => Math.hypot(q.x - g.x, q.y - g.y))); if (d > bd) { bd = d; best = q; } }
+  const before = await count(); await page.mouse.click(best.x, best.y); await page.waitForTimeout(900);
+  const note = await hud(), gn = await ghosts();
+  console.log(`(4b) touched a side: pieces ${await count()} (was ${before}), ghosts ${gn.length}, note "${note}"`);
+  assert.equal(await count(), before, 'touching places nothing'); assert.ok(/this side/.test(note), 'the note answers for the side');
+  await page.screenshot({ path: `${SHOTS}/skin-4-touched.png` }); }
 // (5) right-click removes
 const f1 = (await probe('faces', 3))[0], p1 = await probe('face', 3, f1); await page.mouse.click(p1.x, p1.y, { button: 'right' }); await page.waitForTimeout(1200);
 console.log(`(5) right-click: pieces ${await count()}`); assert.equal(await count(), 24);

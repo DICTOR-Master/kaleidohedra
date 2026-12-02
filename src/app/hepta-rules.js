@@ -125,7 +125,12 @@ function nextSkin(spec, shape, prev, earlier, kind) {
   const cand = [];
   for (const t of prev) {
     if (kind === 'star') cand.push(apply(t, flip));
-    else for (const v of steps) cand.push({ position: t.position.map((x, k) => x + rotate(t.quaternion, v)[k]), quaternion: t.quaternion });
+    else { // pits with their windows (DICTO 2026-12-02: "fill it realistically, so the window pieces in between pits, not after all
+      // pits are finished"): the growth step of every piece, and every piece flipped, which fills the second half of its
+      // parallelepiped (#126: the windows are the missing second halves; the hexagon's centre is the parallelepiped's centre)
+      for (const v of steps) cand.push({ position: t.position.map((x, k) => x + rotate(t.quaternion, v)[k]), quaternion: t.quaternion });
+      cand.push(apply(t, flip));
+    }
   }
   const r = Math.max(...spec.vertices.map((v) => norm(v)));
   const seen = new Set(earlier.map((t) => keyOf(spec, t))), kept = [];
@@ -165,6 +170,36 @@ export function heptaSkin(nodes, specs, plan = []) {
     if (d >= S.length) return { d, choose: true };
     const P = S[d].pieces, missing = P.filter((t) => !have.has(keyOf(spec, t)));
     if (missing.length) return { d, kind: S[d].kind, total: P.length, built: P.length - missing.length, missing };
+  }
+  return null;
+}
+// a point is inside a placed convex piece (with a small margin)
+function inPiece(spec, P, x) {
+  const c = [0, 1, 2].map((d) => P.reduce((s, v) => s + v[d], 0) / P.length);
+  return spec.faces.every((f) => {
+    const n = cross(sub(P[f[1]], P[f[0]]), sub(P[f[2]], P[f[0]])), side = dot(n, sub(c, P[f[0]])) > 0 ? 1 : -1;
+    return side * dot(n, sub(x, P[f[0]])) > 1e-9 * norm(n);
+  });
+}
+/** The piece of the skin on offer that goes on face `face` of build piece `k` (it touches that face; free of the build), or null
+ *  (DICTO 2026-12-02: a touched side lights up and the ghost moves there when a piece of the skin goes on it). */
+export function heptaSkinPieceAt(nodes, specs, plan, k, face) {
+  const sk = heptaSkin(nodes, specs, plan); if (!sk || sk.choose) return null;
+  const n = nodes[k], spec = specs[n.shape]; if (!spec || n.shape !== nodes[0].shape) return null;
+  const P0 = placeVertices(spec.vertices, n.transform.position, n.transform.quaternion), f = spec.faces[face];
+  const fc = [0, 1, 2].map((d) => f.reduce((s, i) => s + P0[i][d], 0) / f.length);
+  const c0 = [0, 1, 2].map((d) => P0.reduce((s, v) => s + v[d], 0) / P0.length);
+  let nrm = cross(sub(P0[f[1]], P0[f[0]]), sub(P0[f[2]], P0[f[0]])); if (dot(nrm, sub(fc, c0)) < 0) nrm = nrm.map((x) => -x);
+  const edge = norm(sub(P0[f[1]], P0[f[0]])), out = nrm.map((x) => (x / norm(nrm)) * edge * 1e-3);
+  const samples = [fc, ...f.map((i) => fc.map((x, d) => (x + P0[i][d]) / 2))].map((p) => p.map((x, d) => x + out[d]));
+  const r = Math.max(...spec.vertices.map((v) => norm(v)));
+  const built = nodes.map((b) => { const s = specs[b.shape]; return { b, solid: placedSolid(s, b.transform.position, b.transform.quaternion), r: Math.max(...s.vertices.map((v) => norm(v))) }; });
+  for (const t of sk.missing) {
+    const P = placeVertices(spec.vertices, t.position, t.quaternion);
+    if (!samples.some((x) => inPiece(spec, P, x))) continue;
+    const mine = placedSolid(spec, t.position, t.quaternion);
+    if (built.some((x) => norm(sub(x.b.transform.position, t.position)) < x.r + r + 1e-6 && solidsOverlap(x.solid, mine))) continue;
+    return { shape: n.shape, position: t.position, quaternion: t.quaternion, move: 'skin', skin: sk.d, kind: sk.kind, closes: 0, from: [] };
   }
   return null;
 }
