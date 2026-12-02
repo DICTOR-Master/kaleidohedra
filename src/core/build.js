@@ -389,7 +389,9 @@ export function createBuildController({
     // overlay is shown; only the DIMENSION reason should gate picking.
     if (ownWorld?.isActive()) {
       const own = raycaster.intersectObjects(ownWorld.meshes(), false);
-      return own.length > 0 ? own[0] : null;
+      // a world may mark an object to win the click wherever the ray meets it (Polyhedraverse's one skin ghost, DICTO 2026-12-02:
+      // "click away safely on one ghost": a ghost half behind a built piece must still be the thing clicked)
+      return own.find((h) => h.object.userData.pickFirst) ?? (own.length > 0 ? own[0] : null);
     }
     const meshTargets = getMeshPickable() ? [mesh] : [];
     const hits = raycaster.intersectObjects([...meshTargets, ...extraPickTargets, ...bccTargets, ...elongDodecaTargets, ...hexPrismTargets, ...dictoFccTargets, ...dictoHexTargets, ...siteTargets, ...dictoBlockTargets, ...lattice2dTargets, ...rhombohedraTargets, ...pyrochloreTargets, ...firstPlacementTargets, ...interstitialTargets, ...hemisphereTargets], true);

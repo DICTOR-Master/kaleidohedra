@@ -89,45 +89,100 @@ function pitMoves(spec) {
   }
   return pits.get(spec);
 }
-// a point is in a placed convex piece (with a small margin inwards)
-function inPiece(spec, P, x) {
-  const c = [0, 1, 2].map((k) => P.reduce((s, v) => s + v[k], 0) / P.length);
-  return spec.faces.every((f) => {
-    const n = cross(sub(P[f[1]], P[f[0]]), sub(P[f[2]], P[f[0]])), side = dot(n, sub(c, P[f[0]])) > 0 ? 1 : -1;
-    return side * dot(n, sub(x, P[f[0]])) > 1e-9 * norm(n);
-  });
+// ---- Skins (DICTO 2026-12-02 play-test: "I only want to build the structure one skin at a time ... never offer more than one shell
+// out" -> "Body, then #126 shells"). Skin 0 = the body: the pieces round the first piece's centre corner (the closure of the first
+// piece under the turns about that corner). Skin d = every body piece moved by d growth steps, a sum n1 a1 + n2 a2 + n3 a3 with
+// n1 + n2 + n3 = d of its own steps ai = (2/3)(Xi - O) (#126, Theorem 7: (d + 1)(d + 2)/2 copies of the body, no overlaps).
+// The skin on offer is the first one not yet complete; nothing farther out is ever offered.
+const nearTurns = new Map();
+function nearTurnMoves(shape, spec) { // turns that keep the centre corner where it is
+  if (!nearTurns.has(shape)) {
+    const [O] = localAxis(spec);
+    nearTurns.set(shape, HEPTA_MOVES[shape].filter((m) => m.move === 'turn' && norm(sub(rotate(m.quaternion, O).map((x, k) => x + m.position[k]), O)) < 1e-6));
+  }
+  return nearTurns.get(shape);
 }
-/** DICTO 2026-12-02 ("nothing should show till you tap"): the pieces the rule puts on face `face` of build piece `k`, the rule's moves
- *  first, then the mirror and the pit move; each free of the build. [{ shape, position, quaternion, move, from: [] }]. */
-export function heptaFaceSlots(nodes, specs, k, face) {
-  const n = nodes[k], spec = specs[n.shape]; if (!spec || !isHeptaShape(n.shape)) return [];
-  const P0 = placeVertices(spec.vertices, n.transform.position, n.transform.quaternion), f = spec.faces[face];
-  const fc = [0, 1, 2].map((d) => f.reduce((s, i) => s + P0[i][d], 0) / f.length);
-  const c0 = [0, 1, 2].map((d) => P0.reduce((s, v) => s + v[d], 0) / P0.length);
-  let nrm = cross(sub(P0[f[1]], P0[f[0]]), sub(P0[f[2]], P0[f[0]])); if (dot(nrm, sub(fc, c0)) < 0) nrm = nrm.map((x) => -x);
-  const edge = norm(sub(P0[f[1]], P0[f[0]])), out = nrm.map((x) => (x / norm(nrm)) * edge * 1e-3);
-  // sample points just outside the face: its middle and halfway to each corner (a partial contact still catches one)
-  const samples = [fc, ...f.map((i) => fc.map((x, d) => (x + P0[i][d]) / 2))].map((p) => p.map((x, d) => x + out[d]));
-  const built = nodes.map((b) => { const s = specs[b.shape]; return { b, s, solid: placedSolid(s, b.transform.position, b.transform.quaternion), r: Math.max(...s.vertices.map((v) => norm(v))) }; });
-  const seen = new Set(built.map(({ b, s }) => keyOf(s, b.transform)));
-  const centres = heptaCentres(nodes, specs), r = Math.max(...spec.vertices.map((v) => norm(v)));
-  const res = [];
-  for (const m of [...HEPTA_MOVES[n.shape], ...pitMoves(spec)]) {
-    const t = apply(n.transform, m), kk = keyOf(spec, t);
-    if (seen.has(kk)) continue;
-    const P = placeVertices(spec.vertices, t.position, t.quaternion);
-    if (!samples.some((x) => inPiece(spec, P, x))) continue; // not on the tapped face
-    if (m.move !== 'mirror' && m.move !== 'pit') {
-      const ax = axisOf(spec, t), tol = 1e-4 * norm(sub(ax[1], ax[0]));
-      if (!centres.some((c) => onLine(ax, c, tol))) continue; // off the rule: its axis misses the centre
+let skinCache = { key: '', body: null };
+function bodyOf(nodes, specs) {
+  const n0 = nodes[0], spec = specs[n0.shape], key = JSON.stringify([n0.shape, n0.transform]);
+  if (skinCache.key !== key) {
+    const seen = new Map([[keyOf(spec, n0.transform), n0.transform]]), queue = [n0.transform];
+    while (queue.length && seen.size < 500) {
+      const t = queue.shift();
+      for (const m of nearTurnMoves(n0.shape, spec)) { const u = apply(t, m), k = keyOf(spec, u); if (!seen.has(k)) { seen.set(k, u); queue.push(u); } }
     }
+    skinCache = { key, body: [...seen.values()] };
+  }
+  return skinCache.body;
+}
+// DICTO 2026-12-02 ("Then option to make star skin or pit filling or both alternately"; star skin = "Flips of the last skin"):
+// after a complete skin the next is chosen: 'pits' = every piece built so far moved one growth step, new pieces only (#126: the
+// pits filled, shell by shell); 'star' = every piece of the last skin flipped hexagon to hexagon. A skin keeps only new pieces that overlap no
+// piece of an earlier skin nor one kept before them in the same skin, so every skin can be completed.
+const skinList = { key: '', skins: [] };
+function nextSkin(spec, shape, prev, earlier, kind) {
+  const flip = HEPTA_MOVES[shape].find((m) => m.move === 'flip'), steps = pitMoves(spec).map((m) => m.position);
+  const cand = [];
+  for (const t of prev) {
+    if (kind === 'star') cand.push(apply(t, flip));
+    else for (const v of steps) cand.push({ position: t.position.map((x, k) => x + rotate(t.quaternion, v)[k]), quaternion: t.quaternion });
+  }
+  const r = Math.max(...spec.vertices.map((v) => norm(v)));
+  const seen = new Set(earlier.map((t) => keyOf(spec, t))), kept = [];
+  const solids = earlier.map((t) => ({ t, s: placedSolid(spec, t.position, t.quaternion) }));
+  for (const t of cand) {
+    const k = keyOf(spec, t); if (seen.has(k)) continue;
+    const mine = placedSolid(spec, t.position, t.quaternion);
+    if (solids.some((x) => norm(sub(x.t.position, t.position)) < 2 * r + 1e-6 && solidsOverlap(x.s, mine))) continue;
+    seen.add(k); kept.push(t); solids.push({ t, s: mine });
+  }
+  return kept;
+}
+function skinsUpTo(nodes, specs, plan, d) {
+  const n0 = nodes[0], spec = specs[n0.shape], key = JSON.stringify([n0.shape, n0.transform]);
+  if (skinList.key !== key) { skinList.key = key; skinList.skins = [{ kind: 'body', pieces: bodyOf(nodes, specs) }]; }
+  const S = skinList.skins;
+  // keep only the skins the plan still names (a new build, an undone choice, or a different choice drops the rest)
+  let keep = 1; while (keep < S.length && keep - 1 < plan.length && S[keep].kind === plan[keep - 1]) keep++;
+  S.length = keep;
+  while (S.length <= d && plan[S.length - 1]) {
+    const kind = plan[S.length - 1];
+    // star: the last skin's pieces flipped; pits: the whole build so far moved one growth step (#126; after a star skin the growth of
+    // its own pieces alone points back into the build)
+    const all = S.flatMap((s) => s.pieces);
+    S.push({ kind, pieces: nextSkin(spec, n0.shape, kind === 'star' ? S.at(-1).pieces : all, all, kind) });
+  }
+  return S;
+}
+/** The skin on offer: { d, kind, total, built, missing } (the first skin with a missing piece), or { d, choose: true } when skin
+ *  d - 1 is complete and the kind of skin d is not chosen yet. `plan`: the chosen kinds of skins 1, 2, ... ('star' | 'pits'). */
+export function heptaSkin(nodes, specs, plan = []) {
+  if (!isHeptaBuild(nodes)) return null;
+  const shape = nodes[0].shape, spec = specs[shape];
+  const have = new Set(nodes.filter((n) => n.shape === shape).map((n) => keyOf(spec, n.transform)));
+  for (let d = 0; d < 40; d++) {
+    const S = skinsUpTo(nodes, specs, plan, d);
+    if (d >= S.length) return { d, choose: true };
+    const P = S[d].pieces, missing = P.filter((t) => !have.has(keyOf(spec, t)));
+    if (missing.length) return { d, kind: S[d].kind, total: P.length, built: P.length - missing.length, missing };
+  }
+  return null;
+}
+/** The next piece of the skin on offer, as one ghost: the missing piece nearest the build (then nearest the piece placed last),
+ *  free of the build; { shape, position, quaternion, move: 'skin', skin, kind } or null. */
+export function heptaNextSkinPiece(nodes, specs, plan = []) {
+  const sk = heptaSkin(nodes, specs, plan); if (!sk || sk.choose) return null;
+  const shape = nodes[0].shape, spec = specs[shape], r = Math.max(...spec.vertices.map((v) => norm(v)));
+  const built = nodes.map((b) => { const s = specs[b.shape]; return { b, solid: placedSolid(s, b.transform.position, b.transform.quaternion), r: Math.max(...s.vertices.map((v) => norm(v))) }; });
+  const last = nodes.at(-1).transform.position;
+  const ranked = sk.missing.map((t) => ({ t, near: Math.min(...nodes.map((n) => norm(sub(n.transform.position, t.position)))), last: norm(sub(last, t.position)) }))
+    .sort((a, b) => a.near - b.near || a.last - b.last);
+  for (const { t } of ranked) {
     const mine = placedSolid(spec, t.position, t.quaternion);
     if (built.some((x) => norm(sub(x.b.transform.position, t.position)) < x.r + r + 1e-6 && solidsOverlap(x.solid, mine))) continue;
-    seen.add(kk);
-    res.push({ shape: n.shape, position: t.position, quaternion: t.quaternion, move: m.move, closes: 0, from: [] });
+    return { shape, position: t.position, quaternion: t.quaternion, move: 'skin', skin: sk.d, kind: sk.kind, closes: 0, from: [] };
   }
-  const rank = { turn: 0, flip: 0, slide: 0, mirror: 1, pit: 2 };
-  return res.sort((a, b) => rank[a.move] - rank[b.move]);
+  return null;
 }
 
 /** An ordered kit (a recipe): only its next step, lined up with the build by `frame` (kitFrame). */

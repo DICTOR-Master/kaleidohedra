@@ -8,7 +8,7 @@
 import * as THREE from 'three';
 import { POLYHEDRA, isFaceEligibleForAttach, HEXA_PARTS, DODECA13_PARTS, KITS13 as KITS13_BASE } from '../krp-core/src/polyhedra/index.js';
 import { HEPTA_KITS } from './hepta-moves.js';
-import { isHeptaBuild, heptaRuleSlots, heptaFaceSlots, orderedKitSlot } from './hepta-rules.js';
+import { isHeptaBuild, heptaRuleSlots, heptaNextSkinPiece, heptaSkin, orderedKitSlot } from './hepta-rules.js';
 import { facesCongruent } from '../krp-core/src/polyhedra/core.js';
 import { faceAttachOptions } from '../krp-core/src/assembly/faceAttach.js';
 import { rankFaceAttachOptions, isConvex, convexOverlap } from '../krp-core/src/assembly/faceRegistration.js';
@@ -399,7 +399,9 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   // ---- best fits (DICTO 2026-10-13: "a helper outline, possible placements, and offer best matches only"): for any build, the
   // three places where a piece closes the most faces flush (krp-core bestFits.js), drawn as ghosts in rank colours and listed in
   // the panel with their names. Worked out a moment after each change, so the screen never waits on it.
-  const HEPTA_MOVE_COLOURS = { turn: 0xffc857, flip: 0x4dd0e1, slide: 0xc792ea, mirror: 0xe8e8e8, pit: 0xf08fc0 };
+  const SKIN_COLOURS = [0xffc857, 0x4dd0e1, 0xc792ea, 0xf08fc0, 0x9fb4c8];
+  const skinName = (d, kind) => (d === 0 ? t('poly.hepta.body', lang()) : t('poly.hepta.skinKind', lang(), { n: d, kind: t(`poly.hepta.${kind}`, lang()) }));
+  const skinProgress = (sk) => (sk.choose ? t('poly.hepta.choose', lang()) : t('poly.hepta.progress', lang(), { name: skinName(sk.d, sk.kind), k: sk.built, total: sk.total }));
   const BEST_COLOURS = [0xffc857, 0x4dd0e1, 0xc792ea, 0xf08fc0, 0x9fb4c8, 0xffa07a, 0xe8e8e8]; // DICTO Heptahedra: six rule moves + the mirror (light grey)
   let bestState = { key: '', slots: [], glow: new Map(), busy: false };
   function bestHints() {
@@ -465,32 +467,37 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   const kitDone = () => kitOn() && nodes.length >= KITS13[view.kit].entries.length && !kitHints().slots.length;
   // Outlines of a kit on screen: the pieces go see-through and taps go to the outlines (✕ on the kit row hands them back).
   const kitGuiding = () => kitOn() && view.hints && !view.bestFits && kitHints().slots.length > 0;
-  // DICTO 2026-12-02 (play-test: "too many options ... it should just go from where you select the position", "shouldn't show an
-  // option till you tap"): a DICTO Heptahedra build shows nothing until a face is tapped; then the one piece the rule puts there
-  // (a further tap on that face: the next such piece, after the last: none); a tap on the ghost places it.
-  let heptaPick = null; // { key: 'nodeId:face', slots, i }
+  // DICTO 2026-12-02 (play-test: "too many options", "one skin at a time ... never offer more than one shell out", "so one can
+  // click away safely on one ghost until shell is complete"): a DICTO Heptahedra build shows exactly one ghost, the next piece of
+  // the skin on offer (skin 0 = the body, then #126's shells); a click on it places it and the next appears. Clicks on the build
+  // place nothing.
+  // After a complete skin the next is chosen by its first piece (DICTO 2026-12-02: "option to make star skin or pit filling or both
+  // alternately", "never more than two types of ghost and then only after first skin complete"): two ghosts, the first piece of a
+  // star skin (the last skin's pieces flipped hexagon to hexagon) and of a pit skin (moved one growth step, #126); a click on one
+  // chooses that kind, and the skin then shows one ghost until it is complete. Choosing in turn builds both alternately.
   const heptaTapMode = () => isHeptaBuild(nodes) && !kitOn();
-  function heptaNext() {
-    heptaPick.i++;
-    if (heptaPick.i >= heptaPick.slots.length) heptaPick = null;
-    else { const sl = heptaPick.slots[heptaPick.i]; showHudPrompt(`${t(`poly.hepta.${sl.move}`, lang())} · ${heptaPick.i + 1}/${heptaPick.slots.length}`, 2500); }
-    rebuild(); renderPanel();
+  const hepta = { planKey: '', plan: [] };
+  function heptaPlan() {
+    const k = nodes[0] ? JSON.stringify([nodes[0].shape, nodes[0].transform]) : '';
+    if (hepta.planKey !== k) Object.assign(hepta, { planKey: k, plan: [] }); // a new first piece: a new plan
+    return hepta.plan;
   }
-  // one floating button above the build's note while a ghost shows (the side panel may be closed on a PC): Place, its move named
-  let heptaPlaceBtn = null;
-  function syncHeptaPlace() {
-    if (!heptaPlaceBtn) {
-      heptaPlaceBtn = document.createElement('button'); heptaPlaceBtn.type = 'button'; heptaPlaceBtn.dataset.heptaPlace = '1';
-      heptaPlaceBtn.style.cssText = 'position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:901;display:none;color:#eaf6ff;background:rgba(0,0,0,0.6);border:2px solid;border-radius:8px;padding:8px 18px;font:var(--text-m)/1.4 var(--font-ui);cursor:pointer';
-      heptaPlaceBtn.addEventListener('click', (e) => { e.stopPropagation(); placeSlot(0); });
-      document.body.append(heptaPlaceBtn);
+  const heptaState = () => heptaSkin(nodes, POLYHEDRA, heptaPlan());
+  let heptaGhost = { key: '', slots: [] };
+  function heptaHints() {
+    const key = JSON.stringify([nodes.map((n) => [n.shape, n.transform]), heptaPlan()]);
+    if (heptaGhost.key !== key) {
+      const sk = heptaState(), slots = [];
+      for (const kind of sk?.choose ? ['star', 'pits'] : [null]) {
+        const sl = heptaNextSkinPiece(nodes, POLYHEDRA, kind ? [...hepta.plan, kind] : hepta.plan);
+        if (sl) slots.push({ ...sl, choose: kind, colour: kind === 'pits' ? SKIN_COLOURS[3] : kind === 'star' ? SKIN_COLOURS[1] : SKIN_COLOURS[sl.skin % SKIN_COLOURS.length], label: skinName(sl.skin, sl.kind) });
+      }
+      heptaGhost = { key, slots };
     }
-    const sl = active && heptaPick ? heptaPick.slots[heptaPick.i] : null;
-    heptaPlaceBtn.style.display = sl ? 'block' : 'none';
-    if (sl) { heptaPlaceBtn.style.borderColor = `#${sl.colour.toString(16).padStart(6, '0')}`; heptaPlaceBtn.textContent = t('poly.hepta.place', lang(), { move: t(`poly.hepta.${sl.move}`, lang()) }); }
+    return { slots: heptaGhost.slots, glow: new Map() };
   }
   function hints() {
-    if (heptaTapMode()) return heptaPick ? { slots: [heptaPick.slots[heptaPick.i]], glow: new Map() } : { slots: [], glow: new Map() };
+    if (heptaTapMode()) return heptaHints();
     if (view.bestFits) return nodes.length ? bestHints() : { slots: [], glow: new Map() };
     if (kitOn()) return view.hints ? kitHints() : { slots: [], glow: new Map() };
     if (!view.hints || !hasHints()) return { slots: [], glow: new Map() };
@@ -534,7 +541,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       // A kit's outlines a little stronger: its first layers are small pieces close against the centre.
       const strong = kitOn() && !view.bestFits;
       const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: strong ? 0.22 : 0.1, depthWrite: false, side: THREE.DoubleSide }));
-      m.userData.poly = 'ghost'; m.userData.slot = i; m.userData.ownMat = true;
+      m.userData.poly = 'ghost'; m.userData.slot = i; m.userData.ownMat = true; m.userData.pickFirst = heptaTapMode();
       // Curved kit pieces (many small faces) outline only their creases, not every mesh edge (DICTO 2026-10-21).
       let lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.Float32BufferAttribute(edge, 3));
       if (spec.faces.length > 200 || spec.curved) { lg.dispose(); lg = new THREE.EdgesGeometry(g, 25); }
@@ -559,10 +566,16 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     const sl = hints().slots[i];
     if (!sl) return false;
     remember(sl.shape);
+    if (sl.choose) hepta.plan.push(sl.choose); // the first piece of a new skin chooses its kind
+    const wasSkin = sl.move === 'skin' ? [sl.skin, sl.kind] : null;
     nodes.push({ id: `n${nextId++}`, shape: sl.shape, transform: { position: [...sl.position], quaternion: [...sl.quaternion] }, material: getMaterial() });
     selection = null;
     commit();
     refitIfGrown();
+    if (wasSkin !== null) { // the skin's progress, and when it is complete, which skin opens
+      const sk = heptaState();
+      if (sk) showHudPrompt(sk.d > wasSkin[0] ? (sk.choose ? `${t('poly.hepta.done', lang(), { done: skinName(...wasSkin) })} ${t('poly.hepta.choose', lang())}` : t('poly.hepta.skinDone', lang(), { done: skinName(...wasSkin), next: skinName(sk.d, sk.kind) })) : skinProgress(sk), 4000);
+    }
     return true;
   }
 
@@ -618,7 +631,6 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
 
   function rebuild() {
     clearGroup();
-    syncHeptaPlace();
     starStep.setVisible(active);
     vacuus.setVisible(active);
     gcut.setVisible(active);
@@ -932,7 +944,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     commit();
   }
 
-  function commit() { heptaPick = null; if (starStep.on) starStep.reset(); if (vacuus.on) { vacuus.reset(); vacShape = null; } if (gcut.on) { gcut.reset(); gcutNode = null; } save(); rebuild(); onChange(); renderPanel(); renderName(); }
+  function commit() { if (starStep.on) starStep.reset(); if (vacuus.on) { vacuus.reset(); vacShape = null; } if (gcut.on) { gcut.reset(); gcutNode = null; } save(); rebuild(); onChange(); renderPanel(); renderName(); }
   function handleTap(hit, mode) {
     const kind = hit.object.userData.poly;
     if (kind === 'outline') {
@@ -944,9 +956,6 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     }
     if (kind === 'ghost') {
       if (mode === 'chisel' || mode === 'paint') return false;
-      // a heptahedra build (DICTO 2026-12-02, "1 first"): a click on the ghost is a click on the face it covers: the next option,
-      // after the last none; only the Place button places it, so no click on the build ever leaves a stray piece
-      if (heptaTapMode() && heptaPick) { heptaNext(); return true; }
       return placeSlot(hit.object.userData.slot);
     }
     if (kind !== 'piece' && kind !== 'sphere') return false;
@@ -954,16 +963,9 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     const n = rec?.node;
     if (!n) return false;
     if (mode === 'chisel') { remove(n); return true; }
-    if (mode !== 'paint' && heptaTapMode() && rec.face != null) {
-      const key = `${n.id}:${rec.face}`;
-      if (heptaPick?.key === key) { heptaNext(); return true; }
-      else {
-        const slots = heptaFaceSlots(nodes, POLYHEDRA, nodes.indexOf(n), rec.face).map((sl) => ({ ...sl, colour: HEPTA_MOVE_COLOURS[sl.move] }));
-        heptaPick = slots.length ? { key, slots, i: 0 } : null;
-        if (!slots.length) showHudPrompt(t('poly.hepta.none', lang()), 2500);
-      }
-      if (heptaPick) { const sl = heptaPick.slots[heptaPick.i]; showHudPrompt(`${t(`poly.hepta.${sl.move}`, lang())}${heptaPick.slots.length > 1 ? ` · ${heptaPick.i + 1}/${heptaPick.slots.length}` : ''}`, 2500); }
-      rebuild(); renderPanel(); refitIfGrown();
+    if (mode !== 'paint' && heptaTapMode()) { // a click on the build places nothing: it says where the skin stands
+      const sk = heptaState();
+      if (sk) showHudPrompt(skinProgress(sk), 2500);
       return true;
     }
     if (mode === 'paint') {
