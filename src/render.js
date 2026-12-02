@@ -28,7 +28,9 @@ import { createQuasicrystalWorld } from './app/world-quasicrystal.js';
 import { createShellsWorld } from './app/world-shells.js';
 import { createGoldenWorld } from './app/world-golden.js';
 import { createPolyWorld, polyShapeName } from './app/world-poly.js';
-import { POLYHEDRA as POLYHEDRA_ALL, KITS13 } from './krp-core/src/polyhedra/index.js';
+import { POLYHEDRA as POLYHEDRA_ALL, KITS13 as KITS13_BASE } from './krp-core/src/polyhedra/index.js';
+import { HEPTA_KITS } from './app/hepta-moves.js';
+const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS }; // ?open=kit:hepta.D_body … (DICTO 2026-12-02: the heptahedra paper's View in app)
 import { FAMILY_COLORS } from './krp-core/src/assembly/pieceColors.js';
 import { createRoofFoldWorld } from './app/world-roof-fold.js';
 import { createSunstarWorld } from './app/world-sunstar.js';
