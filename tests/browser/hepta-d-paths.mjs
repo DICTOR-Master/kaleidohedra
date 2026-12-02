@@ -35,5 +35,14 @@ const k = page.locator('[data-kit="hepta.D_body"]'); await k.scrollIntoViewIfNee
 await page.waitForTimeout(1200); await clickGhosts(70); await page.waitForTimeout(800);
 console.log(`(b) D body recipe: pieces ${await count()}, ghosts after the recipe ${(await ghosts()).length}, note "${await hud()}"`);
 await page.screenshot({ path: `${SHOTS}/d-b-recipe.png` });
+// (c) DICTO screenshot 2 Dec: the D body + flips recipe: no Best fits button, exactly one ghost while the recipe runs
+await page.click('#clear-world-toggle'); await page.waitForTimeout(1200);
+await family();
+const k2 = page.locator('[data-kit="hepta.D_body_flips"]'); await k2.scrollIntoViewIfNeeded(); await k2.click(); await page.waitForTimeout(2500); await keep();
+await page.waitForTimeout(1200);
+await clickGhosts(70); await page.waitForTimeout(800);
+const gc = await ghosts();
+console.log(`(c) D body + flips recipe, body done by its ghost: pieces ${await count()}, ghosts ${gc.length} (2 = star + pit), Best fits buttons ${await page.locator('[data-best]:visible').count()}, note "${await hud()}"`);
+await page.screenshot({ path: `${SHOTS}/d-c-recipe-flips.png` });
 console.log('page errors:', JSON.stringify(errors));
 await browser.close();

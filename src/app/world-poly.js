@@ -466,7 +466,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   }
   const kitDone = () => kitOn() && nodes.length >= KITS13[view.kit].entries.length && !kitHints().slots.length;
   // Outlines of a kit on screen: the pieces go see-through and taps go to the outlines (✕ on the kit row hands them back).
-  const kitGuiding = () => kitOn() && view.hints && !view.bestFits && kitHints().slots.length > 0;
+  const kitGuiding = () => kitOn() && view.hints && (!view.bestFits || isHeptaBuild(nodes)) && kitHints().slots.length > 0 && !heptaTapMode();
   // DICTO 2026-12-02 (play-test: "too many options", "one skin at a time ... never offer more than one shell out", "so one can
   // click away safely on one ghost until shell is complete"): a DICTO Heptahedra build shows exactly one ghost, the next piece of
   // the skin on offer (skin 0 = the body, then #126's shells); a click on it places it and the next appears. Clicks on the build
@@ -477,7 +477,10 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   // chooses that kind, and the skin then shows one ghost until it is complete. Choosing in turn builds both alternately.
   // a heptahedra recipe, once finished, carries on with skins (DICTO 2026-12-02: "not offered pits on dodecahedron, still seems
   // like old construction": a build started from the D body recipe offered nothing after it)
-  const heptaTapMode = () => isHeptaBuild(nodes) && (!kitOn() || (KITS13[view.kit]?.group === 'hepta' && !kitHints().slots.length));
+  // DICTO 2026-12-02: "I had finished the body several times now" (in the body + flips recipe the body was complete but the
+  // recipe still ran its flips): once the body is complete, skins take over from any heptahedra recipe
+  const heptaBodyDone = () => { const sk = heptaSkin(nodes, POLYHEDRA, []); return !!sk && (sk.choose || sk.d > 0); };
+  const heptaTapMode = () => isHeptaBuild(nodes) && (!kitOn() || (KITS13[view.kit]?.group === 'hepta' && (!kitHints().slots.length || heptaBodyDone())));
   const hepta = { planKey: '', plan: [] };
   function heptaPlan() {
     const k = nodes[0] ? JSON.stringify([nodes[0].shape, nodes[0].transform]) : '';
@@ -511,7 +514,9 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   }
   function hints() {
     if (heptaTapMode()) return heptaHints();
-    if (view.bestFits) return nodes.length ? bestHints() : { slots: [], glow: new Map() };
+    // a heptahedra build never shows Best fits, in a recipe or not (DICTO 2026-12-02 screenshot: Best fits inside the D body +
+    // flips recipe offered the old rule moves on the outer planes)
+    if (view.bestFits && !isHeptaBuild(nodes)) return nodes.length ? bestHints() : { slots: [], glow: new Map() };
     if (kitOn()) return view.hints ? kitHints() : { slots: [], glow: new Map() };
     if (!view.hints || !hasHints()) return { slots: [], glow: new Map() };
     const key = JSON.stringify(nodes.map((n) => [n.shape, n.transform]));
@@ -1193,7 +1198,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     const hasParts = active && !spherical && nodes.some((n) => PART_PICK[n.shape]);
     const hasRcp = active && !spherical && rcpRoot() && nodes.length === 1;
     const hasHintRow = active && !spherical && hasHints();
-    const hasBestRow = active && !spherical && nodes.length > 0 && !heptaTapMode(); // heptahedra: tap a face instead
+    const hasBestRow = active && !spherical && nodes.length > 0 && !isHeptaBuild(nodes); // heptahedra: skins and recipes only
     const hasCopy = active && !spherical && nodes.length > 0 && hasAttached(nodes, connections); // kept in a heptahedra build too
     // DICTO 2026-12-02: a DICTO Heptahedra build offers only its own moves; Star step and DICTO Vacuus stay out of it.
     const heptaOnly = isHeptaBuild(nodes);
