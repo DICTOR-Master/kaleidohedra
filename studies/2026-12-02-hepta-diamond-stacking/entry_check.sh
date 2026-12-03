@@ -23,7 +23,8 @@ python3 scripts/check-lean-sources.py 2>&1 | tail -5
 printf 'import Solution\n' > /tmp/ax127.lean
 for n in $(python3 -c "import json;print(' '.join(json.load(open('comparator.json'))['theorem_names']))"); do printf '#print axioms %s\n' "$n" >> /tmp/ax127.lean; done
 taskset -c 16-19 lake env lean /tmp/ax127.lean 2>&1 | tee entry_axioms.out
-[ "$(grep -c '\[propext, Classical.choice, Quot.sound\]' entry_axioms.out)" -eq 16 ] || ok=0
+NT=$(python3 -c "import json;print(len(json.load(open('comparator.json'))['theorem_names']))")
+[ "$(grep -c '\[propext, Classical.choice, Quot.sound\]' entry_axioms.out)" -eq "$NT" ] || ok=0
 grep -q sorryAx entry_axioms.out && ok=0
 echo "PROGRESS 3/5 axioms"
 taskset -c 16-19 bash scripts/verify-comparator.sh > entry_comparator.out 2>&1; c=$?

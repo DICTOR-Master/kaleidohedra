@@ -113,8 +113,20 @@ holds for these terms (shells n <= 6, closed walks n <= 10); longer terms rest o
   definition does not unfold on a variable, so the copy and the library's gw are not unified by plain unfolding; the packages
   must be hard-linked copies, since the comparator sandbox does not follow symlinks out of the entry folder.
   Library: Compose.lean copied to the master library (lib/DictoStacking), vendored into the entry byte-identical.
-- Still open in Lean: Proposition 3 (face shares: areas; next), Proposition 4 (the finite walk count), two-sided words
-  (Lean words are one-sided: planes s = 4n, n <= 0, are c).
+- Proposition 4 (a) in Lean (4 Dec; coordinator: "Proposition 4 BEFORE Proposition 3"; jobs hepta-p4rule, lean-cgeom, lean-cref,
+  lean-crule, lean-cten FINAL ok). Contact = three common points not on a line (two convex pieces: a common region of positive
+  area). prop4_rule.py (exact): per class of reference core, the candidates whose pieces can reach it and a certificate for each;
+  every piece has 7 contacts in its layer and 2 + 1 (H) or 1 + 2 (HI) across its planes = 10 for all four letter pairs, agreeing
+  with every_stacking.py. ContactGeom: the definitions, the line certificate, frames keep contacts, piece boxes, plane-lattice
+  invariance. ContactRef (gen_contactref.py; 198 certificates, re-checked by Lean): the rule of 12 classes (in-layer at h and c
+  windows, across h and c planes from below and above; across h from below is derived from above, by symmetry of touching, to
+  avoid a 15625-case enumeration). ContactRule: the pieces of every word are frame images of reference pieces (pieceSet_ref);
+  group: one group of contacts read from a class rule. ContactTen: ten_contacts, every piece of every word (crossing-bond axes)
+  touches exactly ten pieces, listed by their cores. Standard axioms only. Negative controls: negctl_contacts.py (nine contacts,
+  six in a layer, h read as c, a non-touching neighbour declared touching).
+- Still open in Lean: Proposition 4 (b), (c) (shell 2 and closed walks 3, 4: needs the contact graph on the four planes nearest a
+  piece, i.e. frames composed across three planes, then the finite check of 16 letter patterns); Proposition 3 (face shares);
+  two-sided words (Lean words are one-sided: planes s = 4n, n <= 0, are c).
 - Naming to fix at the next Lean touch (not changed now): Stacking.lean's docstring calls H0 "the regular DICTO Heptahedron";
   per the 2 Dec correction it is the regular (Conway-Torquato) heptahedron. The entry's Challenge/Solution already say so.
 

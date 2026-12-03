@@ -1573,6 +1573,610 @@ theorem cls_c_up_H (e v : Z3) (he : isH e ∧ sv e = -9) (hv0 : v ≠ 0) (hT : i
   rw [touches_plane]
   exact cls0_c_up_H v hv0 hT hlo hhi
 
+def cand_inc_H : List Z3 := [(-18, -18, 6), (-18, -6, -6), (-18, 6, -18), (-12, -12, 0), (-12, 0, -12), (-6, -18, 18), (-6, -6, 6), (-6, 6, -6), (-6, 18, -18), (0, -12, 12), (0, 12, -12), (6, -6, 18), (6, 6, 6), (6, 18, -6), (12, 0, 12), (12, 12, 0), (18, 6, 18), (18, 18, 6)]
+def touch_inc_H : List Z3 := [(-12, -12, 0), (-12, 0, -12), (-6, -6, 6), (-6, 6, -6), (6, 6, 6), (12, 0, 12), (12, 12, 0)]
+
+theorem enum_inc_H (v : Z3) (hT : inTh ((9, 21, 21) + v)) (hlo : -48 < sv ((9, 21, 21) + v)) (hhi : sv ((9, 21, 21) + v) < -24)
+    (hv0 : v ≠ 0) (hb : -18 ≤ v.1 ∧ v.1 ≤ 18 ∧ -18 ≤ v.2.1 ∧ v.2.1 ≤ 18 ∧ -18 ≤ v.2.2 ∧ v.2.2 ≤ 18) :
+    v ∈ cand_inc_H := by
+  obtain ⟨v1, v2, v3⟩ := v
+  simp only [inTh, reg, isH, isHI, tH, tHI, sv, Prod.mk_add_mk] at hT hlo hhi hb
+  obtain ⟨k1, rfl⟩ : ∃ k, v1 = 0 + 6 * k := ⟨(v1 - 0) / 6, by omega⟩
+  obtain ⟨k2, rfl⟩ : ∃ k, v2 = 0 + 6 * k := ⟨(v2 - 0) / 6, by omega⟩
+  obtain ⟨k3, rfl⟩ : ∃ k, v3 = 0 + 6 * k := ⟨(v3 - 0) / 6, by omega⟩
+  have l1 : -3 ≤ k1 := by omega
+  have u1 : k1 ≤ 3 := by omega
+  have l2 : -3 ≤ k2 := by omega
+  have u2 : k2 ≤ 3 := by omega
+  have l3 : -3 ≤ k3 := by omega
+  have u3 : k3 ≤ 3 := by omega
+  clear hb
+  revert hT hlo hhi
+  interval_cases k1 <;> interval_cases k2 <;> interval_cases k3 <;> first | decide | simp at hv0
+
+theorem nt_inc_H_0 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (-18, -18, 6))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (-18, -18, 6)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHIn ((9, 21, 21) + (-18, -18, 6)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem nt_inc_H_1 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (-18, -6, -6))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (-18, -6, -6)) → lin (0, 1, -1) p = (0 : ℝ) ∧ lin (-1, 0, 0) p = (0 : ℝ) := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHIn ((9, 21, 21) + (-18, -6, -6)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    constructor <;> linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact not_noncol_of_line (0, 1, -1) (-1, 0, 0) (by decide) _ _ a b c (key a ha ha').1 (key a ha ha').2
+    (key b hb hb').1 (key b hb hb').2 (key c hc hc').1 (key c hc hc').2 hn
+
+theorem nt_inc_H_2 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (-18, 6, -18))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (-18, 6, -18)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHIn ((9, 21, 21) + (-18, 6, -18)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem tc_inc_H_3 : touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (-12, -12, 0))) :=
+  ⟨((0 : ℝ), (12 : ℝ), (12 : ℝ)), ((0 : ℝ), (18 : ℝ), (18 : ℝ)), ((6 : ℝ), (12 : ℝ), (18 : ℝ)),
+    (ineqs_SHn (9, 21, 21) ((0 : ℝ), (12 : ℝ), (12 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (-12, -12, 0)) ((0 : ℝ), (12 : ℝ), (12 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((0 : ℝ), (18 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (-12, -12, 0)) ((0 : ℝ), (18 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((6 : ℝ), (12 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (-12, -12, 0)) ((6 : ℝ), (12 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem tc_inc_H_4 : touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (-12, 0, -12))) :=
+  ⟨((0 : ℝ), (12 : ℝ), (12 : ℝ)), ((0 : ℝ), (18 : ℝ), (18 : ℝ)), ((6 : ℝ), (18 : ℝ), (12 : ℝ)),
+    (ineqs_SHn (9, 21, 21) ((0 : ℝ), (12 : ℝ), (12 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (-12, 0, -12)) ((0 : ℝ), (12 : ℝ), (12 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((0 : ℝ), (18 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (-12, 0, -12)) ((0 : ℝ), (18 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((6 : ℝ), (18 : ℝ), (12 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (-12, 0, -12)) ((6 : ℝ), (18 : ℝ), (12 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem nt_inc_H_5 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (-6, -18, 18))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (-6, -18, 18)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHIn ((9, 21, 21) + (-6, -18, 18)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem tc_inc_H_6 : touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (-6, -6, 6))) :=
+  ⟨((0 : ℝ), (18 : ℝ), (18 : ℝ)), ((0 : ℝ), (24 : ℝ), (24 : ℝ)), ((6 : ℝ), (12 : ℝ), (18 : ℝ)),
+    (ineqs_SHn (9, 21, 21) ((0 : ℝ), (18 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((9, 21, 21) + (-6, -6, 6)) ((0 : ℝ), (18 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((0 : ℝ), (24 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((9, 21, 21) + (-6, -6, 6)) ((0 : ℝ), (24 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((6 : ℝ), (12 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((9, 21, 21) + (-6, -6, 6)) ((6 : ℝ), (12 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem tc_inc_H_7 : touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (-6, 6, -6))) :=
+  ⟨((0 : ℝ), (18 : ℝ), (18 : ℝ)), ((0 : ℝ), (24 : ℝ), (24 : ℝ)), ((6 : ℝ), (18 : ℝ), (12 : ℝ)),
+    (ineqs_SHn (9, 21, 21) ((0 : ℝ), (18 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((9, 21, 21) + (-6, 6, -6)) ((0 : ℝ), (18 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((0 : ℝ), (24 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((9, 21, 21) + (-6, 6, -6)) ((0 : ℝ), (24 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((6 : ℝ), (18 : ℝ), (12 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((9, 21, 21) + (-6, 6, -6)) ((6 : ℝ), (18 : ℝ), (12 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem nt_inc_H_8 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (-6, 18, -18))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (-6, 18, -18)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHIn ((9, 21, 21) + (-6, 18, -18)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem nt_inc_H_9 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (0, -12, 12))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (0, -12, 12)) → lin (0, 1, -1) p = (-12 : ℝ) ∧ lin (-1, 0, 0) p = (-12 : ℝ) := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHn ((9, 21, 21) + (0, -12, 12)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    constructor <;> linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact not_noncol_of_line (0, 1, -1) (-1, 0, 0) (by decide) _ _ a b c (key a ha ha').1 (key a ha ha').2
+    (key b hb hb').1 (key b hb hb').2 (key c hc hc').1 (key c hc hc').2 hn
+
+theorem nt_inc_H_10 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (0, 12, -12))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (0, 12, -12)) → lin (0, 1, -1) p = (12 : ℝ) ∧ lin (-1, 0, 0) p = (-12 : ℝ) := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHn ((9, 21, 21) + (0, 12, -12)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    constructor <;> linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact not_noncol_of_line (0, 1, -1) (-1, 0, 0) (by decide) _ _ a b c (key a ha ha').1 (key a ha ha').2
+    (key b hb hb').1 (key b hb hb').2 (key c hc hc').1 (key c hc hc').2 hn
+
+theorem nt_inc_H_11 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (6, -6, 18))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (6, -6, 18)) → lin (1, 0, 0) p = (12 : ℝ) ∧ lin (0, 1, 0) p = (18 : ℝ) := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHIn ((9, 21, 21) + (6, -6, 18)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    constructor <;> linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact not_noncol_of_line (1, 0, 0) (0, 1, 0) (by decide) _ _ a b c (key a ha ha').1 (key a ha ha').2
+    (key b hb hb').1 (key b hb hb').2 (key c hc hc').1 (key c hc hc').2 hn
+
+theorem tc_inc_H_12 : touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (6, 6, 6))) :=
+  ⟨((6 : ℝ), (24 : ℝ), (30 : ℝ)), ((6 : ℝ), (30 : ℝ), (24 : ℝ)), ((12 : ℝ), (18 : ℝ), (30 : ℝ)),
+    (ineqs_SHn (9, 21, 21) ((6 : ℝ), (24 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((9, 21, 21) + (6, 6, 6)) ((6 : ℝ), (24 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((6 : ℝ), (30 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((9, 21, 21) + (6, 6, 6)) ((6 : ℝ), (30 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((12 : ℝ), (18 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((9, 21, 21) + (6, 6, 6)) ((12 : ℝ), (18 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem nt_inc_H_13 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (6, 18, -6))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (6, 18, -6)) → lin (1, 0, 0) p = (12 : ℝ) ∧ lin (0, 1, 0) p = (30 : ℝ) := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHIn ((9, 21, 21) + (6, 18, -6)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    constructor <;> linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact not_noncol_of_line (1, 0, 0) (0, 1, 0) (by decide) _ _ a b c (key a ha ha').1 (key a ha ha').2
+    (key b hb hb').1 (key b hb hb').2 (key c hc hc').1 (key c hc hc').2 hn
+
+theorem tc_inc_H_14 : touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (12, 0, 12))) :=
+  ⟨((12 : ℝ), (12 : ℝ), (24 : ℝ)), ((12 : ℝ), (18 : ℝ), (30 : ℝ)), ((18 : ℝ), (18 : ℝ), (24 : ℝ)),
+    (ineqs_SHn (9, 21, 21) ((12 : ℝ), (12 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (12, 0, 12)) ((12 : ℝ), (12 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((12 : ℝ), (18 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (12, 0, 12)) ((12 : ℝ), (18 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((18 : ℝ), (18 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (12, 0, 12)) ((18 : ℝ), (18 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem tc_inc_H_15 : touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (12, 12, 0))) :=
+  ⟨((12 : ℝ), (24 : ℝ), (12 : ℝ)), ((12 : ℝ), (30 : ℝ), (18 : ℝ)), ((18 : ℝ), (24 : ℝ), (18 : ℝ)),
+    (ineqs_SHn (9, 21, 21) ((12 : ℝ), (24 : ℝ), (12 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (12, 12, 0)) ((12 : ℝ), (24 : ℝ), (12 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((12 : ℝ), (30 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (12, 12, 0)) ((12 : ℝ), (30 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn (9, 21, 21) ((18 : ℝ), (24 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((9, 21, 21) + (12, 12, 0)) ((18 : ℝ), (24 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem nt_inc_H_16 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (18, 6, 18))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (18, 6, 18)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHIn ((9, 21, 21) + (18, 6, 18)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem nt_inc_H_17 : ¬ touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + (18, 18, 6))) := by
+  have key : ∀ p : P, p ∈ refPiece (9, 21, 21) → p ∈ refPiece ((9, 21, 21) + (18, 18, 6)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHn (9, 21, 21) _ (by decide)] at h0
+    rw [ineqs_SHIn ((9, 21, 21) + (18, 18, 6)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem cls0_inc_H (v : Z3) (hv0 : v ≠ 0) (hT : inTh ((9, 21, 21) + v)) (hlo : -48 < sv ((9, 21, 21) + v))
+    (hhi : sv ((9, 21, 21) + v) < -24) : touches (refPiece (9, 21, 21)) (refPiece ((9, 21, 21) + v)) ↔ v ∈ touch_inc_H := by
+  constructor
+  · intro ht
+    obtain ⟨p, _, _, h0, h1, _⟩ := id ht
+    have b0 := (refPiece_box _ p h0).1 (by decide)
+    have b1 := (refPiece_box _ p h1).1 (by omega)
+    have hb : -18 ≤ v.1 ∧ v.1 ≤ 18 ∧ -18 ≤ v.2.1 ∧ v.2.1 ≤ 18 ∧ -18 ≤ v.2.2 ∧ v.2.2 ≤ 18 := by
+      obtain ⟨v1, v2, v3⟩ := v
+      simp only [Prod.mk_add_mk] at b0 b1 ⊢
+      push_cast at b0 b1
+      obtain ⟨c1, c2, c3, c4, c5, c6⟩ := b0
+      obtain ⟨d1, d2, d3, d4, d5, d6⟩ := b1
+      exact ⟨by exact_mod_cast (show (-18 : ℝ) ≤ (v1 : ℝ) by linarith),
+        by exact_mod_cast (show (v1 : ℝ) ≤ (18 : ℝ) by linarith),
+        by exact_mod_cast (show (-18 : ℝ) ≤ (v2 : ℝ) by linarith),
+        by exact_mod_cast (show (v2 : ℝ) ≤ (18 : ℝ) by linarith),
+        by exact_mod_cast (show (-18 : ℝ) ≤ (v3 : ℝ) by linarith),
+        by exact_mod_cast (show (v3 : ℝ) ≤ (18 : ℝ) by linarith)⟩
+    have hc := enum_inc_H v hT hlo hhi hv0 hb
+    simp only [cand_inc_H, List.mem_cons, List.not_mem_nil, or_false] at hc
+    obtain rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl := hc
+    · exact absurd ht nt_inc_H_0
+    · exact absurd ht nt_inc_H_1
+    · exact absurd ht nt_inc_H_2
+    · decide
+    · decide
+    · exact absurd ht nt_inc_H_5
+    · decide
+    · decide
+    · exact absurd ht nt_inc_H_8
+    · exact absurd ht nt_inc_H_9
+    · exact absurd ht nt_inc_H_10
+    · exact absurd ht nt_inc_H_11
+    · decide
+    · exact absurd ht nt_inc_H_13
+    · decide
+    · decide
+    · exact absurd ht nt_inc_H_16
+    · exact absurd ht nt_inc_H_17
+  · intro hv
+    simp only [touch_inc_H, List.mem_cons, List.not_mem_nil, or_false] at hv
+    obtain rfl | rfl | rfl | rfl | rfl | rfl | rfl := hv
+    · exact tc_inc_H_3
+    · exact tc_inc_H_4
+    · exact tc_inc_H_6
+    · exact tc_inc_H_7
+    · exact tc_inc_H_12
+    · exact tc_inc_H_14
+    · exact tc_inc_H_15
+
+theorem cls_inc_H (e v : Z3) (he : isH e ∧ sv e = -33) (hv0 : v ≠ 0) (hT : inTh (e + v)) (hlo : -48 < sv (e + v))
+    (hhi : sv (e + v) < -24) : touches (refPiece e) (refPiece (e + v)) ↔ v ∈ touch_inc_H := by
+  obtain ⟨i, j, rfl⟩ : ∃ i j : ℤ, e = (9, 21, 21) + (12 * j, 12 * (j - i), 12 * i) := by
+    obtain ⟨a, b, c⟩ := e
+    simp only [isH, sv] at he
+    exact ⟨(c - 21) / 12, (a - 9) / 12, by simp only [Prod.mk_add_mk, Prod.mk.injEq]; omega⟩
+  have hsw : (9, 21, 21) + (12 * j, 12 * (j - i), 12 * i) + v = ((9, 21, 21) + v) + (12 * j, 12 * (j - i), 12 * i) := by abel
+  rw [hsw, inTh_plane] at hT
+  rw [hsw, sv_plane] at hlo hhi
+  rw [touches_plane]
+  exact cls0_inc_H v hv0 hT hlo hhi
+
+def cand_inc_HI : List Z3 := [(-18, -18, -6), (-18, -6, -18), (-12, -12, 0), (-12, 0, -12), (-6, -18, 6), (-6, -6, -6), (-6, 6, -18), (0, -12, 12), (0, 12, -12), (6, -18, 18), (6, -6, 6), (6, 6, -6), (6, 18, -18), (12, 0, 12), (12, 12, 0), (18, -6, 18), (18, 6, 6), (18, 18, -6)]
+def touch_inc_HI : List Z3 := [(-12, -12, 0), (-12, 0, -12), (-6, -6, -6), (6, -6, 6), (6, 6, -6), (12, 0, 12), (12, 12, 0)]
+
+theorem enum_inc_HI (v : Z3) (hT : inTh ((15, 27, 27) + v)) (hlo : -48 < sv ((15, 27, 27) + v)) (hhi : sv ((15, 27, 27) + v) < -24)
+    (hv0 : v ≠ 0) (hb : -18 ≤ v.1 ∧ v.1 ≤ 18 ∧ -18 ≤ v.2.1 ∧ v.2.1 ≤ 18 ∧ -18 ≤ v.2.2 ∧ v.2.2 ≤ 18) :
+    v ∈ cand_inc_HI := by
+  obtain ⟨v1, v2, v3⟩ := v
+  simp only [inTh, reg, isH, isHI, tH, tHI, sv, Prod.mk_add_mk] at hT hlo hhi hb
+  obtain ⟨k1, rfl⟩ : ∃ k, v1 = 0 + 6 * k := ⟨(v1 - 0) / 6, by omega⟩
+  obtain ⟨k2, rfl⟩ : ∃ k, v2 = 0 + 6 * k := ⟨(v2 - 0) / 6, by omega⟩
+  obtain ⟨k3, rfl⟩ : ∃ k, v3 = 0 + 6 * k := ⟨(v3 - 0) / 6, by omega⟩
+  have l1 : -3 ≤ k1 := by omega
+  have u1 : k1 ≤ 3 := by omega
+  have l2 : -3 ≤ k2 := by omega
+  have u2 : k2 ≤ 3 := by omega
+  have l3 : -3 ≤ k3 := by omega
+  have u3 : k3 ≤ 3 := by omega
+  clear hb
+  revert hT hlo hhi
+  interval_cases k1 <;> interval_cases k2 <;> interval_cases k3 <;> first | decide | simp at hv0
+
+theorem nt_inc_HI_0 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (-18, -18, -6))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (-18, -18, -6)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHn ((15, 27, 27) + (-18, -18, -6)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem nt_inc_HI_1 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (-18, -6, -18))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (-18, -6, -18)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHn ((15, 27, 27) + (-18, -6, -18)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem tc_inc_HI_2 : touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (-12, -12, 0))) :=
+  ⟨((6 : ℝ), (24 : ℝ), (30 : ℝ)), ((12 : ℝ), (18 : ℝ), (30 : ℝ)), ((12 : ℝ), (24 : ℝ), (36 : ℝ)),
+    (ineqs_SHIn (15, 27, 27) ((6 : ℝ), (24 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (-12, -12, 0)) ((6 : ℝ), (24 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((12 : ℝ), (18 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (-12, -12, 0)) ((12 : ℝ), (18 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((12 : ℝ), (24 : ℝ), (36 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (-12, -12, 0)) ((12 : ℝ), (24 : ℝ), (36 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem tc_inc_HI_3 : touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (-12, 0, -12))) :=
+  ⟨((6 : ℝ), (30 : ℝ), (24 : ℝ)), ((12 : ℝ), (30 : ℝ), (18 : ℝ)), ((12 : ℝ), (36 : ℝ), (24 : ℝ)),
+    (ineqs_SHIn (15, 27, 27) ((6 : ℝ), (30 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (-12, 0, -12)) ((6 : ℝ), (30 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((12 : ℝ), (30 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (-12, 0, -12)) ((12 : ℝ), (30 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((12 : ℝ), (36 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (-12, 0, -12)) ((12 : ℝ), (36 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem nt_inc_HI_4 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (-6, -18, 6))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (-6, -18, 6)) → lin (1, 0, 0) p = (12 : ℝ) ∧ lin (0, 1, 0) p = (18 : ℝ) := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHn ((15, 27, 27) + (-6, -18, 6)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    constructor <;> linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact not_noncol_of_line (1, 0, 0) (0, 1, 0) (by decide) _ _ a b c (key a ha ha').1 (key a ha ha').2
+    (key b hb hb').1 (key b hb hb').2 (key c hc hc').1 (key c hc hc').2 hn
+
+theorem tc_inc_HI_5 : touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (-6, -6, -6))) :=
+  ⟨((6 : ℝ), (24 : ℝ), (30 : ℝ)), ((6 : ℝ), (30 : ℝ), (24 : ℝ)), ((12 : ℝ), (18 : ℝ), (30 : ℝ)),
+    (ineqs_SHIn (15, 27, 27) ((6 : ℝ), (24 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((15, 27, 27) + (-6, -6, -6)) ((6 : ℝ), (24 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((6 : ℝ), (30 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((15, 27, 27) + (-6, -6, -6)) ((6 : ℝ), (30 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((12 : ℝ), (18 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((15, 27, 27) + (-6, -6, -6)) ((12 : ℝ), (18 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem nt_inc_HI_6 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (-6, 6, -18))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (-6, 6, -18)) → lin (1, 0, 0) p = (12 : ℝ) ∧ lin (0, 1, 0) p = (30 : ℝ) := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHn ((15, 27, 27) + (-6, 6, -18)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    constructor <;> linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact not_noncol_of_line (1, 0, 0) (0, 1, 0) (by decide) _ _ a b c (key a ha ha').1 (key a ha ha').2
+    (key b hb hb').1 (key b hb hb').2 (key c hc hc').1 (key c hc hc').2 hn
+
+theorem nt_inc_HI_7 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (0, -12, 12))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (0, -12, 12)) → lin (0, 1, -1) p = (-12 : ℝ) ∧ lin (-1, 0, 0) p = (-12 : ℝ) := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHIn ((15, 27, 27) + (0, -12, 12)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    constructor <;> linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact not_noncol_of_line (0, 1, -1) (-1, 0, 0) (by decide) _ _ a b c (key a ha ha').1 (key a ha ha').2
+    (key b hb hb').1 (key b hb hb').2 (key c hc hc').1 (key c hc hc').2 hn
+
+theorem nt_inc_HI_8 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (0, 12, -12))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (0, 12, -12)) → lin (0, 1, -1) p = (12 : ℝ) ∧ lin (-1, 0, 0) p = (-12 : ℝ) := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHIn ((15, 27, 27) + (0, 12, -12)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    constructor <;> linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact not_noncol_of_line (0, 1, -1) (-1, 0, 0) (by decide) _ _ a b c (key a ha ha').1 (key a ha ha').2
+    (key b hb hb').1 (key b hb hb').2 (key c hc hc').1 (key c hc hc').2 hn
+
+theorem nt_inc_HI_9 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (6, -18, 18))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (6, -18, 18)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHn ((15, 27, 27) + (6, -18, 18)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem tc_inc_HI_10 : touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (6, -6, 6))) :=
+  ⟨((12 : ℝ), (18 : ℝ), (30 : ℝ)), ((12 : ℝ), (24 : ℝ), (36 : ℝ)), ((18 : ℝ), (18 : ℝ), (24 : ℝ)),
+    (ineqs_SHIn (15, 27, 27) ((12 : ℝ), (18 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((15, 27, 27) + (6, -6, 6)) ((12 : ℝ), (18 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((12 : ℝ), (24 : ℝ), (36 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((15, 27, 27) + (6, -6, 6)) ((12 : ℝ), (24 : ℝ), (36 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((18 : ℝ), (18 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((15, 27, 27) + (6, -6, 6)) ((18 : ℝ), (18 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem tc_inc_HI_11 : touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (6, 6, -6))) :=
+  ⟨((12 : ℝ), (30 : ℝ), (18 : ℝ)), ((12 : ℝ), (36 : ℝ), (24 : ℝ)), ((18 : ℝ), (24 : ℝ), (18 : ℝ)),
+    (ineqs_SHIn (15, 27, 27) ((12 : ℝ), (30 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((15, 27, 27) + (6, 6, -6)) ((12 : ℝ), (30 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((12 : ℝ), (36 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((15, 27, 27) + (6, 6, -6)) ((12 : ℝ), (36 : ℝ), (24 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((18 : ℝ), (24 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHn ((15, 27, 27) + (6, 6, -6)) ((18 : ℝ), (24 : ℝ), (18 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem nt_inc_HI_12 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (6, 18, -18))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (6, 18, -18)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHn ((15, 27, 27) + (6, 18, -18)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem tc_inc_HI_13 : touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (12, 0, 12))) :=
+  ⟨((18 : ℝ), (30 : ℝ), (36 : ℝ)), ((24 : ℝ), (30 : ℝ), (30 : ℝ)), ((24 : ℝ), (36 : ℝ), (36 : ℝ)),
+    (ineqs_SHIn (15, 27, 27) ((18 : ℝ), (30 : ℝ), (36 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (12, 0, 12)) ((18 : ℝ), (30 : ℝ), (36 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((24 : ℝ), (30 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (12, 0, 12)) ((24 : ℝ), (30 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((24 : ℝ), (36 : ℝ), (36 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (12, 0, 12)) ((24 : ℝ), (36 : ℝ), (36 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem tc_inc_HI_14 : touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (12, 12, 0))) :=
+  ⟨((18 : ℝ), (36 : ℝ), (30 : ℝ)), ((24 : ℝ), (30 : ℝ), (30 : ℝ)), ((24 : ℝ), (36 : ℝ), (36 : ℝ)),
+    (ineqs_SHIn (15, 27, 27) ((18 : ℝ), (36 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (12, 12, 0)) ((18 : ℝ), (36 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((24 : ℝ), (30 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (12, 12, 0)) ((24 : ℝ), (30 : ℝ), (30 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn (15, 27, 27) ((24 : ℝ), (36 : ℝ), (36 : ℝ)) (by decide)).mpr (by norm_num),
+    (ineqs_SHIn ((15, 27, 27) + (12, 12, 0)) ((24 : ℝ), (36 : ℝ), (36 : ℝ)) (by decide)).mpr (by norm_num),
+    by simp only [noncol, sq, Prod.mk_sub_mk]; norm_num⟩
+
+theorem nt_inc_HI_15 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (18, -6, 18))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (18, -6, 18)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHn ((15, 27, 27) + (18, -6, 18)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem nt_inc_HI_16 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (18, 6, 6))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (18, 6, 6)) → lin (0, 1, -1) p = (0 : ℝ) ∧ lin (-1, 0, 0) p = (-24 : ℝ) := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHn ((15, 27, 27) + (18, 6, 6)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    constructor <;> linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact not_noncol_of_line (0, 1, -1) (-1, 0, 0) (by decide) _ _ a b c (key a ha ha').1 (key a ha ha').2
+    (key b hb hb').1 (key b hb hb').2 (key c hc hc').1 (key c hc hc').2 hn
+
+theorem nt_inc_HI_17 : ¬ touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + (18, 18, -6))) := by
+  have key : ∀ p : P, p ∈ refPiece (15, 27, 27) → p ∈ refPiece ((15, 27, 27) + (18, 18, -6)) → False := by
+    rintro ⟨p1, p2, p3⟩ h0 h1
+    rw [ineqs_SHIn (15, 27, 27) _ (by decide)] at h0
+    rw [ineqs_SHn ((15, 27, 27) + (18, 18, -6)) _ (by decide)] at h1
+    simp only [Prod.mk_add_mk, lin] at h0 h1 ⊢
+    push_cast at h0 h1 ⊢
+    obtain ⟨a1, a2, a3, a4, a5, a6, a7⟩ := h0
+    obtain ⟨b1, b2, b3, b4, b5, b6, b7⟩ := h1
+    linarith
+  rintro ⟨a, b, c, ha, ha', hb, hb', hc, hc', hn⟩
+  exact (key a ha ha').elim
+
+theorem cls0_inc_HI (v : Z3) (hv0 : v ≠ 0) (hT : inTh ((15, 27, 27) + v)) (hlo : -48 < sv ((15, 27, 27) + v))
+    (hhi : sv ((15, 27, 27) + v) < -24) : touches (refPiece (15, 27, 27)) (refPiece ((15, 27, 27) + v)) ↔ v ∈ touch_inc_HI := by
+  constructor
+  · intro ht
+    obtain ⟨p, _, _, h0, h1, _⟩ := id ht
+    have b0 := (refPiece_box _ p h0).1 (by decide)
+    have b1 := (refPiece_box _ p h1).1 (by omega)
+    have hb : -18 ≤ v.1 ∧ v.1 ≤ 18 ∧ -18 ≤ v.2.1 ∧ v.2.1 ≤ 18 ∧ -18 ≤ v.2.2 ∧ v.2.2 ≤ 18 := by
+      obtain ⟨v1, v2, v3⟩ := v
+      simp only [Prod.mk_add_mk] at b0 b1 ⊢
+      push_cast at b0 b1
+      obtain ⟨c1, c2, c3, c4, c5, c6⟩ := b0
+      obtain ⟨d1, d2, d3, d4, d5, d6⟩ := b1
+      exact ⟨by exact_mod_cast (show (-18 : ℝ) ≤ (v1 : ℝ) by linarith),
+        by exact_mod_cast (show (v1 : ℝ) ≤ (18 : ℝ) by linarith),
+        by exact_mod_cast (show (-18 : ℝ) ≤ (v2 : ℝ) by linarith),
+        by exact_mod_cast (show (v2 : ℝ) ≤ (18 : ℝ) by linarith),
+        by exact_mod_cast (show (-18 : ℝ) ≤ (v3 : ℝ) by linarith),
+        by exact_mod_cast (show (v3 : ℝ) ≤ (18 : ℝ) by linarith)⟩
+    have hc := enum_inc_HI v hT hlo hhi hv0 hb
+    simp only [cand_inc_HI, List.mem_cons, List.not_mem_nil, or_false] at hc
+    obtain rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl := hc
+    · exact absurd ht nt_inc_HI_0
+    · exact absurd ht nt_inc_HI_1
+    · decide
+    · decide
+    · exact absurd ht nt_inc_HI_4
+    · decide
+    · exact absurd ht nt_inc_HI_6
+    · exact absurd ht nt_inc_HI_7
+    · exact absurd ht nt_inc_HI_8
+    · exact absurd ht nt_inc_HI_9
+    · decide
+    · decide
+    · exact absurd ht nt_inc_HI_12
+    · decide
+    · decide
+    · exact absurd ht nt_inc_HI_15
+    · exact absurd ht nt_inc_HI_16
+    · exact absurd ht nt_inc_HI_17
+  · intro hv
+    simp only [touch_inc_HI, List.mem_cons, List.not_mem_nil, or_false] at hv
+    obtain rfl | rfl | rfl | rfl | rfl | rfl | rfl := hv
+    · exact tc_inc_HI_2
+    · exact tc_inc_HI_3
+    · exact tc_inc_HI_5
+    · exact tc_inc_HI_10
+    · exact tc_inc_HI_11
+    · exact tc_inc_HI_13
+    · exact tc_inc_HI_14
+
+theorem cls_inc_HI (e v : Z3) (he : isHI e ∧ sv e = -39) (hv0 : v ≠ 0) (hT : inTh (e + v)) (hlo : -48 < sv (e + v))
+    (hhi : sv (e + v) < -24) : touches (refPiece e) (refPiece (e + v)) ↔ v ∈ touch_inc_HI := by
+  obtain ⟨i, j, rfl⟩ : ∃ i j : ℤ, e = (15, 27, 27) + (12 * j, 12 * (j - i), 12 * i) := by
+    obtain ⟨a, b, c⟩ := e
+    simp only [isHI, sv] at he
+    exact ⟨(c - 27) / 12, (a - 15) / 12, by simp only [Prod.mk_add_mk, Prod.mk.injEq]; omega⟩
+  have hsw : (15, 27, 27) + (12 * j, 12 * (j - i), 12 * i) + v = ((15, 27, 27) + v) + (12 * j, 12 * (j - i), 12 * i) := by abel
+  rw [hsw, inTh_plane] at hT
+  rw [hsw, sv_plane] at hlo hhi
+  rw [touches_plane]
+  exact cls0_inc_HI v hv0 hT hlo hhi
+
 def cand_h_up_HI : List Z3 := [(-24, -24, 24), (-24, -12, 12), (-24, 0, 0), (-24, 12, -12), (-24, 24, -24), (-18, -18, 18), (-18, -6, 6), (-18, 6, -6), (-18, 18, -18), (-12, -12, 24), (-12, 0, 12), (-12, 12, 0), (-12, 24, -12), (-6, -6, 18), (-6, 6, 6), (-6, 18, -6), (0, 0, 24), (0, 12, 12), (0, 24, 0), (6, 6, 18), (6, 18, 6), (12, 12, 24), (12, 24, 12), (18, 18, 18), (24, 24, 24)]
 def touch_h_up_HI : List Z3 := [(-6, 6, 6), (6, 6, 18)]
 

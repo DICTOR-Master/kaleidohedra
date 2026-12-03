@@ -23,7 +23,7 @@ def pt(p): return '(' + ', '.join(rl(x) for x in p) + ')'
 KIND = {  # class -> (predicate on the base core e, its s)
     'in_H': ('isH', -9), 'in_HI': ('isHI', -15), 'h_lo_H': ('isH', -9), 'h_lo_HI': ('isHI', -15),
     'c_lo_H': ('isH', -33), 'c_lo_HI': ('isHI', -39), 'c_up_HI': ('isHI', -15), 'c_up_H': ('isH', -9),
-    'h_up_HI': ('tHI', 9), 'h_up_H': ('tH', 15)}
+    'h_up_HI': ('tHI', 9), 'h_up_H': ('tH', 15), 'inc_H': ('isH', -33), 'inc_HI': ('isHI', -39)}
 L = []
 w = L.append
 STATS = []

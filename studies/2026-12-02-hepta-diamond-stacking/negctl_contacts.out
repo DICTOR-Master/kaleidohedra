@@ -1,0 +1,6 @@
+PROGRESS pos_ContactTen: exit 0, 0 errors
+PROGRESS nine_contacts: exit 1, 2 errors; first: negctl/nine_contacts.lean:158:77: error: Tactic `rfl` failed: The left-hand side
+PROGRESS six_in_layer: exit 1, 6 errors; first: negctl/six_in_layer.lean:35:26: error: Tactic `decide` proved that the proposition
+PROGRESS h_like_c: exit 1, 2 errors; first: negctl/h_like_c.lean:66:4: error: Type mismatch
+PROGRESS false_touch: exit 1, 1 errors; first: negctl/false_touch.lean:384:47: error: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)
+FINAL ok

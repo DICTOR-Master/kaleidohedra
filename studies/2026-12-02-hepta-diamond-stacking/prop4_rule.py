@@ -6,7 +6,7 @@
 #   touch     -> three common points, not collinear;
 #   no touch  -> two independent planes f.y = a, g.y = b containing the whole intersection (or: the intersection is empty).
 # Classes (each = all cores of one kind at one height, a coset of the plane lattice, under which inTh and the shapes are invariant):
-#   in-layer: base H at s = -9 and HI at s = -15, candidates in the same layer (-24 < s < 0);
+#   in-layer: base H at s = -9 and HI at s = -15, candidates in the same layer (-24 < s < 0); the same at -33, -39 (inc_);
 #   across h (plane 0): base H -9, HI -15 (candidates above), turned HI 9, turned H 15 (candidates below);
 #   across c (plane -24): base H -33, HI -39 (candidates above, -24 < s < 0), HI -15, H -9 (candidates below, -48 < s < -24).
 # Output: per class the candidates and the touching ones; the totals per piece (must be 10 for every combination of letters);
@@ -99,6 +99,7 @@ CLASSES = [  # name, base core, candidate s-range (open), box half-width
     ('h_lo_H', (9, 9, 9), (0, 24)), ('h_lo_HI', (15, 15, 15), (0, 24)),
     ('c_lo_H', (9, 21, 21), (-24, 0)), ('c_lo_HI', (15, 27, 27), (-24, 0)),
     ('c_up_HI', (15, 15, 15), (-48, -24)), ('c_up_H', (9, 9, 9), (-48, -24)),
+    ('inc_H', (9, 21, 21), (-48, -24)), ('inc_HI', (15, 27, 27), (-48, -24)),  # in-layer, the lower layer of a c window
 ]
 # turned bases: a turned HI core at s = 9 and a turned H core at s = 15
 tb = [e for e in itertools.product(range(-12, 40), repeat=3) if inTh(e) and sv(e) in (9, 15)]
@@ -122,6 +123,7 @@ for name, e0, (lo, hi) in CLASSES:
     print(f"{name}: base {e0} (s = {sv(e0)}), candidates {len(cands)} (box {W}), touching {len(touch)}: {touch}", flush=True)
 # totals: a piece in a layer with bottom letter x and top letter y: in-layer + across top (lower role, letter y) + across bottom (upper role, x)
 n = {k: sum(1 for c in out[k]['cands'] if c['touch']) for k in out}
+assert n['inc_H'] == n['in_H'] and n['inc_HI'] == n['in_HI']
 for kind in ('H', 'HI'):
     for bot in 'ch':
         for top in 'ch':

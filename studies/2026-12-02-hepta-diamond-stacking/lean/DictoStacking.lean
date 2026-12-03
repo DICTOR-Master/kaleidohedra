@@ -5,3 +5,7 @@ public import DictoStacking.Bonds
 public import DictoStacking.Hexagons
 public import DictoStacking.Reduction
 public import DictoStacking.Compose
+public import DictoStacking.ContactGeom
+public import DictoStacking.ContactRef
+public import DictoStacking.ContactRule
+public import DictoStacking.ContactTen
