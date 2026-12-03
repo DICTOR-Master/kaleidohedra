@@ -26,6 +26,14 @@ function caption(q, L) {
   return `${head} · ${t('heptaSlider.gap', L, { n: b.pieces.length, gap: g })}`;
 }
 const item = (role, P, extra = {}) => [role, P.vertices, P.faces, null, extra];
+// DICTO 2026-12-03 ("image far too small"): the world frames a sphere round the origin, but the piece, the ring round an edge and the
+// block sit off to one side of it; centre each view on its own bounding box so it fills the screen.
+function centred(items) {
+  const lo = [Infinity, Infinity, Infinity], hi = [-Infinity, -Infinity, -Infinity];
+  for (const it of items) for (const v of it[1]) for (let k = 0; k < 3; k++) { lo[k] = Math.min(lo[k], v[k]); hi[k] = Math.max(hi[k], v[k]); }
+  const c = lo.map((x, k) => (x + hi[k]) / 2);
+  return items.map(([r, V, F, a, e]) => [r, V.map((v) => [v[0] - c[0], v[1] - c[1], v[2] - c[2]]), F, a, e]);
+}
 const STOPS = HEPTA_SLIDER_STOPS.map((s) => ({ u: STOP_U[s.key], v: s.q, key: s.key }));
 export const HEPTA_SLIDER_VIEWS = {
   hepta: {
@@ -38,10 +46,10 @@ export const HEPTA_SLIDER_VIEWS = {
         // round the edge: the edge O–X1 stands upright and the gap faces the viewer (the start view looks from +z)
         const Y = b.axis, Z = b.gapMid, X = [Y[1] * Z[2] - Y[2] * Z[1], Y[2] * Z[0] - Y[0] * Z[2], Y[0] * Z[1] - Y[1] * Z[0]];
         const turn = (P) => ({ ...P, vertices: P.vertices.map((v) => [X, Y, Z].map((e) => e[0] * v[0] + e[1] * v[1] + e[2] * v[2])) });
-        return [...b.pieces.map((p) => item(r, turn(p))), item('heptaGap', turn(b.gap), { edges: b.gap.edges })];
+        return centred([...b.pieces.map((p) => item(r, turn(p))), item('heptaGap', turn(b.gap), { edges: b.gap.edges })]);
       },
-      piece: (size, o) => [item(roleOf(o.param), pieceAt(o.param))],
-      tiling: (size, o) => tilingAt(o.param).map((p) => item(`${roleOf(o.param)}${p.half === 'partner' ? 'B' : ''}`, p)),
+      piece: (size, o) => centred([item(roleOf(o.param), pieceAt(o.param))]),
+      tiling: (size, o) => centred(tilingAt(o.param).map((p) => item(`${roleOf(o.param)}${p.half === 'partner' ? 'B' : ''}`, p))),
     },
   },
 };
