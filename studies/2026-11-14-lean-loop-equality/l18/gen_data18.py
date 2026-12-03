@@ -109,7 +109,7 @@ for (x, y) in PAT:
                     for k in range(r):
                         C.append(KS + f"theorem {pcs[k]} : arcOKr C18 T_{nm(x, y)} {n} {i} {a} {k * B} {B} = true := by decide +kernel")
                     C.append(f"theorem {nmc} : (List.range' {a} 1).all (arcOK C18 T_{nm(x, y)} {n} {i}) = true :=\n"
-                             f"  arcOK_of_slices {B} {r} plen_{nm(x, y)}_{n}_{i} (fun c hc => by interval_cases c\n    exacts [" + ", ".join(pcs) + "])")
+                             f"  arcOK_of_slices {B} {r} plen_{nm(x, y)}_{n}_{i} (fun c hc => by\n    interval_cases c\n    exacts [" + ", ".join(pcs) + "])")
             C.append(KS + f"theorem len_{nm(x, y)}_{n}_{i} : ((T_{nm(x, y)} {i}).filter (headEndZ 0)).length ≤ {N} := by decide +kernel")
             C.append(f"theorem rng_{nm(x, y)}_{n}_{i} : (List.range {N}).all (arcOK C18 T_{nm(x, y)} {n} {i}) = true := by\n"
                      f"  rw [show List.range {N} = " + " ++ ".join(f"List.range' {a} {min(c, N - a)}" for a in starts) + " from by decide]\n"
