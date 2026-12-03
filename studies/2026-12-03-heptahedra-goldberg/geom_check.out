@@ -1,0 +1,5 @@
+D skin 0: 60 pieces; contacts by face kinds (sides of the two faces): {(5, 5): 90}; pentagon-pentagon contacts = model bonds: True (90 vs 90); smallest positive area 0.5628, largest zero 3.6e-17
+D skin 1: 240 pieces; contacts by face kinds (sides of the two faces): {(5, 5): 360, (3, 3): 90}; pentagon-pentagon contacts = model bonds: True (360 vs 360); smallest positive area 0.0804, largest zero 4.2e-17
+I skin 0: 20 pieces; contacts by face kinds (sides of the two faces): {(5, 5): 30}; pentagon-pentagon contacts = model bonds: True (30 vs 30); smallest positive area 1.2585, largest zero 0.0e+00
+I skin 1: 80 pieces; contacts by face kinds (sides of the two faces): {(5, 5): 120, (3, 3): 30}; pentagon-pentagon contacts = model bonds: True (120 vs 120); smallest positive area 0.1798, largest zero 5.6e-17
+FINAL ok

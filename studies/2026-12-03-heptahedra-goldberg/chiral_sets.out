@@ -1,0 +1,14 @@
+GP(1,1) set: hull is the geodesic triangulation: True; 60 heptahedra of 1 shapes up to mirror (1 up to rotation); skin 0: 60 pieces, faces {5: 12, 6: 20}, automorphisms 120 -> cage GP(1,1) (unique class with T=3: [(1, 1)]) : True
+GP(1,1) set: hull is the geodesic triangulation: True; 60 heptahedra of 1 shapes up to mirror (1 up to rotation); skin 1: 240 pieces, faces {5: 12, 6: 110}, automorphisms 120 -> cage GP(2,2) (unique class with T=12: [(2, 2)]) : True
+GP(2,0) set: hull is the geodesic triangulation: True; 80 heptahedra of 2 shapes up to mirror (2 up to rotation); skin 0: 80 pieces, faces {5: 12, 6: 30}, automorphisms 120 -> cage GP(2,0) (unique class with T=4: [(2, 0)]) : True
+GP(2,0) set: hull is the geodesic triangulation: True; 80 heptahedra of 2 shapes up to mirror (2 up to rotation); skin 1: 320 pieces, faces {5: 12, 6: 150}, automorphisms not counted -> cage GP(4,0) (unique class with T=16: [(4, 0)]) : True
+GP(2,1) set: hull is the geodesic triangulation: True; 140 heptahedra of 3 shapes up to mirror (3 up to rotation); skin 0: 140 pieces, faces {5: 12, 6: 60}, automorphisms 60 -> cage GP(2,1) (unique class with T=7: [(2, 1)]) : True
+GP(2,1) set: hull is the geodesic triangulation: True; 140 heptahedra of 3 shapes up to mirror (3 up to rotation); skin 1: 560 pieces, faces {5: 12, 6: 270}, automorphisms not counted -> cage GP(4,2) (unique class with T=28: [(4, 2)]) : True
+GP(3,1) set: hull is the geodesic triangulation: True; 260 heptahedra of 5 shapes up to mirror (5 up to rotation); skin 0: 260 pieces, faces {5: 12, 6: 120}, automorphisms 60 -> cage GP(3,1) (unique class with T=13: [(3, 1)]) : True
+GP(3,1) set: hull is the geodesic triangulation: True; 260 heptahedra of 5 shapes up to mirror (5 up to rotation); skin 1: 1040 pieces, faces {5: 12, 6: 510}, automorphisms not counted -> cage GP(6,2) (unique class with T=52: [(6, 2)]) : True
+GP(3,2) set: hull is the geodesic triangulation: True; 380 heptahedra of 7 shapes up to mirror (7 up to rotation); skin 0: 380 pieces, faces {5: 12, 6: 180}, automorphisms not counted -> cage GP(3,2) (unique class with T=19: [(3, 2)]) : True
+GP(3,2) set: hull is the geodesic triangulation: True; 380 heptahedra of 7 shapes up to mirror (7 up to rotation); skin 1: 1520 pieces, faces {5: 12, 6: 750}, automorphisms not counted -> cage GP(6,4) (unique class with T=76: [(6, 4)]) : True
+cube build skin 0: 24 pieces, degrees [3], faces {4: 6, 6: 8}; isomorphic to the permutahedron of order 4 (truncated octahedron, from (1,2,3,4) permutations): True
+cube build skin 1: 96 pieces, degrees [3], faces {4: 6, 6: 44}
+cube build skin 2: 216 pieces, degrees [3], faces {4: 6, 6: 104}
+FINAL ok
