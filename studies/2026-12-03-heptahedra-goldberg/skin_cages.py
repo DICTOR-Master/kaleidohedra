@@ -4,15 +4,15 @@
 # A piece is the half {sum t <= 3/2} of the unit cell at n (t = s - n), its window the other half. Finished skin d:
 # pieces U(n), sum n = d, and windows W(m), sum m = d - 1 (n, m >= 0): (d+1)^2 per cone.
 # Contacts of positive area (affine maps keep them, so the unit-cube picture is exact):
-#  inside a cone: U(n) and W(n - e_k) meet along PENTAGONS (U's face s_k = n_k, W's face s_k = n_k: overlap 1/2 <= t_i + t_j <= 3/2);
+#  inside a cone: the PENTAGON faces of U(n) and W(n - e_k) on s_k = n_k overlap in the hexagon 1/2 <= t_i + t_j <= 3/2 (6/7 of each);
 #  across the wall s_k = 0 shared with the neighbouring cone (same two outer corners, so the same lattice on the wall):
-#    U(n), n_k = 0, meets the neighbour's U with the same wall coordinates along a whole PENTAGON;
+#    U(n), n_k = 0, and the neighbour's U with the same wall coordinates overlap in whole PENTAGONS;
 #    W(m), m_k = 0, meets the neighbour's W along a small TRIANGLE (t_i + t_j >= 3/2).
 #  Two U's (or two W's) of one cone, or of different cells on a wall, meet at most along an edge (no area).
-# Bonds = pentagon contacts. Check: the bond network of skin d is a carbon cage: 3 bonds at every piece, planar, 12 pentagons, the rest
-# hexagons, full icosahedral symmetry (120 automorphisms), (d+1)^2 x body pieces; for d = 0 isomorphic to C60 / C20 built
-# independently from coordinates; for larger d it is then GP(d+1, d+1) (D) / GP(d+1, 0) (I), the only icosahedral fullerenes of
-# those sizes (T = h^2 + hk + k^2 has only that solution for these T).
+# Bonds = pentagon contacts. Check: the bond network of skin d has the graph of a carbon cage: 3 bonds at every piece, planar,
+# 12 pentagons, the rest hexagons, full icosahedral symmetry (120 automorphisms), (d+1)^2 x body pieces; for d = 0 isomorphic to the
+# graphs of C60 / C20 built independently from coordinates; for larger d it then has the graph of GP(d+1, d+1) (D) / GP(d+1, 0) (I),
+# the only icosahedral fullerenes of those sizes (T = h^2 + hk + k^2 has only that solution for these T).
 import itertools, math, sys
 import networkx as nx
 from networkx.algorithms.isomorphism import GraphMatcher
@@ -78,7 +78,7 @@ def skin_graph(name, d):
             G.add_edge(U(t1, tuple(n1)), U(t2, tuple(n2)), kind="pentagon across wall")
         for a in range(d):
             b = d - 1 - a; m1 = [0, 0, 0]; m1[i1], m1[j1] = a, b; m2 = [0, 0, 0]; m2[i2], m2[j2] = a, b
-            small += 1                          # window triangle contact: recorded, not a bond
+            small += 1; G.graph.setdefault('tri', []).append((W(t1, tuple(m1)), W(t2, tuple(m2))))   # window triangle contact: recorded, not a bond
     return G, len(T), small
 def cage_from_coords(name):
     if name == "D":   # truncated icosahedron: cyclic permutations of (0, ±1, ±3φ), (±1, ±(2+φ), ±2φ), (±φ, ±2, ±(2φ+1))
@@ -128,5 +128,7 @@ for name, gp in (("I", lambda n: (n, 0)), ("D", lambda n: (n, n))):
         ok = ok and good
 # control: joining also the window-triangle contacts must spoil the cage (degree no longer 3 everywhere), for D skin 1
 G, nt, small = skin_graph("D", 1)
-print("control: window-triangle contacts present on skin 1 of D:", small, "(bonds only at pentagons)")
+Hc = G.copy(); Hc.add_edges_from(G.graph['tri']); degc = sorted(set(dict(Hc.degree()).values()))
+print(f"control: window-triangle contacts on skin 1 of D: {small}; joined as well, the degrees become {degc} (not all 3: the cage is spoilt): {degc != [3]}")
+ok = ok and small == len(G.graph['tri']) == 90 and degc != [3]
 print("FINAL ok" if ok else "FINAL FAIL")

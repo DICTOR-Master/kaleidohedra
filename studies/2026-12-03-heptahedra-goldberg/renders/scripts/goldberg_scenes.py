@@ -1,4 +1,4 @@
-# DICTO · dictospheres.com — scenes for the two figures of #126 Version 2, Theorem 8 (skins are Goldberg cages), for the house three.js
+# DICTO · dictospheres.com — scenes for the four figures of #126 Version 2, Theorem 8 (skins have the networks of Goldberg cages), for the house three.js
 # renderer (render3d.py and shots.mjs, copied unchanged from the Amber-Ammann study, the #118 v2 gold standard).
 # Geometry reused, not new: skin_cages.py (tetrahedra, skin_graph, faces_of), geom_check.py (piece, order: the real piece polytopes in
 # true coordinates) and chiral_sets.py (geodesic, tets_from_hull, graph_from_tets) of this study, executed from their own files.
@@ -6,10 +6,10 @@
 # geom_check.py) to the centre of the other; pieces are drawn shrunk about their centres so that the bonds show.
 # The cage beside a skin is the Goldberg polyhedron of its class, drawn as the polar of the geodesic triangulation (flat faces), in the
 # same orientation as the pieces (its 12 pentagons on the same five-fold axes, checked) and scaled so that its corners have the mean
-# radius of the piece centres; it is the same network (checked: face counts; the bond network's 12 pentagons are each ringed by five
+# radius of the piece centres; it has the same face counts (checked; the bond network's 12 pentagons are each ringed by five
 # full pieces), not the piece centres themselves.
-# Colours (DICTO 3 Dec: "make them make sense simply overall"): each build in its solid's app colour (dodecahedron violet, icosahedron
-# blue, octahedron yellow, cube green; the (2,1) set, not a Platonic solid, neutral slate); window pieces the same colour, paler; bonds one
+# Colours (DICTO 3 Dec: "make them make sense simply overall"): each build in its solid's app colour (dodecahedron violet, octahedron
+# yellow, cube green; the (2,0), (2,1), (3,1), (3,2) sets, not Platonic solids, neutrals rose grey, slate, taupe, sage); window pieces the same colour, paler; bonds one
 # light neutral; on a cage the 12 pentagons (the special faces, each where five pieces ring a corner of the triangulation) in the colour
 # of its pieces, the hexagons light grey. Checks printed, then FINAL ok.  With Claude (Anthropic).
 import os, sys, math, itertools, collections, json

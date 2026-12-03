@@ -1,4 +1,4 @@
-# DICTO · dictospheres.com — compose the two Theorem 8 figures of #126 Version 2 in the house card style (#118 v2 gold standard):
+# DICTO · dictospheres.com — compose the four Theorem 8 figures of #126 Version 2 in the house card style (#118 v2 gold standard):
 # fit, ctext, paste, swatch and the card layout are those of the scutoid stand-in compose.py (studies/2026-11-21-scutoid-stand-in),
 # executed from that file as in the Amber-Ammann compose scripts; here the legend may run over several lines, and each card is
 # scaled down at the end to the paper's print width (the Figure 8-10 cards at 1100 px, about the 150 ppi print width, so the printer keeps them) and saved as a 256-colour PNG
@@ -18,10 +18,12 @@ PALE = lambda c: tuple(round(v * 0.65 + 255 * 0.35) for v in c)                 
 BOND, HEXGREY = hexrgb('#f2ece0'), hexrgb('#c4c7c9')
 
 
-def card(name, title, sub, rows, legend_rows, cell, width, gap=40):
+def card(name, title, sub, rows, legend_rows, cell, width, gap=40, t2size=25):
+    """t2size: second-line label size; a second line may hold a line break (two lines)"""
     cols = max(len(r) for r in rows); cell *= K; gap *= K
     W = max(cols * cell + (cols - 1) * gap + 160 * K, 1400 * K)
-    Hh = 200 * K + len(rows) * (cell + 110 * K) + len(legend_rows) * 52 * K + 40 * K + 80 * K
+    extra = (t2size + 8) * K if any('\n' in t2 for r in rows for _, _, t2 in r) else 0
+    Hh = 200 * K + len(rows) * (cell + 110 * K + extra) + len(legend_rows) * 52 * K + 40 * K + 80 * K
     im = Image.new('RGB', (W, Hh), BG); d = ImageDraw.Draw(im)
     d.text((80 * K, 46 * K), title, font=fit(d, title, f(56 * K, True), W - 160 * K), fill=INK)
     d.text((80 * K, 122 * K), sub, font=fit(d, sub, f(28 * K), W - 160 * K), fill=MUTE)
@@ -31,8 +33,8 @@ def card(name, title, sub, rows, legend_rows, cell, width, gap=40):
         for k, (shot, t1, t2) in enumerate(r):
             x = x0 + k * (cell + gap); paste(im, shot, x, y, cell); w = cell + gap - 8 * K
             ctext(d, x + cell / 2, y + cell + 4 * K, t1, f(32 * K, True), INK, w)
-            ctext(d, x + cell / 2, y + cell + 48 * K, t2, f(25 * K), MUTE, w)
-        y += cell + 110 * K
+            for li, line in enumerate(t2.split('\n')): ctext(d, x + cell / 2, y + cell + 48 * K + li * (t2size + 8) * K, line, f(t2size * K), MUTE, w)
+        y += cell + 110 * K + extra
     y += 20 * K
     for leg in legend_rows:
         x = 80 * K; fo = f(27 * K)
@@ -64,28 +66,29 @@ TAUPE, SAGE, ROSEG = hexrgb('#8f7f6e'), hexrgb('#6f8c82'), hexrgb('#a38c8c')
 (n20, b20, sh20, h20, a20, hd20) = B['C20']; assert (n20, b20, h20) == (80, 120, 30)
 assert (hd20, hd, hd31, hd32) == ([2, 0, 0], [2, 1, 0], [3, 2, 0], [3, 4, 0])   # [mirror plane, handed, mirror images in the set]
 def chiral(i0, h, k, n, nb, shp, nh, hd):
-    return [(s('every', i0), f'the ({h},{k}) set: {n} heptahedra', f'{len(shp)} shapes: ' + ' + '.join(map(str, shp)) + f' · {hd[0]} with a mirror plane, {hd[1]} handed'),
+    assert all(x == shp[1] for x in shp[1:])                               # 20 + m x 60 written short
+    return [(s('every', i0), f'the ({h},{k}) set: {n} heptahedra', f'{len(shp)} shapes: ' + (' + '.join(map(str, shp)) if len(shp) <= 3 else f'{shp[0]} + {len(shp) - 1} × {shp[1]}') + f'\n{hd[0]} with a mirror plane, {hd[1]} handed'),
             (s('every', i0 + 1), f'body — corresponds to C{n}', f'{n} pieces · {nb} bonds'),
-            (s('every', i0 + 2), f'C{n} = GP({h},{k})', f'{n} corners, one for each heptahedron · 12 pentagons · {nh} hexagons')]
+            (s('every', i0 + 2), f'C{n} = GP({h},{k})', f'{n} corners, one for each heptahedron\n12 pentagons · {nh} hexagons')]
 card('goldberg-every-cage.png', 'Sets of heptahedra with the networks of Goldberg cages: classes (2, 0) and (2, 1)',
      'One colour per set · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
      [[(s('every', 0), f'the (2,0) set: {n20} heptahedra', f'{len(sh20)} shapes: ' + ' + '.join(map(str, sh20))),
        (s('every', 1), f'body — corresponds to C{n20}', f'{n20} pieces · {b20} bonds'),
-       (s('every', 2), 'C80 = GP(2,0)', f'{n20} corners, one for each heptahedron · 12 pentagons · {h20} hexagons')],
+       (s('every', 2), 'C80 = GP(2,0)', f'{n20} corners, one for each heptahedron\n12 pentagons · {h20} hexagons')],
       chiral(3, 2, 1, nc, bc, sh, hc, hd)],
      [[(ROSEG, 'piece, (2,0) set'), (SLATE, 'piece, (2,1) set'), (BOND, 'bond')],
       [(HEXGREY, 'hexagon; the 12 pentagons in the colour of their row')]],
-     cell=560, width=1100, gap=90)
+     cell=560, width=1100, gap=90, t2size=30)
 card('goldberg-every-cage-2.png', 'Sets of heptahedra with the networks of Goldberg cages: classes (3, 1) and (3, 2)',
      'One colour per set · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
      [chiral(6, 3, 1, n31, b31, sh31, h31, hd31), chiral(9, 3, 2, n32, b32, sh32, h32, hd32)],
      [[(TAUPE, 'piece, (3,1) set'), (SAGE, 'piece, (3,2) set'), (BOND, 'bond')],
       [(HEXGREY, 'hexagon; the 12 pentagons in the colour of their row')]],
-     cell=560, width=1100, gap=90)
-card('goldberg-swap.png', "The cube build's network corresponds to the octahedron build's body, and the octahedron build's network to the cube",
+     cell=560, width=1100, gap=90, t2size=30)
+card('goldberg-swap.png', "The cube build's body network corresponds to the octahedron build's body, and the octahedron build's body network to the cube",
      f"Each build in its solid's colour · left: down a four-fold axis, tilted 6° · middle and right: one camera, {I['OB'][0]:g}° off the four-fold axis · bonds through the pentagon contacts",
      [[(s('swap', 0), 'octahedron build: the body', '8 half-cubes = the truncated octahedron'),
-       (s('swap', 1), 'octahedron build: its bond network', f'{no} pieces · {bo} bonds: graph of the cube'),
-       (s('swap', 2), 'cube build: its bond network', '24 pieces · 36 bonds: graph of the truncated octahedron')]],
+       (s('swap', 1), 'octahedron build: its bond network', f'{no} pieces · {bo} bonds\ngraph of the cube'),
+       (s('swap', 2), 'cube build: its bond network', '24 pieces · 36 bonds\ngraph of the truncated octahedron')]],
      [[(YELLOW, 'piece (octahedron build)'), (GREEN, 'piece (cube build)'), (BOND, 'bond')]],
-     cell=560, width=1100, gap=90)
+     cell=560, width=1100, gap=90, t2size=30)

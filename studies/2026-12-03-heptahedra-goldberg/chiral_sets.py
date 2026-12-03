@@ -80,6 +80,26 @@ def handedness(T):
         assert mirror == (ns < 3)                                         # the two tests agree
         out.append(dict(key=c, count=n, triangle=tri, mirror_plane=mirror, mirror_image_in_set=(not mirror) and m in cnt))
     return sorted(out, key=lambda q: -sum(q["key"][3:6]))
+def signature_margin(T):
+    """Margin of the shape classification (floating point): signatures (corner radii, side lengths) of every triangle read
+    counterclockwise and, for the mirror images, clockwise. Spread = largest distance (max norm, up to cyclic relabelling) of a
+    triangle from the first triangle of its rounded class; gap = smallest distance between two different rounded signatures
+    (classes and mirror images together). The classification is sound when the spread is far below the gap."""
+    def rots(tri, rev):
+        A, B, C = (np.array(x) for x in tri)
+        if rev: B, C = C, B
+        return [np.array([np.linalg.norm(X), np.linalg.norm(Y), np.linalg.norm(Z), np.linalg.norm(Y - X), np.linalg.norm(Z - Y), np.linalg.norm(X - Z)])
+                for X, Y, Z in ((A, B, C), (B, C, A), (C, A, B))]
+    key = lambda R: min(tuple(round(v, 6) + 0.0 for v in r) for r in R)
+    dist = lambda R1, R2: min(np.abs(r - R2[0]).max() for r in R1)
+    reps, spread = {}, 0.0
+    for t in T:
+        for rev in (False, True):
+            R = rots(t, rev); k = key(R)
+            if k in reps: spread = max(spread, dist(R, reps[k]))
+            else: reps[k] = R
+    ks = list(reps); gap = min(dist(reps[a], reps[b]) for a, b in itertools.combinations(ks, 2)) if len(ks) > 1 else float("inf")
+    return spread, gap
 ok = True
 for (h, k) in ((1, 1), (2, 0), (2, 1), (3, 1), (3, 2)):
     Tn = h * h + h * k + k * k
@@ -89,6 +109,9 @@ for (h, k) in ((1, 1), (2, 0), (2, 1), (3, 1), (3, 2)):
     nm = sum(q["mirror_plane"] for q in hd); nh = len(hd) - nm; occ = sum(q["mirror_image_in_set"] for q in hd)
     print(f"GP({h},{k}) set: {rot} shapes up to rotation: " + ", ".join(f'{q["count"]} {q["triangle"]} ({"mirror plane" if q["mirror_plane"] else "handed"})' for q in hd)
           + f"; {nm} with a mirror plane, {nh} handed; mirror images of handed shapes in the set: {occ}")
+    spread, gap = signature_margin(T)
+    print(f"   shape signatures: largest spread within a class {spread:.1e}, smallest gap between different signatures {gap:.4f}")
+    ok = ok and spread < 1e-9 and gap > 1e-3
     for d in (0, 1):
         G, nt, small = graph_from_tets(T, d)
         fs = faces_of(G); cnt = {s: fs.count(s) for s in sorted(set(fs))} if fs else None

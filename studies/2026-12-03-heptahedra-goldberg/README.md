@@ -25,10 +25,6 @@ edge): 0, 3, 0, 15, 0, 93, 0, 639, 0, 4653, 0, 35169 (= the expected list). D sk
 graphene's up to length 12; these are exactly the pieces 4 to 6 bonds from the nearest pentagon piece (all others at most 3). Also D skin
 2: 180 of 540; I skin 3: 20 of 320 (each 4 bonds from a pentagon). FINAL ok requires the honeycomb list and the D skin 3 result.
 
-## Not yet done
-- A geometric control of the contact model (exact clipping on the real D pieces, skin 1).
-- DICTO's idea: heptahedron sets for every GP(h, k), including the chiral ones (h != k, k != 0): D gives (n, n), I gives (n, 0).
-
 ## Geometric control (geom_check.py/.out, FINAL ok)
 Real pieces in true coordinates, every face contact clipped: dodecahedron skins 0, 1 and icosahedron skins 0, 1. Pentagon-on-pentagon
 contacts are exactly the model's bonds (D: 90, 360; I: 30, 120); the only other contacts are window triangles on triangles across
@@ -57,7 +53,8 @@ edge) has the graph of the truncated octahedron, the permutahedron of order 4 (i
 Pipeline: `goldberg_scenes.py` (scenes; geometry from skin_cages.py, geom_check.py, chiral_sets.py, executed from their files) ->
 `shots.mjs` (1600 px) -> `goldberg_compose.py` (cards; numbers read from html/info.json). render3d.py, shots.mjs copied unchanged from
 the Amber-Ammann study. Colours (DICTO 3 Dec, "make them make sense simply overall"): each build in its solid's app colour (dodecahedron
-violet, icosahedron blue, octahedron yellow, cube green; the (2,1), (3,1), (3,2) sets slate, taupe, sage: neutrals), window pieces paler, bonds one light neutral; each Goldberg
+violet, octahedron yellow, cube green; the (2,0), (2,1), (3,1), (3,2) sets rose grey, slate, taupe, sage: neutrals; the icosahedron build,
+blue, is checked but no longer drawn), window pieces paler, bonds one light neutral; each Goldberg
 polyhedron's 12 pentagons in the colour of its pieces, hexagons light grey.
 Every statement in the four figures and captions, and the check behind it (all asserts in goldberg_scenes.py unless named):
 1. Skins 0, 1, 2 of the dodecahedron build: 60 (60 + 0 window), 240 (180 + 60), 540 (360 + 180) pieces; 90, 360, 810 bonds; faces
