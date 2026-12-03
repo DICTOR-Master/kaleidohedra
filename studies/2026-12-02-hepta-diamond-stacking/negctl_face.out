@@ -1,0 +1,7 @@
+PROGRESS positive: exit 0, 0 errors; first: -
+PROGRESS wrong_share: exit 1, 1 errors; first: negctl/wrong_share_face.lean:199:2: error: Tactic `decide` failed to reduce
+PROGRESS pentagon_in_triangle: exit 1, 2 errors; first: negctl/pentagon_in_triangle_face.lean:282:2: error: Tactic `decide` proved that the proposition
+PROGRESS extra_vertex: exit 1, 1 errors; first: negctl/extra_vertex_face.lean:249:2: error: Tactic `decide` failed to reduce
+PROGRESS partners_swapped: exit 1, 1 errors; first: negctl/partners_swapped_face.lean:199:2: error: Tactic `decide` failed to reduce
+PROGRESS pentagon_as_triangle: exit 1, 1 errors; first: negctl/pentagon_as_triangle_face.lean:246:2: error: Tactic `decide` failed to reduce
+FINAL ok

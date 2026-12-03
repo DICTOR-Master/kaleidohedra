@@ -1,0 +1,10 @@
+hH: face with 5 vertices, area x2 252; partners [(-6, -6, -18), (6, -6, -6)]: shares ['1/7', '6/7'], sum 1
+hHI: face with 3 vertices, area x2 36; partners [(10, -10, -10)]: shares ['1'], sum 1
+hTH: face with 3 vertices, area x2 36; partners [(-10, 10, 10)]: shares ['1'], sum 1
+hTHI: face with 5 vertices, area x2 252; partners [(-6, 6, 6), (6, 6, 18)]: shares ['6/7', '1/7'], sum 1
+cH: face with 5 vertices, area x2 252; partners [(0, -12, -12), (6, -6, -6)]: shares ['1/7', '6/7'], sum 1
+cHI: face with 3 vertices, area x2 36; partners [(0, -12, -12)]: shares ['1'], sum 1
+cUH: face with 3 vertices, area x2 36; partners [(0, 12, 12)]: shares ['1'], sum 1
+cUHI: face with 5 vertices, area x2 252; partners [(-6, 6, 6), (0, 12, 12)]: shares ['6/7', '1/7'], sum 1
+vertex certificates and sums True
+FINAL ok

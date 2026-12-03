@@ -172,6 +172,27 @@ holds for these terms (shells n <= 6, closed walks n <= 10); longer terms rest o
   (con-ron: 16677 declarations); two changed Challenges rejected ("statement do not match": five bonds; (43, 18, 288) in the six
   sets of prop4_b). entry_check.sh now runs both negative controls. Bridge in Solution: contactGraph_eq (SimpleGraph.ext and
   pieceSet_eq), counts_eq (rewrite the graph, then rfl). Summary: entry_check_p4bc.out.
+- Proposition 3 in Lean, step A: the reference windows (4 Dec; coordinator "Proposition 3 next"; jobs lean-face, lean-face-ctl
+  FINAL ok). gen_faceshare.py (exact, Fractions) writes FaceShare.lean from gen_faceshare_head/tail.lean; Lean re-checks every
+  certificate by decide +kernel. A face in the plane s = c (h: s = 0, c: s = -24, coordinates x6) is emb c '' Poly (faceH c e),
+  faceH the piece's seven half-spaces restricted to the plane in coordinates (y, z) (face_set, mem_face). vcert: certified
+  vertex cycle (vertices in the polygon, consecutive vertices on a common edge line, strictly convex turns); shoe: shoelace area
+  of the cycle (the (y, z) projection scales all areas in the plane by one constant, so shares are true area shares). The 8
+  faces (below and above, H and HI, h and c): pentagons of shoelace area x2 252 and triangles of 36 (ratio 7, as stated). The
+  partners across the plane are the contact rules RB, RC (exactly the touching pieces, ContactRef). The 12 intersections
+  Poly (faceH c e ++ faceH c e') (Poly_append: the intersection of the faces) have certified cycles and shares: h: pentagon
+  1/7 + 6/7 (two pentagons), triangle 1 (one triangle), from both sides; c: pentagon 1/7 (triangle) + 6/7 (pentagon), triangle 1
+  (one pentagon), from both sides; every face's shares sum to 1 (gen_faceshare.out). Set claims by Farkas certificates
+  (subCheck, subCheck_sound): h_triangles_whole (the triangles of the two sides are the same set, both sides),
+  c_triangle_in_pentagon (both sides). Axioms (axioms_face.out): propext, Classical.choice, Quot.sound. Negative controls
+  (negctl_face.py / .out): share 2/7, pentagon claimed inside the triangle, an extra vertex, the pentagon's two partners
+  swapped, pentagon called a triangle; all fail. A first control (partner of the HI triangle moved to (6, -6, -6)) compiled: that
+  point is not a core, and the half-planes of a fake piece there contain the triangle. So the share theorems speak only of
+  the listed partner pairs; that these are exactly the pieces touching across the plane is ContactRef's (clsB, clsC).
+  Next (step B): reduce every word to these windows by composition (pieceSet_ref, frame_inj: the face of each piece in each
+  plane of each word is frameR of a plane-lattice translate of one of the 8 reference faces, its partners those of the
+  reference), the plane-lattice shift lemma for faceH, the word-level set statements (h: top triangle of an HI piece = bottom
+  triangle of its partner; c: triangle inside the partner's pentagon), then the entry and the comparator.
 - Still open in Lean: Proposition 3 (face shares); two-sided words (Lean words are one-sided: planes s = 4n, n <= 0, are c);
   the number sequences (Section 6) beyond distance 2 / length 4.
 - Naming to fix at the next Lean touch (not changed now): Stacking.lean's docstring calls H0 "the regular DICTO Heptahedron";

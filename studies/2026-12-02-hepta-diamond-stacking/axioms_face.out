@@ -1,0 +1,4 @@
+'DictoStacking.face_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.h_triangles_whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.c_triangle_in_pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.share_hH_0' depends on axioms: [propext, Classical.choice, Quot.sound]
