@@ -66,15 +66,15 @@ lemma rotP_surj : Function.Surjective rotP := fun p => ⟨rotP (rotP p), rotP_ro
 lemma liftA_surjective {φ : ℤ × ℤ → ℤ × ℤ} (hφ : Function.Surjective φ) : Function.Surjective (liftA φ) := by
   rintro ⟨k, p, u⟩; obtain ⟨q, rfl⟩ := hφ p; exact ⟨(k, q, u), rfl⟩
 
-theorem isSym_rot {σ : ℤ → ZMod 3} (hσ : IsStacking σ) (k : ℤ) : IsSym σ σ k rotP (liftA rotP) :=
+theorem isSym_rot (σ : ℤ → ZMod 3) (k : ℤ) : IsSym σ σ k rotP (liftA rotP) :=
   ⟨liftA_injective rotP_injective, liftA_surjective rotP_surj, fun _ => rfl, isFar_liftA rotP,
-    fun _ _ => bond_rot hσ⟩
-theorem isSym_mir {σ : ℤ → ZMod 3} (hσ : IsStacking σ) (k : ℤ) : IsSym σ σ k mirP (liftA mirP) :=
+    fun _ _ => bond_rot σ⟩
+theorem isSym_mir (σ : ℤ → ZMod 3) (k : ℤ) : IsSym σ σ k mirP (liftA mirP) :=
   ⟨liftA_injective mirP_injective, liftA_surjective (fun p => ⟨mirP p, rfl⟩), fun _ => rfl, isFar_liftA mirP,
-    fun _ _ => bond_mir hσ⟩
-theorem isSym_neg {σ : ℤ → ZMod 3} (hσ : IsStacking σ) (k : ℤ) : IsSym σ (negS σ) k negP (liftA negP) :=
+    fun _ _ => bond_mir σ⟩
+theorem isSym_neg (σ : ℤ → ZMod 3) (k : ℤ) : IsSym σ (negS σ) k negP (liftA negP) :=
   ⟨liftA_injective negP_injective, liftA_surjective (fun p => ⟨-p, neg_neg p⟩), fun _ => rfl, isFar_liftA negP,
-    fun _ _ => bond_neg hσ⟩
+    fun _ _ => bond_neg σ⟩
 
 lemma product_map_map20 {α β : Type*} (M : α → β) (A B : List α) :
     (A.map M).product (B.map M) = (A.product B).map (Prod.map M M) := by

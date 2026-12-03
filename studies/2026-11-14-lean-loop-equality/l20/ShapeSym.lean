@@ -46,10 +46,10 @@ structure ColSym (σ : ℤ → ZMod 3) (k : ℤ) (f : ℤ × ℤ → ℤ × ℤ)
   self : ∀ w : Atom, (w.2.1.1 - w.2.1.2) % 3 = 0 → ∀ y, typB (liftA f w) y = typB w y
   neg : ∀ p, f (-p) = -f p
 
-theorem colSym_rot {σ : ℤ → ZMod 3} (hσ : IsStacking σ) (k : ℤ) : ColSym σ k rotP :=
-  ⟨isSym_rot hσ k, isSym_rot (mirS_isStacking hσ) (-k), keepsType_rot, fun _ hw => typB_rot_self hw, rotP_neg⟩
-theorem colSym_mir {σ : ℤ → ZMod 3} (hσ : IsStacking σ) (k : ℤ) : ColSym σ k mirP :=
-  ⟨isSym_mir hσ k, isSym_mir (mirS_isStacking hσ) (-k), keepsType_mir, fun _ hw => typB_mir_self hw, mirP_neg⟩
+theorem colSym_rot (σ : ℤ → ZMod 3) (k : ℤ) : ColSym σ k rotP :=
+  ⟨isSym_rot σ k, isSym_rot (mirS σ) (-k), keepsType_rot, fun _ hw => typB_rot_self hw, rotP_neg⟩
+theorem colSym_mir (σ : ℤ → ZMod 3) (k : ℤ) : ColSym σ k mirP :=
+  ⟨isSym_mir σ k, isSym_mir (mirS σ) (-k), keepsType_mir, fun _ hw => typB_mir_self hw, mirP_neg⟩
 
 lemma wRL_sym {σ : ℤ → ZMod 3} {k : ℤ} {f : ℤ × ℤ → ℤ × ℤ} (h : ColSym σ k f) {v : Atom}
     (hv : (v.2.1.1 - v.2.1.2) % 3 = 0) (m : (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ) × (ℤ × ℤ)) (n : ℕ) :
@@ -98,19 +98,18 @@ theorem nbr_tr3 (σ : ℤ → ZMod 3) (i j : ℤ) (v : Atom) :
 
 lemma tr3_injective (i j : ℤ) : Function.Injective (tr3 i j) := fun p q h => by simpa [tr3] using h
 
-theorem bond_tr3 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) (i j : ℤ) {v w : Atom} :
-    Bond σ (liftA (tr3 i j) v) (liftA (tr3 i j) w) ↔ Bond σ v w := by
-  by_cases hv : IsSite σ v
-  · rw [bond_iff hσ ((isSite_tr3 σ i j v).mpr hv), bond_iff hσ hv, nbr_tr3,
-      (liftA_injective (tr3_injective i j)).mem_finset_image]
-  · constructor
-    · intro h; exact absurd ((isSite_tr3 σ i j v).mp h.1) hv
-    · intro h; exact absurd h.1 hv
+lemma tr3_sub (i j : ℤ) (p q : ℤ × ℤ) : tr3 i j p - tr3 i j q = p - q := by simp only [tr3]; abel
 
-theorem isSym_tr3 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) (k i j : ℤ) : IsSym σ σ k (tr3 i j) (liftA (tr3 i j)) :=
+theorem bond_tr3 (σ : ℤ → ZMod 3) (i j : ℤ) {v w : Atom} :
+    Bond σ (liftA (tr3 i j) v) (liftA (tr3 i j) w) ↔ Bond σ v w := by
+  unfold Bond; rw [isSite_tr3, isSite_tr3]
+  obtain ⟨k, p, u⟩ := v; obtain ⟨k', q, u'⟩ := w
+  simp only [liftA, (tr3_injective i j).eq_iff, tr3_sub]
+
+theorem isSym_tr3 (σ : ℤ → ZMod 3) (k i j : ℤ) : IsSym σ σ k (tr3 i j) (liftA (tr3 i j)) :=
   ⟨liftA_injective (tr3_injective i j),
     liftA_surjective (fun p => ⟨p + (-(3 * i), -(3 * j)), by simp only [tr3]; ext <;> simp⟩), fun _ => rfl, fun _ => Iff.rfl,
-    fun _ _ => bond_tr3 hσ i j⟩
+    fun _ _ => bond_tr3 σ i j⟩
 
 lemma typB_tr3 (i j : ℤ) (w y : Atom) : typB (liftA (tr3 i j) w) y = typB w y := by
   obtain ⟨k, ⟨x1, x2⟩, u⟩ := w; obtain ⟨k', ⟨y1, y2⟩, u'⟩ := y
@@ -125,7 +124,7 @@ lemma keepsType_tr3 (i j : ℤ) : KeepsType (liftA (tr3 i j)) := by
   constructor <;> rintro ⟨⟨⟨h1, h2⟩, h3⟩, h4⟩ <;> exact ⟨⟨⟨h1, h2⟩, by omega⟩, by omega⟩
 
 /-- **Shape values are invariant under translation by multiples of 3.** -/
-theorem shapeValRS_tr3 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) (k : ℤ) (v : Atom) (r s : ℕ) (i j : ℤ)
+theorem shapeValRS_tr3 (σ : ℤ → ZMod 3) (k : ℤ) (v : Atom) (r s : ℕ) (i j : ℤ)
     (p₁ p₂ p₃ p₄ : ℤ × ℤ) :
     shapeValRS σ k (0, 0) v r s (tr3 i j p₁) (tr3 i j p₂) (tr3 i j p₃) (tr3 i j p₄) =
       shapeValRS σ k (0, 0) v r s p₁ p₂ p₃ p₄ := by
@@ -135,14 +134,14 @@ theorem shapeValRS_tr3 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) (k : ℤ) (v 
     have e : mirA v = liftA (tr3 i j) (liftA (tr3 (-i) (-j)) (mirA v)) := by
       obtain ⟨k0, p0, u0⟩ := mirA v; simp only [liftA, tr3]; congr 2; ext <;> simp
     conv_lhs => rw [e]
-    rw [wRootL_sym (isSym_tr3 (mirS_isStacking hσ) (-k) i j) (keepsType_tr3 i j)]
+    rw [wRootL_sym (isSym_tr3 (mirS σ) (-k) i j) (keepsType_tr3 i j)]
     exact wRootL_typB_congr _ _ _ _ _ _ _ (typB_tr3 (-i) (-j) (mirA v))
   have hm : ∀ (a b c d : ℤ × ℤ) (n : ℕ), meetCountL σ k (tr3 i j a) (tr3 i j b) (tr3 i j c) (tr3 i j d) n =
-      meetCountL σ k a b c d n := fun a b c d n => meetCountL_sym (isSym_tr3 hσ k i j) a b c d n
+      meetCountL σ k a b c d n := fun a b c d n => meetCountL_sym (isSym_tr3 σ k i j) a b c d n
   have hz : ∀ p : ℤ × ℤ, (0, 0) - tr3 i j p = tr3 (-i) (-j) ((0, 0) - p) := fun p => by
     simp only [tr3]; ext <;> simp <;> ring
   have hm' : ∀ (a b c d : ℤ × ℤ) (n : ℕ), meetCountL σ k (tr3 (-i) (-j) a) (tr3 (-i) (-j) b) (tr3 (-i) (-j) c)
-      (tr3 (-i) (-j) d) n = meetCountL σ k a b c d n := fun a b c d n => meetCountL_sym (isSym_tr3 hσ k (-i) (-j)) a b c d n
+      (tr3 (-i) (-j) d) n = meetCountL σ k a b c d n := fun a b c d n => meetCountL_sym (isSym_tr3 σ k (-i) (-j)) a b c d n
   unfold shapeValRS wRL aFL
   simp only [hw, hz, hm, hm']
 

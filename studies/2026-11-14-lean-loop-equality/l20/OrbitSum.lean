@@ -56,7 +56,7 @@ theorem valS_colSym {σ : ℤ → ZMod 3} {k : ℤ} {f : ℤ × ℤ → ℤ × �
     shapeValRS_sym h hv, shapeValRS_sym h hv]
 
 /-- **Invariance under translation by multiples of 3.** -/
-theorem valS_tr3 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {k : ℤ} (hc : GoodCentre σ k (0, 0)) (v : Atom) (i j : ℤ)
+theorem valS_tr3 {σ : ℤ → ZMod 3} {k : ℤ} (hc : GoodCentre σ k (0, 0)) (v : Atom) (i j : ℤ)
     {p₁ p₂ p₃ p₄ : ℤ × ℤ} (hD : Dist4 p₁ p₂ p₃ p₄) (hV : ∀ p ∈ ({p₁, p₂, p₃, p₄} : Finset (ℤ × ℤ)), ClassK σ k p) :
     valS σ k (0, 0) v (({p₁, p₂, p₃, p₄} : Finset (ℤ × ℤ)).image (tr3 i j)) = valS σ k (0, 0) v {p₁, p₂, p₃, p₄} := by
   have hcl : ∀ p, ClassK σ k p → ClassK σ k (tr3 i j p) := by
@@ -67,7 +67,7 @@ theorem valS_tr3 {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {k : ℤ} (hc : Goo
     intro p hp; simp only [Finset.mem_insert, Finset.mem_singleton] at hp
     rcases hp with rfl | rfl | rfl | rfl <;> exact hcl _ (hV _ (by simp))
   rw [image_four, valS_eq σ k hc v (dist4_map (tr3_injective i j) hD) hV', valS_eq σ k hc v hD hV,
-    shapeValRS_tr3 hσ, shapeValRS_tr3 hσ]
+    shapeValRS_tr3, shapeValRS_tr3]
 
 /-- The rotation keeps the position classes. -/
 lemma classK_rot (σ : ℤ → ZMod 3) (k : ℤ) (p : ℤ × ℤ) (h : ClassK σ k p) : ClassK σ k (rotP p) := by

@@ -704,3 +704,113 @@ orbit size x the table value combZ (rowW ..) (rowA ..) = coefK j u * dHex a1 b1,
 duplicate processes from my first launches, stopped on DICTO's word), peak 6.2 GB; standard axioms; negative control (law + 1 in
 one case) rejected. Still to do for milestone 3: the assembly theorem, full sum over U18 = reduced sum (from orb18_* + valS
 invariance + shapeVal18_eq), so the reduced data can replace the full data in the proof chain.
+
+1 Dec: LENGTH 20, MILESTONE 3 COMPLETE (branch law20, commit bf1f4a7, local): LoopEquality/Assembly18.lean and Final18r.lean
+(mirror l20/; Final18r from l20/gen_final18r.py). Refactor first: the registered letters sab are not a stacking, so the bond
+lemmas (bond_rot/mir/neg/tr3) and isSym_*/valS_tr3 are now proved for any letter function, straight from the bond definition.
+Assembly18: opP_injective, classK_opP, valS_opP (each column map keeps a class value), valS_member (each orbit member has its
+representative's value, from the kernel-checked witnesses orb18_members), U18_sum_reduce (for every letter pattern and site kind:
+sum over the 131 classes of U18 = sum over the 27 representatives times orbit sizes; from orb18_perm + shapeVal18_eq +
+invariance), S18_reduced. Final18r: 80 theorems S18r_* re-derive the 80 registered length-18 sums from the reduced data R18_*
+alone. Build: lake build LoopEquality.Final18r ok (9012 jobs, 15m56s, 6.1 GB). Axioms of U18_sum_reduce and S18r_1_0_1_0_0_0:
+propext, Classical.choice, Quot.sound. Negative controls: (A) S18r with the law term + 1 rejected (type mismatch); (B) Orbits18
+with one member dropped from a six-member orbit rejected (decide: orb18_perm false). Next: milestone 4, the length-20 data over
+orbit representatives.
+1 Dec: LENGTH 20, MILESTONE 4a PILOT (DICTO "start milestone 4"): l20/gen_tab20_pilot.py, the arc table of one far pattern (1, 0)
+in Data18T's form (tab_ + near_ by decide +kernel). 6 edges (402 paths, control): 20 s, 7.2 GB. 8 edges (2406 paths, new at 20):
+18 min 9 s, 10.5 GB, no errors. Time grows x 54 for x 6 paths, so the unsplit tables (4 patterns) would cost over an hour of
+replay. Pilot 2 running: l20/gen_tab20_split.py splits the table by its first 2 or 3 steps (ext_add: ext (m + n) p =
+(ext m p).flatMap (ext n), proved once; 9 or 21 prefixes listed by kernel; one small check per prefix; assembly by rewriting).
+Split pilot (pattern (1, 0), 8 edges): split by the first 3 steps (21 pieces) 1 min 6 s, 7.1 GB; by the first 2 (9 pieces)
+2 min 18 s, 7.3 GB; unsplit 18 min 9 s, 10.5 GB. MILESTONE 4a DONE (branch law20, local): ExtAdd.lean (ext_add, mirror l20/) and
+Data20T.lean (l20/gen_data20t.py): the 8-edge tables of all four far patterns (2406, 3522, 2406, 3522 paths), each split by its
+first 3 steps, and tabOK20_x_y : TabOK (sg x y) 0 [2, 4, 6, 8] with Data18T's 2-, 4-, 6-edge tables. lake build 5 min 46 s,
+peak 4.6 GB. Axioms of tabOK20_1_2, tabOK20_2_1, ext_add: propext, Classical.choice, Quot.sound. Negative control: one key + 1
+in one piece (pattern (1, 2), piece 5) rejected by decide. Next, 4b: the length-20 class list (far sides 6, 8, 10) and its
+orbits under the 12 maps, as kernel data like Orbits18.
+1 Dec: MILESTONE 4b DONE (branch law20, local): Orbits20.lean (l20/gen_orbits20.py). U20 = the classes for far sides of 6, 8, 10
+edges (radius 20): 536, the same for all four far patterns, U18 inside U20; 96 orbits under the six column maps and translations
+by 3 (83 of size 6, 12 of size 3, 1 of size 2). Kernel: U20_ok, U20_nodup, orb20_members, orb20_perm. First builds OOM-killed at
+16 GB: per-check measurement showed U20_nodup by decide on Finset equality alone peaks at 23 GB (others <= 8.5 GB, ~20 s); replaced
+by U20_keys (three power sums of the point codes are pairwise different, decide) + List.Nodup.of_map. Build 1 min 2 s, 9.6 GB.
+Axioms standard (U20_nodup: propext, Quot.sound). Negative control: one orbit member dropped -> orb20_perm false. Next, 4c:
+completeness at 20 (far sides up to 10 edges, shift box 20).
+1 Dec: MILESTONE 4c (completeness data at 20), pilots. l20/gen_data20c.py. (1) Data18C's form per first arc: one pattern
+OOM-killed at 30 GB (11 min); a single 10-edge piece (one 2-edge arc against all 870 8-edge arcs) alone > 30 GB; the same
+with the second arcs as a literal of 100: 12 s, 8.3 GB; of 870: > 30 GB. (2) Both arcs in chunks of <= 10 (CodeU20.lean:
+pieceS, candZ2_all_chunks, proved): memory fine (~9 GB) but one pattern > 1 h (cap). (3) Timing inside one check: candidate
+generation ~0 s, class lookup (okC: codes.contains over 536 codes) 9.6 s. Fix: codes in a balanced search tree (ZT, ZT.mem,
+ZT.mem_sound, okT, okC_of_okT, candZ2_all_chunksT, in CodeU20.lean, built): the same check 1.6 s; ZT20_perm (tree = codes up to
+order) by decide, negligible. Full build running (job data20c): Data20C.lean (C20, U20_inR, ZT20) + Data20C_x_y.lean per far
+pattern (1264 chunk-pair checks), hall20_x_y_n : (candZ2 T20_x_y L n).all (okC C20) for n = 6, 8, 10.
+MILESTONE 4c DATA DONE (branch law20, local commit below): lake build of Data20C_1_0, _1_2, _2_0, _2_1 (with Data20C, CodeU20):
+17 min 38 s, peak 5.2 GB, no errors. hall20_x_y_n : (candZ2 T20_x_y L n).all (okC C20) = true for all four far patterns and
+n = 6, 8, 10. Axioms (hall20_1_0_10, hall20_2_1_8, candZ2_all_chunksT): propext, Classical.choice, Quot.sound. Negative controls:
+a tree of half the codes fails a chunk check (decide: false) and fails ZT20_perm (decide: false). CodeU20.lean mirrored to l20/.
+Next (4c bridge): Complete20 = Complete18 with far sides up to 10 edges and shift box 20 (candZ at radius 20 into candZ2), then
+milestone 5 (length-20 values over the 96 orbit representatives and the law).
+1 Dec: MILESTONE 4c COMPLETE (branch law20, local commit 93ecd0f): LoopEquality/Complete20.lean (mirror l20/). Box of radius 20
+(boxPts20) for far sides up to 10 edges (two arcs of i and n - i edges meeting: second start within 2n <= 20); candQuads20,
+meet_in_cand20, class_in_Z20, class_of_Af20 (n <= 10); candZ20 and candQuads20_sub; candZ20_sub2 (into candZ2, inBox_posA20);
+check_of_candZ2C20; hcheck20_x_y_n for the 4 far patterns and n = 6, 8, 10 from hall20_x_y_n; Af20_complete (sigma 0 = 0, any
+tables T with TabOK [2, 4, 6, 8] and the three checks) and Af20_complete_x_y (class of any four crossing points with a non-zero
+far count of 6, 8 or 10 edges is in Z20). lake build 12.9 s (file 9.2 s), 3.0 GB. Axioms (Af20_complete, Af20_complete_2_1):
+propext, Classical.choice, Quot.sound. Negative control: the same proofs with n <= 11 fail (meet_in_cand20: linarith, the box
+of 20 is too small for 22). Next, milestone 5: the length-20 surviving terms (G20: which far/root side pairs survive the
+minimal-size lemmas at 20, letter locality for 10-edge arcs), values over the 96 orbit representatives, and the law at 20.
+1 Dec: MILESTONE 5 STARTED (DICTO "start milestone 5"). 5a DONE (commit 2f0b15e): Twenty.lean (mirror l20/). Root side + far
+side + crossing points = 20 (idxSet); with six crossing points the sides have 14 edges between them, so one side has exactly 6
+(minimal) and the term is cancelled (minRoot_zero) or zero (Af_min), as #102 Lemma 7; G20 = four crossing points with sides
+(6, 10), (8, 8), (10, 6); term20, sumWc_20_iff, G20_translate, G20_support, T20 (radius 20), sum20_regroup. Build 6 s, 3.0 GB;
+axioms standard; negative control: (8, 8) dropped from G20 -> term20 fails (omega). 5b DONE (commit below): LetterLocal20.lean:
+each arc of a side of at most 10 edges has at most 8 (both arcs >= 2), so arc_layer8 applies and the length-20 terms see only
+bilayers k - 2 to k + 2 (G20_congr), the same window as at 18, so the 4 far letter patterns sg x y still cover every stacking.
+Build 2 s; axioms standard; negative control: sides up to 12 -> fails (omega). Next 5c: values over the 96 orbit representatives.
+1 Dec: MILESTONE 5c DONE (branch law20, local). Val20.lean (commit 7f10713): Ls20, wZ20, aZ20, wRL_eq20, aFL_eq20, rows of nine
+(rowW20, rowA20: matchings x sides 6, 8, 10), combZ20 = (6,10) + (8,8) + (10,6) parts, shapeVal20_eq; built first time. Pilot
+krows20: one far + one root row by kernel 6.8 s incl. import, 7.1 GB. Rows by Lean's own evaluator (l20/gen_rows20_eval.py,
+192 lines) and l20/gen_rows20.py: all 80 reduced sums (orbit size x combZ20 over the 96 representatives) = coefK20 j u * dHex a1
+b1 with coefK20 = 204 (bilayer 0 lower), 12 (-1 lower), 114 (-1 upper), 30 (-2 upper), 0 otherwise: 0 mismatches. Kernel files:
+Rows20A_x_y (8 chunk checks, 170-241 s each), Rows20W_x_y (40 chunk checks, 419-565 s), Reduced20 (sizes20, sum_wsum20, 80 R20_*
+by literal arithmetic, 16 s); whole build 9 min 45 s, peak 8.8 GB. Axioms (R20_1_0_2_1_1_1, rows_RW20_2_1_0_0) standard. Negative
+controls: R20 with law + 1 rejected (kernel); one far row value changed rejected (decide). Next 5d: the assembly at 20 (full sum
+over U20 = orbit sum, as Assembly18 / Final18r) and the length-20 law theorem through sum20_regroup, Af20_complete, G20_congr.
+3 Dec: MILESTONE 5d DONE: THEOREM 5 (b) AT LENGTH 20 PROVED IN LEAN (branch law20 in the own copy ~/lean/l20-assembly on the
+compute host; not pushed; registered 2a70b4e untouched; comparator.json, formalization.yaml and README not edited). (The study's
+l20/ files that were modified/uncommitted before this step were mirrors of the committed milestones 1-5c, not a started 5d.)
+Commit 9291fba: ShapeVal20 (G20_split; sum_through_eq_weightedL20 with window T20 and sides up to 10 edges; shape_sum20),
+Law20a (wRL_zero10, shapeValRS_zero10, u20_props, G20_complete, sumG20_of_data), Assembly20 (valS20 and its invariance under
+the column maps and translations by 3, valS20_member, U20_sum_reduce: the sum over the 536 classes of U20 = the sum over the 96
+orbit representatives times orbit sizes), Law20b (S20_of: the 80 sums by letters = coefK20 j u * dHex, from U20_sum_reduce and
+R20_*; l20/gen_law20b.py), Law20c (Phi20, Phi20_flipAt, sumG20_val, flip20, F20 invariant under every flip, corollaryF20,
+theorem5b_20). Statement (as theorem5b_18): IsStacking σ -> IsSite σ v -> (Polys σ v 20).ncard = (Polys diamond (0,(0,0),0)
+20).ncard - Phi20 σ v, Phi20 = 30 h_{j-2} + 114 h_{j-1} + 204 h_j + 12 h_{j+1} for the lower atom of bilayer j, mirror for the
+upper (#102: 2362200 - 30h[-2] - 114h[-1] - 204h[0] - 12h[1]; l18/law20_terms.out). Challenge.lean: law20 and theorem5b_20
+(sorry) beside theorem5b_18; Solution.lean: the proof through LoopEqualityProof.theorem5b_20 (commit eda7a0b). Axioms of
+DictoLoopEquality.theorem5b_20: propext, Classical.choice, Quot.sound. Negative controls: Phi20 204 -> 203 (one atom, and both)
+rejected at Phi20_flipAt; in the comparator, Challenge law20 204 -> 203 rejected ("Const does not match").
+Entry engineering for the combined 18+20 entry (coordinator's word; all in ~/lean/l20-assembly): (1) heavy length-20 data chained
+by imports (Data18V -> Data20T -> Orbits20 -> Data20C -> Data20C_1_0 -> Data20C_1_2 -> Rows20A/W ...): an unchained clean build
+was OOM-killed at 16 GB (job l20-assembly); chained clean build 8497 s, 7975 MB (l20-clean16). (2) CI build and comparator
+timeout-minutes 360. (3) con-ron per declaration (--jobs=1; l20-cr16): U20_keys 12.9 GB -> rewritten (l20/gen_keys20.py: integer
+keys from the quadruples, 9 literal chunks, 9 + 36 checks of 0.06-0.18 GB); far-row chunks 8.6 GB and combined root-row chunks
+4.9-6.8 GB -> one orbit representative per declaration (l20/gen_rows20_split.py; 0.93-1.16 GB); completeness chunks up to 4.0 GB
+(about 2.2 MB per candidate quadruple) -> pieces of at most 450 candidates (l20/gen_data20c_split.py, all_split; 0.68-0.79 GB);
+root rows of the five site kinds in one pass (RowAll20, l20/gen_rows20w_all.py). The submitted 2a70b4e was merged into law20
+(ab25e6c); its Data18C pieces measure 0.11-0.73 GB alone, so PAIRBUD was not lowered. (4) Half-turn (FarNeg20, commit 3307b20):
+far letters (2, 0), (2, 1) are the negations of (1, 0), (1, 2) (isSym_neg), so far asymmetries change sign (meetCountL_neg,
+aFL_neg, rowA20_neg, rows_RA20_neg) and completeness transfers (AfC20, afc_neg); Data20C_2_0/_2_1 deleted, Rows20A_2_x without
+kernel data, statements of Af20_complete_2_x and rows_RA20_2_x unchanged; negative controls: aFL_neg without the sign fails,
+RA20_2_0 without the negation fails. Root rows Rows20W_2_x stay (root weights at q relate to the other pattern at -q, not a
+representative). Palomar's limits (palomar-ref/PalomarSubmission/SECURITY.md): 19,800 s (330 min) verifier allowance on a
+16-core 32 GB runner.
+PALOMAR-STYLE RUNS (16 CPUs by taskset, 32 GB cgroup, fresh clone, clean lake build + scripts/verify-comparator.sh with 30
+theorems, theorem5b_20 added to comparator.json in the scratch clone only): l20-palomar (8fdfea1): con-ron OOM at 32 GB (16
+workers; the 29 registered theorems on the old c906e31 data alone 28.9 GB). l20-palomar2 (45498b0, split checks): build 7549 s,
+comparator 12239 s, total 329 min, peak 22.7 GB, all three kernels accept. l20-palomar3 (3307b20, half-turn): build 5326 s
+(89 min), comparator 8453 s (141 min: con-ron 20.7 min, NanoDa 21.2 min, Lean's leanchecker 98.5 min, single-threaded),
+TOTAL 229 min of 330 (margin 101 min), cgroup peak 20.2 GB (margin about 12 GB of 32), "Your solution is okay!". Controls
+(statement): law18 42 -> 41 and law20 204 -> 203 rejected in 26-27 s ("Const does not match"). Alone at --jobs=1: rows_RA20_2_0
+1.73 GB (closure); Af20_complete_2_1 closure hit the 20-min cap at 1.4 GB (not a rejection: the full comparator accepts).
+Remaining time is dominated by Lean's single-threaded kernel replay; Rows20W_2_x (root rows of letters (2, x)) are the next
+candidate if more margin is needed.

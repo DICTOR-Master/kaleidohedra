@@ -114,37 +114,34 @@ lemma mirP_injective : Function.Injective mirP := fun p q h => by
   have := congrArg mirP h; simpa [mirP] using this
 lemma negP_injective : Function.Injective negP := neg_injective
 
-/-- **Bonds go to bonds** under the rotation. -/
-theorem bond_rot {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {v w : Atom} :
-    Bond σ (liftA rotP v) (liftA rotP w) ↔ Bond σ v w := by
-  by_cases hv : IsSite σ v
-  · rw [bond_iff hσ ((isSite_rot σ v).mpr hv), bond_iff hσ hv, nbr_rot,
-      (liftA_injective rotP_injective).mem_finset_image]
-  · constructor
-    · intro h; exact absurd ((isSite_rot σ v).mp h.1) hv
-    · intro h; exact absurd h.1 hv
+lemma mem_shortVecs_rot (d : ℤ × ℤ) : rotP d ∈ shortVecs ↔ d ∈ shortVecs := by
+  conv_lhs => rw [← shortVecs_image_rotP]
+  exact rotP_injective.mem_finset_image
+lemma mem_shortVecs_mir (d : ℤ × ℤ) : mirP d ∈ shortVecs ↔ d ∈ shortVecs := by
+  conv_lhs => rw [← shortVecs_image_mirP]
+  exact mirP_injective.mem_finset_image
+lemma shortVecs_image_negP : shortVecs.image negP = shortVecs := by decide
+lemma mem_shortVecs_neg (d : ℤ × ℤ) : negP d ∈ shortVecs ↔ d ∈ shortVecs := by
+  conv_lhs => rw [← shortVecs_image_negP]
+  exact negP_injective.mem_finset_image
+lemma negP_sub (p q : ℤ × ℤ) : negP p - negP q = negP (p - q) := by simp only [negP]; abel
 
-/-- **Bonds go to bonds** under the mirror. -/
-theorem bond_mir {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {v w : Atom} :
-    Bond σ (liftA mirP v) (liftA mirP w) ↔ Bond σ v w := by
-  by_cases hv : IsSite σ v
-  · rw [bond_iff hσ ((isSite_mir σ v).mpr hv), bond_iff hσ hv, nbr_mir,
-      (liftA_injective mirP_injective).mem_finset_image]
-  · constructor
-    · intro h; exact absurd ((isSite_mir σ v).mp h.1) hv
-    · intro h; exact absurd h.1 hv
+/-- **Bonds go to bonds** under the rotation (any letters). -/
+theorem bond_rot (σ : ℤ → ZMod 3) {v w : Atom} : Bond σ (liftA rotP v) (liftA rotP w) ↔ Bond σ v w := by
+  unfold Bond; rw [isSite_rot, isSite_rot]
+  obtain ⟨k, p, u⟩ := v; obtain ⟨k', q, u'⟩ := w
+  simp only [liftA, rotP_injective.eq_iff, ← rotP_sub, mem_shortVecs_rot]
 
-lemma isStacking_negS {σ : ℤ → ZMod 3} (hσ : IsStacking σ) : IsStacking (negS σ) := by
-  intro k h; apply hσ k; simp only [negS] at h; exact neg_inj.mp h
+/-- **Bonds go to bonds** under the mirror (any letters). -/
+theorem bond_mir (σ : ℤ → ZMod 3) {v w : Atom} : Bond σ (liftA mirP v) (liftA mirP w) ↔ Bond σ v w := by
+  unfold Bond; rw [isSite_mir, isSite_mir]
+  obtain ⟨k, p, u⟩ := v; obtain ⟨k', q, u'⟩ := w
+  simp only [liftA, mirP_injective.eq_iff, ← mirP_sub, mem_shortVecs_mir]
 
-/-- **Bonds of `σ` go to bonds of the negated stacking** under the half-turn. -/
-theorem bond_neg {σ : ℤ → ZMod 3} (hσ : IsStacking σ) {v w : Atom} :
-    Bond (negS σ) (liftA negP v) (liftA negP w) ↔ Bond σ v w := by
-  by_cases hv : IsSite σ v
-  · rw [bond_iff (isStacking_negS hσ) ((isSite_neg σ v).mpr hv), bond_iff hσ hv, nbr_neg hσ,
-      (liftA_injective negP_injective).mem_finset_image]
-  · constructor
-    · intro h; exact absurd ((isSite_neg σ v).mp h.1) hv
-    · intro h; exact absurd h.1 hv
+/-- **Bonds of `σ` go to bonds of the negated letters** under the half-turn (any letters). -/
+theorem bond_neg (σ : ℤ → ZMod 3) {v w : Atom} : Bond (negS σ) (liftA negP v) (liftA negP w) ↔ Bond σ v w := by
+  unfold Bond; rw [isSite_neg, isSite_neg]
+  obtain ⟨k, p, u⟩ := v; obtain ⟨k', q, u'⟩ := w
+  simp only [liftA, negP_injective.eq_iff, negP_sub, mem_shortVecs_neg]
 
 end LoopEqualityProof.Sym20
