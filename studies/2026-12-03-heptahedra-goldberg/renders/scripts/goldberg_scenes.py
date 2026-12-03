@@ -147,8 +147,7 @@ def cage_part(B, pts, M, col, rad, F5):
         for x, y in zip(f, f[1:] + f[:1]): E.add((min(x, y), max(x, y)))
     assert len(Vx) == len(B['P'])                                         # N corners = N heptahedra (DICTO 3 Dec: make the equality visible)
     assert len(E) == B['G'].number_of_edges()                            # B edges = B bonds: the panel numbers match (heptahedra = corners, bonds = edges)
-    dots = {'v': np.round(Vx * 1.002, 6).tolist(), 't': [], 'c': [], 'a': 1.0, 'tubes': [], 'rad': rad * 4.0, 'balls': [[i, col] for i in range(len(Vx))]}
-    return [{'v': np.round(Vx, 6).tolist(), 't': tris, 'c': cols, 'a': 1.0, 'tubes': [[int(x), int(y), EDGE, None] for x, y in sorted(E)], 'rad': rad, 'balls': []}, dots], cnt, r
+    return [{'v': np.round(Vx, 6).tolist(), 't': tris, 'c': cols, 'a': 1.0, 'tubes': [[int(x), int(y), EDGE, None] for x, y in sorted(E)], 'rad': rad, 'balls': []}], cnt, r
 
 from render3d import project
 def pent_ring_px(B, dirv, E):
@@ -184,10 +183,10 @@ for d in (0, 1, 2):
     B = build(TD, d); G = B['G']; fc = faces_count(G); h = d + 1; Tn = 3 * h * h
     assert G.number_of_nodes() == 20 * Tn and set(dict(G.degree()).values()) == {3} and fc == {5: 12, 6: 10 * Tn - 10}
     nU = sum(1 for k in B['P'] if k[0] == 'U'); nW = len(B['P']) - nU
-    s = scene(skin_scene(B, VIOLET, DIR_D, SHRINK, [0.0040, 0.0030, 0.0024][d], [0.0060, 0.0045, 0.0036][d]), DIR_D); scA.append(s)
+    s = scene(skin_scene(B, VIOLET, DIR_D, None, [0.0040, 0.0030, 0.0024][d], 0), DIR_D); scA.append(s)          # DICTO 3 Dec (final spec): the skin whole, no bonds
     PX_LOG.append(f'Fig 7 skin {d}: pentagon ring centre {pent_ring_px(B, DIR_D, s["E"]):.2f} px from the panel centre')
-    cp, cc, r = cage_part(B, geodesic(h, h), SWAP, VIOLET, [0.0045, 0.0034, 0.0027][d], F5D); assert cc == fc and cage_fits(cp, s['E'], DIR_D)
-    cagesA.append(scene(cp, DIR_D, s['E'])); PX_LOG.append(f'Fig 7 GP({h},{h}): pentagon centre {pent_face_px(cp, DIR_D, s["E"]):.2f} px')
+    cp, cc, r = cage_part(B, geodesic(h, h), SWAP, VIOLET, [0.0045, 0.0034, 0.0027][d], F5D); assert cc == fc
+    sc_ = scene(cp, DIR_D); cagesA.append(sc_); PX_LOG.append(f'Fig 7 GP({h},{h}): pentagon centre {pent_face_px(cp, DIR_D, sc_["E"]):.2f} px')
     LOG.append(f'D skin {d}: {len(B["P"])} pieces ({nU} + {nW} window), {G.number_of_edges()} bonds, faces {fc} -> GP({h},{h}); pentagons ringed by full pieces; '
                f'GP({h},{h}) beside it: faces {cc}, pentagons on the same five-fold axes, corners at the mean piece-centre radius {r:.4f}')
     INFO['A'].append([d, len(B['P']), nU, nW, G.number_of_edges(), fc[6]])
@@ -253,10 +252,9 @@ def chiral_row(h, k, col, nshapes, hand, expect=(60, 0)):
                f'faces {fc}; automorphisms {aut} keeping and {aut_rev} reversing orientation: {"ok" if ok_ else "FAIL"}')
     assert ok_
     s0 = scene(skin_scene(B, col, DIR_C, None, 0.0042 if n < 200 else 0.0036, 0), DIR_C); scB.append(s0)
-    s = scene(skin_scene(B, col, DIR_C, SHRINK, 0.0040 if n < 200 else 0.0034, 0.0050 if n < 200 else 0.0042), DIR_C); scB.append(s)
-    PX_LOG.append(f'({h},{k}) set panel: pentagon ring centre {pent_ring_px(B, DIR_C, s0["E"]):.2f} px; network panel {pent_ring_px(B, DIR_C, s["E"]):.2f} px')
-    cp, cc, r = cage_part(B, Pg, np.eye(3), col, 0.0040 if n < 200 else 0.0034, F5I); assert cc == fc and cage_fits(cp, s['E'], DIR_C)
-    scB.append(scene(cp, DIR_C, s['E'])); PX_LOG.append(f'({h},{k}) cage panel: pentagon centre {pent_face_px(cp, DIR_C, s["E"]):.2f} px')
+    PX_LOG.append(f'({h},{k}) set panel: pentagon ring centre {pent_ring_px(B, DIR_C, s0["E"]):.2f} px')
+    cp, cc, r = cage_part(B, Pg, np.eye(3), col, 0.0040 if n < 200 else 0.0034, F5I); assert cc == fc
+    sc_ = scene(cp, DIR_C); scB.append(sc_); PX_LOG.append(f'({h},{k}) cage panel: pentagon centre {pent_face_px(cp, DIR_C, sc_["E"]):.2f} px')
     LOG.append(f'   GP({h},{k}) beside it (polar of the same triangulation): faces {cc}, mean radius {r:.4f}')
     return [n, nb, ncls, fc[6], aut, [nm, nh, occ]]
 INFO['B']['C20'] = chiral_row(2, 0, ROSEG, 2, (2, 0), expect=(60, 60))
