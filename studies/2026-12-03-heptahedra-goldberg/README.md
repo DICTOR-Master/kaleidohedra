@@ -57,15 +57,15 @@ Every statement in the four figures and captions, and the check behind it (all a
 2. Every drawn bond passes through exactly one positive-area contact, pentagon on pentagon (clipped): asserted for every bond of every
    panel (build()); that these are all the pentagon contacts: geom_check.py (skins 0, 1 of D and I) and, for the octahedron, all pairs here.
 3. Pieces drawn shrunk about their centres (factor 0.42); near half = centres on the viewer's side of the plane through O, for skins of
-   more than 50 pieces (C20 body, octahedron and cube bodies drawn whole).
+   more than 50 pieces (octahedron and cube bodies drawn whole); the first panel of each Figure 8/9 row shows the set whole, unshrunk.
 4. Goldberg polyhedra drawn as the polar of the geodesic triangulation: faces flat (asserted x . p = 1); face counts equal to the bond
    network's (asserted); 12 pentagons on the same five-fold axes as the skin's (asserted); scaled to the mean radius of the piece centres
    (logged: 1.1909, 2.1135, 3.0985; C80 2.2135; C140 0.7728); drawn in the same view and fitting the pieces panel's frame (asserted).
    They are not drawn on the piece centres (the captions say orientation and scale only).
 5. Pentagons coloured like the pieces: every pentagon of the bond network is ringed by five full pieces, no window piece (asserted,
    ring_check, for every skin with a polyhedron panel); every piece of a row has the row colour, window pieces the same hue paler.
-6. Icosahedron build: body 20 pieces, 30 bonds, 12 pentagons = C20 = GP(1,0); skin 1: 60 + 20 window pieces, 120 bonds, 12 + 30 faces =
-   GP(2,0) (asserted; skin_cages.py).
+6. Icosahedron build (Figure 8, row 1): skin 1, 80 heptahedra = 60 pieces + 20 window pieces, 120 bonds, 12 + 30 faces = GP(2,0)
+   (asserted; skin_cages.py); the body (20 pieces, 30 bonds, C20 = GP(1,0)) is checked but no longer drawn.
 7. Chiral sets (Figures 8, 9), all asserted in goldberg_scenes.py (chiral_row): hull = the geodesic triangulation (10T + 2 corners, 20T
    triangles, 12 of degree 5); shapes up to rotation = up to mirror, every triangle counterclockwise (one hand); 3 bonds at every
    piece, bonds = 3n/2; 12 pentagons + 10T - 10 hexagons; automorphisms of the plane network counted on its embedding (flag method,

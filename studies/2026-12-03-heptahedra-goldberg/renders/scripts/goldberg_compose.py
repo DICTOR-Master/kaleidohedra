@@ -67,7 +67,7 @@ def chiral(i0, h, k, n, nb, shp, nh):
             (s('every', i0 + 2), f'C{n} = GP({h},{k})', f'Goldberg polyhedron · 12 pentagons · {nh} hexagons · chiral')]
 card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
      'One colour per build · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
-     [[(s('every', 0), 'body — C20 = GP(1,0)', f'{n0} pieces · {b0} bonds'),
+     [[(s('every', 0), 'skin 1 of the icosahedron build: 80 heptahedra', '60 pieces + 20 window pieces'),
        (s('every', 1), 'skin 1 — C80 = GP(2,0)', f'{n1 - 20} pieces + 20 window pieces · {b1} bonds'),
        (s('every', 2), 'C80 = GP(2,0)', 'Goldberg polyhedron · 12 pentagons · 30 hexagons')],
       chiral(3, 2, 1, nc, bc, sh, hc)],

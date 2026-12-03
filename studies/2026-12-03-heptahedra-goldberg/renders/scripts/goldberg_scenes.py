@@ -177,7 +177,9 @@ TI = tetrahedra('I'); DIR_I = (0.10, 0.5257 + 0.08, 0.8507)          # near a fi
 for d in (0, 1):
     B = build(TI, d); G = B['G']; fc = faces_count(G); h = d + 1
     assert G.number_of_nodes() == 20 * h * h and fc.get(5) == 12 and fc.get(6, 0) == 10 * h * h - 10 and set(fc) <= {5, 6}
-    s = scene(skin_scene(B, BLUE, DIR_I, SHRINK, 0.0042, [0.0065, 0.0050][d]), DIR_I); scB.append(s)
+    if d == 1:                                                         # DICTO 3 Dec: row 1 = skin 1 (its pieces whole, its network, its cage)
+        scB.append(scene(skin_scene(B, BLUE, DIR_I, None, 0.0042, 0), DIR_I))
+        s = scene(skin_scene(B, BLUE, DIR_I, SHRINK, 0.0042, 0.0050), DIR_I); scB.append(s)
     INFO['B'][f'I{d}'] = [len(B['P']), G.number_of_edges()]
     LOG.append(f'I skin {d}: {len(B["P"])} pieces, {G.number_of_edges()} bonds, faces {fc} -> GP({h},0)')
 cp, cc, r = cage_part(B, geodesic(2, 0), np.eye(3), BLUE, 0.0042, F5I); assert cc == {5: 12, 6: 30} and cage_fits(cp, s['E'], DIR_I)
