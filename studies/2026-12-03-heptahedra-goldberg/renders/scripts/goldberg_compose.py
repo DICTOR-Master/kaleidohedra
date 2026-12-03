@@ -50,9 +50,9 @@ sk = []
 for d in (0, 1, 2):
     n, nu, nw, nb, nh = A[d]
     sk.append((s('skinsD', d), f'skin {d} — {gp[d]}', f'{nu} pieces' + (f' + {nw} window pieces' if nw else '') + f' · {nb} bonds'))
-cl = [(s('skinsD', 3 + d), gp[d], f'Goldberg polyhedron · 12 pentagons · {A[d][4]} hexagons') for d in (0, 1, 2)]
+cl = [(s('skinsD', 3 + d), gp[d], f'{A[d][0]} corners = {A[d][0]} heptahedra · 12 pentagons · {A[d][4]} hexagons') for d in (0, 1, 2)]
 card('goldberg-skins.png', 'Skins of the dodecahedron build are Goldberg cages',
-     'Top: each skin, pieces shrunk about their centres (near half shown), a bond through every pentagon contact · bottom: its Goldberg polyhedron, same orientation and scale',
+     'Top: each skin, pieces shrunk about their centres, a bond through every pentagon contact · bottom: its Goldberg polyhedron, same orientation and scale',
      [sk, cl],
      [[(VIOLET, 'piece (dodecahedron build)'), (PALE(VIOLET), 'window piece'), (BOND, 'bond'), (VIOLET, 'pentagon (12)'), (HEXGREY, 'hexagon')]],
      cell=560, width=2000)
@@ -60,18 +60,19 @@ card('goldberg-skins.png', 'Skins of the dodecahedron build are Goldberg cages',
 B = I['B']; n0, b0 = B['I0']; n1, b1 = B['I1']; no, bo = B['O']
 (nc, bc, sh, hc, ac), (n31, b31, sh31, h31, a31), (n32, b32, sh32, h32, a32) = B['C'], B['C31'], B['C32']
 assert (n0, b0, n1, b1, nc, bc, no, bo, n31, b31, n32, b32, hc, h31, h32) == (20, 30, 80, 120, 140, 210, 8, 12, 260, 390, 380, 570, 60, 120, 180)
-TAUPE, SAGE = hexrgb('#8f7f6e'), hexrgb('#6f8c82')
+TAUPE, SAGE, ROSEG = hexrgb('#8f7f6e'), hexrgb('#6f8c82'), hexrgb('#a38c8c')
+(n20, b20, sh20, h20, a20) = B['C20']; assert (n20, b20, h20) == (80, 120, 30)
 def chiral(i0, h, k, n, nb, shp, nh):
     return [(s('every', i0), f'the ({h},{k}) set: {n} heptahedra', f'{len(shp)} shapes, one hand: ' + ' + '.join(map(str, shp))),
-            (s('every', i0 + 1), f'body — C{n} = GP({h},{k})', f'{n} pieces · {nb} bonds · near half shown'),
-            (s('every', i0 + 2), f'C{n} = GP({h},{k})', f'Goldberg polyhedron · 12 pentagons · {nh} hexagons · chiral')]
+            (s('every', i0 + 1), f'body — C{n} = GP({h},{k})', f'{n} pieces · {nb} bonds'),
+            (s('every', i0 + 2), f'C{n} = GP({h},{k})', f'{n} corners = {n} heptahedra · 12 pentagons · {nh} hexagons')]
 card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
      'One colour per build · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
-     [[(s('every', 0), 'skin 1 of the icosahedron build: 80 heptahedra', '60 pieces + 20 window pieces'),
-       (s('every', 1), 'skin 1 — C80 = GP(2,0)', f'{n1 - 20} pieces + 20 window pieces · {b1} bonds'),
-       (s('every', 2), 'C80 = GP(2,0)', 'Goldberg polyhedron · 12 pentagons · 30 hexagons')],
+     [[(s('every', 0), f'the (2,0) set: {n20} heptahedra', f'{len(sh20)} shapes: ' + ' + '.join(map(str, sh20))),
+       (s('every', 1), f'body — C{n20} = GP(2,0)', f'{n20} pieces · {b20} bonds'),
+       (s('every', 2), 'C80 = GP(2,0)', f'{n20} corners = {n20} heptahedra · 12 pentagons · {h20} hexagons')],
       chiral(3, 2, 1, nc, bc, sh, hc)],
-     [[(BLUE, 'piece (icosahedron build)'), (PALE(BLUE), 'window piece'), (SLATE, 'piece, (2,1) set'), (BOND, 'bond')],
+     [[(ROSEG, 'piece, (2,0) set'), (SLATE, 'piece, (2,1) set'), (BOND, 'bond')],
       [(HEXGREY, 'hexagon; the 12 pentagons in the colour of their row')]],
      cell=560, width=1100, gap=90)
 card('goldberg-every-cage-2.png', 'Every Goldberg cage from heptahedra (continued): the chiral sets (3, 1) and (3, 2)',

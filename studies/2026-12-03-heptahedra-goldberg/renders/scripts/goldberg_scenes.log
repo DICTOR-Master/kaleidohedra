@@ -3,7 +3,8 @@ D skin 1: 240 pieces (180 + 60 window), 360 bonds, faces {5: 12, 6: 110} -> GP(2
 D skin 2: 540 pieces (360 + 180 window), 810 bonds, faces {5: 12, 6: 260} -> GP(3,3); pentagons ringed by full pieces; GP(3,3) beside it: faces {5: 12, 6: 260}, pentagons on the same five-fold axes, corners at the mean piece-centre radius 3.0985
 I skin 0: 20 pieces, 30 bonds, faces {5: 12} -> GP(1,0)
 I skin 1: 80 pieces, 120 bonds, faces {5: 12, 6: 30} -> GP(2,0)
-GP(2,0) beside skin 1: faces {5: 12, 6: 30}, pentagons on the same axes, mean radius 2.2135; skin 1 pentagons ringed by full pieces
+GP(2,0) set: hull is the geodesic triangulation: True; 80 heptahedra, 2 shapes up to rotation, 2 up to mirror, all one hand: True; shape counts [20, 60]; body 120 bonds (3n/2 = 120), degree 3, faces {5: 12, 6: 30}; automorphisms 60 keeping and 60 reversing orientation: ok
+   GP(2,0) beside it (polar of the same triangulation): faces {5: 12, 6: 30}, mean radius 0.7532
 GP(2,1) set: hull is the geodesic triangulation: True; 140 heptahedra, 3 shapes up to rotation, 3 up to mirror, all one hand: True; shape counts [20, 60, 60]; body 210 bonds (3n/2 = 210), degree 3, faces {5: 12, 6: 60}; automorphisms 60 keeping and 0 reversing orientation: ok
    GP(2,1) beside it (polar of the same triangulation): faces {5: 12, 6: 60}, mean radius 0.7728
 GP(3,1) set: hull is the geodesic triangulation: True; 260 heptahedra, 5 shapes up to rotation, 5 up to mirror, all one hand: True; shape counts [20, 60, 60, 60, 60]; body 390 bonds (3n/2 = 390), degree 3, faces {5: 12, 6: 120}; automorphisms 60 keeping and 0 reversing orientation: ok
@@ -13,4 +14,5 @@ GP(3,2) set: hull is the geodesic triangulation: True; 380 heptahedra, 7 shapes 
 octahedron body: 8 half-cubes, hull corners = the 24 vertices of the truncated octahedron: True; volumes 32.000000 = 32.000000; network: 12 bonds = every pentagon contact (12), other contacts {}, isomorphic to the cube graph: True
 cube body: 24 pieces, 36 bonds, faces {4: 6, 6: 8}
 bottom row: camera down the 4-fold axis z, tilted 6 deg (direction (0, sin 6, cos 6)), up y, the same for all three panels; each framed by its own extent
+pentagon centred (camera exactly along a five-fold axis, up y; offsets of the pentagon centre from the 1600 px panel centre): Fig 7 skin 0: pentagon ring centre 0.00 px from the panel centre; Fig 7 GP(1,1): pentagon centre 0.00 px; Fig 7 skin 1: pentagon ring centre 0.00 px from the panel centre; Fig 7 GP(2,2): pentagon centre 0.00 px; Fig 7 skin 2: pentagon ring centre 0.00 px from the panel centre; Fig 7 GP(3,3): pentagon centre 0.00 px; (2,0) set panel: pentagon ring centre 0.00 px; network panel 0.00 px; (2,0) cage panel: pentagon centre 0.00 px; (2,1) set panel: pentagon ring centre 0.00 px; network panel 0.00 px; (2,1) cage panel: pentagon centre 0.00 px; (3,1) set panel: pentagon ring centre 0.00 px; network panel 0.00 px; (3,1) cage panel: pentagon centre 0.00 px; (3,2) set panel: pentagon ring centre 0.00 px; network panel 0.00 px; (3,2) cage panel: pentagon centre 0.00 px
 FINAL ok

@@ -25,6 +25,7 @@ exec(src('chiral_sets.py', 'def graph_from_tets', 'ok = True'))
 FACES0 = faces                                                         # skin_cages.faces (the name is reused below)
 def mix(a, b, t): return '#' + ''.join('%02x' % round(int(a[1 + 2 * i:3 + 2 * i], 16) * (1 - t) + int(b[1 + 2 * i:3 + 2 * i], 16) * t) for i in range(3))
 VIOLET, BLUE, YELLOW, GREEN, SLATE = '#8a5cc4', '#3a70cd', '#e8c852', '#488e48', '#7f93a8'   # app colours (element-colours); slate neutral
+ROSEG = '#a38c8c'                                                         # neutral for the (2,0) row
 TAUPE, SAGE = '#8f7f6e', '#6f8c82'                                       # neutrals for the (3,1) and (3,2) rows
 PALE = lambda c: mix(c, '#ffffff', 0.35)                                 # window pieces: the same colour, paler
 BOND, EDGE, HEXGREY = '#f2ece0', '#2b261e', '#c4c7c9'                    # bonds; edges; hexagons light grey
@@ -97,9 +98,9 @@ def bond_part(paths, rad):
 
 def skin_scene(B, col, dirv, shrink, erad, brad, pull=0.0):
     """shrink None: the whole skin, pieces full size (pulled apart by pull x centre). Otherwise pieces shrunk about their centres,
-    bonds drawn; for skins of more than 50 pieces the near half only (centre on the viewer's side of the plane through O)."""
+    bonds drawn. Every piece and every bond is drawn."""
     P, cen = B['P'], B['cen']; dv = unit(dirv)
-    keep = [k for k in P if shrink is None or len(P) <= 50 or cen[k] @ dv >= 0]
+    keep = list(P)                                                       # DICTO 3 Dec: whole panels, every piece and every bond
     parts = []
     for k in keep:
         part = piece_part(P[k], PALE(col) if k[0] == 'W' else col, cen[k] if shrink else None, shrink or 1.0, erad)
@@ -144,8 +145,27 @@ def cage_part(B, pts, M, col, rad, F5):
         c = col if len(f) == 5 else HEXGREY
         for a, b in zip(f[1:-1], f[2:]): tris.append([int(f[0]), int(a), int(b)]); cols.append(c)
         for x, y in zip(f, f[1:] + f[:1]): E.add((min(x, y), max(x, y)))
-    return [{'v': np.round(Vx, 6).tolist(), 't': tris, 'c': cols, 'a': 1.0, 'tubes': [[int(x), int(y), EDGE, None] for x, y in sorted(E)], 'rad': rad, 'balls': []}], cnt, r
+    assert len(Vx) == len(B['P'])                                         # N corners = N heptahedra (DICTO 3 Dec: make the equality visible)
+    dots = {'v': np.round(Vx * 1.002, 6).tolist(), 't': [], 'c': [], 'a': 1.0, 'tubes': [], 'rad': rad * 4.0, 'balls': [[i, col] for i in range(len(Vx))]}
+    return [{'v': np.round(Vx, 6).tolist(), 't': tris, 'c': cols, 'a': 1.0, 'tubes': [[int(x), int(y), EDGE, None] for x, y in sorted(E)], 'rad': rad, 'balls': []}, dots], cnt, r
 
+from render3d import project
+def pent_ring_px(B, dirv, E):
+    """pixel distance from the panel centre (800, 800) of the centre of the network pentagon (5 piece centres) on the view axis"""
+    G = B['G']; ok, emb = nx.check_planarity(G); seen, cyc = set(), []
+    for u, v in emb.edges():
+        if (u, v) in seen: continue
+        cyc.append(emb.traverse_face(u, v, mark_half_edges=seen))
+    f = max((f for f in cyc if len(f) == 5), key=lambda f: unit(np.mean([B['cen'][k] for k in f], axis=0)) @ unit(dirv))
+    return float(np.linalg.norm(project(np.mean([B['cen'][k] for k in f], axis=0), dirv, E)[0] - 800))
+def pent_face_px(cp, dirv, E):
+    """the same for the cage: centre of the pentagon face (coloured faces are the pentagons) nearest the view axis"""
+    V = np.array(cp[0]['v']); T = cp[0]['t']; C = cp[0]['c']; cols = {c for c in C if c != HEXGREY}
+    pts = {i for t, c in zip(T, C) if c in cols for i in t}
+    # group pentagon corners into faces: the five corners nearest the axis among pentagon corners, by direction
+    P = V[sorted(pts)]; dv = unit(dirv); top = sorted(P, key=lambda x: -(unit(x) @ dv))[:5]
+    return float(np.linalg.norm(project(np.mean(top, axis=0), dirv, E)[0] - 800))
+PX_LOG = []
 def ext(parts, dirv, pad=1.06):
     x, y, _ = basis(dirv); Pp = np.vstack([np.array(p['v']).reshape(-1, 3) for p in parts if p['v']])
     return float(max(np.abs(Pp @ x).max(), np.abs(Pp @ y).max()) * pad)
@@ -155,7 +175,7 @@ def cage_fits(cage, E, dirv):
     x, y, _ = basis(unit(dirv)); Pp = np.array(cage[0]['v']); return float(max(np.abs(Pp @ x).max(), np.abs(Pp @ y).max())) < E / 1.01
 
 # ---------- Figure A: dodecahedron build, skins 0, 1, 2 ----------
-TD = tetrahedra('D'); DIR_D = (0.5257 + 0.10, 0.10, 0.8507)          # near a five-fold axis (a face centre), tilted a little
+TD = tetrahedra('D'); DIR_D = tuple(unit((1.0, 0.0, (1 + 5 ** .5) / 2)))   # exactly along a five-fold axis (a face centre): a pentagon dead centre
 SWAP = np.array([[0, 1, 0], [1, 0, 0], [0, 0, 1]], float)            # icosa() vertices -> the dodecahedron's face-centre directions
 F5D = {key(unit(t[0])) for t in TD}; F5I = {key(unit(v)) for v in icosa()}; assert F5D == {key(unit(v) @ SWAP.T) for v in icosa()}
 scA, cagesA = [], []; INFO['A'] = []
@@ -164,8 +184,9 @@ for d in (0, 1, 2):
     assert G.number_of_nodes() == 20 * Tn and set(dict(G.degree()).values()) == {3} and fc == {5: 12, 6: 10 * Tn - 10}
     nU = sum(1 for k in B['P'] if k[0] == 'U'); nW = len(B['P']) - nU
     s = scene(skin_scene(B, VIOLET, DIR_D, SHRINK, [0.0040, 0.0030, 0.0024][d], [0.0060, 0.0045, 0.0036][d]), DIR_D); scA.append(s)
+    PX_LOG.append(f'Fig 7 skin {d}: pentagon ring centre {pent_ring_px(B, DIR_D, s["E"]):.2f} px from the panel centre')
     cp, cc, r = cage_part(B, geodesic(h, h), SWAP, VIOLET, [0.0045, 0.0034, 0.0027][d], F5D); assert cc == fc and cage_fits(cp, s['E'], DIR_D)
-    cagesA.append(scene(cp, DIR_D, s['E']))
+    cagesA.append(scene(cp, DIR_D, s['E'])); PX_LOG.append(f'Fig 7 GP({h},{h}): pentagon centre {pent_face_px(cp, DIR_D, s["E"]):.2f} px')
     LOG.append(f'D skin {d}: {len(B["P"])} pieces ({nU} + {nW} window), {G.number_of_edges()} bonds, faces {fc} -> GP({h},{h}); pentagons ringed by full pieces; '
                f'GP({h},{h}) beside it: faces {cc}, pentagons on the same five-fold axes, corners at the mean piece-centre radius {r:.4f}')
     INFO['A'].append([d, len(B['P']), nU, nW, G.number_of_edges(), fc[6]])
@@ -173,17 +194,13 @@ write(os.path.join(OUT, 'skinsD.html'), scA + cagesA)
 
 # ---------- Figure B ----------
 scB = []; INFO['B'] = {}
-TI = tetrahedra('I'); DIR_I = (0.10, 0.5257 + 0.08, 0.8507)          # near a five-fold axis (a corner), tilted a little
+TI = tetrahedra('I'); DIR_I = tuple(unit((0.0, 1.0, (1 + 5 ** .5) / 2)))   # exactly along a five-fold axis (an icosahedron corner): a pentagon dead centre
 for d in (0, 1):
     B = build(TI, d); G = B['G']; fc = faces_count(G); h = d + 1
     assert G.number_of_nodes() == 20 * h * h and fc.get(5) == 12 and fc.get(6, 0) == 10 * h * h - 10 and set(fc) <= {5, 6}
-    if d == 1:                                                         # DICTO 3 Dec: row 1 = skin 1 (its pieces whole, its network, its cage)
-        scB.append(scene(skin_scene(B, BLUE, DIR_I, None, 0.0042, 0), DIR_I))
-        s = scene(skin_scene(B, BLUE, DIR_I, SHRINK, 0.0042, 0.0050), DIR_I); scB.append(s)
     INFO['B'][f'I{d}'] = [len(B['P']), G.number_of_edges()]
     LOG.append(f'I skin {d}: {len(B["P"])} pieces, {G.number_of_edges()} bonds, faces {fc} -> GP({h},0)')
-cp, cc, r = cage_part(B, geodesic(2, 0), np.eye(3), BLUE, 0.0042, F5I); assert cc == {5: 12, 6: 30} and cage_fits(cp, s['E'], DIR_I)
-scB.append(scene(cp, DIR_I, s['E'])); LOG.append(f'GP(2,0) beside skin 1: faces {cc}, pentagons on the same axes, mean radius {r:.4f}; skin 1 pentagons ringed by full pieces')
+# (the icosahedron build is checked above but no longer drawn: DICTO 3 Dec, row 1 = the geodesic (2,0) set, like rows 2-4)
 # chiral sets (2,1), (3,1), (3,2) (DICTO 3 Dec: "yes go ahead with 4 rows"): each row one neutral colour. Checks as chiral_sets.py: the
 # hull is the geodesic triangulation (10T + 2 corners, 20T triangles, 12 of degree 5, the rest 6); shapes up to rotation and up to mirror,
 # all of one hand; body: 3 bonds at every piece, bonds = 3n/2, 12 pentagons and 10T - 10 hexagons; automorphisms counted (cap 121).
@@ -221,7 +238,7 @@ def flag_automorphisms(G):
                 if good and len(m) == G.number_of_nodes() and all(G.has_edge(m[p], m[q]) for p, q in G.edges()): res[idx] += 1
     return tuple(res)
 
-def chiral_row(h, k, col, nshapes):
+def chiral_row(h, k, col, nshapes, expect=(60, 0)):
     Tn = h * h + h * k + k * k; Pg = geodesic(h, k); Tg, Hh, deg = tets_from_hull(Pg)
     tri_ok = len(Pg) == 10 * Tn + 2 and len(Tg) == 20 * Tn and sorted(collections.Counter(deg.values()).items()) == [(5, 12), (6, 10 * Tn - 10)]
     keys = sorted({shape_key(t) for t in Tg}, key=lambda q: -sum(q[3:6])); rot, mir = shape_classes(Tg)
@@ -229,17 +246,19 @@ def chiral_row(h, k, col, nshapes):
     B = build(Tg, 0); G = B['G']; fc = faces_count(G); n = G.number_of_nodes(); nb = G.number_of_edges()
     aut, aut_rev = flag_automorphisms(G)
     ok_ = (tri_ok and len(keys) == nshapes and rot == mir == nshapes and all(q[6] == 1 for q in keys) and set(dict(G.degree()).values()) == {3}
-           and n == 20 * Tn and 2 * nb == 3 * n and fc == {5: 12, 6: 10 * Tn - 10} and aut == 60 and aut_rev == 0)
+           and n == 20 * Tn and 2 * nb == 3 * n and fc == {5: 12, 6: 10 * Tn - 10} and (aut, aut_rev) == expect)
     LOG.append(f'GP({h},{k}) set: hull is the geodesic triangulation: {tri_ok}; {n} heptahedra, {rot} shapes up to rotation, {mir} up to mirror, '
                f'all one hand: {all(q[6] == 1 for q in keys)}; shape counts {[ncls[i] for i in range(len(keys))]}; body {nb} bonds (3n/2 = {3 * n // 2}), degree 3, '
                f'faces {fc}; automorphisms {aut} keeping and {aut_rev} reversing orientation: {"ok" if ok_ else "FAIL"}')
     assert ok_
-    scB.append(scene(skin_scene(B, col, DIR_C, None, 0.0042 if n < 200 else 0.0036, 0), DIR_C))
+    s0 = scene(skin_scene(B, col, DIR_C, None, 0.0042 if n < 200 else 0.0036, 0), DIR_C); scB.append(s0)
     s = scene(skin_scene(B, col, DIR_C, SHRINK, 0.0040 if n < 200 else 0.0034, 0.0050 if n < 200 else 0.0042), DIR_C); scB.append(s)
+    PX_LOG.append(f'({h},{k}) set panel: pentagon ring centre {pent_ring_px(B, DIR_C, s0["E"]):.2f} px; network panel {pent_ring_px(B, DIR_C, s["E"]):.2f} px')
     cp, cc, r = cage_part(B, Pg, np.eye(3), col, 0.0040 if n < 200 else 0.0034, F5I); assert cc == fc and cage_fits(cp, s['E'], DIR_C)
-    scB.append(scene(cp, DIR_C, s['E']))
+    scB.append(scene(cp, DIR_C, s['E'])); PX_LOG.append(f'({h},{k}) cage panel: pentagon centre {pent_face_px(cp, DIR_C, s["E"]):.2f} px')
     LOG.append(f'   GP({h},{k}) beside it (polar of the same triangulation): faces {cc}, mean radius {r:.4f}')
     return [n, nb, [ncls[i] for i in range(len(keys))], fc[6], aut]
+INFO['B']['C20'] = chiral_row(2, 0, ROSEG, 2, expect=(60, 60))
 INFO['B']['C'] = chiral_row(2, 1, SLATE, 3)
 INFO['B']['C31'] = chiral_row(3, 1, TAUPE, 5)
 INFO['B']['C32'] = chiral_row(3, 2, SAGE, 7)
@@ -285,5 +304,6 @@ LOG.append(f'cube body: 24 pieces, {G.number_of_edges()} bonds, faces {fc}')
 scS.append(scene(skin_scene(Bc, GREEN, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K))
 LOG.append('bottom row: camera down the 4-fold axis z, tilted 6 deg (direction (0, sin 6, cos 6)), up y, the same for all three panels; each framed by its own extent')
 write(os.path.join(OUT, 'swap.html'), scS)
+LOG.append('pentagon centred (camera exactly along a five-fold axis, up y; offsets of the pentagon centre from the 1600 px panel centre): ' + '; '.join(PX_LOG))
 json.dump(INFO, open(os.path.join(OUT, 'info.json'), 'w'), indent=0)
 open(os.path.join(H, 'goldberg_scenes.log'), 'w').write('\n'.join(LOG) + '\nFINAL ok\n'); print('\n'.join(LOG)); print('FINAL ok')

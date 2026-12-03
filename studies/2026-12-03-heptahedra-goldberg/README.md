@@ -56,20 +56,22 @@ Every statement in the four figures and captions, and the check behind it (all a
    12 pentagons + 20, 110, 260 hexagons; GP(1,1), GP(2,2), GP(3,3): node/edge/face counts asserted; identification with GP: skin_cages.py.
 2. Every drawn bond passes through exactly one positive-area contact, pentagon on pentagon (clipped): asserted for every bond of every
    panel (build()); that these are all the pentagon contacts: geom_check.py (skins 0, 1 of D and I) and, for the octahedron, all pairs here.
-3. Pieces drawn shrunk about their centres (factor 0.42); near half = centres on the viewer's side of the plane through O, for skins of
-   more than 50 pieces (octahedron and cube bodies drawn whole); the first panel of each Figure 8/9 row shows the set whole, unshrunk.
+3. Network panels: pieces drawn shrunk about their centres (factor 0.42), every piece and every bond drawn (DICTO 3 Dec: whole
+   panels); the first panel of each Figure 8/9 row shows the set whole, unshrunk. Camera per row (per column in Figure 7) exactly along
+   one five-fold axis, up y: the pentagon on that axis projects to the panel centre in every panel (computed offsets 0.00 px, logged).
 4. Goldberg polyhedra drawn as the polar of the geodesic triangulation: faces flat (asserted x . p = 1); face counts equal to the bond
    network's (asserted); 12 pentagons on the same five-fold axes as the skin's (asserted); scaled to the mean radius of the piece centres
    (logged: 1.1909, 2.1135, 3.0985; C80 2.2135; C140 0.7728); drawn in the same view and fitting the pieces panel's frame (asserted).
-   They are not drawn on the piece centres (the captions say orientation and scale only).
+   They are not drawn on the piece centres (the captions say orientation and scale only). Every corner marked by a dot in the row
+   colour; N corners = N heptahedra asserted for every cage panel (60, 240, 540; 80, 140; 260, 380).
 5. Pentagons coloured like the pieces: every pentagon of the bond network is ringed by five full pieces, no window piece (asserted,
    ring_check, for every skin with a polyhedron panel); every piece of a row has the row colour, window pieces the same hue paler.
-6. Icosahedron build (Figure 8, row 1): skin 1, 80 heptahedra = 60 pieces + 20 window pieces, 120 bonds, 12 + 30 faces = GP(2,0)
-   (asserted; skin_cages.py); the body (20 pieces, 30 bonds, C20 = GP(1,0)) is checked but no longer drawn.
+6. Icosahedron build: skins 0 and 1 checked (C20, C80) but not drawn; Figure 8 row 1 is the geodesic (2,0) set (item 7).
 7. Chiral sets (Figures 8, 9), all asserted in goldberg_scenes.py (chiral_row): hull = the geodesic triangulation (10T + 2 corners, 20T
    triangles, 12 of degree 5); shapes up to rotation = up to mirror, every triangle counterclockwise (one hand); 3 bonds at every
    piece, bonds = 3n/2; 12 pentagons + 10T - 10 hexagons; automorphisms of the plane network counted on its embedding (flag method,
-   controls: cube 24 + 24, dodecahedron 60 + 60): (2,1) 140 heptahedra, 3 shapes 20+60+60, 210 bonds, 12 + 60 faces, 60 + 0;
+   controls: cube 24 + 24, dodecahedron 60 + 60): (2,0) 80 heptahedra, 2 shapes 20+60 (each its own mirror image), 120 bonds,
+   12 + 30 faces, 60 + 60 (achiral); (2,1) 140 heptahedra, 3 shapes 20+60+60, 210 bonds, 12 + 60 faces, 60 + 0;
    (3,1) 260, 5 shapes 20+4x60, 390 bonds, 12 + 120 faces, 60 + 0; (3,2) 380, 7 shapes 20+6x60, 570 bonds, 12 + 180 faces, 60 + 0
    (rotations only). Each Goldberg polyhedron = polar of the same triangulation (mean piece-centre radius 0.7728, 0.7852, 0.7899).
 8. Octahedron build: 8 heptahedra, 7 faces each (half-cubes), hull corners = the 24 vertices of the truncated octahedron (permutations of
