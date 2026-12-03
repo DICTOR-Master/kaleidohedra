@@ -1,28 +1,10 @@
-dodecahedron face-centre directions = icosa() vertices with x, y swapped (clean GP(n,n) drawn in the same orientation)
-D skin 0: 60 pieces (60 + 0 window), 90 bonds, faces {5: 12, 6: 20} -> GP(1,1); triangulation corners 32 {'D': 12, 'I2': 20}; pieces by family {'D': 60} rings in colour {'D': '12/12 rings whole', 'I2': '0/20 rings whole'}
-   skin 0 panel: drawn 30 of 60 pieces {'D': 30}, 40 bonds
-   GP(1,1) panel: 32 faces by corner family {'D': 12, 'I2': 20}; drawn {'D': 12, 'muted I2': 20} (= the corner families of the skin's triangulation)
-D skin 1: 240 pieces (180 + 60 window), 360 bonds, faces {5: 12, 6: 110} -> GP(2,2); triangulation corners 122 {'D': 12, 'I2': 20, 'RT2': 30, 'X': 60}; pieces by family {'D': 60, 'I2': 120, 'RT2': 60} rings in colour {'D': '12/12 rings whole', 'I2': '20/20 rings whole', 'RT2': '0/30 rings whole', 'X': '0/60 rings whole'}
-   skin 1 panel: drawn 120 of 240 pieces {'D': 30, 'I2': 60, 'RT2': 30}, 169 bonds
-   GP(2,2) panel: 122 faces by corner family {'D': 12, 'I2': 20, 'RT2': 30, 'X': 60}; drawn {'RT2': 30, 'I2': 20, 'muted X': 60, 'D': 12} (= the corner families of the skin's triangulation)
-D skin 2: 540 pieces (360 + 180 window), 810 bonds, faces {5: 12, 6: 260} -> GP(3,3); triangulation corners 272 {'D': 12, 'I2': 20, 'X': 240}; pieces by family {'D': 60, 'I2': 120, 'X': 360} rings in colour {'D': '12/12 rings whole', 'I2': '20/20 rings whole', 'X': '60/240 rings whole'}
-   skin 2 panel: drawn 270 of 540 pieces {'D': 30, 'I2': 60, 'X': 180}, 389 bonds
-   GP(3,3) panel: 272 faces by corner family {'D': 12, 'I2': 20, 'X': 240}; drawn {'X': 240, 'I2': 20, 'D': 12} (= the corner families of the skin's triangulation)
-I skin 0: 20 pieces, 30 bonds, faces {5: 12} -> GP(1,0); corners {'D': 12}; pieces {'D': 20} rings in colour {'D': '12/12 rings whole'}
-   I skin 0 panel: drawn 20 of 20 pieces {'D': 20}, 30 bonds
-I skin 1: 80 pieces, 120 bonds, faces {5: 12, 6: 30} -> GP(2,0); corners {'D': 12, 'RT2': 30}; pieces {'D': 60, 'RT2': 20} rings in colour {'D': '12/12 rings whole', 'RT2': '0/30 rings whole'}
-   I skin 1 panel: drawn 40 of 80 pieces {'D': 30, 'RT2': 10}, 55 bonds
-   GP(2,0) panel: 42 faces by corner family {'D': 12, 'RT2': 30}; drawn {'RT2': 30, 'D': 12} (= the corner families of the skin's triangulation)
-GP(2,1) set: 140 heptahedra, shapes {0: 20, 1: 60, 2: 60}, one hand; body 210 bonds, faces {5: 12, 6: 60}; corners {'D': 12, 'X': 60}; pieces {'D': 60, 'X': 80} rings in colour {'D': '12/12 rings whole', 'X': '0/60 rings whole'}; by (shape, family) {(0, 'X'): 20, (1, 'X'): 60, (2, 'D'): 60}
-   (2,1) set panel: drawn 140 of 140 pieces {'D': 60, 'X': 80}
-   (2,1) network panel: drawn 70 of 140 pieces {'D': 30, 'X': 40}, 97 bonds
-   GP(2,1) panel: 72 faces by corner family {'D': 12, 'X': 60}; drawn {'D': 12, 'X': 60} (= the corner families of the skin's triangulation)
-octahedron body: 8 heptahedra (7 faces each, half-cubes), hull corners = the 24 vertices of TO: True; piece volumes add to 32.000000 = TO volume 32.000000
-octahedron body network: 8 pieces, 12 bonds, degree 3; pentagon contacts of the real pieces = model bonds: True (12); other contacts of positive area: {}; isomorphic to the cube graph: True; corners {'C': 6}; pieces {'C': 8} rings in colour {'C': '6/6 rings whole'}
-   octahedron body panel: drawn 8 of 8 pieces {'C': 8}
-   octahedron network panel: drawn 8 of 8 pieces {'C': 8}, 12 bonds
-cube body: 24 pieces, 36 bonds, faces {4: 6, 6: 8}; corners {'C': 6, 'O': 8}; pieces {'C': 24} rings in colour {'C': '6/6 rings whole', 'O': '0/8 rings whole'}
-   cube network panel: drawn 24 of 24 pieces {'C': 24}, 36 bonds
-legend A: [['#8a5cc4', 'dodecahedron (12)'], ['#93b0e4', 'icosahedron (20)'], ['#c1c7ce', 'rhombic triacontahedron (30)'], ['#b3a489', 'other (240)'], ['#66635d', 'on no piece']]; muted: ['icosahedron (20)', 'other (60)']
-legend B: [['#8a5cc4', 'dodecahedron (12)'], ['#488e48', 'cube (6)'], ['#c1c7ce', 'rhombic triacontahedron (30)'], ['#b3a489', 'other (60)']]
+D skin 0: 60 pieces (60 + 0 window), 90 bonds, faces {5: 12, 6: 20} -> GP(1,1); pentagons ringed by full pieces; GP(1,1) beside it: faces {5: 12, 6: 20}, pentagons on the same five-fold axes, corners at the mean piece-centre radius 1.1909
+D skin 1: 240 pieces (180 + 60 window), 360 bonds, faces {5: 12, 6: 110} -> GP(2,2); pentagons ringed by full pieces; GP(2,2) beside it: faces {5: 12, 6: 110}, pentagons on the same five-fold axes, corners at the mean piece-centre radius 2.1135
+D skin 2: 540 pieces (360 + 180 window), 810 bonds, faces {5: 12, 6: 260} -> GP(3,3); pentagons ringed by full pieces; GP(3,3) beside it: faces {5: 12, 6: 260}, pentagons on the same five-fold axes, corners at the mean piece-centre radius 3.0985
+I skin 0: 20 pieces, 30 bonds, faces {5: 12} -> GP(1,0)
+I skin 1: 80 pieces, 120 bonds, faces {5: 12, 6: 30} -> GP(2,0)
+GP(2,0) beside skin 1: faces {5: 12, 6: 30}, pentagons on the same axes, mean radius 2.2135; skin 1 pentagons ringed by full pieces
+GP(2,1) set: 140 heptahedra, shapes {0: 20, 1: 60, 2: 60}, one hand; body 210 bonds, faces {5: 12, 6: 60}; GP(2,1) beside it (polar of the same triangulation): faces {5: 12, 6: 60}, mean radius 0.7728
+octahedron body: 8 half-cubes, hull corners = the 24 vertices of the truncated octahedron: True; volumes 32.000000 = 32.000000; network: 12 bonds = every pentagon contact (12), other contacts {}, isomorphic to the cube graph: True
+cube body: 24 pieces, 36 bonds, faces {4: 6, 6: 8}
 FINAL ok

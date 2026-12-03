@@ -44,3 +44,32 @@ Shapes = classes of piece up to rotation (the same up to mirror: each chiral set
 Permutahedron (DICTO: "a kind of permutahedron connection again"): the cube build's body network (24 pieces: centre, face centre,
 edge) is the truncated octahedron = the permutahedron of order 4 (isomorphic to the graph of the permutations of (1,2,3,4)); its
 skins are the octahedral cages with 6 squares and 44, 104 hexagons (96, 216 pieces).
+
+## Renders for #126 v2 Figures 7 and 8 (renders/, FINAL ok in renders/scripts/goldberg_scenes.log)
+Pipeline: `goldberg_scenes.py` (scenes; geometry from skin_cages.py, geom_check.py, chiral_sets.py, executed from their files) ->
+`shots.mjs` (1600 px) -> `goldberg_compose.py` (cards; numbers read from html/info.json). render3d.py, shots.mjs copied unchanged from
+the Amber-Ammann study. Colours (DICTO 3 Dec, "make them make sense simply overall"): each build in its solid's app colour (dodecahedron
+violet, icosahedron blue, octahedron yellow, cube green; the (2,1) set slate), window pieces paler, bonds one light neutral; each Goldberg
+polyhedron's 12 pentagons in the colour of its pieces, hexagons light grey.
+Every statement in the two figures and captions, and the check behind it (all asserts in goldberg_scenes.py unless named):
+1. Skins 0, 1, 2 of the dodecahedron build: 60 (60 + 0 window), 240 (180 + 60), 540 (360 + 180) pieces; 90, 360, 810 bonds; faces
+   12 pentagons + 20, 110, 260 hexagons; GP(1,1), GP(2,2), GP(3,3): node/edge/face counts asserted; identification with GP: skin_cages.py.
+2. Every drawn bond passes through exactly one positive-area contact, pentagon on pentagon (clipped): asserted for every bond of every
+   panel (build()); that these are all the pentagon contacts: geom_check.py (skins 0, 1 of D and I) and, for the octahedron, all pairs here.
+3. Pieces drawn shrunk about their centres (factor 0.42); near half = centres on the viewer's side of the plane through O, for skins of
+   more than 50 pieces (C20 body, octahedron and cube bodies drawn whole).
+4. Goldberg polyhedra drawn as the polar of the geodesic triangulation: faces flat (asserted x . p = 1); face counts equal to the bond
+   network's (asserted); 12 pentagons on the same five-fold axes as the skin's (asserted); scaled to the mean radius of the piece centres
+   (logged: 1.1909, 2.1135, 3.0985; C80 2.2135; C140 0.7728); drawn in the same view and fitting the pieces panel's frame (asserted).
+   They are not drawn on the piece centres (the captions say orientation and scale only).
+5. Pentagons coloured like the pieces: every pentagon of the bond network is ringed by five full pieces, no window piece (asserted,
+   ring_check, for every skin with a polyhedron panel); every piece of a row has the row colour, window pieces the same hue paler.
+6. Icosahedron build: body 20 pieces, 30 bonds, 12 pentagons = C20 = GP(1,0); skin 1: 60 + 20 window pieces, 120 bonds, 12 + 30 faces =
+   GP(2,0) (asserted; skin_cages.py).
+7. (2,1) set: hull = the geodesic triangulation (chiral_sets.py); 140 heptahedra, 3 shapes 20 + 60 + 60, one hand (asserted: shape
+   classes, every triangle counterclockwise); body 210 bonds, 12 + 60 faces = GP(2,1) (asserted; 60 symmetries: chiral_sets.py).
+8. Octahedron build: 8 heptahedra, 7 faces each (half-cubes), hull corners = the 24 vertices of the truncated octahedron (permutations of
+   (0, ±1, ±2)), volumes add to 32 = its volume (asserted); bond network 8 pieces, 12 bonds, degree 3, = every pentagon contact of the
+   real pieces (all pairs clipped, no other contact of positive area), isomorphic to the cube graph (asserted).
+9. Cube build: 24 pieces, 36 bonds, faces 6 squares + 8 hexagons (asserted); isomorphic to the permutahedron of order 4 = truncated
+   octahedron: chiral_sets.py.
