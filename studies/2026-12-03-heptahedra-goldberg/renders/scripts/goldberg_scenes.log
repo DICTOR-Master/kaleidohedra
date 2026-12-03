@@ -1,25 +1,28 @@
 dodecahedron face-centre directions = icosa() vertices with x, y swapped (clean GP(n,n) drawn in the same orientation)
-D skin 0: 60 pieces (60 pieces + 0 window pieces), 90 bonds, each through one pentagon-on-pentagon contact (clipped); faces {5: 12, 6: 20} -> GP(1,1)
-   drawn: 30 of 60 pieces, 40 bonds, of them 30 round a 5-ring; 5-ring bonds in all 60
-D skin 1: 240 pieces (180 pieces + 60 window pieces), 360 bonds, each through one pentagon-on-pentagon contact (clipped); faces {5: 12, 6: 110} -> GP(2,2)
-   drawn: 120 of 240 pieces, 169 bonds, of them 30 round a 5-ring; 5-ring bonds in all 60
-D skin 2: 540 pieces (360 pieces + 180 window pieces), 810 bonds, each through one pentagon-on-pentagon contact (clipped); faces {5: 12, 6: 260} -> GP(3,3)
-   drawn: 270 of 540 pieces, 389 bonds, of them 30 round a 5-ring; 5-ring bonds in all 60
-clean GP(1,1): 60 vertices, faces {5: 12, 6: 20}; its 12 pentagons centred on the dodecahedron face centres
-clean GP(2,2): 240 vertices, faces {5: 12, 6: 110}; its 12 pentagons centred on the dodecahedron face centres
-clean GP(3,3): 540 vertices, faces {5: 12, 6: 260}; its 12 pentagons centred on the dodecahedron face centres
-I skin 0: 20 pieces, 30 bonds, faces {5: 12} -> GP(1,0)
-   drawn: 20 of 20 pieces, 30 bonds, of them 30 round a 5-ring; 5-ring bonds in all 30
-I skin 1: 80 pieces, 120 bonds, faces {5: 12, 6: 30} -> GP(2,0)
-   drawn: 40 of 80 pieces, 55 bonds, of them 30 round a 5-ring; 5-ring bonds in all 60
-clean GP(2,0): 80 vertices, faces {5: 12, 6: 30}; pentagons on the icosahedron corners
-GP(2,1) set: 140 heptahedra, shapes (by triangle, largest perimeter first) {0: 20, 1: 60, 2: 60}, all one hand; body 210 bonds, faces {5: 12, 6: 60}
-   drawn: 70 of 140 pieces, 97 bonds, of them 30 round a 5-ring; 5-ring bonds in all 60
-clean GP(2,1) from the same triangulation: 140 vertices, faces {5: 12, 6: 60}
-cube body: 24 pieces, 36 bonds, faces {4: 6, 6: 8}
-   drawn: 24 of 24 pieces, 36 bonds, of them 24 round a 4-ring; 4-ring bonds in all 24
-truncated octahedron (permutations of (0, ±1, ±2), the permutahedron of order 4): 24 vertices, faces {4: 6, 6: 8}
-octahedron body: 8 heptahedra (7 faces each, half-cubes), hull corners = the 24 vertices of TO: True; piece volumes add to 32.000000 = TO volume 32.000000 (no gap, no overlap)
-octahedron body network: 8 pieces, 12 bonds, degrees [3]; pentagon-pentagon contacts of the real pieces = model bonds: True (12); other contacts of positive area: {}; isomorphic to the cube graph: True
-   drawn: 8 of 8 pieces, 12 bonds, of them 12 round a 4-ring; 4-ring bonds in all 12
+D skin 0: 60 pieces (60 + 0 window), 90 bonds, faces {5: 12, 6: 20} -> GP(1,1); triangulation corners 32 {'D': 12, 'I2': 20}; pieces by family {'D': 60} (ties broken by priority: 0)
+   skin 0 panel: drawn 30 of 60 pieces {'D': 30}, 40 bonds
+   GP(1,1) panel: 32 faces by corner family {'D': 12, 'I2': 20}; drawn {'D': 12, 'muted I2': 20} (= the corner families of the skin's triangulation)
+D skin 1: 240 pieces (180 + 60 window), 360 bonds, faces {5: 12, 6: 110} -> GP(2,2); triangulation corners 122 {'D': 12, 'I2': 20, 'RT2': 30, 'X': 60}; pieces by family {'D': 60, 'RT2': 60, 'X': 120} (ties broken by priority: 0)
+   skin 1 panel: drawn 120 of 240 pieces {'D': 30, 'RT2': 30, 'X': 60}, 169 bonds
+   GP(2,2) panel: 122 faces by corner family {'D': 12, 'I2': 20, 'RT2': 30, 'X': 60}; drawn {'RT2': 30, 'muted I2': 20, 'X': 60, 'D': 12} (= the corner families of the skin's triangulation)
+D skin 2: 540 pieces (360 + 180 window), 810 bonds, faces {5: 12, 6: 260} -> GP(3,3); triangulation corners 272 {'D': 12, 'I2': 20, 'X': 240}; pieces by family {'D': 60, 'X': 480} (ties broken by priority: 0)
+   skin 2 panel: drawn 270 of 540 pieces {'D': 30, 'X': 240}, 389 bonds
+   GP(3,3) panel: 272 faces by corner family {'D': 12, 'I2': 20, 'X': 240}; drawn {'X': 240, 'muted I2': 20, 'D': 12} (= the corner families of the skin's triangulation)
+I skin 0: 20 pieces, 30 bonds, faces {5: 12} -> GP(1,0); corners {'D': 12}; pieces {'D': 20} (ties 20)
+   I skin 0 panel: drawn 20 of 20 pieces {'D': 20}, 30 bonds
+I skin 1: 80 pieces, 120 bonds, faces {5: 12, 6: 30} -> GP(2,0); corners {'D': 12, 'RT2': 30}; pieces {'D': 60, 'RT2': 20} (ties 20)
+   I skin 1 panel: drawn 40 of 80 pieces {'D': 30, 'RT2': 10}, 55 bonds
+   GP(2,0) panel: 42 faces by corner family {'D': 12, 'RT2': 30}; drawn {'RT2': 30, 'D': 12} (= the corner families of the skin's triangulation)
+GP(2,1) set: 140 heptahedra, shapes {0: 20, 1: 60, 2: 60}, one hand; body 210 bonds, faces {5: 12, 6: 60}; corners {'D': 12, 'X': 60}; pieces {'D': 60, 'X': 80} (ties 20); by (shape, family) {(0, 'X'): 20, (1, 'X'): 60, (2, 'D'): 60}
+   (2,1) set panel: drawn 140 of 140 pieces {'D': 60, 'X': 80}
+   (2,1) network panel: drawn 70 of 140 pieces {'D': 30, 'X': 40}, 97 bonds
+   GP(2,1) panel: 72 faces by corner family {'D': 12, 'X': 60}; drawn {'D': 12, 'X': 60} (= the corner families of the skin's triangulation)
+octahedron body: 8 heptahedra (7 faces each, half-cubes), hull corners = the 24 vertices of TO: True; piece volumes add to 32.000000 = TO volume 32.000000
+octahedron body network: 8 pieces, 12 bonds, degree 3; pentagon contacts of the real pieces = model bonds: True (12); other contacts of positive area: {}; isomorphic to the cube graph: True; corners {'C': 6}; pieces {'C': 8}
+   octahedron body panel: drawn 8 of 8 pieces {'C': 8}
+   octahedron network panel: drawn 8 of 8 pieces {'C': 8}, 12 bonds
+cube body: 24 pieces, 36 bonds, faces {4: 6, 6: 8}; corners {'C': 6, 'O': 8}; pieces {'C': 24} (ties 0)
+   cube network panel: drawn 24 of 24 pieces {'C': 24}, 36 bonds
+legend A: [['#8a5cc4', 'dodecahedron planes (12)'], ['#c1c7ce', 'rhombic triacontahedron planes (30)'], ['#b3a489', 'other planes (60, 240)'], ['#66635d', 'on no piece']]; muted: ['icosahedron planes (20)']
+legend B: [['#8a5cc4', 'dodecahedron planes (12)'], ['#488e48', 'cube planes (6)'], ['#c1c7ce', 'rhombic triacontahedron planes (30)'], ['#b3a489', 'other planes (60)']]
 FINAL ok

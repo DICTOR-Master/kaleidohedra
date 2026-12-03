@@ -13,11 +13,8 @@ exec(src[:src.index("def figure(")].replace("H = os.path.dirname(os.path.abspath
 s = lambda sc, i: os.path.join(R, sc, f'p{i}.png')
 I = json.load(open(os.path.join(BASE, 'html', 'info.json')))
 hexrgb = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
-VIOLET, BLUE, GREEN, YELLOW = hexrgb('#8a5cc4'), hexrgb('#3a70cd'), hexrgb('#488e48'), hexrgb('#e8c852')
-WINDOW, BOND = hexrgb('#c4c7c9'), hexrgb('#f2ece0')
-D_PENT, D_HEX, I_PENT, I_HEX = hexrgb('#b192e0'), hexrgb('#6c5a8a'), hexrgb('#86aee8'), hexrgb('#566f93')   # row tints, as in goldberg_scenes.py
-C_PENT, C_HEX, Y_BOND, G_RING = hexrgb('#9fc2b4'), hexrgb('#6f8296'), hexrgb('#f7e9a6'), hexrgb('#a6dca6')
-SHAPES = [hexrgb(c) for c in ('#c99e95', '#7f93a8', '#8aa39a')]
+LEG_A = [[(hexrgb(c), t) for c, t in I['legendA']]]                   # plane families (the #124 colours), from goldberg_scenes.py
+LEG_B = [[(hexrgb(c), t) for c, t in I['legendB']]]
 
 
 def card(name, title, sub, rows, legend_rows, cell, width, gap=40):
@@ -39,7 +36,7 @@ def card(name, title, sub, rows, legend_rows, cell, width, gap=40):
     for leg in legend_rows:
         x = 80 * K; fo = f(27 * K)
         for col, txt in leg: x = swatch(d, x, y, col, txt, fo)
-        assert x < W, f'legend line too long: {leg}'
+        assert x - 44 * K <= W - 80 * K, f'legend line too long: {leg} {x} {W}'
         y += 52 * K
     d.text((W - 80 * K - d.textlength(MARK, font=f(24 * K)), Hh - 56 * K), MARK, font=f(24 * K), fill=MUTE)
     im = im.resize((width, round(Hh * width / W)), Image.LANCZOS)
@@ -54,10 +51,9 @@ for d in (0, 1, 2):
     sk.append((s('skinsD', d), f'skin {d} — {gp[d]}', f'{nu} pieces' + (f' + {nw} window pieces' if nw else '') + f' · {nb} bonds'))
 cl = [(s('skinsD', 3 + d), gp[d], f'12 pentagons · {A[d][4]} hexagons') for d in (0, 1, 2)]
 card('goldberg-skins.png', 'Skins of the dodecahedron build are Goldberg cages',
-     'Top: one skin each, pieces shrunk about their centres (near half shown), a bond through every pentagon contact · bottom: the Goldberg polyhedron, same view',
+     'Every piece and cage face in the colour of the plane family of its corner of the triangulation · top: skins, pieces shrunk, near half · bottom: the cages',
      [sk, cl],
-     [[(VIOLET, 'piece (dodecahedron)'), (WINDOW, 'window piece'), (BOND, 'bond')],
-      [(D_PENT, 'pentagon, and the bonds round it'), (D_HEX, 'hexagon')]], cell=560, width=2000)
+     LEG_A, cell=560, width=2000)
 
 B = I['B']; n0, b0 = B['I0']; n1, b1 = B['I1']; nc, bc, sh = B['C']; no, bo = B['O']
 card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
@@ -71,7 +67,5 @@ card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
       [(s('every', 6), 'octahedron build: the body', '8 half-cubes = the truncated octahedron'),
        (s('every', 7), 'octahedron build: its bond network', f'{no} pieces · {bo} bonds = the cube'),
        (s('every', 8), 'cube build: its bond network', '24 pieces · 36 bonds = the truncated octahedron')]],
-     [[(BLUE, 'piece (icosahedron)'), (I_PENT, 'pentagon, its bonds'), (I_HEX, 'hexagon'), (WINDOW, 'window piece'), (BOND, 'bond')],
-      [(SHAPES[0], 'shape A'), (SHAPES[1], 'shape B'), (SHAPES[2], 'shape C'), (C_PENT, 'pentagon, its bonds'), (C_HEX, 'hexagon')],
-      [(YELLOW, 'piece (octahedron)'), (Y_BOND, 'its bonds'), (GREEN, 'piece (cube)'), (G_RING, 'bonds round a square')]],
+     LEG_B,
      cell=560, width=1740, gap=90)
