@@ -47,4 +47,8 @@ Rotatable render: data/stars.json (export_stars.py). All checks exact unless mar
   translations in the module of the star's vertices, every period lattice by Hermite normal form. Controls: RD lattice tiling found
   at N = 1 (positive); cuboctahedron none at N = 1 (217 lattices) and N = 2 (1085 lattices) (negative).
   N = 1 (one copy per period, all 4550 period lattices, complete): NO lattice tiling, for the c star and for the h star.
-  N = 2: running (3 h cap).
+  N = 2 (two copies per period, all 20150 period lattices of index 72, complete): NO tiling, for the c star and for the h star
+  (about 2.9 h each). The h job's own "FINAL FAIL" line only reflects that the RD control was run in the c job, not in the h job
+  (logs/star_tile_c.out, logs/star_tile_h.out).
+  So in this scope neither star fills space alone with one or two copies per period. Not a proof that no tiling exists (larger
+  periods, other orientations and non-module translations are outside the scope).

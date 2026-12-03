@@ -1,0 +1,6 @@
+== h: 2 orientation(s), 48 convex part(s), module basis [[12, 0, 0], [4, 4, 0], [0, 0, 1]], 6*vol in module units 216
+   overlap sets: sizes [345, 297, 297, 345] (14 s)
+   N=1: index 36, period lattices tried 4550, not reached 0: none (UNSAT for every lattice tried) (16 s)
+   N=2: index 72, period lattices tried 20150, not reached 0: none (UNSAT for every lattice tried) (10299 s)
+CONTROL positive RD lattice tiling at N=1: False; NEGATIVE cuboctahedron no tiling at N<=2: True
+FINAL FAIL
