@@ -134,7 +134,7 @@ theorem rotZ_back (Ms e : Z3) (h : ex3 (back3M Ms e)) :
 
 /-! ## The offset tables are the piece's geometry
 
-Scaled by 6, the regular DICTO Heptahedron `H0` is the tetrahedron `O = 0, X₁ = (3,3,0), X₂ = (3,0,3), X₃ = (0,3,3)` cut at three
+Scaled by 6, the regular heptahedron (Conway and Torquato) `H0` is the tetrahedron `O = 0, X₁ = (3,3,0), X₂ = (3,0,3), X₃ = (0,3,3)` cut at three
 corners; its core centre is `(9,9,9)` (the tetrahedron's centroid `(3/2,3/2,3/2)`). `Y i = 6 Xᵢ / 3`. -/
 
 def Y1 : Z3 := (6, 6, 0)

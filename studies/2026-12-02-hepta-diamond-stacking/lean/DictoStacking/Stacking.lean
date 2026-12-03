@@ -7,7 +7,7 @@ public import Mathlib
 /-!
 # The DICTO Heptahedra in every diamond stacking: the layers and the turned tilings (paper #127, draft)
 
-The regular DICTO Heptahedron `H0` (the tetrahedron `(0,0,0), (3,3,0), (3,0,3), (0,3,3)` with three corners cut a third of the
+The regular heptahedron `H0` (the tetrahedron `(0,0,0), (3,3,0), (3,0,3), (0,3,3)` with three corners cut a third of the
 way along the edges; Conway and Torquato's piece) tiles space with its point reflection `HI0` by the lattice `fcc` (paper #126,
 Theorem 1; the definitions and the proofs of `cover` and `disjoint` are those of #126's module `Regular`).
 
@@ -34,7 +34,7 @@ def f2 (p : P) : ℝ := p.1 - p.2.1 - p.2.2
 def f3 (p : P) : ℝ := -p.1 + p.2.1 - p.2.2
 def f4 (p : P) : ℝ := -p.1 - p.2.1 + p.2.2
 
-/-- The regular DICTO Heptahedron: seven half-spaces (3 triangles, 3 pentagons, 1 hexagon). -/
+/-- The regular heptahedron (Conway and Torquato): seven half-spaces (3 triangles, 3 pentagons, 1 hexagon). -/
 def H0 : Set P := {p | f1 p ≤ 6 ∧ f2 p ≤ 0 ∧ f3 p ≤ 0 ∧ f4 p ≤ 0 ∧ -f2 p ≤ 4 ∧ -f3 p ≤ 4 ∧ -f4 p ≤ 4}
 /-- Its point reflection through `(2, 2, 2)`. -/
 def HI0 : Set P := {p | -f1 p ≤ -6 ∧ f2 p ≤ 0 ∧ f3 p ≤ 0 ∧ f4 p ≤ 0 ∧ -f2 p ≤ 4 ∧ -f3 p ≤ 4 ∧ -f4 p ≤ 4}

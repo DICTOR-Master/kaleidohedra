@@ -7,7 +7,7 @@ public import Mathlib
 /-!
 # Bonds at one layer plane, cubic and hexagonal (paper #127, Theorem 2 (b): the local check of the bonds)
 
-Coordinates scaled by 6, so that every core of the regular tiling of the DICTO Heptahedron and of the tiling turned at the plane
+Coordinates scaled by 6, so that every core of the regular tiling of the regular heptahedron and of the tiling turned at the plane
 `s = 0` is an integer point (`s = x - y - z`). The regular cores are the H cores `(9,9,9) + 6l` and the HI cores `(15,15,15) + 6l`,
 `l` in the lattice of even vectors with coordinate sum divisible by 4 (`isH`, `isHI`). The turned tiling keeps the cores with `s < 0`
 and turns those with `s > 0` by 60° about the line through `M = (12,6,6)` along `(1,-1,-1)`, the bond from `(9,9,9)` to `(15,3,3)`.
