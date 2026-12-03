@@ -1,17 +1,26 @@
+graphene (honeycomb patch, centre atom 30 bonds from the edge): closed walks 1-12 [0, 3, 0, 15, 0, 93, 0, 639, 0, 4653, 0, 35169]; equal to [0, 3, 0, 15, 0, 93, 0, 639, 0, 4653, 0, 35169]: True
 D skin 0: 60 pieces, 1 different closed-walk profiles (lengths 1-12); sizes [60]
    first length at which pieces differ: None; pieces vs windows share a profile: False
+   pieces with the closed walks of graphene (1-12): 0; largest profile (60 pieces) is graphene's: False
 D skin 1: 240 pieces, 3 different closed-walk profiles (lengths 1-12); sizes [120, 60, 60]
    first length at which pieces differ: 5; pieces vs windows share a profile: False
+   pieces with the closed walks of graphene (1-12): 0; largest profile (120 pieces) is graphene's: False
 D skin 2: 540 pieces, 5 different closed-walk profiles (lengths 1-12); sizes [180, 120, 120, 60, 60]
    first length at which pieces differ: 5; pieces vs windows share a profile: False
+   pieces with the closed walks of graphene (1-12): 180; bonds from the nearest pentagon: 4 to 4; others: at most 3; largest profile (180 pieces) is graphene's: True
 D skin 3: 960 pieces, 5 different closed-walk profiles (lengths 1-12); sizes [600, 120, 120, 60, 60]
    first length at which pieces differ: 5; pieces vs windows share a profile: True
+   pieces with the closed walks of graphene (1-12): 600; bonds from the nearest pentagon: 4 to 6; others: at most 3; largest profile (600 pieces) is graphene's: True
 I skin 0: 20 pieces, 1 different closed-walk profiles (lengths 1-12); sizes [20]
    first length at which pieces differ: None; pieces vs windows share a profile: False
+   pieces with the closed walks of graphene (1-12): 0; largest profile (20 pieces) is graphene's: False
 I skin 1: 80 pieces, 2 different closed-walk profiles (lengths 1-12); sizes [60, 20]
    first length at which pieces differ: 5; pieces vs windows share a profile: False
+   pieces with the closed walks of graphene (1-12): 0; largest profile (60 pieces) is graphene's: False
 I skin 2: 180 pieces, 3 different closed-walk profiles (lengths 1-12); sizes [60, 60, 60]
    first length at which pieces differ: 5; pieces vs windows share a profile: False
+   pieces with the closed walks of graphene (1-12): 0; largest profile (60 pieces) is graphene's: False
 I skin 3: 320 pieces, 5 different closed-walk profiles (lengths 1-12); sizes [120, 60, 60, 60, 20]
    first length at which pieces differ: 5; pieces vs windows share a profile: False
+   pieces with the closed walks of graphene (1-12): 20; bonds from the nearest pentagon: 4 to 4; others: at most 3; largest profile (120 pieces) is graphene's: False
 FINAL ok

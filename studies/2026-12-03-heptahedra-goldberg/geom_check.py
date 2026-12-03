@@ -4,7 +4,8 @@
 # skin_cages.py: bonds = pentagon-on-pentagon contacts must be exactly the model's bonds; any other contact is listed by face kinds.
 # With Claude (Anthropic).
 import sys, itertools, math, collections
-sys.argv = ["x"]; exec(open("/tmp/skin_cages.py").read().split("ok = True")[0])
+import os
+sys.argv = ["x"]; exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "skin_cages.py")).read().split("ok = True")[0])
 import numpy as np
 def piece(X, cell, up):
     a = [np.array(x) * 2 / 3 for x in X]; M = np.array(a).T           # point = M s

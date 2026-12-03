@@ -202,14 +202,9 @@ for d in (0, 1):
     LOG.append(f'I skin {d}: {len(B["P"])} pieces, {G.number_of_edges()} bonds, faces {fc} -> GP({h},0)')
 # (the icosahedron build is checked above but no longer drawn: DICTO 3 Dec, row 1 = the geodesic (2,0) set, like rows 2-4)
 # chiral sets (2,1), (3,1), (3,2) (DICTO 3 Dec: "yes go ahead with 4 rows"): each row one neutral colour. Checks as chiral_sets.py: the
-# hull is the geodesic triangulation (10T + 2 corners, 20T triangles, 12 of degree 5, the rest 6); shapes up to rotation and up to mirror,
-# all of one hand; body: 3 bonds at every piece, bonds = 3n/2, 12 pentagons and 10T - 10 hexagons; automorphisms counted (cap 121).
-def shape_key(tri):
-    A, Bv, C = (np.array(x) for x in tri); out = []
-    for X, Y, Z in ((A, Bv, C), (Bv, C, A), (C, A, Bv)):
-        s_ = np.sign(np.dot(np.cross(Y - X, Z - X), X))
-        out.append(tuple(round(v, 6) for v in (np.linalg.norm(X), np.linalg.norm(Y), np.linalg.norm(Z), np.linalg.norm(Y - X), np.linalg.norm(Z - Y), np.linalg.norm(X - Z), s_)))
-    return min(out)
+# hull has 10T + 2 corners, 20T triangles, 12 of degree 5, the rest 6; shapes up to rotation, each tested for a mirror plane and, if
+# handed, whether its mirror image occurs in the set (chiral_sets.handedness); body: 3 bonds at every piece, bonds = 3n/2, 12 pentagons
+# and 10T - 10 hexagons; automorphisms counted on the plane embedding, keeping and reversing orientation (flag method, controls below).
 DIR_C = DIR_I
 def flag_automorphisms(G):
     """automorphisms of a 3-connected plane graph, counted on its (unique) embedding: each is fixed by where it sends one dart and
@@ -238,17 +233,22 @@ def flag_automorphisms(G):
                 if good and len(m) == G.number_of_nodes() and all(G.has_edge(m[p], m[q]) for p, q in G.edges()): res[idx] += 1
     return tuple(res)
 
-def chiral_row(h, k, col, nshapes, expect=(60, 0)):
+AUT_CTRL = (flag_automorphisms(nx.hypercube_graph(3)), flag_automorphisms(nx.dodecahedral_graph()))
+assert AUT_CTRL == ((24, 24), (60, 60)), AUT_CTRL                       # controls: cube graph 24 + 24, dodecahedron 60 + 60
+LOG.append(f'automorphism controls (flag method): cube graph {AUT_CTRL[0][0]} keeping + {AUT_CTRL[0][1]} reversing, dodecahedron graph {AUT_CTRL[1][0]} + {AUT_CTRL[1][1]}')
+def chiral_row(h, k, col, nshapes, hand, expect=(60, 0)):
+    """hand = (shapes with a mirror plane, handed shapes) expected; no handed shape may have its mirror image in the set"""
     Tn = h * h + h * k + k * k; Pg = geodesic(h, k); Tg, Hh, deg = tets_from_hull(Pg)
     tri_ok = len(Pg) == 10 * Tn + 2 and len(Tg) == 20 * Tn and sorted(collections.Counter(deg.values()).items()) == [(5, 12), (6, 10 * Tn - 10)]
-    keys = sorted({shape_key(t) for t in Tg}, key=lambda q: -sum(q[3:6])); rot, mir = shape_classes(Tg)
-    cls = [keys.index(shape_key(t)) for t in Tg]; ncls = collections.Counter(cls)
+    hd = handedness(Tg); rot, mir = shape_classes(Tg); ncls = [q['count'] for q in hd]
+    nm = sum(q['mirror_plane'] for q in hd); nh = len(hd) - nm; occ = sum(q['mirror_image_in_set'] for q in hd)
     B = build(Tg, 0); G = B['G']; fc = faces_count(G); n = G.number_of_nodes(); nb = G.number_of_edges()
     aut, aut_rev = flag_automorphisms(G)
-    ok_ = (tri_ok and len(keys) == nshapes and rot == mir == nshapes and all(q[6] == 1 for q in keys) and set(dict(G.degree()).values()) == {3}
+    ok_ = (tri_ok and len(hd) == rot == nshapes and (nm, nh) == hand and occ == 0 and set(dict(G.degree()).values()) == {3}
            and n == 20 * Tn and 2 * nb == 3 * n and fc == {5: 12, 6: 10 * Tn - 10} and (aut, aut_rev) == expect)
-    LOG.append(f'GP({h},{k}) set: hull is the geodesic triangulation: {tri_ok}; {n} heptahedra, {rot} shapes up to rotation, {mir} up to mirror, '
-               f'all one hand: {all(q[6] == 1 for q in keys)}; shape counts {[ncls[i] for i in range(len(keys))]}; body {nb} bonds (3n/2 = {3 * n // 2}), degree 3, '
+    LOG.append(f'GP({h},{k}) set: hull has 10T + 2 corners, 20T triangles, 12 of degree 5, the rest 6: {tri_ok}; {n} heptahedra, {rot} shapes up to rotation: '
+               + ', '.join(f"{q['count']} {q['triangle']} ({'mirror plane' if q['mirror_plane'] else 'handed'})" for q in hd)
+               + f'; {nm} with a mirror plane, {nh} handed, mirror images of handed shapes in the set: {occ}; body {nb} bonds (3n/2 = {3 * n // 2}), degree 3, '
                f'faces {fc}; automorphisms {aut} keeping and {aut_rev} reversing orientation: {"ok" if ok_ else "FAIL"}')
     assert ok_
     s0 = scene(skin_scene(B, col, DIR_C, None, 0.0042 if n < 200 else 0.0036, 0), DIR_C); scB.append(s0)
@@ -257,17 +257,17 @@ def chiral_row(h, k, col, nshapes, expect=(60, 0)):
     cp, cc, r = cage_part(B, Pg, np.eye(3), col, 0.0040 if n < 200 else 0.0034, F5I); assert cc == fc and cage_fits(cp, s['E'], DIR_C)
     scB.append(scene(cp, DIR_C, s['E'])); PX_LOG.append(f'({h},{k}) cage panel: pentagon centre {pent_face_px(cp, DIR_C, s["E"]):.2f} px')
     LOG.append(f'   GP({h},{k}) beside it (polar of the same triangulation): faces {cc}, mean radius {r:.4f}')
-    return [n, nb, [ncls[i] for i in range(len(keys))], fc[6], aut]
-INFO['B']['C20'] = chiral_row(2, 0, ROSEG, 2, expect=(60, 60))
-INFO['B']['C'] = chiral_row(2, 1, SLATE, 3)
-INFO['B']['C31'] = chiral_row(3, 1, TAUPE, 5)
-INFO['B']['C32'] = chiral_row(3, 2, SAGE, 7)
+    return [n, nb, ncls, fc[6], aut, [nm, nh, occ]]
+INFO['B']['C20'] = chiral_row(2, 0, ROSEG, 2, (2, 0), expect=(60, 60))
+INFO['B']['C'] = chiral_row(2, 1, SLATE, 3, (2, 1))
+INFO['B']['C31'] = chiral_row(3, 1, TAUPE, 5, (3, 2))
+INFO['B']['C32'] = chiral_row(3, 2, SAGE, 7, (3, 4))
 write(os.path.join(OUT, 'every.html'), scB)
 scS = []
 # octahedron build (DICTO 3 Dec): 8 half-cubes. Checks: hull corners = the 24 vertices of the truncated octahedron, volumes add to its
 # volume; bond network (model, d = 0) = every pentagon contact of the real pieces (all pairs clipped), isomorphic to the cube graph.
 TO = np.array(sorted(set(q for p in itertools.permutations((0, 1, 2)) for s_ in itertools.product((-1, 1), repeat=3) for q in [tuple(a * b for a, b in zip(p, s_))])), float)
-Ht = ConvexHull(TO); DIR_K = (0.0, math.sin(math.radians(6)), math.cos(math.radians(6)))   # down the 4-fold axis z, tilted 6 deg about the horizontal axis, the same for all three bottom panels
+Ht = ConvexHull(TO); DIR_K = (0.0, math.sin(math.radians(6)), math.cos(math.radians(6)))   # left panel of Figure 10: down the 4-fold axis z, tilted 6 deg about the horizontal axis
 Vo = [tuple(3.0 * (i == j) * sg for j in range(3)) for i in range(3) for sg in (1, -1)]
 To = [(a, b, c) for a in Vo[0:2] for b in Vo[2:4] for c in Vo[4:6]]
 Bo = build(To, 0); Go = Bo['G']
@@ -291,7 +291,13 @@ LOG.append(f'octahedron body: 8 half-cubes, hull corners = the 24 vertices of th
            f'network: 12 bonds = every pentagon contact ({len(pent_pairs)}), other contacts {dict(other)}, isomorphic to the cube graph: {cube_iso}')
 INFO['B']['O'] = [8, 12]
 scS.append(scene(skin_scene(Bo, YELLOW, DIR_K, None, 0.0045, 0, pull=0.12), DIR_K))
-scS.append(scene(skin_scene(Bo, YELLOW, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K))     # same camera direction as the body, own framing
+# DICTO 3 Dec ("oblique view for the cube"): the middle and right panels share ONE slightly oblique camera, OB_DEG off the four-fold
+# axis z (turned OB_AZ about z from the y side), so that the cube and the square ring read as solid; the left panel stays as it was.
+OB_DEG, OB_AZ = float(os.environ.get('OB_DEG', 22)), float(os.environ.get('OB_AZ', 30))
+DIR_OB = tuple(unit((math.sin(math.radians(OB_DEG)) * math.sin(math.radians(OB_AZ)), math.sin(math.radians(OB_DEG)) * math.cos(math.radians(OB_AZ)), math.cos(math.radians(OB_DEG)))))
+assert abs(math.degrees(math.acos(unit(DIR_OB) @ np.array([0, 0, 1.0]))) - OB_DEG) < 1e-9
+INFO['OB'] = [OB_DEG, OB_AZ]
+scS.append(scene(skin_scene(Bo, YELLOW, DIR_OB, SHRINK, 0.0045, 0.0075), DIR_OB))
 Vc = [p for p in itertools.product((-1, 1), repeat=3)]; Tc = []
 for f in FACES0(Vc, 2.0):
     Fc_ = tuple(sum(Vc[t][q] for t in f) / 4 for q in range(3))
@@ -299,10 +305,9 @@ for f in FACES0(Vc, 2.0):
         if abs(math.dist(Vc[a], Vc[b]) - 2) < 1e-9: Tc.append((Fc_, Vc[a], Vc[b]))
 Bc = build(Tc, 0); G = Bc['G']; fc = faces_count(G); assert len(Bc['P']) == 24 and fc == {4: 6, 6: 8}
 LOG.append(f'cube body: 24 pieces, {G.number_of_edges()} bonds, faces {fc}')
-# DICTO 3 Dec (final, "yes do both"): no turn in the picture; one camera for all three bottom panels, down the 4-fold axis z with a 6 deg
-# tilt about the horizontal axis; each panel framed by its own extent, as in the other rows.
-scS.append(scene(skin_scene(Bc, GREEN, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K))
-LOG.append('bottom row: camera down the 4-fold axis z, tilted 6 deg (direction (0, sin 6, cos 6)), up y, the same for all three panels; each framed by its own extent')
+scS.append(scene(skin_scene(Bc, GREEN, DIR_OB, SHRINK, 0.0045, 0.0075), DIR_OB))
+LOG.append(f'Figure 10: left panel camera down the 4-fold axis z, tilted 6 deg (direction (0, sin 6, cos 6)), up y; middle and right panels one camera '
+           f'{OB_DEG:g} deg off the 4-fold axis z (azimuth {OB_AZ:g} deg from y towards x; direction ({DIR_OB[0]:.4f}, {DIR_OB[1]:.4f}, {DIR_OB[2]:.4f})), up y; each panel framed by its own extent')
 write(os.path.join(OUT, 'swap.html'), scS)
 LOG.append('pentagon centred (camera exactly along a five-fold axis, up y; offsets of the pentagon centre from the 1600 px panel centre): ' + '; '.join(PX_LOG))
 json.dump(INFO, open(os.path.join(OUT, 'info.json'), 'w'), indent=0)

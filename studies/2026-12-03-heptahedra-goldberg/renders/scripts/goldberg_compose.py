@@ -49,7 +49,7 @@ gp = ['C60 = GP(1,1)', 'C240 = GP(2,2)', 'C540 = GP(3,3)']
 sk = []
 for d in (0, 1, 2):
     n, nu, nw, nb, nh = A[d]
-    sk.append((s('skinsD', d), f'skin {d} — network of C{A[d][0]}', f'{nu} pieces' + (f' + {nw} window pieces' if nw else '') + f' · {nb} bonds'))
+    sk.append((s('skinsD', d), f'skin {d} — corresponds to C{A[d][0]}', f'{nu} pieces' + (f' + {nw} window pieces' if nw else '') + f' · {nb} bonds'))
 cl = [(s('skinsD', 3 + d), gp[d], f'{A[d][0]} corners, one for each heptahedron · 12 pentagons · {A[d][4]} hexagons') for d in (0, 1, 2)]
 card('goldberg-skins.png', 'Skins of the dodecahedron build have the networks of Goldberg cages',
      'Top: each skin, pieces shrunk about their centres, a bond through every pentagon contact · bottom: its Goldberg polyhedron, same orientation and scale',
@@ -58,33 +58,34 @@ card('goldberg-skins.png', 'Skins of the dodecahedron build have the networks of
      cell=560, width=2000)
 
 B = I['B']; n0, b0 = B['I0']; n1, b1 = B['I1']; no, bo = B['O']
-(nc, bc, sh, hc, ac), (n31, b31, sh31, h31, a31), (n32, b32, sh32, h32, a32) = B['C'], B['C31'], B['C32']
+(nc, bc, sh, hc, ac, hd), (n31, b31, sh31, h31, a31, hd31), (n32, b32, sh32, h32, a32, hd32) = B['C'], B['C31'], B['C32']
 assert (n0, b0, n1, b1, nc, bc, no, bo, n31, b31, n32, b32, hc, h31, h32) == (20, 30, 80, 120, 140, 210, 8, 12, 260, 390, 380, 570, 60, 120, 180)
 TAUPE, SAGE, ROSEG = hexrgb('#8f7f6e'), hexrgb('#6f8c82'), hexrgb('#a38c8c')
-(n20, b20, sh20, h20, a20) = B['C20']; assert (n20, b20, h20) == (80, 120, 30)
-def chiral(i0, h, k, n, nb, shp, nh):
-    return [(s('every', i0), f'the ({h},{k}) set: {n} heptahedra', f'{len(shp)} shapes, one hand: ' + ' + '.join(map(str, shp))),
-            (s('every', i0 + 1), f'body — network of C{n}', f'{n} pieces · {nb} bonds'),
+(n20, b20, sh20, h20, a20, hd20) = B['C20']; assert (n20, b20, h20) == (80, 120, 30)
+assert (hd20, hd, hd31, hd32) == ([2, 0, 0], [2, 1, 0], [3, 2, 0], [3, 4, 0])   # [mirror plane, handed, mirror images in the set]
+def chiral(i0, h, k, n, nb, shp, nh, hd):
+    return [(s('every', i0), f'the ({h},{k}) set: {n} heptahedra', f'{len(shp)} shapes: ' + ' + '.join(map(str, shp)) + f' · {hd[0]} with a mirror plane, {hd[1]} handed'),
+            (s('every', i0 + 1), f'body — corresponds to C{n}', f'{n} pieces · {nb} bonds'),
             (s('every', i0 + 2), f'C{n} = GP({h},{k})', f'{n} corners, one for each heptahedron · 12 pentagons · {nh} hexagons')]
-card('goldberg-every-cage.png', 'Every Goldberg cage as a network of heptahedra',
+card('goldberg-every-cage.png', 'Sets of heptahedra with the networks of Goldberg cages: classes (2, 0) and (2, 1)',
      'One colour per set · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
      [[(s('every', 0), f'the (2,0) set: {n20} heptahedra', f'{len(sh20)} shapes: ' + ' + '.join(map(str, sh20))),
-       (s('every', 1), f'body — network of C{n20}', f'{n20} pieces · {b20} bonds'),
+       (s('every', 1), f'body — corresponds to C{n20}', f'{n20} pieces · {b20} bonds'),
        (s('every', 2), 'C80 = GP(2,0)', f'{n20} corners, one for each heptahedron · 12 pentagons · {h20} hexagons')],
-      chiral(3, 2, 1, nc, bc, sh, hc)],
+      chiral(3, 2, 1, nc, bc, sh, hc, hd)],
      [[(ROSEG, 'piece, (2,0) set'), (SLATE, 'piece, (2,1) set'), (BOND, 'bond')],
       [(HEXGREY, 'hexagon; the 12 pentagons in the colour of their row')]],
      cell=560, width=1100, gap=90)
-card('goldberg-every-cage-2.png', 'Every Goldberg cage as a network of heptahedra (continued): the chiral sets (3, 1) and (3, 2)',
+card('goldberg-every-cage-2.png', 'Sets of heptahedra with the networks of Goldberg cages: classes (3, 1) and (3, 2)',
      'One colour per set · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
-     [chiral(6, 3, 1, n31, b31, sh31, h31), chiral(9, 3, 2, n32, b32, sh32, h32)],
+     [chiral(6, 3, 1, n31, b31, sh31, h31, hd31), chiral(9, 3, 2, n32, b32, sh32, h32, hd32)],
      [[(TAUPE, 'piece, (3,1) set'), (SAGE, 'piece, (3,2) set'), (BOND, 'bond')],
       [(HEXGREY, 'hexagon; the 12 pentagons in the colour of their row')]],
      cell=560, width=1100, gap=90)
-card('goldberg-swap.png', 'The octahedron and cube builds swap',
-     "Each build in its solid's colour · one camera, down a four-fold axis, for all three panels · bonds through the pentagon contacts",
+card('goldberg-swap.png', "The cube build's network corresponds to the octahedron build's body, and the octahedron build's network to the cube",
+     f"Each build in its solid's colour · left: down a four-fold axis, tilted 6° · middle and right: one camera, {I['OB'][0]:g}° off the four-fold axis · bonds through the pentagon contacts",
      [[(s('swap', 0), 'octahedron build: the body', '8 half-cubes = the truncated octahedron'),
-       (s('swap', 1), 'octahedron build: its bond network', f'{no} pieces · {bo} bonds = the cube'),
-       (s('swap', 2), 'cube build: its bond network', '24 pieces · 36 bonds = the truncated octahedron')]],
+       (s('swap', 1), 'octahedron build: its bond network', f'{no} pieces · {bo} bonds: graph of the cube'),
+       (s('swap', 2), 'cube build: its bond network', '24 pieces · 36 bonds: graph of the truncated octahedron')]],
      [[(YELLOW, 'piece (octahedron build)'), (GREEN, 'piece (cube build)'), (BOND, 'bond')]],
      cell=560, width=1100, gap=90)

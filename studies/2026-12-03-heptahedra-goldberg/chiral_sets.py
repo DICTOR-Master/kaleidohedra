@@ -1,12 +1,13 @@
 # DICTO 3 Dec: "yes ... then the chiral sets" and "it seems a kind of permutahedron connection again".
 # With Claude (Anthropic). (1) Chiral Goldberg cages GP(h,k): take the geodesic triangulation of class (h,k) on the icosahedron
 # (triangular lattice laid on each face so that a face edge is h e1 + k e2), project to the unit sphere, take the convex hull;
-# check its triangles ARE that triangulation (12 vertices of degree 5, the rest 6, 20T triangles); cut from the centre into
+# check its counts (10T + 2 corners, 20T triangles, 12 corners of degree 5, the rest 6); cut from the centre into
 # tetrahedra and heptahedra; the body's bond network (pentagon contacts, model of skin_cages.py, checked geometrically in
 # geom_check.py) is then the dual: GP(h,k). Skins: GP((d+1)h, (d+1)k). Piece shapes: classes up to rotation and up to mirror.
 # (2) Cube build (centre, face centre, edge): body network vs the truncated octahedron (permutahedron of order 4).
 import sys, itertools, math, collections
-sys.argv = ["x"]; src = open("/tmp/skin_cages.py").read().split("ok = True")[0]; exec(src)
+import os
+sys.argv = ["x"]; src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "skin_cages.py")).read().split("ok = True")[0]; exec(src)
 import numpy as np
 from scipy.spatial import ConvexHull
 def graph_from_tets(T, d):
@@ -57,12 +58,37 @@ def shape_classes(T):
                                                     np.linalg.norm(Y - X), np.linalg.norm(Z - Y), np.linalg.norm(X - Z), s)))
         return min(out)
     return len({inv(t, False) for t in T}), len({inv(t, True) for t in T})
+def handedness(T):
+    """Mirror-plane and mirror-image test per shape class. Every triangle is counterclockwise seen from outside (tets_from_hull), so
+    the cyclic signature (corner radii, side lengths) up to rotation of the labels is a class up to rotation; the same read clockwise
+    is the class of the mirror image. A class has a mirror plane exactly when the two signatures agree (Corollary 2: an improper
+    symmetry of the piece is a mirror); otherwise it is handed, and we test whether its mirror image occurs in the set.
+    The triangle (equilateral, isosceles, scalene) is printed beside it: with all corners on the unit sphere, isosceles or
+    equilateral gives the mirror plane through O, a scalene triangle none. Returns classes sorted by perimeter, longest first."""
+    def sig(tri, rev):
+        A, B, C = (np.array(x) for x in tri)
+        if rev: B, C = C, B
+        return min(tuple(round(v, 6) + 0.0 for v in (np.linalg.norm(X), np.linalg.norm(Y), np.linalg.norm(Z),
+                   np.linalg.norm(Y - X), np.linalg.norm(Z - Y), np.linalg.norm(X - Z))) for X, Y, Z in ((A, B, C), (B, C, A), (C, A, B)))
+    cnt = collections.Counter(sig(t, False) for t in T); rep = {}
+    for t in T: rep.setdefault(sig(t, False), t)
+    out = []
+    for c, n in cnt.items():
+        m = sig(rep[c], True); sides = sorted(c[3:6]); ns = len(set(sides))
+        tri = {1: "equilateral", 2: "isosceles", 3: "scalene"}[ns]
+        mirror = m == c
+        assert mirror == (ns < 3)                                         # the two tests agree
+        out.append(dict(key=c, count=n, triangle=tri, mirror_plane=mirror, mirror_image_in_set=(not mirror) and m in cnt))
+    return sorted(out, key=lambda q: -sum(q["key"][3:6]))
 ok = True
 for (h, k) in ((1, 1), (2, 0), (2, 1), (3, 1), (3, 2)):
     Tn = h * h + h * k + k * k
     P = geodesic(h, k); T, H, deg = tets_from_hull(P)
     tri_ok = len(P) == 10 * Tn + 2 and len(T) == 20 * Tn and sorted(collections.Counter(deg.values()).items()) == [(5, 12), (6, 10 * Tn - 10)]
-    rot, mir = shape_classes(T)
+    rot, mir = shape_classes(T); hd = handedness(T); assert len(hd) == rot
+    nm = sum(q["mirror_plane"] for q in hd); nh = len(hd) - nm; occ = sum(q["mirror_image_in_set"] for q in hd)
+    print(f"GP({h},{k}) set: {rot} shapes up to rotation: " + ", ".join(f'{q["count"]} {q["triangle"]} ({"mirror plane" if q["mirror_plane"] else "handed"})' for q in hd)
+          + f"; {nm} with a mirror plane, {nh} handed; mirror images of handed shapes in the set: {occ}")
     for d in (0, 1):
         G, nt, small = graph_from_tets(T, d)
         fs = faces_of(G); cnt = {s: fs.count(s) for s in sorted(set(fs))} if fs else None
@@ -71,7 +97,7 @@ for (h, k) in ((1, 1), (2, 0), (2, 1), (3, 1), (3, 2)):
         sols = [(a, b) for a in range(0, 30) for b in range(0, a + 1) if a * a + a * b + b * b == T2]
         good = tri_ok and sorted(set(dict(G.degree()).values())) == [3] and cnt and cnt.get(5) == 12 and set(cnt) <= {5, 6} and G.number_of_nodes() == 20 * T2 and len(sols) == 1
         if aut is not None: good = good and aut == (60 if h != k and k != 0 else 120)
-        print(f"GP({h},{k}) set: hull is the geodesic triangulation: {tri_ok}; {len(T)} heptahedra of {mir} shapes up to mirror ({rot} up to rotation); "
+        print(f"GP({h},{k}) set: hull has 10T + 2 corners, 20T triangles, 12 of degree 5, the rest 6: {tri_ok}; {len(T)} heptahedra of {mir} shapes up to mirror ({rot} up to rotation); "
               f"skin {d}: {G.number_of_nodes()} pieces, faces {cnt}, automorphisms {aut if aut is not None else 'not counted'} -> cage GP({hh},{kk}) (unique class with T={T2}: {sols}) : {good}")
         ok = ok and bool(good)
 # (2) permutahedron: cube build
