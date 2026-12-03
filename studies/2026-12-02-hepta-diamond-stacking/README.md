@@ -189,12 +189,34 @@ holds for these terms (shells n <= 6, closed walks n <= 10); longer terms rest o
   swapped, pentagon called a triangle; all fail. A first control (partner of the HI triangle moved to (6, -6, -6)) compiled: that
   point is not a core, and the half-planes of a fake piece there contain the triangle. So the share theorems speak only of
   the listed partner pairs; that these are exactly the pieces touching across the plane is ContactRef's (clsB, clsC).
-  Next (step B): reduce every word to these windows by composition (pieceSet_ref, frame_inj: the face of each piece in each
-  plane of each word is frameR of a plane-lattice translate of one of the 8 reference faces, its partners those of the
-  reference), the plane-lattice shift lemma for faceH, the word-level set statements (h: top triangle of an HI piece = bottom
-  triangle of its partner; c: triangle inside the partner's pentagon), then the entry and the comparator.
-- Still open in Lean: Proposition 3 (face shares); two-sided words (Lean words are one-sided: planes s = 4n, n <= 0, are c);
-  the number sequences (Section 6) beyond distance 2 / length 4.
+- Proposition 3 in Lean, step B: every word (4 Dec; jobs lean-faceword, hepta127-p3 FINAL ok). FaceWord.lean. faceIn w M t k m
+  = the points of the piece (t, k) of the word's tiling in the plane x - y - z = 4m; face3 c e = the points of the reference
+  piece e in the plane s = c (= emb c '' Poly (faceH c e), face3_emb). f2_frameR (s of a frame image = s / 6 + 4 lift);
+  faceIn_ref (the face of a piece = frameR m '' its reference face, c = 24 (m - lift)); face3_shift (plane-lattice shift: a core
+  moved by d with s(d) = 0 and the same shape moves its face by d); class_lo, class_up (every reference label of a piece below /
+  above the plane is a plane-lattice translate of one of the 8 FaceShare labels, baseLo, baseUp). faces_top, faces_bot: for every
+  word (crossing-bond axes) and every piece of layer m (m + 1), its face in the plane s = 4m is frameR m '' ((. + d) '' F), F the
+  reference face of its class, and the touching pieces across the plane correspond exactly to the rule vectors RB (RC), each
+  with face frameR m '' ((. + d) '' F'), F' the reference partner face, under the SAME map (so the share theorems of FaceShare,
+  shoelace areas in the plane coordinates, carry over: a translation in the plane and a similarity scale all areas alike).
+  prop3_h (letter h): the face of an HI piece of layer m in its top plane EQUALS the face of each piece touching it across the
+  plane, and the face of an H piece of layer m + 1 in its bottom plane equals that of each piece touching it across the plane;
+  such a piece exists. prop3_c (letter c): the same with "lies inside". (h_lo / h_up / c_lo / c_up lemmas; ref_h_lo etc. are
+  step A's h_triangles_whole, c_triangle_in_pentagon in face3 form.) Axioms (axioms_faceword.out, 6 theorems): propext,
+  Classical.choice, Quot.sound. Negative controls (negctl_faceword.py / .out, all fail; unchanged copy compiles): c triangle
+  claimed equal to the pentagon, h partner (6, -6, -6), h pentagon claimed whole, top partners read with the bottom rule RC,
+  faceIn at the plane 4m - 4.
+  Not in Lean: area as a measure. The shares are shoelace areas of certified vertex cycles (step A) moved by one explicit map
+  (faces_top/bot); that the shoelace value is the 2-dimensional measure of the polygon is not proved.
+- Palomar layout with Proposition 3 (4 Dec; job hepta127-p3 FINAL ok; prepared on the compute host, NOT submitted, nothing
+  pushed): FaceShare and FaceWord vendored byte-identical; Challenge defines faceIn (from pieceSet and f2 only) and states prop3_h,
+  prop3_c (set statements; the shares are not in the entry); Solution bridges with faceIn_eq. 25 theorems, each with axioms
+  propext, Classical.choice, Quot.sound; comparator accepted by the con-ron (16771 declarations), NanoDa and Lean kernels; three
+  changed Challenges rejected ("statement do not match": five bonds; (43, 18, 288) in prop4_b; at a c plane the partner's face
+  inside the triangle in prop3_c). Entry README and formalization.yaml updated (they had still listed Proposition 4 (b), (c) as
+  not formalised). Summary: entry_check_p3.out.
+- Still open in Lean: the shares of Proposition 3 as areas (measure); two-sided words (Lean words are one-sided: planes s = 4n,
+  n <= 0, are c); the number sequences (Section 6) beyond distance 2 / length 4.
 - Naming to fix at the next Lean touch (not changed now): Stacking.lean's docstring calls H0 "the regular DICTO Heptahedron";
   per the 2 Dec correction it is the regular (Conway-Torquato) heptahedron. The entry's Challenge/Solution already say so.
 

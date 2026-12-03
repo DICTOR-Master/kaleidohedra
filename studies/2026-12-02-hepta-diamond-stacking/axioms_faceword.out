@@ -1,0 +1,6 @@
+'DictoStacking.prop3_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.prop3_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.faces_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.faces_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.face3_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.faceIn_ref' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+PROGRESS positive: exit 0, 0 errors; first: -
+PROGRESS c_triangle_is_pentagon: exit 1, 2 errors; first: negctl/c_triangle_is_pentagon_faceword.lean:252:2: error: Type mismatch
+PROGRESS h_wrong_partner: exit 1, 2 errors; first: negctl/h_wrong_partner_faceword.lean:236:120: error: unsolved goals
+PROGRESS h_pentagon_whole: exit 1, 2 errors; first: negctl/h_pentagon_whole_faceword.lean:240:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+PROGRESS top_partners_by_bottom_rule: exit 1, 3 errors; first: negctl/top_partners_by_bottom_rule_faceword.lean:162:14: error: Application type mismatch: The argument
+PROGRESS wrong_plane: exit 1, 2 errors; first: negctl/wrong_plane_faceword.lean:64:4: error: linarith failed to find a contradiction
+FINAL ok
