@@ -93,3 +93,38 @@ Every statement in the four figures and captions, and the check behind it (all a
     right (cube build's network) panels one camera 22 deg off the 4-fold axis z (azimuth 30 deg from y towards x; logged, angle
     asserted), up y, so that the cube and the square ring read as solid; each panel framed by its own extent, all three cells the same
     size on the card.
+
+## Lean (Theorem 8 core, milestone M1; 3 Dec)
+Lean 4 / Mathlib (v4.35.0-rc2), module `lean/Skins.lean` (library namespace `DictoHeptahedraProof`, on top of the #126 modules
+Halves, Corollary, Shells, Tiling), with a Palomar-ready layout: `lean/Challenge.lean` (statements, `sorry`), `lean/Solution.lean`,
+`lean/comparator.json` (24 theorems: the 7 of the #126 v1 entry and 17 new), `lean/formalization.yaml`, `lean/ENTRY-README.md`.
+Not submitted to Palomar and not in a public repository. With Claude (Anthropic).
+Contact of positive area (`areaContact`): three points not on a line in the intersection (for these convex pieces and faces the same
+as an overlap of positive area; no area measure is used). Cone coordinates `coordMap o a b c x = o + x0 a + x1 b + x2 c`.
+Proved (no sorry; `#print axioms`: propext, Classical.choice, Quot.sound only, for all 24 compared theorems and the 17 library ones):
+- `areaContact_image_iff`: contacts of positive area are kept both ways by the affine coordinate map (edges independent);
+  `coordMap_piece`, `coordMap_window`: the piece at n and the window piece at m are `half1`, `half2` moved by the lattice vector.
+- Unit-cube contact lemma, in the whole lattice tiling: `pent_contact_iff` (a pentagon face of the piece at n and a pentagon face of
+  the window piece at m overlap in positive area exactly when m = n - e_k); `pent_overlap` (the overlap is the hexagon
+  1/2 <= sum t <= 3/2 on the plane x_k = n_k); `contact_in_pentagons` (it is the whole contact of the two pieces);
+  `pent_piece_piece`, `pent_window_window` (two different pieces, or window pieces, never have overlapping pentagon faces).
+- One cone: `skin_piece_window`; `section_eq` (the section of a member of skin d by the plane sum x = d + 1 is its up triangle,
+  for a piece, or its down triangle, for a window piece); `skin_sections_cover` and `sections_no_overlap` (these triangles cover
+  the triangle x >= 0, sum x = d + 1, without overlap: its cut into (d+1)^2); `skin_network` and `skin_network_real` (for two
+  different members of skin d, a pentagon contact, and also any contact of positive area, happens exactly when their triangles
+  share a side): the bond network of skin d in a cone is the dual graph of that subdivision.
+- A wall between two cones (neighbour over the same two steps a, b, third step alpha a + beta b - gamma c, gamma > 0):
+  `wall_piece_piece` (two pieces meet in positive area exactly when both sit on the wall in the same wall cell, and then their
+  pentagon faces on the wall overlap); `wall_window_window` (two window pieces on the wall in the same wall cell meet in positive
+  area, inside a triangle face; no pentagon face of a window piece takes part in any contact across the wall);
+  `wall_piece_window` (a piece and a window piece of the two cones never meet in positive area).
+Controls (all as expected): `lean/negative-controls/` each fails to compile: NegSkinsPent (window piece at n + e_k), NegSkinsLevel
+(sections at sum x = d + 2), NegSkinsWall (gamma >= 0 allowed: fails at the step y2 = 0); the comparator (Lean kernel, NanoDa,
+con-ron) accepts the Solution and rejects a Challenge with n + e_k in `pent_contact_iff`. Clean `lake build`, source rules
+script, metadata parse, FINAL ok.
+Agrees with the Python record above (skin_cages.py, geom_check.py); nothing false found. The Lean adds that the pentagon lemma holds
+in the whole lattice tiling and that inside a skin every contact of positive area is a pentagon contact.
+Left (not formalised): the gluing of all cones over a triangulated surface into one network (that cones without a common wall
+meet at most along a ray is the paper's hypothesis); the identification of the dual of the subdivided triangulation with the
+Goldberg polyhedron (Goldberg 1937; Caspar and Klug 1962; Coxeter 1971); M2 lattice refinement; M3 per-class certificates; M4
+octahedron body and swap graphs; Steinitz (cited, out of scope).

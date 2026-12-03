@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DictoHeptahedra.par_eq_union",
+    "DictoHeptahedra.half2_eq_refl",
+    "DictoHeptahedra.cutTet_eq_half1",
+    "DictoHeptahedra.half1_shift_cone",
+    "DictoHeptahedra.half2_shift_cone",
+    "DictoHeptahedra.window_cover",
+    "DictoHeptahedra.corollary2",
+    "DictoHeptahedra.areaContact_image_iff",
+    "DictoHeptahedra.coordMap_piece",
+    "DictoHeptahedra.coordMap_window",
+    "DictoHeptahedra.pent_contact_iff",
+    "DictoHeptahedra.pent_piece_piece",
+    "DictoHeptahedra.pent_window_window",
+    "DictoHeptahedra.contact_in_pentagons",
+    "DictoHeptahedra.pent_overlap",
+    "DictoHeptahedra.skin_piece_window",
+    "DictoHeptahedra.section_eq",
+    "DictoHeptahedra.skin_sections_cover",
+    "DictoHeptahedra.sections_no_overlap",
+    "DictoHeptahedra.skin_network",
+    "DictoHeptahedra.skin_network_real",
+    "DictoHeptahedra.wall_piece_piece",
+    "DictoHeptahedra.wall_window_window",
+    "DictoHeptahedra.wall_piece_window"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
