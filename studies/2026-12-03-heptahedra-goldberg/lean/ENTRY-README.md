@@ -60,10 +60,22 @@ opposite face, a third of the way along its edges (`cutTet`). The piece is a hep
   - `ico_network`, `dod_network`: the global statement for the two builds; `ico_pieces`, `dod_pieces`: skin `d` has
     `20 (d + 1)²` and `60 (d + 1)²` members; `ico_bonds`, `dod_bonds`: every member has exactly three bonds, and there are
     `30 (d + 1)²` and `90 (d + 1)²` bonds.
-  - `ico_skin0_C20`, `ico_skin1_C80`, `dod_skin0_C60`, `dod_skin1_C240`: for skins 0 and 1 the bond graph is isomorphic
-    to the Goldberg graphs C20 = GP(1,0), C80 = GP(2,0), C60 = GP(1,1), C240 = GP(2,2), built independently from
-    coordinates (dodecahedron, truncated icosahedron) and the chamfer (the Goldberg–Coxeter operation GC(2,0)); each
-    isomorphism is a permutation found by search and checked by the kernel.
+  - `ico_skin0_C20`, `ico_skin1_C80`, `ico_skin2_C180`, `ico_skin3_C320`, `dod_skin0_C60`, `dod_skin1_C240`,
+    `dod_skin2_C540`, `dod_skin3_C960`: for skins 0 to 3 the bond graph is isomorphic to the Goldberg graphs C20, C80,
+    C180, C320 (GP(1,0), GP(2,0), GP(3,0), GP(4,0)) and C60, C240, C540, C960 (GP(1,1), GP(2,2), GP(3,3), GP(4,4)). These
+    are built independently: the dodecahedron and the truncated icosahedron from coordinates, then chamfers (C80, C240,
+    C320 = chamfer of C80, C960 = chamfer of C240) and leapfrogs (C180 = leapfrog of C60, C540 = leapfrog of C180), each
+    stage tabulated and checked against its definition by the kernel. That the chamfer and the leapfrog are the
+    Goldberg–Coxeter operations GC(2,0) and GC(1,1), multiplying the class, is cited (Dutour Sikirić and Deza 2004), not
+    formalised. Each isomorphism is a permutation found by search and checked by the kernel.
+* **The octahedron and cube builds (the swap)** (`OctBody.lean`, `OcBuilds.lean`). `octBody`: the 8 half cubes of the
+  octahedron with vertices `±3 e_i` make exactly the truncated octahedron `|xᵢ| ≤ 2, |x₀| + |x₁| + |x₂| ≤ 3`, and two of
+  them meet only on a coordinate plane (`octBody_disjoint`). `oct_closedFan`, `cub_closedFan`, `oct_surface`,
+  `cub_surface`, `oct_network`, `cub_network`, `oct_bonds`, `cub_bonds`: the octahedron build (8 cones) and the cube build
+  (24 cones over the tetrakis hexahedron) are closed fans from exact coordinates, with the global network theorem,
+  `8 (d + 1)²` and `24 (d + 1)²` members and three bonds each. `oct_skin0_Q3`, `cub_skin0_truncOct`: the octahedron build's
+  body has the bond network of the cube, and the cube build's body that of the truncated octahedron (the permutohedron of
+  order 4), both graphs from coordinates.
 
 ## Correspondence with the paper
 
@@ -80,14 +92,14 @@ opposite face, a third of the way along its edges (`cutTet`). The piece is a hep
 | Theorem 8: the network of skin `d` has the graph of the dual of `Δ_{d+1}` (whole build) | `global_network`, `ico_network`, `dod_network` |
 | Theorem 8, hypothesis: the cones fill space without overlap (for the two builds, from coordinates) | `ico_closedFan`, `dod_closedFan`, `ico_surface`, `dod_surface` |
 | Theorem 8 (a): one heptahedron per atom, 3 bonds per piece | `ico_pieces`, `dod_pieces`, `ico_bonds`, `dod_bonds` |
-| Theorem 8 (a): C20, C80 (icosahedron), C60, C240 (dodecahedron) | `ico_skin0_C20`, `ico_skin1_C80`, `dod_skin0_C60`, `dod_skin1_C240` |
+| Theorem 8 (a): C20, C80, C180, C320 (icosahedron), C60, C240, C540, C960 (dodecahedron) | `ico_skin0_C20` … `ico_skin3_C320`, `dod_skin0_C60` … `dod_skin3_C960` |
+| Theorem 8 (a): the octahedron body is the truncated octahedron; the cube and octahedron networks (Figure 10) | `octBody`, `octBody_disjoint`, `oct_skin0_Q3`, `cub_skin0_truncOct`, `oct_bonds`, `cub_bonds` |
 
 Not formalised: the congruence clause of Corollary 2; that the cones of a convex solid's tetrahedra have disjoint interiors
 and the counts of Theorem 7; Propositions 4 (Dehn), 5 (fractal dissection), 6 (pits) and 8 (every dimension). From
 Theorem 8: the identification of the dual of the subdivided triangulation with the Goldberg polyhedron GP(d + 1, d + 1) or
-GP(d + 1, 0) for `d ≥ 2` (Goldberg 1937; Caspar and Klug 1962; Coxeter 1971; checked here for `d = 0, 1` only); the lattice
-refinement (class `(h, k)` cut into `(d + 1)²` gives class `((d + 1)h, (d + 1)k)`); the cube and octahedron builds, part
-(b) for other classes, and Steinitz's theorem for part (b), which the paper cites. The cone-adjacency hypothesis is proved
+GP(d + 1, 0) for `d ≥ 4` (Goldberg 1937; Caspar and Klug 1962; Coxeter 1971; checked here for `d = 0` to `3`); the lattice
+refinement (class `(h, k)` cut into `(d + 1)²` gives class `((d + 1)h, (d + 1)k)`); part (b) for other classes, and Steinitz's theorem for part (b), which the paper cites. The cone-adjacency hypothesis is proved
 only for the icosahedron and dodecahedron builds (general convex solids: stated as the hypothesis `ClosedFan`).
 
 ## Proof account

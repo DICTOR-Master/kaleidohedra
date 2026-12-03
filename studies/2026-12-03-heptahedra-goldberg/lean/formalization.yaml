@@ -31,8 +31,12 @@ project:
     triangles per face; the icosahedron and dodecahedron builds are proved to
     be closed fans from exact coordinates in Z[phi]; skin d has 20 (d + 1)^2
     and 60 (d + 1)^2 members, each with three bonds; and for skins 0 and 1 the
-    bond graphs are isomorphic to the Goldberg graphs C20, C80, C60, C240
-    built independently from coordinates (kernel-checked certificates).
+    bond graphs are isomorphic to the Goldberg graphs C20, C80, C60, C240,
+    and for skins 2 and 3 to C180, C320, C540, C960, built independently from
+    coordinates, chamfer and leapfrog (kernel-checked certificates). For the
+    octahedron and cube builds: the octahedron body is the truncated
+    octahedron (8 half cubes), and the bodies' networks are the graphs of the
+    cube and of the truncated octahedron.
   authors:
     - "DICTO"
   license: "Apache-2.0"
@@ -56,9 +60,10 @@ sources:
       the one-cone and wall part of Theorem 8 are formalised; the congruence
       clause of Corollary 2, the Dehn invariant (Proposition 4), the fractal
       dissection (Proposition 5), the statement for every dimension
-      (Proposition 8), the geometry of solids other than the icosahedron and
-      dodecahedron builds, the identification with Goldberg polyhedra for
-      skins d >= 2 and the lattice refinement of Theorem 8 are not.
+      (Proposition 8), the geometry of solids other than the icosahedron,
+      dodecahedron, octahedron and cube builds, the identification with
+      Goldberg polyhedra for skins d >= 4 and the lattice refinement of
+      Theorem 8 are not.
     license: "CC-BY-SA-4.0"
     author_endorsement: "participated"
   - title: "Packing, tiling, and covering with tetrahedra"
@@ -110,7 +115,7 @@ sources:
     type: "paper"
     location: "Electronic Journal of Combinatorics 11 (2004) R20"
     relationship: "background"
-    note: "The chamfer as the Goldberg-Coxeter operation GC(2,0), used to define C80 and C240."
+    note: "The chamfer and the leapfrog as the Goldberg-Coxeter operations GC(2,0) and GC(1,1), used to define C80, C240, C320, C960 and C180, C540."
 
 related_formalizations: []
 
@@ -139,10 +144,14 @@ status:
     dod_closedFan, ico_surface, dod_surface (the two builds, from exact
     coordinates); ico_network, dod_network; ico_pieces, dod_pieces;
     ico_bonds, dod_bonds; ico_skin0_C20, ico_skin1_C80, dod_skin0_C60,
-    dod_skin1_C240. Theorem 8, not formalised: the identification of the dual
-    of the subdivided triangulation with GP(h, k) for d >= 2, the lattice
-    refinement, the cube and octahedron builds, part (b), and Steinitz's
-    theorem (cited).
+    dod_skin1_C240, ico_skin2_C180, ico_skin3_C320, dod_skin2_C540,
+    dod_skin3_C960; the octahedron and cube builds: octBody, octBody_disjoint,
+    oct_closedFan, cub_closedFan, oct_surface, cub_surface, oct_network,
+    cub_network, oct_bonds, cub_bonds, oct_skin0_Q3, cub_skin0_truncOct.
+    Theorem 8, not formalised: the identification of the dual of the
+    subdivided triangulation with GP(h, k) for d >= 4, the lattice
+    refinement, part (b), and Steinitz's theorem (cited); that chamfer and
+    leapfrog are GC(2,0) and GC(1,1) (cited).
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []

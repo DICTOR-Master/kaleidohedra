@@ -100,9 +100,10 @@ def tables(dirs, tris):
     # separation certificates
     cands = [(v, w, fl) for v in range(len(dirs)) for w in range(len(dirs)) if v < w for fl in (False, True)]
     cands += [(v, v, fl) for v in range(len(dirs)) for fl in (False, True)]
+    cands += [(v, w, fl) for v in range(len(dirs)) for w in range(len(dirs)) if v > w for fl in (False, True)]
     def fvec(c):
         v, w, fl = c
-        f = dirs[v] if v == w else cross(dirs[v], dirs[w])
+        f = cross(dirs[v], dirs[w]) if v < w else (dirs[v] if v == w else vadd(dirs[v], dirs[w]))
         return vneg(f) if fl else f
     sep = []
     for t in range(N):

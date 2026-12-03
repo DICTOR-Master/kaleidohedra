@@ -2,6 +2,7 @@ module
 
 public import Mathlib
 public import DictoHeptahedra.ZPhi
+public import DictoHeptahedra.FaceData
 
 @[expose] public section
 
@@ -101,5 +102,14 @@ end Poly
 /-- A graph on `Fin M` from neighbour lists (symmetrised). -/
 def listGraph (M : ℕ) (nb : ℕ → List ℕ) : SimpleGraph (Fin M) :=
   SimpleGraph.fromRel fun a b => (b : ℕ) ∈ nb a
+
+/-- The dodecahedron: vertices `(±1, ±1, ±1)`, `(0, ±1/φ, ±φ)` and cyclic; faces by the normals `(0, ±φ, ±1)` and cyclic. -/
+def dodPoly : Poly := ⟨cube1 ++ cyc0 (-1, 1) (0, 1), cyc0 (0, 1) (1, 0), (8, -4), dodFaces⟩
+
+/-- The truncated icosahedron: vertices `(0, ±1, ±3φ)`, `(±1, ±(2+φ), ±2φ)`, `(±φ, ±2, ±(2φ+1))` and cyclic; pentagon normals
+`(0, ±1, ±φ)`, hexagon normals `(±1, ±1, ±1)` and `(0, ±φ, ±1/φ)`, cyclic. -/
+def tiPoly : Poly :=
+  ⟨cyc0 (1, 0) (0, 3) ++ cyc3 (1, 0) (2, 1) (0, 2) ++ cyc3 (0, 1) (2, 0) (1, 2),
+    cyc0 (1, 0) (0, 1) ++ cube1 ++ cyc0 (0, 1) (-1, 1), (4, 0), tiFaces⟩
 
 end DictoHeptahedraProof

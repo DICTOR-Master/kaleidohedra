@@ -171,3 +171,49 @@ New modules (copies in `lean/`): `Glue.lean` (gluing the cones), `ZPhi.lean` (ex
   - The lattice refinement (M2), M3, M4.
   - The cube and octahedron builds.
   - Steinitz (cited).
+
+## Lean, skins 2 and 3 and M4 (4 Dec)
+Entry: 55 compared theorems, no sorry. All 55 use only axioms among propext, Classical.choice, Quot.sound. The comparator
+(Lean kernel, NanoDa, con-ron) accepts the Solution. Not submitted, not public.
+
+Skins 2 and 3 (`GCOps.lean`, `Iso.lean`, `IsoData.lean`, `FaceData.lean`):
+- `ico_skin2_C180`, `ico_skin3_C320`, `dod_skin2_C540`, `dod_skin3_C960`: the bond graph of skin d is isomorphic to C180, C320
+  (GP(3,0), GP(4,0)) and C540, C960 (GP(3,3), GP(4,4)). Together with skins 0 and 1, this matches the range checked in Python.
+- Member numbering now works for every d (`tileList`, `tileCode` follow `skinTile`). The skin 0 and 1 certificates were
+  regenerated for it.
+- The Goldberg graphs are built independently, with no reference to the heptahedra:
+  - start from the dodecahedron and the truncated icosahedron (coordinates, as before);
+  - chamfer: C80, C240, C320 = chamfer of C80, C960 = chamfer of C240;
+  - leapfrog: C180 = leapfrog of C60, C540 = leapfrog of C180.
+  - Both operations act on a plane graph given with its faces.
+  - Every stage is a table checked against its definition by the kernel (`pg*_eq`). Each is cubic with 12 pentagons, the rest
+    hexagons (Python check).
+  - Cited, not formalised: the chamfer and the leapfrog are the Goldberg–Coxeter operations GC(2,0) and GC(1,1), and they
+    multiply the class as Eisenstein integers (Dutour Sikirić and Deza 2004). So (1,1)·(1,1) = class (3,0) and
+    (3,0)·(1,1) = (3,3).
+- Each isomorphism is a permutation found by networkx and checked by the kernel.
+- Cost on 2 cores (CPUs 22-23) of the host:
+  - clean `lake build`: 4 min 40 s, peak 16.6 GB (from `Iso.lean`: 2 min 40 s);
+  - comparator with three kernels: 11 min 10 s, peak 0.84 GB.
+  - Within the Palomar limits (32 GB; 330 min verify), so d = 3 was kept.
+
+M4 (`OctBody.lean`, `OcData.lean` from `scripts/gen_oc.py`, `OcIsoData.lean` from `scripts/iso_find3.py`, `OcBuilds.lean`):
+- `octBody`: the 8 half cubes of the octahedron with vertices ±3e_i form exactly the truncated octahedron
+  |x_i| <= 2, |x0|+|x1|+|x2| <= 3.
+- `octBody_disjoint`: two of the half cubes meet only on a coordinate plane.
+- The octahedron build (8 cones) and the cube build (24 cones, tetrakis hexahedron) are closed fans from exact coordinates:
+  `oct_closedFan`, `cub_closedFan`, `oct_surface`, `cub_surface`.
+  - Certificate format: separation certificates may now also be a sum of two directions (`sepF0`, `v > w`). The octahedron
+    needs it, for example the plane (0,1,1) between two faces sharing one vertex. The I and D data are unchanged.
+- `oct_network`, `cub_network`: the global network theorem for these two builds.
+- `oct_bonds`, `cub_bonds`: 8(d+1)^2 and 24(d+1)^2 members, three bonds each, 12(d+1)^2 and 36(d+1)^2 bonds.
+- The swap (Figure 10), both graphs from coordinates:
+  - `oct_skin0_Q3`: the octahedron build's body has the bond network of the cube;
+  - `cub_skin0_truncOct`: the cube build's body has the network of the truncated octahedron, the permutohedron of order 4.
+- Python on the Lean-printed networks:
+  - octahedron skin 1: 6 squares + 12 hexagons;
+  - cube skin 1: 6 squares + 44 hexagons, as in the paper.
+
+M2 (lattice refinement) is not done. Without a formal definition of the class of a sphere triangulation, the statement "class
+(h,k) cut into (d+1)^2 gives ((d+1)h,(d+1)k)" reduces to scaling a lattice vector. The real content is the definition: the
+12 degree-5 vertices on the triangular-lattice net. That is open, and needs its own milestone.

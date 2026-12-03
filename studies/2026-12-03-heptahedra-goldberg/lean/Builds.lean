@@ -73,10 +73,13 @@ def chkWall (B : BData) (N t k : ℕ) : Bool :=
       (zvSmul (B.wN t k).2.1 (B.dir (B.triN t (perm6N (B.sgN t k) 1).val))))
       (zvSmul (B.wN t k).2.2.1 (B.dir (B.triN t (perm6N (B.sgN t k) 2).val))))
 
-/-- The separating form of a certificate: the cross product of two corner directions, or one direction; negated on a flag. -/
+/-- The separating form of a certificate `(v, w, flip, k)`: the cross product of two corner directions (`v < w`), one direction
+(`v = w`) or the sum of two (`v > w`); negated on the flag. -/
+def sepF0 (B : BData) (v w : ℕ) : ZV :=
+  if v < w then zvCross (B.dir v) (B.dir w) else if v = w then B.dir v else zvAdd (B.dir v) (B.dir w)
+
 def sepF (B : BData) (c : ℕ × ℕ × Bool × ℕ) : ZV :=
-  if c.2.2.1 then zvNeg (if c.1 = c.2.1 then B.dir c.1 else zvCross (B.dir c.1) (B.dir c.2.1))
-  else (if c.1 = c.2.1 then B.dir c.1 else zvCross (B.dir c.1) (B.dir c.2.1))
+  if c.2.2.1 then zvNeg (sepF0 B c.1 c.2.1) else sepF0 B c.1 c.2.1
 
 def chkSep (B : BData) (t t' : ℕ) : Bool :=
   if t = t' ∨ B.partN t 0 = t' ∨ B.partN t 1 = t' ∨ B.partN t 2 = t' then true

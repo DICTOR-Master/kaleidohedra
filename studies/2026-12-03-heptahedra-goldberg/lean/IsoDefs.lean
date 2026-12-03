@@ -7,7 +7,7 @@ public import DictoHeptahedra.GPGraphs
 @[expose] public section
 
 /-!
-# Graph isomorphism certificates for skins 0 and 1
+# Graph isomorphism certificates for skins
 
 The members of skin `d ≤ 1` of a build are numbered (`memIdx`, `memEnum`); the bond partners of member `a` are the numbers
 `nbrIdxs a` (from `nbr`, `Glue.lean`). A certificate is a permutation `π` (with its inverse) of `0, …, M - 1`; `isoOk` checks
@@ -19,17 +19,17 @@ With Claude (Anthropic).
 
 namespace DictoHeptahedraProof
 
-/-- The members of skin `d` in one cone, for `d = 0` and `d = 1`. -/
-def tileList (d : ℕ) : List Tile :=
-  if d = 0 then [Sum.inl 0] else [Sum.inl (eIdx 0), Sum.inl (eIdx 1), Sum.inl (eIdx 2), Sum.inr 0]
+/-- The members of skin `d` in one cone, in the order of `skinTile d` on `[0, d]²`. -/
+def tileList (d : ℕ) : List Tile := (List.range ((d + 1) ^ 2)).map fun c => skinTile d (c / (d + 1), c % (d + 1))
 
 /-- The member with number `a`. -/
 def memEnum (N d : ℕ) (hN : 0 < N) (a : ℕ) : Fin N × Tile :=
   (⟨a / (tileList d).length % N, Nat.mod_lt _ hN⟩, (tileList d).getD (a % (tileList d).length) (Sum.inl 0))
 
-/-- The position of a member of skin `d ≤ 1` in `tileList d`. -/
+/-- The position of a member of skin `d` in `tileList d`. -/
 def tileCode (d : ℕ) (X : Tile) : ℕ :=
-  if d = 0 then 0 else Sum.elim (fun n => if n 0 = 1 then 0 else if n 1 = 1 then 1 else 2) (fun _ => 3) X
+  Sum.elim (fun n => (n 0).toNat * (d + 1) + (n 1).toNat)
+    (fun m => ((d : ℤ) - m 1).toNat * (d + 1) + ((d : ℤ) - m 0).toNat) X
 
 /-- The number of a member. -/
 def memIdx (d : ℕ) {N : ℕ} (P : Fin N × Tile) : ℕ := P.1 * (tileList d).length + tileCode d P.2
@@ -45,53 +45,48 @@ def isoOk (B : BData) (N d : ℕ) (hN : 0 < N) (M : ℕ) (gp : ℕ → List ℕ)
     (nbrIdxs B N d hN a).all (fun y => decide (y < M) && decide (pi.getD y 0 ∈ gp (pi.getD a 0))) &&
     (gp (pi.getD a 0)).all (fun x => decide (x ∈ (nbrIdxs B N d hN a).map fun y => pi.getD y 0))
 
-lemma tileList_length (d : ℕ) (hd : d ≤ 1) : (tileList d).length = (d + 1) ^ 2 := by
-  interval_cases d <;> rfl
+lemma tileList_length (d : ℕ) : (tileList d).length = (d + 1) ^ 2 := by
+  simp [tileList]
 
-lemma tileCode_spec {d : ℕ} (hd : d ≤ 1) {X : Tile} (hX : inSkin d X) :
+lemma divmod_pair {d i j : ℕ} (hj : j ≤ d) : (i * (d + 1) + j) / (d + 1) = i ∧ (i * (d + 1) + j) % (d + 1) = j := by
+  have h : 0 < d + 1 := by omega
+  refine ⟨?_, ?_⟩
+  · rw [Nat.add_comm, Nat.add_mul_div_right _ _ h, Nat.div_eq_of_lt (by omega), zero_add]
+  · rw [Nat.add_comm, Nat.add_mul_mod_self_right, Nat.mod_eq_of_lt (by omega)]
+
+lemma tileCode_spec {d : ℕ} {X : Tile} (hX : inSkin d X) :
     tileCode d X < (tileList d).length ∧ (tileList d).getD (tileCode d X) (Sum.inl 0) = X := by
-  interval_cases d
-  · rcases X with n | m
-    · obtain ⟨⟨h0, h1, h2⟩, hs⟩ := hX
-      simp only [isum] at hs
-      have hn : n = 0 := by
-        funext l; rcases fin3_cases l with rfl | rfl | rfl <;> simp <;> omega
-      subst hn
-      simp [tileCode, tileList]
-    · exfalso
-      obtain ⟨⟨h0, h1, h2⟩, hs⟩ := hX
-      simp only [isum] at hs
-      omega
-  · rcases X with n | m
-    · obtain ⟨⟨h0, h1, h2⟩, hs⟩ := hX
-      simp only [isum] at hs
-      have c : (n 0 = 1 ∧ n 1 = 0 ∧ n 2 = 0) ∨ (n 0 = 0 ∧ n 1 = 1 ∧ n 2 = 0) ∨ (n 0 = 0 ∧ n 1 = 0 ∧ n 2 = 1) := by
-        omega
-      rcases c with ⟨a, b, c⟩ | ⟨a, b, c⟩ | ⟨a, b, c⟩
-      · have hn : n = eIdx 0 := by
-          funext l; rcases fin3_cases l with rfl | rfl | rfl <;> simp [eIdx, a, b, c]
-        subst hn
-        simp [tileCode, tileList, eIdx]
-      · have hn : n = eIdx 1 := by
-          funext l; rcases fin3_cases l with rfl | rfl | rfl <;> simp [eIdx, a, b, c]
-        subst hn
-        simp [tileCode, tileList, eIdx]
-      · have hn : n = eIdx 2 := by
-          funext l; rcases fin3_cases l with rfl | rfl | rfl <;> simp [eIdx, a, b, c]
-        subst hn
-        simp [tileCode, tileList, eIdx]
-    · obtain ⟨⟨h0, h1, h2⟩, hs⟩ := hX
-      simp only [isum] at hs
-      have hm : m = 0 := by
-        funext l; rcases fin3_cases l with rfl | rfl | rfl <;> simp <;> omega
-      subst hm
-      simp [tileCode, tileList]
+  rw [tileList_length]
+  have key : ∀ i j : ℕ, i ≤ d → j ≤ d → skinTile d (i, j) = X → i * (d + 1) + j < (d + 1) ^ 2 ∧
+      (tileList d).getD (i * (d + 1) + j) (Sum.inl 0) = X := fun i j hi hj h => by
+    have hc : i * (d + 1) + j < (d + 1) ^ 2 := by nlinarith
+    refine ⟨hc, ?_⟩
+    rw [List.getD_eq_getElem _ _ (by rw [tileList_length]; exact hc)]
+    simp only [tileList, List.getElem_map, List.getElem_range]
+    rw [(divmod_pair hj).1, (divmod_pair hj).2, h]
+  rcases X with n | m
+  · obtain ⟨⟨h0, h1, h2⟩, hs⟩ := hX
+    simp only [isum] at hs
+    refine key (n 0).toNat (n 1).toNat (by omega) (by omega) ?_
+    unfold skinTile
+    rw [if_pos (by simp only; omega)]
+    congr 1
+    funext l
+    rcases fin3_cases l with rfl | rfl | rfl <;> simp <;> omega
+  · obtain ⟨⟨h0, h1, h2⟩, hs⟩ := hX
+    simp only [isum] at hs
+    refine key ((d : ℤ) - m 1).toNat ((d : ℤ) - m 0).toNat (by omega) (by omega) ?_
+    unfold skinTile
+    rw [if_neg (by simp only; omega)]
+    congr 1
+    funext l
+    rcases fin3_cases l with rfl | rfl | rfl <;> simp <;> omega
 
-lemma memEnum_memIdx {N d : ℕ} (hN : 0 < N) (hd : d ≤ 1) {P : Fin N × Tile} (hP : inSkin d P.2) :
+lemma memEnum_memIdx {N d : ℕ} (hN : 0 < N) {P : Fin N × Tile} (hP : inSkin d P.2) :
     memEnum N d hN (memIdx d P) = P ∧ memIdx d P < N * (d + 1) ^ 2 := by
   obtain ⟨t, X⟩ := P
-  obtain ⟨hi, hg⟩ := tileCode_spec hd hP
-  have hL : 0 < (tileList d).length := by rw [tileList_length d hd]; positivity
+  obtain ⟨hi, hg⟩ := tileCode_spec hP
+  have hL : 0 < (tileList d).length := by rw [tileList_length d]; positivity
   have hdiv : (t * (tileList d).length + tileCode d X) / (tileList d).length = t := by
     rw [Nat.add_comm, Nat.add_mul_div_right _ _ hL, Nat.div_eq_of_lt hi, zero_add]
   have hmod : (t * (tileList d).length + tileCode d X) % (tileList d).length = tileCode d X := by
@@ -100,20 +95,20 @@ lemma memEnum_memIdx {N d : ℕ} (hN : 0 < N) (hd : d ≤ 1) {P : Fin N × Tile}
   · simp only [memEnum, memIdx, hdiv, hmod, Nat.mod_eq_of_lt t.2]
     exact Prod.ext rfl hg
   · simp only [memIdx]
-    rw [← tileList_length d hd]
+    rw [← tileList_length d]
     have := t.2
     nlinarith
 
 /-- **A passing certificate gives a graph isomorphism.** -/
 theorem iso_of_check {N : ℕ} {s : Fin N → Fin 3 → (Fin 3 → ℝ)} {B : BData} (hF : ClosedFan s (bPart B N) (bSg B N) (bSg' B N))
-    (hN : 0 < N) (d : ℕ) (hd : d ≤ 1) (gp : ℕ → List ℕ) (pi piInv : List ℕ)
+    (hN : 0 < N) (d : ℕ) (gp : ℕ → List ℕ) (pi piInv : List ℕ)
     (hc : isoOk B N d hN (N * (d + 1) ^ 2) gp pi piInv = true) :
     Nonempty (bondGraph s d ≃g listGraph (N * (d + 1) ^ 2) gp) := by
   set M := N * (d + 1) ^ 2 with hMdef
   simp only [isoOk, List.all_eq_true, List.mem_range, Bool.and_eq_true, decide_eq_true_eq] at hc
   -- the numbering of members
   have hEI : ∀ P : skinMembers (N := N) d, memEnum N d hN (memIdx d P.1) = P.1 ∧ memIdx d P.1 < M := fun P =>
-    memEnum_memIdx hN hd (mem_skinMembers.mp P.2)
+    memEnum_memIdx hN (mem_skinMembers.mp P.2)
   have hidx_inj : ∀ P Q : skinMembers (N := N) d, memIdx d P.1 = memIdx d Q.1 → P = Q := fun P Q h => by
     apply Subtype.ext
     rw [← (hEI P).1, ← (hEI Q).1, h]
