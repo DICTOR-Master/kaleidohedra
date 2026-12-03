@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>The stars of the DICTO Heptahedra</title>
+<link rel="stylesheet" href="../../paper.css">
+<style>table{font-size:8.6pt;width:100%;border-collapse:collapse} td,th{padding:2px 5px;vertical-align:top;border-bottom:0.3pt solid #ccc;text-align:left} th{background:#f3efe4} figure{margin:4mm 0} figure img{width:100%} figcaption{font-size:8.6pt}</style>
+</head><body>
+<img class="logo" src="../../dicto-logo.png" alt="DICTO">
+<h1>The stars of the DICTO Heptahedra<br><span style="font-size:0.7em;font-weight:normal">What the cut corners build: a report for DICTO</span></h1>
+<div class="meta"><b>DICTO</b> · report for reading, 4 December 2026 · not a paper · studies 2026-12-03-to-turn and 2026-12-04-star-law · with Claude (Anthropic).</div>
+<div class="status"><b>Status (report, not for publication).</b> Every result below is exact (rational arithmetic) unless marked numerical. The volume statements were worked by hand. Homes proposed: the star law and the 1/9 law for #126's next version; the c and h stars with silence and sonar for #127 v2. Names of the dented forms are DICTO's choice.</div>
+
+<p><b>What is known, what is new, what is answered.</b> Known: the DICTO Heptahedra cut (#126): each cell of a honeycomb is cut into tetrahedra from its centre, and each tetrahedron keeps its centre corner and loses its three outer corners at a third. The tetrahedral-octahedral honeycomb and its 60° turned layers (the close-packed stackings, fcc and hcp) are classical. New here: the cut corners do not scatter. They gather round each point into one solid <b>star</b>, and in the close-packed stackings the stars alone carry the stacking letter. Question answered (DICTO, 3 Dec): what do the cut corners build, are they like the Vacuus, are they atomic, can they be heard, and do they fill space alone?</p>
+
+<h2>1. T and O heptahedra connect and turn</h2>
+<p>Cut the tetrahedra and octahedra between two close-packed layers into their centre pyramids, and cut each pyramid's three outer corners at a third: these are the T and O DICTO Heptahedra. Checked exactly for the words ccccc, hhhhh, chchc and chcchchcc:</p>
+<ul>
+<li>they fill space in every stacking, with the stars at the atoms;</li>
+<li>across a c plane a T meets an O hexagon to hexagon; across an h plane T meets T and O meets O, and each T–T pair is a triangular bipyramid (cut as two tetrahedra, 4 + 4 heptahedra, not as the six-heptahedra body of #127 Theorem 5);</li>
+<li>turning one half 60° about an atom's axis flips exactly that plane's letter and keeps every heptahedron whole (up to 3,344 in the region). Only the stars on that plane change.</li>
+</ul>
+<p>Contrast: in the rhombic dodecahedron's own heptahedra build, the turning plane cuts 12 of the 48 pieces, and the TRD replaces them with 12 new ones of two shapes (6 + 6). Here no piece is cut.</p>
+
+<h2>2. The two stars</h2>
+<p>At every atom, 48 cut corners (24 from T, 24 from O heptahedra) gather into one solid star, of volume √2/18 for edge 1. The stars fill exactly 1/9 of space and the heptahedra 8/9.</p>
+<p><b>The c star is a cuboctahedron with its eight triangles dented in.</b> Its outline is a one-third copy of the cuboctahedron of the atom's 12 neighbours. The six squares stay flat: each lies on an octahedral cell, whose centre sits exactly on the square. Each triangle is pushed in to a three-sided pit whose deepest point is a third of the way to a tetrahedron centre. The pits take exactly 1/10 of the outline's volume.</p>
+<p><b>The h star is the c star with one half turned 60°.</b> Its outline is the triangular orthobicupola (Johnson solid J27): the cuboctahedron with one half turned, same eight triangles and six squares, the same pits. Their lower halves are identical.</p>
+<figure><img src="figures/row1.png" alt="c and h stars"><figcaption><b>Figure 1.</b> Left to right: c star; h star; c star with its upper half lifted; h star with its upper half lifted. Red: corners from T heptahedra; yellow: from O heptahedra. The lower halves are identical; the upper halves differ by a 60° turn.</figcaption></figure>
+<figure><img src="figures/row2.png" alt="axis views and sonar"><figcaption><b>Figure 2.</b> Left: c and h stars viewed down the 3-fold axis. Right: c and h stars painted by sonar echo (distance from the atom), dark violet at the deepest pit, yellow at the tips.</figcaption></figure>
+
+<h2>3. Vacuus and atomic</h2>
+<p><b>Vacuus.</b> In DICTO's #87 the Vacuus of a solid is one fin per edge (the triangle from the centre to that edge) and one strut per corner. Each corner of a star has four faces: two on the Vacuus fins of the edges through the atom, one on a cell face (all three inner walls, shared in pairs), and one outer face. The outer face is exactly a one-third copy of the Vacuus fin from the cell's centre to the edge opposite the atom. So each close-packed star's surface is 48 one-third Vacuus fins: a one-third Vacuus wrapped round its atom.</p>
+<p><b>Atomic.</b> Each star has 27 corner points: the atom, a third of the way to its 12 neighbours (the tips), and a third of the way to the 14 corners of its Voronoi cell (the pits and square centres): the rhombic dodecahedron for c, the trapezo-rhombic dodecahedron for h. So each star joins the atom's neighbour shell and its Voronoi cell.</p>
+
+<h2>4. The star law in other honeycombs</h2>
+<p>The same cut in four honeycombs, nine stars, exact. The stars are always solid. The surface is one-third Vacuus fins at every face centre and at the vertices of triangle-faced cells; elsewhere it is thirds of the walls from a cell centre to a face centre and a vertex. The cell centres round a vertex are its Voronoi corners when the cells are the Delaunay cells of the vertices.</p>
+<table>
+<tr><th>Honeycomb</th><th>Point</th><th>Corners</th><th>Surface = 1/3 Vacuus fins</th><th>Centres = Voronoi corners</th></tr>
+<tr><td>tetrahedral-octahedral</td><td>vertex</td><td>48</td><td>48 of 48</td><td>yes (RD)</td></tr>
+<tr><td>cubic</td><td>vertex / face centre</td><td>48 / 8</td><td>0 of 48 / 8 of 8</td><td>yes (cube)</td></tr>
+<tr><td>bitruncated cubic (permutahedra)</td><td>vertex / square / hexagon centre</td><td>24 / 8 / 12</td><td>0 of 24 / 8 of 8 / 12 of 12</td><td>yes</td></tr>
+<tr><td>rhombic dodecahedral</td><td>3-fold / 4-fold vertex / rhombus centre</td><td>24 / 48 / 8</td><td>0 of 24 / 0 of 48 / 8 of 8</td><td>no</td></tr>
+</table>
+<figure><img src="figures/row3.png" alt="cube and permutahedron stars"><figcaption><b>Figure 3.</b> The cube star (48 corners, from the 8 cubes round a vertex) and the permutahedron star (24 corners, from 4 truncated octahedra), plain and with sonar colours (each shown at the same size).</figcaption></figure>
+
+<h2>5. Silence and sonar</h2>
+<p><b>Silence</b> (Tacitus, working definition of 25 November; degrees 1 to 12, 50 digits). The c star's faces, tips and pits are all silent in degrees 1, 2, 3, 5, 7, 9, 11 and sound first at degree 4. The h star is silent only in degrees 1 and 2 and sounds already at degree 3. So degree 3 hears the letter. Control: the cube's faces are silent in degrees 1 to 3 and loud at 4.</p>
+<p><b>Sonar</b> (numerical). A ping from the atom gets one echo in every direction, from 0.204 (deepest pit) to 1/3 (tips). The lower hemispheres of the c and h stars echo identically; the upper ones differ by up to 0.082, the same pattern turned 60°.</p>
+<figure><img src="figures/star-sonar.png" alt="sonar maps"><figcaption><b>Figure 4.</b> Echo maps from the atom (longitude across, angle from the up axis down): c star, h star, and c minus h. The difference lies only in the upper hemisphere.</figcaption></figure>
+
+<h2>6. Do the stars fill space alone?</h2>
+<p>Exact search over periodic tilings by copies of one star, in the two orientations of the hexagonal frame, with translations in the star's own vertex module: with one copy per period, all 4,550 period lattices; with two copies, all 20,150. <b>No tiling, for the c star or the h star.</b> Controls: the rhombic dodecahedron found; the cuboctahedron none. This does not rule out larger periods, other orientations or other translations.</p>
+
+<h2>7. What it points to</h2>
+<p>(1) The star law and the 1/9 law: what the third cut builds in every honeycomb; short proof (a homothety), Lean next to #126 Theorem 8. (2) In close-packed stackings the heptahedra ignore the letter and the stars carry it: a companion to #127 Proposition 4 and the Loop Equality at 18 and 20. (3) Marks on the stars to force a stacking reduce to the paused keyed-site problem (48 states per site, the same as the keyed RD); not a new route.</p>
+<p class="note">Sources: the studies named above (scripts, logs and checks); #87 (Vacuus), #126, #127 drafts; Tacitus study of 25 November. Classical: tetrahedral-octahedral honeycomb and its gyrated form; Johnson solid J27; Voronoi cells of fcc (rhombic dodecahedron) and hcp (trapezo-rhombic dodecahedron).</p>
+</body></html>

@@ -10,8 +10,9 @@ Checked exactly for the words ccccc, hhhhh, chchc, chcchchcc (region of horizont
 - Honeycomb: every core edge in exactly 2 tetrahedra + 2 octahedra (angles 2·70.53° + 2·109.47° = 360°), every core face in 2
   cells, every core atom in 8 tetrahedra + 6 octahedra. No heptahedron crosses a layer plane (each lies in one cell).
 - Contacts across a layer plane: at every c plane only tetrahedron–octahedron, so T meets O hexagon to hexagon; at every h plane
-  only tetrahedron–tetrahedron and octahedron–octahedron (T–T, O–O). Each T–T pair is a triangular bipyramid, so the bipyramid
-  body of #127 Theorem 5 appears at every h plane.
+  only tetrahedron–tetrahedron and octahedron–octahedron (T–T, O–O). Each T–T pair is a triangular bipyramid, cut as two tetrahedra (4 + 4
+  heptahedra); CORRECTION 4 Dec: this is NOT the six-heptahedra bipyramid body of #127 Theorem 5 (cut from the bipyramid's centre),
+  as first stated here and in chat on 3 Dec.
 - The turn: the upper half turned 60° about the vertical axis through an atom of the middle layer is exactly the stacking with
   that one letter flipped (c ↔ h), and every heptahedron is kept whole (those below unmoved, those above turned): 2012–3344
   heptahedra in the region, all matched.
