@@ -1,0 +1,22 @@
+dodecahedron face-centre directions = icosa() vertices with x, y swapped (clean GP(n,n) drawn in the same orientation)
+D skin 0: 60 pieces (60 pieces + 0 window pieces), 90 bonds, each through one pentagon-on-pentagon contact (clipped); faces {5: 12, 6: 20} -> GP(1,1)
+   drawn: 30 of 60 pieces, 40 bonds, of them 30 round a 5-ring; 5-ring bonds in all 60
+D skin 1: 240 pieces (180 pieces + 60 window pieces), 360 bonds, each through one pentagon-on-pentagon contact (clipped); faces {5: 12, 6: 110} -> GP(2,2)
+   drawn: 120 of 240 pieces, 169 bonds, of them 30 round a 5-ring; 5-ring bonds in all 60
+D skin 2: 540 pieces (360 pieces + 180 window pieces), 810 bonds, each through one pentagon-on-pentagon contact (clipped); faces {5: 12, 6: 260} -> GP(3,3)
+   drawn: 270 of 540 pieces, 389 bonds, of them 30 round a 5-ring; 5-ring bonds in all 60
+clean GP(1,1): 60 vertices, faces {5: 12, 6: 20}; its 12 pentagons centred on the dodecahedron face centres
+clean GP(2,2): 240 vertices, faces {5: 12, 6: 110}; its 12 pentagons centred on the dodecahedron face centres
+clean GP(3,3): 540 vertices, faces {5: 12, 6: 260}; its 12 pentagons centred on the dodecahedron face centres
+I skin 0: 20 pieces, 30 bonds, faces {5: 12} -> GP(1,0)
+   drawn: 20 of 20 pieces, 30 bonds, of them 30 round a 5-ring; 5-ring bonds in all 30
+I skin 1: 80 pieces, 120 bonds, faces {5: 12, 6: 30} -> GP(2,0)
+   drawn: 40 of 80 pieces, 55 bonds, of them 30 round a 5-ring; 5-ring bonds in all 60
+clean GP(2,0): 80 vertices, faces {5: 12, 6: 30}; pentagons on the icosahedron corners
+GP(2,1) set: 140 heptahedra, shapes (by triangle, largest perimeter first) {0: 20, 1: 60, 2: 60}, all one hand; body 210 bonds, faces {5: 12, 6: 60}
+   drawn: 70 of 140 pieces, 97 bonds, of them 30 round a 5-ring; 5-ring bonds in all 60
+clean GP(2,1) from the same triangulation: 140 vertices, faces {5: 12, 6: 60}
+cube body: 24 pieces, 36 bonds, faces {4: 6, 6: 8}
+   drawn: 24 of 24 pieces, 36 bonds, of them 24 round a 4-ring; 4-ring bonds in all 24
+truncated octahedron (permutations of (0, ±1, ±2), the permutahedron of order 4): 24 vertices, faces {4: 6, 6: 8}
+FINAL ok
