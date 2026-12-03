@@ -274,7 +274,11 @@ camera.position.set(6, 5, 8);
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, stencil: true });   // stencil: the Queens lens's round window
 renderer.setSize(window.innerWidth, window.innerHeight);
-renderer.setPixelRatio(window.devicePixelRatio * QUALITY_PIXEL_RATIO_FACTOR[getSettings().quality]);
+// The frame-rate guard below may lower the drawing resolution for this visit only (sessionQualityCap); the saved choice is never changed.
+let sessionQualityCap = null;
+const effectiveQuality = (q = getSettings().quality) => (sessionQualityCap !== null && QUALITY_LEVELS_ASCENDING.indexOf(sessionQualityCap) < QUALITY_LEVELS_ASCENDING.indexOf(q) ? sessionQualityCap : q);
+const applyPixelRatio = (q) => renderer.setPixelRatio(window.devicePixelRatio * QUALITY_PIXEL_RATIO_FACTOR[effectiveQuality(q)]);
+applyPixelRatio();
 document.getElementById('fps-meter')?.classList.toggle('visible', getSettings().showFPSMeter);
 renderer.localClippingEnabled = true; // required once, globally, for any clippingPlanes to take effect
 renderer.domElement.id = 'scene-canvas';
@@ -652,7 +656,7 @@ onSettingsChange((s) => {
   renderProjectionButton();
   camera.updateProjectionMatrix();
   controls.rotateSpeed = s.sensitivity;
-  renderer.setPixelRatio(window.devicePixelRatio * QUALITY_PIXEL_RATIO_FACTOR[s.quality]);
+  applyPixelRatio(s.quality);
   document.getElementById('fps-meter')?.classList.toggle('visible', s.showFPSMeter);
   applyTranslations();
   if (languageSelect && languageSelect.value !== s.language) languageSelect.value = s.language;
@@ -7418,6 +7422,9 @@ const FPS_SAMPLE_MS = 1000;
 const FPS_DEGRADE_THRESHOLD = 24;
 const FPS_SUSTAINED_LOW_SAMPLES = 5; // ~5 consecutive low samples before acting -- avoids reacting to one bad second
 const FPS_DEGRADE_COOLDOWN_MS = 15000; // lets a new quality level actually take effect before checking again
+const FPS_RECOVER_THRESHOLD = 45; // a lowered visit steps back up once the frame rate is good again
+const FPS_SUSTAINED_HIGH_SAMPLES = 8;
+let highFPSSampleStreak = 0;
 let fpsFrameCount = 0;
 let fpsSampleWindowStart = performance.now();
 let lowFPSSampleStreak = 0;
@@ -7473,17 +7480,26 @@ function animate(frameTime = performance.now()) {
     if (meterEl) meterEl.textContent = `${fps.toFixed(0)} FPS`;
 
     lowFPSSampleStreak = fps < FPS_DEGRADE_THRESHOLD ? lowFPSSampleStreak + 1 : 0;
-    const currentLevelIdx = QUALITY_LEVELS_ASCENDING.indexOf(getSettings().quality);
+    highFPSSampleStreak = fps >= FPS_RECOVER_THRESHOLD ? highFPSSampleStreak + 1 : 0;
+    const currentLevelIdx = QUALITY_LEVELS_ASCENDING.indexOf(effectiveQuality());
     if (
       lowFPSSampleStreak >= FPS_SUSTAINED_LOW_SAMPLES &&
       currentLevelIdx > 0 &&
       now - lastDegradeAt > FPS_DEGRADE_COOLDOWN_MS
     ) {
-      const nextLevel = QUALITY_LEVELS_ASCENDING[currentLevelIdx - 1];
-      updateSettings({ quality: nextLevel });
+      // Lowered for this visit only (never saved), so the next visit and any lighter view draw sharp again.
+      sessionQualityCap = QUALITY_LEVELS_ASCENDING[currentLevelIdx - 1];
+      applyPixelRatio();
       lastDegradeAt = now;
       lowFPSSampleStreak = 0;
-      showHudPrompt(`Performance: frame rate has been low, so graphics quality was automatically reduced to ${nextLevel}. Change it back anytime in Settings.`, 6000);
+      highFPSSampleStreak = 0;
+      showHudPrompt(`Performance: frame rate has been low, so drawing is at ${sessionQualityCap} quality for now; it returns to your setting when the frame rate recovers.`, 6000);
+    } else if (sessionQualityCap !== null && highFPSSampleStreak >= FPS_SUSTAINED_HIGH_SAMPLES && now - lastDegradeAt > FPS_DEGRADE_COOLDOWN_MS) {
+      const up = QUALITY_LEVELS_ASCENDING[currentLevelIdx + 1];
+      sessionQualityCap = !up || QUALITY_LEVELS_ASCENDING.indexOf(up) >= QUALITY_LEVELS_ASCENDING.indexOf(getSettings().quality) ? null : up;
+      applyPixelRatio();
+      lastDegradeAt = now;
+      highFPSSampleStreak = 0;
     }
   }
 
