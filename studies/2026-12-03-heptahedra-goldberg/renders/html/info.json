@@ -51,15 +51,19 @@
 "legendA": [
 [
 "#8a5cc4",
-"dodecahedron planes (12)"
+"dodecahedron (12)"
+],
+[
+"#93b0e4",
+"icosahedron (20)"
 ],
 [
 "#c1c7ce",
-"rhombic triacontahedron planes (30)"
+"rhombic triacontahedron (30)"
 ],
 [
 "#b3a489",
-"other planes (60, 240)"
+"other (240)"
 ],
 [
 "#66635d",
@@ -67,24 +71,25 @@
 ]
 ],
 "mutedA": [
-"icosahedron planes (20)"
+"icosahedron (20)",
+"other (60)"
 ],
 "legendB": [
 [
 "#8a5cc4",
-"dodecahedron planes (12)"
+"dodecahedron (12)"
 ],
 [
 "#488e48",
-"cube planes (6)"
+"cube (6)"
 ],
 [
 "#c1c7ce",
-"rhombic triacontahedron planes (30)"
+"rhombic triacontahedron (30)"
 ],
 [
 "#b3a489",
-"other planes (60)"
+"other (60)"
 ]
 ],
 "panels": {
@@ -103,34 +108,36 @@
 "A skin 1": {
 "all": {
 "D": 60,
-"RT2": 60,
-"X": 120
+"I2": 120,
+"RT2": 60
 },
 "shown": {
 "D": 30,
-"RT2": 30,
-"X": 60
+"I2": 60,
+"RT2": 30
 }
 },
 "A GP(2,2)": {
 "RT2": 30,
-"muted I2": 20,
-"X": 60,
+"I2": 20,
+"muted X": 60,
 "D": 12
 },
 "A skin 2": {
 "all": {
 "D": 60,
-"X": 480
+"I2": 120,
+"X": 360
 },
 "shown": {
 "D": 30,
-"X": 240
+"I2": 60,
+"X": 180
 }
 },
 "A GP(3,3)": {
 "X": 240,
-"muted I2": 20,
+"I2": 20,
 "D": 12
 },
 "B I skin 0": {

@@ -11,8 +11,8 @@
 # plane family of its axis, coloured exactly as in #124 (the Aequi colours of hs_page_data.py): 5-fold dodecahedron planes (violet),
 # 3-fold icosahedron planes (light blue), 2-fold rhombic triacontahedron planes (light grey), other directions tan ("other planes",
 # checked not to be rhombic dodecahedron directions); octahedral builds: 4-fold cube planes (green), 3-fold octahedron planes
-# (yellow), 2-fold rhombic dodecahedron planes (tan). A piece (or window piece) takes the family of the corner of its triangle nearest
-# to its centre's direction (ties: 5-fold, 4-fold, 3-fold, 2-fold, other). A cage face takes its corner's family colour only if that
+# (yellow), 2-fold rhombic dodecahedron planes (tan). A piece (or window piece) takes the family of the highest-symmetry corner of its
+# triangle (5-fold, 4-fold, 3-fold, 2-fold, other; coordinator's correction 3 Dec, so that the pentagon rings show). A cage face takes its corner's family colour only if that
 # colour is on a piece of the same row (column in Figure 7), else a muted grey. Bonds one neutral light colour.
 # Checks printed, then FINAL ok.  With Claude (Anthropic).
 import os, sys, math, itertools, collections, json
@@ -85,7 +85,7 @@ def tri_corners(X, k, d):
 
 def build(T, d, frame):
     """skin d of the build cut from the tetrahedra T (kept corner O = 0): pieces, bond graph (model), bond paths through the contacts,
-    and each piece's plane family (nearest corner of its triangle to its centre's direction)"""
+    and each piece's plane family (the highest-symmetry corner of its triangle)"""
     G, _, _ = graph_from_tets(T, d)
     P = {}
     for t, X in enumerate(T):
@@ -104,13 +104,17 @@ def build(T, d, frame):
                 if m is not None: hits.append((len(F1), len(F2), m))
         assert len(hits) == 1 and hits[0][:2] == (5, 5), (p, q, hits)       # every bond: exactly one contact, pentagon on pentagon
         paths.append((cen[p], hits[0][2], cen[q], p, q))
-    fams, corners, ties = {}, {}, 0
+    fams, corners, ring = {}, {}, collections.defaultdict(list)
     for k in P:
-        cs = tri_corners(T[k[1]], k, d); u = unit(cen[k])
-        for c in cs: corners[key(unit(c))] = fam(c, frame)
-        sc = [(float(unit(c) @ u), fam(c, frame)) for c in cs]
-        best = max(s for s, _ in sc); cand = [f for s, f in sc if s > best - 1e-9]
-        ties += len(cand) > 1; fams[k] = min(cand, key=PRI.get)
+        cs = tri_corners(T[k[1]], k, d)
+        fs = [fam(c, frame) for c in cs]
+        for c, f in zip(cs, fs): corners[key(unit(c))] = f; ring[key(unit(c))].append(k)
+        fams[k] = min(fs, key=PRI.get)                                   # the highest-symmetry corner of its triangle
+    # ring check: for each corner (= cage face), are all the pieces of its triangles (its ring) in its family's colour?
+    ties = collections.defaultdict(lambda: [0, 0])
+    for c, ks in ring.items():
+        f = corners[c]; ties[f][1] += 1; ties[f][0] += all(FAMCOL[fams[k]] == FAMCOL[f] for k in ks)
+    ties = {f: f'{a}/{b} rings whole' for f, (a, b) in sorted(ties.items(), key=lambda kv: PRI[kv[0]])}
     other = [kk for kk, f in corners.items() if f == 'X']
     assert not any(min(np.linalg.norm(np.array(kk) - w) for w in RD12) < 1e-6 for kk in other)   # 'other' corners: not rhombic dodecahedron directions
     return dict(P=P, G=G, cen=cen, paths=paths, fams=fams, corners=corners, ties=ties)
@@ -210,7 +214,7 @@ for d in (0, 1, 2):
     assert G.number_of_nodes() == 20 * Tn and set(dict(G.degree()).values()) == {3} and fc == {5: 12, 6: 10 * Tn - 10} and len(B['corners']) == 10 * Tn + 2
     nU = sum(1 for k in B['P'] if k[0] == 'U'); nW = len(B['P']) - nU
     LOG.append(f'D skin {d}: {len(B["P"])} pieces ({nU} + {nW} window), {G.number_of_edges()} bonds, faces {fc} -> GP({h},{h}); triangulation corners {len(B["corners"])} '
-               f'{count(B["corners"])}; pieces by family {count(B["fams"])} (ties broken by priority: {B["ties"]})')
+               f'{count(B["corners"])}; pieces by family {count(B["fams"])} rings in colour {B["ties"]}')
     parts, shown = skin_scene(B, DIR_D, SHRINK, [0.0040, 0.0030, 0.0024][d], [0.0060, 0.0045, 0.0036][d], name=f'skin {d} panel')
     scA.append(scene(parts, DIR_D)); PANELS[f'A skin {d}'] = dict(all=count(B['fams']), shown=shown)
     pts = geodesic(h, h); Vx, fcs, fp = goldberg_poly(pts, SWAP)
@@ -229,7 +233,7 @@ rowI = set(); BI = []
 for d in (0, 1):
     B = build(TI, d, FR_I); G = B['G']; fc = faces_count(G); h = d + 1; BI.append(B)
     assert G.number_of_nodes() == 20 * h * h and fc.get(5) == 12 and fc.get(6, 0) == 10 * h * h - 10 and set(fc) <= {5, 6}
-    LOG.append(f'I skin {d}: {len(B["P"])} pieces, {G.number_of_edges()} bonds, faces {fc} -> GP({h},0); corners {count(B["corners"])}; pieces {count(B["fams"])} (ties {B["ties"]})')
+    LOG.append(f'I skin {d}: {len(B["P"])} pieces, {G.number_of_edges()} bonds, faces {fc} -> GP({h},0); corners {count(B["corners"])}; pieces {count(B["fams"])} rings in colour {B["ties"]}')
     parts, shown = skin_scene(B, DIR_I, SHRINK, 0.0042, [0.0065, 0.0050][d], name=f'I skin {d} panel')
     scB.append(scene(parts, DIR_I)); INFO['B'][f'I{d}'] = [len(B['P']), G.number_of_edges()]; rowI |= set(B['fams'].values())
     PANELS[f'B I skin {d}'] = dict(all=count(B['fams']), shown=shown)
@@ -252,7 +256,7 @@ B = build(T21, 0, FR_I); G = B['G']; fc = faces_count(G)
 assert len(B['P']) == 140 and fc == {5: 12, 6: 60} and len(B['corners']) == 72
 byshape = collections.Counter((cls[k[1]], B['fams'][k]) for k in B['P'])
 LOG.append(f'GP(2,1) set: 140 heptahedra, shapes {dict(sorted(ncls.items()))}, one hand; body {G.number_of_edges()} bonds, faces {fc}; corners {count(B["corners"])}; '
-           f'pieces {count(B["fams"])} (ties {B["ties"]}); by (shape, family) {dict(sorted(byshape.items()))}')
+           f'pieces {count(B["fams"])} rings in colour {B["ties"]}; by (shape, family) {dict(sorted(byshape.items()))}')
 rowC = set(B['fams'].values())
 parts, shown = skin_scene(B, DIR_C, None, 0.0042, 0, name='(2,1) set panel'); scB.append(scene(parts, DIR_C)); PANELS['B (2,1) set'] = dict(all=count(B['fams']))
 parts, shown = skin_scene(B, DIR_C, SHRINK, 0.0040, 0.0050, name='(2,1) network panel'); scB.append(scene(parts, DIR_C)); PANELS['B (2,1) network'] = dict(shown=shown)
@@ -289,7 +293,7 @@ model = {frozenset(e) for e in Go.edges()}
 cube_iso = nx.is_isomorphic(Go, nx.hypercube_graph(3))
 assert Go.number_of_nodes() == 8 and Go.number_of_edges() == 12 and set(dict(Go.degree()).values()) == {3} and pent_pairs == model and cube_iso
 LOG.append(f'octahedron body network: 8 pieces, 12 bonds, degree 3; pentagon contacts of the real pieces = model bonds: {pent_pairs == model} ({len(pent_pairs)}); '
-           f'other contacts of positive area: {dict(other)}; isomorphic to the cube graph: {cube_iso}; corners {count(Bo["corners"])}; pieces {count(Bo["fams"])}')
+           f'other contacts of positive area: {dict(other)}; isomorphic to the cube graph: {cube_iso}; corners {count(Bo["corners"])}; pieces {count(Bo["fams"])} rings in colour {Bo["ties"]}')
 INFO['B']['O'] = [8, 12]
 parts, shown = skin_scene(Bo, DIR_K, None, 0.0045, 0, pull=0.12, name='octahedron body panel'); scB.append(scene(parts, DIR_K)); PANELS['B octahedron body'] = dict(shown=shown)
 parts, shown = skin_scene(Bo, DIR_K, SHRINK, 0.0045, 0.0075, name='octahedron network panel'); scB.append(scene(parts, DIR_K)); PANELS['B octahedron network'] = dict(shown=shown)
@@ -302,14 +306,14 @@ for f in FACES0(Vc, 2.0):
     for a, b in itertools.combinations(f, 2):
         if abs(math.dist(Vc[a], Vc[b]) - 2) < 1e-9: Tc.append((Fc_, Vc[a], Vc[b]))
 Bc = build(Tc, 0, OCT); G = Bc['G']; fc = faces_count(G); assert len(Bc['P']) == 24 and fc == {4: 6, 6: 8}
-LOG.append(f'cube body: 24 pieces, {G.number_of_edges()} bonds, faces {fc}; corners {count(Bc["corners"])}; pieces {count(Bc["fams"])} (ties {Bc["ties"]})')
+LOG.append(f'cube body: 24 pieces, {G.number_of_edges()} bonds, faces {fc}; corners {count(Bc["corners"])}; pieces {count(Bc["fams"])} rings in colour {Bc["ties"]}')
 parts, shown = skin_scene(Bc, DIR_K, SHRINK, 0.0045, 0.0075, name='cube network panel'); scB.append(scene(parts, DIR_K)); PANELS['B cube network'] = dict(shown=shown)
 famsB |= set(Bc['fams'].values())
 write(os.path.join(OUT, 'every.html'), scB)
 for Bx in BI + [B, Bo, Bc]:
     for k, n in collections.Counter(Bx['corners'].values()).items():
         if k in famsB: cornB[k].add(n)
-lab = lambda k, ns: f"{FAMNAME[k]} ({', '.join(str(n) for n in sorted(ns))})"
+lab = lambda k, ns: f"{FAMNAME[k].replace(' planes', '')} ({', '.join(str(n) for n in sorted(ns))})"
 INFO['legendA'] = [[FAMCOL[k], lab(k, cornA[k])] for k in sorted(famsA, key=PRI.get)] + \
                   [[MUTED, 'on no piece']]; INFO['mutedA'] = [lab(k, mutedA[k]) for k in sorted(mutedA, key=PRI.get)]
 INFO['legendB'] = [[FAMCOL[k], lab(k, cornB[k])] for k in sorted(famsB, key=lambda k: (PRI[k], k))]

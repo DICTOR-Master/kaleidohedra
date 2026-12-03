@@ -57,7 +57,7 @@ card('goldberg-skins.png', 'Skins of the dodecahedron build are Goldberg cages',
 
 B = I['B']; n0, b0 = B['I0']; n1, b1 = B['I1']; nc, bc, sh = B['C']; no, bo = B['O']
 card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
-     'Icosahedron build · the chiral set of class (2,1) · octahedron and cube builds swap: body truncated octahedron, network cube, and back',
+     'Every piece and cage face in the colour of the plane family of its corner of the triangulation · icosahedron build · the (2,1) set · octahedron and cube builds swap',
      [[(s('every', 0), 'body — C20 = GP(1,0)', f'{n0} pieces · {b0} bonds'),
        (s('every', 1), 'skin 1 — C80 = GP(2,0)', f'{n1 - 20} pieces + 20 window pieces · {b1} bonds'),
        (s('every', 2), 'C80 = GP(2,0)', '12 pentagons · 30 hexagons')],
