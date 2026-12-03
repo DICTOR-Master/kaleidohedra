@@ -48,7 +48,7 @@ for (const k of ['skewedRd13', 'bainRd13', 'bilinski13']) Object.assign(ROLE, { 
 // Crystal: which roles turn see-through (the shells), per chain.
 const CHAINS_GLASS = { karma: new Set(['ico']), dharma: new Set(['core', 'lj11']), bodhi: new Set(['copy']) };
 // Always see-through: an outer form, and the octet's cells round the pyrochlore view's tetrahedra.
-const ALWAYS_GLASS = new Set(['outer', 'octGlass', 'tetGlass']);
+const ALWAYS_GLASS = new Set(['outer', 'octGlass', 'tetGlass', 'heptaGap']);   // heptaGap: the Heptahedron Slider's gap round an edge
 const EDGE_COLOR = 0x0b1220;
 const SHRINK = 0.996; // see draw(): touching faces a hair apart
 const lang = () => getSettings().language;
@@ -101,13 +101,13 @@ export function filmOrder(list, named = []) {
  *  { start, stops: [{ u, v, key }], value(u), caption(v, L) } has one big slider (0..1000, snapping to its stops; words
  *  '<prefix>.param.<kind>') whose value reaches its views as opts.param, with a caption under it; a kind with xray: true is told of
  *  the X-ray cut as opts.xray; hideRows (['size', 'shells']) hides those sliders. rowWords { size, shells } gives those two sliders
- *  their own words (DICTONIC: Layers, Top layer); apartTo { kind: view } switches that kind to the view when Pull apart moves; a kind's maxSize may be a function (per device). A kind with web(size, o) (DICTONIC,
+ *  their own words (DICTONIC: Layers, Top layer); apartTo { kind: view } switches that kind to the view when Pull apart moves; a kind's maxSize may be a function (per device), given the value of the kind's slider. A kind with web(size, o) (DICTONIC,
  *  DICTO 2026-10-25: the web of bonds) gets a Web button: the pieces turn see-through and a gold rod joins the anchors of every two
  *  pieces that share a face, its thickness by the face's area (web gives [[anchorA, anchorB, area]]); a kind with a param also gets
  *  a Loop button that runs its slider end to end and back (words '<prefix>.web.on|off|note', '<prefix>.loop.play|pause'). A web entry may
  *  carry a 4th item, the rod's colour (The Global Web of Bonds: one colour per kind of bond; gold otherwise), and a kind its own
  *  webNote (an i18n key: the 2D networks' bonds are shared edges). */
-export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA, kinds: KINDS, glassRoles: GLASS, prefix, defaultParts, centreGold = false, byFace = false, movie = null, pinnedRoles = new Set(), hideable = {}, links = {}, openAction = () => {}, kindButtons = false, hideRows = [], rowWords = {}, apartTo = {}, foldNote = false, theorem = null }) {
+export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA, kinds: KINDS, glassRoles: GLASS, prefix, defaultParts, centreGold = false, byFace = false, movie = null, pinnedRoles = new Set(), hideable = {}, links = {}, openAction = () => {}, kindButtons = false, hideRows = [], rowWords = {}, apartTo = {}, foldNote = false, theorem = null, startApart = 0.3, exactFit = false }) {
   const STORAGE_KEY = storageKey(name);
   const group = new THREE.Group();
   group.visible = false;
@@ -115,7 +115,7 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
   // size: for views that grow (a function of the size, DICTO Icosahedral Octet), how far out the network goes.
   const defaultOpts = () => Object.fromEntries(KINDS.filter((k) => DATA[k].options).map((k) => [k, { pattern: DATA[k].options.patterns[0], block: DATA[k].options.startBlock ?? 1, swap: false, ...(DATA[k].options.flips ? { flips: {} } : {}) }]));
   const defaultParam = () => Object.fromEntries(KINDS.filter((k) => DATA[k].param).map((k) => [k, DATA[k].param.start]));
-  const view = { kind: KINDS[0], part: { ...defaultParts }, apart: 0.3, shells: 1, crystal: false, size: 2, byFace: false, hidden: false, web: false, opts: defaultOpts(), param: defaultParam() };
+  const view = { kind: KINDS[0], part: { ...defaultParts }, apart: startApart, shells: 1, crystal: false, size: 2, byFace: false, hidden: false, web: false, opts: defaultOpts(), param: defaultParam() };
   try {
     const d = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null');
     if (KINDS.includes(d?.kind)) view.kind = d.kind;
@@ -149,7 +149,7 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
   // A view is a list of pieces, or a function of the size that builds one (cached per size).
   const grown = new Map();
   const growing = () => typeof DATA[view.kind].views[view.part[view.kind]] === 'function';
-  const maxSize = () => { const m = DATA[view.kind].maxSize ?? 3; return typeof m === 'function' ? m() : m; };
+  const maxSize = () => { const m = DATA[view.kind].maxSize ?? 3; return typeof m === 'function' ? m(paramValue()) : m; };
   function viewList() {
     const v = DATA[view.kind].views[view.part[view.kind]];
     if (typeof v !== 'function') return v;
@@ -324,9 +324,11 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
     }
     renderPanel();
   }
-  const fit = () => fitView([0, 0, 0], radius * (1 + view.apart) * WS * 1.1);
+  // exactFit (the Heptahedron Slider, whose views range from one piece to a build of 1800): zoom in as well as out, so each view fills
+  // the screen
+  const fit = () => fitView([0, 0, 0], radius * (1 + view.apart) * WS * 1.1, null, exactFit);
   // A shape's own starting view (DATA[kind].viewDir), used when the shape is opened.
-  const fitStart = () => fitView([0, 0, 0], radius * (1 + view.apart) * WS * 1.1, DATA[view.kind].viewDir ?? null);
+  const fitStart = () => fitView([0, 0, 0], radius * (1 + view.apart) * WS * 1.1, DATA[view.kind].viewDir ?? null, exactFit);
 
   // ---- panel ----
   const panel = document.createElement('div');
@@ -418,12 +420,13 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
     if (pm) {
       panel.querySelector('.ch-param-label').textContent = t(`${prefix}.param.${view.kind}`, L);
       paramInput.value = String(view.param[view.kind]);
-      panel.querySelector('.ch-param-caption').textContent = pm.caption(paramValue(), L) + (webOn() ? ` · ${t(DATA[view.kind].webNote ?? `${prefix}.web.note`, L)}` : '');
+      panel.querySelector('.ch-param-caption').textContent = pm.caption(paramValue(), L, { size: Math.min(view.size, maxSize()), part: view.part[view.kind] }) + (webOn() ? ` · ${t(DATA[view.kind].webNote ?? `${prefix}.web.note`, L)}` : '');
     }
     panel.querySelector('.ch-view-label').textContent = t('icosa.view', L);
     partSelect.innerHTML = Object.keys(DATA[view.kind].views)
       .map((v) => `<option value="${v}"${v === view.part[view.kind] ? ' selected' : ''}>${t(`${prefix}.${view.kind}.${v}`, L)}</option>`).join('');
-    panel.querySelector('.ch-size-row').hidden = !growing() || hideRows.includes('size');
+    // a kind's sizeShown(value, part) (the Heptahedron Slider's Expand): the size row only where it applies
+    panel.querySelector('.ch-size-row').hidden = !growing() || hideRows.includes('size') || (pm && DATA[view.kind].sizeShown ? !DATA[view.kind].sizeShown(paramValue(), view.part[view.kind]) : false);
     panel.querySelector('.ch-shells-row').hidden = hideRows.includes('shells');
     panel.querySelector('.ch-size-label').textContent = t(rowWords.size ?? 'chains.size', L);
     sizeInput.max = String(maxSize()); sizeInput.value = String(Math.min(view.size, maxSize()));
@@ -511,7 +514,10 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
     const stop = pm.stops.find((st) => Math.abs(st.u - u) <= (pm.snap ?? 20));   // pm.snap: a world whose slider is stops only (the Bloom) snaps from further
     if (stop) { u = stop.u; paramInput.value = String(u); }
     if (u === view.param[view.kind]) return;
-    view.param[view.kind] = u; save(); draw();
+    // pm.zones (the Heptahedron Slider): a move that keeps the value (inside one zone) changes nothing drawn, so only the panel updates
+    const same = pm.zones && pm.value(u) === paramValue();
+    view.param[view.kind] = u; save();
+    if (same) renderPanel(); else draw();
   });
   paramInput.addEventListener('change', fit);
   panel.querySelector('.ch-links').addEventListener('click', (e) => { const a = e.target.closest('[data-chains-link]')?.dataset.chainsLink; if (a) openAction(a); });
@@ -554,6 +560,18 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
       view.part[view.kind] = name; stopFilm(); film = null; save();
       if (active) { draw(); fit(); renderFilm(); renderPanel(); }
     },
+    /** Move the current kind's big slider to u (0..1000; a link that opens at a stop). */
+    setParam(u) {
+      if (!DATA[view.kind].param || !Number.isFinite(u)) return;
+      stopLoop(); view.param[view.kind] = Math.max(0, Math.min(1000, Math.round(u))); save();
+      if (active) { draw(); fit(); }
+    },
+    /** Set the size row (a link that opens at a size: the Heptahedron Slider's Expand depth + 1). */
+    setSize(n) {
+      if (!Number.isInteger(n)) return;
+      view.size = Math.max(1, Math.min(6, n)); save();
+      if (active) { draw(); fit(); }
+    },
     /** Which of the world's shapes to show (the menu entries); anything else keeps the current one. */
     setChain(kind) {
       if (!KINDS.includes(kind) || kind === view.kind) return;
@@ -571,7 +589,7 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
     },
     /** Back to each shape's first view (leaving the world, DICTO 2026-10-13). */
     resetView() {
-      stopLoop(); Object.assign(view, { part: { ...defaultParts }, apart: 0.3, shells: 1, crystal: false, size: 2, byFace: false, hidden: false, web: false, opts: defaultOpts(), param: defaultParam() }); save();
+      stopLoop(); Object.assign(view, { part: { ...defaultParts }, apart: startApart, shells: 1, crystal: false, size: 2, byFace: false, hidden: false, web: false, opts: defaultOpts(), param: defaultParam() }); save();
       if (active) { draw(); fit(); }
     },
     setSkeleton(on) { if (on !== skeleton) { skeleton = on; if (active) draw(); } },

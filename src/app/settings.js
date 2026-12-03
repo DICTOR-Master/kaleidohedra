@@ -34,7 +34,11 @@ const DEFAULTS = {
 function loadSaved() {
   try {
     const raw = localStorage.getItem(SETTINGS_KEY);
-    return raw ? JSON.parse(raw) : {};
+    const saved = raw ? JSON.parse(raw) : {};
+    // Until 3 Dec 2026 the frame-rate guard saved its lowered quality, so a device stayed blurred on every later visit.
+    // Once, put the saved quality back to the default; the guard now lowers it for one visit only (render.js).
+    if (!saved.qualityGuardV2) { delete saved.quality; saved.qualityGuardV2 = true; }
+    return saved;
   } catch (err) {
     return {};
   }
