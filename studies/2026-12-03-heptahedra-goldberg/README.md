@@ -73,9 +73,9 @@ Every statement in the two figures and captions, and the check behind it (all as
    real pieces (all pairs clipped, no other contact of positive area), isomorphic to the cube graph (asserted).
 9. Cube build: 24 pieces, 36 bonds, faces 6 squares + 8 hexagons (asserted); isomorphic to the permutahedron of order 4 = truncated
    octahedron: chiral_sets.py.
-10. Figure 8 bottom row (DICTO 3 Dec, final: "the 90 degree rotation with everything the same size"): camera direction
-    (0.38, 0.27, 1), up y, for all three panels, each framed by its own extent like every other panel; the right panel (cube build
-    network) turned by -90 deg in the picture plane (scene rotated about the view direction), as the caption says. Both senses were
-    rendered; -90 kept: mean / max distance of the visible yellow face centres to the nearest green ring centre of the same kind
-    245 / 444 px (1600 px shot) against 259 / 494 px for +90. Without the turn the two builds share their axes (square rings at the
-    same angle as the yellow squares, 35.5 deg mod 90); the turn is a choice of view.
+10. Figure 8 bottom row (DICTO 3 Dec, final, "yes do both"): one camera for all three panels, down the 4-fold axis z tilted 6 deg about
+    the horizontal axis (direction (0, sin 6, cos 6), up y), no turn in the picture; each panel framed by its own extent like every
+    other panel. The two builds share their axes (green square-ring pieces at the same angle round the 4-fold axis as the yellow
+    square's corners, 35.5 deg mod 90, measured earlier), so the yellow square face on z and the green 4-piece ring round z sit at the
+    centre with their corners up, down, left and right; the octahedron network's square (the cube face round z, pieces in the octants)
+    sits at the centre with its corners on the diagonals.

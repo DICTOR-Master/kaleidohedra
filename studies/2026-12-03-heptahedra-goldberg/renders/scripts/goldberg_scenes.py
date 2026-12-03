@@ -203,7 +203,7 @@ INFO['B']['C'] = [len(B['P']), G.number_of_edges(), [ncls[i] for i in range(3)]]
 # octahedron build (DICTO 3 Dec): 8 half-cubes. Checks: hull corners = the 24 vertices of the truncated octahedron, volumes add to its
 # volume; bond network (model, d = 0) = every pentagon contact of the real pieces (all pairs clipped), isomorphic to the cube graph.
 TO = np.array(sorted(set(q for p in itertools.permutations((0, 1, 2)) for s_ in itertools.product((-1, 1), repeat=3) for q in [tuple(a * b for a, b in zip(p, s_))])), float)
-Ht = ConvexHull(TO); DIR_K = (0.38, 0.27, 1.0)
+Ht = ConvexHull(TO); DIR_K = (0.0, math.sin(math.radians(6)), math.cos(math.radians(6)))   # down the 4-fold axis z, tilted 6 deg about the horizontal axis, the same for all three bottom panels
 Vo = [tuple(3.0 * (i == j) * sg for j in range(3)) for i in range(3) for sg in (1, -1)]
 To = [(a, b, c) for a in Vo[0:2] for b in Vo[2:4] for c in Vo[4:6]]
 Bo = build(To, 0); Go = Bo['G']
@@ -235,46 +235,10 @@ for f in FACES0(Vc, 2.0):
         if abs(math.dist(Vc[a], Vc[b]) - 2) < 1e-9: Tc.append((Fc_, Vc[a], Vc[b]))
 Bc = build(Tc, 0); G = Bc['G']; fc = faces_count(G); assert len(Bc['P']) == 24 and fc == {4: 6, 6: 8}
 LOG.append(f'cube body: 24 pieces, {G.number_of_edges()} bonds, faces {fc}')
-# DICTO 3 Dec (final): "I just want the 90 degree rotation with everything the same size": the green panel turned by 90 deg in the
-# picture plane (the scene rotated about the view direction, the same as rolling the camera's up vector), both senses rendered
-# (scenes 8: +90 = counterclockwise as seen, 9: -90); every panel framed by its own extent, as in the other rows.
-def roll(parts, dirv, deg):
-    z = unit(dirv); t = math.radians(deg); K_ = np.array([[0, -z[2], z[1]], [z[2], 0, -z[0]], [-z[1], z[0], 0]])
-    Rm = np.eye(3) + math.sin(t) * K_ + (1 - math.cos(t)) * K_ @ K_
-    out = []
-    for p in parts:
-        q = dict(p); q['v'] = np.round(np.array(p['v']).reshape(-1, 3) @ Rm.T, 6).tolist() if p['v'] else []; out.append(q)
-    return out
-gparts = skin_scene(Bc, GREEN, DIR_K, SHRINK, 0.0045, 0.0075)
-for deg in (90, -90): scB.append(scene(roll(gparts, DIR_K, deg), DIR_K))
-LOG.append('bottom row: camera direction (0.38, 0.27, 1), up y, each panel framed by its own extent; green network rolled by +90 (scene 8) and -90 (scene 9) in the picture plane')
+# DICTO 3 Dec (final, "yes do both"): no turn in the picture; one camera for all three bottom panels, down the 4-fold axis z with a 6 deg
+# tilt about the horizontal axis; each panel framed by its own extent, as in the other rows.
+scB.append(scene(skin_scene(Bc, GREEN, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K))
+LOG.append('bottom row: camera down the 4-fold axis z, tilted 6 deg (direction (0, sin 6, cos 6)), up y, the same for all three panels; each framed by its own extent')
 write(os.path.join(OUT, 'every.html'), scB)
 json.dump(INFO, open(os.path.join(OUT, 'info.json'), 'w'), indent=0)
 open(os.path.join(H, 'goldberg_scenes.log'), 'w').write('\n'.join(LOG) + '\nFINAL ok\n'); print('\n'.join(LOG)); print('FINAL ok')
-# which roll matches the yellow body better: yellow face centres (TO, unpulled) and green ring centres, each projected in its own
-# panel framing (as drawn), the green ones after the roll; mean distance from each visible yellow face centre to the nearest green ring
-# centre of the same kind, in the 1600 px shot
-from render3d import project
-ok_, emb = nx.check_planarity(Bc['G']); seen, rings = set(), []
-for u, v in emb.edges():
-    if (u, v) in seen: continue
-    rings.append(emb.traverse_face(u, v, mark_half_edges=seen))
-EY, E8, E9 = scB[6]['E'], scB[8]['E'], scB[9]['E']
-res = {}
-for deg, Eg in ((90, E8), (-90, E9)):
-    z = unit(DIR_K); t = math.radians(deg); K_ = np.array([[0, -z[2], z[1]], [z[2], 0, -z[0]], [-z[1], z[0], 0]])
-    Rm = np.eye(3) + math.sin(t) * K_ + (1 - math.cos(t)) * K_ @ K_
-    ds = []
-    for n in (4, 6):
-        G_ = [Rm @ np.mean([Bc['cen'][k] for k in f], axis=0) for f in rings if len(f) == n]
-        for a in [v for v in itertools.product((-1, 0, 1), repeat=3) if sum(map(abs, v)) == (1 if n == 4 else 3)]:
-            if unit(a) @ unit(DIR_K) <= 0.2: continue
-            top = max(TO @ unit(a)); fc_ = np.mean([v for v in TO if abs(v @ unit(a) - top) < 1e-9], axis=0)
-            py = project(fc_, DIR_K, EY)[0]
-            ds.append(min(np.linalg.norm(py - project(g, DIR_K, Eg)[0]) for g in G_ if unit(g) @ unit(DIR_K) > 0))
-    res[deg] = (float(np.mean(ds)), float(np.max(ds)))
-LOG.append(f'roll choice: mean / max distance of the visible yellow face centres to the nearest green ring centre of the same kind (1600 px): '
-           f'+90: {res[90][0]:.1f} / {res[90][1]:.1f} px, -90: {res[-90][0]:.1f} / {res[-90][1]:.1f} px')
-INFO['B']['roll'] = 90 if res[90][0] <= res[-90][0] else -90
-json.dump(INFO, open(os.path.join(OUT, 'info.json'), 'w'), indent=0)
-open(os.path.join(H, 'goldberg_scenes.log'), 'w').write('\n'.join(LOG) + '\nFINAL ok\n'); print(LOG[-1])
