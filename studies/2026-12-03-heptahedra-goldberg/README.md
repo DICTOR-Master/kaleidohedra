@@ -258,3 +258,18 @@ Cost and the Palomar entry:
     separated).
 - Next step: run the comparator alone in its own memory-capped scope to get its peak. Then cut the kernel cost of the class
   certificates (smaller multipliers, a per-face incidence check instead of per-vertex pairs) or put M3 in a second entry.
+
+## Lean, slimmer certificates and the Palomar measurement (4 Dec, in progress)
+- The checks can now be split into blocks of 20 items, each its own declaration, combined by `all_range_of_blocks`:
+  `isoT`, `chkCoreT`, `chkConvT`, `chkIncT`, `chkIncV`.
+- `ClassBuilds.lean` now uses these blocks.
+- Smallest convexity multipliers that pass the exact check: 100 for classes (1,1), (2,0), (2,1); 300 for (3,1); 1000 for
+  (3,2). These replace 10^6.
+- Library build on 2 cores: largest single process now 16.5 GB (`Iso.lean`), down from 21.7 GB.
+- Entry: still 55 compared theorems (local entry commit 1061c82). Build, axioms and the controls pass.
+- Open problem, the 75-theorem variant (`scripts/Challenge75-draft.lean`, `scripts/Solution75-draft.lean`): the Solution
+  cannot yet bridge `gpNet` to the library. Elaborating `rfl : netTris = DictoHeptahedraProof.netTris` (at function level)
+  times out, just as the earlier kernel `decide` on the equality did.
+- Queued: the Palomar-style measurement `scripts/palomar55.sh`. It runs a fresh clone of the entry with a clean build and the
+  three-kernel comparator in one 32 GB cgroup on CPUs 0-15. It starts when l20-palomar3 ends; its log is
+  `hepta126-palomar55.log`.

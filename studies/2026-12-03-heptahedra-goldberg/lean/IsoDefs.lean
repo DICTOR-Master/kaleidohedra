@@ -38,12 +38,25 @@ def memIdx (d : ℕ) {N : ℕ} (P : Fin N × Tile) : ℕ := P.1 * (tileList d).l
 def nbrIdxs (B : BData) (N d : ℕ) (hN : 0 < N) (a : ℕ) : List ℕ :=
   (List.finRange 3).map fun k => memIdx d (nbr (bPart B N) (bSg B N) (bSg' B N) (memEnum N d hN a) k)
 
-/-- The certificate check. -/
-def isoOk (B : BData) (N d : ℕ) (hN : 0 < N) (M : ℕ) (gp : ℕ → List ℕ) (pi piInv : List ℕ) : Bool :=
-  (List.range M).all fun a =>
+/-- The certificate check for member `a`. -/
+def isoT (B : BData) (N d : ℕ) (hN : 0 < N) (M : ℕ) (gp : ℕ → List ℕ) (pi piInv : List ℕ) (a : ℕ) : Bool :=
     decide (memIdx d (memEnum N d hN a) = a) && decide (pi.getD a 0 < M) && decide (piInv.getD (pi.getD a 0) 0 = a) &&
     (nbrIdxs B N d hN a).all (fun y => decide (y < M) && decide (pi.getD y 0 ∈ gp (pi.getD a 0))) &&
     (gp (pi.getD a 0)).all (fun x => decide (x ∈ (nbrIdxs B N d hN a).map fun y => pi.getD y 0))
+
+/-- The certificate check. -/
+def isoOk (B : BData) (N d : ℕ) (hN : 0 < N) (M : ℕ) (gp : ℕ → List ℕ) (pi piInv : List ℕ) : Bool :=
+  (List.range M).all (isoT B N d hN M gp pi piInv)
+
+/-- A check over `0, …, N - 1` from checks over blocks of length `B` (so that each block can be its own declaration). -/
+lemma all_range_of_blocks (f : ℕ → Bool) (N B : ℕ) (hB : 0 < B)
+    (h : ∀ j, j * B < N → (List.range' (j * B) B).all f = true) : (List.range N).all f = true := by
+  rw [List.all_eq_true]
+  intro t ht
+  rw [List.mem_range] at ht
+  have hj := h (t / B) (lt_of_le_of_lt (Nat.div_mul_le_self t B) ht)
+  rw [List.all_eq_true] at hj
+  exact hj t (List.mem_range'_1.mpr ⟨Nat.div_mul_le_self t B, by have := Nat.lt_div_mul_add (a := t) hB; omega⟩)
 
 lemma tileList_length (d : ℕ) : (tileList d).length = (d + 1) ^ 2 := by
   simp [tileList]
@@ -105,7 +118,7 @@ theorem iso_of_check {N : ℕ} {s : Fin N → Fin 3 → (Fin 3 → ℝ)} {B : BD
     (hc : isoOk B N d hN (N * (d + 1) ^ 2) gp pi piInv = true) :
     Nonempty (bondGraph s d ≃g listGraph (N * (d + 1) ^ 2) gp) := by
   set M := N * (d + 1) ^ 2 with hMdef
-  simp only [isoOk, List.all_eq_true, List.mem_range, Bool.and_eq_true, decide_eq_true_eq] at hc
+  simp only [isoOk, isoT, List.all_eq_true, List.mem_range, Bool.and_eq_true, decide_eq_true_eq] at hc
   -- the numbering of members
   have hEI : ∀ P : skinMembers (N := N) d, memEnum N d hN (memIdx d P.1) = P.1 ∧ memIdx d P.1 < M := fun P =>
     memEnum_memIdx hN (mem_skinMembers.mp P.2)

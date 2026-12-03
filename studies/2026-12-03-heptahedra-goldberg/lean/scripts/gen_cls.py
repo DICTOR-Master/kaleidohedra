@@ -154,8 +154,11 @@ ok = True
 for (h, k) in ((1, 1), (2, 0), (2, 1), (3, 1), (3, 2)):
     dirs, tris = build_class(h, k)
     part, sgt, sgt2, wc, _ = tables(dirs, tris)
-    mult = mults(dirs)
-    cv = conv_ok(dirs, tris, mult)
+    for M in (10 ** 2, 3 * 10 ** 2, 10 ** 3, 3 * 10 ** 3, 10 ** 4, 10 ** 5, 10 ** 6):
+        mult = mults(dirs, M)
+        cv = conv_ok(dirs, tris, mult)
+        if cv: break
+    summary.append(f"class ({h},{k}): smallest multiplier scale passing the exact convexity check: {M}")
     inc = incid(dirs, tris)
     degs = sorted(set(len(l) for l in inc))
     summary.append(f"class ({h},{k}): {len(dirs)} directions, {len(tris)} cones, convex certificate {cv}, vertex degrees {degs}")

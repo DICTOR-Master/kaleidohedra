@@ -19,14 +19,15 @@ With Claude (Anthropic).
 
 namespace DictoHeptahedraProof
 
-def chkCore (B : BData) (N : ℕ) : Bool :=
-  (List.range N).all fun t => chkInd B t && chkInj B t && (List.range 3).all (chkWall B N t)
+def chkCoreT (B : BData) (N t : ℕ) : Bool := chkInd B t && chkInj B t && (List.range 3).all (chkWall B N t)
+
+def chkCore (B : BData) (N : ℕ) : Bool := (List.range N).all (chkCoreT B N)
 
 /-- A build passing the core checks (independence, partners, walls) and separated pairwise is a closed fan. -/
 theorem closedFan_of_core (B : BData) (N : ℕ) (hc : chkCore B N = true) (lam : ℕ → ℝ) (hlam : ∀ v, 0 < lam v)
     (hsep : ∀ t t' : Fin N, t ≠ t' → (∀ k, bPart B N t k ≠ t') → SepPair (bSteps B N lam) t t') :
     ClosedFan (bSteps B N lam) (bPart B N) (bSg B N) (bSg' B N) := by
-  simp only [chkCore, List.all_eq_true, List.mem_range, Bool.and_eq_true] at hc
+  simp only [chkCore, chkCoreT, List.all_eq_true, List.mem_range, Bool.and_eq_true] at hc
   have hI : ∀ t : Fin N, chkInd B t = true := fun t => (hc t t.2).1.1
   have hJ : ∀ t : Fin N, chkInj B t = true := fun t => (hc t t.2).1.2
   have hW : ∀ (t : Fin N) (k : Fin 3), chkWall B N t k = true := fun t k => (hc t t.2).2 k k.2
@@ -148,22 +149,28 @@ end CData
 
 /-- Convexity: positive multipliers; for every triangle, `c_t > 0`, corners are labels of directions, and every other corner
 strictly on the centre's side. -/
-def chkConv (C : CData) (N : ℕ) : Bool :=
-  (List.range C.dirs.length).all (fun v => decide (1 ≤ C.mult.getD v 0)) &&
-  (List.range N).all fun t => zpPos (C.off t) &&
-    (List.range 3).all (fun i => decide (C.toB.triN t i < C.dirs.length)) &&
+def chkConvT (C : CData) (t : ℕ) : Bool :=
+  zpPos (C.off t) && (List.range 3).all (fun i => decide (C.toB.triN t i < C.dirs.length)) &&
     (List.range C.dirs.length).all fun v =>
       decide (v ∈ C.labs t) || zpPos (zpSub (C.off t) (zvDot (C.nrm t) (C.pos v)))
 
+def chkConv (C : CData) (N : ℕ) : Bool :=
+  (List.range C.dirs.length).all (fun v => decide (1 ≤ C.mult.getD v 0)) && (List.range N).all (chkConvT C)
+
 /-- Incidence: every triangle is listed at its corners; two listed triangles at a corner that are not partners share no
 two corners. -/
-def chkInc (C : CData) (N : ℕ) : Bool :=
-  (List.range N).all (fun t => (List.range 3).all fun i => decide (t ∈ C.inc.getD (C.toB.triN t i) [])) &&
-  (List.range C.dirs.length).all fun v => (C.inc.getD v []).all fun t => (C.inc.getD v []).all fun t' =>
+def chkIncT (C : CData) (t : ℕ) : Bool :=
+  (List.range 3).all fun i => decide (t ∈ C.inc.getD (C.toB.triN t i) [])
+
+def chkIncV (C : CData) (v : ℕ) : Bool :=
+  (C.inc.getD v []).all fun t => (C.inc.getD v []).all fun t' =>
     decide (t = t') || decide (C.toB.partN t 0 = t') || decide (C.toB.partN t 1 = t') ||
     decide (C.toB.partN t 2 = t') ||
     (List.range 3).all fun i => (List.range 3).all fun j =>
       decide (i = j) || !(decide (C.toB.triN t i ∈ C.labs t') && decide (C.toB.triN t j ∈ C.labs t'))
+
+def chkInc (C : CData) (N : ℕ) : Bool :=
+  (List.range N).all (chkIncT C) && (List.range C.dirs.length).all (chkIncV C)
 
 lemma ev_dot_comb (a b : ZP) (u w x : ZV) :
     ev (zvDot (zvSub (zvSmul a u) (zvSmul b w)) x) = ev a * ev (zvDot u x) - ev b * ev (zvDot w x) := by
@@ -195,15 +202,15 @@ theorem closedFan_of_convex (C : CData) (N : ℕ) (hcore : chkCore C.toB N = tru
     (hinc : chkInc C N = true) (lam : ℕ → ℝ) (hlam : ∀ v, 0 < lam v) :
     ClosedFan (bSteps C.toB N lam) (bPart C.toB N) (bSg C.toB N) (bSg' C.toB N) := by
   have hcore' := hcore
-  simp only [chkCore, List.all_eq_true, List.mem_range, Bool.and_eq_true] at hcore'
+  simp only [chkCore, chkCoreT, List.all_eq_true, List.mem_range, Bool.and_eq_true] at hcore'
   have hpart : ∀ (t : Fin N) (k : Fin 3), C.toB.partN t k < N := fun t k => by
     have h := (hcore' t t.2).2 k k.2
     simp only [chkWall, Bool.and_eq_true, decide_eq_true_eq] at h
     exact h.1.1.1.1.1.1.1
-  simp only [chkConv, List.all_eq_true, List.mem_range, Bool.and_eq_true, Bool.or_eq_true, decide_eq_true_eq]
+  simp only [chkConv, chkConvT, List.all_eq_true, List.mem_range, Bool.and_eq_true, Bool.or_eq_true, decide_eq_true_eq]
     at hconv
   obtain ⟨hmult, hconv⟩ := hconv
-  simp only [chkInc, List.all_eq_true, List.mem_range, Bool.and_eq_true, Bool.or_eq_true, decide_eq_true_eq,
+  simp only [chkInc, chkIncT, chkIncV, List.all_eq_true, List.mem_range, Bool.and_eq_true, Bool.or_eq_true, decide_eq_true_eq,
     Bool.not_eq_true', Bool.and_eq_false_iff, decide_eq_false_iff_not] at hinc
   obtain ⟨hinc1, hinc2⟩ := hinc
   refine closedFan_of_core C.toB N hcore lam hlam fun t t' htt hk => ?_
