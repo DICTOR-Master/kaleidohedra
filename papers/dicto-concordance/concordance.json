@@ -3863,8 +3863,8 @@
    "by": "DICTO",
    "first": "study 2026-11-25-plate-harmony",
    "date": "2026-11-25",
-   "desc": "the network of great circles (and small circles) that a set of central plates cuts on a sphere, and how its circles cross; working definition, exact form open for DICTO before public use",
-   "note": "not yet in a paper"
+   "desc": "DICTO's name for the network of great circles (and small circles) that a set of central plates cuts on a sphere, and how its circles cross",
+   "note": "named by DICTO 25 Nov 2026; first in the plate-harmony study, not yet in a released paper"
   }
  ],
  "concepts": [
@@ -12935,7 +12935,7 @@
   "Gap statuses from the checked study 2026-12-03-concordance-gaps: closed R4, R7, R11, the grid cells rhombic triacontahedron × twin and × Dehn, L13, L20, L29, L36; closed in part L17, L19, L26, L28, L33, L37, L43, L44, L48 (each with what remains); closable now, with the method, R12, R14, R15, three grid cells (cuboctahedron × 4D, icosidodecahedron × twin, cube × c/h) and L1, L3, L4, L6, L8, L12, L14, L16, L21, L31, L34, L39, L40; R9 (the RT pyramids) and the other rows stay open.",
   "Closures whose paper is a draft read \"in the draft of #N vX\": #76 v3, #91 v3, #62 v2, #80 v4, #81 v3, #51 v3, #8 v3, #35 v4; L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November).",
   "New papers #124, #125 (Version 2) and #126 (Version 2, with Theorem 8); #117–#126 enter their threads; #118 Version 2 and #123 Version 3 recorded. #127 is a draft and stands in 1.6, not as a paper.",
-  "New names: DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris, Sphericus (working name, not yet in a paper); first appearances updated for Fullerene Star, Fullerene-Amber Cell, Rollerball, Rollerball-Amber Cell (#117), Resonus (#120); notes for Scutoid-Frusta (#118), Tacitus (#123), Cleo-Icos (#126). New concepts: Dehn packet, Hollow-straw transformation.",
+  "New names: DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris, Sphericus (DICTO's name, 25 Nov; not yet in a released paper); first appearances updated for Fullerene Star, Fullerene-Amber Cell, Rollerball, Rollerball-Amber Cell (#117), Resonus (#120); notes for Scutoid-Frusta (#118), Tacitus (#123), Cleo-Icos (#126). New concepts: Dehn packet, Hollow-straw transformation.",
   "Ten new gaps (1.3, last rows) from the study's Section 4, each with its map, source and engine legs; a missing leg reads \"to fetch\" or \"none yet\".",
   "Paper versions swept from every folder's zenodo-state.json (meta line where the state file gives no version): 64 entries raised to their current released version (e.g. #116 Version 5), with the latest-version DOI where the state file holds it (not for #67 and #94, whose state files are older than their released Version 3); #20, #27 (book records), #35, #36, #86, #89, #90, #96 (no version recorded) not changed. Waiting row \"three-corner-cut tetrahedron\" marked published in #126 (Corollary 2).",
   "Eleven rows added to 1.6: the 21 November closures waiting for their drafts or next versions, and #127.",
