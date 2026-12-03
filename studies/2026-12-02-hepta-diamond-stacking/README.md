@@ -129,6 +129,19 @@ holds for these terms (shells n <= 6, closed walks n <= 10); longer terms rest o
   degree turn exactly when the letter is h), contacts_explicit (the ten contacts of every piece = its core + dl (layer) of the
   in-layer and top-plane rule vectors, + dl (layer - 1) of the bottom-plane rule vectors). Standard axioms. Negative controls
   (negctl_walk1.py): turn at c instead of h; bottom contacts read in the top frame; both fail.
+- Proposition 4 (b), (c), step 2 in Lean (4 Dec; jobs lean-cball, lean-cball-ctl FINAL ok): ContactBall.lean, the integer model
+  of the contacts near a piece. A model point p (integer, x6) stands for core0 + dl (j - 2) (p / 6), one frame for everything
+  (layer j - 2). kindOf, layOf read the kind and layer of the piece at p from s(p); mN gives its model neighbours: p + rotZ^e of
+  the RA, RB rule vectors (e = number of h planes among j - 2 .. layer - 1, `ex`) and of the RC vectors (one plane fewer).
+  contacts_exist (new, needed for counting): at every rule vector of contacts_explicit there IS a piece (checked by decide at the
+  base point of each of the 12 classes, moved by the plane lattice); contacts_explicit alone said only which pieces touch.
+  dl_iter: dl (j - 2 + n) = dl (j - 2) after ex turns. transfer: a piece of layer j - 1, j or j + 1 at a model point has kind and
+  layer read from it, its touching pieces are exactly the pieces at its model neighbours, and every model neighbour is a piece;
+  the letters enter only for the planes j - 2 .. j + 1. Axioms (axioms_ball.out): propext, Classical.choice, Quot.sound.
+  Negative controls (negctl_ball.py / .out, all fail as they must; unchanged copy compiles): bottom contacts in the top frame,
+  top letter taken from the plane below, turn count shifted by one plane, kind read with the wrong remainder.
+  Note on ten_contacts (Proposition 4 (a) as stated in the entry): it lists the ten cores and says a piece touches exactly when
+  its core is in the list; that every listed core is a piece is contacts_exist (now proved), so "exactly ten" holds.
 - Still open in Lean: Proposition 4 (b), (c) steps 2-3 (shell 2 and closed walks 3, 4: needs the contact graph on the four planes nearest a
   piece, i.e. frames composed across three planes, then the finite check of 16 letter patterns); Proposition 3 (face shares);
   two-sided words (Lean words are one-sided: planes s = 4n, n <= 0, are c).

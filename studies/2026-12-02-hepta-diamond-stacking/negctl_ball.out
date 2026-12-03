@@ -1,0 +1,6 @@
+PROGRESS positive: exit 0, 0 errors; first: -
+PROGRESS bottom_in_top_frame: exit 1, 2 errors; first: negctl/bottom_in_top_frame_ball.lean:284:4: error: Type mismatch
+PROGRESS top_letter_from_below: exit 1, 2 errors; first: negctl/top_letter_from_below_ball.lean:284:4: error: Type mismatch
+PROGRESS turn_count_shifted: exit 1, 1 errors; first: negctl/turn_count_shifted_ball.lean:187:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+PROGRESS kind_read_wrong: exit 1, 2 errors; first: negctl/kind_read_wrong_ball.lean:228:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+FINAL ok
