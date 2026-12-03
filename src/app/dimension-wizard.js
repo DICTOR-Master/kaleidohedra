@@ -1180,6 +1180,11 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
       const pieces = s.families.map((id) => all.find((f) => f.id === id)).map((f) => ({ label: f.label, action: f.action, app: 'dicto', wdim: s.dim, preview: f.preview }));
       return itemHtml({ key: s.id, label: s.name, pieces, pic: previewSlot(pieces[0].preview) });
     }
+    if (s.action) {   // a world of its own app (the Heptahedron Slider, the Stars), its card's preview
+      const label = t(s.label, L), preview = { heptaSlider: heptaSliderPreviewEdges, heptaStars: heptaStarsPreviewEdges }[s.id] ?? null;
+      const piece = { label, action: s.action, app: s.app, preview };
+      return itemHtml({ key: s.id, label, sub: t(s.sub, L), pieces: [piece], pic: pictureOf(s.id, piece) });
+    }
     if (s.pieces) {   // a shelf family of pages of their own, always a dropdown (DICTO 28 Nov: Scutoid-Frusta bridging solids)
       const label = t(s.label, L);
       return itemHtml({ key: s.id, label, sub: t(s.sub, L), pieces: s.pieces.map((p) => ({ label: t(p.label, L), href: p.href })),
