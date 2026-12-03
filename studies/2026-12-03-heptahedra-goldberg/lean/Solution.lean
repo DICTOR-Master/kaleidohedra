@@ -318,6 +318,9 @@ vanishing at most along one edge ray. The two concrete builds are given by exact
 are proved to be closed fans from their coordinates. The Goldberg graphs are built from coordinates (dodecahedron,
 truncated icosahedron), the chamfer (Goldberg–Coxeter operation GC(2,0)) and the leapfrog (GC(1,1)). -/
 
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
 /-- `a + b φ`. -/
 abbrev ZP := ℤ × ℤ
 
@@ -340,9 +343,19 @@ def zpPos (x : ZP) : Bool :=
 
 def zpNonneg (x : ZP) : Bool := decide (x = (0, 0)) || zpPos x
 
+def zvAdd (u v : ZV) : ZV := (zpAdd u.1 v.1, zpAdd u.2.1 v.2.1, zpAdd u.2.2 v.2.2)
+
 def zvSub (u v : ZV) : ZV := (zpSub u.1 v.1, zpSub u.2.1 v.2.1, zpSub u.2.2 v.2.2)
 
+def zvSmul (c : ZP) (u : ZV) : ZV := (zpMul c u.1, zpMul c u.2.1, zpMul c u.2.2)
+
 def zvDot (u v : ZV) : ZP := zpAdd (zpAdd (zpMul u.1 v.1) (zpMul u.2.1 v.2.1)) (zpMul u.2.2 v.2.2)
+
+def zvCross (u v : ZV) : ZV :=
+  (zpSub (zpMul u.2.1 v.2.2) (zpMul u.2.2 v.2.1), zpSub (zpMul u.2.2 v.1) (zpMul u.1 v.2.2),
+    zpSub (zpMul u.1 v.2.1) (zpMul u.2.1 v.1))
+
+def zvDet (u v w : ZV) : ZP := zvDot u (zvCross v w)
 
 /-- The golden ratio. -/
 noncomputable def gold : ℝ := (1 + Real.sqrt 5) / 2
@@ -822,6 +835,77 @@ def gpQ3 : SimpleGraph (Fin 8) := listGraph 8 cubePoly.nbrs
 
 /-- The graph of the truncated octahedron (the permutohedron of order 4). -/
 def gpTruncOct : SimpleGraph (Fin 24) := listGraph 24 truncOctPoly.nbrs
+
+def zc (n : ℤ) : ZP := (n, 0)
+
+def lin3 (a b c : ℤ) (A B C : ZV) : ZV := zvAdd (zvAdd (zvSmul (zc a) A) (zvSmul (zc b) B)) (zvSmul (zc c) C)
+
+/-- Face `f` of the icosahedron, oriented outward. -/
+def icoFace (f : ℕ) : ZV × ZV × ZV :=
+  if zpPos (zvDet (dirAt icoDirs (triAt icoTri f 0)) (dirAt icoDirs (triAt icoTri f 1)) (dirAt icoDirs (triAt icoTri f 2)))
+  then (dirAt icoDirs (triAt icoTri f 0), dirAt icoDirs (triAt icoTri f 1), dirAt icoDirs (triAt icoTri f 2))
+  else (dirAt icoDirs (triAt icoTri f 0), dirAt icoDirs (triAt icoTri f 2), dirAt icoDirs (triAt icoTri f 1))
+
+/-- The third corner of the face through `a` and `c` that does not contain `b`. -/
+def icoOther (a c b : ZV) : ZV :=
+  ((List.range 20).filterMap fun f =>
+    if a ∈ [(icoFace f).1, (icoFace f).2.1, (icoFace f).2.2] ∧ c ∈ [(icoFace f).1, (icoFace f).2.1, (icoFace f).2.2] ∧
+        b ∉ [(icoFace f).1, (icoFace f).2.1, (icoFace f).2.2] then
+      ([(icoFace f).1, (icoFace f).2.1, (icoFace f).2.2].filter fun x => decide (x ≠ a) && decide (x ≠ c)).head?
+    else none).headD zv0
+
+/-- The point of lattice point `a + b τ` of face `F` (scaled by `T`), unfolding across one edge if needed. -/
+def netPt (h k : ℤ) (F : ZV × ZV × ZV) (a b : ℤ) : Option ZV :=
+  if 0 ≤ a * (h + k) + b * k ∧ 0 ≤ b * h - a * k ∧ 0 ≤ h * h + h * k + k * k - (a * (h + k) + b * k) - (b * h - a * k) then
+    some (lin3 (h * h + h * k + k * k - (a * (h + k) + b * k) - (b * h - a * k)) (a * (h + k) + b * k) (b * h - a * k)
+      F.1 F.2.1 F.2.2)
+  else if a * (h + k) + b * k < 0 ∧ 0 ≤ (b * h - a * k) + (a * (h + k) + b * k) ∧
+      0 ≤ h * h + h * k + k * k - (b * h - a * k) then
+    some (lin3 (h * h + h * k + k * k - (b * h - a * k)) ((b * h - a * k) + (a * (h + k) + b * k))
+      (-(a * (h + k) + b * k)) F.1 F.2.2 (icoOther F.1 F.2.2 F.2.1))
+  else if b * h - a * k < 0 ∧ 0 ≤ h * h + h * k + k * k - (a * (h + k) + b * k) ∧
+      0 ≤ (a * (h + k) + b * k) + (b * h - a * k) then
+    some (lin3 (h * h + h * k + k * k - (a * (h + k) + b * k)) ((a * (h + k) + b * k) + (b * h - a * k))
+      (-(b * h - a * k)) F.1 F.2.1 (icoOther F.1 F.2.1 F.2.2))
+  else if h * h + h * k + k * k - (a * (h + k) + b * k) - (b * h - a * k) < 0 ∧
+      0 ≤ h * h + h * k + k * k - (b * h - a * k) ∧ 0 ≤ h * h + h * k + k * k - (a * (h + k) + b * k) then
+    some (lin3 (h * h + h * k + k * k - (b * h - a * k)) (h * h + h * k + k * k - (a * (h + k) + b * k))
+      (-(h * h + h * k + k * k - (a * (h + k) + b * k) - (b * h - a * k))) F.2.1 F.2.2 (icoOther F.2.1 F.2.2 F.1))
+  else none
+
+/-- Is the point with three times the lattice coordinates `(x, y)` in the face (closed)? -/
+def inFace3 (h k x y : ℤ) : Bool :=
+  decide (0 ≤ x * (h + k) + y * k) && decide (0 ≤ y * h - x * k) &&
+    decide ((x * (h + k) + y * k) + (y * h - x * k) ≤ 3 * (h * h + h * k + k * k))
+
+/-- The lattice range around a face. -/
+def netRange (h k : ℤ) : List ℤ := (List.range (2 * (h + k).toNat + 5)).map fun i => (i : ℤ) - ((h + k).toNat + 2)
+
+/-- The lattice unit triangles of face `f` whose centre lies in the face, as point lists. -/
+def faceTris (h k : ℤ) (f : ℕ) : List (List ZV) :=
+  (netRange h k).flatMap fun a => (netRange h k).flatMap fun b =>
+    (if inFace3 h k (3 * a + 1) (3 * b + 1) then
+      ([netPt h k (icoFace f) a b, netPt h k (icoFace f) (a + 1) b, netPt h k (icoFace f) a (b + 1)].mapM id).toList
+     else []) ++
+    (if inFace3 h k (3 * a + 2) (3 * b + 2) then
+      ([netPt h k (icoFace f) (a + 1) b, netPt h k (icoFace f) a (b + 1),
+        netPt h k (icoFace f) (a + 1) (b + 1)].mapM id).toList
+     else [])
+
+/-- Same triangle (same points). -/
+def sameTri (x y : List ZV) : Bool := x.all (· ∈ y) && y.all (· ∈ x)
+
+/-- The geodesic triangles of class `(h, k)`, duplicates removed. -/
+def netTris (h k : ℤ) : List (List ZV) :=
+  ((List.range 20).flatMap (faceTris h k)).foldl (fun acc t => if acc.any (sameTri t) then acc else acc ++ [t]) []
+
+/-- The dual graph of a list of triangles: neighbours share exactly two points. -/
+def nbrsOf (L : List (List ZV)) : List (List ℕ) :=
+  (List.range L.length).map fun i => (List.range L.length).filter fun j =>
+    decide (i ≠ j) && decide (((L.getD i []).filter (· ∈ L.getD j [])).length = 2)
+
+/-- **GP(h, k)**: the dual graph of the class-`(h, k)` geodesic triangulation of the icosahedron, on `n` vertices. -/
+def gpNet (h k : ℤ) (n : ℕ) : SimpleGraph (Fin n) := listGraph n fun a => (nbrsOf (netTris h k)).getD a []
 
 /-- **Theorem 8, the whole build.** For a closed fan (the cone-adjacency hypothesis), two different members of skin `d`
 have a bond exactly when their small triangles share a side: the bond network is the dual graph of the surface cut into

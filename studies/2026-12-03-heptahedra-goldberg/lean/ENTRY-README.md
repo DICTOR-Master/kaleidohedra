@@ -77,6 +77,16 @@ opposite face, a third of the way along its edges (`cutTet`). The piece is a hep
   body has the bond network of the cube, and the cube build's body that of the truncated octahedron (the permutohedron of
   order 4), both graphs from coordinates.
 
+* **Every class (h, k), M3 — in the library, not compared** (`Builds2.lean`, `GPNet.lean`, `ClassData.lean`, `ClassIsoData.lean`, `ClassBuilds.lean`). For
+  the heptahedron sets of classes (1,1), (2,0), (2,1), (3,1), (3,2) (as in the paper's Figures 8, 9: the class-(h, k) lattice
+  points on the icosahedron, projected to the sphere, cut from the centre over the faces of their convex hull):
+  `c*_closedFan` (closed fans, by an exact convexity certificate, `closedFan_of_convex`), `c*_network`, `c*_bonds`, and
+  `c*_body_GP`: the body's bond network is isomorphic to GP(h, k) = `gpNet h k`, the dual of the class-(h, k) geodesic
+  triangulation computed from the triangular-lattice net on the icosahedron (Goldberg's and Coxeter's definition; no
+  Goldberg–Coxeter operation cited). The chiral classes give C140, C260, C380. A graph isomorphism does not distinguish
+  GP(h, k) from its mirror GP(k, h). These theorems are proved and checked by Lean's kernel when the library builds, but
+  they are not in `Challenge.lean`: replaying them in the independent kernel con-ron exceeded the memory limit.
+
 ## Correspondence with the paper
 
 | #126 | Lean (`Challenge.lean`) |
