@@ -1,0 +1,12 @@
+I skin 0: 20 pieces (= 20 x 1), 30 bonds, degrees [3], faces {5: 12}, automorphisms 120, window-triangle contacts 0; cage GP(1, 0) has 20 atoms; icosahedral (h,k) with T=1: [(1, 0)]
+   d = 0: isomorphic to C20 (dodecahedron) from coordinates: True
+I skin 1: 80 pieces (= 20 x 4), 120 bonds, degrees [3], faces {5: 12, 6: 30}, automorphisms 120, window-triangle contacts 30; cage GP(2, 0) has 80 atoms; icosahedral (h,k) with T=4: [(2, 0)]
+I skin 2: 180 pieces (= 20 x 9), 270 bonds, degrees [3], faces {5: 12, 6: 80}, automorphisms 120, window-triangle contacts 60; cage GP(3, 0) has 180 atoms; icosahedral (h,k) with T=9: [(3, 0)]
+I skin 3: 320 pieces (= 20 x 16), 480 bonds, degrees [3], faces {5: 12, 6: 150}, automorphisms 120, window-triangle contacts 90; cage GP(4, 0) has 320 atoms; icosahedral (h,k) with T=16: [(4, 0)]
+D skin 0: 60 pieces (= 60 x 1), 90 bonds, degrees [3], faces {5: 12, 6: 20}, automorphisms 120, window-triangle contacts 0; cage GP(1, 1) has 60 atoms; icosahedral (h,k) with T=3: [(1, 1)]
+   d = 0: isomorphic to C60 (truncated icosahedron) from coordinates: True
+D skin 1: 240 pieces (= 60 x 4), 360 bonds, degrees [3], faces {5: 12, 6: 110}, automorphisms 120, window-triangle contacts 90; cage GP(2, 2) has 240 atoms; icosahedral (h,k) with T=12: [(2, 2)]
+D skin 2: 540 pieces (= 60 x 9), 810 bonds, degrees [3], faces {5: 12, 6: 260}, automorphisms 120, window-triangle contacts 180; cage GP(3, 3) has 540 atoms; icosahedral (h,k) with T=27: [(3, 3)]
+D skin 3: 960 pieces (= 60 x 16), 1440 bonds, degrees [3], faces {5: 12, 6: 470}, automorphisms not counted, window-triangle contacts 270; cage GP(4, 4) has 960 atoms; icosahedral (h,k) with T=48: [(4, 4)]
+control: window-triangle contacts present on skin 1 of D: 90 (bonds only at pentagons)
+FINAL ok
