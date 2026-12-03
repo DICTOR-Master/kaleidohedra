@@ -4,7 +4,7 @@
 // piece counts (#126, Theorem 7: (k + 1)² per tetrahedron in skin k); no two pieces of a depth-1 build overlap (sampled points).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { HEPTA_SLIDER_KEYS, ZONES, STOP_U, ZONE, BAND, BODY, MAX_DEPTH, sOfU, stopOf, neighboursOf, skinCount, buildCount, heptaTetrahedronAt, pieceAt, buildAt, tilingAt, colourAt, heptaSliderStopU } from '../../src/app/hepta-slider-geometry.js';
+import { HEPTA_SLIDER_KEYS, ZONES, STOP_U, ZONE, BAND, BODY, MAX_DEPTH, maxDepthOf, sOfU, stopOf, neighboursOf, skinCount, buildCount, heptaTetrahedronAt, pieceAt, buildAt, tilingAt, colourAt, MORPH_GREY, heptaSliderStopU } from '../../src/app/hepta-slider-geometry.js';
 import { heptaTetrahedra, heptaPiece, heptaReflected, heptaCell, HEPTA_TETRAHEDRON, HEPTA_COLOURS } from '../../src/krp-core/src/polyhedra/hepta.js';
 
 const sub = (a, b) => a.map((x, i) => x - b[i]);
@@ -82,7 +82,7 @@ test('each zone\'s piece is that solid\'s DICTO Heptahedron, corner to corner (s
   });
 });
 
-test('the morph: its ends are the stops exactly, it moves continuously, and its colour mixes the two neighbours', () => {
+test('the morph: its ends are the stops exactly, it moves continuously, and it is one neutral grey', () => {
   for (let i = 0; i < 4; i++) {
     for (const [s, j] of [[i + 1e-9, i], [i + 1 - 1e-9, i + 1]]) {
       const A = heptaTetrahedronAt(s), B = heptaTetrahedronAt(j);
@@ -98,8 +98,10 @@ test('the morph: its ends are the stops exactly, it moves continuously, and its 
       last = T;
     }
   }
-  const c = colourAt(0.5), ch = (x, sh) => (x >> sh) & 255;
-  for (const sh of [16, 8, 0]) assert.ok(Math.abs(ch(c, sh) - (ch(HEPTA_COLOURS.D, sh) + ch(HEPTA_COLOURS.I, sh)) / 2) <= 0.5);
+  const ch = (x, sh) => (x >> sh) & 255;
+  assert.ok([16, 8, 0].every((sh) => ch(MORPH_GREY, sh) === ch(MORPH_GREY, 16)), 'grey: equal channels');
+  assert.ok(!Object.values(HEPTA_COLOURS).includes(MORPH_GREY), 'grey: no element colour');
+  for (let i = 0; i < 4; i++) for (const f of [1e-9, 0.25, 0.5, 0.75, 1 - 1e-9]) assert.equal(colourAt(i + f), MORPH_GREY, `s = ${i + f}`);
 });
 
 test('every in-between piece is 8/9 of its tetrahedron and, with its point reflection, fills its parallelepiped', () => {
@@ -131,6 +133,15 @@ test('filled skins (Theorem 7): skin k holds body × (k + 1)² pieces, for every
     }
   }
   assert.deepEqual([0, 1, 2, 3].map((d) => buildCount('D', d)), [60, 300, 840, 1800]);
+});
+
+test('Expand\'s deepest depth: D stops at 2 on a small screen, everything else at 3', () => {
+  for (const k of HEPTA_SLIDER_KEYS) {
+    assert.equal(maxDepthOf(k, false), MAX_DEPTH, `${k}, large screen`);
+    assert.equal(maxDepthOf(k, true), k === 'D' ? 2 : MAX_DEPTH, `${k}, small screen`);
+  }
+  assert.equal(MAX_DEPTH, 3);
+  assert.equal(buildCount('D', maxDepthOf('D', true)), 840);
 });
 
 test('no two pieces of a depth-1 build overlap (each piece\'s centre and 4000 sampled points)', () => {

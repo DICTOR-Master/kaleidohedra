@@ -56,8 +56,11 @@ export function neighboursOf(s) {
 }
 /** The number of tetrahedra (pieces of the body) of each solid: D 60, I 20, C 24, T 4, O 8. */
 export const BODY = Object.fromEntries(HEPTA_SLIDER_KEYS.map((k) => [k, heptaTetrahedra(k).length]));
-/** The deepest depth shown, for all five (D's depth 3 is 1800 pieces). */
-export const MAX_DEPTH = 3;
+/** The deepest depth shown (D's depth 3 is 1800 pieces). DICTO 2026-12-03: on a small screen (a phone) D stops at depth 2 (840
+ *  pieces); the other four go to 3 on every screen. */
+export const MAX_DEPTH = 3, SMALL_SCREEN_DEPTH = { D: 2 };
+/** The deepest depth shown for a solid, on a small screen or not. */
+export const maxDepthOf = (key, small) => (small ? SMALL_SCREEN_DEPTH[key] ?? MAX_DEPTH : MAX_DEPTH);
 /** Pieces in skin k ((k + 1)² per tetrahedron) and in the build filled to depth d. */
 export const skinCount = (key, k) => BODY[key] * (k + 1) ** 2;
 export const buildCount = (key, d) => { let n = 0; for (let k = 0; k <= d; k++) n += skinCount(key, k); return n; };
@@ -122,12 +125,10 @@ export function tilingAt(s, n = 2) {
   }
   return out;
 }
-/** The colour at s: the element colour at a stop; between two stops the two mixed in proportion (channel by channel). */
-export function colourAt(s) {
-  const { a, b, f } = neighboursOf(s), ca = HEPTA_COLOURS[a], cb = HEPTA_COLOURS[b];
-  const mixc = (sh) => Math.round((1 - f) * ((ca >> sh) & 255) + f * ((cb >> sh) & 255));
-  return (mixc(16) << 16) | (mixc(8) << 8) | mixc(0);
-}
+/** The morph bands' one colour (DICTO 2026-12-03): a neutral grey, not either neighbour's. */
+export const MORPH_GREY = 0xa0a0a0;
+/** The colour at s: the element colour at a stop; in a morph band the neutral grey. */
+export const colourAt = (s) => HEPTA_COLOURS[stopOf(s)] ?? MORPH_GREY;
 /** The slider's position for a link's stop (d, i, c, t, o), or null. */
 export const heptaSliderStopU = (key) => STOP_U[String(key ?? '').toUpperCase()] ?? null;
 /** The menu card's turning preview: the edges of DICTO Heptahedron D. */

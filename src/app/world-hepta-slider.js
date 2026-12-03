@@ -5,25 +5,21 @@
 // builds have different numbers of pieces). Slider 2, Expand: the build filled to depth d = 0..3 (#126, Theorem 7), the newest skin a
 // lighter shade. Views: Hull, One piece, Fills space (the piece and its point reflection in 2 × 2 × 2 parallelepipeds). Reached from
 // Polyhedraverse's DICTO Heptahedra family (dimension-wizard.js) and by ?open=heptaslider[:<d|i|c|t|o>][:<hull|piece|tiling>][:<0-3>].
-// Geometry: hepta-slider-geometry.js. Colours: each solid's element colour in its zone; in a band the two neighbours' mixed in
-// proportion.
+// Geometry: hepta-slider-geometry.js. Colours: each solid's element colour in its zone; in a band one neutral grey. Expand goes to
+// depth 3, except D on a small screen (the shorter side under 600 CSS px, a phone): depth 2.
 import { createLayeredWorld, ROLE } from './world-chains.js';
 import { t } from './i18n.js';
 import { HEPTA_COLOURS } from '../krp-core/src/polyhedra/hepta.js';
-import { HEPTA_SLIDER_KEYS, STOP_U, ZONES, MAX_DEPTH, sOfU, stopOf, neighboursOf, buildCount, pieceAt, buildAt, tilingAt, colourAt } from './hepta-slider-geometry.js';
+import { HEPTA_SLIDER_KEYS, STOP_U, ZONES, MAX_DEPTH, maxDepthOf, MORPH_GREY, sOfU, stopOf, neighboursOf, buildCount, pieceAt, buildAt, tilingAt } from './hepta-slider-geometry.js';
 
 const shade = (c, f, to) => [16, 8, 0].reduce((x, sh) => x | (Math.round(((c >> sh) & 255) * (1 - f) + to * f) << sh), 0);
 const lighter = (c) => shade(c, 0.4, 255), darker = (c) => shade(c, 0.4, 0);
 // each solid's colour, its newest skin lighter, its point reflection (the block's other half) darker
 for (const k of HEPTA_SLIDER_KEYS) Object.assign(ROLE, { [`hepta${k}`]: HEPTA_COLOURS[k], [`hepta${k}New`]: lighter(HEPTA_COLOURS[k]), [`hepta${k}B`]: darker(HEPTA_COLOURS[k]) });
-// in a morph band: the mixed colour, made when first needed (one per slider position)
-function roleOf(s) {
-  const k = stopOf(s);
-  if (k) return `hepta${k}`;
-  const r = `heptaMix${Math.round(s * 1000)}`;
-  if (!(r in ROLE)) Object.assign(ROLE, { [r]: colourAt(s), [`${r}B`]: darker(colourAt(s)) });
-  return r;
-}
+// in a morph band: the neutral grey, its point reflection darker
+Object.assign(ROLE, { heptaMorph: MORPH_GREY, heptaMorphB: darker(MORPH_GREY) });
+const roleOf = (s) => (stopOf(s) ? `hepta${stopOf(s)}` : 'heptaMorph');
+const smallScreen = () => typeof window !== 'undefined' && Math.min(window.innerWidth, window.innerHeight) < 600;
 const depthOf = (size) => Math.max(0, Math.min(MAX_DEPTH, size - 1));
 const name = (k, L) => t(`heptaSlider.solid.${k}`, L);
 function caption(s, L, { size = 1, part = 'hull' } = {}) {
@@ -48,7 +44,7 @@ function centred(items) {
 const STOPS = HEPTA_SLIDER_KEYS.map((k) => ({ u: STOP_U[k], v: HEPTA_SLIDER_KEYS.indexOf(k), key: k }));
 export const HEPTA_SLIDER_VIEWS = {
   hepta: {
-    maxSize: MAX_DEPTH + 1, viewDir: [1, 0.55, 1.4],
+    maxSize: (s) => maxDepthOf(stopOf(s), smallScreen()) + 1, viewDir: [1, 0.55, 1.4],
     // zones: a move inside one zone changes nothing drawn (world-chains skips the redraw); snap 0: the slider never jumps
     param: { start: STOP_U.D, stops: STOPS, value: sOfU, caption, zones: true, snap: 0, pauseAt: HEPTA_SLIDER_KEYS.slice(1).map((k) => ZONES[k][0]) },
     // Expand applies only to the build: in the Hull view, inside a zone

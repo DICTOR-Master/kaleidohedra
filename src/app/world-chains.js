@@ -101,7 +101,7 @@ export function filmOrder(list, named = []) {
  *  { start, stops: [{ u, v, key }], value(u), caption(v, L) } has one big slider (0..1000, snapping to its stops; words
  *  '<prefix>.param.<kind>') whose value reaches its views as opts.param, with a caption under it; a kind with xray: true is told of
  *  the X-ray cut as opts.xray; hideRows (['size', 'shells']) hides those sliders. rowWords { size, shells } gives those two sliders
- *  their own words (DICTONIC: Layers, Top layer); apartTo { kind: view } switches that kind to the view when Pull apart moves; a kind's maxSize may be a function (per device). A kind with web(size, o) (DICTONIC,
+ *  their own words (DICTONIC: Layers, Top layer); apartTo { kind: view } switches that kind to the view when Pull apart moves; a kind's maxSize may be a function (per device), given the value of the kind's slider. A kind with web(size, o) (DICTONIC,
  *  DICTO 2026-10-25: the web of bonds) gets a Web button: the pieces turn see-through and a gold rod joins the anchors of every two
  *  pieces that share a face, its thickness by the face's area (web gives [[anchorA, anchorB, area]]); a kind with a param also gets
  *  a Loop button that runs its slider end to end and back (words '<prefix>.web.on|off|note', '<prefix>.loop.play|pause'). A web entry may
@@ -149,7 +149,7 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
   // A view is a list of pieces, or a function of the size that builds one (cached per size).
   const grown = new Map();
   const growing = () => typeof DATA[view.kind].views[view.part[view.kind]] === 'function';
-  const maxSize = () => { const m = DATA[view.kind].maxSize ?? 3; return typeof m === 'function' ? m() : m; };
+  const maxSize = () => { const m = DATA[view.kind].maxSize ?? 3; return typeof m === 'function' ? m(paramValue()) : m; };
   function viewList() {
     const v = DATA[view.kind].views[view.part[view.kind]];
     if (typeof v !== 'function') return v;
