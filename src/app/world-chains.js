@@ -418,12 +418,13 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
     if (pm) {
       panel.querySelector('.ch-param-label').textContent = t(`${prefix}.param.${view.kind}`, L);
       paramInput.value = String(view.param[view.kind]);
-      panel.querySelector('.ch-param-caption').textContent = pm.caption(paramValue(), L) + (webOn() ? ` · ${t(DATA[view.kind].webNote ?? `${prefix}.web.note`, L)}` : '');
+      panel.querySelector('.ch-param-caption').textContent = pm.caption(paramValue(), L, { size: Math.min(view.size, maxSize()), part: view.part[view.kind] }) + (webOn() ? ` · ${t(DATA[view.kind].webNote ?? `${prefix}.web.note`, L)}` : '');
     }
     panel.querySelector('.ch-view-label').textContent = t('icosa.view', L);
     partSelect.innerHTML = Object.keys(DATA[view.kind].views)
       .map((v) => `<option value="${v}"${v === view.part[view.kind] ? ' selected' : ''}>${t(`${prefix}.${view.kind}.${v}`, L)}</option>`).join('');
-    panel.querySelector('.ch-size-row').hidden = !growing() || hideRows.includes('size');
+    // a kind's sizeShown(value, part) (the Heptahedron Slider's Expand): the size row only where it applies
+    panel.querySelector('.ch-size-row').hidden = !growing() || hideRows.includes('size') || (pm && DATA[view.kind].sizeShown ? !DATA[view.kind].sizeShown(paramValue(), view.part[view.kind]) : false);
     panel.querySelector('.ch-shells-row').hidden = hideRows.includes('shells');
     panel.querySelector('.ch-size-label').textContent = t(rowWords.size ?? 'chains.size', L);
     sizeInput.max = String(maxSize()); sizeInput.value = String(Math.min(view.size, maxSize()));
@@ -511,7 +512,10 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
     const stop = pm.stops.find((st) => Math.abs(st.u - u) <= (pm.snap ?? 20));   // pm.snap: a world whose slider is stops only (the Bloom) snaps from further
     if (stop) { u = stop.u; paramInput.value = String(u); }
     if (u === view.param[view.kind]) return;
-    view.param[view.kind] = u; save(); draw();
+    // pm.zones (the Heptahedron Slider): a move that keeps the value (inside one zone) changes nothing drawn, so only the panel updates
+    const same = pm.zones && pm.value(u) === paramValue();
+    view.param[view.kind] = u; save();
+    if (same) renderPanel(); else draw();
   });
   paramInput.addEventListener('change', fit);
   panel.querySelector('.ch-links').addEventListener('click', (e) => { const a = e.target.closest('[data-chains-link]')?.dataset.chainsLink; if (a) openAction(a); });
@@ -558,6 +562,12 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
     setParam(u) {
       if (!DATA[view.kind].param || !Number.isFinite(u)) return;
       stopLoop(); view.param[view.kind] = Math.max(0, Math.min(1000, Math.round(u))); save();
+      if (active) { draw(); fit(); }
+    },
+    /** Set the size row (a link that opens at a size: the Heptahedron Slider's Expand depth + 1). */
+    setSize(n) {
+      if (!Number.isInteger(n)) return;
+      view.size = Math.max(1, Math.min(6, n)); save();
       if (active) { draw(); fit(); }
     },
     /** Which of the world's shapes to show (the menu entries); anything else keeps the current one. */

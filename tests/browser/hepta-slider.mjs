@@ -1,7 +1,6 @@
 // The Heptahedron Slider (DICTO 2026-12-03) and Euclid's roofs, through the real UI on a touch iPad (820×1180): the slider world opened
-// from Polyhedraverse's DICTO Heptahedra family and by link; the slider at the four stops and in between (q = 3.5, 4.5, 5.05, 5.5);
-// the body's pieces 4 / 8 / 20 at the stops, floor(q) pieces and the gap between; the piece's 7 faces; the 16-piece block at every
-// value; Euclid's roofs in the Euclid–Kepler–Pacioli cell world from its View menu and by link, at h = 0, 1/φ, 1 and in between.
+// from Polyhedraverse's DICTO Heptahedra family and by link; each of the five zones D I C T O at its middle (depth 0 and 3) and its
+// edge, the piece counts and captions, a morph band (the piece alone); the 16-piece block; Euclid's roofs in the Euclid–Kepler–Pacioli cell world from its View menu and by link, at h = 0, 1/φ, 1 and in between.
 // No page errors. Screenshots in $SHOTS (default /tmp/hepta-slider-shots).
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
@@ -21,7 +20,7 @@ async function open(page, query) {
   return errors;
 }
 async function keep(page) { for (let k = 0; k < 6; k++) { if (await page.locator('#leave-dialog:not([hidden])').count()) { await page.tap('#leave-dialog [data-choice="keep"], #leave-dialog [data-choice="continue"]'); break; } await page.waitForTimeout(200); } }
-const total = (d) => Object.entries(d).filter(([r]) => r !== 'heptaGap').reduce((a, [, x]) => a + x, 0);
+const total = (d) => Object.values(d).reduce((a, x) => a + x, 0);
 const vp = { width: 820, height: 1180 };
 
 // 1. From the DICTO Heptahedra family
@@ -41,48 +40,37 @@ const vp = { width: 820, height: 1180 };
   const probe = () => page.evaluate(() => window.__heptaSliderProbe());
   const caption = () => page.locator(`${P} .ch-param-caption`).textContent();
   const slide = async (u) => { await page.locator(`${P} .ch-param-row input`).fill(String(u)); await page.waitForTimeout(700); await page.locator(`${P} .ch-param-row input`).dispatchEvent('change'); await page.waitForTimeout(500); };
+  const expand = async (d) => { await page.locator(`${P} .ch-size-row input`).fill(String(d + 1)); await page.waitForTimeout(900); };
   const view = async (v) => { await page.selectOption(`${P} [data-select="part"]`, v); await page.waitForTimeout(700); };
-  const faces = (q) => page.evaluate(async (q) => { const g = await import('/src/app/hepta-slider-geometry.js'); const H = g.pieceAt(q); return H.faces.map((f) => f.length).sort().join(','); }, q);
-  ok((await probe()).part === 'body', 'opens on Round the centre');
-  const STOPS = [[200, 3, 'heptaT', 4, 'tetrahedron, 4 pieces', 'T'], [400, 4, 'heptaO', 8, 'octahedron, 8 pieces', 'O'], [600, 5, 'heptaI', 20, 'icosahedron, 20 pieces (Cleo-Icos)', 'I']];
-  for (const [u, q, role, n, words, key] of STOPS) {
-    await view('body'); await slide(u);
-    const pr = await probe(), cap = await caption();
-    ok(pr.param.value === q, `stop ${key}: q = ${q}`);
-    ok(pr.drawn[role] === n && total(pr.drawn) === n && !pr.drawn.heptaGap, `stop ${key}: body ${n} pieces, all ${role}, no gap (drawn ${JSON.stringify(pr.drawn)})`);
-    ok(cap.includes(words), `stop ${key}: caption "${cap}"`);
-    await page.screenshot({ path: `${SH}/stop-${key}-body.png` });
-    await view('piece'); const pp = await probe();
-    ok(total(pp.drawn) === 1, `stop ${key}: one piece`); ok(await faces(q) === '3,3,3,5,5,5,6', `stop ${key}: the piece has 7 faces (3 triangles, 3 pentagons, 1 hexagon)`);
-    await page.screenshot({ path: `${SH}/stop-${key}-piece.png` });
+  const expandShown = () => page.locator(`${P} .ch-size-row`).isVisible();
+  ok((await probe()).part === 'hull', 'opens on Hull');
+  // each zone's middle and one edge, depth 0 and 3; body D 60, I 20, C 24, T 4, O 8; depth d holds body × (1 + 4 + … + (d + 1)²)
+  const ZONES = [['D', 0, 160, 60, 'dodecahedron'], ['I', 210, 370, 20, 'icosahedron'], ['C', 420, 580, 24, 'cube'], ['T', 630, 790, 4, 'tetrahedron'], ['O', 840, 1000, 8, 'octahedron']];
+  for (const [key, z0, z1, body, words] of ZONES) {
+    await view('hull'); await slide((z0 + z1) / 2);
+    for (const [d, f] of [[0, 1], [3, 30]]) {
+      await expand(d);
+      const pr = await probe(), cap = await caption();
+      ok(await expandShown(), `${key}: Expand shows`);
+      ok(total(pr.drawn) === body * f && (d === 0 ? pr.drawn[`hepta${key}`] === body : pr.drawn[`hepta${key}New`] === body * 16), `${key} depth ${d}: ${body * f} pieces (${JSON.stringify(pr.drawn)})`);
+      ok(cap === `DICTO Heptahedron ${key} — ${words} · depth ${d} · ${(body * f).toLocaleString('en')} pieces`, `${key} depth ${d}: caption "${cap}"`);
+      await page.screenshot({ path: `${SH}/zone-${key}-depth${d}.png` });
+    }
+    await slide(z1 === 1000 ? z0 : z1);   // the zone's edge: still this build
+    ok(total((await probe()).drawn) === body * 30, `${key}: at the zone's edge still its build`);
+    await expand(1);
+    await view('piece'); ok(total((await probe()).drawn) === 1 && !(await expandShown()), `${key}: one piece, Expand hidden`);
     await view('tiling'); const pt = await probe();
-    ok(total(pt.drawn) === 16 && pt.drawn[role] === 8 && pt.drawn[`${role}B`] === 8, `stop ${key}: block 16 pieces (8 + 8 point reflections)`);
-    await page.screenshot({ path: `${SH}/stop-${key}-tiling.png` });
+    ok(total(pt.drawn) === 16 && pt.drawn[`hepta${key}`] === 8 && pt.drawn[`hepta${key}B`] === 8, `${key}: block 16 pieces (8 + 8 point reflections)`);
   }
-  // the regular piece
-  await view('body'); await slide(800);
+  // a morph band: the piece alone, no hull, Expand hidden
+  await view('hull'); await slide(185);
   { const pr = await probe(), cap = await caption();
-    ok(Math.abs(pr.param.value - 5.1043) < 1e-4, `regular: q = ${pr.param.value.toFixed(4)}`);
-    ok(pr.drawn.heptaN === 5 && pr.drawn.heptaGap === 1, `regular: 5 neutral pieces round the edge and the gap (${JSON.stringify(pr.drawn)})`);
-    ok(cap.startsWith('Regular piece (Conway–Torquato)') && cap.includes('θ = 60.00°') && cap.endsWith('gap 7.4°'), `regular: caption "${cap}"`);
-    await page.screenshot({ path: `${SH}/stop-regular-body.png` });
-    await view('tiling'); ok(total((await probe()).drawn) === 16, 'regular: block 16 pieces');
-    await page.screenshot({ path: `${SH}/stop-regular-tiling.png` }); }
-  // in between
-  for (const [u, n, tag] of [[300, 3, 'q3.50'], [500, 4, 'q4.50'], [700, 5, 'q5.05'], [900, 5, 'q5.45']]) {
-    await view('body'); await slide(u);
-    const pr = await probe(), cap = await caption();
-    ok(pr.param.value !== 3 && pr.param.value !== 4 && pr.param.value !== 5, `${tag}: an in-between value (q = ${pr.param.value.toFixed(3)})`);
-    ok(pr.drawn.heptaN === n && pr.drawn.heptaGap === 1, `${tag}: ${n} neutral pieces round the edge + the gap (${JSON.stringify(pr.drawn)})`);
-    ok(/does not close/.test(cap), `${tag}: caption "${cap}"`);
-    await page.screenshot({ path: `${SH}/between-${tag}-body.png` });
-    await view('tiling'); ok(total((await probe()).drawn) === 16, `${tag}: block 16 pieces`);
-    await page.screenshot({ path: `${SH}/between-${tag}-tiling.png` });
-    await view('piece'); ok(await faces(pr.param.value) === '3,3,3,5,5,5,6', `${tag}: the piece has 7 faces`);
-    if (u === 500) await page.screenshot({ path: `${SH}/between-${tag}-piece.png` });
-  }
-  // pull apart at the icosahedron's stop
-  await view('body'); await slide(600);
+    ok(pr.param.value === 0.5 && total(pr.drawn) === 1 && !(await expandShown()), `band D–I: the piece alone (${JSON.stringify(pr.drawn)})`);
+    ok(cap.startsWith('between D (dodecahedron) and I (icosahedron)'), `band D–I: caption "${cap}"`);
+    await page.screenshot({ path: `${SH}/band-D-I.png` }); }
+  // pull apart in the icosahedron's zone
+  await view('hull'); await slide(290);
   await page.locator(`${P} .ch-apart-row input`).fill('400'); await page.waitForTimeout(700);
   await page.screenshot({ path: `${SH}/stop-I-body-apart.png` });
   ok(errors.length === 0, `family route: no page errors (${errors.join(' | ')})`);
@@ -91,11 +79,11 @@ const vp = { width: 820, height: 1180 };
 // 2. By link
 {
   const page = await b.newPage({ viewport: vp, hasTouch: true, isMobile: true });
-  const errors = await open(page, '&site=polyhedraverse&open=heptaslider:o:tiling');
+  const errors = await open(page, '&site=polyhedraverse&open=heptaslider:c:hull:2');
   await page.waitForTimeout(1500); await keep(page);
   await page.waitForSelector(`${P}.visible`, { timeout: 15000 }); await page.waitForTimeout(1000);
   const pr = await page.evaluate(() => window.__heptaSliderProbe());
-  ok(pr.part === 'tiling' && pr.param.value === 4 && pr.drawn.heptaO === 8, `link ?open=heptaslider:o:tiling opens the octahedron's block (${JSON.stringify(pr.drawn)})`);
+  ok(pr.part === 'hull' && pr.param.value === 2 && pr.size === 3 && total(pr.drawn) === 336, `link ?open=heptaslider:c:hull:2 opens the cube's build at depth 2 (${JSON.stringify(pr.drawn)})`);
   ok(errors.length === 0, `link: no page errors (${errors.join(' | ')})`);
   await page.close();
 }

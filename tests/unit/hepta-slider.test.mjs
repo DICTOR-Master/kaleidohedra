@@ -1,27 +1,26 @@
 // The Heptahedron Slider (DICTO 2026-12-03): the slider's geometry (src/app/hepta-slider-geometry.js), checked independently of how
-// it was built: the angle at the edge from the faces' normals, the stops' pieces matched corner to corner with the solids' own
-// centre-to-face pyramids (krp-core hepta.js), the bodies' volumes against the solids', and the 16-piece block filled point by point.
+// it was built: the five wide zones and the narrow morph bands; each zone's piece matched corner to corner with that solid's DICTO
+// Heptahedron (krp-core hepta.js); the morph's ends exact; every in-between piece half of its parallelepiped; the filled skins'
+// piece counts (#126, Theorem 7: (k + 1)² per tetrahedron in skin k); no two pieces of a depth-1 build overlap (sampled points).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { HEPTA_SLIDER_STOPS, Q_REGULAR, STOP_U, qOfU, stopOf, thetaOf, deltaOf, heptaTetrahedronAt, pieceAt, bodyAt, tilingAt } from '../../src/app/hepta-slider-geometry.js';
-import { heptaTetrahedra, heptaCell } from '../../src/krp-core/src/polyhedra/hepta.js';
+import { HEPTA_SLIDER_KEYS, ZONES, STOP_U, ZONE, BAND, BODY, MAX_DEPTH, sOfU, stopOf, neighboursOf, skinCount, buildCount, heptaTetrahedronAt, pieceAt, buildAt, tilingAt, colourAt, heptaSliderStopU } from '../../src/app/hepta-slider-geometry.js';
+import { heptaTetrahedra, heptaPiece, heptaReflected, heptaCell, HEPTA_TETRAHEDRON, HEPTA_COLOURS } from '../../src/krp-core/src/polyhedra/hepta.js';
 
 const sub = (a, b) => a.map((x, i) => x - b[i]);
 const dot = (a, b) => a.reduce((s, x, i) => s + x * b[i], 0);
 const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 const norm = (a) => Math.hypot(...a);
 const mean = (P) => P.reduce((s, p) => s.map((x, i) => x + p[i] / P.length), [0, 0, 0]);
-const near = (a, b, tol = 1e-9) => Math.abs(a - b) <= tol;
-const deg = (r) => (r * 180) / Math.PI;
-const IN_BETWEEN = [2.6, 3.5, 4.37, 4.9, 5.05, 5.5];
-
+const det = (u, v, w) => dot(u, cross(v, w));
+const orient = (T) => Math.sign(det(sub(T[1], T[0]), sub(T[2], T[0]), sub(T[3], T[0])));
+const tetVol = (T) => Math.abs(det(sub(T[1], T[0]), sub(T[2], T[0]), sub(T[3], T[0]))) / 6;
 function volume({ vertices: V, faces: F }) {
   const c = mean(V);
   let v = 0;
   for (const f of F) for (let i = 1; i + 1 < f.length; i++) v += Math.abs(dot(sub(V[f[0]], c), cross(sub(V[f[i]], c), sub(V[f[i + 1]], c)))) / 6;
   return v;
 }
-// the planes of a convex piece, normals outward
 function planes({ vertices: V, faces: F }) {
   const c = mean(V);
   return F.map((f) => {
@@ -32,95 +31,118 @@ function planes({ vertices: V, faces: F }) {
   });
 }
 const inside = (P, p, eps) => P.every(([n, d]) => dot(n, p) <= d - eps);
-const gram = (T) => [1, 2, 3].map((i) => [1, 2, 3].map((j) => dot(sub(T[i], T[0]), sub(T[j], T[0]))));
+// every pair of corners the same distance apart (the corners in the same order)
+function sameDistances(A, B, tol = 1e-9) {
+  assert.equal(A.length, B.length);
+  for (let i = 0; i < A.length; i++) for (let j = i + 1; j < A.length; j++) assert.ok(Math.abs(norm(sub(A[i], A[j])) - norm(sub(B[i], B[j]))) <= tol, `corners ${i}, ${j}`);
+}
+let seed = 12345;
+const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
 
-test('θ at the stops: arccos(−1/3), 90°, arccos(1/√5), 60°', () => {
-  assert.ok(near(thetaOf(3), Math.acos(-1 / 3), 1e-12));
-  assert.ok(near(thetaOf(4), Math.PI / 2, 1e-12));
-  assert.ok(near(thetaOf(5), Math.acos(1 / Math.sqrt(5)), 1e-12));
-  assert.ok(near(thetaOf(Q_REGULAR), Math.PI / 3, 1e-12));
-  assert.ok(near(Q_REGULAR, 5.1043, 1e-4));
-});
-
-test('the slider: stops at their own positions, even between, ends 2.3 and 5.8', () => {
-  for (const s of HEPTA_SLIDER_STOPS) { assert.equal(qOfU(STOP_U[s.key]), s.q); assert.equal(stopOf(qOfU(STOP_U[s.key])), s); }
-  assert.equal(qOfU(0), 2.3); assert.equal(qOfU(1000), 5.8);
-  assert.equal(stopOf(qOfU(500)), null);
-  for (let u = 1; u <= 1000; u++) assert.ok(qOfU(u) > qOfU(u - 1), `increasing at ${u}`);
-});
-
-test('the tetrahedron at q: equal edges from O, equal angles θ, dihedral angle along O–X1 = 360°/q (from the face normals)', () => {
-  for (const q of [...HEPTA_SLIDER_STOPS.map((s) => s.q), ...IN_BETWEEN]) {
-    const T = heptaTetrahedronAt(q), [O, X1, X2, X3] = T;
-    const L = norm(X1);
-    for (const X of [X2, X3]) assert.ok(near(norm(X), L, 1e-12));
-    for (const [A, B] of [[X1, X2], [X2, X3], [X3, X1]]) { assert.ok(near(Math.acos(dot(A, B) / L / L), thetaOf(q), 1e-9)); assert.ok(near(norm(sub(A, B)), 3, 1e-9)); }
-    const n2 = cross(sub(X1, O), sub(X2, O)), n3 = cross(sub(X1, O), sub(X3, O));
-    const dihedral = Math.acos(dot(n2, n3) / norm(n2) / norm(n3));
-    assert.ok(near(dihedral, deltaOf(q), 1e-9), `q ${q}: dihedral ${deg(dihedral)}° vs ${360 / q}°`);
-  }
-});
-
-test('the piece: 10 corners, 7 faces (3 triangles, 3 pentagons, 1 regular hexagon of edge 1), 8/9 of its tetrahedron', () => {
-  for (const q of [...HEPTA_SLIDER_STOPS.map((s) => s.q), ...IN_BETWEEN]) {
-    const H = pieceAt(q), T = heptaTetrahedronAt(q);
-    assert.equal(H.vertices.length, 10);
-    assert.deepEqual(H.faces.map((f) => f.length).sort(), [3, 3, 3, 5, 5, 5, 6]);
-    const hex = H.faces.find((f) => f.length === 6);
-    hex.forEach((k, i) => assert.ok(near(norm(sub(H.vertices[k], H.vertices[hex[(i + 1) % 6]])), 1, 1e-9)));
-    const tet = Math.abs(dot(sub(T[1], T[0]), cross(sub(T[2], T[0]), sub(T[3], T[0])))) / 6;
-    assert.ok(near(volume(H), (8 / 9) * tet, 1e-9));
-  }
-});
-
-test('the stops close: every piece of the body matches the slider piece corner to corner; 4, 8, 20 pieces; volumes add to the solid', () => {
-  const PHI = (1 + Math.sqrt(5)) / 2, e = 3;
-  const SOLID_VOLUME = { T: e ** 3 / (6 * Math.SQRT2), O: (Math.SQRT2 / 3) * e ** 3, I: ((5 * (3 + Math.sqrt(5))) / 12) * e ** 3 };
-  for (const s of HEPTA_SLIDER_STOPS.filter((x) => x.key !== 'regular')) {
-    const G = gram(heptaTetrahedronAt(s.q)), Ts = heptaTetrahedra(s.key);
-    assert.equal(Ts.length, s.pieces);
-    for (const T of Ts) gram(T).forEach((row, i) => row.forEach((x, j) => assert.ok(near(x, G[i][j], 1e-9), `${s.key}: corner ${i},${j}`)));
-    const tets = Ts.reduce((v, T) => v + Math.abs(dot(sub(T[1], T[0]), cross(sub(T[2], T[0]), sub(T[3], T[0])))) / 6, 0);
-    assert.ok(near(tets, SOLID_VOLUME[s.key], 1e-9), `${s.key}: the pyramids make the solid`);
-    const b = bodyAt(s.q);
-    assert.equal(b.pieces.length, s.pieces); assert.equal(b.gap, null); assert.equal(b.closed, true);
-    assert.ok(near(b.pieces.reduce((v, p) => v + volume(p), 0), (8 / 9) * SOLID_VOLUME[s.key], 1e-9));
-  }
-  // negative control: the octahedron's pyramid does not match the icosahedron's piece
-  const G5 = gram(heptaTetrahedronAt(5)), G4 = gram(heptaTetrahedra('O')[0]);
-  assert.ok(!near(G4[0][1], G5[0][1], 1e-3));
-  assert.ok(near(PHI, 1.618033988749895, 1e-15));
-});
-
-test('between the stops (and at the regular piece): floor(q) pieces face to face round the edge, the gap 360° − floor(q)·δ', () => {
-  for (const q of [...IN_BETWEEN, Q_REGULAR]) {
-    const b = bodyAt(q), n = Math.floor(q);
-    assert.equal(b.pieces.length, n); assert.equal(b.closed, false);
-    assert.ok(near(b.gapDeg, 360 - (n * 360) / q, 1e-9));
-    // piece k + 1's pentagon through X1 and X2 lies on piece k's pentagon through X1 and X3: the same five corners
-    const key = (p) => p.map((x) => (Math.round(x * 1e6) + 0).toString()).join(',');
-    for (let k = 0; k + 1 < n; k++) {
-      const A = b.pieces[k].vertices, B = b.pieces[k + 1].vertices;
-      const facX3 = [0, 1, 3, 8, 7].map((i) => key(A[i])).sort(), facX2 = [0, 1, 2, 5, 4].map((i) => key(B[i])).sort();
-      assert.deepEqual(facX2, facX3, `q ${q}: pieces ${k}, ${k + 1} face to face`);
+test('five wide zones D I C T O (80% of the track) and four narrow morph bands', () => {
+  assert.deepEqual(HEPTA_SLIDER_KEYS, ['D', 'I', 'C', 'T', 'O']);
+  assert.equal(5 * ZONE + 4 * BAND, 1000);
+  assert.equal(5 * ZONE / 1000, 0.8);
+  HEPTA_SLIDER_KEYS.forEach((k, i) => {
+    const [z0, z1] = ZONES[k];
+    for (let u = z0; u <= z1; u++) { assert.equal(sOfU(u), i); assert.equal(stopOf(sOfU(u)), k); }
+    assert.equal(sOfU(STOP_U[k]), i);
+    assert.equal(heptaSliderStopU(k.toLowerCase()), STOP_U[k]);
+    if (i < 4) {
+      const next = ZONES[HEPTA_SLIDER_KEYS[i + 1]][0];
+      assert.equal(next - z1, BAND);
+      let prev = i;
+      for (let u = z1 + 1; u < next; u++) {
+        const s = sOfU(u);
+        assert.ok(s > prev && s < i + 1 && stopOf(s) === null, `band u = ${u}: s = ${s}`);
+        const nb = neighboursOf(s); assert.equal(nb.a, k); assert.equal(nb.b, HEPTA_SLIDER_KEYS[i + 1]);
+        prev = s;
+      }
+      assert.ok(Math.abs(sOfU(z1 + BAND / 2) - (i + 0.5)) < 1e-12, 'the band\'s middle is half way');
     }
-    assert.ok(b.gap.vertices.length > 0);
-  }
-  assert.ok(near(bodyAt(Q_REGULAR).gapDeg, 360 - 5 * deg(Math.acos(1 / 3)), 1e-9));
+  });
+  assert.equal(heptaSliderStopU('regular'), null);
 });
 
-test('the block fills at every value: 16 pieces, each point of the 2 × 2 × 2 parallelepipeds in exactly one', () => {
-  for (const q of [...HEPTA_SLIDER_STOPS.map((s) => s.q), ...IN_BETWEEN]) {
-    const B = tilingAt(q), { a } = heptaCell(heptaTetrahedronAt(q));
-    assert.equal(B.length, 16);
-    const cell = Math.abs(dot(a[0], cross(a[1], a[2])));
-    assert.ok(near(B.reduce((v, p) => v + volume(p), 0), 8 * cell, 1e-9), `q ${q}: volumes`);
-    const P = B.map(planes);
-    let seed = 12345; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
-    for (let n = 0; n < 1500; n++) {
-      const s = [2 * rnd(), 2 * rnd(), 2 * rnd()], p = [0, 1, 2].map((k) => s[0] * a[0][k] + s[1] * a[1][k] + s[2] * a[2][k]);
-      const inn = P.filter((pl) => inside(pl, p, -1e-9)).length, strict = P.filter((pl) => inside(pl, p, 1e-9)).length;
-      assert.ok(inn >= 1, `q ${q}: a point in no piece`); assert.ok(strict <= 1, `q ${q}: a point in two pieces`);
+test('each zone\'s piece is that solid\'s DICTO Heptahedron, corner to corner (same orientation)', () => {
+  HEPTA_SLIDER_KEYS.forEach((k, i) => {
+    // hepta.js's D, I and C tetrahedra are negatively oriented as listed; the slider labels every tetrahedron positively (X2 and X3,
+    // the two ends of the edge for D and C, swapped where needed: the piece has a mirror plane through O and X1)
+    const K = HEPTA_TETRAHEDRON[k], B = orient(K) > 0 ? K : [K[0], K[1], K[3], K[2]], A = heptaTetrahedronAt(i);
+    assert.equal(orient(A), 1);
+    sameDistances(A, B);
+    assert.equal(orient(A), orient(B), `${k}: orientation`);
+    sameDistances(pieceAt(i).vertices, heptaPiece(B).vertices);
+    assert.deepEqual(pieceAt(i).faces.map((f) => f.length).sort(), [3, 3, 3, 5, 5, 5, 6]);
+    // the depth-0 build is the solid's own pieces, exactly
+    const b0 = buildAt(k, 0), T = heptaTetrahedra(k);
+    assert.equal(b0.length, T.length);
+    b0.forEach((p, n) => assert.deepEqual(p.vertices, heptaPiece(T[n]).vertices));
+    assert.equal(colourAt(i), HEPTA_COLOURS[k]);
+  });
+});
+
+test('the morph: its ends are the stops exactly, it moves continuously, and its colour mixes the two neighbours', () => {
+  for (let i = 0; i < 4; i++) {
+    for (const [s, j] of [[i + 1e-9, i], [i + 1 - 1e-9, i + 1]]) {
+      const A = heptaTetrahedronAt(s), B = heptaTetrahedronAt(j);
+      for (let a = 0; a < 4; a++) for (let b = a + 1; b < 4; b++) assert.ok(Math.abs(norm(sub(A[a], A[b])) - norm(sub(B[a], B[b]))) < 1e-6, `s = ${s}`);
     }
+    let last = heptaTetrahedronAt(i);
+    for (let f = 0.02; f < 1; f += 0.02) {
+      const T = heptaTetrahedronAt(i + f);
+      for (let a = 0; a < 4; a++) assert.ok(norm(sub(T[a], last[a])) < 0.25, `continuous at s = ${i + f}`);
+      // the volume goes linearly from one stop's to the next's
+      const v = (1 - f) * tetVol(HEPTA_TETRAHEDRON[HEPTA_SLIDER_KEYS[i]]) + f * tetVol(HEPTA_TETRAHEDRON[HEPTA_SLIDER_KEYS[i + 1]]);
+      assert.ok(Math.abs(tetVol(T) - v) < 1e-9, `volume at s = ${i + f}`);
+      last = T;
+    }
+  }
+  const c = colourAt(0.5), ch = (x, sh) => (x >> sh) & 255;
+  for (const sh of [16, 8, 0]) assert.ok(Math.abs(ch(c, sh) - (ch(HEPTA_COLOURS.D, sh) + ch(HEPTA_COLOURS.I, sh)) / 2) <= 0.5);
+});
+
+test('every in-between piece is 8/9 of its tetrahedron and, with its point reflection, fills its parallelepiped', () => {
+  for (const s of [0.3, 0.5, 1.5, 2.25, 2.5, 3.5, 3.9]) {
+    const T = heptaTetrahedronAt(s), H = heptaPiece(T), R = heptaReflected(T), { a } = heptaCell(T);
+    assert.ok(Math.abs(volume(H) - (8 / 9) * tetVol(T)) < 1e-9, `s = ${s}: 8/9`);
+    const cell = Math.abs(det(...a));
+    assert.ok(Math.abs(volume(H) + volume(R) - cell) < 1e-9, `s = ${s}: halves`);
+    const PH = planes(H), PR = planes(R);
+    for (let n = 0; n < 2000; n++) {
+      const [x, y, z] = [rnd(), rnd(), rnd()], p = T[0].map((o, k) => o + x * a[0][k] + y * a[1][k] + z * a[2][k]);
+      assert.ok(!(inside(PH, p, 1e-9) && inside(PR, p, 1e-9)), `s = ${s}: overlap`);
+      assert.ok(inside(PH, p, -1e-9) || inside(PR, p, -1e-9), `s = ${s}: uncovered`);
+    }
+    assert.equal(tilingAt(s).length, 16);
+  }
+});
+
+test('filled skins (Theorem 7): skin k holds body × (k + 1)² pieces, for every solid and depth shown', () => {
+  assert.deepEqual(BODY, { D: 60, I: 20, C: 24, T: 4, O: 8 });
+  for (const k of HEPTA_SLIDER_KEYS) for (let d = 0; d <= MAX_DEPTH; d++) {
+    const b = buildAt(k, d);
+    assert.equal(b.length, buildCount(k, d));
+    for (let j = 0; j <= d; j++) {
+      const skin = b.filter((p) => p.skin === j);
+      assert.equal(skin.length, BODY[k] * (j + 1) ** 2, `${k} depth ${d} skin ${j}`);
+      assert.equal(skin.length, skinCount(k, j));
+      assert.equal(skin.filter((p) => p.window).length, BODY[k] * (j * (j + 1)) / 2, `${k} skin ${j}: windows d(d+1)/2`);
+    }
+  }
+  assert.deepEqual([0, 1, 2, 3].map((d) => buildCount('D', d)), [60, 300, 840, 1800]);
+});
+
+test('no two pieces of a depth-1 build overlap (each piece\'s centre and 4000 sampled points)', () => {
+  for (const k of HEPTA_SLIDER_KEYS) {
+    const b = buildAt(k, 1), P = b.map(planes), all = b.flatMap((p) => p.vertices);
+    const lo = [0, 1, 2].map((i) => Math.min(...all.map((v) => v[i]))), hi = [0, 1, 2].map((i) => Math.max(...all.map((v) => v[i])));
+    const pts = [...b.map((p) => mean(p.vertices)), ...Array.from({ length: 4000 }, () => lo.map((l, i) => l + rnd() * (hi[i] - l)))];
+    for (const p of pts) {
+      let n = 0;
+      for (const Q of P) if (inside(Q, p, 1e-7)) n++;
+      assert.ok(n <= 1, `${k}: a point in ${n} pieces`);
+    }
+    b.forEach((p, n) => assert.ok(inside(P[n], mean(p.vertices), 1e-7)));
   }
 });

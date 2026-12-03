@@ -239,7 +239,7 @@ let dictonicWorld = null; // DICTONIC: the three DICTONIC BONDS, golden, keyed a
 let globalWebWorld = null; // The Global Web of Bonds: square + centres, honeycomb + centres, rock salt, one weight slider each (DICTO 2026-10-25)
 let stackingsWorld = null; // The Stackings World: the rule of halves on the standard polytypes, one weight slider (DICTO 2026-10-26)
 let hexoctWorld = null; // HexOct: the two layer tiles of #75 stacked into any close-packed stacking, in Kaleidohedra (DICTO 2026-10-31; moved from Polyhedraverse 2026-11-01)
-let heptaSliderWorld = null; // The Heptahedron Slider: one slider changes the DICTO Heptahedra piece; at T, O, I it closes round a centre (DICTO 2026-12-03)
+let heptaSliderWorld = null; // The Heptahedron Slider: choose one of the five DICTO Heptahedra (D I C T O), then expand its build (DICTO 2026-12-03)
 let mandalaWorld = null; // Golamandalas: the DICTO Yantra as spinning tetrahedra in nested cones, the Cleo sphere and the 81 sphere (DICTO 2026-11-08)
 let starCoresWorld = null; // the Star Cores world: a convex solid's star, halo and core, turn after turn, on one slider (DICTO 2026-11-02, #79–#81)
 let hexoctKitWorld = null; // the HexOct kit: the same two tiles placed one at a time, with fill helpers, in Polyhedraverse (DICTO 2026-11-01)
@@ -4456,12 +4456,14 @@ async function init() {
           roofFoldWorld?.openRoofs(action.split(':')[3] ?? null);
           action = 'tool:roofFoldWorld';
         }
-        // The Heptahedron Slider: tool:heptaSliderWorld:<t|o|i|regular>[:<body|piece|tiling>] opens at that stop (DICTO 2026-12-03).
+        // The Heptahedron Slider: tool:heptaSliderWorld:<d|i|c|t|o|>:<hull|piece|tiling|>:<0-3|> opens in that zone, view and Expand
+        // depth (each optional; DICTO 2026-12-03).
         if (action?.startsWith('tool:heptaSliderWorld:')) {
-          const [stop, part] = action.slice('tool:heptaSliderWorld:'.length).split(':');
+          const [stop, part, depth] = action.slice('tool:heptaSliderWorld:'.length).split(':');
           const u = heptaSliderStopU(stop);
           if (u !== null) heptaSliderWorld?.setParam(u);
           if (part) heptaSliderWorld?.openView(part);
+          if (/^[0-3]$/.test(depth ?? '')) heptaSliderWorld?.setSize(Number(depth) + 1);
           action = 'tool:heptaSliderWorld';
         }
         if (action?.startsWith('tool:mandalaWorld:')) {
@@ -5063,7 +5065,7 @@ async function init() {
     const openGcut = new URLSearchParams(location.search).get('open')?.match(/^goldencut:(\w+)(?::(greater|lesser|archimedean))?$/i);
     const openHexoct = new URLSearchParams(location.search).get('open')?.match(/^hexoct(?::(\w+(?::\w+)?))?$/i);
     const openHexoctKit = new URLSearchParams(location.search).get('open')?.match(/^hexoctkit(?::(\w+(?::\w+)?))?$/i);
-    const openHeptaSlider = new URLSearchParams(location.search).get('open')?.match(/^heptaslider(?::(t|o|i|regular)(?::(body|piece|tiling))?)?$/i);
+    const openHeptaSlider = new URLSearchParams(location.search).get('open')?.match(/^heptaslider(?::([dicto]))?(?::(hull|piece|tiling))?(?::([0-3]))?$/i);
     const openMandala = new URLSearchParams(location.search).get('open')?.match(/^mandala(?::(yantra|cleo|81|sphere81))?$/i);
     const openBitrunc = new URLSearchParams(location.search).get('open')?.match(/^bitrunc(?::(sweep|shadow|shells|whole|sectors|swap|vertex|edge|face|cell|generic))?$/i);
     const openGperm = new URLSearchParams(location.search).get('open')?.match(/^gperm(?::(simplex|cube|hypersimplex|cyclohedron|associahedron|permutohedron))?$/i);
@@ -5118,8 +5120,9 @@ async function init() {
       // none is given).
       setTimeout(() => dimensionWizard.go(`tool:perm4World${openPerm4[1] ? `:${openPerm4[1].toLowerCase()}` : ''}`, 'kaleidohedra', 'The 4D Permutohedron'), 0);
     } else if (openHeptaSlider) {
-      // ?open=heptaslider[:<t|o|i|regular>[:<body|piece|tiling>]] (DICTO 2026-12-03): the Heptahedron Slider in Polyhedraverse at that stop.
-      const arg = openHeptaSlider[1] ? `:${openHeptaSlider[1].toLowerCase()}${openHeptaSlider[2] ? `:${openHeptaSlider[2].toLowerCase()}` : ''}` : '';
+      // ?open=heptaslider[:<d|i|c|t|o>][:<hull|piece|tiling>][:<0-3>] (DICTO 2026-12-03): the Heptahedron Slider in Polyhedraverse in
+      // that solid's zone, on that view, at that Expand depth (each optional).
+      const [, z, v, dp] = openHeptaSlider, arg = z || v || dp ? `:${(z ?? '').toLowerCase()}:${(v ?? '').toLowerCase()}:${dp ?? ''}` : '';
       setTimeout(() => dimensionWizard.go(`tool:heptaSliderWorld${arg}`, 'polyhedraverse', t('heptaSlider.title', getSettings().language)), 0);
     } else if (openMandala) {
       // ?open=mandala[:<yantra|cleo|81>] (DICTO 2026-11-08): Golamandalas in Kaleidohedra on that view (the Yantra when none is given).
