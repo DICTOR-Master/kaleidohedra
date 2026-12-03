@@ -67,7 +67,7 @@ def chiral(i0, h, k, n, nb, shp, nh):
             (s('every', i0 + 1), f'body — C{n} = GP({h},{k})', f'{n} pieces · {nb} bonds'),
             (s('every', i0 + 2), f'C{n} = GP({h},{k})', f'{n} corners = {n} heptahedra · 12 pentagons · {nh} hexagons')]
 card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
-     'One colour per build · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
+     'One colour per set · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
      [[(s('every', 0), f'the (2,0) set: {n20} heptahedra', f'{len(sh20)} shapes: ' + ' + '.join(map(str, sh20))),
        (s('every', 1), f'body — C{n20} = GP(2,0)', f'{n20} pieces · {b20} bonds'),
        (s('every', 2), 'C80 = GP(2,0)', f'{n20} corners = {n20} heptahedra · 12 pentagons · {h20} hexagons')],
@@ -76,7 +76,7 @@ card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
       [(HEXGREY, 'hexagon; the 12 pentagons in the colour of their row')]],
      cell=560, width=1100, gap=90)
 card('goldberg-every-cage-2.png', 'Every Goldberg cage from heptahedra (continued): the chiral sets (3, 1) and (3, 2)',
-     'One colour per build · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
+     'One colour per set · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
      [chiral(6, 3, 1, n31, b31, sh31, h31), chiral(9, 3, 2, n32, b32, sh32, h32)],
      [[(TAUPE, 'piece, (3,1) set'), (SAGE, 'piece, (3,2) set'), (BOND, 'bond')],
       [(HEXGREY, 'hexagon; the 12 pentagons in the colour of their row')]],
