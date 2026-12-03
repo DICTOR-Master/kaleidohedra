@@ -1,0 +1,205 @@
+{
+ "kind": "HEPTA",
+ "lattice": [
+  [
+   6,
+   0,
+   0
+  ],
+  [
+   0,
+   6,
+   0
+  ],
+  [
+   0,
+   0,
+   6
+  ]
+ ],
+ "R2": 0,
+ "vol6_piece": [
+  3456,
+  0
+ ],
+ "det_lattice": [
+  3456,
+  0
+ ],
+ "N": 6,
+ "classes": 216,
+ "placements": 5184,
+ "verdict": "SAT",
+ "rounds": 1,
+ "seconds": 79.4,
+ "samples": 4000,
+ "random_points_in_open_pieces_max": 1,
+ "random_point_cover_counts": {
+  "1": 3000
+ },
+ "tiling": [
+  {
+   "template": 0,
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact_a_b_per_coord": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 7,
+   "apex_module_coords": [
+    4,
+    4,
+    4
+   ],
+   "apex_xyz": [
+    32.0,
+    8.0,
+    8.0
+   ],
+   "apex_exact_a_b_per_coord": [
+    [
+     32,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 8,
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact_a_b_per_coord": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 15,
+   "apex_module_coords": [
+    4,
+    4,
+    4
+   ],
+   "apex_xyz": [
+    32.0,
+    8.0,
+    8.0
+   ],
+   "apex_exact_a_b_per_coord": [
+    [
+     32,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 16,
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact_a_b_per_coord": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 23,
+   "apex_module_coords": [
+    4,
+    4,
+    4
+   ],
+   "apex_xyz": [
+    32.0,
+    8.0,
+    8.0
+   ],
+   "apex_exact_a_b_per_coord": [
+    [
+     32,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  }
+ ],
+ "volume_check": "6 x vol(piece) = vol(Lambda): True"
+}

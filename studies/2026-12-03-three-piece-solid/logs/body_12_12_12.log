@@ -1,0 +1,13 @@
+== BODY lattice [[12, 0, 0], [0, 12, 0], [0, 0, 12]] R2 0: det(Lambda) = [27648, 0] (a + b phi), 6 vol(piece) = [20736, 0], N = 8
+classes 1728
+templates usable (no overlap with own translates): 8/8
+placements 13824
+PROGRESS 0.1 encoding sample 0/4000 (19 s)
+PROGRESS 0.1 encoding sample 500/4000 (33 s)
+PROGRESS 0.1 encoding sample 1000/4000 (47 s)
+PROGRESS 0.1 encoding sample 1500/4000 (61 s)
+PROGRESS 0.1 encoding sample 2000/4000 (75 s)
+PROGRESS 0.1 encoding sample 2500/4000 (90 s)
+PROGRESS 0.1 encoding sample 3000/4000 (104 s)
+PROGRESS 0.1 encoding sample 3500/4000 (118 s)
+encoded: 13824 placement variables, 4000 sample points, 5088000 open-incidences (134 s)

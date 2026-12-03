@@ -1,0 +1,33 @@
+{
+ "kind": "BODY",
+ "lattice": [
+  [
+   6,
+   0,
+   0
+  ],
+  [
+   0,
+   6,
+   0
+  ],
+  [
+   0,
+   0,
+   12
+  ]
+ ],
+ "R2": 0,
+ "vol6_piece": [
+  20736,
+  0
+ ],
+ "det_lattice": [
+  6912,
+  0
+ ],
+ "N": 2,
+ "classes": 432,
+ "placements": 0,
+ "verdict": "UNSAT (no placement fits in the torus)"
+}

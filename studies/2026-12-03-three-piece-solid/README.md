@@ -27,9 +27,18 @@ module spanned by the vertex differences. Torus 6·module (det 3456): **SAT with
 - The two copies are in different orientations (not point reflections); neighbours share 6 corners (hexagon contacts); the
   nine-gon is not glued nine-gon to nine-gon in this tiling.
 
-## 4. Running
-dbb job body-torus: does the bipyramid body (BODY kind, two copies on the nine-gon) tile? Tori 12³ and three 12·12·6 shapes,
-3 h each. (Pilot: 6·6·12 has no room for a placement; 12³ undecided at 200 s.)
+## 4. Does the bipyramid body tile? (dbb job body-torus, 3 Dec, FINAL ok)
+BODY kind = two copies glued on the nine-gon = the triangular bipyramid's six heptahedra. Exact torus SAT (tsat.py), the 8
+orientations of the plan, translations in the fcc module; control THREE on 6³ re-verified in the same job.
+| period lattice | copies N | usable templates | verdict |
+|---|---|---|---|
+| 12·12·6 | 4 | 4 of 8 | UNSAT (234 s) |
+| 12·6·12 | 4 | 4 of 8 | UNSAT |
+| 6·12·12 | 4 | 4 of 8 | UNSAT |
+| 12·12·12 | 8 | | undecided (3 h cap) |
+(Pilot: 6·6·12 has no room for a placement.) Scope of UNSAT: no tiling with that period lattice, those orientations and
+translations; not a proof that the body does not fill space. Status: **open** (blocker: larger or other period lattices;
+12³ undecided). Data: data/body_*.json, logs/body_*.log.
 
 ## 5. Prior art (3 Dec)
 Checked: Goldberg 1976, 1977, 1978, 1979, 1980, 1981 (dodecahedra, octahedra), 1982 (decahedra, enneahedra) in the library (no
