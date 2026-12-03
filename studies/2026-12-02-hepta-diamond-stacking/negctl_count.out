@@ -1,0 +1,7 @@
+PROGRESS positive: exit 0, 0 errors; first: -
+PROGRESS wrong_value_set: exit 1, 1 errors; first: negctl/wrong_value_set_count.lean:291:23: error: Tactic `decide` proved that the proposition
+PROGRESS drop_bottom_letter: exit 1, 2 errors; first: negctl/drop_bottom_letter_count.lean:358:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+PROGRESS table_entry_wrong: exit 1, 3 errors; first: negctl/table_entry_wrong_count.lean:287:2: error: (kernel) application type mismatch
+PROGRESS side_swapped: exit 1, 2 errors; first: negctl/side_swapped_count.lean:311:23: error: Tactic `decide` proved that the proposition
+PROGRESS walk3_wrong_list: exit 1, 3 errors; first: negctl/walk3_wrong_list_count.lean:287:2: error: (kernel) application type mismatch
+FINAL ok

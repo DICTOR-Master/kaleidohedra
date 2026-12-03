@@ -1,5 +1,5 @@
 #!/bin/bash
-# Palomar layout for #127 (Proposition 1, Theorem 2): scaffold, build, comparator, comparator negative control.
+# Palomar layout for #127 (Proposition 1, Theorem 2, Proposition 4): scaffold, build, comparator, comparator negative control.
 # Runs on the compute host from the study mirror; the entry folder is prepared, NOT submitted and NOT pushed anywhere.
 set -u
 export PATH=$HOME/.elan/bin:$PATH
@@ -30,15 +30,20 @@ echo "PROGRESS 3/5 axioms"
 taskset -c 16-19 bash scripts/verify-comparator.sh > entry_comparator.out 2>&1; c=$?
 tail -15 entry_comparator.out; echo "comparator exit $c"; [ $c -eq 0 ] || ok=0
 echo "PROGRESS 4/5 comparator"
-# negative control: a changed Challenge statement (five bonds) must be rejected by the comparator
-N=$(mktemp -d "$(dirname "$E")/.hepta127-negcmp.XXXX")   # temporary, beside the entry (hard links need one file system); removed below
-(cd "$E" && tar --exclude=./.lake/packages -cf - .) | (cd "$N" && tar -xf -)
-mkdir -p "$N/.lake/packages"; for p in "$E"/.lake/packages/*; do cp -al "$p" "$N/.lake/packages/"; done; cd "$N"
-sed -i 's/∃ L : List P, L.length = 4 ∧/∃ L : List P, L.length = 5 ∧/' Challenge.lean
-grep -q "L.length = 5" Challenge.lean || ok=0
-taskset -c 16-19 lake build Challenge > /dev/null 2>&1 # allow-devnull (the changed Challenge only has to compile; sorry is allowed there)
-taskset -c 16-19 bash scripts/verify-comparator.sh > negcmp.out 2>&1; nc=$?
-tail -6 negcmp.out; echo "negative comparator exit $nc (must be nonzero)"; [ $nc -ne 0 ] || ok=0
-cd "$E"; rm -rf "$N"
+# negative controls: a changed Challenge statement must be rejected by the comparator (five bonds; a wrong value in the six
+# sets of Proposition 4 (b))
+negcmp() {  # $1 sed expression, $2 text that must then be in Challenge.lean
+  N=$(mktemp -d "$(dirname "$E")/.hepta127-negcmp.XXXX")   # temporary, beside the entry (hard links need one file system); removed below
+  (cd "$E" && tar --exclude=./.lake/packages -cf - .) | (cd "$N" && tar -xf -)
+  mkdir -p "$N/.lake/packages"; for p in "$E"/.lake/packages/*; do cp -al "$p" "$N/.lake/packages/"; done; cd "$N"
+  sed -i "$1" Challenge.lean
+  grep -q "$2" Challenge.lean || ok=0
+  taskset -c 16-19 lake build Challenge > /dev/null 2>&1 # allow-devnull (the changed Challenge only has to compile; sorry is allowed there)
+  taskset -c 16-19 bash scripts/verify-comparator.sh > negcmp.out 2>&1; nc=$?
+  tail -6 negcmp.out; echo "negative comparator ($2) exit $nc (must be nonzero)"; [ $nc -ne 0 ] || ok=0
+  cd "$E"; rm -rf "$N"
+}
+negcmp 's/∃ L : List P, L.length = 4 ∧/∃ L : List P, L.length = 5 ∧/' "L.length = 5"
+negcmp 's/(39, 16, 314), (43, 18, 286)]/(39, 16, 314), (43, 18, 288)]/' "(43, 18, 288)"
 echo "PROGRESS 5/5 negative comparator"
 [ $ok -eq 1 ] && echo "ENTRY ok" || echo "ENTRY FAIL"

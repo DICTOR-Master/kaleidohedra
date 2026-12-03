@@ -142,9 +142,38 @@ holds for these terms (shells n <= 6, closed walks n <= 10); longer terms rest o
   top letter taken from the plane below, turn count shifted by one plane, kind read with the wrong remainder.
   Note on ten_contacts (Proposition 4 (a) as stated in the entry): it lists the ten cores and says a piece touches exactly when
   its core is in the list; that every listed core is a piece is contacts_exist (now proved), so "exactly ten" holds.
-- Still open in Lean: Proposition 4 (b), (c) steps 2-3 (shell 2 and closed walks 3, 4: needs the contact graph on the four planes nearest a
-  piece, i.e. frames composed across three planes, then the finite check of 16 letter patterns); Proposition 3 (face shares);
-  two-sided words (Lean words are one-sided: planes s = 4n, n <= 0, are c).
+- Proposition 4 (b), (c), step 3 in Lean (4 Dec; jobs lean-ccount, lean-ccount-ctl FINAL ok): ContactCount.lean. The contact
+  network is a Mathlib SimpleGraph on the pieces (contactGraph: Adj = different and touching), locally finite (nbrs_finite).
+  Walk counts in any locally finite graph: card_fwl_succ (W(n+1)(u, v) = sum over the neighbours w of u of W(n)(w, v)), and
+  closed walks of length 4 written with the neighbour lists of the end and of its neighbours only (card_fwl_four, swap_count).
+  prop4_counts: for every word (crossing-bond axes) and every piece x of layer j, x has 10 neighbours, and (ncard of the pieces at
+  SimpleGraph.dist 2; ncard of the closed walks of length 3; of length 4) = vals of the letters of the planes j-2, j-1, j, j+1
+  and the kind of x. vals_eq: vals is the explicit table tbl (decide +kernel over 16 patterns x 2 kinds; 1 min, 12.6 GB).
+  From the table: vals_six (only the six sets), six_occur, vals_own_h, vals_own_c, vals_side, vals_regular; on the tiling:
+  ten_neighbours, prop4_b, prop4_c_local (two pieces of the same kind, in any two stackings, with the same four letters, have the
+  same counts), prop4_c_own_h, prop4_c_own_c, prop4_c_regular. Axioms (axioms_count.out, 14 theorems): propext,
+  Classical.choice, Quot.sound only; no sorry, no native_decide.
+  The table (letters of planes j-2, j-1, j, j+1; then H piece / HI piece), exact, and it agrees pattern by pattern with
+  every_stacking.out (an independent check: Python box counts vs the Lean model):
+    cccc 33/33 · ccch 34/33 · hccc 33/34 · hcch 34/34 (all (33;18,334) or (34;18,332))
+    cchc 38,20,302 / 38,16,316 · cchh same · hchc 38,20,302 / 39,16,314 · hchh same
+    chcc 38,16,316 / 38,20,302 · chch 39,16,314 / 38,20,302 · hhcc 38,16,316 / 38,20,302 · hhch 39,16,314 / 38,20,302
+    chh*, hhh* 43,18,286 for both kinds
+  New detail found by Lean (sharper than the paper's (c)): with both own planes c, an H piece has (34; 18, 332) exactly when the
+  plane above (j + 1) is h, an HI piece exactly when the plane below (j - 2) is h (vals_side, prop4_c_own_c).
+  Negative controls (negctl_count.py / .out, all fail; unchanged copy compiles): a wrong value in the six sets, the bottom-plane
+  letter dropped from the statement, one table entry wrong, the far plane's side swapped, the length-3 model reading the wrong
+  list.
+- Palomar layout with Proposition 4 (b), (c) (4 Dec; job hepta127-p4bc FINAL ok; prepared on the compute host, NOT submitted,
+  nothing pushed): ContactWalk, ContactBall, ContactCount vendored into the entry byte-identical to the master library;
+  Challenge/Solution + 6 theorems (ten_neighbours, prop4_b, prop4_c_local, prop4_c_own_h, prop4_c_own_c, prop4_c_regular; the
+  Challenge defines Piece, contactGraph and counts with Mathlib's SimpleGraph.dist and Walk, no model definitions), 23 theorems
+  in all, each with axioms propext, Classical.choice, Quot.sound; comparator accepted by the con-ron, NanoDa and Lean kernels
+  (con-ron: 16677 declarations); two changed Challenges rejected ("statement do not match": five bonds; (43, 18, 288) in the six
+  sets of prop4_b). entry_check.sh now runs both negative controls. Bridge in Solution: contactGraph_eq (SimpleGraph.ext and
+  pieceSet_eq), counts_eq (rewrite the graph, then rfl). Summary: entry_check_p4bc.out.
+- Still open in Lean: Proposition 3 (face shares); two-sided words (Lean words are one-sided: planes s = 4n, n <= 0, are c);
+  the number sequences (Section 6) beyond distance 2 / length 4.
 - Naming to fix at the next Lean touch (not changed now): Stacking.lean's docstring calls H0 "the regular DICTO Heptahedron";
   per the 2 Dec correction it is the regular (Conway-Torquato) heptahedron. The entry's Challenge/Solution already say so.
 

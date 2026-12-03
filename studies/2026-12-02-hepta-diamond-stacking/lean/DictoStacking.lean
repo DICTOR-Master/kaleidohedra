@@ -10,3 +10,5 @@ public import DictoStacking.ContactRef
 public import DictoStacking.ContactRule
 public import DictoStacking.ContactTen
 public import DictoStacking.ContactWalk
+public import DictoStacking.ContactBall
+public import DictoStacking.ContactCount
