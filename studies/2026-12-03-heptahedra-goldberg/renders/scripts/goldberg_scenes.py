@@ -216,7 +216,6 @@ def cube_tets():
 Tc = cube_tets()
 B = build(Tc, 0, GREEN); G = B[1]; fc = faces_count(G); assert len(B[0]) == 24 and fc == {4: 6, 6: 8}
 LOG.append(f'cube body: 24 pieces, {G.number_of_edges()} bonds, faces {fc}')
-scB.append(scene(skin_scene(B, DIR_K, None, 0.0045, 0), DIR_K))
 scB.append(scene(skin_scene(B, DIR_K, SHRINK, 0.0045, 0.0085, L=4), DIR_K))
 TO = np.array(sorted(set(q for p in itertools.permutations((0, 1, 2)) for s in itertools.product((-1, 1), repeat=3) for q in [tuple(a * b for a, b in zip(p, s))])), float)
 Ht = ConvexHull(TO); planes = collections.defaultdict(set)
@@ -228,6 +227,25 @@ for eq, vs in planes.items():
 c = collections.Counter(len(f) for f in tf); assert len(TO) == 24 and c == {4: 6, 6: 8}
 LOG.append(f'truncated octahedron (permutations of (0, ±1, ±2), the permutahedron of order 4): 24 vertices, faces {dict(sorted(c.items()))}')
 scB.append(scene(poly_part(TO, tf, FACECOL, 0.0050), DIR_K))
+# octahedron build body (DICTO 3 Dec: the permutahedron twice, as a solid and as a network): the 8 centre-to-face pyramids of the
+# octahedron with corners (±3, 0, 0), ..., each cut at a third (piece of geom_check.py, cell 0) = 8 half-cubes. Check: the corners of
+# the union's hull are exactly the 24 vertices of the truncated octahedron TO above, and the pieces' volumes add up to its volume.
+YELLOW = '#e8c852'                                                     # octahedron (element colours)
+Vo = [tuple(3.0 * (i == j) * sg for j in range(3)) for i in range(3) for sg in (1, -1)]
+To = [(a, b, c) for a in Vo[0:2] for b in Vo[2:4] for c in Vo[4:6]]
+Po = [piece(X, (0, 0, 0), True) for X in To]
+Vp = [np.unique(np.round(np.vstack([np.array(f[2]) for f in F]), 9), axis=0) for F in Po]
+allv = np.unique(np.round(np.vstack(Vp), 9), axis=0); Ho = ConvexHull(allv)
+hullv = {key(allv[i]) for i in Ho.vertices}; tov = {key(v) for v in TO}
+vols = sum(ConvexHull(v).volume for v in Vp)
+assert len(Po) == 8 and all(len(F) == 7 for F in Po) and hullv == tov and abs(vols - Ht.volume) < 1e-9 and abs(Ho.volume - Ht.volume) < 1e-9
+LOG.append(f'octahedron body: 8 heptahedra (7 faces each, half-cubes), hull corners = the 24 vertices of TO: {hullv == tov}; '
+           f'piece volumes add to {vols:.6f} = TO volume {Ht.volume:.6f} (no gap, no overlap)')
+oparts = []
+for F, v in zip(Po, Vp):
+    c = v.mean(axis=0); off = 0.12 * c                                 # pulled apart slightly, along each piece's centre direction
+    part = piece_part(F, YELLOW, None, 1.0, 0.0045); part['v'] = np.round(np.array(part['v']) + off, 6).tolist(); oparts.append(part)
+scB.insert(len(scB) - 2, scene(oparts, DIR_K))
 write(os.path.join(OUT, 'every.html'), scB)
 json.dump(INFO, open(os.path.join(OUT, 'info.json'), 'w'))
 open(os.path.join(H, 'goldberg_scenes.log'), 'w').write('\n'.join(LOG) + '\nFINAL ok\n'); print('\n'.join(LOG)); print('FINAL ok')

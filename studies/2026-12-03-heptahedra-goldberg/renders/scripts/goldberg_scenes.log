@@ -19,4 +19,5 @@ clean GP(2,1) from the same triangulation: 140 vertices, faces {5: 12, 6: 60}
 cube body: 24 pieces, 36 bonds, faces {4: 6, 6: 8}
    drawn: 24 of 24 pieces, 36 bonds, of them 24 round a 4-ring; 4-ring bonds in all 24
 truncated octahedron (permutations of (0, ±1, ±2), the permutahedron of order 4): 24 vertices, faces {4: 6, 6: 8}
+octahedron body: 8 heptahedra (7 faces each, half-cubes), hull corners = the 24 vertices of TO: True; piece volumes add to 32.000000 = TO volume 32.000000 (no gap, no overlap)
 FINAL ok

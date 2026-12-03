@@ -13,7 +13,7 @@ exec(src[:src.index("def figure(")].replace("H = os.path.dirname(os.path.abspath
 s = lambda sc, i: os.path.join(R, sc, f'p{i}.png')
 I = json.load(open(os.path.join(BASE, 'html', 'info.json')))
 hexrgb = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
-VIOLET, BLUE, GREEN = hexrgb('#8a5cc4'), hexrgb('#3a70cd'), hexrgb('#488e48')
+VIOLET, BLUE, GREEN, YELLOW = hexrgb('#8a5cc4'), hexrgb('#3a70cd'), hexrgb('#488e48'), hexrgb('#e8c852')
 WINDOW, BOND = hexrgb('#c4c7c9'), hexrgb('#f2ece0')
 PENT, HEX, SQUARE = hexrgb('#b8875a'), hexrgb('#8f8a80'), hexrgb('#6e9fa0')
 SHAPES = [hexrgb(c) for c in ('#c99e95', '#7f93a8', '#8aa39a')]
@@ -60,16 +60,16 @@ card('goldberg-skins.png', 'Skins of the dodecahedron build are Goldberg cages',
 
 B = I['B']; n0, b0 = B['I0']; n1, b1 = B['I1']; nc, bc, sh = B['C']
 card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
-     'Icosahedron build · the chiral set of class (2,1) · cube build: pieces, the bond network through the pentagon (square) contacts, and the cage',
+     'Icosahedron build · the chiral set of class (2,1) · the permutahedron of order 4 twice: the octahedron body and the cube build network',
      [[(s('every', 0), 'body — C20 = GP(1,0)', f'{n0} pieces · {b0} bonds'),
        (s('every', 1), 'skin 1 — C80 = GP(2,0)', f'{n1 - 20} pieces + 20 window pieces · {b1} bonds'),
        (s('every', 2), 'C80 = GP(2,0)', '12 pentagons · 30 hexagons')],
       [(s('every', 3), f'the (2,1) set: {nc} heptahedra', f'3 shapes, one hand: {sh[0]} + {sh[1]} + {sh[2]}'),
        (s('every', 4), 'body — C140 = GP(2,1)', f'{bc} bonds · near half shown'),
        (s('every', 5), 'C140 = GP(2,1)', '12 pentagons · 60 hexagons · chiral')],
-      [(s('every', 6), 'cube build: the body', '24 pieces'),
-       (s('every', 7), 'its bond network', '24 pieces · 36 bonds'),
+      [(s('every', 6), 'octahedron build: the body', '8 half-cubes = the truncated octahedron'),
+       (s('every', 7), 'cube build: its bond network', '24 pieces · 36 bonds'),
        (s('every', 8), 'truncated octahedron', 'permutahedron of order 4 · 6 squares · 8 hexagons')]],
-     [[(BLUE, 'piece (icosahedron)'), (GREEN, 'piece (cube)'), (WINDOW, 'window piece'), (BOND, 'bond')],
+     [[(BLUE, 'piece (icosahedron)'), (GREEN, 'piece (cube)'), (YELLOW, 'piece (octahedron)'), (WINDOW, 'window piece'), (BOND, 'bond')],
       [(SHAPES[0], 'shape A'), (SHAPES[1], 'shape B'), (SHAPES[2], 'shape C'), (PENT, 'pentagon'), (SQUARE, 'square'), (HEX, 'hexagon')]],
      cell=560, width=1760)
