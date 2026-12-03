@@ -79,21 +79,37 @@ def qcode(q):
     return c
 codes = [qcode(q) for q in U]
 C = [HDR("LoopEquality.Data18T", "# Length-18 data: the completeness check (candidates from common atoms, classes as integer codes)")]
+C[0] = C[0].replace("public import LoopEquality.Data18T\n", "public import LoopEquality.Data18T\npublic import LoopEquality.ArcSplit\n")
 C.append("def C18 : List ℤ := [" + ", ".join(map(str, codes)) + "]")
 C.append(KS + "theorem C18_eq : U18.map qcode = C18 := by decide +kernel")
 C.append(KS + "theorem U18_inR : U18.all inRQ = true := by decide +kernel")
 npieces = 0
+PAIRBUD = int(os.environ.get('PAIRBUD', '96'))
 for (x, y) in PAT:
     ext, _ = ext0[(x, y)]
     F = {i: [l for l in ext(i, ((0, 0, 0, 1),)) if l[0][0] == 0 and l[0][3] == 1] for i in (2, 4, 6)}
     for n, Ln in ((6, [2, 4]), (8, [2, 4, 6])):
         alls = []
         for i in Ln:
-            N = len(F[i]); c = max(1, 30 // len(F[n - i]))   # small pieces: con-ron runs many in parallel (30 Nov)
+            # Small pieces (3 Dec): every kernel computation checks at most PAIRBUD / (i (n - i)) pairs of arcs, so an independent
+            # checker running many declarations at once stays small (a single first arc against all partners of length 6 took
+            # 3.2 GB in con-ron). Where one first arc already has too many partners, its partners are taken in slices (ArcSplit).
+            N = len(F[i]); M = len(F[n - i]); w = i * (n - i); print(f"sizes {nm(x, y)} n={n} i={i}: first arcs {N}, partners {M}", file=sys.stderr)
+            c = max(1, PAIRBUD // (M * w)) if M * w <= PAIRBUD else 1
             starts = list(range(0, N, c)); names = []
+            if M * w > PAIRBUD:
+                B = max(1, PAIRBUD // w); r = -(-M // B)
+                C.append(KS + f"theorem plen_{nm(x, y)}_{n}_{i} : (partners T_{nm(x, y)} {n} {i}).length ≤ {r * B} := by decide +kernel")
             for a in starts:
                 cc = min(c, N - a); nmc = f"ch_{nm(x, y)}_{n}_{i}_{a}"; names.append(nmc); npieces += 1
-                C.append(KS + f"theorem {nmc} : (List.range' {a} {cc}).all (arcOK C18 T_{nm(x, y)} {n} {i}) = true := by decide +kernel")
+                if M * w <= PAIRBUD:
+                    C.append(KS + f"theorem {nmc} : (List.range' {a} {cc}).all (arcOK C18 T_{nm(x, y)} {n} {i}) = true := by decide +kernel")
+                else:
+                    pcs = [f"pc_{nm(x, y)}_{n}_{i}_{a}_{k}" for k in range(r)]
+                    for k in range(r):
+                        C.append(KS + f"theorem {pcs[k]} : arcOKr C18 T_{nm(x, y)} {n} {i} {a} {k * B} {B} = true := by decide +kernel")
+                    C.append(f"theorem {nmc} : (List.range' {a} 1).all (arcOK C18 T_{nm(x, y)} {n} {i}) = true :=\n"
+                             f"  arcOK_of_slices {B} {r} plen_{nm(x, y)}_{n}_{i} (fun c hc => by interval_cases c\n    exacts [" + ", ".join(pcs) + "])")
             C.append(KS + f"theorem len_{nm(x, y)}_{n}_{i} : ((T_{nm(x, y)} {i}).filter (headEndZ 0)).length ≤ {N} := by decide +kernel")
             C.append(f"theorem rng_{nm(x, y)}_{n}_{i} : (List.range {N}).all (arcOK C18 T_{nm(x, y)} {n} {i}) = true := by\n"
                      f"  rw [show List.range {N} = " + " ++ ".join(f"List.range' {a} {min(c, N - a)}" for a in starts) + " from by decide]\n"
