@@ -31,6 +31,16 @@ module spanned by the vertex differences. Torus 6·module (det 3456): **SAT with
 dbb job body-torus: does the bipyramid body (BODY kind, two copies on the nine-gon) tile? Tori 12³ and three 12·12·6 shapes,
 3 h each. (Pilot: 6·6·12 has no room for a placement; 12³ undecided at 200 s.)
 
+## 5. Prior art (3 Dec)
+Checked: Goldberg 1976, 1977, 1978, 1979, 1980, 1981 (dodecahedra, octahedra), 1982 (decahedra, enneahedra) in the library (no
+11-faced space-filler; his 1980 "Type 11" is a Rice pentagon); Grünbaum–Shephard 1980 (no hendecahedron hits); Inchbald 1996
+(steelpillow.com, the four space-filling hendecahedra: 0 or 4 triangles, 0 or 1 hexagon, no nine-gon); Wikipedia "Hendecahedron";
+web searches for 11-faced space-fillers with a nonagon face and for three-piece dissections of the regular tetrahedron. Not found.
+"Not found" is limited to these sources.
+
+## 6. Drawing
+scripts/tiling_patch.py: 166 copies nearest the centre (83 of each orientation), shown in the rotatable page ("The tiling").
+
 ## Leads
-- Draw the tiling (which faces meet which); is it face to face?
-- Prior art: the solid is a trimmed regular tetrahedron; search before any claim of novelty.
+- Is the tiling face to face? Which faces meet which (hexagon contacts seen; the nine-gon's neighbours)?
+- Sources not reached: Inchbald's 1996 Mathematical Gazette paper itself; Wells; Koch.
