@@ -1,0 +1,2 @@
+'DictoStacking.dl_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.contacts_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]

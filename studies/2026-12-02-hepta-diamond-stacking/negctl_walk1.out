@@ -1,0 +1,4 @@
+PROGRESS positive: exit 0, 0 errors; first: -
+PROGRESS turn_at_c: exit 1, 2 errors; first: negctl/turn_at_c_w1.lean:35:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+PROGRESS bottom_wrong_frame: exit 1, 1 errors; first: negctl/bottom_wrong_frame_w1.lean:88:11: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+FINAL ok

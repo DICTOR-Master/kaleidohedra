@@ -124,7 +124,12 @@ holds for these terms (shells n <= 6, closed walks n <= 10); longer terms rest o
   group: one group of contacts read from a class rule. ContactTen: ten_contacts, every piece of every word (crossing-bond axes)
   touches exactly ten pieces, listed by their cores. Standard axioms only. Negative controls: negctl_contacts.py (nine contacts,
   six in a layer, h read as c, a non-touching neighbour declared touching).
-- Still open in Lean: Proposition 4 (b), (c) (shell 2 and closed walks 3, 4: needs the contact graph on the four planes nearest a
+- Proposition 4 (b), (c), step 1 in Lean (4 Dec; job lean-cwalk, lean-cwalk-ctl FINAL ok): ContactWalk.lean. dl_add, dl_sq (the
+  displacement part of each layer's motion is linear and keeps lengths), dl_succ (across the plane s = 4m it changes by the 60
+  degree turn exactly when the letter is h), contacts_explicit (the ten contacts of every piece = its core + dl (layer) of the
+  in-layer and top-plane rule vectors, + dl (layer - 1) of the bottom-plane rule vectors). Standard axioms. Negative controls
+  (negctl_walk1.py): turn at c instead of h; bottom contacts read in the top frame; both fail.
+- Still open in Lean: Proposition 4 (b), (c) steps 2-3 (shell 2 and closed walks 3, 4: needs the contact graph on the four planes nearest a
   piece, i.e. frames composed across three planes, then the finite check of 16 letter patterns); Proposition 3 (face shares);
   two-sided words (Lean words are one-sided: planes s = 4n, n <= 0, are c).
 - Naming to fix at the next Lean touch (not changed now): Stacking.lean's docstring calls H0 "the regular DICTO Heptahedron";
