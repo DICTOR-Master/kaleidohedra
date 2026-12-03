@@ -1,0 +1,13 @@
+CONTROL cube face normals: silent degrees [1, 2, 3], loud degree 4: True -> True
+c star, faces (area-weighted normals): silent in degrees [1, 2, 3, 5, 7, 9, 11]; loudest degree 8; power l=1..12: 2.74e-103, 1.90e-103, 8.64e-103, 9.72e-02, 2.12e-102, 9.86e-04, 6.90e-102, 4.68e-01, 1.51e-101, 9.28e-02, 2.05e-101, 3.67e-01
+c star, tips (12): silent in degrees [1, 2, 3, 5, 7, 9, 11]; loudest degree 12; power l=1..12: 6.70e-104, 2.95e-103, 3.63e-103, 2.61e-02, 2.98e-102, 3.41e-01, 7.07e-102, 2.21e-01, 1.16e-101, 2.76e-04, 2.17e-101, 7.16e-01
+c star, dents (14): silent in degrees [1, 2, 3, 5, 7, 9, 11]; loudest degree 12; power l=1..12: 9.34e-104, 2.70e-103, 3.99e-103, 9.47e-04, 1.62e-102, 2.70e-01, 4.64e-102, 2.49e-01, 6.54e-102, 6.37e-02, 1.08e-101, 3.26e-01
+h star, faces (area-weighted normals): silent in degrees [1, 2]; loudest degree 8; power l=1..12: 1.26e-103, 2.96e-103, 2.71e-02, 2.52e-02, 4.60e-02, 7.02e-04, 8.75e-02, 2.88e-01, 8.80e-02, 5.81e-02, 2.04e-01, 7.45e-02
+h star, tips (12): silent in degrees [1, 2]; loudest degree 12; power l=1..12: 5.43e-104, 3.16e-103, 3.22e-03, 6.77e-03, 5.54e-02, 2.43e-01, 1.15e-01, 1.36e-01, 2.87e-02, 1.73e-04, 2.79e-02, 6.35e-01
+h star, dents (14): silent in degrees [1, 2]; loudest degree 6; power l=1..12: 1.90e-103, 1.94e-103, 5.52e-03, 2.46e-04, 5.21e-02, 1.92e-01, 9.45e-04, 1.54e-01, 1.51e-01, 3.98e-02, 1.27e-01, 6.80e-02
+c star sonar: echo from 0.204773 to 0.331660 (edge 1; tips at 1/3 = 0.333333)
+h star sonar: echo from 0.204773 to 0.331660 (edge 1; tips at 1/3 = 0.333333)
+CONTROL lower-hemisphere echoes of c and h agree: True; upper hemisphere largest difference 0.082016
+c echo-map spectrum l=0..8 (numerical): 8.74e-01, 2.94e-14, 1.85e-13, 1.25e-13, 3.28e-04, 1.28e-13, 4.78e-03, 3.33e-13, 5.43e-05
+h echo-map spectrum l=0..8 (numerical): 8.74e-01, 4.98e-14, 5.15e-14, 2.36e-06, 8.50e-05, 1.33e-03, 3.40e-03, 2.46e-04, 3.34e-05
+FINAL ok

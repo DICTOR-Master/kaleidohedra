@@ -1,0 +1,3 @@
+c star: 48 corners {'T': 24, 'O': 24}; inner walls through the atom, each in 2 corners: True; surface faces 48, each in 1 corner and = 1/3 copy of the Vacuus fin (cell centre, edge opposite the atom): True; fins on edges opposite the atom in the cells round it: 48; NEGATIVE ratio 1/2 fins found: False
+h star: 48 corners {'O': 24, 'T': 24}; inner walls through the atom, each in 2 corners: True; surface faces 48, each in 1 corner and = 1/3 copy of the Vacuus fin (cell centre, edge opposite the atom): True; fins on edges opposite the atom in the cells round it: 48; NEGATIVE ratio 1/2 fins found: False
+FINAL ok

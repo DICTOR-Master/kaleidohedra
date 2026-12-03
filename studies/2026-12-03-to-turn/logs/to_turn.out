@@ -1,0 +1,41 @@
+[c] cells 3474; core atoms 157, core edges 696; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   word ccccc: contacts across planes (letter, cell kinds): {('c', 'OT'): 428}
+[c turn 60] cells 3340; core atoms 157, core edges 696; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+[c unturned] cells 3474; core atoms 157, core edges 696; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   turn 60 at layer 3: honeycomb True; every heptahedron kept whole (below unmoved, above turned) True (2012 in region); letters flipped at [3]
+[c turn 120 (positive control)] cells 3340; core atoms 157, core edges 696; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+[c unturned] cells 3474; core atoms 157, core edges 696; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   turn 120 (positive control) at layer 3: honeycomb True; every heptahedron kept whole (below unmoved, above turned) True (2012 in region); letters flipped at []
+[c shifted (negative control)] cells 2886; core atoms 165, core edges 645; bad edges 171, bad faces 102, bad atoms 71: honeycomb False
+[h] cells 3528; core atoms 164, core edges 735; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   word hhhhh: contacts across planes (letter, cell kinds): {('h', 'TT'): 222, ('h', 'OO'): 234}
+[h turn 60] cells 3394; core atoms 171, core edges 756; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+[h unturned] cells 3528; core atoms 171, core edges 756; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   turn 60 at layer 3: honeycomb True; every heptahedron kept whole (below unmoved, above turned) True (2040 in region); letters flipped at [3]
+[h turn 120 (positive control)] cells 3394; core atoms 171, core edges 756; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+[h unturned] cells 3528; core atoms 171, core edges 756; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   turn 120 (positive control) at layer 3: honeycomb True; every heptahedron kept whole (below unmoved, above turned) True (2040 in region); letters flipped at []
+[h shifted (negative control)] cells 2940; core atoms 172, core edges 675; bad edges 171, bad faces 102, bad atoms 71: honeycomb False
+[ch] cells 3528; core atoms 157, core edges 696; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   word chchc: contacts across planes (letter, cell kinds): {('c', 'OT'): 240, ('h', 'TT'): 96, ('h', 'OO'): 92}
+[ch turn 60] cells 3394; core atoms 171, core edges 756; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+[ch unturned] cells 3528; core atoms 171, core edges 756; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   turn 60 at layer 3: honeycomb True; every heptahedron kept whole (below unmoved, above turned) True (2040 in region); letters flipped at [3]
+[ch turn 120 (positive control)] cells 3394; core atoms 171, core edges 756; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+[ch unturned] cells 3528; core atoms 171, core edges 756; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   turn 120 (positive control) at layer 3: honeycomb True; every heptahedron kept whole (below unmoved, above turned) True (2040 in region); letters flipped at []
+[ch shifted (negative control)] cells 2940; core atoms 172, core edges 675; bad edges 171, bad faces 102, bad atoms 71: honeycomb False
+[fib] cells 5799; core atoms 291, core edges 1362; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   word chcchchcc: contacts across planes (letter, cell kinds): {('h', 'TT'): 118, ('c', 'OT'): 564, ('h', 'OO'): 122}
+[fib turn 60] cells 5683; core atoms 291, core edges 1353; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+[fib unturned] cells 5799; core atoms 291, core edges 1353; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   turn 60 at layer 5: honeycomb True; every heptahedron kept whole (below unmoved, above turned) True (3344 in region); letters flipped at [5]
+[fib turn 120 (positive control)] cells 5683; core atoms 291, core edges 1353; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+[fib unturned] cells 5799; core atoms 291, core edges 1353; bad edges 0, bad faces 0, bad atoms 0: honeycomb True
+   turn 120 (positive control) at layer 5: honeycomb True; every heptahedron kept whole (below unmoved, above turned) True (3344 in region); letters flipped at []
+[fib shifted (negative control)] cells 5238; core atoms 300, core edges 1320; bad edges 171, bad faces 102, bad atoms 71: honeycomb False
+STAR KINDS by letter of the atom's layer:
+   c: 1 kind(s), sizes [48], atoms 268
+   h: 1 kind(s), sizes [48], atoms 261
+h star = c star with its upper half turned 60 deg: True
+FINAL ok

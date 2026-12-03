@@ -1,0 +1,11 @@
+== RD: 2 orientation(s), 1 convex part(s), module basis [[12, 0, 0], [4, 4, 0], [0, 0, 1]], 6*vol in module units 72
+   overlap sets: sizes [59, 65, 65, 59] (4 s)
+   N=1: index 12, period lattices tried 5, not reached 0: TILING lattice [[1, 0, 0], [0, 3, 0], [0, 1, 4]] copies [[0, [0, 0, 0]]] recheck True (4 s)
+== CUBO: 2 orientation(s), 1 convex part(s), module basis [[3, 0, 0], [1, 1, 0], [0, 0, 1]], 6*vol in module units 60
+   overlap sets: sizes [63, 69, 69, 63] (2 s)
+   N=1: index 10, period lattices tried 217, not reached 0: none (UNSAT for every lattice tried) (5 s)
+== c: 2 orientation(s), 48 convex part(s), module basis [[12, 0, 0], [4, 4, 0], [0, 0, 1]], 6*vol in module units 216
+   overlap sets: sizes [297, 345, 345, 297] (14 s)
+   N=1: index 36, period lattices tried 2245, not reached 2305: none found; some lattices not reached (600 s)
+== h: 2 orientation(s), 48 convex part(s), module basis [[12, 0, 0], [4, 4, 0], [0, 0, 1]], 6*vol in module units 216
+   overlap sets: sizes [345, 297, 297, 345] (14 s)

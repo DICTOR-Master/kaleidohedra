@@ -25,3 +25,23 @@ Scope: finite region, four words, one turn each; every word follows by turning o
 LEADS: (1) the c and h stars vs the RD and TRD (the stars are dented one-third copies of the cuboctahedron / orthobicupola
 neighbourhoods; RD/TRD are the Voronoi cells); (2) Lean: the turn at one plane, as #127 module Reduction; (3) prior art: the
 gyrated tetrahedral-octahedral honeycomb is classical (Conway et al., Grünbaum); the cut pieces and stars are the new part.
+
+## The stars (3 Dec, DICTO: "render the two stars", "are they like vacuus", "atomic permutahedron type", "silence ... sonar")
+Rotatable render: data/stars.json (export_stars.py). All checks exact unless marked.
+- Each star is one solid: 48 corners round the atom, star-shaped about it; volume √2/18 (edge 1) = 9/10 of its hull (by hand).
+- VACUUS (star_vacuus.py, FINAL ok): every inner wall through the atom is shared by exactly two corners; the 48 outer faces are each
+  in one corner and are exactly the one-third copies (centre the atom) of the Vacuus fins (cell centre, edge opposite the atom) of
+  the 14 cells round it; all 48 such fins occur. So each star's surface is a one-third Vacuus of its neighbourhood.
+- ATOMIC (star_atomic.py, FINAL ok): 27 corner points = the atom + its 12 neighbours / 3 (tips: cuboctahedron for c, triangular
+  orthobicupola for h) + the 14 vertices of its Voronoi cell / 3 (dents: rhombic dodecahedron for c, trapezo-rhombic dodecahedron
+  for h). Negative: c and h dent sets differ.
+- SILENCE (silence_sonar.py, 50-digit, FINAL ok; Tacitus working definition of 25 Nov; degrees 1-12):
+  c star: faces (area-weighted normals), tips and dents all silent in degrees 1, 2, 3, 5, 7, 9, 11; loud from degree 4.
+  h star: all three silent in degrees 1, 2 only; loud from degree 3.
+  So degree 3 hears the letter: c is silent there, h is not. (Odd degrees vanish for c by its centre of symmetry; degree 2 vanishes
+  for both: classical for the 12-neighbour shells of fcc and ideal hcp.) Control: cube normals silent 1-3, loud 4.
+- SONAR (numerical, 1° grid; figures/star-sonar.png): one echo per ray; echoes from 0.2048 (deepest dent, a tetrahedron centre / 3
+  = 0.2041) to 1/3 (tips). The lower hemispheres of c and h echo identically (control); the upper hemispheres differ by up to 0.082:
+  the same echo pattern turned 60°. The echo map's own spectrum: c first heard at degree 4, h already at degree 3 (numerical).
+- TILING ALONE (star_tile.py, exact SAT, running): controls ok (RD lattice tiling found at N = 1; cuboctahedron none); c star N = 1:
+  no lattice tiling among the 2245 of 4550 period lattices reached in the pilot; fast exact N = 1 test added.

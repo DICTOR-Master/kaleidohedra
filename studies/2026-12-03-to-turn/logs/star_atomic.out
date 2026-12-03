@@ -1,0 +1,4 @@
+c star: 27 distinct corner points = atom + 12 neighbour/3 + 14 others; others = Voronoi-cell vertices/3 (14 Voronoi vertices): True
+h star: 27 distinct corner points = atom + 12 neighbour/3 + 14 others; others = Voronoi-cell vertices/3 (14 Voronoi vertices): True
+NEGATIVE: the c star's dent corners differ from the h star's (RD vs TRD vertices): True
+FINAL ok
