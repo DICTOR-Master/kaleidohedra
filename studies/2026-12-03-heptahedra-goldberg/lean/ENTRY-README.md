@@ -1,7 +1,7 @@
 # The DICTO Heptahedra in Lean
 
-A Lean 4 / Mathlib formalisation of **Corollary 2, Proposition 3, the cone part of Theorem 7 and the core of Theorem 8
-(one cone and the walls between cones) of DICTO's paper #126**, *The DICTO Heptahedra: Every Tetrahedron Cut at Three
+A Lean 4 / Mathlib formalisation of **Corollary 2, Proposition 3, the cone part of Theorem 7 and Theorem 8 for the
+icosahedron and dodecahedron builds of DICTO's paper #126**, *The DICTO Heptahedra: Every Tetrahedron Cut at Three
 Corners by a Third Fills Space* (Zenodo 2026, version 2,
 [doi:10.5281/zenodo.24769694](https://doi.org/10.5281/zenodo.24769694); all versions
 [doi:10.5281/zenodo.24698637](https://doi.org/10.5281/zenodo.24698637)).
@@ -46,6 +46,25 @@ opposite face, a third of the way along its edges (`cutTet`). The piece is a hep
     wall in the same wall cell meet in positive area, inside a triangle face, and no pentagon face of a window piece takes
     part in a contact across the wall; a piece and a window piece of the two cones never meet in positive area.
 
+* **The whole build, Theorem 8** (`Challenge.lean`, last section). `ClosedFan` is the cone-adjacency hypothesis (independent
+  steps; across each wall a partner cone sharing two steps with its third step strictly on the other side; any two cones
+  that are not partners separated by a linear form vanishing at most along one edge ray).
+  - `global_network`: in a closed fan, two different members of skin `d` have a bond (a pentagon contact) exactly when
+    their small triangles share a side; the bond network of skin `d` is the dual graph of the surface cut into `(d + 1)²`
+    small triangles per face.
+  - `ico_closedFan`, `dod_closedFan`: the icosahedron build (20 cones over the faces of the icosahedron) and the
+    dodecahedron build (60 cones over the triangles of the pentakis dodecahedron) are closed fans, proved from exact
+    coordinates in `ℤ[φ]` by kernel-checked certificates (wall coefficients by Cramer's rule, a separating plane for every
+    other pair), for any positive placement `λ` of the corners along their directions; `ico_surface`, `dod_surface` check
+    that the triangles are the faces of the icosahedron and of the pentakis dodecahedron.
+  - `ico_network`, `dod_network`: the global statement for the two builds; `ico_pieces`, `dod_pieces`: skin `d` has
+    `20 (d + 1)²` and `60 (d + 1)²` members; `ico_bonds`, `dod_bonds`: every member has exactly three bonds, and there are
+    `30 (d + 1)²` and `90 (d + 1)²` bonds.
+  - `ico_skin0_C20`, `ico_skin1_C80`, `dod_skin0_C60`, `dod_skin1_C240`: for skins 0 and 1 the bond graph is isomorphic
+    to the Goldberg graphs C20 = GP(1,0), C80 = GP(2,0), C60 = GP(1,1), C240 = GP(2,2), built independently from
+    coordinates (dodecahedron, truncated icosahedron) and the chamfer (the Goldberg–Coxeter operation GC(2,0)); each
+    isomorphism is a permutation found by search and checked by the kernel.
+
 ## Correspondence with the paper
 
 | #126 | Lean (`Challenge.lean`) |
@@ -58,21 +77,27 @@ opposite face, a third of the way along its edges (`cutTet`). The piece is a hep
 | Theorem 8, proof: no other contacts inside a cone | `pent_piece_piece`, `pent_window_window`, `skin_network` |
 | Theorem 8, proof: up triangles = pieces, down triangles = windows; the network in a cone is the dual of the `(d + 1)²` subdivision | `section_eq`, `skin_sections_cover`, `sections_no_overlap`, `skin_network`, `skin_network_real` |
 | Theorem 8, proof: across a cone wall, whole pentagons for pieces, small triangles for window pieces, nothing between a piece and a window piece | `wall_piece_piece`, `wall_window_window`, `wall_piece_window` |
+| Theorem 8: the network of skin `d` has the graph of the dual of `Δ_{d+1}` (whole build) | `global_network`, `ico_network`, `dod_network` |
+| Theorem 8, hypothesis: the cones fill space without overlap (for the two builds, from coordinates) | `ico_closedFan`, `dod_closedFan`, `ico_surface`, `dod_surface` |
+| Theorem 8 (a): one heptahedron per atom, 3 bonds per piece | `ico_pieces`, `dod_pieces`, `ico_bonds`, `dod_bonds` |
+| Theorem 8 (a): C20, C80 (icosahedron), C60, C240 (dodecahedron) | `ico_skin0_C20`, `ico_skin1_C80`, `dod_skin0_C60`, `dod_skin1_C240` |
 
 Not formalised: the congruence clause of Corollary 2; that the cones of a convex solid's tetrahedra have disjoint interiors
 and the counts of Theorem 7; Propositions 4 (Dehn), 5 (fractal dissection), 6 (pits) and 8 (every dimension). From
-Theorem 8: the gluing of all cones over a triangulated surface into one network (that two cones without a common wall meet
-at most along a ray is a hypothesis of the paper's theorem and is not formalised); the identification of the dual of the
-subdivided triangulation with the Goldberg polyhedron GP(d + 1, d + 1) or GP(d + 1, 0) (Goldberg 1937; Caspar and Klug
-1962; Coxeter 1971); the lattice refinement (class `(h, k)` cut into `(d + 1)²` gives class `((d + 1)h, (d + 1)k)`); and
-Steinitz's theorem for part (b), which the paper cites.
+Theorem 8: the identification of the dual of the subdivided triangulation with the Goldberg polyhedron GP(d + 1, d + 1) or
+GP(d + 1, 0) for `d ≥ 2` (Goldberg 1937; Caspar and Klug 1962; Coxeter 1971; checked here for `d = 0, 1` only); the lattice
+refinement (class `(h, k)` cut into `(d + 1)²` gives class `((d + 1)h, (d + 1)k)`); the cube and octahedron builds, part
+(b) for other classes, and Steinitz's theorem for part (b), which the paper cites. The cone-adjacency hypothesis is proved
+only for the icosahedron and dodecahedron builds (general convex solids: stated as the hypothesis `ClosedFan`).
 
 ## Proof account
 
 The proofs are in the library `DictoHeptahedra` (namespace `DictoHeptahedraProof`): `Halves` (Proposition 3), `Corollary`
 (the cut tetrahedron is the first half; cover by floors of the coordinates; strict parts of two tiles meet only if the tiles
 are equal, by uniqueness of coordinates), `Tiling` (interior points satisfy the strict inequalities: from an interior point
-one can step a little along each edge and along the diagonal and stay in the tile), `Shells` (cone and cover), `Skins` (Theorem 8: contacts of positive area as three points
+one can step a little along each edge and along the diagonal and stay in the tile), `Shells` (cone and cover), `Glue` (permuted cone coordinates; walls and separated cones; the global network, the three
+bond partners `nbr`, counts), `ZPhi` (exact `ℤ[φ]` arithmetic with a proved sign test), `BuildData`, `Builds` (the two builds
+and their certificates), `GPGraphs`, `IsoDefs`, `IsoData`, `Iso` (Goldberg graphs and isomorphism certificates), `Skins` (Theorem 8: contacts of positive area as three points
 not on a line; two coordinates fixed, or one coordinate and the coordinate sum fixed, leave only a line; two different cells
 meet only where every differing coordinate is one fixed number; the cone wall by uniqueness of coordinates). `Solution.lean`
 transfers each theorem by definitional unfolding.
@@ -83,7 +108,11 @@ transfers each theorem by definitional unfolding.
 con-ron). Axioms: `propext`, `Classical.choice`, `Quot.sound` only. Negative controls (in the paper's study record): cutting at
 3/5 instead of a third, and the window bound `d + 2` instead of `d + 1`, break the proofs; for Theorem 8: the window piece at `n + e_k` instead of `n - e_k` in the pentagon lemma, the sections taken at
 `∑ xᵢ = d + 2` instead of `d + 1`, and the neighbour's third step allowed in the wall plane (`γ ≥ 0` instead of `γ > 0`)
-each fail to compile; a changed Challenge statement (`n + e_k` in `pent_contact_iff`) is rejected by the comparator.
+each fail to compile; for the whole build: the icosahedron data with one corner direction reversed fails the certificate
+check, a C240 certificate composed with a transposition fails the isomorphism check, and the global statement with every
+contact of positive area in place of the pentagon contacts does not follow (window pieces of neighbouring cones meet along
+small triangles); changed Challenge statements (`n + e_k` in `pent_contact_iff`, `(d + 2)²` in `ico_pieces`) are rejected
+by the comparator.
 
 ## Licence
 

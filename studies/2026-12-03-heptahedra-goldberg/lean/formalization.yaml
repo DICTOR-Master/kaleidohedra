@@ -25,7 +25,14 @@ project:
     cones pieces meet in whole pentagons, second halves only in triangles, and
     a piece never meets a second half. This formalises Corollary 2,
     Proposition 3, the cone part of Theorem 7 and the one-cone and wall part of
-    Theorem 8 of DICTO's paper #126.
+    Theorem 8 of DICTO's paper #126. It then glues the cones: for any build
+    satisfying the cone-adjacency hypothesis (a closed fan), the bond network
+    of skin d is the dual graph of the surface cut into (d + 1)^2 small
+    triangles per face; the icosahedron and dodecahedron builds are proved to
+    be closed fans from exact coordinates in Z[phi]; skin d has 20 (d + 1)^2
+    and 60 (d + 1)^2 members, each with three bonds; and for skins 0 and 1 the
+    bond graphs are isomorphic to the Goldberg graphs C20, C80, C60, C240
+    built independently from coordinates (kernel-checked certificates).
   authors:
     - "DICTO"
   license: "Apache-2.0"
@@ -49,9 +56,9 @@ sources:
       the one-cone and wall part of Theorem 8 are formalised; the congruence
       clause of Corollary 2, the Dehn invariant (Proposition 4), the fractal
       dissection (Proposition 5), the statement for every dimension
-      (Proposition 8), the geometry of the solids, the gluing of all cones of a
-      triangulated surface, the identification with Goldberg polyhedra and the
-      lattice refinement of Theorem 8 are not.
+      (Proposition 8), the geometry of solids other than the icosahedron and
+      dodecahedron builds, the identification with Goldberg polyhedra for
+      skins d >= 2 and the lattice refinement of Theorem 8 are not.
     license: "CC-BY-SA-4.0"
     author_endorsement: "participated"
   - title: "Packing, tiling, and covering with tetrahedra"
@@ -96,6 +103,15 @@ sources:
     relationship: "background"
     note: "The classes (h, k) of geodesic triangulations and their subdivision."
 
+  - title: "Goldberg-Coxeter construction for 3- and 4-valent plane graphs"
+    authors:
+      - "M. Dutour Sikiric"
+      - "M. Deza"
+    type: "paper"
+    location: "Electronic Journal of Combinatorics 11 (2004) R20"
+    relationship: "background"
+    note: "The chamfer as the Goldberg-Coxeter operation GC(2,0), used to define C80 and C240."
+
 related_formalizations: []
 
 status:
@@ -118,10 +134,15 @@ status:
     cut into (d + 1)^2, which cover it without overlap (skin_piece_window,
     section_eq, skin_sections_cover, sections_no_overlap, skin_network,
     skin_network_real); a wall between two cones (wall_piece_piece,
-    wall_window_window, wall_piece_window). Theorem 8, not formalised: the
-    gluing of all cones over a triangulated surface into one network, the
-    identification of the dual of the subdivided triangulation with GP(h, k),
-    the lattice refinement, and Steinitz's theorem (cited).
+    wall_window_window, wall_piece_window). Theorem 8, formalised for
+    the whole build: global_network (any closed fan); ico_closedFan,
+    dod_closedFan, ico_surface, dod_surface (the two builds, from exact
+    coordinates); ico_network, dod_network; ico_pieces, dod_pieces;
+    ico_bonds, dod_bonds; ico_skin0_C20, ico_skin1_C80, dod_skin0_C60,
+    dod_skin1_C240. Theorem 8, not formalised: the identification of the dual
+    of the subdivided triangulation with GP(h, k) for d >= 2, the lattice
+    refinement, the cube and octahedron builds, part (b), and Steinitz's
+    theorem (cited).
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -136,7 +157,7 @@ automation:
         session, compiling with Lake against Mathlib v4.35.0-rc2 on a Linux
         workstation; plain Mathlib tactics (linarith, nlinarith, module, omega).
       cost:
-        wall_time: "about one day (30 November - 1 December 2026); Theorem 8 core on 3 December 2026"
+        wall_time: "about one day (30 November - 1 December 2026); Theorem 8 core and whole build on 3 December 2026"
         spend_usd: "subscription-based"
         hardware: "local Linux workstation"
       prompting_notes: >-
@@ -170,7 +191,16 @@ fidelity:
     third step alpha a + beta b - gamma c, gamma > 0 (on the other side of the
     wall). Members of a skin are indexed by Z3 + Z3 (pieces left, second
     halves right); the dual graph of the subdivision is given by side contact
-    (two common points) of the sections by the plane sum x_i = d + 1.
+    (two common points) of the sections by the plane sum x_i = d + 1. (5)
+    The two builds are given by exact data (corner directions in Z[phi]^3 and
+    triangle lists) whose meaning is checked by ico_surface and dod_surface;
+    the theorems hold for every positive placement lam of the corners along
+    their directions, which includes the true icosahedron and dodecahedron
+    builds. The cone-adjacency hypothesis is the structure ClosedFan. The
+    Goldberg graphs C80 and C240 are defined as chamfers of the dodecahedron
+    and truncated icosahedron graphs (faces from exact outer normals); that the
+    chamfer is GP(2,0) and GP(2,2) is the Goldberg-Coxeter construction,
+    cited, not formalised.
 
 review:
   status: "self-assessed"
@@ -182,7 +212,11 @@ review:
     window bound d + 2 instead of d + 1, make the proofs fail; for Theorem 8
     the window piece at n + e_k instead of n - e_k, the sections at
     sum x_i = d + 2 instead of d + 1, and gamma >= 0 instead of gamma > 0 at a
-    wall make the proofs fail; a changed Challenge
+    wall make the proofs fail; for the whole build the icosahedron data with
+    one corner direction reversed fails the certificate check, a C240
+    certificate composed with a transposition fails the isomorphism check, and
+    the global statement with all contacts of positive area does not follow; a
+    changed Challenge
     statement is rejected by the comparator. The paper #126 had an
     adversarial AI review; it has not had human peer review.
 
@@ -219,8 +253,23 @@ alignment:
       module: "Challenge"
       status: "proved"
       note: "With wall_window_window and wall_piece_window."
+    - source: "#126 Theorem 8: the network of skin d is the dual of the (d + 1)^2 subdivision (whole build)"
+      lean: "DictoHeptahedra.global_network"
+      module: "Challenge"
+      status: "proved"
+      note: "Any closed fan; for the two builds ico_network, dod_network with ico_closedFan, dod_closedFan from coordinates."
+    - source: "#126 Theorem 8 (a): one heptahedron per atom, three bonds per piece"
+      lean: "DictoHeptahedra.dod_bonds"
+      module: "Challenge"
+      status: "proved"
+      note: "With ico_bonds, ico_pieces, dod_pieces."
+    - source: "#126 Theorem 8 (a): C60, C240 (dodecahedron), C20, C80 (icosahedron)"
+      lean: "DictoHeptahedra.dod_skin1_C240"
+      module: "Challenge"
+      status: "proved"
+      note: "With dod_skin0_C60, ico_skin0_C20, ico_skin1_C80; skins 0 and 1 only."
 
 acknowledgements: >-
   Mathlib and the Lean FRO toolchain; the Palomar template. Mathematical
   credits as listed under sources: Conway and Torquato, Gabbrielli, Jiao and
-  Torquato; Goldberg; Caspar and Klug; Coxeter.
+  Torquato; Goldberg; Caspar and Klug; Coxeter; Dutour Sikiric and Deza.

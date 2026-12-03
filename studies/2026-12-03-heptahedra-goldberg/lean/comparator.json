@@ -25,7 +25,22 @@
     "DictoHeptahedra.skin_network_real",
     "DictoHeptahedra.wall_piece_piece",
     "DictoHeptahedra.wall_window_window",
-    "DictoHeptahedra.wall_piece_window"
+    "DictoHeptahedra.wall_piece_window",
+    "DictoHeptahedra.global_network",
+    "DictoHeptahedra.ico_closedFan",
+    "DictoHeptahedra.ico_surface",
+    "DictoHeptahedra.ico_network",
+    "DictoHeptahedra.ico_pieces",
+    "DictoHeptahedra.ico_bonds",
+    "DictoHeptahedra.dod_closedFan",
+    "DictoHeptahedra.dod_surface",
+    "DictoHeptahedra.dod_network",
+    "DictoHeptahedra.dod_pieces",
+    "DictoHeptahedra.dod_bonds",
+    "DictoHeptahedra.ico_skin0_C20",
+    "DictoHeptahedra.ico_skin1_C80",
+    "DictoHeptahedra.dod_skin0_C60",
+    "DictoHeptahedra.dod_skin1_C240"
   ],
   "definition_names": [],
   "permitted_axioms": [
