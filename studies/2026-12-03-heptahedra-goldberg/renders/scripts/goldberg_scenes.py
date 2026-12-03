@@ -226,8 +226,8 @@ assert Go.number_of_edges() == 12 and set(dict(Go.degree()).values()) == {3} and
 LOG.append(f'octahedron body: 8 half-cubes, hull corners = the 24 vertices of the truncated octahedron: {hullv == tov}; volumes {vols:.6f} = {Ht.volume:.6f}; '
            f'network: 12 bonds = every pentagon contact ({len(pent_pairs)}), other contacts {dict(other)}, isomorphic to the cube graph: {cube_iso}')
 INFO['B']['O'] = [8, 12]
-scB.append(scene(skin_scene(Bo, YELLOW, DIR_K, None, 0.0045, 0, pull=0.12), DIR_K))
-scB.append(scene(skin_scene(Bo, YELLOW, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K))
+sO = scene(skin_scene(Bo, YELLOW, DIR_K, None, 0.0045, 0, pull=0.12), DIR_K); scB.append(sO)
+scB.append(scene(skin_scene(Bo, YELLOW, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K, sO['E']))     # same camera and scale as the body
 Vc = [p for p in itertools.product((-1, 1), repeat=3)]; Tc = []
 for f in FACES0(Vc, 2.0):
     Fc_ = tuple(sum(Vc[t][q] for t in f) / 4 for q in range(3))
@@ -235,7 +235,51 @@ for f in FACES0(Vc, 2.0):
         if abs(math.dist(Vc[a], Vc[b]) - 2) < 1e-9: Tc.append((Fc_, Vc[a], Vc[b]))
 Bc = build(Tc, 0); G = Bc['G']; fc = faces_count(G); assert len(Bc['P']) == 24 and fc == {4: 6, 6: 8}
 LOG.append(f'cube body: 24 pieces, {G.number_of_edges()} bonds, faces {fc}')
-scB.append(scene(skin_scene(Bc, GREEN, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K))
+# Alignment (DICTO 3 Dec: "why not rotate the green cube network so alignment is visible", "90 degrees"): one camera for the whole row
+# (direction DIR_K, up y). The yellow body's face centres (squares on the 4-fold axes, hexagons on the 3-fold axes, as drawn: + the
+# pull of their pieces) against the green network's ring centres (mean of the piece centres round each 4- and 6-ring), and the turn
+# of each ring about its axis against the yellow face (angles of corners / ring pieces round the axis, mod the ring's symmetry).
+from render3d import project
+ok_, emb = nx.check_planarity(Bc['G']); seen, rings = set(), []
+for u, v in emb.edges():
+    if (u, v) in seen: continue
+    rings.append(emb.traverse_face(u, v, mark_half_edges=seen))
+cenO = Bo['cen']; cenC = Bc['cen']
+def yface(a):                                                          # drawn yellow face on axis a: TO face corners + pull of their pieces
+    a = unit(a); top = max(TO @ a); vs = [v for v in TO if abs(v @ a - top) < 1e-9]
+    out = []
+    for v in vs:
+        ks = [k for k in cenO if np.all(np.sign(v)[np.abs(v) > 0] == np.sign(cenO[k])[np.abs(v) > 0])]
+        out.append(v + 0.12 * np.mean([cenO[k] for k in ks], axis=0))
+    return np.array(out)
+def gring(a):
+    a = unit(a); best = max(rings, key=lambda f: unit(np.mean([cenC[k] for k in f], axis=0)) @ a)
+    return np.array([cenC[k] for k in best])
+def turn(P, a, n):                                                     # angle (deg) of the corners round axis a, mod 360/n
+    a = unit(a); e1 = unit(np.cross(a, [0.3, 0.5, 0.7])); e2 = np.cross(a, e1); c = P.mean(axis=0)
+    ang = [math.degrees(math.atan2((p - c) @ e2, (p - c) @ e1)) % (360 / n) for p in P]
+    return sorted(ang)
+A4, A3 = (1, 0, 0), (1, 1, 1)
+for a, n in ((A4, 4), (A3, 6)):
+    LOG.append(f'axis {a}: yellow face corners at {[round(x, 3) for x in turn(yface(a), a, n)]} deg mod {360 // n}, green ring pieces at {[round(x, 3) for x in turn(gring(a), a, n)]} deg')
+rY4, rG4 = np.linalg.norm(yface(A4).mean(axis=0)), np.linalg.norm(gring(A4).mean(axis=0))
+rY3, rG3 = np.linalg.norm(yface(A3).mean(axis=0)), np.linalg.norm(gring(A3).mean(axis=0))
+EG = sO['E'] * math.sqrt(rG4 / rY4 * rG3 / rY3)                        # green framing: the geometric mean of the square and hexagon ratios
+LOG.append(f'radius of face centres / ring centres: squares yellow {rY4:.4f}, green {rG4:.4f} (ratio {rG4 / rY4:.4f}); hexagons yellow {rY3:.4f}, '
+           f'green {rG3:.4f} (ratio {rG3 / rY3:.4f}): one scale cannot match both; framing at the geometric mean')
+off = []
+for a in [v for v in itertools.product((-1, 0, 1), repeat=3) if sum(map(abs, v)) in (1, 3)]:
+    py = project(yface(a).mean(axis=0), DIR_K, sO['E'])[0]; pg = project(gring(a).mean(axis=0), DIR_K, EG)[0]
+    if unit(a) @ unit(DIR_K) > 0: off.append((a, float(np.linalg.norm(py - pg))))
+LOG.append(f'shared camera DIR_K = {DIR_K}, up y; yellow E {sO["E"]:.4f}, green E {EG:.4f} (geometric-mean framing); offsets in the 1600 px shot, '
+           f'visible axes: ' + ', '.join(f'{a}: {o:.1f} px' for a, o in off))
+INFO['B']['align'] = off
+gparts = skin_scene(Bc, GREEN, DIR_K, SHRINK, 0.0045, 0.0075)
+f = max(1.0, ext(gparts, unit(DIR_K)) / EG)                           # widen the whole row's framing together if the green panel needs it
+for sc_ in scB[-2:]: sc_['E'] *= f
+EG *= f; LOG.append(f'row framing widened together by {f:.4f} so that every panel fits (offsets scale by 1/{f:.4f}: max {max(o for _, o in off) / f:.1f} px)')
+INFO['B']['align'] = [(a, o / f) for a, o in off]
+scB.append(scene(gparts, DIR_K, EG))
 write(os.path.join(OUT, 'every.html'), scB)
 json.dump(INFO, open(os.path.join(OUT, 'info.json'), 'w'), indent=0)
 open(os.path.join(H, 'goldberg_scenes.log'), 'w').write('\n'.join(LOG) + '\nFINAL ok\n'); print('\n'.join(LOG)); print('FINAL ok')

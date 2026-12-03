@@ -7,4 +7,9 @@ GP(2,0) beside skin 1: faces {5: 12, 6: 30}, pentagons on the same axes, mean ra
 GP(2,1) set: 140 heptahedra, shapes {0: 20, 1: 60, 2: 60}, one hand; body 210 bonds, faces {5: 12, 6: 60}; GP(2,1) beside it (polar of the same triangulation): faces {5: 12, 6: 60}, mean radius 0.7728
 octahedron body: 8 half-cubes, hull corners = the 24 vertices of the truncated octahedron: True; volumes 32.000000 = 32.000000; network: 12 bonds = every pentagon contact (12), other contacts {}, isomorphic to the cube graph: True
 cube body: 24 pieces, 36 bonds, faces {4: 6, 6: 8}
+axis (1, 0, 0): yellow face corners at [35.538, 35.538, 35.538, 35.538] deg mod 90, green ring pieces at [35.538, 35.538, 35.538, 35.538] deg
+axis (1, 1, 1): yellow face corners at [28.485, 28.485, 28.485, 31.515, 31.515, 31.515] deg mod 60, green ring pieces at [19.107, 19.107, 19.107, 40.893, 40.893, 40.893] deg
+radius of face centres / ring centres: squares yellow 2.0960, green 0.8000 (ratio 0.3817); hexagons yellow 1.8429, green 0.7698 (ratio 0.4177): one scale cannot match both; framing at the geometric mean
+shared camera DIR_K = (0.38, 0.27, 1.0), up y; yellow E 2.4895, green E 0.9940 (geometric-mean framing); offsets in the 1600 px shot, visible axes: (-1, -1, 1): 26.9 px, (-1, 1, 1): 24.2 px, (0, 0, 1): 12.6 px, (0, 1, 0): 28.8 px, (1, -1, 1): 22.2 px, (1, 0, 0): 27.9 px, (1, 1, 1): 13.8 px
+row framing widened together by 1.1574 so that every panel fits (offsets scale by 1/1.1574: max 24.9 px)
 FINAL ok
