@@ -10,6 +10,6 @@ cube body: 24 pieces, 36 bonds, faces {4: 6, 6: 8}
 axis (1, 0, 0): yellow face corners at [35.538, 35.538, 35.538, 35.538] deg mod 90, green ring pieces at [35.538, 35.538, 35.538, 35.538] deg
 axis (1, 1, 1): yellow face corners at [28.485, 28.485, 28.485, 31.515, 31.515, 31.515] deg mod 60, green ring pieces at [19.107, 19.107, 19.107, 40.893, 40.893, 40.893] deg
 radius of face centres / ring centres: squares yellow 2.0960, green 0.8000 (ratio 0.3817); hexagons yellow 1.8429, green 0.7698 (ratio 0.4177): one scale cannot match both; framing at the geometric mean
-shared camera DIR_K = (0.38, 0.27, 1.0), up y; yellow E 2.4895, green E 0.9940 (geometric-mean framing); offsets in the 1600 px shot, visible axes: (-1, -1, 1): 26.9 px, (-1, 1, 1): 24.2 px, (0, 0, 1): 12.6 px, (0, 1, 0): 28.8 px, (1, -1, 1): 22.2 px, (1, 0, 0): 27.9 px, (1, 1, 1): 13.8 px
-row framing widened together by 1.1574 so that every panel fits (offsets scale by 1/1.1574: max 24.9 px)
+shared camera DIR_K = (0.0, 0.1392, 0.9903), up y; yellow E 2.3618, green E 0.9431 (geometric-mean framing); offsets in the 1600 px shot, visible axes: (-1, -1, 1): 25.1 px, (-1, 1, 1): 21.8 px, (0, 0, 1): 4.4 px, (0, 1, 0): 31.0 px, (1, -1, 1): 25.1 px, (1, 1, 1): 21.8 px
+row framing widened together by 1.0980 so that every panel fits (offsets scale by 1/1.0980: max 28.2 px)
 FINAL ok

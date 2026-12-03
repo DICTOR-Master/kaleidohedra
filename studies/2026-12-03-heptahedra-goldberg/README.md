@@ -73,10 +73,9 @@ Every statement in the two figures and captions, and the check behind it (all as
    real pieces (all pairs clipped, no other contact of positive area), isomorphic to the cube graph (asserted).
 9. Cube build: 24 pieces, 36 bonds, faces 6 squares + 8 hexagons (asserted); isomorphic to the permutahedron of order 4 = truncated
    octahedron: chiral_sets.py.
-10. Figure 8 bottom row "drawn in the same orientation": one camera (direction (0.38, 0.27, 1), up y) for all three panels; the middle
-    panel at the body's scale; the green panel framed at the geometric mean of the square and hexagon radius ratios (the green ring
-    centres lie at 0.3817 x the yellow square-face radius and 0.4177 x the hexagon-face radius, so no single scale matches both), then
-    the whole row widened by 1.1574 to fit. Ring centres on the same axis rays as the yellow face centres; projected offsets 11-25 px in
-    the 1600 px shots (about 3-8 px in the composed figure). No turn between the builds: round the 4-fold axis the green square-ring
-    pieces and the yellow square corners sit at the same angle (35.5 deg mod 90); round the 3-fold axis the green hexagon-ring pieces
-    alternate 19.1/40.9 deg and the yellow corners 28.5/31.5 deg mod 60 (same alternation round 30 deg).
+10. Figure 8 bottom row (DICTO 3 Dec, final: "the 90 degree rotation with everything the same size"): camera direction
+    (0.38, 0.27, 1), up y, for all three panels, each framed by its own extent like every other panel; the right panel (cube build
+    network) turned by -90 deg in the picture plane (scene rotated about the view direction), as the caption says. Both senses were
+    rendered; -90 kept: mean / max distance of the visible yellow face centres to the nearest green ring centre of the same kind
+    245 / 444 px (1600 px shot) against 259 / 494 px for +90. Without the turn the two builds share their axes (square rings at the
+    same angle as the yellow squares, 35.5 deg mod 90); the turn is a choice of view.
