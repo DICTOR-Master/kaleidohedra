@@ -20,7 +20,11 @@ FACES0 = faces                                                         # skin_ca
 VIOLET, BLUE, GREEN = '#8a5cc4', '#3a70cd', '#488e48'          # dodecahedron, icosahedron, cube (app colours, element-colours)
 WINDOW, BOND, EDGE = '#c4c7c9', '#f2ece0', '#2b261e'            # neutral: window pieces, bonds, edges
 
-PENT, HEX, SQUARE = '#b8875a', '#8f8a80', '#6e9fa0'             # neutral labels: pentagons, hexagons, squares
+# DICTO 3 Dec ("make colors agree with each row"): each row's cage and ring bonds in tints of that row's piece colour
+D_PENT, D_HEX = '#b192e0', '#6c5a8a'                            # dodecahedron rows: light violet pentagons (and their bonds), muted violet hexagons
+I_PENT, I_HEX = '#86aee8', '#566f93'                            # icosahedron row: light blue, muted blue
+C_PENT, C_HEX = '#9fc2b4', '#6f8296'                            # (2,1) row: light sage (the sage shape rings the pentagons), slate
+Y_BOND, G_RING = '#f7e9a6', '#a6dca6'                           # octahedron bonds light yellow; cube build square-ring bonds light green
 SHAPES = ['#c99e95', '#7f93a8', '#8aa39a']                     # neutral labels: the three shapes of the GP(2,1) set
 SHRINK = 0.42; LOG = []; INFO = {}
 
@@ -102,7 +106,7 @@ def bond_part(paths, rad, ring=(), ringcol=None):
         i = len(V); V += [a, m, b]; tubes += [[i, i + 1, col, EDGE], [i + 1, i + 2, col, EDGE]]
     return {'v': np.round(np.array(V), 6).tolist(), 't': [], 'c': [], 'a': 1.0, 'tubes': tubes, 'rad': rad, 'balls': []}
 
-def skin_scene(B, dirv, shrink, erad, brad, L=5):
+def skin_scene(B, dirv, shrink, erad, brad, L=5, rc=None):
     """shrink None: the whole skin, pieces full size. Otherwise pieces shrunk about their centres, bonds drawn; for skins of more than
     50 pieces the near half only (pieces whose centre lies on the viewer's side of the plane through O across the view)."""
     P, G, cen, paths, cols = B
@@ -113,7 +117,6 @@ def skin_scene(B, dirv, shrink, erad, brad, L=5):
         R = ring_edges(G, L); pp = [(a, m, b) for a, m, b, p, q in paths if p in keep and q in keep]
         on = [frozenset((p, q)) in R for a, m, b, p, q in paths if p in keep and q in keep]
         LOG.append(f'   drawn: {len(keep)} of {len(P)} pieces, {len(pp)} bonds, of them {sum(on)} round a {L}-ring; {L}-ring bonds in all {len(R)}')
-        rc = PENT if L == 5 else SQUARE                                    # bonds round a pentagon / square: that face's colour, drawn thicker
         parts.append(bond_part([x for x, o in zip(pp, on) if not o], brad))
         parts.append(bond_part([x for x, o in zip(pp, on) if o], brad * 1.5, [True] * sum(on), rc))
     return parts
@@ -139,7 +142,7 @@ def poly_part(Vx, faces, colfun, rad):
         for x, y in zip(f, f[1:] + f[:1]): E.add((min(x, y), max(x, y)))
     return [{'v': np.round(Vx, 6).tolist(), 't': tris, 'c': cols, 'a': 1.0, 'tubes': [[int(x), int(y), EDGE, None] for x, y in sorted(E)], 'rad': rad, 'balls': []}]
 
-FACECOL = lambda n: {5: PENT, 6: HEX, 4: SQUARE}[n]
+FACES_IN = lambda pent, hexa: (lambda n: {5: pent, 6: hexa}[n])
 def ext(parts, dirv, pad=1.06):
     x, y, _ = basis(dirv); Pp = np.vstack([np.array(p['v']).reshape(-1, 3) for p in parts if p['v']])
     return float(max(np.abs(Pp @ x).max(), np.abs(Pp @ y).max()) * pad)
@@ -159,7 +162,7 @@ for d in (0, 1, 2):
     assert G.number_of_nodes() == 20 * Tn and set(dict(G.degree()).values()) == {3} and fc == {5: 12, 6: 10 * Tn - 10}
     nU = sum(1 for k in B[0] if k[0] == 'U'); nW = len(B[0]) - nU
     LOG.append(f'D skin {d}: {len(B[0])} pieces ({nU} pieces + {nW} window pieces), {G.number_of_edges()} bonds, each through one pentagon-on-pentagon contact (clipped); faces {fc} -> GP({h},{h})')
-    scA.append(scene(skin_scene(B, DIR_D, SHRINK, [0.0040, 0.0030, 0.0024][d], [0.0075, 0.0055, 0.0042][d]), DIR_D))
+    scA.append(scene(skin_scene(B, DIR_D, SHRINK, [0.0040, 0.0030, 0.0024][d], [0.0075, 0.0055, 0.0042][d], rc=D_PENT), DIR_D))
     INFO['A'].append([d, len(B[0]), nU, nW, G.number_of_edges(), fc[6]])
 for d in (0, 1, 2):
     h = d + 1; pts = geodesic(h, h); Vx, fcs = goldberg_poly(pts, SWAP)
@@ -167,7 +170,7 @@ for d in (0, 1, 2):
     pent_dirs = {key(np.mean(Vx[f], axis=0) / np.linalg.norm(np.mean(Vx[f], axis=0))) for f in fcs if len(f) == 5}
     assert pent_dirs == Fc
     LOG.append(f'clean GP({h},{h}): {len(Vx)} vertices, faces {dict(sorted(c.items()))}; its 12 pentagons centred on the dodecahedron face centres')
-    scA.append(scene(poly_part(Vx, fcs, FACECOL, [0.0045, 0.0034, 0.0027][d]), DIR_D))
+    scA.append(scene(poly_part(Vx, fcs, FACES_IN(D_PENT, D_HEX), [0.0045, 0.0034, 0.0027][d]), DIR_D))
 write(os.path.join(OUT, 'skinsD.html'), scA)
 
 # ---------- Figure B ----------
@@ -177,12 +180,12 @@ for d in (0, 1):
     B = build(TI, d, BLUE); G = B[1]; fc = faces_count(G); h = d + 1
     assert G.number_of_nodes() == 20 * h * h and fc.get(5) == 12 and fc.get(6, 0) == 10 * h * h - 10 and set(fc) <= {5, 6}
     LOG.append(f'I skin {d}: {len(B[0])} pieces, {G.number_of_edges()} bonds, faces {fc} -> GP({h},0)')
-    scB.append(scene(skin_scene(B, DIR_I, SHRINK, 0.0042, [0.0080, 0.0060][d]), DIR_I)); INFO['B'][f'I{d}'] = [len(B[0]), G.number_of_edges()]
+    scB.append(scene(skin_scene(B, DIR_I, SHRINK, 0.0042, [0.0080, 0.0060][d], rc=I_PENT), DIR_I)); INFO['B'][f'I{d}'] = [len(B[0]), G.number_of_edges()]
 Vx, fcs = goldberg_poly(geodesic(2, 0)); c = collections.Counter(len(f) for f in fcs); assert len(Vx) == 80 and c == {5: 12, 6: 30}
 Ipent = {key(np.mean(Vx[f], axis=0) / np.linalg.norm(np.mean(Vx[f], axis=0))) for f in fcs if len(f) == 5}
 assert Ipent == {key(np.array(v) / np.linalg.norm(v)) for v in icosa()}
 LOG.append(f'clean GP(2,0): 80 vertices, faces {dict(sorted(c.items()))}; pentagons on the icosahedron corners')
-scB.append(scene(poly_part(Vx, fcs, FACECOL, 0.0042), DIR_I))
+scB.append(scene(poly_part(Vx, fcs, FACES_IN(I_PENT, I_HEX), 0.0042), DIR_I))
 # chiral set (2,1)
 P21 = geodesic(2, 1); T21, Hh, deg = tets_from_hull(P21)
 def shape_key(tri):
@@ -199,10 +202,10 @@ B = build(T21, 0, None, [SHAPES[c] for c in cls]); G = B[1]; fc = faces_count(G)
 assert len(B[0]) == 140 and fc == {5: 12, 6: 60}
 LOG.append(f'GP(2,1) set: 140 heptahedra, shapes (by triangle, largest perimeter first) {dict(sorted(ncls.items()))}, all one hand; body {G.number_of_edges()} bonds, faces {fc}')
 scB.append(scene(skin_scene(B, DIR_C, None, 0.0042, 0), DIR_C))
-scB.append(scene(skin_scene(B, DIR_C, SHRINK, 0.0040, 0.0060), DIR_C))
+scB.append(scene(skin_scene(B, DIR_C, SHRINK, 0.0040, 0.0060, rc=C_PENT), DIR_C))
 Vx, fcs = goldberg_poly(P21); c = collections.Counter(len(f) for f in fcs); assert len(Vx) == 140 and c == {5: 12, 6: 60}
 LOG.append(f'clean GP(2,1) from the same triangulation: 140 vertices, faces {dict(sorted(c.items()))}')
-scB.append(scene(poly_part(Vx, fcs, FACECOL, 0.0040), DIR_C)); INFO['B']['C'] = [len(B[0]), G.number_of_edges(), [ncls[i] for i in range(3)]]
+scB.append(scene(poly_part(Vx, fcs, FACES_IN(C_PENT, C_HEX), 0.0040), DIR_C)); INFO['B']['C'] = [len(B[0]), G.number_of_edges(), [ncls[i] for i in range(3)]]
 # cube build body
 Vc = [p for p in itertools.product((-1, 1), repeat=3)]; Tc = []
 DIR_K = (0.38, 0.27, 1.0)
@@ -216,7 +219,7 @@ def cube_tets():
 Tc = cube_tets()
 B = build(Tc, 0, GREEN); G = B[1]; fc = faces_count(G); assert len(B[0]) == 24 and fc == {4: 6, 6: 8}
 LOG.append(f'cube body: 24 pieces, {G.number_of_edges()} bonds, faces {fc}')
-scB.append(scene(skin_scene(B, DIR_K, SHRINK, 0.0045, 0.0085, L=4), DIR_K))
+cube_net = scene(skin_scene(B, DIR_K, SHRINK, 0.0045, 0.0085, L=4, rc=G_RING), DIR_K)
 TO = np.array(sorted(set(q for p in itertools.permutations((0, 1, 2)) for s in itertools.product((-1, 1), repeat=3) for q in [tuple(a * b for a, b in zip(p, s))])), float)
 Ht = ConvexHull(TO); planes = collections.defaultdict(set)
 for s, eq in zip(Ht.simplices, Ht.equations): planes[tuple(np.round(eq, 6))] |= set(s)
@@ -226,7 +229,6 @@ for eq, vs in planes.items():
     tf.append(sorted(vs, key=lambda i: math.atan2((TO[i] - c0) @ v, (TO[i] - c0) @ u)))
 c = collections.Counter(len(f) for f in tf); assert len(TO) == 24 and c == {4: 6, 6: 8}
 LOG.append(f'truncated octahedron (permutations of (0, ±1, ±2), the permutahedron of order 4): 24 vertices, faces {dict(sorted(c.items()))}')
-scB.append(scene(poly_part(TO, tf, FACECOL, 0.0050), DIR_K))
 # octahedron build body (DICTO 3 Dec: the permutahedron twice, as a solid and as a network): the 8 centre-to-face pyramids of the
 # octahedron with corners (±3, 0, 0), ..., each cut at a third (piece of geom_check.py, cell 0) = 8 half-cubes. Check: the corners of
 # the union's hull are exactly the 24 vertices of the truncated octahedron TO above, and the pieces' volumes add up to its volume.
@@ -245,7 +247,28 @@ oparts = []
 for F, v in zip(Po, Vp):
     c = v.mean(axis=0); off = 0.12 * c                                 # pulled apart slightly, along each piece's centre direction
     part = piece_part(F, YELLOW, None, 1.0, 0.0045); part['v'] = np.round(np.array(part['v']) + off, 6).tolist(); oparts.append(part)
-scB.insert(len(scB) - 2, scene(oparts, DIR_K))
+scB.append(scene(oparts, DIR_K))
+# octahedron build bond network (DICTO 3 Dec: "the bond network of cube doesn't match render of 8 piece" -> the builds swap): model
+# (skin_graph, d = 0) checked against every pentagon contact of the 8 real pieces (clipping of geom_check.py, all pairs).
+Bo = build(To, 0, YELLOW); Go = Bo[1]
+pent_pairs, other = set(), collections.Counter()
+for (p, q) in itertools.combinations(list(Bo[0]), 2):
+    for (n1, o1, F1) in Bo[0][p]:
+        for (n2, o2, F2) in Bo[0][q]:
+            if np.linalg.norm(n1 + n2) > 1e-7 or abs(o1 + o2) > 1e-7: continue
+            m, A = poly_contact(F1, F2, n1)
+            if m is None: continue
+            if (len(F1), len(F2)) == (5, 5): pent_pairs.add(frozenset((p, q)))
+            else: other[tuple(sorted((len(F1), len(F2))))] += 1
+model = {frozenset(e) for e in Go.edges()}
+cube_iso = nx.is_isomorphic(Go, nx.hypercube_graph(3))
+assert Go.number_of_nodes() == 8 and Go.number_of_edges() == 12 and set(dict(Go.degree()).values()) == {3} and pent_pairs == model and cube_iso
+LOG.append(f'octahedron body network: {Go.number_of_nodes()} pieces, {Go.number_of_edges()} bonds, degrees {sorted(set(dict(Go.degree()).values()))}; '
+           f'pentagon-pentagon contacts of the real pieces = model bonds: {pent_pairs == model} ({len(pent_pairs)}); other contacts of positive area: {dict(other)}; '
+           f'isomorphic to the cube graph: {cube_iso}')
+INFO['B']['O'] = [Go.number_of_nodes(), Go.number_of_edges()]
+scB.append(scene(skin_scene(Bo, DIR_K, SHRINK, 0.0045, 0.0090, L=4, rc=Y_BOND), DIR_K))
+scB.append(cube_net)
 write(os.path.join(OUT, 'every.html'), scB)
 json.dump(INFO, open(os.path.join(OUT, 'info.json'), 'w'))
 open(os.path.join(H, 'goldberg_scenes.log'), 'w').write('\n'.join(LOG) + '\nFINAL ok\n'); print('\n'.join(LOG)); print('FINAL ok')

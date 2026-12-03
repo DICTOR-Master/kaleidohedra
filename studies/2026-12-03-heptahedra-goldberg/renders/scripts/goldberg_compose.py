@@ -15,7 +15,8 @@ I = json.load(open(os.path.join(BASE, 'html', 'info.json')))
 hexrgb = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
 VIOLET, BLUE, GREEN, YELLOW = hexrgb('#8a5cc4'), hexrgb('#3a70cd'), hexrgb('#488e48'), hexrgb('#e8c852')
 WINDOW, BOND = hexrgb('#c4c7c9'), hexrgb('#f2ece0')
-PENT, HEX, SQUARE = hexrgb('#b8875a'), hexrgb('#8f8a80'), hexrgb('#6e9fa0')
+D_PENT, D_HEX, I_PENT, I_HEX = hexrgb('#b192e0'), hexrgb('#6c5a8a'), hexrgb('#86aee8'), hexrgb('#566f93')   # row tints, as in goldberg_scenes.py
+C_PENT, C_HEX, Y_BOND, G_RING = hexrgb('#9fc2b4'), hexrgb('#6f8296'), hexrgb('#f7e9a6'), hexrgb('#a6dca6')
 SHAPES = [hexrgb(c) for c in ('#c99e95', '#7f93a8', '#8aa39a')]
 
 
@@ -56,11 +57,11 @@ card('goldberg-skins.png', 'Skins of the dodecahedron build are Goldberg cages',
      'Top: one skin each, pieces shrunk about their centres (near half shown), a bond through every pentagon contact · bottom: the Goldberg polyhedron, same view',
      [sk, cl],
      [[(VIOLET, 'piece (dodecahedron)'), (WINDOW, 'window piece'), (BOND, 'bond')],
-      [(PENT, 'pentagon, and the bonds round it'), (HEX, 'hexagon')]], cell=560, width=2000)
+      [(D_PENT, 'pentagon, and the bonds round it'), (D_HEX, 'hexagon')]], cell=560, width=2000)
 
-B = I['B']; n0, b0 = B['I0']; n1, b1 = B['I1']; nc, bc, sh = B['C']
+B = I['B']; n0, b0 = B['I0']; n1, b1 = B['I1']; nc, bc, sh = B['C']; no, bo = B['O']
 card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
-     'Icosahedron build · the chiral set of class (2,1) · the permutahedron of order 4 twice: the octahedron body and the cube build network',
+     'Icosahedron build · the chiral set of class (2,1) · octahedron and cube builds swap: body truncated octahedron, network cube, and back',
      [[(s('every', 0), 'body — C20 = GP(1,0)', f'{n0} pieces · {b0} bonds'),
        (s('every', 1), 'skin 1 — C80 = GP(2,0)', f'{n1 - 20} pieces + 20 window pieces · {b1} bonds'),
        (s('every', 2), 'C80 = GP(2,0)', '12 pentagons · 30 hexagons')],
@@ -68,8 +69,9 @@ card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
        (s('every', 4), 'body — C140 = GP(2,1)', f'{bc} bonds · near half shown'),
        (s('every', 5), 'C140 = GP(2,1)', '12 pentagons · 60 hexagons · chiral')],
       [(s('every', 6), 'octahedron build: the body', '8 half-cubes = the truncated octahedron'),
-       (s('every', 7), 'cube build: its bond network', '24 pieces · 36 bonds'),
-       (s('every', 8), 'truncated octahedron', 'permutahedron of order 4 · 6 squares · 8 hexagons')]],
-     [[(BLUE, 'piece (icosahedron)'), (GREEN, 'piece (cube)'), (YELLOW, 'piece (octahedron)'), (WINDOW, 'window piece'), (BOND, 'bond')],
-      [(SHAPES[0], 'shape A'), (SHAPES[1], 'shape B'), (SHAPES[2], 'shape C'), (PENT, 'pentagon'), (SQUARE, 'square'), (HEX, 'hexagon')]],
-     cell=560, width=1760)
+       (s('every', 7), 'octahedron build: its bond network', f'{no} pieces · {bo} bonds = the cube'),
+       (s('every', 8), 'cube build: its bond network', '24 pieces · 36 bonds = the truncated octahedron')]],
+     [[(BLUE, 'piece (icosahedron)'), (I_PENT, 'pentagon, its bonds'), (I_HEX, 'hexagon'), (WINDOW, 'window piece'), (BOND, 'bond')],
+      [(SHAPES[0], 'shape A'), (SHAPES[1], 'shape B'), (SHAPES[2], 'shape C'), (C_PENT, 'pentagon, its bonds'), (C_HEX, 'hexagon')],
+      [(YELLOW, 'piece (octahedron)'), (Y_BOND, 'its bonds'), (GREEN, 'piece (cube)'), (G_RING, 'bonds round a square')]],
+     cell=560, width=1740, gap=90)
