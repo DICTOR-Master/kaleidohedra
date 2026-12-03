@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>New ideas, 30 November to 3 December 2026</title>
+<link rel="stylesheet" href="../../paper.css">
+<style>table{font-size:8.3pt;width:100%;border-collapse:collapse} td,th{padding:2px 5px;vertical-align:top;border-bottom:0.3pt solid #ccc;text-align:left}
+th{background:#f3efe4} h2{margin-top:5mm} .done{color:#2f6b2f;font-weight:bold} .wait{color:#8a6a10;font-weight:bold} .open{color:#9a2f2f;font-weight:bold}</style>
+</head><body>
+<img class="logo" src="../../dicto-logo.png" alt="DICTO">
+<h1>New ideas, 30 November to 3 December 2026<br><span style="font-size:0.7em;font-weight:normal">What DICTO proposed, what was done, and what is left</span></h1>
+<div class="meta"><b>DICTO</b> · working overview for DICTO, 3 December 2026 · ideas in DICTO's words where quoted; work with Claude (Anthropic).</div>
+
+<p>Status: <span class="done">done</span> = finished (released, live or proved); <span class="wait">waiting</span> = ready, waiting for DICTO's read, play-test or word; <span class="open">open</span> = not yet done.</p>
+
+<h2>1. The DICTO Heptahedra</h2>
+<table>
+<tr><th>Idea</th><th>What was done</th><th>Status</th><th>Left to do</th></tr>
+<tr><td>Cut three corners of a tetrahedron at a third: the piece fills space; one piece for each Platonic solid</td><td>#126 Version 1 (1 Dec), Version 2 (3 Dec, DOI 10.5281/zenodo.24769694); tiling and shells in Lean; Goldberg (1977, 1978) credited</td><td class="done">done</td><td>next version: the Ogdoecontahedron body figure</td></tr>
+<tr><td>"Carbons and tetrahedra are closely connected"; "make specific sets of heptahedra to model Goldberg polyhedra"</td><td>Theorem 8 of #126 v2: each skin of the dodecahedron and icosahedron builds is a carbon cage built from heptahedra (C60, C240, C540; C20, C80, …); for every Goldberg class a set of heptahedra does the same, chiral classes included (C140, C260, C380); checked exactly and by clipping the real pieces; three Fable checks</td><td class="done">done</td><td>Lean milestones M1–M4 (queued, after the Palomar entry)</td></tr>
+<tr><td>"It seems a kind of permutahedron connection again"</td><td>the octahedron's body is the truncated octahedron (8 half-cubes); the cube build's network has its graph (Figure 10)</td><td class="done">done</td><td>—</td></tr>
+<tr><td>"Any shape built this way becomes a space filler, the OG for instance"</td><td>Ogdoecontahedron in #126 v2 §6: 360 pieces of 3 shapes (240 of 2 with the kites split); exact by symmetry; does not fill space alone (#96)</td><td class="done">done</td><td>OG body figure (next version)</td></tr>
+<tr><td>"The Platonic solids are monotile Aequi"</td><td>the seven triangle-faced Catalan solids each built from one heptahedron (#126 §6)</td><td class="done">done</td><td>—</td></tr>
+<tr><td>T and O "connecting and being able to turn", hexagonality</td><td>#127 draft: the regular heptahedron builds every c/h stacking of diamond (exact, 256 words and long words); partly in Lean</td><td class="wait">waiting</td><td>DICTO's read of #127; Lean composition step; prior-art check of the stacking result</td></tr>
+<tr><td>Heptahedra in a Palomar entry</td><td>entry of the elementary part refused by Palomar's review ("no research interest"); withdrawn</td><td class="done">done</td><td>next entry: #127's every-stacking theorem with #126 Theorem 8</td></tr>
+<tr><td>"Other shapes hiding in alternative arrangements"; "a real source code type object"</td><td>the cube pieces' 48-piece rhombic dodecahedron (exact); search queue started for the octahedron grid</td><td class="open">open</td><td>finish the searches (C and O widened, then T, I, D); exact checks; prior art</td></tr>
+<tr><td>The rhombic dodecahedron's partner, the TRD</td><td>TRD from its own heptahedra: 48 pieces, 3 shapes (numerical)</td><td class="open">open</td><td>exact coordinates; prior art for the two new pieces</td></tr>
+<tr><td>Grow is "very similar to Star Cores"</td><td>difference noted (same-size copies moved vs scaled mirrored cores)</td><td class="open">open</td><td>exact comparison</td></tr>
+<tr><td>Pit filling "reminds me of RD hemis creating irregular hexagon TOs"</td><td>noted</td><td class="open">open</td><td>compare the two regroupings</td></tr>
+<tr><td>Heptahedra "reminiscent of Scutoid-Frusta"; sea urchin; "real" scutoids; pineapple</td><td>first observation (a piece's sections change polygon from centre to hexagon)</td><td class="open">open</td><td>compare with DICTO's Scutoid-Frusta; urchin and pineapple as leads only</td></tr>
+<tr><td>"Expanded spherically … would build domes"</td><td>plan only</td><td class="open">open</td><td>radial projection of the shells; count piece shapes per shell</td></tr>
+<tr><td>Goldberg or Aequus shell round the D and I hulls, joined by Scutoid-Frusta (hollow straws)</td><td>plan only</td><td class="open">open</td><td>main-priority project (Vacuus + Scutoid-Frusta + Aequus)</td></tr>
+<tr><td>Aperiodic monotile in the heptahedra?</td><td>unmodified: impossible (they tile periodically)</td><td class="open">open</td><td>keyed heptahedron forcing icosahedral order</td></tr>
+<tr><td>Heptahedra as a gnomon for 3D graphics</td><td>measured: rule 410 bytes against a 192 KB mesh (840 pieces)</td><td class="open">open</td><td>write up, or app use</td></tr>
+<tr><td>New heptahedra from deltahedra and two-piece shapes</td><td>computed (8 new; 39 convex two-piece shapes)</td><td class="open">open</td><td>exact checks and a home paper</td></tr>
+<tr><td>Skin sequence in OEIS</td><td>not new (body × squares); the dodecahedron totals equal A063497 (carbon onion)</td><td class="wait">waiting</td><td>an A063497 comment, DICTO's text, if wanted</td></tr>
+</table>
+
+<h2>2. Apps</h2>
+<table>
+<tr><th>Idea</th><th>What was done</th><th>Status</th><th>Left to do</th></tr>
+<tr><td>Build with the heptahedra in Polyhedraverse; axis rule; skins</td><td>DICTO Heptahedra family live: bodies, star and pit skins with windows, recipes, rule-only offers, open-kit links</td><td class="done">done</td><td>check whether star after star is offered (logic test stuck at 120)</td></tr>
+<tr><td>Slider: "adjust the heptahedra to one of five points, then expand: a different hull"; morph between; wide zones</td><td>built on a branch: zones D · I · C · T · O, morph bands, Expand = filled skins 0–3; 468 tests pass</td><td class="wait">waiting</td><td>DICTO's play-test (test link); then live on his word</td></tr>
+<tr><td>Euclid's roofs as a dropdown in the Euclid–Kepler–Pacioli world</td><td>built on the same branch: roof height from cube to dodecahedron to rhombic dodecahedron</td><td class="wait">waiting</td><td>DICTO's play-test; live on his word</td></tr>
+</table>
+
+<h2>3. Loops and polygons</h2>
+<table>
+<tr><th>Idea</th><th>What was done</th><th>Status</th><th>Left to do</th></tr>
+<tr><td>Theorem 5 (b) of #102 at length 18 in Lean, light enough for Palomar</td><td>entry 2a70b4e: all three kernels under 16 GB at default workers, also on GitHub's runner; submitted 3 Dec</td><td class="wait">waiting</td><td>Palomar's review</td></tr>
+<tr><td>Length 20 too, in the final entry</td><td>theorem5b_20 proved (standard axioms, negative control); clean build under 16 GB running</td><td class="open">open</td><td>30th theorem into the entry; full check; push on DICTO's word; #125 version with the law at 20</td></tr>
+</table>
+
+<h2>4. Sound and music</h2>
+<table>
+<tr><th>Idea</th><th>What was done</th><th>Status</th><th>Left to do</th></tr>
+<tr><td>The sound of the shapes; music theory and the shapes; "every site hears the same"</td><td>study 2026-12-02-sound-of-heptahedra: tones, silent surfaces, the T piece as four-voice chord space (Callender–Quinn–Tymoczko credited), diamond as one chord, h letters as the augmented triad</td><td class="done">done</td><td>on hold (DICTO); a HexOct chapter "Hearing the stacking" later</td></tr>
+<tr><td>Euclid's roofs and the cube–dodecahedron change; Apollonius' conics</td><td>roofs: an app view (above); conics: no direct link found (lead: plane sections)</td><td class="open">open</td><td>plane-section catalogue if wanted</td></tr>
+</table>
+
+<h2>5. Housekeeping</h2>
+<table>
+<tr><th>Item</th><th>Status</th><th>Left to do</th></tr>
+<tr><td>Collected Works v53 (3 Dec)</td><td class="done">done</td><td>next weekly version with #126 v2</td></tr>
+<tr><td>The DICTO Concordance</td><td class="open">open</td><td>add #124, #125, #126 (and #126 v2)</td></tr>
+<tr><td>Data set "DICTO Solids: Exact Geometry"</td><td class="open">open</td><td>new version with the heptahedra</td></tr>
+</table>
+</body></html>
