@@ -1,0 +1,9 @@
+PROGRESS positive: exit 0, 0 errors; first: -
+PROGRESS below_turned_not_inverse: exit 1, 4 errors; first: negctl/below_turned_not_inverse_twosided.lean:81:31: error: unsolved goals
+PROGRESS below_letter_off_by_one: exit 1, 3 errors; first: negctl/below_letter_off_by_one_twosided.lean:80:21: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+PROGRESS window_letters_shifted: exit 1, 3 errors; first: negctl/window_letters_shifted_twosided.lean:173:14: error: unsolved goals
+PROGRESS window_too_small: exit 1, 1 errors; first: negctl/window_too_small_twosided.lean:388:63: error: omega could not prove the goal:
+PROGRESS across_letters_swapped: exit 1, 1 errors; first: negctl/across_letters_swapped_twosided.lean:569:2: error: Type mismatch
+PROGRESS own_c_side_swapped: exit 1, 1 errors; first: negctl/own_c_side_swapped_twosided.lean:1071:27: error: Application type mismatch: The argument
+PROGRESS prop3_whole_at_c: exit 1, 1 errors; first: negctl/prop3_whole_at_c_twosided.lean:616:98: error: Type mismatch
+FINAL ok

@@ -1,0 +1,75 @@
+PROGRESS 1/5 scaffold
+Build completed successfully (8951 jobs).
+PROGRESS 2/5 build
+'HeptaStacking.free_planes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.free_planes_f3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.free_planes_f4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.no_free_plane_f1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.rot_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.f2_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.sq_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.rot_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.rot_three_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.word_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.piece_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.four_bonds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.hexagons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.letters_across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.letters_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.ten_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.ten_neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop4_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop4_c_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop4_c_own_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop4_c_own_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop4_c_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop3_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop3_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.two_sided_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.two_sided_extends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.window_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.word_tiling2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.four_bonds2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.hexagons2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.corners2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.letters_across2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.letters_inside2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop3_h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop3_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.ten_neighbours2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop4_b2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop4_c_local2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop4_c_own_h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop4_c_own_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaStacking.prop4_c_regular2' depends on axioms: [propext, Classical.choice, Quot.sound]
+PROGRESS 3/5 axioms
+Build completed successfully (8948 jobs).
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 17044 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator exit 0
+PROGRESS 4/5 comparator
+Build completed successfully (8948 jobs).
+error: Challenge and solution theorem statement do not match: 'HeptaStacking.four_bonds'
+negative comparator (L.length = 5) exit 1 (must be nonzero)
+Build completed successfully (8948 jobs).
+error: Challenge and solution theorem statement do not match: 'HeptaStacking.prop4_b'
+negative comparator ((43, 18, 288)) exit 1 (must be nonzero)
+Build completed successfully (8948 jobs).
+error: Challenge and solution theorem statement do not match: 'HeptaStacking.prop3_c'
+negative comparator (faceIn w M t' κ' m ⊆ faceIn w M t true m) exit 1 (must be nonzero)
+Build completed successfully (8948 jobs).
+error: Challenge and solution theorem statement do not match: 'HeptaStacking.letters_across2'
+negative comparator ((w m = false → sq (a - b) = 25 / 3) exit 1 (must be nonzero)
+Build completed successfully (8948 jobs).
+error: Challenge and solution theorem statement do not match: 'HeptaStacking.two_sided_rule'
+negative comparator (G2 w M 0 = Equiv.refl P) exit 1 (must be nonzero)
+PROGRESS 5/5 negative comparator
+ENTRY ok

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Palomar layout for #127 (Proposition 1, Theorem 2, Proposition 3, Proposition 4): scaffold, build, comparator, comparator negative control.
+# Palomar layout for #127 (Proposition 1, Theorem 2, Proposition 3, Proposition 4; one-sided and two-sided words): scaffold, build, comparator, comparator negative control.
 # Runs on the compute host from the study mirror; the entry folder is prepared, NOT submitted and NOT pushed anywhere.
 set -u
 export PATH=$HOME/.elan/bin:$PATH
@@ -43,8 +43,11 @@ negcmp() {  # $1 sed expression, $2 text that must then be in Challenge.lean
   tail -6 negcmp.out; echo "negative comparator ($2) exit $nc (must be nonzero)"; [ $nc -ne 0 ] || ok=0
   cd "$E"; rm -rf "$N"
 }
-negcmp 's/∃ L : List P, L.length = 4 ∧/∃ L : List P, L.length = 5 ∧/' "L.length = 5"
-negcmp 's/(39, 16, 314), (43, 18, 286)]/(39, 16, 314), (43, 18, 288)]/' "(43, 18, 288)"
+negcmp '0,/∃ L : List P, L.length = 4 ∧/s//∃ L : List P, L.length = 5 ∧/' "L.length = 5"
+negcmp '0,/(39, 16, 314), (43, 18, 286)]/s//(39, 16, 314), (43, 18, 288)]/' "(43, 18, 288)"
 negcmp "s/faceIn w M t true m ⊆ faceIn w M t' κ' m) ∧/faceIn w M t' κ' m ⊆ faceIn w M t true m) ∧/" "faceIn w M t' κ' m ⊆ faceIn w M t true m"
+# two-sided words: h and c swapped across a plane; slab 0 instead of slab 1 claimed fixed
+negcmp 's|(w m = true → sq (a - b) = 25 / 3|(w m = false → sq (a - b) = 25 / 3|' "(w m = false → sq (a - b) = 25 / 3"
+negcmp 's|    G2 w M 1 = Equiv.refl P ∧|    G2 w M 0 = Equiv.refl P ∧|' "G2 w M 0 = Equiv.refl P"
 echo "PROGRESS 5/5 negative comparator"
 [ $ok -eq 1 ] && echo "ENTRY ok" || echo "ENTRY FAIL"

@@ -14,3 +14,4 @@ public import DictoStacking.ContactBall
 public import DictoStacking.ContactCount
 public import DictoStacking.FaceShare
 public import DictoStacking.FaceWord
+public import DictoStacking.TwoSided

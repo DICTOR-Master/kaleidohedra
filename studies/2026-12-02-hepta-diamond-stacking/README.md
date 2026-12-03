@@ -215,8 +215,54 @@ holds for these terms (shells n <= 6, closed walks n <= 10); longer terms rest o
   changed Challenges rejected ("statement do not match": five bonds; (43, 18, 288) in prop4_b; at a c plane the partner's face
   inside the triangle in prop3_c). Entry README and formalization.yaml updated (they had still listed Proposition 4 (b), (c) as
   not formalised). Summary: entry_check_p3.out.
-- Still open in Lean: the shares of Proposition 3 as areas (measure); two-sided words (Lean words are one-sided: planes s = 4n,
-  n <= 0, are c); the number sequences (Section 6) beyond distance 2 / length 4.
+- Two-sided words in Lean (4 Dec; jobs lean-twosided, lean-twosided-ctl FINAL ok): TwoSided.lean. A two-sided word is
+  w : ℤ → Bool with axes M : ℤ → P, one letter for every plane s = 4m, m ∈ ℤ (so "every stacking" includes e.g. the
+  bi-infinite Fibonacci word). G2 w M m (slab m, between s = 4(m - 1) and s = 4m): slab 1 stays; gUp n = turns at the h planes
+  1..n (slab n + 1), gDn n = inverse turns at the h planes 0, -1, .., 1 - n (slab 1 - n). G2_succ: across EVERY plane m ∈ ℤ the
+  motion changes by the turn about M m exactly when w m = h (the one-sided gZ_succ rule, now on all of ℤ). G2_extends: a
+  two-sided word c at every plane m <= 0 has exactly the one-sided motions (the definitions agree). word_tiling2 (Theorem 2 (a)):
+  cover, disjoint open pieces, rigid motions, for every two-sided word and any axes (from the general slab theorem).
+  The window lemma (window, window_copy): for every K and every slab m >= 1 - K, G2 w M m p = Psi (gZ (uK w K) (MK M K) (m + K)
+  (p + vK K)), where uK w K n = w (n - K) (the one-sided word read from plane -K on), vK K = (0, -2K, -2K) (the lattice vector
+  VK K, s = 4K: the plane shift (0, 12, 12) of Reduction, K times, in unscaled coordinates), MK M K n = M (n - K) + vK K, and
+  Psi y = G2 w M (1 - K) (y - vK K), a motion keeping squared distances and lowering s by 4K. So everything above the plane
+  s = -4K of the two-sided tiling (not only a finite window) is ONE rigid copy of the part above s = 0 of the one-sided tiling
+  of uK w K: piece by piece (pieceSet2 t = Psi '' pieceSet (t + VK K), faceIn2 likewise with plane m -> m + K), letter by
+  letter (letter (uK w K) (m + K) = w m for m >= 1 - K), axes crossing bonds when those of w are (axesOK_K). Proof: induction
+  over the slabs from 1 - K, the same rule at every plane on both sides, and turn (M + v) (p + v) = turn M p + v.
+  Transfer: each one-sided statement is read in the window K = Kof j = max(0, 5 - j) around the layer j it speaks of (slabs
+  >= j - 4 inside, plane j read at j + K >= 5). Bonded cores, shared corners, touching pieces lie within one layer of each
+  other (sdist, offS_bound, pieceSet slabs), so every object a statement quantifies over is inside the window, and Psi keeps
+  squared distances, dot products (facingR_map), contacts (touches_Psi) and images of sets. Proved for every two-sided word with
+  crossing-bond axes (axesOK2): Theorem 2 (b), (c): four_bonds2, hexagons2, corners2, letters_across2, letters_inside2;
+  Proposition 3: prop3_h2, prop3_c2; Proposition 4: ten_neighbours2, prop4_b2, prop4_c_local2, prop4_c_own_h2, prop4_c_own_c2,
+  prop4_c_regular2 (the letters are now w at the planes j - 2 .. j + 1, no "planes <= 0 are c"). For Proposition 4 the contact
+  network contactGraph2 is a new graph; good_nbrs2 (the model neighbours of a piece of layers j - 1 .. j + 1, read in the
+  window of x: Rm2 x q = Psi (Rm (shP x) q)), coreP_inj2, piece_layer2, then prop4_counts2 is the one-sided proof word for word.
+  Axioms (axioms_twosided.out, 16 theorems): propext, Classical.choice, Quot.sound; no sorry, no native_decide. Module built in
+  10 s; full library build ok.
+  Negative controls (negctl_twosided.py / .out; all seven fail, the unchanged copy compiles): layers below turned forward
+  instead of back; the letter below read one plane off; the window's letters shifted by one; a window too small
+  (Kof j = max(0, 1 - j)); h and c swapped across a plane; the far plane's side swapped in prop4_c_own_c2; whole triangles
+  claimed at a c plane (prop3_h2 with w m = c).
+- Palomar layout with two-sided words (4 Dec; job hepta127-twosided FINAL ok; prepared on the compute host, NOT submitted,
+  nothing pushed): TwoSided vendored byte-identical (the entry's 15 modules checked byte-equal to those of the library build). Challenge defines gUp, gDn,
+  G2, ptw2, cores2, verts2, axesOK2, pieceSet2, faceIn2, contactGraph2, counts2 and the window's uK, VK, vK, MK, Psi, and states
+  17 new theorems: two_sided_rule (slab 1 fixed; the turn exactly at h across every plane m ∈ ℤ), two_sided_extends,
+  window_copy, word_tiling2, four_bonds2, hexagons2, corners2, letters_across2, letters_inside2, prop3_h2, prop3_c2,
+  ten_neighbours2, prop4_b2, prop4_c_local2, prop4_c_own_h2, prop4_c_own_c2, prop4_c_regular2. Solution bridges: gUp_eq,
+  gDn_eq (as gw_eq), G2_eq, ptw2_eq, cores2_eq, verts2_eq, pieceSet2_eq, faceIn2_eq, contactGraph2_eq, counts2_eq, Psi_eq.
+  42 theorems, each with axioms propext, Classical.choice, Quot.sound; comparator accepted by the con-ron (17044 declarations),
+  NanoDa and Lean kernels; five changed Challenges rejected ("statement do not match": five bonds; (43, 18, 288) in prop4_b;
+  the c partner face reversed in prop3_c; h and c swapped in letters_across2; slab 0 instead of slab 1 claimed fixed in
+  two_sided_rule). entry_check.sh: the two older sed controls now change only the first (one-sided) occurrence, since the
+  two-sided statements repeat those lines. Entry README (two-sided section, table rows, proof account, controls) and
+  formalization.yaml (description, scope, fidelity (1): two-sided words now formalised, alignment row, review notes) updated.
+  Summary: entry_check_twosided.out. Library: TwoSided.lean copied to the master library (lib/DictoStacking, not committed; its
+  root file lists modules only up to ContactWalk plus TwoSided, which imports the rest).
+- Still open in Lean: the shares of Proposition 3 as areas (measure); the number sequences (Section 6) beyond distance 2 /
+  length 4; ten_contacts (Proposition 4 (a) as an explicit list of ten cores) for two-sided words (ten_neighbours2 states (a) as
+  a graph count).
 - Naming to fix at the next Lean touch (not changed now): Stacking.lean's docstring calls H0 "the regular DICTO Heptahedron";
   per the 2 Dec correction it is the regular (Conway-Torquato) heptahedron. The entry's Challenge/Solution already say so.
 
