@@ -51,8 +51,8 @@ gp = ['C60 = GP(1,1)', 'C240 = GP(2,2)', 'C540 = GP(3,3)']
 sk = []
 for d in (0, 1, 2):
     n, nu, nw, nb, nh = A[d]
-    sk.append((s('skinsD', d), f'skin {d} — corresponds to C{A[d][0]}', f'{nu} pieces' + (f' + {nw} window pieces' if nw else '') + f' · {nb} bonds'))
-cl = [(s('skinsD', 3 + d), gp[d], f'{A[d][0]} corners, one for each heptahedron · 12 pentagons · {A[d][4]} hexagons') for d in (0, 1, 2)]
+    sk.append((s('skinsD', d), f'skin {d} — corresponds to C{A[d][0]}', f'{n} heptahedra' + (f' ({nu} + {nw} window)' if nw else '') + f' · {nb} bonds'))
+cl = [(s('skinsD', 3 + d), gp[d], f'{A[d][0]} corners · {A[d][3]} edges · 12 pentagons · {A[d][4]} hexagons') for d in (0, 1, 2)]
 card('goldberg-skins.png', 'Skins of the dodecahedron build have the networks of Goldberg cages',
      'Top: each skin, pieces shrunk about their centres, a bond through every pentagon contact · bottom: its Goldberg polyhedron, same orientation and scale',
      [sk, cl],
@@ -67,14 +67,14 @@ TAUPE, SAGE, ROSEG = hexrgb('#8f7f6e'), hexrgb('#6f8c82'), hexrgb('#a38c8c')
 assert (hd20, hd, hd31, hd32) == ([2, 0, 0], [2, 1, 0], [3, 2, 0], [3, 4, 0])   # [mirror plane, handed, mirror images in the set]
 def chiral(i0, h, k, n, nb, shp, nh, hd):
     assert all(x == shp[1] for x in shp[1:])                               # 20 + m x 60 written short
-    return [(s('every', i0), f'the ({h},{k}) set: {n} heptahedra', f'{len(shp)} shapes: ' + (' + '.join(map(str, shp)) if len(shp) <= 3 else f'{shp[0]} + {len(shp) - 1} × {shp[1]}') + f'\n{hd[0]} with a mirror plane, {hd[1]} handed'),
-            (s('every', i0 + 1), f'body — corresponds to C{n}', f'{n} pieces · {nb} bonds'),
-            (s('every', i0 + 2), f'C{n} = GP({h},{k})', f'{n} corners, one for each heptahedron\n12 pentagons · {nh} hexagons')]
+    return [(s('every', i0), f'the ({h},{k}) set: {n} heptahedra', f'{n} heptahedra · {len(shp)} shapes: ' + (' + '.join(map(str, shp)) if len(shp) <= 3 else f'{shp[0]} + {len(shp) - 1} × {shp[1]}') + f'\n{hd[0]} with a mirror plane, {hd[1]} handed'),
+            (s('every', i0 + 1), f'body — corresponds to C{n}', f'{n} heptahedra · {nb} bonds'),
+            (s('every', i0 + 2), f'C{n} = GP({h},{k})', f'{n} corners · {nb} edges\n12 pentagons · {nh} hexagons')]
 card('goldberg-every-cage.png', 'Sets of heptahedra with the networks of Goldberg cages: classes (2, 0) and (2, 1)',
      'One colour per set · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
-     [[(s('every', 0), f'the (2,0) set: {n20} heptahedra', f'{len(sh20)} shapes: ' + ' + '.join(map(str, sh20))),
-       (s('every', 1), f'body — corresponds to C{n20}', f'{n20} pieces · {b20} bonds'),
-       (s('every', 2), 'C80 = GP(2,0)', f'{n20} corners, one for each heptahedron\n12 pentagons · {h20} hexagons')],
+     [[(s('every', 0), f'the (2,0) set: {n20} heptahedra', f'{n20} heptahedra · {len(sh20)} shapes: ' + ' + '.join(map(str, sh20))),
+       (s('every', 1), f'body — corresponds to C{n20}', f'{n20} heptahedra · {b20} bonds'),
+       (s('every', 2), 'C80 = GP(2,0)', f'{n20} corners · {b20} edges\n12 pentagons · {h20} hexagons')],
       chiral(3, 2, 1, nc, bc, sh, hc, hd)],
      [[(ROSEG, 'piece, (2,0) set'), (SLATE, 'piece, (2,1) set'), (BOND, 'bond')],
       [(HEXGREY, 'hexagon; the 12 pentagons in the colour of their row')]],

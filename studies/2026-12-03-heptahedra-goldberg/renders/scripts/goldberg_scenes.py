@@ -146,6 +146,7 @@ def cage_part(B, pts, M, col, rad, F5):
         for a, b in zip(f[1:-1], f[2:]): tris.append([int(f[0]), int(a), int(b)]); cols.append(c)
         for x, y in zip(f, f[1:] + f[:1]): E.add((min(x, y), max(x, y)))
     assert len(Vx) == len(B['P'])                                         # N corners = N heptahedra (DICTO 3 Dec: make the equality visible)
+    assert len(E) == B['G'].number_of_edges()                            # B edges = B bonds: the panel numbers match (heptahedra = corners, bonds = edges)
     dots = {'v': np.round(Vx * 1.002, 6).tolist(), 't': [], 'c': [], 'a': 1.0, 'tubes': [], 'rad': rad * 4.0, 'balls': [[i, col] for i in range(len(Vx))]}
     return [{'v': np.round(Vx, 6).tolist(), 't': tris, 'c': cols, 'a': 1.0, 'tubes': [[int(x), int(y), EDGE, None] for x, y in sorted(E)], 'rad': rad, 'balls': []}, dots], cnt, r
 
