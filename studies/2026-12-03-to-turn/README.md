@@ -43,5 +43,8 @@ Rotatable render: data/stars.json (export_stars.py). All checks exact unless mar
 - SONAR (numerical, 1° grid; figures/star-sonar.png): one echo per ray; echoes from 0.2048 (deepest dent, a tetrahedron centre / 3
   = 0.2041) to 1/3 (tips). The lower hemispheres of c and h echo identically (control); the upper hemispheres differ by up to 0.082:
   the same echo pattern turned 60°. The echo map's own spectrum: c first heard at degree 4, h already at degree 3 (numerical).
-- TILING ALONE (star_tile.py, exact SAT, running): controls ok (RD lattice tiling found at N = 1; cuboctahedron none); c star N = 1:
-  no lattice tiling among the 2245 of 4550 period lattices reached in the pilot; fast exact N = 1 test added.
+- TILING ALONE (star_tile.py, exact; job star-tile): scope = copies in the 2 orientations of the hexagonal frame's symmetries,
+  translations in the module of the star's vertices, every period lattice by Hermite normal form. Controls: RD lattice tiling found
+  at N = 1 (positive); cuboctahedron none at N = 1 (217 lattices) and N = 2 (1085 lattices) (negative).
+  N = 1 (one copy per period, all 4550 period lattices, complete): NO lattice tiling, for the c star and for the h star.
+  N = 2: running (3 h cap).
