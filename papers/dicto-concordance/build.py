@@ -6,7 +6,7 @@ import json, html, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(HERE, 'concordance.json')))
 P, ST = D['papers'], {s['id']: s for s in D['strands']}
-MON = {'09': 'September', '10': 'October', '11': 'November'}
+MON = {'09': 'September', '10': 'October', '11': 'November', '12': 'December'}
 e = html.escape
 
 
@@ -143,8 +143,14 @@ w('</ol>')
 w('<h3>1.3 Open points left by the papers</h3>')
 w(f'<p>{e(G["open_count"])} Version 2.3 adds the open points of #104, #105 and #108 and brings the status of #43, #47 and #61 up to date.</p><table class="big"><thead><tr><th>Paper</th><th>Open point</th><th>Status</th></tr></thead><tbody>')
 seen = set()
+def legs(x):
+    """The three legs of the tool (map, source, engine) on rows that carry them; a missing leg is shown as missing."""
+    if 'map' not in x:
+        return ''
+    return (f' <i>Legs:</i> map {e(x["map"])}; source {e(x["source"]) if x.get("source") else "none yet (to fetch)"}; '
+            f'engine {e(x["engine"]) if x.get("engine") else "none yet"}.')
 for x in G['loose']:
-    w(f'<tr><td>{e(x["src"])}</td><td>{e(fm(x["what"], seen, "1.3"))}</td><td>{e(fm(x["status"], seen, "1.3"))}</td></tr>')
+    w(f'<tr><td>{e(x["src"])}</td><td>{e(fm(x["what"], seen, "1.3"))}</td><td>{e(fm(x["status"], seen, "1.3"))}{legs(x)}</td></tr>')
 w('</tbody></table>')
 w('<h3>1.4 Weak joins</h3><ul class="th">' + ''.join(f'<li>{e(x)}</li>' for x in G['weak']) + '</ul>')
 w('<h3>1.5 From elsewhere: what other fields hold</h3>')

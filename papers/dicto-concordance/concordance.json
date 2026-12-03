@@ -1,5 +1,6 @@
 {
  "status": [
+  "Version 2.5 in detail (3 December 2026): the gap statuses of the checked study 2026-12-03-concordance-gaps (closed, closed in part with what remains, closable now with the method); #124–#126 enter the list and #117–#126 their threads; new names, two concepts, ten new gaps with their three legs, and the waiting rows of the 21 November closures and of the #127 draft.",
   "Version 2.4 in detail (21 November 2026): #109, #110, #115 and #116, which stood in no thread, enter the threads their own abstracts name; a new section 2.13 gives, for every paper, the books of The Five Orders of Space that cite it (survey of 21 November 2026), and lists the papers awaiting a home; the newer Zenodo versions of 20 November are recorded; the ring column of the books names each ring by its solid.",
   "Version 2.3 in detail (15 November 2026): #104–#108, Kyushindo Cores Version 3 and #47 Version 3 enter their threads, Names, the Almanac, the open points and the test table; Part 1 has one more kind of gap, a crossing nobody has computed; running “DICTO's idea / observation” wording is removed, and names keep DICTO at their first mention. Descriptions in Names marked † rest on the entry's own notes and are still to be checked against their papers.",
   "Version 2.2 adds the papers #97–#103 to the list and to their threads, and an eleventh thread, Mandalas and yantras, opened by #103; it removes stale \"draft\" marks (#90 and #91 are published; the book corrections name the published versions; the waiting list names #98, #47 v3 and HexOct v8–11 as published), names the I−D nest pieces Sheriffs and Lone-stars, and adds DICTO's names for the unifying framework, the DICTO Hopscotch (Antipol, hop, step, jump, turn, emergence, dissolution).",
@@ -13,8 +14,8 @@
   "Part 5B: every outside find was checked against its abstract or a reliable record (column “checked”); none is yet read in full, all stand “to read”. Unrefereed preprints found by the search are left out. Library copies: only Hermann is held so far."
  ],
  "title": "The DICTO Concordance",
- "date": "2026-11-21",
- "version": "version 2.4",
+ "date": "2026-12-03",
+ "version": "Version 2.5",
  "papers": {
   "1": {
    "title": "DICTO skewed rhombic dodecahedron",
@@ -880,11 +881,13 @@
    "title": "Icosahedral Cores in Golden Rhombohedra: Scutoid-Frusta Cells for the Ammann–Kramer–Neri Tiling",
    "doi": "24491405",
    "date": "2026-11-25",
-   "version": 1,
+   "version": 2,
    "notes": [
     "Published 2026-11-25 (Version 1, 10.5281/zenodo.24491405; folder papers/2026-11-22-amber-ammann).",
-    "Results: Set one icosahedral core at the centre of every cell of the never-repeating three-dimensional Penrose tiling by two golden rhombohedra, all the same size and the same way up: the resin between core and cell can be cut entirely into Scutoid-Frusta, 72 pieces per cell in 8 kinds, and no kind occurs in both cells, so the cells can be read back from the pieces."
-   ]
+    "Results: Set one icosahedral core at the centre of every cell of the never-repeating three-dimensional Penrose tiling by two golden rhombohedra, all the same size and the same way up: the resin between core and cell can be cut entirely into Scutoid-Frusta, 72 pieces per cell in 8 kinds, and no kind occurs in both cells, so the cells can be read back from the pieces.",
+    "Version 2 published 25 Nov 2026 (10.5281/zenodo.24518743): corrections to Theorem 3's loop counts, Theorem 1 (b), the abstract's scope on symmetry and the figures; added sources, the exact check of rotations and mirrors, and a Lean check of the seam certificate."
+   ],
+   "doi_v2": "24518743"
   },
   "119": {
    "title": "Cancelling Packets That Cannot Fill Space, in Lean",
@@ -953,11 +956,50 @@
   "123": {
    "title": "Building Out the Centre of the Vacuus: a Family of Excavated Polyhedra and Its Special Sizes",
    "doi": "24587124",
-   "date": "2026-11-27",
-   "version": 1,
+   "date": "2026-11-28",
+   "version": 3,
    "notes": [
     "Published 2026-11-27 (Version 1, 10.5281/zenodo.24587125; folder papers/2026-11-26-vacuus-solids). DICTO 'Vacuus-Solids read ok' 27 Nov.",
-    "Results: the Vacuus-Solid family (core = polar scaled by t); eleven special sizes (exact); walls in Q's planes, real cores only for the two classics (exact); polar-core census; Section 8: Platonic Vacuus-Solids are Schlegel diagrams of the 16-cell, octacube, ikadoe (exact, Klitzing credited)."
+    "Results: the Vacuus-Solid family (core = polar scaled by t); eleven special sizes (exact); walls in Q's planes, real cores only for the two classics (exact); polar-core census; Section 8: Platonic Vacuus-Solids are Schlegel diagrams of the 16-cell, octacube, ikadoe (exact, Klitzing credited).",
+    "Version 2 published 28 Nov 2026 (10.5281/zenodo.24603086): Figure 3 (the five Platonic Vacuus-Solids and their 4D cells), the stella octangula, two end views. Version 3, 28 Nov 2026 (10.5281/zenodo.24619092): Figure 2 in two parts with larger panels."
+   ]
+  },
+  "124": {
+   "title": "From a Fullerene to a Fair Die: DICTO's Hollow-Straw Transformation of C116 into Minana #377",
+   "doi": "24603133",
+   "doi_v1": "24603134",
+   "date": "2026-11-28",
+   "date_first": true,
+   "version": 1,
+   "notes": [
+    "Published 28 Nov 2026 (Version 1, 10.5281/zenodo.24603134; folder papers/2026-11-27-c116-minana; studies 2026-11-24-aequi-vacuus-scutoids, 2026-11-27-hollow-straw-criterion). App: kaleidohedra.dictospheres.com/hollow-straw/.",
+    "Results: every face plane of the fullerene C116 moves straight into the plane of its partner face of the fair die Minana #377; the solid grows through one layer of Scutoid-Frusta, nested throughout, with exactly 18 neighbour swaps (6 + 12), certified exactly in Q(√5); lemma: the layer is nested exactly when every intermediate solid lies inside the die; further pairs numerical."
+   ]
+  },
+  "125": {
+   "title": "Loops and Polygons on Close-Packed Stackings: What Is Known, What Is Machine-Checked in Lean, and What Is Open",
+   "doi": "24628032",
+   "doi_v1": "24628033",
+   "doi_v2": "24650819",
+   "date": "2026-11-30",
+   "version": 2,
+   "notes": [
+    "Published 28 Nov 2026 (Version 1, 10.5281/zenodo.24628033; folder papers/2026-11-28-loop-equality-lean; Lean package github.com/DICTOR-Master/loop-equality-lean, commit 63222b2; studies 2026-11-14-lean-loop-equality, 2026-11-15-polygon-bijection). App: kaleidohedra.dictospheres.com/?open=stackings:4H.",
+    "Results: Lean 4 / Mathlib proofs of Corollary A of #102 (polygons crossing each bilayer at most twice are equally many at every site of every stacking), of the flip formula (Theorem B of #102 in counting form) and of Theorem 5 (a) of #102 (up to length 17 every site of every stacking has as many polygons of each length as diamond); a Palomar entry checked by three kernels (28 compared theorems).",
+    "Version 2, 30 Nov 2026 (10.5281/zenodo.24650819; Lean commit fbd82e8): Theorem 5 (b) of #102 at length 18 machine-checked (29 compared theorems)."
+   ]
+  },
+  "126": {
+   "title": "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space",
+   "doi": "24698637",
+   "doi_v1": "24698638",
+   "doi_v2": "24769694",
+   "date": "2026-12-03",
+   "version": 2,
+   "notes": [
+    "Published 1 Dec 2026 (Version 1, 10.5281/zenodo.24698638; folder papers/2026-11-30-dicto-heptahedra; study 2026-11-30-heptahedron-spacefiller, Lean modules Regular, Halves, Corollary, Shells). App: polyhedraverse.dictospheres.com/?open=kit:hepta.D_body.",
+    "Results: any tetrahedron cut at three corners a third of the way along its edges, the fourth kept, fills space (Corollary 2; the regular case is Conway and Torquato 2006, credited); the DICTO Heptahedra of the Platonic, seven triangle-faced Catalan and eleven non-snub Archimedean solids build a body round each centre and grow in shells whose windows the same pieces fill, each filled shell a square number of bodies (Theorem 7); Lean for Theorem 1, Proposition 3, Corollary 2 and Theorem 7's tiling and cone parts; Propositions 4–6 and 9; the Cleo-Icos heptahedron as half the prolate golden rhombohedron, so every 3D Penrose tiling is a non-periodic tiling by two heptahedra; 39 distinct pieces.",
+    "Version 2, 3 Dec 2026 (10.5281/zenodo.24769694; study 2026-12-03-heptahedra-goldberg): Theorem 8, the skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one heptahedron for each atom of a Goldberg polyhedron (C60, C240, C540, …; C20, C80, …) and one pentagon contact for each bond, and for every class (h, k), chiral classes included, a set of heptahedra does the same."
    ]
   }
  },
@@ -1261,6 +1303,22 @@
     {
      "n": "115",
      "adds": "GET A and GET B, the rhombic triacontahedron less four oblate golden rhombohedra at four three-face corners, fill space by translation face to face with every one of six zones of exactly 10 faces, answering Grünbaum's question at k = 10 (Theorem 1); not congruent, same lattice, volume 20 + 32φ (Theorem 2)."
+    },
+    {
+     "n": "117",
+     "adds": "a screen of 47 centre pyramids against 80 pieces finds 97 exact cancellations of Dehn packets; the Fullerene Star (truncated icosahedron with dodecahedron pyramids) fills space in a resin cell."
+    },
+    {
+     "n": "119",
+     "adds": "the two icosahedral packet cancellations of #117 that cannot fill space, with or without helpers, proved in Lean 4."
+    },
+    {
+     "n": "122",
+     "adds": "in Lean 4: no tiling of space by regular tetrahedra, octahedra, dodecahedra or icosahedra alone, at any sizes; with rational-angle helpers no tile is a dodecahedron or an icosahedron (Aristotle's error)."
+    },
+    {
+     "n": "126",
+     "adds": "every tetrahedron cut at three corners by a third fills space; one family of pieces, the DICTO Heptahedra, for each Platonic, Catalan and Archimedean solid, growing in shells whose windows the same pieces fill (Lean)."
     }
    ],
    "links": [
@@ -1415,6 +1473,10 @@
     {
      "n": "104",
      "adds": "the Swap Rule of #61 proved (exact, computer-assisted) for every layer spacing s in [1/8, 1/4] in the six stackings that hold all sixteen four-layer contexts (Theorem 3); its walls are rosette exchanges, and the λ-stack of the power diagrams is a 4D cell complex (the 4D scutoids)."
+    },
+    {
+     "n": "125",
+     "adds": "Corollary A, the flip formula and Theorem 5 (a) and (b) of #102 machine-checked in Lean 4: up to length 18 the polygon counts at every site of every stacking follow the laws of #102."
     }
    ],
    "links": [
@@ -1500,6 +1562,26 @@
     {
      "n": "110",
      "adds": "a shape is hidden in a host when every central plate of its Vacuus is a wall of the host, a mirror or a cross wall; three face lemmas and an index law (heart, inherited heart, non-heart) carry the Vacuus of #87 and #105 to the 600-cell and the 120-cell."
+    },
+    {
+     "n": "120",
+     "adds": "DICTO's Vacuus (planes through the centre and each edge) and Resonus (planes through the centre parallel to each face), both read off the polar solid; which solids' planes coincide and which lie in their mirrors."
+    },
+    {
+     "n": "121",
+     "adds": "Alexandrov's theorem on prescribed curvature in Lean 4: a set of face directions makes a fair die exactly when Alexandrov's condition holds, unique up to size; the fair dice of #112 as its corollary."
+    },
+    {
+     "n": "123",
+     "adds": "the Vacuus-Solids, the Vacuus built out by a core (the polar scaled by t): eleven special sizes, exact; the Platonic members are Schlegel diagrams of the 16-cell, the octacube and the ikadoe (Klitzing credited)."
+    },
+    {
+     "n": "124",
+     "adds": "a fair die (Aequus Minana #377) reached from a fullerene by moving each face plane into its partner."
+    },
+    {
+     "n": "126",
+     "adds": "centre tetrahedra cut at three corners by a third (the icosahedron's from the Cleo-Icos) fill space and build a body round each solid's centre."
     }
    ],
    "links": [
@@ -1706,8 +1788,16 @@
      "adds": "the counting law: swaps per birth = <F>/2 - 3 in every direction for convex cells."
     },
     {
-     "n": "117 (proposed)",
-     "adds": "scutoids as exact flat-faced stand-ins: the Fullerene-Amber and Rollerball-Amber Cells fill space, the resin cut into true scutoids at the icosahedral-to-cubic handover."
+     "n": "117",
+     "adds": "a solid's Dehn packet and the pieces that must cancel it: the Fullerene Star fills space in the Fullerene-Amber Cell, its resin cut into scutoid pieces (Scutoid-Frusta from #118 on)."
+    },
+    {
+     "n": "118",
+     "adds": "an icosahedral core in every cell of the Ammann–Kramer–Neri tiling: the resin cut into Scutoid-Frusta, 72 pieces per cell in 8 kinds, no kind in both cells, so the cells can be read back from the pieces."
+    },
+    {
+     "n": "124",
+     "adds": "DICTO's Hollow-Straw transformation: the fullerene C116 grows into the fair die Minana #377 through one layer of Scutoid-Frusta, with exactly 18 neighbour swaps (exact)."
     }
    ]
   }
@@ -1873,7 +1963,8 @@
    "by": "DICTO",
    "first": "#29",
    "aka": "Oktaktis (as the OTT’s octahedral ray, #43); the icosahedron’s face pyramid (classical shape)",
-   "desc": "the face pyramid of the regular icosahedron with apex at its centre (Mackay's unit tetrahedron)"
+   "desc": "the face pyramid of the regular icosahedron with apex at its centre (Mackay's unit tetrahedron)",
+   "note": "#126: cut at three corners by a third it gives the Cleo-Icos heptahedron, the icosahedron's DICTO Heptahedron, half the prolate golden rhombohedron (credit line of #126 names Cleo-Icos as DICTO's)"
   },
   {
    "name": "Crown Jewel",
@@ -3559,7 +3650,7 @@
   {
    "name": "Fullerene Star",
    "by": "DICTO",
-   "first": "#117 (proposed)",
+   "first": "#117",
    "date": "2026-11-21",
    "aka": "C1 (working name)",
    "desc": "the truncated icosahedron with a regular dodecahedron centre pyramid on each of its 12 pentagons (equal edges): Dehn packet exactly zero; fills space with stand-ins (the resin solution) and with true scutoids (the combined method)"
@@ -3567,7 +3658,7 @@
   {
    "name": "Fullerene-Amber Cell",
    "by": "DICTO",
-   "first": "#117 (proposed)",
+   "first": "#117",
    "date": "2026-11-21",
    "aka": "the full cell of the resin solution; \"the amber cell\" in running text after first use; briefly named Amber Star on 21 Nov, replaced the same day",
    "desc": "the Fullerene Star set in its resin pieces inside a space-filling mould (Kelvin's truncated octahedron in the bcc lattice, the cube, or the rhombic dodecahedron): a new space-filling cell; its resin pieces can be true scutoids"
@@ -3575,7 +3666,7 @@
   {
    "name": "Rollerball",
    "by": "DICTO",
-   "first": "#117 (proposed)",
+   "first": "#117",
    "date": "2026-11-21",
    "aka": "C2 (working name)",
    "desc": "the truncated dodecahedron with a regular icosahedron centre pyramid on each of its 20 triangles (pyramid side edges = the icosahedron circumradius): Dehn packet exactly zero; fills space in amber with all 72 resin pieces true scutoids (combined method)"
@@ -3583,7 +3674,7 @@
   {
    "name": "Rollerball-Amber Cell",
    "by": "DICTO",
-   "first": "#117 (proposed)",
+   "first": "#117",
    "date": "2026-11-21",
    "aka": "the full resin cell of the Rollerball; 'the amber cell' in running text after first use",
    "desc": "the Rollerball set in its resin pieces inside a space-filling mould (cube, Kelvin's truncated octahedron or rhombic dodecahedron; tightest: the rhombic dodecahedron): a new space-filling cell; with DICTO's combined method all 72 resin pieces are true scutoids"
@@ -3591,10 +3682,11 @@
   {
    "name": "Resonus",
    "by": "DICTO",
-   "first": "The Vacuus and the Resonus (draft, papers/2026-11-24-vacuus-resonus)",
+   "first": "#120",
    "date": "2026-11-24",
    "aka": "plural Resoni; Latin resonus, \"resounding, echoing\"; called \"face-parallel planes\" or \"face plates\" in earlier studies",
-   "desc": "the set of planes (hyperplanes in 4D and up) through the centre O of a convex polytope, one parallel to each face (facet), parallel faces sharing one; the sibling of the Vacuus: through the polar, Resonus planes are at right angles to the polar's corner rays, Vacuus plates to its edges (study 2026-11-24-resonus)"
+   "desc": "the set of planes (hyperplanes in 4D and up) through the centre O of a convex polytope, one parallel to each face (facet), parallel faces sharing one; the sibling of the Vacuus: through the polar, Resonus planes are at right angles to the polar's corner rays, Vacuus plates to its edges (study 2026-11-24-resonus)",
+   "note": "first named in the draft of The Vacuus and the Resonus, published as #120 (25 Nov 2026)"
   },
   {
    "name": "Tacitus",
@@ -3602,7 +3694,8 @@
    "first": "study 2026-11-25-tacitus",
    "date": "2026-11-25",
    "aka": "Latin tacitus, \"silent\"; the fourth of Vacuus (empty), Resonus (echoing), Aequus (equal)",
-   "desc": "harmonic silence: a polyhedron is Tacitus in degree k when its face directions make every spherical harmonic of degree k average to zero (a spherical design); working definition, exact form and weighting open for DICTO before public use"
+   "desc": "harmonic silence: a polyhedron is Tacitus in degree k when its face directions make every spherical harmonic of degree k average to zero (a spherical design); working definition, exact form and weighting open for DICTO before public use",
+   "note": "first used in a paper in #123 (Section 10: the eleven special solids show no silence beyond their symmetry)"
   },
   {
    "name": "Scutoid-Frusta",
@@ -3610,7 +3703,8 @@
    "first": "The Scutoid-Frusta paper (papers/2026-11-24-scutoid-frusta)",
    "date": "2026-11-24",
    "aka": "singular Scutoid-Frustum; hyphenated (DICTO 24 Nov); tiers Scutoid-Frusta and convex Scutoid-Frusta; never bare \"scutoids\"",
-   "desc": "DICTO's geometric formalisation of the pieces between prism and frustum (not the biological scutoids of Gómez-Gálvez et al. 2018, whom we credit); first in his work as the RVCMG adapter pieces of Polyhedraverse, 15 September 2026 (degenerate Scutoid-Frusta, study 2026-11-24-rvcmg-scutoid-frusta)"
+   "desc": "DICTO's geometric formalisation of the pieces between prism and frustum (not the biological scutoids of Gómez-Gálvez et al. 2018, whom we credit); first in his work as the RVCMG adapter pieces of Polyhedraverse, 15 September 2026 (degenerate Scutoid-Frusta, study 2026-11-24-rvcmg-scutoid-frusta)",
+   "note": "first in a released paper in the title of #118 (25 Nov 2026); also #124; the Scutoid-Frusta paper itself is not yet released"
   },
   {
    "name": "Aequi catalogue Nos. 1233–10725",
@@ -3619,6 +3713,39 @@
    "date": "2026-11-24",
    "aka": "shown as \"Name (No.N)\", the name read from the number (first goroawase reading of each digit)",
    "desc": "No.1233 Inimisa (TO-24), No.1234 Inimiyo (TCO-48), No.1235 Inimigo (TID-120) reserved for the face-transitive permutahedron duals; Nos. 1236–10725 the 9 490 new certified Aequi"
+  },
+  {
+   "name": "DICTO Heptahedra (singular DICTO Heptahedron)",
+   "by": "DICTO",
+   "first": "#126",
+   "date": "2026-11-30",
+   "desc": "the pieces cut from a solid's centre tetrahedra by removing three corners a third of the way along the edges, the centre corner kept: heptahedra (3 triangles, 3 pentagons, 1 hexagon) that fill space, one family for each Platonic, triangle-faced Catalan and non-snub Archimedean solid",
+   "note": "five for the Platonic solids, in D·I·C·T·O order; the regular-tetrahedron piece is Conway and Torquato's (2006), credited at first use"
+  },
+  {
+   "name": "Vacuus-Solids (singular Vacuus-Solid)",
+   "by": "DICTO",
+   "first": "#123",
+   "date": "2026-11-26",
+   "aka": "member written Vacuus-Solid (solid, t); hyphenated (DICTO 26 Nov), not the DICTO Vacuus Solids of #87",
+   "desc": "the family made by building out the core of a Vacuus: the core is the polar scaled by t, the plates become pit walls; t = 0 is the Vacuus, t = 1 the solid",
+   "note": "classical members keep their names with credit: excavated dodecahedron (Wenninger 28), great dodecahedron (Poinsot)"
+  },
+  {
+   "name": "Vacuus-Polaris (plural Vacuus-Polares)",
+   "by": "DICTO",
+   "first": "#123",
+   "date": "2026-11-26",
+   "aka": "member written Vacuus-Polaris (solid, t); mentioned in #120 Version 2",
+   "desc": "the polar reciprocal of a Vacuus-Solid"
+  },
+  {
+   "name": "Sphericus",
+   "by": "DICTO",
+   "first": "study 2026-11-25-plate-harmony",
+   "date": "2026-11-25",
+   "desc": "the network of great circles (and small circles) that a set of central plates cuts on a sphere, and how its circles cross; working definition, exact form open for DICTO before public use",
+   "note": "not yet in a paper"
   }
  ],
  "concepts": [
@@ -4470,6 +4597,34 @@
     "queens"
    ],
    "by": "the formula is Frobenius's; the name twisted silence: DICTO (#109)"
+  },
+  {
+   "id": "dehn-packet",
+   "name": "Dehn packet",
+   "sub": "a solid's Dehn invariant read as a packet that pieces filling space together must cancel",
+   "definition": "Every solid carries a packet, its Dehn invariant, and pieces that fill space together must have packets that cancel (#117); a screen of centre pyramids against pieces finds the exact cancellations, and cancellation alone does not make a tiling (#119).",
+   "first": "117",
+   "used": [
+    "119"
+   ],
+   "strands": [
+    "fill",
+    "scutoids"
+   ],
+   "by": "DICTO: the reading of the Dehn invariant as a packet (#117); the invariant is Dehn's"
+  },
+  {
+   "id": "hollow-straw",
+   "name": "Hollow-straw transformation",
+   "sub": "one solid grown into another by moving each face plane straight into its partner's",
+   "definition": "Both ends fixed: every face plane of the first solid moves along a straight path (in the coordinates a of the plane a·x = 1) into the plane of its partner face of the second, and the solid enclosed by the moving planes grows from the one into the other through one layer of Scutoid-Frusta; the layer is nested exactly when every intermediate solid lies inside the second (#124).",
+   "first": "124",
+   "used": [],
+   "strands": [
+    "scutoids",
+    "pyr"
+   ],
+   "by": "DICTO: the Hollow-straw transformation and the floating resin (#124)"
   }
  ],
  "triangle": [
@@ -4616,7 +4771,7 @@
     "90, 91",
     "8, 91",
     "90",
-    "86 (?)",
+    "86 (?); closable now: one sourced sentence (rock-salt pieces on stackings)",
     "44",
     "65, 89, 90, 91"
    ],
@@ -4670,7 +4825,7 @@
     "—",
     "—",
     "—",
-    "91 (?)"
+    "91 (?); closable now: classical, the 24-cell's central section across a corner is the CO (credit)"
    ],
    [
     "Rhombic triacontahedron",
@@ -4680,9 +4835,9 @@
     "89",
     "station only",
     "23, 24, 38, 91",
-    "33 (?)",
+    "none: no conjugate of either golden cut is a real cut (exact; studies 2026-11-21-gap-study, 2026-11-21-twin-rule-check)",
     "—",
-    "38 (?)",
+    "Dehn zero, pyramids too (studies 2026-11-04-rt-pyramids, 2026-11-19-dehn-atoms)",
     "—"
    ],
    [
@@ -4693,7 +4848,7 @@
     "golden-regular only (89)",
     "station only",
     "23, 38, 91",
-    "33 (?)",
+    "33 (?); closable now: the exact conjugate test used for the RT",
     "—",
     "—",
     "63, 89"
@@ -4724,7 +4879,7 @@
    ],
    [
     "#91 Lemma 6 exact",
-    "#76's exact constructions are the stations needed (cross-link)",
+    "#76's exact constructions are the stations needed (cross-link) — SETTLED 21 Nov 2026 (studies/2026-11-21-normaliz-queens §4A, Normaliz with e-antic over Q(√5), FINAL ok): Lemma 6 proved for every μ in the 600-cell × 120-cell family; Proposition 7 exact; the three uniform members equal #76's builds corner for corner; result in study 2026-11-21-normaliz-queens; in the draft of #91 v3",
     "#91's 600 × 120 result as a theorem",
     [
      17
@@ -4746,7 +4901,7 @@
    ],
    [
     "Star and Star Halo of the classical solids",
-    "the census scripts exist and #80 has the gains",
+    "the census scripts exist and #80 has the gains — SETTLED 21 Nov 2026 (studies/2026-11-21-gaps-batch-a, item R7, FINAL ok): the Star, the Golden Star, the Star Halo and the Polar Halo of all 13 Archimedean and all 13 Catalan solids, exact; every Catalan solid's Star Halo is its Archimedean dual; five Archimedean Star Halos are known solids (three Catalan, two of DICTO's own); result in study 2026-11-21-gaps-batch-a; goes to Star Cores v3 (not yet drafted)",
     "a full map of known and new stars and halos",
     []
    ],
@@ -4761,7 +4916,7 @@
    ],
    [
     "Dehn counts of the rhombic dodecahedron, cuboctahedron, triacontahedron and icosidodecahedron pyramids",
-    "#44's counting carries over — ANSWERED 4 Nov 2026: among Platonic and Catalan solids only the cube, RD and RT have Dehn-zero centre pyramids (their dihedrals 90°, 120°, 144° are the only rational ones); cube and RD pyramids tile, RT open (overnight search)",
+    "#44's counting carries over — ANSWERED 4 Nov 2026: among Platonic and Catalan solids only the cube, RD and RT have Dehn-zero centre pyramids (their dihedrals 90°, 120°, 144° are the only rational ones); cube and RD pyramids tile, RT open (overnight search) — still open 3 Dec 2026 for the rhombic triacontahedron (studies/2026-11-21-rt-pyramids-sat): no edge-to-edge tiling by pyramids all parallel to those of one RT (exact search), and 112 periodic torus instances ruled out",
     "which pyramids can fill space beyond Plato",
     [
      15
@@ -4777,7 +4932,7 @@
    ],
    [
     "#53 Observation 1 (diagonal swap)",
-    "switch points are walls between regular subdivisions, located by Edelsbrunner–Shah's lifted determinant — PROVED 8 Nov 2026 (studies/2026-11-08-switch-theorem: Theorems A–C; Obs 1 and 4 proved, quadrilateral version disproved, Obs 3 partial, Obs 2 open; placement awaits DICTO) — Observation 2 PROVED 9 Nov 2026 (studies/2026-11-09-cscl-zincblende, Theorem E)",
+    "switch points are walls between regular subdivisions, located by Edelsbrunner–Shah's lifted determinant — PROVED 8 Nov 2026 (studies/2026-11-08-switch-theorem: Theorems A–C; Obs 1 and 4 proved, quadrilateral version disproved, Obs 3 partial, Obs 2 open; placement awaits DICTO) — Observation 2 PROVED 9 Nov 2026 (studies/2026-11-09-cscl-zincblende, Theorem E) — SETTLED 21 Nov 2026: Observation 3 closed in #53 Version 4 (Proposition G and Corollary H, published 21 Nov 2026, 10.5281/zenodo.24409074; studies/2026-11-21-gaps-batch-b item 1): the symmetry of each site does not decide the type of hand-over (CsCl and rock salt have the same site groups and opposite types)",
     "a general switch theorem for the bonds",
     [
      25
@@ -4785,7 +4940,7 @@
    ],
    [
     "The golden split in the other AXE networks (#48)",
-    "the method and uniqueness theorem exist",
+    "the method and uniqueness theorem exist — CLOSABLE NOW (study 2026-12-03-concordance-gaps): run #48's golden split at t = φ on the other AXE networks with #48's method and uniqueness theorem",
     "new convex pairs",
     []
    ],
@@ -4797,7 +4952,7 @@
    ],
    [
     "The loose step O ⊂ rTI (#35)",
-    "a golden-cut station of #91 may fit it (unsure) — ADVANCED 25 Nov 2026 (studies/2026-11-25-stellation-cycle): still open; the uniform H3 permutahedron does not close it (holding O it reaches 1.0386 of the way out of rTI); Aequi Yo (No.4) and Goi (No.51) fit strictly inside but touch neither both; next: the free-depth Aequi families",
+    "a golden-cut station of #91 may fit it (unsure) — ADVANCED 25 Nov 2026 (studies/2026-11-25-stellation-cycle): still open; the uniform H3 permutahedron does not close it (holding O it reaches 1.0386 of the way out of rTI); Aequi Yo (No.4) and Goi (No.51) fit strictly inside but touch neither both; next: the free-depth Aequi families — CLOSABLE NOW (study 2026-12-03-concordance-gaps): the twelve golden-cut stations of #88 and #91 tested exactly (studies/2026-11-21-gaps-batch-c item 1: three fit loosely, none touches both sides; in the draft of #35 v4); next, the exact λ test on the free-depth Aequi families",
     "the Vajrayana cycle complete",
     [
      7
@@ -4805,7 +4960,7 @@
    ],
    [
     "Joining the fill thread to the cuts and the sweep",
-    "#89 §7 and #93 are already fillings by the sweep's pieces",
+    "#89 §7 and #93 are already fillings by the sweep's pieces — CLOSABLE NOW (study 2026-12-03-concordance-gaps): one torus-SAT batch for a three-periodic C + T + O filling (#47 question 3), run with #93's ten non-face-to-face cases and the TRD pyramid control (1.3, #92/#93 row)",
     "#47 questions 1 and 3; the isolated fill thread tied in",
     [
      13,
@@ -4847,7 +5002,7 @@
    {
     "src": "#92, #93",
     "what": "reversed neighbour of the T and C6 pyramids; undecided rows of #92 Table 2; tilings not face to face (#93: 7 edge and 3 face combinations); TRD centre pyramids",
-    "status": "open"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): one torus-SAT batch: #93's ten non-face-to-face combinations and the TRD pyramid control, with prior art (three of four parts closed: #92 v3 Theorem 12, #93 v2 Theorem E)"
    },
    {
     "src": "#38a",
@@ -4857,12 +5012,12 @@
    {
     "src": "#48",
     "what": "golden split in the other AXE networks; printed keyed sets",
-    "status": "open"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): as ranked 12, #48's golden split at t = φ on the other AXE networks; the printed keyed sets are a build task"
    },
    {
     "src": "#35",
     "what": "closing solid for the loose step O ⊂ rTI; the 9/φ⁴ coincidence; a physical build",
-    "status": "open · ADVANCED 25 Nov 2026 (studies/2026-11-25-stellation-cycle): the closing solid is not the uniform H3 permutahedron nor any Aequus of the 31 planes (Yo No.4, Goi No.51 fit loosely); 9/φ⁴ = (R(D0)/r(I0))² exactly for the midsphere dual pair (observation; why each construction gives it not proved)"
+    "status": "open · ADVANCED 25 Nov 2026 (studies/2026-11-25-stellation-cycle): the closing solid is not the uniform H3 permutahedron nor any Aequus of the 31 planes (Yo No.4, Goi No.51 fit loosely); 9/φ⁴ = (R(D0)/r(I0))² exactly for the midsphere dual pair (observation; why each construction gives it not proved) · CLOSABLE NOW (study 2026-12-03-concordance-gaps): as ranked 14, the exact λ test on the free-depth Aequi families (the golden-cut stations are tested and none closes the step: in the draft of #35 v4)"
    },
    {
     "src": "#36",
@@ -4872,7 +5027,7 @@
    {
     "src": "#36",
     "what": "golden Bull-horns adaptor; rhombic division of the 72-piece gap; Cleo-Ico adapters; oblique layers at the seams",
-    "status": "open"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the rhombic division of the 72-piece gap and the Cleo-Ico adapters with hole_piece_cut.py; the Bull-horns adaptor for the cut OG is in #95"
    },
    {
     "src": "#30",
@@ -4882,7 +5037,7 @@
    {
     "src": "#40",
     "what": "space DBT and OTT leave on mixed stackings; OG on aperiodic stackings with diffraction",
-    "status": "open"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the leftover volume per layer type by the Window Law (#84); diffraction from the exact Fibonacci spectrum (ledger row 21)"
    },
    {
     "src": "#41",
@@ -4902,17 +5057,17 @@
    {
     "src": "#43",
     "what": "shell ratios against Tsai clusters and virus capsids",
-    "status": "queued"
+    "status": "queued · CLOSABLE NOW (study 2026-12-03-concordance-gaps): a desk comparison with published Tsai-cluster and capsid radii, kept only if one line links it to #43's theorem"
    },
    {
     "src": "#45",
     "what": "Conjecture 1 (largest width)",
-    "status": "open"
+    "status": "CLOSED 21 Nov 2026: #45 Version 3, Theorem 2 (published 21 Nov 2026, 10.5281/zenodo.24409005; studies/2026-11-21-gaps-batch-c item 2): the largest width is the face-axis width for the cube, octahedron, dodecahedron and icosahedron; the tetrahedron value is the classical Reuleaux tetrahedron's"
    },
    {
     "src": "#47",
     "what": "smallest kit; face to face; periodic in three directions (C + T + O without connectors ANSWERED 6 Nov: yes, never face to face)",
-    "status": "open · C + T + O with no connector, never face to face (Version 3, Theorem 2); smallest kit still open"
+    "status": "open · C + T + O with no connector, never face to face (Version 3, Theorem 2); smallest kit still open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): as ranked 15, a torus-SAT batch for a three-periodic C + T + O filling"
    },
    {
     "src": "#49",
@@ -4922,12 +5077,12 @@
    {
     "src": "#50",
     "what": "catalogue of perfect points; which dissection fillers (Hill, Sommerville, Goldberg) the moves reach",
-    "status": "open"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): perfect points as walls of the move sliders; the Hill, Sommerville and Goldberg filler lists matched against #50's moves"
    },
    {
     "src": "#51",
     "what": "one solid per bond that fills alone; printed Samson and Delilah",
-    "status": "open"
+    "status": "CLOSED IN PART 21 Nov 2026 (studies/2026-11-21-gaps-batch-a item L17, FINAL ok): none of the six DICTONIC SOLIDS fills space alone (Dehn invariant nonzero); along the Delian slider and the factor-x line of the golden bond the only Dehn-zero pieces are the classical ends (rhombic dodecahedron and cube; Kelvin's truncated octahedron), exact; result in study 2026-11-21-gaps-batch-a; in the draft of #51 v3 (#51 v2, released 28 Nov, does not carry it). Remains: the keyed bond (screened at 80 digits only), a proof for every AXE cut point, the printed Samson and Delilah"
    },
    {
     "src": "#52",
@@ -4937,17 +5092,17 @@
    {
     "src": "#53",
     "what": "Observations 1–4; exact walks of three-kind networks; a common reason for the switch points",
-    "status": "open"
+    "status": "CLOSED IN PART: Observations 1, 2 and 4 proved (studies 2026-11-08-switch-theorem, 2026-11-09-cscl-zincblende); Observation 3 closed in #53 Version 4 (Proposition G, published 21 Nov 2026). Remains: exact walks of three-kind networks; a common reason for the switch points"
    },
    {
     "src": "#54",
     "what": "a shorter run as a classical gnomon; capped cubes at other sizes",
-    "status": "open"
+    "status": "CLOSED 21 Nov 2026: #54 Version 3 (published 21 Nov 2026, 10.5281/zenodo.24409083; studies/2026-11-21-gaps-batch-b item 2): with the cycle's own solids at other scales, classical gnomons shorter than a turn, down to one step (Proposition 1); cubes capped with pyramids of heights h and 1 − h never fill space, at any sizes"
    },
    {
     "src": "#55",
     "what": "weight walks of σ, Z, C15 and other Frank–Kasper phases; 4D two-kind walks",
-    "status": "partly queued"
+    "status": "partly queued · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the σ, Z and C15 site lists fed to the #57 census engine"
    },
    {
     "src": "#56, #57",
@@ -4972,7 +5127,7 @@
    {
     "src": "#76",
     "what": "exact atlas in Q(√5); proof of part (3)",
-    "status": "open"
+    "status": "CLOSED IN PART 21 Nov 2026 (studies/2026-11-21-normaliz-queens §4C, Normaliz with e-antic over Q(√5), FINAL ok): the atlas is exact and has 1401 slices, not 1402 (Table 2 wrong in two cells: rectified 600-cell edge-first 37, not 39; truncated 600-cell cell-first 72 slices, not 71, and 63 patterns, not 62); part (2) and the shadows of part (3) confirmed exactly; result in study 2026-11-21-normaliz-queens; in the draft of #76 v3 (the same 1402 in the Queens book and Quanta of Space to be corrected at their next versions). Remains: the proof of part (3)"
    },
    {
     "src": "#78",
@@ -4982,12 +5137,12 @@
    {
     "src": "#80",
     "what": "proof that Archimedean chains close in four steps; omnitruncates; the quasi-regular formula",
-    "status": "open"
+    "status": "CLOSED IN PART (studies 2026-11-09-b1-walls, 2026-11-21-flint-windows): \"close in four steps\" is false in general for the edge-cut cube and dodecahedron (non-closing windows; their exact edges in the drafts of #80 v4 and #81 v3). Remains: Archimedean and omnitruncate chains; the quasi-regular formula"
    },
    {
     "src": "#80, #81",
     "what": "exact edges of the open windows (cube s 49/80–59/80; dodecahedron 87/80–99/80)",
-    "status": "open"
+    "status": "CLOSED 21 Nov 2026 (studies/2026-11-21-flint-windows, FLINT certified roots, FINAL ok): the open windows are exactly (3/5, 3/4) for the edge-cut cube and (s*, 5/4) for the edge-cut dodecahedron; result in study 2026-11-21-flint-windows; in the drafts of #80 v4 and #81 v3"
    },
    {
     "src": "#86",
@@ -4997,7 +5152,7 @@
    {
     "src": "#87",
     "what": "other centres for solids of low symmetry",
-    "status": "open"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the Johnson solids with catalogue centres are exact for 85 of 92 (studies/2026-11-24-vacuus-enumeration); J84–J90 exact by their minimal polynomials, then why both centres agree"
    },
    {
     "src": "#87",
@@ -5007,12 +5162,12 @@
    {
     "src": "#91",
     "what": "Lemma 6 in general; off-base prism sections; exact stations of the tilted slice; TRD outside the cubic sweep; the factor 2 between 342 and 171 — restated 9 Nov: solids with two corner orbits have a PLANE of cuts, not one sweep line (studies/2026-11-09-dual-sweeps)",
-    "status": "open"
+    "status": "CLOSED IN PART 21 Nov 2026 (studies/2026-11-21-normaliz-queens §4A–§4B): Lemma 6 proved for every μ in the 600-cell × 120-cell family, its stations built exactly; result in study 2026-11-21-normaliz-queens; in the draft of #91 v3. Remains: off-base prism sections; exact stations of the tilted slice; the TRD outside the cubic sweep; the factor 2 between 342 and 171; the plane of cuts for solids with two corner orbits"
    },
    {
     "src": "#89, #91",
     "what": "sections of the ten Schläfli–Hess star polytopes",
-    "status": "queued"
+    "status": "queued · CLOSABLE NOW (study 2026-12-03-concordance-gaps): a Normaliz/e-antic redo of #89's floating-point \"no section\" search on the exact flags of the ten Schläfli–Hess polytopes (studies 2026-11-09-regular-stars-census; method ready in studies/2026-11-21-normaliz-queens, LEADS 1)"
    },
    {
     "src": "#90",
@@ -5022,12 +5177,12 @@
    {
     "src": "#8",
     "what": "database search for the 1b + 12j point set",
-    "status": "open"
+    "status": "CLOSED 21 Nov 2026 (studies/2026-11-21-gaps-batch-c item 3): the Wyckoff set 1b + 12j of Pm-3 is AFLOW's theoretical LiH12 prototype, with other parameters and no regular icosahedron; the EKP cell with its golden parameters was not found in the free databases checked (ICSD, Materials Project and OQMD not checked: paid or account-only); result in study 2026-11-21-gaps-batch-c; in the draft of #8 v3"
    },
    {
     "src": "#62",
     "what": "six all-triangle 600-cell slices (28, 30, 32, 42, 48, 72 vertices); equilateral forms of five patterns",
-    "status": "open"
+    "status": "CLOSED IN PART 21 Nov 2026 (studies/2026-11-21-normaliz-queens §3): the six all-triangle slices at exactly #62's heights and counts, confirmed by a second exact engine, and the full event sweep finds no other all-triangle slice in the four main directions; result in study 2026-11-21-normaliz-queens; in the draft of #62 v2. Remains: equilateral forms of five patterns"
    },
    {
     "src": "#104",
@@ -5037,12 +5192,12 @@
    {
     "src": "#105",
     "what": "the golden slice of the permutohedron honeycomb counted exactly (Lead 1); the heart for an even number of values (Lead 2); a physical build of the heart (Lead 3: the ten crossing hexagons in the app)",
-    "status": "Lead 1 settled by the window method (study 2026-11-13-golden-slice-window: 35 kinds, infinitely many shapes each); Lead 3 answered in Version 4; Lead 2 open"
+    "status": "Lead 1 settled by the window method (study 2026-11-13-golden-slice-window: 35 kinds, infinitely many shapes each); Lead 3 answered in Version 4; Lead 2 open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): Lead 2 (the heart for an even number of values), a direct computation (gap study of 21 Nov)"
    },
    {
     "src": "#108",
     "what": "the second Vacuus and the residents (Observations 4, 5) stated as observations, not proved",
-    "status": "Observation 5 made exact for the 600-cell, the 120-cell and every 0/1-seed polytope (study 2026-11-13-platonic-residents-exact); Observation 4 open"
+    "status": "Observation 5 made exact for the 600-cell, the 120-cell and every 0/1-seed polytope (study 2026-11-13-platonic-residents-exact); Observation 4 open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): Observation 4 (the second Vacuus) by the plate method of #120"
    },
    {
     "src": "#104, #108",
@@ -5057,12 +5212,12 @@
    {
     "src": "#111",
     "what": "which axis lines put the regular polygon in the lengths (four do); the fields of the radii of T ∩ D and of the 42- and 50-face dice; lines with faces off the axes; the physical fair point of a printed die (§7)",
-    "status": "open"
+    "status": "CLOSED IN PART 21 Nov 2026 (studies/2026-11-21-gaps-batch-b item 3): (R/r)² has degree 16 (T ∩ D), 24 (42 faces) and 20 (50 faces), each with non-real conjugates, so none of the three lies in the field of a regular polygon; goes to #111 next version. Remains: which axis lines put the regular polygon in the lengths; lines with faces off the axes; the physical fair point of a printed die (a build, not mathematics)"
    },
    {
     "src": "#112",
     "what": "a structural reason for the diameter certificate; witnesses of N − 1 directions; closed forms; the Vacuus of the 149 Aequi (only D191 checked); both placements under the subgroups of Oh; Aequi as Wulff shapes (§8)",
-    "status": "open · ADVANCED 24 Nov 2026: existence for every balanced direction set (Theorem B, studies/2026-11-24-aequi-uniqueness), so every searched set has exactly one fair die; CIRT-30 equal depths and 14 shadow dice exact (studies/2026-11-24-aequi-exact-dice); 4 404 + 9 490 more Aequi certified (studies/2026-11-24-aequi-certify-4404, 2026-11-24-aequi-catalogue-2); 42 station dice exact (studies/2026-11-25-stellation-cycle, Theorem 8); the listed points stay open"
+    "status": "open · ADVANCED 24 Nov 2026: existence for every balanced direction set (Theorem B, studies/2026-11-24-aequi-uniqueness), so every searched set has exactly one fair die; CIRT-30 equal depths and 14 shadow dice exact (studies/2026-11-24-aequi-exact-dice); 4 404 + 9 490 more Aequi certified (studies/2026-11-24-aequi-certify-4404, 2026-11-24-aequi-catalogue-2); 42 station dice exact (studies/2026-11-25-stellation-cycle, Theorem 8); the listed points stay open · CLOSED IN PART (study 2026-12-03-concordance-gaps): the Vacuus of all 1232 Aequi classified with exact symmetry checks (studies/2026-11-24-aequi-vacuus-scutoids); existence for every balanced direction set (Theorem B, above); goes to #112 next version. Remains: a structural reason for the diameter certificate; witnesses of N − 1 directions; closed forms; both placements under the subgroups of Oh; Aequi as Wulff shapes"
    },
    {
     "src": "#113",
@@ -5082,7 +5237,7 @@
    {
     "src": "study 2026-11-20-600cell-5cell-zero",
     "what": "how the cap solid and the √2 tip 600-cell relate to the earlier 600-cell work (Part 2); whether the edge partition by 120 facets is known; a 4D union that fills space; an actual dissection to the 4-cube",
-    "status": "Part 2 being checked; rest open"
+    "status": "CLOSED IN PART: Part 2 checked (study 2026-11-20-600cell-5cell-zero, Part 2; published in #116 §6): the five cap sets are one state of Coxeter's ten 600-cells in the 120-cell and the cosets of 2T in 2I. Remains: whether the edge partition by 120 facets is known; a 4D union that fills space; an actual dissection to the 4-cube"
    },
    {
     "src": "#14",
@@ -5238,6 +5393,86 @@
     "src": "study 2026-11-25-quality-overlaps",
     "what": "the Sunstar: does any of its 69 plates coincide with one of its 6 Resonus planes?",
     "status": "open (new 25 Nov 2026, studies/2026-11-25-quality-overlaps LEAD 5)"
+   },
+   {
+    "src": "#126",
+    "what": "Theorem 8 and Propositions 4–6 not in Lean (queued as milestones M1–M4)",
+    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "map": "Space-fillers and lattice moves; Pyramids, Stars and Vacuus; #126",
+    "source": "papers/Goldberg-1937-A-class-of-multi-symmetric-polyhedra.pdf",
+    "engine": "https://polyhedraverse.dictospheres.com/?open=kit:hepta.D_body"
+   },
+   {
+    "src": "#126",
+    "what": "prior art for Theorem 8 (the heptahedral route to the Goldberg cages) not searched; Hafner–Budin unread",
+    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "map": "Space-fillers and lattice moves; #126",
+    "source": null,
+    "engine": "https://polyhedraverse.dictospheres.com/?open=kit:hepta.D_body"
+   },
+   {
+    "src": "#127 (draft)",
+    "what": "Lean for every word (the composition step and Proposition 3 remain); a second count beyond n = 10; forcing a stacking by marks (aim: one piece, any stacking); the free planes of the other four heptahedra",
+    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "map": "Stackings and the Hexagonality Law; Space-fillers and lattice moves; #126, #127 (draft)",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "studies 2026-12-02-heptahedra-trd-and-stacking",
+    "what": "the TRD heptahedra are numerical only; their prior art is unchecked",
+    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "map": "Stackings and the Hexagonality Law; Space-fillers and lattice moves; #126",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#123",
+    "what": "the rhombic triacontahedron's special Vacuus-Solid (Dehn invariant zero): does it fill space?",
+    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "map": "Pyramids, Stars and Vacuus; Space-fillers and lattice moves; #123",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#117",
+    "what": "the non-periodic case (Lagarias–Moews unread)",
+    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "map": "Space-fillers and lattice moves; Scutoids; #117, #119",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#118",
+    "what": "the converse of the seam obstruction",
+    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "map": "Scutoids; Space-fillers and lattice moves; #118",
+    "source": "papers/Kramer-2011-Gateways-towards-quasicrystals.pdf",
+    "engine": null
+   },
+   {
+    "src": "#123 §8",
+    "what": "Vacuus-Solids as shadows of 4D polytopes: a general proof (shown for the five Platonic cases; see ranked 17)",
+    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "map": "Pyramids, Stars and Vacuus; The four-dimensional queens; #123",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#102, #125; study 2026-11-14-lean-loop-equality",
+    "what": "the Loop Equality law at length 20: proved; its Lean entry in progress",
+    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "map": "Stackings and the Hexagonality Law; #102, #125",
+    "source": null,
+    "engine": "https://kaleidohedra.dictospheres.com/?open=stackings:4H"
+   },
+   {
+    "src": "#117; study 2026-11-21-scutoid-stand-in (branch D)",
+    "what": "the resin divided by normal and mitre walls (straight skeleton) is computed to 50 digits, not exact (the hexagon–triangle bisectors carry √3)",
+    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "map": "Scutoids; Space-fillers and lattice moves; #117",
+    "source": null,
+    "engine": null
    }
   ],
   "waiting": [
@@ -6495,6 +6730,72 @@
     "result": "Debrunner 1980 (every space-filling polyhedron has Dehn invariant zero) formalised in Lean: later project (DICTO 30 Nov), needed to make #122 v2 part (b) fully formal",
     "study": "2026-11-30-heptahedron-spacefiller",
     "goes_to": "own Lean entry later; then #122 v3"
+   },
+   {
+    "result": "#91 Lemma 6 proved for every μ in the 600-cell × 120-cell family; stations exact (R4, part of L33)",
+    "study": "2026-11-21-normaliz-queens",
+    "goes_to": "#91 v3 (draft, papers/dual-pairs-dimensions)",
+    "date": "2026-12-03"
+   },
+   {
+    "result": "#76 atlas exact in Q(√5): 1401 slices, not 1402; Table 2 two cells corrected (part of L26)",
+    "study": "2026-11-21-normaliz-queens",
+    "goes_to": "#76 v3 (draft, papers/queen-stages); Queens book and Quanta of Space at their next versions",
+    "date": "2026-12-03"
+   },
+   {
+    "result": "#62: the six all-triangle 600-cell slices confirmed by a second exact engine; the list is complete in the four directions (part of L37)",
+    "study": "2026-11-21-normaliz-queens",
+    "goes_to": "#62 v2 (draft, papers/4d-shadows)",
+    "date": "2026-12-03"
+   },
+   {
+    "result": "Exact edges of the open windows: (3/5, 3/4) for the edge-cut cube, (s*, 5/4) for the edge-cut dodecahedron (L29)",
+    "study": "2026-11-21-flint-windows",
+    "goes_to": "#80 v4 (draft, papers/star-cores-c) and #81 v3 (draft, papers/star-cores-b)",
+    "date": "2026-12-03"
+   },
+   {
+    "result": "No bond solid fills space alone; Delian slider and golden factor-x line exact (part of L17)",
+    "study": "2026-11-21-gaps-batch-a",
+    "goes_to": "#51 v3 (draft, papers/2026-10-24-delian-bond)",
+    "date": "2026-12-03"
+   },
+   {
+    "result": "Stars and Star Halos of the 13 Archimedean and 13 Catalan solids, exact (R7)",
+    "study": "2026-11-21-gaps-batch-a",
+    "goes_to": "Star Cores v3 (not yet drafted)",
+    "date": "2026-12-03"
+   },
+   {
+    "result": "The 1b + 12j point set is AFLOW's LiH12 prototype (other parameters); the golden EKP cell not found in the free databases (L36)",
+    "study": "2026-11-21-gaps-batch-c",
+    "goes_to": "#8 v3 (draft, papers/ekp)",
+    "date": "2026-12-03"
+   },
+   {
+    "result": "Golden-cut stations against the loose step O ⊂ rTI: three fit loosely, none closes it (R14, L4)",
+    "study": "2026-11-21-gaps-batch-c",
+    "goes_to": "#35 v4 (draft, papers/progenitors-2)",
+    "date": "2026-12-03"
+   },
+   {
+    "result": "Fields of the radii of T ∩ D and the 42- and 50-face dice: degrees 16, 24, 20, none in a regular polygon's field (part of L43)",
+    "study": "2026-11-21-gaps-batch-b",
+    "goes_to": "#111 next version",
+    "date": "2026-12-03"
+   },
+   {
+    "result": "The twin rule holds on all 11 solids when the automorphism also negates √5; the rhombic dodecahedron's golden cuts are twins, the rhombic triacontahedron's are not",
+    "study": "2026-11-21-twin-rule-check (+ 2026-11-21-gap-study)",
+    "goes_to": "The Golden Ladder v9",
+    "date": "2026-12-03"
+   },
+   {
+    "result": "#127 (draft, 2 December 2026; title and number placeholders, DICTO's choice): one heptahedron (the regular Conway–Torquato piece) builds every cubic and hexagonal stacking of diamond, hexagon to hexagon, and each piece can tell its own layer; Lean done for Proposition 1, Theorem 2 (a) and the local checks of Theorem 2 (b), (c); the composition step and Proposition 3 next",
+    "study": "2026-12-02-hepta-diamond-stacking (+ 2026-12-02-hepta-axis-rule)",
+    "goes_to": "#127 when DICTO has read it (draft, papers/2026-12-02-hepta-diamond-stacking)",
+    "date": "2026-12-03"
    }
   ]
  },
@@ -12178,7 +12479,7 @@
    ]
   ]
  },
- "version_line": "Version 2.4 adds #109, #110, #115 and #116 to their threads (the four-dimensional queens; Pyramids, Stars and Vacuus; space-fillers and lattice moves), the names Golden Truncated 5-cell, Golden Cantellated 5-cell and GET A and GET B, the concept twisted silence, the newer versions of #103, #105 and #113–#116 and of The DICTOnary of Atoms (1.5) and The Platonic Solids (1.1), and the book homes of every paper, with the eight papers awaiting a home.",
+ "version_line": "Version 2.5 adds #124–#126 and the threads of #117–#126, the names DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris and Sphericus, the concepts Dehn packet and Hollow-straw transformation, the gap statuses of 3 December 2026 (nine closed, nine closed in part, nineteen closable now) and ten new gaps.",
  "oeis": [
   {
    "a": "A400949",
@@ -12316,6 +12617,15 @@
    "date": "2026-11-16",
    "title": "Walls of Silence (DICTO 16 Nov)",
    "published": "#110, published 16 Nov 2026, DICTO DOI: 10.5281/zenodo.24272477 (Version 1: 10.5281/zenodo.24272478)"
+  },
+  {
+   "result": "#127 (draft, 2 December 2026; title and number placeholders, DICTO's choice): one heptahedron (the regular Conway–Torquato piece) builds every cubic and hexagonal stacking of diamond, hexagon to hexagon, and each piece can tell its own layer; Lean done for Proposition 1, Theorem 2 (a) and the local checks of Theorem 2 (b), (c); the composition step and Proposition 3 next",
+   "study": "studies/2026-12-02-hepta-diamond-stacking",
+   "goes_to": "paper #127 after DICTO's read",
+   "draft": "papers/2026-12-02-hepta-diamond-stacking/paper.html",
+   "date": "2026-12-02",
+   "title": "The DICTO Heptahedra in Every Diamond Stacking (placeholder title; the draft notes that it names the regular heptahedron, not a DICTO Heptahedron)",
+   "published": "not yet: draft"
   }
  ],
  "book_homes": {
@@ -12468,6 +12778,45 @@
    "doi": "10.5281/zenodo.24603134",
    "concept": "10.5281/zenodo.24603133",
    "adds": "Hollow-straw transformation exact in Q(sqrt5): nested, 18 swaps (6 + 12); nesting lemma; criterion numerics"
+  },
+  {
+   "date": "2026-11-28",
+   "paper": "#125 Loops and Polygons on Close-Packed Stackings",
+   "version": 1,
+   "doi": "10.5281/zenodo.24628033",
+   "concept": "10.5281/zenodo.24628032",
+   "adds": "Corollary A, the flip formula and Theorem 5 (a) of #102 in Lean"
+  },
+  {
+   "date": "2026-11-30",
+   "paper": "#125 Loops and Polygons on Close-Packed Stackings",
+   "version": 2,
+   "doi": "10.5281/zenodo.24650819",
+   "adds": "Theorem 5 (b) of #102 at length 18 in Lean"
+  },
+  {
+   "date": "2026-12-01",
+   "paper": "#126 The DICTO Heptahedra",
+   "version": 1,
+   "doi": "10.5281/zenodo.24698638",
+   "concept": "10.5281/zenodo.24698637",
+   "adds": "every tetrahedron cut at three corners by a third fills space; shells and windows (Lean)"
+  },
+  {
+   "date": "2026-12-03",
+   "paper": "#126 The DICTO Heptahedra",
+   "version": 2,
+   "doi": "10.5281/zenodo.24769694",
+   "adds": "Theorem 8: skins as carbon cages built from heptahedra, every Goldberg class"
   }
+ ],
+ "status_box": [
+  "Draft of Version 2.5, 3 December 2026; delete this box at publication. Not on Zenodo; the DOI line still names the concept record of Version 2.4.",
+  "Gap statuses from the checked study 2026-12-03-concordance-gaps: closed R4, R7, R11, the grid cells rhombic triacontahedron × twin and × Dehn, L13, L20, L29, L36; closed in part L17, L19, L26, L28, L33, L37, L43, L44, L48 (each with what remains); closable now, with the method, R12, R14, R15, three grid cells (cuboctahedron × 4D, icosidodecahedron × twin, cube × c/h) and L1, L3, L4, L6, L8, L12, L14, L16, L21, L31, L34, L39, L40; R9 (the RT pyramids) and the other rows stay open.",
+  "Closures whose paper is a draft read \"in the draft of #N vX\": #76 v3, #91 v3, #62 v2, #80 v4, #81 v3, #51 v3, #8 v3, #35 v4; L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November).",
+  "New papers #124, #125 (Version 2) and #126 (Version 2, with Theorem 8); #117–#126 enter their threads; #118 Version 2 and #123 Version 3 recorded. #127 is a draft and stands in 1.6, not as a paper.",
+  "New names: DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris, Sphericus (working name, not yet in a paper); first appearances updated for Fullerene Star, Fullerene-Amber Cell, Rollerball, Rollerball-Amber Cell (#117), Resonus (#120); notes for Scutoid-Frusta (#118), Tacitus (#123), Cleo-Icos (#126). New concepts: Dehn packet, Hollow-straw transformation.",
+  "Ten new gaps (1.3, last rows) from the study's Section 4, each with its map, source and engine legs; a missing leg reads \"to fetch\" or \"none yet\".",
+  "Eleven rows added to 1.6: the 21 November closures waiting for their drafts or next versions, and #127."
  ]
 }
