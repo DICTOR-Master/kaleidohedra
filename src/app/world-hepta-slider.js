@@ -69,5 +69,5 @@ export function createHeptaSliderWorld({ scene, fitView }) {
   return createLayeredWorld({ scene, fitView, name: 'heptaSlider', data: HEPTA_SLIDER_VIEWS, kinds: ['hepta'], prefix: 'heptaSlider',
     // Crystal: the block's other halves turn see-through, so each piece shows inside its parallelepiped
     glassRoles: { hepta: { has: (r) => /^hepta.*B$/.test(r) } },
-    defaultParts: { hepta: 'hull' }, hideRows: ['shells'], rowWords: { size: 'heptaSlider.expand' }, foldNote: true, startApart: 0 });
+    defaultParts: { hepta: 'hull' }, hideRows: ['shells'], rowWords: { size: 'heptaSlider.expand' }, foldNote: true, startApart: 0, exactFit: true });
 }

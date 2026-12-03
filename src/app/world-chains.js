@@ -107,7 +107,7 @@ export function filmOrder(list, named = []) {
  *  a Loop button that runs its slider end to end and back (words '<prefix>.web.on|off|note', '<prefix>.loop.play|pause'). A web entry may
  *  carry a 4th item, the rod's colour (The Global Web of Bonds: one colour per kind of bond; gold otherwise), and a kind its own
  *  webNote (an i18n key: the 2D networks' bonds are shared edges). */
-export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA, kinds: KINDS, glassRoles: GLASS, prefix, defaultParts, centreGold = false, byFace = false, movie = null, pinnedRoles = new Set(), hideable = {}, links = {}, openAction = () => {}, kindButtons = false, hideRows = [], rowWords = {}, apartTo = {}, foldNote = false, theorem = null, startApart = 0.3 }) {
+export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA, kinds: KINDS, glassRoles: GLASS, prefix, defaultParts, centreGold = false, byFace = false, movie = null, pinnedRoles = new Set(), hideable = {}, links = {}, openAction = () => {}, kindButtons = false, hideRows = [], rowWords = {}, apartTo = {}, foldNote = false, theorem = null, startApart = 0.3, exactFit = false }) {
   const STORAGE_KEY = storageKey(name);
   const group = new THREE.Group();
   group.visible = false;
@@ -324,9 +324,11 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
     }
     renderPanel();
   }
-  const fit = () => fitView([0, 0, 0], radius * (1 + view.apart) * WS * 1.1);
+  // exactFit (the Heptahedron Slider, whose views range from one piece to a build of 1800): zoom in as well as out, so each view fills
+  // the screen
+  const fit = () => fitView([0, 0, 0], radius * (1 + view.apart) * WS * 1.1, null, exactFit);
   // A shape's own starting view (DATA[kind].viewDir), used when the shape is opened.
-  const fitStart = () => fitView([0, 0, 0], radius * (1 + view.apart) * WS * 1.1, DATA[view.kind].viewDir ?? null);
+  const fitStart = () => fitView([0, 0, 0], radius * (1 + view.apart) * WS * 1.1, DATA[view.kind].viewDir ?? null, exactFit);
 
   // ---- panel ----
   const panel = document.createElement('div');
