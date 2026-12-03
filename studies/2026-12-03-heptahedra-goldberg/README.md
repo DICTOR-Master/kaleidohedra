@@ -45,13 +45,13 @@ Permutahedron (DICTO: "a kind of permutahedron connection again"): the cube buil
 edge) is the truncated octahedron = the permutahedron of order 4 (isomorphic to the graph of the permutations of (1,2,3,4)); its
 skins are the octahedral cages with 6 squares and 44, 104 hexagons (96, 216 pieces).
 
-## Renders for #126 v2 Figures 7 and 8 (renders/, FINAL ok in renders/scripts/goldberg_scenes.log)
+## Renders for #126 v2 Figures 7 to 10 (renders/, FINAL ok in renders/scripts/goldberg_scenes.log)
 Pipeline: `goldberg_scenes.py` (scenes; geometry from skin_cages.py, geom_check.py, chiral_sets.py, executed from their files) ->
 `shots.mjs` (1600 px) -> `goldberg_compose.py` (cards; numbers read from html/info.json). render3d.py, shots.mjs copied unchanged from
 the Amber-Ammann study. Colours (DICTO 3 Dec, "make them make sense simply overall"): each build in its solid's app colour (dodecahedron
-violet, icosahedron blue, octahedron yellow, cube green; the (2,1) set slate), window pieces paler, bonds one light neutral; each Goldberg
+violet, icosahedron blue, octahedron yellow, cube green; the (2,1), (3,1), (3,2) sets slate, taupe, sage: neutrals), window pieces paler, bonds one light neutral; each Goldberg
 polyhedron's 12 pentagons in the colour of its pieces, hexagons light grey.
-Every statement in the two figures and captions, and the check behind it (all asserts in goldberg_scenes.py unless named):
+Every statement in the four figures and captions, and the check behind it (all asserts in goldberg_scenes.py unless named):
 1. Skins 0, 1, 2 of the dodecahedron build: 60 (60 + 0 window), 240 (180 + 60), 540 (360 + 180) pieces; 90, 360, 810 bonds; faces
    12 pentagons + 20, 110, 260 hexagons; GP(1,1), GP(2,2), GP(3,3): node/edge/face counts asserted; identification with GP: skin_cages.py.
 2. Every drawn bond passes through exactly one positive-area contact, pentagon on pentagon (clipped): asserted for every bond of every
@@ -66,14 +66,18 @@ Every statement in the two figures and captions, and the check behind it (all as
    ring_check, for every skin with a polyhedron panel); every piece of a row has the row colour, window pieces the same hue paler.
 6. Icosahedron build: body 20 pieces, 30 bonds, 12 pentagons = C20 = GP(1,0); skin 1: 60 + 20 window pieces, 120 bonds, 12 + 30 faces =
    GP(2,0) (asserted; skin_cages.py).
-7. (2,1) set: hull = the geodesic triangulation (chiral_sets.py); 140 heptahedra, 3 shapes 20 + 60 + 60, one hand (asserted: shape
-   classes, every triangle counterclockwise); body 210 bonds, 12 + 60 faces = GP(2,1) (asserted; 60 symmetries: chiral_sets.py).
+7. Chiral sets (Figures 8, 9), all asserted in goldberg_scenes.py (chiral_row): hull = the geodesic triangulation (10T + 2 corners, 20T
+   triangles, 12 of degree 5); shapes up to rotation = up to mirror, every triangle counterclockwise (one hand); 3 bonds at every
+   piece, bonds = 3n/2; 12 pentagons + 10T - 10 hexagons; automorphisms of the plane network counted on its embedding (flag method,
+   controls: cube 24 + 24, dodecahedron 60 + 60): (2,1) 140 heptahedra, 3 shapes 20+60+60, 210 bonds, 12 + 60 faces, 60 + 0;
+   (3,1) 260, 5 shapes 20+4x60, 390 bonds, 12 + 120 faces, 60 + 0; (3,2) 380, 7 shapes 20+6x60, 570 bonds, 12 + 180 faces, 60 + 0
+   (rotations only). Each Goldberg polyhedron = polar of the same triangulation (mean piece-centre radius 0.7728, 0.7852, 0.7899).
 8. Octahedron build: 8 heptahedra, 7 faces each (half-cubes), hull corners = the 24 vertices of the truncated octahedron (permutations of
    (0, ±1, ±2)), volumes add to 32 = its volume (asserted); bond network 8 pieces, 12 bonds, degree 3, = every pentagon contact of the
    real pieces (all pairs clipped, no other contact of positive area), isomorphic to the cube graph (asserted).
 9. Cube build: 24 pieces, 36 bonds, faces 6 squares + 8 hexagons (asserted); isomorphic to the permutahedron of order 4 = truncated
    octahedron: chiral_sets.py.
-10. Figure 8 bottom row (DICTO 3 Dec, final, "yes do both"): one camera for all three panels, down the 4-fold axis z tilted 6 deg about
+10. Figure 10 (the octahedron and cube builds swap; DICTO 3 Dec, "yes do both"): one camera for all three panels, down the 4-fold axis z tilted 6 deg about
     the horizontal axis (direction (0, sin 6, cos 6), up y), no turn in the picture; each panel framed by its own extent like every
     other panel. The two builds share their axes (green square-ring pieces at the same angle round the 4-fold axis as the yellow
     square's corners, 35.5 deg mod 90, measured earlier), so the yellow square face on z and the green 4-piece ring round z sit at the

@@ -1,7 +1,7 @@
 # DICTO · dictospheres.com — compose the two Theorem 8 figures of #126 Version 2 in the house card style (#118 v2 gold standard):
 # fit, ctext, paste, swatch and the card layout are those of the scutoid stand-in compose.py (studies/2026-11-21-scutoid-stand-in),
 # executed from that file as in the Amber-Ammann compose scripts; here the legend may run over several lines, and each card is
-# scaled down at the end to the paper's print width (about 300 ppi at full text width, under 4 Mpx) and saved as a 256-colour PNG
+# scaled down at the end to the paper's print width (the Figure 8-10 cards at 1100 px, about the 150 ppi print width, so the printer keeps them) and saved as a 256-colour PNG
 # (flat-shaded renders: no visible banding; a quarter of the size, to keep the PDF light).
 # Shots from ../shots/<scene>/p<i>.png (shots.mjs); every number on the cards is read from ../html/info.json (goldberg_scenes.py).
 import os, json
@@ -57,20 +57,33 @@ card('goldberg-skins.png', 'Skins of the dodecahedron build are Goldberg cages',
      [[(VIOLET, 'piece (dodecahedron build)'), (PALE(VIOLET), 'window piece'), (BOND, 'bond'), (VIOLET, 'pentagon (12)'), (HEXGREY, 'hexagon')]],
      cell=560, width=2000)
 
-B = I['B']; n0, b0 = B['I0']; n1, b1 = B['I1']; nc, bc, sh = B['C']; no, bo = B['O']
-assert (n0, b0, n1, b1, nc, bc, no, bo) == (20, 30, 80, 120, 140, 210, 8, 12)
+B = I['B']; n0, b0 = B['I0']; n1, b1 = B['I1']; no, bo = B['O']
+(nc, bc, sh, hc, ac), (n31, b31, sh31, h31, a31), (n32, b32, sh32, h32, a32) = B['C'], B['C31'], B['C32']
+assert (n0, b0, n1, b1, nc, bc, no, bo, n31, b31, n32, b32, hc, h31, h32) == (20, 30, 80, 120, 140, 210, 8, 12, 260, 390, 380, 570, 60, 120, 180)
+TAUPE, SAGE = hexrgb('#8f7f6e'), hexrgb('#6f8c82')
+def chiral(i0, h, k, n, nb, shp, nh):
+    return [(s('every', i0), f'the ({h},{k}) set: {n} heptahedra', f'{len(shp)} shapes, one hand: ' + ' + '.join(map(str, shp))),
+            (s('every', i0 + 1), f'body — C{n} = GP({h},{k})', f'{n} pieces · {nb} bonds · near half shown'),
+            (s('every', i0 + 2), f'C{n} = GP({h},{k})', f'Goldberg polyhedron · 12 pentagons · {nh} hexagons · chiral')]
 card('goldberg-every-cage.png', 'Every Goldberg cage from heptahedra',
-     'One colour per build · each Goldberg polyhedron in the orientation and scale of the pieces beside it · the octahedron and cube builds swap',
+     'One colour per build · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
      [[(s('every', 0), 'body — C20 = GP(1,0)', f'{n0} pieces · {b0} bonds'),
        (s('every', 1), 'skin 1 — C80 = GP(2,0)', f'{n1 - 20} pieces + 20 window pieces · {b1} bonds'),
        (s('every', 2), 'C80 = GP(2,0)', 'Goldberg polyhedron · 12 pentagons · 30 hexagons')],
-      [(s('every', 3), f'the (2,1) set: {nc} heptahedra', f'3 shapes, one hand: {sh[0]} + {sh[1]} + {sh[2]}'),
-       (s('every', 4), 'body — C140 = GP(2,1)', f'{nc} pieces · {bc} bonds · near half shown'),
-       (s('every', 5), 'C140 = GP(2,1)', 'Goldberg polyhedron · 12 pentagons · 60 hexagons · chiral')],
-      [(s('every', 6), 'octahedron build: the body', '8 half-cubes = the truncated octahedron'),
-       (s('every', 7), 'octahedron build: its bond network', f'{no} pieces · {bo} bonds = the cube'),
-       (s('every', 8), 'cube build: its bond network', '24 pieces · 36 bonds = the truncated octahedron')]],
-     [[(BLUE, 'piece (icosahedron build)'), (PALE(BLUE), 'window piece'), (BLUE, 'pentagon (12)'), (HEXGREY, 'hexagon'), (BOND, 'bond')],
-      [(SLATE, 'piece (the (2,1) set)'), (SLATE, 'pentagon (12)'), (HEXGREY, 'hexagon')],
-      [(YELLOW, 'piece (octahedron build)'), (GREEN, 'piece (cube build)')]],
-     cell=560, width=1740, gap=90)
+      chiral(3, 2, 1, nc, bc, sh, hc)],
+     [[(BLUE, 'piece (icosahedron build)'), (PALE(BLUE), 'window piece'), (SLATE, 'piece, (2,1) set'), (BOND, 'bond')],
+      [(HEXGREY, 'hexagon; the 12 pentagons in the colour of their row')]],
+     cell=560, width=1100, gap=90)
+card('goldberg-every-cage-2.png', 'Every Goldberg cage from heptahedra (continued): the chiral sets (3, 1) and (3, 2)',
+     'One colour per build · each Goldberg polyhedron in the orientation and scale of the pieces beside it',
+     [chiral(6, 3, 1, n31, b31, sh31, h31), chiral(9, 3, 2, n32, b32, sh32, h32)],
+     [[(TAUPE, 'piece, (3,1) set'), (SAGE, 'piece, (3,2) set'), (BOND, 'bond')],
+      [(HEXGREY, 'hexagon; the 12 pentagons in the colour of their row')]],
+     cell=560, width=1100, gap=90)
+card('goldberg-swap.png', 'The octahedron and cube builds swap',
+     "Each build in its solid's colour · one camera, down a four-fold axis, for all three panels · bonds through the pentagon contacts",
+     [[(s('swap', 0), 'octahedron build: the body', '8 half-cubes = the truncated octahedron'),
+       (s('swap', 1), 'octahedron build: its bond network', f'{no} pieces · {bo} bonds = the cube'),
+       (s('swap', 2), 'cube build: its bond network', '24 pieces · 36 bonds = the truncated octahedron')]],
+     [[(YELLOW, 'piece (octahedron build)'), (GREEN, 'piece (cube build)'), (BOND, 'bond')]],
+     cell=560, width=1100, gap=90)

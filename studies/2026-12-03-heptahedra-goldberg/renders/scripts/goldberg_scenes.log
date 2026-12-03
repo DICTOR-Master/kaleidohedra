@@ -4,7 +4,12 @@ D skin 2: 540 pieces (360 + 180 window), 810 bonds, faces {5: 12, 6: 260} -> GP(
 I skin 0: 20 pieces, 30 bonds, faces {5: 12} -> GP(1,0)
 I skin 1: 80 pieces, 120 bonds, faces {5: 12, 6: 30} -> GP(2,0)
 GP(2,0) beside skin 1: faces {5: 12, 6: 30}, pentagons on the same axes, mean radius 2.2135; skin 1 pentagons ringed by full pieces
-GP(2,1) set: 140 heptahedra, shapes {0: 20, 1: 60, 2: 60}, one hand; body 210 bonds, faces {5: 12, 6: 60}; GP(2,1) beside it (polar of the same triangulation): faces {5: 12, 6: 60}, mean radius 0.7728
+GP(2,1) set: hull is the geodesic triangulation: True; 140 heptahedra, 3 shapes up to rotation, 3 up to mirror, all one hand: True; shape counts [20, 60, 60]; body 210 bonds (3n/2 = 210), degree 3, faces {5: 12, 6: 60}; automorphisms 60 keeping and 0 reversing orientation: ok
+   GP(2,1) beside it (polar of the same triangulation): faces {5: 12, 6: 60}, mean radius 0.7728
+GP(3,1) set: hull is the geodesic triangulation: True; 260 heptahedra, 5 shapes up to rotation, 5 up to mirror, all one hand: True; shape counts [20, 60, 60, 60, 60]; body 390 bonds (3n/2 = 390), degree 3, faces {5: 12, 6: 120}; automorphisms 60 keeping and 0 reversing orientation: ok
+   GP(3,1) beside it (polar of the same triangulation): faces {5: 12, 6: 120}, mean radius 0.7852
+GP(3,2) set: hull is the geodesic triangulation: True; 380 heptahedra, 7 shapes up to rotation, 7 up to mirror, all one hand: True; shape counts [20, 60, 60, 60, 60, 60, 60]; body 570 bonds (3n/2 = 570), degree 3, faces {5: 12, 6: 180}; automorphisms 60 keeping and 0 reversing orientation: ok
+   GP(3,2) beside it (polar of the same triangulation): faces {5: 12, 6: 180}, mean radius 0.7899
 octahedron body: 8 half-cubes, hull corners = the 24 vertices of the truncated octahedron: True; volumes 32.000000 = 32.000000; network: 12 bonds = every pentagon contact (12), other contacts {}, isomorphic to the cube graph: True
 cube body: 24 pieces, 36 bonds, faces {4: 6, 6: 8}
 bottom row: camera down the 4-fold axis z, tilted 6 deg (direction (0, sin 6, cos 6)), up y, the same for all three panels; each framed by its own extent

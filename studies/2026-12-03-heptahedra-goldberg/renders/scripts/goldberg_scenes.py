@@ -25,6 +25,7 @@ exec(src('chiral_sets.py', 'def graph_from_tets', 'ok = True'))
 FACES0 = faces                                                         # skin_cages.faces (the name is reused below)
 def mix(a, b, t): return '#' + ''.join('%02x' % round(int(a[1 + 2 * i:3 + 2 * i], 16) * (1 - t) + int(b[1 + 2 * i:3 + 2 * i], 16) * t) for i in range(3))
 VIOLET, BLUE, YELLOW, GREEN, SLATE = '#8a5cc4', '#3a70cd', '#e8c852', '#488e48', '#7f93a8'   # app colours (element-colours); slate neutral
+TAUPE, SAGE = '#8f7f6e', '#6f8c82'                                       # neutrals for the (3,1) and (3,2) rows
 PALE = lambda c: mix(c, '#ffffff', 0.35)                                 # window pieces: the same colour, paler
 BOND, EDGE, HEXGREY = '#f2ece0', '#2b261e', '#c4c7c9'                    # bonds; edges; hexagons light grey
 SHRINK = 0.42; LOG = []; INFO = {}
@@ -181,25 +182,67 @@ for d in (0, 1):
     LOG.append(f'I skin {d}: {len(B["P"])} pieces, {G.number_of_edges()} bonds, faces {fc} -> GP({h},0)')
 cp, cc, r = cage_part(B, geodesic(2, 0), np.eye(3), BLUE, 0.0042, F5I); assert cc == {5: 12, 6: 30} and cage_fits(cp, s['E'], DIR_I)
 scB.append(scene(cp, DIR_I, s['E'])); LOG.append(f'GP(2,0) beside skin 1: faces {cc}, pentagons on the same axes, mean radius {r:.4f}; skin 1 pentagons ringed by full pieces')
-# chiral set (2,1): slate
-P21 = geodesic(2, 1); T21, Hh, deg = tets_from_hull(P21)
+# chiral sets (2,1), (3,1), (3,2) (DICTO 3 Dec: "yes go ahead with 4 rows"): each row one neutral colour. Checks as chiral_sets.py: the
+# hull is the geodesic triangulation (10T + 2 corners, 20T triangles, 12 of degree 5, the rest 6); shapes up to rotation and up to mirror,
+# all of one hand; body: 3 bonds at every piece, bonds = 3n/2, 12 pentagons and 10T - 10 hexagons; automorphisms counted (cap 121).
 def shape_key(tri):
     A, Bv, C = (np.array(x) for x in tri); out = []
     for X, Y, Z in ((A, Bv, C), (Bv, C, A), (C, A, Bv)):
         s_ = np.sign(np.dot(np.cross(Y - X, Z - X), X))
         out.append(tuple(round(v, 6) for v in (np.linalg.norm(X), np.linalg.norm(Y), np.linalg.norm(Z), np.linalg.norm(Y - X), np.linalg.norm(Z - Y), np.linalg.norm(X - Z), s_)))
     return min(out)
-keys = sorted({shape_key(t) for t in T21}, key=lambda k: -sum(k[3:6])); assert len(keys) == 3
-cls = [keys.index(shape_key(t)) for t in T21]; ncls = collections.Counter(cls)
-assert all(k[6] == 1 for k in keys)                                   # every triangle counterclockwise from outside: one hand
 DIR_C = DIR_I
-B = build(T21, 0); G = B['G']; fc = faces_count(G); assert len(B['P']) == 140 and fc == {5: 12, 6: 60}
-scB.append(scene(skin_scene(B, SLATE, DIR_C, None, 0.0042, 0), DIR_C))
-s = scene(skin_scene(B, SLATE, DIR_C, SHRINK, 0.0040, 0.0050), DIR_C); scB.append(s)
-cp, cc, r = cage_part(B, P21, np.eye(3), SLATE, 0.0040, F5I); assert cc == {5: 12, 6: 60} and cage_fits(cp, s['E'], DIR_C)
-scB.append(scene(cp, DIR_C, s['E']))
-LOG.append(f'GP(2,1) set: 140 heptahedra, shapes {dict(sorted(ncls.items()))}, one hand; body {G.number_of_edges()} bonds, faces {fc}; GP(2,1) beside it (polar of the same triangulation): faces {cc}, mean radius {r:.4f}')
-INFO['B']['C'] = [len(B['P']), G.number_of_edges(), [ncls[i] for i in range(3)]]
+def flag_automorphisms(G):
+    """automorphisms of a 3-connected plane graph, counted on its (unique) embedding: each is fixed by where it sends one dart and
+    whether it keeps or reverses the rotation; try every target dart, both senses, and keep the maps that are automorphisms.
+    Returns (orientation-keeping, orientation-reversing)."""
+    ok, emb = nx.check_planarity(G); assert ok
+    rot = {v: list(emb.neighbors_cw_order(v)) for v in G}
+    def nxt(v, w, sense):                                             # the neighbour after w round v (cw or ccw)
+        L = rot[v]; return L[(L.index(w) + sense) % len(L)]
+    u0 = next(iter(G)); v0 = rot[u0][0]; res = [0, 0]
+    for x in G:
+        for y in rot[x]:
+            for sense, idx in ((1, 0), (-1, 1)):
+                m = {u0: x}; stack = [(u0, v0, x, y)]; good = True; seen_d = set()
+                while stack and good:
+                    a_, b_, c_, d_ = stack.pop()
+                    if (a_, b_) in seen_d: continue
+                    seen_d.add((a_, b_))
+                    if m.get(b_, d_) != d_ or (b_ not in m and d_ in m.values()): good = False; break
+                    m[b_] = d_
+                    if len(rot[a_]) != len(rot[c_]): good = False; break
+                    w, z = b_, d_
+                    for _ in range(len(rot[a_])):
+                        stack.append((a_, w, c_, z)); stack.append((w, a_, z, c_))
+                        w, z = nxt(a_, w, 1), nxt(c_, z, sense)
+                if good and len(m) == G.number_of_nodes() and all(G.has_edge(m[p], m[q]) for p, q in G.edges()): res[idx] += 1
+    return tuple(res)
+
+def chiral_row(h, k, col, nshapes):
+    Tn = h * h + h * k + k * k; Pg = geodesic(h, k); Tg, Hh, deg = tets_from_hull(Pg)
+    tri_ok = len(Pg) == 10 * Tn + 2 and len(Tg) == 20 * Tn and sorted(collections.Counter(deg.values()).items()) == [(5, 12), (6, 10 * Tn - 10)]
+    keys = sorted({shape_key(t) for t in Tg}, key=lambda q: -sum(q[3:6])); rot, mir = shape_classes(Tg)
+    cls = [keys.index(shape_key(t)) for t in Tg]; ncls = collections.Counter(cls)
+    B = build(Tg, 0); G = B['G']; fc = faces_count(G); n = G.number_of_nodes(); nb = G.number_of_edges()
+    aut, aut_rev = flag_automorphisms(G)
+    ok_ = (tri_ok and len(keys) == nshapes and rot == mir == nshapes and all(q[6] == 1 for q in keys) and set(dict(G.degree()).values()) == {3}
+           and n == 20 * Tn and 2 * nb == 3 * n and fc == {5: 12, 6: 10 * Tn - 10} and aut == 60 and aut_rev == 0)
+    LOG.append(f'GP({h},{k}) set: hull is the geodesic triangulation: {tri_ok}; {n} heptahedra, {rot} shapes up to rotation, {mir} up to mirror, '
+               f'all one hand: {all(q[6] == 1 for q in keys)}; shape counts {[ncls[i] for i in range(len(keys))]}; body {nb} bonds (3n/2 = {3 * n // 2}), degree 3, '
+               f'faces {fc}; automorphisms {aut} keeping and {aut_rev} reversing orientation: {"ok" if ok_ else "FAIL"}')
+    assert ok_
+    scB.append(scene(skin_scene(B, col, DIR_C, None, 0.0042 if n < 200 else 0.0036, 0), DIR_C))
+    s = scene(skin_scene(B, col, DIR_C, SHRINK, 0.0040 if n < 200 else 0.0034, 0.0050 if n < 200 else 0.0042), DIR_C); scB.append(s)
+    cp, cc, r = cage_part(B, Pg, np.eye(3), col, 0.0040 if n < 200 else 0.0034, F5I); assert cc == fc and cage_fits(cp, s['E'], DIR_C)
+    scB.append(scene(cp, DIR_C, s['E']))
+    LOG.append(f'   GP({h},{k}) beside it (polar of the same triangulation): faces {cc}, mean radius {r:.4f}')
+    return [n, nb, [ncls[i] for i in range(len(keys))], fc[6], aut]
+INFO['B']['C'] = chiral_row(2, 1, SLATE, 3)
+INFO['B']['C31'] = chiral_row(3, 1, TAUPE, 5)
+INFO['B']['C32'] = chiral_row(3, 2, SAGE, 7)
+write(os.path.join(OUT, 'every.html'), scB)
+scS = []
 # octahedron build (DICTO 3 Dec): 8 half-cubes. Checks: hull corners = the 24 vertices of the truncated octahedron, volumes add to its
 # volume; bond network (model, d = 0) = every pentagon contact of the real pieces (all pairs clipped), isomorphic to the cube graph.
 TO = np.array(sorted(set(q for p in itertools.permutations((0, 1, 2)) for s_ in itertools.product((-1, 1), repeat=3) for q in [tuple(a * b for a, b in zip(p, s_))])), float)
@@ -226,8 +269,8 @@ assert Go.number_of_edges() == 12 and set(dict(Go.degree()).values()) == {3} and
 LOG.append(f'octahedron body: 8 half-cubes, hull corners = the 24 vertices of the truncated octahedron: {hullv == tov}; volumes {vols:.6f} = {Ht.volume:.6f}; '
            f'network: 12 bonds = every pentagon contact ({len(pent_pairs)}), other contacts {dict(other)}, isomorphic to the cube graph: {cube_iso}')
 INFO['B']['O'] = [8, 12]
-scB.append(scene(skin_scene(Bo, YELLOW, DIR_K, None, 0.0045, 0, pull=0.12), DIR_K))
-scB.append(scene(skin_scene(Bo, YELLOW, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K))     # same camera direction as the body, own framing
+scS.append(scene(skin_scene(Bo, YELLOW, DIR_K, None, 0.0045, 0, pull=0.12), DIR_K))
+scS.append(scene(skin_scene(Bo, YELLOW, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K))     # same camera direction as the body, own framing
 Vc = [p for p in itertools.product((-1, 1), repeat=3)]; Tc = []
 for f in FACES0(Vc, 2.0):
     Fc_ = tuple(sum(Vc[t][q] for t in f) / 4 for q in range(3))
@@ -237,8 +280,8 @@ Bc = build(Tc, 0); G = Bc['G']; fc = faces_count(G); assert len(Bc['P']) == 24 a
 LOG.append(f'cube body: 24 pieces, {G.number_of_edges()} bonds, faces {fc}')
 # DICTO 3 Dec (final, "yes do both"): no turn in the picture; one camera for all three bottom panels, down the 4-fold axis z with a 6 deg
 # tilt about the horizontal axis; each panel framed by its own extent, as in the other rows.
-scB.append(scene(skin_scene(Bc, GREEN, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K))
+scS.append(scene(skin_scene(Bc, GREEN, DIR_K, SHRINK, 0.0045, 0.0075), DIR_K))
 LOG.append('bottom row: camera down the 4-fold axis z, tilted 6 deg (direction (0, sin 6, cos 6)), up y, the same for all three panels; each framed by its own extent')
-write(os.path.join(OUT, 'every.html'), scB)
+write(os.path.join(OUT, 'swap.html'), scS)
 json.dump(INFO, open(os.path.join(OUT, 'info.json'), 'w'), indent=0)
 open(os.path.join(H, 'goldberg_scenes.log'), 'w').write('\n'.join(LOG) + '\nFINAL ok\n'); print('\n'.join(LOG)); print('FINAL ok')
