@@ -168,14 +168,18 @@
   "31": {
    "title": "The DICTO Ogdoecontahedron",
    "doi": "23404688",
-   "date": "2026-10-20",
-   "date_first": false
+   "date": "2026-11-05",
+   "date_first": false,
+   "version": 5,
+   "doi_v5": "23968833"
   },
   "31a": {
    "title": "The DICTO OCD Stella",
    "doi": "23430870",
-   "date": null,
-   "date_first": false
+   "date": "2026-10-20",
+   "date_first": false,
+   "version": 3,
+   "doi_v3": "23430871"
   },
   "32": {
    "title": "Inverted Shells: The Spheres of Dharma Turned Inside Out",
@@ -198,8 +202,10 @@
   "34a": {
    "title": "The DICTO Hecatogdoecontahedron",
    "doi": "23430868",
-   "date": null,
-   "date_first": false
+   "date": "2026-10-20",
+   "date_first": false,
+   "version": 2,
+   "doi_v2": "23430869"
   },
   "35": {
    "title": "Vajrayana",
@@ -210,14 +216,18 @@
   "35a": {
    "title": "The DICTO Metaxyhexecontahedron",
    "doi": "23430864",
-   "date": null,
-   "date_first": false
+   "date": "2026-10-20",
+   "date_first": false,
+   "version": 3,
+   "doi_v3": "23430865"
   },
   "35b": {
    "title": "The DICTO Palintriacontahedron",
    "doi": "23430866",
-   "date": null,
-   "date_first": false
+   "date": "2026-10-20",
+   "date_first": false,
+   "version": 2,
+   "doi_v2": "23430867"
   },
   "36": {
    "title": "Golden Bodhi Pyrochlore",
@@ -228,252 +238,324 @@
   "37": {
    "title": "The DICTO Ogdoecontahedron on the Octet Truss",
    "doi": "23457016",
-   "date": "2026-10-20",
-   "date_first": false
+   "date": "2026-11-05",
+   "date_first": false,
+   "version": 6,
+   "doi_v6": "24091154"
   },
   "37a": {
    "title": "The DICTO Ogdoecontahedron on the Gyrated Octet",
    "doi": "23484012",
-   "date": "2026-10-20",
-   "date_first": false
+   "date": "2026-11-05",
+   "date_first": false,
+   "version": 5,
+   "doi_v5": "23969696"
   },
   "38": {
    "title": "Universal PiTet",
    "doi": "23463305",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 3,
+   "doi_v3": "23463306"
   },
   "38a": {
    "title": "The DICTO Kepler–Poinsot–UP Cycle",
    "doi": "23464021",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 2,
+   "doi_v2": "23464022"
   },
   "39": {
    "title": "The DICTO OG Family",
    "doi": "23488944",
    "date": "2026-10-20",
+   "version": 2,
+   "doi_v2": "24037758",
    "date_first": true
   },
   "40": {
    "title": "The DICTO OG Family on Every Stacking",
    "doi": "23490114",
    "date": "2026-10-20",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23490115"
   },
   "41": {
    "title": "The DICTO Jewel",
    "doi": "23496353",
    "date": "2026-10-20",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23496354"
   },
   "42": {
    "title": "The DICTO Sunstar",
    "doi": "23497702",
    "date": "2026-10-20",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23497703"
   },
   "43": {
    "title": "DICTO Kyushindo Cores",
    "doi": "23532013",
    "date": "2026-10-21",
-   "date_first": true,
    "version": 3,
    "doi_v2": "24052506",
-   "doi_v3": "24153218"
+   "doi_v3": "24153218",
+   "date_first": true
   },
   "44": {
    "title": "Aristotle's Pyramid",
    "doi": "23529497",
    "date": "2026-10-21",
-   "date_first": true
+   "date_first": true,
+   "version": 4,
+   "doi_v4": "23930107"
   },
   "45": {
    "title": "The Reuleaux Platonic Solids",
    "doi": "23529499",
    "date": "2026-10-21",
+   "version": 3.1,
+   "doi_v3_1": "24429543",
    "date_first": true
   },
   "47": {
    "title": "Every Mix of the Platonic Solids Fills Space",
    "doi": "23551326",
    "date": "2026-10-22",
+   "version": 3,
+   "doi_v3": "23551327",
    "date_first": true
   },
   "48": {
    "title": "The Golden Split",
    "doi": "23596362",
    "date": "2026-10-23",
-   "date_first": true,
    "version": 2,
-   "doi_v2": "24123953"
+   "doi_v2": "24123953",
+   "date_first": true
   },
   "49": {
    "title": "The Polyhedral Stretching Theorem",
    "doi": "23566671",
    "date": "2026-10-22",
-   "date_first": true
+   "date_first": true,
+   "version": 2,
+   "doi_v2": "23566672"
   },
   "50": {
    "title": "One Move Each",
    "doi": "23606894",
    "date": "2026-10-23",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23606895"
   },
   "51": {
    "title": "The Delian Bond",
    "doi": "23606828",
    "date": "2026-10-24",
-   "date_first": true
+   "date_first": true,
+   "version": 2,
+   "doi_v2": "24591717"
   },
   "52": {
    "title": "The Web of Bonds",
    "doi": "23629252",
    "date": "2026-10-25",
-   "date_first": true,
    "version": 2,
-   "doi_v2": "24123954"
+   "doi_v2": "24123954",
+   "date_first": true
   },
   "53": {
    "title": "The Global Web of Bonds",
    "doi": "23631140",
    "date": "2026-10-25",
-   "date_first": true,
-   "version": 3,
+   "version": 4,
    "doi_v2": "24066437",
-   "doi_v3": "24123962"
+   "doi_v3": "24123962",
+   "doi_v4": "24409074",
+   "date_first": true
   },
   "54": {
    "title": "One Turn Is a Gnomon",
    "doi": "23633365",
    "date": "2026-10-25",
+   "version": 3,
+   "doi_v3": "24409083",
    "date_first": true
   },
   "55": {
    "title": "David and Goliath",
    "doi": "23632358",
    "date": "2026-10-25",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23632359"
   },
   "56": {
    "title": "Sonsam and Lahdeli",
    "doi": "23635823",
    "date": "2026-10-25",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23635824"
   },
   "57": {
    "title": "The Rule of Halves",
    "doi": "23647898",
    "date": "2026-10-26",
+   "version": 2,
+   "doi_v2": "24091619",
    "date_first": true
   },
   "58": {
    "title": "From the Octet to Every Stacking: the Web of Bonds",
    "doi": "23665944",
    "date": "2026-10-26",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23665945"
   },
   "59": {
    "title": "The Icosaxes Hexa: Bloom, Bud and Seed",
    "doi": "23677485",
-   "date": "2026-10-27",
-   "date_first": false
+   "date": "2026-11-10",
+   "date_first": false,
+   "version": 3,
+   "doi_v3": "24091680"
   },
   "60": {
    "title": "DICTO Janus c/h Pyrochlore",
    "doi": "23678750",
    "date": "2026-10-27",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23678751"
   },
   "61": {
    "title": "The Swap Rule",
    "doi": "23682596",
    "date": "2026-10-27",
-   "date_first": false
+   "date_first": false,
+   "version": 2,
+   "doi_v2": "23683033"
   },
   "62": {
    "title": "Shadows of the Fourth Dimension",
    "doi": "23687223",
    "date": "2026-10-27",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23687224"
   },
   "63": {
    "title": "The White Queen 600-cell",
    "doi": "23690856",
    "date": "2026-10-28",
-   "date_first": false
+   "date_first": false,
+   "version": 3,
+   "doi_v3": "23717227"
   },
   "64": {
    "title": "The Swap Rule in Crystals",
    "doi": "23709753",
    "date": "2026-10-28",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23709754"
   },
   "65": {
    "title": "The Red Queen 120-cell",
    "doi": "23716140",
    "date": "2026-10-28",
-   "date_first": false
+   "date_first": false,
+   "version": 2,
+   "doi_v2": "23717292"
   },
   "66": {
    "title": "The Focus",
    "doi": "23717687",
    "date": "2026-10-28",
-   "date_first": false
+   "date_first": false,
+   "version": 2,
+   "doi_v2": "23717731"
   },
   "67": {
    "title": "Random Stackings and Stacking Faults",
    "doi": "23718636",
    "date": "2026-10-28",
-   "date_first": false
+   "date_first": false,
+   "version": 3
   },
   "68": {
    "title": "Real Polytypes and the Hexagonality Law",
    "doi": "23719275",
    "date": "2026-10-28",
-   "date_first": false
+   "date_first": false,
+   "version": 2,
+   "doi_v2": "23719276"
   },
   "69": {
    "title": "The Hexagonality Law and the Fibonacci Stacking",
    "doi": "23721038",
    "date": "2026-10-28",
-   "date_first": false
+   "date_first": false,
+   "version": 2,
+   "doi_v2": "23723070"
   },
   "70": {
    "title": "The Hexagonality Law in Real Materials II",
    "doi": "23723565",
    "date": "2026-10-28",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23723566"
   },
   "71": {
    "title": "The Hexagonality Law in Real Materials III",
    "doi": "23726064",
    "date": "2026-10-28",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23726065"
   },
   "72": {
    "title": "The Hexagonality Law in Real Materials IV",
    "doi": "23728287",
    "date": "2026-10-28",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23728288"
   },
   "73": {
    "title": "The Hexagonality Law in Real Materials V",
    "doi": "23728921",
    "date": "2026-10-28",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "23728922"
   },
   "74": {
    "title": "Spin Ice and Kagome Magnets on Every Stacking",
    "doi": "23730421",
    "date": "2026-10-28",
+   "version": 2,
+   "doi_v2": "24038200",
    "date_first": true
   },
   "75": {
    "title": "HexOct: Two Tiles for Every Stacking",
    "doi": "23737639",
-   "date": "2026-10-29",
-   "date_first": false
+   "date": "2026-11-10",
+   "date_first": false,
+   "version": 3,
+   "doi_v3": "24091361"
   },
   "76": {
    "title": "Between the Queens",
@@ -491,31 +573,41 @@
    "title": "Face to Face: A New Law of Aristotle's Pyramids",
    "doi": "23779962",
    "date": "2026-10-30",
+   "version": 2,
+   "doi_v2": "24091292",
    "date_first": true
   },
   "78": {
    "title": "The Truncated Icosahedron Star (TI Star)",
    "doi": "23782577",
    "date": "2026-11-03",
-   "date_first": false
+   "date_first": false,
+   "version": 3,
+   "doi_v3": "23790480"
   },
   "79": {
    "title": "Star Cores of DICTO's Solids",
    "doi": "23822905",
-   "date": "2026-11-01",
-   "date_first": false
+   "date": "2026-11-10",
+   "date_first": false,
+   "version": 4,
+   "doi_v4": "24091337"
   },
   "80": {
    "title": "The Gains of DICTO's Growth Rule",
    "doi": "23822907",
    "date": "2026-10-31",
-   "date_first": false
+   "date_first": false,
+   "version": 3,
+   "doi_v3": "24091353"
   },
   "81": {
    "title": "Core Cycles: when the cores of DICTO's star chains alternate",
    "doi": "23846772",
    "date": "2026-11-01",
-   "date_first": true
+   "date_first": true,
+   "version": 2,
+   "doi_v2": "24091347"
   },
   "83": {
    "title": "Knitting vs Crocheting Crystals (HexOct)",
@@ -530,13 +622,17 @@
    "title": "The Window Law",
    "doi": "23848832",
    "date": "2026-11-01",
-   "date_first": true
+   "date_first": true,
+   "version": 2,
+   "doi_v2": "24091144"
   },
   "85": {
    "title": "Eccentric Pieces",
    "doi": "23850490",
    "date": "2026-11-02",
-   "date_first": false
+   "date_first": false,
+   "version": 3,
+   "doi_v3": "23850491"
   },
   "86": {
    "title": "The HexOct Family",
@@ -548,14 +644,14 @@
    "title": "DICTO Vacuus Solids",
    "doi": "23896015",
    "date": "2026-11-03",
-   "date_first": true,
    "version": 3,
-   "doi_v3": "24123971"
+   "doi_v3": "24123971",
+   "date_first": true
   },
   "88": {
    "title": "Every Platonic Solid Has Exactly Two Golden Cuts",
    "doi": "23896439",
-   "date": "2026-11-03",
+   "date": "2026-11-11",
    "date_first": false,
    "version": 4,
    "doi_v4": "24123978"
@@ -578,34 +674,41 @@
    "doi": "23931389",
    "date": "2026-11-03",
    "date_first": true,
-   "draft": false
+   "draft": false,
+   "version": 2,
+   "doi_v2": "24091287"
   },
   "92": {
    "title": "Aristotle's Pyramid in Layers",
    "doi": "10.5281/zenodo.23931608",
    "date": "2026-11-04",
    "date_first": true,
-   "draft": false
+   "draft": false,
+   "version": 3,
+   "doi_v3": "24091376"
   },
   "93": {
    "title": "One Double Pyramid, Two Splits",
    "doi": "10.5281/zenodo.23933666",
    "date": "2026-11-04",
-   "date_first": true,
    "version": 4,
-   "doi_v4": "24123981"
+   "doi_v4": "24123981",
+   "date_first": true
   },
   "94": {
    "title": "The Silent Golden Station",
    "doi": "10.5281/zenodo.23934349",
    "date": "2026-11-04",
+   "version": 3,
    "date_first": true
   },
   "95": {
    "title": "Pentagons for the Kites",
    "doi": "10.5281/zenodo.23968270",
    "date": "2026-11-05",
-   "date_first": true
+   "date_first": true,
+   "version": 4,
+   "doi_v4": "24029393"
   },
   "96": {
    "title": "Reading the Voids",
@@ -617,8 +720,7 @@
    "title": "The DICTO Yantra: Unique and Traditional, Exact but Not Constructible",
    "doi": "24052633",
    "date": "2026-11-08",
-   "date_first": true,
-   "version": 8,
+   "version": 9,
    "doi_v2": "24061031",
    "doi_v1": "24052634",
    "doi_v3": "24092662",
@@ -641,43 +743,54 @@
    ],
    "doi_v6": "24389344",
    "doi_v7": "24390460",
-   "doi_v8": "24393733"
+   "doi_v8": "24393733",
+   "doi_v9": "24491365",
+   "date_first": true
   },
   "97": {
    "title": "Narcissus Keyed",
    "doi": "24005567",
    "date": "2026-11-06",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "24005568"
   },
   "98": {
    "title": "Narcissus and Covenant",
    "doi": "24005929",
    "date": "2026-11-06",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "24005930"
   },
   "99": {
    "title": "Plato's Five in the Octet",
    "doi": "24012439",
    "date": "2026-11-07",
-   "date_first": true
+   "date_first": true,
+   "version": 2,
+   "doi_v2": "24015400"
   },
   "100": {
    "title": "The Dehn Test Picks the Lone Tilers",
    "doi": "24030326",
    "date": "2026-11-07",
+   "version": 2,
+   "doi_v2": "24091212",
    "date_first": true
   },
   "101": {
    "title": "Held by Shape Alone",
    "doi": "24030328",
    "date": "2026-11-07",
-   "date_first": true
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "24030329"
   },
   "102": {
    "title": "Every Site Hears the Same: the Loop Equality Is a Theorem",
    "doi": "24037664",
    "date": "2026-11-07",
-   "date_first": true,
    "version": 6,
    "doi_v3": "24125334",
    "aixiv": "2611.01038",
@@ -685,28 +798,29 @@
    "doi_v5": "24239466",
    "doi_v6": "24241321",
    "aixiv_version": 6,
-   "v6_released": "2026-11-15: Theorems A, B, Corollary A, Lemmas 5-7, Figure 4 (differences of Theorem 5 proved; constants Guttmann-Jensen); cites Herrero 2014 (SAWs on ice Ih/Ic differ at length 15; polygons first at 18), Conway-Sloane 1997, Xu-Lin-Zhang (S_h vs S_c open, not decided); aiXiv v6 same file, sha256 073ee846605f80ea94ad25a21b30044b8feba0d8bd02546aa95289a968620bca"
+   "v6_released": "2026-11-15: Theorems A, B, Corollary A, Lemmas 5-7, Figure 4 (differences of Theorem 5 proved; constants Guttmann-Jensen); cites Herrero 2014 (SAWs on ice Ih/Ic differ at length 15; polygons first at 18), Conway-Sloane 1997, Xu-Lin-Zhang (S_h vs S_c open, not decided); aiXiv v6 same file, sha256 073ee846605f80ea94ad25a21b30044b8feba0d8bd02546aa95289a968620bca",
+   "date_first": true
   },
   "104": {
    "title": "Scutoid Tissues in Four Dimensions",
    "doi": "24111864",
    "date": "2026-11-10",
-   "date_first": true,
    "version": 3,
    "doi_v2": "24122272",
    "doi_v1": "24111865",
-   "doi_v3": "24122364"
+   "doi_v3": "24122364",
+   "date_first": true
   },
   "105": {
    "title": "DICTO 1:2 Truncated Octahedron: The 4D Vacuus of the Permutohedron",
    "doi": "24121177",
    "date": "2026-11-11",
-   "date_first": true,
    "version": 4,
    "doi_v2": "24122019",
    "doi_v1": "24121178",
    "doi_v3": "24122514",
-   "doi_v4": "24142706"
+   "doi_v4": "24142706",
+   "date_first": true
   },
   "106": {
    "title": "One World for the Platonic Solids",
@@ -736,19 +850,18 @@
    "title": "Silent Running: Twisted Silence",
    "doi": "24272473",
    "date": "2026-11-16",
-   "date_first": true,
    "version": 2,
    "doi_v1": "24272474",
    "doi_v2": "24295161",
    "notes": [
     "Version 2 published 17 Nov 2026 (10.5281/zenodo.24295161): referee attack (17 findings) and external review applied; W(H4) 16-dim classes proved products (no longer open); spin values ±i√3, ±i√2; census partly reproduced independently; solids named Golden Truncated 5-cell / Golden Cantellated 5-cell (DICTO)."
-   ]
+   ],
+   "date_first": true
   },
   "110": {
    "title": "Walls of Silence: The Walls of the 4D 600-cell and 120-cell",
    "doi": "24272477",
    "date": "2026-11-16",
-   "date_first": true,
    "version": 3,
    "doi_v1": "24272478",
    "doi_v2": "24296556",
@@ -757,14 +870,14 @@
     "Version 3 published 20 Nov 2026 (10.5281/zenodo.24379599): new Section 9, the integer Queens E7 and E8 (Theorems D and E, Table 5, references [22]-[27]; study 2026-11-18-integer-queens); meta-line commit a6662353; DICTO read ok.",
     "Version 2 published 17 Nov 2026 (10.5281/zenodo.24296556): subtitle 'The Walls of the 4D 600-cell and 120-cell'; cross walls justified from the 25 inscribed 24-cells; second implementation of the exact arguments; optimality of the fewest covers of Theorem B' (d) (16, 16, 22) certified by DRAT proofs checked by drat-trim (studies/2026-11-17-independent-checks/110-exact/cert); intersection-lattice data (Appendix B); names Golden Truncated / Cantellated 5-cell.",
     "Next version (DICTO 18 Nov 2026, revised same day): new Section 9, the integer Queens E7 and E8 (study 2026-11-18-integer-queens; Theorem D: only W(E7), W(E8) can hide S_{n+1}, n >= 5; Theorem E: root orbits hidden through cross walls only, no plate on a hidden E mirror) (heptagon: one clause only, Occam, DICTO 18 Nov). The fair 14-face die chapter (DICTO: Lucky 7) was MOVED OUT on DICTO's word (does not earn its place in #110): held at papers/lucky-7-die-chapter-held.html for the shape language (sphere as perfect value) or its own short paper; OEIS Entry 8 (r/R = cot(2pi/7)) waits for that home."
-   ]
+   ],
+   "date_first": true
   },
   "111": {
    "title": "Equanimity: Fair Dice and the Regular Polygons Hidden in Their Vacuus",
    "doi": "24379796",
    "date": "2026-11-20",
-   "date_first": true,
-   "version": 1,
+   "version": 2.1,
    "doi_v1": "24379797",
    "notes": [
     "Published 20 Nov 2026 (Version 1, 10.5281/zenodo.24379797; folder papers/2026-11-18-equanimity; studies 2026-11-18-fair-32-die parts 1-7, ledger entries 312-318).",
@@ -772,7 +885,9 @@
     "Open (§7): which lines put the polygon in the lengths (four do: C ∩ O, O ∩ RD, O ∩ D, D ∩ I); the fields of the radii of T ∩ D and of the 42- and 50-face dice; lines with faces off the axes; the physical fair point of a printed die against the solid-angle one.",
     "Links: #87 (the Vacuus read on the dice); The Golden Ladder Ch. 3A §5.4; followed by #112 (all fair dice of the two frames) and #113 (the 14- and 18-face dice in the Lean canon).",
     "Errata: none."
-   ]
+   ],
+   "doi_v2_1": "24429547",
+   "date_first": true
   },
   "112": {
    "title": "Fair Dice — The Aequi: Enumerating the Innumerable",
@@ -793,8 +908,7 @@
    "title": "The Dehn Canon: Hilbert's Third Problem, Machine-Checked",
    "doi": "24383552",
    "date": "2026-11-20",
-   "date_first": true,
-   "version": 2,
+   "version": 3,
    "doi_v1": "24383553",
    "palomar": {
     "id": "PALOMAR-2026-11-20-000003",
@@ -818,14 +932,15 @@
     "Errata: none.",
     "Version 2 published 20 Nov 2026 (10.5281/zenodo.24391370): the Palomar registration of the Lean statements [33]."
    ],
-   "doi_v2": "24391370"
+   "doi_v2": "24391370",
+   "doi_v3": "24491307",
+   "date_first": true
   },
   "114": {
    "title": "Scutoid Tissues in Space and Time",
    "doi": "24384789",
    "date": "2026-11-20",
-   "date_first": true,
-   "version": 2,
+   "version": 3.1,
    "doi_v1": "24384790",
    "notes": [
     "Published 20 Nov 2026 (Version 1, 10.5281/zenodo.24384790; subtitle: births, swaps and deaths counted in every direction; folder papers/2026-11-20-scutoid-tissues; studies 2026-11-15-event-logger, -grains-polycrystals, -sun-granulation, -earth-plates, -atmosphere-seaice, -tissue-null-models, and the Sun studies of 17-18 Nov, ledger entries 297, 299-301).",
@@ -835,14 +950,15 @@
     "Errata: none.",
     "Version 2 published 20 Nov 2026 (10.5281/zenodo.24396097): figures redrawn with hidden lines; no result changes."
    ],
-   "doi_v2": "24396097"
+   "doi_v2": "24396097",
+   "doi_v3_1": "24429535",
+   "date_first": true
   },
   "116": {
    "title": "The Dehn–Hadwiger invariant in four dimensions",
    "doi": "24393967",
    "date": "2026-11-20",
-   "date_first": true,
-   "version": 2,
+   "version": 5,
    "doi_v1": "24393968",
    "notes": [
     "Published 20 Nov 2026 (Version 1, 10.5281/zenodo.24393968; folder papers/2026-11-20-dehn-hadwiger-4d; studies 2026-11-20-palomar-dehn4d, 2026-11-20-600cell-5cell-zero (Parts 1 and 2), 2026-11-20-palomar-next-prescore; audit 276 checks).",
@@ -850,14 +966,15 @@
     "Palomar entry E2 prepared: public repo dehn-hadwiger-4d-lean, request id dehnhad4d001; citations being added before DICTO submits.",
     "Version 2 published 20 Nov 2026 (10.5281/zenodo.24396156): figures redrawn with hidden lines; no result changes."
    ],
-   "doi_v2": "24396156"
+   "doi_v2": "24396156",
+   "doi_v5": "24491332",
+   "date_first": true
   },
   "115": {
    "title": "Ten Faces in Every Zone: Grünbaum's Question at k = 10 — The DICTO Grünbaum–Escher Triacontahedron (GET A and GET B)",
    "doi": "24389006",
    "date": "2026-11-20",
-   "date_first": true,
-   "version": 2,
+   "version": 3,
    "doi_v1": "24389007",
    "notes": [
     "Published 20 Nov 2026 (Version 1, 10.5281/zenodo.24389007; folder papers/2026-11-20-grunbaum-k10; studies 2026-11-20-palomar-grunbaum, 2026-11-20-hall-2016-check).",
@@ -865,7 +982,9 @@
     "Palomar: submitted 20 Nov 2026 (entry grunbaum-k10-lean, commit a6b16c2); verification passed; awaiting registration id.",
     "Version 2 published 20 Nov 2026 (10.5281/zenodo.24396137): figures redrawn with hidden lines; no result changes."
    ],
-   "doi_v2": "24396137"
+   "doi_v2": "24396137",
+   "doi_v3": "24491349",
+   "date_first": true
   },
   "117": {
    "title": "From Dehn Packets to Scutoids: How the Fullerene Star Fills Space",
@@ -6724,7 +6843,8 @@
    {
     "result": "Three-corner-cut tetrahedron (edge e, cuts e/3) fills space: KNOWN, Conway & Torquato PNAS 103 (2006) 10612 ('the object of volume 24v obtained by replacing just one of them exactly tiles space'), full credit. Ours: exact check and renders; Dehn invariant (6e - 6kc) (x) arccos(1/3) forces c = e/k (k cut corners); k = 2, 3, 4 all fill space; pyrochlore reading (each pyrochlore tetrahedron fused with one cage); the 'only from tetrahedra' answer to Aristotle. Cleo-Icos case (DICTO 30 Nov): the classical centre pyramid of the icosahedron (the near-regular tetrahedron of the twenty-round-a-point near miss behind Aristotle's claim), three face corners cut at 1/3, fills space (affine image); the general 'every tetrahedron' step not found stated (no novelty claim).",
     "study": "2026-11-30-heptahedron-spacefiller",
-    "goes_to": "#122 next version (DICTO 30 Nov)"
+    "goes_to": "#126 Corollary 2 (Version 1, 1 Dec 2026, 10.5281/zenodo.24698638; Version 2, 3 Dec 2026, 10.5281/zenodo.24769694); earlier home \"#122 next version (DICTO 30 Nov)\" superseded",
+    "status": "published"
    },
    {
     "result": "Debrunner 1980 (every space-filling polyhedron has Dehn invariant zero) formalised in Lean: later project (DICTO 30 Nov), needed to make #122 v2 part (b) fully formal",
@@ -12817,6 +12937,8 @@
   "New papers #124, #125 (Version 2) and #126 (Version 2, with Theorem 8); #117–#126 enter their threads; #118 Version 2 and #123 Version 3 recorded. #127 is a draft and stands in 1.6, not as a paper.",
   "New names: DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris, Sphericus (working name, not yet in a paper); first appearances updated for Fullerene Star, Fullerene-Amber Cell, Rollerball, Rollerball-Amber Cell (#117), Resonus (#120); notes for Scutoid-Frusta (#118), Tacitus (#123), Cleo-Icos (#126). New concepts: Dehn packet, Hollow-straw transformation.",
   "Ten new gaps (1.3, last rows) from the study's Section 4, each with its map, source and engine legs; a missing leg reads \"to fetch\" or \"none yet\".",
-  "Eleven rows added to 1.6: the 21 November closures waiting for their drafts or next versions, and #127."
+  "Paper versions swept from every folder's zenodo-state.json (meta line where the state file gives no version): 64 entries raised to their current released version (e.g. #116 Version 5), with the latest-version DOI where the state file holds it (not for #67 and #94, whose state files are older than their released Version 3); #20, #27 (book records), #35, #36, #86, #89, #90, #96 (no version recorded) not changed. Waiting row \"three-corner-cut tetrahedron\" marked published in #126 (Corollary 2).",
+  "Eleven rows added to 1.6: the 21 November closures waiting for their drafts or next versions, and #127.",
+  "build.py does not check library paths or app links; for Version 2.5 the legs of the new gaps were checked by hand (library files on the reference host, app links from the site cards)."
  ]
 }
