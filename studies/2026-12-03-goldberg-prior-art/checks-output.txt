@@ -1,0 +1,23 @@
+candidate dirs 57
+3
+('L2', array([ 0.,  0., -1.]), array([-0.866,  0.5  ,  0.   ]), 8)
+('L2', array([ 0.,  0., -1.]), array([-0.866, -0.5  ,  0.   ]), 8)
+('L2', array([ 0.,  0., -1.]), array([ 0.,  1., -0.]), 8)
+hull vertices 6
+[[-1.15470054  0.         -0.81649658]
+ [-1.15470054  0.          0.        ]
+ [-0.28867514  1.5        -0.81649658]
+ [-0.28867514  1.5         0.        ]
+ [ 0.57735027  0.         -0.81649658]
+ [ 0.57735027  0.          0.        ]]
+z levels [np.float64(-0.816496581), np.float64(0.0)] height 0.816496581 h= 0.816496580927726
+z -0.816496581 sides [1.732051 1.732051 1.732051]
+z 0.0 sides [1.732051 1.732051 1.732051]
+samples 100212 cover counts [     0 100212]
+handedness dets [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+reflect z vertices 14 hull vol/2VN 1.0 face sizes [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+reflect z + rot60 vertices 14 hull vol/2VN 1.0 face sizes [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+--- hull vertices only
+reflect z V 11 faces 12 sizes [3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4] E 21 vol ok 1.0 z levels [np.float64(-1.0), np.float64(-0.5), np.float64(0.0), np.float64(0.5), np.float64(1.0)]
+rot180 about x-axis V 11 faces 12 sizes [3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4] E 21 vol ok 1.0 z levels [np.float64(-1.0), np.float64(-0.5), np.float64(0.0), np.float64(0.5), np.float64(1.0)]
+reflect z + rot60 V 14 faces 12 sizes [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4] E 24 vol ok 1.0 z levels [np.float64(-1.0), np.float64(-0.5), np.float64(0.0), np.float64(0.5), np.float64(1.0)]
