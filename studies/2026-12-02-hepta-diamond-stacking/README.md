@@ -1,0 +1,122 @@
+# The regular heptahedra and every diamond stacking (DICTO 2 Dec 2026)
+
+DICTO: "it sounds like there may be a proper heptahedra and diamond stacking" → "paper" (a new paper, his choice) → "run necessary
+to write it" + "app simulation for heptahedra" (Stackings World, his choice). With Claude (Anthropic).
+
+## Construction
+Regular tiling of the regular heptahedron (Conway–Torquato piece): H = tetrahedron (0,0,0),(3,3,0),(3,0,3),(0,3,3) with its three outer
+corners cut at 1/3; tiling H + L and 4 − H + L, L the fcc lattice (2,2,0),(2,0,2),(0,2,2). Cores (truncated tetrahedra) on diamond
+(quarter-cubic honeycomb, classical). Layer planes P_m: x − y − z = 4m, one per diamond double layer (spacing 4/√3).
+For a word w (one letter per plane): at each h plane turn everything above by 60° about the diamond bond along the plane's normal.
+The 60° turn about (1,−1,−1) is a rational matrix (entries in sixths), so every check is exact (Fractions).
+
+## Results (every_word.py, exact; run on the compute host)
+- Every plane P_m is free (no piece crosses it), so every turn, by any angle, still fills space (each half fills its half-space).
+- every_word_all.out: 9 layers, radius 12, 1140 pieces: **all 256 words of 8 letters** pass: every inner core has 4 bonds, bonded
+  cores share a whole hexagon, the letter of every bond across P_m is w_m (eclipsed = h, staggered = c), bonds inside a layer are c,
+  pyrochlore kept (each small-tetrahedron corner in exactly 2). FINAL ok.
+- every_word_long.out: 16 layers, radius 13, 2453 pieces: all c, all h, hc, hcc, Fibonacci (15 letters): all pass. FINAL ok.
+  (First try failed: lattice range too small for 16 layers; the all-c control caught it; range now scales with the box.)
+- Controls: all c = regular tiling (positive); upper half slid by (1,1,0) within the plane breaks the bonds (negative).
+
+## Faces in a layer plane (plane_faces.py / .out; found in the pilot; DICTO asked "why pentagons, is that properly fitting")
+Pentagon area = 7 triangle areas. Share of a face's area met across the plane:
+- c layer: a triangle lies on part of one pentagon; a pentagon meets one triangle (1/7) + one pentagon (6/7).
+- h layer: **a triangle meets one triangle whole**; a pentagon meets two pentagons (6/7 + 1/7).
+- Hexagons always meet whole hexagons (the bond). Shares add to 1: the plane is closed from both sides.
+- So the tiling is never face to face at pentagons (already so in the regular tiling); the letter shows at the triangles.
+  Paper wording: "fills space, hexagon to hexagon", not "face to face".
+
+## Open for the paper
+- written proof for all words (free planes + rigid turn + one h and one c plane checked; the runs are the check).
+- prior art: Conway–Torquato tilings, quarter-cubic honeycomb, diamond polytypes; list every source checked.
+- each site hears its letter: studies/2026-12-02-heptahedra-trd-and-stacking (sites_walks).
+
+## Contact network: sequences (contacts.py / contacts.out, exact; DICTO "yes add the sequences section to the paper")
+Two pieces are joined when they touch along a positive area. Contacts found two ways (exact coplanar clipping; points on each face
+located in the neighbour) agree on every inner piece; the neighbour rule taken from the box is consistent and closed, and counts are
+made on the infinite tiling. Pipeline check: hexagon contacts alone give the diamond shells 1, 4, 12, 24, 42, 64, 92. FINAL ok.
+- Every piece touches 10 pieces in every stacking (1 by its hexagon, the rest by triangles and pentagons).
+- Regular tiling (all c): coordination 1, 10, 33, 72, 127, 198, 285, 388, 507, 642, 793, 960, 1143, 1342, 1557;
+  closed walks 1, 0, 10, 18, 334, 1260, 16966, 90342, 1048894, 6818760, 72589000, 534911520, 5403643390, 43203679116, 423061803874.
+- All h: coordination 1, 10, 43, 107, 202, 331, ...; closed walks 1, 0, 10, 18, 286, 1350, 13528, ...
+- **A piece hears its letter at once**: in every word tested the coordination differs from the regular tiling's at shell 2 and the
+  closed walks at length 3 or 4 (pieces with an h plane next to them). Contrast: diamond's closed walks are the same for every
+  stacking (#102, Loop Equality). In hc and hcc the pieces split into two (hc) or three (hcc) sequences by their surroundings.
+- OEIS searched 2 Dec 2026 (control: 1,4,12,24,42,64,92 finds A008253 diamond): 1,10,33,72,127,198,285,388 / 10,18,334,1260,16966,90342 /
+  1,10,43,107,202,331,489: No results.
+- To do before any OEIS text: a second independent count of the closed walks (transfer matrix over the periodic rule).
+
+## Every stacking (every_stacking.py / .out; DICTO 2 Dec: "I conjecture that there are further stackings that we can prove for")
+Locality: counts to network distance 2 (closed walks to length 4) involve pieces within s-distance 2D = 10 (D = 5, the largest
+change of s along a contact, exact); their arrangement is fixed up to a rigid motion by the letters of the planes in that range
+(Theorem 2: layers move rigidly). So the 7 planes j-4 .. j+2 around a layer decide everything; all 2^7 = 128 patterns were built
+exactly (padding outside the window with c and with h: identical results for every pattern, the locality control). FINAL ok.
+Results, for EVERY stacking (any word, periodic or not):
+- every piece touches exactly 10 pieces;
+- only six value sets (contacts, shell 2, closed walks 3, 4) occur: (10,33,18,334) regular, (10,34,18,332), (10,38,16,316),
+  (10,38,20,302), (10,39,16,314), (10,43,18,286);
+- a piece's values depend only on the letters of the four nearest planes (its own two and one beyond each side);
+- own two planes include an h: never regular (shell 2 is 38, 39 or 43); own two planes c: regular, or 34 when the plane beyond
+  on one side is h (one of the two kinds of piece of the layer); every piece is regular exactly when those four planes are c.
+So DICTO's conjecture holds: Proposition 4 extends from the four computed stackings to every stacking.
+
+## Second, independent count (walks_box.py / .out; DICTO "continue with independent counts")
+No neighbour rule: one exact box of 8207 pieces per stacking (17 layers, radius 23), contacts by exact clipping, plain BFS and
+walk counting only at centres whose whole reach is complete. All c and all h: shells to n = 6 and closed walks to n = 10 equal
+contacts.out at both centres; a rim piece falls short (negative control). FINAL ok. The OEIS precondition "two independent counts"
+holds for these terms (shells n <= 6, closed walks n <= 10); longer terms rest on the rule method alone.
+
+## Lean (lean/DictoStacking; built on the compute host, Mathlib v4.35.0-rc2)
+- Stacking.lean: Proposition 1 (free_planes, _f3, _f4, no_free_plane_f1), the 60 degree turn (rot: keeps s, keeps lengths, order 6),
+  Theorem 2 (a) in general (turned_cover, turned_disjoint) and for every one-sided word and any axes (word_tiling). No sorry; axioms
+  propext, Classical.choice, Quot.sound.
+- Bonds.lean (2 Dec, job lean-bonds FINAL ok): Theorem 2 (b), bonds, at one c plane and one h plane, coordinates scaled by 6:
+  sq108 (the 32 vectors of bond length), bonds_c / bonds_h (at every core a bond-length vector reaches a core iff it is one of four
+  listed by s mod 24 and side), four, across (bonds cross the plane only along (6,-6,-6)), letters (staggered at c, eclipsed at h,
+  and not the other), turned_iff (the remainder description of the turned cores = the 60 degree turn). Same three axioms.
+- Technique note for the library: integer scaling + remainders turns "is a core" into Presburger arithmetic; omega proves it for all
+  integers once the cases are split by kind of core first (splitting by everything at once timed out).
+- Next: whole shared hexagons and corners in pairs (Theorem 2 (b), (c)); Proposition 3; the reduction (every plane of every word is
+  one of the two checked cases).
+- Hexagons.lean (2 Dec, job lean-hexagons FINAL ok): Theorem 2 (b), (c) at one h plane, scale 6. hexagons_h: across every bond
+  the 6 vertices of the two cores facing each other coincide (whole shared hexagon, also across the turned plane). corners_h:
+  every small-tetrahedron corner is a corner of exactly one other small tetrahedron (partner exists; among all cores whose small
+  tetrahedron could have that corner only these two do). Found on the way: next to the plane (H cores at s = -9, turned HI cores
+  at s = 9) some corners pair ACROSS the plane, farther out as in diamond; the first table (near cores only) was caught by Lean.
+  Axioms: propext, Classical.choice, Quot.sound. Technique: kind of core and near/far split FIRST; membership in an if-defined
+  list turned into plain conditions by a lemma (mem_Sm), since split_ifs does not split inside a membership.
+- Reduction.lean (2 Dec): axis_free (any two crossing bonds give the same turned tiling: the axes differ by 12(i, j, i-j), the turned
+  points by 12(j, j-i, i), a translation of the regular tiling), inThM_std / any_axis (so the bond and hexagon theorems hold for any
+  crossing bond as axis), plane_shift ((0,12,12) keeps the regular cores and lowers s by 24: every plane to the next). Standard
+  axioms. Technique: when omega times out on many unknowns, give it the algebra (shift lemmas proved by ring), then omega on few.
+- Compose.lean (3 Dec, DICTO "go ahead with the composition step"; jobs lean-compose, lean-compose-ctl, lean-compose2 FINAL ok):
+  Theorem 2 (b), (c) for EVERY one-sided word whose axes are diamond bonds crossing their planes (axesOK). composition: around
+  every plane s = 4m the two layers of the word's tiling are exactly the frame images (a motion keeping squared distances, of
+  integer points scaled 1/6) of a window of the reference inTh: across s = 0 (turned) for h, across s = -24 (regular on both
+  sides) for c. Then, in real coordinates of the word's tiling: four_bonds (every core has exactly four cores at distance sqrt 3),
+  hexagons (across every bond the six facing core vertices of the two ends are the same points), corners (every small-tetrahedron
+  corner is a corner of exactly one other piece), letters_across (other neighbours of the two ends of a bond across a plane:
+  squared distances 25/3 or 49/3 at h = eclipsed, 11 or 19 at c = staggered), letters_inside (bonds inside a layer: 11 or 19,
+  every word), piece_offsets (the offset tables are the core vertices at thirds of the tetrahedron's edges and the small
+  tetrahedron's corners O, Xi/3; all lie in the piece). Axioms: propext, Classical.choice, Quot.sound only.
+  Method: each core is read from its NEAR plane (distance 3/2 in s), where all its bonds and shared corners lie in that plane's
+  two layers; the neighbour across a layer's other plane is reached because the motions are affine (gw_diff) and a turn about a
+  line along (1,-1,-1) keeps displacements along it (dl_axis).
+  Negative controls (negctl_compose.py, all fail as they must; the unchanged copy compiles): letters swapped, five bonds,
+  h window for every plane, unpaired corner, hexagon of four, inside-layer bonds eclipsed, axes not crossing bonds.
+  Palomar layout prepared (not submitted, nothing pushed) on the compute host in a new folder hepta127-entry: Challenge/Solution,
+  16 theorems (Proposition 1, the turn, Theorem 2 (a), (b), (c), piece_offsets), namespace HeptaStacking; entry_check.sh builds
+  it, runs the comparator and a comparator negative control. Job hepta127-entry2 FINAL ok: build, all 16 theorems standard
+  axioms, comparator accepted by the Lean, NanoDa and con-ron kernels; Challenge with five bonds rejected ("statement do not
+  match"). Technique: Solution needs bridge lemmas (gw_eq, gZ_eq, ptw_eq, cores_eq, verts_eq) because a structurally recursive
+  definition does not unfold on a variable, so the copy and the library's gw are not unified by plain unfolding; the packages
+  must be hard-linked copies, since the comparator sandbox does not follow symlinks out of the entry folder.
+  Library: Compose.lean copied to the master library (lib/DictoStacking), vendored into the entry byte-identical.
+- Still open in Lean: Proposition 3 (face shares: areas; next), Proposition 4 (the finite walk count), two-sided words
+  (Lean words are one-sided: planes s = 4n, n <= 0, are c).
+- Naming to fix at the next Lean touch (not changed now): Stacking.lean's docstring calls H0 "the regular DICTO Heptahedron";
+  per the 2 Dec correction it is the regular (Conway-Torquato) heptahedron. The entry's Challenge/Solution already say so.
+
+## Correction (2 Dec 2026)
+The piece of this study is the regular heptahedron (regular tetrahedron, kept corner a vertex: edges at 60 degrees; Conway-Torquato), NOT the DICTO Heptahedron T of #126 (cut from the tetrahedron centre: edges at 109.47 degrees). Earlier text called it "T heptahedra"; corrected here, in the scripts comments and in #127. Found by the sound study (the T pair is the 109.47-degree rhombohedron).

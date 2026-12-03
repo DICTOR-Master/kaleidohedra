@@ -1,0 +1,15 @@
+layers 16 (15 planes inside), radius 13.0: 2453 pieces; every plane x - y - z = 4m free: True
+word ccccccccccccccc: faces (True, {'c triangle held by 1': 1026}); 4 bonds + whole hexagons True; letters as the word True; pyrochlore True; bonds {'across c': 512, 'inside c': 1538}
+PROGRESS 0.167 words
+word hhhhhhhhhhhhhhh: faces (True, {'h triangle held by 2': 1026}); 4 bonds + whole hexagons True; letters as the word True; pyrochlore True; bonds {'across h': 498, 'inside c': 1538}
+PROGRESS 0.333 words
+word hchchchchchchch: faces (True, {'c triangle held by 1': 514, 'h triangle held by 2': 512}); 4 bonds + whole hexagons True; letters as the word True; pyrochlore True; bonds {'across h': 249, 'inside c': 1538, 'across c': 256}
+PROGRESS 0.500 words
+word hcchcchcchcchcc: faces (True, {'c triangle held by 1': 694, 'h triangle held by 2': 332}); 4 bonds + whole hexagons True; letters as the word True; pyrochlore True; bonds {'across h': 168, 'inside c': 1538, 'across c': 332}
+PROGRESS 0.667 words
+word hchhchchhchhchc: faces (True, {'c triangle held by 1': 406, 'h triangle held by 2': 620}); 4 bonds + whole hexagons True; letters as the word True; pyrochlore True; bonds {'across h': 302, 'inside c': 1538, 'across c': 180}
+PROGRESS 0.833 words
+NEGATIVE control (upper half slid by (1,1,0) within the plane): faces (True, {'c triangle held by 1': 1026}), bonds kept False (at least one must be False)
+POSITIVE control (regular tiling, all c): True
+RESULT: every word tested is realised with the regular face pattern, cores on its diamond stacking: True (5 words)
+FINAL ok

@@ -1,0 +1,9 @@
+PROGRESS 1/8 positive_unchanged: exit 0, 0 errors
+PROGRESS 2/8 letters_swapped: exit 1, 2 errors; first: negctl/letters_swapped.lean:876:2: error: unsolved goals
+PROGRESS 3/8 five_bonds: exit 1, 1 errors; first: negctl/five_bonds.lean:641:63: error: unsolved goals
+PROGRESS 4/8 window_always_h: exit 1, 4 errors; first: negctl/window_always_h.lean:472:18: error: Application type mismatch: The argument
+PROGRESS 5/8 corner_unpaired: exit 1, 2 errors; first: negctl/corner_unpaired.lean:792:6: error: Tactic `left` failed: left tactic works for inductive types with exactly 2 constructors
+PROGRESS 6/8 hexagon_of_four: exit 1, 1 errors; first: negctl/hexagon_of_four.lean:708:35: error: Type mismatch
+PROGRESS 7/8 inside_eclipsed: exit 1, 2 errors; first: negctl/inside_eclipsed.lean:1123:4: error: Type mismatch
+PROGRESS 8/8 axis_not_a_bond: exit 1, 5 errors; first: negctl/axis_not_a_bond.lean:368:67: error: unsolved goals
+FINAL ok

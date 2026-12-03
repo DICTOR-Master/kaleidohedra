@@ -1,0 +1,7 @@
+pieces 633; axis through (Fraction(2, 1), Fraction(-3, 1), Fraction(-3, 1)), second axis through (Fraction(4, 1), Fraction(-3, 1), Fraction(-1, 1))
+(S1, a fact, not required) 120 and 240 degree turns about the bond are symmetries: False
+(S2) the 60 degree turn of the upper half about two different crossing bonds gives the same pieces: True (60 compared)
+(S3) every piece in one slab 4m-4 <= s <= 4m: True
+NEGATIVE: the 60 degree turn is not a symmetry of the regular tiling: True
+(S4) the lattice vector (0,2,2) moves every plane x - y - z = 4m to the next one down: True
+FINAL ok

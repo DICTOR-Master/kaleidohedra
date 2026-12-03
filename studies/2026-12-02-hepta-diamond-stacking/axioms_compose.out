@@ -1,0 +1,7 @@
+'DictoStacking.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.four_bonds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.hexagons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.letters_across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.letters_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoStacking.piece_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]

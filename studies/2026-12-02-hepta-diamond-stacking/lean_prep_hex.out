@@ -1,0 +1,54 @@
+every bond: the 6 vertices of each core facing it coincide (whole shared hexagon): True
+    ('bH', (-6, -6, 6), 's<0', 'f s<0') -> {'bHI'}
+    ('bH', (-6, 6, -6), 's<0', 'f s<0') -> {'bHI'}
+    ('bH', (6, -6, -6), 's<0', 'f s<0') -> {'bHI'}
+    ('bH', (6, -6, -6), 's<0', 'f s>0') -> {'tHI'}
+    ('bH', (6, 6, 6), 's<0', 'f s<0') -> {'bHI'}
+    ('bHI', (-6, -6, -6), 's<0', 'f s<0') -> {'bH'}
+    ('bHI', (-6, 6, 6), 's<0', 'f s<0') -> {'bH'}
+    ('bHI', (6, -6, 6), 's<0', 'f s<0') -> {'bH'}
+    ('bHI', (6, 6, -6), 's<0', 'f s<0') -> {'bH'}
+    ('tH', (-10, -2, -2), 's>0', 'f s>0') -> {'tHI'}
+    ('tH', (2, -2, 10), 's>0', 'f s>0') -> {'tHI'}
+    ('tH', (2, 10, -2), 's>0', 'f s>0') -> {'tHI'}
+    ('tH', (6, -6, -6), 's>0', 'f s>0') -> {'tHI'}
+    ('tHI', (-6, 6, 6), 's>0', 'f s<0') -> {'bH'}
+    ('tHI', (-6, 6, 6), 's>0', 'f s>0') -> {'tH'}
+    ('tHI', (-2, -10, 2), 's>0', 'f s>0') -> {'tH'}
+    ('tHI', (-2, 2, -10), 's>0', 'f s>0') -> {'tH'}
+    ('tHI', (10, 2, 2), 's>0', 'f s>0') -> {'tH'}
+every small-tetrahedron corner near the plane is a corner of exactly 2 small tetrahedra: True
+    ('bH', 'far below', (-3, -3, -9)) partners (offsets of the two owners): {((-6, -6, -18), (0, 0, 0))}
+    ('bH', 'far below', (-3, -9, -3)) partners (offsets of the two owners): {((-6, -18, -6), (0, 0, 0))}
+    ('bH', 'far below', (-9, -3, -3)) partners (offsets of the two owners): {((-18, -6, -6), (0, 0, 0))}
+    ('bH', 'far below', (-9, -9, -9)) partners (offsets of the two owners): {((-18, -18, -18), (0, 0, 0))}
+    ('bH', -9, (-3, -3, -9)) partners (offsets of the two owners): {((-6, -6, -18), (0, 0, 0))}
+    ('bH', -9, (-3, -9, -3)) partners (offsets of the two owners): {((-6, -6, -18), (0, 0, 0))}
+    ('bH', -9, (-9, -3, -3)) partners (offsets of the two owners): {((-18, -6, -6), (0, 0, 0))}
+    ('bH', -9, (-9, -9, -9)) partners (offsets of the two owners): {((-6, -6, -18), (0, 0, 0))}
+    ('bHI', 'far below', (3, 3, 9)) partners (offsets of the two owners): {((0, 0, 0), (6, 6, 18))}
+    ('bHI', 'far below', (3, 9, 3)) partners (offsets of the two owners): {((0, 0, 0), (6, 18, 6))}
+    ('bHI', 'far below', (9, 3, 3)) partners (offsets of the two owners): {((0, 0, 0), (18, 6, 6))}
+    ('bHI', 'far below', (9, 9, 9)) partners (offsets of the two owners): {((0, 0, 0), (18, 18, 18))}
+    ('bHI', -15, (3, 3, 9)) partners (offsets of the two owners): {((0, 0, 0), (6, 6, 18))}
+    ('bHI', -15, (3, 9, 3)) partners (offsets of the two owners): {((0, 0, 0), (6, 18, 6))}
+    ('bHI', -15, (9, 3, 3)) partners (offsets of the two owners): {((0, 0, 0), (18, 6, 6))}
+    ('bHI', -15, (9, 9, 9)) partners (offsets of the two owners): {((0, 0, 0), (18, 18, 18))}
+    ('tH', 'far above', (-3, -3, -9)) partners (offsets of the two owners): {((-6, -6, -18), (0, 0, 0))}
+    ('tH', 'far above', (-3, 3, -15)) partners (offsets of the two owners): {((-6, 6, -30), (0, 0, 0))}
+    ('tH', 'far above', (-5, 5, -7)) partners (offsets of the two owners): {((-10, 10, -14), (0, 0, 0))}
+    ('tH', 'far above', (3, 3, -9)) partners (offsets of the two owners): {((0, 0, 0), (6, 6, -18))}
+    ('tH', 15, (-3, -3, -9)) partners (offsets of the two owners): {((-6, -6, -18), (0, 0, 0))}
+    ('tH', 15, (-3, 3, -15)) partners (offsets of the two owners): {((-6, 6, -30), (0, 0, 0))}
+    ('tH', 15, (-5, 5, -7)) partners (offsets of the two owners): {((-10, 10, -14), (0, 0, 0))}
+    ('tH', 15, (3, 3, -9)) partners (offsets of the two owners): {((0, 0, 0), (6, 6, -18))}
+    ('tHI', 'far above', (-3, -3, 9)) partners (offsets of the two owners): {((-6, -6, 18), (0, 0, 0))}
+    ('tHI', 'far above', (3, -3, 15)) partners (offsets of the two owners): {((0, 0, 0), (6, -6, 30))}
+    ('tHI', 'far above', (3, 3, 9)) partners (offsets of the two owners): {((0, 0, 0), (6, 6, 18))}
+    ('tHI', 'far above', (5, -5, 7)) partners (offsets of the two owners): {((0, 0, 0), (10, -10, 14))}
+    ('tHI', 9, (-3, -3, 9)) partners (offsets of the two owners): {((0, 0, 0), (6, 6, 18))}
+    ('tHI', 9, (3, -3, 15)) partners (offsets of the two owners): {((0, 0, 0), (6, 6, 18))}
+    ('tHI', 9, (3, 3, 9)) partners (offsets of the two owners): {((0, 0, 0), (6, 6, 18))}
+    ('tHI', 9, (5, -5, 7)) partners (offsets of the two owners): {((0, 0, 0), (10, -10, 14))}
+all corner offsets (16 or fewer): 14
+FINAL ok

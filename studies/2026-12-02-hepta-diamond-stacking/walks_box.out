@@ -1,0 +1,9 @@
+all c: 8207 pieces, longest contact 2.8284; centre 3905: shells complete to 6: [1, 10, 33, 72, 127, 198, 285]; closed walks complete to 10: [1, 0, 10, 18, 334, 1260, 16966, 90342, 1048894, 6818760, 72589000]; equal to contacts.out: True
+all c: 8207 pieces, longest contact 2.8284; centre 3938: shells complete to 6: [1, 10, 33, 72, 127, 198, 285]; closed walks complete to 10: [1, 0, 10, 18, 334, 1260, 16966, 90342, 1048894, 6818760, 72589000]; equal to contacts.out: True
+   NEGATIVE: a rim piece's shells [1, 5, 16, 32] differ from the reference [1, 10, 33, 72]: True
+PROGRESS 0.5 all c
+all h: 8207 pieces, longest contact 3.3166; centre 3905: shells complete to 6: [1, 10, 43, 107, 202, 331, 489]; closed walks complete to 10: [1, 0, 10, 18, 286, 1350, 13528, 93380, 833142, 6685758, 58627930]; equal to contacts.out: True
+all h: 8207 pieces, longest contact 3.3166; centre 3938: shells complete to 6: [1, 10, 43, 107, 202, 331, 489]; closed walks complete to 10: [1, 0, 10, 18, 286, 1350, 13528, 93380, 833142, 6685758, 58627930]; equal to contacts.out: True
+   NEGATIVE: a rim piece's shells [1, 4, 19, 47] differ from the reference [1, 10, 43, 107]: True
+PROGRESS 1.0 all h
+FINAL ok

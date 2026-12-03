@@ -1,0 +1,12 @@
+layer c: face, side, [(other-side face, share of this face's area)] : count
+   (3, 'above', ((5, np.float64(1.0)),)) 10
+   (3, 'below', ((5, np.float64(1.0)),)) 12
+   (5, 'above', ((3, np.float64(0.1429)), (5, np.float64(0.8571)))) 12
+   (5, 'below', ((3, np.float64(0.1429)), (5, np.float64(0.8571)))) 12
+  areas: triangle 0.8660, pentagon 6.0622
+layer h: face, side, [(other-side face, share of this face's area)] : count
+   (3, 'above', ((3, np.float64(1.0)),)) 10
+   (3, 'below', ((3, np.float64(1.0)),)) 12
+   (5, 'above', ((5, np.float64(0.1429)), (5, np.float64(0.8571)))) 12
+   (5, 'below', ((5, np.float64(0.1429)), (5, np.float64(0.8571)))) 12
+  areas: triangle 0.8660, pentagon 6.0622
