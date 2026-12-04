@@ -10,7 +10,7 @@
 import { createLayeredWorld, ROLE } from './world-chains.js';
 import { t } from './i18n.js';
 import { HEPTA_COLOURS } from '../krp-core/src/polyhedra/hepta.js';
-import { HEPTA_SLIDER_KEYS, STOP_U, ZONES, MAX_DEPTH, maxDepthOf, MORPH_GREY, sOfU, stopOf, neighboursOf, buildCount, pieceAt, buildAt, tilingAt } from './hepta-slider-geometry.js';
+import { HEPTA_SLIDER_KEYS, STOP_U, ZONES, MAX_DEPTH, maxDepthOf, MORPH_GREY, sOfU, stopOf, neighboursOf, colourAt, buildCount, pieceAt, buildAt, tilingAt } from './hepta-slider-geometry.js';
 
 const shade = (c, f, to) => [16, 8, 0].reduce((x, sh) => x | (Math.round(((c >> sh) & 255) * (1 - f) + to * f) << sh), 0);
 const lighter = (c) => shade(c, 0.4, 255), darker = (c) => shade(c, 0.4, 0);
@@ -32,6 +32,16 @@ function caption(s, L, { size = 1, part = 'hull' } = {}) {
   if (part !== 'hull') return head;
   const d = depthOf(size);
   return `${head} · ${t('heptaSlider.depth', L, { d, n: buildCount(k, d).toLocaleString(L) })}`;
+}
+// DICTO 2026-12-04 ("when models show on slider there should be identification of the solid they pertain to"): the solid's name on
+// the stage, in a zone in its colour ("Dodecahedron"), in a band both names in the morph grey ("Dodecahedron → Icosahedron"); the
+// first letter capitalised where the language has capitals (the names are lower case for use inside a sentence).
+const capital = (w, L) => w.charAt(0).toLocaleUpperCase(L) + w.slice(1);
+export function stageLabel(s, L) {
+  const k = stopOf(s);
+  if (k) return { text: capital(name(k, L), L), colour: colourAt(s) };
+  const { a, b } = neighboursOf(s);
+  return { text: `${capital(name(a, L), L)} → ${capital(name(b, L), L)}`, colour: MORPH_GREY };
 }
 const item = (role, P) => [role, P.vertices, P.faces, null, {}];
 // DICTO 2026-12-03 ("image far too small"): centre each view on its own bounding box so it fills the screen.
@@ -65,5 +75,5 @@ export function createHeptaSliderWorld({ scene, fitView }) {
   return createLayeredWorld({ scene, fitView, name: 'heptaSlider', data: HEPTA_SLIDER_VIEWS, kinds: ['hepta'], prefix: 'heptaSlider',
     // Crystal: the block's other halves turn see-through, so each piece shows inside its parallelepiped
     glassRoles: { hepta: { has: (r) => /^hepta.*B$/.test(r) } },
-    defaultParts: { hepta: 'hull' }, hideRows: ['shells'], rowWords: { size: 'heptaSlider.expand' }, foldNote: true, startApart: 0, exactFit: true });
+    defaultParts: { hepta: 'hull' }, hideRows: ['shells'], rowWords: { size: 'heptaSlider.expand' }, foldNote: true, startApart: 0, exactFit: true, stageLabel });
 }

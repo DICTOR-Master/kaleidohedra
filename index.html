@@ -1044,6 +1044,15 @@
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     #poly-build-name[hidden] { display: none; }
     #poly-build-name.open { white-space: normal; max-height: 50vh; overflow-y: auto; }
+    /* A world's name on the stage (world-chains.js stageLabel; the Heptahedron Slider, DICTO 2026-12-04): which solid the model
+       belongs to, in that solid's colour, where the running build name sits (under the world's title), clear of the tools column;
+       read-only, so taps pass through to the scene. Big enough to read on a phone; a dark backing keeps it readable over the model. */
+    .ch-stage-label { position: fixed; top: max(126px, calc(env(safe-area-inset-top, 0px) + 112px)); left: max(16px, env(safe-area-inset-left, 0px));
+      z-index: 900; max-width: calc(100% - 96px); box-sizing: border-box; padding: 4px 12px; border-radius: var(--radius-m);
+      background: rgba(10, 12, 20, 0.72); border: 1px solid rgba(255, 255, 255, 0.18);
+      font: 700 var(--text-xl)/1.25 var(--font-ui); letter-spacing: 0.01em; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+      overflow-wrap: anywhere; user-select: none; pointer-events: none; }
+    .ch-stage-label[hidden] { display: none; }
     /* Zenodo-style DOI badge: grey "DOI", blue number. */
     #welcome-card .doi-badge { display: inline-flex; margin-top: 8px; border-radius: 3px; overflow: hidden; text-decoration: none; font: 600 11px/1 var(--font-ui); }
     #welcome-card .doi-badge span { padding: 9px 8px; color: #fff; } /* about 30px tall, a comfortable tap */
@@ -1160,6 +1169,7 @@
       #hud-world-row { top: 96px; left: 24px; max-width: calc(100% - 120px); }
       #hud-1d-toggle { top: 142px; left: 24px; }
       #poly-build-name { top: 142px; left: 24px; max-width: calc(100% - 120px); }
+      .ch-stage-label { top: 142px; left: 24px; max-width: calc(100% - 120px); }
       #lattice2d-toggle-panel { top: 30px; }
       #world4d-info, .qc-info { top: 152px; left: 24px; }
     }
