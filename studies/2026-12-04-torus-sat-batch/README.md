@@ -67,7 +67,26 @@ N <= 12 pieces up to the frame group, plus the hcp lattice (N = 24).
 | a Z not in a whole TRD | SAT | models/trdp_Z_not_whole_3.0.0_2.2.0_1.1.2.json, 4 copies (all Z) |
 Counts: Z alone 53 SAT / 190 UNSAT; Z not whole 98 SAT / 145 UNSAT (data/trdp_summary_N12.json). So the TRD's pyramids, like the
 rhombic dodecahedron's (#93 Theorem C), do not rebuild their solid: the trapezoid pyramids can be arranged without any whole TRD.
-Prior art for the trapezoid pyramid alone: not searched yet (lead).
+Prior art for the trapezoid pyramid alone (searched 5 Dec 2026, DICTO "3 ok"): **not found in the sources checked.**
+The piece (hcp neighbour distance 1): base an isosceles trapezoid with parallel sides 1/sqrt6 and 2/sqrt6, legs sqrt6/4; apex at the
+TRD centre, height 1/2; side edges sqrt6/4 at the two ends of the short side, sqrt2/2 at the two ends of the long side; dihedral
+angles 60 deg at all four base edges, 120 deg at the side edges from the short side, 90 deg at those from the long side (sum 44 pi/12).
+Compared with every pyramid in Goldberg's tables of space-filling pentahedra, by edge lengths and by which base corners carry which
+side edge (both unchanged by a mirror image, so the comparison holds for the piece and its mirror image):
+- 5-II-0 (1972): legs equal forces all four side edges equal; ours has two lengths. No.
+- 5-VIII-0 (1972): with equal legs the long-side corners carry sqrt2 x leg = 0.866 (ours 0.707); it also has a 45 deg dihedral. No.
+- 5-IX, 5-X (1972): 45 deg dihedrals or a 90 deg base edge; ours has neither. No.
+- 5-XIII-0, 5-XIV-0 (1974, sum 44 pi/12 like ours): the side edges equal to the legs sit at two DIAGONAL base corners; in ours they sit at
+  the two ends of the short side. No.
+- 5-VI-0, 5-III, 5-IV: rhombic or square base. No.
+So the piece is not one of Goldberg's listed pentahedra. Goldberg says his list "may not be complete" (1972, p. 442; 1974, section 6).
+Sources checked (library first, full text read where marked):
+- Goldberg, The space-filling pentahedra, J. Combin. Theory A 13 (1972) 437-443: Tables II parts 1-2 and text READ (library cited/goldberg-1972-space-filling-pentahedra.pdf).
+- Goldberg, The space-filling pentahedra II, J. Combin. Theory A 17 (1974) 375-378: Table II part 3 and text READ (library cited/goldberg-1974-space-filling-pentahedra-II.pdf).
+- Goldberg, On the dodecahedral space-fillers (1981): passage on the trapezo-rhombic dodecahedron read; no pyramid dissection.
+- Grunbaum and Shephard, Tilings with congruent tiles (1980): passage on Goldberg's pentahedra read (lists not claimed complete).
+- Library full-text search of all 148 PDFs for trapezo-rhombic / trapezoid(al) pyramid / space-filling pentahedra: hits listed above only; also Goldberg 1976, 1977, 1978, 1979, 1981 (octahedra), 1982 (mentions of pentahedra only).
+- Web (5 Dec): "trapezo-rhombic dodecahedron pyramid space-filling trapezoid pyramid"; "space-filling quadrilateral pyramid isosceles trapezoid base classification pentahedra". Pages seen as search summaries only: Wikipedia and MathWorld Trapezo-rhombic dodecahedron; Wolfram Demonstrations (TRD and hcp); Wikipedia Space-filling polyhedron, Pentahedron; MathWorld Space-Filling Pentahedron. None gives a pyramid dissection of the TRD or this pyramid as a space-filler.
 
 ## (b) #47: C + T + O periodic in three directions (gaps R15, L14)
 Pieces: cube C, regular tetrahedron T, regular octahedron O, edge 1 (x 4 here). Scope (frame F1): the 48 signed permutations, each also
