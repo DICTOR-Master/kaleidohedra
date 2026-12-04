@@ -696,12 +696,14 @@
    "date": "2026-11-03",
    "date_first": true,
    "draft": false,
-   "version": 3,
+   "version": 4,
    "doi_v2": "24091287",
    "doi_v3": "24829182",
    "notes": [
-    "Version 3, 4 Dec 2026 (10.5281/zenodo.24829182; study 2026-11-21-normaliz-queens at fixed commit 1d6452528): Lemma 6, the linear cell rule, proved for every μ in the 600-cell × 120-cell family (no other facet ever cuts a cell, fixed margins; Normaliz with e-antic over Q(√5)), so Proposition 7 is exact; the six golden and three uniform stations of that family built exactly, the uniform ones equal to #76's constructions corner for corner (closes R4, and L33 in part)."
-   ]
+    "Version 3, 4 Dec 2026 (10.5281/zenodo.24829182; study 2026-11-21-normaliz-queens at fixed commit 1d6452528): Lemma 6, the linear cell rule, proved for every μ in the 600-cell × 120-cell family (no other facet ever cuts a cell, fixed margins; Normaliz with e-antic over Q(√5)), so Proposition 7 is exact; the six golden and three uniform stations of that family built exactly, the uniform ones equal to #76's constructions corner for corner (closes R4, and L33 in part).",
+    "Version 4, 4 Dec 2026 (10.5281/zenodo.24831351; sources unchanged, fixed commit 1d6452528): the credit line, the sentence on a review of the main theorem removed (rule of 4 December), and a comma in the list of DICTO's credits (the polar Dharma cycle, the names of the solids). No result changes."
+   ],
+   "doi_v4": "24831351"
   },
   "92": {
    "title": "Aristotle's Pyramid in Layers",
@@ -13179,6 +13181,14 @@
    "doi": "10.5281/zenodo.24831115",
    "concept": "10.5281/zenodo.23822907",
    "adds": "corrects one sentence of Section 4, on DICTO's proposal of a series of factors"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#91 Four-Dimensional Solids Whose Every Cell Is a Golden Cut",
+   "version": 4,
+   "doi": "10.5281/zenodo.24831351",
+   "concept": "10.5281/zenodo.23931389",
+   "adds": "corrects the credit line: the sentence on a review of the main theorem is removed"
   }
  ],
  "status_box": [

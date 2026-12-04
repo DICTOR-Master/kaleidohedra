@@ -8,13 +8,13 @@
    "orcid": "0009-0001-2620-2036"
   }
  ],
- "version": "3",
+ "version": "4",
  "language": "eng",
  "license": "cc-by-sa-4.0",
  "publication_date": "2026-12-04",
  "access_right": "open",
  "title": "Four-Dimensional Solids Whose Every Cell Is a Golden Cut: Dual Pairs through the Dimensions",
- "description": "<p>A regular solid P and its polar P* meet in a six-dimensional product: the flats y = x/μ cut out P ∩ μP*, and every corner cut of P or P* is such a section, so all ten golden cuts of #88 lie on three sweeps. Main theorem: in the tesseract trimmed by its polar 16-cell every cell is a golden cut exactly at μ = φ² and μ = 2 + 1/φ² (8 Icosaxes and 16 Lesser Golden Cut Tetrahedra, or 8 Unborn Axes and 16 Greater), the DICTO All-Golden Polytopes; the 600-cell × 120-cell family has two more. DICTO's Ogdoecontahedron and the polar Dharma cycle are stations of the dodecahedron's sweep. Exact in Q(√2, √5) except where stated. Classical sources (Kepler, Boole Stott, Coxeter, Conway) are credited in the paper.</p><p>Scripts and exact checks: https://github.com/DICTOR-Master/kaleidohedra/tree/1d645252/studies/2026-11-03-dual-pairs-dimensions and https://github.com/DICTOR-Master/kaleidohedra/tree/1d645252/studies/2026-11-21-normaliz-queens (fixed commit).</p><p>Paper #91 of DICTO's series. The proposals, the golden cuts, OG, the polar Dharma cycle and the names are DICTO's. Computation, proofs, exact checks and drafting with Claude (Anthropic).</p><p>Version 3 adds a proof of the linear cell rule, Lemma 6, for every μ in the 600-cell × 120-cell family, so Proposition 7 is exact and its stations are built exactly.</p>",
+ "description": "<p>A regular solid P and its polar P* meet in a six-dimensional product: the flats y = x/μ cut out P ∩ μP*, and every corner cut of P or P* is such a section, so all ten golden cuts of #88 lie on three sweeps. Main theorem: in the tesseract trimmed by its polar 16-cell every cell is a golden cut exactly at μ = φ² and μ = 2 + 1/φ² (8 Icosaxes and 16 Lesser Golden Cut Tetrahedra, or 8 Unborn Axes and 16 Greater), the DICTO All-Golden Polytopes; the 600-cell × 120-cell family has two more. DICTO's Ogdoecontahedron and the polar Dharma cycle are stations of the dodecahedron's sweep. Exact in Q(√2, √5) except where stated. Classical sources (Kepler, Boole Stott, Coxeter, Conway) are credited in the paper.</p><p>Scripts and exact checks: https://github.com/DICTOR-Master/kaleidohedra/tree/1d645252/studies/2026-11-03-dual-pairs-dimensions and https://github.com/DICTOR-Master/kaleidohedra/tree/1d645252/studies/2026-11-21-normaliz-queens (fixed commit).</p><p>Paper #91 of DICTO's series. The proposals, the golden cuts, OG, the polar Dharma cycle and the names are DICTO's. Computation, proofs, exact checks and drafting with Claude (Anthropic).</p><p>Version 4 corrects the credit line: the sentence on a review of the main theorem is removed; no result changes.</p>",
  "keywords": [
   "DICTO",
   "golden ratio",
@@ -138,5 +138,6 @@
    "relation": "isSupplementedBy",
    "scheme": "url"
   }
- ]
+ ],
+ "notes": "Version 4 corrects the credit line: the sentence on a review of the main theorem is removed; no result changes."
 }
