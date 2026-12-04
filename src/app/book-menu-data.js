@@ -49,7 +49,7 @@ export const OTHERS_SHELF = [
 ];
 
 // Studies and tools: `world` a K_WORLDS key; `family` the 1D/2D families (by id) with their dimension; `open` a page of the app;
-// `action` a world opened in `app`, its name and line the i18n keys `label` and `sub` (the Heptahedron Slider and the Stars, placed here
+// `action` a world opened in `app`, its name and line the i18n keys `label` and `sub` (the Heptahedron Slider, the Stars and the 120 Cones, placed here
 // for now, 4 Dec 2026: DICTO decides their book);
 // `href` a page of its own beside the app (in every door; DICTO 2026-11-21: Amber cells and Aequi first, new work at the top; Scutoid-Frusta bridging solids added 28 Nov, a dropdown whose first transformation is Hollow-straw; DICTO: "further to follow").
 export const TOOLS_SHELF = [
@@ -66,6 +66,7 @@ export const TOOLS_SHELF = [
   { id: 'aequi', href: '/aequi/', label: 'wiz.books.aequi', sub: 'wiz.books.aequiSub', glyph: '⚀', thumb: 'aequi' },
   { id: 'heptaSlider', action: 'tool:heptaSliderWorld', app: 'polyhedraverse', label: 'heptaSlider.title', sub: 'heptaSlider.desc' },
   { id: 'heptaStars', action: 'tool:heptaStarsWorld', app: 'polyhedraverse', label: 'heptaStars.title', sub: 'heptaStars.desc' },
+  { id: 'heptaCones', action: 'tool:heptaConesWorld', app: 'polyhedraverse', label: 'heptaCones.title', sub: 'heptaCones.desc' },
   { id: 'studies', world: 'studies' },
   { id: 'targets', world: 'targets' },
   { id: 'shells', world: 'shells' },
