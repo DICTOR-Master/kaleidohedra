@@ -29,6 +29,10 @@ parser; README submission link ok; sources ok; Palomar source rules ok (Challeng
 22.3 GB. The same five controls rejected. FINAL ok. (The comment text's timings, 509 s / 627 s / 18 min / 24.3 GB, are from gate
 A on f8a5d25, whose Lean content differs from 8ea5c38 only by blank lines.)
 
+**GitHub CI on 8ea5c38 (run 47345005497, checked once, 4 Dec).** Check metadata and Apache licence default: passed (11 s);
+Check where the README sends a submitter: passed (8 s); Build with Lean: passed (16 min 0 s); Check statement against solution:
+passed (28 min 42 s); Build API documentation: still running at the check.
+
 **Change since the prepared entry.** Commit `f8a5d25` (on `44b45a5`) changes only the source: formalization.yaml (source
 title "paper #126, Version 3, 4 December 2026; Corollary 2, Proposition 3, Theorems 7 and 8, Proposition 10", id
 doi:10.5281/zenodo.24822634, location; DICTO's contribution worded "had the idea", as in the paper), the README's first lines
