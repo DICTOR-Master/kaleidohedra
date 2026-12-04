@@ -1101,6 +1101,20 @@
    "label": "ai-derived",
    "flag": "",
    "status": "queued"
+  },
+  {
+   "n": "116",
+   "title": "The Dehn–Hadwiger invariant in four dimensions",
+   "zenodo": "24393967",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "DICTO 5 Dec: drip resumed, Lean first",
+   "status": "submitted",
+   "aixiv": "2612.01859",
+   "date": "2026-12-05 08:54"
   }
  ],
  "PAUSED": "lifted 2026-11-25 (DICTO: 'start', Lean papers first); restart confirmed 26 Nov ('lean verified first was plan')"

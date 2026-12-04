@@ -1,0 +1,23 @@
+{
+ "pdf": "dicto-116-dehn-hadwiger-4d.pdf",
+ "fields": {
+  "title": "The Dehn–Hadwiger invariant in four dimensions",
+  "authors": "DICTO",
+  "abstract": "This paper shows, with a machine-checked proof, that cutting a four-dimensional solid cannot change its Dehn–Hadwiger invariant; that the invariant sets two of the six regular four-dimensional solids apart; and that those two cancel. Two solids are scissors congruent when one can be cut into finitely many pieces that, moved rigidly, fill the other. Dehn's invariant of 1901, the sum over the edges of length ⊗ dihedral angle modulo rational multiples of π, shows that volume does not decide this in space [1]; Hadwiger carried it to every dimension in 1954, with the faces of dimension n − 2 in place of the edges [3]. Main theorem (Theorem 1, Lean 4 with Mathlib, the invariant read from the solid as a set): scissors-congruent convex polytopes, and finite unions of them, have the same Dehn–Hadwiger invariant in every finite dimension; in ℝ⁴ the tesseract, the 16-cell, the 24-cell and the 120-cell have invariant zero, the 5-cell A₅ ⊗ arccos(1/4) and the 600-cell A₆₀₀ ⊗ (4π/3 − arccos(1/4)), both nonzero; so no similar copy of the 5-cell or of the 600-cell is scissors congruent to a similar copy of any of the other four, or of the other. Theorem 2 (exact): one 600-cell and n regular 5-cells, of edges a and b, have total invariant zero exactly when n b² = 120 a². With equal edges the 120 5-cells sit on the 600-cell as caps, on one orbit of facets under its own quaternion group, taking every edge once, with their tips on a 600-cell √2 times as large; the capped solid is star-shaped, chiral and never convex, and by Jessen's theorem scissors congruent to a 4-cube of edge 5^(3/8) √φ a ≈ 2.32599 a (existence only). The main idea, then: cutting cannot change the Dehn–Hadwiger invariant; it sets the 5-cell and the 600-cell apart from the other four regular 4-polytopes and from each other, and because their angles add to 4π/3, 120 regular 5-cells exactly cancel one 600-cell. The bridge carries over from three dimensions; the octet's convex balance does not. The mathematics of Theorem 1 is classical; what is claimed is its machine-checked proof. The relation of Theorem 2 and its cap set, one state of Coxeter's compound of ten 600-cells by their centres (§6), were not found in the sources checked.",
+  "primary_category": "math.MG",
+  "categories": [
+   "math.MG"
+  ],
+  "msc_class": "52B45, 52B11, 03B35",
+  "license": "CC BY-SA 4.0",
+  "ai_contribution": "ai-derived",
+  "ai_models": "Claude Code (Opus)",
+  "ai_statement": "The step from the Dehn Canon to four dimensions and its order are DICTO's: the bridge first, then the six regular 4-polytopes, then the 5-cell against the 600-cell, stated only if true, and the study of the 600-cell with 5-cell caps. The invariant is Hadwiger's (1954), after Dehn (1901), and is credited to them. The Lean 4 proof, the exact computations and the drafting were done with Claude (Anthropic); DICTO checked and approved each step.",
+  "repo_url": "https://github.com/DICTOR-Master/dehn-hadwiger-4d-lean",
+  "process_summary": "November 2026: DICTO carried the Dehn Canon (#113, Hilbert's third problem machine-checked) to four dimensions. The Dehn–Hadwiger invariant was proved invariant under scissors congruence in Lean 4 with Mathlib, in every finite dimension, and computed for the six regular 4-polytopes; the cancellation of one 600-cell by 120 regular 5-cells was computed exactly.",
+  "verification_notes": "Theorem 1 is a Lean 4 proof with Mathlib, no sorry and only the standard axioms, registered on Palomar (PALOMAR-2026-11-21-000004, repository commit 5a2cf4ca), accepted by the comparator with three independent kernels (Lean, NanoDa, con-ron); three altered copies were each rejected. The Lean formalization is archived as software record 10.5281/zenodo.24411429. Theorem 2 is exact.",
+  "negative_results": "Jessen's theorem gives the scissors congruence of the capped 600-cell with a 4-cube only as existence; no explicit dissection is given.",
+  "external_url": "https://doi.org/10.5281/zenodo.24393967",
+  "comments": "Paper #116 of DICTO's series; Version 5 (10.5281/zenodo.24491332) of Zenodo concept record 10.5281/zenodo.24393967 (this PDF is identical to that version). Lean entry PALOMAR-2026-11-21-000004. Licence CC BY-SA 4.0."
+ }
+}
