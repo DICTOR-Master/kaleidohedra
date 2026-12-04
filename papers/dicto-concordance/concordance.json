@@ -1114,13 +1114,15 @@
    "doi": "24698637",
    "doi_v1": "24698638",
    "doi_v2": "24769694",
-   "date": "2026-12-03",
-   "version": 2,
+   "date": "2026-12-04",
+   "version": 3,
    "notes": [
     "Published 1 Dec 2026 (Version 1, 10.5281/zenodo.24698638; folder papers/2026-11-30-dicto-heptahedra; study 2026-11-30-heptahedron-spacefiller, Lean modules Regular, Halves, Corollary, Shells). App: polyhedraverse.dictospheres.com/?open=kit:hepta.D_body.",
     "Results: any tetrahedron cut at three corners a third of the way along its edges, the fourth kept, fills space (Corollary 2; the regular case is Conway and Torquato 2006, credited); the DICTO Heptahedra of the Platonic, seven triangle-faced Catalan and eleven non-snub Archimedean solids build a body round each centre and grow in shells whose windows the same pieces fill, each filled shell a square number of bodies (Theorem 7); Lean for Theorem 1, Proposition 3, Corollary 2 and Theorem 7's tiling and cone parts; Propositions 4–6 and 9; the Cleo-Icos heptahedron as half the prolate golden rhombohedron, so every 3D Penrose tiling is a non-periodic tiling by two heptahedra; 39 distinct pieces.",
-    "Version 2, 3 Dec 2026 (10.5281/zenodo.24769694; study 2026-12-03-heptahedra-goldberg): Theorem 8, the skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one heptahedron for each atom of a Goldberg polyhedron (C60, C240, C540, …; C20, C80, …) and one pentagon contact for each bond, and for every class (h, k), chiral classes included, a set of heptahedra does the same."
-   ]
+    "Version 2, 3 Dec 2026 (10.5281/zenodo.24769694; study 2026-12-03-heptahedra-goldberg): Theorem 8, the skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one heptahedron for each atom of a Goldberg polyhedron (C60, C240, C540, …; C20, C80, …) and one pentagon contact for each bond, and for every class (h, k), chiral classes included, a set of heptahedra does the same.",
+    "Version 3, 4 Dec 2026 (10.5281/zenodo.24822634; studies 2026-12-04-star-law, 2026-12-03-heptahedra-goldberg, 2026-12-02-og-heptahedra at fixed commit a3e49fb8f): Proposition 10, the star law and the 1/9 law (in a honeycomb cut this way the corners cut at each vertex and at the centre of each face that is not a triangle form one solid star, the one-third copy of the tetrahedra round that point; heptahedra 8/9, stars 1/9; star surface one-third Vacuus fins (d), Voronoi vertices (e)), Lean module Stars (one-tetrahedron statements and the vertex star of the tetrahedral-octahedral honeycomb); Theorem 8 machine-checked in part (networks of the four builds at every depth, C20–C320 and C60–C960 by kernel-checked isomorphism, Goldberg–Coxeter operations cited); Figure 14 Ogdoecontahedron, Figure 16 stars; the pieces named by their solids; DICTO's route (#44, #8)."
+   ],
+   "doi_v3": "24822634"
   },
   "127": {
    "title": "One Piece in Every Diamond Stacking: One Piece Builds Every Cubic and Hexagonal Stacking of Diamond, Hexagon to Hexagon, and Each Piece Can Tell Its Own Layer",
@@ -5529,7 +5531,7 @@
    {
     "src": "#126",
     "what": "Theorem 8 and Propositions 4–6 not in Lean (queued as milestones M1–M4)",
-    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "status": "open in part: Theorem 8 machine-checked in part (four builds at every depth, skins 0 to 3 by kernel-checked isomorphism), published in #126 Version 3 (4 Dec 2026, 10.5281/zenodo.24822634); Propositions 4–6 not in Lean",
     "map": "Space-fillers and lattice moves; Pyramids, Stars and Vacuus; #126",
     "source": "papers/Goldberg-1937-A-class-of-multi-symmetric-polyhedra.pdf",
     "engine": "https://polyhedraverse.dictospheres.com/?open=kit:hepta.D_body"
@@ -12949,6 +12951,13 @@
    "doi": "10.5281/zenodo.24816786",
    "concept": "10.5281/zenodo.24816785",
    "adds": "one heptahedron builds every stacking of diamond; each piece hears its four nearest planes (Lean)"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#126 The DICTO Heptahedra",
+   "version": 3,
+   "doi": "10.5281/zenodo.24822634",
+   "adds": "Proposition 10: the star law and the 1/9 law (Lean module Stars); Theorem 8 machine-checked in part"
   }
  ],
  "status_box": [
