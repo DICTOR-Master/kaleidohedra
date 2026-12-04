@@ -170,3 +170,20 @@ Convex results, up to congruence: 5 shapes (all achiral).
 Controls: plan A's prism found; a deliberately overlapping pair rejected. Render: figures/RENDER-trd-Z-glue.png (and plan A:
 RENDER-trd-Z-clusters.png, neighbours in two tones). Open: do (a), (c), (d) fill space (torus SAT); exact coordinates; prior art
 (Goldberg's octahedra 1981, hexahedra 1977) for (a), (c), (d).
+
+## Do plan B's new shapes fill space? (DICTO 5 Dec "1 ok 2 ok 3 ok")
+- EXACT coordinates (decision 3): all five shapes lie on the hcp grid, every corner an integer point of the TRDP coordinates
+  (scripts/z_shapes_grid.py: distance from the grid below 1e-15 for every corner); so they are exact, and the torus search applies.
+- Search (scripts/run_shapes.py, pilot job zshp-pilot2, FINAL ok): each shape one piece kind, 24 orientations of the hcp frame group,
+  translations on the vertex module, every sublattice with N copies per period, N <= 4, up to the frame group; control: plan A's prism.
+  - (c) the hexahedron (2 pyramids side to side; 2 triangles + 4 quadrilaterals, 7 corners): **fills space**, 2 copies per period,
+    lattice (3,0,0), (1,1,0), (0,0,4). Model data/shapes/c_hexahedron_3.0.0_1.1.0_0.0.4.json.
+  - (d) the 8-faced solid (3 pyramids; 5 triangles, 2 quadrilaterals, 1 pentagon, 8 corners): **fills space**, 4 copies per period,
+    lattice (3,0,0), (3,3,0), (0,0,4). Model data/shapes/d_octahedron_pentagon_3.0.0_3.3.0_0.0.4.json.
+  - (a) the octahedron (2 pyramids base to base, 8 triangles): no tiling with N <= 4 (67 lattices); longer run (N <= 12) in job zshp-oct.
+  - Control: the prism found (SAT at N = 2).
+- Independent exact check (verify.py, integer arithmetic only; job zshp-full, first part): both models VERIFIED (disjoint interiors
+  over 176 and 428 pairs, volumes sum to the period exactly: 72 = 72 and 216 = 216 in units of 6 x volume); negative control
+  (copy 0 shifted by one unit) FAILS as required (4 and 12 overlaps).
+- Scope: orientations of the hcp frame only, translations on the grid. Prior art: to check against Goldberg, hexahedra (1977) and
+  octahedra (1981), within Project Residual Goldberg.

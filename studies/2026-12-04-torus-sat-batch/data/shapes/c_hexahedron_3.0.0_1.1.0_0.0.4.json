@@ -1,0 +1,109 @@
+{
+ "case": "c_hexahedron",
+ "kind": "c_hexahedron",
+ "lattice": [
+  [
+   3,
+   0,
+   0
+  ],
+  [
+   1,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   4
+  ]
+ ],
+ "R2": 0,
+ "det_lattice": [
+  12,
+  0
+ ],
+ "vol6": {
+  "S": [
+   36,
+   0
+  ]
+ },
+ "count_vectors": [
+  {
+   "S": 2
+  }
+ ],
+ "classes": 4,
+ "placements": 24,
+ "verdict": "SAT",
+ "per_count_vector": [
+  [
+   {
+    "S": 2
+   },
+   "SAT"
+  ]
+ ],
+ "rounds": 2,
+ "seconds": 0.1,
+ "volume_check": true,
+ "tiling": [
+  {
+   "template": 0,
+   "label": "S",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 3,
+   "label": "S",
+   "apex_module_coords": [
+    0,
+    0,
+    2
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    2.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  }
+ ]
+}

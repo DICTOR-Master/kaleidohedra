@@ -13,7 +13,10 @@ from fractions import Fraction as Fr
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kinds
-r = json.load(open(sys.argv[1])); spec = {'R12': kinds.r12, 'TRDP': kinds.trdp}[r['kind']]()
+r = json.load(open(sys.argv[1]))
+if r['kind'] in ('R12', 'TRDP'): spec = {'R12': kinds.r12, 'TRDP': kinds.trdp}[r['kind']]()
+else:   # 5 Dec: unions of the TRD trapezoid pyramid (run_shapes.py); templates as written by the search, integer TRDP coordinates
+    spec = {'templates': json.load(open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), 'templates.json')))[r['kind']]}
 L = np.array(r['lattice'], dtype=np.int64)
 P = [np.array(spec['templates'][p['template']], dtype=np.int64) + np.array([int(a) for a, b in p['apex_exact']]) for p in r['tiling']]
 def hull_faces(V):
