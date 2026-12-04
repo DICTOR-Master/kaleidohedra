@@ -132,8 +132,8 @@ tsb-cto (stopped after R2 = 4, see below), tsb-cto2.
 ## Solids built from copies of the trapezoid pyramid (DICTO 5 Dec: "maybe forms other unknown shapes by construction"; plan A)
 Script scripts/z_clusters.py (job zclust2, FINAL ok; data/z_clusters.json), descriptions scripts/z_describe.py, z_cross_section.py.
 - The 4-copy tiling is **not face to face**: each piece shares two faces whole and touches neighbours on its other three faces only
-  in part (297 partial faces on 99 inner pieces). The whole-face joins line the pieces up in **columns along the hcp c-axis**, a
-  piece and its mirror image alternating.
+  in part (297 partial faces on 99 inner pieces). The whole-face joins line the pieces up in **columns along the hcp c-axis**, each
+  piece turned a half-turn against the next (about an axis across the column).
 - Each column is a prism whose right-angle cross-section is an **equilateral triangle of side 1/sqrt3** (hcp distance 1); the tiling
   is the triangular-prism honeycomb with every column cut by slanted planes. The base trapezoid of each pyramid lies in a side face
   of the column; the apex lies on the opposite side edge.
@@ -144,13 +144,29 @@ Script scripts/z_clusters.py (job zclust2, FINAL ok; data/z_clusters.json), desc
     arccos(1/3) to each other.
   - 4 copies: the oblique prism of the 2-copy class, twice as long.
   Each class tiles space (cut every column into consecutive blocks of that many pieces; every block of a size is congruent).
-- Controls: the four base copies congruent to copy 0 (direct, mirror, mirror, direct); a moved corner is not; the merged faces of each
+- Controls: the four base copies congruent to copy 0; a moved corner is not; the merged faces of each
   class enclose the summed volume with no holes.
 - Against Goldberg 1974 section 4 (same setting: a prism of equilateral cross-section cut by planes into truncated prisms ABCDEF
   whose end triangles are congruent with DF = AB, DE = BC, EF = AC, copies placed by translation and a 120 deg turn): our pyramid
   (F = C) has its two cut triangles CAB, CDE congruent, but under none of the four labellings with A, D on one side edge does
-  DF = AB, DE = BC, EF = AC hold (side edges sqrt6/4 vs sqrt2/2 differ). The two triangles match the other way round, so the column
-  needs a piece and its MIRROR image in turn, not turns. (DICTO's remark 5 Dec: Goldberg may have relied on dihedral angles without
-  going into mirror reflections.) Status: hand check on exact lengths; to be made a scripted exact check before any paper.
+  DF = AB, DE = BC, EF = AC hold (side edges sqrt6/4 vs sqrt2/2 differ). The two triangles match the other way round, and the column
+  is stacked by HALF-TURNS about axes across it, not by Goldberg's 120 deg screw. CORRECTION (5 Dec, same day): an earlier line here
+  said the column alternates the pyramid with its mirror image; the pyramid is mirror-symmetric (plane through the apex and the
+  midpoints of the parallel sides), so that statement was empty; the 'direct/mirror' labels of the congruence test mean nothing for
+  an achiral piece. Status: hand check on exact lengths; to be made a scripted exact check before any paper.
 - New solids: none beyond prisms and a truncated prism in this tiling (plan A). Plan B (convex joins of copies outside this tiling,
   mirror images allowed) next.
+
+## Plan B (DICTO 5 Dec "1 ok"): every convex solid from 2 or 3 copies joined along whole faces
+Script scripts/z_glue.py (job zglue, FINAL ok; data/z_glue.json). Double-precision SCREEN (tolerance 1e-9); exact check of each
+shape to follow before any claim. Every face pair of equal shape, every matching of corners, the pyramid and its mirror image
+(the same piece: the pyramid is mirror-symmetric), interiors disjoint (separating-axis test); 14 two-copy and 304 three-copy joins.
+Convex results, up to congruence: 5 shapes (all achiral).
+- (a) 2 copies, base to base: 8 triangles, 6 corners (a trapezoid bipyramid, an octahedron). NEW here.
+- (b) 2 copies: 5 faces, the oblique triangular prism of plan A.
+- (c) 2 copies, side face to side face: 6 faces (2 triangles, 4 quadrilaterals), 7 corners. NEW here.
+- (d) 3 copies: 8 faces (5 triangles, 2 quadrilaterals, 1 pentagon), 8 corners. NEW here.
+- (e) 3 copies: 5 faces, the truncated prism of plan A.
+Controls: plan A's prism found; a deliberately overlapping pair rejected. Render: figures/RENDER-trd-Z-glue.png (and plan A:
+RENDER-trd-Z-clusters.png, neighbours in two tones). Open: do (a), (c), (d) fill space (torus SAT); exact coordinates; prior art
+(Goldberg's octahedra 1981, hexahedra 1977) for (a), (c), (d).
