@@ -3881,7 +3881,7 @@
    "date": "2026-11-26",
    "aka": "member written Vacuus-Solid (solid, t); hyphenated (DICTO 26 Nov), not the DICTO Vacuus Solids of #87",
    "desc": "the family made by building out the core of a Vacuus: the core is the polar scaled by t, the plates become pit walls; t = 0 is the Vacuus, t = 1 the solid",
-   "note": "classical members keep their names with credit: excavated dodecahedron (Wenninger 28), great dodecahedron (Poinsot)"
+   "note": "classical members keep their names with credit: excavated dodecahedron (Wenninger 28), great dodecahedron (Poinsot) · 4 Dec 2026: \"t = 1 the solid\" holds only when all faces are equally far from O (errata, study 2026-12-04-crosscheck-week, X1)"
   },
   {
    "name": "Vacuus-Polaris (plural Vacuus-Polares)",
@@ -5573,7 +5573,7 @@
    {
     "src": "studies 2026-12-02-heptahedra-trd-and-stacking",
     "what": "the TRD heptahedra are numerical only; their prior art is unchecked",
-    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "status": "CLOSED IN PART 4 Dec 2026: the shape counts 36 + 6 + 6 are exact (study 2026-12-03-trd-twist); prior art of the 12 band pieces still open (Goldberg 7-XXIX / 12-VI-0 to compare, study 2026-12-04-crosscheck-week L6) · was: open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
     "map": "Stackings and the Hexagonality Law; Space-fillers and lattice moves; #126",
     "source": null,
     "engine": null
@@ -5623,6 +5623,70 @@
     "what": "the resin divided by normal and mitre walls (straight skeleton) is computed to 50 digits, not exact (the hexagon–triangle bisectors carry √3)",
     "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
     "map": "Scutoids; Space-fillers and lattice moves; #117",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#39; #126 Theorem 8",
+    "what": "the PHE's face counts are those of GP(3,0); the icosahedron build's skin 2 has the graph of GP(3,0): is the PHE's dual graph isomorphic to that network?",
+    "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = graph isomorphism on exact incidences (L1)",
+    "map": "Golden cycle; Space-fillers and lattice moves; #126",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#95; #126 Theorem 8",
+    "what": "cut OG corners at C60's 90 bond centres; the dodecahedron body's 90 pentagon contacts are C60's bonds: are the contact centroids on the bond-centre rays?",
+    "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = exact Q(sqrt5) check (L2)",
+    "map": "Golden cycle; #126",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#87; #126 Theorem 8",
+    "what": "Constantino and de Souza (1998), sp3 carbon from the tetrahedron's four centre pyramids, cited in #87: credit line for the carbon reading of #126?",
+    "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = read the source (L4)",
+    "map": "Pyramids, Stars and Vacuus; #126",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#98",
+    "what": "Figure 3 caption uses 'straight' for the TRD, the text of Section 4 for the RD (colours agree with the text)",
+    "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = view Figure 3; reword the caption at the next version (L7)",
+    "map": "Stackings and the Hexagonality Law; #98",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#102, #60; #127",
+    "what": "#127's small tetrahedra keep the pyrochlore property in every stacking: are they exactly #102's pyrochlore network (Corollary 2)?",
+    "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = compare sites and corner-sharing stacking by stacking (L10)",
+    "map": "Stackings and the Hexagonality Law; #127",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#8, #48, #55",
+    "what": "Euclid's roofs (h = 1/phi dodecahedron, h = 1 Kepler's RD) and the weak link 'one pyritohedral family at t = phi, phi^2, 2': does h map to t?",
+    "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = exact map of the two parameters (L11)",
+    "map": "Kepler, Euclid and the stars",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#126 / to-turn study",
+    "what": "prior art for the degree-3 harmonic of the hcp neighbour shell (Q3^2 = 5/864)",
+    "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = bond-orientational literature from Steinhardt-Nelson-Ronchetti 1983 (L12)",
+    "map": "Stackings and the Hexagonality Law; #126",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#50; #126",
+    "what": "the DICTO Heptahedra are Goldberg's 7-XVI/7-XVII (half parallelepipeds): a test case for #50's lattice moves (Book Two Ch. 4)",
+    "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = the move that halves a parallelepiped through its centre (L13)",
+    "map": "Space-fillers and lattice moves",
     "source": null,
     "engine": null
    }
@@ -6953,6 +7017,30 @@
     "study": "2026-12-02-hepta-diamond-stacking (+ 2026-12-02-hepta-axis-rule)",
     "goes_to": "#127 Version 1, published 4 Dec 2026, DICTO DOI: 10.5281/zenodo.24816786",
     "date": "2026-12-03"
+   },
+   {
+    "result": "The c and h vertex stars of the tetrahedral-octahedral honeycomb are one third of #123's Vacuus-Solid (cuboctahedron, 1) and Vacuus-Solid (J27, 1): every cell centre is the pit tip at lambda = R^2/2 (exact, 26/26 checks)",
+    "study": "2026-12-04-crosscheck-week (K1)",
+    "goes_to": "#126 next version; #123 next version",
+    "date": "2026-12-04"
+   },
+   {
+    "result": "DICTO's Hemi RD tiling (chamfered cube Z + cubes) = the rock-salt power diagram of #53 at lambda = 1/2; the 2 Dec cube-build hull = the Na cell at lambda = 2/3 (exact)",
+    "study": "2026-12-04-crosscheck-week (C2, K2)",
+    "goes_to": "Book Two Ch. 3 Sec. 3-4; Paradigm Ch. 5 next version (credit #53, #55)",
+    "date": "2026-12-04"
+   },
+   {
+    "result": "The stars' silences are Tacitus Theorem 2(a) (3-fold cap turned, silence below degree 3 kept); J27 face normals = h dents silent in 1, 2 only; Q4 of the c/h shells = #94's 0.191/0.097 exactly (7/192, 49/5184); Q3^2 = 0 (c), 5/864 (h)",
+    "study": "2026-12-04-crosscheck-week (C5, K3)",
+    "goes_to": "the paper that first publishes the stars' sound (#126 next or #127 v2)",
+    "date": "2026-12-04"
+   },
+   {
+    "result": "#127 Proposition 4 with #84's Window Law (g = 4): mean contact values over any stacking are linear in the shares of the 4-letter c/h words; share of h vertex stars = hexagonality (g = 1)",
+    "study": "2026-12-04-crosscheck-week (K4)",
+    "goes_to": "#127 v2",
+    "date": "2026-12-04"
    }
   ]
  },
@@ -12119,6 +12207,15 @@
    "source": "studies/2026-11-15-yantra-uniqueness (data/E-factors.txt)",
    "date": "2026-11-15",
    "fix": "#103 v5 draft (Theorem 10 certificate)"
+  },
+  {
+   "paper": "#123 Building Out the Centre of the Vacuus (v3)",
+   "where": "abstract; Section 3 (definition of t); name entry Vacuus-Solid",
+   "wrong": "\"t runs from 0 (the Vacuus) to 1 (the first pits close: the solid)\"; \"from the Vacuus (t = 0) to the solid (t = 1)\"",
+   "right": "with #123's own definition (tip lambda n_f/d_f, t = lambda / min d_f^2) the member at t = 1 is the solid only when every face is equally far from O (Platonic, Catalan). Vacuus-Solid (cuboctahedron, 1) keeps its 8 triangle pits open (s = 3/4) and has 9/10 of the volume; the family reaches the solid at t = max d^2/min d^2 (4/3 for the cuboctahedron). Write: \"t = 1: the nearest faces close; the solid itself only when all faces are equally far from O\". No result changes (Theorem 1 is in the depth s).",
+   "source": "study 2026-12-04-crosscheck-week (X1; checks B3, B5, exact)",
+   "date": "2026-12-04",
+   "fix": "next version of #123 (DICTO decides)"
   }
  ],
  "modus_operandi": {
@@ -12660,7 +12757,8 @@
    "Figure 3.2 partner fill (figures/new/partner-fill.png): top and bottom Unborn Axes cells ran off the frame; re-rendered with wider limits (studies/2026-11-13-paradigm-expansion/scripts/figs_book.py, FINAL ok; 15 Nov edge guard)",
    "Centre chapters on 4D scutoid tissues: credit A. Mughal, S. J. Cox, D. Weaire, S. R. Burke, S. Hutzler, Demonstration and interpretation of 'scutoid' cells formed in a quasi-2D soap froth, Philos. Mag. Lett. 98 (2018) 358-364, doi:10.1080/09500839.2018.1552806",
    "front cover: add series line (cover file figures/cover/paradigm-cover-front-exploded-series-v4.png ready; series line of the Platonic Solids cover, on top of the lettering, the whole line in the ring's element colour (DICTO 16 Nov: 'fully'); study 2026-11-15-cover-series-lines; DICTO 15 Nov: no cover-only re-release, goes with the next version)",
-   "series page: re-assemble from papers/series-five-orders/series-page.html, now 'in the colour the Kaleidohedra app gives that solid' and 'Colours as in DICTO's square, the Kaleidohedra app's colours of the five solids' in place of 'in its element's colour' / 'Element colours as in DICTO's square' (ring names Earth, Water, Fire, Wind, Void and the element column stay as series framing; DICTO 16 Nov: elements are metaphor and colour coding only, history not science; sweep of 16 Nov)"
+   "series page: re-assemble from papers/series-five-orders/series-page.html, now 'in the colour the Kaleidohedra app gives that solid' and 'Colours as in DICTO's square, the Kaleidohedra app's colours of the five solids' in place of 'in its element's colour' / 'Element colours as in DICTO's square' (ring names Earth, Water, Fire, Wind, Void and the element column stay as series framing; DICTO 16 Nov: elements are metaphor and colour coding only, history not science; sweep of 16 Nov)",
+   "Ch. 5, Theorem 5.3: the tiling of Z with cubes is the rock-salt power diagram of #53 at lambda = 1/2 (Na-Cl distance 1); cite #53 (Table 2, rock salt) and #55 (Table 1, the equilateral member at 4 - 2sqrt3); and Kepler for the regrouping of his RD tiling (study 2026-12-04-crosscheck-week, C2)"
   ],
   "book-golden-cycle": [
    "Figure 6.1(c) 'pulled apart by layer' (figures/ch6/apart.jpg): the outer pieces ran off the frame; re-rendered with the whole model inside (render_polar.html default apart distance 17 -> 26, studies/2026-10-16-polar-dharma; 15 Nov edge guard)",
@@ -12694,7 +12792,11 @@
    "front cover: add series line (cover file figures/cover/space-fillers-cover-front-series-v4.png ready; series line of the Platonic Solids cover, on top of the lettering, the whole line in the ring's element colour (DICTO 16 Nov: 'fully'); study 2026-11-15-cover-series-lines; DICTO 15 Nov: no cover-only re-release, goes with the next version)",
    "series page: re-assemble from papers/series-five-orders/series-page.html, now 'in the colour the Kaleidohedra app gives that solid' and 'Colours as in DICTO's square, the Kaleidohedra app's colours of the five solids' in place of 'in its element's colour' / 'Element colours as in DICTO's square' (ring names Earth, Water, Fire, Wind, Void and the element column stay as series framing; DICTO 16 Nov: elements are metaphor and colour coding only, history not science; sweep of 16 Nov)",
    "#47 Figure 1 caption: 'Element colours as in DICTO's square' -> 'Colours as in DICTO's square (the Kaleidohedra app's colours of the five solids)' (DICTO 16 Nov: elements are metaphor and colour coding only, history not science; sweep of 16 Nov)",
-   "NEW TITLE (DICTO 16 Nov: one 'which', cut 'only'): 'Space-Fillers and Lattice Moves: Which Solids Fill Space Alone, Together, or Hold by Shape Alone' (was '... Which Solids Fill Space, Which Only Together, and Which Hold by Shape Alone'); with the next version only, no title-only re-release"
+   "NEW TITLE (DICTO 16 Nov: one 'which', cut 'only'): 'Space-Fillers and Lattice Moves: Which Solids Fill Space Alone, Together, or Hold by Shape Alone' (was '... Which Solids Fill Space, Which Only Together, and Which Hold by Shape Alone'); with the next version only, no title-only re-release",
+   "Ch. 3 Sec. 4 (Hemi RD build, chamfered cube): CREDIT the Permutohedron Paradigm, Chapter 5 (DICTO DOI 10.5281/zenodo.24239020): Theorem 5.1 (hull = chamfered cube Z, dents = six cube pyramids), Corollary 5.2, Theorem 5.3 (Z + unit cubes at L + (2,0,0) fill space) and Remark 5.4 (not by translations) are already published there, exactly; Sec. 4 retells them with that DOI and states as new only: near halves of the face neighbours, the 5 placements per rhombus, no tiling by congruent copies under any motions, the dents' walls = the halves' triangles (study 2026-12-04-crosscheck-week, C1)",
+   "Ch. 3 Sec. 4: the tiling Z + cubes is the rock-salt power diagram of #53 (DICTO DOI 10.5281/zenodo.23631140) at lambda = 1/2 (Na cell Z/2, Cl cell the cube of side 1/2; exact) - one member of the chamfered-cube family of #53 Table 2 (Na-Na bonds on (0, 1]); the equilateral member lambda = 4 - 2sqrt3 is #55 Table 1: cite #53 and #55 (study 2026-12-04-crosscheck-week, C2)",
+   "Ch. 3 Sec. 3: the hull of DICTO's 2 Dec cube build {|x|+|y| <= 3, |x_i| <= 5/2} is three times the rock-salt Na cell at lambda = 2/3, a second chamfered cube of #53's family (exact); one sentence citing #53 (study 2026-12-04-crosscheck-week, K2)",
+   "Ch. 3: name the cut each time: the Hemi RD (cut across a 2-fold axis, elongated hexagon) is not #98's RD half (cut across a 3-fold axis, regular hexagon, the TRD's half) (study 2026-12-04-crosscheck-week, L9)"
   ],
   "book-bonds": [
    "front cover: add series line (cover file figures/cover/bonds-cover-front-series-v4.png ready; series line of the Platonic Solids cover, on top of the lettering, the whole line in the ring's element colour (DICTO 16 Nov: 'fully'); study 2026-11-15-cover-series-lines; DICTO 15 Nov: no cover-only re-release, goes with the next version)",
@@ -12753,6 +12855,22 @@
   ],
   "2026-11-20-aequi": [
    "#112 next version (DICTO 27 Nov: 'enumerating the innumerable should include how we made it possible to access 6.8 quadrillion shapes'): section 'Six point eight quadrillion: how every die is reached': one die per choice of face kinds (Theorem A, Alexandrov); a number for every choice by set rank (rule of 26 Nov, after No. 10,725), computed both ways, no list; a NAME for every number, computed directly (DICTO 27 Nov 'and naming them ... any one'): the number read as Japanese syllables, one per digit (other reading if a syllable would repeat), hyphen after two syllables from four on; poem forms by length: Kamigo (5), Nakashichi (7), Shimo-no-ku (14, two lines of 7), Haiku (16 digits + n, 5-7-5); built on demand in the picker; the honest count per group (6,773,000,493,470,481 possible; fully checkable groups vs not; proved vs possible). Check first: how far set-rank numbering / Name #N got in the app, and the small-group audit status."
+  ],
+  "#123 Vacuus-Solids": [
+   "Section 3 and abstract: correct \"t = 1 ... the solid\" (errata, study 2026-12-04-crosscheck-week, X1)",
+   "new members to name (if DICTO wishes): the vertex stars of the tetrahedral-octahedral honeycomb are one third of Vacuus-Solid (cuboctahedron, 1) (c) and Vacuus-Solid (J27, 1) (h): square pits flat, triangle pits at s = 3/4 (study 2026-12-04-crosscheck-week, K1)"
+  ],
+  "#126 DICTO Heptahedra": [
+   "Proposition 10: cite #92 Main theorem and Lemma 4 (straight and twisted corner stars of every face-to-face T/O tiling) at the c and h vertex stars (study 2026-12-04-crosscheck-week, C3)",
+   "Proposition 10 (2): the c and h vertex stars are one third of Vacuus-Solid (cuboctahedron, 1) and Vacuus-Solid (J27, 1) of #123 (every Voronoi vertex is the pit tip at lambda = R^2/2) (study 2026-12-04-crosscheck-week, K1)",
+   "the stars' sound, when written: cite #94 Section 4 (Q4 0.191 / 0.097 reads c/h ball by ball; exact 7/192, 49/5184), #109 for the sonar image, Tacitus Theorem 2(a) for the silences; check prior art of the hcp Q3 before \"new\" (study 2026-12-04-crosscheck-week, C5, K3, L12)",
+   "always \"vertex star\", never bare \"star\" (DICTO's Star is #78's) (study 2026-12-04-crosscheck-week, L8)"
+  ],
+  "#127 One Piece in Every Diamond Stacking": [
+   "v2 step 1 (T and O heptahedra in every stacking, study 2026-12-03-to-turn): cite #92 Main theorem (face-to-face T/O tilings = Barlow stackings) and Lemma 4; use straight/twisted beside c/h (study 2026-12-04-crosscheck-week, C3)",
+   "v2 step 0 (TRD twist): cite #98 Section 4 (TRD = RD with one half turned 60 deg; only the cuboctahedron and the RD turn convexly) (study 2026-12-04-crosscheck-week, C4)",
+   "Proposition 4: one sentence: by #84's Window Law (g = 4) every mean contact value over a stacking is linear in the shares of the c/h words of length 4 (study 2026-12-04-crosscheck-week, K4)",
+   "sources checked: our own nonagon piece Chucky (#57) is 13-faced, a near miss to Theorem 5 (study 2026-12-04-crosscheck-week, L5)"
   ]
  },
  "waiting": [

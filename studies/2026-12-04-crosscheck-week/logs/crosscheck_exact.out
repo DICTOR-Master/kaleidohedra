@@ -1,0 +1,31 @@
+CHECK A1 Na power cell at lambda=1/2 equals Z/2 (Hemi RD hull halved): PASS vertices 32 vs 32; facets 18; volume 15/8
+CHECK A2 Z/2: 32 corners, 18 faces, volume 15/8 (Z volume 15 at Na-Cl distance 2): PASS 32 18 15/8
+CHECK A3 Cl power cell at lambda=1/2 is the cube of side 1/2: PASS 8 corners, volume 1/8
+CHECK A4 densities: Na + Cl cells = 2 per Na-Cl pair: PASS 
+CHECK A5 control lambda=0: Na cell is the unit cube: PASS 8 1
+CHECK A6 control lambda=1: Na cell is the rhombic dodecahedron (14 corners, volume 2), not Z: PASS 14 2
+CHECK A7 control lambda=1: Cl cell shrinks to a point: PASS 1
+CHECK A8 cube-build hull (2 Dec) = 3 x Na power cell at lambda = 2/3 (a second chamfered cube): PASS 32 corners, 18 faces, volume 53
+CHECK B0 c (cuboctahedron): 12 neighbours at distance 1: PASS 
+CHECK B1 c (cuboctahedron): hull has 8 triangles and 6 squares: PASS 8 6
+CHECK B2 c (cuboctahedron): every cell centre is the #123 tip at one lambda = R^2/2, so the star = (1/3) Vacuus-Solid(P, t), t = 1: PASS 
+CHECK B3 c (cuboctahedron): square pits flat (s = 1), triangle pits open (s = 3/4): PASS [1] [3/4]
+CHECK B4 c (cuboctahedron): vol Vacuus-Solid(P,1)/27 = sqrt2/18 (star volume, study 2026-12-03-to-turn): PASS volP 5*sqrt(2)/3, VS 3*sqrt(2)/2
+CHECK B5 c (cuboctahedron): Vacuus-Solid(P,1) is not P (volume ratio 9/10): PASS ratio 9/10
+CHECK B0 h (triangular orthobicupola J27): 12 neighbours at distance 1: PASS 
+CHECK B1 h (triangular orthobicupola J27): hull has 8 triangles and 6 squares: PASS 8 6
+CHECK B2 h (triangular orthobicupola J27): every cell centre is the #123 tip at one lambda = R^2/2, so the star = (1/3) Vacuus-Solid(P, t), t = 1: PASS 
+CHECK B3 h (triangular orthobicupola J27): square pits flat (s = 1), triangle pits open (s = 3/4): PASS [1] [3/4]
+CHECK B4 h (triangular orthobicupola J27): vol Vacuus-Solid(P,1)/27 = sqrt2/18 (star volume, study 2026-12-03-to-turn): PASS volP 5*sqrt(2)/3, VS 3*sqrt(2)/2
+CHECK B5 h (triangular orthobicupola J27): Vacuus-Solid(P,1) is not P (volume ratio 9/10): PASS ratio 9/10
+CHECK B6 control: a tip at lambda = 1/3 is not the cell centre: PASS 
+Q_l^2 exact tips c: ['0', '0', '0', '7/192']  h: ['0', '0', '5/864', '49/5184']
+Q1..Q4 tips c: ['0.00000', '0.00000', '0.00000', '0.19094']  h: ['0.00000', '0.00000', '0.07607', '0.09722']
+CHECK C1 Q4 tips: c 0.19094, h 0.09722 (#94: 0.191 straight, 0.097 twisted): PASS 
+CHECK C2 degree 3: c silent, h loud; degrees 1, 2 silent for both: PASS 
+J27 face normals (= h dent directions) Q1..Q3: ['0.000000', '0.000000', '0.099517']
+CHECK C3 J27 face normals silent in 1, 2, loud in 3 (Tacitus study table; to-turn h dents): PASS 
+CHECK D1 Cleo-Icos 1/2 + sqrt5/6, D tetrahedron 1/6 + sqrt5/30, ratio (5 + sqrt5)/2: PASS sqrt(5)/6 + 1/2 sqrt(5)/30 + 1/6
+CHECK D2 control: icosahedron midradius at edge 2 is phi: PASS 
+26 of 26 checks passed
+FINAL ok
