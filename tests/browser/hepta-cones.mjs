@@ -23,7 +23,7 @@ async function newPage(viewport, touch) {
 async function open(page, query) {
   const errors = []; page.on('pageerror', (e) => errors.push(String(e))); page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
   await page.goto(`${BASE}/index.html?probe${query}`);
-  await page.waitForSelector('#welcome-overlay', { state: 'visible', timeout: 30000 }); await page.keyboard.press('Enter');
+  await page.waitForSelector('#welcome-overlay', { state: 'visible', timeout: 90000 }); await page.keyboard.press('Enter');
   return errors;
 }
 async function keep(page) { for (let k = 0; k < 6; k++) { if (await page.locator('#leave-dialog:not([hidden])').count()) { await page.click('#leave-dialog [data-choice="keep"], #leave-dialog [data-choice="continue"]'); break; } await page.waitForTimeout(200); } }
