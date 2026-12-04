@@ -1,4 +1,5 @@
-# The five DICTO Heptahedra in their element colours (30 Nov 2026, DICTO "depict the different heptahedra in their element
+# The five heptahedra of the Platonic solids in their element colours (30 Nov 2026; card re-titled 4 Dec 2026 for #126 Version 3,
+# DICTO 4 Dec "1-6 ok", decision 2; geometry and colours unchanged; DICTO "depict the different heptahedra in their element
 # colours"; with Claude (Anthropic)). Colours: DICTO square (studies/2026-10-22-dicto-square): D violet, I blue, C green, T red,
 # O yellow. All five solids at edge 3; each piece drawn at the same scale, in D I C T O order.
 import sys, numpy as np
@@ -21,7 +22,7 @@ s = 0.5; w2, h2 = int(W1 * s), int(H1 * s)
 W, Hh = 5 * w2 + 40, h2 + 190
 cv = Image.new('RGB', (W, Hh), 'white'); d = ImageDraw.Draw(cv)
 fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 26); fr = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 18)
-d.text((25, 12), 'The five DICTO Heptahedra, in element colours (same scale; each a tetrahedron with three corners cut at 1/3)', fill=(30, 30, 30), font=fb)
+d.text((25, 12), 'The five heptahedra of the Platonic solids, in element colours (same scale; each a tetrahedron with three corners cut at 1/3)', fill=(30, 30, 30), font=fb)
 for k, nm in enumerate(order):
     x = 20 + k * w2; cv.paste(ims[k].resize((w2, h2), Image.LANCZOS), (x, 55))
     d.text((x + 15, 60 + h2), f'{LET[nm]}  {nm}', fill=tuple(int(v * 0.75) for v in COL[nm]), font=fb)

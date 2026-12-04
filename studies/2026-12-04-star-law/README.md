@@ -64,3 +64,12 @@ commit 060f8f7, 63 compared theorems; not public, not submitted). With Claude (A
   accept, 18 min, cgroup peak 23.7 GB, five comparator controls rejected; Goldberg study README).
 Not formalised: part (b) of Theorem 10 for other honeycombs and points (the paper's proof through the triangulation of space), (d)
 (Vacuus fins) and (e) (Voronoi corners); these rest on the proof and on the exact checks above.
+
+## Figure 16 of #126 Version 3 and prior art (4 Dec; DICTO "1-6 ok", decisions 3 and 4)
+renders/: `scripts/star_scenes.py` (exact geometry from scripts/star_law.py; asserted: 48, 48, 24 corners, solid stars, each corner
+the one-third copy of its tetrahedron, star volume = 1/27 of the tetrahedra round v, exactly; log scripts/star_scenes.log, FINAL ok)
+-> `shots.mjs` (house renderer, 1600 px, print host) -> `scripts/star_compose.py` (card, #118 v2 style) -> `stars.png` (#126 v3
+Figure 16): the vertex stars of the tetrahedral-octahedral (24 + 24 corners, red/yellow), cubic (48, green) and bitruncated cubic
+(24, slate) honeycombs, whole and pulled apart, cells of equal edge. Prior-art search for Theorem 10: prior-art.md (sources checked,
+verdict). Referee note (Fable, 4 Dec): the Lean doc's "144 inner walls" are 144 corner faces through the atom = 72 walls (each in two
+corners); to be corrected at the next entry commit. With Claude (Anthropic).

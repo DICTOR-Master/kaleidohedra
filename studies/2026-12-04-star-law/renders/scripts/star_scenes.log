@@ -1,0 +1,5 @@
+tet-oct vertex ('0', '0', '0'): 48 corners (from tetrahedra 24, from octahedra 24); solid True; star volume = 1/27 of the 48 tetrahedra round v (exact); outer faces that are 1/3 Vacuus fins 48/48
+cubic vertex ('0', '0', '0'): 48 corners; solid True; star volume = 1/27 of the 48 tetrahedra round v (exact); outer faces that are 1/3 Vacuus fins 0/48
+bitruncated cubic vertex ('0', '1', '2'): 24 corners; solid True; star volume = 1/27 of the 24 tetrahedra round v (exact); outer faces that are 1/3 Vacuus fins 0/24
+camera direction [0.2991, 0.4187, 0.8574], up y; row 1 (whole) one scale, row 2 (each corner moved out by 0.9 x its centroid) one scale; cells of equal edge
+FINAL ok
