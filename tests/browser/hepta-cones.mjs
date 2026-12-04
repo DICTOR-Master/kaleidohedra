@@ -71,7 +71,7 @@ const fold = async (page, on) => {
   await setPair(page, -1000);
   pr = await probe(page);
   ok(pr.stage === 'dodeca' && pr.colours.every((c) => c === '#8a5cc4') && pr.joinLines >= 1, `dodecahedron end: violet, joining lines (${pr.colours})`);
-  ok((await page.locator(`${P} .hc-caption`).textContent()).=== '60 pieces, each two wedges.', 'dodecahedron caption');
+  ok((await page.locator(`${P} .hc-caption`).textContent()) === '60 pieces, each two wedges.', 'dodecahedron caption');
   ok((await page.locator(`${P} [data-hc-link]`).textContent()).includes('(dodecahedron)'), 'link: Aristotle\'s Pyramid (dodecahedron)');
   await shot(page, 'ipad-dodeca');
   await setPair(page, -500);
@@ -81,7 +81,7 @@ const fold = async (page, on) => {
   await setPair(page, 1000);
   pr = await probe(page);
   ok(pr.stage === 'icosa' && pr.colours.every((c) => c === '#3a70cd') && pr.joinLines >= 1, `icosahedron end: blue, joining lines (${pr.colours})`);
-  ok((await page.locator(`${P} .hc-caption`).textContent()).=== '20 Cleo-Icos, each six wedges.', 'icosahedron caption');
+  ok((await page.locator(`${P} .hc-caption`).textContent()) === '20 Cleo-Icos, each six wedges.', 'icosahedron caption');
   ok((await page.locator(`${P} [data-hc-link]`).textContent()).includes('(icosahedron)'), 'link: Aristotle\'s Pyramid (icosahedron)');
   await shot(page, 'ipad-icosa');
   await page.locator(`${P} [data-hc-apart]`).fill('500'); await page.waitForTimeout(500);
@@ -107,7 +107,7 @@ const fold = async (page, on) => {
   await page.tap(`${P} [data-hc-view="both"]`); await page.waitForTimeout(900);
   pr = await probe(page);
   ok(pr.view === 'both' && pr.drawn.dodeca === 2 && pr.drawn.icosa === 6 && pr.glass === 1, `Both: one tetrahedron (2 cones) and one see-through Cleo-Icos (6) ${JSON.stringify(pr.drawn)}`);
-  ok((await page.locator(`${P} .hc-caption`).textContent()).=== 'Same wedges, different cuts: the icosahedron\'s piece holds about 3.6 times as much (exactly (5 + √5)/2).', 'Both: the caption');
+  ok((await page.locator(`${P} .hc-caption`).textContent()) === 'Same wedges, different cuts: the icosahedron\'s piece holds about 3.6 times as much (exactly (5 + √5)/2).', 'Both: the caption');
   ok(!(await page.locator(`${P} .hc-pair-row`).isVisible()) && !(await page.locator(`${P} .hc-apart-row`).isVisible()), 'Both: no Join or Pull apart');
   await shot(page, 'ipad-both');
   // the link opens Aristotle's Pyramid on the dodecahedron (Kaleidohedra)
