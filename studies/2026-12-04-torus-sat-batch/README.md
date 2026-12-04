@@ -180,7 +180,9 @@ RENDER-trd-Z-clusters.png, neighbours in two tones). Open: do (a), (c), (d) fill
     lattice (3,0,0), (1,1,0), (0,0,4). Model data/shapes/c_hexahedron_3.0.0_1.1.0_0.0.4.json.
   - (d) the 8-faced solid (3 pyramids; 5 triangles, 2 quadrilaterals, 1 pentagon, 8 corners): **fills space**, 4 copies per period,
     lattice (3,0,0), (3,3,0), (0,0,4). Model data/shapes/d_octahedron_pentagon_3.0.0_3.3.0_0.0.4.json.
-  - (a) the octahedron (2 pyramids base to base, 8 triangles): no tiling with N <= 4 (67 lattices); longer run (N <= 12) in job zshp-oct.
+  - (a) the octahedron (2 pyramids base to base, 8 triangles, a trapezoid bipyramid): **fills space**, 6 copies per period, lattice
+    (3,0,0), (3,3,0), (0,0,4) (job zshp-oct, FINAL ok; none with N <= 5, 100 lattices). Model data/shapes/a_octahedron_3.0.0_3.3.0_0.0.4.json;
+    independent check VERIFIED (944 pairs, 216 = 216, shifted copy fails with 18 overlaps).
   - Control: the prism found (SAT at N = 2).
 - Independent exact check (verify.py, integer arithmetic only; job zshp-full, first part): both models VERIFIED (disjoint interiors
   over 176 and 428 pairs, volumes sum to the period exactly: 72 = 72 and 216 = 216 in units of 6 x volume); negative control

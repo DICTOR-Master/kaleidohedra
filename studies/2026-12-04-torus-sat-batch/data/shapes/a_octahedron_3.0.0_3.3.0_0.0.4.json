@@ -1,0 +1,221 @@
+{
+ "case": "a_octahedron",
+ "kind": "a_octahedron",
+ "lattice": [
+  [
+   3,
+   0,
+   0
+  ],
+  [
+   3,
+   3,
+   0
+  ],
+  [
+   0,
+   0,
+   4
+  ]
+ ],
+ "R2": 0,
+ "det_lattice": [
+  36,
+  0
+ ],
+ "vol6": {
+  "S": [
+   36,
+   0
+  ]
+ },
+ "count_vectors": [
+  {
+   "S": 6
+  }
+ ],
+ "classes": 12,
+ "placements": 72,
+ "verdict": "SAT",
+ "per_count_vector": [
+  [
+   {
+    "S": 6
+   },
+   "SAT"
+  ]
+ ],
+ "rounds": 8,
+ "seconds": 1.9,
+ "volume_check": true,
+ "tiling": [
+  {
+   "template": 0,
+   "label": "S",
+   "apex_module_coords": [
+    1,
+    1,
+    2
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    2.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 1,
+   "label": "S",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 2,
+   "label": "S",
+   "apex_module_coords": [
+    1,
+    1,
+    2
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    2.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 3,
+   "label": "S",
+   "apex_module_coords": [
+    1,
+    1,
+    2
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    2.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 4,
+   "label": "S",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 5,
+   "label": "S",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}
