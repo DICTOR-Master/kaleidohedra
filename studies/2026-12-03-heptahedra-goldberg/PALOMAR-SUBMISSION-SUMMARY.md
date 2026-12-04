@@ -1,5 +1,10 @@
 # #126 Lean entry: Palomar submission summary (for DICTO; prepared 4 Dec 2026, nothing submitted, nothing pushed)
 
+**Update 4 Dec (paper #126 Version 3 draft): entry commit 060f8f77652f2efa1035fa6aecd04733ff53207b, 63 compared theorems** (the 55
+below and 8 for Theorem 10, the star law: module Stars). Gate A on that commit: build 515 s, comparator 623 s (three kernels
+accept), 18 min of 330, cgroup peak 23.7 GB of 32, axioms 63 of 63 standard, five comparator controls rejected. Gate B not rerun.
+Submit only after Version 3 is released (the metadata points to the all-versions DOI until then). The figures below are for 663e06f.
+
 **What it proves, in plain words.** Keep one corner of any tetrahedron and cut the other three off a third of the way along the
 edges: the heptahedron that remains fills space with its point reflection (Corollary 2; it is half of a parallelepiped cut
 through its centre, Proposition 3, a space-filling type Goldberg found in 1978). Built outward from a solid's centre, cone by

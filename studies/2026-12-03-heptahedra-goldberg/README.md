@@ -318,4 +318,8 @@ Cost and the Palomar entry:
   studies/2026-12-04-star-law/README.md). README, formalization.yaml (source = all-versions DOI until Version 3 has its own), Challenge
   module doc. Mirror copies in `lean/` updated (Challenge, Solution, comparator.json, formalization.yaml, ENTRY-README.md, Stars.lean).
 - palomar_gate_controls.txt: two new comparator controls (`9 *` in `volume_cornerAt`, `card = 1` in `fcc_star_walls`).
-- Gate A on 060f8f7: job hepta126-gateA3 (waits for hepta127-gateA2 on CPUs 0-15).
+- Gate A (job hepta126-gateA3 FINAL ok; commit 060f8f77652f2efa1035fa6aecd04733ff53207b, fresh clone, CPUs 0-15, 32 GB cgroup):
+  metadata ok (Palomar parser), README link ok, sources ok, no native_decide; clean build 515 s (largest process 11.9 GB); axioms
+  63 of 63 within propext, Classical.choice, Quot.sound (four *_surface on propext alone); comparator 623 s (con-ron 1 min 38 s,
+  NanoDa 1 min 32 s, Lean kernel 6 min 41 s), "Your solution is okay!"; build + comparator 1138 s = 18 min of 330; cgroup peak
+  23.7 GB (32 GB cap). Controls: all five changed Challenge statements rejected (38-39 s each). Gate B not rerun.

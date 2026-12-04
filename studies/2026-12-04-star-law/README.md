@@ -60,7 +60,7 @@ commit 060f8f7, 63 compared theorems; not public, not submitted). With Claude (A
   propext, Classical.choice, Quot.sound; con-ron alone per decided declaration: the walls theorem as one `decide` took 6.1 GB, so it
   was split into 18 blocks of 0.40-0.43 GB each; `fcc_star_cover` 0.16 GB, `fcc_star_card` 0.10 GB.
 - Comparator controls added to studies/2026-12-03-heptahedra-goldberg/palomar_gate_controls.txt: `9 *` for `27 *` in
-  `volume_cornerAt`; one corner per wall in `fcc_star_walls`. Gate A on 060f8f7: job hepta126-gateA3 (result recorded in the
-  Goldberg study README).
+  `volume_cornerAt`; one corner per wall in `fcc_star_walls`. Gate A on 060f8f7: FINAL ok (63 of 63 axioms standard, three kernels
+  accept, 18 min, cgroup peak 23.7 GB, five comparator controls rejected; Goldberg study README).
 Not formalised: part (b) of Theorem 10 for other honeycombs and points (the paper's proof through the triangulation of space), (d)
 (Vacuus fins) and (e) (Voronoi corners); these rest on the proof and on the exact checks above.
