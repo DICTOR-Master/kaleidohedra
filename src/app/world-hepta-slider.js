@@ -4,13 +4,14 @@
 // (paper #126) and the Hull view shows its build; in the narrow band between two zones the piece morphs alone (no hull: the five
 // builds have different numbers of pieces). Slider 2, Expand: the build filled to depth d = 0..3 (#126, Theorem 7), the newest skin a
 // lighter shade. Views: Hull, One piece, Fills space (the piece and its point reflection in 2 × 2 × 2 parallelepipeds). Reached from
-// Polyhedraverse's DICTO Heptahedra family (dimension-wizard.js) and by ?open=heptaslider[:<d|i|c|t|o>][:<hull|piece|tiling>][:<0-3>].
+// Polyhedraverse's DICTO Heptahedra family (dimension-wizard.js), Aristotle's Pyramid's Cut link (fully cut; it links back) and by
+// ?open=heptaslider[:<d|i|c|t|o>][:<hull|piece|tiling>][:<0-3>].
 // Geometry: hepta-slider-geometry.js. Colours: each solid's element colour in its zone; in a band one neutral grey. Expand goes to
 // depth 3, except D on a small screen (the shorter side under 600 CSS px, a phone): depth 2.
 import { createLayeredWorld, ROLE } from './world-chains.js';
 import { t } from './i18n.js';
 import { HEPTA_COLOURS } from '../krp-core/src/polyhedra/hepta.js';
-import { HEPTA_SLIDER_KEYS, STOP_U, ZONES, MAX_DEPTH, maxDepthOf, MORPH_GREY, sOfU, stopOf, neighboursOf, buildCount, pieceAt, buildAt, tilingAt } from './hepta-slider-geometry.js';
+import { HEPTA_SLIDER_KEYS, STOP_U, ZONES, MAX_DEPTH, maxDepthOf, MORPH_GREY, sOfU, stopOf, neighboursOf, colourAt, buildCount, pieceAt, buildAt, tilingAt } from './hepta-slider-geometry.js';
 
 const shade = (c, f, to) => [16, 8, 0].reduce((x, sh) => x | (Math.round(((c >> sh) & 255) * (1 - f) + to * f) << sh), 0);
 const lighter = (c) => shade(c, 0.4, 255), darker = (c) => shade(c, 0.4, 0);
@@ -22,16 +23,27 @@ const roleOf = (s) => (stopOf(s) ? `hepta${stopOf(s)}` : 'heptaMorph');
 const smallScreen = () => typeof window !== 'undefined' && Math.min(window.innerWidth, window.innerHeight) < 600;
 const depthOf = (size) => Math.max(0, Math.min(MAX_DEPTH, size - 1));
 const name = (k, L) => t(`heptaSlider.solid.${k}`, L);
+const capital = (w, L) => w.charAt(0).toLocaleUpperCase(L) + w.slice(1);
+// Captions name the solid (DICTO 2026-12-04: "names by solid"): "Dodecahedron · depth 1 · 60 pieces"; one piece: "Dodecahedron's heptahedron".
 function caption(s, L, { size = 1, part = 'hull' } = {}) {
   const k = stopOf(s);
   if (!k) {
-    const { a, b } = neighboursOf(s), head = t('heptaSlider.between', L, { a, sa: name(a, L), b, sb: name(b, L) });
+    const { a, b } = neighboursOf(s), head = t('heptaSlider.between', L, { sa: capital(name(a, L), L), sb: capital(name(b, L), L) });
     return part === 'hull' ? `${head} · ${t('heptaSlider.noHull', L)}` : head;
   }
-  const head = t('heptaSlider.stop', L, { k, solid: name(k, L) });
-  if (part !== 'hull') return head;
+  if (part !== 'hull') return t(`hepta.name.${k}`, L);
+  const head = t('heptaSlider.stop', L, { solid: capital(name(k, L), L) });
   const d = depthOf(size);
   return `${head} · ${t('heptaSlider.depth', L, { d, n: buildCount(k, d).toLocaleString(L) })}`;
+}
+// DICTO 2026-12-04 ("when models show on slider there should be identification of the solid they pertain to"): the solid's name on
+// the stage, in a zone in its colour ("Dodecahedron"), in a band both names in the morph grey ("Dodecahedron → Icosahedron"); the
+// first letter capitalised where the language has capitals (the names are lower case for use inside a sentence).
+export function stageLabel(s, L) {
+  const k = stopOf(s);
+  if (k) return { text: capital(name(k, L), L), colour: colourAt(s) };
+  const { a, b } = neighboursOf(s);
+  return { text: `${capital(name(a, L), L)} → ${capital(name(b, L), L)}`, colour: MORPH_GREY };
 }
 const item = (role, P) => [role, P.vertices, P.faces, null, {}];
 // DICTO 2026-12-03 ("image far too small"): centre each view on its own bounding box so it fills the screen.
@@ -61,9 +73,12 @@ export const HEPTA_SLIDER_VIEWS = {
     },
   },
 };
-export function createHeptaSliderWorld({ scene, fitView }) {
-  return createLayeredWorld({ scene, fitView, name: 'heptaSlider', data: HEPTA_SLIDER_VIEWS, kinds: ['hepta'], prefix: 'heptaSlider',
+// Back to where the pieces come from (DICTO 2026-12-04): Aristotle's Pyramid (Kaleidohedra) with its face pyramids fully cut, whose
+// Cut link opens this world (each shape lives in one place, the others link).
+export const HEPTA_SLIDER_LINKS = { hepta: [['', 'tool:aristotleWorld:cut', 'heptaSlider.link.aristotle']] };
+export function createHeptaSliderWorld({ scene, fitView, openAction = () => {} }) {
+  return createLayeredWorld({ scene, fitView, name: 'heptaSlider', data: HEPTA_SLIDER_VIEWS, kinds: ['hepta'], prefix: 'heptaSlider', links: HEPTA_SLIDER_LINKS, openAction,
     // Crystal: the block's other halves turn see-through, so each piece shows inside its parallelepiped
     glassRoles: { hepta: { has: (r) => /^hepta.*B$/.test(r) } },
-    defaultParts: { hepta: 'hull' }, hideRows: ['shells'], rowWords: { size: 'heptaSlider.expand' }, foldNote: true, startApart: 0, exactFit: true });
+    defaultParts: { hepta: 'hull' }, hideRows: ['shells'], rowWords: { size: 'heptaSlider.expand' }, foldNote: true, startApart: 0, exactFit: true, stageLabel });
 }

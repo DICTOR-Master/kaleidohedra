@@ -106,8 +106,10 @@ export function filmOrder(list, named = []) {
  *  pieces that share a face, its thickness by the face's area (web gives [[anchorA, anchorB, area]]); a kind with a param also gets
  *  a Loop button that runs its slider end to end and back (words '<prefix>.web.on|off|note', '<prefix>.loop.play|pause'). A web entry may
  *  carry a 4th item, the rod's colour (The Global Web of Bonds: one colour per kind of bond; gold otherwise), and a kind its own
- *  webNote (an i18n key: the 2D networks' bonds are shared edges). */
-export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA, kinds: KINDS, glassRoles: GLASS, prefix, defaultParts, centreGold = false, byFace = false, movie = null, pinnedRoles = new Set(), hideable = {}, links = {}, openAction = () => {}, kindButtons = false, hideRows = [], rowWords = {}, apartTo = {}, foldNote = false, theorem = null, startApart = 0.3, exactFit = false }) {
+ *  webNote (an i18n key: the 2D networks' bonds are shared edges). stageLabel(value, L) (the Heptahedron Slider, DICTO 2026-12-04:
+ *  "identification of the solid they pertain to") gives { text, colour } (colour a 0xRRGGBB number) for a name on the stage itself,
+ *  top left under the world's title, shown whether the panel is open or folded, gone when the world is left. */
+export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA, kinds: KINDS, glassRoles: GLASS, prefix, defaultParts, centreGold = false, byFace = false, movie = null, pinnedRoles = new Set(), hideable = {}, links = {}, openAction = () => {}, kindButtons = false, hideRows = [], rowWords = {}, apartTo = {}, foldNote = false, theorem = null, startApart = 0.3, exactFit = false, stageLabel = null }) {
   const STORAGE_KEY = storageKey(name);
   const group = new THREE.Group();
   group.visible = false;
@@ -352,6 +354,16 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
     <div class="w4d-row st-note"></div>`;
   document.body.appendChild(panel);
   addPanelMinimiser(panel, name);
+  // the name on the stage (stageLabel): read-only, so taps pass through to the scene
+  let stageEl = null;
+  if (stageLabel) {
+    stageEl = document.createElement('div');
+    stageEl.id = `world${name}-stage-label`;
+    stageEl.className = 'ch-stage-label';
+    stageEl.setAttribute('aria-live', 'polite');
+    stageEl.hidden = true;
+    document.body.appendChild(stageEl);
+  }
   // theorem (DICTONIC, DICTO 2026-10-25): a statement + live evidence block under the slider's caption (dictonic-theorem.js)
   const thm = theorem ? theorem(panel) : null;
   // foldNote (DICTONIC, DICTO 2026-10-25): the note shows one line; a tap opens or closes it
@@ -407,8 +419,17 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
     }, reduce ? 900 : 100);
     renderFilm();
   });
+  function renderStageLabel() {
+    if (!stageEl) return;
+    const pm = DATA[view.kind].param, lab = active && pm ? stageLabel(paramValue(), lang()) : null;
+    stageEl.hidden = !lab;
+    if (!lab) return;
+    if (stageEl.textContent !== lab.text) stageEl.textContent = lab.text;
+    stageEl.style.color = `#${lab.colour.toString(16).padStart(6, '0')}`;
+  }
   function renderPanel() {
     panel.classList.toggle('visible', active);
+    renderStageLabel();
     if (!active) return;
     const L = lang();
     panel.querySelector('.ch-view-label').closest('.w4d-row').hidden = !!DATA[view.kind].options?.buttons || kindButtons;
@@ -583,7 +604,7 @@ export function createLayeredWorld({ scene, fitView = () => {}, name, data: DATA
       if (on === active) return;
       active = on;
       group.visible = on;
-      if (!on) { panel.classList.remove('visible'); stopFilm(); stopLoop(); film = null; }
+      if (!on) { panel.classList.remove('visible'); if (stageEl) stageEl.hidden = true; stopFilm(); stopLoop(); film = null; }
       draw();
       if (on) fitStart();
     },

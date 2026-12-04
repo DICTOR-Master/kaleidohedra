@@ -6322,7 +6322,7 @@ async function init() {
   function fitCameraTo([x, y, z], radius, viewDir = null, exact = false) {   // exact: zoom in as well as out (default keeps the farther distance)
     if (freshProbing) return;
     const centre = new THREE.Vector3(x, y, z);
-    const free = 1 - readPanelCover() / window.innerHeight; // the share of the height above the controls panel
+    const free = 1 - (readPanelCover() + readTopCover()) / window.innerHeight; // the share of the height between the top HUD (phones) and the controls panel
     const need = (radius * 1.15) / Math.sin(THREE.MathUtils.degToRad(camera.fov) / 2) / Math.min(free, camera.aspect);
     const dir = viewDir ? new THREE.Vector3(...viewDir).normalize() : camera.position.clone().sub(controls.target).normalize();
     const now = camera.position.distanceTo(controls.target);
@@ -6439,7 +6439,7 @@ async function init() {
       const sph = new THREE.Box3().setFromObject(g).getBoundingSphere(new THREE.Sphere()); if (!Number.isFinite(sph.radius)) return null;
       const c = toScreen(sph.center), d = camera.position.distanceTo(sph.center);
       const rPx = (sph.radius / (d * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2))) * (window.innerHeight / 2);
-      return { cx: c.x, cy: c.y, r: rPx, cover: panelCover, coverWant: readPanelCover(), h: window.innerHeight, w: window.innerWidth };
+      return { cx: c.x, cy: c.y, r: rPx, cover: panelCover, coverWant: readPanelCover(), top: topCover, h: window.innerHeight, w: window.innerWidth };
     };
     // the fresh-start question: is the scene out of sight (the camera sees no layer)?
     window.__sceneHidden = () => camera.layers.mask === 0;
@@ -6598,7 +6598,7 @@ async function init() {
   hexoctWorld = createHexoctWorld({ scene: realScene, fitView: fitCameraTo });
   starCoresWorld = createStarCoresWorld({ scene: realScene, fitView: fitCameraTo });
   mandalaWorld = createMandalaWorld({ scene: realScene, fitView: fitCameraTo });
-  heptaSliderWorld = createHeptaSliderWorld({ scene: realScene, fitView: fitCameraTo });
+  heptaSliderWorld = createHeptaSliderWorld({ scene: realScene, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null) });
   heptaStarsWorld = createHeptaStarsWorld({ scene: realScene, fitView: fitCameraTo });
   hexoctKitWorld = createHexoctKitWorld({
     scene: realScene,
@@ -6613,7 +6613,9 @@ async function init() {
   whiteQueenWorld = createWhiteQueenWorld({ scene: realScene, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null) });
   bloomWorld = createBloomWorld({ scene: realScene, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null) });
   stackingsWorld = createStackingsWorld({ scene: realScene, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null) });
-  aristotleWorld = createAristotleWorld({ scene: realScene, showHudPrompt, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null), openVacuus: (id) => openVacuusLens?.(id) });
+  aristotleWorld = createAristotleWorld({ scene: realScene, showHudPrompt, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null), openVacuus: (id) => openVacuusLens?.(id),
+    // Cut's link at full cut: the Heptahedron Slider (Polyhedraverse) in the solid's zone
+    openHeptaSlider: (action) => openFromAlmanac?.({ action, app: 'polyhedraverse' }, t('heptaSlider.title', getSettings().language)) });
   reuleauxWorld = createReuleauxWorld({
     scene: realScene,
     showHudPrompt,
@@ -7371,7 +7373,7 @@ async function init() {
 // The controls panel at the bottom (DICTO 2026-10-23, "fix all worlds"): the picture is centred in the free space above the
 // world's panel (any panel carrying the shared minimise button), so nothing sits under the controls; fitCameraTo frames the
 // model in that space. The covered strip is re-read a few times a second and eased, so minimising the panel glides.
-let panelCover = 0, panelCoverWant = 0, panelCoverRead = 0;
+let panelCover = 0, panelCoverWant = 0, panelCoverRead = 0, topCover = 0, topCoverWant = 0;
 function readPanelCover() {
   const H = window.innerHeight, W = document.documentElement.clientWidth || window.innerWidth;
   let top = H;
@@ -7393,14 +7395,27 @@ function readPanelSide() {
   }
   return Math.max(0, Math.min(W * 0.5, W - left));
 }
+// On a phone (narrow screen) the top-left HUD column (wordmark, DICTO and dimension, the world's title and Back, a world's stage name)
+// stands over the top of the picture (DICTO 2026-12-04, "fix phone"): the picture is centred and fitted below it, as it is above the
+// panel. Wider screens keep the whole height (the HUD sits in a corner there).
+function readTopCover() {
+  const H = window.innerHeight, W = document.documentElement.clientWidth || window.innerWidth;
+  if (W >= 600) return 0;
+  let bottom = 0;
+  for (const el of document.querySelectorAll('#hud-wordmark, #hud-wizard-row, #hud-world-row, .ch-stage-label')) {
+    const r = el.getBoundingClientRect();
+    if (r.height > 0 && r.left < W / 2 && r.top < H * 0.35 && getComputedStyle(el).visibility !== 'hidden') bottom = Math.max(bottom, r.bottom);
+  }
+  return Math.min(H * 0.3, bottom > 0 ? bottom + 6 : 0);
+}
 function applyPanelCover() {
   const w = document.documentElement.clientWidth || window.innerWidth, h = window.innerHeight;
-  if (panelCover < 0.5 && panelSide < 0.5) camera.clearViewOffset(); else camera.setViewOffset(w, h, panelSide / 2, panelCover / 2, w, h);
+  if (panelCover < 0.5 && panelSide < 0.5 && topCover < 0.5) camera.clearViewOffset(); else camera.setViewOffset(w, h, panelSide / 2, (panelCover - topCover) / 2, w, h);
 }
 function updatePanelCover(now) {
-  if (now - panelCoverRead > 200) { panelCoverRead = now; panelCoverWant = readPanelCover(); const side = readPanelSide(); if (Math.abs(side - panelSide) > 0.5) { panelSide = side; applyPanelCover(); } }
-  if (Math.abs(panelCoverWant - panelCover) < 0.5) { if (panelCover === panelCoverWant) return; panelCover = panelCoverWant; }
-  else panelCover += (panelCoverWant - panelCover) * 0.25;
+  if (now - panelCoverRead > 200) { panelCoverRead = now; panelCoverWant = readPanelCover(); topCoverWant = readTopCover(); const side = readPanelSide(); if (Math.abs(side - panelSide) > 0.5) { panelSide = side; applyPanelCover(); } }
+  if (Math.abs(panelCoverWant - panelCover) < 0.5 && Math.abs(topCoverWant - topCover) < 0.5) { if (panelCover === panelCoverWant && topCover === topCoverWant) return; panelCover = panelCoverWant; topCover = topCoverWant; }
+  else { panelCover += (panelCoverWant - panelCover) * 0.25; topCover += (topCoverWant - topCover) * 0.25; }
   applyPanelCover();
 }
 

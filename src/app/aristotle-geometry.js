@@ -6,6 +6,7 @@
 //     golden rhombohedra, each Cleo-Icos + Antonius + Cleo-Icos).
 // A piece is { kind, faces: [[x, y, z][]], axis }: its faces as polygons (corners in order) and the direction it is drawn apart along.
 import { POLYHEDRA, KITS13 } from '../krp-core/src/polyhedra/index.js';
+import { heptaPiece } from '../krp-core/src/polyhedra/hepta.js';
 
 export const SOLID_KEYS = ['dodecahedron', 'icosahedron', 'cube', 'tetrahedron', 'octahedron'];   // D·I·C·T·O (DICTO's order for the five)
 export const SOLID_IDS = { dodecahedron: 'DODECAHEDRON', icosahedron: 'D20', cube: 'CUBE', tetrahedron: 'D4', octahedron: 'D8' };
@@ -91,6 +92,46 @@ export const FILL_KEYS = ['cube', 'octet', 'golden'];
 const FILL_MAKERS = { cube: cubeFill, octet: octetFill, golden: goldenFill };
 const fillCache = new Map();
 export const fillPieces = (key) => { if (!fillCache.has(key)) fillCache.set(key, FILL_MAKERS[key]()); return fillCache.get(key); };
+
+// ---- Cut (DICTO 2026-12-04: "a double slider for Aristotle's pyramids ... to show how the pyramids divide into heptahedra") ----
+// The Cut slider, 0..1, in two halves. First half: each face pyramid splits into its three-sided pyramids (tetrahedra) [O, X1, X2, X3],
+// O the centre: the cube's square pyramids into 4 and the dodecahedron's pentagon pyramids into 5 ([O, face centre, the two ends of one
+// edge]); the tetrahedron's, octahedron's and icosahedron's face pyramids are three-sided already ([O, the face's corners]) and do not
+// split. Second half: each three-sided pyramid's three outer corners X1, X2, X3 are cut off, the cut going from nothing to a third of the
+// way along the edges; at the end (cut = 1) the kept piece is the DICTO Heptahedron of paper #126 (krp-core hepta.js heptaPiece: O and
+// (2/3)Xi + (1/3)Xj), each cut corner a small tetrahedron, 1/27 of its three-sided pyramid, drawn see-through.
+export const SPLIT_SOLIDS = ['dodecahedron', 'cube'];
+/** 0 the face pyramids, 1 split into three-sided pyramids, 2 their corners being cut (complete at cut = 1). */
+export const cutStage = (cut) => (cut <= 0 ? 0 : cut <= 0.5 ? 1 : 2);
+/** How far along the edges the corners are cut: 0 up to half way, then rising to exactly 1/3 at cut = 1. */
+export const cutDepth = (cut) => (cut <= 0.5 ? 0 : cut >= 1 ? 1 / 3 : (cut - 0.5) * 2 / 3);
+/** The solid's three-sided pyramids [O, X1, X2, X3], each with its face pyramid's axis and the direction it is split off along. */
+export function cutTetrahedra(key) {
+  const S = POLYHEDRA[SOLID_IDS[key]], O = mean(S.vertices), out = [];
+  for (const f of S.faces) {
+    const F = f.map((i) => S.vertices[i]), C = mean(F), axis = norm(sub(C, O));
+    if (F.length === 3) { out.push({ T: [O, ...F], axis, split: [0, 0, 0] }); continue; }
+    F.forEach((p, i) => { const q = F[(i + 1) % F.length]; out.push({ T: [O, C, p, q], axis, split: norm(sub(mean([p, q]), C)) }); });
+  }
+  return out;
+}
+const corner = (T, i, d) => [T[i], ...[0, 1, 2, 3].filter((j) => j !== i).map((j) => T[i].map((x, k) => (1 - d) * x + d * T[j][k]))];
+const TET_FACES = [[0, 1, 2], [0, 3, 1], [0, 2, 3], [1, 3, 2]];
+const polys = (V, F) => F.map((f) => f.map((i) => V[i]));
+/** The pieces drawn at Cut `cut` (0..1): role 'pyramid' (cut 0, the face pyramids as they are), 'slim' (a three-sided pyramid),
+ *  'kept' (the piece kept by the cut) or 'corner' (a cut corner); `split` and `out` are the directions they are drawn off along. */
+export function cutPieces(key, cut) {
+  const stage = cutStage(cut);
+  if (stage === 0) return facePyramids(key).map((p) => ({ ...p, role: 'pyramid', split: [0, 0, 0], out: [0, 0, 0] }));
+  const d = cutDepth(cut), pieces = [];
+  for (const { T, axis, split } of cutTetrahedra(key)) {
+    if (stage === 1) { pieces.push({ kind: key, role: 'slim', faces: polys(T, TET_FACES), axis, split, out: [0, 0, 0], T }); continue; }
+    const H = heptaPiece(T, d), c = mean(T);
+    pieces.push({ kind: key, role: 'kept', faces: polys(H.vertices, H.faces), vertices: H.vertices, axis, split, out: [0, 0, 0], T });
+    for (const i of [1, 2, 3]) pieces.push({ kind: key, role: 'corner', faces: polys(corner(T, i, d), TET_FACES), axis, split, out: norm(sub(T[i], c)), T });
+  }
+  return pieces;
+}
 
 /** Volume of a closed piece (faces as polygons, counter-clockwise or all clockwise from outside). */
 export function pieceVolume(p) {
