@@ -362,12 +362,14 @@
    "doi": "23606828",
    "date": "2026-10-24",
    "date_first": true,
-   "version": 3,
+   "version": 4,
    "doi_v2": "24591717",
    "notes": [
-    "Version 3, 4 Dec 2026 (10.5281/zenodo.24830037; study 2026-11-21-gaps-batch-a item L17 at fixed commit 176e11f11): a Remark in §6, no solid of the golden or Delian bond fills space alone (Dehn invariant nonzero, exact); on the Delian slider only the rhombic dodecahedron and the cube have Dehn invariant zero, on #48's factor-x line only Kelvin's truncated octahedron; references [18] Debrunner and [19]; the keyed bond is not settled there."
+    "Version 3, 4 Dec 2026 (10.5281/zenodo.24830037; study 2026-11-21-gaps-batch-a item L17 at fixed commit 176e11f11): a Remark in §6, no solid of the golden or Delian bond fills space alone (Dehn invariant nonzero, exact); on the Delian slider only the rhombic dodecahedron and the cube have Dehn invariant zero, on #48's factor-x line only Kelvin's truncated octahedron; references [18] Debrunner and [19]; the keyed bond is not settled there.",
+    "Version 4, 4 Dec 2026 (10.5281/zenodo.24831004; sources unchanged: 4e98aa8 (attached zip kept) and 176e11f11): Section 10 in the present tense, Samson and Delilah in Polyhedraverse with the live link to DICTONIC's Delian bond (https://kaleidohedra.dictospheres.com/?open=dictonic:delian). No result changes."
    ],
-   "doi_v3": "24830037"
+   "doi_v3": "24830037",
+   "doi_v4": "24831004"
   },
   "52": {
    "title": "The Web of Bonds",
@@ -13149,6 +13151,14 @@
    "doi": "10.5281/zenodo.24830778",
    "concept": "10.5281/zenodo.24698637",
    "adds": "corrects the credit in Section 8: the vertex star of the tetrahedral-octahedral honeycomb is the straight star of #92 (Main theorem, Lemma 4)"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#51 The Delian Bond",
+   "version": 4,
+   "doi": "10.5281/zenodo.24831004",
+   "concept": "10.5281/zenodo.23606828",
+   "adds": "corrects Section 10: Samson and Delilah are in the apps now, with the link to DICTONIC's Delian bond"
   }
  ],
  "status_box": [

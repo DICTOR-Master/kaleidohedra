@@ -8,13 +8,13 @@
    "orcid": "0009-0001-2620-2036"
   }
  ],
- "version": "3",
+ "version": "4",
  "language": "eng",
  "license": "cc-by-sa-4.0",
  "publication_date": "2026-12-04",
  "access_right": "open",
  "title": "The Delian Bond: Samson, Delilah and the Octet Between Kepler's Rhombic Dodecahedron and the Cube",
- "description": "<p>Regular tetrahedra and octahedra fill space together: the octet. Cut every tetrahedron–octahedron double cone by one flat plane parallel to the shared face and give each side to its own centre. We prove that every cut position fills space with two convex solids, from Kepler's rhombic dodecahedra through the octet to cubes; that two positions make every edge equal and one gives the two kinds half of space each; and that at exactly one position, t = 1 − (2/3)·2<sup>−1/3</sup>, the two solids have equal volume: Samson, a cube with four alternate corners cut, twice the octet's tetrahedron, and Delilah, a regular octahedron, half its octahedron. All exact, in ℚ(√6), ℚ(√2), ℚ(∛2), ℚ(∛6).</p><p>Known: the octet (Fuller), Kepler's rhombic dodecahedron, the cube and how they relate (Knoll and Morgan 2003); power diagrams (Aurenhammer). New: the slider, its special members and the Delian bond. The names Samson, Delilah, DICTONIC SOLIDS and DICTONIC BONDS are DICTO's.</p><p>Sources (fixed commits): https://github.com/DICTOR-Master/kaleidohedra/tree/4e98aa8/studies/2026-10-23-shadow-forms (also attached) and, for Version 3, https://github.com/DICTOR-Master/kaleidohedra/tree/176e11f1/studies/2026-11-21-gaps-batch-a</p><p>Paper #51 of DICTO's series. Computation, exact proofs and drafting with Claude (Anthropic).</p><p>Version 3 adds a Remark: no solid of the golden or Delian bond fills space alone, because its Dehn invariant is not zero (exact). No result of Version 2 is changed.</p>",
+ "description": "<p>Regular tetrahedra and octahedra fill space together: the octet. Cut every tetrahedron–octahedron double cone by one flat plane parallel to the shared face and give each side to its own centre. We prove that every cut position fills space with two convex solids, from Kepler's rhombic dodecahedra through the octet to cubes; that two positions make every edge equal and one gives the two kinds half of space each; and that at exactly one position, t = 1 − (2/3)·2<sup>−1/3</sup>, the two solids have equal volume: Samson, a cube with four alternate corners cut, twice the octet's tetrahedron, and Delilah, a regular octahedron, half its octahedron. All exact, in ℚ(√6), ℚ(√2), ℚ(∛2), ℚ(∛6).</p><p>Known: the octet (Fuller), Kepler's rhombic dodecahedron, the cube and how they relate (Knoll and Morgan 2003); power diagrams (Aurenhammer). New: the slider, its special members and the Delian bond. The names Samson, Delilah, DICTONIC SOLIDS and DICTONIC BONDS are DICTO's.</p><p>Sources (fixed commits): https://github.com/DICTOR-Master/kaleidohedra/tree/4e98aa8/studies/2026-10-23-shadow-forms (also attached) and, for Version 3, https://github.com/DICTOR-Master/kaleidohedra/tree/176e11f1/studies/2026-11-21-gaps-batch-a</p><p>Paper #51 of DICTO's series. Computation, exact proofs and drafting with Claude (Anthropic).</p><p>Version 4 corrects Section 10: Samson and Delilah are in the apps now, with the link to DICTONIC's Delian bond.</p>",
  "keywords": [
   "DICTO",
   "space-filling",
@@ -74,5 +74,5 @@
    "scheme": "url"
   }
  ],
- "notes": "Version 3 adds a Remark to §6: no solid of the golden or Delian bond fills space alone, because its Dehn invariant is not zero (exact); on the Delian slider only the rhombic dodecahedron and the cube have Dehn invariant zero, and on #48's factor-x line only Kelvin's truncated octahedron. References [18] and [19]; one clause in §8. No result of Version 2 is changed. Scripts and exact checks attached as a zip of studies/2026-10-23-shadow-forms (commit 4e98aa8)."
+ "notes": "Version 4 corrects Section 10: Samson and Delilah are in the apps now, with the link to DICTONIC's Delian bond. No result changes. Scripts and exact checks attached as a zip of studies/2026-10-23-shadow-forms (commit 4e98aa8)."
 }
