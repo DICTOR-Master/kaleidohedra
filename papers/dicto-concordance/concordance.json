@@ -1103,12 +1103,14 @@
    "title": "Building Out the Centre of the Vacuus: a Family of Excavated Polyhedra and Its Special Sizes",
    "doi": "24587124",
    "date": "2026-11-28",
-   "version": 3,
+   "version": 4,
    "notes": [
     "Published 2026-11-27 (Version 1, 10.5281/zenodo.24587125; folder papers/2026-11-26-vacuus-solids). DICTO 'Vacuus-Solids read ok' 27 Nov.",
     "Results: the Vacuus-Solid family (core = polar scaled by t); eleven special sizes (exact); walls in Q's planes, real cores only for the two classics (exact); polar-core census; Section 8: Platonic Vacuus-Solids are Schlegel diagrams of the 16-cell, octacube, ikadoe (exact, Klitzing credited).",
-    "Version 2 published 28 Nov 2026 (10.5281/zenodo.24603086): Figure 3 (the five Platonic Vacuus-Solids and their 4D cells), the stella octangula, two end views. Version 3, 28 Nov 2026 (10.5281/zenodo.24619092): Figure 2 in two parts with larger panels."
-   ]
+    "Version 2 published 28 Nov 2026 (10.5281/zenodo.24603086): Figure 3 (the five Platonic Vacuus-Solids and their 4D cells), the stella octangula, two end views. Version 3, 28 Nov 2026 (10.5281/zenodo.24619092): Figure 2 in two parts with larger panels.",
+    "Version 4, 4 Dec 2026 (10.5281/zenodo.24831368; sources unchanged, fixed commit 97eb37c5): the abstract and Section 3 corrected (erratum X1 of the cross-check of 4 December): at t = 1 the pits of the nearest faces close, the solid itself only when every face is equally far from O (the cuboctahedron's triangle pits close at t = 4/3); in the abstract the core is the polar scaled by a factor proportional to a size t (Section 3: λ = t · min d_f²); credit line 'the idea of a Resonus counterpart'. No result changes."
+   ],
+   "doi_v4": "24831368"
   },
   "124": {
    "title": "From a Fullerene to a Fair Die: DICTO's Hollow-Straw Transformation of C116 into Minana #377",
@@ -13189,6 +13191,14 @@
    "doi": "10.5281/zenodo.24831351",
    "concept": "10.5281/zenodo.23931389",
    "adds": "corrects the credit line: the sentence on a review of the main theorem is removed"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#123 Building Out the Centre of the Vacuus",
+   "version": 4,
+   "doi": "10.5281/zenodo.24831368",
+   "concept": "10.5281/zenodo.24587124",
+   "adds": "corrects the abstract and Section 3: at t = 1 the solid itself only when every face is equally far from the centre"
   }
  ],
  "status_box": [
