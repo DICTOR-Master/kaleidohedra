@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Lean inventory: what is proved but not yet formalised or submitted</title>
+<link rel="stylesheet" href="../../paper.css">
+<style>table{font-size:8.2pt;width:100%;border-collapse:collapse} td,th{padding:2px 5px;vertical-align:top;border-bottom:0.3pt solid #ccc;text-align:left} th{background:#f3efe4} h2{margin-top:5mm}</style>
+</head><body>
+<img class="logo" src="../../dicto-logo.png" alt="DICTO">
+<h1>Lean inventory<br><span style="font-size:0.7em;font-weight:normal">What is proved or checked exactly, but not yet formalised in Lean or not yet submittable</span></h1>
+<div class="meta"><b>DICTO</b> · report for choosing the next Lean projects, 4 December 2026 · from the records (open-work, study READMEs, Lean entries) · with Claude (Anthropic).</div>
+<div class="status"><b>Status (report, not for publication).</b> Desk work from the records; no new runs. "Effort" is a rough size in Lean work: small (one module, days), medium (several modules), large (a project of its own). "Interest" is the likely research interest to a reviewer such as Palomar's, which turned down an earlier entry for having none. Items marked <i>to check</i> rest on older records not re-read for this report.</div>
+
+<h2>1. Where things stand</h2>
+<table>
+<tr><th>Entry</th><th>Paper</th><th>State</th></tr>
+<tr><td>Packets (dehn-packets-lean)</td><td>#117, #119</td><td>registered on Palomar, 26 Nov</td></tr>
+<tr><td>Fair dice from curvature (Alexandrov)</td><td>#121</td><td>registered, 26 Nov</td></tr>
+<tr><td>Which Platonic solids fill space (Aristotle)</td><td>#122</td><td>submitted 26 Nov; registration <i>to check</i></td></tr>
+<tr><td>Planes through the centre of the permutohedron</td><td>#120</td><td>registered, 27 Nov</td></tr>
+<tr><td>Loop Equality, length 18</td><td>#102, #125</td><td>registered, 3 Dec</td></tr>
+<tr><td>Loop Equality, lengths 18 + 20</td><td>#102, #125</td><td>both gates running (Palomar's settings passed: 231 of 330 min); for DICTO to submit</td></tr>
+<tr><td>Every c/h stacking of diamond (42 theorems)</td><td>#127 (draft)</td><td>being made admissible; paper waits for DICTO's read</td></tr>
+<tr><td>Heptahedra skins as carbon cages (55 theorems)</td><td>#126 Theorem 8</td><td>being made admissible; memory measurement queued</td></tr>
+</table>
+
+<h2>2. Proved or exact, not yet in Lean (ranked)</h2>
+<table>
+<tr><th>#</th><th>Result</th><th>Home</th><th>Interest</th><th>Effort</th><th>Note</th></tr>
+<tr><td>1</td><td>The star law and the 1/9 law: in every honeycomb the cut corners gather into solid stars; stars fill 1/9 of space</td><td>#126 next</td><td>medium; with the c/h letter result, high</td><td>small</td><td>a one-third homothety; joins #126 Theorem 8</td></tr>
+<tr><td>2</td><td>The stars carry the stacking letter: T and O heptahedra are unchanged by a 60° turn, only the stars change (exact for four words)</td><td>#127 v2</td><td>high (companion to Proposition 4 and the Loop Equality)</td><td>medium</td><td>the #127 composition machinery applies; two-sided already done</td></tr>
+<tr><td>3</td><td>Three heptahedra make one convex 11-faced solid that fills space (#127 Theorem 5)</td><td>#127 v2</td><td>medium (new space-filler, prior art not found in the sources checked)</td><td>medium</td><td>exact integer coordinates; tiling with two copies per period</td></tr>
+<tr><td>4</td><td>TRD twist: 36 of the RD's heptahedra kept under a 60° turn, 12 new at the turning plane</td><td>#127 v2</td><td>medium</td><td>small</td><td>finite exact check</td></tr>
+<tr><td>5</td><td>#127 Proposition 3 shares 1/7 and 6/7 as true areas (measure), not only shoelace values</td><td>#127</td><td>low alone; completes the entry</td><td>medium</td><td>Mathlib polygon measure</td></tr>
+<tr><td>6</td><td>#126 Theorem 8 chiral classes (C140, C260, C380) as their own entry</td><td>#126</td><td>high</td><td>medium (engineering)</td><td>proved in the library; too heavy (43.9 GB) for one entry</td></tr>
+<tr><td>7</td><td>#126 class of a sphere triangulation (M2), so "every class (h, k)" is stated in general</td><td>#126</td><td>high</td><td>large</td><td>needs a formal definition of class; Steinitz stays cited</td></tr>
+<tr><td>8</td><td>#127 Section 6: the four new number sequences beyond distance 2 / length 4</td><td>#127</td><td>medium</td><td>large</td><td>counts beyond what kernel decision handles easily</td></tr>
+<tr><td>9</td><td>Loop Equality Theorem 5 (b) beyond length 20</td><td>#102</td><td>high</td><td>large</td><td>length 20 already needs the whole Palomar allowance; a new method first</td></tr>
+</table>
+
+<h2>3. Results still open as mathematics (Lean comes after)</h2>
+<p>From the Concordance gap report of 3 December, the rows "closable now": #93's ten non-face-to-face cases and #47's three-periodic C + T + O (one torus-SAT batch); #108 Observation 4 with the #120 method; J84 to J90 made exact; ID × TWIN and the twin rule as a theorem; CO × 4D; the #76 correction (1401, not 1402) in the paper. Each becomes a Lean candidate once settled. Open with a blocker: G12 (RT pyramids), CO × NEST (his definition), and the rest of the open list.</p>
+
+<h2>4. My pick for the first three</h2>
+<p>(1) The star law and the 1/9 law: small, and it gives #126's next version its Lean at once. (2) The stars carry the letter: the strongest new result, and it reuses the #127 entry, so it can join that entry's next version. (3) The chiral classes as their own entry: the proofs exist; the work is making them fit Palomar's 32 GB.</p>
+<p class="note">Sources: open-work (Palomar and Lean lines, 22 Nov to 4 Dec), studies 2026-12-02-hepta-diamond-stacking, 2026-12-03-heptahedra-goldberg, 2026-12-03-to-turn, 2026-12-04-star-law, 2026-12-03-trd-twist, 2026-12-03-three-piece-solid, 2026-12-03-concordance-gaps.</p>
+</body></html>
