@@ -1,6 +1,6 @@
 {
  "status": [
-  "Version 2.5 in detail (3 December 2026): the gap statuses of the checked study 2026-12-03-concordance-gaps (closed, closed in part with what remains, closable now with the method); #124–#126 enter the list and #117–#126 their threads; new names, two concepts, ten new gaps with their three legs, and the waiting rows of the 21 November closures and of the #127 draft.",
+  "Version 2.5 in detail (3 December 2026): the gap statuses of the checked study 2026-12-03-concordance-gaps (closed, closed in part with what remains, closable now with the method); #124–#127 enter the list and #117–#126 their threads; new names, two concepts, ten new gaps with their three legs, and the waiting rows of the 21 November closures and of #127.",
   "Version 2.4 in detail (21 November 2026): #109, #110, #115 and #116, which stood in no thread, enter the threads their own abstracts name; a new section 2.13 gives, for every paper, the books of The Five Orders of Space that cite it (survey of 21 November 2026), and lists the papers awaiting a home; the newer Zenodo versions of 20 November are recorded; the ring column of the books names each ring by its solid.",
   "Version 2.3 in detail (15 November 2026): #104–#108, Kyushindo Cores Version 3 and #47 Version 3 enter their threads, Names, the Almanac, the open points and the test table; Part 1 has one more kind of gap, a crossing nobody has computed; running “DICTO's idea / observation” wording is removed, and names keep DICTO at their first mention. Descriptions in Names marked † rest on the entry's own notes and are still to be checked against their papers.",
   "Version 2.2 adds the papers #97–#103 to the list and to their threads, and an eleventh thread, Mandalas and yantras, opened by #103; it removes stale \"draft\" marks (#90 and #91 are published; the book corrections name the published versions; the waiting list names #98, #47 v3 and HexOct v8–11 as published), names the I−D nest pieces Sheriffs and Lone-stars, and adds DICTO's names for the unifying framework, the DICTO Hopscotch (Antipol, hop, step, jump, turn, emergence, dissolution).",
@@ -11,7 +11,7 @@
   "Names: every name is DICTO's choice unless a paper says otherwise (DICTO, 4 November 2026). Fallen Humpty (D102): the DICTOnary gives #62, the name is also in #63. Golden Clasp (D107) first appears in a study, not a paper.",
   "Name clash: “golden tetrahedra” of #38a (Danzer, Mosseri–Sadoc) are not the Golden Cut Tetrahedra of #88/#89. The TI Star core (D105) is cut at (10 − √5)/19 of each edge (#78 version 3); the DICTOnary is corrected (v1.3), the published Golden Cycle and Star Cores books at their next versions.",
   "To check (the triangle): the placement of each thread on page “The Singularity” is the compiler's reading of the papers, for DICTO to confirm.",
-  "Part 5B: every outside find was checked against its abstract or a reliable record (column “checked”); none is yet read in full, all stand “to read”. Unrefereed preprints found by the search are left out. Library copies: only Hermann is held so far."
+  "1.5 (was Part 5B): every outside find was checked against its abstract or a reliable record (column “checked”); none is yet read in full, all stand “to read”. Unrefereed preprints found by the search are left out. Library copies: only Hermann is held so far."
  ],
  "title": "The DICTO Concordance",
  "date": "2026-12-03",
@@ -5384,7 +5384,7 @@
    {
     "src": "study 2026-11-20-palomar-next-prescore",
     "what": "Sydler's converse (in Lean, and the 4D analogue of Jessen); E1 as a general theorem (formal Wallace–Bolyai–Gerwien, box to cube, then every zonotope or parallelohedron to a cube), needs DICTO's word; E2, the Dehn–Hadwiger invariant in four dimensions, with the bridge as headline",
-    "status": "open lead; E2 in progress"
+    "status": "open lead; E2 done: #116, registered on Palomar 21 Nov 2026 as PALOMAR-2026-11-21-000004; Sydler's converse and E1 stay open"
    },
    {
     "src": "study 2026-11-20-600cell-5cell-zero",
@@ -5613,7 +5613,7 @@
    {
     "src": "#102, #125; study 2026-11-14-lean-loop-equality",
     "what": "the Loop Equality law at length 20: proved; its Lean entry in progress",
-    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
+    "status": "CLOSED 4 Dec 2026: the length-20 law is in the Lean entry loop-equality-lean (commit 54ff4d2, 30 theorems), registered on Palomar 4 Dec 2026 after the length-18 entry (2a70b4e, 3 Dec); to #125's next version · was: open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
     "map": "Stackings and the Hexagonality Law; #102, #125",
     "source": null,
     "engine": "https://kaleidohedra.dictospheres.com/?open=stackings:4H"
@@ -6360,28 +6360,28 @@
     "date": "2026-11-24",
     "result": "A402191 = the number of Vacuus plates of the permutohedron, every dimension (Theorem A): the plate of ridge (B1, B2, B3) is c(a+b) Sum_B1 y + a(b+c) Sum_B3 y = 0; two-valued plates are resonance (all-subset) hyperplanes (all for n odd, the even-even half for n even); none is a mirror x_i = x_j (n >= 3). Lemma P (pencil lemma, any polytope). Theorem B: type B with generic values; uniform B_n count (5^n - 2*3^n + 1)/2 (B3 36, H3 90 exact). The Vacuus is not simplicial. Construction studied by Cellini-Marietti (2014) for root polytopes only (credit)",
     "study": "studies/2026-11-24-a402191-vacuus",
-    "goes_to": "The Vacuus and the Resonus paper (papers/2026-11-24-vacuus-resonus, draft) (Theorems 2 and 3); #105 next version; type-B sequence 4, 36, 232, 1320, ... is an OEIS candidate awaiting DICTO",
+    "goes_to": "The Vacuus and the Resonus paper (#120, published 25 November 2026) (Theorems 2 and 3); #105 next version; type-B sequence 4, 36, 232, 1320, ... is an OEIS candidate awaiting DICTO",
     "status": "settled"
    },
    {
     "date": "2026-11-24",
     "result": "The Resonus (DICTO): Theorem 1 (polar link): each Resonus plane of P is at right angles to the line from O to a corner of P*, each Vacuus plate to an edge of P*. Theorem 2: the Resonus of the permutahedron is the restricted all-subset arrangement (Kamiya-Takemura-Terao 2011; the resonance arrangement, Shadrin-Shapiro-Vainshtein), regions 6, 32, 370, 11292 = A034997. Theorem 3: A3, B3, H3 Resonus have 7, 13, 31 planes, all simplicial (32, 96, 480 regions); A(7,1) and A(13,2) proved, H3 = A(31,1) every invariant matches but not proved. No mathematical use of \"Resonus\" found",
     "study": "studies/2026-11-24-resonus",
-    "goes_to": "The Vacuus and the Resonus paper (papers/2026-11-24-vacuus-resonus, draft) (section 7)",
+    "goes_to": "The Vacuus and the Resonus paper (#120, published 25 November 2026) (section 7)",
     "status": "settled (Theorems 1, 2; A(7,1), A(13,2)); begun (H3 = A(31,1), LEAD 1)"
    },
    {
     "date": "2026-11-24",
     "result": "The Resonus in 4D (Theorems 1-4): a Resonus hyperplane is a mirror exactly when a reflection carries the facet to its opposite; a Vacuus plate exactly when a reflection swaps the ridge's two facets, so the Vacuus of a regular polytope lies in its mirrors. Resonus(120-cell) = the 60 H4 mirrors (classical content: Coxeter, Humphreys; #110 v3 states it); Resonus(600-cell) = #110's 300 cross walls, its Vacuus the 60 mirrors, so #110's 360 walls = Resonus + Vacuus; the 120-cell is the only convex regular polytope of dimension >= 2 whose Resonus is its whole mirror arrangement; 24-cell Resonus = Vacuus (12); 4D permutohedron Resonus (15) inside its Vacuus (65). Independent recheck: all agree (wording \"dimension >= 2\"; 300 walls = middle walls of the 25 inscribed 24-cells already in #110)",
     "study": "studies/2026-11-24-resonus-4d (+ 2026-11-24-resonus-4d-recheck)",
-    "goes_to": "The Vacuus and the Resonus paper (papers/2026-11-24-vacuus-resonus, draft) (4D section); #110 next version (its walls named as the Resonus of the Queens)",
+    "goes_to": "The Vacuus and the Resonus paper (#120, published 25 November 2026) (4D section); #110 next version (its walls named as the Resonus of the Queens)",
     "status": "settled"
    },
    {
     "date": "2026-11-24",
     "result": "Vacuus and Resonus exact catalogue of 163 polyhedra (5 Platonic, 13 Archimedean, 13 Catalan, 40 prisms/antiprisms/bipyramids/trapezohedra n = 3-12, all 92 Johnson solids about both centres; J84-J90 exact in fields of degree 6-32). Theorem A (central symmetry and two-face Resonus planes; converse fails only for the truncated tetrahedron); Theorem B (a plane is in both exactly when it holds an edge and is parallel to a face; prisms iff n = 2 mod 4; 28 polyhedra); Theorem C (simplicial cases: prisms, bipyramids; cube + CO, TC, TO, RCO, TCO, RID, TID; mirror Vacuus for Td/Oh/Ih; Johnson J3, J19, J76); Theorem D (duality: only the octahedron-cube pair has Vacuus(P) meeting Resonus(P*))",
     "study": "studies/2026-11-24-vacuus-resonus-catalogue",
-    "goes_to": "The Vacuus and the Resonus paper (papers/2026-11-24-vacuus-resonus, draft) (section 4, catalogue, and Theorems A-D)",
+    "goes_to": "The Vacuus and the Resonus paper (#120, published 25 November 2026) (section 4, catalogue, and Theorems A-D)",
     "status": "settled"
    },
    {
@@ -6444,35 +6444,35 @@
     "date": "2026-11-25",
     "result": "The stellation cycle (DICTO's proposal, 25 Nov), exact in Q(sqrt5): Theorem 1 (Pacioli's I0 and D0 share the midsphere, polar in it); Theorem 2 (vertex return: the Kepler-Poinsot stars of D_k have the corners of I_{k+1} = phi I_k or D_{k+3}; the great icosahedron of I_k those of I_{k+3}; golden rectangles return at every phi^k); Theorem 4 (every star and the Dogstar has the 15 mirrors as Vacuus and keeps its core's Resonus); Theorem 5 (Dogstar tips = I_{-2} and the cube corners of D0, two constructions incl. Hart's tiling; the Sunstar: 92 corners, 150 edges, Resonus = D0's 6 planes, Vacuus 69 planes, only 3 of them mirrors); Theorem 7 (Chain of Karma #22 and the Kepler-Poinsot-UP cycle #38a are this ladder; spike ratio 3 = R(D_{k+2}) / r(I_k)); #35b Palintriacontahedron tip ratio 3/sqrt5 made exact; 9/phi^4 = (R(D0)/r(I0))^2 (observation)",
     "study": "studies/2026-11-25-stellation-cycle",
-    "goes_to": "The Vacuus and the Resonus paper (papers/2026-11-24-vacuus-resonus, draft) section 8 \"Where V meets SF and A\" (Theorems 4, 6; where it goes to ask DICTO); #35b next version (3/sqrt5 exact); Golden Cycle book",
+    "goes_to": "The Vacuus and the Resonus paper (#120, published 25 November 2026 without it) section 8 \"Where V meets SF and A\" (Theorems 4, 6; where it goes to ask DICTO); #35b next version (3/sqrt5 exact); Golden Cycle book",
     "status": "settled"
    },
    {
     "date": "2026-11-25",
     "result": "The hub (Theorem 6): the uniform H3 permutahedron's 31 Resonus planes are exactly I's 10, D's 6 and the 15 mirrors; its 20 hexagon centres are the corners of phi^2 D0, a step of the cycle. 4 039 Aequi checked have their Resonus inside the 31 planes; none has a depth ratio equal to a cycle step at another scale (phi^k, k != 0)",
     "study": "studies/2026-11-25-stellation-cycle (Theorem 6, aequi.py)",
-    "goes_to": "The Vacuus and the Resonus paper (papers/2026-11-24-vacuus-resonus, draft) section 8 (to ask DICTO)",
+    "goes_to": "The Vacuus and the Resonus paper (#120, published 25 November 2026 without it) section 8 (to ask DICTO)",
     "status": "settled"
    },
    {
     "date": "2026-11-25",
     "result": "Theorem 8 (the station dice, proved for all 42): 42 Aequi have one orbit of faces lying exactly on face planes of one icosahedron I_k (one die: dodecahedron D_k), with the neighbouring faces on the rhombus planes of RT_k at the same k; 41 of them carry Double Vision's factor 3 exactly as depth ratio r = sqrt3/phi (phi^2 r^2 = 3). Lemma 9 (shadow count) is general",
     "study": "studies/2026-11-25-stellation-cycle (second part)",
-    "goes_to": "#112 next version; The Vacuus and the Resonus paper (papers/2026-11-24-vacuus-resonus, draft) section 8 (to ask DICTO)",
+    "goes_to": "#112 next version; The Vacuus and the Resonus paper (#120, published 25 November 2026 without it) section 8 (to ask DICTO)",
     "status": "settled"
    },
    {
     "date": "2026-11-25",
     "result": "Gap-closers tested (DICTO's conjecture, 25 Nov): (a) loose step O in rTI not closed (uniform H3 permutahedron holding O reaches 1.0386 of the way out of rTI; Aequi Yo (No.4) and Goi (No.51) fit strictly inside, touching neither both); (b) Double Vision's factor 3 cannot close by phi-steps (proof in #33) but is named exactly (spike ratio of the great stellated dodecahedron; hexagon distance of the H3 permutahedron over I0's inradius); (c) DICTO-Star: a D5d station die fits between the icosidodecahedron and the star's hull touching both, step 0, Resonus inside the 31, Vacuus 15 planes with 10 mirrors; (d) Sunstar: the octahedron |x|+|y|+|z| <= 3 touches D0 and the Sunstar's hull, Vacuus and Resonus inside the cycle's planes, but off the ladder at 3/phi^2. No single shape closes every gap",
     "study": "studies/2026-11-25-stellation-cycle (second part)",
-    "goes_to": "The Vacuus and the Resonus paper (papers/2026-11-24-vacuus-resonus, draft) section 8; #14, #33, #42 next versions (to ask DICTO)",
+    "goes_to": "The Vacuus and the Resonus paper (#120, published 25 November 2026 without it) section 8; #14, #33, #42 next versions (to ask DICTO)",
     "status": "begun"
    },
    {
     "date": "2026-11-24",
     "result": "Resonus and Vacuus counting sequences of the type A and B permutohedra: Proposition 1 (Resonus of Pi_n has 2^{n-1} - 1 hyperplanes; of P(lambda) (3^n - 1)/2, independent of values); Proposition 2 (hyperplanes in both: 4^{floor((n-1)/2)} - 1 for Pi_n, n >= 3; 0 for generic and uniform type B in every dimension). README table, OEIS status and leads not yet filled in",
     "study": "studies/2026-11-24-resonus-sequences",
-    "goes_to": "The Vacuus and the Resonus paper (papers/2026-11-24-vacuus-resonus, draft); OEIS candidates only after the table and search are written up",
+    "goes_to": "The Vacuus and the Resonus paper (#120, published 25 November 2026; the type-B values 4, 36, 232, 1320, 7084 are in it); OEIS candidates only after the table and search are written up",
     "status": "begun"
    },
    {
@@ -6785,7 +6785,7 @@
    },
    {
     "date": "2026-11-25",
-    "result": "Mixed webs (DICTO's question): tetrahedra+octahedra: only the octahedron's coordinate planes continue (own planes); with mirror crossings allowed all 9 Vacuus families continue (= the cube's V+R web); every Resonus family breaks. Stella octangula + octahedra tiling exists (each tetrahedron in one stella); outer-edge Vacuus and Resonus break; through mirrors all 9 Vacuus continue. TRD (hcp): 3 upright families continue, 6 tilted break (both notions). Second notion 'continues through mirrors' worded by a Fable review; caution: depends on symmetry",
+    "result": "Mixed webs (DICTO's idea): tetrahedra+octahedra: only the octahedron's coordinate planes continue (own planes); with mirror crossings allowed all 9 Vacuus families continue (= the cube's V+R web); every Resonus family breaks. Stella octangula + octahedra tiling exists (each tetrahedron in one stella); outer-edge Vacuus and Resonus break; through mirrors all 9 Vacuus continue. TRD (hcp): 3 upright families continue, 6 tilted break (both notions). Second notion 'continues through mirrors' worded by a Fable review; caution: depends on symmetry",
     "study": "studies/2026-11-25-mixed-webs",
     "goes_to": "#120 next version (Vacuus-Resonus); V SF A",
     "status": "settled (exact); notion 2 under review"
@@ -12733,7 +12733,7 @@
    ]
   ]
  },
- "version_line": "Version 2.5 adds #124–#126 and the threads of #117–#126, the names DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris and Sphericus, the concepts Dehn packet and Hollow-straw transformation, the gap statuses of 3 December 2026 (nine closed, nine closed in part, nineteen closable now) and ten new gaps.",
+ "version_line": "Version 2.5 adds #124–#127 and the threads of #117–#126, the names DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris and Sphericus, the concepts Dehn packet and Hollow-straw transformation, the gap statuses of 3 December 2026 (nine closed, nine closed in part, nineteen closable now), ten new gaps and eight leads from the cross-check of 4 December 2026.",
  "oeis": [
   {
    "a": "A400949",
@@ -13144,13 +13144,15 @@
  "status_box": [
   "Draft of Version 2.5, 3 December 2026; delete this box at publication. Not on Zenodo; the DOI line still names the concept record of Version 2.4.",
   "Gap statuses from the checked study 2026-12-03-concordance-gaps: closed R4, R7, R11, the grid cells rhombic triacontahedron × twin and × Dehn, L13, L20, L29, L36; closed in part L17, L19, L26, L28, L33, L37, L43, L44, L48 (each with what remains); closable now, with the method, R12, R14, R15, three grid cells (cuboctahedron × 4D, icosidodecahedron × twin, cube × c/h) and L1, L3, L4, L6, L8, L12, L14, L16, L21, L31, L34, L39, L40; R9 (the RT pyramids) and the other rows stay open.",
-  "Closures whose paper is a draft read \"in the draft of #N vX\": #91 v3, #62 v2, #8 v3, #35 v4; L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November); L26 in #76 v3, L29 in #80 v4 and #81 v3, L17 in #51 v3 (4 December).",
-  "New papers #124, #125 (Version 2) and #126 (Version 2, with Theorem 8); #117–#126 enter their threads; #118 Version 2 and #123 Version 3 recorded. #127 is a draft and stands in 1.6, not as a paper.",
+  "Closures whose paper is a draft read \"in the draft of #N vX\": #62 v2, #8 v3, #35 v4; R4 and L33 are in #91 v3 (released 4 December); L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November); L26 in #76 v3, L29 in #80 v4 and #81 v3, L17 in #51 v3 (4 December).",
+  "New papers #124, #125 (Version 2) and #126 (Version 3, 4 December, with Theorem 8 and Proposition 10); #117–#126 enter their threads; #118 Version 2 and #123 Version 3 recorded.",
   "New names: DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris, Sphericus (DICTO's name, 25 Nov; not yet in a released paper); first appearances updated for Fullerene Star, Fullerene-Amber Cell, Rollerball, Rollerball-Amber Cell (#117), Resonus (#120); notes for Scutoid-Frusta (#118), Tacitus (#123), Cleo-Icos (#126). New concepts: Dehn packet, Hollow-straw transformation.",
   "Ten new gaps (1.3, last rows) from the study's Section 4, each with its map, source and engine legs; a missing leg reads \"to fetch\" or \"none yet\".",
   "Paper versions swept from every folder's zenodo-state.json (meta line where the state file gives no version): 64 entries raised to their current released version (e.g. #116 Version 5), with the latest-version DOI where the state file holds it (not for #67 and #94, whose state files are older than their released Version 3); #20, #27 (book records), #35, #36, #86, #89, #90, #96 (no version recorded) not changed. Waiting row \"three-corner-cut tetrahedron\" marked published in #126 (Corollary 2).",
   "Eleven rows added to 1.6: the 21 November closures waiting for their drafts or next versions, and #127.",
   "build.py does not check library paths or app links; for Version 2.5 the legs of the new gaps were checked by hand (library files on the reference host, app links from the site cards).",
-  "#127 One Piece in Every Diamond Stacking was published on 4 December 2026 (Version 1, 10.5281/zenodo.24816786), after this draft was printed; it is now in the papers list and the releases, and its rows in 1.6 and the loose gaps are updated."
+  "#127 One Piece in Every Diamond Stacking was published on 4 December 2026 (Version 1, 10.5281/zenodo.24816786); it is now in the papers list and the releases, and its rows in 1.6 and the loose gaps are updated.",
+  "Cross-check of the week (4 December, study 2026-12-04-crosscheck-week): the note on Vacuus-Solids corrected (\"t = 1 the solid\" only when all faces are equally far from O); the TRD heptahedra gap closed in part; eight leads added as gap rows (L1, L2, L4, L7, L10, L11, L12, L13); four rows added to 1.6 (the vertex stars as Vacuus-Solids, the Hemi RD tiling as rock salt, the stars' silences, #127 with the Window Law).",
+  "Pre-read gate (4 December): this box, the version line, the first note on this version and the note on Part 5B (now 1.5) brought up to date (#127 and #126 Version 3 released, #91 v3 released); gap rows: the Loop Equality at length 20 closed (Palomar, 4 December), the four-dimensional Palomar entry E2 marked done (#116, 21 November); nine waiting rows name #120 (published 25 November) in place of its draft folder, four of them noting the result is not in it; the credit in one waiting row (mixed webs) now reads \"DICTO's idea\"."
  ]
 }
