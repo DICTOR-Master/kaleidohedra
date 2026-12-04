@@ -814,3 +814,13 @@ TOTAL 229 min of 330 (margin 101 min), cgroup peak 20.2 GB (margin about 12 GB o
 1.73 GB (closure); Af20_complete_2_1 closure hit the 20-min cap at 1.4 GB (not a rejection: the full comparator accepts).
 Remaining time is dominated by Lean's single-threaded kernel replay; Rows20W_2_x (root rows of letters (2, x)) are the next
 candidate if more margin is needed.
+4 Dec: ENTRY UPDATE TO LENGTH 20 (DICTO "go ahead with length 20 update"). Final commit 54ff4d2 (full
+54ff4d2cf83dad82886b2e6dc87f2d4efe7fd049) on top of the registered 2a70b4e (fast-forward, 23 commits): comparator.json + theorem5b_20
+(30 theorems); formalization.yaml (description, source note, scope: length 20 formalised, law 30, 114, 204, 12; controls in review
+notes); README (statement, proof account step 10, files, correspondence rows, measured run); CI docs job: swap + vm.overcommit_memory=1
+(2a70b4e's docs job failed with "resource exhausted (error code: 12, not enough memory)" at the srcUri.github facets); build and
+comparator jobs 360 min. Gates on 54ff4d2, fresh clones, run side by side on separate CPUs: A (16 CPUs, 32 GB): build 5292 s +
+comparator 8590 s = 231 min of 330 (con-ron 21, NanoDa 21, Lean's kernel 100 min), peak 21.3 GB, three kernels accept, controls
+42->41 and 204->203 rejected. B (4 CPUs, 16 GB, the GitHub runner size; con-ron used 4 workers): build 7153 s + comparator
+11870 s = 317 min, peak 7.3 GB, three kernels accept. Pushed to the public repository's main (2a70b4e..54ff4d2); GitHub CI run
+47244497235 all green: build 1 h 58 min, comparator 4 h 48 min (limit 6 h), documentation 1 h 43 min (the swap fix works), metadata and README checks. Not submitted to Palomar (DICTO submits).
