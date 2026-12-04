@@ -1,6 +1,6 @@
-# #127 Lean entry: Palomar submission summary (for DICTO; prepared 4 Dec 2026, nothing submitted, nothing pushed)
+# #127 Lean entry: Palomar submission summary (for DICTO; 4 Dec 2026: paper released, repository public, NOT submitted)
 
-**What it proves, in plain words.** The heptahedron cut from the regular tetrahedron (three corners cut off a third of the way
+**What it proves.** The heptahedron cut from the regular tetrahedron (three corners cut off a third of the way
 along the edges) fills space, and its tiling falls into flat layers that no piece crosses. Turn everything above any layer
 plane by 60° about a diamond bond, at any planes you like: for every word in c and h (finite, one-sided or two-sided, periodic
 or not, e.g. the Fibonacci word) the result is again a tiling by this one piece, its cores are exactly the diamond network of
@@ -10,8 +10,35 @@ face across (Proposition 3). In every stacking every piece touches ten pieces, a
 walks of lengths 3 and 4) take only six sets of values, decided by the letters of the four planes nearest the piece
 (Proposition 4), whereas diamond's atoms see the same walks and loops in every stacking (#102). 42 compared theorems.
 
-**Entry.** Compute host folder `~/lean/hepta127-entry` (local git, branch main), commit
-`eac4cc0f28f2f88112932716c7b326f089e7b8da`. Toolchain and Mathlib v4.35.0-rc2. CI workflow included (runs once pushed).
+**Submission data (paste into https://submit.palomar-registry.org/).**
+
+- Repository: https://github.com/DICTOR-Master/heptahedron-diamond-stackings-lean
+- Commit (full hash): `27c0abb608360f2457bdd2a5c6d46fe067a4a7c4`
+- Branch: `main`
+- Comparator configuration path: `comparator.json`
+- Relationship: responsible author/maintainer of the formalisation (as for the Loop Equality entry).
+- Source paper: DICTO, One Piece in Every Diamond Stacking, paper #127, Version 1, 4 December 2026, DICTO DOI:
+  10.5281/zenodo.24816786 (all versions 10.5281/zenodo.24816785).
+- When: after the length-20 Loop Equality update clears its review (DICTO 4 Dec).
+
+**Comment text.**
+
+```
+Formalises Proposition 1, Theorem 2, Proposition 3 (its set statements) and Proposition 4 of DICTO, "One Piece in Every Diamond Stacking", paper #127, Version 1, 4 December 2026, DICTO DOI: 10.5281/zenodo.24816786. The heptahedron cut from the regular tetrahedron (three corners cut off a third of the way along the edges) tiles space in layers that no piece crosses; turning everything above any layer plane by 60 degrees about a diamond bond gives, for every word in c and h (one-sided or two-sided), a tiling by this one piece whose cores form the diamond-type network of that stacking, every bond a whole shared hexagon. In every stacking every piece touches ten pieces, and its counts (pieces at distance 2, closed walks of lengths 3 and 4) take only six sets of values, decided by the four layer planes nearest it, whereas on diamond's own network the closed walks are the same in every stacking. 42 compared theorems, using only propext, Classical.choice and Quot.sound. Checked on a fresh clone of this commit with 16 cores and a 32 GB memory cap: clean build 572 s, comparator 361 s (con-ron, NanoDa and the Lean kernel accept), peak 21.2 GB; three changed statements are rejected. con-ron needs about 19 GB on this export, so the comparator job of the repository's GitHub workflow fails on a 16 GB runner for memory.
+```
+
+**Change since the prepared entry.** Commit `27c0abb` (on `e31cdf1`) changes only the source: formalization.yaml (source
+title, id doi:10.5281/zenodo.24816786, location, notes), the README's first lines and authorship line, the "Source:" lines of
+the Challenge and Solution module docs, and one module heading comment; DICTO's credit reads "proposed a proper stacking of
+heptahedra and diamond" (no question framing, as in the paper). Statements unchanged.
+
+**Gate A on 27c0abb (job hepta127-gateA2, 4 Dec 2026; fresh clone, 16 CPUs, 32 GB cgroup).** Metadata passes Palomar's
+parser; sources check ok; no native_decide; clean build 572 s (largest process 14.6 GB); 42 of 42 theorems use only propext,
+Classical.choice, Quot.sound; comparator 361 s (con-ron 114 s, NanoDa 64 s, Lean 133 s): "Your solution is okay!";
+build + comparator 15 min of the 330-min allowance; cgroup peak 21.2 GB. Controls rejected: four bonds -> five; Proposition
+4 (b) 286 -> 288; two-sided h and c swapped. FINAL ok.
+
+**Earlier gates (prepared entry eac4cc0, same statements).**
 
 **Gate figures (exact commit, fresh clone).**
 
@@ -28,19 +55,3 @@ Controls: metadata passes Palomar's own parser; 42 of 42 theorems use only prope
 outside Challenge, no native_decide; the comparator rejects three changed statements (five bonds; 286 -> 288 in Proposition 4
 (b); h and c swapped across a plane, two-sided).
 
-**What to do, in order (your decisions).**
-1. Release #127 first if you want the entry to cite a DOI (it now cites "paper #127, draft, not yet public"; review may
-   accept that, since the README carries the statements and the proof account, but a public source is stronger). After the
-   release `formalization.yaml` (source id/location), the README's first line and the "Source:" line of the Challenge module
-   doc change (no statement changes); that new commit then gets gate A again (15 min).
-2. Create a new public GitHub repository (name your choice) and push the entry folder at the commit above (or at the
-   metadata-only commit of step 1).
-3. Palomar form (https://submit.palomar-registry.org/): repository = that GitHub URL; commit = the full hash; Comparator
-   configuration path = `comparator.json`; relationship = I am a responsible author/maintainer of the formalisation. The
-   abstract shown is `project.description` from formalization.yaml; keep it as it is.
-
-**Points for you (decisions by number).**
-1. Paper #127 reference [4] pairs "Version 6" with DOI 10.5281/zenodo.24037664, which the Loop Equality entry gives as
-   version 1; the entry cites version 6 as 10.5281/zenodo.24241321. Fix in the paper at its next edit.
-2. The paper's title in the draft still names "the DICTO Heptahedra" (its own status box says that title would mislead); the
-   entry calls it "The regular heptahedron in every diamond stacking". Your choice of title at release.
