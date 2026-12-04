@@ -44,6 +44,9 @@ print("METADATA ok (Palomar parser and template checks)")
 PY
 grep -q "https://submit.palomar-registry.org/" README.md && echo "README submission link ok" || { echo "README submission link MISSING"; ok=0; }
 python3 scripts/check-lean-sources.py && echo "SOURCES ok" || ok=0
+# 4 Dec GUARD (#126 refused: Challenge 1180 lines > Palomar's 1,000-line cap): Palomar's own source rules, incl. the Challenge cap
+psc=$(python3 $HOME/lean/get-palomar/scripts/palomar_source_check.py 2>&1); echo "$psc" | sed "s/^/  [source-check] /" | tail -n 15
+echo "$psc" | tail -n 1 | grep -q "FINAL ok" && echo "PALOMAR SOURCE RULES ok (Challenge $(wc -l < Challenge.lean) lines)" || { echo "PALOMAR SOURCE RULES FAIL"; ok=0; }
 if grep -rn "native_decide" --include=*.lean . | grep -v "^./.lake" | head -3 | grep -q .; then echo "native_decide FOUND"; ok=0; else echo "no native_decide"; fi
 if [ "${CONTROLS_ONLY:-0}" != 1 ]; then
 ( while sleep 300; do echo "PROGRESS 0.5 heartbeat $(date +%H:%M) cgroup $(( $(cat $CG/memory.current) / 1048576 )) MB, peak $(( $(cat $CG/memory.peak) / 1048576 )) MB"; done ) &
