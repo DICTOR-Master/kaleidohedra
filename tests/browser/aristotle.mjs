@@ -1,6 +1,6 @@
 // Aristotle's Pyramid (DICTO 2026-10-21; paper #44) through the real UI on an iPad: in DICTO's block (Wind, Book Eight),
 // opened by the ?open=aristotle link; the five solids' cards (each split into its face pyramids), the draw-apart slider, the three
-// fills, and "Build it yourself" opening the Polyhedraverse kit 'antonius.block'; then the kit's own link ?open=kit:antonius.block.
+// fills, the Cut slider (split, cut, the Heptahedron Slider link and its link back), and "Build it yourself" opening the Polyhedraverse kit 'antonius.block'; then the kit's own link ?open=kit:antonius.block.
 // No console errors. Screenshots (SHOTS): the pyramids drawn apart, and the golden fix.
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
@@ -43,9 +43,41 @@ assert.ok((await probe()).offset < 1e-6, 'together');
 await panel.locator('.ar-apart-row input').fill('70'); await page.waitForTimeout(500);
 assert.ok((await probe()).offset > 0.5, 'drawn apart');
 await page.screenshot({ path: `${SH}/aristotle-shot-1.png` });
+// Cut (DICTO 2026-12-04), working with Draw apart: the cube's and dodecahedron's face pyramids split into 4 and 5 three-sided pyramids
+// (the other three do not split), then the three outer corners of each are cut (see-through), the kept piece #126's DICTO Heptahedron;
+// the line under the view follows; at full cut a link opens the Heptahedron Slider, whose link comes back here fully cut.
+const SLIM = { dodecahedron: 60, icosahedron: 20, cube: 24, tetrahedron: 4, octahedron: 8 };
+const cut = panel.locator('.ar-cut-row input');
+assert.equal(await cut.isVisible(), true, 'the Cut slider');
+for (const k of Object.keys(FACES)) {
+  await panel.locator(`[data-ar-solid="${k}"]`).tap(); await page.waitForTimeout(300);
+  await cut.fill('0'); await page.waitForTimeout(200);
+  let st = await probe(); assert.equal(st.pieces, FACES[k], `${k} cut 0`); assert.equal(st.heptaLink, false); assert.match(st.note, /fills space/);
+  await cut.fill('50'); await page.waitForTimeout(300);
+  st = await probe(); assert.equal(st.roles.slim, SLIM[k], `${k} split`);
+  assert.match(st.note, ['cube', 'dodecahedron'].includes(k) ? new RegExp(`splits into ${k === 'cube' ? 4 : 5}`) : /already three-sided/, `${k} split line`);
+  await cut.fill('75'); await page.waitForTimeout(300);
+  st = await probe(); assert.equal(st.roles.kept, SLIM[k]); assert.equal(st.roles.corner, 3 * SLIM[k]); assert.equal(st.heptaLink, false); assert.match(st.note, /a third of the way/);
+  await cut.fill('100'); await page.waitForTimeout(300);
+  st = await probe(); assert.equal(st.heptaLink, true, `${k} full cut: the link`); assert.match(st.note, /fills space by itself \(#126\)/);
+  console.log(k, 'cut', st.roles, '-', st.note);
+}
+await page.screenshot({ path: `${SH}/aristotle-shot-cut.png` });
+await panel.locator('[data-ar="hepta"]').tap(); await page.waitForTimeout(1500);
+if (await page.locator('#leave-dialog:not([hidden])').count()) await page.tap('#leave-dialog [data-choice="keep"], #leave-dialog [data-choice="continue"]');
+await page.waitForSelector('#worldheptaSlider-panel.visible', { timeout: 15000 }); await page.waitForTimeout(800);
+assert.equal(await panel.isVisible(), false, 'the Heptahedron Slider opened');
+const back = page.locator('#worldheptaSlider-panel [data-chains-link="tool:aristotleWorld:cut"]');
+assert.equal(await back.isVisible(), true, 'the link back');
+await back.tap(); await page.waitForTimeout(1500);
+if (await page.locator('#leave-dialog:not([hidden])').count()) await page.tap('#leave-dialog [data-choice="keep"], #leave-dialog [data-choice="continue"]');
+await page.waitForSelector('#worldaristotle-panel.visible', { timeout: 15000 }); await page.waitForTimeout(800);
+assert.equal((await probe()).cut, 100, 'back here, fully cut'); assert.equal((await probe()).heptaLink, true);
+await cut.fill('0'); await page.waitForTimeout(300);
 // Fills
 await panel.locator('[data-ar-mode="fills"]').tap(); await page.waitForTimeout(800);
 assert.equal(await panel.locator('.ar-apart-row').isVisible(), false, 'no slider in Fills');
+assert.equal(await panel.locator('.ar-cut-row').isVisible(), false, 'no Cut in Fills');
 const KINDS = { cube: ['cube'], octet: ['octahedron', 'tetrahedron'], golden: ['icosahedron', 'antonius'] };
 for (const f of ['cube', 'octet', 'golden']) {
   await panel.locator(`[data-ar-fill="${f}"]`).tap(); await page.waitForTimeout(600);
