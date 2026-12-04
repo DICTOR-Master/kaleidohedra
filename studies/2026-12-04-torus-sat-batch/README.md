@@ -128,3 +128,29 @@ tsb-cto (stopped after R2 = 4, see below), tsb-cto2.
 - 2026-12-04 23:35 attention check: tsb-cto (first run) hung after its pool crashed at 22:14 (ConnectionRefusedError) and was stopped; tsb-cto2 (from 22:14) carries the CTO batch on. In error, the check also killed 7 orphan-looking pool workers that belonged to tsb-r12 (started 22:08), which broke tsb-r12 during stage 2 (grid 1/4, at level N = 6). Stage 1 (grid 1/2, N <= 24) had completed in tsb-r12.log. Stage 2 is rerun in full as tsb-r12b (23:55).
 - 2026-12-05 attention check: tsb-r12b (quarter-grid rerun) stopped as redundant, matching the study's decision; the edge-direction argument in (a) covers every tiling with parallel pieces. Its partial log (all UNSAT) is on the host only.
 - 2026-12-05 (DICTO "render of trapezoid pyramid please"): figures/RENDER-trd-Z-piece.png by scripts/render_z_piece.py (job zrender3, FINAL ok): (a) the piece in its see-through TRD, (b) apex up, (c) from below with the trapezoid base; the script asserts the apex is the TRD centre and the base a planar trapezoid (exactly one pair of parallel sides). Copy in papers-to-read.
+
+## Solids built from copies of the trapezoid pyramid (DICTO 5 Dec: "maybe forms other unknown shapes by construction"; plan A)
+Script scripts/z_clusters.py (job zclust2, FINAL ok; data/z_clusters.json), descriptions scripts/z_describe.py, z_cross_section.py.
+- The 4-copy tiling is **not face to face**: each piece shares two faces whole and touches neighbours on its other three faces only
+  in part (297 partial faces on 99 inner pieces). The whole-face joins line the pieces up in **columns along the hcp c-axis**, a
+  piece and its mirror image alternating.
+- Each column is a prism whose right-angle cross-section is an **equilateral triangle of side 1/sqrt3** (hcp distance 1); the tiling
+  is the triangular-prism honeycomb with every column cut by slanted planes. The base trapezoid of each pyramid lies in a side face
+  of the column; the apex lies on the opposite side edge.
+- All 36 connected clusters of 2, 3, 4 pieces (one piece in the base period) fall into 3 congruence classes (exact isometries of the
+  rational metric, mirror images included), all convex, 5 faces (2 triangles, 3 quadrilaterals), 6 corners, 9 edges:
+  - 2 copies: an oblique triangular prism, end triangles isosceles (sqrt6/4, sqrt6/4, sqrt2/2), side edges 2/sqrt6, at 35.26 deg to the end normal.
+  - 3 copies: a truncated triangular prism, parallel side edges 2/sqrt6, 3/sqrt6, 4/sqrt6, the two end triangles congruent and at
+    arccos(1/3) to each other.
+  - 4 copies: the oblique prism of the 2-copy class, twice as long.
+  Each class tiles space (cut every column into consecutive blocks of that many pieces; every block of a size is congruent).
+- Controls: the four base copies congruent to copy 0 (direct, mirror, mirror, direct); a moved corner is not; the merged faces of each
+  class enclose the summed volume with no holes.
+- Against Goldberg 1974 section 4 (same setting: a prism of equilateral cross-section cut by planes into truncated prisms ABCDEF
+  whose end triangles are congruent with DF = AB, DE = BC, EF = AC, copies placed by translation and a 120 deg turn): our pyramid
+  (F = C) has its two cut triangles CAB, CDE congruent, but under none of the four labellings with A, D on one side edge does
+  DF = AB, DE = BC, EF = AC hold (side edges sqrt6/4 vs sqrt2/2 differ). The two triangles match the other way round, so the column
+  needs a piece and its MIRROR image in turn, not turns. (DICTO's remark 5 Dec: Goldberg may have relied on dihedral angles without
+  going into mirror reflections.) Status: hand check on exact lengths; to be made a scripted exact check before any paper.
+- New solids: none beyond prisms and a truncated prism in this tiling (plan A). Plan B (convex joins of copies outside this tiling,
+  mirror images allowed) next.
