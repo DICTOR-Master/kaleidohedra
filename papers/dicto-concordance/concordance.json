@@ -569,14 +569,16 @@
    "doi": "23780068",
    "date": "2026-10-30",
    "date_first": true,
-   "version": 3,
+   "version": 4,
    "doi_v1": "23780069",
    "doi_v2": "24384410",
    "notes": [
     "Version 2 published 20 Nov 2026 (10.5281/zenodo.24384410): short cross-references to later results (the three uniform members of #91's 600-cell × 120-cell sweep are the cuts of Proposition 1; the ends and every stage are spherical 11-designs, with a 19-design, found numerically, on the path; the walls and hidden shapes of #110 and of Alicia in Wonderland Chapters 10 and 11; the midpoint's truncated icosahedra); regular names 600-cell and 120-cell with Schläfli's credit and DICTO's names in a note; one credit line for the computation.",
-    "Version 3, 4 Dec 2026 (10.5281/zenodo.24829066; studies 2026-10-30-queen-stages and 2026-11-21-normaliz-queens at fixed commit 1d6452528): the atlas exact in Q(√5); Table 2 corrected in two entries (rectified 600-cell edge-first 37 slices, not 39; truncated 600-cell cell-first 72 slices and 63 patterns, not 71 and 62), so 289, 136, 478, 180 and 318 slices, 1401 in all, not 1402."
+    "Version 3, 4 Dec 2026 (10.5281/zenodo.24829066; studies 2026-10-30-queen-stages and 2026-11-21-normaliz-queens at fixed commit 1d6452528): the atlas exact in Q(√5); Table 2 corrected in two entries (rectified 600-cell edge-first 37 slices, not 39; truncated 600-cell cell-first 72 slices and 63 patterns, not 71 and 62), so 289, 136, 478, 180 and 318 slices, 1401 in all, not 1402.",
+    "Version 4, 4 Dec 2026 (10.5281/zenodo.24831071; sources unchanged, fixed commit 1d6452528): Section 5, the 'Next' item no longer lists the exact atlas (done in Version 3, exact in Q(√5)). No result changes."
    ],
-   "doi_v3": "24829066"
+   "doi_v3": "24829066",
+   "doi_v4": "24831071"
   },
   "77": {
    "title": "Face to Face: A New Law of Aristotle's Pyramids",
@@ -13159,6 +13161,14 @@
    "doi": "10.5281/zenodo.24831004",
    "concept": "10.5281/zenodo.23606828",
    "adds": "corrects Section 10: Samson and Delilah are in the apps now, with the link to DICTONIC's Delian bond"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#76 Between the Queens",
+   "version": 4,
+   "doi": "10.5281/zenodo.24831071",
+   "concept": "10.5281/zenodo.23780068",
+   "adds": "corrects Section 5: the atlas is now exact in ℚ(√5), so it is no longer listed as next"
   }
  ],
  "status_box": [

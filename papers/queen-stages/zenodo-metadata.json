@@ -8,13 +8,13 @@
    "orcid": "0009-0001-2620-2036"
   }
  ],
- "version": "3",
+ "version": "4",
  "language": "eng",
  "license": "cc-by-sa-4.0",
  "publication_date": "2026-12-04",
  "access_right": "open",
  "title": "Between the Queens: the five stages from the 600-cell to the 120-cell, with their slices and shadows",
- "description": "<p>Cut the 600-cell's corners deeper and deeper and it passes through five uniform four-dimensional solids before it becomes the 120-cell: the truncated and rectified 600-cell, the bitruncated 600-cell (the midpoint), and the rectified and truncated 120-cell. We build each stage from the 600-cell's own corners, edges, triangles and cells, prove the cut positions that make every edge equal, and give the complete atlas of their slices and shadows in four directions, exact in ℚ(√5): 1401 slices from the centre to the tips, and 20 shadows; in every direction the paired stages' shadows have equal face counts.</p><p>Known: the seven solids (Schläfli; Boole Stott 1910; Wythoff; Coxeter). New: the stages from the 600-cell's elements and the atlas. The idea of the stages is DICTO's.</p><p>Sources (fixed commit): https://github.com/DICTOR-Master/kaleidohedra/tree/1d645252/studies/2026-10-30-queen-stages and, for the exact atlas, https://github.com/DICTOR-Master/kaleidohedra/tree/1d645252/studies/2026-11-21-normaliz-queens</p><p>Paper #76 of DICTO's series. Computation, proofs, verification and drafting with Claude (Anthropic).</p><p>Version 3 corrects two entries of Table 2, now that the whole atlas is exact in ℚ(√5): 37 slices, not 39 (rectified 600-cell, edge first), and 72 slices and 63 patterns, not 71 and 62 (truncated 600-cell, cell first), so 1401 slices in all, not 1402.</p>",
+ "description": "<p>Cut the 600-cell's corners deeper and deeper and it passes through five uniform four-dimensional solids before it becomes the 120-cell: the truncated and rectified 600-cell, the bitruncated 600-cell (the midpoint), and the rectified and truncated 120-cell. We build each stage from the 600-cell's own corners, edges, triangles and cells, prove the cut positions that make every edge equal, and give the complete atlas of their slices and shadows in four directions, exact in ℚ(√5): 1401 slices from the centre to the tips, and 20 shadows; in every direction the paired stages' shadows have equal face counts.</p><p>Known: the seven solids (Schläfli; Boole Stott 1910; Wythoff; Coxeter). New: the stages from the 600-cell's elements and the atlas. The idea of the stages is DICTO's.</p><p>Sources (fixed commit): https://github.com/DICTOR-Master/kaleidohedra/tree/1d645252/studies/2026-10-30-queen-stages and, for the exact atlas, https://github.com/DICTOR-Master/kaleidohedra/tree/1d645252/studies/2026-11-21-normaliz-queens</p><p>Paper #76 of DICTO's series. Computation, proofs, verification and drafting with Claude (Anthropic).</p><p>Version 4 corrects Section 5: the atlas is now exact in ℚ(√5), so it is no longer listed as next.</p>",
  "keywords": [
   "DICTO",
   "White Queen",
@@ -88,5 +88,5 @@
    "scheme": "url"
   }
  ],
- "notes": "Version 3 corrects two entries of Table 2, now that the whole atlas is exact in ℚ(√5): 37 slices, not 39 (rectified 600-cell, edge first), and 72 slices and 63 patterns, not 71 and 62 (truncated 600-cell, cell first), so 1401 slices in all, not 1402."
+ "notes": "Version 4 corrects Section 5: the atlas is now exact in ℚ(√5), so it is no longer listed as next. No result changes."
 }
