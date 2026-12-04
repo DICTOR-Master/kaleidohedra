@@ -189,3 +189,4 @@ RENDER-trd-Z-clusters.png, neighbours in two tones). Open: do (a), (c), (d) fill
   (copy 0 shifted by one unit) FAILS as required (4 and 12 overlaps).
 - Scope: orientations of the hcp frame only, translations on the grid. Prior art: to check against Goldberg, hexahedra (1977) and
   octahedra (1981), within Project Residual Goldberg.
+- 2026-12-05 renders of the three verified tilings (DICTO "render the three tilings please"; job zrtil, FINAL ok): figures/RENDER-trd-Z-octahedron-tiling.png, -hexahedron-tiling.png, -eightfaced-tiling.png (render_tiling.py now reads the solids from data/shapes/templates.json); copies in papers-to-read.

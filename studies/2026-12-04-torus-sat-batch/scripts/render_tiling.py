@@ -10,7 +10,11 @@ src = open(RC).read(); src = src[:src.index('fcc = ')]
 sys.argv = [sys.argv[0], OUT, LOGO]; exec(src)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import kinds
 from PIL import Image, ImageDraw, ImageFont
-r = json.load(open(RJ)); spec = {'R12': kinds.r12, 'TRDP': kinds.trdp}[r['kind']]()
+r = json.load(open(RJ))
+if r['kind'] in ('R12', 'TRDP'): spec = {'R12': kinds.r12, 'TRDP': kinds.trdp}[r['kind']]()
+else:   # 5 Dec: solids made of TRD trapezoid pyramids (run_shapes.py); templates as written by the search, TRDP coordinates
+    T = json.load(open(os.path.join(os.path.dirname(os.path.abspath(RJ)), 'templates.json')))[r['kind']]
+    spec = {'templates': T, 'labels': ['S'] * len(T)}; r['kind'] = 'TRDP'
 if r['kind'] == 'TRDP':
     A = np.array([[1, 0.5, 0], [0, 3 ** 0.5 / 2, 0], [0, 0, (2 / 3) ** 0.5]]) @ np.diag([1 / 3, 1 / 3, 1 / 4])
 else:
@@ -18,7 +22,8 @@ else:
 L = np.array(r['lattice'])
 base = [(np.array(spec['templates'][p['template']]) + np.array([int(a) for a, b in p['apex_exact']]), p['label'], p['template']) for p in r['tiling']]
 TONES = {'R': [np.array(t) / 255 for t in ((120, 132, 150), (176, 186, 200), (88, 98, 116), (150, 160, 176))],
-         'Z': [np.array(t) / 255 for t in ((201, 180, 138), (170, 150, 112), (222, 206, 170), (186, 166, 128))]}
+         'Z': [np.array(t) / 255 for t in ((201, 180, 138), (170, 150, 112), (222, 206, 170), (186, 166, 128))],
+         'S': [np.array(t) / 255 for t in ((201, 180, 138), (120, 132, 150), (170, 150, 112), (176, 186, 200))]}
 tmpl = sorted(set(t for _, _, t in base)); tone = {t: TONES[spec['labels'][t]][i % 4] for i, t in enumerate(tmpl)}
 c0 = np.mean([V.mean(0) for V, _, _ in base], 0); cps = []
 for k in itertools.product(range(-3, 4), repeat=3):
