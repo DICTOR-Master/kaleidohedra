@@ -5637,18 +5637,18 @@
    {
     "src": "#39; #126 Theorem 8",
     "what": "the PHE's face counts are those of GP(3,0); the icosahedron build's skin 2 has the graph of GP(3,0): is the PHE's dual graph isomorphic to that network?",
-    "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = graph isomorphism on exact incidences (L1)",
+    "status": "CLOSED 4 Dec 2026 (study 2026-12-04-gaps-L1-L2): CONFIRMED. The cage is the PHE's corner-edge graph (180 corners, 270 edges; its dual is the 92-node triangulation): isomorphic to GP(3,0) built independently from the icosahedron cut into 9 triangles per face, and to #126's icosahedron skin 2 (VF2++ on exact incidences; 120 automorphisms); controls GP(1,0), GP(2,0), GP(1,1) positive, edge-switched PHE and dual negative. Proposed paragraphs for #39 and #126 next versions in the study README",
     "map": "Golden cycle; Space-fillers and lattice moves; #126",
     "source": null,
-    "engine": null
+    "engine": "exact Q(sqrt5) + graph isomorphism (networkx VF2++)"
    },
    {
     "src": "#95; #126 Theorem 8",
     "what": "cut OG corners at C60's 90 bond centres; the dodecahedron body's 90 pentagon contacts are C60's bonds: are the contact centroids on the bond-centre rays?",
-    "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = exact Q(sqrt5) check (L2)",
+    "status": "CLOSED 4 Dec 2026 (study 2026-12-04-gaps-L1-L2): NOT CONFIRMED. Only the 30 contacts across the dodecahedron's edges lie on C60 bond-centre rays (twofold axes); the 60 in-face contacts lie on no bond ray (cos^2 to the nearest = 17/27 + 22 sqrt5/135) and the two kinds lie on two spheres (squared radius ratio 3/2 - 3 sqrt5/10), so no similarity maps the contacts onto #95's bond centres; the link is the network only. Control: #95's cut OG = C60 bond centres exactly (scale 1 in #39's frame)",
     "map": "Golden cycle; #126",
     "source": null,
-    "engine": null
+    "engine": "exact Q(sqrt5)"
    },
    {
     "src": "#87; #126 Theorem 8",

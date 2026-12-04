@@ -1,0 +1,54 @@
+{
+ "lead": "L2",
+ "control_95": {
+  "holds": true,
+  "permutation": [
+   0,
+   1,
+   2
+  ],
+  "lambda_squared": "1+0r5"
+ },
+ "contacts": 90,
+ "by_kind": {
+  "across edge (wall O, Va, Vb)": {
+   "count": 30,
+   "on_a_bond_centre_ray": 30,
+   "centroid_squared_radii": [
+    "1444/3969+5776/35721r5"
+   ],
+   "average_squared_radii": [
+    "4/9+16/81r5"
+   ],
+   "cos2_to_nearest_bond_ray": [
+    "1+0r5"
+   ]
+  },
+  "in-face (wall O, Fc, V)": {
+   "count": 60,
+   "on_a_bond_centre_ray": 0,
+   "centroid_squared_radii": [
+    "3610/11907+7942/59535r5"
+   ],
+   "average_squared_radii": [
+    "10/27+22/135r5"
+   ],
+   "cos2_to_nearest_bond_ray": [
+    "17/27+22/135r5"
+   ]
+  }
+ },
+ "similar_to_bond_centres": false,
+ "similar_any_permutation": false,
+ "corner_average_similar": false,
+ "radius2_ratio_inface_over_across": "3/2+-3/10r5",
+ "pentagon_area_fraction": "7/8",
+ "pentagon_centroid_st": [
+  "19/42",
+  "19/42"
+ ],
+ "dodecahedron_edge2": "2/3+2/9r5",
+ "C60_bond_centre_radius2": [
+  "3/2+1/2r5"
+ ]
+}

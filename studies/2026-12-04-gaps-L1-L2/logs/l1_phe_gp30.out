@@ -1,0 +1,18 @@
+PROGRESS 0.3 OG, KRE, PHE built exactly: 102 92 180 corners; PHE faces 92 edges 270
+PHE exact: corners 180 edges 270 faces 92 {5: 12, 6: 80} degrees [3] Euler 2
+PHE graph planar faces: {5: 12, 6: 80}
+GP(3,0) from the subdivided icosahedron: atoms 180 bonds 270 faces (triangulation vertices by degree) {6: 80, 5: 12} planar faces {5: 12, 6: 80}
+PHE graph automorphisms: 120
+MAIN PHE ~ GP(3,0) True
+MAIN I skin 2 (#126) ~ GP(3,0) True
+MAIN PHE ~ I skin 2 (#126) True
+MAIN PHE graph automorphisms = 120 True
+POSITIVE GP(1,0) ~ I skin 0 (dodecahedron) True
+POSITIVE GP(1,0) ~ dodecahedron from coordinates True
+POSITIVE GP(2,0) ~ I skin 1 True
+POSITIVE GP(1,1) (truncated icosahedron, exact) ~ D skin 0 True
+NEGATIVE (must be False) PHE with one edge switch (degrees kept) ~ GP(3,0) False
+NEGATIVE (must be False) PHE's dual (face-adjacency, 92 nodes) ~ GP(3,0) False
+NEGATIVE (must be False) GP(2,0) ~ GP(3,0) False
+VERDICT L1: the PHE corner-edge graph IS GP(3,0) = I skin 2
+FINAL ok

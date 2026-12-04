@@ -1,0 +1,14 @@
+C60 bond centres: 90 {'hex-hex': 30, 'pent-hex': 60} squared radii ['3/2+1/2r5']
+cut OG (OG minus its 12 apexes): corners 90 faces 92 {3: 60, 6: 20, 5: 12} squared radii ['3/2+1/2r5']
+POSITIVE (i) #95 exact: cut-OG corners = lambda x C60 bond centres: True (coordinate permutation (0, 1, 2), lambda^2 = 1+0r5)
+NEGATIVE (must be False) moved corner still matches: False
+pentagon in (s_i, s_j): area 7/8 of the unit square; area centroid (Fraction(19, 42), Fraction(19, 42)) ; corner average (Fraction(1, 2), Fraction(1, 2))
+contact pentagons: 90 each shared by {2: 90} cones; {'across edge (wall O, Va, Vb)': 30, 'in-face (wall O, Fc, V)': 60}
+RESULT across edge (wall O, Va, Vb) {'count': 30, 'on_a_bond_centre_ray': 30, 'centroid_squared_radii': ['1444/3969+5776/35721r5'], 'average_squared_radii': ['4/9+16/81r5'], 'cos2_to_nearest_bond_ray': ['1+0r5']}
+RESULT in-face (wall O, Fc, V) {'count': 60, 'on_a_bond_centre_ray': 0, 'centroid_squared_radii': ['3610/11907+7942/59535r5'], 'average_squared_radii': ['10/27+22/135r5'], 'cos2_to_nearest_bond_ray': ['17/27+22/135r5']}
+MAIN contact area centroids = lambda x C60 bond centres (same centre and axes): False ; corner averages: False
+… in any coordinate permutation of C60: False
+POSITIVE (ii) across-edge contacts on the 30 hex-hex bond rays: True
+squared radius ratio in-face / across-edge contacts: 3/2+-3/10r5 ~ 0.82918 ; C60 bond centres: 1 (one sphere)
+VERDICT L2: contacts are NOT the bond centres up to similarity (only the 30 across-edge ones lie on bond rays)
+FINAL ok
