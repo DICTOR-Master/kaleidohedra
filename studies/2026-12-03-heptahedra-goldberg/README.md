@@ -311,3 +311,11 @@ Cost and the Palomar entry:
 - Gate B at 4 CPUs (job hepta126-gateB FINAL ok; commit 663e06f, fresh clone, CPUs 16-19, 32 GB cgroup): build 622 s (largest
   process 11.9 GB), axioms 55 of 55, comparator 707 s (con-ron 3 min 44 s, NanoDa 1 min 38 s, Lean kernel 6 min 2 s),
   "Your solution is okay!"; build + comparator 22 min; cgroup peak 10.3 GB (so it would also pass a 16 GB cap).
+
+## #126 Version 3: Theorem 10 (the star law) added to the entry (4 Dec)
+- Entry commit 060f8f7 (local): module `Stars` and 8 new compared theorems (63 in all): `cornerAt_eq_third`, `tetra_eq_cut_union`,
+  `volume_cornerAt`, `volume_cutTet`, `fcc_star_cover`, `fcc_star_disjoint`, `fcc_star_walls`, `fcc_star_card` (record in
+  studies/2026-12-04-star-law/README.md). README, formalization.yaml (source = all-versions DOI until Version 3 has its own), Challenge
+  module doc. Mirror copies in `lean/` updated (Challenge, Solution, comparator.json, formalization.yaml, ENTRY-README.md, Stars.lean).
+- palomar_gate_controls.txt: two new comparator controls (`9 *` in `volume_cornerAt`, `card = 1` in `fcc_star_walls`).
+- Gate A on 060f8f7: job hepta126-gateA3 (waits for hepta127-gateA2 on CPUs 0-15).

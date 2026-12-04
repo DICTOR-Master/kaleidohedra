@@ -1,0 +1,14 @@
+centre of corners: [-0. -0.  0.]
+faces flat (max det 8.8e-14); convex hull volume 4.563019426; faces 80: sizes [4, 6]
+a 4-sided face: sides [0.376395, 0.311905, 0.311905, 0.376395], angles [55.691, 117.845, 68.619, 117.845]
+a 6-sided face: sides [0.376395, 0.376395, 0.376395, 0.376395, 0.376395, 0.376395], angles [120.0, 120.0, 120.0, 120.0, 120.0, 120.0]
+cutting (a): 360 tetrahedra, volume sum 4.563019426 (OG 4.563019426), body 4.056017 = 8/9; kinds of piece:
+   edges (0.9854146, 1.0548531, 1.0548531, 0.3763949, 0.3763949, 0.3763949): 120 of one hand, 0 of the other
+   edges (1.0380992, 1.0548531, 1.0548531, 0.1768106, 0.3140185, 0.3763949): 60 of one hand, 60 of the other (mirror pair)
+   edges (1.0380992, 1.0548531, 1.1, 0.1768106, 0.27643, 0.3119053): 60 of one hand, 60 of the other (mirror pair)
+   -> 3 shapes up to mirror image, 5 counting mirror images apart
+cutting (b): 240 tetrahedra, volume sum 4.563019426 (OG 4.563019426), body 4.056017 = 8/9; kinds of piece:
+   edges (0.9854146, 1.0548531, 1.0548531, 0.3763949, 0.3763949, 0.3763949): 120 of one hand, 0 of the other
+   edges (1.0548531, 1.0548531, 1.1, 0.3763949, 0.3119053, 0.5904485): 60 of one hand, 60 of the other (mirror pair)
+   -> 2 shapes up to mirror image, 3 counting mirror images apart
+FINAL ok

@@ -1,3 +1,5 @@
 pentagon lemma n - e_k -> n + e_k|||(∃ k l, areaContact (pentPiece n k) (pentWindow m l)) ↔ ∃ k, m = n - eIdx k|||(∃ k l, areaContact (pentPiece n k) (pentWindow m l)) ↔ ∃ k, m = n + eIdx k
 icosahedron skin size (d + 1)^2 -> (d + 2)^2|||(skinMembers (N := 20) d).card = 20 * (d + 1) ^ 2|||(skinMembers (N := 20) d).card = 20 * (d + 2) ^ 2
 C960 skin 3 -> skin 2|||Nonempty (bondGraph (stepsOf dodDirs dodTri 60 lam) 3 ≃g gpC960)|||Nonempty (bondGraph (stepsOf dodDirs dodTri 60 lam) 2 ≃g gpC960)
+corner volume 27 -> 9|||    27 * μ (cornerAt v P₁ P₂ P₃) = μ (tetra v P₁ P₂ P₃) := by|||    9 * μ (cornerAt v P₁ P₂ P₃) = μ (tetra v P₁ P₂ P₃) := by
+star walls 2 -> 1|||      starPt j q = starPt i (w + 2))).card = 2 := by|||      starPt j q = starPt i (w + 2))).card = 1 := by

@@ -1,0 +1,11 @@
+tet-oct, vertex ('0', '0', '0'): 48 corners; (A) solid True; (B) outer faces that are 1/3 Vacuus fins 48/48; (C) corner points = v + 1/3 of {'cell centres': 14, 'face centres': 0, 'cell vertices': 12}: True; cell centres = Voronoi vertices of v (14): True
+cubic, vertex ('0', '0', '0'): 48 corners; (A) solid True; (B) outer faces that are 1/3 Vacuus fins 0/48; (C) corner points = v + 1/3 of {'cell centres': 8, 'face centres': 12, 'cell vertices': 6}: True; cell centres = Voronoi vertices of v (8): True
+cubic, face centre ('1/2', '1/2', '0'): 8 corners; (A) solid True; (B) outer faces that are 1/3 Vacuus fins 8/8; (C) corner points = v + 1/3 of {'cell centres': 2, 'face centres': 1, 'cell vertices': 4}: True
+bitruncated cubic, vertex ('0', '1', '2'): 24 corners; (A) solid True; (B) outer faces that are 1/3 Vacuus fins 0/24; (C) corner points = v + 1/3 of {'cell centres': 4, 'face centres': 6, 'cell vertices': 4}: True; cell centres = Voronoi vertices of v (4): True
+bitruncated cubic, square centre ('0', '0', '2'): 8 corners; (A) solid True; (B) outer faces that are 1/3 Vacuus fins 8/8; (C) corner points = v + 1/3 of {'cell centres': 2, 'face centres': 1, 'cell vertices': 4}: True
+bitruncated cubic, hexagon centre ('1', '1', '1'): 12 corners; (A) solid True; (B) outer faces that are 1/3 Vacuus fins 12/12; (C) corner points = v + 1/3 of {'cell centres': 2, 'face centres': 1, 'cell vertices': 6}: True
+rhombic dodecahedral, 3-fold vertex ('1/2', '1/2', '1/2'): 24 corners; (A) solid True; (B) outer faces that are 1/3 Vacuus fins 0/24; (C) corner points = v + 1/3 of {'cell centres': 4, 'face centres': 6, 'cell vertices': 4}: True; cell centres = Voronoi vertices of v (16): False
+rhombic dodecahedral, 4-fold vertex ('1', '0', '0'): 48 corners; (A) solid True; (B) outer faces that are 1/3 Vacuus fins 0/48; (C) corner points = v + 1/3 of {'cell centres': 6, 'face centres': 12, 'cell vertices': 8}: True; cell centres = Voronoi vertices of v (6): False
+rhombic dodecahedral, rhombus centre ('1/2', '1/2', '0'): 8 corners; (A) solid True; (B) outer faces that are 1/3 Vacuus fins 8/8; (C) corner points = v + 1/3 of {'cell centres': 2, 'face centres': 1, 'cell vertices': 4}: True
+NEGATIVE one tetrahedron removed: solid False
+FINAL ok

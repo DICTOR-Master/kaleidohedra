@@ -12,6 +12,8 @@ project:
     cut through its centre by the plane s + t + r = 3/2; the second half is its
     point reflection; so the lattice translates of the piece and of its point
     reflection cover space, and two different tiles have disjoint interiors.
+    The piece is of the space-filling type Goldberg found in 1978 (half of a
+    parallelepiped cut through its centre).
     The development also proves the cone part of the shells-and-windows theorem
     of the source: pieces moved by whole-number steps stay in the cone of their
     tetrahedron, and every cone point with s + t + r < d + 1 lies in a first
@@ -36,7 +38,14 @@ project:
     coordinates, chamfer and leapfrog (kernel-checked certificates). For the
     octahedron and cube builds: the octahedron body is the truncated
     octahedron (8 half cubes), and the bodies' networks are the graphs of the
-    cube and of the truncated octahedron.
+    cube and of the truncated octahedron. For Theorem 10 (the star law): the
+    corner cut at v is the image of the tetrahedron under the homothety of
+    centre v and ratio 1/3, with 1/27 of its volume (any Haar measure in
+    dimension 3); a tetrahedron is its heptahedron and its three cut corners,
+    and in R^3 the heptahedron has exactly 8/9 of the volume; at an atom of
+    the tetrahedral-octahedral honeycomb the 48 corners cut there cover a
+    neighbourhood of the atom, have disjoint open cones, and each wall
+    through the atom belongs to exactly two of them.
   authors:
     - "DICTO"
   license: "Apache-2.0"
@@ -48,22 +57,24 @@ classification:
   msc2020: ["52C22", "52B10", "52B45"]
 
 sources:
-  - title: "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space (paper #126, version 2; Corollary 2, Proposition 3, Theorems 7 and 8)"
+  - title: "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space (paper #126, version 3; Corollary 2, Proposition 3, Theorems 7, 8 and 10)"
     authors:
       - "DICTO"
-    id: "doi:10.5281/zenodo.24769694"
+    id: "doi:10.5281/zenodo.24698637"
     type: "paper"
-    location: "https://doi.org/10.5281/zenodo.24769694"
+    location: "https://doi.org/10.5281/zenodo.24698637"
     relationship: "formalizes"
     note: >-
       Corollary 2 (tiling part), Proposition 3, the cone part of Theorem 7 and
       the one-cone and wall part of Theorem 8 are formalised; the congruence
       clause of Corollary 2, the Dehn invariant (Proposition 4), the fractal
       dissection (Proposition 5), the statement for every dimension
-      (Proposition 8), the geometry of solids other than the icosahedron,
+      (Proposition 9), the geometry of solids other than the icosahedron,
       dodecahedron, octahedron and cube builds, the identification with
       Goldberg polyhedra for skins d >= 4 and the lattice refinement of
-      Theorem 8 are not.
+      Theorem 8 are not. Theorem 10: parts (a) and (c) and the close-packed
+      vertex star of part (b) are formalised; the general part (b), (d) and
+      (e) are not.
     license: "CC-BY-SA-4.0"
     author_endorsement: "participated"
   - title: "Packing, tiling, and covering with tetrahedra"
@@ -75,6 +86,27 @@ sources:
     location: "PNAS 103 (2006) 10612-10617"
     relationship: "background"
     note: "The regular case of the piece and its tiling."
+  - title: "On the space-filling heptahedra"
+    authors:
+      - "M. Goldberg"
+    id: "doi:10.1007/BF00181630"
+    type: "paper"
+    location: "Geom. Dedicata 7 (1978) 175-184"
+    relationship: "background"
+    note: >-
+      Section 4: a plane through the centre of a parallelepiped that cuts all
+      six faces divides it into two congruent space-filling heptahedra (types
+      7-XVI and 7-XVII); the pieces here are of this kind (Proposition 3). Goldberg
+      lists the type with free angles and lengths, not the particular pieces.
+      DICTO found the pieces independently; this general fact is credited.
+  - title: "On the space-filling hexahedra"
+    authors:
+      - "M. Goldberg"
+    id: "doi:10.1007/BF00181585"
+    type: "paper"
+    location: "Geom. Dedicata 6 (1977) 99-108"
+    relationship: "background"
+    note: "Section 4: the halves of the cube and of rhombohedra cut through the centre at right angles to the main diagonal."
   - title: "Families of tessellations of space by elementary polyhedra via retessellations of face-centered-cubic and related tilings"
     authors:
       - "R. Gabbrielli"
@@ -128,7 +160,7 @@ status:
     tiles (corollary2); the cone part of Theorem 7 (half1_shift_cone,
     half2_shift_cone, window_cover). Not formalised: that the cones of the
     tetrahedra of a convex solid have disjoint interiors; the counts of
-    Theorem 7; the congruence clause of Corollary 2; Propositions 4, 5, 6 and 8.
+    Theorem 7; the congruence clause of Corollary 2; Propositions 4, 5, 6 and 9.
     Theorem 8, formalised: contacts of positive area are kept by the affine
     cone coordinates (areaContact_image_iff); the pieces and second halves in
     coordinates are the translates of half1 and half2 (coordMap_piece,
@@ -150,8 +182,14 @@ status:
     cub_network, oct_bonds, cub_bonds, oct_skin0_Q3, cub_skin0_truncOct.
     Theorem 8, not formalised: the identification of the dual of the
     subdivided triangulation with GP(h, k) for d >= 4, the lattice
-    refinement, part (b), and Steinitz's theorem (cited); that chamfer and
+    refinement, part (b) (for the classes (1,1), (2,0), (2,1), (3,1), (3,2)
+    proved in the library modules Builds2, GPNet, ClassData, ClassIsoData,
+    ClassBuilds but not compared), and Steinitz's theorem (cited); that chamfer and
     leapfrog are GC(2,0) and GC(1,1) (cited).
+    Theorem 10, formalised: cornerAt_eq_third, tetra_eq_cut_union,
+    volume_cornerAt, volume_cutTet, fcc_star_cover, fcc_star_disjoint,
+    fcc_star_walls, fcc_star_card. Not formalised: part (b) for other
+    honeycombs and points, (d) and (e).
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -224,9 +262,10 @@ review:
     wall make the proofs fail; for the whole build the icosahedron data with
     one corner direction reversed fails the certificate check, a C240
     certificate composed with a transposition fails the isomorphism check, and
-    the global statement with all contacts of positive area does not follow; a
-    changed Challenge
-    statement is rejected by the comparator. The paper #126 had an
+    the global statement with all contacts of positive area does not follow;
+    for Theorem 10 the star cover claimed out to 3, disjointness of the closed
+    cones, a corner cut at a half and the wall count with one corner removed
+    fail; changed Challenge statements are rejected by the comparator. The paper #126 had an
     adversarial AI review; it has not had human peer review.
 
 alignment:
@@ -276,9 +315,19 @@ alignment:
       lean: "DictoHeptahedra.dod_skin1_C240"
       module: "Challenge"
       status: "proved"
-      note: "With dod_skin0_C60, ico_skin0_C20, ico_skin1_C80; skins 0 and 1 only."
+      note: "With dod_skin0_C60, ico_skin0_C20, ico_skin1_C80; skins 2 and 3 in ico_skin2_C180, ico_skin3_C320, dod_skin2_C540, dod_skin3_C960."
+    - source: "#126 Theorem 10 (a), (c): the corner is the one-third homothety; 1/27 and 8/9 of the volume"
+      lean: "DictoHeptahedra.volume_cutTet"
+      module: "Challenge"
+      status: "proved"
+      note: "With cornerAt_eq_third, tetra_eq_cut_union, volume_cornerAt."
+    - source: "#126 Theorem 10 (b), the tetrahedral-octahedral vertex star"
+      lean: "DictoHeptahedra.fcc_star_walls"
+      module: "Challenge"
+      status: "proved"
+      note: "With fcc_star_cover, fcc_star_disjoint, fcc_star_card."
 
 acknowledgements: >-
   Mathlib and the Lean FRO toolchain; the Palomar template. Mathematical
-  credits as listed under sources: Conway and Torquato, Gabbrielli, Jiao and
-  Torquato; Goldberg; Caspar and Klug; Coxeter; Dutour Sikiric and Deza.
+  credits as listed under sources: Goldberg (1977, 1978; 1937); Conway and
+  Torquato; Gabbrielli, Jiao and Torquato; Caspar and Klug; Coxeter; Dutour Sikiric and Deza.

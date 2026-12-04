@@ -10,11 +10,16 @@ public import Mathlib
 Statement surface: definitions and theorem statements only, every proof `sorry`; the proofs are in `Solution.lean`.
 
 Source: DICTO, *The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space*, paper #126,
-Zenodo 2026, DOI 10.5281/zenodo.24698638: Corollary 2, Proposition 3 and the cone part of Theorem 7.
+Zenodo 2026, version 3 (all versions: DOI 10.5281/zenodo.24698637; version 2: 10.5281/zenodo.24769694): Corollary 2,
+Proposition 3, the cone part of Theorem 7, Theorem 8 and Theorem 10 (the star law)
+(the skins of a build have the networks of Goldberg cages; proved for every closed fan, for the icosahedron, dodecahedron,
+octahedron and cube builds from exact coordinates; the cage graphs matched for skins 0 to 3 of the icosahedron and
+dodecahedron builds and for the bodies of the octahedron and cube builds).
 
 The piece: keep the corner `O` of a tetrahedron `O, X₁, X₂, X₃` and cut each other corner off by the plane parallel to the
 opposite face, a third of the way along its edges (`cutTet`). Corollary 2: it tiles space with its point reflection, by the
-lattice spanned by `(2/3)(Xᵢ - O)`. For the regular tetrahedron this is the tiling of Conway and Torquato (PNAS 2006).
+lattice spanned by `(2/3)(Xᵢ - O)`. The piece is half of a parallelepiped cut through its centre, a space-filling type
+found by Goldberg (Geom. Dedicata 1978); for the regular tetrahedron this is the tiling of Conway and Torquato (PNAS 2006).
 
 With Claude (Anthropic).
 -/
@@ -1077,5 +1082,99 @@ theorem dod_skin2_C540 (lam : ℕ → ℝ) (hlam : ∀ v, 0 < lam v) :
 theorem dod_skin3_C960 (lam : ℕ → ℝ) (hlam : ∀ v, 0 < lam v) :
     Nonempty (bondGraph (stepsOf dodDirs dodTri 60 lam) 3 ≃g gpC960) := by
   sorry
+
+/-! ## Theorem 10: the star law
+
+The corner cut at `v` (a third of the way along the edges from `v`) is the one-third homothety, centre `v`, of the
+tetrahedron; it has `1/27` of the volume, and the heptahedron keeps `8/9`. At an atom of the close-packed
+(tetrahedral-octahedral) honeycomb the 48 corners cut there (24 from tetrahedra, 24 from octahedra) form one solid star:
+they cover a neighbourhood of the atom, their open cones are disjoint, and each inner wall belongs to exactly two corners. -/
+
+section Stars
+
+open MeasureTheory
+
+/-- The tetrahedron with corners `v, P₁, P₂, P₃`. -/
+def tetra (v P₁ P₂ P₃ : V) : Set V :=
+  {x | ∃ a b c : ℝ, 0 ≤ a ∧ 0 ≤ b ∧ 0 ≤ c ∧ a + b + c ≤ 1 ∧ x = v + a • (P₁ - v) + b • (P₂ - v) + c • (P₃ - v)}
+
+/-- The corner of that tetrahedron cut at `v`, a third of the way along the edges from `v`. -/
+def cornerAt (v P₁ P₂ P₃ : V) : Set V :=
+  {x | ∃ a b c : ℝ, 0 ≤ a ∧ 0 ≤ b ∧ 0 ≤ c ∧ a + b + c ≤ 1 / 3 ∧ x = v + a • (P₁ - v) + b • (P₂ - v) + c • (P₃ - v)}
+
+/-- The homothety of centre `v` and ratio `1/3`. -/
+noncomputable def third (v x : V) : V := v + (1 / 3 : ℝ) • (x - v)
+
+/-- **Theorem 10.** The cut corner is the one-third homothety, centre the corner, of the tetrahedron. -/
+theorem cornerAt_eq_third (v P₁ P₂ P₃ : V) : cornerAt v P₁ P₂ P₃ = third v '' tetra v P₁ P₂ P₃ := by
+  sorry
+
+/-- **Theorem 10.** A tetrahedron is its heptahedron (kept corner `O`) and the corners cut at `X₁, X₂, X₃`. -/
+theorem tetra_eq_cut_union (O X₁ X₂ X₃ : V) :
+    tetra O X₁ X₂ X₃ = cutTet O X₁ X₂ X₃ ∪ cornerAt X₁ O X₂ X₃ ∪ cornerAt X₂ O X₁ X₃ ∪ cornerAt X₃ O X₁ X₂ := by
+  sorry
+
+/-- **Theorem 10.** The cut corner has `1/27` of the volume of its tetrahedron (any Haar measure in dimension 3). -/
+theorem volume_cornerAt {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [MeasurableSpace E] [BorelSpace E]
+    [FiniteDimensional ℝ E] (μ : Measure E) [μ.IsAddHaarMeasure] (h3 : Module.finrank ℝ E = 3) (v P₁ P₂ P₃ : E) :
+    27 * μ (cornerAt v P₁ P₂ P₃) = μ (tetra v P₁ P₂ P₃) := by
+  sorry
+
+/-- **Theorem 10 (the 1/9 law).** The heptahedron has exactly `8/9` of the volume of its tetrahedron (any tetrahedron of
+`ℝ³`, Lebesgue measure). -/
+theorem volume_cutTet (O X₁ X₂ X₃ : Fin 3 → ℝ) :
+    9 * volume (cutTet O X₁ X₂ X₃) = 8 * volume (tetra O X₁ X₂ X₃) := by
+  sorry
+
+/-- Signs: `true ↦ 1`, `false ↦ -1`. -/
+def sgz (b : Bool) : ℤ := if b then 1 else -1
+
+/-- A corner of the close-packed vertex star: coordinate `m`, signs `s`, kind `o` (`true`: from an octahedron). -/
+abbrev SIdx := Fin 3 × (Fin 3 → Bool) × Bool
+
+/-- The cell centre of the corner's tetrahedron: octahedron centre `(±6, 0, 0)`, … or tetrahedron centre `(±3, ±3, ±3)`
+(the atom at `0`, its 12 neighbours at `(±6, ±6, 0)`, …). -/
+def ZcZ (i : SIdx) : Fin 3 → ℤ := fun t =>
+  if i.2.2 then (if t = i.1 then 6 * sgz (i.2.1 t) else 0) else 3 * sgz (i.2.1 t)
+/-- The first neighbouring atom of the corner's tetrahedron, `6 s_m e_m + 6 s_(m+1) e_(m+1)`. -/
+def BcZ (i : SIdx) : Fin 3 → ℤ := fun t =>
+  if t = i.1 then 6 * sgz (i.2.1 t) else if t = i.1 + 1 then 6 * sgz (i.2.1 t) else 0
+/-- The second neighbouring atom, `6 s_m e_m + 6 s_(m+2) e_(m+2)`. -/
+def CcZ (i : SIdx) : Fin 3 → ℤ := fun t =>
+  if t = i.1 then 6 * sgz (i.2.1 t) else if t = i.1 + 2 then 6 * sgz (i.2.1 t) else 0
+
+/-- Real points. -/
+def toR (p : Fin 3 → ℤ) : Fin 3 → ℝ := fun t => (p t : ℝ)
+
+/-- The corner at the atom `0` of the tetrahedron (atom, cell centre, two neighbouring atoms). -/
+def starCorner (i : SIdx) : Set (Fin 3 → ℝ) := cornerAt 0 (toR (ZcZ i)) (toR (BcZ i)) (toR (CcZ i))
+
+/-- The open cone from the atom over the corner. -/
+def starCone (i : SIdx) : Set (Fin 3 → ℝ) :=
+  {x | ∃ a b c : ℝ, 0 < a ∧ 0 < b ∧ 0 < c ∧ x = a • toR (ZcZ i) + b • toR (BcZ i) + c • toR (CcZ i)}
+
+/-- The three outer points of a corner's tetrahedron. -/
+def starPt (i : SIdx) : Fin 3 → Fin 3 → ℤ := ![ZcZ i, BcZ i, CcZ i]
+
+/-- **Theorem 10, close-packed star.** The 48 corners at an atom cover a neighbourhood of it. -/
+theorem fcc_star_cover (x : Fin 3 → ℝ) (hx : |x 0| + |x 1| + |x 2| ≤ 2) : ∃ i : SIdx, x ∈ starCorner i := by
+  sorry
+
+/-- **Theorem 10, close-packed star.** The open cones of the 48 corners are disjoint. -/
+theorem fcc_star_disjoint (i j : SIdx) (x : Fin 3 → ℝ) (hi : x ∈ starCone i) (hj : x ∈ starCone j) : i = j := by
+  sorry
+
+/-- **Theorem 10, close-packed star.** Each inner wall (through the atom and two outer points of a corner) belongs to
+exactly two corners. -/
+theorem fcc_star_walls : ∀ i : SIdx, ∀ w : Fin 3,
+    (Finset.univ.filter (fun j : SIdx => ∃ p q : Fin 3, p ≠ q ∧ starPt j p = starPt i (w + 1) ∧
+      starPt j q = starPt i (w + 2))).card = 2 := by
+  sorry
+
+/-- **Theorem 10, close-packed star.** There are 48 corners. -/
+theorem fcc_star_card : Fintype.card SIdx = 48 := by
+  sorry
+
+end Stars
 
 end DictoHeptahedra

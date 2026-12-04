@@ -56,7 +56,15 @@
     "DictoHeptahedra.cub_network",
     "DictoHeptahedra.cub_bonds",
     "DictoHeptahedra.oct_skin0_Q3",
-    "DictoHeptahedra.cub_skin0_truncOct"
+    "DictoHeptahedra.cub_skin0_truncOct",
+    "DictoHeptahedra.cornerAt_eq_third",
+    "DictoHeptahedra.tetra_eq_cut_union",
+    "DictoHeptahedra.volume_cornerAt",
+    "DictoHeptahedra.volume_cutTet",
+    "DictoHeptahedra.fcc_star_cover",
+    "DictoHeptahedra.fcc_star_disjoint",
+    "DictoHeptahedra.fcc_star_walls",
+    "DictoHeptahedra.fcc_star_card"
   ],
   "definition_names": [],
   "permitted_axioms": [

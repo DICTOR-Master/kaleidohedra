@@ -40,3 +40,27 @@ every face-centre star.
   has 48 corners, the same 48 states per site as the keyed RD, so the capacity bound of 12 Nov applies). That search is paused by
   DICTO until a hopeful piece or new mathematics; the stars are neither (they sit on the same sites with the same states).
 - Outcome: marked stars are not a new route. Correction to my 3 Dec estimate ("the most direct route yet"): it was overstated.
+
+## Lean (4 Dec, for #126 Version 3, Theorem 10)
+Module `lean/Stars.lean` (library namespace `DictoHeptahedraProof`; in the #126 entry as `DictoHeptahedra/Stars.lean`, local entry
+commit 060f8f7, 63 compared theorems; not public, not submitted). With Claude (Anthropic). Proved, no sorry, standard axioms only:
+- `cornerAt_eq_third`: in any real vector space the corner cut at v (barycentric coordinate at v at least 2/3) is the image of the
+  tetrahedron under the homothety of centre v, ratio 1/3; `tetra_eq_cut_union`: tetrahedron = heptahedron (`cutTet`) and its three
+  cut corners.
+- `volume_cornerAt`: 27 · μ(corner) = μ(tetrahedron) for any Haar measure in dimension 3; `volume_cutTet`: 9 · vol(heptahedron) =
+  8 · vol(tetrahedron) for every tetrahedron of R^3 (standard simplex: corners disjoint, overlaps in the planes m_i = 2/3 of volume
+  zero; then a linear map).
+- The tetrahedral-octahedral vertex star (atom 0, neighbours (±6, ±6, 0), …; corners indexed by coordinate m, signs s, kind o):
+  `fcc_star_cover` (the 48 corners cover |x0| + |x1| + |x2| ≤ 2), `fcc_star_disjoint` (open cones disjoint: a point names its corner
+  by its signs, its largest coordinate and the kind), `fcc_star_walls` (each wall through the atom in exactly two corners; kernel
+  computation in 18 blocks `walls_m*_*_w*`), `fcc_star_card` (48).
+- Negative controls (`lean/negative-controls`, each fails to compile, job hepta126-stars5): cover claimed out to 3; disjointness for
+  closed cones; a corner cut at a half taken for the one-third homothety; walls counted with one corner removed.
+- Build and checks (jobs hepta126-stars5 to stars7, FINAL ok): entry build ok; `#print axioms` of the 8 new compared theorems:
+  propext, Classical.choice, Quot.sound; con-ron alone per decided declaration: the walls theorem as one `decide` took 6.1 GB, so it
+  was split into 18 blocks of 0.40-0.43 GB each; `fcc_star_cover` 0.16 GB, `fcc_star_card` 0.10 GB.
+- Comparator controls added to studies/2026-12-03-heptahedra-goldberg/palomar_gate_controls.txt: `9 *` for `27 *` in
+  `volume_cornerAt`; one corner per wall in `fcc_star_walls`. Gate A on 060f8f7: job hepta126-gateA3 (result recorded in the
+  Goldberg study README).
+Not formalised: part (b) of Theorem 10 for other honeycombs and points (the paper's proof through the triangulation of space), (d)
+(Vacuus fins) and (e) (Voronoi corners); these rest on the proof and on the exact checks above.
