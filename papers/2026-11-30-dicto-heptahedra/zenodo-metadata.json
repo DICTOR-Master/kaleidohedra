@@ -11,10 +11,10 @@
  "language": "eng",
  "license": "cc-by-sa-4.0",
  "access_right": "open",
- "version": "3",
+ "version": "4",
  "publication_date": "2026-12-04",
  "title": "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space. One Piece for Each Solid, from the Platonic to the Archimedean Solids",
- "description": "<p>Cut three corners off any tetrahedron, each a third of the way along its edges, keeping the fourth: the heptahedron that remains fills space. Cut the centre tetrahedra of the Platonic solids this way and each solid's pieces build a body round its centre and grow in shells. The skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one piece per atom (C60, C240, …; C20, C80, …), and the cut corners gather into stars that fill 1/9 of space. Goldberg (1978) noted in general that such half-boxes fill space; DICTO found the pieces independently, from Aristotle's pyramid and Euclid's roofs. Machine-checked in part in Lean 4 with Mathlib.</p><p>Lean sources, scripts and every check: https://github.com/DICTOR-Master/kaleidohedra/tree/48e84416/studies/2026-11-30-heptahedron-spacefiller, https://github.com/DICTOR-Master/kaleidohedra/tree/a3e49fb8/studies/2026-12-03-heptahedra-goldberg and https://github.com/DICTOR-Master/kaleidohedra/tree/a3e49fb8/studies/2026-12-04-star-law (fixed commits).</p><p>Paper #126 of DICTO's series. DICTO: the heptahedron from the Cleo-Icos, the construction, the names, the shells and the carbon-cage skins, and the T and O heptahedra turning, from which the stars came. Proofs, computations, Lean formalisation and drafting with Claude (Anthropic).</p><p>Version 3 adds Proposition 10, the star law and the 1/9 law, and the Lean status of Theorem 8. Version 2 added Theorem 8.</p>",
+ "description": "<p>Cut three corners off any tetrahedron, each a third of the way along its edges, keeping the fourth: the heptahedron that remains fills space. Cut the centre tetrahedra of the Platonic solids this way and each solid's pieces build a body round its centre and grow in shells. The skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one piece per atom (C60, C240, …; C20, C80, …), and the cut corners gather into stars that fill 1/9 of space. Goldberg (1978) noted in general that such half-boxes fill space; DICTO found the pieces independently, from Aristotle's pyramid and Euclid's roofs. Machine-checked in part in Lean 4 with Mathlib.</p><p>Lean sources, scripts and every check: https://github.com/DICTOR-Master/kaleidohedra/tree/48e84416/studies/2026-11-30-heptahedron-spacefiller, https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3/studies/2026-12-03-heptahedra-goldberg and https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3/studies/2026-12-04-star-law (fixed commits).</p><p>Paper #126 of DICTO's series. DICTO: the heptahedron from the Cleo-Icos, the construction, the names, the shells and the carbon-cage skins, and the T and O heptahedra turning, from which the stars came. Proofs, computations, Lean formalisation and drafting with Claude (Anthropic).</p><p>Version 4 corrects the credit in Section 8: the vertex star of the tetrahedral-octahedral honeycomb is the straight star of DICTO's #92 (Main theorem, Lemma 4).</p>",
  "keywords": [
   "DICTO",
   "DICTO Heptahedra",
@@ -71,17 +71,17 @@
    "scheme": "url"
   },
   {
-   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/a3e49fb8ff2b87d0c28117a4e07ff09822b33f16/studies/2026-12-03-heptahedra-goldberg",
+   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3498e1a841846fbe4ec811e89bde3bf9d/studies/2026-12-03-heptahedra-goldberg",
    "relation": "isSupplementedBy",
    "scheme": "url"
   },
   {
-   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/a3e49fb8ff2b87d0c28117a4e07ff09822b33f16/studies/2026-12-04-star-law",
+   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3498e1a841846fbe4ec811e89bde3bf9d/studies/2026-12-04-star-law",
    "relation": "isSupplementedBy",
    "scheme": "url"
   },
   {
-   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/a3e49fb8ff2b87d0c28117a4e07ff09822b33f16/studies/2026-12-02-og-heptahedra",
+   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3498e1a841846fbe4ec811e89bde3bf9d/studies/2026-12-02-og-heptahedra",
    "relation": "isSupplementedBy",
    "scheme": "url"
   },
@@ -107,6 +107,11 @@
   },
   {
    "identifier": "10.5281/zenodo.23968272",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23931608",
    "relation": "references",
    "scheme": "doi"
   },
