@@ -323,3 +323,4 @@ Cost and the Palomar entry:
   63 of 63 within propext, Classical.choice, Quot.sound (four *_surface on propext alone); comparator 623 s (con-ron 1 min 38 s,
   NanoDa 1 min 32 s, Lean kernel 6 min 41 s), "Your solution is okay!"; build + comparator 1138 s = 18 min of 330; cgroup peak
   23.7 GB (32 GB cap). Controls: all five changed Challenge statements rejected (38-39 s each). Gate B not rerun.
+- 4 Dec: #126 Version 3 released (10.5281/zenodo.24822634). Lean entry source set to it (commit f8a5d25, on 44b45a5; statements unchanged). Gate A on f8a5d25 (job hepta126-gateA4; fresh clone, 16 CPUs, 32 GB): build 509 s, comparator 627 s (three kernels accept), 18 min, peak 24.3 GB, 63 of 63 standard axioms, five controls rejected, FINAL ok. Public repository https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean (main = f8a5d25). Not submitted (after #127 clears review). Submission data in PALOMAR-SUBMISSION-SUMMARY.md.
