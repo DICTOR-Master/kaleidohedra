@@ -1,0 +1,93 @@
+# Torus-SAT batch: #93's ten wedge combinations, the TRD pyramid control, and a three-periodic C + T + O (4 December 2026)
+
+DICTO's decision 10 of 3 December, "1 2 and 6 ok go ahead" on 4 December. Gaps: L1 (#92/#93 row: the tilings not face to face,
+#93's 7 + 3 combinations, the TRD centre pyramids) and R15 / L14 (#47's question of a C + T + O filling periodic in three directions)
+of the 21 Nov gap study and of the Concordance gap check of 3 Dec (studies/2026-12-03-concordance-gaps, "One torus-SAT batch").
+Work with Claude (Anthropic).
+
+**Purpose.** Each case ends possible (a tiling, checked exactly), impossible in a stated scope, or open with its blocker. The aim was
+to FIND tilings.
+
+## Method
+Exact torus SAT (one Boolean variable per placement on R^3 / Lambda; Kaplan's method), from studies/2026-11-21-rt-pyramids-sat
+(tsat.py, geom.py copied unchanged). New here (scripts/msat.py): several piece kinds with their own exact volumes, every count vector
+with sum n_l vol_l = vol(Lambda) solved in turn (exact cardinality per kind, guarded by a selector literal), lower bounds per kind,
+extra translation steps (a finer grid than the vertex module), case hooks (kinds.py), and the ring Z[sqrt2] (ring.py) beside Z[phi].
+A SAT model is a periodic tiling (no two interiors meet on the torus, checked exactly; volumes add up, asserted); every SAT model used
+below was checked again by scripts/verify.py (independent integer separating-axis test over all pairs of copies and lattice translates,
+exact volume sum, a shifted copy as negative control, and for R12 the wedge combination at every generic point of every edge).
+UNSAT is a proof that no tiling exists in the stated scope only.
+
+Fault found and fixed in the pilot: pysat's ITotalizer encodes only "at most"; the first pilot used it for "exactly" and could return
+models with too few pieces (caught by the volume check: a C + T + O "SAT" with one piece). Replaced by guarded exact cardinality and an
+assertion on the model volume; all instances below ran after the fix (the pilot models used here were re-verified independently).
+
+## (a) #93, R12: which of the ten combinations of Table 1 occur (gap L1)
+Piece: the centre pyramid R12 of the rhombic dodecahedron (corners (+-2,0,0) and (+-1,+-1,+-1) here; #93's units x 2). Wedges:
+pi/3 at the base (rhombus) edges, pi/2 at the lateral edges to the 4-fold corners, 2pi/3 at the lateral edges to the 3-fold corners.
+Combinations (counts of pi/3, pi/2, 2pi/3): round an edge E600, E320, E040, E401, E121, E202, E003; on a face F300, F020, F101.
+
+SAT scope: class O (the 12 pyramids of one rhombic dodecahedron, translations only), translations in Z^3 (half of #93's unit; finer
+than the vertex module, so pieces may slide), every period lattice of Z^3 with N = 3n/4 <= 24 pieces up to the cube group (729 lattices),
+the combination required at a generic point of an edge of a piece at the origin (all sub-segments between crossing parameters, exact).
+
+| combination | verdict | where (exact, verified) |
+|---|---|---|
+| E600, E040, E202 | occur | periodic tiling, 6 copies, lattice 2Z^3 (#93 units: the unit cube lattice): data/r12/r12_E600_2.0.0_0.2.0_0.0.2.json |
+| E003, E401, F300, F020, F101 | occur | periodic tiling, not face to face, 3 copies, lattice (2,0,0), (1,2,0), (0,1,1): data/r12/r12_F300_2.0.0_1.2.0_0.1.1.json; figure RENDER-r12-F300.png |
+| (also) E202, E600, F020, F101, F300 | occur | periodic tiling, 6 copies, lattice (2,0,0), (0,2,0), (0,1,2): r12_E600_2.0.0_0.2.0_0.1.2.json; RENDER-r12-E600.png |
+| E320, E121 | occur, but not in class O | see below |
+
+**E320 and E121.** (i) Impossible in class O, for every tiling (periodic or not), by edge directions: in class O every pi/2 edge lies
+along a coordinate axis and every pi/3 and 2pi/3 edge along a body diagonal, so no line carries both. The SAT agrees: 1458 instances,
+all UNSAT, already at the hook (no edge point admits the combination). (ii) Both occur in a tiling with pieces of two frames, by hand
+from #93 Proposition 3 and checked exactly (scripts/halfspace_lines.py, log logs/halfspace.log): in a Proposition 3 tiling the plane
+x + y = k meets no tile (0 of 1296 tiles in the box); along it, each side carries z-lines with wedges 90 + 90 and lines along
+(-1, 1, +-1) with 60 + 60 + 60 or 60 + 120 (both occur). Keep the tiles below the plane; above it put the tiles above the plane of a copy
+of the same tiling turned about the plane's normal (by arccos(1/sqrt3), so that its z-line falls on a (-1, 1, 1) line) and translated
+along the plane so the two lines coincide. Two half-space tilings along a common plane make a tiling. At generic points of that line
+the wedges are 60 + 60 + 60 + 90 + 90 (E320) or 60 + 120 + 90 + 90 (E121). So **all ten combinations of #93 Table 1 occur**; eight in
+periodic tilings with all pieces parallel, E320 and E121 only with turned pieces. Open: a tiling periodic in three directions showing
+E320 or E121 (blocker: the turn by arccos(1/sqrt3) makes the two half-spaces' in-plane periods incommensurable in this construction;
+a SAT needs a two-frame module).
+
+The quarter-unit grid run (R12_SCALE=2) was stopped after part of its first level (646 instances, all UNSAT): redundant, since (i)
+covers all class-O tilings.
+
+## (a') TRD centre pyramids (the control of L1; #93 open point 2)
+Pieces: the 12 centre pyramids of the trapezo-rhombic dodecahedron (Voronoi cell of an hcp atom, ideal ratio): 6 rhombus pyramids R
+(congruent to R12) and 6 trapezoid pyramids Z, equal volume. Scope: the 24 orientations of the hexagonal close-packed frame, translations
+in the vertex module (affine integer coordinates (3u, 3v, 4z); overlaps and volume ratios are affine invariants), every sublattice with
+N <= 12 pieces up to the frame group, plus the hcp lattice (N = 24).
+
+| case | verdict | model (verified) |
+|---|---|---|
+| control: hcp lattice, at least one Z | SAT (the TRD tiling) | trdp_control_hcp_3.0.0_0.3.0_0.0.8.json, 24 copies |
+| Z alone (no R) | SAT: **the trapezoid pyramid fills space by itself** | trdp_Z_alone_3.0.0_1.1.0_0.0.4.json, 4 copies; RENDER-trd-Z-alone.png |
+| a Z not in a whole TRD | SAT | trdp_Z_not_whole_3.0.0_2.2.0_1.1.2.json, 4 copies (all Z) |
+Counts: Z alone 53 SAT / 190 UNSAT; Z not whole 98 SAT / 145 UNSAT (data/trdp_summary_N12.json). So the TRD's pyramids, like the
+rhombic dodecahedron's (#93 Theorem C), do not rebuild their solid: the trapezoid pyramids can be arranged without any whole TRD.
+Prior art for the trapezoid pyramid alone: not searched yet (lead).
+
+## (b) #47: C + T + O periodic in three directions (gaps R15, L14)
+Pieces: cube C, regular tetrahedron T, regular octahedron O, edge 1 (x 4 here). Scope (frame F1): the 48 signed permutations, each also
+composed with the 45 degree turn about a coordinate axis (C 4, T 8, O 4 orientations); coordinates in Z[sqrt2]; translations in the
+module M spanned by the vertex differences (rank 6, dense); apex classes of height h^2 <= R2 (distance in Z^6 to the span of Lambda);
+period lattices spanned by three vectors of M of 6D norm^2 <= 24 with det = 64a + 32b sqrt2, a, b >= 1, a + 3b <= 10 (a cubes, b
+octahedra, 2b tetrahedra per period: the counting map of #44 forces n_T = 2 n_O), up to the 48 signed permutations: 1593 lattices;
+R2 = 4, 8, 12, 16. All three kinds required.
+
+RESULT: (filled at the end of job tsb-cto)
+
+## Files
+scripts/: msat.py (multi-kind torus SAT), kinds.py (R12, TRDP, CTO; hooks), ring.py (Z[sqrt2]), run.py (driver), cto_lattices.py,
+verify.py (independent check), halfspace_lines.py, render_tiling.py + render_cleo.py (house renderer, copied), render_all.sh;
+tsat.py, geom.py copied unchanged. data/: one JSON + log per instance (r12/, r122/, trdp/, cto/), summaries, *.verify.json.
+logs/: job logs. figures/: RENDER-*.png. Jobs: tsb-pilot, tsb-verify, tsb-r12, tsb-half, tsb-render, tsb-cto.
+
+## Leads
+- E320 / E121 in a tiling periodic in three directions (two-frame module).
+- Prior art: the trapezoid pyramid of the TRD alone; the 3-copy non-face-to-face R12 tiling.
+- #93 open point 1 (a structure theorem) stays open; this batch answers which local combinations occur.
+
+- 2026-12-04 23:35 attention check: tsb-cto (first run) hung after its forkserver crashed at 22:14 (ConnectionRefusedError); stopped with its 7 orphan workers. tsb-cto2 (from 22:14) carries the CTO batch on.
