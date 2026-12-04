@@ -26,6 +26,7 @@ for (const s of OTHERS_SHELF) {
 }
 for (const s of TOOLS_SHELF) {
   if (s.world) placed.push([`Tools · ${s.id}`, worldOf(s.world).pieces.map((p) => p.action)]);
+  else if (s.action) placed.push([`Tools · ${s.id}`, [s.action]]);
   else if (s.families) placed.push([`Tools · ${s.id}`, s.families.map((id) => [...FAMILIES_1D, ...LATTICE_FAMILIES_2D].find((f) => f.id === id).action)]);
 }
 

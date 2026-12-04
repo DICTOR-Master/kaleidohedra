@@ -59,6 +59,7 @@ import { TRANSITIONAL_IDS } from '../krp-core/src/polyhedra/transitional.js';
 import { POLYHEDRA, KITS13 as KITS13_BASE, KIT13_ADDITION_IDS, mosseriSadocTile, REULEAUX_ADDITION_IDS, HEPTA_ADDITION_IDS, STAR_CORES_SOLID_IDS, KAGEMUSHA_CREST_IDS, STAR_CORES_SHAPE_IDS, NARCISSUS_IDS } from '../krp-core/src/polyhedra/index.js';
 import { HEPTA_KITS } from './hepta-moves.js';
 import { heptaSliderPreviewEdges } from './hepta-slider-geometry.js';
+import { heptaStarsPreviewEdges } from './hepta-stars-geometry.js';
 const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS }; // + the DICTO Heptahedra recipes (DICTO 2026-12-02), listed in their own family
 import { hexoctPreviewEdges } from './hexoct-geometry.js';
 import { mandalaPreviewEdges } from './mandala-geometry.js';
@@ -967,7 +968,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
   // in the app the action belongs to (Polyhedraverse's shapes; DICTO's lattices by the door; worlds Kaleidohedra's).
   const go = (action, app = null, label = null) => {
     lastLabel = label; // the title when the lists don't name it
-    choose('3D', action, app ?? (/^tool:(poly(Shape|Kit):|hexoctKit|heptaSliderWorld)/.test(action) ? 'polyhedraverse' : action.startsWith('tool:pieceType:') ? dictoOpen(action) : 'kaleidohedra'));
+    choose('3D', action, app ?? (/^tool:(poly(Shape|Kit):|hexoctKit|heptaSliderWorld|heptaStarsWorld)/.test(action) ? 'polyhedraverse' : action.startsWith('tool:pieceType:') ? dictoOpen(action) : 'kaleidohedra'));
   };
 
   // ---- DICTO: the dimensions, one open in place ----
@@ -1178,6 +1179,11 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
       const all = s.dim === '1D' ? FAMILIES_1D : LATTICE_FAMILIES_2D;
       const pieces = s.families.map((id) => all.find((f) => f.id === id)).map((f) => ({ label: f.label, action: f.action, app: 'dicto', wdim: s.dim, preview: f.preview }));
       return itemHtml({ key: s.id, label: s.name, pieces, pic: previewSlot(pieces[0].preview) });
+    }
+    if (s.action) {   // a world of its own app (the Heptahedron Slider, the Stars), its card's preview
+      const label = t(s.label, L), preview = { heptaSlider: heptaSliderPreviewEdges, heptaStars: heptaStarsPreviewEdges }[s.id] ?? null;
+      const piece = { label, action: s.action, app: s.app, preview };
+      return itemHtml({ key: s.id, label, sub: t(s.sub, L), pieces: [piece], pic: pictureOf(s.id, piece) });
     }
     if (s.pieces) {   // a shelf family of pages of their own, always a dropdown (DICTO 28 Nov: Scutoid-Frusta bridging solids)
       const label = t(s.label, L);
@@ -1440,16 +1446,23 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
           ${previewSlot(heptaSliderPreviewEdges)}
           <span class="dim-wizard-row-text"><span class="dim-wizard-label">${t('heptaSlider.title', L)}</span><span class="dim-wizard-desc">${t('heptaSlider.desc', L)}</span></span>
         </button>`;
+    // The Stars (DICTO 2026-12-04): the cut corners gathered into one solid star at a vertex; second, after the slider (world-hepta-stars.js).
+    const heptaStarsCard = () => `
+        <button type="button" class="dim-wizard-card-btn dim-wizard-piece dicto-gold" data-hepta-stars>
+          ${previewSlot(heptaStarsPreviewEdges)}
+          <span class="dim-wizard-row-text"><span class="dim-wizard-label">${t('heptaStars.title', L)}</span><span class="dim-wizard-desc">${t('heptaStars.desc', L)}</span></span>
+        </button>`;
     const kits = key === DICTO_POLY.key && !picker ? [['cleo', 'wiz.poly.kitsCleo'], ['sets', 'wiz.poly.kitsSets'], ['stars', 'wiz.poly.kitsStars'], ['13', 'wiz.poly.kits'], ['octet', 'wiz.poly.kitsOctet']].map(([g, title]) => `<div class="poly-section" data-section="kits-${g}"><div class="poly-section-title">${t(title, L)}</div>
           <div class="dim-wizard-grid dicto-block" style="${style}">${kitCards(g)}</div></div>`).join('')
       : key === 'DICTO_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-hepta"><div class="poly-section-title">${t('wiz.poly.kitsHepta', L)}</div>
-          <div class="dim-wizard-grid dicto-block" style="${style}">${heptaSliderCard()}${kitCards('hepta')}</div></div>` : '';
+          <div class="dim-wizard-grid dicto-block" style="${style}">${heptaSliderCard()}${heptaStarsCard()}${kitCards('hepta')}</div></div>` : '';
     bodyEl.innerHTML = `
       ${back(L)}
       <div class="dim-wizard-sub"><b>${polyLabel(key)}</b> · ${t('wiz.poly.shapes', L)}</div>
       ${kits}${blocks}`;
     bodyEl.querySelectorAll('[data-kit]').forEach((el) => el.addEventListener('click', () => choose('3D', `tool:polyKit:${el.dataset.kit}`, 'polyhedraverse')));
     bodyEl.querySelector('[data-hepta-slider]')?.addEventListener('click', () => { lastLabel = t('heptaSlider.title', L); choose('3D', 'tool:heptaSliderWorld', 'polyhedraverse'); });
+    bodyEl.querySelector('[data-hepta-stars]')?.addEventListener('click', () => { lastLabel = t('heptaStars.title', L); choose('3D', 'tool:heptaStarsWorld', 'polyhedraverse'); });
     mountPreviews();
     bodyEl.querySelector('.dim-wizard-back').addEventListener('click', () => { if (picker) { showShapePicker(); return; } openDim = '3D'; showDimensions(`[data-family="${key}"]`); });
     bodyEl.querySelectorAll('[data-action]').forEach((el) => el.addEventListener('click', () => {
