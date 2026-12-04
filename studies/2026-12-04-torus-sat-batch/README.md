@@ -90,4 +90,4 @@ logs/: job logs. figures/: RENDER-*.png. Jobs: tsb-pilot, tsb-verify, tsb-r12, t
 - Prior art: the trapezoid pyramid of the TRD alone; the 3-copy non-face-to-face R12 tiling.
 - #93 open point 1 (a structure theorem) stays open; this batch answers which local combinations occur.
 
-- 2026-12-04 23:35 attention check: tsb-cto (first run) hung after its forkserver crashed at 22:14 (ConnectionRefusedError); stopped with its 7 orphan workers. tsb-cto2 (from 22:14) carries the CTO batch on.
+- 2026-12-04 23:35 attention check: tsb-cto (first run) hung after its pool crashed at 22:14 (ConnectionRefusedError) and was stopped; tsb-cto2 (from 22:14) carries the CTO batch on. In error, the check also killed 7 orphan-looking pool workers that belonged to tsb-r12 (started 22:08), which broke tsb-r12 during stage 2 (grid 1/4, at level N = 6). Stage 1 (grid 1/2, N <= 24) had completed in tsb-r12.log. Stage 2 is rerun in full as tsb-r12b (23:55).
