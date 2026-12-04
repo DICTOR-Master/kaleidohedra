@@ -38,7 +38,7 @@ project:
     coordinates, chamfer and leapfrog (kernel-checked certificates). For the
     octahedron and cube builds: the octahedron body is the truncated
     octahedron (8 half cubes), and the bodies' networks are the graphs of the
-    cube and of the truncated octahedron. For Theorem 10 (the star law): the
+    cube and of the truncated octahedron. For Proposition 10 (the star law): the
     corner cut at v is the image of the tetrahedron under the homothety of
     centre v and ratio 1/3, with 1/27 of its volume (any Haar measure in
     dimension 3); a tetrahedron is its heptahedron and its three cut corners,
@@ -72,7 +72,7 @@ sources:
       (Proposition 9), the geometry of solids other than the icosahedron,
       dodecahedron, octahedron and cube builds, the identification with
       Goldberg polyhedra for skins d >= 4 and the lattice refinement of
-      Theorem 8 are not. Theorem 10: parts (a) and (c) and the close-packed
+      Theorem 8 are not. Proposition 10: parts (a) and (c) and the close-packed
       vertex star of part (b) are formalised; the general part (b), (d) and
       (e) are not.
     license: "CC-BY-SA-4.0"
@@ -186,7 +186,7 @@ status:
     proved in the library modules Builds2, GPNet, ClassData, ClassIsoData,
     ClassBuilds but not compared), and Steinitz's theorem (cited); that chamfer and
     leapfrog are GC(2,0) and GC(1,1) (cited).
-    Theorem 10, formalised: cornerAt_eq_third, tetra_eq_cut_union,
+    Proposition 10, formalised: cornerAt_eq_third, tetra_eq_cut_union,
     volume_cornerAt, volume_cutTet, fcc_star_cover, fcc_star_disjoint,
     fcc_star_walls, fcc_star_card. Not formalised: part (b) for other
     honeycombs and points, (d) and (e).
@@ -263,7 +263,7 @@ review:
     one corner direction reversed fails the certificate check, a C240
     certificate composed with a transposition fails the isomorphism check, and
     the global statement with all contacts of positive area does not follow;
-    for Theorem 10 the star cover claimed out to 3, disjointness of the closed
+    for Proposition 10 the star cover claimed out to 3, disjointness of the closed
     cones, a corner cut at a half and the wall count with one corner removed
     fail; changed Challenge statements are rejected by the comparator. The paper #126 had an
     adversarial AI review; it has not had human peer review.
@@ -316,12 +316,12 @@ alignment:
       module: "Challenge"
       status: "proved"
       note: "With dod_skin0_C60, ico_skin0_C20, ico_skin1_C80; skins 2 and 3 in ico_skin2_C180, ico_skin3_C320, dod_skin2_C540, dod_skin3_C960."
-    - source: "#126 Theorem 10 (a), (c): the corner is the one-third homothety; 1/27 and 8/9 of the volume"
+    - source: "#126 Proposition 10 (a), (c): the corner is the one-third homothety; 1/27 and 8/9 of the volume"
       lean: "DictoHeptahedra.volume_cutTet"
       module: "Challenge"
       status: "proved"
       note: "With cornerAt_eq_third, tetra_eq_cut_union, volume_cornerAt."
-    - source: "#126 Theorem 10 (b), the tetrahedral-octahedral vertex star"
+    - source: "#126 Proposition 10 (b), the tetrahedral-octahedral vertex star"
       lean: "DictoHeptahedra.fcc_star_walls"
       module: "Challenge"
       status: "proved"

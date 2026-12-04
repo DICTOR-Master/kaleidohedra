@@ -5,7 +5,7 @@ public import DictoHeptahedra.Corollary
 
 @[expose] public section
 /-!
-# The star law (Theorem 10 of #126)
+# The star law (Proposition 10 of #126)
 
 Cut a tetrahedron at one corner `v` by the plane parallel to the opposite face, a third of the way along the edges from `v`:
 the corner cut off is the image of the tetrahedron under the homothety of centre `v` and ratio `1/3` (`cornerAt_eq_third`),
@@ -17,8 +17,8 @@ The star of the close-packed (tetrahedral-octahedral) honeycomb at an atom: the 
 pyramids that have the atom as a corner (24 from tetrahedra, 24 from octahedra) each lose their corner at the atom. Each is the
 tetrahedron (atom, cell centre `Zc`, two neighbouring atoms `Bc`, `Cc`), indexed by `(m, s, o)`: `m` the coordinate along which
 the corner reaches furthest, `s` the signs, `o = true` for an octahedron. The 48 corners cover a neighbourhood of the atom
-(`fcc_star_cover`), their open cones from the atom are disjoint (`fcc_star_disjoint`), and each of their 144 inner walls through
-the atom is a wall of exactly two corners (`fcc_star_walls`): they make one solid star.
+(`fcc_star_cover`), their open cones from the atom are disjoint (`fcc_star_disjoint`), and each of the 144 faces through the
+atom (three per corner) is a face of exactly two corners (`fcc_star_walls`), making 72 walls: they make one solid star.
 
 With Claude (Anthropic).
 -/

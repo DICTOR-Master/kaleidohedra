@@ -1077,7 +1077,7 @@ theorem dod_skin3_C960 (lam : ℕ → ℝ) (hlam : ∀ v, 0 < lam v) :
     Nonempty (bondGraph (stepsOf dodDirs dodTri 60 lam) 3 ≃g gpC960) := by
   exact DictoHeptahedraProof.dod_skin3_C960 lam hlam
 
-/-! ## Theorem 10: the star law
+/-! ## Proposition 10: the star law
 
 The corner cut at `v` (a third of the way along the edges from `v`) is the one-third homothety, centre `v`, of the
 tetrahedron; it has `1/27` of the volume, and the heptahedron keeps `8/9`. At an atom of the close-packed
@@ -1099,22 +1099,22 @@ def cornerAt (v P₁ P₂ P₃ : V) : Set V :=
 /-- The homothety of centre `v` and ratio `1/3`. -/
 noncomputable def third (v x : V) : V := v + (1 / 3 : ℝ) • (x - v)
 
-/-- **Theorem 10.** The cut corner is the one-third homothety, centre the corner, of the tetrahedron. -/
+/-- **Proposition 10.** The cut corner is the one-third homothety, centre the corner, of the tetrahedron. -/
 theorem cornerAt_eq_third (v P₁ P₂ P₃ : V) : cornerAt v P₁ P₂ P₃ = third v '' tetra v P₁ P₂ P₃ := by
   exact DictoHeptahedraProof.cornerAt_eq_third v P₁ P₂ P₃
 
-/-- **Theorem 10.** A tetrahedron is its heptahedron (kept corner `O`) and the corners cut at `X₁, X₂, X₃`. -/
+/-- **Proposition 10.** A tetrahedron is its heptahedron (kept corner `O`) and the corners cut at `X₁, X₂, X₃`. -/
 theorem tetra_eq_cut_union (O X₁ X₂ X₃ : V) :
     tetra O X₁ X₂ X₃ = cutTet O X₁ X₂ X₃ ∪ cornerAt X₁ O X₂ X₃ ∪ cornerAt X₂ O X₁ X₃ ∪ cornerAt X₃ O X₁ X₂ := by
   exact DictoHeptahedraProof.tetra_eq_cut_union O X₁ X₂ X₃
 
-/-- **Theorem 10.** The cut corner has `1/27` of the volume of its tetrahedron (any Haar measure in dimension 3). -/
+/-- **Proposition 10.** The cut corner has `1/27` of the volume of its tetrahedron (any Haar measure in dimension 3). -/
 theorem volume_cornerAt {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [MeasurableSpace E] [BorelSpace E]
     [FiniteDimensional ℝ E] (μ : Measure E) [μ.IsAddHaarMeasure] (h3 : Module.finrank ℝ E = 3) (v P₁ P₂ P₃ : E) :
     27 * μ (cornerAt v P₁ P₂ P₃) = μ (tetra v P₁ P₂ P₃) := by
   exact DictoHeptahedraProof.volume_cornerAt μ h3 v P₁ P₂ P₃
 
-/-- **Theorem 10 (the 1/9 law).** The heptahedron has exactly `8/9` of the volume of its tetrahedron (any tetrahedron of
+/-- **Proposition 10 (the 1/9 law).** The heptahedron has exactly `8/9` of the volume of its tetrahedron (any tetrahedron of
 `ℝ³`, Lebesgue measure). -/
 theorem volume_cutTet (O X₁ X₂ X₃ : Fin 3 → ℝ) :
     9 * volume (cutTet O X₁ X₂ X₃) = 8 * volume (tetra O X₁ X₂ X₃) := by
@@ -1150,22 +1150,22 @@ def starCone (i : SIdx) : Set (Fin 3 → ℝ) :=
 /-- The three outer points of a corner's tetrahedron. -/
 def starPt (i : SIdx) : Fin 3 → Fin 3 → ℤ := ![ZcZ i, BcZ i, CcZ i]
 
-/-- **Theorem 10, close-packed star.** The 48 corners at an atom cover a neighbourhood of it. -/
+/-- **Proposition 10, close-packed star.** The 48 corners at an atom cover a neighbourhood of it. -/
 theorem fcc_star_cover (x : Fin 3 → ℝ) (hx : |x 0| + |x 1| + |x 2| ≤ 2) : ∃ i : SIdx, x ∈ starCorner i := by
   exact DictoHeptahedraProof.fcc_star_cover x hx
 
-/-- **Theorem 10, close-packed star.** The open cones of the 48 corners are disjoint. -/
+/-- **Proposition 10, close-packed star.** The open cones of the 48 corners are disjoint. -/
 theorem fcc_star_disjoint (i j : SIdx) (x : Fin 3 → ℝ) (hi : x ∈ starCone i) (hj : x ∈ starCone j) : i = j := by
   exact DictoHeptahedraProof.fcc_star_disjoint i j x hi hj
 
-/-- **Theorem 10, close-packed star.** Each inner wall (through the atom and two outer points of a corner) belongs to
+/-- **Proposition 10, close-packed star.** Each inner wall (through the atom and two outer points of a corner) belongs to
 exactly two corners. -/
 theorem fcc_star_walls : ∀ i : SIdx, ∀ w : Fin 3,
     (Finset.univ.filter (fun j : SIdx => ∃ p q : Fin 3, p ≠ q ∧ starPt j p = starPt i (w + 1) ∧
       starPt j q = starPt i (w + 2))).card = 2 := by
   exact DictoHeptahedraProof.fcc_star_walls
 
-/-- **Theorem 10, close-packed star.** There are 48 corners. -/
+/-- **Proposition 10, close-packed star.** There are 48 corners. -/
 theorem fcc_star_card : Fintype.card SIdx = 48 := by
   exact DictoHeptahedraProof.fcc_star_card
 

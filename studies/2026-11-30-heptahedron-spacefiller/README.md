@@ -422,3 +422,5 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   (either handedness) none is even convex, so no tiling by translates of a convex pair. Whether it tiles with several orientations:
   open (Dehn invariant zero, so not excluded). It is a thin wedge-like solid.
 - 1 Dec: Palomar (DICTO's paste): Challenge renderability check passed; automated review did not complete on the first try and will be retried by Palomar (their side; no action).
+
+4 Dec: FIGURE 15 OF #126 VERSION 3 (DICTO "8-10 ok", decision 10): scripts/render_penrose.py sets the title line in the largest size up to 34 that fits the card (32; it was cut at the right edge); the same 243 pieces and colours, re-rendered from the saved pieces of penrose_hepta.py; figures/penrose-heptahedra.png replaced. With Claude (Anthropic).

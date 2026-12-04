@@ -1,6 +1,7 @@
 # Render of the heptahedra of a 3D Penrose patch (30 Nov 2026; with Claude (Anthropic)); pieces from penrose_hepta.py (checked:
 # no overlaps, ball covered). Gold = halves of prolate rhombohedra, slate = halves of oblate; (a) a ball of radius 5,
-# (b) the same ball with the pieces pulled apart from the centre.
+# (b) the same ball with the pieces pulled apart from the centre. 4 Dec 2026 (#126 Version 3, DICTO 4 Dec "8-10 ok", decision 10):
+# the title line is set in the largest size up to 34 that fits the card (it was cut at the right edge); pieces and colours unchanged.
 import sys, numpy as np
 OUT, LOGO = sys.argv[1], sys.argv[2]
 src = open(__file__.replace('render_penrose.py', 'render_cleo.py')).read(); src = src[:src.index('fcc = ')]
@@ -19,6 +20,10 @@ fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 
 for k, (im, t1, t2) in enumerate(((pa, f'(a) {len(sel)} heptahedra of a 3D Penrose tiling', 'blue: Cleo-Icos heptahedra (prolate halves) · slate: oblate halves'),
                                    (pb, '(b) pulled apart', 'each rhombohedron = two congruent heptahedra'))):
     canvas.paste(im, (k * W1, 60)); d.text((k * W1 + 40, 1070), t1, fill=(30, 30, 30), font=fb); d.text((k * W1 + 40, 1115), t2, fill=(90, 90, 90), font=fr)
-d.text((40, 12), 'Heptahedra in a non-periodic tiling (3D Penrose patch, each rhombohedron cut at its three-fold corner)', fill=(30, 30, 30), font=fb)
+TITLE = 'Heptahedra in a non-periodic tiling (3D Penrose patch, each rhombohedron cut at its three-fold corner)'
+ft = 34
+while d.textlength(TITLE, font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', ft)) > W - 80: ft -= 1
+d.text((40, 12), TITLE, fill=(30, 30, 30), font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', ft))
+print('title size', ft, 'width', d.textlength(TITLE, font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', ft)), 'of', W - 80)
 lg = Image.open(LOGO).convert('RGBA'); lg.thumbnail((150, 60)); canvas.paste(lg, (W - lg.width - 30, Hh - lg.height - 20), lg)
 canvas.save(OUT); print(len(sel), "FINAL ok" if len(sel) > 50 else "FINAL FAIL")

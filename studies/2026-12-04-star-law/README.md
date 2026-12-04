@@ -73,3 +73,10 @@ Figure 16): the vertex stars of the tetrahedral-octahedral (24 + 24 corners, red
 (24, slate) honeycombs, whole and pulled apart, cells of equal edge. Prior-art search for Theorem 10: prior-art.md (sources checked,
 verdict). Referee note (Fable, 4 Dec): the Lean doc's "144 inner walls" are 144 corner faces through the atom = 72 walls (each in two
 corners); to be corrected at the next entry commit. With Claude (Anthropic).
+
+## Proposition 10 (4 Dec, DICTO "8-10 ok", decision 8)
+The star law is now Proposition 10 of #126 (each part elementary, as the known/new paragraph says). Entry commit 44b45a5 (local,
+not public, not submitted): "Theorem 10" made "Proposition 10" in README, formalization.yaml and the Challenge, Solution and Stars
+doc comments, and the Stars module doc now says 144 faces through the atom, three per corner, making 72 walls (the referee note
+above, closed); statements unchanged; lake build of Stars, Challenge and Solution ok. Mirrors: lean/Stars.lean here, and
+study 2026-12-03-heptahedra-goldberg/lean; lean/entry_docs.py updated to match. With Claude (Anthropic).
