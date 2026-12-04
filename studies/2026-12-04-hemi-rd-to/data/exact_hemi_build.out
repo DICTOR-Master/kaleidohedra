@@ -1,0 +1,38 @@
+PASS RD(0): 14 corners, 12 rhombi, volume 2
+PASS P positive control: cube + 6 cube pyramids = RD exactly (disjoint, inside, 1 + 6/6 = 2); 24 triangles = 12 rhombi
+PASS B app RD-Hemi = RD cut through its centre by the plane perpendicular to the face normal (0,1,1)
+PASS B cut hexagon sides^2 ['3/4', '1', '3/4', '3/4', '1', '3/4'] (long sides opposite)
+   hemi faces: [3, 3, 4, 4, 4, 4, 4, 6] (1 hexagon, 5 rhombi, 2 triangles)
+PASS B input snaps (positions to tenths, rotations to signed permutations): largest change 5.0e-16 < 1e-9
+PASS C n1 + n6 (glued hexagon to hexagon) = a whole RD, centre ('0', '1/5', '1/5')
+PASS C the other 12 halves are the near halves of the 12 face-neighbour RDs, one on each rhombus
+PASS C each of the 12 is glued by its whole rhombus (the face opposite its cut hexagon) onto a rhombus of the central RD
+   connection n1-n2: rhombus to rhombus
+   connection n1-n3: rhombus to rhombus
+   connection n1-n4: rhombus to rhombus
+   connection n1-n5: rhombus to rhombus
+   connection n1-n6: hexagon to hexagon
+   connection n1-n7: rhombus to rhombus
+   connection n6-n8: rhombus to rhombus
+   connection n6-n9: rhombus to rhombus
+   connection n8-n10: rhombus to rhombus
+   connection n6-n11: rhombus to rhombus
+   connection n6-n12: rhombus to rhombus
+   connection n5-n13: rhombus to rhombus
+   connection n6-n14: rhombus to rhombus
+PASS D 14 pieces, 91 pairs, overlapping pairs 0
+PASS E Z: 32 corners, faces [4, 4, 4, 4, 4, 4, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], volume 15 (zonotope formula 15)
+PASS E hull of the 14 halves = Z exactly (same facets, same corners)
+PASS E 6 squares side 1; 12 hexagons sides^2 (1, 3/4, 3/4, 1, 3/4, 3/4), long sides opposite; each hull hexagon is the cut face of one half; every long side is a side of a square: hexagon corner cos^2 (obtuse) [('1/3', True), ('1/9', True)]: 1/9 -> 109.47 deg, 1/3 -> 125.26 deg
+PASS E2 Z = the rhombic dodecahedron of twice the size (4-valent corners at distance 2) with its six 4-valent corners cut off at distance 3/2; each cut-off corner is a cube pyramid (base 1, height 1/2): 15 + 6/6 = 16
+PASS F hull minus build = 6 cube pyramids exactly (14 + 6/6 = 15 = vol Z, all disjoint); the 24 pyramid walls are the 24 triangle faces of the 12 halves
+   so the outer surface of the build: 12 hexagons (cut faces) + 24 triangles (6 square-pyramid dents, apex at the 4-valent corners of the central RD)
+PASS G on one rhombus: 5 face-to-face placements (halves of the neighbour RD holding the rhombus whole), all inside that RD; only the near half stays inside Z (the 4 side placements each have a corner outside Z)
+PASS G the 12 face-neighbour RDs and RD(0) are pairwise interior-disjoint (so all 5^12 choices are overlap-free)
+PASS H Z has 48 edges, dihedral angles [120, 135] only; 225 = sums of 120/135/180: []; faces round the x axis: 8: so Z does not tile space by congruent copies (any motions); not a parallelohedron (belt 8, Venkov needs 4 or 6)
+PASS I Z + L and cubes (2,0,0) + L: 487 pairs within reach all separated, density (15 + 1)/16 = 1: a tiling
+PASS I regrouping: the cube at (2,0,0) + the 6 dent pyramids round it (from the six Z at (2,0,0) - 2 e_i, all in L) = the whole RD at (2,0,0); the halves across a hull hexagon (Z and Z + 2m) make the whole RD at m: the tiling is Kepler's RD tiling, regrouped
+PASS J the dent (base 1, height 1/2) is a cube pyramid, not half a regular octahedron (height^2 1/2 vs 1/4)
+PASS N negative controls: a half pushed 1/10 inward overlaps; one half dropped breaks the volume count; side placements leave Z
+21 checks, 0 failed
+FINAL ok
