@@ -43,3 +43,63 @@ test('the three fills are whole cells', () => {
   close(sum(golden), cells.reduce((s, c) => s + cellVol(c), 0), 'the pieces fill the 8 rhombohedra', 1e-6);
   for (const c of cells) close(cellVol(c), 6 * pieceVolume(C[0]), 'rhombohedron = 6 Cleo-Icos', 1e-6);
 });
+
+// The Cut slider (DICTO 2026-12-04): the face pyramids split into three-sided pyramids (cube 4 each, dodecahedron 5 each; the others
+// already three-sided), then each three-sided pyramid's three outer corners are cut a third of the way along the edges: the kept piece
+// is paper #126's DICTO Heptahedron (O and (2/3)Xi + (1/3)Xj), each cut corner 1/27 of its three-sided pyramid.
+import { cutPieces, cutTetrahedra, cutStage, cutDepth } from '../../src/app/aristotle-geometry.js';
+import { heptaPiece, heptaTetrahedra } from '../../src/krp-core/src/polyhedra/hepta.js';
+
+const SLIM = { dodecahedron: 60, icosahedron: 20, cube: 24, tetrahedron: 4, octahedron: 8 };
+const LETTER = { dodecahedron: 'D', icosahedron: 'I', cube: 'C', tetrahedron: 'T', octahedron: 'O' };
+const tetVol = (T) => { const [a, b, c] = [1, 2, 3].map((i) => T[i].map((x, k) => x - T[0][k]));
+  return Math.abs(a[0] * (b[1] * c[2] - b[2] * c[1]) - a[1] * (b[0] * c[2] - b[2] * c[0]) + a[2] * (b[0] * c[1] - b[1] * c[0])) / 6; };
+
+test('Cut: the stages and the depth (exactly a third at the end)', () => {
+  assert.equal(cutStage(0), 0); assert.equal(cutStage(0.25), 1); assert.equal(cutStage(0.5), 1); assert.equal(cutStage(0.75), 2); assert.equal(cutStage(1), 2);
+  assert.equal(cutDepth(0.5), 0); assert.equal(cutDepth(1), 1 / 3); close(cutDepth(0.75), 1 / 6, 'half way through the cut');
+});
+
+test('Cut: piece counts per solid at each stage', () => {
+  for (const k of SOLID_KEYS) {
+    assert.equal(cutPieces(k, 0).length, FACES[k], `${k} at 0: its face pyramids`);
+    assert.equal(cutPieces(k, 0.5).length, SLIM[k], `${k} split`);
+    assert.equal(cutPieces(k, 0.5).length / FACES[k], { dodecahedron: 5, cube: 4 }[k] ?? 1, `${k}: pieces per face pyramid`);
+    const full = cutPieces(k, 1);
+    assert.equal(full.filter((p) => p.role === 'kept').length, SLIM[k], `${k} kept`);
+    assert.equal(full.filter((p) => p.role === 'corner').length, 3 * SLIM[k], `${k} corners`);
+    assert.equal(SLIM[k], heptaTetrahedra(LETTER[k]).length, `${k}: as many as #126 (D 60, I 20, C 24, T 4, O 8)`);
+  }
+});
+
+test('Cut: the three-sided pyramids fill each solid; no split for T, I, O', () => {
+  for (const k of SOLID_KEYS) {
+    close(sum(cutPieces(k, 0.5)), VOLUME[k], `${k} volume`, 1e-9);
+    const split = cutPieces(k, 0.5).some((p) => Math.hypot(...p.split) > 0);
+    assert.equal(split, ['dodecahedron', 'cube'].includes(k), `${k} splits`);
+  }
+});
+
+test('Cut: at full cut the kept piece is exactly #126\'s, 8/9 of its tetrahedron; each corner 1/27', () => {
+  for (const k of SOLID_KEYS) {
+    const full = cutPieces(k, 1), Ts = cutTetrahedra(k);
+    const kept = full.filter((p) => p.role === 'kept'), corners = full.filter((p) => p.role === 'corner');
+    kept.forEach((p, n) => {
+      const T = Ts[n].T, want = [T[0]];
+      for (let i = 1; i <= 3; i++) for (let j = 0; j <= 3; j++) if (j !== i) want.push(T[i].map((x, c) => (2 / 3) * x + (1 / 3) * T[j][c]));
+      assert.equal(p.vertices.length, 10, `${k}: 10 corners`);
+      p.vertices.forEach((v, i) => v.forEach((x, c) => close(x, want[i][c], `${k} vertex ${i}`, 1e-12)));
+      assert.deepEqual(p.vertices, heptaPiece(T).vertices, `${k}: krp-core's #126 piece`);
+      assert.equal(p.faces.length, 7, `${k}: a heptahedron`);
+      assert.deepEqual(p.faces.map((f) => f.length).sort(), [3, 3, 3, 5, 5, 5, 6], `${k}: 3 triangles, 3 pentagons, 1 hexagon`);
+      assert.ok(Math.hypot(...T[0]) < 1e-12, `${k}: its centre corner is the solid's centre`);
+      close(pieceVolume(p), (8 / 9) * tetVol(T), `${k} kept = 8/9`, 1e-12);
+    });
+    corners.forEach((p, n) => close(pieceVolume(p), tetVol(Ts[n / 3 | 0].T) / 27, `${k} corner = 1/27`, 1e-12));
+    close(sum(full), VOLUME[k], `${k}: kept + corners = the solid`, 1e-9);
+    // congruent to #126's piece of this solid (same edge lengths up to the scale: the app's solid has edge 1, #126's edge 3)
+    const edges = (V) => V.flatMap((a, i) => V.slice(i + 1).map((b) => Math.hypot(...a.map((x, c) => x - b[c])))).sort((a, b) => a - b);
+    const mine = edges(kept[0].vertices), ref = edges(heptaPiece(heptaTetrahedra(LETTER[k])[0]).vertices), r = ref[ref.length - 1] / mine[mine.length - 1];
+    mine.forEach((e, i) => close(e * r, ref[i], `${k}: same shape as #126's`, 1e-9));
+  }
+});

@@ -4,7 +4,8 @@
 // (paper #126) and the Hull view shows its build; in the narrow band between two zones the piece morphs alone (no hull: the five
 // builds have different numbers of pieces). Slider 2, Expand: the build filled to depth d = 0..3 (#126, Theorem 7), the newest skin a
 // lighter shade. Views: Hull, One piece, Fills space (the piece and its point reflection in 2 × 2 × 2 parallelepipeds). Reached from
-// Polyhedraverse's DICTO Heptahedra family (dimension-wizard.js) and by ?open=heptaslider[:<d|i|c|t|o>][:<hull|piece|tiling>][:<0-3>].
+// Polyhedraverse's DICTO Heptahedra family (dimension-wizard.js), Aristotle's Pyramid's Cut link (fully cut; it links back) and by
+// ?open=heptaslider[:<d|i|c|t|o>][:<hull|piece|tiling>][:<0-3>].
 // Geometry: hepta-slider-geometry.js. Colours: each solid's element colour in its zone; in a band one neutral grey. Expand goes to
 // depth 3, except D on a small screen (the shorter side under 600 CSS px, a phone): depth 2.
 import { createLayeredWorld, ROLE } from './world-chains.js';
@@ -71,8 +72,11 @@ export const HEPTA_SLIDER_VIEWS = {
     },
   },
 };
-export function createHeptaSliderWorld({ scene, fitView }) {
-  return createLayeredWorld({ scene, fitView, name: 'heptaSlider', data: HEPTA_SLIDER_VIEWS, kinds: ['hepta'], prefix: 'heptaSlider',
+// Back to where the pieces come from (DICTO 2026-12-04): Aristotle's Pyramid (Kaleidohedra) with its face pyramids fully cut, whose
+// Cut link opens this world (each shape lives in one place, the others link).
+export const HEPTA_SLIDER_LINKS = { hepta: [['', 'tool:aristotleWorld:cut', 'heptaSlider.link.aristotle']] };
+export function createHeptaSliderWorld({ scene, fitView, openAction = () => {} }) {
+  return createLayeredWorld({ scene, fitView, name: 'heptaSlider', data: HEPTA_SLIDER_VIEWS, kinds: ['hepta'], prefix: 'heptaSlider', links: HEPTA_SLIDER_LINKS, openAction,
     // Crystal: the block's other halves turn see-through, so each piece shows inside its parallelepiped
     glassRoles: { hepta: { has: (r) => /^hepta.*B$/.test(r) } },
     defaultParts: { hepta: 'hull' }, hideRows: ['shells'], rowWords: { size: 'heptaSlider.expand' }, foldNote: true, startApart: 0, exactFit: true, stageLabel });

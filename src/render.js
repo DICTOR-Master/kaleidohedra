@@ -6598,7 +6598,7 @@ async function init() {
   hexoctWorld = createHexoctWorld({ scene: realScene, fitView: fitCameraTo });
   starCoresWorld = createStarCoresWorld({ scene: realScene, fitView: fitCameraTo });
   mandalaWorld = createMandalaWorld({ scene: realScene, fitView: fitCameraTo });
-  heptaSliderWorld = createHeptaSliderWorld({ scene: realScene, fitView: fitCameraTo });
+  heptaSliderWorld = createHeptaSliderWorld({ scene: realScene, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null) });
   heptaStarsWorld = createHeptaStarsWorld({ scene: realScene, fitView: fitCameraTo });
   hexoctKitWorld = createHexoctKitWorld({
     scene: realScene,
@@ -6613,7 +6613,9 @@ async function init() {
   whiteQueenWorld = createWhiteQueenWorld({ scene: realScene, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null) });
   bloomWorld = createBloomWorld({ scene: realScene, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null) });
   stackingsWorld = createStackingsWorld({ scene: realScene, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null) });
-  aristotleWorld = createAristotleWorld({ scene: realScene, showHudPrompt, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null), openVacuus: (id) => openVacuusLens?.(id) });
+  aristotleWorld = createAristotleWorld({ scene: realScene, showHudPrompt, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: null }, null), openVacuus: (id) => openVacuusLens?.(id),
+    // Cut's link at full cut: the Heptahedron Slider (Polyhedraverse) in the solid's zone
+    openHeptaSlider: (action) => openFromAlmanac?.({ action, app: 'polyhedraverse' }, t('heptaSlider.title', getSettings().language)) });
   reuleauxWorld = createReuleauxWorld({
     scene: realScene,
     showHudPrompt,
