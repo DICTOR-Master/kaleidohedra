@@ -268,3 +268,48 @@ holds for these terms (shells n <= 6, closed walks n <= 10); longer terms rest o
 
 ## Correction (2 Dec 2026)
 The piece of this study is the regular heptahedron (regular tetrahedron, kept corner a vertex: edges at 60 degrees; Conway-Torquato), NOT the DICTO Heptahedron T of #126 (cut from the tetrahedron centre: edges at 109.47 degrees). Earlier text called it "T heptahedra"; corrected here, in the scripts comments and in #127. Found by the sound study (the T pair is the 109.47-degree rhombohedron).
+
+## Palomar admissibility: checklist and work (4 Dec 2026, DICTO: "work on making the other two heptahedra papers admissible")
+Read: PalomarPolicy (CONTRIBUTING sections 3-7, rubric.json, prompts 00-06, materiality.md), PalomarSubmission (SECURITY.md,
+execution-profiles.json, toolchains.json, submission_contract.py), and the registered Loop Equality entry (formalization.yaml,
+README, comparator.json, CI at 54ff4d2), whose automated review found no problems.
+Checklist, mechanical: (M1) clean `lake build` + `scripts/verify-comparator.sh` (Lean kernel, NanoDa, con-ron) inside 330 min on
+the 16-CPU / 32 GB runner (memory pressure threshold 95%); con-ron runs 16 workers, peak about 16 x largest declaration + 4-5 GB.
+(M2) toolchain v4.35.0-rc2 or later; Challenge imports Mathlib only; module headers; files under 10,000 lines; no symlinks.
+(M3) formalization.yaml passes Palomar's own parser (submission_contract.load_formalization_metadata) and the template validator
+(v0.4, Apache-2.0, description <= 10,000 characters, no TEMPLATE values); humans only in authors/maintainers.
+(M4) only propext, Classical.choice, Quot.sound; no sorry outside Challenge, no native_decide; README links
+https://submit.palomar-registry.org/; LICENSE Apache-2.0.
+Checklist, editorial: (E1) every compared theorem explained in plain words and matched to the paper's numbered results
+(correspondence table); (E2) definitions explained (pieces, motions, contacts, counts), hypotheses stated (axesOK);
+(E3) scope exact, what is not formalised listed; (E4) provenance: sources with relationships, Goldberg/Conway-Torquato/
+Gabbrielli-Jiao-Torquato credited, AI involvement in automation, "with Claude (Anthropic)"; no novelty beyond the sources
+checked; (E5) research interest stated affirmatively with an identified audience (notability below the floor = rejection);
+(E6) a proof account that matches the Lean proof, computational parts named; (E7) classification codes plausible.
+Work on #127 (entry repo initialised as git, local only, commit eac4cc0): README now has the known/new paragraph (Goldberg 1977,
+1978 type 7-XVII; Conway-Torquato; Gabbrielli-Jiao-Torquato), exact scope (one-sided and two-sided words; axesOK; not
+formalised: Proposition 3 areas and the 1/7, 6/7 shares, Section 6 sequences beyond the terms of Proposition 4, Theorem 5, the
+computer checks), "Why it is of interest" (one shape for every stacking; the pieces' counts depend on the four nearest planes
+while diamond's atoms see the same walks and loops in every stacking, #102 and the registered loop-equality-lean entry;
+audience), sources checked, files, build and controls, authorship. formalization.yaml: description, sources (Goldberg 1977 and
+1978, #102 v6, Jagodzinski), related_formalizations (loop-equality-lean at 2a70b4e, relationship other), MSC 52C23 and 05C30
+added, scope and alignment for Proposition 4 (b), (c). Challenge.lean: module doc credits Goldberg (docstring only). CI
+workflow as the registered entry's (build, comparator, docs with swap; 360/180 min). Gates: palomar_gate.sh (A: 16 CPUs,
+32 GB; B: 4 CPUs, 16 GB), controls palomar_gate_controls.txt.
+- Gate A (job hepta127-gateA FINAL ok; commit eac4cc0f28f2f88112932716c7b326f089e7b8da, fresh clone, CPUs 0-15, 32 GB cgroup):
+  metadata ok (Palomar parser), README link ok, sources ok, no native_decide; clean build 572 s (largest process 14.6 GB,
+  peak 15.3 GB); axioms 42 of 42 standard; comparator 363 s (con-ron 1 min 53 s, NanoDa 1 min 5 s, Lean kernel 2 min 12 s),
+  "Your solution is okay!"; build + comparator 934 s = 15 min of the 330-min allowance; cgroup peak 21.7 GB (32 GB cap).
+  Controls rejected by the comparator: four bonds -> five (four_bonds), 286 -> 288 (prop4_b), h and c swapped across a plane
+  (letters_across2).
+- Gate B (job hepta127-gateB, same commit, CPUs 16-19, 16 GB cgroup): build 727 s (largest process 14.6 GB), axioms 42 of 42;
+  then con-ron was killed by the OOM killer inside the 16 GB cage (anon 15.2 GB, about 2 minutes after it started). So con-ron
+  needs more than 15 GB on this export even with 4 CPUs; gate A (16 CPUs) peaked at 21.7 GB. Next: hepta127-conron measures
+  con-ron on the whole export at --jobs=1 and --jobs=4 (30 GB cage) to see whether the memory is a base cost.
+- hepta127-conron (FINAL ok): con-ron alone on the whole compared export (604 MB) accepts 17037 declarations with max RSS
+  18.9 GB at --jobs=1 (4 min 45 s) and 18.9 GB at --jobs=4 (2 min 37 s). The memory is a base cost of the export, not of
+  parallel workers: 16 GB (gate B's cap) is below it, 32 GB (Palomar's runner) leaves about 13 GB, as gate A's 21.7 GB peak
+  shows. Gate B is therefore repeated at 4 CPUs with a 32 GB cap (timing on few CPUs), not at 16 GB.
+- Gate B at 4 CPUs (job hepta127-gateB2 FINAL ok; same commit eac4cc0, fresh clone, CPUs 16-19, 32 GB cgroup): build 716 s,
+  axioms 42 of 42, comparator 460 s (con-ron 2 min 40 s, NanoDa 1 min 18 s, Lean kernel 2 min 40 s), "Your solution is okay!";
+  build + comparator 19 min; cgroup peak 21.5 GB.

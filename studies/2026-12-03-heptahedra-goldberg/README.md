@@ -273,3 +273,41 @@ Cost and the Palomar entry:
 - Queued: the Palomar-style measurement `scripts/palomar55.sh`. It runs a fresh clone of the entry with a clean build and the
   three-kernel comparator in one 32 GB cgroup on CPUs 0-15. It starts when l20-palomar3 ends; its log is
   `hepta126-palomar55.log`.
+
+## Palomar admissibility (4 Dec 2026)
+- hepta126-palomar55 (fresh clone of the entry at 1061c82, 55 theorems, 16 CPUs, 32 GB cgroup): clean `lake build` 501 s,
+  cgroup peak after the build 16.7 GB (largest process 16.5 GB); the comparator was then killed by the kernel OOM killer inside
+  its own 32 GB cgroup about a minute after it started (con-ron runs first, 16 workers): the entry as it stands does NOT fit
+  Palomar's 16-CPU / 32 GB runner. Next: hepta126-decl measures each kernel-decided declaration alone in con-ron
+  (--jobs=1), to split those over about 1.6 GB (rule from the length-20 work: peak about 16 x largest + 4-5 GB).
+- hepta126-decl (FINAL ok; con-ron alone, --jobs=1, per declaration, 12 GB cage): isoD3_check killed at 12 GB, dod_check 11.6 GB,
+  isoD2_check 7.7, pg540_eq 7.7, pg960_eq 5.5, isoD1_check 3.9, isoI3_check 2.9, cub_check 1.6, tiPoly_ok 1.4, isoD0_check 1.3,
+  ico_check 1.15, pg60_eq 1.1, isoI2_check 1.0; the rest below 1 GB.
+- split_certs.py (statements unchanged): dod_check from 12 blocks of 5 cones; isoD1, isoI3, isoD3 from blocks of 40 members,
+  isoD2 from blocks of 45; pg540_eq and pg960_eq from n, nb and faces, the lists entry-blockwise (list_eq_of_blocks,
+  pg_eq_of_parts). hepta126-split (build in the measurement clone 486 s, largest process 11.9 GB; all 55 theorems on standard
+  axioms, the four *_surface theorems on propext alone, which the old exact-match check miscounted): dod blocks 1.15 GB each,
+  iso blocks at most 1.22 GB, but pg blocks of 60 entries grow with the index to 2.4 GB (each entry recomputes face offsets).
+  Next: pg blocks of 20 entries.
+- hepta126-split2 (FINAL ok; pg blocks of 20 entries): incremental build 262 s; 55 of 55 theorems on standard axioms (or
+  propext alone); 131 pg declarations alone in con-ron: largest block 1.27 GB (pg960 faces, last block); pg960_eq with its
+  whole closure 1.30 GB at --jobs=1 (con-ron frees between declarations, so the blocks do not add up). Heaviest declarations
+  of the closure now: blocks near 1.15-1.3 GB, cub_check 1.6 GB, tiPoly_ok 1.4 GB.
+- Entry commit 663e06f (local): split certificates copied from the measurement clone, README (known/new with Goldberg 1977 and
+  1978, interest, sources checked, files, build and controls, authorship; Proposition 9 numbering; M3 scope; closed fans for
+  all four builds), formalization.yaml (Goldberg sources, description, scope), Challenge module doc (version 2 DOI, Theorem 8,
+  Goldberg), CI workflow. Gates: hepta126-gateA (16 CPUs, 32 GB, controls palomar_gate_controls.txt), then hepta126-gateB
+  (4 CPUs, 32 GB). M3 stays library-only (gpNet bridge open; con-ron 43.9 GB earlier).
+- Gate A (job hepta126-gateA FINAL ok; commit 663e06f3ddcfb3943bb63108c2ddc6f3c968e0b9, fresh clone, CPUs 0-15, 32 GB cgroup):
+  metadata ok (Palomar parser), README link ok, sources ok, no native_decide; clean build 508 s (largest process 11.9 GB);
+  axioms: 55 of 55 within propext, Classical.choice, Quot.sound (four *_surface theorems on propext alone); comparator 504 s
+  (con-ron 1 min 32 s, NanoDa 1 min 24 s, Lean kernel 5 min 8 s), "Your solution is okay!"; build + comparator 1012 s =
+  16 min of the 330-min allowance; cgroup peak 23.6 GB (32 GB cap). Before the split the same measurement was OOM-killed.
+  The controls file had not been copied to the host, so the controls ran separately (hepta126-controls); the gate script
+  now fails when its controls file is missing.
+- hepta126-controls (commit 663e06f, in the gate A clone): the comparator rejects all three changed statements (n + e_k in
+  pent_contact_iff, (d + 2)² in ico_pieces, skin 2 in dod_skin3_C960), 26-27 s each. Its final line reads FAIL only because the
+  source check, rerun in the reused clone, saw the gate's own scratch file .gate.ax.lean (absent in a fresh clone).
+- Gate B at 4 CPUs (job hepta126-gateB FINAL ok; commit 663e06f, fresh clone, CPUs 16-19, 32 GB cgroup): build 622 s (largest
+  process 11.9 GB), axioms 55 of 55, comparator 707 s (con-ron 3 min 44 s, NanoDa 1 min 38 s, Lean kernel 6 min 2 s),
+  "Your solution is okay!"; build + comparator 22 min; cgroup peak 10.3 GB (so it would also pass a 16 GB cap).
