@@ -1,0 +1,102 @@
+PROGRESS 0.012 A3 (0, 0, 1) V=4 facets=4 ridges=6 plates=6 (W-mirrors 6) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.025 A3 (0, 1, 0) V=6 facets=8 ridges=12 plates=3 (W-mirrors 0) second=3 x[4] of which mirrors of P 3 checks True True True True 0.0s
+PROGRESS 0.037 A3 (0, 1, 1) V=12 facets=8 ridges=18 plates=18 (W-mirrors 6) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.049 A3 (1, 0, 0) V=4 facets=4 ridges=6 plates=6 (W-mirrors 6) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.062 A3 (1, 0, 1) V=12 facets=14 ridges=24 plates=4 (W-mirrors 0) second=4 x[6] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.074 A3 (1, 1, 0) V=12 facets=8 ridges=18 plates=18 (W-mirrors 6) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.086 A3 (1, 1, 1) V=24 facets=14 ridges=36 plates=15 (W-mirrors 0) second=3 x[4] of which mirrors of P 3 checks True True True True 0.0s
+PROGRESS 0.099 B3 (0, 0, 1) V=6 facets=8 ridges=12 plates=3 (W-mirrors 3) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.111 B3 (0, 1, 0) V=12 facets=14 ridges=24 plates=4 (W-mirrors 0) second=4 x[6] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.123 B3 (0, 1, 1) V=24 facets=14 ridges=36 plates=15 (W-mirrors 3) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.136 B3 (1, 0, 0) V=8 facets=6 ridges=12 plates=6 (W-mirrors 6) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.148 B3 (1, 0, 1) V=24 facets=26 ridges=48 plates=24 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.160 B3 (1, 1, 0) V=24 facets=14 ridges=36 plates=18 (W-mirrors 6) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.173 B3 (1, 1, 1) V=48 facets=26 ridges=72 plates=36 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.185 H3 (0, 0, 1) V=12 facets=20 ridges=30 plates=15 (W-mirrors 15) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.198 H3 (0, 1, 0) V=30 facets=32 ridges=60 plates=6 (W-mirrors 0) second=6 x[10] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.210 H3 (0, 1, 1) V=60 facets=32 ridges=90 plates=45 (W-mirrors 15) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.222 H3 (1, 0, 0) V=20 facets=12 ridges=30 plates=15 (W-mirrors 15) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.235 H3 (1, 0, 1) V=60 facets=62 ridges=120 plates=60 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.247 H3 (1, 1, 0) V=60 facets=32 ridges=90 plates=45 (W-mirrors 15) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.259 H3 (1, 1, 1) V=120 facets=62 ridges=180 plates=90 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.272 A4 (0, 0, 0, 1) V=5 facets=5 ridges=10 plates=10 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.284 A4 (0, 0, 1, 0) V=10 facets=10 ridges=30 plates=30 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.296 A4 (0, 0, 1, 1) V=20 facets=10 ridges=30 plates=30 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.309 A4 (0, 1, 0, 0) V=10 facets=10 ridges=30 plates=30 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.321 A4 (0, 1, 0, 1) V=30 facets=20 ridges=80 plates=80 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.333 A4 (0, 1, 1, 0) V=30 facets=10 ridges=40 plates=20 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.346 A4 (0, 1, 1, 1) V=60 facets=20 ridges=80 plates=80 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.358 A4 (1, 0, 0, 0) V=5 facets=5 ridges=10 plates=10 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.370 A4 (1, 0, 0, 1) V=20 facets=30 ridges=70 plates=5 (W-mirrors 0) second=5 x[14] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.383 A4 (1, 0, 1, 0) V=30 facets=20 ridges=80 plates=80 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.395 A4 (1, 0, 1, 1) V=60 facets=30 ridges=120 plates=120 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.407 A4 (1, 1, 0, 0) V=20 facets=10 ridges=30 plates=30 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.420 A4 (1, 1, 0, 1) V=60 facets=30 ridges=120 plates=120 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.432 A4 (1, 1, 1, 0) V=60 facets=20 ridges=80 plates=80 (W-mirrors 10) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.444 A4 (1, 1, 1, 1) V=120 facets=30 ridges=150 plates=65 (W-mirrors 0) second=5 x[6] of which mirrors of P 0 checks True True True True 0.2s
+PROGRESS 0.457 B4 (0, 0, 0, 1) V=8 facets=16 ridges=32 plates=4 (W-mirrors 4) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.469 B4 (0, 0, 1, 0) V=24 facets=24 ridges=96 plates=12 (W-mirrors 4) second=8 x[8] of which mirrors of P 8 checks True True True True 0.1s
+PROGRESS 0.481 B4 (0, 0, 1, 1) V=48 facets=24 ridges=96 plates=36 (W-mirrors 4) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.494 B4 (0, 1, 0, 0) V=32 facets=24 ridges=88 plates=44 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.506 B4 (0, 1, 0, 1) V=96 facets=48 ridges=240 plates=84 (W-mirrors 4) second=8 x[8] of which mirrors of P 8 checks True True True True 0.3s
+PROGRESS 0.519 B4 (0, 1, 1, 0) V=96 facets=24 ridges=120 plates=48 (W-mirrors 16) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.531 B4 (0, 1, 1, 1) V=192 facets=48 ridges=240 plates=84 (W-mirrors 4) second=8 x[8] of which mirrors of P 8 checks True True True True 0.4s
+PROGRESS 0.543 B4 (1, 0, 0, 0) V=16 facets=8 ridges=24 plates=12 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.0s
+PROGRESS 0.556 B4 (1, 0, 0, 1) V=64 facets=80 ridges=208 plates=104 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.568 B4 (1, 0, 1, 0) V=96 facets=56 ridges=248 plates=124 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.2s
+PROGRESS 0.580 B4 (1, 0, 1, 1) V=192 facets=80 ridges=368 plates=184 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.2s
+PROGRESS 0.593 B4 (1, 1, 0, 0) V=64 facets=24 ridges=88 plates=44 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.2s
+PROGRESS 0.605 B4 (1, 1, 0, 1) V=192 facets=80 ridges=368 plates=184 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.3s
+PROGRESS 0.617 B4 (1, 1, 1, 0) V=192 facets=56 ridges=248 plates=124 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.4s
+PROGRESS 0.630 B4 (1, 1, 1, 1) V=384 facets=80 ridges=464 plates=232 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.4s
+PROGRESS 0.642 F4 (0, 0, 0, 1) V=24 facets=24 ridges=96 plates=12 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.654 F4 (0, 0, 1, 0) V=96 facets=48 ridges=240 plates=84 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.2s
+PROGRESS 0.667 F4 (0, 0, 1, 1) V=192 facets=48 ridges=240 plates=84 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.3s
+PROGRESS 0.679 F4 (0, 1, 0, 0) V=96 facets=48 ridges=240 plates=84 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.2s
+PROGRESS 0.691 F4 (0, 1, 0, 1) V=288 facets=144 ridges=720 plates=324 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.4s
+PROGRESS 0.704 F4 (0, 1, 1, 0) V=288 facets=48 ridges=336 plates=96 (W-mirrors 24) second=0 x[] of which mirrors of P 0 checks True True True True 0.4s
+PROGRESS 0.716 F4 (0, 1, 1, 1) V=576 facets=144 ridges=720 plates=324 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.7s
+PROGRESS 0.728 F4 (1, 0, 0, 0) V=24 facets=24 ridges=96 plates=12 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.1s
+PROGRESS 0.741 F4 (1, 0, 0, 1) V=144 facets=240 ridges=672 plates=336 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.3s
+PROGRESS 0.753 F4 (1, 0, 1, 0) V=288 facets=144 ridges=720 plates=324 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.5s
+PROGRESS 0.765 F4 (1, 0, 1, 1) V=576 facets=240 ridges=1104 plates=552 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.7s
+PROGRESS 0.778 F4 (1, 1, 0, 0) V=192 facets=48 ridges=240 plates=84 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.2s
+PROGRESS 0.790 F4 (1, 1, 0, 1) V=576 facets=240 ridges=1104 plates=552 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 0.7s
+PROGRESS 0.802 F4 (1, 1, 1, 0) V=576 facets=144 ridges=720 plates=324 (W-mirrors 12) second=0 x[] of which mirrors of P 0 checks True True True True 0.7s
+PROGRESS 0.815 F4 (1, 1, 1, 1) V=1152 facets=240 ridges=1392 plates=696 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 1.1s
+PROGRESS 0.827 H4 (0, 0, 0, 1) V=120 facets=600 ridges=1200 plates=60 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 0.5s
+PROGRESS 0.840 H4 (0, 0, 1, 0) V=720 facets=720 ridges=3600 plates=1260 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 1.6s
+PROGRESS 0.852 H4 (0, 0, 1, 1) V=1440 facets=720 ridges=3600 plates=1260 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 2.5s
+PROGRESS 0.864 H4 (0, 1, 0, 0) V=1200 facets=720 ridges=3120 plates=1260 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 1.9s
+PROGRESS 0.877 H4 (0, 1, 0, 1) V=3600 facets=1440 ridges=8640 plates=3780 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 5.6s
+PROGRESS 0.889 H4 (0, 1, 1, 0) V=3600 facets=720 ridges=4320 plates=1260 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 4.8s
+PROGRESS 0.901 H4 (0, 1, 1, 1) V=7200 facets=1440 ridges=8640 plates=3780 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 9.4s
+PROGRESS 0.914 H4 (1, 0, 0, 0) V=600 facets=120 ridges=720 plates=60 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 0.8s
+PROGRESS 0.926 H4 (1, 0, 0, 1) V=2400 facets=2640 ridges=7440 plates=3720 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 3.7s
+PROGRESS 0.938 H4 (1, 0, 1, 0) V=3600 facets=1920 ridges=9120 plates=4260 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 4.4s
+PROGRESS 0.951 H4 (1, 0, 1, 1) V=7200 facets=2640 ridges=13440 plates=6720 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 6.2s
+PROGRESS 0.963 H4 (1, 1, 0, 0) V=2400 facets=720 ridges=3120 plates=1260 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 2.0s
+PROGRESS 0.975 H4 (1, 1, 0, 1) V=7200 facets=2640 ridges=13440 plates=6720 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 4.9s
+PROGRESS 0.988 H4 (1, 1, 1, 0) V=7200 facets=1920 ridges=9120 plates=4260 (W-mirrors 60) second=0 x[] of which mirrors of P 0 checks True True True True 4.5s
+PROGRESS 1.000 H4 (1, 1, 1, 1) V=14400 facets=2640 ridges=17040 plates=8520 (W-mirrors 0) second=0 x[] of which mirrors of P 0 checks True True True True 7.7s
+STEP done 81
+| group, seed | polytope | plates | on mirrors of W | plates off the mirrors of W carrying 3 or more ridges | ridges on each | mirrors of the polytope | corners on each / edges crossed |
+|---|---|---|---|---|---|---|---|
+| A3 (0, 1, 0) | octahedron | 3 | 0 | 3 | 4 | 3 of 3 | 4 / 0 |
+| A3 (1, 0, 1) | cuboctahedron | 4 | 0 | 4 | 6 | 0 of 4 | 6 / 0 |
+| A3 (1, 1, 1) | truncated octahedron | 15 | 0 | 3 | 4 | 3 of 3 | 8 / 0 |
+| B3 (0, 1, 0) | cuboctahedron | 4 | 0 | 4 | 6 | 0 of 4 | 6 / 0 |
+| H3 (0, 1, 0) | icosidodecahedron | 6 | 0 | 6 | 10 | 0 of 6 | 10 / 0 |
+| A4 (1, 0, 0, 1) | runcinated 5-cell | 5 | 0 | 5 | 14 | 0 of 5 | 12 / 0 |
+| A4 (1, 1, 1, 1) | omnitruncated 5-cell (4D permutohedron) | 65 | 0 | 5 | 6 | 0 of 5 | 24 / 0 |
+| B4 (0, 0, 1, 0) | rectified 16-cell (= 24-cell) | 12 | 4 | 8 | 8 | 8 of 8 | 12 / 0 |
+| B4 (0, 1, 0, 1) | cantellated 16-cell (= rectified 24-cell) | 84 | 4 | 8 | 8 | 8 of 8 | 24 / 0 |
+| B4 (0, 1, 1, 1) | cantitruncated 16-cell (= truncated 24-cell) | 84 | 4 | 8 | 8 | 8 of 8 | 48 / 0 |
+second Vacuus, not mirrors of the polytope: ['A3 (1, 0, 1)', 'B3 (0, 1, 0)', 'H3 (0, 1, 0)', 'A4 (1, 0, 0, 1)', 'A4 (1, 1, 1, 1)']
+second Vacuus, all mirrors of the polytope (larger symmetry): ['A3 (0, 1, 0)', 'A3 (1, 1, 1)', 'B4 (0, 0, 1, 0)', 'B4 (0, 1, 0, 1)', 'B4 (0, 1, 1, 1)']
+F4 or H4 with a second Vacuus: []
+polytopes: 21 + 60
+differences from the float list (reported, not failures: the exact count is the result): []
+fails: []
+FINAL ok
+[exit 0]

@@ -1,0 +1,7785 @@
+{
+ "3": {
+  "J": 3,
+  "name": "J3_TRIANGULAR_CUPOLA",
+  "field_degree": 1,
+  "minpoly": [
+   25,
+   27
+  ],
+  "theta": "-0.9259259259259259259259259259259259259259",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 6,
+  "mirror_planes": 3,
+  "dim_fixed_space": 1,
+  "same_centre": false,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 9,
+   "E": 15,
+   "F": 8,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 15,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "4-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "4-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 7,
+   "face_plate_classes": [
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "4-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      6
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 9,
+   "E": 15,
+   "F": 8,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 15,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "4-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "4-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 7,
+   "face_plate_classes": [
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "4-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      6
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "coplanar_edge_pairs": 57,
+  "pairs_whose_plane_contains_L": 0,
+  "special_points": 5,
+  "special_lines": 0,
+  "corner_centroid_special": false,
+  "volume_centroid_special": false,
+  "special_elements_at_corner_centroid": 0,
+  "special_elements_at_volume_centroid": 0,
+  "same_special_elements": true,
+  "shared_plates_not_containing_L": 0,
+  "special_points_inside": [
+   {
+    "t": "(-5/12)",
+    "distance_from_corner_centroid": -0.34020690871988585,
+    "distance_squared_exact": "25/216",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      1
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 12
+   }
+  ],
+  "control_generic_centre_same": true,
+  "control_as_predicted": true,
+  "secs": 0.1,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "7": {
+  "J": 7,
+  "name": "J7_ELONGATED_TRIANGULAR_PYRAMID",
+  "field_degree": 2,
+  "minpoly": [
+   -230,
+   1568,
+   2401
+  ],
+  "theta": "-0.7764368915316041404852154422929188270958",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 6,
+  "mirror_planes": 3,
+  "dim_fixed_space": 1,
+  "same_centre": false,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 7,
+   "E": 12,
+   "F": 7,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 9,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "3-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "5-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 2,
+     "sheet": "shared",
+     "slice": "5-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 3,
+   "face_plates": 7,
+   "face_plate_classes": [
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "5-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "5-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3
+     ],
+     "slice": "regular 3-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 7,
+   "E": 12,
+   "F": 7,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 9,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "4-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "5-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 2,
+     "sheet": "shared",
+     "slice": "5-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 3,
+   "face_plates": 7,
+   "face_plate_classes": [
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "5-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "5-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3
+     ],
+     "slice": "regular 3-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": false,
+  "coplanar_edge_pairs": 36,
+  "pairs_whose_plane_contains_L": 3,
+  "special_points": 3,
+  "special_lines": 0,
+  "corner_centroid_special": false,
+  "volume_centroid_special": false,
+  "special_elements_at_corner_centroid": 0,
+  "special_elements_at_volume_centroid": 0,
+  "same_special_elements": true,
+  "shared_plates_not_containing_L": 0,
+  "special_points_inside": [
+   {
+    "t": "(-343/1242)*x + (-227/621)",
+    "distance_from_corner_centroid": -0.3119290598674677,
+    "distance_squared_exact": "2/9*x + 17/63",
+    "why": "coplanar",
+    "pair": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 7
+   }
+  ],
+  "control_generic_centre_same": true,
+  "control_as_predicted": true,
+  "secs": 0.1,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "11": {
+  "J": 11,
+  "name": "J11_GYROELONGATED_PENTAGONAL_PYRAMID",
+  "field_degree": 2,
+  "minpoly": [
+   -725,
+   4840,
+   14641
+  ],
+  "theta": "-0.4424877658057590532738645043881747399307",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 10,
+  "mirror_planes": 5,
+  "dim_fixed_space": 1,
+  "same_centre": false,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 11,
+   "E": 25,
+   "F": 16,
+   "centrally_symmetric": false,
+   "mirrors": 5,
+   "plates": 25,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 10,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "7-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 10,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "5-gon (3 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 5,
+   "face_plates": 11,
+   "face_plate_classes": [
+    {
+     "count": 5,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "9-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      3
+     ],
+     "slice": "11-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5
+     ],
+     "slice": "10-gon (2 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 11,
+   "E": 25,
+   "F": 16,
+   "centrally_symmetric": false,
+   "mirrors": 5,
+   "plates": 25,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 10,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "7-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 10,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "5-gon (3 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 5,
+   "face_plates": 11,
+   "face_plate_classes": [
+    {
+     "count": 5,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "9-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      3
+     ],
+     "slice": "11-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5
+     ],
+     "slice": "10-gon (2 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "coplanar_edge_pairs": 140,
+  "pairs_whose_plane_contains_L": 0,
+  "special_points": 7,
+  "special_lines": 0,
+  "corner_centroid_special": false,
+  "volume_centroid_special": false,
+  "special_elements_at_corner_centroid": 0,
+  "special_elements_at_volume_centroid": 0,
+  "same_special_elements": true,
+  "shared_plates_not_containing_L": 0,
+  "special_points_inside": [
+   {
+    "t": "121/1740*x + 37/348",
+    "distance_from_corner_centroid": 0.08645968329955941,
+    "distance_squared_exact": "(-1/120)*x + 1/264",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      1
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 15
+   },
+   {
+    "t": "2541/1450*x + 139/290",
+    "distance_from_corner_centroid": -0.33886572087646055,
+    "distance_squared_exact": "(-2/75)*x + 17/165",
+    "why": "coplanar",
+    "pair": [
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      9
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 21
+   }
+  ],
+  "control_generic_centre_same": true,
+  "control_as_predicted": true,
+  "secs": 0.3,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "15": {
+  "J": 15,
+  "name": "J15_ELONGATED_SQUARE_BIPYRAMID",
+  "field_degree": 2,
+  "minpoly": [
+   -1,
+   -8,
+   16
+  ],
+  "theta": "0.6035533905932737622004221810524245196424",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 16,
+  "mirror_planes": 5,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 10,
+   "E": 20,
+   "F": 12,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 6,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "4-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 6,
+     "sheet": "full",
+     "slice": "6-gon (1 side length)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 2,
+   "face_plates": 6,
+   "face_plate_classes": [
+    {
+     "count": 4,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 2
+  },
+  "volume": {
+   "V": 10,
+   "E": 20,
+   "F": 12,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 6,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "4-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 6,
+     "sheet": "full",
+     "slice": "6-gon (1 side length)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 2,
+   "face_plates": 6,
+   "face_plate_classes": [
+    {
+     "count": 4,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 2
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.1,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "19": {
+  "J": 19,
+  "name": "J19_ELONGATED_SQUARE_CUPOLA",
+  "field_degree": 2,
+  "minpoly": [
+   -289,
+   -350,
+   625
+  ],
+  "theta": "1.015391052434009425376878136589043000856",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 8,
+  "mirror_planes": 4,
+  "dim_fixed_space": 1,
+  "same_centre": false,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 20,
+   "E": 36,
+   "F": 18,
+   "centrally_symmetric": false,
+   "mirrors": 4,
+   "plates": 32,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "7-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "shared",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 13,
+   "face_plate_classes": [
+    {
+     "count": 4,
+     "faces": [
+      3
+     ],
+     "slice": "10-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": true
+    },
+    {
+     "count": 2,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "6-gon (4 side lengths)",
+     "mirror": true
+    },
+    {
+     "count": 1,
+     "faces": [
+      4,
+      8
+     ],
+     "slice": "regular 8-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 4
+  },
+  "volume": {
+   "V": 20,
+   "E": 36,
+   "F": 18,
+   "centrally_symmetric": false,
+   "mirrors": 4,
+   "plates": 32,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "7-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "shared",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 13,
+   "face_plate_classes": [
+    {
+     "count": 4,
+     "faces": [
+      3
+     ],
+     "slice": "10-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": true
+    },
+    {
+     "count": 2,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "6-gon (4 side lengths)",
+     "mirror": true
+    },
+    {
+     "count": 1,
+     "faces": [
+      4,
+      8
+     ],
+     "slice": "regular 8-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 4
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "coplanar_edge_pairs": 234,
+  "pairs_whose_plane_contains_L": 4,
+  "special_points": 9,
+  "special_lines": 0,
+  "corner_centroid_special": false,
+  "volume_centroid_special": false,
+  "special_elements_at_corner_centroid": 0,
+  "special_elements_at_volume_centroid": 0,
+  "same_special_elements": true,
+  "shared_plates_not_containing_L": 0,
+  "special_points_inside": [
+   {
+    "t": "(-25/442)*x + 5/26",
+    "distance_from_corner_centroid": 0.2414213562373095,
+    "distance_squared_exact": "1/26*x + 1/52",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      1
+     ],
+     [
+      12,
+      13
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 24
+   },
+   {
+    "t": "75/34*x + (-5/2)",
+    "distance_from_corner_centroid": -0.46568542494923804,
+    "distance_squared_exact": "(-2/13)*x + 97/260",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      7
+     ],
+     [
+      17,
+      18
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 28
+   },
+   {
+    "t": "(-450/221)*x + 25/13",
+    "distance_from_corner_centroid": -0.2585786437626905,
+    "distance_squared_exact": "(-2/13)*x + 29/130",
+    "why": "coplanar",
+    "pair": [
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      15
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 25
+   },
+   {
+    "t": "(-1775/442)*x + 95/26",
+    "distance_from_corner_centroid": -0.7585786437626905,
+    "distance_squared_exact": "(-9/26)*x + 241/260",
+    "why": "coplanar",
+    "pair": [
+     [
+      8,
+      15
+     ],
+     [
+      17,
+      18
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 28
+   }
+  ],
+  "control_generic_centre_same": true,
+  "control_as_predicted": true,
+  "secs": 0.6,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "23": {
+  "J": 23,
+  "name": "J23_GYROELONGATED_SQUARE_CUPOLA",
+  "field_degree": 8,
+  "minpoly": [
+   -11911304,
+   470715200,
+   -4776840000,
+   -4411000000,
+   148718750000,
+   312812500000,
+   -41015625000,
+   -195312500000,
+   152587890625
+  ],
+  "theta": "-0.598285697720122566696113592735247629713",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 8,
+  "mirror_planes": 4,
+  "dim_fixed_space": 1,
+  "same_centre": false,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 20,
+   "E": 44,
+   "F": 26,
+   "centrally_symmetric": false,
+   "mirrors": 4,
+   "plates": 44,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 16,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "7-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 25,
+   "face_plate_classes": [
+    {
+     "count": 8,
+     "faces": [
+      3
+     ],
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "faces": [
+      3
+     ],
+     "slice": "9-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      3
+     ],
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      4,
+      8
+     ],
+     "slice": "16-gon (2 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 20,
+   "E": 44,
+   "F": 26,
+   "centrally_symmetric": false,
+   "mirrors": 4,
+   "plates": 44,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 16,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "7-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 25,
+   "face_plate_classes": [
+    {
+     "count": 8,
+     "faces": [
+      3
+     ],
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "faces": [
+      3
+     ],
+     "slice": "9-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      3
+     ],
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      4,
+      8
+     ],
+     "slice": "16-gon (2 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "coplanar_edge_pairs": 262,
+  "pairs_whose_plane_contains_L": 0,
+  "special_points": 14,
+  "special_lines": 0,
+  "corner_centroid_special": false,
+  "volume_centroid_special": false,
+  "special_elements_at_corner_centroid": 0,
+  "special_elements_at_volume_centroid": 0,
+  "same_special_elements": true,
+  "shared_plates_not_containing_L": 0,
+  "special_points_inside": [
+   {
+    "t": "(-283268154012303918345013427734375/265471494784802409157846876)*x^7 + 169563581965198743368866943359375/132735747392401204578923438*x^6 + 104216873223655169039350322265625/265471494784802409157846876*x^5 + (-572073409062475740738935618359375/265471494784802409157846876)*x^4 + (-80864128346831460776874696031250/66367873696200602289461719)*x^3 + (-11601185277995396484221511875/165505919441896763814119)*x^2 + 1830426637578603593847278299125/66367873696200602289461719*x + (-1425000465975325508867407921/1412082419068097921052377)",
+    "distance_from_corner_centroid": -0.20269687170787912,
+    "distance_squared_exact": "(-3863735660245253906250000/299287376929288903823)*x^7 + 4626814411930292578125000/299287376929288903823*x^6 + 9942920631424650234375000/2095011638505022326761*x^5 + (-54626250853750934522812500/2095011638505022326761)*x^4 + (-30867588502286138826375000/2095011638505022326761)*x^3 + (-1763143842441020580966500/2095011638505022326761)*x^2 + 702129162321053330964206/2095011638505022326761*x + (-5410977362069233395901/445747157128728154630)",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      8
+     ],
+     [
+      3,
+      12
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 29
+   },
+   {
+    "t": "222602338422061399302301025390625/132735747392401204578923438*x^7 + (-266319377844274852259841552734375/132735747392401204578923438)*x^6 + (-82109182574654410418545810546875/132735747392401204578923438)*x^5 + 898978577580644243578116557421875/265471494784802409157846876*x^4 + 254541182098046511328938130359375/132735747392401204578923438*x^3 + 36988950167840924111797654375/331011838883793527628238*x^2 + (-2867388191072238725210999261125/66367873696200602289461719)*x + 2206464985314779367370596634/1412082419068097921052377",
+    "distance_from_corner_centroid": -0.648964266721284,
+    "distance_squared_exact": "(-9386848987558138458251953125/8380046554020089307044)*x^7 + 11236449520219046452880859375/8380046554020089307044*x^6 + 1727588140227814942224609375/4190023277010044653522*x^5 + (-18956580373387497640402578125/8380046554020089307044)*x^4 + (-2680377191498053369881906250/2095011638505022326761)*x^3 + (-309193000049589937262594625/4190023277010044653522)*x^2 + 60625537269586633262497991/2095011638505022326761*x + (-469506091029305450457503/445747157128728154630)",
+    "why": "coplanar",
+    "pair": [
+     [
+      1,
+      9
+     ],
+     [
+      9,
+      16
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 36
+   },
+   {
+    "t": "(-353984449320310062994146728515625/132735747392401204578923438)*x^7 + 211898382281436184043384277343750/66367873696200602289461719*x^6 + 65115220307037263485165937500000/66367873696200602289461719*x^5 + (-714902839620494495244277948828125/132735747392401204578923438)*x^4 + (-404184338761812771118397890109375/132735747392401204578923438)*x^3 + (-28969733192420334019118061875/165505919441896763814119)*x^2 + 9151590573731127095638757330125/132735747392401204578923438*x + (-1018155591607889627281065821/403452119733742263157822)",
+    "distance_from_corner_centroid": -0.7026968717078791,
+    "distance_squared_exact": "8842283681275300292968750/17605139819369935519*x^7 + (-148167708689654486376953125/246471957471179097266)*x^6 + (-45588927858445968927734375/246471957471179097266)*x^5 + 499991345243756759646015625/492943914942358194532*x^4 + 70711755658670357836081250/123235978735589548633*x^3 + 4084455813606575756631375/123235978735589548633*x^2 + (-1598338061189541126031182/123235978735589548633)*x + 3540713708736369875743/7491548859306355540",
+    "why": "coplanar",
+    "pair": [
+     [
+      8,
+      15
+     ],
+     [
+      17,
+      18
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 40
+   }
+  ],
+  "control_generic_centre_same": true,
+  "control_as_predicted": true,
+  "secs": 6.3,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "27": {
+  "J": 27,
+  "name": "J27_TRIANGULAR_ORTHOBICUPOLA",
+  "field_degree": 1,
+  "minpoly": [
+   -1,
+   1
+  ],
+  "theta": "1.0",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 12,
+  "mirror_planes": 4,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 12,
+   "E": 24,
+   "F": 14,
+   "centrally_symmetric": false,
+   "mirrors": 4,
+   "plates": 7,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 6,
+     "edges_per_plate": 3,
+     "sheet": "shared",
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 6,
+     "sheet": "full",
+     "slice": "regular 6-gon",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 1,
+   "face_plates": 13,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "5-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "regular 6-gon",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 1
+  },
+  "volume": {
+   "V": 12,
+   "E": 24,
+   "F": 14,
+   "centrally_symmetric": false,
+   "mirrors": 4,
+   "plates": 7,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 6,
+     "edges_per_plate": 3,
+     "sheet": "shared",
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 6,
+     "sheet": "full",
+     "slice": "regular 6-gon",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 1,
+   "face_plates": 13,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "5-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "regular 6-gon",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 1
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.1,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "31": {
+  "J": 31,
+  "name": "J31_PENTAGONAL_GYROBICUPOLA",
+  "field_degree": 2,
+  "minpoly": [
+   1,
+   -3,
+   1
+  ],
+  "theta": "2.61803398874989484820458683436563811772",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 20,
+  "mirror_planes": 5,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 20,
+   "E": 40,
+   "F": 22,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 11,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 5,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 4,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 10,
+     "sheet": "full",
+     "slice": "regular 10-gon",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 11,
+   "face_plate_classes": [
+    {
+     "count": 5,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "8-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "regular 10-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 20,
+   "E": 40,
+   "F": 22,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 11,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 5,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 4,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 10,
+     "sheet": "full",
+     "slice": "regular 10-gon",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 11,
+   "face_plate_classes": [
+    {
+     "count": 5,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "8-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "regular 10-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.2,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "35": {
+  "J": 35,
+  "name": "J35_ELONGATED_TRIANGULAR_ORTHOBICUPOLA",
+  "field_degree": 2,
+  "minpoly": [
+   -5,
+   -24,
+   48
+  ],
+  "theta": "0.658248290463863016366214012450981898661",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 12,
+  "mirror_planes": 4,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 18,
+   "E": 36,
+   "F": 20,
+   "centrally_symmetric": false,
+   "mirrors": 4,
+   "plates": 27,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 16,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "regular 6-gon",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 1
+  },
+  "volume": {
+   "V": 18,
+   "E": 36,
+   "F": 20,
+   "centrally_symmetric": false,
+   "mirrors": 4,
+   "plates": 27,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 16,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "regular 6-gon",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 1
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.2,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "39": {
+  "J": 39,
+  "name": "J39_ELONGATED_PENTAGONAL_GYROBICUPOLA",
+  "field_degree": 4,
+  "minpoly": [
+   1,
+   80,
+   160,
+   -1280,
+   1280
+  ],
+  "theta": "0.5128655560595668030128345424239383036427",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 20,
+  "mirror_planes": 5,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 30,
+   "E": 60,
+   "F": 32,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 30,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 15,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "10-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 10,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 16,
+   "face_plate_classes": [
+    {
+     "count": 5,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "regular 10-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 30,
+   "E": 60,
+   "F": 32,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 30,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 15,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "10-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 10,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 16,
+   "face_plate_classes": [
+    {
+     "count": 5,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "regular 10-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.6,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "43": {
+  "J": 43,
+  "name": "J43_ELONGATED_PENTAGONAL_GYROBIROTUNDA",
+  "field_degree": 4,
+  "minpoly": [
+   -79,
+   720,
+   -1120,
+   -1280,
+   1280
+  ],
+  "theta": "1.363516364411606735194375039486949375883",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 20,
+  "mirror_planes": 5,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 40,
+   "E": 80,
+   "F": 42,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 40,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 10,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "10-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 10,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "12-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 10,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "14-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 21,
+   "face_plate_classes": [
+    {
+     "count": 10,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "14-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "regular 10-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 40,
+   "E": 80,
+   "F": 42,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 40,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 10,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "10-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 10,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "12-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 10,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "14-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 21,
+   "face_plate_classes": [
+    {
+     "count": 10,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "14-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "regular 10-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.8,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "47": {
+  "J": 47,
+  "error": "RuntimeError('no field found')"
+ },
+ "51": {
+  "J": 51,
+  "name": "J51_TRIAUGMENTED_TRIANGULAR_PRISM",
+  "field_degree": 2,
+  "minpoly": [
+   -5,
+   12,
+   36
+  ],
+  "theta": "-0.5749149571305296830328806791176485653277",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 12,
+  "mirror_planes": 4,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 9,
+   "E": 21,
+   "F": 14,
+   "centrally_symmetric": false,
+   "mirrors": 4,
+   "plates": 15,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 2,
+     "sheet": "shared",
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "5-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 3,
+   "face_plates": 13,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "9-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "6-gon (1 side length)",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 1
+  },
+  "volume": {
+   "V": 9,
+   "E": 21,
+   "F": 14,
+   "centrally_symmetric": false,
+   "mirrors": 4,
+   "plates": 15,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 2,
+     "sheet": "shared",
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "5-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 3,
+   "face_plates": 13,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "9-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "6-gon (1 side length)",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 1
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.1,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "55": {
+  "J": 55,
+  "name": "J55_PARABIAUGMENTED_HEXAGONAL_PRISM",
+  "field_degree": 2,
+  "minpoly": [
+   3,
+   -24,
+   16
+  ],
+  "theta": "1.362372435695794524549321018676472847991",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 8,
+  "mirror_planes": 3,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 14,
+   "E": 26,
+   "F": 14,
+   "centrally_symmetric": true,
+   "mirrors": 3,
+   "plates": 11,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "8-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "4-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 4,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "4-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 1,
+   "face_plates": 7,
+   "face_plate_classes": [
+    {
+     "count": 2,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "4-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "4-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      6,
+      6
+     ],
+     "slice": "8-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 1
+  },
+  "volume": {
+   "V": 14,
+   "E": 26,
+   "F": 14,
+   "centrally_symmetric": true,
+   "mirrors": 3,
+   "plates": 11,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "8-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "4-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 4,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "4-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 1,
+   "face_plates": 7,
+   "face_plate_classes": [
+    {
+     "count": 2,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "4-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "4-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      6,
+      6
+     ],
+     "slice": "8-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 1
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.1,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "59": {
+  "J": 59,
+  "name": "J59_PARABIAUGMENTED_DODECAHEDRON",
+  "field_degree": 2,
+  "minpoly": [
+   1,
+   -12,
+   16
+  ],
+  "theta": "0.6545084971874737120511467085914095294301",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 20,
+  "mirror_planes": 5,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 22,
+   "E": 40,
+   "F": 20,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 15,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 10,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 4,
+     "sheet": "full",
+     "slice": "8-gon (3 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 5,
+   "face_plates": 10,
+   "face_plate_classes": [
+    {
+     "count": 5,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "8-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "12-gon (2 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 22,
+   "E": 40,
+   "F": 20,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 15,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 10,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 4,
+     "sheet": "full",
+     "slice": "8-gon (3 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 5,
+   "face_plates": 10,
+   "face_plate_classes": [
+    {
+     "count": 5,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "8-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "12-gon (2 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.2,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "63": {
+  "J": 63,
+  "name": "J63_TRIDIMINISHED_ICOSAHEDRON",
+  "field_degree": 2,
+  "minpoly": [
+   -71,
+   -162,
+   729
+  ],
+  "theta": "0.4423804411110799550235812842564853682134",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 6,
+  "mirror_planes": 3,
+  "dim_fixed_space": 1,
+  "same_centre": false,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 9,
+   "E": 15,
+   "F": 8,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 15,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "4-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "4-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "5-gon (3 side lengths)",
+     "mirror": true
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 3,
+   "face_plates": 7,
+   "face_plate_classes": [
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "5-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      5
+     ],
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "regular 3-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 9,
+   "E": 15,
+   "F": 8,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 15,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "4-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "4-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "5-gon (3 side lengths)",
+     "mirror": true
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 3,
+   "face_plates": 7,
+   "face_plate_classes": [
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "5-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      5
+     ],
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "regular 3-gon",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "coplanar_edge_pairs": 57,
+  "pairs_whose_plane_contains_L": 0,
+  "special_points": 6,
+  "special_lines": 0,
+  "corner_centroid_special": false,
+  "volume_centroid_special": false,
+  "special_elements_at_corner_centroid": 0,
+  "special_elements_at_volume_centroid": 0,
+  "same_special_elements": true,
+  "shared_plates_not_containing_L": 0,
+  "special_points_inside": [
+   {
+    "t": "27/40*x + (-11/40)",
+    "distance_from_corner_centroid": 0.05947034829551499,
+    "distance_squared_exact": "(-1/32)*x + 5/288",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      1
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 12
+   },
+   {
+    "t": "(-27/5)*x + 11/5",
+    "distance_from_corner_centroid": -0.4757627863641199,
+    "distance_squared_exact": "(-2)*x + 10/9",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      8
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 9
+   }
+  ],
+  "control_generic_centre_same": true,
+  "control_as_predicted": true,
+  "secs": 0.2,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "67": {
+  "J": 67,
+  "name": "J67_BIAUGMENTED_TRUNCATED_CUBE",
+  "field_degree": 2,
+  "minpoly": [
+   -1,
+   8,
+   16
+  ],
+  "theta": "0.1035533905932737622004221810524245196424",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 16,
+  "mirror_planes": 5,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 32,
+   "E": 60,
+   "F": 30,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 30,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 16,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "12-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 2,
+   "face_plates": 15,
+   "face_plate_classes": [
+    {
+     "count": 4,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "10-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      8,
+      8
+     ],
+     "slice": "8-gon (3 side lengths)",
+     "mirror": true
+    },
+    {
+     "count": 1,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "regular 4-gon",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 3
+  },
+  "volume": {
+   "V": 32,
+   "E": 60,
+   "F": 30,
+   "centrally_symmetric": true,
+   "mirrors": 5,
+   "plates": 30,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 16,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "12-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 2,
+   "face_plates": 15,
+   "face_plate_classes": [
+    {
+     "count": 4,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "10-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      8,
+      8
+     ],
+     "slice": "8-gon (3 side lengths)",
+     "mirror": true
+    },
+    {
+     "count": 1,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "regular 4-gon",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 3
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.3,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "71": {
+  "J": 71,
+  "name": "J71_TRIAUGMENTED_TRUNCATED_DODECAHEDRON",
+  "field_degree": 2,
+  "minpoly": [
+   8189,
+   131375,
+   15625
+  ],
+  "theta": "-8.345197894329610517749789634490323588036",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 6,
+  "mirror_planes": 3,
+  "dim_fixed_space": 1,
+  "same_centre": false,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 75,
+   "E": 135,
+   "F": 62,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 132,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "11-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (15 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (14 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "17-gon (17 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "20-gon (17 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 2,
+     "sheet": "shared",
+     "slice": "12-gon (4 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 3,
+   "face_plates": 46,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "13-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "15-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      10,
+      10
+     ],
+     "slice": "16-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "14-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "14-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      5,
+      10
+     ],
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "18-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 75,
+   "E": 135,
+   "F": 62,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 132,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "11-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (15 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (14 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "17-gon (15 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "17-gon (17 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 2,
+     "sheet": "shared",
+     "slice": "12-gon (4 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 3,
+   "face_plates": 46,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "15-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      10,
+      10
+     ],
+     "slice": "16-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "14-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "14-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      5,
+      10
+     ],
+     "slice": "14-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "18-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": false,
+  "coplanar_edge_pairs": 1395,
+  "pairs_whose_plane_contains_L": 3,
+  "special_points": 89,
+  "special_lines": 0,
+  "corner_centroid_special": false,
+  "volume_centroid_special": false,
+  "special_elements_at_corner_centroid": 0,
+  "special_elements_at_volume_centroid": 0,
+  "same_special_elements": true,
+  "shared_plates_not_containing_L": 0,
+  "special_points_inside": [
+   {
+    "t": "(-956500/8834503)*x + (-7498256/8834503)",
+    "distance_from_corner_centroid": 1.2881166625426161,
+    "distance_squared_exact": "(-256/1389)*x + 4208/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      48
+     ],
+     [
+      9,
+      50
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 108
+   },
+   {
+    "t": "(-572375/17669006)*x + (-3282581/8834503)",
+    "distance_from_corner_centroid": -2.38042581812997,
+    "distance_squared_exact": "(-946/1389)*x + (-2389/138900)",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      48
+     ],
+     [
+      13,
+      58
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "852625/17669006*x + 7030313/17669006",
+    "distance_from_corner_centroid": -0.11314187590145733,
+    "distance_squared_exact": "11/5556*x + 4073/138900",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      48
+     ],
+     [
+      26,
+      49
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 90
+   },
+   {
+    "t": "(-4434625/8834503)*x + (-72645637/17669006)",
+    "distance_from_corner_centroid": 1.8233497972022512,
+    "distance_squared_exact": "(-139/5556)*x + 108197/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      21
+     ],
+     [
+      6,
+      50
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "(-5147125/8834503)*x + (-43120556/8834503)",
+    "distance_from_corner_centroid": -0.4439341450262611,
+    "distance_squared_exact": "704/1389*x + 153719/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      58
+     ],
+     [
+      12,
+      23
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 120
+   },
+   {
+    "t": "(-40141625/256200587)*x + (-313988074/256200587)",
+    "distance_from_corner_centroid": 1.9276736718149527,
+    "distance_squared_exact": "(-485056/1168149)*x + 7321667/29203725",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      72
+     ],
+     [
+      23,
+      71
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "372250/97179533*x + (-4701766/97179533)",
+    "distance_from_corner_centroid": -1.8894627919262001,
+    "distance_squared_exact": "(-72436/168069)*x + (-111868/4201725)",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      72
+     ],
+     [
+      37,
+      70
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "(-6103625/17669006)*x + (-25309406/8834503)",
+    "distance_from_corner_centroid": 0.42209125875817755,
+    "distance_squared_exact": "224/1389*x + 211679/138900",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      72
+     ],
+     [
+      47,
+      66
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "1809125/8834503*x + 14528569/8834503",
+    "distance_from_corner_centroid": -1.514400414345531,
+    "distance_squared_exact": "(-301/1389)*x + 16841/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      3,
+      20
+     ],
+     [
+      7,
+      25
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 111
+   },
+   {
+    "t": "2277625/17669006*x + 10312894/8834503",
+    "distance_from_corner_centroid": 2.1541420663270547,
+    "distance_squared_exact": "(-736/1389)*x + 6067/27780",
+    "why": "coplanar",
+    "pair": [
+     [
+      3,
+      20
+     ],
+     [
+      28,
+      37
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "(-2359875/17669006)*x + (-8903481/8834503)",
+    "distance_from_corner_centroid": 2.510964156100145,
+    "distance_squared_exact": "(-342/463)*x + 6513/46300",
+    "why": "coplanar",
+    "pair": [
+     [
+      3,
+      20
+     ],
+     [
+      70,
+      74
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "7320875/35338012*x + 63278401/35338012",
+    "distance_from_corner_centroid": 1.453512797105018,
+    "distance_squared_exact": "(-4081/22224)*x + 322397/555600",
+    "why": "coplanar",
+    "pair": [
+     [
+      3,
+      24
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "5999750/8834503*x + 50150869/8834503",
+    "distance_from_corner_centroid": 0.21765039322334642,
+    "distance_squared_exact": "989/1389*x + 41596/6945",
+    "why": "coplanar",
+    "pair": [
+     [
+      3,
+      24
+     ],
+     [
+      13,
+      58
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 120
+   },
+   {
+    "t": "(-4678625/17669006)*x + (-37023337/17669006)",
+    "distance_from_corner_centroid": 2.6893752009866896,
+    "distance_squared_exact": "(-4309/5556)*x + 105641/138900",
+    "why": "coplanar",
+    "pair": [
+     [
+      3,
+      24
+     ],
+     [
+      14,
+      33
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "440375/8834503*x + 4375844/8834503",
+    "distance_from_corner_centroid": 1.8654669317322419,
+    "distance_squared_exact": "(-192/463)*x + 671/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      3,
+      24
+     ],
+     [
+      21,
+      49
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 130
+   },
+   {
+    "t": "412250/8834503*x + 2654469/8834503",
+    "distance_from_corner_centroid": -2.0917506835351567,
+    "distance_squared_exact": "(-731/1389)*x + (-572/34725)",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      30
+     ],
+     [
+      18,
+      27
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 130
+   },
+   {
+    "t": "(-3910375/35338012)*x + (-35157149/35338012)",
+    "distance_from_corner_centroid": -1.6797965489079327,
+    "distance_squared_exact": "(-7081/22224)*x + 90437/555600",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      30
+     ],
+     [
+      41,
+      45
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "6383875/17669006*x + 51083963/17669006",
+    "distance_from_corner_centroid": -2.9156589527896046,
+    "distance_squared_exact": "(-4669/5556)*x + 41341/27780",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      30
+     ],
+     [
+      57,
+      59
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "(-46630250/627249713)*x + (-407802826/627249713)",
+    "distance_from_corner_centroid": -0.6997236906000195,
+    "distance_squared_exact": "(-347956/7001949)*x + 13112132/175048725",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      30
+     ],
+     [
+      63,
+      64
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "5287250/8834503*x + 86706263/17669006",
+    "distance_from_corner_centroid": -2.049633549005166,
+    "distance_squared_exact": "161/5556*x + 154277/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      52
+     ],
+     [
+      22,
+      41
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "(-49746500/97179533)*x + (-421841116/97179533)",
+    "distance_from_corner_centroid": -1.6204904282191215,
+    "distance_squared_exact": "17264/168069*x + 14635472/4201725",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      52
+     ],
+     [
+      61,
+      62
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "2731000/8834503*x + 21870844/8834503",
+    "distance_from_corner_centroid": -2.4485727733082467,
+    "distance_squared_exact": "(-272/463)*x + 37952/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      5,
+      22
+     ],
+     [
+      72,
+      73
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "166625/8834503*x + 2345299/8834503",
+    "distance_from_corner_centroid": 2.5414404009477964,
+    "distance_squared_exact": "(-1081/1389)*x + (-1243/34725)",
+    "why": "coplanar",
+    "pair": [
+     [
+      6,
+      50
+     ],
+     [
+      14,
+      33
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "(-64113500/256200587)*x + (-529618774/256200587)",
+    "distance_from_corner_centroid": 0.49758072359554495,
+    "distance_squared_exact": "76244/1168149*x + 23137232/29203725",
+    "why": "coplanar",
+    "pair": [
+     [
+      6,
+      50
+     ],
+     [
+      70,
+      74
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "1362250/8834503*x + 11718119/8834503",
+    "distance_from_corner_centroid": 0.9312945727695263,
+    "distance_squared_exact": "(-91/1389)*x + 11132/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      6,
+      55
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 130
+   },
+   {
+    "t": "1452875/8834503*x + 44518801/35338012",
+    "distance_from_corner_centroid": -2.648042385459787,
+    "distance_squared_exact": "(-18031/22224)*x + 33533/138900",
+    "why": "coplanar",
+    "pair": [
+     [
+      6,
+      55
+     ],
+     [
+      17,
+      57
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "84498500/273869593*x + 717131014/273869593",
+    "distance_from_corner_centroid": 1.0281707096331236,
+    "distance_squared_exact": "33524/1334829*x + 42271472/33370725",
+    "why": "coplanar",
+    "pair": [
+     [
+      6,
+      55
+     ],
+     [
+      71,
+      72
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "7808875/17669006*x + 32339719/8834503",
+    "distance_from_corner_centroid": -0.6483750105610923,
+    "distance_squared_exact": "344/1389*x + 345467/138900",
+    "why": "coplanar",
+    "pair": [
+     [
+      13,
+      73
+     ],
+     [
+      38,
+      65
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "(-64250/782321)*x + (-525367/782321)",
+    "distance_from_corner_centroid": 0.3249961287959332,
+    "distance_squared_exact": "(-6331/2334909)*x + 4844636/58372725",
+    "why": "coplanar",
+    "pair": [
+     [
+      13,
+      73
+     ],
+     [
+      39,
+      62
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "2852125/256200587*x + 35173901/256200587",
+    "distance_from_corner_centroid": 1.0438276227438155,
+    "distance_squared_exact": "(-153181/1168149)*x + (-138463/29203725)",
+    "why": "coplanar",
+    "pair": [
+     [
+      13,
+      73
+     ],
+     [
+      43,
+      70
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "(-600250/8834503)*x + (-16397549/35338012)",
+    "distance_from_corner_centroid": 2.4217586336568724,
+    "distance_squared_exact": "(-15631/22224)*x + (-637/138900)",
+    "why": "coplanar",
+    "pair": [
+     [
+      14,
+      15
+     ],
+     [
+      41,
+      45
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "16047250/97179533*x + 144848459/97179533",
+    "distance_from_corner_centroid": 2.6451050925308244,
+    "distance_squared_exact": "(-133651/168069)*x + 1514108/4201725",
+    "why": "coplanar",
+    "pair": [
+     [
+      14,
+      15
+     ],
+     [
+      63,
+      64
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "(-509625/8834503)*x + (-4687806/8834503)",
+    "distance_from_corner_centroid": -1.157578324572441,
+    "distance_squared_exact": "(-72/463)*x + 489/11575",
+    "why": "coplanar",
+    "pair": [
+     [
+      16,
+      28
+     ],
+     [
+      34,
+      54
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 130
+   },
+   {
+    "t": "686000/8834503*x + 4685014/8834503",
+    "distance_from_corner_centroid": -2.7677241527507115,
+    "distance_squared_exact": "(-1276/1389)*x + (-208/34725)",
+    "why": "coplanar",
+    "pair": [
+     [
+      16,
+      36
+     ],
+     [
+      19,
+      54
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 126
+   },
+   {
+    "t": "(-3303375/8834503)*x + (-28436006/8834503)",
+    "distance_from_corner_centroid": -2.3122788629516924,
+    "distance_squared_exact": "(-192/463)*x + 65491/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      16,
+      74
+     ],
+     [
+      41,
+      61
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "(-2828375/8834503)*x + (-23904181/8834503)",
+    "distance_from_corner_centroid": -0.800756234799351,
+    "distance_squared_exact": "119/1389*x + 47093/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      19,
+      65
+     ],
+     [
+      56,
+      60
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "(-4024000/8834503)*x + (-33277001/8834503)",
+    "distance_from_corner_centroid": 0.8093895933789192,
+    "distance_squared_exact": "329/1389*x + 91388/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      60,
+      61
+     ],
+     [
+      65,
+      69
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "(-2649625/8834503)*x + (-22780001/8834503)",
+    "distance_from_corner_centroid": -1.7790342296453738,
+    "distance_squared_exact": "(-325/1389)*x + 210493/173625",
+    "why": "coplanar",
+    "pair": [
+     [
+      60,
+      61
+     ],
+     [
+      70,
+      74
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 129
+   },
+   {
+    "t": "(-1979000/8834503)*x + (-16091171/8834503)",
+    "distance_from_corner_centroid": 1.128540972821384,
+    "distance_squared_exact": "(-37/463)*x + 21068/34725",
+    "why": "coplanar",
+    "pair": [
+     [
+      63,
+      64
+     ],
+     [
+      66,
+      67
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 130
+   }
+  ],
+  "control_generic_centre_same": true,
+  "control_as_predicted": true,
+  "secs": 21.5,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "75": {
+  "J": 75,
+  "name": "J75_TRIGYRATE_RHOMBICOSIDODECAHEDRON",
+  "field_degree": 2,
+  "minpoly": [
+   -11,
+   24,
+   16
+  ],
+  "theta": "-1.86803398874989484820458683436563811772",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 6,
+  "mirror_planes": 3,
+  "dim_fixed_space": 1,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 60,
+   "E": 120,
+   "F": 62,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 99,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "13-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (15 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (15 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (16 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (16 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "16-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "14-gon (7 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 52,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "12-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "20-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "12-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "16-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "18-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 60,
+   "E": 120,
+   "F": 62,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 99,
+   "kind": "inherited heart",
+   "plate_classes": [
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 12,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "13-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (15 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (15 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (16 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (16 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "16-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "14-gon (7 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 52,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "12-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "20-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "12-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "16-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "18-gon (4 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "coplanar_edge_pairs": 1122,
+  "pairs_whose_plane_contains_L": 0,
+  "special_points": 75,
+  "special_lines": 0,
+  "corner_centroid_special": true,
+  "volume_centroid_special": true,
+  "special_elements_at_corner_centroid": 1,
+  "special_elements_at_volume_centroid": 1,
+  "same_special_elements": true,
+  "shared_plates_not_containing_L": 21,
+  "special_points_inside": [
+   {
+    "t": "(-7/2)*x + (-51/8)",
+    "distance_from_corner_centroid": 1.9364916731037085,
+    "distance_squared_exact": "15/4",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      8
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 105
+   },
+   {
+    "t": "0",
+    "distance_from_corner_centroid": 0.0,
+    "distance_squared_exact": "0",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      5
+     ]
+    ],
+    "same_structure_as_corner_centroid": true,
+    "kind": "inherited heart",
+    "plates": 99
+   },
+   {
+    "t": "3/2*x + 23/8",
+    "distance_from_corner_centroid": 0.8660254037844386,
+    "distance_squared_exact": "3/4",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      2
+     ],
+     [
+      18,
+      30
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 90
+   },
+   {
+    "t": "(-1)*x + (-7/4)",
+    "distance_from_corner_centroid": 1.4012585384440737,
+    "distance_squared_exact": "(-3/4)*x + 9/16",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      8
+     ],
+     [
+      20,
+      41
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "(-3/5)*x + (-19/20)",
+    "distance_from_corner_centroid": 2.0279204076466635,
+    "distance_squared_exact": "(-9/5)*x + 3/4",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      8
+     ],
+     [
+      46,
+      49
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "7/2*x + 51/8",
+    "distance_from_corner_centroid": -1.9364916731037085,
+    "distance_squared_exact": "15/4",
+    "why": "coplanar",
+    "pair": [
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      40
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 96
+   },
+   {
+    "t": "(-3/2)*x + (-23/8)",
+    "distance_from_corner_centroid": -0.8660254037844386,
+    "distance_squared_exact": "3/4",
+    "why": "coplanar",
+    "pair": [
+     [
+      1,
+      5
+     ],
+     [
+      25,
+      36
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 90
+   },
+   {
+    "t": "x + 7/4",
+    "distance_from_corner_centroid": -1.4012585384440737,
+    "distance_squared_exact": "(-3/4)*x + 9/16",
+    "why": "coplanar",
+    "pair": [
+     [
+      1,
+      39
+     ],
+     [
+      2,
+      51
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 105
+   },
+   {
+    "t": "3/5*x + 19/20",
+    "distance_from_corner_centroid": -2.0279204076466635,
+    "distance_squared_exact": "(-9/5)*x + 3/4",
+    "why": "coplanar",
+    "pair": [
+     [
+      1,
+      39
+     ],
+     [
+      28,
+      42
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "(-3)*x + (-23/4)",
+    "distance_from_corner_centroid": -1.7320508075688772,
+    "distance_squared_exact": "3",
+    "why": "coplanar",
+    "pair": [
+     [
+      1,
+      39
+     ],
+     [
+      48,
+      58
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "1/10*x + 13/40",
+    "distance_from_corner_centroid": 1.640622073025922,
+    "distance_squared_exact": "(-6/5)*x + 9/20",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      27
+     ],
+     [
+      16,
+      23
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "x + 2",
+    "distance_from_corner_centroid": 1.5666546730064754,
+    "distance_squared_exact": "(-15/16)*x + 45/64",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      51
+     ],
+     [
+      16,
+      36
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "5/6*x + 41/24",
+    "distance_from_corner_centroid": 1.8001977627471544,
+    "distance_squared_exact": "(-4/3)*x + 3/4",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      51
+     ],
+     [
+      22,
+      23
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 118
+   },
+   {
+    "t": "4/5*x + 8/5",
+    "distance_from_corner_centroid": 1.2533237384051803,
+    "distance_squared_exact": "(-3/5)*x + 9/20",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      51
+     ],
+     [
+      30,
+      52
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "7/10*x + 51/40",
+    "distance_from_corner_centroid": -0.3872983346207417,
+    "distance_squared_exact": "3/20",
+    "why": "coplanar",
+    "pair": [
+     [
+      3,
+      13
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 114
+   },
+   {
+    "t": "(-1)*x + (-2)",
+    "distance_from_corner_centroid": -1.5666546730064754,
+    "distance_squared_exact": "(-15/16)*x + 45/64",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      12
+     ],
+     [
+      6,
+      17
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 111
+   },
+   {
+    "t": "(-7/10)*x + (-51/40)",
+    "distance_from_corner_centroid": 0.3872983346207417,
+    "distance_squared_exact": "3/20",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      12
+     ],
+     [
+      14,
+      43
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "(-11/10)*x + (-87/40)",
+    "distance_from_corner_centroid": -1.426528819162068,
+    "distance_squared_exact": "(-18/25)*x + 69/100",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      12
+     ],
+     [
+      45,
+      54
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "13/22*x + 89/88",
+    "distance_from_corner_centroid": -1.0978267010306388,
+    "distance_squared_exact": "(-60/121)*x + 135/484",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      47
+     ],
+     [
+      5,
+      35
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 108
+   },
+   {
+    "t": "(-1/2)*x + (-23/24)",
+    "distance_from_corner_centroid": -0.28867513459481287,
+    "distance_squared_exact": "1/12",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      47
+     ],
+     [
+      14,
+      18
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "(-1/10)*x + (-13/40)",
+    "distance_from_corner_centroid": -1.640622073025922,
+    "distance_squared_exact": "(-6/5)*x + 9/20",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      48
+     ],
+     [
+      14,
+      15
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 111
+   },
+   {
+    "t": "(-15/82)*x + (-107/328)",
+    "distance_from_corner_centroid": 0.1839396543141464,
+    "distance_squared_exact": "(-18/1681)*x + 93/6724",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      55
+     ],
+     [
+      14,
+      30
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "17/58*x + 141/232",
+    "distance_from_corner_centroid": 0.7150464741097039,
+    "distance_squared_exact": "(-180/841)*x + 375/3364",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      55
+     ],
+     [
+      16,
+      36
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 114
+   },
+   {
+    "t": "5/2*x + 37/8",
+    "distance_from_corner_centroid": -0.535233134659635,
+    "distance_squared_exact": "3/4*x + 27/16",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      55
+     ],
+     [
+      31,
+      35
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 111
+   },
+   {
+    "t": "(-5/6)*x + (-41/24)",
+    "distance_from_corner_centroid": -1.8001977627471544,
+    "distance_squared_exact": "(-4/3)*x + 3/4",
+    "why": "coplanar",
+    "pair": [
+     [
+      5,
+      6
+     ],
+     [
+      19,
+      21
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 115
+   },
+   {
+    "t": "(-19/22)*x + (-147/88)",
+    "distance_from_corner_centroid": -0.678494214994104,
+    "distance_squared_exact": "(-45/484)*x + 555/1936",
+    "why": "coplanar",
+    "pair": [
+     [
+      5,
+      6
+     ],
+     [
+      48,
+      58
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "1/6*x + 5/24",
+    "distance_from_corner_centroid": -1.2228474935575286,
+    "distance_squared_exact": "(-2/3)*x + 1/4",
+    "why": "coplanar",
+    "pair": [
+     [
+      9,
+      17
+     ],
+     [
+      28,
+      42
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 118
+   },
+   {
+    "t": "(-45/58)*x + (-305/232)",
+    "distance_from_corner_centroid": 1.5988925231808415,
+    "distance_squared_exact": "(-900/841)*x + 1875/3364",
+    "why": "coplanar",
+    "pair": [
+     [
+      15,
+      16
+     ],
+     [
+      15,
+      24
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 114
+   },
+   {
+    "t": "(-5/2)*x + (-37/8)",
+    "distance_from_corner_centroid": 0.535233134659635,
+    "distance_squared_exact": "3/4*x + 27/16",
+    "why": "coplanar",
+    "pair": [
+     [
+      15,
+      16
+     ],
+     [
+      16,
+      36
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 114
+   },
+   {
+    "t": "(-29/82)*x + (-185/328)",
+    "distance_from_corner_centroid": 1.1470601880608293,
+    "distance_squared_exact": "(-966/1681)*x + 1629/6724",
+    "why": "coplanar",
+    "pair": [
+     [
+      15,
+      16
+     ],
+     [
+      27,
+      48
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "(-9/10)*x + (-191/120)",
+    "distance_from_corner_centroid": 1.0632718038362963,
+    "distance_squared_exact": "(-2/5)*x + 23/60",
+    "why": "coplanar",
+    "pair": [
+     [
+      15,
+      24
+     ],
+     [
+      26,
+      44
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 118
+   },
+   {
+    "t": "(-24/19)*x + (-43/19)",
+    "distance_from_corner_centroid": 1.145186951413451,
+    "distance_squared_exact": "(-135/361)*x + 885/1444",
+    "why": "coplanar",
+    "pair": [
+     [
+      15,
+      24
+     ],
+     [
+      27,
+      29
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "(-1/2)*x + (-7/8)",
+    "distance_from_corner_centroid": 0.7006292692220368,
+    "distance_squared_exact": "(-3/16)*x + 9/64",
+    "why": "coplanar",
+    "pair": [
+     [
+      15,
+      24
+     ],
+     [
+      55,
+      57
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 117
+   },
+   {
+    "t": "(-1/6)*x + (-5/24)",
+    "distance_from_corner_centroid": 1.2228474935575286,
+    "distance_squared_exact": "(-2/3)*x + 1/4",
+    "why": "coplanar",
+    "pair": [
+     [
+      16,
+      36
+     ],
+     [
+      27,
+      29
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 118
+   },
+   {
+    "t": "1/2*x + 23/24",
+    "distance_from_corner_centroid": 0.28867513459481287,
+    "distance_squared_exact": "1/12",
+    "why": "coplanar",
+    "pair": [
+     [
+      30,
+      52
+     ],
+     [
+      38,
+      56
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 118
+   }
+  ],
+  "control_generic_centre_same": false,
+  "control_as_predicted": true,
+  "secs": 16.1,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "79": {
+  "J": 79,
+  "name": "J79_BIGYRATE_DIMINISHED_RHOMBICOSIDODECAHEDRON",
+  "field_degree": 2,
+  "minpoly": [
+   -149,
+   2783,
+   14641
+  ],
+  "theta": "0.04355793248965638614106448359904604765128",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 2,
+  "mirror_planes": 1,
+  "dim_fixed_space": 2,
+  "same_centre": false,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 55,
+   "E": 105,
+   "F": 52,
+   "centrally_symmetric": false,
+   "mirrors": 1,
+   "plates": 105,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 10,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (16 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (15 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (14 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "11-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (14 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (14 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (16 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (18 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (7 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 42,
+   "face_plate_classes": [
+    {
+     "count": 4,
+     "faces": [
+      3
+     ],
+     "slice": "13-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      3
+     ],
+     "slice": "13-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      3
+     ],
+     "slice": "12-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "12-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "16-gon (14 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "16-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "16-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "16-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "14-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "14-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      4
+     ],
+     "slice": "16-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5,
+      10
+     ],
+     "slice": "20-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "16-gon (6 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 55,
+   "E": 105,
+   "F": 52,
+   "centrally_symmetric": false,
+   "mirrors": 1,
+   "plates": 105,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 10,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 8,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (14 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 5,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (14 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (15 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (16 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "11-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (13 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "15-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "16-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "18-gon (14 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "14-gon (7 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 42,
+   "face_plate_classes": [
+    {
+     "count": 4,
+     "faces": [
+      3
+     ],
+     "slice": "13-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      3
+     ],
+     "slice": "13-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 4,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      3
+     ],
+     "slice": "12-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (12 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "10-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "12-gon (10 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (11 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "14-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      4
+     ],
+     "slice": "16-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "16-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "16-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "14-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3
+     ],
+     "slice": "16-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "14-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      4
+     ],
+     "slice": "16-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5,
+      10
+     ],
+     "slice": "20-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "16-gon (6 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": false,
+  "coplanar_edge_pairs": 964,
+  "pairs_whose_plane_contains_L": 0,
+  "special_points": 21,
+  "special_lines": 173,
+  "corner_centroid_special": false,
+  "volume_centroid_special": false,
+  "special_elements_at_corner_centroid": 0,
+  "special_elements_at_volume_centroid": 0,
+  "same_special_elements": true,
+  "shared_plates_not_containing_L": 0,
+  "special_points_inside": [
+   {
+    "t": "(-363/1250)*x + 39/625|484/625*x + 17/1250",
+    "distance_from_corner_centroid": 0.18768844370061458,
+    "distance_squared_exact": "3/25*x + 3/100",
+    "why": "swap",
+    "pair": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 84
+   },
+   {
+    "t": "242/375*x + (-52/375)|121/125*x + (-27/250)",
+    "distance_from_corner_centroid": 0.354358047102778,
+    "distance_squared_exact": "(-27/50)*x + 41/275",
+    "why": "swap",
+    "pair": [
+     [
+      0,
+      10
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 100
+   },
+   {
+    "t": "(-121/30)*x + (-16/75)|847/250*x + (-31/125)",
+    "distance_from_corner_centroid": 1.817311368112613,
+    "distance_squared_exact": "289/25*x + 3079/1100",
+    "why": "swap",
+    "pair": [
+     [
+      0,
+      10
+     ],
+     [
+      14,
+      33
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 94
+   },
+   {
+    "t": "4477/750*x + 14/375|(-968/375)*x + 163/375",
+    "distance_from_corner_centroid": 1.3274909616328345,
+    "distance_squared_exact": "427/75*x + 4997/3300",
+    "why": "swap",
+    "pair": [
+     [
+      0,
+      10
+     ],
+     [
+      26,
+      39
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 100
+   },
+   {
+    "t": "5929/1875*x + (-974/1875)|(-2783/625)*x + 23/625",
+    "distance_from_corner_centroid": 1.4645579401504591,
+    "distance_squared_exact": "548/75*x + 137/75",
+    "why": "swap",
+    "pair": [
+     [
+      0,
+      10
+     ],
+     [
+      28,
+      48
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 82
+   },
+   {
+    "t": "(-2299/1875)*x + 494/1875|363/625*x + 169/1250",
+    "distance_from_corner_centroid": 0.6669964604486466,
+    "distance_squared_exact": "39/50*x + 113/275",
+    "why": "swap",
+    "pair": [
+     [
+      1,
+      36
+     ],
+     [
+      2,
+      47
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 92
+   },
+   {
+    "t": "(-24563/3750)*x + 164/1875|7744/1875*x + (-764/1875)",
+    "distance_from_corner_centroid": 0.9624217575109908,
+    "distance_squared_exact": "196/75*x + 2681/3300",
+    "why": "swap",
+    "pair": [
+     [
+      1,
+      36
+     ],
+     [
+      14,
+      33
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 96
+   },
+   {
+    "t": "12947/3750*x + 634/1875|(-2299/1250)*x + 172/625",
+    "distance_from_corner_centroid": 1.9031382664892913,
+    "distance_squared_exact": "322/25*x + 3367/1100",
+    "why": "swap",
+    "pair": [
+     [
+      1,
+      36
+     ],
+     [
+      26,
+      39
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 102
+   },
+   {
+    "t": "242/375*x + (-82/375)|(-2783/750)*x + (-46/375)",
+    "distance_from_corner_centroid": 1.373535212314143,
+    "distance_squared_exact": "482/75*x + 241/150",
+    "why": "swap",
+    "pair": [
+     [
+      1,
+      36
+     ],
+     [
+      28,
+      48
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 96
+   },
+   {
+    "t": "(-9317/1875)*x + (-23/1875)|3993/1250*x + (-79/625)",
+    "distance_from_corner_centroid": 1.55024544529202,
+    "distance_squared_exact": "614/75*x + 307/150",
+    "why": "swap",
+    "pair": [
+     [
+      2,
+      47
+     ],
+     [
+      14,
+      33
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 96
+   },
+   {
+    "t": "2783/1250*x + (-199/625)|(-2904/625)*x + 99/625",
+    "distance_from_corner_centroid": 1.1160512049341968,
+    "distance_squared_exact": "59/15*x + 709/660",
+    "why": "swap",
+    "pair": [
+     [
+      2,
+      47
+     ],
+     [
+      28,
+      48
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 98
+   },
+   {
+    "t": "(-7018/1875)*x + 1208/1875|3751/625*x + (-6/625)",
+    "distance_from_corner_centroid": 1.6314386048023846,
+    "distance_squared_exact": "136/15*x + 34/15",
+    "why": "swap",
+    "pair": [
+     [
+      3,
+      11
+     ],
+     [
+      17,
+      31
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 75
+   },
+   {
+    "t": "(-3509/625)*x + (-71/625)|8107/1875*x + (-992/1875)",
+    "distance_from_corner_centroid": 1.3511533248870122,
+    "distance_squared_exact": "449/75*x + 1291/825",
+    "why": "swap",
+    "pair": [
+     [
+      4,
+      5
+     ],
+     [
+      14,
+      33
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 82
+   },
+   {
+    "t": "8228/1875*x + 257/1875|(-2057/1250)*x + 96/625",
+    "distance_from_corner_centroid": 1.55024544529202,
+    "distance_squared_exact": "614/75*x + 307/150",
+    "why": "swap",
+    "pair": [
+     [
+      4,
+      5
+     ],
+     [
+      26,
+      39
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 98
+   },
+   {
+    "t": "5929/3750*x + (-787/1875)|(-13189/3750)*x + (-458/1875)",
+    "distance_from_corner_centroid": 1.669119123217256,
+    "distance_squared_exact": "49/5*x + 519/220",
+    "why": "swap",
+    "pair": [
+     [
+      4,
+      5
+     ],
+     [
+      28,
+      48
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 94
+   },
+   {
+    "t": "(-2299/1875)*x + (-811/1875)|(-121/625)*x + (-403/1250)",
+    "distance_from_corner_centroid": 1.5143811623222159,
+    "distance_squared_exact": "391/50*x + 537/275",
+    "why": "swap",
+    "pair": [
+     [
+      13,
+      22
+     ],
+     [
+      42,
+      54
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 102
+   },
+   {
+    "t": "12947/1875*x + (-457/1875)|(-8833/1250)*x + 373/1250",
+    "distance_from_corner_centroid": 0.4319181608361997,
+    "distance_squared_exact": "(-1/10)*x + 21/110",
+    "why": "swap",
+    "pair": [
+     [
+      26,
+      39
+     ],
+     [
+      28,
+      48
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 96
+   }
+  ],
+  "control_generic_centre_same": true,
+  "control_as_predicted": true,
+  "secs": 5.7,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "83": {
+  "J": 83,
+  "name": "J83_TRIDIMINISHED_RHOMBICOSIDODECAHEDRON",
+  "field_degree": 2,
+  "minpoly": [
+   1,
+   30,
+   100
+  ],
+  "theta": "-0.03819660112501051517954131656343618822797",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 6,
+  "mirror_planes": 3,
+  "dim_fixed_space": 1,
+  "same_centre": false,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 45,
+   "E": 75,
+   "F": 32,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 75,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 9,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "11-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 22,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "9-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "8-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      5,
+      10
+     ],
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "8-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "volume": {
+   "V": 45,
+   "E": 75,
+   "F": 32,
+   "centrally_symmetric": false,
+   "mirrors": 3,
+   "plates": 75,
+   "kind": "non-heart",
+   "plate_classes": [
+    {
+     "count": 12,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 9,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "10-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "11-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (8 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "13-gon (9 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 6,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "12-gon (7 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "6-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "edges_per_plate": 1,
+     "sheet": "single",
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    }
+   ],
+   "plates_on_mirrors": 0,
+   "face_plates": 22,
+   "face_plate_classes": [
+    {
+     "count": 6,
+     "faces": [
+      4
+     ],
+     "slice": "9-gon (6 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      3
+     ],
+     "slice": "8-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "8-gon (5 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      4
+     ],
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      5,
+      10
+     ],
+     "slice": "12-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 3,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "8-gon (4 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    }
+   ],
+   "face_plates_on_mirrors": 0
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "coplanar_edge_pairs": 693,
+  "pairs_whose_plane_contains_L": 0,
+  "special_points": 40,
+  "special_lines": 0,
+  "corner_centroid_special": false,
+  "volume_centroid_special": false,
+  "special_elements_at_corner_centroid": 0,
+  "special_elements_at_volume_centroid": 0,
+  "same_special_elements": true,
+  "shared_plates_not_containing_L": 0,
+  "special_points_inside": [
+   {
+    "t": "(-40/3)*x",
+    "distance_from_corner_centroid": 2.065591117977289,
+    "distance_squared_exact": "64/15",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      7
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 66
+   },
+   {
+    "t": "(-5/6)*x",
+    "distance_from_corner_centroid": 0.12909944487358055,
+    "distance_squared_exact": "1/60",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 54
+   },
+   {
+    "t": "20/3*x + 1/2",
+    "distance_from_corner_centroid": 0.9951248486580192,
+    "distance_squared_exact": "2*x + 16/15",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      2
+     ],
+     [
+      14,
+      24
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 51
+   },
+   {
+    "t": "(-10/3)*x + 1/4",
+    "distance_from_corner_centroid": 1.5303579833176542,
+    "distance_squared_exact": "17/2*x + 8/3",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      7
+     ],
+     [
+      16,
+      33
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 72
+   },
+   {
+    "t": "(-5/6)*x + 1/2",
+    "distance_from_corner_centroid": 2.157019852520244,
+    "distance_squared_exact": "20*x + 65/12",
+    "why": "coplanar",
+    "pair": [
+     [
+      0,
+      7
+     ],
+     [
+      35,
+      37
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 72
+   },
+   {
+    "t": "35/3*x",
+    "distance_from_corner_centroid": -1.8073922282301278,
+    "distance_squared_exact": "49/15",
+    "why": "coplanar",
+    "pair": [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      32
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 51
+   },
+   {
+    "t": "(-25/3)*x + (-1/2)",
+    "distance_from_corner_centroid": -0.7369259589108581,
+    "distance_squared_exact": "(-2)*x + 7/15",
+    "why": "coplanar",
+    "pair": [
+     [
+      1,
+      4
+     ],
+     [
+      20,
+      28
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 57
+   },
+   {
+    "t": "5/3*x + (-1/4)",
+    "distance_from_corner_centroid": -1.272159093570493,
+    "distance_squared_exact": "13/2*x + 28/15",
+    "why": "coplanar",
+    "pair": [
+     [
+      1,
+      31
+     ],
+     [
+      2,
+      39
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 60
+   },
+   {
+    "t": "(-5/6)*x + (-1/2)",
+    "distance_from_corner_centroid": -1.8988209627730832,
+    "distance_squared_exact": "16*x + 253/60",
+    "why": "coplanar",
+    "pair": [
+     [
+      1,
+      31
+     ],
+     [
+      22,
+      34
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 72
+   },
+   {
+    "t": "5/3*x + 1/2",
+    "distance_from_corner_centroid": 1.7697215178995027,
+    "distance_squared_exact": "14*x + 11/3",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      21
+     ],
+     [
+      12,
+      19
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 72
+   },
+   {
+    "t": "65/12*x + 5/8",
+    "distance_from_corner_centroid": 1.695754117880056,
+    "distance_squared_exact": "95/8*x + 799/240",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      39
+     ],
+     [
+      12,
+      28
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 72
+   },
+   {
+    "t": "5*x + 2/3",
+    "distance_from_corner_centroid": 1.9292972076207349,
+    "distance_squared_exact": "16*x + 13/3",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      39
+     ],
+     [
+      18,
+      19
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 73
+   },
+   {
+    "t": "25/6*x + 1/2",
+    "distance_from_corner_centroid": 1.382423183278761,
+    "distance_squared_exact": "8*x + 133/60",
+    "why": "coplanar",
+    "pair": [
+     [
+      2,
+      39
+     ],
+     [
+      24,
+      40
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 72
+   },
+   {
+    "t": "5/3*x",
+    "distance_from_corner_centroid": -0.2581988897471611,
+    "distance_squared_exact": "1/15",
+    "why": "coplanar",
+    "pair": [
+     [
+      3,
+      11
+     ],
+     [
+      6,
+      9
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 69
+   },
+   {
+    "t": "(-20/3)*x + (-2/3)",
+    "distance_from_corner_centroid": -1.6710983178735737,
+    "distance_squared_exact": "32/3*x + 16/5",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      5
+     ],
+     [
+      15,
+      17
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 73
+   },
+   {
+    "t": "(-85/12)*x + (-5/8)",
+    "distance_from_corner_centroid": -1.437555228132895,
+    "distance_squared_exact": "55/8*x + 559/240",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      5
+     ],
+     [
+      22,
+      34
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 72
+   },
+   {
+    "t": "(-10/3)*x + (-1/2)",
+    "distance_from_corner_centroid": -1.5115226281523415,
+    "distance_squared_exact": "10*x + 8/3",
+    "why": "coplanar",
+    "pair": [
+     [
+      4,
+      27
+     ],
+     [
+      17,
+      34
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 69
+   },
+   {
+    "t": "(-5/3)*x + (-1/3)",
+    "distance_from_corner_centroid": -1.093748048683948,
+    "distance_squared_exact": "16/3*x + 7/5",
+    "why": "coplanar",
+    "pair": [
+     [
+      8,
+      13
+     ],
+     [
+      22,
+      34
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 73
+   },
+   {
+    "t": "55/6*x + 1/4",
+    "distance_from_corner_centroid": -0.40613368978605435,
+    "distance_squared_exact": "(-13/2)*x + (-1/12)",
+    "why": "coplanar",
+    "pair": [
+     [
+      8,
+      13
+     ],
+     [
+      30,
+      43
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 72
+   },
+   {
+    "t": "1/3",
+    "distance_from_corner_centroid": 1.3519469384311091,
+    "distance_squared_exact": "8*x + 32/15",
+    "why": "coplanar",
+    "pair": [
+     [
+      12,
+      28
+     ],
+     [
+      21,
+      23
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 73
+   },
+   {
+    "t": "5/3*x + 1/6",
+    "distance_from_corner_centroid": 0.4177745794683934,
+    "distance_squared_exact": "2/3*x + 1/5",
+    "why": "coplanar",
+    "pair": [
+     [
+      24,
+      40
+     ],
+     [
+      30,
+      43
+     ]
+    ],
+    "same_structure_as_corner_centroid": false,
+    "kind": "inherited heart",
+    "plates": 73
+   }
+  ],
+  "control_generic_centre_same": true,
+  "control_as_predicted": true,
+  "secs": 3.2,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ },
+ "87": {
+  "J": 87,
+  "error": "RuntimeError('no field found')"
+ },
+ "91": {
+  "J": 91,
+  "name": "J91_BILUNABIROTUNDA",
+  "field_degree": 2,
+  "minpoly": [
+   1,
+   -12,
+   16
+  ],
+  "theta": "0.6545084971874737120511467085914095294301",
+  "checks": {
+   "rank3_gram": true,
+   "centroid_zero": true,
+   "euler": true,
+   "edge_in_two_faces": true,
+   "edges_unit": true,
+   "faces_planar": true,
+   "faces_supporting": true,
+   "faces_regular": true
+  },
+  "group_order": 8,
+  "mirror_planes": 3,
+  "dim_fixed_space": 0,
+  "same_centre": true,
+  "volume_centroid_interior": true,
+  "corner": {
+   "V": 14,
+   "E": 26,
+   "F": 14,
+   "centrally_symmetric": true,
+   "mirrors": 3,
+   "plates": 9,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 6,
+     "sheet": "full",
+     "slice": "6-gon (1 side length)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "8-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 1,
+   "face_plates": 7,
+   "face_plate_classes": [
+    {
+     "count": 2,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "10-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "4-gon (1 side length)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "4-gon (1 side length)",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 1
+  },
+  "volume": {
+   "V": 14,
+   "E": 26,
+   "F": 14,
+   "centrally_symmetric": true,
+   "mirrors": 3,
+   "plates": 9,
+   "kind": "heart",
+   "plate_classes": [
+    {
+     "count": 4,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "6-gon (2 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "edges_per_plate": 6,
+     "sheet": "full",
+     "slice": "6-gon (1 side length)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "edges_per_plate": 2,
+     "sheet": "full",
+     "slice": "8-gon (2 side lengths)",
+     "mirror": true
+    }
+   ],
+   "plates_on_mirrors": 1,
+   "face_plates": 7,
+   "face_plate_classes": [
+    {
+     "count": 2,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "10-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      3,
+      3
+     ],
+     "slice": "4-gon (1 side length)",
+     "mirror": false
+    },
+    {
+     "count": 2,
+     "faces": [
+      5,
+      5
+     ],
+     "slice": "8-gon (3 side lengths)",
+     "mirror": false
+    },
+    {
+     "count": 1,
+     "faces": [
+      4,
+      4
+     ],
+     "slice": "4-gon (1 side length)",
+     "mirror": true
+    }
+   ],
+   "face_plates_on_mirrors": 1
+  },
+  "structure_equal": true,
+  "slices_equal": true,
+  "secs": 0.1,
+  "agrees_24nov": {
+   "corner": true,
+   "volume": true,
+   "same_centre": true
+  }
+ }
+}

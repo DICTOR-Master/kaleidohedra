@@ -1,0 +1,204 @@
+not converged: []
+STEP polished 23
+not converged: []
+STEP polished 23
+not converged: []
+STEP polished 23
+PROGRESS 0.043 J4 deg 2 checks True group 8 dimL 1 kind non-heart plates 20 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.1s
+PROGRESS 0.087 J8 deg 2 checks True group 8 dimL 1 kind inherited heart plates 10 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.1s
+not converged: []
+STEP polished 23
+PROGRESS 0.130 J12 deg 1 checks True group 12 dimL 0 kind inherited heart plates 4 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.0s
+PROGRESS 0.043 J1 deg 1 checks True group 8 dimL 1 kind inherited heart plates 6 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.0s
+PROGRESS 0.043 J2 deg 2 checks True group 10 dimL 1 kind non-heart plates 10 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.0s
+PROGRESS 0.174 J16 deg 4 checks True group 20 dimL 0 kind inherited heart plates 15 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+PROGRESS 0.087 J6 deg 2 checks True group 10 dimL 1 kind non-heart plates 35 same_centre True struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.1s
+PROGRESS 0.087 J5 deg 2 checks True group 10 dimL 1 kind non-heart plates 25 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.2s
+PROGRESS 0.130 J10 deg 4 checks True group 8 dimL 1 kind inherited heart plates 18 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.1s
+PROGRESS 0.174 J14 deg 2 checks True group 12 dimL 0 kind inherited heart plates 9 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.0s
+PROGRESS 0.043 J3 deg 1 checks True group 6 dimL 1 kind non-heart plates 15 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.1s
+PROGRESS 0.130 J9 deg 4 checks True group 10 dimL 1 kind inherited heart plates 15 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.2s
+PROGRESS 0.174 J13 deg 2 checks True group 20 dimL 0 kind inherited heart plates 6 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.0s
+PROGRESS 0.087 J7 deg 2 checks True group 6 dimL 1 kind inherited heart plates 9 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.1s
+PROGRESS 0.217 J17 deg 4 checks True group 16 dimL 0 kind inherited heart plates 20 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+PROGRESS 0.217 J18 deg 2 checks True group 6 dimL 1 kind inherited heart plates 24 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.2s
+PROGRESS 0.130 J11 deg 2 checks True group 10 dimL 1 kind non-heart plates 25 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.3s
+PROGRESS 0.174 J15 deg 2 checks True group 16 dimL 0 kind heart plates 6 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+PROGRESS 0.217 J20 deg 4 checks True group 10 dimL 1 kind inherited heart plates 40 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 1.0s
+PROGRESS 0.261 J22 deg 4 checks True group 6 dimL 1 kind non-heart plates 33 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.7s
+PROGRESS 0.304 J26 deg 1 checks True group 8 dimL 0 kind inherited heart plates 7 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.0s
+PROGRESS 0.217 J19 deg 2 checks True group 8 dimL 1 kind inherited heart plates 32 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.6s
+PROGRESS 0.348 J30 deg 2 checks True group 20 dimL 0 kind inherited heart plates 21 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.2s
+PROGRESS 0.391 J34 deg 2 checks True group 20 dimL 0 kind inherited heart plates 11 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.7s
+PROGRESS 0.261 J21 deg 4 checks True group 10 dimL 1 kind inherited heart plates 50 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 1.6s
+PROGRESS 0.435 J38 deg 4 checks True group 20 dimL 0 kind inherited heart plates 45 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.4s
+Traceback (most recent call last):
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 515, in <module>
+    row = run(j, data[str(j)], digits, ref.get(j))
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 436, in run
+    S = build(entry, digits)
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 153, in build
+    p, th, rec = find_field(vals, digits, int(os.environ.get('DMAX', '40')))
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 92, in find_field
+    raise RuntimeError("no field found")
+RuntimeError: no field found
+PROGRESS 0.304 J25 deg None checks False group None dimL None kind None plates None same_centre None struct_equal None special(c,v) None,None agrees24 None ctrl None Nones
+PROGRESS 0.348 J29 deg 2 checks True group 16 dimL 0 kind inherited heart plates 17 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+PROGRESS 0.478 J42 deg 4 checks True group 20 dimL 0 kind inherited heart plates 65 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.7s
+PROGRESS 0.391 J33 deg 2 checks True group 10 dimL 1 kind non-heart plates 50 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.5s
+PROGRESS 0.435 J37 deg 2 checks True group 16 dimL 0 kind inherited heart plates 36 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.3s
+PROGRESS 0.522 J46 deg 8 checks True group 10 dimL 0 kind non-heart plates 70 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 3.2s
+PROGRESS 0.478 J41 deg 4 checks True group 10 dimL 1 kind inherited heart plates 65 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 2.7s
+PROGRESS 0.565 J50 deg 2 checks True group 4 dimL 1 kind non-heart plates 17 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.1s
+PROGRESS 0.609 J54 deg 2 checks True group 4 dimL 1 kind inherited heart plates 20 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.2s
+PROGRESS 0.652 J58 deg 2 checks True group 10 dimL 1 kind inherited heart plates 25 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.3s
+PROGRESS 0.696 J62 deg 2 checks True group 4 dimL 1 kind inherited heart plates 19 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.1s
+PROGRESS 0.261 J24 deg 8 checks True group 10 dimL 1 kind non-heart plates 55 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 6.2s
+PROGRESS 0.304 J28 deg 2 checks True group 16 dimL 0 kind heart plates 13 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+PROGRESS 0.261 J23 deg 8 checks True group 8 dimL 1 kind non-heart plates 44 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 6.3s
+PROGRESS 0.522 J45 deg 8 checks True group 8 dimL 0 kind non-heart plates 56 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 1.3s
+PROGRESS 0.565 J49 deg 2 checks True group 4 dimL 1 kind inherited heart plates 11 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.0s
+PROGRESS 0.304 J27 deg 1 checks True group 12 dimL 0 kind inherited heart plates 7 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+PROGRESS 0.739 J66 deg 2 checks True group 8 dimL 1 kind inherited heart plates 46 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.6s
+PROGRESS 0.348 J31 deg 2 checks True group 20 dimL 0 kind heart plates 11 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.2s
+PROGRESS 0.609 J53 deg 4 checks True group 4 dimL 1 kind non-heart plates 23 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.3s
+PROGRESS 0.348 J32 deg 2 checks True group 10 dimL 1 kind non-heart plates 50 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.7s
+PROGRESS 0.652 J57 deg 2 checks True group 12 dimL 0 kind inherited heart plates 15 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+PROGRESS 0.391 J35 deg 2 checks True group 12 dimL 0 kind inherited heart plates 27 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.2s
+PROGRESS 0.391 J36 deg 2 checks True group 12 dimL 0 kind heart plates 18 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+PROGRESS 0.435 J39 deg 4 checks True group 20 dimL 0 kind heart plates 30 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.6s
+PROGRESS 0.696 J61 deg 2 checks True group 6 dimL 1 kind inherited heart plates 39 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.8s
+PROGRESS 0.739 J65 deg 1 checks True group 6 dimL 1 kind non-heart plates 27 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.2s
+PROGRESS 0.478 J43 deg 4 checks True group 20 dimL 0 kind heart plates 40 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.8s
+PROGRESS 0.783 J69 deg 2 checks True group 20 dimL 0 kind heart plates 60 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 1.4s
+Traceback (most recent call last):
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 515, in <module>
+    row = run(j, data[str(j)], digits, ref.get(j))
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 436, in run
+    S = build(entry, digits)
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 153, in build
+    p, th, rec = find_field(vals, digits, int(os.environ.get('DMAX', '40')))
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 92, in find_field
+    raise RuntimeError("no field found")
+RuntimeError: no field found
+PROGRESS 0.522 J47 deg None checks False group None dimL None kind None plates None same_centre None struct_equal None special(c,v) None,None agrees24 None ctrl None Nones
+PROGRESS 0.565 J51 deg 2 checks True group 12 dimL 0 kind inherited heart plates 15 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+PROGRESS 0.435 J40 deg 4 checks True group 10 dimL 1 kind inherited heart plates 65 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 2.6s
+PROGRESS 0.609 J55 deg 2 checks True group 8 dimL 0 kind heart plates 11 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+PROGRESS 0.652 J59 deg 2 checks True group 20 dimL 0 kind heart plates 15 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.2s
+PROGRESS 0.478 J44 deg 4 checks True group 6 dimL 0 kind non-heart plates 42 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.2s
+PROGRESS 0.696 J63 deg 2 checks True group 6 dimL 1 kind non-heart plates 15 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.2s
+PROGRESS 0.739 J67 deg 2 checks True group 16 dimL 0 kind heart plates 30 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.3s
+PROGRESS 0.826 J73 deg 2 checks True group 20 dimL 0 kind heart plates 60 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 3.6s
+PROGRESS 0.522 J48 deg 8 checks True group 10 dimL 0 kind non-heart plates 90 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 3.6s
+PROGRESS 0.565 J52 deg 4 checks True group 4 dimL 1 kind inherited heart plates 17 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.2s
+PROGRESS 0.609 J56 deg 2 checks True group 4 dimL 1 kind non-heart plates 26 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.2s
+PROGRESS 0.652 J60 deg 2 checks True group 4 dimL 1 kind inherited heart plates 36 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.5s
+PROGRESS 0.696 J64 deg 4 checks True group 6 dimL 1 kind inherited heart plates 15 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.2s
+PROGRESS 0.783 J70 deg 2 checks True group 4 dimL 1 kind inherited heart plates 116 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 10.3s
+PROGRESS 0.870 J77 deg 2 checks True group 10 dimL 1 kind non-heart plates 105 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 4.3s
+PROGRESS 0.739 J68 deg 2 checks True group 10 dimL 1 kind inherited heart plates 100 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 3.3s
+PROGRESS 0.913 J81 deg 2 checks True group 4 dimL 1 kind inherited heart plates 88 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 4.1s
+PROGRESS 0.957 J85 deg 6 checks True group 16 dimL 0 kind inherited heart plates 36 same_centre True struct_equal True special(c,v) None,None agrees24 None ctrl None 0.5s
+PROGRESS 0.783 J72 deg 2 checks True group 10 dimL 1 kind inherited heart plates 75 same_centre True struct_equal True special(c,v) True,True agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl False 6.4s
+PROGRESS 0.826 J76 deg 2 checks True group 10 dimL 1 kind non-heart plates 105 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 3.4s
+PROGRESS 0.826 J74 deg 2 checks True group 4 dimL 1 kind inherited heart plates 88 same_centre True struct_equal True special(c,v) True,True agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl False 11.3s
+PROGRESS 0.870 J80 deg 2 checks True group 20 dimL 0 kind heart plates 45 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 1.9s
+PROGRESS 0.913 J84 deg 3 checks True group 8 dimL 0 kind inherited heart plates 14 same_centre True struct_equal True special(c,v) None,None agrees24 None ctrl None 0.0s
+PROGRESS 0.783 J71 deg 2 checks True group 6 dimL 1 kind inherited heart plates 132 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 21.5s
+Traceback (most recent call last):
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 515, in <module>
+    row = run(j, data[str(j)], digits, ref.get(j))
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 436, in run
+    S = build(entry, digits)
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 153, in build
+    p, th, rec = find_field(vals, digits, int(os.environ.get('DMAX', '40')))
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 92, in find_field
+    raise RuntimeError("no field found")
+RuntimeError: no field found
+PROGRESS 1.000 J89 deg None checks False group None dimL None kind None plates None same_centre None struct_equal None special(c,v) None,None agrees24 None ctrl None Nones
+STEP done rows 23
+PROGRESS 0.870 J78 deg 2 checks True group 2 dimL 2 kind non-heart plates 105 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 5.2s
+Traceback (most recent call last):
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 515, in <module>
+    row = run(j, data[str(j)], digits, ref.get(j))
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 436, in run
+    S = build(entry, digits)
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 153, in build
+    p, th, rec = find_field(vals, digits, int(os.environ.get('DMAX', '40')))
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 92, in find_field
+    raise RuntimeError("no field found")
+RuntimeError: no field found
+PROGRESS 0.957 J88 deg None checks False group None dimL None kind None plates None same_centre None struct_equal None special(c,v) None,None agrees24 None ctrl None Nones
+PROGRESS 0.913 J82 deg 2 checks True group 2 dimL 2 kind inherited heart plates 88 same_centre False struct_equal True special(c,v) True,True agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl False 4.9s
+PROGRESS 1.000 J92 deg 2 checks True group 6 dimL 1 kind non-heart plates 36 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 0.3s
+STEP done rows 23
+PROGRESS 0.957 J86 deg 4 checks True group 4 dimL 1 kind inherited heart plates 20 same_centre False struct_equal True special(c,v) False,False agrees24 None ctrl True 0.6s
+Traceback (most recent call last):
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 515, in <module>
+    row = run(j, data[str(j)], digits, ref.get(j))
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 436, in run
+    S = build(entry, digits)
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 153, in build
+    p, th, rec = find_field(vals, digits, int(os.environ.get('DMAX', '40')))
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 92, in find_field
+    raise RuntimeError("no field found")
+RuntimeError: no field found
+PROGRESS 1.000 J90 deg None checks False group None dimL None kind None plates None same_centre None struct_equal None special(c,v) None,None agrees24 None ctrl None Nones
+STEP done rows 23
+PROGRESS 0.826 J75 deg 2 checks True group 6 dimL 1 kind inherited heart plates 99 same_centre True struct_equal True special(c,v) True,True agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl False 16.1s
+PROGRESS 0.870 J79 deg 2 checks True group 2 dimL 2 kind non-heart plates 105 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 5.7s
+PROGRESS 0.913 J83 deg 2 checks True group 6 dimL 1 kind non-heart plates 75 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 3.2s
+Traceback (most recent call last):
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 515, in <module>
+    row = run(j, data[str(j)], digits, ref.get(j))
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 436, in run
+    S = build(entry, digits)
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 153, in build
+    p, th, rec = find_field(vals, digits, int(os.environ.get('DMAX', '40')))
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "k-research/studies/2026-12-04-gap-L31/scripts/exact_vacuus.py", line 92, in find_field
+    raise RuntimeError("no field found")
+RuntimeError: no field found
+PROGRESS 0.957 J87 deg None checks False group None dimL None kind None plates None same_centre None struct_equal None special(c,v) None,None agrees24 None ctrl None Nones
+PROGRESS 1.000 J91 deg 2 checks True group 8 dimL 0 kind heart plates 9 same_centre True struct_equal True special(c,v) None,None agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl None 0.1s
+STEP done rows 23
+retry at 1500 digits: 25 47
+not converged: []
+STEP polished 2
+PROGRESS 0.143 J84 J84_SNUB_DISPHENOID V=8 residual 2.27e-8021
+PROGRESS 0.500 J25 deg 8 checks True group 10 dimL 1 kind non-heart plates 65 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 9.3s
+PROGRESS 0.286 J85 J85_SNUB_SQUARE_ANTIPRISM V=16 residual 4.55e-8021
+PROGRESS 0.429 J86 J86_SPHENOCORONA V=10 residual 4.55e-8021
+PROGRESS 0.571 J87 J87_AUGMENTED_SPHENOCORONA V=11 residual 9.1e-8021
+PROGRESS 1.000 J47 deg 8 checks True group 5 dimL 1 kind non-heart plates 80 same_centre False struct_equal True special(c,v) False,False agrees24 {'corner': True, 'volume': True, 'same_centre': True} ctrl True 17.5s
+STEP done rows 2
+PROGRESS 0.857 J89 J89_HEBESPHENOMEGACORONA V=14 residual 3.41e-8021
+PROGRESS 1.000 J90 J90_DISPHENOCINGULUM V=16 residual 4.55e-8021
+not converged: []
+STEP polished 7
+PROGRESS 0.143 J84 deg 3 checks True group 8 dimL 0 kind inherited heart plates 14 same_centre True struct_equal True special(c,v) None,None agrees24 None ctrl None 0.2s
+PROGRESS 0.286 J85 deg 6 checks True group 16 dimL 0 kind inherited heart plates 36 same_centre True struct_equal True special(c,v) None,None agrees24 None ctrl None 2.0s
+PROGRESS 0.429 J86 deg 4 checks True group 4 dimL 1 kind inherited heart plates 20 same_centre False struct_equal True special(c,v) False,False agrees24 None ctrl True 1.2s
+PROGRESS 0.571 J87 deg 8 checks True group 2 dimL 2 kind non-heart plates 26 same_centre False struct_equal True special(c,v) False,False agrees24 None ctrl True 12.7s
+PROGRESS 0.714 J88 deg 16 checks True group 4 dimL 1 kind inherited heart plates 24 same_centre False struct_equal True special(c,v) False,False agrees24 None ctrl True 136.6s
+PROGRESS 0.857 J89 deg 10 checks True group 4 dimL 1 kind inherited heart plates 32 same_centre False struct_equal True special(c,v) False,False agrees24 None ctrl True 33.5s
+PROGRESS 1.000 J90 deg 12 checks True group 8 dimL 0 kind inherited heart plates 34 same_centre True struct_equal True special(c,v) None,None agrees24 None ctrl None 16.8s
+STEP done rows 7
+merged 92
+agrees with the #120 catalogue: 92 of 92; J84-J90: {84: True, 85: True, 86: True, 87: True, 88: True, 89: True, 90: True}
+pilot comparison J84-J90: [(84, True), (85, True), (86, True), (87, True), (88, True), (89, True), (90, True)]
+solids with a fixed axis or plane: 56
+same corner/volume centroid: 40
+structure equal at both centres: 92 of 92
+slices equal at both centres: 79
+shared plates not containing the fixed space (corner centroid): 98
+centroids special (in some special element): [72, 74, 75, 82]
+fails: []
+FINAL ok
+[exit 0]

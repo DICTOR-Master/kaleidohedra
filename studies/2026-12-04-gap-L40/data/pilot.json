@@ -1,0 +1,1715 @@
+{
+ "A3 (0, 0, 1)": {
+  "group": "A3",
+  "seed": [
+   0,
+   0,
+   1
+  ],
+  "corners": 4,
+  "facets": 4,
+  "ridges": 6,
+  "ridge_sizes": {
+   "2": 6
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 6,
+  "plates": 6,
+  "plates_on_W_mirrors": 6,
+  "plate_histogram": {
+   "W-mirror x1": 6
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 6,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A3 (0, 1, 0)": {
+  "group": "A3",
+  "seed": [
+   0,
+   1,
+   0
+  ],
+  "corners": 6,
+  "facets": 8,
+  "ridges": 12,
+  "ridge_sizes": {
+   "2": 12
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 6,
+  "plates": 3,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x4": 3
+  },
+  "second_vacuus": 3,
+  "second_vacuus_ridges": [
+   4
+  ],
+  "second_vacuus_mirrors_of_P": 3,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 12,
+  "second_vacuus_slices": [
+   "{\"corners_on_plate\": 4, \"edges_crossed\": 0, \"ridges\": 4, \"slice_corners\": 4}"
+  ],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A3 (0, 1, 1)": {
+  "group": "A3",
+  "seed": [
+   0,
+   1,
+   1
+  ],
+  "corners": 12,
+  "facets": 8,
+  "ridges": 18,
+  "ridge_sizes": {
+   "2": 18
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 6,
+  "plates": 18,
+  "plates_on_W_mirrors": 6,
+  "plate_histogram": {
+   "not W-mirror x1": 12,
+   "W-mirror x1": 6
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 18,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A3 (1, 0, 0)": {
+  "group": "A3",
+  "seed": [
+   1,
+   0,
+   0
+  ],
+  "corners": 4,
+  "facets": 4,
+  "ridges": 6,
+  "ridge_sizes": {
+   "2": 6
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 6,
+  "plates": 6,
+  "plates_on_W_mirrors": 6,
+  "plate_histogram": {
+   "W-mirror x1": 6
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 6,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A3 (1, 0, 1)": {
+  "group": "A3",
+  "seed": [
+   1,
+   0,
+   1
+  ],
+  "corners": 12,
+  "facets": 14,
+  "ridges": 24,
+  "ridge_sizes": {
+   "2": 24
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 6,
+  "plates": 4,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x6": 4
+  },
+  "second_vacuus": 4,
+  "second_vacuus_ridges": [
+   6
+  ],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 4,
+  "edges": 24,
+  "second_vacuus_slices": [
+   "{\"corners_on_plate\": 6, \"edges_crossed\": 0, \"ridges\": 6, \"slice_corners\": 6}"
+  ],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A3 (1, 1, 0)": {
+  "group": "A3",
+  "seed": [
+   1,
+   1,
+   0
+  ],
+  "corners": 12,
+  "facets": 8,
+  "ridges": 18,
+  "ridge_sizes": {
+   "2": 18
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 6,
+  "plates": 18,
+  "plates_on_W_mirrors": 6,
+  "plate_histogram": {
+   "not W-mirror x1": 12,
+   "W-mirror x1": 6
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 18,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A3 (1, 1, 1)": {
+  "group": "A3",
+  "seed": [
+   1,
+   1,
+   1
+  ],
+  "corners": 24,
+  "facets": 14,
+  "ridges": 36,
+  "ridge_sizes": {
+   "2": 36
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 6,
+  "plates": 15,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x2": 12,
+   "not W-mirror x4": 3
+  },
+  "second_vacuus": 3,
+  "second_vacuus_ridges": [
+   4
+  ],
+  "second_vacuus_mirrors_of_P": 3,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 36,
+  "second_vacuus_slices": [
+   "{\"corners_on_plate\": 8, \"edges_crossed\": 0, \"ridges\": 4, \"slice_corners\": 8}"
+  ],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B3 (0, 0, 1)": {
+  "group": "B3",
+  "seed": [
+   0,
+   0,
+   1
+  ],
+  "corners": 6,
+  "facets": 8,
+  "ridges": 12,
+  "ridge_sizes": {
+   "2": 12
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 9,
+  "plates": 3,
+  "plates_on_W_mirrors": 3,
+  "plate_histogram": {
+   "W-mirror x4": 3
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 12,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B3 (0, 1, 0)": {
+  "group": "B3",
+  "seed": [
+   0,
+   1,
+   0
+  ],
+  "corners": 12,
+  "facets": 14,
+  "ridges": 24,
+  "ridge_sizes": {
+   "2": 24
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 9,
+  "plates": 4,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x6": 4
+  },
+  "second_vacuus": 4,
+  "second_vacuus_ridges": [
+   6
+  ],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 4,
+  "edges": 24,
+  "second_vacuus_slices": [
+   "{\"corners_on_plate\": 6, \"edges_crossed\": 0, \"ridges\": 6, \"slice_corners\": 6}"
+  ],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B3 (0, 1, 1)": {
+  "group": "B3",
+  "seed": [
+   0,
+   1,
+   1
+  ],
+  "corners": 24,
+  "facets": 14,
+  "ridges": 36,
+  "ridge_sizes": {
+   "2": 36
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 9,
+  "plates": 15,
+  "plates_on_W_mirrors": 3,
+  "plate_histogram": {
+   "not W-mirror x2": 12,
+   "W-mirror x4": 3
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 36,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B3 (1, 0, 0)": {
+  "group": "B3",
+  "seed": [
+   1,
+   0,
+   0
+  ],
+  "corners": 8,
+  "facets": 6,
+  "ridges": 12,
+  "ridge_sizes": {
+   "2": 12
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 9,
+  "plates": 6,
+  "plates_on_W_mirrors": 6,
+  "plate_histogram": {
+   "W-mirror x2": 6
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 12,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B3 (1, 0, 1)": {
+  "group": "B3",
+  "seed": [
+   1,
+   0,
+   1
+  ],
+  "corners": 24,
+  "facets": 26,
+  "ridges": 48,
+  "ridge_sizes": {
+   "2": 48
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 9,
+  "plates": 24,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x2": 24
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 48,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B3 (1, 1, 0)": {
+  "group": "B3",
+  "seed": [
+   1,
+   1,
+   0
+  ],
+  "corners": 24,
+  "facets": 14,
+  "ridges": 36,
+  "ridge_sizes": {
+   "2": 36
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 9,
+  "plates": 18,
+  "plates_on_W_mirrors": 6,
+  "plate_histogram": {
+   "not W-mirror x2": 12,
+   "W-mirror x2": 6
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 36,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B3 (1, 1, 1)": {
+  "group": "B3",
+  "seed": [
+   1,
+   1,
+   1
+  ],
+  "corners": 48,
+  "facets": 26,
+  "ridges": 72,
+  "ridge_sizes": {
+   "2": 72
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 9,
+  "plates": 36,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x2": 36
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 72,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "H3 (0, 0, 1)": {
+  "group": "H3",
+  "seed": [
+   0,
+   0,
+   1
+  ],
+  "corners": 12,
+  "facets": 20,
+  "ridges": 30,
+  "ridge_sizes": {
+   "2": 30
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 15,
+  "plates": 15,
+  "plates_on_W_mirrors": 15,
+  "plate_histogram": {
+   "W-mirror x2": 15
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 30,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "H3 (0, 1, 0)": {
+  "group": "H3",
+  "seed": [
+   0,
+   1,
+   0
+  ],
+  "corners": 30,
+  "facets": 32,
+  "ridges": 60,
+  "ridge_sizes": {
+   "2": 60
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 15,
+  "plates": 6,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x10": 6
+  },
+  "second_vacuus": 6,
+  "second_vacuus_ridges": [
+   10
+  ],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 6,
+  "edges": 60,
+  "second_vacuus_slices": [
+   "{\"corners_on_plate\": 10, \"edges_crossed\": 0, \"ridges\": 10, \"slice_corners\": 10}"
+  ],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "H3 (0, 1, 1)": {
+  "group": "H3",
+  "seed": [
+   0,
+   1,
+   1
+  ],
+  "corners": 60,
+  "facets": 32,
+  "ridges": 90,
+  "ridge_sizes": {
+   "2": 90
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 15,
+  "plates": 45,
+  "plates_on_W_mirrors": 15,
+  "plate_histogram": {
+   "not W-mirror x2": 30,
+   "W-mirror x2": 15
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 90,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "H3 (1, 0, 0)": {
+  "group": "H3",
+  "seed": [
+   1,
+   0,
+   0
+  ],
+  "corners": 20,
+  "facets": 12,
+  "ridges": 30,
+  "ridge_sizes": {
+   "2": 30
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 15,
+  "plates": 15,
+  "plates_on_W_mirrors": 15,
+  "plate_histogram": {
+   "W-mirror x2": 15
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 30,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "H3 (1, 0, 1)": {
+  "group": "H3",
+  "seed": [
+   1,
+   0,
+   1
+  ],
+  "corners": 60,
+  "facets": 62,
+  "ridges": 120,
+  "ridge_sizes": {
+   "2": 120
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 15,
+  "plates": 60,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x2": 60
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 120,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "H3 (1, 1, 0)": {
+  "group": "H3",
+  "seed": [
+   1,
+   1,
+   0
+  ],
+  "corners": 60,
+  "facets": 32,
+  "ridges": 90,
+  "ridge_sizes": {
+   "2": 90
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 15,
+  "plates": 45,
+  "plates_on_W_mirrors": 15,
+  "plate_histogram": {
+   "not W-mirror x2": 30,
+   "W-mirror x2": 15
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 90,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "H3 (1, 1, 1)": {
+  "group": "H3",
+  "seed": [
+   1,
+   1,
+   1
+  ],
+  "corners": 120,
+  "facets": 62,
+  "ridges": 180,
+  "ridge_sizes": {
+   "2": 180
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 15,
+  "plates": 90,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x2": 90
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 180,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (0, 0, 0, 1)": {
+  "group": "A4",
+  "seed": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "corners": 5,
+  "facets": 5,
+  "ridges": 10,
+  "ridge_sizes": {
+   "3": 10
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 10,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "W-mirror x1": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 10,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (0, 0, 1, 0)": {
+  "group": "A4",
+  "seed": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "corners": 10,
+  "facets": 10,
+  "ridges": 30,
+  "ridge_sizes": {
+   "3": 30
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 30,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "not W-mirror x1": 20,
+   "W-mirror x1": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 30,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (0, 0, 1, 1)": {
+  "group": "A4",
+  "seed": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "corners": 20,
+  "facets": 10,
+  "ridges": 30,
+  "ridge_sizes": {
+   "3": 20,
+   "6": 10
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 30,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "not W-mirror x1": 20,
+   "W-mirror x1": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 40,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (0, 1, 0, 0)": {
+  "group": "A4",
+  "seed": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "corners": 10,
+  "facets": 10,
+  "ridges": 30,
+  "ridge_sizes": {
+   "3": 30
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 30,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "not W-mirror x1": 20,
+   "W-mirror x1": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 30,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (0, 1, 0, 1)": {
+  "group": "A4",
+  "seed": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "corners": 30,
+  "facets": 20,
+  "ridges": 80,
+  "ridge_sizes": {
+   "4": 30,
+   "3": 50
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 80,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "not W-mirror x1": 70,
+   "W-mirror x1": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 90,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (0, 1, 1, 0)": {
+  "group": "A4",
+  "seed": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "corners": 30,
+  "facets": 10,
+  "ridges": 40,
+  "ridge_sizes": {
+   "6": 20,
+   "3": 20
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 20,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "not W-mirror x2": 10,
+   "W-mirror x2": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 60,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (0, 1, 1, 1)": {
+  "group": "A4",
+  "seed": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "corners": 60,
+  "facets": 20,
+  "ridges": 80,
+  "ridge_sizes": {
+   "4": 30,
+   "6": 30,
+   "3": 20
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 80,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "not W-mirror x1": 70,
+   "W-mirror x1": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 120,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (1, 0, 0, 0)": {
+  "group": "A4",
+  "seed": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "corners": 5,
+  "facets": 5,
+  "ridges": 10,
+  "ridge_sizes": {
+   "3": 10
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 10,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "W-mirror x1": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 10,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (1, 0, 0, 1)": {
+  "group": "A4",
+  "seed": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "corners": 20,
+  "facets": 30,
+  "ridges": 70,
+  "ridge_sizes": {
+   "3": 40,
+   "4": 30
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 5,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x14": 5
+  },
+  "second_vacuus": 5,
+  "second_vacuus_ridges": [
+   14
+  ],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 5,
+  "edges": 60,
+  "second_vacuus_slices": [
+   "{\"corners_on_plate\": 12, \"edges_crossed\": 0, \"ridges\": 14, \"slice_corners\": 12}"
+  ],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (1, 0, 1, 0)": {
+  "group": "A4",
+  "seed": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "corners": 30,
+  "facets": 20,
+  "ridges": 80,
+  "ridge_sizes": {
+   "3": 50,
+   "4": 30
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 80,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "not W-mirror x1": 70,
+   "W-mirror x1": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 90,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (1, 0, 1, 1)": {
+  "group": "A4",
+  "seed": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "corners": 60,
+  "facets": 30,
+  "ridges": 120,
+  "ridge_sizes": {
+   "6": 20,
+   "3": 40,
+   "4": 60
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 120,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x1": 120
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 150,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (1, 1, 0, 0)": {
+  "group": "A4",
+  "seed": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "corners": 20,
+  "facets": 10,
+  "ridges": 30,
+  "ridge_sizes": {
+   "3": 20,
+   "6": 10
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 30,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "not W-mirror x1": 20,
+   "W-mirror x1": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 40,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (1, 1, 0, 1)": {
+  "group": "A4",
+  "seed": [
+   1,
+   1,
+   0,
+   1
+  ],
+  "corners": 60,
+  "facets": 30,
+  "ridges": 120,
+  "ridge_sizes": {
+   "3": 40,
+   "4": 60,
+   "6": 20
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 120,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x1": 120
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 150,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (1, 1, 1, 0)": {
+  "group": "A4",
+  "seed": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "corners": 60,
+  "facets": 20,
+  "ridges": 80,
+  "ridge_sizes": {
+   "3": 20,
+   "6": 30,
+   "4": 30
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 80,
+  "plates_on_W_mirrors": 10,
+  "plate_histogram": {
+   "not W-mirror x1": 70,
+   "W-mirror x1": 10
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 120,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "A4 (1, 1, 1, 1)": {
+  "group": "A4",
+  "seed": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "corners": 120,
+  "facets": 30,
+  "ridges": 150,
+  "ridge_sizes": {
+   "6": 60,
+   "4": 90
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 10,
+  "plates": 65,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x2": 60,
+   "not W-mirror x6": 5
+  },
+  "second_vacuus": 5,
+  "second_vacuus_ridges": [
+   6
+  ],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 5,
+  "edges": 240,
+  "second_vacuus_slices": [
+   "{\"corners_on_plate\": 24, \"edges_crossed\": 0, \"ridges\": 6, \"slice_corners\": 24}"
+  ],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.1
+ },
+ "B4 (0, 0, 0, 1)": {
+  "group": "B4",
+  "seed": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "corners": 8,
+  "facets": 16,
+  "ridges": 32,
+  "ridge_sizes": {
+   "3": 32
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 4,
+  "plates_on_W_mirrors": 4,
+  "plate_histogram": {
+   "W-mirror x8": 4
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 24,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B4 (0, 0, 1, 0)": {
+  "group": "B4",
+  "seed": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "corners": 24,
+  "facets": 24,
+  "ridges": 96,
+  "ridge_sizes": {
+   "3": 96
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 12,
+  "plates_on_W_mirrors": 4,
+  "plate_histogram": {
+   "not W-mirror x8": 8,
+   "W-mirror x8": 4
+  },
+  "second_vacuus": 8,
+  "second_vacuus_ridges": [
+   8
+  ],
+  "second_vacuus_mirrors_of_P": 8,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 96,
+  "second_vacuus_slices": [
+   "{\"corners_on_plate\": 12, \"edges_crossed\": 0, \"ridges\": 8, \"slice_corners\": 12}"
+  ],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B4 (0, 0, 1, 1)": {
+  "group": "B4",
+  "seed": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "corners": 48,
+  "facets": 24,
+  "ridges": 96,
+  "ridge_sizes": {
+   "3": 64,
+   "6": 32
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 36,
+  "plates_on_W_mirrors": 4,
+  "plate_histogram": {
+   "not W-mirror x2": 32,
+   "W-mirror x8": 4
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 120,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B4 (0, 1, 0, 0)": {
+  "group": "B4",
+  "seed": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "corners": 32,
+  "facets": 24,
+  "ridges": 88,
+  "ridge_sizes": {
+   "3": 64,
+   "4": 24
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 44,
+  "plates_on_W_mirrors": 12,
+  "plate_histogram": {
+   "not W-mirror x2": 32,
+   "W-mirror x2": 12
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 96,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B4 (0, 1, 0, 1)": {
+  "group": "B4",
+  "seed": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "corners": 96,
+  "facets": 48,
+  "ridges": 240,
+  "ridge_sizes": {
+   "4": 144,
+   "3": 96
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 84,
+  "plates_on_W_mirrors": 4,
+  "plate_histogram": {
+   "not W-mirror x2": 72,
+   "not W-mirror x8": 8,
+   "W-mirror x8": 4
+  },
+  "second_vacuus": 8,
+  "second_vacuus_ridges": [
+   8
+  ],
+  "second_vacuus_mirrors_of_P": 8,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 288,
+  "second_vacuus_slices": [
+   "{\"corners_on_plate\": 24, \"edges_crossed\": 0, \"ridges\": 8, \"slice_corners\": 24}"
+  ],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.1
+ },
+ "B4 (0, 1, 1, 0)": {
+  "group": "B4",
+  "seed": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "corners": 96,
+  "facets": 24,
+  "ridges": 120,
+  "ridge_sizes": {
+   "6": 64,
+   "3": 32,
+   "4": 24
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 48,
+  "plates_on_W_mirrors": 16,
+  "plate_histogram": {
+   "not W-mirror x2": 32,
+   "W-mirror x2": 12,
+   "W-mirror x8": 4
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 192,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.1
+ },
+ "B4 (0, 1, 1, 1)": {
+  "group": "B4",
+  "seed": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "corners": 192,
+  "facets": 48,
+  "ridges": 240,
+  "ridge_sizes": {
+   "4": 144,
+   "6": 96
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 84,
+  "plates_on_W_mirrors": 4,
+  "plate_histogram": {
+   "not W-mirror x2": 72,
+   "not W-mirror x8": 8,
+   "W-mirror x8": 4
+  },
+  "second_vacuus": 8,
+  "second_vacuus_ridges": [
+   8
+  ],
+  "second_vacuus_mirrors_of_P": 8,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 384,
+  "second_vacuus_slices": [
+   "{\"corners_on_plate\": 48, \"edges_crossed\": 0, \"ridges\": 8, \"slice_corners\": 48}"
+  ],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.2
+ },
+ "B4 (1, 0, 0, 0)": {
+  "group": "B4",
+  "seed": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "corners": 16,
+  "facets": 8,
+  "ridges": 24,
+  "ridge_sizes": {
+   "4": 24
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 12,
+  "plates_on_W_mirrors": 12,
+  "plate_histogram": {
+   "W-mirror x2": 12
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 32,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B4 (1, 0, 0, 1)": {
+  "group": "B4",
+  "seed": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "corners": 64,
+  "facets": 80,
+  "ridges": 208,
+  "ridge_sizes": {
+   "3": 64,
+   "4": 144
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 104,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x2": 104
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 192,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.1
+ },
+ "B4 (1, 0, 1, 0)": {
+  "group": "B4",
+  "seed": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "corners": 96,
+  "facets": 56,
+  "ridges": 248,
+  "ridge_sizes": {
+   "3": 128,
+   "4": 120
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 124,
+  "plates_on_W_mirrors": 12,
+  "plate_histogram": {
+   "not W-mirror x2": 112,
+   "W-mirror x2": 12
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 288,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.1
+ },
+ "B4 (1, 0, 1, 1)": {
+  "group": "B4",
+  "seed": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "corners": 192,
+  "facets": 80,
+  "ridges": 368,
+  "ridge_sizes": {
+   "6": 64,
+   "3": 64,
+   "4": 240
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 184,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x2": 184
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 480,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.1
+ },
+ "B4 (1, 1, 0, 0)": {
+  "group": "B4",
+  "seed": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "corners": 64,
+  "facets": 24,
+  "ridges": 88,
+  "ridge_sizes": {
+   "3": 64,
+   "8": 24
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 44,
+  "plates_on_W_mirrors": 12,
+  "plate_histogram": {
+   "not W-mirror x2": 32,
+   "W-mirror x2": 12
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 128,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.0
+ },
+ "B4 (1, 1, 0, 1)": {
+  "group": "B4",
+  "seed": [
+   1,
+   1,
+   0,
+   1
+  ],
+  "corners": 192,
+  "facets": 80,
+  "ridges": 368,
+  "ridge_sizes": {
+   "3": 128,
+   "4": 192,
+   "8": 48
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 184,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x2": 184
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 480,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.1
+ },
+ "B4 (1, 1, 1, 0)": {
+  "group": "B4",
+  "seed": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "corners": 192,
+  "facets": 56,
+  "ridges": 248,
+  "ridge_sizes": {
+   "3": 64,
+   "6": 64,
+   "4": 96,
+   "8": 24
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 124,
+  "plates_on_W_mirrors": 12,
+  "plate_histogram": {
+   "not W-mirror x2": 112,
+   "W-mirror x2": 12
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 384,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.1
+ },
+ "B4 (1, 1, 1, 1)": {
+  "group": "B4",
+  "seed": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "corners": 384,
+  "facets": 80,
+  "ridges": 464,
+  "ridge_sizes": {
+   "6": 128,
+   "4": 288,
+   "8": 48
+  },
+  "ridge_in_two_facets": true,
+  "pencil_plates_vanish_on_ridges": true,
+  "W_mirrors": 16,
+  "plates": 232,
+  "plates_on_W_mirrors": 0,
+  "plate_histogram": {
+   "not W-mirror x2": 232
+  },
+  "second_vacuus": 0,
+  "second_vacuus_ridges": [],
+  "second_vacuus_mirrors_of_P": 0,
+  "second_vacuus_not_mirrors_of_P": 0,
+  "edges": 768,
+  "second_vacuus_slices": [],
+  "control_W_mirror_reflections_preserve_P": true,
+  "control_perturbed_plate_fails": true,
+  "secs": 0.2
+ }
+}

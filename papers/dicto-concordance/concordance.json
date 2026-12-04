@@ -5316,7 +5316,7 @@
    {
     "src": "#87",
     "what": "other centres for solids of low symmetry",
-    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the Johnson solids with catalogue centres are exact for 85 of 92 (studies/2026-11-24-vacuus-enumeration); J84–J90 exact by their minimal polynomials, then why both centres agree"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the Johnson solids with catalogue centres are exact for 85 of 92 (studies/2026-11-24-vacuus-enumeration); J84–J90 exact by their minimal polynomials, then why both centres agree · CLOSED 4 Dec 2026 (studies/2026-12-04-gap-L31, FINAL ok): J84–J90 were already exact since 24 Nov (studies/2026-11-24-vacuus-resonus-catalogue, in #120); all 92 rebuilt independently in their Gram fields (J84–J90 degrees 3, 6, 4, 8, 16, 10, 12) and equal to that catalogue in every class and slice about both centres; why both centres agree PROVED (centre lemma: on the fixed axis or plane L of the symmetry group the Vacuus changes only at finitely many special points/lines, where the plane of two coplanar edges meets L or the point reflection swaps two edges); the two centroids lie in the same special sets in all 92 (special only in J72, J74, J75, J82; the 24 Nov LEAD 8 fails exactly there); every special centre inside the solids listed. Next: #87 next version (one paragraph proposed in the study README); per-solid table to #120's next version (DICTO to choose)"
    },
    {
     "src": "#87",
@@ -5361,7 +5361,7 @@
    {
     "src": "#108",
     "what": "the second Vacuus and the residents (Observations 4, 5) stated as observations, not proved",
-    "status": "Observation 5 made exact for the 600-cell, the 120-cell and every 0/1-seed polytope (study 2026-11-13-platonic-residents-exact); Observation 4 open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): Observation 4 (the second Vacuus) by the plate method of #120"
+    "status": "Observation 5 made exact for the 600-cell, the 120-cell and every 0/1-seed polytope (study 2026-11-13-platonic-residents-exact); Observation 4 open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): Observation 4 (the second Vacuus) by the plate method of #120 · CLOSED 4 Dec 2026 (studies/2026-12-04-gap-L40, FINAL ok): Observation 4 exact over all 81 chain polytopes (Q(√2), Q(√5); pencil lemma of #120): a plate off the mirrors of the polytope carries at most two ridges except in the cuboctahedron (4×6), icosidodecahedron (6×10), runcinated 5-cell (5×14) and 4D permutohedron (5×6; the same 5 hyperplanes as the runcinated 5-cell's); off the generating group's mirrors also the A3 octahedron and truncated octahedron (B3 mirrors; omitted in #108 v1) and the three B4 = F4 rows (F4 mirrors); F4 and H4 none. Next: #108 v2 (Proposition 4 text proposed in the study README)"
    },
    {
     "src": "#104, #108",
