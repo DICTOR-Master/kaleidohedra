@@ -1,0 +1,103 @@
+
+(a) octahedron, 2 pyramids base to base: 6 corners, 12 edges, 8 faces [3, 3, 3, 3, 3, 3, 3, 3]; volume = 2 x pyramid; Euler 2
+  A = TRDP [0, 0, 0]  true [0.0, 0.0, 0.0]
+  B = TRDP [1, 1, -1]  true [0.5, 0.288675, -0.204124]
+  C = TRDP [1, 1, 1]  true [0.5, 0.288675, 0.204124]
+  D = TRDP [2, -1, -2]  true [0.5, -0.288675, -0.408248]
+  E = TRDP [2, -1, 2]  true [0.5, -0.288675, 0.408248]
+  F = TRDP [3, 0, 0]  true [1.0, 0.0, 0.0]
+  edge AB: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge AC: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge AD: length^2 = 1/2 (length 0.707107), dihedral 90.0000 deg
+  edge AE: length^2 = 1/2 (length 0.707107), dihedral 90.0000 deg
+  edge BC: length^2 = 1/6 (length 0.408248), dihedral 120.0000 deg
+  edge BD: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge BF: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge CE: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge CF: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge DE: length^2 = 2/3 (length 0.816497), dihedral 120.0000 deg
+  edge DF: length^2 = 1/2 (length 0.707107), dihedral 90.0000 deg
+  edge EF: length^2 = 1/2 (length 0.707107), dihedral 90.0000 deg
+  faces: ['EAD', 'EDF', 'DAB', 'DBF', 'FCE', 'FBC', 'CAE', 'BAC']
+
+(b) oblique prism, 2 pyramids (plan A): 6 corners, 9 edges, 5 faces [3, 3, 4, 4, 4]; volume = 2 x pyramid; Euler 2
+  A = TRDP [0, 0, -4]  true [0.0, 0.0, -0.816497]
+  B = TRDP [0, 0, 0]  true [0.0, 0.0, 0.0]
+  C = TRDP [1, 1, -3]  true [0.5, 0.288675, -0.612372]
+  D = TRDP [1, 1, 1]  true [0.5, 0.288675, 0.204124]
+  E = TRDP [2, -1, -2]  true [0.5, -0.288675, -0.408248]
+  F = TRDP [2, -1, 2]  true [0.5, -0.288675, 0.408248]
+  edge AB: length^2 = 2/3 (length 0.816497), dihedral 60.0000 deg
+  edge AC: length^2 = 3/8 (length 0.612372), dihedral 60.0000 deg
+  edge AE: length^2 = 1/2 (length 0.707107), dihedral 90.0000 deg
+  edge BD: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge BF: length^2 = 1/2 (length 0.707107), dihedral 90.0000 deg
+  edge CD: length^2 = 2/3 (length 0.816497), dihedral 60.0000 deg
+  edge CE: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge DF: length^2 = 3/8 (length 0.612372), dihedral 60.0000 deg
+  edge EF: length^2 = 2/3 (length 0.816497), dihedral 60.0000 deg
+  faces: ['EAC', 'DBF', 'BAEF', 'ECDF', 'DCAB']
+
+(c) hexahedron, 2 pyramids side to side: 7 corners, 11 edges, 6 faces [3, 3, 4, 4, 4, 4]; volume = 2 x pyramid; Euler 2
+  A = TRDP [0, 0, 0]  true [0.0, 0.0, 0.0]
+  B = TRDP [1, -2, -1]  true [0.0, -0.57735, -0.204124]
+  C = TRDP [1, -2, 1]  true [0.0, -0.57735, 0.204124]
+  D = TRDP [1, 1, -1]  true [0.5, 0.288675, -0.204124]
+  E = TRDP [1, 1, 1]  true [0.5, 0.288675, 0.204124]
+  F = TRDP [2, -1, -2]  true [0.5, -0.288675, -0.408248]
+  G = TRDP [2, -1, 2]  true [0.5, -0.288675, 0.408248]
+  edge AB: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge AC: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge AD: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge AE: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge BC: length^2 = 1/6 (length 0.408248), dihedral 60.0000 deg
+  edge BF: length^2 = 3/8 (length 0.612372), dihedral 60.0000 deg
+  edge CG: length^2 = 3/8 (length 0.612372), dihedral 60.0000 deg
+  edge DE: length^2 = 1/6 (length 0.408248), dihedral 60.0000 deg
+  edge DF: length^2 = 3/8 (length 0.612372), dihedral 60.0000 deg
+  edge EG: length^2 = 3/8 (length 0.612372), dihedral 60.0000 deg
+  edge FG: length^2 = 2/3 (length 0.816497), dihedral 120.0000 deg
+  faces: ['DAE', 'CAB', 'BADF', 'FDEG', 'GEAC', 'GCBF']
+
+(d) 8-faced solid, 3 pyramids: 8 corners, 14 edges, 8 faces [3, 3, 3, 3, 3, 4, 4, 5]; volume = 3 x pyramid; Euler 2
+  A = TRDP [0, 0, 0]  true [0.0, 0.0, 0.0]
+  B = TRDP [1, -2, -1]  true [0.0, -0.57735, -0.204124]
+  C = TRDP [1, -2, 1]  true [0.0, -0.57735, 0.204124]
+  D = TRDP [1, 1, -1]  true [0.5, 0.288675, -0.204124]
+  E = TRDP [1, 1, 1]  true [0.5, 0.288675, 0.204124]
+  F = TRDP [2, -1, -2]  true [0.5, -0.288675, -0.408248]
+  G = TRDP [2, -1, 2]  true [0.5, -0.288675, 0.408248]
+  H = TRDP [3, 0, 0]  true [1.0, 0.0, 0.0]
+  edge AB: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge AC: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge AD: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge AE: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge BC: length^2 = 1/6 (length 0.408248), dihedral 60.0000 deg
+  edge BF: length^2 = 3/8 (length 0.612372), dihedral 60.0000 deg
+  edge CG: length^2 = 3/8 (length 0.612372), dihedral 60.0000 deg
+  edge DE: length^2 = 1/6 (length 0.408248), dihedral 120.0000 deg
+  edge DF: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge DH: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge EG: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge EH: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge FH: length^2 = 1/2 (length 0.707107), dihedral 90.0000 deg
+  edge GH: length^2 = 1/2 (length 0.707107), dihedral 90.0000 deg
+  faces: ['HEG', 'DAE', 'HDE', 'CAB', 'FDH', 'GEAC', 'GCBFH', 'BADF']
+
+(e) truncated prism, 3 pyramids (plan A): 6 corners, 9 edges, 5 faces [3, 3, 4, 4, 4]; volume = 3 x pyramid; Euler 2
+  A = TRDP [0, 0, -4]  true [0.0, 0.0, -0.816497]
+  B = TRDP [0, 0, 4]  true [0.0, 0.0, 0.816497]
+  C = TRDP [1, 1, -3]  true [0.5, 0.288675, -0.612372]
+  D = TRDP [1, 1, 3]  true [0.5, 0.288675, 0.612372]
+  E = TRDP [2, -1, -2]  true [0.5, -0.288675, -0.408248]
+  F = TRDP [2, -1, 2]  true [0.5, -0.288675, 0.408248]
+  edge AB: length^2 = 8/3 (length 1.632993), dihedral 60.0000 deg
+  edge AC: length^2 = 3/8 (length 0.612372), dihedral 60.0000 deg
+  edge AE: length^2 = 1/2 (length 0.707107), dihedral 90.0000 deg
+  edge BD: length^2 = 3/8 (length 0.612372), dihedral 60.0000 deg
+  edge BF: length^2 = 1/2 (length 0.707107), dihedral 90.0000 deg
+  edge CD: length^2 = 3/2 (length 1.224745), dihedral 60.0000 deg
+  edge CE: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge DF: length^2 = 3/8 (length 0.612372), dihedral 120.0000 deg
+  edge EF: length^2 = 2/3 (length 0.816497), dihedral 60.0000 deg
+  faces: ['EAC', 'DBF', 'DCAB', 'BAEF', 'FECD']
