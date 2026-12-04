@@ -362,8 +362,12 @@
    "doi": "23606828",
    "date": "2026-10-24",
    "date_first": true,
-   "version": 2,
-   "doi_v2": "24591717"
+   "version": 3,
+   "doi_v2": "24591717",
+   "notes": [
+    "Version 3, 4 Dec 2026 (10.5281/zenodo.24830037; study 2026-11-21-gaps-batch-a item L17 at fixed commit 176e11f11): a Remark in §6, no solid of the golden or Delian bond fills space alone (Dehn invariant nonzero, exact); on the Delian slider only the rhombic dodecahedron and the cube have Dehn invariant zero, on #48's factor-x line only Kelvin's truncated octahedron; references [18] Debrunner and [19]; the keyed bond is not settled there."
+   ],
+   "doi_v3": "24830037"
   },
   "52": {
    "title": "The Web of Bonds",
@@ -5230,7 +5234,7 @@
    {
     "src": "#51",
     "what": "one solid per bond that fills alone; printed Samson and Delilah",
-    "status": "CLOSED IN PART 21 Nov 2026 (studies/2026-11-21-gaps-batch-a item L17, FINAL ok): none of the six DICTONIC SOLIDS fills space alone (Dehn invariant nonzero); along the Delian slider and the factor-x line of the golden bond the only Dehn-zero pieces are the classical ends (rhombic dodecahedron and cube; Kelvin's truncated octahedron), exact; result in study 2026-11-21-gaps-batch-a; in the draft of #51 v3 (#51 v2, released 28 Nov, does not carry it). Remains: the keyed bond (screened at 80 digits only), a proof for every AXE cut point, the printed Samson and Delilah"
+    "status": "CLOSED IN PART 21 Nov 2026 (studies/2026-11-21-gaps-batch-a item L17, FINAL ok): none of the four solids of the golden and Delian bonds fills space alone (Dehn invariant nonzero, exact; the keyed pair screened at 80 digits only); along the Delian slider and the factor-x line of the golden bond the only Dehn-zero pieces are the classical ends (rhombic dodecahedron and cube; Kelvin's truncated octahedron), exact; result in study 2026-11-21-gaps-batch-a; published in #51 Version 3 (4 Dec 2026, 10.5281/zenodo.24830037). Remains: the keyed bond (screened at 80 digits only), a proof for every AXE cut point, the printed Samson and Delilah"
    },
    {
     "src": "#52",
@@ -6910,8 +6914,9 @@
    {
     "result": "No bond solid fills space alone; Delian slider and golden factor-x line exact (part of L17)",
     "study": "2026-11-21-gaps-batch-a",
-    "goes_to": "#51 v3 (draft, papers/2026-10-24-delian-bond)",
-    "date": "2026-12-03"
+    "goes_to": "DONE: #51 Version 3, published 4 Dec 2026, DICTO DOI: 10.5281/zenodo.24830037",
+    "date": "2026-12-03",
+    "status": "done; 4 Dec 2026"
    },
    {
     "result": "Stars and Star Halos of the 13 Archimedean and 13 Catalan solids, exact (R7)",
@@ -13006,12 +13011,20 @@
    "doi": "10.5281/zenodo.24830032",
    "concept": "10.5281/zenodo.23846772",
    "adds": "the exact edges of the open windows of T (Section 7, from #80)"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#51 The Delian Bond",
+   "version": 3,
+   "doi": "10.5281/zenodo.24830037",
+   "concept": "10.5281/zenodo.23606828",
+   "adds": "a Remark: no solid of the golden or Delian bond fills space alone (Dehn invariant nonzero, exact)"
   }
  ],
  "status_box": [
   "Draft of Version 2.5, 3 December 2026; delete this box at publication. Not on Zenodo; the DOI line still names the concept record of Version 2.4.",
   "Gap statuses from the checked study 2026-12-03-concordance-gaps: closed R4, R7, R11, the grid cells rhombic triacontahedron × twin and × Dehn, L13, L20, L29, L36; closed in part L17, L19, L26, L28, L33, L37, L43, L44, L48 (each with what remains); closable now, with the method, R12, R14, R15, three grid cells (cuboctahedron × 4D, icosidodecahedron × twin, cube × c/h) and L1, L3, L4, L6, L8, L12, L14, L16, L21, L31, L34, L39, L40; R9 (the RT pyramids) and the other rows stay open.",
-  "Closures whose paper is a draft read \"in the draft of #N vX\": #91 v3, #62 v2, #51 v3, #8 v3, #35 v4; L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November); L26 in #76 v3, L29 in #80 v4 and #81 v3 (4 December).",
+  "Closures whose paper is a draft read \"in the draft of #N vX\": #91 v3, #62 v2, #8 v3, #35 v4; L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November); L26 in #76 v3, L29 in #80 v4 and #81 v3, L17 in #51 v3 (4 December).",
   "New papers #124, #125 (Version 2) and #126 (Version 2, with Theorem 8); #117–#126 enter their threads; #118 Version 2 and #123 Version 3 recorded. #127 is a draft and stands in 1.6, not as a paper.",
   "New names: DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris, Sphericus (DICTO's name, 25 Nov; not yet in a released paper); first appearances updated for Fullerene Star, Fullerene-Amber Cell, Rollerball, Rollerball-Amber Cell (#117), Resonus (#120); notes for Scutoid-Frusta (#118), Tacitus (#123), Cleo-Icos (#126). New concepts: Dehn packet, Hollow-straw transformation.",
   "Ten new gaps (1.3, last rows) from the study's Section 4, each with its map, source and engine legs; a missing leg reads \"to fetch\" or \"none yet\".",
