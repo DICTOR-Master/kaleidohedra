@@ -8,13 +8,13 @@
    "orcid": "0009-0001-2620-2036"
   }
  ],
- "version": "1",
+ "version": "3",
  "language": "eng",
  "license": "cc-by-sa-4.0",
- "publication_date": "2026-11-01",
+ "publication_date": "2026-12-04",
  "access_right": "open",
  "title": "Core Cycles: when the cores of DICTO's star chains alternate",
- "description": "<p>In The Truncated Icosahedron Star (#78) DICTO gave the truncated icosahedron (TI) its own face pyramids turned outwards and found that the core of the turn, the solid common to the icosahedron of the pentagon tips and the dodecahedron of the hexagon tips, alternates with TI: two turns give TI back. This holds for every solid whose faces lie in two families of planes, on the five-fold and three-fold axes or the four-fold and three-fold ones. We prove it. Let U be the corner directions of a regular solid and W those of its dual, and let c be the cosine of the angle from a direction of U to the nearest one of W. A solid cut by the planes u·x = a and w·x = b, with both kinds of plane as faces, has as the core of its turn the solid cut by the planes u·x = tcb and w·x = tca: the two distances swap, scaled by tc, where t is the spike factor. So two turns give the solid back, scaled by t²c², whatever a and b are; c² = (5 + 2√5)/15 for the icosahedron and dodecahedron, 1/3 for the octahedron and cube, and 1/9 for the tetrahedron. Every solid whose face planes are square to the symmetry axes of the icosahedral or octahedral group reaches such a cycle after at most one turn. The theorem accounts for 28 of the 29 convex shapes of DICTO Solids whose cores keep forming, and for all 88 solids of the two-family sweep, each matched exactly; the Belted Triacontahedron is the one exception, with an exact factor of its own. The other 19 shapes have no core, and we prove why: their families of tips lie in a plane. The hulls of the chains do not follow the cores: with one family on the two-fold axes, whether the chain closes depends on how deep the planes cut. This corrects the hull part of the originally proposed main statement.</p><p class=\"hook\">Turn a solid's face pyramids outwards and each kind of face sends its tips to a different shell. Wrap each shell's tips and keep what all the wrappings share. For the truncated icosahedron this inner solid swaps the depths of the pentagons and hexagons, and the next turn swaps them back.</p><p>DICTO's idea: the core cycle for every solid with two families of face planes. Computation and proof with Claude (Anthropic). More at <a href=\"https://dictospheres.com\">dictospheres.com</a>.</p><p>Polyhedraverse, Star step: <a href=\"https://polyhedraverse.dictospheres.com/?open=starstep:TRUNCATED_ICOSAHEDRON\">View in the app</a>.</p>",
+ "description": "<p>In The Truncated Icosahedron Star (#78) DICTO found that the core of a turn of the truncated icosahedron alternates with it. We prove this for every solid cut by planes on the axes of a regular solid and its dual: the core of a turn of K(a, b) is K(tcb, tca), so two turns give the solid back scaled by t²c², whatever a and b are, with c² = (5 + 2√5)/15, 1/3 and 1/9 for the icosahedral, octahedral and tetrahedral pairs. The theorem accounts for 28 of the 29 convex shapes of DICTO Solids whose cores keep forming and for all 88 solids of the two-family sweep; the other 19 shapes have no core, and we prove why.</p><p>Known: regular solids and their duals; the core cycle of the truncated icosahedron (#78). New: the core cycle theorem, its entering rule and the no-core proposition. The core cycle for every solid with two families of face planes is DICTO's idea.</p><p>Sources (fixed commit): https://github.com/DICTOR-Master/kaleidohedra/tree/b02d63c7/studies/2026-10-30-star-cores-exact and, for the window edges, https://github.com/DICTOR-Master/kaleidohedra/tree/b02d63c7/studies/2026-11-21-flint-windows</p><p>Paper #81 of DICTO's series. Computation and proof with Claude (Anthropic).</p><p>Version 3 adds the exact edges of the open windows of T (Section 7, from #80): 3/5 and 3/4 for the edge-cut cube, s* = 1.0873439609… and 5/4 for the edge-cut dodecahedron.</p>",
  "keywords": [
   "DICTO",
   "star core",
@@ -27,7 +27,9 @@
   "growth rule",
   "Universal PiTet",
   "convex polyhedra",
-  "exact geometry"
+  "exact geometry",
+  "exact arithmetic",
+  "python-flint"
  ],
  "related_identifiers": [
   {
@@ -56,7 +58,12 @@
    "scheme": "doi"
   },
   {
-   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/5e157b55df36ed370d6f1a802d514d78f6e5e09d/studies/2026-10-30-star-cores-exact",
+   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/b02d63c7c634fd70aa7315cb7c2e79a3741ebf59/studies/2026-10-30-star-cores-exact",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/b02d63c7c634fd70aa7315cb7c2e79a3741ebf59/studies/2026-11-21-flint-windows",
    "relation": "isSupplementedBy",
    "scheme": "url"
   }
@@ -72,5 +79,6 @@
    "identifier": "https://zbmath.org/classification/?q=cc:51M20",
    "scheme": "url"
   }
- ]
+ ],
+ "notes": "Version 3 adds the exact edges of the open windows of T (Section 7, from #80): 3/5 and 3/4 for the edge-cut cube, s* = 1.0873439609… and 5/4 for the edge-cut dodecahedron."
 }

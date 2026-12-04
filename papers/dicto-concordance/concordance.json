@@ -601,16 +601,24 @@
    "doi": "23822907",
    "date": "2026-10-31",
    "date_first": false,
-   "version": 3,
-   "doi_v3": "24091353"
+   "version": 4,
+   "doi_v3": "24091353",
+   "doi_v4": "24830012",
+   "notes": [
+    "Version 4, 4 Dec 2026 (10.5281/zenodo.24830012; studies 2026-10-30-star-cores-exact and 2026-11-21-flint-windows at fixed commit b02d63c7c): the exact edges of the open windows of the edge-cut cube (3/5, 3/4) and dodecahedron (s*, 5/4; s* = 1.0873439609…, the real root of a cubic over Q(√5)), so it closes for s ≤ s*, not only for s ≤ 43/40 (closes L29)."
+   ]
   },
   "81": {
    "title": "Core Cycles: when the cores of DICTO's star chains alternate",
    "doi": "23846772",
    "date": "2026-11-01",
    "date_first": true,
-   "version": 2,
-   "doi_v2": "24091347"
+   "version": 3,
+   "doi_v2": "24091347",
+   "doi_v3": "24830032",
+   "notes": [
+    "Version 3, 4 Dec 2026 (10.5281/zenodo.24830032; studies 2026-10-30-star-cores-exact and 2026-11-21-flint-windows at fixed commit b02d63c7c): the exact edges of the open windows of T in Section 7, from #80: 3/5 and 3/4 for the edge-cut cube, s* = 1.0873439609… and 5/4 for the edge-cut dodecahedron (closes L29)."
+   ]
   },
   "83": {
    "title": "Knitting vs Crocheting Crystals (HexOct)",
@@ -5277,12 +5285,12 @@
    {
     "src": "#80",
     "what": "proof that Archimedean chains close in four steps; omnitruncates; the quasi-regular formula",
-    "status": "CLOSED IN PART (studies 2026-11-09-b1-walls, 2026-11-21-flint-windows): \"close in four steps\" is false in general for the edge-cut cube and dodecahedron (non-closing windows; their exact edges in the drafts of #80 v4 and #81 v3). Remains: Archimedean and omnitruncate chains; the quasi-regular formula"
+    "status": "CLOSED IN PART (studies 2026-11-09-b1-walls, 2026-11-21-flint-windows): \"close in four steps\" is false in general for the edge-cut cube and dodecahedron (non-closing windows; their exact edges published in #80 Version 4 and #81 Version 3, 4 Dec 2026). Remains: Archimedean and omnitruncate chains; the quasi-regular formula"
    },
    {
     "src": "#80, #81",
     "what": "exact edges of the open windows (cube s 49/80–59/80; dodecahedron 87/80–99/80)",
-    "status": "CLOSED 21 Nov 2026 (studies/2026-11-21-flint-windows, FLINT certified roots, FINAL ok): the open windows are exactly (3/5, 3/4) for the edge-cut cube and (s*, 5/4) for the edge-cut dodecahedron; result in study 2026-11-21-flint-windows; in the drafts of #80 v4 and #81 v3"
+    "status": "CLOSED 21 Nov 2026 (studies/2026-11-21-flint-windows, FLINT certified roots, FINAL ok): the open windows are exactly (3/5, 3/4) for the edge-cut cube and (s*, 5/4) for the edge-cut dodecahedron; result in study 2026-11-21-flint-windows; PUBLISHED in #80 Version 4 (4 Dec 2026, 10.5281/zenodo.24830012) and #81 Version 3 (4 Dec 2026, 10.5281/zenodo.24830032)"
    },
    {
     "src": "#86",
@@ -6895,8 +6903,9 @@
    {
     "result": "Exact edges of the open windows: (3/5, 3/4) for the edge-cut cube, (s*, 5/4) for the edge-cut dodecahedron (L29)",
     "study": "2026-11-21-flint-windows",
-    "goes_to": "#80 v4 (draft, papers/star-cores-c) and #81 v3 (draft, papers/star-cores-b)",
-    "date": "2026-12-03"
+    "goes_to": "#80 Version 4 (4 Dec 2026, 10.5281/zenodo.24830012) and #81 Version 3 (4 Dec 2026, 10.5281/zenodo.24830032)",
+    "date": "2026-12-03",
+    "status": "published"
    },
    {
     "result": "No bond solid fills space alone; Delian slider and golden factor-x line exact (part of L17)",
@@ -12981,12 +12990,28 @@
    "doi": "10.5281/zenodo.24829182",
    "concept": "10.5281/zenodo.23931389",
    "adds": "Lemma 6 (the linear cell rule) proved for every μ in the 600-cell × 120-cell family; Proposition 7 exact; its stations built exactly"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#80 The Gains of DICTO's Growth Rule",
+   "version": 4,
+   "doi": "10.5281/zenodo.24830012",
+   "concept": "10.5281/zenodo.23822907",
+   "adds": "the exact edges of the open windows of the edge-cut cube (3/5, 3/4) and dodecahedron (s*, 5/4)"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#81 Core Cycles",
+   "version": 3,
+   "doi": "10.5281/zenodo.24830032",
+   "concept": "10.5281/zenodo.23846772",
+   "adds": "the exact edges of the open windows of T (Section 7, from #80)"
   }
  ],
  "status_box": [
   "Draft of Version 2.5, 3 December 2026; delete this box at publication. Not on Zenodo; the DOI line still names the concept record of Version 2.4.",
   "Gap statuses from the checked study 2026-12-03-concordance-gaps: closed R4, R7, R11, the grid cells rhombic triacontahedron × twin and × Dehn, L13, L20, L29, L36; closed in part L17, L19, L26, L28, L33, L37, L43, L44, L48 (each with what remains); closable now, with the method, R12, R14, R15, three grid cells (cuboctahedron × 4D, icosidodecahedron × twin, cube × c/h) and L1, L3, L4, L6, L8, L12, L14, L16, L21, L31, L34, L39, L40; R9 (the RT pyramids) and the other rows stay open.",
-  "Closures whose paper is a draft read \"in the draft of #N vX\": #91 v3, #62 v2, #80 v4, #81 v3, #51 v3, #8 v3, #35 v4; L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November); L26 in #76 v3 (4 December).",
+  "Closures whose paper is a draft read \"in the draft of #N vX\": #91 v3, #62 v2, #51 v3, #8 v3, #35 v4; L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November); L26 in #76 v3, L29 in #80 v4 and #81 v3 (4 December).",
   "New papers #124, #125 (Version 2) and #126 (Version 2, with Theorem 8); #117–#126 enter their threads; #118 Version 2 and #123 Version 3 recorded. #127 is a draft and stands in 1.6, not as a paper.",
   "New names: DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris, Sphericus (DICTO's name, 25 Nov; not yet in a released paper); first appearances updated for Fullerene Star, Fullerene-Amber Cell, Rollerball, Rollerball-Amber Cell (#117), Resonus (#120); notes for Scutoid-Frusta (#118), Tacitus (#123), Cleo-Icos (#126). New concepts: Dehn packet, Hollow-straw transformation.",
   "Ten new gaps (1.3, last rows) from the study's Section 4, each with its map, source and engine legs; a missing leg reads \"to fetch\" or \"none yet\".",
