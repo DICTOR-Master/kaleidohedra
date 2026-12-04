@@ -1,0 +1,59 @@
+PROGRESS 0.00 start
+ok   data: #8's 13 nodes = the cube corner (1,1,1) and the 12 icosahedron corners
+ok   data: #8's star (GSD) has 60 triangles, each two icosahedron corners and one dodecahedron corner
+ok   data: #8's icosahedron has 20 faces on the 12 exact corners
+ok   D is a dodecahedron (12 pentagons, 20 corners), I an icosahedron (20 triangles, 12 corners)
+ok   edges: D 2/phi, I 2/phi^2 (squares exact)
+PROGRESS 0.10 data and solids
+ok   A1 dual position: every I corner on a D face axis, every D corner on an I face axis, edge midpoints on common 2-fold axes
+ok   A1b each D edge at right angles to the I edge on its 2-fold axis
+ok   A2 120 wedges
+ok   A3 the 120 D pieces are equal and fill D; the 120 I pieces are equal and fill I
+ok   A4 D centre tetrahedron = 2 wedge pieces, Cleo-Icos = 6 wedge pieces (volumes)
+A volumes {"dual_position": true, "V_dodecahedron": "2*sqrt(5) + 10", "V_icosahedron": "70/3 - 10*sqrt(5)", "V_D_tetrahedron": "sqrt(5)/30 + 1/6", "V_Cleo_Icos": "7/6 - sqrt(5)/2", "ratio_CleoIcos_over_Dtet": "25/2 - 11*sqrt(5)/2", "ratio_per_wedge_I_over_D": "25/6 - 11*sqrt(5)/6", "V_per_wedge_D": "sqrt(5)/60 + 1/12", "V_per_wedge_I": "7/36 - sqrt(5)/12"}
+PROGRESS 0.30 wedges
+ok   A5 48 octahedral wedges (4-fold, 3-fold, 2-fold)
+A unions 120 {"dodecahedron": {"faces": 12, "unions": true, "wedges_per_face": [10], "wedges_cut_by_face_cones": 0}, "icosahedron": {"faces": 20, "unions": true, "wedges_per_face": [6], "wedges_cut_by_face_cones": 0}, "octahedron": {"faces": 8, "unions": true, "wedges_per_face": [15], "wedges_cut_by_face_cones": 0}, "cube": {"faces": 6, "unions": false, "wedges_per_face": null, "wedges_cut_by_face_cones": 48}, "tetrahedron_1": {"faces": 4, "unions": false, "wedges_per_face": null, "wedges_cut_by_face_cones": 36}, "tetrahedron_2": {"faces": 4, "unions": false, "wedges_per_face": null, "wedges_cut_by_face_cones": 36}}
+A unions 48 {"dodecahedron": {"faces": 12, "unions": false, "wedges_per_face": null, "wedges_cut_by_face_cones": 24}, "icosahedron": {"faces": 20, "unions": false, "wedges_per_face": null, "wedges_cut_by_face_cones": 48}, "octahedron": {"faces": 8, "unions": true, "wedges_per_face": [6], "wedges_cut_by_face_cones": 0}, "cube": {"faces": 6, "unions": true, "wedges_per_face": [8], "wedges_cut_by_face_cones": 0}, "tetrahedron_1": {"faces": 4, "unions": true, "wedges_per_face": [12], "wedges_cut_by_face_cones": 0}, "tetrahedron_2": {"faces": 4, "unions": true, "wedges_per_face": [12], "wedges_cut_by_face_cones": 0}}
+ok   A6 expected: D (10 per face), I (6), octahedron (15) unions of the 120; cube and tetrahedra not
+ok   A7 expected: octahedron (6 per face), cube (8), tetrahedra (12) unions of the 48; D and I not
+ok   A8 the cube symmetries keeping I are 24 (m-3, even permutations with all sign changes), the same 24 keep D
+ok   A9 15 icosahedral mirrors, 9 octahedral, the 3 coordinate planes common
+A mirrors 15 9 3 icosahedral wedges cut by octahedral mirrors 120 octahedral wedges cut by icosahedral mirrors 48
+ok   A10 8 I faces lie in the octahedron's 8 face planes (one each): Cleo-Icos inside Cleo-Oct there
+PROGRESS 0.50 A done
+B1 EKP dodecahedron less pits to the EKP icosahedron corners VS {"vertices": 32, "triangles": 60, "hull_corners": 20, "hull_faces": 12, "hull_face_sizes": {"5": 12}, "inside_vertices": 12, "on_hull_not_corner": 0, "VS1_every_vertex_hull_corner_or_inside": true, "VS2_one_inside_vertex_per_hull_face": true, "VS3_parity_hull_corner_degree_twice_hull_degree": true, "VS3_detail": {"hull corner degrees in D": {"6": 20}, "failing corners": 0}, "VS4_each_hull_face_fully_pitted_and_nothing_else": true, "VS4_detail": {"hull faces with exactly one pit tip": 12, "triangles of D that are pit walls": 60, "triangles of D": 60}, "centre_O": ["0", "0", "0"], "VS5_every_tip_on_its_face_axis": true, "VS6_one_lambda_for_all_faces": true, "lambda_values_distinct": ["1"], "t": "5 - 2*sqrt(5)", "t_float": 0.5278640450004204, "t_in_(0,1)": true, "axis_lines_concurrent_anywhere": true, "VERDICT_Vacuus_Solid": true}
+ok   B1 the EKP dodecahedron with its pits ending at the 12 EKP icosahedron nodes is Vacuus-Solid (dodecahedron, 5 - 2 sqrt5)
+ok   B1b all 90 edges equal (2/phi): the equal-edged member, Wenninger's excavated dodecahedron
+ok   B1c its 60 walls lie in the 20 face planes of the EKP icosahedron (its own core)
+ok   B2 one sphere (rho^2 = 1) makes the EKP dodecahedron and icosahedron each other's polars
+ok   B3 the poles of the 20 wall planes are exactly the 20 corners of the EKP dodecahedron (the GSD's tips)
+ok   B3b each twin corner lies on 3 extended edges of the EKP icosahedron (P*), outside the edges
+ok   B3c twin corners at height 3 over the icosahedron's face distance (#123 Sec. 7)
+ok   B4 the twin as a spiked P* (EKP icosahedron + 20 spikes to the poles) is #8's great stellated dodecahedron, all 60 triangles
+B5 polar twin of B1 (unit sphere) POLARIS {"distinct_face_planes_of_D": 32, "poles_hull_corners": 20, "poles_hull_faces": 12, "poles_inside": 12, "poles_on_hull_not_corner": 0, "P1_polar_every_vertex_hull_corner_or_inside": true, "P2_polar_one_inside_vertex_per_hull_face": true, "kernel_K_corners": 12, "kernel_K_edges": 30, "corners_of_D": 20, "LAW_corners_on_an_edge_line_of_K": 20, "LAW_corners_on_an_edge_line_of_K_outside_the_edge": 20, "VERDICT_Vacuus_Polaris_possible": true}
+ok   B5 polaris test (deltahedra-vacuus) passes on the twin: 32 poles, 20 on the hull, 12 inside; corners on kernel edge lines
+ok   B6 GSD volume = #8's 2.918 (to 3 decimals)
+B7 GSD region as a Vacuus-Solid? VS {"vertices": 32, "triangles": 60, "hull_corners": 20, "hull_faces": 12, "hull_face_sizes": {"5": 12}, "inside_vertices": 12, "on_hull_not_corner": 0, "VS1_every_vertex_hull_corner_or_inside": true, "VS2_one_inside_vertex_per_hull_face": true, "VS3_parity_hull_corner_degree_twice_hull_degree": false, "VS3_detail": {"hull corner degrees in D": {"3": 20}, "failing corners": 20}, "VS4_each_hull_face_fully_pitted_and_nothing_else": false, "VS4_detail": {"hull faces with exactly one pit tip": 0, "triangles of D that are pit walls": 0, "triangles of D": 60}, "VERDICT_Vacuus_Solid": false}
+ok   B7 the GSD region is not a Vacuus-Solid (its 20 hull corners have 3 edges, not 6; no hull face is pitted)
+B8 GSD region, its own 12 face planes POLARIS {"distinct_face_planes_of_D": 12, "poles_hull_corners": 12, "poles_hull_faces": 20, "poles_inside": 0, "poles_on_hull_not_corner": 0, "P1_polar_every_vertex_hull_corner_or_inside": true, "P2_polar_one_inside_vertex_per_hull_face": false, "kernel_K_corners": 20, "kernel_K_edges": 30, "corners_of_D": 32, "LAW_corners_on_an_edge_line_of_K": 12, "LAW_corners_on_an_edge_line_of_K_outside_the_edge": 12, "VERDICT_Vacuus_Polaris_possible": false}
+ok   B9 R_I = (5 - 2 sqrt5) r_D exactly (the pit depth); I strictly inside D
+B {"excavated_edges": {"count": 90, "lengths_squared": ["6 - 2*sqrt(5)"]}, "excavated_distinct_wall_planes": 20, "rho_squared": "1", "twin_corner_on_extended_I_edges": [3], "twin_height_squared_over_I_face_distance_squared": ["9"], "V_GSD": "70 - 30*sqrt(5)", "V_GSD_float": 2.9179606750062987, "V_excavated": "30 - 10*sqrt(5)", "V_excavated_float": 7.639320225002102, "V_GSD_per_wedge": "7/12 - sqrt(5)/4", "V_excavated_per_wedge": "1/4 - sqrt(5)/12", "GSD_as_Vacuus_Solid": {"VS1_every_vertex_hull_corner_or_inside": true, "VS2_one_inside_vertex_per_hull_face": true, "VS3_parity_hull_corner_degree_twice_hull_degree": false, "VS3_detail": {"hull corner degrees in D": {"3": 20}, "failing corners": 20}, "VS4_each_hull_face_fully_pitted_and_nothing_else": false, "VS4_detail": {"hull faces with exactly one pit tip": 0, "triangles of D that are pit walls": 0, "triangles of D": 60}, "VERDICT_Vacuus_Solid": false}, "GSD_region_own_planes_polaris": {"distinct_face_planes_of_D": 12, "poles_inside": 0, "VERDICT_Vacuus_Polaris_possible": false}, "I_circumradius_sq": "5 - 2*sqrt(5)", "D_face_distance_sq": "2*sqrt(5)/5 + 1", "RI_over_rD_squared": "45 - 20*sqrt(5)"}
+PROGRESS 0.70 B done
+ok   C1 each of the centre GSD's 12 roof tips is a corner of exactly one icosahedron, in a face-neighbour (odd) cell
+ok   C2 each cube-corner tip is shared by 4 even-cell GSDs (tip to tip)
+ok   C3 every corner of an odd-cell icosahedron is a tip of exactly one even-cell GSD
+PROGRESS 0.80 C done
+CONTROL+ great dodecahedron VS {"vertices": 32, "triangles": 60, "hull_corners": 12, "hull_faces": 20, "hull_face_sizes": {"3": 20}, "inside_vertices": 20, "on_hull_not_corner": 0, "VS1_every_vertex_hull_corner_or_inside": true, "VS2_one_inside_vertex_per_hull_face": true, "VS3_parity_hull_corner_degree_twice_hull_degree": true, "VS3_detail": {"hull corner degrees in D": {"10": 12}, "failing corners": 0}, "VS4_each_hull_face_fully_pitted_and_nothing_else": true, "VS4_detail": {"hull faces with exactly one pit tip": 20, "triangles of D that are pit walls": 60, "triangles of D": 60}, "centre_O": ["0", "0", "0"], "VS5_every_tip_on_its_face_axis": true, "VS6_one_lambda_for_all_faces": true, "lambda_values_distinct": ["1/2 + sqrt(5)/2"], "t": "-6 + 3*sqrt(5)", "t_float": 0.7082039324993694, "t_in_(0,1)": true, "axis_lines_concurrent_anywhere": true, "VERDICT_Vacuus_Solid": true}
+ok   CONTROL+ great dodecahedron = Vacuus-Solid (icosahedron, 3 sqrt5 - 6), walls in 12 planes
+CONTROL+ polar of great dodecahedron POLARIS {"distinct_face_planes_of_D": 32, "poles_hull_corners": 12, "poles_hull_faces": 20, "poles_inside": 20, "poles_on_hull_not_corner": 0, "P1_polar_every_vertex_hull_corner_or_inside": true, "P2_polar_one_inside_vertex_per_hull_face": true, "kernel_K_corners": 20, "kernel_K_edges": 30, "corners_of_D": 12, "LAW_corners_on_an_edge_line_of_K": 12, "LAW_corners_on_an_edge_line_of_K_outside_the_edge": 12, "VERDICT_Vacuus_Polaris_possible": true}
+ok   CONTROL+ twin of the great dodecahedron: polaris test passes and its 12 corners = the small stellated dodecahedron's tips (stellation)
+CONTROL reading: SSD region, its own face planes POLARIS {"distinct_face_planes_of_D": 12, "poles_hull_corners": 12, "poles_hull_faces": 20, "poles_inside": 0, "poles_on_hull_not_corner": 0, "P1_polar_every_vertex_hull_corner_or_inside": true, "P2_polar_one_inside_vertex_per_hull_face": false, "kernel_K_corners": 20, "kernel_K_edges": 30, "corners_of_D": 32, "LAW_corners_on_an_edge_line_of_K": 32, "LAW_corners_on_an_edge_line_of_K_outside_the_edge": 12, "VERDICT_Vacuus_Polaris_possible": false}
+ok   CONTROL reading: the surface-planes reading rejects the SSD region too (12 planes, nothing inside), as it rejects the GSD region (B8)
+ok   CONTROL- GSD with all tips 10% out: no tip on an icosahedron edge line (fails)
+ok   CONTROL- GSD with one tip moved: that tip off every edge line (fails; 19 of 20 stay)
+ok   CONTROL- one EKP pit 10% deeper: not a Vacuus-Solid
+ok   CONTROL ordinary member t = 1/2: 60 wall planes, 60 twin corners, each on exactly one extended I edge (no spikes)
+PROGRESS 0.95 controls done
+checks 38 of 38 hold
+FINAL ok
