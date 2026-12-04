@@ -47,19 +47,24 @@ await page.screenshot({ path: `${SH}/aristotle-shot-1.png` });
 // (the other three do not split), then the three outer corners of each are cut (see-through), the kept piece #126's DICTO Heptahedron;
 // the line under the view follows; at full cut a link opens the Heptahedron Slider, whose link comes back here fully cut.
 const SLIM = { dodecahedron: 60, icosahedron: 20, cube: 24, tetrahedron: 4, octahedron: 8 };
+const EL = { dodecahedron: '8a5cc4', icosahedron: '3a70cd', cube: '488e48', tetrahedron: 'cd3e28', octahedron: 'e8c852' };
 const cut = panel.locator('.ar-cut-row input');
 assert.equal(await cut.isVisible(), true, 'the Cut slider');
 for (const k of Object.keys(FACES)) {
   await panel.locator(`[data-ar-solid="${k}"]`).tap(); await page.waitForTimeout(300);
   await cut.fill('0'); await page.waitForTimeout(200);
   let st = await probe(); assert.equal(st.pieces, FACES[k], `${k} cut 0`); assert.equal(st.heptaLink, false); assert.match(st.note, /fills space/);
+  // element colours at every Cut (DICTO 2026-12-04: "aristotles pyramids should be in element colors")
+  assert.deepEqual(st.colours, [EL[k]], `${k} cut 0: in its element colour`);
   await cut.fill('50'); await page.waitForTimeout(300);
   st = await probe(); assert.equal(st.roles.slim, SLIM[k], `${k} split`);
+  assert.deepEqual(st.colours, [EL[k]], `${k} split: in its element colour`);
   assert.match(st.note, ['cube', 'dodecahedron'].includes(k) ? new RegExp(`splits into ${k === 'cube' ? 4 : 5}`) : /already three-sided/, `${k} split line`);
   await cut.fill('75'); await page.waitForTimeout(300);
   st = await probe(); assert.equal(st.roles.kept, SLIM[k]); assert.equal(st.roles.corner, 3 * SLIM[k]); assert.equal(st.heptaLink, false); assert.match(st.note, /a third of the way/);
   await cut.fill('100'); await page.waitForTimeout(300);
   st = await probe(); assert.equal(st.heptaLink, true, `${k} full cut: the link`); assert.match(st.note, /fills space by itself \(#126\)/);
+  assert.deepEqual(st.colours, [EL[k]], `${k} full cut: in its element colour`);
   console.log(k, 'cut', st.roles, '-', st.note);
 }
 await page.screenshot({ path: `${SH}/aristotle-shot-cut.png` });
@@ -82,6 +87,10 @@ const KINDS = { cube: ['cube'], octet: ['octahedron', 'tetrahedron'], golden: ['
 for (const f of ['cube', 'octet', 'golden']) {
   await panel.locator(`[data-ar-fill="${f}"]`).tap(); await page.waitForTimeout(600);
   const st = await probe(); assert.equal(st.fill, f); assert.deepEqual(st.kinds.sort(), KINDS[f].sort(), `${f}: its pieces`);
+  // the cube pyramids green (two tones by cube), the octet's pyramids red and yellow; the golden fix in the app's tones, no element colour
+  if (f === 'octet') assert.deepEqual(st.colours, [EL.tetrahedron, EL.octahedron].sort(), 'octet: red and yellow');
+  if (f === 'cube') assert.ok(st.colours.includes(EL.cube) && st.colours.length === 2, `cube fill: green, two tones (${st.colours})`);
+  if (f === 'golden') assert.ok(!st.colours.some((c) => Object.values(EL).includes(c)), `golden fix: no element colour (${st.colours})`);
   console.log(f, st.pieces, 'pieces -', await panel.locator('.ar-note').textContent());
 }
 await page.waitForTimeout(600);

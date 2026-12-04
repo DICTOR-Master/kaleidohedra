@@ -10,10 +10,12 @@
 //     A second slider, Cut (DICTO 2026-12-04: "a double slider ... to show how the pyramids divide into heptahedra"), working with
 //     Draw apart: its first half splits the cube's and dodecahedron's face pyramids into their three-sided pyramids (the other three
 //     are three-sided already: no split); its second half cuts each three-sided pyramid's three outer corners a third of the way along
-//     the edges, leaving paper #126's DICTO Heptahedron, solid in the solid's element colour, the cut corners see-through. At full cut
+//     the edges, leaving the solid's heptahedron (paper #126), the cut corners see-through. At full cut
 //     the line says the piece fills space by itself and a link opens the Heptahedron Slider (Polyhedraverse), which links back.
 //   - Fills: three ready-made blocks: cube pyramids filling cubes; the octet cut up; the golden fix (2 Cleo-Icos + 1 Antonius make a
 //     prolate golden rhombohedron; rhombohedra fill space), each piece kind its own tone; "Build it yourself" opens the
+//     (Colours, DICTO 2026-12-04: every piece that stands for a Platonic solid in that solid's element colour, at every Cut and in
+//     the cube and octet fills; the golden fix's Cleo-Icos and Antonius in the app's two tones.)
 //     Polyhedraverse kit 'antonius.block'.
 // Geometry: aristotle-geometry.js (from krp-core's Platonic solids and the Cleo-Icos & Antonius kit). Words: i18n ar.*.
 import * as THREE from 'three';
@@ -80,6 +82,24 @@ export function createAristotleWorld({ scene, fitView = () => {}, showHudPrompt 
   const edgeMat = new LineMaterial({ color: EDGE_COLOR, linewidth: 2 });
   // Cut: the pieces in the solid's element colour (DICTO's square), the cut corners the same colour as see-through glass
   const heptaMat = pieceMat.clone();
+  // Element colours everywhere a piece stands for a Platonic solid (DICTO 2026-12-04: "aristotles pyramids should be in element
+  // colors"): the five pyramids at every Cut, the Fills' cube pyramids (the second tone for alternate cubes) and the octet's
+  // tetrahedron and octahedron pyramids. The golden fix's Cleo-Icos and Antonius keep the app's tones (app colours only for the solid
+  // a piece stands for).
+  const elementMats = new Map(); // `${kind}:${tone}` → material
+  const elementMat = (kind, tone) => {
+    const key = `${kind}:${tone ? 1 : 0}`;
+    if (!elementMats.has(key)) elementMats.set(key, pieceMat.clone());
+    const m = elementMats.get(key), c = new THREE.Color(HEPTA_COLOURS[LETTER[kind]]);
+    m.color.copy(tone ? c.offsetHSL(0, -0.05, -0.12) : c); m.transparent = opacity < 1; m.opacity = opacity; m.depthWrite = opacity >= 1; m.needsUpdate = true;
+    return m;
+  };
+  const materialOf = (p) => {
+    if (p.role === 'corner') return cornerMat;
+    if (view.mode === 'pyramids') return heptaMat;
+    if (LETTER[p.kind] && view.fill !== 'golden') return elementMat(p.kind, view.fill === 'cube' && p.tone);
+    return p.tone ? pieceMat2 : pieceMat;
+  };
   const cornerMat = new THREE.MeshStandardMaterial({ flatShading: true, side: THREE.DoubleSide, transparent: true, opacity: 0.3, depthWrite: false, roughness: 0.25 });
   const cornerEdgeMat = new LineMaterial({ linewidth: 1.5, transparent: true, opacity: 0.75, depthWrite: false });
   function styleMaterials() {
@@ -110,7 +130,7 @@ export function createAristotleWorld({ scene, fitView = () => {}, showHudPrompt 
     pieces().forEach((p, i) => {
       const { g, l } = pieceGeometry(p);
       const glass = p.role === 'corner';
-      const mesh = new THREE.Mesh(g, glass ? cornerMat : p.role === 'slim' || p.role === 'kept' ? heptaMat : p.tone ? pieceMat2 : pieceMat); mesh.userData = { kind: 'ar', piece: i };
+      const mesh = new THREE.Mesh(g, materialOf(p)); mesh.userData = { kind: 'ar', piece: i };
       if (glass) mesh.renderOrder = 1;   // see-through after the solid pieces
       const line = new LineSegments2(l, glass && !skeleton ? cornerEdgeMat : edgeMat); line.frustumCulled = false;
       for (const o of [mesh, line]) { o.scale.setScalar(s); group.add(o); }
@@ -267,6 +287,7 @@ export function createAristotleWorld({ scene, fitView = () => {}, showHudPrompt 
     probe() {
       const roles = {}; for (const d of drawn) roles[d.piece.role ?? 'fill'] = (roles[d.piece.role ?? 'fill'] ?? 0) + 1;
       return { mode: view.mode, solid: view.solid, fill: view.fill, apart: view.apart, cut: view.cut, pieces: drawn.length, roles, kinds: [...new Set(drawn.map((d) => d.piece.kind))], offset: drawn[0]?.mesh.position.length() ?? 0,
+        colours: [...new Set(drawn.filter((d) => d.piece.role !== 'corner').map((d) => d.mesh.material.color.getHexString()))].sort(),
         note: panel.querySelector('.ar-note').textContent, heptaLink: !panel.querySelector('[data-ar="hepta"]').hidden };
     },
   };
