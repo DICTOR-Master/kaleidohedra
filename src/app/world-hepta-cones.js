@@ -1,6 +1,7 @@
-// The 120 Cones (DICTO 2026-12-04: "how about new app page with tetrahedra"), in Polyhedraverse's Heptahedra family beside the Stars.
+// One Sphere, Two Solids (was The 120 Cones; DICTO 2026-12-04: "how about new app page with tetrahedra"; simpler wording 4 Dec: the
+// cones are called wedges on screen, the exact mathematics stays in the note under More), in Polyhedraverse's Heptahedra family.
 // The sphere's 120 Möbius triangles, each the floor of one thin cone from the centre (hepta-cones-geometry.js), and the two ways the
-// cones join: the Pair slider runs from the 120 cones on the midsphere (middle) to the dodecahedron's 60 centre tetrahedra (left: cones
+// cones join: the Join slider runs from the 120 cones on the midsphere (middle) to the dodecahedron's 60 centre tetrahedra (left: cones
 // joined in twos along face centre to edge midpoint, 5-fold to 2-fold, flattened onto the dodecahedron's face planes) or to the
 // icosahedron's 20 Cleo-Icos (right: joined in three pairs along face centre to edge midpoint, 3-fold to 2-fold, flattened onto the
 // icosahedron's face planes). The joining lines are drawn light. Both: one dodecahedron tetrahedron and a Cleo-Icos over a common
@@ -234,7 +235,8 @@ export function createHeptaConesWorld({ scene, fitView = () => {}, openAction = 
   addPanelMinimiser(panel, 'heptaCones');
   const pairInput = panel.querySelector('[data-hc-pair]'), apartInput = panel.querySelector('[data-hc-apart]');
   const seeBtn = panel.querySelector('[data-hc-see]'), turnBtn = panel.querySelector('[data-hc-turn]'), linkBtn = panel.querySelector('[data-hc-link]');
-  panel.querySelector('.hc-note').addEventListener('click', (e) => e.currentTarget.classList.toggle('open'));
+  // the exact note folded under More (a tap opens it, a tap folds it again)
+  panel.querySelector('.hc-note').addEventListener('click', (e) => { e.currentTarget.classList.toggle('open'); renderPanel(); });
   const press = (b, on) => { b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); };
   // the caption: what the slider shows (the cones, joining, or joined) or Both
   const captionKey = () => {
@@ -265,7 +267,9 @@ export function createHeptaConesWorld({ scene, fitView = () => {}, openAction = 
     panel.querySelector('.hc-axis-label').textContent = t('heptaCones.axis', L);
     panel.querySelectorAll('[data-hc-axis]').forEach((b) => { b.textContent = t(`heptaCones.axis.${b.dataset.hcAxis}`, L); press(b, Number(b.dataset.hcAxis) === view.axis); });
     linkBtn.textContent = t(`heptaCones.link.${linkSolid()}`, L);
-    panel.querySelector('.hc-note').textContent = t('heptaCones.note', L);
+    const note = panel.querySelector('.hc-note'), noteOpen = note.classList.contains('open');
+    note.textContent = noteOpen ? t('heptaCones.note', L) : t('poly.more', L);
+    note.setAttribute('aria-expanded', String(noteOpen));
   }
   panel.querySelector('.hc-views').addEventListener('click', (e) => {
     const k = e.target.closest('[data-hc-view]')?.dataset.hcView;

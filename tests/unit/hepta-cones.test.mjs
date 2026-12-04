@@ -1,8 +1,8 @@
-// The 120 Cones (DICTO 2026-12-04): the geometry of src/app/hepta-cones-geometry.js checked independently of how it is built: the
+// One Sphere, Two Solids (was The 120 Cones; DICTO 2026-12-04): the geometry of src/app/hepta-cones-geometry.js checked independently of how it is built: the
 // icosahedron's counts; the 120 thin cones tile the sphere (their solid angles add to 4π, mirror images alternate); the dodecahedron's
 // pairing gives 60 pieces of 2 cones and each is its centre tetrahedron by volume (to 1e-12); the icosahedron's pairing gives 20 pieces
 // of 6 cones (3 pairs) and each is its Cleo-Icos by volume; the volumes and their ratio (5 + √5)/2; the cut surfaces at the ends of the
-// Pair slider lie on the face planes; and a negative control (pairing the dodecahedron's cones along the other mirror gives no piece).
+// Join slider lie on the face planes; and a negative control (pairing the dodecahedron's cones along the other mirror gives no piece).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { ICO, ICO_EDGES, ICO_FACES, CONES, MID, VOLUME, AXES, X0, Y0, T0, coneCut, dodecaTetra, cleoIcos, tetraVolume, radiusAt, dirAt,
@@ -120,4 +120,35 @@ test('the axes and the preview', () => {
   assert.ok(near(dot(AXES[5], ICO[X0]) / norm(ICO[X0]), 1) && ICO_FACES[T0].includes(X0) && ICO_FACES[T0].includes(Y0));
   for (const k of [5, 3, 2]) assert.ok(near(norm(AXES[k]), 1));
   assert.equal(heptaConesPreviewEdges().length, 60 * 3 * 4);
+});
+
+// The words on screen (DICTO 4 Dec 2026: simpler wording): wedges, not cones or Möbius triangles, outside the note under More; the note
+// keeps the exact mathematics in every language; DICTO's name Cleo-Icos kept.
+import { t, LANG_ORDER } from '../../src/app/i18n.js';
+const SHOWN = ['title', 'desc', 'view.cones', 'caption.cones', 'caption.toDodeca', 'caption.toIcosa', 'caption.dodeca', 'caption.icosa',
+  'caption.both', 'pair', 'end.dodeca', 'end.cones', 'end.icosa'];
+test('the words: the English lines exactly as agreed', () => {
+  const en = (k) => t(`heptaCones.${k}`, 'en');
+  assert.equal(en('title'), 'One Sphere, Two Solids');
+  assert.equal(en('caption.cones'), "Slice a ball from its centre into 120 thin wedges. Join them in pairs and you get the dodecahedron's 60 pieces; join them in sixes and you get the icosahedron's 20.");
+  assert.equal(en('pair'), 'Join');
+  assert.deepEqual(['end.dodeca', 'end.cones', 'end.icosa'].map(en), ['Dodecahedron (pairs)', '120 wedges', 'Icosahedron (sixes)']);
+  assert.equal(en('caption.dodeca'), '60 pieces, each two wedges.');
+  assert.equal(en('caption.icosa'), '20 Cleo-Icos, each six wedges.');
+  assert.equal(en('caption.both'), "Same wedges, different cuts: the icosahedron's piece holds about 3.6 times as much (exactly (5 + √5)/2).");
+  assert.equal(en('link.dodecahedron'), "Cut them: Aristotle's Pyramid (dodecahedron)");
+});
+test('the words: no cones or Möbius triangles on screen in any language; the note keeps the exact mathematics', () => {
+  const CONE = /cone|cono|cône|конус|錐|뿔|锥|möbius|mobius|メビウス|뫼비우스|默比乌斯|мёбиус/i;
+  for (const L of LANG_ORDER) {
+    for (const k of SHOWN) {
+      const s = t(`heptaCones.${k}`, L);
+      assert.ok(s && s !== `heptaCones.${k}`, `${L} ${k}: present`);
+      assert.ok(!CONE.test(s), `${L} ${k}: no cones or Möbius (${s})`);
+    }
+    assert.ok(t('heptaCones.caption.icosa', L).includes('Cleo-Icos'), `${L}: Cleo-Icos kept`);
+    const note = t('heptaCones.note', L);
+    for (const x of ['1/6 + √5/30', '1/2 + √5/6', '(5 + √5)/2', '(5 + √5)/6', '1849', 'Mackay, 1962', 'Cleo-Icos**', 'Q(√5)']) assert.ok(note.includes(x), `${L} note: ${x}`);
+    assert.ok(/[*]/.test(note) && CONE.test(note), `${L} note: the Möbius credit`);
+  }
 });

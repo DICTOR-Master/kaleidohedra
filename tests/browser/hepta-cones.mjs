@@ -1,5 +1,6 @@
-// The 120 Cones (DICTO 2026-12-04), through the real UI: opened from Polyhedraverse's Heptahedra family (touch, iPad 820×1180), third
-// after the Stars, and by link; the Pair slider at the cones (120, two neutral greys), the dodecahedron's end (60 pieces of 2, violet) and
+// One Sphere, Two Solids (was The 120 Cones; DICTO 2026-12-04, simpler wording 4 Dec), through the real UI: opened from Polyhedraverse's
+// Heptahedra family (touch, iPad 820×1180), third after the Stars, and by link; the words on screen (wedges, Join, the exact note under
+// More); the Join slider at the cones (120, two neutral greys), the dodecahedron's end (60 pieces of 2, violet) and
 // the icosahedron's end (20 pieces of 6, blue), with the joining lines drawn light; Both (one tetrahedron + one see-through Cleo-Icos);
 // Pull apart, See-through, Down the 5-, 3- and 2-fold axis, Turn slowly; the link to Aristotle's Pyramid; a desktop (1440×900) and a
 // phone (390×844), panel open and folded. No page errors. Screenshots in $SHOTS (default /tmp/hepta-cones-shots).
@@ -44,7 +45,8 @@ const fold = async (page, on) => {
   if (!(await page.locator('[data-family="DICTO_HEPTAHEDRA"]').count())) await page.tap('.dim-wizard-card-btn[data-dim="3D"]');
   const f = page.locator('[data-family="DICTO_HEPTAHEDRA"]').first(); await f.scrollIntoViewIfNeeded(); await f.tap(); await page.waitForTimeout(900);
   const card = page.locator('[data-hepta-cones]').first();
-  ok(await card.count() === 1, 'family: the 120 Cones card is in the Heptahedra family');
+  ok(await card.count() === 1, 'family: the One Sphere, Two Solids card is in the Heptahedra family');
+  ok((await card.textContent()).includes('One Sphere, Two Solids'), 'family: the card title');
   ok(await page.evaluate(() => document.querySelector('[data-section="kits-hepta"] .dim-wizard-grid')?.children[2]?.hasAttribute('data-hepta-cones')), 'family: third, after the Stars');
   await shot(page, '00-family-card');
   await card.scrollIntoViewIfNeeded(); await card.tap(); await page.waitForTimeout(500); await keep(page);
@@ -56,20 +58,30 @@ const fold = async (page, on) => {
   ok(pr.stage === 'cones' && pr.drawn.left === 60 && pr.drawn.right === 60, `cones: 120 drawn ${JSON.stringify(pr.drawn)}`);
   ok(pr.colours.length === 2 && pr.colours.every((c) => c !== '#8a5cc4' && c !== '#3a70cd'), `cones: neutral ${pr.colours}`);
   ok(pr.lineWidths.every((w) => w >= 1.5), 'cones: edges ≥ 1.5 px');
+  ok((await page.locator(`${P} .hc-caption`).textContent()).startsWith('Slice a ball from its centre into 120 thin wedges.'), 'cones: the opening line');
+  ok((await page.locator(`${P} .hc-pair-label`).textContent()) === 'Join', 'slider: Join');
+  ok((await page.locator(`${P} .hc-ends`).textContent()) === 'Dodecahedron (pairs)120 wedgesIcosahedron (sixes)', 'slider ends: pairs, 120 wedges, sixes');
+  ok((await page.locator(`${P} .hc-note`).textContent()) === 'More…', 'note: folded under More');
+  await page.tap(`${P} .hc-note`); await page.waitForTimeout(300);
+  ok((await page.locator(`${P} .hc-note`).textContent()).includes('* Möbius, 1849.'), 'note: opened, the exact note');
+  await shot(page, 'ipad-cones-note');
+  await page.tap(`${P} .hc-note`); await page.waitForTimeout(300);
+  ok((await page.locator(`${P} .hc-note`).textContent()) === 'More…', 'note: folded again');
   await shot(page, 'ipad-cones');
   await setPair(page, -1000);
   pr = await probe(page);
   ok(pr.stage === 'dodeca' && pr.colours.every((c) => c === '#8a5cc4') && pr.joinLines >= 1, `dodecahedron end: violet, joining lines (${pr.colours})`);
-  ok((await page.locator(`${P} .hc-caption`).textContent()).includes('60 centre tetrahedra'), 'dodecahedron caption');
+  ok((await page.locator(`${P} .hc-caption`).textContent()) === '60 pieces, each two wedges.', 'dodecahedron caption');
   ok((await page.locator(`${P} [data-hc-link]`).textContent()).includes('(dodecahedron)'), 'link: Aristotle\'s Pyramid (dodecahedron)');
   await shot(page, 'ipad-dodeca');
   await setPair(page, -500);
   ok((await probe(page)).stage === 'between', 'between: joining');
+  ok((await page.locator(`${P} .hc-caption`).textContent()) === 'Joining the wedges in pairs…', 'between: joining in pairs');
   await shot(page, 'ipad-to-dodeca');
   await setPair(page, 1000);
   pr = await probe(page);
   ok(pr.stage === 'icosa' && pr.colours.every((c) => c === '#3a70cd') && pr.joinLines >= 1, `icosahedron end: blue, joining lines (${pr.colours})`);
-  ok((await page.locator(`${P} .hc-caption`).textContent()).includes('20 Cleo-Icos'), 'icosahedron caption');
+  ok((await page.locator(`${P} .hc-caption`).textContent()) === '20 Cleo-Icos, each six wedges.', 'icosahedron caption');
   ok((await page.locator(`${P} [data-hc-link]`).textContent()).includes('(icosahedron)'), 'link: Aristotle\'s Pyramid (icosahedron)');
   await shot(page, 'ipad-icosa');
   await page.locator(`${P} [data-hc-apart]`).fill('500'); await page.waitForTimeout(500);
@@ -95,8 +107,8 @@ const fold = async (page, on) => {
   await page.tap(`${P} [data-hc-view="both"]`); await page.waitForTimeout(900);
   pr = await probe(page);
   ok(pr.view === 'both' && pr.drawn.dodeca === 2 && pr.drawn.icosa === 6 && pr.glass === 1, `Both: one tetrahedron (2 cones) and one see-through Cleo-Icos (6) ${JSON.stringify(pr.drawn)}`);
-  ok((await page.locator(`${P} .hc-caption`).textContent()).includes('(5 + √5)/2'), 'Both: the ratio in the caption');
-  ok(!(await page.locator(`${P} .hc-pair-row`).isVisible()) && !(await page.locator(`${P} .hc-apart-row`).isVisible()), 'Both: no Pair or Pull apart');
+  ok((await page.locator(`${P} .hc-caption`).textContent()) === 'Same wedges, different cuts: the icosahedron\'s piece holds about 3.6 times as much (exactly (5 + √5)/2).', 'Both: the caption');
+  ok(!(await page.locator(`${P} .hc-pair-row`).isVisible()) && !(await page.locator(`${P} .hc-apart-row`).isVisible()), 'Both: no Join or Pull apart');
   await shot(page, 'ipad-both');
   // the link opens Aristotle's Pyramid on the dodecahedron (Kaleidohedra)
   await page.tap(`${P} [data-hc-link]`); await page.waitForTimeout(2500); await keep(page); await page.waitForTimeout(1500);
