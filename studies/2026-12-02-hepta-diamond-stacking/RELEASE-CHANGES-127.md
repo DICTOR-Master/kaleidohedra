@@ -65,7 +65,7 @@ Draft PDF rebuilt: papers-to-read/12-DRAFT-127-one-piece-every-diamond-stacking.
 
 ## B9. Credit line (meta block)
 - BEFORE: "DICTO: the proposal (a proper heptahedra and diamond stacking), the DICTO Heptahedra, the axis rule and the building by turns, the proposals to build the TRD and to ask whether every site hears the same. Proofs, computations and drafting with Claude (Anthropic)."
-  AFTER: "DICTO proposed a proper heptahedra and diamond stacking, the axis rule and the building by turns, the question whether every site hears the same, and the question whether the three-heptahedra solid builds anything (Theorem 5). Proofs, computations and drafting with Claude (Anthropic)."
+  AFTER: "DICTO proposed a proper heptahedra and diamond stacking, the axis rule and the building by turns, testing whether every site hears the same, and testing what the three-heptahedra solid builds (Theorem 5). Proofs, computations and drafting with Claude (Anthropic)."
   (The last item is DICTO's question of 3 Dec, "can this solid build anything?", study 2026-12-03-three-piece-solid.)
 
 ## B10. Section 8 and references
