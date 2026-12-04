@@ -1,0 +1,36 @@
+k-research/studies/2026-12-04-gap-R14-L4/scripts/screen.py:93: RuntimeWarning: overflow encountered in exp
+  D = np.repeat(np.r_[0.0, y], sizes); D = np.exp(D)
+k-research/studies/2026-12-04-gap-R14-L4/scripts/screen.py:93: RuntimeWarning: overflow encountered in exp
+  D = np.repeat(np.r_[0.0, y], sizes); D = np.exp(D)
+PROGRESS 0.04 Ih: D12 + 60 on the arc D-I: samples 182, t1 in [0.9609739675816366, 1.2218759594620001], fits 67, crossings [(0.655, 0.66, 1.0007793930990534, 0.9993114025754594)]
+PROGRESS 0.09 Ih: I20 + 60 on the arc D-I: samples 192, t1 in [0.9489764169390197, 1.0775355407854326], fits 89, crossings [(0.24, 0.245, 1.0001475774001927, 0.998542550270761), (0.6950000000000001, 0.7000000000000001, 0.9996703245658926, 1.0007373087382143)]
+PROGRESS 0.13 Ih: RT30 + 60 on the arc D-I: samples 192, t1 in [0.9817573615689045, 1.148459264218872], fits 34, crossings [(0.44, 0.445, 1.0012778315987323, 0.9994299798062456), (0.615, 0.62, 0.9985454060560962, 1.0000107720638403)]
+PROGRESS 0.17 Ih: D12 + I20 + 60 on the arc D-I: samples 191, t1 in [0.9504199782614261, 1.078492180775525], fits 116, crossings [(0.41500000000000004, 0.42, 1.0009878869361957, 0.9999844223752069)]
+k-research/studies/2026-12-04-gap-R14-L4/scripts/screen.py:93: RuntimeWarning: overflow encountered in exp
+  D = np.repeat(np.r_[0.0, y], sizes); D = np.exp(D)
+k-research/studies/2026-12-04-gap-R14-L4/scripts/screen.py:93: RuntimeWarning: overflow encountered in exp
+  D = np.repeat(np.r_[0.0, y], sizes); D = np.exp(D)
+PROGRESS 0.22 Ih: D12 + RT30 + 60 on the arc D-I: samples 187, t1 in [0.9489764169390197, 1.1470678708325555], fits 78, crossings [(0.605, 0.61, 1.0012345701847734, 0.999630769208952)]
+PROGRESS 0.26 Ih: I20 + RT30 + 60 on the arc D-I: samples 198, t1 in [0.9489764169390197, 1.0698019958552247], fits 84, crossings [(0.20500000000000002, 0.21, 1.0000656413057178, 0.998675167304248), (0.63, 0.635, 0.9995763056672385, 1.0009368021058735)]
+PROGRESS 0.30 Ih: D12 + 60 on the arc I-RT: samples 199, t1 in [0.9533459148868415, 1.0093026476942297], fits 181, crossings [(0.905, 0.91, 0.9996599963306344, 1.0001939442515244)]
+PROGRESS 0.35 Ih: I20 + 60 on the arc I-RT: samples 185, t1 in [1.0698019958552243, 1.0698019958552258], fits 0, crossings []
+PROGRESS 0.39 Ih: RT30 + 60 on the arc I-RT: samples 157, t1 in [1.0698019958552245, 1.0698019958552247], fits 0, crossings []
+PROGRESS 0.43 Ih: D12 + I20 + 60 on the arc I-RT: samples 196, t1 in [0.9489764169390197, 0.9534607763123343], fits 196, crossings []
+PROGRESS 0.48 Ih: D12 + RT30 + 60 on the arc I-RT: samples 197, t1 in [0.9560425507249918, 0.9994717178285716], fits 197, crossings []
+PROGRESS 0.52 Ih: I20 + RT30 + 60 on the arc I-RT: samples 182, t1 in [1.0698019958552243, 1.0698019958552247], fits 0, crossings []
+PROGRESS 0.57 Ih: D12 + 60 on the arc D-RT: samples 189, t1 in [1.0107598742169774, 1.2246152443009395], fits 0, crossings []
+PROGRESS 0.61 Ih: I20 + 60 on the arc D-RT: samples 199, t1 in [0.9489764169390197, 1.0777634423143954], fits 102, crossings [(0.28, 0.28500000000000003, 1.000915289159618, 0.9995802307379024), (0.79, 0.795, 0.9994016959526063, 1.00101965988675)]
+PROGRESS 0.65 Ih: RT30 + 60 on the arc D-RT: samples 183, t1 in [1.0000000000000002, 1.148713231873043], fits 0, crossings []
+PROGRESS 0.70 Ih: D12 + I20 + 60 on the arc D-RT: samples 194, t1 in [0.9489764169390197, 1.0855955143985003], fits 92, crossings [(0.52, 0.525, 1.0006668451953773, 0.9999091993275044)]
+PROGRESS 0.74 Ih: D12 + RT30 + 60 on the arc D-RT: samples 188, t1 in [1.0000000000000002, 1.148093616225904], fits 0, crossings []
+PROGRESS 0.78 Ih: I20 + RT30 + 60 on the arc D-RT: samples 198, t1 in [0.9489764169390197, 1.0684449670356087], fits 96, crossings [(0.245, 0.25, 1.0005121265173507, 0.9993746566006612), (0.725, 0.73, 0.9992966687069373, 1.0005108118809387)]
+PROGRESS 0.83 Th: C6 + 12 on the pyritohedral arc: samples 187, t1 in [1.1798772258191113, 1.590308413038422], fits 0, crossings []
+PROGRESS 0.87 Th: O8 (= I8) + 12 on the pyritohedral arc: samples 197, t1 in [1.0709458319438223, 1.2525459934867815], fits 0, crossings []
+PROGRESS 0.91 Th: C6 + O8 + 12 on the pyritohedral arc: samples 199, t1 in [1.0131178259790934, 1.2494573670626037], fits 0, crossings []
+PROGRESS 0.96 Th through Goi: D12 moved on the pyritohedral arc (I8 + I12 + RT24 kept): samples 199, t1 in [0.9731352538557102, 1.0955854791809725], fits 38, crossings [(0.17, 0.17500000000000002, 1.0010339789842506, 0.9993884063162575), (0.36, 0.365, 0.9991554844008737, 1.0004630792395943)]
+PROGRESS 1.00 Th through Goi: I12 moved on the pyritohedral arc (I8 + D12 + RT24 kept): samples 199, t1 in [0.9823479427100094, 1.1228950234390174], fits 24, crossings [(0.755, 0.76, 1.001502684228396, 0.9997304488294716), (0.875, 0.88, 0.9991177470046518, 1.0003491177674415)]
+control Goi: [(0.9970692879252773, 108, 56), (0.9970692879252773, 108, 56)]
+Goi at s = 0.35241638234956674 (D12) and 0.7677204728012301 (I12) on the pyritohedral arc
+STEP screen done
+FINAL ok
+[exit 0]
