@@ -982,7 +982,7 @@
    "notes": [
     "Published 20 Nov 2026 (Version 1, 10.5281/zenodo.24393968; folder papers/2026-11-20-dehn-hadwiger-4d; studies 2026-11-20-palomar-dehn4d, 2026-11-20-600cell-5cell-zero (Parts 1 and 2), 2026-11-20-palomar-next-prescore; audit 276 checks).",
     "Results: Theorem 1 (Lean 4 + Mathlib, 14 Challenge theorems, standard axioms): the bridge (invariant kept by dissections) in every finite dimension; invariant zero for the tesseract, 16-cell, 24-cell and 120-cell; 5-cell and 600-cell nonzero (θ₅ = arccos 1/4 ∉ ℚπ); no similar copy of the 5-cell or 600-cell is scissors congruent to a similar copy of the other four, nor to each other. Theorem 2 (exact): θ₆₀₀ = 4π/3 − θ₅; 600-cell + n 5-cells balance iff n b² = 120 a²; the 120 caps of one left-multiplication orbit use every edge once, tips form a 600-cell of radius √2 (= hull), star-shaped never convex, volume 5√5φ²a⁴, SC to a 4-cube by Jessen. §6 (exact): the five cap sets = one state of Coxeter's ten 600-cells in the 120-cell and the cosets of 2T in 2I; symmetry ±[I×T]; ridge plates on P's 60 mirrors, caps hidden (#110), cap sides pair with #107's pentagons; Hess's compound at each corner; not A's or B's symmetry (meet in A4).",
-    "Palomar entry E2 prepared: public repo dehn-hadwiger-4d-lean, request id dehnhad4d001; citations being added before DICTO submits.",
+    "Palomar entry E2 (public repo dehn-hadwiger-4d-lean) registered 21 Nov 2026 as PALOMAR-2026-11-21-000004.",
     "Version 2 published 20 Nov 2026 (10.5281/zenodo.24396156): figures redrawn with hidden lines; no result changes."
    ],
    "doi_v2": "24396156",
@@ -998,7 +998,7 @@
    "notes": [
     "Published 20 Nov 2026 (Version 1, 10.5281/zenodo.24389007; folder papers/2026-11-20-grunbaum-k10; studies 2026-11-20-palomar-grunbaum, 2026-11-20-hall-2016-check).",
     "Results: Theorem 1: GET A and GET B (rhombic triacontahedron less four oblate golden rhombohedra at four three-face corners) are rhombic monohedral parallelohedra of Grünbaum's spherical type with every one of six zones of exactly 10 faces, answering Grünbaum's question (2010) at k = 10; exact in ℤ[φ], GET B also Lean 4. Theorem 2: GET A and GET B not congruent, same lattice, 16 cell types, volume 20 + 32φ. Corollary 3: contradicts Grünbaum's tentative remark on indentations. GET A first shown by Kostick (2022) without proof; Hall (2016) = Inchbald's indented triacontahedron.",
-    "Palomar: submitted 20 Nov 2026 (entry grunbaum-k10-lean, commit a6b16c2); verification passed; awaiting registration id.",
+    "Palomar: submitted 20 Nov 2026 (entry grunbaum-k10-lean, commit a6b16c2); registered as PALOMAR-2026-11-20-000013.",
     "Version 2 published 20 Nov 2026 (10.5281/zenodo.24396137): figures redrawn with hidden lines; no result changes."
    ],
    "doi_v2": "24396137",
@@ -1151,7 +1151,7 @@
    "notes": [
     "Published 4 Dec 2026 (Version 1, 10.5281/zenodo.24816786; concept 10.5281/zenodo.24816785; folder papers/2026-12-02-hepta-diamond-stacking; study 2026-12-02-hepta-diamond-stacking at fixed commit d5accbc08, with Lean modules DictoStacking; studies 2026-12-02-hepta-axis-rule, 2026-12-03-three-piece-solid).",
     "Results: the regular (Conway-Torquato) heptahedron's tiling has three sets of free layer planes (Proposition 1); turning layers by 60 degrees about a diamond bond builds every stacking of diamond, any word in c and h, one- or two-sided, every bond a whole shared hexagon (Theorem 2); at h planes the cut triangles meet whole, at c planes a triangle lies on part of a pentagon (Proposition 3); every piece touches 10 pieces and its counts (distance 2; closed walks 3, 4) take six sets of values decided by the four nearest planes (Proposition 4); four new sequences (Section 6); three heptahedra of the triangular bipyramid make a convex 11-faced space-filler (Theorem 5).",
-    "Lean (Palomar entry of 42 theorems, three kernels accept): Proposition 1, Theorem 2 (a)-(c) one- and two-sided, Proposition 3 set statements (shares 1/7, 6/7 as shoelace areas in the library only), Proposition 4 (a)-(c). Not in Lean: Section 6 beyond Proposition 4, Theorem 5."
+    "Lean (Palomar entry of 42 theorems, three kernels accept; submitted to Palomar 4 Dec 2026, repo heptahedron-diamond-stackings-lean, commit 27c0abb608360f2457bdd2a5c6d46fe067a4a7c4): Proposition 1, Theorem 2 (a)-(c) one- and two-sided, Proposition 3 set statements (shares 1/7, 6/7 as shoelace areas in the library only), Proposition 4 (a)-(c). Not in Lean: Section 6 beyond Proposition 4, Theorem 5."
    ]
   }
  },
@@ -5612,7 +5612,7 @@
    },
    {
     "src": "#102, #125; study 2026-11-14-lean-loop-equality",
-    "what": "the Loop Equality law at length 20: proved; its Lean entry in progress",
+    "what": "the Loop Equality law at length 20: proved; its Lean entry (loop-equality-lean 54ff4d2) registered on Palomar 4 Dec 2026",
     "status": "CLOSED 4 Dec 2026: the length-20 law is in the Lean entry loop-equality-lean (commit 54ff4d2, 30 theorems), registered on Palomar 4 Dec 2026 after the length-18 entry (2a70b4e, 3 Dec); to #125's next version · was: open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
     "map": "Stackings and the Hexagonality Law; #102, #125",
     "source": null,
@@ -6275,15 +6275,15 @@
    {
     "result": "A 600-cell and 120 5-cells (exact): one regular 600-cell of edge a with 120 regular 5-cells of the same edge has Dehn–Hadwiger invariant zero (D(600-cell) = −300√3 a² ⊗ θ₅, D(5-cell) = (5√3/2) b² ⊗ θ₅, θ₅ = arccos(1/4); zero iff n b² = 120 a², so 120 is the only and smallest equal-edge count). The 5-cells sit as caps on 120 facets: one solid, star-shaped, never convex (cap meets uncapped facet at 4π/3). A natural cap set (one orbit of left multiplication by the 120 vertex quaternions; all 5 orbits pass) uses every edge of the 600-cell exactly once, no two caps share a triangle, and the cap tips form a larger regular 600-cell at radius √2 (circumradius 1); the solid keeps 1440 rotations and no reflections (chiral; mirror from the right orbits). Volume 5√5 φ² a⁴; by Jessen (1968, 1972) scissors congruent to a 4-cube of edge 5^(3/8) √φ a ≈ 2.32599 a (existence only, no dissection claimed). Relations to the earlier 600-cell work (#110 Walls of Silence, #63, the Alicia book): being checked in the study's Part 2, nothing claimed",
     "study": "studies/2026-11-20-600cell-5cell-zero (commit bba449de; Part 2 running)",
-    "goes_to": "#116 The Dehn–Hadwiger invariant in four dimensions (published 20 Nov 2026, 10.5281/zenodo.24393967); Palomar entry E2 prepared",
+    "goes_to": "#116 The Dehn–Hadwiger invariant in four dimensions (published 20 Nov 2026, 10.5281/zenodo.24393967); Palomar entry E2 registered 21 Nov 2026 as PALOMAR-2026-11-21-000004",
     "status": "exact; Part 2 relations being checked",
     "date": "2026-11-20"
    },
    {
     "result": "The six regular 4-polytopes and the Dehn–Hadwiger invariant (exact, classical angles): the tesseract (π/2), 16-cell (2π/3), 24-cell (2π/3) and 120-cell (4π/5) have invariant zero; the 5-cell (arccos(1/4)) and the 600-cell do not, and the 600-cell's dihedral angle is 4π/3 − the 5-cell's, so their invariants are opposite multiples of one class and differ at every scale. Neither is scissors congruent to the four zero-invariant polytopes or to the other; no discovery claimed (both follow at once from classical angles). Palomar pre-score: E1 (explicit scissors congruences) notability 3 in both scores, below the floor; E2 (4D invariant) notability 4 in both, at the floor, once Hadwiger 1954/1957 and Dupont–Sah 1990 are cited",
     "study": "studies/2026-11-20-palomar-next-prescore (checks/dihedral4d.py, rational_pi.py, relation_600_5.py)",
-    "goes_to": "#116 The Dehn–Hadwiger invariant in four dimensions (published 20 Nov 2026, 10.5281/zenodo.24393967); Palomar entry E2 prepared",
-    "status": "exact (angles); E2 build in progress",
+    "goes_to": "#116 The Dehn–Hadwiger invariant in four dimensions (published 20 Nov 2026, 10.5281/zenodo.24393967); Palomar entry E2 registered 21 Nov 2026 as PALOMAR-2026-11-21-000004",
+    "status": "exact (angles); E2 registered 21 Nov 2026",
     "date": "2026-11-20"
    },
    {
@@ -6303,8 +6303,8 @@
    {
     "result": "Palomar entry for Grünbaum's zone question at k = 10 (GrunbaumK10) built and proved in Lean with GET B as the witness (DICTO's decision, 20 Nov): four Challenge theorems, no sorry, no native_decide, standard axioms only; Palomar's comparator, NanoDa and con-ron accept the Solution; the three altered copies are rejected. Literature credits GET A to Kostick 2022 and the tetrahedrally dimpled solid to Hall 2016. Not submitted",
     "study": "studies/2026-11-20-palomar-grunbaum (and 2026-11-20-palomar-grunbaum-prescore)",
-    "goes_to": "Palomar, held until the GET paper (papers/2026-11-20-grunbaum-k10) is published",
-    "status": "exact (Lean); held",
+    "goes_to": "Palomar: registered as PALOMAR-2026-11-20-000013 after the GET paper (#115) was published",
+    "status": "exact (Lean); registered",
     "date": "2026-11-20"
    },
    {
@@ -13153,6 +13153,7 @@
   "build.py does not check library paths or app links; for Version 2.5 the legs of the new gaps were checked by hand (library files on the reference host, app links from the site cards).",
   "#127 One Piece in Every Diamond Stacking was published on 4 December 2026 (Version 1, 10.5281/zenodo.24816786); it is now in the papers list and the releases, and its rows in 1.6 and the loose gaps are updated.",
   "Cross-check of the week (4 December, study 2026-12-04-crosscheck-week): the note on Vacuus-Solids corrected (\"t = 1 the solid\" only when all faces are equally far from O); the TRD heptahedra gap closed in part; eight leads added as gap rows (L1, L2, L4, L7, L10, L11, L12, L13); four rows added to 1.6 (the vertex stars as Vacuus-Solids, the Hemi RD tiling as rock salt, the stars' silences, #127 with the Window Law).",
-  "Pre-read gate (4 December): this box, the version line, the first note on this version and the note on Part 5B (now 1.5) brought up to date (#127 and #126 Version 3 released, #91 v3 released); gap rows: the Loop Equality at length 20 closed (Palomar, 4 December), the four-dimensional Palomar entry E2 marked done (#116, 21 November); nine waiting rows name #120 (published 25 November) in place of its draft folder, four of them noting the result is not in it; the credit in one waiting row (mixed webs) now reads \"DICTO's idea\"."
+  "Pre-read gate (4 December): this box, the version line, the first note on this version and the note on Part 5B (now 1.5) brought up to date (#127 and #126 Version 3 released, #91 v3 released); gap rows: the Loop Equality at length 20 closed (Palomar, 4 December), the four-dimensional Palomar entry E2 marked done (#116, 21 November); nine waiting rows name #120 (published 25 November) in place of its draft folder, four of them noting the result is not in it; the credit in one waiting row (mixed webs) now reads \"DICTO's idea\".",
+  "Palomar notes brought up to date (4 December): #115 registered as PALOMAR-2026-11-20-000013 (paper note and its waiting row); #116 entry E2 registered 21 November as PALOMAR-2026-11-21-000004 (paper note and two waiting rows); #127 submitted to Palomar on 4 December (heptahedron-diamond-stackings-lean, commit 27c0abb); the Loop Equality gap row at length 20 names its registered entry (loop-equality-lean 54ff4d2)."
  ]
 }
