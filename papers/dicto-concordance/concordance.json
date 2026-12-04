@@ -1121,6 +1121,18 @@
     "Results: any tetrahedron cut at three corners a third of the way along its edges, the fourth kept, fills space (Corollary 2; the regular case is Conway and Torquato 2006, credited); the DICTO Heptahedra of the Platonic, seven triangle-faced Catalan and eleven non-snub Archimedean solids build a body round each centre and grow in shells whose windows the same pieces fill, each filled shell a square number of bodies (Theorem 7); Lean for Theorem 1, Proposition 3, Corollary 2 and Theorem 7's tiling and cone parts; Propositions 4–6 and 9; the Cleo-Icos heptahedron as half the prolate golden rhombohedron, so every 3D Penrose tiling is a non-periodic tiling by two heptahedra; 39 distinct pieces.",
     "Version 2, 3 Dec 2026 (10.5281/zenodo.24769694; study 2026-12-03-heptahedra-goldberg): Theorem 8, the skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one heptahedron for each atom of a Goldberg polyhedron (C60, C240, C540, …; C20, C80, …) and one pentagon contact for each bond, and for every class (h, k), chiral classes included, a set of heptahedra does the same."
    ]
+  },
+  "127": {
+   "title": "One Piece in Every Diamond Stacking: One Piece Builds Every Cubic and Hexagonal Stacking of Diamond, Hexagon to Hexagon, and Each Piece Can Tell Its Own Layer",
+   "doi": "24816785",
+   "doi_v1": "24816786",
+   "date": "2026-12-04",
+   "version": 1,
+   "notes": [
+    "Published 4 Dec 2026 (Version 1, 10.5281/zenodo.24816786; concept 10.5281/zenodo.24816785; folder papers/2026-12-02-hepta-diamond-stacking; study 2026-12-02-hepta-diamond-stacking at fixed commit d5accbc08, with Lean modules DictoStacking; studies 2026-12-02-hepta-axis-rule, 2026-12-03-three-piece-solid).",
+    "Results: the regular (Conway-Torquato) heptahedron's tiling has three sets of free layer planes (Proposition 1); turning layers by 60 degrees about a diamond bond builds every stacking of diamond, any word in c and h, one- or two-sided, every bond a whole shared hexagon (Theorem 2); at h planes the cut triangles meet whole, at c planes a triangle lies on part of a pentagon (Proposition 3); every piece touches 10 pieces and its counts (distance 2; closed walks 3, 4) take six sets of values decided by the four nearest planes (Proposition 4); four new sequences (Section 6); three heptahedra of the triangular bipyramid make a convex 11-faced space-filler (Theorem 5).",
+    "Lean (Palomar entry of 42 theorems, three kernels accept): Proposition 1, Theorem 2 (a)-(c) one- and two-sided, Proposition 3 set statements (shares 1/7, 6/7 as shoelace areas in the library only), Proposition 4 (a)-(c). Not in Lean: Section 6 beyond Proposition 4, Theorem 5."
+   ]
   }
  },
  "strands": [
@@ -5531,10 +5543,10 @@
     "engine": "https://polyhedraverse.dictospheres.com/?open=kit:hepta.D_body"
    },
    {
-    "src": "#127 (draft)",
-    "what": "Lean for every word (the composition step and Proposition 3 remain); a second count beyond n = 10; forcing a stacking by marks (aim: one piece, any stacking); the free planes of the other four heptahedra",
-    "status": "open (new 3 Dec 2026, study 2026-12-03-concordance-gaps §4)",
-    "map": "Stackings and the Hexagonality Law; Space-fillers and lattice moves; #126, #127 (draft)",
+    "src": "#127",
+    "what": "Lean for Section 6 beyond Proposition 4 and for Theorem 5; a second count beyond n = 10; forcing a stacking by marks (aim: one piece, any stacking); the free planes of the other four heptahedra",
+    "status": "open in part: Lean for every word, Proposition 3 (set statements) and Proposition 4 done, published in #127 Version 1 (4 Dec 2026, 10.5281/zenodo.24816786)",
+    "map": "Stackings and the Hexagonality Law; Space-fillers and lattice moves; #126, #127",
     "source": null,
     "engine": null
    },
@@ -6913,9 +6925,9 @@
     "date": "2026-12-03"
    },
    {
-    "result": "#127 (draft, 2 December 2026; title and number placeholders, DICTO's choice): one heptahedron (the regular Conway–Torquato piece) builds every cubic and hexagonal stacking of diamond, hexagon to hexagon, and each piece can tell its own layer; Lean done for Proposition 1, Theorem 2 (a) and the local checks of Theorem 2 (b), (c); the composition step and Proposition 3 next",
+    "result": "#127 (2 December 2026; published 4 December 2026): one heptahedron (the regular Conway–Torquato piece) builds every cubic and hexagonal stacking of diamond, hexagon to hexagon, and each piece can tell its own layer; Lean done for Proposition 1, Theorem 2 (a) and the local checks of Theorem 2 (b), (c); the composition step and Proposition 3 next",
     "study": "2026-12-02-hepta-diamond-stacking (+ 2026-12-02-hepta-axis-rule)",
-    "goes_to": "#127 when DICTO has read it (draft, papers/2026-12-02-hepta-diamond-stacking)",
+    "goes_to": "#127 Version 1, published 4 Dec 2026, DICTO DOI: 10.5281/zenodo.24816786",
     "date": "2026-12-03"
    }
   ]
@@ -12740,13 +12752,13 @@
    "published": "#110, published 16 Nov 2026, DICTO DOI: 10.5281/zenodo.24272477 (Version 1: 10.5281/zenodo.24272478)"
   },
   {
-   "result": "#127 (draft, 2 December 2026; title and number placeholders, DICTO's choice): one heptahedron (the regular Conway–Torquato piece) builds every cubic and hexagonal stacking of diamond, hexagon to hexagon, and each piece can tell its own layer; Lean done for Proposition 1, Theorem 2 (a) and the local checks of Theorem 2 (b), (c); the composition step and Proposition 3 next",
+   "result": "#127 (2 December 2026; published 4 December 2026): one heptahedron (the regular Conway–Torquato piece) builds every cubic and hexagonal stacking of diamond, hexagon to hexagon, and each piece can tell its own layer; Lean done for Proposition 1, Theorem 2 (a) and the local checks of Theorem 2 (b), (c); the composition step and Proposition 3 next",
    "study": "studies/2026-12-02-hepta-diamond-stacking",
-   "goes_to": "paper #127 after DICTO's read",
+   "goes_to": "paper #127",
    "draft": "papers/2026-12-02-hepta-diamond-stacking/paper.html",
    "date": "2026-12-02",
-   "title": "The DICTO Heptahedra in Every Diamond Stacking (placeholder title; the draft notes that it names the regular heptahedron, not a DICTO Heptahedron)",
-   "published": "not yet: draft"
+   "title": "One Piece in Every Diamond Stacking: One Piece Builds Every Cubic and Hexagonal Stacking of Diamond, Hexagon to Hexagon, and Each Piece Can Tell Its Own Layer",
+   "published": "#127, published 4 Dec 2026, DICTO DOI: 10.5281/zenodo.24816785 (Version 1: 10.5281/zenodo.24816786)"
   }
  ],
  "book_homes": {
@@ -12929,6 +12941,14 @@
    "version": 2,
    "doi": "10.5281/zenodo.24769694",
    "adds": "Theorem 8: skins as carbon cages built from heptahedra, every Goldberg class"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#127 One Piece in Every Diamond Stacking",
+   "version": 1,
+   "doi": "10.5281/zenodo.24816786",
+   "concept": "10.5281/zenodo.24816785",
+   "adds": "one heptahedron builds every stacking of diamond; each piece hears its four nearest planes (Lean)"
   }
  ],
  "status_box": [
@@ -12940,6 +12960,7 @@
   "Ten new gaps (1.3, last rows) from the study's Section 4, each with its map, source and engine legs; a missing leg reads \"to fetch\" or \"none yet\".",
   "Paper versions swept from every folder's zenodo-state.json (meta line where the state file gives no version): 64 entries raised to their current released version (e.g. #116 Version 5), with the latest-version DOI where the state file holds it (not for #67 and #94, whose state files are older than their released Version 3); #20, #27 (book records), #35, #36, #86, #89, #90, #96 (no version recorded) not changed. Waiting row \"three-corner-cut tetrahedron\" marked published in #126 (Corollary 2).",
   "Eleven rows added to 1.6: the 21 November closures waiting for their drafts or next versions, and #127.",
-  "build.py does not check library paths or app links; for Version 2.5 the legs of the new gaps were checked by hand (library files on the reference host, app links from the site cards)."
+  "build.py does not check library paths or app links; for Version 2.5 the legs of the new gaps were checked by hand (library files on the reference host, app links from the site cards).",
+  "#127 One Piece in Every Diamond Stacking was published on 4 December 2026 (Version 1, 10.5281/zenodo.24816786), after this draft was printed; it is now in the papers list and the releases, and its rows in 1.6 and the loose gaps are updated."
  ]
 }

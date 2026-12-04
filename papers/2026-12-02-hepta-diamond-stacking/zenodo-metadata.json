@@ -1,0 +1,88 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "version": "1",
+ "publication_date": "2026-12-04",
+ "title": "One Piece in Every Diamond Stacking: One Piece Builds Every Cubic and Hexagonal Stacking of Diamond, Hexagon to Hexagon, and Each Piece Can Tell Its Own Layer",
+ "description": "<p>The heptahedron cut from the regular tetrahedron (three corners cut off a third of the way along the edges) fills space with its cores on the diamond network. Its tiling splits into flat layers that no piece crosses; turning a layer by 60° about a diamond bond makes that layer hexagonal. So one piece builds every stacking of diamond, cubic and hexagonal layers in any order, periodic or not, with every bond a whole shared hexagon. And where the atoms of diamond cannot tell their stacking apart by closed walks, the pieces can, within two steps.</p><p>What is known. The piece tiles space: it is half of a rhombohedron cut through its centre (Goldberg 1977; his space-filling heptahedron 7-XVII, 1978), noted by Conway and Torquato (2006), and its tiling is the quarter-cubic honeycomb; Gabbrielli, Jiao and Torquato (2012) observe that the honeycomb has four sets of parallel planes along which its layers can slide. What is new. Proposition 1: three of the four sets of planes leave every heptahedron whole. Theorem 2: turning a layer by 60° about a diamond bond builds every stacking of diamond, any word in c and h, finite, one-sided or two-sided, periodic or not (the Fibonacci stacking included), with every bond between cores a whole shared hexagon and the small tetrahedra sharing corners in pairs. Proposition 3: at an h plane the cut triangles meet whole, at a c plane a triangle lies on part of a pentagon (shares 1/7 and 6/7). Proposition 4: in every stacking every piece touches ten pieces, and its counts (pieces at distance two; closed walks of lengths 3 and 4) take only six sets of values, decided by the kind of piece and the letters of the four planes nearest it, whereas diamond's atoms have the same closed walks in every stacking (Paper #102); four new number sequences (Section 6). Theorem 5: three heptahedra of the triangular bipyramid make a convex 11-faced solid with a nine-sided face that fills space by itself. Question answered: do the heptahedra make a proper stacking of diamond? They do, for every stacking.</p><p>Machine-checked in Lean 4 with Mathlib: Proposition 1; Theorem 2 (a), (b), (c) for every word, one-sided and two-sided; Proposition 3, its set statements (whole triangles at h, a triangle inside a pentagon at c), with the shares 1/7 and 6/7 as exact shoelace areas of certified polygons in the Lean library (not as a measure); Proposition 4 (a), (b), (c) in every stacking, the table of values by kernel computation. Not in Lean: Section 6 beyond Proposition 4 (checked by two independent counts to n = 6 and n = 10), and Theorem 5 (exact arithmetic and an exact SAT search with an independent integer check).</p><p>Lean 4 / Mathlib sources, scripts, data and every check: https://github.com/DICTOR-Master/kaleidohedra/tree/d5accbc08/studies/2026-12-02-hepta-diamond-stacking (fixed commit).</p><p>Paper #127 of DICTO's series. DICTO proposed a proper heptahedra and diamond stacking, the axis rule and the building by turns, testing whether every site hears the same, and testing what the three-heptahedra solid builds (Theorem 5). Proofs, computations and drafting with Claude (Anthropic).</p>",
+ "keywords": [
+  "DICTO",
+  "heptahedron",
+  "space-filling polyhedra",
+  "tilings",
+  "diamond",
+  "lonsdaleite",
+  "stacking",
+  "polytypes",
+  "quarter-cubic honeycomb",
+  "Fibonacci stacking",
+  "contact network",
+  "closed walks",
+  "Lean 4",
+  "Mathlib"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C22: Tilings in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 05C38: Paths and cycles",
+   "identifier": "https://zbmath.org/classification/?q=cc:05C38",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 82D25: Statistical mechanics of crystals",
+   "identifier": "https://zbmath.org/classification/?q=cc:82D25",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 68V20: Formalization of mathematics in connection with theorem provers",
+   "identifier": "https://zbmath.org/classification/?q=cc:68V20",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/d5accbc08a8588d7e1a0d17ed8beb7d7a475aa54/studies/2026-12-02-hepta-diamond-stacking",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.24769694",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24241321",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23721038",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ]
+}
