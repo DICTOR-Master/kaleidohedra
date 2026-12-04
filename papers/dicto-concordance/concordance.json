@@ -561,14 +561,16 @@
   "76": {
    "title": "Between the Queens",
    "doi": "23780068",
-   "date": "2026-10-30",
+   "date": "2026-12-04",
    "date_first": true,
-   "version": 2,
+   "version": 3,
    "doi_v1": "23780069",
    "doi_v2": "24384410",
    "notes": [
-    "Version 2 published 20 Nov 2026 (10.5281/zenodo.24384410): short cross-references to later results (the three uniform members of #91's 600-cell × 120-cell sweep are the cuts of Proposition 1; the ends and every stage are spherical 11-designs, with a 19-design, found numerically, on the path; the walls and hidden shapes of #110 and of Alicia in Wonderland Chapters 10 and 11; the midpoint's truncated icosahedra); regular names 600-cell and 120-cell with Schläfli's credit and DICTO's names in a note; one credit line for the computation."
-   ]
+    "Version 2 published 20 Nov 2026 (10.5281/zenodo.24384410): short cross-references to later results (the three uniform members of #91's 600-cell × 120-cell sweep are the cuts of Proposition 1; the ends and every stage are spherical 11-designs, with a 19-design, found numerically, on the path; the walls and hidden shapes of #110 and of Alicia in Wonderland Chapters 10 and 11; the midpoint's truncated icosahedra); regular names 600-cell and 120-cell with Schläfli's credit and DICTO's names in a note; one credit line for the computation.",
+    "Version 3, 4 Dec 2026 (10.5281/zenodo.24829066; studies 2026-10-30-queen-stages and 2026-11-21-normaliz-queens at fixed commit 1d6452528): the atlas exact in Q(√5); Table 2 corrected in two entries (rectified 600-cell edge-first 37 slices, not 39; truncated 600-cell cell-first 72 slices and 63 patterns, not 71 and 62), so 289, 136, 478, 180 and 318 slices, 1401 in all, not 1402."
+   ],
+   "doi_v3": "24829066"
   },
   "77": {
    "title": "Face to Face: A New Law of Aristotle's Pyramids",
@@ -5261,7 +5263,7 @@
    {
     "src": "#76",
     "what": "exact atlas in Q(√5); proof of part (3)",
-    "status": "CLOSED IN PART 21 Nov 2026 (studies/2026-11-21-normaliz-queens §4C, Normaliz with e-antic over Q(√5), FINAL ok): the atlas is exact and has 1401 slices, not 1402 (Table 2 wrong in two cells: rectified 600-cell edge-first 37, not 39; truncated 600-cell cell-first 72 slices, not 71, and 63 patterns, not 62); part (2) and the shadows of part (3) confirmed exactly; result in study 2026-11-21-normaliz-queens; in the draft of #76 v3 (the same 1402 in the Queens book and Quanta of Space to be corrected at their next versions). Remains: the proof of part (3)"
+    "status": "CLOSED IN PART 21 Nov 2026 (studies/2026-11-21-normaliz-queens §4C, Normaliz with e-antic over Q(√5), FINAL ok): the atlas is exact and has 1401 slices, not 1402 (Table 2 wrong in two cells: rectified 600-cell edge-first 37, not 39; truncated 600-cell cell-first 72 slices, not 71, and 63 patterns, not 62); part (2) and the shadows of part (3) confirmed exactly; result in study 2026-11-21-normaliz-queens; published in #76 Version 3 (4 Dec 2026, 10.5281/zenodo.24829066; the same 1402 in the Queens book and Quanta of Space to be corrected at their next versions). Remains: the proof of part (3)"
    },
    {
     "src": "#78",
@@ -6875,8 +6877,9 @@
    {
     "result": "#76 atlas exact in Q(√5): 1401 slices, not 1402; Table 2 two cells corrected (part of L26)",
     "study": "2026-11-21-normaliz-queens",
-    "goes_to": "#76 v3 (draft, papers/queen-stages); Queens book and Quanta of Space at their next versions",
-    "date": "2026-12-03"
+    "goes_to": "DONE: #76 Version 3, published 4 Dec 2026, DICTO DOI: 10.5281/zenodo.24829066; still to do: the Queens book (Chapter 7) and Quanta of Space with its translations at their next versions",
+    "date": "2026-12-03",
+    "status": "done (#76 part); 4 Dec 2026"
    },
    {
     "result": "#62: the six all-triangle 600-cell slices confirmed by a second exact engine; the list is complete in the four directions (part of L37)",
@@ -12958,12 +12961,19 @@
    "version": 3,
    "doi": "10.5281/zenodo.24822634",
    "adds": "Proposition 10: the star law and the 1/9 law (Lean module Stars); Theorem 8 machine-checked in part"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#76 Between the Queens",
+   "version": 3,
+   "doi": "10.5281/zenodo.24829066",
+   "adds": "corrects Table 2 from the exact atlas in Q(√5): 1401 slices, not 1402"
   }
  ],
  "status_box": [
   "Draft of Version 2.5, 3 December 2026; delete this box at publication. Not on Zenodo; the DOI line still names the concept record of Version 2.4.",
   "Gap statuses from the checked study 2026-12-03-concordance-gaps: closed R4, R7, R11, the grid cells rhombic triacontahedron × twin and × Dehn, L13, L20, L29, L36; closed in part L17, L19, L26, L28, L33, L37, L43, L44, L48 (each with what remains); closable now, with the method, R12, R14, R15, three grid cells (cuboctahedron × 4D, icosidodecahedron × twin, cube × c/h) and L1, L3, L4, L6, L8, L12, L14, L16, L21, L31, L34, L39, L40; R9 (the RT pyramids) and the other rows stay open.",
-  "Closures whose paper is a draft read \"in the draft of #N vX\": #76 v3, #91 v3, #62 v2, #80 v4, #81 v3, #51 v3, #8 v3, #35 v4; L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November).",
+  "Closures whose paper is a draft read \"in the draft of #N vX\": #91 v3, #62 v2, #80 v4, #81 v3, #51 v3, #8 v3, #35 v4; L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November); L26 in #76 v3 (4 December).",
   "New papers #124, #125 (Version 2) and #126 (Version 2, with Theorem 8); #117–#126 enter their threads; #118 Version 2 and #123 Version 3 recorded. #127 is a draft and stands in 1.6, not as a paper.",
   "New names: DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris, Sphericus (DICTO's name, 25 Nov; not yet in a released paper); first appearances updated for Fullerene Star, Fullerene-Amber Cell, Rollerball, Rollerball-Amber Cell (#117), Resonus (#120); notes for Scutoid-Frusta (#118), Tacitus (#123), Cleo-Icos (#126). New concepts: Dehn packet, Hollow-straw transformation.",
   "Ten new gaps (1.3, last rows) from the study's Section 4, each with its map, source and engine legs; a missing leg reads \"to fetch\" or \"none yet\".",
