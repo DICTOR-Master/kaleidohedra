@@ -609,12 +609,14 @@
    "doi": "23822907",
    "date": "2026-10-31",
    "date_first": false,
-   "version": 4,
+   "version": 5,
    "doi_v3": "24091353",
    "doi_v4": "24830012",
    "notes": [
-    "Version 4, 4 Dec 2026 (10.5281/zenodo.24830012; studies 2026-10-30-star-cores-exact and 2026-11-21-flint-windows at fixed commit b02d63c7c): the exact edges of the open windows of the edge-cut cube (3/5, 3/4) and dodecahedron (s*, 5/4; s* = 1.0873439609…, the real root of a cubic over Q(√5)), so it closes for s ≤ s*, not only for s ≤ 43/40 (closes L29)."
-   ]
+    "Version 4, 4 Dec 2026 (10.5281/zenodo.24830012; studies 2026-10-30-star-cores-exact and 2026-11-21-flint-windows at fixed commit b02d63c7c): the exact edges of the open windows of the edge-cut cube (3/5, 3/4) and dodecahedron (s*, 5/4; s* = 1.0873439609…, the real root of a cubic over Q(√5)), so it closes for s ≤ s*, not only for s ≤ 43/40 (closes L29).",
+    "Version 5, 4 Dec 2026 (10.5281/zenodo.24831115; sources unchanged, fixed commit b02d63c7c): one sentence of Section 4, DICTO 'proposed that' such factors form a series (was 'asked whether'). No result changes."
+   ],
+   "doi_v5": "24831115"
   },
   "81": {
    "title": "Core Cycles: when the cores of DICTO's star chains alternate",
@@ -13169,6 +13171,14 @@
    "doi": "10.5281/zenodo.24831071",
    "concept": "10.5281/zenodo.23780068",
    "adds": "corrects Section 5: the atlas is now exact in ℚ(√5), so it is no longer listed as next"
+  },
+  {
+   "date": "2026-12-04",
+   "paper": "#80 The Gains of DICTO's Growth Rule",
+   "version": 5,
+   "doi": "10.5281/zenodo.24831115",
+   "concept": "10.5281/zenodo.23822907",
+   "adds": "corrects one sentence of Section 4, on DICTO's proposal of a series of factors"
   }
  ],
  "status_box": [

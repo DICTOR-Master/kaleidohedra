@@ -8,13 +8,13 @@
    "orcid": "0009-0001-2620-2036"
   }
  ],
- "version": "4",
+ "version": "5",
  "language": "eng",
  "license": "cc-by-sa-4.0",
  "publication_date": "2026-12-04",
  "access_right": "open",
  "title": "The Gains of DICTO's Growth Rule: the exact growth of every closed star chain",
- "description": "<p>DICTO's growth rule T of Universal PiTet (#38) puts a face through every corner of a solid, square to the line from the centre. When a solid and its image both have their corners on spheres, of radii R and R′, the chain closes in two steps with gain (R′/R)²: 9, 3 and 15 − 6√5 for the Platonic solids. The star chain of #78 closes with factor s<sup>p</sup>/g, which explains DICTO's near-misses 4.944 and 11.542 exactly. We give the exact gain of every closed chain among the Platonic, Archimedean and Catalan solids and ten of DICTO's solids; for the edge-cut cube and dodecahedron, depth decides: the open windows are exactly 3/5 &lt; s &lt; 3/4 and s* &lt; s &lt; 5/4.</p><p>Known: polar reciprocation; the antipedal polygon in the plane (Stewart 1940). New: the two-sphere theorem in space, the star-chain factor, the exact gains. The idea of a series of gains is DICTO's.</p><p>Sources (fixed commit): https://github.com/DICTOR-Master/kaleidohedra/tree/b02d63c7/studies/2026-10-30-star-cores-exact and, for the window edges, https://github.com/DICTOR-Master/kaleidohedra/tree/b02d63c7/studies/2026-11-21-flint-windows</p><p>Paper #80 of DICTO's series. Computation and proof with Claude (Anthropic).</p><p>Version 4 adds the exact edges of the open windows of the edge-cut cube and dodecahedron (Section 6): 3/5 and 3/4 for the cube; for the dodecahedron 5/4 and s* = 1.0873439609…, the real root of a cubic over ℚ(√5), so it closes for s ≤ s*, not only for s ≤ 43/40.</p>",
+ "description": "<p>DICTO's growth rule T of Universal PiTet (#38) puts a face through every corner of a solid, square to the line from the centre. When a solid and its image both have their corners on spheres, of radii R and R′, the chain closes in two steps with gain (R′/R)²: 9, 3 and 15 − 6√5 for the Platonic solids. The star chain of #78 closes with factor s<sup>p</sup>/g, which explains DICTO's near-misses 4.944 and 11.542 exactly. We give the exact gain of every closed chain among the Platonic, Archimedean and Catalan solids and ten of DICTO's solids; for the edge-cut cube and dodecahedron, depth decides: the open windows are exactly 3/5 &lt; s &lt; 3/4 and s* &lt; s &lt; 5/4.</p><p>Known: polar reciprocation; the antipedal polygon in the plane (Stewart 1940). New: the two-sphere theorem in space, the star-chain factor, the exact gains. The idea of a series of gains is DICTO's.</p><p>Sources (fixed commit): https://github.com/DICTOR-Master/kaleidohedra/tree/b02d63c7/studies/2026-10-30-star-cores-exact and, for the window edges, https://github.com/DICTOR-Master/kaleidohedra/tree/b02d63c7/studies/2026-11-21-flint-windows</p><p>Paper #80 of DICTO's series. Computation and proof with Claude (Anthropic).</p><p>Version 5 corrects one sentence of Section 4, on DICTO's proposal of a series of factors.</p>",
  "keywords": [
   "DICTO",
   "growth rule",
@@ -80,5 +80,5 @@
    "scheme": "url"
   }
  ],
- "notes": "Version 4 adds the exact edges of the open windows of the edge-cut cube and dodecahedron (Section 6): 3/5 and 3/4 for the cube; for the dodecahedron 5/4 and s* = 1.0873439609…, the real root of a cubic over ℚ(√5), so it closes for s ≤ s*, not only for s ≤ 43/40."
+ "notes": "Version 5 corrects one sentence of Section 4, on DICTO's proposal of a series of factors. No result changes."
 }
