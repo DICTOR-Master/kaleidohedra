@@ -1,0 +1,156 @@
+{
+ "case": "r12:F300",
+ "kind": "R12",
+ "lattice": [
+  [
+   2,
+   0,
+   0
+  ],
+  [
+   1,
+   2,
+   0
+  ],
+  [
+   0,
+   1,
+   1
+  ]
+ ],
+ "R2": 0,
+ "det_lattice": [
+  4,
+  0
+ ],
+ "vol6": {
+  "R": [
+   8,
+   0
+  ]
+ },
+ "count_vectors": [
+  {
+   "R": 3
+  }
+ ],
+ "classes": 4,
+ "placements": 40,
+ "hook": {
+  "points": 160,
+  "candidates": 120
+ },
+ "verdict": "SAT",
+ "per_count_vector": [
+  [
+   {
+    "R": 3
+   },
+   "SAT"
+  ]
+ ],
+ "rounds": 1,
+ "seconds": 2.1,
+ "volume_check": true,
+ "tiling": [
+  {
+   "template": 2,
+   "label": "R",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 6,
+   "label": "R",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 8,
+   "label": "R",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ ],
+ "hook_witness": [
+  [
+   8,
+   [
+    "2",
+    "3"
+   ],
+   [
+    -3,
+    5,
+    3
+   ],
+   4
+  ]
+ ]
+}

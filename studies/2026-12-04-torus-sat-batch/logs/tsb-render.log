@@ -1,0 +1,29 @@
+kind R12: 3 copies, sum 6*vol = 24, 6*det = 24; pairs checked 526; overlaps 0
+VERIFIED: a periodic tiling of space
+negative control (copy 0 shifted by (1,0,0)): overlaps 6 -> FAILED as required
+wedge combinations at generic edge points (count of sub-segments): {'E003': 6, 'E401': 10, 'F020': 12, 'F101': 8, 'F300': 12}
+FINAL ok
+FINAL ok
+kind R12: 6 copies, sum 6*vol = 48, 6*det = 48; pairs checked 1430; overlaps 0
+VERIFIED: a periodic tiling of space
+negative control (copy 0 shifted by (1,0,0)): overlaps 8 -> FAILED as required
+wedge combinations at generic edge points (count of sub-segments): {'E202': 24, 'E600': 12, 'F020': 24, 'F101': 24, 'F300': 12}
+FINAL ok
+FINAL ok
+kind TRDP: 24 copies, sum 6*vol = 432, 6*det = 432; pairs checked 9184; overlaps 0
+VERIFIED: a periodic tiling of space
+negative control (copy 0 shifted by (1,0,0)): overlaps 18 -> FAILED as required
+FINAL ok
+FINAL ok
+kind TRDP: 4 copies, sum 6*vol = 72, 6*det = 72; pairs checked 754; overlaps 0
+VERIFIED: a periodic tiling of space
+negative control (copy 0 shifted by (1,0,0)): overlaps 8 -> FAILED as required
+FINAL ok
+FINAL ok
+kind TRDP: 4 copies, sum 6*vol = 72, 6*det = 72; pairs checked 1066; overlaps 0
+VERIFIED: a periodic tiling of space
+negative control (copy 0 shifted by (1,0,0)): overlaps 22 -> FAILED as required
+FINAL ok
+FINAL ok
+FINAL ok
+[exit 0]

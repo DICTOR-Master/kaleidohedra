@@ -1,0 +1,190 @@
+{
+ "case": "trdp:Z_not_whole",
+ "kind": "TRDP",
+ "lattice": [
+  [
+   3,
+   0,
+   0
+  ],
+  [
+   2,
+   2,
+   0
+  ],
+  [
+   1,
+   1,
+   2
+  ]
+ ],
+ "R2": 0,
+ "det_lattice": [
+  12,
+  0
+ ],
+ "vol6": {
+  "Z": [
+   18,
+   0
+  ],
+  "R": [
+   18,
+   0
+  ]
+ },
+ "count_vectors": [
+  {
+   "R": 0,
+   "Z": 4
+  },
+  {
+   "R": 1,
+   "Z": 3
+  },
+  {
+   "R": 2,
+   "Z": 2
+  },
+  {
+   "R": 3,
+   "Z": 1
+  },
+  {
+   "R": 4,
+   "Z": 0
+  }
+ ],
+ "classes": 4,
+ "placements": 96,
+ "hook": {
+  "candidates": 12
+ },
+ "verdict": "SAT",
+ "per_count_vector": [
+  [
+   {
+    "R": 0,
+    "Z": 4
+   },
+   "SAT"
+  ]
+ ],
+ "rounds": 2,
+ "seconds": 1.3,
+ "volume_check": true,
+ "tiling": [
+  {
+   "template": 2,
+   "label": "Z",
+   "apex_module_coords": [
+    1,
+    1,
+    0
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 3,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 15,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 16,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+== r12:F300 R12 lattice [[2, 0, 0], [1, 2, 0], [0, 1, 1]] R2 0: det [4, 0], count vectors [{'R': 3}]
+classes 4
+templates usable (no overlap with own translates): 10/12
+placements 40
+hook: {'points': 160, 'candidates': 120}
+encoded: 40 placements, 40 samples (2 s)
+RESULT r12:F300 R12 lattice [[2, 0, 0], [1, 2, 0], [0, 1, 1]] R2 0: SAT (2 s) pieces 3 volume ok True

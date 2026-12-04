@@ -1,0 +1,823 @@
+{
+ "case": "trdp:control_hcp",
+ "kind": "TRDP",
+ "lattice": [
+  [
+   3,
+   0,
+   0
+  ],
+  [
+   0,
+   3,
+   0
+  ],
+  [
+   0,
+   0,
+   8
+  ]
+ ],
+ "R2": 0,
+ "det_lattice": [
+  72,
+  0
+ ],
+ "vol6": {
+  "Z": [
+   18,
+   0
+  ],
+  "R": [
+   18,
+   0
+  ]
+ },
+ "count_vectors": [
+  {
+   "R": 0,
+   "Z": 24
+  },
+  {
+   "R": 1,
+   "Z": 23
+  },
+  {
+   "R": 2,
+   "Z": 22
+  },
+  {
+   "R": 3,
+   "Z": 21
+  },
+  {
+   "R": 4,
+   "Z": 20
+  },
+  {
+   "R": 5,
+   "Z": 19
+  },
+  {
+   "R": 6,
+   "Z": 18
+  },
+  {
+   "R": 7,
+   "Z": 17
+  },
+  {
+   "R": 8,
+   "Z": 16
+  },
+  {
+   "R": 9,
+   "Z": 15
+  },
+  {
+   "R": 10,
+   "Z": 14
+  },
+  {
+   "R": 11,
+   "Z": 13
+  },
+  {
+   "R": 12,
+   "Z": 12
+  },
+  {
+   "R": 13,
+   "Z": 11
+  },
+  {
+   "R": 14,
+   "Z": 10
+  },
+  {
+   "R": 15,
+   "Z": 9
+  },
+  {
+   "R": 16,
+   "Z": 8
+  },
+  {
+   "R": 17,
+   "Z": 7
+  },
+  {
+   "R": 18,
+   "Z": 6
+  },
+  {
+   "R": 19,
+   "Z": 5
+  },
+  {
+   "R": 20,
+   "Z": 4
+  },
+  {
+   "R": 21,
+   "Z": 3
+  },
+  {
+   "R": 22,
+   "Z": 2
+  },
+  {
+   "R": 23,
+   "Z": 1
+  }
+ ],
+ "classes": 24,
+ "placements": 576,
+ "verdict": "SAT",
+ "per_count_vector": [
+  [
+   {
+    "R": 0,
+    "Z": 24
+   },
+   "SAT"
+  ]
+ ],
+ "rounds": 12,
+ "seconds": 12.4,
+ "volume_check": true,
+ "tiling": [
+  {
+   "template": 0,
+   "label": "Z",
+   "apex_module_coords": [
+    2,
+    2,
+    1
+   ],
+   "apex_xyz": [
+    2.0,
+    2.0,
+    1.0
+   ],
+   "apex_exact": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 0,
+   "label": "Z",
+   "apex_module_coords": [
+    2,
+    2,
+    5
+   ],
+   "apex_xyz": [
+    2.0,
+    2.0,
+    5.0
+   ],
+   "apex_exact": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 1,
+   "label": "Z",
+   "apex_module_coords": [
+    1,
+    1,
+    0
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 1,
+   "label": "Z",
+   "apex_module_coords": [
+    1,
+    1,
+    4
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    4.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 4,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    2
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    2.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 4,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    6
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    6.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 4,
+   "label": "Z",
+   "apex_module_coords": [
+    1,
+    1,
+    0
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 4,
+   "label": "Z",
+   "apex_module_coords": [
+    1,
+    1,
+    4
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    4.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 5,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 5,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    4
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    4.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 5,
+   "label": "Z",
+   "apex_module_coords": [
+    2,
+    2,
+    1
+   ],
+   "apex_xyz": [
+    2.0,
+    2.0,
+    1.0
+   ],
+   "apex_exact": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 5,
+   "label": "Z",
+   "apex_module_coords": [
+    2,
+    2,
+    5
+   ],
+   "apex_xyz": [
+    2.0,
+    2.0,
+    5.0
+   ],
+   "apex_exact": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 12,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    2
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    2.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 12,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    6
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    6.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 13,
+   "label": "Z",
+   "apex_module_coords": [
+    1,
+    1,
+    3
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    3.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 13,
+   "label": "Z",
+   "apex_module_coords": [
+    1,
+    1,
+    7
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    7.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 13,
+   "label": "Z",
+   "apex_module_coords": [
+    2,
+    2,
+    2
+   ],
+   "apex_xyz": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "apex_exact": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 13,
+   "label": "Z",
+   "apex_module_coords": [
+    2,
+    2,
+    6
+   ],
+   "apex_xyz": [
+    2.0,
+    2.0,
+    6.0
+   ],
+   "apex_exact": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 14,
+   "label": "Z",
+   "apex_module_coords": [
+    1,
+    1,
+    3
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    3.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 14,
+   "label": "Z",
+   "apex_module_coords": [
+    1,
+    1,
+    7
+   ],
+   "apex_xyz": [
+    1.0,
+    1.0,
+    7.0
+   ],
+   "apex_exact": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 17,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    2
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    2.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 17,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    6
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    6.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 17,
+   "label": "Z",
+   "apex_module_coords": [
+    2,
+    2,
+    0
+   ],
+   "apex_xyz": [
+    2.0,
+    2.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 17,
+   "label": "Z",
+   "apex_module_coords": [
+    2,
+    2,
+    4
+   ],
+   "apex_xyz": [
+    2.0,
+    2.0,
+    4.0
+   ],
+   "apex_exact": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  }
+ ]
+}

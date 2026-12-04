@@ -1,0 +1,7 @@
+== trdp:Z_not_whole TRDP lattice [[3, 0, 0], [2, 2, 0], [1, 1, 2]] R2 0: det [12, 0], count vectors [{'R': 0, 'Z': 4}, {'R': 1, 'Z': 3}, {'R': 2, 'Z': 2}, {'R': 3, 'Z': 1}, {'R': 4, 'Z': 0}]
+classes 4
+templates usable (no overlap with own translates): 24/24
+placements 96
+hook: {'candidates': 12}
+encoded: 96 placements, 96 samples (1 s)
+RESULT trdp:Z_not_whole TRDP lattice [[3, 0, 0], [2, 2, 0], [1, 1, 2]] R2 0: SAT (1 s) pieces 4 volume ok True

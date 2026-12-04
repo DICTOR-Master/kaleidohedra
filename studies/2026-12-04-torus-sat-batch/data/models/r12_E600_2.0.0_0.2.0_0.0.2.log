@@ -1,0 +1,7 @@
+== r12:E600 R12 lattice [[2, 0, 0], [0, 2, 0], [0, 0, 2]] R2 0: det [8, 0], count vectors [{'R': 6}]
+classes 8
+templates usable (no overlap with own translates): 12/12
+placements 96
+hook: {'points': 192, 'candidates': 144}
+encoded: 96 placements, 96 samples (6 s)
+RESULT r12:E600 R12 lattice [[2, 0, 0], [0, 2, 0], [0, 0, 2]] R2 0: SAT (6 s) pieces 6 volume ok True

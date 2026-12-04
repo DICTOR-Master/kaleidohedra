@@ -5128,7 +5128,7 @@
    ],
    [
     "Joining the fill thread to the cuts and the sweep",
-    "#89 §7 and #93 are already fillings by the sweep's pieces — CLOSABLE NOW (study 2026-12-03-concordance-gaps): one torus-SAT batch for a three-periodic C + T + O filling (#47 question 3), run with #93's ten non-face-to-face cases and the TRD pyramid control (1.3, #92/#93 row)",
+    "#89 §7 and #93 are already fillings by the sweep's pieces — open · searched, none found (study 2026-12-04-torus-sat-batch): no C + T + O tiling periodic in three directions in frame F1 (cube group and 45 degree turns, coordinates in Z[sqrt2], translations in the vertex module), 1593 period lattices (a cubes + b octahedra + 2b tetrahedra, a + 3b <= 10), heights R2 <= 16: 6372 instances UNSAT, octet and cube lattice found as controls; blockers: the Q(sqrt2, sqrt3) frame of #47's slabs, larger periods, no impossibility proof",
     "#47 questions 1 and 3; the isolated fill thread tied in",
     [
      13,
@@ -5170,7 +5170,7 @@
    {
     "src": "#92, #93",
     "what": "reversed neighbour of the T and C6 pyramids; undecided rows of #92 Table 2; tilings not face to face (#93: 7 edge and 3 face combinations); TRD centre pyramids",
-    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): one torus-SAT batch: #93's ten non-face-to-face combinations and the TRD pyramid control, with prior art (three of four parts closed: #92 v3 Theorem 12, #93 v2 Theorem E)"
+    "status": "CLOSED (study 2026-12-04-torus-sat-batch): all ten combinations of #93 Table 1 occur; E600, E040, E202, E003, E401, F300, F020, F101 in periodic tilings with all pieces parallel (exact torus SAT, verified); E320, E121 impossible with all pieces parallel (edge directions), occurring after gluing two half-spaces of #93 Proposition 3 with one turned by arccos(1/sqrt3) (exact line check). TRD pyramid control: the hcp TRD tiling found; the trapezoid pyramid fills space alone (4 copies per period, verified). Earlier parts: #92 v3 Theorem 12, Table 2; #93 v2 Theorem E. Still open: E320/E121 in a tiling periodic in three directions; a structure theorem"
    },
    {
     "src": "#38a",
@@ -5235,7 +5235,7 @@
    {
     "src": "#47",
     "what": "smallest kit; face to face; periodic in three directions (C + T + O without connectors ANSWERED 6 Nov: yes, never face to face)",
-    "status": "open · C + T + O with no connector, never face to face (Version 3, Theorem 2); smallest kit still open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): as ranked 15, a torus-SAT batch for a three-periodic C + T + O filling"
+    "status": "open · C + T + O with no connector, never face to face (Version 3, Theorem 2); smallest kit still open · open · searched, none found (study 2026-12-04-torus-sat-batch): no C + T + O tiling periodic in three directions in frame F1 (cube group and 45 degree turns, coordinates in Z[sqrt2], translations in the vertex module), 1593 period lattices (a cubes + b octahedra + 2b tetrahedra, a + 3b <= 10), heights R2 <= 16: 6372 instances UNSAT, octet and cube lattice found as controls; blockers: the Q(sqrt2, sqrt3) frame of #47's slabs, larger periods, no impossibility proof"
    },
    {
     "src": "#49",
@@ -7056,6 +7056,24 @@
     "result": "#127 Proposition 4 with #84's Window Law (g = 4): mean contact values over any stacking are linear in the shares of the 4-letter c/h words; share of h vertex stars = hexagonality (g = 1)",
     "study": "2026-12-04-crosscheck-week (K4)",
     "goes_to": "#127 v2",
+    "date": "2026-12-04"
+   },
+   {
+    "result": "All ten wedge combinations of #93 Table 1 occur in tilings by R12: eight in periodic tilings with parallel pieces (3- and 6-copy models), E320 and E121 only with a turned half-space (Proposition 3 planes); none of E320, E121 with all pieces parallel",
+    "study": "2026-12-04-torus-sat-batch",
+    "goes_to": "#93 next version (open point 1)",
+    "date": "2026-12-04"
+   },
+   {
+    "result": "The TRD trapezoid pyramid fills space alone (periodic, 4 copies per period); the TRD pyramids need not form whole TRDs",
+    "study": "2026-12-04-torus-sat-batch",
+    "goes_to": "#93 next version (open point 2)",
+    "date": "2026-12-04"
+   },
+   {
+    "result": "#47 question 4: no C + T + O tiling periodic in three directions in frame F1 (cube group + 45 degree turns, Z[sqrt2]), 1593 period lattices, heights R2 <= 16 (6372 instances UNSAT, controls found); open beyond this scope",
+    "study": "2026-12-04-torus-sat-batch",
+    "goes_to": "#47 next version (question 4)",
     "date": "2026-12-04"
    }
   ]
@@ -10858,6 +10876,33 @@
     "retry": "never (the build); submit after the GET paper",
     "study": "2026-11-20-palomar-grunbaum",
     "date": "2026-11-20"
+   },
+   {
+    "question": "#93 Table 1: which of the ten wedge combinations of R12 occur in tilings (gap L1)",
+    "method": "exact torus SAT (msat.py, class O, grid of half #93 unit, 729 period lattices N <= 24) + exact half-space gluing check",
+    "status": "SETTLED (all ten occur)",
+    "result": "eight in periodic parallel tilings (verified); E320, E121 impossible with parallel pieces, occur with a turned half-space",
+    "retry": "never for occurrence; open only: E320/E121 in a three-periodic tiling (two-frame module)",
+    "study": "2026-12-04-torus-sat-batch",
+    "date": "2026-12-04"
+   },
+   {
+    "question": "TRD centre pyramids: tilings other than the TRD tiling (#93 open point 2)",
+    "method": "exact torus SAT, hcp frame (24 orientations), vertex module, N <= 12 and the hcp lattice",
+    "status": "SETTLED (free: trapezoid pyramid alone tiles)",
+    "result": "hcp control found; Z alone and Z not in a whole TRD found, verified",
+    "retry": "never; open only prior art",
+    "study": "2026-12-04-torus-sat-batch",
+    "date": "2026-12-04"
+   },
+   {
+    "question": "#47 question 4: C + T + O (edge 1, no connector) periodic in three directions",
+    "method": "exact torus SAT in Z[sqrt2], frame F1 (cube group and 45 deg turns), vertex module, 1593 period lattices (a + 3b <= 10, 6D norm^2 <= 24), height R2 <= 16",
+    "status": "UNDECIDED (none in scope: 6372 instances UNSAT; controls found)",
+    "result": "#47 question 4: no C + T + O tiling periodic in three directions in frame F1 (cube group + 45 degree turns, Z[sqrt2]), 1593 period lattices, heights R2 <= 16 (6372 instances UNSAT, controls found); open beyond this scope",
+    "retry": "only with another frame (octet (111) planes and cube faces together, Q(sqrt2, sqrt3)), larger lattices or heights, or a proof of impossibility",
+    "study": "2026-12-04-torus-sat-batch",
+    "date": "2026-12-04"
    }
   ]
  },

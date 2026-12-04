@@ -1,0 +1,105 @@
+{
+ "case": "cto_control:cubes",
+ "kind": "CTO",
+ "lattice": [
+  [
+   4,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   4,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   4,
+   0,
+   0,
+   0
+  ]
+ ],
+ "R2": 4,
+ "det_lattice": [
+  64,
+  0
+ ],
+ "vol6": {
+  "C": [
+   384,
+   0
+  ],
+  "T": [
+   0,
+   32
+  ],
+  "O": [
+   0,
+   128
+  ]
+ },
+ "count_vectors": [
+  {
+   "C": 1,
+   "O": 0,
+   "T": 0
+  }
+ ],
+ "classes": 28,
+ "placements": 252,
+ "verdict": "SAT",
+ "per_count_vector": [
+  [
+   {
+    "C": 1,
+    "O": 0,
+    "T": 0
+   },
+   "SAT"
+  ]
+ ],
+ "rounds": 1,
+ "seconds": 0.6,
+ "volume_check": true,
+ "tiling": [
+  {
+   "template": 0,
+   "label": "C",
+   "apex_module_coords": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

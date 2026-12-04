@@ -33,15 +33,15 @@ the combination required at a generic point of an edge of a piece at the origin 
 
 | combination | verdict | where (exact, verified) |
 |---|---|---|
-| E600, E040, E202 | occur | periodic tiling, 6 copies, lattice 2Z^3 (#93 units: the unit cube lattice): data/r12/r12_E600_2.0.0_0.2.0_0.0.2.json |
-| E003, E401, F300, F020, F101 | occur | periodic tiling, not face to face, 3 copies, lattice (2,0,0), (1,2,0), (0,1,1): data/r12/r12_F300_2.0.0_1.2.0_0.1.1.json; figure RENDER-r12-F300.png |
+| E600, E040, E202 | occur | periodic tiling, 6 copies, lattice 2Z^3 (#93 units: the unit cube lattice): data/models/r12_E600_2.0.0_0.2.0_0.0.2.json |
+| E003, E401, F300, F020, F101 | occur | periodic tiling, not face to face, 3 copies, lattice (2,0,0), (1,2,0), (0,1,1): data/models/r12_F300_2.0.0_1.2.0_0.1.1.json; figure RENDER-r12-F300.png |
 | (also) E202, E600, F020, F101, F300 | occur | periodic tiling, 6 copies, lattice (2,0,0), (0,2,0), (0,1,2): r12_E600_2.0.0_0.2.0_0.1.2.json; RENDER-r12-E600.png |
 | E320, E121 | occur, but not in class O | see below |
 
 **E320 and E121.** (i) Impossible in class O, for every tiling (periodic or not), by edge directions: in class O every pi/2 edge lies
 along a coordinate axis and every pi/3 and 2pi/3 edge along a body diagonal, so no line carries both. The SAT agrees: 1458 instances,
 all UNSAT, already at the hook (no edge point admits the combination). (ii) Both occur in a tiling with pieces of two frames, by hand
-from #93 Proposition 3 and checked exactly (scripts/halfspace_lines.py, log logs/halfspace.log): in a Proposition 3 tiling the plane
+from #93 Proposition 3 and checked exactly (scripts/halfspace_lines.py, log logs/tsb-half.log): in a Proposition 3 tiling the plane
 x + y = k meets no tile (0 of 1296 tiles in the box); along it, each side carries z-lines with wedges 90 + 90 and lines along
 (-1, 1, +-1) with 60 + 60 + 60 or 60 + 120 (both occur). Keep the tiles below the plane; above it put the tiles above the plane of a copy
 of the same tiling turned about the plane's normal (by arccos(1/sqrt3), so that its z-line falls on a (-1, 1, 1) line) and translated
@@ -62,9 +62,9 @@ N <= 12 pieces up to the frame group, plus the hcp lattice (N = 24).
 
 | case | verdict | model (verified) |
 |---|---|---|
-| control: hcp lattice, at least one Z | SAT (the TRD tiling) | trdp_control_hcp_3.0.0_0.3.0_0.0.8.json, 24 copies |
-| Z alone (no R) | SAT: **the trapezoid pyramid fills space by itself** | trdp_Z_alone_3.0.0_1.1.0_0.0.4.json, 4 copies; RENDER-trd-Z-alone.png |
-| a Z not in a whole TRD | SAT | trdp_Z_not_whole_3.0.0_2.2.0_1.1.2.json, 4 copies (all Z) |
+| control: hcp lattice, at least one Z | SAT (the TRD tiling) | models/trdp_control_hcp_3.0.0_0.3.0_0.0.8.json, 24 copies |
+| Z alone (no R) | SAT: **the trapezoid pyramid fills space by itself** | models/trdp_Z_alone_3.0.0_1.1.0_0.0.4.json, 4 copies; RENDER-trd-Z-alone.png |
+| a Z not in a whole TRD | SAT | models/trdp_Z_not_whole_3.0.0_2.2.0_1.1.2.json, 4 copies (all Z) |
 Counts: Z alone 53 SAT / 190 UNSAT; Z not whole 98 SAT / 145 UNSAT (data/trdp_summary_N12.json). So the TRD's pyramids, like the
 rhombic dodecahedron's (#93 Theorem C), do not rebuild their solid: the trapezoid pyramids can be arranged without any whole TRD.
 Prior art for the trapezoid pyramid alone: not searched yet (lead).
@@ -77,17 +77,33 @@ period lattices spanned by three vectors of M of 6D norm^2 <= 24 with det = 64a 
 octahedra, 2b tetrahedra per period: the counting map of #44 forces n_T = 2 n_O), up to the 48 signed permutations: 1593 lattices;
 R2 = 4, 8, 12, 16. All three kinds required.
 
-RESULT: (filled at the end of job tsb-cto)
+**RESULT: none in this scope.** All 6372 instances (1593 lattices x R2 = 4, 8, 12, 16) are UNSAT: 4208 after a full SAT run
+(largest: 254 apex classes, 3936 placements, at most 124 s), 2164 because a required kind has no placement fitting the torus
+(a piece meets its own translates). No instance hit the 600 s cap. Data: data/cto_summary_all.json (every instance: lattice, R2,
+verdict, classes, placements, count vectors); logs/tsb-cto-part1.log (R2 = 4), logs/tsb-cto2.log (R2 = 8, 12, 16).
+Positive controls of the same engine and frame (scripts/cto_controls.py, logs/cto_controls.log): the octet in the axis frame
+(fcc lattice, 1 O + 2 T), the octet in the 45 degree frame, and the cube lattice are all found.
+**Verdict: open.** No tiling of space by C, T and O of edge 1 (all three used, no connector) that is periodic in three directions,
+has all pieces in frame F1, all reference corners in one coset of the vertex module, a period lattice in the list and apex classes of
+height R2 <= 16. Blockers: (1) other frames: #47's slab construction needs the octet's (111) planes parallel to cube faces, a frame
+with entries in Q(sqrt2, sqrt3) (rank-12 module), not covered; (2) larger lattices and heights; (3) no impossibility argument yet
+(a slab stack is never three-periodic, #47 v3; this batch adds the scoped search for non-slab arrangements).
 
 ## Files
 scripts/: msat.py (multi-kind torus SAT), kinds.py (R12, TRDP, CTO; hooks), ring.py (Z[sqrt2]), run.py (driver), cto_lattices.py,
 verify.py (independent check), halfspace_lines.py, render_tiling.py + render_cleo.py (house renderer, copied), render_all.sh;
-tsat.py, geom.py copied unchanged. data/: one JSON + log per instance (r12/, r122/, trdp/, cto/), summaries, *.verify.json.
-logs/: job logs. figures/: RENDER-*.png. Jobs: tsb-pilot, tsb-verify, tsb-r12, tsb-half, tsb-render, tsb-cto.
+cto_controls.py, concordance_edit.py; tsat.py, geom.py copied unchanged. data/: instances.tar.xz (one JSON + log per instance:
+r12/, r122/ = quarter grid, trdp/, cto/; 19 631 files), summaries (r12_summary_S1_N24.json, trdp_summary_N12.json,
+cto_summary_all.json, cto_lat_n24_N10.json = the lattice list; *_N6 and *pilot* = pilot runs), models/ (the cited verified tilings
+with their .verify.json). logs/: job logs. figures/: RENDER-*.png. Jobs: tsb-pilot, tsb-verify, tsb-r12, tsb-half, tsb-render,
+tsb-cto (stopped after R2 = 4, see below), tsb-cto2.
 
 ## Leads
 - E320 / E121 in a tiling periodic in three directions (two-frame module).
 - Prior art: the trapezoid pyramid of the TRD alone; the 3-copy non-face-to-face R12 tiling.
 - #93 open point 1 (a structure theorem) stays open; this batch answers which local combinations occur.
+- C + T + O: a second frame (octet (111) planes on cube faces, Q(sqrt2, sqrt3)); or an impossibility proof for three-periodic tilings.
+- Copies of the renders: ~/Documents/papers-to-read/RENDER-r12-F300.png, RENDER-r12-E600.png, RENDER-trd-Z-alone.png; report PDF
+  TORUS-SAT-BATCH-2026-12-04.pdf (source papers/reports/2026-12-04-torus-sat-batch).
 
 - 2026-12-04 23:35 attention check: tsb-cto (first run) hung after its pool crashed at 22:14 (ConnectionRefusedError) and was stopped; tsb-cto2 (from 22:14) carries the CTO batch on. In error, the check also killed 7 orphan-looking pool workers that belonged to tsb-r12 (started 22:08), which broke tsb-r12 during stage 2 (grid 1/4, at level N = 6). Stage 1 (grid 1/2, N <= 24) had completed in tsb-r12.log. Stage 2 is rerun in full as tsb-r12b (23:55).

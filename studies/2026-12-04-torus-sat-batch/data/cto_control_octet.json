@@ -1,0 +1,167 @@
+{
+ "case": "cto_control:octet",
+ "kind": "CTO",
+ "lattice": [
+  [
+   0,
+   0,
+   0,
+   2,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   2,
+   0,
+   2
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ]
+ ],
+ "R2": 4,
+ "det_lattice": [
+  0,
+  32
+ ],
+ "vol6": {
+  "C": [
+   384,
+   0
+  ],
+  "T": [
+   0,
+   32
+  ],
+  "O": [
+   0,
+   128
+  ]
+ },
+ "count_vectors": [
+  {
+   "C": 0,
+   "O": 1,
+   "T": 2
+  }
+ ],
+ "classes": 1,
+ "placements": 9,
+ "verdict": "SAT",
+ "per_count_vector": [
+  [
+   {
+    "C": 0,
+    "O": 1,
+    "T": 2
+   },
+   "SAT"
+  ]
+ ],
+ "rounds": 1,
+ "seconds": 0.1,
+ "volume_check": true,
+ "tiling": [
+  {
+   "template": 4,
+   "label": "T",
+   "apex_module_coords": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 5,
+   "label": "T",
+   "apex_module_coords": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 12,
+   "label": "O",
+   "apex_module_coords": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "case": "trdp:Z_alone",
+ "kind": "TRDP",
+ "lattice": [
+  [
+   3,
+   0,
+   0
+  ],
+  [
+   1,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   4
+  ]
+ ],
+ "R2": 0,
+ "det_lattice": [
+  12,
+  0
+ ],
+ "vol6": {
+  "Z": [
+   18,
+   0
+  ],
+  "R": [
+   18,
+   0
+  ]
+ },
+ "count_vectors": [
+  {
+   "R": 0,
+   "Z": 4
+  }
+ ],
+ "classes": 4,
+ "placements": 96,
+ "verdict": "SAT",
+ "per_count_vector": [
+  [
+   {
+    "R": 0,
+    "Z": 4
+   },
+   "SAT"
+  ]
+ ],
+ "rounds": 3,
+ "seconds": 1.4,
+ "volume_check": true,
+ "tiling": [
+  {
+   "template": 3,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    3
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    3.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 4,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    2
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    2.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 16,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    1
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "template": 17,
+   "label": "Z",
+   "apex_module_coords": [
+    0,
+    0,
+    0
+   ],
+   "apex_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "apex_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+== trdp:control_hcp TRDP lattice [[3, 0, 0], [0, 3, 0], [0, 0, 8]] R2 0: det [72, 0], count vectors [{'R': 0, 'Z': 24}, {'R': 1, 'Z': 23}, {'R': 2, 'Z': 22}, {'R': 3, 'Z': 21}, {'R': 4, 'Z': 20}, {'R': 5, 'Z': 19}, {'R': 6, 'Z': 18}, {'R': 7, 'Z': 17}, {'R': 8, 'Z': 16}, {'R': 9, 'Z': 15}, {'R': 10, 'Z': 14}, {'R': 11, 'Z': 13}, {'R': 12, 'Z': 12}, {'R': 13, 'Z': 11}, {'R': 14, 'Z': 10}, {'R': 15, 'Z': 9}, {'R': 16, 'Z': 8}, {'R': 17, 'Z': 7}, {'R': 18, 'Z': 6}, {'R': 19, 'Z': 5}, {'R': 20, 'Z': 4}, {'R': 21, 'Z': 3}, {'R': 22, 'Z': 2}, {'R': 23, 'Z': 1}]
+classes 24
+templates usable (no overlap with own translates): 24/24
+placements 576
+encoded: 576 placements, 576 samples (5 s)
+RESULT trdp:control_hcp TRDP lattice [[3, 0, 0], [0, 3, 0], [0, 0, 8]] R2 0: SAT (12 s) pieces 24 volume ok True

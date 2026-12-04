@@ -1,0 +1,23 @@
+== cto_control:octet CTO lattice [[0, 0, 0, 2, 2, 0], [0, 0, 0, 2, 0, 2], [0, 0, 0, 0, 2, 2]] R2 4: det [0, 32], count vectors [{'C': 0, 'O': 1, 'T': 2}]
+classes 1
+templates usable (no overlap with own translates): 9/16
+placements 9
+encoded: 9 placements, 9 samples (0 s)
+RESULT cto_control:octet CTO lattice [[0, 0, 0, 2, 2, 0], [0, 0, 0, 2, 0, 2], [0, 0, 0, 0, 2, 2]] R2 4: SAT (0 s) pieces 3 volume ok True
+CONTROL octet SAT
+== cto_control:octet_45 CTO lattice [[0, 4, 0, 0, 0, 0], [2, 2, 0, 0, 0, 2], [-2, 2, 0, 0, 0, 2]] R2 4: det [0, 32], count vectors [{'C': 0, 'O': 1, 'T': 2}]
+classes 14
+templates usable (no overlap with own translates): 9/16
+placements 126
+encoded: 126 placements, 126 samples (0 s)
+RESULT cto_control:octet_45 CTO lattice [[0, 4, 0, 0, 0, 0], [2, 2, 0, 0, 0, 2], [-2, 2, 0, 0, 0, 2]] R2 4: SAT (0 s) pieces 3 volume ok True
+CONTROL octet_45 SAT
+== cto_control:cubes CTO lattice [[4, 0, 0, 0, 0, 0], [0, 4, 0, 0, 0, 0], [0, 0, 4, 0, 0, 0]] R2 4: det [64, 0], count vectors [{'C': 1, 'O': 0, 'T': 0}]
+classes 28
+templates usable (no overlap with own translates): 9/16
+placements 252
+encoded: 252 placements, 252 samples (1 s)
+RESULT cto_control:cubes CTO lattice [[4, 0, 0, 0, 0, 0], [0, 4, 0, 0, 0, 0], [0, 0, 4, 0, 0, 0]] R2 4: SAT (1 s) pieces 1 volume ok True
+CONTROL cubes SAT
+FINAL ok
+[exit 0]
