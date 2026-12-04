@@ -1,5 +1,5 @@
 // The Heptahedron Slider (DICTO 2026-12-03) and Euclid's roofs, through the real UI on a touch iPad (820×1180): the slider world opened
-// from Polyhedraverse's DICTO Heptahedra family and by link; each of the five zones D I C T O at its middle (depth 0 and 3) and its
+// from Polyhedraverse's Heptahedra family and by link; each of the five zones D I C T O at its middle (depth 0 and 3) and its
 // edge, the piece counts and captions, a morph band (the piece alone); the 16-piece block; Euclid's roofs in the Euclid–Kepler–Pacioli cell world from its View menu and by link, at h = 0, 1/φ, 1 and in between.
 // No page errors. Screenshots in $SHOTS (default /tmp/hepta-slider-shots).
 import { chromium } from 'playwright';
@@ -23,7 +23,7 @@ async function keep(page) { for (let k = 0; k < 6; k++) { if (await page.locator
 const total = (d) => Object.values(d).reduce((a, x) => a + x, 0);
 const vp = { width: 820, height: 1180 };
 
-// 1. From the DICTO Heptahedra family
+// 1. From the Heptahedra family
 {
   const page = await b.newPage({ viewport: vp, hasTouch: true, isMobile: true });
   const errors = await open(page, '&site=polyhedraverse');
@@ -31,7 +31,7 @@ const vp = { width: 820, height: 1180 };
   if (!(await page.locator('[data-family="DICTO_HEPTAHEDRA"]').count())) await page.tap('.dim-wizard-card-btn[data-dim="3D"]');
   const f = page.locator('[data-family="DICTO_HEPTAHEDRA"]').first(); await f.scrollIntoViewIfNeeded(); await f.tap(); await page.waitForTimeout(900);
   const card = page.locator('[data-hepta-slider]').first();
-  ok(await card.count() === 1, 'family: the Heptahedron Slider card is in the DICTO Heptahedra family');
+  ok(await card.count() === 1, 'family: the Heptahedron Slider card is in the Heptahedra family');
   const firstKit = await page.evaluate(() => { const s = document.querySelector('[data-section="kits-hepta"] .dim-wizard-grid'); return s?.firstElementChild?.hasAttribute('data-hepta-slider'); });
   ok(firstKit, 'family: the card sits first beside the heptahedra kits');
   await page.screenshot({ path: `${SH}/00-family-card.png` });
@@ -53,7 +53,7 @@ const vp = { width: 820, height: 1180 };
       const pr = await probe(), cap = await caption();
       ok(await expandShown(), `${key}: Expand shows`);
       ok(total(pr.drawn) === body * f && (d === 0 ? pr.drawn[`hepta${key}`] === body : pr.drawn[`hepta${key}New`] === body * 16), `${key} depth ${d}: ${body * f} pieces (${JSON.stringify(pr.drawn)})`);
-      ok(cap === `DICTO Heptahedron ${key} — ${words} · depth ${d} · ${(body * f).toLocaleString('en')} pieces`, `${key} depth ${d}: caption "${cap}"`);
+      ok(cap === `${words[0].toUpperCase()}${words.slice(1)} · depth ${d} · ${(body * f).toLocaleString('en')} pieces`, `${key} depth ${d}: caption "${cap}"`);
       await page.screenshot({ path: `${SH}/zone-${key}-depth${d}.png` });
     }
     await slide(z1 === 1000 ? z0 : z1);   // the zone's edge: still this build
@@ -67,7 +67,7 @@ const vp = { width: 820, height: 1180 };
   await view('hull'); await slide(185);
   { const pr = await probe(), cap = await caption();
     ok(pr.param.value === 0.5 && total(pr.drawn) === 1 && !(await expandShown()), `band D–I: the piece alone (${JSON.stringify(pr.drawn)})`);
-    ok(cap.startsWith('between D (dodecahedron) and I (icosahedron)'), `band D–I: caption "${cap}"`);
+    ok(cap.startsWith('Dodecahedron → Icosahedron'), `band D–I: caption "${cap}"`);
     await page.screenshot({ path: `${SH}/band-D-I.png` }); }
   // pull apart in the icosahedron's zone
   await view('hull'); await slide(290);

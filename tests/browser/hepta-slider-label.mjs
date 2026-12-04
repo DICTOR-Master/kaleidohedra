@@ -53,7 +53,7 @@ for (const [tag, opts] of [['desktop', { viewport: { width: 1366, height: 900 } 
   await slide(ZONES.C[0]); await check('piece-open-C', ZONES.C, true);
   await slide(BAND[0]); await check('piece-open-band-DI', BAND, true);
   // Back opens the menu over the world (the world stays, as its panel does, under the menu); opening another world (the Stars, from
-  // the DICTO Heptahedra family) leaves it, and the label goes
+  // the Heptahedra family) leaves it, and the label goes
   await page.click('#hud-world-back');
   await page.waitForSelector('.dim-wizard-overlay.open', { timeout: 15000 }); await page.waitForTimeout(600);
   if (!(await page.locator('[data-family="DICTO_HEPTAHEDRA"]').count())) await page.click('.dim-wizard-card-btn[data-dim="3D"]');

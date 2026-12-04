@@ -23,21 +23,22 @@ const roleOf = (s) => (stopOf(s) ? `hepta${stopOf(s)}` : 'heptaMorph');
 const smallScreen = () => typeof window !== 'undefined' && Math.min(window.innerWidth, window.innerHeight) < 600;
 const depthOf = (size) => Math.max(0, Math.min(MAX_DEPTH, size - 1));
 const name = (k, L) => t(`heptaSlider.solid.${k}`, L);
+const capital = (w, L) => w.charAt(0).toLocaleUpperCase(L) + w.slice(1);
+// Captions name the solid (DICTO 2026-12-04: "names by solid"): "Dodecahedron · depth 1 · 60 pieces"; one piece: "Dodecahedron's heptahedron".
 function caption(s, L, { size = 1, part = 'hull' } = {}) {
   const k = stopOf(s);
   if (!k) {
-    const { a, b } = neighboursOf(s), head = t('heptaSlider.between', L, { a, sa: name(a, L), b, sb: name(b, L) });
+    const { a, b } = neighboursOf(s), head = t('heptaSlider.between', L, { sa: capital(name(a, L), L), sb: capital(name(b, L), L) });
     return part === 'hull' ? `${head} · ${t('heptaSlider.noHull', L)}` : head;
   }
-  const head = t('heptaSlider.stop', L, { k, solid: name(k, L) });
-  if (part !== 'hull') return head;
+  if (part !== 'hull') return t(`hepta.name.${k}`, L);
+  const head = t('heptaSlider.stop', L, { solid: capital(name(k, L), L) });
   const d = depthOf(size);
   return `${head} · ${t('heptaSlider.depth', L, { d, n: buildCount(k, d).toLocaleString(L) })}`;
 }
 // DICTO 2026-12-04 ("when models show on slider there should be identification of the solid they pertain to"): the solid's name on
 // the stage, in a zone in its colour ("Dodecahedron"), in a band both names in the morph grey ("Dodecahedron → Icosahedron"); the
 // first letter capitalised where the language has capitals (the names are lower case for use inside a sentence).
-const capital = (w, L) => w.charAt(0).toLocaleUpperCase(L) + w.slice(1);
 export function stageLabel(s, L) {
   const k = stopOf(s);
   if (k) return { text: capital(name(k, L), L), colour: colourAt(s) };

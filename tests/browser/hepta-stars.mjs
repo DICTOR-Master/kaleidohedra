@@ -1,4 +1,4 @@
-// The Stars (DICTO 2026-12-04), through the real UI: opened from Polyhedraverse's DICTO Heptahedra family (touch, iPad 820×1180) and by
+// The Stars (DICTO 2026-12-04), through the real UI: opened from Polyhedraverse's Heptahedra family (touch, iPad 820×1180) and by
 // link; each view's corner counts; Pull apart, Lift the upper half (c and h only), See-through, Down the axis and Sonar colours; the
 // panel on a phone (390×844) and a desktop (1440×900). No page errors. Screenshots in $SHOTS (default /tmp/hepta-stars-shots).
 // A protected preview: set VERCEL_OIDC_TOKEN (e.g. through `vercel env run`) and it is sent as the trusted-source header.
@@ -28,7 +28,7 @@ async function keep(page) { for (let k = 0; k < 6; k++) { if (await page.locator
 const probe = (page) => page.evaluate(() => window.__heptaStarsProbe());
 const shot = (page, name) => page.screenshot({ path: `${SH}/${name}.png` });
 
-// 1. From the DICTO Heptahedra family, by touch
+// 1. From the Heptahedra family, by touch
 {
   const page = await newPage({ width: 820, height: 1180 }, true);
   const errors = await open(page, '&site=polyhedraverse');
@@ -36,7 +36,7 @@ const shot = (page, name) => page.screenshot({ path: `${SH}/${name}.png` });
   if (!(await page.locator('[data-family="DICTO_HEPTAHEDRA"]').count())) await page.tap('.dim-wizard-card-btn[data-dim="3D"]');
   const f = page.locator('[data-family="DICTO_HEPTAHEDRA"]').first(); await f.scrollIntoViewIfNeeded(); await f.tap(); await page.waitForTimeout(900);
   const card = page.locator('[data-hepta-stars]').first();
-  ok(await card.count() === 1, 'family: the Stars card is in the DICTO Heptahedra family');
+  ok(await card.count() === 1, 'family: the Stars card is in the Heptahedra family');
   ok(await page.evaluate(() => document.querySelector('[data-section="kits-hepta"] .dim-wizard-grid')?.children[1]?.hasAttribute('data-hepta-stars')), 'family: second, after the Heptahedron Slider');
   await shot(page, '00-family-card');
   await card.scrollIntoViewIfNeeded(); await card.tap(); await page.waitForTimeout(500); await keep(page);

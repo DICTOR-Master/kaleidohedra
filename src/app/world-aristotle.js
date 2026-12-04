@@ -17,6 +17,9 @@
 //     Polyhedraverse kit 'antonius.block'.
 // Geometry: aristotle-geometry.js (from krp-core's Platonic solids and the Cleo-Icos & Antonius kit). Words: i18n ar.*.
 import * as THREE from 'three';
+import { LineSegments2 } from 'three/addons/lines/LineSegments2.js';
+import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js';
+import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 import { ROOF_FOLD_WORLD_SCALE as WS } from '../krp-core/src/geometry-extensions/roof-fold.js';
 import { t } from './i18n.js';
 import { getSettings, onSettingsChange } from './settings.js';
@@ -29,6 +32,9 @@ export const ARISTOTLE_KIT_ACTION = `tool:polyKit:${GOLDEN_KIT}`;
 export const ARISTOTLE_WHITE_QUEEN_ACTION = 'tool:whiteQueenWorld:shells';   // the White Queen's Cleo core
 const LETTER = { dodecahedron: 'D', icosahedron: 'I', cube: 'C', tetrahedron: 'T', octahedron: 'O' };
 /** The Heptahedron Slider (Polyhedraverse) in this solid's zone. */
+// The kept piece named by its solid (DICTO 2026-12-04: "names by solid"): "Cube's heptahedron" on a tap, "the cube's heptahedron" in a line.
+const heptaName = (solid, L) => t(`hepta.name.${LETTER[solid]}`, L);
+const lowerFirst = (w, L) => w.charAt(0).toLocaleLowerCase(L) + w.slice(1);
 export const heptaSliderAction = (solid) => `tool:heptaSliderWorld:${LETTER[solid].toLowerCase()}::`;
 // Cut: how far the three-sided pyramids are drawn off from each other (first half) and the cut corners off their piece (second half)
 const SPLIT_GAP = 0.06, CORNER_GAP = 0.08;
@@ -44,7 +50,7 @@ function pieceGeometry(p) {
     F.forEach((v, i) => lines.push(...v, ...F[(i + 1) % F.length]));
   }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(tri, 3)); g.computeVertexNormals();
-  const l = new THREE.BufferGeometry(); l.setAttribute('position', new THREE.Float32BufferAttribute(lines, 3));
+  const l = new LineSegmentsGeometry(); l.setPositions(lines);
   return { g, l };
 }
 const reach = (pieces) => Math.max(...pieces.flatMap((p) => p.faces.flat().map((v) => Math.hypot(...v))));
@@ -69,11 +75,13 @@ export function createAristotleWorld({ scene, fitView = () => {}, showHudPrompt 
   // the app's piece look; a second tone of the app colour for the second kind of piece (as in the Reuleaux build, DICTO)
   const pieceMat = new THREE.MeshStandardMaterial({ color: theme().pieceHex, flatShading: true, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
   const pieceMat2 = pieceMat.clone(); const toneOf = (hex) => new THREE.Color(hex).offsetHSL(0.03, -0.1, -0.3);
-  const edgeMat = new THREE.LineBasicMaterial({ color: EDGE_COLOR });
+  // the render standard (docs/RENDER-STANDARD.md, DICTO 2026-12-04 "edges"): antialiased screen-space edges, 2 px, the see-through
+  // corners' 1.5 px, as the other worlds draw them (not 1-px hairlines)
+  const edgeMat = new LineMaterial({ color: EDGE_COLOR, linewidth: 2 });
   // Cut: the pieces in the solid's element colour (DICTO's square), the cut corners the same colour as see-through glass
   const heptaMat = pieceMat.clone();
   const cornerMat = new THREE.MeshStandardMaterial({ flatShading: true, side: THREE.DoubleSide, transparent: true, opacity: 0.3, depthWrite: false, roughness: 0.25 });
-  const cornerEdgeMat = new THREE.LineBasicMaterial({ transparent: true, opacity: 0.75 });
+  const cornerEdgeMat = new LineMaterial({ linewidth: 1.5, transparent: true, opacity: 0.75, depthWrite: false });
   function styleMaterials() {
     for (const [m, c] of [[pieceMat, new THREE.Color(theme().pieceHex)], [pieceMat2, toneOf(theme().pieceHex)], [heptaMat, new THREE.Color(HEPTA_COLOURS[LETTER[view.solid]])]]) {
       m.color.copy(c); m.transparent = opacity < 1; m.opacity = opacity; m.depthWrite = opacity >= 1; m.needsUpdate = true;
@@ -104,7 +112,7 @@ export function createAristotleWorld({ scene, fitView = () => {}, showHudPrompt 
       const glass = p.role === 'corner';
       const mesh = new THREE.Mesh(g, glass ? cornerMat : p.role === 'slim' || p.role === 'kept' ? heptaMat : p.tone ? pieceMat2 : pieceMat); mesh.userData = { kind: 'ar', piece: i };
       if (glass) mesh.renderOrder = 1;   // see-through after the solid pieces
-      const line = new THREE.LineSegments(l, glass && !skeleton ? cornerEdgeMat : edgeMat);
+      const line = new LineSegments2(l, glass && !skeleton ? cornerEdgeMat : edgeMat); line.frustumCulled = false;
       for (const o of [mesh, line]) { o.scale.setScalar(s); group.add(o); }
       mesh.visible = !skeleton;
       pickTargets.push(mesh); drawn.push({ piece: p, mesh, line });
@@ -123,7 +131,7 @@ export function createAristotleWorld({ scene, fitView = () => {}, showHudPrompt 
   const fit = () => fitView([0, 0, 0], view.mode === 'pyramids' ? 1.1 * WS + 0.9 * WS : 1.6 * WS, null, true);
 
   const pieceName = (p, L = lang()) => {
-    if (p.role === 'kept') return view.cut === 100 ? t('ar.piece.hepta', L, { k: LETTER[p.kind] }) : t('ar.piece.slim', L);
+    if (p.role === 'kept') return view.cut === 100 ? t('ar.piece.hepta', L, { name: heptaName(p.kind, L) }) : t('ar.piece.slim', L);
     if (p.role === 'corner') return t('ar.piece.corner', L);
     if (p.role === 'slim' && SPLIT_SOLIDS.includes(p.kind)) return t('ar.piece.slim', L);
     return t(`ar.piece.${p.kind}`, L);
@@ -145,7 +153,9 @@ export function createAristotleWorld({ scene, fitView = () => {}, showHudPrompt 
 #worldaristotle-panel .ar-cards button small{opacity:.7;font-size:11px}
 #worldaristotle-panel .ar-cards button.active{border-color:var(--accent,#ff9a52);color:var(--accent,#ff9a52)}
 #worldaristotle-panel .ar-apart-row input,#worldaristotle-panel .ar-cut-row input{width:100%}
-#worldaristotle-panel .ar-apart-row label,#worldaristotle-panel .ar-cut-row label{flex:1}`;
+#worldaristotle-panel .ar-apart-row label,#worldaristotle-panel .ar-cut-row label{flex:1}
+/* a phone (DICTO 2026-12-04, "fix phone"): the line under the view stands left of the tools column, not under its buttons */
+@media (max-width:599px){#worldaristotle-panel .ar-note{padding-right:calc(var(--touch,44px) + 14px)}}`;
   document.head.appendChild(style);
   panel.innerHTML = `
     <div class="w4d-row st-note ar-note"></div>
@@ -163,7 +173,7 @@ export function createAristotleWorld({ scene, fitView = () => {}, showHudPrompt 
     const stage = cutStage(view.cut / 100);
     if (stage === 0) return t(`ar.fills.${view.solid}`, L);
     if (stage === 1) return SPLIT_SOLIDS.includes(view.solid) ? t('ar.cut.split', L, { n: view.solid === 'cube' ? 4 : 5 }) : t('ar.cut.noSplit', L);
-    return view.cut === 100 ? t('ar.cut.fills', L) : t('ar.cut.cutting', L);
+    return view.cut === 100 ? t('ar.cut.fills', L, { name: lowerFirst(heptaName(view.solid, L), L) }) : t('ar.cut.cutting', L);
   }
   function renderCut() {
     const L = lang(), pyr = view.mode === 'pyramids';

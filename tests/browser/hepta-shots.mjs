@@ -1,5 +1,5 @@
 // The DICTO Heptahedra family in Polyhedraverse (DICTO 2026-11-30, paper #126), through the real UI on the Polyhedraverse door:
-//  - DICTO → 3D+ → DICTO Heptahedra (#126) lists the five pieces D I C T O by their names, in DICTO's livery; the T piece's details
+//  - DICTO → 3D+ → Heptahedra (#126) lists the five pieces by their solids' names, in DICTO's livery; the T piece's details
 //    carry the #126 credit and DICTO DOI;
 //  - two builds placed exactly as the app places them (krp-core faceAttach): the T piece with a truncated tetrahedron on its
 //    hexagon; two O pieces meeting hexagon to hexagon (the point reflection: a parallelepiped, here a cube) and the same pair
@@ -13,7 +13,7 @@ import { faceAttachOptions } from '../../src/krp-core/src/assembly/faceAttach.js
 
 const BASE = process.env.BASE_URL ?? 'http://localhost:8000', SHOTS = process.env.SHOTS ?? '/tmp';
 const VP = { width: 820, height: 1180 };
-const NAMES = ['D', 'I', 'C', 'T', 'O'].map((k, i) => `DICTO Heptahedron ${k} (${['dodecahedron', 'icosahedron', 'cube', 'tetrahedron', 'octahedron'][i]})`);
+const NAMES = ['Dodecahedron', 'Icosahedron', 'Cube', 'Tetrahedron', 'Octahedron'].map((w) => `${w}'s heptahedron`);
 const node = (b, shape, position, quaternion = [0, 0, 0, 1]) => b.push({ id: `n${b.length}`, shape, transform: { position, quaternion } });
 const hexOf = (S) => S.faces.findIndex((f) => f.length === 6);
 
@@ -70,7 +70,7 @@ const openWizard = async () => {
 // ---- the family and a piece's details ----
 await openWizard();
 const fam = page.locator('[data-family="DICTO_HEPTAHEDRA"]').first(); await fam.scrollIntoViewIfNeeded();
-assert.match(await fam.textContent(), /DICTO Heptahedra \(#126\)/, 'family row');
+assert.match(await fam.textContent(), /Heptahedra \(#126\)/, 'family row');
 await fam.tap(); await page.waitForTimeout(1200);
 const labels = await page.$$eval('.dim-wizard-body [data-action^="tool:polyShape:DICTO_HEPTA_"] .dim-wizard-label', (els) => els.map((e) => e.textContent.trim()));
 assert.deepEqual(labels, NAMES, 'family list');

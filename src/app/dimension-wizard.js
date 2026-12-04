@@ -774,7 +774,9 @@ export const DICTO_PIECE_IDS = DICTO_POLY.ids;
 let partnerIds = [];
 const gold = (id) => (DICTO_POLY.ids.includes(id) || TRANSITIONAL_IDS.includes(id) || REULEAUX_ADDITION_IDS.includes(id) || HEPTA_ADDITION_IDS.includes(id) ? ' dicto-gold' : '');
 const polyIds = (key) => (key === 'PARTNERS' ? partnerIds : key === DICTO_POLY.key ? DICTO_POLY.ids.filter((id) => polyShapeName(id) !== id) : key === 'FAVOURITES' ? favourites() : key === 'RECENT' ? recent() : key === 'STARS' ? STAR_POLYHEDRON_IDS : familyIds(key));
-const polyLabel = (key) => (key === 'PARTNERS' ? t('poly.d.pairs', getSettings().language) : key === DICTO_POLY.key ? DICTO_POLY.label : key === 'FAVOURITES' ? t('wiz.poly.favourites', getSettings().language) : key === 'RECENT' ? t('wiz.poly.recent', getSettings().language) : key === 'STARS' ? 'Kepler–Poinsot' : FAMILY_META[key].label);
+// A family's shown name: the heptahedra's own, translated (DICTO 2026-12-04: "Heptahedra" as the section name); the others' as in families.js.
+const familyLabel = (f, L = getSettings().language) => (f === 'DICTO_HEPTAHEDRA' ? t('wiz.poly.hepta', L) : FAMILY_META[f]?.label ?? f);
+const polyLabel = (key) => (key === 'PARTNERS' ? t('poly.d.pairs', getSettings().language) : key === DICTO_POLY.key ? DICTO_POLY.label : key === 'FAVOURITES' ? t('wiz.poly.favourites', getSettings().language) : key === 'RECENT' ? t('wiz.poly.recent', getSettings().language) : key === 'STARS' ? 'Kepler–Poinsot' : familyLabel(key));
 // ---- the shape browser (step D4, DICTO 2026-10-09: inside DICTO) ----
 // A shape's faces by kind, each { kind, count, regular }: what its details list and search reads.
 const faceKindCache = new Map();
@@ -805,7 +807,7 @@ function searchShapes(q, L) {
   const words = q.toLowerCase().trim().split(/\s+/).filter(Boolean);
   if (!words.length) return [];
   return browsable().filter((id) => {
-    const hay = [polyShapeName(id, L), polyShapeName(id, 'en'), ...(STAR_POLYHEDRA[id] ? ['Kepler–Poinsot', 'star'] : familiesFor(id).map((f) => FAMILY_META[f]?.label ?? f)),
+    const hay = [polyShapeName(id, L), polyShapeName(id, 'en'), ...(STAR_POLYHEDRA[id] ? ['Kepler–Poinsot', 'star'] : familiesFor(id).map((f) => familyLabel(f, L))),
       ...faceKindsOf(id).flatMap((k) => [faceWord(k, L), faceWord(k, 'en'), k.kind])].join(' ').toLowerCase().replaceAll('_', ' ');
     const faces = (POLYHEDRA[id] ?? STAR_POLYHEDRA[id]).faces.length;
     return words.every((w) => (/^\d+$/.test(w) ? faces === Number(w) : hay.includes(w)));
@@ -1488,7 +1490,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     const shared = faceKindsOf(a).filter((k) => faceKindsOf(b).some((m) => keyOf(m) === keyOf(k))).map((k) => faceWord(k, L));
     const col = (id, s) => `<div class="poly-compare-col"><canvas class="poly-compare-preview${gold(id)}" width="140" height="140" data-shape="${id}"></canvas>
       <div class="poly-detail-name">${polyShapeName(id).replaceAll('_', ' ')}</div>
-      <div class="dim-wizard-desc">${familiesFor(id).map((f) => FAMILY_META[f]?.label ?? f).join(' · ')}</div>
+      <div class="dim-wizard-desc">${familiesFor(id).map((f) => familyLabel(f)).join(' · ')}</div>
       <dl class="poly-detail-stats"><dt>${t('poly.d.faces', L)}</dt><dd>${s.faces.length}: ${kinds(id)}</dd><dt>${t('poly.d.edges', L)}</dt><dd>${s.edges.length}</dd>
       <dt>${t('poly.d.vertices', L)}</dt><dd>${s.vertices.length}</dd><dt>${t('poly.d.shape', L)}</dt><dd>${isConvex(s) ? t('poly.d.convex', L) : t('poly.d.notConvex', L)}</dd></dl>
       <button type="button" class="poly-detail-build" data-build="${id}">${t('poly.d.build', L)}</button></div>`;
@@ -1592,7 +1594,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     const L = getSettings().language, star = !POLYHEDRA[id] && STAR_POLYHEDRA[id], s = POLYHEDRA[id] ?? star;
     if (!s) return;
     const curved = !!s.curved; // the Reuleaux bodies: curved faces (ball patches), no 4D prism or extension of a curved body
-    const fams = star ? ['Kepler–Poinsot'] : familiesFor(id).map((f) => FAMILY_META[f]?.label ?? f);
+    const fams = star ? ['Kepler–Poinsot'] : familiesFor(id).map((f) => familyLabel(f));
     const pairs = star ? [] : pairPartners(id).filter((x) => POLYHEDRA[x]);
     const fav = isFavourite(id);
     bodyEl.innerHTML = `
