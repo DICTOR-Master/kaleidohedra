@@ -1,9 +1,11 @@
 #!/bin/sh
-# paper.html -> DRAFT PDF, printed on compute-host-2 with the house pipeline (print.mjs, figcheck.mjs)
+# paper.html -> DRAFT PDF on the print host (PRINT_HOST): figcheck then print.mjs
 set -e
 cd "$(dirname "$0")"
 D=queen-stages
-rsync -a --delete --exclude '*.pdf' ./ compute-host-2:kaleidohedra-papers/$D/
-rsync -a ../paper.css ../dicto-logo.png ../print.mjs ../figcheck.mjs ../edgecheck.py ../edgecheck-allow.txt compute-host-2:kaleidohedra-papers/
-ssh compute-host-2 "cd ~/kaleidohedra-papers && node figcheck.mjs $D && node print.mjs $D DRAFT-76-between-the-queens-v2.pdf 'Between the Queens' draft"
-rsync -a compute-host-2:kaleidohedra-papers/$D/DRAFT-76-between-the-queens-v2.pdf ./
+H=${PRINT_HOST:?set PRINT_HOST to the print host}
+R=${PRINT_DIR:-kaleidohedra-papers}
+rsync -a --delete --exclude '*.pdf' ./ $H:$R/$D/
+rsync -a ../paper.css ../dicto-logo.png ../print.mjs ../figcheck.mjs $H:$R/
+ssh $H "cd ~/$R && node figcheck.mjs $D && LIGHT_DPI=${LIGHT_DPI:-150} node print.mjs $D DRAFT-76-between-the-queens-v4.pdf 'Between the Queens' draft"
+rsync -a $H:$R/$D/DRAFT-76-between-the-queens-v4.pdf ./
