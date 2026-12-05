@@ -121,3 +121,15 @@ hepta.js, the gap study's README, screen.py, render_closing_die.py and certify.j
 
 Run from the study folder: `python3 scripts/penta_hepta.py`, then `python3 scripts/render_penta_hepta.py
 figures/penta-die-heptahedra.png ../../papers/dicto-logo.png ../2026-12-04-torus-sat-batch/scripts/render_cleo.py`.
+
+## The 60 identical symmetry heptahedra cannot fill space (5 Dec; DICTO: "I wonder if the sixty variety might still fill space")
+scripts/sym_hepta.py (FINAL ok), data/symmetry_heptahedron.json. The symmetry heptahedron = the die cut by the cone from its centre over the
+spherical triangle of two neighbouring five-fold axes and the three-fold axis between them (two of the 120 mirror pieces joined across a
+mirror). Checks: 7 faces (2 triangles, 4 quadrilaterals, 1 hexagon), 60 x volume = die volume (4.40321368).
+Its 14 edges carry 6 dihedral angles: 36, 75.738575, 90, 120, 155.2216, 158.222526 degrees. Edge-closure test (necessary for any tiling by
+the piece and its mirror image, edge-to-edge or not): around each edge the angles of the pieces there must add to 360 degrees, or to 180
+where the edge runs inside another piece's face. 36, 90, 120 close (e.g. 5 x 36 + 2 x 90). The edges of 75.74, 155.22 and 158.22 degrees close
+in no way: the closest any combination of the piece's angles comes to 180 or 360 is 0.0389, 3.0398 and 0.0389 degrees.
+Verdict: the symmetry heptahedron cannot fill space (with or without its mirror image). The 155.22-degree edge misses by over 3 degrees,
+far beyond the double-precision error (about 1e-6 degrees) and the variation over the certified box; a fully certified statement needs
+interval enclosures of the three angles (not yet done). The #126 heptahedra R, S, A, B above do fill space (Corollary 2).
