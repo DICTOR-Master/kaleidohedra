@@ -165,3 +165,4 @@ own hexagon). Control: dodecahedron 60 flips, 0 overlaps. Penta-die: 360 flips, 
 with the 1080 shell-1 copies. Next: recipe 'body + flips + shell 1' on the app study branch; check that copies + flips fill shell 1 exactly.
 
 Shell 2 (job pdshell3, 6 Dec): 2160 new, 3600 total, NO overlapping pairs (count = 360 x 6, as for the dodecahedron's 60 x 6). Shell 3 running.
+Shell 3 (job pdshell3, FINAL ok): 3600 new, 7200 total, NO overlapping pairs. Counts so far 360, 1080, 2160, 3600 = 360 x 1, 3, 6, 10 (totals 360 x 1, 4, 10, 20), exactly 6 x the dodecahedron's. Not yet checked: exact filling (with the flips) and shells beyond 3.
