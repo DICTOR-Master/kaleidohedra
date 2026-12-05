@@ -261,7 +261,8 @@ function panel() {
 function relabel() {   // the buttons and slider name the pair's own solids
   document.querySelector('[data-mode="straws"]').textContent = 'The straws';
   $('ghostBtn').textContent = NM.inner + ' inside'; $('coreBtn').textContent = NM.inner + ' core';
-  document.querySelector('label[for="lam"]').textContent = NM.inner;
+  var ends = document.querySelectorAll('label[for="lam"]'); ends[0].textContent = NM.inner; ends[1].textContent = NM.outer;   // the outer end is not always a die (reverse pairs, GP(2,1))
+  $('dieBtn').textContent = NM.outer + ' outline';
   $('lam').setAttribute('aria-label', 'How far the change has gone, from ' + NM.inner + ' to ' + NM.outer);
   document.title = NM.title + ' · Hollow-straw · Kaleidohedra';
 }
