@@ -270,3 +270,154 @@ updated in place (private, not pushed).
 5-XIV-1, 5-XIV-0 (all families; by route (c) or the cut route above). Proved so far, with the strict definition:
 5-II-0 and 5-III and 5-IV (every member), 5-V, 5-VI-0, 5-VII, and the instances (cube centre pyramid, TRD trapezoid
 pyramid). No Palomar comparator run yet.
+
+## The remaining thirteen pentahedra: every member fills space (5 Dec 2026)
+
+**Purpose.** Finish Part I (pentahedra) in Lean: `FillsSpace` (the strict definition above, unchanged) for every member
+of 5-I, 5-II-1, 5-VI-1, 5-VIII-1, 5-VIII-0, 5-IX, 5-X, 5-XI, 5-XII, 5-XIII-1, 5-XIII-0, 5-XIV-1, 5-XIV-0. Pass
+condition: each stated in `Challenge.lean` and proved in `Solution.lean` with identical statements, standard axioms
+only, no `sorry` outside the Challenge, no `native_decide`, a negative control for the new certificate and for each
+new general lemma, clean full build. Met: all thirteen are proved. With the earlier six, all 19 entries of Goldberg's
+Table II (1972, 1974) now fill space in Lean, every family for every member in Goldberg's range.
+
+**Method: the cut route, with one new observation.** Every one of the thirteen pieces except 5-XI is a *truncated
+triangular prism*: three parallel lateral edges (5-I to 5-X: along `x`, `y`, `z` or `(1, -1, 1)`; 5-XII to 5-XIV:
+the vertical edges of Goldberg's equilateral prism column), one of them of length zero for the trapezoidal pyramids.
+Writing `tp O d u v` for the convex hull of `O i + u i • d` and `O i + v i • d` (triangle `O`, lateral direction `d`,
+lower and upper heights `u`, `v`), all of Goldberg's cuts become statements about heights, for every parameter at
+once. 5-XI (Goldberg's "truncated pyramid") is not of this form; it is handled by a clipping lemma.
+
+General results (`GoldbergRevisited/Split.lean`, `GoldbergRevisited/TruncPrism.lean`):
+
+* `fillsSpace_of_split` (**split lemma**): `FillsSpace Q`, `Q = ⋃ j < n, τ j '' P` with every `τ j '' P ⊆ Q`, the
+  `τ j '' P` with pairwise disjoint interiors, `P` compact convex ⟹ `FillsSpace P` (copies indexed by `ι × Fin n`;
+  `P` has non-empty interior because a closed convex set with empty interior is null, so `Q` would be null).
+  `fillsSpace_of_split2` is the case `n = 2`.
+* `clip_subset` (**clipping lemma**): for a linear `f`, `f ≤ c` on `S`, `f > c` on `T`, a convex `K` containing `S`
+  and the crossing points of all segments `[s, t]` with the plane `f = c`: `convexHull (S ∪ T) ∩ {f ≤ c} ⊆ K`
+  (crossing points of convex combinations are convex combinations of crossing points: central projection).
+  `cross_eq_of` identifies a crossing point from an explicit point of the segment.
+* `fr_mem_tp`, `tp_sub`: `tp O d u v` (`u ≤ v`) is exactly the set of points `O₀ + a (O₁ - O₀) + b (O₂ - O₀) + t d`
+  with `a, b ≥ 0`, `a + b ≤ 1` and `t` between the two height planes (no invertibility needed).
+  `tp_slice`: `tp O d u w = tp O d u v ∪ tp O d v w` for `u ≤ v ≤ w`. `tp_disjoint`: for a non-degenerate frame
+  (`det(O₁ - O₀, O₂ - O₀, d) ≠ 0`) and `u ≤ v ≤ v' ≤ w`, `tp O d u v` and `tp O d v' w` have disjoint interiors.
+  `image_tp`: an isometry that permutes the lateral lines carries a `tp` to a `tp`.
+* `tp_prism_fillsSpace`: a prism with parallel ends, `tp O d u (u + T)` (`T ≠ 0`, non-degenerate frame), fills space.
+  Certificate `prismCert` (`decide +kernel`): the standard prism `0, e₁, e₂, e₃, e₁ + e₃, e₂ + e₃` and its point
+  reflection in `(1/2, 1/2, 1/2)` fill the unit cube (lattice `ℤ³`, reach 1, six normals, three tetrahedra of volume
+  1/6 per prism); `-I` commutes with every linear map (`Mot.scalOK`), so `Cert.tiles_conj` carries the tiling to
+  every prism (Goldberg's n = 2 for 5-I).
+* `tp_split_fillsSpace` (lower half of a `tp` that fills space, exchanged with the upper half by an isometry) and
+  `tp_stack3_fillsSpace` (three congruent `tp` stacked by one screw).
+* `isoR A h t`: the isometry `z ↦ t + A z` for a real matrix with orthonormal columns (used for the screws and
+  half-turns of the equilateral column, whose entries involve `√3`).
+
+**What is proved** (`Challenge.lean` statements, proofs `sorry`; `Solution.lean` proofs; definitions copied word for
+word in `GoldbergRevisited/PentaStatement.lean`; the 1974 pieces in the column over `O₁ = (0, 0)`, `O₂ = (1, 0)`,
+`O₃ = (1/2, √3/2)`):
+
+```lean
+theorem goldberg5I_fillsSpace (b₁ c₁ c₂ d₁ d₂ d₃ : ℝ) (hb : b₁ ≠ 0) (hc : c₂ ≠ 0) (hd : d₃ ≠ 0) :
+    FillsSpace (goldberg5I b₁ c₁ c₂ d₁ d₂ d₃)
+theorem goldberg5II1_fillsSpace (p q s h₀ : ℝ) (hp : 0 < p) (hq : 0 < q) (hs : 0 < s) (hu : s * p < h₀) :
+    FillsSpace (goldberg5II1 p q s h₀)
+theorem goldberg5VI1_fillsSpace (k : ℝ) (hk0 : 0 < k) (hk1 : k < 1) : FillsSpace (goldberg5VI1 k)
+theorem goldberg5VIII1_fillsSpace (h c W : ℝ) (hh : 0 < h) (hc : 0 < c) (hW : 3 * (h * c) < W) :
+    FillsSpace (goldberg5VIII1 h c W)
+theorem goldberg5VIII0_fillsSpace (h c : ℝ) (hh : 0 < h) (hc : 0 < c) : FillsSpace (goldberg5VIII0 h c)
+theorem goldberg5IX_fillsSpace (a : ℝ) (ha0 : 0 < a) (ha2 : a < 2) : FillsSpace (goldberg5IX a)
+theorem goldberg5X_fillsSpace (t : ℝ) (ht0 : 0 < t) (ht1 : t < 1) : FillsSpace (goldberg5X t)
+theorem goldberg5XI_fillsSpace (a l : ℝ) (ha : 0 < a) (hl0 : 0 < l) (hl1 : l < 1) :
+    FillsSpace (goldberg5XI a l)
+theorem goldberg5XII_fillsSpace (a h : ℝ) (ha : 0 < a) (hh : 0 < h) : FillsSpace (goldberg5XII a h)
+theorem goldberg5XIII1_fillsSpace (a h k : ℝ) (ha : 0 < a) (hh : 0 < h) (hk0 : 0 < k) (hkh : k < h) :
+    FillsSpace (goldberg5XIII1 a h k)
+theorem goldberg5XIII0_fillsSpace (a h : ℝ) (ha : 0 < a) (hh : 0 < h) : FillsSpace (goldberg5XIII0 a h)
+theorem goldberg5XIV1_fillsSpace (p q f : ℝ) (hp : 0 < p) (hq : 0 < q) (hf : 0 < f) :
+    FillsSpace (goldberg5XIV1 p q f)
+theorem goldberg5XIV0_fillsSpace (p q : ℝ) (hp : 0 < p) (hq : 0 < q) : FillsSpace (goldberg5XIV0 p q)
+```
+
+The pieces (corners as in `scripts/pentahedra.py`, Euclidean coordinates; `c = cot θ` for 5-VIII):
+
+* `goldberg5I b₁ c₁ c₂ d₁ d₂ d₃` = hull of `0, (b₁,0,0), (c₁,c₂,0), (d₁,d₂,d₃), (b₁+d₁,d₂,d₃), (c₁+d₁,c₂+d₂,d₃)`
+  (every triangular prism up to congruence). Proof: `tp_prism_fillsSpace` directly (`g5I_fillsSpace`).
+* `goldberg5II1 p q s h₀` = hull of `(-p,0,-sp), (0,q,0), (p,0,sp), (-p,0,2h₀+sp), (0,q,2h₀), (p,0,2h₀-sp)`. It is
+  `tp` over the half-rhombus (lateral direction `z`) between `(-sp, 0, sp)` and `(2h₀+sp, 2h₀, 2h₀-sp)`; the
+  half-turn `(x,y,z) ↦ (-x, y, 4h₀ - z)` (Goldberg's half-turn followed by his screw) carries it onto `tp` between
+  the second heights and the first raised by `4h₀`, a prism with parallel ends (`g5II1_fillsSpace`; works for
+  `0 ≤ sp ≤ h₀`, so 5-II-0 is covered again).
+* `goldberg5VIII1 h c W` = hull of `0, (0,h,0), (hc,0,h), (W/2-hc/2,0,0), (W/2+hc/2,h,0), (W/2-hc/2,0,h)`;
+  `goldberg5VIII0 h c` (W = 3hc) = hull of `0, (0,h,0), (hc,0,h), (hc,0,0), (2hc,h,0)`. `tp` over `0, (0,h,0),
+  (0,0,h)` along `x` between `(0, 0, hc)` and `(x₀, x₀+hc, x₀)`, `x₀ = W/2 - hc/2`; the glide reflection
+  `(x,y,z) ↦ (x + x₀, z, y)` stacks a second copy above it, and the two form a prism with parallel ends
+  (`tp8_fillsSpace`, `0 ≤ hc`, `3hc ≤ W`, `hc < W`). The tiling found here uses mirror copies; Goldberg's own tiling
+  by eight directly congruent copies (study certificate) is not formalised.
+* `goldberg5IX a` = hull of `(-1,1-a,-1), (1,a-1,-1), 0, (-1,-1,-1), (1,-1,-1)`: the lower half of the cube's centre
+  pyramid (5-III at `r, s = 2, 0`, translated), cut at the heights `(2-a, a, 0)` along `y`; the half-turn about the
+  `z`-axis exchanges the halves (`g5IX_fillsSpace`, `0 ≤ a ≤ 2`).
+* `goldberg5X t` = hull of `(1-t,1+t,1-t), (1+t,1-t,t-1), 0, (0,2,0), (1,1,-1)`: half of 5-IV at `r, s = -1, 1`
+  (lateral direction `(1,-1,1)`), exchanged by the half-turn about the altitude `(1,1,0)` (`g5X_fillsSpace`,
+  `0 ≤ t ≤ 1`).
+* `goldberg5VI1 k` = hull of `(-1,0,0), (-1/2,1/2,1/2), (-1/2,-1/2,1/2), 0, (k/2,1/2,1/2), (-k/2,-1/2,1/2)`: half of
+  5-V (`tp` along `x` between `0` and `(2, 1, 1)`, cut at `(1, (1+k)/2, (1-k)/2)`), exchanged by the half-turn about
+  the `z`-axis (`g5VI1_fillsSpace`, `-1 ≤ k ≤ 1`).
+* `goldberg5XII a h` = hull of `(O₁,0), (O₂,a), (O₃,2a), (O₁,3a+h), (O₂,a+h), (O₃,2a+h)`: three copies stacked by
+  the 120-degree screw `O₁ → O₂ → O₃` with rise `a + h` form a prism with parallel ends (`tp12_fillsSpace`,
+  `a, h ≥ 0`, `a + h > 0`; `h = 0` is the family-1 tetrahedron).
+* `goldberg5XIII1 a h k` = hull of `(O₁,0), (O₂,a), (O₃,2a), (O₁,(3a+h)/2), (O₂,a+h-k), (O₃,2a+k)`;
+  `goldberg5XIII0 a h` (k = 0) = hull of the same with the last corner dropped (it equals `(O₃, 2a)`). 5-XII is
+  sliced at these heights; the half-turn about Goldberg's axis Y-Y exchanges the parts (`tp13_fillsSpace`,
+  `0 ≤ k ≤ h`).
+* `goldberg5XIV1 p q f` = hull of `(O₁,0), (O₂,p), (O₃,p+q), (O₁,2p+q+f), (O₂,2p+2q+f), (O₃,p+q+f)`;
+  `goldberg5XIV0 p q` (f = 0) = the five distinct corners. Three copies stacked by the screw `O₁ → O₃ → O₂` with
+  rise `p + q + f` (`tp14_fillsSpace`).
+* `goldberg5XI a l` = hull of `A (0,0,0)`, `B = (1-l)·C'`, `C (0,0,3a/2)`, `D (1,0,a)`, `E (3/4,√3/4,3a/2)`,
+  `F (1-l,0,a+2al)` with `C' = (1/2,√3/2,2a)`, `D' = (0,0,3a)`. The cut plane is `N · z = 3a(1-l)/4`,
+  `N = (κ, -√3 κ, (1-l)/2)`, `κ = a(1/4 - l)`; `A, D` lie on one side, `C', D'` on the other, and the four edges cross
+  it at `B, C, E, F` (checked by hand and in Lean: `f(A) = 0`, `f(D) = 3a/4 - 3al/2`, `f(C') = 3a/4`,
+  `f(D') = 3a(1-l)/2`). The clipping lemma gives tetrahedron ∩ {f ≤ c} ⊆ piece; the half-turn about X-X (height
+  `3a/2`) maps the tetrahedron to itself and reverses `f - c` (`g5XI_fillsSpace`).
+
+The statements use Goldberg's open ranges (the study's positive parameters); the internal lemmas cover the closed
+ranges given above (the endpoints are other entries or tetrahedra).
+
+**Negative controls** (`GoldbergRevisited/PentaControls.lean`). Certificate: `prismPerturbed` (corner `e₃` moved to
+`(0,0,11/10)`): `prismPerturbed_sep_fails`, `prismPerturbed_check_fails`. Split lemma, disjointness hypothesis:
+`split_dup_not_tiling` (cutting each copy of a tiling into two equal "pieces", `τ = ![id, id]`, never gives a tiling).
+Clipping lemma, crossing hypothesis: `clip_needs_crossings` (`S = {0}`, `T = {(2,0,0)}`, `f = x`, `c = 1`,
+`K = {0}`: the conclusion fails at `(1,0,0)`). Slicing lemma, order hypothesis: `tp_slice_needs_order` (heights
+`0, 2, 1`: the corner `(0,0,2)` is in the union but not in `tp` between `0` and `1`). Expected-fail files, each
+rejected by Lean: `checks/NegControlPrism.lean` (`prismPerturbed.check = true`), `checks/NegControlClip.lean` (the
+clipping lemma applied with `K = {0}`: the crossing obligation fails), `checks/NegControlSlice.lean` (the slicing
+lemma with `2 ≤ 1`), `checks/NegControlPenta5IX.lean` (the 5-IX proof at `a = 3`). The four earlier expected-fail
+files still fail. The statement comparison (`entries/goldberg-revisited/scripts/compare_statements.py` in the
+library: every Challenge theorem word for word in Solution, every Challenge definition word for word in the
+statement modules) gives `theorems 28 definitions 25 FINAL ok`, and reports `FINAL FAIL` when one hypothesis of
+`goldberg5VI1_fillsSpace` or one corner of `goldberg5VI1` is altered.
+
+**Axioms.** `checks/Axioms.lean`: 80 `#print axioms` (the 28 Challenge statements, the framework theorems including
+`fillsSpace_of_split`, `fillsSpace_of_split2`, `disjoint_interior_of_sides`, `clip_subset`, `cross_eq_of`,
+`fr_mem_tp`, `tp_sub`, `tp_slice`, `tp_disjoint`, `image_tp`, `tp_prism_fillsSpace`, `tp_split_fillsSpace`,
+`tp_stack3_fillsSpace`, the eight certificate checks including `prismCert_check`, all negative controls): every one
+`[propext, Classical.choice, Quot.sound]`. No `sorry` outside `Challenge.lean` (28 `sorry` warnings, all there), no
+`native_decide`.
+
+**Build.** Clean build (`rm -rf .lake/build`), staged so that two large kernel checks never run together under the
+14 GB cap: framework to `FamilyIV` 1 min 9 s (3.8 GB); `Penta5V` 31 s (6.4 GB); the new modules (`Split`,
+`TruncPrism`, `PentaStatement`, `PentaCuts`, `PentaPrisms`, `PentaColumns`, `PentaControls`) 33 s (3.6 GB);
+`Penta5VI0` 1 min 2 s (9.6 GB); `Penta5VII` 1 min 30 s (12.9 GB); the rest (`Challenge`, `Solution`, remaining
+modules) 12 s (3.1 GB). Total 4 min 57 s wall clock, peak 12.9 GB (unchanged: 5-VII). The new modules use no large
+kernel computation (the prism certificate is small); the cuts are proved symbolically.
+
+**Commits.** DICTO geometry library `2e427e2` (new modules `lib/GoldbergRevisited/Split.lean`, `TruncPrism.lean`,
+`PentaStatement.lean`, `PentaCuts.lean`, `PentaPrisms.lean`, `PentaColumns.lean`, `PentaControls.lean`; entry files
+`Challenge.lean`, `Solution.lean`, `checks/`, `scripts/compare_statements.py`; MANIFEST records). The library has no
+remote; committed only. Lean project on the compute host updated in place (private).
+
+**What remains.** For Part I nothing on `FillsSpace`: all 19 entries are proved for every member. Not done:
+Goldberg's direct-copy tilings where ours use mirror copies (the prism lemma uses the point reflection, so every
+tiling built on it, 5-I, 5-II-1, 5-VIII, 5-XI to 5-XIV, contains mirror copies, and 5-VIII also through the glide
+reflection; `FillsSpace` allows all isometries, so the theorems stand, but "tiles with directly congruent copies
+only", true by the study's certificates, is not stated in Lean); his n and p counts as Lean statements; the Dehn
+invariants in Lean; no Palomar comparator run.
