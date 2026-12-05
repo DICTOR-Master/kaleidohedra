@@ -24,3 +24,16 @@ Double precision; event values by a scan in steps of 1/2000 and bisection (to be
 Prior art (extended search 5 Dec): no source on zonohedra from golden-angle directions found; related and to credit: G. W. Hart,
 "zonohedrification" (a zonohedron from the vertex directions of a polyhedron; georgehart.com), which is the construction applied here to a
 golden-angle point set; rhombic tilings in phyllotaxis: arXiv:1701.01361 ("Rhombic Tilings and Primordia Fronts of Phyllotaxis"), to read.
+
+## Pineapple / seashell shells (DICTO 5 Dec: "a Fibonacci type object like a simple shell, then a heptahedron that fills it and goes beyond it"; "A, with pineapple or seashell logic")
+- First attempt (scripts/pineapple_shells.py, jobs pshell, pshell2) FAILED as a construction and is not shown: the tangent planes of a
+  cylinder are all parallel to its axis (every "fruitlet" a vertical strip), and the convex hull of points on a cylinder joins points far
+  apart along it (a cylinder is flat lengthways). Neither gives the pineapple's nearest-neighbour pattern.
+- Correct tool: on the unrolled cylinder the points k (turn k x golden angle, rise k h) form a lattice; its shortest steps m1 < m2 and
+  m1 + m2 are the spiral counts, and its triangles (k, k+m1, k+m1+m2), (k, k+m2, k+m1+m2) give the flat-faced skin (all congruent within a shell).
+- Spiral counts (one exact-enough scan of m < 2000, double precision): rise h = 0.1, radius 1, phi, phi^2, phi^3, phi^4:
+  (5,8,13), (5,8,13), (8,13,21), (8,13,21), (13,21,34). So at fixed rise the counts step up one Fibonacci number each time the radius
+  grows by phi^2 (the counts grow like the square root of the radius). Seashell logic: shells at radii in ratio phi^2 each add one step.
+- Design reading: between two shells with the same counts the pieces over each fruitlet are prisms/frusta that continue one another;
+  where the counts step up the triangulation flips, so pieces change neighbours: Scutoid-Frusta. Fruitlets with five neighbours appear
+  only at such steps, and a five-sided frustum (5 sides + top + bottom) is a heptahedron.
