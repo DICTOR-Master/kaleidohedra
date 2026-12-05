@@ -1,0 +1,9 @@
+{
+ "k": 2,
+ "run": "cube",
+ "translation_step": "1/2",
+ "placements": 345,
+ "sample_points": 4096,
+ "seconds": 0.1,
+ "verdict": "UNSAT"
+}

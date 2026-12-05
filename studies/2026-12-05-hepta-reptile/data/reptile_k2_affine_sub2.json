@@ -1,0 +1,9 @@
+{
+ "k": 2,
+ "run": "affine",
+ "translation_step": "1/2",
+ "placements": 105,
+ "sample_points": 4096,
+ "seconds": 0.0,
+ "verdict": "UNSAT"
+}
