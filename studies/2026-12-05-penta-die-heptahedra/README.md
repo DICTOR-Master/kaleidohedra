@@ -172,3 +172,5 @@ scripts/penta_fill.py (FINAL ok; random points, double precision). Pieces: body 
 random points in each ball of radius 0.9, 1.0 and 1.1 (die inradius = 1, so 1.1 reaches past the die's surface and pits): every point lies
 in exactly one piece: no gaps, no overlaps. Control: the regular dodecahedron (480 pieces), the same. So with the flips, the pits fill
 completely and the filling continues past the die. Further out needs shell 2 with its flips (not yet tested); a sampling test, not a proof.
+
+Flips through shell 3 (job pdfilmflips, 6 Dec, run for the film; FINAL ok): 7200 copies (body + shells 1-3) and their 7200 flips, 10,966,500 near pairs tested: NO overlapping pairs (dodecahedron control 0). So 14,400 pieces fit together through shell 3. Gap test beyond shell 1 still to do.
