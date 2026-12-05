@@ -826,7 +826,18 @@
    "doi_v6": "24241321",
    "aixiv_version": 6,
    "v6_released": "2026-11-15: Theorems A, B, Corollary A, Lemmas 5-7, Figure 4 (differences of Theorem 5 proved; constants Guttmann-Jensen); cites Herrero 2014 (SAWs on ice Ih/Ic differ at length 15; polygons first at 18), Conway-Sloane 1997, Xu-Lin-Zhang (S_h vs S_c open, not decided); aiXiv v6 same file, sha256 073ee846605f80ea94ad25a21b30044b8feba0d8bd02546aa95289a968620bca",
-   "date_first": true
+   "date_first": true,
+   "palomar": {
+    "id": "PALOMAR-2026-11-28-000087",
+    "version": 4,
+    "registered": "2026-11-28",
+    "repository": "https://github.com/DICTOR-Master/loop-equality-lean",
+    "repository_commit": "54ff4d2",
+    "record": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-28-000087-v4.json"
+   },
+   "notes": [
+    "Registered on Palomar as PALOMAR-2026-11-28-000087 v4 (loop-equality-lean @ 54ff4d2); id pasted by DICTO 5 Dec 2026. Cite at the next version."
+   ]
   },
   "104": {
    "title": "Scutoid Tissues in Four Dimensions",
@@ -1153,10 +1164,19 @@
     "Results: any tetrahedron cut at three corners a third of the way along its edges, the fourth kept, fills space (Corollary 2; the regular case is Conway and Torquato 2006, credited); the DICTO Heptahedra of the Platonic, seven triangle-faced Catalan and eleven non-snub Archimedean solids build a body round each centre and grow in shells whose windows the same pieces fill, each filled shell a square number of bodies (Theorem 7); Lean for Theorem 1, Proposition 3, Corollary 2 and Theorem 7's tiling and cone parts; Propositions 4–6 and 9; the Cleo-Icos heptahedron as half the prolate golden rhombohedron, so every 3D Penrose tiling is a non-periodic tiling by two heptahedra; 39 distinct pieces.",
     "Version 2, 3 Dec 2026 (10.5281/zenodo.24769694; study 2026-12-03-heptahedra-goldberg): Theorem 8, the skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one heptahedron for each atom of a Goldberg polyhedron (C60, C240, C540, …; C20, C80, …) and one pentagon contact for each bond, and for every class (h, k), chiral classes included, a set of heptahedra does the same.",
     "Version 3, 4 Dec 2026 (10.5281/zenodo.24822634; studies 2026-12-04-star-law, 2026-12-03-heptahedra-goldberg, 2026-12-02-og-heptahedra at fixed commit a3e49fb8f): Proposition 10, the star law and the 1/9 law (in a honeycomb cut this way the corners cut at each vertex and at the centre of each face that is not a triangle form one solid star, the one-third copy of the tetrahedra round that point; heptahedra 8/9, stars 1/9; star surface one-third Vacuus fins (d), Voronoi vertices (e)), Lean module Stars (one-tetrahedron statements and the vertex star of the tetrahedral-octahedral honeycomb); Theorem 8 machine-checked in part (networks of the four builds at every depth, C20–C320 and C60–C960 by kernel-checked isomorphism, Goldberg–Coxeter operations cited); Figure 14 Ogdoecontahedron, Figure 16 stars; the pieces named by their solids; DICTO's route (#44, #8).",
-    "Version 4, 4 Dec 2026 (10.5281/zenodo.24830778; studies 2026-12-03-heptahedra-goldberg and 2026-12-04-star-law at fixed commit cb2dbdb34): Section 8 credits the vertex star of the tetrahedral-octahedral honeycomb to #92 (the straight star; Main theorem, Lemma 4), reference [32] (cross-check of 4 Dec, C3). No result changes."
+    "Version 4, 4 Dec 2026 (10.5281/zenodo.24830778; studies 2026-12-03-heptahedra-goldberg and 2026-12-04-star-law at fixed commit cb2dbdb34): Section 8 credits the vertex star of the tetrahedral-octahedral honeycomb to #92 (the straight star; Main theorem, Lemma 4), reference [32] (cross-check of 4 Dec, C3). No result changes.",
+    "Registered on Palomar as PALOMAR-2026-12-04-000069 v1 (heptahedra-carbon-cages-lean @ 8ea5c38); id pasted by DICTO 5 Dec 2026. Cite at the next version."
    ],
    "doi_v3": "24822634",
-   "doi_v4": "24830778"
+   "doi_v4": "24830778",
+   "palomar": {
+    "id": "PALOMAR-2026-12-04-000069",
+    "version": 1,
+    "registered": "2026-12-04",
+    "repository": "https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean",
+    "repository_commit": "8ea5c38",
+    "record": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000069-v1.json"
+   }
   },
   "127": {
    "title": "One Piece in Every Diamond Stacking: One Piece Builds Every Cubic and Hexagonal Stacking of Diamond, Hexagon to Hexagon, and Each Piece Can Tell Its Own Layer",
@@ -1167,8 +1187,17 @@
    "notes": [
     "Published 4 Dec 2026 (Version 1, 10.5281/zenodo.24816786; concept 10.5281/zenodo.24816785; folder papers/2026-12-02-hepta-diamond-stacking; study 2026-12-02-hepta-diamond-stacking at fixed commit d5accbc08, with Lean modules DictoStacking; studies 2026-12-02-hepta-axis-rule, 2026-12-03-three-piece-solid).",
     "Results: the regular (Conway-Torquato) heptahedron's tiling has three sets of free layer planes (Proposition 1); turning layers by 60 degrees about a diamond bond builds every stacking of diamond, any word in c and h, one- or two-sided, every bond a whole shared hexagon (Theorem 2); at h planes the cut triangles meet whole, at c planes a triangle lies on part of a pentagon (Proposition 3); every piece touches 10 pieces and its counts (distance 2; closed walks 3, 4) take six sets of values decided by the four nearest planes (Proposition 4); four new sequences (Section 6); three heptahedra of the triangular bipyramid make a convex 11-faced space-filler (Theorem 5).",
-    "Lean (Palomar entry of 42 theorems, three kernels accept; submitted to Palomar 4 Dec 2026, repo heptahedron-diamond-stackings-lean, commit 27c0abb608360f2457bdd2a5c6d46fe067a4a7c4): Proposition 1, Theorem 2 (a)-(c) one- and two-sided, Proposition 3 set statements (shares 1/7, 6/7 as shoelace areas in the library only), Proposition 4 (a)-(c). Not in Lean: Section 6 beyond Proposition 4, Theorem 5."
-   ]
+    "Lean (Palomar entry of 42 theorems, three kernels accept; submitted to Palomar 4 Dec 2026, repo heptahedron-diamond-stackings-lean, commit 27c0abb608360f2457bdd2a5c6d46fe067a4a7c4): Proposition 1, Theorem 2 (a)-(c) one- and two-sided, Proposition 3 set statements (shares 1/7, 6/7 as shoelace areas in the library only), Proposition 4 (a)-(c). Not in Lean: Section 6 beyond Proposition 4, Theorem 5.",
+    "Registered on Palomar as PALOMAR-2026-12-04-000047 v1 (heptahedron-diamond-stackings-lean @ 27c0abb); id pasted by DICTO 5 Dec 2026. Cite at the next version."
+   ],
+   "palomar": {
+    "id": "PALOMAR-2026-12-04-000047",
+    "version": 1,
+    "registered": "2026-12-04",
+    "repository": "https://github.com/DICTOR-Master/heptahedron-diamond-stackings-lean",
+    "repository_commit": "27c0abb",
+    "record": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000047-v1.json"
+   }
   }
  },
  "strands": [
