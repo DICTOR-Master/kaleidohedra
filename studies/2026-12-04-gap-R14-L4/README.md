@@ -128,3 +128,7 @@ at s in [0.6576, 0.6578]." DICTO to choose whether one of them gets a name as th
 ## Name (5 Dec): Penta-die
 DICTO named the first certified closing die "Penta-die": all 72 faces are pentagons (12 regular, on the dodecahedron's face directions;
 60 congruent irregular ones), 110 corners (80 of degree 3, 30 of degree 4); render RENDER-closing-die.png.
+- 5 Dec (DICTO: "can we break it down into a heptahedron?"): the Penta-die's mirror planes cut it into 120 congruent pieces (5 faces each:
+  2 triangles, 3 quadrilaterals). Two of them joined across the mirror through a three-fold axis I and a two-fold axis RT make a
+  HEPTAHEDRON (2 triangles, 4 quadrilaterals, 1 hexagon): the Penta-die = 60 congruent heptahedra, each a mirror pair of the smallest
+  pieces. Other unions: across D-I or D-RT: hexahedra; wedges round the 2-, 3-, 5-fold axes: 10, 9, 11 faces. (Double precision.)
