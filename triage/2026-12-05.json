@@ -30,9 +30,9 @@
    "certainty": "certified (Arb + Krawczyk)",
    "route": "A",
    "destination": "#35 next version (loose-step paragraph)",
-   "next": "name for the closing die (DICTO)",
+   "next": "DICTO names the die from RENDER-closing-die.png",
    "decision": "Name the first certified closing die (D12 + 60, s in [0.6576, 0.6578])?",
-   "status": "waiting on a name"
+   "status": "render in reading folder; waiting on the name"
   },
   {
    "id": "T93",
@@ -95,10 +95,10 @@
    "evidence": "studies/2026-12-05-hepta-reptile (370b15abd)",
    "certainty": "exact, scoped grids",
    "route": "B",
-   "destination": "Goldberg Revisited impossibilities (or #126 fence)",
+   "destination": "Goldberg Revisited impossibilities",
    "next": "choose home",
-   "decision": "Home for the rep-tile impossibility: Goldberg Revisited or #126?",
-   "status": "waiting on DICTO"
+   "decision": null,
+   "status": "routed (DICTO: Goldberg revisited)"
   },
   {
    "id": "G837",
@@ -216,10 +216,10 @@
    "evidence": "studies/2026-12-05-golden-angle-solids (5c8ea8606)",
    "certainty": "numerical",
    "route": "C",
-   "destination": "Scutoid-Frusta work (main priority)",
+   "destination": "the Scutoid-Frusta paper (title to settle)",
    "next": "check exactness at 12x12, 16x16",
-   "decision": "Home: a Scutoid-Frusta paper section, or held with the pineapple material?",
-   "status": "waiting on DICTO"
+   "decision": null,
+   "status": "routed (DICTO: scutoid frusta paper); render done"
   },
   {
    "id": "AIXIV",
