@@ -1044,6 +1044,8 @@
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     #poly-build-name[hidden] { display: none; }
     #poly-build-name.open { white-space: normal; max-height: 50vh; overflow-y: auto; }
+    #poly-build-name.mini { max-width: var(--touch-compact); min-width: var(--touch-compact); padding: 0; font-size: 0; overflow: hidden; }
+    #poly-build-name.mini::before { content: '\22EF'; font-size: 18px; line-height: var(--touch-compact); }
     /* A world's name on the stage (world-chains.js stageLabel; the Heptahedron Slider, DICTO 2026-12-04): which solid the model
        belongs to, in that solid's colour, where the running build name sits (under the world's title), clear of the tools column;
        read-only, so taps pass through to the scene. Big enough to read on a phone; a dark backing keeps it readable over the model. */

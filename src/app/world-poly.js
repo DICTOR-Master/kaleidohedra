@@ -1361,7 +1361,13 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   nameEl.id = 'poly-build-name';
   nameEl.hidden = true;
   document.body.appendChild(nameEl);
-  nameEl.addEventListener('click', () => nameEl.classList.toggle('open'));
+  // DICTO 2026-12-06 ("the description is blocking piece placement and view, so needs to be able to hide too"): a tap cycles
+  // short -> open (full text) -> hidden to a small dot -> short; the hidden state stays while the build grows.
+  nameEl.addEventListener('click', () => {
+    if (nameEl.classList.contains('mini')) nameEl.classList.remove('mini');
+    else if (nameEl.classList.contains('open')) { nameEl.classList.remove('open'); nameEl.classList.add('mini'); }
+    else nameEl.classList.add('open');
+  });
   function renderName() {
     const name = active && nodes.length > 1 ? describeAssembly(nodes, connections) : '';
     nameEl.hidden = !name;
