@@ -224,3 +224,10 @@ any lattice; for hcp this gives two kinds of bipyramid, over the TRD's rhombi an
 filling space is the new point, not the bipyramid itself. This standard construction must be credited (source to be found before any paper).
 Status: candidate new space-filler, "not found in the sources checked"; open leads: Goldberg's 8-XXXVII/8-XXXVIII; a source for the
 Voronoi-Delaunay bipyramid construction.
+- Lead closed (5 Dec): Goldberg's 8-XXXVII and 8-XXXVIII. The published octahedra paper (Geom. Dedicata 10 (1981) 323-335, "the number of
+  types is found to be at least 49"; "of the 257 possible types of octahedra, only 26 types have been found") ends at 8-XXXVI. The decahedra
+  paper (Structural Topology 7 (1982) 39-44, read from the page images, p. 41) was written while the octahedra paper was "to appear" and adds
+  8-XXXIX, F235, formula 143-36, "to supplement" it; the same formula as 8-VII-1 (15 edges), so not (a), which has 12 edges and all six
+  corners of degree four. No held Goldberg paper (1972-1982, eleven papers) and no web source (5 Dec searches: "8-XXXVII" OR "8-XXXVIII";
+  Goldberg's paper list) prints 8-XXXVII or 8-XXXVIII: they appear to be numbers reserved in his manuscript list and never published.
+  So (a) remains not found in the sources checked.
