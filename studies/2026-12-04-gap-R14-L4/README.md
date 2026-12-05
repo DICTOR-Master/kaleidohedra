@@ -140,10 +140,10 @@ DICTO named the first certified closing die "Penta-die": all 72 faces are pentag
   backbone of 12 pentagons on the five-fold axes, the same Michael Goldberg. Not yet checked: G. W. Hart's extended operators and other
   catalogues. Wording for #35: "an all-pentagon icosahedral die; its 12 regular pentagons sit as in Goldberg's polyhedra (1937), but its other
   60 faces are pentagons, with 30 corners where four faces meet; its type is not among the standard Conway operations on the dodecahedron".
-- 5 Dec, Hart check: the Penta-die's counts match G. W. Hart's extended Conway operator QUINTO on the dodecahedron: qD has (V, E, F) =
+- 5 Dec, Hart check: the Penta-die's counts match the QUINTO operator of extended Conway notation (who introduced it is NOT yet confirmed; earlier wording 'Hart's quinto' corrected the same evening) on the dodecahedron: qD has (V, E, F) =
   (V + 3E, 6E, F + 2E) = (110, 180, 72), faces 12 + 60 pentagons, corners 20 + 60 of degree 3 and 30 (the edge midpoints) of degree 4 —
   exactly the Penta-die's (80 of degree 3, 30 of degree 4 on the two-fold axes). So its shape type is most likely the quinto dodecahedron
-  (credit: Hart's operator; formulas as given on the Wikipedia semioperator pages, mirror, to be checked against Hart's own page or Antiprism's
+  (credit: the quinto operator's originator, to be found; formulas as given on the Wikipedia semioperator pages, mirror, to be checked against Hart's own page or Antiprism's
   conway program). Still to do: a full corner-face isomorphism check (counts and degrees match; the incidence pattern itself not yet compared).
   So the Penta-die = a fair (equal-solid-angle) realisation of the quinto dodecahedron; the earlier "not among standard operations" line holds
   only for the basic operators, not for Hart's extended set.
