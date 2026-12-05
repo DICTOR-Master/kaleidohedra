@@ -1,0 +1,247 @@
+16-cell, cell-first, spaces through A, A_1/4 D', A_1/2 D', A_3/4 D', D' (Definition 1, p. 5)
+  ok   16-cell cell-first has only two vertex layers (Z and the opposite cell), so her quarter-point spaces lie between layers
+  t=0: the cell itself (regular tetrahedron)
+  t=1/4: layer 0  V 12 E 24 F 14  [8 equilateral triangle, 6 rectangle]
+      edge^2/e^2 {1/16:12, 9/16:12}
+      dist^2/R^2 1/16  cut-edge ratios {3/4:12}
+  t=1/2: layer 0  V 12 E 24 F 14  [8 equilateral triangle, 6 square]
+      edge^2/e^2 {1/4:24}
+      dist^2/R^2 0  cut-edge ratios {1/2:12}
+  t=3/4: layer 0  V 12 E 24 F 14  [8 equilateral triangle, 6 rectangle]
+      edge^2/e^2 {1/16:12, 9/16:12}
+      dist^2/R^2 1/16  cut-edge ratios {1/4:12}
+  t=1: the cell itself (regular tetrahedron)
+  ok   A_1/4 D' (fig. 2/3): 4 triangles side 3/4, 4 triangles side 1/4, 6 rectangles 1/4 x 3/4 (p. 6)
+  ok   A_1/4 D': the four triangles on Z's faces (ABCD', BCDA', CDAB', DABC') all have side 3/4; her p. 6 prints '1/4' for BCDA', CDAB', DABC' after giving 3/4 for ABCD' ('Similarly'): a misprint for 3/4
+  ok   A_1/2 D' (fig. 4): cuboctahedron of edge 1/2 (her fig. 4; her text names only the figure)
+  ok   A_3/4 D' (fig. 5): same as A_1/4 D' turned over
+24-cell, cell-first
+  vertex-layer heights: [6, 0, -6]  sizes: [6, 12, 6]
+  ok   24-cell cell-first layers 6, 12, 6
+  S (Z): the cell itself (regular octahedron)
+  S1 midpoint of A(AC): layer 0  V 24 E 36 F 14  [8 6-gon (equal sides), 6 square]
+      edge^2/e^2 {1/4:36}
+      dist^2/R^2 1/8  cut-edge ratios {1/2:24}
+  S2 through (AC): layer 12  V 12 E 24 F 14  [8 equilateral triangle, 6 square]
+      edge^2/e^2 {1:24}
+      dist^2/R^2 0  cut-edge ratios {}
+  S3 midpoint of (AC)A': layer 0  V 24 E 36 F 14  [8 6-gon (equal sides), 6 square]
+      edge^2/e^2 {1/4:36}
+      dist^2/R^2 1/8  cut-edge ratios {1/2:24}
+  S4 (opposite cell): the cell itself (regular octahedron)
+  ok   S1 (fig. 7): 8 regular hexagons and 6 squares, side half the edge (p. 7)
+  ok   S1 lies at distance^2 1/8 R^2 from the centre
+  ok   S2 (fig. 8): 8 triangles and 6 squares, sides equal to the edge; it is the central section (p. 8)
+  ok   S3: 'like the section by S1' (p. 8)
+600-cell, cell-first
+  vertex-layer sizes from Z: [4, 4, 6, 12, 12, 12, 4, 12, 4, 12, 12, 12, 6, 4, 4]
+  ok   layer sizes 4,4,6,12,12,12,4,12 then mirrored (her §§10-16 vertex lists, pp. 9-14; 'repeated in reverse order', p. 14)
+  Z: the cell itself
+  §10 diag I: layer 4  V 28 E 78 F 52  [4 equilateral triangle, 48 isosceles triangle]
+      edge^2/e^2 {7/2 - 3/2√5:18, 7 - 3√5:24, 3 - 1√5:36}
+      dist^2/R^2 5/8  cut-edge ratios {3/2 - 1/2√5:12, -1/2 + 1/2√5:12}
+  §11 diag II: layer 6  V 42 E 120 F 80  [8 equilateral triangle, 48 isosceles triangle, 24 scalene triangle]
+      edge^2/e^2 {7/8 - 3/8√5:12, 21/8 - 9/8√5:24, 7 - 3√5:12, 3/2 - 1/2√5:12, 3 - 1√5:48, 9/8 - 1/8√5:12}
+      dist^2/R^2 1/2  cut-edge ratios {3/2 - 1/2√5:12, -1/2 + 1/2√5:12, 1/4 + 1/4√5:12}
+  §12 diag III: layer 12  V 48 E 138 F 92  [8 equilateral triangle, 36 isosceles triangle, 48 scalene triangle]
+      edge^2/e^2 {3/10 - 1/10√5:6, 14/5 - 6/5√5:24, 1/4:12, 2 - 3/4√5:12, 3/4:24, 3 - 1√5:24, 4/5:24, 1:12}
+      dist^2/R^2 3/16 + 1/16√5  cut-edge ratios {1/2:12, -1/2 + 1/2√5:12, 1/2 + 1/10√5:12}
+  §13 diag IV: layer 12  V 72 E 198 F 128  [8 equilateral triangle, 12 isosceles trapezium, 60 isosceles triangle, 48 scalene triangle]
+      edge^2/e^2 {14/5 - 6/5√5:24, 7/2 - 3/2√5:12, 3 - 5/4√5:12, 1/4:12, 7 - 3√5:24, 2 - 3/4√5:24, 3/10 + 1/10√5:6, 3 - 1√5:48, 4/5:24, 1:12}
+      dist^2/R^2 1/8  cut-edge ratios {1/2 - 1/10√5:12, 3/2 - 1/2√5:24, 1/2:12, -1/2 + 1/2√5:12}
+  §14 diag V: layer 12  V 84 E 234 F 152  [8 equilateral triangle, 12 isosceles trapezium, 60 isosceles triangle, 72 scalene triangle]
+      edge^2/e^2 {7/8 - 3/8√5:12, 54/5 - 24/5√5:12, 18 - 8√5:24, 14/5 - 6/5√5:24, 7 - 3√5:24, 3/2 - 1/2√5:12, 3/10 + 1/10√5:12, 11/8 - 3/8√5:12, 3 - 1√5:48, 12 - 5√5:24, 9/8 - 1/8√5:24, 1:6}
+      dist^2/R^2 3/16 - 1/16√5  cut-edge ratios {3/4 - 1/4√5:12, 3/2 - 1/2√5:12, -1/2 + 1/2√5:24, 1/2 + 1/10√5:12, 3 - 1√5:12}
+  §15 diag VI: layer 4  V 124 E 324 F 202  [4 equilateral triangle, 12 isosceles trapezium, 60 isosceles triangle, 24 quadrilateral, 6 rectangle, 96 scalene triangle]
+      edge^2/e^2 {159/8 - 71/8√5:24, 7/8 - 3/8√5:12, 21/8 - 9/8√5:24, 18 - 8√5:48, 7/2 - 3/2√5:12, 21/5 - 9/5√5:12, 7 - 3√5:72, 6/5 - 2/5√5:36, 11/8 - 3/8√5:24, 3/8 + 1/8√5:12, 3 - 1√5:24, 12 - 5√5:12, 21 - 9√5:12}
+      dist^2/R^2 7/16 - 3/16√5  cut-edge ratios {-2 + 1√5:12, 3/2 - 1/2√5:24, 1 - 1/5√5:12, -1/2 + 1/2√5:36, 1/4 + 1/4√5:24, -5/2 + 3/2√5:12}
+  §16 diag VII (central): layer 12  V 84 E 240 F 158  [8 equilateral triangle, 48 isosceles triangle, 96 scalene triangle, 6 square]
+      edge^2/e^2 {3/10 - 1/10√5:24, 3 - 5/4√5:48, 1/4:24, 9/5 - 3/5√5:24, 3/4:24, 3 - 1√5:48, 4/5:48}
+      dist^2/R^2 0  cut-edge ratios {1/2 - 1/10√5:12, 3/2 - 1/2√5:12, 1/2:24, -1/2 + 1/2√5:12, 1/2 + 1/10√5:12}
+  ok   §10 diag I equals #63 atlas600.json cell-first cut 1
+  ok   §11 diag II equals #63 atlas600.json cell-first cut 2
+  ok   §12 diag III equals #63 atlas600.json cell-first cut 3
+  ok   §13 diag IV equals #63 atlas600.json cell-first cut 4
+  ok   §14 diag V equals #63 atlas600.json cell-first cut 5
+  ok   §15 diag VI equals #63 atlas600.json cell-first cut 6
+  ok   §16 diag VII (central) equals #63 atlas600.json cell-first cut 7
+  ok   §10: exactly 4 equilateral triangles (pqr) (p. 10)
+  ok   the symmetry group of Z inside the 600-cell has order 24
+  orbits under the order-24 group: 45 [1, 1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 6, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24]
+  orbits under the order-48 group (with central inversion): 23 [2, 6, 8, 8, 8, 8, 8, 24, 24, 24, 24, 24, 24, 24, 24, 24, 48, 48, 48, 48, 48, 48, 48]
+  ok   the 45 orbits of cells under Z's group are exactly the 45 layer-span classes
+  ok   cells with a 3-fold axis along d (orbits of size 1 and 4): 42 = her L + L' (21 each)
+  ok   the only orbit of 6 cells is (5,5,9,9): her Z = 6
+  section 1 (§10 diag I): faces by span class:
+      (0, 0, 1, 2) isosceles triangle: 12
+      (0, 1, 2, 3) isosceles triangle: 24
+      (0, 2, 3, 3) isosceles triangle: 12
+      (0, 3, 3, 3) equilateral triangle: 4
+  section 2 (§11 diag II): faces by span class:
+      (0, 1, 2, 3) isosceles triangle: 24
+      (0, 2, 3, 3) isosceles triangle: 12
+      (0, 3, 3, 3) equilateral triangle: 4
+      (1, 2, 3, 4) scalene triangle: 24
+      (1, 3, 4, 4) isosceles triangle: 12
+      (1, 4, 4, 4) equilateral triangle: 4
+  section 3 (§12 diag III): faces by span class:
+      (1, 2, 3, 4) scalene triangle: 24
+      (1, 3, 4, 4) isosceles triangle: 12
+      (1, 4, 4, 4) equilateral triangle: 4
+      (2, 3, 3, 5) isosceles triangle: 12
+      (2, 3, 4, 5) scalene triangle: 24
+      (2, 4, 5, 5) isosceles triangle: 12
+      face in the cutting space, shared by (0, 3, 3, 3) and (3, 3, 3, 6): 4
+  section 4 (§13 diag IV): faces by span class:
+      (2, 3, 3, 5) isosceles triangle: 12
+      (2, 3, 4, 5) scalene triangle: 24
+      (2, 4, 5, 5) isosceles triangle: 12
+      (3, 3, 3, 6) equilateral triangle: 4
+      (3, 3, 5, 6) isosceles trapezium: 12
+      (3, 4, 4, 7) isosceles triangle: 12
+      (3, 4, 5, 7) isosceles triangle: 24
+      (3, 5, 6, 7) scalene triangle: 24
+      face in the cutting space, shared by (1, 4, 4, 4) and (4, 4, 4, 8): 4
+  section 5 (§14 diag V): faces by span class:
+      (3, 3, 3, 6) equilateral triangle: 4
+      (3, 3, 5, 6) isosceles triangle: 12
+      (3, 4, 4, 7) isosceles triangle: 12
+      (3, 4, 5, 7) isosceles triangle: 24
+      (3, 5, 6, 7) scalene triangle: 24
+      (4, 4, 4, 8) equilateral triangle: 4
+      (4, 4, 7, 8) isosceles trapezium: 12
+      (4, 5, 5, 9) isosceles triangle: 12
+      (4, 5, 7, 9) scalene triangle: 24
+      (4, 7, 8, 9) scalene triangle: 24
+  section 6 (§15 diag VI): faces by span class:
+      (3, 4, 4, 7) isosceles triangle: 12
+      (3, 4, 5, 7) isosceles triangle: 24
+      (3, 5, 6, 7) scalene triangle: 24
+      (4, 4, 4, 8) equilateral triangle: 4
+      (4, 4, 7, 8) isosceles trapezium: 12
+      (4, 5, 5, 9) isosceles triangle: 12
+      (4, 5, 7, 9) quadrilateral: 24
+      (4, 7, 8, 9) scalene triangle: 24
+      (5, 5, 9, 9) rectangle: 6
+      (5, 6, 7, 10) scalene triangle: 24
+      (5, 7, 9, 10) scalene triangle: 24
+      (5, 9, 9, 10) isosceles triangle: 12
+  section 7 (§16 diag VII (central)): faces by span class:
+      (4, 4, 4, 8) equilateral triangle: 4
+      (4, 4, 7, 8) isosceles triangle: 12
+      (4, 5, 5, 9) isosceles triangle: 12
+      (4, 5, 7, 9) scalene triangle: 24
+      (4, 7, 8, 9) scalene triangle: 24
+      (5, 5, 9, 9) square: 6
+      (5, 6, 7, 10) scalene triangle: 24
+      (5, 7, 9, 10) scalene triangle: 24
+      (5, 9, 9, 10) isosceles triangle: 12
+      (6, 7, 10, 10) isosceles triangle: 12
+      (6, 10, 10, 10) equilateral triangle: 4
+  ok   §17 total: 42+120+144+96+48+48+96+6 = 600
+  colour options per span class after the letters of diagrams I-VII:
+      (0, 0, 1, 2) / (12, 13, 14, 14) (12 each): ["L'", 'M', "M'", 'N']
+      (0, 1, 2, 3) / (11, 12, 13, 14) (24 each): ["M'", 'N']
+      (0, 2, 3, 3) / (11, 11, 12, 14) (12 each): ["L'", "M'", 'N']
+      (0, 3, 3, 3) / (11, 11, 11, 14) (4 each): ["L'", "M'", 'N']
+      (1, 2, 3, 4) / (10, 11, 12, 13) (24 each): ['X', 'Y', "M'", 'N']
+      (1, 3, 4, 4) / (10, 10, 11, 13) (12 each): ['X', 'Y', 'L', "L'", "M'", 'N']
+      (1, 4, 4, 4) / (10, 10, 10, 13) (4 each): ['X', 'Y', 'L', "L'", "M'", 'N']
+      (2, 3, 3, 5) / (9, 11, 11, 12) (12 each): ['X', 'Y', 'L', "L'", 'M', "M'", 'N']
+      (2, 3, 4, 5) / (9, 10, 11, 12) (24 each): ['X', 'Y', 'M', "M'", 'N']
+      (2, 4, 5, 5) / (9, 9, 10, 12) (12 each): ['X', 'Y', 'L', "L'", 'M', "M'", 'N']
+      (3, 3, 3, 6) / (8, 11, 11, 11) (4 each): ['X', 'Y', 'L', "L'", 'M', 'N', 'P', 'S']
+      (3, 3, 5, 6) / (8, 9, 11, 11) (12 each): ['X', 'Y', 'L', "L'", 'M', 'N', 'P', 'S']
+      (3, 4, 4, 7) / (7, 10, 10, 11) (12 each): ['X', 'Y', 'L', 'M', 'N', 'P']
+      (3, 4, 5, 7) / (7, 9, 10, 11) (24 each): ['X', 'Y', 'M', 'N', 'P']
+      (3, 5, 6, 7) / (7, 8, 9, 11) (24 each): ['X', 'Y', 'M', 'N', 'P']
+      (4, 4, 4, 8) / (6, 10, 10, 10) (4 each): ['L', 'M', 'N', 'R', 'T']
+      (4, 4, 7, 8) / (6, 7, 10, 10) (12 each): ['L', 'M', 'N', 'R', 'T']
+      (4, 5, 5, 9) / (5, 9, 9, 10) (12 each): ['M', 'N', 'R']
+      (4, 5, 7, 9) / (5, 7, 9, 10) (24 each): ['M', 'N', 'R']
+      (4, 7, 8, 9) / (5, 6, 7, 10) (24 each): ['M', 'N', 'R']
+      (5, 5, 9, 9) / (5, 5, 9, 9) (6 each): ['Z']
+      (0, 0, 0, 0) / (14, 14, 14, 14) (1 each): ['X', 'Y', 'L', "L'", 'M', "M'", 'N', "N'", 'P', "P'", 'R', "R'", 'S', "S'", 'T', "T'"]
+      (0, 0, 0, 1) / (13, 14, 14, 14) (4 each): ['X', 'Y', 'L', "L'", 'M', "M'", 'N', "N'", 'P', "P'", 'R', "R'", 'S', "S'", 'T', "T'"]
+  colourings of the 45 span classes agreeing with her letters (diagrams I-VII) and §17 totals: 32
+    0000=L 0001=L 0012=M 0123=N 0233=M' 0333=L' 1234=Y 1344=X 1444=L 2335=M 2345=N 2455=M' 3336=L' 3356=S 3447=X 3457=Y 3567=P 4448=L 4478=T 4559=M 4579=N 4789=R 5599=Z 567a=R' 579a=N' 599a=M' 67aa=T' 6aaa=L' 789b=P' 79ab=Y 7aab=X 89bb=S' 8bbb=L 99ac=M 9abc=N' 9bbc=M' aaad=L' aabd=X abcd=Y bbbe=L bbce=M bcde=N' cdee=M' deee=L' eeee=L'
+    0000=L 0001=L' 0012=M 0123=N 0233=M' 0333=L' 1234=Y 1344=X 1444=L 2335=M 2345=N 2455=M' 3336=L' 3356=S 3447=X 3457=Y 3567=P 4448=L 4478=T 4559=M 4579=N 4789=R 5599=Z 567a=R' 579a=N' 599a=M' 67aa=T' 6aaa=L' 789b=P' 79ab=Y 7aab=X 89bb=S' 8bbb=L 99ac=M 9abc=N' 9bbc=M' aaad=L' aabd=X abcd=Y bbbe=L bbce=M bcde=N' cdee=M' deee=L eeee=L'
+    0000=L' 0001=L 0012=M 0123=N 0233=M' 0333=L' 1234=Y 1344=X 1444=L 2335=M 2345=N 2455=M' 3336=L' 3356=S 3447=X 3457=Y 3567=P 4448=L 4478=T 4559=M 4579=N 4789=R 5599=Z 567a=R' 579a=N' 599a=M' 67aa=T' 6aaa=L' 789b=P' 79ab=Y 7aab=X 89bb=S' 8bbb=L 99ac=M 9abc=N' 9bbc=M' aaad=L' aabd=X abcd=Y bbbe=L bbce=M bcde=N' cdee=M' deee=L' eeee=L
+    0000=L' 0001=L' 0012=M 0123=N 0233=M' 0333=L' 1234=Y 1344=X 1444=L 2335=M 2345=N 2455=M' 3336=L' 3356=S 3447=X 3457=Y 3567=P 4448=L 4478=T 4559=M 4579=N 4789=R 5599=Z 567a=R' 579a=N' 599a=M' 67aa=T' 6aaa=L' 789b=P' 79ab=Y 7aab=X 89bb=S' 8bbb=L 99ac=M 9abc=N' 9bbc=M' aaad=L' aabd=X abcd=Y bbbe=L bbce=M bcde=N' cdee=M' deee=L eeee=L
+    0000=L 0001=L 0012=M 0123=N 0233=M' 0333=L' 1234=Y 1344=X 1444=L 2335=M 2345=N 2455=M' 3336=L' 3356=S 3447=X 3457=Y 3567=P 4448=L 4478=T 4559=M 4579=R 4789=N 5599=Z 567a=N' 579a=R' 599a=M' 67aa=T' 6aaa=L' 789b=P' 79ab=Y 7aab=X 89bb=S' 8bbb=L 99ac=M 9abc=N' 9bbc=M' aaad=L' aabd=X abcd=Y bbbe=L bbce=M bcde=N' cdee=M' deee=L' eeee=L'
+    0000=L 0001=L' 0012=M 0123=N 0233=M' 0333=L' 1234=Y 1344=X 1444=L 2335=M 2345=N 2455=M' 3336=L' 3356=S 3447=X 3457=Y 3567=P 4448=L 4478=T 4559=M 4579=R 4789=N 5599=Z 567a=N' 579a=R' 599a=M' 67aa=T' 6aaa=L' 789b=P' 79ab=Y 7aab=X 89bb=S' 8bbb=L 99ac=M 9abc=N' 9bbc=M' aaad=L' aabd=X abcd=Y bbbe=L bbce=M bcde=N' cdee=M' deee=L eeee=L'
+  span classes with the same colour in every agreeing colouring: 29 of 45; open: [(0, 0, 0, 0), (0, 0, 0, 1), (2, 3, 3, 5), (2, 4, 5, 5), (3, 4, 5, 7), (3, 5, 6, 7), (4, 5, 7, 9), (4, 7, 8, 9), (5, 6, 7, 10), (5, 7, 9, 10), (7, 8, 9, 11), (7, 9, 10, 11), (9, 9, 10, 12), (9, 11, 11, 12), (13, 14, 14, 14), (14, 14, 14, 14)]
+  ok   §17: some colouring of the 600 cells by span class agrees with her letters on diagrams I-VII and with every total of her table
+      open: (0, 0, 0, 0) -> ['L', "L'"]
+      open: (0, 0, 0, 1) -> ['L', "L'"]
+      open: (2, 3, 3, 5) -> ['M', "M'"]
+      open: (2, 4, 5, 5) -> ['M', "M'"]
+      open: (3, 4, 5, 7) -> ['P', 'Y']
+      open: (3, 5, 6, 7) -> ['P', 'Y']
+      open: (4, 5, 7, 9) -> ['N', 'R']
+      open: (4, 7, 8, 9) -> ['N', 'R']
+  ok   §17: 32 agreeing colourings; 29 of the 45 classes forced; open: the unseen classes (0,0,0,0), (0,0,0,1) (L or L'), and three swaps of equal-size classes seen in the same diagrams: M/M' on (2,3,3,5)/(2,4,5,5), P/Y on (3,4,5,7)/(3,5,6,7), N/R on (4,5,7,9)/(4,7,8,9)
+  ok   in every agreeing colouring L and L' are exactly the 3-fold-axis cells, and Z the six (5,5,9,9) cells
+      her a: [3/2 - 1/2√5, 3/2 - 1/2√5, 3/2 - 1/2√5]
+      her c: [3/4 - 1/4√5, 3/4 - 1/4√5, 3/4 - 1/4√5]
+      her f: [1/2 - 1/10√5, 1/2 - 1/10√5, 1/2 - 1/10√5]
+      her h: [-2 + 1√5, -2 + 1√5]
+      her m: [7/2 - 3/2√5]
+      her n: [1/5√5]
+      her 1/2: [1/2, 1/2]
+  ok   each named ratio has one exact value wherever she uses it
+  ok   her points A'_1/2(A'_B) etc. are exact midpoints
+  ok   a = (3-√5)/2 = φ^-2, c = (3-√5)/4 = φ^-2/2, f = (5-√5)/10 = 1/(φ√5), h = √5-2 = φ^-3, m = (7-3√5)/2 = φ^-4, n = √5/5 = 1/√5 (each from her named endpoints)
+  ok   diagram I: 4 vertices + points by ratio {'a': 24} = 28 section vertices
+  ok   diagram II: 6 vertices + points by ratio {'a': 24, 'c': 12} = 42 section vertices
+  ok   diagram III: 12 vertices + points by ratio {'f': 12, 'a': 12, '1/2': 12} = 48 section vertices
+  ok   diagram IV: 12 vertices + points by ratio {'1/2': 12, 'a': 36, 'f': 12} = 72 section vertices
+  ok   diagram V: 12 vertices + points by ratio {'c': 12, 'a': 36, 'h': 12, 'f': 12} = 84 section vertices
+  ok   diagram VI: 4 vertices + points by ratio {'a': 60, 'm': 12, 'h': 12, 'c': 24, 'n': 12} = 124 section vertices
+  ok   diagram VII: 12 vertices + points by ratio {'f': 24, 'a': 24, '1/2': 24} = 84 section vertices
+120-cell, cell-first (dual of the 600-cell above)
+  vertex-layer sizes from Z: [20, 20, 30, 60, 60, 60, 20, 60, 20, 60, 60, 60, 30, 20, 20]  number of layers: 15
+  layer 0: the cell Z itself (regular dodecahedron, edge 1)
+  layer 1: layer 20  V 20 E 30 F 12  [12 5-gon (equal sides)]
+      edge^2/e^2 {3/2 + 1/2√5:30}
+      dist^2/R^2 5/8  cut-edge ratios {}
+      12 x 5-gon, sides^2/e^2 [3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5]
+  ok   120-cell layer 1 equals #65 atlas120.json cell-first cut
+  layer 2: layer 30  V 30 E 60 F 32  [12 5-gon (equal sides), 20 equilateral triangle]
+      edge^2/e^2 {3/2 + 1/2√5:60}
+      dist^2/R^2 1/2  cut-edge ratios {}
+      20 x 3-gon, sides^2/e^2 [3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5]
+      12 x 5-gon, sides^2/e^2 [3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5]
+  ok   120-cell layer 2 equals #65 atlas120.json cell-first cut
+  layer 3: layer 60  V 60 E 90 F 32  [12 5-gon (equal sides), 20 6-gon]
+      edge^2/e^2 {1:60, 3/2 + 1/2√5:30}
+      dist^2/R^2 3/16 + 1/16√5  cut-edge ratios {}
+      12 x 5-gon, sides^2/e^2 [1, 1, 1, 1, 1]
+      20 x 6-gon, sides^2/e^2 [1, 1, 1, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5]
+  ok   120-cell layer 3 equals #65 atlas120.json cell-first cut
+  layer 4: layer 60  V 60 E 90 F 32  [12 5-gon (equal sides), 20 6-gon]
+      edge^2/e^2 {1:30, 3/2 + 1/2√5:60}
+      dist^2/R^2 1/8  cut-edge ratios {}
+      12 x 5-gon, sides^2/e^2 [3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5]
+      20 x 6-gon, sides^2/e^2 [1, 1, 1, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5]
+  ok   120-cell layer 4 equals #65 atlas120.json cell-first cut
+  layer 5: layer 60  V 60 E 120 F 62  [12 5-gon (equal sides), 20 equilateral triangle, 30 square]
+      edge^2/e^2 {3/2 + 1/2√5:120}
+      dist^2/R^2 3/16 - 1/16√5  cut-edge ratios {}
+      20 x 3-gon, sides^2/e^2 [3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5]
+      30 x 4-gon, sides^2/e^2 [3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5]
+      12 x 5-gon, sides^2/e^2 [3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5, 3/2 + 1/2√5]
+  ok   120-cell layer 5 equals #65 atlas120.json cell-first cut
+  layer 6: layer 20  V 80 E 120 F 42  [12 5-gon (equal sides), 30 6-gon]
+      edge^2/e^2 {5/2 - 1/2√5:60, 15/2 - 5/2√5:60}
+      dist^2/R^2 7/16 - 3/16√5  cut-edge ratios {-1/2 + 1/2√5:60}
+      12 x 5-gon, sides^2/e^2 [15/2 - 5/2√5, 15/2 - 5/2√5, 15/2 - 5/2√5, 15/2 - 5/2√5, 15/2 - 5/2√5]
+      30 x 6-gon, sides^2/e^2 [5/2 - 1/2√5, 5/2 - 1/2√5, 5/2 - 1/2√5, 5/2 - 1/2√5, 15/2 - 5/2√5, 15/2 - 5/2√5]
+  ok   120-cell layer 6 equals #65 atlas120.json cell-first cut
+  layer 7: layer 60  V 80 E 120 F 42  [12 5-gon (equal sides), 30 6-gon]
+      edge^2/e^2 {1:60, 5/4 + 1/2√5:60}
+      dist^2/R^2 0  cut-edge ratios {1/2:20}
+      12 x 5-gon, sides^2/e^2 [1, 1, 1, 1, 1]
+      30 x 6-gon, sides^2/e^2 [1, 1, 5/4 + 1/2√5, 5/4 + 1/2√5, 5/4 + 1/2√5, 5/4 + 1/2√5]
+  ok   120-cell layer 7 equals #65 atlas120.json cell-first cut
+FINAL ok

@@ -308,3 +308,99 @@ that 38 is also an upper bound for Dirichlet stereohedra was NOT found in the pa
 Koch "lacked the necessary computing power to fully investigate the space group IT(214) = I4_1 32" and passed it to Engel, who found the 38.
 Searched the full text for pentagonal pyramids, trapezoids, bipyramids, octahedral space-fillers and Goldberg: none (the thesis is about
 Dirichlet-Voronoi cells of space groups), so it does not bear on the pentagonal pyramid or on the octahedron (a) of the trapezoid-pyramid study.
+
+## Boole Stott 1900 against #63/#65 (exact check)
+
+Gap 1 of §2.4. **Purpose:** check what A. Boole Stott's 1900 paper itself states (Verh. Kon. Akad. Wet. Amsterdam, 1e Sectie, 7
+no. 3; library `history/BooleStott-1900-...pdf`, read from page images; page numbers are the journal's) against exact sections, and
+against the cell-first atlases of #63 (`studies/2026-10-27-white-queen-600/data/atlas600.json`) and #65
+(`studies/2026-10-27-white-queen-polar/data/atlas120.json`). Pass condition: every item has a verdict. Script
+`scripts/boolestott_exact.py` (exact in ℚ(√5) with Fractions; 16-, 24-, 600-cell built from coordinates, the 120-cell as the dual
+of the 600-cell; 44 checks; prints `FINAL ok`, output `scripts/boolestott_exact.out.txt`; 7 s on the compute host).
+Credits: the sections, drawings, vertex lists, ratios and colour table are Boole Stott's; she credits C. H. Hinton for the method
+of turning the cells about the faces of the first cell into its space (8-cell), and "some valuable suggestions from Mr. H. W.
+Curjel" for the 600-cell (footnote, p. 5); P. H. Schoute encouraged the publication and supplied analytic treatments elsewhere.
+
+**Conventions.** Z is her first cell; layers are numbered from Z (layer 0) by the height of the vertices above the centre along
+the line through Z's centre. "e" is the edge of the polytope; distances from the centre are given as (distance/circumradius)².
+Her Definition 1 (p. 5): X_r Y is the point at r times XY from X. Her letters on the faces "denote colours" (p. 14).
+New page images in `figures/`: `boolestott1900-p6-16cell-quarter-section.png`, `boolestott1900-p14-s17-colour-table.png`,
+`boolestott1900-p15-diagram-I-II-vertex-list.png`, `boolestott1900-p21-central-section-bisected-lines.png`,
+`boolestott1900-plIII-600cell-diagrams-I-IV.png`, `boolestott1900-plV-diagram-XIV.png` (with the earlier plate IV and V images).
+
+### 600-cell (§§9–17, pp. 8–21, diagrams I–VII on plates III–IV)
+
+Exact sections at the vertex layers (layer k = her section §(9+k), diagram k in Roman):
+
+| layer | her § / diagram | her vertices in the space | exact section: V, faces | squared edge lengths (/e²) | (dist/R)² |
+|---|---|---|---|---|---|
+| 0 | §9, Z = ABCD | A, B, C, D | the cell (regular tetrahedron) | 1 | (7+3√5)/16 |
+| 1 | §10, I | A′, B′, C′, D′ (4) | V 28; 4 equilateral + 48 isosceles triangles | 3 values | 5/8 |
+| 2 | §11, II | (AB) … (CD) (6) | V 42; 8 equilateral, 48 isosceles, 24 scalene | 6 values | 1/2 |
+| 3 | §12, III | (A_B) … (D_C) (12) | V 48; 8 equilateral, 36 isosceles, 48 scalene | 8 values | (3+√5)/16 |
+| 4 | §13, IV | (A′_B) … (12) | V 72; 116 triangles, 12 isosceles trapezia | 10 values | 1/8 |
+| 5 | §14, V | (A²B) … (12) | V 84; 140 triangles, 12 isosceles trapezia | 12 values | (3−√5)/16 |
+| 6 | §15, VI | A₁, B₁, C₁, D₁ (4) | V 124; 160 triangles, 6 rectangles, 12 isosceles trapezia, 24 other quadrilaterals | 13 values | (7−3√5)/16 |
+| 7 | §16, VII (central) | (Aβ) … (Dγ) (12) | V 84; 152 triangles, 6 squares | 7 values | 0 |
+
+(V, E, F and faces by number of sides equal #63's atlas600.json cell-first corner cuts in every row; the 48-vertex section of
+layer 3, which #63 names Humpty Dumpty, is her §12 / diagram III.)
+
+| # | Item | What she states (page) | Exact data | Verdict |
+|---|---|---|---|---|
+| 1 | Order and number of sections | Z, then §§10–16 through the vertex layers to the centre; "The symmetry shews that this is the central section; the other sections are now repeated in reverse order" (p. 14) | 8 vertex layers from Z to the centre, mirrored beyond; = #63's 8 cell-first corner cuts | MATCH |
+| 2 | Vertex layers | "List of the 120 vertices": 4, 4, 6, 12, 12, 12, 4, 12, 4, 12, 12, 12, 6, 4, 4 (p. 15) | layer sizes 4, 4, 6, 12, 12, 12, 4, 12, then mirrored | MATCH |
+| 3 | Diagram I (§10) | vertex list: A′…D′ + 24 points at ratio a = 28 (p. 15) | V 28; 24 cut edges, all divided a : 1−a | MATCH |
+| 4 | Diagram II (§11) | 6 vertices + 24 points a + 12 points c = 42 (pp. 15–16) | V 42; cut edges 24 at a, 12 at c | MATCH |
+| 5 | Diagram III (§12) | 12 + 12 f + 12 a + 12 midpoints = 48 (p. 16) | V 48; cut edges 12 f, 12 a, 12 at ½ | MATCH |
+| 6 | Diagram IV (§13) | 12 + 12 midpoints + 36 a + 12 f = 72 (pp. 16–17) | V 72; same counts | MATCH |
+| 7 | Diagram V (§14) | 12 + 12 c + 36 a + 12 h + 12 f = 84 (pp. 17–18) | V 84; same counts | MATCH |
+| 8 | Diagram VI (§15) | 4 + 60 a + 12 m + 12 h + 24 c + 12 n = 124 (pp. 18–20) | V 124; same counts | MATCH |
+| 9 | Diagram VII (§16) | 12 + 24 f + 24 a + 24 bisected = 84 (pp. 20–21) | V 84; same counts | MATCH |
+| 10 | Shape of §10 | "four equilateral triangles (pqr) related to each other as the vertices of a tetrahedron"; on their sides isosceles triangles (prs); on those, isosceles triangles "arranged in pairs with a common side"; then isosceles triangles (sAD′); "One of the four similar regions ... is given in diagram I" (p. 10) | 4 equilateral (cells with one vertex in Z, three in layer 3), then 12, 24 and 12 isosceles triangles (cells of layer spans 0233, 0123, 0012); diagram I letters L′, M′, N, M fall on exactly these | MATCH (counts and kinds; adjacency read from the plate, not computed) |
+| 11 | Division ratios a, c, f, h, m, n | defined by construction "times the edge" (§§10–15), no numerical values; used by name in the vertex lists | exact from her named endpoints, each single-valued wherever she uses it (3 uses each of a, c, f; 2 of h): **a = (3−√5)/2 = φ⁻², c = (3−√5)/4, f = (5−√5)/10 = 1/(φ√5), h = √5−2 = φ⁻³, m = (7−3√5)/2 = φ⁻⁴, n = 1/√5**; her ½-points are exact midpoints | MATCH (she gives no values to compare; the values are new here) |
+| 12 | Bisected lines of the central section | "The following lines are all bisected": 24 lines (p. 21) | 24 edges cut at exactly ½ | MATCH |
+| 13 | §17 colour table | L, L′ 21 each; M, M′ 60; N, N′ 72; P, P′, R, R′ 24; S, S′, T, T′ 12; X 48; Y 96; Z 6; total 600 (p. 14) | The 600 cells fall into 45 classes under the symmetries of Z (= the 45 layer spans). Colourings of these classes agreeing with every letter on diagrams I–VII (read from plates III–IV) and every total: 32. Forced in all 32: L ∪ L′ = the 42 cells with a 3-fold axis through Z's centre; Z = the six cells with two vertices in each of layers 5 and 9, which give the 6 rectangles of VI and the 6 squares of VII; 29 of 45 classes forced in all | MATCH (consistent); not unique: open are the two classes no section shows (Z itself and the 4 cells on its faces: L or L′) and three swaps of equal-size classes seen in the same diagrams (M/M′ on spans 2335/2455, P/Y on 3457/3567, N/R on 4579/4789); settling them needs face-by-face identification on the plates |
+
+### 120-cell (§8, p. 8: "The plans are given in the diagrams VIII–XIV"; plate V)
+
+Exact cell-first layers (sizes 20, 20, 30, 60, 60, 60, 20, 60, then mirrored); each section equals #65's atlas120.json cut.
+
+| # | Her plan (plate V) | Exact layer and section | Verdict |
+|---|---|---|---|
+| 14 | VIII: three small regular pentagons (A) | layer 0: Z, regular dodecahedron, edge e, (dist/R)² = (7+3√5)/16 | MATCH |
+| 15 | IX: three larger regular pentagons (A) | layer 1: regular dodecahedron, edge φe, 5/8 | MATCH |
+| 16 | X: pentagons (C) and triangles (B) | layer 2: icosidodecahedron, edge φe, 1/2 | MATCH |
+| 17 | XI: small pentagons (A), hexagons (B) | layer 3: 12 pentagons of side e, 20 hexagons with sides e, e, e, φe, φe, φe, (3+√5)/16 | MATCH |
+| 18 | XII: large pentagons (A), hexagons (B) | layer 4: 12 pentagons of side φe, 20 hexagons as above, 1/8 | MATCH |
+| 19 | XIII: pentagons (A), squares (C), triangles (B) | layer 5: rhombicosidodecahedron, edge φe, (3−√5)/16 | MATCH |
+| 20 | XIV: small pentagons (A), hexagons (C) with two short sides (on the pentagons) and four long; measured on the plate the long/short ratio is 1.54–1.58 | layer 7, the centre: 12 pentagons of side e, 30 hexagons with sides e, e and four of √((5+2√5)/4) e = 1.539e | MATCH (by measurement on the plate; layer 6 would give the reverse pattern, two long sides of 1.382e and four short of 1.176e) |
+| 21 | Coverage of the series | seven plans VIII–XIV | 8 vertex-layer sections from Z to the centre; **no plan for layer 6** (V 80; 12 pentagons of side √((15−5√5)/2) e ≈ 1.382e, 30 hexagons with four sides √((5−√5)/2) e ≈ 1.176e and two of 1.382e; (dist/R)² = (7−3√5)/16) | DIFFERS from #65 §7 ("matches our eight cell-first cuts through corner layers"): her plans cover 7 of the 8 (Z, layers 1–5 and the centre) |
+| 22 | Letters A, B, C on plate V | "The letters on the faces of diagrams I–XIV denote colours" (p. 14); no 120-cell table | — | CANNOT COMPARE (no rule or totals stated for the 120-cell) |
+
+### 16-cell (§§4–5, pp. 5–6, figs. 2–5) and 24-cell (§§6–7, pp. 6–8, figs. 6–8): not in #63/#65, computed here
+
+The 16-cell has only two cell-first vertex layers (Z and the opposite cell), so her spaces through the quarter points of AD′ lie
+between layers; the 24-cell has layers 6, 12, 6.
+
+| # | Item | What she states | Exact section | Verdict |
+|---|---|---|---|---|
+| 23 | 16-cell, space through A_¼D′ (fig. 2) | ABCD′ cut in "an equilateral triangle with a side equal to ¾ AD′"; rectangles "with sides ¼ and ¾ of AD′" on the edge-cells; triangles of side ¼ AD′ on the vertex-cells (p. 6) | 4 triangles of side ¾e, 4 of side ¼e, 6 rectangles ¼e × ¾e; (dist/R)² = 1/16 | MATCH |
+| 24 | 16-cell, BCDA′, CDAB′, DABC′ at A_¼D′ | "Similarly the sections of BCDA′, CDAB′, DABC′ are equilateral triangles with a side equal to ¼ AD′" (p. 6; vertices B_¼A′, C_¼A′, D_¼A′) | side ¾e, the same as ABCD′ (all four cells on Z's faces are alike) | DIFFERS: printed ¼ is a misprint for ¾ (her own vertices B_¼A′, C_¼A′, D_¼A′ give ¾) |
+| 25 | 16-cell, A_½D′ (fig. 4) | shape shown in fig. 4 only | cuboctahedron of edge ½e, the central section | MATCH (text gives no description) |
+| 26 | 16-cell, A_¾D′ and D′ (fig. 5) | fig. 5; the space through D′ also passes through A′, B′, C′: "a tetrahedron equal to ABCD oppositely placed" (p. 6) | the A_¼D′ section turned over; the opposite cell | MATCH |
+| 27 | 24-cell, space through the midpoint of A(AC) (fig. 7) | eight regular hexagons and six squares "with side equal to half the edge"; "a combination of octahedron and cube, ... the octahedron predominating" (p. 7) | truncated octahedron, all edges ½e; (dist/R)² = 1/8 | MATCH |
+| 28 | 24-cell, space through (AC) (fig. 8) | "bounded by 8 equilateral triangles, and 6 squares, the sides being equal to the edges"; "octahedron and cube in equilibrium" (p. 8) | cuboctahedron, edge e, the central section (12 vertices in the space) | MATCH |
+| 29 | 24-cell, midpoint of (AC)A′, and the space through A′ | "like the section by S₁"; the last space "will coincide with the octahedron A′B′C′D′E′F′" (p. 8) | the truncated octahedron again; the opposite cell | MATCH |
+
+**Result.** 29 items: 26 MATCH, 2 DIFFERS, 1 CANNOT COMPARE. Differences: (21) her 120-cell plans VIII–XIV cover 7 of the 8
+cell-first vertex layers, with no plan for layer 6, so #65 §7's "matches our eight cell-first cuts" should read seven (Z, layers 1–5
+and the centre); (24) a misprint on p. 6 (¼ for ¾). The 600-cell is confirmed in full at the level of her vertex lists: every
+diagram's points, every named ratio (with exact values a = φ⁻², c = φ⁻²/2, f = 1/(φ√5), h = φ⁻³, m = φ⁻⁴, n = 1/√5, which she
+did not give), the 24 bisected lines and the totals of §17. Possible: settling the six open colour classes of §17 by matching
+faces on plates III–IV one by one (reading only). Not possible from the paper: a 120-cell colour check (no table).
+
+**LEADS.** (a) #65 next version: her plans match seven of our eight cell-first corner cuts; the layer at height 7/32 + 3/32√5
+(#65's units; row 21) has no plan (route via the Concordance). (b) #63 next version may add: her §12 / diagram III is the
+48-vertex section (Humpty Dumpty), and her ratios a–n as exact values. (c) Optional reading step for item 13: transcribe each face
+of diagrams IV–VII with its letter and shape to fix the three swaps.
