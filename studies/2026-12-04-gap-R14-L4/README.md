@@ -124,3 +124,7 @@ at s in [0.6576, 0.6578]." DICTO to choose whether one of them gets a name as th
 - `data/screen.json` (23 families × 199 samples), `data/certify.json` (certified brackets, enclosures, listed
   crossings), `data/stations.json` (O, rTI exact; copy from the stellation-cycle study).
 - `logs/gapR14s.log`, `logs/gapR14c.log`.
+
+## Name (5 Dec): Penta-die
+DICTO named the first certified closing die "Penta-die": all 72 faces are pentagons (12 regular, on the dodecahedron's face directions;
+60 congruent irregular ones), 110 corners (80 of degree 3, 30 of degree 4); render RENDER-closing-die.png.

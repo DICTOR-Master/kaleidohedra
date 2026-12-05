@@ -3962,6 +3962,14 @@
    "date": "2026-11-25",
    "desc": "DICTO's name for the network of great circles (and small circles) that a set of central plates cuts on a sphere, and how its circles cross",
    "note": "named by DICTO 25 Nov 2026; first in the plate-harmony study, not yet in a released paper"
+  },
+  {
+   "name": "Penta-die",
+   "by": "DICTO",
+   "date": "2026-12-05",
+   "what": "the first certified closing die of the loose step O in rTI (#35): a fair die of 72 faces, all pentagons (12 regular on the dodecahedron directions + 60 congruent irregular), 110 corners (80 of degree 3, 30 of degree 4); free-depth Aequi family D12 + 60 on the arc D-I, s in [411/625, 3289/5000], depth about 1.0018 (certified, Arb + Krawczyk)",
+   "first": "study 2026-12-04-gap-R14-L4",
+   "desc": "all-pentagon fair die that holds the octahedron and touches the rhombic triacontahedron from inside"
   }
  ],
  "concepts": [
