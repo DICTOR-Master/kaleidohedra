@@ -1,0 +1,13777 @@
+{
+ "6-I": {
+  "symbol": "6-I",
+  "caption": "Quadrilateral prism, 12 edges, every quadrilateral prism (right or inclined) is a space-filler",
+  "source": "1977 p. 100",
+  "construction": "\u00a73: every quadrilateral prism; base ABCD in z = 0 (A = 0, B = (b1,0,0), C = (c1,c2,0), D = (d1,d2,0)), lateral vector (e1,e2,e3)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "b1",
+   "c1",
+   "c2",
+   "d1",
+   "d2",
+   "e1",
+   "e2",
+   "e3"
+  ],
+  "representatives": [
+   [
+    "4",
+    "5",
+    "3",
+    "1",
+    "2",
+    "1",
+    "1",
+    "3"
+   ],
+   [
+    "3",
+    "4",
+    "4",
+    "-1",
+    "2",
+    "2",
+    "-1",
+    "4"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "A": [
+     "0",
+     "0",
+     "0"
+    ],
+    "B": [
+     "b1",
+     "0",
+     "0"
+    ],
+    "C": [
+     "c1",
+     "c2",
+     "0"
+    ],
+    "D": [
+     "d1",
+     "d2",
+     "0"
+    ],
+    "E": [
+     "e1",
+     "e2",
+     "e3"
+    ],
+    "F": [
+     "b1 + e1",
+     "e2",
+     "e3"
+    ],
+    "G": [
+     "c1 + e1",
+     "c2 + e2",
+     "e3"
+    ],
+    "H": [
+     "d1 + e1",
+     "d2 + e2",
+     "e3"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "57/2",
+  "coordinates": [
+   [
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "4",
+    "0",
+    "0"
+   ],
+   [
+    "5",
+    "3",
+    "0"
+   ],
+   [
+    "1",
+    "2",
+    "0"
+   ],
+   [
+    "1",
+    "1",
+    "3"
+   ],
+   [
+    "5",
+    "1",
+    "3"
+   ],
+   [
+    "6",
+    "4",
+    "3"
+   ],
+   [
+    "2",
+    "3",
+    "3"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "name: quadrilateral prism",
+    "printed": "6 quadrilaterals",
+    "ours": "(4, 4, 4, 4, 4, 4)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-sqrt(2)/6)",
+    "T2": "acos(-sqrt(94)/47)",
+    "T3": "acos(sqrt(46)/46)",
+    "T4": "acos(-sqrt(10)/10)",
+    "T5": "acos(-17*sqrt(23)/138)",
+    "T6": "acos(19*sqrt(47)/282)",
+    "T7": "acos(4*sqrt(115)/115)",
+    "T8": "acos(-7*sqrt(235)/470)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0",
+    "T3": "0",
+    "T4": "0",
+    "T5": "sqrt(11)",
+    "T6": "sqrt(11)",
+    "T7": "sqrt(11)",
+    "T8": "sqrt(11)"
+   },
+   "many_term_relations": [
+    {
+     "length": "sqrt(11)",
+     "angles": "1 T5 + 1 T6 + 1 T7 + 1 T8",
+     "equals_pi_times": "2",
+     "proved": true
+    }
+   ],
+   "text": "(0) (x) T1 + (0) (x) T2 + (0) (x) T3 + (0) (x) T4 + (sqrt(11)) (x) T5 + (sqrt(11)) (x) T6 + (sqrt(11)) (x) T7 + (sqrt(11)) (x) T8 ; sqrt(11) (x) (1 T5 + 1 T6 + 1 T7 + 1 T8) with 1 T5 + 1 T6 + 1 T7 + 1 T8 = 2 pi: proved"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": false,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 64,
+   "overlaps": [],
+   "containers": [],
+   "ok": true,
+   "n_pieces": 2,
+   "period_volume": "57",
+   "description": "columns over the plane tiling of the normal section (half-turns about edge midpoints); P and its half-turn about the axis through the midpoint of AB parallel to the lateral edges"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "47/11",
+     "25/11",
+     "-24/11"
+    ],
+    [
+     "-32/11",
+     "23/11",
+     "3/11"
+    ],
+    [
+     "1",
+     "1",
+     "3"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "4",
+      "0",
+      "0"
+     ],
+     [
+      "5",
+      "3",
+      "0"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "3"
+     ],
+     [
+      "5",
+      "1",
+      "3"
+     ],
+     [
+      "6",
+      "4",
+      "3"
+     ],
+     [
+      "2",
+      "3",
+      "3"
+     ]
+    ],
+    [
+     [
+      "40/11",
+      "-4/11",
+      "-12/11"
+     ],
+     [
+      "4/11",
+      "4/11",
+      "12/11"
+     ],
+     [
+      "1/11",
+      "-21/11",
+      "36/11"
+     ],
+     [
+      "35/11",
+      "-20/11",
+      "6/11"
+     ],
+     [
+      "51/11",
+      "7/11",
+      "21/11"
+     ],
+     [
+      "15/11",
+      "15/11",
+      "45/11"
+     ],
+     [
+      "12/11",
+      "-10/11",
+      "69/11"
+     ],
+     [
+      "46/11",
+      "-9/11",
+      "39/11"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-II-1": {
+  "symbol": "6-II-1",
+  "caption": "Truncated rhombic prism, 12 edges, 1/2 of rhombic prism",
+  "source": "1977 p. 100",
+  "construction": "\u00a73: \"truncated prism of rhombic section with a plane of symmetry and with rhombic bases\"; rhombus (+-p,0), (0,+-q); bases z = s x and z = h - s x (h > 2 s p)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "p",
+   "q",
+   "s",
+   "h"
+  ],
+  "representatives": [
+   [
+    "2",
+    "1",
+    "1/4",
+    "3"
+   ],
+   [
+    "3",
+    "2",
+    "1/3",
+    "4"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "A": [
+     "-p",
+     "0",
+     "-p*s"
+    ],
+    "B": [
+     "0",
+     "q",
+     "0"
+    ],
+    "C": [
+     "p",
+     "0",
+     "p*s"
+    ],
+    "D": [
+     "0",
+     "-q",
+     "0"
+    ],
+    "E": [
+     "-p",
+     "0",
+     "h + p*s"
+    ],
+    "F": [
+     "0",
+     "q",
+     "h"
+    ],
+    "G": [
+     "p",
+     "0",
+     "h - p*s"
+    ],
+    "H": [
+     "0",
+     "-q",
+     "h"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "12",
+  "coordinates": [
+   [
+    "-2",
+    "0",
+    "-1/2"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "2",
+    "0",
+    "1/2"
+   ],
+   [
+    "0",
+    "-1",
+    "0"
+   ],
+   [
+    "-2",
+    "0",
+    "7/2"
+   ],
+   [
+    "0",
+    "1",
+    "3"
+   ],
+   [
+    "2",
+    "0",
+    "5/2"
+   ],
+   [
+    "0",
+    "-1",
+    "3"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of rhombic prism",
+    "ours": "2 pieces fill the rhombic prism with parallel ends (parallelepiped)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-sqrt(85)/85)",
+    "T2": "acos(-3/5)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 34,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "rhombic prism with parallel ends (parallelepiped)",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 2,
+   "period_volume": "24",
+   "description": "P and its half-turn about the line x = 0, z = h (parallel to y) form an inclined rhombic prism (parallelepiped); lattice of the parallelepiped"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "1",
+     "1/2"
+    ],
+    [
+     "2",
+     "-1",
+     "1/2"
+    ],
+    [
+     "0",
+     "0",
+     "6"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "-2",
+      "0",
+      "-1/2"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "1/2"
+     ],
+     [
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "-2",
+      "0",
+      "7/2"
+     ],
+     [
+      "0",
+      "1",
+      "3"
+     ],
+     [
+      "2",
+      "0",
+      "5/2"
+     ],
+     [
+      "0",
+      "-1",
+      "3"
+     ]
+    ],
+    [
+     [
+      "2",
+      "0",
+      "13/2"
+     ],
+     [
+      "0",
+      "1",
+      "6"
+     ],
+     [
+      "-2",
+      "0",
+      "11/2"
+     ],
+     [
+      "0",
+      "-1",
+      "6"
+     ],
+     [
+      "2",
+      "0",
+      "5/2"
+     ],
+     [
+      "0",
+      "1",
+      "3"
+     ],
+     [
+      "-2",
+      "0",
+      "7/2"
+     ],
+     [
+      "0",
+      "-1",
+      "3"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-II-0": {
+  "symbol": "6-II-0",
+  "caption": "Truncated rhombic prism, 11 edges, 1/2 of rhombic prism",
+  "source": "1977 p. 100",
+  "construction": "6-II with the lateral edge at (p,0) reduced to zero (h = 2 s p)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "p",
+   "q",
+   "s"
+  ],
+  "representatives": [
+   [
+    "2",
+    "1",
+    "1/4"
+   ],
+   [
+    "3",
+    "2",
+    "1/3"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "A": [
+     "-p",
+     "0",
+     "-p*s"
+    ],
+    "B": [
+     "0",
+     "q",
+     "0"
+    ],
+    "C": [
+     "p",
+     "0",
+     "p*s"
+    ],
+    "D": [
+     "0",
+     "-q",
+     "0"
+    ],
+    "E": [
+     "-p",
+     "0",
+     "3*p*s"
+    ],
+    "F": [
+     "0",
+     "q",
+     "2*p*s"
+    ],
+    "G": [
+     "p",
+     "0",
+     "p*s"
+    ],
+    "H": [
+     "0",
+     "-q",
+     "2*p*s"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 7,
+   "E": 11,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  "volume": "4",
+  "coordinates": [
+   [
+    "-2",
+    "0",
+    "-1/2"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "2",
+    "0",
+    "1/2"
+   ],
+   [
+    "0",
+    "-1",
+    "0"
+   ],
+   [
+    "-2",
+    "0",
+    "3/2"
+   ],
+   [
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "0",
+    "-1",
+    "1"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 11,
+    "ours": 11,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 7,
+    "ours": 7,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of rhombic prism",
+    "ours": "2 pieces fill the rhombic prism with parallel ends (parallelepiped)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(sqrt(85)/85)",
+    "T2": "acos(-3/5)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 79,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "rhombic prism with parallel ends (parallelepiped)",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 2,
+   "period_volume": "8",
+   "description": "P and its half-turn about the line x = 0, z = h (parallel to y) form an inclined rhombic prism (parallelepiped); lattice of the parallelepiped"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "1",
+     "1/2"
+    ],
+    [
+     "2",
+     "-1",
+     "1/2"
+    ],
+    [
+     "0",
+     "0",
+     "2"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "-2",
+      "0",
+      "-1/2"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "1/2"
+     ],
+     [
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "-2",
+      "0",
+      "3/2"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "-1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "2",
+      "0",
+      "5/2"
+     ],
+     [
+      "0",
+      "1",
+      "2"
+     ],
+     [
+      "-2",
+      "0",
+      "3/2"
+     ],
+     [
+      "0",
+      "-1",
+      "2"
+     ],
+     [
+      "2",
+      "0",
+      "1/2"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "-1",
+      "1"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-III-1": {
+  "symbol": "6-III-1",
+  "caption": "Truncated prism, 12 edges, 1/2 of isosceles trapezoidal prism",
+  "source": "1977 p. 100",
+  "construction": "\u00a73: isosceles trapezoidal prism (trapezoid in xz: bottom half-width x0, top X, height Hh; depth 2m) cut through its axis of symmetry by the plane x = k y; k < x0/m (cuts top, bottom, front, back)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "X",
+   "x0",
+   "Hh",
+   "m",
+   "k"
+  ],
+  "representatives": [
+   [
+    "3",
+    "2",
+    "2",
+    "2",
+    "1/2"
+   ],
+   [
+    "4",
+    "3",
+    "3",
+    "1",
+    "1"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "x0",
+     "m",
+     "0"
+    ],
+    [
+     "k*m",
+     "m",
+     "0"
+    ],
+    [
+     "x0",
+     "-m",
+     "0"
+    ],
+    [
+     "-k*m",
+     "-m",
+     "0"
+    ],
+    [
+     "X",
+     "m",
+     "Hh"
+    ],
+    [
+     "k*m",
+     "m",
+     "Hh"
+    ],
+    [
+     "X",
+     "-m",
+     "Hh"
+    ],
+    [
+     "-k*m",
+     "-m",
+     "Hh"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "20",
+  "coordinates": [
+   [
+    "2",
+    "2",
+    "0"
+   ],
+   [
+    "1",
+    "2",
+    "0"
+   ],
+   [
+    "2",
+    "-2",
+    "0"
+   ],
+   [
+    "-1",
+    "-2",
+    "0"
+   ],
+   [
+    "3",
+    "2",
+    "2"
+   ],
+   [
+    "1",
+    "2",
+    "2"
+   ],
+   [
+    "3",
+    "-2",
+    "2"
+   ],
+   [
+    "-1",
+    "-2",
+    "2"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of isosceles trapezoidal prism",
+    "ours": "2 pieces fill the isosceles trapezoidal prism",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(sqrt(5)/5)"
+   },
+   "classes": {
+    "T1": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": false,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 86,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "isosceles trapezoidal prism",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 4,
+   "period_volume": "80",
+   "description": "halves exchanged by the half-turn about the vertical axis; the trapezoidal prism and its half-turn about the leg midline give a parallelogram prism"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "10",
+     "0",
+     "0"
+    ],
+    [
+     "-1",
+     "0",
+     "2"
+    ],
+    [
+     "0",
+     "4",
+     "0"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "-2",
+      "0"
+     ],
+     [
+      "-1",
+      "-2",
+      "0"
+     ],
+     [
+      "3",
+      "2",
+      "2"
+     ],
+     [
+      "1",
+      "2",
+      "2"
+     ],
+     [
+      "3",
+      "-2",
+      "2"
+     ],
+     [
+      "-1",
+      "-2",
+      "2"
+     ]
+    ],
+    [
+     [
+      "-2",
+      "-2",
+      "0"
+     ],
+     [
+      "-1",
+      "-2",
+      "0"
+     ],
+     [
+      "-2",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "-3",
+      "-2",
+      "2"
+     ],
+     [
+      "-1",
+      "-2",
+      "2"
+     ],
+     [
+      "-3",
+      "2",
+      "2"
+     ],
+     [
+      "1",
+      "2",
+      "2"
+     ]
+    ],
+    [
+     [
+      "3",
+      "2",
+      "2"
+     ],
+     [
+      "4",
+      "2",
+      "2"
+     ],
+     [
+      "3",
+      "-2",
+      "2"
+     ],
+     [
+      "6",
+      "-2",
+      "2"
+     ],
+     [
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "4",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "-2",
+      "0"
+     ],
+     [
+      "6",
+      "-2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "7",
+      "-2",
+      "2"
+     ],
+     [
+      "6",
+      "-2",
+      "2"
+     ],
+     [
+      "7",
+      "2",
+      "2"
+     ],
+     [
+      "4",
+      "2",
+      "2"
+     ],
+     [
+      "8",
+      "-2",
+      "0"
+     ],
+     [
+      "6",
+      "-2",
+      "0"
+     ],
+     [
+      "8",
+      "2",
+      "0"
+     ],
+     [
+      "4",
+      "2",
+      "0"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-III-0": {
+  "symbol": "6-III-0",
+  "caption": "Truncated prism, 11 edges, 1/2 of isosceles trapezoidal prism",
+  "source": "1977 p. 100",
+  "construction": "same, cut through two vertices: k = x0/m (the diagonal of the narrow face; as drawn)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "X",
+   "x0",
+   "Hh",
+   "m"
+  ],
+  "representatives": [
+   [
+    "3",
+    "2",
+    "2",
+    "2"
+   ],
+   [
+    "4",
+    "3",
+    "3",
+    "1"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "x0",
+     "m",
+     "0"
+    ],
+    [
+     "x0",
+     "-m",
+     "0"
+    ],
+    [
+     "-x0",
+     "-m",
+     "0"
+    ],
+    [
+     "X",
+     "m",
+     "Hh"
+    ],
+    [
+     "x0",
+     "m",
+     "Hh"
+    ],
+    [
+     "X",
+     "-m",
+     "Hh"
+    ],
+    [
+     "-x0",
+     "-m",
+     "Hh"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 7,
+   "E": 11,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  "volume": "20",
+  "coordinates": [
+   [
+    "2",
+    "2",
+    "0"
+   ],
+   [
+    "2",
+    "-2",
+    "0"
+   ],
+   [
+    "-2",
+    "-2",
+    "0"
+   ],
+   [
+    "3",
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2",
+    "2"
+   ],
+   [
+    "3",
+    "-2",
+    "2"
+   ],
+   [
+    "-2",
+    "-2",
+    "2"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 11,
+    "ours": 11,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 7,
+    "ours": 7,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of isosceles trapezoidal prism",
+    "ours": "2 pieces fill the isosceles trapezoidal prism",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-sqrt(5)/5)"
+   },
+   "classes": {
+    "T1": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": false,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 122,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "isosceles trapezoidal prism",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 4,
+   "period_volume": "80",
+   "description": "halves exchanged by the half-turn about the vertical axis; the trapezoidal prism and its half-turn about the leg midline give a parallelogram prism"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "10",
+     "0",
+     "0"
+    ],
+    [
+     "-1",
+     "0",
+     "2"
+    ],
+    [
+     "0",
+     "4",
+     "0"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "-2",
+      "0"
+     ],
+     [
+      "-2",
+      "-2",
+      "0"
+     ],
+     [
+      "3",
+      "2",
+      "2"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "3",
+      "-2",
+      "2"
+     ],
+     [
+      "-2",
+      "-2",
+      "2"
+     ]
+    ],
+    [
+     [
+      "-2",
+      "-2",
+      "0"
+     ],
+     [
+      "-2",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "-3",
+      "-2",
+      "2"
+     ],
+     [
+      "-2",
+      "-2",
+      "2"
+     ],
+     [
+      "-3",
+      "2",
+      "2"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ]
+    ],
+    [
+     [
+      "3",
+      "2",
+      "2"
+     ],
+     [
+      "3",
+      "-2",
+      "2"
+     ],
+     [
+      "7",
+      "-2",
+      "2"
+     ],
+     [
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "3",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "-2",
+      "0"
+     ],
+     [
+      "7",
+      "-2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "7",
+      "-2",
+      "2"
+     ],
+     [
+      "7",
+      "2",
+      "2"
+     ],
+     [
+      "3",
+      "2",
+      "2"
+     ],
+     [
+      "8",
+      "-2",
+      "0"
+     ],
+     [
+      "7",
+      "-2",
+      "0"
+     ],
+     [
+      "8",
+      "2",
+      "0"
+     ],
+     [
+      "3",
+      "2",
+      "0"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-IV-1": {
+  "symbol": "6-IV-1",
+  "caption": "Truncated square prism, 12 edges, 1/4 of square prism",
+  "source": "1977 p. 100",
+  "construction": "\u00a73: square prism [-1,1]^2, cut z = alpha x + beta y and its image under the twist (90 deg rotation + advance t); one segment (t > |alpha+beta| + |alpha-beta|)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "alpha",
+   "beta",
+   "t"
+  ],
+  "representatives": [
+   [
+    "1/2",
+    "1/4",
+    "2"
+   ],
+   [
+    "1/3",
+    "1/5",
+    "3/2"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "A": [
+     "1",
+     "1",
+     "alpha + beta"
+    ],
+    "B": [
+     "-1",
+     "1",
+     "-alpha + beta"
+    ],
+    "C": [
+     "-1",
+     "-1",
+     "-alpha - beta"
+    ],
+    "D": [
+     "1",
+     "-1",
+     "alpha - beta"
+    ],
+    "E": [
+     "1",
+     "1",
+     "alpha - beta + t"
+    ],
+    "F": [
+     "-1",
+     "1",
+     "alpha + beta + t"
+    ],
+    "G": [
+     "-1",
+     "-1",
+     "-alpha + beta + t"
+    ],
+    "H": [
+     "1",
+     "-1",
+     "-alpha - beta + t"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "8",
+  "coordinates": [
+   [
+    "1",
+    "1",
+    "3/4"
+   ],
+   [
+    "-1",
+    "1",
+    "-1/4"
+   ],
+   [
+    "-1",
+    "-1",
+    "-3/4"
+   ],
+   [
+    "1",
+    "-1",
+    "1/4"
+   ],
+   [
+    "1",
+    "1",
+    "9/4"
+   ],
+   [
+    "-1",
+    "1",
+    "11/4"
+   ],
+   [
+    "-1",
+    "-1",
+    "7/4"
+   ],
+   [
+    "1",
+    "-1",
+    "5/4"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/4 of square prism",
+    "ours": "4 pieces fill the square prism segment between a cut and its image four twists later",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(sqrt(21)/21)",
+    "T2": "acos(2*sqrt(21)/21)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": false,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 68,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "square prism segment between a cut and its image four twists later",
+     "pieces": 4,
+     "goldberg_count": 4,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 4,
+   "period_volume": "32",
+   "description": "twist (rotation 90 deg about the axis + advance t): 4 segments per 4t of the column"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "8"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "1",
+      "3/4"
+     ],
+     [
+      "-1",
+      "1",
+      "-1/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "-3/4"
+     ],
+     [
+      "1",
+      "-1",
+      "1/4"
+     ],
+     [
+      "1",
+      "1",
+      "9/4"
+     ],
+     [
+      "-1",
+      "1",
+      "11/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "7/4"
+     ],
+     [
+      "1",
+      "-1",
+      "5/4"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "1",
+      "11/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "7/4"
+     ],
+     [
+      "1",
+      "-1",
+      "5/4"
+     ],
+     [
+      "1",
+      "1",
+      "9/4"
+     ],
+     [
+      "-1",
+      "1",
+      "17/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "19/4"
+     ],
+     [
+      "1",
+      "-1",
+      "15/4"
+     ],
+     [
+      "1",
+      "1",
+      "13/4"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "-1",
+      "19/4"
+     ],
+     [
+      "1",
+      "-1",
+      "15/4"
+     ],
+     [
+      "1",
+      "1",
+      "13/4"
+     ],
+     [
+      "-1",
+      "1",
+      "17/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "25/4"
+     ],
+     [
+      "1",
+      "-1",
+      "27/4"
+     ],
+     [
+      "1",
+      "1",
+      "23/4"
+     ],
+     [
+      "-1",
+      "1",
+      "21/4"
+     ]
+    ],
+    [
+     [
+      "1",
+      "-1",
+      "27/4"
+     ],
+     [
+      "1",
+      "1",
+      "23/4"
+     ],
+     [
+      "-1",
+      "1",
+      "21/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "25/4"
+     ],
+     [
+      "1",
+      "-1",
+      "33/4"
+     ],
+     [
+      "1",
+      "1",
+      "35/4"
+     ],
+     [
+      "-1",
+      "1",
+      "31/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "29/4"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-IV-0": {
+  "symbol": "6-IV-0",
+  "caption": "Truncated square prism, 11 edges, 1/4 of prism of square section",
+  "source": "1977 p. 100",
+  "construction": "shortest edge reduced to zero: t = |alpha+beta| + |alpha-beta| = 2 alpha (alpha > beta > 0)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "alpha",
+   "beta"
+  ],
+  "representatives": [
+   [
+    "1/2",
+    "1/4"
+   ],
+   [
+    "1/3",
+    "1/5"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "A": [
+     "1",
+     "1",
+     "alpha + beta"
+    ],
+    "B": [
+     "-1",
+     "1",
+     "-alpha + beta"
+    ],
+    "C": [
+     "-1",
+     "-1",
+     "-alpha - beta"
+    ],
+    "D": [
+     "1",
+     "-1",
+     "alpha - beta"
+    ],
+    "E": [
+     "1",
+     "1",
+     "3*alpha - beta"
+    ],
+    "F": [
+     "-1",
+     "1",
+     "3*alpha + beta"
+    ],
+    "G": [
+     "-1",
+     "-1",
+     "alpha + beta"
+    ],
+    "H": [
+     "1",
+     "-1",
+     "alpha - beta"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 7,
+   "E": 11,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  "volume": "4",
+  "coordinates": [
+   [
+    "1",
+    "1",
+    "3/4"
+   ],
+   [
+    "-1",
+    "1",
+    "-1/4"
+   ],
+   [
+    "-1",
+    "-1",
+    "-3/4"
+   ],
+   [
+    "1",
+    "-1",
+    "1/4"
+   ],
+   [
+    "1",
+    "1",
+    "5/4"
+   ],
+   [
+    "-1",
+    "1",
+    "7/4"
+   ],
+   [
+    "-1",
+    "-1",
+    "3/4"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 11,
+    "ours": 11,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 7,
+    "ours": 7,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/4 of square prism",
+    "ours": "4 pieces fill the square prism segment between a cut and its image four twists later",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-sqrt(21)/21)",
+    "T2": "acos(2*sqrt(21)/21)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": false,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 104,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "square prism segment between a cut and its image four twists later",
+     "pieces": 4,
+     "goldberg_count": 4,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 4,
+   "period_volume": "16",
+   "description": "twist (rotation 90 deg about the axis + advance t): 4 segments per 4t of the column"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "4"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "1",
+      "3/4"
+     ],
+     [
+      "-1",
+      "1",
+      "-1/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "-3/4"
+     ],
+     [
+      "1",
+      "-1",
+      "1/4"
+     ],
+     [
+      "1",
+      "1",
+      "5/4"
+     ],
+     [
+      "-1",
+      "1",
+      "7/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "3/4"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "1",
+      "7/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "3/4"
+     ],
+     [
+      "1",
+      "-1",
+      "1/4"
+     ],
+     [
+      "1",
+      "1",
+      "5/4"
+     ],
+     [
+      "-1",
+      "1",
+      "9/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "11/4"
+     ],
+     [
+      "1",
+      "-1",
+      "7/4"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "-1",
+      "11/4"
+     ],
+     [
+      "1",
+      "-1",
+      "7/4"
+     ],
+     [
+      "1",
+      "1",
+      "5/4"
+     ],
+     [
+      "-1",
+      "1",
+      "9/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "13/4"
+     ],
+     [
+      "1",
+      "-1",
+      "15/4"
+     ],
+     [
+      "1",
+      "1",
+      "11/4"
+     ]
+    ],
+    [
+     [
+      "1",
+      "-1",
+      "15/4"
+     ],
+     [
+      "1",
+      "1",
+      "11/4"
+     ],
+     [
+      "-1",
+      "1",
+      "9/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "13/4"
+     ],
+     [
+      "1",
+      "-1",
+      "17/4"
+     ],
+     [
+      "1",
+      "1",
+      "19/4"
+     ],
+     [
+      "-1",
+      "1",
+      "15/4"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-V-1": {
+  "symbol": "6-V-1",
+  "caption": "Truncated square prism, 12 edges, 1/2 of prism of square section",
+  "source": "1977 p. 100",
+  "construction": "\u00a73: two adjacent twist segments (cut and its image two twists later, t > |alpha| + |beta|)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "alpha",
+   "beta",
+   "t"
+  ],
+  "representatives": [
+   [
+    "1/2",
+    "1/4",
+    "2"
+   ],
+   [
+    "1/3",
+    "1/5",
+    "3/2"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "A": [
+     "1",
+     "1",
+     "alpha + beta"
+    ],
+    "B": [
+     "-1",
+     "1",
+     "-alpha + beta"
+    ],
+    "C": [
+     "-1",
+     "-1",
+     "-alpha - beta"
+    ],
+    "D": [
+     "1",
+     "-1",
+     "alpha - beta"
+    ],
+    "E": [
+     "1",
+     "1",
+     "-alpha - beta + 2*t"
+    ],
+    "F": [
+     "-1",
+     "1",
+     "alpha - beta + 2*t"
+    ],
+    "G": [
+     "-1",
+     "-1",
+     "alpha + beta + 2*t"
+    ],
+    "H": [
+     "1",
+     "-1",
+     "-alpha + beta + 2*t"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "16",
+  "coordinates": [
+   [
+    "1",
+    "1",
+    "3/4"
+   ],
+   [
+    "-1",
+    "1",
+    "-1/4"
+   ],
+   [
+    "-1",
+    "-1",
+    "-3/4"
+   ],
+   [
+    "1",
+    "-1",
+    "1/4"
+   ],
+   [
+    "1",
+    "1",
+    "13/4"
+   ],
+   [
+    "-1",
+    "1",
+    "17/4"
+   ],
+   [
+    "-1",
+    "-1",
+    "19/4"
+   ],
+   [
+    "1",
+    "-1",
+    "15/4"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of square prism",
+    "ours": "2 pieces fill the square prism segment between a cut and its image four twists later",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(sqrt(21)/21)",
+    "T2": "acos(2*sqrt(21)/21)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 34,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "square prism segment between a cut and its image four twists later",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 2,
+   "period_volume": "32",
+   "description": "twist (rotation 90 deg about the axis + advance t): 2 double segments per 4t of the column"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "8"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "1",
+      "3/4"
+     ],
+     [
+      "-1",
+      "1",
+      "-1/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "-3/4"
+     ],
+     [
+      "1",
+      "-1",
+      "1/4"
+     ],
+     [
+      "1",
+      "1",
+      "13/4"
+     ],
+     [
+      "-1",
+      "1",
+      "17/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "19/4"
+     ],
+     [
+      "1",
+      "-1",
+      "15/4"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "-1",
+      "19/4"
+     ],
+     [
+      "1",
+      "-1",
+      "15/4"
+     ],
+     [
+      "1",
+      "1",
+      "13/4"
+     ],
+     [
+      "-1",
+      "1",
+      "17/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "29/4"
+     ],
+     [
+      "1",
+      "-1",
+      "33/4"
+     ],
+     [
+      "1",
+      "1",
+      "35/4"
+     ],
+     [
+      "-1",
+      "1",
+      "31/4"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-V-0": {
+  "symbol": "6-V-0",
+  "caption": "Truncated square prism, 11 edges, 1/2 of prism of square section",
+  "source": "1977 p. 101",
+  "construction": "shortest edge reduced to zero: t = alpha + beta",
+  "reconstruction_ours": false,
+  "parameters": [
+   "alpha",
+   "beta"
+  ],
+  "representatives": [
+   [
+    "1/2",
+    "1/4"
+   ],
+   [
+    "1/3",
+    "1/5"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "A": [
+     "1",
+     "1",
+     "alpha + beta"
+    ],
+    "B": [
+     "-1",
+     "1",
+     "-alpha + beta"
+    ],
+    "C": [
+     "-1",
+     "-1",
+     "-alpha - beta"
+    ],
+    "D": [
+     "1",
+     "-1",
+     "alpha - beta"
+    ],
+    "E": [
+     "1",
+     "1",
+     "alpha + beta"
+    ],
+    "F": [
+     "-1",
+     "1",
+     "3*alpha + beta"
+    ],
+    "G": [
+     "-1",
+     "-1",
+     "3*alpha + 3*beta"
+    ],
+    "H": [
+     "1",
+     "-1",
+     "alpha + 3*beta"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 7,
+   "E": 11,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  "volume": "6",
+  "coordinates": [
+   [
+    "1",
+    "1",
+    "3/4"
+   ],
+   [
+    "-1",
+    "1",
+    "-1/4"
+   ],
+   [
+    "-1",
+    "-1",
+    "-3/4"
+   ],
+   [
+    "1",
+    "-1",
+    "1/4"
+   ],
+   [
+    "-1",
+    "1",
+    "7/4"
+   ],
+   [
+    "-1",
+    "-1",
+    "9/4"
+   ],
+   [
+    "1",
+    "-1",
+    "5/4"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 11,
+    "ours": 11,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 7,
+    "ours": 7,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of square prism",
+    "ours": "2 pieces fill the square prism segment between a cut and its image four twists later",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(sqrt(21)/21)",
+    "T2": "acos(-2*sqrt(21)/21)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 70,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "square prism segment between a cut and its image four twists later",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 2,
+   "period_volume": "12",
+   "description": "twist (rotation 90 deg about the axis + advance t): 2 double segments per 4t of the column"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "3"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "1",
+      "3/4"
+     ],
+     [
+      "-1",
+      "1",
+      "-1/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "-3/4"
+     ],
+     [
+      "1",
+      "-1",
+      "1/4"
+     ],
+     [
+      "-1",
+      "1",
+      "7/4"
+     ],
+     [
+      "-1",
+      "-1",
+      "9/4"
+     ],
+     [
+      "1",
+      "-1",
+      "5/4"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "-1",
+      "9/4"
+     ],
+     [
+      "1",
+      "-1",
+      "5/4"
+     ],
+     [
+      "1",
+      "1",
+      "3/4"
+     ],
+     [
+      "-1",
+      "1",
+      "7/4"
+     ],
+     [
+      "1",
+      "-1",
+      "13/4"
+     ],
+     [
+      "1",
+      "1",
+      "15/4"
+     ],
+     [
+      "-1",
+      "1",
+      "11/4"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-VI": {
+  "symbol": "6-VI",
+  "caption": "Double triangular pyramid, 9 edges, 1/4 of cube",
+  "source": "1977 p. 101",
+  "construction": "drawing: cube vertex W, its three neighbours, cube centre (the text gives this division as \"6-X\"; see findings)",
+  "reconstruction_ours": false,
+  "parameters": [],
+  "representatives": [
+   [],
+   []
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "W": [
+     "1",
+     "1",
+     "1"
+    ],
+    "A": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "B": [
+     "1",
+     "-1",
+     "1"
+    ],
+    "C": [
+     "1",
+     "1",
+     "-1"
+    ],
+    "O": [
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 5,
+   "E": 9,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "degrees": [
+    3,
+    3,
+    4,
+    4,
+    4
+   ]
+  },
+  "volume": "2",
+  "coordinates": [
+   [
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "-1",
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "-1",
+    "1"
+   ],
+   [
+    "1",
+    "1",
+    "-1"
+   ],
+   [
+    "0",
+    "0",
+    "0"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 9,
+    "ours": 9,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 5,
+    "ours": 5,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/4 of cube",
+    "ours": "4 pieces fill the cube",
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "name: double triangular pyramid",
+    "printed": "5 vertices, 6 triangles",
+    "ours": "(3, 3, 3, 3, 3, 3)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {},
+   "classes": {},
+   "many_term_relations": [],
+   "text": "0 (all dihedral angles rational multiples of pi)"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 266,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "cube",
+     "pieces": 4,
+     "goldberg_count": 4,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 4,
+   "period_volume": "8",
+   "description": "cube = 4 double pyramids (corner tetrahedron + centre cone over the opposite face of the inscribed regular tetrahedron)"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "2"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "-1",
+      "1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-VII": {
+  "symbol": "6-VII",
+  "caption": "Ungulated quadrilateral prism, 12 edges, 1/6 of rhombohedron",
+  "source": "1977 p. 101",
+  "construction": "\u00a74: rhombohedron u = (r,s,s) cyclic halved by the centre plane; half-planes at 120 deg about the axis cutting the small triangles (hexahedral only when they pass through the edges at the 3-fold vertex)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "r",
+   "s"
+  ],
+  "representatives": [
+   [
+    "3",
+    "1"
+   ],
+   [
+    "4",
+    "1"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "s",
+     "r",
+     "s"
+    ],
+    [
+     "r",
+     "s",
+     "s"
+    ],
+    [
+     "r + s/2",
+     "r/2 + s",
+     "3*s/2"
+    ],
+    [
+     "r/2 + s",
+     "r + s/2",
+     "3*s/2"
+    ],
+    [
+     "r + s/2",
+     "r/4 + 5*s/4",
+     "r/4 + 5*s/4"
+    ],
+    [
+     "r/4 + 5*s/4",
+     "r + s/2",
+     "r/4 + 5*s/4"
+    ],
+    [
+     "r/2 + s",
+     "r/2 + s",
+     "r/2 + s"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    5
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "10/3",
+  "coordinates": [
+   [
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "1",
+    "3",
+    "1"
+   ],
+   [
+    "3",
+    "1",
+    "1"
+   ],
+   [
+    "7/2",
+    "5/2",
+    "3/2"
+   ],
+   [
+    "5/2",
+    "7/2",
+    "3/2"
+   ],
+   [
+    "7/2",
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "7/2",
+    "2"
+   ],
+   [
+    "5/2",
+    "5/2",
+    "5/2"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/6 of rhombohedron",
+    "ours": "6 pieces fill the rhombohedron",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(sqrt(6)/9)",
+    "T2": "acos(-7/18)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 246,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "rhombohedron",
+     "pieces": 6,
+     "goldberg_count": 6,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 6,
+   "period_volume": "20",
+   "description": "rhombohedron halved by the centre plane (halves exchanged by a half-turn about a 2-fold axis); each half cut by three half-planes"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "3",
+     "1",
+     "1"
+    ],
+    [
+     "1",
+     "3",
+     "1"
+    ],
+    [
+     "1",
+     "1",
+     "3"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "3",
+      "1"
+     ],
+     [
+      "3",
+      "1",
+      "1"
+     ],
+     [
+      "7/2",
+      "5/2",
+      "3/2"
+     ],
+     [
+      "5/2",
+      "7/2",
+      "3/2"
+     ],
+     [
+      "7/2",
+      "2",
+      "2"
+     ],
+     [
+      "2",
+      "7/2",
+      "2"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "3"
+     ],
+     [
+      "1",
+      "3",
+      "1"
+     ],
+     [
+      "3/2",
+      "7/2",
+      "5/2"
+     ],
+     [
+      "3/2",
+      "5/2",
+      "7/2"
+     ],
+     [
+      "2",
+      "7/2",
+      "2"
+     ],
+     [
+      "2",
+      "2",
+      "7/2"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "3",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "3"
+     ],
+     [
+      "5/2",
+      "3/2",
+      "7/2"
+     ],
+     [
+      "7/2",
+      "3/2",
+      "5/2"
+     ],
+     [
+      "2",
+      "2",
+      "7/2"
+     ],
+     [
+      "7/2",
+      "2",
+      "2"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ],
+    [
+     [
+      "5",
+      "5",
+      "5"
+     ],
+     [
+      "2",
+      "4",
+      "4"
+     ],
+     [
+      "4",
+      "2",
+      "4"
+     ],
+     [
+      "5/2",
+      "3/2",
+      "7/2"
+     ],
+     [
+      "3/2",
+      "5/2",
+      "7/2"
+     ],
+     [
+      "3",
+      "3/2",
+      "3"
+     ],
+     [
+      "3/2",
+      "3",
+      "3"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ],
+    [
+     [
+      "5",
+      "5",
+      "5"
+     ],
+     [
+      "4",
+      "4",
+      "2"
+     ],
+     [
+      "2",
+      "4",
+      "4"
+     ],
+     [
+      "3/2",
+      "7/2",
+      "5/2"
+     ],
+     [
+      "5/2",
+      "7/2",
+      "3/2"
+     ],
+     [
+      "3/2",
+      "3",
+      "3"
+     ],
+     [
+      "3",
+      "3",
+      "3/2"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ],
+    [
+     [
+      "5",
+      "5",
+      "5"
+     ],
+     [
+      "4",
+      "2",
+      "4"
+     ],
+     [
+      "4",
+      "4",
+      "2"
+     ],
+     [
+      "7/2",
+      "5/2",
+      "3/2"
+     ],
+     [
+      "7/2",
+      "3/2",
+      "5/2"
+     ],
+     [
+      "3",
+      "3",
+      "3/2"
+     ],
+     [
+      "3",
+      "3/2",
+      "3"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-VIII": {
+  "symbol": "6-VIII",
+  "caption": "Ungulated quadrilateral pyramid, 11 edges, 1/6 of rhombohedron",
+  "source": "1977 p. 101",
+  "construction": "same half; half-planes from d = (1, a, -1-a) not cutting the small triangles (a > 0 or a < -1)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "r",
+   "s",
+   "a"
+  ],
+  "representatives": [
+   [
+    "3",
+    "1",
+    "1"
+   ],
+   [
+    "4",
+    "1",
+    "2"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "s",
+     "r",
+     "s"
+    ],
+    [
+     "r/2 + s",
+     "r + s/2",
+     "3*s/2"
+    ],
+    [
+     "(a*r/2 + a*s + r + s/2)/(a + 1)",
+     "(a*r + a*s/2 + r/2 + s)/(a + 1)",
+     "3*s/2"
+    ],
+    [
+     "3*s/2",
+     "r + s/2",
+     "r/2 + s"
+    ],
+    [
+     "3*s/2",
+     "(a*r/2 + a*s + r + s/2)/(a + 1)",
+     "(a*r + a*s/2 + r/2 + s)/(a + 1)"
+    ],
+    [
+     "r/2 + s",
+     "r/2 + s",
+     "r/2 + s"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 7,
+   "E": 11,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    5
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  "volume": "10/3",
+  "coordinates": [
+   [
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "1",
+    "3",
+    "1"
+   ],
+   [
+    "5/2",
+    "7/2",
+    "3/2"
+   ],
+   [
+    "3",
+    "3",
+    "3/2"
+   ],
+   [
+    "3/2",
+    "7/2",
+    "5/2"
+   ],
+   [
+    "3/2",
+    "3",
+    "3"
+   ],
+   [
+    "5/2",
+    "5/2",
+    "5/2"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 11,
+    "ours": 11,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 7,
+    "ours": 7,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/6 of rhombohedron",
+    "ours": "6 pieces fill the rhombohedron",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-7/18)",
+    "T2": "acos(sqrt(6)/9)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 120,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "rhombohedron",
+     "pieces": 6,
+     "goldberg_count": 6,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 6,
+   "period_volume": "20",
+   "description": "rhombohedron halved by the centre plane (halves exchanged by a half-turn about a 2-fold axis); each half cut by three half-planes"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "3",
+     "1",
+     "1"
+    ],
+    [
+     "1",
+     "3",
+     "1"
+    ],
+    [
+     "1",
+     "1",
+     "3"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "3",
+      "1"
+     ],
+     [
+      "5/2",
+      "7/2",
+      "3/2"
+     ],
+     [
+      "3",
+      "3",
+      "3/2"
+     ],
+     [
+      "3/2",
+      "7/2",
+      "5/2"
+     ],
+     [
+      "3/2",
+      "3",
+      "3"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "3"
+     ],
+     [
+      "3/2",
+      "5/2",
+      "7/2"
+     ],
+     [
+      "3/2",
+      "3",
+      "3"
+     ],
+     [
+      "5/2",
+      "3/2",
+      "7/2"
+     ],
+     [
+      "3",
+      "3/2",
+      "3"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "3",
+      "1",
+      "1"
+     ],
+     [
+      "7/2",
+      "3/2",
+      "5/2"
+     ],
+     [
+      "3",
+      "3/2",
+      "3"
+     ],
+     [
+      "7/2",
+      "5/2",
+      "3/2"
+     ],
+     [
+      "3",
+      "3",
+      "3/2"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ],
+    [
+     [
+      "5",
+      "5",
+      "5"
+     ],
+     [
+      "2",
+      "4",
+      "4"
+     ],
+     [
+      "3/2",
+      "5/2",
+      "7/2"
+     ],
+     [
+      "2",
+      "2",
+      "7/2"
+     ],
+     [
+      "3/2",
+      "7/2",
+      "5/2"
+     ],
+     [
+      "2",
+      "7/2",
+      "2"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ],
+    [
+     [
+      "5",
+      "5",
+      "5"
+     ],
+     [
+      "4",
+      "4",
+      "2"
+     ],
+     [
+      "5/2",
+      "7/2",
+      "3/2"
+     ],
+     [
+      "2",
+      "7/2",
+      "2"
+     ],
+     [
+      "7/2",
+      "5/2",
+      "3/2"
+     ],
+     [
+      "7/2",
+      "2",
+      "2"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ],
+    [
+     [
+      "5",
+      "5",
+      "5"
+     ],
+     [
+      "4",
+      "2",
+      "4"
+     ],
+     [
+      "7/2",
+      "3/2",
+      "5/2"
+     ],
+     [
+      "7/2",
+      "2",
+      "2"
+     ],
+     [
+      "5/2",
+      "3/2",
+      "7/2"
+     ],
+     [
+      "2",
+      "2",
+      "7/2"
+     ],
+     [
+      "5/2",
+      "5/2",
+      "5/2"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-IX": {
+  "symbol": "6-IX",
+  "caption": "Double triangular pyramid, 9 edges, 1/12 of cube",
+  "source": "1977 p. 101",
+  "construction": "\u00a74: one part per cube edge: its two ends, the centres of the two adjoining faces, the cube centre",
+  "reconstruction_ours": false,
+  "parameters": [],
+  "representatives": [
+   [],
+   []
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "A": [
+     "1",
+     "1",
+     "1"
+    ],
+    "B": [
+     "1",
+     "1",
+     "-1"
+    ],
+    "C": [
+     "1",
+     "0",
+     "0"
+    ],
+    "D": [
+     "0",
+     "1",
+     "0"
+    ],
+    "O": [
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 5,
+   "E": 9,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "degrees": [
+    3,
+    3,
+    4,
+    4,
+    4
+   ]
+  },
+  "volume": "2/3",
+  "coordinates": [
+   [
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "1",
+    "-1"
+   ],
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "0"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 9,
+    "ours": 9,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 5,
+    "ours": 5,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/12 of cube",
+    "ours": "12 pieces fill the cube",
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "name: double triangular pyramid",
+    "printed": "5 vertices, 6 triangles",
+    "ours": "(3, 3, 3, 3, 3, 3)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {},
+   "classes": {},
+   "many_term_relations": [],
+   "text": "0 (all dihedral angles rational multiples of pi)"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 456,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "cube",
+     "pieces": 12,
+     "goldberg_count": 12,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 12,
+   "period_volume": "8",
+   "description": "one part per cube edge (rotations of the cube)"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "2"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "-1",
+      "-1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "1",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "-1",
+      "1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "-1",
+      "-1"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "-1",
+      "-1",
+      "1"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "-1"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "-1",
+      "1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-X": {
+  "symbol": "6-X",
+  "caption": "Ungulated quadrilateral pyramid, 10 edges, 1/4 of cube",
+  "source": "1977 p. 101",
+  "construction": "drawing: cube (or rhombohedron) cut by three half-planes at 120 deg about the 3-fold axis, d = (1, a, -1-a) (the text gives this division as \"6-VI\"; see findings)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "r",
+   "s",
+   "a"
+  ],
+  "representatives": [
+   [
+    "2",
+    "0",
+    "1/3"
+   ],
+   [
+    "3",
+    "1",
+    "1/4"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "s",
+     "r",
+     "s"
+    ],
+    [
+     "r + s",
+     "r + s",
+     "2*s"
+    ],
+    [
+     "(a*r + 2*a*s + 2*r + s)/(a + 2)",
+     "(2*a*r + a*s + r + 2*s)/(a + 2)",
+     "3*s*(a + 1)/(a + 2)"
+    ],
+    [
+     "r + 2*s",
+     "r + 2*s",
+     "r + 2*s"
+    ],
+    [
+     "3*s*(a + 1)/(a + 2)",
+     "(a*r + 2*a*s + 2*r + s)/(a + 2)",
+     "(2*a*r + a*s + r + 2*s)/(a + 2)"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 6,
+   "E": 10,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+   ]
+  },
+  "volume": "8/3",
+  "coordinates": [
+   [
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "2",
+    "0"
+   ],
+   [
+    "2",
+    "2",
+    "0"
+   ],
+   [
+    "2",
+    "10/7",
+    "0"
+   ],
+   [
+    "2",
+    "2",
+    "2"
+   ],
+   [
+    "0",
+    "2",
+    "10/7"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 10,
+    "ours": 10,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/4 of cube",
+    "ours": "3 pieces fill the cube / rhombohedron",
+    "verdict": "DIFFERS"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-5*sqrt(78)/78)",
+    "T2": "acos(sqrt(78)/39)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": false,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 159,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "cube / rhombohedron",
+     "pieces": 3,
+     "goldberg_count": 3,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 3,
+   "period_volume": "8",
+   "description": "three 120-degree half-planes about the 3-fold axis"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "2"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "10/7",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "0",
+      "2",
+      "10/7"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "0",
+      "2",
+      "2"
+     ],
+     [
+      "0",
+      "2",
+      "10/7"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "10/7",
+      "0",
+      "2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "2"
+     ],
+     [
+      "10/7",
+      "0",
+      "2"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "2",
+      "10/7",
+      "0"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XI": {
+  "symbol": "6-XI",
+  "caption": "Double triangular pyramid, 9 edges, 1/4 of space-filling octahedron. Same as 6-IX, in special case",
+  "source": "1977 p. 101",
+  "construction": "\u00a75: double pyramid of two cube pyramids (square [-1,1]^2, apexes (0,0,+-1)) cut by two perpendicular planes through the axis, directions (1,m) and (-m,1), 0 <= m < 1",
+  "reconstruction_ours": false,
+  "parameters": [
+   "m"
+  ],
+  "representatives": [
+   [
+    "1/3"
+   ],
+   [
+    "1/2"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "1",
+     "1",
+     "0"
+    ],
+    [
+     "1",
+     "m",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "1"
+    ],
+    [
+     "0",
+     "0",
+     "-1"
+    ],
+    [
+     "-m",
+     "1",
+     "0"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 5,
+   "E": 9,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "degrees": [
+    3,
+    3,
+    4,
+    4,
+    4
+   ]
+  },
+  "volume": "2/3",
+  "coordinates": [
+   [
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "1",
+    "1/3",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "0",
+    "0",
+    "-1"
+   ],
+   [
+    "-1/3",
+    "1",
+    "0"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 9,
+    "ours": 9,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 5,
+    "ours": 5,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/4 of space-filling octahedron",
+    "ours": "4 pieces fill the octahedral double pyramid (two cube pyramids)",
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "name: double triangular pyramid",
+    "printed": "5 vertices, 6 triangles",
+    "ours": "(3, 3, 3, 3, 3, 3)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(sqrt(5)/10)"
+   },
+   "classes": {
+    "T1": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 456,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "octahedral double pyramid (two cube pyramids)",
+     "pieces": 4,
+     "goldberg_count": 4,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 12,
+   "period_volume": "8",
+   "description": "cubes exploded into 6 centre pyramids; the two pyramids on each face form the double pyramid; each double pyramid cut by two perpendicular planes through its axis"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "2"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "1/3",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "-1/3",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "1",
+      "0"
+     ],
+     [
+      "-1/3",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1/3",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "-1",
+      "0"
+     ],
+     [
+      "-1",
+      "-1/3",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "1/3",
+      "-1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "-1",
+      "0"
+     ],
+     [
+      "1/3",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "1",
+      "1/3",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "1",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "4/3"
+     ],
+     [
+      "2",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "1",
+      "-1/3",
+      "2"
+     ]
+    ],
+    [
+     [
+      "1",
+      "-1",
+      "2"
+     ],
+     [
+      "1",
+      "-1/3",
+      "2"
+     ],
+     [
+      "2",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "1",
+      "-1",
+      "2/3"
+     ]
+    ],
+    [
+     [
+      "1",
+      "-1",
+      "0"
+     ],
+     [
+      "1",
+      "-1",
+      "2/3"
+     ],
+     [
+      "2",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "1",
+      "1/3",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "1/3",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "4/3"
+     ]
+    ],
+    [
+     [
+      "1",
+      "1",
+      "2"
+     ],
+     [
+      "1/3",
+      "1",
+      "2"
+     ],
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "2/3"
+     ]
+    ],
+    [
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "2/3"
+     ],
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "-1/3",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "1",
+      "0"
+     ],
+     [
+      "-1/3",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "-1",
+      "1",
+      "4/3"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "1",
+      "2"
+     ],
+     [
+      "-1",
+      "1",
+      "4/3"
+     ],
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "1/3",
+      "1",
+      "2"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XII": {
+  "symbol": "6-XII",
+  "caption": "Truncated quadrilateral pyramid, 12 edges, 1/24 of truncated octahedron",
+  "source": "1977 p. 101",
+  "construction": "\u00a76: truncated octahedron (permutations of (0,+-1,+-2)) exploded from its centre, one part per vertex V = (0,1,2): centre, V, the centres of its three faces and the midpoints of its three edges",
+  "reconstruction_ours": false,
+  "parameters": [],
+  "representatives": [
+   [],
+   []
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "O": [
+     "0",
+     "0",
+     "0"
+    ],
+    "V": [
+     "0",
+     "1",
+     "2"
+    ],
+    "Q": [
+     "0",
+     "0",
+     "2"
+    ],
+    "H1": [
+     "1",
+     "1",
+     "1"
+    ],
+    "H2": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "M1": [
+     "1/2",
+     "1/2",
+     "2"
+    ],
+    "M2": [
+     "-1/2",
+     "1/2",
+     "2"
+    ],
+    "M3": [
+     "0",
+     "3/2",
+     "3/2"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "4/3",
+  "coordinates": [
+   [
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "2"
+   ],
+   [
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "-1",
+    "1",
+    "1"
+   ],
+   [
+    "1/2",
+    "1/2",
+    "2"
+   ],
+   [
+    "-1/2",
+    "1/2",
+    "2"
+   ],
+   [
+    "0",
+    "3/2",
+    "3/2"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/24 of truncated octahedron",
+    "ours": "24 pieces fill the truncated octahedron",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-1/3)"
+   },
+   "classes": {
+    "T1": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 1438,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "truncated octahedron",
+     "pieces": 24,
+     "goldberg_count": 24,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 24,
+   "period_volume": "32",
+   "description": "truncated octahedron (BCC tiling) exploded into 24 parts, one per vertex (rotations)"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "4",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "4",
+     "0"
+    ],
+    [
+     "2",
+     "2",
+     "2"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "2"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "2"
+     ],
+     [
+      "0",
+      "3/2",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "-1",
+      "-2"
+     ],
+     [
+      "0",
+      "0",
+      "-2"
+     ],
+     [
+      "1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "-2"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "-2"
+     ],
+     [
+      "0",
+      "-3/2",
+      "-3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "-2"
+     ],
+     [
+      "0",
+      "0",
+      "-2"
+     ],
+     [
+      "-1",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "-2"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "-2"
+     ],
+     [
+      "0",
+      "3/2",
+      "-3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "-1",
+      "2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "-1",
+      "-1",
+      "1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "2"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "2"
+     ],
+     [
+      "0",
+      "-3/2",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "-1"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "-1"
+     ],
+     [
+      "1/2",
+      "2",
+      "-1/2"
+     ],
+     [
+      "-1/2",
+      "2",
+      "-1/2"
+     ],
+     [
+      "0",
+      "3/2",
+      "-3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "-2",
+      "1"
+     ],
+     [
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "-1",
+      "-1",
+      "1"
+     ],
+     [
+      "1/2",
+      "-2",
+      "1/2"
+     ],
+     [
+      "-1/2",
+      "-2",
+      "1/2"
+     ],
+     [
+      "0",
+      "-3/2",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "-1/2",
+      "2",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "2",
+      "1/2"
+     ],
+     [
+      "0",
+      "3/2",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "-2",
+      "-1"
+     ],
+     [
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1/2",
+      "-2",
+      "-1/2"
+     ],
+     [
+      "1/2",
+      "-2",
+      "-1/2"
+     ],
+     [
+      "0",
+      "-3/2",
+      "-3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "-2"
+     ],
+     [
+      "0",
+      "0",
+      "-2"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "-1",
+      "-1"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "-2"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "-2"
+     ],
+     [
+      "3/2",
+      "0",
+      "-3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "2"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "2"
+     ],
+     [
+      "3/2",
+      "0",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-1",
+      "0",
+      "2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "-1",
+      "-1",
+      "1"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "2"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "2"
+     ],
+     [
+      "-3/2",
+      "0",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-1",
+      "0",
+      "-2"
+     ],
+     [
+      "0",
+      "0",
+      "-2"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "-1"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "-2"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "-2"
+     ],
+     [
+      "-3/2",
+      "0",
+      "-3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "1/2",
+      "2",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "2",
+      "-1/2"
+     ],
+     [
+      "3/2",
+      "3/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "1",
+      "-1",
+      "-1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "1/2",
+      "-2",
+      "-1/2"
+     ],
+     [
+      "1/2",
+      "-2",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "-3/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "-1",
+      "1",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "-1/2",
+      "2",
+      "-1/2"
+     ],
+     [
+      "-1/2",
+      "2",
+      "1/2"
+     ],
+     [
+      "-3/2",
+      "3/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-1",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "-1",
+      "-1",
+      "1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1/2",
+      "-2",
+      "1/2"
+     ],
+     [
+      "-1/2",
+      "-2",
+      "-1/2"
+     ],
+     [
+      "-3/2",
+      "-3/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "1"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "0",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "-1"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "-1",
+      "-1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "3/2",
+      "0",
+      "-3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-2",
+      "0",
+      "-1"
+     ],
+     [
+      "-2",
+      "0",
+      "0"
+     ],
+     [
+      "-1",
+      "1",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "-2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "-3/2",
+      "0",
+      "-3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-2",
+      "0",
+      "1"
+     ],
+     [
+      "-2",
+      "0",
+      "0"
+     ],
+     [
+      "-1",
+      "-1",
+      "1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "-2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "-2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "-3/2",
+      "0",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "1",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "3/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "-1",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "1",
+      "-1",
+      "-1"
+     ],
+     [
+      "2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "3/2",
+      "-3/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-2",
+      "1",
+      "0"
+     ],
+     [
+      "-2",
+      "0",
+      "0"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "-1",
+      "1",
+      "-1"
+     ],
+     [
+      "-2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "-2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "-3/2",
+      "3/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-2",
+      "-1",
+      "0"
+     ],
+     [
+      "-2",
+      "0",
+      "0"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1",
+      "1"
+     ],
+     [
+      "-2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "-2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "-3/2",
+      "-3/2",
+      "0"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XIII": {
+  "symbol": "6-XIII",
+  "caption": "Ungulated quadrilateral pyramid, 12 edges, 1/12 of 16-faced space-filler",
+  "source": "1977 p. 102",
+  "construction": "\u00a77: 16-faced cell (diamond Voronoi cell), its seven-faced part over one hexagon, half-planes cutting the small triangles (hexahedral only through the cap apexes)",
+  "reconstruction_ours": false,
+  "parameters": [],
+  "representatives": [
+   [],
+   []
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "1/2",
+     "3/2",
+     "-1/2"
+    ],
+    [
+     "-1/2",
+     "3/2",
+     "1/2"
+    ],
+    [
+     "1",
+     "1",
+     "-1/2"
+    ],
+    [
+     "-1/2",
+     "1",
+     "1"
+    ],
+    [
+     "1/2",
+     "1/2",
+     "1/2"
+    ],
+    [
+     "1",
+     "1",
+     "-1"
+    ],
+    [
+     "-1",
+     "1",
+     "1"
+    ],
+    [
+     "0",
+     "0",
+     "0"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    5
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "2/3",
+  "coordinates": [
+   [
+    "1/2",
+    "3/2",
+    "-1/2"
+   ],
+   [
+    "-1/2",
+    "3/2",
+    "1/2"
+   ],
+   [
+    "1",
+    "1",
+    "-1/2"
+   ],
+   [
+    "-1/2",
+    "1",
+    "1"
+   ],
+   [
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   [
+    "1",
+    "1",
+    "-1"
+   ],
+   [
+    "-1",
+    "1",
+    "1"
+   ],
+   [
+    "0",
+    "0",
+    "0"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/12 of 16-faced space-filler",
+    "ours": "12 pieces fill the 16-faced space-filler (Voronoi cell of the diamond structure)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(sqrt(6)/3)"
+   },
+   "classes": {
+    "T1": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 1374,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "16-faced space-filler (Voronoi cell of the diamond structure)",
+     "pieces": 12,
+     "goldberg_count": 12,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 24,
+   "period_volume": "16",
+   "description": "diamond structure: two 16-faced cells per FCC cell; each cell = 4 heptahedral parts (cone over each hexagon) x 3"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "2",
+     "0"
+    ],
+    [
+     "2",
+     "0",
+     "2"
+    ],
+    [
+     "0",
+     "2",
+     "2"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1/2",
+      "3/2",
+      "-1/2"
+     ],
+     [
+      "-1/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1/2"
+     ],
+     [
+      "-1/2",
+      "1",
+      "1"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "-3/2",
+      "1/2"
+     ],
+     [
+      "-1/2",
+      "-3/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "-1",
+      "1/2"
+     ],
+     [
+      "-1/2",
+      "-1",
+      "-1"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "3/2",
+      "-1/2"
+     ],
+     [
+      "-1",
+      "1",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "1",
+      "-1"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "-3/2",
+      "-1/2"
+     ],
+     [
+      "1/2",
+      "-3/2",
+      "1/2"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1/2"
+     ],
+     [
+      "1/2",
+      "-1",
+      "1"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "-1/2",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "-1/2"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "3/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "1/2",
+      "-1"
+     ],
+     [
+      "1",
+      "-1",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-3/2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "-3/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "-1",
+      "-1/2",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "1/2"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-3/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "-3/2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "-1",
+      "1/2",
+      "1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1/2"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "3/2"
+     ],
+     [
+      "-1/2",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "-1/2",
+      "1"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "-1/2",
+      "-3/2"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "-3/2"
+     ],
+     [
+      "-1/2",
+      "-1",
+      "-1"
+     ],
+     [
+      "1",
+      "1/2",
+      "-1"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "1/2",
+      "-3/2"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "-3/2"
+     ],
+     [
+      "1/2",
+      "1",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1/2",
+      "-1"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "-1/2",
+      "3/2"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "1/2",
+      "-1",
+      "1"
+     ],
+     [
+      "-1",
+      "1/2",
+      "1"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "-1/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "0",
+      "3/2"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "5/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "5/2",
+      "3/2",
+      "3/2"
+     ],
+     [
+      "2",
+      "0",
+      "1/2"
+     ],
+     [
+      "2",
+      "3/2",
+      "2"
+     ],
+     [
+      "3/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "2",
+      "1/2"
+     ],
+     [
+      "0",
+      "1/2",
+      "2"
+     ],
+     [
+      "1/2",
+      "3/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "5/2",
+      "3/2",
+      "3/2"
+     ],
+     [
+      "5/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "2",
+      "2",
+      "3/2"
+     ],
+     [
+      "2",
+      "1/2",
+      "0"
+     ],
+     [
+      "3/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "3/2"
+     ],
+     [
+      "3/2",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "3/2"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "-1/2",
+      "3/2"
+     ],
+     [
+      "3/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "0",
+      "2"
+     ],
+     [
+      "2",
+      "0",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "5/2",
+      "3/2"
+     ],
+     [
+      "1/2",
+      "5/2",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "2",
+      "2"
+     ],
+     [
+      "0",
+      "2",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "3/2",
+      "3/2"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "5/2",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "5/2",
+      "3/2"
+     ],
+     [
+      "1/2",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "3/2"
+     ],
+     [
+      "3/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "3/2",
+      "-1/2"
+     ],
+     [
+      "3/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "3/2",
+      "0",
+      "0"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "3/2",
+      "5/2"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "5/2"
+     ],
+     [
+      "2",
+      "3/2",
+      "2"
+     ],
+     [
+      "1/2",
+      "0",
+      "2"
+     ],
+     [
+      "3/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "1/2",
+      "5/2"
+     ],
+     [
+      "3/2",
+      "3/2",
+      "5/2"
+     ],
+     [
+      "0",
+      "1/2",
+      "2"
+     ],
+     [
+      "3/2",
+      "2",
+      "2"
+     ],
+     [
+      "1/2",
+      "3/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "1/2",
+      "3/2",
+      "-1/2"
+     ],
+     [
+      "2",
+      "1/2",
+      "0"
+     ],
+     [
+      "1/2",
+      "2",
+      "0"
+     ],
+     [
+      "3/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XIV": {
+  "symbol": "6-XIV",
+  "caption": "Ungulated quadrilateral pyramid, 12 edges, 1/12 of 16-faced space-filler",
+  "source": "1977 p. 102",
+  "construction": "same part; half-planes from d = (1, a, -1-a) not cutting the triangles (-1 < a < 0)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "a"
+  ],
+  "representatives": [
+   [
+    "-1/2"
+   ],
+   [
+    "-1/3"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "3/2",
+     "1/2",
+     "-1/2"
+    ],
+    [
+     "3/2",
+     "a + 1/2",
+     "-a - 1/2"
+    ],
+    [
+     "1/2",
+     "3/2",
+     "-1/2"
+    ],
+    [
+     "-a - 1/2",
+     "3/2",
+     "a + 1/2"
+    ],
+    [
+     "1/2",
+     "1/2",
+     "1/2"
+    ],
+    [
+     "1",
+     "1",
+     "-1"
+    ],
+    [
+     "0",
+     "0",
+     "0"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 7,
+   "E": 11,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    5
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  "volume": "2/3",
+  "coordinates": [
+   [
+    "3/2",
+    "1/2",
+    "-1/2"
+   ],
+   [
+    "3/2",
+    "0",
+    "0"
+   ],
+   [
+    "1/2",
+    "3/2",
+    "-1/2"
+   ],
+   [
+    "0",
+    "3/2",
+    "0"
+   ],
+   [
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   [
+    "1",
+    "1",
+    "-1"
+   ],
+   [
+    "0",
+    "0",
+    "0"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 11,
+    "verdict": "DIFFERS"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 7,
+    "verdict": "DIFFERS"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/12 of 16-faced space-filler",
+    "ours": "12 pieces fill the 16-faced space-filler (Voronoi cell of the diamond structure)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(sqrt(6)/3)"
+   },
+   "classes": {
+    "T1": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 894,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "16-faced space-filler (Voronoi cell of the diamond structure)",
+     "pieces": 12,
+     "goldberg_count": 12,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 24,
+   "period_volume": "16",
+   "description": "diamond structure: two 16-faced cells per FCC cell; each cell = 4 heptahedral parts (cone over each hexagon) x 3"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "2",
+     "0"
+    ],
+    [
+     "2",
+     "0",
+     "2"
+    ],
+    [
+     "0",
+     "2",
+     "2"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "3/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "3/2",
+      "0",
+      "0"
+     ],
+     [
+      "1/2",
+      "3/2",
+      "-1/2"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "0",
+      "0"
+     ],
+     [
+      "1/2",
+      "-3/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "-3/2",
+      "0"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-3/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "-3/2",
+      "0",
+      "0"
+     ],
+     [
+      "-1/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-3/2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "-3/2",
+      "0",
+      "0"
+     ],
+     [
+      "-1/2",
+      "-3/2",
+      "-1/2"
+     ],
+     [
+      "0",
+      "-3/2",
+      "0"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "-1/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "0",
+      "3/2"
+     ],
+     [
+      "3/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "0",
+      "0"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "1/2",
+      "-3/2"
+     ],
+     [
+      "0",
+      "0",
+      "-3/2"
+     ],
+     [
+      "3/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "3/2",
+      "0",
+      "0"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "-1/2",
+      "-3/2"
+     ],
+     [
+      "0",
+      "0",
+      "-3/2"
+     ],
+     [
+      "-3/2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "-3/2",
+      "0",
+      "0"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "0",
+      "3/2"
+     ],
+     [
+      "-3/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "-3/2",
+      "0",
+      "0"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "0",
+      "3/2"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "-1",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "-3/2",
+      "-1/2"
+     ],
+     [
+      "0",
+      "-3/2",
+      "0"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "-3/2"
+     ],
+     [
+      "0",
+      "0",
+      "-3/2"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "-1/2"
+     ],
+     [
+      "-1",
+      "-1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "3/2",
+      "-1/2"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "-3/2"
+     ],
+     [
+      "0",
+      "0",
+      "-3/2"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "-3/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "-3/2",
+      "0"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "0",
+      "3/2"
+     ],
+     [
+      "-1/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "-1/2",
+      "3/2"
+     ],
+     [
+      "1",
+      "-1/2",
+      "1"
+     ],
+     [
+      "-1/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "-1/2",
+      "1",
+      "1"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "-1/2",
+      "1"
+     ],
+     [
+      "5/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "5/2",
+      "1",
+      "1"
+     ],
+     [
+      "3/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "5/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "5/2",
+      "1"
+     ],
+     [
+      "-1/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "-1/2",
+      "1",
+      "1"
+     ],
+     [
+      "1/2",
+      "3/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "5/2",
+      "3/2"
+     ],
+     [
+      "1",
+      "5/2",
+      "1"
+     ],
+     [
+      "5/2",
+      "3/2",
+      "3/2"
+     ],
+     [
+      "5/2",
+      "1",
+      "1"
+     ],
+     [
+      "3/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1/2"
+     ],
+     [
+      "3/2",
+      "-1/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "-1/2",
+      "1"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "1/2",
+      "5/2"
+     ],
+     [
+      "1",
+      "1",
+      "5/2"
+     ],
+     [
+      "1/2",
+      "-1/2",
+      "3/2"
+     ],
+     [
+      "1",
+      "-1/2",
+      "1"
+     ],
+     [
+      "3/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "3/2",
+      "3/2",
+      "5/2"
+     ],
+     [
+      "1",
+      "1",
+      "5/2"
+     ],
+     [
+      "3/2",
+      "5/2",
+      "3/2"
+     ],
+     [
+      "1",
+      "5/2",
+      "1"
+     ],
+     [
+      "1/2",
+      "3/2",
+      "3/2"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "3/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1/2"
+     ],
+     [
+      "1/2",
+      "5/2",
+      "1/2"
+     ],
+     [
+      "1",
+      "5/2",
+      "1"
+     ],
+     [
+      "3/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "-1/2",
+      "1",
+      "1"
+     ],
+     [
+      "1/2",
+      "3/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1/2"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "5/2",
+      "3/2",
+      "3/2"
+     ],
+     [
+      "5/2",
+      "1",
+      "1"
+     ],
+     [
+      "3/2",
+      "3/2",
+      "5/2"
+     ],
+     [
+      "1",
+      "1",
+      "5/2"
+     ],
+     [
+      "3/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "-1/2",
+      "1/2",
+      "3/2"
+     ],
+     [
+      "-1/2",
+      "1",
+      "1"
+     ],
+     [
+      "1/2",
+      "1/2",
+      "5/2"
+     ],
+     [
+      "1",
+      "1",
+      "5/2"
+     ],
+     [
+      "1/2",
+      "3/2",
+      "3/2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "5/2",
+      "1/2",
+      "1/2"
+     ],
+     [
+      "5/2",
+      "1",
+      "1"
+     ],
+     [
+      "3/2",
+      "1/2",
+      "-1/2"
+     ],
+     [
+      "1",
+      "1",
+      "-1/2"
+     ],
+     [
+      "3/2",
+      "3/2",
+      "1/2"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XV": {
+  "symbol": "6-XV",
+  "caption": "Doubly truncated prism, 12 edges, 1/2 of five-faced space-filler 5-XII",
+  "source": "1977 p. 102",
+  "construction": "\u00a78: 5-XII (1974 coordinates, equilateral prism basis) cut through its axis Y-Y by the plane meeting the line of CF at height zeta > 2a + h (it cuts AD only)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "a",
+   "h",
+   "zeta"
+  ],
+  "representatives": [
+   [
+    "1/2",
+    "1",
+    "3"
+   ],
+   [
+    "1/3",
+    "1/2",
+    "2"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "1/2",
+    "0"
+   ],
+   [
+    "1/2",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "3*a/2 + h/2"
+    ],
+    [
+     "0",
+     "1",
+     "2*a"
+    ],
+    [
+     "0",
+     "1",
+     "2*a + h"
+    ],
+    [
+     "0",
+     "(3*a + h)/(-a - h + 2*zeta)",
+     "(3*a + h)*(-2*a - h + 2*zeta)/(-a - h + 2*zeta)"
+    ],
+    [
+     "(3*a + h)/(-a - h + 2*zeta)",
+     "0",
+     "a*(3*a + h)/(-a - h + 2*zeta)"
+    ],
+    [
+     "(2*a - zeta)/(4*a + h - 2*zeta)",
+     "(2*a + h - zeta)/(4*a + h - 2*zeta)",
+     "a*(6*a + 2*h - 3*zeta)/(4*a + h - 2*zeta)"
+    ],
+    [
+     "(2*a + h - zeta)/(4*a + h - 2*zeta)",
+     "(2*a - zeta)/(4*a + h - 2*zeta)",
+     "(a*(3*a + h - zeta) + (a + h)*(3*a + h - 2*zeta))/(4*a + h - 2*zeta)"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    5
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "3/8",
+  "coordinates": [
+   [
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "5/4"
+   ],
+   [
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "0",
+    "1",
+    "2"
+   ],
+   [
+    "0",
+    "5/9",
+    "20/9"
+   ],
+   [
+    "5/9",
+    "0",
+    "5/18"
+   ],
+   [
+    "2/3",
+    "1/3",
+    "2/3"
+   ],
+   [
+    "1/3",
+    "2/3",
+    "11/6"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of 5-XII",
+    "ours": "2 pieces fill the 5-XII",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(sqrt(6)/4)",
+    "T2": "acos(7*sqrt(159)/106)",
+    "T3": "acos(11*sqrt(106)/212)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0",
+    "T3": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2 + (0) (x) T3"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": false,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 418,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "5-XII",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    },
+    {
+     "region": "triangular prism (one screw period of the column)",
+     "pieces": 6,
+     "goldberg_count": 6,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 12,
+   "period_volume": "9/2",
+   "description": "5-XII screw columns of an equilateral prism; each 5-XII halved through its axis Y-Y by a plane meeting only AD of its lateral edges"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "1",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "9/2"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "5/4"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "2"
+     ],
+     [
+      "0",
+      "5/9",
+      "20/9"
+     ],
+     [
+      "5/9",
+      "0",
+      "5/18"
+     ],
+     [
+      "2/3",
+      "1/3",
+      "2/3"
+     ],
+     [
+      "1/3",
+      "2/3",
+      "11/6"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "5/2"
+     ],
+     [
+      "0",
+      "0",
+      "5/4"
+     ],
+     [
+      "1",
+      "0",
+      "3/2"
+     ],
+     [
+      "1",
+      "0",
+      "1/2"
+     ],
+     [
+      "5/9",
+      "0",
+      "5/18"
+     ],
+     [
+      "0",
+      "5/9",
+      "20/9"
+     ],
+     [
+      "1/3",
+      "2/3",
+      "11/6"
+     ],
+     [
+      "2/3",
+      "1/3",
+      "2/3"
+     ]
+    ],
+    [
+     [
+      "1",
+      "0",
+      "3/2"
+     ],
+     [
+      "1",
+      "0",
+      "11/4"
+     ],
+     [
+      "0",
+      "0",
+      "5/2"
+     ],
+     [
+      "0",
+      "0",
+      "7/2"
+     ],
+     [
+      "4/9",
+      "0",
+      "67/18"
+     ],
+     [
+      "4/9",
+      "5/9",
+      "16/9"
+     ],
+     [
+      "0",
+      "2/3",
+      "13/6"
+     ],
+     [
+      "0",
+      "1/3",
+      "10/3"
+     ]
+    ],
+    [
+     [
+      "1",
+      "0",
+      "4"
+     ],
+     [
+      "1",
+      "0",
+      "11/4"
+     ],
+     [
+      "0",
+      "1",
+      "3"
+     ],
+     [
+      "0",
+      "1",
+      "2"
+     ],
+     [
+      "4/9",
+      "5/9",
+      "16/9"
+     ],
+     [
+      "4/9",
+      "0",
+      "67/18"
+     ],
+     [
+      "0",
+      "1/3",
+      "10/3"
+     ],
+     [
+      "0",
+      "2/3",
+      "13/6"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "3"
+     ],
+     [
+      "0",
+      "1",
+      "17/4"
+     ],
+     [
+      "1",
+      "0",
+      "4"
+     ],
+     [
+      "1",
+      "0",
+      "5"
+     ],
+     [
+      "5/9",
+      "4/9",
+      "47/9"
+     ],
+     [
+      "0",
+      "4/9",
+      "59/18"
+     ],
+     [
+      "1/3",
+      "0",
+      "11/3"
+     ],
+     [
+      "2/3",
+      "0",
+      "29/6"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "11/2"
+     ],
+     [
+      "0",
+      "1",
+      "17/4"
+     ],
+     [
+      "0",
+      "0",
+      "9/2"
+     ],
+     [
+      "0",
+      "0",
+      "7/2"
+     ],
+     [
+      "0",
+      "4/9",
+      "59/18"
+     ],
+     [
+      "5/9",
+      "4/9",
+      "47/9"
+     ],
+     [
+      "2/3",
+      "0",
+      "29/6"
+     ],
+     [
+      "1/3",
+      "0",
+      "11/3"
+     ]
+    ],
+    [
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "5/4"
+     ],
+     [
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "1",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "4/9",
+      "20/9"
+     ],
+     [
+      "4/9",
+      "1",
+      "5/18"
+     ],
+     [
+      "1/3",
+      "2/3",
+      "2/3"
+     ],
+     [
+      "2/3",
+      "1/3",
+      "11/6"
+     ]
+    ],
+    [
+     [
+      "1",
+      "1",
+      "5/2"
+     ],
+     [
+      "1",
+      "1",
+      "5/4"
+     ],
+     [
+      "0",
+      "1",
+      "3/2"
+     ],
+     [
+      "0",
+      "1",
+      "1/2"
+     ],
+     [
+      "4/9",
+      "1",
+      "5/18"
+     ],
+     [
+      "1",
+      "4/9",
+      "20/9"
+     ],
+     [
+      "2/3",
+      "1/3",
+      "11/6"
+     ],
+     [
+      "1/3",
+      "2/3",
+      "2/3"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "3/2"
+     ],
+     [
+      "0",
+      "1",
+      "11/4"
+     ],
+     [
+      "1",
+      "1",
+      "5/2"
+     ],
+     [
+      "1",
+      "1",
+      "7/2"
+     ],
+     [
+      "5/9",
+      "1",
+      "67/18"
+     ],
+     [
+      "5/9",
+      "4/9",
+      "16/9"
+     ],
+     [
+      "1",
+      "1/3",
+      "13/6"
+     ],
+     [
+      "1",
+      "2/3",
+      "10/3"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "4"
+     ],
+     [
+      "0",
+      "1",
+      "11/4"
+     ],
+     [
+      "1",
+      "0",
+      "3"
+     ],
+     [
+      "1",
+      "0",
+      "2"
+     ],
+     [
+      "5/9",
+      "4/9",
+      "16/9"
+     ],
+     [
+      "5/9",
+      "1",
+      "67/18"
+     ],
+     [
+      "1",
+      "2/3",
+      "10/3"
+     ],
+     [
+      "1",
+      "1/3",
+      "13/6"
+     ]
+    ],
+    [
+     [
+      "1",
+      "0",
+      "3"
+     ],
+     [
+      "1",
+      "0",
+      "17/4"
+     ],
+     [
+      "0",
+      "1",
+      "4"
+     ],
+     [
+      "0",
+      "1",
+      "5"
+     ],
+     [
+      "4/9",
+      "5/9",
+      "47/9"
+     ],
+     [
+      "1",
+      "5/9",
+      "59/18"
+     ],
+     [
+      "2/3",
+      "1",
+      "11/3"
+     ],
+     [
+      "1/3",
+      "1",
+      "29/6"
+     ]
+    ],
+    [
+     [
+      "1",
+      "0",
+      "11/2"
+     ],
+     [
+      "1",
+      "0",
+      "17/4"
+     ],
+     [
+      "1",
+      "1",
+      "9/2"
+     ],
+     [
+      "1",
+      "1",
+      "7/2"
+     ],
+     [
+      "1",
+      "5/9",
+      "59/18"
+     ],
+     [
+      "4/9",
+      "5/9",
+      "47/9"
+     ],
+     [
+      "1/3",
+      "1",
+      "29/6"
+     ],
+     [
+      "2/3",
+      "1",
+      "11/3"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XVI": {
+  "symbol": "6-XVI",
+  "caption": "Double triangular pyramid, 9 edges, join of two Sommerville tetrahedra No. 4",
+  "source": "1977 p. 102; 1976 pp. 518-519 (the clam)",
+  "construction": "\u00a79 / 1976 \u00a72: two No. 4 of adjacent No. 1 tetrahedra fused at their common face",
+  "reconstruction_ours": false,
+  "parameters": [],
+  "representatives": [
+   [],
+   []
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "L1": [
+     "-1",
+     "0",
+     "0"
+    ],
+    "L2": [
+     "1",
+     "0",
+     "0"
+    ],
+    "Ap": [
+     "0",
+     "1",
+     "1"
+    ],
+    "c1": [
+     "0",
+     "0",
+     "1/2"
+    ],
+    "c2": [
+     "0",
+     "1/2",
+     "0"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 5,
+   "E": 9,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "degrees": [
+    3,
+    3,
+    4,
+    4,
+    4
+   ]
+  },
+  "volume": "1/3",
+  "coordinates": [
+   [
+    "-1",
+    "0",
+    "0"
+   ],
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "0",
+    "0",
+    "1/2"
+   ],
+   [
+    "0",
+    "1/2",
+    "0"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 9,
+    "ours": 9,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 5,
+    "ours": 5,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "name: double triangular pyramid",
+    "printed": "5 vertices, 6 triangles",
+    "ours": "(3, 3, 3, 3, 3, 3)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-sqrt(6)/6)"
+   },
+   "classes": {
+    "T1": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 2058,
+   "overlaps": [],
+   "containers": [],
+   "ok": true,
+   "n_pieces": 12,
+   "period_volume": "4",
+   "description": "Sommerville No. 1 honeycomb; every No. 1 exploded into four No. 4; the two No. 4 on each common face fused (one clam per face)"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "1",
+     "1",
+     "1"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1/2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1/2"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "1/2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1/2",
+      "0"
+     ],
+     [
+      "-1/2",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1/2",
+      "0"
+     ],
+     [
+      "1/2",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "-1/2"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "1/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "-1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "-1/2",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "1/2",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "3",
+      "1"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "2",
+      "1"
+     ]
+    ],
+    [
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "3",
+      "1"
+     ],
+     [
+      "3",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "1/2"
+     ],
+     [
+      "5/2",
+      "2",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "1/2"
+     ],
+     [
+      "3/2",
+      "1",
+      "0"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XVII": {
+  "symbol": "6-XVII",
+  "caption": "Ungulated quadrilateral pyramid 10 edges, 1/2 of double triangular pyramid",
+  "source": "1977 p. 102; 1976 p. 520",
+  "construction": "\u00a79 / 1976 \u00a73: the clam cut by a plane through its axis not containing an edge (normal (1, t, -t), t != 0)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "t"
+  ],
+  "representatives": [
+   [
+    "1"
+   ],
+   [
+    "1/3"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "t/(t + 2)",
+     "0",
+     "1/(t + 2)"
+    ],
+    [
+     "0",
+     "1/2",
+     "0"
+    ],
+    [
+     "-t/(t + 2)",
+     "1/(t + 2)",
+     "0"
+    ],
+    [
+     "0",
+     "1",
+     "1"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 6,
+   "E": 10,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+   ]
+  },
+  "volume": "1/6",
+  "coordinates": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "1/3",
+    "0",
+    "1/3"
+   ],
+   [
+    "0",
+    "1/2",
+    "0"
+   ],
+   [
+    "-1/3",
+    "1/3",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "1"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 10,
+    "ours": 10,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of double triangular pyramid (6-XVI)",
+    "ours": "2 pieces fill the clam (6-XVI)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-sqrt(6)/6)",
+    "T2": "acos(sqrt(3)/3)",
+    "T3": "acos(sqrt(2)/3)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0",
+    "T3": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2 + (0) (x) T3"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": false,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 3771,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "clam (6-XVI)",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 24,
+   "period_volume": "4",
+   "description": "clam tiling; every clam cut by the plane through its axis with normal (1, t, -t) (image under the proper motion carrying the reference clam)"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "1",
+     "1",
+     "1"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1/3",
+      "0",
+      "1/3"
+     ],
+     [
+      "0",
+      "1/2",
+      "0"
+     ],
+     [
+      "-1/3",
+      "1/3",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1/2"
+     ],
+     [
+      "1/3",
+      "0",
+      "1/3"
+     ],
+     [
+      "-1/3",
+      "1/3",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1/3",
+      "1/3",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1/2"
+     ],
+     [
+      "-1/3",
+      "0",
+      "-1/3"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1/2",
+      "0"
+     ],
+     [
+      "1/3",
+      "1/3",
+      "0"
+     ],
+     [
+      "-1/3",
+      "0",
+      "-1/3"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "-1/3",
+      "1",
+      "-1/3"
+     ],
+     [
+      "0",
+      "1/2",
+      "0"
+     ],
+     [
+      "0",
+      "2/3",
+      "1/3"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "-1/2",
+      "1",
+      "0"
+     ],
+     [
+      "-1/3",
+      "1",
+      "-1/3"
+     ],
+     [
+      "0",
+      "2/3",
+      "1/3"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "2/3",
+      "-1/3"
+     ],
+     [
+      "1/2",
+      "1",
+      "0"
+     ],
+     [
+      "1/3",
+      "1",
+      "1/3"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "1/2",
+      "0"
+     ],
+     [
+      "0",
+      "2/3",
+      "-1/3"
+     ],
+     [
+      "1/3",
+      "1",
+      "1/3"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1/3",
+      "2",
+      "-1/3"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "-1/3",
+      "5/3",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "-1/2"
+     ],
+     [
+      "1/3",
+      "2",
+      "-1/3"
+     ],
+     [
+      "-1/3",
+      "5/3",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ]
+    ],
+    [
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1/3",
+      "5/3",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "1/2"
+     ],
+     [
+      "-1/3",
+      "2",
+      "1/3"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "1/3",
+      "5/3",
+      "0"
+     ],
+     [
+      "-1/3",
+      "2",
+      "1/3"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "-1/3",
+      "1",
+      "1/3"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "0",
+      "4/3",
+      "-1/3"
+     ],
+     [
+      "-1",
+      "2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "-1/2",
+      "1",
+      "0"
+     ],
+     [
+      "-1/3",
+      "1",
+      "1/3"
+     ],
+     [
+      "0",
+      "4/3",
+      "-1/3"
+     ],
+     [
+      "-1",
+      "2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "4/3",
+      "1/3"
+     ],
+     [
+      "1/2",
+      "1",
+      "0"
+     ],
+     [
+      "1/3",
+      "1",
+      "-1/3"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ],
+     [
+      "0",
+      "4/3",
+      "1/3"
+     ],
+     [
+      "1/3",
+      "1",
+      "-1/3"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "2",
+      "3",
+      "1"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "5/3",
+      "7/3",
+      "1"
+     ],
+     [
+      "2",
+      "2",
+      "1/2"
+     ],
+     [
+      "2",
+      "5/3",
+      "2/3"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "3/2",
+      "2",
+      "1"
+     ],
+     [
+      "5/3",
+      "7/3",
+      "1"
+     ],
+     [
+      "2",
+      "5/3",
+      "2/3"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "2",
+      "3",
+      "1"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "2",
+      "7/3",
+      "2/3"
+     ],
+     [
+      "5/2",
+      "2",
+      "1"
+     ],
+     [
+      "7/3",
+      "5/3",
+      "1"
+     ],
+     [
+      "3",
+      "2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "2",
+      "2",
+      "1/2"
+     ],
+     [
+      "2",
+      "7/3",
+      "2/3"
+     ],
+     [
+      "7/3",
+      "5/3",
+      "1"
+     ],
+     [
+      "3",
+      "2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "2/3",
+      "2/3",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1/2"
+     ],
+     [
+      "1",
+      "4/3",
+      "1/3"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1/2",
+      "1",
+      "0"
+     ],
+     [
+      "2/3",
+      "2/3",
+      "0"
+     ],
+     [
+      "1",
+      "4/3",
+      "1/3"
+     ],
+     [
+      "0",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "2/3",
+      "1/3"
+     ],
+     [
+      "3/2",
+      "1",
+      "0"
+     ],
+     [
+      "4/3",
+      "4/3",
+      "0"
+     ],
+     [
+      "2",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1/2"
+     ],
+     [
+      "1",
+      "2/3",
+      "1/3"
+     ],
+     [
+      "4/3",
+      "4/3",
+      "0"
+     ],
+     [
+      "2",
+      "1",
+      "1"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XVIII": {
+  "symbol": "6-XVIII",
+  "caption": "Truncated pentagonal prism, 12 edges, 1/2 of prism of rectangular isosceles pentagon section",
+  "source": "1977 p. 102",
+  "construction": "\u00a74: prism (right, or inclined along the base edge) on the house pentagon (-w,0),(w,0),(w,b),(0,b+c),(-w,b), cut by a plane through its axis of symmetry (hexahedral only for the plane through the two wall edges, as drawn)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "w",
+   "b",
+   "c",
+   "L",
+   "dx"
+  ],
+  "representatives": [
+   [
+    "1",
+    "1",
+    "1",
+    "3",
+    "0"
+   ],
+   [
+    "2",
+    "1",
+    "3",
+    "2",
+    "1"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "w",
+     "0",
+     "0"
+    ],
+    [
+     "dx + w",
+     "0",
+     "L"
+    ],
+    [
+     "-w",
+     "0",
+     "0"
+    ],
+    [
+     "w",
+     "b",
+     "0"
+    ],
+    [
+     "dx + w",
+     "b",
+     "L"
+    ],
+    [
+     "-w",
+     "b",
+     "0"
+    ],
+    [
+     "0",
+     "b + c",
+     "0"
+    ],
+    [
+     "dx/2",
+     "b + c",
+     "L/2"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    5
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "9/2",
+  "coordinates": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "1",
+    "0",
+    "3"
+   ],
+   [
+    "-1",
+    "0",
+    "0"
+   ],
+   [
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "1",
+    "1",
+    "3"
+   ],
+   [
+    "-1",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "2",
+    "0"
+   ],
+   [
+    "0",
+    "2",
+    "3/2"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of pentagonal prism",
+    "ours": "2 pieces fill the prism",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(3*sqrt(13)/13)",
+    "T2": "acos(-3*sqrt(26)/26)"
+   },
+   "classes": {
+    "T1": "0",
+    "T2": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1 + (0) (x) T2"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": false,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 98,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "prism",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 4,
+   "period_volume": "18",
+   "description": "halves exchanged by the half-turn about the prism axis; house prisms: P and its half-turn about the axis through the midpoint of a roof edge (parallel to the lateral edges) give the columns"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "3",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "3"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "3"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "3"
+     ],
+     [
+      "-1",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "0",
+      "3"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "3"
+     ],
+     [
+      "-1",
+      "1",
+      "3"
+     ],
+     [
+      "-1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "3"
+     ],
+     [
+      "0",
+      "2",
+      "3"
+     ],
+     [
+      "0",
+      "2",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "3",
+      "0"
+     ],
+     [
+      "0",
+      "3",
+      "3"
+     ],
+     [
+      "2",
+      "3",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "3"
+     ],
+     [
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "3/2"
+     ]
+    ],
+    [
+     [
+      "2",
+      "3",
+      "3"
+     ],
+     [
+      "2",
+      "3",
+      "0"
+     ],
+     [
+      "0",
+      "3",
+      "3"
+     ],
+     [
+      "2",
+      "2",
+      "3"
+     ],
+     [
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "3"
+     ],
+     [
+      "1",
+      "1",
+      "3"
+     ],
+     [
+      "1",
+      "1",
+      "3/2"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XIX": {
+  "symbol": "6-XIX",
+  "caption": "Ungulated triangular prism, 12 edges, 1/2 of prism of isosceles triangular section",
+  "source": "1977 p. 102",
+  "construction": "\u00a74: prism on the isosceles triangle (-w,0),(w,0),(0,c), cut through its axis by the plane meeting the ends at x = -e and x = dx + e (0 < e < w: both bases cut)",
+  "reconstruction_ours": false,
+  "parameters": [
+   "w",
+   "c",
+   "L",
+   "dx",
+   "e"
+  ],
+  "representatives": [
+   [
+    "1",
+    "2",
+    "2",
+    "0",
+    "1/2"
+   ],
+   [
+    "2",
+    "1",
+    "3",
+    "1",
+    "1"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "H",
+   "vertex_formulas": [
+    [
+     "w",
+     "0",
+     "0"
+    ],
+    [
+     "dx + w",
+     "0",
+     "L"
+    ],
+    [
+     "-e",
+     "0",
+     "0"
+    ],
+    [
+     "dx + e",
+     "0",
+     "L"
+    ],
+    [
+     "0",
+     "c",
+     "0"
+    ],
+    [
+     "dx/2",
+     "c",
+     "L/2"
+    ],
+    [
+     "dx + e",
+     "c*(-e + w)/w",
+     "L"
+    ],
+    [
+     "-e",
+     "c*(-e + w)/w",
+     "0"
+    ]
+   ],
+   "second_point_vertices_agree": true,
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    5
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "2",
+  "coordinates": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "1",
+    "0",
+    "2"
+   ],
+   [
+    "-1/2",
+    "0",
+    "0"
+   ],
+   [
+    "1/2",
+    "0",
+    "2"
+   ],
+   [
+    "0",
+    "2",
+    "0"
+   ],
+   [
+    "0",
+    "2",
+    "1"
+   ],
+   [
+    "1/2",
+    "1",
+    "2"
+   ],
+   [
+    "-1/2",
+    "1",
+    "0"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of triangular prism",
+    "ours": "2 pieces fill the prism",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(3/5)"
+   },
+   "classes": {
+    "T1": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": false,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 185,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "prism",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 4,
+   "period_volume": "8",
+   "description": "halves exchanged by the half-turn about the prism axis; triangle prism and its half-turn about the midline of a side give parallelogram columns"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "1",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "2"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "2"
+     ],
+     [
+      "-1/2",
+      "0",
+      "0"
+     ],
+     [
+      "1/2",
+      "0",
+      "2"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "1/2",
+      "1",
+      "2"
+     ],
+     [
+      "-1/2",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "-1",
+      "0",
+      "2"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "1/2",
+      "0",
+      "2"
+     ],
+     [
+      "-1/2",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "2"
+     ],
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "-1/2",
+      "1",
+      "0"
+     ],
+     [
+      "1/2",
+      "1",
+      "2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "2"
+     ],
+     [
+      "3/2",
+      "2",
+      "0"
+     ],
+     [
+      "1/2",
+      "2",
+      "2"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "1/2",
+      "1",
+      "2"
+     ],
+     [
+      "3/2",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "2",
+      "2",
+      "2"
+     ],
+     [
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "1/2",
+      "2",
+      "2"
+     ],
+     [
+      "3/2",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "3/2",
+      "1",
+      "0"
+     ],
+     [
+      "1/2",
+      "1",
+      "2"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XX": {
+  "symbol": "6-XX",
+  "caption": "Double triangular pyramid, 9 edges, combination of Sommerville No. 2 and Sommerville No. 4, 1/2 of diamond-seven",
+  "source": "1977 p. 103; 1976 pp. 521-523",
+  "construction": "\u00a710 / 1976 \u00a75: diamond-seven (No. 1 + a No. 4 on each face at one long edge) cut by the plane through the long diagonal of the diamond",
+  "reconstruction_ours": false,
+  "parameters": [],
+  "representatives": [
+   [],
+   []
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "L0": [
+     "-1",
+     "0",
+     "0"
+    ],
+    "R0": [
+     "1",
+     "0",
+     "0"
+    ],
+    "B0": [
+     "0",
+     "0",
+     "1"
+    ],
+    "T": [
+     "0",
+     "1",
+     "1"
+    ],
+    "M": [
+     "0",
+     "1/2",
+     "0"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 5,
+   "E": 9,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "degrees": [
+    3,
+    3,
+    4,
+    4,
+    4
+   ]
+  },
+  "volume": "1/2",
+  "coordinates": [
+   [
+    "-1",
+    "0",
+    "0"
+   ],
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "0",
+    "1/2",
+    "0"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 9,
+    "ours": 9,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 5,
+    "ours": 5,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/2 of diamond-seven",
+    "ours": "2 pieces fill the diamond-seven (halves exchanged by the half-turn about its axis)",
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "name: double triangular pyramid",
+    "printed": "5 vertices, 6 triangles",
+    "ours": "(3, 3, 3, 3, 3, 3)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-2/3)"
+   },
+   "classes": {
+    "T1": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 1111,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "diamond-seven (halves exchanged by the half-turn about its axis)",
+     "pieces": 2,
+     "goldberg_count": 2,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 8,
+   "period_volume": "4",
+   "description": "Sommerville No. 1 honeycomb: the tetrahedra with long edges along x and y (or y and z) halved (No. 2), each half fused with a No. 4 of a neighbouring x-z tetrahedron"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "1",
+     "1",
+     "1"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "3",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "3/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "3",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "2",
+      "3",
+      "1"
+     ],
+     [
+      "2",
+      "5/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "3/2",
+      "1"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1/2",
+      "1"
+     ]
+    ],
+    [
+     [
+      "2",
+      "1",
+      "-1"
+     ],
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "1/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "2",
+      "1",
+      "-1"
+     ],
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "3/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1/2",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "3/2",
+      "0"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XX-0": {
+  "symbol": "6-XX-0",
+  "caption": "Double triangular pyramid, 9 edges, 1/4 of square prism",
+  "source": "1977 p. 103",
+  "construction": "NOT IN THE TEXT. Reconstruction (ours): 6-XX stretched by lambda along its right-angle edge B0-T; 6-XX-0-s = lambda 1",
+  "reconstruction_ours": true,
+  "parameters": [
+   "lam"
+  ],
+  "representatives": [
+   [
+    "2"
+   ],
+   [
+    "1/2"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "L0": [
+     "-1",
+     "0",
+     "0"
+    ],
+    "R0": [
+     "1",
+     "0",
+     "0"
+    ],
+    "B0": [
+     "0",
+     "0",
+     "1"
+    ],
+    "T": [
+     "0",
+     "lam",
+     "1"
+    ],
+    "M": [
+     "0",
+     "lam/2",
+     "0"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 5,
+   "E": 9,
+   "F": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "degrees": [
+    3,
+    3,
+    4,
+    4,
+    4
+   ]
+  },
+  "volume": "1",
+  "coordinates": [
+   [
+    "-1",
+    "0",
+    "0"
+   ],
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "0",
+    "2",
+    "1"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 9,
+    "ours": 9,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 5,
+    "ours": 5,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "name: double triangular pyramid",
+    "printed": "5 vertices, 6 triangles",
+    "ours": "(3, 3, 3, 3, 3, 3)",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {
+    "T1": "acos(-1/3)"
+   },
+   "classes": {
+    "T1": "0"
+   },
+   "many_term_relations": [],
+   "text": "(0) (x) T1"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 1111,
+   "overlaps": [],
+   "containers": [],
+   "ok": true,
+   "n_pieces": 8,
+   "period_volume": "8",
+   "description": "the 6-XX tiling stretched by the factor lambda along y (every motion relating its pieces maps the y direction to itself, so congruence survives the stretch)"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "2",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "4",
+     "0"
+    ],
+    [
+     "1",
+     "2",
+     "1"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "1",
+      "4",
+      "0"
+     ],
+     [
+      "3",
+      "4",
+      "0"
+     ],
+     [
+      "2",
+      "4",
+      "1"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "2",
+      "3",
+      "0"
+     ]
+    ],
+    [
+     [
+      "1",
+      "4",
+      "0"
+     ],
+     [
+      "3",
+      "4",
+      "0"
+     ],
+     [
+      "2",
+      "4",
+      "1"
+     ],
+     [
+      "2",
+      "6",
+      "1"
+     ],
+     [
+      "2",
+      "5",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "4",
+      "0"
+     ],
+     [
+      "1",
+      "3",
+      "1"
+     ]
+    ],
+    [
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ]
+    ],
+    [
+     [
+      "2",
+      "2",
+      "-1"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "2",
+      "2",
+      "-1"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "4",
+      "0"
+     ],
+     [
+      "2",
+      "3",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "0",
+      "2",
+      "-1"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    [
+     [
+      "0",
+      "2",
+      "1"
+     ],
+     [
+      "0",
+      "2",
+      "-1"
+     ],
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "4",
+      "0"
+     ],
+     [
+      "0",
+      "3",
+      "0"
+     ]
+    ]
+   ]
+  }
+ },
+ "6-XXI": {
+  "symbol": "6-XXI",
+  "caption": "(1980 p. 377) six-faced fragments of the seven-cube cluster, \"frustums of rhombic pyramids\"",
+  "source": "1980 pp. 375-377",
+  "construction": "1980: cube of edge 2 less a corner cube, compressed or expanded by lambda along the 3-fold axis, cut by three half-planes through the axis and edges",
+  "reconstruction_ours": false,
+  "parameters": [
+   "lam"
+  ],
+  "representatives": [
+   [
+    "1"
+   ],
+   [
+    "1/2"
+   ]
+  ],
+  "metric_G": [
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ]
+  ],
+  "symbolic": {
+   "kind": "V",
+   "faces_planar_for_all_parameters": true,
+   "coords": {
+    "A": [
+     "0",
+     "0",
+     "0"
+    ],
+    "B": [
+     "2*lam/3 + 4/3",
+     "2*lam/3 - 2/3",
+     "2*lam/3 - 2/3"
+    ],
+    "C": [
+     "4*lam/3 + 2/3",
+     "4*lam/3 + 2/3",
+     "4*lam/3 - 4/3"
+    ],
+    "D": [
+     "2*lam/3 - 2/3",
+     "2*lam/3 + 4/3",
+     "2*lam/3 - 2/3"
+    ],
+    "E": [
+     "lam",
+     "lam",
+     "lam"
+    ],
+    "F": [
+     "4*lam/3 + 2/3",
+     "4*lam/3 - 1/3",
+     "4*lam/3 - 1/3"
+    ],
+    "G": [
+     "5*lam/3 + 1/3",
+     "5*lam/3 + 1/3",
+     "5*lam/3 - 2/3"
+    ],
+    "Hh": [
+     "4*lam/3 - 1/3",
+     "4*lam/3 + 2/3",
+     "4*lam/3 - 1/3"
+    ]
+   },
+   "same_type_at_both_points": true
+  },
+  "type": {
+   "V": 8,
+   "E": 12,
+   "F": 6,
+   "faces": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "volume": "7/3",
+  "coordinates": [
+   [
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "2",
+    "0",
+    "0"
+   ],
+   [
+    "2",
+    "2",
+    "0"
+   ],
+   [
+    "0",
+    "2",
+    "0"
+   ],
+   [
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "2",
+    "1",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1"
+   ],
+   [
+    "1",
+    "2",
+    "1"
+   ]
+  ],
+  "table": [
+   {
+    "cell": "edges",
+    "printed": 12,
+    "ours": 12,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "vertices = edges - 4 (Euler, p. 99)",
+    "printed": 8,
+    "ours": 8,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "six faces",
+    "printed": 6,
+    "ours": 6,
+    "verdict": "MATCH"
+   },
+   {
+    "cell": "fraction",
+    "printed": "1/3 of seven-cube cluster",
+    "ours": "3 pieces fill the seven-cube cluster",
+    "verdict": "MATCH"
+   }
+  ],
+  "dehn": {
+   "zero": true,
+   "basis": {},
+   "classes": {},
+   "many_term_relations": [],
+   "text": "0 (all dihedral angles rational multiples of pi)"
+  },
+  "dehn_zero_both_points": true,
+  "certificate": {
+   "congruent": true,
+   "hands": [
+    "direct"
+   ],
+   "achiral": true,
+   "volume_sum_equals_period": true,
+   "pairs_tested": 466,
+   "overlaps": [],
+   "containers": [
+    {
+     "region": "seven-cube cluster",
+     "pieces": 3,
+     "goldberg_count": 3,
+     "inside": true,
+     "disjoint": true,
+     "volume_equal": true,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "n_pieces": 3,
+   "period_volume": "7",
+   "description": "seven-cube cluster (cube of edge 2 less a corner cube) tiles by the translations of the lattice (1,0,3), (0,1,5), (0,0,7) (the seven cubes are distinct mod this lattice); compressed or expanded along the 3-fold axis; each cluster cut by three 120-degree half-planes through edges"
+  },
+  "region_checks_ok": true,
+  "certificate_data": {
+   "lattice": [
+    [
+     "1",
+     "0",
+     "3"
+    ],
+    [
+     "0",
+     "1",
+     "5"
+    ],
+    [
+     "0",
+     "0",
+     "7"
+    ]
+   ],
+   "pieces": [
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "1",
+      "2",
+      "1"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "2",
+      "2"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "2",
+      "1"
+     ],
+     [
+      "1",
+      "2",
+      "2"
+     ],
+     [
+      "1",
+      "1",
+      "2"
+     ]
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "2",
+      "0",
+      "2"
+     ],
+     [
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "1",
+      "1",
+      "2"
+     ],
+     [
+      "2",
+      "1",
+      "2"
+     ],
+     [
+      "2",
+      "1",
+      "1"
+     ]
+    ]
+   ]
+  }
+ },
+ "_extra_checks": [
+  {
+   "claim": "6-II-1 halved by its mirror y = 0 is the pentahedron 5-II-1 (1972) with h0 = h/2",
+   "check": "vertex sets equal at p,q,s,h = 2,1,1/4,3: True",
+   "verdict": "MATCH"
+  },
+  {
+   "claim": "step 2a (2026-12-05-residual-goldberg): the TRD hexahedron (two trapezoid pyramids side to side) is Goldberg 6-II-0",
+   "check": "6-II-0 with q = sqrt3 p (rhombus angle 120 deg at the corner whose lateral edge vanishes, 60 deg at the others), s = 1/sqrt2, rhombus side 1/sqrt3, h = 2 s p = 1/sqrt6 (construction in units p, q, s p: True); distance-preserving vertex map onto shape (c): {'A': 'F', 'B': 'B', 'C': 'A', 'D': 'D', 'E': 'G', 'F': 'C', 'H': 'E'}",
+   "verdict": "CONGRUENT: the TRD hexahedron is 6-II-0 with rhombus angles 120/60 deg and s = 1/sqrt2"
+  },
+  {
+   "claim": "1977 p. 103: the cut through the axis gives 6-III-1, 6-III-2 (four faces cut) and 6-III-3, 6-III-4 (two vertices); the table has 6-III-1 and 6-III-0",
+   "check": "k < x0/m: 8 vertices, 12 edges, 6 faces (4, 4, 4, 4, 4, 4); k = x0/m (two bottom vertices): 7 vertices, 11 edges, 6 faces (3, 3, 4, 4, 4, 4); x0/m < k < X/m: 10 vertices, 15 edges, 7 faces (3, 3, 4, 4, 5, 5, 6); k = X/m (two top vertices): 7 vertices, 11 edges, 6 faces (3, 3, 4, 4, 4, 4); k > X/m: 8 vertices, 12 edges, 6 faces (4, 4, 4, 4, 4, 4)",
+   "verdict": "FOUR hexahedral cases (12, 11, 11, 12 edges) and a heptahedral range between; the table shows k < x0/m (6-III-1) and k = x0/m (6-III-0)"
+  },
+  {
+   "claim": "1977 p. 104: the 6-VII division (cutting the small triangles) and the 6-VIII division are each an infinite class",
+   "check": "a = -2: V 7, E 11, F 6; a = -1: V 6, E 10, F 6; a = -3/4: V 9, E 14, F 7; a = -1/2: V 8, E 12, F 6; a = -1/4: V 9, E 14, F 7; a = 0: V 6, E 10, F 6; a = 1: V 7, E 11, F 6 (d = (1, a, -1-a); a = -1/2 is the half-plane through the edge at the 3-fold vertex)",
+   "verdict": "6-VIII (11 edges): open range a > 0 or a < -1, infinite class: MATCH. 6-VII (12 edges): only a = -1/2; every other position that cuts the triangles gives a heptahedron (9 vertices, 14 edges). The 6-VII class varies only with the rhombohedron angle."
+  },
+  {
+   "claim": "1977 p. 106 and Fig. 2: (6-VII) + (6-VIII) = (5-IV)",
+   "check": "5-IV (r,s = 3,1) cut by the centre plane: near part 7 V / 11 E, equals the 6-VIII member with d = (-4/3, 2/3, 2/3): True; far part 8 V / 12 E, congruent to 6-VII: direct",
+   "verdict": "MATCH"
+  },
+  {
+   "claim": "1977 p. 104: the house prism \"can be cut by a plane through this axis into two congruent six-faced space-fillers\" (6-XVIII)",
+   "check": "meets the ends at x = -+1/2: V 10, E 15, F 7; meets the ends at x = -+1: V 8, E 12, F 6; meets the ends at x = -+3/2: V 10, E 15, F 7; meets the ends at x = -+2: V 10, E 15, F 7 (half-width w = 1)",
+   "verdict": "hexahedral only for the plane through the two wall edges (x = -+w); every other plane through the axis gives heptahedra. The free parameters are those of the pentagon and the prism (w, b, c, L, dx; four up to scale), not the position of the cut."
+  },
+  {
+   "claim": "1977 p. 104: the isosceles triangle prism cut through its axis gives 6-XIX (an infinite class)",
+   "check": "e = 0: V 6, E 9, F 5; e = 1/4: V 8, E 12, F 6; e = 1/2: V 8, E 12, F 6; e = 3/4: V 8, E 12, F 6; e = 1: V 5, E 8, F 5; e = 3/2: V 6, E 9, F 5 (w = 1)",
+   "verdict": "hexahedral for 0 < e < w (both bases cut): infinite class MATCH; e = 0 (mirror plane) and e >= w give pentahedra"
+  },
+  {
+   "claim": "1977 p. 101: 6-XI \"Same as 6-IX, in special case\"",
+   "check": "6-XI with m = 0 against 6-IX: direct",
+   "verdict": "MATCH"
+  },
+  {
+   "claim": "1977 p. 104 (text, \"6-X\"): \"a vertex of the cube, the three vertices at the other ends of the face diagonals, and the center\"",
+   "check": "hull of these five points: 5 vertices, 4 faces, volume 8/3 (cube 8: 1/4 would be 2); it is the inscribed regular tetrahedron, the centre is interior",
+   "verdict": "IMPOSSIBLE as written; with \"edges\" for \"face diagonals\" it is the drawn 6-VI (4 parts, 9 edges, 1/4 of cube; certificate below)"
+  },
+  {
+   "claim": "1977 p. 101 (caption 6-X): \"Ungulated quadrilateral pyramid, 10 edges, 1/4 of cube\"; p. 104 text: three half-planes give \"6-VI\" (three parts), the four-part division is \"6-X\"",
+   "check": "three 120-degree half-planes (generic): (3, 3, 3, 3, 4, 4), volume 8/3 of 8 = 1/3; the drawn 6-X has two cube vertices at the ends of a diagonal, two more cube vertices and two points on edges (6 vertices, 10 edges), as this division",
+   "verdict": "caption fraction 1/4 DIFFERS (1/3); the text attaches the two divisions to the wrong symbols (6-VI <-> 6-X)"
+  },
+  {
+   "claim": "1977 p. 105: \"The vertices of a part are the center and a vertex of the truncated octahedron, and the centers of the faces adjacent to this vertex\"",
+   "check": "hull of these five points: 5 vertices, 9 edges, volume 1; the 1/24 part (volume 4/3 = 32/24) has also the midpoints of the three edges at the vertex: 8 vertices, 12 edges",
+   "verdict": "INCOMPLETE as written (five points give 9 edges, volume 1); with the three edge midpoints it matches the caption (12 edges, 1/24)"
+  },
+  {
+   "claim": "1977 p. 105: the 16-faced space-filler, \"The height of the replaced tetrahedra is one-third of the height of the removed tetrahedra\" -- cap ratio 1/4",
+   "check": "cell from the big tetrahedron (corners cut at 1/3 of the edge) with caps of height 1/4 of the removed: 16 faces, volume 8; equals the Voronoi cell of the diamond structure: True; Dehn invariant: (0) (x) T1; basis {'T1': 'acos(-sqrt(6)/3)'}",
+   "verdict": "MATCH (this is the 16-faced filler; volume 8 = one diamond site)"
+  },
+  {
+   "claim": "1977 p. 105: the 16-faced space-filler, \"The height of the replaced tetrahedra is one-third of the height of the removed tetrahedra\" -- cap ratio 1/3 (as printed)",
+   "check": "cell from the big tetrahedron (corners cut at 1/3 of the edge) with caps of height 1/3 of the removed: 16 faces, volume 73/9; equals the Voronoi cell of the diamond structure: False; Dehn invariant: (4*sqrt(66)/3) (x) T1 + (12*sqrt(2)) (x) T2 + (6*sqrt(2)) (x) T3 ; 4*sqrt(66)/3 (x) (1 T1) with 1 T1 = 593041393241631734365121598907/996665089306723307523171667757 pi: NOT proved ; 6*sqrt(2) (x) (2 T2 + 1 T3) with 2 T2 + 1 T3 = 1165426611172280183482033133777/557770232973618310165648076038 pi: NOT proved; basis {'T1': 'acos(-5/17)', 'T2': 'acos(-11*sqrt(17)/51)', 'T3': 'acos(1/3)'}",
+   "verdict": "NOT A SPACE-FILLER (Debrunner): Dehn invariant nonzero, proved: lengths 4*sqrt(66)/3 and 6*sqrt(2) are rationally independent (ratio has minimal polynomial 27*X**2 - 44), and the angle T1 = acos(-5/17) has cos 2T = -239/289, so T/pi is irrational (Niven); hence 4*sqrt(66)/3 (x) T != 0"
+  },
+  {
+   "claim": "the seven-faced part of the 16-faced cell (1977 p. 105) is half of the rhombohedron (-1,1,1), (1,-1,1), (1,1,-1) (two Sommerville No. 1) cut by its centre plane",
+   "check": "vertex sets equal: True (part (3, 3, 3, 5, 5, 5, 6))",
+   "verdict": "MATCH: so 6-XIII and 6-XIV are the 6-VII and 6-VIII of this rhombohedron"
+  },
+  {
+   "claim": "1977 p. 106 and Fig. 1: \"6-XIII combined with 6-XIV gives 5-III which is a rhombic pyramid and is one-sixth of the 16-faced space-filler\"",
+   "check": "the 5-IV of that rhombohedron (two Sommerville No. 1; volume 4/3 = 8/6) cut by the centre plane: one part (7 V, 11 E) is the 6-XIV member with d = (4/3, -2/3, -2/3): True; the other is congruent to 6-XIII: direct; the union is a 5-III (any rhombohedron): False",
+   "verdict": "the union is 5-IV (the special 5-IV of 1972 p. 441), not 5-III: DIFFERS (the volume 1/6 of the 16-faced filler is right)"
+  },
+  {
+   "claim": "1977 p. 102: 6-XIV \"12 edges\"",
+   "check": "a = -2: V 8, E 12, F 6; a = -1: V 6, E 10, F 6; a = -1/2: V 7, E 11, F 6; a = 0: V 6, E 10, F 6; a = 1/2: V 9, E 14, F 7; a = 1: V 8, E 12, F 6",
+   "verdict": "DIFFERS: every hexahedral position that does not cut the triangles gives 7 vertices and 11 edges (as 6-VIII); 12 edges occur only for 6-XIII (through the cap apexes)"
+  },
+  {
+   "claim": "1976 \u00a72 / 1977 \u00a79: the clam = two Sommerville No. 4 joined at a face (No. 4 edges sqrt3, sqrt3, 2, sqrt5/2 x3, 1972 Table I)",
+   "check": "squared edges of the two halves: ['5/4', '5/4', '5/4', '3', '3', '4'], ['5/4', '5/4', '5/4', '3', '3', '4']; volumes 1/6 + 1/6 = 1/3",
+   "verdict": "MATCH"
+  },
+  {
+   "claim": "1976 p. 520 / 1977 p. 106: the plane CD (through the axis and the short edge) gives a five-faced kite pyramid, 5-XV",
+   "check": "clam cut by x = 0: (3, 3, 3, 3, 4)",
+   "verdict": "MATCH (5 faces, base two isosceles triangles)"
+  },
+  {
+   "claim": "1976 \u00a75 and 1977 p. 106: diamond-seven = No. 1 + two No. 4; its half by the long diagonal of the diamond is 6-XX = No. 2 + No. 4; its half by the short diagonal has five faces",
+   "check": "diamond-seven (3, 3, 3, 3, 3, 3, 4) (rhombus face ['(Fraction(-1, 1), Fraction(0, 1), Fraction(0, 1))', '(Fraction(0, 1), Fraction(1, 2), Fraction(0, 1))', '(Fraction(1, 1), Fraction(0, 1), Fraction(0, 1))', '(Fraction(0, 1), Fraction(-1, 2), Fraction(0, 1))']); half by the long diagonal = 6-XX: True; No. 2 squared edges ['1', '2', '2', '3', '3', '4'], volume 1/3 + No. 4 1/6 = 1/2; half by the short diagonal: 5 faces",
+   "verdict": "MATCH"
+  },
+  {
+   "claim": "1977 p. 103: 6-XX-0-s \"combination of Sommerville No. 2 and Sommerville No. 4\" (same drawing as 6-XX-0)",
+   "check": "6-XX-0 (ours) at lambda = 1 equals 6-XX: True",
+   "verdict": "MATCH (6-XX-0-s = 6-XX)"
+  },
+  {
+   "claim": "1980 p. 377: the six-faced fragments are \"frustums of rhombic pyramids\" (lambda = 1)",
+   "check": "lateral edges meet at the image of (2,2,2): True; bottom face squared sides ['4', '4', '4', '4'] (rhombus: True); cube cell: 7 cells distinct mod the lattice",
+   "verdict": "MATCH"
+  },
+  {
+   "claim": "1980 p. 377: the six-faced fragments are \"frustums of rhombic pyramids\" (lambda = 1/2)",
+   "check": "lateral edges meet at the image of (2,2,2): True; bottom face squared sides ['3', '3', '3', '3'] (rhombus: True); cube cell: 7 cells distinct mod the lattice",
+   "verdict": "MATCH"
+  },
+  {
+   "claim": "1977 p. 99: \"There are seven varieties of general convex hexahedra. Six of these are found among the space-filling hexahedra. The seventh, the pentagonal pyramid, is not represented\"",
+   "check": "V5 faces (3, 3, 3, 3, 3, 3): 6-VI, 6-IX, 6-XI, 6-XVI, 6-XX, 6-XX-0; V6 faces (3, 3, 3, 3, 4, 4): 6-X, 6-XVII; V7 faces (3, 3, 3, 4, 4, 5): 6-VIII, 6-XIV; V7 faces (3, 3, 4, 4, 4, 4): 6-II-0, 6-III-0, 6-IV-0, 6-V-0; V8 faces (3, 3, 4, 4, 5, 5): 6-VII, 6-XIII, 6-XV, 6-XVIII, 6-XIX; V8 faces (4, 4, 4, 4, 4, 4): 6-I, 6-II-1, 6-III-1, 6-IV-1, 6-V-1, 6-XII, 6-XXI",
+   "verdict": "6 combinatorial types among the reconstructed entries; pentagonal pyramid present: False"
+  }
+ ],
+ "_not_reconstructed": [
+  {
+   "symbol": "6-XX-1",
+   "caption": "Doubly truncated isosceles right triangle prism, 11 edges, 1/4 of square prism (1977 p. 103)",
+   "reason": "no construction in the text (no section discusses 6-XX-1, 6-XX-2, 6-XX-0); the drawing shows an isosceles right triangle prism whose top is cut by two planes meeting in a ridge from the right-angle edge to the front face. The 6-XX-0 tiling (stretch of 6-XX) cannot be lengthened into it by inserting slabs, because every plane across the piece meets its two upper faces, which are not parallel to the prism edges."
+  },
+  {
+   "symbol": "6-XX-2",
+   "caption": "Doubly truncated isosceles right triangle prism, 10 edges, 1/4 of square prism (1977 p. 103)",
+   "reason": "as 6-XX-1, with one outer lateral edge reduced to zero"
+  },
+  {
+   "symbol": "1/4 of square prism (6-XX-0, 6-XX-0-s)",
+   "caption": "",
+   "reason": "the square-prism division is not described; our certificate for 6-XX and its stretch uses the Sommerville No. 1 honeycomb instead"
+  }
+ ]
+}

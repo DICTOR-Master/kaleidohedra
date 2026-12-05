@@ -176,3 +176,199 @@ used, all standard and not ours: Dehn invariant (M. Dehn, Math. Ann. 55 (1902) 4
 rational multiples of π; the separating-axis test for convex polytopes.
 
 Our earlier work: `../2026-12-05-residual-goldberg/` (step-1 map, step 2a); `../2026-12-04-torus-sat-batch/` (TRD shapes).
+
+---
+
+# Hexahedra (1977, 1980, 1976) — step 1, second slice (5 Dec 2026)
+
+**Known, new, question.** Michael Goldberg tabulated the convex space-filling hexahedra in *On the space-filling hexahedra*,
+Geom. Dedicata 6 (1977) 99-108 (table pp. 100-103: 28 symbols, each with a drawing, the number of edges, a name and the method,
+"1/n of ..."; text §§3-10 pp. 103-106). He added 6-XXI in *Some overlooked convex polyhedral space-fillers*, Geom. Dedicata 9
+(1980) 375-379, and three of the 1977 entries first appear in *Several new space-filling polyhedra*, Geom. Dedicata 5 (1976)
+517-523 (the clam, its halves, the half of the diamond-seven). Every construction below is his. New here is only the checking:
+each entry is rebuilt exactly from his text, every printed cell is compared with the construction, and each piece gets an
+exact tiling certificate and an exact Dehn invariant. The question answered: which printed cells and text statements hold, and
+does every piece tile as he says? Answer: 26 pieces rebuilt, 25 from his constructions and 6-XX-0 by us (27 of the 29 symbols, since 6-XX-0-s is 6-XX); all 26 tile
+(FINAL ok); all Dehn invariants are zero. Of 108 checked cells, 105 match and 3 differ: the 6-X fraction, and the 6-XIV edge
+count (with its Euler vertex count). The text has 6 further misstatements, and 2 statements need a narrower scope (**Findings**). Two symbols, 6-XX-1 and 6-XX-2, could
+not be rebuilt: the text gives no construction for them. 6-XX-0 is rebuilt as our own reconstruction (marked). The TRD hexahedron
+is exactly 6-II-0 with rhombus angles 120°/60° and s = 1/√2.
+
+Pass condition (as for the pentahedra): (i) piece built from Goldberg's stated construction, free parameters as sympy symbols,
+two rational points; (ii) every printed cell compared exactly; (iii) tiling certificate in exact rational arithmetic; (iv) exact
+Dehn invariant, zero. (iii)-(iv) are pass/fail controls. A disagreement in (ii) is a finding, not a failure.
+
+## How to run
+
+`python3 scripts/hexahedra.py` (needs sympy; about 15 s; it imports the exact machinery of `scripts/pentahedra.py`). Output:
+`data/hexahedra-run.log` (full printout), `data/hexahedra.json` (symbolic vertex formulas, coordinates, cells, Dehn data,
+certificate pieces and lattices, all extra checks). Last line: `FINAL ok`. `python3 scripts/hexahedra.py 6-XV` runs one entry and
+writes `data/hexahedra-partial.json`.
+
+## Method (differences from the pentahedra slice)
+
+- **The 1977 table prints no lengths or angles.** Its cells are: the drawing, the number of edges, the name, and the fraction
+  "1/n of <parent>". Checked per entry: edges; "the number of vertices is always four less than the number of edges" (p. 99);
+  six faces; the fraction (n pieces fill the named parent, exactly: inside, disjoint, volumes add up); and the face type where
+  the name fixes it ("quadrilateral prism": six quadrilaterals; "double triangular pyramid": five vertices, six triangles).
+  Drawings were read on screen (`figures/`) to decide between readings of the text. They were not measured.
+- **Symbolic check.** Where the piece is given by its vertices, every face is planar identically in the parameters. Where it is
+  given by half-spaces (a cut of a parent), each vertex is solved symbolically from its three planes, and the formulas evaluated at
+  the second rational point reproduce exactly the polytope computed there. Both points give the same combinatorial type.
+- **Dehn invariant** as before. One new step: when the one- and two-term relations leave a nonzero class (the generic 6-I prism:
+  its four lateral angles add to 2π), basis angles whose coefficients are rational multiples of one length are grouped, and
+  Σ m_b T_b ∈ Qπ is proved exactly from Π (cos T_b + i sin T_b)^{m_b} = cos kπ + i sin kπ.
+- **Certificates** use the parent Goldberg names wherever possible, as for the pentahedra. New certificate devices: columns over a
+  plane tiling of the normal section, with half-turns about axes parallel to the lateral edges (6-I, 6-XVIII, 6-XIX); the
+  Sommerville No. 1 honeycomb with every face fused into a clam (6-XVI, 6-XVII) or with a No. 2 / No. 4 assignment (6-XX); the
+  diamond structure, two 16-faced cells per FCC cell (6-XIII, 6-XIV); a lattice tiling of the seven-cube cluster by the lattice
+  (1,0,3), (0,1,5), (0,0,7) (the seven unit cubes are distinct modulo it; ours, a certificate device only) instead of
+  Goldberg's bow-tie layers (6-XXI).
+
+## Per-entry results
+
+"Table" = checked cells matching / checked (edges, Euler vertex count, six faces, fraction, and name type where it applies).
+Every certificate passed, and in every one the pieces are directly congruent to the representative. Dehn = 0 at both rational
+points for every entry.
+
+| symbol | Goldberg's caption (short) | construction (his; section) | parameters → representative | type V/E, faces | table | certificate (pieces / period) |
+|---|---|---|---|---|---|---|
+| 6-I | quadrilateral prism, 12 e | every quadrilateral prism (§3) | base (0,0),(4,0),(5,3),(1,2), lateral (1,1,3) | 8/12, 4⁶ | 4/4 | 2: P + half-turn about an axis ∥ lateral edges |
+| 6-II-1 | truncated rhombic prism, 12 e, 1/2 of rhombic prism | rhombic section, ends z = sx and z = h − sx (§3) | p,q,s,h → 2,1,1/4,3 | 8/12, 4⁶ | 4/4 | 2; n = 2 parallelepiped ✓ |
+| 6-II-0 | same, 11 e | h = 2sp | p,q,s → 2,1,1/4 | 7/11, 3²4⁴ | 4/4 | 2; n = 2 ✓ |
+| 6-III-1 | truncated prism, 12 e, 1/2 of isosceles trapezoidal prism | cut x = ky through the axis, k < x0/m (§3) | X,x0,Hh,m,k → 3,2,2,2,1/2 | 8/12, 4⁶ | 4/4 | 4; n = 2 ✓ |
+| 6-III-0 | same, 11 e | k = x0/m (through two vertices of the narrow face, as drawn) | 3,2,2,2 | 7/11, 3²4⁴ | 4/4 | 4; n = 2 ✓ |
+| 6-IV-1 | truncated square prism, 12 e, 1/4 of square prism | one twist segment (§3) | α,β,t → 1/2,1/4,2 | 8/12, 4⁶ | 4/4 | 4; n = 4 ✓ |
+| 6-IV-0 | same, 11 e | shortest edge 0: t = 2α | 1/2,1/4 | 7/11, 3²4⁴ | 4/4 | 4; n = 4 ✓ |
+| 6-V-1 | truncated square prism, 12 e, 1/2 | two twist segments (§3) | 1/2,1/4,2 | 8/12, 4⁶ | 4/4 | 2; n = 2 ✓ |
+| 6-V-0 | same, 11 e | t = α + β | 1/2,1/4 | 7/11, 3²4⁴ | 4/4 | 2; n = 2 ✓ |
+| 6-VI | double triangular pyramid, 9 e, 1/4 of cube | cube vertex, its 3 neighbours, centre (the text's "6-X", see finding 2) | none | 5/9, 3⁶ | 5/5 | 4; n = 4 cube ✓ |
+| 6-VII | ungulated quadrilateral prism, 12 e, 1/6 of rhombohedron | half rhombohedron, half-planes cutting the small triangles (§4) | r,s → 3,1 | 8/12, 3²4²5² | 4/4 | 6; n = 6 ✓ |
+| 6-VIII | ungulated quadrilateral pyramid, 11 e, 1/6 | same, not cutting the triangles: d = (1,a,−1−a), a > 0 or a < −1 | r,s,a → 3,1,1 | 7/11, 3³4²5 | 4/4 | 6; n = 6 ✓ |
+| 6-IX | double triangular pyramid, 9 e, 1/12 of cube | one part per cube edge (§4) | none | 5/9, 3⁶ | 5/5 | 12; n = 12 ✓ |
+| 6-X | ungulated quadrilateral pyramid, 10 e, 1/4 of cube | three half-planes at 120° (the text's "6-VI") | r,s,a → 2,0,1/3 | 6/10, 3⁴4² | 3/4 (fraction) | 3; n = 3 ✓ |
+| 6-XI | double triangular pyramid, 9 e, 1/4 of space-filling octahedron | two perpendicular planes through the axis (§5) | m → 1/3 | 5/9, 3⁶ | 5/5 | 12; n = 4 ✓ |
+| 6-XII | truncated quadrilateral pyramid, 12 e, 1/24 of truncated octahedron | one part per vertex (§6; see finding 3) | none | 8/12, 4⁶ | 4/4 | 24; n = 24 ✓ |
+| 6-XIII | ungulated quadrilateral pyramid, 12 e, 1/12 of 16-faced | seven-faced part, half-planes cutting the triangles (§7) | none (hexahedral only through the cap apexes) | 8/12, 3²4²5² | 4/4 | 24 (diamond); n = 12 ✓ |
+| 6-XIV | ungulated quadrilateral pyramid, 12 e, 1/12 of 16-faced | same, not cutting the triangles, −1 < a < 0 | a → −1/2 | **7/11**, 3³4²5 | 2/4 | 24; n = 12 ✓ |
+| 6-XV | doubly truncated prism, 12 e, 1/2 of 5-XII | 5-XII cut through Y-Y meeting only AD (§8) | a,h,ζ → 1/2,1,3 (prism basis) | 8/12, 3²4²5² | 4/4 | 12 (screw columns); n = 2 in 5-XII ✓ (and 6 per prism period) |
+| 6-XVI | double triangular pyramid, 9 e, join of two No. 4 | the clam (§9; 1976 §2) | none | 5/9, 3⁶ | 4/4 | 12 (one clam per face of the No. 1 honeycomb) |
+| 6-XVII | ungulated quadrilateral pyramid, 10 e, 1/2 of double triangular pyramid | clam cut through its axis, normal (1,t,−t) (§9; 1976 §3) | t → 1 | 6/10, 3⁴4² | 4/4 | 24; n = 2 in the clam ✓ |
+| 6-XVIII | truncated pentagonal prism, 12 e, 1/2 | house-pentagon prism, plane through the axis and both wall edges (§4) | w,b,c,L,dx → 1,1,1,3,0 | 8/12, 3²4²5² | 4/4 | 4; n = 2 ✓ |
+| 6-XIX | ungulated triangular prism, 12 e, 1/2 | isosceles-triangle prism, plane through the axis cutting both bases, 0 < e < w (§4) | w,c,L,dx,e → 1,2,2,0,1/2 | 8/12, 3²4²5² | 4/4 | 4; n = 2 ✓ |
+| 6-XX | double triangular pyramid, 9 e, No. 2 + No. 4, 1/2 of diamond-seven | diamond-seven halved through the long diagonal of the diamond (§10; 1976 §5) | none | 5/9, 3⁶ | 5/5 | 8 (No. 1 honeycomb); n = 2 in the diamond-seven ✓ |
+| 6-XX-0 | double triangular pyramid, 9 e, 1/4 of square prism | **ours** (no text): 6-XX stretched by λ along its right-angle edge | λ → 2 | 5/9, 3⁶ | 4/4 (fraction not checked) | 8 (the 6-XX tiling stretched) |
+| 6-XX-0-s | as 6-XX-0, "combination of No. 2 and No. 4" | = 6-XX (λ = 1) | — | — | identified | as 6-XX |
+| 6-XXI (1980) | frustums of rhombic pyramids | seven-cube cluster, deformed along the 3-fold axis, three half-planes through edges | λ → 1 (second point 1/2) | 8/12, 4⁶ | 4/4 | 3 per cluster (cluster lattice); n = 3 ✓ |
+
+Totals: 26 pieces built; 108 cells checked: 105 match, 3 differ. Certificates 26/26 ok, Dehn 26/26 zero. Combinatorial types
+found (Goldberg p. 99: six of Steiner's seven, never the pentagonal pyramid): exactly six (5 vertices: 3⁶; 6: 3⁴4²; 7: 3³4²5
+and 3²4⁴; 8: 3²4²5² and 4⁶). No pentagonal pyramid. **MATCH.**
+
+## Findings (each quoted with page; scans in `figures/`)
+
+1. **The symbol slip 6-III-1..4 (1977 p. 103) against 6-III-1 / 6-III-0 (table p. 100), resolved.** The text: "If the cutting
+   plane cuts four faces, it produces truncated prisms of rectangular section and rectangular bases, and they are shown as
+   6-III-1 and 6-III-2. If it cuts through two vertices, it produces truncated trapezoidal prisms shown as 6-III-3 and
+   6-III-4." The cut x = ky through the axis gives (X, x0 = top and bottom half-widths, depth 2m): k < x0/m: 8 V, 12 E, six
+   quadrilaterals; k = x0/m (two vertices of the narrow face): 7 V, 11 E; x0/m < k < X/m: **a heptahedron** (10 V, 15 E);
+   k = X/m (two vertices of the wide face): 7 V, 11 E; k > X/m: 8 V, 12 E. So there are four hexahedral cases, matching the
+   text's four symbols in number. The text says nothing of the heptahedral range. The table keeps two of them under its own
+   naming: 6-III-1 = k < x0/m (12 edges; the drawn cut meets the long edges of both rectangles), 6-III-0 = k = x0/m (11 edges;
+   the drawn cut passes along the diagonal of the narrow face). The cases k ≥ X/m (the text's truncated trapezoidal prisms) are
+   not drawn. Proposed reading: 6-III-1 (table) = text 6-III-1, 6-III-0 (table) = the vertex case of the same range; the
+   symbols 6-III-2, -3, -4 do not occur in the table.
+2. **6-VI and 6-X: the text swaps the symbols, the 6-X fraction is wrong, and the 6-X description is impossible as written
+   (1977 p. 101, p. 104).** Text p. 104: three half-planes at 120° give three parts, "shown as 6-VI"; the four-part division is
+   "shown in 6-X ... a vertex of the cube, the three vertices at the other ends of the face diagonals, and the center of the
+   cube". Table: 6-VI = "double triangular pyramid, 9 edges, 1/4 of cube"; 6-X = "ungulated quadrilateral pyramid, 10 edges,
+   1/4 of cube". Exact: (a) the three half-planes give (generic position) 6 vertices, 10 edges, faces 3⁴4², volume **1/3** of
+   the cube. The 6-X drawing shows exactly this (two cube vertices at the ends of a body diagonal, two more cube vertices,
+   two points on edges). So the 6-X caption's "1/4" is wrong: **1/3**. (b) The five points of the text's 6-X are the inscribed
+   regular tetrahedron with the centre inside: 4 faces, volume 8/3 = 1/3 of the cube. Impossible as a quarter. With "edges"
+   for "face diagonals" (a cube vertex, its three neighbours, the centre) it is the drawn 6-VI: 9 edges, double triangular
+   pyramid, 4 of them fill the cube (checked). So the text attaches the two divisions to each other's symbols.
+3. **6-XII description incomplete (1977 p. 105).** "The vertices of a part are the center and a vertex of the truncated
+   octahedron, and the centers of the faces adjacent to this vertex." These five points span a solid with 9 edges and volume
+   1, not 32/24. The 1/24 part also has the midpoints of the three edges at the vertex: 8 vertices, 12 edges, volume 4/3. That
+   matches the caption ("12 edges, 1/24"), and 24 rotated copies fill the truncated octahedron (checked).
+4. **The 16-faced space-filler: cap height 1/4, not 1/3 (1977 p. 105).** "The length of an edge of the removed tetrahedra is
+   one-third of the length of the edge of the large tetrahedron" (right). "The height of the replaced tetrahedra is
+   one-third of the height of the removed tetrahedra" (wrong). With height ratio **1/4** the solid is exactly the Voronoi cell
+   of the diamond structure (volume 8, Dehn 0, the cell of our certificate). With the printed 1/3 the solid has volume 73/9,
+   and its Dehn invariant is **nonzero, proved**: D = (4√66/3) ⊗ T1 + 6√2 ⊗ (2 T2 + T3), T1 = arccos(−5/17). The two lengths are
+   rationally independent (ratio² = 44/27), and cos 2T1 = −239/289, so T1/π is irrational (Niven). Hence, by Debrunner, the
+   solid as printed is not a space-filler at all.
+5. **6-XIV has 11 edges, not 12 (1977 p. 102).** The seven-faced part of the 16-faced cell (cone over one hexagon, 3³5³6) is
+   exactly half of the rhombohedron (−1,1,1), (1,−1,1), (1,1,−1) (two Sommerville No. 1) cut by its centre plane (vertex sets
+   equal). So 6-XIII and 6-XIV are the 6-VII and 6-VIII of that rhombohedron. Every half-plane position that does not cut the
+   small triangles gives 7 vertices and **11 edges** (as 6-VIII). The only 12-edge position is 6-XIII's. Caption "12 edges"
+   for 6-XIV: **DIFFERS** (11).
+6. **6-VII and 6-XIII are singular in the cut (1977 p. 104, p. 105).** "Each of these divisions is an infinite class." For
+   the half-planes that cut the small triangles, the part is a hexahedron only when they pass through the edges at the 3-fold
+   vertex (the cap apexes for 6-XIII). Every other such position gives a heptahedron (9 V, 14 E). So 6-VII varies only with
+   the rhombohedron, and 6-XIII (one 16-faced cell) is a single shape. 6-VIII and 6-XIV are open ranges (infinite classes,
+   MATCH).
+7. **Fig. 1 and p. 106: "(6-XIII) + (6-XIV) = (5-III)", "5-III which is a rhombic pyramid and is one-sixth of the 16-faced
+   space-filler".** Exact: the 5-IV of the rhombohedron (−1,1,1) cyclic, cut by its centre plane, is one 6-XIV member
+   (d = (4/3, −2/3, −2/3)) plus a copy of 6-XIII (directly congruent). The union has volume 4/3 = 8/6 (one-sixth: right). But it
+   is the special **5-IV** (two Sommerville No. 1; 1972 p. 441), not a 5-III of any rhombohedron (exact test: no vertex is the
+   centre of a rhombohedron on the base). The companion Fig. 2, (6-VII) + (6-VIII) = (5-IV), is exact for the general
+   rhombohedron (checked at r, s = 3, 1).
+8. **6-XVIII: one plane per prism (1977 p. 104).** "Because this prism has an axis of symmetry, it can be cut by a plane
+   through this axis into two congruent six-faced space-fillers." Of the planes through the axis, only the one through the two
+   wall edges gives hexahedra (as drawn); all others give heptahedra (10 V, 15 E). The class is infinite through the pentagon
+   and the prism (w, b, c, L, dx), not through the cut. Recorded as scope, not a misprint.
+
+Matches worth stating: 6-II-1 halved by its mirror is the 1972 pentahedron 5-II-1 with h0 = h/2 (vertex sets equal). So the
+"doubly truncated rhombic prism" of 5-II is 6-II-1. 6-XI with m = 0 is 6-IX ("same as 6-IX, in special case": directly
+congruent). The clam is two No. 4 with the edges of 1972 Table I (√3, √3, 2, √5/2 ×3). The kite pyramid (plane CD) has five
+faces (5-XV, 1977 p. 106; "seems to be new", 1976 p. 520). The diamond-seven is No. 1 + two No. 4, with one rhombus face. Its
+half through the long diagonal is 6-XX = No. 2 + No. 4 (No. 2 edges 2, √3 ×2, √2 ×2, 1). Its half through the short diagonal
+has five faces (1976 p. 523). 6-XIX is an infinite class (0 < e < w). The 1980 fragments are frustums of rhombic pyramids:
+lateral edges meet in one point and the base is a rhombus, at λ = 1 and λ = 1/2. Every printed fraction we could rebuild
+holds except 6-X's.
+
+## The TRD hexahedron is 6-II-0 (confirmed exactly)
+
+The hexahedron made of two TRD trapezoid pyramids side to side (shape (c) of 2026-12-04; step 2a of
+`../2026-12-05-residual-goldberg/`) is **congruent to Goldberg's 6-II-0** with q = √3 p: the rhombus angle is **120° at the
+corner whose lateral edge vanishes** (60° at the other two), the end planes have slope **s = 1/√2**, and h = 2sp. At TRD scale
+the rhombus side is 1/√3 and the lateral edges are 0, 1/√6, 1/√6, 2/√6. Check: a distance-preserving map of all 7 vertices
+(A→F, B→B, C→A, D→D, E→G, F→C, H→E; the construction's G coincides with C), in exact rationals with Gram matrices
+diag(1/12, 1/4, 1/24) and diag(1/4, 1/12, 1/24). Step 2a described this member as "6-II-0 with rhombus angle 60°, the
+vanishing edge at an obtuse corner". That is the same member. Its halves by the mirror y = 0 are the 5-II-0 at rhombus angle
+120° of the pentahedra slice (finding 13 above).
+
+## What could not be reconstructed
+
+- **6-XX-1** ("doubly truncated isosceles right triangle prism, 11 edges, 1/4 of square prism") and **6-XX-2** (10 edges).
+  No section of the 1977 text treats 6-XX-1, -2 or -0. The drawings show an isosceles right triangle prism whose top is cut by
+  two planes that meet in a ridge from the right-angle edge to the front face. Blocker: the tiling is not given. Our 6-XX-0
+  tiling (a stretch of the 6-XX tiling) cannot be lengthened into them by inserting slabs. Every plane across the piece meets its
+  two upper faces, and these are not parallel to the prism edges. Goldberg 1974 §6 (square prism into four hexahedral
+  truncated prisms "by the method of Section 4") gives the twist segments 6-IV, not these.
+- **6-XX-0** is rebuilt by us (it is not his construction): 6-XX stretched by λ along its right-angle edge. Every motion relating
+  the pieces of the 6-XX tiling maps that direction to itself, so the stretched tiling is again a tiling by congruent copies
+  (certificate passed at λ = 2 and 1/2). It fits the caption (9 edges, double triangular pyramid; 6-XX-0-s = λ 1 = No. 2 +
+  No. 4). His "1/4 of square prism" is not reproduced for 6-XX-0, 6-XX-0-s, 6-XX-1 or 6-XX-2.
+
+## What is left for later steps
+
+- 6-XX-1, 6-XX-2 and the "1/4 of square prism" division (above).
+- Text claims not checked: 1976's statement that the ten-of-diamonds and the diamond-seven are special cases of an infinite
+  family (not hexahedra); the bow-tie layer packing of 1980 (we certify the cluster by a lattice instead).
+- Lean: as for the pentahedra, the 26 certificates are finite rational data ready for the certificate checker of `LEAN.md`.
+  6-XV is in the equilateral-prism basis (Gram matrix GP). Not started here.
+- Route findings 4 and 5 (16-faced filler), and the 6-II-0 identification, to the Concordance and to the 2026-12-04 / step-2a
+  write-ups (credit line: 6-II-0, Goldberg 1977).
+
+## Sources (opened 5 Dec 2026)
+
+M. Goldberg, On the space-filling hexahedra, Geom. Dedicata 6 (1977) 99-108 (library PDF, all 10 pages; table pp. 100-103 and
+Figs. 1-2 p. 107 read at 240 dpi). M. Goldberg, Some overlooked convex polyhedral space-fillers, Geom. Dedicata 9 (1980) 375-379
+(all 5 pages; Fig. 4 p. 377 at 240 dpi). M. Goldberg, Several new space-filling polyhedra, Geom. Dedicata 5 (1976) 517-523 (all
+7 pages text; Figs. 7-8 p. 522 at 240 dpi). M. Goldberg, The space-filling pentahedra, J. Combin. Theory A 13 (1972) 437-443,
+Table I p. 438 (Sommerville No. 1-4 edges, 200 dpi). Pentahedra II (1974) for 5-XII. Methods used, all standard and not ours: as
+in the pentahedra section (Dehn; Debrunner; Niven; separating axes); the Voronoi cell of the diamond structure as the
+16-faced filler (standard crystallography).
