@@ -132,3 +132,11 @@ DICTO named the first certified closing die "Penta-die": all 72 faces are pentag
   2 triangles, 3 quadrilaterals). Two of them joined across the mirror through a three-fold axis I and a two-fold axis RT make a
   HEPTAHEDRON (2 triangles, 4 quadrilaterals, 1 hexagon): the Penta-die = 60 congruent heptahedra, each a mirror pair of the smallest
   pieces. Other unions: across D-I or D-RT: hexahedra; wedges round the 2-, 3-, 5-fold axes: 10, 9, 11 faces. (Double precision.)
+- 5 Dec (DICTO: "it looks very Goldbergesque"; "1 ok"): shape type of the Penta-die. (V, E, F) = (110, 180, 72), corners of degree 3 (80) and 4 (30, on
+  the two-fold axes), 72 pentagons (12 regular on the five-fold axes), mirror-symmetric (Ih). Its dual: (72, 180, 110), 72 corners of degree 5,
+  80 triangles + 30 quadrilaterals. NOT among the standard Conway operations on the dodecahedron or icosahedron with 180 edges (bevel (120,180,62),
+  meta (62,180,120), and the two-step combinations of truncate, kis, ambo, join: (92,180,90), (90,180,92)); not the pentagonal hexecontahedron
+  (60 faces, chiral); not a Goldberg polyhedron (1937: 12 pentagons + hexagons, all corners of degree 3) — the resemblance DICTO saw: same
+  backbone of 12 pentagons on the five-fold axes, the same Michael Goldberg. Not yet checked: G. W. Hart's extended operators and other
+  catalogues. Wording for #35: "an all-pentagon icosahedral die; its 12 regular pentagons sit as in Goldberg's polyhedra (1937), but its other
+  60 faces are pentagons, with 30 corners where four faces meet; its type is not among the standard Conway operations on the dodecahedron".
