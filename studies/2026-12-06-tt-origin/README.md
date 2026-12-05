@@ -6,3 +6,8 @@ Construction (exact): truncated tetrahedron of edge 1 (the tetrahedron of edge 3
 triangles a regular tetrahedron of edge 1 points inward; their 4 inner points are the corners of a central tetrahedron of edge exactly
 1/3 (inner-point distance from the centre sqrt(6)/12), so they touch it point to point. The same third cuts the DICTO heptahedron
 (three corners cut at a third, one kept); the truncated tetrahedron cuts all four.
+
+Side by side (DICTO: "my origin point tetrahedra were all the same size"; scripts/tt_origin_pair.py FINAL ok, figures/tt-origin-pair.png):
+(a) DICTO's: five equal tetrahedra (edge 1), four touching the central one point to point, each aimed at the centre and turned so its outer
+triangle lines up: the outer triangles are the triangles of a truncated tetrahedron cut at 3/11 (triangle distance 7 sqrt(6)/12; hexagon
+sides 1 and 5/3). (b) the regular truncated tetrahedron (cut at 1/3) needs the central tetrahedron one third the size.
