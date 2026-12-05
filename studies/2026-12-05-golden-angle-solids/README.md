@@ -86,3 +86,14 @@ Turn 2 pi F(n-2)/F(n): 8/21, 13/34, 21/55, 34/89, 55/144, 89/233; rise 0.6, cap 
 per period, each piece a pair of heptahedral halves: 2 F(n) halves, as the dodecahedron's 60 tetrahedra make 120 orthoschemes).
 Every one has the golden piece's heptahedral form (neighbours +-1, +-2, +-3), and the pieces converge to the golden piece: largest corner
 distance 0.0238, 0.00875, 0.00339, 0.00129, 0.00049, 0.00019 (each step about phi^2 = 2.618 times smaller: ratios 2.72, 2.58, 2.63, 2.61, 2.62).
+
+## Cost of a mismatch between two cube faces (DICTO 5 Dec "scutoids as the pieces ... grow chaotically if two cubes don't line up"; scripts/cube_mismatch.py, data/cube_mismatch.json)
+Periodic face, hexagonal pattern of 8 x 8 cells; each top cell joined to its partner on the bottom face; cell pattern at depth t = periodic
+Voronoi diagram of the interpolated seeds (Voronoi tube model, Gomez-Galvez et al. 2018, between flat faces); a neighbour swap (scutoid
+event) = a Delaunay edge appearing or disappearing. Control passed: rigid shifts cost 0 swaps.
+- Rigid shift (any): 0 swaps; the pieces only lean. Two cubes offset by a plain slide need NO scutoids.
+- Shear (top row slides j columns against the bottom row, the face's repeat kept): j = 1, 2, 3: 8, 16, 24 swaps (= 8 j: one swap per row
+  per column of slide); j = 4 (half the width): 60 swaps (the straight-line joining is no longer the cheap one there).
+- First run of the counter was WRONG (cells relabelled when they crossed the repeat boundary, so even shifts showed swaps); fixed by
+  tracking unwrapped positions before any result was used.
+Picture data/cube_mismatch.png is a rough neighbour-web drawing (edges spill over the panels); a proper render is still to do.
