@@ -55,7 +55,17 @@ the slice changes with rho (the apical/basal sense of scutoids in tubes). Scan: 
 - 798 of 2106 pieces are heptahedra, and ALL 798 are scutoids by this test: near the axis the piece meets only p_{+-1}, further out
   p_{+-2} and p_{+-3}, outermost p_{+-2}, p_{+-3} (e.g. rise 0.6, cap 1.3, no tilt: sets [+-1], [+-1,+-2], [+-1,+-2,+-3], [+-2,+-3]).
   So the golden-angle chain piece with neighbours +-1, +-2, +-3 and one outer cap is a heptahedral scutoid WEDGE (it runs into the axis).
-- Impossibility (with both ends): the neighbour relation is symmetric under the screw (p_0 meets p_k exactly when p_0 meets p_{-k}, shift
-  by -k), so the side faces come in pairs and their number is even. A piece with an inner and an outer cap (a true Scutoid-Frustum of a
+- Impossibility (with both ends): the half-turn about the line through the axis and p_0 maps the helix to itself (p_k <-> p_{-k}) and
+  fixes p_0's caps (planes across that line), so p_0's piece has a face toward p_k exactly when it has one toward p_{-k}; the side faces
+  come in pairs and their number is even. (CORRECTED 5 Dec: an earlier line argued by a shift of -k, which is not valid for pieces capped
+  separately; the half-turn argument is.) A piece with an inner and an outer cap (a true Scutoid-Frustum of a
   hollow chain) therefore has an EVEN number of faces: never 7 in this family (helix Voronoi cells capped by planes moved by the screw).
   A heptahedral Scutoid-Frustum needs a family that breaks the +-k pairing (e.g. two strands, or caps not carried by the screw).
+
+## Double chain (DICTO 5 Dec "2 ok"; scripts/double_chain_scan.py, job dchain, FINAL ok; data/double_chain_scan.json)
+Strand B = strand A turned by an offset d and lifted by a fraction of a step; both golden angle; pieces capped inside (r_in) and outside (R).
+The second strand breaks the half-turn pairing, so odd counts become possible with both caps.
+- 1144 pieces scanned; face counts 7 (20), 8 (403), 9 (500), 10 (199), 11-13 (22).
+- All 20 seven-faced pieces are scutoids by the slice test: HEPTAHEDRAL SCUTOID-FRUSTA WITH BOTH CAPS EXIST in the double chain, e.g.
+  rise 1.2, offset 180 deg, strand B lifted half a step, r_in 0.5, R 1.3: sides toward A1, B-1, B-2, B1, B2 (plus inner and outer cap).
+- Note: pieces are capped separately, so the chain is a string of beads with small gaps between caps, not a filled tube.
