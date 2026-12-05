@@ -1,0 +1,11 @@
+  ok   each of the 61 frames lies strictly inside the next (least margin 8.271e-03)
+  ok   every frame with t > 0: all 140 corners clear every other plane (least 1.963e-03): GP(2,1)
+  ok   the Penta-die frame: 110 corners, 30 where four faces meet, 72 pentagons
+  ok   the Penta-die frame = morph_samples die x 1.0
+  ok   the GP(2,1) frame = morph_samples t = 1 x 1.6
+  ok   every straw is closed and consistently oriented (each edge twice, opposite directions)
+  ok   straw volumes positive; sum 12.164592597767 = vol(outer) - vol(inner) = 12.164592597767
+  ok   faces in contact along an edge: 180 on the Penta-die, 210 on GP(2,1); the 30 new pairs = the 30 swaps (one at each four-face corner)
+  ok   60 Scutoid-Frusta (pentagon <-> hexagon) and 12 frusta (pentagon <-> pentagon)
+The Penta-die into GP(2,1) (C140) | frames 61 | straws 72 | volume 12.164592597767315 shell 12.164592597767305 | size 3476772
+FINAL ok
