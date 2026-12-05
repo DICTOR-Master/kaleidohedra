@@ -165,7 +165,7 @@ on a plane f_i = even constant; (B) a label cell is non-empty iff a+b+c+d in {-3
 (12 in H0-copies, 12 in HI0-copies). Hence the tiling: disjoint interiors, closures cover R^3. NEGATIVE CONTROL (all four corners
 cut, the uniform truncated tetrahedron): FINAL FAIL as required. This finite table is the Lean certificate: next the Lean
 skeleton (new module; Challenge: piece as 7 halfspaces, statement "the copies tile R^3"; Solution: labels + decide +kernel).
-LEAN M1 DONE (30 Nov; project ~/lean/dicto-heptahedra on the build host, commit 6e64587; mirror lean/Regular.lean).
+LEAN M1 DONE (30 Nov; project the Lean project dicto-heptahedra on the build host, commit 6e64587; mirror lean/Regular.lean).
 KEY FACT (found writing it): in u = -x+y+z, v = x-y+z, w = x+y-z the regular DICTO Heptahedron is the cube 0 <= u,v,w <= 4 cut
 by u+v+w <= 6: HALF A CUBE CUT THROUGH ITS CENTRE BY THE HEXAGONAL PLANE (3 triangles at the far corners, 3 pentagons, 1 hexagon);
 its point reflection is the other half; the fcc lattice becomes 4Z^3. So every DICTO Heptahedron is an affine image of half a
@@ -422,5 +422,57 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   (either handedness) none is even convex, so no tiling by translates of a convex pair. Whether it tiles with several orientations:
   open (Dehn invariant zero, so not excluded). It is a thin wedge-like solid.
 - 1 Dec: Palomar (DICTO's paste): Challenge renderability check passed; automated review did not complete on the first try and will be retried by Palomar (their side; no action).
+- 1 Dec: GOLDBERG 1974 CROSS-CHECK (DICTO "run crosscheck"; scripts/goldberg_check.py, the second compute host). Source read in full (DICTO's
+  download): M. Goldberg, Three infinite families of tetrahedral space-fillers, J. Combin. Theory A 16 (1974) 348-354: Table I
+  (p. 350) the five space-filling tetrahedra then known (Sommerville No. 1-4, Baumgartner T2), Table II and Fig. 2-3 (pp. 351-353)
+  three one-parameter families from an inclined triangular prism cut into three congruent tetrahedra; p. 354 "No other tetrahedral
+  space-fillers are known". Nothing on corner cuts or heptahedra: no conflict with Corollary 2 (every tetrahedron cut at three
+  corners tiles, while whole tetrahedra tile only in these special cases). Controls passed (families rebuilt from his
+  construction give his Table II lengths and his special cases). Of our 61 source tetrahedra (53 + 8 from the deltahedra), 2 are
+  on his lists: the cube's (face-centre split) and the rhombic dodecahedron's (insphere-point split), both Sommerville No. 2
+  (1/24 of a cube). The other 59 are not. For #126 v2: one background line citing Goldberg 1974 (and Sommerville 1923) for whole
+  tetrahedral space-fillers. Goldberg 1978 (space-filling heptahedra, Geom. Dedicata 7) still unread (closed access).
+- 1 Dec: NEW SHAPES, ALL THREE ROUTES (DICTO "yes go ahead with all three"; scripts/mix_n.py job mixn on the second compute host, 6952 s;
+  recheck_shapes.py; render_three.py, figures/three-piece-solid.png). (2) 8 new heptahedra from the five deltahedra not in the
+  table (triangular and pentagonal bipyramids 1 each; gyroelongated square bipyramid, triaugmented triangular prism, snub
+  disphenoid 2 each): table 61. (3) Two-piece unions over all 61 (same solid allowed): 2042 gluings, 76 convex, 39 classes by
+  raw count; RECHECKED with robust faces (vertices merged at 1e-7 x diameter, coplanar faces grouped, straight-angle vertices
+  dropped, Euler check): 35 parallelepipeds (piece + point reflection, Corollary 2); the two "7-face" pentakis-dodecahedron and
+  triakis-icosahedron results were artefacts (a near-duplicate vertex; rebuilt they are parallelepipeds, raw Euler 7); the mixed
+  solid confirmed (4 triangles + 4 hexagons, 12 vertices, Euler 2); the octahedron pair is a solid of the same face type, not
+  the Archimedean truncated tetrahedron (right isosceles triangles; 2 regular and 2 irregular hexagons). (1) Three-piece unions:
+  36675 placements from 762 two-piece states, ONE convex solid: three triangular-bipyramid pieces around a 3-fold axis, 11 faces
+  (1 equilateral triangle, 6 right triangles 90/54.74/35.26, 3 regular hexagons, 1 nine-gon with angles 150, 120, 150 three
+  times), 15 vertices, 24 edges, Euler 2. Four-piece stage not run (no three-piece state within the deficit bound). Numerical
+  (floating point, rechecked); to make exact before any claim; prior-art check of the 11-face solid still to do.
+1 Dec: HALF-CUBE 5x5x5 (job halfcube5, the second compute host, FINAL ok, 24194 s): boxes with longest side 5 add 15 shapes, every one the box itself (8 vertices, 6 four-sided faces); no new convex union of whole and half cubes at size 5.
+
+## Prior art: Goldberg (checked 2 Dec 2026, DICTO's notes DICTO's download (a Markdown copy) = AI summaries, leads only)
+- READ: M. Goldberg, On the Space-filling Decahedra, Structural Topology #7 (1982) 39-44 (open scan, www-iri.upc.es/.../st7-06-a3.pdf).
+  It cites Goldberg 1978, On the Space-Filling Heptahedra, Geom. Dedicata 7 (1978) 175-184 (NOT read: not free). His heptahedra are
+  numbered by construction up to at least 7-XXXIX (types = methods, not exclusive shapes); constructions named: a regular triangular
+  prism cut into eight heptahedra (7-XXIX, 7-XXIX-1), and 7-XXI from the truncated octahedron. No tetrahedron with three corners cut.
+- READ: MathWorld, Space-Filling Polyhedron (updated 1 Dec 2026): "Of the 34 heptahedra, 16 are space-fillers, which can fill space
+  in at least 56 distinct ways" (no citation; the 1978 paper not in its references); no three-corner-cut tetrahedron.
+- HANDLE for the 1978 paper: our pieces in Goldberg's notation are polyhedron formula 1303-(10) (faces: 1 hexagon, 3 pentagons,
+  0 quadrilaterals, 3 triangles; vertices: 10 of degree 3). Look for 1303-(10) or a heptahedron derived from a tetrahedron.
+- Credit status: unchanged ("not found in the sources checked; Goldberg's catalogue not read"); add these two to the sources list
+  of #126 v2 and #127.
+
+## Goldberg 1978 READ (2 Dec 2026, DICTO's copy via DICTO's downloads, Geom. Dedicata 7 (1978) 175-184)
+- Section 4 (p.181): "A rhombohedron (a rhombic prism, which may be a rectangular parallelepiped or a cube) has a center of
+  symmetry. A plane through this center divides the rhombohedron into two congruent space-fillers. If the plane cuts only
+  four faces, then congruent hexahedra are formed. If it cuts all six faces, then two congruent heptahedra are formed."
+- Table p.178: 7-XVI "Ungulated symmetric quadrilateral prism, F12, 15 edges, 1/2 of symmetric quadrilateral prism";
+  7-XVII "Ungulated triangular pyramid, F12, 15 edges, 1/2 of rhombohedron" (drawing: a triangular pyramid with corners cut
+  = our piece's look). Federico number F12, 15 edges, 10 vertices = our pieces.
+- p.176: "it is not known if the list is complete"; p.181: "Of the 34 possible types of heptahedra, only 16 types have been
+  found among the space-fillers."
+- CONSEQUENCE: the half-parallelepiped heptahedron (our method and our five pieces as a type) is Goldberg's 7-XVI/7-XVII.
+  Credit at point of use in #126 v2 and #127. Ours remain: one piece per Platonic solid (the D I C T O choices), the growth/
+  skins, the stackings, OG, sound.
+- Federico 1975 READ (Table I): heptahedron No. 12 = faces 1303, vertices (10), symmetry 6 = Goldberg's F12 (7-XVI, 7-XVII)
+  = our pieces' combinatorial type, confirmed. Goldberg 1980 adds heptahedra 7-XXXII, 7-XXXVII to 7-XL (none of type F12 by a
+  new method). All filed in the private library (commit 1598c69).
 
 4 Dec: FIGURE 15 OF #126 VERSION 3 (DICTO "8-10 ok", decision 10): scripts/render_penrose.py sets the title line in the largest size up to 34 that fits the card (32; it was cut at the right edge); the same 243 pieces and colours, re-rendered from the saved pieces of penrose_hepta.py; figures/penrose-heptahedra.png replaced. With Claude (Anthropic).
