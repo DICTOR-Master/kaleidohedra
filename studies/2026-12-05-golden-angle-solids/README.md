@@ -11,3 +11,16 @@ Picture (double precision, to judge by eye; not a claim): figures/RENDER-golden-
   the polar of 89 golden-angle points: faces surround the points like fruitlets, mostly hexagons with 5- and 7-sided defects.
 Prior art (one search, 5 Dec): golden angle and Fibonacci sphere lattices are standard (Swinbank-Purser / Gonzalez arXiv:0912.4540;
 Smith College phyllotaxis pages); no source on zonohedra built from golden-angle directions was found in that search (more searching due).
+
+## Slider: stepping off the fcc track (DICTO 5 Dec "1 ok 2 ok 3 ok"; scripts/golden_slider.py, job gslide, FINAL ok; data/golden_slider.*)
+Double precision; event values by a scan in steps of 1/2000 and bisection (to be made exact before any claim).
+- RD -> golden-angle zonohedron (4 directions; turn 90 deg -> golden angle, heights equal -> Fibonacci): t = 0 reproduces the RD exactly
+  (check passed). Twelve rhombi all the way, with ONE event: at t = 0.453518350114 directions 0, 1, 3 become coplanar (two rhombi pass
+  through a hexagon and come out rearranged). Picture: the solid looks nearly flat in the middle of the path from this view.
+- Icosahedron -> 12 golden-angle points (corners matched by height order, moved along great circles): 31 triangulation flips between
+  t = 0.179 and 1. This corner matching does NOT keep the icosahedron's relations (its five-fold layers break at once); a path that
+  keeps them (twist each ring of five step by step, layers 1-5-5-1 kept until the end) is the next step. The dodecahedron's path is the
+  polar: its faces pass through 3- to 7-sided shapes.
+Prior art (extended search 5 Dec): no source on zonohedra from golden-angle directions found; related and to credit: G. W. Hart,
+"zonohedrification" (a zonohedron from the vertex directions of a polyhedron; georgehart.com), which is the construction applied here to a
+golden-angle point set; rhombic tilings in phyllotaxis: arXiv:1701.01361 ("Rhombic Tilings and Primordia Fronts of Phyllotaxis"), to read.
