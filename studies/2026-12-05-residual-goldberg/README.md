@@ -386,8 +386,8 @@ F265 (8-XXXIV) has the same face and vertex formulas but another graph (complexi
   (point at fraction f). Its 7 faces: three prism-face parts, two pinwheel triangles, the triangle O, q2, X and the quadrilateral
   q1, O, q2, m, which is planar for every f (the midpoint of q1 q2 lies on the line m O). Our check (not in Goldberg): for the
   triangle, square and hexagon prisms the piece is convex with exactly 1/(2n) of the prism volume for every 0 < f < 1/2, and the
-  faces match between neighbours, so the division works for every such f and every height. Ten of the 12 visible edges and all 7
-  corners of the 7-XXIX drawing match this piece (corner degrees included).
+  faces match between neighbours, so the division works for every such f and every height. The 7 corners of the 7-XXIX drawing
+  and the degree-4 corner X seen there match this piece (read by eye from the drawing, not a scripted check).
 - *The join.* The only face of a 7-XXIX piece independent of the prism height is the base quadrilateral c, q1, B, X; joining two
   pieces there (one reflected) merges coplanar faces into: triangle m1 q1 m2, pentagon m1 q2' X q2'' m2 (in a side plane of the
   column), the two vertical triangles O1 q1 O2 and O1 X O2 (meeting along the column axis), and quadrilaterals q1 O1 q2' m1,
@@ -399,7 +399,7 @@ F265 (8-XXXIV) has the same face and vertex formulas but another graph (complexi
 - *Caveat (stated, not hidden).* (i) Goldberg gives no cut fraction for the triangular prism; "similar division" to 7-XXVII with its
   "midpoints or one-fourth points" may mean f = 1/4. A fit of his 7-XXIX drawing gives f about 0.28 (the 7-XXVII drawing, known
   f = 1/4, fits 0.29), so the drawing does not decide between 1/4 and 1/3. (ii) His caption says "of different heights"; ours are
-  equal. In G82e p. 299 he writes for the analogous fusion "of the same height or of different heights", so equal heights belong to
+  equal. In G82e p. 299 he writes for the analogous fusion of two 8-XXVII "of the same height or of different heights", so equal heights belong to
   his construction. **Verdict: (d) is a parameter value (f = 1/3, h1 = h2) of Goldberg's 8-XXIII construction; it is his drawn
   instance only if his 7-XXIX uses one-third points.** It is not new as a space-filler of a known construction.
 
