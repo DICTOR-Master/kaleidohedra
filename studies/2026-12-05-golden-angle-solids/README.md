@@ -48,3 +48,14 @@ radial direction of p_k; the screw carries each piece onto the next (all congrue
 - Scutoid character (different neighbours near the axis and far out): yes at rise 0.34 (9 faces; +-1 lost on the outer part); the
   heptahedral range shows the same neighbours throughout in this test (a twisted heptahedral piece, not a scutoid; my inner/outer split by
   the helix radius is crude above rise 1.2 and is not used there).
+
+## Heptahedron and scutoid at once? (DICTO 5 Dec "1 ok"; scripts/helix_scutoid_scan.py, job hscan, FINAL ok; data/helix_scutoid_scan.json)
+Scutoid test (replacing the crude one): slice the piece by cylinders of radius rho around the axis; scutoid iff the set of neighbours met by
+the slice changes with rho (the apical/basal sense of scutoids in tubes). Scan: rise 0.30-1.60, cap distance 1.15-3.0, cap tilt 0-50 deg.
+- 798 of 2106 pieces are heptahedra, and ALL 798 are scutoids by this test: near the axis the piece meets only p_{+-1}, further out
+  p_{+-2} and p_{+-3}, outermost p_{+-2}, p_{+-3} (e.g. rise 0.6, cap 1.3, no tilt: sets [+-1], [+-1,+-2], [+-1,+-2,+-3], [+-2,+-3]).
+  So the golden-angle chain piece with neighbours +-1, +-2, +-3 and one outer cap is a heptahedral scutoid WEDGE (it runs into the axis).
+- Impossibility (with both ends): the neighbour relation is symmetric under the screw (p_0 meets p_k exactly when p_0 meets p_{-k}, shift
+  by -k), so the side faces come in pairs and their number is even. A piece with an inner and an outer cap (a true Scutoid-Frustum of a
+  hollow chain) therefore has an EVEN number of faces: never 7 in this family (helix Voronoi cells capped by planes moved by the screw).
+  A heptahedral Scutoid-Frustum needs a family that breaks the +-k pairing (e.g. two strands, or caps not carried by the screw).
