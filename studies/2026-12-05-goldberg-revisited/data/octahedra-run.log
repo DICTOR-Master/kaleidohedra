@@ -1,0 +1,526 @@
+====================================================================================================
+8-V | Deformed equilateral octahedron | square bipyramid O(0,0,0), X(2,0,0), (1,+-1,+-1) (two cube-centre pyramids of edge-2 cubes joined at their square), image under M = I + t J (stretch along x = y = z)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 12             ours 12                       MATCH
+   face formula                       printed 8              ours 8                        MATCH
+   vertex formula                     printed 60             ours 60                       MATCH
+   Federico number                    printed F300           ours ['F300']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 6              ours 6                        MATCH
+   second parameter point gives the same verdicts: True | second point: 8 60 [300]
+   Dehn invariant: ZERO {'3': {'phi_over_pi': '10/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '11': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '19': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}}
+   certificate: 3 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 114, overlaps none -> ok
+====================================================================================================
+8-XXIX | Hexagonal prismoid (1/2 of deformed equilateral octahedron 8-V) | 8-V cut by a plane through its centre with normal (1, a, b) meeting six edges (representatives: planes parallel to a face)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 15             ours 15                       MATCH
+   face formula                       printed 1034           ours 1034                     MATCH
+   vertex formula                     printed 36             ours 36                       MATCH
+   Federico number                    printed F191           ours ['F191']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 9              ours 9                        MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 1034 36 [191]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '11/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 6 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 144, overlaps none -> ok
+   region check: {'region': 'octahedron 8-V (2 halves)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XII | Gabled quadrilateral prism (1/4 of 12-faced pencil cube) | pencil cube [-1/2,1/2]^3 + pyramids with apexes (0,0,+-1); quarter between the half-planes through the z-axis in directions (1,m,0) and (-m,1,0), 0 <= m < 1
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 14             ours 14                       MATCH
+   face formula                       printed 44             ours 44                       MATCH
+   vertex formula                     printed 44             ours 44                       MATCH
+   Federico number                    printed F282           ours ['F282']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 8              ours 8                        MATCH
+   fraction of the parent             printed 1/4            ours 1/4                      MATCH
+   second parameter point gives the same verdicts: True | second point: 44 44 [282]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '4', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '19': {'phi_over_pi': '1/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 12 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 1206, overlaps none -> ok
+   region check: {'region': 'pencil cube (Goldberg: 4 congruent parts)', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XXXV | (1/2 of pencil cube) | pencil cube cut by the plane x + z = 0, which contains the cube edges {x = -1/2, z = 1/2} and {x = 1/2, z = -1/2}
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 13             ours 13                       MATCH
+   face formula                       printed 26             ours 26                       MATCH
+   vertex formula                     printed 52             ours 52                       MATCH
+   Federico number                    printed F299           ours ['F299']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 7              ours 7                        MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 26 52 [299]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '4', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '2': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '4/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 6 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 438, overlaps none -> ok
+   region check: {'region': 'pencil cube (Goldberg: 2 congruent parts)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XIII | Gabled quadrilateral prism (1/4 of rhombic dodecahedron) | rhombic dodecahedron |x|+|y|, |y|+|z|, |z|+|x| <= 2; quarter between the half-planes through the z-axis in directions (1,m,0), (-m,1,0), 0 < m < 1
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 15             ours 15                       MATCH
+   face formula                       printed 143            ours 143                      MATCH
+   vertex formula                     printed 36             ours 36                       MATCH
+   Federico number                    printed F233           ours ['F233']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 9              ours 9                        MATCH
+   fraction of the parent             printed 1/4            ours 1/4                      MATCH
+   second parameter point gives the same verdicts: True | second point: 143 36 [233]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '4', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '19': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 4 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 266, overlaps none -> ok
+   region check: {'region': 'rhombic dodecahedron (Goldberg: 4 congruent parts)', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XVIII | (1/6 of 14-faced truncated octahedron) | truncated octahedron (permutations of (0,+-1,+-2)); 60-degree wedge about the 3-fold axis (1,1,1) between the 2-fold axes (1,-1,0) and (1,0,-1)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 16             ours 16                       MATCH
+   face formula                       printed 1214           ours 1214                     MATCH
+   vertex formula                     printed 28             ours 28                       MATCH
+   Federico number                    printed F117           ours ['F117']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 10             ours 10                       MATCH
+   fraction of the parent             printed 1/6            ours 1/6                      MATCH
+   second parameter point gives the same verdicts: True | second point: 1214 28 [117]
+   Dehn invariant: ZERO {'2': {'phi_over_pi': '6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '3': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '14': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 6 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 188, overlaps none -> ok
+   region check: {'region': '14-I (Goldberg: 6 congruent parts)', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XVI | (1/4 of square honeycomb cut through edges; 1/6 of truncated octahedron 14-I) -- 14-I reading | 14-I reading of the caption ("1/6 of truncated octahedron 14-I"): the only 1/6 of 14-I of type F117 found, the same wedge as 8-XVIII
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 16             ours 16                       MATCH
+   face formula                       printed 1214           ours 1214                     MATCH
+   vertex formula                     printed 28             ours 28                       MATCH
+   Federico number                    printed F117           ours ['F117']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 10             ours 10                       MATCH
+   fraction of the parent             printed 1/6            ours 1/6                      MATCH
+   second parameter point gives the same verdicts: True | second point: 1214 28 [117]
+   Dehn invariant: ZERO {'2': {'phi_over_pi': '6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '3': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '14': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 6 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 188, overlaps none -> ok
+   region check: {'region': '14-I (Goldberg: 6 congruent parts)', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XIX | (1/6 of 14-faced truncated octahedron) | 14-I cut by the central plane x+y+z = 0 and three half-planes through the axis (1,1,1) at 120 degrees in the mirror-plane directions (-2,1,1), (1,-2,1), (1,1,-2)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 18             ours 18                       MATCH
+   face formula                       printed 440            ours 440                      MATCH
+   vertex formula                     printed (12)           ours (12)                     MATCH
+   Federico number                    printed F58            ours ['F58']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 12             ours 12                       MATCH
+   fraction of the parent             printed 1/6            ours 1/6                      MATCH
+   second parameter point gives the same verdicts: True | second point: 440 (12) [58]
+   Dehn invariant: ZERO {'2': {'phi_over_pi': '11/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '3': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '6': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 6 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 180, overlaps none -> ok
+   region check: {'region': '14-I (Goldberg: 6 congruent parts)', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XXXI | (1/6 of truncated octahedron) | 14-I cut by the central plane x+y+z = 0 and three half-planes through the axis (1,1,1) at 120 degrees in the 2-fold-axis directions (1,-1,0), (0,1,-1), (-1,0,1)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 16             ours 16                       MATCH
+   face formula                       printed 161            ours 161                      MATCH
+   vertex formula                     printed 28             ours 28                       MATCH
+   Federico number                    printed F171           ours ['F171']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 10             ours 10                       MATCH
+   fraction of the parent             printed 1/6            ours 1/6                      MATCH
+   second parameter point gives the same verdicts: True | second point: 161 28 [171]
+   Dehn invariant: ZERO {'2': {'phi_over_pi': '8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '3': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '14': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 6 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 316, overlaps none -> ok
+   region check: {'region': '14-I (Goldberg: 6 congruent parts)', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XXXII | (1/3 of nine-faced space-filler, 1/12 of 16-faced space-filler) | 16-I: the nine-faced quarter around the apex (-1,-1,-1) (cut off by the planes through the centre normal to the tetrahedron edges), divided by three half-planes through the axis (-1,-1,-1) at 120 degrees, first in direction (1, s, -1-s), not containing edges
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 15             ours 15                       MATCH
+   face formula                       printed 143            ours 143                      MATCH
+   vertex formula                     printed 36             ours 36                       MATCH
+   Federico number                    printed F235           ours ['F235']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 9              ours 9                        MATCH
+   fraction of the parent             printed 1/12           ours 1/12                     MATCH
+   second parameter point gives the same verdicts: True | second point: 143 36 [235]
+   Dehn invariant: ZERO {'2': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '3': {'phi_over_pi': '4/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '6': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '11': {'phi_over_pi': '7/15', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '14': {'phi_over_pi': '4/15', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 24 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 552, overlaps none -> ok
+   region check: {'region': '16-I (Goldberg: 12 congruent parts)', 'pieces': 12, 'goldberg_count': 12, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XXXIII | Modified triangular prism (1/4 of 16-faced space-filler) | 16-I cut by z = 0 (perpendicular bisector of the common perpendicular of two opposite tetrahedron edges: two 11-faced halves), each half cut by the plane -x + q y = 0 through its 2-fold axis (q > 0)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 15             ours 15                       MATCH
+   face formula                       printed 224            ours 224                      MATCH
+   vertex formula                     printed 36             ours 36                       MATCH
+   Federico number                    printed F215           ours ['F215']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 9              ours 9                        MATCH
+   fraction of the parent             printed 1/4            ours 1/4                      MATCH
+   second parameter point gives the same verdicts: True | second point: 224 36 [215]
+   Dehn invariant: ZERO {'2': {'phi_over_pi': '21/4', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '3': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '6': {'phi_over_pi': '3/4', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 8 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 104, overlaps none -> ok
+   region check: {'region': '16-I (Goldberg: 4 congruent parts)', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XXXIV | (1/4 of 16-faced space-filler) | 16-I cut by z = 0 and by the plane x = 0 through the 2-fold axis of the half
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 14             ours 14                       MATCH
+   face formula                       printed 125            ours 125                      MATCH
+   vertex formula                     printed 44             ours 44                       MATCH
+   Federico number                    printed F265           ours ['F265']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 8              ours 8                        MATCH
+   fraction of the parent             printed 1/4            ours 1/4                      MATCH
+   second parameter point gives the same verdicts: True | second point: 125 44 [265]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '3/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '2': {'phi_over_pi': '6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '3': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 8 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 188, overlaps none -> ok
+   region check: {'region': '16-I (Goldberg: 4 congruent parts)', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-IX | Hexagonal prismoid (1/2 of 12-faced rectangular honeycomb cell) | rectangular honeycomb cell (rectangular prism a x b, both ends corrugated: four rhombic faces each, slopes al, be), halved by the plane y = 0 through its four ridge edges (two on each cap)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 18             ours 18                       MATCH
+   face formula                       printed 2060           ours 2060                     MATCH
+   vertex formula                     printed (12)           ours (12)                     MATCH
+   Federico number                    printed F54            ours ['F54']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 12             ours 12                       MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 2060 (12) [54]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '10': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}}
+   certificate: 2 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 70, overlaps none -> ok
+   region check: {'region': '12-II cell (Goldberg: 2 congruent parts)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-VII-1 | Gabled quadrilateral prism (1/2 of nine-faced capped cube) | square prism [-1/2,1/2]^2 x [1/2, 1/2 + 1] capped by the cube-centre pyramid (apex 0); halved by the plane -m x + y = 0 through its axis (not through an edge: |m| != 1)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 15             ours 15                       MATCH
+   face formula                       printed 143            ours 143                      MATCH
+   vertex formula                     printed 36             ours 36                       MATCH
+   Federico number                    printed F236           ours ['F236']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 9              ours 9                        MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 143 36 [236]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '9/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '10': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '19': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 595, overlaps none -> ok
+   region check: {'region': 'capped prism (2 halves)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-VII-2 | (1/2 of nine-faced capped double cube) | square prism [-1/2,1/2]^2 x [1/2, 1/2 + 2] capped by the cube-centre pyramid (apex 0); halved by the plane -m x + y = 0 through its axis (not through an edge: |m| != 1)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 15             ours 15                       MATCH
+   face formula                       printed 143            ours 143                      MATCH
+   vertex formula                     printed 36             ours 36                       MATCH
+   Federico number                    printed F236           ours ['F236']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 9              ours 9                        MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 143 36 [236]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '13/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '10': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '19': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 920, overlaps none -> ok
+   region check: {'region': 'capped prism (2 halves)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-VII-3 | (1/2 of nine-faced capped half-cube) | square prism [-1/2,1/2]^2 x [1/2, 1/2 + 1/2] capped by the cube-centre pyramid (apex 0); halved by the plane -m x + y = 0 through its axis (not through an edge: |m| != 1)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 15             ours 15                       MATCH
+   face formula                       printed 143            ours 143                      MATCH
+   vertex formula                     printed 36             ours 36                       MATCH
+   Federico number                    printed F236           ours ['F236']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 9              ours 9                        MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 143 36 [236]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '7/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '10': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '19': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 400, overlaps none -> ok
+   region check: {'region': 'capped prism (2 halves)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-VI | Gabled rhombohedron | parallelepiped on the rectangle a x b with lateral vector (w1, w2, c); top face grooved into two faces meeting in a ridge along x through its midline (height k1), bottom face into two faces meeting in a ridge along y (depth k2)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 18             ours 18                       MATCH
+   face formula                       printed 440            ours 440                      MATCH
+   vertex formula                     printed (12)           ours (12)                     MATCH
+   Federico number                    printed F58            ours ['F58']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 12             ours 12                       MATCH
+   second parameter point gives the same verdicts: True | second point: 440 (12) [58]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '31/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '21': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '91': {'phi_over_pi': '2/9', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 2 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 28, overlaps none -> ok
+====================================================================================================
+8-VI-0 | Reduced gabled rhombohedron | 8-VI with the four lateral edges reduced to zero: the rectangle a x b with a ridge of height k1 along x above and of depth k2 along y below
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 14             ours 14                       MATCH
+   face formula                       printed 44             ours 44                       MATCH
+   vertex formula                     printed 44             ours 44                       MATCH
+   Federico number                    printed F287           ours ['F287', 'F288']         MATCH within a Federico tie ['F287', 'F288'] (same formulas, symmetry and complexity)
+   vertices = edges - 6 (p. 328)      printed 8              ours 8                        MATCH
+   second parameter point gives the same verdicts: True | second point: 44 44 [287, 288]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 4}, '5': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '10': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 2 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 64, overlaps none -> ok
+====================================================================================================
+8-VIII | Gabled quadrilateral prism (1/2 of double bee-cell) | trapezo-rhombic dodecahedron (Voronoi cell of hcp; Goldberg 1981d 12-VI, the double bee-cell of regular hexagonal section) cut by the plane through its centre and the opposite vertical edges (-1/3,-1/3,+-1/2), (1/3,1/3,+-1/4)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 16             ours 16                       MATCH
+   face formula                       printed 1052           ours 1052                     MATCH
+   vertex formula                     printed 28             ours 28                       MATCH
+   Federico number                    printed F137           ours ['F137']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 10             ours 10                       MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 1052 28 [137]
+   Dehn invariant: ZERO {'2': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '6': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 4 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 80, overlaps none -> ok
+   region check: {'region': 'double bee-cell (Goldberg: 2 congruent parts)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-X | Pentagonal prismoid (1/4 of ten-of-diamonds) | ten-of-diamonds (No. 1 tetrahedron (0,0,0),(2,0,0),(1,1,+-1) with the cones from the centroids of its four neighbours); octagon-ten = part y <= 1/2; quarter = octagon-ten cut by the plane a(x-1) + b z = 0 through the axis, through no vertex
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 16             ours 16                       MATCH
+   face formula                       printed 1052           ours 1052                     MATCH
+   vertex formula                     printed 109            ours 109                      MATCH
+   Federico number                    printed F133           ours ['F133']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 10             ours 10                       MATCH
+   fraction of the parent             printed 1/4            ours 1/4                      MATCH
+   second parameter point gives the same verdicts: True | second point: 1052 109 [133]
+   Dehn invariant: ZERO {'3': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '30': {'phi_over_pi': '1/10', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 24 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 396, overlaps none -> ok
+   region check: {'region': 'ten-of-diamonds (Goldberg: 4 congruent parts)', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XI | Pentagonal prismoid (1/4 of ten-of-diamonds) | as 8-X, the cutting plane x - 1 + z = 0 through the axis and through vertices other than the diamond diagonals (no free parameter; the plane x - 1 - z = 0 gives the mirror image)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 15             ours 15                       MATCH
+   face formula                       printed 143            ours 143                      MATCH
+   vertex formula                     printed 117            ours 117                      MATCH
+   Federico number                    printed F222           ours ['F221', 'F222']         MATCH within a Federico tie ['F221', 'F222'] (same formulas, symmetry and complexity)
+   vertices = edges - 6 (p. 328)      printed 9              ours 9                        MATCH
+   fraction of the parent             printed 1/4            ours 1/4                      MATCH
+   second parameter point gives the same verdicts: True | second point: 143 117 [221, 222]
+   Dehn invariant: ZERO {'2': {'phi_over_pi': '5/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '3/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '11': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 24 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 564, overlaps none -> ok
+   region check: {'region': 'ten-of-diamonds (Goldberg: 4 congruent parts)', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XXIV | (1/8 of square prism, slices removed from top and bottom of 7-XXVII) | regular 4-gon prism of height 2h divided into 8 heptahedra (corner c, q1 at fraction f of c->c1, X at 1-f of c->c2, bottom centre, centre, lateral midpoint, q2 at fraction f on the top edge above c->c2; Goldberg 1978 p. 182); heptahedron cut to s <= z <= 2h - s
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 17             ours 17                       MATCH
+   face formula                       printed 2204           ours 2204                     MATCH
+   vertex formula                     printed 1(10)          ours 1(10)                    MATCH
+   Federico number                    printed F66            ours ['F66']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 11             ours 11                       MATCH
+   fraction of the parent             printed 1/8            ours 1/8                      MATCH
+   second parameter point gives the same verdicts: True | second point: 2204 1(10) [66]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '17/4', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}, '2': {'phi_over_pi': '1/4', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '9/8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 8 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 220, overlaps none -> ok
+   region check: {'region': '4-gonal prism of height 2h - 2s (Goldberg: 8 parts)', 'pieces': 8, 'goldberg_count': 8, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XXV | (1/12 of hexagonal prism, slices removed from top and bottom of 7-XXVIII) | regular 6-gon prism of height 2h divided into 12 heptahedra (corner c, q1 at fraction f of c->c1, X at 1-f of c->c2, bottom centre, centre, lateral midpoint, q2 at fraction f on the top edge above c->c2; Goldberg 1978 p. 182); heptahedron cut to s <= z <= 2h - s
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 17             ours 17                       MATCH
+   face formula                       printed 2204           ours 2204                     MATCH
+   vertex formula                     printed 1(10)          ours 1(10)                    MATCH
+   Federico number                    printed F66            ours ['F66']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 11             ours 11                       MATCH
+   fraction of the parent             printed 1/12           ours 1/12                     MATCH
+   second parameter point gives the same verdicts: True | second point: 2204 1(10) [66]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '3/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '1/8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '13': {'phi_over_pi': '3/16', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '17': {'phi_over_pi': '3/8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '29': {'phi_over_pi': '3/8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}}
+   certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 396, overlaps none -> ok
+   region check: {'region': '6-gonal prism of height 2h - 2s (Goldberg: 12 parts)', 'pieces': 12, 'goldberg_count': 12, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XXVI | (1/6 of triangular prism, slices removed from top and bottom of 7-XXIX) | regular 3-gon prism of height 2h divided into 6 heptahedra (corner c, q1 at fraction f of c->c1, X at 1-f of c->c2, bottom centre, centre, lateral midpoint, q2 at fraction f on the top edge above c->c2; Goldberg 1978 p. 182); heptahedron cut to s <= z <= 2h - s
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 17             ours 17                       MATCH
+   face formula                       printed 2204           ours 2204                     MATCH
+   vertex formula                     printed 1(10)          ours 1(10)                    MATCH
+   Federico number                    printed F66            ours ['F66']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 11             ours 11                       MATCH
+   fraction of the parent             printed 1/6            ours 1/6                      MATCH
+   second parameter point gives the same verdicts: True | second point: 2204 1(10) [66]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '5/4', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '1/8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '17': {'phi_over_pi': '3/8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '21': {'phi_over_pi': '1/16', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '165': {'phi_over_pi': '1/8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}}
+   certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 462, overlaps none -> ok
+   region check: {'region': '3-gonal prism of height 2h - 2s (Goldberg: 6 parts)', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-XXI | Gabled quadrilateral prism (join of two 7-XXVII of different heights) | heptahedron of the 4-gon prism division (height 2h1) joined at its base quadrilateral c, q1, B, X with the mirror image of the heptahedron of height 2h2
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 14             ours 14                       MATCH
+   face formula                       printed 125            ours 125                      MATCH
+   vertex formula                     printed 44             ours 44                       MATCH
+   Federico number                    printed F271           ours ['F271']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 8              ours 8                        MATCH
+   second parameter point gives the same verdicts: True | second point: 125 44 [271]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '9/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}, '2': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '6': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}}
+   certificate: 8 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 184, overlaps none -> ok
+====================================================================================================
+8-XXI-1 | (insert prism into 8-XXI) | heptahedron of the 4-gon prism division (height 2h1) joined at its base quadrilateral c, q1, B, X with the mirror image of the heptahedron of height 2h2, a prism of height e over the base quadrilateral inserted between them
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 16             ours 16                       MATCH
+   face formula                       printed 1052           ours 1052                     MATCH
+   vertex formula                     printed 28             ours 28                       MATCH
+   Federico number                    printed F137           ours ['F137']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 10             ours 10                       MATCH
+   second parameter point gives the same verdicts: True | second point: 1052 28 [137]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '31/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}, '2': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '6': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}}
+   certificate: 8 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 104, overlaps none -> ok
+====================================================================================================
+8-XXII | (join of two 7-XXVIII of different heights) | heptahedron of the 6-gon prism division (height 2h1) joined at its base quadrilateral c, q1, B, X with the mirror image of the heptahedron of height 2h2
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 14             ours 14                       MATCH
+   face formula                       printed 125            ours 125                      MATCH
+   vertex formula                     printed 44             ours 44                       MATCH
+   Federico number                    printed F271           ours ['F271']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 8              ours 8                        MATCH
+   second parameter point gives the same verdicts: True | second point: 125 44 [271]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '3/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '17': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}, '29': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}}
+   certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 384, overlaps none -> ok
+====================================================================================================
+8-XXII-1 | (insert prism into 8-XXII) | heptahedron of the 6-gon prism division (height 2h1) joined at its base quadrilateral c, q1, B, X with the mirror image of the heptahedron of height 2h2, a prism of height e over the base quadrilateral inserted between them
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 16             ours 16                       MATCH
+   face formula                       printed 1052           ours 1052                     MATCH
+   vertex formula                     printed 28             ours 28                       MATCH
+   Federico number                    printed F137           ours ['F137']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 10             ours 10                       MATCH
+   second parameter point gives the same verdicts: True | second point: 1052 28 [137]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '13/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '17': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}, '29': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}}
+   certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 224, overlaps none -> ok
+====================================================================================================
+8-XXIII | (join of two 7-XXIX of different heights) | heptahedron of the 3-gon prism division (height 2h1) joined at its base quadrilateral c, q1, B, X with the mirror image of the heptahedron of height 2h2
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 14             ours 14                       MATCH
+   face formula                       printed 125            ours 125                      MATCH
+   vertex formula                     printed 44             ours 44                       MATCH
+   Federico number                    printed F271           ours ['F271']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 8              ours 8                        MATCH
+   second parameter point gives the same verdicts: True | second point: 125 44 [271]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '3/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '17': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '57': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}, '165': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}}
+   certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 384, overlaps none -> ok
+====================================================================================================
+8-XXIII-1 | (insert prism into 8-XXIII) | heptahedron of the 3-gon prism division (height 2h1) joined at its base quadrilateral c, q1, B, X with the mirror image of the heptahedron of height 2h2, a prism of height e over the base quadrilateral inserted between them
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 16             ours 16                       MATCH
+   face formula                       printed 1052           ours 1052                     MATCH
+   vertex formula                     printed 28             ours 28                       MATCH
+   Federico number                    printed F137           ours ['F137']                 MATCH
+   vertices = edges - 6 (p. 328)      printed 10             ours 10                       MATCH
+   second parameter point gives the same verdicts: True | second point: 1052 28 [137]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '13/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '17': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '57': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}, '165': {'phi_over_pi': '1/6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}}
+   certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 224, overlaps none -> ok
+====================================================================================================
+8-XXXIX | (1/2 of the eleven-faced union of four 7-XXVII) | square prism [-1,1]^2 x [0,2h] divided as 7-XXVII; the heptahedron at the corner (1,1,0), its mirror images across the wall x = 1, across the base z = 0 and both, form an eleven-faced polyhedron with the 2-fold axis {x = 1, z = 0}; halved by the plane (x - 1) + z/h = 0 through that axis and the prism centre O = (0,0,h) (the planes (x - 1) + beta z = 0 give 9 faces for |beta| < 1/h and 10 faces for |beta| > 1/h)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 15             ours 15                       MATCH
+   face formula                       printed 143            ours 143                      MATCH
+   vertex formula                     printed 36             ours 36                       MATCH
+   Federico number                    printed F235           ours ['F236']                 DIFFERS
+   vertices = edges - 6 (p. 328)      printed 9              ours 9                        MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 143 36 [236]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '2': {'phi_over_pi': '2/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '13': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '19': {'phi_over_pi': '4/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 4}, '43': {'phi_over_pi': '1/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 16 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 496, overlaps none -> ok
+   region check: {'region': 'eleven-faced union of four 7-XXVII (2 halves)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-I | Hexagonal prism (right or inclined), type 1 hexagon | prism over a hexagon with one pair of opposite sides parallel and equal (Kershner type 1); ends z = s1 x + s2 y and z = s1 x + s2 y + h
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 18             ours 18                       MATCH
+   face formula                       printed 2060           ours 2060                     MATCH
+   vertex formula                     printed (12)           ours (12)                     MATCH
+   Federico number                    printed F54            ours ['F54']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 12             ours 12                       MATCH
+   second parameter point gives the same verdicts: True | second point: 2060 (12) [54]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '12', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '2': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 2 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 34, overlaps none -> ok
+====================================================================================================
+8-II | Hexagonal prism (right or inclined), type 2 hexagon | prism over the Voronoi cell of the pgg orbit of (p1, p2) (a Kershner type-2 hexagon); ends z = s1 x + s2 y (+ h)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 18             ours 18                       MATCH
+   face formula                       printed 2060           ours 2060                     MATCH
+   vertex formula                     printed (12)           ours (12)                     MATCH
+   Federico number                    printed F54            ours ['F54']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 12             ours 12                       MATCH
+   second parameter point gives the same verdicts: True | second point: 2060 (12) [54]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '919/220', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 6}, '5': {'phi_over_pi': '26/99', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '26': {'phi_over_pi': '73/495', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '89': {'phi_over_pi': '7/180', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 4 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 44, overlaps none -> ok
+====================================================================================================
+8-III | Hexagonal prism (right or inclined), type 3 hexagon | prism over the type-3 hexagon A B C D E F with 120-degree rotation centres A, C, E = (0,0), (k,0), (0,k) (basis GP) and free vertex B = (bx, by); ends z = s1 x + s2 y (+ h)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 18             ours 18                       MATCH
+   face formula                       printed 2060           ours 2060                     MATCH
+   vertex formula                     printed (12)           ours (12)                     MATCH
+   Federico number                    printed F54            ours ['F54']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 12             ours 12                       MATCH
+   second parameter point gives the same verdicts: True | second point: 2060 (12) [54]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 3 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 42, overlaps none -> ok
+====================================================================================================
+8-I-s | Truncated hexagonal prism (right or inclined), symmetric type 1 hexagon, 1/2 of hexagonal prism | symmetric type-1 hexagon A(-1,0) B(1,0) C(c,y0) D(1,hh) E(-1,hh) F(-c,y0); prism of height H, sheared by z += kap x; cut by the plane through the mirror line {x = 0, z = H/2} with slope sig (0 < sig < H/(2c): six lateral faces cut)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 18             ours 18                       MATCH
+   face formula                       printed 2060           ours 2060                     MATCH
+   vertex formula                     printed (12)           ours (12)                     MATCH
+   Federico number                    printed F54            ours ['F54']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 12             ours 12                       MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 2060 (12) [54]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '6', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}, '5': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '13': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '17': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '21': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '53': {'phi_over_pi': '1/2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 4 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 56, overlaps none -> ok
+   region check: {'region': 'hexagonal prism (2 halves)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-I-s-0 | Truncated hexagonal prism, symmetric type 1 hexagon, cut through vertex | 8-I-s with sig = H/(2c): the cutting plane passes through the bottom vertex F and the top vertex C (the shortest lateral edge reduced to zero)
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 17             ours 17                       MATCH
+   face formula                       printed 2042           ours 2042                     MATCH
+   vertex formula                     printed 1(10)          ours 1(10)                    MATCH
+   Federico number                    printed F74            ours ['F74']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 11             ours 11                       MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 2042 1(10) [74]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '12', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 3}, '5': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '10': {'phi_over_pi': '2/3', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '13': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 4 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 122, overlaps none -> ok
+   region check: {'region': 'hexagonal prism (2 halves)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-IV | Ungulated hexagonal prism (1/2 of symmetric hexagonal prism) | symmetric hexagon (p,-q1), (p,q2), (0,b), (-p,q2), (-p,-q1), (0,-a) (type 1, mirror line x = 0 through two vertices); prism of height H cut by the plane z = H/2 + sig x through the centre and the mirror line, meeting both bases (sig > H/(2p))
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 18             ours 18                       MATCH
+   face formula                       printed 2222           ours 2222                     MATCH
+   vertex formula                     printed (12)           ours (12)                     MATCH
+   Federico number                    printed F52            ours ['F51']                  DIFFERS
+   vertices = edges - 6 (p. 328)      printed 12             ours 12                       MATCH
+   fraction of the parent             printed 1/2            ours 1/2                      MATCH
+   second parameter point gives the same verdicts: True | second point: 2222 (12) [51]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '11', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 2}, '2': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '3': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 4 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 122, overlaps none -> ok
+   region check: {'region': 'symmetric hexagonal prism (2 halves)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-I-1 | Truncated hexagonal prism (1/6 of uniformly sliced hexagonal prism of regular section) | regular hexagon (basis GP, circumradius 1); 1 consecutive segment(s) between z = lambda_0(p) = s1 x + s2 y and z = lambda_1(p) + 1 dl
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 18             ours 18                       MATCH
+   face formula                       printed 2060           ours 2060                     MATCH
+   vertex formula                     printed (12)           ours (12)                     MATCH
+   Federico number                    printed F54            ours ['F54']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 12             ours 12                       MATCH
+   fraction of the parent             printed 1/6            ours 1/6                      MATCH
+   second parameter point gives the same verdicts: True | second point: 2060 (12) [54]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '4', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '26': {'phi_over_pi': '2/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '109': {'phi_over_pi': '1/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 6 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 156, overlaps none -> ok
+   region check: {'region': 'uniformly sliced prism (6 segments)', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-I-2 | Truncated hexagonal prism (1/3 of uniformly sliced hexagonal prism of regular section) | regular hexagon (basis GP, circumradius 1); 2 consecutive segment(s) between z = lambda_0(p) = s1 x + s2 y and z = lambda_2(p) + 2 dl
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed 18             ours 18                       MATCH
+   face formula                       printed 2060           ours 2060                     MATCH
+   vertex formula                     printed (12)           ours (12)                     MATCH
+   Federico number                    printed F54            ours ['F54']                  MATCH
+   vertices = edges - 6 (p. 328)      printed 12             ours 12                       MATCH
+   fraction of the parent             printed 1/3            ours 1/3                      MATCH
+   second parameter point gives the same verdicts: True | second point: 2060 (12) [54]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '8', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '26': {'phi_over_pi': '2/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '109': {'phi_over_pi': '1/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 3 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 51, overlaps none -> ok
+   region check: {'region': 'uniformly sliced prism (6 segments)', 'pieces': 3, 'goldberg_count': 3, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-I-1-0 | Truncated hexagonal prism (text only: shortest lateral edge reduced to zero) | 1 consecutive segment(s) of the uniformly sliced prism with delta at its least value (one lateral edge of length zero); text only, no table row
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed None           ours 17                       not printed
+   face formula                       printed None           ours 2042                     not printed
+   vertex formula                     printed None           ours 1(10)                    not printed
+   Federico number                    printed None           ours ['F74']                  not printed
+   vertices = edges - 6 (p. 328)      printed None           ours 11                       not printed
+   fraction of the parent             printed 1/6            ours 1/6                      MATCH
+   second parameter point gives the same verdicts: True | second point: 2042 1(10) [74]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '2', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '26': {'phi_over_pi': '2/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '109': {'phi_over_pi': '1/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 6 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 210, overlaps none -> ok
+   region check: {'region': 'uniformly sliced prism (6 segments)', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+8-I-2-0 | Truncated hexagonal prism (text only: shortest lateral edge reduced to zero) | 2 consecutive segment(s) of the uniformly sliced prism with delta at its least value (one lateral edge of length zero); text only, no table row
+   faces                              printed 8              ours 8                        MATCH
+   edges                              printed None           ours 17                       not printed
+   face formula                       printed None           ours 2042                     not printed
+   vertex formula                     printed None           ours 1(10)                    not printed
+   Federico number                    printed None           ours ['F74']                  not printed
+   vertices = edges - 6 (p. 328)      printed None           ours 11                       not printed
+   fraction of the parent             printed 1/3            ours 1/3                      MATCH
+   second parameter point gives the same verdicts: True | second point: 2042 1(10) [74]
+   Dehn invariant: ZERO {'1': {'phi_over_pi': '16/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '5': {'phi_over_pi': '1', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '26': {'phi_over_pi': '2/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}, '109': {'phi_over_pi': '1/5', 'rational_multiple_of_pi': True, 'irrational_angle_classes': 0}}
+   certificate: 3 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 78, overlaps none -> ok
+   region check: {'region': 'uniformly sliced prism (6 segments)', 'pieces': 3, 'goldberg_count': 3, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+HEXAGONS: {"8-I (type 1)": {"hexagon": [["0", "0"], ["2", "0"], ["3", "1"], ["2", "3"], ["0", "3"], ["-1", "2"]], "P0P1_equals_P4P3": true}, "8-III (type 3)": {"hexagon": [["0", "0"], ["1", "-1"], ["3", "0"], ["2", "3"], ["0", "3"], ["0", "1"]], "at_A_C_E_sides_squared_and_cos": [["1", "1", "-1/2"], ["7", "7", "-1/2"], ["4", "4", "-1/2"]], "ok": true}, "8-II (type 2)": {"hexagon": [["7/72", "-7/45"], ["41/88", "-9/110"], ["47/88", "9/110"], ["29/72", "31/90"], ["3/88", "23/55"], ["-7/72", "7/45"]], "n_vertices": 6, "kershner_type2_labellings": [[0, -1], [1, 1]], "also_type1": false}}
+TEXT CLAIM: 16-I: corner tetrahedra (edge 1/3) replaced by shallow tetrahedra of "one-third of the height" (1977 p. 105) / "one-fourth of their height" (1981 p. 326) | 16-I = Voronoi cell of the diamond points ("the fundamental domain of the diamond crystal", 1981 p. 326): removed corner height 2, replaced height 1/2 (in units of 1/sqrt3), ratio 1/4 | one-fourth (1981) is right; one-third (1977) is wrong
+TEXT CLAIM: 1981 p. 326: the thirds of the nine-faced quarter of 16-I through its edges are "7-XXXVI, F36, 13 edges, 52-36" | third through edges: 7 faces, 13 edges, 52-26; Federico F36 = faces 52, vertices 26; 13 edges force 8 vertices | printed vertex formula 36 is a misprint for 26 (52-36 would mean 9 vertices, 15 edges)
+TEXT CLAIM: 16-I into four congruent parts by the planes normal to the tetrahedron edges: "nine-faced" (1981 p. 326) and "seven-faced ... of three-fold symmetry" (1977 p. 105) | the same six planes bound two different quartets: cones around the four apex directions give 9 faces (333-38), cones around the four hexagon normals give 7 faces (1303-(10)) | both statements are right for their own quartet; the texts do not say which cones are meant
+TEXT CLAIM: 1981 p. 327: "8-XI ... one-half of the ten-of-diamonds"; caption p. 330: "8-XI ... 1/4 of ten-of-diamonds" | halves of the ten-of-diamonds by planes through its axis have [7, 9] faces (no 8-faced half; Goldberg 1976 p. 520: 7 or 9); 8-XI as rebuilt is a quarter | the caption (1/4) is right; "one-half" in the text is wrong
+TEXT CLAIM: 1981 abstract "The number of types is found to be at least 49"; p. 328 "Of the 257 possible types of octahedra, only 26 types have been found" | table symbols (8-I ... 8-XXXVI, without the text-only 8-I-1-0, 8-I-2-0): 51; distinct printed F numbers: 29 (F46, F50, F52, F54, F55, F58, F66, F74, F80, F95, F105, F117, F133, F136, F137, F171, F191, F206, F215, F222, F233, F235, F236, F265, F271, F282, F287, F299, F300) | 51 symbols (consistent with "at least 49"); 29 distinct F numbers printed, not 26
+TEXT CLAIM: 1981 p. 324: three segments of the uniformly sliced prism are "the same as 8-I-s" | the 3-segment piece and its image under the half-turn about the mirror line {x = 0, z = 3 delta} fill the inclined prism between z = lambda_0 and z = lambda_0 + 6 delta: {'inside': True, 'disjoint': True, 'volume_equal': True, 'n': 2} | MATCH (it is the half of an inclined prism over a symmetric hexagon cut through its mirror line, i.e. an 8-I-s member)
+TEXT CLAIM: 1981 p. 329: "8-IV: Ungulated hexagonal prism, F52, 18 edges, 2222-(12)" | halves of type 2222-(12) of prisms over three hexagons cut by central planes z - 1 = -(a (x - x0) + b (y - y0)), a, b in {-3, -5/2, ..., 3}: Federico rows {'F51': 122} | every such half is F51 (automorphism order 4, complexity 7140); F52 (order 2, complexity 6580) does not occur
+TEXT CLAIM: 1982 p. 41: "Another family of cutting planes produces eight-faced space-fillers, 143-36, ... 8-XXXIX, F 235" | f = 1/3, h = 1/2 (so 1/h = 2): planes (x - 1) + beta z = 0 through the axis give {'-3': '10 faces 10144-48 ', '-2': '8 faces 143-36 [236]', '-1': '9 faces 153-46 ', '-1/2': '9 faces 153-46 ', '-1/10': '9 faces 153-46 ', '1/10': '9 faces 153-46 ', '1/2': '9 faces 153-46 ', '1': '9 faces 153-46 ', '2': '8 faces 143-36 [236]', '3': '10 faces 10144-48 '} | 8 faces only at beta = +-1/h (planes through the prism centres), type F236; 9 faces for |beta| < 1/h, 10 for |beta| > 1/h
+TEXT CLAIM: 1982 decahedra p. 41: "A regular triangular prism can be cut into eight seven-faced space-fillers, shown as 7-XXIX and 7-XXIX-1 (Goldberg 1978)" | the 7-XXIX division (1978 p. 182: "six congruent heptahedra") rebuilt here has 2n = 6 pieces for the triangular prism (8-XXIII, 8-XXVI certificates) | "eight" contradicts the 1978 count of six (outside the octahedra; recorded only)
+SPECIAL: 8-V central symmetry | {"check": "sums of the three pairs of opposite vertices of M_t(octahedron), identically in t: ['(2*t + 2, 2*t, 2*t)', '(2*t + 2, 2*t, 2*t)', '(2*t + 2, 2*t, 2*t)']", "verdict": "every member of 8-V is centrally symmetric"}
+SPECIAL: 8-XXIX halves for t != 0 | {"rows": [{"t": "1/2", "plane_normal": ["1", "-1", "0"], "formulas": "1034-36", "halves": "mirror images only", "direct_symmetries_of_8V": 2}, {"t": "1/2", "plane_normal": ["1", "2", "5"], "formulas": "1034-36", "halves": "mirror images only", "direct_symmetries_of_8V": 2}, {"t": "-1/5", "plane_normal": ["1", "3", "-2"], "formulas": "1034-36", "halves": "mirror images only", "direct_symmetries_of_8V": 2}, {"t": "0", "plane_normal": ["1", "1", "0"], "formulas": "1034-36", "halves": "directly congruent", "direct_symmetries_of_8V": 8}], "verdict": "for t != 0 the deformed octahedron has only two direct symmetries (identity and a half-turn whose axis passes through two vertices), so a central plane meeting six edges cuts it into two mirror-image halves; Goldberg's fragmentation then needs both hands (the certificate above uses t = 0, where the halves are achiral)"}
+SPECIAL: trapezoid bipyramid (a) | {"combinatorics": {"face_formula": "8", "vertex_formula": "60", "n_edges": 12, "federico": [300], "complexity": 384, "automorphisms": 48}, "opposite_vertex_sums": ["(Fraction(3, 1), Fraction(0, 1), Fraction(0, 1))", "(Fraction(3, 1), Fraction(0, 1), Fraction(1, 1))", "(Fraction(3, 1), Fraction(0, 1), Fraction(-1, 1))"], "centrally_symmetric": false, "goldberg_entries_of_its_type": ["8-V"], "verdict": "NOT congruent and NOT similar to any member of 8-V (every 8-V member is centrally symmetric, (a) is not: the three opposite-vertex midpoints differ) and of no other Goldberg octahedron (none has type F300 besides 8-V)"}
+SPECIAL: rhombus bipyramid | {"combinatorics": {"face_formula": "8", "vertex_formula": "60", "federico": [300]}, "centrally_symmetric": true, "semi_axis_gram": [["1/4", "0", "0"], ["0", "1/4", "0"], ["0", "0", "1/8"]], "similar_to_8V_member": {"0": {"squared_ratio": "1/8"}, "1/2": null, "-1/5": null}, "note": "the semi-axis vectors of M_t(octahedron) are M a, M b, M b' with a = (1,0,0), b = (0,1,1), b' = (0,1,-1); their Gram matrix has the single off-diagonal entry Ma.Mb = 2t(2+3t), so an 8-V member with three mutually orthogonal semi-axes has t = 0 (or t = -2/3, the mirror image of t = 0)", "verdict": "SIMILAR to 8-V at t = 0 (the undeformed square bipyramid of two cube-centre pyramids), squared ratio 1/8"}
+SPECIAL: solid (d) vs 8-XXIII construction | {"combinatorics": {"face_formula": "125", "vertex_formula": "44", "federico": [271]}, "by_cut_fraction": {"1/3": {"combinatorial_isomorphisms": 2, "similarity_solutions": [{"h1_squared": "1/72", "h2_squared": "1/72", "scale_squared": "3"}, {"h1_squared": "1/72", "h2_squared": "1/72", "scale_squared": "3"}], "method": "squared distances of the join (triangle side 1, heights h1, h2 free) are linear in lam2, lam2 h1^2, lam2 h2^2, lam2 h1 h2; solved exactly for every combinatorial isomorphism"}, "1/4": {"combinatorial_isomorphisms": 2, "similarity_solutions": [], "method": "squared distances of the join (triangle side 1, heights h1, h2 free) are linear in lam2, lam2 h1^2, lam2 h2^2, lam2 h1 h2; solved exactly for every combinatorial isomorphism"}}, "verdict": "(d) is similar to the 8-XXIII member with f = 1/3 and h1 = h2 (values listed, triangle side 1), and to no member with f = 1/4 (any h1, h2)"}
+====================================================================================================
+FINAL ok

@@ -372,3 +372,190 @@ Figs. 1-2 p. 107 read at 240 dpi). M. Goldberg, Some overlooked convex polyhedra
 Table I p. 438 (Sommerville No. 1-4 edges, 200 dpi). Pentahedra II (1974) for 5-XII. Methods used, all standard and not ours: as
 in the pentahedra section (Dehn; Debrunner; Niven; separating axes); the Voronoi cell of the diamond structure as the
 16-faced filler (standard crystallography).
+
+---
+
+# Octahedra (1981, 1982) — step 1, third slice (5 Dec 2026)
+
+**Known, new, question.** Michael Goldberg tabulated the convex space-filling octahedra he knew in *On the space-filling octahedra*,
+Geom. Dedicata 10 (1981) 323-335 (table pp. 329-335: 51 symbols 8-I ... 8-XXXVI, "at least 49" types), and added 8-XXXIX in *On the
+space-filling decahedra*, Structural Topology 7 (1982) 39-44 (p. 41). Every construction below is his. His table prints no lengths or
+angles; for each entry it prints a name, the Federico number F (P. J. Federico, Polyhedra with 4 to 8 faces, Geom. Dedicata 3 (1975)
+469-481), the edge count, the face and vertex formulas and, for fragments, the fraction of the parent. New here is only the checking:
+39 of the 52 printed entries (and the two text-only entries 8-I-1-0, 8-I-2-0) are rebuilt exactly from his descriptions, every printed
+item is compared, and each piece gets an exact tiling certificate and an exact Dehn invariant. The question answered: which printed
+items are right, does every rebuilt piece tile as he says, and are three of our own solids among his octahedra? Answer: all 41 rebuilt
+pieces tile with directly congruent copies (FINAL ok); of 222 printed items checked, 220 match and 2 differ; the text has six further
+errors; 13 entries could not be rebuilt from the text in this pass. Our trapezoid bipyramid is **not** congruent or similar to any
+Goldberg octahedron; our TRD rhombus bipyramid **is** 8-V (its undeformed member); our solid (d) is the 8-XXIII member with cut
+fraction 1/3 and equal heights, and no member with fraction 1/4 is similar to it.
+
+Pass condition: as for the pentahedra. (i) each piece built from Goldberg's construction with free parameters as symbols (faces planar
+identically); (ii) each printed item compared exactly; (iii) a tiling certificate passes in exact rational arithmetic, with directly
+congruent pieces only; (iv) the Dehn invariant is exactly zero. (iii)-(iv) are pass/fail; a table disagreement is a finding.
+
+## How to run
+
+`python3 scripts/octahedra.py` (needs sympy; imports `pentahedra.py` for the polytope tools; about 45 s). Output `data/octahedra.json`
+(constructions, symbolic checks, both test points, certificates with pieces and lattices, Dehn data, text claims, the three questions
+about our solids) and the printout `data/octahedra-run.log`. Last line: `FINAL ok`. `python3 scripts/octahedra.py 8-XII 8-V` runs
+single entries (writes `data/octahedra-partial.json`).
+
+## Method (differences from the pentahedra slice)
+
+- **What is compared.** Goldberg's octahedron table has no edge or angle cells. For each entry the script compares the edge count, the
+  face formula, the vertex formula, F, V = E − 6 (his p. 328) and the fraction of the parent. F is identified by the invariants of
+  Federico's Table I: face formula, vertex formula, order of the automorphism group of the edge graph (Federico's "Symmetry"; blank
+  = 1) and number of spanning trees (his "Complexity"). Federico's table is in the script (rows 45-103 and 240-301 from the text
+  layer of the library PDF, rows 104-239 read from the page images, `figures/federico1975-p472..474-tableI.png`). Federico's A/B
+  marks flag equal complexities; where two rows share all four invariants (F221/F222, F287/F288) the script reports the tie.
+- **Constructions.** Named points (V mode) or half-spaces (H mode) with sympy parameters. Planarity is checked identically in the
+  parameters: in V mode by 4-point determinants, in H mode by the concurrency of the incident planes at every vertex (Cramer's rule).
+  Points that are not vertices of the hull (on an edge or inside a face, e.g. in a union of two pieces) are removed before the
+  combinatorics is computed. Bases: the identity, the 60-degree basis GP of the pentahedra slice, and for hcp the basis b1, b2 (60
+  degrees), b3 = (0,0,sqrt(2/3)).
+- **Certificates.** As for the pentahedra (direct congruence of every piece, interiors disjoint modulo the lattice by the separating-axis
+  test, volumes summing to the period). For fragments, the parent tiling is built and each parent divided by its own symmetries; the
+  script also checks that the pieces of one parent lie in it, are disjoint and fill it with Goldberg's count. For prisms and prism
+  derivatives, columns over a plane tiling; plane isometries that reverse orientation are lifted to half-turns about horizontal lines.
+- **Dehn invariant.** For each squarefree d, the edges of length r sqrt(d) give Phi_d = sum r theta. Angles that are rational
+  multiples of pi are taken out exactly (Niven), obtuse angles are written as pi minus the acute angle with the same cos^2, and the
+  rest is proved a rational multiple of pi by an exact product of (cos + i sin)^n. D = 0 follows; it is checked at both test points.
+
+## Per-entry results
+
+Representative parameters, our formulas and F, printed items matched (of those printed), certificate (pieces per period, hand of the
+piece), parent fill check. In every certificate all pieces are directly congruent; every Dehn invariant is zero at both test points;
+every second test point gives the same verdicts. Constructions in full in `data/octahedra.json`.
+
+| symbol | Goldberg's construction (as rebuilt) | parameters → representative | ours | items | certificate | parent |
+|---|---|---|---|---|---|---|
+| 8-I | prism over a type-1 hexagon (one pair of opposite sides parallel and equal), ends z = s1x + s2y (+h) | hexagon (0,0),(2,0),(3,1),(2,3),(0,3),(-1,2), h = 2, right; 2nd point inclined | 2060-(12), 18, F54 | 5/5 | 2, achiral | - |
+| 8-II | prism over a type-2 hexagon (Voronoi cell of a pgg orbit; Kershner type-2 sides exact, angle sum to 60 digits; not type 1) | orbit of (1/5,1/8), h = 1; 2nd inclined | 2060-(12), 18, F54 | 5/5 | 4 | - |
+| 8-III | prism over a type-3 hexagon (rotation centres A, C, E; sides and 120° angles checked exactly) | k, B = 3, (2,-1), h = 2 (basis GP) | 2060-(12), 18, F54 | 5/5 | 3 | - |
+| 8-I-s | symmetric type-1 hexagon prism, halved by a plane through the mirror line at mid-height (6 lateral faces cut) | c, y0, hh, H, slope = 3, 1, 4, 2, 1/4; 2nd sheared (inclined) | 2060-(12), 18, F54 | 6/6 | 4, chiral | 2 ✓ |
+| 8-I-s-0 | the same, plane through a bottom and a top vertex | slope H/(2c) | 2042-1(10), 17, F74 | 6/6 | 4, chiral | 2 ✓ |
+| 8-I-1, 8-I-2 | one / two consecutive segments of the uniformly sliced inclined prism of regular hexagonal section (60° screw) | tilt (1/2,1/5), step 1 | 2060-(12), 18, F54 | 6/6 each | 6 / 3, chiral | 6 / 3 ✓ |
+| 8-I-1-0, 8-I-2-0 | the same with the least step (one lateral edge of length 0); text only | | 2042-1(10), 17, F74 | not printed | 6 / 3 | ✓ |
+| 8-IV | symmetric hexagon prism (mirror line through two vertices), halved by a plane through the centre and the mirror line meeting both bases | (2,1,1,2,3), H = 2, slope 1 | 2222-(12), 18, **F51** | 5/6 | 4, chiral | 2 ✓ |
+| 8-V | square bipyramid of two cube-centre pyramids, deformed by M = I + tJ (stretch along x = y = z) | t = 1/2 | 8-60, 12, F300 | 5/5 | 3 | - |
+| 8-VI | parallelepiped on a rectangle with oblique lateral vector, top grooved into a ridge along x, bottom along y; layers overturned | a, b, w, c, k1, k2 = 2, 2, (1/2,1/3), 1, 1/2, 1/3 | 440-(12), 18, F58 | 5/5 | 2, chiral | - |
+| 8-VI-0 | 8-VI with lateral edges reduced to zero (= two triangular prisms crossed, his §6 fusion) | 2, 2, 1/2, 1/3 | 44-44, 14, F287/F288 tie | 5/5 | 2 | - |
+| 8-VII-1, -2, -3 | capped cube / double cube / half-cube (prism + cube-centre pyramid) halved by a plane through the axis | m = 1/3 | 143-36, 15, F236 | 6/6 each | 12 each, chiral | 2 ✓ |
+| 8-VIII | trapezo-rhombic dodecahedron (hcp Voronoi cell) halved through two opposite vertical edges | - | 1052-28, 16, F137 | 6/6 | 4 | 2 ✓ |
+| 8-IX | rectangular honeycomb cell 12-II halved by the plane through its four ridge edges | a, b, slopes, T = 2, 3, 1/2, 1/3, 3 | 2060-(12), 18, F54 | 6/6 | 2 | 2 ✓ |
+| 8-X | ten-of-diamonds: half between the diamonds (octagon-ten), halved through the axis, no vertex | plane 2(x-1) + z = 0 | 1052-109, 16, F133 | 6/6 | 24, chiral | 4 ✓ |
+| 8-XI | the same, plane through vertices other than the diamond diagonals | plane x - 1 + z = 0 | 143-117, 15, F221/F222 tie | 6/6 | 24, chiral | 4 ✓ |
+| 8-XII | pencil cube quartered by half-planes through its axis at 90° | m = 1/3 (0 <= m < 1) | 44-44, 14, F282 | 6/6 | 12 | 4 ✓ |
+| 8-XIII | rhombic dodecahedron quartered by half-planes through a 4-fold axis | m = 1/3 (0 < m < 1) | 143-36, 15, F233 | 6/6 | 4 | 4 ✓ |
+| 8-XVI | 14-I reading of the caption: the 60° wedge of 8-XVIII (see 8-XV, 8-XVII below for the square honeycomb) | - | 1214-28, 16, F117 | 6/6 | 6 | 6 ✓ |
+| 8-XVIII | 14-I: 60° wedge about a 3-fold axis between two 2-fold axes | - | 1214-28, 16, F117 | 6/6 | 6 | 6 ✓ |
+| 8-XIX | 14-I: central plane ⟂ 3-fold axis + three half-planes at 120° in the mirror-plane directions | - | 440-(12), 18, F58 | 6/6 | 6 | 6 ✓ |
+| 8-XXI, -XXII, -XXIII | 7-XXVII / 7-XXVIII / 7-XXIX heptahedron (height 2h1) joined at its base to the mirror heptahedron (height 2h2) | f, h1, h2 = 1/4, 1, 1/2 | 125-44, 14, F271 | 5/5 each | 8 / 12 / 12, chiral | - |
+| 8-XXI-1, -XXII-1, -XXIII-1 | the same with a prism of height e over the base quadrilateral inserted | e = 1/3 | 1052-28, 16, F137 | 5/5 each | 8 / 12 / 12 | - |
+| 8-XXIV, -XXV, -XXVI | 7-XXVII / XXVIII / XXIX heptahedron with slices s removed at top and bottom | f, h, s = 1/4, 1, 1/4 | 2204-1(10), 17, F66 | 6/6 each | 8 / 12 / 12, chiral | 8 / 12 / 6 ✓ |
+| 8-XXIX | 8-V halved by a central plane meeting six edges | t = 0, plane parallel to a face | 1034-36, 15, F191 | 6/6 | 6 | 2 ✓ |
+| 8-XXXI | 14-I: central plane + three half-planes at 120° in the 2-fold-axis directions | - | 161-28, 16, F171 | 6/6 | 6, chiral | 6 ✓ |
+| 8-XXXII | 16-I: the nine-faced quarter around an apex, divided into thirds by half-planes not containing edges | first half-plane (1, -1, 0) | 143-36, 15, F235 | 6/6 | 24, chiral | 12 ✓ |
+| 8-XXXIII | 16-I: 11-faced half (z = 0), halved by a plane -x + qy = 0 through its 2-fold axis (q > 0) | q = 1 | 224-36, 15, F215 | 6/6 | 8 | 4 ✓ |
+| 8-XXXIV | the same, plane x = 0 | - | 125-44, 14, F265 | 6/6 | 8 | 4 ✓ |
+| 8-XXXV | pencil cube halved by the plane through two opposite parallel cube edges | - | 26-52, 13, F299 | 6/6 | 6 | 2 ✓ |
+| 8-XXXIX (1982) | four 7-XXVII (two hands; joined across a wall and a base: 11 faces, 74-74, checked) halved by the plane through its axis and the prism centre | f, h = 1/3, 1 | 143-36, 15, **F236** | 5/6 | 16, chiral | 2 ✓ |
+
+Parents: 16-I is the Voronoi cell of the diamond points; 14-I the truncated octahedron (bcc); the pencil cube and the rhombic
+dodecahedron are built from exploded cubes as in Goldberg 1981d; the ten-of-diamonds from a 2-colouring of the bcc tiling by
+Sommerville No. 1 tetrahedra (six orientations per period 2Z^3, as Goldberg 1976 says); the capped prisms from crosses on lattices
+(7 cubes: v1 + 2v2 + 3v3 ≡ 0 mod 7; 13 cubes: v1 + 3v2 + 4v3 ≡ 0 mod 13; cube with half-cubes: lattice (2,0,0), (0,2,0), (1,1,1),
+found by search — so the 13-cube and half-cube clusters do tile, as Goldberg says).
+
+Totals: 39 of 52 printed entries rebuilt (38 of 51 in the 1981 table, and 8-XXXIX), plus the two text-only entries. Printed items:
+222 checked, 220 match (two of them only up to a Federico tie), 2 differ. Certificates 41/41 ok (all direct). Dehn 41/41 zero.
+
+## Findings (each quoted with page; scans in `figures/goldberg1981o-p329..335-table.png`)
+
+1. **8-IV, 1981 p. 329: "F52".** The rebuilt 8-IV, and every half of type 2222-(12) in a scan of prisms over three hexagons cut by
+   central planes (122 cases, exact, in the script), has automorphism order 4 and complexity 7140, i.e. **F51**; F52 (same formulas)
+   has order 2 and complexity 6580 and never occurs. Not proved for every hexagon; recorded as a discrepancy with all members built.
+2. **8-XXXIX, 1982 p. 41: "143-36, ... F 235".** The union of four 7-XXVII is as stated (11 faces, 74-74, convex, axis of symmetry), and
+   planes (x - 1) + beta z = 0 through the axis give 9 faces (|beta| < 1/h), 10 faces (|beta| > 1/h) and 8 faces only for
+   beta = ±1/h, the planes through the prism centres (scan at f = 1/3, h = 1/2 in the script). Those halves have 143-36 but **F236** (order 2, complexity 1947), not F235 (order 1, complexity B1920). "Another family of
+   cutting planes produces eight-faced space-fillers" does not hold in this reading: the 8-faced cut is a single plane per (f, h).
+3. **8-XI, text 1981 p. 327: "8-XI ... one-half of the ten-of-diamonds".** The caption (p. 330) says 1/4. Planes through the axis cut the
+   ten-of-diamonds into halves of 7 or 9 faces only (also Goldberg 1976 p. 520); 8-XI as rebuilt is a quarter. The caption is right.
+4. **7-XXXVI, 1981 p. 326: "F36, 13 edges, 52-36".** The third of the nine-faced quarter of 16-I through edges has 7 faces, 13 edges,
+   **52-26** (Federico F36: 52, 26). 52-36 would mean 9 vertices and 15 edges. Misprint 36 for 26.
+5. **16-I, 1977 p. 105 vs 1981 p. 326.** The replaced corner tetrahedra have "one-third of the height" (1977) or "one-fourth of their
+   height" (1981). For the diamond Voronoi cell (the "fundamental domain of the diamond crystal", 1981) the ratio is exactly **1/4**.
+   The 1977 text is wrong (hexahedra slice; recorded here because 16-I is the parent of 8-XXXII to 8-XXXVI).
+6. **16-I quarters, 1977 p. 105 ("seven-faced") vs 1981 p. 326 ("nine-faced").** The six planes normal to the tetrahedron edges bound
+   two different quartets: cones around the four hexagon normals give 7 faces (1303-(10)); cones around the four apexes give 9 faces
+   (333-38, Goldberg's 9-VI). Both statements are right for their own quartet; the 1981 thirds (8-XXXII, 7-XXXVI) need the nine-faced one.
+7. **Counts, 1981 abstract and p. 328.** The table has 51 symbols ("at least 49" holds) but **29** distinct F numbers, not the "26 types"
+   of p. 328 (F46, F50, F52, F54, F55, F58, F66, F74, F80, F95, F105, F117, F133, F136, F137, F171, F191, F206, F215, F222, F233, F235,
+   F236, F265, F271, F282, F287, F299, F300; with finding 1 corrected, F51 replaces F52).
+8. **8-XXIX for t ≠ 0 (not stated by Goldberg).** For a deformed 8-V (t ≠ 0) the octahedron has only two direct symmetries, and in
+   every case tested (t = 1/2, −1/5; three planes) the two halves are **mirror images only**: the fragmentation then fills space with
+   both hands. For t = 0 the halves are directly congruent (the certificate uses t = 0).
+9. **8-XVI caption, 1981 p. 331.** "1/4 of square honeycomb, cut through edges 1/6 of truncated octahedron 14-I": the only 1/6 of 14-I
+   of type F117 found is the 60° wedge of 8-XVIII, so in its 14-I reading 8-XVI is congruent to 8-XVIII. The square honeycomb reading
+   was not reproduced (see below).
+10. **Decahedra 1982 p. 41: "A regular triangular prism can be cut into eight seven-faced space-fillers, shown as 7-XXIX".** The 1978
+    division has six (rebuilt here: 2n = 6). Outside the octahedra; recorded only.
+
+Matches worth stating: 8-I-s = three segments of the uniformly sliced prism (p. 324, "The third is the same as 8-I-s": the 3-segment
+piece and its half-turn image about the mirror line fill the inclined prism, exact); the 13-cube cross and the half-cube cluster tile
+(p. 326); the 7-XXVII, 7-XXVIII, 7-XXIX divisions pass their certificates at f = 1/4 and 1/3; every printed F row is consistent
+with its printed formulas in Federico's table.
+
+## Our solids (the three questions)
+
+- **Trapezoid bipyramid (a)** (TRD frame, corners (0,0,0), (1,1,±1), (2,−1,±2), (3,0,0); 8 triangles, all six corners of degree 4,
+  F300, 6 copies per period). Its only Goldberg octahedron of the same type is 8-V. Every member of 8-V is centrally symmetric: the
+  three opposite-vertex sums of M_t(octahedron) are (2t+2, 2t, 2t) for all three pairs, identically in t (a linear image of a centrally
+  symmetric solid). In (a) the sums are (3,0,0), (3,0,1), (3,0,−1): not centrally symmetric. **So (a) is not congruent and not similar
+  to any member of any of Goldberg's octahedron families** (similar solids have the same type, and similarities preserve central
+  symmetry). Its pyramid halves remain Goldberg's 5-II-0 (pentahedra finding 13).
+- **TRD rhombus bipyramid** (centrally symmetric). Its semi-axis Gram matrix is diag(1/4, 1/4, 1/8): a square bipyramid. 8-V's semi-axes
+  M a, M b, M b' have the single off-diagonal product 2t(2 + 3t), so the 8-V members with orthogonal semi-axes are t = 0 and its mirror
+  t = −2/3. An exact vertex map gives **similarity to 8-V at t = 0** (squared ratio 1/8): the rhombus bipyramid is Goldberg's undeformed
+  8-V (two cube-centre pyramids; also Goldberg 1977 §5), up to scale. It is not similar to the members t = 1/2, −1/5 tested.
+- **Solid (d)** against 8-XXIII (two 7-XXIX joined at their bases). With the heights h1, h2 free, the squared distances of the join are
+  linear in lam^2, lam^2 h1^2, lam^2 h2^2, lam^2 h1 h2; solved exactly for both combinatorial isomorphisms: **for f = 1/3 the solution is
+  h1^2 = h2^2 = 1/72 (triangle side 1; scale^2 = 3 to the TRD frame), for f = 1/4 there is none.** So (d) is the 8-XXIII member with
+  one-third points and equal heights, congruent at triangle side sqrt3 (as step 2a found), and it is not any member with one-fourth
+  points. Whether Goldberg's drawn 8-XXIII uses one-third points is still not decided by his text (7-XXVII's "midpoints or one-fourth
+  points" refers to the square prism); his caption "of different heights" excludes h1 = h2 only if read strictly.
+
+## What could not be reconstructed (13 entries; reasons in `data/octahedra.json`)
+
+The searches named here were exploratory runs during this slice (not part of `octahedra.py`); they say what was tried, not that the
+entries are wrong.
+
+8-II-s, 8-II-s-0 (no mirror-symmetric type-2 hexagon built); 8-III-s, 8-III-s-0 (not built in this pass); 8-XIV (parent 13-III is
+described only in words); 8-XV (F80) and 8-XVII (F55): no quarter of the square honeycomb cell (C4 or D2 cuts, slopes 1/4 to 1) nor of
+14-I reproduces them — 14-I quarters by z = 0 and a vertical plane give F84, same formulas as F80, other graph; 8-XX (parent 12-V not
+built); 8-XXVII, 8-XXVII-0: the triangular prism of six 7-XXIX trimmed to a regular hexagonal prism gives 7-faced pieces (f <= 1/3) or
+224-36 (F203/F206 tie, f = 2/5) — the formulas of 8-XXVII-0, not of 8-XXVII; 8-XXVIII: with a pentagon having sides parallel to its
+mirror line the ungulated half has 7 faces (a Cairo-type pentagon was not built); 8-XXX (no D2 quarter of the regular hexagonal prism
+found); 8-XXXVI (F105): no halving of the 11-faced half of 16-I through its axis gives it.
+
+## What is left for later steps
+
+- The 13 entries above; for 8-XV, 8-XVII the meaning of "square honeycomb" in 1981 needs the 1981d cell variants (eccentric cells).
+- A proof that every ungulated half of a symmetric hexagonal prism is F51 (finding 1); Federico's drawings to split the ties
+  F221/F222 (8-XI) and F287/F288 (8-VI-0; ours is the gyrobifastigium type by construction).
+- Lean: the 41 certificates are finite rational data for the Lean check of `LEAN.md` (the GP and hcp bases need the Gram-matrix
+  version). Concordance entries; route the three verdicts on our solids to the 2026-12-04 and step-2a write-ups.
+
+## Sources (opened 5 Dec 2026)
+
+M. Goldberg, On the space-filling octahedra, Geom. Dedicata 10 (1981) 323-335 (library PDF, all 13 pages; table pages read at 240 dpi).
+M. Goldberg, On the space-filling decahedra, Structural Topology 7 (1982) 39-44 (p. 41, page image). M. Goldberg, Several new space-
+filling polyhedra, Geom. Dedicata 5 (1976) 517-523; On the space-filling hexahedra, 6 (1977) 99-108; On the space-filling heptahedra,
+7 (1978) 175-184; Convex polyhedral space-fillers of more than twelve faces, 8 (1979) 491-500; On the dodecahedral space-fillers, 10
+(1981) 79-89; On the space-filling enneahedra, 12 (1982) 297-306 (text layers of the library PDFs, sections used: ten-of-diamonds,
+16-I, 13-III, honeycomb cells, pencil cube, 7-XXVII to 7-XXIX). P. J. Federico, Polyhedra with 4 to 8 faces, Geom. Dedicata 3 (1975)
+469-481 (Table I, text layer and page images). R. B. Kershner, On paving the plane, Amer. Math. Monthly 75 (1968) 839-844 (hexagon
+types as quoted by Goldberg 1978; not reopened). S. K. Stein (1972), the 7-cube cross (cited by Goldberg; not reopened). Methods, all
+standard: Dehn invariant (Dehn 1902), zero for space-fillers (Debrunner 1980, cited), Niven's theorem, separating-axis test, Kirchhoff's
+matrix-tree theorem.
