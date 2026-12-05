@@ -158,3 +158,8 @@ three cut corners X; duplicates removed). Control: the regular dodecahedron's 60
 Penta-die: 360 -> 1080 new pieces (3 per piece, none duplicated), 1440 in all, NO overlapping pairs (LP depth 0 for every near pair).
 So the first shell fits without collisions although the pieces round each pit are of different kinds. Not yet checked: that the shell
 fills the pits exactly (no gaps), and shells 2 and beyond.
+
+## Flips fit (6 Dec; DICTO: "no opposite-placed heptahedra yet on the second skin, but I can see gaps where they might fit")
+scripts/penta_flips.py (job pdflips, FINAL ok). Flip = a piece's point reflection through its parallelepiped centre (turned over onto its
+own hexagon). Control: dodecahedron 60 flips, 0 overlaps. Penta-die: 360 flips, NO overlapping pairs with the body, with each other, or
+with the 1080 shell-1 copies. Next: recipe 'body + flips + shell 1' on the app study branch; check that copies + flips fill shell 1 exactly.
