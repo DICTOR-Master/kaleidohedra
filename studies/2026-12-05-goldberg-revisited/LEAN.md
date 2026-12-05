@@ -148,3 +148,125 @@ the half-turn about a lateral axis does not commute with a general shear), 5-II-
 certificates), 5-VI-1 (family in `k`). For the parametric families, route (c) (a certificate whose separation and
 volume checks are polynomial identities in the parameters) or a two-step transfer (a commuting map for some parameters
 combined with a separate certificate in the others) is the next step.
+
+## A stricter definition of "fills space"; 5-IV, 5-V, 5-VI-0, 5-VII (5 Dec 2026)
+
+**Purpose.** (1) DICTO: the definition used so far (`TilesByCopies`: cover + pairwise disjoint interiors, any index
+type) did not exclude a flat set, and a Palomar reviewer could object. Replace it with a standard definition and
+re-prove everything with it. (2) More pentahedra with the new definition. Pass condition: every earlier theorem
+re-proved with the new definition, new families/instances with their own negative controls, no `sorry` outside the
+Challenge, no `native_decide`, standard axioms only. Met.
+
+**The definition** (in `Challenge.lean` and `GoldbergRevisited/Statement.lean`, word for word; the old names
+`TilesByCopies`, `TilesSpace` are deleted):
+
+```lean
+def IsConvexBody (P : Set Space) : Prop :=
+  IsCompact P ∧ Convex ℝ P ∧ (interior P).Nonempty
+
+def IsTiling {ι : Type} (P : Set Space) (g : ι → Space ≃ᵃⁱ[ℝ] Space) : Prop :=
+  IsConvexBody P ∧ Countable ι ∧ (⋃ i, g i '' P) = univ ∧
+    (Pairwise fun i j => Disjoint (interior (g i '' P)) (interior (g j '' P))) ∧
+    ∀ B : Set Space, Bornology.IsBounded B → {i | (g i '' P ∩ B).Nonempty}.Finite
+
+def FillsSpace (P : Set Space) : Prop :=
+  ∃ (ι : Type) (g : ι → Space ≃ᵃⁱ[ℝ] Space), IsTiling P g
+```
+
+That is: (d) `P` compact, convex, non-empty interior; countably many isometric copies that (a) cover space, (b) have
+pairwise disjoint interiors, (c) are locally finite (every bounded set meets finitely many copies).
+
+**The certificate theorem with the new conclusion.** `Cert.tiles (h : c.check = true) : IsTiling c.piece (fun p :
+Fin c.m × (Fin 3 → ℤ) => c.motion h p.1 p.2)`. The new parts: `Cert.locFinite` (a copy meeting a set of norm
+`≤ R₁` has lattice vector of norm `≤ R₁ + R₂`, `R₂` bounding all placed copies, so its integer coordinates are bounded
+through the dual vectors: finitely many); `Cert.isConvexBody_piece` (convex hull of finitely many points, so compact
+and convex; the tetrahedron volumes add up to `delta > 0`, so some placed copy has positive volume, and a convex set
+of positive volume has non-empty interior because its frontier is null, Mathlib `Convex.addHaar_frontier`; the
+copy is an isometric image of the piece); countability of `Fin m × ℤ³` is automatic. Carried along: `tiles_map`
+(linear equivalence: images of bounded sets under `L⁻¹` are bounded, convex bodies go to convex bodies),
+`Cert.tiles_conj`, `Cert.tiles_conj_lattice`, `fillsSpace_image`.
+
+**Re-proved with the new definition** (`Solution.lean`, statements word for word as in `Challenge.lean`):
+`cubePyramid_fillsSpace`, `cubePyramid_tiles_Z3`, `goldberg5II0_fillsSpace`, `goldberg5II0_tiles_lattice`
+(`p, q, s > 0`), `goldberg5II0_rhombus120_fillsSpace`, `trdTrapezoidPyramid_congruent`,
+`trdTrapezoidPyramid_fillsSpace`, `goldberg5III_fillsSpace`, `goldberg5III_tiles_lattice` (`r ≠ s`,
+`r + 2 s ≠ 0`), `goldberg5III_one_zero`. The proofs of the family modules did not change (they go through
+`Cert.tiles_conj_lattice`); the old negative controls pass unchanged.
+
+**New pieces** (definitions in `Challenge.lean`, copied in `FamilyStatement.lean`):
+
+* **5-IV, every member** (`FamilyIV.lean`): `goldberg5IV r s` = convex hull of `E (0,0,0)`, `A = u+v+w`,
+  `B = w+u`, `C = w`, `D = w+v` for the rhombohedron edges `u, v, w = (r,s,s), (s,r,s), (s,s,r)`.
+  `goldberg5IV_fillsSpace (r s : ℝ) (h1 : r ≠ s) (h2 : r + 2 * s ≠ 0)` and `goldberg5IV_tiles_lattice` (three placed
+  copies, then the lattice spanned by the rhombohedron edges). Method: certificate `ivCert` of the cube member
+  (`r, s = 1, 0`: apex `0` over the face `z = 1`, the three cyclic rotations about `x = y = z`, lattice `ℤ³`, normals
+  the axes and the planes `x = y`, `y = z`, `x = z`, two tetrahedra of volume 1/6 each, `3 · 2 · 1/6 = 1`), carried
+  by the circulant map, as for 5-III (the cyclic permutation matrices pass `Mot.circOK`).
+* **5-V** (`Penta5V.lean`): `goldberg5V` = hull of `A (-1,0,0)`, `B (-1/2,1/2,1/2)`, `C (-1/2,-1/2,1/2)`,
+  `D (1,0,0)`, `E (1/2,1/2,1/2)`, `F (1/2,-1/2,1/2)` (the regular sphenoid `(-1,0,0)`, `(1,0,0)`, `(0,-1,1)`, `(0,1,1)`
+  cut by `z = 1/2`). `goldberg5V_fillsSpace`. Certificate: 12 copies per period of the Sommerville No. 1 honeycomb.
+* **5-VI-0** (`Penta5VI0.lean`): `goldberg5VI0` = hull of `A, B, C` as above, `D (0,0,0)`, `E (1/2,1/2,1/2)` (5-V cut by
+  `x = y`). `goldberg5VI0_fillsSpace`. 24 copies per period.
+* **5-VII** (`Penta5VII.lean`): `goldberg5VII` = hull of `A (-1,0,0)`, `B (-1/2,0,1/2)`, `C (-1/2,1/2,1/2)`, `D (1,0,0)`,
+  `E (1/2,0,1/2)`, `F (1/2,1/2,1/2)` (5-V cut by `y = 0`). `goldberg5VII_fillsSpace`. 24 copies per period.
+
+For 5-V, 5-VI-0, 5-VII the study's certificates (`data/pentahedra.json`) are already rational in an orthonormal
+basis; no change of basis was needed. The Lean certificates are generated from them by `scripts/gen_certs.py` (Lean
+project; copy in the library entry): for each piece an orthogonal rational map from the representative (Goldberg's
+letters) onto it (all signed permutation matrices, integer translations); a unimodular change of the BCC lattice basis
+(`(2,0,0), (0,2,0), (1,1,1)` → `(-1,-1,1), (-2,0,0), (-1,-1,-1)`, determinant 4) and lattice shifts of the copies so
+that reach 1 holds (the shift along basis vector `r` changes only the `r`-th dual coordinate, so each coordinate is
+reduced on its own); separating normals chosen greedily from face normals and edge cross products (30, 21, 33
+normals); a fan triangulation from `A`. The script runs the same checks as `Cert.check`, in the same order, in exact
+rational arithmetic, before Lean does.
+
+**Negative controls.** 5-IV: `ivPerturbed` (apex moved to `(1/10,0,0)`): separation fails, volume still passes
+(`ivPerturbed_fails`), `ivPerturbed_check_fails`. 5-V and 5-VII: corner `A` moved to `(-11/10,0,0)`; 5-VI-0: apex
+`D` moved to `(0,0,-1/10)`: `g5vPerturbed_sep_fails`, `g5vi0Perturbed_sep_fails`, `g5viiPerturbed_sep_fails` and the
+`_check_fails` forms. Expected-fail files `checks/NegControlFamilyIV.lean`, `checks/NegControlPenta5V.lean`,
+`checks/NegControlPenta5VI0.lean`, `checks/NegControlPenta5VII.lean`: each claim `check = true` is rejected by Lean,
+as are the four earlier ones (shifted, wide, perturbed 5-II-0, quarter-turns not circulant). For the definition:
+`not_isTiling_of_interior_empty` (a set with empty interior is never tiled) and `flatSquare_not_fillsSpace` (the unit
+square in the plane `z = 0` does not fill space), `FamilyControls.lean`.
+
+**Axioms.** `checks/Axioms.lean`: 48 `#print axioms` (the 15 Challenge statements, the framework theorems `Cert.tiles`,
+`Cert.fillsSpace`, `Cert.locFinite`, `Cert.isConvexBody_piece`, `Cert.tiles_conj`, `Cert.tiles_conj_lattice`,
+`tiles_map`, `fillsSpace_image`, `volume_tet_ge`, the seven certificate checks, all negative controls): all
+`[propext, Classical.choice, Quot.sound]`. No `sorry` outside `Challenge.lean`, no `native_decide`.
+
+**Build.** Clean build (`rm -rf .lake/build`), in stages so that two large kernel checks never run at once under the
+14 GB cap: framework to `FamilyIV` 1 min 7 s; `Penta5V` 31 s; `Penta5VI0` 1 min 2 s (peak 9.6 GB); `Penta5VII`
+1 min 30 s (peak 12.8 GB); the rest 12 s. Total 4 min 22 s wall clock. The memory of the 24-copy checks is high;
+`Cert.sepRow` / `Cert.check_of_rows` split the separation check by placed copy (peak 4.9 GB for 5-V) but lose the
+kernel's sharing between rows (5-VII then exceeded 280 s), so the instances keep one evaluation. Halving the pair
+loop (each unordered pair is now checked twice, `(i, j, x)` and `(j, i, -x)`) is the next saving.
+
+**Commits.** DICTO geometry library `ab02502` (modules `lib/GoldbergRevisited/`, entry files
+`entries/goldberg-revisited/` including `scripts/gen_certs.py`, MANIFEST records). Lean project on the compute host
+updated in place (private, not pushed).
+
+**Route (c), not started; design recorded.** For the families that are not linear images of one member:
+
+1. *Parametric certificate.* Corners and translations affine in the parameters, linear parts of the motions fixed
+   rational orthogonal matrices (true for 5-IX: the six face rotations and the half-turn about each face axis do not
+   depend on `a`; for 5-VIII-0 the translations depend linearly on `h`, `cot θ`). `Cert.tiles` is generalised to real
+   data with the Boolean checks replaced by Prop fields (the soundness proofs are already over ℝ after the casts).
+   The obligations are polynomial inequalities on the parameter region (one separating normal per pair within reach,
+   normals may depend on the parameters, e.g. the cut normal `(1 - a, 1, 0)` of 5-IX) and one polynomial volume
+   identity (`ring`). They are discharged by generated `nlinarith` / `positivity` calls; most pairs are separated by
+   an axis with parameter-free bounds.
+2. *Cut route (likely shorter for most remaining entries).* Goldberg builds 5-VI-1, 5-VII, 5-VIII, 5-IX, 5-X, 5-XI and
+   5-XIII as halves of pieces that already tile. Two lemmas would cover them: a split lemma (if `P` tiles, `P` is the
+   union of `P₁` and `σ '' P₁` for an isometry `σ`, both inside `P`, with disjoint interiors, then `P₁` tiles: index by
+   `ι × Bool`) and a clipping lemma (`convexHull S ∩ {f ≤ c}` = convex hull of the points of `S` with `f ≤ c` and
+   the crossing points of the edges `[s, t]` with `f s ≤ c ≤ f t`), which gives the union property for every
+   parameter at once. 5-IX would then follow from 5-III (cube member) for every `a`; 5-X from 5-IV.
+3. *5-XI to 5-XIV (prism basis with √3).* A rational orthonormal copy looks possible: put the screw axis along
+   `(1,1,1)`, where the 120° rotation is the cyclic permutation matrix (rational), with the base triangle
+   `(1,-1,0), (0,1,-1), (-1,0,1)` in the plane `x + y + z = 0`; heights along the axis then enter as rational multiples
+   of `(1,1,1)`. Not yet checked.
+
+**What remains (13 entries).** 5-I, 5-II-1, 5-VI-1, 5-VIII-1, 5-VIII-0, 5-IX, 5-X, 5-XI, 5-XII, 5-XIII-1, 5-XIII-0,
+5-XIV-1, 5-XIV-0 (all families; by route (c) or the cut route above). Proved so far, with the strict definition:
+5-II-0 and 5-III and 5-IV (every member), 5-V, 5-VI-0, 5-VII, and the instances (cube centre pyramid, TRD trapezoid
+pyramid). No Palomar comparator run yet.
