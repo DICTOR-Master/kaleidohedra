@@ -1,0 +1,11 @@
+chord at 3.00 s (R only): cost 69.1:, R tone 4 (0.0 c; just 0 +0.0), R tone 1 (463.5 c; just 498 -34.6), R tone 3 (759.3 c; just 814 -54.4)
+chord at 8.74 s (B enters): cost 68.1:, B tone 4 (0.0 c; just 0 +0.0), R tone 1 (464.3 c; just 498 -33.7), R tone 3 (760.2 c; just 814 -53.5)
+chord at 9.46 s (A enters): cost 55.6:, A tone 4 (0.0 c; just 0 +0.0), R tone 1 (475.1 c; just 498 -23.0), R tone 3 (770.9 c; just 814 -42.8)
+chord at 9.65 s (S enters): cost 55.6:, A tone 4 (0.0 c; just 0 +0.0), S tone 1 (471.6 c; just 498 -26.5), R tone 3 (770.9 c; just 814 -42.8)
+flips at 28.50 s: chord cost 20.9:, A tone 2 (0.0 c; just 0 +0.0), A tone 6 (314.1 c; just 316 -1.5), R pair tone 3 (800.6 c; just 814 -13.0); answer (pair tones) cost 23.9:, A pair tone 4 (0.0 c; just 0 +0.0), A pair tone 5 (318.7 c; just 316 +3.1), R pair tone 3 (800.3 c; just 814 -13.4)  | with the chord: cost 20.4
+shell 1 at 35.50 s: chord cost 21.3:, A pair tone 4 (0.0 c; just 0 +0.0), A tone 6 (313.8 c; just 316 -1.9), B pair tone 3 (800.3 c; just 814 -13.4); answer cost 29.8:, S pair tone 4 (0.0 c; just 0 +0.0), A pair tone 5 (311.5 c; just 316 -4.2), B pair tone 3 (793.0 c; just 814 -20.7)
+shell 2 at 54.00 s: chord cost 20.9:, A tone 2 (0.0 c; just 0 +0.0), A tone 6 (314.1 c; just 316 -1.5), R pair tone 3 (800.6 c; just 814 -13.0); answer cost 23.9:, A pair tone 4 (0.0 c; just 0 +0.0), A pair tone 5 (318.7 c; just 316 +3.1), R pair tone 3 (800.3 c; just 814 -13.4)
+close at 65.00 s, the fullest chord: cost 19.4:, A tone 2 (0.0 c; just 0 +0.0), A pair tone 4 (0.3 c; just 0 +0.3), A tone 6 (314.1 c; just 316 -1.5), A pair tone 5 (319.1 c; just 316 +3.4), R pair tone 3 (800.6 c; just 814 -13.0)
+notes: 555 (0 reversed); per line: body bell 231 from 3.00 s, flip answer 146 from 28.50 s, shell 1 118 from 35.50 s, shell 2 44 from 54.00 s
+length 82.00 s; peak -1.00 dBFS; RMS -15.1 dBFS; crest 14.1 dB; samples at full scale 0; energy above 4 kHz 0.00%; spectral centroid 261 Hz; largest 50 ms rise over the previous second 16.1 dB
+FINAL ok

@@ -1,0 +1,30 @@
+R: flip through O + (a1+a2+a3)/2 completes the cell (volume 2 x piece): True
+S: flip through O + (a1+a2+a3)/2 completes the cell (volume 2 x piece): True
+A: flip through O + (a1+a2+a3)/2 completes the cell (volume 2 x piece): True
+B: flip through O + (a1+a2+a3)/2 completes the cell (volume 2 x piece): True
+cube: n = 18, 34992 tetrahedra, 50653 unknowns; mesh = shape (volume): True; lambda (volume 1) [9.86962, 9.86962, 9.86962, 19.73936, 19.73936, 19.73945, 29.60961, 39.4792]
+PROGRESS 0.111 shapes (1 of 9)
+   CONTROL cube: largest relative error against pi^2 (l^2+m^2+n^2): 3.24e-05
+R: n = 18, 17496 tetrahedra, 25840 unknowns; mesh = shape (volume, corners): True; lambda (volume 1) [1.00693, 2.88095, 5.66877, 9.43171, 14.11892, 17.13094, 19.70828, 22.35233]
+PROGRESS 0.222 shapes (2 of 9)
+R pair: n = 18, 34992 tetrahedra, 50653 unknowns; mesh = shape (volume): True; lambda (volume 1) [0.67033, 1.5985, 2.84672, 4.57411, 6.60981, 9.00224, 11.83031, 14.98283]
+PROGRESS 0.333 shapes (3 of 9)
+S: n = 18, 17496 tetrahedra, 25840 unknowns; mesh = shape (volume, corners): True; lambda (volume 1) [0.88937, 2.54466, 5.00764, 8.33304, 12.4777, 15.4991, 17.43005, 20.28184]
+PROGRESS 0.444 shapes (4 of 9)
+S pair: n = 18, 34992 tetrahedra, 50653 unknowns; mesh = shape (volume): True; lambda (volume 1) [0.59201, 1.41184, 2.51434, 4.03987, 5.83805, 7.95105, 10.44876, 13.23345]
+PROGRESS 0.556 shapes (5 of 9)
+A: n = 18, 17496 tetrahedra, 25840 unknowns; mesh = shape (volume, corners): True; lambda (volume 1) [0.97467, 2.78811, 5.48528, 9.12142, 13.62764, 16.0316, 19.03353, 21.01781]
+PROGRESS 0.667 shapes (6 of 9)
+A pair: n = 18, 34992 tetrahedra, 50653 unknowns; mesh = shape (volume): True; lambda (volume 1) [0.64879, 1.54738, 2.75593, 4.42764, 6.39858, 8.71491, 11.45178, 14.50412]
+PROGRESS 0.778 shapes (7 of 9)
+B: n = 18, 17496 tetrahedra, 25840 unknowns; mesh = shape (volume, corners): True; lambda (volume 1) [1.09349, 3.12878, 6.15479, 10.2335, 13.41752, 15.33915, 18.70443, 21.45119]
+PROGRESS 0.889 shapes (8 of 9)
+B pair: n = 18, 34992 tetrahedra, 50653 unknowns; mesh = shape (volume): True; lambda (volume 1) [0.7283, 1.73597, 3.09167, 4.96818, 7.17829, 9.77701, 12.84872, 16.2715]
+PROGRESS 1.000 shapes (9 of 9)
+   CROSS-CHECK film shape R: scale 3.072350852 x, sorted corner distances against R: largest difference 1.1e-16
+   CROSS-CHECK film shape S: scale 3.072350852 x, sorted corner distances against S: largest difference 2.2e-16
+   CROSS-CHECK film shape A: scale 3.072350852 x, sorted corner distances against A: largest difference 2.1e-16
+   CROSS-CHECK film shape B: scale 3.072350852 x, sorted corner distances against B: largest difference 2.2e-16
+   CROSS-CHECK film shape A_TWIN: scale 3.072350852 x, sorted corner distances against A: largest difference 2.1e-16
+   CROSS-CHECK film shape B_TWIN: scale 3.072350852 x, sorted corner distances against B: largest difference 2.2e-16
+FINAL ok

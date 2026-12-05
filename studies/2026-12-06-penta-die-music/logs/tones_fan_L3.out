@@ -1,0 +1,39 @@
+flip pairs: all four are the parallelepiped on a1, a2, a3 (8 corners, volume 2 x piece): ok
+cube: volume 1.0000000000, 9009 unknowns; lambda (volume 1) [9.86979, 9.86979, 9.87068, 19.74029, 19.74281, 19.7429, 29.61808, 39.48851]
+PROGRESS 0.067 shapes (1 of 15)
+   CONTROL cube: largest relative error against pi^2 (l^2+m^2+n^2): 1.29e-03
+R: volume 0.0108009902, 12001 unknowns; lambda (volume 1) [1.00708, 2.88881, 5.73284, 9.76975, 15.26027, 17.13519, 22.40539, 22.49789]
+PROGRESS 0.133 shapes (2 of 15)
+R pair: volume 0.0216019804, 9009 unknowns; lambda (volume 1) [0.67035, 1.59894, 2.85132, 4.60045, 6.69283, 9.22228, 12.34004, 16.04103]
+PROGRESS 0.200 shapes (3 of 15)
+S: volume 0.0090201559, 12001 unknowns; lambda (volume 1) [0.88958, 2.55574, 5.09625, 8.79262, 14.00375, 15.50365, 20.35445, 21.15835]
+PROGRESS 0.267 shapes (4 of 15)
+S pair: volume 0.0180403119, 9009 unknowns; lambda (volume 1) [0.59205, 1.41277, 2.52573, 4.10099, 6.01771, 8.44463, 11.63132, 15.57859]
+PROGRESS 0.333 shapes (5 of 15)
+A: volume 0.0104807937, 12001 unknowns; lambda (volume 1) [0.97482, 2.79568, 5.54699, 9.44448, 14.67998, 16.08272, 20.84891, 21.91976]
+PROGRESS 0.400 shapes (6 of 15)
+A pair: volume 0.0209615874, 9009 unknowns; lambda (volume 1) [0.64883, 1.5484, 2.76906, 4.4965, 6.59825, 9.26552, 12.77345, 17.08595]
+PROGRESS 0.467 shapes (7 of 15)
+B: volume 0.0122250309, 12001 unknowns; lambda (volume 1) [1.09367, 3.13868, 6.23443, 10.64522, 13.43144, 16.69901, 18.80478, 24.79139]
+PROGRESS 0.533 shapes (8 of 15)
+B pair: volume 0.0244500618, 9009 unknowns; lambda (volume 1) [0.72834, 1.73666, 3.09933, 5.01105, 7.30941, 10.12809, 13.69867, 17.99982]
+PROGRESS 0.600 shapes (9 of 15)
+film R: volume 0.3132391235, 12001 unknowns; lambda (volume 1) [1.00708, 2.88889, 5.73333, 9.77231, 15.26394, 17.13525, 22.37475, 22.50933]
+PROGRESS 0.667 shapes (10 of 15)
+film S: volume 0.2615932140, 12001 unknowns; lambda (volume 1) [0.88958, 2.55574, 5.09625, 8.7926, 14.0037, 15.50315, 20.35381, 21.15817]
+PROGRESS 0.733 shapes (11 of 15)
+film A: volume 0.3039531160, 12001 unknowns; lambda (volume 1) [0.97483, 2.79663, 5.5541, 9.48409, 14.79951, 16.10373, 20.8408, 22.29977]
+PROGRESS 0.800 shapes (12 of 15)
+film B: volume 0.3545376754, 12001 unknowns; lambda (volume 1) [1.09367, 3.13868, 6.23443, 10.64522, 13.43144, 16.69901, 18.80478, 24.79139]
+PROGRESS 0.867 shapes (13 of 15)
+film A_TWIN: volume 0.3039531160, 12001 unknowns; lambda (volume 1) [0.97483, 2.79663, 5.5541, 9.48409, 14.79951, 16.10373, 20.8408, 22.29977]
+PROGRESS 0.933 shapes (14 of 15)
+film B_TWIN: volume 0.3545376754, 12001 unknowns; lambda (volume 1) [1.09367, 3.13868, 6.23443, 10.64522, 13.43144, 16.69901, 18.80478, 24.79139]
+PROGRESS 1.000 shapes (15 of 15)
+   CROSS-CHECK film R (app geometry) against R: largest relative difference, tones 1-8: 1.4e-03
+   CROSS-CHECK film S (app geometry) against S: largest relative difference, tones 1-8: 3.3e-05
+   CROSS-CHECK film A (app geometry) against A: largest relative difference, tones 1-8: 1.7e-02
+   CROSS-CHECK film B (app geometry) against B: largest relative difference, tones 1-8: 2.2e-13
+   CROSS-CHECK film A_TWIN (app geometry) against A: largest relative difference, tones 1-8: 1.7e-02
+   CROSS-CHECK film B_TWIN (app geometry) against B: largest relative difference, tones 1-8: 2.2e-13
+FINAL FAIL

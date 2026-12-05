@@ -1,0 +1,255 @@
+# A score that composes itself from the Penta-die film. DICTO 6 Dec 2026: earlier "music based on Tubular Bells that composes itself";
+# then "perhaps we could do something with the musical theory we investigated to do with heptahedra, chords etc."; and the style he
+# hears: "Philip Glass minimalism and Tubular Bells tones and harmony". With Claude (Anthropic).
+# ORIGINAL: no melody, motif, progression or arrangement of any existing work is quoted or imitated. Every pitch is a computed tone
+# (times a power of two): the Neumann tones of the four Penta-die heptahedra and of their flip pairs (tones.py, true size).
+#
+# Pitches. Tone k of a shape (k = 1..8) = ANCHOR x sqrt(lambda_k / lambda_1(R)), true size; A' and B' (mirror images) = A and B.
+# ANCHOR (the R piece's lowest tone, 220 Hz) is the one free number (the size of the room). Chords are chosen among these tones (octave
+# placed into one register) as the most consonant sets: every interval scored by its distance in cents from the nearest simple just
+# interval (1/1, 2/1, 3/2, 4/3, 5/4, 8/5, 6/5, 5/3), plus a small cost for the less simple ones and a large one for near-unisons.
+# Harmony moves slowly: a new chord only when a new kind enters (one note changes), when the flips come (an answering chord of pair
+# tones), at each shell (two notes change), and the close (the fullest chord: the last chord with its answering chord).
+# Process (minimalist, in the manner DICTO named): a steady pulse of PULSE s; each line is a short arpeggiated figure on the current
+# chord; a line sounds on its beat when a piece of the film lands in that beat (locked to the placements), and keeps repeating, softer
+# and softer, while nothing lands (from the body on); figures grow by one note as pieces are added (additive) and only at the end of a
+# phrase, so each phrase repeats whole; lines accumulate: body = one bell line, flips = an answering line on the off-beat, each shell
+# adds a line (higher, other figure lengths). Reversal: every lift-off plays a time-reversed bell and steps the figures BACKWARDS, and
+# the figures shrink as pieces leave (subtractive); landing again runs them forward. Close: the fullest chord struck and left to decay.
+# Timbre: a struck bell made of the shape's own tones (the chord note = one of its tones, brought out; the others softly with it,
+# higher ones dying sooner) over a soft sustained bed of the current chord. Stereo: each line its place, nudged by where the pieces
+# land on screen; simple noise-tail reverb; slow levelling; -1 dBFS.
+# Usage: score.py TONES.json EVENTS.json OUT_PREFIX [START DUR]   (START DUR: a short excerpt, film seconds)
+import sys, json, itertools, numpy as np
+from scipy.signal import fftconvolve, butter, sosfiltfilt, welch
+from scipy.io import wavfile
+SR, ANCHOR, PULSE = 48000, 220.0, 0.25
+tones_path, ev_path, OUT = sys.argv[1:4]
+EXC = (float(sys.argv[4]), float(sys.argv[5])) if len(sys.argv) > 5 else None
+T = json.load(open(tones_path))['shapes']; E = json.load(open(ev_path))
+T_END, TURNS, KINDS, REV = E['T_END'], E['turns'], E['kinds'], E['REV']
+PASS = ['first', 'ring', 'body', 'flips', 'shell1', 'shell2', 'shell3', 'cap']
+KEY = {'R': 'R', 'S': 'S', 'A': 'A', 'B': 'B', 'A_TWIN': 'A', 'B_TWIN': 'B'}
+rng = np.random.default_rng(20261206)
+l1R = T['R']['lambda_true'][1]
+TONE = {(K, r): ANCHOR * np.sqrt(np.array(T[K + (' pair' if r else '')]['lambda_true'][1:9]) / l1R) for K in 'RSAB' for r in (0, 1)}
+LOG = []
+def log(s): print(s, flush=True); LOG.append(s)
+
+# ---------------- harmony: the most consonant sets among the computed tones ----------------
+JUST = [(0, 0), (1200, 0), (701.955, 2), (498.045, 2), (386.314, 4), (813.686, 4), (315.641, 5), (884.359, 5)]   # (cents, cost)
+def icost(c):
+    c = c % 1200; d = min(abs(c - j) + w for j, w in JUST + [(1200 + 0, 0)])
+    return d + (80 if 8 < c < 120 or 1080 < c < 1192 else 0)                  # near-unison or near-octave rub: beating
+NOTES = [(K, r, k) for r in (0, 1) for K in 'RSAB' for k in range(1, 9)]
+def freq(n): return TONE[(n[0], n[1])][n[2] - 1]
+def placed(n, lo=ANCHOR * 0.75):                                              # octave placed into [lo, 2 lo)
+    f = freq(n); j = int(np.floor(np.log2(lo / f))) + 1 if f < lo else -int(np.floor(np.log2(f / lo))); f2 = f * 2.0 ** j
+    while f2 >= 2 * lo: f2 /= 2; j -= 1
+    while f2 < lo: f2 *= 2; j += 1
+    return f2, j
+CENTS = {n: 1200 * np.log2(placed(n)[0] / ANCHOR) for n in NOTES}
+C = np.array([[icost(CENTS[a] - CENTS[b]) for b in NOTES] for a in NOTES]); IDX = {n: i for i, n in enumerate(NOTES)}
+def chord_cost(ix):
+    pc = [C[a, b] for a, b in itertools.combinations(ix, 2)]; return np.mean(pc) + 0.5 * np.max(pc)
+def best(pool, size, prev=(), common=0, must=(), extra=()):
+    """the most consonant `size` notes of pool (cost of the chord together with `extra`), keeping exactly `common` notes of prev and
+    holding a note of a `must` kind if given; no two notes closer than 70 cents (octaves folded): no doubled or beating pitch"""
+    pool = [n for n in pool if n[2] <= 6]                                       # the six lowest tones of each shape (the clearest)
+    P = np.array([IDX[n] for n in pool]); X = np.array([IDX[n] for n in extra], int)
+    cb = np.array(list(itertools.combinations(range(len(pool)), size))); ix = P[cb]
+    keep = np.ones(len(cb), bool)
+    pc = np.array([CENTS[n] % 1200 for n in NOTES])
+    for i, j in itertools.combinations(range(size), 2):
+        d = np.abs(pc[ix[:, i]] - pc[ix[:, j]]); keep &= np.minimum(d, 1200 - d) >= 70
+    if prev: keep &= np.isin(ix, [IDX[n] for n in prev]).sum(1) == common
+    if must: keep &= np.isin(ix, [IDX[n] for n in NOTES if n[0] in must]).any(1)
+    ix = ix[keep]; full = np.hstack([ix, np.repeat(X[None, :], len(ix), 0)]) if len(X) else ix
+    pairs = list(itertools.combinations(range(full.shape[1]), 2))
+    pcst = np.stack([C[full[:, i], full[:, j]] for i, j in pairs], 1)
+    cost = pcst.mean(1) + 0.5 * pcst.max(1); k = int(np.argmin(cost))
+    return tuple(sorted((NOTES[i] for i in ix[k]), key=lambda n: CENTS[n])), float(cost[k])
+def describe(ch):
+    root = CENTS[ch[0]]; parts = [f"cost {chord_cost([IDX[n] for n in ch]):.1f}:"]
+    for n in ch:
+        c = (CENTS[n] - root) % 1200; j = min(JUST, key=lambda x: abs(c - x[0]))
+        parts.append(f"{n[0]}{' pair' if n[1] else ''} tone {n[2]} ({c:.1f} c; just {j[0]:.0f} {c - j[0]:+.1f})")
+    return ', '.join(parts)
+
+# ---------------- the film's moments ----------------
+ev = E['events']
+def first_t(pred): L = [e[0] for e in ev if pred(e)]; return min(L) if L else None
+t_first = first_t(lambda e: e[5] == 0)
+entry = sorted((first_t(lambda e, K=K: e[5] == 0 and e[2] == 0 and KEY[KINDS[e[1]]] == K), K) for K in 'RSAB')
+t_flips = first_t(lambda e: PASS[e[3]] == 'flips')
+t_shell = [first_t(lambda e, p=p: PASS[e[3]] == p and e[5] == 0) for p in ('shell1', 'shell2', 'shell3', 'cap')]
+TC = TURNS[-1][0]                                                              # the close: the last turn
+body_t0 = first_t(lambda e: PASS[e[3]] == 'body')
+pieces = [(K, 0) for K in 'RSAB']
+changes = []                                                                   # (time, main chord, answer chord)
+main, _ = best([n for n in NOTES if n[0] == 'R' and n[1] == 0], 3); changes.append((t_first, main, None))
+log(f'chord at {t_first:.2f} s (R only): {describe(main)}')
+present = {'R'}
+for t, K in entry:
+    if K in present: continue
+    present.add(K); main, _ = best([n for n in NOTES if n[0] in present and n[1] == 0], 3, prev=main, common=2, must=(K,))
+    changes.append((t, main, None)); log(f'chord at {t:.2f} s ({K} enters): {describe(main)}')
+main, _ = best(NOTES, 3)                             # the flips (pair tones now present): a new chord, and its answer
+ans, _ = best([n for n in NOTES if n[1] == 1], 3, extra=main); changes.append((t_flips, main, ans))
+log(f'flips at {t_flips:.2f} s: chord {describe(main)}; answer (pair tones) {describe(ans)}  | with the chord: cost {chord_cost([IDX[n] for n in main + ans]):.1f}')
+for si, t in enumerate(t_shell):
+    if t is None: continue
+    main, _ = best(NOTES, 3, prev=main, common=1); ans, _ = best([n for n in NOTES if n[1] == 1], 3, prev=ans, common=1, extra=main)
+    changes.append((t, main, ans)); log(f'shell {si + 1} at {t:.2f} s: chord {describe(main)}; answer {describe(ans)}')
+full = tuple(sorted(set(main + ans), key=lambda n: CENTS[n]))                 # the fullest: the last chord with its answer (pieces and pairs)
+changes.append((TC, full, None))
+log(f'close at {TC:.2f} s, the fullest chord: {describe(full)}')
+def chord_at(t):
+    c = changes[0]
+    for x in changes:
+        if x[0] <= t + 1e-9: c = x
+    return c
+
+# ---------------- the process: lines, beats, figures ----------------
+# line: (name, passages whose landings start it, beat offset, octave layer, chord source, figure, largest figure length, pan, level)
+LINES = [('body bell', ('first', 'ring', 'body'), 0.0, 1, 'main', 'up', 8, -0.15, 1.00),
+         ('flip answer', ('flips',), 0.5, 1, 'ans', 'down', 6, 0.35, 0.85),
+         ('shell 1', ('shell1',), 0.0, 2, 'main', 'updown', 6, -0.45, 0.65),
+         ('shell 2', ('shell2',), 0.5, 2, 'ans', 'up', 5, 0.5, 0.55),
+         ('shell 3', ('shell3',), 0.0, 4, 'main', 'down', 7, -0.3, 0.42),
+         ('shell 4', ('cap',), 0.5, 4, 'ans', 'updown', 4, 0.2, 0.38)]
+def figure(kind, chord, L):
+    N = [(n, 0) for n in chord] + [(n, 1) for n in chord]                       # the chord over two octaves: (note, extra octave)
+    up = N[:L]
+    if kind == 'up': return up
+    if kind == 'down': return up[::-1]
+    return up + up[-2:0:-1] if L > 2 else up
+rev_a, rev_d = REV['t0'], REV['t0'] + REV['back'] + REV['hold'] + REV['fwd']
+def tau_free(t):                                                               # repeating while nothing lands: from the body on
+    if body_t0 is None or t < body_t0 or rev_a <= t <= rev_d or t >= TC: return 0.0
+    return 2.5 * np.clip((t - body_t0) / 8, 0, 1)
+notes = []                                                                     # (time, note, octave multiplier, gain, pan, reversed, line)
+ET = np.array([e[0] for e in ev]); order = np.argsort(ET, kind='stable'); ET = ET[order]; EV = [ev[i] for i in order]
+t_on_line = [first_t(lambda e, s=L[1]: PASS[e[3]] in s and e[5] == 0) for L in LINES]
+for li, (name, starts, off, octv, src, fig, Lmax, pan0, lev) in enumerate(LINES):
+    t_on = t_on_line[li]
+    if t_on is None: continue
+    own = {PASS.index(p) for p in starts}; tot = sum(1 for e in ev if e[3] in own and e[5] == 0)
+    count, idx, L, last_t = 0, 0, 1, -1e9
+    b = int(np.floor(t_on / PULSE - off)) - 1
+    while True:
+        b += 1; t = (b + off) * PULSE
+        if t >= TC: break
+        i0, i1 = np.searchsorted(ET, t - PULSE, 'right'), np.searchsorted(ET, t, 'right')
+        E_b = [e for e in EV[i0:i1] if e[0] >= t_on - 1e-9]                     # the pieces landing in this beat (sounding on it)
+        for e in E_b:
+            if e[3] in own: count += -1 if e[5] == 1 else 1
+        target = 1 + int(round((Lmax - 1) * (max(count, 0) / tot) ** 0.7))     # additive / subtractive: pieces of this line in place
+        newer = sum(1 for x in t_on_line[li + 1:] if x is not None and x <= t)
+        g_line = lev * (0.6 if newer else 1.0)
+        px = 0.0
+        if E_b:
+            reverse = sum(e[5] == 1 for e in E_b) > len(E_b) / 2
+            act = min(1.0, 0.55 + 0.2 * np.log10(len(E_b))); last_t = t; px = float(np.mean([e[6] for e in E_b]))
+        else:
+            tf = tau_free(t)
+            if tf <= 0: continue
+            act = 0.7 * np.exp(-(t - last_t) / tf); reverse = False
+            if act < 0.06: continue
+        ch = chord_at(t); chord = ch[2] if src == 'ans' and ch[2] else ch[1]
+        F = figure(fig, chord, min(L, 2 * len(chord)))
+        if idx % len(F) == 0 or reverse: L = target                              # the figure changes only at a phrase's end
+        F = figure(fig, chord, min(L, 2 * len(chord)))
+        n, xo = F[idx % len(F)]
+        notes.append((t, n, 2.0 ** (placed(n)[1] + xo) * octv, g_line * act, float(np.clip(pan0 + 0.25 * px, -0.8, 0.8)), reverse, li))
+        idx += -1 if reverse else 1
+for t, ch, a in changes[1:-1]:                                                 # a deep bell on each change of chord
+    if t >= body_t0: notes.append((np.ceil(t / PULSE) * PULSE, ch[0], 2.0 ** (placed(ch[0])[1] - 1), 0.7, 0.0, False, -1))
+for j, n in enumerate(full):                                                   # the close: the fullest chord, rolled gently
+    for o, g in ((0, 0.6), (-1, 0.45)): notes.append((TC + 0.07 * j, n, 2.0 ** (placed(n)[1] + o), g, 0.6 * np.sin(2.4 * j), False, -2))
+log(f'notes: {len(notes)} ({sum(x[5] for x in notes)} reversed); per line: ' + ', '.join(f'{L[0]} {sum(1 for x in notes if x[6] == i)} from {t_on_line[i] or 0:.2f} s' for i, L in enumerate(LINES) if t_on_line[i] is not None))
+
+# ---------------- sound ----------------
+W0 = max(0.0, EXC[0] - 14) if EXC else 0.0; W1 = min(T_END, EXC[0] + EXC[1]) if EXC else T_END
+N = int(round((W1 - W0) * SR)); tt = W0 + np.arange(N) / SR; out = np.zeros((2, N))
+def pan_gains(p): p = np.clip(p, -0.85, 0.85); return np.cos((p + 1) * np.pi / 4), np.sin((p + 1) * np.pi / 4)
+_tpl = {}
+def bell(n, mult):
+    key = (n, round(mult, 6))
+    if key in _tpl: return _tpl[key]
+    f = TONE[(n[0], n[1])] * mult; fk = f[n[2] - 1]; tau1 = float(np.clip(6.0 * (fk / 220) ** -0.5, 2.2, 9.0))
+    L = int(min(4.5 * tau1, 22) * SR); t = np.arange(L) / SR; h = np.zeros(L)
+    for j, fj in enumerate(f):
+        if fj > 9000 or fj < 30: continue
+        a = (1.0 if j == n[2] - 1 else 0.2 * (j + 1) ** -0.6) / (1 + (fj / 3500) ** 2); tau = tau1 * (fk / fj) ** 0.8
+        h += a * np.sin(2 * np.pi * fj * t) * np.exp(-t / tau)
+    att = int(0.006 * SR); h[:att] *= 0.5 - 0.5 * np.cos(np.pi * np.arange(att) / att)
+    h[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR)); h /= np.max(np.abs(h)); _tpl[key] = h; return h
+groups = {}
+for (t, n, mult, g, p, rv, _) in notes:
+    if not (W0 - 22 <= t < W1 + (22 if rv else 0)): continue
+    gl, gr = pan_gains(p); d = groups.setdefault((n, round(mult, 6), rv), [[], [], []]); d[0].append(t); d[1].append(g * gl); d[2].append(g * gr)
+for (n, mult, rv), (ts, gl, gr) in groups.items():
+    h = bell(n, mult); idx = np.round((np.array(ts) - W0) * SR).astype(int)
+    if rv: h = h[::-1]; idx = idx - (len(h) - 1)                                 # a reversed bell swells and ends on its beat
+    lo = max(0, -idx.min()); n_ = N + len(h) + lo; tr = np.zeros((2, n_)); ok_ = idx + lo < n_
+    np.add.at(tr[0], idx[ok_] + lo, np.array(gl)[ok_]); np.add.at(tr[1], idx[ok_] + lo, np.array(gr)[ok_])
+    for c in (0, 1): out[c] += fftconvolve(tr[c], h)[lo:lo + N]
+# the bed: the current chord (and its answer) sustained softly, crossfading at each change; fuller in the turns
+def smoothstep(x): x = np.clip(x, 0, 1); return x * x * (3 - 2 * x)
+turn_env = np.zeros(N)
+for a, b in TURNS[:-1]: turn_env = np.maximum(turn_env, smoothstep((tt - a + 0.5) / 2) * smoothstep((b + 0.5 - tt) / 2.5))
+bed_level = 0.05 * smoothstep((tt - body_t0) / 6) * (1 + 1.2 * turn_env)
+bed_level *= np.where(tt >= TC, 1.0 + 1.0 * smoothstep((tt - TC) / 3), 1.0)
+for i, (t0, ch, a) in enumerate(changes):
+    t1 = changes[i + 1][0] if i + 1 < len(changes) else T_END + 5
+    env = smoothstep((tt - t0 + 1.0) / 2.0) * smoothstep((t1 + 1.0 - tt) / 2.0) * bed_level
+    on = np.nonzero(env > 1e-6)[0]
+    if not len(on): continue
+    s0, s1 = on[0], on[-1] + 1; t = tt[s0:s1]
+    for n in ch + (a or ()):
+        for o, g in ((-1, 0.8), (0, 0.45)):
+            f = placed(n)[0] * 2.0 ** o
+            for c in (0, 1):
+                lfo = 0.7 + 0.3 * np.sin(2 * np.pi * rng.uniform(0.05, 0.16) * t + rng.uniform(0, 2 * np.pi))
+                out[c, s0:s1] += (0.6 if a and n in a else 1.0) * g * lfo * env[s0:s1] * np.sin(2 * np.pi * f * t + rng.uniform(0, 2 * np.pi)) / max(1, len(ch) / 4)
+def reverb(x, rt60=2.8, wet=0.33):
+    L = int(rt60 * 1.2 * SR); t = np.arange(L) / SR; y = np.zeros_like(x)
+    for c in (0, 1):
+        ir = rng.standard_normal(L) * np.exp(-6.9 * t / rt60)
+        sos_ = butter(1, 5000, 'low', fs=SR, output='sos'); early = sosfiltfilt(sos_, ir); late = sosfiltfilt(butter(1, 1500, 'low', fs=SR, output='sos'), ir)
+        w = np.exp(-t / 0.6); z = w * early + (1 - w) * late                    # darker as it decays
+        z[:int(0.018 * SR)] = 0; z /= np.sqrt(np.sum(z ** 2)); y[c] = fftconvolve(x[c], z)[:x.shape[1]]
+    return (1 - wet) * x + wet * y * 2.2
+mix = reverb(out)
+mix = sosfiltfilt(butter(2, [35, 11000], 'bandpass', fs=SR, output='sos'), mix, axis=1)
+rms = np.sqrt(np.convolve(np.mean(mix ** 2, 0), np.ones(int(0.4 * SR)) / int(0.4 * SR), 'same'))
+thr = 0.35 * rms.max(); g = np.minimum(1, (np.maximum(rms, 1e-9) / thr) ** -(1 - 1 / 2.5))
+k = np.exp(-np.abs(np.arange(-SR, SR + 1)) / (0.35 * SR)); g = fftconvolve(g, k / k.sum(), 'same'); mix *= g
+fo = tt > T_END - 3; mix[:, fo] *= np.cos(np.clip((tt[fo] - (T_END - 3)) / 3, 0, 1) * np.pi / 2) ** 2
+if EXC: a = int(round((EXC[0] - W0) * SR)); mix = mix[:, a:a + int(EXC[1] * SR)]; tt = tt[a:a + int(EXC[1] * SR)]
+mix *= 10 ** (-1 / 20) / np.max(np.abs(mix))
+q = np.round(mix * 32767 + rng.triangular(-1, 0, 1, mix.shape)).clip(-32768, 32767).astype(np.int16)
+wavfile.write(OUT + '.wav', SR, q.T.copy())
+
+# ---------------- listening proxies ----------------
+x = q.astype(float) / 32768; m = x.mean(0)
+pk = 20 * np.log10(np.max(np.abs(x))); rm = 20 * np.log10(np.sqrt(np.mean(x ** 2))); clip = int(np.sum(np.abs(q.astype(int)) >= 32767))
+f, P = welch(m, SR, nperseg=8192); hi = P[f > 4000].sum() / P.sum(); cen = (f * P).sum() / P.sum()
+st = np.sqrt(np.mean(x[:, :len(m) // 2400 * 2400].reshape(2, -1, 2400) ** 2, axis=(0, 2)))
+prev = np.convolve(st, np.ones(20) / 20, 'full')[19:len(st) - 1]; jump = np.max(st[20:] / np.maximum(prev[:len(st) - 20], 0.01))   # rises out of near silence (< -40 dBFS) not counted
+log(f'length {len(m) / SR:.2f} s; peak {pk:.2f} dBFS; RMS {rm:.1f} dBFS; crest {pk - rm:.1f} dB; samples at full scale {clip}; '
+    f'energy above 4 kHz {100 * hi:.2f}%; spectral centroid {cen:.0f} Hz; largest 50 ms rise over the previous second {20 * np.log10(jump):.1f} dB')
+try:
+    import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+    fig, ax = plt.subplots(3, 1, figsize=(11, 9))
+    ax[0].semilogx(f[1:], 10 * np.log10(P[1:] / P.max())); ax[0].set_xlim(30, 20000); ax[0].set_ylim(-90, 2)
+    ax[0].set_xlabel('Hz'); ax[0].set_ylabel('dB'); ax[0].set_title('long-term spectrum (mono)')
+    ax[1].specgram(m, NFFT=4096, Fs=SR, noverlap=2048, cmap='magma', vmin=-140, xextent=(tt[0], tt[-1])); ax[1].set_ylim(0, 5000); ax[1].set_ylabel('Hz'); ax[1].set_title('spectrogram')
+    ts = tt[0] + np.arange(len(st)) * 0.05; ax[2].plot(ts, 20 * np.log10(st + 1e-9), lw=0.7); ax[2].set_ylim(-60, 0); ax[2].set_xlabel('film seconds'); ax[2].set_ylabel('dBFS (50 ms RMS)')
+    for a_, b_ in TURNS: ax[2].axvspan(a_, b_, color='0.85', zorder=0)
+    ax[2].set_title('loudness over time (grey: turns)'); fig.tight_layout(); fig.savefig(OUT + '-check.png', dpi=80)
+except ImportError: pass
+ok = clip == 0 and -1.2 < pk <= -0.9 and hi < 0.05
+open(OUT + '.log', 'w').write('\n'.join(LOG) + '\n')
+print('FINAL ok' if ok else 'FINAL FAIL')

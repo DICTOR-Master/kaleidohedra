@@ -1,0 +1,8 @@
+flip pairs: all four are the parallelepiped on a1, a2, a3 (8 corners, volume 2 x piece): ok
+cube: volume 1.0000000000, 68705 unknowns; lambda (volume 1) [9.86962, 9.86962, 9.86969, 19.73927, 19.73947, 19.73948, 29.60948, 39.47904]
+PROGRESS 0.067 shapes (1 of 15)
+   CONTROL cube: largest relative error against pi^2 (l^2+m^2+n^2): 1.01e-04
+R: volume 0.0108009902, 91585 unknowns; lambda (volume 1) [1.00694, 2.8814, 5.67265, 9.45333, 14.19799, 17.13096, 19.9187, 22.35485]
+PROGRESS 0.133 shapes (2 of 15)
+R pair: volume 0.0216019804, 68705 unknowns; lambda (volume 1) [0.67033, 1.59852, 2.84696, 4.57553, 6.61448, 9.01506, 11.8615, 15.05077]
+PROGRESS 0.200 shapes (3 of 15)
