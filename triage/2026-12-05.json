@@ -212,12 +212,12 @@
   },
   {
    "id": "MISM",
-   "result": "cube-face mismatch: rigid shifts cost no scutoids; shears 8 swaps per column (8x8)",
+   "result": "swap law: a j-column shear costs exactly n j neighbour swaps (n = cells per row), all at the seam, for j < m/2; rigid shifts 0; jump at j = m/2 (set by rows)",
    "evidence": "studies/2026-12-05-golden-angle-solids (5c8ea8606)",
-   "certainty": "numerical",
+   "certainty": "proof (written in the study) + numerical confirmation incl. non-square patterns",
    "route": "C",
    "destination": "the Scutoid-Frusta paper (title to settle)",
-   "next": "check exactness at 12x12, 16x16",
+   "next": "formal write-up for Scutoid-Frusta: What a Mismatch Costs",
    "decision": null,
    "status": "routed (DICTO: scutoid frusta paper); render done"
   },
@@ -289,12 +289,12 @@
   },
   {
    "id": "LEANF",
-   "result": "Lean: Cert.tiles (checked certificate => tiles space), cube centre pyramid instance, two negative controls; standard axioms only",
+   "result": "Lean: Cert.tiles (checked certificate => tiles space), cube centre pyramid instance, two negative controls; standard axioms only; families 5-II-0 and 5-III proved for every parameter value (Cert.tiles_conj), TRD trapezoid pyramid and cube pyramid as instances",
    "evidence": "~/dicto-geometry-lean b8db2f3; studies/2026-12-05-goldberg-revisited/LEAN.md (cd7d828a7)",
    "certainty": "machine-checked",
    "route": "D",
    "destination": "Palomar block 1 with the pentahedra families",
-   "next": "family theorems",
+   "next": "tighten TilesSpace (non-empty interior / local finiteness) before Palomar; route (c) for the other families",
    "decision": null,
    "status": "routed"
   }

@@ -122,3 +122,18 @@ Double precision (closed form for the swap radii: rho = h sqrt((b^2 - a^2)/(d_a^
   columns costs exactly n j single neighbour swaps (one per row per column of slide) below half-width; the 16x16 shortfalls (31, 63, 78) were
   simultaneous swaps counted as net changes. Rigid shifts: 0. At half-width the cost jumps (nudged: 140 on 12x12, 249 on 16x16).
   To prove exactly for 'Scutoid-Frusta: What a Mismatch Costs'.
+
+## The swap law, proved (5 Dec; DICTO "prove the n x j swap law exactly")
+Setting: n cells per row, m rows, hexagonal pattern on the repeating face; the bottom pattern = the top one sheared so the top row slides
+j columns (x' = x + j (dx / Hc) y). At depth t row r has slid t j r / m columns, so EVERY pair of neighbouring rows is offset by the same
+s(t) = t j / m columns, except at the seam where the top row meets the repeat of the bottom row: there the offset is the whole slide t j.
+(1) Inside: the hexagonal rows keep their neighbours while the extra offset s stays below half a column; for all t <= 1 exactly when
+    j < m/2. So no swap happens away from the seam: the pieces only lean (and a rigid shift, which never changes any offset, costs 0).
+(2) At the seam the pairing of the n cells of the top row with the n cells above them (the repeat of row 0) moves on by one column each time
+    the seam offset t j passes a half-column, at t j = 1/2, 3/2, ..., j - 1/2: j times as t runs from 0 to 1; each time each of the n cells
+    exchanges one neighbour for the next.
+THEOREM (to be written formally): for j < m/2 the layer needs exactly n j single neighbour swaps (one per cell of a row per column of slide),
+all along the seam; the count depends on the row length n and NOT on the number of rows m. At j = m/2 the inner offset reaches half a column
+exactly at the bottom face (every cell on a tie: the count there is degenerate); for j > m/2 the inside re-pairs too and the count grows.
+Prediction tested (nudged, foreground run): 12 columns x 8 rows: 12, 24, 36 for j = 1, 2, 3, then a jump at j = 4 = m/2 (91);
+8 columns x 12 rows: 8, 16, 24, 32 for j = 1..4. Both as predicted (n j below m/2; jump at m/2, set by the ROWS).
