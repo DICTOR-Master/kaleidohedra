@@ -1,0 +1,32 @@
+PROGRESS 0.0 frames (0 of 3720)
+PROGRESS 0.088 frames (329 of 3720)
+PROGRESS 0.16 frames (594 of 3720)
+PROGRESS 0.235 frames (873 of 3720)
+PROGRESS 0.308 frames (1144 of 3720)
+PROGRESS 0.38 frames (1415 of 3720)
+PROGRESS 0.452 frames (1683 of 3720)
+PROGRESS 0.522 frames (1943 of 3720)
+PROGRESS 0.586 frames (2179 of 3720)
+PROGRESS 0.632 frames (2352 of 3720)
+PROGRESS 0.673 frames (2504 of 3720)
+PROGRESS 0.716 frames (2663 of 3720)
+PROGRESS 0.753 frames (2800 of 3720)
+PROGRESS 0.788 frames (2932 of 3720)
+PROGRESS 0.825 frames (3069 of 3720)
+PROGRESS 0.862 frames (3206 of 3720)
+PROGRESS 0.896 frames (3333 of 3720)
+PROGRESS 0.929 frames (3457 of 3720)
+PROGRESS 0.957 frames (3561 of 3720)
+PROGRESS 0.983 frames (3658 of 3720)
+PROGRESS 1.0 frames (3720 of 3720)
+      8 FILM {"frames":3720,"pieces":19800,"shellFlips":true,"radii":{"rBody":3.192697465474493,"rFlip":6.251915713892527,"shells":[8.383768698001946,10.526527668321384,12.674662583462858]}}
+frames rendered: 3720
+PROGRESS 0.9 mp4 encoded
+penta-die-shells-film-v3.mp4: ffprobe (width,height,frames) 1920,1080,3720; decode errors (full decode) 0
+penta-die-shells-film-v3.webm: ffprobe (width,height,frames) 1920,1080,3720; decode errors (full decode) 0
+Argument '<work>/penta-die-shells-film-v3.webm' provided as input filename, but '<work>/penta-die-shells-film-v3.mp4' was already specified.
+-rw-rw-r-- 1 dicto dicto   1096294 Dec  6 08:37 <work>/penta-die-shells-film-v3-sheet.png
+-rw-rw-r-- 1 dicto dicto 149598720 Dec  6 08:29 <work>/penta-die-shells-film-v3.mp4
+-rw-rw-r-- 1 dicto dicto  88804705 Dec  6 08:37 <work>/penta-die-shells-film-v3.webm
+FINAL ok
+[exit 0]

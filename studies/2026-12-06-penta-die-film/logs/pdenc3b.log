@@ -1,0 +1,14 @@
+frames already rendered: encode only
+PROGRESS 1.0 frames (3720 of 3720)
+grep: <work>/worker*.log: No such file or directory
+frames rendered: 3720
+PROGRESS 0.5 encode: mp4 done
+PROGRESS 1.0 encode: webm done
+penta-die-shells-film-v3.mp4: ffprobe (width,height,frames) 1920,1080,3720; decode errors (full decode) 0
+penta-die-shells-film-v3.webm: ffprobe (width,height,frames) 1920,1080,3720; decode errors (full decode) 0
+Argument '<work>/penta-die-shells-film-v3.webm' provided as input filename, but '<work>/penta-die-shells-film-v3.mp4' was already specified.
+-rw-rw-r-- 1 dicto dicto  1100966 Dec  6 08:39 <work>/penta-die-shells-film-v3-sheet.png
+-rw-rw-r-- 1 dicto dicto 54191471 Dec  6 08:32 <work>/penta-die-shells-film-v3.mp4
+-rw-rw-r-- 1 dicto dicto 46468694 Dec  6 08:39 <work>/penta-die-shells-film-v3.webm
+FINAL ok
+[exit 0]

@@ -45,7 +45,7 @@ const lerp = (a, b, u) => a + (b - a) * u;
 // ---------- scene ----------
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1); renderer.setSize(W, H); renderer.setClearColor(0x000000, 1);
-renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+renderer.toneMapping = THREE.NoToneMapping; renderer.toneMappingExposure = 1.0;
 document.body.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(35, W / H, 0.05, 1000);
@@ -68,20 +68,22 @@ const VERT = `uniform sampler2D kindTex; attribute float vid; attribute float ed
     vec4 wp = modelMatrix * instanceMatrix * vec4(p, 1.0); vW = wp.xyz;
     gl_Position = projectionMatrix * viewMatrix * wp;
   }`;
-const GLOW = { alpha: { value: 0.4 }, emis: { value: 0.8 }, rim: { value: 0.8 }, edge: { value: 1.3 }, edgeA: { value: 0.55 }, sat: { value: 1.9 }, tint: { value: 0.3 }, edgeK: { value: 1 } };
+const GLOW = { alpha: { value: 0.4 }, emis: { value: 1.6 }, rim: { value: 0.35 }, edge: { value: 0 }, edgeA: { value: 0.7 }, sat: { value: 1.0 }, tint: { value: 0 }, edgeK: { value: 1 }, light: { value: new THREE.Vector3(0, 1, 0) } };
 function material() {
   return new THREE.ShaderMaterial({
-    uniforms: { uAlpha: GLOW.alpha, uEmis: GLOW.emis, uRim: GLOW.rim, uEdge: GLOW.edge, uEdgeA: GLOW.edgeA, uSat: GLOW.sat, uTint: GLOW.tint, uEdgeK: GLOW.edgeK, kindTex: KIND_TEX },
+    uniforms: { uAlpha: GLOW.alpha, uEmis: GLOW.emis, uRim: GLOW.rim, uEdge: GLOW.edge, uEdgeA: GLOW.edgeA, uSat: GLOW.sat, uTint: GLOW.tint, uEdgeK: GLOW.edgeK, uLight: GLOW.light, kindTex: KIND_TEX },
     transparent: true, depthWrite: false, depthTest: false, side: THREE.DoubleSide,
     vertexShader: VERT,
-    fragmentShader: `uniform float uAlpha; uniform float uEmis; uniform float uRim; uniform float uEdge; uniform float uEdgeA; uniform float uSat; uniform float uTint; uniform float uEdgeK;
+    fragmentShader: `uniform vec3 uLight; uniform float uAlpha; uniform float uEmis; uniform float uRim; uniform float uEdge; uniform float uEdgeA; uniform float uSat; uniform float uTint; uniform float uEdgeK;
       varying vec3 vC; varying float vE; varying vec3 vW;
       void main() {
         vec3 n = normalize(cross(dFdx(vW), dFdy(vW)));
-        float fr = pow(1.0 - abs(dot(n, normalize(cameraPosition - vW))), 2.0);
+        vec3 vv = normalize(cameraPosition - vW); if (dot(n, vv) < 0.0) n = -n;
+        float fr = pow(1.0 - dot(n, vv), 2.0);
+        float lam = (0.5 + 1.2 * max(dot(n, uLight), 0.0)) / 3.14159;   // the app's lights: ambient 0.5 + camera-borne 1.2
         float px = vE / max(fwidth(vE), 1e-6); float line = 1.0 - smoothstep(0.6, 1.7, px);
         float l = dot(vC, vec3(0.2126, 0.7152, 0.0722)); vec3 c = max(mix(vec3(l), vC, uSat), 0.0);   // saturated
-        vec3 face = c * uEmis * (0.7 + uRim * fr), edge = mix(c, vec3(1.0), uTint) * uEdge;
+        vec3 face = c * uEmis * (lam + uRim * fr), edge = mix(c, vec3(1.0), uTint) * uEdge + vec3(0.0036, 0.0060, 0.0144);   // + the app's edge colour 0x0b1220
         line *= uEdgeK;
         gl_FragColor = vec4(mix(face, edge, line), mix(uAlpha, uEdgeA, line));
       }`,
@@ -284,13 +286,14 @@ const composer = new EffectComposer(renderer);
 composer.setPixelRatio(1); composer.setSize(W, H);
 composer.addPass(new RenderPass(scene, camera));
 for (const k of ['alpha', 'emis', 'rim', 'edge', 'edgeA', 'sat', 'tint']) if (Q.get(k)) GLOW[k].value = +Q.get(k); // pilot overrides
-const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), +(Q.get('bloom') ?? 0.65), +(Q.get('radius') ?? 0.5), +(Q.get('thr') ?? 0.5)); if (Q.get('bloom') !== '0') composer.addPass(bloom);
+const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), +(Q.get('bloom') ?? 0.25), +(Q.get('radius') ?? 0.4), +(Q.get('thr') ?? 0.85)); if (Q.get('bloom') !== '0') composer.addPass(bloom);
 composer.addPass(new OutputPass());
 window.FILM = { frames: NF, pieces: items.length, shellFlips: SHELL_FLIPS, radii: { rBody, rFlip, shells: shellRadius } };
 window.renderFrame = (f) => {
   const t = f / FPS;
   placeCamera(f); camera.updateMatrixWorld(); update(story(t));
-  const nb = Math.max(1, built); LIGHT.edge.value = Math.min(0.05, +(Q.get('le') ?? 1.6) / Math.pow(nb, 0.7)); LIGHT.face.value = LIGHT.edge.value * +(Q.get('lf') ?? 0.08);
+  GLOW.light.value.set(0.25, 0.75, 0.6).normalize().applyQuaternion(camera.quaternion); // world frame (vW, n are world)
+  const nb = Math.max(1, built); LIGHT.edge.value = Math.min(0.015, +(Q.get('le') ?? 0.4) / Math.pow(nb, 0.7)); LIGHT.face.value = LIGHT.edge.value * +(Q.get('lf') ?? 0.08);
   // edge lines thin out as the pieces get small on screen (far camera), so the many edges do not wash the glass to white
   GLOW.edgeK.value = Math.min(1, Math.max(+(Q.get('ekmin') ?? 0.3), Math.pow(fit(rBody) / dist(t), +(Q.get('ekp') ?? 0.8))));
   starScene.userData.mat.uniforms.time.value = t;

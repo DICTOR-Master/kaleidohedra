@@ -23,6 +23,26 @@ through shell 3 and all 7200 flips; every flip tested against every nearby piece
 (10,966,500 pairs): **0 overlapping pairs** (worst depth 0). Control: the regular dodecahedron's 60 to shell 3 with flips, 0 pairs.
 (Earlier: copies through shell 3 clean, pdshell3; body flips clean, pdflips.) So the film shows each shell with its flips.
 
+## Version 3 (6 Dec): the app's colours, a little brighter; plays in Firefox
+DICTO on v2: "video too bright. I liked the colours as I sent them; I thought a little bright okay, but it has washed the colours out";
+and "video stopped playing at the end, said file was corrupt" (Firefox on Ubuntu; v2's mp4 decodes cleanly end to end with ffmpeg, but
+it was H.264 High profile level 5.0, which Firefox's decoder may refuse).
+
+**Look, back to his screenshots.** The faces are now lit as the app lights them (ambient 0.5 + a light 1.2 carried with the camera,
+Lambert, divided by pi as in three.js) in the app's true-contact colours as they are (no saturation boost), at the app's opacity 0.4, no
+tone mapping (as the app), with a lift of 1.6 for "a little bright" and a small edge-on rim (0.35). Edges: the app's dark edge colour
+0x0b1220 at opacity 0.7 (chosen over thin light edges by comparing stills with his two screenshots: the dark web is what makes his
+radiant star). The additive light pass is about 4x weaker (0.4 / built^0.7, capped at 0.015) and bloom gentle (strength 0.25,
+threshold 0.85, only the brightest edges); the per-frame depth sort stays. Pilots: body, flips, shell 2, shell 3 and the capped end in
+two edge variants and two brightness levels; the dense late frames keep their colours.
+
+**Playback, at sizes that play everywhere** (DICTO: "it seems a bit pointless to make such a hi-res that won't play anywhere"): two
+files only, both 1920x1080, 30 fps, yuv420p, two-pass (`scripts/encode.sh`): `penta-die-shells-film-v3.mp4`, H.264 Main profile level
+4.1 at 3.5 Mb/s (max 5, buffer 10), faststart: 54.2 MB; `penta-die-shells-film-v3.webm`, VP9 at 3.0 Mb/s: 46.5 MB. Job pdenc3b, FINAL
+ok: both have exactly 3720 frames and decode end to end with no errors; a 640x360 crop of a dense late frame (120 s) from each is clean
+(no blocking). The first v3 encode (pdfilm3: H.264 Main 4.1 CRF 18, 150 MB; VP9 crf 28, 89 MB) was not delivered. Encode flags piloted
+on 90 frames first (pdenc3). Passages and timings unchanged from v2 (a music score is being fitted to them).
+
 ## Version 2 (6 Dec): glowing glass, and the skin closed as far as whole pieces allow
 DICTO: "video is mainly good, but why wasn't it translucent like the beautiful pictures I sent, and why didn't it cap completely on the
 last cycle"; then "BUT IT'S A VIDEO, IT SHOULD SHOW THE MOST BEAUTIFUL GLOW, not look like coloured pencils".
