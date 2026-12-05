@@ -7122,6 +7122,12 @@
     "study": "2026-12-04-torus-sat-batch",
     "goes_to": "#47 next version (question 4)",
     "date": "2026-12-04"
+   },
+   {
+    "result": "Pineapple layer rule: golden-angle fruitlets with fixed rise on growing cylinders swap at radii with ratio -> phi^2, each swap cell = previous mirrored and scaled by phi; one Scutoid-Frustum per layer (numerical, exact proof pending); plus the fences (tangent planes/hull fail on cylinders; no single piece groups into a phi-scaled copy; lattice layers cannot force stacking). Helix chain heptahedra, mirror pairs, closing Fibonacci chains alongside.",
+    "study": "2026-12-05-golden-angle-solids",
+    "goes_to": "a part of a future paper with a success (DICTO 5 Dec: not on its own, too negative)",
+    "status": "held"
    }
   ]
  },
