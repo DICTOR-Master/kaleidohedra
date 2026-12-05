@@ -16,10 +16,11 @@ from scipy.spatial import HalfspaceIntersection, ConvexHull
 PHI = (1 + 5 ** 0.5) / 2; GA = 2 * np.pi * (2 - PHI); M = 25
 def build(h, strands, rin, R):
     ks = np.arange(-M, M + 1); p = np.array([1.0, 0, 0]); hs = []
-    for (d, s) in strands:
-        Q = np.c_[np.cos(ks * GA + d), np.sin(ks * GA + d), ks * h + s * h]
+    for st in strands:
+        d, s = st[0], st[1]; sense = st[2] if len(st) > 2 else 1     # sense -1: the strand turns the other way (mirror strand)
+        Q = np.c_[np.cos(sense * ks * GA + d), np.sin(sense * ks * GA + d), ks * h + s * h]
         for q in Q:
-            if np.linalg.norm(q - p) < 1e-12: continue
+            if np.linalg.norm(q - p) < 1e-12 or any(np.allclose(q - p, e[:3]) for e in hs): continue
             hs.append(np.r_[q - p, -(q @ q - p @ p) / 2])
     u = np.array([1.0, 0, 0]); hs.append(np.r_[u, -R])
     if rin is not None: hs.append(np.r_[-u, rin])
@@ -61,7 +62,9 @@ def cut(V, n, c):
         halves.append(W[ConvexHull(W).vertices])
     return halves
 cases = [('single golden helix, rise 0.6, outer cap', 0.6, [(0.0, 0.0)], None, 1.3),
-         ('golden double chain, rise 1.2, both caps', 1.2, [(0.0, 0.0), (np.pi, 0.5)], 0.5, 1.3)]
+         ('golden double chain, rise 1.2, both caps', 1.2, [(0.0, 0.0), (np.pi, 0.5)], 0.5, 1.3),
+         ('mirror double chain (opposite senses), rise 0.6, both caps', 0.6, [(0.0, 0.0, 1), (0.0, 0.0, -1)], 0.5, 1.3),
+         ('mirror double chain (opposite senses), rise 1.0, both caps', 1.0, [(0.0, 0.0, 1), (0.0, 0.0, -1)], 0.5, 1.3)]
 res = []; panels = []
 TONES = [np.array(t) / 255 for t in ((201, 180, 138), (120, 132, 150))]
 for name, h, strands, rin, R in cases:
@@ -93,14 +96,14 @@ for name, h, strands, rin, R in cases:
     else: pr = whole
     panels.append((whole, pr, entry))
 s = W1 // 2
-cv = Image.new('RGB', (4 * s + 40, s + 140), 'white'); d = ImageDraw.Draw(cv)
+cv = Image.new('RGB', (4 * s + 40, 2 * (s + 70) + 70), 'white'); d = ImageDraw.Draw(cv)
 fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 20); fr = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 15)
 d.text((20, 10), 'Each chain piece split by its own symmetry into a pair (as the 120 orthoschemes pair up in the dodecahedron)', fill=(30, 30, 30), font=fb)
 for i, (whole, pr, e) in enumerate(panels):
-    x = 20 + 2 * i * s; cv.paste(whole.resize((s, s), Image.LANCZOS), (x, 45)); cv.paste(pr.resize((s, s), Image.LANCZOS), (x + s, 45))
+    x = 20 + 2 * (i % 2) * s; y0 = (i // 2) * (s + 70); cv.paste(whole.resize((s, s), Image.LANCZOS), (x, 45 + y0)); cv.paste(pr.resize((s, s), Image.LANCZOS), (x + s, 45 + y0))
     pair = e['pair']; txt = f"{e['piece']}: {e['faces']} faces, symmetry order {e['symmetry_order']}"
-    d.text((x + 6, 50 + s), txt, fill=(30, 30, 30), font=fr)
-    d.text((x + 6, 72 + s), ('halves: ' + str(pair['halves_faces']) + ' faces, ' + pair['relation']) if pair else 'no symmetry: no pair', fill=(30, 30, 30), font=fr)
+    d.text((x + 6, 50 + s + y0), txt, fill=(30, 30, 30), font=fr)
+    d.text((x + 6, 72 + s + y0), ('halves: ' + str(pair['halves_faces']) + ' faces, ' + pair['relation']) if pair else 'no symmetry: no pair', fill=(30, 30, 30), font=fr)
 lg = Image.open(LOGO).convert('RGBA'); lg.thumbnail((60, 60)); cv.paste(lg, (cv.width - lg.width - 10, 6), lg)
 cv.save(PRE + '.png'); json.dump(res, open(PRE + '.json', 'w'), indent=1); print(json.dumps(res, indent=1))
 print('FINAL ok' if os.path.getsize(PRE + '.png') > 10000 else 'FINAL FAIL')

@@ -77,3 +77,12 @@ scripts/piece_pairs.py (data/piece_pairs.*). Symmetry group of each piece found 
   the halves are direct copies swapped by the half-turn (not mirror images, unlike the orthoscheme pairs).
 - Golden double chain, rise 1.2, both caps (the heptahedral Scutoid-Frustum): symmetry order 1, no symmetry, so no pair: this piece is
   already the smallest unit, the analogue of a single orthoscheme.
+- Mirror double chain (DICTO "1 ok"): strand B = the mirror image of strand A (same points turned the other way, A_0 = B_0 shared): the
+  piece on the mirror plane has 10 faces and symmetry order 4 (two mirrors, one half-turn); cut by its mirror plane it splits into a
+  MIRROR PAIR OF HEPTAHEDRA (7 + 7 faces), the exact analogue of the orthoscheme pairs (rise 0.6 and 1.0, caps 0.5 and 1.3).
+
+## Fibonacci chains that close (DICTO "2 ok"; scripts/fib_closing.py, data/fib_closing.json)
+Turn 2 pi F(n-2)/F(n): 8/21, 13/34, 21/55, 34/89, 55/144, 89/233; rise 0.6, cap 1.3. Each chain closes after F(n) steps (21 ... 233 pieces
+per period, each piece a pair of heptahedral halves: 2 F(n) halves, as the dodecahedron's 60 tetrahedra make 120 orthoschemes).
+Every one has the golden piece's heptahedral form (neighbours +-1, +-2, +-3), and the pieces converge to the golden piece: largest corner
+distance 0.0238, 0.00875, 0.00339, 0.00129, 0.00049, 0.00019 (each step about phi^2 = 2.618 times smaller: ratios 2.72, 2.58, 2.63, 2.61, 2.62).

@@ -1,0 +1,106 @@
+[
+ {
+  "chain": "golden angle",
+  "turn_deg": 137.50776405003785,
+  "faces": 7,
+  "neighbours": [
+   -3,
+   -2,
+   -1,
+   1,
+   2,
+   3
+  ],
+  "volume": 4.412276528822494
+ },
+ {
+  "chain": "8/21 turn (closes after 21 steps)",
+  "turn_deg": 137.14285714285714,
+  "faces": 7,
+  "neighbours": [
+   -3,
+   -2,
+   -1,
+   1,
+   2,
+   3
+  ],
+  "volume": 4.426664404262311,
+  "max_corner_distance_from_golden": 0.023789151521440968
+ },
+ {
+  "chain": "13/34 turn (closes after 34 steps)",
+  "turn_deg": 137.64705882352942,
+  "faces": 7,
+  "neighbours": [
+   -3,
+   -2,
+   -1,
+   1,
+   2,
+   3
+  ],
+  "volume": 4.407008762200701,
+  "max_corner_distance_from_golden": 0.008745000827871916
+ },
+ {
+  "chain": "21/55 turn (closes after 55 steps)",
+  "turn_deg": 137.45454545454547,
+  "faces": 7,
+  "neighbours": [
+   -3,
+   -2,
+   -1,
+   1,
+   2,
+   3
+  ],
+  "volume": 4.414321799270656,
+  "max_corner_distance_from_golden": 0.0033892951795896024
+ },
+ {
+  "chain": "34/89 turn (closes after 89 steps)",
+  "turn_deg": 137.52808988764048,
+  "faces": 7,
+  "neighbours": [
+   -3,
+   -2,
+   -1,
+   1,
+   2,
+   3
+  ],
+  "volume": 4.4115001484580105,
+  "max_corner_distance_from_golden": 0.001287400324128476
+ },
+ {
+  "chain": "55/144 turn (closes after 144 steps)",
+  "turn_deg": 137.5,
+  "faces": 7,
+  "neighbours": [
+   -3,
+   -2,
+   -1,
+   1,
+   2,
+   3
+  ],
+  "volume": 4.412573786099857,
+  "max_corner_distance_from_golden": 0.0004927903556711225
+ },
+ {
+  "chain": "89/233 turn (closes after 233 steps)",
+  "turn_deg": 137.5107296137339,
+  "faces": 7,
+  "neighbours": [
+   -3,
+   -2,
+   -1,
+   1,
+   2,
+   3
+  ],
+  "volume": 4.412163089719076,
+  "max_corner_distance_from_golden": 0.00018807624032397754
+ }
+]
