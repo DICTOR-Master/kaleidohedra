@@ -1,0 +1,125 @@
+{
+ "L0": 0.32548365991511086,
+ "distance_over_edge": 3.0723508524538814,
+ "strip_circle": [
+  [
+   0.0,
+   "5"
+  ],
+  [
+   37.37736814064969,
+   "3"
+  ],
+  [
+   58.282525588538995,
+   "2"
+  ],
+  [
+   79.1876830364283,
+   "3"
+  ],
+  [
+   116.56505117707799,
+   "5"
+  ],
+  [
+   148.282525588539,
+   "2"
+  ],
+  [
+   180.0,
+   "5"
+  ],
+  [
+   217.3773681406497,
+   "3"
+  ],
+  [
+   238.282525588539,
+   "2"
+  ],
+  [
+   259.1876830364283,
+   "3"
+  ],
+  [
+   296.565051177078,
+   "5"
+  ],
+  [
+   328.282525588539,
+   "2"
+  ]
+ ],
+ "exact": {
+  "rD": "sqrt(11*sqrt(5)/40 + 5/8)",
+  "rID": "sqrt(2*sqrt(5)/5 + 1)",
+  "S6": "1 + sqrt(5)",
+  "S10": "5*(sqrt(6) + sqrt(30))/(3*sqrt(sqrt(5) + 5))",
+  "hRT": "sqrt(8*sqrt(5)/5 + 4)"
+ },
+ "numeric": {
+  "rD": 1.1135163644116068,
+  "rID": 1.3763819204711736,
+  "S6": 3.23606797749979,
+  "S10": 4.91123473188423,
+  "hRT": 2.752763840942347
+ },
+ "attainable": [
+  {
+   "base": "dodecahedron (turned pentagons)",
+   "belts": "no belts",
+   "distance_over_edge": 1.1135163644116068
+  },
+  {
+   "base": "dodecahedron (turned pentagons)",
+   "belts": "6 five-fold belts",
+   "distance_over_edge": 2.7315503531615017
+  },
+  {
+   "base": "dodecahedron (turned pentagons)",
+   "belts": "10 three-fold belts",
+   "distance_over_edge": 3.569133730353722
+  },
+  {
+   "base": "dodecahedron (turned pentagons)",
+   "belts": "6 + 10",
+   "distance_over_edge": 5.187167719103616
+  },
+  {
+   "base": "dodecahedron (turned pentagons)",
+   "belts": "30-axis orbit (lower bound)",
+   "distance_over_edge": 7.995425966767474
+  },
+  {
+   "base": "icosidodecahedron (Penta-die pentagons, triangles at 3-folds)",
+   "belts": "no belts",
+   "distance_over_edge": 1.3763819204711736
+  },
+  {
+   "base": "icosidodecahedron (Penta-die pentagons, triangles at 3-folds)",
+   "belts": "6 five-fold belts",
+   "distance_over_edge": 2.9944159092210683
+  },
+  {
+   "base": "icosidodecahedron (Penta-die pentagons, triangles at 3-folds)",
+   "belts": "10 three-fold belts",
+   "distance_over_edge": 3.831999286413289
+  },
+  {
+   "base": "icosidodecahedron (Penta-die pentagons, triangles at 3-folds)",
+   "belts": "6 + 10",
+   "distance_over_edge": 5.450033275163183
+  },
+  {
+   "base": "icosidodecahedron (Penta-die pentagons, triangles at 3-folds)",
+   "belts": "30-axis orbit (lower bound)",
+   "distance_over_edge": 8.258291522827042
+  }
+ ],
+ "nearest": {
+  "base": "icosidodecahedron + rhombic triacontahedron",
+  "distance_over_edge": 2.9944159092210683,
+  "edge_at_distance_1": 0.3339549449094826
+ }
+}

@@ -1,0 +1,7 @@
+ID + RT: F 122, E 240, V 120 (Euler 2); pentagon distance/edge 2.994416; {'golden rhombus': 30, 'regular pentagon': 12, 'square': 60, 'triangle': 20}
+ID + Z10: F 122, E 300, V 180 (Euler 2); pentagon distance/edge 3.831999; {'6-gon': 60, 'regular pentagon': 12, 'rhombus 2.6180': 30, 'triangle': 20}
+D + RT: F 42, E 120, V 80 (Euler 2); pentagon distance/edge 2.731550; {'6-gon': 30, 'regular pentagon': 12}
+D + Z10: F 162, E 360, V 200 (Euler 2); pentagon distance/edge 3.569134; {'6-gon': 30, 'regular pentagon': 12, 'rhombus 1.4142': 60, 'square': 60}
+D + Z60: F 3552, E 7410, V 3860 (Euler 2); pentagon distance/edge 17.005969; {'6-gon': 300, 'regular pentagon': 12, 'rhombus 1.0898': 60, 'rhombus 1.2341': 120, 'rhombus 1.2355': 120, 'rhombus 1.2413': 120, 'rhombus 1.2427': 120, 'rhombus 1.3497': 60, 'rhombus 1.3569': 120, 'rhombus 1.3642': 60, 'rhombus 1.4575': 120, 'rhombus 1.5471': 120, 'rhombus 1.5484': 120, 'rhombus 1.5535': 120, 'rhombus 1.5548': 120, 'rhombus 1.7180': 120, 'rhombus 1.7274': 120, 'rhombus 1.7282': 120, 'rhombus 1.7377': 120, 'rhombus 1.8142': 120, 'rhombus 1.8202': 120, 'rhombus 1.8267': 120, 'rhombus 1.8328': 120, 'rhombus 2.2595': 60, 'rhombus 2.2738': 120, 'rhombus 2.2882': 60, 'rhombus 2.3815': 120, 'rhombus 329.6038': 60, 'rhombus 5.4799': 60, 'rhombus 5.5089': 120, 'rhombus 5.5396': 60, 'rhombus 8.8067': 60, 'rhombus 9.0038': 120, 'rhombus 9.2123': 60}
+ID + RT at pentagon distance 1: edge 0.3339549449 (Penta-die 0.3254836599)
+FINAL ok

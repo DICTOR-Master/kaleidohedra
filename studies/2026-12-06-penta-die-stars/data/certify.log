@@ -1,0 +1,5 @@
+grid points 61206, covering radius 0.8103 deg; covered 61206; worst best-margin -10.8123 deg (needed <= -1.6206)
+mirror circle: 18000 points, step 0.02 deg; covered 17990; worst best-margin -0.0021 deg
+2-fold [-0. -0. -1.]: scan gap up to 0.0423 deg; 1440 pairs in exact arithmetic; exact cover 0 < e < 90.0000 deg and -90.0000 < e < 0 deg (sign of e along M x B0)
+2-fold [0. 0. 1.]: scan gap up to 0.0423 deg; 1440 pairs in exact arithmetic; exact cover 0 < e < 90.0000 deg and -90.0000 < e < 0 deg (sign of e along M x B0)
+FINAL ok
