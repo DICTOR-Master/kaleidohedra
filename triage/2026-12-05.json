@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "L31",
+   "result": "Johnson solids: both centres give the same Vacuus (centre lemma, all 92 exact)",
+   "evidence": "studies/2026-12-04-gap-L31 (9a358f4f4)",
+   "certainty": "exact",
+   "route": "A",
+   "destination": "#87 next version (paragraph after 'Throughout, O is the corner centroid'); per-solid table in #120",
+   "next": "draft at #87's next version",
+   "decision": null,
+   "status": "routed (DICTO 1 ok)"
+  },
+  {
+   "id": "L40",
+   "result": "#108 Observation 4 exact over 81 chain polytopes (two A3 cases added)",
+   "evidence": "studies/2026-12-04-gap-L40",
+   "certainty": "exact",
+   "route": "A",
+   "destination": "#108 v2",
+   "next": "done (released 10.5281/zenodo.24833567)",
+   "decision": null,
+   "status": "done"
+  },
+  {
+   "id": "R14",
+   "result": "loose step O in rTI closed by fair dice of free-depth Aequi (8 certified crossings)",
+   "evidence": "studies/2026-12-04-gap-R14-L4 (b885b0557)",
+   "certainty": "certified (Arb + Krawczyk)",
+   "route": "A",
+   "destination": "#35 next version (loose-step paragraph)",
+   "next": "name for the closing die (DICTO)",
+   "decision": "Name the first certified closing die (D12 + 60, s in [0.6576, 0.6578])?",
+   "status": "waiting on a name"
+  },
+  {
+   "id": "T93",
+   "result": "all ten wedge combinations of #93 Table 1 occur (E320/E121 only with a turned half-space)",
+   "evidence": "studies/2026-12-04-torus-sat-batch (3d3bb2466)",
+   "certainty": "verified tilings + exact argument",
+   "route": "A",
+   "destination": "#93 next version",
+   "next": "draft at #93's next version",
+   "decision": null,
+   "status": "routed"
+  },
+  {
+   "id": "C47",
+   "result": "C+T+O three-periodic: none in frame F1 (6372 instances)",
+   "evidence": "studies/2026-12-04-torus-sat-batch",
+   "certainty": "exact search, scoped",
+   "route": "A",
+   "destination": "#47 open point (scope stated)",
+   "next": "update #47's open point at next version",
+   "decision": null,
+   "status": "routed"
+  },
+  {
+   "id": "TRDZ",
+   "result": "TRD trapezoid pyramid fills space alone; = half of Goldberg's 6-II-0 (credit Goldberg 1977)",
+   "evidence": "studies/2026-12-04-torus-sat-batch, 2026-12-05-residual-goldberg",
+   "certainty": "verified; credit fixed",
+   "route": "B",
+   "destination": "Goldberg's Space-Fillers Revisited (+ #93 note)",
+   "next": "Lean instance on the framework",
+   "decision": null,
+   "status": "routed"
+  },
+  {
+   "id": "BIPY",
+   "result": "trapezoid bipyramid (octahedron of 8 triangles, not centrally symmetric) fills space, 6 per period",
+   "evidence": "studies/2026-12-04-torus-sat-batch (86ec3d504, 6f5428d2d, ecc97a996)",
+   "certainty": "verified; not found in sources checked",
+   "route": "B",
+   "destination": "Goldberg Revisited 'unknowns'; credit Hermeline 2009 / Bunge et al. 2021 for the construction",
+   "next": "Lean instance",
+   "decision": null,
+   "status": "routed"
+  },
+  {
+   "id": "HEX8",
+   "result": "hexahedron = Goldberg 6-II-0; 8-faced solid = member of 8-XXIII construction; TRD rhombus bipyramid centrally symmetric (likely 8-V)",
+   "evidence": "studies/2026-12-05-residual-goldberg (6766eb773)",
+   "certainty": "exact check (step 2a)",
+   "route": "B",
+   "destination": "Goldberg Revisited 'knowns'",
+   "next": "confirm the rhombus bipyramid is 8-V",
+   "decision": null,
+   "status": "routed"
+  },
+  {
+   "id": "REPT",
+   "result": "no DICTO Heptahedron is a 2- or 3-rep-tile (12 exact UNSAT cases)",
+   "evidence": "studies/2026-12-05-hepta-reptile (370b15abd)",
+   "certainty": "exact, scoped grids",
+   "route": "B",
+   "destination": "Goldberg Revisited impossibilities (or #126 fence)",
+   "next": "choose home",
+   "decision": "Home for the rep-tile impossibility: Goldberg Revisited or #126?",
+   "status": "waiting on DICTO"
+  },
+  {
+   "id": "G837",
+   "result": "Goldberg's 8-XXXVII/8-XXXVIII never printed; 8-XXXIX (1982) is a 15-edge octahedron",
+   "evidence": "studies/2026-12-04-torus-sat-batch README",
+   "certainty": "literature (11 papers read)",
+   "route": "B",
+   "destination": "Goldberg Revisited (slips and gaps)",
+   "next": "none",
+   "decision": null,
+   "status": "routed"
+  },
+  {
+   "id": "NARC",
+   "result": "Narcissus = Goldberg 10-XII by combinatorial type; splits into two mirror 12-edge heptahedra; metric identity open",
+   "evidence": "studies/2026-12-05-residual-goldberg (eadd22bb8)",
+   "certainty": "combinatorial exact; metric open",
+   "route": "A+B",
+   "destination": "credit in Narcissus papers; Goldberg Revisited",
+   "next": "reconstruct 7-XXIX exactly and compare",
+   "decision": null,
+   "status": "open (next step queued)"
+  },
+  {
+   "id": "PENT",
+   "result": "Goldberg pentahedra Table II: exact rebuild, table checks, certificates, Dehn",
+   "evidence": "studies/2026-12-05-goldberg-revisited (agent running)",
+   "certainty": "pending",
+   "route": "B+D",
+   "destination": "Goldberg Revisited; Palomar block 1",
+   "next": "agent report",
+   "decision": null,
+   "status": "running"
+  },
+  {
+   "id": "LEAN",
+   "result": "Lean framework: checked certificate => fills space (cube centre pyramid first)",
+   "evidence": "~/lean/goldberg-revisited (agent running)",
+   "certainty": "pending",
+   "route": "D",
+   "destination": "Palomar block 1 (with families)",
+   "next": "agent report",
+   "decision": null,
+   "status": "running"
+  },
+  {
+   "id": "CUTP",
+   "result": "heptahedra from the trapezoid pyramid with two corners cut: fill space?",
+   "evidence": "dbb job cutpyr-full",
+   "certainty": "pending",
+   "route": "B",
+   "destination": "Goldberg Revisited if found",
+   "next": "job end",
+   "decision": null,
+   "status": "running"
+  },
+  {
+   "id": "BSTT",
+   "result": "Boole Stott 1900 vs #63/#65: 26 of 29 match; #65 'seven not eight'; her p. 6 misprint; exact division ratios",
+   "evidence": "studies/2026-12-05-residual-geometers (e55b5098d)",
+   "certainty": "exact",
+   "route": "A",
+   "destination": "#65 next version (fix); #63 (Humpty Dumpty = her diagram III; ratios)",
+   "next": "draft at next versions",
+   "decision": null,
+   "status": "routed"
+  },
+  {
+   "id": "ROSE",
+   "result": "Rosetta table: 47 terms (12 same, 21 close, 2 different, 10 none found, 2 unchecked)",
+   "evidence": "studies/2026-12-05-rosetta (a95fde5d2); PDF in reading folder",
+   "certainty": "literature",
+   "route": "A",
+   "destination": "every paper's known/new opening paragraph; #104/#108 Bayer-Billera credit",
+   "next": "Bayer-Billera at #104/#108 next versions",
+   "decision": null,
+   "status": "routed"
+  },
+  {
+   "id": "FSTK",
+   "result": "forced-stacking prior art: no one-tile forced stacking known; lattice layers cannot force (Radin-Schulman)",
+   "evidence": "studies/2026-12-05-forced-stacking-prior-art (8059afff0)",
+   "certainty": "literature",
+   "route": "C",
+   "destination": "fence of the one-piece paper; aim memory corrected",
+   "next": "new candidate piece (DICTO); test turns-per-site first",
+   "decision": null,
+   "status": "held"
+  },
+  {
+   "id": "PINE",
+   "result": "pineapple layer rule (swaps at ratio -> phi^2; cells mirrored and scaled by phi); one Scutoid-Frustum per layer",
+   "evidence": "studies/2026-12-05-golden-angle-solids (4a20e519d)",
+   "certainty": "numerical; exact proof pending",
+   "route": "C",
+   "destination": "part of a future success paper (DICTO)",
+   "next": "none until that paper",
+   "decision": null,
+   "status": "held"
+  },
+  {
+   "id": "CHAIN",
+   "result": "golden chains: heptahedral pieces, heptahedral Scutoid-Frusta (double chain), mirror pairs, closing Fibonacci chains -> golden piece by phi^2",
+   "evidence": "studies/2026-12-05-golden-angle-solids (d8f5cfcd8, 45c35645d)",
+   "certainty": "numerical",
+   "route": "C",
+   "destination": "with the pineapple material (held)",
+   "next": "renders queued",
+   "decision": null,
+   "status": "held"
+  },
+  {
+   "id": "MISM",
+   "result": "cube-face mismatch: rigid shifts cost no scutoids; shears 8 swaps per column (8x8)",
+   "evidence": "studies/2026-12-05-golden-angle-solids (5c8ea8606)",
+   "certainty": "numerical",
+   "route": "C",
+   "destination": "Scutoid-Frusta work (main priority)",
+   "next": "check exactness at 12x12, 16x16",
+   "decision": "Home: a Scutoid-Frusta paper section, or held with the pineapple material?",
+   "status": "waiting on DICTO"
+  },
+  {
+   "id": "AIXIV",
+   "result": "aiXiv drip resumed: #116 -> 2612.01859; daily line in follow-ups",
+   "evidence": "papers/aixiv-queue (c52cf2545)",
+   "certainty": "done",
+   "route": "E",
+   "destination": "aiXiv",
+   "next": "#126 tomorrow, #127 the day after",
+   "decision": null,
+   "status": "routine"
+  },
+  {
+   "id": "PALID",
+   "result": "Palomar ids for #102 v4, #121, #122, #126, #127 recorded; site cards with Palomar buttons live",
+   "evidence": "concordance (e5066564a, aaab2a37e, 657665d98); dictospheres 1afb2c2",
+   "certainty": "done",
+   "route": "E",
+   "destination": "next versions of #121, #122, #126, #127 cite the ids",
+   "next": "cite at next versions",
+   "decision": null,
+   "status": "routed"
+  },
+  {
+   "id": "LIB",
+   "result": "library: about 90 entries today (open copies + link entries); paywalled copies kept privately",
+   "evidence": "kaleidohedra-references b3003d8, 9acbf79, cad374c, 3faa041, 16d6ac3",
+   "certainty": "done",
+   "route": "F",
+   "destination": "library",
+   "next": "none",
+   "decision": null,
+   "status": "done"
+  },
+  {
+   "id": "BIPYSRC",
+   "result": "source for the face-bipyramid construction: Hermeline 2009 (read via Bunge-Botsch-Alexa 2021)",
+   "evidence": "torus-sat-batch README (791d0e6e4)",
+   "certainty": "literature (Bunge read; Hermeline 2009 not read)",
+   "route": "F",
+   "destination": "credit in Goldberg Revisited",
+   "next": "read Hermeline 2009 if a free copy exists",
+   "decision": null,
+   "status": "routed"
+  },
+  {
+   "id": "H126X",
+   "result": "1 Dec notes found uncommitted by the triage collector: Goldberg 1974 cross-check (2 of 61 source tetrahedra on his lists, both Sommerville No. 2; nothing on corner cuts) and the new-shapes runs (8 deltahedra heptahedra; two-piece unions; the three-piece solid)",
+   "evidence": "studies/2026-11-30-heptahedron-spacefiller (committed 5 Dec)",
+   "certainty": "as recorded 1 Dec (controls passed)",
+   "route": "A+B",
+   "destination": "#126 next version: one background line citing Goldberg 1974 and Sommerville 1923; Goldberg Revisited (tetrahedra section)",
+   "next": "add the line at #126's next version",
+   "decision": null,
+   "status": "routed (rescued)"
+  }
+ ]
+}
