@@ -163,3 +163,5 @@ fills the pits exactly (no gaps), and shells 2 and beyond.
 scripts/penta_flips.py (job pdflips, FINAL ok). Flip = a piece's point reflection through its parallelepiped centre (turned over onto its
 own hexagon). Control: dodecahedron 60 flips, 0 overlaps. Penta-die: 360 flips, NO overlapping pairs with the body, with each other, or
 with the 1080 shell-1 copies. Next: recipe 'body + flips + shell 1' on the app study branch; check that copies + flips fill shell 1 exactly.
+
+Shell 2 (job pdshell3, 6 Dec): 2160 new, 3600 total, NO overlapping pairs (count = 360 x 6, as for the dodecahedron's 60 x 6). Shell 3 running.
