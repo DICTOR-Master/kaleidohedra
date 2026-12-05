@@ -151,3 +151,10 @@ outward by a fixed factor times its centroid (each piece lies in its own cone fr
   inside two pieces; a point lies in no piece exactly when it lies in a pit (away from boundaries); shares 0.0375 and 0.0733 of the
   sample for face and corner pits (1/27 = 0.0370, 2/27 = 0.0741).
 - `figures/penta-die-heptahedra.png` panel (a) now draws the heptahedra (it drew the tetrahedra before); caption and title say so.
+
+## A first shell on the 360 #126 heptahedra (6 Dec; DICTO: "so with 360 heptahedra is it still not possible to fill up pits etc.?")
+scripts/penta_shells.py (job pdshell1, FINAL ok). DICTO's shell rule (each piece makes copies moved by (2/3)(X - centre corner) for its
+three cut corners X; duplicates removed). Control: the regular dodecahedron's 60 -> 180 new, no overlaps (matches the recorded shells).
+Penta-die: 360 -> 1080 new pieces (3 per piece, none duplicated), 1440 in all, NO overlapping pairs (LP depth 0 for every near pair).
+So the first shell fits without collisions although the pieces round each pit are of different kinds. Not yet checked: that the shell
+fills the pits exactly (no gaps), and shells 2 and beyond.
