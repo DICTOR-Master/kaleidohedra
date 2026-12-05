@@ -1,5 +1,5 @@
 WAITING ON DICTO (say done or no by number)
-1. Fair-dice Palomar entry number: paste it from your Palomar page (-> Concordance, site, #121).
+1. DONE 5 Dec: fair dice registered as PALOMAR-2026-11-26-000024 v1 (Concordance #121 done; into #121 next version; site card still to update).
 2. DONE 5 Dec: Aristotle registered as PALOMAR-2026-11-26-000029 v1 (Concordance #122 done; into #122 next version; site card still to update).
 3. #112 v2: "read ok" when the draft reaches your reading folder (not yet there).
 4. Haiku ending ん for 16-digit Aequi names: taken as yes unless you say no.

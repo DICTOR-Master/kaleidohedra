@@ -1100,8 +1100,17 @@
    "notes": [
     "Published 2026-11-25 (Version 1, 10.5281/zenodo.24522000; folder papers/2026-11-25-fair-dice-blueprint).",
     "Results: When does a set of face directions make a fair die, every face seen from the centre under the same solid angle? Exactly when Alexandrov’s condition holds, and then the die is unique up to size. This paper and its Lean 4 proof give Alexandrov’s theorem on prescribed curvature for polytopes and the fair dice of #112 as its corollary.",
-    "Palomar: fair-dice entry registered 26 Nov 2026 (number to record)."
-   ]
+    "Palomar: fair-dice entry registered 26 Nov 2026 (number to record).",
+    "Registered on Palomar as PALOMAR-2026-11-26-000024 v1 (fair-dice-lean @ af49bef); id pasted by DICTO 5 Dec 2026. Cite at the next version."
+   ],
+   "palomar": {
+    "id": "PALOMAR-2026-11-26-000024",
+    "version": 1,
+    "registered": "2026-11-26",
+    "repository": "https://github.com/DICTOR-Master/fair-dice-lean",
+    "repository_commit": "af49bef",
+    "record": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-26-000024-v1.json"
+   }
   },
   "122": {
    "title": "Which Platonic Solids Fill Space: Aristotle’s Error, Machine-Checked",
