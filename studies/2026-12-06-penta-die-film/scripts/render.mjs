@@ -1,5 +1,5 @@
 // Renders frames of the Penta-die film headless (Playwright Chromium, software WebGL), deterministically: frame f = page renderFrame(f).
-// Usage: PW_MODULES=<node_modules dir> node scripts/render.mjs <three build dir> <out dir> <from> <to> [shellflips 0|1] [step]
+// Usage: PW_MODULES=<node_modules dir> node scripts/render.mjs <three package dir (r185)> <out dir> <from> <to> [shellflips 0|1] [step] [extra query, e.g. gain=1.2]
 // (frames from..to-1, every step-th, or a comma list of frames as <from>; files f00000.png ...). Prints "PROGRESS <fraction> frames" lines.
 import http from 'node:http';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
@@ -9,13 +9,15 @@ import { createRequire } from 'node:module';
 // Playwright from a node_modules folder named by PW_MODULES (the folder that holds playwright/)
 const { chromium } = createRequire(path.join(process.env.PW_MODULES ?? '.', 'x.js'))('playwright');
 
-const [threeDir, outDir, from, to, shellflips = '1', step = '1'] = process.argv.slice(2);
+const [threeDir, outDir, from, to, shellflips = '1', step = '1', extra = ''] = process.argv.slice(2);
 const pageDir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'page');
 mkdirSync(outDir, { recursive: true });
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json' };
 const server = http.createServer((req, res) => {
   const u = decodeURIComponent(req.url.split('?')[0]);
-  const file = u.startsWith('/vendor/') ? path.join(threeDir, path.basename(u)) : path.join(pageDir, u === '/' ? 'index.html' : u);
+  const file = u.startsWith('/vendor/') ? path.join(threeDir, 'build', path.basename(u))
+    : u.startsWith('/addons/') ? path.join(threeDir, 'examples', 'jsm', path.normalize(u.slice(8)).replace(/^(\.\.[/\\])+/, ''))
+    : path.join(pageDir, u === '/' ? 'index.html' : u);
   if (!existsSync(file)) { res.writeHead(404); res.end(); return; }
   res.writeHead(200, { 'content-type': TYPES[path.extname(file)] ?? 'application/octet-stream' }); res.end(readFileSync(file));
 });
@@ -25,7 +27,7 @@ const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=sw
 const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
 page.on('console', (m) => { if (m.type() === 'error') console.log('console error:', m.text()); });
 page.on('pageerror', (e) => console.log('page error:', e.message));
-await page.goto(`http://127.0.0.1:${port}/?shellflips=${shellflips}`);
+await page.goto(`http://127.0.0.1:${port}/?shellflips=${shellflips}${extra ? '&' + extra : ''}`);
 await page.waitForFunction(() => window.FILM_READY === true, null, { timeout: 120000 });
 console.log('FILM', JSON.stringify(await page.evaluate(() => window.FILM)));
 const a = +from.split(',')[0], b = +to, st = +step, t0 = Date.now();

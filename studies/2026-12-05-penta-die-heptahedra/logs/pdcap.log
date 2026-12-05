@@ -1,0 +1,45 @@
+CONTROL dodecahedron: 3300 pieces built (copies of shells 0-4, flips of shells 0-3)
+CONTROL dodecahedron: 900 shell-4 copies, 100860 near pairs to test
+PROGRESS 0.00 CONTROL dodecahedron overlaps
+PROGRESS 0.33 CONTROL dodecahedron overlaps
+CONTROL dodecahedron: shell-4 copies overlapping pairs 0, worst depth 0.000e+00
+CONTROL dodecahedron E0: L (lowest uncovered level) 4.050, U (highest corner level) 6.000; 20000 points, model agreement 1.0000, in two or more 0
+CONTROL dodecahedron E0: coverage by level band (start:fraction) 3.00:1.000 3.25:1.000 3.50:1.000 3.75:1.000 4.00:0.980 4.25:0.883 4.50:0.733 4.75:0.486 5.00:0.291 5.25:0.144 5.50:0.051 5.75:0.007 6.00:0.000
+CONTROL dodecahedron E0: rays 3000: first exit level percentiles 0/5/25/50/75/95/100 = 4.02 4.27 4.61 4.92 5.20 5.62 5.98; outermost covered level max 5.97; rays that re-enter the solid after leaving it (spike or overhang beside the ray) 0.000
+PROGRESS 0.73 CONTROL dodecahedron endings
+CONTROL dodecahedron Ea: L (lowest uncovered level) 5.072, U (highest corner level) 6.000; 20000 points, model agreement 1.0000, in two or more 0
+CONTROL dodecahedron Ea: coverage by level band (start:fraction) 3.00:1.000 3.25:1.000 3.50:1.000 3.75:1.000 4.00:1.000 4.25:1.000 4.50:1.000 4.75:1.000 5.00:0.987 5.25:0.889 5.50:0.043 5.75:0.004 6.00:0.000
+CONTROL dodecahedron Ea: rays 3000: first exit level percentiles 0/5/25/50/75/95/100 = 5.02 5.26 5.51 5.51 5.51 5.61 5.97; outermost covered level max 5.96; rays that re-enter the solid after leaving it (spike or overhang beside the ray) 0.000
+PROGRESS 0.87 CONTROL dodecahedron endings
+CONTROL dodecahedron Eb: L (lowest uncovered level) 4.059, U (highest corner level) 5.000; 20000 points, model agreement 1.0000, in two or more 0
+CONTROL dodecahedron Eb: coverage by level band (start:fraction) 3.00:1.000 3.25:1.000 3.50:1.000 3.75:1.000 4.00:0.984 4.25:0.891 4.50:0.041 4.75:0.005 5.00:0.000
+CONTROL dodecahedron Eb: rays 3000: first exit level percentiles 0/5/25/50/75/95/100 = 4.02 4.25 4.51 4.51 4.51 4.56 4.99; outermost covered level max 4.98; rays that re-enter the solid after leaving it (spike or overhang beside the ray) 0.000
+PROGRESS 1.00 CONTROL dodecahedron endings
+Penta-die: 19800 pieces built (copies of shells 0-4, flips of shells 0-3)
+Penta-die: 5400 shell-4 copies, 3803580 near pairs to test
+PROGRESS 0.00 Penta-die overlaps
+PROGRESS 0.06 Penta-die overlaps
+PROGRESS 0.11 Penta-die overlaps
+PROGRESS 0.17 Penta-die overlaps
+PROGRESS 0.22 Penta-die overlaps
+PROGRESS 0.28 Penta-die overlaps
+PROGRESS 0.33 Penta-die overlaps
+PROGRESS 0.39 Penta-die overlaps
+PROGRESS 0.44 Penta-die overlaps
+PROGRESS 0.50 Penta-die overlaps
+PROGRESS 0.56 Penta-die overlaps
+Penta-die: shell-4 copies overlapping pairs 0, worst depth 0.000e+00
+Penta-die E0: L (lowest uncovered level) 4.085, U (highest corner level) 6.000; 20000 points, model agreement 1.0000, in two or more 0
+Penta-die E0: coverage by level band (start:fraction) 3.00:1.000 3.25:1.000 3.50:1.000 3.75:1.000 4.00:0.983 4.25:0.889 4.50:0.717 4.75:0.504 5.00:0.285 5.25:0.131 5.50:0.046 5.75:0.007 6.00:0.000
+Penta-die E0: rays 3000: first exit level percentiles 0/5/25/50/75/95/100 = 4.02 4.26 4.60 4.89 5.18 5.63 5.99; outermost covered level max 5.98; rays that re-enter the solid after leaving it (spike or overhang beside the ray) 0.000
+PROGRESS 0.73 Penta-die endings
+Penta-die Ea: L (lowest uncovered level) 5.118, U (highest corner level) 6.000; 20000 points, model agreement 1.0000, in two or more 0
+Penta-die Ea: coverage by level band (start:fraction) 3.00:1.000 3.25:1.000 3.50:1.000 3.75:1.000 4.00:1.000 4.25:1.000 4.50:1.000 4.75:1.000 5.00:0.985 5.25:0.905 5.50:0.050 5.75:0.005 6.00:0.000
+Penta-die Ea: rays 3000: first exit level percentiles 0/5/25/50/75/95/100 = 5.03 5.26 5.51 5.51 5.51 5.61 5.95; outermost covered level max 5.94; rays that re-enter the solid after leaving it (spike or overhang beside the ray) 0.000
+PROGRESS 0.87 Penta-die endings
+Penta-die Eb: L (lowest uncovered level) 4.079, U (highest corner level) 5.000; 20000 points, model agreement 1.0000, in two or more 0
+Penta-die Eb: coverage by level band (start:fraction) 3.00:1.000 3.25:1.000 3.50:1.000 3.75:1.000 4.00:0.985 4.25:0.901 4.50:0.042 4.75:0.006 5.00:0.000
+Penta-die Eb: rays 3000: first exit level percentiles 0/5/25/50/75/95/100 = 4.02 4.25 4.51 4.51 4.51 4.58 4.97; outermost covered level max 4.96; rays that re-enter the solid after leaving it (spike or overhang beside the ray) 0.000
+PROGRESS 1.00 Penta-die endings
+FINAL ok
+[exit 0]

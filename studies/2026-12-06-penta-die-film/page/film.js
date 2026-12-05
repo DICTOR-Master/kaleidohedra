@@ -1,13 +1,20 @@
 // The Penta-die film (DICTO 6 Dec 2026): the Penta-die's #126 heptahedra building up and growing in shells, rendered frame by frame
 // (no clock: window.renderFrame(f) draws frame f and returns it as a PNG data URL). With Claude (Anthropic).
+// v2 (DICTO: "why wasn't it translucent like the beautiful pictures I sent"; "it's a video, it should show the most beautiful glow"):
+// the pieces are luminous glass (additive, see-through, light edges, bloom), and a closing passage adds the shell-4 copies, which
+// close the skin as far as whole pieces can (studies/2026-12-05-penta-die-heptahedra, penta_cap.py).
 // Pieces (data.json, from the app's study recipes): the body (360, recipe order), its flips (360), shells 1-3 (each body piece moved by
 // a sum of n of its three shell vectors; 1080, 2160, 3600) and, when ?shellflips=1, the flips of the shell pieces (each body flip moved
 // the same way). Colours: the app's true-contact face colours. Query: ?shellflips=0|1&w=1920&h=1080.
 import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
 const Q = new URLSearchParams(location.search);
 const W = +(Q.get('w') ?? 1920), H = +(Q.get('h') ?? 1080), SHELL_FLIPS = Q.get('shellflips') === '1';
-export const FPS = 30, T_END = 110;
+export const FPS = 30, T_END = 124;
 
 // ---------- timeline (seconds) ----------
 // Story time s(t): the pieces depend on s only; s = t except the reversal (85-96 s real): back 7 s of story, hold, forward again.
@@ -24,8 +31,9 @@ function story(t) {
 const P = {
   first: [2.0, 5.0], ring: [6.2, 8.3], body: [9.2, 26.0], flips: [31.0, 37.0],
   shells: [[38.5, 51.0], [59.0, 70.0], [74.5, 84.5]],
+  cap: [86.5, 97.0], // story seconds = real 97.5-108: the shell-4 copies close the skin
 };
-const TURNS = [[26.5, 31], [51.5, 59], [70.5, 74.5], [96, T_END]]; // faster orbit (real seconds)
+const TURNS = [[26.5, 31], [51.5, 59], [70.5, 74.5], [108, T_END]]; // faster orbit (real seconds)
 
 // ---------- helpers ----------
 function rng(seed) { return () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
@@ -36,47 +44,91 @@ const lerp = (a, b, u) => a + (b - a) * u;
 
 // ---------- scene ----------
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
-renderer.setPixelRatio(1); renderer.setSize(W, H); renderer.setClearColor(0x000000, 1); renderer.autoClear = false;
+renderer.setPixelRatio(1); renderer.setSize(W, H); renderer.setClearColor(0x000000, 1);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
 document.body.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(35, W / H, 0.05, 1000);
 scene.add(camera);
-scene.add(new THREE.HemisphereLight(0xffffff, 0x303038, 1.25));
-const key = new THREE.DirectionalLight(0xffffff, 2.3); key.position.set(-4, 5, 6); camera.add(key); key.target.position.set(0, 0, -10); camera.add(key.target);
-const fill = new THREE.DirectionalLight(0xf2f4ff, 0.7); fill.position.set(5, -2, 3); camera.add(fill); fill.target.position.set(0, 0, -10); camera.add(fill.target);
 const group = new THREE.Group(); scene.add(group);
 
-// solid faces with crisp thin dark edges, drawn in the face shader (each face a fan from its centre; edgeD = 0 on the face's own
-// edges, 1 at its centre; the line is ~1.5 px wide on screen at any distance)
+// All pieces are drawn as ONE instanced mesh, sorted far to near every frame, so the see-through layers blend in depth order. Each of
+// the six kinds has 30 fan triangles (3 triangles, 3 pentagons, 1 hexagon), so one 90-vertex template serves all: a vertex fetches its
+// position and colour from the kind's row of a small float texture (KIND_TEX), the kind index being a per-instance attribute.
+// luminous glass (as the app draws a recipe's built pieces, see-through at opacity 0.4 with no depth writes, but glowing):
+// each face is drawn in its true-contact colour as light (unlit, HDR, brighter where seen edge-on, like light caught in glass) at
+// opacity 0.4 over what lies behind, so the inner structure shows through as a radiant star; a thin light edge line in the face
+// shader (each face a fan from its centre; edgeD = 0 on the face's own edges, 1 at its centre; about 1.5 px at any distance) instead
+// of dark outlines; bloom (below) spreads a soft glow round the bright faces and edges.
+const KIND_TEX = { value: null };
+const VERT = `uniform sampler2D kindTex; attribute float vid; attribute float edgeD; attribute float kindI; varying vec3 vC; varying float vE; varying vec3 vW;
+  void main() {
+    int k = int(kindI + 0.5), v = int(vid + 0.5);
+    vec3 p = texelFetch(kindTex, ivec2(v, 2 * k), 0).xyz; vC = texelFetch(kindTex, ivec2(v, 2 * k + 1), 0).rgb; vE = edgeD;
+    vec4 wp = modelMatrix * instanceMatrix * vec4(p, 1.0); vW = wp.xyz;
+    gl_Position = projectionMatrix * viewMatrix * wp;
+  }`;
+const GLOW = { alpha: { value: 0.4 }, emis: { value: 0.8 }, rim: { value: 0.8 }, edge: { value: 1.3 }, edgeA: { value: 0.55 }, sat: { value: 1.9 }, tint: { value: 0.3 }, edgeK: { value: 1 } };
 function material() {
-  const m = new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: 0.62, metalness: 0.04 });
-  m.onBeforeCompile = (sh) => {
-    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nattribute float edgeD;\nvarying float vEdgeD;')
-      .replace('#include <begin_vertex>', '#include <begin_vertex>\nvEdgeD = edgeD;');
-    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vEdgeD;')
-      .replace('#include <color_fragment>', '#include <color_fragment>\n{ float px = vEdgeD / max(fwidth(vEdgeD), 1e-6); float line = 1.0 - smoothstep(0.75, 1.75, px); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.03, 0.03, 0.035), 0.92 * line); }');
-  };
-  return m;
-}
-function geometryOf(shape) {
-  const pos = [], col = [], ed = [], c = new THREE.Color();
-  shape.faces.forEach((f, fi) => {
-    const V = f.map((i) => shape.vertices[i]), m = V.reduce((s, v) => s.map((x, k) => x + v[k] / V.length), [0, 0, 0]);
-    c.setHex(shape.colours[fi]);
-    for (let i = 0; i < V.length; i++) {
-      for (const [p, e] of [[m, 1], [V[i], 0], [V[(i + 1) % V.length], 0]]) { pos.push(...p); col.push(c.r, c.g, c.b); ed.push(e); }
-    }
+  return new THREE.ShaderMaterial({
+    uniforms: { uAlpha: GLOW.alpha, uEmis: GLOW.emis, uRim: GLOW.rim, uEdge: GLOW.edge, uEdgeA: GLOW.edgeA, uSat: GLOW.sat, uTint: GLOW.tint, uEdgeK: GLOW.edgeK, kindTex: KIND_TEX },
+    transparent: true, depthWrite: false, depthTest: false, side: THREE.DoubleSide,
+    vertexShader: VERT,
+    fragmentShader: `uniform float uAlpha; uniform float uEmis; uniform float uRim; uniform float uEdge; uniform float uEdgeA; uniform float uSat; uniform float uTint; uniform float uEdgeK;
+      varying vec3 vC; varying float vE; varying vec3 vW;
+      void main() {
+        vec3 n = normalize(cross(dFdx(vW), dFdy(vW)));
+        float fr = pow(1.0 - abs(dot(n, normalize(cameraPosition - vW))), 2.0);
+        float px = vE / max(fwidth(vE), 1e-6); float line = 1.0 - smoothstep(0.6, 1.7, px);
+        float l = dot(vC, vec3(0.2126, 0.7152, 0.0722)); vec3 c = max(mix(vec3(l), vC, uSat), 0.0);   // saturated
+        vec3 face = c * uEmis * (0.7 + uRim * fr), edge = mix(c, vec3(1.0), uTint) * uEdge;
+        line *= uEdgeK;
+        gl_FragColor = vec4(mix(face, edge, line), mix(uAlpha, uEdgeA, line));
+      }`,
   });
-  const g = new THREE.BufferGeometry();
-  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
-  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
-  g.setAttribute('edgeD', new THREE.Float32BufferAttribute(ed, 1));
-  g.computeVertexNormals();
+}
+// the light: the same pieces once more, added as light (additive): faint faces and brighter edges. Where many layers lie behind one
+// another their light adds up, so the dense inside shines as a radiant star; the strength goes as 1 / (pieces built), so the lone
+// piece and the full ball shine alike without burning out (as 1 / built^0.7: outer shells spread their light over more screen).
+const LIGHT = { face: { value: 0 }, edge: { value: 0 } };
+function lightMaterial() {
+  return new THREE.ShaderMaterial({
+    uniforms: { uFace: LIGHT.face, uEdge: LIGHT.edge, uSat: GLOW.sat, uEdgeK: GLOW.edgeK, kindTex: KIND_TEX },
+    transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, depthTest: false, side: THREE.DoubleSide,
+    vertexShader: VERT,
+    fragmentShader: `uniform float uFace; uniform float uEdge; uniform float uSat; uniform float uEdgeK; varying vec3 vC; varying float vE; varying vec3 vW;
+      void main() {
+        float px = vE / max(fwidth(vE), 1e-6); float line = 1.0 - smoothstep(0.6, 1.7, px);
+        float l = dot(vC, vec3(0.2126, 0.7152, 0.0722)); vec3 c = max(mix(vec3(l), vC, uSat), 0.0);
+        gl_FragColor = vec4(c * (uFace + uEdge * line * max(uEdgeK, 0.5)), 1.0);
+      }`,
+  });
+}
+// the kinds' fan triangles into KIND_TEX (row 2k: positions, row 2k+1: linear colours) and the shared 90-vertex template
+function buildKinds(KINDS) {
+  const NV = 90, buf = new Float32Array(NV * 2 * KINDS.length * 4), c = new THREE.Color();
+  KINDS.forEach((k, ki) => {
+    const shape = data.shapes[k]; let v = 0;
+    shape.faces.forEach((f, fi) => {
+      const V = f.map((i) => shape.vertices[i]), m = V.reduce((s, w) => s.map((x, j) => x + w[j] / V.length), [0, 0, 0]);
+      c.setHex(shape.colours[fi]);
+      for (let i = 0; i < V.length; i++) for (const p of [m, V[i], V[(i + 1) % V.length]]) {
+        buf.set([...p, 1], ((2 * ki) * NV + v) * 4); buf.set([c.r, c.g, c.b, 1], ((2 * ki + 1) * NV + v) * 4); v++;
+      }
+    });
+    if (v !== NV) throw new Error(`kind ${k}: ${v} fan vertices, expected ${NV}`);
+  });
+  const tex = new THREE.DataTexture(buf, NV, 2 * KINDS.length, THREE.RGBAFormat, THREE.FloatType);
+  tex.minFilter = tex.magFilter = THREE.NearestFilter; tex.needsUpdate = true; KIND_TEX.value = tex;
+  const g = new THREE.InstancedBufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(NV * 3), 3)); // unused (positions from the texture)
+  g.setAttribute('vid', new THREE.Float32BufferAttribute(Float32Array.from({ length: NV }, (_, i) => i), 1));
+  g.setAttribute('edgeD', new THREE.Float32BufferAttribute(Float32Array.from({ length: NV }, (_, i) => (i % 3 === 0 ? 1 : 0)), 1));
   return g;
 }
 
 // ---------- star flecks: soft points and small five-pointed stars in many soft colours, slowly drifting and twinkling ----------
-const starScene = new THREE.Scene(), starCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+const starScene = { userData: {} };
 {
   const R = rng(20261206), N = 520, pos = [], col = [], size = [], ph = [], kind = [], c = new THREE.Color();
   for (let i = 0; i < N; i++) {
@@ -114,10 +166,10 @@ const starScene = new THREE.Scene(), starCam = new THREE.OrthographicCamera(-1, 
           a = smoothstep(rr + 0.08, rr - 0.08, r) * 0.9 + 0.25 * exp(-r * r * 6.0);
         }
         if (a < 0.003) discard;
-        gl_FragColor = vec4(vC * a * vA, 1.0);
+        gl_FragColor = vec4(pow(vC * a * vA, vec3(2.2)), 1.0);   // linear (the output pass turns it back to sRGB)
       }`,
   });
-  starScene.add(new THREE.Points(g, m));
+  const pts = new THREE.Points(g, m); pts.frustumCulled = false; pts.renderOrder = -1; scene.add(pts);
   starScene.userData.mat = m;
 }
 
@@ -157,6 +209,20 @@ P.shells.forEach(([T0, T1], si) => {
     if (SHELL_FLIPS) { const f = flips[e.bi], fp = f.p.map((x, k) => x + e.d[k]); add(f.k, fp, f.q, t1 + 0.35, 0.7, { from: v3(e.p), spin: 0.2, s0: 0.15 }); }
   });
 });
+// the closing passage (DICTO: "why didn't it cap completely on the last cycle"): the shell-4 copies only, no flips. They fill the
+// windows between the shell-3 flips: the skin is then closed up to level 5 (the die scaled by 10/3) and nearly closed to level 5.5,
+// with only the tips of the shell-3 flips standing out to level 6. No ending with whole pieces closes flat (penta_cap.py, README).
+{
+  const [T0, T1] = P.cap, list = [];
+  body.forEach((b, bi) => multisets(4).forEach((m) => {
+    const d = [0, 1, 2].map((k) => m[0] * b.a[0][k] + m[1] * b.a[1][k] + m[2] * b.a[2][k]);
+    const p = b.p.map((x, k) => x + d[k]), u = v3(p).normalize();
+    list.push({ bi, p, key: Math.acos(Math.max(-1, Math.min(1, u.dot(u0)))) + 0.08 * R() });
+  }));
+  list.sort((a, b) => a.key - b.key);
+  const dur = 0.6;
+  list.forEach((e, r) => add(body[e.bi].k, e.p, body[e.bi].q, T0 + dur + (T1 - T0 - dur) * Math.pow(r / (list.length - 1), 0.9), dur, { off: 1.5, spin: 0.5 }));
+}
 // the reach of each passage: the farthest corner of any piece placed by its end
 const reachOf = (it) => Math.max(...data.shapes[it.kind].vertices.map((v) => v3(v).applyQuaternion(it.q).add(it.p).length()));
 items.forEach((it) => { it.reach = reachOf(it); });
@@ -164,8 +230,11 @@ const reach = (tEnd) => Math.max(...items.filter((it) => it.t1 <= tEnd + 1e-9).m
 const rBody = reach(P.body[1]), rFlip = reach(P.flips[1]);
 P.shells.forEach(([, T1]) => shellRadius.push(reach(T1 + 0.5)));
 
-const meshes = {}, byKind = {};
-for (const k of KINDS) { byKind[k] = items.filter((it) => it.kind === k); const m = new THREE.InstancedMesh(geometryOf(data.shapes[k]), material(), byKind[k].length); m.frustumCulled = false; meshes[k] = m; group.add(m); }
+const tmpl = buildKinds(KINDS), kindAttr = new THREE.InstancedBufferAttribute(new Float32Array(items.length), 1);
+kindAttr.setUsage(THREE.DynamicDrawUsage); tmpl.setAttribute('kindI', kindAttr);
+items.forEach((it) => { it.ki = KINDS.indexOf(it.kind); });
+const glass = new THREE.InstancedMesh(tmpl, material(), items.length); glass.frustumCulled = false; group.add(glass);
+const light = new THREE.InstancedMesh(tmpl, lightMaterial(), items.length); light.instanceMatrix = glass.instanceMatrix; light.frustumCulled = false; light.renderOrder = 1; group.add(light);
 group.quaternion.setFromUnitVectors(u0, new THREE.Vector3(0, 0, 1)); // the first piece faces the camera's start
 group.updateMatrixWorld();
 
@@ -173,7 +242,7 @@ group.updateMatrixWorld();
 const tanHalf = Math.tan(THREE.MathUtils.degToRad(17.5));
 const fit = (r) => r / (0.9 * tanHalf);
 const DIST = [[0, 3.0], [5, 3.4], [9, 5.2], [12, fit(rBody)], [26, fit(rBody)], [30.5, fit(rFlip)],
-  [37, fit(rFlip)], [42, fit(shellRadius[0])], [59, fit(shellRadius[0]) * 1.02], [63, fit(shellRadius[1])], [74.5, fit(shellRadius[1])], [78, fit(shellRadius[2])], [T_END, fit(shellRadius[2]) * 1.12]];
+  [37, fit(rFlip)], [42, fit(shellRadius[0])], [59, fit(shellRadius[0]) * 1.02], [63, fit(shellRadius[1])], [74.5, fit(shellRadius[1])], [78, fit(shellRadius[2])], [96, fit(shellRadius[2]) * 1.06], [108, fit(shellRadius[2]) * 1.06], [T_END, fit(shellRadius[2]) * 1.14]];
 const distLin = (t) => { for (let i = 1; i < DIST.length; i++) if (t <= DIST[i][0]) return lerp(DIST[i - 1][1], DIST[i][1], (t - DIST[i - 1][0]) / (DIST[i][0] - DIST[i - 1][0])); return DIST.at(-1)[1]; };
 const dist = (t) => { let s = 0; for (let k = -20; k <= 20; k++) s += distLin(Math.max(0, t + k * 0.12)); return s / 41; };
 const omega = (t) => 0.09 + 0.17 * Math.max(...TURNS.map(([a, b]) => smooth(a - 1.5, a + 1.5, t) * (1 - smooth(b - 1.5, b + 1.5, t))));
@@ -188,27 +257,44 @@ function placeCamera(f) {
 }
 
 // ---------- one frame ----------
-const M = new THREE.Matrix4(), S = new THREE.Vector3(), Pv = new THREE.Vector3(), Qv = new THREE.Quaternion(), ZERO = new THREE.Matrix4().makeScale(0, 0, 0);
+const M = new THREE.Matrix4(), S = new THREE.Vector3(), Qv = new THREE.Quaternion();
+items.forEach((it) => { it.cur = new THREE.Vector3(); it.u = 0; it.e = 0; });
+let built = 0;
 function update(s) {
-  for (const k of KINDS) {
-    const L = byKind[k], mesh = meshes[k];
-    for (let i = 0; i < L.length; i++) {
-      const it = L[i];
-      if (s <= it.t0) { mesh.setMatrixAt(i, ZERO); continue; }
-      const u = clamp01((s - it.t0) / (it.t1 - it.t0)), e = easeOut(u);
-      Pv.lerpVectors(it.from, it.p, e); Qv.slerpQuaternions(it.q0, it.q, e);
-      const sc = it.s0 ? lerp(it.s0, 1, e) : smooth(0, 0.35, u);
-      S.set(sc, sc, sc); M.compose(Pv, Qv, S); mesh.setMatrixAt(i, M);
-    }
-    mesh.instanceMatrix.needsUpdate = true;
+  built = 0;
+  const vis = [];
+  for (const it of items) {
+    if (s <= it.t0) continue;
+    it.u = clamp01((s - it.t0) / (it.t1 - it.t0)); it.e = easeOut(it.u); built += it.u;
+    it.cur.lerpVectors(it.from, it.p, it.e); vis.push(it);
   }
+  // far to near from the camera (in the group's frame), so the see-through layers blend in depth order
+  const cam = group.worldToLocal(camera.position.clone());
+  for (const it of vis) it.d2 = it.cur.distanceToSquared(cam);
+  vis.sort((a, b) => b.d2 - a.d2);
+  vis.forEach((it, i) => {
+    Qv.slerpQuaternions(it.q0, it.q, it.e);
+    const sc = it.s0 ? lerp(it.s0, 1, it.e) : smooth(0, 0.35, it.u);
+    S.set(sc, sc, sc); M.compose(it.cur, Qv, S); glass.setMatrixAt(i, M); kindAttr.array[i] = it.ki;
+  });
+  glass.count = light.count = vis.length;
+  glass.instanceMatrix.needsUpdate = true; kindAttr.needsUpdate = true;
 }
+const composer = new EffectComposer(renderer);
+composer.setPixelRatio(1); composer.setSize(W, H);
+composer.addPass(new RenderPass(scene, camera));
+for (const k of ['alpha', 'emis', 'rim', 'edge', 'edgeA', 'sat', 'tint']) if (Q.get(k)) GLOW[k].value = +Q.get(k); // pilot overrides
+const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), +(Q.get('bloom') ?? 0.65), +(Q.get('radius') ?? 0.5), +(Q.get('thr') ?? 0.5)); if (Q.get('bloom') !== '0') composer.addPass(bloom);
+composer.addPass(new OutputPass());
 window.FILM = { frames: NF, pieces: items.length, shellFlips: SHELL_FLIPS, radii: { rBody, rFlip, shells: shellRadius } };
 window.renderFrame = (f) => {
   const t = f / FPS;
-  update(story(t)); placeCamera(f);
+  placeCamera(f); camera.updateMatrixWorld(); update(story(t));
+  const nb = Math.max(1, built); LIGHT.edge.value = Math.min(0.05, +(Q.get('le') ?? 1.6) / Math.pow(nb, 0.7)); LIGHT.face.value = LIGHT.edge.value * +(Q.get('lf') ?? 0.08);
+  // edge lines thin out as the pieces get small on screen (far camera), so the many edges do not wash the glass to white
+  GLOW.edgeK.value = Math.min(1, Math.max(+(Q.get('ekmin') ?? 0.3), Math.pow(fit(rBody) / dist(t), +(Q.get('ekp') ?? 0.8))));
   starScene.userData.mat.uniforms.time.value = t;
-  renderer.clear(); renderer.render(starScene, starCam); renderer.clearDepth(); renderer.render(scene, camera);
+  composer.render();
   return renderer.domElement.toDataURL('image/png');
 };
 window.FILM_READY = true;

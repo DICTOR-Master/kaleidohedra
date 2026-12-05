@@ -174,3 +174,47 @@ in exactly one piece: no gaps, no overlaps. Control: the regular dodecahedron (4
 completely and the filling continues past the die. Further out needs shell 2 with its flips (not yet tested); a sampling test, not a proof.
 
 Flips through shell 3 (job pdfilmflips, 6 Dec, run for the film; FINAL ok): 7200 copies (body + shells 1-3) and their 7200 flips, 10,966,500 near pairs tested: NO overlapping pairs (dodecahedron control 0). So 14,400 pieces fit together through shell 3. Gap test beyond shell 1 still to do.
+
+## What closes the outer surface with whole pieces (6 Dec; DICTO on the film: "why didn't it cap completely on the last cycle")
+**Model (from #126).** In the cone of each tetrahedron (apex at the die centre, X1 the face point, X2, X3 two corners) put a_j = (2/3) X_j
+and write a point as t1 a1 + t2 a2 + t3 a3 (all t_j >= 0 in its cone). A body piece is the unit cube [0,1]^3 cut to t1 + t2 + t3 <= 3/2
+(its hexagon on that plane), its flip is the rest of the cube, and the shell-n copies (and flips) are the same cut cube moved to
+m + [0,1]^3 with m >= 0, m1 + m2 + m3 = n. Because X1, X2, X3 lie in one face plane, the level s = t1 + t2 + t3 is the same on the die
+scaled by 2s/3, on every face. So a copy of shell n spans the levels n to n + 3/2 and its flip n + 3/2 to n + 3; all hexagons of shell n
+lie on the die scaled by (2n + 3)/3.
+
+**No flat cap with whole pieces (proved, by the model).** Let L be the lowest level of a gap in a set of whole pieces. The pieces tile
+without overlap, so every piece with points just below L is in the set. One of them always reaches level L + 1 or higher: with f the
+fractional part of L, the copy whose cell starts at floor(L) (top floor(L) + 3/2) when 0 < f <= 1/2, the flip of the cell starting at
+floor(L) - 1 (top floor(L) + 2) when f > 1/2, and the flip of the cell starting at L - 2 (top L + 1) when L is whole. So the highest
+corner level U and L always differ by at least 1: no choice of whole pieces closes the surface between two levels closer than one
+shell step.
+
+**The best ending reaches that bound:** shells 0..n each with their flips, then the shell-(n+1) copies without flips. Then L = n + 2,
+U = n + 3. For the film (n = 3): closed solid up to level 5 (the die scaled by 10/3); between levels 5 and 5.5 the shell-4 copies' hexagons
+form a skin with small dents (in the continuum of many cells, the covered fraction at level 5 + v is 1 - v^2/2 for v up to 1/2,
+the dents being cube corners that reach down to level 5 as points); above 5.5 only the tips of the shell-3 flips stand out (covered
+fraction (1 - v)^2/2 at level 5 + v: 12.5% of the area at 5.5, tapering to points at level 6).
+Ending b (shells 0-2 with flips + shell-3 copies) is the same shape one step smaller (L = 4, U = 5). The v1 film end (shells 0-3 with
+flips, E0) has L = 4, U = 6: only half the area covered at level 5, the windows between the flips reaching down to level 4.
+
+**Checked with the real pieces** (scripts/penta_cap.py, job pdcap, FINAL ok, log in `logs/pdcap.log`; random points, double precision):
+- the shell-4 copies (5400) against every near piece of the ending (copies 0-4, flips 0-3; 3,803,580 near pairs, LP depth): 0 overlapping
+  pairs; control dodecahedron 0.
+- 20000 points per ending: in every case the real pieces' hull test agrees with the cell model at 100.00%, and no point lies in two
+  pieces. Coverage by level band (Penta-die; dodecahedron control within 0.02 of it everywhere):
+
+| ending | 4.00 | 4.50 | 5.00 | 5.25 | 5.50 | 5.75 | lowest gap level seen | highest corner |
+|---|---|---|---|---|---|---|---|---|
+| E0: shells 0-3 + flips (v1 film end) | 0.983 | 0.717 | 0.285 | 0.131 | 0.046 | 0.007 | 4.085 | 6 |
+| Ea: E0 + shell-4 copies | 1.000 | 1.000 | 0.985 | 0.905 | 0.050 | 0.005 | 5.118 | 6 |
+| Eb: shells 0-2 + flips + shell-3 copies | 0.985 | 0.042 | 0.000 | | | | 4.079 | 5 |
+
+  (bands 0.25 wide, from the level shown; Eb's 4.00 and 4.50 bands play the parts of Ea's 5.00 and 5.50.)
+- 3000 rays from the centre: Ea, the level where a ray first leaves the solid: 5% below 5.26, median 5.51 (the hexagon skin), 95% below
+  5.61, maximum 5.95; E0: median 4.89, spread 4.02 to 5.99. No ray re-enters the solid after leaving it in any ending (the flips stand
+  radially, no overhangs).
+
+So the film ends with Ea: the shell-4 copies close the windows of shell 3; the skin is complete to level 5 and 90-98% complete to level
+5.5; what stays open are point-deep dents between the shell-4 hexagons and the shell-3 flip tips standing half a level proud. A complete
+closed cap with whole pieces does not exist; closing it flat would need cut pieces.

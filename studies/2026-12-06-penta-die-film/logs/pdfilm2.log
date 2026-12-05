@@ -1,0 +1,35 @@
+PROGRESS 0.0 frames (0 of 3720)
+PROGRESS 0.087 frames (324 of 3720)
+PROGRESS 0.157 frames (583 of 3720)
+PROGRESS 0.224 frames (835 of 3720)
+PROGRESS 0.267 frames (995 of 3720)
+PROGRESS 0.349 frames (1300 of 3720)
+PROGRESS 0.438 frames (1631 of 3720)
+PROGRESS 0.496 frames (1846 of 3720)
+PROGRESS 0.558 frames (2077 of 3720)
+PROGRESS 0.61 frames (2268 of 3720)
+PROGRESS 0.652 frames (2425 of 3720)
+PROGRESS 0.674 frames (2507 of 3720)
+PROGRESS 0.69 frames (2568 of 3720)
+PROGRESS 0.708 frames (2633 of 3720)
+PROGRESS 0.724 frames (2695 of 3720)
+PROGRESS 0.742 frames (2760 of 3720)
+PROGRESS 0.763 frames (2837 of 3720)
+PROGRESS 0.788 frames (2930 of 3720)
+PROGRESS 0.815 frames (3033 of 3720)
+PROGRESS 0.842 frames (3134 of 3720)
+PROGRESS 0.866 frames (3223 of 3720)
+PROGRESS 0.887 frames (3300 of 3720)
+PROGRESS 0.91 frames (3386 of 3720)
+PROGRESS 0.939 frames (3492 of 3720)
+PROGRESS 0.963 frames (3583 of 3720)
+PROGRESS 0.974 frames (3623 of 3720)
+PROGRESS 0.985 frames (3666 of 3720)
+PROGRESS 1.0 frames (3720 of 3720)
+      8 FILM {"frames":3720,"pieces":19800,"shellFlips":true,"radii":{"rBody":3.192697465474493,"rFlip":6.251915713892527,"shells":[8.383768698001946,10.526527668321384,12.674662583462858]}}
+frames rendered: 3720
+ffprobe (width,height,frames): 1920,1080,3720
+-rw-rw-r-- 1 dicto dicto   1349290 Dec  6 07:57 <work>/penta-die-shells-film-v2-sheet.png
+-rw-rw-r-- 1 dicto dicto 172753031 Dec  6 07:57 <work>/penta-die-shells-film-v2.mp4
+FINAL ok
+[exit 0]

@@ -23,6 +23,47 @@ through shell 3 and all 7200 flips; every flip tested against every nearby piece
 (10,966,500 pairs): **0 overlapping pairs** (worst depth 0). Control: the regular dodecahedron's 60 to shell 3 with flips, 0 pairs.
 (Earlier: copies through shell 3 clean, pdshell3; body flips clean, pdflips.) So the film shows each shell with its flips.
 
+## Version 2 (6 Dec): glowing glass, and the skin closed as far as whole pieces allow
+DICTO: "video is mainly good, but why wasn't it translucent like the beautiful pictures I sent, and why didn't it cap completely on the
+last cycle"; then "BUT IT'S A VIDEO, IT SHOULD SHOW THE MOST BEAUTIFUL GLOW, not look like coloured pencils".
+
+**Translucent, then glowing.** His pictures were taken in the app's recipe mode: while a recipe guides the build, the app draws the built
+pieces see-through (world-poly.js: opacity capped at 0.4, transparent, no depth writes, both sides, one merged mesh in build order with no
+sorting; lit by an ambient light 0.5 and a camera-borne light 1.2; edges dark lines 0x0b1220). v2 starts from that (opacity 0.4, no depth
+writes, both sides) and makes it glow:
+- each face is drawn as light in its true-contact colour (unlit, saturation raised 1.9x, brighter where seen edge-on, like light caught
+  in glass) at opacity 0.4 over what lies behind, so the inner structure shows through;
+- all 19800 pieces are one instanced mesh sorted far to near every frame, so the layers blend in depth order (the app's unsorted order
+  showed as large single-colour wedges in pilots); the six kinds share one 90-vertex template (each has 30 fan triangles), positions and
+  colours fetched from a small float texture;
+- edges are thin light lines (the face colour lightened), fading as the pieces get small on screen, instead of dark outlines;
+- a second, additive pass of the same pieces adds faint light per face and per edge, scaled as 1 / (pieces built)^0.7: where many layers
+  lie behind one another the light builds up, so the inside shines as a radiant star at every stage without burning out to white;
+- bloom (three.js UnrealBloomPass, strength 0.65, radius 0.5, threshold 0.5) in a half-float target, then ACES tone mapping and sRGB.
+Pilots: six rounds of nine stills looked at next to his two screenshots (fully additive glass washed the ball to white and lost the
+colours; then alpha glass without the light pass looked flat; then the unsorted wedges; then saturation). Continuous pilot 3 s: no flicker
+from the per-frame sort (frame-to-frame mean difference 2.7 grey levels, steady).
+
+**The cap.** A single shell cannot close (its flips stand out as spikes with windows between them); what closes it with whole pieces was
+worked out and checked in studies/2026-12-05-penta-die-heptahedra (penta_cap.py, job pdcap, FINAL ok): no set of whole pieces closes the
+surface flat (the outer surface always spans at least one shell step); the best, reaching that bound, is to add the next shell's copies
+without their flips. So v2 adds a closing passage: the 5400 shell-4 copies arrive in a wave from the first piece (0 overlaps with
+everything, LP-checked) and close the windows of shell 3. After it the solid is closed to the die scaled by 10/3, a hexagon skin is
+90-98% complete half a step further out, and only the tips of the shell-3 flips stand half a step proud (the v1 end had only half the area
+covered at that level, with windows reaching a full step deeper).
+
+**Passages (v2, 124 s, 3720 frames):** as v1 to 96 s, then
+
+| time | passage |
+|---|---|
+| 96-97.5 | hold |
+| 97.5-108 | the last pieces close the skin: shell-4 copies (5400, no flips), a wave across the sphere |
+| 108-124 | the full structure (19800 pieces) turning; fade out 121-124 |
+
+Output: `penta-die-shells-film-v2.mp4` and `penta-die-shells-film-v2-sheet.png` in the reading folder (v1 kept). Job pdfilm2 (8 workers;
+`scripts/run_film.sh` now takes the three.js r185 package folder, whose `build/` and `examples/jsm/` the frame server serves as `vendor/`
+and `addons/`). The description below is of v1, kept for the record of its look; the timeline and geometry hold for v2 up to 96 s.
+
 ## Passages (seconds of film)
 
 | time | passage |
