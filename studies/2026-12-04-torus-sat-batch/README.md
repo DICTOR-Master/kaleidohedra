@@ -205,3 +205,22 @@ RENDER-trd-Z-clusters.png, neighbours in two tones). Open: do (a), (c), (d) fill
 - The octahedron (a) of 8 triangles is in none of his held tables: his only all-triangle octahedron 8-V (1981, p. 329) is centrally
   symmetric in every member, and (a) is not. (a) remains the candidate new space-filler of this study, subject to the remaining
   sources (Schmitt 2016 dissertation, Danzer-Grunbaum-Shephard 1983) not yet read.
+
+## Focused search: is the octahedron (a) known? (5 Dec, DICTO "do the focused octahedra search")
+(a) = two TRD trapezoid pyramids base to base; 8 triangles, 6 corners all of degree 4 (the octahedron's combinatorial type); mirror-
+symmetric, NOT centrally symmetric; tiles space, 6 copies per period (verified). Not found in any source checked:
+- Goldberg, On the space-filling octahedra (1981), types 8-I to 8-XXXVI (library, read by the step 2a agent and re-searched here): his only
+  all-triangle octahedron is 8-V, centrally symmetric in every member. 8-XXXVII and 8-XXXVIII are cited in his later papers but appear in no
+  held paper (gap noted in study 2026-12-05-residual-goldberg); 8-XXXIX (F235, a different combinatorial type) is announced in the 1982
+  decahedra paper.
+- Goldberg 1980 (Some overlooked convex polyhedral space-fillers), 1982 enneahedra and decahedra: no all-triangle octahedron found in a
+  text search; Grunbaum-Shephard 1980; Schmitt 2016 dissertation (no octahedra or pyramids at all).
+- Web (5 Dec, standard search; snippets/pages seen): Wikipedia Octahedron, Space-filling polyhedron, Stereohedron; MathWorld Space-Filling
+  Polyhedron (no octahedron of this kind), HandWiki Octahedron; queries: "space-filling octahedron eight triangular faces not centrally
+  symmetric bipyramid tiles space"; "MathWorld Space-Filling Octahedron"; "quadrilateral bipyramid trapezoid base space-filler monohedral
+  tiling octahedron Goldberg 8-V".
+Context, to state at write-up: joining each Voronoi face to the two sites it separates (atom-face-atom bipyramids) partitions space for
+any lattice; for hcp this gives two kinds of bipyramid, over the TRD's rhombi and over its trapezoids, so the trapezoid bipyramid alone
+filling space is the new point, not the bipyramid itself. This standard construction must be credited (source to be found before any paper).
+Status: candidate new space-filler, "not found in the sources checked"; open leads: Goldberg's 8-XXXVII/8-XXXVIII; a source for the
+Voronoi-Delaunay bipyramid construction.
