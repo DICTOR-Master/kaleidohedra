@@ -8,7 +8,7 @@ PJ, OUT, LOGO, RC = sys.argv[1:5]
 src = open(RC).read(); src = src[:src.index('fcc = ')]
 sys.argv = [sys.argv[0], OUT, LOGO]; exec(src)
 from PIL import Image, ImageDraw, ImageFont
-d = json.load(open(PJ)); keys = [k for k in d if k.startswith('5-') and isinstance(d[k], dict)]
+d = json.load(open(PJ)); PREFIX = os.environ.get('PREFIX', '5-'); keys = [k for k in d if k.startswith(PREFIX) and isinstance(d[k], dict) and 'certificate_data' in d[k]]
 panels = []
 TONE = np.array([201, 180, 138]) / 255
 for k in keys:
@@ -29,11 +29,11 @@ for k in keys:
         if best is None or key > best[0]: best = (key, dvec)
     Rv = view(best[1]); proj = (P - c) @ Rv.T; lim = np.abs(proj[:, :2]).max() * 1.18
     im = render([(P, TONE)], Rv, lim, c)
-    panels.append((im, k, e['goldberg_name']))
+    panels.append((im, k, e.get('goldberg_name') or e.get('caption') or e.get('name') or ''))
 cols = 5; rows = (len(panels) + cols - 1) // cols; s = W1 // 3
 cv = Image.new('RGB', (cols * s + 40, rows * (s + 62) + 70), 'white'); dr = ImageDraw.Draw(cv)
 fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 20); fr = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 14)
-dr.text((20, 10), "Goldberg's 19 space-filling pentahedra (1972, 1974), rebuilt exactly from his constructions", fill=(30, 30, 30), font=fb)
+dr.text((20, 10), os.environ.get('TITLE', "Goldberg's 19 space-filling pentahedra (1972, 1974), rebuilt exactly from his constructions"), fill=(30, 30, 30), font=fb)
 for i, (im, k, name) in enumerate(panels):
     r, c = divmod(i, cols); x = 20 + c * s; y = 45 + r * (s + 62)
     cv.paste(im.resize((s, s), Image.LANCZOS), (x, y)); dr.text((x + 6, y + s + 2), k, fill=(30, 30, 30), font=fb)
@@ -43,4 +43,4 @@ for i, (im, k, name) in enumerate(panels):
         lines[-1] += (' ' if lines[-1] else '') + w
     for li, t in enumerate(lines[:2]): dr.text((x + 6, y + s + 24 + 15 * li), t, fill=(80, 80, 80), font=fr)
 lg = Image.open(LOGO).convert('RGBA'); lg.thumbnail((60, 60)); cv.paste(lg, (cv.width - lg.width - 10, 6), lg)
-cv.save(OUT); print(len(panels), 'pentahedra'); print('FINAL ok' if len(panels) == 19 and os.path.getsize(OUT) > 10000 else 'FINAL FAIL')
+cv.save(OUT); print(len(panels), 'pentahedra'); print('FINAL ok' if len(panels) == int(os.environ.get('EXPECT', 19)) and os.path.getsize(OUT) > 10000 else 'FINAL FAIL')
