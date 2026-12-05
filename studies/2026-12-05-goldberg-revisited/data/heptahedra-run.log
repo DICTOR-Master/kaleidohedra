@@ -1,0 +1,612 @@
+====================================================================================================
+7-I | Pentagonal prism (right or inclined), F23, 15 edges, based on pentagon of Type 1; A + B + C = 2 pi | p. 176
+  construction: prism (lateral vector (dx,dy,h)) on E A B C D with DC parallel to EA (so D + E = pi, i.e. A + B + C = 2 pi)
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (4, 5, 2, 3, 1, 3, 1, 1, 3) : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 36  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 + (0) (x) T4 + (0) (x) T5 + (0) (x) T6 + (0) (x) T7 -> ZERO (both points)
+  certificate: 2 pieces, congruent True (direct), volumes = period True, pairs 40, overlaps none -> ok
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+====================================================================================================
+7-II | Pentagonal prism (right or inclined), F23, 15 edges, Type 2; A + B + D = 2 pi, a = d | p. 176
+  construction: right prism on a pentagon with C + E = pi and EA = CD (sides in rational directions u(m), u(n))
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (5, 1/2, 5, 1/3, 5) : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 196/5  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: (1) (x) T1 + (-2) (x) T2 + (1) (x) T3 ; 1 (x) (1 T1 + -2 T2 + 1 T3) with 1 T1 + -2 T2 + 1 T3 = 1/2 pi: proved -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 56, overlaps none -> ok
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+====================================================================================================
+7-III | Pentagonal prism (right or inclined), F23, 15 edges, Type 3; A = C = D = 2 pi/3, a = b, d = c + e | p. 176
+  construction: right prism; pentagon in the hexagonal frame with C = D = A = 120 deg, CD = BC + DE, EA = AB
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (1, 2) : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 9  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 3 pieces, congruent True (direct), volumes = period True, pairs 54, overlaps none -> ok
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+====================================================================================================
+7-IV | Pentagonal prism (right or inclined), F23, 15 edges, Type 4; A = C = pi/2, a = b, c = d | p. 176
+  construction: right prism; right angles at A and C with EA = AB and BC = CD
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (3, -1, 5, 2) : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 29/2  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 56, overlaps none -> ok
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+====================================================================================================
+7-V | Pentagonal prism (right or inclined), F23, 15 edges, Type 5; A = pi/3, C = 2 pi/3, a = b, c = d | p. 176
+  construction: right prism; A = 60 deg with EA = AB, C = 120 deg with BC = CD (hexagonal frame)
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (0, 3, 3, 1) : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 13/2  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: 0 (all dihedral angles rational multiples of pi) -> ZERO (both points)
+  certificate: 6 pieces, congruent True (direct), volumes = period True, pairs 102, overlaps none -> ok
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+====================================================================================================
+7-I-s | Truncated pentagonal prism, F23, 15 edges, symmetric Type 1, 1/2 of pentagonal prism | p. 176; text p. 181
+  construction: house-shaped (symmetric type 1) prism cut by a plane through its 2-fold axis meeting only the lateral faces (k < h/(2w))
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (2, 3, 2, 2, 1/4) : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 16  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 56, overlaps none -> ok
+   region check: {'region': 'prism', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+   table: fraction                       printed 1/2 of pentagonal prism                       ours 2 pieces fill the prism                                      MATCH
+====================================================================================================
+7-III-s | Truncated pentagonal prism, F23, 15 edges, symmetric Type 3, 1/2 of pentagonal prism | p. 176; text p. 181
+  construction: symmetric type-3 prism, plane through the 2-fold axis meeting only the lateral faces (k < h/6)
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (2, 1/8) : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 4  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 6 pieces, congruent True (direct), volumes = period True, pairs 94, overlaps none -> ok
+   region check: {'region': 'prism', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+   table: fraction                       printed 1/2 of pentagonal prism                       ours 2 pieces fill the prism                                      MATCH
+====================================================================================================
+7-III-s-0 | Truncated pentagonal prism, F24, 14 edges, symmetric Type 3, 1/2, eliminate one edge | p. 176; text p. 181
+  construction: as 7-III-s, the plane through two corners (k = h/6)
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (6, 1) : {'V': 9, 'E': 14, 'F': 7, 'faces': (3, 3, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 4)}  volume 12  Federico (24, {'faces': '232', 'vertices': '18', 'complexity': 1045})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 6 pieces, congruent True (direct), volumes = period True, pairs 201, overlaps none -> ok
+   region check: {'region': 'prism', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 14                                            ours 14                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 9                                             ours 9                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F24 (Federico: 14 edges)                      ours F24 {'faces': '232', 'vertices': '18', 'complexity': 1045}   MATCH
+   table: fraction                       printed 1/2 of pentagonal prism                       ours 2 pieces fill the prism                                      MATCH
+====================================================================================================
+7-IV-s | Truncated pentagonal prism, F23, 15 edges, symmetric Type 4, 1/2 of pentagonal prism | p. 176; text p. 181
+  construction: symmetric type-4 pentagon (mirror through B), prism cut through its 2-fold axis meeting only lateral faces
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (3, 0, 1, 2, 1/8) : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 18  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 -> ZERO (both points)
+  certificate: 8 pieces, congruent True (direct), volumes = period True, pairs 104, overlaps none -> ok
+   region check: {'region': 'prism', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+   table: fraction                       printed 1/2 of pentagonal prism                       ours 2 pieces fill the prism                                      MATCH
+====================================================================================================
+7-X | Ungulated pentagonal prism, F20, 15 edges, 1/2 of pentagonal prism | p. 176 (drawing only)
+  construction: NOT IN THE TEXT. Reconstruction (ours, from the drawing): house prism cut by a plane through its 2-fold axis that meets both pentagons (k > h/(2w))
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (2, 3, 2, 2, 1) : {'V': 10, 'E': 15, 'F': 7, 'faces': (3, 4, 4, 4, 5, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 16  Federico (20, {'faces': '331', 'vertices': '(10)', 'complexity': 1682})
+  Dehn: 0 (all dihedral angles rational multiples of pi) -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 86, overlaps none -> ok
+   region check: {'region': 'prism', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F20 (Federico: 15 edges)                      ours F20 {'faces': '331', 'vertices': '(10)', 'complexity': 1682} MATCH
+   table: fraction                       printed 1/2 of pentagonal prism                       ours 2 pieces fill the prism                                      MATCH
+====================================================================================================
+7-X-0 | Ungulated pentagonal prism, F22, 14 edges, 1/2 of pentagonal prism | p. 176 (drawing only)
+  construction: NOT IN THE TEXT. Reconstruction (ours): symmetric type-3 prism, plane through the 2-fold axis and two corners of the pentagons (k = h/4)
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (4, 1) : {'V': 9, 'E': 14, 'F': 7, 'faces': (3, 3, 3, 4, 5, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 4)}  volume 8  Federico (22, {'faces': '313', 'vertices': '18', 'complexity': 986})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 6 pieces, congruent True (direct), volumes = period True, pairs 171, overlaps none -> ok
+   region check: {'region': 'prism', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 14                                            ours 14                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 9                                             ours 9                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F22 (Federico: 14 edges)                      ours F22 {'faces': '313', 'vertices': '18', 'complexity': 986}    MATCH
+   table: fraction                       printed 1/2 of pentagonal prism                       ours 2 pieces fill the prism                                      MATCH
+====================================================================================================
+7-XI | Truncated hexagonal prism, F11, 15 edges, 1/2 of hexagonal prism | p. 177; text p. 181
+  construction: centrally symmetric hexagonal prism with a 2-fold axis parallel to two base edges; plane through that axis, a top edge and the opposite bottom edge
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (3, 1, 2, 2) : {'V': 10, 'E': 15, 'F': 7, 'faces': (3, 3, 4, 4, 4, 6, 6), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 16  Federico (11, {'faces': '2032', 'vertices': '(10)', 'complexity': 1463})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 2 pieces, congruent True (direct), volumes = period True, pairs 79, overlaps none -> ok
+   region check: {'region': 'prism', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F11 (Federico: 15 edges)                      ours F11 {'faces': '2032', 'vertices': '(10)', 'complexity': 1463} MATCH
+   table: fraction                       printed 1/2 of hexagonal prism                        ours 2 pieces fill the prism                                      MATCH
+====================================================================================================
+7-XII | Ungula of hexagonal prism, F23, 15 edges, 1/2 of hexagonal prism | p. 177 (drawing only)
+  construction: NOT IN THE TEXT. Reconstruction (ours): plane through the 2-fold axis normal to two base edges, meeting both bases (k > h/(2u))
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (3, 1, 2, 2, 2) : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 16  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 2 pieces, congruent True (direct), volumes = period True, pairs 34, overlaps none -> ok
+   region check: {'region': 'prism', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+   table: fraction                       printed 1/2 of hexagonal prism                        ours 2 pieces fill the prism                                      MATCH
+====================================================================================================
+7-XII-0 | Ungula of hexagonal prism, F30, 13 edges, 1/2 of hexagonal prism | p. 177 (drawing only)
+  construction: NOT IN THE TEXT. Reconstruction (ours): as 7-XII, the plane through two corners of each base (k = h/(2u))
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (3, 1, 2, 2) : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 3, 4, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 4, 4)}  volume 16  Federico (30, {'faces': '133', 'vertices': '26', 'complexity': 644})
+  Dehn: 0 (all dihedral angles rational multiples of pi) -> ZERO (both points)
+  certificate: 2 pieces, congruent True (direct), volumes = period True, pairs 70, overlaps none -> ok
+   region check: {'region': 'prism', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 13                                            ours 13                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 8                                             ours 8                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F30 (Federico: 13 edges)                      ours F30 {'faces': '133', 'vertices': '26', 'complexity': 644}    MATCH
+   table: fraction                       printed 1/2 of hexagonal prism                        ours 2 pieces fill the prism                                      MATCH
+====================================================================================================
+7-XIII | Doubly truncated quadrilateral prism, F36, 13 edges, 1/3 of skewed double bee-cell | p. 177; text p. 181
+  construction: regular hexagonal prism with a bee cap (slope s, ridges to alternate corners) on top and one of slope s2 turned by 60 deg below; three half-planes through the axis and the upper ridges
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (3, 1, 2) : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 4, 4, 4, 4, 4), 'degrees': (3, 3, 3, 3, 3, 3, 4, 4)}  volume 3  Federico (36, {'faces': '52', 'vertices': '26', 'complexity': 672})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 6 pieces, congruent True (direct), volumes = period True, pairs 496, overlaps none -> ok
+   region check: {'region': 'skewed double bee-cell', 'pieces': 3, 'goldberg_count': 3, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 13                                            ours 13                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 8                                             ours 8                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F36 (Federico: 13 edges)                      ours F36 {'faces': '52', 'vertices': '26', 'complexity': 672}     MATCH
+   table: fraction                       printed 1/3 of skewed double bee-cell                 ours 3 pieces fill the skewed double bee-cell                     MATCH
+====================================================================================================
+7-XIII-0 | Doubly truncated quadrilateral prism, F44, 11 edges, 1/3 of skewed double bee-cell, 1/2 of space-filling octahedron | p. 177
+  construction: as 7-XIII with the lateral edges at the ridge ends reduced to zero (H = s2)
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (2, 1) : {'V': 6, 'E': 11, 'F': 7, 'faces': (3, 3, 3, 3, 3, 3, 4), 'degrees': (3, 3, 4, 4, 4, 4)}  volume 2  Federico (44, {'faces': '16', 'vertices': '42', 'complexity': 224})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 6 pieces, congruent True (direct), volumes = period True, pairs 822, overlaps none -> ok
+   region check: {'region': 'skewed double bee-cell', 'pieces': 3, 'goldberg_count': 3, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 11                                            ours 11                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 6                                             ours 6                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F44 (Federico: 11 edges)                      ours F44 {'faces': '16', 'vertices': '42', 'complexity': 224}     MATCH
+   table: fraction                       printed 1/3 of skewed double bee-cell                 ours 3 pieces fill the skewed double bee-cell                     MATCH
+====================================================================================================
+7-XIV | Three-fold truncation of triangular prism, F18, 13 edges, 1/4 of double rhombic dodecahedron (augmented diamond-seven) | p. 177; text p. 182
+  construction: triangular prism of length g inserted between the halves of the diamond-seven (cut through its long diagonal)
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (1,) : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 3, 3, 4, 4, 6), 'degrees': (3, 3, 3, 3, 3, 3, 4, 4)}  volume 2  Federico (18, {'faces': '1024', 'vertices': '26', 'complexity': 576})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 347, overlaps none -> ok
+   region check: {'region': 'augmented 12-faced cell (four augmented diamond-sevens; "double rhombic dodecahedron")', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 13                                            ours 13                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 8                                             ours 8                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F18 (Federico: 13 edges)                      ours F18 {'faces': '1024', 'vertices': '26', 'complexity': 576}   MATCH
+   table: fraction                       printed 1/4 of double rhombic dodecahedron            ours 4 pieces fill the augmented 12-faced cell (four augmented diamond-sevens; "double rhombic dodecahedron") MATCH
+====================================================================================================
+7-XIV-0 | Three-fold truncation of triangular prism, F44, 11 edges, 1/4 of double rhombic honeycomb (diamond-seven) | p. 177; 1976 §5
+  construction: Sommerville No. 1 with a No. 4 fused to each face at one long edge
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative () : {'V': 6, 'E': 11, 'F': 7, 'faces': (3, 3, 3, 3, 3, 3, 4), 'degrees': (3, 3, 4, 4, 4, 4)}  volume 1  Federico (44, {'faces': '16', 'vertices': '42', 'complexity': 224})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 356, overlaps none -> ok
+   region check: {'region': '12-faced rhombic cell (four diamond-sevens; "double rhombic honeycomb")', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 11                                            ours 11                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 6                                             ours 6                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F44 (Federico: 11 edges)                      ours F44 {'faces': '16', 'vertices': '42', 'complexity': 224}     MATCH
+   table: fraction                       printed 1/4 of double rhombic honeycomb               ours 4 pieces fill the 12-faced rhombic cell (four diamond-sevens; "double rhombic honeycomb") MATCH
+====================================================================================================
+7-XV | Three-fold truncation of triangular prism, F22, 14 edges, 1/2 of rhombic honeycomb | p. 177 (drawing only)
+  construction: NOT IN THE TEXT. Reconstruction (ours): the nine-faced cell of a two-layer rhombic honeycomb (prism of rhombic section, cap of four rhombi) halved by the mirror plane through the axis
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (3/2, 1) : {'V': 9, 'E': 14, 'F': 7, 'faces': (3, 3, 3, 4, 5, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 4)}  volume 12  Federico (22, {'faces': '313', 'vertices': '18', 'complexity': 986})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 122, overlaps none -> ok
+   region check: {'region': 'rhombic honeycomb cell', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 14                                            ours 14                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 9                                             ours 9                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F22 (Federico: 14 edges)                      ours F22 {'faces': '313', 'vertices': '18', 'complexity': 986}    MATCH
+   table: fraction                       printed 1/2 of rhombic honeycomb                      ours 2 pieces fill the rhombic honeycomb cell                     MATCH
+====================================================================================================
+7-XV-0 | Three-fold truncation of triangular prism, F44, 11 edges, 1/2 of rhombic honeycomb | p. 177 (drawing only)
+  construction: NOT IN THE TEXT. Reconstruction (ours): as 7-XV with prism length 0
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (3/2,) : {'V': 6, 'E': 11, 'F': 7, 'faces': (3, 3, 3, 3, 3, 3, 4), 'degrees': (3, 3, 4, 4, 4, 4)}  volume 6  Federico (44, {'faces': '16', 'vertices': '42', 'complexity': 224})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 266, overlaps none -> ok
+   region check: {'region': 'rhombic honeycomb cell', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 11                                            ours 11                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 6                                             ours 6                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F44 (Federico: 11 edges)                      ours F44 {'faces': '16', 'vertices': '42', 'complexity': 224}     MATCH
+   table: fraction                       printed 1/2 of rhombic honeycomb                      ours 2 pieces fill the rhombic honeycomb cell                     MATCH
+====================================================================================================
+7-XVI | Ungulated symmetric quadrilateral prism, F12, 15 edges, 1/2 of symmetric quadrilateral prism | p. 178; text p. 181
+  construction: parallelepiped u = (p,q,s), v = (p,-q,-s), w = (0,r,t) (2-fold axis x) cut through its centre by the plane z = k y (containing the axis) cutting all six faces
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (2, 1, 1, 1, 3, 2) : {'V': 10, 'E': 15, 'F': 7, 'faces': (3, 3, 3, 5, 5, 5, 6), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 4  Federico (12, {'faces': '1303', 'vertices': '(10)', 'complexity': 1445})
+  Dehn: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 + (0) (x) T4 -> ZERO (both points)
+  certificate: 2 pieces, congruent True (direct), volumes = period True, pairs 79, overlaps none -> ok
+   region check: {'region': 'parallelepiped with a 2-fold axis', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F12 (Federico: 15 edges)                      ours F12 {'faces': '1303', 'vertices': '(10)', 'complexity': 1445} MATCH
+   table: fraction                       printed 1/2 of symmetric quadrilateral prism          ours 2 pieces fill the parallelepiped with a 2-fold axis          MATCH
+====================================================================================================
+7-XVII | Ungulated triangular pyramid, F12, 15 edges, 1/2 of rhombohedron | p. 178
+  construction: rhombohedron (r,s,s), (s,r,s), (s,s,r) cut by its centre plane normal to the 3-fold axis
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (3, 1) : {'V': 10, 'E': 15, 'F': 7, 'faces': (3, 3, 3, 5, 5, 5, 6), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 10  Federico (12, {'faces': '1303', 'vertices': '(10)', 'complexity': 1445})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 2 pieces, congruent True (direct), volumes = period True, pairs 79, overlaps none -> ok
+   region check: {'region': 'rhombohedron', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F12 (Federico: 15 edges)                      ours F12 {'faces': '1303', 'vertices': '(10)', 'complexity': 1445} MATCH
+   table: fraction                       printed 1/2 of rhombohedron                           ours 2 pieces fill the rhombohedron                               MATCH
+====================================================================================================
+7-XIX | Three-fold truncation of triangular prism, F13, 15 edges, 1/2 of skewed square honeycomb | p. 178; text pp. 181-182
+  construction: two square honeycomb cells (gabled square prisms) joined at their bases with crossing ridges (heights g1, g2); plane through two opposite parallel lateral edges
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (1/2, 1/2, 1) : {'V': 10, 'E': 15, 'F': 7, 'faces': (3, 3, 4, 4, 5, 5, 6), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 7/2  Federico (13, {'faces': '1222', 'vertices': '(10)', 'complexity': 1488})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 110, overlaps none -> ok
+   region check: {'region': 'crossed double cell', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F13 (Federico: 15 edges)                      ours F13 {'faces': '1222', 'vertices': '(10)', 'complexity': 1488} MATCH
+   table: fraction                       printed 1/2 of skewed square honeycomb cell           ours 2 pieces fill the crossed double cell                        MATCH
+====================================================================================================
+7-XX | Doubly truncated rectangular prism, F23, 15 edges, 1/2 of rectangular honeycomb | p. 178; text p. 182
+  construction: nine-faced cell (rectangular prism capped by four rhombi on a rectangular pyramid) halved by the plane through the axis parallel to two lateral faces (our reading; see findings)
+  symbolic: {'kind': 'H', 'error': 'vertex formulas degenerate at the other point (several planes through one corner): invalid input: nan'}
+  representative (3/2, 1) : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 12  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 68, overlaps none -> ok
+   region check: {'region': 'rectangular honeycomb cell', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+   table: fraction                       printed 1/2 of rectangular honeycomb cell             ours 2 pieces fill the rectangular honeycomb cell                 MATCH
+====================================================================================================
+7-XX-0 | Doubly truncated rectangular prism, F30, 13 edges, 1/2 of rectangular honeycomb | p. 178
+  construction: as 7-XX with prism length 0 (our reading)
+  symbolic: {'kind': 'H', 'error': 'vertex formulas degenerate at the other point (several planes through one corner): invalid input: nan'}
+  representative (3/2,) : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 3, 4, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 4, 4)}  volume 6  Federico (30, {'faces': '133', 'vertices': '26', 'complexity': 644})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 4 pieces, congruent True (direct), volumes = period True, pairs 185, overlaps none -> ok
+   region check: {'region': 'rectangular honeycomb cell', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 13                                            ours 13                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 8                                             ours 8                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F30 (Federico: 13 edges)                      ours F30 {'faces': '133', 'vertices': '26', 'complexity': 644}    MATCH
+   table: fraction                       printed 1/2 of rectangular honeycomb cell             ours 2 pieces fill the rectangular honeycomb cell                 MATCH
+====================================================================================================
+7-XXI | Truncated pentagonal pyramid, F23, 15 edges, 1/12 of truncated octahedron | p. 178; text p. 182
+  construction: truncated octahedron cut by planes through the centre and the hexagon centres bisecting alternate edges: trihedral cone x >= y, x >= z, y + z >= 0
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative () : {'V': 10, 'E': 15, 'F': 7, 'faces': (4, 4, 4, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 8/3  Federico (23, {'faces': '250', 'vertices': '(10)', 'complexity': 1805})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 12 pieces, congruent True (direct), volumes = period True, pairs 543, overlaps none -> ok
+   region check: {'region': 'truncated octahedron', 'pieces': 12, 'goldberg_count': 12, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F23 (Federico: 15 edges)                      ours F23 {'faces': '250', 'vertices': '(10)', 'complexity': 1805} MATCH
+   table: fraction                       printed 1/12 of truncated octahedron                  ours 12 pieces fill the truncated octahedron                      MATCH
+====================================================================================================
+7-XXII | Doubly truncated quadrilateral pyramid, F20, 15 edges, 1/8 of 14-faced truncated octahedron | p. 178; text p. 182
+  construction: half truncated octahedron (z >= 0) cut by two perpendicular planes through the axis, directions (1,t) and (-t,1), 1/2 < t < 2
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (2/3,) : {'V': 10, 'E': 15, 'F': 7, 'faces': (3, 4, 4, 4, 5, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 4  Federico (20, {'faces': '331', 'vertices': '(10)', 'complexity': 1682})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 8 pieces, congruent True (direct), volumes = period True, pairs 436, overlaps none -> ok
+   region check: {'region': 'truncated octahedron', 'pieces': 8, 'goldberg_count': 8, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F20 (Federico: 15 edges)                      ours F20 {'faces': '331', 'vertices': '(10)', 'complexity': 1682} MATCH
+   table: fraction                       printed 1/8 of truncated octahedron                   ours 8 pieces fill the truncated octahedron                       MATCH
+====================================================================================================
+7-XXII-0 | Doubly truncated quadrilateral pyramid, F28, 14 edges, 1/8 of 14-faced truncated octahedron | p. 178
+  construction: as 7-XXII, planes through corners: t = 1/2
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative () : {'V': 9, 'E': 14, 'F': 7, 'faces': (3, 4, 4, 4, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 4)}  volume 4  Federico (28, {'faces': '151', 'vertices': '18', 'complexity': 1102})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 8 pieces, congruent True (direct), volumes = period True, pairs 499, overlaps none -> ok
+   region check: {'region': 'truncated octahedron', 'pieces': 8, 'goldberg_count': 8, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 14                                            ours 14                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 9                                             ours 9                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F28 (Federico: 14 edges)                      ours F28 {'faces': '151', 'vertices': '18', 'complexity': 1102}   MATCH
+   table: fraction                       printed 1/8 of truncated octahedron                   ours 8 pieces fill the truncated octahedron                       MATCH
+====================================================================================================
+7-XXIII | Triply truncated triangular pyramid, F29, 13 edges, singular, 1/4 of ten-of-diamonds | p. 178; text p. 182; 1976 §4
+  construction: octagon-ten (half of the ten-of-diamonds midway between the diamonds) halved through the axis and the short diagonal of its diamond
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative () : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 3, 4, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 5)}  volume 1/3  Federico (29, {'faces': '133', 'vertices': '107', 'complexity': 615})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 24 pieces, congruent True (direct), volumes = period True, pairs 348, overlaps none -> ok
+   region check: {'region': 'ten-of-diamonds', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 13                                            ours 13                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 8                                             ours 8                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F29 (Federico: 13 edges)                      ours F29 {'faces': '133', 'vertices': '107', 'complexity': 615}   MATCH
+   table: fraction                       printed 1/4 of ten-of-diamonds                        ours 4 pieces fill the ten-of-diamonds                            MATCH
+====================================================================================================
+7-XXIV | Triply truncated quadrilateral prism, F43, 11 edges, singular, 1/2 of ten-of-diamonds | p. 178; text p. 182; 1976 §4
+  construction: ten-of-diamonds halved by the plane through its axis and a diagonal of each diamond
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative () : {'V': 6, 'E': 11, 'F': 7, 'faces': (3, 3, 3, 3, 3, 3, 4), 'degrees': (3, 3, 3, 4, 4, 5)}  volume 2/3  Federico (43, {'faces': '16', 'vertices': '123', 'complexity': 209})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 12 pieces, congruent True (direct), volumes = period True, pairs 430, overlaps none -> ok
+   region check: {'region': 'ten-of-diamonds', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 11                                            ours 11                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 6                                             ours 6                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F43 (Federico: 11 edges)                      ours F43 {'faces': '16', 'vertices': '123', 'complexity': 209}    MATCH
+   table: fraction                       printed 1/2 of ten-of-diamonds                        ours 2 pieces fill the ten-of-diamonds                            MATCH
+====================================================================================================
+7-XXV | Triply truncated triangular prism, F30, 14 edges, infinite family, 1/2 of 7-XIV-0 | p. 179; text p. 182; 1976 §5
+  construction: diamond-seven halved by a plane x + t y = 0 through its axis, through no corner
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (1,) : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 3, 4, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 4, 4)}  volume 1/2  Federico (30, {'faces': '133', 'vertices': '26', 'complexity': 644})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 8 pieces, congruent True (direct), volumes = period True, pairs 492, overlaps none -> ok
+   region check: {'region': 'diamond-seven (7-XIV-0)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 14                                            ours 13                                                           DIFFERS
+   table: vertices = edges - 5 (p. 175)  printed 9                                             ours 8                                                            DIFFERS
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F30 (Federico: 13 edges)                      ours F30 {'faces': '133', 'vertices': '26', 'complexity': 644}    MATCH
+   table: fraction                       printed 1/2 of 7-XIV-0                                ours 2 pieces fill the diamond-seven (7-XIV-0)                    MATCH
+====================================================================================================
+7-XXVI | Triply truncated triangular prism, F25, 15 edges, infinite family, 1/2 of 7-XIV | p. 179; text p. 182
+  construction: augmented diamond-seven halved by a plane x + t y = 0 through its axis cutting five faces
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (1, 1) : {'V': 9, 'E': 14, 'F': 7, 'faces': (3, 3, 3, 4, 5, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 4)}  volume 1  Federico (22, {'faces': '313', 'vertices': '18', 'complexity': 986})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 8 pieces, congruent True (direct), volumes = period True, pairs 474, overlaps none -> ok
+   region check: {'region': 'augmented diamond-seven (7-XIV)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 14                                                           DIFFERS
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 9                                                            DIFFERS
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F25 (Federico: 14 edges)                      ours F22 {'faces': '313', 'vertices': '18', 'complexity': 986}    DIFFERS
+   table: fraction                       printed 1/2 of 7-XIV                                  ours 2 pieces fill the augmented diamond-seven (7-XIV)            MATCH
+====================================================================================================
+7-XXVII | Doubly truncated quadrilateral prism, F42, 12 edges, 1/8 of square prism | p. 179; text p. 182
+  construction: square prism, 16 triangles through the centre (pinwheels at both square centres, points at fraction f of the edges)
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (1/4, 1) : {'V': 7, 'E': 12, 'F': 7, 'faces': (3, 3, 3, 3, 4, 4, 4), 'degrees': (3, 3, 3, 3, 4, 4, 4)}  volume 1  Federico (42, {'faces': '34', 'vertices': '34', 'complexity': 386})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 8 pieces, congruent True (direct), volumes = period True, pairs 220, overlaps none -> ok
+   region check: {'region': 'square prism', 'pieces': 8, 'goldberg_count': 8, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 12                                            ours 12                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 7                                             ours 7                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F42 (Federico: 12 edges)                      ours F42 {'faces': '34', 'vertices': '34', 'complexity': 386}     MATCH
+   table: fraction                       printed 1/8 of square prism                           ours 8 pieces fill the square prism                               MATCH
+====================================================================================================
+7-XXVII-1 | Doubly truncated quadrilateral prism, 14 edges, F28, add quadrilateral prism to base of 7-XXVII | p. 179
+  construction: 7-XXVII with a quadrilateral prism of length g on its base quadrilateral
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (1/4, 1, 1/2) : {'V': 9, 'E': 14, 'F': 7, 'faces': (3, 4, 4, 4, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 4)}  volume 3/2  Federico (28, {'faces': '151', 'vertices': '18', 'complexity': 1102})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 8 pieces, congruent True (direct), volumes = period True, pairs 104, overlaps none -> ok
+   region check: {'region': 'square prism', 'pieces': 8, 'goldberg_count': 8, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 14                                            ours 14                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 9                                             ours 9                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F28 (Federico: 14 edges)                      ours F28 {'faces': '151', 'vertices': '18', 'complexity': 1102}   MATCH
+====================================================================================================
+7-XXVIII | Doubly truncated quadrilateral prism, F42, 12 edges, 1/12 of regular hexagonal prism | p. 179; text p. 182
+  construction: the same division of the regular hexagonal prism
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (1/4, 1) : {'V': 7, 'E': 12, 'F': 7, 'faces': (3, 3, 3, 3, 4, 4, 4), 'degrees': (3, 3, 3, 3, 4, 4, 4)}  volume 1/2  Federico (42, {'faces': '34', 'vertices': '34', 'complexity': 386})
+  Dehn: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 -> ZERO (both points)
+  certificate: 12 pieces, congruent True (direct), volumes = period True, pairs 462, overlaps none -> ok
+   region check: {'region': 'regular hexagonal prism', 'pieces': 12, 'goldberg_count': 12, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 12                                            ours 12                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 7                                             ours 7                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F42 (Federico: 12 edges)                      ours F42 {'faces': '34', 'vertices': '34', 'complexity': 386}     MATCH
+   table: fraction                       printed 1/12 of regular hexagonal prism               ours 12 pieces fill the regular hexagonal prism                   MATCH
+====================================================================================================
+7-XXVIII-1 | Doubly truncated quadrilateral prism, 14 edges, F28, add quadrilateral prism to base of 7-XXVIII | p. 179
+  construction: 7-XXVIII with a prism on its base quadrilateral
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (1/4, 1, 1/2) : {'V': 9, 'E': 14, 'F': 7, 'faces': (3, 4, 4, 4, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 4)}  volume 3/4  Federico (28, {'faces': '151', 'vertices': '18', 'complexity': 1102})
+  Dehn: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 + (0) (x) T4 -> ZERO (both points)
+  certificate: 12 pieces, congruent True (direct), volumes = period True, pairs 224, overlaps none -> ok
+   region check: {'region': 'regular hexagonal prism', 'pieces': 12, 'goldberg_count': 12, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 14                                            ours 14                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 9                                             ours 9                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F28 (Federico: 14 edges)                      ours F28 {'faces': '151', 'vertices': '18', 'complexity': 1102}   MATCH
+====================================================================================================
+7-XXIX | Doubly truncated quadrilateral prism, F42, 12 edges, 1/6 of equilateral triangular prism | p. 179; text p. 182
+  construction: the same division of the equilateral triangular prism (no fraction printed; f free)
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (1/4, 1) : {'V': 7, 'E': 12, 'F': 7, 'faces': (3, 3, 3, 3, 4, 4, 4), 'degrees': (3, 3, 3, 3, 4, 4, 4)}  volume 1/2  Federico (42, {'faces': '34', 'vertices': '34', 'complexity': 386})
+  Dehn: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 -> ZERO (both points)
+  certificate: 12 pieces, congruent True (direct), volumes = period True, pairs 462, overlaps none -> ok
+   region check: {'region': 'equilateral triangular prism', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 12                                            ours 12                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 7                                             ours 7                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F42 (Federico: 12 edges)                      ours F42 {'faces': '34', 'vertices': '34', 'complexity': 386}     MATCH
+   table: fraction                       printed 1/6 of equilateral triangular prism           ours 6 pieces fill the equilateral triangular prism               MATCH
+====================================================================================================
+7-XXIX-1 | Doubly truncated quadrilateral prism, F28, 14 edges, add quadrilateral prism to base of 7-XXIX | p. 179
+  construction: 7-XXIX with a prism on its base quadrilateral
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative (1/4, 1, 1/2) : {'V': 9, 'E': 14, 'F': 7, 'faces': (3, 4, 4, 4, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 4)}  volume 3/4  Federico (28, {'faces': '151', 'vertices': '18', 'complexity': 1102})
+  Dehn: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 + (0) (x) T4 -> ZERO (both points)
+  certificate: 12 pieces, congruent True (direct), volumes = period True, pairs 224, overlaps none -> ok
+   region check: {'region': 'equilateral triangular prism', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 14                                            ours 14                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 9                                             ours 9                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F28 (Federico: 14 edges)                      ours F28 {'faces': '151', 'vertices': '18', 'complexity': 1102}   MATCH
+====================================================================================================
+7-XXX | Truncated hexagonal prism, F11, 15 edges, 1/3 of inclined prism of regular hexagonal section | p. 179; text pp. 182-183
+  construction: equilateral column divided into Goldberg screw tetrahedra (0,0,0), (1,0,a), (0,1,2a), (0,0,3a); column trimmed to the regular hexagon
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (1,) : {'V': 10, 'E': 15, 'F': 7, 'faces': (3, 3, 4, 4, 4, 6, 6), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 1/3  Federico (11, {'faces': '2032', 'vertices': '(10)', 'complexity': 1463})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 3 pieces, congruent True (direct), volumes = period True, pairs 78, overlaps none -> ok
+   region check: {'region': 'inclined prism of regular hexagonal section (one screw period)', 'pieces': 3, 'goldberg_count': 3, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F11 (Federico: 15 edges)                      ours F11 {'faces': '2032', 'vertices': '(10)', 'complexity': 1463} MATCH
+   table: fraction                       printed 1/3 of inclined prism of regular hexagonal section ours 3 pieces fill the inclined prism of regular hexagonal section (one screw period) MATCH
+====================================================================================================
+7-XXXI | Truncated hexagonal prism, F11, 15 edges, 1/2 of 7-XXX | p. 180; text p. 183
+  construction: 7-XXX halved by the plane through its 2-fold axis and the opposite edge
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (1,) : {'V': 10, 'E': 15, 'F': 7, 'faces': (3, 3, 4, 4, 4, 6, 6), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 3, 3)}  volume 1/6  Federico (11, {'faces': '2032', 'vertices': '(10)', 'complexity': 1463})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 6 pieces, congruent True (direct), volumes = period True, pairs 183, overlaps none -> ok
+   region check: {'region': '7-XXX', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 15                                            ours 15                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 10                                            ours 10                                                           MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F11 (Federico: 15 edges)                      ours F11 {'faces': '2032', 'vertices': '(10)', 'complexity': 1463} MATCH
+   table: fraction                       printed 1/2 of 7-XXX                                  ours 2 pieces fill the 7-XXX                                      MATCH
+====================================================================================================
+7-XXXII | Hexagonal prismatoid, F18, 13 edges, 1/2 of pencil cube (1980: infinite family, half of deformed pencil cube) | p. 180; text p. 183; 1980 p. 379
+  construction: pencil cube (deformed by lam along x = y = z, 1980) halved by the plane through its 2-fold axis and two opposite pyramid edges (lam = 1: the 1978 member)
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (1,) : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 3, 3, 4, 4, 6), 'degrees': (3, 3, 3, 3, 3, 3, 4, 4)}  volume 16/3  Federico (18, {'faces': '1024', 'vertices': '26', 'complexity': 576})
+  Dehn: 0 (all dihedral angles rational multiples of pi) -> ZERO (both points)
+  certificate: 12 pieces, congruent True (direct), volumes = period True, pairs 282, overlaps none -> ok
+   region check: {'region': 'pencil cube (deformed along x = y = z)', 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 13                                            ours 13                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 8                                             ours 8                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F18 (Federico: 13 edges)                      ours F18 {'faces': '1024', 'vertices': '26', 'complexity': 576}   MATCH
+   table: fraction                       printed 1/2 of pencil cube                            ours 2 pieces fill the pencil cube (deformed along x = y = z)     MATCH
+====================================================================================================
+7-XXXIII | Ungula of hexagonal prismatoid, F22, 14 edges, 1/4 of pencil cube | p. 180; text p. 183
+  construction: 7-XXXII cut by a plane through its axis (1,1,0), normal (1,-1,t)
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (1/3,) : {'V': 9, 'E': 14, 'F': 7, 'faces': (3, 3, 3, 4, 5, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3, 4)}  volume 8/3  Federico (22, {'faces': '313', 'vertices': '18', 'complexity': 986})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 24 pieces, congruent True (direct), volumes = period True, pairs 648, overlaps none -> ok
+   region check: {'region': 'pencil cube', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 14                                            ours 14                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 9                                             ours 9                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F22 (Federico: 14 edges)                      ours F22 {'faces': '313', 'vertices': '18', 'complexity': 986}    MATCH
+   table: fraction                       printed 1/4 of pencil cube                            ours 4 pieces fill the pencil cube                                MATCH
+====================================================================================================
+7-XXXIV | Doubly truncated quadrilateral prism, F36, 13 edges, 1/8 of pencil cube | p. 180; text p. 183
+  construction: pencil cube halved normal to its axis (capped square prism), quartered by two perpendicular planes through the axis
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (1/3,) : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 4, 4, 4, 4, 4), 'degrees': (3, 3, 3, 3, 3, 3, 4, 4)}  volume 4/3  Federico (36, {'faces': '52', 'vertices': '26', 'complexity': 672})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 48 pieces, congruent True (direct), volumes = period True, pairs 912, overlaps none -> ok
+   region check: {'region': 'pencil cube', 'pieces': 8, 'goldberg_count': 8, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 13                                            ours 13                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 8                                             ours 8                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F36 (Federico: 13 edges)                      ours F36 {'faces': '52', 'vertices': '26', 'complexity': 672}     MATCH
+   table: fraction                       printed 1/8 of pencil cube                            ours 8 pieces fill the pencil cube                                MATCH
+====================================================================================================
+7-XXXIV-1 | Doubly truncated quadrilateral prism, F36, 13 edges, 1/4 of capped quadrilateral prism | p. 180; text p. 183
+  construction: arm of Stein's 7-cube cross (capped prism, prism twice as long), quartered
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (1/3,) : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 4, 4, 4, 4, 4), 'degrees': (3, 3, 3, 3, 3, 3, 4, 4)}  volume 7/3  Federico (36, {'faces': '52', 'vertices': '26', 'complexity': 672})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 24 pieces, congruent True (direct), volumes = period True, pairs 1904, overlaps none -> ok
+   region check: {'region': 'capped square prism (arm of the cross)', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 13                                            ours 13                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 8                                             ours 8                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F36 (Federico: 13 edges)                      ours F36 {'faces': '52', 'vertices': '26', 'complexity': 672}     MATCH
+   table: fraction                       printed 1/4 of capped quadrilateral prism             ours 4 pieces fill the capped square prism (arm of the cross)     MATCH
+====================================================================================================
+7-XXXIV-2 | Doubly truncated quadrilateral prism, F36, 13 edges, 1/4 of capped quadrilateral prism | p. 180; text p. 183
+  construction: arm of the 13-cube cross (prism four times as long), quartered
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative (1/3,) : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 4, 4, 4, 4, 4), 'degrees': (3, 3, 3, 3, 3, 3, 4, 4)}  volume 13/3  Federico (36, {'faces': '52', 'vertices': '26', 'complexity': 672})
+  Dehn: (0) (x) T1 + (0) (x) T2 -> ZERO (both points)
+  certificate: 24 pieces, congruent True (direct), volumes = period True, pairs 3114, overlaps none -> ok
+   region check: {'region': 'capped square prism (arm of the cross)', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 13                                            ours 13                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 8                                             ours 8                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F36 (Federico: 13 edges)                      ours F36 {'faces': '52', 'vertices': '26', 'complexity': 672}     MATCH
+   table: fraction                       printed 1/4 of capped quadrilateral prism             ours 4 pieces fill the capped square prism (arm of the cross)     MATCH
+====================================================================================================
+7-XXXV | Truncated quadrilateral prism, F40, 12 edges, 1/4 of pencil cube | p. 180; text p. 183
+  construction: pencil cube halved midway between two parallel squares, then by the plane through the axis and two parallel edges
+  symbolic: {'kind': 'H', 'second_point_vertices_agree': True, 'same_type_at_both_points': True}
+  representative () : {'V': 7, 'E': 12, 'F': 7, 'faces': (3, 3, 3, 3, 4, 4, 4), 'degrees': (3, 3, 3, 3, 4, 4, 4)}  volume 8/3  Federico (40, {'faces': '34', 'vertices': '34', 'complexity': 392})
+  Dehn: 0 (all dihedral angles rational multiples of pi) -> ZERO (both points)
+  certificate: 24 pieces, congruent True (direct), volumes = period True, pairs 540, overlaps none -> ok
+   region check: {'region': 'pencil cube', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 12                                            ours 12                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 7                                             ours 7                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F40 (Federico: 12 edges)                      ours F40 {'faces': '34', 'vertices': '34', 'complexity': 392}     MATCH
+   table: fraction                       printed 1/4 of pencil cube                            ours 4 pieces fill the pencil cube                                MATCH
+====================================================================================================
+7-XXXVI | (1981) seven-faced space-fillers, F36, 13 edges, 52-36; 1/3 of the nine-faced quarter of the 16-faced filler | 1981 p. 326
+  construction: 16-faced filler into 4 by planes from the centre normal to the edges of the original tetrahedron; each into 3 by 120-degree half-planes through the axis containing edges
+  symbolic: {'kind': 'V', 'faces_planar_for_all_parameters': True, 'same_type_at_both_points': True}
+  representative () : {'V': 8, 'E': 13, 'F': 7, 'faces': (3, 3, 4, 4, 4, 4, 4), 'degrees': (3, 3, 3, 3, 3, 3, 4, 4)}  volume 2/3  Federico (36, {'faces': '52', 'vertices': '26', 'complexity': 672})
+  Dehn: (0) (x) T1 -> ZERO (both points)
+  certificate: 24 pieces, congruent True (direct), volumes = period True, pairs 666, overlaps none -> ok
+   region check: {'region': '16-faced space-filler (Voronoi cell of the diamond structure)', 'pieces': 12, 'goldberg_count': 12, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+   table: edges                          printed 13                                            ours 13                                                           MATCH
+   table: vertices = edges - 5 (p. 175)  printed 8                                             ours 8                                                            MATCH
+   table: seven faces                    printed 7                                             ours 7                                                            MATCH
+   table: Federico number                printed F36 (Federico: 13 edges)                      ours F36 {'faces': '52', 'vertices': '26', 'complexity': 672}     MATCH
+   table: fraction                       printed 1/12 of 16-faced space-filler                 ours 12 pieces fill the 16-faced space-filler (Voronoi cell of the diamond structure) MATCH
+CHECK: 1978 table: every printed Federico number agrees with the printed number of edges | 7-XXV: F30 has 13 edges, caption 14; 7-XXVI: F25 has 14 edges, caption 15 | DIFFERS for 7-XXV, 7-XXVI
+CHECK: 1978 p. 181: "Of the 34 possible types of heptahedra, only 16 types have been found among the space-fillers" | distinct Federico numbers printed in the table: 17 (F11, F12, F13, F18, F20, F22, F23, F24, F25, F28, F29, F30, F36, F40, F42, F43, F44); distinct types among our reconstructions: 16 (F11, F12, F13, F18, F20, F22, F23, F24, F28, F29, F30, F36, F40, F42, F43, F44) | the table prints 17 distinct numbers, not 16
+CHECK: 1978 p. 182 (text): the space-filling octahedron (two cube pyramids) bisected through the centre and two vertices gives "heptahedra, shown as 7-XIV-0"; caption p. 177 puts "1/2 of space-filling octahedron" under 7-XIII-0 | planes z = k(x - y) through the corners (1,1,0), (-1,-1,0): k = 1/3: (3, 3, 3, 3, 3, 3, 4) F44, volume 4/3; k = 1: (3, 3, 3, 3, 3, 3, 4) F44, volume 4/3; k = 2: (3, 3, 3, 3, 3, 3, 4) F44, volume 4/3 | heptahedra F44, 11 edges, for every k (an infinite class): the type of both 7-XIII-0 and 7-XIV-0; the metric identification is checked below
+CHECK: the diamond-seven (7-XIV-0) is similar to a half of the space-filling octahedron (the class of the text p. 182 / caption of 7-XIII-0) | graph isomorphisms tried: 4; squared-distance ratios equal for some correspondence and some k > 0: none | NO: no octahedron half is similar to the diamond-seven
+CHECK: caption of 7-XIII-0 (p. 177): "1/3 of skewed double bee-cell, 1/2 of space-filling octahedron" | graph isomorphisms 4; exact solutions of all 15 squared distances (octahedron half scaled by mu): ['{H: sqrt(2)/4, mu: sqrt(6)/4, s: sqrt(2)*(k - 1)/(2*(2*k + 1))}'] | MATCH for k > 1: the octahedron half with tilt k is the 7-XIII-0 member with H = sqrt2/4, s = sqrt2 (k - 1)/(2 (2k + 1)) (hexagon side 1); for 0 < k <= 1 the solution has s <= 0, so those halves are not members
+CHECK: 1976 §4 (Fig. 6): ten-of-diamonds halves through two corners and octagon-ten halves through either diagonal of the diamond are seven-faced | TD half, plane x = 0: 7 faces F43; TD half, plane y = 0: 7 faces F43; TD half, plane x + y = 0 (no corner): 9 faces FNone; octagon-ten half through the short diagonal (x = 0): 7 faces F29, 13 edges; octagon-ten half through the long diagonal (y = 0): 7 faces F30, 13 edges; octagon-ten half, plane x + y = 0: 8 faces FNone, 15 edges | MATCH: the TD half is 7-XXIV (F43); the octagon-ten half through the short diagonal is 7-XXIII (F29); the half through the long diagonal is a second seven-faced quarter (F30, 13 edges) that the 1978 table does not list
+CHECK: 1976 §5: the diamond-seven halved through its axis, not through a corner, is seven-faced (= 7-XXV, 1978) | faces (3, 3, 3, 4, 4, 4, 5), F30, 13 edges | MATCH (F30, 13 edges)
+CHECK: 1978 p. 182: "If 7-XIV is bisected by a plane through its axis and cuts five of its faces, then two congruent heptahedra are obtained, shown as 7-XXVI" | g = 1, t = 1/2: 7 faces, 14 edges, F22; g = 1, t = 1: 7 faces, 14 edges, F22; g = 1, t = 3: 6 faces, 11 edges, FNone; g = 1, t = 4: 6 faces, 11 edges, FNone | see verdicts
+CHECK: (a) DICTO Heptahedra: a tetrahedron A, A + 3u/2, A + 3v/2, A + 3w/2 with its three corners other than A cut at one third parallel to the opposite faces | symbolic in all 12 coordinates: the cut points are A + u (on the edges to A) and A + u + v/2 etc. (on the other edges): True; the ten corners equal the corners of the half {a u + b v + c w : 0 <= a,b,c <= 1, a + b + c <= 3/2} of the parallelepiped (u, v, w) at A: True | IDENTITY: every such heptahedron is half of the parallelepiped spanned by u, v, w, cut through its centre by the plane parallel to A + u, A + v, A + w; that plane meets all six faces (hexagonal section), so it is a member of 7-XVI as described on p. 181; the two halves are exchanged by the point reflection in the centre
+CHECK: (a) the five DICTO Heptahedra (D I C T O; kept corner = centre of the solid; D, C: centre, face centre and an edge of that face; I, T, O: centre and a face) | D: edges at the kept corner squared ['8*sqrt(5)/45 + 4/9', '4/3', '4/3'], products ['8*sqrt(5)/45 + 4/9', '4*sqrt(5)/9', '8*sqrt(5)/45 + 4/9'] -> rhombohedron False, mirror through the kept corner True; I: edges at the kept corner squared ['2*sqrt(5)/9 + 10/9', '2*sqrt(5)/9 + 10/9', '2*sqrt(5)/9 + 10/9'], products ['2/9 + 2*sqrt(5)/9', '2/9 + 2*sqrt(5)/9', '2/9 + 2*sqrt(5)/9'] -> rhombohedron True, mirror through the kept corner True; C: edges at the kept corner squared ['4/9', '4/3', '4/3'], products ['4/9', '4/9', '4/9'] -> rhombohedron False, mirror through the kept corner True; T: edges at the kept corner squared ['4/3', '4/3', '4/3'], products ['-4/9', '-4/9', '-4/9'] -> rhombohedron True, mirror through the kept corner True; O: edges at the kept corner squared ['4/9', '4/9', '4/9'], products ['0', '0', '0'] -> rhombohedron True, mirror through the kept corner True | D: 7-XVI (not 7-XVII), halves directly congruent (mirror plane); I: 7-XVI and 7-XVII, halves directly congruent (mirror plane); C: 7-XVI (not 7-XVII), halves directly congruent (mirror plane); T: 7-XVI and 7-XVII, halves directly congruent (mirror plane); O: 7-XVI and 7-XVII, halves directly congruent (mirror plane)
+CHECK: (b) Narcissus halves (mirror plane through a lower corner) against Goldberg's 7-XXIX (1/6 of an equilateral triangular prism; 10-XII = 7-XXIX joined with its mirror image) | Narcissus: 10 corners, 18 edges, 10 faces (3, 3, 3, 3, 3, 3, 4, 4, 4, 6); half by the mirror plane through a lower corner and the axis: (3, 3, 3, 3, 4, 4, 4), F42 {'faces': '34', 'vertices': '34', 'complexity': 386}; 7-XXIX piece (f = 1/3): (3, 3, 3, 3, 4, 4, 4), F42 {'faces': '34', 'vertices': '34', 'complexity': 386}; graph isomorphisms half -> 7-XXIX piece: 1; exact solutions (f, H, side) of all 21 squared distances: ['{H: sqrt(6)/6, f: 1/3, sc: 1}']; the mirror face of the half corresponds to the 7-XXIX corners ['c', 'X', 'm', 'q2'] | MEMBER: a Narcissus half is the 7-XXIX piece with {H: sqrt(6)/6, f: 1/3, sc: 1}
+CHECK: (c) the Penta-die heptahedron (2 triangles, 4 quadrilaterals, 1 hexagon): does its combinatorial type occur among Goldberg's heptahedra? | Federico Table I rows with face code 1042 (one hexagon, no pentagon, four quadrilaterals, two triangles): ["F16 ('1042', '18', 4, 960)"]; Federico numbers printed in the 1978 table and in 1980/1981: F11, F12, F13, F18, F20, F22, F23, F24, F25, F28, F29, F30, F36, F40, F42, F43, F44 | its type is F16 (the only heptahedron type with these faces); F16 does not occur in Goldberg's lists (no tiling attempted, as asked)
+====================================================================================================
+FINAL ok
