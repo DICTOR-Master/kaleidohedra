@@ -490,3 +490,17 @@ mentioned). Refused or blocked: Schulte 1984 (Wiley, 403), Grünbaum-Mani-Levits
 - Torus search pilot: candidate 1 (A15 2a pyramid) and candidate 2 (half of the truncated-octahedron hexagonal pyramid) in a cubic
   frame, with the cube's square pyramid as positive control.
 - Settle the 7-XXIX fraction question by reading a higher-resolution scan or the figure in another copy of G78.
+
+## Goldberg 1974, Three infinite families of tetrahedral space-fillers: now READ (5 Dec; copy from DICTO, Elsevier open archive, kept outside the library repository; library link entry)
+J. Combin. Theory A 16 (1974) 348-354. Table I: the five tetrahedra known in 1972 (Sommerville Nos. 1-4 = Baumgartner T1, T2, T3 and Hill's types;
+Baumgartner's T2 is not in Sommerville). Section 3: a right prism of equilateral cross-section (edge e) with points A..F at heights
+0, a, ..., 5a on the three edges in turn; the inclined prism ABCDEF splits into three congruent tetrahedra ABCD, BCDE, CDEF (first family,
+b^2 = e^2 + a^2, c^2 = e^2 + 4a^2, a/e free); halving through BC and the midpoint of AD gives the second family, through AD and the midpoint
+of BC the third (Table II; the third satisfies Dehn's condition only through a non-trivial linear form). p. 352: Sommerville "seemed to think"
+the prisms need mirror pairs to bundle; Goldberg: "identical inclined triangular prisms can be assembled into infinitely long prismatic
+fibers ... even when the triangular prisms (and their components) are directly congruent" (Fig. 4, double layers adjoined "in an infinity of
+ways, by relative sliding and rotation"). p. 354: "No other tetrahedral space-fillers are known, but a proof of their non-existence is not available."
+Bearing on our work: the same equilateral-prism column as the TRD trapezoid-pyramid tiling (cross-section side 1/sqrt3, hcp distance 1),
+with points stepped along the edges; Goldberg's fibres stack by translation and screw, our column by half-turns (study 2026-12-04-torus-sat-batch).
+Gap noted: the free "sliding and rotation" of double layers (p. 352) gives uncountably many tilings, a natural source of non-periodic tilings by
+one tetrahedron; to be compared with the bridge aim (periodic vs aperiodic).
