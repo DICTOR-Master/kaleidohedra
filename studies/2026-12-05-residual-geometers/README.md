@@ -298,3 +298,13 @@ congruence (orientation-preserving) and face to face there are exactly four tetr
 (three edges p in a chain, three edges q in a chain) is the missing case. Tile-transitive tetrahedral tilings are enumerated in his ref. [4].
 Effect on the gaps: the Sommerville pilot targets only the non-proper and/or non-face-to-face cases (mirror images allowed), and the
 Chentouf-Sun open list.
+
+## Schmitt 2016 dissertation now READ (search + Chapter 2 opening; copy from DICTO, kept outside the library repository; link entry)
+M. W. Schmitt, On Space Groups and Dirichlet-Voronoi Stereohedra, FU Berlin 2016, doi:10.17169/refubium-14374 (advisor G. M. Ziegler).
+Claim 2 (stereohedra) confirmed at the source (Ch. 2, p. 24): Grunbaum-Shephard problem (G), the least upper bound of facets of a convex
+monohedral prototile, "is open for n >= 3"; in 3D the record is >= 38 facets (Engel 1981, four combinatorial types, "none of his
+presentations are fully rigorous, but we were able to confirm his results"), Delone's bound 390, Tarasov's 378. The Wikipedia statement
+that 38 is also an upper bound for Dirichlet stereohedra was NOT found in the passages read. A residual-gold case in the text itself:
+Koch "lacked the necessary computing power to fully investigate the space group IT(214) = I4_1 32" and passed it to Engel, who found the 38.
+Searched the full text for pentagonal pyramids, trapezoids, bipyramids, octahedral space-fillers and Goldberg: none (the thesis is about
+Dirichlet-Voronoi cells of space groups), so it does not bear on the pentagonal pyramid or on the octahedron (a) of the trapezoid-pyramid study.
