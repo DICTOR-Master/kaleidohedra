@@ -269,3 +269,10 @@ grid, hcp frame orientations: cuts at 1/3: corners (1,2), (1,3), (3,4): no tilin
 each); corners (0,1), (0,3), (1,4): first possible level 81, not reached. Cuts at 1/2: corners (0,1): no tiling up to 24 copies (45 lattices);
 the other half-cuts not finished when stopped. Verdict: none of the tested two-corner-cut heptahedra tiles within this scope; one line for the
 'unknowns' of Goldberg's Space-Fillers Revisited. No further tiling searches on Goldberg's pieces or their variants (DICTO 5 Dec).
+
+## Against Goldberg's corrected octahedra (5 Dec; study 2026-12-05-goldberg-revisited, section "Octahedra (1981, 1982)")
+- Trapezoid bipyramid (6 per period): not congruent or similar to any member of Goldberg's octahedra families (8-V members are all centrally
+  symmetric; ours is not), and no octahedron in his tables has its combinatorial type (F300). Not found in the sources checked so far
+  (Goldberg's octahedra, Federico's Table I, Hermeline / Bunge et al. for the bipyramid construction).
+- Solid (d) = 8-XXIII with cut 1/3 and equal heights (whether his drawing uses 1/3 points is not decided by his text).
+- TRD rhombus bipyramid = 8-V at t = 0 (two cube-centre pyramids; squared ratio 1/8).
