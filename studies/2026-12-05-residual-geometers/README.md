@@ -289,3 +289,12 @@ Concordance concepts scutoid-tissue and balance-law; studies 2026-11-03-4d-secti
 - Read Coxeter, Regular Polytopes Ch. XIII and pp. 258–259 when a copy is at hand, before citing what it says about her sections.
 - Record each settled gap in the Concordance, with the author's own numbering (Sommerville's cases (1)–(5), Goldberg's families,
   Chentouf–Sun's set A, Boole Stott's diagram numbers) as the cross-reference.
+
+## Edmonds 2007 now READ (5 Dec; copy obtained by DICTO, library cited/edmonds-2007-sommervilles-missing-tetrahedra.pdf)
+A. L. Edmonds, Sommerville's missing tetrahedra, Discrete Comput. Geom. 37 (2007) 287-296. Abstract (p. 287): "Sommerville's 1923
+classification of tetrahedra that can tile 3-space in a proper, face-to-face manner is completed, by showing that the case he failed to
+consider cannot occur, although it does occur in non-proper and in non-face-to-face tilings." So, confirmed at the source: under proper
+congruence (orientation-preserving) and face to face there are exactly four tetrahedral tilers up to similarity; Sommerville's case (xi)
+(three edges p in a chain, three edges q in a chain) is the missing case. Tile-transitive tetrahedral tilings are enumerated in his ref. [4].
+Effect on the gaps: the Sommerville pilot targets only the non-proper and/or non-face-to-face cases (mirror images allowed), and the
+Chentouf-Sun open list.
