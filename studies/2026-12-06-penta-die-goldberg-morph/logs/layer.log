@@ -1,0 +1,9 @@
+  ok   each of the 11 levels lies strictly inside the next
+  ok   every cell boundary is closed and consistently oriented (each edge twice, opposite directions)
+  ok   cell volumes positive; sum 12.164592597767 = vol(outer) - vol(inner) = 12.164592597767
+  ok   all 4000 random points of the layer lie in exactly one cell (winding 1 in one, 0 in the other 71)
+  ok   60 Scutoid-Frusta (pentagon on the Penta-die, hexagon on GP(2,1)) and 12 frusta (pentagon to pentagon: the regular faces)
+  ok   cells in contact along an edge: 180 pairs on the Penta-die, 210 on GP(2,1); the 30 new pairs are the opposite pairs at the 30 degree-4 corners
+  frusta: outer pentagon turned +13.106403 degrees against the inner one about the five-fold axis (each of the 12 alike)
+  ok   volumes: every Scutoid-Frustum 0.1758561029, every frustum 0.1344355354 (the 60 alike, the 12 alike)
+FINAL ok

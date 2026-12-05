@@ -1,0 +1,38 @@
+  ok   die corners: every non-incident plane clears by >= 1.035e-01 (tolerance 1e-9)
+Penta-die: 72 faces, sizes [5]; 110 corners, degrees {np.int64(3): np.int64(80), np.int64(4): np.int64(30)}; 180 edges
+  ok   Penta-die: 72 pentagons, 110 corners (80 of degree 3, 30 of degree 4), 180 edges
+  ok   same 110 corners as the earlier study's data (to 1e-12)
+  ok   the 12 faces on the five-fold axes are regular pentagons (edge 0.325483659915)
+  ok   all 120 elements of Ih permute the 72 faces (die symmetry Ih)
+  ok   no degree-4 corner lies on a regular (five-fold) face; all four faces at each are irregular
+  ok   the 30 degree-4 corners lie on the 15 two-fold axes, two per axis
+  ok   at each degree-4 corner the four faces form a 4-cycle of edge-sharing faces with two opposite pairs
+  ok   each degree-4 corner: stabiliser of order 4 in Ih (the half-turn and two mirrors), acting transitively on its four faces (so four planes through one point is forced by symmetry, not a coincidence of the depth)
+  corner 11 faces [24, 29, 51, 57] opposite pairs [[24, 57], [29, 51]]
+  stabiliser of that corner (element, keeps each opposite pair): [('identity', True), ('mirror', False), ('half-turn', True), ('mirror', False)]
+  ok   the half-turn keeps each opposite pair; both mirrors through the corner swap the two pairs
+  ok   each irregular face meets exactly two degree-4 corners
+  choices (of 2^30) in which every irregular face gains exactly one side: 2
+  ok   exactly two such choices, and both are invariant under the rotation group I
+  ok   a reflection of Ih carries one choice to the other
+  ok   split: faces 12 pentagons (the regular ones) + 60 hexagons, 140 corners all of degree 3, 210 edges
+  ok   split: faces 12 pentagons (the regular ones) + 60 hexagons, 140 corners all of degree 3, 210 edges
+  ok   T = 7: 12 + 20 x 3 = 72 lattice points
+  ok   geodesic {3,5+}_{2,1}: 72 vertices (12 of degree 5 at the icosahedron corners, 60 of degree 6), 140 triangles
+  independent Goldberg polyhedron: walks (2 straight, turn, 1) ending on a pentagon: left turn 60/60, right turn 0/60
+  ok   the lattice construction gives GP(2,1) in the convention 2 straight, 60 degrees LEFT seen from outside, 1
+  ok   its mirror image is GP(1,2) in the same convention
+  GP(2,1): orientation-preserving automorphisms 60, orientation-reversing 0
+  ok   GP(2,1) map symmetry: I (60 rotations, chiral)
+  Penta-die: orientation-preserving automorphisms 60, orientation-reversing 60
+  ok   Penta-die map symmetry: Ih (60 + 60)
+  split 0: oriented iso to GP(2,1) False, to GP(1,2) True; Goldberg-Coxeter walk left/right (0, 60) -> GP(1,2)
+  ok   split 0 is GP(1,2) (two independent tests agree)
+  split 1: oriented iso to GP(2,1) True, to GP(1,2) False; Goldberg-Coxeter walk left/right (60, 0) -> GP(2,1)
+  ok   split 1 is GP(2,1) (two independent tests agree)
+  ok   the two choices give the two hands
+  ok   as abstract graphs (no orientation) both splits are isomorphic to the C140 (I) cage graph of GP(2,1), as they must be
+  ok   30 geodesic edges are centred on two-fold axes, all between degree-6 vertices
+  ok   GP(2,1): contracting the 30 two-fold edges takes one side from each hexagon and gives a map isomorphic (with orientation) to the Penta-die
+  ok   GP(1,2): contracting the 30 two-fold edges takes one side from each hexagon and gives a map isomorphic (with orientation) to the Penta-die
+FINAL ok

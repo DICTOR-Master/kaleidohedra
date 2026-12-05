@@ -1,0 +1,15 @@
+  ok   moving the 60 normals off their mirrors opens the corners into GP(2,1) for eps of sign +1 and GP(1,2) for the other sign
+  ok   210 edges (pairs of faces sharing two corners)
+  edge orbits under I: [60, 60, 60, 30]
+  ok   four I-orbits of edges: 60 + 60 + 60 + 30
+  canonical candidate [0.39612821 0.08959489 0.98532114 0.97273285] margin 0.08631190031977476
+  ok   canonical GP(2,1) found with GP(2,1) corners (all 140 corners clear every other plane)
+  ok   mpmath (40 digits): residual of the four tangency equations 9.18e-41
+  canonical GP(2,1): theta = 0.396128214730076453131572194267  eps = 0.0895948938372111350142887019433  h5 = 0.98532113594919057271742319756  h6 = 0.972732850565595865317929780746
+  ok   canonical: all 210 edges touch the unit sphere at an interior point; tangency points have centroid 0
+  canonical GP(2,1): pentagon edge 0.2480576606; hexagon edges 0.2480576606 .. 0.2779611686; corner margin 8.631e-02
+  ok   all 400 nonzero t: every corner clears every other plane (least margin 5.834e-04, at |t| = 0.005); an independent half-space intersection finds the same 140 corners
+  ok   the 30 new edges are equal (one I-orbit) and positive for every t != 0
+  new edge length at t = 0.005, 0.25, 0.5, 1: [0.001943, 0.088364, 0.16178, 0.277961]
+  ok   P(-t) is the mirror image of P(t) (reflection in the plane of the arc D-I), checked at t = 0.3, 0.7, 1
+FINAL ok

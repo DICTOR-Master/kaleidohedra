@@ -1,0 +1,934 @@
+{
+ "note": "Penta-die -> Goldberg GP(2,1)/GP(1,2): combinatorial checks (exact on the maps); hand convention: GP(m,n) = m steps straight, 60 degrees left seen from outside, n steps, pentagon to pentagon",
+ "penta_die": {
+  "faces": 72,
+  "corners": 110,
+  "degree3": 80,
+  "degree4": 30,
+  "edges": 180,
+  "symmetry": "Ih"
+ },
+ "degree4_corners": [
+  {
+   "corner": 11,
+   "faces": [
+    24,
+    29,
+    51,
+    57
+   ],
+   "opposite_pairs": [
+    [
+     24,
+     57
+    ],
+    [
+     29,
+     51
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 15,
+   "faces": [
+    31,
+    48,
+    63,
+    67
+   ],
+   "opposite_pairs": [
+    [
+     31,
+     63
+    ],
+    [
+     48,
+     67
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 19,
+   "faces": [
+    12,
+    18,
+    28,
+    50
+   ],
+   "opposite_pairs": [
+    [
+     12,
+     18
+    ],
+    [
+     28,
+     50
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 28,
+   "faces": [
+    33,
+    58,
+    59,
+    67
+   ],
+   "opposite_pairs": [
+    [
+     33,
+     58
+    ],
+    [
+     59,
+     67
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 34,
+   "faces": [
+    14,
+    22,
+    44,
+    56
+   ],
+   "opposite_pairs": [
+    [
+     14,
+     44
+    ],
+    [
+     22,
+     56
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 35,
+   "faces": [
+    20,
+    22,
+    42,
+    70
+   ],
+   "opposite_pairs": [
+    [
+     20,
+     42
+    ],
+    [
+     22,
+     70
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 39,
+   "faces": [
+    21,
+    41,
+    42,
+    45
+   ],
+   "opposite_pairs": [
+    [
+     21,
+     42
+    ],
+    [
+     41,
+     45
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 40,
+   "faces": [
+    17,
+    45,
+    54,
+    57
+   ],
+   "opposite_pairs": [
+    [
+     17,
+     54
+    ],
+    [
+     45,
+     57
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 44,
+   "faces": [
+    16,
+    18,
+    27,
+    53
+   ],
+   "opposite_pairs": [
+    [
+     16,
+     53
+    ],
+    [
+     18,
+     27
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 47,
+   "faces": [
+    24,
+    31,
+    58,
+    66
+   ],
+   "opposite_pairs": [
+    [
+     24,
+     31
+    ],
+    [
+     58,
+     66
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 49,
+   "faces": [
+    37,
+    52,
+    60,
+    69
+   ],
+   "opposite_pairs": [
+    [
+     37,
+     60
+    ],
+    [
+     52,
+     69
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 53,
+   "faces": [
+    33,
+    47,
+    62,
+    64
+   ],
+   "opposite_pairs": [
+    [
+     33,
+     62
+    ],
+    [
+     47,
+     64
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 57,
+   "faces": [
+    19,
+    32,
+    39,
+    64
+   ],
+   "opposite_pairs": [
+    [
+     19,
+     32
+    ],
+    [
+     39,
+     64
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 61,
+   "faces": [
+    32,
+    34,
+    63,
+    68
+   ],
+   "opposite_pairs": [
+    [
+     32,
+     68
+    ],
+    [
+     34,
+     63
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 64,
+   "faces": [
+    12,
+    15,
+    30,
+    49
+   ],
+   "opposite_pairs": [
+    [
+     12,
+     49
+    ],
+    [
+     15,
+     30
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 67,
+   "faces": [
+    19,
+    36,
+    55,
+    62
+   ],
+   "opposite_pairs": [
+    [
+     19,
+     55
+    ],
+    [
+     36,
+     62
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 70,
+   "faces": [
+    20,
+    40,
+    44,
+    55
+   ],
+   "opposite_pairs": [
+    [
+     20,
+     55
+    ],
+    [
+     40,
+     44
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 74,
+   "faces": [
+    47,
+    56,
+    59,
+    61
+   ],
+   "opposite_pairs": [
+    [
+     47,
+     61
+    ],
+    [
+     56,
+     59
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 75,
+   "faces": [
+    14,
+    29,
+    54,
+    61
+   ],
+   "opposite_pairs": [
+    [
+     14,
+     29
+    ],
+    [
+     54,
+     61
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 78,
+   "faces": [
+    27,
+    41,
+    65,
+    70
+   ],
+   "opposite_pairs": [
+    [
+     27,
+     70
+    ],
+    [
+     41,
+     65
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 81,
+   "faces": [
+    35,
+    48,
+    49,
+    68
+   ],
+   "opposite_pairs": [
+    [
+     35,
+     68
+    ],
+    [
+     48,
+     49
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 88,
+   "faces": [
+    13,
+    28,
+    43,
+    53
+   ],
+   "opposite_pairs": [
+    [
+     13,
+     28
+    ],
+    [
+     43,
+     53
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 89,
+   "faces": [
+    13,
+    17,
+    21,
+    38
+   ],
+   "opposite_pairs": [
+    [
+     13,
+     17
+    ],
+    [
+     21,
+     38
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 93,
+   "faces": [
+    25,
+    30,
+    50,
+    52
+   ],
+   "opposite_pairs": [
+    [
+     25,
+     50
+    ],
+    [
+     30,
+     52
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 94,
+   "faces": [
+    25,
+    34,
+    39,
+    60
+   ],
+   "opposite_pairs": [
+    [
+     25,
+     39
+    ],
+    [
+     34,
+     60
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 98,
+   "faces": [
+    26,
+    36,
+    40,
+    69
+   ],
+   "opposite_pairs": [
+    [
+     26,
+     36
+    ],
+    [
+     40,
+     69
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 99,
+   "faces": [
+    16,
+    26,
+    37,
+    65
+   ],
+   "opposite_pairs": [
+    [
+     16,
+     26
+    ],
+    [
+     37,
+     65
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 104,
+   "faces": [
+    23,
+    38,
+    43,
+    46
+   ],
+   "opposite_pairs": [
+    [
+     23,
+     38
+    ],
+    [
+     43,
+     46
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 108,
+   "faces": [
+    15,
+    23,
+    35,
+    71
+   ],
+   "opposite_pairs": [
+    [
+     15,
+     71
+    ],
+    [
+     23,
+     35
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  },
+  {
+   "corner": 109,
+   "faces": [
+    46,
+    51,
+    66,
+    71
+   ],
+   "opposite_pairs": [
+    [
+     46,
+     66
+    ],
+    [
+     51,
+     71
+    ]
+   ],
+   "stabiliser_order": 4,
+   "stabiliser_rotations": 2,
+   "face_orbits_under_stabiliser": 1
+  }
+ ],
+ "split_choices_with_every_irregular_face_gaining_once": 2,
+ "I_invariant": 2,
+ "splits": [
+  {
+   "hand": "GP(1,2)",
+   "gaining_pair": {
+    "11": [
+     24,
+     57
+    ],
+    "15": [
+     31,
+     63
+    ],
+    "19": [
+     12,
+     18
+    ],
+    "28": [
+     59,
+     67
+    ],
+    "34": [
+     22,
+     56
+    ],
+    "35": [
+     20,
+     42
+    ],
+    "39": [
+     41,
+     45
+    ],
+    "40": [
+     17,
+     54
+    ],
+    "44": [
+     16,
+     53
+    ],
+    "47": [
+     58,
+     66
+    ],
+    "49": [
+     52,
+     69
+    ],
+    "53": [
+     33,
+     62
+    ],
+    "57": [
+     39,
+     64
+    ],
+    "61": [
+     32,
+     68
+    ],
+    "64": [
+     15,
+     30
+    ],
+    "67": [
+     19,
+     55
+    ],
+    "70": [
+     40,
+     44
+    ],
+    "74": [
+     47,
+     61
+    ],
+    "75": [
+     14,
+     29
+    ],
+    "78": [
+     27,
+     70
+    ],
+    "81": [
+     48,
+     49
+    ],
+    "88": [
+     13,
+     28
+    ],
+    "89": [
+     21,
+     38
+    ],
+    "93": [
+     25,
+     50
+    ],
+    "94": [
+     34,
+     60
+    ],
+    "98": [
+     26,
+     36
+    ],
+    "99": [
+     37,
+     65
+    ],
+    "104": [
+     43,
+     46
+    ],
+    "108": [
+     23,
+     35
+    ],
+    "109": [
+     51,
+     71
+    ]
+   }
+  },
+  {
+   "hand": "GP(2,1)",
+   "gaining_pair": {
+    "11": [
+     29,
+     51
+    ],
+    "15": [
+     48,
+     67
+    ],
+    "19": [
+     28,
+     50
+    ],
+    "28": [
+     33,
+     58
+    ],
+    "34": [
+     14,
+     44
+    ],
+    "35": [
+     22,
+     70
+    ],
+    "39": [
+     21,
+     42
+    ],
+    "40": [
+     45,
+     57
+    ],
+    "44": [
+     18,
+     27
+    ],
+    "47": [
+     24,
+     31
+    ],
+    "49": [
+     37,
+     60
+    ],
+    "53": [
+     47,
+     64
+    ],
+    "57": [
+     19,
+     32
+    ],
+    "61": [
+     34,
+     63
+    ],
+    "64": [
+     12,
+     49
+    ],
+    "67": [
+     36,
+     62
+    ],
+    "70": [
+     20,
+     55
+    ],
+    "74": [
+     56,
+     59
+    ],
+    "75": [
+     54,
+     61
+    ],
+    "78": [
+     41,
+     65
+    ],
+    "81": [
+     35,
+     68
+    ],
+    "88": [
+     43,
+     53
+    ],
+    "89": [
+     13,
+     17
+    ],
+    "93": [
+     30,
+     52
+    ],
+    "94": [
+     25,
+     39
+    ],
+    "98": [
+     40,
+     69
+    ],
+    "99": [
+     16,
+     26
+    ],
+    "104": [
+     23,
+     38
+    ],
+    "108": [
+     15,
+     71
+    ],
+    "109": [
+     46,
+     66
+    ]
+   }
+  }
+ ],
+ "goldberg": {
+  "corners": 140,
+  "edges": 210,
+  "pentagons": 12,
+  "hexagons": 60,
+  "map_symmetry": "I, chiral"
+ }
+}

@@ -1,0 +1,5 @@
+  ok   moving the 60 normals off their mirrors opens the corners into GP(2,1) for eps of sign +1 and GP(1,2) for the other sign
+42 converged solutions, 40 with hexagon depth > R/2; largest |eps| among those: 3.692e-14
+  discarded degenerate root: R, theta, eps, h6 = [ 1.5       1.570796  0.663478 -0.      ]
+  discarded degenerate root: R, theta, eps, h6 = [ 2.        1.523642 -0.        0.776813]
+FINAL ok
