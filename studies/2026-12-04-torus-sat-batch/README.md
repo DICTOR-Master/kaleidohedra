@@ -248,3 +248,10 @@ Voronoi-Delaunay bipyramid construction.
   Hermeline 2009 (J. Comput. Phys. 228, 5763-5786) for the construction, Bunge-Botsch-Alexa 2021 for the statement; the paper does not state
   in words that these diamonds partition space (it is the basis of the DDFV method; for a Voronoi tiling it holds when each site-to-site
   segment meets its face, true for the hcp TRD faces). Bunge et al. themselves subdivide each such face diamond into simplicial diamonds.
+
+## Face-bipyramid screen, first case (DICTO 5 Dec "1 ok"; scripts/z_bipyramids.py + run_shapes.py, job zbipy, FINAL ok)
+- TRD rhombus bipyramid (rhombus face joined to the two hcp sites it separates; Hermeline's diamond): fills space, 3 copies per period,
+  lattice (3,0,0), (3,3,0), (1,1,2); independent check VERIFIED (414 pairs, 108 = 108, shifted copy fails with 14 overlaps).
+  It is CENTRALLY SYMMETRIC, so it is very likely a member of Goldberg's 8-V family (1981) and the same local shape as the fcc rhombic
+  diamond; treat as KNOWN until checked, not as new. Control: the trapezoid bipyramid found again (N = 6).
+- So of the two TRD face bipyramids, the trapezoid one (not centrally symmetric) remains the candidate new space-filler.

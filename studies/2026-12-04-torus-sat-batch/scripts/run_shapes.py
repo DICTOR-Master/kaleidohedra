@@ -25,8 +25,8 @@ shapes = {}
 for k, cl in enumerate(json.load(open(GJ))['classes']):
     pcs = [np.rint((np.array(V) + c0) @ Ai.T).astype(np.int64) for V in cl['pieces']]
     S = corners(pcs)
-    name = {0: 'a_octahedron', 1: 'b_prism_control', 2: 'c_hexahedron', 3: 'd_octahedron_pentagon', 4: 'e_truncated_prism'}[k]
-    if k == 4: continue                                                     # plan A: already known to tile (column blocks)
+    name = cl.get('name') or {0: 'a_octahedron', 1: 'b_prism_control', 2: 'c_hexahedron', 3: 'd_octahedron_pentagon', 4: 'e_truncated_prism'}[k]
+    if not cl.get('name') and k == 4: continue                                                     # plan A: already known to tile (column blocks)
     if os.environ.get('SHAPES') and name not in os.environ['SHAPES'].split(',') + ['b_prism_control']: continue   # the control always runs
     T = []; seen = set()
     for g in G:
@@ -83,5 +83,5 @@ if __name__ == '__main__':
             summary[name] = {'copies': ncop, 'tiles': found is not None, 'first': found, 'lattices_tried': tried, 'NMAX': NMAX}
             say(f'SUMMARY {name}: ' + (f'SAT at N={found[0]} lattice {found[1]}' if found else f'no tiling up to N={NMAX} ({tried} lattices)'))
     json.dump(summary, open(os.path.join(DATA, f'summary_N{NMAX}.json'), 'w'), indent=1)
-    ok = summary.get('b_prism_control', {}).get('tiles', False)
-    say('CONTROL prism found: ' + str(ok)); say('FINAL ok' if ok else 'FINAL FAIL')
+    ok = summary.get('b_prism_control', summary.get('trd_trapezoid_bipyramid_control', {})).get('tiles', False)
+    say('CONTROL (prism or trapezoid bipyramid) found: ' + str(ok)); say('FINAL ok' if ok else 'FINAL FAIL')
