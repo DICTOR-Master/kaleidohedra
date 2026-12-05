@@ -37,3 +37,14 @@ golden-angle point set; rhombic tilings in phyllotaxis: arXiv:1701.01361 ("Rhomb
 - Design reading: between two shells with the same counts the pieces over each fruitlet are prisms/frusta that continue one another;
   where the counts step up the triangulation flips, so pieces change neighbours: Scutoid-Frusta. Fruitlets with five neighbours appear
   only at such steps, and a five-sided frustum (5 sides + top + bottom) is a heptahedron.
+
+## A single chain of one piece on a helix (DICTO 5 Dec: "a DNA chain with Scutoid-Frusta, how would we start"; "A first")
+scripts/helix_chain.py (jobs helix and foreground scans; data/helix_chain*.json/png). Double precision; design pictures.
+Piece = Voronoi cell of the helix points p_k (radius 1, turn a, rise h per step) capped outside by the plane at distance 1.6 across the
+radial direction of p_k; the screw carries each piece onto the next (all congruent, flat faces, one twisted column).
+- Turn 36 deg (B-DNA), rise 0.34: 19 faces, neighbours +-1 ... +-9 (long thin wedges, the 10-step near-repeat shows); rise 1: 13 faces.
+- Golden angle: the neighbours are FIBONACCI steps, and the face count falls through them as the rise grows:
+  rise 0.10: +-1,2,3,5,8 (11 faces); 0.24: +-1,2,3,5 (9); 0.58 to 1.5: +-1,2,3 (7 faces: a HEPTAHEDRON); 1.5+: +-1,2 (5).
+- Scutoid character (different neighbours near the axis and far out): yes at rise 0.34 (9 faces; +-1 lost on the outer part); the
+  heptahedral range shows the same neighbours throughout in this test (a twisted heptahedral piece, not a scutoid; my inner/outer split by
+  the helix radius is crude above rise 1.2 and is not used there).

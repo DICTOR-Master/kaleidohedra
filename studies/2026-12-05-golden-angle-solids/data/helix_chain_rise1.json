@@ -1,0 +1,71 @@
+{
+ "rise_h": 1.0,
+ "cap_R": 1.6,
+ "chains": [
+  {
+   "turn": "B-DNA turn 36 deg",
+   "faces": 13,
+   "neighbour_steps": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cap_face_corners": 4,
+   "steps_touched_inside_helix_radius": [],
+   "steps_touched_outside": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "scutoid_character": true
+  },
+  {
+   "turn": "golden angle 137.5 deg",
+   "faces": 7,
+   "neighbour_steps": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+   ],
+   "cap_face_corners": 6,
+   "steps_touched_inside_helix_radius": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+   ],
+   "steps_touched_outside": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+   ],
+   "scutoid_character": false
+  }
+ ]
+}
