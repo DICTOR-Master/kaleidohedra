@@ -190,3 +190,18 @@ RENDER-trd-Z-clusters.png, neighbours in two tones). Open: do (a), (c), (d) fill
 - Scope: orientations of the hcp frame only, translations on the grid. Prior art: to check against Goldberg, hexahedra (1977) and
   octahedra (1981), within Project Residual Goldberg.
 - 2026-12-05 renders of the three verified tilings (DICTO "render the three tilings please"; job zrtil, FINAL ok): figures/RENDER-trd-Z-octahedron-tiling.png, -hexahedron-tiling.png, -eightfaced-tiling.png (render_tiling.py now reads the solids from data/shapes/templates.json); copies in papers-to-read.
+
+## CREDIT CORRECTION (5 Dec, from Residual Goldberg step 2a, study 2026-12-05-residual-goldberg, exact check scripts/step2a_check.py)
+- The hexahedron (c) is Goldberg's 6-II-0 (On the space-filling hexahedra, 1977, pp. 100 and 103): a truncated prism of rhombic
+  section (60 deg rhombus of side 1/sqrt3) with a plane of symmetry and rhombic bases (side sqrt6/4), parallel edges 0, 1/sqrt6,
+  1/sqrt6, 2/sqrt6. It is a known space-filler; our tiling confirms it, it is not new.
+- The TRD trapezoid pyramid is exactly HALF of (c), cut by its mirror plane through the zero-length edge. So the pyramid's filling
+  of space follows directly from Goldberg 1977. The pyramid itself is still not among his listed pentahedra (1972, 1974); every
+  write-up must credit Goldberg 1977 for the filling. The earlier line "Prior art ... not found in the sources checked" stands only
+  for the pyramid as a listed shape, not for its space-filling.
+- The 8-faced solid (d) is a member of Goldberg's 8-XXIII construction (On the space-filling octahedra, 1981, p. 332: two 7-XXIX
+  pieces joined at their bases), at cut points one third along the prism edges and equal heights; Goldberg gives no cut fraction, so
+  (d) is a parameter value of his construction.
+- The octahedron (a) of 8 triangles is in none of his held tables: his only all-triangle octahedron 8-V (1981, p. 329) is centrally
+  symmetric in every member, and (a) is not. (a) remains the candidate new space-filler of this study, subject to the remaining
+  sources (Schmitt 2016 dissertation, Danzer-Grunbaum-Shephard 1983) not yet read.
