@@ -147,3 +147,7 @@ DICTO named the first certified closing die "Penta-die": all 72 faces are pentag
   conway program). Still to do: a full corner-face isomorphism check (counts and degrees match; the incidence pattern itself not yet compared).
   So the Penta-die = a fair (equal-solid-angle) realisation of the quinto dodecahedron; the earlier "not among standard operations" line holds
   only for the basic operators, not for Hart's extended set.
+- 5 Dec (DICTO: "its Vacuus may be of interest too"): the Penta-die's Vacuus (planes through the centre and each edge): 180 edges lie in
+  45 planes, of which 15 are the icosahedral mirrors (all 15) and 30 are not (4 edges per plane on average). Centre pyramids: 72 (one per
+  face: 12 regular pentagonal + 60 irregular); heptahedra: 60 (mirror pairs); the two counts do not match (DICTO's presumption), as the
+  heptahedra cut across faces. Double precision.
