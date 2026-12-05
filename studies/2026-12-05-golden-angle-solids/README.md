@@ -117,3 +117,8 @@ Double precision (closed form for the swap radii: rho = h sqrt((b^2 - a^2)/(d_a^
   depth steps (2000), so not a counting-step artefact. Likely cause: several cells on one circle at the same depth (a degenerate event,
   counted here as its net change of neighbours, which is smaller than a sequence of single swaps). Next: count with a tiny generic
   perturbation, and decide which count the paper states. At half-width: 60, 130, 242 (the straight joining is no longer the cheap one).
+- Nudged (job mismj; every seed moved by a generic 1e-5 of the spacing, so no two swaps share a depth; data/cube_mismatch_{12,16}_nudged.json):
+  12x12: 12, 24, 36, 48, 60; 16x16: 16, 32, 48, 64, 80, 96, 112 for j = 1 .. n/2 - 1. LAW (numerical, all patterns tested): a shear by j
+  columns costs exactly n j single neighbour swaps (one per row per column of slide) below half-width; the 16x16 shortfalls (31, 63, 78) were
+  simultaneous swaps counted as net changes. Rigid shifts: 0. At half-width the cost jumps (nudged: 140 on 12x12, 249 on 16x16).
+  To prove exactly for 'Scutoid-Frusta: What a Mismatch Costs'.

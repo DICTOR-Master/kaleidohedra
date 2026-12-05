@@ -12,6 +12,8 @@ from PIL import Image, ImageDraw, ImageFont
 PRE, LOGO = sys.argv[1:3]
 n, m = int(os.environ.get('NCOL', 8)), int(os.environ.get('NROW', 8)); W = 1.0; dx = W / n; dy = dx * 3 ** 0.5 / 2; Hc = dy * m
 A = np.array([[(i + 0.5 * (j % 2)) * dx, j * dy] for j in range(m) for i in range(n)])
+JIT = float(os.environ.get('JITTER', 0))   # 5 Dec: a tiny generic nudge of every seed, so no two events happen at the same depth
+if JIT: A = A + JIT * dx * np.random.default_rng(7).standard_normal(A.shape)
 def wrap(P): return np.c_[P[:, 0] % W, P[:, 1] % Hc]
 def edges(P):
     imgs = []; idx = []          # unwrapped positions (5 Dec fix: wrapping relabelled edges as cells crossed the boundary)
