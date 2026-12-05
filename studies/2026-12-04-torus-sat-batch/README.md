@@ -240,3 +240,11 @@ Voronoi-Delaunay bipyramid construction.
   summaries only, NOT yet read; the exact definition (convex hull of face and the two centres) and the partition statement must be read in
   Hermeline 2009 or Bunge et al. 2021 before citing. A crystallographic or older geometric source (Voronoi/Delone era) may exist and would
   be the better credit; not found yet.
+- Bunge, Botsch, Alexa 2021 now READ (sections 1, 3, 6.2; library cited/bunge-botsch-alexa-2021-diamond-laplace.pdf). Section 6.2, p. 8:
+  "The canonical choice for a diamond in a volumetric mesh would be associated with a dual edge (l, r) with endpoints x_l, x_r. These two dual
+  vertices, together with the primal vertices x_1, ..., x_n of the face f = *(l, r) that is dual to (l, r), define a region that is bounded by
+  two triangle fans spanned by x_l or x_r and two neighboring vertices x_i, x_{i+1} of the face f ... (as done in [Her09])." With the Voronoi
+  cells as the primal mesh and the sites as dual vertices, this region is exactly our bipyramid over a Voronoi face. Credit at write-up:
+  Hermeline 2009 (J. Comput. Phys. 228, 5763-5786) for the construction, Bunge-Botsch-Alexa 2021 for the statement; the paper does not state
+  in words that these diamonds partition space (it is the basis of the DDFV method; for a Voronoi tiling it holds when each site-to-site
+  segment meets its face, true for the hcp TRD faces). Bunge et al. themselves subdivide each such face diamond into simplicial diamonds.
