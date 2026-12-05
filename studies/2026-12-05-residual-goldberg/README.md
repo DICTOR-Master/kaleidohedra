@@ -504,3 +504,14 @@ Bearing on our work: the same equilateral-prism column as the TRD trapezoid-pyra
 with points stepped along the edges; Goldberg's fibres stack by translation and screw, our column by half-turns (study 2026-12-04-torus-sat-batch).
 Gap noted: the free "sliding and rotation" of double layers (p. 352) gives uncountably many tilings, a natural source of non-periodic tilings by
 one tetrahedron; to be compared with the bridge aim (periodic vs aperiodic).
+
+## Narcissus against Goldberg's 10-XII (5 Dec, DICTO "Narcissus is Goldberg's"; "1 ok")
+- Combinatorial type matches 10-XII (1982 decahedra; checked 5 Nov). Goldberg's construction (1982, p. 41): 10-XII = 7-XXIX joined at its
+  lateral face with its mirror image; 7-XXIX = 1/6 of an equilateral triangular prism (1978, p. 179: "Doubly truncated quadrilateral prism,
+  F42, 12 edges"; the division is shown only as a drawing, no fraction given).
+- Narcissus splits by its mirror plane through a mid corner into two mirror heptahedra with 7 faces (4 triangles, 3 quadrilaterals) and
+  12 edges, volume sqrt2/8 each: the structure of 10-XII.
+- Volume coincidence checked and REJECTED as a decomposition: three Narcissi have the volume of the equilateral prism of side sqrt3 and height
+  sqrt(2/3), but Narcissus does not fit inside that prism (its hexagon's corners reach radius 1/sqrt3, beyond the prism's inradius 1/2).
+- So the metric identity of Narcissus with Goldberg's drawn 10-XII is still OPEN: it needs the exact division of the triangular prism into
+  six 7-XXIX (to be reconstructed from his drawing and the analogous 7-XXVII, 1/8 of a square prism, McPherson's division).
