@@ -20,7 +20,12 @@ test('the generated recipes are the ones krp-core gives', () => {
   const same = (e, f) => e.shape === f.shape && e.position.every((x, i) => Math.abs(x - f.position[i]) < 1e-9) && e.quaternion.every((x, i) => Math.abs(x - f.quaternion[i]) < 1e-9);
   body.forEach((e, i) => { assert.ok(same(e, B.entries[i]), `body ${i}`); assert.ok(same(e, S1.entries[i])); });
   shell1.forEach((e, i) => assert.ok(same(e, S1.entries[360 + i]), `shell ${i}`));
-  for (const k of [B, S1]) { assert.equal(k.ordered, true); assert.equal(k.group, 'pentaDie'); assert.ok(k.labelKey.startsWith('pentaHepta.kit.')); }
+  const { flips } = pentaDieRecipes(), BF = PENTA_DIE_KITS['pentaDie.body_flips'], BFS = PENTA_DIE_KITS['pentaDie.body_flips_shell1'];
+  assert.equal(BF.entries.length, 720); assert.equal(BFS.entries.length, 1800);
+  body.forEach((e, i) => { assert.ok(same(e, BF.entries[i])); assert.ok(same(e, BFS.entries[i])); });
+  flips.forEach((e, i) => { assert.ok(same(e, BF.entries[360 + i]), `flip ${i}`); assert.ok(same(e, BFS.entries[360 + i])); });
+  shell1.forEach((e, i) => assert.ok(same(e, BFS.entries[720 + i]), `flips + shell ${i}`));
+  for (const k of [B, S1, BF, BFS]) { assert.equal(k.ordered, true); assert.equal(k.group, 'pentaDie'); assert.ok(k.labelKey.startsWith('pentaHepta.kit.')); }
 });
 
 test('one step at a time: after the first pieces, the ghost is the next entry', () => {
