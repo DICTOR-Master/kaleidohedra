@@ -314,3 +314,179 @@ prism-cutting (M3) used only screws, never half-turns about axes across the pris
 - Gap 1 batch plan: list the cells, their centres and pyramid classes; pilot with the 12-V and 12-II cells (closest to 12-VI).
 - Literature check before any claim on the pentagonal pyramid: Schmitt (2016) survey and the stereohedron literature since 1980.
 - Record each settled gap in the Concordance with Goldberg's symbol as the cross-reference.
+
+---
+
+## Step 2a: our solids against Goldberg's tables; the pentagonal pyramid literature (5 Dec 2026)
+
+**Purpose.** Decision 3: say for each of the three new space-fillers of study 2026-12-04-torus-sat-batch (plan B shapes
+(a), (c), (d); corners in its `data/shapes/shape_table.txt`, hcp distance 1) whether it is congruent or similar to a polyhedron
+in Goldberg's tables. Decision 2 (literature part): the status of the space-filling pentagonal pyramid after 1980, and the cells
+whose centre-to-pentagon pyramids can be put to the torus search. Pass condition: every verdict checkable from the stated
+combinatorial type, Goldberg's own definition of the class, and an exact corner-by-corner (or invariant) comparison.
+Exact checks: `scripts/step2a_check.py` (integer and rational arithmetic only; run `python3 -I step2a_check.py`).
+Combinatorial types: Federico numbers by the number of spanning trees (Federico 1975, Table I, column "Complexity": "the number
+of spanning trees of the graph") and the automorphism-group order.
+
+### Verdicts
+
+| shape | type (Federico) | verdict |
+|---|---|---|
+| (a) octahedron, 8 triangles, 6 corners all of degree 4 | F300 (complexity 384, automorphisms 48) | **not in any held table** |
+| (c) hexahedron, 2 triangles + 4 quadrilaterals, 7 corners | F8, 42-16 (complexity 224, automorphisms 4) | **Goldberg 6-II-0** (1977), the member with 60° rhombic section |
+| (d) octahedron, 5 triangles + 2 quadrilaterals + 1 pentagon, 8 corners | F271, 125-44 (complexity 1122, automorphisms 2) | **Goldberg 8-XXIII construction** (1981), member with cut fraction 1/3 and equal heights; see the caveat |
+
+**(a) Not in Goldberg's tables.** Among all of Goldberg's tabulated octahedra (G81o table; G82d adds only 8-XXXIX, F235) the
+only one with face formula 8 (eight triangles) is 8-V, "Deformed equilateral octahedron, F300, 12 edges, 8-60" (G81o p. 329).
+By its construction (G81o §3, pp. 324-325) 8-V is two square pyramids of a cube (centre to face) joined at the square, then
+"deformed in the same way by an expansion or a compression along the line x = y = z": a linear image of a centrally symmetric
+octahedron, hence centrally symmetric for every value of the parameter (a similarity is also linear). In (a) the midpoints of the
+three pairs of opposite corners are three different points (A+F, B+E, C+D differ; script), so (a) is not centrally symmetric and
+is no member of 8-V, nor similar to one. The half of 8-V (8-XXIX, F191) and all other octahedra have other types. G76 (eight-faced
+fragments of the octagon-ten) and G78 p. 183 (an "infinite family of eight-faced space-fillers" from 7-XXX) are tabulated, where
+at all, in G81o (8-X, 8-XI) or not at all (the 7-XXX family has no table entry to compare with; its pieces come from a hexagonal
+prism and contain parts of its faces, not an all-triangle octahedron, by the description).
+
+**(c) Goldberg's 6-II-0.** Goldberg's class (G77 §3, p. 103): "Every truncated prism of rhombic section with a plane of symmetry
+and with rhombic bases is a space-filler, and is shown as 6-II. Two of these can be joined at congruent bases to make an inclined
+prism." 6-II-0 (G77 p. 100): "Truncated rhombic prism, 11 edges, 1/2 of rhombic prism" (figure `figures/goldberg1977-p100-6-II.png`:
+the two bases meet in a point on the hidden edge). Checks on (c) (script): its three parallel edges BC, DE, FG and the corner A
+are the lateral edges (lengths 1/sqrt6, 1/sqrt6, 2/sqrt6 and 0); the normal section is a rhombus of side 1/sqrt3 with angle
+120° at A; both bases GEAC and BADF are rhombi of side sqrt6/4; it has two mirror planes (Z -> -Z, and the plane through A and FG).
+So (c) satisfies every condition of the class, with one lateral edge reduced to zero (11 edges): **6-II-0 with rhombus angle 60°,
+the vanishing edge at an obtuse corner, lateral edges 0, a, a, 2a (a = 1/sqrt6) along the short diagonal**, up to scale. The
+other 11-edge hexahedra are excluded by dihedral angles: (c) has only 60° and 120°, while 6-III-0 (rectangular section), 6-IV-0
+and 6-V-0 (square section), 6-VIII (half-planes at 120° meeting a centre plane at 90°) and 6-XX-1 (isosceles right triangle
+section) all have a 90° dihedral. Control: the half-turn about the line CE (in the base GEAC) carries a copy onto the base, and
+the pair has all four lateral edges 2/sqrt6 with parallel bases, i.e. an inclined rhombic prism, as Goldberg says.
+
+**Consequence for the trapezoid pyramid (corrects the scope of a claim in 2026-12-04).** The TRD trapezoid pyramid is the half of
+(c) cut by the mirror plane through A, F, G (apex A, base BCGF). So the pyramid is **one half of Goldberg's 6-II-0 by a mirror
+plane** (his method M2a), and its space-filling follows from G77 at once; the two halves are mirror images and each is achiral,
+so they are congruent. The pyramid itself is still not one of his tabulated pentahedra: G72's 5-II-1/5-II-0 is the half of a
+doubly truncated rhombic prism whose end triangles are placed differently (Table II part 1: dihedrals gamma, pi - gamma at AB, BC
+but pi - gamma, gamma at DE, EF, and DE = b, FD = c; in the pyramid the two ends carry the same dihedrals, 60° and 120°, and the
+cut edges have equal lengths in matching places), and the other pentahedra were excluded in 2026-12-04 (a'). The statement there
+"Prior art for the trapezoid pyramid alone: not found" stays true for the piece as a listed polyhedron, but its filling property
+is a direct consequence of Goldberg 1977 and must be credited to that construction in any write-up. The same halving of every
+6-II-0 (any rhombus angle) gives a one-parameter family of space-filling trapezoid pyramids not in his tables.
+
+**(d) Goldberg's 8-XXIII construction.** By type, (d) is F271; Goldberg's F271 entries are 8-XXI, 8-XXII, 8-XXIII (G81o p. 332:
+"join of two 7-XXVII / 7-XXVIII / 7-XXIX of different heights"; figure `figures/goldberg1981o-p332-8-XXI-XXIII.png`), and
+F265 (8-XXXIV) has the same face and vertex formulas but another graph (complexity 1008, Federico p. 480,
+`figures/federico1975-p480-F261-F271.png`).
+- *The construction, read from G78.* 7-XXVII (G78 p. 182): "A square prism can be divided into eight congruent heptahedra by 16
+  triangles which have a common vertex at the center of the prism. These triangles pass through midpoints or one-fourth points of the
+  edges of the prism. Four triangles have a common vertex at the center of one square face, and four other triangles have a common
+  vertex at the center of the opposite square"; 7-XXIX is "a similar division of the equilateral triangle prism into six congruent
+  heptahedra" (`figures/goldberg1978-p179-7-XXIX.png`). Fitting the cube drawing of 7-XXVII (its edge ticks mark quarter points)
+  gives the piece at a bottom corner c: corners c; the point at fraction f of the bottom edge c->c1; the point at fraction 1 - f
+  of the bottom edge c->c2; the bottom-face centre B; the prism centre O; the midpoint m of the lateral edge at c; and the point
+  at fraction f of the top edge above c->c2 (square: f = 1/4). The bottom-face centre carries a pinwheel of n triangles O, B,
+  (point at fraction f). Its 7 faces: three prism-face parts, two pinwheel triangles, the triangle O, q2, X and the quadrilateral
+  q1, O, q2, m, which is planar for every f (the midpoint of q1 q2 lies on the line m O). Our check (not in Goldberg): for the
+  triangle, square and hexagon prisms the piece is convex with exactly 1/(2n) of the prism volume for every 0 < f < 1/2, and the
+  faces match between neighbours, so the division works for every such f and every height. Ten of the 12 visible edges and all 7
+  corners of the 7-XXIX drawing match this piece (corner degrees included).
+- *The join.* The only face of a 7-XXIX piece independent of the prism height is the base quadrilateral c, q1, B, X; joining two
+  pieces there (one reflected) merges coplanar faces into: triangle m1 q1 m2, pentagon m1 q2' X q2'' m2 (in a side plane of the
+  column), the two vertical triangles O1 q1 O2 and O1 X O2 (meeting along the column axis), and quadrilaterals q1 O1 q2' m1,
+  q1 O2 q2'' m2 and triangles O1 q2' X, O2 q2'' X: 5 triangles, 2 quadrilaterals, 1 pentagon, 8 corners, F271, as Goldberg states.
+- *Corner-by-corner match (script, exact).* With column edge BC (dihedral 60°), triangle side s = sqrt3 (the distance from line
+  BC to line DE is 1 = s/sqrt3), f = 1/3 and h1 = h2 = 1/(2 sqrt6): q1 = A, X = H, m1, m2 = C, B, O1, O2 = E, D, q2', q2'' = G, F.
+  The column axis is DE (dihedral 120°, the angle between consecutive pinwheel triangles); the join plane is Z = 0, the mirror
+  plane of (d). All eight corners coincide, so (d) is congruent to this member (not merely similar).
+- *Caveat (stated, not hidden).* (i) Goldberg gives no cut fraction for the triangular prism; "similar division" to 7-XXVII with its
+  "midpoints or one-fourth points" may mean f = 1/4. A fit of his 7-XXIX drawing gives f about 0.28 (the 7-XXVII drawing, known
+  f = 1/4, fits 0.29), so the drawing does not decide between 1/4 and 1/3. (ii) His caption says "of different heights"; ours are
+  equal. In G82e p. 299 he writes for the analogous fusion "of the same height or of different heights", so equal heights belong to
+  his construction. **Verdict: (d) is a parameter value (f = 1/3, h1 = h2) of Goldberg's 8-XXIII construction; it is his drawn
+  instance only if his 7-XXIX uses one-third points.** It is not new as a space-filler of a known construction.
+
+Known non-Goldberg space-fillers: none of (a), (c), (d) appears in Grünbaum-Shephard 1980, in Wikipedia "Space-filling
+polyhedron" (READ 5 Dec 2026) or in MathWorld "Space-Filling Hexahedron" (READ 5 Dec 2026; it shows no pentagonal pyramid and none
+of our shapes). So (a) remains the only one of the three not found in the sources checked.
+
+### The space-filling pentagonal pyramid: status
+
+- Goldberg 1977, p. 99: "There are seven varieties of general convex hexahedra [5]. Six of these are found among the space-filling
+  hexahedra. The seventh, the pentagonal pyramid, is not represented among the space-filling hexahedra."
+- Grünbaum and Shephard 1980, p. 959 (READ): "However, it appears to be unknown whether there exists any stereohedron which is a
+  pentagonal pyramid. It is not even known whether there is any (locally finite) tiling of E3 in which each tile is a pentagonal
+  pyramid, without any requirement of congruence!" (Their "stereohedron" is an isohedral convex polyhedron, p. 953; the question
+  for monohedral, not necessarily isohedral, tilings is equally open in their text.)
+- **The weaker question (no congruence) is settled:** E. Schulte, Tiling three-space by combinatorially equivalent convex
+  polytopes, Proc. London Math. Soc. (3) 49 (1984) 128-140: for every convex 3-polytope there is a locally finite tiling of E3 by
+  polytopes combinatorially equivalent to it (not face to face in general). Seen through the abstract-level statements in
+  Schulte's survey (arXiv:1005.3836, READ: "in ordinary space E3 every convex polyhedron is a combinatorial space-filler") and in
+  Harriss, Schattschneider and Senechal, Tilings, Handbook of Discrete and Computational Geometry, 3rd ed. (2017), ch. 3 (READ,
+  preliminary version): "in E3, every convex 3-polytope is the combinatorial prototile of a monotypic tiling [Sch84a]". The
+  face-to-face version for simplicial polytopes: Grünbaum, Mani-Levitska and Shephard, J. London Math. Soc. (2) 29 (1984) 181-191
+  (does not cover the pentagonal pyramid, which is not simplicial). Schulte 1984 itself: publisher page refused (HTTP 403), not read.
+- **The congruent question (a pentagonal pyramid filling space with congruent copies) : no settlement found** after 1980 in the
+  sources checked, which say nothing on it (Schulte 2010 survey, Handbook ch. 3 2017, MathWorld, Wikipedia, arXiv full search).
+  Not reached: M. Schmitt, On Space Groups and Dirichlet-Voronoi Stereohedra, dissertation, FU Berlin 2016,
+  doi:10.17169/refubium-14374 (the "Schmitt survey"; the author is Moritz Schmitt, not Peter Schmitt; repository page behind a
+  bot check, not read); Danzer, Grünbaum and Shephard, Does every type of polyhedron tile three-space?, Structural Topology 8 (1983)
+  3-14 (not found on line in this session; the Structural Topology archive should hold it).
+  Status line: **open as far as checked (Grünbaum-Shephard 1980 p. 959; no later settlement found); the non-congruent version was
+  answered by Schulte 1984.**
+
+A direct route found while reading (an idea, to be tested, not a result): a hexagonal pyramid whose base is centrally symmetric and
+whose apex lies over the base centre has a 2-fold axis; any plane through the axis that cuts two opposite base edges divides it
+into **two congruent pentagonal pyramids** (Goldberg's M2a). So any space-filling hexagonal pyramid of that kind gives a
+space-filling pentagonal pyramid. The hexagonal pyramid does not appear among Goldberg's 16 heptahedron types (G78: no hexagonal
+pyramid in the table).
+
+### Candidate cells for the torus search (ranked)
+
+Exactness note: a Voronoi cell of points with rational coordinates has rational corners, so every Voronoi candidate below is exact
+in a cubic integer frame; the generator lies inside its own cell, so all centre pyramids exist. Face counts and pyramid classes
+below are a double-precision SCREEN (scipy Voronoi on 5 x 5 x 5 cells, corners rationalised with error below 1e-16); recompute
+exactly before use. Our search tool currently works in the hcp frame; the cubic candidates need a cubic frame.
+
+1. **A15 (Cr3Si / beta-W type, Pm-3n), site 2a, Voronoi cell = the pyritohedral dodecahedron of the Weaire-Phelan structure
+   (planar-faced version): 12 pentagons, one pyramid class of 12.** Points 2a (0,0,0), (1/2,1/2,1/2); 6c (1/4,0,1/2) and the
+   five like it; corner denominators 16, 24, 32. Source of positions: the standard A15 structure; the foam: D. Weaire and R. Phelan,
+   Phil. Mag. Lett. 69 (1994) 107-110 (cited, not opened here). Single class: the cleanest test.
+2. **Halves of the truncated octahedron's hexagonal pyramids** (centre of 14-I to a regular hexagon, cut through the axis and two
+   opposite edge midpoints): two congruent pentagonal pyramids by construction; corners rational (truncated octahedron corners are
+   the permutations of (0, ±1, ±2)). Also the hexagonal-prism centre pyramids halved the same way (exact in an affine frame).
+3. **C15 (MgCu2, Fd-3m), site 8a, Voronoi cell Z16: 12 pentagons + 4 hexagons, one pentagonal-pyramid class of 12.** Points 8a
+   (1/8,1/8,1/8), (7/8,3/8,3/8) + F; 16d (1/2,1/2,1/2), (1/4,3/4,0), (3/4,0,1/4), (0,1/4,3/4) + F; denominators 48, 80, 96.
+4. **Goldberg's nine-faced capped cube cell** (G81d p. 80: "four rhombs, four pentagons and a square"): one class of 4 pentagonal
+   pyramids for any apex on the 4-fold axis, a one-parameter family; rational for a rational corrugation height. Exact coordinates
+   to be built from his recipe (layer of cubes, second layer shifted by half a cube, interface corrugated).
+5. **A15 site 6c, Voronoi cell (Weaire-Phelan tetrakaidecahedron, planar version): 12 pentagons + 2 hexagons, two classes (8 + 4).**
+6. **C15 site 16d, Voronoi cell Z12: 12 pentagons, two classes (6 + 6).**
+7. Prisms on Goldberg's pentagon pavers (7-I to 7-XL; pentagon types 1-15): centre to pentagonal end face; infinite families,
+   exact for rational pentagons; apex inside.
+8. Goldberg's 13-I, 13-II, 14-V (G79): cells with pentagonal faces; coordinates to be built from his recipes (not extracted here).
+9. Sigma (P4_2/mnm, 30 sites) and Z (Zr4Al3 type, P6/mmm, 7 sites) Frank-Kasper phases: their site coordinates have free
+   parameters (sigma x, z; Z the 4h height), so an exact cell needs an agreed ideal choice; lowest rank.
+
+### Sources checked (5 Dec 2026)
+READ (library, page images at 240-500 dpi where tables are drawings): Goldberg 1977 pp. 99-107 (text, table p. 100-103, figure
+of 6-II); Goldberg 1981 octahedra pp. 323-335 (text and all table captions; drawings p. 332); Goldberg 1978 pp. 175-184 (text of
+§§4-5, table p. 179 drawings of 7-XXV to 7-XXX); Goldberg 1972 Table II part 1 (5-II rows); Federico 1975 Table I (rows 4-10, 252-301,
+column definitions p. 481) and Fig. 3 p. 480 (diagrams 253-276); Grünbaum-Shephard 1980 pp. 953, 959. Skimmed (grep of text):
+Goldberg 1976 §§3-4, 1979, 1980, 1981 dodecahedra p. 80, 1982 enneahedra p. 299.
+Web, 5 Dec 2026, queries: "tiling space with pentagonal pyramids stereohedron solved"; "Peter Schmitt survey space-filling
+polyhedra open problems pentagonal pyramid"; "Tiling three-dimensional space with polyhedral tiles of a given isomorphism type
+Schulte 1984"; "Schmitt 2016 space-filling polyhedra Dirichlet stereohedra ..."; "pentagonal pyramid space-filler OR stereohedron
+..."; "mathoverflow tile space congruent pentagonal pyramids"; "Grünbaum Mani-Levitska Shephard 1984 pyramid ..."; "Danzer Grünbaum
+Shephard Does every type of polyhedron tile three-space ..."; arXiv API abstract search "pentagonal pyramid" (3 hits, none on
+tiling); OEIS search "space-filling hexahedra" (no hit). READ: Schulte arXiv:1005.3836 (ar5iv text), Handbook DCG ch. 3 (2017
+preliminary PDF), Wikipedia Plesiohedron and Space-filling polyhedron, MathWorld Space-Filling Hexahedron, SeqFan thread "The
+space-filling n-hedron sequence" (E. Pegg, R. Houston, April 2026: counts compiled from Schmitt 2016; no pentagonal pyramid
+mentioned). Refused or blocked: Schulte 1984 (Wiley, 403), Grünbaum-Mani-Levitska-Shephard 1984 (BORIS, bot check), Schmitt 2016
+(Refubium, bot check).
+
+### LEADS
+- Credit line for any write-up of the trapezoid pyramid: its filling follows from Goldberg's 6-II-0 (1977) by halving; route this to
+  the 2026-12-04 study and to the paper that uses it before the draft reaches DICTO.
+- Fetch by hand (free): Schmitt 2016 dissertation (Refubium), Danzer-Grünbaum-Shephard 1983 (Structural Topology archive),
+  Grünbaum-Mani-Levitska-Shephard 1984 (BORIS open copy); check each for the pentagonal pyramid.
+- Torus search pilot: candidate 1 (A15 2a pyramid) and candidate 2 (half of the truncated-octahedron hexagonal pyramid) in a cubic
+  frame, with the cube's square pyramid as positive control.
+- Settle the 7-XXIX fraction question by reading a higher-resolution scan or the figure in another copy of G78.
