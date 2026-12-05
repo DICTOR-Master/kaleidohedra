@@ -421,3 +421,47 @@ tiling built on it, 5-I, 5-II-1, 5-VIII, 5-XI to 5-XIV, contains mirror copies, 
 reflection; `FillsSpace` allows all isometries, so the theorems stand, but "tiles with directly congruent copies
 only", true by the study's certificates, is not stated in Lean); his n and p counts as Lean statements; the Dehn
 invariants in Lean; no Palomar comparator run.
+
+## Palomar comparator: one definitions module (6 Dec 2026)
+
+**What failed.** Palomar's comparator (`lake comparator` with the toolchain's kernels, `scripts/verify-comparator.sh`
+copied from the Heptahedra entry) rejected the Part I entry: `Const does not match between challenge and target
+'GoldbergRevisited.goldberg5XIV0'`. The negative copy (5-IX hypothesis `a < 2` changed to `a < 3`) was rejected too,
+as it must be.
+
+**Why.** The definitions read word for word the same in `Challenge.lean` and in the library (the statement
+comparison passed), but their constants differed. Lean abstracts proof terms inside a definition into auxiliary
+constants named after the first definition of the file that needs one, and reuses them for later definitions of the
+same file. In `Challenge.lean` all 26 definitions are in one file, and the shared helper is
+`GoldbergRevisited.intShift._proof_1`; the library spread the same definitions over `Statement.lean`,
+`FamilyStatement.lean` and `PentaStatement.lean`, so `PentaStatement.lean` made its own `goldberg5I._proof_1`.
+Seen with `set_option pp.all true` and `#print` of each definition in both contexts.
+
+**Fix.** One library module, `GoldbergRevisited/Statement.lean`, holds the whole definitions block of
+`Challenge.lean` (from `namespace` to `-- END DEFINITIONS`) verbatim, in the same order, under the same header
+(`module`, `public import Mathlib`, `@[expose] public section`) and the same `open Set`. `FamilyStatement.lean` and
+`PentaStatement.lean` are deleted; `FamilyII.lean` and `PentaCuts.lean` import `Statement` instead. No theorem name
+or statement changed. Check: `pp.all` printing of all 26 definitions and of every `_proof_` helper constant gives
+identical output in the library and in `Challenge` (6,415 lines each; helpers `intShift._proof_1`,
+`goldberg5II0._proof_1`, `trdTrapezoidPyramid._proof_1`, `trdTrapezoidPyramid._proof_2`, `goldberg5XI._proof_1`
+in both).
+
+**Guard.** `scripts/compare_statements.py` now fails unless the definitions block of `Challenge.lean` occurs verbatim
+in `Statement.lean` and no other library module defines one of its names (on the old three-module layout it reports
+`FINAL FAIL (41)`; on the new one `theorems 28 definitions 25 FINAL ok`). The entry README says that
+`verify-comparator.sh` is the acceptance test.
+
+**Build.** Staged rebuild under the 14 GB cap, one module at a time: all modules exit 0; `Penta5V` 32 s (6.4 GB),
+`Penta5VI0` 1 min 4 s (9.6 GB), `Penta5VII` 1 min 34 s (12.8 GB), every other module under 30 s (at most 3.8 GB).
+`check-lean-sources.py` passes. `checks/Axioms.lean`: 80 results, all `[propext, Classical.choice, Quot.sound]`;
+the twelve expected-fail control files are still rejected by Lean.
+
+**Gate result** (job `gbgateA4`, 9 min 1 s in all). Entry: `lake comparator` exit 0, 7 min 58 s; con-ron accepts
+(44,876 declarations), nanoda accepts, Lean's default kernel accepts: "Your solution is okay!". Negative copy:
+rejected in 1 min 0 s with `Challenge and solution theorem statement do not match:
+'GoldbergRevisited.goldberg5IX_fillsSpace'`, its only change. Largest single process 0.84 GB resident.
+
+**Commits.** DICTO geometry library `fbd88c9` (`lib/GoldbergRevisited/Statement.lean` with all definitions,
+`FamilyStatement.lean` and `PentaStatement.lean` removed, the two imports, the stricter `compare_statements.py`,
+MANIFEST records; no remote, committed only). Lean project on the compute host updated in place (private). No
+Palomar submission.
