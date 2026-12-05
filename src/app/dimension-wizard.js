@@ -62,6 +62,7 @@ import { PENTA_DIE_KITS } from './penta-die-kits.js';
 import { heptaSliderPreviewEdges } from './hepta-slider-geometry.js';
 import { heptaStarsPreviewEdges } from './hepta-stars-geometry.js';
 import { heptaConesPreviewEdges } from './hepta-cones-geometry.js';
+import { pentaGpPreviewEdges } from './penta-gp-geometry.js';
 // + the DICTO Heptahedra recipes (DICTO 2026-12-02) and the Penta-die's programmed builds (DICTO 2026-12-05), each listed in its own family
 const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS, ...PENTA_DIE_KITS };
 const kitLabel = (k, L = getSettings().language) => (k.labelKey ? t(k.labelKey, L) : k.label);
@@ -975,7 +976,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
   // in the app the action belongs to (Polyhedraverse's shapes; DICTO's lattices by the door; worlds Kaleidohedra's).
   const go = (action, app = null, label = null) => {
     lastLabel = label; // the title when the lists don't name it
-    choose('3D', action, app ?? (/^tool:(poly(Shape|Kit):|hexoctKit|heptaSliderWorld|heptaStarsWorld|heptaConesWorld)/.test(action) ? 'polyhedraverse' : action.startsWith('tool:pieceType:') ? dictoOpen(action) : 'kaleidohedra'));
+    choose('3D', action, app ?? (/^tool:(poly(Shape|Kit):|hexoctKit|heptaSliderWorld|heptaStarsWorld|heptaConesWorld|pentaGpWorld)/.test(action) ? 'polyhedraverse' : action.startsWith('tool:pieceType:') ? dictoOpen(action) : 'kaleidohedra'));
   };
 
   // ---- DICTO: the dimensions, one open in place ----
@@ -1465,12 +1466,18 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
           ${previewSlot(heptaConesPreviewEdges)}
           <span class="dim-wizard-row-text"><span class="dim-wizard-label">${t('heptaCones.title', L)}</span><span class="dim-wizard-desc">${t('heptaCones.desc', L)}</span></span>
         </button>`;
+    // Penta-die ↔ Goldberg GP(2,1) (DICTO 2026-12-05, study; title a placeholder): first in the Penta-die family's section, beside the recipes (world-penta-gp.js).
+    const pentaGpCard = () => `
+        <button type="button" class="dim-wizard-card-btn dim-wizard-piece dicto-gold" data-penta-gp>
+          ${previewSlot(pentaGpPreviewEdges)}
+          <span class="dim-wizard-row-text"><span class="dim-wizard-label">${t('pentaGp.title', L)}</span><span class="dim-wizard-desc">${t('pentaGp.desc', L)}</span></span>
+        </button>`;
     const kits = key === DICTO_POLY.key && !picker ? [['cleo', 'wiz.poly.kitsCleo'], ['sets', 'wiz.poly.kitsSets'], ['stars', 'wiz.poly.kitsStars'], ['13', 'wiz.poly.kits'], ['octet', 'wiz.poly.kitsOctet']].map(([g, title]) => `<div class="poly-section" data-section="kits-${g}"><div class="poly-section-title">${t(title, L)}</div>
           <div class="dim-wizard-grid dicto-block" style="${style}">${kitCards(g)}</div></div>`).join('')
       : key === 'DICTO_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-hepta"><div class="poly-section-title">${t('wiz.poly.kitsHepta', L)}</div>
           <div class="dim-wizard-grid dicto-block" style="${style}">${heptaSliderCard()}${heptaStarsCard()}${heptaConesCard()}${kitCards('hepta')}</div></div>`
       : key === 'PENTA_DIE_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-penta-die"><div class="poly-section-title">${t('wiz.poly.kitsPentaDie', L)}</div>
-          <div class="dim-wizard-grid dicto-block" style="${style}">${kitCards('pentaDie')}</div></div>` : '';
+          <div class="dim-wizard-grid dicto-block" style="${style}">${pentaGpCard()}${kitCards('pentaDie')}</div></div>` : '';
     bodyEl.innerHTML = `
       ${back(L)}
       <div class="dim-wizard-sub"><b>${polyLabel(key)}</b> · ${t('wiz.poly.shapes', L)}</div>
@@ -1478,6 +1485,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     bodyEl.querySelectorAll('[data-kit]').forEach((el) => el.addEventListener('click', () => choose('3D', `tool:polyKit:${el.dataset.kit}`, 'polyhedraverse')));
     bodyEl.querySelector('[data-hepta-slider]')?.addEventListener('click', () => { lastLabel = t('heptaSlider.title', L); choose('3D', 'tool:heptaSliderWorld', 'polyhedraverse'); });
     bodyEl.querySelector('[data-hepta-stars]')?.addEventListener('click', () => { lastLabel = t('heptaStars.title', L); choose('3D', 'tool:heptaStarsWorld', 'polyhedraverse'); });
+    bodyEl.querySelector('[data-penta-gp]')?.addEventListener('click', () => { lastLabel = t('pentaGp.title', L); choose('3D', 'tool:pentaGpWorld', 'polyhedraverse'); });
     bodyEl.querySelector('[data-hepta-cones]')?.addEventListener('click', () => { lastLabel = t('heptaCones.title', L); choose('3D', 'tool:heptaConesWorld', 'polyhedraverse'); });
     mountPreviews();
     bodyEl.querySelector('.dim-wizard-back').addEventListener('click', () => { if (picker) { showShapePicker(); return; } openDim = '3D'; showDimensions(`[data-family="${key}"]`); });
