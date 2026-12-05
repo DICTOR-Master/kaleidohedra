@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>From the Platonic solids to the Penta-die</title>
+<link rel="stylesheet" href="../../paper.css">
+<style>h2{margin-top:5mm} table{font-size:8.6pt;width:100%;border-collapse:collapse} td,th{padding:2px 5px;vertical-align:top;border-bottom:0.3pt solid #ccc;text-align:left} th{background:#f3efe4}</style>
+</head><body>
+<img class="logo" src="../../dicto-logo.png" alt="DICTO">
+<h1>From the Platonic solids to the Penta-die<br><span style="font-size:0.7em;font-weight:normal">The DICTO Heptahedra, their shells, and the bridge to the Goldberg polyhedra</span></h1>
+<div class="meta"><b>DICTO</b> · working overview for DICTO, 6 December 2026 · draft for reading; with Claude (Anthropic).</div>
+
+<h2>1. One cut that makes a space-filler</h2>
+<p>Take a tetrahedron and keep one corner. Cut each of the other three corners off by a third, parallel to the opposite face. The piece left has seven faces: three small triangles where the corners were, three pentagons, and one hexagon. DICTO found that this piece fills space, and paper #126 proves it for <i>every</i> tetrahedron that is not flat: copies of the piece and of its point reflection (the piece turned over onto its own hexagon) fill space with no gaps (#126, Corollary 2, also proved in Lean). The general class was described by Michael Goldberg in 1978 as half of a parallelepiped (his 7-XVI); the cut-tetrahedron construction, its shells and its uses below are DICTO's. The regular piece is the one Conway and Torquato found in 2006.</p>
+
+<h2>2. One piece for each Platonic solid</h2>
+<p>Cut a Platonic solid into tetrahedra from its centre (each face split into triangles from its centre) and apply the cut to each: the dodecahedron gives 60 heptahedra, the icosahedron 20, the cube 24, the tetrahedron 4 and the octahedron 8. All the pieces of one solid are alike, so each solid has its own space-filling heptahedron, although only the cube itself fills space. Assembled, the pieces make the solid with small pits where corners were cut (8/9 of its volume). DICTO's shell rule then grows the build outward, each piece adding copies into the pits around it: for the dodecahedron 60, 180, 360, 600, … pieces per shell, with no collisions through seven shells. Each skin of the dodecahedron and icosahedron builds is a carbon cage made of heptahedra (C60, C240, C540; C20, C80, …), and for every Goldberg class a set of heptahedra does the same, the left- and right-handed classes included (C140, …) (#126, Theorem 8). The same cut works on the seven triangle-faced Catalan solids and on DICTO's Ogdoecontahedron.</p>
+
+<h2>3. The Penta-die</h2>
+<p>The Penta-die (DICTO's name) is the fair die that closes a gap in paper #35: 72 pentagonal faces, 12 regular on the five-fold axes and 60 others, every face equally likely. Its corner-and-face pattern is that of the quinto-dodecahedron of the extended Conway notation; its proportions are set by fairness. It has 120 symmetries, so its smallest identical sectors number 120 (60 with the same hand).</p>
+<table>
+<tr><th>Construction</th><th>Result</th></tr>
+<tr><td>Its 60 symmetry pieces (two mirror sectors joined)</td><td>60 identical heptahedra fill the die exactly but cannot fill space: three of their edge angles, all on the die's surface, can never close up around an edge (in double precision; the nearest miss is over 3 degrees).</td></tr>
+<tr><td>DICTO's cut (section 1)</td><td>360 heptahedra of 4 kinds (60 R, 60 S, 120 A and A′, 120 B and B′); each kind fills space by #126.</td></tr>
+<tr><td>DICTO's shell rule</td><td>shells of 1080, 2160 and 3600 pieces (360 × 3, 6, 10), no collisions; exactly six times the dodecahedron's counts.</td></tr>
+<tr><td>With the flips</td><td>the 360 flips fit; body, flips, shell 1 and its flips fill a ball reaching past the die's surface with no gaps or overlaps (checked by sampling).</td></tr>
+</table>
+
+<h2>4. The bridge to the Goldberg polyhedron GP(2,1)</h2>
+<p>The Penta-die has 30 corners where four faces meet. Splitting each into two corners joined by a short edge turns the 60 irregular pentagons into hexagons and gives the Goldberg polyhedron GP(2,1), the shape of the C140 fullerene (Goldberg 1937; the whirled dodecahedron of the extended Conway notation). There are exactly two consistent ways to split, giving the left- and right-handed GP(2,1): the Penta-die sits exactly halfway between the two hands (checked on the maps). In the layer between the Penta-die and GP(2,1), 60 cells change from pentagon to hexagon (Scutoid-Frusta, DICTO's term for such cells, not the 2018 biological "scutoids") and 12 stay pentagons. The change is shown in the app as a slider and as Hollow-straw pages beside the C60, C80 and C140 transformations.</p>
+
+<h2>5. Directions explored</h2>
+<p><b>The surface of the sun.</b> DICTO's earlier work on Scutoid-Frusta looked at layers of cells whose neighbours change with depth, a pattern with a real counterpart in the sun's granulation, the convection cells about 1000 km across that cover its surface in mostly hexagonal and pentagonal outlines. This was a direction of exploration and a source of images. None of the constructions here claims to represent the sun or its interior.</p>
+<p><b>Atoms.</b> The correspondence with carbon cages is geometric and exact: in #126 each heptahedron of a skin corresponds to one corner (one carbon position) of a cage, and GP(2,1) is the shape of the C140 cage. Whether real atomic structures follow these constructions (which cages actually form, their energies, or icosahedral atomic clusters in metals and quasicrystals) has not been investigated.</p>
+
+<h2>6. Open</h2>
+<p>Shell 2 with its flips filling without gaps; a proof that the Penta-die's growth never stops; a literature search for the Penta-die as the halfway point between the two hands of GP(2,1); a home paper for these results; a comparison with real atomic structures, if wanted.</p>
+</body></html>
