@@ -262,3 +262,10 @@ Table II, p. 439) with rhombus angle 120 deg: all ten squared corner distances m
 scripts/pentahedra.py there). The earlier lines here saying it is "not in Goldberg's pentahedra tables" are WRONG: they compared with his
 printed 5-II-0 row, which is misprinted (DE, EF, FD lengths and angles permuted; the printed row is not realisable). Credit at every use:
 Goldberg 1972, 5-II-0 (and its doubling 6-II-0, 1977). Nothing about the pyramid's filling of space is ours; our tilings confirm his.
+
+## Heptahedra from the trapezoid pyramid by cutting two corners: STOPPED (5 Dec, DICTO "1 ok": the base piece is Goldberg's 5-II-0, the normal channel exhausted)
+scripts/cut_pyramid.py, jobs cutpyr-pilot and cutpyr-full. Control: the uncut pyramid found (4 copies per period). Results, periods on the original
+grid, hcp frame orientations: cuts at 1/3: corners (1,2), (1,3), (3,4): no tiling at their first possible level (27 copies per period, 139 lattices
+each); corners (0,1), (0,3), (1,4): first possible level 81, not reached. Cuts at 1/2: corners (0,1): no tiling up to 24 copies (45 lattices);
+the other half-cuts not finished when stopped. Verdict: none of the tested two-corner-cut heptahedra tiles within this scope; one line for the
+'unknowns' of Goldberg's Space-Fillers Revisited. No further tiling searches on Goldberg's pieces or their variants (DICTO 5 Dec).

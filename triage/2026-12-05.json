@@ -148,12 +148,12 @@
    "id": "CUTP",
    "result": "heptahedra from the trapezoid pyramid with two corners cut: fill space?",
    "evidence": "dbb job cutpyr-full",
-   "certainty": "pending",
+   "certainty": "exact search, partial scope",
    "route": "B",
    "destination": "Goldberg Revisited if found",
-   "next": "job end",
+   "next": "one line in Goldberg Revisited unknowns",
    "decision": null,
-   "status": "running"
+   "status": "stopped (DICTO): base piece is Goldberg 5-II-0; no tiling in the tested scope"
   },
   {
    "id": "BSTT",
