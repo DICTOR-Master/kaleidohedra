@@ -1,0 +1,123 @@
+# The Penta-die cut into DICTO Heptahedra (5 December 2026)
+
+For DICTO, not for publication. Known: every tetrahedron with its three outer corners cut at a third (parallel to the
+opposite faces, one corner kept) fills space (#126, Corollary 2, Lean); the regular case is Conway and Torquato's (PNAS
+2006). New here: DICTO's construction of #126 applied to the Penta-die (DICTO's name; the first certified closing die of
+O ⊂ rTI, #35, study 2026-12-04-gap-R14-L4). Question answered: into how many kinds of heptahedra does the Penta-die break,
+and do they fill space? Answer: 360 tetrahedra of 4 kinds up to mirror (6 up to direct congruence); each gives a
+heptahedron (3 triangles, 3 pentagons, 1 hexagon); all four fill space by #126; two are achiral, two are chiral and fill
+space together with their mirror twins, which are themselves pieces of the Penta-die. Computation, checking and drafting
+with Claude (Anthropic).
+
+> **Status box.** Double precision on one representative member of the Penta-die (below); the counts, kinds and face
+> types hold for every member of the certified bracket (the die's type is constant there and the kinds follow from its
+> symmetry); the space filling is the theorem of #126, with a numeric control. No paper changed. Certified enclosures of
+> the coordinates were not made (see Limits).
+
+## Construction (#126, as for the dodecahedron)
+
+From #126 and the app (hepta.js, `heptaTetrahedra('D')`, `heptaPiece`): cut the solid from its centre O into the
+tetrahedra (O, F, a, b), F the centre of a face and ab one of its edges (a pentagon gives 5); cut the three outer corners
+F, a, b by the planes parallel to the opposite faces a third of the way along the edges, keeping O. The piece has the
+vertices O and (2/3)Xᵢ + (1/3)Xⱼ (j ≠ i), 3 triangles, 3 pentagons, 1 hexagon, and 8/9 of its tetrahedron's volume.
+
+Face centre for the Penta-die: the mean of the face's five corners, as in hepta.js. For the 12 regular pentagons it is
+the centre. Each of the 60 irregular pentagons has stabiliser of order 2 in Ih (the identity and one reflection; checked
+for all 60); the mirror passes through one corner of the face and the midpoint of the opposite edge, and the corner mean
+lies on it (checked for all 60), so the cut keeps the face's symmetry.
+
+## The Penta-die used
+
+Support number 1 on the 12 five-fold directions, `dep` on the 60 directions of the orbit of un((1 − s) D + s I),
+D = (0, φ, 1), I = (1, φ², 0); s = (411/625 + 3289/5000)/2 and dep = 1.001814023056679, as in render_closing_die.py of the
+gap study (the render DICTO named). Checked: 72 pentagons, 110 corners (80 of degree 3, 30 of degree 4), volume
+4.403213684528, equal to the sum of the 360 tetrahedra.
+
+Note on that member: dep = 1.001814023… is the certified fair depth at the bracket's left end s = 411/625, not at its
+midpoint; at the midpoint the fair depth is 1.00179959, and the member used here is off fairness by at most 5.1·10⁻⁵ sr
+per face. It lies in the box where the die's type is certified, so every count and kind below is the Penta-die's;
+volumes and lengths are those of this member (they move in the fifth decimal across the bracket).
+
+## Results
+
+**Tetrahedra.** 360 = 72 × 5. Kinds with O fixed and the outer corners in any order:
+
+| kind | where | tetrahedra | direct kinds | tetrahedron volume | heptahedron volume | heptahedron |
+|---|---|---|---|---|---|---|
+| R | the 12 regular faces (all 5 triangles alike) | 60 | 1 | 0.0121511140 | 0.0108009902 | achiral |
+| S | irregular face: the triangle on the edge the mirror bisects | 60 | 1 | 0.0101476754 | 0.0090201559 | achiral |
+| A | irregular face: the two triangles next to S | 120 = 60 A + 60 A′ | 2 | 0.0117908929 | 0.0104807937 | chiral |
+| B | irregular face: the two triangles at the corner on the mirror | 120 = 60 B + 60 B′ | 2 | 0.0137531598 | 0.0122250309 | chiral |
+
+So 4 kinds up to mirror (1 from the regular faces, 3 from the irregular), 6 up to direct congruence. Each heptahedron
+volume is 8/9 of its tetrahedron's (to 1e-12).
+
+Tetrahedra (O = (0, 0, 0) first; then F, a, b), dice frame:
+
+| kind | F | a | b |
+|---|---|---|---|
+| R | (0, 0.850650808, 0.525731112) | (−0.162741830, 0.732889714, 0.716272565) | (0.162741830, 0.732889714, 0.716272565) |
+| S | (0.231310431, 0.951458289, 0.213765422) | (0, 0.996211526, 0.290208923) | (0.263321812, 0.895631544, 0.452950753) |
+| A | (0.231310431, 0.951458289, 0.213765422) | (0.263321812, 0.895631544, 0.452950753) | (0.526940973, 0.852608404, 0.325667431) |
+| B | (0.231310431, 0.951458289, 0.213765422) | (0.526940973, 0.852608404, 0.325667431) | (0.366289372, 0.958958026, 0) |
+
+The heptahedron's vertices are O and (2/3)Xᵢ + (1/3)Xⱼ; all ten, the faces and every face's edges and angles are in
+`data/penta_die_heptahedra.json`. Each piece has exactly 7 planar faces: 3 triangles, 3 pentagons, 1 hexagon (checked).
+The R piece is not similar to #126's dodecahedron piece: the Penta-die's regular pentagons are small (edge 0.3255 at
+distance 1 from O, against edge 1 at distance 1.1135 for the dodecahedron), so it is a much longer needle; it is an
+affine image of it, as every such piece is.
+
+**Space filling.** #126, Corollary 2, as stated in the paper: "For every tetrahedron T with kept corner O, the piece H(T)
+tiles space by translates of itself and of its point reflection. The point reflection is directly congruent to H(T) (by
+a rotation) exactly when H(T) has a mirror plane; otherwise the tiling uses H(T) and its mirror image." The Lean theorem
+`corollary2` (module Tiling of the #126 Lean entry) has as its only hypotheses that the edges X₁ − O, X₂ − O, X₃ − O are
+linearly independent and span (that is, the tetrahedron is not flat); it covers every tetrahedron, with no condition on
+its shape, and applies verbatim to all four kinds. Hence: R and S fill space with congruent copies (each has a mirror
+plane); A and B fill space with copies of themselves and of their mirror twins A′ and B′ (the point reflection of a chiral
+piece is its mirror image), and the twins are themselves pieces of the Penta-die. Whether A or B alone (direct copies
+only) fills space is not tested here: open.
+
+Numeric control: for every kind the #126 tiling (the piece and its point reflection through the centre of the
+parallelepiped with edges (2/3)(Xᵢ − O), translated by its lattice, 2 × 13³ tiles) was rebuilt from the vertices, and
+4000 random points in the piece's box were tested: every point away from tile boundaries lies in exactly one tile
+(4000/4000 for each kind), and the piece plus its reflection has the cell's volume (to 1e-17). Negative control: cut at
+2/5 instead of 1/3, 393 of 4000 points lie in no tile.
+
+**Chirality** (tested, not assumed): a search for an improper isometry mapping each heptahedron (and each tetrahedron)
+onto itself. R and S: found (the mirror through O, F and the midpoint of the edge ab, a mirror of the Penta-die): achiral.
+A and B: none: chiral; A and A′ (B and B′) are exchanged by the face's mirror, so they are mirror images and not directly
+congruent; their counts 60 + 60 were checked by orientation.
+
+## Render
+
+`figures/penta-die-heptahedra.png`: (a) the Penta-die cut into its 360 tetrahedra, pulled apart (front half drawn), slate
+for R, tans for S, A, B, mirror twins darker; (b)-(e) the four heptahedron kinds alone, with count, faces, volume and
+chirality. Exact geometry of the data file (double), solid faces, white background, DICTO mark; neutral tones only.
+
+## Limits
+
+- One representative member, double precision. The true closing member s* is located in a bracket, not given in closed
+  form; certified enclosures of the coordinates would need the chained Krawczyk depth boxes of the gap study's
+  certify.py, which were not stored; not made. The kinds R and S are achiral exactly (their mirror is a mirror of the
+  die); the chirality of A and B and the separation of the four kinds are numeric (any two kinds differ in some edge length by at least 0.029, whatever the corner order).
+- Face point: the corner mean. Any other point on the face's mirror (for instance the area centroid) gives the same
+  counts, kinds and chirality pattern, with other lengths.
+
+## Credits and sources
+
+The construction and its theorem: DICTO, #126 The DICTO Heptahedra (Corollary 2, Lean `corollary2`, `cutTet_eq_half1`);
+the regular piece: J. H. Conway and S. Torquato, PNAS 103 (2006) 10612-10617. The Penta-die: DICTO's name for the closing
+die of study 2026-12-04-gap-R14-L4 (#35's loose step O ⊂ rTI). Renderer: render_cleo.py of study
+2026-12-04-torus-sat-batch. Sources opened: paper #126 (HTML), its Lean modules Corollary, Halves, Tiling, the app's
+hepta.js, the gap study's README, screen.py, render_closing_die.py and certify.json.
+
+## Files
+
+- `scripts/penta_hepta.py`: the die, stabilisers, tetrahedra, kinds, heptahedra, chirality, tiling control; ends `FINAL ok`.
+- `scripts/render_penta_hepta.py`: the figure (args OUT.png LOGO.png RENDER_CLEO.py); ends `FINAL ok`.
+- `data/penta_die_heptahedra.json`: die vertices and faces; per kind the tetrahedron, heptahedron vertices, faces, face
+  shapes, volumes, chirality, tiling control.
+- `figures/penta-die-heptahedra.png`.
+
+Run from the study folder: `python3 scripts/penta_hepta.py`, then `python3 scripts/render_penta_hepta.py
+figures/penta-die-heptahedra.png ../../papers/dicto-logo.png ../2026-12-04-torus-sat-batch/scripts/render_cleo.py`.
