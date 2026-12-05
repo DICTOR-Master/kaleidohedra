@@ -1,0 +1,76 @@
+{
+ "CUBE": [
+  {
+   "shell": 0,
+   "pieces": 48,
+   "max_overlap": 4.829470157119431e-13,
+   "hull_area_share": {
+    "RD": 0.9188,
+    "cube": 0.0812,
+    "other": 0.0
+   },
+   "hull_directions": 50
+  },
+  {
+   "shell": 1,
+   "pieces": 144,
+   "total": 192,
+   "max_overlap": 0.3535533905937267,
+   "hull_area_share": {
+    "RD": 0.2965,
+    "cube": 0.1467,
+    "other": 0.5568
+   },
+   "hull_directions": 26
+  },
+  {
+   "shell": 2,
+   "pieces": 288,
+   "total": 480,
+   "max_overlap": 0.35355339059372715,
+   "hull_area_share": {
+    "RD": 0.4243,
+    "cube": 0.31,
+    "other": 0.2656
+   },
+   "hull_directions": 26
+  }
+ ],
+ "OWN": [
+  {
+   "shell": 0,
+   "pieces": 48,
+   "max_overlap": -0.0,
+   "hull_area_share": {
+    "RD": 0.8212,
+    "cube": 0.083,
+    "other": 0.0958
+   },
+   "hull_directions": 26
+  },
+  {
+   "shell": 1,
+   "pieces": 144,
+   "total": 192,
+   "max_overlap": -0.0,
+   "hull_area_share": {
+    "RD": 0.9379,
+    "cube": 0.0288,
+    "other": 0.0333
+   },
+   "hull_directions": 26
+  },
+  {
+   "shell": 2,
+   "pieces": 288,
+   "total": 480,
+   "max_overlap": 0.0,
+   "hull_area_share": {
+    "RD": 0.9686,
+    "cube": 0.0146,
+    "other": 0.0168
+   },
+   "hull_directions": 26
+  }
+ ]
+}
