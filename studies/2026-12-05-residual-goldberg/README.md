@@ -515,3 +515,9 @@ one tetrahedron; to be compared with the bridge aim (periodic vs aperiodic).
   sqrt(2/3), but Narcissus does not fit inside that prism (its hexagon's corners reach radius 1/sqrt3, beyond the prism's inradius 1/2).
 - So the metric identity of Narcissus with Goldberg's drawn 10-XII is still OPEN: it needs the exact division of the triangular prism into
   six 7-XXIX (to be reconstructed from his drawing and the analogous 7-XXVII, 1/8 of a square prism, McPherson's division).
+
+## CORRECTION (5 Dec, evening): the TRD trapezoid pyramid = Goldberg's 5-II-0 (1972) at rhombus angle 120 deg
+Step 2a and the "worked example" gap above excluded it by reading the printed 5-II-0 cells, which are misprinted (study
+2026-12-05-goldberg-revisited: the construction gives DE (c, gamma), EF (c, pi - gamma), FD (b, pi/2) where the table prints DE (b, pi - gamma),
+EF (c, gamma), FD (c, pi/2)). With the corrected row it matches exactly. So it is NOT a gap in Goldberg's tables; the half-turn-stacking
+"gap" built on it must be re-examined before it is listed.

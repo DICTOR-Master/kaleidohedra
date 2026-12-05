@@ -255,3 +255,10 @@ Voronoi-Delaunay bipyramid construction.
   It is CENTRALLY SYMMETRIC, so it is very likely a member of Goldberg's 8-V family (1981) and the same local shape as the fcc rhombic
   diamond; treat as KNOWN until checked, not as new. Control: the trapezoid bipyramid found again (N = 6).
 - So of the two TRD face bipyramids, the trapezoid one (not centrally symmetric) remains the candidate new space-filler.
+
+## CORRECTION (5 Dec, evening; study 2026-12-05-goldberg-revisited, f710632d1): the trapezoid pyramid IS Goldberg's 5-II-0
+The TRD trapezoid pyramid is exactly Goldberg's tabulated pentahedron 5-II-0 (The space-filling pentahedra, J. Combin. Theory A 13 (1972),
+Table II, p. 439) with rhombus angle 120 deg: all ten squared corner distances match under an explicit corner map (checked in
+scripts/pentahedra.py there). The earlier lines here saying it is "not in Goldberg's pentahedra tables" are WRONG: they compared with his
+printed 5-II-0 row, which is misprinted (DE, EF, FD lengths and angles permuted; the printed row is not realisable). Credit at every use:
+Goldberg 1972, 5-II-0 (and its doubling 6-II-0, 1977). Nothing about the pyramid's filling of space is ours; our tilings confirm his.
