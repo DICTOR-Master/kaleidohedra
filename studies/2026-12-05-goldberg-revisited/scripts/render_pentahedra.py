@@ -29,7 +29,7 @@ for k in keys:
         if best is None or key > best[0]: best = (key, dvec)
     Rv = view(best[1]); proj = (P - c) @ Rv.T; lim = np.abs(proj[:, :2]).max() * 1.18
     im = render([(P, TONE)], Rv, lim, c)
-    panels.append((im, k, e.get('goldberg_name') or e.get('caption') or e.get('name') or ''))
+    panels.append((im, k, e.get('goldberg_name') or e.get('caption') or e.get('goldberg_caption') or e.get('name') or ''))
 cols = 5; rows = (len(panels) + cols - 1) // cols; s = W1 // 3
 cv = Image.new('RGB', (cols * s + 40, rows * (s + 62) + 70), 'white'); dr = ImageDraw.Draw(cv)
 fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 20); fr = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 14)
