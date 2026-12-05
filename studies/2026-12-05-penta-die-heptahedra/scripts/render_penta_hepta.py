@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render: the Penta-die cut from its centre into its 360 tetrahedra (pulled apart), and its four DICTO Heptahedra kinds alone.
+"""Render: the Penta-die's 360 DICTO Heptahedra (one in each tetrahedron from the centre; pulled apart), and its four kinds alone.
 With Claude (Anthropic). Exact geometry of data/penta_die_heptahedra.json (double precision, from penta_hepta.py); the
 renderer (solid faces, crisp edges, own z-buffer) is that of the study 2026-12-04-torus-sat-batch (render_cleo.py), loaded
 up to its scene code as the other studies do. Neutral tones (no element colours): slate for the regular-face kind R,
@@ -41,7 +41,8 @@ for i, f in enumerate(F):
         mid = (V[f[k]] + V[f[(k + 1) % 5]]) / 2
         shift = 0.9 * u + 1.5 * (mid - c)                        # out along the face, then apart within the face
         col = TONE[n] / 255 * (1 if (same or kinds[n]['heptahedron_achiral']) else DARK)
-        if front: pieces.append((T + shift, col))
+        H = np.array([T[0]] + [2 / 3 * T[a] + 1 / 3 * T[b] for a in (1, 2, 3) for b in range(4) if b != a])   # the #126 heptahedron of T
+        if front: pieces.append((H + shift, col))
 print('tetrahedra by kind (name, same hand as the listed one):', dict(sorted(count.items())))
 lim = max(np.linalg.norm(P, axis=1).max() for P, _ in pieces) * 1.04
 big = render(pieces, view(VIEW), lim, np.zeros(3))
@@ -62,9 +63,9 @@ W, S, s = 1600, 1000, 380
 hs = max(int(im.height * s / im.width) for im in small)
 cv = Image.new('RGB', (W, 60 + S + 70 + hs + 90), 'white'); dr = ImageDraw.Draw(cv)
 fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 22); fr = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 17)
-dr.text((24, 14), 'The Penta-die cut into DICTO Heptahedra: 360 tetrahedra from the centre, 4 kinds up to mirror', fill=(30, 30, 30), font=fb)
+dr.text((24, 14), 'The Penta-die cut into DICTO Heptahedra: 360 heptahedra, 4 kinds up to mirror', fill=(30, 30, 30), font=fb)
 cv.paste(big.resize((S, S), Image.LANCZOS), ((W - S) // 2, 56))
-dr.text((24, 60 + S), '(a) Each of the 72 faces cut from its corner mean into 5 triangles; the tetrahedra (centre, face point, edge) pulled apart,', fill=(30, 30, 30), font=fr)
+dr.text((24, 60 + S), '(a) The 360 heptahedra, one in each tetrahedron (centre, face point, edge; 5 per face, from its corner mean), pulled apart,', fill=(30, 30, 30), font=fr)
 dr.text((24, 82 + S), "front half shown. Slate: R (regular faces); tans: S, A, B (irregular faces), mirror twins A', B' darker.", fill=(30, 30, 30), font=fr)
 lab = {'R': ('R', '60 (regular faces)'), 'S': ('S', '60 (on the mirror)'), 'A': ('A', "60 + 60 mirror twins A'"), 'B': ('B', "60 + 60 mirror twins B'")}
 x0 = 24
