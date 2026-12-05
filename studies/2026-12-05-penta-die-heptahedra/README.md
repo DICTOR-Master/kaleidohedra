@@ -166,3 +166,9 @@ with the 1080 shell-1 copies. Next: recipe 'body + flips + shell 1' on the app s
 
 Shell 2 (job pdshell3, 6 Dec): 2160 new, 3600 total, NO overlapping pairs (count = 360 x 6, as for the dodecahedron's 60 x 6). Shell 3 running.
 Shell 3 (job pdshell3, FINAL ok): 3600 new, 7200 total, NO overlapping pairs. Counts so far 360, 1080, 2160, 3600 = 360 x 1, 3, 6, 10 (totals 360 x 1, 4, 10, 20), exactly 6 x the dodecahedron's. Not yet checked: exact filling (with the flips) and shells beyond 3.
+
+## No gaps (6 Dec; DICTO: "shells filling fully on heptahedron Penta-die?")
+scripts/penta_fill.py (FINAL ok; random points, double precision). Pieces: body + flips + shell-1 copies + their flips (2880). Of 6000
+random points in each ball of radius 0.9, 1.0 and 1.1 (die inradius = 1, so 1.1 reaches past the die's surface and pits): every point lies
+in exactly one piece: no gaps, no overlaps. Control: the regular dodecahedron (480 pieces), the same. So with the flips, the pits fill
+completely and the filling continues past the die. Further out needs shell 2 with its flips (not yet tested); a sampling test, not a proof.
