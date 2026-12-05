@@ -1,0 +1,28 @@
+[
+ {
+  "piece": "single golden helix, rise 0.6, outer cap",
+  "faces": 7,
+  "symmetry_order": 2,
+  "symmetries": [
+   "identity",
+   "rotation 180.0 deg"
+  ],
+  "pair": {
+   "by": "plane through the half-turn axis",
+   "halves_faces": [
+    7,
+    7
+   ],
+   "relation": "direct copies (the half-turn swaps them)"
+  }
+ },
+ {
+  "piece": "golden double chain, rise 1.2, both caps",
+  "faces": 7,
+  "symmetry_order": 1,
+  "symmetries": [
+   "identity"
+  ],
+  "pair": null
+ }
+]

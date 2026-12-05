@@ -69,3 +69,11 @@ The second strand breaks the half-turn pairing, so odd counts become possible wi
 - All 20 seven-faced pieces are scutoids by the slice test: HEPTAHEDRAL SCUTOID-FRUSTA WITH BOTH CAPS EXIST in the double chain, e.g.
   rise 1.2, offset 180 deg, strand B lifted half a step, r_in 0.5, R 1.3: sides toward A1, B-1, B-2, B1, B2 (plus inner and outer cap).
 - Note: pieces are capped separately, so the chain is a string of beads with small gaps between caps, not a filled tube.
+
+## Pairs, as the dodecahedron's 120 orthoschemes (DICTO 5 Dec: "an analogue to the 120 tetrahedra where the dodecahedron has a pair"; "A first")
+scripts/piece_pairs.py (data/piece_pairs.*). Symmetry group of each piece found by matching corner triples (double precision).
+- Single golden helix, rise 0.6, outer cap (the heptahedral scutoid wedge): symmetry order 2, a half-turn (the helix's own half-turn
+  through the piece). Cut by a plane through that axis, it splits into TWO CONGRUENT HALVES, each again a heptahedron (7 + 7 faces);
+  the halves are direct copies swapped by the half-turn (not mirror images, unlike the orthoscheme pairs).
+- Golden double chain, rise 1.2, both caps (the heptahedral Scutoid-Frustum): symmetry order 1, no symmetry, so no pair: this piece is
+  already the smallest unit, the analogue of a single orthoscheme.
