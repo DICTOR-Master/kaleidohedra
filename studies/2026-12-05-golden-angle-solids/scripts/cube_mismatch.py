@@ -10,7 +10,7 @@ import sys, os, json, numpy as np
 from scipy.spatial import Delaunay
 from PIL import Image, ImageDraw, ImageFont
 PRE, LOGO = sys.argv[1:3]
-n, m = 8, 8; W = 1.0; dx = W / n; dy = dx * 3 ** 0.5 / 2; Hc = dy * m
+n, m = int(os.environ.get('NCOL', 8)), int(os.environ.get('NROW', 8)); W = 1.0; dx = W / n; dy = dx * 3 ** 0.5 / 2; Hc = dy * m
 A = np.array([[(i + 0.5 * (j % 2)) * dx, j * dy] for j in range(m) for i in range(n)])
 def wrap(P): return np.c_[P[:, 0] % W, P[:, 1] % Hc]
 def edges(P):
@@ -25,7 +25,7 @@ def edges(P):
                 key = (min(ia, ib), max(ia, ib), off if ia <= ib else tuple(-x for x in off))
                 E.add(key)
     return E
-def swaps(B, steps=400):
+def swaps(B, steps=int(os.environ.get('STEPS', 400))):
     prev = edges(A); total = 0
     for t in np.linspace(0, 1, steps + 1)[1:]:
         cur = edges((1 - t) * A + t * B); total += len(prev ^ cur) // 2; prev = cur
@@ -33,7 +33,7 @@ def swaps(B, steps=400):
 rows = []
 for sx, sy in ((0.13, 0.0), (0.31, 0.07), (0.5, 0.0)):
     rows.append({'mismatch': f'rigid shift ({sx}, {sy})', 'swaps': swaps(A + [sx, sy])})
-for j in (1, 2, 3, 4):
+for j in range(1, n // 2 + 1):
     g = j * dx / Hc; B = np.c_[A[:, 0] + g * A[:, 1], A[:, 1]]
     rows.append({'mismatch': f'shear: top row slides {j} column(s)', 'shear_g': g, 'swaps': swaps(B)})
 for r in rows: print(r)

@@ -1,0 +1,44 @@
+[
+ {
+  "mismatch": "rigid shift (0.13, 0.0)",
+  "swaps": 0
+ },
+ {
+  "mismatch": "rigid shift (0.31, 0.07)",
+  "swaps": 0
+ },
+ {
+  "mismatch": "rigid shift (0.5, 0.0)",
+  "swaps": 0
+ },
+ {
+  "mismatch": "shear: top row slides 1 column(s)",
+  "shear_g": 0.09622504486493763,
+  "swaps": 12
+ },
+ {
+  "mismatch": "shear: top row slides 2 column(s)",
+  "shear_g": 0.19245008972987526,
+  "swaps": 24
+ },
+ {
+  "mismatch": "shear: top row slides 3 column(s)",
+  "shear_g": 0.2886751345948129,
+  "swaps": 36
+ },
+ {
+  "mismatch": "shear: top row slides 4 column(s)",
+  "shear_g": 0.3849001794597505,
+  "swaps": 48
+ },
+ {
+  "mismatch": "shear: top row slides 5 column(s)",
+  "shear_g": 0.4811252243246881,
+  "swaps": 60
+ },
+ {
+  "mismatch": "shear: top row slides 6 column(s)",
+  "shear_g": 0.5773502691896258,
+  "swaps": 130
+ }
+]

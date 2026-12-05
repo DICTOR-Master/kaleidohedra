@@ -111,3 +111,9 @@ Double precision (closed form for the swap radii: rho = h sqrt((b^2 - a^2)/(d_a^
   Coxeter on Fibonacci phyllotaxis); the Scutoid-Frustum pieces and the layer rule in 3D are what this study adds, if not found there.
 - Picture: data/pineapple_layer.png (sections of the cell through one layer, and the piece as stacked sections). Near the swap radii the
   hexagon has two very short sides (it passes through a rectangle at the swap itself).
+- Larger patterns (job mism, mism16; data/cube_mismatch_{8,12,16,16_fine}.json): rigid shifts 0 swaps on every pattern (control).
+  Shear by j columns: 8x8: 8, 16, 24 (j < 4); 12x12: 12, 24, 36, 48, 60 (j < 6): exactly n j (one swap per row per column).
+  16x16: 16, 31, 48, 63, 78, 96, 112 (j < 8): n j at j = 1, 3, 6, 7 but one or two short at j = 2, 4, 5; UNCHANGED with five times finer
+  depth steps (2000), so not a counting-step artefact. Likely cause: several cells on one circle at the same depth (a degenerate event,
+  counted here as its net change of neighbours, which is smaller than a sequence of single swaps). Next: count with a tiny generic
+  perturbation, and decide which count the paper states. At half-width: 60, 130, 242 (the straight joining is no longer the cheap one).
