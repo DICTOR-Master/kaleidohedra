@@ -97,3 +97,17 @@ event) = a Delaunay edge appearing or disappearing. Control passed: rigid shifts
 - First run of the counter was WRONG (cells relabelled when they crossed the repeat boundary, so even shifts showed swaps); fixed by
   tracking unwrapped positions before any result was used.
 Picture data/cube_mismatch.png is a rough neighbour-web drawing (edges spill over the panels); a proper render is still to do.
+
+## Pineapple layers (DICTO 5 Dec: "focus on the pineapple layers"; scripts/pineapple_layers.py, data/pineapple_layers.*)
+Double precision (closed form for the swap radii: rho = h sqrt((b^2 - a^2)/(d_a^2 - d_b^2)) where steps a and b tie). Rise h = 0.1.
+- Swap radii (three shortest steps change): 0.537 (2,3,5 -> 3,5,8), 1.420, 3.705, 9.712, 25.41, 66.55, 174.2 (34,55,89 -> 55,89,144);
+  ratios 2.642, 2.609, 2.6215, 2.6167, 2.6185, 2.6178 -> phi^2 = 2.6180.
+- Self-similarity: the fruitlet cell at swap n+1, divided by phi and MIRRORED, matches the cell at swap n; relative mismatch 2.0%, 0.75%,
+  0.29%, 0.11%, 0.042%, 0.016% (shrinking by about phi^2 per layer); without the mirror it does not match (mismatch about 47%).
+- So, in the limit, each layer's Scutoid-Frustum is the previous one mirrored, scaled by phi across the surface (unrolled) and by phi^2 in
+  depth: one recurring piece up to this rule. Reason (to be written exactly): the golden angle's Fibonacci steps satisfy
+  d_{F(n+1)} ~ -d_{F(n)} / phi, so v_{F(n+1)} at radius phi^2 rho ~ phi * mirror(v_{F(n)} at rho).
+- Prior art to check before any claim: the self-similarity of golden cylinder lattices is classical phyllotaxis theory (van Iterson 1907;
+  Coxeter on Fibonacci phyllotaxis); the Scutoid-Frustum pieces and the layer rule in 3D are what this study adds, if not found there.
+- Picture: data/pineapple_layer.png (sections of the cell through one layer, and the piece as stacked sections). Near the swap radii the
+  hexagon has two very short sides (it passes through a rectangle at the swap itself).
