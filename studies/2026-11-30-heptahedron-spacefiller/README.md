@@ -476,3 +476,16 @@ corner. Corrected: 39 distinct pieces, ONE shared (Cleo-Icos = Penrose prolate h
   new method). All filed in the private library (commit 1598c69).
 
 4 Dec: FIGURE 15 OF #126 VERSION 3 (DICTO "8-10 ok", decision 10): scripts/render_penrose.py sets the title line in the largest size up to 34 that fits the card (32; it was cut at the right edge); the same 243 pieces and colours, re-rendered from the saved pieces of penrose_hepta.py; figures/penrose-heptahedra.png replaced. With Claude (Anthropic).
+
+PIT KEY AND FORCING (5 Dec 2026; DICTO: "what goes wrong for the dodecahedron is when pointed-side connections happen outside of pits ...
+is there any key we can apply to pits-alone circumstances"; "yes" to checking where the points sit in the periodic tiling vs the shells).
+Reasoning from the recorded shell rule (TWO SHELLS above: copies moved by (2/3)(X - centre) for the cut corners X) and #126 Corollary 2:
+- The shell moves (2/3)(X - O), X = the three cut corners, span a lattice L with cell volume (16/9) T (T = the tetrahedron's volume); the
+  piece has volume (8/9) T, so piece + its point reflection (the rule's flip at the hexagon) = one cell of L: the brick tiling of #126.
+- So inside each of the body's orientation sectors, shell growth is exactly the periodic brick tiling (translates alone fill half, which is
+  the recorded windows; the flips fill the other half). Points sit in pits the same way in both: a pit-only key does not separate them.
+- Impossibility (standard compactness argument): the shells contain arbitrarily large patches of the periodic tiling (sector interiors grow
+  without bound), so every local key or matching rule that allows the shells also allows the periodic tiling. No key on these pieces can
+  force the shells and forbid periodicity. Scope: keys that are local (any fixed size), for the five DICTO heptahedra and their shell rule.
+- What a forcer would need: a growth whose every large region is non-periodic (orientation changing everywhere, not only at the seams
+  between sectors). Not checked: whether neighbouring sectors (translates + flips) close exactly along their seams.
