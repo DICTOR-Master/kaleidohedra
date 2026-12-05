@@ -58,10 +58,13 @@ import { FAMILY_META, familyIds, familiesFor, pairPartners } from '../krp-core/s
 import { TRANSITIONAL_IDS } from '../krp-core/src/polyhedra/transitional.js';
 import { POLYHEDRA, KITS13 as KITS13_BASE, KIT13_ADDITION_IDS, mosseriSadocTile, REULEAUX_ADDITION_IDS, HEPTA_ADDITION_IDS, PENTA_HEPTA_ADDITION_IDS, STAR_CORES_SOLID_IDS, KAGEMUSHA_CREST_IDS, STAR_CORES_SHAPE_IDS, NARCISSUS_IDS } from '../krp-core/src/polyhedra/index.js';
 import { HEPTA_KITS } from './hepta-moves.js';
+import { PENTA_DIE_KITS } from './penta-die-kits.js';
 import { heptaSliderPreviewEdges } from './hepta-slider-geometry.js';
 import { heptaStarsPreviewEdges } from './hepta-stars-geometry.js';
 import { heptaConesPreviewEdges } from './hepta-cones-geometry.js';
-const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS }; // + the DICTO Heptahedra recipes (DICTO 2026-12-02), listed in their own family
+// + the DICTO Heptahedra recipes (DICTO 2026-12-02) and the Penta-die's programmed builds (DICTO 2026-12-05), each listed in its own family
+const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS, ...PENTA_DIE_KITS };
+const kitLabel = (k, L = getSettings().language) => (k.labelKey ? t(k.labelKey, L) : k.label);
 import { hexoctPreviewEdges } from './hexoct-geometry.js';
 import { mandalaPreviewEdges } from './mandala-geometry.js';
 import { bitruncPreviewEdges } from './world-bitrunc.js';
@@ -856,7 +859,7 @@ function dimensionEntries(dim) {
 // piece when there are several ("Multi-shell chains · Chain of Karma"); null when the pick isn't one of these lists.
 export function worldTitle(dim, action) {
   const kit = action?.match(/^tool:polyKit:([\w.]+)$/)?.[1];
-  if (kit && KITS13[kit]) return KITS13[kit].label;
+  if (kit && KITS13[kit]) return kitLabel(KITS13[kit]);
   const shape = action?.match(/^tool:polyShape:(\w+)$/)?.[1];
   if (shape && POLYHEDRA[shape]) return polyShapeName(shape).replaceAll('_', ' ');   // a few shapes have no display name yet: show the id readably
   for (const e of dimensionEntries(dim)) {
@@ -1442,7 +1445,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     const kitCards = (group) => Object.entries(KITS13).filter(([, k]) => (k.group ?? '13') === group).map(([id, k]) => `
         <button type="button" class="dim-wizard-card-btn dim-wizard-piece" data-kit="${id}">
           ${previewSlot(() => polyShapeEdges(k.entries[0].shape))}
-          <span class="dim-wizard-row-text"><span class="dim-wizard-label">${k.label}</span><span class="dim-wizard-desc">${tn('wiz.poly.kitCount', L, k.entries.length)}</span></span>
+          <span class="dim-wizard-row-text"><span class="dim-wizard-label">${kitLabel(k, L)}</span><span class="dim-wizard-desc">${tn('wiz.poly.kitCount', L, k.entries.length)}</span></span>
         </button>`).join('');
     // The Heptahedron Slider (DICTO 2026-12-03): its one entry, first beside the heptahedra kits; the world lives in world-hepta-slider.js.
     const heptaSliderCard = () => `
@@ -1465,7 +1468,9 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     const kits = key === DICTO_POLY.key && !picker ? [['cleo', 'wiz.poly.kitsCleo'], ['sets', 'wiz.poly.kitsSets'], ['stars', 'wiz.poly.kitsStars'], ['13', 'wiz.poly.kits'], ['octet', 'wiz.poly.kitsOctet']].map(([g, title]) => `<div class="poly-section" data-section="kits-${g}"><div class="poly-section-title">${t(title, L)}</div>
           <div class="dim-wizard-grid dicto-block" style="${style}">${kitCards(g)}</div></div>`).join('')
       : key === 'DICTO_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-hepta"><div class="poly-section-title">${t('wiz.poly.kitsHepta', L)}</div>
-          <div class="dim-wizard-grid dicto-block" style="${style}">${heptaSliderCard()}${heptaStarsCard()}${heptaConesCard()}${kitCards('hepta')}</div></div>` : '';
+          <div class="dim-wizard-grid dicto-block" style="${style}">${heptaSliderCard()}${heptaStarsCard()}${heptaConesCard()}${kitCards('hepta')}</div></div>`
+      : key === 'PENTA_DIE_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-penta-die"><div class="poly-section-title">${t('wiz.poly.kitsPentaDie', L)}</div>
+          <div class="dim-wizard-grid dicto-block" style="${style}">${kitCards('pentaDie')}</div></div>` : '';
     bodyEl.innerHTML = `
       ${back(L)}
       <div class="dim-wizard-sub"><b>${polyLabel(key)}</b> · ${t('wiz.poly.shapes', L)}</div>
