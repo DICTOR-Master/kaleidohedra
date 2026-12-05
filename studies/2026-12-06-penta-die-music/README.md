@@ -13,7 +13,7 @@ sustained chord), and every pitch is a computed tone times a power of two.
 
 > **Status box.** v1 scored and muxed (job pdmscore FINAL ok); v2 (124 s, closing passage of shell-4 copies) scored and muxed (job
 > pdmscore2 FINAL ok). The v3 render (colours toned down) has exactly the same event timeline as v2
-> (checked, logs/export_v2.out), so the v2 score is muxed into it unchanged (scripts/mux_v3.sh, job pdmv3 FINAL ok: WebM with
+> (checked, logs/export_v2.out), so the v2 score is muxed into it unchanged (scripts/mux_v3.sh, job pdmv3b FINAL ok, into the delivered encode, inputs identical by checksum to the reading-folder films: WebM with
 > Opus and mp4 with AAC, 3720 frames each, audio decoded end to end to 124 s, no decode errors; logs/mux_v3.out). Information only; nothing claimed about the tones.
 
 ## 1. The tones (scripts/tones.py; jobs pdmtones; logs/tones_n12/18/24.out, tones_table.out; data/tones_n*.json)
