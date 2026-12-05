@@ -1,0 +1,178 @@
+# Goldberg Revisited: Knowns and Unknowns — step 1, first slice: the space-filling pentahedra (5 Dec 2026)
+
+**Known, new, question.** Michael Goldberg tabulated the known convex space-filling pentahedra in Table II of *The space-filling
+pentahedra*, J. Combin. Theory A 13 (1972) 437-443 (parts 1-2, 13 entries), and *The space-filling pentahedra II*, J. Combin.
+Theory A 17 (1974) 375-378 (part 3, 6 entries). Every construction below is his. New here is only the checking: every one of
+the 19 entries is rebuilt exactly from his own construction and compared with his table cell by cell (342 cells, angle sums,
+figure formulas). For each entry the study gives an exact tiling certificate and an exact Dehn invariant. The question answered:
+which printed values of Table II are right, which are misprints, and does every piece tile as he says? Answer: all 19 pieces
+tile exactly as his constructions say (FINAL ok). Table II has 25 printed cells that disagree with his own construction, in 9
+entries, plus 2 wrong angle-sum entries and 4 wrong statements in the text, listed in **Findings**. One finding bears on our
+own work: the TRD trapezoid pyramid is exactly Goldberg's 5-II-0 (rhombus angle 120°). Step 2a missed this because it read the
+misprinted cells.
+
+Purpose (DICTO's title, *Goldberg Revisited: Knowns and Unknowns*): measure every space-filler in Goldberg's catalogue (11 papers,
+1972-1982) with our own exact construction and check it, in Lean later; our own finds credited separately. This is the first slice
+(pentahedra). The map of all eleven papers is `../2026-12-05-residual-goldberg/README.md`.
+
+Pass condition: for every entry (i) the piece is built from Goldberg's stated construction, with free parameters as symbols;
+(ii) each printed length/angle/sum is compared exactly; (iii) a tiling certificate passes in exact rational arithmetic;
+(iv) the Dehn invariant is computed exactly and is zero. Items (iii)-(iv) are pass/fail controls. A table disagreement in (ii)
+is recorded as a finding, not a failure.
+
+## How to run
+
+`python3 scripts/pentahedra.py` (needs sympy; about 15 s). Output:
+`data/run.log` (full cell-by-cell printout), `data/pentahedra.json` (all coordinates, symbolic coordinates, verdicts, certificate
+pieces and lattices). Last line: `FINAL ok`. `python3 scripts/pentahedra.py 5-XI` runs one entry and writes
+`data/pentahedra-partial.json` instead.
+
+## Method (all exact)
+
+- **Coordinates.** Points are rational vectors in a basis with a rational Gram matrix G. G is the identity, or the basis
+  b1 = (1,0,0), b2 = (1/2, √3/2, 0), b3 = (0,0,1) of the equilateral prism of edge e = 1 (entries 5-XI to 5-XIV). Squared lengths
+  are rational, and cos² of every dihedral angle is rational.
+- **Construction with symbols.** Each piece is a formula in Goldberg's free parameters (sympy symbols). The check: every face
+  is planar identically in the parameters, and edges that the table gives the same letter have identical squared lengths.
+- **Table check** at a rational representative and again at a second rational point (the verdicts agree at both points for all
+  19 entries). Each Greek letter or length letter is defined from one *defining cell* (named in `data/run.log`). Every other
+  cell is then compared exactly. Angles are compared as linear forms over Q in the basis angles T_i = arccos(rational surd)
+  plus rational multiples of π. Each relation is proved by an exact cosine identity (zero tested by minimal polynomial), with a
+  60-digit numerical check to pick the branch. A dihedral angle is a rational multiple of π exactly when cos 2θ is in
+  {0, ±1/2, ±1}, by Niven's theorem (cos²θ is always rational here).
+- **Tiling certificate.** The pieces of one period and the period lattice. The checks: (1) every piece is congruent to the
+  representative: a vertex bijection keeps all pairwise squared distances under G, and the orientation sign tells direct from
+  mirror; (2) the interiors are pairwise disjoint modulo the lattice, by the separating-axis test over face normals and the
+  cross products of edge pairs (the test is complete for convex polytopes; candidate translates are pre-filtered by bounding
+  boxes in lattice coordinates); (3) the piece volumes add up to |det(lattice)|. Disjoint interiors with full volume per period
+  give a tiling. Wherever Goldberg names the filled region (n copies filling a parallelepiped in 1972, p copies filling a
+  triangular prism in 1974), the study also checks that the pieces lie inside that region, are disjoint, and fill its volume
+  with exactly n (p) pieces.
+- **Dehn invariant** D = Σ ℓ_e ⊗ θ_e in R ⊗_Q (R/Qπ). Each angle is written by the exact relations above as Σ q T_b + rπ, so
+  D = Σ_b L_b ⊗ T_b with L_b = Σ q ℓ_e. D = 0 is proved when every L_b is exactly 0; independence of the T_b is never needed.
+  A space-filler must have D = 0 (H. Debrunner, Arch. Math. 35 (1980) 583-587), so this is a control.
+
+## Per-entry results
+
+Representative coordinates are in the basis of the stated G (Gram matrix GP for 5-XI to 5-XIV, O1 = (0,0), O2 = (1,0),
+O3 = (0,1) the prism edges). "Table" counts printed cells (lengths + angles; defining cells included) and lists the cells that
+differ. Every certificate passed. In every certificate the pieces are directly congruent to the representative ("direct").
+
+| symbol | Goldberg's name | construction (his) | parameters → representative | representative corners | table | certificate (pieces / period) | Dehn |
+|---|---|---|---|---|---|---|---|
+| 5-I | Triangular prism | oblique triangular prism | B=(b1,0,0), C=(c1,c2,0), lateral d → (4,1,3; 1,1,3) | A(0,0,0) B(4,0,0) C(1,3,0) D(1,1,3) E(5,1,3) F(2,4,3) | 17/18; CA angle | ok, 2 pieces (P and its half-turn about an axis ∥ d); his n = 2 parallelepiped also checked (P + point-reflected copy, opposite hand) | 0 |
+| 5-II-1 | Truncated prism (1/2 of doubly truncated rhombic prism) | rhombic prism, ends z = sx and z = 2h0 − sx (half-turn images), halved by the diagonal plane | p,q,s,h0 → 2,1,1/4,3/2 (u = 2, a = 1) | A(−2,0,−1/2) B(0,1,0) C(2,0,1/2) D(−2,0,7/2) E(0,1,3) F(2,0,5/2) | 14/18; DE, FD lengths; DE, EF angles | ok, 4; n = 4 parallelepiped ✓ | 0 |
+| 5-II-0 | Trapezoidal pyramid | 5-II-1 with u = 0 | p,q,s → 2,1,1/4 | A(−2,0,−1/2) B(0,1,0) C=F(2,0,1/2) D(−2,0,3/2) E(0,1,1) | 14/18; same 4 cells | ok, 4; n = 4 ✓ | 0 |
+| 5-III | Rhombic pyramid | rhombohedron exploded from its centre (6 face pyramids) | u=(r,s,s) cyclic → r,s = 3,1 | E(5/2,5/2,5/2) A(0,0,0) B(3,1,1) C(4,4,2) D(1,3,1) | 14/16; BC, DA angles | ok, 6; n = 6 rhombohedron ✓ | 0 |
+| 5-IV | Rhombic pyramid (1/3 of rhombohedron) | pyramids from one 3-fold vertex to the three far faces | r,s → 3,1 | E(0,0,0) A(5,5,5) B(4,2,4) C(1,1,3) D(2,4,4) | 12/12 (4 apex lengths not printed) | ok, 3; n = 3 ✓ | 0 |
+| 5-V | Truncated prism (1/2 of regular sphenoid) | Sommerville No. 1 cut midway between its two edges of length 2 | none | A(−1,0,0) B(−½,½,½) C(−½,−½,½) D(1,0,0) E(½,½,½) F(½,−½,½) | 18/18 | ok, 12 (No. 1 honeycomb, BCC period, det 4) | 0 |
+| 5-VI-1 | Truncated prism (1/2 of 5-V) | 5-V cut by a plane x = ky through its 2-fold axis (a = k/2) | k → 1/3 | A,B,C as 5-V; D(0,0,0) E(1/6,½,½) F(−1/6,−½,½) | 15/18; DE, EF, FD lengths | ok, 24 | 0 |
+| 5-VI-0 | Rhombic pyramid (1/2 of 5-V) | k = 1 | none | A,B,C as 5-V; D(0,0,0) E(½,½,½) C=F | 13/18 as printed; 16/18 with radicals restored; DE, FD lengths | ok, 24 | 0 |
+| 5-VII | Truncated prism (1/2 of 5-V) | 5-V cut by its mirror plane y = 0 | none | A(−1,0,0) B(−½,0,½) C(−½,½,½) D(1,0,0) E(½,0,½) F(½,½,½) | 18/18 | ok, 24 | 0 |
+| 5-VIII-1 | Truncated prism (1/4 of trapezoidal prism) | Fig. 1: trapezoid prism with square end view; cut AB, then each half cut by a diagonal plane of the end square through its 2-fold axis | h, cot θ, W → 1, 1/2, 4 (u = 5/4, a = 1/2) | A(0,0,0) B(0,1,0) C(½,0,1) D(7/4,0,0) E(9/4,1,0) F(7/4,0,1) | 16/18; AB, FD angles | ok, 8; n = 8 parallelogram prism ✓ | 0 |
+| 5-VIII-0 | Trapezoidal pyramid (1/4 of trapezoidal prism) | u = 0 (W = 3h cot θ) | h, cot θ → 1, 1/2 | A(0,0,0) B(0,1,0) C=F(½,0,1) D(½,0,0) E(1,1,0) | 16/18; AB, FD angles; Σ | ok, 8; n = 8 ✓ | 0 |
+| 5-IX | Trapezoidal pyramid (1/2 of special 5-III) | cube-centre pyramid cut through apex and altitude | a → 1/2 | A(−1,½,−1) B(1,−½,−1) C=F(0,0,0) D(−1,−1,−1) E(1,−1,−1) | 18/18 | ok, 12; n = 12 cube ✓ | 0 |
+| 5-X | Trapezoidal pyramid (1/2 of special 5-IV) | special 5-IV (rhombohedron (−1,1,1) cyclic) cut through apex and altitude | t = a/√3 → 1/4 | A(¾,5/4,¾) B(5/4,¾,−¾) C=F(0,0,0) D(0,2,0) E(1,1,−1) | 18/18 | ok, 6; n = 6 ✓ | 0 |
+| 5-XI | Truncated pyramid (1/2 of symmetric tetrahedron) | 1974 Fig. 1: family-1 tetrahedron AD′C′D cut through its axis X-X, not through an edge | a, λ = C′B/c → 1/2, 1/3 (e = 1) | A(0,0,0) B(0,⅔,⅔) C(0,0,¾) D(1,0,½) E(½,½,¾) F(⅔,0,5/6) | 18/18; Fig. 1 b², c² ✓ | ok, 12 (screw columns); 6 per prism period | 0 |
+| 5-XII | Truncated prism (augmented sym. tetrahedron) | 1974 Fig. 2: AD′ lengthened by h, BE′, CF′ of length h | a, h → 1/2, 1 | A(0,0,0) B(1,0,½) C(0,1,1) D(0,0,5/2) E(1,0,3/2) F(0,1,2) | 16/18; DE, EF lengths | ok, 6; p = 3 ✓ | 0 |
+| 5-XIII-1 | Truncated prism (1/2 of 5-XII) | 5-XII cut through its axis Y-Y, meeting BE′, CF′ | a, h, k → 1/2, 1, 1/3 | A(0,0,0) B(1,0,½) C(0,1,1) D(0,0,5/4) E(1,0,7/6) F(0,1,4/3) | 18/18 | ok, 12; p = 6 ✓ | 0 |
+| 5-XIII-0 | Trapezoidal pyramid | k = 0 | a, h → 1/2, 1 | A(0,0,0) B(1,0,½) C=F(0,1,1) D(0,0,5/4) E(1,0,3/2) | 18/18 | ok, 12; p = 6 ✓ | 0 |
+| 5-XIV-1 | Truncated prism | 1974 Fig. 3: three per screw period (120°) of an equilateral prism | p = √(a²−e²), q = √(b²−e²), f → 1/2, 1, 1/3 | A(0,0,0) B(1,0,½) C(0,1,3/2) D(0,0,7/3) E(1,0,10/3) F(0,1,11/6) | 18/18; Fig. 3 relation, g, h ✓ | ok, 6; p = 3 ✓ | 0 |
+| 5-XIV-0 | Trapezoidal pyramid | f = 0 | p, q → 1/2, 1 | A(0,0,0) B(1,0,½) C=F(0,1,3/2) D(0,0,2) E(1,0,3) | 18/18; g, h ✓ | ok, 6; p = 3 ✓ | 0 |
+
+Totals: 19/19 entries built. Table cells: 309 match, 25 differ, 4 not printed (5-IV apex lengths). Sums: 18/19 printed Σ agree
+with the construction. Certificates: 19/19 ok. Dehn: 19/19 zero. Chirality: 5-II-1, 5-II-0, 5-III, 5-IV, 5-V, 5-VII are
+achiral; the others are chiral, and in every certificate above they tile with directly congruent copies only.
+
+## Findings (each quoted with page; values are exact; scans in `figures/`)
+
+1. **5-I, 1972 p. 439.** Printed angles AB β, BC α, CA **β**, DE π−β, EF π−α, FD π−γ. The two bases are parallel, so
+   angle(CA) + angle(FD) = π for every triangular prism. The printed CA = β makes his own row add to 4π + β − γ, not the printed
+   48π/12. Correct: **CA = γ**. The printed Σ = 48π/12 is right.
+2. **5-II-1 and 5-II-0, 1972 p. 439.** Printed DE (b, π−γ), EF (c, γ), FD (c, π/2). In the construction (half of the doubly
+   truncated rhombic prism; the two halves are exchanged by the half-turn A↔D, C↔F), the true values are **DE (c, γ),
+   EF (c, π−γ), FD (b, π/2)**. Reason: the face ACFD is carried onto itself, so FD = CA = b, and the top triangle is the
+   half-turn image of the bottom one. An angle π−γ at DE with π/2 at CA would force the end planes to be parallel, which
+   contradicts AD ≠ CF. The other 14 cells and Σ (48π/12; 48π/12 − α/2) match.
+3. **5-III, 1972 p. 439.** Printed AB, BC = π/4 − α and CD, DA = π/4 + α. The printed row itself has EB = ED (b, π−β), and the
+   pyramid has a mirror through E, A, C. So the two base edges at A carry one angle, and the two at C carry the other:
+   **AB = DA = φ/2, BC = CD = (π−φ)/2** (φ = rhombohedron dihedral angle at its 3-fold vertex). BC and DA are exchanged in print.
+4. **5-VI-1, 1972 p. 440.** Printed DE √3/2, EF 1, FD √2/2. Exact: **DE = FD = √(a² + 1/2), EF = √(1 + 4a²)**. DE = FD
+   always, because the 2-fold axis fixes D and exchanges E and F. The printed EF and FD hold only at a = 0, the printed DE only
+   at a = ±1/2. All angles (with α ≔ π/2 − angle DE) and Σ = 47π/12 match.
+5. **5-VI-0, 1972 p. 440.** Lengths printed without radicals: "3/2, 1, 3/2, 6/2, 2, 6/2, 1, 1, 0". Exact: √3/2, 1, √3/2,
+   **√3/2**, √2, **√3/2**, 1, 1, 0. With the radicals restored, AB, CA and EF match; **DE and FD ("6/2", or √6/2) are wrong**
+   under either reading. All angles and Σ = 44π/12 match. Name: its only quadrilateral face ABED has sides √3/2, 1, √3/2, 1,
+   a parallelogram, **not a rhombus**, so "Rhombic pyramid" does not fit.
+6. **5-VIII-1 and 5-VIII-0, 1972 p. 440.** Printed angles AB π/2, CA π−α, DE α, FD π/2. In the Fig. 1 construction,
+   **AB = θ, CA = π/2, DE = π/2, FD = π − θ** (θ the trapezoid base angle; ABC lies in the leg plane, DEF in the vertical
+   cut AB). The printed angle row matches the construction with B↔C and E↔F exchanged (α = π − θ). The printed length row
+   matches as printed. BC = β = θ + π/4 and EF = π − β match.
+7. **5-VIII-0 Σ, 1972 p. 440.** Printed **48π/12**. His own row (CF has no angle) adds to **45π/12**, and the construction
+   gives 45π/12. Also, AD and BE are printed "u+a, u+2a" although u = CF = 0 here (they are a, 2a).
+8. **5-XII, 1974 p. 376.** Printed lengths DE **b**, EF **c**. Exact: **DE = c, EF = b**. The half-turn about Y-Y maps
+   A↔D′, B↔F′, C↔E′, so DE ↔ CA = c and EF ↔ BC = b. The printed angles (DE π/2, EF π−α) are right, so only the two lengths
+   are exchanged.
+9. **Text, 1972 p. 441: "The trapezoid base of 5-II-0 can be made into a square. This special case can be obtained by
+   exploding a cube from its center…"** Impossible: for every member, the parallel sides of the base are AD = 2a and BE = a
+   (ratio 2 : 1, in the table and in the construction). The cube's centre pyramid is the member u, v, w = 2e1, 2e2, 2e3 of
+   **5-III**, which the next paragraph of the same page says correctly (base edges 2, apex edges √3: checked).
+10. **Text, 1972 p. 441: "the rhombic base of 5-VI can be made into a square to produce a square pyramid."** 5-VI-0 has no
+    free parameter and its base is not a rhombus (finding 5). 5-VI-1 is a truncated prism, not a pyramid.
+11. **Text, 1972 p. 442: "each of the sums of the dihedral angles … (except for 5-III and 5-II-0) meets this requirement"**
+    (rational multiple of π). 5-III's printed sum 44π/12 is rational; the only printed irrational sum in parts 1-2 is
+    5-II-0's. Naming 5-III as an exception is inconsistent with the table.
+12. **1974 p. 376, column p.** The right edge of Table II part 3 is cut off in the copy held (`figures/goldberg1974-p376-…`).
+    The p value for 5-XI is not legible. The construction gives **p = 6** (six halves per screw period of the prism), and our
+    region check passes with 6. The step-1 map (`../2026-12-05-residual-goldberg/README.md`, G74b) lists "p 1" for 5-XI.
+    That reading is not supported.
+13. **Our own solid (backtrack; correction to step 2a).** The TRD trapezoid pyramid (half of shape (c) of 2026-12-04 by its
+    mirror plane through A, F, G) is **congruent to Goldberg's 5-II-0 with rhombus angle α = 120°** (p² = 1/12, s² = 1/2).
+    All ten squared distances {1/6, 3/8 ×4, 1/2 ×2, 2/3, 17/24 ×2} agree under the vertex map A→F, B→B, C→A, D→G, E→C
+    (script, `trd_trapezoid_pyramid_check`). Step 2a excluded it by reading the printed 5-II-0 cells DE, EF, FD, which are the
+    misprints of finding 2. In the true construction the two ends carry the same dihedral angles, as in the pyramid. So the
+    pyramid is a tabulated Goldberg pentahedron (1972), not only a consequence of his 6-II-0 (1977). It must be credited to
+    5-II-0 in any write-up.
+14. **Ambiguity, 5-I, 1972 p. 439 "Three angles and a length".** A triangular prism up to similarity has 5 free parameters
+    (triangle shape 2, lateral vector 3), with 6 if the scale is counted. The printed four does not say which quantities are
+    counted. Recorded as an ambiguity, not a misprint.
+15. **Hand.** 5-I as Goldberg fills the parallelepiped (n = 2) uses a point-reflected copy, which is the mirror image of a
+    chiral prism (checked: hands direct + mirror). Directly congruent copies also tile, by columns along the lateral edges with
+    every second column turned by a half-turn about the lateral direction (the certificate above). Everything else in Table II
+    tiles with directly congruent copies in Goldberg's own construction.
+
+Matches worth stating: every other printed cell (309 of 334), every 1974 figure formula (b² = e² + a², c² = e² + 4a² of
+Figs. 1-2; √(a²−e²) + √(b²−e²) = √(c²−e²), g and h of Fig. 3), every printed n and p that we reproduced (5-I, 5-II-1, 5-II-0,
+5-III, 5-IV, 5-VIII-1, 5-VIII-0, 5-IX, 5-X, 5-XII, 5-XIII-1, 5-XIII-0, 5-XIV-1, 5-XIV-0), the text's 5-IV claim (two Sommerville
+No. 1 with base √3 and apex edges 2, √3, 2, √3: checked, both halves have edges 2, 2 opposite and four √3), and the 5-III
+square-pyramid claim.
+
+## What is left for later steps
+
+- Goldberg's n for 5-V (6), 5-VI-1 (12), 5-VI-0 (12) and 5-VII (12): our certificates use the Sommerville No. 1 honeycomb
+  (12 or 24 pieces per BCC period of volume 4). We did not reconstruct the parallelepiped of volume 2 that n implies.
+- Text claims not checked here: "a square pyramid of type 5-III can be made by joining two tetrahedra of type Sommerville No. 3"
+  (Table I belongs to the tetrahedra slice).
+- 1974 §3, the hexahedra from a cut of 5-XII that misses BE′, CF′ (later 6-XV), and §6, the square-prism and hexagonal-prism
+  screw divisions: hexahedra/octahedra slices.
+- Lean: `LEAN.md` in this folder (separate work, same day) proves that a checked tiling certificate tiles space and applies
+  it to the cube centre pyramid (5-III, cube case). Our 19 certificates are finite rational data (pieces, lattice) ready to
+  feed it. Note: 5-XI to 5-XIV are given in the non-orthonormal prism basis (Gram matrix GP), and the Lean check expects
+  orthogonal motions, so those need a change of basis or a Gram-matrix version. Not started: Lean instances for the 19 pieces,
+  the Dehn computations in Lean, Palomar entries.
+- Completeness of Table II (Goldberg 1972 p. 442, 1974 §6: "It is still not known whether all the space-filling pentahedra have
+  been found") is not addressed here.
+- Route findings 2 and 13 to the 2026-12-04 / step-2a write-ups (credit line) and record the results in the Concordance.
+
+## Sources (opened 5 Dec 2026)
+
+M. Goldberg, The space-filling pentahedra, J. Combin. Theory A 13 (1972) 437-443 (library PDF, all 7 pages; Table II and
+Fig. 1 read at 400-800 dpi). M. Goldberg, The space-filling pentahedra II, J. Combin. Theory A 17 (1974) 375-378 (library PDF,
+all 4 pages; Table II part 3 and Figs. 1-3 at 400 dpi). M. Goldberg, Three infinite families of tetrahedral space-fillers,
+J. Combin. Theory A 16 (1974) 348-354 (summary in the step-1 map; the family-1 tetrahedron as used here, A..D at heights 0, a,
+2a, 3a on the prism edges in turn). D. M. Y. Sommerville (1923), Sommerville No. 1, as given in Goldberg 1972 Table I. Methods
+used, all standard and not ours: Dehn invariant (M. Dehn, Math. Ann. 55 (1902) 465-478); zero Dehn invariant for space-fillers
+(H. Debrunner, Arch. Math. 35 (1980) 583-587; cited, not reopened here); Niven's theorem on rational values of cosine at
+rational multiples of π; the separating-axis test for convex polytopes.
+
+Our earlier work: `../2026-12-05-residual-goldberg/` (step-1 map, step 2a); `../2026-12-04-torus-sat-batch/` (TRD shapes).

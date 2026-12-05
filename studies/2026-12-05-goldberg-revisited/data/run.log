@@ -1,0 +1,394 @@
+====================================================================================================
+5-I Triangular prism | oblique triangular prism ABC-DEF, lateral vector d; A = 0, B = (b1,0,0), C = (c1,c2,0)
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('c', True), ('a', True), ('b', True), ('s', True)]
+  representative ['4', '1', '3', '1', '1', '3']  faces [3, 3, 4, 4, 4]  vertices 6
+   AB   L printed c              ours 4                      MATCH (defining cell)        | A printed beta           ours T1                     MATCH (defining cell)
+   BC   L printed a              ours 3*sqrt(2)              MATCH (defining cell)        | A printed alpha          ours T2                     MATCH (defining cell)
+   CA   L printed b              ours sqrt(10)               MATCH (defining cell)        | A printed beta           ours T3                     DIFFERS
+   DE   L printed c              ours 4                      MATCH                        | A printed pi-beta        ours pi - T1                MATCH
+   EF   L printed a              ours 3*sqrt(2)              MATCH                        | A printed pi-alpha       ours pi - T2                MATCH
+   FD   L printed b              ours sqrt(10)               MATCH                        | A printed pi-gamma       ours pi - T3                MATCH (defining cell)
+   AD   L printed s              ours sqrt(11)               MATCH (defining cell)        | A printed xi             ours T4                     MATCH (defining cell)
+   BE   L printed s              ours sqrt(11)               MATCH                        | A printed eta            ours T5                     MATCH (defining cell)
+   CF   L printed s              ours sqrt(11)               MATCH                        | A printed pi-xi-eta      ours -T4 - T5 + pi          MATCH
+  angle basis: {'T1': 'acos(sqrt(10)/10)', 'T2': 'acos(-sqrt(22)/11)', 'T3': 'acos(sqrt(94)/47)', 'T4': 'acos(7*sqrt(235)/470)', 'T5': 'acos(sqrt(55)/10)'}
+  symbols: {'beta': 'T1', 'alpha': 'T2', 'gamma': 'T3', 'xi': 'T4', 'eta': 'T5'} {'c': '4', 'a': '3*sqrt(2)', 'b': 'sqrt(10)', 's': 'sqrt(11)'}
+  sum printed 48*pi/12 | ours 4*pi | MATCH | his row adds to printed sum: False (beta - gamma + 4*pi)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 + (0) (x) T4 + (0) (x) T5 -> ZERO
+  certificate: 2 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 79, overlaps none -> ok
+   region check: {'region': "Goldberg's n = 2: prism + its point reflection fill the parallelepiped", 'pieces': 2, 'goldberg_count': 2, 'inside': True, 'disjoint': True, 'volume_equal': True, 'hands': ['direct', 'mirror'], 'ok': True}
+====================================================================================================
+5-II-1 Truncated prism (1/2 of doubly truncated rhombic prism) | rhombic prism (half-diagonals p, q), bottom plane z = s x, top plane z = 2 h0 - s x (image of the bottom under the half-turn H); halved by the diagonal plane y = 0
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('c', False), ('b', False)]
+  representative ['2', '1', '1/4', '3/2']  faces [3, 3, 4, 4, 4]  vertices 6
+   AB   L printed c              ours sqrt(21)/2             MATCH (defining cell)        | A printed gamma          ours T1                     MATCH (defining cell)
+   BC   L printed c              ours sqrt(21)/2             MATCH                        | A printed pi-gamma       ours pi - T1                MATCH
+   CA   L printed b              ours sqrt(17)               MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   DE   L printed b              ours sqrt(21)/2             DIFFERS                      | A printed pi-gamma       ours T1                     DIFFERS
+   EF   L printed c              ours sqrt(21)/2             MATCH                        | A printed gamma          ours pi - T1                DIFFERS
+   FD   L printed c              ours sqrt(17)               DIFFERS                      | A printed pi/2           ours pi/2                   MATCH
+   AD   L printed u+2*a          ours 4                      MATCH                        | A printed alpha/2        ours T2                     MATCH
+   BE   L printed u+a            ours 3                      MATCH (defining cell)        | A printed pi-alpha       ours pi - 2*T2              MATCH (defining cell)
+   CF   L printed u              ours 2                      MATCH (defining cell)        | A printed alpha/2        ours T2                     MATCH
+  angle basis: {'T1': 'acos(sqrt(85)/85)', 'T2': 'acos(2*sqrt(5)/5)'}
+  symbols: {'gamma': 'T1', 'alpha': '2*T2'} {'c': 'sqrt(21)/2', 'b': 'sqrt(17)', 'u': '2', 'a': '1'}
+  sum printed 48*pi/12 | ours 4*pi | MATCH | his row adds to printed sum: True (4*pi)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 + (0) (x) T2 -> ZERO
+  certificate: 4 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 122, overlaps none -> ok
+   region check: {'region': 'parallelepiped (rhombic prism, parallel slanted ends)', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-II-0 Trapezoidal pyramid | 5-II-1 with u = 0 (h0 = s p)
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('c', False), ('b', False)]
+  representative ['2', '1', '1/4']  faces [3, 3, 3, 3, 4]  vertices 5
+   AB   L printed c              ours sqrt(21)/2             MATCH (defining cell)        | A printed gamma          ours T1                     MATCH (defining cell)
+   BC   L printed c              ours sqrt(21)/2             MATCH                        | A printed pi-gamma       ours pi - T1                MATCH
+   CA   L printed b              ours sqrt(17)               MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   DE   L printed b              ours sqrt(21)/2             DIFFERS                      | A printed pi-gamma       ours T1                     DIFFERS
+   EF   L printed c              ours sqrt(21)/2             MATCH                        | A printed gamma          ours pi - T1                DIFFERS
+   FD   L printed c              ours sqrt(17)               DIFFERS                      | A printed pi/2           ours pi/2                   MATCH
+   AD   L printed 2*a            ours 2                      MATCH                        | A printed alpha/2        ours T2                     MATCH
+   BE   L printed a              ours 1                      MATCH (defining cell)        | A printed pi-alpha       ours pi - 2*T2              MATCH (defining cell)
+   CF   L printed 0              ours 0                      MATCH                        | A printed None           ours -                      MATCH (no edge)
+  angle basis: {'T1': 'acos(sqrt(85)/85)', 'T2': 'acos(2*sqrt(5)/5)'}
+  symbols: {'gamma': 'T1', 'alpha': '2*T2'} {'c': 'sqrt(21)/2', 'b': 'sqrt(17)', 'a': '1'}
+  sum printed 48*pi/12-alpha/2 | ours -T2 + 4*pi | MATCH | his row adds to printed sum: True (-alpha/2 + 4*pi)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 + (0) (x) T2 -> ZERO
+  certificate: 4 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 230, overlaps none -> ok
+   region check: {'region': 'parallelepiped (rhombic prism, parallel slanted ends)', 'pieces': 4, 'goldberg_count': 4, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-III Rhombic pyramid | rhombohedron u = (r,s,s), v = (s,r,s), w = (s,s,r); apex E = centre, base = face at the 3-fold vertex A = O
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('c', True), ('b', True)]
+  representative ['3', '1']  faces [3, 3, 3, 3, 4]  vertices 5
+   AB   L printed c              ours sqrt(11)               MATCH (defining cell)        | A printed pi/4-alpha     ours T1                     MATCH (defining cell)
+   BC   L printed c              ours sqrt(11)               MATCH                        | A printed pi/4-alpha     ours -T1 + pi/2             DIFFERS
+   CD   L printed c              ours sqrt(11)               MATCH                        | A printed pi/4+alpha     ours -T1 + pi/2             MATCH
+   DA   L printed c              ours sqrt(11)               MATCH                        | A printed pi/4+alpha     ours T1                     DIFFERS
+   EA   L printed a              ours 5*sqrt(3)/2            MATCH (defining cell)        | A printed 2*pi/3         ours 2*pi/3                 MATCH
+   EB   L printed b              ours sqrt(19)/2             MATCH (defining cell)        | A printed pi-beta        ours T2                     MATCH (defining cell)
+   EC   L printed d              ours sqrt(19)/2             MATCH (defining cell)        | A printed 2*beta         ours -2*T2 + 2*pi           MATCH
+   ED   L printed b              ours sqrt(19)/2             MATCH                        | A printed pi-beta        ours T2                     MATCH
+  angle basis: {'T1': 'acos(5/6)', 'T2': 'acos(-5*sqrt(11)/22)'}
+  symbols: {'alpha': '-T1 + pi/4', 'beta': 'pi - T2'} {'c': 'sqrt(11)', 'a': '5*sqrt(3)/2', 'b': 'sqrt(19)/2', 'd': 'sqrt(19)/2'}
+  sum printed 44*pi/12 | ours 11*pi/3 | MATCH | his row adds to printed sum: True (11*pi/3)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 + (0) (x) T2 -> ZERO
+  certificate: 6 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 246, overlaps none -> ok
+   region check: {'region': 'rhombohedron', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-IV Rhombic pyramid (1/3 of rhombohedron) | same rhombohedron; apex E = O, base = face w + span(u,v) at the opposite 3-fold vertex A = u+v+w
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('a', True)]
+  representative ['3', '1']  faces [3, 3, 3, 3, 4]  vertices 5
+   AB   L printed a              ours sqrt(11)               MATCH (defining cell)        | A printed (pi-alpha)/2   ours T1                     MATCH
+   BC   L printed a              ours sqrt(11)               MATCH                        | A printed alpha          ours pi - 2*T1              MATCH (defining cell)
+   CD   L printed a              ours sqrt(11)               MATCH                        | A printed alpha          ours pi - 2*T1              MATCH
+   DA   L printed a              ours sqrt(11)               MATCH                        | A printed (pi-alpha)/2   ours T1                     MATCH
+   EA   L printed None           ours 5*sqrt(3)              not given                    | A printed 2*pi/3         ours 2*pi/3                 MATCH
+   EB   L printed None           ours 6                      not given                    | A printed pi/2           ours pi/2                   MATCH
+   EC   L printed None           ours sqrt(11)               not given                    | A printed pi-alpha       ours 2*T1                   MATCH
+   ED   L printed None           ours 6                      not given                    | A printed pi/2           ours pi/2                   MATCH
+  angle basis: {'T1': 'acos(5/6)'}
+  symbols: {'alpha': 'pi - 2*T1'} {'a': 'sqrt(11)'}
+  sum printed 44*pi/12 | ours 11*pi/3 | MATCH | his row adds to printed sum: True (11*pi/3)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 -> ZERO
+  certificate: 3 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 159, overlaps none -> ok
+   region check: {'region': 'rhombohedron', 'pieces': 3, 'goldberg_count': 3, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-V Truncated prism (1/2 of regular sphenoid) | Sommerville No. 1 (-1,0,0),(1,0,0),(0,+-1,1) cut by z = 1/2; the half with the edge of length 2 along x
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('sqrt(3)/2', True), ('1', True)]
+  representative []  faces [3, 3, 4, 4, 4]  vertices 6
+   AB   L printed sqrt(3)/2      ours sqrt(3)/2              MATCH                        | A printed pi/3           ours pi/3                   MATCH
+   BC   L printed 1              ours 1                      MATCH                        | A printed 3*pi/4         ours 3*pi/4                 MATCH
+   CA   L printed sqrt(3)/2      ours sqrt(3)/2              MATCH                        | A printed pi/3           ours pi/3                   MATCH
+   DE   L printed sqrt(3)/2      ours sqrt(3)/2              MATCH                        | A printed pi/3           ours pi/3                   MATCH
+   EF   L printed 1              ours 1                      MATCH                        | A printed 3*pi/4         ours 3*pi/4                 MATCH
+   FD   L printed sqrt(3)/2      ours sqrt(3)/2              MATCH                        | A printed pi/3           ours pi/3                   MATCH
+   AD   L printed 2              ours 2                      MATCH                        | A printed pi/2           ours pi/2                   MATCH
+   BE   L printed 1              ours 1                      MATCH                        | A printed pi/4           ours pi/4                   MATCH
+   CF   L printed 1              ours 1                      MATCH                        | A printed pi/4           ours pi/4                   MATCH
+  angle basis: {}
+  symbols: {} {}
+  sum printed 46*pi/12 | ours 23*pi/6 | MATCH | his row adds to printed sum: True (23*pi/6)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: 0 (all dihedral angles rational multiples of pi) -> ZERO
+  certificate: 12 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 1330, overlaps none -> ok
+====================================================================================================
+5-VI-1 Truncated prism (1/2 of 5-V) | 5-V cut by the plane x = k y through its 2-fold axis; a = k/2
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('sqrt(3)/2', False), ('1', False)]
+  representative ['1/3']  faces [3, 3, 4, 4, 4]  vertices 6
+   AB   L printed sqrt(3)/2      ours sqrt(3)/2              MATCH                        | A printed pi/3           ours pi/3                   MATCH
+   BC   L printed 1              ours 1                      MATCH                        | A printed 3*pi/4         ours 3*pi/4                 MATCH
+   CA   L printed sqrt(3)/2      ours sqrt(3)/2              MATCH                        | A printed pi/3           ours pi/3                   MATCH
+   DE   L printed sqrt(3)/2      ours sqrt(19)/6             DIFFERS                      | A printed pi/2-alpha     ours T1                     MATCH (defining cell)
+   EF   L printed 1              ours sqrt(10)/3             DIFFERS                      | A printed pi/2           ours pi/2                   MATCH
+   FD   L printed sqrt(2)/2      ours sqrt(19)/6             DIFFERS                      | A printed pi/2+alpha     ours pi - T1                MATCH
+   AD   L printed 1              ours 1                      MATCH                        | A printed pi/2           ours pi/2                   MATCH
+   BE   L printed 1/2+a          ours 2/3                    MATCH (defining cell)        | A printed pi/4           ours pi/4                   MATCH
+   CF   L printed 1/2-a          ours 1/3                    MATCH                        | A printed pi/4           ours pi/4                   MATCH
+  angle basis: {'T1': 'acos(sqrt(5)/10)'}
+  symbols: {'alpha': '-T1 + pi/2'} {'a': '1/6'}
+  sum printed 47*pi/12 | ours 47*pi/12 | MATCH | his row adds to printed sum: True (47*pi/12)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 -> ZERO
+  certificate: 24 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 1438, overlaps none -> ok
+====================================================================================================
+5-VI-0 Rhombic pyramid (1/2 of 5-V) | 5-VI-1 with k = 1 (a = 1/2)
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('3/2', True), ('1', True), ('6/2', True)]
+  representative []  faces [3, 3, 3, 3, 4]  vertices 5
+   AB   L printed 3/2            ours sqrt(3)/2              DIFFERS                      | A printed pi/3           ours pi/3                   MATCH  [radical-restored reading: MATCH]
+   BC   L printed 1              ours 1                      MATCH                        | A printed 3*pi/4         ours 3*pi/4                 MATCH  [radical-restored reading: MATCH]
+   CA   L printed 3/2            ours sqrt(3)/2              DIFFERS                      | A printed pi/3           ours pi/3                   MATCH  [radical-restored reading: MATCH]
+   DE   L printed 6/2            ours sqrt(3)/2              DIFFERS                      | A printed pi/3           ours pi/3                   MATCH  [radical-restored reading: DIFFERS]
+   EF   L printed 2              ours sqrt(2)                DIFFERS                      | A printed pi/2           ours pi/2                   MATCH  [radical-restored reading: MATCH]
+   FD   L printed 6/2            ours sqrt(3)/2              DIFFERS                      | A printed 2*pi/3         ours 2*pi/3                 MATCH  [radical-restored reading: DIFFERS]
+   AD   L printed 1              ours 1                      MATCH                        | A printed pi/2           ours pi/2                   MATCH  [radical-restored reading: MATCH]
+   BE   L printed 1              ours 1                      MATCH                        | A printed pi/4           ours pi/4                   MATCH  [radical-restored reading: MATCH]
+   CF   L printed 0              ours 0                      MATCH                        | A printed None           ours -                      MATCH (no edge)  [radical-restored reading: MATCH]
+  angle basis: {}
+  symbols: {} {}
+  sum printed 44*pi/12 | ours 11*pi/3 | MATCH | his row adds to printed sum: True (11*pi/3)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: 0 (all dihedral angles rational multiples of pi) -> ZERO
+  certificate: 24 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 2739, overlaps none -> ok
+====================================================================================================
+5-VII Truncated prism (1/2 of 5-V) | 5-V cut by its mirror plane y = 0
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('sqrt(2)/2', True), ('1/2', True), ('sqrt(3)/2', True), ('1', True)]
+  representative []  faces [3, 3, 4, 4, 4]  vertices 6
+   AB   L printed sqrt(2)/2      ours sqrt(2)/2              MATCH                        | A printed pi/2           ours pi/2                   MATCH
+   BC   L printed 1/2            ours 1/2                    MATCH                        | A printed 3*pi/4         ours 3*pi/4                 MATCH
+   CA   L printed sqrt(3)/2      ours sqrt(3)/2              MATCH                        | A printed pi/3           ours pi/3                   MATCH
+   DE   L printed sqrt(2)/2      ours sqrt(2)/2              MATCH                        | A printed pi/2           ours pi/2                   MATCH
+   EF   L printed 1/2            ours 1/2                    MATCH                        | A printed 3*pi/4         ours 3*pi/4                 MATCH
+   FD   L printed sqrt(3)/2      ours sqrt(3)/2              MATCH                        | A printed pi/3           ours pi/3                   MATCH
+   AD   L printed 2              ours 2                      MATCH                        | A printed pi/4           ours pi/4                   MATCH
+   BE   L printed 1              ours 1                      MATCH                        | A printed pi/2           ours pi/2                   MATCH
+   CF   L printed 1              ours 1                      MATCH                        | A printed pi/4           ours pi/4                   MATCH
+  angle basis: {}
+  symbols: {} {}
+  sum printed 50*pi/12 | ours 25*pi/6 | MATCH | his row adds to printed sum: True (25*pi/6)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: 0 (all dihedral angles rational multiples of pi) -> ZERO
+  certificate: 24 pieces, congruent True (direct; piece achiral: True), volumes sum to period True, pairs tested 4644, overlaps none -> ok
+====================================================================================================
+5-VIII-1 Truncated prism (1/4 of trapezoidal prism) | trapezoid prism: 0<=y<=h, 0<=z<=h, z cp <= x <= W - z cp (cp = cot theta); piece = {x <= W/2 + (y-h/2) cp, y + z <= h}
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('c', True), ('sqrt(c**2+d**2)', True), ('d', True)]
+  representative ['1', '1/2', '4']  faces [3, 3, 4, 4, 4]  vertices 6
+   AB   L printed c              ours 1                      MATCH (defining cell)        | A printed pi/2           ours T1                     DIFFERS
+   BC   L printed sqrt(c**2+d**2) ours 3/2                    MATCH                        | A printed beta           ours T1 + pi/4              MATCH (defining cell)
+   CA   L printed d              ours sqrt(5)/2              MATCH (defining cell)        | A printed pi-alpha       ours pi/2                   MATCH
+   DE   L printed d              ours sqrt(5)/2              MATCH                        | A printed alpha          ours pi/2                   MATCH (defining cell)
+   EF   L printed sqrt(c**2+d**2) ours 3/2                    MATCH                        | A printed pi-beta        ours -T1 + 3*pi/4           MATCH
+   FD   L printed c              ours 1                      MATCH                        | A printed pi/2           ours pi - T1                DIFFERS
+   AD   L printed u+a            ours 7/4                    MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   BE   L printed u+2*a          ours 9/4                    MATCH                        | A printed pi/4           ours pi/4                   MATCH
+   CF   L printed u              ours 5/4                    MATCH (defining cell)        | A printed pi/4           ours pi/4                   MATCH
+  angle basis: {'T1': 'acos(sqrt(5)/5)'}
+  symbols: {'beta': 'T1 + pi/4', 'alpha': 'pi/2'} {'c': '1', 'd': 'sqrt(5)/2', 'u': '5/4', 'a': '1/2'}
+  sum printed 48*pi/12 | ours 4*pi | MATCH | his row adds to printed sum: True (4*pi)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 -> ZERO
+  certificate: 8 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 244, overlaps none -> ok
+   region check: {'region': 'parallelogram prism (2 trapezoidal prisms)', 'pieces': 8, 'goldberg_count': 8, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-VIII-0 Trapezoidal pyramid (1/4 of trapezoidal prism) | 5-VIII-1 with u = 0 (W = 3 h cp)
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('c', True), ('sqrt(c**2+d**2)', True), ('d', True)]
+  representative ['1', '1/2']  faces [3, 3, 3, 3, 4]  vertices 5
+   AB   L printed c              ours 1                      MATCH (defining cell)        | A printed pi/2           ours T1                     DIFFERS
+   BC   L printed sqrt(c**2+d**2) ours 3/2                    MATCH                        | A printed beta           ours T1 + pi/4              MATCH (defining cell)
+   CA   L printed d              ours sqrt(5)/2              MATCH (defining cell)        | A printed pi-alpha       ours pi/2                   MATCH
+   DE   L printed d              ours sqrt(5)/2              MATCH                        | A printed alpha          ours pi/2                   MATCH (defining cell)
+   EF   L printed sqrt(c**2+d**2) ours 3/2                    MATCH                        | A printed pi-beta        ours -T1 + 3*pi/4           MATCH
+   FD   L printed c              ours 1                      MATCH                        | A printed pi/2           ours pi - T1                DIFFERS
+   AD   L printed u+a            ours 1/2                    MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   BE   L printed u+2*a          ours 1                      MATCH                        | A printed pi/4           ours pi/4                   MATCH
+   CF   L printed 0              ours 0                      MATCH                        | A printed None           ours -                      MATCH (no edge)
+  angle basis: {'T1': 'acos(sqrt(5)/5)'}
+  symbols: {'beta': 'T1 + pi/4', 'alpha': 'pi/2'} {'c': '1', 'd': 'sqrt(5)/2', 'u': '0', 'a': '1/2'}
+  sum printed 48*pi/12 | ours 15*pi/4 | DIFFERS | his row adds to printed sum: False (15*pi/4)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 -> ZERO
+  certificate: 8 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 397, overlaps none -> ok
+   region check: {'region': 'parallelogram prism (2 trapezoidal prisms)', 'pieces': 8, 'goldberg_count': 8, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-IX Trapezoidal pyramid (1/2 of special 5-III) | cube [-1,1]^3, pyramid apex 0 over the face z = -1, cut by the vertical plane through 0, A, B
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('b', True), ('sqrt(3)', True)]
+  representative ['1/2']  faces [3, 3, 3, 3, 4]  vertices 5
+   AB   L printed c              ours sqrt(5)                MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   BC   L printed b              ours 3/2                    MATCH (defining cell)        | A printed alpha          ours T1                     MATCH (defining cell)
+   CA   L printed b              ours 3/2                    MATCH                        | A printed pi-alpha       ours pi - T1                MATCH
+   DE   L printed 2              ours 2                      MATCH                        | A printed pi/4           ours pi/4                   MATCH
+   EF   L printed sqrt(3)        ours sqrt(3)                MATCH                        | A printed 2*pi/3         ours 2*pi/3                 MATCH
+   FD   L printed sqrt(3)        ours sqrt(3)                MATCH                        | A printed 2*pi/3         ours 2*pi/3                 MATCH
+   AD   L printed 2-a            ours 3/2                    MATCH                        | A printed pi/4           ours pi/4                   MATCH
+   BE   L printed a              ours 1/2                    MATCH (defining cell)        | A printed pi/4           ours pi/4                   MATCH
+   CF   L printed 0              ours 0                      MATCH                        | A printed None           ours -                      MATCH (no edge)
+  angle basis: {'T1': 'acos(-sqrt(10)/10)'}
+  symbols: {'alpha': 'T1'} {'c': 'sqrt(5)', 'b': '3/2', 'a': '1/2'}
+  sum printed 43*pi/12 | ours 43*pi/12 | MATCH | his row adds to printed sum: True (43*pi/12)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 -> ZERO
+  certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 468, overlaps none -> ok
+   region check: {'region': 'cube', 'pieces': 12, 'goldberg_count': 12, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-X Trapezoidal pyramid (1/2 of special 5-IV) | rhombohedron u = (-1,1,1), v = (1,-1,1), w = (1,1,-1); pyramid apex 0 over the face w + span(u,v); cut through apex and altitude; a = t sqrt3
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('b', True), ('sqrt(3)', True)]
+  representative ['1/4']  faces [3, 3, 3, 3, 4]  vertices 5
+   AB   L printed c              ours sqrt(11)/2             MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   BC   L printed b              ours sqrt(43)/4             MATCH (defining cell)        | A printed alpha          ours T1                     MATCH (defining cell)
+   CA   L printed b              ours sqrt(43)/4             MATCH                        | A printed pi-alpha       ours pi - T1                MATCH
+   DE   L printed sqrt(3)        ours sqrt(3)                MATCH                        | A printed pi/3           ours pi/3                   MATCH
+   EF   L printed sqrt(3)        ours sqrt(3)                MATCH                        | A printed 2*pi/3         ours 2*pi/3                 MATCH
+   FD   L printed 2              ours 2                      MATCH                        | A printed pi/2           ours pi/2                   MATCH
+   AD   L printed sqrt(3)-a      ours 3*sqrt(3)/4            MATCH                        | A printed pi/3           ours pi/3                   MATCH
+   BE   L printed a              ours sqrt(3)/4              MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   CF   L printed 0              ours 0                      MATCH                        | A printed None           ours -                      MATCH (no edge)
+  angle basis: {'T1': 'acos(-sqrt(11)/22)'}
+  symbols: {'alpha': 'T1'} {'c': 'sqrt(11)/2', 'b': 'sqrt(43)/4', 'a': 'sqrt(3)/4'}
+  sum printed 44*pi/12 | ours 11*pi/3 | MATCH | his row adds to printed sum: True (11*pi/3)
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 -> ZERO
+  certificate: 6 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 381, overlaps none -> ok
+   region check: {'region': 'rhombohedron', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-XI Truncated pyramid (1/2 of symmetric tetrahedron) | family-1 tetrahedron A(O1,0), D(O2,a), C'(O3,2a), D'(O1,3a) in the equilateral prism (e = 1); cut by the plane through its axis X-X meeting AC' at B (C'B = lam c)
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('g', True), ('h', True)]
+  representative ['1/2', '1/3']  faces [3, 3, 4, 4, 4]  vertices 6
+   AB   L printed c-f            ours 2*sqrt(2)/3            MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   BC   L printed g              ours sqrt(65)/12            MATCH (defining cell)        | A printed beta           ours T1                     MATCH (defining cell)
+   CA   L printed 3*a/2          ours 3/4                    MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   DE   L printed b/2            ours sqrt(5)/4              MATCH                        | A printed pi-2*alpha     ours T2                     MATCH
+   EF   L printed h              ours sqrt(29)/12            MATCH (defining cell)        | A printed gamma          ours T3                     MATCH (defining cell)
+   FD   L printed f              ours sqrt(2)/3              MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   AD   L printed b              ours sqrt(5)/2              MATCH (defining cell)        | A printed alpha          ours -T2/2 + pi/2           MATCH (defining cell)
+   BE   L printed h              ours sqrt(29)/12            MATCH                        | A printed pi-gamma       ours pi - T3                MATCH
+   CF   L printed g              ours sqrt(65)/12            MATCH                        | A printed pi-beta        ours pi - T1                MATCH
+  angle basis: {'T1': 'acos(-sqrt(51)/34)', 'T2': 'acos(1/4)', 'T3': 'acos(-7*sqrt(34)/68)'}
+  symbols: {'alpha': '-T2/2 + pi/2', 'beta': 'T1', 'gamma': 'T3'} {'a': '1/2', 'b': 'sqrt(5)/2', 'f': 'sqrt(2)/3', 'c': 'sqrt(2)', 'g': 'sqrt(65)/12', 'h': 'sqrt(29)/12'}
+  sum printed 52*pi/12-alpha | ours T2/2 + 23*pi/6 | MATCH | his row adds to printed sum: True (-alpha + 13*pi/3)
+  extra: {'relation': 'Fig. 1: b^2 = e^2 + a^2 (e = 1)', 'verdict': 'MATCH', 'value': '0'}
+  extra: {'relation': 'Fig. 1: c^2 = e^2 + 4a^2 (e = 1)', 'verdict': 'MATCH', 'value': '0'}
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 -> ZERO
+  certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 482, overlaps none -> ok
+   region check: {'region': 'triangular prism (one screw period of the column)', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-XII Truncated prism (augmented sym. tetrahedron) | family-1 tetrahedron with AD' lengthened by h and BE', CF' of length h added
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('b', False), ('c', False), ('h', True)]
+  representative ['1/2', '1']  faces [3, 3, 4, 4, 4]  vertices 6
+   AB   L printed b              ours sqrt(5)/2              MATCH (defining cell)        | A printed alpha          ours T1                     MATCH (defining cell)
+   BC   L printed b              ours sqrt(5)/2              MATCH                        | A printed pi-alpha       ours pi - T1                MATCH
+   CA   L printed c              ours sqrt(2)                MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   DE   L printed b              ours sqrt(2)                DIFFERS                      | A printed pi/2           ours pi/2                   MATCH
+   EF   L printed c              ours sqrt(5)/2              DIFFERS                      | A printed pi-alpha       ours pi - T1                MATCH
+   FD   L printed b              ours sqrt(5)/2              MATCH                        | A printed alpha          ours T1                     MATCH
+   AD   L printed 3*a+h          ours 5/2                    MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   BE   L printed h              ours 1                      MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   CF   L printed h              ours 1                      MATCH                        | A printed pi/3           ours pi/3                   MATCH
+  angle basis: {'T1': 'acos(sqrt(6)/4)'}
+  symbols: {'alpha': 'T1'} {'b': 'sqrt(5)/2', 'c': 'sqrt(2)', 'h': '1', 'a': '1/2'}
+  sum printed 48*pi/12 | ours 4*pi | MATCH | his row adds to printed sum: True (4*pi)
+  extra: {'relation': 'Fig. 2: b^2 = e^2 + a^2', 'verdict': 'MATCH', 'value': '0'}
+  extra: {'relation': 'Fig. 2: c^2 = e^2 + 4a^2', 'verdict': 'MATCH', 'value': '0'}
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 -> ZERO
+  certificate: 6 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 183, overlaps none -> ok
+   region check: {'region': 'triangular prism (one screw period of the column)', 'pieces': 3, 'goldberg_count': 3, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-XIII-1 Truncated prism (1/2 of 5-XII) | 5-XII cut by the plane through its axis Y-Y meeting BE' at E (BE = h - k) and CF' at F (CF = k)
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('b', True), ('f', True)]
+  representative ['1/2', '1', '1/3']  faces [3, 3, 4, 4, 4]  vertices 6
+   AB   L printed b              ours sqrt(5)/2              MATCH (defining cell)        | A printed alpha          ours T1                     MATCH (defining cell)
+   BC   L printed b              ours sqrt(5)/2              MATCH                        | A printed pi-alpha       ours pi - T1                MATCH
+   CA   L printed c              ours sqrt(2)                MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   DE   L printed f              ours sqrt(145)/12           MATCH (defining cell)        | A printed beta           ours T2                     MATCH (defining cell)
+   EF   L printed g              ours sqrt(37)/6             MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   FD   L printed f              ours sqrt(145)/12           MATCH                        | A printed pi-beta        ours pi - T2                MATCH
+   AD   L printed (3*a+h)/2      ours 5/4                    MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   BE   L printed h-k            ours 2/3                    MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   CF   L printed k              ours 1/3                    MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+  angle basis: {'T1': 'acos(sqrt(6)/4)', 'T2': 'acos(-sqrt(111)/74)'}
+  symbols: {'alpha': 'T1', 'beta': 'T2'} {'b': 'sqrt(5)/2', 'c': 'sqrt(2)', 'f': 'sqrt(145)/12', 'g': 'sqrt(37)/6', 'k': '1/3', 'h': '1', 'a': '1/2'}
+  sum printed 48*pi/12 | ours 4*pi | MATCH | his row adds to printed sum: True (4*pi)
+  extra: {'relation': 'Fig. 2: b^2 = e^2 + a^2', 'verdict': 'MATCH', 'value': '0'}
+  extra: {'relation': 'Fig. 2: c^2 = e^2 + 4a^2', 'verdict': 'MATCH', 'value': '0'}
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 + (0) (x) T2 -> ZERO
+  certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 366, overlaps none -> ok
+   region check: {'region': 'triangular prism (one screw period of the column)', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-XIII-0 Trapezoidal pyramid | 5-XIII-1 with k = 0
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('b', True), ('f', True)]
+  representative ['1/2', '1']  faces [3, 3, 3, 3, 4]  vertices 5
+   AB   L printed b              ours sqrt(5)/2              MATCH (defining cell)        | A printed alpha          ours T1                     MATCH (defining cell)
+   BC   L printed b              ours sqrt(5)/2              MATCH                        | A printed pi-alpha       ours pi - T1                MATCH
+   CA   L printed c              ours sqrt(2)                MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   DE   L printed f              ours sqrt(17)/4             MATCH (defining cell)        | A printed beta           ours T2                     MATCH (defining cell)
+   EF   L printed g              ours sqrt(5)/2              MATCH (defining cell)        | A printed pi/2           ours pi/2                   MATCH
+   FD   L printed f              ours sqrt(17)/4             MATCH                        | A printed pi-beta        ours pi - T2                MATCH
+   AD   L printed (3*a+h)/2      ours 5/4                    MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   BE   L printed h              ours 1                      MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   CF   L printed 0              ours 0                      MATCH                        | A printed None           ours -                      MATCH (no edge)
+  angle basis: {'T1': 'acos(sqrt(6)/4)', 'T2': 'acos(sqrt(15)/10)'}
+  symbols: {'alpha': 'T1', 'beta': 'T2'} {'b': 'sqrt(5)/2', 'c': 'sqrt(2)', 'f': 'sqrt(17)/4', 'g': 'sqrt(5)/2', 'h': '1', 'a': '1/2'}
+  sum printed 44*pi/12 | ours 11*pi/3 | MATCH | his row adds to printed sum: True (11*pi/3)
+  extra: {'relation': 'Fig. 2: b^2 = e^2 + a^2', 'verdict': 'MATCH', 'value': '0'}
+  extra: {'relation': 'Fig. 2: c^2 = e^2 + 4a^2', 'verdict': 'MATCH', 'value': '0'}
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 + (0) (x) T2 -> ZERO
+  certificate: 12 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 582, overlaps none -> ok
+   region check: {'region': 'triangular prism (one screw period of the column)', 'pieces': 6, 'goldberg_count': 6, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-XIV-1 Truncated prism | equilateral prism e = 1; A(O1,0), B(O2,p), C(O3,p+q), F(O3,p+q+f), D(O1,2p+q+f), E(O2,2p+2q+f); p = sqrt(a^2-e^2), q = sqrt(b^2-e^2)
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('a', True), ('b', True), ('c', True)]
+  representative ['1/2', '1', '1/3']  faces [3, 3, 4, 4, 4]  vertices 6
+   AB   L printed a              ours sqrt(5)/2              MATCH (defining cell)        | A printed alpha          ours T1                     MATCH (defining cell)
+   BC   L printed b              ours sqrt(2)                MATCH (defining cell)        | A printed beta           ours T2                     MATCH (defining cell)
+   CA   L printed c              ours sqrt(13)/2             MATCH (defining cell)        | A printed gamma          ours T3                     MATCH (defining cell)
+   DE   L printed b              ours sqrt(2)                MATCH                        | A printed pi-beta        ours pi - T2                MATCH
+   EF   L printed c              ours sqrt(13)/2             MATCH                        | A printed pi-gamma       ours pi - T3                MATCH
+   FD   L printed a              ours sqrt(5)/2              MATCH                        | A printed pi-alpha       ours pi - T1                MATCH
+   AD   L printed g              ours 7/3                    MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   BE   L printed h              ours 17/6                   MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   CF   L printed f              ours 1/3                    MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+  angle basis: {'T1': 'acos(sqrt(10)/4)', 'T2': 'acos(-sqrt(10)/5)', 'T3': 'acos(-sqrt(10)/20)'}
+  symbols: {'alpha': 'T1', 'beta': 'T2', 'gamma': 'T3'} {'a': 'sqrt(5)/2', 'b': 'sqrt(2)', 'c': 'sqrt(13)/2', 'g': '7/3', 'h': '17/6', 'f': '1/3'}
+  sum printed 48*pi/12 | ours 4*pi | MATCH | his row adds to printed sum: True (4*pi)
+  extra: {'relation': 'Fig. 3: sqrt(a^2-e^2)+sqrt(b^2-e^2) = sqrt(c^2-e^2)', 'verdict': 'MATCH', 'value': '0'}
+  extra: {'relation': 'Fig. 3: g = 2 sqrt(a^2-e^2) + sqrt(b^2-e^2) + f', 'verdict': 'MATCH', 'value': '0'}
+  extra: {'relation': 'Fig. 3: h = sqrt(a^2-e^2) + 2 sqrt(b^2-e^2) + f', 'verdict': 'MATCH', 'value': '0'}
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 -> ZERO
+  certificate: 6 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 183, overlaps none -> ok
+   region check: {'region': 'triangular prism (one screw period of the column)', 'pieces': 3, 'goldberg_count': 3, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+====================================================================================================
+5-XIV-0 Trapezoidal pyramid | 5-XIV-1 with f = 0
+  symbolic: faces planar for all parameters: True | equal-letter lengths: [('a', True), ('b', True), ('c', True)]
+  representative ['1/2', '1']  faces [3, 3, 3, 3, 4]  vertices 5
+   AB   L printed a              ours sqrt(5)/2              MATCH (defining cell)        | A printed alpha          ours T1                     MATCH (defining cell)
+   BC   L printed b              ours sqrt(2)                MATCH (defining cell)        | A printed beta           ours T2                     MATCH (defining cell)
+   CA   L printed c              ours sqrt(13)/2             MATCH (defining cell)        | A printed gamma          ours T3                     MATCH (defining cell)
+   DE   L printed b              ours sqrt(2)                MATCH                        | A printed pi-beta        ours pi - T2                MATCH
+   EF   L printed c              ours sqrt(13)/2             MATCH                        | A printed pi-gamma       ours pi - T3                MATCH
+   FD   L printed a              ours sqrt(5)/2              MATCH                        | A printed pi-alpha       ours pi - T1                MATCH
+   AD   L printed g              ours 2                      MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   BE   L printed h              ours 5/2                    MATCH (defining cell)        | A printed pi/3           ours pi/3                   MATCH
+   CF   L printed 0              ours 0                      MATCH                        | A printed None           ours -                      MATCH (no edge)
+  angle basis: {'T1': 'acos(sqrt(10)/4)', 'T2': 'acos(-sqrt(10)/5)', 'T3': 'acos(-sqrt(10)/20)'}
+  symbols: {'alpha': 'T1', 'beta': 'T2', 'gamma': 'T3'} {'a': 'sqrt(5)/2', 'b': 'sqrt(2)', 'c': 'sqrt(13)/2', 'g': '2', 'h': '5/2'}
+  sum printed 44*pi/12 | ours 11*pi/3 | MATCH | his row adds to printed sum: True (11*pi/3)
+  extra: {'relation': 'Fig. 3 with f = 0: g = 2 sqrt(a^2-e^2) + sqrt(b^2-e^2)', 'verdict': 'MATCH', 'value': '0'}
+  extra: {'relation': 'Fig. 3 with f = 0: h = sqrt(a^2-e^2) + 2 sqrt(b^2-e^2)', 'verdict': 'MATCH', 'value': '0'}
+  second parameter point gives the same verdicts: True
+  Dehn invariant: (0) (x) T1 + (0) (x) T2 + (0) (x) T3 -> ZERO
+  certificate: 6 pieces, congruent True (direct; piece achiral: False), volumes sum to period True, pairs tested 291, overlaps none -> ok
+   region check: {'region': 'triangular prism (one screw period of the column)', 'pieces': 3, 'goldberg_count': 3, 'inside': True, 'disjoint': True, 'volume_equal': True, 'ok': True}
+TEXT CLAIM: 1972 p. 441: "The trapezoid base of 5-II-0 can be made into a square" | parallel sides of the base ABED for every member: AD = 4*p*s, BE = 2*p*s, ratio 2 | NOT POSSIBLE (ratio 2 : 1 for all parameters)
+TEXT CLAIM: 1972 p. 441: square pyramid of type 5-III, base edges 2, edges from the apex sqrt3 | 5-III with u, v, w = 2 e1, 2 e2, 2 e3: base ['2', '2', '2', '2'], apex edges ['sqrt(3)', 'sqrt(3)', 'sqrt(3)', 'sqrt(3)'] | MATCH
+TEXT CLAIM: 1972 p. 441: rhombic pyramid 5-IV from two Sommerville No. 1, base sqrt3, apex edges 2, sqrt3, 2, sqrt3 | rhombohedron (-1,1,1),(1,-1,1),(1,1,-1): base ['sqrt(3)', 'sqrt(3)', 'sqrt(3)', 'sqrt(3)'], apex edges ['sqrt(3)', '2', 'sqrt(3)', '2']; split by the base diagonal C-A: tetrahedra edges ['2', '2', 'sqrt(3)', 'sqrt(3)', 'sqrt(3)', 'sqrt(3)'] and ['2', '2', 'sqrt(3)', 'sqrt(3)', 'sqrt(3)', 'sqrt(3)'] (Sommerville No. 1: 2, 2 opposite, four sqrt3) | MATCH
+TEXT CLAIM: 1972 p. 440: 5-VI-0 "Rhombic pyramid"; p. 441 "the rhombic base of 5-VI can be made into a square" | quadrilateral face ABED of 5-VI-0 has sides ['sqrt(3)/2', '1', 'sqrt(3)/2', '1'] (a parallelogram); 5-VI-0 has no free parameter, so it cannot be made into anything; 5-VI-1 is a truncated prism, not a pyramid | NOT A RHOMBUS
+TEXT CLAIM: step 2a (2026-12-05-residual-goldberg) said the TRD trapezoid pyramid is not one of the tabulated pentahedra, reading the printed 5-II-0 cells DE, EF, FD | true 5-II-0 (alpha = 120 deg, p^2 = 1/12, s^2 = 1/2) squared distances ['1/6', '3/8', '3/8', '3/8', '3/8', '1/2', '1/2', '2/3', '17/24', '17/24']; TRD pyramid ['1/6', '3/8', '3/8', '3/8', '3/8', '1/2', '1/2', '2/3', '17/24', '17/24']; vertex map {'A': 'F', 'B': 'B', 'C': 'A', 'D': 'G', 'E': 'C'} | CONGRUENT: the TRD trapezoid pyramid is Goldberg 5-II-0 with alpha = 120 deg
+====================================================================================================
+FINAL ok
