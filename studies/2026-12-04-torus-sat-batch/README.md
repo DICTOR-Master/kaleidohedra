@@ -231,3 +231,12 @@ Voronoi-Delaunay bipyramid construction.
   corners of degree four. No held Goldberg paper (1972-1982, eleven papers) and no web source (5 Dec searches: "8-XXXVII" OR "8-XXXVIII";
   Goldberg's paper list) prints 8-XXXVII or 8-XXXVIII: they appear to be numbers reserved in his manuscript list and never published.
   So (a) remains not found in the sources checked.
+- Source for the construction (5 Dec, first pass): joining each face of a cell decomposition to the two cell centres it separates gives the
+  "diamond" cells of the discrete duality finite volume (DDFV) method, which partition the domain: F. Hermeline, A finite volume method for
+  the approximation of diffusion operators on distorted meshes, J. Comput. Phys. 160 (2000) 481-499, doi:10.1006/jcph.2000.6466 (2D);
+  F. Hermeline, ... 3D diffusion operators on general meshes, J. Comput. Phys. 228 (2009) 5763-5786, doi:10.1016/j.jcp.2009.05.002 (3D);
+  restated in A. Bunge, M. Botsch, M. Alexa, The Diamond Laplace for Polygonal and Polyhedral Meshes, Comput. Graph. Forum 40 (2021) 217-230,
+  doi:10.1111/cgf.14369 ("a diamond ... a dual edge together with its corresponding primal element", a face for volume meshes). Seen as search
+  summaries only, NOT yet read; the exact definition (convex hull of face and the two centres) and the partition statement must be read in
+  Hermeline 2009 or Bunge et al. 2021 before citing. A crystallographic or older geometric source (Voronoi/Delone era) may exist and would
+  be the better credit; not found yet.
