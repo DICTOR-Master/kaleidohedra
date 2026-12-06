@@ -218,3 +218,5 @@ flips, E0) has L = 4, U = 6: only half the area covered at level 5, the windows 
 So the film ends with Ea: the shell-4 copies close the windows of shell 3; the skin is complete to level 5 and 90-98% complete to level
 5.5; what stays open are point-deep dents between the shell-4 hexagons and the shell-3 flip tips standing half a level proud. A complete
 closed cap with whole pieces does not exist; closing it flat would need cut pieces.
+
+No gaps through shell 2 (job pdfill2, 6 Dec, FINAL ok): body + shells 1-2 + all flips (7200 pieces), 6000 random points in each ball of radius 1.2, 1.4, 1.6: every point in exactly one piece (dodecahedron control the same). Sampling, not a proof.
