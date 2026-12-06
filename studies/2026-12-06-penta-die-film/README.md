@@ -171,3 +171,5 @@ A first grade (saturation 1.55, contrast 1.18; job pdgrade) overshot (saturation
 contrast 1.10, gamma 1/1.30 (saturation ~0.29, brightness ~0.29-0.33), plus light sharpening; 720p VP8 4 Mb/s with Vorbis (job pdgrade2,
 FINAL ok, 7200 frames), then the singing-bowl score (music study section 5) put under it: FILM-BEST-penta-die-loop-bowls.webm.
 Colour changes are grades on the finished film (minutes), not re-renders.
+
+Web release (6 Dec, deployed): light encodes for the site, job pdfilmlight: VP9 and H.264 Main at ~950 kb/s, 7200 frames each, 0 decode errors (FINAL ok after the encode; the job's last line was the later audio mux, so the gate flagged it), then the exact-timing score muxed: penta-die-film.webm 32.6 MB, .mp4 32.5 MB; home loop 7 MB. Site: dictospheres fc2ead2 + k-mix rebuild 09ba0aaf2 (CI success).
