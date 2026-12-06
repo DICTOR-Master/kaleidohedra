@@ -1,0 +1,24 @@
+{
+ "pdf": "dicto-126-dicto-heptahedra.pdf",
+ "fields": {
+  "title": "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space. One Piece for Each Solid, from the Platonic to the Archimedean Solids",
+  "authors": "DICTO",
+  "abstract": "Cut three corners off any tetrahedron, each a third of the way along its edges, keeping the fourth: the heptahedron that remains fills space. Cut the centre tetrahedra of the Platonic solids this way and each solid's pieces build a body round its centre and grow in shells. The skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one piece per atom (C60, C240, …; C20, C80, …), and the cut corners gather into stars that fill 1/9 of space. Goldberg (1978) noted in general that such half-boxes fill space; DICTO found the pieces independently, from Aristotle's pyramid and Euclid's roofs. Machine-checked in part in Lean 4 with Mathlib.",
+  "primary_category": "math.MG",
+  "categories": [
+   "math.MG",
+   "math.CO"
+  ],
+  "msc_class": "52C22, 52B10, 03B35",
+  "license": "CC BY-SA 4.0",
+  "ai_contribution": "ai-derived",
+  "ai_models": "Claude Code (Opus)",
+  "ai_statement": "The heptahedron, the construction, the names, the shells, the carbon-cage skins and the turning T and O heptahedra are DICTO's. Proofs, computations, the Lean formalisation and drafting were done with Claude (Anthropic).",
+  "repo_url": "https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean",
+  "process_summary": "Late November to 4 December 2026: DICTO found the heptahedron from the Cleo-Icos and Aristotle's pyramid; the space-filling of every tetrahedron cut this way, the shells, the carbon-cage skins and the stars were computed exactly and in part machine-checked in Lean 4.",
+  "verification_notes": "Exact rational and algebraic checks for every construction; the tiling corollary and the carbon-cage theorem are machine-checked in Lean 4 with Mathlib (standard axioms only) in the linked repository.",
+  "negative_results": "The pieces do not force non-periodic tilings: the shells contain arbitrarily large periodic patches.",
+  "external_url": "https://doi.org/10.5281/zenodo.24698637",
+  "comments": "Paper #126 of DICTO's series; Version 4 of Zenodo concept 10.5281/zenodo.24698637."
+ }
+}
