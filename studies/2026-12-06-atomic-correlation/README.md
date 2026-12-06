@@ -244,3 +244,11 @@ not opened: 15.
 
 - `scripts/count_check.py`: Mackay counts against the heptahedra counts; Euler for the (n, 0) triangulations; ends
   `FINAL ok`. Run on the compute host; output in `logs/count_check.log`.
+
+## Bond lengths of the dodecahedron's C60 skin (6 Dec; DICTO: are the hexagons irregular, as the heptahedra are to form pentagons?)
+Atoms placed at each of the 60 dodecahedron heptahedra (vertex average, or the centre of its hexagon face: both give the same ratio).
+Bonds: the 60 pentagon sides (between pieces of one face, the 6-5 bonds) and the 30 bonds across the dodecahedron's edges (between
+pieces of two faces, the 6-6 bonds). Each set has a single length (symmetry). Ratio 6-5 / 6-6 = 1.3820 = 3 - phi (= 1 + 1/phi^2) for
+both choices (double precision; exact form recognised numerically to 1e-4, not proved). Pentagons are regular (five-fold symmetry);
+hexagons alternate long and short sides. Real C60: the 6-5 bonds are also the longer ones (about 1.45 against 1.39 Angstrom, ratio
+about 1.04): the same direction, far smaller difference.
