@@ -1216,6 +1216,25 @@
     "repository_commit": "27c0abb",
     "record": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000047-v1.json"
    }
+  },
+  "129": {
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part I: The Pentahedra. All Nineteen Fill Space for Every Value of Their Parameters, Machine-Checked; Twenty-Two Misprints in the Table",
+   "doi": "24885695",
+   "doi_v1": "24885696",
+   "date": "2026-12-06",
+   "version": 1,
+   "notes": [
+    "Published 6 Dec 2026 (Version 1, 10.5281/zenodo.24885696; concept 10.5281/zenodo.24885695; folder papers/2026-12-06-goldberg-revisited-part1; study 2026-12-05-goldberg-revisited (README pentahedra section, LEAN.md, data/pentahedra.json, lean-checks/ expected-fail controls), step-1 map 2026-12-05-residual-goldberg). DICTO 'read ok' after the #115 credit correction (k-research ce1a29292).",
+    "Results: Theorem 1: every member of all nineteen families of Goldberg's Table II (1972, 1974) fills space under the strict FillsSpace definition (compact convex body, countable isometric copies, cover, disjoint interiors, locally finite), Lean 4 + Palomar comparator with three kernels; Theorem 2 / Table 3: 334 printed cells checked exactly, 309 agree, 25 differ: 22 misprints (class A 5, B 17), 3 uncertain (class C, 5-VI-0 radicals), 5-VIII-0 angle sum wrong, three text statements do not hold, 5-XI p = 6; Corollary 3: the TRD trapezoid pyramid = Goldberg 5-II-0 at rhombus angle 120 deg; Proposition 4: exact certificates with direct copies and Dehn invariant zero for one member of each family; Section 6 unknowns: completeness (Goldberg 1974 p. 378), direct copies for every member, n for 5-V/5-VI/5-VII, 5-XI p in a second copy, later pentahedra (5-XV etc., later version).",
+    "Lean entry: github.com/DICTOR-Master/goldberg-revisited-lean, commit 9a7ff7185324a8b98376870a27bed81202ebfbe2 (9a7ff71), 28 compared theorems (goldberg5I ... goldberg5XIV0 _fillsSpace, _tiles_lattice for 5-II-0/5-III/5-IV, cubePyramid_fillsSpace/_tiles_Z3, goldberg5III_one_zero, goldberg5II0_rhombus120_fillsSpace, trdTrapezoidPyramid_congruent/_fillsSpace); preflight palomar-goldberg-preflight 6 Dec (fresh clone at the commit: build 2:56, peak 12.8 GB; 28 standard axioms; comparator three kernels ok 8:36; negative 5-IX a < 3 rejected). Not in Lean: direct copies, n/p counts, Dehn invariants, the corrections.",
+    "Palomar plan: submission is DICTO's word (not submitted). Form data prepared 6 Dec; on registration add the 'Lean on Palomar' button to the site card and the Palomar id at #129's next real version only (no crossover version)."
+   ],
+   "lean": {
+    "repository": "https://github.com/DICTOR-Master/goldberg-revisited-lean",
+    "commit": "9a7ff7185324a8b98376870a27bed81202ebfbe2",
+    "compared_theorems": 28,
+    "palomar": "not submitted (DICTO decides)"
+   }
   }
  },
  "strands": [
@@ -12938,7 +12957,8 @@
   ],
   "book-laws-of-stacking": [
    "front cover: add series line (cover file figures/cover/hexoct-cover-front-v7-series-v4.png ready; series line of the Platonic Solids cover, on top of the lettering, the whole line in the ring's element colour (DICTO 16 Nov: 'fully'); study 2026-11-15-cover-series-lines; DICTO 15 Nov: no cover-only re-release, goes with the next version)",
-   "series page: re-assemble from papers/series-five-orders/series-page.html, now 'in the colour the Kaleidohedra app gives that solid' and 'Colours as in DICTO's square, the Kaleidohedra app's colours of the five solids' in place of 'in its element's colour' / 'Element colours as in DICTO's square' (ring names Earth, Water, Fire, Wind, Void and the element column stay as series framing; DICTO 16 Nov: elements are metaphor and colour coding only, history not science; sweep of 16 Nov)"
+   "series page: re-assemble from papers/series-five-orders/series-page.html, now 'in the colour the Kaleidohedra app gives that solid' and 'Colours as in DICTO's square, the Kaleidohedra app's colours of the five solids' in place of 'in its element's colour' / 'Element colours as in DICTO's square' (ring names Earth, Water, Fire, Wind, Void and the element column stay as series framing; DICTO 16 Nov: elements are metaphor and colour coding only, history not science; sweep of 16 Nov)",
+   "HexOct book next version (DICTO 6 Dec, decision 4 on #129): in the section 'Its centre pyramids', credit the TRD's trapezoid pyramid as Goldberg's 5-II-0 at rhombus angle 120 deg (Goldberg 1972 Table II, corrected cells), proved in #129 Corollary 3 (Lean trdTrapezoidPyramid_congruent); cite #129 (DICTO DOI 10.5281/zenodo.24885695)"
   ],
   "book-golden-ladder": [
    "front cover: add series line (cover file figures/cover/golden-ladder-cover-front-series-v4.png ready; series line of the Platonic Solids cover, on top of the lettering, the whole line in the ring's element colour (DICTO 16 Nov: 'fully'); study 2026-11-15-cover-series-lines; DICTO 15 Nov: no cover-only re-release, goes with the next version)",
@@ -13002,6 +13022,12 @@
   "#128 companion paper (vertex stars, T/O turn, TRD twist; DICTO 4 Dec decisions, item 3 of \"all ok go ahead\" and item 6 of \"1-6 ok\")": [
    "(T and O heptahedra in every stacking, study 2026-12-03-to-turn): cite #92 Main theorem (face-to-face T/O tilings = Barlow stackings) and Lemma 4; use straight/twisted beside c/h (study 2026-12-04-crosscheck-week, C3)",
    "(TRD twist): cite #98 Section 4 (TRD = RD with one half turned 60 deg; only the cuboctahedron and the RD turn convexly) (study 2026-12-04-crosscheck-week, C4)"
+  ],
+  "#44 Aristotle's Pyramid": [
+   "#44 next version (DICTO 6 Dec, decision 4 on #129): the cube's centre pyramid is the member r, s = 1, 0 of Goldberg's 5-III (Goldberg 1972 p. 441: 'exploding a cube from its center into six square pyramids'); credit Goldberg at the Main theorem and cite #129 (Lean goldberg5III_one_zero, cubePyramid_fillsSpace)"
+  ],
+  "#129 Goldberg Revisited Part I": [
+   "next version (DICTO 6 Dec, decision 3): Goldberg's later space-filling pentahedra (5-XV, 1977 p. 106 / 1976 p. 520; the five-faced half of the diamond-seven, 1976 p. 523); Palomar id at the next real version only"
   ]
  },
  "waiting": [
@@ -13324,6 +13350,14 @@
    "doi": "10.5281/zenodo.24833567",
    "concept": "10.5281/zenodo.24126802",
    "adds": "corrects Observation 4: exact with mirror of the polytope; the octahedron and truncated octahedron built by A3 named"
+  },
+  {
+   "date": "2026-12-06",
+   "paper": "#129 Goldberg's Space-Fillers Revisited, Part I: The Pentahedra",
+   "version": 1,
+   "doi": "10.5281/zenodo.24885696",
+   "concept": "10.5281/zenodo.24885695",
+   "adds": "first release; Lean entry goldberg-revisited-lean @ 9a7ff71"
   }
  ],
  "status_box": [
