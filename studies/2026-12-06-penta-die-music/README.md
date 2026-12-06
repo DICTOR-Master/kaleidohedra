@@ -221,3 +221,32 @@ the same mesher agrees with this study's n = 24 tones to 1.1e-4). At true size o
 Checks: 240.00 s, peak −1.00 dBFS, RMS −14.5 dBFS, 0 clipped samples, energy above 4 kHz 0.00% (logs/score_v4_bowls_ground.out;
 data/score_v4_bowls_ground-check.png). Reading folder (DICTO's naming, identifier first): MUSIC-bowls-full-240s-with-ground-bowl.ogg,
 with the .wav in old-films-and-audio/. The main session puts it under the film.
+
+## 7. Exact timing where landings are sparse (`--exact`; job pdmexact FINAL ok)
+
+DICTO: "yes, sounds more honest; the opening felt generalised to me". Wherever landings are sparse, every piece now strikes its own
+bowl exactly at its landing time: no pulse quantisation and no merging. The bowl is made of the tones of the piece's own kind (R, S,
+A/A′ or B/B′; a flip uses its pair's tones), with tone 1 brought out, in the octave layer of that passage's line.
+- **Sparse.** A landing is sparse when its gap to the nearer neighbouring landing (landings and landings again, forward half) is over
+  0.15 s. The weight fades smoothly from 0 at 0.10 s to 1 at 0.20 s, which is the crossfade between the two regimes.
+- **Openings.** Each passage's opening always strikes exactly. For the flips, the shells and the cap (which open densely), that is
+  the first landing, plus the landings after it, at most 6, while they are more than 0.03 s apart (the flips' first rays come 54,
+  40, 36, 34 ms apart). The first R, the ring and the body's opening are sparse by the gap rule.
+- **Count.** 32 landings strike exactly: the first R (5.00 s), the ring of four (6.20, 6.90, 7.60, 8.30 s), the body's opening
+  pieces from 10.09 s, the flips' first rays, and the first landing of each shell and of the cap.
+- **The pulse.** Pulse lines and their free repeats are scaled by (1 − weight) near each landing, so they sound only where landings
+  are dense, with the grouping into chords and swells there as before.
+- **Other strikes.** The deep chord-change bowls now strike exactly on the landing that brings the new kind (attack peak aligned).
+  The ground bowl's strike at the first piece is aligned so that its attack peaks at 5.00 s.
+- **Attack alignment.** The small bowl's 10 ms raised-cosine attack starts 10 ms before the landing, so its peak falls on the landing
+  time. With --exact a bowl's beating partial pairs start in phase, so the sound peaks at the strike, not tens of ms later.
+
+Checks (logs/score_v4_bowls_exact.out):
+- Every exact strike's attack peak is placed within 0.010 ms of its landing.
+- In each strike's own sound (its bowl as placed), the audible onset (the envelope's half-peak) is 3.5-5.2 ms before the landing,
+  inside the 10 ms required.
+- A check inside the mix is not possible, because the earlier bowls are still ringing when the next lands. A first try showed this.
+- 240.00 s, peak −1.00 dBFS, RMS −15.1 dBFS, 0 clipped samples, energy above 4 kHz 0.00%.
+- The ground bowl, drone, chant, levels and palindrome joints are as in sections 5-6.
+
+Reading folder: MUSIC-bowls-exact-timing-240s.ogg (the .wav in old-films-and-audio/).

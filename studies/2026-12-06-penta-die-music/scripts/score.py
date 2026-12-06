@@ -32,6 +32,10 @@ FLAGS = {a for a in sys.argv[1:] if a.startswith('--')}; ARGS = [a for a in sys.
 BOWLS, PAL = '--bowls' in FLAGS, '--palindrome' in FLAGS
 # --ground=FILE (DICTO 6 Dec): the seventh piece, the Penta-die's symmetry heptahedron, as the great ground bowl at the turning points
 GROUND = next((a.split('=', 1)[1] for a in FLAGS if a.startswith('--ground=')), None)
+# --exact (DICTO 6 Dec: "the opening felt generalised"): where landings are sparse, every piece strikes its own bowl exactly at its
+# landing (attack peak on the landing time), its kind's own tones (a flip its pair's); the pulse and grouping only where dense
+EXACT = '--exact' in FLAGS
+ATT_SMALL = 0.010                                                              # the small bowl's attack (raised cosine to its peak)
 tones_path, ev_path, OUT = ARGS[:3]
 EXC = (float(ARGS[3]), float(ARGS[4])) if len(ARGS) > 4 else None
 T = json.load(open(tones_path))['shapes']; E = json.load(open(ev_path))
@@ -135,6 +139,7 @@ def figure(kind, chord, L):
     if kind == 'up': return up
     if kind == 'down': return up[::-1]
     return up + up[-2:0:-1] if L > 2 else up
+LEVEL_EXACT = {'first': 1.0, 'ring': 0.95, 'body': 0.85, 'flips': 0.75, 'shell1': 0.7, 'shell2': 0.65, 'shell3': 0.6, 'cap': 0.6}
 rev_a, rev_d = REV['t0'], REV['t0'] + REV['back'] + REV['hold'] + REV['fwd']
 def tau_free(t):                                                               # repeating while nothing lands: from the body on
     if body_t0 is None or t < body_t0 or rev_a <= t <= rev_d or t >= TC: return 0.0
@@ -175,9 +180,37 @@ for li, (name, starts, off, octv, src, fig, Lmax, pan0, lev) in enumerate(LINES)
         notes.append((t, n, 2.0 ** (placed(n)[1] + xo) * octv, g_line * act * (0.45 if BOWLS else 1.0), float(np.clip(pan0 + 0.25 * px, -0.8, 0.8)), reverse, li))
         idx += -1 if reverse else 1
 for t, ch, a in changes[1:-1]:                                                 # a deep bell on each change of chord
-    if t >= body_t0: notes.append((np.ceil(t / PULSE) * PULSE, ch[0], 2.0 ** (placed(ch[0])[1] - 1), 0.7, 0.0, False, -1))
+    if t >= body_t0: notes.append(((t - ATT_SMALL * 2.5) if EXACT else np.ceil(t / PULSE) * PULSE, ch[0], 2.0 ** (placed(ch[0])[1] - 1), 0.7, 0.0, False, -1))
 for j, n in enumerate(full):                                                   # the close: the fullest chord, rolled gently
     for o, g in ((0, 0.6), (-1, 0.45)): notes.append((TC + 0.07 * j, n, 2.0 ** (placed(n)[1] + o), g, 0.6 * np.sin(2.4 * j), False, -2))
+SPARSE = []
+if EXACT:
+    # sparse weight of each landing (forward landings and landings again): its gap to the nearer neighbouring landing; 0 below 0.10 s,
+    # 1 above 0.20 s, smooth between (the fade between the two regimes); in time, the weight of the nearest landing
+    LT = sorted((e for e in ev if e[5] in (0, 2)), key=lambda e: e[0]); lt = np.array([e[0] for e in LT])
+    gap = np.minimum(np.diff(lt, prepend=-np.inf), np.diff(lt, append=np.inf))
+    u_ = np.clip((gap - 0.10) / 0.10, 0, 1); wsp = u_ * u_ * (3 - 2 * u_)
+    # each passage's opening (DICTO: the flips' first rays, the start of each shell, the cap's opening): its first landing, and the
+    # landings after it (at most 6) while they are more than 0.03 s apart, always strike exactly (whole weight)
+    first_of = {}
+    for i, e in enumerate(LT):
+        if e[5] == 0: first_of.setdefault(e[3], []).append(i)
+    for ps, ix in first_of.items():
+        if PASS[ps] in ('first', 'ring', 'body'): continue                     # these open sparsely: the gap rule covers them
+        for j, i in enumerate(ix[:6]):
+            if j > 0 and lt[i] - lt[ix[j - 1]] <= 0.03: break
+            wsp[i] = 1.0
+    def S_at(t): i = int(np.clip(np.searchsorted(lt, t), 1, len(lt) - 1)); return wsp[i - 1] if t - lt[i - 1] < lt[i] - t else wsp[i]
+    lifts = sorted(e[0] for e in ev if e[5] == 1)
+    notes = [(t, n, m, g * (1 - S_at(t)) if 0 <= li < 100 and not rv else g, p, rv, li) for (t, n, m, g, p, rv, li) in notes]
+    notes = [x for x in notes if x[3] > 1e-3]
+    OCT = {PASS.index(p): L[3] for L in LINES for p in L[1]}
+    for e, w in zip(LT, wsp):
+        if w < 0.01: continue
+        K = KEY[KINDS[e[1]]]; n = (K, e[2], 1)
+        notes.append((e[0] - ATT_SMALL, n, float(OCT[e[3]]), 0.9 * LEVEL_EXACT.get(PASS[e[3]], 0.6) * w, float(np.clip(0.6 * e[6], -0.8, 0.8)), False, 100))
+        SPARSE.append(e[0])
+    log(f'exact strikes: {len(SPARSE)} sparse landings (gap > 0.10 s, full above 0.20 s) of {len(LT)}; first {SPARSE[:6]}')
 log(f'notes: {len(notes)} ({sum(x[5] for x in notes)} reversed); per line: ' + ', '.join(f'{L[0]} {sum(1 for x in notes if x[6] == i)} from {t_on_line[i] or 0:.2f} s' for i, L in enumerate(LINES) if t_on_line[i] is not None))
 
 # ---------------- sound ----------------
@@ -208,19 +241,23 @@ def bowl(n, mult, big):
         if fj > 8000 or fj < 30: continue
         a = (1.0 if j == n[2] - 1 else 0.3 * (j + 1) ** -0.5) / (1 + (fj / 3000) ** 2); tau = tau1 * (fk / fj) ** 0.6
         b = r.uniform(0.5, 3.0)
-        h += a * 0.5 * (np.sin(2 * np.pi * fj * t) + np.sin(2 * np.pi * (fj + b) * t + r.uniform(0, 2 * np.pi))) * np.exp(-t / tau)
+        ph0 = 0.0 if EXACT else r.uniform(0, 2 * np.pi)   # in phase at the strike (exact): the sound peaks on the landing
+        h += a * 0.5 * (np.sin(2 * np.pi * fj * t) + np.sin(2 * np.pi * (fj + b) * t + ph0)) * np.exp(-t / tau)
     att = int((0.025 if big else 0.010) * SR); h[:att] *= 0.5 - 0.5 * np.cos(np.pi * np.arange(att) / att)
     h[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR)); h /= np.max(np.abs(h)); _tpl[key] = h; return h
 groups = {}
 for (t, n, mult, g, p, rv, li) in notes:
     if not (W0 - 40 <= t < W1 + (40 if rv else 0)): continue
-    gl, gr = pan_gains(p); d = groups.setdefault((n, round(mult, 6), rv, li < 0), [[], [], []]); d[0].append(t); d[1].append(g * gl); d[2].append(g * gr)
-for (n, mult, rv, big), (ts, gl, gr) in groups.items():
+    gl, gr = pan_gains(p); d = groups.setdefault((n, round(mult, 6), rv, li < 0, li == 100), [[], [], []]); d[0].append(t); d[1].append(g * gl); d[2].append(g * gr)
+stem = np.zeros(N)                                                             # the exact strikes alone (for the onset check)
+for (n, mult, rv, big, exact), (ts, gl, gr) in groups.items():
     h = bowl(n, mult, big) if BOWLS else bell(n, mult); idx = np.round((np.array(ts) - W0) * SR).astype(int)
     if rv: h = h[::-1]; idx = idx - (len(h) - 1)                                 # a reversed bell swells and ends on its beat
     lo = max(0, -idx.min()); n_ = N + len(h) + lo; tr = np.zeros((2, n_)); ok_ = idx + lo < n_
     np.add.at(tr[0], idx[ok_] + lo, np.array(gl)[ok_]); np.add.at(tr[1], idx[ok_] + lo, np.array(gr)[ok_])
-    for c in (0, 1): out[c] += fftconvolve(tr[c], h)[lo:lo + N]
+    for c in (0, 1):
+        y_ = fftconvolve(tr[c], h)[lo:lo + N]; out[c] += y_
+        if exact: stem += y_
 if GROUND:
     # the ground bowl: the symmetry heptahedron's eight tones (true size, same scale), each a pair of partials beating 0.5-3 Hz, and its
     # lowest tone an octave down for weight; very long ring (about 26 s for tone 1). Partials start in phase as cosines, so where the
@@ -240,7 +277,7 @@ if GROUND:
         i0 = int(round((t_start - W0) * SR)); a_, b_ = max(0, i0), min(N, i0 + sig.shape[1])
         if a_ < b_: gb_out[:, a_:b_] += g * sig[:, a_ - i0:b_ - i0]
     place(hg, 0.0, 0.6)                                                       # the loop's ends (in phase: no jump at 0 s)
-    place(hg * ramp, t_first, 1.0)                                            # the first piece arrives
+    place(hg * ramp, t_first - (0.03 if EXACT else 0.0), 1.0)                                            # the first piece arrives
     if PAL: place(hg[:, ::-1], T_END - (Lg - 1) / SR, 1.0)                     # ends at the turn: mirrored, it rings after 120 s
     else: place(hg * ramp, TC, 1.0)
     # kept apart from the levelling (so it is not squashed) and added after it, with the same reverb; its level is set so that its
@@ -340,6 +377,22 @@ if PAL and not EXC: mix = np.concatenate([mix, mix[:, ::-1]], 1); tt = np.arange
 mix *= 10 ** (-1 / 20) / np.max(np.abs(mix))
 q = np.round(mix * 32767 + rng.triangular(-1, 0, 1, mix.shape)).clip(-32768, 32767).astype(np.int16)
 wavfile.write(OUT + '.wav', SR, q.T.copy())
+if EXACT and SPARSE:
+    dev = max(abs((round((t - ATT_SMALL - W0) * SR) + int(ATT_SMALL * SR)) / SR + W0 - t) for t in SPARSE if W0 <= t < W1)
+    log(f'onset check: {sum(1 for t in SPARSE if W0 <= t < W1)} sparse landings in the forward half; attack peak placed within {1000 * dev:.3f} ms of the landing at worst')
+    # in the sound itself: each exact strike's own sound (its bowl, as placed): its audible onset = the first time its envelope
+    # (Hilbert, 5 ms smoothing, over the first 0.1 s) reaches half its peak, against its landing. (Within the mix a strike cannot be
+    # isolated: the earlier bowls are still ringing.)
+    from scipy.signal import hilbert
+    k_half = {}; dv = []
+    for (t0, n, mult, g, p_, rv, li) in notes:
+        if li != 100 or not (W0 <= t0 + ATT_SMALL < W1): continue
+        key = (n, round(mult, 6))
+        if key not in k_half:
+            h = bowl(n, mult, False)[:int(0.1 * SR)]; env = np.convolve(np.abs(hilbert(h)), np.ones(240) / 240, 'same')
+            k_half[key] = int(np.argmax(env >= 0.5 * env.max()))
+        dv.append((round((t0 - W0) * SR) + k_half[key]) / SR + W0 - (t0 + ATT_SMALL))
+    if dv: log(f'audio check: {len(dv)} exact strikes; audible onset (half-peak of each bowl envelope) at {1000 * min(dv):+.2f} to {1000 * max(dv):+.2f} ms from the landing (worst {1000 * max(abs(x) for x in dv):.2f} ms)')
 
 # ---------------- listening proxies ----------------
 x = q.astype(float) / 32768; m = x.mean(0)
