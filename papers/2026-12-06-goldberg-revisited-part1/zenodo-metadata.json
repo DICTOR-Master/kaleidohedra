@@ -1,0 +1,84 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "version": "1",
+ "publication_date": "2026-12-06",
+ "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part I: The Pentahedra. All Nineteen Fill Space for Every Value of Their Parameters, Machine-Checked; Twenty-Two Misprints in the Table",
+ "description": "<p>Michael Goldberg's table of the known convex space-filling pentahedra (1972, 1974) lists nineteen entries, most of them families with free parameters. We prove in Lean 4 with Mathlib, under a strict definition of filling space, that every member of every one of the nineteen families fills space; Palomar's comparator, run with three independent kernels, accepts the statements and proofs. Rebuilding each entry exactly from Goldberg's own construction and comparing his table cell by cell: every piece fills space as he says, but 25 of the 334 printed cells disagree with his construction; 22 are misprints, and for 3 the character is not certain in the copy used. The trapezoid pyramid of the trapezo-rhombic dodecahedron is Goldberg's 5-II-0 with rhombus angle 120 degrees.</p><p>Every construction is Goldberg's. We found no earlier machine-checked proof that his pentahedra fill space, and no published correction of his table, in the sources checked.</p><p>Lean 4 / Mathlib entry (28 compared theorems): https://github.com/DICTOR-Master/goldberg-revisited-lean, commit 9a7ff71 (fixed).</p><p>Paper #129 of DICTO's series, Part I of Goldberg's Space-Fillers Revisited. Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
+ "keywords": [
+  "DICTO",
+  "space-filling polyhedra",
+  "pentahedra",
+  "Goldberg",
+  "tilings",
+  "Lean 4",
+  "Mathlib",
+  "formal verification",
+  "Palomar",
+  "trapezo-rhombic dodecahedron"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C22: Tilings in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 68V20: Formalization of mathematics in connection with theorem provers",
+   "identifier": "https://zbmath.org/classification/?q=cc:68V20",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/goldberg-revisited-lean/tree/9a7ff7185324a8b98376870a27bed81202ebfbe2",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1016/0097-3165(72)90077-5",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/0097-3165(74)90101-0",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23529497",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23731359",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24389006",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+'GoldbergRevisited.cubePyramid_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.cubePyramid_tiles_Z3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5II0_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5II0_tiles_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5II0_rhombus120_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.trdTrapezoidPyramid_congruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.trdTrapezoidPyramid_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5III_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5III_tiles_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5III_one_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5IV_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5IV_tiles_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5V_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5VI0_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5VII_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5I_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5II1_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5VI1_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5VIII1_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5VIII0_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5IX_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5X_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5XI_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5XII_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5XIII1_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5XIII0_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5XIV1_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg5XIV0_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.Cert.tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.Cert.fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.Cert.locFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.Cert.isConvexBody_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.Cert.tiles_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.Cert.tiles_conj_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.tiles_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.fillsSpace_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.volume_tet_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.fillsSpace_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.fillsSpace_of_split2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.disjoint_interior_of_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.clip_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.cross_eq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.fr_mem_tp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.tp_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.tp_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.tp_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.image_tp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.tp_prism_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.tp_split_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.tp_stack3_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.pyrCert_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.iiCert_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.iiiCert_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.ivCert_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.g5vCert_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.g5vi0Cert_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.g5viiCert_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.prismCert_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.shifted_sep_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.shifted_check_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.wide_check_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.iiPerturbed_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.iiPerturbed_check_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.pyrMots_circ_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.quarterTurn_conj_not_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.ivPerturbed_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.ivPerturbed_check_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.g5vPerturbed_sep_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.g5vPerturbed_check_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.g5vi0Perturbed_sep_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.g5vi0Perturbed_check_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.g5viiPerturbed_sep_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.g5viiPerturbed_check_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.not_isTiling_of_interior_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.flatSquare_not_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.prismPerturbed_sep_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.prismPerturbed_check_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.split_dup_not_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.clip_needs_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.tp_slice_needs_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GoldbergRevisited.IsTiling : {ι : Type} →
+  Set GoldbergRevisited.Space → (ι → GoldbergRevisited.Space ≃ᵃⁱ[ℝ] GoldbergRevisited.Space) → Prop
+@GoldbergRevisited.Cert.tiles : ∀ {c : GoldbergRevisited.Cert} (h : c.check = true),
+  GoldbergRevisited.IsTiling c.piece fun p => c.motion h p.1 p.2
+GoldbergRevisited.goldberg5IV_tiles_lattice : ∀ (r s : ℝ),
+  r ≠ s →
+    r + 2 * s ≠ 0 →
+      ∃ g,
+        GoldbergRevisited.IsTiling (GoldbergRevisited.goldberg5IV r s) fun i =>
+          (g i.1).trans
+            (AffineIsometryEquiv.constVAdd ℝ GoldbergRevisited.Space
+              (↑(i.2 0) • !₂[r, s, s] + ↑(i.2 1) • !₂[s, r, s] + ↑(i.2 2) • !₂[s, s, r]))
+@GoldbergRevisited.fillsSpace_of_split : ∀ {n : ℕ} {Q P : Set GoldbergRevisited.Space},
+  GoldbergRevisited.FillsSpace Q →
+    ∀ (τ : Fin n → GoldbergRevisited.Space ≃ᵃⁱ[ℝ] GoldbergRevisited.Space),
+      IsCompact P →
+        Convex ℝ P →
+          (∀ (j : Fin n), ⇑(τ j) '' P ⊆ Q) →
+            Q ⊆ ⋃ j, ⇑(τ j) '' P →
+              (Pairwise fun j k => Disjoint (interior (⇑(τ j) '' P)) (interior (⇑(τ k) '' P))) →
+                GoldbergRevisited.FillsSpace P
+@GoldbergRevisited.clip_subset : ∀ {f : GoldbergRevisited.Space → ℝ},
+  IsLinearMap ℝ f →
+    ∀ {c : ℝ} {S T K : Set GoldbergRevisited.Space},
+      Convex ℝ K →
+        (∀ s ∈ S, s ∈ K ∧ f s ≤ c) →
+          (∀ t ∈ T, c < f t) →
+            (∀ s ∈ S, ∀ t ∈ T, GoldbergRevisited.cross f c s t ∈ K) → (convexHull ℝ) (S ∪ T) ∩ {z | f z ≤ c} ⊆ K
+GoldbergRevisited.tp_slice : ∀ (O : Fin 3 → GoldbergRevisited.Space) (d : GoldbergRevisited.Space) {u v w : Fin 3 → ℝ},
+  (∀ (i : Fin 3), u i ≤ v i) →
+    (∀ (i : Fin 3), v i ≤ w i) →
+      GoldbergRevisited.tp O d u w = GoldbergRevisited.tp O d u v ∪ GoldbergRevisited.tp O d v w

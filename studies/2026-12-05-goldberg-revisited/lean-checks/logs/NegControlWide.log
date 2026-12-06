@@ -1,0 +1,28 @@
+checks/NegControlWide.lean:4:56: error: Tactic `decide` failed to reduce
+  @decide (GoldbergRevisited.wideCert.check = true) (instDecidableEqBool GoldbergRevisited.wideCert.check true)
+to `true` or `false`.
+
+Reduction got stuck at
+  match
+    (((GoldbergRevisited.wideCert.mot ((fun i => i) ⟨0, ⋯⟩)).A 0 0 *
+              (GoldbergRevisited.wideCert.mot ((fun i => i) ⟨0, ⋯⟩)).A 0 0 +
+            (GoldbergRevisited.wideCert.mot ((fun i => i) ⟨0, ⋯⟩)).A 1 0 *
+              (GoldbergRevisited.wideCert.mot ((fun i => i) ⟨0, ⋯⟩)).A 1 0).add
+        ((GoldbergRevisited.wideCert.mot ((fun i => i) ⟨0, ⋯⟩)).A 2 0 *
+          (GoldbergRevisited.wideCert.mot ((fun i => i) ⟨0, ⋯⟩)).A 2 0)).num,
+    ↑1 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+
+real	0m12.765s
+user	0m11.087s
+sys	0m1.686s
+EXIT 1

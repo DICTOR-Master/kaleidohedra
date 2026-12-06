@@ -1,0 +1,3 @@
+checks/NegControlSlice.lean:8:52: error: unsolved goals
+i : Fin 3
+⊢ False

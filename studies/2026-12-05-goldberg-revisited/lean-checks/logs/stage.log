@@ -1,0 +1,281 @@
+⚠ [8938/8953] Replayed GoldbergRevisited.FamilyII
+warning: GoldbergRevisited/FamilyII.lean:130:71: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8941/8953] Replayed GoldbergRevisited.FamilyControls
+warning: GoldbergRevisited/FamilyControls.lean:67:24: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: GoldbergRevisited/FamilyControls.lean:73:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [8948/8953] Replayed GoldbergRevisited.PentaCuts
+warning: GoldbergRevisited/PentaCuts.lean:57:98: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:58:97: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:61:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:85:36: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaCuts.lean:72:92: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:73:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:78:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:82:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:88:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:85:36: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaCuts.lean:134:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:139:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:149:96: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:150:96: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:157:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:201:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaCuts.lean:197:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:199:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:201:63: Unused tactic linter: `tauto` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaCuts.lean:216:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaCuts.lean:210:90: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:212:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:214:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaCuts.lean:216:63: Unused tactic linter: `tauto` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8949/8953] Replayed GoldbergRevisited.PentaPrisms
+warning: GoldbergRevisited/PentaPrisms.lean:49:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaPrisms.lean:49:63: Unused tactic linter: `tauto` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaPrisms.lean:88:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaPrisms.lean:88:63: Unused tactic linter: `tauto` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaPrisms.lean:97:107: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaPrisms.lean:129:112: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaPrisms.lean:131:108: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaPrisms.lean:129:112: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaPrisms.lean:157:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaPrisms.lean:154:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaPrisms.lean:157:63: Unused tactic linter: `tauto` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaPrisms.lean:167:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaPrisms.lean:169:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaPrisms.lean:171:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaPrisms.lean:173:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8950/8953] Replayed GoldbergRevisited.PentaColumns
+warning: GoldbergRevisited/PentaColumns.lean:58:89: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:58:89: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:63:89: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:63:89: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:68:89: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:68:89: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:83:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:86:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:83:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:86:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:96:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:99:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:96:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:99:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:122:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:122:63: Unused tactic linter: `tauto` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:140:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:143:104: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:140:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:143:104: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:162:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:162:63: Unused tactic linter: `tauto` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:175:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaColumns.lean:191:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:194:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:191:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:194:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:204:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:207:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:204:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:207:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:229:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:229:63: Unused tactic linter: `tauto` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:242:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaColumns.lean:297:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:300:107: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:297:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:300:107: Unused tactic linter: `nlinarith [h3, h3']` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbergRevisited/PentaColumns.lean:349:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaColumns.lean:354:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbergRevisited/PentaColumns.lean:397:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8952/8953] Built Solution (1.0s)
+Build completed successfully (8953 jobs).
+	Command being timed: "lake build Solution"
+	User time (seconds): 6.38
+	System time (seconds): 1.40
+	Percent of CPU this job got: 155%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2970980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 109004
+	Voluntary context switches: 77877
+	Involuntary context switches: 240
+	Swaps: 0
+	File system inputs: 112
+	File system outputs: 10432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
