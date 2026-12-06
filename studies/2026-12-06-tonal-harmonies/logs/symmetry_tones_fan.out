@@ -1,0 +1,23 @@
+CONTROL cube, level 3 (9009 unknowns): largest relative error 1.0e-03
+CONTROL cube, level 4 (68705 unknowns): largest relative error 8.0e-05
+symmetry heptahedron: hull volume 0.073386894742132, json volume 0.073386894742132, all 9 corners on the hull: True
+R, level 3 (12001 unknowns): lambda (true size) [20.6105, 59.1212, 117.326, 199.9438, 312.3104, 350.6817, 458.5396, 460.4326]
+R, level 4 (91585 unknowns): lambda (true size) [20.6077, 58.9695, 116.0941, 193.4679, 290.5703, 350.5952, 407.648, 457.5052]
+   R: level 3 -> 4 change, tones 1-8: 1.2e-01 (largest)
+symmetry, level 3 (10505 unknowns): lambda (true size) [19.5254, 26.9682, 57.7406, 60.3075, 85.9956, 115.2035, 125.5113, 138.1495]
+symmetry, level 4 (80145 unknowns): lambda (true size) [19.5237, 26.9632, 57.66, 60.2672, 85.7979, 114.5309, 125.2475, 138.039]
+   symmetry: level 3 -> 4 change, tones 1-8: 5.9e-03 (largest)
+CONTROL R by this mesher (level 4) against the music study (cell mesh n = 24), tones 1-8: largest relative difference 1.1e-02
+symmetry heptahedron tones (level 4), Hz on the score scale (R tone 1 = 220 Hz), and cents above R tone 1:
+   tone 1:   214.137 Hz      -46.8 c
+   tone 2:   251.649 Hz     +232.7 c
+   tone 3:   368.000 Hz     +890.6 c
+   tone 4:   376.228 Hz     +928.9 c
+   tone 5:   448.899 Hz    +1234.7 c
+   tone 6:   518.647 Hz    +1484.7 c
+   tone 7:   542.369 Hz    +1562.1 c
+   tone 8:   569.392 Hz    +1646.3 c
+R tones (music study n = 24), Hz: [220.0, 372.125, 521.991, 673.297, 823.752, 907.425, 973.181, 1036.503]
+volume at the same scale: symmetry 0.073387, R 0.010801 (ratio 6.7945)
+FINAL FAIL
+[exit 0]

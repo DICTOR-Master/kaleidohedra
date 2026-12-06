@@ -1,0 +1,273 @@
+CONTROL cube (P2, n = 24): largest relative error 5.11e-05; after extrapolation 6.06e-07 (stated uncertainty up to 5.17e-06)
+regular (60): n = 8: H 2565 unknowns, P 4913; H lambda1..4 [12.8916126, 17.7036829, 17.7037856, 37.1659849]; P lambda1..5 [5.5636994, 12.8931878, 18.0671115, 18.0672146, 22.763061]
+regular (60): n = 12: H 8047 unknowns, P 15625; H lambda1..4 [12.8910969, 17.7022679, 17.7022939, 37.1582029]; P lambda1..5 [5.5635362, 12.8926734, 18.066127, 18.066139, 22.7613048]
+regular (60): n = 16: H 18377 unknowns, P 35937; H lambda1..4 [12.8909935, 17.7019783, 17.7019887, 37.1567835]; P lambda1..5 [5.5635004, 12.8925711, 18.0659366, 18.0659377, 22.7609968]
+regular (60): n = 20: H 35091 unknowns, P 68921; H lambda1..4 [12.8909612, 17.7018868, 17.701892, 37.1563732]; P lambda1..5 [5.5634885, 12.8925393, 18.0658781, 18.0658787, 22.7609103]
+regular (60): n = 24: H 59725 unknowns, P 117649; H lambda1..4 [12.8909483, 17.7018499, 17.7018529, 37.1562189]; P lambda1..5 [5.5634836, 12.8925267, 18.0658552, 18.065856, 22.7608787]
+regular (60): extrapolated (value, fitted rate p, uncertainty); nearest P eigenvalue to each H eigenvalue:
+   H 1 12.89093375 (+-1.5e-06, p 3.48)  P 2 12.89251245 (+-1.4e-06)  gap -1.225e-04 =   -0.106 c  gap/uncertainty     549.1
+   H 2 17.70180751 (+-4.2e-06, p 3.44)  P 3 18.06583052 (+-2.5e-06)  gap -2.015e-02 =  -17.620 c  gap/uncertainty   54259.8
+   H 3 17.70180768 (+-4.5e-06, p 3.42)  P 3 18.06583052 (+-2.5e-06)  gap -2.015e-02 =  -17.620 c  gap/uncertainty   52054.1
+   H 4 37.15606359 (+-1.6e-05, p 3.78)  P 8 37.19739613 (+-1.5e-05)  gap -1.111e-03 =   -0.962 c  gap/uncertainty    1351.3
+   H 5 47.62757877 (+-2.5e-05, p 3.68)  P10 49.42889755 (+-5.1e-05)  gap -3.644e-02 =  -32.135 c  gap/uncertainty   23633.3
+   H 6 47.62757838 (+-5.0e-05, p 3.79)  P10 49.42889755 (+-5.1e-05)  gap -3.644e-02 =  -32.135 c  gap/uncertainty   17719.9
+   H 7 56.38422436 (+-6.1e-05, p 3.72)  P12 56.46709413 (+-5.1e-05)  gap -1.468e-03 =   -1.271 c  gap/uncertainty     739.9
+   H 8 56.38422606 (+-6.2e-05, p 3.69)  P12 56.46709413 (+-5.1e-05)  gap -1.468e-03 =   -1.271 c  gap/uncertainty     731.6
+   H 9 59.72114483 (+-7.0e-05, p 3.72)  P14 61.84142446 (+-5.0e-05)  gap -3.429e-02 =  -30.199 c  gap/uncertainty   17687.2
+   H10 73.43997742 (+-9.1e-05, p 3.90)  P18 73.46364383 (+-9.0e-05)  gap -3.222e-04 =   -0.279 c  gap/uncertainty     130.6
+   H11 88.60625541 (+-1.7e-04, p 3.88)  P21 88.60706128 (+-1.7e-04)  gap -9.095e-06 =   -0.008 c  gap/uncertainty       2.4
+   H12 89.84653540 (+-1.6e-04, p 3.90)  P21 88.60706128 (+-1.7e-04)  gap +1.399e-02 =  +12.025 c  gap/uncertainty    3723.6
+   P 1 5.563484 parity -1.000000  R_H(U|H) 5.563484  overlap with H modes within 0.2%: 0.000000  (best H0 0.825494)
+   P 2 12.892527 parity +1.000000  R_H(U|H) 12.892527  overlap with H modes within 0.2%: 0.999995  (best H1 0.999995)
+   P 3 18.065855 parity -1.000000  R_H(U|H) 18.065855  overlap with H modes within 0.2%: 0.000000  (best H2 0.996737)
+   P 4 18.065856 parity -1.000000  R_H(U|H) 18.065856  overlap with H modes within 0.2%: 0.000000  (best H3 0.996737)
+   P 5 22.760879 parity -1.000000  R_H(U|H) 22.760879  overlap with H modes within 0.2%: 0.000000  (best H1 0.727338)
+   P 6 28.220669 parity +1.000000  R_H(U|H) 28.220669  overlap with H modes within 0.2%: 0.000000  (best H2 0.857461)
+   P 7 28.220716 parity +1.000000  R_H(U|H) 28.220716  overlap with H modes within 0.2%: 0.000000  (best H3 0.857461)
+   P 8 37.197547 parity +1.000000  R_H(U|H) 37.197547  overlap with H modes within 0.2%: 0.999774  (best H4 0.999774)
+   P 9 49.429150 parity -1.000000  R_H(U|H) 49.429150  overlap with H modes within 0.2%: 0.000000  (best H5 0.912402)
+   P10 49.429412 parity -1.000000  R_H(U|H) 49.429412  overlap with H modes within 0.2%: 0.000000  (best H6 0.912399)
+   P11 51.628866 parity -1.000000  R_H(U|H) 51.628866  overlap with H modes within 0.2%: 0.000000  (best H4 0.674651)
+   P12 56.467609 parity +1.000000  R_H(U|H) 56.467609  overlap with H modes within 0.2%: 0.992006  (best H7 0.992006)
+   P13 56.467687 parity +1.000000  R_H(U|H) 56.467687  overlap with H modes within 0.2%: 0.992007  (best H8 0.992007)
+   P14 61.841924 parity +1.000000  R_H(U|H) 61.841924  overlap with H modes within 0.2%: 0.000000  (best H9 0.988419)
+   P15 70.243186 parity -1.000000  R_H(U|H) 70.243186  overlap with H modes within 0.2%: 0.000000  (best H9 0.767121)
+   P16 73.193132 parity +1.000000  R_H(U|H) 73.193132  overlap with H modes within 0.2%: 0.000000  (best H5 0.673762)
+   P17 73.193661 parity +1.000000  R_H(U|H) 73.193661  overlap with H modes within 0.2%: 0.000000  (best H6 0.673757)
+   P18 73.464547 parity +1.000000  R_H(U|H) 73.464547  overlap with H modes within 0.2%: 0.999672  (best H10 0.999672)
+   P19 74.817587 parity -1.000000  R_H(U|H) 74.817587  overlap with H modes within 0.2%: 0.000000  (best H7 0.713164)
+   P20 74.817682 parity -1.000000  R_H(U|H) 74.817682  overlap with H modes within 0.2%: 0.000000  (best H8 0.713165)
+   P21 88.608765 parity -1.000000  R_H(U|H) 88.608765  overlap with H modes within 0.2%: 0.999999  (best H11 0.999999)
+   P22 94.216381 parity -1.000000  R_H(U|H) 94.216381  overlap with H modes within 0.2%: 0.000000  (best H10 0.620964)
+   P23 97.492035 parity +1.000000  R_H(U|H) 97.492035  overlap with H modes within 0.2%: 0.000000  (best H12 0.711368)
+   P24 97.492726 parity +1.000000  R_H(U|H) 97.492726  overlap with H modes within 0.2%: 0.000000  (best H6 0.196622)
+   P25 98.702601 parity -1.000000  R_H(U|H) 98.702601  overlap with H modes within 0.2%: 0.000000  (best H12 0.608817)
+   CONTROL identity R_H(U|H) = lambda_P for modes of one parity: largest relative difference 7.7e-13
+PROGRESS 0.286 shapes
+I (63.435): n = 8: H 2565 unknowns, P 4913; H lambda1..4 [13.4191645, 16.1250908, 16.1251911, 38.7205934]; P lambda1..5 [5.8233142, 13.4207992, 16.4976743, 16.497764, 23.6205682]
+I (63.435): n = 12: H 8047 unknowns, P 15625; H lambda1..4 [13.4186034, 16.1238579, 16.123882, 38.7117097]; P lambda1..5 [5.8231454, 13.4202368, 16.496863, 16.4968751, 23.6185195]
+I (63.435): n = 16: H 18377 unknowns, P 35937; H lambda1..4 [13.4184937, 16.1236055, 16.1236148, 38.710096]; P lambda1..5 [5.8231093, 13.4201279, 16.4967085, 16.4967105, 23.6181614]
+I (63.435): n = 20: H 35091 unknowns, P 68921; H lambda1..4 [13.4184602, 16.1235258, 16.1235303, 38.7096315]; P lambda1..5 [5.8230976, 13.4200947, 16.4966622, 16.4966623, 23.6180612]
+I (63.435): n = 24: H 59725 unknowns, P 117649; H lambda1..4 [13.418447, 16.1234936, 16.1234961, 38.7094577]; P lambda1..5 [5.8230927, 13.4200817, 16.4966439, 16.4966442, 23.6180246]
+I (63.435): extrapolated (value, fitted rate p, uncertainty); nearest P eigenvalue to each H eigenvalue:
+   H 1 13.41843255 (+-1.4e-06, p 3.56)  P 2 13.42006759 (+-1.4e-06)  gap -1.218e-04 =   -0.105 c  gap/uncertainty     572.4
+   H 2 16.12345666 (+-3.7e-06, p 3.44)  P 3 16.49662399 (+-2.0e-06)  gap -2.262e-02 =  -19.806 c  gap/uncertainty   65651.3
+   H 3 16.12345683 (+-3.9e-06, p 3.43)  P 3 16.49662399 (+-2.0e-06)  gap -2.262e-02 =  -19.806 c  gap/uncertainty   62985.8
+   H 4 38.70928378 (+-1.7e-05, p 3.80)  P 8 38.76680371 (+-1.7e-05)  gap -1.484e-03 =   -1.285 c  gap/uncertainty    1679.4
+   H 5 45.01419280 (+-2.5e-05, p 3.67)  P10 48.03788393 (+-5.0e-05)  gap -6.294e-02 =  -56.276 c  gap/uncertainty   39942.6
+   H 6 45.01419256 (+-4.8e-05, p 3.77)  P10 48.03788393 (+-5.0e-05)  gap -6.294e-02 =  -56.276 c  gap/uncertainty   30812.9
+   H 7 53.13756378 (+-5.3e-05, p 3.73)  P13 52.58650601 (+-5.2e-05)  gap +1.048e-02 =   +9.024 c  gap/uncertainty    5238.6
+   H 8 53.13756255 (+-5.3e-05, p 3.76)  P13 52.58650601 (+-5.2e-05)  gap +1.048e-02 =   +9.024 c  gap/uncertainty    5215.1
+   H 9 54.88631802 (+-6.6e-05, p 3.70)  P13 52.58650601 (+-5.2e-05)  gap +4.373e-02 =  +37.052 c  gap/uncertainty   19417.7
+   H10 75.10826019 (+-1.0e-04, p 3.91)  P20 75.13830314 (+-1.0e-04)  gap -3.998e-04 =   -0.346 c  gap/uncertainty     148.7
+   H11 81.09794620 (+-1.5e-04, p 3.89)  P21 81.09826436 (+-1.5e-04)  gap -3.923e-06 =   -0.003 c  gap/uncertainty       1.1
+   H12 86.38374949 (+-1.6e-04, p 3.90)  P21 81.09826436 (+-1.5e-04)  gap +6.517e-02 =  +54.653 c  gap/uncertainty   16768.4
+   P 1 5.823093 parity -1.000000  R_H(U|H) 5.823093  overlap with H modes within 0.2%: 0.000000  (best H0 0.824625)
+   P 2 13.420082 parity +1.000000  R_H(U|H) 13.420082  overlap with H modes within 0.2%: 0.999994  (best H1 0.999994)
+   P 3 16.496644 parity -1.000000  R_H(U|H) 16.496644  overlap with H modes within 0.2%: 0.000000  (best H2 0.996296)
+   P 4 16.496644 parity -1.000000  R_H(U|H) 16.496644  overlap with H modes within 0.2%: 0.000000  (best H3 0.996296)
+   P 5 23.618025 parity -1.000000  R_H(U|H) 23.618025  overlap with H modes within 0.2%: 0.000000  (best H1 0.727991)
+   P 6 26.557910 parity +1.000000  R_H(U|H) 26.557910  overlap with H modes within 0.2%: 0.000000  (best H2 0.854247)
+   P 7 26.557955 parity +1.000000  R_H(U|H) 26.557955  overlap with H modes within 0.2%: 0.000000  (best H3 0.854247)
+   P 8 38.766972 parity +1.000000  R_H(U|H) 38.766972  overlap with H modes within 0.2%: 0.999533  (best H4 0.999533)
+   P 9 48.038127 parity -1.000000  R_H(U|H) 48.038127  overlap with H modes within 0.2%: 0.000000  (best H5 0.828153)
+   P10 48.038386 parity -1.000000  R_H(U|H) 48.038386  overlap with H modes within 0.2%: 0.000000  (best H6 0.828145)
+   P11 52.273551 parity -1.000000  R_H(U|H) 52.273551  overlap with H modes within 0.2%: 0.000000  (best H4 0.632584)
+   P12 52.586944 parity +1.000000  R_H(U|H) 52.586944  overlap with H modes within 0.2%: 0.000000  (best H8 0.941341)
+   P13 52.587028 parity +1.000000  R_H(U|H) 52.587028  overlap with H modes within 0.2%: 0.000000  (best H7 0.941345)
+   P14 57.243019 parity +1.000000  R_H(U|H) 57.243019  overlap with H modes within 0.2%: 0.000000  (best H9 0.985908)
+   P15 67.005834 parity -1.000000  R_H(U|H) 67.005834  overlap with H modes within 0.2%: 0.000000  (best H9 0.721640)
+   P16 70.267994 parity -1.000000  R_H(U|H) 70.267994  overlap with H modes within 0.2%: 0.000000  (best H8 0.665853)
+   P17 70.268083 parity -1.000000  R_H(U|H) 70.268083  overlap with H modes within 0.2%: 0.000000  (best H7 0.665858)
+   P18 71.047055 parity +1.000000  R_H(U|H) 71.047055  overlap with H modes within 0.2%: 0.000000  (best H5 0.624816)
+   P19 71.047590 parity +1.000000  R_H(U|H) 71.047590  overlap with H modes within 0.2%: 0.000000  (best H6 0.624809)
+   P20 75.139317 parity +1.000000  R_H(U|H) 75.139317  overlap with H modes within 0.2%: 0.999603  (best H10 0.999603)
+   P21 81.099778 parity -1.000000  R_H(U|H) 81.099778  overlap with H modes within 0.2%: 1.000000  (best H11 1.000000)
+   P22 92.429419 parity +1.000000  R_H(U|H) 92.429419  overlap with H modes within 0.2%: 0.000000  (best H12 0.770293)
+   P23 92.430193 parity +1.000000  R_H(U|H) 92.430193  overlap with H modes within 0.2%: 0.000000  (best H6 0.182579)
+   P24 96.258965 parity -1.000000  R_H(U|H) 96.258965  overlap with H modes within 0.2%: 0.000000  (best H12 0.508385)
+   P25 96.260465 parity -1.000000  R_H(U|H) 96.260465  overlap with H modes within 0.2%: 0.000000  (best H8 0.130881)
+   CONTROL identity R_H(U|H) = lambda_P for modes of one parity: largest relative difference 7.4e-13
+PROGRESS 0.429 shapes
+O (90; P = cube): n = 8: H 2565 unknowns, P 4913; H lambda1..4 [9.3861875, 9.3862898, 19.6810072, 28.8557366]; P lambda1..5 [9.8699082, 9.869918, 9.8699184, 19.7428612, 19.7429041]
+O (90; P = cube): n = 12: H 8047 unknowns, P 15625; H lambda1..4 [9.385567, 9.3855927, 19.6776603, 28.8449769]; P lambda1..5 [9.869666, 9.8696673, 9.8696673, 19.7399547, 19.7399608]
+O (90; P = cube): n = 16: H 18377 unknowns, P 35937; H lambda1..4 [9.3854337, 9.3854439, 19.6770603, 28.842965]; P lambda1..5 [9.8696241, 9.8696244, 9.8696244, 19.7394483, 19.7394498]
+O (90; P = cube): n = 20: H 35091 unknowns, P 68921; H lambda1..4 [9.3853896, 9.3853947, 19.6768893, 28.8423665]; P lambda1..5 [9.8696125, 9.8696126, 9.8696126, 19.7393077, 19.7393082]
+O (90; P = cube): n = 24: H 59725 unknowns, P 117649; H lambda1..4 [9.385371, 9.385374, 19.6768257, 28.8421347]; P lambda1..5 [9.8696083, 9.8696084, 9.8696084, 19.7392567, 19.739257]
+O (90; P = cube): extrapolated (value, fitted rate p, uncertainty); nearest P eigenvalue to each H eigenvalue:
+   H 1 9.38534786 (+-2.3e-06, p 3.23)  P 1 9.86960438 (+-4.0e-07)  gap -4.907e-02 =  -43.549 c  gap/uncertainty  178673.9
+   H 2 9.38534814 (+-2.6e-06, p 3.23)  P 1 9.86960438 (+-4.0e-07)  gap -4.907e-02 =  -43.549 c  gap/uncertainty  162507.9
+   H 3 19.67676279 (+-6.3e-06, p 3.83)  P 6 19.73920842 (+-7.8e-06)  gap -3.164e-03 =   -2.743 c  gap/uncertainty    4425.4
+   H 4 28.84188823 (+-2.5e-05, p 3.64)  P 7 29.60881136 (+-2.6e-05)  gap -2.590e-02 =  -22.717 c  gap/uncertainty   15262.5
+   H 5 28.84188900 (+-3.3e-05, p 3.65)  P 7 29.60881136 (+-2.6e-05)  gap -2.590e-02 =  -22.717 c  gap/uncertainty   13162.9
+   H 6 35.19041348 (+-6.3e-05, p 3.51)  P 8 39.47841597 (+-2.5e-05)  gap -1.086e-01 =  -99.529 c  gap/uncertainty   48412.1
+   H 7 49.24192455 (+-6.2e-05, p 3.90)  P16 49.34801277 (+-1.1e-04)  gap -2.150e-03 =   -1.863 c  gap/uncertainty     633.2
+   H 8 49.24192097 (+-9.8e-05, p 3.89)  P16 49.34801277 (+-1.1e-04)  gap -2.150e-03 =   -1.863 c  gap/uncertainty     521.3
+   H 9 49.33936609 (+-9.6e-05, p 3.93)  P16 49.34801277 (+-1.1e-04)  gap -1.752e-04 =   -0.152 c  gap/uncertainty      42.9
+   H10 54.42016736 (+-1.2e-04, p 3.85)  P19 59.21759675 (+-2.4e-04)  gap -8.101e-02 =  -73.131 c  gap/uncertainty   13382.5
+   H11 61.85312481 (+-2.2e-04, p 3.77)  P17 59.21761419 (+-1.1e-04)  gap +4.451e-02 =  +37.692 c  gap/uncertainty    7908.7
+   H12 61.85314065 (+-2.6e-04, p 3.73)  P17 59.21761419 (+-1.1e-04)  gap +4.451e-02 =  +37.692 c  gap/uncertainty    7082.3
+   P 1 9.869608 parity -1.000000  R_H(U|H) 9.869608  overlap with H modes within 0.2%: 0.000000  (best H2 0.850335)
+   P 2 9.869608 parity -1.000000  R_H(U|H) 9.869608  overlap with H modes within 0.2%: 0.000000  (best H0 0.696969)
+   P 3 9.869608 parity -1.000000  R_H(U|H) 9.869608  overlap with H modes within 0.2%: 0.000000  (best H1 0.991130)
+   P 4 19.739257 parity +1.000000  R_H(U|H) 19.739257  overlap with H modes within 0.2%: 0.000000  (best H1 0.778801)
+   P 5 19.739257 parity +1.000000  R_H(U|H) 19.739257  overlap with H modes within 0.2%: 0.000000  (best H3 0.988662)
+   P 6 19.739287 parity +1.000000  R_H(U|H) 19.739287  overlap with H modes within 0.2%: 0.000000  (best H2 0.770636)
+   P 7 29.609067 parity -1.000000  R_H(U|H) 29.609067  overlap with H modes within 0.2%: 0.000000  (best H3 0.740890)
+   P 8 39.478669 parity +1.000000  R_H(U|H) 39.478669  overlap with H modes within 0.2%: 0.000000  (best H5 0.566399)
+   P 9 39.478672 parity +1.000000  R_H(U|H) 39.478672  overlap with H modes within 0.2%: 0.000000  (best H6 0.765649)
+   P10 39.478672 parity +1.000000  R_H(U|H) 39.478672  overlap with H modes within 0.2%: 0.000000  (best H4 0.693652)
+   P11 49.348445 parity -1.000000  R_H(U|H) 49.348445  overlap with H modes within 0.2%: 0.195491  (best H7 0.745893)
+   P12 49.348534 parity -1.000000  R_H(U|H) 49.348534  overlap with H modes within 0.2%: 0.000000  (best H6 0.726171)
+   P13 49.348766 parity -1.000000  R_H(U|H) 49.348766  overlap with H modes within 0.2%: 0.091795  (best H7 0.659103)
+   P14 49.348841 parity -1.000000  R_H(U|H) 49.348841  overlap with H modes within 0.2%: 0.000000  (best H8 0.873893)
+   P15 49.349003 parity -1.000000  R_H(U|H) 49.349003  overlap with H modes within 0.2%: 0.976374  (best H9 0.976374)
+   P16 49.349065 parity -1.000000  R_H(U|H) 49.349065  overlap with H modes within 0.2%: 0.000000  (best H5 0.655926)
+   P17 59.218714 parity +1.000000  R_H(U|H) 59.218714  overlap with H modes within 0.2%: 0.000000  (best H10 0.847054)
+   P18 59.219167 parity +1.000000  R_H(U|H) 59.219167  overlap with H modes within 0.2%: 0.000000  (best H7 0.679328)
+   P19 59.219996 parity +1.000000  R_H(U|H) 59.219996  overlap with H modes within 0.2%: 0.000000  (best H8 0.655697)
+   P20 78.960324 parity +1.000000  R_H(U|H) 78.960324  overlap with H modes within 0.2%: 0.000000  (best H11 0.573931)
+   P21 78.960324 parity +1.000000  R_H(U|H) 78.960324  overlap with H modes within 0.2%: 0.000000  (best H12 0.331309)
+   P22 78.960874 parity +1.000000  R_H(U|H) 78.960874  overlap with H modes within 0.2%: 0.000000  (best H12 0.468622)
+   P23 88.829288 parity -1.000000  R_H(U|H) 88.829288  overlap with H modes within 0.2%: 0.000000  (best H12 0.474056)
+   P24 88.829318 parity -1.000000  R_H(U|H) 88.829318  overlap with H modes within 0.2%: 0.000000  (best H11 0.552638)
+   P25 88.829318 parity -1.000000  R_H(U|H) 88.829318  overlap with H modes within 0.2%: 0.000000  (best H10 0.311450)
+   CONTROL identity R_H(U|H) = lambda_P for modes of one parity: largest relative difference 1.0e-12
+PROGRESS 0.571 shapes
+T (109.471): n = 8: H 2565 unknowns, P 4913; H lambda1..4 [7.3125458, 7.312901, 20.6628093, 23.5413241]; P lambda1..5 [7.9841777, 7.9842897, 17.8313386, 17.8336764, 22.2236406]
+T (109.471): n = 12: H 8047 unknowns, P 15625; H lambda1..4 [7.3114845, 7.3115842, 20.641166, 23.5231302]; P lambda1..5 [7.9831358, 7.9831606, 17.8224225, 17.8228951, 22.2102244]
+T (109.471): n = 16: H 18377 unknowns, P 35937; H lambda1..4 [7.3112234, 7.3112646, 20.636897, 23.5192105]; P lambda1..5 [7.9828836, 7.9828915, 17.8207242, 17.8208723, 22.20779]
+T (109.471): n = 20: H 35091 unknowns, P 68921; H lambda1..4 [7.3111285, 7.3111497, 20.6355761, 23.5179158]; P lambda1..5 [7.9827942, 7.9827972, 17.820218, 17.8202775, 22.2071017]
+T (109.471): n = 24: H 59725 unknowns, P 117649; H lambda1..4 [7.3110856, 7.311098, 20.635046, 23.5173706]; P lambda1..5 [7.9827548, 7.982756, 17.8200228, 17.8200508, 22.2068497]
+T (109.471): extrapolated (value, fitted rate p, uncertainty); nearest P eigenvalue to each H eigenvalue:
+   H 1 7.31102360 (+-6.2e-06, p 2.89)  P 1 7.98270084 (+-5.4e-06)  gap -8.414e-02 =  -76.082 c  gap/uncertainty   57948.2
+   H 2 7.31102457 (+-7.3e-06, p 2.92)  P 1 7.98270084 (+-5.4e-06)  gap -8.414e-02 =  -76.082 c  gap/uncertainty   52737.2
+   H 3 20.63444463 (+-6.0e-05, p 3.47)  P 6 22.20660709 (+-2.9e-05)  gap -7.080e-02 =  -63.561 c  gap/uncertainty   17668.1
+   H 4 23.51669187 (+-6.8e-05, p 3.23)  P 5 22.20660712 (+-2.4e-05)  gap +5.900e-02 =  +49.618 c  gap/uncertainty   14220.2
+   H 5 23.51669759 (+-8.0e-05, p 3.31)  P 5 22.20660712 (+-2.4e-05)  gap +5.900e-02 =  +49.618 c  gap/uncertainty   12558.8
+   H 6 40.15915804 (+-2.5e-04, p 3.66)  P 8 40.40714358 (+-2.5e-04)  gap -6.137e-03 =   -5.329 c  gap/uncertainty     498.3
+   H 7 40.34342507 (+-2.5e-04, p 3.61)  P 8 40.40714358 (+-2.5e-04)  gap -1.577e-03 =   -1.366 c  gap/uncertainty     128.3
+   H 8 44.17304847 (+-3.4e-04, p 3.65)  P 9 42.54948466 (+-2.1e-04)  gap +3.816e-02 =  +32.415 c  gap/uncertainty    2949.5
+   H 9 44.17308073 (+-4.7e-04, p 3.64)  P 9 42.54948466 (+-2.1e-04)  gap +3.816e-02 =  +32.415 c  gap/uncertainty    2389.7
+   H10 62.16402991 (+-7.6e-04, p 3.77)  P15 59.21751715 (+-5.1e-04)  gap +4.976e-02 =  +42.034 c  gap/uncertainty    2331.9
+   H11 62.16399919 (+-8.2e-04, p 3.77)  P15 59.21751715 (+-5.1e-04)  gap +4.976e-02 =  +42.033 c  gap/uncertainty    2229.1
+   H12 70.23313718 (+-1.3e-03, p 3.73)  P19 72.83467982 (+-1.2e-03)  gap -3.572e-02 =  -31.484 c  gap/uncertainty    1047.9
+   P 1 7.982755 parity -1.000000  R_H(U|H) 7.982755  overlap with H modes within 0.2%: 0.000000  (best H1 0.983173)
+   P 2 7.982756 parity -1.000000  R_H(U|H) 7.982756  overlap with H modes within 0.2%: 0.000000  (best H2 0.983174)
+   P 3 17.820023 parity +1.000000  R_H(U|H) 17.820023  overlap with H modes within 0.2%: 0.000000  (best H4 0.738236)
+   P 4 17.820051 parity +1.000000  R_H(U|H) 17.820051  overlap with H modes within 0.2%: 0.000000  (best H5 0.738239)
+   P 5 22.206850 parity -1.000000  R_H(U|H) 22.206850  overlap with H modes within 0.2%: 0.000000  (best H0 0.766467)
+   P 6 22.206896 parity +1.000000  R_H(U|H) 22.206895  overlap with H modes within 0.2%: 0.000000  (best H3 0.970091)
+   P 7 29.609450 parity -1.000000  R_H(U|H) 29.609450  overlap with H modes within 0.2%: 0.000000  (best H3 0.908696)
+   P 8 40.409648 parity -1.000000  R_H(U|H) 40.409648  overlap with H modes within 0.2%: 0.999699  (best H7 0.999699)
+   P 9 42.551587 parity -1.000000  R_H(U|H) 42.551587  overlap with H modes within 0.2%: 0.000000  (best H8 0.812903)
+   P10 42.552078 parity -1.000000  R_H(U|H) 42.552078  overlap with H modes within 0.2%: 0.000000  (best H9 0.812899)
+   P11 47.948389 parity +1.000000  R_H(U|H) 47.948389  overlap with H modes within 0.2%: 0.000000  (best H11 0.607048)
+   P12 47.949090 parity +1.000000  R_H(U|H) 47.949090  overlap with H modes within 0.2%: 0.000000  (best H10 0.607035)
+   P13 57.064755 parity +1.000000  R_H(U|H) 57.064755  overlap with H modes within 0.2%: 0.000000  (best H8 0.773950)
+   P14 57.066477 parity +1.000000  R_H(U|H) 57.066477  overlap with H modes within 0.2%: 0.000000  (best H9 0.773997)
+   P15 59.222570 parity +1.000000  R_H(U|H) 59.222570  overlap with H modes within 0.2%: 0.000000  (best H6 0.717434)
+   P16 66.548750 parity -1.000000  R_H(U|H) 66.548750  overlap with H modes within 0.2%: 0.000000  (best H12 0.627768)
+   P17 66.550716 parity -1.000000  R_H(U|H) 66.550716  overlap with H modes within 0.2%: 0.000000  (best H5 0.440054)
+   P18 72.845732 parity +1.000000  R_H(U|H) 72.845732  overlap with H modes within 0.2%: 0.000000  (best H10 0.520457)
+   P19 72.846586 parity +1.000000  R_H(U|H) 72.846586  overlap with H modes within 0.2%: 0.000000  (best H12 0.686062)
+   P20 81.435597 parity +1.000000  R_H(U|H) 81.435597  overlap with H modes within 0.2%: 0.000000  (best H6 0.225831)
+   P21 81.438521 parity -1.000000  R_H(U|H) 81.438521  overlap with H modes within 0.2%: 0.000000  (best H6 0.241355)
+   P22 88.842936 parity -1.000000  R_H(U|H) 88.842936  overlap with H modes within 0.2%: 0.000000  (best H6 0.514819)
+   P23 88.842987 parity +1.000000  R_H(U|H) 88.842987  overlap with H modes within 0.2%: 0.000000  (best H6 0.197208)
+   P24 88.875593 parity -1.000000  R_H(U|H) 88.875593  overlap with H modes within 0.2%: 0.000000  (best H12 0.713351)
+   P25 88.880654 parity -1.000000  R_H(U|H) 88.880654  overlap with H modes within 0.2%: 0.000000  (best H5 0.322669)
+   CONTROL identity R_H(U|H) = lambda_P for modes of one parity: largest relative difference 2.4e-09
+PROGRESS 0.714 shapes
+Penta-die R: n = 8: H 2565 unknowns, P 4913; H lambda1..4 [9.1590216, 26.2080405, 51.5929322, 85.9404674]; P lambda1..5 [3.8410466, 9.1595452, 16.3123979, 26.2130904, 37.8857169]
+Penta-die R: n = 12: H 8047 unknowns, P 15625; H lambda1..4 [9.158911, 26.2051604, 51.5673192, 85.8151981]; P lambda1..5 [3.8410214, 9.1594407, 16.3118343, 26.2102519, 37.8762089]
+Penta-die R: n = 16: H 18377 unknowns, P 35937; H lambda1..4 [9.1588861, 26.2046496, 51.5628489, 85.7930569]; P lambda1..5 [3.8410148, 9.1594172, 16.3117358, 26.2097523, 37.8745499]
+Penta-die R: n = 20: H 35091 unknowns, P 68921; H lambda1..4 [9.1588775, 26.2045046, 51.561606, 85.7868725]; P lambda1..5 [3.8410124, 9.1594091, 16.3117081, 26.2096112, 37.8740858]
+Penta-die R: n = 24: H 59725 unknowns, P 117649; H lambda1..4 [9.1588737, 26.2044508, 51.5611547, 85.7846223]; P lambda1..5 [3.8410112, 9.1594056, 16.3116979, 26.2095591, 37.8739159]
+Penta-die R: extrapolated (value, fitted rate p, uncertainty); nearest P eigenvalue to each H eigenvalue:
+   H 1 9.15886874 (+-5.0e-07, p 3.07)  P 2 9.15940086 (+-4.7e-07)  gap -5.810e-05 =   -0.050 c  gap/uncertainty     546.3
+   H 2 26.20439784 (+-5.3e-06, p 3.84)  P 4 26.20950809 (+-5.1e-06)  gap -1.950e-04 =   -0.169 c  gap/uncertainty     491.6
+   H 3 51.56072662 (+-4.3e-05, p 3.95)  P 6 51.58158818 (+-4.2e-05)  gap -4.044e-04 =   -0.350 c  gap/uncertainty     245.3
+   H 4 85.78248012 (+-2.1e-04, p 3.94)  P 8 85.84509163 (+-2.1e-04)  gap -7.294e-04 =   -0.632 c  gap/uncertainty     146.4
+   H 5 128.39988196 (+-7.5e-04, p 3.93)  P10 128.56649365 (+-7.5e-04)  gap -1.296e-03 =   -1.122 c  gap/uncertainty     110.7
+   H 6 155.81686075 (+-1.2e-04, p 3.22)  P12 155.88047181 (+-1.1e-04)  gap -4.081e-04 =   -0.353 c  gap/uncertainty     274.1
+   H 7 179.19806604 (+-2.1e-03, p 3.91)  P14 179.63529637 (+-2.1e-03)  gap -2.434e-03 =   -2.109 c  gap/uncertainty     103.4
+   H 8 203.29410255 (+-6.2e-04, p 3.83)  P15 203.37177101 (+-6.1e-04)  gap -3.819e-04 =   -0.331 c  gap/uncertainty      63.0
+   H 9 233.41155811 (+-2.2e-03, p 3.78)  P17 235.94643546 (+-1.5e-04)  gap -1.074e-02 =   -9.350 c  gap/uncertainty    1085.5
+   H10 240.65052098 (+-3.7e-03, p 3.92)  P19 239.41143594 (+-5.2e-03)  gap +5.176e-03 =   +4.468 c  gap/uncertainty     139.9
+   H11 276.90708414 (+-2.8e-03, p 3.86)  P22 276.98010689 (+-2.8e-03)  gap -2.636e-04 =   -0.228 c  gap/uncertainty      13.0
+   H12 280.60110923 (+-1.2e-03, p 3.82)  P23 281.36474283 (+-6.9e-04)  gap -2.714e-03 =   -2.353 c  gap/uncertainty     406.8
+   P 1 3.841011 parity -1.000000  R_H(U|H) 3.841011  overlap with H modes within 0.2%: 0.000000  (best H0 0.830505)
+   P 2 9.159406 parity +1.000000  R_H(U|H) 9.159406  overlap with H modes within 0.2%: 0.999999  (best H1 0.999999)
+   P 3 16.311698 parity -1.000000  R_H(U|H) 16.311698  overlap with H modes within 0.2%: 0.000000  (best H1 0.725048)
+   P 4 26.209559 parity +1.000000  R_H(U|H) 26.209559  overlap with H modes within 0.2%: 0.999994  (best H2 0.999994)
+   P 5 37.873916 parity -1.000000  R_H(U|H) 37.873916  overlap with H modes within 0.2%: 0.000000  (best H2 0.695997)
+   P 6 51.582010 parity +1.000000  R_H(U|H) 51.582010  overlap with H modes within 0.2%: 0.999971  (best H3 0.999971)
+   P 7 67.785605 parity -1.000000  R_H(U|H) 67.785605  overlap with H modes within 0.2%: 0.000000  (best H3 0.673909)
+   P 8 85.847227 parity +1.000000  R_H(U|H) 85.847227  overlap with H modes within 0.2%: 0.999893  (best H4 0.999893)
+   P 9 106.020553 parity -1.000000  R_H(U|H) 106.020553  overlap with H modes within 0.2%: 0.000000  (best H4 0.667469)
+   P10 128.574026 parity +1.000000  R_H(U|H) 128.574026  overlap with H modes within 0.2%: 0.999607  (best H5 0.999607)
+   P11 153.042417 parity -1.000000  R_H(U|H) 153.042417  overlap with H modes within 0.2%: 0.000000  (best H5 0.659038)
+   P12 155.881589 parity -1.000000  R_H(U|H) 155.881589  overlap with H modes within 0.2%: 0.999956  (best H6 0.999956)
+   P13 172.911609 parity +1.000000  R_H(U|H) 172.911609  overlap with H modes within 0.2%: 0.000000  (best H6 0.859064)
+   P14 179.656564 parity +1.000000  R_H(U|H) 179.656564  overlap with H modes within 0.2%: 0.000000  (best H7 0.998076)
+   P15 203.377910 parity -1.000000  R_H(U|H) 203.377910  overlap with H modes within 0.2%: 0.999938  (best H8 0.999938)
+   P16 208.581766 parity -1.000000  R_H(U|H) 208.581766  overlap with H modes within 0.2%: 0.000000  (best H7 0.645670)
+   P17 235.947897 parity -1.000000  R_H(U|H) 235.947897  overlap with H modes within 0.2%: 0.000000  (best H9 0.837550)
+   P18 238.635346 parity +1.000000  R_H(U|H) 238.635346  overlap with H modes within 0.2%: 0.000000  (best H8 0.724650)
+   P19 239.462998 parity +1.000000  R_H(U|H) 239.462998  overlap with H modes within 0.2%: 0.000000  (best H10 0.820362)
+   P20 245.402303 parity +1.000000  R_H(U|H) 245.402303  overlap with H modes within 0.2%: 0.000000  (best H9 0.735842)
+   P21 272.518372 parity -1.000000  R_H(U|H) 272.518372  overlap with H modes within 0.2%: 0.000000  (best H10 0.568994)
+   P22 277.008306 parity -1.000000  R_H(U|H) 277.008306  overlap with H modes within 0.2%: 0.999926  (best H11 0.999926)
+   P23 281.371595 parity -1.000000  R_H(U|H) 281.371595  overlap with H modes within 0.2%: 0.000000  (best H12 0.972669)
+   P24 307.824916 parity +1.000000  R_H(U|H) 307.824916  overlap with H modes within 0.2%: 0.000000  (best H12 0.165363)
+   P25 315.551869 parity +1.000000  R_H(U|H) 315.551869  overlap with H modes within 0.2%: 0.000000  (best H12 0.750812)
+   CONTROL identity R_H(U|H) = lambda_P for modes of one parity: largest relative difference 8.4e-12
+PROGRESS 0.857 shapes
+asymmetric: n = 8: H 2565 unknowns, P 4913; H lambda1..4 [10.4908406, 12.967381, 14.5830553, 31.2951194]; P lambda1..5 [5.8216529, 11.602179, 13.4934781, 13.9284756, 19.2884377]
+asymmetric: n = 12: H 8047 unknowns, P 15625; H lambda1..4 [10.490203, 12.9666086, 14.5821718, 31.2868939]; P lambda1..5 [5.821482, 11.6017754, 13.492944, 13.9279349, 19.287172]
+asymmetric: n = 16: H 18377 unknowns, P 35937; H lambda1..4 [10.4900646, 12.9664542, 14.5820084, 31.2853049]; P lambda1..5 [5.8214461, 11.6017004, 13.4928459, 13.9278406, 19.2869521]
+asymmetric: n = 20: H 35091 unknowns, P 68921; H lambda1..4 [10.4900187, 12.9664061, 14.5819604, 31.2848198]; P lambda1..5 [5.8214346, 11.6016783, 13.4928172, 13.9278142, 19.2868909]
+asymmetric: n = 24: H 59725 unknowns, P 117649; H lambda1..4 [10.4899994, 12.9663869, 14.581942, 31.284628]; P lambda1..5 [5.8214298, 11.6016698, 13.4928062, 13.9278046, 19.2868686]
+asymmetric: extrapolated (value, fitted rate p, uncertainty); nearest P eigenvalue to each H eigenvalue:
+   H 1 10.48997538 (+-2.4e-06, p 3.24)  P 2 11.60166093 (+-8.9e-07)  gap -9.582e-02 =  -87.192 c  gap/uncertainty  338683.6
+   H 2 12.96636507 (+-2.2e-06, p 3.48)  P 3 13.49279495 (+-1.1e-06)  gap -3.902e-02 =  -34.449 c  gap/uncertainty  159275.9
+   H 3 14.58192294 (+-1.9e-06, p 3.70)  P 4 13.92779527 (+-9.3e-07)  gap +4.697e-02 =  +39.728 c  gap/uncertainty  230728.3
+   H 4 31.28441652 (+-2.1e-05, p 3.54)  P 8 36.74085507 (+-1.8e-05)  gap -1.485e-01 = -139.165 c  gap/uncertainty  138463.2
+   H 5 37.02996417 (+-3.2e-05, p 3.70)  P 8 36.74085507 (+-1.8e-05)  gap +7.869e-03 =   +6.785 c  gap/uncertainty    5756.0
+   H 6 39.28498984 (+-2.3e-05, p 3.71)  P 9 38.94238338 (+-1.7e-05)  gap +8.798e-03 =   +7.582 c  gap/uncertainty    8553.1
+   H 7 42.00360129 (+-4.3e-05, p 3.70)  P11 43.34783404 (+-3.0e-05)  gap -3.101e-02 =  -27.268 c  gap/uncertainty   18454.6
+   H 8 45.62840945 (+-3.2e-05, p 3.87)  P13 45.83404500 (+-3.2e-05)  gap -4.487e-03 =   -3.892 c  gap/uncertainty    3189.2
+   H 9 47.73348422 (+-5.0e-05, p 3.82)  P14 48.47596965 (+-4.6e-05)  gap -1.532e-02 =  -13.361 c  gap/uncertainty    7729.7
+   H10 61.18127533 (+-8.7e-05, p 3.91)  P18 61.66732401 (+-9.1e-05)  gap -7.882e-03 =   -6.850 c  gap/uncertainty    2726.9
+   H11 64.11428520 (+-1.0e-04, p 3.85)  P19 63.09997881 (+-8.0e-05)  gap +1.607e-02 =  +13.804 c  gap/uncertainty    5642.0
+   H12 70.76147656 (+-1.2e-04, p 3.88)  P22 75.16371709 (+-1.2e-04)  gap -5.857e-02 =  -52.243 c  gap/uncertainty   18548.9
+   P 1 5.821430 parity -1.000000  R_H(U|H) 5.821430  overlap with H modes within 0.2%: 0.000000  (best H0 0.803684)
+   P 2 11.601670 parity -1.000000  R_H(U|H) 11.601670  overlap with H modes within 0.2%: 0.000000  (best H1 0.849433)
+   P 3 13.492806 parity +1.000000  R_H(U|H) 13.492806  overlap with H modes within 0.2%: 0.000000  (best H3 0.738122)
+   P 4 13.927805 parity -1.000000  R_H(U|H) 13.927805  overlap with H modes within 0.2%: 0.000000  (best H2 0.792981)
+   P 5 19.286869 parity +1.000000  R_H(U|H) 19.286869  overlap with H modes within 0.2%: 0.000000  (best H1 0.682376)
+   P 6 23.531512 parity -1.000000  R_H(U|H) 23.531512  overlap with H modes within 0.2%: 0.000000  (best H3 0.598736)
+   P 7 23.827661 parity +1.000000  R_H(U|H) 23.827661  overlap with H modes within 0.2%: 0.000000  (best H2 0.639234)
+   P 8 36.741038 parity -1.000000  R_H(U|H) 36.741038  overlap with H modes within 0.2%: 0.000000  (best H4 0.844183)
+   P 9 38.942555 parity +1.000000  R_H(U|H) 38.942555  overlap with H modes within 0.2%: 0.000000  (best H6 0.880293)
+   P10 40.150035 parity +1.000000  R_H(U|H) 40.150035  overlap with H modes within 0.2%: 0.000000  (best H5 0.735243)
+   P11 43.348131 parity +1.000000  R_H(U|H) 43.348131  overlap with H modes within 0.2%: 0.000000  (best H8 0.786899)
+   P12 44.295135 parity -1.000000  R_H(U|H) 44.295135  overlap with H modes within 0.2%: 0.000000  (best H7 0.677165)
+   P13 45.834365 parity +1.000000  R_H(U|H) 45.834365  overlap with H modes within 0.2%: 0.000000  (best H7 0.745789)
+   P14 48.476426 parity -1.000000  R_H(U|H) 48.476426  overlap with H modes within 0.2%: 0.000000  (best H9 0.842112)
+   P15 55.377819 parity -1.000000  R_H(U|H) 55.377819  overlap with H modes within 0.2%: 0.000000  (best H6 0.479678)
+   P16 57.939594 parity -1.000000  R_H(U|H) 57.939594  overlap with H modes within 0.2%: 0.000000  (best H5 0.657041)
+   P17 59.068523 parity +1.000000  R_H(U|H) 59.068523  overlap with H modes within 0.2%: 0.000000  (best H12 0.487382)
+   P18 61.668234 parity -1.000000  R_H(U|H) 61.668234  overlap with H modes within 0.2%: 0.000000  (best H10 0.918231)
+   P19 63.100781 parity -1.000000  R_H(U|H) 63.100781  overlap with H modes within 0.2%: 0.000000  (best H7 0.477373)
+   P20 65.260814 parity +1.000000  R_H(U|H) 65.260814  overlap with H modes within 0.2%: 0.000000  (best H9 0.527310)
+   P21 65.334918 parity +1.000000  R_H(U|H) 65.334918  overlap with H modes within 0.2%: 0.000000  (best H11 0.905548)
+   P22 75.164891 parity +1.000000  R_H(U|H) 75.164891  overlap with H modes within 0.2%: 0.000000  (best H12 0.751333)
+   P23 79.469558 parity -1.000000  R_H(U|H) 79.469558  overlap with H modes within 0.2%: 0.000000  (best H12 0.406349)
+   P24 81.079414 parity +1.000000  R_H(U|H) 81.079414  overlap with H modes within 0.2%: 0.000000  (best H9 0.237810)
+   P25 83.506594 parity -1.000000  R_H(U|H) 83.506594  overlap with H modes within 0.2%: 0.000000  (best H11 0.283840)
+   CONTROL identity R_H(U|H) = lambda_P for modes of one parity: largest relative difference 6.4e-13
+PROGRESS 1.000 shapes
+FINAL ok
+[exit 0]

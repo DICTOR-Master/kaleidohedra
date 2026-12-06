@@ -1,0 +1,23 @@
+CONTROL cube by this mesher (s = 11.0, 13736 unknowns, mesh checks True): largest relative error 2.5e-04
+R, s = 8.0 (h = 0.0182, 19258 unknowns, mesh checks True): lambda (true size) [20.6075, 58.9601, 116.012, 193.0123, 288.905, 350.6147, 403.2087, 457.4424]
+R, s = 11.0 (h = 0.0132, 47781 unknowns, mesh checks True): lambda (true size) [20.6075, 58.96, 116.0118, 193.0111, 288.9015, 350.5987, 403.2001, 457.4224]
+R, s = 15.0 (h = 0.0097, 116319 unknowns, mesh checks True): lambda (true size) [20.6075, 58.9599, 116.0117, 193.0108, 288.9004, 350.5921, 403.1975, 457.4155]
+   R: last level change, tones 1-8: [4.8e-07 6.2e-07 7.4e-07 1.8e-06 3.7e-06 1.9e-05 6.4e-06 1.5e-05]; extrapolated [20.6075, 58.9599, 116.0116, 193.0106, 288.8999, 350.5872, 403.1963, 457.4117] (rates [3.32, 3.48, 3.64, 3.75, 3.68, 2.75, 3.75, 3.29])
+symmetry, s = 8.0 (h = 0.0458, 8760 unknowns, mesh checks True): lambda (true size) [19.5236, 26.9639, 57.6553, 60.2672, 85.7924, 114.4887, 125.253, 138.0513]
+symmetry, s = 11.0 (h = 0.0333, 21385 unknowns, mesh checks True): lambda (true size) [19.5235, 26.9632, 57.6543, 60.2651, 85.7862, 114.4818, 125.2358, 138.0356]
+symmetry, s = 15.0 (h = 0.0244, 51377 unknowns, mesh checks True): lambda (true size) [19.5235, 26.9629, 57.654, 60.2643, 85.7845, 114.4795, 125.2299, 138.0307]
+   symmetry: last level change, tones 1-8: [5.3e-07 9.5e-06 5.0e-06 1.3e-05 1.9e-05 2.0e-05 4.7e-05 3.5e-05]; extrapolated [19.5235, 26.9628, 57.6539, 60.2638, 85.7839, 114.4784, 125.2265, 138.0284] (rates [3.87, 3.34, 3.82, 2.83, 4.13, 3.52, 3.29, 3.64])
+CONTROL R by this mesher against the music study (cell mesh n = 24), tones 1-8: finest [5.4e-08 1.5e-06 7.9e-06 2.4e-05 5.6e-05 4.2e-06 1.1e-04 2.2e-05]; extrapolated [3.2e-07 1.9e-06 8.2e-06 2.5e-05 5.8e-05 9.7e-06 1.2e-04 3.1e-05]
+symmetry heptahedron tones, Hz on the score scale (R tone 1 = 220 Hz): extrapolated (finest level), cents above R tone 1:
+   tone 1:   214.136 Hz (  214.136)      -46.8 c
+   tone 2:   251.648 Hz (  251.648)     +232.7 c
+   tone 3:   367.980 Hz (  367.981)     +890.6 c
+   tone 4:   376.217 Hz (  376.219)     +928.9 c
+   tone 5:   448.862 Hz (  448.864)    +1234.5 c
+   tone 6:   518.528 Hz (  518.531)    +1484.3 c
+   tone 7:   542.324 Hz (  542.331)    +1562.0 c
+   tone 8:   569.370 Hz (  569.375)    +1646.2 c
+R tones (music study n = 24), Hz: [220.0, 372.125, 521.991, 673.297, 823.752, 907.425, 973.181, 1036.503]
+volumes at the same scale: symmetry 0.073387, R 0.010801
+FINAL ok
+[exit 0]

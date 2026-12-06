@@ -1,0 +1,6 @@
+volume of H = 1/2 (must be 1/2)
+mean of u on H: integral = 0
+integral |grad u|^2 = pi**2/2 ; integral u^2 = 1/2 ; Rayleigh quotient = pi**2
+du/dn at hexagon corner (1, 1/2, 0) = sqrt(3)*pi/3
+PROVED (with the argument in the header): 0 < lambda1(H) < pi^2, so lambda1(H) is not a Neumann eigenvalue of the cube
+FINAL ok
