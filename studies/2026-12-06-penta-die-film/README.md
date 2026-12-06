@@ -163,3 +163,11 @@ stay the same width at every distance.
   pilot, then the full film.
 
 Output: `penta-die-shells-film.mp4` and `penta-die-shells-film-sheet.png` in the reading folder (the mp4 is not committed).
+
+## Grade matched to DICTO's screenshots (6 Dec; DICTO: "colours too pasty and pastel"; "as I said from the very beginning, like my screenshots")
+Measured (shape pixels, value > 0.12): DICTO's two recipe-mode screenshots: saturation 0.25-0.28, brightness (value) 0.31-0.32. Film v4
+ungraded at 34/46/70 s: saturation 0.23-0.25, brightness 0.41-0.46: the pastel look was too much BRIGHTNESS, not too little colour.
+A first grade (saturation 1.55, contrast 1.18; job pdgrade) overshot (saturation 0.40-0.44). Tuned on frames to eq=saturation 0.82,
+contrast 1.10, gamma 1/1.30 (saturation ~0.29, brightness ~0.29-0.33), plus light sharpening; 720p VP8 4 Mb/s with Vorbis (job pdgrade2,
+FINAL ok, 7200 frames), then the singing-bowl score (music study section 5) put under it: FILM-BEST-penta-die-loop-bowls.webm.
+Colour changes are grades on the finished film (minutes), not re-renders.
