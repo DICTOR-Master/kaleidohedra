@@ -59,7 +59,7 @@ Facts seen (information, not claims):
   below R and A is 10.8 c below. Their first four tones stand in the same ratios (910, 1496, 1936 cents) to within 1 c.
 - Every pair sounds 752 cents below its piece (R −752.2, S −752.3, A −752.3, B −751.8). That is 50 c wider than a just fifth
   (702 c) and 62 c narrower than a minor sixth (814 c). The same interval holds for all four kinds to within 0.5 c.
-- The pair's tones 2-5 repeat the piece's tones 1-4 to within about 1 cent (R: 220.00 / 220.01, 372.13 / 372.16, 521.99 / 522.10,
+- (CORRECTED 6 Dec, tonal-harmonies study: these are the pair's tones 2, 4, 6, 8, its modes even under the point reflection, not tones 2-5.) The pair's even tones 2, 4, 6, 8 repeat the piece's tones 1-4 to within about 1 cent (R: 220.00 / 220.01, 372.13 / 372.16, 521.99 / 522.10,
   673.30 / 673.54 Hz on the score's scale). The flip "answers" its piece on the same notes, with one tone below them.
 - Compare the 2 Dec study, where D, I and C (also long pieces) had pairs 585-745 c below.
 
