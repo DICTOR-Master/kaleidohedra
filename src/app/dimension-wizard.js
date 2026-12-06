@@ -56,15 +56,16 @@ import { t, tn, tFor } from './i18n.js';
 import { polyShapeEdges, polyShapeName } from './poly-shapes.js';
 import { FAMILY_META, familyIds, familiesFor, pairPartners } from '../krp-core/src/polyhedra/families.js';
 import { TRANSITIONAL_IDS } from '../krp-core/src/polyhedra/transitional.js';
-import { POLYHEDRA, KITS13 as KITS13_BASE, KIT13_ADDITION_IDS, mosseriSadocTile, REULEAUX_ADDITION_IDS, HEPTA_ADDITION_IDS, PENTA_HEPTA_ADDITION_IDS, STAR_CORES_SOLID_IDS, KAGEMUSHA_CREST_IDS, STAR_CORES_SHAPE_IDS, NARCISSUS_IDS } from '../krp-core/src/polyhedra/index.js';
+import { POLYHEDRA, KITS13 as KITS13_BASE, KIT13_ADDITION_IDS, mosseriSadocTile, REULEAUX_ADDITION_IDS, HEPTA_ADDITION_IDS, PENTA_HEPTA_ADDITION_IDS, ARCH_HEPTA_ADDITION_IDS, STAR_CORES_SOLID_IDS, KAGEMUSHA_CREST_IDS, STAR_CORES_SHAPE_IDS, NARCISSUS_IDS } from '../krp-core/src/polyhedra/index.js';
 import { HEPTA_KITS } from './hepta-moves.js';
 import { PENTA_DIE_KITS } from './penta-die-kits.js';
+import { ARCH_TI_KITS } from './archimedean-kits.js';
 import { heptaSliderPreviewEdges } from './hepta-slider-geometry.js';
 import { heptaStarsPreviewEdges } from './hepta-stars-geometry.js';
 import { heptaConesPreviewEdges } from './hepta-cones-geometry.js';
 import { pentaGpPreviewEdges } from './penta-gp-geometry.js';
 // + the DICTO Heptahedra recipes (DICTO 2026-12-02) and the Penta-die's programmed builds (DICTO 2026-12-05), each listed in its own family
-const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS, ...PENTA_DIE_KITS };
+const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS, ...PENTA_DIE_KITS, ...ARCH_TI_KITS };
 const kitLabel = (k, L = getSettings().language) => (k.labelKey ? t(k.labelKey, L) : k.label);
 import { hexoctPreviewEdges } from './hexoct-geometry.js';
 import { mandalaPreviewEdges } from './mandala-geometry.js';
@@ -764,7 +765,8 @@ const R_LATTICES = LATTICES_3D.filter((l) => !SHARED_WORLDS.includes(l.key));
 // DICTO Transitional Shells first: DICTO's newest work at the top (DICTO 2026-10-08), in DICTO's livery.
 // The Reuleaux Platonic Solids next (DICTO 2026-10-23: DICTO's paper #45, in DICTO's livery).
 // Penta-die heptahedra (DICTO 2026-12-05: "a study branch, an odd branch for now, to be settled exactly later"): right after the heptahedra.
-const POLY_FAMILIES = ['DICTO_TRANSITIONAL', 'REULEAUX_PLATONIC', 'DICTO_HEPTAHEDRA', 'PENTA_DIE_HEPTAHEDRA', 'PLATONIC', 'ARCHIMEDEAN', 'CATALAN', 'JOHNSON', 'DELTAHEDRA', 'PRISMS', 'ANTIPRISMS', 'STELLATIONS', 'PARALLELOHEDRA', 'SPACE_FILLING_PAIRS', 'BRIDGES_3D', 'APERIODIC', 'MOSSERI_SADOC', 'MISCELLANEOUS'];
+// Archimedean heptahedra (study; DICTO 2026-12-06, the truncated icosahedron first): right after the Penta-die heptahedra.
+const POLY_FAMILIES = ['DICTO_TRANSITIONAL', 'REULEAUX_PLATONIC', 'DICTO_HEPTAHEDRA', 'PENTA_DIE_HEPTAHEDRA', 'ARCHIMEDEAN_HEPTAHEDRA', 'PLATONIC', 'ARCHIMEDEAN', 'CATALAN', 'JOHNSON', 'DELTAHEDRA', 'PRISMS', 'ANTIPRISMS', 'STELLATIONS', 'PARALLELOHEDRA', 'SPACE_FILLING_PAIRS', 'BRIDGES_3D', 'APERIODIC', 'MOSSERI_SADOC', 'MISCELLANEOUS'];
 // DICTO's own work, shown in DICTO's livery (silver) at the top of its app's block (DICTO 2026-10-09);
 // it still opens in its app. Lattices and worlds by key, single pieces by action, and DICTO's
 // Polyhedraverse pieces gathered from across its families.
@@ -778,7 +780,7 @@ const DICTO_POLY = { key: 'DICTO_PIECES', label: "DICTO's pieces", ids: [...NARC
 export const DICTO_PIECE_IDS = DICTO_POLY.ids;
 // The shape a face was tapped on, while picking: its space-filling partners come first (as the old site).
 let partnerIds = [];
-const gold = (id) => (DICTO_POLY.ids.includes(id) || TRANSITIONAL_IDS.includes(id) || REULEAUX_ADDITION_IDS.includes(id) || HEPTA_ADDITION_IDS.includes(id) || PENTA_HEPTA_ADDITION_IDS.includes(id) ? ' dicto-gold' : '');
+const gold = (id) => (DICTO_POLY.ids.includes(id) || TRANSITIONAL_IDS.includes(id) || REULEAUX_ADDITION_IDS.includes(id) || HEPTA_ADDITION_IDS.includes(id) || PENTA_HEPTA_ADDITION_IDS.includes(id) || ARCH_HEPTA_ADDITION_IDS.includes(id) ? ' dicto-gold' : '');
 const polyIds = (key) => (key === 'PARTNERS' ? partnerIds : key === DICTO_POLY.key ? DICTO_POLY.ids.filter((id) => polyShapeName(id) !== id) : key === 'FAVOURITES' ? favourites() : key === 'RECENT' ? recent() : key === 'STARS' ? STAR_POLYHEDRON_IDS : familyIds(key));
 // A family's shown name: the heptahedra's own, translated (DICTO 2026-12-04: "Heptahedra" as the section name); the others' as in families.js.
 const familyLabel = (f, L = getSettings().language) => (f === 'DICTO_HEPTAHEDRA' ? t('wiz.poly.hepta', L) : FAMILY_META[f]?.label ?? f);
@@ -1477,7 +1479,9 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
       : key === 'DICTO_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-hepta"><div class="poly-section-title">${t('wiz.poly.kitsHepta', L)}</div>
           <div class="dim-wizard-grid dicto-block" style="${style}">${heptaSliderCard()}${heptaStarsCard()}${heptaConesCard()}${kitCards('hepta')}</div></div>`
       : key === 'PENTA_DIE_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-penta-die"><div class="poly-section-title">${t('wiz.poly.kitsPentaDie', L)}</div>
-          <div class="dim-wizard-grid dicto-block" style="${style}">${pentaGpCard()}${kitCards('pentaDie')}</div></div>` : '';
+          <div class="dim-wizard-grid dicto-block" style="${style}">${pentaGpCard()}${kitCards('pentaDie')}</div></div>`
+      : key === 'ARCHIMEDEAN_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-arch-hepta"><div class="poly-section-title">${t('wiz.poly.kitsArchHepta', L)}</div>
+          <div class="dim-wizard-grid dicto-block" style="${style}">${kitCards('archTI')}</div></div>` : '';
     bodyEl.innerHTML = `
       ${back(L)}
       <div class="dim-wizard-sub"><b>${polyLabel(key)}</b> · ${t('wiz.poly.shapes', L)}</div>

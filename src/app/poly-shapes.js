@@ -19,4 +19,5 @@ export function polyShapeEdges(id) {
 export const polyShapeName = (id, L = getSettings().language) => (polytope4D(id) ? polytopeTitle(polytope4D(id))
   : getAnySpec(id)?.reuleaux ? t(`rl.name.${getAnySpec(id).reuleaux.key}`, L)
   : getAnySpec(id)?.hepta ? t(`hepta.name.${getAnySpec(id).hepta.key}`, L)
-  : getAnySpec(id)?.pentaHepta ? t(`pentaHepta.name.${getAnySpec(id).pentaHepta.key}`, L) : getAnySpec(id)?.name ?? id);
+  : getAnySpec(id)?.pentaHepta ? t(`pentaHepta.name.${getAnySpec(id).pentaHepta.key}`, L)
+  : getAnySpec(id)?.archHepta ? t(`archHepta.name.${getAnySpec(id).archHepta.key}`, L) : getAnySpec(id)?.name ?? id);
