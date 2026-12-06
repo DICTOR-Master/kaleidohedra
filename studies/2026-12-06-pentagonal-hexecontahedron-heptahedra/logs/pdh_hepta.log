@@ -1,0 +1,46 @@
+ok   m(x) = x^6 + 4x^5 + 4x^4 - 3x^3 - 6x^2 + 1 irreducible over Q (factor_list: (1, [(x**6 + 4*x**5 + 4*x**4 - 3*x**3 - 6*x**2 + 1, 1)]))
+ok   m = (u - phi^2)(u - phi'^2) with u = x^3 + 2x^2 (so xi is a root)
+ok   in K: (2 xi^3 + 4 xi^2 - 3)^2 = 5 and xi^3 + 2 xi^2 = phi^2 (phi = (1 + sqrt 5)/2)
+ok   xi = 0.94315125924 (real root, published value 0.94315125924)
+ok   60 rotations, exact: orthogonal, determinant 1
+ok   snub dodecahedron: 60 corners, all at one distance from O (exact)
+ok   92 faces (80 triangles, 12 pentagons), 150 edges, every edge squared = 4 xi^2 (1 - xi) exactly (edge 2 xi sqrt(1 - xi), as published)
+ok   snub faces planar (exact)
+ok   each pole lies on all its snub face's corner planes (pentagons: 5, exact)
+ok   92 polar corners, matched one to one with the double solid (short edge 1)
+ok   every face of the polar solid: 5 corners on the plane v . X = |v|^2 of exactly one snub corner v (exact)
+ok   so each face touches the sphere |X|^2 = |v|^2 at F = v: the insphere, touching every face (exact; OF is perpendicular to every face edge)
+ok   12 corners of degree 5, 80 of degree 3
+ok   every face A B C D E (from the apex A, counter-clockwise from outside): AB = EA long, BC = CD = DE short (exact), apex of degree 5
+  long^2 / short^2 = (100/961)xi^0 + (431/961)xi^1 + (1248/961)xi^2 + (1158/961)xi^3 + (413/961)xi^4 + (37/961)xi^5 (in K); long / short = 1.749852566736
+ok   the 12 five-fold corners at one distance from O, the 80 others at another (exact)
+ok   every face has a mirror line, through the apex A and the midpoint of CD: the reflection in the plane (O, A, mid CD) swaps B, E and C, D (exact)
+ok   the insphere point F of every face lies on its mirror line (A, F, mid CD collinear; exact)
+  (the insphere point is not the corner mean: they differ by 0.014227 at short edge 1)
+ok   the 60 rotations carry face 0 onto every face, apex onto apex, corner by corner (exact): one face up to rotation
+ok   20 corners on three-fold axes; every face has exactly one, always at position D (the hand of this solid)
+ok   exactly 2 kinds of tetrahedron up to congruence with mirrors (O fixed, outer corners in any order): S on the three short edges (S1, S2, S3: one kind, B, C, D, E all at one distance from O and from F), L on the two long edges (L, L') ({0: {"L'", 'L'}, 1: {'S1', 'S3', 'S2'}})
+  kind L: squared OF, Oa, Ob, Fa, Fb, ab as floats = [0.940103203, 1.113462075, 1.012737843, 0.173358872, 0.07263464, 0.235049614]
+  kind S: squared OF, Oa, Ob, Fa, Fb, ab as floats = [0.940103203, 1.012737843, 1.012737843, 0.07263464, 0.07263464, 0.076763828]
+ok   in every face the face mirror maps S2 onto itself, S1 onto S3, L onto L' (exact, all ten corners)
+  S1: self-isometries of the heptahedron ['proper', 'improper'], of the tetrahedron ['proper', 'improper']
+  S2: self-isometries of the heptahedron ['proper', 'improper'], of the tetrahedron ['proper', 'improper']
+  S3: self-isometries of the heptahedron ['proper', 'improper'], of the tetrahedron ['proper', 'improper']
+  L: self-isometries of the heptahedron ['proper'], of the tetrahedron ['proper']
+  L': self-isometries of the heptahedron ['proper'], of the tetrahedron ['proper']
+ok   S (in each of its places S1, S2, S3): the identity and one improper isometry (the mirror through O, F and the midpoint of ab): achiral
+ok   L and L': only the identity (no improper isometry, complete search over corner permutations): chiral; L' is the mirror image of L (the face mirror), so L and L' are not directly congruent
+ok   the kinds are pairwise not congruent (squared-distance multisets of the ten corners differ)
+ok   all tetrahedra of a place have one volume, S1 = S2 = S3 and L = L' (exact)
+ok   300 tetrahedra sum to the solid's volume (exact sum vs the convex hull in double: 4.036527575 vs 4.036527575)
+  exact ratios: 180 V_S / V_solid and 120 V_L / V_solid = 0.461559399757, 0.538440600243 (in K: V_L / V_S = (12/31)xi^0 + (17/31)xi^1 + (27/31)xi^2 + (10/31)xi^3 + (-5/31)xi^4 + (-3/31)xi^5)
+  at short edge 1: solid volume 189.7898520674; tetrahedra S 0.4866627233, L 0.8515880156; heptahedra 8/9 of these: S 0.4325890874, L 0.7569671249; inradius 3.4995278489
+ok   double tetrahedra (pdh_common.tets_ph) agree with the exact ones
+ok   every piece: 7 faces, 3 triangles, 3 pentagons, 1 hexagon
+ok   orbits of the 300 pieces under the 60 rotations: [60, 60, 60, 60, 60], one per place S1, S2, S3, L, L'
+ok   450 face contacts, all pentagon on pentagon (300 spoke, 150 edge): {'L-S1 spoke': 60, 'S1-S2 spoke': 60, 'S2-S3 spoke': 60, "L'-S3 spoke": 60, "L-L' spoke": 60, 'S2-S3 edge': 60, "L-L' edge": 60, 'S1-S1 edge': 30}
+ok   contact classes up to the rotations (the solid has no other symmetry): [("L'-S3 spoke", 60), ("L-L' edge", 60), ("L-L' spoke", 60), ('L-S1 spoke', 60), ('S1-S1 edge', 30), ('S1-S2 spoke', 60), ('S2-S3 edge', 60), ('S2-S3 spoke', 60)]
+  mirror-symmetric contact pentagons (edge face with |Oa| = |Ob|, exact): ['S1', 'S2', 'S3']
+ok   #126 tiling control, kind S1: 4000/4000 random points in exactly one tile; negative control (cut 2/5): 335 points in no tile
+ok   #126 tiling control, kind L: 4000/4000 random points in exactly one tile; negative control (cut 2/5): 346 points in no tile
+FINAL ok

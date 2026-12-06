@@ -1,0 +1,27 @@
+PROGRESS 0.000 CONTROL dodecahedron
+PROGRESS 0.500 CONTROL dodecahedron
+CONTROL dodecahedron: 60 body, 60 flips, 180 shell-1 copies, 11970 near pairs; overlapping pairs 0; worst 0
+PROGRESS 0.000 Pentagonal hexecontahedron
+PROGRESS 0.100 Pentagonal hexecontahedron
+PROGRESS 0.200 Pentagonal hexecontahedron
+PROGRESS 0.300 Pentagonal hexecontahedron
+PROGRESS 0.400 Pentagonal hexecontahedron
+PROGRESS 0.500 Pentagonal hexecontahedron
+PROGRESS 0.600 Pentagonal hexecontahedron
+PROGRESS 0.700 Pentagonal hexecontahedron
+PROGRESS 0.800 Pentagonal hexecontahedron
+PROGRESS 0.900 Pentagonal hexecontahedron
+Pentagonal hexecontahedron: 300 body, 300 flips, 900 shell-1 copies, 276360 near pairs; overlapping pairs 0; worst 0
+PROGRESS 0.000 NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10
+PROGRESS 0.100 NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10
+PROGRESS 0.200 NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10
+PROGRESS 0.300 NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10
+PROGRESS 0.400 NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10
+PROGRESS 0.500 NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10
+PROGRESS 0.600 NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10
+PROGRESS 0.700 NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10
+PROGRESS 0.800 NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10
+PROGRESS 0.900 NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10
+NEGATIVE CONTROL pentagonal hexecontahedron, flips moved by a1/10: 300 body, 300 flips, 900 shell-1 copies, 287070 near pairs; overlapping pairs {'flip-flip': 150, 'flip-body': 600}; worst {'flip-flip': np.float64(0.05410933572417887), 'flip-body': np.float64(0.11665092829686408)}
+FINAL ok
+[exit 0]
