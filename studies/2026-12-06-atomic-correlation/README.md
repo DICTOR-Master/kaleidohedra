@@ -252,3 +252,12 @@ pieces of two faces, the 6-6 bonds). Each set has a single length (symmetry). Ra
 both choices (double precision; exact form recognised numerically to 1e-4, not proved). Pentagons are regular (five-fold symmetry);
 hexagons alternate long and short sides. Real C60: the 6-5 bonds are also the longer ones (about 1.45 against 1.39 Angstrom, ratio
 about 1.04): the same direction, far smaller difference.
+
+## Copying the atomic dimensions: the pentakis dodecahedron build (6 Dec; DICTO: "how would the heptahedra be if they copied the atomic dimensions")
+The dodecahedron build's ratio 3 - phi cannot be tuned (the third-cut is fixed by #126). Instead build from the pentakis dodecahedron
+(the triangle-faced Catalan family #126 already covers: one heptahedron per face, every tetrahedron fills space), with its pyramid apex
+at distance a from the centre (a = inradius of the dodecahedron: flat = the dodecahedron itself, ratio 1.3818, matching the build above).
+Atoms at the 60 heptahedra (hexagon-face centre or vertex average: same values). Ratio 6-5 / 6-6 falls steadily with a:
+equal bonds (ratio 1) at a / inradius = 1.381966 (= 3 - phi to the printed digits; not proved); real C60 (1.45 / 1.39 = 1.0432) at
+a / inradius = 1.324781. One kind of heptahedron, 60 pieces, one per carbon position, and it fills space at every a.
+Double precision, root by bisection.
