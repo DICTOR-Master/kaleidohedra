@@ -220,3 +220,5 @@ So the film ends with Ea: the shell-4 copies close the windows of shell 3; the s
 closed cap with whole pieces does not exist; closing it flat would need cut pieces.
 
 No gaps through shell 2 (job pdfill2, 6 Dec, FINAL ok): body + shells 1-2 + all flips (7200 pieces), 6000 random points in each ball of radius 1.2, 1.4, 1.6: every point in exactly one piece (dodecahedron control the same). Sampling, not a proof.
+
+No gaps through shell 3 (job pdfill3, 7 Dec, FINAL ok): body + shells 1-3 + all flips (14,400 pieces), 6000 random points in each ball of radius 1.8, 2.0, 2.2: every point in exactly one piece (dodecahedron control the same). Sampling, not a proof.
