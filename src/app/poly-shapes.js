@@ -20,4 +20,5 @@ export const polyShapeName = (id, L = getSettings().language) => (polytope4D(id)
   : getAnySpec(id)?.reuleaux ? t(`rl.name.${getAnySpec(id).reuleaux.key}`, L)
   : getAnySpec(id)?.hepta ? t(`hepta.name.${getAnySpec(id).hepta.key}`, L)
   : getAnySpec(id)?.pentaHepta ? t(`pentaHepta.name.${getAnySpec(id).pentaHepta.key}`, L)
-  : getAnySpec(id)?.archHepta ? t(`archHepta.name.${getAnySpec(id).archHepta.key}`, L) : getAnySpec(id)?.name ?? id);
+  : getAnySpec(id)?.archHepta ? t(`archHepta.name.${getAnySpec(id).archHepta.key}`, L)
+  : getAnySpec(id)?.catHepta ? t(`catHepta.name.${getAnySpec(id).catHepta.key}`, L) : getAnySpec(id)?.name ?? id);

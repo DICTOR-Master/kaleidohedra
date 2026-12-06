@@ -10,6 +10,7 @@ import { POLYHEDRA, isFaceEligibleForAttach, HEXA_PARTS, DODECA13_PARTS, KITS13 
 import { HEPTA_KITS } from './hepta-moves.js';
 import { PENTA_DIE_KITS } from './penta-die-kits.js';
 import { ARCH_TI_KITS } from './archimedean-kits.js';
+import { CAT_PH_KITS } from './catalan-kits.js';
 import { isHeptaBuild, heptaRuleSlots, heptaNextSkinPiece, heptaSkinPieceAt, heptaSkin, orderedKitSlot } from './hepta-rules.js';
 import { facesCongruent } from '../krp-core/src/polyhedra/core.js';
 import { faceAttachOptions } from '../krp-core/src/assembly/faceAttach.js';
@@ -47,9 +48,16 @@ import { tiMarksAlign } from '../krp-core/src/polyhedra/archimedean-contacts.js'
 import { ARCH_HEPTA_PIECE_KEYS, archHeptaId } from '../krp-core/src/polyhedra/archimedean-hepta.js';
 const ARCH_TI_PIECE_IDS = ARCH_HEPTA_PIECE_KEYS.map(archHeptaId);
 const isArchTiBuild = (nodes) => nodes.length > 0 && nodes.every((n) => ARCH_TI_PIECE_IDS.includes(n.shape));
-// a placement of `sb` on face fa of `sa` is a true contact (same colour, marks lined up), for either family's pieces
-const trueContact = (sa, pa, qa, fa, sb, pb, qb) => (sa.archHepta ? tiMarksAlign(sa, pa, qa, fa, sb, pb, qb) : pentaDieMarksAlign(sa, pa, qa, fa, sb, pb, qb));
-const hasTrueContacts = (s) => !!(s?.pentaHepta?.contact || s?.archHepta?.contact);
+// Catalan heptahedra (DICTO 2026-12-06): the pentagonal hexecontahedron's pieces, with true-contact colours and marks as the Penta-die's.
+import { phMarksAlign } from '../krp-core/src/polyhedra/catalan-contacts.js';
+import { CAT_HEPTA_PIECE_KEYS, catHeptaId } from '../krp-core/src/polyhedra/catalan-hepta.js';
+const CAT_PH_PIECE_IDS = CAT_HEPTA_PIECE_KEYS.map(catHeptaId);
+const isCatPhBuild = (nodes) => nodes.length > 0 && nodes.every((n) => CAT_PH_PIECE_IDS.includes(n.shape));
+// a placement of `sb` on face fa of `sa` is a true contact (same colour, marks lined up), for each family's pieces
+const trueContact = (sa, pa, qa, fa, sb, pb, qb) => (sa.catHepta ? phMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.archHepta ? tiMarksAlign(sa, pa, qa, fa, sb, pb, qb) : pentaDieMarksAlign(sa, pa, qa, fa, sb, pb, qb));
+const hasTrueContacts = (s) => !!(s?.pentaHepta?.contact || s?.archHepta?.contact || s?.catHepta?.contact);
+// the hint naming what the colours and marks mean, per family
+const contactHint = (s) => (s?.catHepta ? 'catHepta.hint' : s?.archHepta ? 'archHepta.hint' : 'pentaHepta.hint');
 import { kitSlots, kitFrame, kitIcosahedron, goldenRectangles } from '../krp-core/src/assembly/kitHints.js';
 import { t } from './i18n.js';
 import { polyShapeName } from './poly-shapes.js';
@@ -65,7 +73,7 @@ import { GCUT_SOLIDS, GCUT_IDS, GCUT_STOPS, X_MIN as GCUT_X_MIN, X_MAX as GCUT_X
 export { polyShapeEdges, polyShapeName } from './poly-shapes.js';
 
 // The 13s kits and, for the DICTO Heptahedra (DICTO 2026-12-02), the exact build recipes as kits taken one step at a time.
-const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS, ...PENTA_DIE_KITS, ...ARCH_TI_KITS }; // + the Penta-die's (DICTO 2026-12-05) and the truncated icosahedron's (2026-12-06) programmed builds
+const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS, ...PENTA_DIE_KITS, ...ARCH_TI_KITS, ...CAT_PH_KITS }; // + the Penta-die's (DICTO 2026-12-05), the truncated icosahedron's and the pentagonal hexecontahedron's (2026-12-06) programmed builds
 const kitLabel = (k, L) => (k.labelKey ? t(k.labelKey, L) : k.label);
 const STORAGE_KEY = storageKey('poly-world');
 const EDGE_COLOR = 0x0b1220;
@@ -441,8 +449,8 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
         const last = nodes.at(-1);
         let slots = [];
         // a build of Penta-die pieces only: only those pieces, the true die contacts first (DICTO 2026-12-05)
-        // (and so for the truncated icosahedron's pieces, Archimedean heptahedra, DICTO 2026-12-06)
-        const pd = isPentaDieBuild(nodes) ? { shapes: PENTA_DIE_PIECE_IDS, prefer: pentaDieTrueFit } : isArchTiBuild(nodes) ? { shapes: ARCH_TI_PIECE_IDS, prefer: pentaDieTrueFit } : {};
+        // (and so for the truncated icosahedron's pieces and the pentagonal hexecontahedron's, DICTO 2026-12-06)
+        const pd = isPentaDieBuild(nodes) ? { shapes: PENTA_DIE_PIECE_IDS, prefer: pentaDieTrueFit } : isArchTiBuild(nodes) ? { shapes: ARCH_TI_PIECE_IDS, prefer: pentaDieTrueFit } : isCatPhBuild(nodes) ? { shapes: CAT_PH_PIECE_IDS, prefer: pentaDieTrueFit } : {};
         try { slots = isHeptaBuild(nodes) ? heptaRuleSlots(nodes, POLYHEDRA, { count: 6 }) : bestFits(nodes, POLYHEDRA, { near: last?.transform.position, chosen, preferred: queue(), count: 3, maxFaces: 8, ...pd }); } catch (err) { console.warn('best fits', err); }
         bestState = { key, slots: slots.map((sl, i) => ({ ...sl, colour: BEST_COLOURS[i] })), glow: glowFor(slots), busy: false };
         if (active && view.bestFits) { rebuild(); renderPanel(); }
@@ -964,7 +972,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       ranked = [...ranked.filter((r) => rd(r.option)), ...ranked.filter((r) => !rd(r.option))];
     }
     // Penta-die pieces: the true die contact (same colour, marks lined up) first, then the rest (DICTO 2026-12-05)
-    if ((POLYHEDRA[n.shape].pentaHepta?.contact && spec.pentaHepta?.contact) || (POLYHEDRA[n.shape].archHepta?.contact && spec.archHepta?.contact)) {
+    if ((POLYHEDRA[n.shape].pentaHepta?.contact && spec.pentaHepta?.contact) || (POLYHEDRA[n.shape].archHepta?.contact && spec.archHepta?.contact) || (POLYHEDRA[n.shape].catHepta?.contact && spec.catHepta?.contact)) {
       const tf = (r) => trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, spec, r.option.position.toArray(), r.option.quaternion.toArray());
       ranked = [...ranked.filter(tf), ...ranked.filter((r) => !tf(r))];
     }
@@ -1417,7 +1425,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       commit();
       fittedRadius = Math.max(...POLYHEDRA[id].vertices.map((v) => Math.hypot(...v)));
       fitView?.(fittedRadius);
-      if (hasTrueContacts(POLYHEDRA[id])) showHudPrompt(`${polyShapeName(id)} · ${t(POLYHEDRA[id].archHepta ? 'archHepta.hint' : 'pentaHepta.hint', lang())}`, 5000); // what the colours and marks mean
+      if (hasTrueContacts(POLYHEDRA[id])) showHudPrompt(`${polyShapeName(id)} · ${t(contactHint(POLYHEDRA[id]), lang())}`, 5000); // what the colours and marks mean
       else showHudPrompt(polyShapeName(id), 2500);
     },
     // A 13 kit (DICTO 2026-10-13): its centre piece alone, and the kit's outlines showing where the next pieces go. Over an
@@ -1437,7 +1445,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       const reach = (sh, pos) => Math.hypot(...pos) + Math.max(...POLYHEDRA[sh].vertices.map((v) => Math.hypot(...v)));
       fittedRadius = Math.max(...nodes.map((n) => reach(n.shape, n.transform.position)), ...hints().slots.map((sl) => reach(sl.shape, sl.position)));
       fitView?.(fittedRadius);
-      if (kit.group === 'pentaDie' || kit.group === 'archTI') showHudPrompt(`${kitLabel(kit, lang())} · ${t(kit.group === 'archTI' ? 'archHepta.hint' : 'pentaHepta.hint', lang())}`, 5000);
+      if (kit.group === 'pentaDie' || kit.group === 'archTI' || kit.group === 'catPH') showHudPrompt(`${kitLabel(kit, lang())} · ${t(kit.group === 'catPH' ? 'catHepta.hint' : kit.group === 'archTI' ? 'archHepta.hint' : 'pentaHepta.hint', lang())}`, 5000);
       else showHudPrompt(kitLabel(kit, lang()), 2500);
     },
     // A 4D polytope's Build (D5): its seed alone, growing into the polytope (RCP-C2B), shell 1 open.
