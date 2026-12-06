@@ -1,0 +1,11 @@
+PROGRESS 0.000 CONTROL dodecahedron
+PROGRESS 0.500 CONTROL dodecahedron
+CONTROL dodecahedron: 60 body, 60 flips, 180 shell-1 copies, 11970 near pairs; overlapping pairs 0; worst 0
+PROGRESS 0.000 C60-proportioned pentakis dodecahedron
+PROGRESS 0.500 C60-proportioned pentakis dodecahedron
+C60-proportioned pentakis dodecahedron: 60 body, 60 flips, 180 shell-1 copies, 10770 near pairs; overlapping pairs 0; worst 0
+PROGRESS 0.000 NEGATIVE CONTROL C60-proportioned pentakis dodecahedron, flips moved by a1/10
+PROGRESS 0.500 NEGATIVE CONTROL C60-proportioned pentakis dodecahedron, flips moved by a1/10
+NEGATIVE CONTROL C60-proportioned pentakis dodecahedron, flips moved by a1/10: 60 body, 60 flips, 180 shell-1 copies, 11130 near pairs; overlapping pairs {'flip-body': 120, 'flip-flip': 30}; worst {'flip-body': np.float64(0.04352786295051126), 'flip-flip': np.float64(0.051702695272698086)}
+FINAL ok
+[exit 0]

@@ -1,0 +1,6 @@
+ok   logs/c60_hepta.log: FINAL ok
+ok   logs/c60shell1.log: FINAL ok
+ok   logs/c60flips.log: FINAL ok
+ok   logs/render_c60.log: 60 pieces, 60 6-5 bonds, 30 6-6 bonds, ratio 1.043165467648; FINAL ok
+ok   data/c60_heptahedra.json: t = 1.3247812107845836, self-isometries ['proper', 'improper'], contacts {'spoke': 60, 'edge': 30}
+FINAL ok

@@ -1,0 +1,33 @@
+ok   dodecahedron, edge 1: 20 corners, 12 faces, inradius^2 = 5/8 + 11/40 sqrt5 (= (25 + 11 sqrt5)/40: True)
+ok   ratio 6-5/6-6 above the C60 value at t = 1 and below it at t = 3/2
+  bisection (43 steps, exact comparisons): t = a / inradius in [1.324781210784579, 1.324781210784636]
+ok   at t = 1 (the dodecahedron): squared 6-5 bond 1/6 + 1/18 sqrt5, squared 6-6 bond 7/90 + 1/30 sqrt5, ratio^2 = (3 - phi)^2 exactly
+ok   the 6-5 bond does not depend on t and the 6-6 bond is t times its value at t = 1 (exact, at t = 6/5, 4/3, 7/5)
+ok   closed form t = (3 - phi) * 139/145 = 139/58 + -139/290 sqrt5 = 1.324781210784584: ratio^2 = (145/139)^2 exactly
+ok   closed form inside the bisection interval (|t - t_bis| = 2.4e-14 < 1e-12)
+ok   equal bonds (ratio 1) exactly at t = 3 - phi
+ok   convex at t (the neighbouring apex strictly inside the plane of each triangle; exact sign; all 60 triangles by symmetry, checked for every triangle and every apex in double below)
+ok   at t = 3 - phi (equal bonds) neighbouring triangles are coplanar: the rhombic triacontahedron (exact)
+ok   convex hull in double: 32 corners, 60 triangles (60)
+ok   two edge lengths: dodecahedron edges 1 and apex edges 0.924335943579 (squared 20053/33640 + 19429/168200 sqrt5)
+  apex distance a = 1.475165557473656 at dodecahedron edge 1 (inradius 1.113516364411607; dodecahedron circumradius 1.401258538444074)
+ok   60 tetrahedra, one kind (squared lengths, centre fixed, outer corners in any order, exact)
+ok   |Oa| = |Ob| and |Aa| = |Ab| (exact)
+ok   self-isometries of the heptahedron: ['proper', 'improper']; of its tetrahedron: ['proper', 'improper']: one improper (the mirror through O, A and the midpoint of ab), achiral
+ok   the reflection in the plane (O, A, midpoint of ab) maps the piece onto itself (exact); this plane is a mirror of the dodecahedron (it holds the five-fold axis through A and the two-fold axis through mid ab), so the piece is achiral for every apex height
+ok   all 60 tetrahedra have one volume (exact)
+ok   60 tetrahedra sum to the solid's volume (exact 10.151956015043 vs convex hull in double 10.151956015043)
+ok   heptahedron volume 8/9 of the tetrahedron (0.150399348371 vs 0.150399348371)
+ok   double tetrahedra agree with the exact ones
+ok   every piece: 7 faces, 3 triangles, 3 pentagons, 1 hexagon
+ok   symmetries of the dodecahedron: 120, rotations 60
+ok   the solid's symmetries are those of the dodecahedron (each carries the 32 corners onto themselves)
+ok   the 60 pieces form one orbit under the 60 rotations (60): one place, each piece fixed only by the identity rotation
+ok   90 face contacts, all pentagon on pentagon: {'spoke': 60, 'edge': 30} (60 round the faces, 30 across the dodecahedron edges)
+ok   contact classes up to the rotations: [('edge', 30), ('spoke', 60)]; up to all 120 symmetries: [('edge', 30), ('spoke', 60)]
+ok   one bond per contact: spoke contacts = the 60 6-5 bonds (length [0.539344662917]), edge contacts = the 30 6-6 bonds (length [0.517026952727]); ratio 1.043165467627 = 145/139 = 1.043165467626
+ok   the cage: every atom has 3 bonds (two 6-5, one 6-6); the 6-5 bonds close into 12 five-rings (one per dodecahedron face); Euler gives 32 faces = 12 pentagons + 20 others (C60: 20 hexagons)
+  the edge face (O, a, b) is a mirror-symmetric pentagon (|Oa| = |Ob|); spoke face (O, A, a) has |OA|^2 = 2.176113421957, |Oa|^2 = 1.963525491562 (not equal: True), so spoke and edge faces are not congruent
+ok   spoke and edge contact faces are not congruent (|OA| differs from |Oa| and |Ob|, exact)
+ok   #126 tiling control: 4000/4000 random points in exactly one tile; negative control (cut 2/5): 297 points in no tile
+FINAL ok
