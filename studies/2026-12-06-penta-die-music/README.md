@@ -159,3 +159,36 @@ penta-die-shells-film-v3-music.webm (Firefox) and penta-die-shells-film-v3-music
    <static ffmpeg dir>`. This writes the WAV, M4A, Ogg, check plot, log and the muxed mp4 (video copied unchanged). FINAL ok only
    when the score checks pass and the muxed film has the film's frames and a full-length audio track. An excerpt:
    `score.py tones events out START DUR`.
+
+## 5. v4: singing bowls, a drone and an overtone chant (`score.py ... --bowls --palindrome`; job pdmbowls FINAL ok)
+
+DICTO on the score in film v4: "music good, but a little more overtone-chant feeling, like singing bowls or overtone chants in
+Tibet". Timeline: the film study's data/events_v4.json. Its forward half (types 0-2, 0-120 s) is the same event list as v2/v3, with
+the close from the last landing (108 s) to the turning point (120 s). The 120-240 s half is the forward sound reversed in time, as the
+film runs its frames backwards. The joint at 120 s is continuous, and the piece ends in silence, as it begins, so it loops.
+
+What changed:
+- **Singing bowls replace the bells.** Each bowl is made of the shape's own eight tones (the chord note brought out). Every tone is a
+  pair of partials 0.5-3 Hz apart, so it beats slowly as real bowls do. The decay is very long: chord-change and closing bowls ring
+  8-24 s, pulse bowls 2.5-7 s. The attack is softer (25 / 10 ms), and each bowl is the same on every run (fixed seeds).
+- **Rubbed bowls on the held chords.** The bed's chord tones become rubbed bowls: two beating partials plus the shape's next tone,
+  swelling slowly (periods of 11-25 s).
+- **A drone,** continuous and very soft (about −16 dB against the rest). It sits on the current chord's lowest tone an octave down
+  (83.6-92.4 Hz), with harmonics 2 and 3, each beating, and a soft sub-octave. It glides over about 3 s at each change of chord.
+- **An overtone chant on the drone** (about −14 dB). The voice is the drone's harmonics 1-40 (amplitude 1/h^0.8) through a broad
+  vowel formant (650 Hz). A narrow second formant (width 0.16 of a harmonic) sweeps slowly from harmonic to harmonic, holding each
+  about 3.5 s with a 1.2 s glide, so single harmonics ring out one by one. It sings in phrases of 11 s with a 1.5 s breath. It sings
+  only harmonics within 15 cents of a computed tone (any octave):
+  - 83.60 Hz: harmonics 4, 7, 8, 11;
+  - 84.01 Hz: 4, 6, 7, 8, 11, 12;
+  - 92.44 Hz: 4, 5, 8, 10, 11.
+  (Harmonics 4 and 8 are octaves of the drone, itself a computed tone.)
+- **The pulse is softer:** the process lines are at 45% of their earlier level, so the bowls and the chant lead. The process itself
+  is unchanged.
+- It uses only the computed tones and is original: no chant, melody or piece of any tradition is quoted. The style words name the
+  means only.
+
+Checks: 240.00 s, peak −1.00 dBFS, RMS −14.7 dBFS, 0 clipped samples, energy above 4 kHz 0.00% (logs/score_v4_bowls.out). The check
+plot (data/score_v4_bowls-check.png) is mirror-symmetric about 120 s, and the chant's breaths and the drone's glides are visible. A
+30 s excerpt (28-58 s) was delivered first. Reading folder: penta-die-film-v4-bowls.ogg / .wav and penta-die-film-v4-bowls-excerpt.ogg.
+The main session muxes it into the graded film.

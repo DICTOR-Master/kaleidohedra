@@ -20,12 +20,18 @@
 # higher ones dying sooner) over a soft sustained bed of the current chord. Stereo: each line its place, nudged by where the pieces
 # land on screen; simple noise-tail reverb; slow levelling; -1 dBFS.
 # Usage: score.py TONES.json EVENTS.json OUT_PREFIX [START DUR]   (START DUR: a short excerpt, film seconds)
-import sys, json, itertools, numpy as np
+import sys, json, itertools, zlib, numpy as np
 from scipy.signal import fftconvolve, butter, sosfiltfilt, welch
 from scipy.io import wavfile
 SR, ANCHOR, PULSE = 48000, 220.0, 0.25
-tones_path, ev_path, OUT = sys.argv[1:4]
-EXC = (float(sys.argv[4]), float(sys.argv[5])) if len(sys.argv) > 5 else None
+# --bowls (DICTO on v4: "a little more overtone-chant feeling, like singing bowls or overtone chants in Tibet"): singing-bowl timbre
+# (the shape's own tones, each a pair of slightly detuned partials beating 0.5-3 Hz, very long decay), rubbed bowls on the held
+# chords, a soft drone on the current chord's lowest tone, an overtone-chant voice on it, and a softer pulse.
+# --palindrome (film v4: 0-120 s forward, then the same film backwards): the forward score, then the same sound reversed in time.
+FLAGS = {a for a in sys.argv[1:] if a.startswith('--')}; ARGS = [a for a in sys.argv[1:] if not a.startswith('--')]
+BOWLS, PAL = '--bowls' in FLAGS, '--palindrome' in FLAGS
+tones_path, ev_path, OUT = ARGS[:3]
+EXC = (float(ARGS[3]), float(ARGS[4])) if len(ARGS) > 4 else None
 T = json.load(open(tones_path))['shapes']; E = json.load(open(ev_path))
 T_END, TURNS, KINDS, REV = E['T_END'], E['turns'], E['kinds'], E['REV']
 PASS = ['first', 'ring', 'body', 'flips', 'shell1', 'shell2', 'shell3', 'cap']
@@ -78,6 +84,9 @@ def describe(ch):
 
 # ---------------- the film's moments ----------------
 ev = E['events']
+if 'loop' in E:                                                                # the loop film: score the forward half (types 0-2)
+    ev = [e for e in ev if e[5] < 10 and e[0] <= T_END]
+    TURNS = TURNS + [[max(e[0] for e in ev if e[5] in (0, 2)), T_END]]         # the close: from the last landing to the turning point
 def first_t(pred): L = [e[0] for e in ev if pred(e)]; return min(L) if L else None
 t_first = first_t(lambda e: e[5] == 0)
 entry = sorted((first_t(lambda e, K=K: e[5] == 0 and e[2] == 0 and KEY[KINDS[e[1]]] == K), K) for K in 'RSAB')
@@ -161,7 +170,7 @@ for li, (name, starts, off, octv, src, fig, Lmax, pan0, lev) in enumerate(LINES)
         if idx % len(F) == 0 or reverse: L = target                              # the figure changes only at a phrase's end
         F = figure(fig, chord, min(L, 2 * len(chord)))
         n, xo = F[idx % len(F)]
-        notes.append((t, n, 2.0 ** (placed(n)[1] + xo) * octv, g_line * act, float(np.clip(pan0 + 0.25 * px, -0.8, 0.8)), reverse, li))
+        notes.append((t, n, 2.0 ** (placed(n)[1] + xo) * octv, g_line * act * (0.45 if BOWLS else 1.0), float(np.clip(pan0 + 0.25 * px, -0.8, 0.8)), reverse, li))
         idx += -1 if reverse else 1
 for t, ch, a in changes[1:-1]:                                                 # a deep bell on each change of chord
     if t >= body_t0: notes.append((np.ceil(t / PULSE) * PULSE, ch[0], 2.0 ** (placed(ch[0])[1] - 1), 0.7, 0.0, False, -1))
@@ -185,12 +194,27 @@ def bell(n, mult):
         h += a * np.sin(2 * np.pi * fj * t) * np.exp(-t / tau)
     att = int(0.006 * SR); h[:att] *= 0.5 - 0.5 * np.cos(np.pi * np.arange(att) / att)
     h[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR)); h /= np.max(np.abs(h)); _tpl[key] = h; return h
+def bowl(n, mult, big):
+    """a singing bowl of the shape's own tones: each tone a pair of partials detuned by 0.5-3 Hz (slow beating), very long decay"""
+    key = ('bowl', n, round(mult, 6), big)
+    if key in _tpl: return _tpl[key]
+    r = np.random.default_rng(zlib.crc32(repr(key).encode()))                   # the same bowl every run
+    f = TONE[(n[0], n[1])] * mult; fk = f[n[2] - 1]
+    tau1 = float(np.clip(16.0 * (fk / 220) ** -0.35, 8, 24)) if big else float(np.clip(5.0 * (fk / 220) ** -0.4, 2.5, 7))
+    L = int(min(4 * tau1, 40 if big else 16) * SR); t = np.arange(L) / SR; h = np.zeros(L)
+    for j, fj in enumerate(f):
+        if fj > 8000 or fj < 30: continue
+        a = (1.0 if j == n[2] - 1 else 0.3 * (j + 1) ** -0.5) / (1 + (fj / 3000) ** 2); tau = tau1 * (fk / fj) ** 0.6
+        b = r.uniform(0.5, 3.0)
+        h += a * 0.5 * (np.sin(2 * np.pi * fj * t) + np.sin(2 * np.pi * (fj + b) * t + r.uniform(0, 2 * np.pi))) * np.exp(-t / tau)
+    att = int((0.025 if big else 0.010) * SR); h[:att] *= 0.5 - 0.5 * np.cos(np.pi * np.arange(att) / att)
+    h[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR)); h /= np.max(np.abs(h)); _tpl[key] = h; return h
 groups = {}
-for (t, n, mult, g, p, rv, _) in notes:
-    if not (W0 - 22 <= t < W1 + (22 if rv else 0)): continue
-    gl, gr = pan_gains(p); d = groups.setdefault((n, round(mult, 6), rv), [[], [], []]); d[0].append(t); d[1].append(g * gl); d[2].append(g * gr)
-for (n, mult, rv), (ts, gl, gr) in groups.items():
-    h = bell(n, mult); idx = np.round((np.array(ts) - W0) * SR).astype(int)
+for (t, n, mult, g, p, rv, li) in notes:
+    if not (W0 - 40 <= t < W1 + (40 if rv else 0)): continue
+    gl, gr = pan_gains(p); d = groups.setdefault((n, round(mult, 6), rv, li < 0), [[], [], []]); d[0].append(t); d[1].append(g * gl); d[2].append(g * gr)
+for (n, mult, rv, big), (ts, gl, gr) in groups.items():
+    h = bowl(n, mult, big) if BOWLS else bell(n, mult); idx = np.round((np.array(ts) - W0) * SR).astype(int)
     if rv: h = h[::-1]; idx = idx - (len(h) - 1)                                 # a reversed bell swells and ends on its beat
     lo = max(0, -idx.min()); n_ = N + len(h) + lo; tr = np.zeros((2, n_)); ok_ = idx + lo < n_
     np.add.at(tr[0], idx[ok_] + lo, np.array(gl)[ok_]); np.add.at(tr[1], idx[ok_] + lo, np.array(gr)[ok_])
@@ -211,8 +235,58 @@ for i, (t0, ch, a) in enumerate(changes):
         for o, g in ((-1, 0.8), (0, 0.45)):
             f = placed(n)[0] * 2.0 ** o
             for c in (0, 1):
-                lfo = 0.7 + 0.3 * np.sin(2 * np.pi * rng.uniform(0.05, 0.16) * t + rng.uniform(0, 2 * np.pi))
-                out[c, s0:s1] += (0.6 if a and n in a else 1.0) * g * lfo * env[s0:s1] * np.sin(2 * np.pi * f * t + rng.uniform(0, 2 * np.pi)) / max(1, len(ch) / 4)
+                w = (0.6 if a and n in a else 1.0) * g * env[s0:s1] / max(1, len(ch) / 4)
+                if BOWLS:                                                     # a rubbed bowl: slow swell, two partials beating
+                    lfo = 0.45 + 0.55 * np.sin(2 * np.pi * rng.uniform(0.04, 0.09) * t + rng.uniform(0, 2 * np.pi)) ** 2
+                    b = rng.uniform(0.5, 3.0); f2 = TONE[(n[0], n[1])][min(n[2], 7)] * f / freq(n)
+                    out[c, s0:s1] += 1.3 * w * lfo * (0.5 * np.sin(2 * np.pi * f * t + rng.uniform(0, 6.3)) + 0.5 * np.sin(2 * np.pi * (f + b) * t + rng.uniform(0, 6.3))
+                                                      + 0.18 * np.sin(2 * np.pi * f2 * t + rng.uniform(0, 6.3)))
+                else:
+                    lfo = 0.7 + 0.3 * np.sin(2 * np.pi * rng.uniform(0.05, 0.16) * t + rng.uniform(0, 2 * np.pi))
+                    out[c, s0:s1] += w * lfo * np.sin(2 * np.pi * f * t + rng.uniform(0, 2 * np.pi))
+if BOWLS:
+    # the drone: the current chord's lowest tone an octave down, gliding (3 s) at each change of chord; continuous, very soft
+    CRd = 200; tc = W0 + np.arange(int((W1 - W0) * CRd) + 2) / CRd
+    root = np.array([placed(chord_at(x)[1][0])[0] / 2 for x in tc])
+    k_ = np.exp(-np.abs(np.arange(-3 * CRd, 3 * CRd + 1)) / (0.8 * CRd)); k_ /= k_.sum()
+    f0c = np.exp(np.convolve(np.pad(np.log(root), 3 * CRd, mode='edge'), k_, 'valid'))
+    f0 = np.interp(tt, tc, f0c); ph = 2 * np.pi * np.cumsum(f0) / SR + 2 * np.pi * W0 * f0[0]
+    on_env = smoothstep((tt - (t_first - 2.5)) / 4.0)
+    dr = np.zeros(N)
+    for hh, aa, bb in ((1, 1.0, 0.7), (2, 0.45, 1.3), (3, 0.18, 2.1)):
+        dr += aa * (np.sin(hh * ph) + 0.6 * np.sin(hh * ph + 2 * np.pi * bb * tt)) / 1.6
+    dr += 0.35 * np.sin(ph / 2)                                                # a soft sub-octave
+    r_rest = np.sqrt(np.mean(out ** 2))
+    for c in (0, 1): out[c] += 0.09 * on_env * dr
+    # the overtone chant: a voice on the drone (harmonics 1/h, a broad vowel formant), and a narrow second formant that sweeps slowly
+    # from harmonic to harmonic, so single harmonics ring out one by one; the harmonics sung are those within 15 cents of a computed
+    # tone (any octave); each held about 3.5 s, gliding 1.2 s; phrases of 11 s with a breath between
+    allf = np.array([v for k_t in TONE for v in TONE[k_t]])
+    def near(fr): c = 1200 * np.log2(fr / allf); c = (c + 600) % 1200 - 600; return np.min(np.abs(c))
+    targets = {}
+    for x in sorted(set(root.round(4))):
+        hs = [h for h in range(4, 13) if h * x < 3200 and near(h * x) < 15] or [4, 6, 8]
+        targets[x] = hs + hs[-2:0:-1]
+    log('chant: harmonics sung on each drone: ' + '; '.join(f'{x:.2f} Hz: {sorted(set(v))}' for x, v in targets.items()))
+    hold = 3.5; seq_h = np.zeros(len(tc))
+    for i, x in enumerate(tc):
+        v_ = placed(chord_at(x)[1][0])[0] / 2; L_ = targets[min(targets, key=lambda k: abs(k - v_))]; seq_h[i] = L_[int(x // hold) % len(L_)]
+    kg = np.exp(-np.abs(np.arange(-int(1.2 * CRd), int(1.2 * CRd) + 1)) / (0.35 * CRd)); kg /= kg.sum()
+    hc = np.exp(np.convolve(np.pad(np.log(seq_h), int(1.2 * CRd), mode='edge'), kg, 'valid'))  # formant centre in harmonics
+    ph_t = (tc % 12.5); breath = smoothstep(ph_t / 2.5) * smoothstep((11.0 - ph_t) / 2.5) * (ph_t < 11.0)
+    start = body_t0 if body_t0 else t_first
+    breath *= smoothstep((tc - start) / 6.0)
+    ch_sig = np.zeros(N)
+    for hh in range(1, 41):
+        fh = hh * f0c
+        if fh.min() > 4500: break
+        g1 = 1 / (1 + ((fh - 650) / 300) ** 2); g2 = 1 / (1 + ((hh - hc) / 0.16) ** 2)
+        amp = hh ** -0.8 * (0.22 * g1 + 2.6 * g2) * breath
+        ch_sig += np.interp(tt, tc, amp) * np.sin(hh * ph + 0.3 * hh)
+    gl_, gr_ = pan_gains(0.15)
+    out[0] += 0.25 * gl_ * ch_sig; out[1] += 0.25 * gr_ * ch_sig
+    log(f'levels (RMS against bowls + pulse + bed): drone {20 * np.log10(np.sqrt(np.mean((0.09 * on_env * dr) ** 2)) / r_rest):.1f} dB, '
+        f'chant {20 * np.log10(np.sqrt(np.mean((0.25 * ch_sig) ** 2)) / r_rest):.1f} dB')
 def reverb(x, rt60=2.8, wet=0.33):
     L = int(rt60 * 1.2 * SR); t = np.arange(L) / SR; y = np.zeros_like(x)
     for c in (0, 1):
@@ -226,8 +300,9 @@ mix = sosfiltfilt(butter(2, [35, 11000], 'bandpass', fs=SR, output='sos'), mix, 
 rms = np.sqrt(np.convolve(np.mean(mix ** 2, 0), np.ones(int(0.4 * SR)) / int(0.4 * SR), 'same'))
 thr = 0.35 * rms.max(); g = np.minimum(1, (np.maximum(rms, 1e-9) / thr) ** -(1 - 1 / 2.5))
 k = np.exp(-np.abs(np.arange(-SR, SR + 1)) / (0.35 * SR)); g = fftconvolve(g, k / k.sum(), 'same'); mix *= g
-fo = tt > T_END - 3; mix[:, fo] *= np.cos(np.clip((tt[fo] - (T_END - 3)) / 3, 0, 1) * np.pi / 2) ** 2
+fo = (tt > T_END - 3) & (not PAL); mix[:, fo] *= np.cos(np.clip((tt[fo] - (T_END - 3)) / 3, 0, 1) * np.pi / 2) ** 2
 if EXC: a = int(round((EXC[0] - W0) * SR)); mix = mix[:, a:a + int(EXC[1] * SR)]; tt = tt[a:a + int(EXC[1] * SR)]
+if PAL and not EXC: mix = np.concatenate([mix, mix[:, ::-1]], 1); tt = np.arange(mix.shape[1]) / SR   # forward, then backwards
 mix *= 10 ** (-1 / 20) / np.max(np.abs(mix))
 q = np.round(mix * 32767 + rng.triangular(-1, 0, 1, mix.shape)).clip(-32768, 32767).astype(np.int16)
 wavfile.write(OUT + '.wav', SR, q.T.copy())
