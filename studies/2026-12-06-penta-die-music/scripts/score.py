@@ -30,6 +30,8 @@ SR, ANCHOR, PULSE = 48000, 220.0, 0.25
 # --palindrome (film v4: 0-120 s forward, then the same film backwards): the forward score, then the same sound reversed in time.
 FLAGS = {a for a in sys.argv[1:] if a.startswith('--')}; ARGS = [a for a in sys.argv[1:] if not a.startswith('--')]
 BOWLS, PAL = '--bowls' in FLAGS, '--palindrome' in FLAGS
+# --ground=FILE (DICTO 6 Dec): the seventh piece, the Penta-die's symmetry heptahedron, as the great ground bowl at the turning points
+GROUND = next((a.split('=', 1)[1] for a in FLAGS if a.startswith('--ground=')), None)
 tones_path, ev_path, OUT = ARGS[:3]
 EXC = (float(ARGS[3]), float(ARGS[4])) if len(ARGS) > 4 else None
 T = json.load(open(tones_path))['shapes']; E = json.load(open(ev_path))
@@ -219,6 +221,30 @@ for (n, mult, rv, big), (ts, gl, gr) in groups.items():
     lo = max(0, -idx.min()); n_ = N + len(h) + lo; tr = np.zeros((2, n_)); ok_ = idx + lo < n_
     np.add.at(tr[0], idx[ok_] + lo, np.array(gl)[ok_]); np.add.at(tr[1], idx[ok_] + lo, np.array(gr)[ok_])
     for c in (0, 1): out[c] += fftconvolve(tr[c], h)[lo:lo + N]
+if GROUND:
+    # the ground bowl: the symmetry heptahedron's eight tones (true size, same scale), each a pair of partials beating 0.5-3 Hz, and its
+    # lowest tone an octave down for weight; very long ring (about 26 s for tone 1). Partials start in phase as cosines, so where the
+    # palindrome mirrors a strike (at the loop's ends 0/240 s and at the turn 120 s) the sound is a swell into the turning point and the
+    # same ring after it, with no jump and no kink: the forward half holds the strike at 0 s and, ending exactly at 120 s, the strike
+    # time-reversed; the mirror turns these into the swell into 240 s and the ring after 120 s. The first piece's arrival (5 s) is struck.
+    GB = np.array(json.load(open(GROUND))['tones_hz']); rg = np.random.default_rng(7)
+    Lg = int(70 * SR); tg = np.arange(Lg) / SR; hg = np.zeros((2, Lg))
+    parts = [(GB[0] / 2, 0.7, 30.0)] + [(f, (j + 1) ** -0.45 / (1 + (f / 3000) ** 2), 26.0 * (GB[0] / f) ** 0.5) for j, f in enumerate(GB)]
+    for f, a, tau in parts:
+        for c in (0, 1):
+            b = rg.uniform(0.5, 3.0); hg[c] += a * 0.5 * (np.cos(2 * np.pi * f * tg) + np.cos(2 * np.pi * (f + b) * tg)) * np.exp(-tg / tau)
+    hg[:, -int(4 * SR):] *= np.linspace(1, 0, int(4 * SR)); hg /= np.max(np.abs(hg))
+    ramp = np.ones(Lg); ra = int(0.03 * SR); ramp[:ra] = 0.5 - 0.5 * np.cos(np.pi * np.arange(ra) / ra)
+    gb_out = np.zeros_like(out)
+    def place(sig, t_start, g):
+        i0 = int(round((t_start - W0) * SR)); a_, b_ = max(0, i0), min(N, i0 + sig.shape[1])
+        if a_ < b_: gb_out[:, a_:b_] += g * sig[:, a_ - i0:b_ - i0]
+    place(hg, 0.0, 0.6)                                                       # the loop's ends (in phase: no jump at 0 s)
+    place(hg * ramp, t_first, 1.0)                                            # the first piece arrives
+    if PAL: place(hg[:, ::-1], T_END - (Lg - 1) / SR, 1.0)                     # ends at the turn: mirrored, it rings after 120 s
+    else: place(hg * ramp, TC, 1.0)
+    # kept apart from the levelling (so it is not squashed) and added after it, with the same reverb; its level is set so that its
+    # first 6 s ring is 3 dB under the music's body (20-100 s): it crowns the music without covering it
 # the bed: the current chord (and its answer) sustained softly, crossfading at each change; fuller in the turns
 def smoothstep(x): x = np.clip(x, 0, 1); return x * x * (3 - 2 * x)
 turn_env = np.zeros(N)
@@ -300,6 +326,14 @@ mix = sosfiltfilt(butter(2, [35, 11000], 'bandpass', fs=SR, output='sos'), mix, 
 rms = np.sqrt(np.convolve(np.mean(mix ** 2, 0), np.ones(int(0.4 * SR)) / int(0.4 * SR), 'same'))
 thr = 0.35 * rms.max(); g = np.minimum(1, (np.maximum(rms, 1e-9) / thr) ** -(1 - 1 / 2.5))
 k = np.exp(-np.abs(np.arange(-SR, SR + 1)) / (0.35 * SR)); g = fftconvolve(g, k / k.sum(), 'same'); mix *= g
+if GROUND:
+    gm = sosfiltfilt(butter(2, [35, 11000], 'bandpass', fs=SR, output='sos'), reverb(gb_out), axis=1)
+    def rms_(a, t0, t1): i, j = int((t0 - W0) * SR), int((t1 - W0) * SR); return np.sqrt(np.mean(a[:, max(0, i):max(0, j)] ** 2)) if j > i else 0
+    body = rms_(mix, 20, min(100, W1)); ring = rms_(gm, t_first, t_first + 6)
+    if body > 0 and ring > 0: gm *= 10 ** (-3 / 20) * body / ring
+    mix += gm
+    log(f'ground bowl (symmetry heptahedron, {", ".join(f"{x:.2f}" for x in GB)} Hz, and {GB[0] / 2:.2f} Hz): struck at 0 s, '
+        f'{t_first:.2f} s and {"mirrored at " + str(T_END) + " s" if PAL else f"{TC:.2f} s"}; first 6 s of its ring 3 dB under the music body (20-100 s)')
 fo = (tt > T_END - 3) & (not PAL); mix[:, fo] *= np.cos(np.clip((tt[fo] - (T_END - 3)) / 3, 0, 1) * np.pi / 2) ** 2
 if EXC: a = int(round((EXC[0] - W0) * SR)); mix = mix[:, a:a + int(EXC[1] * SR)]; tt = tt[a:a + int(EXC[1] * SR)]
 if PAL and not EXC: mix = np.concatenate([mix, mix[:, ::-1]], 1); tt = np.arange(mix.shape[1]) / SR   # forward, then backwards

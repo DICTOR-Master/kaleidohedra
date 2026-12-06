@@ -192,3 +192,32 @@ Checks: 240.00 s, peak −1.00 dBFS, RMS −14.7 dBFS, 0 clipped samples, energy
 plot (data/score_v4_bowls-check.png) is mirror-symmetric about 120 s, and the chant's breaths and the drone's glides are visible. A
 30 s excerpt (28-58 s) was delivered first. Reading folder: penta-die-film-v4-bowls.ogg / .wav and penta-die-film-v4-bowls-excerpt.ogg.
 The main session muxes it into the graded film.
+
+## 6. The ground bowl: the seventh piece, the Penta-die's symmetry heptahedron (`--ground=data/ground_bowl.json`; job pdmground FINAL ok)
+
+DICTO approved: the symmetry heptahedron as the great ground bowl at the turning points of the bowls score. Its tones are those of
+studies/2026-12-06-tonal-harmonies section 5 (job tonal-sym2: Neumann, P2, Delaunay mesh; last-level change under 0.05 c; R by
+the same mesher agrees with this study's n = 24 tones to 1.1e-4). At true size on this score's scale they are 214.14, 251.65,
+367.98, 376.22, 448.86, 518.53, 542.33 and 569.37 Hz (data/ground_bowl.json).
+- **The bowl.** Each of the eight tones is a pair of partials beating 0.5-3 Hz (different in the two channels, for width), and the
+  lowest tone sounds an octave down too (107.07 Hz) for weight. Tone 1 rings about 26 s (higher tones a little less) and the sub
+  about 30 s; the template is 70 s long.
+- **Where it sounds.** The film is a palindrome, and anything placed in the forward half is mirrored. A struck bowl is not
+  symmetric in time, so at the two turning points it is placed so that the mirror makes it whole:
+  - At the turn (120 s), the forward half holds the bowl time-reversed, ending exactly at 120 s. The mirror adds the real ring after
+    120 s. So the ground bowl swells into the turn and rings out after it.
+  - At the loop's ends (0 / 240 s) a strike at 0 s works the same way: it rings out after 0 s, and its mirror swells into 240 s.
+  - The partials start in phase as cosines, so at each mirror point the sound reaches its crest smoothly: no jump and no kink.
+    Largest sample step at 120 s: 0.012, against a 99.99th percentile of 0.047. At the loop joint, the last sample equals the first.
+  - It is also struck at 5.00 s, when the first piece arrives (a 30 ms soft attack). Its mirror is a swell into 235 s.
+- **Level.** The bowl is kept out of the slow levelling (so it is not squashed), gets the same reverb, and is added after the
+  levelling. Its first 6 s of ring is set 3 dB under the music's body (RMS of 20-100 s), so it crowns the music without covering it.
+  Measured, 50 ms RMS against the bowls score without it:
+  - 0-4 s: −22.6 dBFS (the music is silent there);
+  - 5-12 s: −16.2 against −20.7;
+  - 114-126 s: −13.8 against −15.3;
+  - elsewhere unchanged within 0.4 dB.
+
+Checks: 240.00 s, peak −1.00 dBFS, RMS −14.5 dBFS, 0 clipped samples, energy above 4 kHz 0.00% (logs/score_v4_bowls_ground.out;
+data/score_v4_bowls_ground-check.png). Reading folder (DICTO's naming, identifier first): MUSIC-bowls-full-240s-with-ground-bowl.ogg,
+with the .wav in old-films-and-audio/. The main session puts it under the film.
