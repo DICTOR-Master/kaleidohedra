@@ -1,0 +1,19 @@
+PROGRESS 0.000 CONTROL dodecahedron
+PROGRESS 0.500 CONTROL dodecahedron
+CONTROL dodecahedron: 60 body, 60 flips, 180 shell-1 copies, 11970 near pairs; overlapping pairs 0; worst 0
+PROGRESS 0.000 Truncated icosahedron
+PROGRESS 0.167 Truncated icosahedron
+PROGRESS 0.333 Truncated icosahedron
+PROGRESS 0.500 Truncated icosahedron
+PROGRESS 0.667 Truncated icosahedron
+PROGRESS 0.833 Truncated icosahedron
+Truncated icosahedron: 180 body, 180 flips, 540 shell-1 copies, 101670 near pairs; overlapping pairs 0; worst 0
+PROGRESS 0.000 NEGATIVE CONTROL truncated icosahedron, flips moved by a1/10
+PROGRESS 0.167 NEGATIVE CONTROL truncated icosahedron, flips moved by a1/10
+PROGRESS 0.333 NEGATIVE CONTROL truncated icosahedron, flips moved by a1/10
+PROGRESS 0.500 NEGATIVE CONTROL truncated icosahedron, flips moved by a1/10
+PROGRESS 0.667 NEGATIVE CONTROL truncated icosahedron, flips moved by a1/10
+PROGRESS 0.833 NEGATIVE CONTROL truncated icosahedron, flips moved by a1/10
+NEGATIVE CONTROL truncated icosahedron, flips moved by a1/10: 180 body, 180 flips, 540 shell-1 copies, 105690 near pairs; overlapping pairs {'flip-flip': 90, 'flip-body': 360}; worst {'flip-flip': np.float64(0.053934466291666774), 'flip-body': np.float64(0.07758128122554935)}
+FINAL ok
+[exit 0]

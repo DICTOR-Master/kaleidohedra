@@ -1,0 +1,24 @@
+ok   60 corners, exact and double lists agree
+ok   all corners at the same distance from O, R^2 = 9*sqrt(5)/8 + 29/8
+ok   32 faces: 12 pentagons, 20 hexagons
+ok   every face regular (edges exactly 1, planar, corners on a circle round the corner mean)
+ok   90 edges, each on two faces (60 pentagon-hexagon, 30 hexagon-hexagon)
+ok   180 tetrahedra (60 from pentagons, 120 from hexagons)
+ok   exactly 2 kinds of tetrahedron (O fixed, outer corners in any order): one from the pentagons, one from the hexagons
+  kind P: squared OF, Oa, Ob, Fa, Fb, ab = [41*sqrt(5)/40 + 25/8, 9*sqrt(5)/8 + 29/8, 9*sqrt(5)/8 + 29/8, sqrt(5)/10 + 1/2, sqrt(5)/10 + 1/2, 1]
+  kind H: squared OF, Oa, Ob, Fa, Fb, ab = [9*sqrt(5)/8 + 21/8, 9*sqrt(5)/8 + 29/8, 9*sqrt(5)/8 + 29/8, 1, 1, 1]
+ok   hexagon pieces: 60 over a hexagon-hexagon edge, 60 over a pentagon-hexagon edge (one shape, two places)
+ok   every piece has a mirror (the plane through O, F and the midpoint of ab maps the heptahedron onto itself, exactly): both kinds achiral
+ok   each of those 180 mirrors is a mirror of the truncated icosahedron (exact)
+ok   all tetrahedra of a kind have one volume (exact)
+ok   60 V_P + 120 V_H = truncated icosahedron volume (125 + 43 sqrt 5)/4 exactly; V_P = 13*sqrt(5)/240 + 7/48, V_H = sqrt(5)/16 + 3/16
+  heptahedron volumes (8/9 of the tetrahedron): P 13*sqrt(5)/270 + 7/54 = 0.237292161880, H sqrt(5)/18 + 1/6 = 0.290892665417
+ok   every piece: 7 faces, 3 triangles, 3 pentagons, 1 hexagon
+ok   Ih: 120 orthogonal maps, each carrying the corners onto themselves
+ok   orbits of the 180 pieces under Ih: [60, 60, 60]; under its 60 rotations: [60, 60, 60] (P, H on a pentagon edge, H on a hexagon edge)
+ok   270 face contacts, all pentagon on pentagon: {'P-P spoke': 60, 'Hp-P edge': 60, 'Hh-Hp spoke': 120, 'Hh-Hh edge': 30}
+ok   contact classes up to Ih: [('Hh-Hh edge', 30), ('Hh-Hp spoke', 120), ('Hp-P edge', 60), ('P-P spoke', 60)]
+ok   contact classes up to the rotations: [('Hh-Hh edge', 30), ('Hh-Hp spoke', 60), ('Hh-Hp spoke', 60), ('Hp-P edge', 60), ('P-P spoke', 60)] (the H-H spoke contacts split into two mirror-image classes)
+ok   #126 tiling control, kind P: 4000/4000 random points in exactly one tile; negative control (cut 2/5): 374 points in no tile
+ok   #126 tiling control, kind H: 4000/4000 random points in exactly one tile; negative control (cut 2/5): 311 points in no tile
+FINAL ok
