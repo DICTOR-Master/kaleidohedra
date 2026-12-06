@@ -1,0 +1,49 @@
+5-I | b1 = 0 | dim 2 ; dim 2 
+5-I | c2 = 0 | dim 2 ; dim 2 
+5-I | d3 = 0 | dim 2 ; dim 2 
+5-II-1 | p = 0 | dim 2 ; dim 2 
+5-II-1 | q = 0 | dim 2 ; dim 2 
+5-II-1 | s = 0 | dim 3 pentahedron (triangular prism); dim 3 pentahedron (triangular prism)
+5-II-1 | h0 = s p | dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4]); dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4])
+5-II-0 | p = 0 | dim 1 ; dim 1 
+5-II-0 | q = 0 | dim 2 ; dim 2 
+5-II-0 | s = 0 | dim 2 ; dim 2 
+5-III | r = s | dim 1 ; dim 1 
+5-III | r = -2s | dim 2 ; dim 2 
+5-IV | r = s | dim 1 ; dim 1 
+5-IV | r = -2s | dim 2 ; dim 2 
+5-VI-1 | k = 0 | dim 3 pentahedron (6 corners, faces [3, 3, 4, 4, 4]); dim 3 pentahedron (6 corners, faces [3, 3, 4, 4, 4])
+5-VI-1 | k = 1 | dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4]); dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4])
+5-VIII-1 | h = 0 | dim 1 ; dim 1 
+5-VIII-1 | c = 0 | dim 3 pentahedron (triangular prism); dim 3 pentahedron (triangular prism)
+5-VIII-1 | W = 3hc | dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4]); dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4])
+5-VIII-0 | h = 0 | dim 0 ; dim 0 
+5-VIII-0 | c = 0 | dim 2 ; dim 2 
+5-IX | a = 0 | dim 3 tetrahedron; dim 3 tetrahedron
+5-IX | a = 2 | dim 3 tetrahedron; dim 3 tetrahedron
+5-X | t = 0 | dim 3 tetrahedron; dim 3 tetrahedron
+5-X | t = 1 | dim 3 tetrahedron; dim 3 tetrahedron
+5-XI | a = 0 | dim 2 ; dim 2 
+5-XI | l = 0 | dim 3 tetrahedron; dim 3 tetrahedron
+5-XI | l = 1 | dim 3 tetrahedron; dim 3 tetrahedron
+5-XII | a = 0 | dim 3 pentahedron (triangular prism); dim 3 pentahedron (triangular prism)
+5-XII | h = 0 | dim 3 tetrahedron; dim 3 tetrahedron
+5-XIII-1 | a = 0 | dim 3 pentahedron (6 corners, faces [3, 3, 4, 4, 4]); dim 3 pentahedron (6 corners, faces [3, 3, 4, 4, 4])
+5-XIII-1 | h = 0 (so k = 0) | dim 3 tetrahedron; dim 3 tetrahedron
+5-XIII-1 | k = 0 | dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4]); dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4])
+5-XIII-1 | k = h | dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4]); dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4])
+5-XIII-0 | a = 0 | dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4]); dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4])
+5-XIII-0 | h = 0 | dim 3 tetrahedron; dim 3 tetrahedron
+5-XIV-1 | p = 0 | dim 3 pentahedron (6 corners, faces [3, 3, 4, 4, 4]); dim 3 pentahedron (6 corners, faces [3, 3, 4, 4, 4])
+5-XIV-1 | q = 0 | dim 3 pentahedron (6 corners, faces [3, 3, 4, 4, 4]); dim 3 pentahedron (6 corners, faces [3, 3, 4, 4, 4])
+5-XIV-1 | f = 0 | dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4]); dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4])
+5-XIV-0 | p = 0 | dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4]); dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4])
+5-XIV-0 | q = 0 | dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4]); dim 3 pentahedron (5 corners, faces [3, 3, 3, 3, 4])
+5-II-1 h0=sp == 5-II-0: True
+5-VI-1 k=1 == 5-VI-0: True
+5-VIII-1 W=3hc == 5-VIII-0: True
+5-XIII-1 k=0 == 5-XIII-0: True
+5-XIV-1 f=0 == 5-XIV-0: True
+5-XIII-1 k=h congruent to 5-XIII-0 (a,h)= 2/3 5/3 : False
+5-XIII-1 k=h congruent to 5-XIII-0 (a,h)= 7/2 2/7 : False
+FINAL ok

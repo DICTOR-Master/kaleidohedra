@@ -102,15 +102,20 @@ theorem goldberg5III_one_zero : goldberg5III 1 0 = cubePyramid
 
 * Ranges. 5-II-0: `p, q` the half-diagonals of the rhombus (rhombus angle `2 arctan (q/p)`, any angle in (0°, 180°)),
   `s` the slope of the cut, all positive: every member of the family (the study's construction `c_5II(p, q, s, s p)`).
-  5-III: `r ≠ s`, `r + 2 s ≠ 0`, exactly the non-degenerate rhombohedra (determinant `(r - s)² (r + 2 s)`); every
-  rhombohedron is similar to one of these.
+  5-III: `r ≠ s`, `r + 2 s ≠ 0`, exactly the non-degenerate members (determinant `(r - s)² (r + 2 s)`). The edges
+  `(r, s, s)`, `(s, r, s)`, `(s, s, r)` have equal lengths and equal pairwise dot products `2 r s + s²`: these are the
+  rhombohedra with threefold symmetry about a body diagonal (trigonal), and every trigonal rhombohedron is similar to
+  one of them (the face-angle cosine `(2 r s + s²) / (r² + 2 s²)` takes every value in `(-1/2, 1)`).
 * Instances. The TRD trapezoid pyramid (corners `A (0,0,0)`, `B (1,-2,-1)`, `C (1,-2,1)`, `F (2,-1,-2)`, `G (2,-1,2)` in
   the TRD frame, put in Euclidean coordinates by `e₁ = (1/3, 0, 0)`, `e₂ = (1/6, √3/6, 0)`, `e₃ = (0, 0, √6/12)`, which
   have the frame's Gram matrix) is the image of the 5-II-0 member `p = √3/6, q = 1/2, s = √2/2` (rhombus angle 120°)
   under the rotation by 150° about `z` and a translation, with the vertex map `A→F, B→B, C→A, D→G, E→C` of finding 13.
   The cube's centre pyramid is `goldberg5III 1 0`.
 * General tools (`Transfer.lean`): `tiles_map`, `Cert.tiles_conj`, `Cert.tiles_conj_lattice` (any checked certificate
-  carried by any invertible linear map commuting with its motions), `tilesSpace_image`, the maps `diagL`/`circL` with
+  carried by any invertible linear map commuting with the linear parts of its motions; the conjugated motions keep
+  those orthogonal parts and their translations, lattice shifts included, are carried through the map; full affine
+  motions need not commute: for 5-II-0 at `p = q = 1`, `s = 2` the half-turn's translation `(0, 0, 2)` becomes
+  `(0, 0, 4)`), `tilesSpace_image`, the maps `diagL`/`circL` with
   Boolean commutation checks `Mot.diagOK`/`Mot.circOK`.
 * Certificates (`decide +kernel`): `iiCert_check` (5-II-0 at `p = q = s = 1`: corners `(-1,0,-1)`, `(0,1,0)`,
   `(1,0,1)`, `(-1,0,3)`, `(0,1,2)`; four motions; periods `(1,-1,0)`, `(1,1,0)`, `(0,0,4)`; 13 normals; 2 tetrahedra
@@ -379,8 +384,10 @@ The pieces (corners as in `scripts/pentahedra.py`, Euclidean coordinates; `c = c
   `f(D') = 3a(1-l)/2`). The clipping lemma gives tetrahedron ∩ {f ≤ c} ⊆ piece; the half-turn about X-X (height
   `3a/2`) maps the tetrahedron to itself and reverses `f - c` (`g5XI_fillsSpace`).
 
-The statements use Goldberg's open ranges (the study's positive parameters); the internal lemmas cover the closed
-ranges given above (the endpoints are other entries or tetrahedra).
+The statements use Goldberg's open ranges (the study's positive parameters); nothing is stated at the ends. What the
+convex hull is at each closed end is computed exactly in `scripts/closed_ends.py` (output `data/closed-ends.txt`)
+and tabulated in the section of 6 Dec below: some ends lose dimension, some are other entries, some tetrahedra, and
+some are pentahedra not identified with another entry.
 
 **Negative controls** (`GoldbergRevisited/PentaControls.lean`). Certificate: `prismPerturbed` (corner `e₃` moved to
 `(0,0,11/10)`): `prismPerturbed_sep_fails`, `prismPerturbed_check_fails`. Split lemma, disjointness hypothesis:
@@ -465,3 +472,54 @@ rejected in 1 min 0 s with `Challenge and solution theorem statement do not matc
 `FamilyStatement.lean` and `PentaStatement.lean` removed, the two imports, the stricter `compare_statements.py`,
 MANIFEST records; no remote, committed only). Lean project on the compute host updated in place (private). No
 Palomar submission.
+
+## Documentation and metadata: closed ends, trigonal rhombohedra, linear parts, Goldberg as source (6 Dec 2026)
+
+**Purpose.** Palomar's automated review of the entry passed the mechanical verification and asked for four
+documentation and metadata fixes, with no change to any statement or definition. Pass condition: every claim in
+the entry files exactly what the Lean proves; the statements and the definitions block unchanged
+(`compare_statements.py` FINAL ok); the full preflight on a fresh clone FINAL ok. Met.
+
+1. **Closed ends.** The theorems are stated on Goldberg's open ranges and nothing is stated at the ends. Exact
+   computation (`scripts/closed_ends.py`, sympy, each end at two parameter points; output `data/closed-ends.txt`,
+   `FINAL ok`) of the convex hull of the corners at each single closed end (other parameters inside their ranges):
+
+   | Hull at the end | Ends |
+   |---|---|
+   | lower-dimensional (empty interior, not a convex body) | 5-I `b₁ = 0`, `c₂ = 0`, `d₃ = 0` (dim 2); 5-II-1 `p = 0`, `q = 0` (2); 5-II-0 `p = 0` (1), `q = 0`, `s = 0` (2); 5-III and 5-IV `r = s` (1), `r + 2s = 0` (2); 5-VIII-1 `h = 0` (1); 5-VIII-0 `h = 0` (0), `c = 0` (2); 5-XI `a = 0` (2) |
+   | another entry (same corners) | 5-II-1 `h₀ = sp` = 5-II-0; 5-VI-1 `k = 1` = 5-VI-0; 5-VIII-1 `W = 3hc` = 5-VIII-0; 5-XIII-1 `k = 0` = 5-XIII-0; 5-XIV-1 `f = 0` = 5-XIV-0 |
+   | triangular prism (5-I) | 5-II-1 `s = 0`; 5-VIII-1 `c = 0`; 5-XII `a = 0` |
+   | tetrahedron | 5-IX `a = 0`, `a = 2`; 5-X `t = 0`, `t = 1`; 5-XI `l = 0`, `l = 1`; 5-XII `h = 0`; 5-XIII-1 `h = 0` (then `k = 0`); 5-XIII-0 `h = 0` |
+   | 3-dimensional pentahedron, not identified with another entry | 5-VI-1 `k = 0` (truncated prism: 5-V halved by its mirror plane `x = 0`); 5-XIII-1 `a = 0` (truncated prism), `k = h` (pyramid; not congruent to 5-XIII-0 at the same `a, h`, corner matching); 5-XIII-0 `a = 0`; 5-XIV-1 `p = 0`, `q = 0` (truncated prisms); 5-XIV-0 `p = 0`, `q = 0` (pyramids) |
+
+   So the sentence "the lemmas also hold at the closed ends, which are other entries or tetrahedra" was wrong on
+   both counts (some ends are flat; some are pentahedra that are not other entries) and is replaced by this table in
+   `formalization.yaml` (fidelity) and a pointer in the README.
+2. **Sources.** Goldberg 1972 and 1974 are `formalizes` (schema v0.4), `author_endorsement: n/a`: their Table II
+   constructions supply the pieces and the proof routes, and Theorem 1 of #129 is his claim stated for every member
+   and proved; Corollary 3 (TRD pyramid) is #129's own. #129 stays `formalizes`; the entry is source-based.
+3. **5-III and 5-IV are trigonal.** The edges `(r,s,s)`, `(s,r,s)`, `(s,s,r)` have equal lengths and equal pairwise dot
+   products `2rs + s²`: threefold symmetry about the body diagonal. Docs and docstrings (Challenge, Solution,
+   Statement module header) say so and describe the tilings (six face pyramids from the centre; three pyramids from a
+   3-fold vertex placed by the rotations about the diagonal; lattice of the edges). Definitions block unchanged.
+4. **Linear parts.** The transfer map commutes with the linear parts of the motions, not with the motions:
+   5-II-0 at `p = q = 1`, `s = 2`, the half-turn's translation `(0, 0, 2)` becomes `(0, 0, 4)` under `diag(1, 1, 2)`.
+   README, formalization.yaml, the Solution proof note, `Transfer.lean` title and the `FamilyII/III/IV` docstrings
+   say: conjugation keeps the orthogonal linear parts and carries the translation vectors, lattice shifts included,
+   through the map.
+
+CI: the build and comparator jobs got the same swap (16 GB) and memory-overcommit step as the docs job (the l20 entry's
+fix), after "hosted runner lost communication" on the 13 GB certificate modules.
+
+**Commit and preflight.** Entry repository as one fresh commit `b26dbaf1264a202f2b1e7da74c2963669d2d97a6` (no other
+history), force-pushed to `github.com/DICTOR-Master/goldberg-revisited-lean` main on DICTO's word. Preflight
+(job `palomar-goldberg-preflight2`, fresh clone of the commit): source rules ok; clean build 2 min 46 s, peak
+12.8 GB; 0 `sorry`/`native_decide` in proofs; 28 compared theorems, 28 Challenge sorries, Challenge 348 lines; 28
+theorems with `propext`, `Classical.choice`, `Quot.sound` only; one definitions block FINAL ok; comparator 7 min 34 s
+(0.84 GB): con-ron (44,876 declarations), nanoda and Lean's kernel accept, "Your solution is okay!"; metadata parses;
+git clean; negative copy (5-IX `a < 2` → `a < 3`) rejected (`theorem statement do not match:
+'GoldbergRevisited.goldberg5IX_fillsSpace'`); FINAL ok. Library mirror: the same docstring files copied into
+`lib/GoldbergRevisited/` and `entries/goldberg-revisited/` (statement check FINAL ok; not committed).
+
+**#129 v2.** The paper's Table 2 (row 5-III and the caption on closed ranges) and Contributions (5) carry the same
+overstatements; corrections listed for the next version (not republished).
