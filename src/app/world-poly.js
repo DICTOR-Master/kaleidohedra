@@ -61,7 +61,26 @@ const cagePieceIds = (cage) => FULLERENE_CAGES[cage].pieceKeys.map((k) => fullHe
 // the cage whose pieces make up the whole build (or none)
 const fullCageOf = (nodes) => (nodes.length ? FULLERENE_CAGE_KEYS.find((c) => nodes.every((n) => cagePieceIds(c).includes(n.shape))) : undefined);
 // a placement of `sb` on face fa of `sa` is a true contact (same colour, marks lined up), for each family's pieces
-const trueContact = (sa, pa, qa, fa, sb, pb, qb) => (sa.fullHepta ? cageMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.catHepta ? phMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.archHepta ? tiMarksAlign(sa, pa, qa, fa, sb, pb, qb) : pentaDieMarksAlign(sa, pa, qa, fa, sb, pb, qb));
+// the hexagon to hexagon flip is a true contact too (DICTO 2026-12-06: the true flip first, the turned look-alike dropped)
+import { isHexFlip } from '../krp-core/src/polyhedra/hepta-flip-contact.js';
+// Verified placements (DICTO 2026-12-06): in these families Best fits and face attach offer only placements from the verified build (body,
+// flips, shell 1), as relative poses between neighbouring pieces of the family's programmed builds (krp-core truePlacements.js).
+import { verifiedPoseTable, isVerifiedPlacement } from '../krp-core/src/assembly/truePlacements.js';
+const VERIFIED_GROUPS = ['pentaDie', 'archTI', 'catPH', ...FULL_HEPTA_KIT_GROUPS];
+const verifiedTables = new Map();
+const verifiedTableOf = (shape) => {
+  if (!verifiedTables.size) for (const g of VERIFIED_GROUPS) {
+    const seen = new Set(), entries = [];
+    for (const k of Object.values(KITS13)) if (k.group === g) for (const e of k.entries) { const key = `${e.shape}|${e.position.join(',')}|${e.quaternion.join(',')}`; if (!seen.has(key)) { seen.add(key); entries.push(e); } }
+    const table = { entries, poses: null };
+    for (const e of entries) verifiedTables.set(e.shape, table);
+  }
+  const tb = verifiedTables.get(shape);
+  if (tb && !tb.poses) tb.poses = verifiedPoseTable(tb.entries, POLYHEDRA);
+  return tb?.poses ?? null;
+};
+const isVerified = (sa, pa, qa, sb, pb, qb) => { const tb = verifiedTableOf(sa); return !!tb && isVerifiedPlacement(tb, sa, pa, qa, sb, pb, qb); };
+const trueContact = (sa, pa, qa, fa, sb, pb, qb) => isHexFlip(sa, pa, qa, fa, sb, pb, qb) || (sa.fullHepta ? cageMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.catHepta ? phMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.archHepta ? tiMarksAlign(sa, pa, qa, fa, sb, pb, qb) : pentaDieMarksAlign(sa, pa, qa, fa, sb, pb, qb));
 const hasTrueContacts = (s) => !!(s?.pentaHepta?.contact || s?.archHepta?.contact || s?.catHepta?.contact || s?.fullHepta?.contact);
 // the hint naming what the colours and marks mean, per family
 const contactHint = (s) => (s?.fullHepta ? `fullHepta.hint.${s.fullHepta.cage}` : s?.catHepta ? 'catHepta.hint' : s?.archHepta ? 'archHepta.hint' : 'pentaHepta.hint');
@@ -447,7 +466,9 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   const BEST_COLOURS = [0xffc857, 0x4dd0e1, 0xc792ea, 0xf08fc0, 0x9fb4c8, 0xffa07a, 0xe8e8e8]; // DICTO Heptahedra: six rule moves + the mirror (light grey)
   let bestState = { key: '', slots: [], glow: new Map(), busy: false };
   // Penta-die heptahedra (DICTO 2026-12-05): a placement of `shape` on face fi of node n is a true die contact (same colour, marks lined up)
-  const pentaDieTrueFit = (n, fi, shape, position, quaternion) => trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, POLYHEDRA[shape], position, quaternion);
+  // rank 0: a true contact (colours and marks, or the flip); rank 1: another placement of the verified build (a shell copy); else not offered
+  const pentaDieTrueFit = (n, fi, shape, position, quaternion) => (trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, POLYHEDRA[shape], position, quaternion) ? 0
+    : isVerified(n.shape, n.transform.position, n.transform.quaternion, shape, position, quaternion) ? 1 : false);
   function bestHints() {
     const key = JSON.stringify([chosen, nodes.map((n) => [n.shape, n.transform])]);
     if (bestState.key !== key && !bestState.busy) {
@@ -457,7 +478,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
         let slots = [];
         // a build of Penta-die pieces only: only those pieces, the true die contacts first (DICTO 2026-12-05)
         // (and so for the truncated icosahedron's pieces and the pentagonal hexecontahedron's, DICTO 2026-12-06)
-        const pd = isPentaDieBuild(nodes) ? { shapes: PENTA_DIE_PIECE_IDS, prefer: pentaDieTrueFit } : isArchTiBuild(nodes) ? { shapes: ARCH_TI_PIECE_IDS, prefer: pentaDieTrueFit } : isCatPhBuild(nodes) ? { shapes: CAT_PH_PIECE_IDS, prefer: pentaDieTrueFit } : fullCageOf(nodes) ? { shapes: cagePieceIds(fullCageOf(nodes)), prefer: pentaDieTrueFit } : {};
+        const pd = isPentaDieBuild(nodes) ? { shapes: PENTA_DIE_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isArchTiBuild(nodes) ? { shapes: ARCH_TI_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isCatPhBuild(nodes) ? { shapes: CAT_PH_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : fullCageOf(nodes) ? { shapes: cagePieceIds(fullCageOf(nodes)), prefer: pentaDieTrueFit, only: true } : {};
         try { slots = isHeptaBuild(nodes) ? heptaRuleSlots(nodes, POLYHEDRA, { count: 6 }) : bestFits(nodes, POLYHEDRA, { near: last?.transform.position, chosen, preferred: queue(), count: 3, maxFaces: 8, ...pd }); } catch (err) { console.warn('best fits', err); }
         bestState = { key, slots: slots.map((sl, i) => ({ ...sl, colour: BEST_COLOURS[i] })), glow: glowFor(slots), busy: false };
         if (active && view.bestFits) { rebuild(); renderPanel(); }
@@ -980,8 +1001,10 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     }
     // Penta-die pieces: the true die contact (same colour, marks lined up) first, then the rest (DICTO 2026-12-05)
     if ((POLYHEDRA[n.shape].pentaHepta?.contact && spec.pentaHepta?.contact) || (POLYHEDRA[n.shape].archHepta?.contact && spec.archHepta?.contact) || (POLYHEDRA[n.shape].catHepta?.contact && spec.catHepta?.contact) || (POLYHEDRA[n.shape].fullHepta?.contact && spec.fullHepta?.contact)) {
-      const tf = (r) => trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, spec, r.option.position.toArray(), r.option.quaternion.toArray());
-      ranked = [...ranked.filter(tf), ...ranked.filter((r) => !tf(r))];
+      const tf = (r) => trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, spec, r.option.position.toArray(), r.option.quaternion.toArray())
+        || isVerified(n.shape, n.transform.position, n.transform.quaternion, spec.id, r.option.position.toArray(), r.option.quaternion.toArray());
+      // on a face with a true contact, only the true contacts (the look-alikes dropped; DICTO 2026-12-06)
+      ranked = ranked.some(tf) ? ranked.filter(tf) : ranked;
     }
     const best = ranked[0].option;
     remember(id);
