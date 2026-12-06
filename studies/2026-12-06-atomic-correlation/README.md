@@ -261,3 +261,9 @@ Atoms at the 60 heptahedra (hexagon-face centre or vertex average: same values).
 equal bonds (ratio 1) at a / inradius = 1.381966 (= 3 - phi to the printed digits; not proved); real C60 (1.45 / 1.39 = 1.0432) at
 a / inradius = 1.324781. One kind of heptahedron, 60 pieces, one per carbon position, and it fills space at every a.
 Double precision, root by bisection.
+
+UPDATE (6 Dec, study 2026-12-06-c60-proportioned-heptahedra): now EXACT, with proof. Atoms at hexagon centres = centroids of the outer
+triangles; the 6-5 bond is (v_i - v_{i+2})/3, independent of the apex; the 6-6 bond is t (c_f - c_g)/3. Hence ratio 6-5/6-6 =
+(3 - phi)/t, t = apex / inradius (the "1.3818" and "not proved" above are superseded: flat t = 1 gives exactly 3 - phi = 1.381966...).
+Equal bonds exactly at t = 3 - phi, where the pentakis dodecahedron IS the rhombic triacontahedron (adjacent triangles coplanar);
+real C60 at t = (3 - phi) 139/145 = 139/58 - (139/290) sqrt 5.
