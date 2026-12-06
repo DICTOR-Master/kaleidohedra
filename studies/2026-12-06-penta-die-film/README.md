@@ -23,6 +23,48 @@ through shell 3 and all 7200 flips; every flip tested against every nearby piece
 (10,966,500 pairs): **0 overlapping pairs** (worst depth 0). Control: the regular dodecahedron's 60 to shell 3 with flips, 0 pairs.
 (Earlier: copies through shell 3 clean, pdshell3; body flips clean, pdflips.) So the film shows each shell with its flips.
 
+## Version 4 (6 Dec): one deeper look, the closed skin held, and a seamless loop
+DICTO on v3 (with music): "good, but needs to loop, and still not showing mostly capped at end, and colours need a bit more depth, not
+so bright"; "really an overall thing, not done one by one"; and on the loop: "it's alright to mix different ways, and then run the film
+backwards to loop".
+
+**One look for the whole film** (the same settings in every frame, no passage styled on its own): the app's true-contact colours as
+they are, lit as in the app (ambient 0.5 + camera-borne 1.2, Lambert), opacity 0.4, lift 1.1 (v3: 1.6), a small edge-on rim 0.35, the
+app's dark edges 0x0b1220 at opacity 0.7, the additive light pass weaker again (0.25 / built^0.7, capped at 0.01), bloom very subtle
+(strength 0.15, threshold 0.9), no tone mapping; per-frame depth sort kept. Judged as one contact sheet of nine stills (frame 0, lone
+piece, body, flips, shell 2, shell 3, cap, hold, last frame).
+
+**The closed skin reads** by the camera alone: after the cap's last piece (108 s) the camera comes in to 0.85 of the framing distance
+and slows (the orbit 0.04 rad/s instead of 0.09), so the end is a close look at the hexagon skin of the shell-4 copies with only the
+short tips of the shell-3 flips at the rim.
+
+**Loop: a palindrome.** The forward film is 120 s (3600 frames rendered); the delivered film is those frames followed by the same frames
+in reverse (240 s, 7200 frames; frame N-1 and frame 0 each shown twice, so both turning points are held). For the reversal not to jerk,
+everything comes to rest at both ends: the orbit speed eases to zero over the first and last 4 s, the camera's rise is a cosine with
+zero speed at both ends, the zoom is smoothed with mirror reflection at the ends (zero speed there), and the stars' drift and the five-
+pointed stars' turning follow 1 - cos(pi t / T) (at rest at both ends; twinkle is symmetric in time anyway). No fades (v3 faded in and
+out). Frame 0 is the star field alone; the first piece flies in at 2 s.
+
+**Passages (v4; forward timings identical to v2/v3 up to the cap):**
+
+| time (s) | passage |
+|---|---|
+| 0-108 | as v2/v3: lone piece 2-5, ring, body 9.2-26, pause, flips 31-37, shells 1-3 with flips, reversal 85-96, cap 97.5-108 |
+| 108-120 | the camera comes in close and slows on the closed skin; at rest at 120 |
+| 120-240 | the same film run backwards (frames in reverse), ending at rest on the star field = frame 0 |
+
+**Timeline for the score:** `scripts/export_timeline.mjs` (taken from the music study's export_schedule.mjs, which runs the film's own
+code, and extended for the loop) writes `data/events_v4.json`: the forward events exactly as before (first R 5.00 s, ring 6.20-8.30,
+body 10.09-26.00, flips 31.00-37.00, shells 39.30-50.95, 59.70-69.95, 75.10-84.45, reversal lifts 85.39-90.00, re-landings by 95.61,
+cap 98.10-108.00; story(film time) reproduces every landing to 1.4e-14 s), and each mirrored into the backward half at
+t' = (2N - 1)/30 - t with type + 10 (60,760 events). The forward timings match v2/v3, so the existing score fits 0-120 s. For
+120-240 s either the score reversed in time or a score generated from the mirrored events works; which one the music uses is the
+music study's choice.
+
+**Encodes:** as v3 (scripts/encode.sh, two-pass, H.264 Main 4.1 at 3.5 Mb/s, VP9 at 3 Mb/s), now 240 s: `penta-die-shells-film-v4.mp4`
+104.8 MB, `penta-die-shells-film-v4.webm` 89.8 MB. Job pdfilm4 FINAL ok: both 7200 frames at 1920x1080, full decode with no errors
+(mp4: h264 Main, level 4.1, 3.49 Mb/s). The contact sheet (12 frames, every 20 s) is symmetric about the middle, as a palindrome must be.
+
 ## Version 3 (6 Dec): the app's colours, a little brighter; plays in Firefox
 DICTO on v2: "video too bright. I liked the colours as I sent them; I thought a little bright okay, but it has washed the colours out";
 and "video stopped playing at the end, said file was corrupt" (Firefox on Ubuntu; v2's mp4 decodes cleanly end to end with ffmpeg, but

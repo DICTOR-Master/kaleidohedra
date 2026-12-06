@@ -14,7 +14,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
 const Q = new URLSearchParams(location.search);
 const W = +(Q.get('w') ?? 1920), H = +(Q.get('h') ?? 1080), SHELL_FLIPS = Q.get('shellflips') === '1';
-export const FPS = 30, T_END = 124;
+export const FPS = 30, T_END = 120;   // the forward film; the delivered loop is it followed by its frames in reverse (240 s)
 
 // ---------- timeline (seconds) ----------
 // Story time s(t): the pieces depend on s only; s = t except the reversal (85-96 s real): back 7 s of story, hold, forward again.
@@ -27,13 +27,19 @@ function story(t) {
   if (t < d) return low + (t - c) * REV.speed;
   return t - (d - a);
 }
+// v4 loop (DICTO: "needs to loop"; "it's alright to mix different ways, and then run the film backwards to loop"): the delivered film is
+// this forward film (0-120 s) followed by the same frames in reverse (a palindrome, 240 s). Both turning points are held moments: the
+// start is stars only until the first piece flies in at 2 s, the end a close, slow look at the closed skin; the camera's turning,
+// rise and zoom and the stars' drift all come to rest at both ends (zero speed), so the reversal of motion does not jerk.
+const ease = (t) => smooth(0, 4, t) * (1 - smooth(T_END - 4, T_END, t));   // 0 at both ends
 // passages (story seconds): the windows in which pieces arrive
 const P = {
   first: [2.0, 5.0], ring: [6.2, 8.3], body: [9.2, 26.0], flips: [31.0, 37.0],
   shells: [[38.5, 51.0], [59.0, 70.0], [74.5, 84.5]],
   cap: [86.5, 97.0], // story seconds = real 97.5-108: the shell-4 copies close the skin
 };
-const TURNS = [[26.5, 31], [51.5, 59], [70.5, 74.5], [108, T_END]]; // faster orbit (real seconds)
+const TURNS = [[26.5, 31], [51.5, 59], [70.5, 74.5]]; // faster orbit (real seconds)
+const HOLD = [108, T_END + 2];   // a closer, slower look at the closed skin, to the end
 
 // ---------- helpers ----------
 function rng(seed) { return () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
@@ -68,7 +74,7 @@ const VERT = `uniform sampler2D kindTex; attribute float vid; attribute float ed
     vec4 wp = modelMatrix * instanceMatrix * vec4(p, 1.0); vW = wp.xyz;
     gl_Position = projectionMatrix * viewMatrix * wp;
   }`;
-const GLOW = { alpha: { value: 0.4 }, emis: { value: 1.6 }, rim: { value: 0.35 }, edge: { value: 0 }, edgeA: { value: 0.7 }, sat: { value: 1.0 }, tint: { value: 0 }, edgeK: { value: 1 }, light: { value: new THREE.Vector3(0, 1, 0) } };
+const GLOW = { alpha: { value: 0.4 }, emis: { value: 1.1 }, rim: { value: 0.35 }, edge: { value: 0 }, edgeA: { value: 0.7 }, sat: { value: 1.0 }, tint: { value: 0 }, edgeK: { value: 1 }, light: { value: new THREE.Vector3(0, 1, 0) } };
 function material() {
   return new THREE.ShaderMaterial({
     uniforms: { uAlpha: GLOW.alpha, uEmis: GLOW.emis, uRim: GLOW.rim, uEdge: GLOW.edge, uEdgeA: GLOW.edgeA, uSat: GLOW.sat, uTint: GLOW.tint, uEdgeK: GLOW.edgeK, uLight: GLOW.light, kindTex: KIND_TEX },
@@ -147,15 +153,15 @@ const starScene = { userData: {} };
   g.setAttribute('phase', new THREE.Float32BufferAttribute(ph, 3));
   g.setAttribute('kind', new THREE.Float32BufferAttribute(kind, 1));
   const m = new THREE.ShaderMaterial({
-    uniforms: { time: { value: 0 }, aspect: { value: W / H } }, transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending,
-    vertexShader: `attribute vec3 color; attribute float size; attribute vec3 phase; attribute float kind; uniform float time; uniform float aspect;
+    uniforms: { time: { value: 0 }, aspect: { value: W / H }, period: { value: T_END } }, transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending,
+    vertexShader: `attribute vec3 color; attribute float size; attribute vec3 phase; attribute float kind; uniform float time; uniform float aspect; uniform float period;
       varying vec3 vC; varying float vK; varying float vRot; varying float vA;
       void main() {
-        vec2 p = position.xy + vec2(0.0045, 0.0012) * time;               // very slow drift
+        vec2 p = position.xy + vec2(0.0045, 0.0012) * period * 0.5 * (1.0 - cos(3.1415927 * time / period)) / 3.1415927;   // very slow drift, at rest at both ends
         p = mod(p + 1.0, 2.0) - 1.0;
         gl_Position = vec4(p, 0.0, 1.0);
         gl_PointSize = size;
-        vC = color; vK = kind; vRot = phase.z + 0.03 * time;
+        vC = color; vK = kind; vRot = phase.z + 0.6 * (1.0 - cos(3.1415927 * time / period));
         vA = 0.55 + 0.45 * sin(phase.x + phase.y * time);                  // twinkle
       }`,
     fragmentShader: `varying vec3 vC; varying float vK; varying float vRot; varying float vA;
@@ -243,16 +249,20 @@ group.updateMatrixWorld();
 // ---------- camera ----------
 const tanHalf = Math.tan(THREE.MathUtils.degToRad(17.5));
 const fit = (r) => r / (0.9 * tanHalf);
+const f3 = fit(shellRadius[2]);
 const DIST = [[0, 3.0], [5, 3.4], [9, 5.2], [12, fit(rBody)], [26, fit(rBody)], [30.5, fit(rFlip)],
-  [37, fit(rFlip)], [42, fit(shellRadius[0])], [59, fit(shellRadius[0]) * 1.02], [63, fit(shellRadius[1])], [74.5, fit(shellRadius[1])], [78, fit(shellRadius[2])], [96, fit(shellRadius[2]) * 1.06], [108, fit(shellRadius[2]) * 1.06], [T_END, fit(shellRadius[2]) * 1.14]];
-const distLin = (t) => { for (let i = 1; i < DIST.length; i++) if (t <= DIST[i][0]) return lerp(DIST[i - 1][1], DIST[i][1], (t - DIST[i - 1][0]) / (DIST[i][0] - DIST[i - 1][0])); return DIST.at(-1)[1]; };
-const dist = (t) => { let s = 0; for (let k = -20; k <= 20; k++) s += distLin(Math.max(0, t + k * 0.12)); return s / 41; };
-const omega = (t) => 0.09 + 0.17 * Math.max(...TURNS.map(([a, b]) => smooth(a - 1.5, a + 1.5, t) * (1 - smooth(b - 1.5, b + 1.5, t))));
+  [37, fit(rFlip)], [42, fit(shellRadius[0])], [59, fit(shellRadius[0]) * 1.02], [63, fit(shellRadius[1])], [74.5, fit(shellRadius[1])], [78, f3], [96, f3 * 1.06],
+  [107, f3 * 1.06], [112, f3 * 0.85], [T_END, f3 * 0.84]];
+const mirror = (t) => (t < 0 ? -t : t > T_END ? 2 * T_END - t : t);   // the smoothing reflects at both ends: zoom at rest there
+const distLin = (t0) => { const t = mirror(t0); for (let i = 1; i < DIST.length; i++) if (t <= DIST[i][0]) return lerp(DIST[i - 1][1], DIST[i][1], (t - DIST[i - 1][0]) / (DIST[i][0] - DIST[i - 1][0])); return DIST.at(-1)[1]; };
+const dist = (t) => { let s = 0; for (let k = -20; k <= 20; k++) s += distLin(t + k * 0.12); return s / 41; };
+const omega = (t) => ease(t) * (0.09 + 0.17 * Math.max(...TURNS.map(([a, b]) => smooth(a - 1.5, a + 1.5, t) * (1 - smooth(b - 1.5, b + 1.5, t))))
+  - 0.05 * smooth(HOLD[0] - 1.5, HOLD[0] + 1.5, t) * (1 - smooth(HOLD[1] - 1.5, HOLD[1] + 1.5, t)));
 const NF = Math.round(T_END * FPS), theta = new Float64Array(NF + 1);
 for (let f = 1; f <= NF; f++) theta[f] = theta[f - 1] + omega((f - 0.5) / FPS) / FPS;
 const firstWorld = v3(body[0].p).applyQuaternion(group.quaternion);
 function placeCamera(f) {
-  const t = f / FPS, th = theta[Math.min(f, NF)], el = 0.28 + 0.12 * Math.sin((2 * Math.PI * t) / 75), d = dist(t);
+  const t = f / FPS, th = theta[Math.min(f, NF)], el = 0.3 - 0.1 * Math.cos((4 * Math.PI * t) / T_END), d = dist(t);
   const target = firstWorld.clone().multiplyScalar(1 - smooth(4, 16, t));
   camera.position.set(target.x + d * Math.cos(el) * Math.sin(th), target.y + d * Math.sin(el), target.z + d * Math.cos(el) * Math.cos(th));
   camera.lookAt(target);
@@ -286,14 +296,14 @@ const composer = new EffectComposer(renderer);
 composer.setPixelRatio(1); composer.setSize(W, H);
 composer.addPass(new RenderPass(scene, camera));
 for (const k of ['alpha', 'emis', 'rim', 'edge', 'edgeA', 'sat', 'tint']) if (Q.get(k)) GLOW[k].value = +Q.get(k); // pilot overrides
-const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), +(Q.get('bloom') ?? 0.25), +(Q.get('radius') ?? 0.4), +(Q.get('thr') ?? 0.85)); if (Q.get('bloom') !== '0') composer.addPass(bloom);
+const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), +(Q.get('bloom') ?? 0.15), +(Q.get('radius') ?? 0.4), +(Q.get('thr') ?? 0.9)); if (Q.get('bloom') !== '0') composer.addPass(bloom);
 composer.addPass(new OutputPass());
 window.FILM = { frames: NF, pieces: items.length, shellFlips: SHELL_FLIPS, radii: { rBody, rFlip, shells: shellRadius } };
 window.renderFrame = (f) => {
   const t = f / FPS;
   placeCamera(f); camera.updateMatrixWorld(); update(story(t));
   GLOW.light.value.set(0.25, 0.75, 0.6).normalize().applyQuaternion(camera.quaternion); // world frame (vW, n are world)
-  const nb = Math.max(1, built); LIGHT.edge.value = Math.min(0.015, +(Q.get('le') ?? 0.4) / Math.pow(nb, 0.7)); LIGHT.face.value = LIGHT.edge.value * +(Q.get('lf') ?? 0.08);
+  const nb = Math.max(1, built); LIGHT.edge.value = Math.min(0.01, +(Q.get('le') ?? 0.25) / Math.pow(nb, 0.7)); LIGHT.face.value = LIGHT.edge.value * +(Q.get('lf') ?? 0.08);
   // edge lines thin out as the pieces get small on screen (far camera), so the many edges do not wash the glass to white
   GLOW.edgeK.value = Math.min(1, Math.max(+(Q.get('ekmin') ?? 0.3), Math.pow(fit(rBody) / dist(t), +(Q.get('ekp') ?? 0.8))));
   starScene.userData.mat.uniforms.time.value = t;

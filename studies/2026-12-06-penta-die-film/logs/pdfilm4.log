@@ -1,0 +1,38 @@
+PROGRESS 0.0 frames (0 of 3600)
+PROGRESS 0.114 frames (409 of 3600)
+PROGRESS 0.225 frames (811 of 3600)
+PROGRESS 0.33 frames (1187 of 3600)
+PROGRESS 0.427 frames (1539 of 3600)
+PROGRESS 0.512 frames (1843 of 3600)
+PROGRESS 0.588 frames (2117 of 3600)
+PROGRESS 0.643 frames (2314 of 3600)
+PROGRESS 0.689 frames (2481 of 3600)
+PROGRESS 0.734 frames (2644 of 3600)
+PROGRESS 0.772 frames (2779 of 3600)
+PROGRESS 0.799 frames (2876 of 3600)
+PROGRESS 0.83 frames (2988 of 3600)
+PROGRESS 0.863 frames (3107 of 3600)
+PROGRESS 0.891 frames (3207 of 3600)
+PROGRESS 0.915 frames (3293 of 3600)
+PROGRESS 0.928 frames (3340 of 3600)
+PROGRESS 0.944 frames (3399 of 3600)
+PROGRESS 0.96 frames (3456 of 3600)
+PROGRESS 0.969 frames (3490 of 3600)
+PROGRESS 0.976 frames (3515 of 3600)
+PROGRESS 0.985 frames (3545 of 3600)
+PROGRESS 0.995 frames (3582 of 3600)
+PROGRESS 1.0 frames (3600 of 3600)
+      8 FILM {"frames":3600,"pieces":19800,"shellFlips":true,"radii":{"rBody":3.192697465474493,"rFlip":6.251915713892527,"shells":[8.383768698001946,10.526527668321384,12.674662583462858]}}
+frames rendered: 3600
+loop frames: 7200
+PROGRESS 0.5 encode: mp4 done
+PROGRESS 1.0 encode: webm done
+penta-die-shells-film-v4.mp4: ffprobe (width,height,frames) 1920,1080,7200; decode errors (full decode) 0
+penta-die-shells-film-v4.webm: ffprobe (width,height,frames) 1920,1080,7200; decode errors (full decode) 0
+penta-die-shells-film-v4.mp4: h264,Main,yuv420p,41,3491799
+penta-die-shells-film-v4.webm: vp9,Profile 0,yuv420p,-99,N/A
+-rw-rw-r-- 1 dicto dicto   1047317 Dec  6 09:41 <work>/penta-die-shells-film-v4-sheet.png
+-rw-rw-r-- 1 dicto dicto 104842302 Dec  6 09:18 <work>/penta-die-shells-film-v4.mp4
+-rw-rw-r-- 1 dicto dicto  89797652 Dec  6 09:41 <work>/penta-die-shells-film-v4.webm
+FINAL ok
+[exit 0]
