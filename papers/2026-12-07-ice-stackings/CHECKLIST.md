@@ -8,3 +8,4 @@
 - [x] Concordance entry (waiting list, 7 Dec)
 - [x] Contributions heading; [ ] Winston pass
 - [ ] DICTO read ok -> release (Zenodo + public Lean repo only on his word)
+- [x] FABLE REVIEW 8 Dec 2026: referee fixes 2, 4-7, 12-15, 23-25 applied 8 Dec (study README, 8 Dec note); [ ] re-review + DICTO read

@@ -1,0 +1,19 @@
+cells computed exactly: 64 (32 words x 2 atoms expected 64); every corner inside every bisector, Euler, degree >= 3: True
+certificate 4 R^2 < 169/24 for every cell: True; largest R^2 = 41/96 (R = 0.6535; 2R = 1.3070 < 2.6536)
+  class cc: 16 cells, 1 distinct corner set(s); 16 corners, faces 16 (12 triangles, 4 hexagons, 0 nine-gons, other []); volume 1/4 * sqrt2
+  class ch: 16 cells, 1 distinct corner set(s); 15 corners, faces 14 (10 triangles, 4 hexagons, 0 nine-gons, other []); volume 95/384 * sqrt2
+  class hc: 16 cells, 1 distinct corner set(s); 16 corners, faces 13 (9 triangles, 3 hexagons, 1 nine-gons, other []); volume 97/384 * sqrt2
+  class hh: 16 cells, 1 distinct corner set(s); 15 corners, faces 11 (7 triangles, 3 hexagons, 1 nine-gons, other []); volume 1/4 * sqrt2
+each class a single exact cell: True | four classes, pairwise different: True
+volumes sqrt2/4, sqrt2/4, 97 sqrt2/384, 95 sqrt2/384 (as exact_cells.py): True
+controls (pure ABC = triakis truncated tetrahedron, pure AB = 11 faces with a nine-gon): True
+negative control, window i-1..i+1 (left-out atoms from squared distance 25/24): certificate holds = False (must be False)
+  layer 4 (h): mid-plane covered by horizontal faces: 1
+  layer 5 (c): mid-plane covered by horizontal faces: 3/4
+  layer 6 (c): mid-plane covered by horizontal faces: 3/4
+  layer 7 (h): mid-plane covered by horizontal faces: 1
+  layer 8 (h): mid-plane covered by horizontal faces: 1
+  layer 9 (c): mid-plane covered by horizontal faces: 3/4
+  layer 10 (h): mid-plane covered by horizontal faces: 1
+coverage exactly 1 at every h layer and 3/4 at every c layer: True
+FINAL ok

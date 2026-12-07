@@ -223,3 +223,31 @@ SiC polytypes from Zhdanov symbols (scripts/sic_polytypes2.py, FINAL ok; control
 6H (33), 8H (44), 10H (55), 15R (32)3, 21R (34)3 [corrected], 27R (2223)3, 33R (3332)3: cc,ch,hc: 8 / 15; 9R (21)3 (a metal stacking,
 Sm-type) ch,hc,hh: 8 / 15. Observation: a Zhdanov symbol with every number >= 2 has no 'hh' pair, so the hexagonal-pair cell (DICTO's
 three-heptahedra solid) never occurs in the common SiC polytypes; it needs a 1 in the symbol (2H = (11), 9R = (21)3).
+
+## 8 Dec 2026: referee fixes (paper revised; DICTO approved the fixes)
+New exact machinery: scripts/exact_ice.py (rational coordinates (x, y/√3, z/√(2/3)): every atom and bisector rational, corners in Fractions;
+exact_cell with a distance certificate 4R² < d²).
+- **Theorem 1 exact by exhaustive enumeration** (scripts/exact_census.py, log data/exact_census.log, FINAL ok): window layers i-3..i+3, all
+  atoms within 13c/8 (every left-out atom at least that far); largest R² = 41/96, 2R = 1.307 < 2.654, so the window suffices (negative
+  control: window i-1..i+1 fails the certificate). Own layer A, bonded side B (half-turn symmetry); 32 words x 2 atoms = 64 cells, exact:
+  4 classes by the two letters, each ONE exact corner set (lower atoms compared after z -> -z), classes differ; volumes as exact_cells.py.
+  (Since 2R < 9c/8, layers i±3 cannot even contribute.)
+- **Sheet coverage exact** (same script): mid-plane of every h layer covered exactly 1, every c layer exactly 3/4 (hexagons of side 1/2).
+- **Key on the real geometry** (scripts/exact_key.py, log data/exact_key.log, FINAL ok). A 3+3 split by the horizontal plane through the
+  hexagon centre is IMPOSSIBLE: that plane passes through two opposite corners. Every slanted hexagon has corners in pairs along the axis:
+  2 level (opposite), 2 away from the cell's vertical bond (adjacent), 2 toward it (adjacent). Key: bumps (own letter) on the away pair,
+  sockets (neighbour letter) on the toward pair, level corners bare. No 3-corner rule can work on the cubic cell: its mirror through a
+  sideways bond swaps the level corners (checked), and the cc|cc bond midpoint is an inversion centre (checked), so a handed rule picks the
+  same level corner on both sides. Checks: all 57 sideways bonds of a 32-layer random stacking (seed 2026): shared hexagon identical from
+  both sides, key fits in the real contact; complete 12-matching check: fits exactly cc|cc, ch|hc, hh|hh, none of the other 7; negative
+  control (bumps on the upper pair for every cell) fails on real contacts. ice_key_check.py (abstract) passed by construction: superseded.
+- **Figure 2 redrawn** (scripts/render_keyed.py, now from the exact cells and this rule; FINAL ok).
+- **Keyed kinds recounted for the new key** (scripts/exact_kinds_key2.py, log data/exact_kinds_key2.log, FINAL ok; control reproduces 8 shapes,
+  60/48/54/54 pieces): 8 shapes, **16 keyed kinds** (per cell cc 7, hh 10, hc 11, ch 8; marks = unordered pair at the two face corners).
+- Paper: Theorem 4 restated as the keep/swap rule on the layered bond graph (the Lean core); rigidity (every face-to-face assembly has that
+  bond graph) stated OPEN with reasons (unkeyed horizontal faces, 60° turn of c hexagons, triangles unconstrained, edge closure);
+  connectedness proved in text (honeycomb nets); Prop 3 -> Remark 3; Prop 5 = count only, with the 8/9 + stars wording (stars filled in
+  DICTO's builds by further copies of the same heptahedra, sampled: study 2026-12-08-gap-pilot); "layer" defined once (vertical-bond pairs),
+  §3 planes = mid-planes; c = two-layer repeat; physical hooks softened and cited (Malkin et al., Kuhs et al. 2012); Theorem 2 with both
+  normalisations; reference list [1]-[13]; prior art: hh cell probably known, Blatov 2004 not consulted, only the mixed cells and √2/384 as
+  "no description found". Draft PDF to the reading folder.

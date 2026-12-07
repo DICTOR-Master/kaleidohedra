@@ -5,127 +5,201 @@
 p.hook{font-style:italic;color:#4a3f2a;border-left:2px solid #c9a24a;padding-left:3mm} .thm{border-left:3px solid #b8962e;padding-left:3mm;margin:3mm 0}
 code{font-size:8.4pt} pre.lean{font-size:7.6pt;white-space:pre-wrap;background:#f2efe8;padding:5px 7px;border-radius:3px;overflow-wrap:anywhere}
 figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#333}
-.status{border:2px solid #a00;border-radius:2mm;padding:2mm 3mm;margin:3mm 0;font-size:9pt;color:#300;background:#fff6f6}</style>
+.status{border:2px solid #a00;border-radius:2mm;padding:2mm 3mm;margin:3mm 0;font-size:9pt;color:#300;background:#fff6f6}
+p.refs{font-size:8.6pt}</style>
 </head><body>
 <img class="watermark" src="../dicto-logo.png" alt="">
 <img class="logo" src="../dicto-logo.png" alt="DICTO">
-<h1>Four Cells Build Every Ice Stacking<br><span style="font-size:0.72em;font-weight:normal">DICTO Heptahedra, a Keep-and-Swap Rule, and a Key That Admits Only Real Ice</span></h1>
-<div class="meta"><b>DICTO</b> · draft, 7 December 2026 · with Claude (Anthropic).</div>
-<div class="status"><b>Status (draft notes, deleted at publication).</b> Not yet reviewed (Fable review before publishing, on DICTO's word). Proposition 5 corrected 7 Dec (centroid split: 8 shapes, 16 keyed kinds; confirmed exactly, exact_kinds_centroid.py). All
-numbers exact or proved except where marked; study <code>2026-12-07-ice-heptahedra</code>; Lean <code>DictoIce</code> (Mathlib v4.35.0-rc2),
-builds, axioms <code>propext</code> only; Palomar comparator setup not yet done. Prior-art check for the two mixed cells: no description found
-(sources in §8). Figures: study renders.</div>
+<h1>Four Cells Build Every Ice Stacking<br><span style="font-size:0.72em;font-weight:normal">DICTO Heptahedra, a Keep-and-Swap Rule, and a Key That Fits Only the Contacts of Real Ice</span></h1>
+<div class="meta"><b>DICTO</b> · draft, 8 December 2026 · with Claude (Anthropic).</div>
+<div class="status"><b>Status (draft notes, deleted at publication).</b> Revised 8 Dec after the referee report (items 2, 4–7, 12–15, 23–25).
+Exact now: Theorem 1 by exhaustive enumeration with a distance certificate (<code>exact_census.py</code>); the mid-plane coverage 1 and 3/4;
+the key defined on real corners (<code>exact_key.py</code>; the earlier abstract check <code>ice_key_check.py</code> passed by construction and is
+no longer used); the keyed heptahedron count redone for the new key (<code>exact_kinds_key2.py</code>). Still open or sampled: (1) the
+rigidity question of §5 (open, stated as such); (2) the real-contact check of the key covers all 57 sideways bonds of one 32-layer random
+stacking (the matching check over all pairs is complete); (3) the filling of the stars by further heptahedra is checked by sampling only
+(study 2026-12-08-gap-pilot); (4) the eclipsed/staggered remark of §3 is classical and was seen on one 40-layer sample; (5) Lean: Palomar
+comparator setup not done; (6) referee re-review and DICTO's read. Study <code>2026-12-07-ice-heptahedra</code>; Lean <code>DictoIce</code>
+(Mathlib v4.35.0-rc2), builds, axioms <code>propext</code> only.</div>
 
-<p><b>Known, new, and the question.</b> Ordinary ice is a stack of layers of hexagonal rings, each layer placed on the one below in one of
-two ways: hexagonal stacking (ice Ih) or cubic stacking (ice Ic). Ice frozen fast from supercooled water or vapour mixes the two at
-random (stacking-disordered ice), and the stacking of any such crystal is written as a word in the letters h and c (the notation of
-Jagodzinski), as in DICTO's earlier papers on the tetrahedral networks of every close-packed stacking (#102, <i>The Loop Equality</i>)
-and on the c/h stacking words (#40 and its series). DICTO's #127 showed that one heptahedron, the regular Conway–Torquato piece,
-builds every cubic and hexagonal stacking of diamond (the same network as ice), each piece telling its own layer. The cubic oxygen cell (the Voronoi cell of the diamond network) is the classical triakis truncated tetrahedron. Here we turn from pieces to cells. We give
-<b>all four oxygen cells</b> that occur in any cubic/hexagonal stacking, exactly; we show that the hexagonal-ice cell is DICTO's
-three-heptahedra solid, built from three of the space-filling heptahedra of #126; we find the contact rule of the cells (keep the
-first letter across a vertical bond, swap the letters across a sideways bond); and we give a key on one face type with which the four
-cells assemble into <b>exactly the ice stackings, every one of them and nothing else</b>. The question answered: can a finite set of
-pieces build every ice stacking and only those? Yes: four keyed cells. (For pieces rather than cells, #127 already gives one heptahedron for every stacking.)</p>
+<p><b>Known, new, and the question.</b> Ordinary ice is a stack of puckered layers of hexagonal rings, each layer placed on the one below in
+one of two ways: hexagonal stacking (ice Ih) or cubic stacking (ice Ic). Ice crystallised from supercooled water, and ice grown from the
+vapour at low temperature, mixes the two (stacking-disordered ice) [3, 4], and the stacking of any such crystal is written as a word in the
+letters h and c (the notation of Jagodzinski [1]; the related numerical symbols are Zhdanov's and Ramsdell's [2]). DICTO's earlier papers
+treated the tetrahedral networks of every close-packed stacking (#102 [10]) and the c/h stacking words (#40 [13] and its series), and #127
+[12] showed that one heptahedron, the regular Conway–Torquato piece [7], builds every cubic and hexagonal stacking of diamond (the same
+network as ice), each piece telling its own layer. The cubic oxygen cell (the Voronoi cell of the diamond network) is the classical triakis
+truncated tetrahedron. Here we turn from pieces to cells. We show, exactly, that <b>four oxygen cells</b> occur in all cubic/hexagonal
+stackings, each fixed by two letters; that the hexagonal-ice cell is DICTO's three-heptahedra solid, made of three of the space-filling
+heptahedra of #126 [11]; that the cells obey a contact rule (keep the first letter across a vertical bond, swap the letters across a
+sideways bond); and we give a key on the slanted bond hexagons, defined on their real corners, that fits exactly the three sideways contacts
+of real ice. On the bond graph of a stacking, keep and swap admit exactly the stacking words (Theorem 4, with a machine-checked core). The
+question answered: can a finite set of keyed cells carry a matching rule whose solutions on the layered bond graph are exactly the ice
+stackings? Yes: four keyed cells. Whether every face-to-face assembly of the keyed cells must have that bond graph is left open (§5).</p>
 
 <h2>1. The four oxygen cells</h2>
-<p>We use the ideal geometry (in-layer spacing a = 1, c/a = √(8/3), every oxygen bonded to four others at equal distance 3c/8). A layer is
-<i>c</i> if its two neighbouring layers lie over different positions, <i>h</i> if over the same. Each oxygen is either the lower or the
-upper atom of a vertical bond inside its layer; its other three bonds go sideways to the next layer on that side.</p>
+<p>We use the ideal geometry: in-layer spacing a = 1 and lattice constant c = √(8/3) (the height of the two-layer repeat of hexagonal ice;
+not to be confused with the letter c for cubic stacking), every oxygen bonded to four others at distance 3c/8. <b>A layer</b>, throughout
+this paper, is one close-packed array of vertical bonds: each site of the layer carries a lower and an upper atom joined by a vertical bond
+3c/8 long; consecutive layers are c/2 apart and lie over the positions A, B, C, no two consecutive layers alike. A layer is <i>c</i> if its
+two neighbouring layers lie over different positions, <i>h</i> if over the same. The upper atom of layer i makes its other three bonds
+sideways to lower atoms of layer i+1, the lower atom to upper atoms of layer i−1; this is the atom's <i>bonded side</i>.</p>
 <div class="thm"><b>Theorem 1 (the four cells).</b> In every cubic/hexagonal stacking the Voronoi cell of an oxygen depends only on two
-letters: its own layer's and the next layer's on its bonded side. The four cells are, exactly:
+letters: its own layer's and that of the next layer on its bonded side. The four cells are, exactly:
 <table><tr><th>letters</th><th>corners</th><th>faces</th><th>volume</th></tr>
 <tr><td>c, c</td><td>16</td><td>12 triangles, 4 hexagons (triakis truncated tetrahedron)</td><td>√2/4</td></tr>
 <tr><td>h, h</td><td>15</td><td>7 triangles, 3 hexagons, 1 nine-gon</td><td>√2/4</td></tr>
 <tr><td>h, then c</td><td>16</td><td>9 triangles, 3 hexagons, 1 nine-gon</td><td>97√2/384</td></tr>
 <tr><td>c, then h</td><td>15</td><td>10 triangles, 4 hexagons</td><td>95√2/384</td></tr></table>
-The two mixed cells always occur together, where an h layer meets a c layer; at each such meeting a volume of exactly √2/384 passes
-from one cell to its partner.</div>
+The two mixed cells differ from √2/4 by +√2/384 and −√2/384 and occur in equal numbers (Remark 3), so the density does not change.</div>
 <p class="hook">Ice needs only four shapes of room for its molecules, whatever the order of its layers.</p>
-<p><i>Evidence.</i> Every corner was solved exactly from three bisector planes and checked exactly inside all bisectors (sympy); the
-dependence on two letters alone was checked on a 60-layer random stacking (46 local patterns, none ambiguous), with the pure stackings as
-controls (study scripts <code>exact_cells.py</code>, <code>ice_mixed.py</code>).</p>
+<p><i>Proof.</i> In the coordinates (x, y/√3, z/√(2/3)) every atom is rational and every bisector plane has rational coefficients, so every
+corner is solved and checked exactly in rational arithmetic. <i>Which layers matter.</i> A cell computed from a subset of the atoms contains
+the true cell; if its circumradius is R, no atom farther than 2R can cut it, so it is the true cell. We use all atoms of layers i−3 to i+3
+within distance √(169/24) = 13c/8 ≈ 2.654; every atom left out (in particular every atom of layer i±4 or beyond) is at least that far. Every
+cell found has 2R ≤ 2√(41/96) ≈ 1.307 &lt; 2.654, so the window suffices (as a control, the window of layers i−1 to i+1 fails this test).
+<i>Enumeration.</i> A half-turn about the vertical axis through an A site swaps B and C, so we may put the atom's own layer over A and the
+layer on its bonded side over B; the other five layers of the window then take every allowed position: 32 words, and for each the lower and
+the upper atom, 64 cells, all computed exactly (lower-atom cells compared after the reflection z ↦ −z). Every corner lies exactly inside
+every bisector and on at least three faces, and Euler's formula holds. The 64 cells fall into four classes by the two letters; within each
+class all corners coincide exactly; the four classes differ; the volumes agree with an independent sympy computation; pure ABC and AB
+stacking give the cells of cubic and hexagonal ice (study scripts <code>exact_census.py</code>, <code>exact_cells.py</code>). ∎</p>
 <figure><img src="figures/ice_cells.png" alt=""><figcaption>Figure 1. The four oxygen cells, stacking axis vertical (nine-gons red,
 hexagons blue).</figcaption></figure>
 
 <h2>2. The hexagonal cell is DICTO's three-heptahedra solid</h2>
-<p>A DICTO heptahedron (#126) is a tetrahedron with three of its corners cut off at a third, the fourth kept; every one fills space
-(#126, Corollary 2; the general class is Goldberg's 7-XVI). In the triangular bipyramid (two regular tetrahedra on a common face), the
+<p>A DICTO heptahedron (#126 [11]) is a tetrahedron with three of its corners cut off at a third, the fourth kept; every one fills space
+(#126, Corollary 2; the general class is Goldberg's 7-XVI [6]). In the triangular bipyramid (two regular tetrahedra on a common face), the
 three heptahedra round one apex, coned from the bipyramid's centre, form a convex solid with 15 corners and 11 faces (study
 2026-12-03-three-piece-solid, where it was shown to fill space with two copies).</p>
-<div class="thm"><b>Theorem 2.</b> The hexagonal-ice oxygen cell is similar, with ratio 2/3, to DICTO's three-heptahedra solid: one
-similarity carries all 15 corners of the cell onto the solid's, exactly.</div>
-<p><i>Evidence.</i> Exact similarity found and verified on all 15 corners (<code>exact_same.py</code>). Both pure cells are therefore built
-from DICTO heptahedra: the hexagonal one from three, the cubic one (as every convex cell) from its centre cones, cut as in #126.</p>
+<div class="thm"><b>Theorem 2.</b> The hexagonal-ice oxygen cell is similar to DICTO's three-heptahedra solid: with the cell taken at a = 1
+and the solid built in the bipyramid of edge 1, one similarity of ratio 2/3 carries all 15 corners of the cell onto the solid's, exactly.</div>
+<p><i>Evidence.</i> Exact similarity found and verified on all 15 corners (<code>exact_same.py</code>). The hexagonal cell is therefore exactly
+three heptahedra of the bipyramid, with no pits. The other cells are not made of heptahedra in this way: coned from the centre and cut as in
+#126, a cell's heptahedra fill 8/9 of it; the cut-off corners form small stars (the star law of #126), which in DICTO's builds are filled by
+further copies of the same heptahedra (the shell rule of #126), checked by sampling in representative sectors (study
+2026-12-08-gap-pilot).</p>
 
-<h2>3. Flat sheets and interlocking junctions</h2>
-<p>At every hexagonal junction the horizontal faces of the cells, nine-gons and triangles, cover the whole plane: the cells above and below
-meet on one flat sheet. At every cubic junction horizontal hexagons cover only three quarters of the plane, and the cells interlock across
-it on slanted faces (<code>ice_sheet.py</code>). The eclipsed bonds of ice are exactly the vertical bonds of h layers, whose face is the
-nine-gon; every hexagon face is a staggered bond.</p>
+<h2>3. Flat sheets and interlocking layers</h2>
+<p>Call the plane through the midpoints of a layer's vertical bonds its <i>mid-plane</i>. In an h layer the horizontal faces lying in the
+mid-plane, nine-gons and triangles, cover it completely: the cells above and below meet on one flat sheet. In a c layer the only horizontal
+faces there are regular hexagons of side 1/2, one per site, and they cover exactly 3/4 of it; the cells interlock across the rest on slanted
+faces (exact: <code>exact_census.py</code>). As is classical, the eclipsed bonds of ice are the vertical bonds of h layers, whose face is the
+nine-gon; every hexagon face belongs to a staggered bond (seen on every bond of a 40-layer sample, <code>ice_pucker.py</code>).</p>
 
 <h2>4. The contact rule: keep and swap</h2>
-<div class="thm"><b>Proposition 3 (keep and swap).</b> Write a cell's type as (own letter, next letter on its bonded side). Across a vertical
-bond the two cells keep their first letter: (x, y) meets (x, z). Across a sideways bond they swap: (x, y) meets (y, x).</div>
-<p><i>Proof.</i> The two atoms of a vertical bond lie in the same layer. A sideways bond joins the upper atom of layer i, of type
-(x<sub>i</sub>, x<sub>i+1</sub>), to a lower atom of layer i+1, of type (x<sub>i+1</sub>, x<sub>i</sub>). Checked on every bond of a 40-layer
-random stacking (<code>ice_rule.py</code>).</p>
+<div class="thm"><b>Remark 3 (keep and swap).</b> Write a cell's type as (own letter, next letter on its bonded side). Across a vertical bond
+the two cells keep their first letter: (x, y) meets (x, z). Across a sideways bond they swap: (x, y) meets (y, x).</div>
+<p>This follows from Theorem 1 and the definitions: the two atoms of a vertical bond lie in one layer; a sideways bond joins the upper atom of
+layer i, of type (x<sub>i</sub>, x<sub>i+1</sub>), to a lower atom of layer i+1, of type (x<sub>i+1</sub>, x<sub>i</sub>). In particular,
+where an h layer meets a c layer, every sideways bond between them joins the two mixed cells, one of each per site.</p>
 
-<h2>5. The key, and the main theorem</h2>
-<p><b>The key.</b> Horizontal faces carry no key (their shape already marks the layer: nine-gon for h, hexagon for c). On each slanted
-hexagon a cell carries bumps on the half farther from its centre, shaped by its own letter, and sockets on the near half, shaped by its
-neighbour letter (Figure 2). On contact the halves meet crosswise. Over all ten pairs of cells and all twelve ways of matching two
-hexagons, the key fits exactly the three legal sideways contacts and none of the other seven (<code>ice_key_check.py</code>).</p>
-<figure><img src="figures/ice_cells_keyed.png" alt=""><figcaption>Figure 2. The keyed cells: bumps carry the cell's own letter, sockets its
-neighbour's (h tall red, c low blue).</figcaption></figure>
-<div class="thm"><b>Theorem 4 (main).</b> The four keyed oxygen cells assemble into exactly the cubic/hexagonal ice stackings: every
-assembly they allow is the cell tiling of a stacking, and every stacking is such an assembly.</div>
-<p class="hook">The key makes each whole layer choose together, as real ice does when it grows.</p>
-<p><i>Proof.</i> Each lower atom of layer i+1 is bonded sideways to three upper atoms of layer i, and the upper atoms of a layer are
-connected through these shared neighbours (checked: <code>ice_connect.py</code>). The swap key forces each of the three to the type
-(v, u) of a neighbour (u, v); by connectedness all upper atoms of layer i share one type (x<sub>i</sub>, x<sub>i+1</sub>), and the keep rule
-makes the layer consistently x<sub>i</sub>. So an allowed assembly is a word x<sub>1</sub>x<sub>2</sub>… in h and c, and every word is the
-stacking symbol of an ice stacking. The combinatorial core is machine-checked:</p>
+<h2>5. The key, and the rule on the bond graph</h2>
+<p><b>The key.</b> Every hexagon of a cell other than the horizontal one (the face across its vertical bond) is the face across a sideways
+bond. Measured along the stacking axis, the six corners of such a slanted hexagon come in three pairs: two opposite corners level with the
+hexagon's centre, two adjacent corners on the side away from the cell's vertical bond, and two adjacent corners on the side toward it. The
+cell carries <b>bumps</b> shaped by its own letter on the two corners away from its vertical bond, <b>sockets</b> shaped by its neighbour letter
+on the two corners toward it, and nothing on the level corners. Horizontal faces and triangles carry no key. The rule refers to the cell's own
+frame (its vertical bond), not to a fixed direction in space: a rule putting bumps on the upper corners of every cell fails on real contacts
+(control in <code>exact_key.py</code>).</p>
+<p>No key of this kind can use three corners on each side. On the cubic cell the mirror through a sideways bond swaps the two level corners,
+so a mirror-symmetric rule cannot choose one of them; and the midpoint of a cubic–cubic bond is a centre of inversion, so a handed rule
+chooses the same level corner for both cells of the bond (the mirror and the inversion checked exactly).</p>
+<div class="thm"><b>Proposition 4 (the key fits the real contacts and only those).</b> (a) Over all ten pairs of cell types, all pairs of
+their slanted hexagons, and all twelve ways of matching two hexagons, the key fits (every bump on a socket of its letter, level corners on
+level corners) exactly for the three pairs (x, y) | (y, x), that is cc | cc, ch | hc and hh | hh, and for none of the other seven. (b) At a
+sideways bond of a stacking, the two cells' shared hexagon has the same six corners from both sides, and in this real contact the key fits.</div>
+<p><i>Evidence.</i> Exact (<code>exact_key.py</code>): (a) is checked completely; (b) on all 57 sideways bonds of a 32-layer random stacking,
+which include all three legal contact types; in every case the hexagon's centre lies at the height of the bond's midpoint.</p>
+<figure><img src="figures/ice_cells_keyed.png" alt=""><figcaption>Figure 2. The keyed cells, each drawn for an upper atom (vertical bond at
+the bottom): on each slanted hexagon, bumps of the own letter on the two upper corners, sockets of the neighbour letter on the two lower,
+level corners bare (h tall red, c low blue; key shapes illustrative).</figcaption></figure>
+<p><b>The bond graph.</b> In any stacking, the sideways bonds between layers i and i+1 join the upper atoms over one position to the lower
+atoms over another, each to its three nearest: together the two sets of sites form a honeycomb net and the bonds are its edges. So every
+lower atom of layer i+1 has three sideways bonds down, and the upper atoms of layer i are connected to each other through shared lower
+neighbours. As an abstract graph this <i>layered bond graph</i> is the same for every stacking.</p>
+<div class="thm"><b>Theorem 4 (keep and swap on the bond graph).</b> Label every atom of the layered bond graph by an ordered pair of letters.
+The labellings in which the two atoms of every vertical bond share their first letter (keep) and the two atoms of every sideways bond carry
+swapped pairs (swap) are exactly those given by a word x = …x<sub>i</sub>x<sub>i+1</sub>… in h and c: upper atoms of layer i labelled
+(x<sub>i</sub>, x<sub>i+1</sub>), lower atoms (x<sub>i</sub>, x<sub>i−1</sub>). Every such word is the letter word of a stacking, and by
+Theorem 1 its cells carry exactly this labelling.</div>
+<p class="hook">Keep and swap make each whole layer choose together.</p>
+<p><i>Proof.</i> Swap on the sideways bonds forces the three upper neighbours of a lower atom of type (u, v) to the type (v, u); by
+connectedness all upper atoms of layer i share one type (x<sub>i</sub>, x<sub>i+1</sub>), and keep makes the layer consistently
+x<sub>i</sub>. Conversely a word gives such a labelling, and a word is realised by a stacking: after any two first positions, each next
+position repeats the one before last if the letter is h and is the third position if it is c. The combinatorial core is
+machine-checked:</p>
 <pre class="lean">theorem labelling_is_word (S : ℤ → P → P → Prop) (τU τL : ℤ → P → Bool × Bool)
     (hv : ∀ i p, (τL i p).1 = (τU i p).1)
     (hs : ∀ i u l, S i u l → τL (i + 1) l = (τU i u).swap)
     (hconn : ∀ i u u', Relation.ReflTransGen (fun a b => ∃ l, S i a l ∧ S i b l) u u')
     (hcov : ∀ i l, ∃ u, S i u l) (p0 : P) :
     ∃ x : ℤ → Bool, ∀ i p, τU i p = (x i, x (i + 1)) ∧ τL i p = (x i, x (i - 1))</pre>
-<p>with the converse <code>word_is_labelling</code> and the negative control <code>keep_alone_not_enough</code> (without the swap key, labellings
-that are not words exist). The geometric inputs (bond graph, connectedness, cells, key fit) enter as hypotheses and are checked in the
-study.</p>
+<p>with the converse <code>word_is_labelling</code>. The Lean statement presupposes the layered bond graph: the sideways relation
+<code>S</code>, its connectedness <code>hconn</code> and the downward bonds <code>hcov</code> are hypotheses (shown above for the honeycomb
+nets). The negative control <code>keep_alone_not_enough</code> drops <code>S</code> entirely: with keep alone, labellings that are not words
+exist.</p>
+<p><b>What the key does.</b> The horizontal face of a cell is a nine-gon if its own letter is h and a bare hexagon if it is c; a nine-gon
+meets only a nine-gon, and a bare hexagon cannot meet a keyed one. So in an assembly of the keyed cells whose contacts are those of a layered
+bond graph (horizontal faces at vertical bonds, slanted hexagons at sideways bonds), keep holds by face shape and swap by Proposition 4, and
+by Theorem 4 the cell types form a stacking word.</p>
+<p><b>Open: rigidity.</b> Whether every face-to-face assembly of the four keyed cells has the contacts of a layered bond graph is open. It is
+not automatic. The horizontal faces carry no key, and two c-cells' horizontal hexagons, being regular, could meet turned by 60°; contacts on
+triangles are not constrained by the key; and local closure round the edges does not forbid illegal contacts: on each of the five
+shape-allowed illegal hexagon contacts, some matching closes every edge with dihedral angles of the four cells (<code>ice_edgeclose.py</code>,
+float).</p>
 
-<h2>6. Heptahedra for every stacking</h2>
-<p>Cut every cell into its centre cones (apex at the oxygen, each face split from its centroid; the foot of the perpendicular lies outside
-most faces of these cells, so it cannot be used) and each cone as in #126. Then (corner matching with the kept corner fixed; mirror images
-counted together; <code>exact_kinds_centroid.py</code>, exact):</p>
-<div class="thm"><b>Proposition 5.</b> Cut into their centre cones, the four oxygen cells need eight shapes of DICTO heptahedron (60, 48, 54 and 54
-per cell); with the key's marks, sixteen keyed kinds build exactly the real stackings.</div>
-<p>This is a statement about the cells. A different decomposition, #127's, builds every stacking from a single heptahedron.</p>
+<h2>6. Heptahedra in the cells</h2>
+<p>Cone every cell from its oxygen, split each face from its centroid into triangles (the foot of the perpendicular lies outside most faces of
+these cells, so it cannot be used), and cut each cone as in #126 with the oxygen as the kept corner. Kinds are counted by exact corner matching
+with the kept corner fixed, mirror images together; a keyed kind also records the unordered pair of key marks at its two face corners
+(<code>exact_kinds_centroid.py</code>, <code>exact_kinds_key2.py</code>, exact).</p>
+<div class="thm"><b>Proposition 5 (the count).</b> The four cells cut this way give 60, 48, 54 and 54 heptahedra (cells cc, hh, hc, ch), of
+eight shapes in all (3, 6, 7 and 4 per cell); with the key's marks, sixteen keyed kinds (7, 10, 11 and 8 per cell). The heptahedra fill 8/9
+of each cell; the cut-off corners form small stars (the star law of #126).</div>
+<p>This counts the pieces within the cells; it says nothing about how loose pieces assemble. Each of these heptahedra fills space by itself
+(#126, Corollary 2), so loose pieces do not force a stacking. A different decomposition, #127's, builds every stacking from a single
+heptahedron.</p>
 
 <h2>7. Scope</h2>
 <p>Only the ideal geometry and the oxygen positions enter, so the cells, the rule and the key hold unchanged for every tetrahedral network
-stacked in cubic and hexagonal layers: diamond and lonsdaleite, the polytypes of silicon carbide, zinc blende and wurtzite, and the
-hexagonal polytypes of silicon and germanium. Close-packed metals stack differently (their cells are the rhombic and trapezo-rhombic
-dodecahedra). Hydrogen positions and real distortions from the ideal geometry are outside this paper. At high pressure the picture collapses:
-in ice VII (found as inclusions in natural diamonds, Tschauner et al. 2018) the oxygens lie on two interpenetrating diamond networks, together a
-body-centred cubic arrangement, so every oxygen cell is Kelvin's truncated octahedron, built from two kinds of DICTO heptahedron instead of eight.</p>
+stacked in cubic and hexagonal layers at the ideal ratio: diamond and lonsdaleite, and the ideal forms of the polytypes of silicon carbide,
+zinc blende and wurtzite, and of hexagonal silicon and germanium. Close-packed metals stack differently (their cells are the rhombic and
+trapezo-rhombic dodecahedra). Hydrogen positions and real distortions from the ideal geometry are outside this paper. At high pressure the
+picture changes: in ice VII (found as inclusions in natural diamonds [5]) the oxygens lie on two interpenetrating diamond networks, together a
+body-centred cubic arrangement, so every oxygen cell is the truncated octahedron, the Voronoi cell of the bcc lattice, which the #126 cut
+divides into two kinds of DICTO heptahedron instead of eight (the bcc entry of the census in the central paper; study
+2026-12-07-parallelohedra-map, bcc_hepta.py).</p>
 
-<h2>8. Contributions</h2>
-<p><b>Contributions.</b> The four exact oxygen cells and the volume exchange of the mixed pair; the identification of the hexagonal-ice cell
-with DICTO's three-heptahedra solid; the flat-sheet/interlocking picture of the junctions; the keep-and-swap rule; the key and Theorem 4
-with its machine-checked core; the heptahedron counts. The questions and directions are DICTO's; the computations and proofs were
-done with Claude (Anthropic).</p>
-<p><b>Earlier DICTO papers built on.</b> #127 (one heptahedron in every diamond stacking), #126 (the heptahedra), #40 and its series (c/h stacking words), #102 (the tetrahedral network of every
-close-packed stacking).</p>
-<p><b>Credited.</b> The h/c stacking notation (Jagodzinski); the triakis truncated tetrahedron as the diamond cell (classical); the second
-neighbour shells of ice Ic and Ih, cuboctahedron and anticuboctahedron, which differ by a 120° turn (as described in arXiv 1805.02619);
-reading local stacking from Voronoi cells (VoroTop, Lazar et al., arXiv 1804.04221, for metals); Goldberg's class 7-XVI (1978).</p>
-<p><b>Sources checked for the cells.</b> Blatov, Voronoi–Dirichlet polyhedra in crystal chemistry (Crystallography Reviews, 2004; not
-read in full); arXiv 1204.6555 (its lonsdaleite example is a hexagonal prism of an auxiliary lattice, not the atom cell); Hinuma and Katsura,
-STAM Methods 2 (2022) (Delaunay angle statistics); AFLOW prototype A_hP4_194_f; the stacking-disordered-ice literature (PCCP 2015 review;
-Malkin, Salzmann et al., PNAS 2012). We found no description of the hexagonal-ice cell's form or of the two mixed cells.</p>
-<p><b>Open.</b> A manufacturable, volume-neutral key; the same construction for the ices with other networks; the full proof in Lean
-including the geometry.</p>
+<h2>Contributions</h2>
+<p><b>Contributions.</b> The four exact oxygen cells, proved by exhaustive enumeration, and the volume difference of the mixed pair; the
+identification of the hexagonal-ice cell with DICTO's three-heptahedra solid; the exact flat-sheet/interlocking picture of the layers; the
+keep-and-swap rule; the key on the real corners of the bond hexagons; Theorem 4 with its machine-checked core; the heptahedron counts. The
+questions and directions are DICTO's; the computations and proofs were done with Claude (Anthropic).</p>
+<p><b>Credited.</b> The h/c stacking notation (Jagodzinski [1]) and the numerical symbols (Zhdanov, Ramsdell [2]); the triakis truncated
+tetrahedron as the diamond cell (classical); the second-neighbour shells of ice Ic and Ih, cuboctahedron and anticuboctahedron, which differ
+by a 120° turn (as described by Martelli et al. [8]); reading local stacking from Voronoi cells (VoroTop, Lazar [9], for metals); Goldberg's
+class 7-XVI [6]; the regular heptahedron of Conway and Torquato [7].</p>
+<p><b>Sources checked for the cells.</b> arXiv 1204.6555 (its lonsdaleite example is a hexagonal prism of an auxiliary lattice, not the atom
+cell); Hinuma and Katsura, STAM Methods 2 (2022) (Delaunay angle statistics); AFLOW prototype A_hP4_194_f; the stacking-disordered-ice
+literature (a PCCP 2015 review; [3, 4]); [8, 9]. Not consulted: Blatov, Voronoi–Dirichlet polyhedra in crystal chemistry (Crystallography
+Reviews, 2004), seen as a catalogue entry only. The hexagonal-ice cell is probably known in crystal chemistry, but we found no source stating
+its form. For the two mixed cells and the exchange of √2/384 between them we found no description.</p>
+<p><b>Open.</b> The rigidity question of §5; a manufacturable, volume-neutral key; the same construction for the ices with other networks;
+the full proof in Lean including the geometry.</p>
+
+<h2>References</h2>
+<p class="refs">[1] H. Jagodzinski, Eindimensionale Fehlordnung in Kristallen und ihr Einfluss auf die Röntgeninterferenzen, Acta Crystallographica 2 (1949) 201–207.<br>
+[2] G. S. Zhdanov, Doklady Akademii Nauk SSSR 48 (1945); L. S. Ramsdell, Studies on silicon carbide, American Mineralogist 32 (1947) 64–82.<br>
+[3] T. L. Malkin, B. J. Murray, A. V. Brukhno, J. Anwar, C. G. Salzmann, Structure of ice crystallized from supercooled water, PNAS 109 (2012) 1041–1045.<br>
+[4] W. F. Kuhs, C. Sippel, A. Falenty, T. C. Hansen, Extent and relevance of stacking disorder in “ice I<sub>c</sub>”, PNAS 109 (2012) 21259–21264.<br>
+[5] O. Tschauner et al., Ice-VII inclusions in diamonds: evidence for aqueous fluid in Earth's deep mantle, Science 359 (2018) 1136–1139.<br>
+[6] M. Goldberg, On the space-filling heptahedra, Geometriae Dedicata 7 (1978) 175–184.<br>
+[7] J. H. Conway, S. Torquato, Packing, tiling, and covering with tetrahedra, PNAS 103 (2006) 10612–10617.<br>
+[8] F. Martelli, N. Giovambattista, S. Torquato, R. Car, Searching for crystal-ice domains in amorphous ices, arXiv:1805.02619 (2018).<br>
+[9] E. A. Lazar, VoroTop: Voronoi cell topology visualization and analysis toolkit, arXiv:1804.04221 (2018).<br>
+[10] DICTO, Every Site Hears the Same: the Loop Equality Is a Theorem, Paper #102, 2026, DICTO DOI: 10.5281/zenodo.24037664.<br>
+[11] DICTO, The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space, Paper #126, 2026, DICTO DOI: 10.5281/zenodo.24698637.<br>
+[12] DICTO, One Piece in Every Diamond Stacking, Paper #127, 2026, DICTO DOI: 10.5281/zenodo.24816785.<br>
+[13] DICTO, The DICTO OG Family on Every Stacking, Paper #40, 2026, DICTO DOI: 10.5281/zenodo.23490114.</p>
 </body></html>

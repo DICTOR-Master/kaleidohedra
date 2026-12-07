@@ -1,0 +1,7 @@
+cell cc: 60 heptahedra, 3 shapes, 7 keyed kinds
+cell hh: 48 heptahedra, 6 shapes, 10 keyed kinds
+cell hc: 54 heptahedra, 7 shapes, 11 keyed kinds
+cell ch: 54 heptahedra, 4 shapes, 8 keyed kinds
+all four cells: 8 shapes, 16 keyed kinds (new key)
+control (8 shapes; 60, 48, 54, 54 pieces; shapes per cell cc 3, ch 4, hc 7, hh 6 as exact_kinds_centroid.py): True
+FINAL ok

@@ -1,0 +1,19 @@
+stacking: ABACABCBCABABCACACBACBCBCACACBCA | layer letters: hchcchhcchhcchhhcccchhhchhhchc
+every hexagon face is a bond face: True | every slanted hexagon: level pair opposite, away pair and toward pair adjacent: True
+sideways bonds checked: 57; shared hexagon identical from both sides; every bump meets a socket of its letter, level corners meet level corners: True
+hexagon centre at the height of the bond midpoint in every case: True | contact types seen: [('cc', 'cc'), ('ch', 'hc'), ('hc', 'ch'), ('hh', 'hh')]
+a cubic-cubic bond: the inversion through its midpoint maps one cell onto the other: True
+negative control (bumps on the upper half for every cell) fails on some real contact: True
+  cc|cc: legal True; fits in some matching: [True]
+  cc|ch: legal False; fits in some matching: [False]
+  cc|hc: legal False; fits in some matching: [False]
+  cc|hh: legal False; fits in some matching: [False]
+  ch|ch: legal False; fits in some matching: [False]
+  ch|hc: legal True; fits in some matching: [True]
+  ch|hh: legal False; fits in some matching: [False]
+  hc|hc: legal False; fits in some matching: [False]
+  hc|hh: legal False; fits in some matching: [False]
+  hh|hh: legal True; fits in some matching: [True]
+key fits exactly the 3 legal pairs and none of the 7 others, on every hexagon pair, over all 12 matchings: True
+cubic cell mapped to itself by the mirror through a sideways bond, which swaps the two level corners: True
+FINAL ok
