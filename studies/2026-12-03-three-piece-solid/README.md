@@ -53,3 +53,7 @@ scripts/tiling_patch.py: 166 copies nearest the centre (83 of each orientation),
 ## Leads
 - Is the tiling face to face? Which faces meet which (hexagon contacts seen; the nine-gon's neighbours)?
 - Sources not reached: Inchbald's 1996 Mathematical Gazette paper itself; Wells; Koch.
+
+## Identified (7 Dec 2026, study 2026-12-07-ice-heptahedra)
+To float precision this solid is congruent (up to scale 1/√6) to the oxygen Voronoi cell of ideal hexagonal ice / lonsdaleite
+(same 15 corners, equal sorted distance lists to 1e-7). Exact corner matching and a prior-art check for that cell are next.
