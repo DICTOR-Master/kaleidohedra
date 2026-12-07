@@ -1,0 +1,11 @@
+method 1 = method 2 at all 16 atoms to n = 200 : True | layers chccchcc | classes 4
+4 atoms [(0, 'c', 0, 'c'), (2, 'c', 1, 'c'), (4, 'c', 0, 'c'), (6, 'c', 1, 'c')]: first 1,4,12,24,43,65,94,129,168,213,262,317; g.f. numerator degree 18, tail zero to n = 200: True
+   numerator: 1*x^0 + 2*x^1 + 5*x^2 + 4*x^3 + 7*x^4 + 3*x^5 + 7*x^6 + 6*x^7 + 4*x^8 + 6*x^9 + 4*x^10 + 6*x^11 + 7*x^12 + 3*x^13 + 7*x^14 + 4*x^15 + 5*x^16 + 2*x^17 + 1*x^18
+4 atoms [(0, 'c', 1, 'h'), (2, 'c', 0, 'h'), (4, 'c', 1, 'h'), (6, 'c', 0, 'h')]: first 1,4,12,25,43,66,94,127,168,211,262,318; g.f. numerator degree 18, tail zero to n = 200: True
+   numerator: 1*x^0 + 2*x^1 + 5*x^2 + 5*x^3 + 5*x^4 + 5*x^5 + 5*x^6 + 5*x^7 + 8*x^8 + 2*x^9 + 8*x^10 + 5*x^11 + 5*x^12 + 5*x^13 + 5*x^14 + 5*x^15 + 5*x^16 + 2*x^17 + 1*x^18
+4 atoms [(1, 'h', 0, 'c'), (1, 'h', 1, 'c'), (5, 'h', 0, 'c'), (5, 'h', 1, 'c')]: first 1,4,12,24,42,64,92,124,162,208,260,316; g.f. numerator degree 18, tail zero to n = 200: True
+   numerator: 1*x^0 + 2*x^1 + 5*x^2 + 4*x^3 + 6*x^4 + 4*x^5 + 6*x^6 + 4*x^7 + 6*x^8 + 8*x^9 + 6*x^10 + 4*x^11 + 6*x^12 + 4*x^13 + 6*x^14 + 4*x^15 + 5*x^16 + 2*x^17 + 1*x^18
+4 atoms [(3, 'c', 0, 'c'), (3, 'c', 1, 'c'), (7, 'c', 0, 'c'), (7, 'c', 1, 'c')]: first 1,4,12,24,42,66,96,130,170,214,264,318; g.f. numerator degree 18, tail zero to n = 200: True
+   numerator: 1*x^0 + 2*x^1 + 5*x^2 + 4*x^3 + 6*x^4 + 6*x^5 + 6*x^6 + 4*x^7 + 6*x^8 + 4*x^9 + 6*x^10 + 4*x^11 + 6*x^12 + 6*x^13 + 6*x^14 + 4*x^15 + 5*x^16 + 2*x^17 + 1*x^18
+FINAL ok
+[exit 0]
