@@ -41,3 +41,6 @@ RANGE, so it touches only one side at a time:
 - d20: D0 inside from 1.291796068 x (touching the 8 cube corners); inside the hull up to 1.788854381 (= 4/√5?) (12 die corners on the hull).
 No end is a phi-step (log_phi 0.41, 1.06, 0.53, 1.21). Answer: neither fair die closes gap (d). A die touching both needs one more
 free parameter than a fair die of fixed shape has. The 5/3 and 4/√5 recognitions are float guesses, not checked.
+Nested pair (DICTO: "one in and one out"; scripts/gap_d_pair.py, float): inner die touching D0, outer die touching the hull.
+Inner d18 (1.6802) in outer d20 (2.4621): inner could grow to 1.9060, so room is left. Inner d20 (1.7780) in outer d18 (2.2940):
+inner could grow to 1.8791, so room is left. Neither order makes the dice touch each other: the pair does not close gap (d).
