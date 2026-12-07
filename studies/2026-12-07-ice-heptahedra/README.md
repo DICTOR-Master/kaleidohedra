@@ -64,3 +64,6 @@ Verdict: the cubic-ice cell is classical (triakis truncated tetrahedron). The he
 chemistry (Voronoi-Dirichlet polyhedra of atoms are catalogued, e.g. Blatov's work), but no source stating its form was found; the two
 mixed cells were not found anywhere. Next free route: read Blatov 2004 and arXiv 1204.6555 Example 24. Until then, wording: "we found
 no description of ...", never "new".
+Read (text search on the compute host, no tokens on the paper body): arXiv 1204.6555 Example 24 is NOT the atom cell: its "Voronoi
+cell" is a regular hexagonal prism of an auxiliary lattice, with the lonsdaleite atoms on its surface. So that source does not
+describe our hexagonal-ice cell. Blatov 2004 (a book chapter/review) is a catalogue entry only, no free copy in the library.
