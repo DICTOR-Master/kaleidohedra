@@ -211,3 +211,11 @@ the foot-split pieces overlap (1.25-1.5 x the cell volume). The counts "7 shapes
 ice_kinds_keyed.py, exact_kinds.py) are WITHDRAWN. Centroid split (always inside a convex face; tiles exactly, atom stars 8/9 checked):
 **8 shapes, 16 keyed kinds** (ice_kinds_keyed_centroid.py, float). Exact corner-matching count to redo with the centroid split. The
 lattice census (parallelohedra study) is unaffected: lattice Voronoi faces are centred on the foot. Atom stars: figures/atom_stars.png.
+
+## Overnight job sicpoly (FINAL ok)
+**Exact recount, centroid split (exact_kinds_centroid.py): 8 heptahedron shapes, 16 keyed kinds** (cells cc 3/6, ch 4/7, hc 7/10, hh 6/9):
+the float values of the corrected Proposition 5 are exact.
+SiC polytypes (sic_polytypes.py; cells used -> shapes / keyed kinds): 2H hh 6/9; 3C cc 3/6; 4H ch,hc 8/14; 6H cc,ch,hc 8/15; 8H 8/15;
+15R (Zhdanov (32)3, letters hchcc x3) cc,ch,hc 8/15. The 21R row is WITHDRAWN: the word used contains 'hh', but real 21R is Zhdanov (34)3
+(hccc hcc repeated, no hh); redo with the right word. Reading: every polytype with both letters but no 'hh' needs 8 shapes and 14-15 keyed
+kinds; only stackings with an hh pair (2H, or faults) need the hexagonal cell.
