@@ -36,3 +36,6 @@ remove them**: every linear image of a rhombus is a parallelogram, which keeps i
 tuned lattice: the pole dot (dot to undotted corner). Reading: the lattice can be tuned to the stacking for the layer direction, and
 real hexagonal metals are already off the ideal ratio (Mg c/a 1.624, Zn 1.856, ideal 1.633); the up/down sense of each between-layer
 face must be carried by a mark (or a non-linear deformation of the faces).
+
+## Lean (lean/Metal.lean, in the DictoIce project): DictoMetal.layers_uniform (in-plane keep + connected layers -> every layer one letter),
+word_is_labelling (letters free), no_keep_mixed (negative control). See build line in the session log; parent draft and ice checklist next.
