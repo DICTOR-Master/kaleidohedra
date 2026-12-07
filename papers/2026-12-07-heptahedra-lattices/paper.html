@@ -56,16 +56,35 @@ space by translations (direct check: volume ratio 1, every sample point covered 
 (1, 1, 0, 0, 1/φ, 1/φ). DICTO's skewed elongated dodecahedron #16 also tiles by translations; its fifth zone is g<sub>1</sub> + g<sub>2</sub>, the
 sum of two zones, just as the Bain elongated dodecahedron's fifth zone is the sum of two of the RD's zones. (#18 is open.)</p>
 
-<h2>5. The satellite papers</h2>
+<h2>5. Heptahedra in real materials</h2>
+<p>Real crystals are lattices with several atoms per cell, often stacked in layers. Cutting each atom's Voronoi cell into its centre cones
+(faces split at their centroids) and each cone as in #126 gives the number of kinds of DICTO heptahedron a material needs (ideal
+geometries; mirror images counted together; all structures checked against their known distances and coordinations).</p>
+<table><tr><th>material</th><th>atom cells</th><th>kinds</th></tr>
+<tr><td>fcc metals (Cu, Al, Ni)</td><td>rhombic dodecahedron</td><td>1</td></tr>
+<tr><td>hcp and mixed close-packed metals (Mg, Zn, Ti; La, Sm, Co)</td><td>rhombic and trapezo-rhombic dodecahedra</td><td>at most 3</td></tr>
+<tr><td>cubic perovskite (BaTiO<sub>3</sub>)</td><td>three sites (the Ti cell a cube)</td><td>4</td></tr>
+<tr><td>graphite (Bernal AB, rhombohedral ABC)</td><td>two flat sites (with octagons)</td><td>7</td></tr>
+<tr><td>ice I and SiC polytypes (2H to 33R)</td><td>four oxygen-type cells</td><td>8</td></tr>
+<tr><td>gas hydrates sI and sII</td><td>Frank–Kasper cages 5<sup>12</sup>, 5<sup>12</sup>6<sup>2</sup>; 5<sup>12</sup>, 5<sup>12</sup>6<sup>4</sup></td><td>8 each</td></tr>
+<tr><td>cubic Laves phase (MgCu<sub>2</sub>)</td><td>Z12, Z16</td><td>8</td></tr>
+<tr><td>MoS<sub>2</sub> (2H, 3R); hexagonal perovskites (2H, 6H)</td><td>two or more sites</td><td>11–13</td></tr>
+<tr><td>hexagonal Laves phase (MgZn<sub>2</sub>)</td><td>Z12 (two sites), Z16</td><td>28</td></tr></table>
+<p>For the Frank–Kasper cells, which have twelve pentagons and h hexagons (Z12, Z14, Z15, Z16), the count of pieces is simply 60 + 6h:
+60, 72, 78 and 84. Coordination sequences computed from the same structures reproduce the known OEIS entries for MgCu<sub>2</sub>
+(A009930, A009931), MgZn<sub>2</sub> (A009937 to A009939) and the ReO<sub>3</sub> net of cubic perovskite (A066394, A066714).</p>
+<p class="hook">One piece, cut a few ways, builds metals, ice, graphite and gas hydrates alike; the number of cuts measures how symmetric the crystal is.</p>
+
+<h2>6. The satellite papers</h2>
 <p><b>Ice stackings:</b> the four oxygen cells of every cubic/hexagonal ice stacking, exactly; the hexagonal cell is DICTO's
 three-heptahedra solid; a keep-and-swap rule and a key with which the cells assemble exactly the stackings. <b>Metal stackings:</b> the RD and
 the TRD, with the lattice tuned off the ideal ratio (as in magnesium and zinc) and one pole mark on the between-layer rhombi, assemble exactly
 the close-packed stackings; no linear tuning can replace the mark. <b>Frustruus:</b> where two orders meet at incommensurable scales,
 bounded (Cellular-Frustruus) or open (Network-Frustruus, the meteorite taenite | kamacite interface and its approximant patches).</p>
 
-<h2>6. Contributions</h2>
+<h2>7. Contributions</h2>
 <p>The shear rule and the eighteen-kind theorem; the census; the Bain line read as the rhombic dodecahedron reforming into truncated octahedra
 with odd hexagons; DICTO FCC placed as a golden-sheared fcc and the zone parallel with the Bain elongated dodecahedra. The directions are
-DICTO's; computations and proofs with Claude (Anthropic). Credited: Fedorov (the five types), Selling (reduction), Bain (the path),
+DICTO's; computations and proofs with Claude (Anthropic). Credited: Fedorov (the five types), Frank and Kasper (the coordination polyhedra), the gas-hydrate and Frank–Kasper cage correspondence (classical), Selling (reduction), Bain (the path),
 Grünbaum (2010, the regular-hexagon elongated dodecahedron), Goldberg (7-XVI). Built on #126, #127, #102.</p>
 </body></html>
