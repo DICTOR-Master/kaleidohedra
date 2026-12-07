@@ -77,3 +77,14 @@ five-fold 1.527864046 (6 - 2√5?), three-fold (8) 5/3, three-fold (12) 4/√5, 
 its faces lie at 3/φ and 5/φ² x the plane bases, plus 12 faces (distance 2√2) in directions outside the cycle's 31.
 So neither planes nor corners on the phi ladder can touch it: the Sunstar lives on a scale of 3 and 5, not of φ. This explains
 why gap (d) needs the off-ladder octahedron (factor 3). Status: float, scoped (convex; cycle directions under Th; k = -1..3).
+
+## The space itself: harmonics and sonar (DICTO: "maybe the space itself is an expression of something valuable"; "harmonic and spherical sonar")
+scripts/gap_d_harmonic.py (FINAL ok; quadrature 160 x 320, volume agrees to 2e-5 relative): the space = hull(Sunstar) − D0,
+volume 100.19 (hull 114.6667 [344/3?] − D0 14.4721), 87.4% of the hull.
+Harmonic fingerprint of its angular mass, split into the icosahedral average (120 elements) and the rest (cubic, Th only):
+apart from the constant term (l = 0, 98.6% of the power), the SHAPE of the space is ~91% cubic: cubic power at l = 4 (0.0049),
+6 (0.0010), 8 (0.0059), 10, 12, 16; icosahedral only at l = 10, 12, 16 (0.0012 together). The strongest terms are l = 4 and 8,
+which an icosahedral shape cannot have. Sonar (echo delay = thickness along each ray): thinnest 1.156 along the cube diagonals
+(D0's cube corners, nearest the hull), thickest 1.824 towards (0.30, 0.30, −0.90). Figure figures/gap_d_harmonic.png.
+Reading: the space between the φ ladder (D0) and the Sunstar is where cubic order meets icosahedral order; its shape is almost
+entirely the cubic signal. Float; exact volume and the cubic share's exact form not yet derived.
