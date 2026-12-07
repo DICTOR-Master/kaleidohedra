@@ -143,3 +143,10 @@ contacts cc|hc, cc|hh, ch|hh outright; hc|hc and hc|hh are legal only across a v
 **Minimal key:** horizontal faces already carry the first letter by shape (nine-gon = h, hexagon = c) once horizontal and slanted
 hexagons are told apart; each slanted hexagon needs a two-part SWAP key, half for the own letter and half for the neighbour's, placed so
 that the halves face each other crosswise on contact. (A "swap" in DICTO's sense: memory swaps-everywhere.)
+
+## The swap key, checked over every contact (scripts/ice_key_check.py, FINAL ok; exact combinatorics)
+Key on each slanted hexagon: bumps shaped by the cell's OWN letter on the far half, sockets shaped by its NEIGHBOUR letter on the near
+half; no bumps on horizontal faces. Over all 10 cell pairs x 12 matchings: the key fits exactly the 3 legal sideways contacts
+(cc|cc, ch|hc, hh|hh) and none of the 7 others. So the 4 keyed oxygen cells can assemble only the bonds of real ice stackings.
+Next: build the keyed cells geometrically (bumps as small pyramids/sockets, volume-neutral) and render; then a growth test (random
+legal assembly layer by layer) to confirm every assembly the keys allow is a real stacking.
