@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>DICTO Heptahedra Build Every Crystal Lattice</title>
+<link rel="stylesheet" href="../paper.css">
+<style>table { font-size: 8.4pt; max-width: 100%; border-collapse: collapse; margin: 2mm 0 } td,th{padding:1px 5px; vertical-align: top; border-bottom: 0.3pt solid #ccc} th{text-align:left}
+p.hook{font-style:italic;color:#4a3f2a;border-left:2px solid #c9a24a;padding-left:3mm} .thm{border-left:3px solid #b8962e;padding-left:3mm;margin:3mm 0}
+code{font-size:8.4pt} pre.lean{font-size:7.6pt;white-space:pre-wrap;background:#f2efe8;padding:5px 7px;border-radius:3px;overflow-wrap:anywhere}
+figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#333}
+.status{border:2px solid #a00;border-radius:2mm;padding:2mm 3mm;margin:3mm 0;font-size:9pt;color:#300;background:#fff6f6}</style>
+</head><body>
+<img class="watermark" src="../dicto-logo.png" alt="">
+<img class="logo" src="../dicto-logo.png" alt="DICTO">
+<h1>Four Cells Build Every Ice Stacking<br><span style="font-size:0.72em;font-weight:normal">DICTO Heptahedra, a Keep-and-Swap Rule, and a Key That Admits Only Real Ice</span></h1>
+<h1>DICTO Heptahedra Build Every Crystal Lattice<br><span style="font-size:0.72em;font-weight:normal">At Most Eighteen Kinds, One for fcc; the Bain Line and a Golden Shear</span></h1>
+<div class="meta"><b>DICTO</b> · draft, 7 December 2026 · with Claude (Anthropic).</div>
+<div class="status"><b>Status (draft notes, deleted at publication).</b> Parent paper of the crystal heptahedra; children: ice stackings (draft),
+metal stacking key, Frustruus. Census and maps in floats except where marked; Theorem 2's bound proved below; ED #18 open (Kaleidohedra data);
+Fable review before publishing, on DICTO's word.</div>
+
+<p><b>Known, new, and the question.</b> Every non-flat tetrahedron with three corners cut off at a third fills space (#126, DICTO
+heptahedra; the class is Goldberg's 7-XVI); one regular piece builds every cubic and hexagonal stacking of diamond (#127). Every lattice has a
+Voronoi cell of one of Fedorov's five types. We show that <b>every lattice is built from DICTO heptahedra</b>, that its own cell needs <b>at most
+eighteen kinds</b>, attained by the general lattice and falling to one for fcc and simple cubic and two for bcc, and we follow the heptahedra
+along two routes out of fcc: the Bain stretch to bcc and DICTO's golden shear (DICTO FCC). The question answered: how few kinds of one
+space-filling piece build any crystal lattice?</p>
+
+<h2>1. The shear rule</h2>
+<div class="thm"><b>Proposition 1.</b> A linear image of a tiling by DICTO heptahedra is a tiling by DICTO heptahedra.</div>
+<p><i>Proof.</i> The cut points lie a third of the way along edges, and linear maps keep those ratios; the image of the cut tetrahedron is
+the cut image tetrahedron. Since every lattice is a linear image of fcc, cutting fcc's rhombic dodecahedra and mapping them tiles every lattice.</p>
+
+<h2>2. The census</h2>
+<div class="thm"><b>Theorem 2.</b> Cut from its own Voronoi cell (centre cones, faces split at the foot of the perpendicular), every lattice
+needs at most eighteen kinds of DICTO heptahedron, mirror images counted together; the general (triclinic) lattice needs eighteen.</div>
+<p><i>Proof.</i> A lattice's cell is a parallelohedron; the side counts of its faces add up to at most 72 (the truncated octahedron: six
+squares, eight hexagons). The cell's point symmetry x ↦ −x and, for each face, the half-turn about the axis through the centre and the
+face's centre (Voronoi faces are centrally symmetric about that point) generate a group of order four that acts on the pieces without
+fixed pieces; so there are at most 72/4 = 18 kinds. The triclinic lattice attains it (census).</p>
+<table><tr><th>lattice</th><th>cell</th><th>pieces</th><th>kinds</th></tr>
+<tr><td>triclinic P</td><td>truncated octahedron</td><td>72</td><td>18</td></tr><tr><td>monoclinic P / C</td><td>hexagonal prism / truncated octahedron</td><td>36 / 72</td><td>9 / 11</td></tr>
+<tr><td>orthorhombic P / C / I / F</td><td>box / prism / TO / TO</td><td>24 / 36 / 72 / 72</td><td>6 / 6 / 6 / 7</td></tr>
+<tr><td>tetragonal P / I</td><td>box / TO</td><td>24 / 72</td><td>3 / 4</td></tr><tr><td>trigonal R</td><td>RD type</td><td>48</td><td>3</td></tr>
+<tr><td>hexagonal P</td><td>hexagonal prism</td><td>36</td><td>3</td></tr><tr><td>cubic P / I / F</td><td>cube / TO / RD</td><td>24 / 72 / 48</td><td>1 / 2 / 1</td></tr></table>
+<p class="hook">The fewer kinds a lattice needs, the more symmetric it is: one for fcc and simple cubic, eighteen for the general lattice.</p>
+
+<h2>3. The Bain line</h2>
+<p>Body-centred tetragonal lattices join bcc (c/a = 1) to fcc (c/a = √2). For every 1 ≤ c/a &lt; √2 the cell is a truncated octahedron
+whose hexagons alternate long and short edges (ratio 1.20 at c/a 1.05, 42.6 at 1.40); at √2 the short edges vanish and it becomes the
+rhombic dodecahedron (the bct cell type is classical: Fedorov). Beyond √2 it is an elongated dodecahedron, the line of DICTO's Bain EDs.
+Figure 1 shows the line with Hybrid-Vacuus pits in the hexagon faces and hybrid stars on the four-sided faces.</p>
+<figure><img src="figures/bain_path.png" alt=""><figcaption>Figure 1. The Bain line, bcc to fcc.</figcaption></figure>
+
+<h2>4. The golden shear</h2>
+<p>DICTO FCC, the skewed rhombic dodecahedron found with Kaleidohedra (DICTO's engine for shearing and searching lattices), is the zonohedron
+on four golden blue-strut directions (angles 60°, 60°, 60°, 72°, 72°, 72°) with g<sub>4</sub> = −φg<sub>1</sub> − φg<sub>2</sub> − g<sub>3</sub>. It tiles
+space by translations (direct check: volume ratio 1, every sample point covered once): a golden-sheared fcc, Selling parameters
+(1, 1, 0, 0, 1/φ, 1/φ). DICTO's skewed elongated dodecahedron #16 also tiles by translations; its fifth zone is g<sub>1</sub> + g<sub>2</sub>, the
+sum of two zones, just as the Bain elongated dodecahedron's fifth zone is the sum of two of the RD's zones. (#18 is open.)</p>
+
+<h2>5. The children</h2>
+<p><b>Ice stackings</b> (draft): the four oxygen cells of every cubic/hexagonal ice stacking, exactly; the hexagonal cell is DICTO's
+three-heptahedra solid; a keep-and-swap rule and a key with which the cells assemble exactly the stackings. <b>Metal stackings:</b> the RD and
+the TRD, with the lattice tuned off the ideal ratio (as in magnesium and zinc) and one pole mark on the between-layer rhombi, assemble exactly
+the close-packed stackings; no linear tuning can replace the mark. <b>Frustruus:</b> where two orders meet at incommensurable scales,
+bounded (Cellular-Frustruus) or open (Network-Frustruus, the meteorite taenite | kamacite interface and its approximant patches).</p>
+
+<h2>6. Contributions</h2>
+<p>The shear rule and the eighteen-kind theorem; the census; the Bain line read as the rhombic dodecahedron reforming into truncated octahedra
+with odd hexagons; DICTO FCC placed as a golden-sheared fcc and the zone parallel with the Bain elongated dodecahedra. The directions are
+DICTO's; computations and proofs with Claude (Anthropic). Credited: Fedorov (the five types), Selling (reduction), Bain (the path),
+Grünbaum (2010, the regular-hexagon elongated dodecahedron), Goldberg (7-XVI). Built on #126, #127, #102.</p>
+</body></html>

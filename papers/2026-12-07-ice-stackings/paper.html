@@ -20,12 +20,13 @@ builds, axioms <code>propext</code> only; Palomar comparator setup not yet done.
 two ways: hexagonal stacking (ice Ih) or cubic stacking (ice Ic). Ice frozen fast from supercooled water or vapour mixes the two at
 random (stacking-disordered ice), and the stacking of any such crystal is written as a word in the letters h and c (the notation of
 Jagodzinski), as in DICTO's earlier papers on the tetrahedral networks of every close-packed stacking (#102, <i>The Loop Equality</i>)
-and on the c/h stacking words (#40 and its series). The cubic oxygen cell (the Voronoi cell of the diamond network) is the classical triakis truncated tetrahedron. We give
+and on the c/h stacking words (#40 and its series). DICTO's #127 showed that one heptahedron, the regular Conway–Torquato piece,
+builds every cubic and hexagonal stacking of diamond (the same network as ice), each piece telling its own layer. The cubic oxygen cell (the Voronoi cell of the diamond network) is the classical triakis truncated tetrahedron. Here we turn from pieces to cells. We give
 <b>all four oxygen cells</b> that occur in any cubic/hexagonal stacking, exactly; we show that the hexagonal-ice cell is DICTO's
 three-heptahedra solid, built from three of the space-filling heptahedra of #126; we find the contact rule of the cells (keep the
 first letter across a vertical bond, swap the letters across a sideways bond); and we give a key on one face type with which the four
 cells assemble into <b>exactly the ice stackings, every one of them and nothing else</b>. The question answered: can a finite set of
-pieces build every ice stacking and only those? Yes: four keyed cells, or 15 keyed kinds of DICTO heptahedron.</p>
+pieces build every ice stacking and only those? Yes: four keyed cells. (For pieces rather than cells, #127 already gives one heptahedron for every stacking.)</p>
 
 <h2>1. The four oxygen cells</h2>
 <p>We use the ideal geometry (in-layer spacing a = 1, c/a = √(8/3), every oxygen bonded to four others at equal distance 3c/8). A layer is
@@ -98,8 +99,9 @@ study.</p>
 <h2>6. Heptahedra for every stacking</h2>
 <p>Cut every cell into its centre cones (apex at the oxygen, each face split from the foot of the perpendicular) and each cone as in #126.
 Then, exactly (corner matching with the kept corner fixed; mirror images counted together; <code>exact_kinds.py</code>):</p>
-<div class="thm"><b>Proposition 5.</b> Seven shapes of DICTO heptahedron build the oxygen cells of every ice stacking (60, 48, 54 and 54
+<div class="thm"><b>Proposition 5.</b> Cut into their centre cones, the four oxygen cells need seven shapes of DICTO heptahedron (60, 48, 54 and 54
 per cell); with the key's marks, fifteen keyed kinds build exactly the real stackings. All squared edge lengths are rational (a = 1).</div>
+<p>This is a statement about the cells. A different decomposition, #127's, builds every stacking from a single heptahedron.</p>
 
 <h2>7. Scope</h2>
 <p>Only the ideal geometry and the oxygen positions enter, so the cells, the rule and the key hold unchanged for every tetrahedral network
@@ -107,12 +109,12 @@ stacked in cubic and hexagonal layers: diamond and lonsdaleite, the polytypes of
 hexagonal polytypes of silicon and germanium. Close-packed metals stack differently (their cells are the rhombic and trapezo-rhombic
 dodecahedra). Hydrogen positions and real distortions from the ideal geometry are outside this paper.</p>
 
-<h2>8. Contributions and sources</h2>
+<h2>8. Contributions</h2>
 <p><b>Contributions.</b> The four exact oxygen cells and the volume exchange of the mixed pair; the identification of the hexagonal-ice cell
 with DICTO's three-heptahedra solid; the flat-sheet/interlocking picture of the junctions; the keep-and-swap rule; the key and Theorem 4
 with its machine-checked core; the heptahedron counts. The questions and directions are DICTO's; the computations and proofs were
 done with Claude (Anthropic).</p>
-<p><b>Earlier DICTO papers built on.</b> #126 (the heptahedra), #40 and its series (c/h stacking words), #102 (the tetrahedral network of every
+<p><b>Earlier DICTO papers built on.</b> #127 (one heptahedron in every diamond stacking), #126 (the heptahedra), #40 and its series (c/h stacking words), #102 (the tetrahedral network of every
 close-packed stacking).</p>
 <p><b>Credited.</b> The h/c stacking notation (Jagodzinski); the triakis truncated tetrahedron as the diamond cell (classical); the second
 neighbour shells of ice Ic and Ih, cuboctahedron and anticuboctahedron, which differ by a 120° turn (as described in arXiv 1805.02619);

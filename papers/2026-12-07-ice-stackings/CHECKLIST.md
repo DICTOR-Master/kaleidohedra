@@ -5,6 +5,6 @@
 - [ ] Fable review (DICTO: before publishing, on his word)
 - [ ] Lean: Palomar comparator setup (Challenge/Solution split, fresh-clone preflight) if a Palomar entry is wanted
 - [x] crosscheck: #102 (Loop Equality, every close-packed tetrahedral network), #40 series (c/h words), #126 cited
-- [ ] Concordance entry
-- [ ] house style: Contributions close heading (build warning); Winston pass
+- [x] Concordance entry (waiting list, 7 Dec)
+- [x] Contributions heading; [ ] Winston pass
 - [ ] DICTO read ok -> release (Zenodo + public Lean repo only on his word)
