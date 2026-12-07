@@ -439,3 +439,4 @@ PLAN 7 Dec 2026 (DICTO): when Entry 5 gets its A-number, edit A403291 (if still 
 CANDIDATES 8 Dec 2026: 8H SiC gives four new sequences (studies/2026-12-07-oeis-entry4-6H README, sic8h.py); prepare later, one or two at a time.
 NOTE 8 Dec 2026 (DICTO): OEIS lets you reserve several A-numbers; reserved numbers expire after about a month. Plan for the 8H set: checks first (second method to n = 200, g.f., bond directions), THEN reserve (all four, or two at a time if the queue is slow), then submit as slots open; worksheets with the real numbers cross-referencing each other.
 STATUS 8 Dec 2026 (DICTO): three more sequences APPROVED; 10 published OEIS sequences in all. (Which three: to record by number when DICTO gives them; likely A403066, A403291 and the third then in review.) Queue clear: Entry 5 can be submitted; then the 8H set (reserve four numbers).
+STATUS 8 Dec 2026 (DICTO): A403005 (4H hexagonal-layer atoms) is one of the three approved today.
