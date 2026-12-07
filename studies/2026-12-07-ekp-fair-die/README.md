@@ -114,3 +114,5 @@ Names (DICTO 7 Dec 2026, settled): the space = **Frustruus (D0, Sunstar)**; its 
   five-fold 6 − 2√5 = 4/φ²; three-fold (8) 5/3; three-fold (12) 4/√5; two-fold (6) 3/φ; two-fold (24) 8√5 − 16 = 8/φ³.
   None is a power of φ: each carries an integer factor 4, 3 or 8, or a 5/3 or 4/√5. So the root cause of gap (d) is exact:
   the Sunstar's envelope sits on the cycle's axes at integer multiples of φ-steps, never on the φ ladder itself.
+
+Names (DICTO, 7 Dec, settled): Frustruus (D0, Sunstar) is a **Cellular-Frustruus**; its parts are Frustruus-Rooms. (The open crystal-interface kind is the Network-Frustruus: study 2026-12-07-meteorite-interface.)

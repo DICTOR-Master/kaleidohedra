@@ -19,3 +19,5 @@ dislocations. Caveats: the interface gap (mean of the two layer spacings) and th
 numbers, is the result.
 Lead: near-coincidence sizes where the moire almost repeats would give "approximant" interfaces with a finite cell set (cf. the
 quasicrystal approximant item); and whether a relaxed, periodic interface admits a key like ice's.
+
+Names (DICTO, 7 Dec, settled): this interface is a **Network-Frustruus** (open, between extended networks of incommensurable orders); gap (d) of the stellation cycle is a **Cellular-Frustruus**. Commensurate meetings (ice stacking changes) are not a Frustruus.
