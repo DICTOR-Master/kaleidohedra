@@ -101,7 +101,7 @@ stellation-cycle write-up (DICTO decides).
 scripts/gap_d_octant.py (FINAL ok; a printed 'corner sets' flag was unconditional and has been removed: only the volume test is a check):
 the three coordinate planes (Pacioli's planes = the octahedron's Vacuus) cut the space into 8 pieces of equal volume 12.524316
 (x 8 = 100.194531 = the space). Equal volume is checked; congruence follows from Th (3-fold turn and coordinate reflections), not separately checked.
-One piece: 13 outer faces on the Sunstar's hull (one triangle on the three-fold plane x+y+z = 5/√3 x ..., twelve quadrilaterals), 9
+One piece: 13 outer faces on the Sunstar's hull (one triangle on the three-fold plane x+y+z = 5 (distance 5/√3), twelve quadrilaterals), 9
 inner quadrilaterals facing D0, and 3 cut faces on the coordinate planes (each a pentagon outline minus a quadrilateral where D0
 meets the plane). It is non-convex: a shell-like cap over one eighth of D0. Figure figures/gap_d_octant.png.
 Reading: the cut faces carry no material: the octahedron's Vacuus planes divide the void into 8 equal rooms.
