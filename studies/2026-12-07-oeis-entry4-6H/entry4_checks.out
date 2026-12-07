@@ -1,0 +1,8 @@
+method 1 = method 2 at all 12 atoms to n = 200 : True
+layer types: hcchcc | cubic atoms bonded to an h bilayer: [(1, 0), (2, 1), (4, 0), (5, 1)]
+those atoms give one sequence: True | ENTRIES.md data (n = 0..57) equal: True
+g.f. in ENTRIES.md matches to n = 200 : True
+negative control: the other cubic atoms give a different sequence: True (1, 4, 12, 24, 43, 67, 96, 130, 169, 213, 264, 319)
+DATA (for the worksheet): 1,4,12,25,43,66,96,129,169,214,264,319,380,445,516,592,673,759,852,948,1051,1159,1272,1390,1514,1642,1776,1915,2059,2208,2364,2523,2689,2860,3036,3217,3404,3595,3792,3994,4201,4413,4632,4854,5083,5317,5556,5800,6050,6304,6564
+FINAL ok
+[exit 0]
