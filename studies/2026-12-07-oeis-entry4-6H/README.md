@@ -16,3 +16,8 @@ empirical g.f. numerator(degree 18, palindromic) / ((1-x)^2 (1-x^16)), checked t
 cubic atoms whose interlayer bonds go to the HEXAGONAL bilayer (like A403291); class "1,4,12,24,43,65,..." = cubic atoms beside h bonded to
 the next CUBIC bilayer; "1,4,12,24,42,64,92,124,162,208" = hexagonal atoms; "1,4,12,24,42,66,96,130" = middle cubic atoms (both bonds to c).
 Ready for worksheets once DICTO reserves four numbers.
+
+Third method, from the heptahedron model (studies/2026-12-07-ice-heptahedra/scripts/cells_count.py, FINAL ok; control 3C = diamond
+1,4,12,24,42,64,92): cells counted shell by shell, neighbours = cells sharing a face with >= 6 corners (the bond faces), no bond lengths
+used. 8H: the same four classes and the same terms to n = 6 (1,4,12,24,43,65,94 / 1,4,12,25,43,66,94 / 1,4,12,24,42,64,92 /
+1,4,12,24,42,66,96). Limited to n = 6 by the patch (lateral range 4); enough to confirm that the model's cells give the sequences.
