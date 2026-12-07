@@ -44,3 +44,13 @@ free parameter than a fair die of fixed shape has. The 5/3 and 4/√5 recognitio
 Nested pair (DICTO: "one in and one out"; scripts/gap_d_pair.py, float): inner die touching D0, outer die touching the hull.
 Inner d18 (1.6802) in outer d20 (2.4621): inner could grow to 1.9060, so room is left. Inner d20 (1.7780) in outer d18 (2.2940):
 inner could grow to 1.8791, so room is left. Neither order makes the dice touch each other: the pair does not close gap (d).
+
+## Reverse-engineering gap (d) (DICTO: "reverse engineer the gaps to seed the solid that is required")
+scripts/gap_d_seed.py: every polyhedron from the cycle's plane directions under Th (orbits five-fold 12, three-fold 8 + 12,
+two-fold 6 + 24), each orbit absent or at phi^k x its ladder base (D0 inradius, I0 inradius, midsphere phi), k = -1..3:
+**0 polyhedra** hold D0 and sit inside the Sunstar's hull touching both. Positive control (gap_d_control.py, FINAL ok): the known
+octahedron |x|+|y|+|z| <= 3 (off the ladder, 3/phi^2) passes the same tests. The k range is effectively complete: k <= -1 cuts into
+D0 in every orbit, and k >= 2 puts the planes outside the hull (radius at most 3.32), so they act as absent.
+**Result (float, scoped):** with the cycle's planes under Th at phi-step distances, gap (d) cannot be closed by one convex solid.
+The fit needs the off-ladder factor 3 (as the octahedron shows). To release: exact containment in Q(sqrt5) and a check of the
+k <= -1 / k >= 2 argument per orbit; scope excludes chiral T solids, other plane directions, and non-convex stars.
