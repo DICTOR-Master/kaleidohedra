@@ -67,3 +67,13 @@ Both dice's heptahedra grow by DICTO's shell rule with NO collisions through she
 - d18: core 96; shells 288, 576, 960 new (= 96 x 3, 6, 10); 1920 total.
 - d20: core 108; shells 324, 648, 1080 new (= 108 x 3, 6, 10); 2160 total.
 Same triangular-number law as the dodecahedron (60 x) and the Penta-die (360 x).
+
+## Gap (d), polar search and the root cause (DICTO: "polar reverse the dice and the Vacuus-Solids")
+Polarity in the cycle's sphere (radius phi) turns phi-step planes into phi-step corners; the Vacuus-Solid's polar is the
+Vacuus-Polaris (#123 §7). scripts/gap_d_polar.py: hulls of phi-step corners on the cycle's axes (7775 combinations): 767 inside the
+Sunstar's hull, 498 of those hold D0, **0 touch the hull**.
+Root cause (gap_d_axes.py): the Sunstar's hull crosses every axis of the cycle OFF the ladder, at (float recognitions, unchecked)
+five-fold 1.527864046 (6 - 2√5?), three-fold (8) 5/3, three-fold (12) 4/√5, two-fold (6) 3/φ, two-fold (24) 1.888543820 x base;
+its faces lie at 3/φ and 5/φ² x the plane bases, plus 12 faces (distance 2√2) in directions outside the cycle's 31.
+So neither planes nor corners on the phi ladder can touch it: the Sunstar lives on a scale of 3 and 5, not of φ. This explains
+why gap (d) needs the off-ladder octahedron (factor 3). Status: float, scoped (convex; cycle directions under Th; k = -1..3).
