@@ -32,3 +32,14 @@ Direct tiling test (translates by the lattice of the cell's face translations; v
 - DICTO skewed ED #18: inconclusive (my choice of three translations gave a sub-volume; the metric solver also found none). Kaleidohedra,
   DICTO's engine for shearing and searching lattices, catalogued it (TARGETS.md #18): check against its own lattice data next.
 The "unimodular" criterion (equal triple volumes) was misapplied: the skewed RD tiles although its triple volumes differ (0.5, 0.809).
+
+## Is the golden shear a copy of the Bain picture? (scripts/parallel.py, FINAL ok)
+- Bain line (bct), Selling: c/a 1 -> (1,1,1,1,1,1) TO; 1.2 -> (0.389×2, 1×4) TO; √2 -> (0,0,1,1,1,1) RD; 1.6 -> (0, 0.28, 1×4) ED;
+  2 -> (0, 1×5) ED; 2.5 -> (0, 0.471×4, 1) ED. DICTO FCC (0,0,1/φ,1/φ,1,1) and ED #16 (0,1/φ×3,1×2) are NOT on the Bain line and not
+  a rescaled copy of it: the parallel is not one of proportions.
+- **Exact structural parallel (zones):** the Bain ED's fifth zone (the 4-fold axis) is the SUM of two of the RD's directions
+  (z ∝ g2 + g3, using g1 + g2 + g3 + g4 = 0); DICTO's skewed ED #16's fifth zone is E16 = g1 + g2, the sum of two of the skewed RD's
+  directions (coefficients exactly 1, 1, 0). So ED #16 is built from DICTO FCC exactly as the Bain ED is built from the RD: add the sum of
+  two zone directions as a fifth zone.
+- ED #18's fifth zone is E18 = g2 + (1/φ) g3: not such a sum, consistent with its failing the direct tiling test with the shortest
+  translations; settle with Kaleidohedra's lattice data.
