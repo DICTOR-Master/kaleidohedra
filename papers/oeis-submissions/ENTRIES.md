@@ -431,3 +431,4 @@ Add with "edit" on each entry. Signature at the end: "- _DICTO_, Nov 07 2026" (o
 STATUS 7 Dec 2026 (DICTO): A403003 (Samson's fixed-shape ratio 2/(3*(2^(1/3) - 1)) = 2.5648814012...) PUBLISHED in the OEIS.
 
 STATUS 7 Dec 2026: Entry 4 final text checked with DICTO (worksheet https://claude.ai/artifact/QnMN2CFxmfqFdHca5uu5QM; checks studies/2026-12-07-oeis-entry4-6H FINAL ok); A400949 ACCEPTED; A403066 still proposed. Entry 4 ready to submit; Entry 5 worksheet built (entry5-6H.html), checks FINAL ok, waits for the second slot.
+STATUS 7 Dec 2026 (DICTO): holding Entries 4 and 5 until the pending similar 6H entry (A403066) clears review, so any editor point can be applied to both before submitting.
