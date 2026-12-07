@@ -107,3 +107,10 @@ meets the plane). It is non-convex: a shell-like cap over one eighth of D0. Figu
 Reading: the cut faces carry no material: the octahedron's Vacuus planes divide the void into 8 equal rooms.
 
 Names (DICTO 7 Dec 2026, settled): the space = **Frustruus (D0, Sunstar)**; its 8 parts cut by the octahedron's Vacuus planes = **Frustruus-Rooms**; 'sector' is kept for the 24 smallest symmetry pieces.
+
+## Frustruus (D0, Sunstar), EXACT (job frustexact, scripts/frustruus_exact.py, FINAL ok; facets checked exactly against all points)
+- Volumes: Sunstar hull 344/3; D0 10 + 2√5; **Frustruus 314/3 − 2√5** (= 100.19453); **Frustruus-Room 157/12 − √5/4** (= 12.52432).
+- Where the hull crosses each cycle axis, as a multiple of the ladder base (exact; float guesses confirmed):
+  five-fold 6 − 2√5 = 4/φ²; three-fold (8) 5/3; three-fold (12) 4/√5; two-fold (6) 3/φ; two-fold (24) 8√5 − 16 = 8/φ³.
+  None is a power of φ: each carries an integer factor 4, 3 or 8, or a 5/3 or 4/√5. So the root cause of gap (d) is exact:
+  the Sunstar's envelope sits on the cycle's axes at integer multiples of φ-steps, never on the φ ladder itself.
