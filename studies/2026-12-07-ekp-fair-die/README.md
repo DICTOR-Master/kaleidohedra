@@ -12,3 +12,12 @@ angle 4π/N from the centre. Script `scripts/ekp_fair.py` (double precision, bre
 Both EKP lines have exactly one fair member with all faces present on mu in [0.5, 3]. Status: FLOAT ONLY. Before any claim:
 exact values (high precision + minimal polynomial, as fair_line.py does), face shapes, and a prior-art check (fair d18/d20 designs).
 With Claude (Anthropic).
+
+## Our own catalogue first (DICTO: "what about our own catalogue")
+Both dice are ALREADY in our catalogue: study 2026-11-18-fair-32-die, Part 6 (mixed lines, 18 Nov 2026).
+- dodecahedron + cube (18 faces) = C∩D, mu_f 1.0384442830 (cube at 1) = 1/0.962978964170 here. Exact: minimal polynomial of mu
+  degree 48 (Part 7, exact_cd.py).
+- dodecahedron + octahedron (20 faces) = O∩D, mu_f 1.0265315223 = 1/0.974154205934 here. Exact: R/r = 8 - 3√5,
+  mu² = (65 - 22√5)/15; theta = π/5.
+New here is only the reading: these are the fair dice of the EKP cell (#8): the cell's dodecahedron with its own cube or octahedron
+in Euclid's position. Job ekpexact (cross-check) left to finish; no new claim.
