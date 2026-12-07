@@ -105,3 +105,5 @@ One piece: 13 outer faces on the Sunstar's hull (one triangle on the three-fold 
 inner quadrilaterals facing D0, and 3 cut faces on the coordinate planes (each a pentagon outline minus a quadrilateral where D0
 meets the plane). It is non-convex: a shell-like cap over one eighth of D0. Figure figures/gap_d_octant.png.
 Reading: the cut faces carry no material: the octahedron's Vacuus planes divide the void into 8 equal rooms.
+
+Names (DICTO 7 Dec 2026, settled): the space = **Frustruus (D0, Sunstar)**; its 8 parts cut by the octahedron's Vacuus planes = **Frustruus-Rooms**; 'sector' is kept for the 24 smallest symmetry pieces.
