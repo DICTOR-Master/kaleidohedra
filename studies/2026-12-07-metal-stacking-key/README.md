@@ -39,3 +39,8 @@ face must be carried by a mark (or a non-linear deformation of the faces).
 
 ## Lean (lean/Metal.lean, in the DictoIce project): DictoMetal.layers_uniform (in-plane keep + connected layers -> every layer one letter),
 word_is_labelling (letters free), no_keep_mixed (negative control). See build line in the session log; parent draft and ice checklist next.
+
+## Stage 2: close-packed metal polytypes (scripts/metal_polytypes.py, FINAL ok; RD control 1 kind)
+RD (c layer): 48 heptahedra, 1 kind. TRD (h layer): 48 heptahedra, 3 kinds, one of them the RD's. So EVERY close-packed metal stacking
+needs at most 3 kinds of DICTO heptahedron: fcc (Cu, Al, Ni) 1; hcp (Mg, Zn, Ti) 3; dhcp (La, Pr, Nd; (22)) 3; 9R (Sm; (21)3) 3; Co mixed 3.
+(Compare ice / SiC tetrahedral networks: 8 shapes; Laves C15 8, C14 28.)
