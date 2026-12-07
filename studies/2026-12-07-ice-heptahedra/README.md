@@ -171,3 +171,10 @@ reading, the key. To do for a paper: exact cells, the connectedness argument wri
 hexagonal-then-cubic: 16 corners, 13 faces (one nine-gon), **97√2/384**. cubic-then-hexagonal: 15 corners, 14 faces, **95√2/384**.
 The two mixed cells differ from the pure volume by exactly ±√2/384 and always occur in pairs, so the density is unchanged: at every
 stacking change, volume √2/384 passes from one cell to its partner. (An earlier run's check wrongly demanded four equal volumes.)
+
+## Step 2 verified (scripts/ice_connect.py, FINAL ok): cubic, hexagonal and random junctions: every layer's upper atoms connected through
+the next layer's lower atoms; 4 bonds per atom; each lower atom has 3 sideways bonds down. The layer-coherence step of the proof holds.
+
+## Step 3: keyed cells rendered (scripts/render_keyed.py; figures/ice_cells_keyed.png). Bumps (own letter) and sockets (neighbour letter) on
+the slanted hexagons, h tall red, c low blue; horizontal faces unkeyed. Drawn as pyramids; a manufactured version needs exact
+volume-neutral key shapes. (The plot occasionally fails with a NaN axis error and is retried.)
