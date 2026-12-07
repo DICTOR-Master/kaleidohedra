@@ -34,7 +34,7 @@ stackings, each fixed by two letters; that the hexagonal-ice cell is DICTO's thr
 heptahedra of #126 [11]; that the cells obey a contact rule (keep the first letter across a vertical bond, swap the letters across a
 sideways bond); and we give a key on the slanted bond hexagons, defined on their real corners, that fits exactly the three sideways contacts
 of real ice. On the bond graph of a stacking, keep and swap admit exactly the stacking words (Theorem 4, with a machine-checked core). The
-question answered: can a finite set of keyed cells carry a matching rule whose solutions on the layered bond graph are exactly the ice
+question answered: can a finite set of keyed cells carry a matching rule whose solutions on the bond graph of a stacking are exactly the ice
 stackings? Yes: four keyed cells. Whether every face-to-face assembly of the keyed cells must have that bond graph is left open (§5).</p>
 
 <h2>1. The four oxygen cells</h2>
@@ -71,14 +71,14 @@ hexagons blue).</figcaption></figure>
 <p>A DICTO heptahedron (#126 [11]) is a tetrahedron with three of its corners cut off at a third, the fourth kept; every one fills space
 (#126, Corollary 2; the general class is Goldberg's 7-XVI [6]). In the triangular bipyramid (two regular tetrahedra on a common face), the
 three heptahedra round one apex, coned from the bipyramid's centre, form a convex solid with 15 corners and 11 faces (study
-2026-12-03-three-piece-solid, where it was shown to fill space with two copies).</p>
+2026-12-03-three-piece-solid, where it was shown to fill space in two orientations).</p>
 <div class="thm"><b>Theorem 2.</b> The hexagonal-ice oxygen cell is similar to DICTO's three-heptahedra solid: with the cell taken at a = 1
 and the solid built in the bipyramid of edge 1, one similarity of ratio 2/3 carries all 15 corners of the cell onto the solid's, exactly.</div>
 <p><i>Evidence.</i> Exact similarity found and verified on all 15 corners (<code>exact_same.py</code>). The hexagonal cell is therefore exactly
 three heptahedra of the bipyramid, with no pits. The other cells are not made of heptahedra in this way: coned from the centre and cut as in
-#126, a cell's heptahedra fill 8/9 of it; the cut-off corners form small stars (the star law of #126), which in DICTO's builds are filled by
-further copies of the same heptahedra (the shell rule of #126), checked by sampling in representative sectors (study
-2026-12-08-gap-pilot).</p>
+#126, a cell's heptahedra fill 8/9 of it; the cut-off corners form small stars (the star law of #126), which are filled by
+further copies of the same heptahedra: the shell build grown from the cell centre fills all space exactly (Proposition 3 of the central
+paper), its filling pieces crossing the cell's faces.</p>
 
 <h2>3. Flat sheets and interlocking layers</h2>
 <p>Call the plane through the midpoints of a layer's vertical bonds its <i>mid-plane</i>. In an h layer the horizontal faces lying in the
@@ -117,8 +117,10 @@ level corners bare (h tall red, c low blue; key shapes illustrative).</figcaptio
 <p><b>The bond graph.</b> In any stacking, the sideways bonds between layers i and i+1 join the upper atoms over one position to the lower
 atoms over another, each to its three nearest: together the two sets of sites form a honeycomb net and the bonds are its edges. So every
 lower atom of layer i+1 has three sideways bonds down, and the upper atoms of layer i are connected to each other through shared lower
-neighbours. As an abstract graph this <i>layered bond graph</i> is the same for every stacking.</p>
-<div class="thm"><b>Theorem 4 (keep and swap on the bond graph).</b> Label every atom of the layered bond graph by an ordered pair of letters.
+neighbours. The bond graph of any stacking has this layered form (the graphs themselves differ: diamond's and lonsdaleite's coordination
+sequences part at the fourth shell, 24 against 25). On the graph of a given stacking the rule admits every word in h and c, not only that
+stacking's own; agreement of the word with the geometry belongs to the open rigidity question below.</p>
+<div class="thm"><b>Theorem 4 (keep and swap on the bond graph).</b> Label every atom of the bond graph of a stacking by an ordered pair of letters.
 The labellings in which the two atoms of every vertical bond share their first letter (keep) and the two atoms of every sideways bond carry
 swapped pairs (swap) are exactly those given by a word x = …x<sub>i</sub>x<sub>i+1</sub>… in h and c: upper atoms of layer i labelled
 (x<sub>i</sub>, x<sub>i+1</sub>), lower atoms (x<sub>i</sub>, x<sub>i−1</sub>). Every such word is the letter word of a stacking, and by

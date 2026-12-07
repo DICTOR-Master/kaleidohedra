@@ -3,8 +3,8 @@
 The Bain path joins fcc and bcc through body-centred tetragonal (bct) lattices, c/a from √2 (fcc) to 1 (bcc); quenched high-carbon steel
 martensite is bct with c/a slightly above 1 (carbon in octahedral holes). With Claude (Anthropic). Float.
 scripts/bain_cells.py (FINAL ok; controls: TO with regular hexagons at c/a = 1, RD at c/a = √2):
-- for every 1 ≤ c/a < √2 the atom cell is a truncated octahedron (24 corners, 6 four-sided faces, 8 hexagons) whose hexagons alternate
-  long and short edges (ratio 1.20 at 1.05, 2.37 at 1.20, 4.86 at 1.30, 42.6 at 1.40);
+- for every 1 ≤ c/a < √2 the atom cell is a truncated octahedron (24 corners, 6 four-sided faces, 8 hexagons) whose hexagons have
+  two short opposite edges and four long ones (corrected 8 Dec: not alternating; ratio long/short 1.20 at 1.05, 2.37 at 1.20, 4.86 at 1.30, 42.6 at 1.40);
 - at c/a = √2 the short edges collapse: the cell becomes the rhombic dodecahedron (the 8 hexagons fold into 8 rhombi, 4 side faces
   into the other 4 rhombi, and the 2 axial squares shrink to the RD's 4-valent corners).
 So DICTO's "RD reforming into truncated octahedra with odd hexagons" is exactly the Bain path. Classical (credit): the bct Voronoi cell is

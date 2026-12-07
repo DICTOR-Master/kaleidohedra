@@ -10,3 +10,9 @@ Result with ONE shell: all corner sectors clean; small gap counts only in four f
 With TWO shells (NSH=2) those cells: ALL sectors 0 gaps, 0 overlaps.
 **Conclusion (float, sampled): in every cell tested (5 lattice types, 2 ice cells, 2 dice) the pits are filled by further copies of the same
 heptahedra, with no gaps and no overlaps in any representative sector.** Not a proof.
+
+8 Dec, referee re-review: the result is in fact EXACT. In the basis b_k = (2/3)(T_k - O), the #126 heptahedron of a cone tetrahedron is the
+unit box cut by x + y + z <= 3/2, its flip the other half, the shells the boxes at the non-negative integer points; so the pieces tile each
+cone over T, and the cones partition space (central paper, Proposition 3). The filling pieces cross the cell's faces: the build grows from one
+centre; it is not a division of every lattice cell at once. The sampled run above is a check of the proof. (Cell files and logs were written
+on the compute host only; the proof replaces them.)
