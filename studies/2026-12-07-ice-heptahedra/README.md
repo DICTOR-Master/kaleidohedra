@@ -150,3 +150,18 @@ half; no bumps on horizontal faces. Over all 10 cell pairs x 12 matchings: the k
 (cc|cc, ch|hc, hh|hh) and none of the 7 others. So the 4 keyed oxygen cells can assemble only the bonds of real ice stackings.
 Next: build the keyed cells geometrically (bumps as small pyramids/sockets, volume-neutral) and render; then a growth test (random
 legal assembly layer by layer) to confirm every assembly the keys allow is a real stacking.
+
+## Step 3: every key-allowed assembly is a real stacking (proof sketch; facts used were verified above)
+Bond graph (ice_rule.py, every bond checked): each atom has one vertical bond (to the other atom of its column, same layer) and three
+sideways bonds; each lower atom of layer i+1 is bonded sideways to three upper atoms of layer i, and the upper atoms of a layer are
+connected to each other through such shared lower atoms (the layer's bilayer network is connected).
+1. Swap key on sideways bonds: a lower atom of layer i+1 of type (u, v) forces each of its three upper neighbours in layer i to be
+   (v, u). By connectedness, ALL upper atoms of layer i have one type (x_i, x_{i+1}) and all lower atoms of layer i+1 the type
+   (x_{i+1}, x_i): **the keys force layer coherence** (the whole layer chooses together, as real ice grows).
+2. Keep rule on vertical bonds (nine-gon = h, hexagon = c): the lower and upper atoms of one column share their first letter, so
+   layer i is consistently x_i.
+3. So a key-allowed assembly is exactly a word x_1 x_2 x_3 ... in {h, c}, and every such word is the Hägg/Jagodzinski symbol of a
+   close-packed (here: ice) stacking (the ABC sequence follows from the word up to its start).
+**Proposition (to write exactly): the 4 keyed oxygen cells assemble into exactly the cubic/hexagonal ice stackings, every one of them
+and nothing else.** Classical inputs to credit: the h/c (Jagodzinski) notation; DICTO's: the cells from his heptahedra, the keep/swap
+reading, the key. To do for a paper: exact cells, the connectedness argument written out, the keyed solids rendered.
