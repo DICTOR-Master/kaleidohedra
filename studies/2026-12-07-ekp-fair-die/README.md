@@ -88,3 +88,11 @@ which an icosahedral shape cannot have. Sonar (echo delay = thickness along each
 (D0's cube corners, nearest the hull), thickest 1.824 towards (0.30, 0.30, −0.90). Figure figures/gap_d_harmonic.png.
 Reading: the space between the φ ladder (D0) and the Sunstar is where cubic order meets icosahedral order; its shape is almost
 entirely the cubic signal. Float; exact volume and the cubic share's exact form not yet derived.
+
+## Cubic-icosahedral Vacuus (DICTO: "so a cubic icosahedral Vacuus perhaps")
+The planes shared by cubic and icosahedral order are the 3 coordinate planes = one Pacioli triple (one of the icosahedron's 5
+perpendicular mirror triples; study 2026-11-24-vacuus-build-renders, render pacioli15). They are the whole Vacuus of the octahedron
+(every octahedron edge lies in one), and the only fit of gap (d), the octahedron |x|+|y|+|z| <= 3, has exactly this Vacuus; the
+Sunstar keeps only these 3 of the 15 mirrors (stellation-cycle study). Reading (new; facts already exact): the fit for the space where
+the two orders meet is the solid whose Vacuus is the meeting of their mirrors. Home: #8 beside the Pacioli paragraph, or the
+stellation-cycle write-up (DICTO decides).
