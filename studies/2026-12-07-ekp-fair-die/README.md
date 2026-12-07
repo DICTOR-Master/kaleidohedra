@@ -28,3 +28,7 @@ Link: fairness = every face's group of pieces subtends the same solid angle 4π/
 scripts/ekp_dice_build.py (FINAL ok): d18 dodecahedron+cube: 32 corners, 48 edges, faces 4 and 6; 96 heptahedra in 6 kinds
 (12, 12, 12, 12, 24, 24; mirror images counted together). d20 dodecahedron+octahedron: 36 corners, 54 edges, faces 3 and 7;
 108 heptahedra in 4 kinds (12, 24, 24, 48). Shells: job ekpshells (3 shells per die, dodecahedron control), running.
+
+Cross-check job ekpexact (FINAL ok, control Lucky 7 to 1e-141): d20 mu² root of 361x² − 390x + 45 (= catalogue (65 − 22√5)/15
+after inverting the scale); d18 PSLQ returned a degree-12 relation with 9-digit coefficients at 140 digits: treated as SPURIOUS,
+the catalogue's resultant computation gives degree 48 for mu (Part 7). R² (x² − 30x + 45) is only the dodecahedron's own corner radius.
