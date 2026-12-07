@@ -123,3 +123,12 @@ tetrahedron-octahedron family). For each hexagon contact, in each of the 12 matc
 ALL can close too. (The other 2 of the 7, on a triangle and on a nine-gon, were not in this test.)
 **Verdict: the natural cells are not self-keying.** Legal ice stacking needs a deliberate key on the chair hexagons (option 2:
 tilt/offset each chair by the two layer letters it joins), or a keyed variant of the cells.
+
+## Test 1 of the TRD lead: the junction sheets (scripts/ice_sheet.py, FINAL ok)
+Horizontal faces of all cells in a 3 x 3 patch, grouped by height (the planes between layers):
+- at every HEXAGONAL junction: nine-gons and triangles (one each per cell on each side) cover the WHOLE plane (share 1.000): the
+  cells above and below meet on one complete flat sheet, a 2D tiling of nine-gons and triangles;
+- at every CUBIC junction: horizontal hexagons cover only 0.750 of the plane: the cells interlock across it with slanted faces.
+The random stacking shows exactly this at each of its junctions (h: full sheet; c: 0.75). So a hexagonal junction is a flat parting
+plane of the cell tiling: everything above it rests on one sheet, as the twin plane of the TRD in hcp. Reading for the layer lock:
+the stacking choice is made at flat sheets (h) or across interlocking surfaces (c); a key needs only to mark the two kinds of junction.
