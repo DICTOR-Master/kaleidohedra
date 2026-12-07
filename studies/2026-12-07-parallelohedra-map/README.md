@@ -88,3 +88,9 @@ representative; special members of a class can need fewer kinds. To make exact: 
 
 ## 8 Dec belts check (scripts/belts.py, FINAL ok): DICTO FCC belts 6,6,6,6; ED16 and ED18 belts 6,6,6,6,4: all three are parallelohedra
 (tile by translations; Venkov 1954 / McMullen 1980). ED18 no longer open (earlier failure: wrong choice of three translations).
+
+8 Dec (DICTO: "a few proofs we can make more solid"): Theorem 2's counting step in Lean 4 + Mathlib, lean/Count.lean
+(kinds_mul_card_le, pair_bound, total_bound; axioms propext, Classical.choice, Quot.sound) and negative control lean/NegCount.lean
+(without freeness the bound is false; proved). Built in its own project sharing the #126 library's Mathlib. Geometry (freeness, kind
+constant on orbits, sum of k = E) are hypotheses. Proposition 3 (shell build fills space) is #126 Theorem 7, already machine-checked there
+for one cone (Shells.lean window_cover, cone containment; Corollary.lean disjointness).

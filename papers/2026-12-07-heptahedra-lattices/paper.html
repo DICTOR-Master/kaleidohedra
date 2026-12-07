@@ -62,7 +62,9 @@ v and is centrally symmetric about v/2 [Fe85, Vo08]. The half-turn R<sub>v</sub>
 to itself; the map −1 exchanges the two cones. The group {1, R<sub>v</sub>, −1, −R<sub>v</sub>} acts on the 2k pieces of a pair of k-gons
 without fixed pieces (no edge of a centrally symmetric face is fixed by its point reflection), so a pair gives at most k/2 kinds, with −1 and
 −R<sub>v</sub> producing mirror images. Summing over the face pairs gives at most E/2, where E is the number of edges. Without the mirror
-convention the bound doubles.</p>
+convention the bound doubles. □ The counting step (a free action of a group of order four on 2k pieces, with the kind constant on orbits,
+leaves at most k/2 kinds; summed over the pairs, at most E/2) is machine-checked in Lean 4 with Mathlib (standard axioms only), the
+freeness and the constancy as explicit hypotheses; a negative control shows the bound fails without freeness.</p>
 <p>One generic representative per Bravais class (float; the cell type can change within a class, e.g. trigonal R is RD-type for α &lt; 90° and a
 truncated octahedron for α &gt; 90°):</p>
 <table><tr><th>lattice (one sample)</th><th>cell</th><th>pieces</th><th>kinds</th></tr>
@@ -72,14 +74,16 @@ truncated octahedron for α &gt; 90°):</p>
 <tr><td>hexagonal P</td><td>hexagonal prism</td><td>36</td><td>3</td></tr><tr><td>cubic P / I / F</td><td>cube / TO / RD</td><td>24 / 72 / 48</td><td>1 / 2 / 1</td></tr></table>
 <p class="hook">Symmetry lowers the count: one kind for fcc and simple cubic, eighteen for a generic lattice.</p>
 
-<div class="thm"><b>Proposition 3 (the shell build fills space).</b> Let a convex cell be coned from an interior point O to points inside its
+<div class="thm"><b>Proposition 3 (the shell build fills space; #126, Theorem 7, for every cone).</b> Let a convex cell be coned from an interior point O to points inside its
 faces, and each cone tetrahedron T = (O, T<sub>1</sub>, T<sub>2</sub>, T<sub>3</sub>) cut as in #126 (corner O kept). The heptahedra of all T,
 their flips (point reflections in their box centres) and all shells of copies (translates by the vectors (2/3)(T<sub>k</sub> − O), repeated) fill
 space with no gaps and no overlaps.</div>
 <p><i>Proof.</i> In the basis b<sub>k</sub> = (2/3)(T<sub>k</sub> − O) with origin O, T is x, y, z ≥ 0, x + y + z ≤ 3/2, and cutting the three
 corners by a third removes x &gt; 1, y &gt; 1, z &gt; 1: the heptahedron is the unit box [0, 1]<sup>3</sup> cut by x + y + z ≤ 3/2, its flip is
 the other half of that box, and the shells are the boxes at the non-negative integer points. So the pieces from T tile the infinite cone
-over T exactly, and these cones partition space. □ (Checked independently by sampling: study 2026-12-08-gap-pilot.)</p>
+over T exactly; this is Theorem 7 of #126, machine-checked there in Lean for one cone (cover, every piece inside its cone, no two
+pieces overlapping inside). The cones over the cell's face triangles partition space, since O is interior. □ (Also checked by sampling:
+study 2026-12-08-gap-pilot.)</p>
 
 <h2>3. The Bain line</h2>
 <p>Body-centred tetragonal lattices join bcc (c/a = 1) to fcc (c/a = √2) [Ba24]. For every 1 ≤ c/a &lt; √2 the cell is a truncated octahedron
