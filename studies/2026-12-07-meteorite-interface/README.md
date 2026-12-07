@@ -21,3 +21,10 @@ Lead: near-coincidence sizes where the moire almost repeats would give "approxim
 quasicrystal approximant item); and whether a relaxed, periodic interface admits a key like ice's.
 
 Names (DICTO, 7 Dec, settled): this interface is a **Network-Frustruus** (open, between extended networks of incommensurable orders); gap (d) of the stellation cycle is a **Cellular-Frustruus**. Commensurate meetings (ice stacking changes) are not a Frustruus.
+
+## Approximant interfaces (scripts/nw_approximants2.py, FINAL ok; control: identical nets give the one-atom cell with misfit 0)
+(The first search, nw_approximants.py, measured misfit only along two long nearly parallel vectors and returned spurious one-atom
+patches; superseded.) True 2x2 strain (both stretches): smallest repeating patch for misfit < 4%: 11 fcc + 10 bcc interface atoms;
+< 2%: 77 + 74; < 1%: 94 + 90; < 0.5%: 97 + 93 (stretches 1.0028, 0.9951). At these sizes the Network-Frustruus is finite (at most as many
+rooms as interface atoms in the patch). Next: count the actual rooms of the 4% and 0.5% approximants; compare patch sizes with
+observed misfit-dislocation spacings in meteoritic or Fe-Ni interfaces (literature, labelled measured).
