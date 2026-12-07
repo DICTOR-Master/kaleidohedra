@@ -82,3 +82,13 @@ atom (the bond midpoint, shared across the face) instead of the centroid, the un
 The variety is intrinsic: the four cells have different faces. Lead: a different decomposition, the regular coordination tetrahedra
 (each oxygen with its 4 bonded neighbours, regular in both ideal ice forms), where cubic and hexagonal ice share the same regular
 tetrahedron and differ only in how the tetrahedra meet (staggered vs eclipsed) and in the gaps.
+
+## Delaunay cells: the dual decomposition (scripts/ice_delaunay.py, ice_delaunay_shapes.py; FINAL ok; float)
+Atoms on each empty sphere (centred at a Voronoi corner) form one Delaunay cell; co-spherical sets merged (no arbitrary splits).
+Units: bond 0.6124, second-neighbour distance 1. **Only 4 Delaunay cells occur in any cubic/hexagonal stacking** (40-layer random
+stacking adds none beyond the pure ones):
+- regular tetrahedron of second neighbours (edge 1, volume √2/12 = 0.117851): cubic stacking only;
+- a 6-corner cell with 8 triangles (edges bond and 1), volume also 0.117851: in BOTH cubic and hexagonal stacking (the shared cell);
+- two trigonal prisms (2 triangles + 3 quadrilaterals): small (volume 0.10803, an edge 1.0206) and large (0.265165, the hexagonal
+  channel), hexagonal stacking only.
+So the dual side needs 4 cells, against 7-8 heptahedron kinds on the Voronoi side.
