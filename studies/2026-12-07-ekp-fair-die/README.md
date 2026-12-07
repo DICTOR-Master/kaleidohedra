@@ -21,3 +21,10 @@ Both dice are ALREADY in our catalogue: study 2026-11-18-fair-32-die, Part 6 (mi
   mu² = (65 - 22√5)/15; theta = π/5.
 New here is only the reading: these are the fair dice of the EKP cell (#8): the cell's dodecahedron with its own cube or octahedron
 in Euclid's position. Job ekpexact (cross-check) left to finish; no new claim.
+
+## Heptahedra on the two dice (DICTO 7 Dec: "heptahedra is exactly what I would like to tentatively explore")
+#126 cut on the centre tetrahedra (centre, face centroid, two neighbouring corners); every piece fills space by #126 Corollary 2.
+Link: fairness = every face's group of pieces subtends the same solid angle 4π/N at the shared kept corner (the centre).
+scripts/ekp_dice_build.py (FINAL ok): d18 dodecahedron+cube: 32 corners, 48 edges, faces 4 and 6; 96 heptahedra in 6 kinds
+(12, 12, 12, 12, 24, 24; mirror images counted together). d20 dodecahedron+octahedron: 36 corners, 54 edges, faces 3 and 7;
+108 heptahedra in 4 kinds (12, 24, 24, 48). Shells: job ekpshells (3 shells per die, dodecahedron control), running.
