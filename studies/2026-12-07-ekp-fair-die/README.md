@@ -61,3 +61,9 @@ Diagnostic (gap_d_diag.py, FINAL ok): of 1023 phi-step hulls, 575 hold D0, 414 l
 hull**. So the obstruction is the OUTER side: no phi-step plane of the cycle meets the Sunstar's hull from inside. Pits (inner
 freedom) cannot help; the inner side was never the problem. A shape that reaches outward (spikes: a Vacuus-Polaris or a stellation,
 #123 §7) from a phi-step core is the natural next test.
+
+## Shells (job ekpshells, 7 Dec, FINAL ok)
+Both dice's heptahedra grow by DICTO's shell rule with NO collisions through shell 3 (regular dodecahedron control clean):
+- d18: core 96; shells 288, 576, 960 new (= 96 x 3, 6, 10); 1920 total.
+- d20: core 108; shells 324, 648, 1080 new (= 108 x 3, 6, 10); 2160 total.
+Same triangular-number law as the dodecahedron (60 x) and the Penta-die (360 x).
