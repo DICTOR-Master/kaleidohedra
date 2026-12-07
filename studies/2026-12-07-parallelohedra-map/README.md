@@ -57,3 +57,9 @@ neighbour vectors to its face translations, not the RD's zones to its zones).
 Consequence: every lattice is a linear image of fcc, so EVERY lattice is tiled by DICTO heptahedra (images of the RD's 48): 1 kind at fcc,
 12 along the Bain line, at most 24 in general (the RD's central symmetry pairs its 48 pieces, mirror images counted together); the golden
 shear reaches the general 24. (To state exactly: the 24 bound and its attainment.)
+
+## BCC (scripts/bcc_hepta.py, FINAL ok)
+Cut from each lattice's own cell: fcc RD 48 heptahedra in 1 kind; **bcc truncated octahedron 72 in 2 kinds** (one from the squares, one
+from the regular hexagons); simple cubic cube 24 in 1 kind. bcc reached instead as the Bain image of the RD tiling needs 12 kinds per
+cell. So for bcc its own cell is far better: the three cubic lattices need 1, 2 and 1 kinds. Reading: the least number of heptahedron
+kinds for a lattice comes from cutting its OWN cell; the "every lattice <= 24" bound (via images of the RD) is an upper bound, not the least.
