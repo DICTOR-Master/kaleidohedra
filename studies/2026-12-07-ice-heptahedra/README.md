@@ -132,3 +132,14 @@ Horizontal faces of all cells in a 3 x 3 patch, grouped by height (the planes be
 The random stacking shows exactly this at each of its junctions (h: full sheet; c: 0.75). So a hexagonal junction is a flat parting
 plane of the cell tiling: everything above it rests on one sheet, as the twin plane of the TRD in hcp. Reading for the layer lock:
 the stacking choice is made at flat sheets (h) or across interlocking surfaces (c); a key needs only to mark the two kinds of junction.
+
+## The contact rule: keep and swap (scripts/ice_rule.py, FINAL ok: 0 of all bonds in a 40-layer random stacking violate it)
+A cell's type is (own layer letter, next layer letter on its bonded side).
+- Across a VERTICAL bond (the two atoms of one column; the horizontal face: nine-gon if the layer is h, hexagon if c): the cells
+  KEEP the first letter: (x, y) | (x, z).
+- Across a SIDEWAYS bond (upper atom of layer i to lower atom of layer i+1; a slanted chair hexagon): the letters SWAP: (x, y) | (y, x).
+Seen: vertical cc|cc, cc|ch, ch|ch, hc|hc, hc|hh, hh|hh; sideways cc|cc, ch|hc, hh|hh. The rule forbids the illegal hexagon
+contacts cc|hc, cc|hh, ch|hh outright; hc|hc and hc|hh are legal only across a vertical bond (nine-gon), never across a slanted hexagon.
+**Minimal key:** horizontal faces already carry the first letter by shape (nine-gon = h, hexagon = c) once horizontal and slanted
+hexagons are told apart; each slanted hexagon needs a two-part SWAP key, half for the own letter and half for the neighbour's, placed so
+that the halves face each other crosswise on contact. (A "swap" in DICTO's sense: memory swaps-everywhere.)
