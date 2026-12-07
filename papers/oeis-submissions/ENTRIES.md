@@ -434,3 +434,4 @@ STATUS 7 Dec 2026: Entry 4 final text checked with DICTO (worksheet https://clau
 STATUS 7 Dec 2026 (DICTO): holding Entries 4 and 5 until the pending similar 6H entry (A403066) clears review, so any editor point can be applied to both before submitting.
 STATUS 7 Dec 2026: Entry 5 final text checked with DICTO (worksheet https://claude.ai/artifact/LM9vSrii4fXwckznQ1NdAr). Entries 4 and 5 both final; held until A403066 clears.
 STATUS 7 Dec 2026 (DICTO): Entry 4 (6H cubic atoms bonded to the hexagonal layer) SUBMITTED (A-number to record). Comment used the self-contained wording (no 'companion entry'). Entry 5 ready, waits for the next slot; add Cf. links between 4 and 5 once both have A-numbers.
+STATUS 7 Dec 2026: Entry 4 = A403291 (proposed). Entry 5: add A403291 to Crossrefs (Cf. A002895, A008253, A008264, A400949, A403005, A403066, A403291); after Entry 5's number, edit A403291 to add it.
