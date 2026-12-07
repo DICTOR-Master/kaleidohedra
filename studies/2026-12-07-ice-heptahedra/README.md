@@ -32,3 +32,7 @@ The map has determinant sign −1, but the solid has mirror planes (three-fold s
 **Result: DICTO's three-heptahedra solid IS the oxygen cell of ideal hexagonal ice (lonsdaleite), exactly.**
 Credit (to settle with prior art): the cell is probably known in crystallography; the pieces are DICTO heptahedra (#126 cut), whose
 general class is Goldberg's 7-XVI (1978); building the cell from three of them is DICTO's (study 2026-12-03).
+
+## Shells (job iceshells, FINAL ok; dodecahedron control clean)
+- Cubic-ice cell: shells 180, 360, 600 new (= 60 x 3, 6, 10); 1200 total; 0 overlapping pairs.
+- Hexagonal: shells 144, 288, 480 new (= 48 x 3, 6, 10); 960 total.

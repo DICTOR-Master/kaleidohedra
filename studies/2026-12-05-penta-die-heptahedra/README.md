@@ -224,3 +224,4 @@ No gaps through shell 2 (job pdfill2, 6 Dec, FINAL ok): body + shells 1-2 + all 
 No gaps through shell 3 (job pdfill3, 7 Dec, FINAL ok): body + shells 1-3 + all flips (14,400 pieces), 6000 random points in each ball of radius 1.8, 2.0, 2.2: every point in exactly one piece (dodecahedron control the same). Sampling, not a proof.
 
 Collision check through shell 3 (job pdshell5, 7 Dec): shells 1-3 clean (1080, 2160, 3600 new; 7200 total; 0 overlapping pairs); shells 4-5 running.
+Shell 4 (job pdshell5, 7 Dec): 5400 new (= 360 x 15), 12600 total, 0 overlapping pairs. Shell 5 running.
