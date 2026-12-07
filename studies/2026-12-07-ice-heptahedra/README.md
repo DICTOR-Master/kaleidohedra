@@ -196,3 +196,10 @@ exactly the real stackings and nothing else. To do: exact kinds by corner matchi
 ## Exact kinds (scripts/exact_kinds.py, FINAL ok; sympy; corner matching with the kept corner = the atom fixed, mirror images together)
 **7 heptahedron shapes and 15 keyed kinds build every ice stacking, exactly** (cells: cc 3/6, ch 4/7, hc 6/9, hh 6/9). All squared
 edge lengths rational (a = 1).
+
+## Lean (lean/Stacking.lean; project on the compute host beside dicto-heptahedra, sharing its Mathlib v4.35.0-rc2 packages)
+`DictoIce.labelling_is_word`: every labelling obeying KEEP (vertical bonds) and SWAP (sideways bonds), with each layer connected
+through the next and every lower atom bonded down, is a word x : ℤ → Bool with upper atoms (x i, x (i+1)) and lower (x i, x (i−1)).
+`DictoIce.word_is_labelling`: conversely every word gives such a labelling. lake build OK (739 jobs); no sorry; axioms: propext only.
+Scope: the geometric inputs (bond graph, connectedness, cell faces, key fit) are hypotheses here, verified in the study scripts.
+To do for Palomar-readiness: a negative control (drop SWAP -> a non-word labelling exists) and the comparator setup.
