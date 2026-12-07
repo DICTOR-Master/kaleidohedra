@@ -1,0 +1,172 @@
+<title>OEIS Worksheet: 8H A403319</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+/* Layout: one column in OEIS form order; each field: what it is, paste-ready choices, your box. */
+:root{--bg:#f6f7f9;--panel:#fff;--fg:#1d232b;--muted:#5a6573;--line:#d9dee5;--accent:#2f5d8a;--code:#eef1f5;--ok:#2e7d4f;--req:#a3461f;--note:#fbf6e8;
+--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#13171c;--panel:#1b2128;--fg:#e4e8ee;--muted:#9aa5b2;--line:#2c343e;--accent:#8db7e0;--code:#222a33;--ok:#6cc08f;--req:#e59a74;--note:#2a2618;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#13171c;--panel:#1b2128;--fg:#e4e8ee;--muted:#9aa5b2;--line:#2c343e;--accent:#8db7e0;--code:#222a33;--ok:#6cc08f;--req:#e59a74;--note:#2a2618;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--sans);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1{font-size:1.5rem;margin:0;text-wrap:balance}h2{font-size:1.1rem;margin:10px 0 0;color:var(--accent)}p{margin:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.lab{font-weight:600;font-size:1.05rem}
+.tag{font:600 .72rem var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;border:1px solid}
+.tag.r{color:var(--req);border-color:var(--req)}.tag.o{color:var(--muted);border-color:var(--line)}
+.what{color:var(--muted)}
+.sub{font:600 .78rem var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.opt{display:flex;gap:8px;align-items:flex-start}
+.n{font:600 .8rem var(--sans);color:var(--muted);padding-top:9px;min-width:1.4em}
+pre{flex:1;min-width:0;margin:0;background:var(--code);border-radius:6px;padding:8px 10px;font:.86rem/1.5 var(--mono);white-space:pre-wrap;word-break:break-word}
+.bg{background:var(--note);border-radius:6px;padding:8px 10px}
+textarea{width:100%;box-sizing:border-box;min-height:3.4em;font:.9rem/1.5 var(--mono);color:var(--fg);background:var(--bg);border:1px dashed var(--line);border-radius:6px;padding:8px}
+button{font:600 .8rem var(--sans);color:var(--accent);background:none;border:1px solid var(--accent);border-radius:6px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+button.ok{color:var(--ok);border-color:var(--ok)}button:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px}summary{cursor:pointer;font-weight:600}
+.status{border-left:3px solid var(--accent);padding-left:12px}
+</style>
+<main>
+<header style="display:flex;flex-direction:column;gap:8px">
+<h1>OEIS worksheet: A403319, Coordination sequence for the cubic-layer atoms of the 8H (ABACBABC) stacking of diamond that lie next to a hexagonal layer and are bonded to the middle cubic layer</h1>
+<p class="status">Terms checked two independent ways to n = 200 (the A403005 program; a geometric count) and confirmed to n = 6 from a model of the structure built of DICTO heptahedra; g.f. checked to n = 200; OEIS searched 8 Dec 2026: not found (study 2026-12-07-oeis-entry4-6H). Reserved number A403319.</p>
+<p>How to use it: the fields are in the same order as the OEIS submission form. Each field says what it is and whether it is <b>required</b> or <b>optional</b>. Under <b>Ready to paste</b> are complete texts: choose one and press Copy. The box at the bottom of each field is yours to write in. At the end, <b>Copy my entry</b> collects what you wrote.</p>
+</header>
+
+<div class="card"><div class="top"><span class="lab">Name</span><span class="tag r">required</span></div><p class="what">A one-line title (simple name; the precise description is in the comment).</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>Coordination sequence for the cubic-layer atoms of the 8H (ABACBABC) stacking of diamond that lie next to a hexagonal layer and are bonded to the middle cubic layer.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-name" data-label="Name" aria-label="Your Name" placeholder="Your name (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Data</span><span class="tag r">required</span></div><p class="what">n = 0..50, within the 280-character limit.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>1,4,12,24,43,65,94,129,168,213,262,317,379,444,516,592,674,760,852,948,1051,1157,1270,1389,1512,1641,1774,1913,2059,2208,2364,2524,2690,2860,3036,3216,3403,3593,3790,3993,4200,4413,4630,4853,5083,5316,5556,5800,6050,6304,6564</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-data" data-label="Data" aria-label="Your Data" placeholder="Your data (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Offset</span><span class="tag r">required</span></div><p class="what">The index of the first term.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>0,2</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-offset" data-label="Offset" aria-label="Your Offset" placeholder="Your offset (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Comments</span><span class="tag o">optional</span></div><p class="what">Ready to paste, in the style of A403291.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>In the 8H polytype of diamond (8H-SiC network, stacking ABACBABC, Zhdanov symbol (44)) the bilayers run h c c c. This is the coordination sequence of the cubic atoms next to a hexagonal bilayer whose three interlayer bonds go to the middle cubic bilayer; the other atom classes of 8H are A403317, A403318, A403320. Terms checked to n = 200 by two independent methods.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-comments" data-label="Comments" aria-label="Your Comments" placeholder="Your comments (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">References</span><span class="tag o">optional</span></div><p class="what">Optional.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>M. O&#x27;Keeffe, Topological and geometrical characterization of sites in silicon carbide polytypes, Chemistry of Materials 3 (1991), 332-335.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-references" data-label="References" aria-label="Your References" placeholder="Your references (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Links</span><span class="tag o">optional</span></div><p class="what">Optional.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>M. O&#x27;Keeffe, &lt;a href=&quot;https://doi.org/10.1021/cm00014a025&quot;&gt;Topological and geometrical characterization of sites in silicon carbide polytypes&lt;/a&gt;, Chem. Mater. 3 (1991), 332-335.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>DICTO, &lt;a href=&quot;https://doi.org/10.5281/zenodo.23730421&quot;&gt;Spin Ice and Kagome Magnets on Every Stacking&lt;/a&gt;, Zenodo (2026).</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-links" data-label="Links" aria-label="Your Links" placeholder="Your links (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Formula</span><span class="tag o">optional</span></div><p class="what">Checked to n = 200.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>Empirical g.f.: (1 + 2*x + 5*x^2 + 4*x^3 + 7*x^4 + 3*x^5 + 7*x^6 + 6*x^7 + 4*x^8 + 6*x^9 + 4*x^10 + 6*x^11 + 7*x^12 + 3*x^13 + 7*x^14 + 4*x^15 + 5*x^16 + 2*x^17 + x^18)/((1-x)^2*(1-x^16)).</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-formula" data-label="Formula" aria-label="Your Formula" placeholder="Your formula (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Example</span><span class="tag o">optional</span></div><p class="what">Optional.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>a(5) = 65, while the middle cubic atoms (A403320) have a(5) = 66.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-example" data-label="Example" aria-label="Your Example" placeholder="Your example (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Program</span><span class="tag o">optional</span></div><p class="what">The program of A403005, unchanged, with this last line.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>(Python) # coordseq() as in A403005
+print(coordseq(&#x27;ABACBABC&#x27;, 0, 0, 50))</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-program" data-label="Program" aria-label="Your Program" placeholder="Your program (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Crossrefs</span><span class="tag o">optional</span></div><p class="what">Optional.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>Cf. A002895, A008253, A008264, A400949, A403005, A403066, A403291, A403317, A403318, A403320.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-xref" data-label="Crossrefs" aria-label="Your Crossrefs" placeholder="Your crossrefs (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Keywords</span><span class="tag r">required</span></div><p class="what">Required.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>nonn,easy</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-keyword" data-label="Keywords" aria-label="Your Keywords" placeholder="Your keywords (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Your whole entry</span><button type="button" id="all">Copy my entry</button></div><p class="what">Copies every field you filled in, labelled, in form order. Paste it back to me and I check it field by field.</p></div>
+<h2>Model entries to look at</h2><p class="what">Existing entries of the same kind, in full as the OEIS shows them. The letters mean: %N name, %S data, %F formula, %H links, %o program, %Y crossrefs, %K keywords, %O offset.</p>
+<details><summary>A008264: lonsdaleite (2H): the all-hexagonal sister; its Formula shows the residue-class form.</summary><pre style="margin-top:8px">%I A008264 #84 Nov 24 2026 09:22:17
+%S A008264 1,4,12,25,44,67,96,130,170,214,264,319,380,445,516,592,674,760,852,
+%T A008264 949,1052,1159,1272,1390,1514,1642,1776,1915,2060,2209,2364,2524,2690,
+%U A008264 2860,3036,3217,3404,3595,3792,3994,4202,4414,4632,4855,5084,5317,5556,5800
+%N A008264 Coordination sequence for tridymite, lonsdaleite, and wurtzite.
+%C A008264 Empirically also the coordination sequence of every atom of the cubic bilayers of the 4H polytype (stacking ABAC, the network of 4H-SiC with all atoms alike); checked for n &lt;= 100. - _James Baker_, Nov 16 2026
+%D A008264 Inorganic Crystal Structure Database: Collection Code 29343
+%D A008264 Michael O&#x27;Keeffe, Topological and geometrical characterization of sites in silicon carbide polytypes, Chemistry of Materials 3 (2) (1991), 332-335. (Eq. (2) gives an empirical formula for a(n). - _N. J. A. Sloane_, Apr 07 2018)
+%H A008264 Vincenzo Librandi, &lt;a href=&quot;/A008264/b008264.txt&quot;&gt;Table of n, a(n) for n = 0..1000&lt;/a&gt;
+%H A008264 DICTO, &lt;a href=&quot;https://doi.org/10.5281/zenodo.24037664&quot;&gt;Every Site Hears the Same: the Loop Equality Is a Theorem&lt;/a&gt;, Zenodo (2026); the 4H network (stacking ABAC) is defined in Section 1.
+%H A008264 M. L. Glasser, &lt;a href=&quot;https://doi.org/10.1016/0022-3697(59)90080-0&quot;&gt;Symmetry properties of the wurtzite structure&lt;/a&gt;, Journal of Physics and Chemistry of Solids, 10(2-3) (1959), 229-241.
+%H A008264 Ralf W. Grosse-Kunstleve, &lt;a href=&quot;/A005897/a005897.html&quot;&gt;Zeolites, Frameworks, Coordination Sequences and Encyclopedia of Integer Sequences&lt;/a&gt;, 1996.
+%H A008264 Ralf W. Grosse-Kunstleve, G. O. Brunner and N. J. A. Sloane, &lt;a href=&quot;https://neilsloane.com/doc/ac96cs/&quot;&gt;Algebraic Description of Coordination Sequences and Exact Topological Densities for Zeolites&lt;/a&gt;, Acta Cryst., A52 (1996), 879-889.
+%H A008264 Sean A. Irvine, &lt;a href=&quot;/A008000/a008000_1.pdf&quot;&gt;Generating Functions for Coordination Sequences of Zeolites, after Grosse-Kunstleve, Brunner, and Sloane&lt;/a&gt;.
+%H A008264 Michael O&#x27;Keeffe, &lt;a href=&quot;https://doi.org/10.1107/S0108767391006633&quot;&gt;N-dimensional diamond, sodalite and rare sphere packings&lt;/a&gt;, Acta Cryst. A 47 (1991), 749-753.
+%H A008264 Michael O&#x27;Keeffe, &lt;a href=&quot;https://doi.org/10.1021/cm00014a025&quot;&gt;Topological and geometrical characterization of sites in silicon carbide polytypes&lt;/a&gt;, Chemistry of Materials 3 (2) (1991), 332-335.
+%H A008264 Reticular Chemistry Structure Resource (RCSR), &lt;a href=&quot;http://rcsr.net/nets/lon&quot;&gt;The lon net&lt;/a&gt; (lonsdaleite) and &lt;a href=&quot;http://rcsr.net/nets/lon-b&quot;&gt;The lon-b net&lt;/a&gt; (wurtzite).
+%H A008264 &lt;a href=&quot;/index/Rec#order_06&quot;&gt;Index entries for linear recurrences with constant coefficients&lt;/a&gt;, signature (2,-1,0,1,-2,1).
+%F A008264 a(4*m+k) = 42*m^2 + 21*k*m + [ 2, 4, 12, 25 ], 0 &lt;= k &lt; 4 (_N. J. A. Sloane_).
+%F A008264 a(n) = 1 + (42*n^2 + (1 + (-1)^n)*(3 + 2*(-1)^((n - 1)*n/2)) + 6)/16 for n &gt; 0, a(0) = 1. - _Bruno Berselli_, Jul 24 2013
+%F A008264 G.f.: (1 + 2*x + 5*x^2 + 5*x^3 + 5*x^4 + 2*x^5 + x^6)/((1 - x)^3*(1 + x + x^2 + x^3)). - _Bruno Berselli_, Jul 24 2013
+%t A008264 a[n_] := (m = Quotient[n, 4]; k = Mod[n, 4]; 42*m^2 + 21*k*m + Switch[k, 0, 2, 1, 4, 2, 12, 3, 25]); a[0]=1; Table[a[n], {n, 0, 47}] (* _Jean-François Alcover_, Oct 11 2012, from the first formula *)
+%t A008264 (* Alternative: *)
+%t A008264 Join[{1}, Table[1 + (42 n^2 + (1 + (-1)^n) (3 + 2 (-1)^((n - 1) n/2)) + 6)/16, {n, 50}]] (* _Bruno Berselli_, Jul 24 2013 *)
+%t A008264 (* Alternative: *)
+%t A008264 LinearRecurrence[{2,-1,0,1,-2,1},{1,4,12,25,44,67,96},50] (* _Harvey P. Dale_, Dec 27 2016 *)
+%o A008264 (PARI) a(n)=if(n, 1+(42*n^2+(1+(-1)^n)*(3+2*(-1)^((n-1)*n/2))+6)/16, 1) \\ _Charles R Greathouse IV_, Feb 10 2017
+%Y A008264 Cf. A008524 for 4-D analog, A008253 for diamond.
+%Y A008264 Cf. A217511 for theta series.
+%K A008264 nonn,easy,nice,changed
+%O A008264 0,2
+%A A008264 _Ralf W. Grosse-Kunstleve_</pre><p><a href="https://oeis.org/A008264" target="_blank" rel="noopener">Open A008264 on the OEIS</a></p></details>
+<details><summary>A301299: one site type of a net with two: how to name a site type, and how an empirical g.f. is worded.</summary><pre style="margin-top:8px">%I A301299 #39 Feb 21 2025 22:35:51
+%S A301299 1,4,8,13,18,22,26,29,34,40,44,48,50,55,62,66,70,71,76,84,88,92,92,97,
+%T A301299 106,110,114,113,118,128,132,136,134,139,150,154,158,155,160,172,176,
+%U A301299 180,176,181,194,198,202,197,202,216,220,224,218,223,238,242,246,239,244,260,264,268,260,265,282
+%N A301299 Coordination sequence for node of type V1 in &quot;krq&quot; 2-D tiling (or net).
+%C A301299 Linear recurrence and g.f. confirmed by Shutov/Maleev link. - _Ray Chandler_, Aug 31 2023
+%D A301299 Branko Grünbaum and G. C. Shephard, Tilings and Patterns. W. H. Freeman, New York, 1987. See Table 2.2.1, page 66, bottom row, 2nd tiling.
+%H A301299 Ray Chandler, &lt;a href=&quot;/A301299/b301299.txt&quot;&gt;Table of n, a(n) for n = 0..1000&lt;/a&gt;
+%H A301299 Brian Galebach, &lt;a href=&quot;http://probabilitysports.com/tilings.html&quot;&gt;Collection of n-Uniform Tilings&lt;/a&gt;. See Number 5 from the list of 20 2-uniform tilings.
+%H A301299 Brian Galebach, &lt;a href=&quot;/A250120/a250120.html&quot;&gt;k-uniform tilings (k &lt;= 6) and their A-numbers&lt;/a&gt;
+%H A301299 A. V. Maleev, A. A. Mokrova, and A. V. Shutov, &lt;a href=&quot;http://poivs.tsput.ru/conf/international/XVI/files/Conference2019M.pdf#page=262&quot;&gt;Coordination sequences of the 2-uniform graphs&lt;/a&gt; (Russian), Algebra, number theory and discrete geometry: modern problems and application of past problems (2019), Proceedings of the XVI International Conference in honor of the 80th birthday of Professor Michel Deza, 262-266.
+%H A301299 Reticular Chemistry Structure Resource (RCSR), &lt;a href=&quot;http://rcsr.net/layers/krq&quot;&gt;The krq tiling (or net)&lt;/a&gt;
+%H A301299 Anton Shutov and Andrey Maleev, &lt;a href=&quot;https://doi.org/10.1515/zkri-2020-0002&quot;&gt;Coordination sequences of 2-uniform graphs&lt;/a&gt;, Z. Kristallogr., 235 (2020), 157-166. See supplementary material, krb, vertex u_1.
+%H A301299 &lt;a href=&quot;/index/Rec#order_10&quot;&gt;Index entries for linear recurrences with constant coefficients&lt;/a&gt;, signature (0,0,0,0,2,0,0,0,0,-1).
+%F A301299 G.f.: -(-x^10-4*x^9-8*x^8-13*x^7-18*x^6-20*x^5-18*x^4-13*x^3-8*x^2-4*x-1)/(x^10-2*x^5+1). - _N. J. A. Sloane_, Mar 29 2018
+%t A301299 LinearRecurrence[{0,0,0,0,2,0,0,0,0,-1},{1,4,8,13,18,22,26,29,34,40,44},100] (* _Paolo Xausa_, Nov 15 2023 *)
+%Y A301299 Cf. A301301.
+%Y A301299 Coordination sequences for the 20 2-uniform tilings in the order in which they appear in the Galebach catalog, together with their names in the RCSR database (two sequences per tiling): #1 krt A265035, A265036; #2 cph A301287, A301289; #3 krm A301291, A301293; #4 krl A301298, A298024; #5 krq A301299, A301301; #6 krs A301674, A301676; #7 krr A301670, A301672; #8 krk A301291, A301293; #9 krn A301678, A301680; #10 krg A301682, A301684; #11 bew A008574, A296910; #12 krh A301686, A301688; #13 krf A301690, A301692; #14 krd A301694, A219529; #15 krc A301708, A301710; #16 usm A301712, A301714; #17 krj A219529, A301697; #18 kre A301716, A301718; #19 krb A301720, A301722; #20 kra A301724, A301726.
+%K A301299 nonn,easy
+%O A301299 0,2
+%A A301299 _N. J. A. Sloane_, Mar 25 2018
+%E A301299 a(11)-a(100) from _Davide M. Proserpio_, Mar 28 2018</pre><p><a href="https://oeis.org/A301299" target="_blank" rel="noopener">Open A301299 on the OEIS</a></p></details>
+<details><summary>A008253: diamond (3C): the all-cubic sister.</summary><pre style="margin-top:8px">%I A008253 #36 May 31 2022 11:37:57
+%S A008253 1,4,12,24,42,64,92,124,162,204,252,304,362,424,492,564,642,724,812,
+%T A008253 904,1002,1104,1212,1324,1442,1564,1692,1824,1962,2104,2252,2404,2562,
+%U A008253 2724,2892,3064,3242,3424,3612,3804,4002,4204,4412,4624,4842,5064,5292,5524
+%N A008253 Coordination sequence for diamond.
+%D A008253 Inorganic Crystal Structure Database: Collection Code 9327.
+%H A008253 N. J. A. Sloane, &lt;a href=&quot;/A008253/b008253.txt&quot;&gt;Table of n, a(n) for n = 0..1000&lt;/a&gt;
+%H A008253 J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (&lt;a href=&quot;http://neilsloane.com/doc/Me220.pdf&quot;&gt;pdf&lt;/a&gt;).
+%H A008253 R. W. Grosse-Kunstleve, G. O. Brunner and N. J. A. Sloane, &lt;a href=&quot;http://neilsloane.com/doc/ac96cs/&quot;&gt;Algebraic Description of Coordination Sequences and Exact Topological Densities for Zeolites&lt;/a&gt;, Acta Cryst., A52 (1996), pp. 879-889.
+%H A008253 Sean A. Irvine, &lt;a href=&quot;/A008000/a008000_1.pdf&quot;&gt;Generating Functions for Coordination Sequences of Zeolites, after Grosse-Kunstleve, Brunner, and Sloane&lt;/a&gt;
+%H A008253 M. O&#x27;Keeffe, M. A. Peskov, S. J. Ramsden, and O. M. Yaghi, &lt;a href=&quot;https://dx.doi.org/10.1021/ar800124u&quot;&gt;The reticular chemistry structure resource (RCSR) database of, and symbols for, crystal nets&lt;/a&gt;, Accounts of Chemical Research, (2008), 1782-1789. See p. 1786.
+%H A008253 &lt;a href=&quot;/index/Rec#order_04&quot;&gt;Index entries for linear recurrences with constant coefficients&lt;/a&gt;, signature (2,0,-2,1).
+%F A008253 G.f.: (1 + 2*x + 4*x^2 + 2*x^3 + x^4) / ((1 - x)^3*(1 + x)).
+%F A008253 a(2*m) = 10*m^2+2, a(2*m+1) = 10*m^2+10*m+4 (_N. J. A. Sloane_).
+%F A008253 Apart from first term, first differences of A007904(n). - _Alexander Adamchuk_, May 23 2006
+%F A008253 a(n) = 2* ( 2 + Sum_{k=1..n-1} floor((5*k+3)/2) ). - _Alexander Adamchuk_, May 23 2006
+%F A008253 From _Colin Barker_, Mar 21 2017: (Start)
+%F A008253 a(n) = (5*n^2 + 4)/2 for n&gt;0 and even.
+%F A008253 a(n) = (5*n^2 + 3)/2 for n odd.
+%F A008253 a(n) = 2*a(n-1) - 2*a(n-3) + a(n-4) for n&gt;4.
+%F A008253 (End)
+%t A008253 {1}~Join~Table[2 (2 + Sum[Floor[(5 k + 3)/2], {k, n - 1}]), {n, 50}] (* _Alexander Adamchuk_, May 23 2006, edited by _Michael De Vlieger_, May 31 2022 *)
+%o A008253 (PARI) Vec((1 + 2*x + 4*x^2 + 2*x^3 + x^4) / ((1 - x)^3*(1 + x)) + O(x^60)) \\ _Colin Barker_, Mar 21 2017
+%Y A008253 Cf. A007904, A047209.
+%K A008253 nonn,easy
+%O A008253 0,2
+%A A008253 _N. J. A. Sloane_, _Ralf W. Grosse-Kunstleve_</pre><p><a href="https://oeis.org/A008253" target="_blank" rel="noopener">Open A008253 on the OEIS</a></p></details>
+</main>
+<script>
+function flash(b,t){var o=b.id==='all'?'Copy my entry':'Copy';b.textContent=t;b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1500)}
+function copy(text,b,sel){try{navigator.clipboard.writeText(text).then(function(){flash(b,'Copied')},function(){sel&&sel();b.textContent='Selected'})}catch(e){sel&&sel();b.textContent='Selected'}}
+document.querySelectorAll('button.cp').forEach(function(b){b.addEventListener('click',function(){var p=b.previousElementSibling;copy(p.innerText,b,function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r)})})});
+document.querySelectorAll('textarea').forEach(function(t){try{var v=localStorage.getItem('A403319-'+t.id);if(v)t.value=v}catch(e){}t.addEventListener('input',function(){try{localStorage.setItem('A403319-'+t.id,t.value)}catch(e){}})});
+document.getElementById('all').addEventListener('click',function(){var s=[];document.querySelectorAll('textarea').forEach(function(t){if(t.value.trim())s.push(t.dataset.label+':\n'+t.value.trim())});copy(s.join('\n\n')||'(nothing written yet)',this)});
+</script>
