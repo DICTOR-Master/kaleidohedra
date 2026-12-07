@@ -770,7 +770,7 @@ const R_LATTICES = LATTICES_3D.filter((l) => !SHARED_WORLDS.includes(l.key));
 // Archimedean heptahedra (study; DICTO 2026-12-06, the truncated icosahedron first): right after the Penta-die heptahedra.
 // Catalan heptahedra (study; DICTO 2026-12-06, the pentagonal hexecontahedron first): right after the Archimedean heptahedra.
 // Fullerene heptahedra (study; DICTO 2026-12-06, C60 first): right after the Catalan heptahedra.
-const POLY_FAMILIES = ['DICTO_TRANSITIONAL', 'REULEAUX_PLATONIC', 'DICTO_HEPTAHEDRA', 'PENTA_DIE_HEPTAHEDRA', 'ARCHIMEDEAN_HEPTAHEDRA', 'CATALAN_HEPTAHEDRA', 'FULLERENE_HEPTAHEDRA', 'PLATONIC', 'ARCHIMEDEAN', 'CATALAN', 'JOHNSON', 'DELTAHEDRA', 'PRISMS', 'ANTIPRISMS', 'STELLATIONS', 'PARALLELOHEDRA', 'SPACE_FILLING_PAIRS', 'BRIDGES_3D', 'APERIODIC', 'MOSSERI_SADOC', 'MISCELLANEOUS'];
+const POLY_FAMILIES = ['DICTO_TRANSITIONAL', 'REULEAUX_PLATONIC', 'DICTO_HEPTAHEDRA', 'ARCHIMEDEAN_HEPTAHEDRA', 'CATALAN_HEPTAHEDRA', 'PENTA_DIE_HEPTAHEDRA', 'FULLERENE_HEPTAHEDRA', 'PLATONIC', 'ARCHIMEDEAN', 'CATALAN', 'JOHNSON', 'DELTAHEDRA', 'PRISMS', 'ANTIPRISMS', 'STELLATIONS', 'PARALLELOHEDRA', 'SPACE_FILLING_PAIRS', 'BRIDGES_3D', 'APERIODIC', 'MOSSERI_SADOC', 'MISCELLANEOUS'];
 // DICTO's own work, shown in DICTO's livery (silver) at the top of its app's block (DICTO 2026-10-09);
 // it still opens in its app. Lattices and worlds by key, single pieces by action, and DICTO's
 // Polyhedraverse pieces gathered from across its families.
@@ -787,7 +787,9 @@ let partnerIds = [];
 const gold = (id) => (DICTO_POLY.ids.includes(id) || TRANSITIONAL_IDS.includes(id) || REULEAUX_ADDITION_IDS.includes(id) || HEPTA_ADDITION_IDS.includes(id) || PENTA_HEPTA_ADDITION_IDS.includes(id) || ARCH_HEPTA_ADDITION_IDS.includes(id) || CAT_HEPTA_ADDITION_IDS.includes(id) || FULL_HEPTA_ADDITION_IDS.includes(id) ? ' dicto-gold' : '');
 const polyIds = (key) => (key === 'PARTNERS' ? partnerIds : key === DICTO_POLY.key ? DICTO_POLY.ids.filter((id) => polyShapeName(id) !== id) : key === 'FAVOURITES' ? favourites() : key === 'RECENT' ? recent() : key === 'STARS' ? STAR_POLYHEDRON_IDS : familyIds(key));
 // A family's shown name: the heptahedra's own, translated (DICTO 2026-12-04: "Heptahedra" as the section name); the others' as in families.js.
-const familyLabel = (f, L = getSettings().language) => (f === 'DICTO_HEPTAHEDRA' ? t('wiz.poly.hepta', L) : FAMILY_META[f]?.label ?? f);
+const FAMILY_KEYS = { DICTO_HEPTAHEDRA: 'wiz.poly.hepta', ARCHIMEDEAN_HEPTAHEDRA: 'wiz.poly.famArch', CATALAN_HEPTAHEDRA: 'wiz.poly.famCat',
+  PENTA_DIE_HEPTAHEDRA: 'wiz.poly.famPentaDie', FULLERENE_HEPTAHEDRA: 'wiz.poly.famGbfck' };   // the heptahedra families in all seven languages
+const familyLabel = (f, L = getSettings().language) => (FAMILY_KEYS[f] ? t(FAMILY_KEYS[f], L) : FAMILY_META[f]?.label ?? f);
 const polyLabel = (key) => (key === 'PARTNERS' ? t('poly.d.pairs', getSettings().language) : key === DICTO_POLY.key ? DICTO_POLY.label : key === 'FAVOURITES' ? t('wiz.poly.favourites', getSettings().language) : key === 'RECENT' ? t('wiz.poly.recent', getSettings().language) : key === 'STARS' ? 'Kepler–Poinsot' : familyLabel(key));
 // ---- the shape browser (step D4, DICTO 2026-10-09: inside DICTO) ----
 // A shape's faces by kind, each { kind, count, regular }: what its details list and search reads.
