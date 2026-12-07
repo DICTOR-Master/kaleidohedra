@@ -22,3 +22,13 @@ form a discrete lattice and the solver did not check that no further lattice poi
 rhombus blocks are parallelepipeds, which tile by translations.) Consequence for the map: DICTO's golden zonohedra sit OUTSIDE
 Fedorov's lattice cells; they fill space only in other ways (several orientations, or with partner blocks, as the DICTO FCC build does).
 Next: confirm how the DICTO FCC build fills (orientations/partners) from the app recipe; that is the honest place of these solids.
+
+## RESOLVED (same day): the correction above is itself WITHDRAWN (scripts/cover.py, reconcile.py; FINAL ok)
+Direct tiling test (translates by the lattice of the cell's face translations; volume ratio; 3000-4000 random points):
+- DICTO skewed RD (DICTO FCC): ratio 1.000000000, every point covered exactly once: **it tiles by translations**, as the app states
+  (one linear map carries fcc's 12 neighbour vectors onto its face translations). So the placement stands: a golden-sheared fcc,
+  Selling (1, 1, 0, 0, 1/φ, 1/φ). The relation among its directions is g4 = −φ g1 − φ g2 − g3.
+- DICTO skewed ED #16: ratio 1, every point once: **tiles by translations**; its placement (Selling (0, 1, 1, 1/φ, 1/φ, 1/φ)) stands.
+- DICTO skewed ED #18: inconclusive (my choice of three translations gave a sub-volume; the metric solver also found none). Kaleidohedra,
+  DICTO's engine for shearing and searching lattices, catalogued it (TARGETS.md #18): check against its own lattice data next.
+The "unimodular" criterion (equal triple volumes) was misapplied: the skewed RD tiles although its triple volumes differ (0.5, 0.809).
