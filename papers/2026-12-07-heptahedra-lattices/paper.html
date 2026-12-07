@@ -90,7 +90,7 @@ study 2026-12-08-gap-pilot.)</p>
 whose hexagons have two short opposite edges (the ones shared with an axial square and with the hexagon across the equatorial plane) and four long ones; the
 ratio long/short is 1.20 at c/a = 1.05 and 42.6 at 1.40 (float). At √2 the short edges vanish and the cell becomes the rhombic dodecahedron;
 beyond √2 it is an elongated dodecahedron (the cell types are classical [Fe85, CS92]). The image of fcc's cut rhombic dodecahedra under the
-Bain stretch needs 12 kinds per cell (float); the lattice's own cell at bcc needs 2.</p>
+Bain stretch needs 3 kinds per cell (exact, for every c/a ≠ √2 tested: 1.2 and bcc); the lattice's own cell at bcc needs 2.</p>
 <figure><img src="figures/bain_path.png" alt=""><figcaption>Figure 1. Along the Bain line (columns c/a = 1, 1.15, 1.30, √2): the cell (top row);
 the same cell with pits sunk into its hexagon faces only (middle row); and with spikes on its four-sided faces only (bottom row). Faces are
 coloured by the neighbour they face, so the hexagons stay blue as they fold into rhombi.</figcaption></figure>
@@ -102,9 +102,11 @@ belt of its faces has six faces, so it tiles space by translations (a zonohedron
 faces [Ve54, McM80]). It is not the Euclidean Voronoi cell of its translation lattice (its faces are not perpendicular to their translations),
 but it is the Voronoi cell of that lattice in a suitable metric, in which the lattice's Selling parameters [Se74, CS92] are
 (1, 1, 0, 0, 1/φ, 1/φ) (float, from a solver not independently checked). Two of DICTO's skewed elongated dodecahedra (catalogue numbers 16 and 18 in Kaleidohedra) add a fifth zone;
-both have belts 6, 6, 6, 6, 4 and so tile by translations. Its faces are split at their centres (here not the feet of the perpendiculars), and the half-turns R<sub>v</sub> of Theorem 2 are not
-symmetries of this cell, so the bound per face pair is 4 kinds, 24 in all, not 12. Cut as in #126, DICTO FCC needs 16 kinds of heptahedron; the image of fcc's cut
-rhombic dodecahedra under the shear that carries fcc to its lattice needs 24 (float).</p>
+both have belts 6, 6, 6, 6, 4 and so tile by translations. The half-turns R<sub>v</sub> of Theorem 2 are not symmetries of this cell, so the theorem bounds it only by 4 kinds per face pair,
+24 in all. Cut as in #126, DICTO FCC needs exactly 12 kinds of heptahedron, whether its faces are split at their centres or at the feet of
+the perpendiculars (which lie inside the faces); the image of fcc's cut rhombic dodecahedra under any of the 48 linear maps that carry
+fcc's face translations onto DICTO FCC's also needs 12 (all counts exact in ℚ(√5): two heptahedra with the kept corner fixed are
+congruent, mirror images together, exactly when the Gram matrices of their edge vectors from that corner agree up to order).</p>
 
 <h2>5. Heptahedra in real materials</h2>
 <p>Real crystals have several atoms per cell. Cutting each atom's (unweighted) Voronoi cell into centre cones, faces split at their

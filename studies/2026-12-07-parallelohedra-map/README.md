@@ -94,3 +94,13 @@ representative; special members of a class can need fewer kinds. To make exact: 
 (without freeness the bound is false; proved). Built in its own project sharing the #126 library's Mathlib. Geometry (freeness, kind
 constant on orbits, sum of k = E) are hypotheses. Proposition 3 (shell build fills space) is #126 Theorem 7, already machine-checked there
 for one cone (Shells.lean window_cover, cone containment; Corollary.lean disjointness).
+
+8 Dec CORRECTION (exact recount; DICTO: "proofs more solid"):
+- scripts/exact_dicto_fcc.py (FINAL ok): DICTO FCC cut directly needs 12 kinds (exact; face centres or feet, feet inside the faces), not
+  16: the float 16 was rounding (7 digits) splitting equal values after a frame rotation (4-6 digits give 12). All 48 linear maps sending
+  fcc's face translations onto DICTO FCC's give 12 kinds, not 24.
+- sheared_hepta.py's "golden shear" and "Bain" columns are VOID: its frame change R was not the frame of its own stacking, so the
+  "golden shear" did not map the stacking's fcc onto DICTO FCC's lattice (0 of 12 neighbours) and the "Bain c/a 1" image was not bcc
+  (neighbour shells 2,4,4,2). scripts/exact_bain_images.py (FINAL ok; control: 8 and 6 neighbours): the Bain image of the cut RD needs 3
+  kinds (c/a 1.2 and bcc), not 12. The hcp/ABAC shear columns (42, 48) are withdrawn.
+- census.py counts are stable at 5 and 7 digits (no rotation); kept as float samples.
