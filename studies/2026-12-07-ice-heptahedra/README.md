@@ -178,3 +178,12 @@ the next layer's lower atoms; 4 bonds per atom; each lower atom has 3 sideways b
 ## Step 3: keyed cells rendered (scripts/render_keyed.py; figures/ice_cells_keyed.png). Bumps (own letter) and sockets (neighbour letter) on
 the slanted hexagons, h tall red, c low blue; horizontal faces unkeyed. Drawn as pyramids; a manufactured version needs exact
 volume-neutral key shapes. (The plot occasionally fails with a NaN axis error and is retried.)
+
+## Step 4: prior art for the mixed cells (7 Dec 2026)
+Searched: Voronoi cells at stacking faults / twin boundaries in diamond, wurtzite, zincblende polytypes; Voronoi-Dirichlet polyhedra of
+ice Ih / Ic. Found related, not the cells: VoroTop (Lazar et al., arXiv 1804.04221: Voronoi topology to label fcc/hcp environments
+and stacking faults in metals, not tetrahedral networks); arXiv 1805.02619 (second neighbour shell: cuboctahedron in ice Ic,
+anticuboctahedron = Johnson J27 in ice Ih, a 120° turn of one tetrahedron: the classical fact behind our two pure cells' 12 triangles);
+arXiv 2512.22194 (mathematical primer on ice); ar5iv 1307.4611 (coordination sequences). Verdict: no description found of the two
+mixed oxygen cells (13 and 14 faces) or of the √2/384 volume exchange; wording stays "we found no description of". Credit at use: the
+second-shell cuboctahedron / anticuboctahedron; VoroTop as the general method of reading environments from Voronoi topology.
