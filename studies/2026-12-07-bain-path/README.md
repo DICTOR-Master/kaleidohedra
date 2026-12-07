@@ -14,3 +14,7 @@ along the path, a slider render; the graded fcc | bct | bcc interface as a bridg
 DICTO (7 Dec): 'maybe a place for Hybrid-Vacuus stars too'. Planned: along the path, Hybrid-Vacuus with the 8 odd hexagons excavated
 (at the fcc end: pits in the 8 RD rhombi the hexagons fold into) and hybrid stars (spikes on one face kind; axial-square spikes merge into
 the RD's 4-valent corners at the fcc end); slider render of plain cell + both families (compute host).
+
+Render (scripts/bain_render.py, figures/bain_path.png): rows plain / Hybrid-Vacuus (hexagon faces excavated) / hybrid star (spikes on
+four-sided faces); columns c/a = 1, 1.15, 1.30, √2. Faces classed by the neighbour they face, so at the fcc end the pits sit in the 8
+rhombi the hexagons fold into and the spikes on the other 4 (first render classed by side count and lost them at the fcc end; fixed).
