@@ -68,3 +68,12 @@ Read (text search on the compute host, no tokens on the paper body): arXiv 1204.
 cell" is a regular hexagonal prism of an auxiliary lattice, with the lonsdaleite atoms on its surface. So that source does not
 describe our hexagonal-ice cell. Blatov 2004 (a book chapter/review) is a catalogue entry only, no free copy in the library.
 Also checked (DICTO found it via CiNii): Hinuma & Katsura 2022, STAM Methods 2, 75-83 (CC BY), Delaunay tetrahedralization of ICSD structure types: open supplement lists wurtzite (ZnS 2H, the lonsdaleite topology) only as angle statistics; no Voronoi cells, no lonsdaleite/ice. Main PDF blocked to scripts. Not a description of our cells.
+
+## The piece set for every ice stacking (scripts/ice_kinds.py, FINAL ok; float)
+#126 cut on the centre tetrahedra of all four oxygen cells (kinds by sorted edge lengths, mirror images together):
+- cubic-cubic cell: 60 heptahedra in 3 kinds; hexagonal-hexagonal: 48 in 6; hexagonal-then-cubic: 54 in 7; cubic-then-hexagonal: 54 in 4.
+- **Union: 8 kinds of DICTO heptahedron build the oxygen cells of EVERY cubic/hexagonal ice stacking** (each kind fills space alone,
+  #126 Corollary 2). One kind occurs in all four cells, two in three cells, five in two cells; the hexagonal cell's 6 kinds all
+  recur in the mixed cells.
+To do: exact kinds (sorted edge lengths can in rare cases merge two different tetrahedra: check by corner matching); whether a
+keying of these 8 kinds allows exactly the legal stackings (the 'one piece, any stacking' question for ice).
