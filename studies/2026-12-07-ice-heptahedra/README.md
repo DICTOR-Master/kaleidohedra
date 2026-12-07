@@ -92,3 +92,8 @@ stacking adds none beyond the pure ones):
 - two trigonal prisms (2 triangles + 3 quadrilaterals): small (volume 0.10803, an edge 1.0206) and large (0.265165, the hexagonal
   channel), hexagonal stacking only.
 So the dual side needs 4 cells, against 7-8 heptahedron kinds on the Voronoi side.
+Heptahedra of the 4 Delaunay cells (scripts/ice_delaunay_hepta.py, FINAL ok): tetrahedron 4 pieces in 1 kind; shared 8-triangle cell
+8 in 2; small prism 14 in 6 (its sphere centre lies outside: centroid used); large prism 14 in 3. **Union 12 kinds** (cubic stacking
+alone: 3; hexagonal: 11). Cutting into heptahedra multiplies kinds on this side. Best heptahedron count so far stays 7 (Voronoi cells,
+foot point). The settled small numbers are at the CELL level: 4 Voronoi cells, 4 Delaunay cells. Verdict: for ice, the friendly
+pieces are the cells, not their heptahedra; the next question is keying the 4 cells so they assemble only legal stackings.
