@@ -43,3 +43,17 @@ The "unimodular" criterion (equal triple volumes) was misapplied: the skewed RD 
   two zone directions as a fifth zone.
 - ED #18's fifth zone is E18 = g2 + (1/φ) g3: not such a sum, consistent with its failing the direct tiling test with the shortest
   translations; settle with Kaleidohedra's lattice data.
+
+## Stackings built from heptahedra, then sheared (scripts/sheared_hepta.py, FINAL ok)
+Fact (exact, elementary): #126's cut points sit at 1/3 along edges, preserved by every linear map, so a linear image of a heptahedron tiling
+is a tiling by DICTO heptahedra. Counts (192 heptahedra = 4 cells; kinds by apex-fixed corner matching, mirrors together):
+| stacking | identity | Bain c/a 1.2 | Bain to bcc | golden shear (fcc -> DICTO FCC) |
+|---|---|---|---|---|
+| fcc ABC | 1 | 12 | 12 | 24 |
+| hcp AB | 3 | 18 | 18 | 42 |
+| ABAC | 3 | 21 | 21 | 48 |
+DICTO's own skewed RD, cut directly: 48 heptahedra in 16 kinds (its cell is not the golden-shear image of the RD: the shear maps fcc's
+neighbour vectors to its face translations, not the RD's zones to its zones).
+Consequence: every lattice is a linear image of fcc, so EVERY lattice is tiled by DICTO heptahedra (images of the RD's 48): 1 kind at fcc,
+12 along the Bain line, at most 24 in general (the RD's central symmetry pairs its 48 pieces, mirror images counted together); the golden
+shear reaches the general 24. (To state exactly: the 24 bound and its attainment.)
