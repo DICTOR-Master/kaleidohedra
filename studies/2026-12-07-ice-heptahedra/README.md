@@ -77,3 +77,8 @@ Also checked (DICTO found it via CiNii): Hinuma & Katsura 2022, STAM Methods 2, 
   recur in the mixed cells.
 To do: exact kinds (sorted edge lengths can in rare cases merge two different tetrahedra: check by corner matching); whether a
 keying of these 8 kinds allows exactly the legal stackings (the 'one piece, any stacking' question for ice).
+Fewer kinds? (DICTO: "8 kinds is a lot"; scripts/ice_kinds2.py): with the face point at the foot of the perpendicular from the
+atom (the bond midpoint, shared across the face) instead of the centroid, the union drops only from 8 to **7** (cells 3, 6, 6, 4).
+The variety is intrinsic: the four cells have different faces. Lead: a different decomposition, the regular coordination tetrahedra
+(each oxygen with its 4 bonded neighbours, regular in both ideal ice forms), where cubic and hexagonal ice share the same regular
+tetrahedron and differ only in how the tetrahedra meet (staggered vs eclipsed) and in the gaps.
