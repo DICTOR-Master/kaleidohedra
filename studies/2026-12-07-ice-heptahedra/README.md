@@ -114,3 +114,12 @@ a chair bond: a chair/boat label on hexagons separates nothing (still 7 shape-al
 cc|hc, cc|hh, ch|hh, hc|hc, hc|hh, ...). (The script's final print crashed on a non-hexagon line after printing these; no data lost.)
 What remains to distinguish illegal contacts on a chair hexagon is HOW the chair is turned relative to the rest of each cell (its
 phase against the stacking axis): step 2, corner level. Alternative key: tilt or offset the chair by the layer letters it joins.
+
+## Test 1, corner level (scripts/ice_edgeclose.py, FINAL ok)
+Pairwise, orientation forbids nothing: the bond hexagons are regular (12 matchings) and convex cells on opposite sides of a face
+never overlap. Edge closure: the four cells' dihedral angles are only 70.529°, 90°, 109.471°, 120°, 144.736° (the
+tetrahedron-octahedron family). For each hexagon contact, in each of the 12 matchings, every hexagon edge must close to 360° with
+1-3 catalogue dihedrals. Controls: all 5 legal contacts close. The 5 illegal hexagon contacts (cc|hc, cc|hh, ch|hh, hc|hc, hc|hh)
+ALL can close too. (The other 2 of the 7, on a triangle and on a nine-gon, were not in this test.)
+**Verdict: the natural cells are not self-keying.** Legal ice stacking needs a deliberate key on the chair hexagons (option 2:
+tilt/offset each chair by the two layer letters it joins), or a keyed variant of the cells.
