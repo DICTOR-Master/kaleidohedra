@@ -67,3 +67,4 @@ no description of ...", never "new".
 Read (text search on the compute host, no tokens on the paper body): arXiv 1204.6555 Example 24 is NOT the atom cell: its "Voronoi
 cell" is a regular hexagonal prism of an auxiliary lattice, with the lonsdaleite atoms on its surface. So that source does not
 describe our hexagonal-ice cell. Blatov 2004 (a book chapter/review) is a catalogue entry only, no free copy in the library.
+Also checked (DICTO found it via CiNii): Hinuma & Katsura 2022, STAM Methods 2, 75-83 (CC BY), Delaunay tetrahedralization of ICSD structure types: open supplement lists wurtzite (ZnS 2H, the lonsdaleite topology) only as angle statistics; no Voronoi cells, no lonsdaleite/ice. Main PDF blocked to scripts. Not a description of our cells.
