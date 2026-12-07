@@ -32,3 +32,12 @@ scripts/ekp_dice_build.py (FINAL ok): d18 dodecahedron+cube: 32 corners, 48 edge
 Cross-check job ekpexact (FINAL ok, control Lucky 7 to 1e-141): d20 mu² root of 361x² − 390x + 45 (= catalogue (65 − 22√5)/15
 after inverting the scale); d18 PSLQ returned a degree-12 relation with 9-digit coefficients at 140 digits: treated as SPURIOUS,
 the catalogue's resultant computation gives degree 48 for mu (Part 7). R² (x² − 30x + 45) is only the dodecahedron's own corner radius.
+
+## Gap (d) of the stellation cycle (DICTO 7 Dec: "concordance gaps for solids or stars to fill a position in a cycle")
+Gap (d) (#42; studies/2026-11-25-stellation-cycle): a solid between D0 and the Sunstar's hull touching both, ideally at a phi-step.
+scripts/gap_d_fit.py (float, D0 and Sunstar exactly as in that study's gaps.py): each fair die, scaled about the centre, fits for a
+RANGE, so it touches only one side at a time:
+- d18: D0 inside from 1.220764470 x D0's inradius (touching 12 non-cube corners); inside the hull up to 1.666666666 (= 5/3?) (8 die corners on the hull).
+- d20: D0 inside from 1.291796068 x (touching the 8 cube corners); inside the hull up to 1.788854381 (= 4/√5?) (12 die corners on the hull).
+No end is a phi-step (log_phi 0.41, 1.06, 0.53, 1.21). Answer: neither fair die closes gap (d). A die touching both needs one more
+free parameter than a fair die of fixed shape has. The 5/3 and 4/√5 recognitions are float guesses, not checked.
