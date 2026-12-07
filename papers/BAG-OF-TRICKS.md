@@ -60,3 +60,10 @@ tile exactly); afterwards measure on the sector only and multiply by orbit sizes
   in a list (proof: sorting is a permutation, packing is injective on the range).
 - Module-system trap: `decide +kernel` cannot unfold imported definitions that are not exported; use own definitions for
   anything the kernel must evaluate, and test evaluation inside a `module` file, not a plain file.
+
+## Exact kind count for #126 heptahedra (8 Dec 2026)
+A #126 heptahedron is fixed by its cone tetrahedron (O, A, B, C) with O kept; two are congruent (mirror images together) exactly when the
+Gram matrices of (A-O, B-O, C-O) agree up to a simultaneous permutation. Compute the Gram entries exactly (sympy, Q(sqrt5)) instead of
+rounding float distances: rounding after a frame rotation split equal values (DICTO FCC 12 -> 16 at 7 digits). Also: before applying a
+named map (shear, Bain stretch) to a built structure, CHECK the map does what it is named for on that structure (neighbours onto the target
+lattice; bcc has 8 + 6 neighbours) - a frame mix-up voided a whole table (studies/2026-12-07-parallelohedra-map/scripts/exact_*.py).
