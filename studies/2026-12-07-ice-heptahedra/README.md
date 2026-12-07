@@ -187,3 +187,8 @@ anticuboctahedron = Johnson J27 in ice Ih, a 120° turn of one tetrahedron: the 
 arXiv 2512.22194 (mathematical primer on ice); ar5iv 1307.4611 (coordination sequences). Verdict: no description found of the two
 mixed oxygen cells (13 and 14 faces) or of the √2/384 volume exchange; wording stays "we found no description of". Credit at use: the
 second-shell cuboctahedron / anticuboctahedron; VoroTop as the general method of reading environments from Voronoi topology.
+
+## Heptahedra for all ice stackings (scripts/ice_kinds_keyed.py, FINAL ok; float, mirror images together; foot-point split)
+Unkeyed: **7 kinds** of DICTO heptahedron (cells: 60, 48, 54, 54 pieces). Keyed (swap-key marks carried by the pieces on slanted
+hexagons): **15 kinds** (cells: 6, 9, 9, 7 keyed kinds). So: 7 shapes build every ice stacking; with the key, 15 marked kinds build
+exactly the real stackings and nothing else. To do: exact kinds by corner matching.
