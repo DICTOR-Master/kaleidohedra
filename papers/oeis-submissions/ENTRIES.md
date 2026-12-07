@@ -33,6 +33,12 @@ All terms below were recomputed on 7 November 2026: `studies/2026-11-07-oeis-can
 
 ---
 
+STATUS 2 Dec 2026 (later): Entry 3 (6H hexagonal atoms) SUBMITTED as A403066, DICTO's text (checked field by field: data = terms two ways, program prints the data, #102 link for the walks, Theorem 1). OPEN NOW (3, the limit): A403005 (4H), A403003 (Samson), A403066 (6H h). Next sequence only when one comes out.
+
+STATUS 2 Dec 2026 (DICTO): Entry 6, the Fibonacci stacking, PUBLISHED as A401429. One sequence place free (like for like, rule 14): next in the queue goes in.
+
+STATUS 1 Dec 2026 (DICTO): 4H DATA cut by the OEIS editor to the first 52 terms (281 chars with spaces; ours was 58 terms, 317 with spaces). Samson (A403003) DATA is 313 chars with spaces, so it may be cut the same way. RULE: DATA with ", " <= 280 chars. Samson's constant SUBMITTED 1 Dec as A403003 (proposed). A400064 (pyrochlore closed walks, Sweep 1) and A400069 (pyrochlore closed tailless walks, Sweep 2) APPROVED. Two sequence places free (like for like): 1. Samson's constant (Entry 9), DICTO's text as verified 27 Nov (digits and three links rechecked 1 Dec); 2. Entry 2, 4H: DICTO's text VERIFIED 1 Dec (working/entry2-4H-dicto.txt), to submit. Still open: Entry 6 Fibonacci stacking.
+
 STATUS 24 Nov 2026 (DICTO): A400949, A402231 and A402191 APPROVED. A008264 comment PUBLISHED (DICTO 25 Nov). OPEN NOW (3, the limit): Entry 6 Fibonacci stacking (submitted 25 Nov, A-number pending); pyrochlore closed walks (Sweep 1) and pyrochlore closed tailless walks (Sweep 2 = A400069; editor R. C. Lyons: stray tilde in Python, fixed by DICTO 25 Nov), both PROPOSED, awaiting editors. One place free; the next COMMENT may go in (like for like, rule 14).
 
 ## QUEUE (DICTO 18 Nov 2026: "Queue all possible sequences"; MAX 3 OPEN, one in one out, rule 14)
@@ -46,7 +52,7 @@ Sequences:
 4. Entries 3, 4, 5: 6H sites. READY. Sent one at a time, never in bulk (rule 0).
 5. Entry 6: the Fibonacci stacking word. READY.
 6. Entry 8: the cot(2*Pi/7) constant (Lucky 7). Waits for the die's published home.
-6b. Entry 9: Samson's fixed-shape ratio 2/(3*(2^(1/3) - 1)) = 2.5648814012... (DICTO 27 Nov: "yes according to agreed in house pattern and in accordance with oeis rules"). PREPARED: worksheet working/samson-constant.html (build_ws_samson.py). Digits two ways to 140 places, cubic 27x^3 - 54x^2 - 36x - 8 irreducible (sympy), Python program prints the Data line exactly; OEIS searched 27 Nov (also 1+cbrt2+cbrt4 and cbrt2+cbrt4): not found. Exact derivation: studies/2026-11-27-protocol-vacuus-solids/scripts/samson_exact.py. WAITS FOR: a free place (rule 14) and a released paper printing the derivation (rule 13; home to be chosen by DICTO). No PARI line: not run here.
+6b. Entry 9 (SUBMITTED 1 Dec 2026 as A403003): Samson's fixed-shape ratio 2/(3*(2^(1/3) - 1)) = 2.5648814012... (DICTO 27 Nov: "yes according to agreed in house pattern and in accordance with oeis rules"). PREPARED: worksheet working/samson-constant.html (build_ws_samson.py). Digits two ways to 140 places, cubic 27x^3 - 54x^2 - 36x - 8 irreducible (sympy), Python program prints the Data line exactly; OEIS searched 27 Nov (also 1+cbrt2+cbrt4 and cbrt2+cbrt4): not found. Exact derivation: studies/2026-11-27-protocol-vacuus-solids/scripts/samson_exact.py. WAITS FOR: a free place (rule 14) and a released paper printing the derivation (rule 13; home to be chosen by DICTO). No PARI line: not run here.
     DICTO's entry VERIFIED 27 Nov (three rounds). His text is kept as written in working/samson-constant-dicto.txt (full stop after the last Comments sentence added, as agreed); FINAL text verified 27 Nov with three links (all three opened and checked); OEIS refused 27 Nov: "too many active edits" (the account limit is 3 open). Submit unchanged as soon as one of the three is approved.
 7. DICTO'S CALL: sweep 3, the mode counts of the Poincare dodecahedral space (Queens book ch. 9 Thm 3). Classical mathematics (Aurich-Lustig-Steiner, Ikeda); DICTO's part is the check.
 8. DICTO'S CALL: sweep 4, the slope of the great triangles of Kulaichev's Sri Yantra (#103 Thm 10). He dropped the yantra region sequence on 17 Nov.
@@ -190,7 +196,9 @@ The same program checks itself: `coordseq('ABC',0,0,n)` gives A008253 and `coord
 
 ---
 
-### Entry 3. Coordination sequence of the hexagonal-layer atoms of the 6H polytype
+### Entry 3. Coordination sequence of the hexagonal-layer atoms of the 6H polytype: SUBMITTED 2 Dec 2026 as A403066 (proposed)
+
+WORKSHEET 2 Dec 2026 (DICTO: "prepare entry 3 for OEIS"): working/entry3-6H.html (build_ws_entry3.py), private page https://claude.ai/artifact/4LHdd4Ncoh9Wk8uNTHYHjW. Checks: studies/2026-12-02-oeis-entry3-6H (two methods to n = 200, g.f./recurrence/residue form, negative control; FINAL ok); both page programs print the Data (Python run; PARI via cypari2). DATA cut to n = 0..50 (275 chars with ', '). OEIS searched 2 Dec: not found. 4H = A403005 (draft) in %Y. Not submitted.
 
 ```
 %I A??????
@@ -273,7 +281,7 @@ The same program checks itself: `coordseq('ABC',0,0,n)` gives A008253 and `coord
 
 ---
 
-### Entry 6. The Fibonacci stacking of close-packed layers as letters A, B, C = 0, 1, 2
+### Entry 6. The Fibonacci stacking of close-packed layers as letters A, B, C = 0, 1, 2: PUBLISHED 2 Dec 2026 as A401429
 
 ```
 %I A??????
@@ -419,3 +427,5 @@ Add with "edit" on each entry. Signature at the end: "- _DICTO_, Nov 07 2026" (o
 3. **The 4H "c" atoms equal lonsdaleite** (A008264) to n = 100 with the same g.f.: computed, not proved; therefore "Empirically" in the A008264 comment. The g.f.s of entries 2-5 are fitted (Berlekamp-Massey, order <= 14 from 100 terms) and verified to n = 100; rationality is known in general for periodic nets, the exact forms are marked "Empirical".
 4. **Site names.** The script output labelled the sites "4H B" and "6H A, B atom 0, B atom 1". The entries name them by structure instead (hexagonal bilayers of 4H, which include both B and C; hexagonal A bilayers of 6H; the two halves of the cubic bilayers of 6H by the direction of their three interlayer bonds), since the letter alone does not fix the site.
 5. **#102 DOI.** Replace zenodo.24037664 in entries 1, 7 and the A002895/A002899 comments once #102 is released.
+
+STATUS 7 Dec 2026 (DICTO): A403003 (Samson's fixed-shape ratio 2/(3*(2^(1/3) - 1)) = 2.5648814012...) PUBLISHED in the OEIS.
