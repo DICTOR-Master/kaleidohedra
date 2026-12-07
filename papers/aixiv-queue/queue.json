@@ -17,6 +17,28 @@
  },
  "queue": [
   {
+   "n": "127",
+   "title": "One Piece in Every Diamond Stacking",
+   "zenodo": "10.5281/zenodo.24816786",
+   "tier": "lean",
+   "categories": "['math.MG']",
+   "label": "ai-derived",
+   "flag": "DICTO 6 Dec: next #127, #129",
+   "status": "submitted",
+   "aixiv": "2612.02569",
+   "date": "2026-12-08 08:54"
+  },
+  {
+   "n": "129",
+   "title": "Goldberg's Space-Fillers Revisited: Part I",
+   "zenodo": "10.5281/zenodo.24885696",
+   "tier": "lean",
+   "categories": "['math.MG']",
+   "label": "ai-derived",
+   "flag": "DICTO 6 Dec: next #127, #129",
+   "status": "queued"
+  },
+  {
    "n": "126",
    "title": "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space. One Piece for Each Solid, from the Platonic to the Archimedean Solids",
    "zenodo": "10.5281/zenodo.24698637",

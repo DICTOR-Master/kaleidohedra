@@ -1,0 +1,8 @@
+== 2026-12-08 08:54
+#127 dry run ok=False papers 13->13 {"ok":false,"error":{"code":"repo_check_failed","message":"GitHub repository check failed: Not a valid GitHub repository URL (expected https://github.com/owner/repo)."},"docs":"https://aixiv.online/about/api"}
+STOP: dry run failed or changed the account
+== 2026-12-08 08:54
+#127 dry run ok=True papers 13->13 
+#127 submit ok=True id=2612.02569 url=https://aixiv.online/abs/2612.02569 papers 13->14 
+#127 ai_statement PATCH ok=True; read back: SET
+FINAL ok
