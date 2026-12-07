@@ -445,3 +445,4 @@ STATUS 8 Dec 2026: DICTO reserved A403317-A403320 for the 8H set (expire about a
 STATUS 8 Dec 2026: Entry 5 SUBMITTED as A401417. TODO: edit A403291 to name A401417 in its comment and Cf.; 8H worksheets now cite A401417.
 DECISION 8 Dec 2026 (DICTO): edit A403291 to name A401417 only AFTER A401417 is approved.
 STATUS 8 Dec 2026 (DICTO): A403317 (8H hexagonal-layer atoms) SUBMITTED; comment uses 'the atoms of the hexagonal bilayers'. A403318-A403320 next as slots open (reserved, expire ~1 month).
+STATUS 8 Dec 2026 (DICTO): A403318 (8H cubic next to h, bonded to it) SUBMITTED (comment: '...that have their three interlayer bonds to that bilayer'; Extensions left blank). Remaining reserved: A403319, A403320.
