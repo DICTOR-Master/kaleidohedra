@@ -85,3 +85,6 @@ Each lattice with generic parameters in its class, cut from its own Voronoi cell
 The most general lattice needs 18 kinds (72 pieces; the cell's central symmetry and each face's half-turn pair them in fours). Symmetry
 lowers the count step by step down to 1 (fcc, simple cubic). The cell type for monoclinic P and the generic values are choices of
 representative; special members of a class can need fewer kinds. To make exact: the bound 18 (72/4) for every lattice, with proof.
+
+## 8 Dec belts check (scripts/belts.py, FINAL ok): DICTO FCC belts 6,6,6,6; ED16 and ED18 belts 6,6,6,6,4: all three are parallelohedra
+(tile by translations; Venkov 1954 / McMullen 1980). ED18 no longer open (earlier failure: wrong choice of three translations).

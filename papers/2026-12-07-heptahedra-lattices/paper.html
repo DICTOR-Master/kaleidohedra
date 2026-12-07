@@ -9,12 +9,13 @@ figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#33
 </head><body>
 <img class="watermark" src="../dicto-logo.png" alt="">
 <img class="logo" src="../dicto-logo.png" alt="DICTO">
-<h1>Four Cells Build Every Ice Stacking<br><span style="font-size:0.72em;font-weight:normal">DICTO Heptahedra, a Keep-and-Swap Rule, and a Key That Admits Only Real Ice</span></h1>
-<h1>DICTO Heptahedra Build Every Crystal Lattice<br><span style="font-size:0.72em;font-weight:normal">At Most Eighteen Kinds, One for fcc; the Bain Line and a Golden Shear</span></h1>
-<div class="meta"><b>DICTO</b> · draft, 7 December 2026 · with Claude (Anthropic).</div>
-<div class="status"><b>Status (draft notes, deleted at publication).</b> Central paper of the crystal heptahedra; satellite papers: ice stackings (draft),
-metal stacking key, Frustruus. Census and maps in floats except where marked; Theorem 2's bound proved below; ED #18 open (Kaleidohedra data);
-Fable review before publishing, on DICTO's word. PROLOGUE: DICTO's outline (8 Dec), facts to confirm with DICTO: the tetrapod beginning, the order dodecahedron then octahedron, the rounded triangle, the security rings; the first heptahedron from the Cleo-Icos (records: #126 and study 2026-11-30).</div>
+<h1>DICTO Heptahedra in Every Lattice Cell<br><span style="font-size:0.72em;font-weight:normal">The Voronoi Cell of Any Lattice, Cut as in #126: At Most Eighteen Kinds; the Bain Line and a Golden Shear</span></h1>
+<div class="meta"><b>DICTO</b> · draft, 8 December 2026 · with Claude (Anthropic).</div>
+<div class="status"><b>Status (draft notes, deleted at publication).</b> Revised 8 Dec after the Fable review (all must-fix items addressed:
+recast question, stars, Theorem 2 proof per face pair, census marked as samples, Bain hexagons, DICTO FCC by the belt criterion, references).
+Census, Bain and golden-shear counts are float (one generic sample per class) unless marked. Central paper; satellite papers in preparation:
+ice stackings, metal stacking key, Frustruus. PROLOGUE facts to confirm with DICTO: the tetrapod beginning, the order dodecahedron then
+octahedron, the rounded triangle, the security rings.</div>
 
 <p><b>Prologue: how this began.</b> DICTO's search began with a question about building blocks: what is the fundamental shape from which
 space could be built? He was drawn first to tetrapods, four arms from a centre, and from there to the Platonic solids: the dodecahedron came
@@ -22,81 +23,110 @@ second, then the octahedron; the icosahedron he met only through the constructio
 tetrahedra were the fundamental shapes. Building the DICTOspheres from the caps and security rings of plastic bottles, he made nodes that
 connect through their faces rather than their corners, and came to see the icosahedron as a triangular construction of the dodecahedron;
 the rounded triangle became his universal piece. Two classical constructions kept returning along the way: Aristotle's claim that the
-regular tetrahedron fills space (<i>De Caelo</i> III.8), which DICTO's pyramid papers revisit (#44, #77, #92) and #122 settles by machine, and
-Euclid's roofs (<i>Elements</i> XIII.17), six roofs on a cube that make the dodecahedron, which became the Euclid–Kepler–Pacioli cell (#8). Wanting to fill space with the icosahedron, he found the Cleo-Icos, the icosahedron's face
-pyramid, which fits by being longer along one axis; cutting it gave the first of his heptahedra. Those pieces rebuilt the icosahedron with
-pits, all the pits could be filled, and the same cut then served the other Platonic solids (#126). This paper follows that cut to every
-lattice.</p>
+regular tetrahedron fills space (<i>De Caelo</i> III.8), long known to be false and formalised by machine in #122, which DICTO's pyramid papers
+revisit (#44, #77, #92), and Euclid's roofs (<i>Elements</i> XIII.17), six roofs on a cube that make the dodecahedron, which became the
+Euclid–Kepler–Pacioli cell (#8). Wanting to fill space with the icosahedron, he found the Cleo-Icos, the icosahedron's face pyramid, which
+fits by being longer along one axis; cutting it gave the first of his heptahedra. Those pieces rebuilt the icosahedron with pits, small stars
+of cut-off corners, and the pits could be filled; the same cut then served the other Platonic solids (#126).</p>
 
-<p><b>Known, new, and the question.</b> Every non-flat tetrahedron with three corners cut off at a third fills space (#126, DICTO
-heptahedra; the class is Goldberg's 7-XVI); one regular piece builds every cubic and hexagonal stacking of diamond (#127). Every lattice has a
-Voronoi cell of one of Fedorov's five types. We show that <b>every lattice is built from DICTO heptahedra</b>, that its own cell needs <b>at most
-eighteen kinds</b>, attained by the general lattice and falling to one for fcc and simple cubic and two for bcc, and we follow the heptahedra
-along two routes out of fcc: the Bain stretch to bcc and DICTO's golden shear (DICTO FCC). The question answered: how few kinds of one
-space-filling piece build any crystal lattice?</p>
+<p><b>Known, new, and the question.</b> Every non-flat tetrahedron with three corners cut off at a third, one corner kept, fills space with
+its point reflection (#126, DICTO heptahedra; the class is Goldberg's 7-XVI [Go78]). So every lattice is already tiled by a single kind: a
+fundamental parallelepiped splits into one heptahedron and its point reflection (#126). Here we ask a different question: what happens when
+the cut is applied to a lattice's own <i>Voronoi cell</i>, the cell of Fedorov's five types [Fe85, Vo08]. Coning the cell from its centre to
+its faces and cutting each cone as in #126 fills 8/9 of the cell with heptahedra; the cut-off corners form small stars (the star law of
+#126). We show that this cut needs <b>at most eighteen kinds</b> of heptahedron for any lattice (mirror images counted together), one for
+fcc and simple cubic and two for bcc, and we follow the cells along two routes out of fcc: the Bain stretch and DICTO's golden shear.</p>
 
 <h2>1. The shear rule</h2>
-<div class="thm"><b>Proposition 1.</b> A linear image of a tiling by DICTO heptahedra is a tiling by DICTO heptahedra.</div>
-<p><i>Proof.</i> The cut points lie a third of the way along edges, and linear maps keep those ratios; the image of the cut tetrahedron is
-the cut image tetrahedron. Since every lattice is a linear image of fcc, cutting fcc's rhombic dodecahedra and mapping them tiles every lattice.</p>
+<div class="thm"><b>Proposition 1.</b> An invertible linear image of a decomposition into DICTO heptahedra and stars is again such a
+decomposition: each piece goes to the piece cut from the image tetrahedron.</div>
+<p><i>Proof.</i> The cut points lie a third of the way along edges, and linear maps keep those ratios. <i>Corollary.</i> Since every lattice
+is a linear image of fcc, the image of fcc's cut rhombic dodecahedra decomposes every lattice; the cells are then images of the rhombic
+dodecahedron, not the lattice's own Voronoi cells.</p>
 
-<h2>2. The census</h2>
-<div class="thm"><b>Theorem 2.</b> Cut from its own Voronoi cell (centre cones, faces split at the foot of the perpendicular), every lattice
-needs at most eighteen kinds of DICTO heptahedron, mirror images counted together; the general (triclinic) lattice needs eighteen.</div>
-<p><i>Proof.</i> A lattice's cell is a parallelohedron; the side counts of its faces add up to at most 72 (the truncated octahedron: six
-squares, eight hexagons). The cell's point symmetry x ↦ −x and, for each face, the half-turn about the axis through the centre and the
-face's centre (Voronoi faces are centrally symmetric about that point) generate a group of order four that acts on the pieces without
-fixed pieces; so there are at most 72/4 = 18 kinds. The triclinic lattice attains it (census).</p>
-<table><tr><th>lattice</th><th>cell</th><th>pieces</th><th>kinds</th></tr>
-<tr><td>triclinic P</td><td>truncated octahedron</td><td>72</td><td>18</td></tr><tr><td>monoclinic P / C</td><td>hexagonal prism / truncated octahedron</td><td>36 / 72</td><td>9 / 11</td></tr>
+<h2>2. The Voronoi cut and its bound</h2>
+<div class="thm"><b>Theorem 2.</b> Cone a lattice's Voronoi cell from its centre to its faces, split each face at its centre (the foot of the
+perpendicular), and cut each cone as in #126. The number of kinds of heptahedron (congruence fixing the kept corner; mirror images together)
+is at most half the number of the cell's edges: 18 for a truncated octahedron, 14 for an elongated dodecahedron, 12 for a rhombic
+dodecahedron, 9 for a hexagonal prism, 6 for a parallelepiped.</div>
+<p><i>Proof.</i> The faces come in opposite pairs F<sub>v</sub>, F<sub>−v</sub>, where F<sub>v</sub> lies in the bisector of 0 and the lattice vector
+v and is centrally symmetric about v/2 [Fe85, Vo08]. The half-turn R<sub>v</sub> about the line through 0 and v/2 maps the cone over F<sub>v</sub>
+to itself; the map −1 exchanges the two cones. The group {1, R<sub>v</sub>, −1, −R<sub>v</sub>} acts on the 2k pieces of a pair of k-gons
+without fixed pieces (no edge of a centrally symmetric face is fixed by its point reflection), so a pair gives at most k/2 kinds, with −1 and
+−R<sub>v</sub> producing mirror images. Summing over the face pairs gives at most E/2, where E is the number of edges. Without the mirror
+convention the bound doubles.</p>
+<p>One generic representative per Bravais class (float; the cell type can change within a class, e.g. trigonal R is RD-type for α &lt; 90° and a
+truncated octahedron for α &gt; 90°):</p>
+<table><tr><th>lattice (one sample)</th><th>cell</th><th>pieces</th><th>kinds</th></tr>
+<tr><td>triclinic P (generic)</td><td>truncated octahedron</td><td>72</td><td>18</td></tr><tr><td>monoclinic P / C</td><td>hexagonal prism / truncated octahedron</td><td>36 / 72</td><td>9 / 11</td></tr>
 <tr><td>orthorhombic P / C / I / F</td><td>box / prism / TO / TO</td><td>24 / 36 / 72 / 72</td><td>6 / 6 / 6 / 7</td></tr>
-<tr><td>tetragonal P / I</td><td>box / TO</td><td>24 / 72</td><td>3 / 4</td></tr><tr><td>trigonal R</td><td>RD type</td><td>48</td><td>3</td></tr>
+<tr><td>tetragonal P / I</td><td>box / TO</td><td>24 / 72</td><td>3 / 4</td></tr><tr><td>trigonal R (α = 71.3°)</td><td>RD type</td><td>48</td><td>3</td></tr>
 <tr><td>hexagonal P</td><td>hexagonal prism</td><td>36</td><td>3</td></tr><tr><td>cubic P / I / F</td><td>cube / TO / RD</td><td>24 / 72 / 48</td><td>1 / 2 / 1</td></tr></table>
-<p class="hook">The fewer kinds a lattice needs, the more symmetric it is: one for fcc and simple cubic, eighteen for the general lattice.</p>
+<p class="hook">Symmetry lowers the count: one kind for fcc and simple cubic, eighteen for a generic lattice.</p>
 
 <h2>3. The Bain line</h2>
-<p>Body-centred tetragonal lattices join bcc (c/a = 1) to fcc (c/a = √2). For every 1 ≤ c/a &lt; √2 the cell is a truncated octahedron
-whose hexagons alternate long and short edges (ratio 1.20 at c/a 1.05, 42.6 at 1.40); at √2 the short edges vanish and it becomes the
-rhombic dodecahedron (the bct cell type is classical: Fedorov). Beyond √2 it is an elongated dodecahedron, the line of DICTO's Bain EDs.
-Figure 1 shows the line with Hybrid-Vacuus pits in the hexagon faces and hybrid stars on the four-sided faces.</p>
-<figure><img src="figures/bain_path.png" alt=""><figcaption>Figure 1. The Bain line, bcc to fcc.</figcaption></figure>
+<p>Body-centred tetragonal lattices join bcc (c/a = 1) to fcc (c/a = √2) [Ba24]. For every 1 ≤ c/a &lt; √2 the cell is a truncated octahedron
+whose hexagons have two short opposite edges (the ones shared with an axial square and with the opposite hexagon) and four long ones; the
+ratio long/short is 1.20 at c/a = 1.05 and 42.6 at 1.40 (float). At √2 the short edges vanish and the cell becomes the rhombic dodecahedron;
+beyond √2 it is an elongated dodecahedron (the cell types are classical [Fe85, CS92]). The image of fcc's cut rhombic dodecahedra under the
+Bain stretch needs 12 kinds per cell (float); the lattice's own cell at bcc needs 2.</p>
+<figure><img src="figures/bain_path.png" alt=""><figcaption>Figure 1. Along the Bain line (columns c/a = 1, 1.15, 1.30, √2): the cell (top row);
+the same cell with pits sunk into its hexagon faces only (middle row); and with spikes on its four-sided faces only (bottom row). Faces are
+coloured by the neighbour they face, so the hexagons stay blue as they fold into rhombi.</figcaption></figure>
 
 <h2>4. The golden shear</h2>
-<p>DICTO FCC, the skewed rhombic dodecahedron found with Kaleidohedra (DICTO's engine for shearing and searching lattices), is the zonohedron
-on four golden blue-strut directions (angles 60°, 60°, 60°, 72°, 72°, 72°) with g<sub>4</sub> = −φg<sub>1</sub> − φg<sub>2</sub> − g<sub>3</sub>. It tiles
-space by translations (direct check: volume ratio 1, every sample point covered once): a golden-sheared fcc, Selling parameters
-(1, 1, 0, 0, 1/φ, 1/φ). DICTO's skewed elongated dodecahedron #16 also tiles by translations; its fifth zone is g<sub>1</sub> + g<sub>2</sub>, the
-sum of two zones, just as the Bain elongated dodecahedron's fifth zone is the sum of two of the RD's zones. (#18 is open.)</p>
+<p>DICTO FCC, a skewed rhombic dodecahedron found with DICTO's lattice-searching program Kaleidohedra, is the zonohedron on four of the
+icosahedron's two-fold axes meeting at 60°, 60°, 60°, 72°, 72°, 72°, with g<sub>4</sub> = −φg<sub>1</sub> − φg<sub>2</sub> − g<sub>3</sub>. Every
+belt of its faces has six faces, so it tiles space by translations (a zonohedron is a parallelohedron exactly when every belt has four or six
+faces [Ve54, McM80]). It is not the Euclidean Voronoi cell of its translation lattice (its faces are not perpendicular to their translations),
+but it is the Voronoi cell of that lattice in a suitable metric, in which the lattice's Selling parameters [Se74, CS92] are
+(1, 1, 0, 0, 1/φ, 1/φ) (float). Two of DICTO's skewed elongated dodecahedra (catalogue numbers 16 and 18 in Kaleidohedra) add a fifth zone;
+both have belts 6, 6, 6, 6, 4 and so tile by translations. Cut as in #126, DICTO FCC needs 16 kinds of heptahedron; the image of fcc's cut
+rhombic dodecahedra under the shear that carries fcc to its lattice needs 24 (float).</p>
 
 <h2>5. Heptahedra in real materials</h2>
-<p>Real crystals are lattices with several atoms per cell, often stacked in layers. Cutting each atom's Voronoi cell into its centre cones
-(faces split at their centroids) and each cone as in #126 gives the number of kinds of DICTO heptahedron a material needs (ideal
-geometries; mirror images counted together; all structures checked against their known distances and coordinations).</p>
-<table><tr><th>material</th><th>atom cells</th><th>kinds</th></tr>
+<p>Real crystals have several atoms per cell. Cutting each atom's (unweighted) Voronoi cell into centre cones, faces split at their
+centroids, and each cone as in #126 (heptahedra plus stars) gives the number of kinds a material's cells need. Ideal geometries; mirror
+images together; float counts; each structure checked against its known distances and coordinations. These counts are not comparable with
+§2 beyond fcc (centroid rather than foot split).</p>
+<table><tr><th>material</th><th>cells</th><th>kinds</th></tr>
 <tr><td>fcc metals (Cu, Al, Ni)</td><td>rhombic dodecahedron</td><td>1</td></tr>
-<tr><td>hcp and mixed close-packed metals (Mg, Zn, Ti; La, Sm, Co)</td><td>rhombic and trapezo-rhombic dodecahedra</td><td>at most 3</td></tr>
+<tr><td>close-packed metals, hcp and mixed (ideal c/a)</td><td>rhombic and trapezo-rhombic dodecahedra</td><td>at most 3</td></tr>
 <tr><td>cubic perovskite (BaTiO<sub>3</sub>)</td><td>three sites (the Ti cell a cube)</td><td>4</td></tr>
-<tr><td>graphite (Bernal AB, rhombohedral ABC)</td><td>two flat sites (with octagons)</td><td>7</td></tr>
-<tr><td>ice I and SiC polytypes (2H to 33R)</td><td>four oxygen-type cells</td><td>8</td></tr>
-<tr><td>gas hydrates sI and sII</td><td>Frank–Kasper cages 5<sup>12</sup>, 5<sup>12</sup>6<sup>2</sup>; 5<sup>12</sup>, 5<sup>12</sup>6<sup>4</sup></td><td>8 each</td></tr>
-<tr><td>cubic Laves phase (MgCu<sub>2</sub>)</td><td>Z12, Z16</td><td>8</td></tr>
+<tr><td>graphite (Bernal AB: two sites; rhombohedral ABC: one)</td><td>flat cells with octagons</td><td>7</td></tr>
+<tr><td>ice I and SiC polytypes (2H to 33R)</td><td>up to four oxygen-type cells</td><td>at most 8 (3C: 3; 2H: 6)</td></tr>
+<tr><td>Voronoi cells of the A15 and C15 sites (the gas-hydrate sI and sII cage shapes)</td><td>5<sup>12</sup>, 5<sup>12</sup>6<sup>2</sup>; 5<sup>12</sup>, 5<sup>12</sup>6<sup>4</sup></td><td>8 each</td></tr>
+<tr><td>cubic Laves phase (MgCu<sub>2</sub>)</td><td>duals of the Frank–Kasper Z12, Z16</td><td>8</td></tr>
 <tr><td>MoS<sub>2</sub> (2H, 3R); hexagonal perovskites (2H, 6H)</td><td>two or more sites</td><td>11–13</td></tr>
-<tr><td>hexagonal Laves phase (MgZn<sub>2</sub>)</td><td>Z12 (two sites), Z16</td><td>28</td></tr></table>
-<p>For the Frank–Kasper cells, which have twelve pentagons and h hexagons (Z12, Z14, Z15, Z16), the count of pieces is simply 60 + 6h:
-60, 72, 78 and 84. Coordination sequences computed from the same structures reproduce the known OEIS entries for MgCu<sub>2</sub>
-(A009930, A009931), MgZn<sub>2</sub> (A009937 to A009939) and the ReO<sub>3</sub> net of cubic perovskite (A066394, A066714).</p>
-<p class="hook">One piece, cut a few ways, builds metals, ice, graphite and gas hydrates alike; the number of cuts measures how symmetric the crystal is.</p>
+<tr><td>hexagonal Laves phase (MgZn<sub>2</sub>)</td><td>three sites</td><td>28</td></tr></table>
+<p>The Voronoi cells dual to the Frank–Kasper coordination polyhedra Z12, Z14, Z15, Z16 [FK58, FK59] have twelve pentagons and h hexagons,
+so they cut into 60 + 6h pieces (the sum of their face sides): 60, 72, 78, 84. As a check on the structures, coordination sequences computed
+from them reproduce existing OEIS entries [GBS96]: MgCu<sub>2</sub> (A009930, A009931), MgZn<sub>2</sub> (A009937 to A009939) and the ReO<sub>3</sub>
+net of cubic perovskite (A066394, A066714).</p>
 
-<h2>6. The satellite papers</h2>
-<p><b>Ice stackings:</b> the four oxygen cells of every cubic/hexagonal ice stacking, exactly; the hexagonal cell is DICTO's
-three-heptahedra solid; a keep-and-swap rule and a key with which the cells assemble exactly the stackings. <b>Metal stackings:</b> the RD and
-the TRD, with the lattice tuned off the ideal ratio (as in magnesium and zinc) and one pole mark on the between-layer rhombi, assemble exactly
-the close-packed stackings; no linear tuning can replace the mark. <b>Frustruus:</b> where two orders meet at incommensurable scales,
-bounded (Cellular-Frustruus) or open (Network-Frustruus, the meteorite taenite | kamacite interface and its approximant patches).</p>
+<h2>6. Satellite papers (in preparation)</h2>
+<p>Ice stackings: the four oxygen cells of cubic/hexagonal ice and a matching rule on its bond graph. Metal stackings: marks on the rhombic
+and trapezo-rhombic dodecahedra that exclude tilted layers. Frustruus: the space where two orders meet at incommensurable scales.</p>
 
 <h2>7. Contributions</h2>
-<p>The shear rule and the eighteen-kind theorem; the census; the Bain line read as the rhombic dodecahedron reforming into truncated octahedra
-with odd hexagons; DICTO FCC placed as a golden-sheared fcc and the zone parallel with the Bain elongated dodecahedra. The directions are
-DICTO's; computations and proofs with Claude (Anthropic). Credited: Fedorov (the five types), Frank and Kasper (the coordination polyhedra), the gas-hydrate and Frank–Kasper cage correspondence (classical), Selling (reduction), Bain (the path),
-Grünbaum (2010, the regular-hexagon elongated dodecahedron), Goldberg (7-XVI). Built on #126, #127, #102.</p>
+<p>The Voronoi-cut bound of Theorem 2 with its proof; the generic census; the Bain-line cells and their heptahedra; DICTO FCC and the skewed
+elongated dodecahedra placed by the belt criterion; the real-materials counts. The directions are DICTO's; computations and proofs with
+Claude (Anthropic). Built on #126 and #127.</p>
+
+<h2>References</h2>
+<p style="font-size:8.6pt">[Ba24] E. C. Bain, The nature of martensite, Trans. AIME 70 (1924) 25–47.
+[CS92] J. H. Conway, N. J. A. Sloane, Low-dimensional lattices VI: Voronoi reduction of three-dimensional lattices, Proc. R. Soc. Lond. A 436 (1992) 55–68.
+[CT06] J. H. Conway, S. Torquato, Packing, tiling, and covering with tetrahedra, PNAS 103 (2006) 10612–10617.
+[De33] B. N. Delone, Neue Darstellung der geometrischen Kristallographie, Z. Kristallogr. 84 (1933) 109–149.
+[Fe85] E. S. Fedorov, Elements of the Study of Figures (1885).
+[FK58] F. C. Frank, J. S. Kasper, Complex alloy structures regarded as sphere packings I, Acta Cryst. 11 (1958) 184–190; [FK59] II, Acta Cryst. 12 (1959) 483–499.
+[GBS96] R. W. Grosse-Kunstleve, G. O. Brunner, N. J. A. Sloane, Algebraic description of coordination sequences and exact topological densities for zeolites, Acta Cryst. A 52 (1996) 879–889.
+[Go78] M. Goldberg, On the space-filling heptahedra, Geom. Dedicata 7 (1978) 175–184.
+[Gr10] B. Grünbaum, The Bilinski dodecahedron and assorted parallelohedra, zonohedra, monohedra, isozonohedra, and otherhedra, Math. Intelligencer 32 (2010) 5–15.
+[McM80] P. McMullen, Convex bodies which tile space by translation, Mathematika 27 (1980) 113–121.
+[Se74] E. Selling, Über die binären und ternären quadratischen Formen, J. Reine Angew. Math. 77 (1874) 143–229.
+[Ve54] B. A. Venkov, On a class of Euclidean polyhedra, Vestnik Leningrad Univ. 9 (1954) 11–31.
+[Vo08] G. Voronoi, Nouvelles applications des paramètres continus à la théorie des formes quadratiques, J. Reine Angew. Math. 134 (1908) 198–287.
+[WP94] D. Weaire, R. Phelan, A counter-example to Kelvin's conjecture on minimal surfaces, Phil. Mag. Lett. 69 (1994) 107–110.
+DICTO's papers are cited by number (#8, #44, #77, #92, #122, #126, #127).</p>
 </body></html>

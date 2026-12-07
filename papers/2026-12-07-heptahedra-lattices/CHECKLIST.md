@@ -1,0 +1,1 @@
+- [ ] FABLE REVIEW 8 Dec 2026 (not ready): see open-work 8 Dec for the numbered fixes; awaiting DICTO's go.
