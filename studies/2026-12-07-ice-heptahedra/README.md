@@ -36,3 +36,19 @@ general class is Goldberg's 7-XVI (1978); building the cell from three of them i
 ## Shells (job iceshells, FINAL ok; dodecahedron control clean)
 - Cubic-ice cell: shells 180, 360, 600 new (= 60 x 3, 6, 10); 1200 total; 0 overlapping pairs.
 - Hexagonal: shells 144, 288, 480 new (= 48 x 3, 6, 10); 960 total.
+
+## Every oxygen cell of stacking-disordered ice (step 1; scripts/ice_mixed.py, log data/ice_mixed.log, FINAL ok)
+A 60-layer random cubic/hexagonal stacking (controls: pure ABC gives the triakis truncated tetrahedron, pure AB the 11-faced cell;
+bonds checked) shows **exactly 4 oxygen cells**, each fixed by two letters: the atom's own layer (h or c) and the next layer on its
+bonded side (46 contexts of width 5 seen, none ambiguous):
+- c, c: 16 corners, 16 faces (12 triangles + 4 hexagons) = the triakis truncated tetrahedron (cubic ice).
+- h, h: 15 corners, 11 faces (7 triangles, 3 hexagons, a nine-gon) = the hexagonal-ice cell = DICTO's three-heptahedra solid.
+- h then c: 16 corners, 13 faces (9 triangles, 3 hexagons, a nine-gon): mixed cell.
+- c then h: 15 corners, 14 faces (10 triangles, 4 hexagons): mixed cell.
+The two mixed cells always occur together (wherever an h layer meets a c layer). Prior art for the mixed cells: to check.
+
+## OEIS (steps 2-3)
+Classical counts exist: A011768 (Barlow packings of exact period n; McLarnan 1981; Estevez-Rams et al. 2005), A114438, and
+A011946-A011956 (by space group). A piece-defined count does not give a new sequence: the cells a periodic stacking uses are
+{mixed pair} ∪ {h,h cell if 'hh' occurs} ∪ {c,c cell if 'cc' occurs}, so any such count is plain binary-word combinatorics of the
+classical h/c sequences. Verdict: no new OEIS entry from this; the result is the 4-cell catalogue itself.

@@ -1,0 +1,53 @@
+cell 1: 16 corners, faces 13 (sizes (3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 9))
+cell 2: 15 corners, faces 14 (sizes (3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 6))
+cell 3: 15 corners, faces 11 (sizes (3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 9))
+cell 4: 16 corners, faces 16 (sizes (3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 6))
+distinct cells: 4; contexts (atom, h/c of layers i-2..i+2) seen: 46; contexts with more than one cell: 0
+  atom lower  context ccchc: cell 4
+  atom lower  context ccchh: cell 4
+  atom lower  context cchch: cell 1
+  atom lower  context cchhc: cell 1
+  atom lower  context chccc: cell 2
+  atom lower  context chchc: cell 2
+  atom lower  context chchh: cell 2
+  atom lower  context chhcc: cell 3
+  atom lower  context chhch: cell 3
+  atom lower  context chhhh: cell 3
+  atom lower  context hccch: cell 4
+  atom lower  context hcchh: cell 4
+  atom lower  context hchcc: cell 1
+  atom lower  context hchch: cell 1
+  atom lower  context hchhc: cell 1
+  atom lower  context hchhh: cell 1
+  atom lower  context hhccc: cell 2
+  atom lower  context hhcch: cell 2
+  atom lower  context hhchc: cell 2
+  atom lower  context hhchh: cell 2
+  atom lower  context hhhcc: cell 3
+  atom lower  context hhhhc: cell 3
+  atom lower  context hhhhh: cell 3
+  atom upper  context ccchc: cell 2
+  atom upper  context ccchh: cell 2
+  atom upper  context cchch: cell 1
+  atom upper  context cchhc: cell 3
+  atom upper  context chccc: cell 4
+  atom upper  context chchc: cell 2
+  atom upper  context chchh: cell 2
+  atom upper  context chhcc: cell 1
+  atom upper  context chhch: cell 1
+  atom upper  context chhhh: cell 3
+  atom upper  context hccch: cell 4
+  atom upper  context hcchh: cell 2
+  atom upper  context hchcc: cell 1
+  atom upper  context hchch: cell 1
+  atom upper  context hchhc: cell 3
+  atom upper  context hchhh: cell 3
+  atom upper  context hhccc: cell 4
+  atom upper  context hhcch: cell 4
+  atom upper  context hhchc: cell 2
+  atom upper  context hhchh: cell 2
+  atom upper  context hhhcc: cell 1
+  atom upper  context hhhhc: cell 3
+  atom upper  context hhhhh: cell 3
+control cubic (triakis truncated tetrahedron): True | control hexagonal (11 faces with a nine-gon): True | bonds: True True
+FINAL ok
