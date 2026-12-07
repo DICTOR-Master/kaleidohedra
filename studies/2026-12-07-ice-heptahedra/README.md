@@ -203,3 +203,4 @@ through the next and every lower atom bonded down, is a word x : ℤ → Bool wi
 `DictoIce.word_is_labelling`: conversely every word gives such a labelling. lake build OK (739 jobs); no sorry; axioms: propext only.
 Scope: the geometric inputs (bond graph, connectedness, cell faces, key fit) are hypotheses here, verified in the study scripts.
 To do for Palomar-readiness: a negative control (drop SWAP -> a non-word labelling exists) and the comparator setup.
+Negative control added: `DictoIce.keep_alone_not_enough` (KEEP alone admits non-word labellings: the swap key is needed); builds; propext only.

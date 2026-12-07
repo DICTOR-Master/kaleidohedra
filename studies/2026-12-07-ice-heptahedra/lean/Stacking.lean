@@ -58,4 +58,17 @@ theorem word_is_labelling (S : ℤ → P → P → Prop) (x : ℤ → Bool) :
   refine ⟨fun i p => rfl, fun i u l _ => ?_⟩
   simp [add_sub_cancel_right]
 
+/-- Negative control: with the KEEP rule alone (no SWAP key), labellings that are not words exist: two columns of one layer can
+carry different pairs. So the swap key is needed. -/
+theorem keep_alone_not_enough :
+    ∃ τU τL : ℤ → Bool → Bool × Bool, (∀ i p, (τL i p).1 = (τU i p).1) ∧
+      ¬ ∃ x : ℤ → Bool, ∀ i p, τU i p = (x i, x (i + 1)) := by
+  refine ⟨fun _ p => (p, p), fun _ p => (p, p), fun _ _ => rfl, ?_⟩
+  rintro ⟨x, hx⟩
+  have h1 := hx 0 true
+  have h2 := hx 0 false
+  simp only [Prod.mk.injEq] at h1 h2
+  rw [← h1.1] at h2
+  exact Bool.noConfusion h2.1
+
 end DictoIce
