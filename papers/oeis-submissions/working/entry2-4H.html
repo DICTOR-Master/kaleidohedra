@@ -1,0 +1,134 @@
+<title>4H OEIS Worksheet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap">
+<style>
+/* VOICE work: OEIS worksheet in the house pattern (as the Samson and pyrochlore sheets)
+   IDEA the OEIS submission form, in its order
+   PICTURE each field: what it is, two wordings to copy, his box
+   COLOUR white / near-black, one sober blue, green for copied, amber note for background facts
+   TYPE IBM Plex Sans + IBM Plex Mono
+   LAYOUT one column in form order; same on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12161b);--ink:light-dark(#1b2129,#e6eaef);--muted:light-dark(#5b6673,#9aa5b2);--line:light-dark(#d8dde4,#2c343e);--code:light-dark(#f1f4f8,#1c232b);--note:light-dark(#fbf6e8,#2a2618);--accent:light-dark(#1f56a8,#8db7e0);--ok:light-dark(#2e7d4f,#6cc08f);--req:light-dark(#a3461f,#e59a74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+main{max-width:800px;margin:0 auto;padding-block:28px 56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.1;letter-spacing:-.02em;margin:0}
+h2{font-size:20px;margin:12px 0 0}
+p{margin:0}
+.muted{color:var(--muted)}
+.checks{border-left:3px solid var(--ok);padding:4px 0 4px 12px}
+.decide{border-left:3px solid var(--req);padding:4px 0 4px 12px}
+.f{border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.lab{font-weight:600;font-size:17px}
+.tag{font-weight:400;color:var(--muted);font-size:14px}
+.opt{display:flex;gap:8px;align-items:flex-start}
+.n{font-weight:600;color:var(--muted);padding-top:8px;min-width:1.2em}
+pre{flex:1;margin:0;background:var(--code);border-radius:6px;padding:9px 11px;font:14px/1.5 "IBM Plex Mono",ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.bg{background:var(--note);border-radius:6px;padding:9px 11px}
+textarea{width:100%;min-height:3.4em;font:15px/1.5 "IBM Plex Mono",monospace;color:var(--ink);background:var(--bg);border:1px dashed var(--line);border-radius:6px;padding:8px}
+button{font:600 14px "IBM Plex Sans",sans-serif;color:var(--accent);background:none;border:1px solid var(--accent);border-radius:6px;padding:6px 12px;min-height:36px;cursor:pointer;white-space:nowrap}
+button.ok{color:var(--ok);border-color:var(--ok)}
+button:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ul{margin:0;padding-left:20px}
+a{color:var(--accent)}
+</style>
+<main>
+<h1>OEIS worksheet: 4H coordination sequence, hexagonal-layer atoms</h1>
+<p class="checks">Checked 1 Dec 2026: terms computed two independent ways (bond rule and exact bond lengths) agree to n = 200; the program prints the Data line exactly; the g.f. gives the same 58 terms; OEIS searched today: these terms are not in it; the #102 link opens and holds the walk statement (Theorem 1).</p>
+<p class="decide"><b>One decision for you, before you write.</b> None of your released papers prints this sequence (#74 and HexOct show only a 4H site average). A computed coordination sequence needs no paper, so my pick: send it with only the #102 link, which supports the walk comment if you write one. O'Keeffe 1991 (Chem. Mater.) may hold early terms of the 4H sites, but it is closed access and was not opened, so it stays out.</p>
+<p class="muted">Fields in the OEIS form order. Under each: what it is, ready lines to copy (choose one), and your box. Copy my entry at the end collects your boxes.</p>
+
+<div class="f"><span class="lab">Name <span class="tag">required</span></span>
+<div class="opt"><span class="n">1</span><pre>Coordination sequence of an atom of a hexagonal (h) bilayer of the 4H polytype of diamond (4H-SiC network, stacking ABAC).</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>Coordination sequence for the atoms of the hexagonal layers of the 4H (ABAC) stacking of the tetrahedral (diamond-type) network.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-name" data-label="Name" aria-label="Your Name"></textarea></div>
+
+<div class="f"><span class="lab">Data <span class="tag">required, n = 0..57, 260 characters</span></span>
+<div class="opt"><pre>1,4,12,24,42,66,96,130,170,214,264,318,378,444,516,592,674,760,852,948,1050,1158,1272,1390,1514,1642,1776,1914,2058,2208,2364,2524,2690,2860,3036,3216,3402,3594,3792,3994,4202,4414,4632,4854,5082,5316,5556,5800,6050,6304,6564,6828,7098,7374,7656,7942,8234,8530</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-data" data-label="Data" aria-label="Your Data"></textarea></div>
+
+<div class="f"><span class="lab">Offset <span class="tag">required</span></span>
+<div class="opt"><pre>0,2</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-offset" data-label="Offset" aria-label="Your Offset"></textarea></div>
+
+<div class="f"><span class="lab">Comments <span class="tag">optional, you write it (OEIS rule: no AI-written comments)</span></span>
+<p class="bg">Facts you could put in your own words. The network: close-packed bilayers stacked ABAC repeated (the same as ABCB; Jagodzinski symbol hc), each atom bonded to the atom straight above or below it in its bilayer and to three atoms of the next bilayer, as in 4H silicon carbide with all atoms alike. B and C are the hexagonal bilayers (both their neighbours sit at A); all their atoms have this sequence. The atoms of the cubic A bilayers have the lonsdaleite sequence A008264 instead (checked to n = 200). It first differs from lonsdaleite at n = 3 and from diamond (A008253) at n = 5. The closed walks (A002895) and closed non-backtracking walks (A400949) at these atoms are those of diamond, at every length: #102, Theorem 1.</p>
+<p class="muted">Style models: A301299 and A321019, each a one-sentence comment defining the net.</p>
+<textarea id="f-comments" data-label="Comments" aria-label="Your Comments"></textarea></div>
+
+<div class="f"><span class="lab">References <span class="tag">optional</span></span>
+<p class="muted">Leave empty.</p></div>
+
+<div class="f"><span class="lab">Links <span class="tag">optional</span></span>
+<div class="opt"><pre>DICTO, &lt;a href="https://doi.org/10.5281/zenodo.24037664"&gt;Every Site Hears the Same&lt;/a&gt;, Zenodo (2026).</pre><button type="button" class="cp">Copy</button></div>
+<p class="muted">Only if your comment mentions the walk counts: #102 holds that statement (Theorem 1), not the shells.</p>
+<textarea id="f-links" data-label="Links" aria-label="Your Links"></textarea></div>
+
+<div class="f"><span class="lab">Formula <span class="tag">optional; all empirical: fitted to the terms and checked to n = 200, not proved</span></span>
+<div class="opt"><span class="n">1</span><pre>Empirical g.f.: (1 + 2*x + 5*x^2 + 4*x^3 + 6*x^4 + 6*x^5 + 6*x^6 + 4*x^7 + 5*x^8 + 2*x^9 + x^10)/((1-x)^2*(1-x^8)).</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>Empirical: a(n) = 2*a(n-1) - a(n-2) + a(n-8) - 2*a(n-9) + a(n-10) for n &gt;= 11.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">3</span><pre>Empirical: a(8*m+k) = 168*m^2 + 42*k*m + [2, 4, 12, 24, 42, 66, 96, 130] for 0 &lt;= k &lt; 8 and n &gt;= 1.</pre><button type="button" class="cp">Copy</button></div>
+<p class="muted">Line 3 has the shape of A008264's own formula a(4*m+k) = 42*m^2 + 21*k*m + [...]. Any or all of the three lines.</p>
+<textarea id="f-formula" data-label="Formula" aria-label="Your Formula"></textarea></div>
+
+<div class="f"><span class="lab">Example <span class="tag">optional</span></span>
+<div class="opt"><span class="n">1</span><pre>a(3) = 24: in diamond also 24, in lonsdaleite and at the A-bilayer atoms of the same 4H crystal 25.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>a(5) = 66, between diamond (64) and lonsdaleite (67).</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-example" data-label="Example" aria-label="Your Example"></textarea></div>
+
+<div class="f"><span class="lab">Program <span class="tag">optional; both print exactly the Data line</span></span>
+<div class="opt"><span class="n">1</span><pre>(Python)
+def coordseq(stack, k0, u0, N):
+    # tetrahedral (SiC-type) net on the periodic stacking `stack` of close-packed bilayers.
+    # Atom (k,x,y,u): bilayer k, in-plane point (x*a1+y*a2)/3, u = 0 lower / 1 upper atom.
+    p = len(stack); L = ['ABC'.index(c) for c in stack]
+    D = [(1,1), (-2,1), (1,-2)]          # the 3 shortest vectors from a point of A to B
+    eps = lambda k: 1 if (L[(k+1)%p]-L[k%p]) % 3 == 1 else -1
+    def nbrs(v):
+        k, x, y, u = v
+        if u: e = eps(k);  return [(k,x,y,0)] + [(k+1,x+e*a,y+e*b,0) for a,b in D]
+        e = eps(k-1);      return [(k,x,y,1)] + [(k-1,x-e*a,y-e*b,1) for a,b in D]
+    v0 = (k0, L[k0], L[k0], u0); seen = {v0}; front = {v0}; out = [1]
+    for _ in range(N):
+        front = {w for v in front for w in nbrs(v) if w not in seen}
+        seen |= front; out.append(len(front))
+    return out
+print(coordseq('ABAC', 1, 0, 57))</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>(PARI) Vec((1+2*x+5*x^2+4*x^3+6*x^4+6*x^5+6*x^6+4*x^7+5*x^8+2*x^9+x^10)/((1-x)^2*(1-x^8))+O(x^58))</pre><button type="button" class="cp">Copy</button></div>
+<p class="muted">The Python builds the network itself, so it is not empirical; the same function gives diamond with 'ABC' and lonsdaleite with 'AB'. The PARI line expands the empirical g.f.</p>
+<textarea id="f-program" data-label="Program" aria-label="Your Program"></textarea></div>
+
+<div class="f"><span class="lab">Crossrefs <span class="tag">optional</span></span>
+<div class="opt"><span class="n">1</span><pre>Cf. A008253 (diamond, 3C), A008264 (lonsdaleite, 2H; also the cubic-layer atoms of 4H), A002895, A400949.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>Cf. A002895, A008253, A008264, A400949.</pre><button type="button" class="cp">Copy</button></div>
+<p class="muted">The pyrochlore entries (A400064, A400069) are walk counts on another network: not related.</p>
+<textarea id="f-xref" data-label="Crossrefs" aria-label="Your Crossrefs"></textarea></div>
+
+<div class="f"><span class="lab">Keywords <span class="tag">required</span></span>
+<div class="opt"><span class="n">1</span><pre>nonn,easy</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>nonn</pre><button type="button" class="cp">Copy</button></div>
+<p class="muted">nonn: all terms positive. easy: a short program gives many terms, as on A008264, A301299, A321019. Not "walk": this counts shells, not walks.</p>
+<textarea id="f-keyword" data-label="Keywords" aria-label="Your Keywords"></textarea></div>
+
+<div class="f"><span class="lab">Your whole entry</span>
+<p class="muted">Collects every box you filled, labelled, in form order. Paste it back to me and I check it field by field, facts only.</p>
+<p><button type="button" id="all">Copy my entry</button></p></div>
+
+<h2>Model entries</h2>
+<ul>
+<li><a href="https://oeis.org/A008264">A008264</a> (lonsdaleite): the sister sequence. Look at the residue-class formula and the g.f.</li>
+<li><a href="https://oeis.org/A301299">A301299</a> (one site type of a net with two): how the Name picks out one site, and how an empirical g.f. is worded.</li>
+<li><a href="https://oeis.org/A321019">A321019</a> (a 3-D net): a one-line PARI program, then g.f., recurrence and closed form as separate Formula lines.</li>
+</ul>
+<p class="muted">After approval: upload the b-file for n = 0..200 (ready, and checked both ways).</p>
+</main>
+<script>
+{
+const done=(b,t)=>{const o=b.id==='all'?'Copy my entry':'Copy';b.textContent=t;b.classList.add('ok');setTimeout(()=>{b.textContent=o;b.classList.remove('ok')},1500)};
+const copy=(text,b,el)=>{const sel=()=>{if(el){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)}done(b,'Selected')};try{navigator.clipboard.writeText(text).then(()=>done(b,'Copied'),sel)}catch(e){sel()}};
+document.querySelectorAll('button.cp').forEach(b=>b.addEventListener('click',()=>{const p=b.previousElementSibling;copy(p.innerText,b,p)}));
+document.querySelectorAll('textarea').forEach(t=>{try{const v=localStorage.getItem('e2-'+t.id);if(v)t.value=v}catch(e){}t.addEventListener('input',()=>{try{localStorage.setItem('e2-'+t.id,t.value)}catch(e){}})});
+document.getElementById('all').addEventListener('click',function(){const s=[];document.querySelectorAll('textarea').forEach(t=>{if(t.value.trim())s.push(t.dataset.label+':\n'+t.value.trim())});copy(s.join('\n\n')||'(nothing written yet)',this,null)});
+}
+</script>

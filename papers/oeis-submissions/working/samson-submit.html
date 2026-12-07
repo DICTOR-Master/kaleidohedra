@@ -1,0 +1,94 @@
+<title>Samson OEIS Entry</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap">
+<style>
+/* VOICE work: a copy sheet, his final text field by field
+   IDEA the OEIS submission form itself, in its order
+   PICTURE the fields, each with a Copy button
+   COLOUR white / near-black ink, one sober blue, green for copied
+   TYPE IBM Plex Sans + IBM Plex Mono
+   LAYOUT one column, form order; same on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12161b);--ink:light-dark(#1b2129,#e6eaef);--muted:light-dark(#5b6673,#9aa5b2);--line:light-dark(#d8dde4,#2c343e);--code:light-dark(#f1f4f8,#1c232b);--accent:light-dark(#1f56a8,#8db7e0);--ok:light-dark(#2e7d4f,#6cc08f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+main{max-width:780px;margin:0 auto;padding-block:28px 56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:14px}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.1;letter-spacing:-.02em;margin:0}
+.lead{color:var(--muted);margin:0}
+.checks{border-left:3px solid var(--ok);padding:4px 0 4px 12px;margin:0}
+.f{border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:6px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.lab{font-weight:600}
+.req{font-weight:400;color:var(--muted);font-size:14px}
+pre{margin:0;background:var(--code);border-radius:6px;padding:9px 11px;font:14px/1.5 "IBM Plex Mono",ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+button{font:600 14px "IBM Plex Sans",sans-serif;color:var(--accent);background:none;border:1px solid var(--accent);border-radius:6px;padding:6px 14px;min-height:36px;cursor:pointer}
+button.ok{color:var(--ok);border-color:var(--ok)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.note{color:var(--muted);font-size:14px;margin:0}
+</style>
+<main>
+<h1>Samson's constant: OEIS entry</h1>
+<p class="lead">Your final text (verified 27 Nov), in the order of the OEIS form. Press Copy on each field and paste it in.</p>
+<p class="checks">Rechecked 1 Dec: all 105 digits match a fresh 130-place computation; all three links open.</p>
+
+<div class="f"><div class="top"><span class="lab">Name <span class="req">required</span></span><button type="button">Copy</button></div>
+<pre>Decimal expansion of 2/(3*(2^(1/3) - 1)).</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Data <span class="req">required</span></span><button type="button">Copy</button></div>
+<pre>2,5,6,4,8,8,1,4,0,1,2,4,2,0,4,8,4,2,6,3,4,5,9,4,4,1,6,4,3,6,7,0,2,4,4,0,7,3,0,7,8,2,9,8,6,1,7,3,4,2,4,0,6,5,9,9,2,6,8,4,0,5,8,2,6,5,3,6,7,7,4,5,4,7,5,8,7,8,5,7,7,1,3,3,5,2,9,3,8,5,0,4,6,5,6,5,0,7,0,0,7,8,4,8,3</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Offset <span class="req">required</span></span><button type="button">Copy</button></div>
+<pre>1,1</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Comments</span><button type="button">Copy</button></div>
+<pre>A unit cube with four alternate corners cut off at depth 2^(-1/3) (A270714) along the edges (Samson #51, The Delian Bond). In accordance with the Star Cores core rule its initial core is a truncated tetrahedron, and each and every later core is the same shape mirrored and scaled down. The long side of each hexagon (of that truncated tetrahedron) divided by the side of each triangle is this constant. A cut at depth a gives the ratio 2a/(3(1 - a)); a = 2^(-1/3) gives 2/(3(2^(1/3) - 1)).</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Links, line 1</span><button type="button">Copy</button></div>
+<pre>DICTO, &lt;a href="https://doi.org/10.5281/zenodo.23606828"&gt;The Delian Bond: Samson, Delilah and the Octet Between Kepler's Rhombic Dodecahedron and the Cube&lt;/a&gt;, Zenodo (2026).</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Links, line 2</span><button type="button">Copy</button></div>
+<pre>DICTO, &lt;a href="https://github.com/DICTOR-Master/kaleidohedra/blob/faac610fe43c79e5057e6517d054dce9a47439c5/studies/2026-11-27-protocol-vacuus-solids/README.md"&gt;Samson's fixed shape: exact derivation&lt;/a&gt;, study notes, GitHub (2026).</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Links, line 3</span><button type="button">Copy</button></div>
+<pre>DICTO, &lt;a href="https://doi.org/10.5281/zenodo.23782577"&gt;The Truncated Icosahedron Star (TI Star)&lt;/a&gt;, Zenodo (2026).</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Formula, line 1</span><button type="button">Copy</button></div>
+<pre>Equals 2/(3*(2^(1/3) - 1)) = (2/3)*(1 + 2^(1/3) + 2^(2/3)).</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Formula, line 2</span><button type="button">Copy</button></div>
+<pre>Real root of 27*x^3 - 54*x^2 - 36*x - 8 = 0.</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Example</span><button type="button">Copy</button></div>
+<pre>2.564881401242048426345944164367024407307829861734241...</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Program</span><button type="button">Copy</button></div>
+<pre>(Python)
+from mpmath import mp, cbrt, floor
+mp.dps = 120
+x = 2/(3*(cbrt(2) - 1))
+d = []
+for n in range(105):
+    k = int(floor(x)); d.append(k); x = (x - k)*10
+print(d)</pre>
+<p class="note">Run and checked against the Data line.</p></div>
+
+<div class="f"><div class="top"><span class="lab">Crossrefs</span><button type="button">Copy</button></div>
+<pre>Cf. A002580, A005480, A270714.</pre></div>
+
+<div class="f"><div class="top"><span class="lab">Keywords <span class="req">required</span></span><button type="button">Copy</button></div>
+<pre>nonn,cons,easy</pre></div>
+
+<p class="note">References: leave empty (the sources are under Links).</p>
+</main>
+<script>
+{
+document.querySelectorAll('.f button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var p=b.closest('.f').querySelector('pre');
+    var done=function(t){b.textContent=t;b.classList.add('ok');setTimeout(function(){b.textContent='Copy';b.classList.remove('ok')},1500)};
+    var sel=function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);done('Selected')};
+    try{navigator.clipboard.writeText(p.innerText).then(function(){done('Copied')},sel)}catch(e){sel()}
+  });
+});
+}
+</script>

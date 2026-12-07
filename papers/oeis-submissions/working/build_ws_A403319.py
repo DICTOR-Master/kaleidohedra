@@ -11,7 +11,7 @@ F=[('name', 'Name', True, 'A one-line title (simple name; the precise descriptio
 ('formula', 'Formula', False, 'Checked to n = 200.', ['Empirical g.f.: (1 + 2*x + 5*x^2 + 4*x^3 + 7*x^4 + 3*x^5 + 7*x^6 + 6*x^7 + 4*x^8 + 6*x^9 + 4*x^10 + 6*x^11 + 7*x^12 + 3*x^13 + 7*x^14 + 4*x^15 + 5*x^16 + 2*x^17 + x^18)/((1-x)^2*(1-x^16)).'], ''),
 ('example', 'Example', False, 'Optional.', ['a(5) = 65, while the middle cubic atoms (A403320) have a(5) = 66.'], ''),
 ('program', 'Program', False, 'The program of A403005, unchanged, with this last line.', ["(Python) # coordseq() as in A403005\nprint(coordseq('ABACBABC', 0, 0, 50))"], ''),
-('xref', 'Crossrefs', False, 'Optional.', ['Cf. A002895, A008253, A008264, A400949, A403005, A403066, A403291, A403317, A403318, A403320.'], ''),
+('xref', 'Crossrefs', False, 'Optional.', ['Cf. A002895, A008253, A008264, A400949, A403005, A403066, A403291, A401417, A403317, A403318, A403320.'], ''),
 ('keyword', 'Keywords', True, 'Required.', ['nonn,easy'], '')]
 
 o=[]
