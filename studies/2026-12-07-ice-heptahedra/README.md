@@ -219,3 +219,7 @@ SiC polytypes (sic_polytypes.py; cells used -> shapes / keyed kinds): 2H hh 6/9;
 15R (Zhdanov (32)3, letters hchcc x3) cc,ch,hc 8/15. The 21R row is WITHDRAWN: the word used contains 'hh', but real 21R is Zhdanov (34)3
 (hccc hcc repeated, no hh); redo with the right word. Reading: every polytype with both letters but no 'hh' needs 8 shapes and 14-15 keyed
 kinds; only stackings with an hh pair (2H, or faults) need the hexagonal cell.
+SiC polytypes from Zhdanov symbols (scripts/sic_polytypes2.py, FINAL ok; controls 4H, 6H reproduce): 4H (22) ch,hc: 8 shapes / 14 keyed;
+6H (33), 8H (44), 10H (55), 15R (32)3, 21R (34)3 [corrected], 27R (2223)3, 33R (3332)3: cc,ch,hc: 8 / 15; 9R (21)3 (a metal stacking,
+Sm-type) ch,hc,hh: 8 / 15. Observation: a Zhdanov symbol with every number >= 2 has no 'hh' pair, so the hexagonal-pair cell (DICTO's
+three-heptahedra solid) never occurs in the common SiC polytypes; it needs a 1 in the symbol (2H = (11), 9R = (21)3).
