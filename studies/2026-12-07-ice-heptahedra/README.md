@@ -97,3 +97,12 @@ Heptahedra of the 4 Delaunay cells (scripts/ice_delaunay_hepta.py, FINAL ok): te
 alone: 3; hexagonal: 11). Cutting into heptahedra multiplies kinds on this side. Best heptahedron count so far stays 7 (Voronoi cells,
 foot point). The settled small numbers are at the CELL level: 4 Voronoi cells, 4 Delaunay cells. Verdict: for ice, the friendly
 pieces are the cells, not their heptahedra; the next question is keying the 4 cells so they assemble only legal stackings.
+
+## Do the 4 oxygen cells key themselves? (DICTO: "but we already have the 4 oxygen cells"; scripts/ice_selfkey.py, FINAL ok)
+Face level, 40-layer random stacking: 5 face shapes (three kinds of triangle, one hexagon, one nine-gon); 18 face contacts occur;
+face shape alone would allow 25; **7 shape-allowed contacts never occur** (e.g. cubic-cubic | hexagonal-hexagonal on a hexagon;
+mixed | mixed on a nine-gon or a triangle). The hexagon (the face across each bond) is the SAME on all four cells, so it cannot tell
+stackings apart; the nine-gon occurs only on the two cells with a hexagonal layer. So the cells are only partly self-keying: the shapes
+alone do not force legal stackings. Caveats: "never occurs" is from one 40-layer sample, and face matching ignores how a face is
+turned (orientation could forbid some of the 7). Next: test orientation (corner matching across each contact); if still loose, a key
+on the hexagon faces only (the one face shared by all four cells) is the minimal addition.
