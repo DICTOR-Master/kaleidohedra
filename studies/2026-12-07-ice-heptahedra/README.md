@@ -192,3 +192,7 @@ second-shell cuboctahedron / anticuboctahedron; VoroTop as the general method of
 Unkeyed: **7 kinds** of DICTO heptahedron (cells: 60, 48, 54, 54 pieces). Keyed (swap-key marks carried by the pieces on slanted
 hexagons): **15 kinds** (cells: 6, 9, 9, 7 keyed kinds). So: 7 shapes build every ice stacking; with the key, 15 marked kinds build
 exactly the real stackings and nothing else. To do: exact kinds by corner matching.
+
+## Exact kinds (scripts/exact_kinds.py, FINAL ok; sympy; corner matching with the kept corner = the atom fixed, mirror images together)
+**7 heptahedron shapes and 15 keyed kinds build every ice stacking, exactly** (cells: cc 3/6, ch 4/7, hc 6/9, hh 6/9). All squared
+edge lengths rational (a = 1).
