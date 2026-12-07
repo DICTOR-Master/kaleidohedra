@@ -18,3 +18,7 @@ the RD's 4-valent corners at the fcc end); slider render of plain cell + both fa
 Render (scripts/bain_render.py, figures/bain_path.png): rows plain / Hybrid-Vacuus (hexagon faces excavated) / hybrid star (spikes on
 four-sided faces); columns c/a = 1, 1.15, 1.30, √2. Faces classed by the neighbour they face, so at the fcc end the pits sit in the 8
 rhombi the hexagons fold into and the spikes on the other 4 (first render classed by side count and lost them at the fcc end; fixed).
+
+DICTO (7 Dec): 'Bain was one of the earliest sources of our unfound solids': the Bain elongated dodecahedra (studies/2026-10-31-novelty-searches:
+regular-hexagon form known, Grünbaum 2010; the other and the φ²+2, φ³+½ members not found). They lie on the same bct line BEYOND fcc
+(c/a > √2), where the cell is an elongated dodecahedron. Next: extend bain_cells.py past √2 and place DICTO's Bain EDs on the line.
