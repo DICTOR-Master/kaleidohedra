@@ -106,3 +106,11 @@ stackings apart; the nine-gon occurs only on the two cells with a hexagonal laye
 alone do not force legal stackings. Caveats: "never occurs" is from one 40-layer sample, and face matching ignores how a face is
 turned (orientation could forbid some of the 7). Next: test orientation (corner matching across each contact); if still loose, a key
 on the hexagon faces only (the one face shared by all four cells) is the minimal addition.
+
+## Chair/boat puckering as a key (DICTO: "could we change the hexagon shape?"; scripts/ice_pucker.py, step 1, label level)
+Measured conformation of every bond with a hexagon face (196 in a 40-layer random stacking): ALL staggered (chair). The eclipsed
+(boat) bonds are exactly the vertical bonds whose face is the NINE-GON. So the nine-gon already is the boat key, and every hexagon is
+a chair bond: a chair/boat label on hexagons separates nothing (still 7 shape-allowed illegal contacts, all on chair hexagons:
+cc|hc, cc|hh, ch|hh, hc|hc, hc|hh, ...). (The script's final print crashed on a non-hexagon line after printing these; no data lost.)
+What remains to distinguish illegal contacts on a chair hexagon is HOW the chair is turned relative to the rest of each cell (its
+phase against the stacking axis): step 2, corner level. Alternative key: tilt or offset the chair by the layer letters it joins.
