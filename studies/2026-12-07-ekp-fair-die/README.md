@@ -54,3 +54,10 @@ D0 in every orbit, and k >= 2 puts the planes outside the hull (radius at most 3
 **Result (float, scoped):** with the cycle's planes under Th at phi-step distances, gap (d) cannot be closed by one convex solid.
 The fit needs the off-ladder factor 3 (as the octahedron shows). To release: exact containment in Q(sqrt5) and a check of the
 k <= -1 / k >= 2 argument per orbit; scope excludes chiral T solids, other plane directions, and non-convex stars.
+
+## Gap (d) by a Vacuus-Solid (DICTO: "maybe a Vacuus could fit")
+scripts/gap_d_vacuus.py (definition #123 §3: tips c_f = lam n_f/d_f, pits to the tips, t* = deepest pits missing D0): 0 fits.
+Diagnostic (gap_d_diag.py, FINAL ok): of 1023 phi-step hulls, 575 hold D0, 414 lie inside the Sunstar's hull, and **none touches the
+hull**. So the obstruction is the OUTER side: no phi-step plane of the cycle meets the Sunstar's hull from inside. Pits (inner
+freedom) cannot help; the inner side was never the problem. A shape that reaches outward (spikes: a Vacuus-Polaris or a stellation,
+#123 §7) from a phi-step core is the natural next test.
