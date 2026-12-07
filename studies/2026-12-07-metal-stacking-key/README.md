@@ -12,3 +12,15 @@ stay whole; (3) between layers the faces are unmarked rhombi, free, so any layer
 rhombi fix the next layer's position (RD: turned = cubic; TRD: mirrored = hexagonal). Expected theorem, the metal version of the ice
 result: the equator-marked RD and the TRD assemble exactly the close-packed stackings. Next: the 12-matching/edge-closure check with the
 marks, as for ice; the Lean core is the same kind of statement (layers uniform, letters free).
+
+## Full check of the key (scripts/key_check.py, FINAL ok)
+1. Equator mark alone (RD's six in-plane rhombi): of 576 placements on unmarked between-layer rhombi, **288 tilt the layer**: not enough.
+2. Add a second mark: on every between-layer rhombus, a dot at the corner nearest the cell's pole axis; rule (b) "a dot meets the
+   opposite, undotted acute corner": **0 tilted placements left**, and untilted placements kept for every cell pair (RD|RD, RD|TRD,
+   TRD|RD, TRD|TRD: 72 each). Rule (a) "dot meets dot" removes every placement: wrong rule.
+So the minimal metal key is: RD equator marked (in-plane faces meet only marked faces; TRD in-plane faces are trapezoids anyway) and a
+pole dot on every between-layer rhombus, dot to undotted corner. With it, layers stay flat and whole, any layer may follow any other,
+and each cell's upper/lower faces place the next layer (turned = c, mirrored = h). Remaining for the theorem: the layer-coherence and
+words argument as for ice (Lean: layers uniform, letters free), and edge closure with the marks.
+Transitional lattices: the marks are points and faces, so a linear map carries the keyed tiling to a keyed sheared tiling: the key works
+throughout the transitional territory (Bain line, golden shear) for the sheared close-packed stackings.
