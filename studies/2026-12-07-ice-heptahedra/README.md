@@ -22,3 +22,13 @@ difference 1e-7; scale 0.408248 = 1/√6 three-piece : ice cell). So, to float p
 of the hexagonal net). To do before claims: exact congruence (corner matching, as in the congruence rule), and prior art for the
 lonsdaleite Voronoi cell (likely described in crystallography: then the credit is: the cell is known; DICTO's construction of it
 from three bipyramid heptahedra, and its link to #126, are his).
+
+## EXACT (scripts/exact_same.py, sympy, FINAL ok)
+The three-heptahedra solid (canonical: triangular bipyramid of edge 1, the three #126 pieces round one apex) and the oxygen Voronoi
+cell of ideal lonsdaleite (a = 1, c = √(8/3), u = 3/8; every corner checked exactly inside all bisector planes) have 15 corners
+each, and one similarity of scale exactly 2/3 maps all 15 corners of the cell onto the solid's, exactly. (The script's "faces 26"
+line counts neighbours touching the cell at a corner as well as true faces; the face count is 11, from ice_cells.py.)
+The map has determinant sign −1, but the solid has mirror planes (three-fold symmetric with mirrors), so no mirror claim is made.
+**Result: DICTO's three-heptahedra solid IS the oxygen cell of ideal hexagonal ice (lonsdaleite), exactly.**
+Credit (to settle with prior art): the cell is probably known in crystallography; the pieces are DICTO heptahedra (#126 cut), whose
+general class is Goldberg's 7-XVI (1978); building the cell from three of them is DICTO's (study 2026-12-03).
