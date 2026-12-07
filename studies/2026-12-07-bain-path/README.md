@@ -10,3 +10,7 @@ scripts/bain_cells.py (FINAL ok; controls: TO with regular hexagons at c/a = 1, 
 So DICTO's "RD reforming into truncated octahedra with odd hexagons" is exactly the Bain path. Classical (credit): the bct Voronoi cell is
 of truncated-octahedron type for c/a < √2 (Fedorov's parallelohedra). Next: the Hemi-RD reading (which half-RD units reform), heptahedra
 along the path, a slider render; the graded fcc | bct | bcc interface as a bridge across the meteorite Network-Frustruus.
+
+DICTO (7 Dec): 'maybe a place for Hybrid-Vacuus stars too'. Planned: along the path, Hybrid-Vacuus with the 8 odd hexagons excavated
+(at the fcc end: pits in the 8 RD rhombi the hexagons fold into) and hybrid stars (spikes on one face kind; axial-square spikes merge into
+the RD's 4-valent corners at the fcc end); slider render of plain cell + both families (compute host).
