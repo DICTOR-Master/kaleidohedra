@@ -24,3 +24,15 @@ and each cell's upper/lower faces place the next layer (turned = c, mirrored = h
 words argument as for ice (Lean: layers uniform, letters free), and edge closure with the marks.
 Transitional lattices: the marks are points and faces, so a linear map carries the keyed tiling to a keyed sheared tiling: the key works
 throughout the transitional territory (Bain line, golden shear) for the sheared close-packed stackings.
+
+## Tune the lattice instead? (DICTO: "can we not just tune the stacking to the lattice"; scripts/tune.py, FINAL ok; no marks at all)
+| stretch along the stacking axis | tilted placements | untilted kept (RD|RD, RD|TRD, TRD|RD, TRD|TRD) |
+|---|---|---|
+| s = 1 (ideal) | 936 | 144, 72, 72, 144 |
+| s = 0.95, 1.05, 1.10 | 288 | 144, 72, 72, 144 |
+Any stretch makes in-plane and between-layer faces different shapes: **tuning replaces the equator mark** (936 -> 288, the same 288
+left as with the equator mark alone). The remaining 288 come from the half-turn of each between-layer face, and **no linear tuning can
+remove them**: every linear image of a rhombus is a parallelogram, which keeps its half-turn. So exactly one mark is needed in every
+tuned lattice: the pole dot (dot to undotted corner). Reading: the lattice can be tuned to the stacking for the layer direction, and
+real hexagonal metals are already off the ideal ratio (Mg c/a 1.624, Zn 1.856, ideal 1.633); the up/down sense of each between-layer
+face must be carried by a mark (or a non-linear deformation of the faces).
