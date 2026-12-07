@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>A Key for the Close-Packed Stackings</title>
+<link rel="stylesheet" href="../paper.css">
+<style>table { font-size: 8.4pt; max-width: 100%; border-collapse: collapse; margin: 2mm 0 } td,th{padding:1px 5px; vertical-align: top; border-bottom: 0.3pt solid #ccc} th{text-align:left}
+p.hook{font-style:italic;color:#4a3f2a;border-left:2px solid #c9a24a;padding-left:3mm} .thm{border-left:3px solid #b8962e;padding-left:3mm;margin:3mm 0}
+code{font-size:8.4pt} pre.lean{font-size:7.6pt;white-space:pre-wrap;background:#f2efe8;padding:5px 7px;border-radius:3px;overflow-wrap:anywhere}
+figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#333}
+.status{border:2px solid #a00;border-radius:2mm;padding:2mm 3mm;margin:3mm 0;font-size:9pt;color:#300;background:#fff6f6}</style>
+</head><body>
+<img class="watermark" src="../dicto-logo.png" alt="">
+<img class="logo" src="../dicto-logo.png" alt="DICTO">
+<h1>Four Cells Build Every Ice Stacking<br><span style="font-size:0.72em;font-weight:normal">DICTO Heptahedra, a Keep-and-Swap Rule, and a Key That Admits Only Real Ice</span></h1>
+<h1>A Key for the Close-Packed Stackings<br><span style="font-size:0.72em;font-weight:normal">Tune the Lattice, Add One Mark: the RD and the TRD Assemble Exactly the Metal Stackings</span></h1>
+<div class="meta"><b>DICTO</b> · tentative draft, 7 December 2026 · with Claude (Anthropic).</div>
+<div class="status"><b>Status (draft notes, deleted at publication).</b> Tentative draft; child of "DICTO Heptahedra Build Every Crystal Lattice".
+Study 2026-12-07-metal-stacking-key (floats); Lean core DictoMetal (no axioms). To do: edge closure with the mark; exact placements; Fable review.</div>
+<p><b>Known, new, and the question.</b> In a close-packed stacking (fcc, hcp and every mixture, written as a word in c and h: #40 and its
+series) each atom's cell is the rhombic dodecahedron (RD) in a c layer and the trapezo-rhombic dodecahedron (TRD) in an h layer. Free
+RDs and TRDs also fit together in ways that tilt the layers. We find the least marking that forbids every such assembly: <b>tune the lattice
+off the ideal ratio and add one mark</b>; with it the two cells assemble exactly the close-packed stackings. The question answered: what
+must be added to the two cells so that only real stackings can be built?</p>
+<h2>1. Faces and contacts</h2>
+<p>Only two face shapes occur: the rhombus (every RD face; the TRD's six faces between layers) and the trapezoid (the TRD's six in-plane
+faces). In real stackings four contacts occur, and face shape alone allows no other kind of contact; the trouble is orientation: an RD's
+twelve rhombi are alike, so a cell can meet a neighbour's between-layer rhombus with its own layers tilted. Of all placements of one cell
+on another, 936 tilt the layer.</p>
+<h2>2. Tuning and the mark</h2>
+<div class="thm"><b>Proposition 1.</b> Stretching the stacking along its axis (any ratio other than the ideal) makes in-plane and
+between-layer faces different in shape; this removes every tilt that the equator allowed (936 → 288). The remaining 288 come from the
+half-turn of each between-layer face, and no linear map removes them: every linear image of a rhombus is a parallelogram with a half-turn.</div>
+<div class="thm"><b>Proposition 2.</b> Add one mark on every between-layer face: a dot at the corner nearest the cell's pole, and let a dot
+meet the opposite, unmarked corner. Then no tilted placement remains, and every real contact (RD–RD, RD–TRD, TRD–RD, TRD–TRD) is kept.</div>
+<p>Real hexagonal metals are already off the ideal ratio c/a = 1.633 (magnesium 1.624, zinc 1.856), so nature supplies the tuning; the mark
+is the one addition. (In the ideal lattice the same is done by marking the RD's six in-plane rhombi and adding the dot.)</p>
+<h2>3. The theorem</h2>
+<div class="thm"><b>Theorem 3.</b> The tuned, marked RD and TRD assemble into exactly the close-packed stackings: in-plane neighbours keep
+one layer letter, each layer is connected in its plane, letters between layers are free, and each cell's upper and lower faces place the next
+layer (turned for c, mirrored for h).</div>
+<p>The combinatorial core is machine-checked (<code>DictoMetal.layers_uniform</code>, its converse, and the negative control
+<code>no_keep_mixed</code>; no axioms). Every linear image of a keyed tiling is keyed, so the key holds throughout the transitional lattices.</p>
+<h2>4. Contributions</h2>
+<p>The face census, the tilt count, the tuning proposition and its limit, the one-mark key, Theorem 3. Directions DICTO's; computations with
+Claude (Anthropic). Credited: the RD and TRD as the cells of close packing (classical); the c/h notation (Jagodzinski). Built on #40, #127,
+#126; sibling of the ice stackings paper.</p>
+</body></html>
