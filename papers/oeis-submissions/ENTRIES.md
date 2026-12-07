@@ -443,3 +443,4 @@ STATUS 8 Dec 2026 (DICTO): A403005 (4H hexagonal-layer atoms) is one of the thre
 STATUS 8 Dec 2026 (DICTO): the three approved today are A403005 (4H hexagonal), A403066 (6H hexagonal), A403291 (6H cubic bonded to h, Entry 4). Entry 5 now cites approved A403291; after Entry 5 has its number, add it to A403291 by an ordinary edit.
 STATUS 8 Dec 2026: DICTO reserved A403317-A403320 for the 8H set (expire about a month): A403317 hexagonal; A403318 cubic next to h, bonded to h; A403319 cubic next to h, bonded to the middle cubic layer; A403320 middle cubic. Worksheets built (working/A4033xx-8H.html).
 STATUS 8 Dec 2026: Entry 5 SUBMITTED as A401417. TODO: edit A403291 to name A401417 in its comment and Cf.; 8H worksheets now cite A401417.
+DECISION 8 Dec 2026 (DICTO): edit A403291 to name A401417 only AFTER A401417 is approved.
