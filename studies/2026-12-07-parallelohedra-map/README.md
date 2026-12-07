@@ -12,3 +12,13 @@ Zones ported from the app (dicto-fcc.js): DICTO_DIRECTIONS (4 golden blue lines,
   suspect for a box (3 expected). To fix: search the whole solution space for a positive-definite metric; check Selling on boxes.
 DICTO's notes to follow: the rhombus pairs formed both the RDs and the (skewed) hexagonal prisms; half skewed RDs may assemble into
 truncated-octahedron-like cells (the Hemi reading, as on the Bain path).
+
+## CORRECTION (same day): the golden zonohedra are NOT lattice cells (scripts/unimodular.py, FINAL ok)
+Classical test (a zonohedron tiles by translations only if its zone vectors are unimodular: all nonzero triple volumes equal). Controls:
+RD and truncated octahedron unimodular. DICTO skewed RD and ED #16: triple volumes 0.5 and 0.809 (ratio φ): NOT unimodular; ED #18:
+three values. So none is the Voronoi cell of a lattice, and the placements above ("golden-sheared fcc" for the skewed RD, ED #16's
+Selling values) are WITHDRAWN: place.py's metric solver gave false positives, because translations built from golden vectors do not
+form a discrete lattice and the solver did not check that no further lattice point cuts the cell. (The box results stand: the four
+rhombus blocks are parallelepipeds, which tile by translations.) Consequence for the map: DICTO's golden zonohedra sit OUTSIDE
+Fedorov's lattice cells; they fill space only in other ways (several orientations, or with partner blocks, as the DICTO FCC build does).
+Next: confirm how the DICTO FCC build fills (orientations/partners) from the app recipe; that is the honest place of these solids.

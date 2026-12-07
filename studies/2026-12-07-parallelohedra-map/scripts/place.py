@@ -45,17 +45,27 @@ def lattice_basis(T):
         if len(B) == 3: break
     return np.array(B).T
 def voronoi_metric(F):
-    rows = []; nf = len(F)
-    for k, (n, c, _) in enumerate(F):                                        # Q t - lam n = 0, Q symmetric (6 unknowns)
+    # all (Q, lam) with Q t_F = lam_F n_F; search the whole solution space for the most positive-definite Q (max smallest eigenvalue)
+    from scipy.optimize import minimize
+    rows = []; nf = len(F); idx = {(0, 0): 0, (1, 1): 1, (2, 2): 2, (0, 1): 3, (0, 2): 4, (1, 2): 5}
+    for k, (n, c, _) in enumerate(F):
         t = 2 * c
         for i in range(3):
-            r = np.zeros(6 + nf); idx = {(0, 0): 0, (1, 1): 1, (2, 2): 2, (0, 1): 3, (0, 2): 4, (1, 2): 5}
+            r = np.zeros(6 + nf)
             for j in range(3): r[idx[tuple(sorted((i, j)))]] += t[j]
             r[6 + k] = -n[i]; rows.append(r)
-    _, s, vt = np.linalg.svd(np.array(rows)); x = vt[-1]
-    if s[-1] > 1e-7 * s[0]: return None
-    q = x[:6]; Q = np.array([[q[0], q[3], q[4]], [q[3], q[1], q[5]], [q[4], q[5], q[2]]]); Q = Q if np.trace(Q) > 0 else -Q
-    return Q if np.all(np.linalg.eigvalsh(Q) > 1e-9) else None
+    _, sv, vt = np.linalg.svd(np.array(rows)); null = vt[np.concatenate([sv, np.zeros(vt.shape[0] - len(sv))]) < 1e-8 * sv[0]]
+    if len(null) == 0: return None
+    def Qof(c):
+        q = c @ null[:, :6]; return np.array([[q[0], q[3], q[4]], [q[3], q[1], q[5]], [q[4], q[5], q[2]]])
+    best = None; rng = np.random.default_rng(1)
+    for _ in range(40):
+        c0 = rng.normal(size=len(null))
+        f = lambda c: -np.linalg.eigvalsh(Qof(c) / max(1e-12, np.linalg.norm(c)))[0]
+        r = minimize(f, c0, method='Nelder-Mead', options={'maxiter': 4000, 'xatol': 1e-10, 'fatol': 1e-12})
+        if best is None or r.fun < best.fun: best = r
+    Q = Qof(best.x / np.linalg.norm(best.x))
+    return Q / np.trace(Q) if np.linalg.eigvalsh(Q)[0] > 1e-7 else None
 def selling(B, Q):
     b = [B[:, 0], B[:, 1], B[:, 2]]; b = b + [-(b[0] + b[1] + b[2])]
     for _ in range(200):
