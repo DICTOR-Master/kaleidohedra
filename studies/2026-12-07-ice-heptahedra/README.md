@@ -165,3 +165,9 @@ connected to each other through such shared lower atoms (the layer's bilayer net
 **Proposition (to write exactly): the 4 keyed oxygen cells assemble into exactly the cubic/hexagonal ice stackings, every one of them
 and nothing else.** Classical inputs to credit: the h/c (Jagodzinski) notation; DICTO's: the cells from his heptahedra, the keep/swap
 reading, the key. To do for a paper: exact cells, the connectedness argument written out, the keyed solids rendered.
+
+## Step 1: the four cells EXACT (scripts/exact_cells.py, sympy; every corner checked exactly inside every bisector)
+(a = 1, ideal c/a = √(8/3).) cubic-cubic: 16 corners, 16 faces, volume √2/4. hexagonal-hexagonal: 15 corners, 11 faces, √2/4.
+hexagonal-then-cubic: 16 corners, 13 faces (one nine-gon), **97√2/384**. cubic-then-hexagonal: 15 corners, 14 faces, **95√2/384**.
+The two mixed cells differ from the pure volume by exactly ±√2/384 and always occur in pairs, so the density is unchanged: at every
+stacking change, volume √2/384 passes from one cell to its partner. (An earlier run's check wrongly demanded four equal volumes.)
