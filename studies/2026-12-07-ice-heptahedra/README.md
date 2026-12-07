@@ -204,3 +204,10 @@ through the next and every lower atom bonded down, is a word x : ℤ → Bool wi
 Scope: the geometric inputs (bond graph, connectedness, cell faces, key fit) are hypotheses here, verified in the study scripts.
 To do for Palomar-readiness: a negative control (drop SWAP -> a non-word labelling exists) and the comparator setup.
 Negative control added: `DictoIce.keep_alone_not_enough` (KEEP alone admits non-word labellings: the swap key is needed); builds; propext only.
+
+## CORRECTION (7 Dec, found while building the atom stars; scripts/foot_check.py)
+The foot of the perpendicular from the atom lies OUTSIDE most faces of the ice cells (cc 12 of 16, hh 6 of 11, hc 9 of 13, ch 9 of 14), so
+the foot-split pieces overlap (1.25-1.5 x the cell volume). The counts "7 shapes / 15 keyed kinds" (ice_kinds2.py foot branch,
+ice_kinds_keyed.py, exact_kinds.py) are WITHDRAWN. Centroid split (always inside a convex face; tiles exactly, atom stars 8/9 checked):
+**8 shapes, 16 keyed kinds** (ice_kinds_keyed_centroid.py, float). Exact corner-matching count to redo with the centroid split. The
+lattice census (parallelohedra study) is unaffected: lattice Voronoi faces are centred on the foot. Atom stars: figures/atom_stars.png.
