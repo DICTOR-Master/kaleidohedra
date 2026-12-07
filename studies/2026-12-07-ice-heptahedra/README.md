@@ -52,3 +52,15 @@ Classical counts exist: A011768 (Barlow packings of exact period n; McLarnan 198
 A011946-A011956 (by space group). A piece-defined count does not give a new sequence: the cells a periodic stacking uses are
 {mixed pair} ∪ {h,h cell if 'hh' occurs} ∪ {c,c cell if 'cc' occurs}, so any such count is plain binary-word combinatorics of the
 classical h/c sequences. Verdict: no new OEIS entry from this; the result is the 4-cell catalogue itself.
+
+## Prior-art check (7 Dec 2026)
+Sources checked: our library (ask-library: Blatov 2004 "Voronoi-Dirichlet polyhedra in crystal chemistry" catalogue entry, not read;
+Keller et al. 2023 hexagonal Si/Ge polytypes p.3, stacking notation only); web: Wikipedia "Plesiohedron" (diamond -> triakis
+truncated tetrahedron, listed); arXiv 1204.6555 (Voronoi tilings hidden in crystals, Example 24 lonsdaleite: cell shape not seen);
+AFLOW prototype A_hP4_194_f (lonsdaleite structure only); Sabariego-Santos math/0608039 and Koch/Fischer (cubic groups only);
+RSC PCCP 2015 stacking-disordered ice review; arXiv 2604.07160 (Josehedron, unrelated). Searches for the lonsdaleite Voronoi cell
+with a nine-gon, and for Voronoi cells of mixed cubic/hexagonal stacking (ice, SiC polytypes): no explicit description found.
+Verdict: the cubic-ice cell is classical (triakis truncated tetrahedron). The hexagonal-ice cell is very probably known in crystal
+chemistry (Voronoi-Dirichlet polyhedra of atoms are catalogued, e.g. Blatov's work), but no source stating its form was found; the two
+mixed cells were not found anywhere. Next free route: read Blatov 2004 and arXiv 1204.6555 Example 24. Until then, wording: "we found
+no description of ...", never "new".
