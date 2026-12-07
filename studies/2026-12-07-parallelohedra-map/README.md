@@ -63,3 +63,25 @@ Cut from each lattice's own cell: fcc RD 48 heptahedra in 1 kind; **bcc truncate
 from the regular hexagons); simple cubic cube 24 in 1 kind. bcc reached instead as the Bain image of the RD tiling needs 12 kinds per
 cell. So for bcc its own cell is far better: the three cubic lattices need 1, 2 and 1 kinds. Reading: the least number of heptahedron
 kinds for a lattice comes from cutting its OWN cell; the "every lattice <= 24" bound (via images of the RD) is an upper bound, not the least.
+
+## Census: DICTO heptahedra on every Bravais lattice (scripts/census.py, FINAL ok; cubic controls 1 / 2 / 1)
+Each lattice with generic parameters in its class, cut from its own Voronoi cell:
+| lattice | cell | heptahedra | kinds |
+|---|---|---|---|
+| triclinic P | truncated octahedron | 72 | 18 |
+| monoclinic P | hexagonal prism | 36 | 9 |
+| monoclinic C | truncated octahedron | 72 | 11 |
+| orthorhombic P | box | 24 | 6 |
+| orthorhombic C | hexagonal prism | 36 | 6 |
+| orthorhombic I | truncated octahedron | 72 | 6 |
+| orthorhombic F | truncated octahedron | 72 | 7 |
+| tetragonal P | box | 24 | 3 |
+| tetragonal I | truncated octahedron | 72 | 4 |
+| trigonal R | RD type | 48 | 3 |
+| hexagonal P | hexagonal prism | 36 | 3 |
+| cubic P | cube | 24 | 1 |
+| cubic I | truncated octahedron | 72 | 2 |
+| cubic F | RD | 48 | 1 |
+The most general lattice needs 18 kinds (72 pieces; the cell's central symmetry and each face's half-turn pair them in fours). Symmetry
+lowers the count step by step down to 1 (fcc, simple cubic). The cell type for monoclinic P and the generic values are choices of
+representative; special members of a class can need fewer kinds. To make exact: the bound 18 (72/4) for every lattice, with proof.
