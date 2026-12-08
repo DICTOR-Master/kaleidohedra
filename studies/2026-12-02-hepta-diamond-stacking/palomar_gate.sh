@@ -15,7 +15,8 @@ for L in "$@"; do
   while ! tail -n 3 "$L" 2>/dev/null | grep -qE "^\[exit"; do echo "PROGRESS 0.01 waiting for $(basename "$L") $(date +%H:%M)"; sleep 300; done
   echo "ended: $(basename "$L"): $(tail -n 2 "$L" | head -1)"
 done
-if [ "${CONTROLS_ONLY:-0}" = 1 ]; then cd "$C" && git checkout -q "$H" || { echo "FINAL FAIL (no clone)"; exit 1; }; else
+# 8 Dec GUARD (ice-ctl-rerun: the first run's scratch file .gate.ax.lean failed the Lean source rules on a controls-only rerun): remove the gate's own scratch files first
+if [ "${CONTROLS_ONLY:-0}" = 1 ]; then cd "$C" && git checkout -q "$H" && rm -f .gate.* || { echo "FINAL FAIL (no clone)"; exit 1; }; else
 rm -rf "$C" && git clone -q "$R" "$C" && git -C "$C" checkout -q "$H" && cd "$C" || { echo "FINAL FAIL (clone)"; exit 1; }
 mkdir -p .lake && cp -al "$R/.lake/packages" .lake/packages
 fi
