@@ -1,0 +1,121 @@
+{
+ "title": "Vajrayana",
+ "publication_date": "2026-12-08",
+ "description": "<p>Progenitors (DICTO DOI: 10.5281/zenodo.23413184) set the DICTO Ogdoecontahedron O into the Spheres of Dharma and found an exact nine-station golden cycle, I ⊂ ID ⊂ O ⊂ rTI ⊂ TI ⊂ H ⊂ jtI ⊂ RT ⊂ I·φ³, closing on φ⁹ in volume. This companion finds where the dodecahedron went and what fills the cycle's loose steps, exactly in ℚ(√5). The dodecahedron returns inside the icosidodecahedron as the hull of DICTO's Cleo star (tips at (2/3)·D; 82 pieces of four kinds fill it). The DICTO Metaxyhexecontahedron, whose icosahedron edge is 9/φ⁴ times its dodecahedron edge, closes the loose step from the rhombic triacontahedron to the next icosahedron, touching both neighbours; its dual closes it in the polar-reversed cycle. The DICTO Palintriacontahedron is the rhombic triacontahedron turned inside out. The cycle grows to twelve stations.</p><p>Version 4 tests the twelve golden-cut stations of #88 and #91 against the loose step O ⊂ rTI (exact): three fit loosely and none touches both sides, so no golden-cut station closes it.</p><p>Data, scripts and checks included (README.md). Computation and checking with Claude (Anthropic); an independent check with Antiprism 0.29. View in the app: https://kaleidohedra.dictospheres.com/?open=vajrayana</p>",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "keywords": [
+  "Spheres of Dharma",
+  "Progenitors",
+  "Ogdoecontahedron",
+  "Cleo star",
+  "Metaxyhexecontahedron",
+  "Palintriacontahedron",
+  "dodecahedron",
+  "pentakis dodecahedron",
+  "nested polyhedra",
+  "golden ratio",
+  "icosahedral symmetry",
+  "polar reciprocation",
+  "exact arithmetic",
+  "polyhedra"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/research/studies/2026-10-16-progenitors",
+   "relation": "isSupplementedBy",
+   "resource_type": "dataset",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.23173809",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23413184",
+   "relation": "continues",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23310833",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23360857",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23404688",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23405029",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23407106",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23378070",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23351291",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23345502",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1107/S2053273313034220",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://dictospheres.com",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  }
+ ],
+ "version": "4",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "imprint_publisher": "Zenodo",
+ "communities": [
+  {
+   "identifier": "dicto"
+  }
+ ],
+ "notes": "Version 4 (8 December 2026): §3 tests the golden-cut stations of #88 and #91 against the loose step O ⊂ rTI (Table 4, exact); the Open sentence of §6 narrowed accordingly; §4's 3/√5 is exact. Version 3 (20 October 2026): licence CC BY-SA 4.0.",
+ "upload_type": "publication",
+ "publication_type": "preprint"
+}

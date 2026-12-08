@@ -212,7 +212,12 @@
    "title": "Vajrayana",
    "doi": "23429911",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 4,
+   "doi_v4": "24961440",
+   "notes": [
+    "Version 4, 8 Dec 2026 (10.5281/zenodo.24961440): golden-cut stations of #88 and #91 tested against the loose step O in rTI (Table 4, exact): three fit loosely, none closes it; §4's 3/sqrt5 exact; credit line to house form."
+   ]
   },
   "35a": {
    "title": "The DICTO Metaxyhexecontahedron",
@@ -13384,6 +13389,14 @@
    "doi": "10.5281/zenodo.24961391",
    "concept": "10.5281/zenodo.23687223",
    "adds": "completeness of the all-triangle slices; excavated dodecahedron as Vacuus-Solid of #123; Hybrid-Vacuus named"
+  },
+  {
+   "date": "2026-12-08",
+   "paper": "#35 Vajrayana",
+   "version": 4,
+   "doi": "10.5281/zenodo.24961440",
+   "concept": "10.5281/zenodo.23429911",
+   "adds": "golden-cut stations tested against O in rTI (none closes it); 3/sqrt5 exact; credit line"
   }
  ],
  "status_box": [
