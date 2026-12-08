@@ -7655,6 +7655,26 @@
     "result": "RT centre pyramid does not tile space (G12 / R9 closed as impossible, all tilings, edge to edge forced by the angles 72/72/120; scalene side triangle forces whole RTs; RTs do not tile); exact checks rt_lemma.py, 17-frame and 197-frame exact searches die (job rt-e2e17); prior art to search before text",
     "study": "2026-12-08-rt-pyramid",
     "goes_to": "#93 next version / Centre Pyramids line"
+   },
+   {
+    "result": "Prop 2 proved exactly: among Platonic and Catalan solids only the cube, RD and RT have Dehn-zero centre pyramids (Kronecker test on 2cos theta)",
+    "study": "2026-12-09-centre-pyramids",
+    "goes_to": "centre-pyramids paper (draft 2, 9 Dec)"
+   },
+   {
+    "result": "Theorem 3: the RT centre pyramid does not tile space (any tiling); Cor 4: exactly the cube's and RD's centre pyramids tile",
+    "study": "2026-12-08-rt-pyramid",
+    "goes_to": "centre-pyramids paper"
+   },
+   {
+    "result": "Dehn-zero census (Prop 6): cube, TO, truncated cuboctahedron, truncated icosidodecahedron, J26, J65, J67, all prisms; Theorem 7 non-tilers: truncated cuboctahedron, truncated icosidodecahedron, J67, prisms n not in {3,4,6,8}, the RT's special Vacuus-Solid (s = 3 - sqrt5, new); open: J65, octagonal prism; heptahedral cuts tabulated",
+    "study": "2026-12-09-dehn-zero-census",
+    "goes_to": "centre-pyramids paper"
+   },
+   {
+    "result": "DICTO's plane-piece conjecture (Dehn zero <=> space-filling): unsettled beyond three cuts; false if read for all Vacuus-Solids (RT special Vacuus-Solid)",
+    "study": "2026-12-09-dehn-zero-census",
+    "goes_to": "centre-pyramids paper (stated precisely)"
    }
   ]
  },
