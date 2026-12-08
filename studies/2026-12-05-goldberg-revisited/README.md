@@ -349,6 +349,15 @@ vanishing edge at an obtuse corner". That is the same member. Its halves by the 
 symmetric hexagon, for all parameters), and 6-VIII, 6-X, 6-XI, 6-XIV, 6-XV, 6-XVII, 6-XIX (cuts through a symmetry
 axis with a free cut parameter). Details, theorem names, controls and build figures: `LEAN.md`, section "Part II".
 
+## Lean, Part II milestone 2, first part (8 Dec 2026)
+
+Three more entries fill space in Lean for every member: 6-I (every convex quadrilateral prism), 6-XVIII (the halved
+house prism) and 6-XI (`0 ≤ m < 1`), so 20 of the 26 rebuilt hexahedra are done. New: the covering argument of
+Part I for real, parametric lattice data; prisms over centrally symmetric hexagons for all parameters; and a volume
+route for pieces cut through a symmetry axis (no clipping). Pending: 6-VIII, 6-X, 6-XIV, 6-XV, 6-XVII, 6-XIX (the
+volume route applies; the blocker is a parametric decomposition into tetrahedra of volume `vol(Q)/n`). The host
+Lean project is now under git. Details: `LEAN.md`, section "Part II, milestone 2 (first part)".
+
 ## What could not be reconstructed
 
 - **6-XX-1** ("doubly truncated isosceles right triangle prism, 11 edges, 1/4 of square prism") and **6-XX-2** (10 edges).

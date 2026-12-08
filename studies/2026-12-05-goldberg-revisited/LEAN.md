@@ -641,3 +641,68 @@ definitions module (or the Part II block made self-contained) before the gate. (
 (Challenge/Solution, `compare_statements.py` for the Part II names, `verify-comparator.sh`), local gate on the
 compute host, then the paper draft (Theorem: every member of the 17 + pending families fills space; the three
 routes; the findings of the study as the correction list).
+
+## Part II, milestone 2 (first part): 20 of 26; the host project under git (8 Dec 2026)
+
+**Protection first.** The compute-host project `~/lean/goldberg-revisited` is now a git repository (author DICTO,
+`.lake/` and `logs/` ignored): `21f498f` is the state of milestone 1 (Part I and the 17 hexahedra), followed by
+`802f2de` (lattice covering), `004027d` (hexagonal prisms), `51e8ad4` (6-XVIII), `a3112d7` (6-I), `38b64c8`
+(controls), `7ed0748` (6-XI). Working tree clean after the full build. Not pushed anywhere.
+
+**Purpose and pass condition** as for milestone 1 (every member, standard axioms, no `sorry`/`native_decide`,
+controls, clean full build), for the nine pending entries. Met for three: 6-I, 6-XVIII, 6-XI.
+
+**New tools.**
+* `HexaLattice.lean`: Part I's covering argument (`Cert.tiles`, by volume) for **real data**: `lattice_cover` (any
+  lattice basis with `det ≠ 0`, any finite family of compact cells: pairwise null intersections of the lattice
+  translates and total volume at least the covolume give a cover), `lattice_locFinite`, `tiling_of_cells` (isometric
+  copies of one piece as cells give `IsTiling`), `volume_isometry_image` (isometries preserve volume).
+* `HexaHexagon.lean`, `HexaQuad.lean`: a prism with parallel ends over a convex centrally symmetric hexagon, in slab
+  coordinates (four slabs of width 1 whose functionals take the values `(a, 1, 0)`, `(u, u - 1, 0)`, `(1, β, 0)`,
+  `(0, 0, 1)` on the lattice basis, `a ≥ 0`, `0 ≤ u ≤ 1`): `hex_int` (for integers `(x₀, x₁) ≠ 0` one of
+  `|a x₀ + x₁|`, `|u x₀ + (u - 1) x₁|`, `|x₀ + β x₁|` is at least 1), `gap_null`, `HexData.lattice_null`,
+  `HexData.fillsSpace`; `hexOf` builds the slab data from the three edge vectors for every convex hexagon
+  (`det(f₁, f₂, E) > 0`, `det(f₁, f₃, E), det(f₂, f₃, E) ≥ 0`), with the twelve corners in the prism
+  (`hexPt_corner_mem`); `volume_tp_par_ge` (a triangular prism with parallel ends is an affine image of the standard
+  prism, volume at least `|T det(O₁ - O₀, O₂ - O₀, d)| / 2`).
+* The **volume route** for pieces cut from a space-filler `Q` through a symmetry axis (`HexaWedge.lean`, first used
+  for 6-XI): the `n` symmetric copies of the piece lie in `Q` and in the `n` sectors of the cutting planes (only the
+  easy direction: the corners are on the right sides), the piece contains tetrahedra of total volume `vol(Q)/n`, and
+  `tiling_of_cells` with the copies of `Q` as the lattice structure gives the tiling. No clipping, no proof that the
+  copies cover `Q`: the cover follows from the volumes.
+
+**What is proved** (definitions added to `HexaStatement.lean`):
+
+| entry | theorem | hypotheses (every member) | route |
+|---|---|---|---|
+| 6-I | `goldberg6I_fillsSpace b₁ c₁ c₂ d₁ d₂ e₁ e₂ e₃` | `b₁, c₂, d₂ > 0`, left turns at `C`, `D` (convex quadrilateral `0, (b₁, 0), (c₁, c₂), (d₁, d₂)`), `e₃ ≠ 0` | the prism and its point reflection in the centre of the lateral face over `AB` (when `b₁ d₂ - c₁ d₂ + c₂ d₁ ≥ 0`) or over `CD` (otherwise) form a convex centrally symmetric hexagonal prism; lattice tiling; `e₃ < 0` by the mirror in `z = 0` |
+| 6-XVIII | `goldberg6XVIII_fillsSpace w b c L dx` | `w, b, c, L > 0`, `dx` any | the pentagonal prism over the house and its point reflection form a hexagonal prism (lattice `(-2w, 0, 0)`, `(-w, -c - 2b, 0)`, `(dx, 0, L)`; volume from three triangular prisms); the half-turn about the axis exchanges the halves (`pr_stack2_fillsSpace`) |
+| 6-XI | `goldberg6XI_fillsSpace m` | `0 ≤ m < 1` | volume route: `Q` the octahedral double pyramid (certificate `octCert`, 3 copies per `2ℤ³`), four quarter-turns of the piece in the quadrants of `u = x + m y`, `v = -m x + y`, four tetrahedra of volume `(1 ∓ m)/6` each pair, 12 copies of volume `2/3` per covolume 8 |
+
+**Negative controls** (`HexaControls.lean`): `smallCube_not_cover` (the cube `[0, 1/2]³`, volume `1/8 < 1`, misses
+`(3/4, 3/4, 3/4)` under `ℤ³`: the volume hypothesis of `lattice_cover` cannot be dropped); `hex_int_needs_sign`
+(`a = -1`: all three values vanish at `(1, 1)`); expected-fail `checks/NegControlHexaLattice.lean` (`hex_int` with
+`a = -1`, rejected at `0 ≤ a`). The milestone 1 controls are unchanged and still rejected.
+
+**Axioms.** `checks/HexaAxioms.lean`: 64 `#print axioms`, all within `[propext, Classical.choice, Quot.sound]`; no
+`sorry`, no `native_decide` in Part II; Part I 80 of 80; Part I `compare_statements.py` FINAL ok.
+
+**Build** (job `hexa-full-build2`, clean, staged as before): framework 1 min 9 s, 3.8 GB; Part I certificates as
+before (peak 12.8 GB, `Penta5VII`); `HexaCertXII` 7 min 0 s, 7.3 GB; `HexaCertXIII` 8 min 18 s, 9.2 GB;
+`HexaCertIX` 56 s, `HexaCertXVI` 1 min 7 s (under 4 GB); everything else 51 s, 4.9 GB (new modules: `HexaLattice`
+4 s, `HexaHexagon` 5 s, `HexaHouse` 10 s, `HexaQuad` 10 s, `HexaWedge` 8 s). About 22 min in all; four
+expected-fail files rejected; FINAL ok. DICTO geometry library commit `7ea6d10` (modules, check files, manifest
+records for the Part II modules only).
+
+**Pending (6 entries): 6-VIII, 6-X, 6-XIV, 6-XV, 6-XVII, 6-XIX.** Each is a cut of a known space-filler through a
+symmetry axis, so the volume route of 6-XI applies; not done in this run. What each needs: (1) the parent `Q` as
+lattice cells — for 6-VIII and 6-X the rhombohedron (or the cube) family, every member (the circulant image of the
+unit cube with its lattice; the null intersections carried by the linear map), for 6-XIV the seven-faced half of the
+16-faced cell (rational, a certificate), for 6-XVII the clam (rational: the certificate of 6-XVI), for 6-XIX the
+isosceles triangular prism (two copies per lattice period, parametric), for 6-XV the column of 5-XII (parametric);
+(2) the separating planes of the `n` copies (corners on the right sides); (3) the precise blocker: a decomposition
+of the piece into tetrahedra whose volumes add up to exactly `vol(Q)/n` **for every value of the cut parameter**
+(`a` for 6-VIII, 6-X, 6-XIV with corners rational in `a`; `t` for 6-XVII; `e` for 6-XIX; `ζ` for 6-XV), with the
+tetrahedra pairwise separated. 6-XX-1 and 6-XX-2 stay "not reconstructable".
+
+**Not reached:** (c) the combined definitions module, the Part II entry repository and the comparator gate.
