@@ -5550,7 +5550,7 @@
    ],
    [
     "Dehn counts of the rhombic dodecahedron, cuboctahedron, triacontahedron and icosidodecahedron pyramids",
-    "#44's counting carries over — ANSWERED 4 Nov 2026: among Platonic and Catalan solids only the cube, RD and RT have Dehn-zero centre pyramids (their dihedrals 90°, 120°, 144° are the only rational ones); cube and RD pyramids tile, RT open (overnight search) — still open 3 Dec 2026 for the rhombic triacontahedron (studies/2026-11-21-rt-pyramids-sat): no edge-to-edge tiling by pyramids all parallel to those of one RT (exact search), and 112 periodic torus instances ruled out",
+    "#44's counting carries over — ANSWERED 4 Nov 2026: among Platonic and Catalan solids only the cube, RD and RT have Dehn-zero centre pyramids (their dihedrals 90°, 120°, 144° are the only rational ones); cube and RD pyramids tile, RT open (overnight search) — still open 3 Dec 2026 for the rhombic triacontahedron (studies/2026-11-21-rt-pyramids-sat): no edge-to-edge tiling by pyramids all parallel to those of one RT (exact search), and 112 periodic torus instances ruled out — CLOSED 8 Dec 2026 (studies/2026-12-08-rt-pyramid): the RT centre pyramid does NOT tile space (any tiling by congruent copies, periodic or not; edge to edge not assumed): its dihedral angles 72°, 72°, 120° never let an edge point lie inside a face, which forces edge to edge and face to face; the side triangle is scalene, so the piece across a side face is the RT-mate, every apex carries a whole RT, and RTs do not tile (exact checks rt_lemma.py; exact 17- and 197-frame edge-to-edge searches all die, watched job rt-e2e17); prior art for the statement not yet searched",
     "which pyramids can fill space beyond Plato",
     [
      15
@@ -6169,6 +6169,14 @@
     "what": "the DICTO Heptahedra are Goldberg's 7-XVI/7-XVII (half parallelepipeds): a test case for #50's lattice moves (Book Two Ch. 4)",
     "status": "lead (new 4 Dec 2026, study 2026-12-04-crosscheck-week): check = the move that halves a parallelepiped through its centre (L13)",
     "map": "Space-fillers and lattice moves",
+    "source": null,
+    "engine": null
+   },
+   {
+    "src": "#131",
+    "what": "rigidity of the four keyed oxygen cells: does every face-to-face assembly have the contacts of a layered bond graph (#131 §5 'Open: rigidity')?",
+    "status": "CLOSED 8 Dec 2026 for tilings of space (studies/2026-12-08-ice-rigidity): exact census 3696 placements, 432 real; on bond faces the published key admits only 24 non-real placements (bare horizontal c-hexagons turned 60°), and each is impossible in a tiling (every cell on the neighbouring triangle overlaps); with #131 Theorem 4 every face-to-face tiling of space is an ice stacking; optional edge mark on the bare hexagon makes the key faithful contact by contact; finite clusters not claimed",
+    "map": "#131",
     "source": null,
     "engine": null
    }
@@ -7637,6 +7645,16 @@
     "result": "Naming: the fifth Fedorov cell type is called 'box' in #130; use Fedorov's classical 'parallelepiped' ('cuboid' for the right-angled sample) in text, census table and Figure 2's card",
     "study": "chat 2026-12-08 (DICTO asked where 'box' comes from)",
     "goes_to": "#130 next version"
+   },
+   {
+    "result": "Ice rigidity PROVED for tilings of space with the published key: census 3696 placements / 432 real (ice_place.py); the 24 admitted non-real placements (60°-turned bare horizontal hexagons of c cells) cannot occur in a tiling (ice_close.py); proof steps (1)-(3) as #133 Theorem 6, with #131 Theorem 4; replaces §5 'Open: rigidity'; optional edge mark (3 hexagon edges shared with slanted hexagons; marked meets unmarked) makes the key faithful",
+    "study": "2026-12-08-ice-rigidity",
+    "goes_to": "#131 next version"
+   },
+   {
+    "result": "RT centre pyramid does not tile space (G12 / R9 closed as impossible, all tilings, edge to edge forced by the angles 72/72/120; scalene side triangle forces whole RTs; RTs do not tile); exact checks rt_lemma.py, 17-frame and 197-frame exact searches die (job rt-e2e17); prior art to search before text",
+    "study": "2026-12-08-rt-pyramid",
+    "goes_to": "#93 next version / Centre Pyramids line"
    }
   ]
  },

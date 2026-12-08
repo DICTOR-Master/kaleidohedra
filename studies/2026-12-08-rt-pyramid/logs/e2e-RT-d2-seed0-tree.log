@@ -1,0 +1,40 @@
+RT frames d2: 197 frame(s), 5910 pieces up to translation, common denominator 45
+TREE depth 1 piece 0 (frame 0) face side edge lat561 candidates 2 frames [0, 8] open 16
+TREE depth 2 piece 0 (frame 0) face side edge lat616 candidates 1 frames [0] open 26
+TREE depth 3 piece 0 (frame 0) face side edge lat616 candidates 2 frames [0, 1] open 30
+TREE depth 4 piece 0 (frame 0) face side edge lat616 candidates 1 frames [0] open 40
+TREE depth 5 piece 1 (frame 0) face side edge lat561 candidates 1 frames [0] open 44
+TREE depth 6 piece 1 (frame 0) face side edge lat616 candidates 1 frames [0] open 54
+TREE depth 7 piece 2 (frame 0) face side edge lat561 candidates 1 frames [0] open 58
+TREE depth 8 piece 2 (frame 0) face side edge lat561 candidates 1 frames [0] open 68
+TREE depth 9 piece 3 (frame 0) face side edge lat561 candidates 1 frames [0] open 72
+TREE depth 10 piece 3 (frame 0) face side edge lat616 candidates 1 frames [0] open 76
+TREE depth 11 piece 4 (frame 0) face side edge lat561 candidates 1 frames [0] open 80
+TREE depth 12 piece 4 (frame 0) face side edge lat561 candidates 1 frames [0] open 84
+TREE depth 13 piece 5 (frame 0) face side edge lat616 candidates 1 frames [0] open 88
+TREE depth 14 piece 6 (frame 0) face side edge lat561 candidates 1 frames [0] open 92
+TREE depth 15 piece 6 (frame 0) face side edge lat616 candidates 1 frames [0] open 96
+TREE depth 16 piece 7 (frame 0) face side edge lat616 candidates 1 frames [0] open 100
+TREE depth 17 piece 8 (frame 0) face side edge lat561 candidates 1 frames [0] open 104
+TREE depth 18 piece 10 (frame 0) face side edge lat561 candidates 1 frames [0] open 108
+TREE depth 19 piece 10 (frame 0) face side edge lat616 candidates 1 frames [0] open 112
+TREE depth 20 piece 12 (frame 0) face side edge lat561 candidates 1 frames [0] open 116
+TREE depth 21 piece 13 (frame 0) face side edge lat561 candidates 1 frames [0] open 120
+TREE depth 22 piece 13 (frame 0) face side edge lat616 candidates 1 frames [0] open 124
+TREE depth 23 piece 15 (frame 0) face side edge lat561 candidates 1 frames [0] open 122
+TREE depth 24 piece 16 (frame 0) face side edge lat561 candidates 1 frames [0] open 126
+TREE depth 25 piece 16 (frame 0) face side edge lat616 candidates 1 frames [0] open 130
+TREE depth 26 piece 17 (frame 0) face side edge lat561 candidates 1 frames [0] open 128
+TREE depth 27 piece 19 (frame 0) face side edge lat561 candidates 1 frames [0] open 126
+TREE depth 28 piece 20 (frame 0) face side edge lat616 candidates 1 frames [0] open 130
+TREE depth 29 piece 23 (frame 0) face side edge lat561 candidates 1 frames [0] open 128
+TREE depth 30 piece 5 (frame 0) face base edge base380 candidates 2 frames [0, 2] open 120
+TREE depth 31 piece 1 (frame 0) face base edge base380 candidates 2 frames [0, 3] open 128
+TREE depth 32 piece 6 (frame 0) face base edge base380 candidates 1 frames [0] open 136
+TREE depth 33 piece 30 (frame 0) face side edge lat616 candidates 1 frames [0] open 144
+TREE depth 34 piece 31 (frame 0) face side edge lat616 candidates 0 frames [] open 152
+TREE depth 32 piece 1 (frame 0) face base edge base380 candidates 0 frames [] open 142
+TREE depth 31 piece 5 (frame 0) face base edge base380 candidates 0 frames [] open 134
+TREE depth 4 piece 0 (frame 0) face side edge base380 candidates 0 frames [] open 44
+TREE depth 2 piece 0 (frame 0) face side edge base380 candidates 0 frames [] open 30
+RESULT RT frames d2 seed 0: dies; nodes 38, deepest patch 34, 17.5 s

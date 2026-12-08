@@ -1,0 +1,67 @@
+prototypes (upper atom, vertical bond down): {'cc': (16, [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 6]), 'hh': (15, [3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 9]), 'hc': (16, [3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 9]), 'ch': (15, [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 6])}
+true face contacts checked 1728 over all windows; neighbour layers [4, 5, 6, 7] (A in layer 5); distinct true keyed neighbours per A type: {'cc': 23, 'hh': 13, 'hc': 17, 'ch': 19}; exact cells computed 132
+placements 3696 (proper 1848); real 432; every true contact a real placement: True
+face classes: placements / admitted by K0 / real / admitted not real (tilted among them) / same corners as a true cell but not real
+   H9|H9: 24 / 24 / 24 / 0 (0) / 0
+   Hc|Hc: 48 / 48 / 24 / 24 (0) / 0
+   Hc|S: 288 / 0 / 0 / 0 (0) / 36
+   S|Hc: 288 / 0 / 0 / 0 (0) / 18
+   S|S: 1728 / 72 / 72 / 0 (0) / 36
+   T|T: 1320 / 1320 / 312 / 1008 (864) / 324
+K0 admits every real placement: True; every real placement untilted: True
+--- the published key K0 ---
+key K0: bond-face placements admitted but not real: 24 (proper 12, tilted 0, same corners as a true cell 0); every true contact still realised: True
+     cc on cc across Hc|Hc: 6; e.g. face 3 of cc <- face 3 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     cc on ch across Hc|Hc: 6; e.g. face 3 of cc <- face 3 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     ch on cc across Hc|Hc: 6; e.g. face 3 of ch <- face 3 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     ch on ch across Hc|Hc: 6; e.g. face 3 of ch <- face 3 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+every corner of every bare horizontal hexagon lies on a slanted hexagon (no corner mark possible); 3 of its 6 edges border slanted hexagons: True
+--- K0 + HE (marked edge meets unmarked edge) ---
+key K0+HE: bond-face placements admitted but not real: 0 (proper 0, tilted 0, same corners as a true cell 0); every true contact still realised: True
+--- control K0 + HEs (marked meets marked) ---
+key K0+HEs: bond-face placements admitted but not real: 24 (proper 12, tilted 0, same corners as a true cell 0); every true contact still realised: False
+     cc on cc across Hc|Hc: 6; e.g. face 3 of cc <- face 3 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     cc on ch across Hc|Hc: 6; e.g. face 3 of cc <- face 3 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     ch on cc across Hc|Hc: 6; e.g. face 3 of ch <- face 3 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     ch on ch across Hc|Hc: 6; e.g. face 3 of ch <- face 3 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+--- control: shape only ---
+key none: bond-face placements admitted but not real: 2256 (proper 1128, tilted 2016, same corners as a true cell 90); every true contact still realised: True
+     cc on cc across Hc|Hc: 6; e.g. face 3 of cc <- face 3 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     cc on cc across Hc|S: 36; e.g. face 3 of cc <- face 10 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('2/3', '-2/9', '1/3')
+     cc on cc across S|Hc: 36; e.g. face 10 of cc <- face 3 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     cc on cc across S|S: 90; e.g. face 10 of cc <- face 10 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('4/9', '-4/27', '7/9')
+     cc on ch across Hc|Hc: 6; e.g. face 3 of cc <- face 3 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     cc on ch across Hc|S: 36; e.g. face 3 of cc <- face 10 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     cc on ch across S|Hc: 36; e.g. face 10 of cc <- face 3 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     cc on ch across S|S: 108; e.g. face 10 of cc <- face 10 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     cc on hc across Hc|S: 36; e.g. face 3 of cc <- face 7 of hc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('2/3', '-2/9', '1/3')
+     cc on hc across S|S: 108; e.g. face 10 of cc <- face 7 of hc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('4/9', '-4/27', '7/9')
+     cc on hh across Hc|S: 36; e.g. face 3 of cc <- face 7 of hh, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     cc on hh across S|S: 108; e.g. face 10 of cc <- face 7 of hh, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     ch on cc across Hc|Hc: 6; e.g. face 3 of ch <- face 3 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     ch on cc across Hc|S: 36; e.g. face 3 of ch <- face 10 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('2/3', '-2/9', '1/3')
+     ch on cc across S|Hc: 36; e.g. face 10 of ch <- face 3 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     ch on cc across S|S: 108; e.g. face 10 of ch <- face 10 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     ch on ch across Hc|Hc: 6; e.g. face 3 of ch <- face 3 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     ch on ch across Hc|S: 36; e.g. face 3 of ch <- face 10 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     ch on ch across S|Hc: 36; e.g. face 10 of ch <- face 3 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     ch on ch across S|S: 108; e.g. face 10 of ch <- face 10 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('4/9', '-4/27', '7/9')
+     ch on hc across Hc|S: 36; e.g. face 3 of ch <- face 7 of hc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('2/3', '-2/9', '1/3')
+     ch on hc across S|S: 90; e.g. face 10 of ch <- face 7 of hc, matching [0, 5, 4, 3, 2, 1], proper, L e_z = ('-2/9', '-10/27', '-5/9')
+     ch on hh across Hc|S: 36; e.g. face 3 of ch <- face 7 of hh, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     ch on hh across S|S: 108; e.g. face 10 of ch <- face 7 of hh, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('4/9', '-4/27', '7/9')
+     hc on cc across S|Hc: 36; e.g. face 7 of hc <- face 3 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     hc on cc across S|S: 108; e.g. face 7 of hc <- face 10 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('4/9', '-4/27', '7/9')
+     hc on ch across S|Hc: 36; e.g. face 7 of hc <- face 3 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     hc on ch across S|S: 90; e.g. face 7 of hc <- face 10 of ch, matching [0, 5, 4, 3, 2, 1], proper, L e_z = ('-2/9', '-10/27', '-5/9')
+     hc on hc across S|S: 108; e.g. face 7 of hc <- face 7 of hc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('4/9', '-4/27', '7/9')
+     hc on hh across S|S: 108; e.g. face 7 of hc <- face 7 of hh, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     hh on cc across S|Hc: 36; e.g. face 7 of hh <- face 3 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     hh on cc across S|S: 108; e.g. face 7 of hh <- face 10 of cc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     hh on ch across S|Hc: 36; e.g. face 7 of hh <- face 3 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('-2/3', '2/9', '1/3')
+     hh on ch across S|S: 108; e.g. face 7 of hh <- face 10 of ch, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('4/9', '-4/27', '7/9')
+     hh on hc across S|S: 108; e.g. face 7 of hh <- face 7 of hc, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('0', '0', '-1')
+     hh on hh across S|S: 90; e.g. face 7 of hh <- face 7 of hh, matching [0, 1, 2, 3, 4, 5], improper, L e_z = ('4/9', '-4/27', '7/9')
+triangle placements not real (no key on triangles; the argument does not use triangle contacts): 1008 of 1320
+OUTCOME: K0 NOT faithful on bond faces (24 admitted not real) | K0+HE faithful on bond faces: True
+FINAL ok
