@@ -340,6 +340,15 @@ diag(1/12, 1/4, 1/24) and diag(1/4, 1/12, 1/24). Step 2a described this member a
 vanishing edge at an obtuse corner". That is the same member. Its halves by the mirror y = 0 are the 5-II-0 at rhombus angle
 120° of the pentahedra slice (finding 13 above).
 
+## Lean, Part II milestone 1 (8 Dec 2026)
+
+17 of the 26 rebuilt hexahedra now fill space in Lean for every member of each family (Part I's strict
+`FillsSpace`; standard axioms; no `sorry`, no `native_decide`; clean build about 22 min, Part II peak 9.2 GB):
+6-II-0, 6-II-1, 6-III-1, 6-III-0, 6-IV-1, 6-IV-0, 6-V-1, 6-V-0, 6-VI, 6-VII, 6-IX, 6-XII, 6-XIII, 6-XVI, 6-XX, 6-XX-0
+(our reconstruction, marked) and 6-XXI. Pending: 6-I and 6-XVIII (a parallel-ended prism over a centrally
+symmetric hexagon, for all parameters), and 6-VIII, 6-X, 6-XI, 6-XIV, 6-XV, 6-XVII, 6-XIX (cuts through a symmetry
+axis with a free cut parameter). Details, theorem names, controls and build figures: `LEAN.md`, section "Part II".
+
 ## What could not be reconstructed
 
 - **6-XX-1** ("doubly truncated isosceles right triangle prism, 11 edges, 1/4 of square prism") and **6-XX-2** (10 edges).
