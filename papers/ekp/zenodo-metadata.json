@@ -1,0 +1,74 @@
+{
+ "title": "The Euclid–Kepler–Pacioli Cell: all five Platonic solids on 13 points in one periodic cell, and a corner-sharing network of Kepler stars and icosahedra",
+ "publication_date": "2026-12-08",
+ "description": "<p>Place Euclid's six roofs on a cube of edge 2 to obtain the regular dodecahedron, then reflect the twelve roof vertices back through the cube faces: they land exactly on a regular icosahedron inside the cube. Repeating the cube gives the Euclid–Kepler–Pacioli (EKP) cell: 13 nodes per cell, edges 2 : 2/φ : 2/φ², space group Pm-3, all five Platonic solids nested, Kepler's great stellated dodecahedron round the icosahedron, and the EKP network of stars and icosahedra sharing only corners.</p><p>Version 3 adds: the complete construction of the fifteen golden rectangles (one in each mirror plane of the icosahedron, carrying all 30 edges in 5 perpendicular triples; the three-rectangle figure is a later attribution, not found in Pacioli's text); the Vacuus in the cell (the excavated dodecahedron is the Vacuus-Solid (dodecahedron, 5 − 2√5), and its polar twin in the cube's insphere is the cell's great stellated dodecahedron); the partial Vacuus of the cell's dodecahedron; the cell's two fair dice (from DICTO's #111); the structure-database check; four new figures. Exact in ℚ(√5) unless marked.</p><p>The cell, names and questions are DICTO's; computations and proofs with Claude (Anthropic). Data, renders, checks and the four studies are attached. Explore it in Kaleidohedra: https://kaleidohedra.dictospheres.com</p>",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "keywords": [
+  "Platonic solids",
+  "dodecahedron",
+  "icosahedron",
+  "great stellated dodecahedron",
+  "golden ratio",
+  "Euclid",
+  "Kepler",
+  "Pacioli",
+  "space group Pm-3",
+  "periodic structure",
+  "polyhedra",
+  "icosahedral symmetry"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/DICTOR-Master/krp-core",
+   "relation": "isSupplementedBy",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.23173809",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23284390",
+   "relation": "isDerivedFrom",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://dictospheres.com",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  }
+ ],
+ "version": "3",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "imprint_publisher": "Zenodo",
+ "communities": [
+  {
+   "identifier": "dicto"
+  }
+ ],
+ "notes": "Version 3 (8 December 2026): the fifteen golden rectangles (exact); the Vacuus in the cell and its polar twin; the partial Vacuus of the cell's dodecahedron; the cell's two fair dice; structure-database check; Figs. 4, 8, 9, 10; Pacioli's three-rectangle figure stated as a later attribution. Version 2 (20 October 2026): licence CC BY-SA 4.0.",
+ "upload_type": "publication",
+ "publication_type": "preprint"
+}
