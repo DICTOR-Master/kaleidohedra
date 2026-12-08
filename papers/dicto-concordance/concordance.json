@@ -1140,7 +1140,8 @@
     "Published 2026-11-25 (Version 1, 10.5281/zenodo.24523529; folder papers/2026-11-25-aristotle-blueprint).",
     "Results: Aristotle wrote that regular tetrahedra fill space; they do not. A Lean 4 proof shows that no tiling of space uses only copies of the regular tetrahedron, octahedron, dodecahedron or icosahedron, even with different sizes and without meeting face to face; and that in any tiling by the five Platonic solids with rational-angle helpers, no tile is a dodecahedron or an icosahedron.",
     "Palomar: Aristotle entry passed review; registration under way (26 Nov 2026).",
-    "Registered on Palomar as PALOMAR-2026-11-26-000029 v1 (platonic-fill-lean @ 541a0fa), \"Aristotle's Error, Machine-Checked: Regular Tetrahedra Do Not Fill Space\"; id pasted by DICTO 5 Dec 2026. Cite at the next version."
+    "Registered on Palomar as PALOMAR-2026-11-26-000029 v1 (platonic-fill-lean @ 541a0fa), \"Aristotle's Error, Machine-Checked: Regular Tetrahedra Do Not Fill Space\"; id pasted by DICTO 5 Dec 2026. Cite at the next version.",
+    "8 Dec 2026: on Palomar under the title \"Aristotle's Error, Machine-Checked: Regular Tetrahedra Do Not Fill Space\" (DICTO, from the Palomar site); registration id to add."
    ],
    "palomar": {
     "id": "PALOMAR-2026-11-26-000029",
@@ -1149,7 +1150,8 @@
     "repository": "https://github.com/DICTOR-Master/platonic-fill-lean",
     "repository_commit": "541a0fa",
     "record": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-26-000029-v1.json"
-   }
+   },
+   "palomar_title": "Aristotle's Error, Machine-Checked: Regular Tetrahedra Do Not Fill Space"
   },
   "123": {
    "title": "Building Out the Centre of the Vacuus: a Family of Excavated Polyhedra and Its Special Sizes",
