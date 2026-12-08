@@ -725,8 +725,13 @@
    "date": "2026-11-04",
    "date_first": true,
    "draft": false,
-   "version": 3,
-   "doi_v3": "24091376"
+   "version": 5,
+   "doi_v3": "24091376",
+   "doi_v4": "24091376",
+   "doi_v5": "24962505",
+   "notes": [
+    "Version 5, 8 Dec 2026 (10.5281/zenodo.24962505): icosidodecahedron centre pyramids, no combination with Dehn invariant zero (Remark after Theorem 10). (Version 4, 10 Nov 2026, 24091376: methods notes cleaned; recorded now.)"
+   ]
   },
   "93": {
    "title": "One Double Pyramid, Two Splits",
@@ -13410,6 +13415,14 @@
    "doi": "10.5281/zenodo.24961571",
    "concept": "10.5281/zenodo.23284106",
    "adds": "fifteen golden rectangles; Vacuus in the cell; partial Vacuus; fair dice; four figures"
+  },
+  {
+   "date": "2026-12-08",
+   "paper": "#92 Aristotle's Pyramid in Layers",
+   "version": 5,
+   "doi": "10.5281/zenodo.24962505",
+   "concept": "10.5281/zenodo.23931608",
+   "adds": "icosidodecahedron centre pyramids: no Dehn-zero combination"
   }
  ],
  "status_box": [
