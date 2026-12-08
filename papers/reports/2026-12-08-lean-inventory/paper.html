@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Lean inventory, 8 December 2026</title>
+<link rel="stylesheet" href="../../paper.css">
+<style>table{font-size:8.2pt;width:100%;border-collapse:collapse} td,th{padding:2px 5px;vertical-align:top;border-bottom:0.3pt solid #ccc;text-align:left} th{background:#f3efe4} h2{margin-top:5mm} ol li{margin-bottom:1.2mm}</style>
+</head><body>
+<img class="logo" src="../../dicto-logo.png" alt="DICTO">
+<h1>Lean inventory, updated<br><span style="font-size:0.7em;font-weight:normal">What is on Palomar, what is in Lean but not submitted, what is proved but not in Lean, and the decisions to take</span></h1>
+<div class="meta"><b>DICTO</b> · report, 8 December 2026 (updates the inventory of 4 December) · from the records (open-work, study READMEs, Lean entries, job logs) · with Claude (Anthropic).</div>
+<div class="status"><b>Status (report, not for publication).</b> Desk work from the records plus today's Lean build. "Effort": small (one module, days), medium (several modules), large (a project of its own). "Interest" is the likely interest to a Palomar reviewer, who turned down an earlier entry as elementary.</div>
+
+<h2>1. Since 4 December</h2>
+<p>All three picks of the last inventory moved: the vertex-star law is in Lean inside the #126 entry (Theorem 10, gate passed, 63 of 63 axioms standard); #126 and #127 were both registered (4–5 December); the length-20 Loop Equality entry was registered (4 December). New: Goldberg Part I in Lean and registered (#129, PALOMAR-2026-12-06-000062, 7 December); the ice matching rule and the metal key in Lean (7 December); Theorem 2's counting step of the lattice-cell paper in Lean (today).</p>
+
+<h2>2. On Palomar (registered)</h2>
+<table><tr><th>Entry</th><th>Paper</th><th>State</th></tr>
+<tr><td>Packets (dehn-packets-lean)</td><td>#117, #119</td><td>registered 26 Nov</td></tr>
+<tr><td>Fair dice from curvature (Alexandrov)</td><td>#121</td><td>registered 26 Nov</td></tr>
+<tr><td>Which Platonic solids fill space (Aristotle)</td><td>#122</td><td>submitted 26 Nov; registration still to confirm</td></tr>
+<tr><td>Planes through the centre of the permutohedron</td><td>#120</td><td>registered 27 Nov</td></tr>
+<tr><td>Loop Equality, length 18; length 20</td><td>#102, #125</td><td>both registered (3 and 4 Dec)</td></tr>
+<tr><td>Every c/h stacking of diamond (42 theorems)</td><td>#127</td><td>registered 4 Dec</td></tr>
+<tr><td>Heptahedra skins as carbon cages, with the vertex-star law (63 theorems)</td><td>#126</td><td>registered 5 Dec</td></tr>
+<tr><td>Goldberg's pentahedra, all 19 families (80 axiom checks)</td><td>#129</td><td>registered 7 Dec (000062)</td></tr>
+<tr><td>Yantra; Grünbaum k = 10; Dehn–Hadwiger 4D; others</td><td>earlier</td><td>registered (site buttons on all)</td></tr></table>
+
+<h2>3. In Lean, not yet on Palomar</h2>
+<table><tr><th>#</th><th>Result</th><th>Home</th><th>Interest</th><th>State</th></tr>
+<tr><td>A</td><td>Ice: keep-and-swap labellings on a stacking's bond graph are exactly the h/c words (with converse and a negative control)</td><td>ice paper</td><td>medium (honest scope: the bond graph is a hypothesis)</td><td>built, axioms propext only; entry not packaged</td></tr>
+<tr><td>B</td><td>Metal key: the marked close-packed pieces exclude the tilted placements</td><td>metal paper (draft)</td><td>low alone</td><td>built, no axioms; paper not ready</td></tr>
+<tr><td>C</td><td>Lattice cells, Theorem 2's count: a free action of a group of four leaves at most k/2 kinds per face pair, E/2 in all</td><td>lattice-cell paper</td><td>low alone (elementary)</td><td>built today, standard axioms, negative control proved</td></tr></table>
+
+<h2>4. Proved or exact, not yet in Lean (ranked)</h2>
+<table><tr><th>#</th><th>Result</th><th>Home</th><th>Interest</th><th>Effort</th></tr>
+<tr><td>1</td><td>Goldberg's hexahedra (Part II): 26 certificates already exact; the Part I framework carries over</td><td>Part II</td><td>high (follows a registered entry)</td><td>medium</td></tr>
+<tr><td>2</td><td>The vertex stars carry the stacking letter: T and O heptahedra unchanged by a 60° turn, only the vertex stars change</td><td>#127 v2</td><td>high</td><td>medium</td></tr>
+<tr><td>3</td><td>The C60 bond law: ratio (3 − φ)/t exact; equal bonds give the rhombic triacontahedron; real C60 at t = (3 − φ)·139/145</td><td>#126 next</td><td>high (new; DICTO 6 Dec: "with more Lean and Palomar")</td><td>small–medium</td></tr>
+<tr><td>4</td><td>Three heptahedra make one convex 11-faced solid that fills space (#127 Theorem 5)</td><td>#127 v2</td><td>medium</td><td>medium</td></tr>
+<tr><td>5</td><td>TRD twist: 36 heptahedra kept under a 60° turn, 12 new at the turning plane</td><td>#127 v2</td><td>medium</td><td>small</td></tr>
+<tr><td>6</td><td>Ice key on real contacts: bump of the own letter meets socket at every sideways bond (now a written argument; sampled check on 57 contacts)</td><td>ice paper</td><td>medium (joins A)</td><td>small</td></tr>
+<tr><td>7</td><td>#126 Theorem 8 chiral classes (C140, C260, C380) as their own entry</td><td>#126</td><td>high</td><td>medium (engineering: 43.9 GB)</td></tr>
+<tr><td>8</td><td>Class of a sphere triangulation in general (M2)</td><td>#126</td><td>high</td><td>large</td></tr></table>
+
+<h2>5. Waiting on you</h2>
+<p>(a) The goldberg-revisited-lean repository's GitHub build fails for lack of runner memory, not proofs (since 6 December); the fix is the length-20 entry's swap setting, a commit to that public repository. (b) #122's registration line, if you have it. (c) Palomar ids into the Concordance and #129's next version (routine, no decision).</p>
+
+<h2>6. Decisions (say no by number; the rest go ahead)</h2>
+<ol>
+<li>Package A (the ice rule, with 6 added) as a Palomar entry now, to submit together with the ice paper at its release (paper and Lean at one commit).</li>
+<li>No standalone entries for B and C (too elementary alone): C joins the lattice-cell paper's Lean section; B waits for the metal paper.</li>
+<li>Commit the swap fix to goldberg-revisited-lean so its public build passes (5 (a)).</li>
+<li>Next large Lean project: Goldberg Part II (item 1), same route as Part I: Lean, comparator gate, paper, Palomar.</li>
+<li>Alongside it, small: the C60 bond law (item 3) for #126's next version and an update of its entry.</li>
+<li>Items 2, 4 and 5 go into #127 v2's entry as one batch; items 7 and 8 wait.</li>
+</ol>
+<p style="font-size:8pt">Sources: open-work (Lean and Palomar lines, 4–8 December), studies 2026-12-04-star-law, 2026-12-07-ice-heptahedra, 2026-12-07-metal-stacking-key, 2026-12-07-parallelohedra-map, 2026-12-05-goldberg-revisited, job logs star-tile and l20-palomar2 (both ended 4 December, FINAL ok).</p>
+</body></html>
