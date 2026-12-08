@@ -12,15 +12,7 @@ p.refs{font-size:8.6pt}</style>
 <img class="logo" src="../dicto-logo.png" alt="DICTO">
 <h1>A Key for the Close-Packed Stackings<br><span style="font-size:0.72em;font-weight:normal">The Rhombic and Trapezo-Rhombic Dodecahedra, Marked on Two Face Classes, Assemble Exactly the Close-Packed Stackings</span></h1>
 <div class="meta"><b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
-Draft · 8 December 2026 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-metal-stacking-lean (commit LEANCOMMIT, fixed) · with Claude (Anthropic).</div>
-<div class="status"><b>Status (draft notes, deleted at publication).</b> Third draft: DICTO's six points of 8 December (exact key,
-minimality, real metals, heptahedra, Bain path, rigidity) and every finding of the independent review of the second draft. Satellite of
-"DICTO Heptahedra Build Every Crystal Lattice". Study 2026-12-08-metal-additions: every script exact and ending FINAL ok with controls.
-Lean entry prepared locally (gate A passed, one commit, not pushed); LEANCOMMIT to be replaced at release by the pushed commit.
-Corrections to the first draft and its study, in the text below: the dot sits on an <i>obtuse</i> corner (the apex); the equator colour
-alone leaves 360 tilted placements, not 288; "equator colour + dot" at the ideal ratio is <i>not</i> a faithful key (72 tilted placements
-remain); "real hexagonal metals supply the tuning" is withdrawn. Second-draft claim withdrawn after an exact test: a single arrow on every
-face does <i>not</i> do all three jobs (§3).</div>
+Paper #133 · Version 1 · 8 December 2026 · DICTO DOI: 10.5281/zenodo.24973586 (all versions: 10.5281/zenodo.24973585) · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-metal-stacking-lean (commit cf5b069, fixed) · with Claude (Anthropic).</div>
 
 <p><b>Known, new, and the question.</b> In a close-packed stacking (fcc, hcp and every mixture, written as a word in h and c after
 Jagodzinski [1]) the cell of an atom is the rhombic dodecahedron (RD) in a c layer and the trapezo-rhombic dodecahedron (TRD) in an h
@@ -149,7 +141,7 @@ a covering), so two whole layers at one height would overlap: each height carrie
 height and of sites by one triangular lattice well defined, which the Lean model presupposes. (3) Upper and lower faces join a cell
 to the layers above and below it, over different positions; an RD (turned) has them over two different positions and a TRD (mirrored) over
 the same one, so each cell is the cell of its layer's letter. (4) The rest is combinatorics, machine-checked in Lean 4 with Mathlib
-(entry https://github.com/DICTOR-Master/dicto-metal-stacking-lean, commit LEANCOMMIT, fixed; standard axioms only, three kernels):</p>
+(entry https://github.com/DICTOR-Master/dicto-metal-stacking-lean, commit cf5b069, fixed; standard axioms only, three kernels):</p>
 <pre class="lean">theorem assembly_is_stacking (pos : ℤ → ℤ × ℤ → ZMod 3) (τ : ℤ → ℤ × ℤ → Bool)
     (hpos : ∀ i p q, tri p q → pos i p = pos i q)
     (hstep : ∀ i p, pos (i + 1) p ≠ pos i p)

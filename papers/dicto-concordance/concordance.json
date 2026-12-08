@@ -1306,6 +1306,22 @@
    "notes": [
     "Thm 1 Frustruus (D0, Sunstar) 314/3 - 2 sqrt5; Thm 2 parts law (contact directions separate the sphere; Euler); golden + stellation cycle tables (120 rooms/pair, sum (phi^9-1) vol I); Thm 4 twisted graphene room kinds (N+8)/6, (N+8)/12 when 3|r; NW/KS approximant counts; Thm 5 nonzero Dehn invariant: no room is a union of DICTO heptahedra or self-tiling polyhedra; Thm 6 eight golden pairs: no 31-plane mixtures. Open: mixtures for the other pairs."
    ]
+  },
+  "133": {
+   "title": "A Key for the Close-Packed Stackings",
+   "doi": "24973585",
+   "date": "2026-12-08",
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "24973586",
+   "palomar": {
+    "status": "entry ready (public, cf5b069; gate A on aa0c078, Lean files unchanged); DICTO to post the note",
+    "repository": "https://github.com/DICTOR-Master/dicto-metal-stacking-lean",
+    "repository_commit": "cf5b069"
+   },
+   "notes": [
+    "1368 placements (936 tilted); three jobs; edge pair + dot key; stretched: dot alone, no linear map replaces it; Theorem 6 rigidity with Lean core (12 theorems); real metals mapped; heptahedra 1/3/3 shapes; Bain/NW/KS; arrow alone not faithful (withdrawn)."
+   ]
   }
  },
  "strands": [
@@ -2146,7 +2162,8 @@
     {
      "n": "131",
      "adds": "four oxygen cells build every ice stacking, each fixed by two letters (Theorem 1); the hexagonal-ice cell is the three-heptahedra solid; keep and swap on the bond graph admit exactly the stacking words (Theorem 4, machine-checked); 8 heptahedron shapes and 16 keyed kinds; Palomar entry ready for DICTO to submit."
-    }
+    },
+    "133"
    ],
    "links": [
     "Drafts (8 Dec 2026, not released): A Key for the Close-Packed Stackings (the rhombic and trapezo-rhombic dodecahedra marked on two face classes assemble exactly the stackings of the metals), satellite of #130.",
@@ -13880,6 +13897,14 @@
    "doi": "10.5281/zenodo.24972605",
    "concept": "10.5281/zenodo.24972604",
    "adds": "new paper: Cellular- and Network-Frustruus, parts law, twisted-graphene room kinds, Dehn obstructions"
+  },
+  {
+   "date": "2026-12-08",
+   "paper": "#133 A Key for the Close-Packed Stackings",
+   "version": 1,
+   "doi": "10.5281/zenodo.24973586",
+   "concept": "10.5281/zenodo.24973585",
+   "adds": "new paper: exact placement census, three-job key, rigidity, Lean core, real metals"
   }
  ],
  "status_box": [

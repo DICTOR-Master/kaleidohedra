@@ -1,0 +1,74 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "version": "1",
+ "publication_date": "2026-12-08",
+ "title": "A Key for the Close-Packed Stackings: The Rhombic and Trapezo-Rhombic Dodecahedra, Marked on Two Face Classes, Assemble Exactly the Close-Packed Stackings",
+ "description": "<p>In a close-packed stacking (fcc, hcp and every mixture, a word in h and c) each atom's cell is the rhombic dodecahedron in a c layer and the trapezo-rhombic dodecahedron in an h layer. We enumerate exactly every face-to-face placement of one cell on a copy of itself or of the other: 1368 placements, 936 tilting the layers. Any marking that forbids the tilted placements while keeping every real contact must do three jobs; at the ideal ratio two marked face classes are needed, and in a lattice stretched along its axis a single dot suffices, which no linear map can replace. With such a key every face-to-face tiling of space by the two cells is a close-packed stacking, every word occurring (rigidity proved); the combinatorial core is machine-checked in Lean 4 (public companion repository). Observed metal stackings (hcp, fcc, double hexagonal, samarium, low-temperature Li and Na) and stacking faults are mapped to their words from the sources; cut as in #126 the cells need 1, 3 or 3 heptahedron shapes for fcc, hcp and mixed stackings; along the Bain path the carried cell is not bcc's truncated octahedron.</p><p>The aim and the names are DICTO's; computations and proofs with Claude (Anthropic). Scripts, exact checks and data are attached.</p>",
+ "keywords": [
+  "DICTO",
+  "close-packed stacking",
+  "rhombic dodecahedron",
+  "trapezo-rhombic dodecahedron",
+  "matching rule",
+  "polytypes",
+  "stacking faults",
+  "Bain path",
+  "Lean 4",
+  "space-filling polyhedra"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C22: Tilings in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 82D25: Crystals",
+   "identifier": "https://zbmath.org/classification/?q=cc:82D25",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/dicto-metal-stacking-lean/tree/cf5b069",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.24962888",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24698637",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24972604",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ]
+}
