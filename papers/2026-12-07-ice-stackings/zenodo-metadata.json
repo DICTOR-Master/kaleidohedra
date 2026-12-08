@@ -11,10 +11,10 @@
  "language": "eng",
  "license": "cc-by-sa-4.0",
  "access_right": "open",
- "version": "1",
- "publication_date": "2026-12-08",
+ "version": "2",
+ "publication_date": "2026-12-09",
  "title": "Four Cells Build Every Ice Stacking: DICTO Heptahedra, a Keep-and-Swap Rule, and a Key That Fits Only the Contacts of Real Ice",
- "description": "<p>The stacking of ordinary ice is a word in h and c. We show, exactly, that in every cubic/hexagonal stacking the Voronoi cell of an oxygen depends only on two letters, so four cells occur (Theorem 1, by exhaustive enumeration with a distance certificate), with exact volumes; that the hexagonal-ice cell is DICTO's three-heptahedra solid, three of the space-filling heptahedra of #126, by a similarity of ratio 2/3; that the cells obey a contact rule, keep along vertical bonds and swap across sideways bonds, whose labellings on a stacking's bond graph are exactly the h/c words (Theorem 4, machine-checked in Lean 4 on the bond graph of every stacking, with words matched one to one to stackings); and that a key of bumps and sockets on the cells' real hexagon corners fits exactly the real contacts. Cut as in #126 the cells need 8 shapes and 16 keyed kinds. Whether keyed cells can only assemble into real ice is left open.</p><p>The question and the names are DICTO's; computations and proofs with Claude (Anthropic). Scripts, exact checks, Lean files and figures are attached.</p>",
+ "description": "<p>The stacking of ordinary ice is a word in h and c. We show, exactly, that in every cubic/hexagonal stacking the Voronoi cell of an oxygen depends only on two letters, so four cells occur (Theorem 1, by exhaustive enumeration with a distance certificate), with exact volumes; that the hexagonal-ice cell is DICTO's three-heptahedra solid, three of the space-filling heptahedra of #126, by a similarity of ratio 2/3; that the cells obey a contact rule, keep along vertical bonds and swap across sideways bonds, whose labellings on a stacking's bond graph are exactly the h/c words (Theorem 4, machine-checked in Lean 4 on the bond graph of every stacking, with words matched one to one to stackings); and that a key of bumps and sockets on the cells' real hexagon corners fits exactly the real contacts. Cut as in #126 the cells need 8 shapes and 16 keyed kinds. Version 2 proves rigidity: every face-to-face tiling of space by the four keyed cells is an ice stacking (Theorem 7), from an exact census of all 3696 placements (Proposition 6); the key admits exactly 24 eclipsed non-real contacts, which a tiling excludes. Machine-checked from the cells' exact coordinates in Lean (with the close-packed case of #133).</p><p>The question and the names are DICTO's; computations and proofs with Claude (Anthropic). Scripts, exact checks, Lean files and figures are attached.</p>",
  "keywords": [
   "DICTO",
   "ice",
@@ -63,6 +63,17 @@
    "identifier": "10.5281/zenodo.24962886",
    "relation": "references",
    "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/dicto-keyed-stackings-lean/tree/40d01d2",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.24973585",
+   "relation": "references",
+   "scheme": "doi"
   }
- ]
+ ],
+ "notes": "Version 2 (9 December 2026): Proposition 6 (placement census), Theorem 7 (rigidity: every face-to-face tiling by the keyed cells is an ice stacking), Remark 8 (edge mark), Figure 8; machine-checked in the Lean entry dicto-keyed-stackings-lean (40d01d2). Version 1 (8 December 2026) left rigidity open."
 }

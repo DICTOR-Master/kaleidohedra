@@ -13,14 +13,7 @@ p.refs{font-size:8.6pt}</style>
 <h1>Four Cells Build Every Ice Stacking<br><span style="font-size:0.72em;font-weight:normal">DICTO Heptahedra, a Keep-and-Swap Rule, and a Key That Fits Only the Contacts of Real Ice</span></h1>
 <div class="meta">
 <b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
-Paper #131 · Version 2 · 9 December 2026 (Version 1: 8 December 2026, 10.5281/zenodo.24962889) · DICTO DOI (all versions): 10.5281/zenodo.24962888 · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-keyed-stackings-lean (commit LEANCOMMIT, fixed); earlier word-level entry: https://github.com/DICTOR-Master/dicto-ice-stacking-lean (commit d83aeb7, fixed) · with Claude (Anthropic).</div>
-<div class="status"><b>Status (draft for DICTO's read; delete at publication).</b> <b>New in Version 2:</b> §7 Rigidity (Proposition 6,
-the census of all 3696 face-to-face placements; the 24 eclipsed placements the key admits and why no tiling contains them; Theorem 7;
-Remark 8 on the optional edge mark; Figure 8); the machine-checked version (new Lean entry, §7); §5 "Open: rigidity" replaced by a pointer to §7; the
-opening paragraph, the Theorem 4 paragraph, Contributions and Open updated to match; Scope is now §8; reference [16] (#130), cited in Version 1 but missing from its list, added, with [17] (#133). Routed from the Concordance: the one
-waiting item for #131 (ice rigidity, study 2026-12-08-ice-rigidity) is applied; no corrections or credits were waiting. <b>Awaits DICTO:</b>
-(1) the new entry's repository name (dicto-keyed-stackings-lean is a placeholder), its push and its fixed commit (LEANCOMMIT in the meta line
-and §7); (2) the numbers Proposition 4 and Theorem 4 are shared, as in Version 1, and kept so that citations hold; (3) your read.</div>
+Paper #131 · Version 2 · 9 December 2026 (Version 1: 8 December 2026, 10.5281/zenodo.24962889) · DICTO DOI (all versions): 10.5281/zenodo.24962888 · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-keyed-stackings-lean (commit 40d01d2, fixed); earlier word-level entry: https://github.com/DICTOR-Master/dicto-ice-stacking-lean (commit d83aeb7, fixed) · with Claude (Anthropic).</div>
 
 <p><b>Known, new, and the question.</b> Ordinary ice is a stack of puckered layers of hexagonal rings, each layer placed on the one below in
 one of two ways: hexagonal stacking (ice Ih) or cubic stacking (ice Ic). Ice crystallised from supercooled water, and ice grown from the
@@ -265,7 +258,7 @@ the four cells on that triangle overlaps B, exactly. (c) The edge mark of Remark
 twice, inner stroke A's edge, outer stroke B's, thick where marked. In the real contact every marked edge meets an unmarked one; in the
 eclipsed placement marked meets marked (<code>figs_v2_rigidity.py</code>, exact checks; drawing in floating point).</figcaption></figure>
 <p><b>Machine-checked.</b> The placement counts of Proposition 6 (all placements and those the key admits) and Theorem 7 are proved in Lean 4 with Mathlib (standard axioms only, no <code>sorry</code>) in
-the entry https://github.com/DICTOR-Master/dicto-keyed-stackings-lean (commit LEANCOMMIT, fixed), which proves the same for the close-packed
+the entry https://github.com/DICTOR-Master/dicto-keyed-stackings-lean (commit 40d01d2, fixed), which proves the same for the close-packed
 cells of #133 (<code>metal_census</code>, <code>metal_contact</code>, <code>metal_tiling_is_stacking</code>). The model: points in the
 coordinates of §1, the real point being (x, √3 y, √(2/3) z), with the exact corners integers in units of 1/24; a motion is x ↦ Lx + T with
 L preserving the metric diag(1, 3, 2/3), that is, any isometry, proper or improper; a keyed cell is the intersection of the bisector
