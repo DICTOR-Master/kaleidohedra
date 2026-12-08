@@ -7591,6 +7591,11 @@
     "result": "Figure 6 card: '84 = 60 + 6·4' read as 6.4 (DICTO 8 Dec); corrected to '60 + 6 × 4' (figures/lattice-frank-kasper-v2.png)",
     "study": "2026-12-08-lattice-cell-figures",
     "goes_to": "#130 next version (swap Figure 6 for the v2 card)"
+   },
+   {
+    "result": "Naming: the fifth Fedorov cell type is called 'box' in #130; use Fedorov's classical 'parallelepiped' ('cuboid' for the right-angled sample) in text, census table and Figure 2's card",
+    "study": "chat 2026-12-08 (DICTO asked where 'box' comes from)",
+    "goes_to": "#130 next version"
    }
   ]
  },
