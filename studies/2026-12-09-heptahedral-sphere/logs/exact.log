@@ -1,0 +1,17 @@
+f = 1: 1 face orbits -> 1 kinds exactly (sphere.py: 1); orbits merged: []; achiral per kind [True] (sphere.py [True])
+  1 vertex orbits, degrees [5]: stars pairwise not congruent (exact): True
+  pit pieces pairwise not congruent (exact): True
+  S: in/circ = sqrt(30*sqrt(5) + 75)/15 = 0.794654472291766 (sphere.py 0.794654472291766)
+  H (truncated icosahedron): pentagon plane sqrt(5)/15 + 2/3 R, hexagon plane (sqrt(30) + 3*sqrt(6))/(6*sqrt(sqrt(5) + 5)) R; in/circ = (sqrt(30) + 21*sqrt(6))*sqrt(9*sqrt(5) + 29)/436 = 0.914958381742616
+  body / hull = 320/319 - 8*sqrt(5)/319 = 0.9470578564 (sphere.py 0.9470578564; #126: 94.71%)
+f = 2: 2 face orbits -> 2 kinds exactly (sphere.py: 2); orbits merged: []; achiral per kind [True, True] (sphere.py [True, True])
+  2 vertex orbits, degrees [5, 6]: stars pairwise not congruent (exact): True
+  pit pieces pairwise not congruent (exact): True
+  S: in/circ = (2*sqrt(3) + sqrt(15))*sqrt(521*sqrt(5) + 1165)/(3*(4*sqrt(5) + 9)*sqrt(11*sqrt(5) + 25)) = 0.934172358962716 (sphere.py 0.934172358962716)
+f = 3: 3 face orbits -> 2 kinds exactly (sphere.py: 2); orbits merged: [[1, 2]]; achiral per kind [True, True] (sphere.py [True, True])
+  3 vertex orbits, degrees [5, 6, 6]: stars pairwise not congruent (exact): True
+  pit pieces pairwise not congruent (exact): True
+f = 4: 5 face orbits -> 5 kinds exactly (sphere.py: 5); orbits merged: []; achiral per kind [False, True, True, True, True] (sphere.py [False, True, True, True, True])
+  4 vertex orbits, degrees [5, 6, 6, 6]: stars pairwise not congruent (exact): True
+  pit pieces pairwise not congruent (exact): True
+FINAL ok

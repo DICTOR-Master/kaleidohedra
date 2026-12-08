@@ -1,0 +1,97 @@
+  ok   control cube: 24 pieces, 1 kind, achiral 
+  ok   control RD: 48 pieces, 1 kind, chiral 
+=== f = 1
+  ok   hepta key constant on each face orbit (symmetry) 
+  ok   kind 1: transposition test agrees with a reflection of I_h fixing the face defect 0.0
+  heptahedra 20 kinds 1 [(20, 1, 'achiral')] smallest gap between kind keys (1e-30 units): None
+  ok   every star has volume (1/27) of its tetrahedra 
+  ok   every pit piece: its faces through a = 2X/3 are exactly the k body walls 
+  ok   star and pit invariants constant on vertex orbits (symmetry) 
+  ok   star kinds = vertex orbits; every vertex lies on a mirror of I_h (stars and pits achiral) 
+  fillers S [{'degree': 5, 'count': 12, 'convex': True}]
+  fillers H [{'degree': 5, 'count': 12, 'faces': [3, 3, 3, 3, 3, 5]}]
+  ok   every heptahedron has 8/9 of its tetrahedron 
+  ok   S: outside = P_f, flat triangles, none coplanar with a neighbour 
+  ok   S: heptahedra + stars = volume of P_f 17.453559924999 vs 17.453559924999
+  ok   H: the hull corners are the 60 f^2 points (2A + B)/3 
+  ok   H: every outside face of the hull is planar at 50 digits face sizes {5: 12, 6: 20}
+  ok   H: heptahedra + pit pieces = volume of the hull of the body 16.381549854259 vs 16.381549854259
+  ok   negative control: pit pieces taken with the tip X do not fit (volume sum off) 
+  ok   negative control: the body alone is not its hull (pits present) body = 0.947058 of its hull
+  S: {'pieces': 32, 'kinds': 2, 'outside_faces': {3: 20}, 'in_circ': 0.7946544722917661, 'sphericity': 0.9393256515676356, 'vol_over_ball': 0.6054613829125256}
+  H: {'pieces': 32, 'kinds': 2, 'outside_faces': {5: 12, 6: 20}, 'in_circ': 0.9149583817426158, 'sphericity': 0.966621895118142, 'vol_over_ball': 0.8674140234074154}
+  body/hull 0.947058
+  ok   #126 control: 20 heptahedra, 1 kind, with a mirror plane 
+  ok   #126 control: body hull = truncated icosahedron (20 hexagons, 12 pentagons, one edge length) 
+  ok   #126 control: pit depth R/(3 sqrt5) 0.1490711985
+  ok   #126 control: body fills 94.71% of its hull 94.7058%
+=== f = 2
+  ok   hepta key constant on each face orbit (symmetry) 
+  ok   kind 1: transposition test agrees with a reflection of I_h fixing the face defect 0.0
+  ok   kind 2: transposition test agrees with a reflection of I_h fixing the face defect 0.0
+  heptahedra 80 kinds 2 [(20, 1, 'achiral'), (60, 1, 'achiral')] smallest gap between kind keys (1e-30 units): 150632554050411130263410324489
+  ok   every star has volume (1/27) of its tetrahedra 
+  ok   every pit piece: its faces through a = 2X/3 are exactly the k body walls 
+  ok   star and pit invariants constant on vertex orbits (symmetry) 
+  ok   star kinds = vertex orbits; every vertex lies on a mirror of I_h (stars and pits achiral) 
+  fillers S [{'degree': 5, 'count': 12, 'convex': True}, {'degree': 6, 'count': 30, 'convex': True}]
+  fillers H [{'degree': 5, 'count': 12, 'faces': [3, 3, 3, 3, 3, 5]}, {'degree': 6, 'count': 30, 'faces': [3, 3, 3, 3, 3, 3, 4, 4]}]
+  ok   every heptahedron has 8/9 of its tetrahedron 
+  ok   S: outside = P_f, flat triangles, none coplanar with a neighbour 
+  ok   S: heptahedra + stars = volume of P_f 25.178926680016 vs 25.178926680016
+  ok   H: the hull corners are the 60 f^2 points (2A + B)/3 
+  ok   H: every outside face of the hull is planar at 50 digits face sizes {4: 60, 5: 12, 6: 80}
+  ok   H: heptahedra + pit pieces = volume of the hull of the body 24.761098641547 vs 24.761098641547
+  ok   negative control: pit pieces taken with the tip X do not fit (volume sum off) 
+  ok   negative control: the body alone is not its hull (pits present) body = 0.903888 of its hull
+  S: {'pieces': 122, 'kinds': 4, 'outside_faces': {3: 80}, 'in_circ': 0.9341723589627157, 'sphericity': 0.9842759483791438, 'vol_over_ball': 0.8734532000030631}
+  H: {'pieces': 122, 'kinds': 4, 'outside_faces': {4: 60, 5: 12, 6: 80}, 'in_circ': 0.9668104572149788, 'sphericity': 0.9920915361624072, 'vol_over_ball': 0.9521718025443275}
+  body/hull 0.903888
+=== f = 3
+  ok   hepta key constant on each face orbit (symmetry) 
+  ok   kind 1: transposition test agrees with a reflection of I_h fixing the face defect 0.0
+  ok   kind 2: transposition test agrees with a reflection of I_h fixing the face defect 0.0
+  heptahedra 180 kinds 2 [(120, 2, 'achiral'), (60, 1, 'achiral')] smallest gap between kind keys (1e-30 units): 87828638827027368519623645996
+  ok   every star has volume (1/27) of its tetrahedra 
+  ok   every pit piece: its faces through a = 2X/3 are exactly the k body walls 
+  ok   star and pit invariants constant on vertex orbits (symmetry) 
+  ok   star kinds = vertex orbits; every vertex lies on a mirror of I_h (stars and pits achiral) 
+  fillers S [{'degree': 5, 'count': 12, 'convex': True}, {'degree': 6, 'count': 60, 'convex': True}, {'degree': 6, 'count': 20, 'convex': True}]
+  fillers H [{'degree': 5, 'count': 12, 'faces': [3, 3, 3, 3, 3, 5]}, {'degree': 6, 'count': 60, 'faces': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}, {'degree': 6, 'count': 20, 'faces': [3, 3, 3, 3, 3, 3, 6]}]
+  ok   every heptahedron has 8/9 of its tetrahedron 
+  ok   S: outside = P_f, flat triangles, none coplanar with a neighbour 
+  ok   S: heptahedra + stars = volume of P_f 27.124301978056 vs 27.124301978056
+  ok   H: the hull corners are the 60 f^2 points (2A + B)/3 
+  ok   H: every outside face of the hull is planar at 50 digits face sizes {3: 240, 5: 12, 6: 200}
+  ok   H: heptahedra + pit pieces = volume of the hull of the body 26.909842184162 vs 26.909842184162
+  ok   negative control: pit pieces taken with the tip X do not fit (volume sum off) 
+  ok   negative control: the body alone is not its hull (pits present) body = 0.895973 of its hull
+  S: {'pieces': 272, 'kinds': 5, 'outside_faces': {3: 180}, 'in_circ': 0.9716470149676633, 'sphericity': 0.993080904916059, 'vol_over_ball': 0.9409379780825025}
+  H: {'pieces': 272, 'kinds': 5, 'outside_faces': {3: 240, 5: 12, 6: 200}, 'in_circ': 0.9850396798664708, 'sphericity': 0.9965215149370587, 'vol_over_ball': 0.9726334277364537}
+  body/hull 0.895973
+=== f = 4
+  ok   hepta key constant on each face orbit (symmetry) 
+  ok   kind 1: transposition test agrees with a reflection of I_h fixing the face defect 0.0
+  ok   kind 2: transposition test agrees with a reflection of I_h fixing the face defect 1.6e-50
+  ok   kind 3: transposition test agrees with a reflection of I_h fixing the face defect 0.00435
+  ok   kind 4: transposition test agrees with a reflection of I_h fixing the face defect 0.0
+  ok   kind 5: transposition test agrees with a reflection of I_h fixing the face defect 0.0
+  heptahedra 320 kinds 5 [(20, 1, 'achiral'), (60, 1, 'achiral'), (120, 1, 'chiral 60R+60L'), (60, 1, 'achiral'), (60, 1, 'achiral')] smallest gap between kind keys (1e-30 units): 13903818053091573211143703229
+  ok   every star has volume (1/27) of its tetrahedra 
+  ok   every pit piece: its faces through a = 2X/3 are exactly the k body walls 
+  ok   star and pit invariants constant on vertex orbits (symmetry) 
+  ok   star kinds = vertex orbits; every vertex lies on a mirror of I_h (stars and pits achiral) 
+  fillers S [{'degree': 5, 'count': 12, 'convex': True}, {'degree': 6, 'count': 60, 'convex': True}, {'degree': 6, 'count': 30, 'convex': True}, {'degree': 6, 'count': 60, 'convex': True}]
+  fillers H [{'degree': 5, 'count': 12, 'faces': [3, 3, 3, 3, 3, 5]}, {'degree': 6, 'count': 60, 'faces': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}, {'degree': 6, 'count': 30, 'faces': [3, 3, 3, 3, 3, 3, 4, 4]}, {'degree': 6, 'count': 60, 'faces': [3, 3, 3, 3, 3, 3, 3, 3, 4]}]
+  ok   every heptahedron has 8/9 of its tetrahedron 
+  ok   S: outside = P_f, flat triangles, none coplanar with a neighbour 
+  ok   S: heptahedra + stars = volume of P_f 27.851125098383 vs 27.851125098383
+  ok   H: the hull corners are the 60 f^2 points (2A + B)/3 
+  ok   H: every outside face of the hull is planar at 50 digits face sizes {3: 360, 4: 120, 5: 12, 6: 320}
+  ok   H: heptahedra + pit pieces = volume of the hull of the body 27.721175708685 vs 27.721175708685
+  ok   negative control: pit pieces taken with the tip X do not fit (volume sum off) 
+  ok   negative control: the body alone is not its hull (pits present) body = 0.893056 of its hull
+  S: {'pieces': 482, 'kinds': 9, 'outside_faces': {3: 320}, 'in_circ': 0.9822469463768461, 'sphericity': 0.9961159949222611, 'vol_over_ball': 0.9661513634008558}
+  H: {'pieces': 482, 'kinds': 9, 'outside_faces': {3: 360, 4: 120, 5: 12, 6: 320}, 'in_circ': 0.989318636078826, 'sphericity': 0.9979873548876242, 'vol_over_ball': 0.9825633955686494}
+  body/hull 0.893056
+FINAL ok

@@ -1,0 +1,472 @@
+{
+ "1": {
+  "f": 1,
+  "heptahedra": 20,
+  "hepta_kinds": [
+   {
+    "count": 20,
+    "achiral": true,
+    "right": 20,
+    "left": 0,
+    "orbits": 1,
+    "face_edges": [
+     1.051462,
+     1.051462,
+     1.051462
+    ]
+   }
+  ],
+  "vertices": 12,
+  "vertex_orbits": 1,
+  "fill": {
+   "S": [
+    {
+     "degree": 5,
+     "count": 12,
+     "convex": true
+    }
+   ],
+   "H": [
+    {
+     "degree": 5,
+     "count": 12,
+     "faces": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  "S": {
+   "pieces": 32,
+   "kinds": 2,
+   "outside_faces": {
+    "3": 20
+   },
+   "in_circ": 0.7946544722917661,
+   "sphericity": 0.9393256515676356,
+   "vol_over_ball": 0.6054613829125256
+  },
+  "H": {
+   "pieces": 32,
+   "kinds": 2,
+   "outside_faces": {
+    "5": 12,
+    "6": 20
+   },
+   "in_circ": 0.9149583817426158,
+   "sphericity": 0.966621895118142,
+   "vol_over_ball": 0.8674140234074154
+  },
+  "body_over_hull": 0.9470578563636415,
+  "R": 1.902113032590307,
+  "circH_over_R": 0.8685143369890544,
+  "inS_over_R": 0.7946544722917661,
+  "inH_over_R": 0.7946544722917661
+ },
+ "2": {
+  "f": 2,
+  "heptahedra": 80,
+  "hepta_kinds": [
+   {
+    "count": 20,
+    "achiral": true,
+    "right": 20,
+    "left": 0,
+    "orbits": 1,
+    "face_edges": [
+     0.618034,
+     0.618034,
+     0.618034
+    ]
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "right": 40,
+    "left": 20,
+    "orbits": 1,
+    "face_edges": [
+     0.546533,
+     0.546533,
+     0.618034
+    ]
+   }
+  ],
+  "vertices": 42,
+  "vertex_orbits": 2,
+  "fill": {
+   "S": [
+    {
+     "degree": 5,
+     "count": 12,
+     "convex": true
+    },
+    {
+     "degree": 6,
+     "count": 30,
+     "convex": true
+    }
+   ],
+   "H": [
+    {
+     "degree": 5,
+     "count": 12,
+     "faces": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      5
+     ]
+    },
+    {
+     "degree": 6,
+     "count": 30,
+     "faces": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4
+     ]
+    }
+   ]
+  },
+  "S": {
+   "pieces": 122,
+   "kinds": 4,
+   "outside_faces": {
+    "3": 80
+   },
+   "in_circ": 0.9341723589627157,
+   "sphericity": 0.9842759483791438,
+   "vol_over_ball": 0.8734532000030631
+  },
+  "H": {
+   "pieces": 122,
+   "kinds": 4,
+   "outside_faces": {
+    "4": 60,
+    "5": 12,
+    "6": 80
+   },
+   "in_circ": 0.9668104572149788,
+   "sphericity": 0.9920915361624072,
+   "vol_over_ball": 0.9521718025443275
+  },
+  "body_over_hull": 0.9038883324207848,
+  "R": 1.902113032590307,
+  "circH_over_R": 0.9662414716259055,
+  "inS_over_R": 0.9341723589627157,
+  "inH_over_R": 0.9341723589627157
+ },
+ "3": {
+  "f": 3,
+  "heptahedra": 180,
+  "hepta_kinds": [
+   {
+    "count": 120,
+    "achiral": true,
+    "right": 80,
+    "left": 40,
+    "orbits": 2,
+    "face_edges": [
+     0.403548,
+     0.412411,
+     0.412411
+    ]
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "right": 40,
+    "left": 20,
+    "orbits": 1,
+    "face_edges": [
+     0.348615,
+     0.348615,
+     0.403548
+    ]
+   }
+  ],
+  "vertices": 92,
+  "vertex_orbits": 3,
+  "fill": {
+   "S": [
+    {
+     "degree": 5,
+     "count": 12,
+     "convex": true
+    },
+    {
+     "degree": 6,
+     "count": 60,
+     "convex": true
+    },
+    {
+     "degree": 6,
+     "count": 20,
+     "convex": true
+    }
+   ],
+   "H": [
+    {
+     "degree": 5,
+     "count": 12,
+     "faces": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      5
+     ]
+    },
+    {
+     "degree": 6,
+     "count": 60,
+     "faces": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "degree": 6,
+     "count": 20,
+     "faces": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+     ]
+    }
+   ]
+  },
+  "S": {
+   "pieces": 272,
+   "kinds": 5,
+   "outside_faces": {
+    "3": 180
+   },
+   "in_circ": 0.9716470149676633,
+   "sphericity": 0.993080904916059,
+   "vol_over_ball": 0.9409379780825025
+  },
+  "H": {
+   "pieces": 272,
+   "kinds": 5,
+   "outside_faces": {
+    "3": 240,
+    "5": 12,
+    "6": 200
+   },
+   "in_circ": 0.9850396798664708,
+   "sphericity": 0.9965215149370587,
+   "vol_over_ball": 0.9726334277364537
+  },
+  "body_over_hull": 0.8959729485649266,
+  "R": 1.902113032590307,
+  "circH_over_R": 0.9864039335952203,
+  "inS_over_R": 0.9716470149676633,
+  "inH_over_R": 0.9716470149676633
+ },
+ "4": {
+  "f": 4,
+  "heptahedra": 320,
+  "hepta_kinds": [
+   {
+    "count": 20,
+    "achiral": true,
+    "right": 20,
+    "left": 0,
+    "orbits": 1,
+    "face_edges": [
+     0.32492,
+     0.32492,
+     0.32492
+    ]
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "right": 40,
+    "left": 20,
+    "orbits": 1,
+    "face_edges": [
+     0.312869,
+     0.312869,
+     0.32492
+    ]
+   },
+   {
+    "count": 120,
+    "achiral": false,
+    "right": 60,
+    "left": 60,
+    "orbits": 1,
+    "face_edges": [
+     0.294531,
+     0.298588,
+     0.312869
+    ]
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "right": 40,
+    "left": 20,
+    "orbits": 1,
+    "face_edges": [
+     0.294531,
+     0.294531,
+     0.295242
+    ]
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "right": 40,
+    "left": 20,
+    "orbits": 1,
+    "face_edges": [
+     0.253185,
+     0.253185,
+     0.295242
+    ]
+   }
+  ],
+  "vertices": 162,
+  "vertex_orbits": 4,
+  "fill": {
+   "S": [
+    {
+     "degree": 5,
+     "count": 12,
+     "convex": true
+    },
+    {
+     "degree": 6,
+     "count": 60,
+     "convex": true
+    },
+    {
+     "degree": 6,
+     "count": 30,
+     "convex": true
+    },
+    {
+     "degree": 6,
+     "count": 60,
+     "convex": true
+    }
+   ],
+   "H": [
+    {
+     "degree": 5,
+     "count": 12,
+     "faces": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      5
+     ]
+    },
+    {
+     "degree": 6,
+     "count": 60,
+     "faces": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "degree": 6,
+     "count": 30,
+     "faces": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4
+     ]
+    },
+    {
+     "degree": 6,
+     "count": 60,
+     "faces": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  "S": {
+   "pieces": 482,
+   "kinds": 9,
+   "outside_faces": {
+    "3": 320
+   },
+   "in_circ": 0.9822469463768461,
+   "sphericity": 0.9961159949222611,
+   "vol_over_ball": 0.9661513634008558
+  },
+  "H": {
+   "pieces": 482,
+   "kinds": 9,
+   "outside_faces": {
+    "3": 360,
+    "4": 120,
+    "5": 12,
+    "6": 320
+   },
+   "in_circ": 0.989318636078826,
+   "sphericity": 0.9979873548876242,
+   "vol_over_ball": 0.9825633955686494
+  },
+  "body_over_hull": 0.8930557600863407,
+  "R": 1.902113032590307,
+  "circH_over_R": 0.9928519594758584,
+  "inS_over_R": 0.9822469463768461,
+  "inH_over_R": 0.9822469463768461
+ }
+}
