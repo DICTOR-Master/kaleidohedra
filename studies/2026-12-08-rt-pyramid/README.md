@@ -90,3 +90,9 @@ tetrahedra that do not tile). Their Prop. 2.3 is the same local edge-angle argum
 no edge point inside a face): credit it. Not found anywhere: the RT centre pyramid (not a tetrahedron) and the fact that it does not
 tile; the centre cut of the RT into 120 heptahedra of one kind. Wikipedia "Space-filling polyhedron" notes Dehn-zero non-tilers exist
 (polycubes); MathWorld: Dehn zero necessary, not sufficient.
+
+## 9 Dec: chirality of the single pieces (scripts/rt_hepta_chirality.py, exact; log FINAL ok)
+Controls: the cube's piece is achiral (#126), the RD's piece is chiral (the app has its mirror twin). The RT's heptahedron is CHIRAL:
+the RT is built from 60 left- and 60 right-handed copies of one heptahedron (one shape, two hands). Consistent with the tiling: #126's
+space-filling uses each heptahedron with its flip, the point reflection in its box centre, which in 3D is a mirror image; so the tiling of a
+chiral piece uses both hands too. Wording for the paper: "one heptahedron, in both hands".
