@@ -50,7 +50,51 @@ interiors); the sitting cell equals the local Voronoi cell (box enumeration of s
 Memory/time (host, `build.sh`: 280 s cap, 10 GB cage): per-face check modules 31–57 s, peak 3.6–3.8 GB; counts module
 (MetalTheorem) ~35 s, 4.9 GB; all other modules < 10 s, ~3 GB.
 
-## Remaining (next milestones)
+## Milestone 2 (ice, #131 + study 2026-12-08-ice-rigidity) — DONE, 9-10 Dec
+Data (scripts/ice_data.py, FINAL ok): the four keyed oxygen cells (upper atoms; classes 1 nine-gon, 2 bare hexagon,
+3 slanted hexagon, 4 triangle; bump/socket codes 1/2 (h), 3/4 (c)); 16 windows `(up, r1, r2, r3)` (positions of the
+layers j-1, j+1, j+2, or j-2, j-1, j+1, relative to the atom's layer) with canonical motions (identity for the four
+prototype windows); keyed symmetry groups (6 each); closure across bond faces (2880 checks); the 24 eclipsed placements
+excluded: for each, a triangle face of A such that every placement of any cell on it has its atom elsewhere and the
+point 2/3 of the way from p's atom to q's atom lies strictly inside both placed cells (found in Python, checked by the
+kernel in `excluded`). scripts/ice_local.py (FINAL ok): local cells need squared radius 25/24 (one face neighbour lies at
+that distance); 48 redundant near sites, each with a Farkas certificate (three faces), checked in Lean (`farkasOK`).
+
+Lean (all standard axioms): `ice_census`, `ice_counts_*` (16 pairs, totals 3696 placements, 1464 admitted; on bond faces
+144 admitted, of which exactly 24 are excluded — cc·cc, cc·ch, ch·cc, ch·ch, 6 each, as ice_place.py), `ice_contact`,
+`ice_tiling_is_stacking`. Global argument: `stepI` (bond neighbours, the eclipsed placements refuted by
+`excluded_false`), bilayer lattice steps, `height_unique`, heights up and down, windows forced to
+`UwP/DwP` (chains of length two, as #131's proof), every copy sits at the nearest atom (finite search + the segment
+from the atom of the copy to its nearest atom), the cell equals the local cell (box enumeration + Farkas).
+Per-face kernel checks: 16 modules, 11-36 s, ≤ 4.4 GB (logs/ks-icechecks.log); full rebuild 34 modules ≤ 4.9 GB
+(logs/ks-rebuild.log); counts 2 modules, 46 s, ≤ 4.8 GB.
+
+## Milestone 3 (Palomar layout, Gate A)
+Layout as the Goldberg entry: library `KeyedStackings` with the one definitions module `KeyedStackings/Statement.lean`
+(verbatim copy of Challenge's block; `Motion.comp` renamed `compose` to avoid a name clash the compare script
+detects), Challenge.lean (768 lines, 26 theorems), Solution.lean (restates each theorem, proved by the library's
+primed theorem), comparator.json, formalization.yaml v0.4, README (with "Why it is of interest" answering the review,
+"Literature", the modelling notes), CI from the published Goldberg repository (memory headroom: swap + overcommit).
+Local commits on the host: faf563e, 8dcc50b. Gate A: scripts/ks-gate.sh (palomar_gate.sh + compare_statements +
+expected-fail checks lean/checks/*.lean + git clean); 5 comparator controls in scripts/ks-gate-controls.txt.
+
+**Gate A at 8dcc50b: FINAL ok** (logs/ks-gateA.log): Palomar metadata parser ok, README link ok, source rules ok
+(Challenge 768 lines), no native_decide; clean build 173 s on 6 cores (largest process 7.1 GB, cage peak 23.9 GB with
+Lake's parallel jobs); axioms 26/26 standard; comparator 1040 s, con-ron, NanoDa and the Lean kernel all accept;
+5/5 comparator controls rejected; compare_statements ok; 5/5 expected-fail checks fail (keyless tilted placements
+exist, the key alone admits eclipsed placements, a changed count, letters flipped/swapped); git clean.
+
+## Modelling notes (stated in README and formalization.yaml)
+- Face-to-face = every face of every copy is a face of another copy corner for corner (corner sets coincide); the
+  topological definition and the step from it are not formalised. Covering is not used (theorems hold for packings).
+- The conclusions use `localCell S ρ s` (sites within squared distance ρ: 1 metals, 25/24 ice); equality with the full
+  Voronoi cell is not formalised.
+- The converse "every stacking occurs" is NOT formalised. Precise blocker: it needs the Voronoi property of the cells
+  against all sites (Farkas certificates for the near sites of every 5-6-layer window and a bound for far ones), the
+  contacts across the ice cells' triangle faces for every window, and covering — a separate project of this size;
+  stopped as the coordinator allowed (9 Dec).
+
+## Earlier plan (milestone 1 notes)
 1. ICE (#131 + study 2026-12-08-ice-rigidity): cell data of the four keyed oxygen cells (16 windows), census
    (3696 placements, 432 real; 24 eclipsed bare-hexagon placements admitted), the exclusion of the 24 by interior
    witness points (ice_close.py's argument as kernel checks), bilayer step and the global theorem (nearest-site argument

@@ -78,7 +78,7 @@ theorem gR_expand (v u : E3) : gR (v - u) (v - u) = gR v v - 2 * gR u v + gR u u
 theorem cell_eq_localCell {P : ℤ → ZMod 3} {W : ℤ → Win} (k m n : ℤ) (hw : W k ∈ windows)
     (hup : P (k + 1) = P k + (W k).2) (hdn : P (k + -1) = P k + (W k).1) :
     (fun v => (metalSite P k m n).toE + (Kw (W k)).toFun v) '' (cellOf (wType (W k))).set =
-      localCell (metalSites P) (metalSite P k m n).toE := by
+      localCell (metalSites P) 1 (metalSite P k m n).toE := by
   set s := metalSite P k m n with hs
   set w := W k
   have hKt := (kw_facts hw).2.1
@@ -190,9 +190,9 @@ theorem sits_set {Ψ : Motion} {i : ι} {x : V3} {w : Win} (hs : Sits τ M Ψ i 
 /-- **The close-packed stackings are forced** (assuming the per-face data checks). -/
 theorem metal_main (hP : KeyedPacking τ M) (hτ : ∀ i, τ i = rd ∨ τ i = trd) (hC : MetalChecks) (i0 : ι) :
     ∃ (Φ : Motion) (a : ℤ → ZMod 3), IsStacking a ∧
-      (∀ i, ∃ k m n, M i '' (τ i).set = Φ '' localCell (metalSites a) (metalSite a k m n).toE ∧
+      (∀ i, ∃ k m n, M i '' (τ i).set = Φ '' localCell (metalSites a) 1 (metalSite a k m n).toE ∧
         (τ i = trd ↔ letter a k = true)) ∧
-      ∀ k m n, ∃! i, M i '' (τ i).set = Φ '' localCell (metalSites a) (metalSite a k m n).toE := by
+      ∀ k m n, ∃! i, M i '' (τ i).set = Φ '' localCell (metalSites a) 1 (metalSite a k m n).toE := by
   obtain ⟨w0, h0⟩ := sits_base (M := M) hτ i0
   set Ψ := M i0
   choose J X W P hS hA using exists_layer hP hτ hC h0
@@ -257,7 +257,7 @@ theorem metal_main (hP : KeyedPacking τ M) (hτ : ∀ i, τ i = rd ∨ τ i = t
     subst this
     exact ⟨k, m, n, hi⟩
   have hset : ∀ i k m n, Sits τ M Ψ i (metalSite P k m n) (W k) →
-      M i '' (τ i).set = Ψ '' localCell (metalSites P) (metalSite P k m n).toE := by
+      M i '' (τ i).set = Ψ '' localCell (metalSites P) 1 (metalSite P k m n).toE := by
     intro i k m n hi
     rw [sits_set hi, cell_eq_localCell k m n (hWin k) (hup k) (hdn k)]
   refine ⟨Ψ, P, hstack, fun i => ?_, fun k m n => ?_⟩

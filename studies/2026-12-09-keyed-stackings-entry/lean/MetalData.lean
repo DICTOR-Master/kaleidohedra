@@ -1,7 +1,7 @@
 module
 
 public import KeyedStackings.Contact
-public import KeyedStackings.MetalCells
+public import KeyedStackings.Statement
 
 @[expose] public section
 
@@ -84,9 +84,6 @@ def nnList (w : Win) : List V3 := inplane ++ upv w.2 ++ downv w.1
 def wnext (w : Win) (δ : V3) (b : Bool) : Win :=
   if δ.z = 0 then w else if 0 < δ.z then (-w.2, if b then -w.2 else w.2) else (if b then -w.1 else w.1, -w.1)
 
-/-- the image of an integer point under a motion, by integer division (exact when `maps` holds) -/
-def RMotion.ap (m : RMotion) (v : V3) : V3 :=
-  ⟨((m.N.app v).add m.t).x / m.q, ((m.N.app v).add m.t).y / m.q, ((m.N.app v).add m.t).z / m.q⟩
 
 /-- one closure check: the cell of window `w` with symmetry `σ`, the admitted placement `p` of a cell of letter `b'`
 on face `f`: `Kw w ∘ σ ∘ p = trans δ ∘ Kw w' ∘ σ'` with `δ` the neighbour of the face, `σ'` a keyed symmetry -/

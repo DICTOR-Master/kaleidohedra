@@ -1,6 +1,6 @@
 module
 
-public import KeyedStackings.Defs
+public import KeyedStackings.Statement
 
 @[expose] public section
 
@@ -164,7 +164,7 @@ theorem normal_map (M : Motion) (u v : E3) :
     mulVec_mulVec, ← Matrix.mul_assoc, ← Matrix.mul_assoc, Gi_mul_Gm, Matrix.one_mul]
 
 /-- composition -/
-noncomputable def comp (A B : Motion) : Motion where
+noncomputable def compose (A B : Motion) : Motion where
   L := A.L * B.L
   T := A.L *ᵥ B.T + A.T
   isom := by
@@ -172,8 +172,8 @@ noncomputable def comp (A B : Motion) : Motion where
     calc B.Lᵀ * A.Lᵀ * Gm * (A.L * B.L) = B.Lᵀ * (A.Lᵀ * Gm * A.L) * B.L := by simp only [Matrix.mul_assoc]
       _ = Gm := by rw [A.isom, B.isom]
 
-theorem comp_apply (A B : Motion) (x : E3) : A.comp B x = A (B x) := by
-  simp only [apply, comp, mulVec_add, mulVec_mulVec]; abel
+theorem comp_apply (A B : Motion) (x : E3) : A.compose B x = A (B x) := by
+  simp only [apply, compose, mulVec_add, mulVec_mulVec]; abel
 
 theorem Gi_inner (M : Motion) : M.L * Gi * M.Lᵀ = Gi := by
   have h := M.right_inv
@@ -214,7 +214,7 @@ theorem image_eq_preimage (M : Motion) (S : Set E3) : M '' S = M.inv ⁻¹' S :=
 theorem isOpen_image (M : Motion) {S : Set E3} (hS : IsOpen S) : IsOpen (M '' S) := by
   rw [image_eq_preimage]; exact hS.preimage M.inv.continuous
 
-theorem image_comp (A B : Motion) (S : Set E3) : A.comp B '' S = A '' (B '' S) := by
+theorem image_comp (A B : Motion) (S : Set E3) : A.compose B '' S = A '' (B '' S) := by
   rw [Set.image_image]; congr 1; ext x; rw [comp_apply]
 
 end Motion

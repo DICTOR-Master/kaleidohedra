@@ -30,6 +30,10 @@ theorem Cell.isOpen_strict (c : Cell) : IsOpen c.strict := by
 theorem Motion.image_strict_subset (M : Motion) (c : Cell) : M '' c.strict ⊆ interior (M '' c.set) :=
   interior_maximal (Set.image_mono c.strict_subset) (M.isOpen_image c.isOpen_strict)
 
+/-- the image of an integer point under a motion, by integer division (exact when `maps` holds) -/
+def RMotion.ap (m : RMotion) (v : V3) : V3 :=
+  ⟨((m.N.app v).add m.t).x / m.q, ((m.N.app v).add m.t).y / m.q, ((m.N.app v).add m.t).z / m.q⟩
+
 /-- the witness point of a face: its centroid pulled towards the atom by one hundredth, as `Z / d` -/
 def witness (g : Face) : V3 × ℕ := (V3.smul 99 (g.corners.foldl V3.add ⟨0, 0, 0⟩), 100 * g.corners.length)
 
@@ -142,7 +146,7 @@ theorem contact {ι : Type*} {τ : ι → Cell} {M : ι → Motion} (hP : KeyedP
       ∀ x, M j x = M i (p.toFun x) := by
   obtain ⟨j, hji, g, hg, hset⟩ := hP.faceToFace i f hf
   obtain ⟨hgok, hfnd, hall, hextra⟩ := pairOK_spec (hok _ (hτ i) _ (hτ j)) hf hg
-  set R := (M i).inv.comp (M j) with hRdef
+  set R := (M i).inv.compose (M j) with hRdef
   have hR : R '' g.cornerSet = f.cornerSet := by
     rw [hRdef, Motion.image_comp, hset, Set.image_image]
     simp [Motion.inv_apply_apply]

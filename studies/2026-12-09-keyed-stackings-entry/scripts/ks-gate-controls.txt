@@ -1,0 +1,5 @@
+metal_tiling letter flipped|||(τ i = trd ↔ letter a k = true)) ∧|||(τ i = trd ↔ letter a k = false)) ∧
+metal counts admitted tilted 0 -> 1|||(allAdmitted rd rd).length, ((allAdmitted rd rd).filter tilted).length) = (576, 432, 144, 0)|||(allAdmitted rd rd).length, ((allAdmitted rd rd).filter tilted).length) = (576, 432, 144, 1)
+ice letters swapped|||τ i = iceCellOf (letter a j, letter a (if up then j + 1 else j - 1))) ∧|||τ i = iceCellOf (letter a (if up then j + 1 else j - 1), letter a j)) ∧
+ice count 480 -> 481|||= (480, 318)|||= (481, 318)
+farSide definition weakened|||decide (0 < p.q * (2 * f.nu.g p.t - p.q * f.nu.g f.nu))|||decide (0 ≤ p.q * (2 * f.nu.g p.t - p.q * f.nu.g f.nu))

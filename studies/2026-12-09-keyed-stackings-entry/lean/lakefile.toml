@@ -1,6 +1,6 @@
 name = "KeyedStackings"
 version = "0.1.0"
-defaultTargets = ["KeyedStackings"]
+defaultTargets = ["KeyedStackings", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -10,3 +10,11 @@ rev = "v4.35.0-rc2"
 [[lean_lib]]
 name = "KeyedStackings"
 globs = ["KeyedStackings.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

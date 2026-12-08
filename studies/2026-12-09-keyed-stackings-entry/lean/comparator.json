@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KeyedStackings.metal_census",
+    "KeyedStackings.metal_counts_rd_rd",
+    "KeyedStackings.metal_counts_rd_trd",
+    "KeyedStackings.metal_counts_trd_rd",
+    "KeyedStackings.metal_counts_trd_trd",
+    "KeyedStackings.metal_contact",
+    "KeyedStackings.metal_tiling_is_stacking",
+    "KeyedStackings.ice_census",
+    "KeyedStackings.ice_counts_cc_cc",
+    "KeyedStackings.ice_counts_cc_hh",
+    "KeyedStackings.ice_counts_cc_hc",
+    "KeyedStackings.ice_counts_cc_ch",
+    "KeyedStackings.ice_counts_hh_cc",
+    "KeyedStackings.ice_counts_hh_hh",
+    "KeyedStackings.ice_counts_hh_hc",
+    "KeyedStackings.ice_counts_hh_ch",
+    "KeyedStackings.ice_counts_hc_cc",
+    "KeyedStackings.ice_counts_hc_hh",
+    "KeyedStackings.ice_counts_hc_hc",
+    "KeyedStackings.ice_counts_hc_ch",
+    "KeyedStackings.ice_counts_ch_cc",
+    "KeyedStackings.ice_counts_ch_hh",
+    "KeyedStackings.ice_counts_ch_hc",
+    "KeyedStackings.ice_counts_ch_ch",
+    "KeyedStackings.ice_contact",
+    "KeyedStackings.ice_tiling_is_stacking"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

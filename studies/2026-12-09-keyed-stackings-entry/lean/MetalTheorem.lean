@@ -63,7 +63,7 @@ theorem cell_cases {A : Cell} (h : A = rd ∨ A = trd) : ∃ b, A = cellOf b := 
 
 /-- **Census (close-packed cells).** A motion carries the corners of face `g` of one cell onto the corners of face
 `f` of another exactly when it is one of the listed placements. -/
-theorem metal_census (A B : Cell) (hA : A = rd ∨ A = trd) (hB : B = rd ∨ B = trd) (f : Face) (hf : f ∈ A.faces)
+theorem metal_census' (A B : Cell) (hA : A = rd ∨ A = trd) (hB : B = rd ∨ B = trd) (f : Face) (hf : f ∈ A.faces)
     (g : Face) (hg : g ∈ B.faces) (R : Motion) :
     R '' g.cornerSet = f.cornerSet ↔ ∃ p ∈ placementsBoth f g, ∀ x, R x = p.toFun x := by
   obtain ⟨b, rfl⟩ := cell_cases hA
@@ -78,25 +78,25 @@ theorem metal_census (A B : Cell) (hA : A = rd ∨ A = trd) (hB : B = rd ∨ B =
 
 /-- **Counts (close-packed cells).** Placements of a cell on a cell (beyond the face), those that tilt the layers, and
 those admitted by the key (edge pair + dot), for the four pairs RD on RD, TRD on RD, RD on TRD, TRD on TRD. -/
-theorem metal_counts_rd_rd : ((allPlacements rd rd).length, ((allPlacements rd rd).filter tilted).length,
+theorem metal_counts_rd_rd' : ((allPlacements rd rd).length, ((allPlacements rd rd).filter tilted).length,
     (allAdmitted rd rd).length, ((allAdmitted rd rd).filter tilted).length) = (576, 432, 144, 0) := by
   decide +kernel
 
-theorem metal_counts_rd_trd : ((allPlacements rd trd).length, ((allPlacements rd trd).filter tilted).length,
+theorem metal_counts_rd_trd' : ((allPlacements rd trd).length, ((allPlacements rd trd).filter tilted).length,
     (allAdmitted rd trd).length, ((allAdmitted rd trd).filter tilted).length) = (288, 216, 72, 0) := by
   decide +kernel
 
-theorem metal_counts_trd_rd : ((allPlacements trd rd).length, ((allPlacements trd rd).filter tilted).length,
+theorem metal_counts_trd_rd' : ((allPlacements trd rd).length, ((allPlacements trd rd).filter tilted).length,
     (allAdmitted trd rd).length, ((allAdmitted trd rd).filter tilted).length) = (288, 216, 72, 0) := by
   decide +kernel
 
-theorem metal_counts_trd_trd : ((allPlacements trd trd).length, ((allPlacements trd trd).filter tilted).length,
+theorem metal_counts_trd_trd' : ((allPlacements trd trd).length, ((allPlacements trd trd).filter tilted).length,
     (allAdmitted trd trd).length, ((allAdmitted trd trd).filter tilted).length) = (216, 72, 144, 0) := by
   decide +kernel
 
 /-- **Contacts (close-packed cells).** In a keyed face-to-face packing by copies of the two cells, every face `f` of
 every copy `i` is covered by a face `g` of another copy `j`, placed by an admitted placement: `M j = M i ∘ p`. -/
-theorem metal_contact {ι : Type*} (τ : ι → Cell) (M : ι → Motion) (hτ : ∀ i, τ i = rd ∨ τ i = trd)
+theorem metal_contact' {ι : Type*} (τ : ι → Cell) (M : ι → Motion) (hτ : ∀ i, τ i = rd ∨ τ i = trd)
     (hP : KeyedPacking τ M) (i : ι) (f : Face) (hf : f ∈ (τ i).faces) :
     ∃ j, j ≠ i ∧ ∃ g ∈ (τ j).faces, ∃ p ∈ admitted f g, ∀ x, M j x = M i (p.toFun x) := by
   obtain ⟨j, hji, g, hg, p, hp, -, -, hM⟩ :=
@@ -108,12 +108,12 @@ and trapezo-rhombic dodecahedra (in particular in every keyed face-to-face tilin
 and a close-packed stacking `a` such that every copy is `Φ` of the cell of a site of `a` (the points at least as
 close to the site as to every site within distance one), of the TRD exactly when its layer is h, and every site's
 cell is exactly one copy. -/
-theorem metal_tiling_is_stacking {ι : Type*} (τ : ι → Cell) (M : ι → Motion) (hτ : ∀ i, τ i = rd ∨ τ i = trd)
+theorem metal_tiling_is_stacking' {ι : Type*} (τ : ι → Cell) (M : ι → Motion) (hτ : ∀ i, τ i = rd ∨ τ i = trd)
     (hP : KeyedPacking τ M) (i0 : ι) :
     ∃ (Φ : Motion) (a : ℤ → ZMod 3), IsStacking a ∧
-      (∀ i, ∃ k m n, M i '' (τ i).set = Φ '' localCell (metalSites a) (metalSite a k m n).toE ∧
+      (∀ i, ∃ k m n, M i '' (τ i).set = Φ '' localCell (metalSites a) 1 (metalSite a k m n).toE ∧
         (τ i = trd ↔ letter a k = true)) ∧
-      ∀ k m n, ∃! i, M i '' (τ i).set = Φ '' localCell (metalSites a) (metalSite a k m n).toE :=
+      ∀ k m n, ∃! i, M i '' (τ i).set = Φ '' localCell (metalSites a) 1 (metalSite a k m n).toE :=
   metal_main hP hτ metalChecks i0
 
 end KeyedStackings
