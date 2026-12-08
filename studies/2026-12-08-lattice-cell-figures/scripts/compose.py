@@ -52,6 +52,6 @@ ok &= card('lattice-dicto-fcc.png', 'fig4', 'DICTO FCC in twelve kinds; the skew
            [(KIND[0], 'block: even translates'), (KIND[1], 'odd translates')], 500 * K, 'left two: colours label kinds')
 ok &= card('lattice-frank-kasper.png', 'fig5', 'A Frank–Kasper cell cut into DICTO heptahedra',
            'Mg cell of ideal C15 MgCu₂ (dual of Z16): faces split at their corner means · exact',
-           [0, 1], ['the cut cell', 'seen along a three-fold axis'], ['12 pentagons, 4 hexagons: 84 = 60 + 6·4 pieces, 4 kinds', 'onto a hexagon face'],
+           [0, 1], ['the cut cell', 'seen along a three-fold axis'], ['12 pentagons, 4 hexagons: 84 = 60 + 6 × 4 pieces, 4 kinds', 'onto a hexagon face'],
            [(KIND[i], f'kind {i + 1}') for i in range(4)], 640 * K, 'colours label kinds')
 print('FINAL ok' if ok else 'FINAL FAIL')
