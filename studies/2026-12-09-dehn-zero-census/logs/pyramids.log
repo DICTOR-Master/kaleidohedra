@@ -1,0 +1,75 @@
+tetrahedron                        3-gon pyramid x  4: dihedrals [35.26439, 120.0] -> nonzero  
+octahedron                         3-gon pyramid x  8: dihedrals [54.73561, 90.0] -> nonzero  
+icosahedron                        3-gon pyramid x 20: dihedrals [69.094843, 72.0] -> nonzero  
+cube                               4-gon pyramid x  6: dihedrals [45.0, 120.0] -> ZERO [] {'pieces': 4, 'kinds': 1, 'kind_list': [{'n': 4, 'achiral': True, 'hands': [0, 0]}]}
+dodecahedron                       5-gon pyramid x 12: dihedrals [58.282526, 120.0] -> nonzero  
+truncated_tetrahedron              3-gon pyramid x  4: dihedrals [67.11462, 74.206831] -> nonzero  
+truncated_tetrahedron              6-gon pyramid x  4: dihedrals [35.26439, 146.44269] -> nonzero  
+cuboctahedron                      3-gon pyramid x  8: dihedrals [70.528779] -> nonzero  
+cuboctahedron                      4-gon pyramid x  6: dihedrals [54.73561, 109.471221] -> nonzero  
+truncated_cube                     3-gon pyramid x  8: dihedrals [62.79943, 80.26439] -> nonzero  
+truncated_cube                     8-gon pyramid x  6: dihedrals [45.0, 148.600285] -> nonzero  
+rhombicuboctahedron                3-gon pyramid x  8: dihedrals [64.736826, 77.23561] -> nonzero  
+rhombicuboctahedron                4-gon pyramid x 18: dihedrals [67.5, 98.421058] -> nonzero  
+truncated_dodecahedron             3-gon pyramid x 20: dihedrals [60.960649, 84.340106] -> nonzero  
+truncated_dodecahedron             10-gon pyramid x 12: dihedrals [58.282526, 149.519675] -> nonzero  
+icosidodecahedron                  5-gon pyramid x 12: dihedrals [63.434949, 116.565051] -> nonzero  
+icosidodecahedron                  3-gon pyramid x 20: dihedrals [63.434949, 79.187683] -> nonzero  
+snub_cube                          3-gon pyramid x 32: dihedrals [65.187926, 76.617294] -> nonzero  
+snub_cube                          4-gon pyramid x  6: dihedrals [66.366136, 99.248298] -> nonzero  
+snub_dodecahedron                  3-gon pyramid x 80: dihedrals [61.863377, 82.087683] -> nonzero  
+snub_dodecahedron                  5-gon pyramid x 12: dihedrals [70.842237, 112.546491] -> nonzero  
+rhombicosidodecahedron             3-gon pyramid x 20: dihedrals [61.731323, 82.377368] -> nonzero  
+rhombicosidodecahedron             5-gon pyramid x 12: dihedrals [71.565051, 112.216988] -> nonzero  
+rhombicosidodecahedron             4-gon pyramid x 30: dihedrals [76.717474, 93.025845] -> nonzero  
+truncated_octahedron               4-gon pyramid x  6: dihedrals [70.528779, 96.37937] -> nonzero  
+truncated_octahedron               6-gon pyramid x  8: dihedrals [54.73561, 131.810315] -> nonzero  
+truncated_cuboctahedron            4-gon pyramid x 12: dihedrals [77.23561, 92.798036] -> nonzero  
+truncated_cuboctahedron            6-gon pyramid x  8: dihedrals [67.5, 124.975304] -> nonzero  
+truncated_cuboctahedron            8-gon pyramid x  6: dihedrals [57.76439, 142.22666] -> nonzero  
+truncated_icosidodecahedron        10-gon pyramid x 12: dihedrals [65.905157, 147.229722] -> nonzero  
+truncated_icosidodecahedron        4-gon pyramid x 30: dihedrals [82.377368, 91.008198] -> nonzero  
+truncated_icosidodecahedron        6-gon pyramid x 20: dihedrals [76.717474, 121.76208] -> nonzero  
+truncated_icosahedron              6-gon pyramid x 20: dihedrals [69.094843, 124.30936] -> nonzero  
+truncated_icosahedron              5-gon pyramid x 12: dihedrals [73.527789, 111.381279] -> nonzero  
+3-gonal prism                      3-gon pyramid x  2: dihedrals [60.0, 82.819244] -> nonzero  
+3-gonal prism                      4-gon pyramid x  3: dihedrals [30.0, 138.590378] -> nonzero  
+3-gonal antiprism                  3-gon pyramid x  8: dihedrals [54.73561, 90.0] -> nonzero  
+4-gonal prism                      4-gon pyramid x  6: dihedrals [45.0, 120.0] -> ZERO [] {'pieces': 4, 'kinds': 1, 'kind_list': [{'n': 4, 'achiral': True, 'hands': [0, 0]}]}
+4-gonal antiprism                  4-gon pyramid x  2: dihedrals [40.060359, 125.858568] -> nonzero  
+4-gonal antiprism                  3-gon pyramid x  8: dihedrals [63.775801, 78.047144] -> nonzero  
+5-gonal prism                      5-gon pyramid x  2: dihedrals [36.0, 139.576396] -> nonzero  
+5-gonal prism                      4-gon pyramid x  5: dihedrals [54.0, 110.211802] -> nonzero  
+5-gonal antiprism                  5-gon pyramid x  2: dihedrals [31.717474, 144.0] -> nonzero  
+5-gonal antiprism                  3-gon pyramid x 10: dihedrals [69.094843, 72.0] -> nonzero  
+6-gonal prism                      6-gon pyramid x  2: dihedrals [30.0, 151.044976] -> nonzero  
+6-gonal prism                      4-gon pyramid x  6: dihedrals [60.0, 104.477512] -> nonzero  
+6-gonal antiprism                  6-gon pyramid x  2: dihedrals [26.288483, 154.412104] -> nonzero  
+6-gonal antiprism                  3-gon pyramid x 12: dihedrals [68.529299, 72.610946] -> nonzero  
+7-gonal prism                      7-gon pyramid x  2: dihedrals [25.714286, 158.298057] -> nonzero  
+7-gonal prism                      4-gon pyramid x  7: dihedrals [64.285714, 100.850971] -> nonzero  
+7-gonal antiprism                  7-gon pyramid x  2: dihedrals [22.461126, 160.916283] -> nonzero  
+7-gonal antiprism                  3-gon pyramid x 14: dihedrals [66.361239, 75.111131] -> nonzero  
+8-gonal prism                      8-gon pyramid x  2: dihedrals [22.5, 163.157884] -> nonzero  
+8-gonal prism                      4-gon pyramid x  8: dihedrals [67.5, 98.421058] -> nonzero  
+8-gonal antiprism                  8-gon pyramid x  2: dihedrals [19.613327, 165.239286] -> nonzero  
+8-gonal antiprism                  3-gon pyramid x 16: dihedrals [64.920238, 76.981191] -> nonzero  
+9-gonal prism                      9-gon pyramid x  2: dihedrals [20.0, 166.564573] -> nonzero  
+9-gonal prism                      4-gon pyramid x  9: dihedrals [70.0, 96.717713] -> nonzero  
+9-gonal antiprism                  9-gon pyramid x  2: dihedrals [17.409852, 168.252812] -> nonzero  
+9-gonal antiprism                  3-gon pyramid x 18: dihedrals [63.915729, 78.43312] -> nonzero  
+10-gonal prism                     10-gon pyramid x  2: dihedrals [18.0, 169.040781] -> nonzero  
+10-gonal prism                     4-gon pyramid x 10: dihedrals [72.0, 95.479609] -> nonzero  
+10-gonal antiprism                 10-gon pyramid x  2: dihedrals [15.653391, 170.434467] -> nonzero  
+10-gonal antiprism                 3-gon pyramid x 20: dihedrals [63.188511, 79.593253] -> nonzero  
+11-gonal prism                     11-gon pyramid x  2: dihedrals [16.363636, 170.89492] -> nonzero  
+11-gonal prism                     4-gon pyramid x 11: dihedrals [73.636364, 94.55254] -> nonzero  
+11-gonal antiprism                 11-gon pyramid x  2: dihedrals [14.220001, 172.063185] -> nonzero  
+11-gonal antiprism                 3-gon pyramid x 22: dihedrals [62.645605, 80.541626] -> nonzero  
+12-gonal prism                     12-gon pyramid x  2: dihedrals [15.0, 172.318069] -> nonzero  
+12-gonal prism                     4-gon pyramid x 12: dihedrals [75.0, 93.840966] -> nonzero  
+12-gonal antiprism                 12-gon pyramid x  2: dihedrals [13.027811, 173.310469] -> nonzero  
+12-gonal antiprism                 3-gon pyramid x 24: dihedrals [62.229844, 81.331424] -> nonzero  
+controls [True, True, True, True]
+zero pyramids: [('cube', 4), ('4-gonal prism', 4)]
+FINAL ok

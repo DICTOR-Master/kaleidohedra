@@ -10,15 +10,16 @@ p.refs{font-size:8.6pt}</style>
 </head><body>
 <img class="watermark" src="../dicto-logo.png" alt="">
 <img class="logo" src="../dicto-logo.png" alt="DICTO">
-<h1>Dehn Zero, Yet No Tiling, Until the Heptahedral Cut<br><span style="font-size:0.72em;font-weight:normal">Which Centre Pyramids Fill Space</span></h1>
-<div class="meta">DICTO · draft, 9 December 2026 · with Claude (Anthropic).</div>
+<h1>Dehn Zero, Yet No Tiling, Until the Heptahedral Cut<br><span style="font-size:0.72em;font-weight:normal">Which Centre Pyramids, and Which Dehn-Zero Solids, Fill Space</span></h1>
+<div class="meta">DICTO · draft 2, 9 December 2026 · with Claude (Anthropic).</div>
 
-<div class="status"><b>Status (draft, not released; no paper number yet).</b> (1) Every computation in this draft is in the studies
-2026-12-08-rt-pyramid (proof checks, search, heptahedron kinds and hands) and 2026-12-09-centre-pyramids (Proposition 2, figures); all
-FINAL ok. (2) Prior-art search for Theorem 3 and Proposition 5: 9 December 2026 (sources listed at the end). (3) No Lean companion yet:
-the angle arithmetic of Theorem 3 and the exact test of Proposition 2 are the natural first modules. (4) The RT heptahedron and its mirror
-twin are in the app on the branch rt-heptahedron (not deployed). (5) Planned second draft: the census of Dehn-zero solids in the
-Platonic, Archimedean, Catalan, Johnson, prism and antiprism families and DICTO's own solids, each with its heptahedral cut.</div>
+<div class="status"><b>Status (draft 2, not released; no paper number yet).</b> (1) Computations: studies 2026-12-08-rt-pyramid (Theorem 3,
+search, RT cut), 2026-12-09-centre-pyramids (Proposition 2, figures) and 2026-12-09-dehn-zero-census (Sections 4 and 5); all FINAL ok.
+(2) Exact: Propositions 1, 2, 5, 6, Theorem 3, Theorem 7. Numerical (90 digits, stated where used): the nonzero Dehn invariants of the
+other regular-faced solids and of the Archimedean, prism and antiprism centre pyramids, and the kind counts of Table 2. (3) Prior-art
+search 9 December 2026 (listed at the end); the completeness of the list of five regular-faced space-fillers was seen stated, not proved.
+(4) No Lean companion yet. (5) The RT heptahedron and its mirror twin are in the app on the branch rt-heptahedron (not deployed).
+(6) Open and named: J65, the octagonal prism, antiprisms for all n, stellation cells, the plane-piece conjecture beyond three cuts.</div>
 
 <p><b>Known, new, and the question.</b> A polyhedron whose congruent copies tile space has Dehn invariant zero (Debrunner [3]; for
 lattice tilings and in every dimension, Lagarias and Moews [4]). The converse is false: Chentouf and Sun [5] found tetrahedra with Dehn
@@ -29,9 +30,14 @@ sets of Platonic centre pyramids fill space, and its counting carried over to th
 zero (Proposition 2, proved here); the cube's and the RD's pyramids tile space. <b>New:</b> (i) the RT's centre pyramid does not tile
 space, in any tiling, mirror copies allowed, edge to edge not assumed (Theorem 3); (ii) hence exactly two Platonic or Catalan centre pyramids tile space (Corollary 4); (iii) the RT, coned from its centre with each
 rhombus split at its centre and each cone cut as in #126 [11], is made of 120 heptahedra of one shape, 60 of each hand; that heptahedron fills
-space with its mirror image (Proposition 5). <b>The question answered:</b> does Dehn invariant zero decide which centre pyramids tile? No:
-the RT's pyramid has it and does not tile. The obstruction is its angles, and DICTO's heptahedral cut removes it: one heptahedron, in both
-hands, builds 8/9 of the RT and, with its flips and shells, all of space.</p>
+space with its mirror image (Proposition 5). (iv) a census of the Dehn-zero solids among
+all regular-faced solids (Platonic, Archimedean, Johnson, prisms, antiprisms up to 12 sides), the centre pyramids of the solids with a centre,
+and DICTO's Vacuus-Solids: the Dehn-zero members are found and proved zero exactly, and for each we prove that it tiles, prove that it does
+not (the truncated cuboctahedron, the truncated icosidodecahedron, the biaugmented truncated cube J67, every prism other than those with
+3, 4, 6 and 8 sides, and the RT's special Vacuus-Solid), or name what blocks a decision (J65 and the octagonal prism) (Sections 4 and 5).
+<b>The question answered:</b> does Dehn invariant zero decide which of these solids tile? No: six solids, and the prisms of every side
+number other than 3, 4, 6 and 8, have it and do not tile. The obstruction is their angles, and DICTO's heptahedral cut removes it: each is built
+from heptahedra that fill space with their mirror images, the RT from one heptahedron in both hands.</p>
 
 <h2>1. Centre pyramids and their Dehn invariants</h2>
 <p>The <b>centre pyramid</b> of a solid is the pyramid with apex at the solid's centre and base one face. For a Platonic or Catalan solid in
@@ -153,34 +159,123 @@ rhombus centre. Colours label hands (<code>figs.py</code>: 60 + 60 hands, all pi
 own scale: the cube's (achiral), the RD's (chiral; its mirror twin not shown), the RT's in both hands (the fourth panel is the mirror image of
 the third), and the RT's with its flip, which together fill a parallelepiped (#126). Colours label pieces and hands.</figcaption></figure>
 
-<h2>4. Open: Dehn zero and space-filling for DICTO's plane pieces</h2>
+<h2>4. A census of Dehn-zero solids</h2>
+<p>We now ask the question of Sections 1 to 3 for wider families. For a solid whose edges all have length 1 the Dehn invariant is
+1 ⊗ S, with S the sum of the dihedral angles over the edges, so it vanishes exactly when S is a rational multiple of π. This covers every
+convex polyhedron with regular faces: the 5 Platonic, 13 Archimedean and 92 Johnson solids, the prisms (height 1) and the antiprisms.
+Their corners were refined from the app's data to 88 digits (every pairwise distance within every face fitted to the regular polygon's;
+largest residual 6 × 10<sup>−88</sup>), and S tested against π by an integer-relation search at 90 digits (study 2026-12-09-dehn-zero-census,
+<code>census.py</code>).</p>
+<div class="thm"><b>Proposition 6 (Dehn-zero regular-faced solids).</b> The following have Dehn invariant zero: the cube; the truncated
+octahedron (S = 24π); the truncated cuboctahedron (S = 54π); the truncated icosidodecahedron (S = 150π); the gyrobifastigium J26 (8π); the
+augmented truncated tetrahedron J65 (18π); the biaugmented truncated cube J67 (46π); and the n-gonal prism for every n (S = 2(n − 1)π).</div>
+<p><i>Proof.</i> Each cosine of a dihedral angle was identified in closed form (for example −√6/3, −√2/2 and −√3/3 for the truncated
+cuboctahedron) and checked against the refined corners to 75 digits; each integer relation among the angles and π was then proved
+exactly by expanding e<sup>i(r<sub>1</sub>θ<sub>1</sub> + … + r<sub>k</sub>θ<sub>k</sub>)</sup> from the exact cosines and sines. For the truncated cuboctahedron, with angles a = arccos(−√6/3),
+135° and b = arccos(−√3/3): cos(a + b) = (√6/3)(√3/3) − (√3/3)(√6/3) = 0, so a + b = 270°, and S = 24(a + b) + 24 × 135° = 54π. For the
+truncated icosidodecahedron the three angles add up to 450°; for J26, J65 and J67 the relations are listed in <code>exact_zero.log</code>.
+Prisms: the dihedral angles are 90° and (n − 2)180°/n. ∎</p>
+<p><i>Numerical, not proved:</i> no other solid in these families has S/π equal to a rational with numerator and denominator up to 10<sup>9</sup>
+at 90 digits: the tetrahedron, octahedron, dodecahedron and icosahedron, the other ten Archimedean solids (both snubs included), the other
+89 Johnson solids, and the antiprisms with 3 to 12 sides (for the n-gonal antiprism S/π − 3n approaches 0.2696…; a proof for every n is
+open). Among the <b>centre pyramids</b> of the Platonic and Archimedean solids and of the prisms and antiprisms with up to 12 sides (72
+congruence classes), only the cube's has Dehn invariant zero, also numerically (<code>pyramids.py</code>; the Catalan solids are
+Proposition 2, exact). DICTO's <b>Vacuus-Solids</b>: the RT's special Vacuus-Solid, the RT with each rhombus replaced by an inward pit whose
+tip lies at 3 − √5 times the face centre, has Dehn invariant exactly zero (its material angles are 72°, 216° and 240°; study
+2026-11-27-protocol-vacuus-solids); the other ten Vacuus-Solids of that study have nonzero Dehn invariant (numerical screen there), and the
+excavated dodecahedron, the great dodecahedron and #62's 12-dented icosahedron have nonzero Dehn invariant exactly (study
+2026-12-08-frustruus-additions).</p>
+<div class="thm"><b>Theorem 7 (Dehn zero, yet no tiling).</b> None of the following tiles space by congruent copies (mirror copies
+allowed, edge to edge not assumed): the truncated cuboctahedron, the truncated icosidodecahedron, the biaugmented truncated cube J67, the
+n-gonal prism for every n other than 3, 4, 6 and 8, and the RT's special Vacuus-Solid. Each has Dehn invariant zero.</div>
+<p><i>Proof.</i> The lune count of Theorem 3, step (1), which holds for non-convex pieces with their material angles: at a generic point of
+an edge with angle a, the other pieces must fill 360° − a with their own angles and with 180° for each piece that has the point inside a
+face. In each case one angle leaves a remainder that cannot be filled. Truncated cuboctahedron, a = 144.74°: 215.26° remains; the
+available angles 125.26°, 135°, 144.74°, 180° are each different from it and any two exceed it. Truncated icosidodecahedron, a = 159.09°:
+200.91° remains, the angles 142.62°, 148.28°, 159.09°, 180° are each different from it and any two exceed it. J67, a = 170.26°: 189.74°
+remains; the angles are 90°, 125.26°, 135°, 144.74°, 170.26°, 180°; one is not equal to it, 90° + 90° = 180° falls short and every other pair
+exceeds it. Prisms, a = (n − 2)180°/n: for n = 5, 7, 9, 10, 11, 12 the remainder is not a sum of a, 90° and 180° (checked exactly in
+rational degrees); for n ≥ 13, a > 152.3°, the remainder is below 208°, one more a would leave less than 56°, which is not a sum of 90s
+and 180s unless zero (impossible, a &lt; 180°), and without it the remainder would be a multiple of 90° (impossible). The Vacuus-Solid,
+a = 240° at the pit edges to five-face corners: 120° remains, and the angles 72°, 216°, 240°, 180° give 72° or at least 144°. ∎</p>
+<p>The margins in these inequalities are at least 9° and the angles are known to 85 digits, so the proof does not depend on rounding.
+Theorem 7 for the prisms and the truncated cuboctahedron restates classical facts (only the triangular, square and hexagonal prisms, the
+truncated octahedron and the gyrobifastigium are listed as regular-faced space-fillers [13, 14]); the local proofs are given for
+completeness. For the RT's special Vacuus-Solid the statement is new.</p>
+<p><i>Open, with the blocker.</i> J65 (the truncated tetrahedron with a triangular cupola on one hexagon) and the octagonal prism pass the
+local count at every edge (for the octagonal prism 135° + 135° + 90° = 360°), so a decision needs a global argument or an exact finite
+search of the kind used for Theorem 3. The list of five regular-faced space-fillers [13, 14] would exclude both, but we did not find a proof
+of its completeness.</p>
+<table><tr><th>Dehn-zero solid</th><th>tiles alone</th><th>heptahedral cut: pieces</th><th>kinds (chiral)</th></tr>
+<tr><td>cube</td><td>yes</td><td>24</td><td>1 (0)</td></tr>
+<tr><td>rhombic dodecahedron</td><td>yes</td><td>48</td><td>1 (1: 24 + 24)</td></tr>
+<tr><td>truncated octahedron</td><td>yes</td><td>72</td><td>2 (0)</td></tr>
+<tr><td>triangular, hexagonal prism</td><td>yes</td><td>18, 36</td><td>2 (0)</td></tr>
+<tr><td>gyrobifastigium J26</td><td>yes</td><td>28</td><td>5 (2)</td></tr>
+<tr><td>cube centre pyramid; RD centre pyramid</td><td>yes</td><td>4; 4</td><td>1 (0); 1 (1)</td></tr>
+<tr><td><b>rhombic triacontahedron</b></td><td>no (classical)</td><td>120</td><td>1 (1: 60 + 60)</td></tr>
+<tr><td><b>RT centre pyramid</b></td><td>no (Theorem 3)</td><td>4</td><td>1 (1: 2 + 2)</td></tr>
+<tr><td><b>truncated cuboctahedron</b></td><td>no (Theorem 7)</td><td>144</td><td>3 (0)</td></tr>
+<tr><td><b>truncated icosidodecahedron</b></td><td>no (Theorem 7)</td><td>360</td><td>3 (0)</td></tr>
+<tr><td><b>biaugmented truncated cube J67</b></td><td>no (Theorem 7)</td><td>120</td><td>8 (2: 8 + 8 each)</td></tr>
+<tr><td><b>n-gonal prism, n ≠ 3, 4, 6, 8</b></td><td>no (Theorem 7)</td><td>6n</td><td>2 (0)</td></tr>
+<tr><td><b>RT's special Vacuus-Solid</b></td><td>no (Theorem 7)</td><td>360</td><td>3 (3: 60 + 60 each)</td></tr>
+<tr><td>augmented truncated tetrahedron J65</td><td>open</td><td>54</td><td>13 (5)</td></tr>
+<tr><td>octagonal prism</td><td>open</td><td>48</td><td>2 (0)</td></tr></table>
+<p style="font-size:8.6pt">Table 1. The Dehn-zero solids of the census and their heptahedral cuts (cones from the centre, the corner
+mean of the solid, to every face split at its corner mean; each cone cut as in #126). Kinds: mirror images counted together; chiral kinds
+with their numbers of left and right pieces. Counts computed at 90 digits (<code>census.py</code>, <code>dicto_solids.py</code>); the
+cuts of the truncated cuboctahedron and truncated icosidodecahedron are those of #126, Section 6.</p>
+
+<h2>5. The heptahedral cut for every Dehn-zero non-tiler</h2>
+<div class="thm"><b>Proposition 8.</b> Let X be one of the Dehn-zero solids of Table 1 that do not tile space (or J65, or the octagonal
+prism). Every heptahedron of its cut fills space together with its mirror image; the heptahedra of X fill 8/9 of X; and with their flips
+and the shells of copies they fill all of space.</div>
+<p><i>Proof.</i> Each piece is a tetrahedron cut as in #126, so it fills space with its flip (#126, Corollary 2), which is its point
+reflection and so its mirror image. Each heptahedron is 8/9 of its cone, and the cones fill X. #130, Proposition 3 (the shell build, #126
+Theorem 7 for every cone) is stated for convex cells, and its proof uses only that the cones from the centre over the faces do not overlap
+and cover space; for the non-convex Vacuus-Solid this holds because every wall is seen from the centre from inside the solid (checked:
+the outward normal of each wall makes a positive product with each of its corners; the cone volumes add up to the solid's,
+20φ³ − 30 × pit = 64.7213…). ∎</p>
+<p>The cut needs neither Dehn invariant zero nor convexity: #126 already cuts the Ogdoecontahedron, whose Dehn invariant is not zero. What
+the census adds is the list of solids whose only obstruction to tiling is their angles: they have the invariant that scissors-congruence
+asks for [7], and the cut turns that into an actual space-filling piece set, for the RT a single heptahedron in both hands.</p>
+
+<h2>6. Open: Dehn zero and space-filling for DICTO's plane pieces</h2>
 <p>DICTO conjectured that for the pieces cut by the Vacuus and Resonus planes, Dehn invariant zero holds exactly when a piece fills space.
 Known (study 2026-11-27-vacuus-resonus-arrangement, exact): for the truncated octahedron, the convex solids made of whole pieces and cut
 by up to three of its 19 planes are 200 up to symmetry; 9 have Dehn invariant zero (three halves, three quarters and three eighths of the
 truncated octahedron), and all 9 fill space. Open, with the blocker: four or more cutting planes (the enumeration ran out of its time
-limit at four) and non-convex unions of pieces. Theorem 3 shows that the conjecture cannot be extended from these pieces to all Dehn-zero
-polyhedra, and Proposition 5 shows what can replace it there: a Dehn-zero solid that does not fill space may still be cut into pieces that
-do.</p>
+limit at four) and non-convex unions of pieces. Theorems 3 and 7 show that the conjecture cannot be extended from these pieces to all Dehn-zero
+polyhedra, nor to all Vacuus-Solids: the RT's special Vacuus-Solid has Dehn invariant zero and does not tile. Propositions 5 and 8 show
+what can replace it there: a Dehn-zero solid that does not fill space is cut into heptahedra that do.</p>
 
 <h2>Contributions</h2>
 <p><b>Contributions.</b> The proof of Proposition 2 (the three Dehn-zero centre pyramids among the Platonic and Catalan solids, by an exact
 Kronecker test); Theorem 3 (the RT centre pyramid does not tile space, edge to edge not assumed) with its exact checks and an independent
 exact search; Corollary 4; the RT cut into 120 heptahedra of one shape, its chirality and hands, and its exact corners (Proposition 5);
-Figures 1 to 3. The questions, the heptahedral cut and the conjecture of Section 4 are DICTO's; the computations and proofs were done with
+Figures 1 to 3; the census of Section 4 with
+Proposition 6 (exact), Theorem 7 and Table 1; Proposition 8. The questions, the widening to a census, the heptahedral cut and the conjecture
+of Section 6 are DICTO's; the computations and proofs were done with
 Claude (Anthropic).</p>
 <p><b>Credited.</b> The Dehn invariant (Dehn [1]); Debrunner's theorem that tiles have Dehn invariant zero [3] and the lattice and
 higher-dimensional form of Lagarias and Moews [4]; Kronecker's theorem on roots of unity [2]; the local criterion of Chentouf and Sun [5,
 Proposition 2.3], used in step (1) of Theorem 3, and their corollary that the converse of Debrunner's theorem fails, from the tetrahedra of
 Kedlaya, Kolpakov, Poonen and Rubinstein [6]; Sydler's theorem [7] that a polyhedron with Dehn invariant zero is scissors-congruent to a cube
-(so each of the three pyramids is).</p>
+(so each of the three pyramids is); the list of regular-faced space-fillers [13, 14]; the
+Archimedean and Johnson solids and their coordinates (classical; Johnson, Zalgaller); the cuts of the truncated cuboctahedron and
+truncated icosidodecahedron (#126, Section 6) and the exact Dehn invariants of DICTO's Vacuus-Solids (DICTO's studies of 27 November and
+8 December 2026).</p>
 <p><b>Sources checked (9 December 2026).</b> Opened and read: Chentouf and Sun [5] (arXiv:2312.01654, v1: Proposition 2.3 and Corollary 1.3,
 "Not all Dehn invariant zero tetrahedra tile space"); Wikipedia, Space-filling polyhedron (notes that Dehn-zero non-tilers exist); MathWorld
-(Dehn invariant: necessary, not sufficient). Seen as catalogue entries only (link, not read): Debrunner [3], Lagarias and Moews [4], Sydler
+(Dehn invariant: necessary, not sufficient). Seen in web search results only (pages not opened, 9 December): Wikipedia, Dehn invariant (the Archimedean
+Dehn invariants as combinations of the Platonic ones); MathWorld, Space-Filling Polyhedron (the five regular-faced space-fillers). Seen as catalogue entries only (link, not read): Debrunner [3], Lagarias and Moews [4], Sydler
 [7]; Kedlaya et al. [6] cited through [5]. DICTO's #44, #92, #93, #126, #130 [8–12] re-read for the statements used. Not found in any
 source: the RT centre pyramid as a Dehn-zero non-tiler, and the centre cut of the RT into 120 heptahedra of one shape. #126 builds the RT by
 another route (ten prolate and ten oblate golden rhombohedra halved, 20 + 20 pieces); the centre cut is not in #126.</p>
-<p><b>Open.</b> The plane-piece conjecture of Section 4 beyond three cuts; Lean modules for Theorem 3 and Proposition 2; the census of
-Dehn-zero solids in wider families, each with its heptahedral cut (planned second draft).</p>
+<p><b>Open.</b> J65 and the octagonal prism
+(Section 4); the antiprisms for every n; the stellation cells of DICTO's cycle one by one; the plane-piece conjecture of Section 6 beyond
+three cuts; Lean modules for Theorems 3 and 7 and Propositions 2 and 6.</p>
 
 <h2>References</h2>
 <p class="refs">[1] M. Dehn, Über den Rauminhalt, Mathematische Annalen 55 (1901) 465–478.<br>
@@ -194,5 +289,7 @@ Dehn-zero solids in wider families, each with its heptahedral cut (planned secon
 [9] DICTO, Aristotle's Pyramid in Layers, Paper #92, 2026, DICTO DOI: 10.5281/zenodo.23931608.<br>
 [10] DICTO, One Double Pyramid, Two Splits, Paper #93, 2026, DICTO DOI: 10.5281/zenodo.23933666.<br>
 [11] DICTO, The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space, Paper #126, 2026, DICTO DOI: 10.5281/zenodo.24698637.<br>
-[12] DICTO, DICTO Heptahedra in Every Lattice Cell, Paper #130, 2026, DICTO DOI: 10.5281/zenodo.24962886.</p>
+[12] DICTO, DICTO Heptahedra in Every Lattice Cell, Paper #130, 2026, DICTO DOI: 10.5281/zenodo.24962886.<br>
+[13] Space-filling polyhedron, Wikipedia (seen in search results, 9 December 2026).<br>
+[14] E. W. Weisstein, Space-Filling Polyhedron, MathWorld (seen in search results, 9 December 2026).</p>
 </body></html>

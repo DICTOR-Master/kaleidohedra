@@ -1,0 +1,1325 @@
+[
+ {
+  "solid": "tetrahedron",
+  "id": "D4",
+  "face": 3,
+  "count": 4,
+  "dehn_zero": false,
+  "basis_deg": [
+   35.264389682754654
+  ],
+  "coefficients": [
+   3.0
+  ],
+  "dihedrals_deg": [
+   35.26439,
+   120.0
+  ]
+ },
+ {
+  "solid": "octahedron",
+  "id": "D8",
+  "face": 3,
+  "count": 8,
+  "dehn_zero": false,
+  "basis_deg": [
+   54.735610317245346
+  ],
+  "coefficients": [
+   3.0
+  ],
+  "dihedrals_deg": [
+   54.73561,
+   90.0
+  ]
+ },
+ {
+  "solid": "icosahedron",
+  "id": "D20",
+  "face": 3,
+  "count": 20,
+  "dehn_zero": false,
+  "basis_deg": [
+   69.0948425521107
+  ],
+  "coefficients": [
+   3.0
+  ],
+  "dihedrals_deg": [
+   69.094843,
+   72.0
+  ]
+ },
+ {
+  "solid": "cube",
+  "id": "CUBE",
+  "face": 4,
+  "count": 6,
+  "dehn_zero": true,
+  "basis_deg": [],
+  "coefficients": [],
+  "dihedrals_deg": [
+   45.0,
+   120.0
+  ],
+  "local_test_blocks": [],
+  "hepta": {
+   "pieces": 4,
+   "kinds": 1,
+   "kind_list": [
+    {
+     "n": 4,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "solid": "dodecahedron",
+  "id": "DODECAHEDRON",
+  "face": 5,
+  "count": 12,
+  "dehn_zero": false,
+  "basis_deg": [
+   58.282525588538995
+  ],
+  "coefficients": [
+   5.0
+  ],
+  "dihedrals_deg": [
+   58.282526,
+   120.0
+  ]
+ },
+ {
+  "solid": "truncated_tetrahedron",
+  "id": "TRUNCATED_TETRAHEDRON",
+  "face": 3,
+  "count": 4,
+  "dehn_zero": false,
+  "basis_deg": [
+   74.20683095173604,
+   67.11461952384143
+  ],
+  "coefficients": [
+   3.0,
+   3.517811819867572
+  ],
+  "dihedrals_deg": [
+   67.11462,
+   74.206831
+  ]
+ },
+ {
+  "solid": "truncated_tetrahedron",
+  "id": "TRUNCATED_TETRAHEDRON",
+  "face": 6,
+  "count": 4,
+  "dehn_zero": false,
+  "basis_deg": [
+   35.264389682754654,
+   146.44269023807928
+  ],
+  "coefficients": [
+   6.0,
+   7.035623639735144
+  ],
+  "dihedrals_deg": [
+   35.26439,
+   146.44269
+  ]
+ },
+ {
+  "solid": "cuboctahedron",
+  "id": "CUBOCTAHEDRON",
+  "face": 3,
+  "count": 8,
+  "dehn_zero": false,
+  "basis_deg": [
+   70.52877936550931
+  ],
+  "coefficients": [
+   6.0
+  ],
+  "dihedrals_deg": [
+   70.528779
+  ]
+ },
+ {
+  "solid": "cuboctahedron",
+  "id": "CUBOCTAHEDRON",
+  "face": 4,
+  "count": 6,
+  "dehn_zero": false,
+  "basis_deg": [
+   54.735610317245346
+  ],
+  "coefficients": [
+   12.0
+  ],
+  "dihedrals_deg": [
+   54.73561,
+   109.471221
+  ]
+ },
+ {
+  "solid": "truncated_cube",
+  "id": "TRUNCATED_CUBE",
+  "face": 3,
+  "count": 8,
+  "dehn_zero": false,
+  "basis_deg": [
+   80.26438968275465,
+   62.79942961983809
+  ],
+  "coefficients": [
+   3.0,
+   5.336470936991773
+  ],
+  "dihedrals_deg": [
+   62.79943,
+   80.26439
+  ]
+ },
+ {
+  "solid": "truncated_cube",
+  "id": "TRUNCATED_CUBE",
+  "face": 8,
+  "count": 6,
+  "dehn_zero": false,
+  "basis_deg": [
+   148.60028519008097
+  ],
+  "coefficients": [
+   14.230589165311395
+  ],
+  "dihedrals_deg": [
+   45.0,
+   148.600285
+  ]
+ },
+ {
+  "solid": "rhombicuboctahedron",
+  "id": "RHOMBICUBOCTAHEDRON",
+  "face": 3,
+  "count": 8,
+  "dehn_zero": false,
+  "basis_deg": [
+   77.23561031724535,
+   64.73682564555173
+  ],
+  "coefficients": [
+   3.0,
+   4.19689897789772
+  ],
+  "dihedrals_deg": [
+   64.736826,
+   77.23561
+  ]
+ },
+ {
+  "solid": "rhombicuboctahedron",
+  "id": "RHOMBICUBOCTAHEDRON",
+  "face": 4,
+  "count": 18,
+  "dehn_zero": false,
+  "basis_deg": [
+   98.42105811814942
+  ],
+  "coefficients": [
+   5.595865303863627
+  ],
+  "dihedrals_deg": [
+   67.5,
+   98.421058
+  ]
+ },
+ {
+  "solid": "truncated_dodecahedron",
+  "id": "TRUNCATED_DODECAHEDRON",
+  "face": 3,
+  "count": 20,
+  "dehn_zero": false,
+  "basis_deg": [
+   84.3401062708113,
+   60.96064913071135
+  ],
+  "coefficients": [
+   3.0,
+   8.908347047590196
+  ],
+  "dihedrals_deg": [
+   60.960649,
+   84.340106
+  ]
+ },
+ {
+  "solid": "truncated_dodecahedron",
+  "id": "TRUNCATED_DODECAHEDRON",
+  "face": 10,
+  "count": 12,
+  "dehn_zero": false,
+  "basis_deg": [
+   58.282525588538995,
+   149.5196754346443
+  ],
+  "coefficients": [
+   10.0,
+   29.694490158633986
+  ],
+  "dihedrals_deg": [
+   58.282526,
+   149.519675
+  ]
+ },
+ {
+  "solid": "icosidodecahedron",
+  "id": "ICOSIDODECAHEDRON",
+  "face": 5,
+  "count": 12,
+  "dehn_zero": false,
+  "basis_deg": [
+   63.43494882292201
+  ],
+  "coefficients": [
+   -3.090169943749474
+  ],
+  "dihedrals_deg": [
+   63.434949,
+   116.565051
+  ]
+ },
+ {
+  "solid": "icosidodecahedron",
+  "id": "ICOSIDODECAHEDRON",
+  "face": 3,
+  "count": 20,
+  "dehn_zero": false,
+  "basis_deg": [
+   79.1876830364283,
+   63.43494882292201
+  ],
+  "coefficients": [
+   3.0,
+   4.854101966249685
+  ],
+  "dihedrals_deg": [
+   63.434949,
+   79.187683
+  ]
+ },
+ {
+  "solid": "snub_cube",
+  "id": "SNUB_CUBE",
+  "face": 3,
+  "count": 32,
+  "dehn_zero": false,
+  "basis_deg": [
+   76.61729385671002,
+   65.18792552209811
+  ],
+  "coefficients": [
+   3.0,
+   4.031140121233805
+  ],
+  "dihedrals_deg": [
+   65.187926,
+   76.617294
+  ]
+ },
+ {
+  "solid": "snub_cube",
+  "id": "SNUB_CUBE",
+  "face": 4,
+  "count": 6,
+  "dehn_zero": false,
+  "basis_deg": [
+   66.3661362167946,
+   99.24829791160757
+  ],
+  "coefficients": [
+   4.0,
+   5.374853494978407
+  ],
+  "dihedrals_deg": [
+   66.366136,
+   99.248298
+  ]
+ },
+ {
+  "solid": "snub_dodecahedron",
+  "id": "SNUB_DODECAHEDRON",
+  "face": 3,
+  "count": 80,
+  "dehn_zero": false,
+  "basis_deg": [
+   82.08768302801694,
+   61.86337724137874
+  ],
+  "coefficients": [
+   3.0,
+   6.467512125346919
+  ],
+  "dihedrals_deg": [
+   61.863377,
+   82.087683
+  ]
+ },
+ {
+  "solid": "snub_dodecahedron",
+  "id": "SNUB_DODECAHEDRON",
+  "face": 5,
+  "count": 12,
+  "dehn_zero": false,
+  "basis_deg": [
+   70.84223724781809,
+   112.54649103448504
+  ],
+  "coefficients": [
+   5.0,
+   10.779186875578198
+  ],
+  "dihedrals_deg": [
+   70.842237,
+   112.546491
+  ]
+ },
+ {
+  "solid": "rhombicosidodecahedron",
+  "id": "RHOMBICOSIDODECAHEDRON",
+  "face": 3,
+  "count": 20,
+  "dehn_zero": false,
+  "basis_deg": [
+   82.3773681406497,
+   61.731322529522444
+  ],
+  "coefficients": [
+   3.0,
+   6.69885152824707
+  ],
+  "dihedrals_deg": [
+   61.731323,
+   82.377368
+  ]
+ },
+ {
+  "solid": "rhombicosidodecahedron",
+  "id": "RHOMBICOSIDODECAHEDRON",
+  "face": 5,
+  "count": 12,
+  "dehn_zero": false,
+  "basis_deg": [
+   71.56505117707799,
+   112.21698845256465
+  ],
+  "coefficients": [
+   5.0,
+   11.16475254707845
+  ],
+  "dihedrals_deg": [
+   71.565051,
+   112.216988
+  ]
+ },
+ {
+  "solid": "rhombicosidodecahedron",
+  "id": "RHOMBICOSIDODECAHEDRON",
+  "face": 4,
+  "count": 30,
+  "dehn_zero": false,
+  "basis_deg": [
+   76.71747441146101,
+   93.02584450895645
+  ],
+  "coefficients": [
+   4.0,
+   8.93180203766276
+  ],
+  "dihedrals_deg": [
+   76.717474,
+   93.025845
+  ]
+ },
+ {
+  "solid": "truncated_octahedron",
+  "id": "TRUNCATED_OCTAHEDRON",
+  "face": 4,
+  "count": 6,
+  "dehn_zero": false,
+  "basis_deg": [
+   70.52877936550931,
+   96.37937020844281
+  ],
+  "coefficients": [
+   4.0,
+   6.324555320336759
+  ],
+  "dihedrals_deg": [
+   70.528779,
+   96.37937
+  ]
+ },
+ {
+  "solid": "truncated_octahedron",
+  "id": "TRUNCATED_OCTAHEDRON",
+  "face": 6,
+  "count": 8,
+  "dehn_zero": false,
+  "basis_deg": [
+   54.735610317245346,
+   131.8103148957786
+  ],
+  "coefficients": [
+   6.0,
+   9.486832980505138
+  ],
+  "dihedrals_deg": [
+   54.73561,
+   131.810315
+  ]
+ },
+ {
+  "solid": "truncated_cuboctahedron",
+  "id": "TRUNCATED_CUBOCTAHEDRON",
+  "face": 4,
+  "count": 12,
+  "dehn_zero": false,
+  "basis_deg": [
+   77.23561031724535,
+   92.79803623203547
+  ],
+  "coefficients": [
+   4.0,
+   9.270443651571066
+  ],
+  "dihedrals_deg": [
+   77.23561,
+   92.798036
+  ]
+ },
+ {
+  "solid": "truncated_cuboctahedron",
+  "id": "TRUNCATED_CUBOCTAHEDRON",
+  "face": 6,
+  "count": 8,
+  "dehn_zero": false,
+  "basis_deg": [
+   124.97530385109732
+  ],
+  "coefficients": [
+   13.9056654773566
+  ],
+  "dihedrals_deg": [
+   67.5,
+   124.975304
+  ]
+ },
+ {
+  "solid": "truncated_cuboctahedron",
+  "id": "TRUNCATED_CUBOCTAHEDRON",
+  "face": 8,
+  "count": 6,
+  "dehn_zero": false,
+  "basis_deg": [
+   57.764389682754654,
+   142.22665991686722
+  ],
+  "coefficients": [
+   8.0,
+   18.54088730314213
+  ],
+  "dihedrals_deg": [
+   57.76439,
+   142.22666
+  ]
+ },
+ {
+  "solid": "truncated_icosidodecahedron",
+  "id": "TRUNCATED_ICOSIDODECAHEDRON",
+  "face": 10,
+  "count": 12,
+  "dehn_zero": false,
+  "basis_deg": [
+   65.9051574478893,
+   147.22972152871216
+  ],
+  "coefficients": [
+   10.0,
+   38.02394499851294
+  ],
+  "dihedrals_deg": [
+   65.905157,
+   147.229722
+  ]
+ },
+ {
+  "solid": "truncated_icosidodecahedron",
+  "id": "TRUNCATED_ICOSIDODECAHEDRON",
+  "face": 4,
+  "count": 30,
+  "dehn_zero": false,
+  "basis_deg": [
+   82.3773681406497,
+   91.00819809217737
+  ],
+  "coefficients": [
+   4.0,
+   15.209577999405175
+  ],
+  "dihedrals_deg": [
+   82.377368,
+   91.008198
+  ]
+ },
+ {
+  "solid": "truncated_icosidodecahedron",
+  "id": "TRUNCATED_ICOSIDODECAHEDRON",
+  "face": 6,
+  "count": 20,
+  "dehn_zero": false,
+  "basis_deg": [
+   76.71747441146101,
+   121.76208037911047
+  ],
+  "coefficients": [
+   6.0,
+   22.81436699910776
+  ],
+  "dihedrals_deg": [
+   76.717474,
+   121.76208
+  ]
+ },
+ {
+  "solid": "truncated_icosahedron",
+  "id": "TRUNCATED_ICOSAHEDRON",
+  "face": 6,
+  "count": 20,
+  "dehn_zero": false,
+  "basis_deg": [
+   69.0948425521107,
+   124.309360465594
+  ],
+  "coefficients": [
+   6.0,
+   14.868111954405693
+  ],
+  "dihedrals_deg": [
+   69.094843,
+   124.30936
+  ]
+ },
+ {
+  "solid": "truncated_icosahedron",
+  "id": "TRUNCATED_ICOSAHEDRON",
+  "face": 5,
+  "count": 12,
+  "dehn_zero": false,
+  "basis_deg": [
+   73.5277893072396,
+   111.381279068812
+  ],
+  "coefficients": [
+   5.0,
+   12.390093295338078
+  ],
+  "dihedrals_deg": [
+   73.527789,
+   111.381279
+  ]
+ },
+ {
+  "solid": "3-gonal prism",
+  "id": "PRISM_3",
+  "face": 3,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   82.81924421854171
+  ],
+  "coefficients": [
+   2.29128784747792
+  ],
+  "dihedrals_deg": [
+   60.0,
+   82.819244
+  ]
+ },
+ {
+  "solid": "3-gonal prism",
+  "id": "PRISM_3",
+  "face": 4,
+  "count": 3,
+  "dehn_zero": false,
+  "basis_deg": [
+   138.59037789072914
+  ],
+  "coefficients": [
+   3.0550504633038935
+  ],
+  "dihedrals_deg": [
+   30.0,
+   138.590378
+  ]
+ },
+ {
+  "solid": "3-gonal antiprism",
+  "id": "ANTIPRISM_3",
+  "face": 3,
+  "count": 8,
+  "dehn_zero": false,
+  "basis_deg": [
+   54.735610317245346
+  ],
+  "coefficients": [
+   3.0
+  ],
+  "dihedrals_deg": [
+   54.73561,
+   90.0
+  ]
+ },
+ {
+  "solid": "4-gonal prism",
+  "id": "PRISM_4",
+  "face": 4,
+  "count": 6,
+  "dehn_zero": true,
+  "basis_deg": [],
+  "coefficients": [],
+  "dihedrals_deg": [
+   45.0,
+   120.0
+  ],
+  "local_test_blocks": [],
+  "hepta": {
+   "pieces": 4,
+   "kinds": 1,
+   "kind_list": [
+    {
+     "n": 4,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "solid": "4-gonal antiprism",
+  "id": "ANTIPRISM_4",
+  "face": 4,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   40.06035902636068,
+   125.85856767210586
+  ],
+  "coefficients": [
+   4.0,
+   3.2906575520321453
+  ],
+  "dihedrals_deg": [
+   40.060359,
+   125.858568
+  ]
+ },
+ {
+  "solid": "4-gonal antiprism",
+  "id": "ANTIPRISM_4",
+  "face": 3,
+  "count": 8,
+  "dehn_zero": false,
+  "basis_deg": [
+   63.77580145289579,
+   78.04714410929805
+  ],
+  "coefficients": [
+   3.0,
+   2.467993164024109
+  ],
+  "dihedrals_deg": [
+   63.775801,
+   78.047144
+  ]
+ },
+ {
+  "solid": "5-gonal prism",
+  "id": "PRISM_5",
+  "face": 5,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   139.57639638822053
+  ],
+  "coefficients": [
+   4.933575776629915
+  ],
+  "dihedrals_deg": [
+   36.0,
+   139.576396
+  ]
+ },
+ {
+  "solid": "5-gonal prism",
+  "id": "PRISM_5",
+  "face": 4,
+  "count": 5,
+  "dehn_zero": false,
+  "basis_deg": [
+   110.21180180588973
+  ],
+  "coefficients": [
+   3.9468606213039323
+  ],
+  "dihedrals_deg": [
+   54.0,
+   110.211802
+  ]
+ },
+ {
+  "solid": "5-gonal antiprism",
+  "id": "ANTIPRISM_5",
+  "face": 5,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   31.717474411461005
+  ],
+  "coefficients": [
+   5.0
+  ],
+  "dihedrals_deg": [
+   31.717474,
+   144.0
+  ]
+ },
+ {
+  "solid": "5-gonal antiprism",
+  "id": "ANTIPRISM_5",
+  "face": 3,
+  "count": 10,
+  "dehn_zero": false,
+  "basis_deg": [
+   69.0948425521107
+  ],
+  "coefficients": [
+   3.0
+  ],
+  "dihedrals_deg": [
+   69.094843,
+   72.0
+  ]
+ },
+ {
+  "solid": "6-gonal prism",
+  "id": "PRISM_6",
+  "face": 6,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   151.04497562814015
+  ],
+  "coefficients": [
+   6.708203932499369
+  ],
+  "dihedrals_deg": [
+   30.0,
+   151.044976
+  ]
+ },
+ {
+  "solid": "6-gonal prism",
+  "id": "PRISM_6",
+  "face": 4,
+  "count": 6,
+  "dehn_zero": false,
+  "basis_deg": [
+   104.47751218592992
+  ],
+  "coefficients": [
+   4.47213595499958
+  ],
+  "dihedrals_deg": [
+   60.0,
+   104.477512
+  ]
+ },
+ {
+  "solid": "6-gonal antiprism",
+  "id": "ANTIPRISM_6",
+  "face": 6,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   26.288483213859585,
+   154.41210429731987
+  ],
+  "coefficients": [
+   6.0,
+   6.525983241483225
+  ],
+  "dihedrals_deg": [
+   26.288483,
+   154.412104
+  ]
+ },
+ {
+  "solid": "6-gonal antiprism",
+  "id": "ANTIPRISM_6",
+  "face": 3,
+  "count": 12,
+  "dehn_zero": false,
+  "basis_deg": [
+   72.61094566595166,
+   68.52929856756005
+  ],
+  "coefficients": [
+   3.0,
+   3.2629916207416123
+  ],
+  "dihedrals_deg": [
+   68.529299,
+   72.610946
+  ]
+ },
+ {
+  "solid": "7-gonal prism",
+  "id": "PRISM_7",
+  "face": 7,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   158.29805748136087
+  ],
+  "coefficients": [
+   8.79325187872373
+  ],
+  "dihedrals_deg": [
+   25.714286,
+   158.298057
+  ]
+ },
+ {
+  "solid": "7-gonal prism",
+  "id": "PRISM_7",
+  "face": 4,
+  "count": 7,
+  "dehn_zero": false,
+  "basis_deg": [
+   100.85097125931956
+  ],
+  "coefficients": [
+   5.024715359270703
+  ],
+  "dihedrals_deg": [
+   64.285714,
+   100.850971
+  ]
+ },
+ {
+  "solid": "7-gonal antiprism",
+  "id": "ANTIPRISM_7",
+  "face": 7,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   22.461126230712697,
+   160.9162832136284
+  ],
+  "coefficients": [
+   7.0,
+   8.608091391774847
+  ],
+  "dihedrals_deg": [
+   22.461126,
+   160.916283
+  ]
+ },
+ {
+  "solid": "7-gonal antiprism",
+  "id": "ANTIPRISM_7",
+  "face": 3,
+  "count": 14,
+  "dehn_zero": false,
+  "basis_deg": [
+   75.11113133620968,
+   66.36123892879054
+  ],
+  "coefficients": [
+   3.0,
+   3.6891820250463634
+  ],
+  "dihedrals_deg": [
+   66.361239,
+   75.111131
+  ]
+ },
+ {
+  "solid": "8-gonal prism",
+  "id": "PRISM_8",
+  "face": 8,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   163.15788376370116
+  ],
+  "coefficients": [
+   11.191730607727253
+  ],
+  "dihedrals_deg": [
+   22.5,
+   163.157884
+  ]
+ },
+ {
+  "solid": "8-gonal prism",
+  "id": "PRISM_8",
+  "face": 4,
+  "count": 8,
+  "dehn_zero": false,
+  "basis_deg": [
+   98.42105811814942
+  ],
+  "coefficients": [
+   5.595865303863627
+  ],
+  "dihedrals_deg": [
+   67.5,
+   98.421058
+  ]
+ },
+ {
+  "solid": "8-gonal antiprism",
+  "id": "ANTIPRISM_8",
+  "face": 8,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   19.61332677142955,
+   165.2392861882645
+  ],
+  "coefficients": [
+   8.0,
+   11.004388646188062
+  ],
+  "dihedrals_deg": [
+   19.613327,
+   165.239286
+  ]
+ },
+ {
+  "solid": "8-gonal antiprism",
+  "id": "ANTIPRISM_8",
+  "face": 3,
+  "count": 16,
+  "dehn_zero": false,
+  "basis_deg": [
+   76.98119144472463,
+   64.92023793724518
+  ],
+  "coefficients": [
+   3.0,
+   4.126645742320523
+  ],
+  "dihedrals_deg": [
+   64.920238,
+   76.981191
+  ]
+ },
+ {
+  "solid": "9-gonal prism",
+  "id": "PRISM_9",
+  "face": 9,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   166.56457307163916
+  ],
+  "coefficients": [
+   13.905387497328647
+  ],
+  "dihedrals_deg": [
+   20.0,
+   166.564573
+  ]
+ },
+ {
+  "solid": "9-gonal prism",
+  "id": "PRISM_9",
+  "face": 4,
+  "count": 9,
+  "dehn_zero": false,
+  "basis_deg": [
+   96.71771346418042
+  ],
+  "coefficients": [
+   6.180172221034955
+  ],
+  "dihedrals_deg": [
+   70.0,
+   96.717713
+  ]
+ },
+ {
+  "solid": "9-gonal antiprism",
+  "id": "ANTIPRISM_9",
+  "face": 9,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   17.40985204887148,
+   168.25281234608616
+  ],
+  "coefficients": [
+   9.0,
+   13.71640996142858
+  ],
+  "dihedrals_deg": [
+   17.409852,
+   168.252812
+  ]
+ },
+ {
+  "solid": "9-gonal antiprism",
+  "id": "ANTIPRISM_9",
+  "face": 3,
+  "count": 18,
+  "dehn_zero": false,
+  "basis_deg": [
+   78.4331198177224,
+   63.91572921797128
+  ],
+  "coefficients": [
+   3.0,
+   4.572136653809527
+  ],
+  "dihedrals_deg": [
+   63.915729,
+   78.43312
+  ]
+ },
+ {
+  "solid": "10-gonal prism",
+  "id": "PRISM_10",
+  "face": 10,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   169.04078107963062
+  ],
+  "coefficients": [
+   16.935270853310538
+  ],
+  "dihedrals_deg": [
+   18.0,
+   169.040781
+  ]
+ },
+ {
+  "solid": "10-gonal prism",
+  "id": "PRISM_10",
+  "face": 4,
+  "count": 10,
+  "dehn_zero": false,
+  "basis_deg": [
+   95.47960946018469
+  ],
+  "coefficients": [
+   6.774108341324216
+  ],
+  "dihedrals_deg": [
+   72.0,
+   95.479609
+  ]
+ },
+ {
+  "solid": "10-gonal antiprism",
+  "id": "ANTIPRISM_10",
+  "face": 10,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   15.653391139756067,
+   170.43446749683133
+  ],
+  "coefficients": [
+   10.0,
+   16.745047437425605
+  ],
+  "dihedrals_deg": [
+   15.653391,
+   170.434467
+  ]
+ },
+ {
+  "solid": "10-gonal antiprism",
+  "id": "ANTIPRISM_10",
+  "face": 3,
+  "count": 20,
+  "dehn_zero": false,
+  "basis_deg": [
+   79.5932533367076,
+   63.18851083438956
+  ],
+  "coefficients": [
+   3.0,
+   5.023514231227681
+  ],
+  "dihedrals_deg": [
+   63.188511,
+   79.593253
+  ]
+ },
+ {
+  "solid": "11-gonal prism",
+  "id": "PRISM_11",
+  "face": 11,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   170.89491979587677
+  ],
+  "coefficients": [
+   20.28203252798584
+  ],
+  "dihedrals_deg": [
+   16.363636,
+   170.89492
+  ]
+ },
+ {
+  "solid": "11-gonal prism",
+  "id": "PRISM_11",
+  "face": 4,
+  "count": 11,
+  "dehn_zero": false,
+  "basis_deg": [
+   94.55254010206161
+  ],
+  "coefficients": [
+   7.375284555631215
+  ],
+  "dihedrals_deg": [
+   73.636364,
+   94.55254
+  ]
+ },
+ {
+  "solid": "11-gonal antiprism",
+  "id": "ANTIPRISM_11",
+  "face": 11,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   14.220001208165181,
+   172.0631845676201
+  ],
+  "coefficients": [
+   11.0,
+   20.090843933748303
+  ],
+  "dihedrals_deg": [
+   14.220001,
+   172.063185
+  ]
+ },
+ {
+  "solid": "11-gonal antiprism",
+  "id": "ANTIPRISM_11",
+  "face": 3,
+  "count": 22,
+  "dehn_zero": false,
+  "basis_deg": [
+   80.5416257035433,
+   62.645605144126634
+  ],
+  "coefficients": [
+   3.0,
+   5.479321072840446
+  ],
+  "dihedrals_deg": [
+   62.645605,
+   80.541626
+  ]
+ },
+ {
+  "solid": "12-gonal prism",
+  "id": "PRISM_12",
+  "face": 12,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   172.31806856748375
+  ],
+  "coefficients": [
+   23.946091879259093
+  ],
+  "dihedrals_deg": [
+   15.0,
+   172.318069
+  ]
+ },
+ {
+  "solid": "12-gonal prism",
+  "id": "PRISM_12",
+  "face": 4,
+  "count": 12,
+  "dehn_zero": false,
+  "basis_deg": [
+   93.84096571625813
+  ],
+  "coefficients": [
+   7.982030626419698
+  ],
+  "dihedrals_deg": [
+   75.0,
+   93.840966
+  ]
+ },
+ {
+  "solid": "12-gonal antiprism",
+  "id": "ANTIPRISM_12",
+  "face": 12,
+  "count": 2,
+  "dehn_zero": false,
+  "basis_deg": [
+   13.02781050544072,
+   173.3104692143911
+  ],
+  "coefficients": [
+   12.0,
+   23.754143320036388
+  ],
+  "dihedrals_deg": [
+   13.027811,
+   173.310469
+  ]
+ },
+ {
+  "solid": "12-gonal antiprism",
+  "id": "ANTIPRISM_12",
+  "face": 3,
+  "count": 24,
+  "dehn_zero": false,
+  "basis_deg": [
+   81.33142350071502,
+   62.22984359520296
+  ],
+  "coefficients": [
+   3.0,
+   5.938535830009097
+  ],
+  "dihedrals_deg": [
+   62.229844,
+   81.331424
+  ]
+ }
+]

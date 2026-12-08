@@ -1,0 +1,5 @@
+rhombic triacontahedron: material angles [144.0]; local test blocks [144.0]; heptahedral cut: 120 pieces, 1 kinds [{'n': 120, 'achiral': False, 'hands': [60, 60]}]
+RT centre pyramid: material angles [72.0, 120.0]; local test blocks []; heptahedral cut: 4 pieces, 1 kinds [{'n': 4, 'achiral': False, 'hands': [2, 2]}]
+Vacuus-Solid (RT, 3 - sqrt5): material angles [240.0, 72.0, 216.0]; local test blocks [240.0]; heptahedral cut: 360 pieces, 3 kinds [{'n': 120, 'achiral': False, 'hands': [60, 60]}, {'n': 120, 'achiral': False, 'hands': [60, 60]}, {'n': 120, 'achiral': False, 'hands': [60, 60]}]
+  walls 120, edges 180, Dehn zero True, every wall seen from the centre True, cone volumes 64.721359549995793928 = solid 64.721359549995793928
+FINAL ok

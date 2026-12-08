@@ -1,0 +1,3365 @@
+[
+ {
+  "family": "PLATONIC",
+  "id": "D4",
+  "name": "tetrahedron",
+  "V": 4,
+  "E": 6,
+  "F": 4,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   70.528779366
+  ],
+  "S_over_pi": 2.3509593121836434,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PLATONIC",
+  "id": "D8",
+  "name": "octahedron",
+  "V": 6,
+  "E": 12,
+  "F": 8,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   109.471220634
+  ],
+  "S_over_pi": 7.298081375632713,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PLATONIC",
+  "id": "D20",
+  "name": "icosahedron",
+  "V": 12,
+  "E": 30,
+  "F": 20,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   138.189685104
+  ],
+  "S_over_pi": 23.0316141840369,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PLATONIC",
+  "id": "CUBE",
+  "name": "cube",
+  "V": 8,
+  "E": 12,
+  "F": 6,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   90.0
+  ],
+  "S_over_pi": 6.0,
+  "dehn_zero": true,
+  "S_rational": "6/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ]
+  },
+  "local_test_blocks": [],
+  "hepta": {
+   "pieces": 24,
+   "kinds": 1,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 24,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "PLATONIC",
+  "id": "DODECAHEDRON",
+  "name": "dodecahedron",
+  "V": 20,
+  "E": 30,
+  "F": 12,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   116.565051177
+  ],
+  "S_over_pi": 19.427508529513,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "TRUNCATED_TETRAHEDRON",
+  "name": "truncated_tetrahedron",
+  "V": 12,
+  "E": 18,
+  "F": 8,
+  "residual": 2.4545467326488633e-91,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   70.528779366,
+   109.471220634
+  ],
+  "S_over_pi": 9.649040687816356,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "CUBOCTAHEDRON",
+  "name": "cuboctahedron",
+  "V": 12,
+  "E": 24,
+  "F": 14,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   125.264389683
+  ],
+  "S_over_pi": 16.701918624367288,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "TRUNCATED_CUBE",
+  "name": "truncated_cube",
+  "V": 24,
+  "E": 36,
+  "F": 14,
+  "residual": 1.472728039589318e-90,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   90.0,
+   125.264389683
+  ],
+  "S_over_pi": 22.701918624367288,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "RHOMBICUBOCTAHEDRON",
+  "name": "rhombicuboctahedron",
+  "V": 24,
+  "E": 48,
+  "F": 26,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   135.0,
+   144.735610317
+  ],
+  "S_over_pi": 37.29808137563271,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "TRUNCATED_DODECAHEDRON",
+  "name": "truncated_dodecahedron",
+  "V": 60,
+  "E": 90,
+  "F": 32,
+  "residual": 1.5709099088952725e-89,
+  "edge_dev": 2.209092059383977e-90,
+  "dihedrals_deg": [
+   116.565051177,
+   142.622631859
+  ],
+  "S_over_pi": 66.9683858159631,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "ICOSIDODECAHEDRON",
+  "name": "icosidodecahedron",
+  "V": 30,
+  "E": 60,
+  "F": 32,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   142.622631859
+  ],
+  "S_over_pi": 47.540877286450105,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "SNUB_CUBE",
+  "name": "snub_cube",
+  "V": 24,
+  "E": 60,
+  "F": 38,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   142.983430074,
+   153.234587713
+  ],
+  "S_over_pi": 49.71137488581795,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "SNUB_DODECAHEDRON",
+  "name": "snub_dodecahedron",
+  "V": 60,
+  "E": 150,
+  "F": 92,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   152.929920276,
+   164.175366056
+  ],
+  "S_over_pi": 133.06432311996195,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "RHOMBICOSIDODECAHEDRON",
+  "name": "rhombicosidodecahedron",
+  "V": 60,
+  "E": 120,
+  "F": 62,
+  "residual": 7.36364019794659e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 102.4591227135499,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "TRUNCATED_OCTAHEDRON",
+  "name": "truncated_octahedron",
+  "V": 24,
+  "E": 36,
+  "F": 14,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   109.471220634,
+   125.264389683
+  ],
+  "S_over_pi": 24.0,
+  "dehn_zero": true,
+  "S_rational": "24/1",
+  "all_angles_rational": false,
+  "local_test": {
+   "109.471221": [
+    {
+     "125.26439": 2
+    }
+   ],
+   "125.26439": [
+    {
+     "109.471221": 1,
+     "125.26439": 1
+    }
+   ]
+  },
+  "local_test_blocks": [],
+  "hepta": {
+   "pieces": 72,
+   "kinds": 2,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 24,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 48,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "TRUNCATED_CUBOCTAHEDRON",
+  "name": "truncated_cuboctahedron",
+  "V": 48,
+  "E": 72,
+  "F": 26,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   125.264389683,
+   135.0,
+   144.735610317
+  ],
+  "S_over_pi": 54.0,
+  "dehn_zero": true,
+  "S_rational": "54/1",
+  "all_angles_rational": false,
+  "local_test": {
+   "125.26439": [],
+   "135.0": [],
+   "144.73561": []
+  },
+  "local_test_blocks": [
+   125.26439,
+   135.0,
+   144.73561
+  ],
+  "hepta": {
+   "pieces": 144,
+   "kinds": 3,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 48,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 48,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 48,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "TRUNCATED_ICOSIDODECAHEDRON",
+  "name": "truncated_icosidodecahedron",
+  "V": 120,
+  "E": 180,
+  "F": 62,
+  "residual": 6.214912327066922e-88,
+  "edge_dev": 1.8212736756254566e-88,
+  "dihedrals_deg": [
+   142.622631859,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 150.0,
+  "dehn_zero": true,
+  "S_rational": "150/1",
+  "all_angles_rational": false,
+  "local_test": {
+   "142.622632": [],
+   "148.282526": [],
+   "159.094843": []
+  },
+  "local_test_blocks": [
+   142.622632,
+   148.282526,
+   159.094843
+  ],
+  "hepta": {
+   "pieces": 360,
+   "kinds": 3,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 120,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 120,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 120,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ARCHIMEDEAN",
+  "id": "TRUNCATED_ICOSAHEDRON",
+  "name": "truncated_icosahedron",
+  "V": 60,
+  "E": 90,
+  "F": 32,
+  "residual": 1.9636373861190906e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   138.189685104,
+   142.622631859
+  ],
+  "S_over_pi": 70.57249147048701,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "D6",
+  "name": "J12 triangular_bipyramid",
+  "V": 5,
+  "E": 9,
+  "F": 6,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   70.528779366,
+   141.057558731
+  ],
+  "S_over_pi": 4.701918624367287,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "D10",
+  "name": "J13 pentagonal_bipyramid",
+  "V": 7,
+  "E": 15,
+  "F": 10,
+  "residual": 2.4545467326488633e-91,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   74.754736281,
+   138.189685104
+  ],
+  "S_over_pi": 9.753725180270617,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "D12",
+  "name": "J84 snub_disphenoid",
+  "V": 8,
+  "E": 18,
+  "F": 12,
+  "residual": 2.4545467326488633e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   96.198328941,
+   121.743157297,
+   166.440552298
+  ],
+  "S_over_pi": 12.316096895658314,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "D14",
+  "name": "J51 triaugmented_triangular_prism",
+  "V": 9,
+  "E": 21,
+  "F": 14,
+  "residual": 1.2272733663244316e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   109.471220634,
+   144.735610317,
+   169.471220634
+  ],
+  "S_over_pi": 14.947122063449068,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "D16",
+  "name": "J17 gyroelongated_square_bipyramid",
+  "V": 10,
+  "E": 24,
+  "F": 16,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   109.471220634,
+   127.551602906,
+   158.571770797
+  ],
+  "S_over_pi": 17.58198197052374,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J1_SQUARE_PYRAMID",
+  "name": "J1 square_pyramid",
+  "V": 5,
+  "E": 8,
+  "F": 5,
+  "residual": 2.4545467326488633e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   54.735610317,
+   109.471220634
+  ],
+  "S_over_pi": 3.6490406878163566,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J2_PENTAGONAL_PYRAMID",
+  "name": "J2 pentagonal_pyramid",
+  "V": 6,
+  "E": 10,
+  "F": 6,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   37.377368141,
+   138.189685104
+  ],
+  "S_over_pi": 4.876862590135309,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J7_ELONGATED_TRIANGULAR_PYRAMID",
+  "name": "J7 elongated_triangular_pyramid",
+  "V": 7,
+  "E": 12,
+  "F": 7,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   60.0,
+   70.528779366,
+   90.0,
+   160.528779366
+  ],
+  "S_over_pi": 6.350959312183644,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J26_GYROBIFASTIGIUM",
+  "name": "J26 gyrobifastigium",
+  "V": 8,
+  "E": 14,
+  "F": 8,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   60.0,
+   90.0,
+   150.0
+  ],
+  "S_over_pi": 8.0,
+  "dehn_zero": true,
+  "S_rational": "8/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "60.0": [
+    {
+     "150.0": 2
+    },
+    {
+     "60.0": 1,
+     "90.0": 1,
+     "150.0": 1
+    },
+    {
+     "60.0": 2,
+     "180.0": 1
+    },
+    {
+     "60.0": 2,
+     "90.0": 2
+    },
+    {
+     "60.0": 5
+    }
+   ],
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    },
+    {
+     "60.0": 2,
+     "150.0": 1
+    },
+    {
+     "60.0": 3,
+     "90.0": 1
+    }
+   ],
+   "150.0": [
+    {
+     "60.0": 1,
+     "150.0": 1
+    },
+    {
+     "60.0": 2,
+     "90.0": 1
+    }
+   ]
+  },
+  "local_test_blocks": [],
+  "hepta": {
+   "pieces": 28,
+   "kinds": 5,
+   "chiral_kinds": 2,
+   "kind_list": [
+    {
+     "n": 8,
+     "achiral": false,
+     "hands": [
+      4,
+      4
+     ]
+    },
+    {
+     "n": 4,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 8,
+     "achiral": false,
+     "hands": [
+      4,
+      4
+     ]
+    },
+    {
+     "n": 4,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 4,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J63_TRIDIMINISHED_ICOSAHEDRON",
+  "name": "J63 tridiminished_icosahedron",
+  "V": 9,
+  "E": 15,
+  "F": 8,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   63.434948823,
+   100.812316964,
+   138.189685104
+  ],
+  "S_over_pi": 8.401026413630975,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J49_AUGMENTED_TRIANGULAR_PRISM",
+  "name": "J49 augmented_triangular_prism",
+  "V": 7,
+  "E": 13,
+  "F": 8,
+  "residual": 1.2272733663244316e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   60.0,
+   90.0,
+   109.471220634,
+   114.735610317,
+   144.735610317
+  ],
+  "S_over_pi": 7.649040687816356,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J8_ELONGATED_SQUARE_PYRAMID",
+  "name": "J8 elongated_square_pyramid",
+  "V": 9,
+  "E": 16,
+  "F": 9,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   109.471220634,
+   144.735610317
+  ],
+  "S_over_pi": 9.649040687816356,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J14_ELONGATED_TRIANGULAR_BIPYRAMID",
+  "name": "J14 elongated_triangular_bipyramid",
+  "V": 8,
+  "E": 15,
+  "F": 9,
+  "residual": 2.4545467326488633e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   60.0,
+   70.528779366,
+   160.528779366
+  ],
+  "S_over_pi": 8.701918624367288,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J64_AUGMENTED_TRIDIMINISHED_ICOSAHEDRON",
+  "name": "J64 augmented_tridiminished_icosahedron",
+  "V": 10,
+  "E": 18,
+  "F": 10,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   63.434948823,
+   70.528779366,
+   100.812316964,
+   138.189685104,
+   171.341096329
+  ],
+  "S_over_pi": 10.751985725814619,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J50_BIAUGMENTED_TRIANGULAR_PRISM",
+  "name": "J50 biaugmented_triangular_prism",
+  "V": 8,
+  "E": 17,
+  "F": 11,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   90.0,
+   109.471220634,
+   114.735610317,
+   144.735610317,
+   169.471220634
+  ],
+  "S_over_pi": 11.298081375632712,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J15_ELONGATED_SQUARE_BIPYRAMID",
+  "name": "J15 elongated_square_bipyramid",
+  "V": 10,
+  "E": 20,
+  "F": 12,
+  "residual": 2.4545467326488633e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   109.471220634,
+   144.735610317
+  ],
+  "S_over_pi": 13.298081375632712,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J62_METABIDIMINISHED_ICOSAHEDRON",
+  "name": "J62 metabidiminished_icosahedron",
+  "V": 10,
+  "E": 20,
+  "F": 12,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   63.434948823,
+   100.812316964,
+   138.189685104
+  ],
+  "S_over_pi": 13.277889003766283,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J10_GYROELONGATED_SQUARE_PYRAMID",
+  "name": "J10 gyroelongated_square_pyramid",
+  "V": 9,
+  "E": 20,
+  "F": 13,
+  "residual": 2.4545467326488633e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   103.836160479,
+   109.471220634,
+   127.551602906,
+   158.571770797
+  ],
+  "S_over_pi": 13.93294128270738,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J86_SPHENOCORONA",
+  "name": "J86 sphenocorona",
+  "V": 10,
+  "E": 22,
+  "F": 14,
+  "residual": 2.4545467326488633e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   97.455522308,
+   109.524033657,
+   117.019034369,
+   118.892203323,
+   131.441571437,
+   135.991508063,
+   143.478723794,
+   159.8923964
+  ],
+  "S_over_pi": 15.526123992035407,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J27_TRIANGULAR_ORTHOBICUPOLA",
+  "name": "J27 triangular_orthobicupola",
+  "V": 12,
+  "E": 24,
+  "F": 14,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   109.471220634,
+   125.264389683,
+   141.057558731
+  ],
+  "S_over_pi": 16.701918624367288,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J16_ELONGATED_PENTAGONAL_BIPYRAMID",
+  "name": "J16 elongated_pentagonal_bipyramid",
+  "V": 12,
+  "E": 25,
+  "F": 15,
+  "residual": 2.4545467326488633e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   108.0,
+   127.377368141,
+   138.189685104
+  ],
+  "S_over_pi": 17.753725180270617,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J11_GYROELONGATED_PENTAGONAL_PYRAMID",
+  "name": "J11 gyroelongated_pentagonal_pyramid",
+  "V": 11,
+  "E": 25,
+  "F": 16,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   100.812316964,
+   138.189685104
+  ],
+  "S_over_pi": 18.154751593901594,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J58_AUGMENTED_DODECAHEDRON",
+  "name": "J58 augmented_dodecahedron",
+  "V": 21,
+  "E": 35,
+  "F": 16,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   138.189685104,
+   153.942419318
+  ],
+  "S_over_pi": 24.304371119648305,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J87_AUGMENTED_SPHENOCORONA",
+  "name": "J87 augmented_sphenocorona",
+  "V": 11,
+  "E": 26,
+  "F": 17,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   97.455522308,
+   109.471220634,
+   109.524033657,
+   118.892203323,
+   131.441571437,
+   135.991508063,
+   143.478723794,
+   152.191132625,
+   159.8923964,
+   164.259643974,
+   171.754644687
+  ],
+  "S_over_pi": 19.175164679851765,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J88_SPHENOMEGACORONA",
+  "name": "J88 sphenomegacorona",
+  "V": 12,
+  "E": 28,
+  "F": 18,
+  "residual": 1.2272733663244316e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   72.972995682,
+   86.726830128,
+   117.355565093,
+   129.444567742,
+   137.240083816,
+   143.738326159,
+   154.722283871,
+   161.482849338,
+   171.645735989
+  ],
+  "S_over_pi": 20.685940269873782,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J28_SQUARE_ORTHOBICUPOLA",
+  "name": "J28 square_orthobicupola",
+  "V": 16,
+  "E": 32,
+  "F": 18,
+  "residual": 2.4545467326488633e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   109.471220634,
+   135.0,
+   144.735610317
+  ],
+  "S_over_pi": 23.298081375632712,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J29_SQUARE_GYROBICUPOLA",
+  "name": "J29 square_gyrobicupola",
+  "V": 16,
+  "E": 32,
+  "F": 18,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   99.735610317,
+   135.0,
+   144.735610317
+  ],
+  "S_over_pi": 23.298081375632712,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J59_PARABIAUGMENTED_DODECAHEDRON",
+  "name": "J59 parabiaugmented_dodecahedron",
+  "V": 22,
+  "E": 40,
+  "F": 20,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   138.189685104,
+   153.942419318
+  ],
+  "S_over_pi": 29.181233709783616,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J60_METABIAUGMENTED_DODECAHEDRON",
+  "name": "J60 metabiaugmented_dodecahedron",
+  "V": 22,
+  "E": 40,
+  "F": 20,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   138.189685104,
+   153.942419318
+  ],
+  "S_over_pi": 29.181233709783616,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J35_ELONGATED_TRIANGULAR_ORTHOBICUPOLA",
+  "name": "J35 elongated_triangular_orthobicupola",
+  "V": 18,
+  "E": 36,
+  "F": 20,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   120.0,
+   125.264389683,
+   144.735610317,
+   160.528779366
+  ],
+  "S_over_pi": 26.701918624367288,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J36_ELONGATED_TRIANGULAR_GYROBICUPOLA",
+  "name": "J36 elongated_triangular_gyrobicupola",
+  "V": 18,
+  "E": 36,
+  "F": 20,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   120.0,
+   125.264389683,
+   144.735610317,
+   160.528779366
+  ],
+  "S_over_pi": 26.701918624367288,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J89_HEBESPHENOMEGACORONA",
+  "name": "J89 hebesphenomegacorona",
+  "V": 14,
+  "E": 33,
+  "F": 21,
+  "residual": 1.2272733663244316e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   102.523781128,
+   111.734776497,
+   128.495982102,
+   133.972805027,
+   141.341104611,
+   149.564830476,
+   152.975578452,
+   157.148148151
+  ],
+  "S_over_pi": 25.21326329592119,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J61_TRIAUGMENTED_DODECAHEDRON",
+  "name": "J61 triaugmented_dodecahedron",
+  "V": 23,
+  "E": 45,
+  "F": 24,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   138.189685104,
+   153.942419318
+  ],
+  "S_over_pi": 34.05809629991892,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J90_DISPHENOCINGULUM",
+  "name": "J90 disphenocingulum",
+  "V": 16,
+  "E": 38,
+  "F": 24,
+  "residual": 1.2272733663244316e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   100.193919516,
+   124.701918794,
+   133.591187437,
+   136.335944385,
+   148.433992438,
+   154.418829312,
+   166.811370165
+  ],
+  "S_over_pi": 29.616696145526962,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J85_SNUB_SQUARE_ANTIPRISM",
+  "name": "J85 snub_square_antiprism",
+  "V": 16,
+  "E": 40,
+  "F": 26,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   114.645208809,
+   144.143620614,
+   145.440629269,
+   164.257394907
+  ],
+  "S_over_pi": 31.672465520563577,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J37_ELONGATED_SQUARE_GYROBICUPOLA",
+  "name": "J37 elongated_square_gyrobicupola",
+  "V": 24,
+  "E": 48,
+  "F": 26,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   135.0,
+   144.735610317
+  ],
+  "S_over_pi": 37.29808137563271,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J44_GYROELONGATED_TRIANGULAR_BICUPOLA",
+  "name": "J44 gyroelongated_triangular_bicupola",
+  "V": 18,
+  "E": 42,
+  "F": 26,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   125.264389683,
+   145.221891332,
+   153.635039197,
+   169.428208245
+  ],
+  "S_over_pi": 32.97667330514826,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J34_PENTAGONAL_ORTHOBIROTUNDA",
+  "name": "J34 pentagonal_orthobirotunda",
+  "V": 30,
+  "E": 60,
+  "F": 32,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   126.869897646,
+   142.622631859,
+   158.375366073
+  ],
+  "S_over_pi": 47.540877286450105,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J45_GYROELONGATED_SQUARE_BICUPOLA",
+  "name": "J45 gyroelongated_square_bicupola",
+  "V": 24,
+  "E": 56,
+  "F": 34,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   135.0,
+   141.594518216,
+   144.735610317,
+   151.330128533,
+   153.962382889
+  ],
+  "S_over_pi": 45.56980591835302,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J48_GYROELONGATED_PENTAGONAL_BIROTUNDA",
+  "name": "J48 gyroelongated_pentagonal_birotunda",
+  "V": 40,
+  "E": 90,
+  "F": 52,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   142.622631859,
+   158.681593299,
+   159.186506673,
+   174.434327513
+  ],
+  "S_over_pi": 75.81122741421443,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J3_TRIANGULAR_CUPOLA",
+  "name": "J3 triangular_cupola",
+  "V": 9,
+  "E": 15,
+  "F": 8,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   54.735610317,
+   70.528779366,
+   125.264389683
+  ],
+  "S_over_pi": 8.350959312183644,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J4_SQUARE_CUPOLA",
+  "name": "J4 square_cupola",
+  "V": 12,
+  "E": 20,
+  "F": 10,
+  "residual": 1.9636373861190906e-90,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   45.0,
+   54.735610317,
+   135.0,
+   144.735610317
+  ],
+  "S_over_pi": 11.649040687816356,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J52_AUGMENTED_PENTAGONAL_PRISM",
+  "name": "J52 augmented_pentagonal_prism",
+  "V": 11,
+  "E": 19,
+  "F": 10,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   108.0,
+   109.471220634,
+   144.735610317,
+   162.735610317
+  ],
+  "S_over_pi": 11.649040687816356,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J9_ELONGATED_PENTAGONAL_PYRAMID",
+  "name": "J9 elongated_pentagonal_pyramid",
+  "V": 11,
+  "E": 20,
+  "F": 11,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   108.0,
+   127.377368141,
+   138.189685104
+  ],
+  "S_over_pi": 12.876862590135309,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J54_AUGMENTED_HEXAGONAL_PRISM",
+  "name": "J54 augmented_hexagonal_prism",
+  "V": 13,
+  "E": 22,
+  "F": 11,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   109.471220634,
+   120.0,
+   144.735610317,
+   174.735610317
+  ],
+  "S_over_pi": 13.649040687816356,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J53_BIAUGMENTED_PENTAGONAL_PRISM",
+  "name": "J53 biaugmented_pentagonal_prism",
+  "V": 12,
+  "E": 23,
+  "F": 13,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   108.0,
+   109.471220634,
+   144.735610317,
+   162.735610317
+  ],
+  "S_over_pi": 15.298081375632712,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J18_ELONGATED_TRIANGULAR_CUPOLA",
+  "name": "J18 elongated_triangular_cupola",
+  "V": 15,
+  "E": 27,
+  "F": 14,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   120.0,
+   125.264389683,
+   144.735610317,
+   160.528779366
+  ],
+  "S_over_pi": 18.350959312183644,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J65_AUGMENTED_TRUNCATED_TETRAHEDRON",
+  "name": "J65 augmented_truncated_tetrahedron",
+  "V": 15,
+  "E": 27,
+  "F": 14,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   70.528779366,
+   109.471220634,
+   125.264389683,
+   141.057558731,
+   164.206830952
+  ],
+  "S_over_pi": 18.0,
+  "dehn_zero": true,
+  "S_rational": "18/1",
+  "all_angles_rational": false,
+  "local_test": {
+   "70.528779": [
+    {
+     "125.26439": 1,
+     "164.206831": 1
+    },
+    {
+     "109.471221": 1,
+     "180.0": 1
+    },
+    {
+     "70.528779": 1,
+     "109.471221": 2
+    }
+   ],
+   "109.471221": [
+    {
+     "125.26439": 2
+    },
+    {
+     "109.471221": 1,
+     "141.057559": 1
+    },
+    {
+     "70.528779": 1,
+     "180.0": 1
+    },
+    {
+     "70.528779": 2,
+     "109.471221": 1
+    }
+   ],
+   "125.26439": [
+    {
+     "109.471221": 1,
+     "125.26439": 1
+    },
+    {
+     "70.528779": 1,
+     "164.206831": 1
+    }
+   ],
+   "141.057559": [
+    {
+     "109.471221": 2
+    }
+   ],
+   "164.206831": [
+    {
+     "70.528779": 1,
+     "125.26439": 1
+    }
+   ]
+  },
+  "local_test_blocks": [],
+  "hepta": {
+   "pieces": 54,
+   "kinds": 13,
+   "chiral_kinds": 5,
+   "kind_list": [
+    {
+     "n": 3,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 6,
+     "achiral": false,
+     "hands": [
+      3,
+      3
+     ]
+    },
+    {
+     "n": 3,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 3,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 6,
+     "achiral": false,
+     "hands": [
+      3,
+      3
+     ]
+    },
+    {
+     "n": 3,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 6,
+     "achiral": false,
+     "hands": [
+      3,
+      3
+     ]
+    },
+    {
+     "n": 3,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 6,
+     "achiral": false,
+     "hands": [
+      3,
+      3
+     ]
+    },
+    {
+     "n": 3,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 6,
+     "achiral": false,
+     "hands": [
+      3,
+      3
+     ]
+    },
+    {
+     "n": 3,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 3,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J91_BILUNABIROTUNDA",
+  "name": "J91 bilunabirotunda",
+  "V": 14,
+  "E": 26,
+  "F": 14,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   63.434948823,
+   100.812316964,
+   110.905157448,
+   142.622631859,
+   159.094842552
+  ],
+  "S_over_pi": 17.524163823495666,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J55_PARABIAUGMENTED_HEXAGONAL_PRISM",
+  "name": "J55 parabiaugmented_hexagonal_prism",
+  "V": 14,
+  "E": 26,
+  "F": 14,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   109.471220634,
+   120.0,
+   144.735610317,
+   174.735610317
+  ],
+  "S_over_pi": 17.298081375632712,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J56_METABIAUGMENTED_HEXAGONAL_PRISM",
+  "name": "J56 metabiaugmented_hexagonal_prism",
+  "V": 14,
+  "E": 26,
+  "F": 14,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   109.471220634,
+   120.0,
+   144.735610317,
+   174.735610317
+  ],
+  "S_over_pi": 17.298081375632712,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J6_PENTAGONAL_ROTUNDA",
+  "name": "J6 pentagonal_rotunda",
+  "V": 20,
+  "E": 35,
+  "F": 17,
+  "residual": 3.9272747722381812e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   63.434948823,
+   79.187683036,
+   142.622631859
+  ],
+  "S_over_pi": 23.770438643225052,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J57_TRIAUGMENTED_HEXAGONAL_PRISM",
+  "name": "J57 triaugmented_hexagonal_prism",
+  "V": 15,
+  "E": 30,
+  "F": 17,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   109.471220634,
+   144.735610317,
+   174.735610317
+  ],
+  "S_over_pi": 20.94712206344907,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J19_ELONGATED_SQUARE_CUPOLA",
+  "name": "J19 elongated_square_cupola",
+  "V": 20,
+  "E": 36,
+  "F": 18,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   135.0,
+   144.735610317
+  ],
+  "S_over_pi": 25.649040687816356,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J22_GYROELONGATED_TRIANGULAR_CUPOLA",
+  "name": "J22 gyroelongated_triangular_cupola",
+  "V": 15,
+  "E": 33,
+  "F": 20,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   98.89942888,
+   125.264389683,
+   145.221891332,
+   153.635039197,
+   169.428208245
+  ],
+  "S_over_pi": 24.625713992964613,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J66_AUGMENTED_TRUNCATED_CUBE",
+  "name": "J66 augmented_truncated_cube",
+  "V": 28,
+  "E": 48,
+  "F": 22,
+  "residual": 2.945456079178636e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   90.0,
+   125.264389683,
+   135.0,
+   144.735610317,
+   170.264389683
+  ],
+  "S_over_pi": 34.35095931218364,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J30_PENTAGONAL_ORTHOBICUPOLA",
+  "name": "J30 pentagonal_orthobicupola",
+  "V": 20,
+  "E": 40,
+  "F": 22,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   63.434948823,
+   74.754736281,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 29.753725180270617,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J31_PENTAGONAL_GYROBICUPOLA",
+  "name": "J31 pentagonal_gyrobicupola",
+  "V": 20,
+  "E": 40,
+  "F": 22,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   69.094842552,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 29.753725180270617,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J23_GYROELONGATED_SQUARE_CUPOLA",
+  "name": "J23 gyroelongated_square_cupola",
+  "V": 20,
+  "E": 44,
+  "F": 26,
+  "residual": 2.945456079178636e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   96.594518216,
+   135.0,
+   141.594518216,
+   144.735610317,
+   151.330128533,
+   153.962382889
+  ],
+  "S_over_pi": 33.92076523053667,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J32_PENTAGONAL_ORTHOCUPOLAROTUNDA",
+  "name": "J32 pentagonal_orthocupolarotunda",
+  "V": 25,
+  "E": 50,
+  "F": 27,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   95.152423234,
+   116.565051177,
+   142.622631859,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 38.64730123336036,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J33_PENTAGONAL_GYROCUPOLAROTUNDA",
+  "name": "J33 pentagonal_gyrocupolarotunda",
+  "V": 25,
+  "E": 50,
+  "F": 27,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   100.812316964,
+   110.905157448,
+   142.622631859,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 38.64730123336036,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J67_BIAUGMENTED_TRUNCATED_CUBE",
+  "name": "J67 biaugmented_truncated_cube",
+  "V": 32,
+  "E": 60,
+  "F": 30,
+  "residual": 1.9636373861190906e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   90.0,
+   125.264389683,
+   135.0,
+   144.735610317,
+   170.264389683
+  ],
+  "S_over_pi": 46.0,
+  "dehn_zero": true,
+  "S_rational": "46/1",
+  "all_angles_rational": false,
+  "local_test": {
+   "90.0": [
+    {
+     "135.0": 2
+    },
+    {
+     "125.26439": 1,
+     "144.73561": 1
+    },
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ],
+   "125.26439": [
+    {
+     "90.0": 1,
+     "144.73561": 1
+    }
+   ],
+   "135.0": [
+    {
+     "90.0": 1,
+     "135.0": 1
+    }
+   ],
+   "144.73561": [
+    {
+     "90.0": 1,
+     "125.26439": 1
+    }
+   ],
+   "170.26439": []
+  },
+  "local_test_blocks": [
+   170.26439
+  ],
+  "hepta": {
+   "pieces": 120,
+   "kinds": 8,
+   "chiral_kinds": 2,
+   "kind_list": [
+    {
+     "n": 8,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 16,
+     "achiral": false,
+     "hands": [
+      8,
+      8
+     ]
+    },
+    {
+     "n": 16,
+     "achiral": false,
+     "hands": [
+      8,
+      8
+     ]
+    },
+    {
+     "n": 8,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 8,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 24,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 32,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 8,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J38_ELONGATED_PENTAGONAL_ORTHOBICUPOLA",
+  "name": "J38 elongated_pentagonal_orthobicupola",
+  "V": 30,
+  "E": 60,
+  "F": 32,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   121.717474411,
+   127.377368141,
+   144.0,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 47.753725180270614,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J39_ELONGATED_PENTAGONAL_GYROBICUPOLA",
+  "name": "J39 elongated_pentagonal_gyrobicupola",
+  "V": 30,
+  "E": 60,
+  "F": 32,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   121.717474411,
+   127.377368141,
+   144.0,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 47.753725180270614,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J25_GYROELONGATED_PENTAGONAL_ROTUNDA",
+  "name": "J25 gyroelongated_pentagonal_rotunda",
+  "V": 30,
+  "E": 65,
+  "F": 37,
+  "residual": 1.9636373861190906e-90,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   95.246644476,
+   142.622631859,
+   158.681593299,
+   159.186506673,
+   174.434327513
+  ],
+  "S_over_pi": 52.04078877098937,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J40_ELONGATED_PENTAGONAL_ORTHOCUPOLAROTUNDA",
+  "name": "J40 elongated_pentagonal_orthocupolarotunda",
+  "V": 35,
+  "E": 70,
+  "F": 37,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   121.717474411,
+   127.377368141,
+   142.622631859,
+   144.0,
+   148.282525589,
+   153.434948823,
+   159.094842552,
+   169.187683036
+  ],
+  "S_over_pi": 56.64730123336036,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J41_ELONGATED_PENTAGONAL_GYROCUPOLAROTUNDA",
+  "name": "J41 elongated_pentagonal_gyrocupolarotunda",
+  "V": 35,
+  "E": 70,
+  "F": 37,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   121.717474411,
+   127.377368141,
+   142.622631859,
+   144.0,
+   148.282525589,
+   153.434948823,
+   159.094842552,
+   169.187683036
+  ],
+  "S_over_pi": 56.64730123336036,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J42_ELONGATED_PENTAGONAL_ORTHOBIROTUNDA",
+  "name": "J42 elongated_pentagonal_orthobirotunda",
+  "V": 40,
+  "E": 80,
+  "F": 42,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   142.622631859,
+   144.0,
+   153.434948823,
+   169.187683036
+  ],
+  "S_over_pi": 65.5408772864501,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J43_ELONGATED_PENTAGONAL_GYROBIROTUNDA",
+  "name": "J43 elongated_pentagonal_gyrobirotunda",
+  "V": 40,
+  "E": 80,
+  "F": 42,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   142.622631859,
+   144.0,
+   153.434948823,
+   169.187683036
+  ],
+  "S_over_pi": 65.5408772864501,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J46_GYROELONGATED_PENTAGONAL_BICUPOLA",
+  "name": "J46 gyroelongated_pentagonal_bicupola",
+  "V": 30,
+  "E": 70,
+  "F": 42,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   126.964118888,
+   132.624012617,
+   148.282525589,
+   159.094842552,
+   159.186506673
+  ],
+  "S_over_pi": 58.02407530803494,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J47_GYROELONGATED_PENTAGONAL_CUPOLAROTUNDA",
+  "name": "J47 gyroelongated_pentagonal_cupolarotunda",
+  "V": 35,
+  "E": 80,
+  "F": 47,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   126.964118888,
+   132.624012617,
+   142.622631859,
+   148.282525589,
+   158.681593299,
+   159.094842552,
+   159.186506673,
+   174.434327513
+  ],
+  "S_over_pi": 66.91765136112468,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J72_GYRATE_RHOMBICOSIDODECAHEDRON",
+  "name": "J72 gyrate_rhombicosidodecahedron",
+  "V": 60,
+  "E": 120,
+  "F": 62,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   148.282525589,
+   153.434948823,
+   153.942419318,
+   159.094842552
+  ],
+  "S_over_pi": 102.4591227135499,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J73_PARABIGYRATE_RHOMBICOSIDODECAHEDRON",
+  "name": "J73 parabigyrate_rhombicosidodecahedron",
+  "V": 60,
+  "E": 120,
+  "F": 62,
+  "residual": 7.36364019794659e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   148.282525589,
+   153.434948823,
+   153.942419318,
+   159.094842552
+  ],
+  "S_over_pi": 102.4591227135499,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J74_METABIGYRATE_RHOMBICOSIDODECAHEDRON",
+  "name": "J74 metabigyrate_rhombicosidodecahedron",
+  "V": 60,
+  "E": 120,
+  "F": 62,
+  "residual": 1.472728039589318e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   148.282525589,
+   153.434948823,
+   153.942419318,
+   159.094842552
+  ],
+  "S_over_pi": 102.4591227135499,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J75_TRIGYRATE_RHOMBICOSIDODECAHEDRON",
+  "name": "J75 trigyrate_rhombicosidodecahedron",
+  "V": 60,
+  "E": 120,
+  "F": 62,
+  "residual": 9.818186930595453e-91,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   148.282525589,
+   153.434948823,
+   153.942419318,
+   159.094842552
+  ],
+  "S_over_pi": 102.4591227135499,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J5_PENTAGONAL_CUPOLA",
+  "name": "J5 pentagonal_cupola",
+  "V": 15,
+  "E": 25,
+  "F": 12,
+  "residual": 1.9636373861190906e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   31.717474411,
+   37.377368141,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 14.876862590135309,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J92_TRIANGULAR_HEBESPHENOROTUNDA",
+  "name": "J92 triangular_hebesphenorotunda",
+  "V": 18,
+  "E": 36,
+  "F": 20,
+  "residual": 4.909093465297727e-91,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   100.812316964,
+   110.905157448,
+   138.189685104,
+   142.622631859,
+   159.094842552
+  ],
+  "S_over_pi": 26.401026413630976,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J20_ELONGATED_PENTAGONAL_CUPOLA",
+  "name": "J20 elongated_pentagonal_cupola",
+  "V": 25,
+  "E": 45,
+  "F": 22,
+  "residual": 3.9272747722381812e-90,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   121.717474411,
+   127.377368141,
+   144.0,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 32.87686259013531,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J21_ELONGATED_PENTAGONAL_ROTUNDA",
+  "name": "J21 elongated_pentagonal_rotunda",
+  "V": 30,
+  "E": 55,
+  "F": 27,
+  "residual": 1.9636373861190906e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   90.0,
+   142.622631859,
+   144.0,
+   153.434948823,
+   169.187683036
+  ],
+  "S_over_pi": 41.77043864322505,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J24_GYROELONGATED_PENTAGONAL_CUPOLA",
+  "name": "J24 gyroelongated_pentagonal_cupola",
+  "V": 25,
+  "E": 55,
+  "F": 32,
+  "residual": 3.9272747722381812e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   95.246644476,
+   126.964118888,
+   132.624012617,
+   148.282525589,
+   159.094842552,
+   159.186506673
+  ],
+  "S_over_pi": 43.14721271789963,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J83_TRIDIMINISHED_RHOMBICOSIDODECAHEDRON",
+  "name": "J83 tridiminished_rhombicosidodecahedron",
+  "V": 45,
+  "E": 75,
+  "F": 32,
+  "residual": 3.9272747722381812e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   121.717474411,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 57.82853494314397,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J80_PARABIDIMINISHED_RHOMBICOSIDODECAHEDRON",
+  "name": "J80 parabidiminished_rhombicosidodecahedron",
+  "V": 50,
+  "E": 90,
+  "F": 42,
+  "residual": 3.9272747722381812e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   121.717474411,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 72.70539753327928,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J81_METABIDIMINISHED_RHOMBICOSIDODECAHEDRON",
+  "name": "J81 metabidiminished_rhombicosidodecahedron",
+  "V": 50,
+  "E": 90,
+  "F": 42,
+  "residual": 3.9272747722381812e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   121.717474411,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 72.70539753327928,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J82_GYRATE_BIDIMINISHED_RHOMBICOSIDODECAHEDRON",
+  "name": "J82 gyrate_bidiminished_rhombicosidodecahedron",
+  "V": 50,
+  "E": 90,
+  "F": 42,
+  "residual": 3.9272747722381812e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   121.717474411,
+   148.282525589,
+   153.434948823,
+   153.942419318,
+   159.094842552
+  ],
+  "S_over_pi": 72.70539753327928,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J68_AUGMENTED_TRUNCATED_DODECAHEDRON",
+  "name": "J68 augmented_truncated_dodecahedron",
+  "V": 65,
+  "E": 105,
+  "F": 42,
+  "residual": 1.5709099088952725e-89,
+  "edge_dev": 2.7000014059137496e-90,
+  "dihedrals_deg": [
+   116.565051177,
+   142.622631859,
+   148.282525589,
+   153.942419318,
+   159.094842552,
+   174.340106271
+  ],
+  "S_over_pi": 81.8452484060984,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J76_DIMINISHED_RHOMBICOSIDODECAHEDRON",
+  "name": "J76 diminished_rhombicosidodecahedron",
+  "V": 55,
+  "E": 105,
+  "F": 52,
+  "residual": 3.9272747722381812e-90,
+  "edge_dev": 3.681820098973295e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   121.717474411,
+   148.282525589,
+   159.094842552
+  ],
+  "S_over_pi": 87.58226012341458,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J77_PARAGYRATE_DIMINISHED_RHOMBICOSIDODECAHEDRON",
+  "name": "J77 paragyrate_diminished_rhombicosidodecahedron",
+  "V": 55,
+  "E": 105,
+  "F": 52,
+  "residual": 3.9272747722381812e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   121.717474411,
+   148.282525589,
+   153.434948823,
+   153.942419318,
+   159.094842552
+  ],
+  "S_over_pi": 87.58226012341458,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J78_METAGYRATE_DIMINISHED_RHOMBICOSIDODECAHEDRON",
+  "name": "J78 metagyrate_diminished_rhombicosidodecahedron",
+  "V": 55,
+  "E": 105,
+  "F": 52,
+  "residual": 1.9636373861190906e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   121.717474411,
+   148.282525589,
+   153.434948823,
+   153.942419318,
+   159.094842552
+  ],
+  "S_over_pi": 87.58226012341458,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J69_PARABIAUGMENTED_TRUNCATED_DODECAHEDRON",
+  "name": "J69 parabiaugmented_truncated_dodecahedron",
+  "V": 70,
+  "E": 120,
+  "F": 52,
+  "residual": 2.1600011247309997e-89,
+  "edge_dev": 4.66363879203284e-90,
+  "dihedrals_deg": [
+   116.565051177,
+   142.622631859,
+   148.282525589,
+   153.942419318,
+   159.094842552,
+   174.340106271
+  ],
+  "S_over_pi": 96.72211099623371,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J70_METABIAUGMENTED_TRUNCATED_DODECAHEDRON",
+  "name": "J70 metabiaugmented_truncated_dodecahedron",
+  "V": 70,
+  "E": 120,
+  "F": 52,
+  "residual": 2.1600011247309997e-89,
+  "edge_dev": 4.9090934652977266e-90,
+  "dihedrals_deg": [
+   116.565051177,
+   142.622631859,
+   148.282525589,
+   153.942419318,
+   159.094842552,
+   174.340106271
+  ],
+  "S_over_pi": 96.72211099623371,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J79_BIGYRATE_DIMINISHED_RHOMBICOSIDODECAHEDRON",
+  "name": "J79 bigyrate_diminished_rhombicosidodecahedron",
+  "V": 55,
+  "E": 105,
+  "F": 52,
+  "residual": 1.9636373861190906e-90,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   116.565051177,
+   121.717474411,
+   148.282525589,
+   153.434948823,
+   153.942419318,
+   159.094842552
+  ],
+  "S_over_pi": 87.58226012341458,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "JOHNSON",
+  "id": "J71_TRIAUGMENTED_TRUNCATED_DODECAHEDRON",
+  "name": "J71 triaugmented_truncated_dodecahedron",
+  "V": 75,
+  "E": 135,
+  "F": 62,
+  "residual": 2.3563648633429087e-89,
+  "edge_dev": 4.418184118767954e-90,
+  "dihedrals_deg": [
+   116.565051177,
+   142.622631859,
+   148.282525589,
+   153.942419318,
+   159.094842552,
+   174.340106271
+  ],
+  "S_over_pi": 111.59897358636903,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PRISM",
+  "id": "PRISM_3",
+  "name": "3-gonal prism",
+  "V": 6,
+  "E": 9,
+  "F": 5,
+  "residual": 0.0,
+  "edge_dev": 0.0,
+  "dihedrals_deg": [
+   60.0,
+   90.0
+  ],
+  "S_over_pi": 4.0,
+  "dehn_zero": true,
+  "S_rational": "4/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "60.0": [
+    {
+     "60.0": 2,
+     "180.0": 1
+    },
+    {
+     "60.0": 2,
+     "90.0": 2
+    },
+    {
+     "60.0": 5
+    }
+   ],
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    },
+    {
+     "60.0": 3,
+     "90.0": 1
+    }
+   ]
+  },
+  "local_test_blocks": [],
+  "hepta": {
+   "pieces": 18,
+   "kinds": 2,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 6,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 12,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ANTIPRISM",
+  "id": "ANTIPRISM_3",
+  "name": "3-gonal antiprism",
+  "V": 6,
+  "E": 12,
+  "F": 8,
+  "residual": 0.0,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   109.471220634
+  ],
+  "S_over_pi": 7.298081375632713,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PRISM",
+  "id": "PRISM_4",
+  "name": "4-gonal prism",
+  "V": 8,
+  "E": 12,
+  "F": 6,
+  "residual": 0.0,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0
+  ],
+  "S_over_pi": 6.0,
+  "dehn_zero": true,
+  "S_rational": "6/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ]
+  },
+  "local_test_blocks": [],
+  "hepta": {
+   "pieces": 24,
+   "kinds": 1,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 24,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ANTIPRISM",
+  "id": "ANTIPRISM_4",
+  "name": "4-gonal antiprism",
+  "V": 8,
+  "E": 16,
+  "F": 10,
+  "residual": 0.0,
+  "edge_dev": 2.4545467326488633e-91,
+  "dihedrals_deg": [
+   103.836160479,
+   127.551602906
+  ],
+  "S_over_pi": 10.283900594891024,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PRISM",
+  "id": "PRISM_5",
+  "name": "5-gonal prism",
+  "V": 10,
+  "E": 15,
+  "F": 7,
+  "residual": 0.0,
+  "edge_dev": 3.681820098973295e-91,
+  "dihedrals_deg": [
+   90.0,
+   108.0
+  ],
+  "S_over_pi": 8.0,
+  "dehn_zero": true,
+  "S_rational": "8/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ],
+   "108.0": []
+  },
+  "local_test_blocks": [
+   108.0
+  ],
+  "hepta": {
+   "pieces": 30,
+   "kinds": 2,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 10,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 20,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ANTIPRISM",
+  "id": "ANTIPRISM_5",
+  "name": "5-gonal antiprism",
+  "V": 10,
+  "E": 20,
+  "F": 12,
+  "residual": 0.0,
+  "edge_dev": 6.136366831622158e-91,
+  "dihedrals_deg": [
+   100.812316964,
+   138.189685104
+  ],
+  "S_over_pi": 13.277889003766283,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PRISM",
+  "id": "PRISM_6",
+  "name": "6-gonal prism",
+  "V": 12,
+  "E": 18,
+  "F": 8,
+  "residual": 0.0,
+  "edge_dev": 4.909093465297727e-91,
+  "dihedrals_deg": [
+   90.0,
+   120.0
+  ],
+  "S_over_pi": 10.0,
+  "dehn_zero": true,
+  "S_rational": "10/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ],
+   "120.0": [
+    {
+     "120.0": 2
+    }
+   ]
+  },
+  "local_test_blocks": [],
+  "hepta": {
+   "pieces": 36,
+   "kinds": 2,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 12,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 24,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ANTIPRISM",
+  "id": "ANTIPRISM_6",
+  "name": "6-gonal antiprism",
+  "V": 12,
+  "E": 24,
+  "F": 14,
+  "residual": 0.0,
+  "edge_dev": 4.909093465297727e-91,
+  "dihedrals_deg": [
+   98.89942888,
+   145.221891332
+  ],
+  "S_over_pi": 16.27475468078097,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PRISM",
+  "id": "PRISM_7",
+  "name": "7-gonal prism",
+  "V": 14,
+  "E": 21,
+  "F": 9,
+  "residual": 0.0,
+  "edge_dev": 1.2272733663244316e-91,
+  "dihedrals_deg": [
+   90.0,
+   128.571428571
+  ],
+  "S_over_pi": 12.0,
+  "dehn_zero": true,
+  "S_rational": "12/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ],
+   "128.571429": []
+  },
+  "local_test_blocks": [
+   128.571429
+  ],
+  "hepta": {
+   "pieces": 42,
+   "kinds": 2,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 14,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 28,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ANTIPRISM",
+  "id": "ANTIPRISM_7",
+  "name": "7-gonal antiprism",
+  "V": 14,
+  "E": 28,
+  "F": 16,
+  "residual": 0.0,
+  "edge_dev": 4.909093465297727e-91,
+  "dihedrals_deg": [
+   97.572257567,
+   150.222262672
+  ],
+  "S_over_pi": 19.27290712972658,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PRISM",
+  "id": "PRISM_8",
+  "name": "8-gonal prism",
+  "V": 16,
+  "E": 24,
+  "F": 10,
+  "residual": 0.0,
+  "edge_dev": 8.590913564271021e-91,
+  "dihedrals_deg": [
+   90.0,
+   135.0
+  ],
+  "S_over_pi": 14.0,
+  "dehn_zero": true,
+  "S_rational": "14/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "90.0": [
+    {
+     "135.0": 2
+    },
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ],
+   "135.0": [
+    {
+     "90.0": 1,
+     "135.0": 1
+    }
+   ]
+  },
+  "local_test_blocks": [],
+  "hepta": {
+   "pieces": 48,
+   "kinds": 2,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 16,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 32,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ANTIPRISM",
+  "id": "ANTIPRISM_8",
+  "name": "8-gonal antiprism",
+  "V": 16,
+  "E": 32,
+  "F": 18,
+  "residual": 0.0,
+  "edge_dev": 8.590913564271021e-91,
+  "dihedrals_deg": [
+   96.594518216,
+   153.962382889
+  ],
+  "S_over_pi": 22.271724542720307,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PRISM",
+  "id": "PRISM_9",
+  "name": "9-gonal prism",
+  "V": 18,
+  "E": 27,
+  "F": 11,
+  "residual": 0.0,
+  "edge_dev": 8.590913564271021e-91,
+  "dihedrals_deg": [
+   90.0,
+   140.0
+  ],
+  "S_over_pi": 16.0,
+  "dehn_zero": true,
+  "S_rational": "16/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ],
+   "140.0": []
+  },
+  "local_test_blocks": [
+   140.0
+  ],
+  "hepta": {
+   "pieces": 54,
+   "kinds": 2,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 18,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 36,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ANTIPRISM",
+  "id": "ANTIPRISM_9",
+  "name": "9-gonal antiprism",
+  "V": 18,
+  "E": 36,
+  "F": 20,
+  "residual": 0.0,
+  "edge_dev": 8.590913564271021e-91,
+  "dihedrals_deg": [
+   95.842971867,
+   156.866239635
+  ],
+  "S_over_pi": 25.27092115020387,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PRISM",
+  "id": "PRISM_10",
+  "name": "10-gonal prism",
+  "V": 20,
+  "E": 30,
+  "F": 12,
+  "residual": 0.0,
+  "edge_dev": 1.8409100494866475e-90,
+  "dihedrals_deg": [
+   90.0,
+   144.0
+  ],
+  "S_over_pi": 18.0,
+  "dehn_zero": true,
+  "S_rational": "18/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ],
+   "144.0": []
+  },
+  "local_test_blocks": [
+   144.0
+  ],
+  "hepta": {
+   "pieces": 60,
+   "kinds": 2,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 20,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 40,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ANTIPRISM",
+  "id": "ANTIPRISM_10",
+  "name": "10-gonal antiprism",
+  "V": 20,
+  "E": 40,
+  "F": 22,
+  "residual": 0.0,
+  "edge_dev": 1.8409100494866475e-90,
+  "dihedrals_deg": [
+   95.246644476,
+   159.186506673
+  ],
+  "S_over_pi": 28.27035012776432,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PRISM",
+  "id": "PRISM_11",
+  "name": "11-gonal prism",
+  "V": 22,
+  "E": 33,
+  "F": 13,
+  "residual": 0.0,
+  "edge_dev": 9.818186930595453e-91,
+  "dihedrals_deg": [
+   90.0,
+   147.272727273
+  ],
+  "S_over_pi": 20.0,
+  "dehn_zero": true,
+  "S_rational": "20/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ],
+   "147.272727": []
+  },
+  "local_test_blocks": [
+   147.272727
+  ],
+  "hepta": {
+   "pieces": 66,
+   "kinds": 2,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 22,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 44,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ANTIPRISM",
+  "id": "ANTIPRISM_11",
+  "name": "11-gonal antiprism",
+  "V": 22,
+  "E": 44,
+  "F": 24,
+  "residual": 0.0,
+  "edge_dev": 2.4545467326488633e-90,
+  "dihedrals_deg": [
+   94.761626912,
+   161.083251407
+  ],
+  "S_over_pi": 31.269929572297176,
+  "dehn_zero": false,
+  "S_rational": null
+ },
+ {
+  "family": "PRISM",
+  "id": "PRISM_12",
+  "name": "12-gonal prism",
+  "V": 24,
+  "E": 36,
+  "F": 14,
+  "residual": 0.0,
+  "edge_dev": 1.472728039589318e-90,
+  "dihedrals_deg": [
+   90.0,
+   150.0
+  ],
+  "S_over_pi": 22.0,
+  "dehn_zero": true,
+  "S_rational": "22/1",
+  "all_angles_rational": true,
+  "local_test": {
+   "90.0": [
+    {
+     "90.0": 1,
+     "180.0": 1
+    },
+    {
+     "90.0": 3
+    }
+   ],
+   "150.0": []
+  },
+  "local_test_blocks": [
+   150.0
+  ],
+  "hepta": {
+   "pieces": 72,
+   "kinds": 2,
+   "chiral_kinds": 0,
+   "kind_list": [
+    {
+     "n": 24,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    },
+    {
+     "n": 48,
+     "achiral": true,
+     "hands": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "family": "ANTIPRISM",
+  "id": "ANTIPRISM_12",
+  "name": "12-gonal antiprism",
+  "V": 24,
+  "E": 48,
+  "F": 26,
+  "residual": 0.0,
+  "edge_dev": 2.4545467326488633e-90,
+  "dihedrals_deg": [
+   94.359234006,
+   162.662847001
+  ],
+  "S_over_pi": 34.26961080101144,
+  "dehn_zero": false,
+  "S_rational": null
+ }
+]
