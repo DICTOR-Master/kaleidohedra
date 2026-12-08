@@ -9,12 +9,15 @@
 // in X-ray (inner solids through outer ones) or as the exact merged surface
 // of the dodecahedra. Euclid's roofs (DICTO 2026-12-03, the last View) shows one solid instead of the build: the cube with a roof on
 // each face, the roof height h on a slider from the cube (0) through Euclid's dodecahedron (1/φ) to Kepler's rhombic dodecahedron (1)
-// (euclid-roofs.js). Lives outside the shear
+// (euclid-roofs.js). The paper (DICTO 2026-12-08: "views follow paper"), the first group of the View picker: one scene per
+// figure of #8, The Euclid–Kepler–Pacioli Cell (Version 3), in paper order, each with its one-line caption; Fig. 10 has its pit
+// depth t on a slider that snaps to the five named depths (ekp-paper-views.js). Lives outside the shear
 // group: shearing would break the icosahedra.
 import * as THREE from 'three';
 import { ROOF_FOLD_KINDS, ROOF_FOLD_COLOURS, ROOF_FOLD_WORLD_SCALE as WS, roofFoldSolids, mergedDodecaSurface, mergedDodecaEdges, ROOF_FOLD_PATTERNS, siteParity, turnPoint } from '../krp-core/src/geometry-extensions/roof-fold.js';
 import { request } from '../krp-core/src/request.js';
 import { ROOF_STOPS, ROOF_STOP_U, roofHOfU, roofStopOf, roofsAt, roofCube } from './euclid-roofs.js';
+import { PAPER_FIGS, PARTIAL_STOPS, PARTIAL_STOP_U, partialStopOfU, partialTOfU, paperScene, DICE } from './ekp-paper-views.js';
 import { objectId } from '../krp-core/src/vocabulary.js';
 import { t } from './i18n.js';
 import { getSettings, onSettingsChange } from './settings.js';
@@ -29,6 +32,9 @@ const nearestCap = (list, built, cap = 36) => {
 
 const STORAGE_KEY = storageKey('roof-fold-world');
 const VIEWS = ['built', 'starIco', 'dodecaStar', 'dodecaDogstar', 'checker', 'merged', 'roofs'];
+// The paper's views, one per figure (mode 'paper-fig1' … 'paper-dice'); listed above the build's views.
+const PAPER_MODES = PAPER_FIGS.map((f) => `paper-${f}`);
+const ALL_MODES = [...PAPER_MODES, ...VIEWS];
 // Euclid's roofs: the roofs over the x, y and z faces of the cube, one colour per axis (neutral tones, none a solid's own colour)
 const ROOF_AXIS_COLOR = [0xd9a35c, 0x7d8fb3, 0xc77f9f];
 const KIND_COLOR = ROOF_FOLD_COLOURS;
@@ -72,8 +78,10 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
 
   // ---- state ----
   const solids = new Map(); // solidKey -> { site: [x, y, z], kind }
-  const view = { piece: 'dodeca', mode: 'built', parity: false, vertices: 'off', pattern: 'xyz', xray: false, turnOdd: false, roofU: ROOF_STOP_U.dodeca };
+  const view = { piece: 'dodeca', mode: 'built', parity: false, vertices: 'off', pattern: 'xyz', xray: false, turnOdd: false, roofU: ROOF_STOP_U.dodeca, partialU: PARTIAL_STOP_U.excavated };
   const roofsOn = () => view.mode === 'roofs';
+  const paperFig = () => (view.mode.startsWith('paper-') ? view.mode.slice(6) : null);
+  const ownScene = () => roofsOn() || paperFig() !== null; // one scene to look at instead of the build
   let active = false;
   let skeleton = false;
   let opacity = 1;
@@ -93,13 +101,14 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     if (data) {
       setFromJSON(data);
       if (ROOF_FOLD_KINDS.includes(data.view?.piece)) view.piece = data.view.piece;
-      if (VIEWS.includes(data.view?.mode)) view.mode = data.view.mode;
+      if (ALL_MODES.includes(data.view?.mode)) view.mode = data.view.mode;
       view.parity = data.view?.parity === true;
       if (VERTICES.includes(data.view?.vertices)) view.vertices = data.view.vertices;
       if (PATTERNS.includes(data.view?.pattern)) view.pattern = data.view.pattern;
       view.xray = data.view?.xray === true;
       view.turnOdd = data.view?.turnOdd === true;
       if (Number.isFinite(data.view?.roofU)) view.roofU = Math.max(0, Math.min(1000, Math.round(data.view.roofU)));
+      if (Number.isFinite(data.view?.partialU)) view.partialU = Math.max(0, Math.min(1000, Math.round(data.view.partialU)));
     }
   } catch { /* corrupt or blocked storage: start empty */ }
   function save() {
@@ -262,11 +271,48 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     roofsDrawn = { h, stop: roofStopOf(h)?.key ?? null, roofs: R.length, roofFaces: polys.length, cubeFaces: cube.length };
   }
   const fitRoofs = () => fitView([0, 0, 0], 2.15 * WS);
+  // The paper's views: each figure's scene (cell units, scaled here), one material per layer, the insphere where the figure has it.
+  let paperDrawn = null; // the browser tests' probe
+  function drawPaper() {
+    const fig = paperFig(), sc = paperScene(fig, { u: view.partialU });
+    const W = (p) => p.map((c) => c * WS);
+    let faces = 0;
+    sc.layers.forEach((L, i) => {
+      const polys = L.polys.map((q) => ({ polygon: q.polygon, offset: W(q.offset), colour: new THREE.Color(q.colour), record: null }));
+      const edges = L.edges.map((e) => ({ a: e.a, b: e.b, offset: W(e.offset) }));
+      const o = L.opacity * opacity;
+      const material = new THREE.MeshStandardMaterial({ vertexColors: true, side: THREE.DoubleSide, transparent: o < 1, opacity: o, depthWrite: o >= 1, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
+      const [mesh, lines] = meshOf(polys, edges, material, skeleton ? GHOST_COLOR() : L.edgeColor, 'paper');
+      mesh.userData.ownMaterial = true;
+      mesh.renderOrder = o < 1 ? 1 + i : 0;
+      mesh.visible = !skeleton && polys.length > 0;
+      faces += polys.length;
+      group.add(mesh, lines);
+    });
+    for (const s of sc.spheres) {
+      const m = new THREE.Mesh(new THREE.SphereGeometry(s.r * WS, 48, 32), new THREE.MeshStandardMaterial({ color: s.colour, transparent: true, opacity: s.opacity * opacity, depthWrite: false }));
+      m.position.set(...W(s.centre));
+      m.userData.ownMaterial = true;
+      m.renderOrder = 10;
+      m.visible = !skeleton;
+      group.add(m);
+    }
+    if (sc.nodes.length) {
+      const mesh = new THREE.InstancedMesh(nodeGeometry, nodeMaterial, sc.nodes.length);
+      const mx = new THREE.Matrix4();
+      sc.nodes.forEach((p, i) => mesh.setMatrixAt(i, mx.makeTranslation(...W(p))));
+      group.add(mesh);
+    }
+    paperDrawn = { fig, layers: sc.layers.length, faces, spheres: sc.spheres.length, nodes: sc.nodes.length, t: sc.t ?? null, stop: fig === 'fig10' ? partialStopOfU(view.partialU)?.key ?? null : null };
+  }
+  const fitPaper = () => { const f = paperScene(paperFig(), { u: view.partialU }).fit; fitView(f.centre.map((c) => c * WS), f.r * WS, f.dir ?? [0.6, 0.45, 1], true); };
+  const fitOwn = () => (roofsOn() ? fitRoofs() : paperFig() ? fitPaper() : fitBuild());
   function rebuild() {
     renderInfo();
     clearGroup();
     if (!active) return;
     if (roofsOn()) { drawRoofs(); renderPanel(); return; }
+    if (paperFig()) { drawPaper(); renderPanel(); return; }
     pieceMaterial.transparent = opacity < 1;
     pieceMaterial.opacity = opacity;
     pieceMaterial.depthWrite = opacity >= 1;
@@ -347,7 +393,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     return site.map((c, i) => c + best[i]);
   }
   function handleTap(hit, mode) {
-    if (roofsOn()) return false; // Euclid's roofs: one solid to look at, nothing to build
+    if (ownScene()) return false; // Euclid's roofs and the paper's views: a scene to look at, nothing to build
     const tag = hit.object.userData.roofFold;
     const record = hit.object.userData.records?.[hit.faceIndex];
     if (!tag || !record) return false;
@@ -379,7 +425,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   info.setAttribute('aria-live', 'polite');
   document.body.appendChild(info);
   function renderInfo() {
-    const show = active && infoOpen && !roofsOn();
+    const show = active && infoOpen && !ownScene();
     info.classList.toggle('visible', show);
     if (!show) return;
     const L = lang();
@@ -406,6 +452,8 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     <div class="w4d-row"><label class="hull-pick"><span class="rf-view-label"></span> <select class="hull-select" data-select="mode"></select></label></div>
     <div class="w4d-row rf-roof-row"><label class="hull-pick"><span class="rf-roof-label"></span> <input type="range" class="st-slider" min="0" max="1000" step="1"></label></div>
     <div class="w4d-row ch-param-caption rf-roof-caption" aria-live="polite"></div>
+    <div class="w4d-row rf-partial-row"><label class="hull-pick"><span class="rf-partial-label"></span> <input type="range" class="st-slider" min="0" max="1000" step="1"></label></div>
+    <div class="w4d-row ch-param-caption rf-paper-caption" aria-live="polite"></div>
     <div class="w4d-row rf-pattern-row"><label class="hull-pick"><span class="rf-pattern-label"></span> <select class="hull-select" data-select="pattern"></select></label></div>
     <div class="w4d-row w4d-options"></div>`;
   document.body.appendChild(panel);
@@ -416,6 +464,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   const patternRow = panel.querySelector('.rf-pattern-row');
   const patternSelect = panel.querySelector('[data-select="pattern"]');
   const roofRow = panel.querySelector('.rf-roof-row'), roofInput = roofRow.querySelector('input'), roofCaption = panel.querySelector('.rf-roof-caption');
+  const partialRow = panel.querySelector('.rf-partial-row'), partialInput = partialRow.querySelector('input'), paperCaption = panel.querySelector('.rf-paper-caption');
   function renderPanel() {
     panel.classList.toggle('visible', active);
     if (!active) return;
@@ -423,12 +472,31 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     panel.querySelector('.rf-piece-label').textContent = t('hull.piece', L);
     panel.querySelector('.rf-view-label').textContent = t('roofFold.view', L);
     pieceSelect.innerHTML = ROOF_FOLD_KINDS.map((k) => `<option value="${k}"${k === view.piece ? ' selected' : ''}>${t(`roofFold.${k}`, L)}</option>`).join('');
-    modeSelect.innerHTML = VIEWS.map((v) => `<option value="${v}"${v === view.mode ? ' selected' : ''}>${t(`roofFold.view.${v}`, L)}</option>`).join('');
+    const opt = (v, label) => `<option value="${v}"${v === view.mode ? ' selected' : ''}>${label}</option>`;
+    modeSelect.innerHTML = `<optgroup label="${t('roofFold.paper.group', L)}">${PAPER_FIGS.map((f) => opt(`paper-${f}`, t(`roofFold.paper.${f}`, L))).join('')}</optgroup>`
+      + `<optgroup label="${t('roofFold.paper.buildGroup', L)}">${VIEWS.map((v) => opt(v, t(`roofFold.view.${v}`, L))).join('')}</optgroup>`;
     patternRow.style.display = ALTERNATING.includes(view.mode) && view.mode !== 'dodecaDogstar' ? '' : 'none';
+    // The paper's views: the figure's one-line caption; Fig. 10 its t slider with t's exact value at the named depths
+    const fig = paperFig();
+    paperCaption.style.display = fig ? '' : 'none';
+    partialRow.style.display = fig === 'fig10' ? '' : 'none';
+    if (fig) {
+      const num = (x, d) => x.toLocaleString(L, { minimumFractionDigits: d, maximumFractionDigits: d });
+      const line = t(`roofFold.paper.cap.${fig}`, L, { mu18: num(DICE.d18.mu, 12), mu20: `${DICE.d20.exact} ≈ ${num(DICE.d20.mu, 12)}` });
+      const lines = [t(`roofFold.paper.${fig}`, L), line];
+      if (fig === 'fig10') {
+        const st = partialStopOfU(view.partialU), tv = partialTOfU(view.partialU);
+        panel.querySelector('.rf-partial-label').textContent = t('roofFold.paper.t', L);
+        partialInput.value = String(view.partialU);
+        lines.push(`t = ${st ? (st.exact.length > 1 ? `${st.exact} ≈ ${num(tv, 4)}` : st.exact) + ` · ${t(`roofFold.paper.stop.${st.key}`, L)}` : num(tv, 3)}`);
+      }
+      // one line each (the row is a wrapping flex row): the figure's name, its caption, Fig. 10's t
+      paperCaption.replaceChildren(...lines.map((text, i) => { const d = document.createElement(i ? 'div' : 'strong'); d.textContent = text; d.style.flexBasis = '100%'; return d; }));
+    }
     // Euclid's roofs: its slider and readout; the build's controls (piece, pattern, options) do not apply there and hide
     const roofs = roofsOn();
     roofRow.style.display = roofCaption.style.display = roofs ? '' : 'none';
-    pieceSelect.closest('.w4d-row').style.display = optionsRow.style.display = roofs ? 'none' : '';
+    pieceSelect.closest('.w4d-row').style.display = optionsRow.style.display = roofs || fig ? 'none' : '';
     if (roofs) {
       const h = roofHOfU(view.roofU), st = roofStopOf(h);
       panel.querySelector('.rf-roof-label').textContent = t('roofFold.roofs.h', L);
@@ -461,11 +529,19 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     if (u === view.roofU) return;
     view.roofU = u; save(); rebuild();
   });
+  // the t slider snaps to a named depth within 20 of it
+  partialInput.addEventListener('input', () => {
+    let u = Number(partialInput.value);
+    const st = PARTIAL_STOPS.find((x) => Math.abs(PARTIAL_STOP_U[x.key] - u) <= 20);
+    if (st) { u = PARTIAL_STOP_U[st.key]; partialInput.value = String(u); }
+    if (u === view.partialU) return;
+    view.partialU = u; save(); rebuild();
+  });
   modeSelect.addEventListener('change', () => {
-    if (!VIEWS.includes(modeSelect.value)) return;
-    const wasRoofs = roofsOn();
+    if (!ALL_MODES.includes(modeSelect.value)) return;
+    const was = view.mode, wasOwn = ownScene();
     view.mode = modeSelect.value;
-    if (roofsOn() !== wasRoofs) setTimeout(() => (roofsOn() ? fitRoofs() : fitBuild()), 0);
+    if (view.mode !== was && (ownScene() || wasOwn)) setTimeout(fitOwn, 0);
     if (view.mode === 'checker' && view.vertices === 'off') view.vertices = 'cube';
     save();
     if (ALTERNATING.includes(view.mode)) showHudPrompt(t('roofFold.prompt.alt', lang()), 4000);
@@ -500,7 +576,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
       group.visible = on;
       if (!on) { panel.classList.remove('visible'); info.classList.remove('visible'); }
       rebuild();
-      if (on) (roofsOn() ? fitRoofs() : fitBuild());
+      if (on) fitOwn();
     },
     /** Euclid's roofs at a stop (cube, dodeca, rhombic), or as left (a link). */
     openRoofs(stop) {
@@ -509,8 +585,15 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
       save();
       if (active) { rebuild(); fitRoofs(); }
     },
-    /** For the browser tests (?probe): Euclid's roofs as drawn (null in the build views). */
-    probe: () => ({ mode: view.mode, roofs: roofsOn() ? roofsDrawn : null }),
+    /** The paper's view of one figure (fig1 … fig10, dice), Fig. 10 at a named depth (solid, deltoidal, excavated, triakis, vacuus). */
+    openPaper(fig, stop) {
+      view.mode = PAPER_FIGS.includes(fig) ? `paper-${fig}` : 'paper-fig1';
+      if (PARTIAL_STOP_U[stop] !== undefined) view.partialU = PARTIAL_STOP_U[stop];
+      save();
+      if (active) { rebuild(); fitPaper(); }
+    },
+    /** For the browser tests (?probe): Euclid's roofs or the paper's view as drawn (null in the build views). */
+    probe: () => ({ mode: view.mode, roofs: roofsOn() ? roofsDrawn : null, paper: paperFig() ? paperDrawn : null }),
     setSkeleton(on) { skeleton = on; if (active) rebuild(); },
     setTranslucent(o) { if (o !== opacity) { opacity = o; if (active) rebuild(); } },
     setLatticeView(on) { latticeView = on; if (active) rebuild(); },

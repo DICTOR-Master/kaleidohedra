@@ -4475,6 +4475,12 @@ async function init() {
           roofFoldWorld?.openRoofs(action.split(':')[3] ?? null);
           action = 'tool:roofFoldWorld';
         }
+        // The paper's views in the same world: tool:roofFoldWorld:paper[:<fig1…fig10|dice>[:<Fig. 10 depth>]] (DICTO 2026-12-08).
+        if (action?.startsWith('tool:roofFoldWorld:paper')) {
+          const [, , , fig, stop] = action.split(':');
+          roofFoldWorld?.openPaper(fig ?? null, stop ?? null);
+          action = 'tool:roofFoldWorld';
+        }
         // The Heptahedron Slider: tool:heptaSliderWorld:<d|i|c|t|o|>:<hull|piece|tiling|>:<0-3|> opens in that zone, view and Expand
         // depth (each optional; DICTO 2026-12-03).
         if (action?.startsWith('tool:heptaSliderWorld:')) {
