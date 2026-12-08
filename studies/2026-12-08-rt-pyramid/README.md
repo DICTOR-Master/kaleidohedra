@@ -80,3 +80,13 @@ That heptahedron fills space on its own (#126 main theorem). So the RT is built 
 vertex stars, 1/9 of the volume, filled by the shell rule), although neither the RT nor its centre pyramid tiles space (the theorem
 above): the obstruction is the pieces' angles, not volume or Dehn invariant (zero for both). #126 builds the RT by a different route
 (10 prolate + 10 oblate golden rhombohedra halved, 20 + 20 pieces); the centre cut is not in #126. Goes with the non-tiling theorem.
+
+## Prior art (searched 9 Dec 2026; library first, then web)
+Library: Debrunner 1980 (tiles have Dehn invariant zero), Lagarias-Moews 1995 (Polytopes that fill R^n and scissors congruence), Sydler.
+Web (opened): A. A. Chentouf, Y. Sun, "Tetrahedra tiling problem", arXiv:2312.01654 (2023): among the rational tetrahedra of
+Kedlaya-Kolpakov-Poonen-Rubinstein ("Space vectors forming rational angles", arXiv:2011.14232, 2020) the Hill family tiles, exactly one
+member of the new family tiles, at most 40 sporadic ones tile; corollary: the converse of Debrunner's theorem is false (Dehn-zero
+tetrahedra that do not tile). Their Prop. 2.3 is the same local edge-angle argument used here (no dihedral combination equal to pi =>
+no edge point inside a face): credit it. Not found anywhere: the RT centre pyramid (not a tetrahedron) and the fact that it does not
+tile; the centre cut of the RT into 120 heptahedra of one kind. Wikipedia "Space-filling polyhedron" notes Dehn-zero non-tilers exist
+(polycubes); MathWorld: Dehn zero necessary, not sufficient.
