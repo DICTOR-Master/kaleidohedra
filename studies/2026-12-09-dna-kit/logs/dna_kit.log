@@ -1,0 +1,22 @@
+dyad R: half-turn about (1,-1,0) through the centre; maps the hexagon to itself, O = (0,0,0) to O' = (1,1,1): True
+isometries mapping the hexagon onto itself: 24 | proper with the piece on the far side: 6
+hexagon templates (0 bare, 1 bump of own letter, 2 socket of partner letter, corners h1..h6) that fit exactly the Watson-Crick pairs in the dyad placement and nothing else, over 16 letter pairs x 6 placements: 6
+    (0, 1, 0, 2, 0, 0)
+    (0, 2, 0, 1, 0, 0)
+    (1, 0, 0, 0, 2, 0)
+    (1, 1, 0, 2, 2, 0)
+    (2, 0, 0, 0, 1, 0)
+    (2, 2, 0, 1, 1, 0)
+chosen (fewest marks, then first): (0, 1, 0, 2, 0, 0)
+census with the chosen key: fits 4 of 96: [('A', 'T', True), ('T', 'A', True), ('G', 'C', True), ('C', 'G', True)]
+control, unkeyed hexagon: fits 96 of 96 (wrong pairs admitted) | wrong pairs A-C, G-T, A-A rejected by the key: True
+cos 36 deg = 1/4 + sqrt(5)/4 | sin 36 deg = sqrt(5/8 - sqrt(5)/8)
+stacking bumps on the top triangle: a at (7/40, 9/40, 1), b at (13/40, 3/40, 1); smallest margin to a face edge (bumps and sockets, both twists) 0.0707
+[36 deg] marks inside their faces: True | pair marks invariant under the dyad: True | placements of a pair on a pair with every bump in a socket: 1 (two bump shapes), 1 (one bump shape); the placement is the screw S (turn 36 deg about the axis, rise 1): True, True
+[720/21 deg] marks inside their faces: True | pair marks invariant under the dyad: True | placements of a pair on a pair with every bump in a socket: 1 (two bump shapes), 1 (one bump shape); the placement is the screw S (turn 720/21 deg about the axis, rise 1): True, True
+control: the 36 deg kit at turns [0, -36, 72, 18, 216, 34] fits: [False, False, False, False, False, False] | at 36 deg: True | unkeyed pair on pair, turns 0, 18, 36, 72, 216 all fit: True | mixed kits (36 on 720/21, 720/21 on 36): 0 placements
+strand polarity (single pieces of one strand): up on up 1 placement, the screw: True | down on up (triangle on triangle): 0 placements
+bare half-cube achiral (its three mirrors x<->y, y<->z, x<->z keep the hexagon): True | marked piece chiral (no mirror keeps its marks): True
+column of 20 pairs at 36 deg: pairs in the slabs k <= z <= k+1 (interiors disjoint), the two pieces of a pair on the two sides of the hexagon plane; stacking contact pair on pair 0.8344 of the unit square, strand contact (triangle on pentagon) 0.0836 of the triangle's 0.125; the same at every step: True
+kit proportions: twist 36 deg (10 per turn) or 720/21 = 34.2857 deg (10.5 per turn) against B-DNA 34.3 deg, 10.5 per turn; rise / backbone diameter (kept corners at radius sqrt(2)/2): 0.707 against B-DNA 3.32/20 = 0.166; the two strands are half a turn apart (equal grooves), unlike B-DNA
+FINAL ok
