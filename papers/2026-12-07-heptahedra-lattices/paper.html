@@ -15,7 +15,11 @@ figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#33
 recast question, stars, Theorem 2 proof per face pair, census marked as samples, Bain hexagons, DICTO FCC by the belt criterion, references).
 Census, Bain and golden-shear counts are float (one generic sample per class) unless marked. Central paper; satellite papers in preparation:
 ice stackings, metal stacking key, Frustruus. PROLOGUE facts to confirm with DICTO: the design patents (records: six Japanese design patents; DICTO 8 Dec: 'the original five'), the tetrapod beginning, the order dodecahedron then
-octahedron, the rounded triangle, the security rings.</div>
+octahedron, the rounded triangle, the security rings.
+New figures 8 Dec (study 2026-12-08-lattice-cell-figures): Fig. 1 the #126 cut and shell build; Fig. 2 the five Fedorov cells cut, by kind;
+Fig. 3 Theorem 2's orbits on one face pair; Fig. 5 DICTO FCC (12 kinds) beside the RD, with #16/#18 translate blocks; Fig. 6 the C15 Mg
+(Z16-dual) cell, 84 pieces in 4 kinds. The Bain figure is now Fig. 4. "Vertex star" wording applied. To settle: §5 says faces split at
+their centroids, but the §5 scripts (Laves, clathrate, sigma, layered, perovskite; and Fig. 6) split at the mean of the corners; on the C15 Mg cell these differ on the 12 pentagons.</div>
 
 <p><b>Prologue: how this began.</b> DICTO's search began with a question about building blocks: what is the fundamental shape from which
 space could be built? He was drawn first to tetrapods, four arms from a centre, and from there to the Platonic solids: the dodecahedron came
@@ -31,22 +35,30 @@ the rounded triangle became his universal piece. Two classical constructions kep
 regular tetrahedron fills space (<i>De Caelo</i> III.8), long known to be false, its failure formalised by machine in #122, which DICTO's pyramid papers
 revisit (#44, #77, #92), and Euclid's roofs (<i>Elements</i> XIII.17), six roofs on a cube that make the dodecahedron, which became the
 Euclid–Kepler–Pacioli cell (#8). Wanting to fill space with the icosahedron, he found the Cleo-Icos, the icosahedron's face pyramid, which
-fits by being longer along one axis; cutting it gave the first of his heptahedra. Those pieces rebuilt the icosahedron with pits, small stars
+fits by being longer along one axis; cutting it gave the first of his heptahedra. Those pieces rebuilt the icosahedron with pits, small vertex stars
 of cut-off corners, and the pits could be filled by further copies of the same pieces, the build growing outward beyond the solid; the same cut then served the other Platonic solids (#126).</p>
 
 <p><b>Known, new, and the question.</b> Every non-flat tetrahedron with three corners cut off at a third, one corner kept, fills space with
 its point reflection (#126, DICTO heptahedra; the class is Goldberg's 7-XVI [Go78]). So every lattice is already tiled by a single kind: a
 fundamental parallelepiped splits into one heptahedron and its point reflection (#126). Here we ask a different question: what happens when
 the cut is applied to a lattice's own <i>Voronoi cell</i>, the cell of Fedorov's five types [Fe85, Vo08]. Coning the cell from its centre to
-its faces and cutting each cone as in #126 fills 8/9 of the cell with heptahedra; the cut-off corners form small stars (the star law of
+its faces and cutting each cone as in #126 fills 8/9 of the cell with heptahedra; the cut-off corners form small vertex stars (the star law of
 #126). Those pits are filled by further copies of the same heptahedra: the build grown from one cell centre by the shell rule of
 #126 fills all space with no gaps and no overlaps (Proposition 3, exact). The filling pieces cross the cell's faces, so this is a build
 from one centre, not a division of every cell of the lattice at once; within the cell, its own pieces fill 8/9, and we count the kinds of
 those. We show that this cut needs <b>at most eighteen kinds</b> of heptahedron for any lattice (mirror images counted together), one for
-fcc and simple cubic and two for bcc, and we follow the cells along two routes out of fcc: the Bain stretch and DICTO's golden shear.</p>
+fcc and simple cubic and two for bcc, and we follow the cells along two routes out of fcc: the Bain stretch and DICTO's golden shear.
+Figure 1 shows the cut and the shell build on one cone.</p>
+<figure><img src="figures/lattice-cut-shells.png" alt=""><figcaption>Figure 1. The #126 cut and the shell build of Proposition 3 on one cone
+tetrahedron T = (O, T<sub>1</sub>, T<sub>2</sub>, T<sub>3</sub>) of the rhombic dodecahedron of fcc (O the cell centre, T<sub>1</sub> the centre of a
+rhombus face, T<sub>2</sub>, T<sub>3</sub> two adjacent corners of that face). From left: T with its heptahedron (corners T<sub>1</sub>, T<sub>2</sub>,
+T<sub>3</sub> cut off at a third, O kept; the cut-off corners see-through); the heptahedron and its flip, the point reflection in the centre of the
+box spanned by (2/3)(T<sub>k</sub> − O); the two together fill that box, in whose coordinates the heptahedron is the unit box cut by x + y + z ≤ 3/2;
+the shells n = 0, 1, 2 (1 + 3 + 6 boxes at the non-negative integer points with sum n), filling the cone over T outward from O. Exact (checked in
+rational arithmetic). Colours label pieces.</figcaption></figure>
 
 <h2>1. The shear rule</h2>
-<div class="thm"><b>Proposition 1.</b> An invertible linear image of an arrangement of DICTO heptahedra (with or without their filled stars) is again such an
+<div class="thm"><b>Proposition 1.</b> An invertible linear image of an arrangement of DICTO heptahedra (with or without their filled vertex stars) is again such an
 arrangement: each piece goes to the piece cut from the image tetrahedron.</div>
 <p><i>Proof.</i> The cut points lie a third of the way along edges, and linear maps keep those ratios. <i>Corollary.</i> Since every lattice
 is a linear image of fcc, the image of fcc's cut rhombic dodecahedra decomposes every lattice; the cells are then images of the rhombic
@@ -57,6 +69,14 @@ dodecahedron, not the lattice's own Voronoi cells.</p>
 perpendicular), and cut each cone as in #126, keeping the corner at the cell centre. The number of kinds of heptahedron (congruence fixing the kept corner; mirror images together)
 is at most half the number of the cell's edges: 18 for a truncated octahedron, 14 for an elongated dodecahedron, 12 for a rhombic
 dodecahedron, 9 for a hexagonal prism, 6 for a parallelepiped.</div>
+<p>Figure 2 shows the cut on one sample of each of the five cell types.</p>
+<figure><img src="figures/lattice-fedorov-cut.png" alt=""><figcaption>Figure 2. The five Fedorov cell types cut as in Theorem 2 (centre cones,
+each face split at its centre, each cone cut as in #126 with the centre corner kept; pieces pulled slightly apart): truncated octahedron
+(triclinic P, 72 pieces, 18 kinds), elongated dodecahedron (tetragonal I with c/a = 2, a point of the Bain line beyond √2; 56 pieces, 3 kinds),
+rhombic dodecahedron (fcc, 48 pieces, 1 kind), hexagonal prism (monoclinic P, 36 pieces, 9 kinds), box (orthorhombic P, 24 pieces, 6 kinds).
+In each cell the number of pieces is the sum of its face sides. Float samples (the census lattices of the table below, plus the elongated
+dodecahedron, which the table does not list), kinds compared with a tolerance; the rhombic dodecahedron exact. Colours label kinds, one colour
+per kind within each cell.</figcaption></figure>
 <p><i>Proof.</i> The faces come in opposite pairs F<sub>v</sub>, F<sub>−v</sub>, where F<sub>v</sub> lies in the bisector of 0 and the lattice vector
 v and is centrally symmetric about v/2 [Fe85, Vo08]. The half-turn R<sub>v</sub> about the line through 0 and v/2 maps the cone over F<sub>v</sub>
 to itself; the map −1 exchanges the two cones. The group {1, R<sub>v</sub>, −1, −R<sub>v</sub>} acts on the 2k pieces of a pair of k-gons
@@ -64,7 +84,13 @@ without fixed pieces (no edge of a centrally symmetric face is fixed by its poin
 −R<sub>v</sub> producing mirror images. Summing over the face pairs gives at most E/2, where E is the number of edges. Without the mirror
 convention the bound doubles. □ The counting step (a free action of a group of order four on 2k pieces, with the kind constant on orbits,
 leaves at most k/2 kinds; summed over the pairs, at most E/2) is machine-checked in Lean 4 with Mathlib (standard axioms only), the
-freeness and the constancy as explicit hypotheses; a negative control shows the bound fails without freeness.</p>
+freeness and the constancy as explicit hypotheses; a negative control shows the bound fails without freeness. Figure 3 shows the orbits on one pair of hexagons.</p>
+<figure><img src="figures/lattice-face-pair.png" alt=""><figcaption>Figure 3. The proof of Theorem 2 on one pair of opposite faces: the largest
+hexagons F<sub>v</sub>, F<sub>−v</sub> of the triclinic truncated octahedron (float sample) and their 2k = 12 pieces, coloured by orbit of
+{1, R<sub>v</sub>, −1, −R<sub>v</sub>}. Left: both cones in the cell (drawn in outline), pulled slightly apart, with the axis of R<sub>v</sub>, the
+line through 0 and v/2. Middle: the cone over F<sub>v</sub> seen along v; R<sub>v</sub> exchanges opposite pieces. Right: the cone over
+F<sub>−v</sub> seen along −v, the image under −1 (the mirror pattern). Checked: the action is free (three orbits of four pieces), the kind is
+constant on each orbit, and the three orbits are three different kinds, so this pair reaches the bound k/2 = 3. Colours label orbits.</figcaption></figure>
 <p>One generic representative per Bravais class (float; the cell type can change within a class, e.g. trigonal R is RD-type for α &lt; 90° and a
 truncated octahedron for α &gt; 90°):</p>
 <table><tr><th>lattice (one sample)</th><th>cell</th><th>pieces</th><th>kinds</th></tr>
@@ -91,7 +117,7 @@ whose hexagons have two short opposite edges (the ones shared with an axial squa
 ratio long/short is 1.20 at c/a = 1.05 and 42.6 at 1.40 (float). At √2 the short edges vanish and the cell becomes the rhombic dodecahedron;
 beyond √2 it is an elongated dodecahedron (the cell types are classical [Fe85, CS92]). The image of fcc's cut rhombic dodecahedra under the
 Bain stretch needs 3 kinds per cell (exact, for every c/a ≠ √2 tested: 1.2 and bcc); the lattice's own cell at bcc needs 2.</p>
-<figure><img src="figures/bain_path.png" alt=""><figcaption>Figure 1. Along the Bain line (columns c/a = 1, 1.15, 1.30, √2): the cell (top row);
+<figure><img src="figures/bain_path.png" alt=""><figcaption>Figure 4. Along the Bain line (columns c/a = 1, 1.15, 1.30, √2): the cell (top row);
 the same cell with pits sunk into its hexagon faces only (middle row); and with spikes on its four-sided faces only (bottom row). Faces are
 coloured by the neighbour they face, so the hexagons stay blue as they fold into rhombi.</figcaption></figure>
 
@@ -106,7 +132,13 @@ both have belts 6, 6, 6, 6, 4 and so tile by translations. The half-turns R<sub>
 24 in all. Cut as in #126, DICTO FCC needs exactly 12 kinds of heptahedron, whether its faces are split at their centres or at the feet of
 the perpendiculars (which lie inside the faces); the image of fcc's cut rhombic dodecahedra under any of the 48 linear maps that carry
 fcc's face translations onto DICTO FCC's also needs 12 (all counts exact in ℚ(√5): two heptahedra with the kept corner fixed are
-congruent, mirror images together, exactly when the Gram matrices of their edge vectors from that corner agree up to order).</p>
+congruent, mirror images together, exactly when the Gram matrices of their edge vectors from that corner agree up to order).
+Figure 5 shows both cuts and blocks of translates of #16 and #18.</p>
+<figure><img src="figures/lattice-dicto-fcc.png" alt=""><figcaption>Figure 5. Left: the rhombic dodecahedron of fcc and DICTO FCC, each cut as
+in #126 with its faces split at their centres: 48 pieces in 1 kind and 48 pieces in 12 kinds (exact in ℚ(√5); colours label kinds). Right:
+2 × 2 × 2 blocks of translates of DICTO's skewed elongated dodecahedra #16 and #18 by three of their face translations that generate the
+lattice of face translations (float, from the directions in Kaleidohedra): the eight translates do not overlap, and the lattice's
+covolume equals the cell's volume (both checked). Translates alternate in colour.</figcaption></figure>
 
 <h2>5. Heptahedra in real materials</h2>
 <p>Real crystals have several atoms per cell. Cutting each atom's (unweighted) Voronoi cell into centre cones, faces split at their
@@ -126,7 +158,11 @@ images together; float counts; each structure checked against its known distance
 <p>The Voronoi cells dual to the Frank–Kasper coordination polyhedra Z12, Z14, Z15, Z16 [FK58, FK59] have twelve pentagons and h hexagons,
 so they cut into 60 + 6h pieces (the sum of their face sides): 60, 72, 78, 84. As a check on the structures, coordination sequences computed
 from them reproduce existing OEIS entries [OK95, GBS96, CS97]: MgCu<sub>2</sub> (A009930, A009931), MgZn<sub>2</sub> (A009937 to A009939) and the ReO<sub>3</sub>
-net of cubic perovskite (A066394, A066714).</p>
+net of cubic perovskite (A066394, A066714). Figure 6 shows one such cell cut into its 84 pieces.</p>
+<figure><img src="figures/lattice-frank-kasper.png" alt=""><figcaption>Figure 6. The Mg cell of ideal C15 MgCu<sub>2</sub>, the Voronoi cell dual
+to the Frank–Kasper Z16 (12 pentagons, 4 hexagons), cut into centre cones with each face split at the mean of its corners and each cone cut as
+in #126: 84 = 60 + 6·4 pieces in 4 kinds. Left: an oblique view; right: along a three-fold axis, onto a hexagon. Exact (the ideal sites are
+rational; the corners and the kinds checked in rational arithmetic). Colours label kinds.</figcaption></figure>
 
 <h2>6. Contributions</h2>
 <p>The Voronoi-cut bound of Theorem 2 with its proof; the generic census; the Bain-line cells and their heptahedra; DICTO FCC and the skewed
