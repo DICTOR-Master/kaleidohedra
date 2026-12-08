@@ -1,0 +1,13 @@
+Build completed successfully (8933 jobs).
+'DictoMetal.tri_connected' depends on axioms: [propext]
+'DictoMetal.keep_iff_word' depends on axioms: [propext, Quot.sound]
+'DictoMetal.assembly_is_stacking' depends on axioms: [propext]
+'DictoMetal.stacking_is_assembly' does not depend on any axioms
+'DictoMetal.next_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoMetal.stacking_of_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoMetal.needs_inplane_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoMetal.needs_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoMetal.no_keep_mixed' does not depend on any axioms
+'DictoMetal.dot_fits_iff' depends on axioms: [propext]
+'DictoMetal.dot_kills_half_turn' depends on axioms: [propext]
+FINAL ok

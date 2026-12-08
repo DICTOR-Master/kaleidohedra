@@ -1,0 +1,7 @@
+m2: between face 2 real + 2 tilted; in-plane RD face 2 real + 2 tilted; the key P + D keeps exactly the real ones: True
+m3 twin ABCABACBA ccchccc
+m3 intrinsic ABCABABCAB ccchhccc
+m3 extrinsic ABCABACABC ccchchcc
+m3 9R ABCBCACABAB chhchhchh
+m4 keyed kinds per panel: [4, 5, 4, 5]
+FINAL ok

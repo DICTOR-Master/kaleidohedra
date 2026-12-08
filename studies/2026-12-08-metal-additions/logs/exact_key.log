@@ -1,0 +1,20 @@
+stretch t = s^2 = 1: placements 1368; tilted 936; untilted 432; real 432; same corners as a true cell but tilted 648; true contacts checked 96; every true contact a placement: True
+untilted <=> real: True
+face classes (A, B): placements / tilted / real
+   ('RDin', 'RDin'): 144 / 72 / 72
+   ('RDin', 'btw'): 288 / 288 / 0
+   ('TRDin', 'TRDin'): 72 / 0 / 72
+   ('btw', 'RDin'): 288 / 288 / 0
+   ('btw', 'btw'): 576 / 288 / 288
+between|between: 144 face pairs, each with 2 real matchings whose half-turns are tilted: True; tilted matchings per pair [2]; between face squared sides/diagonals at this t: ['1', '1/2', '3/8', '3/8', '3/8', '3/8']
+RD in-plane|RD in-plane: 36 face pairs, real = a matching and its half-turn, tilted = the two diagonal mirrors: True
+key none: kept 1368; tilted kept 936; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
+key E: kept 792; tilted kept 360; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
+key E+D: kept 504; tilted kept 72; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
+key P+D: kept 432; tilted kept 0; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: True
+key D: kept 504; tilted kept 72; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
+key Dp: kept 1080; tilted kept 648; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
+key E+Da: kept 504; tilted kept 360; real kept 144 {('RD', 'RD'): 72, ('TRD', 'TRD'): 72}; every real contact still realised: False; FAITHFUL: False
+key P: kept 720; tilted kept 288; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
+control rule (a) dot meets dot keeps a real between-layer contact: False (must be False); control E+D faithful: False (must be False)
+FINAL ok

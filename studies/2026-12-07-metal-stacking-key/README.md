@@ -44,3 +44,10 @@ word_is_labelling (letters free), no_keep_mixed (negative control). See build li
 RD (c layer): 48 heptahedra, 1 kind. TRD (h layer): 48 heptahedra, 3 kinds, one of them the RD's. So EVERY close-packed metal stacking
 needs at most 3 kinds of DICTO heptahedron: fcc (Cu, Al, Ni) 1; hcp (Mg, Zn, Ti) 3; dhcp (La, Pr, Nd; (22)) 3; 9R (Sm; (21)3) 3; Co mixed 3.
 (Compare ice / SiC tetrahedral networks: 8 shapes; Laves C15 8, C14 28.)
+
+## Superseded (8 Dec 2026): see study 2026-12-08-metal-additions (exact)
+Corrections found by the exact recheck: the pole dot sits on an OBTUSE corner (|k| = 3/4), not an acute one; the equator colour alone leaves
+360 tilted placements (288 between-layer half-turns + 72 diagonal mirrors on the RD's in-plane rhombi; key_check.py looked at unmarked faces
+only); equator colour + dot at the ideal ratio is NOT faithful (72 tilted remain); the faithful ideal-ratio key is edge pair + dot; in a
+lattice stretched along its axis the dot alone is faithful for every s ≠ 1 (exceptional s = 2 included). "Real hexagonal metals supply the
+tuning" withdrawn: a stretched tiling is not the Voronoi tiling of a non-ideal hcp lattice.

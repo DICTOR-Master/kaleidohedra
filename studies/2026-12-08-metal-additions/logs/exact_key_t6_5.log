@@ -1,0 +1,17 @@
+stretch t = s^2 = 6/5: placements 720; tilted 288; untilted 432; real 432; same corners as a true cell but tilted 0; true contacts checked 96; every true contact a placement: True
+untilted <=> real: True
+face classes (A, B): placements / tilted / real
+   ('RDin', 'RDin'): 72 / 0 / 72
+   ('TRDin', 'TRDin'): 72 / 0 / 72
+   ('btw', 'btw'): 576 / 288 / 288
+between|between: 144 face pairs, each with 2 real matchings whose half-turns are tilted: True; tilted matchings per pair [2]; between face squared sides/diagonals at this t: ['1', '23/60', '23/60', '23/60', '23/60', '8/15']
+key none: kept 720; tilted kept 288; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
+key E: kept 720; tilted kept 288; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
+key E+D: kept 432; tilted kept 0; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: True
+key P+D: kept 432; tilted kept 0; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: True
+key D: kept 432; tilted kept 0; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: True
+key Dp: kept 432; tilted kept 0; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: True
+key E+Da: kept 432; tilted kept 288; real kept 144 {('RD', 'RD'): 72, ('TRD', 'TRD'): 72}; every real contact still realised: False; FAITHFUL: False
+key P: kept 720; tilted kept 288; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
+tuned lattice: the dot alone is faithful: True; no mark (must not be faithful): False
+FINAL ok

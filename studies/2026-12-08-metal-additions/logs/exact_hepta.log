@@ -1,0 +1,40 @@
+ideal ratio (key P + D), faces split at the corner mean:
+   RD: 48 pieces, 1 shapes, 4 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   TRD: 48 pieces, 3 shapes, 5 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   fcc (c): 1 shapes, 4 keyed kinds
+   hcp (h): 3 shapes, 5 keyed kinds
+   any stacking with both letters (dhcp hc, Sm-type hhc, ...): 3 shapes, 7 keyed kinds
+   shapes common to RD and TRD: 1
+ideal ratio (key P + D), faces split at the area centroid:
+   RD: 48 pieces, 1 shapes, 4 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   TRD: 48 pieces, 4 shapes, 5 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   fcc (c): 1 shapes, 4 keyed kinds
+   hcp (h): 4 shapes, 5 keyed kinds
+   any stacking with both letters (dhcp hc, Sm-type hhc, ...): 4 shapes, 7 keyed kinds
+   control: corner-mean and area-centroid trapezoid splits give the same counts: False (must be False)
+tuned, t = 6/5 (key D), faces split at the corner mean:
+   RD: 48 pieces, 4 shapes, 4 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   TRD: 48 pieces, 5 shapes, 5 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   fcc (c): 4 shapes, 4 keyed kinds
+   hcp (h): 5 shapes, 5 keyed kinds
+   any stacking with both letters (dhcp hc, Sm-type hhc, ...): 6 shapes, 7 keyed kinds
+tuned, t = 6/5 (key D), faces split at the area centroid:
+   RD: 48 pieces, 4 shapes, 4 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   TRD: 48 pieces, 5 shapes, 5 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   fcc (c): 4 shapes, 4 keyed kinds
+   hcp (h): 5 shapes, 5 keyed kinds
+   any stacking with both letters (dhcp hc, Sm-type hhc, ...): 7 shapes, 7 keyed kinds
+tuned, GENERIC t (Gram entries a + b·t compared as polynomials; key D), faces split at the corner mean:
+   RD: 48 pieces, 4 shapes, 4 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   TRD: 48 pieces, 5 shapes, 5 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   fcc (c): 4 shapes, 4 keyed kinds
+   hcp (h): 5 shapes, 5 keyed kinds
+   any stacking with both letters (dhcp hc, Sm-type hhc, ...): 6 shapes, 7 keyed kinds
+tuned, GENERIC t (Gram entries a + b·t compared as polynomials; key D), faces split at the area centroid:
+   RD: 48 pieces, 4 shapes, 4 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   TRD: 48 pieces, 5 shapes, 5 keyed kinds; cone volume 1 (coordinate volume of the cell 1)
+   fcc (c): 4 shapes, 4 keyed kinds
+   hcp (h): 5 shapes, 5 keyed kinds
+   any stacking with both letters (dhcp hc, Sm-type hhc, ...): 7 shapes, 7 keyed kinds
+heptahedra fill 8/9 of each cone tetrahedron (three corners of 1/27 cut, #126), hence 8/9 of each cell
+FINAL ok

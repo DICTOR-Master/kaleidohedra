@@ -1,0 +1,16 @@
+periodic stackings (word = primitive period, smallest rotation; Zhdanov-type name by period and letters):
+   hcp, Mg type (Be, Mg, Sc, Ti, Co, Zn, ...) [WP-cs]: AB -> h
+   fcc, Cu type (Al, Ni, Cu, Ag, Au, Pb, ...) [WP-cs]: ABC -> c
+   dhcp, alpha-La type (La, Ce, Pr, Nd, Pm, Am, Cm, Bk, Cf) [WP-cs]: ABAC -> ch
+   alpha-Sm type, close-packing section [WP-cs]: ABABCBCAC -> chh
+   alpha-Sm type, structure table [WP-cs]: ABCBCACAB -> chh
+   9R of Li and Na at low temperature [RC24]: ABCBCACAB -> chh
+faults in fcc (interior letters; the perfect crystal reads c everywhere):
+   fcc, intrinsic (one plane removed) [Foell; WP-sf]: ABCABABCABC -> ccchhcccc   (non-c core: hh)
+   fcc, intrinsic [Albi]: ABCACABCAB -> cchhcccc   (non-c core: hh)
+   fcc, extrinsic (one plane inserted) [Foell; WP-sf]: ABCABACABCA -> ccchchccc   (non-c core: hch)
+   fcc, extrinsic (as printed) [Albi]: ABCACBABC -> cchcchc   (non-c core: hcch)
+   fcc, twin boundary [Cam]: ABCABACBA -> ccchccc   (non-c core: h)
+   fcc, twin boundary [Albi]: ABCABCACBACBA -> ccccchccccc   (non-c core: h)
+control: the Albi extrinsic example reads hch: False (must be False; it reads hcch)
+FINAL ok

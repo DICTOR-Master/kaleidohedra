@@ -1,0 +1,7 @@
+matchings that are isometries for every t:  720 (each gives at most one placement, far side)
+   exceptional t = 1 (s = sqrt(1)): extra corner matchings {('btw', 'RDin'): 288, ('RDin', 'btw'): 288, ('RDin', 'RDin'): 72}
+   exceptional t = 4 (s = sqrt(4)): extra corner matchings {('btw', 'btw'): 576}
+placements valid for every t: 720; tilted identically in t: 288; all tilted ones between faces: True; t where a tilted one could level: []
+control: t = 1 exceptional: True ; generic count = exact t = 6/5 run (720 / 288): True
+control (must FAIL): fewer than 288 tilted for some t != 1 among the always-valid matchings: False
+FINAL ok

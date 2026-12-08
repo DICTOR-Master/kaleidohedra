@@ -1,0 +1,15 @@
+λ = 1: first shells (squared distance, count) [('2', 12), ('4', 6), ('6', 24)]; fcc: True; bcc: False
+λ = 1/2: first shells (squared distance, count) [('3/2', 8), ('2', 6), ('4', 12)]; fcc: False; bcc: True
+λ = 3/4: first shells (squared distance, count) [('7/4', 8), ('2', 4), ('3', 2)]; fcc: False; bcc: False
+bcc cube at λ = 1/2: edges orthogonal, squared length 2: True; body centre (1,0,1): True
+carried keyed RD at λ = 1/2: its 12 faces reach [('3/2', 8), ('2', 4)] (bcc first shell 8 at 3/2, second shell 6 at 2: the RD reaches 8 + 4; it misses (0,0,±2))
+bcc Voronoi cell (λ = 1/2): 24 corners, 14 faces (truncated octahedron: 24, 14): True
+the carried keyed cell is the bcc Voronoi cell: False (it is not: same volume, a different fundamental cell)
+layer Gram [[2, -1], [-1, lambda + 1]], det 2*lambda + 1; in-plane part of the step (1,1,0) in the basis (1,-1,0), (0,1,-1): [1/(2*lambda + 1), 2/(2*lambda + 1)]
+   at fcc (λ = 1): [1/3, 2/3]; at bcc (λ = 1/2): [1/2, 1]
+Bain stretch on the (111) layer: along [1-10] sqrt(2)*r, along [11-2] 2*sqrt(3)*r/3, images orthogonal: True; ratio sqrt(6)/2
+Bain correspondence: [1-10]f -> ('0', '1', '0') (a bcc cube axis: NW); [-101]f -> ('-1/2', '-1/2', '1/2') (half a body diagonal: KS); plane (111)f -> bcc plane X + Z = const (a {110} plane)
+angle [-101]^[1-10]: fcc 2*pi/3 = 120.0000°, after U acos(-sqrt(3)/3) = 125.2644° (independent of r); NW and KS differ by θ = 5.2644°, cos θ = sqrt(3)*sqrt(2*sqrt(6) + 7)/6 = (1 + √6)/(2√3): True
+with a_f = 3.59 Å, a_b = 2.866 Å (r = 1433/1795): stretches 1.12901 and 0.92183
+√(3/2) irrational: True: no ratio r gives the NW layers a common two-dimensional period
+FINAL ok
