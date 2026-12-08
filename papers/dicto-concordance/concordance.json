@@ -1606,6 +1606,10 @@
     {
      "n": "126",
      "adds": "every tetrahedron cut at three corners by a third fills space; one family of pieces, the DICTO Heptahedra, for each Platonic, Catalan and Archimedean solid, growing in shells whose windows the same pieces fill (Lean)."
+    },
+    {
+     "n": "129",
+     "adds": "all nineteen families of Goldberg's pentahedra (Table II, 1972, 1974) fill space for every value of their parameters, machine-checked in Lean; 334 printed cells checked, 22 misprints; Palomar PALOMAR-2026-12-06-000062."
     }
    ],
    "links": [
@@ -2086,6 +2090,67 @@
      "n": "124",
      "adds": "DICTO's Hollow-Straw transformation: the fullerene C116 grows into the fair die Minana #377 through one layer of Scutoid-Frusta, with exactly 18 neighbour swaps (exact)."
     }
+   ]
+  },
+  {
+   "id": "heptahedra",
+   "name": "DICTO Heptahedra",
+   "about": "Cut a solid's centre tetrahedra at three corners a third of the way along the edges, the centre corner kept: heptahedra that fill space alone, build a body round each centre, grow in shells, carry carbon cages and build every stacking of diamond.",
+   "papers": [
+    {
+     "n": "126",
+     "adds": "every tetrahedron cut at three corners by a third fills space (the regular case is Conway and Torquato's, 2006); the DICTO Heptahedra of the Platonic, triangle-faced Catalan and non-snub Archimedean solids grow in shells whose windows the same pieces fill (Theorem 7); skins as carbon cages, one heptahedron per atom of a Goldberg polyhedron, every class (Theorem 8); the star law and the 1/9 law (Proposition 10); Lean, Palomar PALOMAR-2026-12-04-000069."
+    },
+    {
+     "n": "127",
+     "adds": "one heptahedron builds every cubic and hexagonal stacking of diamond, hexagon to hexagon, and each piece tells its own layer; three heptahedra make a convex 11-faced space-filler (Theorem 5); Lean, Palomar PALOMAR-2026-12-04-000047 (42 theorems)."
+    },
+    {
+     "n": "130",
+     "adds": "the #126 cut applied to a lattice's Voronoi cell: at most E/2 kinds per cell, at most eighteen for any lattice, one for fcc and simple cubic, two for bcc (Theorem 2; counting step in Lean, companion repository); DICTO FCC needs exactly 12 kinds."
+    }
+   ],
+   "links": [
+    "#126 → #127: the regular (Conway–Torquato) heptahedron of #126 stacks in every c/h word of diamond (#127 Theorem 2).",
+    "#126 → #131: the hexagonal-ice oxygen cell is DICTO's three-heptahedra solid (#131, similarity 2/3).",
+    "Outside the papers (studies, 4–7 Dec 2026): the Penta-die (DICTO's name, 5 Dec) closes the loose step O ⊂ rTI of #35 and carries its own heptahedra; the GBFCK group (DICTO's name, 6 Dec) gathers the cage builds of #126 Theorem 8."
+   ]
+  },
+  {
+   "id": "crystals",
+   "name": "The crystal line: ice, metals and lattice cells",
+   "about": "The cells and heptahedra of real crystals: every ice stacking from four oxygen cells, the cells of the lattices, and a key for the close-packed stackings of the metals.",
+   "papers": [
+    {
+     "n": "130",
+     "adds": "the heptahedra of every lattice cell: the Voronoi-cut bound, the Bain line, DICTO's golden shear, counts for real materials."
+    },
+    {
+     "n": "131",
+     "adds": "four oxygen cells build every ice stacking, each fixed by two letters (Theorem 1); the hexagonal-ice cell is the three-heptahedra solid; keep and swap on the bond graph admit exactly the stacking words (Theorem 4, machine-checked); 8 heptahedron shapes and 16 keyed kinds; Palomar entry ready for DICTO to submit."
+    }
+   ],
+   "links": [
+    "Drafts (8 Dec 2026, not released): A Key for the Close-Packed Stackings (the rhombic and trapezo-rhombic dodecahedra marked on two face classes assemble exactly the stackings of the metals), satellite of #130.",
+    "#102 → #131: the tetrahedral network of every close-packed stacking (#102) is the network of ice; #127 is its heptahedron build."
+   ]
+  },
+  {
+   "id": "frustruus",
+   "name": "Frustruus: the space where two orders meet",
+   "about": "The space between an inner solid of one order and an outer solid of another (Cellular-Frustruus), or between two crystals of incommensurable orders (Network-Frustruus), cut into Frustruus-Rooms; named by DICTO on 7 December 2026.",
+   "papers": [
+    {
+     "n": "35",
+     "adds": "the golden cycle whose neighbouring pairs the draft Frustruus paper measures exactly."
+    },
+    {
+     "n": "42",
+     "adds": "the Sunstar, whose hull is the outer wall of the first Cellular-Frustruus, Frustruus (D0, Sunstar)."
+    }
+   ],
+   "links": [
+    "Draft (8 Dec 2026, not released): Frustruus — Theorem 1, Frustruus (D0, Sunstar) has volume 314/3 − 2√5; room counts at the approximants of meteorite iron (fcc|bcc) and twisted graphene; DICTO heptahedra cannot fill the rooms (Theorems 5, 6 of the draft)."
    ]
   }
  ],
@@ -4921,6 +4986,219 @@
     "pyr"
    ],
    "by": "DICTO: the Hollow-straw transformation and the floating resin (#124)"
+  },
+  {
+   "id": "dicto-heptahedra",
+   "name": "DICTO Heptahedra",
+   "sub": "a solid's centre tetrahedra cut at three corners by a third: heptahedra that fill space",
+   "definition": "Cut each centre tetrahedron of a solid at its three outer corners, a third of the way along the edges, and keep the centre corner: a heptahedron with 3 triangles, 3 pentagons and 1 hexagon. Every tetrahedron cut this way fills space (#126 Corollary 2; the regular case is Conway and Torquato's, 2006); the five for the Platonic solids are listed D·I·C·T·O.",
+   "first": "126",
+   "used": [
+    "127",
+    "130",
+    "131"
+   ],
+   "strands": [
+    "heptahedra",
+    "fill",
+    "pyr",
+    "crystals"
+   ],
+   "by": "DICTO (name, 30 November 2026)"
+  },
+  {
+   "id": "hydra-teeth",
+   "name": "Hydra-teeth",
+   "sub": "DICTO's general nickname for the heptahedra",
+   "definition": "Hydra-teeth (singular Hydra-tooth): DICTO's general nickname for the three-corner-cut heptahedra, \"tooth shaped to some degree\"; DICTO Heptahedra stays the formal name of the five. Chat name only for now (DICTO, 4 December 2026): in no paper or app until he says where.",
+   "first": "—",
+   "used": [],
+   "strands": [
+    "heptahedra"
+   ],
+   "by": "DICTO (4 December 2026)"
+  },
+  {
+   "id": "penta-die",
+   "name": "Penta-die",
+   "sub": "the first certified closing die of the loose step O ⊂ rTI",
+   "definition": "A fair die of 72 faces, all pentagons (12 regular on the dodecahedron's face directions and 60 congruent irregular ones), with 110 corners (80 of degree 3, 30 of degree 4); it holds the octahedron and touches the rhombic triacontahedron from inside, closing the loose step of #35; certified with Arb and Krawczyk (study 2026-12-04-gap-R14-L4). Not yet in a released paper.",
+   "first": "—",
+   "used": [],
+   "strands": [
+    "heptahedra",
+    "cycles"
+   ],
+   "by": "DICTO (5 December 2026)"
+  },
+  {
+   "id": "gbfck",
+   "name": "GBFCK group and GBFCK-Heptahedra",
+   "sub": "heptahedra builds that carry Goldberg, fullerene and virus-shell cages",
+   "definition": "The family of heptahedra builds that carry the cages of Goldberg polyhedra, fullerenes and virus shells, one heptahedron per atom or unit, named after Goldberg (1937), Buckminster Fuller, and Caspar and Klug (1962); its pieces are GBFCK-Heptahedra. The mathematics is #126 Theorem 8 (Version 2); the name is in the app's study family, not yet in a released paper.",
+   "first": "126",
+   "used": [],
+   "strands": [
+    "heptahedra"
+   ],
+   "by": "DICTO (6 December 2026)"
+  },
+  {
+   "id": "frustruus",
+   "name": "Frustruus",
+   "sub": "the space where two incompatible orders meet",
+   "definition": "Frustruus (P, Q): the whole space between an inner solid P of one order and an outer solid Q of another (first case Frustruus (D0, Sunstar), the gap between the φ ladder's D0 and the Sunstar's hull); extended to the interface between two crystals of incommensurable orders. Spelled with the extra r to tie it to frustra and frustration and to keep it apart from frustum. Commensurate meetings, such as ice stacking changes, are not a Frustruus. In the draft Frustruus paper (8 December 2026), not yet released.",
+   "first": "—",
+   "used": [],
+   "strands": [
+    "frustruus"
+   ],
+   "by": "DICTO (7 December 2026)"
+  },
+  {
+   "id": "cellular-frustruus",
+   "name": "Cellular-Frustruus",
+   "sub": "the bounded Frustruus between nested solids",
+   "definition": "The bounded space between nested solids of incommensurable orders; Frustruus (D0, Sunstar) has volume 314/3 − 2√5 and 8 rooms (draft Frustruus paper, Theorem 1).",
+   "first": "—",
+   "used": [],
+   "strands": [
+    "frustruus"
+   ],
+   "by": "DICTO (7 December 2026)"
+  },
+  {
+   "id": "network-frustruus",
+   "name": "Network-Frustruus",
+   "sub": "the open Frustruus between two crystal networks",
+   "definition": "The open interface between extended crystal networks of incommensurable orders, such as the fcc|bcc interface of meteorite iron; its rooms are endless except at approximant sizes.",
+   "first": "—",
+   "used": [],
+   "strands": [
+    "frustruus",
+    "crystals"
+   ],
+   "by": "DICTO (7 December 2026)"
+  },
+  {
+   "id": "frustruus-room",
+   "name": "Frustruus-Room",
+   "sub": "each part of a Frustruus cut by Vacuus planes",
+   "definition": "Each part of a Frustruus cut by Vacuus planes (8 rooms in Frustruus (D0, Sunstar), by the octahedron's Vacuus planes, Pacioli's planes); \"sector\" stays for the smallest symmetry pieces.",
+   "first": "—",
+   "used": [],
+   "strands": [
+    "frustruus"
+   ],
+   "by": "DICTO (7 December 2026)"
+  },
+  {
+   "id": "hybrid-vacuus",
+   "name": "Hybrid-Vacuus",
+   "sub": "a hull with only some kinds of face excavated",
+   "definition": "A solid whose hull has Vacuus-Solid pits on some kinds of face and keeps the others whole, written Hybrid-Vacuus (P, t; faces); first example #62's 12-dented icosahedron, Hybrid-Vacuus (icosidodecahedron, 1/φ; pentagons). It exists for any hull, face set and depth at which the pits fit.",
+   "first": "62",
+   "used": [],
+   "strands": [
+    "pyr"
+   ],
+   "by": "DICTO (4 December 2026)"
+  },
+  {
+   "id": "vacuus-solids",
+   "name": "Vacuus-Solids",
+   "sub": "the Vacuus built out by a core",
+   "definition": "The family made by building out the core of a Vacuus: the core is the polar scaled by t, the plates become pit walls; member written Vacuus-Solid (solid, t). Classical members keep their names with credit: the excavated dodecahedron (Wenninger 28) and the great dodecahedron (Poinsot).",
+   "first": "123",
+   "used": [
+    "62"
+   ],
+   "strands": [
+    "pyr"
+   ],
+   "by": "DICTO (26 November 2026)"
+  },
+  {
+   "id": "vacuus-polaris",
+   "name": "Vacuus-Polaris",
+   "sub": "the polar reciprocal of a Vacuus-Solid",
+   "definition": "The polar reciprocal of a Vacuus-Solid (plural Vacuus-Polares), written Vacuus-Polaris (solid, t).",
+   "first": "123",
+   "used": [
+    "120"
+   ],
+   "strands": [
+    "pyr"
+   ],
+   "by": "DICTO (26 November 2026)"
+  },
+  {
+   "id": "scutoid-frusta",
+   "name": "Scutoid-Frusta",
+   "sub": "DICTO's geometric formalisation of the pieces between prism and frustum",
+   "definition": "Scutoid-Frusta (singular Scutoid-Frustum): DICTO's geometric formalisation of pieces between prism and frustum, in two tiers (Scutoid-Frusta in general; convex Scutoid-Frusta, enumerated); not the biological scutoids of Gómez-Gálvez et al. (2018), whom the papers credit. First in his work as the RVCMG adapter pieces of Polyhedraverse (September 2026).",
+   "first": "118",
+   "used": [
+    "124"
+   ],
+   "strands": [
+    "scutoids"
+   ],
+   "by": "DICTO (24 November 2026)"
+  },
+  {
+   "id": "resonus",
+   "name": "Resonus",
+   "sub": "the planes through the centre parallel to the faces",
+   "definition": "The set of planes through the centre of a convex polytope, one parallel to each face (plural Resoni); the sibling of the Vacuus: through the polar, Resonus planes are at right angles to the polar's corner rays, Vacuus plates to its edges.",
+   "first": "120",
+   "used": [
+    "123"
+   ],
+   "strands": [
+    "pyr"
+   ],
+   "by": "DICTO (24 November 2026)"
+  },
+  {
+   "id": "aequus",
+   "name": "Aequus (fair die)",
+   "sub": "a fair die built from whole orbits of axis directions",
+   "definition": "Aequus (plural Aequi): a fair die whose face families are whole orbits of directions along symmetry axes of the cube or icosahedron frame, every face subtending 4π/N from the centre; Alexandrov's condition decides which direction sets carry one (#112 Theorem A; Lean in #121).",
+   "first": "111",
+   "used": [
+    "112",
+    "121",
+    "124"
+   ],
+   "strands": [
+    "pyr"
+   ],
+   "by": "DICTO (19 November 2026)"
+  },
+  {
+   "id": "tacitus",
+   "name": "Tacitus",
+   "sub": "harmonic silence of face directions",
+   "definition": "A polyhedron is Tacitus in degree k when its face directions make every spherical harmonic of degree k average to zero (a spherical design); exact form and weighting open for DICTO.",
+   "first": "123",
+   "used": [],
+   "strands": [
+    "pyr"
+   ],
+   "by": "DICTO (25 November 2026)"
+  },
+  {
+   "id": "sphericus",
+   "name": "Sphericus",
+   "sub": "the circle network a plate set cuts on the sphere",
+   "definition": "The network of great (and small) circles that a set of central plates cuts on a sphere, and how its circles cross; not yet in a released paper (study 2026-11-25-plate-harmony).",
+   "first": "—",
+   "used": [],
+   "strands": [
+    "pyr"
+   ],
+   "by": "DICTO (25 November 2026)"
   }
  ],
  "triangle": [
@@ -13489,5 +13767,31 @@
   "Cross-check of the week (4 December, study 2026-12-04-crosscheck-week): the note on Vacuus-Solids corrected (\"t = 1 the solid\" only when all faces are equally far from O); the TRD heptahedra gap closed in part; eight leads added as gap rows (L1, L2, L4, L7, L10, L11, L12, L13); four rows added to 1.6 (the vertex stars as Vacuus-Solids, the Hemi RD tiling as rock salt, the stars' silences, #127 with the Window Law).",
   "Pre-read gate (4 December): this box, the version line, the first note on this version and the note on Part 5B (now 1.5) brought up to date (#127 and #126 Version 3 released, #91 v3 released); gap rows: the Loop Equality at length 20 closed (Palomar, 4 December), the four-dimensional Palomar entry E2 marked done (#116, 21 November); nine waiting rows name #120 (published 25 November) in place of its draft folder, four of them noting the result is not in it; the credit in one waiting row (mixed webs) now reads \"DICTO's idea\".",
   "Palomar notes brought up to date (4 December): #115 registered as PALOMAR-2026-11-20-000013 (paper note and its waiting row); #116 entry E2 registered 21 November as PALOMAR-2026-11-21-000004 (paper note and two waiting rows); #127 submitted to Palomar on 4 December (heptahedron-diamond-stackings-lean, commit 27c0abb); the Loop Equality gap row at length 20 names its registered entry (loop-equality-lean 54ff4d2)."
- ]
+ ],
+ "methods": {
+  "lean_palomar": {
+   "note": "Lean and Palomar are a method that runs through the threads, not a thread of their own (overview of 8 December 2026).",
+   "what": "Results are proved in Lean 4 with Mathlib and, where a result is of interest, submitted to the Palomar registry with a comparator checked by three kernels; paper and Lean are released at one commit.",
+   "registered": {
+    "103": "PALOMAR-2026-11-17-000006",
+    "113": "PALOMAR-2026-11-20-000003",
+    "115": "PALOMAR-2026-11-20-000013",
+    "116": "PALOMAR-2026-11-21-000004",
+    "117, 119": "PALOMAR-2026-11-26-000007",
+    "121": "PALOMAR-2026-11-26-000024",
+    "122": "PALOMAR-2026-11-26-000029",
+    "120": "PALOMAR-2026-11-27-000010",
+    "102, 125": "PALOMAR-2026-11-28-000087",
+    "127": "PALOMAR-2026-12-04-000047",
+    "126": "PALOMAR-2026-12-04-000069",
+    "129": "PALOMAR-2026-12-06-000062"
+   },
+   "ready": {
+    "131": "ice keep-and-swap entry ready, to be submitted by DICTO"
+   },
+   "companions": {
+    "130": "dicto-lattice-cells-lean (not for Palomar alone; to fold into #126's next entry)"
+   }
+  }
+ }
 }
