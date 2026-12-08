@@ -274,7 +274,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   // The paper's views: each figure's scene (cell units, scaled here), one material per layer, the insphere where the figure has it.
   let paperDrawn = null; // the browser tests' probe
   function drawPaper() {
-    const fig = paperFig(), sc = paperScene(fig, { u: view.partialU });
+    const fig = paperFig(), sc = paperScene(fig, paperOpts());
     const W = (p) => p.map((c) => c * WS);
     let faces = 0;
     sc.layers.forEach((L, i) => {
@@ -285,6 +285,8 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
       const [mesh, lines] = meshOf(polys, edges, material, skeleton ? GHOST_COLOR() : L.edgeColor, 'paper');
       mesh.userData.ownMaterial = true;
       mesh.renderOrder = o < 1 ? 1 + i : 0;
+      // drawn over the solids around it, as the paper's Figs. 1–2 show the icosahedron
+      if (L.onTop) { material.depthTest = false; material.depthWrite = false; mesh.renderOrder = 50; }
       mesh.visible = !skeleton && polys.length > 0;
       faces += polys.length;
       group.add(mesh, lines);
@@ -305,7 +307,8 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     }
     paperDrawn = { fig, layers: sc.layers.length, faces, spheres: sc.spheres.length, nodes: sc.nodes.length, t: sc.t ?? null, stop: fig === 'fig10' ? partialStopOfU(view.partialU)?.key ?? null : null };
   }
-  const fitPaper = () => { const f = paperScene(paperFig(), { u: view.partialU }).fit; fitView(f.centre.map((c) => c * WS), f.r * WS, f.dir ?? [0.6, 0.45, 1], true); };
+  const paperOpts = () => ({ u: view.partialU, aspect: window.innerWidth / Math.max(1, window.innerHeight) });
+  const fitPaper = () => { const f = paperScene(paperFig(), paperOpts()).fit; fitView(f.centre.map((c) => c * WS), f.r * WS, f.dir ?? [0.6, 0.45, 1], true); };
   const fitOwn = () => (roofsOn() ? fitRoofs() : paperFig() ? fitPaper() : fitBuild());
   function rebuild() {
     renderInfo();
@@ -562,6 +565,12 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     else if (b.dataset.opt === 'vertices') { view.vertices = VERTICES[(VERTICES.indexOf(view.vertices) + 1) % VERTICES.length]; save(); }
     else if (b.dataset.opt === 'info') infoOpen = !infoOpen;
     rebuild();
+  });
+  // the paper's panels sit side by side on a wide screen and one under another on a tall one: re-laid when the window changes
+  let resizeTimer = null;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => { if (active && ['fig4', 'fig8', 'fig9', 'dice'].includes(paperFig())) { rebuild(); fitPaper(); } }, 250);
   });
   let shownLang = lang();
   onSettingsChange((st) => { if (st.language !== shownLang) { shownLang = st.language; if (active) rebuild(); } });

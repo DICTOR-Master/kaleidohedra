@@ -70,6 +70,15 @@ ok((await probe()).roofs?.roofs === 6, 'Euclid\'s roofs still works');
 await page.screenshot({ path: `${SH}/21-roofs.png` });
 ok(errors.length === 0, `no page errors (${errors.join(' | ')})`);
 
+// a tall screen: the panels of Figs. 4, 8, 9 and the dice one under another (the setting is kept from the page above)
+await page.setViewportSize({ width: 820, height: 1180 }); await page.waitForTimeout(500);
+for (const fig of ['fig8', 'fig9']) {
+  await page.selectOption(`${RP} [data-select="mode"]`, `paper-${fig}`); await page.waitForTimeout(1300);
+  ok((await probe()).paper?.fig === fig, `tall screen: ${fig} drawn`);
+  await page.screenshot({ path: `${SH}/tall-${fig}.png` });
+}
+ok(errors.length === 0, `tall screen: no page errors (${errors.join(' | ')})`);
+
 // by link
 const p2 = await b.newPage({ viewport: { width: 1400, height: 1000 } });
 const e2 = [];
