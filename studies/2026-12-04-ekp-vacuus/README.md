@@ -178,3 +178,13 @@ Credits needed / links found:
 Sources checked: #8 v3 draft (papers/ekp/paper.html) and its data file data/ekp-cell.json; #123 v3 (§2, §3, §7, Theorem 1);
 studies 2026-12-04-deltahedra-vacuus (tests reused), 2026-12-04-dodeca-cleo (wedge pairing), 2026-12-04-crosscheck-week (K5);
 concordance crosscheck output (above); book-queens and the Golden Cycle book text (32 corners).
+
+## New renders for #8 (DICTO 7 Dec 2026; made 8 Dec)
+renders/scripts/ekp_scenes_v4.py (asserts the 90 equal edges, the 32 shared nodes, R_I^2 = 5 - 2 sqrt5 < 1, C1 for one star and its six
+face neighbours, C2 at the centre of a 2 x 2 x 2 block; log ekp_scenes_v4.log FINAL ok), shots renders/shots/ekp4, cards by
+ekp_compose_v4.py (FINAL ok):
+- renders/ekp-polar-pair.png: the Vacuus-Solid see-through with the icosahedron core; the Vacuus-Solid and the Vacuus-Polaris (GSD) each
+  with the cube's insphere (radius 1). Used as Fig. 8 of the #8 draft of 8 Dec.
+- renders/ekp-network.png: one GSD (even cell) with the icosahedra of its six face neighbours; a 2 x 2 x 2 block, stars see-through on the
+  even cells, icosahedra on the odd cells (part C above). Used as Fig. 9 of the #8 draft of 8 Dec.
+The proposed paragraph above is in the #8 draft (§5) since 4 Dec.

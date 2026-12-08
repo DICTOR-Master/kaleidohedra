@@ -7162,6 +7162,12 @@
     "study": "2026-12-05-goldberg-revisited",
     "goes_to": "#93 next version; Goldberg Revisited",
     "status": "credit (corrected 5 Dec)"
+   },
+   {
+    "result": "Complete Pacioli construction (exact, Q(sqrt5)): the icosahedron's 15 mirror planes each hold one golden rectangle with two opposite edges as short sides (2 x 2 phi at edge 2), together all 30 edges (= its whole Vacuus), in exactly 5 perpendicular triples; with the DUAL-position dodecahedron each plane holds 2 dodecahedron edges (at right angles to the icosahedron's) and a phi^2 rectangle, all 30 dodecahedron edges (its whole Vacuus too); with the other-orientation dodecahedron only the 3 coordinate planes do. Three-rectangle figure not found in Pacioli's text (later attribution).",
+    "study": "2026-11-24-vacuus-build-renders (scripts/pacioli15_exact.py, FINAL ok; figure figures/pacioli15.png)",
+    "goes_to": "#8 next version (draft 8 Dec, section 3, Fig. 4)",
+    "status": "in draft, awaiting DICTO's read"
    }
   ]
  },

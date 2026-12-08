@@ -1,0 +1,23 @@
+ok   EKP cell: I has 12 corners and 30 edges, D 20 corners and 30 edges
+ok   EKP cell (1) 15 planes through O and an edge of I
+ok   EKP cell (1) each is a mirror plane of I
+ok   EKP cell (1) each is a mirror plane of D
+ok   EKP cell (2) every plane: exactly 2 opposite edges of I, 4 corners of I a golden rectangle, short sides = those edges
+ok   EKP cell (2) every edge of I lies in exactly one plane (15 x 2 = 30)
+ok   EKP cell (3) exactly 5 mutually perpendicular triples, a partition of the 15
+ok   EKP cell (3) the coordinate planes are one of the triples
+ok   EKP cell (4) every plane: exactly 2 edges of D, at right angles to the two I edges, the short sides of a rectangle of 4 D corners, ratio phi^2 (checked above)
+ok   EKP cell (4) every edge of D lies in exactly one plane
+ok   edge 2: I has 12 corners and 30 edges, D 20 corners and 30 edges
+ok   edge 2 (1) 15 planes through O and an edge of I
+ok   edge 2 (1) each is a mirror plane of I
+ok   edge 2 (1) each is a mirror plane of D
+ok   edge 2 (2) every plane: exactly 2 opposite edges of I, 4 corners of I a golden rectangle, short sides = those edges
+ok   edge 2 (2) every edge of I lies in exactly one plane (15 x 2 = 30)
+ok   edge 2 (3) exactly 5 mutually perpendicular triples, a partition of the 15
+ok   edge 2 (3) the coordinate planes are one of the triples
+ok   edge 2 (4) every plane: exactly 2 edges of D, at right angles to the two I edges, the short sides of a rectangle of 4 D corners, ratio phi^2 (checked above)
+ok   edge 2 (4) every edge of D lies in exactly one plane
+ok   control (b) negative: with the dodecahedron of the other orientation only 3 of the 15 planes hold two D edges (< 15)
+ok   control (c) negative: the plane through O, a corner of I and the direction (1, 2, 3) is not among the 15 and not a mirror of I
+FINAL ok

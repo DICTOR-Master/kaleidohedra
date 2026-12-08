@@ -139,3 +139,20 @@ Ambrosiana manuscripts.
 LEADS: DICTO to look at the preview sheet (nine views, four builds; 3 and 4 now ring fins, ties cut); then the renders replace Figure 1 of #87 at its next
 version. Pacioli: a render of the icosahedron's golden rectangles (its 15, or Pacioli's three) is possible if wanted; where it goes (#87 or elsewhere) is DICTO's choice.
 #87's "solidus/vacuus" vs the 1509 print's "Solidum/Vacuum" could be footnoted at the next version, with the manuscript "VACVVS".
+
+## The complete construction: all fifteen rectangles, exact (8 Dec 2026, for #8 next version; DICTO 7 Dec)
+scripts/pacioli15_exact.py (sympy, Q(sqrt 5); data/pacioli15_exact.log, FINAL ok, 22 checks and controls), with the EKP cell's icosahedron
+and dodecahedron (#8; polar reciprocals in the unit sphere) and, as control, the edge-2 icosahedron with its dual-position dodecahedron:
+the 15 planes through O and an icosahedron edge are mirror planes of both solids; each holds exactly two opposite icosahedron edges and a
+golden rectangle with those edges as short sides; every icosahedron edge lies in exactly one plane (the 15 rectangles carry all 30 edges:
+the whole Vacuus); exactly 5 perpendicular triples, a partition, the coordinate planes one of them; each plane holds exactly two
+dodecahedron edges, AT RIGHT ANGLES to the icosahedron edges in it, the short sides of a phi^2 rectangle (2/phi x 2 phi at the EKP size),
+and every dodecahedron edge lies in exactly one plane. Negative controls: with the dodecahedron of the other orientation (as in pacioli.py
+above) only 3 of the 15 planes hold dodecahedron edges (there parallel to the icosahedron's, as (c) above found); a generic plane through a
+corner is not a mirror.
+Correction of scope for (c) above: it holds for the three coordinate planes with that dodecahedron only; for all fifteen planes the
+dodecahedron must be the dual-position one.
+Figure: figures/pacioli15.png, redone in the house three.js style (scripts/pacioli15_scenes.py, pacioli15_compose.py; shots in
+renders/pacioli15): (a) the coordinate triple in the see-through icosahedron, (b) all fifteen, and the five triples one by one; triples in
+the house neutral label palette, icosahedron blue; labels no longer call the triple "Pacioli's". The 7 Dec numpy version of
+pacioli15.py is kept as the script that first drew all fifteen. Used as Fig. 4 of the #8 draft of 8 Dec.

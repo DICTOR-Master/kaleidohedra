@@ -7,5 +7,5 @@ H=${PRINT_HOST:?set PRINT_HOST to the print host}
 R=${PRINT_DIR:-kaleidohedra-papers}
 rsync -a --delete --exclude '*.pdf' --exclude '*.zip' ./ $H:$R/$D/
 rsync -a ../paper.css ../dicto-logo.png ../print.mjs ../figcheck.mjs $H:$R/
-ssh $H "cd ~/$R && node figcheck.mjs $D && LIGHT_DPI=${LIGHT_DPI:-200} node print.mjs $D DRAFT-8-ekp-cell-v3.pdf 'The Euclid–Kepler–Pacioli Cell' draft"
-rsync -a $H:$R/$D/DRAFT-8-ekp-cell-v3.pdf ./
+ssh $H "cd ~/$R && node figcheck.mjs $D && LIGHT_DPI=${LIGHT_DPI:-200} node print.mjs $D DRAFT-8-ekp-cell-v4.pdf 'The Euclid–Kepler–Pacioli Cell' draft"
+rsync -a $H:$R/$D/DRAFT-8-ekp-cell-v4.pdf ./
