@@ -1,0 +1,5 @@
+eclipsed B = real B turned about the vertical axis through A's atom; order 6 ; det 1 ; translation (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) ; a 60 degree turn: True
+edge 1 of the hexagon borders triangle face 0 of A; placements on it: 48, all overlap eclipsed B: True; drawn C = a real neighbour (cc), overlaps eclipsed B: True, overlaps neither A nor real B: True
+real: every marked edge on an unmarked edge: True | eclipsed: marked on marked, unmarked on unmarked: True
+overlap of C and eclipsed B: volume (float, drawing only) 0.03150880911537279
+FINAL ok

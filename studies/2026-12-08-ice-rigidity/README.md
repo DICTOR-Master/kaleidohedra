@@ -69,3 +69,5 @@ paper: the edge mark makes the key faithful contact by contact (no Step 2 needed
 ## Files
 scripts/ice_place.py (census, keys, controls), scripts/ice_close.py (Step 2), logs/ice_place.log, logs/ice_close.log.
 Imports exact_ice.py from study 2026-12-07-ice-heptahedra.
+scripts/figs_v2_rigidity.py (Figure 8 of #131 Version 2: real vs eclipsed contact, the 48 cells on A's triangle all overlap the
+eclipsed B, the edge mark; FINAL ok, logs/figs_v2_rigidity.log), figures/figs_v2_rigidity.png.

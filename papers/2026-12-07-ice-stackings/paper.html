@@ -13,7 +13,14 @@ p.refs{font-size:8.6pt}</style>
 <h1>Four Cells Build Every Ice Stacking<br><span style="font-size:0.72em;font-weight:normal">DICTO Heptahedra, a Keep-and-Swap Rule, and a Key That Fits Only the Contacts of Real Ice</span></h1>
 <div class="meta">
 <b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
-Paper #131 · Version 1 · 8 December 2026 · DICTO DOI: 10.5281/zenodo.24962889 (all versions: 10.5281/zenodo.24962888) · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-ice-stacking-lean (commit d83aeb7, fixed) · with Claude (Anthropic).</div>
+Paper #131 · Version 2 · 9 December 2026 (Version 1: 8 December 2026, 10.5281/zenodo.24962889) · DICTO DOI (all versions): 10.5281/zenodo.24962888 · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-keyed-stackings-lean (commit LEANCOMMIT, fixed); earlier word-level entry: https://github.com/DICTOR-Master/dicto-ice-stacking-lean (commit d83aeb7, fixed) · with Claude (Anthropic).</div>
+<div class="status"><b>Status (draft for DICTO's read; delete at publication).</b> <b>New in Version 2:</b> §7 Rigidity (Proposition 6,
+the census of all 3696 face-to-face placements; the 24 eclipsed placements the key admits and why no tiling contains them; Theorem 7;
+Remark 8 on the optional edge mark; Figure 8); the machine-checked version (new Lean entry, §7); §5 "Open: rigidity" replaced by a pointer to §7; the
+opening paragraph, the Theorem 4 paragraph, Contributions and Open updated to match; Scope is now §8; reference [16] (#130), cited in Version 1 but missing from its list, added, with [17] (#133). Routed from the Concordance: the one
+waiting item for #131 (ice rigidity, study 2026-12-08-ice-rigidity) is applied; no corrections or credits were waiting. <b>Awaits DICTO:</b>
+(1) the new entry's repository name (dicto-keyed-stackings-lean is a placeholder), its push and its fixed commit (LEANCOMMIT in the meta line
+and §7); (2) the numbers Proposition 4 and Theorem 4 are shared, as in Version 1, and kept so that citations hold; (3) your read.</div>
 
 <p><b>Known, new, and the question.</b> Ordinary ice is a stack of puckered layers of hexagonal rings, each layer placed on the one below in
 one of two ways: hexagonal stacking (ice Ih) or cubic stacking (ice Ic). Ice crystallised from supercooled water, and ice grown from the
@@ -26,9 +33,14 @@ truncated tetrahedron. Here we turn from pieces to cells. We show, exactly, that
 stackings, each fixed by two letters; that the hexagonal-ice cell is DICTO's three-heptahedra solid, made of three of the space-filling
 heptahedra of #126 [11]; that the cells obey a contact rule (keep the first letter across a vertical bond, swap the letters across a
 sideways bond); and we give a key on the slanted bond hexagons, defined on their real corners, that fits exactly the three sideways contacts
-of real ice. On the bond graph of a stacking, keep and swap admit exactly the stacking words (Theorem 4, machine-checked on the bond graph of every stacking). The
-question answered: can a finite set of keyed cells carry a matching rule whose solutions on the bond graph of a stacking are exactly the ice
-stackings? Yes: four keyed cells. Whether every face-to-face assembly of the keyed cells must have that bond graph is left open (§5).</p>
+of real ice. On the bond graph of a stacking, keep and swap admit exactly the stacking words (Theorem 4, machine-checked on the bond graph of every stacking),
+and the key forces that bond graph: every face-to-face tiling of space by the four keyed cells is an ice stacking (Theorem 7, machine-checked
+from the cells' exact corners). The question answered: can a finite set of keyed cells carry a matching rule whose face-to-face tilings are
+exactly the ice stackings? Yes: four keyed cells.</p>
+<p><b>Version 2 adds</b> the proof of rigidity, open in Version 1: an exact census of every face-to-face placement of one keyed cell on
+another, the one kind of contact the key admits but real ice does not (two bare horizontal hexagons met eclipsed), the proof that no tiling
+contains it, and Theorem 7 with its machine-checked version (§7, Proposition 6, Figure 8); and an optional edge mark that rejects the
+eclipsed contacts on its own (Remark 8).</p>
 
 <h2>1. The four oxygen cells</h2>
 <p>We use the ideal geometry: in-layer spacing a = 1 and lattice constant c = √(8/3) (the height of the two-layer repeat of hexagonal ice;
@@ -138,7 +150,7 @@ atoms over another, each to its three nearest: together the two sets of sites fo
 lower atom of layer i+1 has three sideways bonds down, and the upper atoms of layer i are connected to each other through shared lower
 neighbours. The bond graph of any stacking has this layered form (the graphs themselves differ: diamond's and lonsdaleite's coordination
 sequences part at the fourth shell, 24 against 25: OEIS A008253 and A008264 [14, 15]). On the graph of a given stacking the rule admits every word in h and c, not only that
-stacking's own; agreement of the word with the geometry belongs to the open rigidity question below.</p>
+stacking's own; that the word agrees with the geometry follows from rigidity (Theorem 7).</p>
 <div class="thm"><b>Theorem 4 (keep and swap on the bond graph).</b> Label every atom of the bond graph of a stacking by an ordered pair of letters.
 The labellings in which the two atoms of every vertical bond share their first letter (keep) and the two atoms of every sideways bond carry
 swapped pairs (swap) are exactly those given by a word x = …x<sub>i</sub>x<sub>i+1</sub>… in h and c: upper atoms of layer i labelled
@@ -148,7 +160,8 @@ Theorem 1 its cells carry exactly this labelling.</div>
 <p><i>Proof.</i> Swap on the sideways bonds forces the three upper neighbours of a lower atom of type (u, v) to the type (v, u); by
 connectedness all upper atoms of layer i share one type (x<sub>i</sub>, x<sub>i+1</sub>), and keep makes the layer consistently
 x<sub>i</sub>. Conversely a word gives such a labelling, and a word is realised by a stacking: after any two first positions, each next
-position repeats the one before last if the letter is h and is the third position if it is c. Theorem 4 is machine-checked in Lean 4 with Mathlib (standard axioms only) on the bond graph of every stacking. Sites are the points of
+position repeats the one before last if the letter is h and is the third position if it is c. Theorem 4 is machine-checked in Lean 4 with Mathlib (standard axioms only) on the bond graph of every stacking, in the earlier, word-level
+entry <code>dicto-ice-stacking-lean</code> (commit d83aeb7; not registered). Sites are the points of
 the triangular lattice, coordinates ℤ × ℤ; σ i says whether layer i+1 lies one position forward or back; each upper atom is bonded to the
 lower atoms of the next layer over its three nearest sites:</p>
 <pre class="lean">def bond (σ : ℤ → Bool) (i : ℤ) (u l : ℤ × ℤ) : Prop :=
@@ -166,16 +179,13 @@ forces a word (<code>keep_alone_not_enough</code>, <code>swap_alone_not_enough</
 dropped (<code>needs_hconn</code>, <code>needs_hcov</code>). The key's pattern is checked as a finite statement
 (<code>key_fits_iff</code>): on an abstract hexagon with corners level, away, away, level, toward, toward, over the twelve matchings, types
 (x, y) and (x′, y′) fit exactly when (x′, y′) = (y, x); the hexagon geometry itself rests on the exact computation of Proposition 4. That
-this combinatorial graph is the bond graph of the real crystal is not derived from coordinates in Lean.</p>
+this combinatorial graph is the bond graph of the real crystal is not derived from coordinates in that entry; the entry of §7 derives
+the stacking from the cells' exact corners.</p>
 <p><b>What the key does.</b> The horizontal face of a cell is a nine-gon if its own letter is h and a bare hexagon if it is c; a nine-gon
 meets only a nine-gon, and a bare hexagon cannot meet a keyed one. So in an assembly of the keyed cells whose contacts are those of a layered
 bond graph (horizontal faces at vertical bonds, slanted hexagons at sideways bonds), keep holds by face shape and swap by Proposition 4, and
 by Theorem 4 the cell types form a stacking word.</p>
-<p><b>Open: rigidity.</b> Whether every face-to-face assembly of the four keyed cells has the contacts of a layered bond graph is open. It is
-not automatic. The horizontal faces carry no key, and two c-cells' horizontal hexagons, being regular, could meet turned by 60°; contacts on
-triangles are not constrained by the key; and local closure round the edges does not forbid illegal contacts: on each of the five
-shape-allowed illegal hexagon contacts, some matching closes every edge with dihedral angles of the four cells (<code>ice_edgeclose.py</code>,
-float).</p>
+<p>That every face-to-face tiling by the keyed cells has the contacts of a layered bond graph is proved in §7 (Theorem 7).</p>
 
 <h2>6. Heptahedra in the cells</h2>
 <p>Cone every cell from its oxygen, split each face from its centroid into triangles (the foot of the perpendicular lies outside most faces of
@@ -195,7 +205,86 @@ centroids. Colours label shapes and kinds only. Asserted for all four cells (<co
 heptahedra; 3, 6, 7, 4 shapes and 7, 10, 11, 8 keyed kinds (cc, hh, hc, ch), 8 shapes and 16 keyed kinds in all; the heptahedra fill
 exactly 8/9 of each cell.</figcaption></figure>
 
-<h2>7. Scope</h2>
+<h2>7. Rigidity</h2>
+<p>A <i>placement</i> puts a copy of one keyed cell B (any of the four, proper or mirror copy) on a face f of a keyed cell A (any of the
+four) so that a face g of B covers f corner for corner, B on the far side of f. It is <i>tilted</i> if it does not carry the stacking axis
+to itself. It is <i>real</i> if in some stacking in which A is a cell, the placed keyed copy is exactly the keyed cell of the atom across f:
+same corners, same type, same marks on every face. The <i>bond faces</i> are the nine-gons and hexagons, the faces across bonds. The method,
+a census of placements followed by a local argument, is the one used for the close-packed cells in #133 [17].</p>
+<div class="thm"><b>Proposition 6 (the census).</b> Over all ordered pairs of the four keyed cells there are exactly 3696 placements (1848
+proper); 432 are real, and none of these is tilted. The key admits every real placement. On the bond faces it admits exactly 24 placements
+that are not real: the bare horizontal hexagons of two c-cells (A, B of types cc/cc, cc/ch, ch/cc, ch/ch, 6 each; 12 proper, 12 mirror)
+met turned by 60° about the vertical axis, eclipsed instead of staggered; none is tilted.
+<table><tr><th>face of A / face of B</th><th>placements</th><th>admitted by the key</th><th>real</th><th>admitted, not real</th></tr>
+<tr><td>nine-gon / nine-gon</td><td>24</td><td>24</td><td>24</td><td>0</td></tr>
+<tr><td>bare horizontal hexagon / bare horizontal hexagon</td><td>48</td><td>48</td><td>24</td><td>24</td></tr>
+<tr><td>bare horizontal hexagon / slanted hexagon (both ways)</td><td>576</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>slanted hexagon / slanted hexagon</td><td>1728</td><td>72</td><td>72</td><td>0</td></tr>
+<tr><td>triangle / triangle (unmarked)</td><td>1320</td><td>1320</td><td>312</td><td>1008</td></tr></table></div>
+<p><i>Evidence.</i> Exact (<code>ice_place.py</code>, study 2026-12-08-ice-rigidity): for every pair of faces with the same number of
+corners and every matching of their corners (rotations and reversals), the one isometry, proper or improper, carrying the corners of g onto
+those of f is solved in the rational coordinates of the proof of Theorem 1. Reality is decided against the exact keyed cells of all face
+neighbours of A in every arrangement of the layers around A that A's type allows: 1728 true face contacts, each one a real placement. Control:
+without the key, 2256 placements on bond faces are not real (2016 of them tilted). The contacts across triangles are not used below.</p>
+<p class="hook">The key lets one wrong contact through on the bond faces; the triangles beside it rule that contact out.</p>
+<div class="thm"><b>Theorem 7 (rigidity).</b> Let copies of the four keyed cells, mirror copies allowed, tile space face to face (every
+face of every copy is a whole face of another copy, corner for corner), with the key fitting at every contact. Then the tiling is the cell
+tiling of an ice stacking: the atoms of the copies are the atoms of one stacking, each copy is the cell of its atom, of the type given by
+that atom's two letters (its own layer's and that of the next layer on its bonded side), and the cell of every atom is exactly one copy. The same holds for every packing of the keyed cells in which every
+face of every copy is a face of another copy.</div>
+<p class="hook">Fill space face to face with the four keyed cells, keys fitting, and what you have built is ice.</p>
+<p><i>Proof.</i> (1) <i>The eclipsed contacts cannot occur.</i> Let A meet B in one of the 24 eclipsed placements. At each of the three
+edges of A's bare hexagon where A has a triangle, that triangle is a face of another copy C, corner for corner. The triangles are unmarked,
+so C is one of the 48 placements of any of the four cells on it; every one of the 48 overlaps B (Figure 8(b)); and C cannot be B, since two
+convex cells cannot share two faces that meet at an edge. (At the three edges where A has a slanted hexagon, the admitted cells on A's side
+and on B's side each fit alone, but no pair of them fits together, 0 of 36.) Overlap is decided exactly: a rational point strictly inside
+both cells, or a separating plane, each checked in rational arithmetic (<code>ice_close.py</code>; controls: a cell and a small translate of
+it overlap, a cell and a true neighbour do not, and every real horizontal contact passes the same test). (2) <i>The atoms form a
+stacking.</i> By (1) and Proposition 6 every contact across a bond face is real: the neighbour is the keyed cell of the bonded atom in a
+stacking whose layers fixed by A's type agree with those A's own cell encodes; it is untilted and on the same lattice. Every copy has its
+four bond faces covered, so following bond faces from one copy we meet only atoms of one lattice frame. Each puckered bilayer (the upper
+atoms of layer i with the lower atoms of layer i+1) is a connected honeycomb whose atoms are all present, so it is complete and lies over one
+pair of positions; vertical bonds join the bilayers column by column, so each layer lies over one position and consecutive layers differ.
+This is a whole stacking, whose cells already fill space; any further copy would overlap them, so it is the whole tiling (or packing).
+(3) <i>The types are the letters.</i> Keep holds by face shape (a nine-gon only on a nine-gon, a bare horizontal hexagon only on a bare
+horizontal hexagon) and swap by Proposition 4, so by Theorem 4 the types form a word. Each type equals the geometric letters: a copy's
+vertical and sideways neighbours are true cells of an arrangement agreeing with its type, so the layer below (resp. the layer two above)
+lies over the position its type says, along a chain of at most two bonds, as in the proof of #133 Theorem 6 [17]. By Theorem 1 each copy is
+then the cell of its atom. ∎</p>
+<div class="thm"><b>Remark 8 (an edge mark that rejects the eclipsed contacts on its own).</b> Mark the three edges of each bare horizontal hexagon
+that it shares with slanted hexagons (the other three border triangles), and require a marked edge to meet an unmarked one. With this mark
+the key admits no placement on a bond face that is not real, and still admits every real one (Figure 8(c)), so step (1) of the proof is no
+longer needed. A corner mark cannot do this: every corner of the bare hexagon lies on a slanted hexagon, and the cell's three-fold axis and
+vertical mirrors carry each corner to every other. Control: the opposite rule, marked meets marked, keeps the 24 and rejects every real
+contact across a bare hexagon (<code>ice_place.py</code>).</div>
+<figure><img src="figures/figs_v2_rigidity.png" alt=""><figcaption>Figure 8. (a) A real contact of two cc cells across their bare
+horizontal hexagon (A the cell of an upper atom, B below it; faces coloured as in Figure 1). (b) One of the 24 placements the key admits that
+are not real: B turned 60° about the vertical axis, eclipsed. Drawn translucent with the cell C that covers A's triangle at one edge of the
+hexagon in the real contact (grey); C overlaps B (dark: the overlap). Every one of the 48 placements of any of
+the four cells on that triangle overlaps B, exactly. (c) The edge mark of Remark 8, seen from above: each edge of the shared hexagon drawn
+twice, inner stroke A's edge, outer stroke B's, thick where marked. In the real contact every marked edge meets an unmarked one; in the
+eclipsed placement marked meets marked (<code>figs_v2_rigidity.py</code>, exact checks; drawing in floating point).</figcaption></figure>
+<p><b>Machine-checked.</b> The placement counts of Proposition 6 (all placements and those the key admits) and Theorem 7 are proved in Lean 4 with Mathlib (standard axioms only, no <code>sorry</code>) in
+the entry https://github.com/DICTOR-Master/dicto-keyed-stackings-lean (commit LEANCOMMIT, fixed), which proves the same for the close-packed
+cells of #133 (<code>metal_census</code>, <code>metal_contact</code>, <code>metal_tiling_is_stacking</code>). The model: points in the
+coordinates of §1, the real point being (x, √3 y, √(2/3) z), with the exact corners integers in units of 1/24; a motion is x ↦ Lx + T with
+L preserving the metric diag(1, 3, 2/3), that is, any isometry, proper or improper; a keyed cell is the intersection of the bisector
+half-spaces of its faces, each face carrying its corners, its class (nine-gon, bare hexagon, slanted hexagon, triangle) and its corner and
+edge marks. A <i>keyed packing</i>: distinct copies have disjoint interiors; every face of every copy is a face of another copy, corner for
+corner; wherever two faces meet, the key fits. Covering is not assumed, so the theorems hold for packings. The statements:
+<code>ice_census</code> (a motion carries the corners of a face g onto those of a face f exactly when it is one of the listed placements);
+<code>ice_counts_*</code> (the counts for each of the 16 ordered pairs of cells: 3696 placements, 1464 admitted, of which 144 on bond faces);
+<code>ice_contact</code> (in every keyed packing, every face of every copy is covered by an admitted placement);
+<code>ice_tiling_is_stacking</code> (Theorem 7: there are a motion Φ and a stacking a such that every copy is Φ of the cell of an atom of
+a, of the type of the atom's two letters, and the cell of every atom is exactly one copy). The 24 eclipsed placements are refuted by
+witness points: for each, a triangle face of A such that every placement of any cell on it has a rational point strictly inside both the
+placed cell and B, checked by the kernel. Modelling notes: face-to-face is formalised as corner-for-corner coincidence of faces (the
+topological definition and the step from it are not formalised); the cell of an atom in the conclusion is the local cell, the points at
+least as close to the atom as to every atom within squared distance 25/24, and its equality with the full Voronoi cell is the computation
+of Theorem 1, not formalised; the cells and the key are those of the paper's exact computation. The converse, that the cells of every
+stacking form a keyed tiling (Theorem 1 with Proposition 4 and the census), is not formalised.</p>
+
+<h2>8. Scope</h2>
 <p>Only the ideal geometry and the oxygen positions enter, so the cells, the rule and the key hold unchanged for every tetrahedral network
 stacked in cubic and hexagonal layers at the ideal ratio: diamond and lonsdaleite, and the ideal forms of the polytypes of silicon carbide,
 zinc blende and wurtzite, and of hexagonal silicon and germanium. Close-packed metals stack differently (their cells are the rhombic and
@@ -208,20 +297,23 @@ divides into two kinds of DICTO heptahedron instead of eight (the bcc entry of t
 <h2>Contributions</h2>
 <p><b>Contributions.</b> The four exact oxygen cells, proved by exhaustive enumeration, and the volume difference of the mixed pair; the
 identification of the hexagonal-ice cell with DICTO's three-heptahedra solid; the exact flat-sheet/interlocking picture of the layers; the
-keep-and-swap rule; the key on the real corners of the bond hexagons; Theorem 4 machine-checked on the bond graph of every stacking; the heptahedron counts. The
+keep-and-swap rule; the key on the real corners of the bond hexagons; Theorem 4 machine-checked on the bond graph of every stacking; the heptahedron counts;
+the exact census of placements and the rigidity of the keyed cells (Theorem 7), machine-checked from the cells' exact corners; the edge mark of
+Remark 8. The
 questions and directions are DICTO's; the computations and proofs were done with Claude (Anthropic).</p>
 <p><b>Credited.</b> The h/c stacking notation (Jagodzinski [1]) and the numerical symbols (Zhdanov, Ramsdell [2]); the triakis truncated
 tetrahedron as the diamond cell (classical); the second-neighbour shells of ice Ic and Ih, cuboctahedron and anticuboctahedron, which differ
 by a 120° turn (as described by Martelli et al. [8]); reading local stacking from Voronoi cells (VoroTop, Lazar [9], for metals); Goldberg's
 class 7-XVI [6]; the regular heptahedron of Conway and Torquato [7]; the topological and geometrical characterisation of sites in
-silicon carbide polytypes, the same h/c stackings (O'Keeffe [14]); coordination sequences of crystal nets [14, 15].</p>
+silicon carbide polytypes, the same h/c stackings (O'Keeffe [14]); coordination sequences of crystal nets [14, 15]. From DICTO's #133 [17]:
+the census of placements followed by a local argument, and the form of its rigidity proof.</p>
 <p><b>Sources checked for the cells.</b> arXiv 1204.6555 (its lonsdaleite example is a hexagonal prism of an auxiliary lattice, not the atom
 cell); Hinuma and Katsura, STAM Methods 2 (2022) (Delaunay angle statistics); AFLOW prototype A_hP4_194_f; the stacking-disordered-ice
 literature (a PCCP 2015 review; [3, 4]); [8, 9]. Not consulted: Blatov, Voronoi–Dirichlet polyhedra in crystal chemistry (Crystallography
 Reviews, 2004), seen as a catalogue entry only. The hexagonal-ice cell is probably known in crystal chemistry, but we found no source stating
 its form. For the two mixed cells and the exchange of √2/384 between them we found no description.</p>
-<p><b>Open.</b> The rigidity question of §5; a manufacturable, volume-neutral key; the same construction for the ices with other networks;
-the full proof in Lean including the geometry.</p>
+<p><b>Open.</b> Finite clusters (Theorem 7 needs every face of every copy covered); a manufacturable, volume-neutral key; the same
+construction for the ices with other networks; the converse of Theorem 7 in Lean (that the cells of every stacking form a keyed tiling).</p>
 
 <h2>References</h2>
 <p class="refs">[1] H. Jagodzinski, Eindimensionale Fehlordnung in Kristallen und ihr Einfluss auf die Röntgeninterferenzen, Acta Crystallographica 2 (1949) 201–207.<br>
@@ -239,5 +331,7 @@ the full proof in Lean including the geometry.</p>
 [13] DICTO, The DICTO OG Family on Every Stacking, Paper #40, 2026, DICTO DOI: 10.5281/zenodo.23490114.<br>
 [14] M. O'Keeffe, Topological and geometrical characterization of sites in silicon carbide polytypes, Chemistry of Materials 3 (1991) 332–335.<br>
 [15] M. O'Keeffe, M. A. Peskov, S. J. Ramsden, O. M. Yaghi, The Reticular Chemistry Structure Resource (RCSR) database of, and symbols for,
-crystal nets, Accounts of Chemical Research 41 (2008) 1782–1789.</p>
+crystal nets, Accounts of Chemical Research 41 (2008) 1782–1789.<br>
+[16] DICTO, DICTO Heptahedra in Every Lattice Cell, Paper #130, 2026, DICTO DOI: 10.5281/zenodo.24962887.<br>
+[17] DICTO, A Key for the Close-Packed Stackings, Paper #133, 2026, DICTO DOI: 10.5281/zenodo.24973586.</p>
 </body></html>
