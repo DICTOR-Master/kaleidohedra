@@ -14,7 +14,12 @@ export function polyShapeEdges(id) {
   return s.edges.map(([a, b]) => [s.vertices[a], s.vertices[b]]);
 }
 // The Reuleaux Platonic Solids (DICTO 2026-10-21, #45) by the names Kaleidohedra's Reuleaux world gives them, and the DICTO
-// Heptahedra (DICTO 2026-11-30, #126) with their solids' names, in the chosen language.
+// Heptahedra (DICTO 2026-11-30, #126) with their solids' names, and the Penta-die heptahedra (study, DICTO 2026-12-05), in the
+// chosen language.
 export const polyShapeName = (id, L = getSettings().language) => (polytope4D(id) ? polytopeTitle(polytope4D(id))
   : getAnySpec(id)?.reuleaux ? t(`rl.name.${getAnySpec(id).reuleaux.key}`, L)
-  : getAnySpec(id)?.hepta ? t(`hepta.name.${getAnySpec(id).hepta.key}`, L) : getAnySpec(id)?.name ?? id);
+  : getAnySpec(id)?.hepta ? t(`hepta.name.${getAnySpec(id).hepta.key}`, L)
+  : getAnySpec(id)?.pentaHepta ? t(`pentaHepta.name.${getAnySpec(id).pentaHepta.key}`, L)
+  : getAnySpec(id)?.archHepta ? t(`archHepta.name.${getAnySpec(id).archHepta.key}`, L)
+  : getAnySpec(id)?.catHepta ? t(`catHepta.name.${getAnySpec(id).catHepta.key}`, L)
+  : getAnySpec(id)?.fullHepta ? t(`fullHepta.name.${getAnySpec(id).fullHepta.cage}.${getAnySpec(id).fullHepta.key}`, L) : getAnySpec(id)?.name ?? id);

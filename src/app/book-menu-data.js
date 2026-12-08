@@ -61,6 +61,10 @@ export const TOOLS_SHELF = [
     { label: 'wiz.books.hsC80r', href: '/hollow-straw/?d=nioku209-c80' },
     { label: 'wiz.books.hsC140', href: '/hollow-straw/?d=c140-kuomu906' },
     { label: 'wiz.books.hsC140r', href: '/hollow-straw/?d=kuomu906-c140' },
+    // DICTO 6 Dec 2026 ("why isn't Goldberg and Penta-die part of Scutoid-Frusta bridge"; "hollow straws are good"): the Penta-die <-> GP(2,1) (C140)
+    // shown as the Hollow-straw pairs, both directions (the slider world stays in the studies)
+    { label: 'wiz.books.hsPentaGp', href: '/hollow-straw/?d=pentadie-gp21' },
+    { label: 'wiz.books.hsPentaGpR', href: '/hollow-straw/?d=gp21-pentadie' },
   ] },
   { id: 'amber', href: '/amber/', label: 'wiz.books.amber', sub: 'wiz.books.amberSub', glyph: '⬢', thumb: 'amber' },
   { id: 'aequi', href: '/aequi/', label: 'wiz.books.aequi', sub: 'wiz.books.aequiSub', glyph: '⚀', thumb: 'aequi' },

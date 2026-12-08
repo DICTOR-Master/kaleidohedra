@@ -247,9 +247,9 @@ function panel() {
   $('panel').innerHTML =
     '<h2>' + NM.title + '</h2><p class="sub" id="stat"></p>' +
     (PAIR ? '<p>DICTO\'s Hollow-straw: both ends are fixed, ' + NM.inner + ' in its own shape inside and ' + NM.outer + ' outside. Every face of ' + NM.inner + ' moves and turns into its partner face of ' + NM.outer + ', all at once. At every moment the moving faces enclose one solid, and each solid lies inside the next, so the straws, the regions the faces sweep, fill the space between them without overlapping.</p>' +
-      '<p>On the way, neighbouring faces change partners ' + D.nswaps + ' times: four faces meet at a point and two of them stop touching while the other two start. These are the swaps; they make the straws Scutoid-Frusta.</p>' +
-      '<table class="kinds">' + leg + '</table><p class="note">Colours: each face and straw in the colour of the Aequus face it belongs to (the Aequi page\'s colours).</p>' +
-      '<p class="note">' + D.exact + ' The picture shows ' + D.frames.length + ' of the intermediate solids; the straws are drawn from them.</p>'
+      '<p>' + (D.swapNote || ('On the way, neighbouring faces change partners ' + D.nswaps + ' times: four faces meet at a point and two of them stop touching while the other two start. These are the swaps; they make the straws Scutoid-Frusta.')) + '</p>' +   // swapNote, colourNote, credit: a pair's own wording (Penta-die <-> GP(2,1), swaps at an end)
+      '<table class="kinds">' + leg + '</table><p class="note">' + (D.colourNote || 'Colours: each face and straw in the colour of the Aequus face it belongs to (the Aequi page\'s colours).') + '</p>' +
+      '<p class="note">' + D.exact + ' The picture shows ' + D.frames.length + ' of the intermediate solids; the straws are drawn from them.</p>' + (D.credit ? '<p class="note">' + D.credit + '</p>' : '')
     :     '<p>DICTO\'s Hollow-straw: both ends are fixed, the fullerene C116 in its own shape inside and the Aequus Minana #377 outside. ' +
     'Every face of C116 moves and turns into its partner face of the Aequus, all at once. At every moment the moving faces enclose one solid, and each solid lies inside the next, so the straws, the regions the faces sweep, fill the space between C116 and the Aequus without overlapping.</p>' +
     '<p>On the way, neighbouring faces change partners 18 times: four faces meet at a point and two of them stop touching while the other two start. These are the 18 swaps; they make the straws Scutoid-Frusta.</p>' +
@@ -261,7 +261,8 @@ function panel() {
 function relabel() {   // the buttons and slider name the pair's own solids
   document.querySelector('[data-mode="straws"]').textContent = 'The straws';
   $('ghostBtn').textContent = NM.inner + ' inside'; $('coreBtn').textContent = NM.inner + ' core';
-  document.querySelector('label[for="lam"]').textContent = NM.inner;
+  var ends = document.querySelectorAll('label[for="lam"]'); ends[0].textContent = NM.inner; ends[1].textContent = NM.outer;   // the outer end is not always a die (reverse pairs, GP(2,1))
+  $('dieBtn').textContent = NM.outer + ' outline';
   $('lam').setAttribute('aria-label', 'How far the change has gone, from ' + NM.inner + ' to ' + NM.outer);
   document.title = NM.title + ' · Hollow-straw · Kaleidohedra';
 }

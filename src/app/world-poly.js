@@ -8,6 +8,9 @@
 import * as THREE from 'three';
 import { POLYHEDRA, isFaceEligibleForAttach, HEXA_PARTS, DODECA13_PARTS, KITS13 as KITS13_BASE } from '../krp-core/src/polyhedra/index.js';
 import { HEPTA_KITS } from './hepta-moves.js';
+import { PENTA_DIE_KITS } from './penta-die-kits.js';
+import { ARCH_TI_KITS } from './archimedean-kits.js';
+import { CAT_PH_KITS } from './catalan-kits.js';
 import { isHeptaBuild, heptaRuleSlots, heptaNextSkinPiece, heptaSkinPieceAt, heptaSkin, orderedKitSlot } from './hepta-rules.js';
 import { facesCongruent } from '../krp-core/src/polyhedra/core.js';
 import { faceAttachOptions } from '../krp-core/src/assembly/faceAttach.js';
@@ -36,6 +39,51 @@ import { migrateLegacyAssembly, ASSEMBLY_STORAGE_KEY } from '../krp-core/src/ass
 import { solidsOverlap, placedSolid, insideSolid } from '../krp-core/src/assembly/overlap.js';
 import { hintSlots, hasHints as buildHasHints } from '../krp-core/src/assembly/hints.js';
 import { bestFits } from '../krp-core/src/assembly/bestFits.js';
+import { pentaDieMarksAlign, PENTA_DIE_PIECE_KEYS } from '../krp-core/src/polyhedra/penta-die-contacts.js';
+import { pentaHeptaId } from '../krp-core/src/polyhedra/penta-die-hepta.js';
+const PENTA_DIE_PIECE_IDS = PENTA_DIE_PIECE_KEYS.map(pentaHeptaId);
+const isPentaDieBuild = (nodes) => nodes.length > 0 && nodes.every((n) => PENTA_DIE_PIECE_IDS.includes(n.shape));
+// Archimedean heptahedra (DICTO 2026-12-06): the truncated icosahedron's pieces, with true-contact colours and marks as the Penta-die's.
+import { tiMarksAlign } from '../krp-core/src/polyhedra/archimedean-contacts.js';
+import { ARCH_HEPTA_PIECE_KEYS, archHeptaId } from '../krp-core/src/polyhedra/archimedean-hepta.js';
+const ARCH_TI_PIECE_IDS = ARCH_HEPTA_PIECE_KEYS.map(archHeptaId);
+const isArchTiBuild = (nodes) => nodes.length > 0 && nodes.every((n) => ARCH_TI_PIECE_IDS.includes(n.shape));
+// Catalan heptahedra (DICTO 2026-12-06): the pentagonal hexecontahedron's pieces, with true-contact colours and marks as the Penta-die's.
+import { phMarksAlign } from '../krp-core/src/polyhedra/catalan-contacts.js';
+import { CAT_HEPTA_PIECE_KEYS, catHeptaId } from '../krp-core/src/polyhedra/catalan-hepta.js';
+const CAT_PH_PIECE_IDS = CAT_HEPTA_PIECE_KEYS.map(catHeptaId);
+const isCatPhBuild = (nodes) => nodes.length > 0 && nodes.every((n) => CAT_PH_PIECE_IDS.includes(n.shape));
+// Fullerene heptahedra (DICTO 2026-12-06): each cage's pieces, with true-contact colours and marks as the Penta-die's.
+import { cageMarksAlign } from '../krp-core/src/polyhedra/fullerene-contacts.js';
+import { FULLERENE_CAGES, FULLERENE_CAGE_KEYS, fullHeptaId } from '../krp-core/src/polyhedra/fullerene-hepta.js';
+import { FULL_HEPTA_KITS, FULL_HEPTA_KIT_GROUPS } from './fullerene-kits.js';
+const cagePieceIds = (cage) => FULLERENE_CAGES[cage].pieceKeys.map((k) => fullHeptaId(cage, k));
+// the cage whose pieces make up the whole build (or none)
+const fullCageOf = (nodes) => (nodes.length ? FULLERENE_CAGE_KEYS.find((c) => nodes.every((n) => cagePieceIds(c).includes(n.shape))) : undefined);
+// a placement of `sb` on face fa of `sa` is a true contact (same colour, marks lined up), for each family's pieces
+// the hexagon to hexagon flip is a true contact too (DICTO 2026-12-06: the true flip first, the turned look-alike dropped)
+import { isHexFlip } from '../krp-core/src/polyhedra/hepta-flip-contact.js';
+// Verified placements (DICTO 2026-12-06): in these families Best fits and face attach offer only placements from the verified build (body,
+// flips, shell 1), as relative poses between neighbouring pieces of the family's programmed builds (krp-core truePlacements.js).
+import { verifiedPoseTable, isVerifiedPlacement } from '../krp-core/src/assembly/truePlacements.js';
+const VERIFIED_GROUPS = ['pentaDie', 'archTI', 'catPH', ...FULL_HEPTA_KIT_GROUPS];
+const verifiedTables = new Map();
+const verifiedTableOf = (shape) => {
+  if (!verifiedTables.size) for (const g of VERIFIED_GROUPS) {
+    const seen = new Set(), entries = [];
+    for (const k of Object.values(KITS13)) if (k.group === g) for (const e of k.entries) { const key = `${e.shape}|${e.position.join(',')}|${e.quaternion.join(',')}`; if (!seen.has(key)) { seen.add(key); entries.push(e); } }
+    const table = { entries, poses: null };
+    for (const e of entries) verifiedTables.set(e.shape, table);
+  }
+  const tb = verifiedTables.get(shape);
+  if (tb && !tb.poses) tb.poses = verifiedPoseTable(tb.entries, POLYHEDRA);
+  return tb?.poses ?? null;
+};
+const isVerified = (sa, pa, qa, sb, pb, qb) => { const tb = verifiedTableOf(sa); return !!tb && isVerifiedPlacement(tb, sa, pa, qa, sb, pb, qb); };
+const trueContact = (sa, pa, qa, fa, sb, pb, qb) => isHexFlip(sa, pa, qa, fa, sb, pb, qb) || (sa.fullHepta ? cageMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.catHepta ? phMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.archHepta ? tiMarksAlign(sa, pa, qa, fa, sb, pb, qb) : pentaDieMarksAlign(sa, pa, qa, fa, sb, pb, qb));
+const hasTrueContacts = (s) => !!(s?.pentaHepta?.contact || s?.archHepta?.contact || s?.catHepta?.contact || s?.fullHepta?.contact);
+// the hint naming what the colours and marks mean, per family
+const contactHint = (s) => (s?.fullHepta ? `fullHepta.hint.${s.fullHepta.cage}` : s?.catHepta ? 'catHepta.hint' : s?.archHepta ? 'archHepta.hint' : 'pentaHepta.hint');
 import { kitSlots, kitFrame, kitIcosahedron, goldenRectangles } from '../krp-core/src/assembly/kitHints.js';
 import { t } from './i18n.js';
 import { polyShapeName } from './poly-shapes.js';
@@ -51,7 +99,8 @@ import { GCUT_SOLIDS, GCUT_IDS, GCUT_STOPS, X_MIN as GCUT_X_MIN, X_MAX as GCUT_X
 export { polyShapeEdges, polyShapeName } from './poly-shapes.js';
 
 // The 13s kits and, for the DICTO Heptahedra (DICTO 2026-12-02), the exact build recipes as kits taken one step at a time.
-const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS };
+const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS, ...PENTA_DIE_KITS, ...ARCH_TI_KITS, ...CAT_PH_KITS, ...FULL_HEPTA_KITS }; // + the Fullerene heptahedra's (2026-12-06); + the Penta-die's (DICTO 2026-12-05), the truncated icosahedron's and the pentagonal hexecontahedron's (2026-12-06) programmed builds
+const kitLabel = (k, L) => (k.labelKey ? t(k.labelKey, L) : k.label);
 const STORAGE_KEY = storageKey('poly-world');
 const EDGE_COLOR = 0x0b1220;
 const DEFAULT_SHAPE = 'DODECAHEDRON';
@@ -204,6 +253,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     for (let i = 0; i < P.count; i++) { v.fromBufferAttribute(P, i).applyMatrix4(M); w.fromBufferAttribute(N, i).applyMatrix3(R).normalize(); fn(v, w, g.userData.faceIds[i], i); }
     return g;
   }
+  const MARK = new THREE.Color(0x15151a); // the edge marks' colour
   function meshOf(list, material, colour, edgeColor, record) {
     const pos = [], col = [], nrm = [], edge = [];
     const c = new THREE.Color(), e1 = new THREE.Vector3(), e2 = new THREE.Vector3();
@@ -227,6 +277,17 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
           e1.subVectors(P[f[i]], P[f[0]]); e2.subVectors(P[f[i + 1]], P[f[0]]); e1.cross(e2).normalize();
           for (const k of [f[0], f[i], f[i + 1]]) { pos.push(P[k].x, P[k].y, P[k].z); col.push(c.r, c.g, c.b); nrm.push(e1.x, e1.y, e1.z); }
           record?.push({ node: n, face: fi });
+        }
+        // Edge marks (Penta-die heptahedra, DICTO 2026-12-05): a dark strip along the face's marked edge, just above the face; a true
+        // contact is where two faces of one colour meet with their marks on the same edge. Taps on it go to its face.
+        const mk = s.faceMarks?.[fi];
+        if (mk) {
+          const c = f.reduce((a, k) => a.add(P[k]), new THREE.Vector3()).divideScalar(f.length);
+          e1.subVectors(P[f[1]], P[f[0]]); e2.subVectors(P[f[2]], P[f[0]]); e1.cross(e2).normalize();
+          const lift = e1.clone().multiplyScalar(0.004), [A, B] = mk.map((k) => P[k].clone().add(lift));
+          const A2 = A.clone().lerp(c.clone().add(lift), 0.16), B2 = B.clone().lerp(c.clone().add(lift), 0.16);
+          for (const q of [A, B, B2, A, B2, A2]) { pos.push(q.x, q.y, q.z); col.push(MARK.r, MARK.g, MARK.b); nrm.push(e1.x, e1.y, e1.z); }
+          record?.push({ node: n, face: fi }, { node: n, face: fi });
         }
       });
       for (const [a, b] of s.edges) edge.push(P[a].x, P[a].y, P[a].z, P[b].x, P[b].y, P[b].z);
@@ -404,6 +465,10 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   const skinProgress = (sk) => (sk.choose ? t('poly.hepta.choose', lang()) : t('poly.hepta.progress', lang(), { name: skinName(sk.d, sk.kind), k: sk.built, total: sk.total }));
   const BEST_COLOURS = [0xffc857, 0x4dd0e1, 0xc792ea, 0xf08fc0, 0x9fb4c8, 0xffa07a, 0xe8e8e8]; // DICTO Heptahedra: six rule moves + the mirror (light grey)
   let bestState = { key: '', slots: [], glow: new Map(), busy: false };
+  // Penta-die heptahedra (DICTO 2026-12-05): a placement of `shape` on face fi of node n is a true die contact (same colour, marks lined up)
+  // rank 0: a true contact (colours and marks, or the flip); rank 1: another placement of the verified build (a shell copy); else not offered
+  const pentaDieTrueFit = (n, fi, shape, position, quaternion) => (trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, POLYHEDRA[shape], position, quaternion) ? 0
+    : isVerified(n.shape, n.transform.position, n.transform.quaternion, shape, position, quaternion) ? 1 : false);
   function bestHints() {
     const key = JSON.stringify([chosen, nodes.map((n) => [n.shape, n.transform])]);
     if (bestState.key !== key && !bestState.busy) {
@@ -411,7 +476,10 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       setTimeout(() => {
         const last = nodes.at(-1);
         let slots = [];
-        try { slots = isHeptaBuild(nodes) ? heptaRuleSlots(nodes, POLYHEDRA, { count: 6 }) : bestFits(nodes, POLYHEDRA, { near: last?.transform.position, chosen, preferred: queue(), count: 3, maxFaces: 8 }); } catch (err) { console.warn('best fits', err); }
+        // a build of Penta-die pieces only: only those pieces, the true die contacts first (DICTO 2026-12-05)
+        // (and so for the truncated icosahedron's pieces and the pentagonal hexecontahedron's, DICTO 2026-12-06)
+        const pd = isPentaDieBuild(nodes) ? { shapes: PENTA_DIE_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isArchTiBuild(nodes) ? { shapes: ARCH_TI_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isCatPhBuild(nodes) ? { shapes: CAT_PH_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : fullCageOf(nodes) ? { shapes: cagePieceIds(fullCageOf(nodes)), prefer: pentaDieTrueFit, only: true } : {};
+        try { slots = isHeptaBuild(nodes) ? heptaRuleSlots(nodes, POLYHEDRA, { count: 6 }) : bestFits(nodes, POLYHEDRA, { near: last?.transform.position, chosen, preferred: queue(), count: 3, maxFaces: 8, ...pd }); } catch (err) { console.warn('best fits', err); }
         bestState = { key, slots: slots.map((sl, i) => ({ ...sl, colour: BEST_COLOURS[i] })), glow: glowFor(slots), busy: false };
         if (active && view.bestFits) { rebuild(); renderPanel(); }
       }, 30);
@@ -915,6 +983,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     hexFace: (nodeIndex) => { const n = nodes[nodeIndex]; return POLYHEDRA[n.shape].faces.findIndex((f) => (f.vertices ?? f).length === 6); },
     points: () => nodes.map((n) => worldPoints(n).map((v) => [v.x, v.y, v.z])),
     count: () => nodes.length,
+    next: () => !!placeSlot(0), // a recipe's next step (browser checks of the programmed builds)
   });
   function attach(id, n, fi) {
     const spec = POLYHEDRA[id];
@@ -929,6 +998,13 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       const c = f.reduce((a, k) => a.add(mine[k].clone()), new THREE.Vector3()).divideScalar(f.length);
       const rd = (o) => { const all = [...mine, ...pts(o)]; return all.every((p) => all.some((q) => q.clone().add(p).sub(c).sub(c).length() < 1e-6)); };
       ranked = [...ranked.filter((r) => rd(r.option)), ...ranked.filter((r) => !rd(r.option))];
+    }
+    // Penta-die pieces: the true die contact (same colour, marks lined up) first, then the rest (DICTO 2026-12-05)
+    if ((POLYHEDRA[n.shape].pentaHepta?.contact && spec.pentaHepta?.contact) || (POLYHEDRA[n.shape].archHepta?.contact && spec.archHepta?.contact) || (POLYHEDRA[n.shape].catHepta?.contact && spec.catHepta?.contact) || (POLYHEDRA[n.shape].fullHepta?.contact && spec.fullHepta?.contact)) {
+      const tf = (r) => trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, spec, r.option.position.toArray(), r.option.quaternion.toArray())
+        || isVerified(n.shape, n.transform.position, n.transform.quaternion, spec.id, r.option.position.toArray(), r.option.quaternion.toArray());
+      // on a face with a true contact, only the true contacts (the look-alikes dropped; DICTO 2026-12-06)
+      ranked = ranked.some(tf) ? ranked.filter(tf) : ranked;
     }
     const best = ranked[0].option;
     remember(id);
@@ -1219,7 +1295,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       ${selection && selection.face != null && FOURD.has(selection.node.shape) ? `<button type="button" class="poly-more" data-duoprism>${t('poly.duoprism', L)}</button>` : ''}
       ${lastTurns && nodes.some((x) => x.id === lastTurns.node) ? `<button type="button" class="poly-more" data-turn>${t('poly.turn', L)}</button>` : ''}
       ${selection && REWRITE_TARGET[selection.node.shape] ? `<button type="button" class="poly-more" data-transform>${t('poly.transform', L, { name: polyShapeName(REWRITE_TARGET[selection.node.shape]).replaceAll('_', ' ') })}</button>` : ''}
-      ${chosen ? `<button type="button" class="poly-clear" data-clear title="${t('poly.clear', L, { name: polyShapeName(chosen).replaceAll('_', ' ') })}">✕</button>` : ''}</div>${isGolden ? goldenRow(L) : ''}${hasRcp ? rcpRow(L) : ''}${kitOn() ? `<div class="poly-golden poly-kit-row"><span>${t(kitDone() ? 'poly.kit.done' : 'poly.kit', L, { name: KITS13[view.kit].label })}</span>${kitCells() ? `<button type="button" data-cells aria-pressed="${!!view.cells}" title="${t('poly.cells.title', L)}">${t('poly.cells', L)}</button>` : ''}${kitIco() ? `<button type="button" data-pacioli aria-pressed="${!!view.pacioli}" title="${t('poly.pacioli.title', L)}">${t('poly.pacioli', L)}</button>` : ''}<button type="button" data-kit-off title="${t('poly.kit.off', L)}">✕</button></div>` : ''}${hasHintRow || hasBestRow || hasCopy ? `<div class="poly-golden">${hasHintRow ? `<button type="button" data-hints aria-pressed="${view.hints && !view.bestFits}" title="${t('poly.hints.title', L)}">${t('poly.hints', L)}</button>` : ''}${hasBestRow ? `<button type="button" data-best aria-pressed="${view.bestFits}" title="${t('poly.best.title', L)}">${t('poly.best', L)}</button>` : ''}${hasCopy ? `<button type="button" class="poly-copy-build" data-copy-build title="${t('poly.copyBuild.title', L)}">${t('poly.copyBuild', L)}</button>` : ''}</div>${hasBestRow && view.bestFits ? bestRow(L) : ''}` : ''}${hasParts ? `<label class="poly-golden">${t('poly.parts', L)} <select data-parts>${PART_VIEWS.filter((v) => v === 'solid' || nodes.some((n) => PART_PICK[n.shape]?.[v])).map((v) => `<option value="${v}"${v === view.parts ? ' selected' : ''}>${t(`poly.parts.${v}`, L)}</option>`).join('')}</select></label>` : ''}${hasStar ? starRow(L) : ''}${hasVac ? vacEntry(L) : ''}${hasGcut ? gcutEntry(L) : ''}`;
+      ${chosen ? `<button type="button" class="poly-clear" data-clear title="${t('poly.clear', L, { name: polyShapeName(chosen).replaceAll('_', ' ') })}">✕</button>` : ''}</div>${isGolden ? goldenRow(L) : ''}${hasRcp ? rcpRow(L) : ''}${kitOn() ? `<div class="poly-golden poly-kit-row"><span>${t(kitDone() ? 'poly.kit.done' : 'poly.kit', L, { name: kitLabel(KITS13[view.kit], L) })}</span>${kitCells() ? `<button type="button" data-cells aria-pressed="${!!view.cells}" title="${t('poly.cells.title', L)}">${t('poly.cells', L)}</button>` : ''}${kitIco() ? `<button type="button" data-pacioli aria-pressed="${!!view.pacioli}" title="${t('poly.pacioli.title', L)}">${t('poly.pacioli', L)}</button>` : ''}<button type="button" data-kit-off title="${t('poly.kit.off', L)}">✕</button></div>` : ''}${hasHintRow || hasBestRow || hasCopy ? `<div class="poly-golden">${hasHintRow ? `<button type="button" data-hints aria-pressed="${view.hints && !view.bestFits}" title="${t('poly.hints.title', L)}">${t('poly.hints', L)}</button>` : ''}${hasBestRow ? `<button type="button" data-best aria-pressed="${view.bestFits}" title="${t('poly.best.title', L)}">${t('poly.best', L)}</button>` : ''}${hasCopy ? `<button type="button" class="poly-copy-build" data-copy-build title="${t('poly.copyBuild.title', L)}">${t('poly.copyBuild', L)}</button>` : ''}</div>${hasBestRow && view.bestFits ? bestRow(L) : ''}` : ''}${hasParts ? `<label class="poly-golden">${t('poly.parts', L)} <select data-parts>${PART_VIEWS.filter((v) => v === 'solid' || nodes.some((n) => PART_PICK[n.shape]?.[v])).map((v) => `<option value="${v}"${v === view.parts ? ' selected' : ''}>${t(`poly.parts.${v}`, L)}</option>`).join('')}</select></label>` : ''}${hasStar ? starRow(L) : ''}${hasVac ? vacEntry(L) : ''}${hasGcut ? gcutEntry(L) : ''}`;
     stripBody.querySelectorAll('.poly-shape canvas').forEach((cv) => disposers.push(mountWireframePreview(cv, polyShapeEdges(cv.parentElement.dataset.shape), 34)));
   }
   panel.addEventListener('change', (e) => {
@@ -1333,7 +1409,13 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   nameEl.id = 'poly-build-name';
   nameEl.hidden = true;
   document.body.appendChild(nameEl);
-  nameEl.addEventListener('click', () => nameEl.classList.toggle('open'));
+  // DICTO 2026-12-06 ("the description is blocking piece placement and view, so needs to be able to hide too"): a tap cycles
+  // short -> open (full text) -> hidden to a small dot -> short; the hidden state stays while the build grows.
+  nameEl.addEventListener('click', () => {
+    if (nameEl.classList.contains('mini')) nameEl.classList.remove('mini');
+    else if (nameEl.classList.contains('open')) { nameEl.classList.remove('open'); nameEl.classList.add('mini'); }
+    else nameEl.classList.add('open');
+  });
   function renderName() {
     const name = active && nodes.length > 1 ? describeAssembly(nodes, connections) : '';
     nameEl.hidden = !name;
@@ -1373,7 +1455,8 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       commit();
       fittedRadius = Math.max(...POLYHEDRA[id].vertices.map((v) => Math.hypot(...v)));
       fitView?.(fittedRadius);
-      showHudPrompt(polyShapeName(id), 2500);
+      if (hasTrueContacts(POLYHEDRA[id])) showHudPrompt(`${polyShapeName(id)} · ${t(contactHint(POLYHEDRA[id]), lang())}`, 5000); // what the colours and marks mean
+      else showHudPrompt(polyShapeName(id), 2500);
     },
     // A 13 kit (DICTO 2026-10-13): its centre piece alone, and the kit's outlines showing where the next pieces go. Over an
     // existing build it asks first; Cancel keeps the build and lines the kit up with whatever of it is already there.
@@ -1392,7 +1475,9 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       const reach = (sh, pos) => Math.hypot(...pos) + Math.max(...POLYHEDRA[sh].vertices.map((v) => Math.hypot(...v)));
       fittedRadius = Math.max(...nodes.map((n) => reach(n.shape, n.transform.position)), ...hints().slots.map((sl) => reach(sl.shape, sl.position)));
       fitView?.(fittedRadius);
-      showHudPrompt(kit.label, 2500);
+      if (FULL_HEPTA_KIT_GROUPS.includes(kit.group)) showHudPrompt(`${kitLabel(kit, lang())} · ${t(`fullHepta.hint.${kit.group.slice(4)}`, lang())}`, 5000);
+      else if (kit.group === 'pentaDie' || kit.group === 'archTI' || kit.group === 'catPH') showHudPrompt(`${kitLabel(kit, lang())} · ${t(kit.group === 'catPH' ? 'catHepta.hint' : kit.group === 'archTI' ? 'archHepta.hint' : 'pentaHepta.hint', lang())}`, 5000);
+      else showHudPrompt(kitLabel(kit, lang()), 2500);
     },
     // A 4D polytope's Build (D5): its seed alone, growing into the polytope (RCP-C2B), shell 1 open.
     startPolytope(seed, target) {
