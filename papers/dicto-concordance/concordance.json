@@ -1288,7 +1288,7 @@
    "version": 1,
    "doi_v1": "24962889",
    "palomar": {
-    "status": "submitted by DICTO 8 Dec 2026 (d83aeb7, short note); awaiting review",
+    "status": "submitted 8 Dec; automated review 8 Dec: NOT OFFERED (not of research interest: label propagation on a prescribed graph; asks for a result connecting contact rules to which assemblies occur). Repo stays the paper companion. Next: combined entry \"keyed cells force the stackings\" (ice + metal placement censuses checked in Lean + rigidity argument), new submission after gates and an interest check.",
     "repository": "https://github.com/DICTOR-Master/dicto-ice-stacking-lean",
     "repository_commit": "d83aeb7"
    },
@@ -1315,7 +1315,7 @@
    "version": 1,
    "doi_v1": "24973586",
    "palomar": {
-    "status": "entry ready (public, cf5b069; gate A on aa0c078, Lean files unchanged); DICTO to post the note",
+    "status": "NOT submitted (DICTO 9 Dec: hold; same objection expected). Repo = paper companion; folds into the combined entry.",
     "repository": "https://github.com/DICTOR-Master/dicto-metal-stacking-lean",
     "repository_commit": "cf5b069"
    },
