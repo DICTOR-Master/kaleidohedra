@@ -1295,6 +1295,17 @@
    "notes": [
     "Theorem 1 four cells (exact enumeration); hh cell = three-heptahedra solid (2/3); Theorem 4 keep/swap on the bond graph of every stacking, machine-checked (12 theorems, propext/standard); key on real corners; 8 shapes / 16 keyed kinds; rigidity open; seven figures."
    ]
+  },
+  "132": {
+   "title": "Frustruus",
+   "doi": "24972604",
+   "date": "2026-12-08",
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "24972605",
+   "notes": [
+    "Thm 1 Frustruus (D0, Sunstar) 314/3 - 2 sqrt5; Thm 2 parts law (contact directions separate the sphere; Euler); golden + stellation cycle tables (120 rooms/pair, sum (phi^9-1) vol I); Thm 4 twisted graphene room kinds (N+8)/6, (N+8)/12 when 3|r; NW/KS approximant counts; Thm 5 nonzero Dehn invariant: no room is a union of DICTO heptahedra or self-tiling polyhedra; Thm 6 eight golden pairs: no 31-plane mixtures. Open: mixtures for the other pairs."
+   ]
   }
  },
  "strands": [
@@ -2154,7 +2165,8 @@
     {
      "n": "42",
      "adds": "the Sunstar, whose hull is the outer wall of the first Cellular-Frustruus, Frustruus (D0, Sunstar)."
-    }
+    },
+    "132"
    ],
    "links": [
     "Draft (8 Dec 2026, not released): Frustruus — Theorem 1, Frustruus (D0, Sunstar) has volume 314/3 − 2√5; room counts at the approximants of meteorite iron (fcc|bcc) and twisted graphene (Theorem 4: (N + 8)/6 room kinds when 3 ∤ r, family D3; (N + 8)/12 when 3 | r, family D6; corrected 8 Dec after review); DICTO heptahedra cannot fill the rooms (Theorems 5, 6 of the draft)."
@@ -13831,6 +13843,14 @@
    "doi": "10.5281/zenodo.24962889",
    "concept": "10.5281/zenodo.24962888",
    "adds": "new paper: four ice cells, keep-and-swap rule machine-checked on every stacking, key"
+  },
+  {
+   "date": "2026-12-08",
+   "paper": "#132 Frustruus",
+   "version": 1,
+   "doi": "10.5281/zenodo.24972605",
+   "concept": "10.5281/zenodo.24972604",
+   "adds": "new paper: Cellular- and Network-Frustruus, parts law, twisted-graphene room kinds, Dehn obstructions"
   }
  ],
  "status_box": [

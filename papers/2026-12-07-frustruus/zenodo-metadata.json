@@ -1,0 +1,64 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "version": "1",
+ "publication_date": "2026-12-08",
+ "title": "Frustruus: The Space Where Two Orders Meet. Cellular Cases across Two Cycles, Network Cases in Meteorite Iron and Twisted Graphene, and Why Heptahedra Cannot Fill Them",
+ "description": "<p>DICTO names the space between two incompatible orders the Frustruus: cellular between nested solids, network at crystal interfaces. We compute it exactly (in Q(sqrt5)) for every neighbouring pair of the golden cycle of #35 and the stellation cycle, and prove what decides its form: it falls into separate parts exactly when the contact directions of the two boundaries separate the sphere, the parts counted by Euler's formula (Theorem 2). For crystal interfaces we count its rooms (symmetry-distinct atoms) exactly: for twisted bilayer graphene the number of room kinds is (N + 8)/6, or (N + 8)/12 when the two layers share a hexagon centre (Theorem 4; N, the atoms per moire cell, is classical); for meteorite iron at the Nishiyama-Wassermann and Kurdjumov-Sachs orientations, per approximant. Every Frustruus and every room has nonzero Dehn invariant, so none is a union of DICTO heptahedra or of any polyhedra that tile space alone (Theorem 5); for eight of the eleven golden pairs not even mixtures of solids with faces in the 31 icosahedral planes fill them (Theorem 6).</p><p>The idea and the names are DICTO's; computations and proofs with Claude (Anthropic). Scripts, exact checks and data are attached.</p>",
+ "keywords": [
+  "DICTO",
+  "Frustruus",
+  "nested polyhedra",
+  "golden ratio",
+  "Dehn invariant",
+  "twisted bilayer graphene",
+  "moire",
+  "coincidence site lattice",
+  "meteorite iron",
+  "Widmanstatten"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B45: Dissections and valuations (Hilbert's third problem, etc.)",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B45",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 82D25: Crystals",
+   "identifier": "https://zbmath.org/classification/?q=cc:82D25",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23429911",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24698637",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ]
+}
