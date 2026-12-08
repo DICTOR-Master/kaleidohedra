@@ -1,10 +1,6 @@
 # #131 Lean entry: Palomar submission block (8 Dec 2026, after the referee report)
 
-Status: prepared, not submitted. The commit below is the LOCAL commit of the prepared entry repository (one commit,
-branch main); confirm it after pushing to the public repository (the hash stays the same if the repository is pushed as
-is). It replaces the earlier local commit 4d32464 (never pushed): the entry now works on the concrete bond graph of
-every stacking, as the referee report asked. The paper's header line still reads "commit LEANCOMMIT, fixed" until the
-push.
+Status: ready to submit. Pushed to the public repository at the commit below (8 Dec 2026); paper #131 released the same day with this commit in its header (DICTO DOI 10.5281/zenodo.24962889). Submission is DICTO's.
 
 Gate A on this exact commit (jobs icelat-gateA2 and ice-ctl-rerun2, 8 Dec 2026, fresh clone, 16 CPUs, 32 GB cgroup):
 all checks pass (details below the block).
@@ -62,4 +58,4 @@ were rejected there; the first control's text matched twice in Challenge.lean an
 clone, same commit, control text anchored): all five comparator controls rejected, FINAL ok. (Between them,
 ice-ctl-rerun also rejected all five but ended FINAL FAIL, because the first run's scratch file `.gate.ax.lean` in the
 reused clone failed the Lean source rules; the gate script now removes its scratch files before a controls-only rerun.)
-The GitHub workflow runs once the repository is pushed (not yet run).
+The GitHub workflow started on push (8 Dec 2026); its result is checked separately.
