@@ -1,0 +1,20 @@
+PASS regular tetrahedron: not centrally symmetric (never a parallelohedron)
+PASS Hill's orthoscheme tetrahedron (0,0,0),(1,0,0),(1,1,0),(1,1,1): not centrally symmetric
+PASS controls: the cube and the truncated octahedron are centrally symmetric
+  perfect parallelohedra (up to the invariant: f-vector, faces, |Gram| spectrum): 9
+   3 generators (A3 lines (0, 1, 2)): 8 corners, 12 edges, 6 faces: {'60-degree rhombus': 6}
+   3 generators (A3 lines (0, 1, 4)): 8 corners, 12 edges, 6 faces: {'60-degree rhombus': 4, 'square': 2}
+   3 generators (A2+A1 lines (0, 1, 3)): 8 corners, 12 edges, 6 faces: {'60-degree rhombus': 2, 'square': 4}
+   3 generators (A1^3 lines (0, 1, 2)): 8 corners, 12 edges, 6 faces: {'square': 6}
+   4 generators (A3 lines (0, 1, 2, 3)): 12 corners, 18 edges, 8 faces: {'60-degree rhombus': 4, 'regular hexagon': 2, 'square': 2}
+   4 generators (A2+A1 lines (0, 1, 2, 3)): 12 corners, 18 edges, 8 faces: {'regular hexagon': 2, 'square': 6}
+   4 generators (A3 lines (0, 1, 4, 5)): 14 corners, 24 edges, 12 faces: {'60-degree rhombus': 8, 'square': 4}
+   5 generators (A3 lines (0, 1, 2, 3, 4)): 18 corners, 28 edges, 12 faces: {'60-degree rhombus': 4, 'regular hexagon': 4, 'square': 4}
+   6 generators (A3 lines (0, 1, 2, 3, 4, 5)): 24 corners, 36 edges, 14 faces: {'regular hexagon': 8, 'square': 6}
+PASS control: the cube appears (6 squares)
+PASS control: the regular hexagonal prism appears (2 regular hexagons + 6 squares)
+PASS control: the truncated octahedron with squares and regular hexagons appears (8 + 6)
+PASS control: #50's regular-hexagon elongated dodecahedron appears (#50 Section 1: four regular hexagons, four squares, four 60-degree rhombi)
+PASS control: #50's Bain rhombic dodecahedron (squares and 60-degree rhombi, edge 1) and 60-degree rhombohedron appear
+PASS control: the rhombic dodecahedron (12 rhombi of 70.53 degrees) is not perfect: no 12-face member with only rhombi other than 60-degree ones
+FINAL ok

@@ -1,0 +1,12 @@
+PASS icosidodecahedron: 30 corners, 60 unit edges
+PASS Greater (regular decagons, golden hexagons): x = (1/2 + -1/10*sqrt5); built exactly: triangle corner side^2 (3/10 + -1/10*sqrt5), pentagon corner side^2 1/5, long side^2 1/5
+PASS Lesser (regular hexagons, golden decagons): x = 1/3; built exactly: triangle corner side^2 1/9, pentagon corner side^2 (1/6 + 1/18*sqrt5), long side^2 1/9
+PASS both depths are real cuts (0 < x < 1/2)
+  icosidodecahedron: greater x = (1/2 + -1/10*sqrt5), lesser x = 1/3; sigma(greater) = (1/2 + 1/10*sqrt5) (~0.723607, real cut: False), sigma(lesser) = 1/3 (~0.333333, real cut: True); sigma swaps the cuts: False
+PASS icosidodecahedron: sigma(Lesser) = 1/3 is the Lesser cut itself (rational), sigma(Greater) = 1/(2 - 1/phi) over-cuts (x > 1/2): NO twin
+  icosahedron: greater x = (3/2 + -1/2*sqrt5), lesser x = (1/2 + -1/10*sqrt5); sigma(greater) = (3/2 + 1/2*sqrt5) (~2.618034, real cut: False), sigma(lesser) = (1/2 + 1/10*sqrt5) (~0.723607, real cut: False); sigma swaps the cuts: False
+PASS control (must show no twin): icosahedron, k = 1
+  cube (k = sqrt2): automorphisms (sign of sqrt2, sign of sqrt5) swapping the two cuts: [(-1, -1)]
+PASS control (must show a twin): cube, k = sqrt2: some automorphism swaps the two golden cuts (#88)
+RESULT: the icosidodecahedron's two golden-or-regular cuts are not Galois twins; the TWIN cell reads "none" (exact).
+FINAL ok

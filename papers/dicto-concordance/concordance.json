@@ -5352,7 +5352,7 @@
     "90, 91",
     "8, 91",
     "90",
-    "86 (?); closable now: one sourced sentence (rock-salt pieces on stackings)",
+    "86 §5 with 57: at λ = 3/8 every tetrahedral hole nearest a c layer of any stacking holds a cube of edge 1/√2 (exact recheck, studies/2026-12-08-closable-sweep)",
     "44",
     "65, 89, 90, 91"
    ],
@@ -5406,7 +5406,7 @@
     "—",
     "—",
     "—",
-    "91 (?); closable now: classical, the 24-cell's central section across a corner is the CO (credit)"
+    "91 (classical, exact studies/2026-12-08-closable-sweep): the 24-cell's central section perpendicular to a CELL centre is the CO (perpendicular to a corner it is the RD)"
    ],
    [
     "Rhombic triacontahedron",
@@ -5429,7 +5429,7 @@
     "golden-regular only (89)",
     "station only",
     "23, 38, 91",
-    "33 (?); closable now: the exact conjugate test used for the RT",
+    "none: no Galois conjugate of either golden-or-regular cut is the other cut (σ(1/3) = 1/3; σ(1/2 − √5/10) over-cuts; exact, studies/2026-12-08-closable-sweep)",
     "—",
     "—",
     "63, 89"
@@ -5521,7 +5521,7 @@
    ],
    [
     "The golden split in the other AXE networks (#48)",
-    "the method and uniqueness theorem exist — CLOSABLE NOW (study 2026-12-03-concordance-gaps): run #48's golden split at t = φ on the other AXE networks with #48's method and uniqueness theorem",
+    "the method and uniqueness theorem exist — CLOSABLE NOW (study 2026-12-03-concordance-gaps): run #48's golden split at t = φ on the other AXE networks with #48's method and uniqueness theorem · CLOSED 8 Dec 2026 (studies/2026-12-08-closable-sweep, FINAL ok): the golden split run exactly on every AXE network in the data. Lotus seed in DICTO's 63-piece build (dodecahedron + 12 J11 + 30 AXE + 20 FUJI): at the golden point every padded J11 (16 corners, 10 triangles + 6 pentagons, volume 15/16 + 23√5/48) and every padded FUJI (10 corners, 3 triangles + 3 pentagons + 1 hexagon, volume 11/48 + √5/16) is convex, and the golden point is the only cut point (shared-face planes of rank 3, #48 Theorem 2 for this cluster): 33 convex pieces. Lotus seed (113 pieces) and crown star with pentagram crowns: AXE whose 1/φ-edge faces lie on CLEOs cut at 1/φ² (the golden point counted from the 1/φ edge), the others at 1/φ: every padded piece convex (FUJI-side point forced; CLEO-side uniqueness checked at sample points only). Cubic third filling: Lotus Jewel Axes dented (#48 Thm 3), no convex set. Not run: the Mace networks. Goes to #48 next version; names of the new padded pieces are DICTO's choice",
     "new convex pairs",
     []
    ],
@@ -5533,7 +5533,7 @@
    ],
    [
     "The loose step O ⊂ rTI (#35)",
-    "a golden-cut station of #91 may fit it (unsure) — ADVANCED 25 Nov 2026 (studies/2026-11-25-stellation-cycle): still open; the uniform H3 permutahedron does not close it (holding O it reaches 1.0386 of the way out of rTI); Aequi Yo (No.4) and Goi (No.51) fit strictly inside but touch neither both; next: the free-depth Aequi families — CLOSABLE NOW (study 2026-12-03-concordance-gaps): the twelve golden-cut stations of #88 and #91 tested exactly (studies/2026-11-21-gaps-batch-c item 1: three fit loosely, none touches both sides; in the draft of #35 v4); next, the exact λ test on the free-depth Aequi families — CLOSED 4 Dec 2026 (studies/2026-12-04-gap-R14-L4, FINAL ok): the λ test on 23 free-depth Aequi families (18 Ih, 3 Th, 2 Th through Goi); on five two-orbit Ih families (one axis orbit + 60 faces on a mirror arc, N = 72, 80, 90) t1 crosses 1 at 8 places, each CERTIFIED (Arb + Krawczyk, type fixed, brackets of width 2e-4): a fair die exists that holds O and touches rTI from inside, so the loose step is closed by Aequi (existence; members fixed by solid-angle equations, no closed form); 11 more crossings on 3-orbit and Goi families listed, not certified (need Krawczyk in 2-3 depths). Next: #35 next version (paragraph proposed in the study README); a name for the closing die is DICTO's choice",
+    "a golden-cut station of #91 may fit it (unsure) — ADVANCED 25 Nov 2026 (studies/2026-11-25-stellation-cycle): still open; the uniform H3 permutahedron does not close it (holding O it reaches 1.0386 of the way out of rTI); Aequi Yo (No.4) and Goi (No.51) fit strictly inside but touch neither both; next: the free-depth Aequi families — CLOSABLE NOW (study 2026-12-03-concordance-gaps): the twelve golden-cut stations of #88 and #91 tested exactly (studies/2026-11-21-gaps-batch-c item 1: three fit loosely, none touches both sides; in the draft of #35 v4); next, the exact λ test on the free-depth Aequi families — CLOSED 4 Dec 2026 (studies/2026-12-04-gap-R14-L4, FINAL ok): the λ test on 23 free-depth Aequi families (18 Ih, 3 Th, 2 Th through Goi); on five two-orbit Ih families (one axis orbit + 60 faces on a mirror arc, N = 72, 80, 90) t1 crosses 1 at 8 places, each CERTIFIED (Arb + Krawczyk, type fixed, brackets of width 2e-4): a fair die exists that holds O and touches rTI from inside, so the loose step is closed by Aequi (existence; members fixed by solid-angle equations, no closed form); 11 more crossings on 3-orbit and Goi families listed, not certified (need Krawczyk in 2-3 depths). Next: #35 next version (paragraph proposed in the study README); a name for the closing die is DICTO's choice · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): found already closed (studies/2026-12-04-gap-R14-L4); goes to #35 next version",
     "the Vajrayana cycle complete",
     [
      7
@@ -5541,7 +5541,7 @@
    ],
    [
     "Joining the fill thread to the cuts and the sweep",
-    "#89 §7 and #93 are already fillings by the sweep's pieces — open · searched, none found (study 2026-12-04-torus-sat-batch): no C + T + O tiling periodic in three directions in frame F1 (cube group and 45 degree turns, coordinates in Z[sqrt2], translations in the vertex module), 1593 period lattices (a cubes + b octahedra + 2b tetrahedra, a + 3b <= 10), heights R2 <= 16: 6372 instances UNSAT, octet and cube lattice found as controls; blockers: the Q(sqrt2, sqrt3) frame of #47's slabs, larger periods, no impossibility proof",
+    "#89 §7 and #93 are already fillings by the sweep's pieces — open · searched, none found (study 2026-12-04-torus-sat-batch): no C + T + O tiling periodic in three directions in frame F1 (cube group and 45 degree turns, coordinates in Z[sqrt2], translations in the vertex module), 1593 period lattices (a cubes + b octahedra + 2b tetrahedra, a + 3b <= 10), heights R2 <= 16: 6372 instances UNSAT, octet and cube lattice found as controls; blockers: the Q(sqrt2, sqrt3) frame of #47's slabs, larger periods, no impossibility proof · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): the torus SAT batch was run (studies/2026-12-04-torus-sat-batch); the search found none in frame F1 and its blockers stand (the Q(√2, √3) frame of #47's slabs, larger periods, no impossibility proof): NOT closable now",
     "#47 questions 1 and 3; the isolated fill thread tied in",
     [
      13,
@@ -5583,7 +5583,7 @@
    {
     "src": "#92, #93",
     "what": "reversed neighbour of the T and C6 pyramids; undecided rows of #92 Table 2; tilings not face to face (#93: 7 edge and 3 face combinations); TRD centre pyramids",
-    "status": "CLOSED (study 2026-12-04-torus-sat-batch): all ten combinations of #93 Table 1 occur; E600, E040, E202, E003, E401, F300, F020, F101 in periodic tilings with all pieces parallel (exact torus SAT, verified); E320, E121 impossible with all pieces parallel (edge directions), occurring after gluing two half-spaces of #93 Proposition 3 with one turned by arccos(1/sqrt3) (exact line check). TRD pyramid control: the hcp TRD tiling found; the trapezoid pyramid fills space alone (4 copies per period, verified). Earlier parts: #92 v3 Theorem 12, Table 2; #93 v2 Theorem E. Still open: E320/E121 in a tiling periodic in three directions; a structure theorem"
+    "status": "CLOSED (study 2026-12-04-torus-sat-batch): all ten combinations of #93 Table 1 occur; E600, E040, E202, E003, E401, F300, F020, F101 in periodic tilings with all pieces parallel (exact torus SAT, verified); E320, E121 impossible with all pieces parallel (edge directions), occurring after gluing two half-spaces of #93 Proposition 3 with one turned by arccos(1/sqrt3) (exact line check). TRD pyramid control: the hcp TRD tiling found; the trapezoid pyramid fills space alone (4 copies per period, verified). Earlier parts: #92 v3 Theorem 12, Table 2; #93 v2 Theorem E. Still open: E320/E121 in a tiling periodic in three directions; a structure theorem · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): confirmed closed by studies/2026-12-04-torus-sat-batch"
    },
    {
     "src": "#38a",
@@ -5593,12 +5593,12 @@
    {
     "src": "#48",
     "what": "golden split in the other AXE networks; printed keyed sets",
-    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): as ranked 12, #48's golden split at t = φ on the other AXE networks; the printed keyed sets are a build task"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): as ranked 12, #48's golden split at t = φ on the other AXE networks; the printed keyed sets are a build task · CLOSED 8 Dec 2026 (studies/2026-12-08-closable-sweep, FINAL ok): the golden split run exactly on every AXE network in the data. Lotus seed in DICTO's 63-piece build (dodecahedron + 12 J11 + 30 AXE + 20 FUJI): at the golden point every padded J11 (16 corners, 10 triangles + 6 pentagons, volume 15/16 + 23√5/48) and every padded FUJI (10 corners, 3 triangles + 3 pentagons + 1 hexagon, volume 11/48 + √5/16) is convex, and the golden point is the only cut point (shared-face planes of rank 3, #48 Theorem 2 for this cluster): 33 convex pieces. Lotus seed (113 pieces) and crown star with pentagram crowns: AXE whose 1/φ-edge faces lie on CLEOs cut at 1/φ² (the golden point counted from the 1/φ edge), the others at 1/φ: every padded piece convex (FUJI-side point forced; CLEO-side uniqueness checked at sample points only). Cubic third filling: Lotus Jewel Axes dented (#48 Thm 3), no convex set. Not run: the Mace networks. Goes to #48 next version; names of the new padded pieces are DICTO's choice; the printed keyed sets stay a build task"
    },
    {
     "src": "#35",
     "what": "closing solid for the loose step O ⊂ rTI; the 9/φ⁴ coincidence; a physical build",
-    "status": "open · ADVANCED 25 Nov 2026 (studies/2026-11-25-stellation-cycle): the closing solid is not the uniform H3 permutahedron nor any Aequus of the 31 planes (Yo No.4, Goi No.51 fit loosely); 9/φ⁴ = (R(D0)/r(I0))² exactly for the midsphere dual pair (observation; why each construction gives it not proved) · CLOSABLE NOW (study 2026-12-03-concordance-gaps): as ranked 14, the exact λ test on the free-depth Aequi families (the golden-cut stations are tested and none closes the step: in the draft of #35 v4) · CLOSED 4 Dec 2026 (studies/2026-12-04-gap-R14-L4): closing solids exist among the free-depth Aequi (8 certified, see ranked R14); the 9/φ⁴ part settled 25 Nov; the build is not mathematics"
+    "status": "open · ADVANCED 25 Nov 2026 (studies/2026-11-25-stellation-cycle): the closing solid is not the uniform H3 permutahedron nor any Aequus of the 31 planes (Yo No.4, Goi No.51 fit loosely); 9/φ⁴ = (R(D0)/r(I0))² exactly for the midsphere dual pair (observation; why each construction gives it not proved) · CLOSABLE NOW (study 2026-12-03-concordance-gaps): as ranked 14, the exact λ test on the free-depth Aequi families (the golden-cut stations are tested and none closes the step: in the draft of #35 v4) · CLOSED 4 Dec 2026 (studies/2026-12-04-gap-R14-L4): closing solids exist among the free-depth Aequi (8 certified, see ranked R14); the 9/φ⁴ part settled 25 Nov; the build is not mathematics · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): found already closed (studies/2026-12-04-gap-R14-L4); goes to #35 next version"
    },
    {
     "src": "#36",
@@ -5608,7 +5608,7 @@
    {
     "src": "#36",
     "what": "golden Bull-horns adaptor; rhombic division of the 72-piece gap; Cleo-Ico adapters; oblique layers at the seams",
-    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the rhombic division of the 72-piece gap and the Cleo-Ico adapters with hole_piece_cut.py; the Bull-horns adaptor for the cut OG is in #95"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the rhombic division of the 72-piece gap and the Cleo-Ico adapters with hole_piece_cut.py; the Bull-horns adaptor for the cut OG is in #95 · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): NOT closable after all: \"a rhombic division of the 72-piece gap\" has no definition (which division counts is DICTO's word); the Cleo-Ico adapters collide tip to tip (studies/2026-10-16-ocd-pyrochlore steps 11, 15) and the fix (alternate ones or flattened tips) is a design choice; the Bull-horns adaptor is in #95. Waits for DICTO's definition"
    },
    {
     "src": "#30",
@@ -5618,7 +5618,7 @@
    {
     "src": "#40",
     "what": "space DBT and OTT leave on mixed stackings; OG on aperiodic stackings with diffraction",
-    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the leftover volume per layer type by the Window Law (#84); diffraction from the exact Fibonacci spectrum (ledger row 21)"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the leftover volume per layer type by the Window Law (#84); diffraction from the exact Fibonacci spectrum (ledger row 21) · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): NOT closable after all: the DICTO Fill sets are Voronoi regions of sites (bipyramid centres in the gyrated octet, tetrahedron centres in the octet); a mixed stacking needs a site rule at each plane (natural: bipyramid at h, tetrahedron centre at c) before the exact build; the shares of space are already stacking-independent (#40); Fibonacci diffraction is pure point (Baake–Grimm, cited in #40), intensities would be float"
    },
    {
     "src": "#41",
@@ -5638,7 +5638,7 @@
    {
     "src": "#43",
     "what": "shell ratios against Tsai clusters and virus capsids",
-    "status": "queued · CLOSABLE NOW (study 2026-12-03-concordance-gaps): a desk comparison with published Tsai-cluster and capsid radii, kept only if one line links it to #43's theorem"
+    "status": "queued · CLOSABLE NOW (study 2026-12-03-concordance-gaps): a desk comparison with published Tsai-cluster and capsid radii, kept only if one line links it to #43's theorem · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): NOT closable as a computation: a reading task (published Tsai-cluster and capsid shell radii, e.g. Fujita, Takano, Yamamoto, Tsai 2013, cited in #43), kept only if one line links it to #43's theorem (Occam)"
    },
    {
     "src": "#45",
@@ -5648,7 +5648,7 @@
    {
     "src": "#47",
     "what": "smallest kit; face to face; periodic in three directions (C + T + O without connectors ANSWERED 6 Nov: yes, never face to face)",
-    "status": "open · C + T + O with no connector, never face to face (Version 3, Theorem 2); smallest kit still open · open · searched, none found (study 2026-12-04-torus-sat-batch): no C + T + O tiling periodic in three directions in frame F1 (cube group and 45 degree turns, coordinates in Z[sqrt2], translations in the vertex module), 1593 period lattices (a cubes + b octahedra + 2b tetrahedra, a + 3b <= 10), heights R2 <= 16: 6372 instances UNSAT, octet and cube lattice found as controls; blockers: the Q(sqrt2, sqrt3) frame of #47's slabs, larger periods, no impossibility proof"
+    "status": "open · C + T + O with no connector, never face to face (Version 3, Theorem 2); smallest kit still open · open · searched, none found (study 2026-12-04-torus-sat-batch): no C + T + O tiling periodic in three directions in frame F1 (cube group and 45 degree turns, coordinates in Z[sqrt2], translations in the vertex module), 1593 period lattices (a cubes + b octahedra + 2b tetrahedra, a + 3b <= 10), heights R2 <= 16: 6372 instances UNSAT, octet and cube lattice found as controls; blockers: the Q(sqrt2, sqrt3) frame of #47's slabs, larger periods, no impossibility proof · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): the torus SAT batch was run (studies/2026-12-04-torus-sat-batch); the search found none in frame F1 and its blockers stand (the Q(√2, √3) frame of #47's slabs, larger periods, no impossibility proof): NOT closable now"
    },
    {
     "src": "#49",
@@ -5658,7 +5658,7 @@
    {
     "src": "#50",
     "what": "catalogue of perfect points; which dissection fillers (Hill, Sommerville, Goldberg) the moves reach",
-    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): perfect points as walls of the move sliders; the Hill, Sommerville and Goldberg filler lists matched against #50's moves"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): perfect points as walls of the move sliders; the Hill, Sommerville and Goldberg filler lists matched against #50's moves · CLOSED 8 Dec 2026 (studies/2026-12-08-closable-sweep, FINAL ok): (2) no tetrahedron of Hill, Sommerville or Goldberg, nor any filler without a centre of symmetry, is reached: the moves give parallelohedra (Minkowski: centrally symmetric; Fedorov: 6, 8, 12 or 14 faces); (1) the catalogue of perfect points: exactly nine parallelohedra have equal edges and every face a square, a 60° rhombus or a regular hexagon: 60° rhombohedron, parallelepiped 4 rhombi + 2 squares, right 60°-rhombic prism, cube, oblique hexagonal prism (2 hexagons + 4 rhombi + 2 squares), regular hexagonal prism, Bain rhombic dodecahedron, regular-hexagon elongated dodecahedron, truncated octahedron (edge lines in A3, A2 + A1 or A1^3; McMullen unimodularity, exact). Which settings reach each: next small step. Goes to #50 next version"
    },
    {
     "src": "#51",
@@ -5683,7 +5683,7 @@
    {
     "src": "#55",
     "what": "weight walks of σ, Z, C15 and other Frank–Kasper phases; 4D two-kind walks",
-    "status": "partly queued · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the σ, Z and C15 site lists fed to the #57 census engine"
+    "status": "partly queued · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the σ, Z and C15 site lists fed to the #57 census engine · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): NOT closable after all: σ (tP30) and Z (hP7) have free coordinates (refined floats in the AFLOW sources) with no exact ideal values in hand, and a two-kind walk needs the kind split fixed (CN12 against CN ≥ 14, as for A15 and C15); C15 already walked (#53). Medium job once ideal coordinates are fixed"
    },
    {
     "src": "#56, #57",
@@ -5733,7 +5733,7 @@
    {
     "src": "#87",
     "what": "other centres for solids of low symmetry",
-    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the Johnson solids with catalogue centres are exact for 85 of 92 (studies/2026-11-24-vacuus-enumeration); J84–J90 exact by their minimal polynomials, then why both centres agree · CLOSED 4 Dec 2026 (studies/2026-12-04-gap-L31, FINAL ok): J84–J90 were already exact since 24 Nov (studies/2026-11-24-vacuus-resonus-catalogue, in #120); all 92 rebuilt independently in their Gram fields (J84–J90 degrees 3, 6, 4, 8, 16, 10, 12) and equal to that catalogue in every class and slice about both centres; why both centres agree PROVED (centre lemma: on the fixed axis or plane L of the symmetry group the Vacuus changes only at finitely many special points/lines, where the plane of two coplanar edges meets L or the point reflection swaps two edges); the two centroids lie in the same special sets in all 92 (special only in J72, J74, J75, J82; the 24 Nov LEAD 8 fails exactly there); every special centre inside the solids listed. Next: #87 next version (one paragraph proposed in the study README); per-solid table to #120's next version (DICTO to choose)"
+    "status": "open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): the Johnson solids with catalogue centres are exact for 85 of 92 (studies/2026-11-24-vacuus-enumeration); J84–J90 exact by their minimal polynomials, then why both centres agree · CLOSED 4 Dec 2026 (studies/2026-12-04-gap-L31, FINAL ok): J84–J90 were already exact since 24 Nov (studies/2026-11-24-vacuus-resonus-catalogue, in #120); all 92 rebuilt independently in their Gram fields (J84–J90 degrees 3, 6, 4, 8, 16, 10, 12) and equal to that catalogue in every class and slice about both centres; why both centres agree PROVED (centre lemma: on the fixed axis or plane L of the symmetry group the Vacuus changes only at finitely many special points/lines, where the plane of two coplanar edges meets L or the point reflection swaps two edges); the two centroids lie in the same special sets in all 92 (special only in J72, J74, J75, J82; the 24 Nov LEAD 8 fails exactly there); every special centre inside the solids listed. Next: #87 next version (one paragraph proposed in the study README); per-solid table to #120's next version (DICTO to choose) · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): found already closed (studies/2026-12-04-gap-L31); goes to #87 next version, per-solid table to #120 next version (DICTO to choose)"
    },
    {
     "src": "#87",
@@ -5748,7 +5748,7 @@
    {
     "src": "#89, #91",
     "what": "sections of the ten Schläfli–Hess star polytopes",
-    "status": "queued · CLOSABLE NOW (study 2026-12-03-concordance-gaps): a Normaliz/e-antic redo of #89's floating-point \"no section\" search on the exact flags of the ten Schläfli–Hess polytopes (studies 2026-11-09-regular-stars-census; method ready in studies/2026-11-21-normaliz-queens, LEADS 1)"
+    "status": "queued · CLOSABLE NOW (study 2026-12-03-concordance-gaps): a Normaliz/e-antic redo of #89's floating-point \"no section\" search on the exact flags of the ten Schläfli–Hess polytopes (studies 2026-11-09-regular-stars-census; method ready in studies/2026-11-21-normaliz-queens, LEADS 1) · CLOSED 8 Dec 2026 (studies/2026-12-08-closable-sweep, FINAL ok): exact redo of #89's float search. No section of any of the ten Schläfli–Hess polytopes in the icosahedral direction (1,0,0,0), at any height, has the corner set of any of the seven golden cuts with 60 corners (candidate heights from linear equations over Q(√5), every candidate and corner height verified); the Greater Golden Cut Great Icosahedron (x = 1/φ²) has its 60 cut points coinciding in threes at a dodecahedron's 20 corners, shared by some sections only as the scaled vertex figure or a supporting cell (faces regular, not its 20 golden hexagons); no central A3 section is a Golden Cut Cube (ratios outside Q(√5)). Controls: #89's seven float hits on the convex 120-cell classes found exactly, plus one the float grid missed. Goes to #89 next version"
    },
    {
     "src": "#90",
@@ -5773,12 +5773,12 @@
    {
     "src": "#105",
     "what": "the golden slice of the permutohedron honeycomb counted exactly (Lead 1); the heart for an even number of values (Lead 2); a physical build of the heart (Lead 3: the ten crossing hexagons in the app)",
-    "status": "Lead 1 settled by the window method (study 2026-11-13-golden-slice-window: 35 kinds, infinitely many shapes each); Lead 3 answered in Version 4; Lead 2 open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): Lead 2 (the heart for an even number of values), a direct computation (gap study of 21 Nov)"
+    "status": "Lead 1 settled by the window method (study 2026-11-13-golden-slice-window: 35 kinds, infinitely many shapes each); Lead 3 answered in Version 4; Lead 2 open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): Lead 2 (the heart for an even number of values), a direct computation (gap study of 21 Nov) · CLOSED 8 Dec 2026 (studies/2026-12-08-closable-sweep, FINAL ok): Lead 2: for an even number of values no coordinate slice is a Vacuus slice (only ridges (a, 1, a) give one); the even heart is made of the pair slices p_i + p_j = n + 1 (ridges (m−1, 2, m−1)); the m pair slices of a perfect matching cross in the type-B permutohedron of 1/2, 3/2, …, m − 1/2 (n = 4: octagon; n = 6: omnitruncated cube of (1, 3, 5)/2); the coordinate sections still nest by Lemma 2a down to the regular hexagon of 1, c, n. Goes to #105 next version"
    },
    {
     "src": "#108",
     "what": "the second Vacuus and the residents (Observations 4, 5) stated as observations, not proved",
-    "status": "Observation 5 made exact for the 600-cell, the 120-cell and every 0/1-seed polytope (study 2026-11-13-platonic-residents-exact); Observation 4 open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): Observation 4 (the second Vacuus) by the plate method of #120 · CLOSED 4 Dec 2026 (studies/2026-12-04-gap-L40, FINAL ok): Observation 4 exact over all 81 chain polytopes (Q(√2), Q(√5); pencil lemma of #120): a plate off the mirrors of the polytope carries at most two ridges except in the cuboctahedron (4×6), icosidodecahedron (6×10), runcinated 5-cell (5×14) and 4D permutohedron (5×6; the same 5 hyperplanes as the runcinated 5-cell's); off the generating group's mirrors also the A3 octahedron and truncated octahedron (B3 mirrors; omitted in #108 v1) and the three B4 = F4 rows (F4 mirrors); F4 and H4 none. Published 4 Dec 2026 in #108 Version 2 (10.5281/zenodo.24833567): Observation 4 now says mirror of the polytope, names the two A3 rows, credits #87 and #120"
+    "status": "Observation 5 made exact for the 600-cell, the 120-cell and every 0/1-seed polytope (study 2026-11-13-platonic-residents-exact); Observation 4 open · CLOSABLE NOW (study 2026-12-03-concordance-gaps): Observation 4 (the second Vacuus) by the plate method of #120 · CLOSED 4 Dec 2026 (studies/2026-12-04-gap-L40, FINAL ok): Observation 4 exact over all 81 chain polytopes (Q(√2), Q(√5); pencil lemma of #120): a plate off the mirrors of the polytope carries at most two ridges except in the cuboctahedron (4×6), icosidodecahedron (6×10), runcinated 5-cell (5×14) and 4D permutohedron (5×6; the same 5 hyperplanes as the runcinated 5-cell's); off the generating group's mirrors also the A3 octahedron and truncated octahedron (B3 mirrors; omitted in #108 v1) and the three B4 = F4 rows (F4 mirrors); F4 and H4 none. Published 4 Dec 2026 in #108 Version 2 (10.5281/zenodo.24833567): Observation 4 now says mirror of the polytope, names the two A3 rows, credits #87 and #120 · SWEEP 8 Dec 2026 (studies/2026-12-08-closable-sweep): confirmed closed and published (#108 Version 2)"
    },
    {
     "src": "#104, #108",
@@ -7506,6 +7506,69 @@
     "study": "2026-11-24-vacuus-build-renders (scripts/pacioli15_exact.py, FINAL ok; figure figures/pacioli15.png)",
     "goes_to": "#8 next version (draft 8 Dec, section 3, Fig. 4)",
     "status": "in draft, awaiting DICTO's read"
+   },
+   {
+    "result": "Golden split in the other AXE networks: Lotus seed (DICTO's 63-piece build) becomes 33 convex pieces at the golden point, which is the only cut point; Lotus seed (113) and crown star with pentagram crowns convex with the CLEO-side AXE at 1/φ² and the others at 1/φ; cubic third filling has no convex set",
+    "study": "2026-12-08-closable-sweep",
+    "goes_to": "#48 next version",
+    "date": "2026-12-08",
+    "status": "waiting"
+   },
+   {
+    "result": "ID × TWIN: the icosidodecahedron's golden-or-regular cuts are not Galois twins (exact)",
+    "study": "2026-12-08-closable-sweep",
+    "goes_to": "The Golden Ladder next version (twin rule)",
+    "date": "2026-12-08",
+    "status": "waiting"
+   },
+   {
+    "result": "CO × 4D: classical, exact: the 24-cell's central section perpendicular to a cell centre is the cuboctahedron (perpendicular to a corner, the rhombic dodecahedron); credit Coxeter / Boole Stott",
+    "study": "2026-12-08-closable-sweep",
+    "goes_to": "#91 next version",
+    "date": "2026-12-08",
+    "status": "waiting"
+   },
+   {
+    "result": "Cube × CH: sourced sentence (#86 §5 with #57: cubes of edge 1/√2 at every c layer at λ = 3/8), exact recheck",
+    "study": "2026-12-08-closable-sweep",
+    "goes_to": "Concordance grid cell (no paper change)",
+    "date": "2026-12-08",
+    "status": "done"
+   },
+   {
+    "result": "#50 Leads: no Hill, Sommerville or Goldberg tetrahedron is reached by the moves (central symmetry); catalogue of the nine perfect parallelohedra",
+    "study": "2026-12-08-closable-sweep",
+    "goes_to": "#50 next version",
+    "date": "2026-12-08",
+    "status": "waiting"
+   },
+   {
+    "result": "#89 star-polytope search made exact: no golden cut star polyhedron is a section of a Schläfli–Hess polytope in the icosahedral direction; no Golden Cut Cube is a central A3 section",
+    "study": "2026-12-08-closable-sweep",
+    "goes_to": "#89 next version",
+    "date": "2026-12-08",
+    "status": "waiting"
+   },
+   {
+    "result": "#105 Lead 2: the even heart: pair slices p_i + p_j = n + 1 cross in the type-B permutohedron of 1/2, …, m − 1/2; no coordinate Vacuus slice for even n",
+    "study": "2026-12-08-closable-sweep",
+    "goes_to": "#105 next version",
+    "date": "2026-12-08",
+    "status": "waiting"
+   },
+   {
+    "result": "R14 / L4 closing dice (studies/2026-12-04-gap-R14-L4): paragraph for #35",
+    "study": "2026-12-08-closable-sweep",
+    "goes_to": "#35 next version",
+    "date": "2026-12-08",
+    "status": "waiting"
+   },
+   {
+    "result": "L31 centre lemma and J84–J90 exact (studies/2026-12-04-gap-L31): paragraph for #87, per-solid table for #120",
+    "study": "2026-12-08-closable-sweep",
+    "goes_to": "#87 next version; #120 next version (DICTO to choose)",
+    "date": "2026-12-08",
+    "status": "waiting"
    }
   ]
  },

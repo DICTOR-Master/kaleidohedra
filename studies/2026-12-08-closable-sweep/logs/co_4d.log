@@ -1,0 +1,10 @@
+PASS 24-cell built: 24 corners, 96 edges
+PASS tesseract 16/32, 16-cell 8/24
+PASS 24-cell, central section perpendicular to the CORNER (1,1,0,0): {'corners': 14, 'radii': 2, 'faces': {4: 12}, 'edges': 24, 'edge_lengths': 1}, radii^2 [Fraction(3, 2), Fraction(2, 1)] -> the rhombic dodecahedron, NOT the cuboctahedron (corrects the 21 Nov float note "perpendicular to a corner")
+PASS 24-cell, central section perpendicular to a CELL CENTRE (1,0,0,0): {'corners': 12, 'radii': 1, 'faces': {3: 8, 4: 6}, 'edges': 24, 'edge_lengths': 1, 'circumradius^2/edge^2': Fraction(1, 1)} -> the cuboctahedron
+PASS 24-cell, central section perpendicular to the other cell-centre class (1,1,1,1): {'corners': 12, 'radii': 1, 'faces': {3: 8, 4: 6}, 'edges': 24, 'edge_lengths': 1, 'circumradius^2/edge^2': Fraction(1, 1)} -> the cuboctahedron
+PASS control must fail: tesseract, corner-first: {'corners': 6, 'radii': 1, 'faces': {3: 8}, 'edges': 12, 'edge_lengths': 1} -> not a cuboctahedron
+PASS control must fail: 24-cell, edge-midpoint direction (2,1,1,0): {'corners': 26, 'radii': 3, 'faces': {4: 12, 6: 6}, 'edges': 42, 'edge_lengths': 3} -> not a cuboctahedron
+PASS control must fail: 16-cell, corner-first: {'corners': 6, 'radii': 1, 'faces': {3: 8}, 'edges': 12, 'edge_lengths': 1} -> not a cuboctahedron
+PASS control must pass: the cuboctahedron itself: {'corners': 12, 'radii': 1, 'faces': {3: 8, 4: 6}, 'edges': 24, 'edge_lengths': 1, 'circumradius^2/edge^2': 1.0}
+FINAL ok

@@ -1,0 +1,260 @@
+{
+ "Lotus seed (12 icosahedra + small centre + 60 AXE + 20 FUJI + 20 CLEO) feasible": [
+  [
+   [
+    "hex-pyramid",
+    "hex-pyramid",
+    "outer",
+    "outer"
+   ],
+   1,
+   true,
+   true
+  ],
+  [
+   [
+    "needle",
+    "needle",
+    "outer",
+    "outer"
+   ],
+   4,
+   true,
+   false
+  ]
+ ],
+ "Lotus seed (12 icosahedra + small centre + 60 AXE + 20 FUJI + 20 CLEO)": {
+  "summary": {
+   "outer": {
+    "pieces": 12,
+    "convex": 0,
+    "min fill of hull": 0.98395,
+    "pyramids each": [
+     10
+    ]
+   },
+   "hex-pyramid": {
+    "pieces": 20,
+    "convex": 20,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     3
+    ]
+   },
+   "needle": {
+    "pieces": 20,
+    "convex": 20,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     3
+    ]
+   }
+  },
+  "free_faces": 0,
+  "through": 60,
+  "ranks": {
+   "3": 30,
+   "0": 30
+  },
+  "all_convex": false
+ },
+ "Lotus seed 63 (dodecahedron + 12 J11 + 30 AXE + 20 FUJI, DICTO's build) feasible": [
+  [
+   [
+    "FUJI",
+    "FUJI",
+    "J11",
+    "J11"
+   ],
+   1,
+   true,
+   true
+  ]
+ ],
+ "Lotus seed 63 (dodecahedron + 12 J11 + 30 AXE + 20 FUJI, DICTO's build)": {
+  "summary": {
+   "J11": {
+    "pieces": 12,
+    "convex": 12,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     5
+    ]
+   },
+   "FUJI": {
+    "pieces": 20,
+    "convex": 20,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     3
+    ]
+   }
+  },
+  "free_faces": 0,
+  "through": 30,
+  "ranks": {
+   "3": 30
+  },
+  "all_convex": true
+ },
+ "Crown star with pentagram crowns (icosidodecahedron + 20 icosahedra + 12 J2 + 120 AXE + 60 CLEO + 12 small J2) feasible": [
+  [
+   [
+    "CLEO",
+    "CLEO",
+    "J2",
+    "ico"
+   ],
+   4,
+   true,
+   false
+  ],
+  [
+   [
+    "CLEO",
+    "ico",
+    "ico"
+   ],
+   5,
+   true,
+   false
+  ]
+ ],
+ "Crown star with pentagram crowns (icosidodecahedron + 20 icosahedra + 12 J2 + 120 AXE + 60 CLEO + 12 small J2)": {
+  "summary": {
+   "J2": {
+    "pieces": 12,
+    "convex": 0,
+    "min fill of hull": 0.915353,
+    "pyramids each": [
+     5
+    ]
+   },
+   "ico": {
+    "pieces": 20,
+    "convex": 0,
+    "min fill of hull": 0.980601,
+    "pyramids each": [
+     9
+    ]
+   },
+   "CLEO": {
+    "pieces": 60,
+    "convex": 60,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     3
+    ]
+   }
+  },
+  "free_faces": 60,
+  "through": 120,
+  "ranks": {
+   "0": 120
+  },
+  "all_convex": false
+ },
+ "Lotus seed (12 icosahedra + small centre + 60 AXE + 20 FUJI + 20 CLEO) convex split": {
+  "t_var": "(3/2 + -1/2*sqrt5)",
+  "var_role": "needle",
+  "summary": {
+   "outer": {
+    "pieces": 12,
+    "convex": 12,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     10
+    ]
+   },
+   "hex-pyramid": {
+    "pieces": 20,
+    "convex": 20,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     3
+    ]
+   },
+   "needle": {
+    "pieces": 20,
+    "convex": 20,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     3
+    ]
+   }
+  },
+  "up": null,
+  "down": null
+ },
+ "Crown star with pentagram crowns (icosidodecahedron + 20 icosahedra + 12 J2 + 120 AXE + 60 CLEO + 12 small J2) convex split": {
+  "t_var": "(3/2 + -1/2*sqrt5)",
+  "var_role": "CLEO",
+  "summary": {
+   "J2": {
+    "pieces": 12,
+    "convex": 12,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     5
+    ]
+   },
+   "ico": {
+    "pieces": 20,
+    "convex": 20,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     9
+    ]
+   },
+   "CLEO": {
+    "pieces": 60,
+    "convex": 60,
+    "min fill of hull": 1.0,
+    "pyramids each": [
+     3
+    ]
+   }
+  },
+  "up": null,
+  "down": null
+ },
+ "Lotus seed 63 pieces": {
+  "J11": {
+   "corners": 16,
+   "faces": 16,
+   "face sizes": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "volume": "(15/16 + 23/48*sqrt5)"
+  },
+  "FUJI": {
+   "corners": 10,
+   "faces": 7,
+   "face sizes": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "volume": "(11/48 + 1/16*sqrt5)"
+  }
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "600": [
+  {
+   "chord2": "(3/2 + -1/2*sqrt5)",
+   "neighbours": 12,
+   "chords": 720,
+   "hits": []
+  },
+  {
+   "chord2": "1",
+   "neighbours": 20,
+   "chords": 1200,
+   "hits": [
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "b",
+     "(-1, (-1/4 + -1/4*sqrt5))",
+     "whole interval (every chord through one corner: the scaled vertex figure)"
+    ],
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "b",
+     "((1/4 + 1/4*sqrt5), 1)",
+     "whole interval (every chord through one corner: the scaled vertex figure)"
+    ]
+   ]
+  },
+  {
+   "chord2": "(5/2 + -1/2*sqrt5)",
+   "neighbours": 12,
+   "chords": 720,
+   "hits": []
+  },
+  {
+   "chord2": "2",
+   "neighbours": 30,
+   "chords": 1800,
+   "hits": []
+  },
+  {
+   "chord2": "(3/2 + 1/2*sqrt5)",
+   "neighbours": 12,
+   "chords": 720,
+   "hits": []
+  },
+  {
+   "chord2": "3",
+   "neighbours": 20,
+   "chords": 1200,
+   "hits": [
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "b",
+     "(-1, (-1/4 + -1/4*sqrt5))",
+     "whole interval (every chord through one corner: the scaled vertex figure)"
+    ],
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "b",
+     "((1/4 + 1/4*sqrt5), 1)",
+     "whole interval (every chord through one corner: the scaled vertex figure)"
+    ]
+   ]
+  },
+  {
+   "chord2": "(5/2 + 1/2*sqrt5)",
+   "neighbours": 12,
+   "chords": 720,
+   "hits": []
+  },
+  {
+   "chord2": "4",
+   "neighbours": 1,
+   "chords": 60,
+   "hits": []
+  }
+ ],
+ "120": [
+  {
+   "class": "{5/2,3,3}",
+   "chord2": "(14 + 6*sqrt5)",
+   "hits": [
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "a",
+     "(-3/2 + -1/2*sqrt5)",
+     "corner height (extreme: the hyperplane supports the corner set)"
+    ],
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "a",
+     "(3/2 + 1/2*sqrt5)",
+     "corner height (extreme: the hyperplane supports the corner set)"
+    ]
+   ]
+  },
+  {
+   "class": "control: 120-cell edges",
+   "chord2": "(14 + -6*sqrt5)",
+   "hits": [
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "a",
+     "(-3/2 + -1/2*sqrt5)",
+     "corner height (extreme: the hyperplane supports the corner set)"
+    ],
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "a",
+     "(0 + -1*sqrt5)",
+     "corner height"
+    ],
+    [
+     "Lesser Golden Cut Great Icosahedron",
+     "a",
+     "(1/2 + -1/2*sqrt5)",
+     "corner height"
+    ],
+    [
+     "Lesser Golden Cut Great Icosahedron",
+     "a",
+     "(-1/2 + 1/2*sqrt5)",
+     "corner height"
+    ],
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "a",
+     "(0 + 1*sqrt5)",
+     "corner height"
+    ],
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "a",
+     "(3/2 + 1/2*sqrt5)",
+     "corner height (extreme: the hyperplane supports the corner set)"
+    ],
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "a",
+     "((-3/2 + -1/2*sqrt5), (0 + -1*sqrt5))",
+     "whole interval (no common corner)"
+    ],
+    [
+     "Greater Golden Cut Small Stellated Dodecahedron",
+     "a",
+     "(-3/2 + -3/10*sqrt5)",
+     "interval"
+    ],
+    [
+     "Greater Golden Cut Great Dodecahedron",
+     "a",
+     "(-3/2 + -1/10*sqrt5)",
+     "interval"
+    ],
+    [
+     "Greater Golden Cut Great Dodecahedron",
+     "a",
+     "(-3/4 + -1/4*sqrt5)",
+     "interval"
+    ],
+    [
+     "Greater Golden Cut Great Dodecahedron",
+     "a",
+     "(3/4 + 1/4*sqrt5)",
+     "interval"
+    ],
+    [
+     "Greater Golden Cut Great Dodecahedron",
+     "a",
+     "(3/2 + 1/10*sqrt5)",
+     "interval"
+    ],
+    [
+     "Greater Golden Cut Small Stellated Dodecahedron",
+     "a",
+     "(3/2 + 3/10*sqrt5)",
+     "interval"
+    ],
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "a",
+     "((0 + 1*sqrt5), (3/2 + 1/2*sqrt5))",
+     "whole interval (no common corner)"
+    ]
+   ]
+  },
+  {
+   "class": "control: 98.18-degree class",
+   "chord2": "(18 + -6*sqrt5)",
+   "hits": [
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "a",
+     "(-3/2 + -1/2*sqrt5)",
+     "corner height (extreme: the hyperplane supports the corner set)"
+    ],
+    [
+     "Greater Golden Cut Great Icosahedron",
+     "a",
+     "(3/2 + 1/2*sqrt5)",
+     "corner height (extreme: the hyperplane supports the corner set)"
+    ],
+    [
+     "Lesser Golden Cut Great Icosahedron",
+     "a",
+     "(-25/22 + -13/22*sqrt5)",
+     "interval"
+    ],
+    [
+     "Lesser Golden Cut Small Stellated Dodecahedron",
+     "a",
+     "(-6/5 + -3/5*sqrt5)",
+     "interval"
+    ],
+    [
+     "Lesser Golden Cut Great Stellated Dodecahedron",
+     "b",
+     "(-7/6 + -1/2*sqrt5)",
+     "interval"
+    ],
+    [
+     "Lesser Golden Cut Great Icosahedron",
+     "a",
+     "(25/22 + 13/22*sqrt5)",
+     "interval"
+    ],
+    [
+     "Lesser Golden Cut Small Stellated Dodecahedron",
+     "a",
+     "(6/5 + 3/5*sqrt5)",
+     "interval"
+    ],
+    [
+     "Lesser Golden Cut Great Stellated Dodecahedron",
+     "b",
+     "(7/6 + 1/2*sqrt5)",
+     "interval"
+    ]
+   ]
+  }
+ ],
+ "degenerate_intervals": [
+  [
+   "600-cell corners, chord^2 1 (20 neighbours)",
+   [
+    "Greater Golden Cut Great Icosahedron",
+    "b"
+   ],
+   "-1",
+   "(-1/4 + -1/4*sqrt5)",
+   true
+  ],
+  [
+   "600-cell corners, chord^2 1 (20 neighbours)",
+   [
+    "Greater Golden Cut Great Icosahedron",
+    "b"
+   ],
+   "(1/4 + 1/4*sqrt5)",
+   "1",
+   true
+  ],
+  [
+   "600-cell corners, chord^2 3 (20 neighbours)",
+   [
+    "Greater Golden Cut Great Icosahedron",
+    "b"
+   ],
+   "-1",
+   "(-1/4 + -1/4*sqrt5)",
+   true
+  ],
+  [
+   "600-cell corners, chord^2 3 (20 neighbours)",
+   [
+    "Greater Golden Cut Great Icosahedron",
+    "b"
+   ],
+   "(1/4 + 1/4*sqrt5)",
+   "1",
+   true
+  ],
+  [
+   "control: 120-cell edges",
+   [
+    "Greater Golden Cut Great Icosahedron",
+    "a"
+   ],
+   "(-3/2 + -1/2*sqrt5)",
+   "(0 + -1*sqrt5)",
+   true
+  ],
+  [
+   "control: 120-cell edges",
+   [
+    "Greater Golden Cut Great Icosahedron",
+    "a"
+   ],
+   "(0 + 1*sqrt5)",
+   "(3/2 + 1/2*sqrt5)",
+   true
+  ]
+ ]
+}

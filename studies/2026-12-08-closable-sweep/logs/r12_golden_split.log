@@ -1,0 +1,39 @@
+PASS control: #48 network at the golden point: all 8 fully padded icosahedra and 8 Unborns convex (Icosaxes, Unborn Axes)
+PASS control: #48 Theorem 2 by the feasible-region test: for the AXE round the central icosahedron the only cut point compatible with convex neighbours is the golden point ([(1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True)])
+PASS control: #48 Theorem 2 reproduced: for every AXE whose four neighbours are present the shared-face planes pass through its golden point and have rank 3 (AXE: 162, through: 162, ranks {2: 60, 3: 60, 0: 27, 1: 15})
+PASS control must fail: #48 network at t = 4/5: fully padded icosahedra not convex (#48 Table 1: 86.9%)
+  [12s]
+  [Lotus seed (12 icosahedra + small centre + 60 AXE + 20 FUJI + 20 CLEO)] t = (-1/2 + 1/2*sqrt5): 60 AXE; faces with no neighbour (cluster surface): 0
+     AXE kind x30: long-edge faces on ('outer', 'outer'), 1/phi-edge faces on ('hex-pyramid', 'hex-pyramid')
+     AXE kind x30: long-edge faces on ('outer', 'outer'), 1/phi-edge faces on ('needle', 'needle')
+     padded outer: {'pieces': 12, 'convex': 0, 'min fill of hull': 0.98395, 'pyramids each': [10]}
+     padded hex-pyramid: {'pieces': 20, 'convex': 20, 'min fill of hull': 1.0, 'pyramids each': [3]}
+     padded needle: {'pieces': 20, 'convex': 20, 'min fill of hull': 1.0, 'pyramids each': [3]}
+     feasible cut points for an AXE with neighbours ('hex-pyramid', 'hex-pyramid', 'outer', 'outer'): the golden point only; golden point compatible: True  (12 half-spaces)
+     feasible cut points for an AXE with neighbours ('needle', 'needle', 'outer', 'outer'): 4 vertices; golden point compatible: True  (4 half-spaces)
+     shared-face constraints through the golden point: 60/60 AXE; ranks {3: 30, 0: 30}; every padded piece convex: False  [14s]
+  [Lotus seed 63 (dodecahedron + 12 J11 + 30 AXE + 20 FUJI, DICTO's build)] t = (-1/2 + 1/2*sqrt5): 30 AXE; faces with no neighbour (cluster surface): 0
+     AXE kind x30: long-edge faces on ('J11', 'J11'), 1/phi-edge faces on ('FUJI', 'FUJI')
+     padded J11: {'pieces': 12, 'convex': 12, 'min fill of hull': 1.0, 'pyramids each': [5]}
+     padded FUJI: {'pieces': 20, 'convex': 20, 'min fill of hull': 1.0, 'pyramids each': [3]}
+     feasible cut points for an AXE with neighbours ('FUJI', 'FUJI', 'J11', 'J11'): the golden point only; golden point compatible: True  (12 half-spaces)
+     shared-face constraints through the golden point: 30/30 AXE; ranks {3: 30}; every padded piece convex: True  [15s]
+  [Crown star with pentagram crowns (icosidodecahedron + 20 icosahedra + 12 J2 + 120 AXE + 60 CLEO + 12 small J2)] t = (-1/2 + 1/2*sqrt5): 120 AXE; faces with no neighbour (cluster surface): 60
+     AXE kind x60: long-edge faces on ('J2', 'ico'), 1/phi-edge faces on ('CLEO', 'CLEO')
+     AXE kind x60: long-edge faces on ('ico', 'ico'), 1/phi-edge faces on ('CLEO', 'outside')
+     padded J2: {'pieces': 12, 'convex': 0, 'min fill of hull': 0.915353, 'pyramids each': [5]}
+     padded ico: {'pieces': 20, 'convex': 0, 'min fill of hull': 0.980601, 'pyramids each': [9]}
+     padded CLEO: {'pieces': 60, 'convex': 60, 'min fill of hull': 1.0, 'pyramids each': [3]}
+     feasible cut points for an AXE with neighbours ('CLEO', 'CLEO', 'J2', 'ico'): 4 vertices; golden point compatible: True  (4 half-spaces)
+     feasible cut points for an AXE with neighbours ('CLEO', 'ico', 'ico'): 5 vertices; golden point compatible: True  (6 half-spaces)
+     shared-face constraints through the golden point: 120/120 AXE; ranks {0: 120}; every padded piece convex: False  [17s]
+PASS Lotus seed 63 (DICTO's build): at the golden point every padded J11 and FUJI is convex, and for every AXE the golden point is the only cut point compatible with convex neighbours (shared-face planes of rank 3; #48 Theorem 2 for this cluster)
+PASS Lotus seed (12 icosahedra + small centre + 60 AXE + 20 FUJI + 20 CLEO): AXE with their 1/phi-edge faces on needle pieces (30 of 60) cut at t = 1/phi^2, the others at the golden point 1/phi: every padded piece convex: [('outer', 12, 12), ('hex-pyramid', 20, 20), ('needle', 20, 20)]
+     exact convexity with those AXE cut at other points of the axis: {'0.0000000': (False, {'outer': 12, 'hex-pyramid': 20, 'needle': 0}), '0.2500000': (False, {'outer': 12, 'hex-pyramid': 20, 'needle': 0}), '0.3819650': (False, {'outer': 12, 'hex-pyramid': 20, 'needle': 0}), '0.3819670': (False, {'outer': 0, 'hex-pyramid': 20, 'needle': 20}), '0.5000000': (False, {'outer': 0, 'hex-pyramid': 20, 'needle': 20}), '0.6180340': (False, {'outer': 0, 'hex-pyramid': 20, 'needle': 20}), '0.7500000': (False, {'outer': 0, 'hex-pyramid': 20, 'needle': 20}), '1.0000000': (False, {'outer': 0, 'hex-pyramid': 20, 'needle': 20})}
+PASS Lotus seed (12 icosahedra + small centre + 60 AXE + 20 FUJI + 20 CLEO): on the axis, every other tested cut point (0, 1/4, 1/phi^2 -+ 10^-6, 1/2, 1/phi, 3/4, 1; exact) leaves some padded piece not convex (a proof of uniqueness along the whole axis is not attempted here)
+PASS Crown star with pentagram crowns (icosidodecahedron + 20 icosahedra + 12 J2 + 120 AXE + 60 CLEO + 12 small J2): AXE with their 1/phi-edge faces on CLEO pieces (120 of 120) cut at t = 1/phi^2, the others at the golden point 1/phi: every padded piece convex: [('J2', 12, 12), ('ico', 20, 20), ('CLEO', 60, 60)]
+     exact convexity with those AXE cut at other points of the axis: {'0.0000000': (False, {'J2': 12, 'ico': 20, 'CLEO': 0}), '0.2500000': (False, {'J2': 12, 'ico': 20, 'CLEO': 0}), '0.3819650': (False, {'J2': 12, 'ico': 20, 'CLEO': 0}), '0.3819670': (False, {'J2': 0, 'ico': 0, 'CLEO': 60}), '0.5000000': (False, {'J2': 0, 'ico': 0, 'CLEO': 60}), '0.6180340': (False, {'J2': 0, 'ico': 0, 'CLEO': 60}), '0.7500000': (False, {'J2': 0, 'ico': 0, 'CLEO': 60}), '1.0000000': (False, {'J2': 0, 'ico': 0, 'CLEO': 60})}
+PASS Crown star with pentagram crowns (icosidodecahedron + 20 icosahedra + 12 J2 + 120 AXE + 60 CLEO + 12 small J2): on the axis, every other tested cut point (0, 1/4, 1/phi^2 -+ 10^-6, 1/2, 1/phi, 3/4, 1; exact) leaves some padded piece not convex (a proof of uniqueness along the whole axis is not attempted here)
+     Lotus seed 63, padded J11: 16 corners, 16 faces {3: 10, 5: 6}, volume (15/16 + 23/48*sqrt5)
+     Lotus seed 63, padded FUJI: 10 corners, 7 faces {3: 3, 5: 3, 6: 1}, volume (11/48 + 1/16*sqrt5)
+FINAL ok
