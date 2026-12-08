@@ -11,17 +11,9 @@ p.refs{font-size:8.6pt}</style>
 <img class="watermark" src="../dicto-logo.png" alt="">
 <img class="logo" src="../dicto-logo.png" alt="DICTO">
 <h1>Four Cells Build Every Ice Stacking<br><span style="font-size:0.72em;font-weight:normal">DICTO Heptahedra, a Keep-and-Swap Rule, and a Key That Fits Only the Contacts of Real Ice</span></h1>
-<div class="meta"><b>DICTO</b> · draft, 8 December 2026 · with Claude (Anthropic).</div>
-<div class="status"><b>Status (draft notes, deleted at publication).</b> Revised 8 Dec after the referee report (items 2, 4–7, 12–15, 23–25).
-Exact now: Theorem 1 by exhaustive enumeration with a distance certificate (<code>exact_census.py</code>); the mid-plane coverage 1 and 3/4;
-the key defined on real corners (<code>exact_key.py</code>; the earlier abstract check <code>ice_key_check.py</code> passed by construction and is
-no longer used); the keyed heptahedron count redone for the new key (<code>exact_kinds_key2.py</code>). Still open or sampled: (1) the
-rigidity question of §5 (open, stated as such); (2) the real-contact check of the key covers all 57 sideways bonds of one 32-layer random
-stacking (the matching check over all pairs is complete); (3) the filling of the vertex stars by further heptahedra is checked by sampling only
-(study 2026-12-08-gap-pilot); (4) the eclipsed/staggered remark of §3 is classical and was seen on one 40-layer sample; (5) Lean: Palomar
-comparator setup not done; (6) referee re-review and DICTO's read. Figures 2, 3, 4, 6, 7 added 8 Dec (DICTO: more figures), each from an exact script
-<code>figs_v2_*.py</code> ending in FINAL ok; Figure 2 caption (now Figure 5) reworded to the away/toward key; "vertex stars" for the cut-off corners. Study <code>2026-12-07-ice-heptahedra</code>; Lean <code>DictoIce</code>
-(Mathlib v4.35.0-rc2), builds, axioms <code>propext</code> only.</div>
+<div class="meta">
+<b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
+Paper #131 · Version 1 · 8 December 2026 · DICTO DOI: 10.5281/zenodo.24962889 (all versions: 10.5281/zenodo.24962888) · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-ice-stacking-lean (commit LEANCOMMIT, fixed) · with Claude (Anthropic).</div>
 
 <p><b>Known, new, and the question.</b> Ordinary ice is a stack of puckered layers of hexagonal rings, each layer placed on the one below in
 one of two ways: hexagonal stacking (ice Ih) or cubic stacking (ice Ic). Ice crystallised from supercooled water, and ice grown from the
@@ -85,8 +77,7 @@ and the solid built in the bipyramid of edge 1, one similarity of ratio 2/3 carr
 <p><i>Evidence.</i> Exact similarity found and verified on all 15 corners (<code>exact_same.py</code>); Figure 3 shows the two side by side. The hexagonal cell is therefore exactly
 three heptahedra of the bipyramid, with no pits. The other cells are not made of heptahedra in this way: coned from the centre and cut as in
 #126, a cell's heptahedra fill 8/9 of it; the cut-off corners form small vertex stars (the star law of #126), which are filled by
-further copies of the same heptahedra: the shell build grown from the cell centre fills all space exactly (Proposition 3 of the central
-paper), its filling pieces crossing the cell's faces.</p>
+further copies of the same heptahedra: the shell build grown from the cell centre fills all space exactly (Proposition 3 of #130 [16]), its filling pieces crossing the cell's faces.</p>
 <figure><img src="figures/figs_v2_three.png" alt=""><figcaption>Figure 3. Left: the hexagonal-ice oxygen cell (a = 1; faces coloured as in
 Figure 1). Right: DICTO's three-heptahedra solid, the three heptahedra round one apex of the triangular bipyramid of edge 1 (dashed), carried
 by the rotation part of the exact similarity of Theorem 2 so that both panels share one orientation and one scale: the solid is the cell
@@ -204,7 +195,7 @@ zinc blende and wurtzite, and of hexagonal silicon and germanium. Close-packed m
 trapezo-rhombic dodecahedra). Hydrogen positions and real distortions from the ideal geometry are outside this paper. At high pressure the
 picture changes: in ice VII (found as inclusions in natural diamonds [5]) the oxygens lie on two interpenetrating diamond networks, together a
 body-centred cubic arrangement, so every oxygen cell is the truncated octahedron, the Voronoi cell of the bcc lattice, which the #126 cut
-divides into two kinds of DICTO heptahedron instead of eight (the bcc entry of the census in the central paper; study
+divides into two kinds of DICTO heptahedron instead of eight (the bcc entry of the census in #130 [16]; study
 2026-12-07-parallelohedra-map, bcc_hepta.py).</p>
 
 <h2>Contributions</h2>
