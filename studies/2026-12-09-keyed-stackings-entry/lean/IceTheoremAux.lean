@@ -129,7 +129,7 @@ theorem ice_main (hP : KeyedPacking τ M) (hτ : ∀ i, τ i ∈ iceCells) (hC :
   -- every copy sits at an atom
   have hall : ∀ k, ∃ j m n up, SitsI τ M Ψ k (iceSite Up j m n up) (WP Up j up) := by
     intro k
-    set y := Ψ.inv (M k 0)
+    set y := Ψ.inverse (M k 0)
     obtain ⟨j, m, n, up, hnear⟩ := exists_nearest_ice Up y
     set s := iceSite Up j m n up
     obtain ⟨i, hi⟩ := hsite j m n up

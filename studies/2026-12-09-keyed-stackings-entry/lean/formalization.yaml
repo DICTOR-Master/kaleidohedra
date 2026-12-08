@@ -30,24 +30,25 @@ classification:
   msc2020: ["52C22", "05B45", "82D25"]
 
 sources:
-  - title: "A Key for the Close-Packed Stackings (paper #133; Theorems 2 and 6)"
+  - title: "A Key for the Close-Packed Stackings (paper #133; counts of Theorem 2; Theorem 6)"
     authors:
       - "DICTO"
-    id: "doi:10.5281/zenodo.24973585"
+    id: "doi:10.5281/zenodo.24973586"
     type: "paper"
-    location: "https://doi.org/10.5281/zenodo.24973585"
+    location: "https://doi.org/10.5281/zenodo.24973586"
     relationship: "formalizes"
     note: >-
-      Theorem 2 (the placement census, with the counts) and Theorem 6 (with a
-      faithful key every face-to-face tiling by the keyed cells is a
-      close-packed stacking, the cell types following the letters) are
-      formalised from the exact cells, including the geometric steps (1)-(3)
-      that the earlier Lean entry took as hypotheses. Not formalised: the
-      converse (every stacking occurs), the stretched lattices (Theorems 4-5),
-      the heptahedra and the Bain path.
+      Of Theorem 2, the counts (1368 placements, 936 tilted, 432 admitted by
+      the key, none tilted); Theorem 6, first sentence, at the ideal ratio
+      (with a faithful key every face-to-face tiling by the keyed cells is a
+      close-packed stacking, the cell types following the letters), with its
+      proof steps (1)-(3), which the earlier Lean entry took as hypotheses.
+      Not formalised: the second sentence (every word occurs, the converse,
+      the papers' statement), the stretched lattices (Theorems 4-5), the
+      heptahedra and the Bain path.
     license: "CC-BY-SA-4.0"
     author_endorsement: "participated"
-  - title: "Four Cells Build Every Ice Stacking (paper #131; Section 5, the key; rigidity of the keyed cells)"
+  - title: "Four Cells Build Every Ice Stacking (paper #131, Version 1; Section 5, the keyed cells)"
     authors:
       - "DICTO"
     id: "doi:10.5281/zenodo.24962889"
@@ -56,20 +57,35 @@ sources:
     relationship: "formalizes"
     note: >-
       The four keyed oxygen cells and the published key are formalised as
-      exact data; the rigidity of the keyed cells (every face-to-face tiling by
-      them is an ice stacking; proved by exact computation in DICTO's study of
-      8 December 2026, destined for the paper's next version) is formalised in
-      full, including the exclusion of the 24 eclipsed placements. Not
-      formalised: the converse, the similarity with the heptahedra, the counts
-      of heptahedra.
+      exact data. Version 1 left the rigidity of the keyed cells open
+      (Section 5); it is proved here (every face-to-face tiling by them is an
+      ice stacking), including the exclusion of the 24 eclipsed placements.
+      Not formalised: that every stacking occurs (the papers' statement),
+      that the cells are the Voronoi cells (the paper's Theorem 1), the
+      similarity with the heptahedra, the counts of heptahedra.
     license: "CC-BY-SA-4.0"
     author_endorsement: "participated"
 
-related_formalizations: []
+related_formalizations:
+  - id: "https://github.com/DICTOR-Master/dicto-ice-stacking-lean"
+    relationship: "other"
+    note: >-
+      DICTO's earlier ice entry (commit d83aeb7): the keep-and-swap labellings
+      on the bond graph of a prescribed stacking. This entry proves from the
+      cells' coordinates what that entry assumed (the stacking and its bond
+      graph).
+  - id: "https://github.com/DICTOR-Master/dicto-metal-stacking-lean"
+    relationship: "other"
+    note: >-
+      DICTO's earlier metal entry (commit cf5b069): the combinatorial core of
+      #133 Theorem 6 with the contact geometry as hypotheses. This entry
+      proves those hypotheses from the cells' coordinates.
 
 status:
   scope: >-
-    Formalised (26 compared theorems): metal_census, ice_census (a motion
+    Formalised (28 compared theorems): cells_corners_on_faces (sanity of the
+    data); ice_eclipsed (48 placements admitted on bare hexagons, 24 of them
+    excluded geometrically); metal_census, ice_census (a motion
     carries the corners of one face onto another iff it is a listed
     placement); metal_counts_* and ice_counts_* (exact counts per pair of
     cells); metal_contact, ice_contact (contacts in a keyed packing are
@@ -77,8 +93,11 @@ status:
     (keyed face-to-face packings are stackings). Modelling: face-to-face is
     stated as faces coinciding corner for corner; the cell of a site in the
     conclusions is the local cell against the sites within squared distance
-    1 (metals) or 25/24 (ice), whose equality with the full Voronoi cell is
-    not formalised. Not formalised: the converse, every stacking occurs.
+    1 (metals) or 25/24 (ice), whose equality with the Voronoi cell is
+    the papers' computation, not formalised. Not formalised: that every
+    stacking occurs (the papers' statement); no keyed packing is constructed
+    in Lean (existence rests on the papers and on DICTO's exact Python
+    replays of the true contacts).
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -94,7 +113,7 @@ automation:
         checked in Lean by the kernel), compiling with Lake against Mathlib
         v4.35.0-rc2 on a Linux workstation.
       cost:
-        wall_time: "9-10 December 2026"
+        wall_time: "9 December 2026"
         spend_usd: "subscription-based"
         hardware: "local Linux workstation"
       prompting_notes: >-

@@ -84,6 +84,25 @@ Lake's parallel jobs); axioms 26/26 standard; comparator 1040 s, con-ron, NanoDa
 5/5 comparator controls rejected; compare_statements ok; 5/5 expected-fail checks fail (keyless tilted placements
 exist, the key alone admits eclipsed placements, a changed count, letters flipped/swapped); git clean.
 
+## Interest-check fixes (Fable's check of 8dcc50b, coordinator 9-10 Dec) — DONE
+M2(a) compared `cells_corners_on_faces` (every corner of every face in its cell and on its face's plane, kernel-checked).
+M2(b) not built (a KeyedPacking witness needs the disjointness of all cells, i.e. the Voronoi machinery of the
+converse); README and yaml say that existence rests on the papers and the exact Python replays, naming the logs.
+M3 build.sh (machine details) removed and history squashed to one commit, 49a2abd (helper kept outside the repo).
+S1 #133 cited by its version DOI 10.5281/zenodo.24973586. S2 "#133 Theorem 6, first sentence, ideal ratio, proof steps
+(1)-(3)"; yaml: Theorem 2 only the counts. S3 compared `ice_eclipsed` (48 admitted on bare hexagons, 24 excluded):
+`excluded` and its helpers moved into the statement block (Motion.inv renamed `inverse` in the library to avoid a name
+clash). S4 converse and Voronoi wording ("the papers' statement/computation, not formalised"; for packings the converse
+needs disjointness against all sites, not covering). S5 "Why it is of interest" leads with the mathematics, review quoted
+once; related_formalizations lists the two earlier entries. S6 Jagodzinski, Zhdanov, Ramsdell in full (from #131
+refs [1], [2]); no new sources opened. S7 wall_time 9 Dec; CI comment and README memory as recorded (7.1 GB largest
+process). M1 wording until #131 v2: "#133 states this as Theorem 6; for ice, #131 v1 left it open (§5) and it is proved
+here". O1/O2: not identified in the message I received; not done.
+
+**Gate A at 49a2abd: FINAL ok** (logs/ks-gateA2.log): metadata, sources (Challenge 841 lines), no native_decide; clean
+build 183 s (largest process 7.1 GB, cage peak 24.3 GB); axioms 28/28 standard; comparator 1053 s, con-ron, NanoDa and
+Lean kernel accept; 7/7 comparator controls rejected; compare_statements ok; 5/5 expected-fail checks fail; git clean.
+
 ## Modelling notes (stated in README and formalization.yaml)
 - Face-to-face = every face of every copy is a face of another copy corner for corner (corner sets coincide); the
   topological definition and the step from it are not formalised. Covering is not used (theorems hold for packings).

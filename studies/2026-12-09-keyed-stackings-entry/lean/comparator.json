@@ -2,6 +2,7 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
+    "KeyedStackings.cells_corners_on_faces",
     "KeyedStackings.metal_census",
     "KeyedStackings.metal_counts_rd_rd",
     "KeyedStackings.metal_counts_rd_trd",
@@ -26,6 +27,7 @@
     "KeyedStackings.ice_counts_ch_hh",
     "KeyedStackings.ice_counts_ch_hc",
     "KeyedStackings.ice_counts_ch_ch",
+    "KeyedStackings.ice_eclipsed",
     "KeyedStackings.ice_contact",
     "KeyedStackings.ice_tiling_is_stacking"
   ],

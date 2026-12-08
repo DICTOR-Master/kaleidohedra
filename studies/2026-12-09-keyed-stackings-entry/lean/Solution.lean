@@ -1,5 +1,6 @@
 module
 
+public import KeyedStackings.CellFacts
 public import KeyedStackings.MetalTheorem
 public import KeyedStackings.IceTheorem
 public import KeyedStackings.IceCounts1
@@ -15,6 +16,12 @@ the proofs are in the library `KeyedStackings` (see README.md).
 -/
 
 namespace KeyedStackings
+
+/-- **The cell data are consistent.** Every corner of every face of the six cells lies in the cell and on the
+bisector plane of its face. -/
+theorem cells_corners_on_faces : ∀ A ∈ [rd, trd, iceCC, iceHH, iceHC, iceCH], ∀ f ∈ A.faces, ∀ c ∈ f.corners,
+    c.toE ∈ A.set ∧ 2 * gR f.nu.toE c.toE = gR f.nu.toE f.nu.toE := by
+  exact cells_corners_on_faces'
 
 /-- **Census (close-packed cells).** A motion carries the corners of face `g` of one cell onto the corners of face
 `f` of another exactly when it is one of the listed placements. -/
@@ -133,6 +140,12 @@ theorem ice_counts_ch_hc :
 theorem ice_counts_ch_ch :
     ((allPlacements iceCH iceCH).length, (allAdmitted iceCH iceCH).length) = (360, 180) := by
   exact ice_counts_ch_ch'
+
+/-- **The eclipsed placements of ice.** The key admits 48 placements of an ice cell on the bare hexagons of the
+ice cells; exactly 24 of them are excluded (some triangle face of the cell is such that every placement of any ice
+cell on it overlaps the placed cell); the other 24 are the true contacts. -/
+theorem ice_eclipsed : (bareHexagonFlags.length, (bareHexagonFlags.filter id).length) = (48, 24) := by
+  exact ice_eclipsed'
 
 /-- **Contacts (ice cells).** In a keyed face-to-face packing by copies of the four keyed oxygen cells, every face
 `f` of every copy `i` is covered by a face `g` of another copy `j`, placed by an admitted placement. -/

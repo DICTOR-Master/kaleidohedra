@@ -222,7 +222,7 @@ theorem metal_main (hP : KeyedPacking τ M) (hτ : ∀ i, τ i = rd ∨ τ i = t
     exact ⟨i, by rw [← e]; exact hi⟩
   have hall : ∀ j, ∃ k m n, Sits τ M Ψ j (metalSite P k m n) (W k) := by
     intro j
-    set z := Ψ.inv (M j 0)
+    set z := Ψ.inverse (M j 0)
     obtain ⟨k, m, n, hd⟩ := near_site P z
     set s := metalSite P k m n
     obtain ⟨i, hi⟩ := hsite k m n
@@ -239,7 +239,7 @@ theorem metal_main (hP : KeyedPacking τ M) (hτ : ∀ i, τ i = rd ∨ τ i = t
       rwa [kw_invol (hWin k), add_sub_cancel] at this
     -- inside copy j
     have hin2 : Ψ Q ∈ interior (M j '' (τ j).set) := by
-      set u := (M j).inv (Ψ Q)
+      set u := (M j).inverse (Ψ Q)
       have hu : M j u = Ψ Q := (M j).apply_inv_apply _
       have hz : M j 0 = Ψ z := (Ψ.apply_inv_apply _).symm
       have hgu : gR u u < 1 / 4 := by

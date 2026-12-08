@@ -7,9 +7,10 @@ public import Mathlib
 /-!
 # Keyed cells force the stackings: ice and the close-packed metals
 
-Sources: DICTO, *A Key for the Close-Packed Stackings*, paper #133 (Theorems 2 and 6), DICTO DOI:
-10.5281/zenodo.24973585; DICTO, *Four Cells Build Every Ice Stacking*, paper #131 (Section 5, the key, and the
-rigidity of the keyed cells, study of 8 December 2026), DICTO DOI: 10.5281/zenodo.24962889.
+Sources: DICTO, *A Key for the Close-Packed Stackings*, paper #133 (the counts of Theorem 2; Theorem 6, first sentence,
+ideal ratio, proof steps (1)-(3)), DICTO DOI: 10.5281/zenodo.24973586; DICTO, *Four Cells Build Every Ice Stacking*,
+paper #131, Version 1 (the four keyed oxygen cells and their key, Section 5), DICTO DOI: 10.5281/zenodo.24962889.
+#133 states the rigidity as Theorem 6; for ice, #131 v1 left it open (Section 5) and it is proved here.
 
 **Frame.** A point `x : E3` is the real point `(x₀, √3 x₁, √(2/3) x₂)`; the Euclidean inner product of real points is
 `gR`, with Gram matrix `G = diag(1, 3, 2/3)`. Exact data are integer vectors `V3` in units of `1/24` (`V3.toE`). In
@@ -46,14 +47,18 @@ close-packed stacking and the oxygen atoms of the ice stacking (upper atom at he
 `|s' - s|² ≤ ρ`; for the close packings `ρ = 1` (the twelve nearest neighbours), for ice `ρ = 25/24` (the sites
 across the faces of the oxygen cell, and some redundant ones).
 
-**Informal statements.** *Census*: `metal_census`, `ice_census`. *Counts*: `metal_counts_*` (1368 placements of one
+**Informal statements.** *Sanity of the data*: `cells_corners_on_faces` (every corner of every face lies in the cell
+and on its face's bisector plane). *Census*: `metal_census`, `ice_census`. *Counts*: `metal_counts_*` (1368 placements of one
 close-packed cell on another, 936 tilted, 432 admitted, none admitted tilted), `ice_counts_*` (3696 placements,
 1464 admitted). *Contacts*: `metal_contact`, `ice_contact`: in any keyed face-to-face packing every face of every copy
 is covered by another copy placed by an admitted placement. *The stackings are forced*: `metal_tiling_is_stacking`,
 `ice_tiling_is_stacking`: every keyed face-to-face packing by these cells is, up to a motion `Φ`, the cell complex
 of a stacking: every copy is `Φ` of the cell of a site (of the right letters), and each site's cell is exactly one
 copy. For ice this includes that the 24 placements the key admits on the bare hexagons but which occur in no stacking
-(two c-cells eclipsed) cannot occur in a packing: a copy covering an adjacent triangle would overlap.
+(two c-cells eclipsed) cannot occur in a packing: a copy covering an adjacent triangle would overlap; `ice_eclipsed`
+counts them (48 admitted on bare hexagons, 24 excluded). That every stacking occurs (the converse) is the papers'
+statement, not formalised here; that `localCell` is the Voronoi cell of the site is the papers' computation (#131
+Theorem 1; classical for close packings), also not formalised.
 -/
 
 namespace KeyedStackings
@@ -625,7 +630,69 @@ def iceCellOf (l : Bool × Bool) : Cell :=
   | (true, false) => iceHC
   | (false, true) => iceCH
 
+/-! ## The exclusion of a placement (ice) -/
+
+/-- the identity motion -/
+def idI : RMotion := ⟨M3.one, ⟨0, 0, 0⟩, 1⟩
+
+/-- the point `Z / d` (units of `1/24`) lies strictly inside the cell -/
+def strictIn (c : Cell) (Z : V3) (d : ℕ) : Bool :=
+  c.faces.all fun φ => decide (2 * φ.nu.g Z < (d : ℤ) * φ.nu.g φ.nu)
+
+/-- the image of the point `Z / d` under `p` lies strictly inside the cell -/
+def strictInImage (A : Cell) (p : RMotion) (Z : V3) (d : ℕ) : Bool :=
+  A.faces.all fun φ =>
+    decide (p.q * (2 * φ.nu.g ((p.N.app Z).add (p.t.smul d)) - p.q * d * φ.nu.g φ.nu) < 0)
+
+/-- `6 G⁻¹` -/
+def gInvM : M3 := ⟨⟨6, 0, 0⟩, ⟨0, 2, 0⟩, ⟨0, 0, 9⟩⟩
+/-- `3 G` -/
+def g3M : M3 := ⟨⟨3, 0, 0⟩, ⟨0, 9, 0⟩, ⟨0, 0, 2⟩⟩
+
+/-- transpose -/
+def M3.tr (A : M3) : M3 := M3.ofCols A.r0 A.r1 A.r2
+
+/-- the inverse of a motion with `Lᵀ G L = G`: `x ↦ G⁻¹ Lᵀ G (x - T)` -/
+def RMotion.inv (p : RMotion) : RMotion :=
+  let A := gInvM.mul (p.N.tr.mul g3M)
+  ⟨A.smul p.q, (A.app p.t).smul (-1), 18 * p.q * p.q⟩
+
+/-- a bond face: not a triangle -/
+def isBond (f : Face) : Bool := f.cls != 4
+
+/-- the point `Z / d` lies strictly inside the image under `p` of the cell `B` (checked through the inverse) -/
+def strictInMotion (B : Cell) (p : RMotion) (Z : V3) (d : ℕ) : Bool :=
+  (p.comp p.inv).same idI && strictInImage B p.inv Z d
+
+/-- the witness point two thirds of the way from the atom of `p`'s cell to the atom of `q`'s cell, as `Z / d` -/
+def witness2 (p q : RMotion) : V3 × ℤ := ((p.t.smul q.q).add (q.t.smul (2 * p.q)), 3 * p.q * q.q)
+
+/-- the witness normalised to a positive denominator -/
+def witnessN (p q : RMotion) : V3 × ℕ :=
+  let w := witness2 p q
+  if 0 < w.2 then (w.1, w.2.toNat) else (w.1.smul (-1), (-w.2).toNat)
+
+/-- **Exclusion of a placement `p` of `B` on the cell `A`**: some triangle face `t` of `A` is such that every admitted
+placement `q` of any ice cell `C` on `t` has its atom elsewhere than `p`'s and a point strictly inside both placed
+cells. In a packing the copy covering `t` would overlap the copy placed by `p`. -/
+def excluded (A B : Cell) (p : RMotion) : Bool :=
+  A.faces.any fun t => t.cls == 4 && iceCells.all fun C => C.faces.all fun g' => (admitted t g').all fun q =>
+    q.t.smul p.q != p.t.smul q.q && 0 < (witnessN p q).2 &&
+      strictInMotion B p (witnessN p q).1 (witnessN p q).2 && strictInMotion C q (witnessN p q).1 (witnessN p q).2
+
+/-- for every admitted placement of an ice cell on a bare hexagon (class `2`) of an ice cell: is it excluded? -/
+def bareHexagonFlags : List Bool :=
+  iceCells.flatMap fun A => A.faces.flatMap fun f =>
+    if f.cls = 2 then iceCells.flatMap fun B => B.faces.flatMap fun g => (admitted f g).map fun p => excluded A B p
+    else []
+
 -- END DEFINITIONS
+
+/-- **The cell data are consistent.** Every corner of every face of the six cells lies in the cell and on the
+bisector plane of its face. -/
+theorem cells_corners_on_faces : ∀ A ∈ [rd, trd, iceCC, iceHH, iceHC, iceCH], ∀ f ∈ A.faces, ∀ c ∈ f.corners,
+    c.toE ∈ A.set ∧ 2 * gR f.nu.toE c.toE = gR f.nu.toE f.nu.toE := by
+  sorry
 
 /-- **Census (close-packed cells).** A motion carries the corners of face `g` of one cell onto the corners of face
 `f` of another exactly when it is one of the listed placements. -/
@@ -743,6 +810,12 @@ theorem ice_counts_ch_hc :
 
 theorem ice_counts_ch_ch :
     ((allPlacements iceCH iceCH).length, (allAdmitted iceCH iceCH).length) = (360, 180) := by
+  sorry
+
+/-- **The eclipsed placements of ice.** The key admits 48 placements of an ice cell on the bare hexagons of the
+ice cells; exactly 24 of them are excluded (some triangle face of the cell is such that every placement of any ice
+cell on it overlaps the placed cell); the other 24 are the true contacts. -/
+theorem ice_eclipsed : (bareHexagonFlags.length, (bareHexagonFlags.filter id).length) = (48, 24) := by
   sorry
 
 /-- **Contacts (ice cells).** In a keyed face-to-face packing by copies of the four keyed oxygen cells, every face

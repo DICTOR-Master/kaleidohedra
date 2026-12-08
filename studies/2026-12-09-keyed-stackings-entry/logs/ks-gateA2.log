@@ -1,0 +1,41 @@
+===== keyed-stackings-entry at 49a2abd39de597e0a51256dfe373583c65f3e4f1
+commit 49a2abd39de597e0a51256dfe373583c65f3e4f1 cpus 0-5
+cgroup memory.max 28672 MB
+METADATA ok (Palomar parser and template checks)
+README submission link ok
+SOURCES ok
+  [source-check] challenge Challenge.lean: 841 lines, 46281 bytes
+  [source-check] tracked .lean files: 44; challenges: 1; longest file: 841 lines (Challenge.lean)
+  [source-check] FINAL ok
+PALOMAR SOURCE RULES ok (Challenge 841 lines)
+no native_decide
+BUILD 182.88 s largest process 7089996 KB
+Build completed successfully (8977 jobs).
+BUILD wall 183 s; cgroup peak after build 24301 MB
+AXIOMS 28 of 28 theorems use only propext, Classical.choice, Quot.sound (or a subset)
+COMPARATOR 1052.82 s largest process 840212 KB
+03:24:38 Running con-ron kernel on solution
+03:29:37 con-ron kernel accepts the solution
+03:29:37 Running nanoda kernel on solution
+03:32:36 nanoda kernel accepts the solution
+03:32:36 Running Lean default kernel on solution
+03:41:50 Lean default kernel accepts the solution
+03:41:50 Your solution is okay!
+COMPARATOR wall 1053 s; BUILD+COMPARATOR 1236 s = 20 min (verifier allowance 330 min); cgroup peak 24301 MB
+CONTROL metal_tiling letter flipped: rejected (ok) in 26 s | error: Challenge and solution theorem statement do not match: 'KeyedStackings.metal_tiling_is_stacking'
+CONTROL metal counts admitted tilted 0 -> 1: rejected (ok) in 25 s | error: Challenge and solution theorem statement do not match: 'KeyedStackings.metal_counts_rd_rd'
+CONTROL ice letters swapped: rejected (ok) in 25 s | error: Challenge and solution theorem statement do not match: 'KeyedStackings.ice_tiling_is_stacking'
+CONTROL ice count 480 -> 481: rejected (ok) in 26 s | error: Challenge and solution theorem statement do not match: 'KeyedStackings.ice_counts_cc_cc'
+CONTROL farSide definition weakened: rejected (ok) in 25 s | error: Const does not match between challenge and target 'KeyedStackings.farSide'
+CONTROL sanity corners: corner moved off its plane: rejected (ok) in 25 s | error: Challenge and solution theorem statement do not match: 'KeyedStackings.cells_corners_on_faces'
+CONTROL ice eclipsed 24 -> 23: rejected (ok) in 26 s | error: Challenge and solution theorem statement do not match: 'KeyedStackings.ice_eclipsed'
+GATE-FINAL ok
+COMPARE STATEMENTS: FINAL ok
+EXPECTED-FAIL NegCountIce.lean: fails (ok): 4:57: error: (kernel) application type mismatch
+EXPECTED-FAIL NegEclipsedNone.lean: fails (ok): 5:45: error: (kernel) application type mismatch
+EXPECTED-FAIL NegIceLetters.lean: fails (ok): 10:2: error: Type mismatch
+EXPECTED-FAIL NegKeylessTilted.lean: fails (ok): 4:65: error: (kernel) application type mismatch
+EXPECTED-FAIL NegMetalLetter.lean: fails (ok): 10:2: error: Type mismatch
+GIT CLEAN ok
+FINAL ok
+[exit 0]

@@ -182,7 +182,7 @@ theorem Gi_inner (M : Motion) : M.L * Gi * M.Lᵀ = Gi := by
     _ = Gi := by rw [h, Matrix.one_mul]
 
 /-- inverse -/
-noncomputable def inv (M : Motion) : Motion where
+noncomputable def inverse (M : Motion) : Motion where
   L := Gi * M.Lᵀ * Gm
   T := -((Gi * M.Lᵀ * Gm) *ᵥ M.T)
   isom := by
@@ -193,11 +193,11 @@ noncomputable def inv (M : Motion) : Motion where
     have h2 : Gm * (M.L * Gi) * M.Lᵀ * Gm = Gm * (M.L * Gi * M.Lᵀ) * Gm := by simp only [Matrix.mul_assoc]
     rw [h2, Gi_inner, Matrix.mul_assoc, Gi_mul_Gm, Matrix.mul_one]
 
-theorem inv_apply_apply (M : Motion) (x : E3) : M.inv (M x) = x := by
-  simp only [apply, inv, mulVec_add, mulVec_mulVec, M.left_inv, one_mulVec, mulVec_neg]; abel
+theorem inv_apply_apply (M : Motion) (x : E3) : M.inverse (M x) = x := by
+  simp only [apply, inverse, mulVec_add, mulVec_mulVec, M.left_inv, one_mulVec, mulVec_neg]; abel
 
-theorem apply_inv_apply (M : Motion) (x : E3) : M (M.inv x) = x := by
-  simp only [apply, inv, mulVec_add, mulVec_neg, mulVec_mulVec, M.right_inv, one_mulVec]; abel
+theorem apply_inv_apply (M : Motion) (x : E3) : M (M.inverse x) = x := by
+  simp only [apply, inverse, mulVec_add, mulVec_neg, mulVec_mulVec, M.right_inv, one_mulVec]; abel
 
 theorem injective (M : Motion) : Function.Injective M := fun x y h => by
   rw [← M.inv_apply_apply x, ← M.inv_apply_apply y, h]
@@ -206,13 +206,13 @@ theorem continuous (M : Motion) : Continuous M := by
   show Continuous fun x => M.L *ᵥ x + M.T
   exact (Continuous.matrix_mulVec continuous_const continuous_id).add continuous_const
 
-theorem image_eq_preimage (M : Motion) (S : Set E3) : M '' S = M.inv ⁻¹' S := by
+theorem image_eq_preimage (M : Motion) (S : Set E3) : M '' S = M.inverse ⁻¹' S := by
   ext y; constructor
   · rintro ⟨x, hx, rfl⟩; simpa [Set.mem_preimage, inv_apply_apply] using hx
-  · intro hy; exact ⟨M.inv y, hy, M.apply_inv_apply y⟩
+  · intro hy; exact ⟨M.inverse y, hy, M.apply_inv_apply y⟩
 
 theorem isOpen_image (M : Motion) {S : Set E3} (hS : IsOpen S) : IsOpen (M '' S) := by
-  rw [image_eq_preimage]; exact hS.preimage M.inv.continuous
+  rw [image_eq_preimage]; exact hS.preimage M.inverse.continuous
 
 theorem image_comp (A B : Motion) (S : Set E3) : A.compose B '' S = A '' (B '' S) := by
   rw [Set.image_image]; congr 1; ext x; rw [comp_apply]
