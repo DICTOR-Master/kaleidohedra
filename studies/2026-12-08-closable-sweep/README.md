@@ -37,11 +37,11 @@ points is computed exactly for each kind of AXE.
 - Control (#48's simple cubic network, 27 cells): Icosaxes and Unborn Axes convex at 1/φ; the compatible set is the golden point
   alone; at t = 4/5 not convex (as #48 Table 1). PASS.
 - **Lotus seed in DICTO's 63-piece build** (dodecahedron + 12 J11 + 30 AXE + 20 FUJI): each AXE has its unit faces on two J11 and its
-  1/φ-edge faces on two FUJI. At the golden point every padded J11 (J11 + 5 pyramids: 16 corners, 16 faces = 10 triangles + 6 pentagons,
-  volume 15/16 + 23√5/48) and every padded FUJI (FUJI + 3 pyramids: 10 corners, 7 faces = 3 triangles + 3 pentagons + 1 hexagon,
+  1/φ-edge faces on two FUJI. At the golden point every padded J11 (Diminaxes, DICTO 8 Dec) (J11 + 5 pyramids: 16 corners, 16 faces = 10 triangles + 6 pentagons,
+  volume 15/16 + 23√5/48) and every padded FUJI (Fujiaxes, DICTO 8 Dec) (FUJI + 3 pyramids: 10 corners, 7 faces = 3 triangles + 3 pentagons + 1 hexagon,
   volume 11/48 + √5/16) is convex; the dodecahedron is untouched. For every AXE the shared J11–FUJI faces have rank 3 and meet in the
   golden point: it is the only cut point, anywhere in the AXE, for which both can be convex. So DICTO's Lotus seed becomes 33 convex
-  pieces: 1 dodecahedron, 12 padded J11, 20 padded FUJI. (Names of the two new pieces are DICTO's choice.)
+  pieces: 1 dodecahedron, 12 padded J11 (Diminaxes, DICTO 8 Dec), 20 padded FUJI (Fujiaxes, DICTO 8 Dec). (Names of the two new pieces are DICTO's choice.)
 - **Lotus seed** (12 icosahedra + small centre + 60 AXE + 20 FUJI + 20 CLEO): two kinds of AXE, 30 with their 1/φ-edge faces on FUJIs,
   30 on CLEOs. The FUJI-side AXE are forced to the golden point (compatible set = one point). At the golden point everywhere the 12
   outer icosahedra are not convex (98.4% of hull). With the CLEO-side AXE cut at **1/φ²** every padded piece is convex: 12 outer
