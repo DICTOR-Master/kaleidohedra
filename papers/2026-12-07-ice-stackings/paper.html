@@ -13,7 +13,7 @@ p.refs{font-size:8.6pt}</style>
 <h1>Four Cells Build Every Ice Stacking<br><span style="font-size:0.72em;font-weight:normal">DICTO Heptahedra, a Keep-and-Swap Rule, and a Key That Fits Only the Contacts of Real Ice</span></h1>
 <div class="meta">
 <b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
-Paper #131 · Version 1 · 8 December 2026 · DICTO DOI: 10.5281/zenodo.24962889 (all versions: 10.5281/zenodo.24962888) · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-ice-stacking-lean (commit LEANCOMMIT, fixed) · with Claude (Anthropic).</div>
+Paper #131 · Version 1 · 8 December 2026 · DICTO DOI: 10.5281/zenodo.24962889 (all versions: 10.5281/zenodo.24962888) · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-ice-stacking-lean (commit d83aeb7, fixed) · with Claude (Anthropic).</div>
 
 <p><b>Known, new, and the question.</b> Ordinary ice is a stack of puckered layers of hexagonal rings, each layer placed on the one below in
 one of two ways: hexagonal stacking (ice Ih) or cubic stacking (ice Ic). Ice crystallised from supercooled water, and ice grown from the
@@ -26,7 +26,7 @@ truncated tetrahedron. Here we turn from pieces to cells. We show, exactly, that
 stackings, each fixed by two letters; that the hexagonal-ice cell is DICTO's three-heptahedra solid, made of three of the space-filling
 heptahedra of #126 [11]; that the cells obey a contact rule (keep the first letter across a vertical bond, swap the letters across a
 sideways bond); and we give a key on the slanted bond hexagons, defined on their real corners, that fits exactly the three sideways contacts
-of real ice. On the bond graph of a stacking, keep and swap admit exactly the stacking words (Theorem 4, with a machine-checked core). The
+of real ice. On the bond graph of a stacking, keep and swap admit exactly the stacking words (Theorem 4, machine-checked on the bond graph of every stacking). The
 question answered: can a finite set of keyed cells carry a matching rule whose solutions on the bond graph of a stacking are exactly the ice
 stackings? Yes: four keyed cells. Whether every face-to-face assembly of the keyed cells must have that bond graph is left open (§5).</p>
 
@@ -148,18 +148,25 @@ Theorem 1 its cells carry exactly this labelling.</div>
 <p><i>Proof.</i> Swap on the sideways bonds forces the three upper neighbours of a lower atom of type (u, v) to the type (v, u); by
 connectedness all upper atoms of layer i share one type (x<sub>i</sub>, x<sub>i+1</sub>), and keep makes the layer consistently
 x<sub>i</sub>. Conversely a word gives such a labelling, and a word is realised by a stacking: after any two first positions, each next
-position repeats the one before last if the letter is h and is the third position if it is c. The combinatorial core is
-machine-checked:</p>
-<pre class="lean">theorem labelling_is_word (S : ℤ → P → P → Prop) (τU τL : ℤ → P → Bool × Bool)
-    (hv : ∀ i p, (τL i p).1 = (τU i p).1)
-    (hs : ∀ i u l, S i u l → τL (i + 1) l = (τU i u).swap)
-    (hconn : ∀ i u u', Relation.ReflTransGen (fun a b => ∃ l, S i a l ∧ S i b l) u u')
-    (hcov : ∀ i l, ∃ u, S i u l) (p0 : P) :
-    ∃ x : ℤ → Bool, ∀ i p, τU i p = (x i, x (i + 1)) ∧ τL i p = (x i, x (i - 1))</pre>
-<p>with the converse <code>word_is_labelling</code>. The Lean statement presupposes the layered bond graph: the sideways relation
-<code>S</code>, its connectedness <code>hconn</code> and the downward bonds <code>hcov</code> are hypotheses (shown above for the honeycomb
-nets). The negative control <code>keep_alone_not_enough</code> drops <code>S</code> entirely: with keep alone, labellings that are not words
-exist.</p>
+position repeats the one before last if the letter is h and is the third position if it is c. Theorem 4 is machine-checked in Lean 4 with Mathlib (standard axioms only) on the bond graph of every stacking. Sites are the points of
+the triangular lattice, coordinates ℤ × ℤ; σ i says whether layer i+1 lies one position forward or back; each upper atom is bonded to the
+lower atoms of the next layer over its three nearest sites:</p>
+<pre class="lean">def bond (σ : ℤ → Bool) (i : ℤ) (u l : ℤ × ℤ) : Prop :=
+  if σ i then l = u ∨ l = u + (1, 0) ∨ l = u + (0, 1) else l = u ∨ l = u - (1, 0) ∨ l = u - (0, 1)
+
+theorem keep_swap_iff_word (σ : ℤ → Bool) (τU τL : ℤ → ℤ × ℤ → Bool × Bool) :
+    ((∀ i p, (τL i p).1 = (τU i p).1) ∧ (∀ i u l, bond σ i u l → τL (i + 1) l = (τU i u).swap)) ↔
+      ∃! x : ℤ → Bool, ∀ i p, τU i p = (x i, x (i + 1)) ∧ τL i p = (x i, x (i - 1))</pre>
+<p>It rests on the abstract lemma <code>labelling_is_word</code> (any layered bond graph, with connectedness <code>hconn</code> and
+downward bonds <code>hcov</code> as hypotheses), its converse <code>word_is_labelling</code>, and <code>bond_cover</code>,
+<code>bond_connected</code>, which prove <code>hcov</code> and <code>hconn</code> for this graph. <code>stacking_of_word</code>: every word
+is the letter word of exactly one stacking (positions in ℤ/3, consecutive layers different) from any two different first positions;
+<code>letter_eq_dir_change</code>: a layer is h exactly when the step direction changes. Proved controls: neither keep alone nor swap alone
+forces a word (<code>keep_alone_not_enough</code>, <code>swap_alone_not_enough</code>), and neither hypothesis of the abstract lemma can be
+dropped (<code>needs_hconn</code>, <code>needs_hcov</code>). The key's pattern is checked as a finite statement
+(<code>key_fits_iff</code>): on an abstract hexagon with corners level, away, away, level, toward, toward, over the twelve matchings, types
+(x, y) and (x′, y′) fit exactly when (x′, y′) = (y, x); the hexagon geometry itself rests on the exact computation of Proposition 4. That
+this combinatorial graph is the bond graph of the real crystal is not derived from coordinates in Lean.</p>
 <p><b>What the key does.</b> The horizontal face of a cell is a nine-gon if its own letter is h and a bare hexagon if it is c; a nine-gon
 meets only a nine-gon, and a bare hexagon cannot meet a keyed one. So in an assembly of the keyed cells whose contacts are those of a layered
 bond graph (horizontal faces at vertical bonds, slanted hexagons at sideways bonds), keep holds by face shape and swap by Proposition 4, and
@@ -201,7 +208,7 @@ divides into two kinds of DICTO heptahedron instead of eight (the bcc entry of t
 <h2>Contributions</h2>
 <p><b>Contributions.</b> The four exact oxygen cells, proved by exhaustive enumeration, and the volume difference of the mixed pair; the
 identification of the hexagonal-ice cell with DICTO's three-heptahedra solid; the exact flat-sheet/interlocking picture of the layers; the
-keep-and-swap rule; the key on the real corners of the bond hexagons; Theorem 4 with its machine-checked core; the heptahedron counts. The
+keep-and-swap rule; the key on the real corners of the bond hexagons; Theorem 4 machine-checked on the bond graph of every stacking; the heptahedron counts. The
 questions and directions are DICTO's; the computations and proofs were done with Claude (Anthropic).</p>
 <p><b>Credited.</b> The h/c stacking notation (Jagodzinski [1]) and the numerical symbols (Zhdanov, Ramsdell [2]); the triakis truncated
 tetrahedron as the diamond cell (classical); the second-neighbour shells of ice Ic and Ih, cuboctahedron and anticuboctahedron, which differ

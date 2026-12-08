@@ -12,7 +12,7 @@ figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#33
 <h1>DICTO Heptahedra in Every Lattice Cell<br><span style="font-size:0.72em;font-weight:normal">The Voronoi Cell of Any Lattice, Cut as in #126: At Most Eighteen Kinds; the Bain Line and a Golden Shear</span></h1>
 <div class="meta">
 <b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
-Paper #130 · Version 1 · 8 December 2026 · DICTO DOI: 10.5281/zenodo.24962887 (all versions: 10.5281/zenodo.24962886) · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-lattice-cells-lean (commit LEANCOMMIT, fixed) · with Claude (Anthropic).</div>
+Paper #130 · Version 1 · 8 December 2026 · DICTO DOI: 10.5281/zenodo.24962887 (all versions: 10.5281/zenodo.24962886) · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-lattice-cells-lean (commit 4c34f39, fixed; companion repository) · with Claude (Anthropic).</div>
 
 <p><b>Prologue: how this began.</b> DICTO's search began with a question about building blocks: what is the fundamental shape from which
 space could be built? He was drawn first to tetrapods, four arms from a centre, and from there to the Platonic solids: the dodecahedron came
@@ -75,9 +75,10 @@ v and is centrally symmetric about v/2 [Fe85, Vo08]. The half-turn R<sub>v</sub>
 to itself; the map −1 exchanges the two cones. The group {1, R<sub>v</sub>, −1, −R<sub>v</sub>} acts on the 2k pieces of a pair of k-gons
 without fixed pieces (no edge of a centrally symmetric face is fixed by its point reflection), so a pair gives at most k/2 kinds, with −1 and
 −R<sub>v</sub> producing mirror images. Summing over the face pairs gives at most E/2, where E is the number of edges. Without the mirror
-convention the bound doubles. □ The counting step (a free action of a group of order four on 2k pieces, with the kind constant on orbits,
-leaves at most k/2 kinds; summed over the pairs, at most E/2) is machine-checked in Lean 4 with Mathlib (standard axioms only), the
-freeness and the constancy as explicit hypotheses; a negative control shows the bound fails without freeness. Figure 3 shows the orbits on one pair of hexagons.</p>
+convention the bound doubles. □ The counting step (a free action of a group of order four on 2k pieces, with the kind constant on orbits, leaves at most k/2 kinds; with one
+kind map on all the cell's pieces, at most E/2 in all) is the standard orbit-counting argument; it is machine-checked in Lean 4 with Mathlib
+(standard axioms only) in a companion repository, the freeness and the constancy as explicit hypotheses, and proved controls show that the
+bound fails without either. Figure 3 shows the orbits on one pair of hexagons.</p>
 <figure><img src="figures/lattice-face-pair.png" alt=""><figcaption>Figure 3. The proof of Theorem 2 on one pair of opposite faces: the largest
 hexagons F<sub>v</sub>, F<sub>−v</sub> of the triclinic truncated octahedron (float sample) and their 2k = 12 pieces, coloured by orbit of
 {1, R<sub>v</sub>, −1, −R<sub>v</sub>}. Left: both cones in the cell (drawn in outline), pulled slightly apart, with the axis of R<sub>v</sub>, the

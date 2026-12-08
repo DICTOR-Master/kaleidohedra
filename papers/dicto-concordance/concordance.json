@@ -1256,6 +1256,38 @@
     "compared_theorems": 28,
     "palomar": "not submitted (DICTO decides)"
    }
+  },
+  "130": {
+   "title": "DICTO Heptahedra in Every Lattice Cell",
+   "doi": "24962886",
+   "date": "2026-12-08",
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "24962887",
+   "lean_companion": {
+    "repository": "https://github.com/DICTOR-Master/dicto-lattice-cells-lean",
+    "commit": "4c34f39",
+    "palomar": "not for submission (elementary alone); fold into #126's next entry"
+   },
+   "notes": [
+    "Theorem 2 (at most E/2 kinds, Voronoi cut; counting step in Lean, companion); Prop 3 = #126 Thm 7; Bain image 3 kinds; DICTO FCC 12 kinds exact; ED #16/#18 tile (belts); materials counts; six figures."
+   ]
+  },
+  "131": {
+   "title": "Four Cells Build Every Ice Stacking",
+   "doi": "24962888",
+   "date": "2026-12-08",
+   "date_first": true,
+   "version": 1,
+   "doi_v1": "24962889",
+   "palomar": {
+    "status": "entry ready, to be submitted by DICTO",
+    "repository": "https://github.com/DICTOR-Master/dicto-ice-stacking-lean",
+    "repository_commit": "d83aeb7"
+   },
+   "notes": [
+    "Theorem 1 four cells (exact enumeration); hh cell = three-heptahedra solid (2/3); Theorem 4 keep/swap on the bond graph of every stacking, machine-checked (12 theorems, propext/standard); key on real corners; 8 shapes / 16 keyed kinds; rigidity open; seven figures."
+   ]
   }
  },
  "strands": [
@@ -13425,6 +13457,22 @@
    "doi": "10.5281/zenodo.24962505",
    "concept": "10.5281/zenodo.23931608",
    "adds": "icosidodecahedron centre pyramids: no Dehn-zero combination"
+  },
+  {
+   "date": "2026-12-08",
+   "paper": "#130 DICTO Heptahedra in Every Lattice Cell",
+   "version": 1,
+   "doi": "10.5281/zenodo.24962887",
+   "concept": "10.5281/zenodo.24962886",
+   "adds": "new paper: Voronoi-cut bound, Bain line, golden shear, materials; Lean companion"
+  },
+  {
+   "date": "2026-12-08",
+   "paper": "#131 Four Cells Build Every Ice Stacking",
+   "version": 1,
+   "doi": "10.5281/zenodo.24962889",
+   "concept": "10.5281/zenodo.24962888",
+   "adds": "new paper: four ice cells, keep-and-swap rule machine-checked on every stacking, key"
   }
  ],
  "status_box": [

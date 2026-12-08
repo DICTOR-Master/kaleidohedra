@@ -14,7 +14,7 @@
  "version": "1",
  "publication_date": "2026-12-08",
  "title": "DICTO Heptahedra in Every Lattice Cell: The Voronoi Cell of Any Lattice, Cut as in #126: At Most Eighteen Kinds; the Bain Line and a Golden Shear",
- "description": "<p>Every lattice has a one-kind tiling by DICTO heptahedra, from any parallelepiped cell halved (#126). Here we cut the lattice's own Voronoi cell: cone it from its centre, split each face at its centre and cut each cone as in #126. Theorem 2: this needs at most half the cell's edges in kinds of heptahedron: 18 for a truncated octahedron, 14, 12, 9 and 6 for the other Fedorov types; the counting step is machine-checked in Lean 4. The pits left by the cut are filled by further copies of the same heptahedra (Proposition 3, #126 Theorem 7, machine-checked there). Along the Bain line from fcc to bcc the cells are truncated octahedra whose hexagons have two short opposite edges; the Bain image of fcc's cut needs 3 kinds. DICTO FCC, the golden skewed rhombic dodecahedron, tiles by translations (belt criterion), as do DICTO's skewed elongated dodecahedra #16 and #18; cut as in #126 it needs exactly 12 kinds (exact in Q(sqrt5)). Counts for real materials: Laves phases, Frank–Kasper cells, perovskite, layered crystals.</p><p>The question and the names are DICTO's; computations and proofs with Claude (Anthropic). Scripts, exact checks, Lean files and figures are attached.</p>",
+ "description": "<p>Every lattice has a one-kind tiling by DICTO heptahedra, from any parallelepiped cell halved (#126). Here we cut the lattice's own Voronoi cell: cone it from its centre, split each face at its centre and cut each cone as in #126. Theorem 2: this needs at most half the cell's edges in kinds of heptahedron: 18 for a truncated octahedron, 14, 12, 9 and 6 for the other Fedorov types; the counting step, the standard orbit-counting argument, is machine-checked in Lean 4 in a companion repository. The pits left by the cut are filled by further copies of the same heptahedra (Proposition 3, #126 Theorem 7, machine-checked there). Along the Bain line from fcc to bcc the cells are truncated octahedra whose hexagons have two short opposite edges; the Bain image of fcc's cut needs 3 kinds. DICTO FCC, the golden skewed rhombic dodecahedron, tiles by translations (belt criterion), as do DICTO's skewed elongated dodecahedra #16 and #18; cut as in #126 it needs exactly 12 kinds (exact in Q(sqrt5)). Counts for real materials: Laves phases, Frank–Kasper cells, perovskite, layered crystals.</p><p>The question and the names are DICTO's; computations and proofs with Claude (Anthropic). Scripts, exact checks, Lean files and figures are attached.</p>",
  "keywords": [
   "DICTO",
   "DICTO heptahedra",
@@ -51,7 +51,7 @@
    "scheme": "doi"
   },
   {
-   "identifier": "https://github.com/DICTOR-Master/dicto-lattice-cells-lean",
+   "identifier": "https://github.com/DICTOR-Master/dicto-lattice-cells-lean/tree/4c34f39632df534fe13ec04bbb457a0e649ba2d0",
    "relation": "isSupplementedBy",
    "scheme": "url"
   },
