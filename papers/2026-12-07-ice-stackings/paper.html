@@ -17,9 +17,10 @@ Exact now: Theorem 1 by exhaustive enumeration with a distance certificate (<cod
 the key defined on real corners (<code>exact_key.py</code>; the earlier abstract check <code>ice_key_check.py</code> passed by construction and is
 no longer used); the keyed heptahedron count redone for the new key (<code>exact_kinds_key2.py</code>). Still open or sampled: (1) the
 rigidity question of §5 (open, stated as such); (2) the real-contact check of the key covers all 57 sideways bonds of one 32-layer random
-stacking (the matching check over all pairs is complete); (3) the filling of the stars by further heptahedra is checked by sampling only
+stacking (the matching check over all pairs is complete); (3) the filling of the vertex stars by further heptahedra is checked by sampling only
 (study 2026-12-08-gap-pilot); (4) the eclipsed/staggered remark of §3 is classical and was seen on one 40-layer sample; (5) Lean: Palomar
-comparator setup not done; (6) referee re-review and DICTO's read. Study <code>2026-12-07-ice-heptahedra</code>; Lean <code>DictoIce</code>
+comparator setup not done; (6) referee re-review and DICTO's read. Figures 2, 3, 4, 6, 7 added 8 Dec (DICTO: more figures), each from an exact script
+<code>figs_v2_*.py</code> ending in FINAL ok; Figure 2 caption (now Figure 5) reworded to the away/toward key; "vertex stars" for the cut-off corners. Study <code>2026-12-07-ice-heptahedra</code>; Lean <code>DictoIce</code>
 (Mathlib v4.35.0-rc2), builds, axioms <code>propext</code> only.</div>
 
 <p><b>Known, new, and the question.</b> Ordinary ice is a stack of puckered layers of hexagonal rings, each layer placed on the one below in
@@ -66,6 +67,13 @@ class all corners coincide exactly; the four classes differ; the volumes agree w
 stacking give the cells of cubic and hexagonal ice (study scripts <code>exact_census.py</code>, <code>exact_cells.py</code>). ∎</p>
 <figure><img src="figures/ice_cells.png" alt=""><figcaption>Figure 1. The four oxygen cells, stacking axis vertical (nine-gons red,
 hexagons blue).</figcaption></figure>
+<p>Figure 2 shows the cells assembled in a real stacking, one cell of each letter pair.</p>
+<figure><img src="figures/figs_v2_column.png" alt="" style="width:62%;display:block;margin:0 auto"><figcaption>Figure 2. One period of the stacking with letter word hhcc repeated
+(positions …ABABCACABCBC…, period 12 layers): the eight exact cells of the lower and upper atoms of four layers h, h, c, c, taken along one
+chain of bonds (each layer's vertical bond, and between layers the sideways bond in the vertical plane through the A, B, C positions),
+pulled apart vertically. Each cell is coloured by its type (own letter, next letter on its bonded side); the colours label the four types
+only. Every cell has the corners, faces and volume of Theorem 1 for its letters, and consecutive cells share their bond face, exactly
+(<code>figs_v2_column.py</code>).</figcaption></figure>
 
 <h2>2. The hexagonal cell is DICTO's three-heptahedra solid</h2>
 <p>A DICTO heptahedron (#126 [11]) is a tetrahedron with three of its corners cut off at a third, the fourth kept; every one fills space
@@ -74,25 +82,34 @@ three heptahedra round one apex, coned from the bipyramid's centre, form a conve
 2026-12-03-three-piece-solid, where it was shown to fill space in two orientations).</p>
 <div class="thm"><b>Theorem 2.</b> The hexagonal-ice oxygen cell is similar to DICTO's three-heptahedra solid: with the cell taken at a = 1
 and the solid built in the bipyramid of edge 1, one similarity of ratio 2/3 carries all 15 corners of the cell onto the solid's, exactly.</div>
-<p><i>Evidence.</i> Exact similarity found and verified on all 15 corners (<code>exact_same.py</code>). The hexagonal cell is therefore exactly
+<p><i>Evidence.</i> Exact similarity found and verified on all 15 corners (<code>exact_same.py</code>); Figure 3 shows the two side by side. The hexagonal cell is therefore exactly
 three heptahedra of the bipyramid, with no pits. The other cells are not made of heptahedra in this way: coned from the centre and cut as in
-#126, a cell's heptahedra fill 8/9 of it; the cut-off corners form small stars (the star law of #126), which are filled by
+#126, a cell's heptahedra fill 8/9 of it; the cut-off corners form small vertex stars (the star law of #126), which are filled by
 further copies of the same heptahedra: the shell build grown from the cell centre fills all space exactly (Proposition 3 of the central
 paper), its filling pieces crossing the cell's faces.</p>
+<figure><img src="figures/figs_v2_three.png" alt=""><figcaption>Figure 3. Left: the hexagonal-ice oxygen cell (a = 1; faces coloured as in
+Figure 1). Right: DICTO's three-heptahedra solid, the three heptahedra round one apex of the triangular bipyramid of edge 1 (dashed), carried
+by the rotation part of the exact similarity of Theorem 2 so that both panels share one orientation and one scale: the solid is the cell
+at ratio 2/3. The colours of the three heptahedra label them only (<code>figs_v2_three.py</code>).</figcaption></figure>
 
 <h2>3. Flat sheets and interlocking layers</h2>
 <p>Call the plane through the midpoints of a layer's vertical bonds its <i>mid-plane</i>. In an h layer the horizontal faces lying in the
 mid-plane, nine-gons and triangles, cover it completely: the cells above and below meet on one flat sheet. In a c layer the only horizontal
 faces there are regular hexagons of side 1/2, one per site, and they cover exactly 3/4 of it; the cells interlock across the rest on slanted
 faces (exact: <code>exact_census.py</code>). As is classical, the eclipsed bonds of ice are the vertical bonds of h layers, whose face is the
-nine-gon; every hexagon face belongs to a staggered bond (seen on every bond of a 40-layer sample, <code>ice_pucker.py</code>).</p>
+nine-gon; every hexagon face belongs to a staggered bond (seen on every bond of a 40-layer sample, <code>ice_pucker.py</code>).
+Figure 4 shows the two mid-planes.</p>
+<figure><img src="figures/figs_v2_sheets.png" alt=""><figcaption>Figure 4. The horizontal faces of the exact cells lying in the mid-plane
+of a layer, seen from above (dashed: one lattice cell). Left, an h layer: nine-gons and triangles, one of each per lattice cell, cover the
+plane exactly. Right, a c layer: regular hexagons of side 1/2, one per site, cover exactly 3/4 of it; the white triangles are where the
+cells interlock on slanted faces (<code>figs_v2_sheets.py</code>, exact).</figcaption></figure>
 
 <h2>4. The contact rule: keep and swap</h2>
 <div class="thm"><b>Remark 3 (keep and swap).</b> Write a cell's type as (own letter, next letter on its bonded side). Across a vertical bond
 the two cells keep their first letter: (x, y) meets (x, z). Across a sideways bond they swap: (x, y) meets (y, x).</div>
 <p>This follows from Theorem 1 and the definitions: the two atoms of a vertical bond lie in one layer; a sideways bond joins the upper atom of
 layer i, of type (x<sub>i</sub>, x<sub>i+1</sub>), to a lower atom of layer i+1, of type (x<sub>i+1</sub>, x<sub>i</sub>). In particular,
-where an h layer meets a c layer, every sideways bond between them joins the two mixed cells, one of each per site.</p>
+where an h layer meets a c layer, every sideways bond between them joins the two mixed cells, one of each per site. Figure 6(a) shows the labels on a piece of a bond graph.</p>
 
 <h2>5. The key, and the rule on the bond graph</h2>
 <p><b>The key.</b> Every hexagon of a cell other than the horizontal one (the face across its vertical bond) is the face across a sideways
@@ -111,9 +128,20 @@ level corners) exactly for the three pairs (x, y) | (y, x), that is cc | cc, ch 
 sideways bond of a stacking, the two cells' shared hexagon has the same six corners from both sides, and in this real contact the key fits.</div>
 <p><i>Evidence.</i> Exact (<code>exact_key.py</code>): (a) is checked completely; (b) on all 57 sideways bonds of a 32-layer random stacking,
 which include all three legal contact types; in every case the hexagon's centre lies at the height of the bond's midpoint.</p>
-<figure><img src="figures/ice_cells_keyed.png" alt=""><figcaption>Figure 2. The keyed cells, each drawn for an upper atom (vertical bond at
-the bottom): on each slanted hexagon, bumps of the own letter on the two upper corners, sockets of the neighbour letter on the two lower,
-level corners bare (h tall red, c low blue; key shapes illustrative).</figcaption></figure>
+<figure><img src="figures/ice_cells_keyed.png" alt=""><figcaption>Figure 5. The keyed cells, each drawn for an upper atom (vertical bond at
+the bottom): on each slanted hexagon, bumps of the cell's own letter on the two corners away from its vertical bond (here the upper pair),
+sockets of the neighbour letter on the two corners toward it (here the lower pair), level corners bare (h tall red, c low blue; key shapes
+illustrative).</figcaption></figure>
+<p>Figure 6(b) shows one real sideways contact, with every bump on a socket of its letter.</p>
+<figure><img src="figures/figs_v2_keepswap.png" alt=""><figcaption>Figure 6. (a) The bond graph of the stacking of Figure 2 in the vertical
+plane through the A, B, C positions (this plane holds each of its atoms' vertical bond and one of its three sideways bonds); six layers,
+each atom labelled by its ordered pair of letters. On every vertical bond the first letter is kept, on every sideways bond the pair is
+swapped (checked exactly on every bond drawn). (b) The shared slanted hexagon of a real sideways bond between the upper atom of a c layer
+(cell ch) and the lower atom of the h layer above it (cell hc), opened like a book about a vertical hinge: left as the ch cell carries it,
+right as the hc cell carries it, each seen from outside its own cell; dotted lines join corners that coincide. Each cell has bumps of its
+own letter on the pair away from its vertical bond and sockets of its neighbour letter on the pair toward it; the level corners are bare.
+The six corners are the same from both sides and every bump meets a socket of its letter, exactly. Pair colours label the cell types only;
+key marks as in Figure 5 (<code>figs_v2_keepswap.py</code>).</figcaption></figure>
 <p><b>The bond graph.</b> In any stacking, the sideways bonds between layers i and i+1 join the upper atoms over one position to the lower
 atoms over another, each to its three nearest: together the two sets of sites form a honeycomb net and the bonds are its edges. So every
 lower atom of layer i+1 has three sideways bonds down, and the upper atoms of layer i are connected to each other through shared lower
@@ -158,10 +186,16 @@ with the kept corner fixed, mirror images together; a keyed kind also records th
 (<code>exact_kinds_centroid.py</code>, <code>exact_kinds_key2.py</code>, exact).</p>
 <div class="thm"><b>Proposition 5 (the count).</b> The four cells cut this way give 60, 48, 54 and 54 heptahedra (cells cc, hh, hc, ch), of
 eight shapes in all (3, 6, 7 and 4 per cell); with the key's marks, sixteen keyed kinds (7, 10, 11 and 8 per cell). The heptahedra fill 8/9
-of each cell; the cut-off corners form small stars (the star law of #126).</div>
+of each cell; the cut-off corners form small vertex stars (the star law of #126).</div>
 <p>This counts the pieces within the cells; it says nothing about how loose pieces assemble. Each of these heptahedra fills space by itself
 (#126, Corollary 2), so loose pieces do not force a stacking. A different decomposition, #127's, builds every stacking from a single
-heptahedron.</p>
+heptahedron. Figure 7 shows the cut of one cell.</p>
+<figure><img src="figures/figs_v2_hepta.png" alt=""><figcaption>Figure 7. The hc cell cut as in Proposition 5: (a) its 54 heptahedra in
+place, coloured by shape (7 of the 8 shapes); (b) the same pulled apart face by face, coloured by keyed kind (11 kinds: shape and the marks
+at its two face corners); (c) the cut-off corners alone, 1/9 of the cell, forming the vertex stars at the cell's corners and face
+centroids. Colours label shapes and kinds only. Asserted for all four cells (<code>figs_v2_hepta.py</code>, exact): 60, 48, 54, 54
+heptahedra; 3, 6, 7, 4 shapes and 7, 10, 11, 8 keyed kinds (cc, hh, hc, ch), 8 shapes and 16 keyed kinds in all; the heptahedra fill
+exactly 8/9 of each cell.</figcaption></figure>
 
 <h2>7. Scope</h2>
 <p>Only the ideal geometry and the oxygen positions enter, so the cells, the rule and the key hold unchanged for every tetrahedral network

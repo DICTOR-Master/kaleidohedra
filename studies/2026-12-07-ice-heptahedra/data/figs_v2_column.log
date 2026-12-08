@@ -1,0 +1,4 @@
+stacking positions ABABCACABCBCAB | letters hhcchhcchhcc
+column (layer, atom 0 lower / 1 upper, type): [(5, 0, 'hc'), (5, 1, 'hh'), (6, 0, 'hh'), (6, 1, 'hc'), (7, 0, 'ch'), (7, 1, 'cc'), (8, 0, 'cc'), (8, 1, 'ch')]
+every cell matches Theorem 1 for its letters; all four types; consecutive cells share their bond face: True
+FINAL ok

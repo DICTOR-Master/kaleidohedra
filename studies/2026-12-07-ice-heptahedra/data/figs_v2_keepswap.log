@@ -1,0 +1,5 @@
+every atom in the plane has its vertical bond and at most one sideways bond in it; every inner atom exactly one: True 12
+slice: 28 atoms, 14 vertical bonds (keep holds: True), 10 sideways bonds (swap holds: True)
+contact: upper atom of layer 8 (ch) | lower atom of layer 9 (hc); shared hexagon identical: True; key fits: True
+  corner roles (upper cell, lower cell): [(('bare', None), ('bare', None)), (('bare', None), ('bare', None)), (('bump', 'c'), ('sock', 'c')), (('bump', 'c'), ('sock', 'c')), (('sock', 'h'), ('bump', 'h')), (('sock', 'h'), ('bump', 'h'))]
+FINAL ok

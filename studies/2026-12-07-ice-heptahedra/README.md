@@ -251,3 +251,23 @@ exact_cell with a distance certificate 4R² < d²).
   §3 planes = mid-planes; c = two-layer repeat; physical hooks softened and cited (Malkin et al., Kuhs et al. 2012); Theorem 2 with both
   normalisations; reference list [1]-[13]; prior art: hh cell probably known, Blatov 2004 not consulted, only the mixed cells and √2/384 as
   "no description found". Draft PDF to the reading folder.
+
+## 8 Dec 2026: five new figures for the paper (DICTO: "Four cells also needs more figs")
+Scripts scripts/figs_v2_*.py (helpers in figs_v2_common.py, imported); each run on the compute host, logs data/figs_v2_*.log, all FINAL ok.
+Figures in figures/ and the paper's figures/; paper figures renumbered in reading order (old Figure 2, the keyed cells, is now Figure 5).
+- Figure 2, figs_v2_column.png (§1): one period of the stacking with letters hhcc repeated (positions ABABCACABCBC...), eight exact
+  cells along one chain of bonds, coloured by type. Checks: each cell has Theorem 1's corners, face sizes, volume for its letters; all
+  four types occur; consecutive cells share their bond face exactly.
+- Figure 3, figs_v2_three.png (§2): the hh cell beside the three-heptahedra solid in the bipyramid, one orientation and scale (the exact
+  similarity of exact_same.py, run inside; scale^2 = 4/9). Checks: the three pieces' hull = cell x 2/3, 15 corners, 7 + 3 + 1 faces.
+- Figure 4, figs_v2_sheets.png (§3): mid-plane faces; h layer covered exactly 1 (one nine-gon + one triangle per lattice cell), c layer
+  exactly 3/4 (regular hexagons of side 1/2, sides checked exactly).
+- Figure 6, figs_v2_keepswap.png (§4-5): (a) bond graph in the vertical plane through A, B, C (28 atoms, 14 vertical bonds: keep holds,
+  10 sideways bonds: swap holds; every drawn atom a real site, every bond 3c/8 exactly, inner atoms exactly one in-plane sideways bond);
+  (b) the shared hexagon of the real ch | hc bond (layers 8|9), opened like a book: same six corners from both sides, bumps (away pair)
+  meet sockets (toward pair) of the same letter, level corners bare.
+- Figure 7, figs_v2_hepta.png (§6): the hc cell cut into 54 heptahedra (by shape; pulled apart by keyed kind; the cut-off corners =
+  vertex stars). Asserted exactly: 60/48/54/54 pieces, shapes 3/6/7/4, keyed kinds cc 7, hh 10, hc 11, ch 8; 8 shapes, 16 keyed kinds;
+  heptahedra fill 8/9 of every cell (cones sum to the cell volume; three cut-off corners per piece summed).
+- Figure 5 (old Figure 2) caption reworded to the away/toward key (the drawing, for upper atoms, has away = upper pair: consistent).
+- Naming (DICTO 8 Dec): "vertex stars" for the cut-off corners in the paper and on the cards; "the star law of #126" kept.
