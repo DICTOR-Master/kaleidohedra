@@ -10,49 +10,50 @@ p.refs{font-size:8.6pt}</style>
 </head><body>
 <img class="watermark" src="../dicto-logo.png" alt="">
 <img class="logo" src="../dicto-logo.png" alt="DICTO">
-<h1>A Key for the Close-Packed Stackings<br><span style="font-size:0.72em;font-weight:normal">The Rhombic and Trapezo-Rhombic Dodecahedra, Marked on Two Face Classes, Assemble Exactly the Stackings of the Metals</span></h1>
+<h1>A Key for the Close-Packed Stackings<br><span style="font-size:0.72em;font-weight:normal">The Rhombic and Trapezo-Rhombic Dodecahedra, Marked on Two Face Classes, Assemble Exactly the Close-Packed Stackings</span></h1>
 <div class="meta"><b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
-Draft · 8 December 2026 · with Claude (Anthropic).</div>
-<div class="status"><b>Status (draft notes, deleted at publication).</b> Second draft, rebuilt on DICTO's six points of 8 December (exact key,
-minimality, real metals, heptahedra, Bain path, rigidity). Satellite of "DICTO Heptahedra Build Every Crystal Lattice". Study
-2026-12-08-metal-additions: every script exact and ending FINAL ok with controls; Lean module DictoMetal.Stacking in a new local project
-(builds, standard axioms only, no entry repository yet). Corrections to the first draft and its study, all in the text below: the dot sits on
-an <i>obtuse</i> corner (the study said acute); the equator colour alone leaves 360 tilted placements, not 288 (the study counted unmarked
-faces only); "equator colour + dot" at the ideal ratio is <i>not</i> a faithful key (72 tilted placements on the RD's in-plane rhombi remain);
-the remark that real hexagonal metals "supply the tuning" is withdrawn (a stretched tiling is not the Voronoi tiling of a non-ideal hcp
-lattice). Open for DICTO: the Frustruus draft is cited as in preparation; a Palomar entry if wanted; Fable review not run.</div>
+Draft · 8 December 2026 · Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/dicto-metal-stacking-lean (commit LEANCOMMIT, fixed) · with Claude (Anthropic).</div>
+<div class="status"><b>Status (draft notes, deleted at publication).</b> Third draft: DICTO's six points of 8 December (exact key,
+minimality, real metals, heptahedra, Bain path, rigidity) and every finding of the independent review of the second draft. Satellite of
+"DICTO Heptahedra Build Every Crystal Lattice". Study 2026-12-08-metal-additions: every script exact and ending FINAL ok with controls.
+Lean entry prepared locally (gate A passed, one commit, not pushed); LEANCOMMIT to be replaced at release by the pushed commit.
+Corrections to the first draft and its study, in the text below: the dot sits on an <i>obtuse</i> corner (the apex); the equator colour
+alone leaves 360 tilted placements, not 288; "equator colour + dot" at the ideal ratio is <i>not</i> a faithful key (72 tilted placements
+remain); "real hexagonal metals supply the tuning" is withdrawn. Second-draft claim withdrawn after an exact test: a single arrow on every
+face does <i>not</i> do all three jobs (§3).</div>
 
 <p><b>Known, new, and the question.</b> In a close-packed stacking (fcc, hcp and every mixture, written as a word in h and c after
 Jagodzinski [1]) the cell of an atom is the rhombic dodecahedron (RD) in a c layer and the trapezo-rhombic dodecahedron (TRD) in an h
 layer; this is classical, and so are the stackings observed in the metals: hcp, fcc, the four-layer double hexagonal stacking of La, Ce,
 Pr, Nd, Am and others, and the nine-layer stacking of samarium [3, 4]. New here: the exact census of every way one of these two cells can
-be placed face to face on the other (1368 placements, 936 of them tilting the layers); the three jobs any marking must do to forbid the
+be placed face to face on a copy of itself or of the other (1368 placements, 936 of them tilting the layers); the three jobs any marking must do to forbid the
 tilted ones, with the least markings that do them (two marked face classes at the ideal ratio; in a lattice stretched along its axis, a
 single dot, which no linear map can replace); and the theorem that with such a key every face-to-face tiling of space by the two cells is
 a close-packed stacking, every word occurring, with a machine-checked combinatorial core. The question answered: <i>what must be added to
-the two cells so that only the stackings of the metals can be built from them?</i> Two marks; and the cells then build every stacking the
-sources record, its stacking faults included, and nothing else.</p>
+the two cells so that only close-packed stackings can be built from them?</i> Two marks; the cells then build exactly the close-packed
+stackings: every one the sources record, stacking faults included, every other word in h and c as well, and nothing that is not a
+stacking.</p>
 
 <h2>1. The two cells</h2>
 <p>We use the ideal geometry: neighbours at distance 1 in a layer, layers √(2/3) apart over the positions A, B, C, no two consecutive
 layers alike; a layer is <i>c</i> when the layers below and above it lie over different positions, <i>h</i> when over the same. In the
-coordinates (u, v, k) of the point u·a<sub>1</sub> + v·a<sub>2</sub> + k·√(2/3)·z, with a<sub>1</sub> = (1, 0, 0) and a<sub>2</sub> = (1/2, √3/2, 0),
+coordinates (u, v, k) of the point u × a<sub>1</sub> + v × a<sub>2</sub> + k × √(2/3) × z, with a<sub>1</sub> = (1, 0, 0) and a<sub>2</sub> = (1/2, √3/2, 0),
 every site is rational and every inner product is rational (metric diag-block [[1, 1/2], [1/2, 1]] ⊕ [2/3]), so everything below is
 exact rational arithmetic.</p>
 <div class="thm"><b>Proposition 1 (the cells, exactly).</b> The cell of a site depends only on the positions of its own layer and the two
-next to it. In a c layer it is the RD, in an h layer the TRD; both have 14 corners, 24 edges and 12 faces, circumradius 1/√2 and volume √2/2.
+next to it. In a c layer it is the RD, in an h layer the TRD; both have 14 corners, 24 edges and 12 faces, every corner within 1/√2 of the site (the farthest at exactly 1/√2), and volume √2/2.
 Their faces fall into two classes: six <i>in-plane</i> faces (toward the neighbours in the same layer) and six <i>between-layer</i> faces.
 Every between-layer face of either cell, and every in-plane face of the RD, is the same rhombus (side² 3/8, diagonals² 1/2 and 1); the
-TRD's in-plane faces are trapezoids (parallel sides √(1/6) and √(2/3), legs √(3/8)). On a between-layer rhombus the two acute corners lie
-level, half-way out, and the two obtuse corners lie at 3/4 and 1/4 of the cell's half-height: the <i>pole corner</i>, farthest from the
-cell's equatorial plane, is unique and obtuse.</div>
+TRD's in-plane faces are isosceles trapezoids (parallel sides √(1/6) and √(2/3), legs √(3/8)). Measured from the cell's equatorial plane in units of the
+layer spacing, the two acute corners of a between-layer rhombus lie at height 1/2 and its two obtuse corners at 3/4 and 1/4: the <i>pole
+corner</i>, at height 3/4, is the cell's apex on the axis, unique and obtuse.</div>
 <p><i>Proof.</i> Every corner is solved from three bisector planes and checked inside all twelve; faces are ordered by shared planes;
-Euler's formula holds. Window: the circumradius is R = 1/√2, and every site of layers −2 to 2 within distance 2R, for every choice of the
+Euler's formula holds. Range of neighbours: the circumradius is R = 1/√2, and every site of layers −2 to 2 within distance 2R, for every choice of the
 outer layers, satisfies the cell, so the twelve nearest neighbours decide it (control: the own layer alone gives a different cell). The
 coordinate volume is 1, the volume per site (exact_cells.py). ∎</p>
 <figure><img src="figures/metal-keyed-cells.png" alt=""><figcaption>Figure 1. The two cells with the keys of §3, stacking axis vertical.
-Left pair, ideal ratio: on each in-plane rhombus of the RD the pair of opposite edges with the larger rise along the axis is marked (red),
-and every between-layer rhombus carries a dot at its pole corner. Right pair, the same cells stretched along the axis by s = 5/4: the RD's
+Left pair, ideal ratio: the RD's six edges parallel to the axis are marked (red; on each in-plane rhombus, the pair of opposite edges
+with the larger rise), and every between-layer rhombus carries a dot at its pole corner, the cell's apex. Right pair, the same cells stretched along the axis by s = 5/4: the RD's
 in-plane faces are now parallelograms, and the dot alone is the key. Colours label face classes only.</figcaption></figure>
 
 <h2>2. Every placement, and which of them tilt</h2>
@@ -83,36 +84,45 @@ figs.py from the exact placements).</figcaption></figure>
 
 <h2>3. What a key must do, and the least keys</h2>
 <p>A <i>key</i> decorates faces, edges or corners of the two cells and admits a placement only when the decorations of f and g fit; it is
-<i>faithful</i> when it admits every real placement and no tilted one. Theorem 2 splits the tilted placements into three
-groups, so it says exactly what a faithful key must do.</p>
-<div class="thm"><b>Theorem 3 (the three jobs).</b> A key that admits every real placement is faithful at the ideal ratio exactly
+<i>faithful</i> when it admits no tilted placement and still realises every real contact (every placed corner set of a real placement,
+by some admitted placement): exactly what Theorem 6 uses. Theorem 2 splits the tilted placements into three groups, so it says exactly what
+a faithful key must do.</p>
+<div class="thm"><b>Corollary 3 (the three jobs).</b> A key that realises every real contact is faithful at the ideal ratio exactly
 when it (a) never lets an in-plane rhombus of the RD meet a between-layer rhombus, (b) on every pair of between-layer rhombi rejects the
 half-turns of the two real matchings, and (c) on every pair of in-plane rhombi of the RD rejects the two diagonal mirrors. In particular
 both face classes must be marked: (b) is a job on the between-layer faces and (c) one on the RD's in-plane faces.</div>
+<p><i>Proof.</i> The three groups are the tilted placements of Theorem 2. An unmarked between-layer rhombus is carried to itself by its
+half-turn, and an unmarked in-plane rhombus by its diagonal mirrors, so no rule on the faces can tell the real matching from the tilted
+one; every face of both classes must carry a mark without that symmetry. ∎</p>
 <p>The key of Figure 1 does the three jobs. <b>Edge pair:</b> on each in-plane rhombus of the RD, mark the two opposite edges with the larger
-rise along the axis (3/4 of the half-height against 1/4); marked edges meet only marked edges. <b>Dot:</b> on every between-layer rhombus
-of both cells, a dot at the pole corner; a dotted face meets only a dotted face, and the dot must land on the corner opposite the
+rise along the axis (rise 3/4 of the layer spacing against 1/4): these are the RD's six edges parallel to the axis; marked edges meet only
+marked edges. <b>Dot:</b> on every between-layer rhombus of both cells, a dot at the pole corner (the cell's two apex corners, seen from each
+of the three faces meeting there); a dotted face meets only a dotted face, and the dot must land on the corner opposite the
 partner's dot. Exact counts of tilted placements left by each marking (exact_key.py):</p>
 <table>
 <tr><th>marking</th><th>tilted left</th><th>faithful</th><th>jobs done</th></tr>
 <tr><td>none</td><td>936</td><td>no</td><td>–</td></tr>
 <tr><td>equator colour (RD in-plane faces meet only each other)</td><td>360</td><td>no</td><td>(a)</td></tr>
 <tr><td>edge pair alone</td><td>288</td><td>no</td><td>(a), (c)</td></tr>
-<tr><td>dot alone, dotted faces may meet undotted ones</td><td>648</td><td>no</td><td>(b) only where both faces are dotted</td></tr>
+<tr><td>dot alone, dotted faces may meet undotted ones</td><td>648</td><td>no</td><td>(b)</td></tr>
 <tr><td>dot alone, dotted faces meet only dotted faces</td><td>72</td><td>no</td><td>(a), (b)</td></tr>
 <tr><td>equator colour + dot</td><td>72</td><td>no</td><td>(a), (b)</td></tr>
 <tr><td><b>edge pair + dot</b></td><td><b>0</b></td><td><b>yes</b></td><td>(a), (b), (c); all 432 real placements kept</td></tr>
+<tr><td>arrow (the axis projected into every face, pointing up the axis; arrows must agree)</td><td>144</td><td>no</td><td>(a), (c); rejects the 216 real placements that reverse the axis</td></tr>
+<tr><td>arrow + dot</td><td>0</td><td>yes</td><td>(a), (b), (c); 216 real placements kept, every real contact realised</td></tr>
 <tr><td>control: "dot meets dot"</td><td>–</td><td>no</td><td>rejects every real between-layer contact</td></tr></table>
 <p>Stretching the stacking along its axis by s (the tiling's linear image; in our coordinates only the metric changes) does jobs (a) and (c)
 by itself, and no linear map does job (b):</p>
-<div class="thm"><b>Theorem 4 (the tuned lattice).</b> For every stretch s ≠ 1 there are 720 placements (s = 2: 1296), and the tilted ones
+<div class="thm"><b>Theorem 4 (the lattice stretched along its axis).</b> For every stretch s ≠ 1 there are 720 placements (s = 2: 1296), and the tilted ones
 are exactly the 288 half-turns of real between-layer matchings (s = 2, where the between-layer faces become squares: 864); the dot alone
 is a faithful key for every s ≠ 1.</div>
-<p><i>Proof.</i> Under the stretch every squared distance is a + b·s², so a matching of corners is an isometry for every s, for one s, or for
+<p><i>Proof.</i> Under the stretch every squared distance is a + b × s², so a matching of corners is an isometry for every s, for one s, or for
 none; the only values with extra matchings are s = 1 (the in-plane rhombi of the RD congruent to the between-layer rhombi again) and s = 2
 (the between-layer faces square). For the 720 matchings valid for every s the isometry is a rational function of s², and its tilt is decided
-identically (exact_stretch.py, sympy): 288 tilted, all between-layer, for every s. The runs at s² = 6/5 and s² = 4 (exact_key.py) give the
-counts above, every untilted placement real, and the dot faithful. ∎</p>
+identically (exact_stretch.py, sympy): 288 tilted, all between-layer, for every s. An untilted placement has a coordinate matrix that fixes the layer plane
+and sends the axis to ± itself, so it is the same matrix for every s; the corner coordinates do not depend on s, so it is real for every
+s if for one. The dot rule reads only the corner matching. Hence the run at s² = 6/5 decides every s other than 1 and 2, and the run at
+s² = 4 decides s = 2 (exact_key.py): the counts above, every untilted placement real, and the dot faithful. ∎</p>
 <div class="thm"><b>Theorem 5 (no linear map replaces the dot).</b> For every invertible linear map M applied to a stacking tiling, every
 cell has an upper between-layer face across which the half-turn of its real neighbour is a tilted placement.</div>
 <p><i>Proof.</i> A linear image of a rhombus is a parallelogram, so the half-turn H about the line through the face's centre along its
@@ -120,25 +130,26 @@ normal carries the face onto itself and the neighbour B′ to a congruent copy o
 M<sup>−T</sup>z and the face has normal M<sup>−T</sup>n; H keeps the layer planes parallel only if these normals are parallel (impossible,
 as z and n are not) or perpendicular, that is z<sup>T</sup>(M<sup>T</sup>M)<sup>−1</sup>n = 0. The three upper faces of a cell have linearly
 independent normals, so the nonzero vector (M<sup>T</sup>M)<sup>−1</sup>z is perpendicular to at most two of them. ∎</p>
-<p>So the answer to "which marks are needed" is: at the ideal ratio, marks on both face classes; in a tuned lattice, the dot only, and the
-dot always. How many marks this is depends on how one counts: a single kind of mark, an arrow on every face along the axis pointing the
-same way, also does all three jobs; the invariant content is Theorem 3.</p>
+<p>So the answer to "which marks are needed" is: at the ideal ratio, marks on both face classes; in a lattice stretched along its axis,
+the dot only, and the dot always. A single kind of mark does not suffice in the forms tested: an arrow on every face along the axis,
+pointing the same way, leaves 144 tilted placements, all on between-layer faces, and needs the dot as well (exact_key.py).</p>
 
 <h2>4. The theorem: the key builds exactly the stackings</h2>
 <div class="thm"><b>Theorem 6 (rigidity and words).</b> With a faithful key (edge pair + dot at the ideal ratio, or the dot alone in a
-tuned lattice), every face-to-face tiling of space by copies of the two keyed cells is a close-packed stacking: all layer planes parallel,
+lattice stretched along its axis), every face-to-face tiling of space by copies of the two keyed cells is a close-packed stacking: all layer planes parallel,
 every layer complete and over one position, consecutive layers over different positions, every cell the cell of its layer's letter. Every
-word in h and c is the letter word of such a tiling, of exactly one stacking for each choice of the first two positions.</div>
-<p><i>Proof.</i> (1) Every contact of the tiling is an admitted placement, hence untilted, hence real (Theorems 2–4): the neighbour is the
+word in h and c is the letter word of such a tiling, of exactly one stacking for each choice of two different first positions.</div>
+<p><i>Proof.</i> (1) Every contact of the tiling is an admitted placement, hence untilted, hence real (Theorem 2, Corollary 3, Theorem 4): the neighbour is the
 true cell of a nearest-neighbour site, with the same axis and the same in-plane lattice. The face adjacency of a tiling is connected, so all
 cells share one axis, one in-plane lattice and one set of layer heights. (2) In-plane faces join translates in the same layer, and every
 face of a cell is covered, so the in-plane neighbours of every cell are all present: by connectedness of the triangular lattice the cells
 of a layer that meet one cell form a whole layer over one position. The cells of a whole layer cover the plane of its sites (in the ideal tiling
 every point of that plane is within 1/√3 of a site of the layer and at least √(2/3) from any other layer; a stretch maps this covering to
-a covering), so two whole layers at one height would overlap: each height carries exactly one layer. (3) Upper and lower faces join a cell
+a covering), so two whole layers at one height would overlap: each height carries exactly one layer. Steps (1)–(2) also make the indexing of layers by
+height and of sites by one triangular lattice well defined, which the Lean model presupposes. (3) Upper and lower faces join a cell
 to the layers above and below it, over different positions; an RD (turned) has them over two different positions and a TRD (mirrored) over
 the same one, so each cell is the cell of its layer's letter. (4) The rest is combinatorics, machine-checked in Lean 4 with Mathlib
-(module <code>DictoMetal.Stacking</code>, standard axioms only):</p>
+(entry https://github.com/DICTOR-Master/dicto-metal-stacking-lean, commit LEANCOMMIT, fixed; standard axioms only, three kernels):</p>
 <pre class="lean">theorem assembly_is_stacking (pos : ℤ → ℤ × ℤ → ZMod 3) (τ : ℤ → ℤ × ℤ → Bool)
     (hpos : ∀ i p q, tri p q → pos i p = pos i q)
     (hstep : ∀ i p, pos (i + 1) p ≠ pos i p)
@@ -147,13 +158,15 @@ the same one, so each cell is the cell of its layer's letter. (4) The rest is co
 <p>with <code>tri</code> the six in-plane neighbours of the triangular lattice ℤ × ℤ, proved connected (<code>tri_connected</code>); its
 converse <code>stacking_is_assembly</code>; <code>next_position</code> (the letter decides the next position: h repeats the layer below, c
 takes the third); <code>stacking_of_word</code> (every word, exactly one stacking for each pair of first positions; the construction of the
-ice entry [12]); <code>keep_iff_word</code>; and the controls <code>needs_inplane_keep</code> and <code>needs_step</code> (drop either
-hypothesis and an assembly that is not a stacking exists), with <code>dot_fits_iff</code> and <code>dot_kills_half_turn</code> (on the
+ice entry [12]); <code>keep_iff_word</code> (a labelling that agrees across in-plane neighbours is one value per layer, given by a
+unique word); and the controls <code>needs_inplane_keep</code> and <code>needs_step</code> (drop <code>hpos</code>, or drop <code>hstep</code>, and an
+assembly that is not a stacking exists), with <code>dot_fits_iff</code> and <code>dot_kills_half_turn</code> (on the
 abstract rhombus the dot admits exactly two of the four matchings, never a matching and its half-turn). The geometric steps (1)–(3) are the
 hypotheses. ∎</p>
-<p>The test behind (1) is local: one contact at a time, the representative sector of DICTO's rule, all faces of each class checked (the
-counts are the same on every face of a class). For a finite cluster with holes, steps (1) and (3) still hold, but step (2) can fail: two
-patches of one layer separated by a vacancy may lie over different positions under one whole layer above. Only tilings of space are claimed.</p>
+<p>The test behind (1) is local: one contact at a time, every face of each class checked. For a finite cluster with holes, steps (1) and
+(3) still hold, but the argument of step (2) does not: two patches of one layer separated by a gap (a row of missing cells) can lie over
+different positions under one whole layer above, since each patch touches that layer only through its own upper faces (argued, not
+computed). Only tilings of space are claimed.</p>
 <figure><img src="figures/metal-words.png" alt=""><figcaption>Figure 3. Words become stackings: one cell per layer along the axis, pulled
 apart, each the exact cell of its layer's three positions (blue c: RD; brown h: TRD), for a twin boundary, an intrinsic and an extrinsic fault
 of fcc, and the nine-layer stacking (sequences as printed by the sources of §5).</figcaption></figure>
@@ -167,7 +180,7 @@ so by Theorem 6 the keyed cells build it; the key admits every word and therefor
 <tr><td>fcc, Cu type</td><td>ABCABC…</td><td>c (3C)</td><td>Al, Ca, Ni, Cu, Sr, Rh, Pd, Ag, Yb, Ir, Pt, Au, Pb, Ac, Th, Es [3]</td></tr>
 <tr><td>double hcp, α-La type</td><td>ABAC…</td><td>hc (4H)</td><td>La, Ce, Pr, Nd, Pm, Am, Cm, Bk, Cf [3]</td></tr>
 <tr><td>α-Sm type (two printings)</td><td>ABABCBCAC…, ABCBCACAB…</td><td>hhc (9R), both</td><td>Sm [3]</td></tr>
-<tr><td>9R</td><td>ABCBCACAB</td><td>hhc (9R)</td><td>Li (with fcc) and Na (with hcp) after the low-temperature martensitic transformation from bcc [4]</td></tr></table>
+<tr><td>9R</td><td>ABCBCACAB</td><td>hhc (9R)</td><td>Li (with fcc, and disordered polytypes) and Na (with hcp) after the low-temperature martensitic transformation from bcc [4]</td></tr></table>
 <p>All at standard conditions except the last row. Cobalt occurs both hcp and fcc, the ideal transition at 450 °C, and "random intergrowth of
 the two is common" [9]: a word mixing h and c without period, which the keyed cells build as readily as any other.</p>
 <p><b>Stacking faults as local word changes.</b> In fcc (word c everywhere) the faults print as follows, and their words differ from cc…c only
@@ -188,15 +201,16 @@ fixing the kept corner, mirror images together), exact; a <i>keyed kind</i> adds
 the unordered pair of corner marks (dot or bare) and, at the ideal ratio, whether its face edge is marked (exact_hepta.py).</p>
 <div class="thm"><b>Proposition 7 (the count).</b> Each cell gives 48 heptahedra, filling 8/9 of it. At the ideal ratio the RD's are of 1
 shape and 4 keyed kinds, the TRD's of 3 shapes (one of them the RD's) and 5 keyed kinds. So fcc needs 1 shape (4 keyed kinds), hcp 3 shapes
-(5), and every stacking with both letters (double hcp, the nine-layer stacking, every faulted crystal) 3 shapes and 7 keyed kinds. In a tuned
-lattice (every stretch outside a finite set, the Gram entries compared as polynomials in s²) the RD gives 4 shapes and the TRD 5, together 6
+(5), and every stacking with both letters (double hcp, the nine-layer stacking, every faulted crystal) 3 shapes and 7 keyed kinds. In a lattice
+stretched along its axis (every stretch s ≠ 1: the Gram entries are compared as polynomials in s², and the only stretch where two of the
+shapes coincide is s = 1) the RD gives 4 shapes and the TRD 5, together 6
 shapes and 7 keyed kinds.</div>
 <p>The trapezoids are the only faces whose corner mean is not their area centroid; splitting them at the area centroid gives the TRD 4 shapes
-at the ideal ratio (and 7 shapes in all in a tuned lattice); the keyed counts do not change. As in the ice paper, these counts describe pieces
+at the ideal ratio (and 7 shapes in all in a lattice stretched along its axis); the keyed counts do not change. As in the ice paper, these counts describe pieces
 within the cells; each heptahedron fills space by itself (#126), so loose pieces do not force a stacking.</p>
 <figure><img src="figures/metal-heptahedra.png" alt=""><figcaption>Figure 4. The keyed RD and TRD cut into DICTO heptahedra, each piece
 pushed out along its face centre, coloured by keyed kind within each panel: ideal ratio (4 and 5 keyed kinds) and stretched by s = 5/4 (4 and
-5 shapes). Counts asserted in figs.py from the exact cut.</figcaption></figure>
+5 keyed kinds; s = 5/4 is not exceptional). Counts asserted in figs.py from the exact cut.</figcaption></figure>
 
 <h2>7. From fcc to bcc: the Bain path, and the NW and KS orientations</h2>
 <p>Take fcc as the integer points with even coordinate sum, the stacking axis [111], its layers the planes x + y + z = 2k. The Bain path is
@@ -219,12 +233,12 @@ normal by θ = 60° − arccos(1/√3) ≈ 5.2644°, cos θ = (1 + √6)/(2√3)
 <p><i>Proof.</i> Both layer lattices are symmetric in the line along [1−10]; a common lattice of rank two would, with each vector, contain
 its mirror image, hence common vectors along [1−10] and across it, so both √2 r and 2r/√3 would be rational, and their ratio √(3/2) too. ∎
 (Probably classical; the sources checked do not state it.) With the iron lattice parameters 3.59 Å and 2.866 Å the stretches are
-1.12901 and 0.92183. So the NW interface studied in DICTO's Frustruus work [13] has no finite period for any lattice parameters, which is why it
-is treated there through approximants: the keyed layers are carried across the transformation intact, but the two layer nets never share a
-period.</p>
+1.12901 and 0.92183. So the keyed layers are carried across the transformation intact, but in the NW relation the two layer nets never
+share a period, whatever the lattice parameters (the NW interface of #132 [13] is accordingly treated there through approximants).</p>
 <figure><img src="figures/metal-bain.png" alt=""><figcaption>Figure 5. The keyed RD carried along the Bain path (image of the stacking axis
 vertical) at λ = 1, 3/4 and 1/2, and the bcc Voronoi cell at λ = 1/2 for comparison (hexagons toward the 8 nearest, squares toward the 6
-next-nearest neighbours). Colours label face classes only.</figcaption></figure>
+next-nearest neighbours). The marks are carried with the cell: the six edges parallel to the axis (red) and the dots at the two apex corners.
+Colours label face classes only.</figcaption></figure>
 
 <h2>8. Scope</h2>
 <p>Everything is geometry of the ideal stackings and of their images under one stretch along the axis or one linear map; the stretched
@@ -235,11 +249,10 @@ mechanisms. The key is a matching rule on the cells, not a proposal about atoms.
 
 <h2>Contributions</h2>
 <p><b>Contributions.</b> The exact cells with their face classes and pole corners; the complete census of placements and the identification
-of the tilted ones (Theorem 2); the three jobs of a faithful key and the least keys, with exact counts for every weaker marking (Theorem 3);
-the tuned lattice for every stretch, with its two exceptional values (Theorem 4); the impossibility of replacing the dot by any linear map
+of the tilted ones (Theorem 2); the three jobs of a faithful key and the least keys, with exact counts for every weaker marking (Corollary 3);
+the lattice stretched along its axis, for every stretch, with its two exceptional values (Theorem 4); the impossibility of replacing the dot by any linear map
 (Theorem 5); rigidity and words (Theorem 6) with its machine-checked core; the real stackings and faults as words; the heptahedron counts;
-the exact Bain image and the NW incommensurability. The questions and directions are DICTO's; the computations and proofs were done with
-Claude (Anthropic).</p>
+the exact Bain image and the NW incommensurability.</p>
 <p><b>Credited.</b> The RD and TRD as the cells of close packing (classical); the h/c notation (Jagodzinski [1]) and the numerical symbols
 (Zhdanov, Ramsdell [2]); the structures of the elements [3]; the Li and Na phases as reviewed by Riffe and Christensen [4], who cite the
 primary work (Barrett 1947 and 1956; Overhauser 1984; Berliner, Werner, Smith, Schwarz and Blaschko); the fault sequences [5–8]; cobalt [9];
@@ -248,7 +261,8 @@ Wassermann); the cut of #126 [10]; the construction of stackings from words of t
 <p><b>Sources checked.</b> Opened and used: [3], [4], [5], [6], [7], [8], [9], [11]. Opened, not used: Wikipedia, "Close-packing of equal
 spheres" (names no elements); Wikipedia, "Crystal twinning" (gives no stacking sequence); H. Föll, script section 5.3.3 (an unclassified
 fault); Spannuth et al., arXiv cond-mat/0308580 (granular crystals, not metals). Not opened: the primary works cited in [4]; the 1956
-neodymium note; Britannica. For the census of placements, the three jobs and the rigidity theorem we found no earlier source.</p>
+neodymium note; Britannica; the literature on fcc(111)/bcc(110) epitaxy (E. Bauer, J. H. van der Merwe). For the census of placements, the
+three jobs and the rigidity theorem, none of the sources listed contains it; no separate search for matching rules on these cells was made.</p>
 
 <h2>References</h2>
 <p class="refs">[1] H. Jagodzinski, Eindimensionale Fehlordnung in Kristallen und ihr Einfluss auf die Röntgeninterferenzen, Acta Crystallographica 2 (1949) 201–207.<br>
@@ -263,5 +277,5 @@ neodymium note; Britannica. For the census of placements, the three jobs and the
 [10] DICTO, The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space, Paper #126, 2026, DICTO DOI: 10.5281/zenodo.24698637.<br>
 [11] K. Koumatos, A. Muehlemann, A theoretical investigation of orientation relationships and transformation strains in steels, arXiv:1604.05270 (2016).<br>
 [12] DICTO, Four Cells Build Every Ice Stacking, Paper #131, 2026, DICTO DOI: 10.5281/zenodo.24962889; Lean entry https://github.com/DICTOR-Master/dicto-ice-stacking-lean.<br>
-[13] DICTO, Frustruus (in preparation).</p>
+[13] DICTO, Frustruus: The Space Where Two Orders Meet, Paper #132, 2026, DICTO DOI: 10.5281/zenodo.24972605.</p>
 </body></html>

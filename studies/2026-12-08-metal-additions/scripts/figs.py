@@ -151,7 +151,14 @@ for lam in (1.0, 0.75, 0.5):
     for n, on in F:
         perp = abs(np.dot(n, ax)) < 1e-9; col = C_IN if perp else C_BTW
         reach2 = n[0] ** 2 + n[1] ** 2 + 0.5 * n[2] ** 2
-        parts.append(poly_part(bain_render(on, lam), [list(range(len(on)))], col, 1.0, rad=0.0035))
+        P = bain_render(on, lam); parts.append(poly_part(P, [list(range(len(on)))], col, 1.0, rad=0.0035))
+        for i in range(len(on)):                      # the key carried along: edges parallel to the axis marked, dots at the apex corners
+            dv = np.array(on[(i + 1) % len(on)]) - np.array(on[i])
+            if perp and np.linalg.norm(np.cross(dv, ax)) < 1e-9: parts.append(line_part(P[i], P[(i + 1) % len(on)], MARK, rad=0.0085))
+            if not perp and abs(abs(np.dot(on[i], ax)) - 1.5) < 1e-9:
+                q = P[i] + 0.24 * (P.mean(0) - P[i]); parts.append({'v': [np.round(q, 6).tolist()], 't': [], 'c': [], 'a': 1.0, 'tubes': [], 'rad': 0.022, 'balls': [[0, DOT]]})
+    nmark = sum(1 for p in parts if p['tubes'] and p['tubes'][0][2] == MARK); ndot = sum(1 for p in parts if p['balls'])
+    ok &= nmark == 12 and ndot == 6       # 6 axis-parallel edges, each drawn on its 2 in-plane faces; 3 + 3 between faces dotted
     S.append(scene(centred(parts), dirv=(0.35, 0.55, 0.76)))
 # the bcc Voronoi cell (truncated octahedron) at λ = 1/2 in the same frame
 TOv = [p for p in itertools.product((0, .5, 1, -.5, -1), repeat=3)]

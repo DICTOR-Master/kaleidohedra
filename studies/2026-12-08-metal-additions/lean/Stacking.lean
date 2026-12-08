@@ -1,12 +1,13 @@
 /-
-DICTO · close-packed (metal) stackings, combinatorial core of Theorem 3 of "A Key for the Close-Packed Stackings".
+DICTO · close-packed (metal) stackings, combinatorial core of Theorem 6 of "A Key for the Close-Packed Stackings" (the public entry is
+metal-stacking-entry: Challenge.lean / Solution.lean, copies in entry/).
 Work with Claude (Anthropic).
 
 Layers are indexed by `ℤ`; the sites of a layer are the points of the triangular lattice, coordinates `ℤ × ℤ`, with the six
 in-plane neighbours `±(1,0)`, `±(0,1)`, `±(1,-1)` (`tri`). An assembly of keyed cells gives each site of each layer a
 position `pos i p : ZMod 3` (A, B, C) and a cell `τ i p : Bool` (`true` = trapezo-rhombic dodecahedron, h; `false` = rhombic
 dodecahedron, c). The geometric facts proved exactly in the study (2026-12-08-metal-additions, exact_key.py) enter as hypotheses:
-* in-plane faces join translates: in-plane neighbours have the same position and the same cell (`hpos`, `hcell`);
+* in-plane faces join translates: in-plane neighbours have the same position (`hpos`);
 * between-layer faces join a cell to cells over a different position (`hstep`);
 * each cell's upper and lower faces place the layers next to it: the RD (turned) has them over two different positions, the
   TRD (mirrored) over the same position (`htype`).
@@ -87,7 +88,7 @@ theorem keep_iff_word {α : Type*} (τ : ℤ → ℤ × ℤ → α) :
   · rintro ⟨x, hx, -⟩ i p q _
     rw [hx i p, hx i q]
 
-/-- **Theorem 3, combinatorial core**: an assembly whose in-plane faces join translates, whose between-layer faces join cells
+/-- **Theorem 6, combinatorial core**: an assembly whose in-plane faces join translates, whose between-layer faces join cells
 over different positions, and whose cells fit the layers next to them, is a close-packed stacking with every cell the cell of its
 layer's letter. -/
 theorem assembly_is_stacking (pos : ℤ → ℤ × ℤ → ZMod 3) (τ : ℤ → ℤ × ℤ → Bool)
@@ -262,7 +263,7 @@ theorem no_keep_mixed : ∃ τ : ℤ → Bool → Bool, ¬ ∃ x : ℤ → Bool,
   rw [← h1] at h2
   exact Bool.noConfusion h2
 
-/-- The four matchings of two between-layer rhombi that keep acute corners on acute corners, as maps of corner indices
+/-- The four matchings of two between-layer rhombi that keep obtuse corners on obtuse corners, as maps of corner indices
 (corners in cyclic order 0 = pole corner (the dot), 1, 2 = the corner opposite the dot, 3): the rotations `k ↦ k + r` and
 the reflections `k ↦ r - k`, `r ∈ {0, 2}`. -/
 abbrev matching (r : Fin 4) (s : Bool) (k : Fin 4) : Fin 4 := if s then r - k else k + r

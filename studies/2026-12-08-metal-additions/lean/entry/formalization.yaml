@@ -1,0 +1,153 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4
+version: "v0.4"
+
+project:
+  name: "Close-packed stackings: keyed assemblies are exactly the stackings, and every word in h and c is one"
+  description: >-
+    Layers indexed by Z, sites of each layer the triangular lattice Z x Z with
+    its six in-plane neighbours. An assembly gives every site a position in
+    ZMod 3 (A, B, C) and a cell (h: trapezo-rhombic dodecahedron, c: rhombic
+    dodecahedron). If in-plane neighbours have the same position, the layer
+    above every site is over a different position, and every cell fits the
+    positions below and above it (c when they differ, h when they agree),
+    then the assembly is a close-packed stacking: one position per layer,
+    consecutive layers different, every cell the cell of its layer's letter;
+    conversely every stacking is such an assembly. The triangular lattice is
+    connected; labellings agreeing across in-plane neighbours are exactly
+    word labellings, with a unique word; the letter of a layer decides the
+    next position; every word in h and c is the letter word of exactly one
+    stacking for each choice of two different first positions. Controls:
+    neither the in-plane hypothesis nor the step hypothesis can be dropped.
+    On an abstract rhombus the dot rule admits exactly two of the four
+    matchings, never a matching with its half-turn. This formalises the
+    combinatorial core of Theorem 6 of DICTO's paper "A Key for the
+    Close-Packed Stackings"; the geometry (the exact placement census, the
+    key, and that a face-to-face tiling supplies the layered indexing) is
+    proved in the paper and enters here as hypotheses.
+  authors:
+    - "DICTO"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "DICTO"
+
+classification:
+  arxiv: ["math.CO", "math.MG"]
+  msc2020: ["52C22", "05C78"]
+
+sources:
+  - title: "A Key for the Close-Packed Stackings (draft of 8 December 2026; Theorem 6)"
+    authors:
+      - "DICTO"
+    id: "DICTO paper, A Key for the Close-Packed Stackings (DOI assigned at release)"
+    type: "paper"
+    location: "https://dictospheres.com"
+    relationship: "formalizes"
+    note: >-
+      The combinatorial core of Theorem 6 (rigidity and words) is formalised:
+      steps (3)-(4) of its proof, with steps (1)-(2) (every contact real, one
+      layer per height, the sites of a layer forming one triangular lattice)
+      presupposed by the model and the geometric facts as hypotheses. Also
+      the dot rule on an abstract rhombus. Not formalised: the exact cells
+      (Proposition 1), the placement census (Theorem 2), the three jobs of a
+      key (Corollary 3), the stretched lattice (Theorem 4), the linear-map
+      argument (Theorem 5), the metal stackings, the heptahedron counts, the
+      Bain path and Proposition 9.
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "participated"
+
+related_formalizations:
+  - id: "github:DICTOR-Master/dicto-ice-stacking-lean"
+    name: "Ice stackings: the keep-and-swap rule"
+    location: "https://github.com/DICTOR-Master/dicto-ice-stacking-lean"
+    relationship: "The construction of stackings from words (stacking_of_word) follows this entry."
+
+status:
+  scope: >-
+    Formalised: assembly_is_stacking and stacking_is_assembly, layers_uniform,
+    tri_connected, keep_iff_word, next_position, stacking_of_word, the
+    controls needs_inplane_keep, needs_step, no_keep_mixed, and
+    dot_fits_iff, dot_kills_half_turn (abstract rhombus). Not formalised:
+    the geometry of the cells, the placements and the key.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude Opus (Anthropic)"]
+      framework: "Claude Code (Opus)"
+      tool_setup: >-
+        A Claude Code agent wrote the Lean statements and proofs in a terminal
+        session, compiling with Lake against Mathlib v4.35.0-rc2 on a Linux
+        workstation; plain Mathlib tactics.
+      cost:
+        wall_time: "8 December 2026"
+        spend_usd: "subscription-based"
+        hardware: "local Linux workstation"
+      prompting_notes: >-
+        DICTO set the project and its questions; the agent stated the
+        combinatorial core of Theorem 6, proved it, reused the word-to-stacking
+        construction of the ice entry, and added the necessity controls; an
+        independent AI review of 8 December 2026 asked for the entry and for
+        the statement of what the model presupposes.
+  spend_usd: "subscription-based"
+  notes: >-
+    DICTO directed the work; the Lean statements and proofs were written by
+    the agent. Checked by a clean Lake build, #print axioms (only propext,
+    Classical.choice and Quot.sound) and the toolchain's lake comparator with
+    three kernels. No independent human line-by-line audit of the Lean code
+    has been made.
+
+fidelity:
+  divergences: >-
+    (1) Sites are the points of the triangular lattice in coordinates Z x Z,
+    the same lattice in every layer; that a face-to-face tiling by the keyed
+    cells has this layered form is the paper's steps (1)-(2), presupposed.
+    (2) The letters h and c are the two values of Bool (true = h). (3)
+    Positions A, B, C are ZMod 3. (4) dot_fits_iff and dot_kills_half_turn
+    use an abstract rhombus (corner 0 the dotted pole corner, 2 the corner
+    opposite, matchings k -> k + r and k -> r - k with r in {0, 2}); the
+    geometry of the faces is a modelling assumption.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    The statement file was compared with the paper (correspondence table in
+    README.md). An independent AI review (8 December 2026) was addressed.
+    Controls proved in the entry: needs_inplane_keep, needs_step,
+    no_keep_mixed. Copies of the entry with a changed statement in
+    Challenge.lean are rejected by the comparator, and the original proofs
+    fail on changed statements. The paper has not had human peer review.
+
+alignment:
+  namespace: "DictoMetal"
+  statements:
+    - source: "Theorem 6, combinatorial core"
+      lean: "DictoMetal.assembly_is_stacking"
+      module: "Challenge"
+      status: "proved"
+      note: "With stacking_is_assembly, tri_connected, layers_uniform, keep_iff_word."
+    - source: "Theorem 6, words and stackings"
+      lean: "DictoMetal.stacking_of_word"
+      module: "Challenge"
+      status: "proved"
+      note: "With next_position."
+    - source: "Theorem 6, controls"
+      lean: "DictoMetal.needs_inplane_keep"
+      module: "Challenge"
+      status: "proved"
+      note: "With needs_step, no_keep_mixed."
+    - source: "Section 3, the dot rule, abstract form"
+      lean: "DictoMetal.dot_fits_iff"
+      module: "Challenge"
+      status: "proved"
+      note: "With dot_kills_half_turn; abstract rhombus."
+
+acknowledgements: >-
+  Mathlib and the Lean FRO toolchain; the Palomar template. The h/c notation
+  is Jagodzinski's (1949); the numerical symbols are Zhdanov's (1945) and
+  Ramsdell's (1947).

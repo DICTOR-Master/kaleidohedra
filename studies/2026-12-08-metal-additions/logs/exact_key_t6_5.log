@@ -13,5 +13,8 @@ key D: kept 432; tilted kept 0; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'):
 key Dp: kept 432; tilted kept 0; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: True
 key E+Da: kept 432; tilted kept 288; real kept 144 {('RD', 'RD'): 72, ('TRD', 'TRD'): 72}; every real contact still realised: False; FAITHFUL: False
 key P: kept 720; tilted kept 288; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
-tuned lattice: the dot alone is faithful: True; no mark (must not be faithful): False
+arrow key: real placements reversing the axis 216; real placements rejected 216 (each reversing: True)
+key A: kept 360; tilted kept 144; real kept 216 {('RD', 'RD'): 72, ('RD', 'TRD'): 36, ('TRD', 'RD'): 36, ('TRD', 'TRD'): 72}; every real contact still realised: True; FAITHFUL: False
+key A+D: kept 216; tilted kept 0; real kept 216 {('RD', 'RD'): 72, ('RD', 'TRD'): 36, ('TRD', 'RD'): 36, ('TRD', 'TRD'): 72}; every real contact still realised: True; FAITHFUL: True
+stretched lattice: the dot alone is faithful: True; no mark (must not be faithful): False
 FINAL ok

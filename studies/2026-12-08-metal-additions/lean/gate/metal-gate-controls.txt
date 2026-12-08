@@ -1,0 +1,5 @@
+assembly_is_stacking letter flipped|||∀ i p, τ i p = letter a i := by|||∀ i p, τ i p = !letter a i := by
+next_position layer below -> above|||a (i + 1) = nxt (a (i - 1)) (a i) (letter a i) := by|||a (i + 1) = nxt (a (i + 1)) (a i) (letter a i) := by
+stacking_of_word unique -> letter flipped|||∀ i, letter a i = x i := by|||∀ i, letter a i = !x i := by
+dot_fits_iff r = 2 -> r = 0|||dotFits r s ↔ r = 2 := by|||dotFits r s ↔ r = 0 := by
+tri definition: other diagonal|||q = p + (1, -1) ∨ q = p + (-1, 1)|||q = p + (1, 1) ∨ q = p + (-1, -1)

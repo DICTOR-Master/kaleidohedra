@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DictoMetal.layers_uniform",
+    "DictoMetal.tri_connected",
+    "DictoMetal.keep_iff_word",
+    "DictoMetal.assembly_is_stacking",
+    "DictoMetal.stacking_is_assembly",
+    "DictoMetal.next_position",
+    "DictoMetal.stacking_of_word",
+    "DictoMetal.needs_inplane_keep",
+    "DictoMetal.needs_step",
+    "DictoMetal.no_keep_mixed",
+    "DictoMetal.dot_fits_iff",
+    "DictoMetal.dot_kills_half_turn"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

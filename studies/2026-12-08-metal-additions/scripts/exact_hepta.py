@@ -81,5 +81,28 @@ if __name__ == '__main__':
                 same = (len(R['TRD'][1]), len(R['TRD'][2])) == base
                 print(f'   control: corner-mean and area-centroid trapezoid splits give the same counts: {same} (must be False)')
                 ok &= not same
+
+    # exceptional stretches: the t > 0 where two shapes distinct for generic t coincide (each Gram entry a + b·t is linear in t)
+    def perms_of(k):
+        M = [[None] * 3 for _ in range(3)]; idx = [(p, q) for p in range(3) for q in range(p, 3)]
+        for (p, q), e in zip(idx, k): M[p][q] = M[q][p] = e
+        return [tuple(M[o[p]][o[q]] for p in range(3) for q in range(p, 3)) for o in itertools.permutations(range(3))]
+    for how in ('mean', 'centroid'):
+        keys = set()
+        for kind in ('RD', 'TRD'): keys |= {p['key'] for p in pieces(kind, None, how)}
+        keys = sorted(keys); exc = set()
+        for k1, k2 in itertools.combinations(keys, 2):
+            for k2p in perms_of(k2):
+                roots = set(); bad = False
+                for (a0, a1), (b0, b1) in zip(k1, k2p):
+                    if (a0, a1) == (b0, b1): continue
+                    if a1 == b1: bad = True; break
+                    roots.add((b0 - a0) / (a1 - b1))
+                if not bad and len(roots) == 1:
+                    r = roots.pop()
+                    if r > 0: exc.add(r)
+        print(f'exceptional stretches (faces split at the {"corner mean" if how == "mean" else "area centroid"}): t = s² in {sorted(str(x) for x in exc)}; '
+              f't = 6/5 and t = 25/16 (the figure) among them: {Fr(6, 5) in exc or Fr(25, 16) in exc}')
+        ok &= Fr(6, 5) not in exc and Fr(25, 16) not in exc
     print('heptahedra fill 8/9 of each cone tetrahedron (three corners of 1/27 cut, #126), hence 8/9 of each cell')
     print('FINAL ok' if ok else 'FINAL FAIL')

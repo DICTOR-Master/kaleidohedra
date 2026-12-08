@@ -36,5 +36,7 @@ tuned, GENERIC t (Gram entries a + b·t compared as polynomials; key D), faces s
    fcc (c): 4 shapes, 4 keyed kinds
    hcp (h): 5 shapes, 5 keyed kinds
    any stacking with both letters (dhcp hc, Sm-type hhc, ...): 7 shapes, 7 keyed kinds
+exceptional stretches (faces split at the corner mean): t = s² in ['1']; t = 6/5 and t = 25/16 (the figure) among them: False
+exceptional stretches (faces split at the area centroid): t = s² in ['1']; t = 6/5 and t = 25/16 (the figure) among them: False
 heptahedra fill 8/9 of each cone tetrahedron (three corners of 1/27 cut, #126), hence 8/9 of each cell
 FINAL ok

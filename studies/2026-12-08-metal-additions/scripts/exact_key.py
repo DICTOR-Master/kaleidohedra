@@ -15,6 +15,9 @@
 #      equatorial plane; an obtuse corner); a dotted face meets only a dotted face, and B's dot must land on the corner of f opposite
 #      f's dot (dot to undotted corner);
 #   Dp the same dot, permissive: a dotted face may meet an undotted one (the rule applies only when both carry dots);
+#   A  arrow: on every face the cell's axis projected into the face, pointing up the axis; a placement is kept when the two arrows
+#      point the same way (it rejects every real placement that reverses the axis; FAITHFUL below asks only that no tilted placement
+#      is kept and every real contact is still realised, the condition Theorem 6 uses);
 #   P  edge pair: on each in-plane rhombus of the RD, the two opposite edges with the larger axial component (the edges a stretch along
 #      the axis lengthens) are marked; marked faces meet only marked faces, marked edges onto marked edges.
 # FAITHFUL key: keeps no tilted placement and still realises every real contact.
@@ -38,6 +41,8 @@ def faces_of(kind, g):
         if d['cls'] == 'RDin':
             dk = [abs(f[(i + 1) % 4][2] - f[i][2]) for i in range(4)]; m = max(dk)
             d['edges'] = {frozenset((i, (i + 1) % 4)) for i in range(4) if dk[i] == m}
+        # arrow: the cell's axis e_z projected into the face plane (G-orthogonal projection), pointing up the axis
+        n = norm_cov(sub(f[1], f[0]), sub(f[2], f[0]), g); d['arrow'] = sub(EZ, mul(dot(EZ, n, g) / dot(n, n, g), n))
         out.append(d)
     return c, out
 
@@ -65,7 +70,7 @@ def placements(FA, FB, g):
                         if not (sideA * sideB < 0): continue
                         if mat_mul(transpose(L), mat_mul(g, L)) != g: continue
                         assert all(add(mat_vec(L, h[i]), T) == f[pi[i]] for i in range(k))
-                        out.append({'fa': fa, 'fb': fb, 'pi': pi, 'L': L, 'T': T})
+                        out.append({'fa': fa, 'fb': fb, 'pi': pi, 'L': L, 'T': T, 'g': g})
     return out
 
 
@@ -123,6 +128,9 @@ def fits(p, key):
         if fa['cls'] == 'RDin':
             img = {frozenset(pi[i] for i in e) for e in fb['edges']}
             if img != fa['edges']: return False
+    if 'A' in key:          # arrow: B's arrow, carried by L, must point the same way as A's arrow
+        a, b = p['fa']['arrow'], mat_vec(p['L'], p['fb']['arrow']); g = p['g']
+        if dot(a, b, g) <= 0 or dot(a, b, g) ** 2 != dot(a, a, g) * dot(b, b, g): return False
     for D in ('D', 'Dp', 'Da'):
         if D in key:
             da, db = 'dot' in fa, 'dot' in fb
@@ -171,7 +179,7 @@ if __name__ == '__main__':
     ok &= complete and unt_real and half_ok and (mirror_ok or t != 1)
     # keys
     res = {}
-    for key in ((), ('E',), ('E', 'D'), ('P', 'D'), ('D',), ('Dp',), ('E', 'Da'), ('P',)):
+    for key in ((), ('E',), ('E', 'D'), ('P', 'D'), ('D',), ('Dp',), ('E', 'Da'), ('P',), ('A',), ('A', 'D')):
         kept = [p for p in allp if fits(p, key)]
         tl = sum(tilted(p) for p in kept); rl = [p for p in kept if p['real']]
         # every real configuration still realised by some kept placement?
@@ -180,13 +188,17 @@ if __name__ == '__main__':
         for p in rl: bypair[(p['ka'], p['kb'])] = bypair.get((p['ka'], p['kb']), 0) + 1
         faithful = tl == 0 and keptreal == allreal
         res[key] = (tl, len(rl), faithful)
+        if key == ('A',):
+            rev = sum(1 for p in allp if p['real'] and mat_vec(p['L'], EZ) == mul(-1, EZ)); rej = sum(1 for p in allp if p['real'] and not fits(p, key))
+            print(f'arrow key: real placements reversing the axis {rev}; real placements rejected {rej} (each reversing: {rev == rej})')
         print(f'key {"+".join(key) or "none"}: kept {len(kept)}; tilted kept {tl}; real kept {len(rl)} {bypair}; every real contact still realised: {keptreal == allreal}; FAITHFUL: {faithful}')
     if t == 1:
         ok &= res[('P', 'D')][2] and res[()][0] == 936 and res[('E',)][0] == 360   # 360 = 288 between (half-turns) + 72 in-plane RD (diagonal mirrors); the earlier study counted only the 288
         ctrl_a = any(fits(p, ('E', 'Da')) and p['real'] and p['fa']['cls'] == p['fb']['cls'] == 'btw' for p in allp); ctrl_ED = res[('E', 'D')][2]
         print(f'control rule (a) dot meets dot keeps a real between-layer contact: {ctrl_a} (must be False); control E+D faithful: {ctrl_ED} (must be False)')
         ok &= not ctrl_a and not ctrl_ED
+        ok &= res[('A',)][0] == 144 and res[('A', 'D')][2]   # arrow alone keeps 144 tilted between-layer placements; arrow + dot faithful
     else:
         ok &= res[('D',)][2] and not res[()][2]
-        print(f'tuned lattice: the dot alone is faithful: {res[("D",)][2]}; no mark (must not be faithful): {res[()][2]}')
+        print(f'stretched lattice: the dot alone is faithful: {res[("D",)][2]}; no mark (must not be faithful): {res[()][2]}')
     print('FINAL ok' if ok else 'FINAL FAIL')

@@ -1,0 +1,20 @@
+METADATA ok (Palomar parser and template checks)
+  [source-check] FINAL ok
+AXIOMS 12 of 12 theorems use only propext, Classical.choice, Quot.sound (or a subset)
+21:09:49 con-ron kernel accepts the solution
+21:09:49 nanoda kernel accepts the solution
+21:09:52 Lean default kernel accepts the solution
+CONTROL assembly_is_stacking letter flipped: rejected (ok) in 21 s | error: Challenge and solution theorem statement do not match: 'DictoMetal.assembly_is_stacking'
+CONTROL next_position layer below -> above: rejected (ok) in 21 s | error: Challenge and solution theorem statement do not match: 'DictoMetal.next_position'
+CONTROL stacking_of_word unique -> letter flipped: rejected (ok) in 22 s | error: Challenge and solution theorem statement do not match: 'DictoMetal.stacking_of_word'
+CONTROL dot_fits_iff r = 2 -> r = 0: rejected (ok) in 21 s | error: Challenge and solution theorem statement do not match: 'DictoMetal.dot_fits_iff'
+CONTROL tri definition: other diagonal: rejected (ok) in 21 s | error: Const does not match between challenge and target 'DictoMetal.tri'
+GATE-FINAL ok
+COMPARE STATEMENTS: FINAL ok
+EXPECTED-FAIL NegDotZero.lean: fails (ok): 284:43: error: Tactic `decide` proved that the proposition
+EXPECTED-FAIL NegLetterFlipped.lean: fails (ok): 121:2: error: Tactic `rfl` failed: The left-hand side
+EXPECTED-FAIL NegNextAbove.lean: fails (ok): 140:16: error: Tactic `decide` proved that the proposition
+EXPECTED-FAIL NegStepDropped.lean: fails (ok): 118:37: error(lean.unknownIdentifier): Unknown identifier `hstep`
+EXPECTED-FAIL NegWordFlipped.lean: fails (ok): 240:31: error: Application type mismatch: The argument
+GIT CLEAN ok
+FINAL ok

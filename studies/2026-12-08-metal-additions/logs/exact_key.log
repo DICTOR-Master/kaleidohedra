@@ -16,5 +16,8 @@ key D: kept 504; tilted kept 72; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD')
 key Dp: kept 1080; tilted kept 648; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
 key E+Da: kept 504; tilted kept 360; real kept 144 {('RD', 'RD'): 72, ('TRD', 'TRD'): 72}; every real contact still realised: False; FAITHFUL: False
 key P: kept 720; tilted kept 288; real kept 432 {('RD', 'RD'): 144, ('RD', 'TRD'): 72, ('TRD', 'RD'): 72, ('TRD', 'TRD'): 144}; every real contact still realised: True; FAITHFUL: False
+arrow key: real placements reversing the axis 216; real placements rejected 216 (each reversing: True)
+key A: kept 360; tilted kept 144; real kept 216 {('RD', 'RD'): 72, ('RD', 'TRD'): 36, ('TRD', 'RD'): 36, ('TRD', 'TRD'): 72}; every real contact still realised: True; FAITHFUL: False
+key A+D: kept 216; tilted kept 0; real kept 216 {('RD', 'RD'): 72, ('RD', 'TRD'): 36, ('TRD', 'RD'): 36, ('TRD', 'TRD'): 72}; every real contact still realised: True; FAITHFUL: True
 control rule (a) dot meets dot keeps a real between-layer contact: False (must be False); control E+D faithful: False (must be False)
 FINAL ok
