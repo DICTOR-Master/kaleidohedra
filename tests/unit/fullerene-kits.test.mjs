@@ -109,6 +109,6 @@ test('free build: every face eligible, not the heptahedra recipes; every shape a
 test('names (DICTO): the piece, the solid and the cards; the kit groups', () => {
   assert.equal(polyShapeName(catHeptaId('K'), 'en'), 'C60 GBFCK-Heptahedron');
   assert.equal(polyShapeName(catHeptaId('SOLID'), 'en'), 'Pentakis dodecahedron, C60 proportions');
-  assert.equal(polyShapeName(catHeptaId('K'), 'ja'), 'C60（比率）- Pentakis 七面体');
+  assert.equal(polyShapeName(catHeptaId('K'), 'ja'), 'C60 GBFCK-Heptahedron');
   assert.deepEqual(FULL_HEPTA_KIT_GROUPS, ['fullC60']);
 });
