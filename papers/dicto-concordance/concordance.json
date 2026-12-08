@@ -458,8 +458,12 @@
    "doi": "23687223",
    "date": "2026-10-27",
    "date_first": true,
-   "version": 1,
-   "doi_v1": "23687224"
+   "version": 2,
+   "doi_v1": "23687224",
+   "doi_v2": "24961391",
+   "notes": [
+    "Version 2, 8 Dec 2026 (10.5281/zenodo.24961391): all-triangle slices complete in the four main directions (exact sweep, second engine); excavated dodecahedron = Vacuus-Solid (dodecahedron, 5 - 2 sqrt5) of #123; 12-dented icosahedron named a Hybrid-Vacuus."
+   ]
   },
   "63": {
    "title": "The White Queen 600-cell",
@@ -13372,6 +13376,14 @@
    "doi": "10.5281/zenodo.24885696",
    "concept": "10.5281/zenodo.24885695",
    "adds": "first release; Lean entry goldberg-revisited-lean @ 9a7ff71"
+  },
+  {
+   "date": "2026-12-08",
+   "paper": "#62 Shadows of the Fourth Dimension",
+   "version": 2,
+   "doi": "10.5281/zenodo.24961391",
+   "concept": "10.5281/zenodo.23687223",
+   "adds": "completeness of the all-triangle slices; excavated dodecahedron as Vacuus-Solid of #123; Hybrid-Vacuus named"
   }
  ],
  "status_box": [
