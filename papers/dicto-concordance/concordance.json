@@ -7675,6 +7675,16 @@
     "result": "DICTO's plane-piece conjecture (Dehn zero <=> space-filling): unsettled beyond three cuts; false if read for all Vacuus-Solids (RT special Vacuus-Solid)",
     "study": "2026-12-09-dehn-zero-census",
     "goes_to": "centre-pyramids paper (stated precisely)"
+   },
+   {
+    "result": "#126 Theorem 7(d) wording: the window piece is the POINT REFLECTION (mirror image) of H(T), 'turned through its centre' only when H(T) is achiral",
+    "study": "2026-12-09-heptahedra-scaling",
+    "goes_to": "#126 next version"
+   },
+   {
+    "result": "Scaling medium: any convex shape scales by 1 + 2d/3 about O with heptahedra, no gaps, no new kinds after the body; discrete factors only; flat exterior needs non-heptahedral fillers; affine maps commute",
+    "study": "2026-12-09-heptahedra-scaling",
+    "goes_to": "#130 or #126 next version (remark), applications note"
    }
   ]
  },
