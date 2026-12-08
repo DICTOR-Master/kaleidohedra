@@ -8,9 +8,10 @@
 # lattice C = L ∩ ζL, the turn by 120° about the AA atom (ω), and the in-plane half turns that swap the layers (they pair each orbit
 # of layer A with one of layer B and fix no atom, as the atoms lie off the mid-plane). So kinds = orbits of layer-A atoms under <C, ω>.
 # Exact: elements of Q(ω) as pairs of Fractions; C by Hermite normal form; orbits by union-find over the classes mod C.
+# Update 8 Dec (review): when 3 | r the two layers also share a hexagon centre (sixfold axis, Mele's D6 family); its 60° turn is added.
 # Controls: (+) N = 4 [L : C] equals the classical count 4(3m² + 3mr + r²) (gcd(r, 3) = 1) or 4(m² + mr + r²/3) (3 | r); the float
 # environments of tbg.py (rounded positions) give the same kinds at m = 1, 2 (computed here in floats, compared up to 120° turns);
-# (−) θ = 0 (ζ = 1) must give 2 kinds (the two sublattices); an incommensurate turn has C = {0} (no common translation).
+# (−/+) θ = 0 (AA stacking) must give 1 kind; an incommensurate turn has C = {0} (no common translation).
 import sys, itertools, math
 from fractions import Fraction as Fr
 from math import gcd
@@ -89,8 +90,26 @@ def kinds(zeta):
         b = reduce_mod(mul(W, a), C); m = key[b]
         if m == n: fixed += 1
         par[find(n)] = find(m)
+    # further layer-preserving turns: about a common hexagon centre (60°) or a common bond midpoint (180°) of the two layers
+    zi = inv(zeta); extra = []
+    H6 = (2 * DELTA[0], 2 * DELTA[1])                                   # a hexagon centre of A (2δ)
+    BM = [(DELTA[0] / 2, DELTA[1] / 2), mul(W, (DELTA[0] / 2, DELTA[1] / 2)), mul(mul(W, W), (DELTA[0] / 2, DELTA[1] / 2))]
+    isint = lambda v: v[0].denominator == 1 and v[1].denominator == 1
+    for base, k, rot in [(H6, 6, (Fr(1), Fr(1)))] + [(b_, 2, (Fr(-1), Fr(0))) for b_ in BM]:   # 1 + ω = e^{iπ/3}; −1
+        for i in range(p):
+            for j in range(r):
+                c = (Fr(i) + base[0], Fr(j) + base[1]); cb = mul(zi, c)
+                same = any(isint(sub(cb, bb)) for bb in ([H6] if k == 6 else BM))
+                if not same: continue
+                extra.append((k, c))
+                for n, a in enumerate(atoms):
+                    img = add(c, mul(rot, sub(a, c))); m = key[reduce_mod(img, C)]
+                    par[find(n)] = find(m)
+                break
+            else: continue
+            break
     K = len({find(i) for i in range(len(atoms))})
-    return idx, K, fixed
+    return idx, K, fixed, extra
 
 def zeta_mr(m, r):
     """commensurate turn for indices (m, r): the classical angle cos θ = (3m² + 3mr + r²/2)/(3m² + 3mr + r²); found as α/ᾱ with
@@ -107,47 +126,48 @@ def zeta_mr(m, r):
 
 out, ok = [], True
 assert sub(mul(W, DELTA), DELTA)[0].denominator == 1 and sub(mul(W, DELTA), DELTA)[1].denominator == 1
-idx0, K0, f0 = kinds((Fr(1), Fr(0)))
-out.append(f'control θ = 0: [L:C] = {idx0}, kinds = {K0} (must be 2)'); ok &= K0 == 2
+idx0, K0, f0, x0 = kinds((Fr(1), Fr(0)))
+out.append(f'control θ = 0 (AA stacking): [L:C] = {idx0}, kinds = {K0} (must be 1: the sixfold turn about a common hexagon centre exchanges the sublattices)'); ok &= K0 == 1
 rows = []
 for m in range(1, 9):
     for r in range(1, 7):
         if gcd(m, r) != 1: continue
         z, al = zeta_mr(m, r)
-        idx, K, fx = kinds(z)
+        idx, K, fx, ext = kinds(z)
         Ncl = 4 * (3 * m * m + 3 * m * r + r * r) if r % 3 else 4 * (m * m + m * r + r * r // 3)
         th = math.degrees(math.acos(float(z[0] - z[1] / 2)))
-        rows.append((m, r, th, 4 * idx, Ncl, K, fx))
+        rows.append((m, r, th, 4 * idx, Ncl, K, fx, sorted({k for k, c in ext})))
         ok &= 4 * idx == Ncl
-for m, r, th, N, Ncl, K, fx in rows:
-    out.append(f'(m, r) = ({m}, {r}): θ = {th:.4f}°, atoms per cell N = {N} (classical {Ncl}), room kinds {K}, layer-A atoms fixed by the 120° turn {fx}; '
-               f'(N/2 + 2·fixed)/3 = {Fr(N // 2 + 2 * fx, 3)}')
-    ok &= Fr(N // 2 + 2 * fx, 3) == K
-r1 = [(m, K) for m, r, th, N, Ncl, K, fx in rows if r == 1]
+for m, r, th, N, Ncl, K, fx, ext in rows:
+    pred = Fr(N + 8, 6) if r % 3 else Fr(N + 8, 12)
+    out.append(f'(m, r) = ({m}, {r}): θ = {th:.4f}°, N = {N} (classical {Ncl}), room kinds {K}; extra turns about common centres of order '
+               f'{ext or "none"}; {"(N + 8)/6" if r % 3 else "(N + 8)/12"} = {pred}')
+    ok &= pred == K and ((6 in ext) == (r % 3 == 0)) and set(ext) <= {2, 6}
+r1 = [(m, K) for m, r, th, N, Ncl, K, fx, ext in rows if r == 1]
 form = all(K == 2 * m * m + 2 * m + 2 for m, K in r1)
 out.append(f'r = 1 family: kinds = 2m² + 2m + 2 for m = 1..8: {form}'); ok &= form
-# float cross-check against tbg.py-style environments (rounded positions of all atoms within radius 2.2, both layers, up to 120° turns)
-def float_kinds(m, R=14):
-    z, al = zeta_mr(m, 1)
+# float cross-check against tbg.py-style environments (rounded positions of all atoms within radius 2.6, both layers), compared up to
+# turns by 120° (3 ∤ r) or 60° (3 | r) about the atom
+def float_kinds(m, r, R=16):
+    z, al = zeta_mr(m, r)
     w = np.exp(2j * np.pi / 3); zc = complex(float(z[0]), 0) + float(z[1]) * w
     d = complex(float(DELTA[0]), 0) + float(DELTA[1]) * w
     A = [i + j * w + s for i in range(-R, R + 1) for j in range(-R, R + 1) for s in (0, d)]
     B = [zc * p for p in A]
     allp = np.array([(p.real, p.imag, 0.0) for p in A] + [(p.real, p.imag, 1.0) for p in B])
-    envs = set()
+    envs = set(); nt = 3 if r % 3 else 6
     for p in A:
         if abs(p) > R * 0.4: continue
-        q = allp - np.array([p.real, p.imag, 0]); q = q[np.linalg.norm(q, axis=1) < 2.2]
+        q = allp - np.array([p.real, p.imag, 0]); q = q[np.linalg.norm(q, axis=1) < 2.6]
         best = None
-        for k in range(3):
-            c, s = math.cos(2 * math.pi * k / 3), math.sin(2 * math.pi * k / 3)
+        for k in range(nt):
+            c, s = math.cos(2 * math.pi * k / nt), math.sin(2 * math.pi * k / nt)
             rq = np.c_[c * q[:, 0] - s * q[:, 1], s * q[:, 0] + c * q[:, 1], q[:, 2]]
             t = tuple(sorted(tuple(np.round(v, 4) + 0.0) for v in rq)); best = t if best is None or t < best else best
         envs.add(best)
     return len(envs)
-for m in (1, 2):
-    fk = float_kinds(m); ex = dict(r1)[m]; out.append(f'float cross-check m = {m}: {fk} environment kinds (exact {ex})'); ok &= fk == ex
-# incommensurate: a turn whose cos is irrational has no common translation (C = {0}); then every atom of A is its own kind up to the
-# 3 turns: infinitely many kinds (Proposition in the paper). Shown here only as the absence of coincidences in a large box (float).
+exact = {(m, r): K for m, r, th, N, Ncl, K, fx, ext in rows}
+for m, r in ((1, 1), (2, 1), (1, 3), (2, 3)):
+    fk = float_kinds(m, r); out.append(f'float cross-check (m, r) = ({m}, {r}): {fk} environment kinds (exact {exact[(m, r)]})'); ok &= fk == exact[(m, r)]
 print('\n'.join(out))
 print('FINAL ok' if ok else 'FINAL FAIL')

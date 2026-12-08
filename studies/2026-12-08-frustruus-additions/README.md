@@ -70,16 +70,21 @@ maps one to the other).
 twisted bilayer, 2 NW, 1 KS), so a patch of n interface atoms holds at least n/12 (n/2, n) kinds: this is the growth seen in
 nw_interface.py (11, 25, 49) and tbg.py (169, 511, 1033).
 
-(b) Twisted bilayer (tbg_exact.py FINAL ok; controls: N = classical count for all 33 coprime (m, r) with m ≤ 8, r ≤ 6; float
-environments agree at m = 1, 2; θ = 0 gives 2 kinds). **Theorem: for every commensurate twist about an atom (AA site), the number of room
-kinds is K = (N + 8)/6, N = atoms per moiré cell.** r = 1: K = 2m² + 2m + 2 (6, 14, 26, 42, … ). Proof: C = L ∩ ζL = αL with α ∈ Z[ω]
-not divisible by 1 − ω, so [L : C] = N(α) ≡ 1 (mod 3) and 1 − ω is invertible mod α: the 120° turn fixes exactly one class per
-sublattice; Burnside over the 2[L : C] = N/2 classes of layer A gives (N/2 + 4)/3; the in-plane half turns pair layer A with layer B and fix
-no atom. Classical, credited: N (Lopes dos Santos, Peres, Castro Neto 2007; Shallcross et al. 2008/2010; Mele 2010, whose Wyckoff
-analysis gives the two fixed sites). The formula for K was not found in the sources checked.
+(b) Twisted bilayer (tbg_exact.py FINAL ok; controls: N = classical count for all 33 coprime (m, r) with m ≤ 8, r ≤ 6; θ = 0 (AA)
+gives 1 kind; float environments agree at (m, r) = (1, 1), (2, 1), (1, 3), (2, 3)). **Theorem (corrected 8 Dec after review): for a
+commensurate twist about an atom, room kinds K = (N + 8)/6 when 3 ∤ r (family D3) and K = (N + 8)/12 when 3 | r (family D6: a hexagon
+centre of A lies over one of B, and the 60° and 180° turns about it keep both layers).** r = 1: K = 2m² + 2m + 2 (6, 14, 26, 42, …);
+3 | r: (1,3) 3, (2,3) 5, (1,6) 7, (4,3) 11, (5,3) 15, (5,6) 23, (7,3) 25, (7,6) 35, (8,3) 31. The first version missed the sixfold turn
+(it gave 6, 10, 14, 22, … for these, and 2 for θ = 0); the script now adds every turn about a common hexagon centre (order 6) or common
+bond midpoint (order 2) and finds them exactly when 3 | r. Proof: ζ = u·α/ᾱ (u a sixth root of unity), C = αL, N(α) ≡ 1 (mod 3), one
+fixed class per sublattice under the 120° turn; Burnside gives (N/2 + 4)/3, and with the sixfold turns (60°, 180° fix no atom)
+(N/2 + 4)/6; in-plane half turns pair the layers. Classical, credited: N and the angle (Lopes dos Santos, Peres, Castro Neto 2007, 2012,
+arXiv:1202.1088, opened); Shallcross et al.; the D3/D6 families (Mele 2010, sublattice-exchange odd/even). No count of room kinds found
+in the sources checked.
 
 (a) Meteorite iron (meteor_exact.py FINAL ok; controls: identical nets → one-atom period; brute-force orbit count agrees; sheared bcc net
-loses the mirror). Misfit = max |stretch − 1| of the strain put on the bcc net (a_f 3.59 Å, a_b 2.866 Å only choose the approximants).
+loses the mirror). Misfit = the largest |principal stretch − 1| of the strain put on the bcc net. a_f = 3.59 Å, a_b = 2.866 Å are assumed
+model inputs; they only choose the approximants.
 NW keeps the mirror x → −x (nets and stacking offsets checked) only for rectangular approximants:
 
 | NW rectangular | period (fcc + bcc atoms) | room kinds |
@@ -106,8 +111,10 @@ tetrahedron) ≠ 0, Σ D(golden Frustrua) = D(I·φ³) − D(I).
 
 **Results (proved).**
 - Every Frustruus of sections 1 (golden 11, stellation 7, great icosahedron 2, Dogstar 2, Sunstar 3) has D ≠ 0; its rooms are
-  congruent or mirror images, so each room has D = D(F)/rooms ≠ 0. **No Frustruus-Room is a finite union of DICTO heptahedra** (any
-  tetrahedra, any sizes, with their window halves: all have D = 0 by #126 Prop. 4), nor of any space-filling polyhedra (Debrunner 1980).
+  congruent or mirror images, so each room has D = D(F)/rooms ≠ 0. **No Frustruus-Room is a finite union without overlaps of DICTO
+  heptahedra** (any tetrahedra, any sizes, with their point-reflected partners, the window pieces of #126 Theorem 7: all have D = 0 by
+  #126 Prop. 4), nor of polyhedra each of which tiles space by congruent copies (D = 0: Debrunner 1980, Lagarias–Moews 1995, as stated in
+  the Wikipedia article Dehn invariant, opened 8 Dec).
 - The eight golden pairs from ID ⊂ O to M ⊂ I·φ³ have a part of D in angle classes that no two of the cycle's 31 plane normals make
   (new classes, or new primes 109, 2081 in the tan ∈ K class). **No finite mix of pieces whose faces lie in the 31 planes** (Vacuus-Solids
   and Hybrid-Vacuus stars of the icosahedral solids, Kepler–Poinsot stars, stellation cells), any sizes and placements, fills their rooms.
@@ -124,6 +131,10 @@ tetrahedron) ≠ 0, Σ D(golden Frustrua) = D(I·φ³) − D(I).
 fig_cells.py → renders/html/figA, figB (house renderer render3d.py), fig_network.py (PIL, 2D), shots.sh (house shots.mjs, Playwright on
 the host), compose.py → renders/cards/frustruus-golden-parts.png, frustruus-stellation-parts.png, frustruus-network-rooms.png. Each
 script checks the drawn part / kind counts against the computed ones.
+
+## Review (8 Dec): all findings applied in the paper (Theorem 4 split by 3 | r; Theorem 2 'contact separates the sphere';
+Frustruus (D0, Sunstar) kept as the whole, the Sunstar dividing it; ten cases; third stellation layer = dent + spike; lattice constants
+as model inputs; Theorem 5/6 wording; Dehn proof criteria; single-kind ratios compared at 100 digits; GI winding numbers float).
 
 ## Sources checked
 Reference library (2026-11-03-reference-library): Dehn 1901; Debrunner 1980; Conway, Radin, Sadun 1999; Coxeter et al., The Fifty-Nine

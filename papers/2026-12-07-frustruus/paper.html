@@ -14,44 +14,47 @@ figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#33
 <div class="status"><b>Status (draft notes, deleted at publication).</b> Tentative draft, second state (8 Dec: three additions, §§3–5). Satellite paper of
 the central paper "DICTO Heptahedra Build Every Crystal Lattice". Studies 2026-12-07-ekp-fair-die (§§1–2), 2026-12-07-meteorite-interface,
 2026-12-08-twisted-bilayer and 2026-12-08-frustruus-additions (§§3–5: every script with a conditional FINAL ok and controls). Exact in
-ℚ(√5) except: the no-φ-step search of §1 (float, scope stated) and the harmonic fingerprint of §2 (quadrature). Lattice constants
-(3.59 Å, 2.866 Å) only choose approximants: to cite. Open: mixed fillings by pieces in the 31 planes (§5); Fable review before publishing.</div>
+ℚ(√5) except: the no-φ-step search of §1 (float, scope stated), the harmonic fingerprint of §2 (quadrature) and the winding numbers of the
+great icosahedron's cells (float, integer-rounded). Third state (8 Dec, after review): Theorem 4 corrected for 3 | r (sixfold family, (N + 8)/12),
+Theorem 2 and Theorems 5–6 worded more exactly. Lattice constants are assumed model inputs. Open: mixed fillings by solids with faces parallel to
+the 31 planes (§5); independent review of this state before release.</div>
 <p><b>Known, new, and the question.</b> Known: nested polyhedra of the golden and stellation cycles (#35, #42), their volumes and the
-stellation cells (Coxeter et al.); the Dehn invariant as the obstruction to cutting one polyhedron into another (Dehn; Debrunner); coincidence
+stellation cells (Coxeter et al.); the Dehn invariant as the obstruction to cutting one polyhedron into another (Dehn; Debrunner; Lagarias and Moews); coincidence
 lattices of crystal interfaces and of twisted graphene, with their atom counts (Ranganathan; Bollmann; Lopes dos Santos et al.; Shallcross et
 al.; Mele). New: the space between two orders, named <b>Frustruus</b> by DICTO, studied as an object in its own right, cellular between nested
 solids and network between crystals. We compute it exactly for every neighbouring pair of both cycles and prove what decides its form
 (Theorem 2: the contact of the two boundaries); we count its rooms exactly at every approximant of two crystal interfaces, with a formula
-for twisted graphene (Theorem 4); and we prove that none of these rooms can be filled by DICTO heptahedra, and most not by any solid built
-in the cycle's planes (Theorems 5 and 6). The question answered: what shape does the space between two incompatible orders take, and can
+for twisted graphene (Theorem 4); and we prove that none of these rooms can be filled by DICTO heptahedra, and, for eight of the eleven golden
+pairs, not by any solids with faces in the 31 icosahedral planes (Theorems 5 and 6). The question answered: what shape does the space between two incompatible orders take, and can
 either order's pieces fill it?</p>
 <h2>1. The Cellular-Frustruus (D0, Sunstar), exactly</h2>
 <div class="thm"><b>Theorem 1.</b> The Frustruus (D0, Sunstar) has volume 314/3 − 2√5 (hull 344/3, D0 10 + 2√5). The Sunstar's hull crosses
 the cycle's axes at 4/φ², 5/3, 4/√5, 3/φ and 8/φ³ times the ladder's base distances: none is a power of φ.</div>
-<p>Consequently no polyhedron built from the cycle's planes at φ-step distances (five plane orbits under the pyritohedral group), nor from
-φ-step corners on its axes, nor a Vacuus-Solid on such a hull, touches both D0 and the hull (exhaustive search, float; control: the
+<p>Consequently, in a float search (scope in §6), no polyhedron built from the cycle's planes at φ-step distances (five plane orbits under the pyritohedral group), nor from
+φ-step corners on its axes, nor a Vacuus-Solid on such a hull, touches both D0 and the hull (control: the
 octahedron |x| + |y| + |z| ≤ 3 at the off-ladder factor 3 passes the same tests).</p>
 <h2>2. Its form: rooms and a cubic signal</h2>
 <p>The three coordinate planes, Pacioli's golden-rectangle planes and the octahedron's Vacuus (#123), cut the space into eight equal
-<b>Frustruus-Rooms</b> of volume 157/12 − √5/4 each (Figure 2). The only fit of the gap, the octahedron above, has exactly this Vacuus: the
+<b>Frustruus-Rooms</b> of volume 157/12 − √5/4 each (Figure 2). The one fit found, the octahedron above, has exactly this Vacuus: the
 fit for the meeting of two orders is the solid whose Vacuus is the meeting of their mirrors. A harmonic fingerprint of the space's angular
 mass shows its shape to be about 91% cubic, with the strongest terms at degrees 4 and 8, which no icosahedral shape has (Figure 1). The
-Sunstar itself sits between D0 and its hull: Frustruus (D0, Sunstar) is the six Dogstars, 36 − 12√5, in 6 parts and 24 rooms; Frustruus
-(Sunstar, hull) is 206/3 + 10√5, one connected part, 8 rooms (§3).</p>
+Sunstar itself divides it: the part inside the Sunstar is the six Dogstars, 36 − 12√5, in 6 parts and 24 rooms; the part outside
+(Sunstar ⊂ hull) is 206/3 + 10√5, one part, 8 rooms (§3).</p>
 <figure><img src="figures/gap_d_harmonic.png" alt=""><figcaption>Figure 1. Thickness along each ray, and the icosahedral and cubic parts of the space's mass.</figcaption></figure>
 <figure><img src="figures/gap_d_octant.png" alt=""><figcaption>Figure 2. One Frustruus-Room.</figcaption></figure>
 <h2>3. A law across whole cycles: the contact decides the form</h2>
-<p class="hook">Where two nested solids only touch at points, the space between them is one shell; where they lie flat on each other, it falls into separate parts.</p>
+<p class="hook">Where two nested solids only touch at points, the space between them is one shell; where their contact closes rings around regions of the sphere, it falls into separate parts.</p>
 <p>A Frustruus-Room is a part of the Frustruus cut by the mirror planes both solids keep; the parts we count first are the connected
-parts of the open Frustruus. Every station below is star-shaped from the common centre O: the convex ones trivially; the stellations
+parts of the open Frustruus. Every station below is star-shaped from the common centre O, except the Sunstar, which is counted by cells: the convex ones trivially; the stellations
 because along a ray from O the set of face planes passed only grows and each stellation rule is closed under taking fewer planes; the Cleo
 star because each spike lies in the cone over its own face.</p>
-<div class="thm"><b>Theorem 2 (the parts law).</b> Let P ⊂ Q be polyhedra star-shaped from O, with no face plane through O, and let U be the
-set of directions in which the boundary of P lies strictly below that of Q. The open Frustruus is homeomorphic to U × (0, 1). Hence its
-connected parts correspond to the regions into which the contact directions cut the sphere: it is one connected shell when P and Q are
-loose or touch only at points, and it falls apart exactly when the contact contains closed curves.</div>
+<div class="thm"><b>Theorem 2 (the parts law).</b> Let P ⊂ Q be polyhedra star-shaped from a point O interior to P, with no face plane through O,
+and let U be the set of directions in which the boundary of P lies strictly below that of Q. The open Frustruus, the interior of Q minus
+P, is homeomorphic to U × (0, 1). Hence it is one connected shell when P and Q are loose or touch only at points, and it falls apart exactly
+when the contact directions separate the sphere (some closed curve of contact directions with non-contact directions on both sides); the
+number of parts is the number of regions of the sphere minus the contact (Euler's formula on the contact graph).</div>
 <p><i>Proof.</i> In polar coordinates the open Frustruus is {(u, ρ) : u ∈ U, r<sub>P</sub>(u) &lt; ρ &lt; r<sub>Q</sub>(u)}, and the radial
-functions are continuous, so ρ ↦ (ρ − r<sub>P</sub>)/(r<sub>Q</sub> − r<sub>P</sub>) straightens it to U × (0, 1). ∎</p>
+functions are continuous, since no ray from O lies in a face plane; so ρ ↦ (ρ − r<sub>P</sub>)/(r<sub>Q</sub> − r<sub>P</sub>) straightens it to U × (0, 1). ∎</p>
 <p>We computed every neighbouring pair exactly in ℚ(√5) (Tables 1 and 2; Figures 3 and 4). Parts were counted twice where possible: by the
 sphere count (Euler's formula on the contact graph) and by joining exact cells of the face-plane arrangement through common faces. Rooms
 were counted on one chamber of the common mirrors (a sector pilot); chamber volume times the number of chambers returns the Frustruus
@@ -70,21 +73,22 @@ volume in every pair.</p>
 <tr><td>M ⊂ I·φ³</td><td>15/2 + 10√5/3 (volume ratio φ)</td><td>20 corners of M</td><td>1</td></tr></table>
 <p style="font-size:8.6pt">Table 1. The eleven Frustrua of the twelve-station golden cycle (Dharma frame of #35; exact). They sum to
 (φ⁹ − 1) vol I, and the outer two equal #35's 30 and 60 pieces (controls). Every pair has 120 Frustruus-Rooms, one per sector.</p>
-<table><tr><th>stellation cycle</th><th>Frustruus volume</th><th>volume ratio</th><th>parts</th><th>one part</th></tr>
+<table><tr><th>stellation cycle</th><th>Frustruus volume</th><th>vol Q / vol P</th><th>parts</th><th>one part</th></tr>
 <tr><td>D0 ⊂ small stellated dodecahedron</td><td>8√5</td><td>√5</td><td>12 pyramids</td><td>2√5/3</td></tr>
 <tr><td>small stellated ⊂ great dodecahedron</td><td>20</td><td>φ</td><td>30 wedges</td><td>2/3</td></tr>
 <tr><td>great dodecahedron ⊂ I1</td><td>(20 + 20√5)/3</td><td>φ³/3</td><td>20 dents</td><td>2φ/3</td></tr>
 <tr><td>I1 ⊂ great stellated dodecahedron</td><td>(220 + 100√5)/3</td><td>3</td><td>20 spikes</td><td>2φ⁵/3</td></tr>
 <tr><td>great stellated dodecahedron ⊂ D3</td><td>440 + 196√5</td><td>φ⁵/√5</td><td>1 (20 tips touch)</td><td>–</td></tr>
-<tr><td>D0 ⊂ I1, I1 ⊂ D3 (Chain of Karma)</td><td>(80 + 44√5)/3, (1540 + 688√5)/3</td><td></td><td>1, 1 (loose)</td><td></td></tr>
-<tr><td>I0 ⊂ great icosahedron ⊂ I3</td><td>180 + 248√5/3, 1420/3 + 632√5/3</td><td></td><td>1 (loose), 1</td><td></td></tr>
-<tr><td>core D<sub>−3</sub> ⊂ Dogstar ⊂ its cube</td><td>216 − 96√5, 2 + 2√5</td><td></td><td>1, 1</td><td></td></tr></table>
+<tr><td>D0 ⊂ I1, I1 ⊂ D3 (Chain of Karma)</td><td>(80 + 44√5)/3, (1540 + 688√5)/3</td><td>–</td><td>1, 1 (loose)</td><td>–</td></tr>
+<tr><td>I0 ⊂ great icosahedron ⊂ I3</td><td>180 + 248√5/3, 1420/3 + 632√5/3</td><td>–</td><td>1 (loose), 1</td><td>–</td></tr>
+<tr><td>core D<sub>−3</sub> ⊂ Dogstar ⊂ its cube</td><td>216 − 96√5, 2 + 2√5</td><td>–</td><td>1, 1</td><td>–</td></tr></table>
 <p style="font-size:8.6pt">Table 2. The stellation cycle (D0 = (±1, ±1, ±1) and cyclic (0, ±1/φ, ±φ); I<sub>k</sub> = φ<sup>k</sup>·I0, D<sub>k</sub> = φ<sup>k</sup>·D0;
 exact). Ih pairs have 120 rooms; the Dogstar pairs, under the pyritohedral group, 8 rooms of 3 sectors each.</p>
-<p>What the tables show. Along the stellation cycle each Frustruus is one layer of cells of D0's face planes, and two cells of one layer
-never share a face (crossing a plane changes the layer by one), so the parts are the cells themselves. Along both cycles every Frustruus
+<p>What the tables show. For D0 ⊂ small stellated ⊂ great dodecahedron the Frustruus is one layer of cells of D0's face planes (12, 30);
+the third layer (20 cells) is cut by the faces of I1 into a dent and a spike each. Two cells of one layer never share a face (crossing a
+plane changes the layer by one), so the parts are single cells or their halves. Along both cycles every Frustruus
 that falls apart does so into one orbit of congruent parts, sitting on the 5-fold, 3-fold or 2-fold axes or on the mirrors (12, 20, 30, 60);
-we observed this in all nine cases and do not claim it in general. The volume ratios of the dodecahedral turn are √5, φ, φ³/3, 3 and
+we observed this in all ten cases of Tables 1 and 2 (and in the six Dogstars of the Sunstar) and do not claim it in general. The volume ratios of the dodecahedral turn are √5, φ, φ³/3, 3 and
 φ⁵/√5: the factors √5 and 3 come and go in pairs, and the turn closes on φ·φ³·φ⁵ = φ⁹.</p>
 <figure><img src="figures/frustruus-golden-parts.png" alt=""><figcaption>Figure 3. The golden cycle: the Frustruus parts of three pairs, pulled apart from the centre, and one of the 120 rooms of the connected shell M ⊂ I·φ³. Exact stations.</figcaption></figure>
 <figure><img src="figures/frustruus-stellation-parts.png" alt=""><figcaption>Figure 4. The stellation cycle: one part per cell of one layer, and one room of the shell inside D3.</figcaption></figure>
@@ -93,12 +97,12 @@ we observed this in all nine cases and do not claim it in general. The volume ra
 <p>A room of a Network-Frustruus is the surrounding of one interface atom, both crystals seen from it. Two atoms have congruent surroundings
 exactly when a symmetry of the whole interface maps one to the other, so the room kinds are the orbits of the interface atoms under the
 symmetries both crystals keep.</p>
-<div class="thm"><b>Proposition 3.</b> If the two crystals share no translation, each room kind holds at most as many atoms as the
+<div class="thm"><b>Proposition 3.</b> If the two crystals share no translation, the symmetry group of the interface is finite and fixes a point, so each room kind holds at most as many atoms as the
 interface's point group has elements (at most 12 for twisted graphene, 2 for the Nishiyama–Wassermann interface, 1 for Kurdjumov–Sachs), so a patch
 of n interface atoms holds at least n/12, n/2 or n room kinds.</div>
 <p>This is the endless growth found by sampling (11, 25, 49 kinds of interface cell at the meteorite interface; 169, 511, 1033 surroundings
 at a generic twist of 13°). Approximants restore a period. In octahedrite meteorites bcc kamacite grows in fcc taenite on its {111} planes;
-we strain the bcc (110) net so that it shares a period with the fcc (111) net, misfit being the largest stretch put on it. The
+we strain the bcc (110) net so that it shares a period with the fcc (111) net, misfit being the largest |principal stretch − 1| of the strain put on the bcc net. The
 Nishiyama–Wassermann interface keeps one mirror (checked for both nets and their stacking offsets), and an approximant keeps it exactly
 when its strain is rectangular; the Kurdjumov–Sachs interface, turned by 60° − arccos(1/√3) ≈ 5.26°, keeps none.</p>
 <table><tr><th>Nishiyama–Wassermann, rectangular</th><th>atoms per period (fcc + bcc)</th><th>room kinds</th></tr>
@@ -107,62 +111,78 @@ when its strain is rectangular; the Kurdjumov–Sachs interface, turned by 60° 
 <tr><td>&lt; 1%: 9 : 8 by 11 : 12, centred</td><td>99 + 96</td><td>55 + 54</td></tr>
 <tr><td>&lt; 0.5%: 9 : 8 by 12 : 13</td><td>216 + 208</td><td>120 + 117</td></tr>
 <tr><td>&lt; 0.2%: 26 : 23 by 12 : 13, centred</td><td>312 + 299</td><td>162 + 156</td></tr></table>
-<p style="font-size:8.6pt">Table 3. Room kinds at the mirror-keeping approximants (exact for the strained model; lattice constants 3.59 and
-2.866 Å only choose the approximants). With a general strain the mirror is lost and every atom of a period is its own kind: smallest
+<p style="font-size:8.6pt">Table 3. Room kinds at the mirror-keeping approximants (exact for the strained model). The lattice constants
+a<sub>fcc</sub> = 3.59 Å and a<sub>bcc</sub> = 2.866 Å are assumed model inputs (typical of Fe–Ni taenite and kamacite); they only choose
+which approximants are near. With a general strain the mirror is lost and every atom of a period is its own kind: smallest
 periods 11 + 10 (misfit &lt; 4%) and 97 + 93 (&lt; 0.5%) for Nishiyama–Wassermann; 11 + 10, 64 + 62, 82 + 79 and 131 + 126 (&lt; 4, 2,
 1, 0.5%) for Kurdjumov–Sachs.</p>
 <p>Twisted bilayer graphene turned about a common atom by a commensurate angle has N atoms per moiré cell, with N = 4(3m² + 3mr + r²)
-(or 4(m² + mr + r²/3) when 3 divides r) for coprime indices m, r: this count is classical (Lopes dos Santos, Peres and Castro Neto;
-Shallcross et al.; Mele). What is new here is the number of room kinds.</p>
+(or 4(m² + mr + r²/3) when 3 divides r) for coprime indices m, r: the angle, the cells and the two cases are classical (Lopes dos Santos,
+Peres and Castro Neto 2007, 2012; Shallcross et al.), and so are the two symmetry families, D3 when 3 ∤ r and D6 when 3 | r, where a
+hexagon centre of one layer also lies over a hexagon centre of the other (Mele's sublattice-exchange odd and even structures). We did not
+find a count of room kinds (symmetry-distinct atoms) in the sources checked (§7).</p>
 <div class="thm"><b>Theorem 4.</b> For every commensurate twist of bilayer graphene about a common atom, the number of room kinds is
-(N + 8)/6. For r = 1 it is 2m² + 2m + 2 (6, 14, 26, 42, …).</div>
+(N + 8)/6 when 3 ∤ r (family D3) and (N + 8)/12 when 3 | r (family D6). For r = 1 it is 2m² + 2m + 2 (6, 14, 26, 42, …); for
+(m, r) = (1, 3), (2, 3), (1, 6), (4, 3) it is 3, 5, 7, 11.</div>
 <p><i>Proof.</i> Take layer A as the lattice L = ℤ[ω] (ω = e<sup>2πi/3</sup>) with its second sublattice, and layer B as layer A turned by
-ζ = α/ᾱ. Cancelling the ramified prime 1 − ω, α is prime to ᾱ, so the common translations are L ∩ ζL = αL, of index N(α) = N/4, and
-N(α) ≡ 1 (mod 3). Then 1 − ω is invertible modulo α, so the turn by 120° about the common atom fixes exactly one class of each sublattice
-of layer A (the two threefold sites of Mele's analysis). By Burnside's lemma the N/2 atoms of layer A per cell fall into (N/2 + 4)/3
-orbits; the half turns in the plane swap the layers and fix no atom, so this is the count for both layers. ∎ Checked exactly for all 33
-coprime (m, r) with m ≤ 8, r ≤ 6, and by sampled surroundings at m = 1, 2 (Figure 5).</p>
+ζ = u·α/ᾱ, u a sixth root of unity. Cancelling the ramified prime 1 − ω, α is prime to ᾱ, so the common translations are L ∩ ζL = αL, of
+index N(α) = N/4, and N(α) ≡ 1 (mod 3). Then 1 − ω is invertible modulo α, so the turn by 120° about the common atom fixes exactly one class
+of each sublattice of layer A (the two threefold sites of Mele's analysis). When 3 ∤ r these turns and the translations are all the
+symmetries keeping layer A, and Burnside's lemma puts the N/2 atoms of layer A per cell into (N/2 + 4)/3 orbits. When 3 | r the layers also
+share a hexagon centre, and the turns by 60° and 180° about it keep both layers and fix no atom; Burnside over the group of order six gives
+(N/2 + 4)/6. In both families the half turns in the plane swap the layers and fix no atom, so the count holds for both layers. ∎ Checked
+exactly for all 33 coprime (m, r) with m ≤ 8, r ≤ 6 (θ = 0 gives 1 kind, as it must), and by sampled surroundings at (m, r) = (1, 1),
+(2, 1), (1, 3), (2, 3) (Figure 5).</p>
 <figure><img src="figures/frustruus-network-rooms.png" alt=""><figcaption>Figure 5. Room kinds at two approximants: twisted graphene at θ = 13.17° (one moiré cell, 14 kinds) and the meteorite interface at the 1% approximant (one period, 55 + 54 kinds; the mirror lines dashed).</figcaption></figure>
 <p>In real crystals misfit dislocations take up the misfit (Frank and van der Merwe; Matthews); the approximant periods are to be
 compared with measured spacings.</p>
 <h2>5. Can the rooms be filled?</h2>
 <p class="hook">DICTO set out to reverse-engineer the gaps and seed the solid that fills them; the answer is a measured no.</p>
-<p>A polyhedron cut into finitely many pieces has the Dehn invariant of the sum of the pieces (Dehn); every polyhedron that fills space has
-Dehn invariant zero (Debrunner), and so has every DICTO heptahedron, the piece left when a tetrahedron's three outer corners are cut at a
-third (#126, Proposition 4). We computed the Dehn invariant of every Frustruus of §3 exactly, extending to ℚ(√5) the method Conway, Radin
+<p>A polyhedron that is a finite union without overlaps of pieces has the Dehn invariant of the sum of the pieces (Dehn); a polyhedron that
+tiles space by congruent copies of itself has Dehn invariant zero (Debrunner; Lagarias and Moews), and so
+has every DICTO heptahedron, the piece left when a tetrahedron's three outer corners are cut at a third (#126, Proposition 4). We computed the Dehn invariant of every Frustruus of §3 exactly, extending to ℚ(√5) the method Conway, Radin
 and Sadun used for angles with rational squared cosines: an angle θ gives e<sup>2iθ</sup> in a quadratic extension of ℚ(√5); angles in
 different extensions are independent modulo π; inside the extension ℚ(i, √5) independence is read from prime valuations in ℚ(i) and
-ℚ(√−5); inside the others, relations were found numerically and then verified exactly.</p>
-<div class="thm"><b>Theorem 5.</b> Every Frustruus of Tables 1 and 2, the Sunstar's included, has nonzero Dehn invariant, and so has each of
-its rooms. Hence no Frustruus-Room of either cycle is a finite union of DICTO heptahedra (of any tetrahedra, any sizes, together with their
-window halves), nor of any polyhedra that fill space.</div>
+ℚ(√−5); inside the others, relations were found numerically and then verified exactly. What makes this a proof: every dihedral angle θ
+has cos²θ in ℚ(√5); each class is tied to one base angle by relations verified exactly in its field; and the base angle is not a rational
+multiple of π, because cos 2θ is none of ±1, ±½, 0, (±1 ± √5)/4, the only such cosines in ℚ(√5).</p>
+<div class="thm"><b>Theorem 5.</b> Every Frustruus of Tables 1 and 2 has nonzero Dehn invariant, and so has Frustruus (D0, Sunstar) with both
+its parts, the six Dogstars and the part outside the Sunstar; so has each room. Hence no Frustruus-Room of either cycle is a finite union
+without overlaps of DICTO heptahedra (of any tetrahedra, any sizes, together with their point-reflected partners, the window pieces of #126,
+Theorem 7), nor of polyhedra each of which tiles space by congruent copies of itself.</div>
 <p>The rooms of one pair are congruent or mirror images, so a room carries the invariant of its Frustruus divided by the number of rooms.
 Controls: the cube and the regular heptahedron of #126 give zero, the regular tetrahedron does not, and the eleven golden Frustrua add up to
 the invariant of I·φ³ minus that of I.</p>
-<div class="thm"><b>Theorem 6.</b> For the eight golden pairs from ID ⊂ O to M ⊂ I·φ³, the Dehn invariant has a part in angles that no two
-of the cycle's 31 planes make with each other. So no finite mix of solids whose faces lie in those planes (the Vacuus-Solids and
-Hybrid-Vacuus solids of the icosahedral solids, the Kepler–Poinsot polyhedra, the stellation cells), of any sizes and placements, fills
+<div class="thm"><b>Theorem 6.</b> Call the 31 planes through O normal to the icosahedral axes (6 fivefold, 10 threefold, 15 twofold) the 31
+icosahedral planes. For the eight golden pairs from ID ⊂ O to M ⊂ I·φ³, the Dehn invariant has a part in angles that no two of these
+planes make with each other. So no finite mix of solids with faces parallel to those planes, any sizes and translations (for example the
+excavated dodecahedron, the great dodecahedron, #62's 12-dented icosahedron, the Kepler–Poinsot polyhedra and the stellation cells), fills
 their rooms.</div>
-<p>For the other pairs Dehn's test alone does not exclude such solids. Tested one kind at a time, at any size (n copies at scale s need
-the room's invariant to be n·s times the piece's, and n² = (n·s)³ vol(piece)/vol(room) to be a square of a whole number): the excavated
+<p>For the other pairs Dehn's test alone does not exclude such solids. Tested one kind at a time, as copies of one common size, any size (n copies at scale s need
+the room's invariant to be n·s times the piece's, and n² = (n·s)³ vol(piece)/vol(room) to be a square of a whole number; the exact coefficients are compared at 100 digits): the excavated
 dodecahedron, Vacuus-Solid (dodecahedron, 5 − 2√5) (Wenninger), the great dodecahedron, Vacuus-Solid (icosahedron, 3√5 − 6) (Poinsot), and
 #62's 12-dented icosahedron, Hybrid-Vacuus (icosidodecahedron, 1/φ; pentagons), fill no room and no part of any pair; a part of D0 ⊂ small
-stellated dodecahedron tested against its own pyramid passes with n = 1 (control). What does fill the rooms is each pair's own cells:
+stellated dodecahedron tested against its own pyramid passes with n = 1 (control). What does fill each Frustruus is its own cells:
 pyramids, wedges, dents and spikes along the stellation cycle, the inward pyramids and valley tetrahedra of Cleo star ⊂ D′ and the 30 and
 60 pieces of #35, and the six Dogstars.</p>
 <h2>6. Scope</h2>
-<p>Proved: Theorems 1, 2, 4, 5, 6, Proposition 3, Tables 1–3 and the single-kind tests, exact in ℚ(√5) or in integers. Float: the
-no-φ-step search of §1 (convex, the cycle's directions under the pyritohedral group, k = −1 to 3) and the harmonic fingerprint of §2.
-Observed, not claimed in general: split Frustrua are one orbit of congruent parts. Open: whether a mix of several kinds of solids in the
-31 planes fills a room of the pairs not covered by Theorem 6; the blocker is that Dehn's conditions can be met by mixtures, so a finite
+<p>Proved: Theorems 1, 2, 4, 5, 6, Proposition 3, Tables 1–3 and the single-kind tests, exact in ℚ(√5) or in integers (the single-kind
+ratios compared at 100 digits). Float: the no-φ-step search of §1 (convex, the cycle's directions under the pyritohedral group, k = −1 to
+3), the harmonic fingerprint of §2, and the membership of the great icosahedron's cells, decided by winding numbers summed in floats and
+rounded to whole numbers (within 10⁻⁶).
+Observed, not claimed in general: split Frustrua are one orbit of congruent parts. Open: whether a mix of several kinds of solids with faces parallel to the
+31 icosahedral planes fills a room of the pairs not covered by Theorem 6; the blocker is that Dehn's conditions can be met by mixtures, so a finite
 search over kinds and counts, or a dissection, is needed. The network results hold for the ideal, unrelaxed interfaces and their strained
 approximants.</p>
 <h2>7. Sources checked</h2>
 <p>Read or held in our reference library: Dehn (1901); Conway, Radin and Sadun (1999); Coxeter, Du Val, Flather and Petrie, The Fifty-Nine
 Icosahedra; Ranganathan, Srivastava and Lord (2006) on coincidence lattices as approximants of irrational orientations; Xiong, Zou, Zhang
-and Jiang (2026) on quasiperiodic interfaces; Mele (2010) and two symmetry analyses of commensurate twisted bilayers (2025), where the atom
-count and the threefold sites are found and the count of room kinds (N + 8)/6 is not; #35, #42, #62, #123, #126. Cited, not opened:
-Debrunner (1980); Lopes dos Santos, Peres and Castro Neto (2007); Shallcross et al. (2008, 2010); Ranganathan (1966) and Bollmann (1970) on
+and Jiang (2026) on quasiperiodic interfaces; Lopes dos Santos, Peres and Castro Neto, Continuum model of the twisted graphene bilayer,
+Phys. Rev. B 86, 155449 (2012; arXiv:1202.1088: the angle cos θ = (3m² + 3mr + r²/2)/(3m² + 3mr + r²), the cells of both cases gcd(r, 3) = 1
+and 3, Mele's sublattice-exchange odd and even); Mele (2010) and two symmetry analyses of commensurate twisted bilayers (2025), where the atom
+count and the threefold sites are found and no count of room kinds; the article "Dehn invariant" (Wikipedia, read 8 Dec 2026), which states
+that every space-filling tile has Dehn invariant zero, citing Debrunner (1980) and Lagarias and Moews (1995); #35, #42, #62, #123, #126.
+Cited, not opened: Debrunner (1980); Lagarias and Moews (1995); Lopes dos Santos, Peres and Castro Neto (2007); Shallcross et al. (2008, 2010); Ranganathan (1966) and Bollmann (1970) on
 coincidence and O-lattices; Nishiyama, Wassermann, Kurdjumov and Sachs (orientation relations); Frank and van der Merwe, Matthews (misfit
 dislocations); Wenninger (excavated dodecahedron); G. W. Hart (Dogstar, via #42). No source checked treats the space between nested
 stations as an object with parts and rooms.</p>
@@ -170,6 +190,6 @@ stations as an object with parts and rooms.</p>
 <p>The gap (d) closed negatively with its exact cause; the exact volume and rooms of Frustruus (D0, Sunstar); the cubic signature; the
 reading of the octahedron's Vacuus as the meeting of the mirrors; the parts law (Theorem 2) and the exact Frustrua of both cycles; the
 room count of twisted graphene (Theorem 4) and the exact room kinds of the meteorite approximants; the proof that heptahedra cannot fill
-any of these rooms, and solids in the cycle's planes not most of them (Theorems 5, 6). Directions, the question of filling and all names
+any of these rooms, and, for eight of the eleven golden pairs, no solids with faces in the 31 icosahedral planes (Theorems 5, 6). Directions, the question of filling and all names
 DICTO's; computations with Claude (Anthropic). Credited as above; built on #8, #35, #42, #62, #123, #126.</p>
 </body></html>

@@ -1,37 +1,39 @@
-control θ = 0: [L:C] = 1, kinds = 2 (must be 2)
-(m, r) = (1, 1): θ = 21.7868°, atoms per cell N = 28 (classical 28), room kinds 6, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 6
-(m, r) = (1, 2): θ = 32.2042°, atoms per cell N = 52 (classical 52), room kinds 10, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 10
-(m, r) = (1, 3): θ = 38.2132°, atoms per cell N = 28 (classical 28), room kinds 6, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 6
-(m, r) = (1, 4): θ = 42.1034°, atoms per cell N = 124 (classical 124), room kinds 22, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 22
-(m, r) = (1, 5): θ = 44.8218°, atoms per cell N = 172 (classical 172), room kinds 30, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 30
-(m, r) = (1, 6): θ = 46.8264°, atoms per cell N = 76 (classical 76), room kinds 14, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 14
-(m, r) = (2, 1): θ = 13.1736°, atoms per cell N = 76 (classical 76), room kinds 14, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 14
-(m, r) = (2, 3): θ = 27.7958°, atoms per cell N = 52 (classical 52), room kinds 10, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 10
-(m, r) = (2, 5): θ = 35.5673°, atoms per cell N = 268 (classical 268), room kinds 46, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 46
-(m, r) = (3, 1): θ = 9.4300°, atoms per cell N = 148 (classical 148), room kinds 26, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 26
-(m, r) = (3, 2): θ = 16.4264°, atoms per cell N = 196 (classical 196), room kinds 34, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 34
-(m, r) = (3, 4): θ = 26.0078°, atoms per cell N = 316 (classical 316), room kinds 54, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 54
-(m, r) = (3, 5): θ = 29.4093°, atoms per cell N = 388 (classical 388), room kinds 66, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 66
-(m, r) = (4, 1): θ = 7.3410°, atoms per cell N = 244 (classical 244), room kinds 42, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 42
-(m, r) = (4, 3): θ = 17.8966°, atoms per cell N = 124 (classical 124), room kinds 22, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 22
-(m, r) = (4, 5): θ = 25.0397°, atoms per cell N = 532 (classical 532), room kinds 90, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 90
-(m, r) = (5, 1): θ = 6.0090°, atoms per cell N = 364 (classical 364), room kinds 62, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 62
-(m, r) = (5, 2): θ = 10.9927°, atoms per cell N = 436 (classical 436), room kinds 74, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 74
-(m, r) = (5, 3): θ = 15.1782°, atoms per cell N = 172 (classical 172), room kinds 30, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 30
-(m, r) = (5, 4): θ = 18.7340°, atoms per cell N = 604 (classical 604), room kinds 102, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 102
-(m, r) = (5, 6): θ = 24.4327°, atoms per cell N = 268 (classical 268), room kinds 46, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 46
-(m, r) = (6, 1): θ = 5.0858°, atoms per cell N = 508 (classical 508), room kinds 86, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 86
-(m, r) = (6, 5): θ = 19.2748°, atoms per cell N = 892 (classical 892), room kinds 150, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 150
-(m, r) = (7, 1): θ = 4.4085°, atoms per cell N = 676 (classical 676), room kinds 114, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 114
-(m, r) = (7, 2): θ = 8.2556°, atoms per cell N = 772 (classical 772), room kinds 130, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 130
-(m, r) = (7, 3): θ = 11.6351°, atoms per cell N = 292 (classical 292), room kinds 50, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 50
-(m, r) = (7, 4): θ = 14.6222°, atoms per cell N = 988 (classical 988), room kinds 166, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 166
-(m, r) = (7, 5): θ = 17.2782°, atoms per cell N = 1108 (classical 1108), room kinds 186, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 186
-(m, r) = (7, 6): θ = 19.6529°, atoms per cell N = 412 (classical 412), room kinds 70, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 70
-(m, r) = (8, 1): θ = 3.8902°, atoms per cell N = 868 (classical 868), room kinds 146, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 146
-(m, r) = (8, 3): θ = 10.4174°, atoms per cell N = 364 (classical 364), room kinds 62, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 62
-(m, r) = (8, 5): θ = 15.6541°, atoms per cell N = 1348 (classical 1348), room kinds 226, layer-A atoms fixed by the 120° turn 2; (N/2 + 2·fixed)/3 = 226
+control θ = 0 (AA stacking): [L:C] = 1, kinds = 1 (must be 1: the sixfold turn about a common hexagon centre exchanges the sublattices)
+(m, r) = (1, 1): θ = 21.7868°, N = 28 (classical 28), room kinds 6; extra turns about common centres of order none; (N + 8)/6 = 6
+(m, r) = (1, 2): θ = 32.2042°, N = 52 (classical 52), room kinds 10; extra turns about common centres of order none; (N + 8)/6 = 10
+(m, r) = (1, 3): θ = 38.2132°, N = 28 (classical 28), room kinds 3; extra turns about common centres of order [2, 6]; (N + 8)/12 = 3
+(m, r) = (1, 4): θ = 42.1034°, N = 124 (classical 124), room kinds 22; extra turns about common centres of order none; (N + 8)/6 = 22
+(m, r) = (1, 5): θ = 44.8218°, N = 172 (classical 172), room kinds 30; extra turns about common centres of order none; (N + 8)/6 = 30
+(m, r) = (1, 6): θ = 46.8264°, N = 76 (classical 76), room kinds 7; extra turns about common centres of order [2, 6]; (N + 8)/12 = 7
+(m, r) = (2, 1): θ = 13.1736°, N = 76 (classical 76), room kinds 14; extra turns about common centres of order none; (N + 8)/6 = 14
+(m, r) = (2, 3): θ = 27.7958°, N = 52 (classical 52), room kinds 5; extra turns about common centres of order [2, 6]; (N + 8)/12 = 5
+(m, r) = (2, 5): θ = 35.5673°, N = 268 (classical 268), room kinds 46; extra turns about common centres of order none; (N + 8)/6 = 46
+(m, r) = (3, 1): θ = 9.4300°, N = 148 (classical 148), room kinds 26; extra turns about common centres of order none; (N + 8)/6 = 26
+(m, r) = (3, 2): θ = 16.4264°, N = 196 (classical 196), room kinds 34; extra turns about common centres of order none; (N + 8)/6 = 34
+(m, r) = (3, 4): θ = 26.0078°, N = 316 (classical 316), room kinds 54; extra turns about common centres of order none; (N + 8)/6 = 54
+(m, r) = (3, 5): θ = 29.4093°, N = 388 (classical 388), room kinds 66; extra turns about common centres of order none; (N + 8)/6 = 66
+(m, r) = (4, 1): θ = 7.3410°, N = 244 (classical 244), room kinds 42; extra turns about common centres of order none; (N + 8)/6 = 42
+(m, r) = (4, 3): θ = 17.8966°, N = 124 (classical 124), room kinds 11; extra turns about common centres of order [2, 6]; (N + 8)/12 = 11
+(m, r) = (4, 5): θ = 25.0397°, N = 532 (classical 532), room kinds 90; extra turns about common centres of order none; (N + 8)/6 = 90
+(m, r) = (5, 1): θ = 6.0090°, N = 364 (classical 364), room kinds 62; extra turns about common centres of order none; (N + 8)/6 = 62
+(m, r) = (5, 2): θ = 10.9927°, N = 436 (classical 436), room kinds 74; extra turns about common centres of order none; (N + 8)/6 = 74
+(m, r) = (5, 3): θ = 15.1782°, N = 172 (classical 172), room kinds 15; extra turns about common centres of order [2, 6]; (N + 8)/12 = 15
+(m, r) = (5, 4): θ = 18.7340°, N = 604 (classical 604), room kinds 102; extra turns about common centres of order none; (N + 8)/6 = 102
+(m, r) = (5, 6): θ = 24.4327°, N = 268 (classical 268), room kinds 23; extra turns about common centres of order [2, 6]; (N + 8)/12 = 23
+(m, r) = (6, 1): θ = 5.0858°, N = 508 (classical 508), room kinds 86; extra turns about common centres of order none; (N + 8)/6 = 86
+(m, r) = (6, 5): θ = 19.2748°, N = 892 (classical 892), room kinds 150; extra turns about common centres of order none; (N + 8)/6 = 150
+(m, r) = (7, 1): θ = 4.4085°, N = 676 (classical 676), room kinds 114; extra turns about common centres of order none; (N + 8)/6 = 114
+(m, r) = (7, 2): θ = 8.2556°, N = 772 (classical 772), room kinds 130; extra turns about common centres of order none; (N + 8)/6 = 130
+(m, r) = (7, 3): θ = 11.6351°, N = 292 (classical 292), room kinds 25; extra turns about common centres of order [2, 6]; (N + 8)/12 = 25
+(m, r) = (7, 4): θ = 14.6222°, N = 988 (classical 988), room kinds 166; extra turns about common centres of order none; (N + 8)/6 = 166
+(m, r) = (7, 5): θ = 17.2782°, N = 1108 (classical 1108), room kinds 186; extra turns about common centres of order none; (N + 8)/6 = 186
+(m, r) = (7, 6): θ = 19.6529°, N = 412 (classical 412), room kinds 35; extra turns about common centres of order [2, 6]; (N + 8)/12 = 35
+(m, r) = (8, 1): θ = 3.8902°, N = 868 (classical 868), room kinds 146; extra turns about common centres of order none; (N + 8)/6 = 146
+(m, r) = (8, 3): θ = 10.4174°, N = 364 (classical 364), room kinds 31; extra turns about common centres of order [2, 6]; (N + 8)/12 = 31
+(m, r) = (8, 5): θ = 15.6541°, N = 1348 (classical 1348), room kinds 226; extra turns about common centres of order none; (N + 8)/6 = 226
 r = 1 family: kinds = 2m² + 2m + 2 for m = 1..8: True
-float cross-check m = 1: 6 environment kinds (exact 6)
-float cross-check m = 2: 14 environment kinds (exact 14)
+float cross-check (m, r) = (1, 1): 6 environment kinds (exact 6)
+float cross-check (m, r) = (2, 1): 14 environment kinds (exact 14)
+float cross-check (m, r) = (1, 3): 3 environment kinds (exact 3)
+float cross-check (m, r) = (2, 3): 5 environment kinds (exact 5)
 FINAL ok
