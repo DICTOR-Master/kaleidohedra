@@ -706,3 +706,66 @@ of the piece into tetrahedra whose volumes add up to exactly `vol(Q)/n` **for ev
 tetrahedra pairwise separated. 6-XX-1 and 6-XX-2 stay "not reconstructable".
 
 **Not reached:** (c) the combined definitions module, the Part II entry repository and the comparator gate.
+
+## Part II, milestone 2 (second part): all 26; one definitions block; local entry; three-kernel gate (9 Dec 2026)
+
+**Purpose and pass condition.** The six pending entries by the volume route, then the Part II entry as Part I's:
+one verbatim definitions block, `compare_statements.py` FINAL ok, and the local comparator gate (Lean kernel, NanoDa,
+con-ron) accepting the entry and rejecting a copy with one changed hypothesis. **Met.**
+
+**The six entries** (host commits `b6a1793` … `43d829a`), every member:
+
+| entry | theorem | hypotheses | route |
+|---|---|---|---|
+| 6-XVII | `goldberg6XVII_fillsSpace t` | `t > 0` | `fillsSpace_half`: the clam (6-XVI) cut by the plane `-x - t y + t z = 0`, which the turn `(x, y, z) ↦ (-x, z, y)` reverses |
+| 6-XIX | `goldberg6XIX_fillsSpace w c L dx e` | `w, c, L > 0`, `0 < e < w` | `fillsSpace_half` on the isosceles triangular prism (Part I `tp_prism_fillsSpace`), half-turn about the `y`-axis |
+| 6-X | `goldberg6X_fillsSpace r s a` | `r ≠ s`, `r + 2s ≠ 0`, `-1/2 < a < 1` | cube frame: three copies by the 3-fold turns in the unit cube, volume `≥ 1/3`, then the circulant map to every trigonal rhombohedron |
+| 6-VIII | `goldberg6VIII_fillsSpace r s a` | `r ≠ s`, `r + 2s ≠ 0`, `a > 0` | cube frame: six copies (`± ` 3-fold turns), five tetrahedra of total volume `1/6`, circulant map |
+| 6-XIV | `goldberg6XIV_fillsSpace a` | `-1 < a < 0` | the 6-VIII cube piece mirrored in `y = z`, carried to the rhombohedron `(-1,1,1), (1,-1,1), (1,1,-1)` |
+| 6-XV | `goldberg6XV_fillsSpace a h ζ` | `a, h > 0`, `ζ > 2a + h` | `fillsSpace_half` on 5-XII (Part I), clipping in the equilateral-prism frame |
+
+6-VIII is stated for `a > 0`: the study's formula for the branch `a < -1` puts corners outside the cube, so that
+branch is not stated.
+
+**One definitions block.** The Part II definitions are appended to `GoldbergRevisited/Statement.lean` after the Part I
+block (unchanged, so Part I's `compare_statements.py` is still FINAL ok); `HexaStatement.lean` removed.
+
+**The comparator lesson of Part II.** First gate run: entry build, `compare_statements.py`, axioms all fine, but
+con-ron was killed by the memory limit (44.5 GB). Probe (one theorem per run, 40 GB, 40 min): the 6-XII and the
+6-XIII certificates (`decide +kernel`) each ran past 40 min in con-ron; the other 24 theorems passed all three
+kernels in 7 min 30 s at 0.87 GB. Both certificates are now replaced (host `23db959`):
+* **6-XIII** is the mirror in `y = z` of the 6-VII piece of the rhombohedron `r, s = -1, 1` (`goldberg6XIII_eq`), so
+  it follows from `goldberg6VII_fillsSpace` (24 s build).
+* **6-XII** by the volume route (`HexaXII.lean`, 1 min 24 s, 4.0 GB): the 24 rotations of the cube put the piece in
+  the 24 sectors of the vertices of the truncated octahedron (`xii_sector`: on the sector of `vtx k`, the form
+  `⟨vtx k, ·⟩` is the largest of the 24, so two copies meet in a plane); every copy lies in
+  `{|zᵢ| ≤ 2, Σ |zᵢ| ≤ 3}`, which lies on its side of the bisecting plane of every non-zero vector of the
+  body-centred cubic lattice `(4,0,0), (0,4,0), (2,2,2)` (`xii_voronoi`, by parity: all coordinates even or all odd);
+  six tetrahedra from the centre give volume `≥ 4/3`; `24 · 4/3 = 32 =` the covolume, and `tiling_of_cells` gives
+  the tiling.
+The remaining certificates (Part I's, 6-IX, 6-XVI, `octCert` for 6-XI) pass all three kernels.
+
+**Controls.** New expected-fail files: `NegControlHexaXIISector.lean` (the sector inequality at `(0, 2, 1)`, outside
+the sector; the same tactic proves it at `(0, 1, 2)`) and `NegControlHexaVoronoi.lean` (the bisecting-plane
+inequality of `(2, 2, 2)` at `(2, 2, 1/2)`, outside the truncated octahedron; the same tactic proves it at
+`(1, 1, 1)`). All six Part II expected-fail files are rejected.
+
+**Axioms.** `checks/HexaAxioms.lean`: 78 of 78 within `[propext, Classical.choice, Quot.sound]` (the six new
+theorems and the new tools added); no `sorry`, no `native_decide`.
+
+**Local entry** `~/lean/goldberg-hexa-entry` on the compute host (git, local only, not pushed; commits `8a9da89`,
+`728016e`, `9e3de34`), laid out as Part I's: `Challenge.lean` (the whole definitions block of `Statement.lean`,
+`-- END DEFINITIONS`, 26 theorems with `sorry` in `GoldbergRevisited.Hexahedra`), `Solution.lean` (each from the
+library theorem), the library, `comparator.json` (26 names, no definition names, standard axioms, NanoDa on),
+`scripts/compare_statements.py`, `check-lean-sources.py`, `verify-comparator.sh`, README, LICENSE.
+
+**Gate** (job `hexa-gate2`, script `~/lean/goldberg-hexa-gate.sh`): host library builds (incremental after the
+changed modules), Part II axioms 78 of 78, Part I comparison FINAL ok, six controls rejected; entry build ok, 26
+`sorry` warnings (Challenge only), `compare_statements.py` FINAL ok (26 theorems, 51 definitions), source rules ok,
+26 of 26 standard axioms; **comparator: con-ron (45 977 declarations), NanoDa and the Lean kernel accept, 7 min 1 s,
+0.86 GB**; negative copy (6-XI hypothesis `m < 1` changed to `m < 2`) **rejected** ("statement do not match"), exit 1.
+FINAL ok.
+
+**Not done in this run:** the DICTO geometry library copy (its `lib/GoldbergRevisited/Statement.lean` and Part I
+files carry uncommitted edits from other work; the merged Statement.lean is not copied over them until those are
+settled); the paper draft (after DICTO sees the result).

@@ -358,6 +358,15 @@ route for pieces cut through a symmetry axis (no clipping). Pending: 6-VIII, 6-X
 volume route applies; the blocker is a parametric decomposition into tetrahedra of volume `vol(Q)/n`). The host
 Lean project is now under git. Details: `LEAN.md`, section "Part II, milestone 2 (first part)".
 
+## Lean, Part II milestone 2, second part (9 Dec 2026)
+
+All 26 rebuilt hexahedra now fill space in Lean, every member: 6-XVII, 6-XIX, 6-X, 6-VIII (`a > 0`), 6-XIV and 6-XV
+added. The Part II definitions joined Part I's in one definitions block, and a local Part II entry passes the
+three-kernel comparator gate (Lean kernel, NanoDa, con-ron; 7 min, 0.86 GB); a copy with one changed hypothesis is
+rejected. The 6-XII and 6-XIII certificates were too heavy for con-ron, so 6-XII is now proved by volume (the
+sectors of the truncated octahedron and the body-centred cubic lattice) and 6-XIII as a mirror image of a 6-VII
+piece. Details: `LEAN.md`, section "Part II, milestone 2 (second part)".
+
 ## What could not be reconstructed
 
 - **6-XX-1** ("doubly truncated isosceles right triangle prism, 11 edges, 1/4 of square prism") and **6-XX-2** (10 edges).
