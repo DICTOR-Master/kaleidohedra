@@ -189,8 +189,8 @@ Geom. Dedicata 6 (1977) 99-108 (table pp. 100-103: 28 symbols, each with a drawi
 each entry is rebuilt exactly from his text, every printed cell is compared with the construction, and each piece gets an
 exact tiling certificate and an exact Dehn invariant. The question answered: which printed cells and text statements hold, and
 does every piece tile as he says? Answer: 26 pieces rebuilt, 25 from his constructions and 6-XX-0 by us (27 of the 29 symbols, since 6-XX-0-s is 6-XX); all 26 tile
-(FINAL ok); all Dehn invariants are zero. Of 108 checked cells, 105 match and 3 differ: the 6-X fraction, and the 6-XIV edge
-count (with its Euler vertex count). The text has 6 further misstatements, and 2 statements need a narrower scope (**Findings**). Two symbols, 6-XX-1 and 6-XX-2, could
+(FINAL ok); all Dehn invariants are zero. Of 108 checked cells, 106 match and 2 differ: the 6-XIV edge count (with its Euler
+vertex count). (Corrected 9 Dec: the 6-X caption reads "1/3 of cube" at 600 dpi, which matches; it was first read as 1/4.) The text has 6 further misstatements, and 2 statements need a narrower scope (**Findings**). Two symbols, 6-XX-1 and 6-XX-2, could
 not be rebuilt: the text gives no construction for them. 6-XX-0 is rebuilt as our own reconstruction (marked). The TRD hexahedron
 is exactly 6-II-0 with rhombus angles 120°/60° and s = 1/√2.
 
@@ -246,7 +246,7 @@ points for every entry.
 | 6-VII | ungulated quadrilateral prism, 12 e, 1/6 of rhombohedron | half rhombohedron, half-planes cutting the small triangles (§4) | r,s → 3,1 | 8/12, 3²4²5² | 4/4 | 6; n = 6 ✓ |
 | 6-VIII | ungulated quadrilateral pyramid, 11 e, 1/6 | same, not cutting the triangles: d = (1,a,−1−a), a > 0 or a < −1 | r,s,a → 3,1,1 | 7/11, 3³4²5 | 4/4 | 6; n = 6 ✓ |
 | 6-IX | double triangular pyramid, 9 e, 1/12 of cube | one part per cube edge (§4) | none | 5/9, 3⁶ | 5/5 | 12; n = 12 ✓ |
-| 6-X | ungulated quadrilateral pyramid, 10 e, 1/4 of cube | three half-planes at 120° (the text's "6-VI") | r,s,a → 2,0,1/3 | 6/10, 3⁴4² | 3/4 (fraction) | 3; n = 3 ✓ |
+| 6-X | ungulated quadrilateral pyramid, 10 e, 1/3 of cube | three half-planes at 120° (the text's "6-VI") | r,s,a → 2,0,1/3 | 6/10, 3⁴4² | 4/4 | 3; n = 3 ✓ |
 | 6-XI | double triangular pyramid, 9 e, 1/4 of space-filling octahedron | two perpendicular planes through the axis (§5) | m → 1/3 | 5/9, 3⁶ | 5/5 | 12; n = 4 ✓ |
 | 6-XII | truncated quadrilateral pyramid, 12 e, 1/24 of truncated octahedron | one part per vertex (§6; see finding 3) | none | 8/12, 4⁶ | 4/4 | 24; n = 24 ✓ |
 | 6-XIII | ungulated quadrilateral pyramid, 12 e, 1/12 of 16-faced | seven-faced part, half-planes cutting the triangles (§7) | none (hexahedral only through the cap apexes) | 8/12, 3²4²5² | 4/4 | 24 (diamond); n = 12 ✓ |
@@ -261,7 +261,7 @@ points for every entry.
 | 6-XX-0-s | as 6-XX-0, "combination of No. 2 and No. 4" | = 6-XX (λ = 1) | — | — | identified | as 6-XX |
 | 6-XXI (1980) | frustums of rhombic pyramids | seven-cube cluster, deformed along the 3-fold axis, three half-planes through edges | λ → 1 (second point 1/2) | 8/12, 4⁶ | 4/4 | 3 per cluster (cluster lattice); n = 3 ✓ |
 
-Totals: 26 pieces built; 108 cells checked: 105 match, 3 differ. Certificates 26/26 ok, Dehn 26/26 zero. Combinatorial types
+Totals: 26 pieces built; 108 cells checked: 106 match, 2 differ. Certificates 26/26 ok, Dehn 26/26 zero. Combinatorial types
 found (Goldberg p. 99: six of Steiner's seven, never the pentagonal pyramid): exactly six (5 vertices: 3⁶; 6: 3⁴4²; 7: 3³4²5
 and 3²4⁴; 8: 3²4²5² and 4⁶). No pentagonal pyramid. **MATCH.**
 
@@ -278,13 +278,14 @@ and 3²4⁴; 8: 3²4²5² and 4⁶). No pentagonal pyramid. **MATCH.**
    the drawn cut passes along the diagonal of the narrow face). The cases k ≥ X/m (the text's truncated trapezoidal prisms) are
    not drawn. Proposed reading: 6-III-1 (table) = text 6-III-1, 6-III-0 (table) = the vertex case of the same range; the
    symbols 6-III-2, -3, -4 do not occur in the table.
-2. **6-VI and 6-X: the text swaps the symbols, the 6-X fraction is wrong, and the 6-X description is impossible as written
+2. **6-VI and 6-X: the text swaps the symbols, and the 6-X description is impossible as written
    (1977 p. 101, p. 104).** Text p. 104: three half-planes at 120° give three parts, "shown as 6-VI"; the four-part division is
    "shown in 6-X ... a vertex of the cube, the three vertices at the other ends of the face diagonals, and the center of the
    cube". Table: 6-VI = "double triangular pyramid, 9 edges, 1/4 of cube"; 6-X = "ungulated quadrilateral pyramid, 10 edges,
-   1/4 of cube". Exact: (a) the three half-planes give (generic position) 6 vertices, 10 edges, faces 3⁴4², volume **1/3** of
+   1/3 of cube". Exact: (a) the three half-planes give (generic position) 6 vertices, 10 edges, faces 3⁴4², volume **1/3** of
    the cube. The 6-X drawing shows exactly this (two cube vertices at the ends of a body diagonal, two more cube vertices,
-   two points on edges). So the 6-X caption's "1/4" is wrong: **1/3**. (b) The five points of the text's 6-X are the inscribed
+   two points on edges), and the 6-X caption says **1/3** (read at 600 dpi, 9 Dec: the denominator is a clear 3, unlike
+   the 4 of 6-VI on the same page; the first reading "1/4" and the text layer's "½" were wrong). MATCH. (b) The five points of the text's 6-X are the inscribed
    regular tetrahedron with the centre inside: 4 faces, volume 8/3 = 1/3 of the cube. Impossible as a quarter. With "edges"
    for "face diagonals" (a cube vertex, its three neighbours, the centre) it is the drawn 6-VI: 9 edges, double triangular
    pyramid, 4 of them fill the cube (checked). So the text attaches the two divisions to each other's symbols.
@@ -327,7 +328,7 @@ faces (5-XV, 1977 p. 106; "seems to be new", 1976 p. 520). The diamond-seven is 
 half through the long diagonal is 6-XX = No. 2 + No. 4 (No. 2 edges 2, √3 ×2, √2 ×2, 1). Its half through the short diagonal
 has five faces (1976 p. 523). 6-XIX is an infinite class (0 < e < w). The 1980 fragments are frustums of rhombic pyramids:
 lateral edges meet in one point and the base is a rhombus, at λ = 1 and λ = 1/2. Every printed fraction we could rebuild
-holds except 6-X's.
+holds.
 
 ## The TRD hexahedron is 6-II-0 (confirmed exactly)
 

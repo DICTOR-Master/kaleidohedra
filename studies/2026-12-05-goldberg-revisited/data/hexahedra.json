@@ -4965,7 +4965,7 @@
  },
  "6-X": {
   "symbol": "6-X",
-  "caption": "Ungulated quadrilateral pyramid, 10 edges, 1/4 of cube",
+  "caption": "Ungulated quadrilateral pyramid, 10 edges, 1/3 of cube",
   "source": "1977 p. 101",
   "construction": "drawing: cube (or rhombohedron) cut by three half-planes at 120 deg about the 3-fold axis, d = (1, a, -1-a) (the text gives this division as \"6-VI\"; see findings)",
   "reconstruction_ours": false,
@@ -5115,9 +5115,9 @@
    },
    {
     "cell": "fraction",
-    "printed": "1/4 of cube",
+    "printed": "1/3 of cube",
     "ours": "3 pieces fill the cube / rhombohedron",
-    "verdict": "DIFFERS"
+    "verdict": "MATCH"
    }
   ],
   "dehn": {
@@ -13687,9 +13687,9 @@
    "verdict": "IMPOSSIBLE as written; with \"edges\" for \"face diagonals\" it is the drawn 6-VI (4 parts, 9 edges, 1/4 of cube; certificate below)"
   },
   {
-   "claim": "1977 p. 101 (caption 6-X): \"Ungulated quadrilateral pyramid, 10 edges, 1/4 of cube\"; p. 104 text: three half-planes give \"6-VI\" (three parts), the four-part division is \"6-X\"",
+   "claim": "1977 p. 101 (caption 6-X, read at 600 dpi on 9 Dec: the denominator is a clear 3): \"Ungulated quadrilateral pyramid, 10 edges, 1/3 of cube\"; p. 104 text: three half-planes give \"6-VI\" (three parts), the four-part division is \"6-X\"",
    "check": "three 120-degree half-planes (generic): (3, 3, 3, 3, 4, 4), volume 8/3 of 8 = 1/3; the drawn 6-X has two cube vertices at the ends of a diagonal, two more cube vertices and two points on edges (6 vertices, 10 edges), as this division",
-   "verdict": "caption fraction 1/4 DIFFERS (1/3); the text attaches the two divisions to the wrong symbols (6-VI <-> 6-X)"
+   "verdict": "caption fraction 1/3 MATCH; the text attaches the two divisions to the wrong symbols (6-VI <-> 6-X)"
   },
   {
    "claim": "1977 p. 105: \"The vertices of a part are the center and a vertex of the truncated octahedron, and the centers of the faces adjacent to this vertex\"",

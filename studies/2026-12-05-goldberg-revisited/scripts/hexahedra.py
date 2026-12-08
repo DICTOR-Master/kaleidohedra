@@ -561,8 +561,8 @@ ENTRIES = [
  dict(key='6-IX', caption='Double triangular pyramid, 9 edges, 1/12 of cube', page='1977 p. 101',
       edges=9, frac=('1/12', 'cube', 12), ftype='double triangular pyramid', build=c_6IX, syms=(), reps=[(), ()], cert=cert_6IX,
       construction='§4: one part per cube edge: its two ends, the centres of the two adjoining faces, the cube centre'),
- dict(key='6-X', caption='Ungulated quadrilateral pyramid, 10 edges, 1/4 of cube', page='1977 p. 101',
-      edges=10, frac=('1/4', 'cube', 4), build=c_6X, syms=sy('r s a'), reps=[(2,0,R(1,3)), (3,1,R(1,4))], cert=cert_6X,
+ dict(key='6-X', caption='Ungulated quadrilateral pyramid, 10 edges, 1/3 of cube', page='1977 p. 101',
+      edges=10, frac=('1/3', 'cube', 3), build=c_6X, syms=sy('r s a'), reps=[(2,0,R(1,3)), (3,1,R(1,4))], cert=cert_6X,
       construction='drawing: cube (or rhombohedron) cut by three half-planes at 120 deg about the 3-fold axis, d = (1, a, -1-a) (the text gives this division as "6-VI"; see findings)'),
  dict(key='6-XI', caption='Double triangular pyramid, 9 edges, 1/4 of space-filling octahedron. Same as 6-IX, in special case', page='1977 p. 101',
       edges=9, frac=('1/4', 'space-filling octahedron', 4), ftype='double triangular pyramid', build=c_6XI, syms=(sy('m'),),
@@ -695,9 +695,9 @@ def extra_checks(pieces):
         'hull of these five points: %d vertices, %d faces, volume %s (cube 8: 1/4 would be 2); it is the inscribed regular tetrahedron, the centre is interior' % (len(lit.pts), len(lit.faces), lit.vol),
         'IMPOSSIBLE as written; with "edges" for "face diagonals" it is the drawn 6-VI (4 parts, 9 edges, 1/4 of cube; certificate below)')
     P10, _, _ = numeric(c_6X, (2, 0, R(1,3)))
-    rec('1977 p. 101 (caption 6-X): "Ungulated quadrilateral pyramid, 10 edges, 1/4 of cube"; p. 104 text: three half-planes give "6-VI" (three parts), the four-part division is "6-X"',
+    rec('1977 p. 101 (caption 6-X, read at 600 dpi on 9 Dec: the denominator is a clear 3): "Ungulated quadrilateral pyramid, 10 edges, 1/3 of cube"; p. 104 text: three half-planes give "6-VI" (three parts), the four-part division is "6-X"',
         'three 120-degree half-planes (generic): %s, volume %s of 8 = 1/3; the drawn 6-X has two cube vertices at the ends of a diagonal, two more cube vertices and two points on edges (6 vertices, 10 edges), as this division' % (ftype(P10)['faces'], P10.vol),
-        'caption fraction 1/4 DIFFERS (1/3); the text attaches the two divisions to the wrong symbols (6-VI <-> 6-X)')
+        'caption fraction 1/3 MATCH; the text attaches the two divisions to the wrong symbols (6-VI <-> 6-X)')
     Vt = (0,1,2); cand = Piece([Fv(x) for x in [(0,0,0), Vt, (0,0,2), (1,1,1), (-1,1,1)]])
     P12, _, _ = numeric(c_6XII, ())
     rec('1977 p. 105: "The vertices of a part are the center and a vertex of the truncated octahedron, and the centers of the faces adjacent to this vertex"',
