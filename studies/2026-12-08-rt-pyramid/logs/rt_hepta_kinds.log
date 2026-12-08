@@ -1,0 +1,4 @@
+control cube: (6, 24, 1) (expect 6 faces, 24 pieces, 1 kind)
+control RD: (12, 48, 1) (expect 12, 48, 1)
+RT: (30, 120, 1) (faces, heptahedra, kinds)
+FINAL ok

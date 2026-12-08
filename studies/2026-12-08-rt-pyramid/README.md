@@ -72,3 +72,11 @@ G12 / R9 (ranked row "Dehn counts ...", RT open): closed as impossible; destinat
 scripts/rt_lemma.py (exact facts of the proof, controls), scripts/rt_e2e.py (exact frame search), scripts/run_rt.py (watched driver);
 logs/rt_lemma.log, logs/rt-e2e17.log, logs/e2e-RT-17-seed0-tree.log, logs/e2e-RT-d2-seed0-tree.log; data/*.json (per-run verdicts and
 deepest patches).
+
+## 9 Dec: the RT cut into DICTO heptahedra (DICTO: "can heptahedral division help it tile space")
+scripts/rt_hepta_kinds.py (exact, Q(sqrt5); log logs/rt_hepta_kinds.log, FINAL ok; controls cube 6/24/1 and RD 12/48/1): the RT, coned from
+its centre with each rhombus split at its centre and each cone cut as in #126, gives 120 heptahedra, ALL ONE KIND (mirror images together).
+That heptahedron fills space on its own (#126 main theorem). So the RT is built from 120 copies of one space-filling heptahedron (plus its
+vertex stars, 1/9 of the volume, filled by the shell rule), although neither the RT nor its centre pyramid tiles space (the theorem
+above): the obstruction is the pieces' angles, not volume or Dehn invariant (zero for both). #126 builds the RT by a different route
+(10 prolate + 10 oblate golden rhombohedra halved, 20 + 20 pieces); the centre cut is not in #126. Goes with the non-tiling theorem.
