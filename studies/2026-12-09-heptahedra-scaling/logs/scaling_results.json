@@ -1,0 +1,761 @@
+{
+ "tetra": {
+  "corners": 4,
+  "faces": 4,
+  "cones": 4,
+  "vol": "8/3",
+  "O": [
+   "0",
+   "0",
+   "0"
+  ],
+  "kinds": {
+   "0": {
+    "H": {
+     "pieces": 4,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    },
+    "W": null
+   },
+   "1": {
+    "H": {
+     "pieces": 12,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    },
+    "W": {
+     "pieces": 4,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    }
+   },
+   "2": {
+    "H": {
+     "pieces": 24,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    },
+    "W": {
+     "pieces": 12,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    }
+   },
+   "3": {
+    "H": {
+     "pieces": 40,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    },
+    "W": {
+     "pieces": 24,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    }
+   }
+  },
+  "kinds_with_windows_direct": 1,
+  "sectors": {
+   "vertex": {
+    "pieces": 90,
+    "pairs_tested": 948,
+    "overlapping_pairs": 0,
+    "points": 900,
+    "in_none": 0,
+    "in_one": 900,
+    "in_two_or_more": 0
+   }
+  },
+  "neg_step_half": {
+   "pieces": 12,
+   "pairs_tested": 66,
+   "overlapping_pairs": 18,
+   "points": 0,
+   "in_none": 0,
+   "in_one": 0,
+   "in_two_or_more": 0
+  },
+  "neg_bound_d_plus_2": {
+   "pieces": 42,
+   "pairs_tested": 357,
+   "overlapping_pairs": 0,
+   "points": 600,
+   "in_none": 199,
+   "in_one": 401,
+   "in_two_or_more": 0
+  },
+  "channel": {
+   "clear": true,
+   "start_sum": "9/4",
+   "end_sum": "137/20",
+   "boxes": 5
+  },
+  "outline": {
+   "0": {
+    "lambda": "1",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "1"
+    ],
+    "window_gauge": null,
+    "build_pieces": 4,
+    "window_pieces": 0,
+    "vol_build": "64/27",
+    "vol_filled": "64/27",
+    "vol_hull": "64/27",
+    "hull_share_build": 1.0,
+    "vol_lamS": "8/3",
+    "deficit": "8/27",
+    "deficit_over_vol": 0.1111111111111111,
+    "hausdorff": 0.5773502672651254,
+    "hausdorff_lower": 0.471404520791032,
+    "rel_in": 0.9999999966666674,
+    "rel_circ": 0.33333333222222256,
+    "flat_identity": true,
+    "hull_corners": 16,
+    "filled_hull_share": 1.0000000000000002
+   },
+   "1": {
+    "lambda": "5/3",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "5/3"
+    ],
+    "window_gauge": [
+     "1",
+     "2"
+    ],
+    "build_pieces": 16,
+    "window_pieces": 4,
+    "vol_build": "256/27",
+    "vol_filled": "320/27",
+    "vol_hull": "976/81",
+    "hull_share_build": 0.7868852459016393,
+    "vol_lamS": "1000/81",
+    "deficit": "8/27",
+    "deficit_over_vol": 0.1111111111111111,
+    "hausdorff": 0.5773502648594987,
+    "hausdorff_lower": 0.47140452079103223,
+    "rel_in": 0.5999999954999998,
+    "rel_circ": 0.1999999985,
+    "flat_identity": true,
+    "hull_corners": 16,
+    "filled_hull_share": 0.8333333333333334
+   },
+   "2": {
+    "lambda": "7/3",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "7/3"
+    ],
+    "window_gauge": [
+     "1",
+     "8/3"
+    ],
+    "build_pieces": 40,
+    "window_pieces": 16,
+    "vol_build": "640/27",
+    "vol_filled": "896/27",
+    "vol_hull": "2720/81",
+    "hull_share_build": 0.7058823529411765,
+    "vol_lamS": "2744/81",
+    "deficit": "8/27",
+    "deficit_over_vol": 0.1111111111111111,
+    "hausdorff": 0.5773502629542426,
+    "hausdorff_lower": 0.4714045207910327,
+    "rel_in": 0.4285714239428569,
+    "rel_circ": 0.14285714131428565,
+    "flat_identity": true,
+    "hull_corners": 16,
+    "filled_hull_share": 0.8316831683168313
+   },
+   "3": {
+    "lambda": "3",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "3"
+    ],
+    "window_gauge": [
+     "1",
+     "10/3"
+    ],
+    "build_pieces": 80,
+    "window_pieces": 40,
+    "vol_build": "1280/27",
+    "vol_filled": "640/9",
+    "vol_hull": "1936/27",
+    "hull_share_build": 0.6611570247933884,
+    "vol_lamS": "72",
+    "deficit": "8/27",
+    "deficit_over_vol": 0.1111111111111111,
+    "hausdorff": 0.5773502614916242,
+    "hausdorff_lower": 0.47140452079103223,
+    "rel_in": 0.33333332888888995,
+    "rel_circ": 0.11111110962963001,
+    "flat_identity": true,
+    "hull_corners": 16,
+    "filled_hull_share": 0.8411214953271027
+   },
+   "r_in": 0.5773502691896258,
+   "R_circ": 1.7320508075688772
+  },
+  "shear": {
+   "O_maps": true,
+   "pieces_equal": true,
+   "pieces": 120,
+   "kinds": 4,
+   "kinds_direct": 4,
+   "chiral_kinds": 4,
+   "with_windows_direct": 8,
+   "vol_ratio": "1"
+  },
+  "stretch": {
+   "O_maps": true,
+   "pieces_equal": true,
+   "pieces": 120,
+   "kinds": 1,
+   "kinds_direct": 1,
+   "chiral_kinds": 1,
+   "with_windows_direct": 2,
+   "vol_ratio": "3/2"
+  }
+ },
+ "cube": {
+  "corners": 8,
+  "faces": 6,
+  "cones": 24,
+  "vol": "8",
+  "O": [
+   "0",
+   "0",
+   "0"
+  ],
+  "kinds": {
+   "0": {
+    "H": {
+     "pieces": 24,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    },
+    "W": null
+   },
+   "1": {
+    "H": {
+     "pieces": 72,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    },
+    "W": {
+     "pieces": 24,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    }
+   },
+   "2": {
+    "H": {
+     "pieces": 144,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    },
+    "W": {
+     "pieces": 72,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    }
+   },
+   "3": {
+    "H": {
+     "pieces": 240,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    },
+    "W": {
+     "pieces": 144,
+     "kinds": 1,
+     "kinds_direct": 1,
+     "dist_classes": 1,
+     "chiral_kinds": 0
+    }
+   }
+  },
+  "kinds_with_windows_direct": 1,
+  "sectors": {
+   "vertex": {
+    "pieces": 180,
+    "pairs_tested": 1296,
+    "overlapping_pairs": 0,
+    "points": 1800,
+    "in_none": 0,
+    "in_one": 1800,
+    "in_two_or_more": 0
+   }
+  },
+  "neg_step_half": {
+   "pieces": 24,
+   "pairs_tested": 228,
+   "overlapping_pairs": 36,
+   "points": 0,
+   "in_none": 0,
+   "in_one": 0,
+   "in_two_or_more": 0
+  },
+  "neg_bound_d_plus_2": {
+   "pieces": 84,
+   "pairs_tested": 540,
+   "overlapping_pairs": 0,
+   "points": 1200,
+   "in_none": 396,
+   "in_one": 804,
+   "in_two_or_more": 0
+  },
+  "channel": {
+   "clear": true,
+   "start_sum": "9/4",
+   "end_sum": "137/20",
+   "boxes": 5
+  },
+  "outline": {
+   "0": {
+    "lambda": "1",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "1"
+    ],
+    "window_gauge": null,
+    "build_pieces": 24,
+    "window_pieces": 0,
+    "vol_build": "64/9",
+    "vol_filled": "64/9",
+    "vol_hull": "616/81",
+    "hull_share_build": 0.935064935064935,
+    "vol_lamS": "8",
+    "deficit": "32/81",
+    "deficit_over_vol": 0.04938271604938271,
+    "hausdorff": 0.3849001777134444,
+    "hausdorff_lower": 0.38490017945975064,
+    "rel_in": 0.3849001777134444,
+    "rel_circ": 0.22222222121399196,
+    "flat_identity": true,
+    "hull_corners": 24,
+    "filled_hull_share": 0.9350649350649352
+   },
+   "1": {
+    "lambda": "5/3",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "5/3"
+    ],
+    "window_gauge": [
+     "1",
+     "2"
+    ],
+    "build_pieces": 96,
+    "window_pieces": 24,
+    "vol_build": "256/9",
+    "vol_filled": "320/9",
+    "vol_hull": "2968/81",
+    "hull_share_build": 0.7762803234501348,
+    "vol_lamS": "1000/27",
+    "deficit": "32/81",
+    "deficit_over_vol": 0.04938271604938271,
+    "hausdorff": 0.3849001760718273,
+    "hausdorff_lower": 0.38490017945975064,
+    "rel_in": 0.23094010564309636,
+    "rel_circ": 0.13333333215972232,
+    "flat_identity": true,
+    "hull_corners": 24,
+    "filled_hull_share": 0.7031250000000002
+   },
+   "2": {
+    "lambda": "7/3",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "7/3"
+    ],
+    "window_gauge": [
+     "1",
+     "8/3"
+    ],
+    "build_pieces": 240,
+    "window_pieces": 96,
+    "vol_build": "640/9",
+    "vol_filled": "896/9",
+    "vol_hull": "8200/81",
+    "hull_share_build": 0.7024390243902439,
+    "vol_lamS": "2744/27",
+    "deficit": "32/81",
+    "deficit_over_vol": 0.04938271604938271,
+    "hausdorff": 0.3849001748281189,
+    "hausdorff_lower": 0.3849001794597511,
+    "rel_in": 0.16495721778347952,
+    "rel_circ": 0.09523809409206362,
+    "flat_identity": true,
+    "hull_corners": 24,
+    "filled_hull_share": 0.73900293255132
+   },
+   "3": {
+    "lambda": "3",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "3"
+    ],
+    "window_gauge": [
+     "1",
+     "10/3"
+    ],
+    "build_pieces": 480,
+    "window_pieces": 240,
+    "vol_build": "1280/9",
+    "vol_filled": "640/3",
+    "vol_hull": "17464/81",
+    "hull_share_build": 0.6596426935409986,
+    "vol_lamS": "216",
+    "deficit": "32/81",
+    "deficit_over_vol": 0.04938271604938271,
+    "hausdorff": 0.384900173891172,
+    "hausdorff_lower": 0.3849001794597511,
+    "rel_in": 0.12830005796372398,
+    "rel_circ": 0.07407407300240064,
+    "flat_identity": true,
+    "hull_corners": 24,
+    "filled_hull_share": 0.773638968481375
+   },
+   "r_in": 1.0,
+   "R_circ": 1.7320508075688772
+  },
+  "shear": {
+   "O_maps": true,
+   "pieces_equal": true,
+   "pieces": 720,
+   "kinds": 12,
+   "kinds_direct": 24,
+   "chiral_kinds": 12,
+   "with_windows_direct": 24,
+   "vol_ratio": "1"
+  },
+  "stretch": {
+   "O_maps": true,
+   "pieces_equal": true,
+   "pieces": 720,
+   "kinds": 6,
+   "kinds_direct": 6,
+   "chiral_kinds": 0,
+   "with_windows_direct": 6,
+   "vol_ratio": "3/2"
+  }
+ },
+ "rock": {
+  "corners": 14,
+  "faces": 24,
+  "cones": 72,
+  "vol": "1247/3",
+  "O": [
+   "-77/1247",
+   "20209/9976",
+   "-1919/4988"
+  ],
+  "kinds": {
+   "0": {
+    "H": {
+     "pieces": 72,
+     "kinds": 72,
+     "kinds_direct": 72,
+     "dist_classes": 72,
+     "chiral_kinds": 72
+    },
+    "W": null
+   },
+   "1": {
+    "H": {
+     "pieces": 216,
+     "kinds": 72,
+     "kinds_direct": 72,
+     "dist_classes": 72,
+     "chiral_kinds": 72
+    },
+    "W": {
+     "pieces": 72,
+     "kinds": 72,
+     "kinds_direct": 72,
+     "dist_classes": 72,
+     "chiral_kinds": 72
+    }
+   },
+   "2": {
+    "H": {
+     "pieces": 432,
+     "kinds": 72,
+     "kinds_direct": 72,
+     "dist_classes": 72,
+     "chiral_kinds": 72
+    },
+    "W": {
+     "pieces": 216,
+     "kinds": 72,
+     "kinds_direct": 72,
+     "dist_classes": 72,
+     "chiral_kinds": 72
+    }
+   },
+   "3": {
+    "H": {
+     "pieces": 720,
+     "kinds": 72,
+     "kinds_direct": 72,
+     "dist_classes": 72,
+     "chiral_kinds": 72
+    },
+    "W": {
+     "pieces": 432,
+     "kinds": 72,
+     "kinds_direct": 72,
+     "dist_classes": 72,
+     "chiral_kinds": 72
+    }
+   }
+  },
+  "kinds_with_windows_direct": 144,
+  "sector_choice": {
+   "vertex": [
+    "0",
+    "7",
+    "0"
+   ],
+   "degree": 7,
+   "face": 5,
+   "edge": [
+    [
+     "-7",
+     "-3",
+     "-2"
+    ],
+    [
+     "7",
+     "-2",
+     "-3"
+    ]
+   ]
+  },
+  "sectors": {
+   "vertex": {
+    "pieces": 420,
+    "pairs_tested": 6387,
+    "overlapping_pairs": 0,
+    "points": 4200,
+    "in_none": 0,
+    "in_one": 4200,
+    "in_two_or_more": 0
+   },
+   "face": {
+    "pieces": 90,
+    "pairs_tested": 1500,
+    "overlapping_pairs": 0,
+    "points": 900,
+    "in_none": 0,
+    "in_one": 900,
+    "in_two_or_more": 0
+   },
+   "edge": {
+    "pieces": 180,
+    "pairs_tested": 4047,
+    "overlapping_pairs": 0,
+    "points": 1800,
+    "in_none": 0,
+    "in_one": 1800,
+    "in_two_or_more": 0
+   }
+  },
+  "neg_step_half": {
+   "pieces": 56,
+   "pairs_tested": 613,
+   "overlapping_pairs": 84,
+   "points": 0,
+   "in_none": 0,
+   "in_one": 0,
+   "in_two_or_more": 0
+  },
+  "neg_bound_d_plus_2": {
+   "pieces": 196,
+   "pairs_tested": 2609,
+   "overlapping_pairs": 0,
+   "points": 2800,
+   "in_none": 927,
+   "in_one": 1873,
+   "in_two_or_more": 0
+  },
+  "channel": {
+   "clear": true,
+   "start_sum": "9/4",
+   "end_sum": "137/20",
+   "boxes": 5
+  },
+  "outline": {
+   "0": {
+    "lambda": "1",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "1"
+    ],
+    "window_gauge": null,
+    "build_pieces": 72,
+    "window_pieces": 0,
+    "vol_build": "9976/27",
+    "vol_filled": "9976/27",
+    "vol_hull": "199075/486",
+    "hull_share_build": 0.9020118045962577,
+    "vol_lamS": "1247/3",
+    "deficit": "2939/486",
+    "deficit_over_vol": 0.014548496638846813,
+    "hausdorff": 0.9158326782393358,
+    "hausdorff_lower": 0.915340025433192,
+    "rel_in": 0.435165600169251,
+    "rel_circ": 0.09048644396993061,
+    "flat_identity": true,
+    "hull_corners": 144,
+    "filled_hull_share": 0.9020118045962575
+   },
+   "1": {
+    "lambda": "5/3",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "5/3"
+    ],
+    "window_gauge": [
+     "1",
+     "2"
+    ],
+    "build_pieces": 288,
+    "window_pieces": 72,
+    "vol_build": "39904/27",
+    "vol_filled": "49880/27",
+    "vol_hull": "932311/486",
+    "hull_share_build": 0.770421029034303,
+    "vol_lamS": "155875/81",
+    "deficit": "2939/486",
+    "deficit_over_vol": 0.014548496638846813,
+    "hausdorff": 0.9158326770419674,
+    "hausdorff_lower": 0.915340025433192,
+    "rel_in": 0.2610993597601868,
+    "rel_circ": 0.05429186631097665,
+    "flat_identity": true,
+    "hull_corners": 144,
+    "filled_hull_share": 0.6457013567162775
+   },
+   "2": {
+    "lambda": "7/3",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "7/3"
+    ],
+    "window_gauge": [
+     "1",
+     "8/3"
+    ],
+    "build_pieces": 720,
+    "window_pieces": 288,
+    "vol_build": "99760/27",
+    "vol_filled": "139664/27",
+    "vol_hull": "2563387/486",
+    "hull_share_build": 0.7005106915186822,
+    "vol_lamS": "427721/81",
+    "deficit": "2939/486",
+    "deficit_over_vol": 0.014548496638846813,
+    "hausdorff": 0.9158326765152361,
+    "hausdorff_lower": 0.915340025433192,
+    "rel_in": 0.18649954257858453,
+    "rel_circ": 0.03877990448553663,
+    "flat_identity": true,
+    "hull_corners": 144,
+    "filled_hull_share": 0.7006961348606551
+   },
+   "3": {
+    "lambda": "3",
+    "piece_volumes_sum": true,
+    "build_gauge": [
+     "0",
+     "3"
+    ],
+    "window_gauge": [
+     "1",
+     "10/3"
+    ],
+    "build_pieces": 1440,
+    "window_pieces": 720,
+    "vol_build": "199520/27",
+    "vol_filled": "99760/9",
+    "vol_hull": "5451439/486",
+    "hull_share_build": 0.6587911925640184,
+    "vol_lamS": "11223",
+    "deficit": "2939/486",
+    "deficit_over_vol": 0.014548496638846813,
+    "hausdorff": 0.915832676006709,
+    "hausdorff_lower": 0.9153400254331885,
+    "rel_in": 0.14505519970279987,
+    "rel_circ": 0.030162147916447262,
+    "flat_identity": true,
+    "hull_corners": 144,
+    "filled_hull_share": 0.7459579799394127
+   },
+   "r_in": 2.1045612931792785,
+   "R_circ": 10.121214162683579
+  },
+  "shear": {
+   "O_maps": true,
+   "pieces_equal": true,
+   "pieces": 2160,
+   "kinds": 72,
+   "kinds_direct": 72,
+   "chiral_kinds": 72,
+   "with_windows_direct": 144,
+   "vol_ratio": "1"
+  },
+  "stretch": {
+   "O_maps": true,
+   "pieces_equal": true,
+   "pieces": 2160,
+   "kinds": 72,
+   "kinds_direct": 72,
+   "chiral_kinds": 72,
+   "with_windows_direct": 144,
+   "vol_ratio": "3/2"
+  }
+ }
+}

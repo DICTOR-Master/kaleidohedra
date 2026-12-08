@@ -1,0 +1,59 @@
+PROGRESS 0/3 tetra
+== tetra: 4 corners, 4 faces [3], volume 8/3, O = (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), 4 cones
+  (b) shell 0: 4 pieces, 1 kinds (1 up to direct congruence, 0 chiral; distance classes 1)
+  (b) shell 1: 12 pieces, 1 kinds (1 up to direct congruence, 0 chiral; distance classes 1); windows 4 pieces, 1 kinds (1 direct)
+  (b) shell 2: 24 pieces, 1 kinds (1 up to direct congruence, 0 chiral; distance classes 1); windows 12 pieces, 1 kinds (1 direct)
+  (b) shell 3: 40 pieces, 1 kinds (1 up to direct congruence, 0 chiral; distance classes 1); windows 24 pieces, 1 kinds (1 direct)
+  (b) build + windows: 1 kinds up to direct congruence
+  (a) sector vertex (3 cones), depth 3 with windows: {'pieces': 90, 'pairs_tested': 948, 'overlapping_pairs': 0, 'points': 900, 'in_none': 0, 'in_one': 900, 'in_two_or_more': 0}  [1s]
+  (a) negative controls: steps 1/2 (depth 1): 18 overlapping pairs; depth 2 points up to sum 4 = d + 2: 199 of 600 in no piece
+  (c) channel: a path from inside the window piece of box 0 (sum s = 9/4, inside the body hexagon at 3/2 + 3/4) to sum s = 137/20 (outside the scaled solid at 3 + 3/2) crosses no build piece: True
+  (c) outline:
+    d = 0: lambda = 1; build gauge [0, 1], windows [None]; hull 2.370370 = 2.666667 (lambda^3 vol) - 0.296296; build/hull 1.0000, filled/own hull 1.0000; Hausdorff(hull, lambda S) = 0.577350 (plane bound 0.471405), /(lambda r_in) = 1.0000, /(lambda R) = 0.3333; flat-exterior identity True; piece volumes sum True  [1s]
+    d = 1: lambda = 5/3; build gauge [0, 5/3], windows [['1', '2']]; hull 12.049383 = 12.345679 (lambda^3 vol) - 0.296296; build/hull 0.7869, filled/own hull 0.8333; Hausdorff(hull, lambda S) = 0.577350 (plane bound 0.471405), /(lambda r_in) = 0.6000, /(lambda R) = 0.2000; flat-exterior identity True; piece volumes sum True  [1s]
+    d = 2: lambda = 7/3; build gauge [0, 7/3], windows [['1', '8/3']]; hull 33.580247 = 33.876543 (lambda^3 vol) - 0.296296; build/hull 0.7059, filled/own hull 0.8317; Hausdorff(hull, lambda S) = 0.577350 (plane bound 0.471405), /(lambda r_in) = 0.4286, /(lambda R) = 0.1429; flat-exterior identity True; piece volumes sum True  [1s]
+    d = 3: lambda = 3; build gauge [0, 3], windows [['1', '10/3']]; hull 71.703704 = 72.000000 (lambda^3 vol) - 0.296296; build/hull 0.6612, filled/own hull 0.8411; Hausdorff(hull, lambda S) = 0.577350 (plane bound 0.471405), /(lambda r_in) = 0.3333, /(lambda R) = 0.1111; flat-exterior identity True; piece volumes sum True  [1s]
+  control vs #126: filled build at three shells fills 0.8411 of its hull (#126: 0.841)
+  control vs #126: build / hull after 1, 2, 3 shells [0.787, 0.706, 0.661] (#126: about 0.78, 0.70, 0.66)
+  (d) shear: O maps to O: True; build of depth 3 with windows = image of the build, piece for piece: True (120 pieces); kinds 1 -> 4 (1 -> 4 direct, chiral 0 -> 4; with windows 1 -> 8)
+  (d) stretch: O maps to O: True; build of depth 3 with windows = image of the build, piece for piece: True (120 pieces); kinds 1 -> 1 (1 -> 1 direct, chiral 0 -> 1; with windows 1 -> 2)
+PROGRESS 1/3 cube
+== cube: 8 corners, 6 faces [4], volume 8, O = (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), 24 cones
+  (b) shell 0: 24 pieces, 1 kinds (1 up to direct congruence, 0 chiral; distance classes 1)
+  (b) shell 1: 72 pieces, 1 kinds (1 up to direct congruence, 0 chiral; distance classes 1); windows 24 pieces, 1 kinds (1 direct)
+  (b) shell 2: 144 pieces, 1 kinds (1 up to direct congruence, 0 chiral; distance classes 1); windows 72 pieces, 1 kinds (1 direct)
+  (b) shell 3: 240 pieces, 1 kinds (1 up to direct congruence, 0 chiral; distance classes 1); windows 144 pieces, 1 kinds (1 direct)
+  (b) build + windows: 1 kinds up to direct congruence
+  (a) sector vertex (6 cones), depth 3 with windows: {'pieces': 180, 'pairs_tested': 1296, 'overlapping_pairs': 0, 'points': 1800, 'in_none': 0, 'in_one': 1800, 'in_two_or_more': 0}  [4s]
+  (a) negative controls: steps 1/2 (depth 1): 36 overlapping pairs; depth 2 points up to sum 4 = d + 2: 396 of 1200 in no piece
+  (c) channel: a path from inside the window piece of box 0 (sum s = 9/4, inside the body hexagon at 3/2 + 3/4) to sum s = 137/20 (outside the scaled solid at 3 + 3/2) crosses no build piece: True
+  (c) outline:
+    d = 0: lambda = 1; build gauge [0, 1], windows [None]; hull 7.604938 = 8.000000 (lambda^3 vol) - 0.395062; build/hull 0.9351, filled/own hull 0.9351; Hausdorff(hull, lambda S) = 0.384900 (plane bound 0.384900), /(lambda r_in) = 0.3849, /(lambda R) = 0.2222; flat-exterior identity True; piece volumes sum True  [5s]
+    d = 1: lambda = 5/3; build gauge [0, 5/3], windows [['1', '2']]; hull 36.641975 = 37.037037 (lambda^3 vol) - 0.395062; build/hull 0.7763, filled/own hull 0.7031; Hausdorff(hull, lambda S) = 0.384900 (plane bound 0.384900), /(lambda r_in) = 0.2309, /(lambda R) = 0.1333; flat-exterior identity True; piece volumes sum True  [5s]
+    d = 2: lambda = 7/3; build gauge [0, 7/3], windows [['1', '8/3']]; hull 101.234568 = 101.629630 (lambda^3 vol) - 0.395062; build/hull 0.7024, filled/own hull 0.7390; Hausdorff(hull, lambda S) = 0.384900 (plane bound 0.384900), /(lambda r_in) = 0.1650, /(lambda R) = 0.0952; flat-exterior identity True; piece volumes sum True  [6s]
+    d = 3: lambda = 3; build gauge [0, 3], windows [['1', '10/3']]; hull 215.604938 = 216.000000 (lambda^3 vol) - 0.395062; build/hull 0.6596, filled/own hull 0.7736; Hausdorff(hull, lambda S) = 0.384900 (plane bound 0.384900), /(lambda r_in) = 0.1283, /(lambda R) = 0.0741; flat-exterior identity True; piece volumes sum True  [6s]
+  control vs #126: filled build at three shells fills 0.7736 of its hull (#126: 0.774)
+  control vs #126: build / hull after 1, 2, 3 shells [0.776, 0.702, 0.66] (#126: about 0.78, 0.70, 0.66)
+  (d) shear: O maps to O: True; build of depth 3 with windows = image of the build, piece for piece: True (720 pieces); kinds 1 -> 12 (1 -> 24 direct, chiral 0 -> 12; with windows 1 -> 24)
+  (d) stretch: O maps to O: True; build of depth 3 with windows = image of the build, piece for piece: True (720 pieces); kinds 1 -> 6 (1 -> 6 direct, chiral 0 -> 0; with windows 1 -> 6)
+PROGRESS 2/3 rock
+== rock: 14 corners, 24 faces [3], volume 1247/3, O = (Fraction(-77, 1247), Fraction(20209, 9976), Fraction(-1919, 4988)), 72 cones
+  (b) shell 0: 72 pieces, 72 kinds (72 up to direct congruence, 72 chiral; distance classes 72)
+  (b) shell 1: 216 pieces, 72 kinds (72 up to direct congruence, 72 chiral; distance classes 72); windows 72 pieces, 72 kinds (72 direct)
+  (b) shell 2: 432 pieces, 72 kinds (72 up to direct congruence, 72 chiral; distance classes 72); windows 216 pieces, 72 kinds (72 direct)
+  (b) shell 3: 720 pieces, 72 kinds (72 up to direct congruence, 72 chiral; distance classes 72); windows 432 pieces, 72 kinds (72 direct)
+  (b) build + windows: 144 kinds up to direct congruence
+  (a) sector vertex (14 cones), depth 3 with windows: {'pieces': 420, 'pairs_tested': 6387, 'overlapping_pairs': 0, 'points': 4200, 'in_none': 0, 'in_one': 4200, 'in_two_or_more': 0}  [21s]
+  (a) sector face (3 cones), depth 3 with windows: {'pieces': 90, 'pairs_tested': 1500, 'overlapping_pairs': 0, 'points': 900, 'in_none': 0, 'in_one': 900, 'in_two_or_more': 0}  [22s]
+  (a) sector edge (6 cones), depth 3 with windows: {'pieces': 180, 'pairs_tested': 4047, 'overlapping_pairs': 0, 'points': 1800, 'in_none': 0, 'in_one': 1800, 'in_two_or_more': 0}  [25s]
+  (a) negative controls: steps 1/2 (depth 1): 84 overlapping pairs; depth 2 points up to sum 4 = d + 2: 927 of 2800 in no piece
+  (c) channel: a path from inside the window piece of box 0 (sum s = 9/4, inside the body hexagon at 3/2 + 3/4) to sum s = 137/20 (outside the scaled solid at 3 + 3/2) crosses no build piece: True
+  (c) outline:
+    d = 0: lambda = 1; build gauge [0, 1], windows [None]; hull 409.619342 = 415.666667 (lambda^3 vol) - 6.047325; build/hull 0.9020, filled/own hull 0.9020; Hausdorff(hull, lambda S) = 0.915833 (plane bound 0.915340), /(lambda r_in) = 0.4352, /(lambda R) = 0.0905; flat-exterior identity True; piece volumes sum True  [30s]
+    d = 1: lambda = 5/3; build gauge [0, 5/3], windows [['1', '2']]; hull 1918.335391 = 1924.382716 (lambda^3 vol) - 6.047325; build/hull 0.7704, filled/own hull 0.6457; Hausdorff(hull, lambda S) = 0.915833 (plane bound 0.915340), /(lambda r_in) = 0.2611, /(lambda R) = 0.0543; flat-exterior identity True; piece volumes sum True  [30s]
+    d = 2: lambda = 7/3; build gauge [0, 7/3], windows [['1', '8/3']]; hull 5274.458848 = 5280.506173 (lambda^3 vol) - 6.047325; build/hull 0.7005, filled/own hull 0.7007; Hausdorff(hull, lambda S) = 0.915833 (plane bound 0.915340), /(lambda r_in) = 0.1865, /(lambda R) = 0.0388; flat-exterior identity True; piece volumes sum True  [32s]
+    d = 3: lambda = 3; build gauge [0, 3], windows [['1', '10/3']]; hull 11216.952675 = 11223.000000 (lambda^3 vol) - 6.047325; build/hull 0.6588, filled/own hull 0.7460; Hausdorff(hull, lambda S) = 0.915833 (plane bound 0.915340), /(lambda r_in) = 0.1451, /(lambda R) = 0.0302; flat-exterior identity True; piece volumes sum True  [36s]
+  (d) shear: O maps to O: True; build of depth 3 with windows = image of the build, piece for piece: True (2160 pieces); kinds 72 -> 72 (72 -> 72 direct, chiral 72 -> 72; with windows 144 -> 144)
+  (d) stretch: O maps to O: True; build of depth 3 with windows = image of the build, piece for piece: True (2160 pieces); kinds 72 -> 72 (72 -> 72 direct, chiral 72 -> 72; with windows 144 -> 144)
+time 37s
+FINAL ok
