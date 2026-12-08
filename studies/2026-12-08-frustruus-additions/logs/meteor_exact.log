@@ -1,0 +1,21 @@
+NW, rectangular approximants (keep the mirror):
+  misfit < 4.0%: x 7 fcc rows = 6 bcc rows, y 9 = 10 (centred): per period 63 fcc + 60 bcc interface atoms; room kinds 36 + 35 = 71; stretches 1.0334, 0.9763
+  misfit < 2.0%: x 8 fcc rows = 7 bcc rows, y 10 = 11 (centred): per period 80 fcc + 77 bcc interface atoms; room kinds 45 + 44 = 89; stretches 1.0123, 0.9862
+  misfit < 1.0%: x 9 fcc rows = 8 bcc rows, y 11 = 12 (centred): per period 99 fcc + 96 bcc interface atoms; room kinds 55 + 54 = 109; stretches 0.9965, 0.9944
+  misfit < 0.5%: x 9 fcc rows = 8 bcc rows, y 12 = 13: per period 216 fcc + 208 bcc interface atoms; room kinds 120 + 117 = 237; stretches 0.9965, 1.0014
+  misfit < 0.2%: x 26 fcc rows = 23 bcc rows, y 12 = 13 (centred): per period 312 fcc + 299 bcc interface atoms; room kinds 162 + 156 = 318; stretches 1.0013, 1.0014
+  cross-check (brute force, misfit < 1% row): fcc (99, 55), bcc (96, 54): agree True
+NW (general strain; the mirror is not kept):
+  misfit < 4.0%: period 11 fcc + 10 bcc interface atoms (M det 11, N det 10); room kinds 21 (no point operation)
+  misfit < 2.0%: period 77 fcc + 74 bcc interface atoms (M det 77, N det 74); room kinds 151 (no point operation)
+  misfit < 1.0%: period 96 fcc + 93 bcc interface atoms (M det 96, N det 93); room kinds 189 (no point operation)
+  misfit < 0.5%: period 97 fcc + 93 bcc interface atoms (M det 97, N det 93); room kinds 190 (no point operation)
+KS:
+  misfit < 4.0%: period 11 fcc + 10 bcc interface atoms (M det 11, N det 10); room kinds 21 (no point operation)
+  misfit < 2.0%: period 64 fcc + 62 bcc interface atoms (M det 64, N det 62); room kinds 126 (no point operation)
+  misfit < 1.0%: period 82 fcc + 79 bcc interface atoms (M det 82, N det 79); room kinds 161 (no point operation)
+  misfit < 0.5%: period 131 fcc + 126 bcc interface atoms (M det 131, N det 126); room kinds 257 (no point operation)
+control: identical nets give the one-atom period with misfit 0: True
+control: the unstrained bcc net keeps the mirror True; sheared net keeps it False (must be False)
+stacking offsets: fcc s(1/2, √3/6) and its mirror image differ by the net vector s(1, 0); bcc offset lies on the mirror axis
+FINAL ok

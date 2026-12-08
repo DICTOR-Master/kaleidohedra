@@ -1,0 +1,131 @@
+[
+ {
+  "pair": "D_{-3} \u2282 Dogstar",
+  "vol": "216 - 96\u221a5",
+  "volf": 1.3374741600201787,
+  "ratio": "4 + 9/5\u221a5",
+  "cells": 44,
+  "parts": 1,
+  "part_volumes": [
+   "216 - 96\u221a5"
+  ],
+  "contact_points": 12,
+  "va": "-210 + 94\u221a5",
+  "vb": "6 - 2\u221a5"
+ },
+ {
+  "pair": "Dogstar \u2282 cube cell",
+  "vol": "2 + 2\u221a5",
+  "volf": 6.47213595499958,
+  "ratio": "3 + 1\u221a5",
+  "cells": 120,
+  "parts": 1,
+  "part_volumes": [
+   "2 + 2\u221a5"
+  ],
+  "contact_points": 8,
+  "va": "6 - 2\u221a5",
+  "vb": "8"
+ },
+ {
+  "pair": "I0 \u2282 GI",
+  "vol": "180 + 248/3\u221a5",
+  "volf": 364.84828613998263,
+  "ratio": "21/2 + 51/10\u221a5",
+  "cells": 412,
+  "parts": 1,
+  "part_volumes": [
+   "180 + 248/3\u221a5"
+  ],
+  "contact_points": 0,
+  "va": "10 + 10/3\u221a5",
+  "vb": "190 + 86\u221a5"
+ },
+ {
+  "pair": "GI \u2282 I3",
+  "vol": "1420/3 + 632/3\u221a5",
+  "volf": 944.398320593289,
+  "ratio": "115/66 + 17/22\u221a5",
+  "cells": 290,
+  "parts": 1,
+  "part_volumes": [
+   "1420/3 + 632/3\u221a5"
+  ],
+  "contact_points": 12,
+  "va": "190 + 86\u221a5",
+  "vb": "1990/3 + 890/3\u221a5"
+ },
+ {
+  "pair": "D0 \u2282 Sunstar (octant)",
+  "vol": "9/2 - 3/2\u221a5",
+  "volf": 1.1458980337503153,
+  "ratio": "7 - 12/5\u221a5",
+  "cells": 57,
+  "parts": 3,
+  "part_volumes": [
+   "3/2 - 1/2\u221a5"
+  ],
+  "contact_points": 25,
+  "va": "5/4 + 1/4\u221a5",
+  "vb": "23/4 - 5/4\u221a5",
+  "parts_whole_space": 6,
+  "octant_parts_meet_mirrors": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    2
+   ]
+  ]
+ },
+ {
+  "pair": "Sunstar \u2282 hull (octant)",
+  "vol": "103/12 + 5/4\u221a5",
+  "volf": 11.378418305208072,
+  "ratio": "989/303 + 215/303\u221a5",
+  "cells": 380,
+  "parts": 1,
+  "part_volumes": [
+   "103/12 + 5/4\u221a5"
+  ],
+  "contact_points": 76,
+  "va": "23/4 - 5/4\u221a5",
+  "vb": "43/3",
+  "parts_whole_space": 1,
+  "octant_parts_meet_mirrors": [
+   [
+    0,
+    1,
+    2
+   ]
+  ]
+ },
+ {
+  "pair": "D0 \u2282 hull (octant = one Frustruus-Room of Theorem 1)",
+  "vol": "157/12 - 1/4\u221a5",
+  "volf": 12.524316338958386,
+  "ratio": "43/3 - 43/15\u221a5",
+  "cells": 437,
+  "parts": 1,
+  "part_volumes": [
+   "157/12 - 1/4\u221a5"
+  ],
+  "contact_points": 52,
+  "va": "5/4 + 1/4\u221a5",
+  "vb": "43/3",
+  "parts_whole_space": 1,
+  "octant_parts_meet_mirrors": [
+   [
+    0,
+    1,
+    2
+   ]
+  ]
+ }
+]

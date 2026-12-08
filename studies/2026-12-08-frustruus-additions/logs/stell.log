@@ -1,0 +1,22 @@
+1015 cells in D3 (1 s)
+adjacency: 2192 pairs (28 s)
+D0: volume 10 + 2√5 = 14.472135955
+sSD: volume 10 + 10√5 = 32.360679775
+GD: volume 30 + 10√5 = 52.360679775
+I1: volume 110/3 + 50/3√5 = 73.934466292
+gSD: volume 110 + 50√5 = 221.803398875
+D3: volume 550 + 246√5 = 1100.072722465
+control: cells of the 12-plane stellation arrangement per level inside gSD: {0: 1, 1: 12, 2: 30, 3: 20} (classical 1, 12, 30, 20)
+control: hull of sSD has the corners of I1: True
+control: hull of GD has the corners of I1: True
+control: hull of gSD has the corners of D3: True
+negative control: GD inside I0 reported False (must be False)
+D0 ⊂ sSD: Frustruus 8√5 = 17.888543820 (0.5528 of sSD); vol ratio 1√5; 12 cells, levels [1]; 12 parts of [1] cells, part volume(s) ['2/3√5']; boundaries meet in 20 arrangement vertices (span dim 3)
+sSD ⊂ GD: Frustruus 20 = 20.000000000 (0.3820 of GD); vol ratio 1/2 + 1/2√5; 30 cells, levels [2]; 30 parts of [1] cells, part volume(s) ['2/3']; boundaries meet in 32 arrangement vertices (span dim 3)
+GD ⊂ I1: Frustruus 20/3 + 20/3√5 = 21.573786517 (0.2918 of I1); vol ratio 2/3 + 1/3√5; 20 cells, levels [3]; 20 parts of [1] cells, part volume(s) ['1/3 + 1/3√5']; boundaries meet in 12 arrangement vertices (span dim 3)
+I1 ⊂ gSD: Frustruus 220/3 + 100/3√5 = 147.868932583 (0.6667 of gSD); vol ratio 3; 160 cells, levels [3]; 20 parts of [8] cells, part volume(s) ['11/3 + 5/3√5']; boundaries meet in 12 arrangement vertices (span dim 3)
+gSD ⊂ D3: Frustruus 440 + 196√5 = 878.269323590 (0.7984 of D3); vol ratio 5/2 + 11/10√5; 792 cells, levels [4, 5, 6]; 1 parts of [792] cells, part volume(s) ['440 + 196√5']; boundaries meet in 20 arrangement vertices (span dim 3)
+D0 ⊂ I1: Frustruus 80/3 + 44/3√5 = 59.462330337 (0.8043 of I1); vol ratio 5/2 + 7/6√5; 62 cells, levels [1, 2, 3]; 1 parts of [62] cells, part volume(s) ['80/3 + 44/3√5']; boundaries meet in 0 arrangement vertices (span dim 0)
+I1 ⊂ D3: Frustruus 1540/3 + 688/3√5 = 1026.138256173 (0.9328 of D3); vol ratio 15/2 + 33/10√5; 952 cells, levels [3, 4, 5, 6]; 1 parts of [952] cells, part volume(s) ['1540/3 + 688/3√5']; boundaries meet in 0 arrangement vertices (span dim 0)
+(28 s)
+FINAL ok

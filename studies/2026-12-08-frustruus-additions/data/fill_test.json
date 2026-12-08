@@ -1,0 +1,1202 @@
+[
+ {
+  "pair": "I \u2282 Cleo",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "negative ratio"
+ },
+ {
+  "pair": "I \u2282 Cleo",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I \u2282 Cleo",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I \u2282 Cleo",
+  "level": "part",
+  "count": 20,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "negative ratio"
+ },
+ {
+  "pair": "I \u2282 Cleo",
+  "level": "part",
+  "count": 20,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I \u2282 Cleo",
+  "level": "part",
+  "count": 20,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Cleo \u2282 Dp",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Cleo \u2282 Dp",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Cleo \u2282 Dp",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (-0.0027777778 vs 0.0025751416)"
+ },
+ {
+  "pair": "Cleo \u2282 Dp",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Cleo \u2282 Dp",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Cleo \u2282 Dp",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (-0.33333333 vs 0.30901699)"
+ },
+ {
+  "pair": "Dp \u2282 ID",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Dp \u2282 ID",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Dp \u2282 ID",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (0.0061486819 vs 0.0016854521)"
+ },
+ {
+  "pair": "Dp \u2282 ID",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Dp \u2282 ID",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Dp \u2282 ID",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (0.73784183 vs 0.20225425)"
+ },
+ {
+  "pair": "ID \u2282 O",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "ID \u2282 O",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "ID \u2282 O",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "ID \u2282 O",
+  "level": "part",
+  "count": 12,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "ID \u2282 O",
+  "level": "part",
+  "count": 12,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "ID \u2282 O",
+  "level": "part",
+  "count": 12,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "O \u2282 rTI",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "O \u2282 rTI",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "O \u2282 rTI",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "O \u2282 rTI",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "O \u2282 rTI",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "O \u2282 rTI",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "rTI \u2282 TI",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "rTI \u2282 TI",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "rTI \u2282 TI",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "rTI \u2282 TI",
+  "level": "part",
+  "count": 60,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "rTI \u2282 TI",
+  "level": "part",
+  "count": 60,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "rTI \u2282 TI",
+  "level": "part",
+  "count": 60,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "TI \u2282 H",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "TI \u2282 H",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "TI \u2282 H",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "TI \u2282 H",
+  "level": "part",
+  "count": 20,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "TI \u2282 H",
+  "level": "part",
+  "count": 20,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "TI \u2282 H",
+  "level": "part",
+  "count": 20,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "H \u2282 jtI",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "H \u2282 jtI",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "H \u2282 jtI",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "H \u2282 jtI",
+  "level": "part",
+  "count": 12,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "H \u2282 jtI",
+  "level": "part",
+  "count": 12,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "H \u2282 jtI",
+  "level": "part",
+  "count": 12,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "jtI \u2282 RT",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "jtI \u2282 RT",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "jtI \u2282 RT",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "jtI \u2282 RT",
+  "level": "part",
+  "count": 12,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "jtI \u2282 RT",
+  "level": "part",
+  "count": 12,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "jtI \u2282 RT",
+  "level": "part",
+  "count": 12,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "RT \u2282 M",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "RT \u2282 M",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "RT \u2282 M",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "RT \u2282 M",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "RT \u2282 M",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "RT \u2282 M",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "M \u2282 Ip3",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "M \u2282 Ip3",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "M \u2282 Ip3",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "M \u2282 Ip3",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "M \u2282 Ip3",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "M \u2282 Ip3",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 sSD",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 sSD",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "negative ratio"
+ },
+ {
+  "pair": "D0 \u2282 sSD",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 sSD",
+  "level": "part",
+  "count": 12,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 sSD",
+  "level": "part",
+  "count": 12,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "negative ratio"
+ },
+ {
+  "pair": "D0 \u2282 sSD",
+  "level": "part",
+  "count": 12,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "sSD \u2282 GD",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "sSD \u2282 GD",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "n\u00b2 = 0.0004798493095 not a square of a whole number"
+ },
+ {
+  "pair": "sSD \u2282 GD",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "sSD \u2282 GD",
+  "level": "part",
+  "count": 30,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "sSD \u2282 GD",
+  "level": "part",
+  "count": 30,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "n\u00b2 = 0.007677588951 not a square of a whole number"
+ },
+ {
+  "pair": "sSD \u2282 GD",
+  "level": "part",
+  "count": 30,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GD \u2282 I1",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GD \u2282 I1",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GD \u2282 I1",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (-0.030150283 vs -0.0067418083)"
+ },
+ {
+  "pair": "GD \u2282 I1",
+  "level": "part",
+  "count": 20,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GD \u2282 I1",
+  "level": "part",
+  "count": 20,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GD \u2282 I1",
+  "level": "part",
+  "count": 20,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (-0.1809017 vs -0.04045085)"
+ },
+ {
+  "pair": "I1 \u2282 gSD",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I1 \u2282 gSD",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I1 \u2282 gSD",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (0.030150283 vs 0.0067418083)"
+ },
+ {
+  "pair": "I1 \u2282 gSD",
+  "level": "part",
+  "count": 20,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I1 \u2282 gSD",
+  "level": "part",
+  "count": 20,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I1 \u2282 gSD",
+  "level": "part",
+  "count": 20,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (0.1809017 vs 0.04045085)"
+ },
+ {
+  "pair": "gSD \u2282 D3",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "gSD \u2282 D3",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "negative ratio"
+ },
+ {
+  "pair": "gSD \u2282 D3",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "gSD \u2282 D3",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "gSD \u2282 D3",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "negative ratio"
+ },
+ {
+  "pair": "gSD \u2282 D3",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 I1",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 I1",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 I1",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (0.0051502832 vs -0.0067418083)"
+ },
+ {
+  "pair": "D0 \u2282 I1",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 I1",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 I1",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (0.61803399 vs -0.80901699)"
+ },
+ {
+  "pair": "I1 \u2282 D3",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I1 \u2282 D3",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I1 \u2282 D3",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (-0.02181695 vs 0.0067418083)"
+ },
+ {
+  "pair": "I1 \u2282 D3",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I1 \u2282 D3",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I1 \u2282 D3",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "ratios differ (-2.618034 vs 0.80901699)"
+ },
+ {
+  "pair": "I0 \u2282 GI",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I0 \u2282 GI",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I0 \u2282 GI",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I0 \u2282 GI",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I0 \u2282 GI",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "I0 \u2282 GI",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GI \u2282 I3",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GI \u2282 I3",
+  "level": "room",
+  "count": 120,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GI \u2282 I3",
+  "level": "room",
+  "count": 120,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GI \u2282 I3",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GI \u2282 I3",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "GI \u2282 I3",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D_{-3} \u2282 Dogstar",
+  "level": "room",
+  "count": 8,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D_{-3} \u2282 Dogstar",
+  "level": "room",
+  "count": 8,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "n\u00b2 = 0.005758191714 not a square of a whole number"
+ },
+ {
+  "pair": "D_{-3} \u2282 Dogstar",
+  "level": "room",
+  "count": 8,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D_{-3} \u2282 Dogstar",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D_{-3} \u2282 Dogstar",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "n\u00b2 = 0.3685242697 not a square of a whole number"
+ },
+ {
+  "pair": "D_{-3} \u2282 Dogstar",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Dogstar \u2282 cube cell",
+  "level": "room",
+  "count": 8,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Dogstar \u2282 cube cell",
+  "level": "room",
+  "count": 8,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "negative ratio"
+ },
+ {
+  "pair": "Dogstar \u2282 cube cell",
+  "level": "room",
+  "count": 8,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Dogstar \u2282 cube cell",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Dogstar \u2282 cube cell",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "negative ratio"
+ },
+ {
+  "pair": "Dogstar \u2282 cube cell",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 hull(Sunstar)",
+  "level": "room",
+  "count": 8,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 hull(Sunstar)",
+  "level": "room",
+  "count": 8,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 hull(Sunstar)",
+  "level": "room",
+  "count": 8,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 hull(Sunstar)",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 hull(Sunstar)",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 hull(Sunstar)",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 Sunstar",
+  "level": "room",
+  "count": 24,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 Sunstar",
+  "level": "room",
+  "count": 24,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "n\u00b2 = 0.01067627458 not a square of a whole number"
+ },
+ {
+  "pair": "D0 \u2282 Sunstar",
+  "level": "room",
+  "count": 24,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 Sunstar",
+  "level": "part",
+  "count": 6,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "D0 \u2282 Sunstar",
+  "level": "part",
+  "count": 6,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "n\u00b2 = 0.1708203932 not a square of a whole number"
+ },
+ {
+  "pair": "D0 \u2282 Sunstar",
+  "level": "part",
+  "count": 6,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Sunstar \u2282 hull(Sunstar)",
+  "level": "room",
+  "count": 8,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Sunstar \u2282 hull(Sunstar)",
+  "level": "room",
+  "count": 8,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Sunstar \u2282 hull(Sunstar)",
+  "level": "room",
+  "count": 8,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Sunstar \u2282 hull(Sunstar)",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (dodecahedron, 5 \u2212 2\u221a5) = excavated dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Sunstar \u2282 hull(Sunstar)",
+  "level": "part",
+  "count": 1,
+  "piece": "Vacuus-Solid (icosahedron, 3\u221a5 \u2212 6) = great dodecahedron",
+  "passes": false,
+  "detail": "support differs"
+ },
+ {
+  "pair": "Sunstar \u2282 hull(Sunstar)",
+  "level": "part",
+  "count": 1,
+  "piece": "Hybrid-Vacuus (icosidodecahedron, 1/\u03c6; pentagons) = #62 dented icosahedron",
+  "passes": false,
+  "detail": "support differs"
+ }
+]

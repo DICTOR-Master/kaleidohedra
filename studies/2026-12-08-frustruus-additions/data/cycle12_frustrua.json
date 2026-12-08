@@ -1,0 +1,123 @@
+[
+ {
+  "pair": "I \u2282 Cleo",
+  "vol": "-5/12 + 5/12\u221a5",
+  "volf": 0.5150283239582458,
+  "share": 0.5,
+  "ratio": "2",
+  "tight": true,
+  "parts": 20,
+  "contact": "20 spikes (tetrahedra), edges of I shared",
+  "thinnest": null
+ },
+ {
+  "pair": "Cleo \u2282 Dp",
+  "vol": "35/18 - 17/54\u221a5",
+  "volf": 1.2404971181945106,
+  "share": 0.5463412215598993,
+  "ratio": "10/9 + 22/45\u221a5",
+  "tight": true,
+  "parts": 1,
+  "contact": "12 inward pyramids + 30 valley tetrahedra, 60 common faces",
+  "thinnest": null
+ },
+ {
+  "pair": "Dp \u2282 ID",
+  "vol": "365/144 + 487/432\u221a5",
+  "volf": 5.055474780190735,
+  "share": 0.6900703086589522,
+  "ratio": "63/32 + 9/16\u221a5",
+  "tight": false,
+  "parts": 1,
+  "contact": "0 corners of Dp on 0 faces of ID; 0 contact edges, 0 contact faces",
+  "thinnest": 0.28867513459481287
+ },
+ {
+  "pair": "ID \u2282 O",
+  "vol": "625/912 + 289/912\u221a5",
+  "volf": 1.3938855762033326,
+  "share": 0.15985083759092056,
+  "ratio": "790/551 - 60/551\u221a5",
+  "tight": true,
+  "parts": 12,
+  "contact": "30 corners of ID on 80 faces of O; 60 contact edges, 20 contact faces",
+  "thinnest": 0.0
+ },
+ {
+  "pair": "O \u2282 rTI",
+  "vol": "-5395/456 + 1633/228\u221a5",
+  "volf": 4.184206172180511,
+  "share": 0.3242535001710833,
+  "ratio": "53421/220 - 4749/44\u221a5",
+  "tight": false,
+  "parts": 1,
+  "contact": "0 corners of O on 0 faces of rTI; 0 contact edges, 0 contact faces",
+  "thinnest": 0.07339416181820456
+ },
+ {
+  "pair": "rTI \u2282 TI",
+  "vol": "-5/4 + 5/8\u221a5",
+  "volf": 0.14754248593736863,
+  "share": 0.01130449724432172,
+  "ratio": "4854/4609 - 86/4609\u221a5",
+  "tight": true,
+  "parts": 60,
+  "contact": "90 corners of rTI on 32 faces of TI; 180 contact edges, 32 contact faces",
+  "thinnest": 0.0
+ },
+ {
+  "pair": "TI \u2282 H",
+  "vol": "-165/2 + 75/2\u221a5",
+  "volf": 1.3525491562421195,
+  "share": 0.09389955952956369,
+  "ratio": "1204/319 - 381/319\u221a5",
+  "tight": true,
+  "parts": 20,
+  "contact": "60 corners of TI on 102 faces of H; 90 contact edges, 12 contact faces",
+  "thinnest": 0.0
+ },
+ {
+  "pair": "H \u2282 jtI",
+  "vol": "5/76 + 9/76\u221a5",
+  "volf": 0.3305869973355014,
+  "share": 0.022435799688327228,
+  "ratio": "87255/86222 + 423/86222\u221a5",
+  "tight": true,
+  "parts": 12,
+  "contact": "80 corners of H on 90 faces of jtI; 180 contact edges, 90 contact faces",
+  "thinnest": 0.0
+ },
+ {
+  "pair": "jtI \u2282 RT",
+  "vol": "-1665/38 + 765/38\u221a5",
+  "volf": 1.1997895470352375,
+  "share": 0.07529466785088826,
+  "ratio": "138/109 - 9/109\u221a5",
+  "tight": true,
+  "parts": 12,
+  "contact": "80 corners of jtI on 30 faces of RT; 120 contact edges, 30 contact faces",
+  "thinnest": 0.0
+ },
+ {
+  "pair": "RT \u2282 M",
+  "vol": "1765/12 - 745/12\u221a5",
+  "volf": 8.260779730221401,
+  "share": 0.3414198807813591,
+  "ratio": "41/54 + 55/162\u221a5",
+  "tight": true,
+  "parts": 1,
+  "contact": "12 corners of RT on 60 faces of M; 0 contact edges, 0 contact faces",
+  "thinnest": 0.0
+ },
+ {
+  "pair": "M \u2282 Ip3",
+  "vol": "15/2 + 10/3\u221a5",
+  "volf": 14.9535599249993,
+  "share": 0.3819660112501051,
+  "ratio": "1/2 + 1/2\u221a5",
+  "tight": true,
+  "parts": 1,
+  "contact": "20 corners of M on 20 faces of Ip3; 0 contact edges, 0 contact faces",
+  "thinnest": 0.0
+ }
+]

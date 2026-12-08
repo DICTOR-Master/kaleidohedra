@@ -1,0 +1,28 @@
+I: 12 corners, 20 faces, vol -5/12 + 5/12√5 = 0.515028324; keeps 15 of 15 mirrors
+Dp: 20 corners, 12 faces, vol 10/9 + 14/27√5 = 2.270553766; keeps 15 of 15 mirrors
+ID: 30 corners, 32 faces, vol 175/48 + 79/48√5 = 7.326028546; keeps 15 of 15 mirrors
+O: 102 corners, 80 faces, vol 1975/456 + 895/456√5 = 8.719914123; keeps 15 of 15 mirrors
+rTI: 90 corners, 92 faces, vol -15/2 + 73/8√5 = 12.904120295; keeps 15 of 15 mirrors
+TI: 60 corners, 32 faces, vol -35/4 + 39/4√5 = 13.051662781; keeps 15 of 15 mirrors
+H: 80 corners, 102 faces, vol -365/4 + 189/4√5 = 14.404211937; keeps 15 of 15 mirrors
+jtI: 92 corners, 90 faces, vol -3465/38 + 900/19√5 = 14.734798934; keeps 15 of 15 mirrors
+RT: 32 corners, 30 faces, vol -135 + 135/2√5 = 15.934588481; keeps 15 of 15 mirrors
+M: 32 corners, 60 faces, vol 145/12 + 65/12√5 = 24.195368211; keeps 15 of 15 mirrors
+Ip3: 12 corners, 20 faces, vol 235/12 + 35/4√5 = 39.148928136; keeps 15 of 15 mirrors
+Cleo star: vol -5/6 + 5/6√5; inward pyramids + valleys 35/18 - 17/54√5; Cleo + both = vol D′ exactly: True
+I ⊂ Cleo: Frustruus -5/12 + 5/12√5 = 0.515028324 (0.5000 of Cleo); vol ratio 2; tight; parts 20; 20 spikes (tetrahedra), edges of I shared
+Cleo ⊂ Dp: Frustruus 35/18 - 17/54√5 = 1.240497118 (0.5463 of Dp); vol ratio 10/9 + 22/45√5; tight; parts 1; 12 inward pyramids + 30 valley tetrahedra, 60 common faces
+Dp ⊂ ID: Frustruus 365/144 + 487/432√5 = 5.055474780 (0.6901 of ID); vol ratio 63/32 + 9/16√5; LOOSE; parts 1; 0 corners of Dp on 0 faces of ID; 0 contact edges, 0 contact faces; thinnest 0.288675
+ID ⊂ O: Frustruus 625/912 + 289/912√5 = 1.393885576 (0.1599 of O); vol ratio 790/551 - 60/551√5; tight; parts 12; 30 corners of ID on 80 faces of O; 60 contact edges, 20 contact faces; thinnest 0.000000
+O ⊂ rTI: Frustruus -5395/456 + 1633/228√5 = 4.184206172 (0.3243 of rTI); vol ratio 53421/220 - 4749/44√5; LOOSE; parts 1; 0 corners of O on 0 faces of rTI; 0 contact edges, 0 contact faces; thinnest 0.073394
+rTI ⊂ TI: Frustruus -5/4 + 5/8√5 = 0.147542486 (0.0113 of TI); vol ratio 4854/4609 - 86/4609√5; tight; parts 60; 90 corners of rTI on 32 faces of TI; 180 contact edges, 32 contact faces; thinnest 0.000000
+TI ⊂ H: Frustruus -165/2 + 75/2√5 = 1.352549156 (0.0939 of H); vol ratio 1204/319 - 381/319√5; tight; parts 20; 60 corners of TI on 102 faces of H; 90 contact edges, 12 contact faces; thinnest 0.000000
+H ⊂ jtI: Frustruus 5/76 + 9/76√5 = 0.330586997 (0.0224 of jtI); vol ratio 87255/86222 + 423/86222√5; tight; parts 12; 80 corners of H on 90 faces of jtI; 180 contact edges, 90 contact faces; thinnest 0.000000
+jtI ⊂ RT: Frustruus -1665/38 + 765/38√5 = 1.199789547 (0.0753 of RT); vol ratio 138/109 - 9/109√5; tight; parts 12; 80 corners of jtI on 30 faces of RT; 120 contact edges, 30 contact faces; thinnest 0.000000
+RT ⊂ M: Frustruus 1765/12 - 745/12√5 = 8.260779730 (0.3414 of M); vol ratio 41/54 + 55/162√5; tight; parts 1; 12 corners of RT on 60 faces of M; 0 contact edges, 0 contact faces; thinnest 0.000000
+M ⊂ Ip3: Frustruus 15/2 + 10/3√5 = 14.953559925 (0.3820 of Ip3); vol ratio 1/2 + 1/2√5; tight; parts 1; 20 corners of M on 20 faces of Ip3; 0 contact edges, 0 contact faces; thinnest 0.000000
+sum of the eleven Frustrua = vol I·φ³ − vol I = (φ⁹ − 1) vol I: True
+control RT->M equals gap-pieces-exact: True
+control M->Ip3 equals gap-pieces-exact: True
+negative control ID ⊂ D′ (wrong order) reports inside False (must be False)
+FINAL ok

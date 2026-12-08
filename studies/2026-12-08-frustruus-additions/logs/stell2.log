@@ -1,0 +1,17 @@
+GI arrangement: 703 cells (3 s)
+Sunstar octant: 530 cells (31 s)
+D_{-3} ⊂ Dogstar: Frustruus 216 - 96√5 = 1.337474160; vol core -210 + 94√5, Dogstar 6 - 2√5; 44 cells; 1 parts, volume(s) ['216 - 96√5']; boundaries meet in 12 arrangement vertices 
+Dogstar ⊂ cube cell: Frustruus 2 + 2√5 = 6.472135955; vol Dogstar 6 - 2√5, cube 8; 120 cells; 1 parts, volume(s) ['2 + 2√5']; boundaries meet in 8 arrangement vertices 
+control: vol(Dogstar) = 6 − 2√5: True; negative control (all 30 wedges kept): -146 + 66√5 differs: True
+GI winding numbers met: [0, 1, 2, 3, 4, 5, 6, 7] (density 7 at the core is classical)
+I0 ⊂ GI: Frustruus 180 + 248/3√5 = 364.848286140; vol I0 10 + 10/3√5, GI 190 + 86√5; 412 cells; 1 parts, volume(s) ['180 + 248/3√5']; boundaries meet in 0 arrangement vertices 
+GI ⊂ I3: Frustruus 1420/3 + 632/3√5 = 944.398320593; vol GI 190 + 86√5, I3 1990/3 + 890/3√5; 290 cells; 1 parts, volume(s) ['1420/3 + 632/3√5']; boundaries meet in 12 arrangement vertices 
+D0 ⊂ Sunstar (octant): Frustruus 9/2 - 3/2√5 = 1.145898034; vol D0 5/4 + 1/4√5, Sunstar 23/4 - 5/4√5; 57 cells; 3 parts, volume(s) ['3/2 - 1/2√5']; boundaries meet in 25 arrangement vertices 
+Sunstar ⊂ hull (octant): Frustruus 103/12 + 5/4√5 = 11.378418305; vol Sunstar 23/4 - 5/4√5, hull 43/3; 380 cells; 1 parts, volume(s) ['103/12 + 5/4√5']; boundaries meet in 76 arrangement vertices 
+D0 ⊂ hull (octant = one Frustruus-Room of Theorem 1): Frustruus 157/12 - 1/4√5 = 12.524316339; vol D0 5/4 + 1/4√5, hull 43/3; 437 cells; 1 parts, volume(s) ['157/12 - 1/4√5']; boundaries meet in 52 arrangement vertices 
+control: octant Frustruus (D0, hull) = 157/12 − √5/4: True
+  D0 ⊂ Sunstar (octant): 3 parts in the octant (rooms of the 3 common mirrors: 8 x 3 = 24); mirrors met per part [[0, 1], [0, 2], [1, 2]]; parts in the whole space 6
+  Sunstar ⊂ hull (octant): 1 parts in the octant (rooms of the 3 common mirrors: 8 x 1 = 8); mirrors met per part [[0, 1, 2]]; parts in the whole space 1
+  D0 ⊂ hull (octant = one Frustruus-Room of Theorem 1): 1 parts in the octant (rooms of the 3 common mirrors: 8 x 1 = 8); mirrors met per part [[0, 1, 2]]; parts in the whole space 1
+(46 s)
+FINAL ok
