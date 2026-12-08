@@ -1,0 +1,21 @@
+tetrahedron (dual: tetrahedron)                                    R^2 num 0.375000000000 exact 0.375000000000 ok | theta   70.5288 deg | 2cos minpoly 3*y - 2 | irrational (not an algebraic integer)
+cube (dual: octahedron)                                            R^2 num 0.500000000000 exact 0.500000000000 ok | theta   90.0000 deg | 2cos minpoly y | RATIONAL (algebraic integer, conjugates in [-2, 2]: root of unity)
+octahedron (dual: cube)                                            R^2 num 0.750000000000 exact 0.750000000000 ok | theta  109.4712 deg | 2cos minpoly 3*y + 2 | irrational (not an algebraic integer)
+dodecahedron (dual: icosahedron)                                   R^2 num 0.904508497188 exact 0.904508497187 ok | theta  116.5651 deg | 2cos minpoly 5*y**2 - 4 | irrational (not an algebraic integer)
+icosahedron (dual: dodecahedron)                                   R^2 num 1.963525491563 exact 1.963525491562 ok | theta  138.1897 deg | 2cos minpoly 9*y**2 - 20 | irrational (not an algebraic integer)
+triakis tetrahedron (dual: truncated tetrahedron)                  R^2 num 1.375000000000 exact 1.375000000000 ok | theta  129.5212 deg | 2cos minpoly 11*y + 14 | irrational (not an algebraic integer)
+rhombic dodecahedron (dual: cuboctahedron)                         R^2 num 1.000000000000 exact 1.000000000000 ok | theta  120.0000 deg | 2cos minpoly y + 1 | RATIONAL (algebraic integer, conjugates in [-2, 2]: root of unity)
+triakis octahedron (dual: truncated cube)                          R^2 num 3.164213562374 exact 3.164213562373 ok | theta  147.3501 deg | 2cos minpoly 17*y**2 + 12*y - 28 | irrational (not an algebraic integer)
+tetrakis hexahedron (dual: truncated octahedron)                   R^2 num 2.500000000000 exact 2.500000000000 ok | theta  143.1301 deg | 2cos minpoly 5*y + 8 | irrational (not an algebraic integer)
+deltoidal icositetrahedron (dual: rhombicuboctahedron)             R^2 num 1.957106781187 exact 1.957106781187 ok | theta  138.1180 deg | 2cos minpoly 17*y**2 + 28*y + 4 | irrational (not an algebraic integer)
+disdyakis dodecahedron (dual: truncated cuboctahedron)             R^2 num 5.371320343560 exact 5.371320343560 ok | theta  155.0822 deg | 2cos minpoly 97*y**2 + 284*y + 196 | irrational (not an algebraic integer)
+pentagonal icositetrahedron (dual: snub cube)                      R^2 num 1.805565630759 exact 1.805565630780 ok | theta  136.3092 deg | 2cos minpoly 7*y**3 - 2*y**2 - 12*y + 8 | irrational (not an algebraic integer)
+rhombic triacontahedron (dual: icosidodecahedron)                  R^2 num 2.618033988750 exact 2.618033988750 ok | theta  144.0000 deg | 2cos minpoly y**2 + y - 1 | RATIONAL (algebraic integer, conjugates in [-2, 2]: root of unity)
+triakis icosahedron (dual: truncated dodecahedron)                 R^2 num 8.817627457813 exact 8.817627457812 ok | theta  160.6126 deg | 2cos minpoly 61*y**2 + 96*y - 36 | irrational (not an algebraic integer)
+pentakis dodecahedron (dual: truncated icosahedron)                R^2 num 6.140576474688 exact 6.140576474687 ok | theta  156.7186 deg | 2cos minpoly 109*y**2 + 320*y + 220 | irrational (not an algebraic integer)
+deltoidal hexecontahedron (dual: rhombicosidodecahedron)           R^2 num 4.986067977500 exact 4.986067977500 ok | theta  154.1214 deg | 2cos minpoly 41*y**2 + 76*y + 4 | irrational (not an algebraic integer)
+disdyakis triacontahedron (dual: truncated icosidodecahedron)      R^2 num 14.458203932500 exact 14.458203932499 ok | theta  164.8879 deg | 2cos minpoly 241*y**2 + 716*y + 484 | irrational (not an algebraic integer)
+pentagonal hexecontahedron (dual: snub dodecahedron)               R^2 num 4.647634788226 exact 4.647634787945 ok | theta  153.1787 deg | 2cos minpoly 209*y**6 - 188*y**5 - 548*y**4 + 800*y**3 - 144*y**2 - 192*y + 64 | irrational (not an algebraic integer)
+rational dihedral (Dehn-zero centre pyramid): [('cube', 90.0), ('rhombic dodecahedron', 120.0), ('rhombic triacontahedron', 144.0)]
+controls: arccos(1/3) irrational True | 2 pi / 7 rational True
+FINAL ok

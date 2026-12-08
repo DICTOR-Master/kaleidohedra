@@ -1,0 +1,5 @@
+cube: faces 6, cones 24, cone volumes sum 1.000000000 = exact solid volume 1.000000000: True; hands +12 -12; side corners equidistant (achiral cone): True; all pieces congruent or mirror: True
+RD: faces 12, cones 48, cone volumes sum 16.000000000 = exact solid volume 16.000000000: True; hands +24 -24; side corners equidistant (achiral cone): False; all pieces congruent or mirror: True
+RT: faces 30, cones 120, cone volumes sum 84.721359550 = exact solid volume 84.721359550: True; hands +60 -60; side corners equidistant (achiral cone): False; all pieces congruent or mirror: True
+flip = other hand: True
+FINAL ok

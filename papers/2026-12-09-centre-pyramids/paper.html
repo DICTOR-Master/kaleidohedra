@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Dehn Zero, Yet No Tiling, Until the Heptahedral Cut</title>
+<link rel="stylesheet" href="../paper.css">
+<style>table { font-size: 8.4pt; max-width: 100%; border-collapse: collapse; margin: 2mm 0 } td,th{padding:1px 5px; vertical-align: top; border-bottom: 0.3pt solid #ccc} th{text-align:left}
+.thm{border-left:3px solid #b8962e;padding-left:3mm;margin:3mm 0}
+code{font-size:8.4pt}
+figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#333}
+.status{border:2px solid #a00;border-radius:2mm;padding:2mm 3mm;margin:3mm 0;font-size:9pt;color:#300;background:#fff6f6}
+p.refs{font-size:8.6pt}</style>
+</head><body>
+<img class="watermark" src="../dicto-logo.png" alt="">
+<img class="logo" src="../dicto-logo.png" alt="DICTO">
+<h1>Dehn Zero, Yet No Tiling, Until the Heptahedral Cut<br><span style="font-size:0.72em;font-weight:normal">Which Centre Pyramids Fill Space</span></h1>
+<div class="meta">DICTO · draft, 9 December 2026 · with Claude (Anthropic).</div>
+
+<div class="status"><b>Status (draft, not released; no paper number yet).</b> (1) Every computation in this draft is in the studies
+2026-12-08-rt-pyramid (proof checks, search, heptahedron kinds and hands) and 2026-12-09-centre-pyramids (Proposition 2, figures); all
+FINAL ok. (2) Prior-art search for Theorem 3 and Proposition 5: 9 December 2026 (sources listed at the end). (3) No Lean companion yet:
+the angle arithmetic of Theorem 3 and the exact test of Proposition 2 are the natural first modules. (4) The RT heptahedron and its mirror
+twin are in the app on the branch rt-heptahedron (not deployed). (5) Planned second draft: the census of Dehn-zero solids in the
+Platonic, Archimedean, Catalan, Johnson, prism and antiprism families and DICTO's own solids, each with its heptahedral cut.</div>
+
+<p><b>Known, new, and the question.</b> A polyhedron whose congruent copies tile space has Dehn invariant zero (Debrunner [3]; for
+lattice tilings and in every dimension, Lagarias and Moews [4]). The converse is false: Chentouf and Sun [5] found tetrahedra with Dehn
+invariant zero that do not tile, among the rational tetrahedra of Kedlaya, Kolpakov, Poonen and Rubinstein [6]. DICTO's #44 [8] asked which
+sets of Platonic centre pyramids fill space, and its counting carried over to the rhombic dodecahedron (RD) and the rhombic triacontahedron
+(RT) (#92 [9], #93 [10]). The RT itself has Dehn invariant zero (its dihedral angle is 4π/5) and does not tile, since 144° does not divide
+360° round an edge (classical). Among the Platonic and Catalan solids only the cube, the RD and the RT have a centre pyramid with Dehn invariant
+zero (Proposition 2, proved here); the cube's and the RD's pyramids tile space. <b>New:</b> (i) the RT's centre pyramid does not tile
+space, in any tiling, mirror copies allowed, edge to edge not assumed (Theorem 3); (ii) hence exactly two Platonic or Catalan centre pyramids tile space (Corollary 4); (iii) the RT, coned from its centre with each
+rhombus split at its centre and each cone cut as in #126 [11], is made of 120 heptahedra of one shape, 60 of each hand; that heptahedron fills
+space with its mirror image (Proposition 5). <b>The question answered:</b> does Dehn invariant zero decide which centre pyramids tile? No:
+the RT's pyramid has it and does not tile. The obstruction is its angles, and DICTO's heptahedral cut removes it: one heptahedron, in both
+hands, builds 8/9 of the RT and, with its flips and shells, all of space.</p>
+
+<h2>1. Centre pyramids and their Dehn invariants</h2>
+<p>The <b>centre pyramid</b> of a solid is the pyramid with apex at the solid's centre and base one face. For a Platonic or Catalan solid in
+its canonical form (all edges tangent to the midsphere; the Catalan solids as duals of the Archimedean solids) the centre pyramids of all
+faces are congruent, and the solid is the union of them. The <b>Dehn invariant</b> of a polyhedron is the sum over its edges of
+(length) ⊗ (dihedral angle) in ℝ ⊗<sub>ℚ</sub> (ℝ/ℚπ) (Dehn [1]); a term ℓ ⊗ θ with ℓ ≠ 0 vanishes exactly when θ is a rational
+multiple of π.</p>
+<div class="thm"><b>Proposition 1 (the angles of a centre pyramid).</b> Let S be a Platonic or Catalan solid with dihedral angle θ. (a) S
+has a single dihedral angle θ, and cos θ = 1/(2R²) − 1, where R is the circumradius of the dual (Platonic or Archimedean) solid with edge 1.
+(b) In a centre pyramid of S every base edge has dihedral angle θ/2, and the lateral edge to a corner where k faces meet has dihedral angle
+2π/k. (c) Hence the Dehn invariant of the centre pyramid is (perimeter of the face) ⊗ θ/2, and it is zero exactly when θ is a rational
+multiple of π.</div>
+<p><i>Proof.</i> (a) The outward normals of S at the two faces of an edge point to the two ends of the corresponding edge of the dual, which
+is inscribed in a sphere of radius R with all edges 1; so the angle between the normals is the angle φ that an edge of the dual subtends at
+the centre, cos φ = 1 − 1/(2R²), the same for every edge, and θ = π − φ. (b) S has an insphere, so the plane through the centre and an edge
+bisects the dihedral angle there. At a corner v of S the dual has a regular k-gon face f whose centre lies on the line from the centre O
+of S to v. The plane through O, v and a neighbour w of v contains the normals of the two faces of the dual that meet along the edge e of f
+dual to vw, so it is perpendicular to e and contains the line from the centre of f to the midpoint of e. Consecutive such lines of a regular
+k-gon meet at angle 2π/k, so the lateral dihedral at Ov is 2π/k. (c) The lateral terms are rational multiples of π and vanish; the base
+edges together give (perimeter) ⊗ θ/2, and θ/2 ∈ ℚπ exactly when θ ∈ ℚπ. ∎</p>
+<div class="thm"><b>Proposition 2 (which centre pyramids have Dehn invariant zero).</b> Among the five Platonic and thirteen Catalan solids,
+the centre pyramid has Dehn invariant zero exactly for the cube (θ = 90°), the rhombic dodecahedron (θ = 120°) and the rhombic
+triacontahedron (θ = 144°).</div>
+<p><i>Proof.</i> By Proposition 1(c) the question is whether θ ∈ ℚπ, that is, whether z = e<sup>iθ</sup> is a root of unity. If it is,
+2 cos θ = z + z̄ is an algebraic integer whose conjugates all lie in [−2, 2]; conversely, if 2 cos θ is such an algebraic integer, z is an
+algebraic integer all of whose conjugates lie on the unit circle, hence a root of unity (Kronecker [2]). For each of the eighteen solids the
+minimal polynomial of 2 cos θ = 1/R² − 2 was computed exactly from the classical closed form of R² (for the snub cube R² = (3 − t)/(4(2 − t)),
+t the tribonacci constant, t³ = t² + t + 1; for the snub dodecahedron R² = (2 − ξ)/(4(1 − ξ)), ξ³ + 2ξ² = φ²; each closed form checked against
+an independent numerical construction of the solid to 10<sup>−9</sup>). It is monic with integer coefficients only for the cube (y), the
+RD (y + 1) and the RT (y² + y − 1), whose roots lie in [−2, 2]; for the other fifteen the leading coefficient exceeds 1 (from 3y − 2 for the
+tetrahedron's arccos(1/3) to 209y⁶ − 188y⁵ − … for the pentagonal hexecontahedron), so 2 cos θ is not an algebraic integer. Controls: the
+regular tetrahedron's dihedral arccos(1/3) tests irrational and 2 cos(2π/7) tests rational (study 2026-12-09-centre-pyramids,
+<code>dihedrals.py</code>, FINAL ok). ∎</p>
+<p>The statement of Proposition 2 was first recorded in DICTO's Concordance (gap list, 4 November 2026); this is its first proof in a
+paper. The three pyramids are shown in Figure 1.</p>
+<figure><img src="figures/centre-pyramids.png" alt=""><figcaption>Figure 1. The three centre pyramids with Dehn invariant zero, each in
+its see-through solid: the cube's (dihedral angles 45° at the base, 120° at the lateral edges), the RD's (60°; 90° to the four-face
+corners, 120° to the three-face corners) and the RT's (72°; 72° to the five-face corners, 120° to the three-face corners). Colours label the
+pyramid and the solid (<code>figs.py</code>, <code>compose.py</code>).</figcaption></figure>
+
+<h2>2. The RT centre pyramid does not tile space</h2>
+<p>Take the RT as the zonohedron of the six vectors (0, ±1, φ) and their cyclic shifts (edge √(1 + φ²)); its face with outward normal
+(1, 0, 0) is the golden rhombus with corners (φ², ±1, 0) (three-face corners) and (φ², 0, ±φ) (five-face corners), and the centre pyramid
+over it has apex 0.</p>
+<div class="thm"><b>Theorem 3.</b> There is no tiling of space by congruent copies of the centre pyramid of the rhombic triacontahedron.
+Mirror copies are allowed; the tiling need not be periodic or edge to edge.</div>
+<p><i>Proof.</i> (1) <i>Angles.</i> The dihedral angles are 72° at the four base edges, 72° at the two lateral edges to five-face corners
+and 120° at the two lateral edges to three-face corners (Proposition 1). Let x be a point of an edge e of a piece p lying on no vertex of
+any piece. On a small sphere round x each piece at x appears either as a lune (x on an edge of that piece, angle = its dihedral angle) or
+as a hemisphere (x inside a face). Round a tip u of p's lune the rest of the full turn, 288° or 240°, is filled by other lune tips at u
+(72° or 120° each) and by regions with u inside a boundary arc (180° each). The equations 288 = 72a + 120b + 180c and 240 = 72a + 120b +
+180c in non-negative integers have only the solutions (4, 0, 0) and (0, 2, 0), with c = 0. So no such edge point lies inside a face of another
+piece, and every piece at x has an edge on the line of e. This step is the local criterion of Chentouf and Sun [5, Proposition 2.3]: a
+polyhedron none of whose dihedral angles combine to π admits no tiling that is not face to face; their statement is for tetrahedra, and the
+argument is the same here.</p>
+<p>(2) <i>Edge to edge is forced.</i> Let f be a face of p at the edge e = [X, Y] and q the piece in the wedge beside f near X: q has an edge
+on the line XY and a face g in the plane of f, on the same side of the line. If q's edge ran past X, the other edge of f at X would enter the
+inside of g; if it stopped at a point Z inside e, the other edge of g at Z would enter the inside of f. Both put an edge point inside a face,
+excluded by (1). So q has the edge [X, Y] exactly.</p>
+<p>(3) <i>Face to face.</i> The faces g and f leave X in the same direction (otherwise the edge at the smaller angle enters the inside of the
+other face, against (1)), and likewise at Y. A triangle and a rhombus cannot do this (the rhombus angles at the ends of a side add to 180°,
+the triangle's to less), and two copies of the same triangle, or of the same rhombus, with the same side and the same directions at both
+ends coincide. So g = f: the tiling is face to face.</p>
+<p>(4) <i>Whole RTs.</i> The side triangle is scalene (squared edges 12 + 16φ, 12 + 12φ and 8 + 4φ in the units of the check script), so the
+piece across a side face matches its corners in one way only: its apex is p's apex and it is the mirror image of p in that face. Every side
+plane is a mirror plane of the RT (checked exactly), so that neighbour is another centre pyramid of the same RT. The 30 centre pyramids of
+an RT are joined through their side triangles, so every apex in the tiling carries a whole RT, and the tiling is a tiling of space by
+copies of the RT. At a generic point of an RT edge this needs 360 = 144 + 144a + 180b in non-negative integers, which has no solution. ∎</p>
+<p><i>Checks.</i> Exact in ℤ[φ] (study 2026-12-08-rt-pyramid, <code>rt_lemma.py</code>, FINAL ok): the three dihedral classes; the angle
+arithmetic of steps (1) and (4); the scalene side triangle; every side plane a mirror of the RT's 32 corners; the connectivity of the 30
+pyramids. Controls: the cube's pyramid (45°, 120°) and the RD's (60°, 90°, 120°), which tile, fail step (1) (180 = 4 × 45 = 3 × 60 = 2 × 90),
+so the argument does not apply to them.</p>
+<p><i>An independent search agrees.</i> An exact edge-to-edge depth-first search (<code>rt_e2e.py</code>) over the pieces parallel to one
+RT (and their mirror images), over the 17 orientation frames one half-turn move away, and over the 197 frames within two moves, dies in every
+case (61 seeds in the 17 frames; the 197-frame run from one seed), while the controls stay alive to 60 pieces (cube and RD pyramids). The
+search tree shows the mechanism of the proof: with the RT-mate across a three-face side the whole RT is forced one candidate at a time and
+then dies outside it; with any other neighbour the next requirement has no candidate. The search is a check, not part of the proof.</p>
+<div class="thm"><b>Corollary 4 (which Platonic and Catalan centre pyramids tile).</b> Exactly two: the cube's and the rhombic
+dodecahedron's.
+<table><tr><th>solid</th><th>dihedral θ</th><th>Dehn invariant of the pyramid</th><th>pyramids tile space</th></tr>
+<tr><td>cube</td><td>90°</td><td>0</td><td>yes: six make a cube</td></tr>
+<tr><td>rhombic dodecahedron</td><td>120°</td><td>0</td><td>yes: twelve make an RD, and RDs tile</td></tr>
+<tr><td>rhombic triacontahedron</td><td>144°</td><td>0</td><td>no (Theorem 3)</td></tr>
+<tr><td>the other three Platonic and eleven Catalan solids</td><td>not in ℚπ</td><td>not 0</td><td>no (Debrunner [3])</td></tr></table></div>
+<p><i>Proof.</i> Proposition 2, Theorem 3, and Debrunner's theorem for the fifteen solids whose pyramids have nonzero Dehn invariant. ∎</p>
+
+<h2>3. The heptahedral cut: one heptahedron, in both hands</h2>
+<p>In #126 [11] DICTO cut a tetrahedron at three of its corners, a third of the way along each edge, keeping the fourth: the heptahedron
+(three triangles, three pentagons, one hexagon) fills space with its flip, the point reflection in the centre of the box spanned by
+(2/3)(X − O) for the three other corners X (#126, Corollary 2). Apply this to the RT coned from its centre O, each rhombus split into four
+triangles from its centre C: the cone tetrahedra are (O, C, V, W) with V a three-face corner and W a five-face corner of the rhombus.</p>
+<div class="thm"><b>Proposition 5 (the RT in 120 heptahedra).</b> (a) The RT is the union of 120 cone tetrahedra, all congruent, 60 of
+each hand; so the cut gives 120 heptahedra of one shape, 60 left-handed and 60 right-handed. (b) The heptahedron is chiral. (c) It fills
+space together with its mirror image. (d) The 120 heptahedra fill 8/9 of the RT; with their flips and the shells of copies they fill all of
+space.</div>
+<p><i>Proof.</i> (a) For the face above, C = (φ², 0, 0), V = (φ², 1, 0), W = (φ², 0, φ), with OC, CV and CW pairwise perpendicular; the 120 cones are
+the images of this one under the 120 symmetries of the RT (rotations and reflections), and a cone is fixed only by the identity, so each is
+the image of (O, C, V, W) under exactly one symmetry: the 60 rotations give one hand and the 60 reflections the other. Exact check: the Gram
+matrices of the three edge vectors from O agree for all 120 cones up to order, one kind (study 2026-12-08-rt-pyramid,
+<code>rt_hepta_kinds.py</code>, FINAL ok; controls: the cube gives 24 pieces of one kind, the RD 48 of one kind). (b) A symmetry of the
+heptahedron fixes its kept corner O and permutes C, V, W, preserving the lengths |OC| = φ², |OV| = √(φ⁴ + 1), |OW| = √(φ⁴ + φ²), which are
+different; so it is the identity, and the mirror image is a different piece (<code>rt_hepta_chirality.py</code>, exact; controls: the cube's
+piece is achiral, the RD's chiral). (c) #126, Corollary 2: the heptahedron and its flip fill the box, and boxes tile space. The flip is a
+point reflection, which in three dimensions reverses hand, so the tiling uses the heptahedron in both hands. (d) Each heptahedron has 8/9 of
+its cone (#126); the cut-off corners, one third of each cone edge at C, V and W, make up the remaining 1/9 of the RT as the vertex stars
+round the face centres and corners. The cones, with the flips of their heptahedra and the shells of copies, fill space (#130 [12],
+Proposition 3, which is #126 Theorem 7 for every cone). ∎</p>
+<p><i>The piece, exactly.</i> In the frame above (RT edge √(1 + φ²)) the RT heptahedron has the ten corners (0, 0, 0); (2φ²/3, 0, 0),
+(φ², 1/3, 0), (φ², 0, φ/3) (cut from C); (2φ²/3, 2/3, 0), (φ², 2/3, 0), (φ², 2/3, φ/3) (cut from V); (2φ²/3, 0, 2φ/3), (φ², 0, 2φ/3),
+(φ², 1/3, 2φ/3) (cut from W). Its volume is (8/9) × φ³/6 = 4φ³/27, and 120 cones give the RT's volume 20φ³.</p>
+<p>So the obstruction of Theorem 3 lies in the pyramid's angles, not in its volume or Dehn invariant: the same volume, cut differently,
+fills space. Figure 2 shows the RT in its 120 heptahedra, Figure 3 the single pieces of the three Dehn-zero pyramids: the cube's
+(24 pieces, achiral), the RD's (48 pieces, chiral, 24 of each hand) and the RT's (120 pieces, chiral, 60 of each hand).</p>
+<figure><img src="figures/rt-120-heptahedra.png" alt=""><figcaption>Figure 2. The RT cut into 120 heptahedra of one shape: all 120 (8/9 of
+the RT; the pits are the cut-off corners); pulled apart from the centre; the four pieces over one rhombus, whose hands alternate round the
+rhombus centre. Colours label hands (<code>figs.py</code>: 60 + 60 hands, all pieces congruent or mirror images, cone volumes summing to
+20φ³).</figcaption></figure>
+<figure><img src="figures/single-pieces.png" alt=""><figcaption>Figure 3. One heptahedron for each Dehn-zero centre pyramid, each at its
+own scale: the cube's (achiral), the RD's (chiral; its mirror twin not shown), the RT's in both hands (the fourth panel is the mirror image of
+the third), and the RT's with its flip, which together fill a parallelepiped (#126). Colours label pieces and hands.</figcaption></figure>
+
+<h2>4. Open: Dehn zero and space-filling for DICTO's plane pieces</h2>
+<p>DICTO conjectured that for the pieces cut by the Vacuus and Resonus planes, Dehn invariant zero holds exactly when a piece fills space.
+Known (study 2026-11-27-vacuus-resonus-arrangement, exact): for the truncated octahedron, the convex solids made of whole pieces and cut
+by up to three of its 19 planes are 200 up to symmetry; 9 have Dehn invariant zero (three halves, three quarters and three eighths of the
+truncated octahedron), and all 9 fill space. Open, with the blocker: four or more cutting planes (the enumeration ran out of its time
+limit at four) and non-convex unions of pieces. Theorem 3 shows that the conjecture cannot be extended from these pieces to all Dehn-zero
+polyhedra, and Proposition 5 shows what can replace it there: a Dehn-zero solid that does not fill space may still be cut into pieces that
+do.</p>
+
+<h2>Contributions</h2>
+<p><b>Contributions.</b> The proof of Proposition 2 (the three Dehn-zero centre pyramids among the Platonic and Catalan solids, by an exact
+Kronecker test); Theorem 3 (the RT centre pyramid does not tile space, edge to edge not assumed) with its exact checks and an independent
+exact search; Corollary 4; the RT cut into 120 heptahedra of one shape, its chirality and hands, and its exact corners (Proposition 5);
+Figures 1 to 3. The questions, the heptahedral cut and the conjecture of Section 4 are DICTO's; the computations and proofs were done with
+Claude (Anthropic).</p>
+<p><b>Credited.</b> The Dehn invariant (Dehn [1]); Debrunner's theorem that tiles have Dehn invariant zero [3] and the lattice and
+higher-dimensional form of Lagarias and Moews [4]; Kronecker's theorem on roots of unity [2]; the local criterion of Chentouf and Sun [5,
+Proposition 2.3], used in step (1) of Theorem 3, and their corollary that the converse of Debrunner's theorem fails, from the tetrahedra of
+Kedlaya, Kolpakov, Poonen and Rubinstein [6]; Sydler's theorem [7] that a polyhedron with Dehn invariant zero is scissors-congruent to a cube
+(so each of the three pyramids is).</p>
+<p><b>Sources checked (9 December 2026).</b> Opened and read: Chentouf and Sun [5] (arXiv:2312.01654, v1: Proposition 2.3 and Corollary 1.3,
+"Not all Dehn invariant zero tetrahedra tile space"); Wikipedia, Space-filling polyhedron (notes that Dehn-zero non-tilers exist); MathWorld
+(Dehn invariant: necessary, not sufficient). Seen as catalogue entries only (link, not read): Debrunner [3], Lagarias and Moews [4], Sydler
+[7]; Kedlaya et al. [6] cited through [5]. DICTO's #44, #92, #93, #126, #130 [8–12] re-read for the statements used. Not found in any
+source: the RT centre pyramid as a Dehn-zero non-tiler, and the centre cut of the RT into 120 heptahedra of one shape. #126 builds the RT by
+another route (ten prolate and ten oblate golden rhombohedra halved, 20 + 20 pieces); the centre cut is not in #126.</p>
+<p><b>Open.</b> The plane-piece conjecture of Section 4 beyond three cuts; Lean modules for Theorem 3 and Proposition 2; the census of
+Dehn-zero solids in wider families, each with its heptahedral cut (planned second draft).</p>
+
+<h2>References</h2>
+<p class="refs">[1] M. Dehn, Über den Rauminhalt, Mathematische Annalen 55 (1901) 465–478.<br>
+[2] L. Kronecker, Zwei Sätze über Gleichungen mit ganzzahligen Coefficienten, Journal für die reine und angewandte Mathematik 53 (1857) 173–175.<br>
+[3] H. E. Debrunner, Über Zerlegungsgleichheit von Pflasterpolyedern mit Würfeln, Archiv der Mathematik 35 (1980) 583–587, doi:10.1007/BF01235384.<br>
+[4] J. C. Lagarias, D. Moews, Polytopes that fill ℝ<sup>n</sup> and scissors congruence, Discrete and Computational Geometry 13 (1995) 573–583, doi:10.1007/BF02574064.<br>
+[5] A. A. Chentouf, Y. Sun, Tetrahedra tiling problem, arXiv:2312.01654 (2023).<br>
+[6] K. S. Kedlaya, A. Kolpakov, B. Poonen, M. Rubinstein, Space vectors forming rational angles, arXiv:2011.14232 (2020).<br>
+[7] J.-P. Sydler, Conditions nécessaires et suffisantes pour l'équivalence des polyèdres de l'espace euclidien à trois dimensions, Commentarii Mathematici Helvetici 40 (1965) 43–80.<br>
+[8] DICTO, Aristotle's Pyramid, Paper #44, 2026, DICTO DOI: 10.5281/zenodo.23529497.<br>
+[9] DICTO, Aristotle's Pyramid in Layers, Paper #92, 2026, DICTO DOI: 10.5281/zenodo.23931608.<br>
+[10] DICTO, One Double Pyramid, Two Splits, Paper #93, 2026, DICTO DOI: 10.5281/zenodo.23933666.<br>
+[11] DICTO, The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space, Paper #126, 2026, DICTO DOI: 10.5281/zenodo.24698637.<br>
+[12] DICTO, DICTO Heptahedra in Every Lattice Cell, Paper #130, 2026, DICTO DOI: 10.5281/zenodo.24962886.</p>
+</body></html>
