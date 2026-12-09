@@ -169,6 +169,17 @@ pulled out along their axes, rooms in two alternating tones; the roof slider at 
 three-fold axes orange, icosahedral-only planes and five-fold axes grey-blue); the six depth layers of the five cubes, parts pulled
 apart from the centre. Violet = dodecahedron, green = cube (their app colours); all other colours are labels.
 
+Parallel version (DICTO 9 Dec 2026, "fix them now as parallel version"; the card above unchanged): `renders/cards/frustruus-cube-dodeca-v2.png`
+(reading folder: RENDER-frustruus-cube-dodeca-v2-0912.png), from `figs_v2.py` + `shots.sh frustruus-v2` + `compose_v2.py` (logs
+`figs-v2.log`, `compose-v2.log`, `figs-v2.json`). Kept as they were: the roofs/rooms panel and the layers k = 2 … 5. Changed: (1) the
+roof slider is a full-width row at h = 0, 1/4, 1/φ, 4/5, 1, one common scale, each roof cut into its 4 rooms, cube edges green, labelled
+Oh / Th / Ih / Th / Oh ("icosahedral only at h = 1/φ"); control: 24 rooms with total volume 4h(3 − h²) at each h > 0. (2) The tension map
+is two views: shared with the cube (4 three-fold axes = cube diagonals, 3 coordinate mirrors, the cube) and icosahedral only (6 five-fold
+axes, 12 other mirrors); control: each five-fold axis passes exactly through 2 pentagon centres (12 in all), checked by exact cross
+products in ℚ(√5). (3) Layers k = 0 and k = 1: one part of each kind (30 C2v + 60 Cs + 12 C5v; 120 C1 + 60 Cs), each turned rigidly
+to an oblique view of its principal axes from the inner side, one scale per row, with the whole layer (coloured by kind) beside it;
+control: the parts of each volume in logs/depth-cubes.json are found in exactly the stated counts.
+
 ## Controls
 
 - Commensurate pair: cube in rhombic dodecahedron (both Oh) is excluded by the group test (indices 1, 1), cube in dodecahedron passes (2, 5).
