@@ -190,3 +190,6 @@ Scutoid-Frusta are the natural transition pieces; count their kinds against the 
 (rank) test of the B frame, pin-jointed and with fewer struts.
 
 With Claude (Anthropic).
+
+## 9 Dec: DICTO measured the caps: 32 mm across
+With caps 32 mm across, the earlier reach (strut ends 25 mm from the node centre) would clash at 60° (limit 2·25·tan 30° = 28.87 mm). In DICTO's build the caps sit ON the rhombic-dodecahedron node's faces, at the inradius 4√6/3 = 32.7 mm from the centre (node 8.0 / 9.24 cm across the 3-fold / 4-fold vertices): limit 2·32.7·tan 30° = 37.7 mm, so 32 mm caps clear by about 6 mm; each cap fits its face (face incircle 8√2/3 = 37.7 mm). The 0.77 cm "gap" flagged above is the cap itself: the node's faces are the caps. Node fit: closed.
