@@ -13587,6 +13587,12 @@
    "draft": "papers/2026-12-07-ice-stackings/paper.html",
    "date": "2026-12-07",
    "status": "draft; Fable review before publishing (DICTO)"
+  },
+  {
+   "result": "Golden zonohedra classified (9 Dec 2026): every zonohedron on the icosahedron's five-fold axes (any positive lengths) has Dehn invariant zero (all dihedral angles multiples of 36°); exactly those on 3 or 4 axes tile space (by translations: golden rhombohedra, Bilinski type); those on 5 axes (rhombic icosahedron type: 10 edges at 108°, 30 at 144°; a tiling needs 108° and 144° edge length 2:1, the piece gives 1:3) and on 6 axes (rhombic triacontahedron: all 144°, local test) do not tile by congruent copies; every member cuts into chiral #126 heptahedra (rhombic icosahedron: 80, 4 kinds). New as far as the sources checked: the 5-axis non-tiling under isometries, the edge-balance proof, the classification, the cuts. Credit Fedorov, Bilinski, Kepler, Venkov–McMullen, Chentouf–Sun.",
+   "study": "studies/2026-12-09-dehn-zero-sweep (5cb87fb01)",
+   "home": "centre-pyramids paper (Dehn-zero non-tilers), next draft",
+   "by": "DICTO asked (9 Dec): classify the golden zonohedra completely"
   }
  ],
  "book_homes": {
