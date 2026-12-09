@@ -1,0 +1,4 @@
+PURPOSE: exact (Q(sqrt5)) pit pieces of the hull fill for the icosahedron and dodecahedron (DICTO 10 Dec: "make the pit counts exact"), for #126 next version.
+PILOT: cube/tetrahedron/octahedron exact in < 5 min, FINAL ok path checked (cube 5/77 = 72/77 of #126).
+PASS: body + pits = hull exactly for I and D; FINAL ok printed only if so.
+CAP: 3 h.

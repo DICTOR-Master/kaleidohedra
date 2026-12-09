@@ -41,3 +41,12 @@ Answer to the first question ("do we need gaps in heptahedra for the platonic so
 - Pits exist only at a stopped stage: the filled build of depth d contains the solid scaled by 2(d+1)/3 (Theorem 7(c)) and its outer layer is dented.
 - The octahedron, the cube's dual: X_i = the unit points on the axes, a_i = (2/3)e_i, so each parallelepiped is a cube of edge 2/3 with corners on (2/3)ℤ³, cut into its two halves (each an octahedron heptahedron, #126 Proposition 3). Its infinite expansion is the ordinary cube grid, every cube in two halves: the cube grid grown from the cube's dual. Its body (8 pieces) is already convex: the truncated octahedron.
 So the flat-outside version (hull fill) is needed only for a finite build that must stop with a flat outside, and only for D, I and C built from its own pieces (T and O bodies are convex; a cube can also be made pit-free as two octahedron heptahedra).
+
+## Exact (scripts/hullfill_exact.py; DICTO 10 Dec: "make the pit counts exact")
+Exact arithmetic (sympy, radicals only; every pit corner solved exactly as the meeting point of three exact planes; check body + pits = hull exactly). Cube edge 2, octahedron and tetrahedron as in flat.py.
+| solid | solid | body (8/9) | hull | pit pieces | pit volumes | pits / hull |
+| cube | 8 | 64/9 | 616/81 | 14 | 6 × 4/81 (face centres: 5 corners, 5 faces) + 8 × 2/81 (corners: tetrahedra, 4 corners) | 5/77 (body/hull = 72/77 as in #126) |
+| tetrahedron | 8/3 | 64/27 | 64/27 | 0 | none | 0 |
+| octahedron | 4/3 | 32/27 | 32/27 | 0 | none | 0 |
+Correction to the float table: the cube's corner pit piece is a tetrahedron (4 corners, 4 faces), not 7/7 (the float union counted points on edges).
+Icosahedron and dodecahedron: job hullfill-exact (plan ~/dicto-alerts/plans/hullfill-exact.plan).
