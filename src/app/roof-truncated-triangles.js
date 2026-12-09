@@ -243,9 +243,10 @@ export function ttToggle(view, k, order = []) {
 // k-research studies/2026-12-09-frustruus-cube-dodeca (tension.py): the 30 diagonal-hexagon planes are exactly the diagonal mirror
 // planes of the five cubes inscribed in the dodecahedron, 6 per cube; the 15 mirror hexagons lie in the dodecahedron's mirror planes,
 // which are the five cubes' face-parallel mirror planes, 3 per cube. Checked in tests/unit/roof-truncated-triangles.test.mjs. ----
-/** The cubes' colours, labels only (muted, neutral: no solid's app colour), cube 1 first. The reference cube's edges: one grey. */
-export const CUBE_SET_COLOURS = [0xb5926b, 0x7e8a8f, 0xa8766e, 0x8d8a64, 0x6b625a];
-export const CUBE_REF_EDGE = 0x9a948a;
+/** The cubes' colours, labels only (five muted hues spread round the wheel at about equal lightness, none a solid's app colour),
+ *  cube 1 first. The reference cube's edges: a light grey (thin rods). */
+export const CUBE_SET_COLOURS = [0x4fae9c, 0xc08a48, 0xc8708e, 0x6fa3c4, 0xa0a64c]; // teal, amber-brown, rose, slate-cyan, olive
+export const CUBE_REF_EDGE = 0xd9d4c8;
 let cubesCache = null;
 /** The five cubes inscribed in the dodecahedron (h = 1/φ), Euclid's cube (corners (±1, ±1, ±1)) first: each is 4 of the 10
  *  three-fold axes at mutual angle arccos(1/3) (its diagonals). [{ axes, corners (8), edges (12 pairs of points), faceNormals (3, the

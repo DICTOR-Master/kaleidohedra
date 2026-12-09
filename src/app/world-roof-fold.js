@@ -366,13 +366,14 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
       const sides = (X) => X.flatMap((x) => x.points.map((a, i) => ({ a, b: x.points[(i + 1) % 6], offset: O })));
       if (kind === 'regular') { put(H.map((x) => ({ polygon: x.points, offset: O, colour: col(HEX_KIND_COLOURS[kind]), record: null })), sides(H), one ? 0.55 : 0.2, HEX_KIND_COLOURS[kind], 3); continue; }
       if (oneCube) put(H.map((x) => ({ polygon: x.points, offset: O, colour: col(HEX_KIND_COLOURS[kind]), record: null })), sides(H), 0.16, HEX_KIND_COLOURS[kind], 3, undefined, 0.9);
-      else for (let c = 0; c < 5; c++) { const Hc = H.filter((x) => x.cube === c); if (Hc.length) put([], sides(Hc), 1, CUBE_SET_COLOURS[c], 3, undefined, 0.85); }
+      else for (let c = 0; c < 5; c++) { const Hc = H.filter((x) => x.cube === c); if (Hc.length) put([], sides(Hc), 1, CUBE_SET_COLOURS[c], 3); }
     }
     // the kaleidoscope: the 120 triangles the 15 mirror planes cut on the surface (thin neutral lines), with the mirror hexagons
     const kaleido = kaleidoOn() ? kaleidoscopeTriangles() : [];
     if (kaleido.length) put([], kaleido.flatMap((x) => x.polygon.map((a, i) => ({ a, b: x.polygon[(i + 1) % 3], offset: O }))), 1, KALEIDO_EDGE, 4, undefined, 0.75);
     const refCube = byCube.length > 0 && oneCube;
-    if (refCube) put([], fiveCubes()[view.ttCubeSet].edges.map(([a, b]) => ({ a, b, offset: O })), 1, CUBE_REF_EDGE, 1, undefined, 0.45);
+    // the reference cube: light grey thin rods (its edges are the diagonal hexagons' long sides, so a line would hide under theirs)
+    if (refCube) tubes(fiveCubes()[view.ttCubeSet].edges, CUBE_REF_EDGE, 0.011);
     // corner dots only with a single pair (not in the stack)
     if (one && !stack && loops.length) {
       const mesh = new THREE.InstancedMesh(nodeGeometry, new THREE.MeshStandardMaterial({ color: TT_AXIS_COLOURS[pair] }), 12);
@@ -409,7 +410,9 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   const alignDir = (d) => { const e = Math.abs(d[1]) > 0.99 ? [1e-3, 0, 0] : [0, 1e-3, 0], v = d.map((x, i) => x + e[i]), n = Math.hypot(...v); return v.map((x) => x / n); };
   const ttAxis = () => (view.ttPair === 'all' ? 0 : view.ttPair);
   const ttDir = () => (view.ttStack ? ttViewDir('stack') : alignNow() ? alignDir(alignNow().dir) : view.ttAlong ? ttViewDir('along', ttAxis()) : view.ttPair === 'all' ? ttViewDir('all') : ttViewDir('pair', view.ttPair));
-  const fitTriangles = () => fitView([0, 0, 0], (view.ttCircles && roofHOfU(view.ttU) === TT_H ? 1.85 : 1.8) * WS, ttDir(), true);
+  // at h = 1/φ the dodecahedron (circumradius √3); off it one radius for the whole slider, the largest solid's (the rhombic
+  // dodecahedron at h = 1, corners (±2, 0, 0): radius 2) with the same margin, so the solid grows on screen and never leaves the view
+  const fitTriangles = () => fitView([0, 0, 0], (roofHOfU(view.ttU) !== TT_H ? 2.08 : view.ttCircles ? 1.85 : 1.8) * WS, ttDir(), true);
   // The paper's views: each figure's scene (cell units, scaled here), one material per layer, the insphere where the figure has it.
   let paperDrawn = null; // the browser tests' probe
   function drawPaper() {
@@ -617,6 +620,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     <div class="w4d-row w4d-options rf-tt-options"></div>
     <div class="w4d-row rf-tt-cube-row"><label class="hull-pick"><span class="rf-tt-cube-label"></span> <select class="hull-select" data-select="ttCubeSet"></select></label></div>
     <div class="w4d-row rf-tt-h-row"><label class="hull-pick"><span class="rf-tt-h-label"></span> <input type="range" class="st-slider" min="0" max="1000" step="1"></label></div>
+    <div class="rf-tt-stops"></div>
     <div class="w4d-row ch-param-caption rf-tt-caption" aria-live="polite"></div>
     <div class="w4d-row rf-pattern-row"><label class="hull-pick"><span class="rf-pattern-label"></span> <select class="hull-select" data-select="pattern"></select></label></div>
     <div class="w4d-row w4d-options"></div>`;
@@ -631,6 +635,38 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   const partialRow = panel.querySelector('.rf-partial-row'), partialInput = partialRow.querySelector('input'), paperCaption = panel.querySelector('.rf-paper-caption');
   const ttRow = panel.querySelector('.rf-tt-row'), ttPairSelect = ttRow.querySelector('select'), ttOptions = panel.querySelector('.rf-tt-options');
   const ttCubeRow = panel.querySelector('.rf-tt-cube-row'), ttCubeSelect = ttCubeRow.querySelector('select');
+  // the roof slider's stops (DICTO 2026-12-09: "stops might be useful on slider"): a tick under the track at h = 0, 1/φ, 1 and a
+  // tappable label (44 px targets; short labels on narrow screens); the current stop's label highlighted
+  const ttStops = panel.querySelector('.rf-tt-stops');
+  if (!document.getElementById('rf-tt-stops-style')) {
+    const st = document.createElement('style');
+    st.id = 'rf-tt-stops-style';
+    st.textContent = `#worldrooffold-panel .rf-tt-stops { order: 10; position: relative; height: 48px; margin-top: -8px; align-self: flex-start; } /* order 10: with the slider row (index.html) */
+#worldrooffold-panel .rf-tt-stops .tick { position: absolute; top: 0; width: 2px; height: 9px; margin-left: -1px; background: var(--accent); opacity: 0.8; }
+#worldrooffold-panel .rf-tt-stops button { position: absolute; top: 4px; min-width: 44px; min-height: 44px; padding: 8px 2px 4px; background: none; border: none;
+  color: var(--accent); font: var(--text-xs) var(--font-ui); opacity: 0.75; cursor: pointer; touch-action: manipulation; white-space: nowrap; }
+#worldrooffold-panel .rf-tt-stops button.active { opacity: 1; font-weight: 700; color: var(--accent-strong); }
+#worldrooffold-panel .rf-tt-stops .short { display: none; }
+@media (max-width: 600px) { #worldrooffold-panel .rf-tt-stops .long { display: none; } #worldrooffold-panel .rf-tt-stops .short { display: inline; } }`;
+    document.head.appendChild(st);
+  }
+  const TT_STOP_KEYS = ['cube', 'dodeca', 'rhombic'];
+  // lay the ticks under the thumb's centre at each stop (the track runs from one thumb radius, 20 px, to the other end less one)
+  function placeTtStops() {
+    if (!ttStops.isConnected || ttStops.style.display === 'none') return;
+    const ir = ttInput.getBoundingClientRect(), pr = ttStops.parentElement.getBoundingClientRect();
+    if (!ir.width) return;
+    ttStops.style.width = `${ir.width}px`; ttStops.style.marginLeft = `${ir.left - pr.left - (parseFloat(getComputedStyle(ttStops.parentElement).paddingLeft) || 0)}px`;
+    const R0 = 20, W = ir.width;
+    TT_STOP_KEYS.forEach((k, i) => {
+      const x = R0 + (ROOF_STOP_U[k] / 1000) * (W - 2 * R0);
+      ttStops.querySelector(`.tick[data-stop="${k}"]`).style.left = `${x}px`;
+      const b = ttStops.querySelector(`button[data-stop="${k}"]`);
+      b.style.left = `${x}px`;
+      b.style.transform = i === 0 ? 'translateX(-22px)' : i === 2 ? 'translateX(calc(-100% + 22px))' : 'translateX(-50%)';
+    });
+  }
+  window.addEventListener('resize', () => requestAnimationFrame(placeTtStops));
   const ttHRow = panel.querySelector('.rf-tt-h-row'), ttInput = ttHRow.querySelector('input'), ttCaption = panel.querySelector('.rf-tt-caption');
   function renderPanel() {
     panel.classList.toggle('visible', active);
@@ -666,7 +702,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     pieceSelect.closest('.w4d-row').style.display = optionsRow.style.display = roofs || fig || ttOn() ? 'none' : '';
     // Euclid's roofs · the 20 truncated triangles: which pair, the toggles, the roof height, the caption (one line each)
     const tt = ttOn();
-    ttRow.style.display = ttOptions.style.display = ttHRow.style.display = ttCaption.style.display = tt ? '' : 'none';
+    ttRow.style.display = ttOptions.style.display = ttHRow.style.display = ttCaption.style.display = ttStops.style.display = tt ? '' : 'none';
     // the Cube picker and Align: only with the mirror or diagonal hexagons shown
     const cubesOn = tt && shownByCube().length > 0;
     ttCubeRow.style.display = cubesOn ? '' : 'none';
@@ -690,6 +726,8 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
       // the slider's label carries h, and whether the six corners are flat
       panel.querySelector('.rf-tt-h-label').textContent = `${t('roofFold.roofs.h', L)} = ${flat ? '1/φ' : num(h, 3)}${flat ? '' : ` · ${t('roofFold.tt.notFlat', L)}`}`;
       ttInput.value = String(view.ttU);
+      ttStops.innerHTML = TT_STOP_KEYS.map((k) => `<span class="tick" data-stop="${k}"></span><button type="button" data-stop="${k}" class="${view.ttU === ROOF_STOP_U[k] ? 'active' : ''}"><span class="long">${t(`roofFold.tt.stop.${k}`, L)}</span><span class="short">${t(`roofFold.tt.stopShort.${k}`, L)}</span></button>`).join('');
+      requestAnimationFrame(placeTtStops);
       // one line: the name and the long/short pattern of what is shown (details in the Info panel)
       const shown = view.ttStack ? [t('roofFold.tt.lineStack', L)]
         : [['ttTri', 'lineTri'], ['ttRegular', 'lineRegular'], ['ttMirror', 'lineMirror'], ['ttDiagonal', 'lineDiagonal']].filter(([k]) => view[k] && (flat || k === 'ttTri'))
@@ -763,7 +801,18 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     const st = ROOF_STOPS.find((x) => Math.abs(ROOF_STOP_U[x.key] - u) <= 20);
     if (st) { u = ROOF_STOP_U[st.key]; ttInput.value = String(u); }
     if (u === view.ttU) return;
+    const wasFlat = roofHOfU(view.ttU) === TT_H;
     view.ttU = u; save(); rebuild();
+    if (wasFlat !== (roofHOfU(u) === TT_H)) fitTriangles(); // leaving or reaching 1/φ: the frame for the slider, or back
+  });
+  ttStops.addEventListener('click', (ev) => {
+    const b = ev.target.closest('button[data-stop]');
+    if (!b || !TT_STOP_KEYS.includes(b.dataset.stop)) return;
+    const u = ROOF_STOP_U[b.dataset.stop];
+    if (u === view.ttU) return;
+    const wasFlat = roofHOfU(view.ttU) === TT_H;
+    view.ttU = u; save(); rebuild();
+    if (wasFlat !== (roofHOfU(u) === TT_H)) fitTriangles();
   });
   // the t slider snaps to a named depth within 20 of it
   partialInput.addEventListener('input', () => {

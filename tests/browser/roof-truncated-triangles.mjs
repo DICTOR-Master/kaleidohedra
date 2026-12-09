@@ -3,7 +3,7 @@
 // cube edges, corner dots only for one pair, a one-line caption); every pair in the menu; all 20 with the heart; along a three-fold
 // axis; the hexagon kinds one at a time (Combine adds a second); the mirror and diagonal hexagons by cube (cube 1, cube 4, all five)
 // and Align (most planes edge-on), the kaleidoscope (120 triangles); heart, circles, walls one at a time; the stack (one axis upright);
-// the roof height off 1/φ (not flat; the solid firm, the loops bold, at h = 0, 0.3, 1/φ, 0.8, 1) and back (snaps to 1/φ). No page errors.
+// the roof height off 1/φ (not flat; the solid firm, the loops bold, at h = 0, 0.3, 1/φ, 0.8, 1) and back (snaps to 1/φ); its stops tapped (desktop and phone). No page errors.
 // Screenshots in $SHOTS (default /tmp/roof-tt-shots).
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
@@ -171,6 +171,28 @@ await page.screenshot({ path: `${SH}/13-stack-pair3.png` });
 await setTT('stack', false); await setTT('heart', false);
 // the roof height off 1/φ: not flat
 await page.selectOption(pairSel, '0'); await page.waitForTimeout(800);
+// the slider's stops: tap each, h jumps there, its label highlighted; 44 px targets; short labels on a phone
+const stopBtn = (k) => page.locator(`${RP} .rf-tt-stops button[data-stop="${k}"]`);
+for (const [k, h] of [['cube', 0], ['rhombic', 1], ['dodeca', 1 / ((1 + Math.sqrt(5)) / 2)]]) {
+  await stopBtn(k).click(); await page.waitForTimeout(700);
+  pr = await probe();
+  const bb = await stopBtn(k).boundingBox();
+  ok(Math.abs(pr.h - h) < 1e-12 && (await stopBtn(k).getAttribute('class')).includes('active') && bb.width >= 44 && bb.height >= 44, `stop "${await stopBtn(k).textContent()}": h = ${pr.h.toFixed(4)}, highlighted, ${Math.round(bb.width)}×${Math.round(bb.height)} px`);
+}
+// the tick sits under the thumb's centre at h = 1/φ
+const thumbX = await page.locator(`${RP} .rf-tt-h-row input`).evaluate((e) => { const r = e.getBoundingClientRect(); return r.left + 20 + (Number(e.value) / 1000) * (r.width - 40); });
+const tickX = await page.locator(`${RP} .rf-tt-stops .tick[data-stop="dodeca"]`).evaluate((e) => { const r = e.getBoundingClientRect(); return r.left + r.width / 2; });
+ok(Math.abs(thumbX - tickX) < 2, `the 1/φ tick under the thumb (${thumbX.toFixed(1)} vs ${tickX.toFixed(1)})`);
+await page.screenshot({ path: `${SH}/28-slider-stops.png` });
+await page.setViewportSize({ width: 390, height: 844 }); await page.waitForTimeout(900);
+const shortTxt = await page.locator(`${RP} .rf-tt-stops button`).evaluateAll((x) => x.map((e) => e.innerText.trim()));
+const boxes = await page.locator(`${RP} .rf-tt-stops button`).evaluateAll((x) => x.map((e) => { const r = e.getBoundingClientRect(); return [r.left, r.right, r.width, r.height]; }));
+ok(shortTxt.join('|') === 'Cube|Dodeca|RD' && boxes.every(([l, r, w, hh]) => l >= 0 && r <= 390 && w >= 44 && hh >= 44), `phone: short labels ${shortTxt.join(' · ')}, on screen, 44 px targets`);
+await stopBtn('rhombic').click(); await page.waitForTimeout(700);
+ok((await probe()).h === 1, 'phone: tap RD → h = 1');
+await page.screenshot({ path: `${SH}/29-slider-stops-phone.png` });
+await stopBtn('dodeca').click(); await page.waitForTimeout(500);
+await page.setViewportSize({ width: 1400, height: 1000 }); await page.waitForTimeout(900);
 await slide(300);
 pr = await probe();
 ok(!pr.flat && pr.defect > 0.01 && (await hLabel()).includes('not flat'), `h off 1/φ: not flat (defect ${pr.defect.toFixed(4)}), label "${await hLabel()}"`);
