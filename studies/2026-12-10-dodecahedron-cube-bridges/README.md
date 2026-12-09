@@ -10,3 +10,11 @@ Render: RENDER-dodecahedron-cube-bridges-1012.png (first look; panel 3 seen face
 
 ## Is the bridge made of DICTO heptahedra? (DICTO 10 Dec: "check if the bridge is made of dicto heptahedra") — NO
 scripts/bridge_hepta.py (sampled): in each of the dodecahedron's 60 #126 cones (centre, face centre, two ends of an edge; basis b = (2/3)(T − O)), the heptahedra and flips are the unit boxes halved by x + y + z = n + 3/2. The bridge (inside the cube, beyond the face plane x + y + z = 3/2) meets 349 of them; the cube's faces cut through every one (fractions inside from < 1 % to about 80 %); none lies wholly in the bridge. The bridge piece is also not congruent to the dodecahedron's DICTO heptahedron (8 corners against 10). Reason: only planes of the skew grid (x_i = integer, x + y + z = n + 3/2) follow the pieces; the cube's faces do not. Envelopes that follow them are the shells of the growth (DICTO's second formulation). Open (outside this test): a shell of the growth that fills space or is a lattice cell would give a third formulation made of whole DICTO heptahedra. Naming: this piece is called the "cube bridge" here (not a heptahedron, to avoid confusion with the DICTO Heptahedra) unless DICTO names it.
+
+## Does a shell of the growth fill space? (DICTO 10 Dec: "test if a shell of the growth fills space") — not in the natural lattices
+#126 Theorem 7: shell hulls are the parent scaled; only the cube's hulls tile. Filled builds (Theorem 7(b)) of the cube, depths 0–2 (24, 120, 336 bodies; volume 24·N·(8/9)·vol(T)), tested against the simple cubic, body-centred and face-centred lattices of equal cell volume (scripts/shell_tile.py, 60,000 sampled points per test, float):
+| depth | simple cubic (spacing) holes / overlaps | body-centred | face-centred |
+| 0 | 1.923: 8.7 % / 8.1 % | 19 % / 19 % | 21 % / 20 % |
+| 1 | 3.288: 4.1 % / 4.0 % | 19 % / 19 % | 21 % / 19 % |
+| 2 | 4.635: 2.5 % / 2.6 % | 20 % / 20 % | 20 % / 17 % |
+The mismatch (window bumps against pits) shrinks with depth but does not vanish. Not a proof: tilted lattices and non-lattice arrangements not tested. Conclusion for DICTO's question: the formulations made of whole DICTO heptahedra remain stacking and growth; the conventional periodic route (cubic lattice of dodecahedra) works through the cube bridges, which are pieces of their own.
