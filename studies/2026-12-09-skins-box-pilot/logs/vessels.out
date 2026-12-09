@@ -1,0 +1,35 @@
+controls {'period_volume': True, 'full_node_48_corners_vol_2/9': True, 'T_vs_O_heptahedra_distinct (negative)': True, 'T_heptahedron_achiral': True, 'O_heptahedron_achiral': True, 'scalene_tetrahedron_chiral (negative)': True, 'scalene_congruent_to_mirror_as_kind': True}
+box-node-n2 closure True hepta 1216 nodes 158 struts 612 len^2 ['2'] panels 222 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 0s
+box-node-n3 closure True hepta 2368 nodes 302 struts 1188 len^2 ['2'] panels 390 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 0s
+box-node-n4 closure True hepta 3904 nodes 494 struts 1956 len^2 ['2'] panels 606 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 1s
+box-node-n5 closure True hepta 5824 nodes 734 struts 2916 len^2 ['2'] panels 870 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 1s
+box-node-n6 closure True hepta 8128 nodes 1022 struts 4068 len^2 ['2'] panels 1182 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 1s
+box-node-n7 closure True hepta 10816 nodes 1358 struts 5412 len^2 ['2'] panels 1542 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 2s
+box-node-n8 closure True hepta 13888 nodes 1742 struts 6948 len^2 ['2'] panels 1950 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 3s
+box-oct-n2 closure True hepta 1216 nodes 158 struts 612 len^2 ['2'] panels 222 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 3s
+box-oct-n3 closure True hepta 2368 nodes 302 struts 1188 len^2 ['2'] panels 390 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 3s
+box-oct-n4 closure True hepta 3904 nodes 494 struts 1956 len^2 ['2'] panels 606 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 3s
+box-oct-n5 closure True hepta 5824 nodes 734 struts 2916 len^2 ['2'] panels 870 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 3s
+box-oct-n6 closure True hepta 8128 nodes 1022 struts 4068 len^2 ['2'] panels 1182 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 4s
+box-oct-n7 closure True hepta 10816 nodes 1358 struts 5412 len^2 ['2'] panels 1542 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 4s
+box-oct-n8 closure True hepta 13888 nodes 1742 struts 6948 len^2 ['2'] panels 1950 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 5, 'star_kinds': 4, 'panel_kinds': 5} 5s
+TO-t4 closure True hepta 6584 nodes 830 struts 3636 len^2 ['2'] panels 1502 SF {} {'hepta_kinds': 2, 'node_kinds': 8, 'cell_kinds': 3, 'star_kinds': 7, 'panel_kinds': 4} 6s
+TO-t5 closure True hepta 10616 nodes 1334 struts 5856 len^2 ['2'] panels 2414 SF {} {'hepta_kinds': 2, 'node_kinds': 8, 'cell_kinds': 3, 'star_kinds': 7, 'panel_kinds': 4} 7s
+TO-t6 closure True hepta 15608 nodes 1958 struts 8604 len^2 ['2'] panels 3542 SF {} {'hepta_kinds': 2, 'node_kinds': 8, 'cell_kinds': 3, 'star_kinds': 7, 'panel_kinds': 4} 8s
+TO-t7 closure True hepta 21560 nodes 2702 struts 11880 len^2 ['2'] panels 4886 SF {} {'hepta_kinds': 2, 'node_kinds': 8, 'cell_kinds': 3, 'star_kinds': 7, 'panel_kinds': 4} 11s
+TO-t8 closure True hepta 28472 nodes 3566 struts 15684 len^2 ['2'] panels 6446 SF {} {'hepta_kinds': 2, 'node_kinds': 8, 'cell_kinds': 3, 'star_kinds': 7, 'panel_kinds': 4} 14s
+CO-t2 closure True hepta 376 nodes 54 struts 204 len^2 ['2'] panels 70 SF {} {'hepta_kinds': 2, 'node_kinds': 4, 'cell_kinds': 3, 'star_kinds': 4, 'panel_kinds': 4} 14s
+CO-t3 closure True hepta 1016 nodes 134 struts 540 len^2 ['2'] panels 182 SF {} {'hepta_kinds': 2, 'node_kinds': 6, 'cell_kinds': 3, 'star_kinds': 6, 'panel_kinds': 4} 14s
+CO-t4 closure True hepta 1976 nodes 254 struts 1044 len^2 ['2'] panels 350 SF {} {'hepta_kinds': 2, 'node_kinds': 6, 'cell_kinds': 3, 'star_kinds': 6, 'panel_kinds': 4} 14s
+CO-t5 closure True hepta 3256 nodes 414 struts 1716 len^2 ['2'] panels 574 SF {} {'hepta_kinds': 2, 'node_kinds': 6, 'cell_kinds': 3, 'star_kinds': 6, 'panel_kinds': 4} 14s
+CO-t6 closure True hepta 4856 nodes 614 struts 2556 len^2 ['2'] panels 854 SF {} {'hepta_kinds': 2, 'node_kinds': 6, 'cell_kinds': 3, 'star_kinds': 6, 'panel_kinds': 4} 15s
+CO-t7 closure True hepta 6776 nodes 854 struts 3564 len^2 ['2'] panels 1190 SF {} {'hepta_kinds': 2, 'node_kinds': 6, 'cell_kinds': 3, 'star_kinds': 6, 'panel_kinds': 4} 15s
+CO-t8 closure True hepta 9016 nodes 1134 struts 4740 len^2 ['2'] panels 1582 SF {} {'hepta_kinds': 2, 'node_kinds': 6, 'cell_kinds': 3, 'star_kinds': 6, 'panel_kinds': 4} 16s
+CO-t9 closure True hepta 11576 nodes 1454 struts 6084 len^2 ['2'] panels 2030 SF {} {'hepta_kinds': 2, 'node_kinds': 6, 'cell_kinds': 3, 'star_kinds': 6, 'panel_kinds': 4} 17s
+CO-t10 closure True hepta 14456 nodes 1814 struts 7596 len^2 ['2'] panels 2534 SF {} {'hepta_kinds': 2, 'node_kinds': 6, 'cell_kinds': 3, 'star_kinds': 6, 'panel_kinds': 4} 18s
+NEG-TO-t5-node-centred cut pyramids 31680
+NEG-CO-t3-oct-centred cut pyramids 3376
+NEG-box-half-shift cut pyramids 3584
+registry: heptahedron kinds 2 achiral [True, True] | node-piece kinds 14 achiral [True, True, True, True, True, True, True, True, True, True, True, True, True, True] | cell kinds 7 | star kinds 10 | panel kinds 4
+time 18s
+FINAL ok (positive: controls + closure of every vessel; negative: every NEG case has cut pyramids)

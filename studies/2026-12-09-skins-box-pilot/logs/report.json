@@ -1,0 +1,2622 @@
+{
+ "scale": {
+  "a (m)": 0.31,
+  "u = a/sqrt2 (m)": 0.21920310216782973,
+  "(100) course, node centres (m)": 0.21920310216782973,
+  "(111) course, node centres (m)": 0.2531139400875951,
+  "(111) course built (m)": 0.3331139400875951,
+  "(100) course built (m)": 0.29920310216782975
+ },
+ "hub kinds": {
+  "0": {
+   "valence": 8,
+   "angle_pairs": {
+    "60": 12,
+    "90": 6,
+    "120": 8,
+    "180": 2
+   },
+   "subset_of_12_holes": true,
+   "empty_holes (unscaled directions)": [
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     0,
+     -1,
+     -1
+    ],
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     0
+    ]
+   ]
+  },
+  "1": {
+   "valence": 5,
+   "angle_pairs": {
+    "60": 6,
+    "90": 2,
+    "120": 2
+   },
+   "subset_of_12_holes": true,
+   "empty_holes (unscaled directions)": [
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     0,
+     -1,
+     -1
+    ],
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ]
+  },
+  "2": {
+   "valence": 12,
+   "angle_pairs": {
+    "60": 24,
+    "90": 12,
+    "120": 24,
+    "180": 6
+   },
+   "subset_of_12_holes": true,
+   "empty_holes (unscaled directions)": []
+  },
+  "3": {
+   "valence": 11,
+   "angle_pairs": {
+    "60": 20,
+    "90": 10,
+    "120": 20,
+    "180": 5
+   },
+   "subset_of_12_holes": true,
+   "empty_holes (unscaled directions)": [
+    [
+     0,
+     -1,
+     1
+    ]
+   ]
+  },
+  "4": {
+   "valence": 3,
+   "angle_pairs": {
+    "60": 3
+   },
+   "subset_of_12_holes": true,
+   "empty_holes (unscaled directions)": [
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     -1,
+     0,
+     -1
+    ],
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     0,
+     1,
+     -1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ]
+  },
+  "5": {
+   "valence": 9,
+   "angle_pairs": {
+    "60": 15,
+    "90": 6,
+    "120": 12,
+    "180": 3
+   },
+   "subset_of_12_holes": true,
+   "empty_holes (unscaled directions)": [
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     -1,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     -1
+    ]
+   ]
+  },
+  "6": {
+   "valence": 7,
+   "angle_pairs": {
+    "60": 10,
+    "90": 4,
+    "120": 6,
+    "180": 1
+   },
+   "subset_of_12_holes": true,
+   "empty_holes (unscaled directions)": [
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     -1,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     1,
+     0,
+     -1
+    ]
+   ]
+  },
+  "7": {
+   "valence": 10,
+   "angle_pairs": {
+    "60": 17,
+    "90": 8,
+    "120": 16,
+    "180": 4
+   },
+   "subset_of_12_holes": true,
+   "empty_holes (unscaled directions)": [
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     0,
+     -1,
+     1
+    ]
+   ]
+  },
+  "8": {
+   "valence": 7,
+   "angle_pairs": {
+    "60": 10,
+    "90": 4,
+    "120": 6,
+    "180": 1
+   },
+   "subset_of_12_holes": true,
+   "empty_holes (unscaled directions)": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     1,
+     0,
+     -1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ]
+  },
+  "9": {
+   "valence": 6,
+   "angle_pairs": {
+    "60": 8,
+    "90": 3,
+    "120": 4
+   },
+   "subset_of_12_holes": true,
+   "empty_holes (unscaled directions)": [
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     1,
+     0,
+     -1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ]
+  }
+ },
+ "heptahedron spans (m)": [
+  0.21613717352130285,
+  0.21920310216782973
+ ],
+ "heptahedron spans exact (units of a)": [
+  "sqrt(70)/12",
+  "sqrt(2)/2"
+ ],
+ "panel shapes": {
+  "0": {
+   "corners": 3,
+   "edges_sq_scaled": [
+    36,
+    72,
+    36
+   ]
+  },
+  "1": {
+   "corners": 4,
+   "edges_sq_scaled": [
+    72,
+    72,
+    72,
+    72
+   ]
+  },
+  "2": {
+   "corners": 3,
+   "edges_sq_scaled": [
+    72,
+    144,
+    72
+   ]
+  },
+  "3": {
+   "corners": 3,
+   "edges_sq_scaled": [
+    72,
+    72,
+    72
+   ]
+  }
+ },
+ "vessels": {
+  "box-node-n2": {
+   "outer across squares (m)": 1.3152186130069783,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 0.8768124086713189,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 0.796812408671319,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 0.5952186130069784,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "8/27",
+   "empty fraction, node-centre (approx)": 0.2962962962962963,
+   "empty fraction, built (inner clear / built outer)": 0.18626938556118194,
+   "empty fraction, 0.40 m allowance": 0.07764307490762666,
+   "outer area, node centres (m^2)": 10.3788,
+   "A parts (heptahedra + node pieces)": 1374,
+   "A parts per m^2": 132.38524684934674,
+   "B parts (hubs + bottle units + panels)": 992,
+   "B parts per m^2": 95.57945041816009,
+   "bottle units": 612,
+   "hubs": 158,
+   "panels": 222,
+   "heptahedra T/O": {
+    "T": 608,
+    "O": 608
+   },
+   "cells": {
+    "4/4 tetrahedron": 152,
+    "1/8 octahedron": 8,
+    "4/8 octahedron": 102,
+    "2/8 octahedron": 24,
+    "6/8 octahedron": 24
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.23890977826079346,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 144,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 5,
+     "edge": 2,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "edge": 3,
+     "corner": 2,
+     "face": 1,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 2,
+     "face": 1,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 102,
+    "1": 36,
+    "2": 8,
+    "3": 12
+   },
+   "panels by side and shape": {
+    "in shape 1": 24,
+    "in shape 2": 48,
+    "out shape 0": 24,
+    "out shape 1": 78,
+    "out shape 2": 48
+   }
+  },
+  "box-node-n3": {
+   "outer across squares (m)": 1.7536248173426379,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 1.3152186130069783,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 1.2352186130069784,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 1.033624817342638,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "27/64",
+   "empty fraction, node-centre (approx)": 0.421875,
+   "empty fraction, built (inner clear / built outer)": 0.30570324362874307,
+   "empty fraction, 0.40 m allowance": 0.17912547275401827,
+   "outer area, node centres (m^2)": 18.4512,
+   "A parts (heptahedra + node pieces)": 2670,
+   "A parts per m^2": 144.7060353798127,
+   "B parts (hubs + bottle units + panels)": 1880,
+   "B parts per m^2": 101.89039195282692,
+   "bottle units": 1188,
+   "hubs": 302,
+   "panels": 390,
+   "heptahedra T/O": {
+    "T": 1184,
+    "O": 1184
+   },
+   "cells": {
+    "4/4 tetrahedron": 296,
+    "2/8 octahedron": 48,
+    "7/8 octahedron": 8,
+    "4/8 octahedron": 222,
+    "6/8 octahedron": 24
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.23945825424857883,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 288,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "face": 1,
+     "edge": 3,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 222,
+    "1": 36,
+    "3": 36,
+    "4": 8
+   },
+   "panels by side and shape": {
+    "in shape 0": 24,
+    "in shape 1": 78,
+    "in shape 2": 48,
+    "out shape 1": 144,
+    "out shape 2": 96
+   }
+  },
+  "box-node-n4": {
+   "outer across squares (m)": 2.1920310216782974,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 1.7536248173426379,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 1.6736248173426378,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 1.4720310216782972,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "64/125",
+   "empty fraction, node-centre (approx)": 0.512,
+   "empty fraction, built (inner clear / built outer)": 0.39969760969506496,
+   "empty fraction, 0.40 m allowance": 0.2719619314903577,
+   "outer area, node centres (m^2)": 28.83,
+   "A parts (heptahedra + node pieces)": 4398,
+   "A parts per m^2": 152.54942767950052,
+   "B parts (hubs + bottle units + panels)": 3056,
+   "B parts per m^2": 106.00069372181756,
+   "bottle units": 1956,
+   "hubs": 494,
+   "panels": 606,
+   "heptahedra T/O": {
+    "T": 1952,
+    "O": 1952
+   },
+   "cells": {
+    "4/4 tetrahedron": 488,
+    "1/8 octahedron": 8,
+    "4/8 octahedron": 390,
+    "2/8 octahedron": 48,
+    "6/8 octahedron": 48
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.23968781146612259,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 480,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "face": 1,
+     "edge": 3,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 390,
+    "1": 60,
+    "2": 8,
+    "3": 36
+   },
+   "panels by side and shape": {
+    "in shape 1": 144,
+    "in shape 2": 96,
+    "out shape 0": 24,
+    "out shape 1": 246,
+    "out shape 2": 96
+   }
+  },
+  "box-node-n5": {
+   "outer across squares (m)": 2.6304372260139566,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 2.1920310216782974,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 2.1120310216782974,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 1.9104372260139568,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "125/216",
+   "empty fraction, node-centre (approx)": 0.5787037037037037,
+   "empty fraction, built (inner clear / built outer)": 0.473132540353093,
+   "empty fraction, 0.40 m allowance": 0.35017106398533787,
+   "outer area, node centres (m^2)": 41.5152,
+   "A parts (heptahedra + node pieces)": 6558,
+   "A parts per m^2": 157.96623887154584,
+   "B parts (hubs + bottle units + panels)": 4520,
+   "B parts per m^2": 108.87578525455737,
+   "bottle units": 2916,
+   "hubs": 734,
+   "panels": 870,
+   "heptahedra T/O": {
+    "T": 2912,
+    "O": 2912
+   },
+   "cells": {
+    "4/4 tetrahedron": 728,
+    "2/8 octahedron": 72,
+    "7/8 octahedron": 8,
+    "4/8 octahedron": 606,
+    "6/8 octahedron": 48
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2398048848306325,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 720,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "edge": 3,
+     "face": 1,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 606,
+    "1": 60,
+    "3": 60,
+    "4": 8
+   },
+   "panels by side and shape": {
+    "in shape 0": 24,
+    "in shape 1": 246,
+    "in shape 2": 96,
+    "out shape 1": 360,
+    "out shape 2": 144
+   }
+  },
+  "box-node-n6": {
+   "outer across squares (m)": 3.068843430349616,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 2.6304372260139566,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 2.550437226013957,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 2.3488434303496164,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "216/343",
+   "empty fraction, node-centre (approx)": 0.629737609329446,
+   "empty fraction, built (inner clear / built outer)": 0.5313622726179537,
+   "empty fraction, 0.40 m allowance": 0.4150582063936585,
+   "outer area, node centres (m^2)": 56.5068,
+   "A parts (heptahedra + node pieces)": 9150,
+   "A parts per m^2": 161.92741404574318,
+   "B parts (hubs + bottle units + panels)": 6272,
+   "B parts per m^2": 110.99549080818592,
+   "bottle units": 4068,
+   "hubs": 1022,
+   "panels": 1182,
+   "heptahedra T/O": {
+    "T": 4064,
+    "O": 4064
+   },
+   "cells": {
+    "4/4 tetrahedron": 1016,
+    "1/8 octahedron": 8,
+    "4/8 octahedron": 870,
+    "2/8 octahedron": 72,
+    "6/8 octahedron": 72
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2398724871723522,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1008,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "face": 1,
+     "edge": 3,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 870,
+    "1": 84,
+    "2": 8,
+    "3": 60
+   },
+   "panels by side and shape": {
+    "in shape 1": 360,
+    "in shape 2": 144,
+    "out shape 0": 24,
+    "out shape 1": 510,
+    "out shape 2": 144
+   }
+  },
+  "box-node-n7": {
+   "outer across squares (m)": 3.5072496346852757,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 3.068843430349616,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 2.988843430349616,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 2.7872496346852755,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "343/512",
+   "empty fraction, node-centre (approx)": 0.669921875,
+   "empty fraction, built (inner clear / built outer)": 0.578395220612069,
+   "empty fraction, 0.40 m allowance": 0.46907555546864527,
+   "outer area, node centres (m^2)": 73.8048,
+   "A parts (heptahedra + node pieces)": 12174,
+   "A parts per m^2": 164.94862122788763,
+   "B parts (hubs + bottle units + panels)": 8312,
+   "B parts per m^2": 112.62140131807145,
+   "bottle units": 5412,
+   "hubs": 1358,
+   "panels": 1542,
+   "heptahedra T/O": {
+    "T": 5408,
+    "O": 5408
+   },
+   "cells": {
+    "4/4 tetrahedron": 1352,
+    "2/8 octahedron": 96,
+    "7/8 octahedron": 8,
+    "4/8 octahedron": 1182,
+    "6/8 octahedron": 72
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.23991500172766558,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1344,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "face": 1,
+     "edge": 3,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 1182,
+    "1": 84,
+    "3": 84,
+    "4": 8
+   },
+   "panels by side and shape": {
+    "in shape 0": 24,
+    "in shape 1": 510,
+    "in shape 2": 144,
+    "out shape 1": 672,
+    "out shape 2": 192
+   }
+  },
+  "box-node-n8": {
+   "outer across squares (m)": 3.9456558390209353,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 3.5072496346852757,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 3.4272496346852757,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 3.225655839020935,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "512/729",
+   "empty fraction, node-centre (approx)": 0.7023319615912208,
+   "empty fraction, built (inner clear / built outer)": 0.6170598453611139,
+   "empty fraction, 0.40 m allowance": 0.5144511651187011,
+   "outer area, node centres (m^2)": 93.4092,
+   "A parts (heptahedra + node pieces)": 15630,
+   "A parts per m^2": 167.32827173340527,
+   "B parts (hubs + bottle units + panels)": 10640,
+   "B parts per m^2": 113.90740954852413,
+   "bottle units": 6948,
+   "hubs": 1742,
+   "panels": 1950,
+   "heptahedra T/O": {
+    "T": 6944,
+    "O": 6944
+   },
+   "cells": {
+    "4/4 tetrahedron": 1736,
+    "1/8 octahedron": 8,
+    "4/8 octahedron": 1542,
+    "2/8 octahedron": 96,
+    "6/8 octahedron": 96
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.23994345807792095,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1728,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "face": 1,
+     "edge": 3,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 1542,
+    "1": 108,
+    "2": 8,
+    "3": 84
+   },
+   "panels by side and shape": {
+    "in shape 1": 672,
+    "in shape 2": 192,
+    "out shape 0": 24,
+    "out shape 1": 870,
+    "out shape 2": 192
+   }
+  },
+  "box-oct-n2": {
+   "outer across squares (m)": 1.3152186130069783,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 0.8768124086713189,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 0.796812408671319,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 0.5952186130069784,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "8/27",
+   "empty fraction, node-centre (approx)": 0.2962962962962963,
+   "empty fraction, built (inner clear / built outer)": 0.18626938556118194,
+   "empty fraction, 0.40 m allowance": 0.07764307490762666,
+   "outer area, node centres (m^2)": 10.3788,
+   "A parts (heptahedra + node pieces)": 1374,
+   "A parts per m^2": 132.38524684934674,
+   "B parts (hubs + bottle units + panels)": 992,
+   "B parts per m^2": 95.57945041816009,
+   "bottle units": 612,
+   "hubs": 158,
+   "panels": 222,
+   "heptahedra T/O": {
+    "T": 608,
+    "O": 608
+   },
+   "cells": {
+    "4/4 tetrahedron": 152,
+    "2/8 octahedron": 36,
+    "7/8 octahedron": 8,
+    "4/8 octahedron": 102,
+    "6/8 octahedron": 12
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.23890977826079346,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 144,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "edge": 3,
+     "face": 1,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 3,
+     "face": 1,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 102,
+    "1": 24,
+    "3": 24,
+    "4": 8
+   },
+   "panels by side and shape": {
+    "in shape 0": 24,
+    "in shape 1": 30,
+    "in shape 2": 24,
+    "out shape 1": 72,
+    "out shape 2": 72
+   }
+  },
+  "box-oct-n3": {
+   "outer across squares (m)": 1.7536248173426379,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 1.3152186130069783,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 1.2352186130069784,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 1.033624817342638,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "27/64",
+   "empty fraction, node-centre (approx)": 0.421875,
+   "empty fraction, built (inner clear / built outer)": 0.30570324362874307,
+   "empty fraction, 0.40 m allowance": 0.17912547275401827,
+   "outer area, node centres (m^2)": 18.4512,
+   "A parts (heptahedra + node pieces)": 2670,
+   "A parts per m^2": 144.7060353798127,
+   "B parts (hubs + bottle units + panels)": 1880,
+   "B parts per m^2": 101.89039195282692,
+   "bottle units": 1188,
+   "hubs": 302,
+   "panels": 390,
+   "heptahedra T/O": {
+    "T": 1184,
+    "O": 1184
+   },
+   "cells": {
+    "4/4 tetrahedron": 296,
+    "1/8 octahedron": 8,
+    "4/8 octahedron": 222,
+    "2/8 octahedron": 36,
+    "6/8 octahedron": 36
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.23945825424857883,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 288,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "face": 1,
+     "edge": 3,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 222,
+    "1": 48,
+    "2": 8,
+    "3": 24
+   },
+   "panels by side and shape": {
+    "in shape 1": 72,
+    "in shape 2": 72,
+    "out shape 0": 24,
+    "out shape 1": 150,
+    "out shape 2": 72
+   }
+  },
+  "box-oct-n4": {
+   "outer across squares (m)": 2.1920310216782974,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 1.7536248173426379,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 1.6736248173426378,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 1.4720310216782972,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "64/125",
+   "empty fraction, node-centre (approx)": 0.512,
+   "empty fraction, built (inner clear / built outer)": 0.39969760969506496,
+   "empty fraction, 0.40 m allowance": 0.2719619314903577,
+   "outer area, node centres (m^2)": 28.83,
+   "A parts (heptahedra + node pieces)": 4398,
+   "A parts per m^2": 152.54942767950052,
+   "B parts (hubs + bottle units + panels)": 3056,
+   "B parts per m^2": 106.00069372181756,
+   "bottle units": 1956,
+   "hubs": 494,
+   "panels": 606,
+   "heptahedra T/O": {
+    "T": 1952,
+    "O": 1952
+   },
+   "cells": {
+    "4/4 tetrahedron": 488,
+    "2/8 octahedron": 60,
+    "7/8 octahedron": 8,
+    "4/8 octahedron": 390,
+    "6/8 octahedron": 36
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.23968781146612259,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 480,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "face": 1,
+     "edge": 3,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 390,
+    "1": 48,
+    "3": 48,
+    "4": 8
+   },
+   "panels by side and shape": {
+    "in shape 0": 24,
+    "in shape 1": 150,
+    "in shape 2": 72,
+    "out shape 1": 240,
+    "out shape 2": 120
+   }
+  },
+  "box-oct-n5": {
+   "outer across squares (m)": 2.6304372260139566,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 2.1920310216782974,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 2.1120310216782974,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 1.9104372260139568,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "125/216",
+   "empty fraction, node-centre (approx)": 0.5787037037037037,
+   "empty fraction, built (inner clear / built outer)": 0.473132540353093,
+   "empty fraction, 0.40 m allowance": 0.35017106398533787,
+   "outer area, node centres (m^2)": 41.5152,
+   "A parts (heptahedra + node pieces)": 6558,
+   "A parts per m^2": 157.96623887154584,
+   "B parts (hubs + bottle units + panels)": 4520,
+   "B parts per m^2": 108.87578525455737,
+   "bottle units": 2916,
+   "hubs": 734,
+   "panels": 870,
+   "heptahedra T/O": {
+    "T": 2912,
+    "O": 2912
+   },
+   "cells": {
+    "4/4 tetrahedron": 728,
+    "1/8 octahedron": 8,
+    "4/8 octahedron": 606,
+    "2/8 octahedron": 60,
+    "6/8 octahedron": 60
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2398048848306325,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 720,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "edge": 3,
+     "face": 1,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 606,
+    "1": 72,
+    "2": 8,
+    "3": 48
+   },
+   "panels by side and shape": {
+    "in shape 1": 240,
+    "in shape 2": 120,
+    "out shape 0": 24,
+    "out shape 1": 366,
+    "out shape 2": 120
+   }
+  },
+  "box-oct-n6": {
+   "outer across squares (m)": 3.068843430349616,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 2.6304372260139566,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 2.550437226013957,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 2.3488434303496164,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "216/343",
+   "empty fraction, node-centre (approx)": 0.629737609329446,
+   "empty fraction, built (inner clear / built outer)": 0.5313622726179537,
+   "empty fraction, 0.40 m allowance": 0.4150582063936585,
+   "outer area, node centres (m^2)": 56.5068,
+   "A parts (heptahedra + node pieces)": 9150,
+   "A parts per m^2": 161.92741404574318,
+   "B parts (hubs + bottle units + panels)": 6272,
+   "B parts per m^2": 110.99549080818592,
+   "bottle units": 4068,
+   "hubs": 1022,
+   "panels": 1182,
+   "heptahedra T/O": {
+    "T": 4064,
+    "O": 4064
+   },
+   "cells": {
+    "4/4 tetrahedron": 1016,
+    "2/8 octahedron": 84,
+    "7/8 octahedron": 8,
+    "4/8 octahedron": 870,
+    "6/8 octahedron": 60
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2398724871723522,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1008,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "face": 1,
+     "edge": 3,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 870,
+    "1": 72,
+    "3": 72,
+    "4": 8
+   },
+   "panels by side and shape": {
+    "in shape 0": 24,
+    "in shape 1": 366,
+    "in shape 2": 120,
+    "out shape 1": 504,
+    "out shape 2": 168
+   }
+  },
+  "box-oct-n7": {
+   "outer across squares (m)": 3.5072496346852757,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 3.068843430349616,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 2.988843430349616,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 2.7872496346852755,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "343/512",
+   "empty fraction, node-centre (approx)": 0.669921875,
+   "empty fraction, built (inner clear / built outer)": 0.578395220612069,
+   "empty fraction, 0.40 m allowance": 0.46907555546864527,
+   "outer area, node centres (m^2)": 73.8048,
+   "A parts (heptahedra + node pieces)": 12174,
+   "A parts per m^2": 164.94862122788763,
+   "B parts (hubs + bottle units + panels)": 8312,
+   "B parts per m^2": 112.62140131807145,
+   "bottle units": 5412,
+   "hubs": 1358,
+   "panels": 1542,
+   "heptahedra T/O": {
+    "T": 5408,
+    "O": 5408
+   },
+   "cells": {
+    "4/4 tetrahedron": 1352,
+    "1/8 octahedron": 8,
+    "4/8 octahedron": 1182,
+    "2/8 octahedron": 84,
+    "6/8 octahedron": 84
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.23991500172766558,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1344,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "edge": 3,
+     "face": 1,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 1182,
+    "1": 96,
+    "2": 8,
+    "3": 72
+   },
+   "panels by side and shape": {
+    "in shape 1": 504,
+    "in shape 2": 168,
+    "out shape 0": 24,
+    "out shape 1": 678,
+    "out shape 2": 168
+   }
+  },
+  "box-oct-n8": {
+   "outer across squares (m)": 3.9456558390209353,
+   "outer across hexagons (m)": null,
+   "inner across squares, node centres (m)": 3.5072496346852757,
+   "inner across hexagons, node centres (m)": null,
+   "built inner clear across squares (m)": 3.4272496346852757,
+   "built inner clear across hexagons (m)": null,
+   "allowance 0.40: inner clear across squares (m)": 3.225655839020935,
+   "allowance 0.40: inner clear across hexagons (m)": null,
+   "empty fraction, node-centre envelopes (exact)": "512/729",
+   "empty fraction, node-centre (approx)": 0.7023319615912208,
+   "empty fraction, built (inner clear / built outer)": 0.6170598453611139,
+   "empty fraction, 0.40 m allowance": 0.5144511651187011,
+   "outer area, node centres (m^2)": 93.4092,
+   "A parts (heptahedra + node pieces)": 15630,
+   "A parts per m^2": 167.32827173340527,
+   "B parts (hubs + bottle units + panels)": 10640,
+   "B parts per m^2": 113.90740954852413,
+   "bottle units": 6948,
+   "hubs": 1742,
+   "panels": 1950,
+   "heptahedra T/O": {
+    "T": 6944,
+    "O": 6944
+   },
+   "cells": {
+    "4/4 tetrahedron": 1736,
+    "2/8 octahedron": 108,
+    "7/8 octahedron": 8,
+    "4/8 octahedron": 1542,
+    "6/8 octahedron": 84
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.23994345807792095,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1728,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 2,
+     "edge": 3,
+     "face": 1,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    },
+    "star_kinds": {
+     "face": 1,
+     "edge": 3,
+     "corner": 2,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 2,
+     "all": 5
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 1542,
+    "1": 96,
+    "3": 96,
+    "4": 8
+   },
+   "panels by side and shape": {
+    "in shape 0": 24,
+    "in shape 1": 678,
+    "in shape 2": 168,
+    "out shape 1": 864,
+    "out shape 2": 216
+   }
+  },
+  "TO-t4": {
+   "outer across squares (m)": 3.5072496346852757,
+   "outer across hexagons (m)": 3.0373672810511407,
+   "inner across squares, node centres (m)": 3.068843430349616,
+   "inner across hexagons, node centres (m)": 2.5311394008759507,
+   "built inner clear across squares (m)": 2.988843430349616,
+   "built inner clear across hexagons (m)": 2.4511394008759506,
+   "allowance 0.40: inner clear across squares (m)": 2.7872496346852755,
+   "allowance 0.40: inner clear across hexagons (m)": 2.317367281051141,
+   "empty fraction, node-centre envelopes (exact)": "919/1536",
+   "empty fraction, node-centre (approx)": 0.5983072916666666,
+   "empty fraction, built (inner clear / built outer)": 0.5056459389522472,
+   "empty fraction, 0.40 m allowance": 0.42367733165430405,
+   "outer area, node centres (m^2)": 41.18401586061487,
+   "A parts (heptahedra + node pieces)": 7414,
+   "A parts per m^2": 180.02129819229606,
+   "B parts (hubs + bottle units + panels)": 5968,
+   "B parts per m^2": 144.9105891032672,
+   "bottle units": 3636,
+   "hubs": 830,
+   "panels": 1502,
+   "heptahedra T/O": {
+    "T": 3296,
+    "O": 3288
+   },
+   "cells": {
+    "8/8 octahedron": 336,
+    "4/4 tetrahedron": 824,
+    "4/8 octahedron": 150
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2728115443336821,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1152,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 6,
+     "edge": 6,
+     "face": 2,
+     "all": 8
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 3,
+     "face": 3,
+     "all": 3
+    },
+    "star_kinds": {
+     "edge": 6,
+     "face": 2,
+     "corner": 6,
+     "all": 7
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 3,
+     "face": 3,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 78,
+    "3": 60,
+    "5": 512,
+    "6": 36,
+    "7": 48,
+    "8": 72,
+    "9": 24
+   },
+   "panels by side and shape": {
+    "in shape 1": 54,
+    "in shape 3": 584,
+    "out shape 1": 96,
+    "out shape 3": 768
+   }
+  },
+  "TO-t5": {
+   "outer across squares (m)": 4.384062043356595,
+   "outer across hexagons (m)": 3.796709101313926,
+   "inner across squares, node centres (m)": 3.9456558390209353,
+   "inner across hexagons, node centres (m)": 3.290481221138736,
+   "built inner clear across squares (m)": 3.8656558390209352,
+   "built inner clear across hexagons (m)": 3.210481221138736,
+   "allowance 0.40: inner clear across squares (m)": 3.6640620433565947,
+   "allowance 0.40: inner clear across hexagons (m)": 3.0767091013139263,
+   "empty fraction, node-centre envelopes (exact)": "401/600",
+   "empty fraction, node-centre (approx)": 0.6683333333333333,
+   "empty fraction, built (inner clear / built outer)": 0.5858862336138129,
+   "empty fraction, 0.40 m allowance": 0.5119847191473003,
+   "outer area, node centres (m^2)": 64.35002478221074,
+   "A parts (heptahedra + node pieces)": 11950,
+   "A parts per m^2": 185.70311418595634,
+   "B parts (hubs + bottle units + panels)": 9604,
+   "B parts per m^2": 149.24625176919872,
+   "bottle units": 5856,
+   "hubs": 1334,
+   "panels": 2414,
+   "heptahedra T/O": {
+    "T": 5312,
+    "O": 5304
+   },
+   "cells": {
+    "8/8 octahedron": 540,
+    "4/4 tetrahedron": 1328,
+    "4/8 octahedron": 246
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.27259008103658017,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1860,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 6,
+     "edge": 6,
+     "face": 2,
+     "all": 8
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 3,
+     "face": 3,
+     "all": 3
+    },
+    "star_kinds": {
+     "face": 2,
+     "edge": 6,
+     "corner": 6,
+     "all": 7
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 4,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 150,
+    "3": 72,
+    "5": 872,
+    "6": 48,
+    "7": 72,
+    "8": 96,
+    "9": 24
+   },
+   "panels by side and shape": {
+    "in shape 1": 96,
+    "in shape 3": 968,
+    "out shape 1": 150,
+    "out shape 3": 1200
+   }
+  },
+  "TO-t6": {
+   "outer across squares (m)": 5.260874452027913,
+   "outer across hexagons (m)": 4.556050921576711,
+   "inner across squares, node centres (m)": 4.822468247692254,
+   "inner across hexagons, node centres (m)": 4.049823041401521,
+   "built inner clear across squares (m)": 4.742468247692254,
+   "built inner clear across hexagons (m)": 3.969823041401521,
+   "allowance 0.40: inner clear across squares (m)": 4.540874452027913,
+   "allowance 0.40: inner clear across hexagons (m)": 3.836050921576711,
+   "empty fraction, node-centre envelopes (exact)": "3721/5184",
+   "empty fraction, node-centre (approx)": 0.7177854938271605,
+   "empty fraction, built (inner clear / built outer)": 0.6441742294645587,
+   "empty fraction, 0.40 m allowance": 0.57767330386684,
+   "outer area, node centres (m^2)": 92.66403568638346,
+   "A parts (heptahedra + node pieces)": 17566,
+   "A parts per m^2": 189.56653322817928,
+   "B parts (hubs + bottle units + panels)": 14104,
+   "B parts per m^2": 152.20576025562113,
+   "bottle units": 8604,
+   "hubs": 1958,
+   "panels": 3542,
+   "heptahedra T/O": {
+    "T": 7808,
+    "O": 7800
+   },
+   "cells": {
+    "8/8 octahedron": 792,
+    "4/4 tetrahedron": 1952,
+    "4/8 octahedron": 366
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2724503791241366,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 2736,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 6,
+     "edge": 6,
+     "face": 2,
+     "all": 8
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 3,
+     "face": 3,
+     "all": 3
+    },
+    "star_kinds": {
+     "face": 2,
+     "edge": 6,
+     "corner": 6,
+     "all": 7
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 4,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 246,
+    "3": 84,
+    "5": 1328,
+    "6": 60,
+    "7": 96,
+    "8": 120,
+    "9": 24
+   },
+   "panels by side and shape": {
+    "in shape 1": 150,
+    "in shape 3": 1448,
+    "out shape 1": 216,
+    "out shape 3": 1728
+   }
+  },
+  "TO-t7": {
+   "outer across squares (m)": 6.137686860699232,
+   "outer across hexagons (m)": 5.315392741839497,
+   "inner across squares, node centres (m)": 5.699280656363573,
+   "inner across hexagons, node centres (m)": 4.809164861664306,
+   "built inner clear across squares (m)": 5.619280656363573,
+   "built inner clear across hexagons (m)": 4.729164861664306,
+   "allowance 0.40: inner clear across squares (m)": 5.4176868606992326,
+   "allowance 0.40: inner clear across hexagons (m)": 4.595392741839497,
+   "empty fraction, node-centre envelopes (exact)": "6211/8232",
+   "empty fraction, node-centre (approx)": 0.7544946550048591,
+   "empty fraction, built (inner clear / built outer)": 0.6882726415434652,
+   "empty fraction, 0.40 m allowance": 0.6281364935483517,
+   "outer area, node centres (m^2)": 126.12604857313303,
+   "A parts (heptahedra + node pieces)": 24262,
+   "A parts per m^2": 192.36311828108927,
+   "B parts (hubs + bottle units + panels)": 19468,
+   "B parts per m^2": 154.35352348100923,
+   "bottle units": 11880,
+   "hubs": 2702,
+   "panels": 4886,
+   "heptahedra T/O": {
+    "T": 10784,
+    "O": 10776
+   },
+   "cells": {
+    "8/8 octahedron": 1092,
+    "4/4 tetrahedron": 2696,
+    "4/8 octahedron": 510
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2723543214901474,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 3780,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 6,
+     "edge": 6,
+     "face": 2,
+     "all": 8
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 3,
+     "face": 3,
+     "all": 3
+    },
+    "star_kinds": {
+     "face": 2,
+     "edge": 6,
+     "corner": 6,
+     "all": 7
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 4,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 366,
+    "3": 96,
+    "5": 1880,
+    "6": 72,
+    "7": 120,
+    "8": 144,
+    "9": 24
+   },
+   "panels by side and shape": {
+    "in shape 1": 216,
+    "in shape 3": 2024,
+    "out shape 1": 294,
+    "out shape 3": 2352
+   }
+  },
+  "TO-t8": {
+   "outer across squares (m)": 7.0144992693705515,
+   "outer across hexagons (m)": 6.0747345621022815,
+   "inner across squares, node centres (m)": 6.576093065034892,
+   "inner across hexagons, node centres (m)": 5.568506681927092,
+   "built inner clear across squares (m)": 6.496093065034892,
+   "built inner clear across hexagons (m)": 5.488506681927092,
+   "allowance 0.40: inner clear across squares (m)": 6.294499269370552,
+   "allowance 0.40: inner clear across hexagons (m)": 5.354734562102282,
+   "empty fraction, node-centre envelopes (exact)": "9619/12288",
+   "empty fraction, node-centre (approx)": 0.7827962239583334,
+   "empty fraction, built (inner clear / built outer)": 0.7227396818688846,
+   "empty fraction, 0.40 m allowance": 0.668001814725204,
+   "outer area, node centres (m^2)": 164.73606344245948,
+   "A parts (heptahedra + node pieces)": 32038,
+   "A parts per m^2": 194.48079145821356,
+   "B parts (hubs + bottle units + panels)": 25696,
+   "B parts per m^2": 155.98284591142567,
+   "bottle units": 15684,
+   "hubs": 3566,
+   "panels": 6446,
+   "heptahedra T/O": {
+    "T": 14240,
+    "O": 14232
+   },
+   "cells": {
+    "8/8 octahedron": 1440,
+    "4/4 tetrahedron": 3560,
+    "4/8 octahedron": 678
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2722842584396835,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 4992,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 6,
+     "edge": 6,
+     "face": 2,
+     "all": 8
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 3,
+     "face": 3,
+     "all": 3
+    },
+    "star_kinds": {
+     "face": 2,
+     "edge": 6,
+     "corner": 6,
+     "all": 7
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 4,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 510,
+    "3": 108,
+    "5": 2528,
+    "6": 84,
+    "7": 144,
+    "8": 168,
+    "9": 24
+   },
+   "panels by side and shape": {
+    "in shape 1": 294,
+    "in shape 3": 2696,
+    "out shape 1": 384,
+    "out shape 3": 3072
+   }
+  },
+  "CO-t2": {
+   "outer across squares (m)": 0.8768124086713189,
+   "outer across hexagons (m)": 1.0124557603503803,
+   "inner across squares, node centres (m)": 0.43840620433565947,
+   "inner across hexagons, node centres (m)": 0.5062278801751902,
+   "built inner clear across squares (m)": 0.35840620433565945,
+   "built inner clear across hexagons (m)": 0.42622788017519014,
+   "allowance 0.40: inner clear across squares (m)": 0.15681240867131893,
+   "allowance 0.40: inner clear across hexagons (m)": 0.2924557603503803,
+   "empty fraction, node-centre envelopes (exact)": "1/8",
+   "empty fraction, node-centre (approx)": 0.125,
+   "empty fraction, built (inner clear / built outer)": 0.05509131407759828,
+   "empty fraction, 0.40 m allowance": 0.005367019473068373,
+   "outer area, node centres (m^2)": 3.638000660858953,
+   "A parts (heptahedra + node pieces)": 430,
+   "A parts per m^2": 118.19678996387937,
+   "B parts (hubs + bottle units + panels)": 328,
+   "B parts per m^2": 90.15941187942427,
+   "bottle units": 204,
+   "hubs": 54,
+   "panels": 70,
+   "heptahedra T/O": {
+    "T": 192,
+    "O": 184
+   },
+   "cells": {
+    "8/8 octahedron": 8,
+    "4/4 tetrahedron": 48,
+    "4/8 octahedron": 30
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2587254468197761,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 48,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 4,
+     "all": 4
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "all": 3
+    },
+    "star_kinds": {
+     "corner": 4,
+     "all": 4
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 6,
+    "1": 12,
+    "3": 12,
+    "8": 24
+   },
+   "panels by side and shape": {
+    "in shape 1": 6,
+    "in shape 3": 8,
+    "out shape 1": 24,
+    "out shape 3": 32
+   }
+  },
+  "CO-t3": {
+   "outer across squares (m)": 1.3152186130069783,
+   "outer across hexagons (m)": 1.5186836405255704,
+   "inner across squares, node centres (m)": 0.8768124086713189,
+   "inner across hexagons, node centres (m)": 1.0124557603503803,
+   "built inner clear across squares (m)": 0.796812408671319,
+   "built inner clear across hexagons (m)": 0.9324557603503802,
+   "allowance 0.40: inner clear across squares (m)": 0.5952186130069784,
+   "allowance 0.40: inner clear across hexagons (m)": 0.7986836405255704,
+   "empty fraction, node-centre envelopes (exact)": "8/27",
+   "empty fraction, node-centre (approx)": 0.2962962962962963,
+   "empty fraction, built (inner clear / built outer)": 0.1909831642726765,
+   "empty fraction, 0.40 m allowance": 0.08921214246290593,
+   "outer area, node centres (m^2)": 8.185501486932644,
+   "A parts (heptahedra + node pieces)": 1150,
+   "A parts per m^2": 140.4923084841977,
+   "B parts (hubs + bottle units + panels)": 856,
+   "B parts per m^2": 104.57514440215064,
+   "bottle units": 540,
+   "hubs": 134,
+   "panels": 182,
+   "heptahedra T/O": {
+    "T": 512,
+    "O": 504
+   },
+   "cells": {
+    "8/8 octahedron": 24,
+    "4/4 tetrahedron": 128,
+    "4/8 octahedron": 78
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.25684084105907795,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 144,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 5,
+     "edge": 1,
+     "face": 1,
+     "all": 6
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "all": 3
+    },
+    "star_kinds": {
+     "edge": 1,
+     "corner": 5,
+     "face": 1,
+     "all": 6
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 30,
+    "1": 12,
+    "3": 12,
+    "5": 8,
+    "7": 24,
+    "8": 48
+   },
+   "panels by side and shape": {
+    "in shape 1": 24,
+    "in shape 3": 32,
+    "out shape 1": 54,
+    "out shape 3": 72
+   }
+  },
+  "CO-t4": {
+   "outer across squares (m)": 1.7536248173426379,
+   "outer across hexagons (m)": 2.0249115207007606,
+   "inner across squares, node centres (m)": 1.3152186130069783,
+   "inner across hexagons, node centres (m)": 1.5186836405255704,
+   "built inner clear across squares (m)": 1.2352186130069784,
+   "built inner clear across hexagons (m)": 1.4386836405255705,
+   "allowance 0.40: inner clear across squares (m)": 1.033624817342638,
+   "allowance 0.40: inner clear across hexagons (m)": 1.3049115207007607,
+   "empty fraction, node-centre envelopes (exact)": "27/64",
+   "empty fraction, node-centre (approx)": 0.421875,
+   "empty fraction, built (inner clear / built outer)": 0.31103843880870685,
+   "empty fraction, 0.40 m allowance": 0.1970726156157856,
+   "outer area, node centres (m^2)": 14.552002643435811,
+   "A parts (heptahedra + node pieces)": 2230,
+   "A parts per m^2": 153.24351256944826,
+   "B parts (hubs + bottle units + panels)": 1648,
+   "B parts per m^2": 113.24901736074024,
+   "bottle units": 1044,
+   "hubs": 254,
+   "panels": 350,
+   "heptahedra T/O": {
+    "T": 992,
+    "O": 984
+   },
+   "cells": {
+    "8/8 octahedron": 48,
+    "4/4 tetrahedron": 248,
+    "4/8 octahedron": 150
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.25629364855407977,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 288,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 5,
+     "edge": 3,
+     "face": 2,
+     "all": 6
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 2,
+     "face": 1,
+     "all": 3
+    },
+    "star_kinds": {
+     "corner": 5,
+     "edge": 3,
+     "face": 2,
+     "all": 6
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 2,
+     "face": 1,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 78,
+    "1": 12,
+    "3": 12,
+    "5": 32,
+    "7": 48,
+    "8": 72
+   },
+   "panels by side and shape": {
+    "in shape 1": 54,
+    "in shape 3": 72,
+    "out shape 1": 96,
+    "out shape 3": 128
+   }
+  },
+  "CO-t5": {
+   "outer across squares (m)": 2.1920310216782974,
+   "outer across hexagons (m)": 2.5311394008759507,
+   "inner across squares, node centres (m)": 1.7536248173426379,
+   "inner across hexagons, node centres (m)": 2.0249115207007606,
+   "built inner clear across squares (m)": 1.6736248173426378,
+   "built inner clear across hexagons (m)": 1.9449115207007606,
+   "allowance 0.40: inner clear across squares (m)": 1.4720310216782972,
+   "allowance 0.40: inner clear across hexagons (m)": 1.8111394008759507,
+   "empty fraction, node-centre envelopes (exact)": "64/125",
+   "empty fraction, node-centre (approx)": 0.512,
+   "empty fraction, built (inner clear / built outer)": 0.40504443432082604,
+   "empty fraction, 0.40 m allowance": 0.29233783437136895,
+   "outer area, node centres (m^2)": 22.737504130368457,
+   "A parts (heptahedra + node pieces)": 3670,
+   "A parts per m^2": 161.40733736462784,
+   "B parts (hubs + bottle units + panels)": 2704,
+   "B parts per m^2": 118.92246327900645,
+   "bottle units": 1716,
+   "hubs": 414,
+   "panels": 574,
+   "heptahedra T/O": {
+    "T": 1632,
+    "O": 1624
+   },
+   "cells": {
+    "8/8 octahedron": 80,
+    "4/4 tetrahedron": 408,
+    "4/8 octahedron": 246
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.25606475104383175,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 480,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 6
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 2,
+     "face": 2,
+     "all": 3
+    },
+    "star_kinds": {
+     "face": 2,
+     "corner": 5,
+     "edge": 4,
+     "all": 6
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 3,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 150,
+    "1": 12,
+    "3": 12,
+    "5": 72,
+    "7": 72,
+    "8": 96
+   },
+   "panels by side and shape": {
+    "in shape 1": 96,
+    "in shape 3": 128,
+    "out shape 1": 150,
+    "out shape 3": 200
+   }
+  },
+  "CO-t6": {
+   "outer across squares (m)": 2.6304372260139566,
+   "outer across hexagons (m)": 3.0373672810511407,
+   "inner across squares, node centres (m)": 2.1920310216782974,
+   "inner across hexagons, node centres (m)": 2.5311394008759507,
+   "built inner clear across squares (m)": 2.1120310216782974,
+   "built inner clear across hexagons (m)": 2.4511394008759506,
+   "allowance 0.40: inner clear across squares (m)": 1.9104372260139568,
+   "allowance 0.40: inner clear across hexagons (m)": 2.317367281051141,
+   "empty fraction, node-centre envelopes (exact)": "125/216",
+   "empty fraction, node-centre (approx)": 0.5787037037037037,
+   "empty fraction, built (inner clear / built outer)": 0.47827196435871694,
+   "empty fraction, 0.40 m allowance": 0.371092357039137,
+   "outer area, node centres (m^2)": 32.742005947730576,
+   "A parts (heptahedra + node pieces)": 5470,
+   "A parts per m^2": 167.0636798714264,
+   "B parts (hubs + bottle units + panels)": 4024,
+   "B parts per m^2": 122.90022811748078,
+   "bottle units": 2556,
+   "hubs": 614,
+   "panels": 854,
+   "heptahedra T/O": {
+    "T": 2432,
+    "O": 2424
+   },
+   "cells": {
+    "8/8 octahedron": 120,
+    "4/4 tetrahedron": 608,
+    "4/8 octahedron": 366
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2559480419495349,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 720,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 6
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 3,
+     "face": 2,
+     "all": 3
+    },
+    "star_kinds": {
+     "corner": 5,
+     "face": 2,
+     "edge": 4,
+     "all": 6
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 3,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 246,
+    "1": 12,
+    "3": 12,
+    "5": 128,
+    "7": 96,
+    "8": 120
+   },
+   "panels by side and shape": {
+    "in shape 1": 150,
+    "in shape 3": 200,
+    "out shape 1": 216,
+    "out shape 3": 288
+   }
+  },
+  "CO-t7": {
+   "outer across squares (m)": 3.068843430349616,
+   "outer across hexagons (m)": 3.543595161226331,
+   "inner across squares, node centres (m)": 2.6304372260139566,
+   "inner across hexagons, node centres (m)": 3.0373672810511407,
+   "built inner clear across squares (m)": 2.550437226013957,
+   "built inner clear across hexagons (m)": 2.9573672810511407,
+   "allowance 0.40: inner clear across squares (m)": 2.3488434303496164,
+   "allowance 0.40: inner clear across hexagons (m)": 2.823595161226331,
+   "empty fraction, node-centre envelopes (exact)": "216/343",
+   "empty fraction, node-centre (approx)": 0.629737609329446,
+   "empty fraction, built (inner clear / built outer)": 0.5362244830633078,
+   "empty fraction, 0.40 m allowance": 0.4356703310407163,
+   "outer area, node centres (m^2)": 44.565508095522176,
+   "A parts (heptahedra + node pieces)": 7630,
+   "A parts per m^2": 171.20863928322726,
+   "B parts (hubs + bottle units + panels)": 5608,
+   "B parts per m^2": 125.8372279292711,
+   "bottle units": 3564,
+   "hubs": 854,
+   "panels": 1190,
+   "heptahedra T/O": {
+    "T": 3392,
+    "O": 3384
+   },
+   "cells": {
+    "8/8 octahedron": 168,
+    "4/4 tetrahedron": 848,
+    "4/8 octahedron": 510
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.25588065850719166,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1008,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 6
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 3,
+     "face": 2,
+     "all": 3
+    },
+    "star_kinds": {
+     "edge": 4,
+     "corner": 5,
+     "face": 2,
+     "all": 6
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 4,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 366,
+    "1": 12,
+    "3": 12,
+    "5": 200,
+    "7": 120,
+    "8": 144
+   },
+   "panels by side and shape": {
+    "in shape 1": 216,
+    "in shape 3": 288,
+    "out shape 1": 294,
+    "out shape 3": 392
+   }
+  },
+  "CO-t8": {
+   "outer across squares (m)": 3.5072496346852757,
+   "outer across hexagons (m)": 4.049823041401521,
+   "inner across squares, node centres (m)": 3.068843430349616,
+   "inner across hexagons, node centres (m)": 3.543595161226331,
+   "built inner clear across squares (m)": 2.988843430349616,
+   "built inner clear across hexagons (m)": 3.463595161226331,
+   "allowance 0.40: inner clear across squares (m)": 2.7872496346852755,
+   "allowance 0.40: inner clear across hexagons (m)": 3.329823041401521,
+   "empty fraction, node-centre envelopes (exact)": "343/512",
+   "empty fraction, node-centre (approx)": 0.669921875,
+   "empty fraction, built (inner clear / built outer)": 0.5829689475654493,
+   "empty fraction, 0.40 m allowance": 0.4890026044228443,
+   "outer area, node centres (m^2)": 58.208010573743245,
+   "A parts (heptahedra + node pieces)": 10150,
+   "A parts per m^2": 174.3746247286883,
+   "B parts (hubs + bottle units + panels)": 7456,
+   "B parts per m^2": 128.09233517015764,
+   "bottle units": 4740,
+   "hubs": 1134,
+   "panels": 1582,
+   "heptahedra T/O": {
+    "T": 4512,
+    "O": 4504
+   },
+   "cells": {
+    "8/8 octahedron": 224,
+    "4/4 tetrahedron": 1128,
+    "4/8 octahedron": 678
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.25583828482408744,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1344,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 6
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 3,
+     "face": 3,
+     "all": 3
+    },
+    "star_kinds": {
+     "face": 2,
+     "edge": 4,
+     "corner": 5,
+     "all": 6
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 4,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 510,
+    "1": 12,
+    "3": 12,
+    "5": 288,
+    "7": 144,
+    "8": 168
+   },
+   "panels by side and shape": {
+    "in shape 1": 294,
+    "in shape 3": 392,
+    "out shape 1": 384,
+    "out shape 3": 512
+   }
+  },
+  "CO-t9": {
+   "outer across squares (m)": 3.9456558390209353,
+   "outer across hexagons (m)": 4.556050921576711,
+   "inner across squares, node centres (m)": 3.5072496346852757,
+   "inner across hexagons, node centres (m)": 4.049823041401521,
+   "built inner clear across squares (m)": 3.4272496346852757,
+   "built inner clear across hexagons (m)": 3.969823041401521,
+   "allowance 0.40: inner clear across squares (m)": 3.225655839020935,
+   "allowance 0.40: inner clear across hexagons (m)": 3.836050921576711,
+   "empty fraction, node-centre envelopes (exact)": "512/729",
+   "empty fraction, node-centre (approx)": 0.7023319615912208,
+   "empty fraction, built (inner clear / built outer)": 0.6213567593422731,
+   "empty fraction, 0.40 m allowance": 0.5335439902930337,
+   "outer area, node centres (m^2)": 73.6695133823938,
+   "A parts (heptahedra + node pieces)": 13030,
+   "A parts per m^2": 176.8709931931494,
+   "B parts (hubs + bottle units + panels)": 9568,
+   "B parts per m^2": 129.87733406539166,
+   "bottle units": 6084,
+   "hubs": 1454,
+   "panels": 2030,
+   "heptahedra T/O": {
+    "T": 5792,
+    "O": 5784
+   },
+   "cells": {
+    "8/8 octahedron": 288,
+    "4/4 tetrahedron": 1448,
+    "4/8 octahedron": 870
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.25580992414794773,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 1728,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 6
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 3,
+     "face": 3,
+     "all": 3
+    },
+    "star_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 6
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 4,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 678,
+    "1": 12,
+    "3": 12,
+    "5": 392,
+    "7": 168,
+    "8": 192
+   },
+   "panels by side and shape": {
+    "in shape 1": 384,
+    "in shape 3": 512,
+    "out shape 1": 486,
+    "out shape 3": 648
+   }
+  },
+  "CO-t10": {
+   "outer across squares (m)": 4.384062043356595,
+   "outer across hexagons (m)": 5.062278801751901,
+   "inner across squares, node centres (m)": 3.9456558390209353,
+   "inner across hexagons, node centres (m)": 4.556050921576711,
+   "built inner clear across squares (m)": 3.8656558390209352,
+   "built inner clear across hexagons (m)": 4.476050921576711,
+   "allowance 0.40: inner clear across squares (m)": 3.6640620433565947,
+   "allowance 0.40: inner clear across hexagons (m)": 4.342278801751902,
+   "empty fraction, node-centre envelopes (exact)": "729/1000",
+   "empty fraction, node-centre (approx)": 0.729,
+   "empty fraction, built (inner clear / built outer)": 0.6533901032473292,
+   "empty fraction, 0.40 m allowance": 0.5711841923130943,
+   "outer area, node centres (m^2)": 90.95001652147383,
+   "A parts (heptahedra + node pieces)": 16270,
+   "A parts per m^2": 178.88946722905277,
+   "B parts (hubs + bottle units + panels)": 11944,
+   "B parts per m^2": 131.32487993754188,
+   "bottle units": 7596,
+   "hubs": 1814,
+   "panels": 2534,
+   "heptahedra T/O": {
+    "T": 7232,
+    "O": 7224
+   },
+   "cells": {
+    "8/8 octahedron": 360,
+    "4/4 tetrahedron": 1808,
+    "4/8 octahedron": 1086
+   },
+   "bottle volume / built skin volume (65 mm x 0.26 m cylinders, upper estimate)": 0.2557900183062153,
+   "Maxwell count b - (3j - 6) (pin joints; Maxwell 1864, necessary only)": 2160,
+   "kinds": {
+    "hepta_kinds": {
+     "corner": 2,
+     "edge": 2,
+     "face": 2,
+     "all": 2
+    },
+    "node_kinds": {
+     "corner": 5,
+     "edge": 4,
+     "face": 2,
+     "all": 6
+    },
+    "cell_kinds": {
+     "corner": 3,
+     "edge": 3,
+     "face": 3,
+     "all": 3
+    },
+    "star_kinds": {
+     "face": 2,
+     "edge": 4,
+     "corner": 5,
+     "all": 6
+    },
+    "panel_kinds": {
+     "corner": 4,
+     "edge": 4,
+     "face": 4,
+     "all": 4
+    }
+   },
+   "Scutoid-Frusta": 0,
+   "hub kinds (star kind: count)": {
+    "0": 870,
+    "1": 12,
+    "3": 12,
+    "5": 512,
+    "7": 192,
+    "8": 216
+   },
+   "panels by side and shape": {
+    "in shape 1": 486,
+    "in shape 3": 648,
+    "out shape 1": 600,
+    "out shape 3": 800
+   }
+  }
+ }
+}
