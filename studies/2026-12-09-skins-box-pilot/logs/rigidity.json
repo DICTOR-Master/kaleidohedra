@@ -1,0 +1,1632 @@
+{
+ "controls": {
+  "octahedron": {
+   "j": 6,
+   "b": 12,
+   "plates": 0,
+   "rank_Q": 12,
+   "rank_mod_p": [
+    12,
+    12
+   ],
+   "dof_3j-6": 12,
+   "flexes": 0,
+   "self_stresses": 0,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 0
+  },
+  "cube": {
+   "j": 8,
+   "b": 12,
+   "plates": 0,
+   "rank_Q": 12,
+   "rank_mod_p": [
+    12,
+    12
+   ],
+   "dof_3j-6": 18,
+   "flexes": 6,
+   "self_stresses": 0,
+   "rigid": false,
+   "maxwell_b-(3j-6)": -6
+  },
+  "cube + one diagonal per face": {
+   "j": 8,
+   "b": 18,
+   "plates": 0,
+   "rank_Q": 18,
+   "rank_mod_p": [
+    18,
+    18
+   ],
+   "dof_3j-6": 18,
+   "flexes": 0,
+   "self_stresses": 0,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 0
+  },
+  "cube + 6 square plates": {
+   "j": 8,
+   "b": 12,
+   "plates": 6,
+   "rank_Q": 54,
+   "rank_mod_p": [
+    54,
+    54
+   ],
+   "dof_3j-6": 54,
+   "flexes": 0,
+   "self_stresses": 30,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 30
+  },
+  "cube + 5 square plates": {
+   "j": 8,
+   "b": 12,
+   "plates": 5,
+   "rank_Q": 48,
+   "rank_mod_p": [
+    48,
+    48
+   ],
+   "dof_3j-6": 48,
+   "flexes": 0,
+   "self_stresses": 24,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 24
+  },
+  "square pyramid (half-octahedron)": {
+   "j": 5,
+   "b": 8,
+   "plates": 0,
+   "rank_Q": 8,
+   "rank_mod_p": [
+    8,
+    8
+   ],
+   "dof_3j-6": 9,
+   "flexes": 1,
+   "self_stresses": 0,
+   "rigid": false,
+   "maxwell_b-(3j-6)": -1
+  }
+ },
+ "results": {
+  "box-node-n2": {
+   "j": 158,
+   "b": 612,
+   "plates": 0,
+   "rank_Q": 468,
+   "rank_mod_p": [
+    468,
+    468
+   ],
+   "dof_3j-6": 468,
+   "flexes": 0,
+   "self_stresses": 144,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 144,
+   "squares_out_in": {
+    "out": 78,
+    "in": 24
+   },
+   "valences": {
+    "5": 36,
+    "8": 102,
+    "11": 12,
+    "12": 8
+   },
+   "with_square_plates": {
+    "rank_Q": 1080,
+    "rank_mod_p": [
+     1080
+    ],
+    "dof_3j-6": 1080,
+    "flexes": 0,
+    "self_stresses": 756,
+    "rigid": true
+   },
+   "outer_surface_alone": {
+    "j": 108,
+    "b": 216,
+    "rank_Q": 216,
+    "flexes": 102,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 24
+   },
+   "inner_surface_alone": {
+    "j": 50,
+    "b": 96,
+    "rank_Q": 96,
+    "flexes": 48,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 467
+   },
+   "ok": true
+  },
+  "box-node-n3": {
+   "j": 302,
+   "b": 1188,
+   "plates": 0,
+   "rank_Q": 900,
+   "rank_mod_p": [
+    900,
+    900
+   ],
+   "dof_3j-6": 900,
+   "flexes": 0,
+   "self_stresses": 288,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 288,
+   "squares_out_in": {
+    "out": 144,
+    "in": 78
+   },
+   "valences": {
+    "3": 8,
+    "5": 36,
+    "8": 222,
+    "11": 36
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 194,
+    "b": 384,
+    "rank_Q": 384,
+    "flexes": 192,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 48
+   },
+   "inner_surface_alone": {
+    "j": 108,
+    "b": 216,
+    "rank_Q": 216,
+    "flexes": 102,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 899
+   },
+   "ok": true
+  },
+  "box-node-n4": {
+   "j": 494,
+   "b": 1956,
+   "plates": 0,
+   "rank_Q": 1476,
+   "rank_mod_p": [
+    1476,
+    1476
+   ],
+   "dof_3j-6": 1476,
+   "flexes": 0,
+   "self_stresses": 480,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 480,
+   "squares_out_in": {
+    "out": 246,
+    "in": 144
+   },
+   "valences": {
+    "5": 60,
+    "8": 390,
+    "11": 36,
+    "12": 8
+   },
+   "with_square_plates": {
+    "rank_Q": 3816,
+    "rank_mod_p": [
+     3816
+    ],
+    "dof_3j-6": 3816,
+    "flexes": 0,
+    "self_stresses": 2820,
+    "rigid": true
+   },
+   "outer_surface_alone": {
+    "j": 300,
+    "b": 600,
+    "rank_Q": 600,
+    "flexes": 294,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 48
+   },
+   "inner_surface_alone": {
+    "j": 194,
+    "b": 384,
+    "rank_Q": 384,
+    "flexes": 192,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 1475
+   },
+   "ok": true
+  },
+  "box-node-n5": {
+   "j": 734,
+   "b": 2916,
+   "plates": 0,
+   "rank_Q": 2196,
+   "rank_mod_p": [
+    2196,
+    2196
+   ],
+   "dof_3j-6": 2196,
+   "flexes": 0,
+   "self_stresses": 720,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 720,
+   "squares_out_in": {
+    "out": 360,
+    "in": 246
+   },
+   "valences": {
+    "3": 8,
+    "5": 60,
+    "8": 606,
+    "11": 60
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 434,
+    "b": 864,
+    "rank_Q": 864,
+    "flexes": 432,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 72
+   },
+   "inner_surface_alone": {
+    "j": 300,
+    "b": 600,
+    "rank_Q": 600,
+    "flexes": 294,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 2195
+   },
+   "ok": true
+  },
+  "box-node-n6": {
+   "j": 1022,
+   "b": 4068,
+   "plates": 0,
+   "rank_Q": 3060,
+   "rank_mod_p": [
+    3060,
+    3060
+   ],
+   "dof_3j-6": 3060,
+   "flexes": 0,
+   "self_stresses": 1008,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1008,
+   "squares_out_in": {
+    "out": 510,
+    "in": 360
+   },
+   "valences": {
+    "5": 84,
+    "8": 870,
+    "11": 60,
+    "12": 8
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 588,
+    "b": 1176,
+    "rank_Q": 1176,
+    "flexes": 582,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 72
+   },
+   "inner_surface_alone": {
+    "j": 434,
+    "b": 864,
+    "rank_Q": 864,
+    "flexes": 432,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 3059
+   },
+   "ok": true
+  },
+  "box-node-n7": {
+   "j": 1358,
+   "b": 5412,
+   "plates": 0,
+   "rank_Q": 4068,
+   "rank_mod_p": [
+    4068,
+    4068
+   ],
+   "dof_3j-6": 4068,
+   "flexes": 0,
+   "self_stresses": 1344,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1344,
+   "squares_out_in": {
+    "out": 672,
+    "in": 510
+   },
+   "valences": {
+    "3": 8,
+    "5": 84,
+    "8": 1182,
+    "11": 84
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 770,
+    "b": 1536,
+    "rank_Q": 1536,
+    "flexes": 768,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 96
+   },
+   "inner_surface_alone": {
+    "j": 588,
+    "b": 1176,
+    "rank_Q": 1176,
+    "flexes": 582,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 4067
+   },
+   "ok": true
+  },
+  "box-node-n8": {
+   "j": 1742,
+   "b": 6948,
+   "plates": 0,
+   "rank_Q": 5220,
+   "rank_mod_p": [
+    5220,
+    5220
+   ],
+   "dof_3j-6": 5220,
+   "flexes": 0,
+   "self_stresses": 1728,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1728,
+   "squares_out_in": {
+    "out": 870,
+    "in": 672
+   },
+   "valences": {
+    "5": 108,
+    "8": 1542,
+    "11": 84,
+    "12": 8
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 972,
+    "b": 1944,
+    "rank_Q": 1944,
+    "flexes": 966,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 96
+   },
+   "inner_surface_alone": {
+    "j": 770,
+    "b": 1536,
+    "rank_Q": 1536,
+    "flexes": 768,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 5219
+   },
+   "ok": true
+  },
+  "box-oct-n2": {
+   "j": 158,
+   "b": 612,
+   "plates": 0,
+   "rank_Q": 468,
+   "rank_mod_p": [
+    468,
+    468
+   ],
+   "dof_3j-6": 468,
+   "flexes": 0,
+   "self_stresses": 144,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 144,
+   "squares_out_in": {
+    "out": 72,
+    "in": 30
+   },
+   "valences": {
+    "3": 8,
+    "5": 24,
+    "8": 102,
+    "11": 24
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 110,
+    "b": 216,
+    "rank_Q": 216,
+    "flexes": 108,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 36
+   },
+   "inner_surface_alone": {
+    "j": 48,
+    "b": 96,
+    "rank_Q": 96,
+    "flexes": 42,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 467
+   },
+   "ok": true
+  },
+  "box-oct-n3": {
+   "j": 302,
+   "b": 1188,
+   "plates": 0,
+   "rank_Q": 900,
+   "rank_mod_p": [
+    900,
+    900
+   ],
+   "dof_3j-6": 900,
+   "flexes": 0,
+   "self_stresses": 288,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 288,
+   "squares_out_in": {
+    "out": 150,
+    "in": 72
+   },
+   "valences": {
+    "5": 48,
+    "8": 222,
+    "11": 24,
+    "12": 8
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 192,
+    "b": 384,
+    "rank_Q": 384,
+    "flexes": 186,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 36
+   },
+   "inner_surface_alone": {
+    "j": 110,
+    "b": 216,
+    "rank_Q": 216,
+    "flexes": 108,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 899
+   },
+   "ok": true
+  },
+  "box-oct-n4": {
+   "j": 494,
+   "b": 1956,
+   "plates": 0,
+   "rank_Q": 1476,
+   "rank_mod_p": [
+    1476,
+    1476
+   ],
+   "dof_3j-6": 1476,
+   "flexes": 0,
+   "self_stresses": 480,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 480,
+   "squares_out_in": {
+    "out": 240,
+    "in": 150
+   },
+   "valences": {
+    "3": 8,
+    "5": 48,
+    "8": 390,
+    "11": 48
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 302,
+    "b": 600,
+    "rank_Q": 600,
+    "flexes": 300,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 60
+   },
+   "inner_surface_alone": {
+    "j": 192,
+    "b": 384,
+    "rank_Q": 384,
+    "flexes": 186,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 1475
+   },
+   "ok": true
+  },
+  "box-oct-n5": {
+   "j": 734,
+   "b": 2916,
+   "plates": 0,
+   "rank_Q": 2196,
+   "rank_mod_p": [
+    2196,
+    2196
+   ],
+   "dof_3j-6": 2196,
+   "flexes": 0,
+   "self_stresses": 720,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 720,
+   "squares_out_in": {
+    "out": 366,
+    "in": 240
+   },
+   "valences": {
+    "5": 72,
+    "8": 606,
+    "11": 48,
+    "12": 8
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 432,
+    "b": 864,
+    "rank_Q": 864,
+    "flexes": 426,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 60
+   },
+   "inner_surface_alone": {
+    "j": 302,
+    "b": 600,
+    "rank_Q": 600,
+    "flexes": 300,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 2195
+   },
+   "ok": true
+  },
+  "box-oct-n6": {
+   "j": 1022,
+   "b": 4068,
+   "plates": 0,
+   "rank_Q": 3060,
+   "rank_mod_p": [
+    3060,
+    3060
+   ],
+   "dof_3j-6": 3060,
+   "flexes": 0,
+   "self_stresses": 1008,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1008,
+   "squares_out_in": {
+    "out": 504,
+    "in": 366
+   },
+   "valences": {
+    "3": 8,
+    "5": 72,
+    "8": 870,
+    "11": 72
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 590,
+    "b": 1176,
+    "rank_Q": 1176,
+    "flexes": 588,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 84
+   },
+   "inner_surface_alone": {
+    "j": 432,
+    "b": 864,
+    "rank_Q": 864,
+    "flexes": 426,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 3059
+   },
+   "ok": true
+  },
+  "box-oct-n7": {
+   "j": 1358,
+   "b": 5412,
+   "plates": 0,
+   "rank_Q": 4068,
+   "rank_mod_p": [
+    4068,
+    4068
+   ],
+   "dof_3j-6": 4068,
+   "flexes": 0,
+   "self_stresses": 1344,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1344,
+   "squares_out_in": {
+    "out": 678,
+    "in": 504
+   },
+   "valences": {
+    "5": 96,
+    "8": 1182,
+    "11": 72,
+    "12": 8
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 768,
+    "b": 1536,
+    "rank_Q": 1536,
+    "flexes": 762,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 84
+   },
+   "inner_surface_alone": {
+    "j": 590,
+    "b": 1176,
+    "rank_Q": 1176,
+    "flexes": 588,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 4067
+   },
+   "ok": true
+  },
+  "box-oct-n8": {
+   "j": 1742,
+   "b": 6948,
+   "plates": 0,
+   "rank_Q": 5220,
+   "rank_mod_p": [
+    5220,
+    5220
+   ],
+   "dof_3j-6": 5220,
+   "flexes": 0,
+   "self_stresses": 1728,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1728,
+   "squares_out_in": {
+    "out": 864,
+    "in": 678
+   },
+   "valences": {
+    "3": 8,
+    "5": 96,
+    "8": 1542,
+    "11": 96
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 974,
+    "b": 1944,
+    "rank_Q": 1944,
+    "flexes": 972,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 108
+   },
+   "inner_surface_alone": {
+    "j": 768,
+    "b": 1536,
+    "rank_Q": 1536,
+    "flexes": 762,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 5219
+   },
+   "ok": true
+  },
+  "TO-t4": {
+   "j": 830,
+   "b": 3636,
+   "plates": 0,
+   "rank_Q": 2484,
+   "rank_mod_p": [
+    2484,
+    2484
+   ],
+   "dof_3j-6": 2484,
+   "flexes": 0,
+   "self_stresses": 1152,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1152,
+   "squares_out_in": {
+    "out": 96,
+    "in": 54
+   },
+   "valences": {
+    "6": 24,
+    "7": 108,
+    "8": 78,
+    "9": 512,
+    "10": 48,
+    "11": 60
+   },
+   "with_square_plates": {
+    "rank_Q": 3384,
+    "rank_mod_p": [
+     3384
+    ],
+    "dof_3j-6": 3384,
+    "flexes": 0,
+    "self_stresses": 2052,
+    "rigid": true
+   },
+   "outer_surface_alone": {
+    "j": 482,
+    "b": 1344,
+    "rank_Q": 1048,
+    "flexes": 392,
+    "self_stresses": 296,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 348,
+    "b": 984,
+    "rank_Q": 768,
+    "flexes": 270,
+    "self_stresses": 216,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 2483
+   },
+   "struts_in_some_self_stress_mod_p": 3636,
+   "stress_nullity_mod_p": 1152,
+   "every_single_strut_removable": true,
+   "check_remove_strut0_rank_Q": 2484,
+   "ok": true
+  },
+  "TO-t5": {
+   "j": 1334,
+   "b": 5856,
+   "plates": 0,
+   "rank_Q": 3996,
+   "rank_mod_p": [
+    3996,
+    3996
+   ],
+   "dof_3j-6": 3996,
+   "flexes": 0,
+   "self_stresses": 1860,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1860,
+   "squares_out_in": {
+    "out": 150,
+    "in": 96
+   },
+   "valences": {
+    "6": 24,
+    "7": 144,
+    "8": 150,
+    "9": 872,
+    "10": 72,
+    "11": 72
+   },
+   "with_square_plates": {
+    "rank_Q": 5472,
+    "rank_mod_p": [
+     5472
+    ],
+    "dof_3j-6": 5472,
+    "flexes": 0,
+    "self_stresses": 3336,
+    "rigid": true
+   },
+   "outer_surface_alone": {
+    "j": 752,
+    "b": 2100,
+    "rank_Q": 1612,
+    "flexes": 638,
+    "self_stresses": 488,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 582,
+    "b": 1644,
+    "rank_Q": 1260,
+    "flexes": 480,
+    "self_stresses": 384,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 3995
+   },
+   "struts_in_some_self_stress_mod_p": 5856,
+   "stress_nullity_mod_p": 1860,
+   "every_single_strut_removable": true,
+   "check_remove_strut0_rank_Q": 3996,
+   "ok": true
+  },
+  "TO-t6": {
+   "j": 1958,
+   "b": 8604,
+   "plates": 0,
+   "rank_Q": 5868,
+   "rank_mod_p": [
+    5868,
+    5868
+   ],
+   "dof_3j-6": 5868,
+   "flexes": 0,
+   "self_stresses": 2736,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 2736,
+   "squares_out_in": {
+    "out": 216,
+    "in": 150
+   },
+   "valences": {
+    "6": 24,
+    "7": 180,
+    "8": 246,
+    "9": 1328,
+    "10": 96,
+    "11": 84
+   },
+   "with_square_plates": {
+    "rank_Q": 8064,
+    "rank_mod_p": [
+     8064
+    ],
+    "dof_3j-6": 8064,
+    "flexes": 0,
+    "self_stresses": 4932,
+    "rigid": true
+   },
+   "outer_surface_alone": {
+    "j": 1082,
+    "b": 3024,
+    "rank_Q": 2296,
+    "flexes": 944,
+    "self_stresses": 728,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 876,
+    "b": 2472,
+    "rank_Q": 1872,
+    "flexes": 750,
+    "self_stresses": 600,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 5867
+   },
+   "struts_in_some_self_stress_mod_p": 8604,
+   "stress_nullity_mod_p": 2736,
+   "every_single_strut_removable": true,
+   "check_remove_strut0_rank_Q": 5868,
+   "ok": true
+  },
+  "TO-t7": {
+   "j": 2702,
+   "b": 11880,
+   "plates": 0,
+   "rank_Q": 8100,
+   "rank_mod_p": [
+    8100,
+    8100
+   ],
+   "dof_3j-6": 8100,
+   "flexes": 0,
+   "self_stresses": 3780,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 3780,
+   "squares_out_in": {
+    "out": 294,
+    "in": 216
+   },
+   "valences": {
+    "6": 24,
+    "7": 216,
+    "8": 366,
+    "9": 1880,
+    "10": 120,
+    "11": 96
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 1472,
+    "b": 4116,
+    "rank_Q": 3100,
+    "flexes": 1310,
+    "self_stresses": 1016,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 1230,
+    "b": 3468,
+    "rank_Q": 2604,
+    "flexes": 1080,
+    "self_stresses": 864,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 8099
+   },
+   "ok": true
+  },
+  "TO-t8": {
+   "j": 3566,
+   "b": 15684,
+   "plates": 0,
+   "rank_Q": 10692,
+   "rank_mod_p": [
+    10692,
+    10692
+   ],
+   "dof_3j-6": 10692,
+   "flexes": 0,
+   "self_stresses": 4992,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 4992,
+   "squares_out_in": {
+    "out": 384,
+    "in": 294
+   },
+   "valences": {
+    "6": 24,
+    "7": 252,
+    "8": 510,
+    "9": 2528,
+    "10": 144,
+    "11": 108
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 1922,
+    "b": 5376,
+    "rank_Q": 4024,
+    "flexes": 1736,
+    "self_stresses": 1352,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 1644,
+    "b": 4632,
+    "rank_Q": 3456,
+    "flexes": 1470,
+    "self_stresses": 1176,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 10691
+   },
+   "ok": true
+  },
+  "CO-t2": {
+   "j": 54,
+   "b": 204,
+   "plates": 0,
+   "rank_Q": 156,
+   "rank_mod_p": [
+    156,
+    156
+   ],
+   "dof_3j-6": 156,
+   "flexes": 0,
+   "self_stresses": 48,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 48,
+   "squares_out_in": {
+    "out": 24,
+    "in": 6
+   },
+   "valences": {
+    "5": 12,
+    "7": 24,
+    "8": 6,
+    "11": 12
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 42,
+    "b": 96,
+    "rank_Q": 96,
+    "flexes": 24,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 12,
+    "b": 24,
+    "rank_Q": 24,
+    "flexes": 6,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 155
+   },
+   "ok": true
+  },
+  "CO-t3": {
+   "j": 134,
+   "b": 540,
+   "plates": 0,
+   "rank_Q": 396,
+   "rank_mod_p": [
+    396,
+    396
+   ],
+   "dof_3j-6": 396,
+   "flexes": 0,
+   "self_stresses": 144,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 144,
+   "squares_out_in": {
+    "out": 54,
+    "in": 24
+   },
+   "valences": {
+    "5": 12,
+    "7": 48,
+    "8": 30,
+    "9": 8,
+    "10": 24,
+    "11": 12
+   },
+   "with_square_plates": {
+    "rank_Q": 864,
+    "rank_mod_p": [
+     864
+    ],
+    "dof_3j-6": 864,
+    "flexes": 0,
+    "self_stresses": 612,
+    "rigid": true
+   },
+   "outer_surface_alone": {
+    "j": 92,
+    "b": 216,
+    "rank_Q": 208,
+    "flexes": 62,
+    "self_stresses": 8,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 42,
+    "b": 96,
+    "rank_Q": 96,
+    "flexes": 24,
+    "self_stresses": 0,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 395
+   },
+   "ok": true
+  },
+  "CO-t4": {
+   "j": 254,
+   "b": 1044,
+   "plates": 0,
+   "rank_Q": 756,
+   "rank_mod_p": [
+    756,
+    756
+   ],
+   "dof_3j-6": 756,
+   "flexes": 0,
+   "self_stresses": 288,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 288,
+   "squares_out_in": {
+    "out": 96,
+    "in": 54
+   },
+   "valences": {
+    "5": 12,
+    "7": 72,
+    "8": 78,
+    "9": 32,
+    "10": 48,
+    "11": 12
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 162,
+    "b": 384,
+    "rank_Q": 360,
+    "flexes": 120,
+    "self_stresses": 24,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 92,
+    "b": 216,
+    "rank_Q": 208,
+    "flexes": 62,
+    "self_stresses": 8,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 755
+   },
+   "ok": true
+  },
+  "CO-t5": {
+   "j": 414,
+   "b": 1716,
+   "plates": 0,
+   "rank_Q": 1236,
+   "rank_mod_p": [
+    1236,
+    1236
+   ],
+   "dof_3j-6": 1236,
+   "flexes": 0,
+   "self_stresses": 480,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 480,
+   "squares_out_in": {
+    "out": 150,
+    "in": 96
+   },
+   "valences": {
+    "5": 12,
+    "7": 96,
+    "8": 150,
+    "9": 72,
+    "10": 72,
+    "11": 12
+   },
+   "with_square_plates": {
+    "rank_Q": 2712,
+    "rank_mod_p": [
+     2712
+    ],
+    "dof_3j-6": 2712,
+    "flexes": 0,
+    "self_stresses": 1956,
+    "rigid": true
+   },
+   "outer_surface_alone": {
+    "j": 252,
+    "b": 600,
+    "rank_Q": 552,
+    "flexes": 198,
+    "self_stresses": 48,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 162,
+    "b": 384,
+    "rank_Q": 360,
+    "flexes": 120,
+    "self_stresses": 24,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 1235
+   },
+   "ok": true
+  },
+  "CO-t6": {
+   "j": 614,
+   "b": 2556,
+   "plates": 0,
+   "rank_Q": 1836,
+   "rank_mod_p": [
+    1836,
+    1836
+   ],
+   "dof_3j-6": 1836,
+   "flexes": 0,
+   "self_stresses": 720,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 720,
+   "squares_out_in": {
+    "out": 216,
+    "in": 150
+   },
+   "valences": {
+    "5": 12,
+    "7": 120,
+    "8": 246,
+    "9": 128,
+    "10": 96,
+    "11": 12
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 362,
+    "b": 864,
+    "rank_Q": 784,
+    "flexes": 296,
+    "self_stresses": 80,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 252,
+    "b": 600,
+    "rank_Q": 552,
+    "flexes": 198,
+    "self_stresses": 48,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 1835
+   },
+   "ok": true
+  },
+  "CO-t7": {
+   "j": 854,
+   "b": 3564,
+   "plates": 0,
+   "rank_Q": 2556,
+   "rank_mod_p": [
+    2556,
+    2556
+   ],
+   "dof_3j-6": 2556,
+   "flexes": 0,
+   "self_stresses": 1008,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1008,
+   "squares_out_in": {
+    "out": 294,
+    "in": 216
+   },
+   "valences": {
+    "5": 12,
+    "7": 144,
+    "8": 366,
+    "9": 200,
+    "10": 120,
+    "11": 12
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 492,
+    "b": 1176,
+    "rank_Q": 1056,
+    "flexes": 414,
+    "self_stresses": 120,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 362,
+    "b": 864,
+    "rank_Q": 784,
+    "flexes": 296,
+    "self_stresses": 80,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 2555
+   },
+   "ok": true
+  },
+  "CO-t8": {
+   "j": 1134,
+   "b": 4740,
+   "plates": 0,
+   "rank_Q": 3396,
+   "rank_mod_p": [
+    3396,
+    3396
+   ],
+   "dof_3j-6": 3396,
+   "flexes": 0,
+   "self_stresses": 1344,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1344,
+   "squares_out_in": {
+    "out": 384,
+    "in": 294
+   },
+   "valences": {
+    "5": 12,
+    "7": 168,
+    "8": 510,
+    "9": 288,
+    "10": 144,
+    "11": 12
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 642,
+    "b": 1536,
+    "rank_Q": 1368,
+    "flexes": 552,
+    "self_stresses": 168,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 492,
+    "b": 1176,
+    "rank_Q": 1056,
+    "flexes": 414,
+    "self_stresses": 120,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 3395
+   },
+   "ok": true
+  },
+  "CO-t9": {
+   "j": 1454,
+   "b": 6084,
+   "plates": 0,
+   "rank_Q": 4356,
+   "rank_mod_p": [
+    4356,
+    4356
+   ],
+   "dof_3j-6": 4356,
+   "flexes": 0,
+   "self_stresses": 1728,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 1728,
+   "squares_out_in": {
+    "out": 486,
+    "in": 384
+   },
+   "valences": {
+    "5": 12,
+    "7": 192,
+    "8": 678,
+    "9": 392,
+    "10": 168,
+    "11": 12
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 812,
+    "b": 1944,
+    "rank_Q": 1720,
+    "flexes": 710,
+    "self_stresses": 224,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 642,
+    "b": 1536,
+    "rank_Q": 1368,
+    "flexes": 552,
+    "self_stresses": 168,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 4355
+   },
+   "ok": true
+  },
+  "CO-t10": {
+   "j": 1814,
+   "b": 7596,
+   "plates": 0,
+   "rank_Q": 5436,
+   "rank_mod_p": [
+    5436,
+    5436
+   ],
+   "dof_3j-6": 5436,
+   "flexes": 0,
+   "self_stresses": 2160,
+   "rigid": true,
+   "maxwell_b-(3j-6)": 2160,
+   "squares_out_in": {
+    "out": 600,
+    "in": 486
+   },
+   "valences": {
+    "5": 12,
+    "7": 216,
+    "8": 870,
+    "9": 512,
+    "10": 192,
+    "11": 12
+   },
+   "with_square_plates": {
+    "rigid": true,
+    "flexes": "not run (frame already rigid; plates only add constraints)"
+   },
+   "outer_surface_alone": {
+    "j": 1002,
+    "b": 2400,
+    "rank_Q": 2112,
+    "flexes": 888,
+    "self_stresses": 288,
+    "rigid": false,
+    "chords": 0
+   },
+   "inner_surface_alone": {
+    "j": 812,
+    "b": 1944,
+    "rank_Q": 1720,
+    "flexes": 710,
+    "self_stresses": 224,
+    "rigid": false,
+    "chords": 0
+   },
+   "NEG_node_with_2_struts": {
+    "flexes": 1,
+    "rank_Q": 5435
+   },
+   "ok": true
+  }
+ }
+}
