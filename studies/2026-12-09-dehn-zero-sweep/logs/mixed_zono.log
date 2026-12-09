@@ -1,0 +1,73 @@
+  ok   60 rotations; lines: {5: 6, 3: 10, 2: 15} (five-, three-, two-fold)
+  ok   line 0 is (0, 1, phi), the first five-fold axis of the paper
+  ok   the rotations act faithfully on the 31 lines
+  ok   lines 0-5 are the six five-fold axes
+  golden family through this code: {3: ('T', [4], None, None), 4: ('T', [6], None, None), 5: ('B', [8], [108.0, 144.0], ['-1', '1']), 6: ('L', [10], [144.0], None)}
+  ok   control: golden 3, 4 axes tile by translations; 5 axes edge balance; 6 axes local test (= Theorem 1)
+  ok   control: golden angles 108/144 and 144
+  ok   negative control cube: tiles by translations (belts [4]); local test passes; edge balance finds no certificate
+  ok   negative control rhombic dodecahedron: tiles by translations (belts [6]); local test passes; edge balance finds no certificate
+  ok   negative control hexagonal prism (affine): tiles by translations (belts [4, 6]); local test passes; edge balance finds no certificate
+  ok   negative control truncated octahedron: tiles by translations (belts [6]); local test passes; edge balance finds no certificate
+  ok   negative control Bilinski's dodecahedron: tiles by translations (belts [6]); local test passes; edge balance finds no certificate
+  ok   negative control prolate golden rhombohedron: tiles by translations (belts [4]); local test passes; edge balance finds no certificate
+  ok   negative control oblate golden rhombohedron: tiles by translations (belts [4]); local test passes; edge balance finds no certificate
+  2 five-fold + 3-fold (0, 1, 6): T belts [4, 4, 4] angles None fails None cert None copl 0
+  2 five-fold + 3-fold (0, 1, 7): flat belts None angles None fails None cert None copl None
+  2 five-fold + 3-fold (0, 1, 8): T belts [4, 4, 4] angles None fails None cert None copl 0
+  2 five-fold + 3-fold (0, 1, 11): T belts [4, 4, 4] angles None fails None cert None copl 0
+  2 five-fold + 2-fold (0, 1, 16): T belts [4, 4, 4] angles None fails None cert None copl 0
+  2 five-fold + 2-fold (0, 1, 17): T belts [4, 4, 4] angles None fails None cert None copl 0
+  2 five-fold + 2-fold (0, 1, 18): flat belts None angles None fails None cert None copl None
+  2 five-fold + 2-fold (0, 1, 19): T belts [4, 4, 4] angles None fails None cert None copl 0
+  2 five-fold + 2-fold (0, 1, 22): T belts [4, 4, 4] angles None fails None cert None copl 0
+  2 five-fold + 2-fold (0, 1, 27): flat belts None angles None fails None cert None copl None
+  3 five-fold + 3-fold (0, 1, 2, 6): T belts [6, 4, 4, 4] angles None fails None cert None copl 1
+  3 five-fold + 3-fold (0, 1, 2, 11): T belts [6, 6, 6, 6] angles None fails None cert None copl 0
+  3 five-fold + 3-fold (0, 1, 2, 12): T belts [6, 6, 6, 6] angles None fails None cert None copl 0
+  3 five-fold + 3-fold (0, 1, 3, 6): T belts [6, 6, 6, 6] angles None fails None cert None copl 0
+  3 five-fold + 3-fold (0, 1, 3, 7): T belts [4, 4, 6, 4] angles None fails None cert None copl 1
+  3 five-fold + 3-fold (0, 1, 3, 8): T belts [6, 6, 6, 6] angles None fails None cert None copl 0
+  3 five-fold + 2-fold (0, 1, 2, 16): T belts [6, 6, 6, 6] angles None fails None cert None copl 0
+  3 five-fold + 2-fold (0, 1, 2, 18): T belts [4, 4, 6, 4] angles None fails None cert None copl 1
+  3 five-fold + 2-fold (0, 1, 2, 22): T belts [6, 6, 6, 6] angles None fails None cert None copl 0
+  3 five-fold + 2-fold (0, 1, 2, 24): T belts [6, 4, 4, 4] angles None fails None cert None copl 1
+  3 five-fold + 2-fold (0, 1, 3, 16): T belts [6, 6, 6, 6] angles None fails None cert None copl 0
+  3 five-fold + 2-fold (0, 1, 3, 18): T belts [4, 4, 6, 4] angles None fails None cert None copl 1
+  3 five-fold + 2-fold (0, 1, 3, 21): T belts [6, 6, 6, 6] angles None fails None cert None copl 0
+  3 five-fold + 2-fold (0, 1, 3, 27): T belts [4, 4, 6, 4] angles None fails None cert None copl 1
+  4 five-fold + 3-fold (0, 1, 2, 3, 6): B belts [8, 6, 6, 8, 6] angles [72.0, 108.0, 120.0, 144.0] fails [] cert ['-1', '-1/3', '0', '1/2'] copl 1
+  4 five-fold + 3-fold (0, 1, 2, 3, 7): B belts [6, 6, 8, 8, 6] angles [72.0, 108.0, 120.0, 144.0] fails [] cert ['-1', '-1/4', '0', '1/2'] copl 1
+  4 five-fold + 3-fold (0, 1, 2, 3, 9): T belts [6, 6, 6, 6, 4] angles None fails None cert None copl 2
+  4 five-fold + 3-fold (0, 1, 2, 3, 12): B belts [6, 8, 8, 6, 6] angles [108.0, 120.0, 144.0] fails [] cert ['-1/2', '0', '1'] copl 1
+  4 five-fold + 2-fold (0, 1, 2, 3, 16): B belts [8, 8, 6, 6, 6] angles [72.0, 90.0, 108.0, 121.7175, 126.0, 144.0, 148.2825, 162.0] fails [] cert ['-1', '-1', '-1/4', '0', '0', '1/2', '1', '1'] copl 1
+  4 five-fold + 2-fold (0, 1, 2, 3, 17): B belts [8, 8, 6, 6, 6] angles [72.0, 90.0, 108.0, 121.7175, 144.0, 148.2825, 162.0] fails [] cert ['-1', '-1', '-1/4', '0', '1/2', '1', '1'] copl 1
+  4 five-fold + 2-fold (0, 1, 2, 3, 19): B belts [8, 8, 8, 8, 8] angles [90.0, 108.0, 121.7175, 126.0, 144.0, 148.2825, 162.0] fails [] cert ['-1', '-1', '0', '0', '1', '1', '1'] copl 0
+  4 five-fold + 2-fold (0, 1, 2, 3, 24): T belts [6, 6, 6, 6, 4] angles None fails None cert None copl 2
+  4 five-fold + 2-fold (0, 1, 2, 3, 25): L belts [8, 6, 6, 8, 6] angles [63.4349, 72.0, 108.0, 144.0, 148.2825, 162.0] fails [162.0] cert None copl 1
+  4 five-fold + 2-fold (0, 1, 2, 3, 30): B belts [6, 8, 8, 6, 6] angles [108.0, 116.5651, 121.7175, 126.0, 144.0] fails [] cert ['-1/2', '-1', '1/2', '0', '1'] copl 1
+  5 five-fold + 3-fold (0, 1, 2, 3, 4, 6): B belts [10, 8, 8, 8, 8, 6] angles [108.0, 120.0, 144.0] fails [] cert ['-1', '0', '1'] copl 2
+  5 five-fold + 3-fold (0, 1, 2, 3, 4, 7): B belts [8, 8, 8, 10, 8, 6] angles [108.0, 120.0, 144.0] fails [] cert ['-1', '0', '1'] copl 2
+  5 five-fold + 2-fold (0, 1, 2, 3, 4, 16): L belts [10, 10, 8, 8, 10, 8] angles [108.0, 121.7175, 126.0, 144.0, 148.2825, 162.0] fails [121.7175, 148.2825, 162.0] cert None copl 1
+  5 five-fold + 2-fold (0, 1, 2, 3, 4, 17): B belts [8, 10, 8, 8, 8, 6] angles [90.0, 108.0, 121.7175, 144.0, 148.2825, 162.0] fails [] cert ['-1', '-1', '0', '1', '1', '1'] copl 2
+  5 five-fold + 2-fold (0, 1, 2, 3, 4, 19): L belts [8, 10, 10, 10, 8, 8] angles [108.0, 121.7175, 144.0, 148.2825, 162.0] fails [121.7175, 148.2825, 162.0] cert None copl 1
+  6 five-fold + 3-fold (0, 1, 2, 3, 4, 5, 6): L belts [10, 10, 10, 10, 10, 10, 6] angles [120.0, 144.0] fails [144.0] cert None copl 3
+  6 five-fold + 2-fold (0, 1, 2, 3, 4, 5, 16): L belts [12, 10, 10, 10, 12, 10, 8] angles [121.7175, 144.0, 148.2825, 162.0] fails [121.7175, 144.0, 148.2825, 162.0] cert None copl 2
+  family counts: {(2, '2-fold', 'T'): 4, (2, '2-fold', 'flat'): 2, (2, '3-fold', 'T'): 3, (2, '3-fold', 'flat'): 1, (3, '2-fold', 'T'): 8, (3, '3-fold', 'T'): 6, (4, '2-fold', 'B'): 4, (4, '2-fold', 'L'): 1, (4, '2-fold', 'T'): 1, (4, '3-fold', 'B'): 3, (4, '3-fold', 'T'): 1, (5, '2-fold', 'B'): 1, (5, '2-fold', 'L'): 2, (5, '3-fold', 'B'): 2, (6, '2-fold', 'L'): 1, (6, '3-fold', 'L'): 1}
+  ok   every one of the 38 solids of the family is decided (T, L or B; none open)
+  ok   every zone: belt angles sum to (2m - 2) x 180 (so Dehn invariant zero)
+  ok   T exactly when every belt has 4 or 6 faces
+  ok   j = 2, 3: every member tiles by translations (3 or 4 generators)
+  ok   j = 5, 6: no member tiles
+  family: 41 orbits, 3 flat, 38 solids: 23 tile by translations, 5 local test, 10 edge balance
+  ok   j = 4: tiles exactly when the extra axis is the meet of the plane of two of the five-fold axes with the plane of the other two
+  ok   the 3 flat members: two five-fold axes and an extra axis in their plane
+  angles certified NOT rational multiples of pi: [63.4349, 116.5651, 121.7175, 148.2825]
+  ok   some members have dihedral angles that are not rational multiples of pi (e.g. 121.7175 deg)
+  example rhombic icosahedron + one three-fold axis: B [108.0, 120.0, 144.0] [[0, 3, 0], [2, 0, 1]] [[0, 0, 10], [2, 0, 6], [2, 0, 6], [2, 0, 6], [2, 0, 6], [0, 6, 0]] ['-1', '0', '1']
+  ok   rhombic icosahedron + a three-fold axis: angles 108, 120, 144; edge balance
+  ok   every solid of the family: V - E + F = 2
+  ok   the ten three-fold axes alone: 90 parallelogram faces (the rhombic enneacontahedron), no five-fold generator
+  census, mixed sets of 5 axes: 2090 orbits {'B': 273, 'T': 272, 'L': 1497, '?': 44, 'flat': 4} 22 s
+  ok   census of 5 axes: 44 left open (local test passes, edge-balance cone contains the tile)
+FINAL ok

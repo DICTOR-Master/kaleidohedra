@@ -1,0 +1,26 @@
+  ok   rhombic icosahedron: 4 kinds of 20 (10 + 10)
+  ok   rhombic icosahedron type, lengths 1111φ: 20 kinds of 4 (2 + 2)
+  ok   rhombic icosahedron type, lengths 111φφ: 20 kinds of 4 (2 + 2)
+  ok   rhombic icosahedron type, lengths 11φφ1: 20 kinds of 4 (2 + 2)
+  ok   rhombic icosahedron type, lengths 11φφφ: 20 kinds of 4 (2 + 2)
+  ok   rhombic icosahedron type, lengths 1φφ1φ: 20 kinds of 4 (2 + 2)
+  ok   rhombic icosahedron type, lengths 1φφφφ: 20 kinds of 4 (2 + 2)
+  ok   rhombic triacontahedron (Kepler): 1 kinds of 120 (60 + 60)
+  ok   rhombic triacontahedron (Kepler) type, lengths 11111φ: 6 kinds of 20 (10 + 10)
+  ok   rhombic triacontahedron (Kepler) type, lengths 1111φφ: 15 kinds of 8 (4 + 4)
+  ok   rhombic triacontahedron (Kepler) type, lengths 111φφφ: 10 kinds of 12 (6 + 6)
+  ok   rhombic triacontahedron (Kepler) type, lengths 11φφ1φ: 10 kinds of 12 (6 + 6)
+  ok   rhombic triacontahedron (Kepler) type, lengths 11φφφφ: 15 kinds of 8 (4 + 4)
+  ok   rhombic triacontahedron (Kepler) type, lengths 1φφφφφ: 6 kinds of 20 (10 + 10)
+  ok   u re-verified exactly for [0, 1, 2, 3, 16]
+  ok   u re-verified exactly for [0, 1, 2, 3, 17]
+  ok   u re-verified exactly for [0, 1, 2, 3, 30]
+  ok   u re-verified exactly for [0, 1, 2, 3, 19]
+  ok   u re-verified exactly for [0, 1, 2, 3, 6]
+  ok   u re-verified exactly for [0, 1, 2, 3, 7]
+  ok   u re-verified exactly for [0, 1, 2, 3, 12]
+  ok   u re-verified exactly for [0, 1, 2, 3, 4, 17]
+  ok   u re-verified exactly for [0, 1, 2, 3, 4, 6]
+  ok   u re-verified exactly for [0, 1, 2, 3, 4, 7]
+  ok   Table 3: 15 non-tilers, 5 by the local test, 10 by Lemma 5
+FINAL ok

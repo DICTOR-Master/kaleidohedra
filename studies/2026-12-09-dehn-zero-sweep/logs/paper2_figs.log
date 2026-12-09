@@ -1,0 +1,34 @@
+  ok   tile-prolate: three face translations with |det| = volume exactly ((3+1√5)); 3 face translations up to sign
+  ok   tile-oblate: three face translations with |det| = volume exactly ((1+1√5)); 3 face translations up to sign
+  ok   tile-bilinski: three face translations with |det| = volume exactly ((8+4√5)); 6 face translations up to sign
+  ok   RT: the chosen edge has dihedral angle 144
+  ok   the reflected RT lies on the far side of the shared face plane (exact)
+  ok   RT pair: the gap between the free faces at the edge is 72.000000000 = 72 degrees
+  ok   RI: the chosen edge of A has angle 144 (from face 1 to face 2)
+  ok   all edges of the RI have one length
+  ok   RI: a second edge with angle 108
+  ok   RI triple: A in the wedge 0-144, B in 144-252, C in 252-360 about the edge: the three meet only on its boundary, 144 + 108 + 108 = 360
+  ok   B and C each carry an edge onto the edge of A (endpoints coincide)
+  ok   golden member on 3 axes: the belt of axis a has 4 faces
+  ok   golden member on 4 axes: the belt of axis a has 6 faces
+  ok   golden member on 5 axes: the belt of axis a has 8 faces
+  ok   golden member on 6 axes: the belt of axis a has 10 faces
+  ok   ri: 4 heptahedron kinds
+  ok   ri kind 1: 20 pieces, 10 + 10 of the two hands
+  ok   ri kind 1: the mirror image has the same Gram class and the other hand
+  ok   ri kind 2: 20 pieces, 10 + 10 of the two hands
+  ok   ri kind 2: the mirror image has the same Gram class and the other hand
+  ok   ri kind 3: 20 pieces, 10 + 10 of the two hands
+  ok   ri kind 3: the mirror image has the same Gram class and the other hand
+  ok   ri kind 4: 20 pieces, 10 + 10 of the two hands
+  ok   ri kind 4: the mirror image has the same Gram class and the other hand
+  ok   rt: 1 heptahedron kinds
+  ok   rt kind 1: 120 pieces, 60 + 60 of the two hands
+  ok   rt kind 1: the mirror image has the same Gram class and the other hand
+  ok   RT cut: 120 heptahedra, 60 + 60 of the two hands
+  ok   cut corner: volume exactly 1/27 of the cone tetrahedron
+  ok   cut corner: volume exactly 1/27 of the cone tetrahedron
+  ok   cut corner: volume exactly 1/27 of the cone tetrahedron
+  ok   38 solids of Theorem 3 drawn
+scenes 54
+FINAL ok

@@ -132,3 +132,22 @@ Lemma 2.12 are the edge-length count by configurations (with linear programming)
 icosahedron with explicit constants, credited so. The local edge observation is theirs after Sommerville 1922 (Section 2), not Prop. 2.3.
 Dehn invariant zero of every zonohedron is classical (parallelepiped dissection; Wikipedia "Dehn invariant"). Heptahedron kinds are exact
 congruence classes over all pieces (golden_zono.py hepta_cut), not orbit counts. Edge length of a generator: l·√(φ + 2).
+
+## Draft 5 (9 Dec, DICTO on draft 4: "zonohedra too short not enough figures")
+scripts/mixed_zono.py (logs/mixed_zono.log FINAL ok; data/mixed_zonohedra.json, data/mixed_geo.pkl): the open case of mixed axes. The 31
+axes of the icosahedron (6 five-fold, 10 three-fold, 15 two-fold); per member: belts (exact), angles (cos^2 exact in Q(sqrt5), values as
+certified arb balls, python-flint), translation test (belts 4/6), local test (near-misses kept, so conservative), edge balance in cone form
+(paper Lemma 5: rational u with u.n_c <= 0, u.z_g >= 0, some > 0, verified exactly; excludes tilings for ALL lengths).
+THEOREM 3 (paper): generators on j >= 2 five-fold axes plus ONE three- or two-fold axis h, any lengths: 41 choices up to rotation, 3 flat,
+38 solids; tiles iff j <= 3, or j = 4 and h = meet of the plane of two of the five-fold axes with the plane of the other two (8
+parallelograms + 4 hexagons, elongated-dodecahedron type): 23 tile; 15 do not (5 local test, 10 Lemma 5). Dehn zero (belt sums); angles
+63.43, 116.57, 121.72, 148.28 certified NOT rational multiples of pi. Controls: golden family = Theorem 1 (five axes u = (-1, 1)); cube, RD,
+hexagonal prism, truncated octahedron, Bilinski, rhombohedra: local test passes, no u (negative control). Ten three-fold axes alone: 90
+faces (rhombic enneacontahedron; no five-fold generator: draft 4's open line was wrong there, corrected).
+BLOCKER beyond: all 2090 mixed sets of five axes: 4 flat, 272 T, 1497 L, 273 B, 44 OPEN (local test passes and for some lengths the tile's
+edge-length vector lies in the configuration cone).
+scripts/paper2_figs.py (scenes, checks: lattice |det| = volume exactly, RT pair gap 72, RI triple wedges 144 + 108 + 108, belts 4/6/8/10,
+mirror pairs same Gram class other hand, cut corners 1/27 exactly), shots `PLAYWRIGHT_DIR=~/k-research ./shots.sh paper2`,
+scripts/paper2_compose.py (cards fig-belts, fig-patches, fig-edges, fig-balance, fig-mirror, fig-rtcut, fig-mixed; section angles
+measured and asserted), scripts/paper2_tables.py (Tables 2, 3; u re-verified). All FINAL ok. Run order: mixed_zono.py, paper2_figs.py,
+shots, paper2_compose.py, paper2_tables.py. Draft PDF: papers-to-read/DRAFT-golden-zonohedra-0912-1343.pdf (16 pages).

@@ -1,0 +1,2985 @@
+{
+ "lines": {
+  "types": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "vectors": [
+   [
+    "0",
+    "1",
+    "(1/2+1/2\u221a5)"
+   ],
+   [
+    "(1/2+1/2\u221a5)",
+    "0",
+    "1"
+   ],
+   [
+    "-1",
+    "(1/2+1/2\u221a5)",
+    "0"
+   ],
+   [
+    "1",
+    "(1/2+1/2\u221a5)",
+    "0"
+   ],
+   [
+    "0",
+    "-1",
+    "(1/2+1/2\u221a5)"
+   ],
+   [
+    "(1/2+1/2\u221a5)",
+    "0",
+    "-1"
+   ],
+   [
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "-1",
+    "-1"
+   ],
+   [
+    "0",
+    "(1/2+1/2\u221a5)",
+    "(-1/2+1/2\u221a5)"
+   ],
+   [
+    "-1",
+    "1",
+    "-1"
+   ],
+   [
+    "(-1/2+1/2\u221a5)",
+    "0",
+    "(1/2+1/2\u221a5)"
+   ],
+   [
+    "0",
+    "(1/2+1/2\u221a5)",
+    "(1/2-1/2\u221a5)"
+   ],
+   [
+    "-1",
+    "-1",
+    "1"
+   ],
+   [
+    "(1/2+1/2\u221a5)",
+    "(-1/2+1/2\u221a5)",
+    "0"
+   ],
+   [
+    "(1/2-1/2\u221a5)",
+    "0",
+    "(1/2+1/2\u221a5)"
+   ],
+   [
+    "(1/2+1/2\u221a5)",
+    "(1/2-1/2\u221a5)",
+    "0"
+   ],
+   [
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "1/2",
+    "(-1/4+1/4\u221a5)",
+    "(1/4+1/4\u221a5)"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "(1/4+1/4\u221a5)",
+    "1/2",
+    "(-1/4+1/4\u221a5)"
+   ],
+   [
+    "1/2",
+    "(1/4-1/4\u221a5)",
+    "(-1/4-1/4\u221a5)"
+   ],
+   [
+    "(-1/4+1/4\u221a5)",
+    "(1/4+1/4\u221a5)",
+    "-1/2"
+   ],
+   [
+    "(1/4-1/4\u221a5)",
+    "(1/4+1/4\u221a5)",
+    "1/2"
+   ],
+   [
+    "(-1/4+1/4\u221a5)",
+    "(1/4+1/4\u221a5)",
+    "1/2"
+   ],
+   [
+    "(-1/4-1/4\u221a5)",
+    "1/2",
+    "(1/4-1/4\u221a5)"
+   ],
+   [
+    "1/2",
+    "(1/4-1/4\u221a5)",
+    "(1/4+1/4\u221a5)"
+   ],
+   [
+    "(1/4+1/4\u221a5)",
+    "-1/2",
+    "(1/4-1/4\u221a5)"
+   ],
+   [
+    "(-1/4+1/4\u221a5)",
+    "(-1/4-1/4\u221a5)",
+    "1/2"
+   ],
+   [
+    "(1/4+1/4\u221a5)",
+    "1/2",
+    "(1/4-1/4\u221a5)"
+   ],
+   [
+    "1/2",
+    "(-1/4+1/4\u221a5)",
+    "(-1/4-1/4\u221a5)"
+   ]
+  ]
+ },
+ "family": [
+  {
+   "belts": [
+    4,
+    4,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    6
+   ],
+   "five_fold": 2,
+   "extra": "3-fold",
+   "k": 3,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)"
+   ],
+   "faces": 6,
+   "face_sizes": {
+    "4": 6
+   },
+   "corners": 8,
+   "edges": 12
+  },
+  {
+   "status": "flat",
+   "axes": [
+    0,
+    1,
+    7
+   ],
+   "five_fold": 2,
+   "extra": "3-fold",
+   "k": 3
+  },
+  {
+   "belts": [
+    4,
+    4,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    8
+   ],
+   "five_fold": 2,
+   "extra": "3-fold",
+   "k": 3,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 6,
+   "face_sizes": {
+    "4": 6
+   },
+   "corners": 8,
+   "edges": 12
+  },
+  {
+   "belts": [
+    4,
+    4,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    11
+   ],
+   "five_fold": 2,
+   "extra": "3-fold",
+   "k": 3,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 6,
+   "face_sizes": {
+    "4": 6
+   },
+   "corners": 8,
+   "edges": 12
+  },
+  {
+   "belts": [
+    4,
+    4,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    16
+   ],
+   "five_fold": 2,
+   "extra": "2-fold",
+   "k": 3,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "0"
+   ],
+   "faces": 6,
+   "face_sizes": {
+    "4": 6
+   },
+   "corners": 8,
+   "edges": 12
+  },
+  {
+   "belts": [
+    4,
+    4,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    17
+   ],
+   "five_fold": 2,
+   "extra": "2-fold",
+   "k": 3,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 6,
+   "face_sizes": {
+    "4": 6
+   },
+   "corners": 8,
+   "edges": 12
+  },
+  {
+   "status": "flat",
+   "axes": [
+    0,
+    1,
+    18
+   ],
+   "five_fold": 2,
+   "extra": "2-fold",
+   "k": 3
+  },
+  {
+   "belts": [
+    4,
+    4,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    19
+   ],
+   "five_fold": 2,
+   "extra": "2-fold",
+   "k": 3,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)"
+   ],
+   "faces": 6,
+   "face_sizes": {
+    "4": 6
+   },
+   "corners": 8,
+   "edges": 12
+  },
+  {
+   "belts": [
+    4,
+    4,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    22
+   ],
+   "five_fold": 2,
+   "extra": "2-fold",
+   "k": 3,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "0"
+   ],
+   "faces": 6,
+   "face_sizes": {
+    "4": 6
+   },
+   "corners": 8,
+   "edges": 12
+  },
+  {
+   "status": "flat",
+   "axes": [
+    0,
+    1,
+    27
+   ],
+   "five_fold": 2,
+   "extra": "2-fold",
+   "k": 3
+  },
+  {
+   "belts": [
+    6,
+    4,
+    4,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "five_fold": 3,
+   "extra": "3-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 8,
+   "face_sizes": {
+    "4": 6,
+    "6": 2
+   },
+   "corners": 12,
+   "edges": 18
+  },
+  {
+   "belts": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    2,
+    11
+   ],
+   "five_fold": 3,
+   "extra": "3-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 12,
+   "face_sizes": {
+    "4": 12
+   },
+   "corners": 14,
+   "edges": 24
+  },
+  {
+   "belts": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    2,
+    12
+   ],
+   "five_fold": 3,
+   "extra": "3-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 12,
+   "face_sizes": {
+    "4": 12
+   },
+   "corners": 14,
+   "edges": 24
+  },
+  {
+   "belts": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    3,
+    6
+   ],
+   "five_fold": 3,
+   "extra": "3-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)"
+   ],
+   "faces": 12,
+   "face_sizes": {
+    "4": 12
+   },
+   "corners": 14,
+   "edges": 24
+  },
+  {
+   "belts": [
+    4,
+    4,
+    6,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    3,
+    7
+   ],
+   "five_fold": 3,
+   "extra": "3-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 8,
+   "face_sizes": {
+    "6": 2,
+    "4": 6
+   },
+   "corners": 12,
+   "edges": 18
+  },
+  {
+   "belts": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    3,
+    8
+   ],
+   "five_fold": 3,
+   "extra": "3-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 12,
+   "face_sizes": {
+    "4": 12
+   },
+   "corners": 14,
+   "edges": 24
+  },
+  {
+   "belts": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    2,
+    16
+   ],
+   "five_fold": 3,
+   "extra": "2-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 12,
+   "face_sizes": {
+    "4": 12
+   },
+   "corners": 14,
+   "edges": 24
+  },
+  {
+   "belts": [
+    4,
+    4,
+    6,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    2,
+    18
+   ],
+   "five_fold": 3,
+   "extra": "2-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "0"
+   ],
+   "faces": 8,
+   "face_sizes": {
+    "6": 2,
+    "4": 6
+   },
+   "corners": 12,
+   "edges": 18
+  },
+  {
+   "belts": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    2,
+    22
+   ],
+   "five_fold": 3,
+   "extra": "2-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 12,
+   "face_sizes": {
+    "4": 12
+   },
+   "corners": 14,
+   "edges": 24
+  },
+  {
+   "belts": [
+    6,
+    4,
+    4,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    2,
+    24
+   ],
+   "five_fold": 3,
+   "extra": "2-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)"
+   ],
+   "faces": 8,
+   "face_sizes": {
+    "4": 6,
+    "6": 2
+   },
+   "corners": 12,
+   "edges": 18
+  },
+  {
+   "belts": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    3,
+    16
+   ],
+   "five_fold": 3,
+   "extra": "2-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 12,
+   "face_sizes": {
+    "4": 12
+   },
+   "corners": 14,
+   "edges": 24
+  },
+  {
+   "belts": [
+    4,
+    4,
+    6,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    3,
+    18
+   ],
+   "five_fold": 3,
+   "extra": "2-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)"
+   ],
+   "faces": 8,
+   "face_sizes": {
+    "6": 2,
+    "4": 6
+   },
+   "corners": 12,
+   "edges": 18
+  },
+  {
+   "belts": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    3,
+    21
+   ],
+   "five_fold": 3,
+   "extra": "2-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "0"
+   ],
+   "faces": 12,
+   "face_sizes": {
+    "4": 12
+   },
+   "corners": 14,
+   "edges": 24
+  },
+  {
+   "belts": [
+    4,
+    4,
+    6,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    3,
+    27
+   ],
+   "five_fold": 3,
+   "extra": "2-fold",
+   "k": 4,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 8,
+   "face_sizes": {
+    "6": 2,
+    "4": 6
+   },
+   "corners": 12,
+   "edges": 18
+  },
+  {
+   "belts": [
+    8,
+    6,
+    6,
+    8,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    72.0,
+    108.0,
+    120.0,
+    144.0
+   ],
+   "angle_keys": [
+    "((Fraction(3, 8), Fraction(-1, 8)), -1)",
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 4), Fraction(0, 1)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [],
+   "configs": [
+    [
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     1
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "zone_vectors": [
+    [
+     0,
+     2,
+     0,
+     6
+    ],
+    [
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     0,
+     2,
+     0,
+     6
+    ],
+    [
+     0,
+     0,
+     6,
+     0
+    ]
+   ],
+   "config_has_180": true,
+   "certificate": [
+    "-1",
+    "-1/3",
+    "0",
+    "1/2"
+   ],
+   "status": "B",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    6
+   ],
+   "five_fold": 4,
+   "extra": "3-fold",
+   "k": 5,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 16,
+   "face_sizes": {
+    "4": 14,
+    "6": 2
+   },
+   "corners": 20,
+   "edges": 34
+  },
+  {
+   "belts": [
+    6,
+    6,
+    8,
+    8,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    72.0,
+    108.0,
+    120.0,
+    144.0
+   ],
+   "angle_keys": [
+    "((Fraction(3, 8), Fraction(-1, 8)), -1)",
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 4), Fraction(0, 1)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [],
+   "configs": [
+    [
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     1
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "zone_vectors": [
+    [
+     0,
+     4,
+     0,
+     2
+    ],
+    [
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     0,
+     2,
+     0,
+     6
+    ],
+    [
+     0,
+     2,
+     0,
+     6
+    ],
+    [
+     0,
+     0,
+     6,
+     0
+    ]
+   ],
+   "config_has_180": true,
+   "certificate": [
+    "-1",
+    "-1/4",
+    "0",
+    "1/2"
+   ],
+   "status": "B",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "five_fold": 4,
+   "extra": "3-fold",
+   "k": 5,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 16,
+   "face_sizes": {
+    "6": 2,
+    "4": 14
+   },
+   "corners": 20,
+   "edges": 34
+  },
+  {
+   "belts": [
+    6,
+    6,
+    6,
+    6,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    9
+   ],
+   "five_fold": 4,
+   "extra": "3-fold",
+   "k": 5,
+   "coplanar_pairs_with_extra": 2,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 12,
+   "face_sizes": {
+    "4": 8,
+    "6": 4
+   },
+   "corners": 18,
+   "edges": 28
+  },
+  {
+   "belts": [
+    6,
+    8,
+    8,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    108.0,
+    120.0,
+    144.0
+   ],
+   "angle_keys": [
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 4), Fraction(0, 1)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [],
+   "configs": [
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "zone_vectors": [
+    [
+     4,
+     0,
+     2
+    ],
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     4,
+     0,
+     2
+    ],
+    [
+     0,
+     6,
+     0
+    ]
+   ],
+   "config_has_180": false,
+   "certificate": [
+    "-1/2",
+    "0",
+    "1"
+   ],
+   "status": "B",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    12
+   ],
+   "five_fold": 4,
+   "extra": "3-fold",
+   "k": 5,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 16,
+   "face_sizes": {
+    "4": 14,
+    "6": 2
+   },
+   "corners": 20,
+   "edges": 34
+  },
+  {
+   "belts": [
+    8,
+    8,
+    6,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    72.0,
+    90.0,
+    108.0,
+    121.7175,
+    126.0,
+    144.0,
+    148.2825,
+    162.0
+   ],
+   "angle_keys": [
+    "((Fraction(3, 8), Fraction(-1, 8)), -1)",
+    "((Fraction(0, 1), Fraction(0, 1)), 0)",
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(-1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [],
+   "configs": [
+    [
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "zone_vectors": [
+    [
+     0,
+     0,
+     2,
+     0,
+     2,
+     2,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0
+    ]
+   ],
+   "config_has_180": true,
+   "certificate": [
+    "-1",
+    "-1",
+    "-1/4",
+    "0",
+    "0",
+    "1/2",
+    "1",
+    "1"
+   ],
+   "status": "B",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    16
+   ],
+   "five_fold": 4,
+   "extra": "2-fold",
+   "k": 5,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 16,
+   "face_sizes": {
+    "4": 14,
+    "6": 2
+   },
+   "corners": 20,
+   "edges": 34
+  },
+  {
+   "belts": [
+    8,
+    8,
+    6,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    72.0,
+    90.0,
+    108.0,
+    121.7175,
+    144.0,
+    148.2825,
+    162.0
+   ],
+   "angle_keys": [
+    "((Fraction(3, 8), Fraction(-1, 8)), -1)",
+    "((Fraction(0, 1), Fraction(0, 1)), 0)",
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(-1, 10)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [],
+   "configs": [
+    [
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "zone_vectors": [
+    [
+     0,
+     0,
+     2,
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     4
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0
+    ]
+   ],
+   "config_has_180": true,
+   "certificate": [
+    "-1",
+    "-1",
+    "-1/4",
+    "0",
+    "1/2",
+    "1",
+    "1"
+   ],
+   "status": "B",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    17
+   ],
+   "five_fold": 4,
+   "extra": "2-fold",
+   "k": 5,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 16,
+   "face_sizes": {
+    "4": 14,
+    "6": 2
+   },
+   "corners": 20,
+   "edges": 34
+  },
+  {
+   "belts": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    90.0,
+    108.0,
+    121.7175,
+    126.0,
+    144.0,
+    148.2825,
+    162.0
+   ],
+   "angle_keys": [
+    "((Fraction(0, 1), Fraction(0, 1)), 0)",
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(-1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [],
+   "configs": [
+    [
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "zone_vectors": [
+    [
+     0,
+     2,
+     0,
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     4,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     0,
+     2,
+     2,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "config_has_180": true,
+   "certificate": [
+    "-1",
+    "-1",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1"
+   ],
+   "status": "B",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    19
+   ],
+   "five_fold": 4,
+   "extra": "2-fold",
+   "k": 5,
+   "coplanar_pairs_with_extra": 0,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 20,
+   "face_sizes": {
+    "4": 20
+   },
+   "corners": 22,
+   "edges": 40
+  },
+  {
+   "belts": [
+    6,
+    6,
+    6,
+    6,
+    4
+   ],
+   "zone_sums_ok": true,
+   "status": "T",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    24
+   ],
+   "five_fold": 4,
+   "extra": "2-fold",
+   "k": 5,
+   "coplanar_pairs_with_extra": 2,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)"
+   ],
+   "faces": 12,
+   "face_sizes": {
+    "4": 8,
+    "6": 4
+   },
+   "corners": 18,
+   "edges": 28
+  },
+  {
+   "belts": [
+    8,
+    6,
+    6,
+    8,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    63.4349,
+    72.0,
+    108.0,
+    144.0,
+    148.2825,
+    162.0
+   ],
+   "angle_keys": [
+    "((Fraction(1, 5), Fraction(0, 1)), -1)",
+    "((Fraction(3, 8), Fraction(-1, 8)), -1)",
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [
+    162.0
+   ],
+   "certificate": null,
+   "status": "L",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    25
+   ],
+   "five_fold": 4,
+   "extra": "2-fold",
+   "k": 5,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "0"
+   ],
+   "faces": 16,
+   "face_sizes": {
+    "4": 14,
+    "6": 2
+   },
+   "corners": 20,
+   "edges": 34
+  },
+  {
+   "belts": [
+    6,
+    8,
+    8,
+    6,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    108.0,
+    116.5651,
+    121.7175,
+    126.0,
+    144.0
+   ],
+   "angle_keys": [
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 5), Fraction(0, 1)), 1)",
+    "((Fraction(1, 2), Fraction(-1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [],
+   "configs": [
+    [
+     0,
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "zone_vectors": [
+    [
+     4,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     4,
+     4
+    ],
+    [
+     0,
+     0,
+     0,
+     4,
+     4
+    ],
+    [
+     4,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     4,
+     0,
+     0
+    ]
+   ],
+   "config_has_180": false,
+   "certificate": [
+    "-1/2",
+    "-1",
+    "1/2",
+    "0",
+    "1"
+   ],
+   "status": "B",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    30
+   ],
+   "five_fold": 4,
+   "extra": "2-fold",
+   "k": 5,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 16,
+   "face_sizes": {
+    "4": 14,
+    "6": 2
+   },
+   "corners": 20,
+   "edges": 34
+  },
+  {
+   "belts": [
+    10,
+    8,
+    8,
+    8,
+    8,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    108.0,
+    120.0,
+    144.0
+   ],
+   "angle_keys": [
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 4), Fraction(0, 1)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [],
+   "configs": [
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "zone_vectors": [
+    [
+     0,
+     0,
+     10
+    ],
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     0,
+     6,
+     0
+    ]
+   ],
+   "config_has_180": false,
+   "certificate": [
+    "-1",
+    "0",
+    "1"
+   ],
+   "status": "B",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "five_fold": 5,
+   "extra": "3-fold",
+   "k": 6,
+   "coplanar_pairs_with_extra": 2,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 22,
+   "face_sizes": {
+    "4": 18,
+    "6": 4
+   },
+   "corners": 28,
+   "edges": 48
+  },
+  {
+   "belts": [
+    8,
+    8,
+    8,
+    10,
+    8,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    108.0,
+    120.0,
+    144.0
+   ],
+   "angle_keys": [
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 4), Fraction(0, 1)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [],
+   "configs": [
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "zone_vectors": [
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     0,
+     0,
+     10
+    ],
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     0,
+     6,
+     0
+    ]
+   ],
+   "config_has_180": false,
+   "certificate": [
+    "-1",
+    "0",
+    "1"
+   ],
+   "status": "B",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
+   "five_fold": 5,
+   "extra": "3-fold",
+   "k": 6,
+   "coplanar_pairs_with_extra": 2,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 22,
+   "face_sizes": {
+    "6": 4,
+    "4": 18
+   },
+   "corners": 28,
+   "edges": 48
+  },
+  {
+   "belts": [
+    10,
+    10,
+    8,
+    8,
+    10,
+    8
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    108.0,
+    121.7175,
+    126.0,
+    144.0,
+    148.2825,
+    162.0
+   ],
+   "angle_keys": [
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(-1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [
+    121.7175,
+    148.2825,
+    162.0
+   ],
+   "certificate": null,
+   "status": "L",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    16
+   ],
+   "five_fold": 5,
+   "extra": "2-fold",
+   "k": 6,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 26,
+   "face_sizes": {
+    "4": 24,
+    "6": 2
+   },
+   "corners": 30,
+   "edges": 54
+  },
+  {
+   "belts": [
+    8,
+    10,
+    8,
+    8,
+    8,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    90.0,
+    108.0,
+    121.7175,
+    144.0,
+    148.2825,
+    162.0
+   ],
+   "angle_keys": [
+    "((Fraction(0, 1), Fraction(0, 1)), 0)",
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(-1, 10)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [],
+   "configs": [
+    [
+     0,
+     2,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "zone_vectors": [
+    [
+     0,
+     2,
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     4,
+     0,
+     4
+    ],
+    [
+     0,
+     2,
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     2,
+     0,
+     2,
+     0
+    ]
+   ],
+   "config_has_180": true,
+   "certificate": [
+    "-1",
+    "-1",
+    "0",
+    "1",
+    "1",
+    "1"
+   ],
+   "status": "B",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    17
+   ],
+   "five_fold": 5,
+   "extra": "2-fold",
+   "k": 6,
+   "coplanar_pairs_with_extra": 2,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 22,
+   "face_sizes": {
+    "4": 18,
+    "6": 4
+   },
+   "corners": 28,
+   "edges": 48
+  },
+  {
+   "belts": [
+    8,
+    10,
+    10,
+    10,
+    8,
+    8
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    108.0,
+    121.7175,
+    144.0,
+    148.2825,
+    162.0
+   ],
+   "angle_keys": [
+    "((Fraction(3, 8), Fraction(-1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(-1, 10)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [
+    121.7175,
+    148.2825,
+    162.0
+   ],
+   "certificate": null,
+   "status": "L",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    19
+   ],
+   "five_fold": 5,
+   "extra": "2-fold",
+   "k": 6,
+   "coplanar_pairs_with_extra": 1,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 26,
+   "face_sizes": {
+    "4": 24,
+    "6": 2
+   },
+   "corners": 30,
+   "edges": 54
+  },
+  {
+   "belts": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    6
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    120.0,
+    144.0
+   ],
+   "angle_keys": [
+    "((Fraction(1, 4), Fraction(0, 1)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [
+    144.0
+   ],
+   "certificate": null,
+   "status": "L",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "five_fold": 6,
+   "extra": "3-fold",
+   "k": 7,
+   "coplanar_pairs_with_extra": 3,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/3+2/15\u221a5)",
+    "(1/3-2/15\u221a5)"
+   ],
+   "faces": 30,
+   "face_sizes": {
+    "4": 24,
+    "6": 6
+   },
+   "corners": 38,
+   "edges": 66
+  },
+  {
+   "belts": [
+    12,
+    10,
+    10,
+    10,
+    12,
+    10,
+    8
+   ],
+   "zone_sums_ok": true,
+   "angles": [
+    121.7175,
+    144.0,
+    148.2825,
+    162.0
+   ],
+   "angle_keys": [
+    "((Fraction(1, 2), Fraction(-1, 10)), 1)",
+    "((Fraction(3, 8), Fraction(1, 8)), 1)",
+    "((Fraction(1, 2), Fraction(1, 10)), 1)",
+    "((Fraction(5, 8), Fraction(1, 8)), 1)"
+   ],
+   "local_fails_at": [
+    121.7175,
+    144.0,
+    148.2825,
+    162.0
+   ],
+   "certificate": null,
+   "status": "L",
+   "axes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    16
+   ],
+   "five_fold": 6,
+   "extra": "2-fold",
+   "k": 7,
+   "coplanar_pairs_with_extra": 2,
+   "angle_between_extra_and_fivefold_cos2": [
+    "(1/2+1/10\u221a5)",
+    "(1/2-1/10\u221a5)",
+    "0"
+   ],
+   "faces": 34,
+   "face_sizes": {
+    "4": 30,
+    "6": 4
+   },
+   "corners": 40,
+   "edges": 72
+  }
+ ],
+ "census5": {
+  "orbits": 2090,
+  "counts": {
+   "B": 273,
+   "T": 272,
+   "L": 1497,
+   "?": 44,
+   "flat": 4
+  },
+  "open": [
+   [
+    0,
+    1,
+    2,
+    6,
+    25
+   ],
+   [
+    0,
+    1,
+    2,
+    18,
+    27
+   ],
+   [
+    0,
+    1,
+    3,
+    7,
+    15
+   ],
+   [
+    0,
+    1,
+    3,
+    7,
+    18
+   ],
+   [
+    0,
+    1,
+    3,
+    7,
+    27
+   ],
+   [
+    0,
+    1,
+    3,
+    18,
+    27
+   ],
+   [
+    0,
+    1,
+    6,
+    18,
+    27
+   ],
+   [
+    0,
+    1,
+    7,
+    8,
+    15
+   ],
+   [
+    0,
+    1,
+    7,
+    8,
+    18
+   ],
+   [
+    0,
+    1,
+    7,
+    8,
+    27
+   ],
+   [
+    0,
+    1,
+    7,
+    9,
+    27
+   ],
+   [
+    0,
+    1,
+    7,
+    11,
+    15
+   ],
+   [
+    0,
+    1,
+    7,
+    11,
+    27
+   ],
+   [
+    0,
+    1,
+    7,
+    17,
+    18
+   ],
+   [
+    0,
+    1,
+    7,
+    17,
+    27
+   ],
+   [
+    0,
+    1,
+    7,
+    18,
+    28
+   ],
+   [
+    0,
+    1,
+    7,
+    20,
+    27
+   ],
+   [
+    0,
+    1,
+    8,
+    11,
+    19
+   ],
+   [
+    0,
+    1,
+    8,
+    17,
+    19
+   ],
+   [
+    0,
+    1,
+    8,
+    24,
+    25
+   ],
+   [
+    0,
+    1,
+    11,
+    17,
+    19
+   ],
+   [
+    0,
+    1,
+    11,
+    18,
+    27
+   ],
+   [
+    0,
+    1,
+    16,
+    18,
+    27
+   ],
+   [
+    0,
+    1,
+    17,
+    18,
+    27
+   ],
+   [
+    0,
+    1,
+    18,
+    22,
+    27
+   ],
+   [
+    0,
+    6,
+    8,
+    11,
+    17
+   ],
+   [
+    0,
+    6,
+    8,
+    17,
+    19
+   ],
+   [
+    0,
+    6,
+    8,
+    24,
+    25
+   ],
+   [
+    0,
+    6,
+    9,
+    13,
+    21
+   ],
+   [
+    0,
+    6,
+    12,
+    13,
+    20
+   ],
+   [
+    0,
+    6,
+    12,
+    13,
+    21
+   ],
+   [
+    0,
+    6,
+    12,
+    20,
+    21
+   ],
+   [
+    0,
+    6,
+    12,
+    24,
+    30
+   ],
+   [
+    0,
+    6,
+    13,
+    17,
+    20
+   ],
+   [
+    0,
+    6,
+    13,
+    20,
+    27
+   ],
+   [
+    0,
+    6,
+    13,
+    21,
+    22
+   ],
+   [
+    0,
+    6,
+    17,
+    20,
+    21
+   ],
+   [
+    0,
+    6,
+    19,
+    20,
+    21
+   ],
+   [
+    0,
+    6,
+    20,
+    21,
+    22
+   ],
+   [
+    0,
+    6,
+    20,
+    21,
+    27
+   ],
+   [
+    0,
+    9,
+    11,
+    17,
+    19
+   ],
+   [
+    0,
+    9,
+    11,
+    20,
+    28
+   ],
+   [
+    0,
+    9,
+    12,
+    23,
+    26
+   ],
+   [
+    0,
+    9,
+    23,
+    26,
+    29
+   ]
+  ]
+ },
+ "controls": {
+  "golden": {
+   "3": "T",
+   "4": "T",
+   "5": "B",
+   "6": "L"
+  }
+ },
+ "irrational_angles_deg": [
+  63.4349,
+  116.5651,
+  121.7175,
+  148.2825
+ ]
+}
