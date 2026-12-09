@@ -3724,20 +3724,22 @@
    "desc": "for c/h layer stackings, any quantity fixed by g consecutive layers has a mean linear in the shares of length-g layer words"
   },
   {
-   "name": "X",
+   "name": "Hollow-Roof Cube",
    "by": "DICTO",
    "first": "#47",
    "d": "D67",
-   "aka": "cube of edge φ minus one Euclid roof (#47 connector)",
-   "desc": "non-convex connector: cube of edge φ minus one of Euclid's six roofs that build the dodecahedron"
+   "aka": "X of #47 (placeholder letter until 10 Dec 2026); cube of edge φ minus one Euclid roof",
+   "desc": "non-convex connector: cube of edge φ minus one of Euclid's six roofs that build the dodecahedron",
+   "date_named": "2026-12-10"
   },
   {
-   "name": "Y",
+   "name": "Roofed Cube",
    "by": "DICTO",
    "first": "#47",
    "d": "D68",
-   "aka": "cube of edge φ plus one Euclid roof (#47 connector)",
-   "desc": "convex connector: cube of edge φ plus one Euclid roof, the dodecahedron cut by five face planes of its cube"
+   "aka": "Y of #47 (placeholder letter until 10 Dec 2026); cube of edge φ plus one Euclid roof",
+   "desc": "convex connector: cube of edge φ plus one Euclid roof, the dodecahedron cut by five face planes of its cube",
+   "date_named": "2026-12-10"
   },
   {
    "name": "Silence Is Golden",
@@ -4172,6 +4174,13 @@
    "date": "2026-12-09",
    "first": "Golden Cycle book v5 (Chapter 9, §4)",
    "desc": "Dancing Star: 20 roof truncated triangles through the centre turned by the icosahedral rotations (tan θ = √3(√5−2)/3): 90 corners on one sphere, 60 triangles, 12 regular pentagons, 20 truncated triangles, chiral (rTI's counts). Dancing Sun: its polar dual, 90 quadrilaterals (30 parallelograms + 60), 92 corners, chiral (rhombic enneacontahedron's counts); scaled by √(7/3+√5) it closes the loose step O ⊂ rTI exactly. Two hands each (Dancing Stars, Dancing Suns)."
+  },
+  {
+   "name": "Eave, Gable",
+   "by": "DICTO",
+   "date": "2026-12-10",
+   "first": "study 2026-12-10-dodecahedron-cube-bridges",
+   "desc": "Eave: the convex seven-faced bridge between the dodecahedron and its circumscribed cube (edge 2φ), one along each cube edge, volume φ; dodecahedron + 12 Eaves = cube. Gable: two Eaves of next-door cubes across their shared face, convex, volume 2φ, the roof unit between two neighbouring dodecahedra. Not made of DICTO heptahedra."
   }
  ],
  "concepts": [
