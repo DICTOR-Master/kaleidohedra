@@ -578,3 +578,11 @@ Generic angles (one-parameter families between the special angles), kind 6:
 | Ih | 24 of 80 | 180 | 320 triangles + 12 pentagons | Ih | achiral | [6] | vertex types 3.3.3.3.3 ×60, 3.3.3.3.3.3 ×60, 3.3.3.3.3.5 ×60 |
 | Ih | 4 of 80 | 180 | 260 triangles + 30 quadrilaterals + 12 pentagons | Ih | achiral | [6] | vertex types 3.3.3 ×60, 3.3.3.3.3.4.4 ×60, 3.3.3.3.3.5 ×60 |
 | Ih | 4 of 80 | 180 | 140 triangles + 90 quadrilaterals + 12 pentagons | Ih | achiral | [6] | vertex types 3.3.3.4.4 ×60, 3.3.3.5 ×60, 3.4.4.4.4 ×60 |
+
+## 9 Dec: the 90-corner solid (kind 1 under I) against DICTO's Ogdoecontahedron, and its dual (DICTO: "it seems a little similar to OG"; "does it have dual")
+Float check on the compute host (OG corners from the app data DICTO_SC_OGDOECONTAHEDRON; the 90-corner solid rebuilt from the truncated triangle, 20 copies under I, tan θ = √3(√5−2)/3):
+- 90-corner solid: 60 triangles + 12 REGULAR pentagons + 20 hexagons that are exactly the roof truncated triangles (sides 1 : 1/φ alternating, all 120°); all 90 corners on one sphere; chiral (I).
+- OG: 60 kites + 20 regular hexagons; corners on two spheres (radii 0.959 and 1).
+- Hexagon plane distance / circumradius: 0.934 (90-corner) vs 0.896 (OG); hexagon longest side / circumradius 0.437 vs 0.342. So the likeness is in the face pattern (hexagons on the 3-fold axes, faces in sixties, five-fold points opened into pentagons), not in the planes: not the same planes after scaling, and the hexagons differ (truncated triangles vs regular).
+- Dual (polar): 92 corners (60 three-valent, 12 five-valent, 20 six-valent), 90 quadrilaterals: 30 parallelograms (sides 1 : 0.609, angles 56.8°/123.2°) and 60 irregular quadrilaterals (sides 1, 0.738, 0.738, 0.609; angles 141.2°, 56.8°, 92.7°, 69.3°); chiral.
+Float only; exact forms to follow if DICTO wants them.
