@@ -32,8 +32,9 @@ export const TT_AXIS_COLOURS = [0xd6b46a, 0x7f93a8, 0xc99e95, 0x9c7448, 0x8f8a80
 // The four hexagon kinds, read by their sides (DICTO 2026-12-09: "4 long sides and two short, and three long and three short"): the
 // truncated triangles keep their axis colours above; the three central kinds one label colour each (neutral, no solid's colour).
 export const HEX_KIND_COLOURS = { regular: 0xefe6d2, mirror: 0xd98c5f, diagonal: 0x6fb3b8 };
-// The solids in the app's colours for them (as the cards): dodecahedron violet, cube green, icosahedron blue.
-export const TT_COLOURS = { dodeca: 0x8a5cc4, cube: 0x488e48, ico: 0x3a70cd, icoEdge: 0x1f3f78, wallEdge: 0x2b261e };
+// The solids in the app's colours for them (as the cards): dodecahedron violet (its edges a lighter violet when shown firm), cube
+// green, icosahedron blue.
+export const TT_COLOURS = { dodecaFirm: 0xb593e6, dodeca: 0x8a5cc4, cube: 0x488e48, ico: 0x3a70cd, icoEdge: 0x1f3f78, wallEdge: 0x2b261e };
 
 // a frame (u, w) in the plane perpendicular to n
 const planeFrame = (n) => { const u = unit(Math.abs(n[0]) < 0.9 ? cross(n, [1, 0, 0]) : cross(n, [0, 1, 0])); return [u, cross(n, u)]; };
@@ -83,6 +84,8 @@ function fitPlane(P) {
   const m = [0, 1, 2].reduce((best, i) => (A[i][i] < A[best][best] ? i : best), 0);
   return { normal: unit([E[0][m], E[1][m], E[2][m]]), centre: c };
 }
+/** The least-squares plane of a loop ({ normal, centre }) and each corner's foot on it (the slider view draws the plane and the drops). */
+export function bestFitPlane(P) { const { normal, centre } = fitPlane(P); return { normal, centre, feet: P.map((p) => sub(p, scale(normal, dot(sub(p, centre), normal)))) }; }
 /** How far six corners are from lying in one plane: the largest distance from their least-squares plane (0 when flat). */
 export function flatnessDefect(P) { const { normal, centre } = fitPlane(P); return Math.max(...P.map((p) => Math.abs(dot(sub(p, centre), normal)))); }
 
@@ -205,14 +208,16 @@ export function irregularCentralHexagons() {
 }
 
 // ---- the view's toggles (DICTO 2026-12-09: "the views are all a bit too busy"): one thing at a time ----
-/** The defaults: one pair of truncated triangles and the heart, nothing else (cube edges off, the roof at 1/φ is the world's). */
+/** The defaults: one pair of truncated triangles and the heart, nothing else (cube edges off, the roof at 1/φ is the world's). The
+ *  mirror and diagonal hexagons show one cube's set at a time (ttCubeSet: 0..4, or 'all'; cube 1 = Euclid's cube); Align turns the
+ *  view to see the most of them edge-on (ttAlign); Kaleidoscope (with the mirror hexagons) draws the 120 triangles (ttKaleido). */
 export const TT_DEFAULTS = { ttPair: 0, ttTri: true, ttRegular: false, ttMirror: false, ttDiagonal: false, ttHeart: true, ttCircles: false, ttWalls: false,
-  ttCombine: false, ttCube: false, ttStack: false, ttAlong: false };
+  ttCombine: false, ttCube: false, ttStack: false, ttAlong: false, ttAlign: false, ttKaleido: false, ttCubeSet: 0 };
 /** Exclusive groups: the four hexagon kinds (by their sides), and the heart, circles and walls. */
 export const TT_GROUPS = [['ttTri', 'ttRegular', 'ttMirror', 'ttDiagonal'], ['ttHeart', 'ttCircles', 'ttWalls']];
 /** Flip toggle k in view (changed in place). Within a group one is on at a time; with Combine, the last two turned on (order: the keys
  *  in the order they were turned on, kept by the caller). Combine off returns each group to its last one. Stack and Along exclude
- *  each other. */
+ *  each other, and Align (with the mirror and diagonal hexagons) excludes both. */
 export function ttToggle(view, k, order = []) {
   view[k] = !view[k];
   const G = TT_GROUPS.find((g) => g.includes(k));
@@ -228,7 +233,77 @@ export function ttToggle(view, k, order = []) {
     const on = g.filter((x) => view[x]);
     if (on.length > 1) { const last = [...order].reverse().find((x) => on.includes(x)) ?? on[0]; for (const x of on) if (x !== last) view[x] = false; }
   }
-  if (k === 'ttStack' && view.ttStack) view.ttAlong = false;
-  if (k === 'ttAlong' && view.ttAlong) view.ttStack = false;
+  if (k === 'ttStack' && view.ttStack) view.ttAlong = view.ttAlign = false;
+  if (k === 'ttAlong' && view.ttAlong) view.ttStack = view.ttAlign = false;
+  if (k === 'ttAlign' && view.ttAlign) view.ttStack = view.ttAlong = false;
   return view;
+}
+
+// ---- the central hexagons by cube (DICTO 2026-12-09: "the 2 long and 4 short networks less noisy"). Study:
+// k-research studies/2026-12-09-frustruus-cube-dodeca (tension.py): the 30 diagonal-hexagon planes are exactly the diagonal mirror
+// planes of the five cubes inscribed in the dodecahedron, 6 per cube; the 15 mirror hexagons lie in the dodecahedron's mirror planes,
+// which are the five cubes' face-parallel mirror planes, 3 per cube. Checked in tests/unit/roof-truncated-triangles.test.mjs. ----
+/** The cubes' colours, labels only (muted, neutral: no solid's app colour), cube 1 first. The reference cube's edges: one grey. */
+export const CUBE_SET_COLOURS = [0xb5926b, 0x7e8a8f, 0xa8766e, 0x8d8a64, 0x6b625a];
+export const CUBE_REF_EDGE = 0x9a948a;
+let cubesCache = null;
+/** The five cubes inscribed in the dodecahedron (h = 1/φ), Euclid's cube (corners (±1, ±1, ±1)) first: each is 4 of the 10
+ *  three-fold axes at mutual angle arccos(1/3) (its diagonals). [{ axes, corners (8), edges (12 pairs of points), faceNormals (3, the
+ *  edge directions: normals of its face-parallel mirrors), diagonalNormals (6, (e_i ± e_j)/√2: normals of its diagonal mirrors) }] */
+export function fiveCubes() {
+  if (cubesCache) return cubesCache;
+  const A = TT_AXES, ok = (i, j) => Math.abs(Math.abs(dot(A[i], A[j])) - 1 / 3) < 1e-9, sets = [];
+  for (let a = 0; a < 10; a++) for (let b = a + 1; b < 10; b++) for (let c = b + 1; c < 10; c++) for (let d = c + 1; d < 10; d++) {
+    const s = [a, b, c, d]; if (s.every((i) => s.every((j) => i === j || ok(i, j)))) sets.push(s);
+  }
+  const euclid = sets.findIndex((s) => s.every((i) => A[i].every((x) => Math.abs(Math.abs(x) - 1 / R3) < 1e-12))); // corners (±1, ±1, ±1)
+  const ordered = [sets[euclid], ...sets.filter((_, i) => i !== euclid)];
+  return (cubesCache = ordered.map((axes) => {
+    const corners = axes.flatMap((i) => [scale(A[i], R3), scale(A[i], -R3)]), edges = [], dirs = [];
+    for (let i = 0; i < 8; i++) for (let j = i + 1; j < 8; j++) if (Math.abs(Math.hypot(...sub(corners[i], corners[j])) - 2) < 1e-9) {
+      edges.push([corners[i], corners[j]]);
+      const e = scale(sub(corners[j], corners[i]), 0.5);
+      if (!dirs.some((x) => Math.abs(Math.abs(dot(x, e)) - 1) < 1e-9)) dirs.push(e);
+    }
+    const diagonalNormals = [];
+    for (let i = 0; i < 3; i++) for (let j = i + 1; j < 3; j++) for (const s of [1, -1]) diagonalNormals.push(unit(add(dirs[i], scale(dirs[j], s))));
+    return { axes, corners, edges, faceNormals: dirs, diagonalNormals };
+  }));
+}
+/** Which cube a central hexagon belongs to: the cube with a mirror plane in the hexagon's plane (diagonal hexagons: a diagonal mirror;
+ *  mirror hexagons: a face-parallel mirror), or −1. */
+export function hexagonCube(x) {
+  const par = (n) => Math.abs(Math.abs(dot(n, x.normal)) - 1) < 1e-9;
+  return fiveCubes().findIndex((c) => (x.kind === 'diagonal' ? c.diagonalNormals : c.faceNormals).some(par));
+}
+/** The six five-fold axes: the directions of the face centres of this dodecahedron (corners (0, ±φ, ±1/φ) cyclic), which are
+ *  (0, ±1, ±φ) and cyclic, one of each ± pair (checked against the pentagons' centres in the tests). */
+export const FIVE_AXES = [[0, 1, PHI], [0, -1, PHI], [1, PHI, 0], [-1, PHI, 0], [PHI, 0, 1], [PHI, 0, -1]].map(unit);
+/** Align (DICTO 2026-12-09: "I halved the clutter by aligning along the long hexagon of overall shape"): the direction that sees the
+ *  most of the shown central hexagons edge-on (its plane contains the direction). Candidates, in this order (the first wins a tie):
+ *  the shown cubes' edge directions (the long sides' direction, pentagon diagonals = cube edges), their diagonals (three-fold axes),
+ *  the five-fold axes, their face diagonals. hexes: [{ normal }]; cubeSet: 0..4 or 'all'. Returns { dir, family, count, of, counts }
+ *  (counts: the best count in each family). Exact counts (tests): diagonal, one cube: edge 2, diagonal 3, five-fold 0, face diagonal 1
+ *  of 6; all five: 2, 6, 0, 1 of 30. Mirror, one cube: 2, 0, 1, 1 of 3; all five: 2, 3, 5, 1 of 15. */
+export function ttAlign(hexes, cubeSet) {
+  const C = cubeSet === 'all' ? fiveCubes() : [fiveCubes()[cubeSet]];
+  const fams = [['edge', C.flatMap((c) => c.faceNormals)], ['three', C.flatMap((c) => c.axes.map((i) => TT_AXES[i]))], ['five', FIVE_AXES], ['faceDiag', C.flatMap((c) => c.diagonalNormals)]];
+  const on = (d) => hexes.filter((x) => Math.abs(dot(x.normal, d)) < 1e-9).length;
+  let best = null; const counts = {};
+  for (const [family, D] of fams) for (const d of D) {
+    const count = on(d);
+    counts[family] = Math.max(counts[family] ?? 0, count);
+    if (!best || count > best.count) best = { dir: d, family, count };
+  }
+  return { ...best, of: hexes.length, counts };
+}
+/** The kaleidoscope (DICTO 2026-12-09: "for the 4 long 2 short it shows four pentagons each divided by 10"): the 15 mirror planes cut
+ *  each of the 12 pentagons into 10 triangles (its centre, a corner, the midpoint of an edge at that corner): 120 congruent triangles,
+ *  one for each of the 120 symmetries (the Möbius triangles of the icosahedral group). [{ face, polygon: [centre, corner, midpoint] }] */
+export const KALEIDO_EDGE = 0x8a8478;
+export function kaleidoscopeTriangles() {
+  return dodecaPentagons().flatMap((f, face) => {
+    const c = centroid(f);
+    return f.flatMap((a, i) => { const b = f[(i + 1) % 5], m = scale(add(a, b), 0.5); return [{ face, polygon: [c, a, m] }, { face, polygon: [c, b, m] }]; });
+  });
 }
