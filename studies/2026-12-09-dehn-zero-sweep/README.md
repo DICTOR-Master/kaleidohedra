@@ -1,0 +1,115 @@
+# Dehn-zero sweep, part 1: the golden zonohedra, classified (DICTO 9 Dec 2026: "let's have some other Dehn zero examples that don't tile space"; then "so classify the golden zonohedra completely")
+
+With Claude (Anthropic). Exact arithmetic in Q(√5) (scripts/q5.py); all runs on the compute host; every script ends with a conditional FINAL ok.
+
+Known before this study: Dehn-zero solids that do not tile are plentiful (prisms, polycubes, the Dehn-zero tetrahedra of Chentouf–Sun,
+arXiv:2312.01654); tiles have Dehn invariant zero (Debrunner 1980). New here: a COMPLETE classification inside one natural family, the
+zonohedra on the five-fold axes of the icosahedron. Question answered: which of them have Dehn invariant zero, and which tile space.
+
+## The family
+Z(S, l) = the sum of the segments [−l_i v_i/2, l_i v_i/2] for i in S, where S is a set of at least 3 of the six five-fold axes
+v = (0, 1, ±φ), (1, ±φ, 0), (±φ, 0, 1) and l_i > 0 (two generators on one axis add up, so this is every zonotope with generators on
+five-fold axes). Equal lengths give Fedorov's four golden isozonohedra and their rhombohedra: the prolate and oblate golden rhombohedra (3
+axes), Bilinski's dodecahedron (4), Fedorov's rhombic icosahedron (5), Kepler's rhombic triacontahedron (6). The rhombic enneacontahedron
+is NOT in the family (its 10 zones are the three-fold axes).
+Listed members: lengths 1 or φ, up to rotation, reflection and scale: 28 (3 axes: 6; 4 axes: 8; 5 axes: 7; 6 axes: 7). The theorem
+holds for ALL positive lengths: dihedral angles depend only on the axes, and no proof below uses lengths.
+
+## Theorem
+Among the zonohedra whose generators lie on the six five-fold axes of the icosahedron (any number ≥ 3 of axes, any positive lengths):
+(1) every one has Dehn invariant zero;
+(2) those on 3 or 4 axes (golden parallelepipeds, Bilinski type) tile space by translations;
+(3) those on 5 axes (rhombic icosahedron type) and on 6 axes (rhombic triacontahedron type) do not tile space by congruent copies (mirror
+copies allowed, periodic or not).
+So the Dehn-zero non-tilers of the family are exactly the members on 5 or 6 axes; on equal lengths: the rhombic icosahedron and the
+rhombic triacontahedron.
+
+### Proof
+(0) No three of the six axes are coplanar (checked), so every face is a parallelogram on two axes and the belt of axis g has 2(k − 1) faces
+(k = number of axes). Projected along a five-fold axis g, the other five axes fall on five lines at 36° to each other (the five-fold
+rotation about g), so the belt of g projects to a polygon with edge directions among those lines and every dihedral angle at an edge
+parallel to g is a multiple of 36° (checked exactly: cos² in Q(√5) and the sign, every edge of all 28 members).
+(1) Every dihedral angle is a rational multiple of π, so D = Σ length ⊗ angle = 0. (Also classical: a zonotope dissects into
+parallelepipeds.)
+(2) A zonotope tiles by translates iff every belt has 4 or 6 faces (Venkov 1954, McMullen 1980). k = 3, 4: belts of 4, 6.
+(3) k = 6: every belt is a decagon with all angles 144°. Round a generic point of an edge the other pieces fill 216° with lune tips
+(angles of the piece) and 180° (a point inside a face); 216 is no sum of 144s and 180s, so no edge point exists: no tiling (the local
+edge-angle count, Chentouf–Sun Prop. 2.3).
+k = 5: each belt is an octagon with angles 144, 144, 144, 108 (twice): per piece, in every zone, 2 edges at 108° and 6 at 144°, all of
+that zone's length. Then 360 − 108 = 252 = 108 + 144 and 360 − 144 = 216 = 108 + 108 are the only fillings (no 180), so every generic edge
+point of a tiling is surrounded by exactly three pieces with angles 108, 108, 144, each with an edge on that line. Edge balance: let N(R)
+be the number of pieces meeting the ball of radius R, d the diameter, a the sum of the zone lengths. The 144° edge points of pieces inside
+B_R each carry two 108° tips of pieces meeting B_(R+d), and each 108° point carries one 144° tip, so 2a·N(R + d) ≥ 2 · 6a·N(R − d),
+i.e. N(R + d) ≥ 6 N(R − d) for every R: exponential growth, against N(R) = O(R³). No tiling. ∎
+
+Controls (through the same code): cube (6 faces, 90°, 24 heptahedra, 1 kind) and RD (12 faces, 120°, 48, 1) pass the local test and tile;
+the RT reproduces study 2026-12-08-rt-pyramid (144° only; 120 heptahedra, 1 kind, 60 + 60); the three-axis members split into exactly two
+line classes, prolate (angles 72, 108) and oblate (36, 144).
+
+## Classification table (scripts/golden_zono.py, logs/golden_zono.log, data/golden_zonohedra.json; FINAL ok)
+Axes a–f are the six five-fold axes in the order above; lengths along them. Dehn: zero for all 28 (every angle a multiple of 36°).
+Heptahedral cut: coned from the centre, each face split at its centre, each cone cut as in #126 (pieces = 4 × faces); kinds by the
+exact Gram matrix (mirror images together); every kind of every member is chiral, in equal numbers of both hands.
+
+| # | member | axes | lengths | faces | dihedral angles | tiles? | proof | heptahedral cut (pieces, kinds) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | prolate golden rhombohedron | a b c | 1 1 1 | 6 | 72, 108 | yes | translations (parallelepiped) | 24, 2 (12 + 12) |
+| 2 | prolate type | a b c | 1 1 φ | 6 | 72, 108 | yes | translations | 24, 6 |
+| 3 | prolate type | a b c | 1 φ φ | 6 | 72, 108 | yes | translations | 24, 6 |
+| 4 | oblate golden rhombohedron | a b e | 1 1 1 | 6 | 36, 144 | yes | translations | 24, 2 |
+| 5 | oblate type | a b e | 1 1 φ | 6 | 36, 144 | yes | translations | 24, 6 |
+| 6 | oblate type | a b e | 1 φ φ | 6 | 36, 144 | yes | translations | 24, 6 |
+| 7 | Bilinski's dodecahedron | a b c d | 1 1 1 1 | 12 | 72, 108, 144 | yes | translations (belts of 6) | 48, 6 |
+| 8 | Bilinski type | a b c d | 1 1 1 φ | 12 | 72, 108, 144 | yes | translations | 48, 12 |
+| 9 | Bilinski type | a b c d | 1 φ 1 1 | 12 | 72, 108, 144 | yes | translations | 48, 12 |
+| 10 | Bilinski type | a b c d | 1 1 φ φ | 12 | 72, 108, 144 | yes | translations | 48, 6 |
+| 11 | Bilinski type | a b c d | φ φ 1 1 | 12 | 72, 108, 144 | yes | translations | 48, 6 |
+| 12 | Bilinski type | a b c d | 1 φ 1 φ | 12 | 72, 108, 144 | yes | translations | 48, 24 |
+| 13 | Bilinski type | a b c d | 1 φ φ φ | 12 | 72, 108, 144 | yes | translations | 48, 12 |
+| 14 | Bilinski type | a b c d | φ φ 1 φ | 12 | 72, 108, 144 | yes | translations | 48, 12 |
+| 15 | rhombic icosahedron (Fedorov) | a b c d e | 1 1 1 1 1 | 20 | 108, 144 | NO | edge balance (1 : 3 vs 2 : 1) | 80, 4 (20 each, 10 + 10) |
+| 16 | rhombic icosahedron type | a b c d e | 1 1 1 1 φ | 20 | 108, 144 | NO | edge balance | 80, 20 |
+| 17 | rhombic icosahedron type | a b c d e | 1 1 1 φ φ | 20 | 108, 144 | NO | edge balance | 80, 20 |
+| 18 | rhombic icosahedron type | a b c d e | 1 1 φ φ 1 | 20 | 108, 144 | NO | edge balance | 80, 20 |
+| 19 | rhombic icosahedron type | a b c d e | 1 1 φ φ φ | 20 | 108, 144 | NO | edge balance | 80, 20 |
+| 20 | rhombic icosahedron type | a b c d e | 1 φ φ 1 φ | 20 | 108, 144 | NO | edge balance | 80, 20 |
+| 21 | rhombic icosahedron type | a b c d e | 1 φ φ φ φ | 20 | 108, 144 | NO | edge balance | 80, 20 |
+| 22 | rhombic triacontahedron (Kepler) | a–f | 1 1 1 1 1 1 | 30 | 144 | NO | local test (216) | 120, 1 (60 + 60) |
+| 23 | RT type | a–f | 1 1 1 1 1 φ | 30 | 144 | NO | local test | 120, 6 |
+| 24 | RT type | a–f | 1 1 1 1 φ φ | 30 | 144 | NO | local test | 120, 15 |
+| 25 | RT type | a–f | 1 1 1 φ φ φ | 30 | 144 | NO | local test | 120, 10 |
+| 26 | RT type | a–f | 1 1 φ φ 1 φ | 30 | 144 | NO | local test | 120, 10 |
+| 27 | RT type | a–f | 1 1 φ φ φ φ | 30 | 144 | NO | local test | 120, 15 |
+| 28 | RT type | a–f | 1 φ φ φ φ φ | 30 | 144 | NO | local test | 120, 6 |
+
+Heptahedral rescue of the non-tilers: each is built from #126 heptahedra (plus vertex stars, filled by the shell rule as in the RT study),
+and each heptahedron fills space on its own (#126 main theorem). Rhombic icosahedron: 80 heptahedra of 4 kinds, every kind chiral,
+10 + 10 of each. RT types with φ lengths: 6, 10 or 15 kinds, all chiral.
+
+## Prior art (searched 9 Dec 2026; library first, then web; "new" means only "not found in the sources checked")
+Opened: Grünbaum, "The Bilinski dodecahedron and assorted parallelohedra, zonohedra, monohedra, isozonohedra and otherhedra" (2010, library
+PDF): Fedorov's enumeration of the golden isozonohedra (T, F, B, Ho, Ha), zone deletion T → F → B → rhombohedra; B is a parallelohedron.
+Hafner–Zitko, Visual Mathematics 4(2) 2002 (library saved copy): the two rhombohedra and Bilinski's dodecahedron "can fill the space"
+(Fedorov parallelohedra); RT only an open aggregation. Wikipedia "Rhombic icosahedron", MathWorld "Rhombic Icosahedron": no dihedral angles,
+no tiling statement. Chentouf–Sun arXiv:2312.01654 (local edge-angle test, Prop. 2.3; credited). Web searches (rhombic icosahedron
+space-filling / does not tile / isometries): vZome packings of rhombic icosahedra with filler cells only.
+Link-only (not opened): Shephard, "Space-filling zonotopes", Mathematika 21 (1974); McMullen, "Convex bodies which tile space by
+translation", Mathematika 27 (1980); Coxeter 1962 (zonohedra by projective diagrams); Bilinski 1960 (Über die Rhombenisoeder).
+Classical: not tiling by TRANSLATIONS for 5 and 6 axes (Venkov–McMullen; Fedorov's five parallelohedra); the RT does not tile (144°).
+Not found in the sources checked: the statement that the rhombic icosahedron (and its unequal-length relatives) does not tile space by
+congruent copies, the edge-balance proof, the complete classification of the five-fold-axis zonohedra by Dehn invariant and tiling, and
+the heptahedral cuts.
+Library fault found: papers/MANIFEST.json, entry Hafner-Zitko-2002, "why_it_matters" says the rhombic icosahedron fills space; the source
+says the first three of its list (prolate and obtuse rhombohedra, Bilinski's dodecahedron) do. Not edited here (reported).
+
+## Not done in this part (the rest of the sweep, queued)
+Centre pyramids of the golden zonohedra; zonohedra mixing five-fold with three- or two-fold axes; DICTO's own solids (app registry,
+Aequi, heptahedral-sphere pit pieces). No other Dehn-zero non-tilers are claimed here.
+
+## Files
+scripts: q5.py (Q(√5)), golden_zono.py (classification, controls), figs.py (scenes, house three.js renderer), shots.sh (Playwright frames),
+compose.py (card); logs: golden_zono.log, figs.log, compose.log; data: golden_zonohedra.json (every member: axes, lengths, faces, zones,
+angles, belts, local test, lengths per angle, verdict, proof, heptahedral kinds); renders/cards/golden-zonohedra.png (= Documents/
+papers-to-read/RENDER-dehn-zero-nontilers-0912.png). Not committed (regenerated by the scripts): data/golden_zonohedra_geo.pkl,
+renders/html, renders/shots.
+Run order (compute host): golden_zono.py, figs.py, `PLAYWRIGHT_DIR=… ./shots.sh family`, compose.py.
