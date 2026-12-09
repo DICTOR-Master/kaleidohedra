@@ -51,7 +51,7 @@ for k, head in groups:
               f(19 * K), MUTE, cell + gap - 6 * K)
     y += cell + lab_h
 x = 80 * K
-for col, t in [(KIND[1], 'tiles space'), (KIND[9], 'Dehn invariant zero, does not tile')]:
+for col, t in [(KIND[1], 'tiles space'), (KIND[9], 'does not tile')]:
     x = swatch(d, x, y + 10 * K, hexrgb(col), t, f(22 * K))
 ok &= x <= W
 save(im, 'fig-family.png', Hh, W)

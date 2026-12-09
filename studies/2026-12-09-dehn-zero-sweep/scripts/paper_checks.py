@@ -5,6 +5,7 @@
 #  (B) Angle arithmetic of the local filling lemma: non-negative integer solutions of
 #      216 = 108 a + 144 b + 180 c  ->  only (2, 0, 0);   252 = 108 a + 144 b + 180 c  ->  only (1, 1, 0);   216 = 144 b + 180 c -> none.
 #  (C) Constants of the ball count: 6^m > (m + 2)^3 first at m = 3 (216 > 125).
+#  (E) Orbits: the 20 triples of axes, two orbits of 10 (a b c prolate, a b e oblate); 4- and 5-sets one orbit each.
 #  (D) Belt angles from (A): k - 1 of the five line directions mod 180, sorted, give exterior angles = gaps; for k = 5 the gaps are
 #      36, 36, 36, 72 for every choice (interior 144, 144, 144, 108, each twice round the octagon); k = 6: all 36 (144).
 import itertools, os, sys
@@ -42,4 +43,29 @@ for k in (3, 4, 5, 6):
     print(f'  k = {k}: interior belt angles (half the belt) {sorted(res)}')
     if k == 5: check(res == {(108, 144, 144, 144)}, 'k = 5: every belt octagon has angles 144, 144, 144, 108 (twice)')
     if k == 6: check(res == {(144,) * 5}, 'k = 6: every belt decagon has all angles 144')
+# (E) the 20 triples of axes fall into two orbits of 10 under the rotations of the icosahedron (group built as in golden_zono.py)
+from q5 import matmul, matvec, cross, det3, vkey
+h = Fr(1, 2); iphi = PHI - 1
+Pm = ((Z0, Z0, ONE), (ONE, Z0, Z0), (Z0, ONE, Z0)); Dm = ((ONE, Z0, Z0), (Z0, -ONE, Z0), (Z0, Z0, -ONE))
+Mm = ((Q5(h), -PHI * h, iphi * h), (PHI * h, iphi * h, Q5(-h)), (iphi * h, Q5(h), PHI * h))
+I3 = ((ONE, Z0, Z0), (Z0, ONE, Z0), (Z0, Z0, ONE)); QS = ((ONE, Z0, Z0), (Z0, Z0, ONE), (Z0, ONE, Z0)); Mm = matmul(QS, matmul(Mm, QS))
+mk = lambda A: tuple(vkey(r) for r in A)
+Gd = {mk(I3): I3}; fr = [I3]
+while fr:
+    nf = []
+    for A in fr:
+        for B in (Pm, Dm, Mm):
+            C = matmul(A, B)
+            if mk(C) not in Gd: Gd[mk(C)] = C; nf.append(C)
+    fr = nf
+line_of = lambda v: next(j for j, u in enumerate(AX) if all(x == Z0 for x in cross(u, v)))
+perms = [tuple(line_of(matvec(A, v)) for v in AX) for A in Gd.values()]
+orb = {}
+for T in itertools.combinations(range(6), 3):
+    orb.setdefault(min(tuple(sorted(p[i] for i in T)) for p in perms), []).append(T)
+check(len(Gd) == 60 and sorted(len(v) for v in orb.values()) == [10, 10], f'60 rotations; the 20 triples of axes: orbits of sizes {sorted(len(v) for v in orb.values())}')
+check(any((0, 1, 2) in v and (0, 1, 4) not in v for v in orb.values()), 'triples a b c and a b e lie in different orbits (prolate, oblate)')
+for k in (4, 5):
+    o = {min(tuple(sorted(p[i] for i in T)) for p in perms) for T in itertools.combinations(range(6), k)}
+    check(len(o) == 1, f'{k}-sets of axes: one orbit')
 print('FINAL ok' if ok else 'FINAL FAIL')

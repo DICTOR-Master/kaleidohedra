@@ -126,3 +126,9 @@ of 20; data/paper_figs.json), shots via `PLAYWRIGHT_DIR=… ./shots.sh paper`, s
 cards fig-family.png, fig-angles.png with the belt octagon drawn from exact coordinates and its angles asserted, fig-cut.png). Python on the
 compute host: a venv with numpy and PIL. Card golden-zonohedra.png: wording corrected (a heptahedron fills space with its mirror image,
 not alone).
+Draft 4 (referee report, 9 Dec): paper_checks.py also checks the axis orbits (20 triples: two orbits of 10, a b c prolate, a b e oblate;
+4- and 5-sets one orbit each). Credit correction found on reading Chentouf–Sun (arXiv:2312.01654) Section 2.3: their Proposition 2.11 /
+Lemma 2.12 are the edge-length count by configurations (with linear programming); our edge balance is that method applied to the rhombic
+icosahedron with explicit constants, credited so. The local edge observation is theirs after Sommerville 1922 (Section 2), not Prop. 2.3.
+Dehn invariant zero of every zonohedron is classical (parallelepiped dissection; Wikipedia "Dehn invariant"). Heptahedron kinds are exact
+congruence classes over all pieces (golden_zono.py hepta_cut), not orbit counts. Edge length of a generator: l·√(φ + 2).

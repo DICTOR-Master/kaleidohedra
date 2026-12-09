@@ -14,4 +14,8 @@
   ok   k = 5: every belt octagon has angles 144, 144, 144, 108 (twice)
   k = 6: interior belt angles (half the belt) [(144, 144, 144, 144, 144)]
   ok   k = 6: every belt decagon has all angles 144
+  ok   60 rotations; the 20 triples of axes: orbits of sizes [10, 10]
+  ok   triples a b c and a b e lie in different orbits (prolate, oblate)
+  ok   4-sets of axes: one orbit
+  ok   5-sets of axes: one orbit
 FINAL ok
