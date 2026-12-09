@@ -1325,6 +1325,25 @@
    "notes": [
     "1368 placements (936 tilted); three jobs; edge pair + dot key; stretched: dot alone, no linear map replaces it; Theorem 6 rigidity with Lean core (12 theorems); real metals mapped; heptahedra 1/3/3 shapes; Bain/NW/KS; arrow alone not faithful (withdrawn)."
    ]
+  },
+  "134": {
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part II: The Hexahedra. All Twenty-Six Rebuilt Families Fill Space for Every Value of Their Parameters, Machine-Checked; One Wrong Edge Count, and the Sixteen-Faced Space-Filler as Described Does Not Fill Space",
+   "doi": "24992920",
+   "doi_v1": "24992921",
+   "date": "2026-12-09",
+   "version": 1,
+   "notes": [
+    "Published 9 Dec 2026 (Version 1, 10.5281/zenodo.24992921; concept 10.5281/zenodo.24992920; folder papers/2026-12-09-goldberg-revisited-part2; study 2026-12-05-goldberg-revisited (README Hexahedra section, LEAN.md Part II sections, data/hexahedra.json, hexahedra-run.log, figs_part2_*.py)). DICTO 9 Dec 'goldberg read ok great figures'; status-box decisions (a)-(d) as proposed (6-XX-0 marked inside Theorem 1; Prop 4 in this Part; Corollary 5 kept; subtitle).",
+    "Results: Theorem 1: every member of all twenty-six rebuilt hexahedra families (Goldberg 1977 6-I to 6-XX, 1980 6-XXI, and our reconstruction 6-XX-0) fills space under the strict FillsSpace definition of Part I, Lean 4 + Palomar comparator with three kernels; 6-XX-1, 6-XX-2 not reconstructable from the text. Theorem 2 / Table 3: 108 checks of the table against the constructions, 106 agree, 2 differ (6-XIV has 11 edges not 12, and its V = E - 4); text: six misstatements and two narrower scopes; 6-X caption '1/3 of cube' is right (600 dpi). Proposition 3: the seven-faced parts of the 16-faced space-filler are halves of the rhombohedron (-1,1,1),(1,-1,1),(1,1,-1); 6-XIII, 6-XIV are 6-VII, 6-VIII of it; (6-XIII)+(6-XIV) = a 5-IV. Proposition 4: the 16-faced solid with cap height 1/3 as printed has nonzero Dehn invariant (volume 73/9), so does not fill space; with height 1/4 it is the Voronoi cell of diamond (triakis truncated tetrahedron). Corollary 5: the TRD hexahedron is Goldberg's 6-II-0 (p, q, s = sqrt3/6, 1/2, sqrt2/2). Proposition 6: exact certificates with directly congruent copies and Dehn invariant zero for one member of each family; 10 chiral, 16 achiral.",
+    "Lean entry: https://github.com/DICTOR-Master/goldberg-revisited-part2-lean, commit a9f5b48cf3efc11eb574263cf9966983918ac1b3 (a9f5b48), 26 compared theorems (GoldbergRevisited.Hexahedra.goldberg6I ... goldberg6XXI _fillsSpace); release gate hexa-release-gate 9 Dec (fresh clone: metadata parser ok, Palomar source rules ok, build 266 s, peak 12.8 GB process / 20.9 GB cgroup, 26/26 standard axioms, comparator three kernels, controls rejected). Not in Lean: direct copies, mirror-only members, 6-III k >= X/m, fractions/edge counts, Theorem 2, Props 3 (except goldberg6XIII_eq), 4, Cor 5, Dehn invariants.",
+    "Palomar: ready, not submitted (DICTO posts the short note after CI is green; full block PALOMAR-BLOCK.md in the paper folder)."
+   ],
+   "lean": {
+    "repository": "https://github.com/DICTOR-Master/goldberg-revisited-part2-lean",
+    "commit": "a9f5b48cf3efc11eb574263cf9966983918ac1b3",
+    "compared_theorems": 26,
+    "palomar": "ready, not submitted"
+   }
   }
  },
  "strands": [
@@ -13548,7 +13567,8 @@
    "#44 next version (DICTO 6 Dec, decision 4 on #129): the cube's centre pyramid is the member r, s = 1, 0 of Goldberg's 5-III (Goldberg 1972 p. 441: 'exploding a cube from its center into six square pyramids'); credit Goldberg at the Main theorem and cite #129 (Lean goldberg5III_one_zero, cubePyramid_fillsSpace)"
   ],
   "#129 Goldberg Revisited Part I": [
-   "next version (DICTO 6 Dec, decision 3): Goldberg's later space-filling pentahedra (5-XV, 1977 p. 106 / 1976 p. 520; the five-faced half of the diamond-seven, 1976 p. 523); Palomar id at the next real version only"
+   "next version (DICTO 6 Dec, decision 3): Goldberg's later space-filling pentahedra (5-XV, 1977 p. 106 / 1976 p. 520; the five-faced half of the diamond-seven, 1976 p. 523); Palomar id at the next real version only",
+   "cite Part II (#134, DICTO DOI 10.5281/zenodo.24992921) for 5-II-1 = half of 6-II-1 and the TRD trapezoid pyramid = 5-II-0 as the half of the TRD hexahedron = 6-II-0 (#134 Corollary 5); Palomar id PALOMAR-2026-12-06-000062 (9 Dec 2026, #134 release)"
   ]
  },
  "waiting": [
@@ -13965,6 +13985,14 @@
    "doi": "10.5281/zenodo.24989400",
    "concept": "10.5281/zenodo.24962888",
    "adds": "rigidity theorem, placement census, edge mark; keyed-stackings Lean entry"
+  },
+  {
+   "date": "2026-12-09",
+   "paper": "#134 Goldberg's Space-Fillers Revisited, Part II: The Hexahedra",
+   "version": 1,
+   "doi": "10.5281/zenodo.24992921",
+   "concept": "10.5281/zenodo.24992920",
+   "adds": "new paper: all 26 rebuilt hexahedra fill space (Lean), table/text checked (6-XIV 11 edges, six misstatements), 16-faced solid as printed does not fill space, TRD hexahedron = 6-II-0"
   }
  ],
  "status_box": [

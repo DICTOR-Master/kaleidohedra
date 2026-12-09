@@ -769,3 +769,14 @@ FINAL ok.
 **Not done in this run:** the DICTO geometry library copy (its `lib/GoldbergRevisited/Statement.lean` and Part I
 files carry uncommitted edits from other work; the merged Statement.lean is not copied over them until those are
 settled); the paper draft (after DICTO sees the result).
+
+## Part II release (9 Dec 2026, paper #134)
+
+Release metadata added to the local entry (README, formalization.yaml v0.4, CI workflow and `docbuild/` as Part I's,
+same package name `GoldbergRevisited` and identical manifests; `scripts/gen_certs.py`, `hexa_certs.py`), history
+squashed to one release commit `a9f5b48` (local history kept on the host branch `local-history`), pushed as the public
+repository DICTOR-Master/goldberg-revisited-part2-lean. Gate `hexa-release-gate` (fresh clone of a9f5b48): Palomar
+metadata parser and source rules ok; clean build 266 s (largest process 12.8 GB); 26/26 standard axioms; comparator
+453 s, con-ron (45,977 declarations), NanoDa, Lean kernel accept; controls (6-XI `m < 2`; 6-VI corner moved) rejected;
+compare_statements FINAL ok; six expected-fail files fail; clone clean. FINAL ok. Palomar block:
+`papers/2026-12-09-goldberg-revisited-part2/PALOMAR-BLOCK.md` (not submitted).

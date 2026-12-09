@@ -1,0 +1,90 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "version": "1",
+ "publication_date": "2026-12-09",
+ "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part II: The Hexahedra. All Twenty-Six Rebuilt Families Fill Space for Every Value of Their Parameters, Machine-Checked; One Wrong Edge Count, and the Sixteen-Faced Space-Filler as Described Does Not Fill Space",
+ "description": "<p>Michael Goldberg's table of the known convex space-filling hexahedra (1977) has twenty-eight symbols, most of them families with free parameters, and he added a twenty-ninth in 1980. We rebuilt twenty-six distinct pieces exactly, all from his constructions except one marked reconstruction (6-XX-0); 6-XX-1 and 6-XX-2 cannot be rebuilt from the text. We prove in Lean 4 with Mathlib, under a strict definition of filling space, that every member of every one of the twenty-six families fills space; Palomar's comparator, run with three independent kernels, accepts the statements and proofs. Checked against the constructions, the table holds except one printed edge count (6-XIV has 11 edges, not 12); the text has six misstatements. One of them, the cap height of his sixteen-faced space-filler, gives as printed a solid with nonzero Dehn invariant, which does not fill space; with height 1/4 it is the Voronoi cell of the diamond structure.</p><p>Every construction is Goldberg's, except 6-XX-0. We found no earlier machine-checked proof that his hexahedra fill space, and no published correction of his table or text, in the sources checked.</p><p>Lean 4 / Mathlib entry (26 compared theorems): https://github.com/DICTOR-Master/goldberg-revisited-part2-lean, commit a9f5b48 (fixed).</p><p>Paper #134 of DICTO's series, Part II of Goldberg's Space-Fillers Revisited (Part I: DICTO DOI 10.5281/zenodo.24885696). Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
+ "keywords": [
+  "DICTO",
+  "space-filling polyhedra",
+  "hexahedra",
+  "Goldberg",
+  "tilings",
+  "Lean 4",
+  "Mathlib",
+  "formal verification",
+  "Palomar",
+  "Dehn invariant",
+  "diamond Voronoi cell"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C22: Tilings in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 68V20: Formalization of mathematics in connection with theorem provers",
+   "identifier": "https://zbmath.org/classification/?q=cc:68V20",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/goldberg-revisited-part2-lean/tree/a9f5b48cf3efc11eb574263cf9966983918ac1b3",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.24885696",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF00181585",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF00150781",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF00181180",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23731359",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24389006",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ]
+}
