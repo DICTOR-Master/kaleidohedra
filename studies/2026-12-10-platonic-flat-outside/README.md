@@ -22,3 +22,14 @@ Exact volumes (cube edge 2): tetrahedron (O, F, A, B) 1/3; DICTO heptahedron 8/2
 4. Other scales, edge test (scripts/cube_edges.py): the cube heptahedron's dihedral angles are 45° (×1), 60° (×2), 90° (×7), 120° (×4), 135° (×1); the face star's 45° (×4), 120° (×4); the corner star's 90° (×6), 120° (×3). Every star edge angle is a sum of heptahedron angles (45 = 45; 90 = 90 or 45 + 45; 120 = 120 or 60 + 60), so no angle forbids a dissection at any scale. Constraint for a search: the heptahedron has a single 45° edge, so each 45° edge of the face star is lined by heptahedra placed with that edge on it. Status: OPEN; next would be an exact placement search, N copies at s = (1/(6N))^(1/3) (face star), N up to ~12.
 PARKED (DICTO 10 Dec: "it's a moot point as the cube builds itself at any scale without heptahedra"): no placement search; the cube divides into smaller cubes at any scale, so the question has no practical use.
 Renders: RENDER-platonic-flat-outside-1012.png (five solids, pitted and filled), RENDER-platonic-pit-stars-1012.png (the seven star kinds with the Dehn verdicts). For: the paper/book that closes the question (DICTO to choose the home).
+
+## Version 2 corrected: pits filled to the HULL (DICTO 10 Dec: "these are smooth platonic solids though")
+The star fill above (fill S) gives back the smooth parent solid, which needs no heptahedra. The heptahedral sphere used fill H: fill the pits only up to the convex hull of the heptahedra. Same here (scripts/hullfill.py, FINAL ok; heptahedra + pit pieces = hull, remainder < 1e-13; render RENDER-platonic-hull-fill-1012.png, scripts/hullfill_render.py):
+
+| solid | heptahedra | hull (corners, faces) | pit pieces (kinds) | pits, share of volume |
+| dodecahedron | 60 | 60, 32 | 32 (12 + 20) | 9.94% |
+| icosahedron | 20 | 60, 32 (truncated icosahedron, #126 §3) | 12 (1): 6 corners, 6 faces | 5.29% |
+| cube | 24 | 24, 14 | 14 (6 + 8) | 6.49% |
+| tetrahedron | 4 | 16, 16 | none: the body is already convex | 0 |
+| octahedron | 8 | 24, 14 | none: the body is already convex | 0 |
+Fill H is the version for the app option (now.md item 10(e)); the star-fill card is kept as the first draft.
