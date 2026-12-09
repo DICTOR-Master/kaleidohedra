@@ -84,7 +84,9 @@ def section_panel(d, x, y, pw, secs, cols, expect, gapdirs=None):
     allp = np.vstack([np.array(s) for s in secs]); s = 0.42 * pw / np.abs(allp).max(); cx, cy = x + pw / 2, y + pw / 2
     found = []; labels = []
     for sec, col in zip(secs, cols):
-        pts = [(cx + s * p[0], cy - s * p[1]) for p in sec]; d.polygon(pts, fill=col, outline=BG); d.line(pts + [pts[0]], fill=(40, 34, 28), width=2 * K)
+        pts = [(cx + s * p[0], cy - s * p[1]) for p in sec]
+        check(all(x + 4 * K <= px <= x + pw - 4 * K and y + 4 * K <= py <= y + pw - 4 * K for px, py in pts), 'section polygon inside its panel')
+        d.polygon(pts, fill=col, outline=BG); d.line(pts + [pts[0]], fill=(40, 34, 28), width=2 * K)
         S = np.array(sec); i0 = int(np.argmin(np.linalg.norm(S, axis=1))); assert np.linalg.norm(S[i0]) < 1e-9
         a1 = math.degrees(math.atan2(*S[i0 - 1][::-1])); a2 = math.degrees(math.atan2(*S[(i0 + 1) % len(S)][::-1]))
         lo, hi = sorted((a1 % 360, a2 % 360)); span = hi - lo
@@ -190,7 +192,7 @@ check(len(fam) == 38 and sum(r['status'] == 'T' for r in fam) == 23, 'Theorem 3:
 cell = 230 * K; gap = 22 * K; ncol = 8; lab_h = 80 * K; head_h = 50 * K
 W = ncol * cell + (ncol - 1) * gap + 160 * K
 groups = [([2], 'two five-fold axes + one more: parallelepipeds · tile'), ([3], 'three five-fold axes + one more (4 zones) · tile'),
-          ([4], 'four five-fold axes + one more: tile only when the extra axis is the meet of two planes of five-fold axes'),
+          ([4], 'four five-fold axes + one more: tile only when the extra axis is the meet of the plane of two of the four axes with the plane of the other two'),
           ([5, 6], 'five or six five-fold axes + one more: no tiling')]
 rows_needed = sum(math.ceil(sum(r['five_fold'] in js for r in fam) / ncol) for js, _ in groups)
 Hh = 100 * K + len(groups) * head_h + rows_needed * (cell + lab_h) + 140 * K

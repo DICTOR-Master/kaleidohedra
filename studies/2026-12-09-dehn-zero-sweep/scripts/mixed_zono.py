@@ -12,7 +12,7 @@
 #  L  local test (Lemma 2; Sommerville 1922, Chentouf-Sun Section 2): for some angle a, 360 - a is no sum of angles of Z and 180s;
 #     certified: every candidate sum is an arb ball; a sum is excluded only if its ball misses the target (near-misses are KEPT, so the
 #     list of configurations is a SUPERSET of the true one, which only weakens the next test);
-#  B  edge balance in cone form (Lemma 4 of the new draft; the edge-length count of Chentouf-Sun Section 2.3, Prop. 2.11): the
+#  B  edge balance, certificate form (Lemma 5 of the draft; Chentouf-Sun Lemma 2.12, Corollary 2.13, stated there for tetrahedra): the
 #     configurations c (multisets of angles round a generic edge point, the 180s carrying no edge) give count vectors n_c over the angle
 #     classes; the zone g of Z gives z_g (number of its edges at each angle). A rational u with u.n_c <= 0 for all c, u.z_g >= 0 for all g
 #     and u.z_g > 0 for some g proves: no tiling, for ALL positive lengths (u.t = sum l_g u.z_g > 0 >= u.(any point of the cone)).
@@ -138,6 +138,32 @@ def cone_test(bz, keys, res):
             return u, C, Z
     return 'unverified', C, Z
 
+# Exact form of the angles (referee, draft 5): every dihedral angle met here is p + s*beta, tan beta = 1/phi, s in -2..2, p a multiple of
+# 18 or 30 deg; identified EXACTLY by cos^2 in Q(sqrt5) and the half (acute/obtuse) of (0, 180). Then a sum of angles and 180s equals 360
+# iff the s-parts cancel and the p-parts match (beta/pi irrational), so every kept configuration can be checked to be an exact identity.
+PH = PHI; C2B = PH * PH / (PH + 2); S2B = Q5(1) / (PH + 2); C2B2 = (PH / (PH + 2)) * (PH / (PH + 2)); S2B2 = (2 * PH / (PH + 2)) * (2 * PH / (PH + 2))
+BETA = 31.717474411461005   # degrees, atan(1/phi); used only to pick the half
+RAT = {0: Q5(1), 18: Q5(Fr(5, 8), Fr(1, 8)), 30: Q5(Fr(3, 4)), 36: Q5(Fr(3, 8), Fr(1, 8)), 45: Q5(Fr(1, 2)), 54: Q5(Fr(5, 8), Fr(-1, 8)),
+       60: Q5(Fr(1, 4)), 72: Q5(Fr(3, 8), Fr(-1, 8)), 90: Q5(0)}
+CANDS = []
+for p0, c in RAT.items():
+    for p in {p0, 180 - p0}: CANDS.append((p, 0, c))
+for p in (0, 90, 180):
+    for sg in (-2, -1, 1, 2):
+        cs = {1: C2B, 2: C2B2}[abs(sg)]; sn = {1: S2B, 2: S2B2}[abs(sg)]
+        CANDS.append((p, sg, sn if p == 90 else cs))
+def decompose(key):
+    """(p, s) with angle = p + s*beta exactly, from the exact key (cos^2, half); None if no such form"""
+    c2 = Q5(*key[0]); half = key[1]
+    hits = []
+    for p, sg, c in CANDS:
+        v = p + sg * BETA
+        if not (0 < v < 180) or c != c2: continue
+        h = 0 if abs(v - 90) < 1e-9 else (1 if v > 90 else -1)
+        if h == half: hits.append((p, sg))
+    hits = sorted(set(hits), key=lambda t: (abs(t[1]), t))
+    return hits[0] if hits else None
+
 def deg(a): return round(float(a.mid()) * 180 / float(PI.mid()), 4)
 
 def classify(vs, run_all=False):
@@ -152,6 +178,12 @@ def classify(vs, run_all=False):
     out['angles'] = [deg(vals[k]) for k in keys]; out['angle_keys'] = [str(k) for k in keys]
     fails = [k for k in keys if not res[k]]
     out['local_fails_at'] = [deg(vals[k]) for k in fails]
+    ps = {k: decompose(k) for k in keys}; out['angle_forms'] = [list(ps[k]) if ps[k] else None for k in keys]
+    if all(ps.values()):     # every kept configuration (arb could not separate it from 360) is an exact identity
+        out['configs_exact'] = all(ps[k][1] + sum(n * ps[kk][1] for n, kk in zip(sol, keys)) == 0
+                                   and ps[k][0] + sum(n * ps[kk][0] for n, kk in zip(sol, keys)) + 180 * sol[-1] == 360
+                                   for k in keys for sol in res[k])
+    else: out['configs_exact'] = None
     u, C, Z = cone_test(bz, keys, res) if not fails else (None, None, None)
     if C is not None:
         out['configs'] = [list(c) for c in C]; out['zone_vectors'] = Z
@@ -195,7 +227,7 @@ fam = sorted(fam, key=lambda c: (sum(TYPE[i] == 5 for i in c), -TYPE[[i for i in
 rows = []; geo = []
 for c in fam:
     j = sum(TYPE[i] == 5 for i in c); o = [i for i in c if TYPE[i] != 5][0]
-    r = classify(vecs(c)); r.update({'axes': list(c), 'five_fold': j, 'extra': f'{TYPE[o]}-fold', 'k': len(c)})
+    r = classify(vecs(c), run_all=True); r.update({'axes': list(c), 'five_fold': j, 'extra': f'{TYPE[o]}-fold', 'k': len(c)})
     if r['status'] != 'flat':
         # extra-axis position: how many of the five-fold axes are coplanar with it in pairs (planes through the extra axis and 2 five-folds)
         fv = [LINES[i] for i in c if TYPE[i] == 5]
@@ -207,6 +239,9 @@ for c in fam:
 st = collections.Counter((r['five_fold'], r['extra'], r['status']) for r in rows)
 print('  family counts:', dict(sorted(st.items())))
 solid = [r for r in rows if r['status'] != 'flat']
+check(all(not r['local_fails_at'] and r['certificate'] is None for r in solid if r['status'] == 'T'),
+      'control: on every member that tiles, the local test passes and no certificate u is found')
+check(all(r['configs_exact'] is True for r in solid), 'every angle of the 38 solids has the exact form p + s beta; every kept configuration is an exact identity')
 check(all(r['status'] in ('T', 'L', 'B') for r in solid), f'every one of the {len(solid)} solids of the family is decided (T, L or B; none open)')
 check(all(r['zone_sums_ok'] for r in solid), 'every zone: belt angles sum to (2m - 2) x 180 (so Dehn invariant zero)')
 check(all((r['status'] == 'T') == (max(r['belts']) <= 6) for r in solid), 'T exactly when every belt has 4 or 6 faces')
@@ -232,6 +267,10 @@ for r in solid:
         kk = eval(k, {'Fraction': Fr})[0]; c2 = Q5(kk[0], kk[1]); x = 2 * (2 * c2 - 1)
         if not alg_int(x): irr.add(a)
 print('  angles certified NOT rational multiples of pi:', sorted(irr))
+forms = {a: f for r in solid for a, f in zip(r['angles'], r['angle_forms'])}
+check(sorted(irr) == sorted(a for a, f in forms.items() if f[1] != 0) and len(irr) == 6,
+      f'the irrational angles of the 38 solids are exactly those with s != 0: {sorted((a, tuple(forms[a])) for a in irr)}')
+check(any(f == [0, 2] for f in forms.values()) and C2B2 == Q5(Fr(1, 5)), '2 beta (= arctan 2) occurs; cos^2(2 beta) = 1/5')
 check(any(abs(a - 121.7175) < 1e-3 for a in irr), 'some members have dihedral angles that are not rational multiples of pi (e.g. 121.7175 deg)')
 EX = (0, 1, 2, 3, 4, 6)
 ex = [r for r in rows if tuple(r['axes']) == canon(EX)][0]
@@ -277,17 +316,37 @@ three = [i for i in range(31) if TYPE[i] == 3]; FE = faces_float(vecs(three))
 check(len(FE) == 90 and all(len(f) == 4 for f in FE), 'the ten three-fold axes alone: 90 parallelogram faces (the rhombic enneacontahedron), no five-fold generator')
 
 # ---------- census of all mixed sets of 5 axes
-cen = {}
+cen = {}; cen_open = {}
 for S in itertools.combinations(range(31), 5):
     if not any(TYPE[i] == 5 for i in S) or all(TYPE[i] == 5 for i in S): continue
     c = canon(S)
     if c in cen: continue
-    cen[c] = classify(vecs(c))['status']
+    cr = classify(vecs(c)); cen[c] = cr['status']
+    if cr['status'] == '?': cen_open[c] = cr
 cc = collections.Counter(cen.values()); print('  census, mixed sets of 5 axes:', len(cen), 'orbits', dict(cc), f'{time.time() - t0:.0f} s')
 openc = [list(c) for c, s in cen.items() if s not in ('T', 'L', 'B', 'flat')]
+# exact Farkas duals for the open ones: mu_c >= 0, l_g >= 1 with sum mu_c n_c = sum l_g z_g (so no u can exist, for those lengths)
+def dual(cr, equal=False):
+    C, Z = cr['configs'], cr['zone_vectors']; r = len(Z[0])
+    nv = len(C) + len(Z)
+    Aeq = [[C[i][a] for i in range(len(C))] + [-Z[g][a] for g in range(len(Z))] for a in range(r)]
+    bounds = [(0, None)] * len(C) + ([(1, 1)] * len(Z) if equal else [(1, None)] * len(Z))
+    rr = linprog([0] * len(C) + [1] * len(Z), A_eq=Aeq, b_eq=[0] * r, bounds=bounds, method='highs')
+    if rr.status != 0: return None
+    for den in (1, 2, 3, 4, 6, 12, 60, 1000, 100000):
+        x = [Fr(v).limit_denominator(den) for v in rr.x]; mu, l = x[:len(C)], x[len(C):]
+        if all(m >= 0 for m in mu) and all(v >= 1 for v in l) and all(sum(mu[i] * C[i][a] for i in range(len(C))) == sum(l[g] * Z[g][a] for g in range(len(Z))) for a in range(r)):
+            return [str(v) for v in l]
+    return 'unverified'
+nd = ne = nx = 0
+for c, cr in cen_open.items():
+    cr['dual'] = dual(cr); cr['dual_equal'] = dual(cr, True)
+    nd += isinstance(cr['dual'], list) and cr['configs_exact'] is True; ne += isinstance(cr['dual_equal'], list) and cr['configs_exact'] is True
+    nx += cr['configs_exact'] is True
+print(f'  open 44: configurations exact for {nx}; exact Farkas dual (some lengths) for {nd}; already for equal generator vectors for {ne}')
 check(sum(cc.values()) == len(cen) and cc.get('B-unverified', 0) == 0, f'census of 5 axes: {len(openc)} left open (local test passes, edge-balance cone contains the tile)')
 json.dump({'lines': {'types': TYPE, 'vectors': [[str(x) for x in v] for v in LINES]}, 'family': rows,
-           'census5': {'orbits': len(cen), 'counts': dict(cc), 'open': openc},
+           'census5': {'orbits': len(cen), 'counts': dict(cc), 'open': openc, 'open_detail': {str(list(c)): {k: v for k, v in cr.items() if k in ('angles', 'angle_forms', 'configs_exact', 'dual', 'dual_equal', 'belts')} for c, cr in cen_open.items()}, 'open_exact_configs': nx, 'open_exact_dual': nd, 'open_exact_dual_equal_vectors': ne},
            'controls': {'golden': {k: v['status'] for k, v in gres.items()}}, 'irrational_angles_deg': sorted(irr)},
           open(os.path.join(STUDY, 'data', 'mixed_zonohedra.json'), 'w'), indent=1, default=str)
 pickle.dump(geo, open(os.path.join(STUDY, 'data', 'mixed_geo.pkl'), 'wb'))

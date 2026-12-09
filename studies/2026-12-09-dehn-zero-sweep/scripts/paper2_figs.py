@@ -150,6 +150,20 @@ def section(Pv, idx, m, u):
     pts = np.array(uq); c = pts.mean(0)
     return pts, c
 
+def section_exact(F, a, b, mapf=None):
+    """EXACT section of the zonotope F by the plane through the midpoint of its edge ab, perpendicular to it (Q(sqrt5)); corners as
+    floats, optionally moved by the float map mapf (a rotation placing the solid); convexity and the edge point are checked"""
+    me = vmul(H, vadd(a, b)); ue = vsub(b, a); pts = []
+    for _, _, cs in F:
+        for i in range(4):
+            p, q_ = cs[i], cs[(i + 1) % 4]; sp, sq = dot(vsub(p, me), ue), dot(vsub(q_, me), ue)
+            if sp == Z0: pts.append(p)
+            elif (sp * sq).sign() < 0: pts.append(vadd(p, vmul(sp / (sp - sq), vsub(q_, p))))
+    uq = []
+    for p in pts:
+        if not any(all(x == y for x, y in zip(p, q_)) for q_ in uq): uq.append(p)
+    P = np.array([f3(p) for p in uq]); return P if mapf is None else mapf(P)
+
 # RT pair: T and its mirror image in the plane of face f1 at an edge e
 RT = zonotope(AX); EDG = edges_of(RT)
 a, b, (f1, f2) = EDG[0]
@@ -176,11 +190,14 @@ parts = [poly_part(P_rt - cen, idx_rt, TONE[0], 1.0, 0.004), poly_part(P_rt2 - c
 parts.append(line_part(A_ - cen - 0.25 * L * u, B_ - cen + 0.25 * L * u, '#efe6d2', rad=0.005))
 allP = np.vstack([P_rt - cen, P_rt2 - cen]); E, dd = frame(allP, vdir, 1.06)
 basis2 = (d1, np.cross(u, d1))
-def sec2(Pv, idx):
-    pts, c = section(Pv, idx, m, u); q = np.c_[(pts - m) @ basis2[0], (pts - m) @ basis2[1]]
-    q = q[np.argsort(np.arctan2(q[:, 1] - q[:, 1].mean(), q[:, 0] - q[:, 0].mean()))]; return q.tolist()
+def sec2(pts):
+    from scipy.spatial import ConvexHull
+    q = np.c_[(pts - m) @ basis2[0], (pts - m) @ basis2[1]]; hull = ConvexHull(q)
+    check(len(hull.vertices) == len(q), f'exact section: {len(q)} corners, all on its convex hull (convex polygon)')
+    check(min(np.linalg.norm(q, axis=1)) < 1e-9, 'exact section passes through the edge point')
+    return q[hull.vertices].tolist()
 add('edge-rt', E, dd, parts, edge_mid=(m - cen).tolist(), wedge_tip=(m - cen + 0.6 * r * (d2 + d2r) / np.linalg.norm(d2 + d2r)).tolist(),
-    sections=[sec2(P_rt, idx_rt), sec2(P_rt2, idx_rt2)], gap_dirs=[[float(d2 @ basis2[0]), float(d2 @ basis2[1])], [float(d2r @ basis2[0]), float(d2r @ basis2[1])]])
+    sections=[sec2(section_exact(RT, a, b)), sec2(section_exact([(pr, cc, [refl(p) for p in cs]) for pr, cc, cs in RT], a, b))], gap_dirs=[[float(d2 @ basis2[0]), float(d2 @ basis2[1])], [float(d2r @ basis2[0]), float(d2r @ basis2[1])]])
 
 # RI triple: A with a 144 edge e; B and C moved by rotations so that a 108 edge of each lies on e, filling 144 -> 252 and 252 -> 360
 RI = zonotope(AX[:5]); ER = edges_of(RI)
@@ -198,7 +215,7 @@ def place(t0):
     if np.linalg.det(src) * np.linalg.det(tgt) < 0: src = np.array([-u2, c1, w2]).T
     R = tgt @ np.linalg.inv(src); assert abs(np.linalg.det(R) - 1) < 1e-9 and np.allclose(R @ R.T, np.eye(3), atol=1e-9)
     return lambda X: (X - m2) @ R.T + m
-B = place(144)(P_ri); C = place(252)(P_ri)
+B = place(144)(P_ri); C = place(252)(P_ri); mapB, mapC = place(144), place(252)
 def in_wedge(Pv, t0, t1):
     ang = [(np.degrees(np.arctan2((p - m) @ w, (p - m) @ d1)) % 360) for p in Pv if np.linalg.norm((p - m) - ((p - m) @ u) * u) > 1e-9]
     ang = [x - 360 if x > 360 - 1e-7 else x for x in ang]           # the angle 360 - 0 counts as 0
@@ -213,7 +230,7 @@ parts = [poly_part(P_ri - cen, idx_ri, TONE[0], 1.0, 0.004), poly_part(B - cen, 
          line_part(m - cen - 0.75 * L * u, m - cen + 0.75 * L * u, '#efe6d2', rad=0.005)]
 allP = np.vstack([P_ri, B, C]) - cen; E, dd = frame(allP, vdir, 1.06)
 basis2 = (d1, np.cross(u, d1))
-add('edge-ri', E, dd, parts, edge_mid=(m - cen).tolist(), sections=[sec2(P_ri, idx_ri), sec2(B, idx_ri), sec2(C, idx_ri)],
+add('edge-ri', E, dd, parts, edge_mid=(m - cen).tolist(), sections=[sec2(section_exact(RI, a, b)), sec2(section_exact(RI, a2, b2, mapB)), sec2(section_exact(RI, a2, b2, mapC))],
     centres=[(P_ri.mean(0) - cen).tolist(), (B.mean(0) - cen).tolist(), (C.mean(0) - cen).tolist()])
 
 # ---------- (2a) one belt of each golden member
@@ -292,9 +309,15 @@ t = tuple(f3(p) for p in TE); V, _ = lcf.hepta(*t); c0 = V.mean(0)
 parts = [hepta_part(t, KIND[1], shift=-c0, alpha=1.0, rad=0.006)]
 cone_out = poly_part(np.array(t) - c0, [[0, 1, 2], [0, 2, 3], [0, 3, 1], [1, 3, 2]], '#e9dfc8', 0.0, 0.0025)
 for cor in corners:
-    cf = np.array([f3(p) for p in cor]); push = 0.8 * (cf[0] - c0)
+    cf = np.array([f3(p) for p in cor]); push = 1.0 * (cf[0] - c0) + 0.35 * np.linalg.norm(cf[0] - c0) * (cf[0] - c0) / np.linalg.norm(cf[0] - c0)
     parts.append(poly_part(cf - c0 + push, [[0, 1, 2], [0, 2, 3], [0, 3, 1], [1, 3, 2]], GAP, 1.0, 0.006))
-allP = np.vstack([np.array(p['v']) for p in parts]); dv = area_view(V - c0); E, dd = frame(allP, dv, 1.10)
+allP = np.vstack([np.array(p['v']) for p in parts]); cens = [np.array(p['v']).mean(0) for p in parts]; best = None
+for th in np.linspace(0.25, 1.3, 15):
+    for ph in np.linspace(0, 2 * np.pi, 48, endpoint=False):
+        dv_ = np.array([np.sin(th) * np.cos(ph), np.cos(th), np.sin(th) * np.sin(ph)])
+        sep = min(np.linalg.norm((p - q_) - ((p - q_) @ dv_) * dv_) for i, p in enumerate(cens) for q_ in cens[i + 1:])
+        if best is None or sep > best[0] + 1e-12: best = (sep, dv_)
+dv = best[1]; E, dd = frame(allP, dv, 1.10)          # the view keeping the four pieces furthest apart on the page: all three corners clear
 add('corners', E, dd, parts, apex=(t[0] - c0).tolist())
 
 # ---------- (4) the 38 solids of Theorem 3

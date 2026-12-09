@@ -8,7 +8,12 @@ fig-belts.png (2000, 721)
   ok   tile-oblate: |det(t1, t2, t3)| = volume (checked exactly in paper2_figs.py)
   ok   tile-bilinski: |det(t1, t2, t3)| = volume (checked exactly in paper2_figs.py)
 fig-patches.png (2000, 898)
+  ok   section polygon inside its panel
+  ok   section polygon inside its panel
   ok   section angles measured [144.0, 144.0, 72.0] = [144.0, 144.0, 72.0]
+  ok   section polygon inside its panel
+  ok   section polygon inside its panel
+  ok   section polygon inside its panel
   ok   section angles measured [144.0, 108.0, 108.0] = [144.0, 108.0, 108.0]
 fig-edges.png (2000, 721)
   ok   growth: 6^m <= (m + 2)^3 for m = 1, 2; 216 > 125 at m = 3

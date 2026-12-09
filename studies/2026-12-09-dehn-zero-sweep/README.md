@@ -141,7 +141,9 @@ certified arb balls, python-flint), translation test (belts 4/6), local test (ne
 THEOREM 3 (paper): generators on j >= 2 five-fold axes plus ONE three- or two-fold axis h, any lengths: 41 choices up to rotation, 3 flat,
 38 solids; tiles iff j <= 3, or j = 4 and h = meet of the plane of two of the five-fold axes with the plane of the other two (8
 parallelograms + 4 hexagons, elongated-dodecahedron type): 23 tile; 15 do not (5 local test, 10 Lemma 5). Dehn zero (belt sums); angles
-63.43, 116.57, 121.72, 148.28 certified NOT rational multiples of pi. Controls: golden family = Theorem 1 (five axes u = (-1, 1)); cube, RD,
+not rational multiples of pi, over all 38 solids exactly six: 31.72, 58.28, 63.43, 116.57, 121.72, 148.28 = beta, 90 - beta, 2 beta,
+180 - 2 beta, 90 + beta, 180 - beta with tan beta = 1/phi (one argument: cos^2 2beta = 1/5); every angle is exactly p + s beta (p a multiple
+of 18 or 30, |s| <= 2), so every kept configuration is an exact identity (checked). Controls: golden family = Theorem 1 (five axes u = (-1, 1)); cube, RD,
 hexagonal prism, truncated octahedron, Bilinski, rhombohedra: local test passes, no u (negative control). Ten three-fold axes alone: 90
 faces (rhombic enneacontahedron; no five-fold generator: draft 4's open line was wrong there, corrected).
 BLOCKER beyond: all 2090 mixed sets of five axes: 4 flat, 272 T, 1497 L, 273 B, 44 OPEN (local test passes and for some lengths the tile's
@@ -151,3 +153,12 @@ mirror pairs same Gram class other hand, cut corners 1/27 exactly), shots `PLAYW
 scripts/paper2_compose.py (cards fig-belts, fig-patches, fig-edges, fig-balance, fig-mirror, fig-rtcut, fig-mixed; section angles
 measured and asserted), scripts/paper2_tables.py (Tables 2, 3; u re-verified). All FINAL ok. Run order: mixed_zono.py, paper2_figs.py,
 shots, paper2_compose.py, paper2_tables.py. Draft PDF: papers-to-read/DRAFT-golden-zonohedra-0912-1343.pdf (16 pages).
+
+## Draft 6 (9 Dec, independent referee on draft 5: Theorem 3 proved as stated)
+Lemma 5 = Chentouf-Sun Corollary 2.13 (certificate form, stated for tetrahedra; via Lemma 2.12 and Farkas); ours: direct growth-count proof
+for any polyhedron, edges classed by angle, one u for all lengths of a zonohedron. mixed_zono.py now: angles of all 38 solids (T members
+too; control: no T member fails the local test or gets a u), exact p + s beta forms, exactness of kept configurations; census: of the 44
+open, 14 certified by an exact Farkas dual (mu_c >= 0, l_g >= 1, sum mu n = sum l z; already for equal edge lengths), 30 float only.
+paper2_figs.py: sections now EXACT in Q(sqrt5) (convex, through the edge point; the 144 section of Fig 4(d) is genuine, 10 corners);
+corners scene view keeps all three cut corners clear. paper2_compose.py: section polygons checked inside their panel; Fig 10 heading.
+paper2_tables.py: Table 3 row ids and belts; Table 4 (n_c, z_g for the 10 Lemma 5 rows).

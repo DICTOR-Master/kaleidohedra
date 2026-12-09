@@ -11,13 +11,15 @@ p.refs{font-size:8.6pt}</style>
 <img class="watermark" src="../dicto-logo.png" alt="">
 <img class="logo" src="../dicto-logo.png" alt="DICTO">
 <h1>Which Golden Zonohedra Fill Space</h1>
-<div class="meta">DICTO · draft 5, 9 December 2026 · with Claude (Anthropic).</div>
+<div class="meta">DICTO · draft 6, 9 December 2026 · with Claude (Anthropic).</div>
 
-<div class="status"><b>Status (draft 5, not released; no paper number yet).</b> (1) Draft 3 rewrote the paper as theorem-led after
+<div class="status"><b>Status (draft 6, not released; no paper number yet).</b> (1) Draft 3 rewrote the paper as theorem-led after
 DICTO's reading of draft 2; draft 4 applied an independent referee's report (Theorems 1 and 2 judged proved as stated; credits, axis order,
 edge length, tiling definition and sources corrected). Draft 5 answers DICTO's reading of draft 4 ("zonohedra too short, not enough
 figures"): seven new figures (2, 3, 4, 6, 8, 9, 10), Table 2, and Section 5 (Lemmas 4 and 5, Theorem 3, Table 3) on the open case of
-mixed axes; Theorem 3 and Lemma 5 have not been through a referee. Proposed title: "Which Golden Zonohedra Fill Space" (to confirm).
+mixed axes. Draft 6 applies an independent referee's report on draft 5 (Theorem 3 judged proved as stated, every count and certificate
+reproduced): Lemma 5 credited as Chentouf–Sun's Corollary 2.13, the full list of irrational angles with their exact form, the proof for
+j = 4, Table 4, the census wording, Figures 2, 4, 9 and 10 adjusted. Proposed title: "Which Golden Zonohedra Fill Space" (to confirm).
 (2) Computations: studies 2026-12-09-dehn-zero-sweep (Theorems 1 and 3, Tables 1–3, Figures 1–10; <code>golden_zono.py</code>,
 <code>paper_checks.py</code>, <code>paper_figs.py</code>, <code>paper_compose.py</code>, <code>mixed_zono.py</code>,
 <code>paper2_figs.py</code>, <code>paper2_compose.py</code>, <code>paper2_tables.py</code>), 2026-12-08-rt-pyramid (Theorem 2) and
@@ -76,7 +78,7 @@ reflection and scale, each at its own scale; lengths are read along the axes use
 oblate a b e, four axes a to d, five axes a to e), and each panel gives the number of faces and of heptahedron kinds of its cut (Table 1).
 Blue: tiles space; red: does not tile (Theorem 1). Colours are labels (<code>golden_zono.py</code>, <code>paper_compose.py</code>).</figcaption></figure>
 
-<figure><img src="figures/fig-belts.png" alt=""><figcaption>Figure 2. One belt of each golden zonohedron with equal lengths: the faces
+<figure><img src="figures/fig-belts.png" alt=""><figcaption>Figure 2. One belt of one golden zonohedron on 3, 4, 5 and 6 axes, equal lengths: the faces
 containing the direction of axis a (opaque), the other faces see-through, axis a drawn through the centre. The belt has 2(k − 1) faces on
 k axes (Lemma 1): 4, 6, 8, 10. Exact geometry (<code>paper2_figs.py</code>, <code>paper2_compose.py</code>); colours are labels.</figcaption></figure>
 
@@ -279,38 +281,52 @@ gaps need no longer be multiples of 36°.</p>
 (2m<sub>g</sub> − 2)π = 0. (Classical through the dissection into parallelepipeds [16]; the belt sum is checked for every member below.) ∎</p>
 <p>Lemma 4 holds even when single angles are not rational multiples of π, and this happens here. With four five-fold axes and one two-fold
 axis, one dihedral angle θ ≈ 121.72° has cos²θ = (5 − √5)/10. Then 2 cos 2θ = −2/√5, which is not an algebraic integer (its square is
-4/5); for a rational multiple of π it would be ζ + ζ<sup>−1</sup> for a root of unity ζ, an algebraic integer. The certified list of such
-angles in the family below: ≈ 63.43°, 116.57°, 121.72° and 148.28° (<code>mixed_zono.py</code>).</p>
+4/5); for a rational multiple of π it would be ζ + ζ<sup>−1</sup> for a root of unity ζ, an algebraic integer. Over all 38 solids of
+Theorem 3 below, exactly six dihedral angles are not rational multiples of π: ≈ 31.72°, 58.28°, 63.43°, 116.57°, 121.72° and 148.28°.
+With tan β = 1/φ (β ≈ 31.72°) they are β, 90° − β, 2β, 180° − 2β, 90° + β and 180° − β, so one argument covers them all: 2β = arctan 2
+has cos²2β = 1/5, hence 2 cos 4β = −6/5 is not an algebraic integer, and β is not a rational multiple of π. More precisely, every dihedral
+angle of the 38 solids is p + sβ with p a multiple of 18° or 30° and s ∈ {−2, …, 2}, identified exactly by its cos² in ℚ(√5)
+(<code>mixed_zono.py</code>).</p>
 
-<p>For the tiling question we use Lemma 3 in a form that allows several configurations round an edge and points inside faces, as in the
-linear-programming count of Chentouf and Sun [3, Proposition 2.11]. Class the edges of a polyhedron P by dihedral angle, with
+<p>For the tiling question we use Lemma 3 in the form that allows several configurations round an edge and points inside faces: the
+certificate form of the edge-length count of Chentouf and Sun [3, Lemma 2.12, Corollary 2.13]. Class the edges of a polyhedron P by dihedral angle, with
 t<sub>α</sub> the total length at angle α. A <b>configuration</b> at angle α is a way to fill 360° − α by dihedral angles of P and 180°s
 (Lemma 2); its count vector n<sub>c</sub> counts the edges of each class through the point, the edge itself included, the 180°s counting
 none.</p>
-<div class="thm"><b>Lemma 5 (edge balance, cone form; after [3, Proposition 2.11]).</b> If there is a vector u with u · n<sub>c</sub> ≤ 0
+<div class="thm"><b>Lemma 5 (edge balance, certificate form; [3, Corollary 2.13], stated there for tetrahedra).</b> If there is a vector u with u · n<sub>c</sub> ≤ 0
 for every configuration c and u · t &gt; 0, then P does not tile space.</div>
 <p><i>Proof.</i> With N, d and X<sub>k</sub>(R) as in the proof of Lemma 3, X<sub>k</sub>(R) is the integral over Σ ∩ B<sub>R</sub> of the
 number of class-k edges through the point, and at every generic point these numbers are n<sub>c</sub> for one configuration c (Lemma 2).
 So u · X(R) ≤ 0. Write u = u<sup>+</sup> − u<sup>−</sup> with non-negative parts. As t<sub>k</sub>N(R − d) ≤ X<sub>k</sub>(R) ≤
 t<sub>k</sub>N(R), 0 ≥ u · X(R) ≥ (u<sup>+</sup> · t) N(R − d) − (u<sup>−</sup> · t) N(R). If u<sup>−</sup> · t = 0 this is false for
 R ≥ d; otherwise N(R) ≥ λ N(R − d) with λ = (u<sup>+</sup> · t)/(u<sup>−</sup> · t) &gt; 1, which is impossible as in Lemma 3. ∎</p>
+<p>In [3] the statement is reached through a limit of edge densities and Farkas' lemma: with D<sub>i</sub>(e) = C<sub>i</sub>(e)/len(e),
+a tetrahedron T does not tile if some y has 1<sup>T</sup>y &lt; 0 and D<sup>T</sup>y ⪰ 0, and u<sub>e</sub> = −y<sub>e</sub>/len(e) turns this
+into the condition above. The proof here is direct, for any polyhedron, by the growth count of Lemma 3, with edges classed by angle.</p>
 <p>For a zonohedron, t = Σ<sub>g</sub> (length of g) × z<sub>g</sub>, with z<sub>g</sub> counting the edges of the belt of g at each
 angle. A vector u with u · n<sub>c</sub> ≤ 0 for all c, u · z<sub>g</sub> ≥ 0 for all g and u · z<sub>g</sub> &gt; 0 for some g therefore
 excludes a tiling for <i>all</i> lengths at once. For the golden zonohedra on five axes, with classes (108°, 144°), the only configuration
-gives n = (2, 1), every zone z = (2, 6), and u = (−1, 1) works: Theorem 1(3) again.</p>
+gives n = (2, 1), every zone z = (2, 6), and u = (−1, 1) works: Theorem 1(3) again. A zonohedron is centrally symmetric, so its mirror
+images are rotated copies; nothing changes when mirror images are allowed.</p>
 
 <div class="thm"><b>Theorem 3.</b> Let Z be a zonohedron whose generators lie on j ≥ 2 of the five-fold axes and on one three-fold or
 two-fold axis h of the icosahedron, with any positive lengths, and not flat. Then Z has Dehn invariant zero, and Z tiles space if and only
 if j ≤ 3, or j = 4 and h is the line where the plane of two of the four five-fold axes meets the plane of the other two (then Z has 8
-parallelogram and 4 hexagonal faces, the type of Fedorov's elongated dodecahedron). In every other case there is no tiling of space by Z,
+parallelogram and 4 hexagonal faces, the type of Fedorov's elongated dodecahedron [6]). In every other case there is no tiling of space by Z,
 periodic or not, face to face or not.</div>
 <p><i>Proof.</i> The rotations of the icosahedron permute the 31 axes; up to them there are 41 choices of axes, 3 of them flat (j = 2 with
 h in the plane of the two). Dehn invariant: Lemma 4. For j ≤ 3 there are 3 or 4 generators, every belt has 4 or 6 faces, and Z tiles by
-translations [8, 9]; for j = 4 the belts have 4 or 6 faces exactly when h is such a meet (belts 6, 6, 6, 6 and 4; checked for all
-choices). For the other 15 choices, Table 3 gives the proof for each: 5 fail the local test (some 360° − α is no sum of dihedral angles of Z
+translations [8, 9]. For j = 4, the belt of a five-fold generator g has at most 6 faces exactly when the other four generators project
+to at most three lines; the three other five-fold axes project to three distinct lines (no three five-fold axes are coplanar), so h must
+project onto one of them, that is, h is coplanar with g and another of the four. Two such planes through h sharing a five-fold axis would
+coincide and hold three five-fold axes, so the four axes split into two disjoint pairs, each coplanar with h: h is the meet of the two
+planes. Then the belts have 6, 6, 6, 6 and 4 faces (the four five-fold axes project to two lines along h), and the two coplanar triples give
+the 4 hexagons; conversely such an h gives these belts. For the other 15 choices, Table 3 gives the proof for each: 5 fail the local test (some 360° − α is no sum of dihedral angles of Z
 and 180°s, Lemma 2) and 10 are excluded by Lemma 5 with the rational vector u shown, for all lengths. The angle sums are compared in
-certified ball arithmetic (Arb [17]); a sum that the balls cannot separate from its target is kept as a configuration, which can only make
-Lemma 5 harder to apply; each u is checked in exact rational arithmetic. ∎</p>
+certified ball arithmetic (Arb [17]); a sum that the balls cannot separate from its target is kept as a configuration. Every kept
+configuration is in fact an exact identity: with every angle p + sβ as above, a sum of angles and 180°s equals 360° exactly when the
+s-parts cancel and the p-parts add up, and this holds for each kept configuration (checked). Each u is checked in exact rational
+arithmetic; Table 4 gives the vectors n<sub>c</sub> and z<sub>g</sub> behind it. ∎</p>
 <p><i>Example.</i> Add one three-fold axis to the rhombic icosahedron (either of its two positions up to symmetry). The angles are 108°, 120° and 144°: the three-fold belt is a hexagon at 120°, one five-fold belt becomes a decagon at 144° (the
 added direction projects onto a new line) and the other four stay octagons with 2 edges at 108° and 6 at 144°. The configurations are
 108 + 108 + 144 and 120 + 120 + 120 (180° never fits), u = (−1, 0, 1) gives u · n = −1 and 0, and u · z = 4, 10 and 0 on the zones:
@@ -320,25 +336,25 @@ the local test), and on the cube, the rhombic dodecahedron, a hexagonal prism, t
 golden rhombohedra, all of which tile, it finds the local test passed and no u (<code>mixed_zono.py</code>, FINAL ok). Figure 10 shows
 the 38 solids with unit lengths.</p>
 
-<table><tr><th>j</th><th>h</th><th>faces (4‑gons + 6‑gons)</th><th>dihedral angles (degrees)</th><th>no tiling by</th></tr>
-<tr><td>4</td><td>2‑fold</td><td>14 + 2</td><td>72, 90, 108, ≈ 121.72, 126, 144, ≈ 148.28, 162</td><td>Lemma 5, u = (−1, −1, −1/4, 0, 0, 1/2, 1, 1)</td></tr>
-<tr><td>4</td><td>2‑fold</td><td>14 + 2</td><td>72, 90, 108, ≈ 121.72, 144, ≈ 148.28, 162</td><td>Lemma 5, u = (−1, −1, −1/4, 0, 1/2, 1, 1)</td></tr>
-<tr><td>4</td><td>2‑fold</td><td>14 + 2</td><td>108, ≈ 116.57, ≈ 121.72, 126, 144</td><td>Lemma 5, u = (−1/2, −1, 1/2, 0, 1)</td></tr>
-<tr><td>4</td><td>2‑fold</td><td>20 + 0</td><td>90, 108, ≈ 121.72, 126, 144, ≈ 148.28, 162</td><td>Lemma 5, u = (−1, −1, 0, 0, 1, 1, 1)</td></tr>
-<tr><td>4</td><td>2‑fold</td><td>14 + 2</td><td>≈ 63.43, 72, 108, 144, ≈ 148.28, 162</td><td>local test at 162</td></tr>
-<tr><td>4</td><td>3‑fold</td><td>14 + 2</td><td>72, 108, 120, 144</td><td>Lemma 5, u = (−1, −1/3, 0, 1/2)</td></tr>
-<tr><td>4</td><td>3‑fold</td><td>14 + 2</td><td>72, 108, 120, 144</td><td>Lemma 5, u = (−1, −1/4, 0, 1/2)</td></tr>
-<tr><td>4</td><td>3‑fold</td><td>14 + 2</td><td>108, 120, 144</td><td>Lemma 5, u = (−1/2, 0, 1)</td></tr>
-<tr><td>5</td><td>2‑fold</td><td>18 + 4</td><td>90, 108, ≈ 121.72, 144, ≈ 148.28, 162</td><td>Lemma 5, u = (−1, −1, 0, 1, 1, 1)</td></tr>
-<tr><td>5</td><td>2‑fold</td><td>24 + 2</td><td>108, ≈ 121.72, 126, 144, ≈ 148.28, 162</td><td>local test at ≈ 121.72, ≈ 148.28, 162</td></tr>
-<tr><td>5</td><td>2‑fold</td><td>24 + 2</td><td>108, ≈ 121.72, 144, ≈ 148.28, 162</td><td>local test at ≈ 121.72, ≈ 148.28, 162</td></tr>
-<tr><td>5</td><td>3‑fold</td><td>18 + 4</td><td>108, 120, 144</td><td>Lemma 5, u = (−1, 0, 1)</td></tr>
-<tr><td>5</td><td>3‑fold</td><td>18 + 4</td><td>108, 120, 144</td><td>Lemma 5, u = (−1, 0, 1)</td></tr>
-<tr><td>6</td><td>2‑fold</td><td>30 + 4</td><td>≈ 121.72, 144, ≈ 148.28, 162</td><td>local test at ≈ 121.72, 144, ≈ 148.28, 162</td></tr>
-<tr><td>6</td><td>3‑fold</td><td>24 + 6</td><td>120, 144</td><td>local test at 144</td></tr>
+<table><tr><th></th><th>j</th><th>h</th><th>belts</th><th>faces (4‑gons + 6‑gons)</th><th>dihedral angles (degrees)</th><th>no tiling by</th></tr>
+<tr><td>R1</td><td>4</td><td>2‑fold</td><td>8, 8, 6, 6, 6</td><td>14 + 2</td><td>72, 90, 108, ≈ 121.72, 126, 144, ≈ 148.28, 162</td><td>Lemma 5, u = (−1, −1, −1/4, 0, 0, 1/2, 1, 1)</td></tr>
+<tr><td>R2</td><td>4</td><td>2‑fold</td><td>8, 8, 6, 6, 6</td><td>14 + 2</td><td>72, 90, 108, ≈ 121.72, 144, ≈ 148.28, 162</td><td>Lemma 5, u = (−1, −1, −1/4, 0, 1/2, 1, 1)</td></tr>
+<tr><td>R3</td><td>4</td><td>2‑fold</td><td>6, 8, 8, 6, 6</td><td>14 + 2</td><td>108, ≈ 116.57, ≈ 121.72, 126, 144</td><td>Lemma 5, u = (−1/2, −1, 1/2, 0, 1)</td></tr>
+<tr><td>R4</td><td>4</td><td>2‑fold</td><td>8, 8, 8, 8, 8</td><td>20 + 0</td><td>90, 108, ≈ 121.72, 126, 144, ≈ 148.28, 162</td><td>Lemma 5, u = (−1, −1, 0, 0, 1, 1, 1)</td></tr>
+<tr><td>R5</td><td>4</td><td>2‑fold</td><td>8, 6, 6, 8, 6</td><td>14 + 2</td><td>≈ 63.43, 72, 108, 144, ≈ 148.28, 162</td><td>local test at 162</td></tr>
+<tr><td>R6</td><td>4</td><td>3‑fold</td><td>8, 6, 6, 8, 6</td><td>14 + 2</td><td>72, 108, 120, 144</td><td>Lemma 5, u = (−1, −1/3, 0, 1/2)</td></tr>
+<tr><td>R7</td><td>4</td><td>3‑fold</td><td>6, 6, 8, 8, 6</td><td>14 + 2</td><td>72, 108, 120, 144</td><td>Lemma 5, u = (−1, −1/4, 0, 1/2)</td></tr>
+<tr><td>R8</td><td>4</td><td>3‑fold</td><td>6, 8, 8, 6, 6</td><td>14 + 2</td><td>108, 120, 144</td><td>Lemma 5, u = (−1/2, 0, 1)</td></tr>
+<tr><td>R9</td><td>5</td><td>2‑fold</td><td>8, 10, 8, 8, 8, 6</td><td>18 + 4</td><td>90, 108, ≈ 121.72, 144, ≈ 148.28, 162</td><td>Lemma 5, u = (−1, −1, 0, 1, 1, 1)</td></tr>
+<tr><td>R10</td><td>5</td><td>2‑fold</td><td>10, 10, 8, 8, 10, 8</td><td>24 + 2</td><td>108, ≈ 121.72, 126, 144, ≈ 148.28, 162</td><td>local test at ≈ 121.72, ≈ 148.28, 162</td></tr>
+<tr><td>R11</td><td>5</td><td>2‑fold</td><td>8, 10, 10, 10, 8, 8</td><td>24 + 2</td><td>108, ≈ 121.72, 144, ≈ 148.28, 162</td><td>local test at ≈ 121.72, ≈ 148.28, 162</td></tr>
+<tr><td>R12</td><td>5</td><td>3‑fold</td><td>10, 8, 8, 8, 8, 6</td><td>18 + 4</td><td>108, 120, 144</td><td>Lemma 5, u = (−1, 0, 1)</td></tr>
+<tr><td>R13</td><td>5</td><td>3‑fold</td><td>8, 8, 8, 10, 8, 6</td><td>18 + 4</td><td>108, 120, 144</td><td>Lemma 5, u = (−1, 0, 1)</td></tr>
+<tr><td>R14</td><td>6</td><td>2‑fold</td><td>12, 10, 10, 10, 12, 10, 8</td><td>30 + 4</td><td>≈ 121.72, 144, ≈ 148.28, 162</td><td>local test at ≈ 121.72, 144, ≈ 148.28, 162</td></tr>
+<tr><td>R15</td><td>6</td><td>3‑fold</td><td>10, 10, 10, 10, 10, 10, 6</td><td>24 + 6</td><td>120, 144</td><td>local test at 144</td></tr>
 </table>
-<p style="font-size:8.6pt">Table 3. The 15 solids of Theorem 3 that do not tile, up to the rotations of the icosahedron. In u the entries
-follow the angles in increasing order. Values with ≈ are not rational multiples of π; their exact cos² lie in ℚ(√5)
+<p style="font-size:8.6pt">Table 3. The 15 solids of Theorem 3 that do not tile, up to the rotations of the icosahedron, with their belt sizes (five-fold
+generators first, h last). In u the entries follow the angles in increasing order. Values with ≈ are not rational multiples of π; their exact cos² lie in ℚ(√5)
 (<code>data/mixed_zonohedra.json</code>; <code>paper2_tables.py</code> re-checks every u).</p>
 
 <figure><img src="figures/fig-mixed.png" alt=""><figcaption>Figure 10. The 38 solids of Theorem 3 (j five-fold axes plus one three-fold or
@@ -346,27 +362,47 @@ two-fold axis, up to symmetry), all generators of unit length, each at its own s
 tile, by the local test (the first failing angle given) or by edge balance (Lemma 5). Exact geometry; colours are labels
 (<code>mixed_zono.py</code>, <code>paper2_figs.py</code>, <code>paper2_compose.py</code>).</figcaption></figure>
 
+<table><tr><th></th><th>configuration vectors n<sub>c</sub></th><th>zone vectors z<sub>g</sub></th></tr>
+<tr><td>R1</td><td>(0, 0, 1, 0, 2, 0, 0, 0); (0, 0, 2, 0, 0, 1, 0, 0); (0, 1, 0, 0, 1, 1, 0, 0); (0, 1, 0, 1, 0, 0, 1, 0); (0, 1, 1, 0, 0, 0, 0, 1); (0, 2, 0, 0, 0, 0, 0, 0); (0, 4, 0, 0, 0, 0, 0, 0); (1, 0, 0, 0, 0, 2, 0, 0); (1, 0, 0, 0, 1, 0, 0, 1); (1, 0, 1, 0, 0, 0, 0, 0); (1, 2, 1, 0, 0, 0, 0, 0); (2, 0, 2, 0, 0, 0, 0, 0); (2, 1, 0, 0, 1, 0, 0, 0); (3, 0, 0, 0, 0, 1, 0, 0); (5, 0, 0, 0, 0, 0, 0, 0)</td><td>(0, 0, 2, 0, 2, 2, 0, 2); (0, 0, 2, 0, 0, 6, 0, 0); (2, 0, 0, 0, 0, 4, 0, 0); (0, 0, 4, 0, 0, 2, 0, 0); (0, 2, 0, 2, 0, 0, 2, 0)</td></tr>
+<tr><td>R2</td><td>(0, 0, 2, 0, 1, 0, 0); (0, 1, 0, 1, 0, 1, 0); (0, 1, 1, 0, 0, 0, 1); (0, 2, 0, 0, 0, 0, 0); (0, 4, 0, 0, 0, 0, 0); (1, 0, 0, 0, 2, 0, 0); (1, 0, 1, 0, 0, 0, 0); (1, 2, 1, 0, 0, 0, 0); (2, 0, 2, 0, 0, 0, 0); (3, 0, 0, 0, 1, 0, 0); (5, 0, 0, 0, 0, 0, 0)</td><td>(0, 0, 2, 0, 6, 0, 0); (2, 0, 0, 0, 2, 0, 4); (2, 0, 0, 0, 4, 0, 0); (0, 0, 4, 0, 2, 0, 0); (0, 2, 0, 2, 0, 2, 0)</td></tr>
+<tr><td>R3</td><td>(0, 1, 2, 0, 0); (1, 0, 0, 2, 0); (2, 0, 0, 0, 1)</td><td>(4, 0, 0, 0, 2); (0, 0, 0, 4, 4); (0, 0, 0, 4, 4); (4, 0, 0, 0, 2); (0, 2, 4, 0, 0)</td></tr>
+<tr><td>R4</td><td>(0, 1, 0, 2, 0, 0, 0); (0, 2, 0, 0, 1, 0, 0); (1, 0, 0, 1, 1, 0, 0); (1, 0, 1, 0, 0, 1, 0); (1, 1, 0, 0, 0, 0, 1); (2, 0, 0, 0, 0, 0, 0); (4, 0, 0, 0, 0, 0, 0)</td><td>(0, 2, 0, 0, 6, 0, 0); (0, 2, 0, 0, 6, 0, 0); (2, 0, 0, 0, 4, 0, 2); (0, 2, 0, 2, 2, 0, 2); (0, 0, 4, 0, 0, 4, 0)</td></tr>
+<tr><td>R6</td><td>(0, 0, 3, 0); (0, 2, 0, 1); (1, 0, 0, 2); (1, 1, 0, 0); (2, 2, 0, 0); (3, 0, 0, 1); (5, 0, 0, 0)</td><td>(0, 2, 0, 6); (2, 0, 0, 4); (2, 0, 0, 4); (0, 2, 0, 6); (0, 0, 6, 0)</td></tr>
+<tr><td>R7</td><td>(0, 0, 3, 0); (0, 2, 0, 1); (1, 0, 0, 2); (1, 1, 0, 0); (2, 2, 0, 0); (3, 0, 0, 1); (5, 0, 0, 0)</td><td>(0, 4, 0, 2); (2, 0, 0, 4); (0, 2, 0, 6); (0, 2, 0, 6); (0, 0, 6, 0)</td></tr>
+<tr><td>R8</td><td>(0, 3, 0); (2, 0, 1)</td><td>(4, 0, 2); (2, 0, 6); (2, 0, 6); (4, 0, 2); (0, 6, 0)</td></tr>
+<tr><td>R9</td><td>(0, 2, 0, 1, 0, 0); (1, 0, 1, 0, 1, 0); (1, 1, 0, 0, 0, 1); (2, 0, 0, 0, 0, 0); (4, 0, 0, 0, 0, 0)</td><td>(0, 2, 0, 6, 0, 0); (0, 2, 0, 4, 0, 4); (0, 2, 0, 6, 0, 0); (0, 2, 0, 6, 0, 0); (0, 2, 0, 6, 0, 0); (2, 0, 2, 0, 2, 0)</td></tr>
+<tr><td>R12</td><td>(0, 3, 0); (2, 0, 1)</td><td>(0, 0, 10); (2, 0, 6); (2, 0, 6); (2, 0, 6); (2, 0, 6); (0, 6, 0)</td></tr>
+<tr><td>R13</td><td>(0, 3, 0); (2, 0, 1)</td><td>(2, 0, 6); (2, 0, 6); (2, 0, 6); (0, 0, 10); (2, 0, 6); (0, 6, 0)</td></tr>
+</table>
+<p style="font-size:8.6pt">Table 4. The vectors behind each u of Table 3, over the same angle classes: every n<sub>c</sub> (one per
+configuration, the edge itself included) and every z<sub>g</sub> (one per generator, in the order of the belts in Table 3). For each row
+u · n<sub>c</sub> ≤ 0, u · z<sub>g</sub> ≥ 0, and u · z<sub>g</sub> &gt; 0 for some g (<code>paper2_tables.py</code>).</p>
+
 <p><b>Beyond one added zone.</b> The same three tests on all sets of five axes that mix five-fold with three-fold or two-fold axes (2090
 up to symmetry) leave 44 undecided: 4 are flat, 272 tile by translations, 1497 fail the local test, 273 are excluded by Lemma 5 for all
-lengths. For each of the other 44 the local test passes and no u exists for all lengths at once: for some lengths the tile's edge-length
-vector lies in the cone of the configurations. That is the blocker; deciding them needs a finer count (for instance of face area round
+lengths. For each of the other 44 the local test passes and the linear program finds no u for all lengths at once (floating point).
+For 14 of them this is certified: their configurations are exact identities and an exact rational solution of Σ μ<sub>c</sub>n<sub>c</sub> =
+Σ l<sub>g</sub>z<sub>g</sub> with μ<sub>c</sub> ≥ 0, l<sub>g</sub> &gt; 0 exists, already with all edge lengths equal, so no u as in Lemma 5
+exists for those lengths; for the other 30 it is not certified. That is the blocker; deciding them needs a finer count (for instance of face area round
 edges where a face meets an edge) or a construction.</p>
 
 <h2>Contributions</h2>
 <p><b>Contributions.</b> The complete answer to which golden zonohedra tile space (all have Dehn invariant zero, as every zonohedron
 does): Theorem 1, with the new case of five axes proved by the edge-length count of [3] with explicit constants; Lemma 1 as one statement for
 the whole family; Theorem 2 (the RT centre pyramid, edge to edge not assumed) with its exact checks and search; the heptahedral cuts of
-Tables 1 and 2; Lemma 5 (after [3, Proposition 2.11]) applied with one vector u for all lengths; Theorem 3, the complete answer for one added zone on a three-fold or two-fold axis, with its certified checks, the irrational angles and the census of mixed sets of five axes (44 left open); Figures 1–10, which show the belts, the lattice patches, the edges that cannot close, the count, the mirror pairs and the cut corners. The questions, the choice of family and the heptahedral cut are DICTO's.</p>
+Tables 1 and 2; a direct proof of the certificate form of the edge count ([3, Corollary 2.13]) for any polyhedron by the growth count of
+Lemma 3, with no limit step and edges classed by angle, and the remark that for a zonohedron one u with u · z<sub>g</sub> ≥ 0 on every zone
+settles all lengths at once (Lemma 5); Theorem 3, the complete answer for one added zone on a three-fold or two-fold axis, with its certified checks, the irrational angles and the census of mixed sets of five axes (44 left open); Figures 1–10, which show the belts, the lattice patches, the edges that cannot close, the count, the mirror pairs and the cut corners. The questions, the choice of family and the heptahedral cut are DICTO's.</p>
 <p><b>Credited.</b> The Dehn invariant (Dehn [1]); the theorem that tiles have Dehn invariant zero (Debrunner [2], Lagarias and Moews [10]);
 Dehn invariant zero of zonohedra and the truncated icosidodecahedron as a Dehn-zero non-tiler [16]; the local edge observation (Sommerville
 [15]; Chentouf and Sun [3, Section 2]), the edge-length count [3, Section 2.3, Proposition 2.11], the face and reflection arguments [3,
 Lemma 2.6, Proposition 2.7], and the Dehn-zero tetrahedra that do not tile [3], from [4]; the linear-programming form of the edge count
-behind Lemma 5 [3, Proposition 2.11]; Fedorov's elongated dodecahedron among his parallelohedra [6]; ball arithmetic (Arb [17]); the golden isozonohedra and their zone deletions
+and its certificate form, Lemma 5 [3, Proposition 2.11, Lemma 2.12, Corollary 2.13]; Fedorov's elongated dodecahedron among his parallelohedra [6]; ball arithmetic (Arb [17]); the golden isozonohedra and their zone deletions
 (Fedorov [6]; Bilinski [5] for the dodecahedron; Kepler [7] for the triacontahedron), as presented by Grünbaum [12]; the translation
 criterion of Venkov [8] and McMullen [9], and Shephard [13] for zonotopes; DICTO's special Vacuus-Solid (study of 27 November 2026) and
 heptahedral cut (#126 [11]).</p>
 <p><b>Sources checked (9 December 2026).</b> Opened and read: Chentouf and Sun [3] (Section 2: the observation on the 2π round an edge,
-after Sommerville; Proposition 2.3, Lemma 2.6, Proposition 2.7; Section 2.3, Lemmas 2.9, 2.10, 2.12 and Proposition 2.11, the edge-length
+after Sommerville; Proposition 2.3, Lemma 2.6, Proposition 2.7; Section 2.3, Lemmas 2.9, 2.10, 2.12, Proposition 2.11 and Corollary 2.13 (its certificate form), the edge-length
 count by linear programming; Corollary 1.3); Grünbaum [12] (Fedorov's four golden isozonohedra; the zone deletions from the triacontahedron
 to the icosahedron, the dodecahedron and the rhombohedra; Bilinski's dodecahedron a parallelohedron; non-convex indented rhombic icosahedra
 that are parallelohedra; no statement on tilings by congruent copies of the convex rhombic icosahedron); Hafner and Zitko [14] (the two
@@ -378,9 +414,10 @@ and tilings by isometries of the rhombic icosahedron (packings with filler cells
 projective diagrams, J. Math. Pures Appl. 41 (1962) 137–156. Cited from the literature, not opened: Dehn [1], Kedlaya et al. [4], Fedorov
 [6] (through [12]), Kepler [7], Lagarias and Moews [10], Sommerville [15] (through [3]), Johansson [17] (software used). Not found in the sources checked: that the rhombic
 icosahedron, or any golden zonohedron on five axes, does not tile space by congruent copies; the complete classification of the family; the
-RT centre pyramid as a Dehn-zero non-tiler; the heptahedral cuts; Theorem 3 and the cone form of Lemma 5 with one u for all lengths.</p>
+RT centre pyramid as a Dehn-zero non-tiler; the heptahedral cuts; Theorem 3; the direct growth-count proof of Lemma 5 for any polyhedron
+with edges classed by angle, and one u for all lengths of a zonohedron.</p>
 <p><b>Open.</b> Zonohedra mixing five-fold axes with two- or three-fold axes beyond Theorem 3: the 44 sets of five axes left by the
-three tests, and sets with two or more added zones beyond five generators (not searched); zonohedra on the other axes alone (the rhombic
+three tests (30 of them not certified to resist Lemma 5), and sets with two or more added zones beyond five generators (not searched); zonohedra on the other axes alone (the rhombic
 enneacontahedron lies on the ten three-fold axes, with no five-fold generator); the centre pyramids of the other golden zonohedra; Lean
 modules for Lemmas 2, 3 and 5 and Theorems 1 and 3.</p>
 

@@ -4,11 +4,21 @@
   ok   RT: the chosen edge has dihedral angle 144
   ok   the reflected RT lies on the far side of the shared face plane (exact)
   ok   RT pair: the gap between the free faces at the edge is 72.000000000 = 72 degrees
+  ok   exact section: 10 corners, all on its convex hull (convex polygon)
+  ok   exact section passes through the edge point
+  ok   exact section: 10 corners, all on its convex hull (convex polygon)
+  ok   exact section passes through the edge point
   ok   RI: the chosen edge of A has angle 144 (from face 1 to face 2)
   ok   all edges of the RI have one length
   ok   RI: a second edge with angle 108
   ok   RI triple: A in the wedge 0-144, B in 144-252, C in 252-360 about the edge: the three meet only on its boundary, 144 + 108 + 108 = 360
   ok   B and C each carry an edge onto the edge of A (endpoints coincide)
+  ok   exact section: 10 corners, all on its convex hull (convex polygon)
+  ok   exact section passes through the edge point
+  ok   exact section: 8 corners, all on its convex hull (convex polygon)
+  ok   exact section passes through the edge point
+  ok   exact section: 8 corners, all on its convex hull (convex polygon)
+  ok   exact section passes through the edge point
   ok   golden member on 3 axes: the belt of axis a has 4 faces
   ok   golden member on 4 axes: the belt of axis a has 6 faces
   ok   golden member on 5 axes: the belt of axis a has 8 faces
