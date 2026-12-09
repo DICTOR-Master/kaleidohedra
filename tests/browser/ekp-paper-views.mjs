@@ -39,7 +39,7 @@ const probe = () => page.evaluate(() => window.__roofFoldProbe());
 const caption = () => page.locator(`${RP} .rf-paper-caption`).textContent();
 const groups = await page.locator(`${RP} [data-select="mode"] optgroup`).evaluateAll((g) => g.map((x) => [x.label, [...x.querySelectorAll('option')].map((o) => o.value)]));
 ok(groups[0][0].startsWith('The paper') && JSON.stringify(groups[0][1]) === JSON.stringify(FIGS.map((f) => `paper-${f}`)), `View menu: "The paper" first, figures in paper order (${groups[0][1].join(' ')})`);
-ok(JSON.stringify(groups[1][1]) === JSON.stringify(['built', 'starIco', 'dodecaStar', 'dodecaDogstar', 'checker', 'merged', 'roofs']), 'View menu: the build\'s views unchanged below');
+ok(JSON.stringify(groups[1][1]) === JSON.stringify(['built', 'starIco', 'dodecaStar', 'dodecaDogstar', 'checker', 'merged', 'roofs', 'roofTT']), 'View menu: the build\'s views below (with the truncated triangles after Euclid\'s roofs)');
 
 for (const fig of FIGS) {
   await page.selectOption(`${RP} [data-select="mode"]`, `paper-${fig}`); await page.waitForTimeout(1100);
