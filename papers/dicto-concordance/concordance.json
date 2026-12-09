@@ -1288,7 +1288,7 @@
    "version": 2,
    "doi_v1": "24962889",
    "palomar": {
-    "status": "new entry ready: dicto-keyed-stackings-lean 40d01d2 (28 theorems, ice + metal; Gate A ok at 49a2abd, docs-only commit since); DICTO to post the note as a NEW submission after CI green",
+    "status": "submitted to Palomar by DICTO 9 Dec 2026 (dicto-keyed-stackings-lean 492f2c0; 28 theorems, ice + metal; CI green: build, comparator, docs); awaiting review",
     "repository": "https://github.com/DICTOR-Master/dicto-keyed-stackings-lean",
     "repository_commit": "40d01d2",
     "earlier": "dicto-ice-stacking-lean d83aeb7 not offered (8 Dec automated review)"
