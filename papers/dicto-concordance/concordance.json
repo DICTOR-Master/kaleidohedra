@@ -4165,6 +4165,13 @@
    "what": "the first certified closing die of the loose step O in rTI (#35): a fair die of 72 faces, all pentagons (12 regular on the dodecahedron directions + 60 congruent irregular), 110 corners (80 of degree 3, 30 of degree 4); free-depth Aequi family D12 + 60 on the arc D-I, s in [411/625, 3289/5000], depth about 1.0018 (certified, Arb + Krawczyk)",
    "first": "study 2026-12-04-gap-R14-L4",
    "desc": "all-pentagon fair die that holds the octahedron and touches the rhombic triacontahedron from inside"
+  },
+  {
+   "name": "Dancing Star, Dancing Sun",
+   "by": "DICTO",
+   "date": "2026-12-09",
+   "first": "Golden Cycle book v5 (Chapter 9, §4)",
+   "desc": "Dancing Star: 20 roof truncated triangles through the centre turned by the icosahedral rotations (tan θ = √3(√5−2)/3): 90 corners on one sphere, 60 triangles, 12 regular pentagons, 20 truncated triangles, chiral (rTI's counts). Dancing Sun: its polar dual, 90 quadrilaterals (30 parallelograms + 60), 92 corners, chiral (rhombic enneacontahedron's counts); scaled by √(7/3+√5) it closes the loose step O ⊂ rTI exactly. Two hands each (Dancing Stars, Dancing Suns)."
   }
  ],
  "concepts": [
@@ -13618,7 +13625,7 @@
    "date": "2026-12-09",
    "result": "EXACT: the loose step O ⊂ rTI (#35) is closed by the dual of the 90-corner solid (20 roof truncated triangles through the centre under the icosahedral rotations, tan θ = √3(√5−2)/3): scale √(7/3+√5) = √30/6+√6/2 both to hold O and to stay in rTI; 30 contacts with O, 20 rTI faces touched; chiral, combinatorics of the rhombic enneacontahedron (90 quadrilaterals: 30 parallelograms + 60), the 90-corner solid having rTI's counts. Second closing solid after the Penta-die.",
    "study": "studies/2026-12-09-pacioli-hexagons (scripts/loose_step_exact.py)",
-   "home": "#35 next version / Golden Cycle book open problem (1) — DICTO to confirm",
+   "home": "Golden Cycle book v5, Chapter 9 §4 (DICTO 9 Dec: 'put it in the golden cycle book'); names Dancing Star / Dancing Sun",
    "by": "DICTO's line: roof hexagons (Euclid's roofs) → Pacioli-style copies → 'see if they can fit gaps in shell constructions'; 'the dual seems like a relative of the rhombic enneacontahedron'"
   }
  ],
