@@ -13,3 +13,9 @@ The #126 cut leaves pits wherever cut corners meet (parent corners; for C and D 
 Dehn argument: every DICTO heptahedron has Dehn invariant 0 (#126 Prop. 4), so a union of heptahedra has D = 0. In each star of T, O, I, D the irrational angles are one angle θ (θ/π irrational: cos θ = 1/3, 1/√3, −√5/3 halves, or the β-family with tan β = 1/φ) and its doubles, so D = (Σ positive lengths) ⊗ θ ≠ 0: no star of those four is a union of heptahedra (float angles; the irrationality is classical/argued in the zonohedra paper). Cube stars have all angles rational multiples of π: the question stays open.
 
 App: option "flat outside" for the #126 Platonic bodies (stars in cream) — on the live list; deploy only on DICTO's word.
+
+## Are the cube's stars made of heptahedra? (DICTO 10 Dec: "test if cube stars are made of heptahedra")
+Exact volumes (cube edge 2): tetrahedron (O, F, A, B) 1/3; DICTO heptahedron 8/27; cut corner 1/81; face star (4 corners) 4/81 = (1/6) heptahedron; corner star (6 corners) 2/27 = (1/4) heptahedron.
+1. Infinite: YES. #126 Proposition 5 (fractal dissection): each cut corner is a self-similar union of the solid's own heptahedra at scales 3^−k (plus a dust of volume 0), so every star (of any parent) is an infinite union of heptahedra.
+2. Finite, the cube's own heptahedra at the rule's scales 3^−k (any positions, mirror images allowed): NO, exact by volume. Such a union has volume (8/27)·Σ n_k 27^−k, whose ratio to the heptahedron has a power-of-3 denominator; the stars need 1/6 and 1/4 (factors 2): impossible.
+3. Finite, heptahedra at other scales (e.g. 6 copies scaled by 6^(−1/3) for a face star): volume and Dehn invariant allow it; geometric fit OPEN.
