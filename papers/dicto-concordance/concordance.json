@@ -13613,6 +13613,13 @@
    "study": "studies/2026-12-09-dehn-zero-sweep (5cb87fb01)",
    "home": "centre-pyramids paper (Dehn-zero non-tilers), next draft",
    "by": "DICTO asked (9 Dec): classify the golden zonohedra completely"
+  },
+  {
+   "date": "2026-12-09",
+   "result": "EXACT: the loose step O ⊂ rTI (#35) is closed by the dual of the 90-corner solid (20 roof truncated triangles through the centre under the icosahedral rotations, tan θ = √3(√5−2)/3): scale √(7/3+√5) = √30/6+√6/2 both to hold O and to stay in rTI; 30 contacts with O, 20 rTI faces touched; chiral, combinatorics of the rhombic enneacontahedron (90 quadrilaterals: 30 parallelograms + 60), the 90-corner solid having rTI's counts. Second closing solid after the Penta-die.",
+   "study": "studies/2026-12-09-pacioli-hexagons (scripts/loose_step_exact.py)",
+   "home": "#35 next version / Golden Cycle book open problem (1) — DICTO to confirm",
+   "by": "DICTO's line: roof hexagons (Euclid's roofs) → Pacioli-style copies → 'see if they can fit gaps in shell constructions'; 'the dual seems like a relative of the rhombic enneacontahedron'"
   }
  ],
  "book_homes": {
