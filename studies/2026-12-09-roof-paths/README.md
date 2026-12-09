@@ -97,3 +97,6 @@ Copies of the roof truncated triangle (sides 2 and 2/φ alternating, 120°), all
 - I, special angle: 90 corners, 60 triangles + 12 pentagons + 20 hexagons (to identify).
 Generic angles: only triangulated hulls; the solids appear at single configurations. Also found: smallest set of truncated triangles touching all 20 dodecahedron corners = 5 (120 sets); no set short of all 20 uses every corner equally.
 Next: exact special angles (Q(√5)), exact face counts, copies coloured renders; then DICTO's read.
+
+## CORRECTION (9 Dec): no "five-fold hexagon"
+scripts/axis_sections.py used (0, 1, φ) as a five-fold axis; for this dodecahedron (cube vertices + (0, ±1/φ, ±φ) and cyclic) the five-fold axes are (0, ±φ, ±1) and cyclic. Along (0, φ, 1) the corners lie in layers 5, 5, 5, 5 (heights ±0.3249, ±1.3764 for cube edge 2), so the central section perpendicular to a five-fold axis crosses 10 edges: a decagon, not a hexagon. The "irregular hexagon across a five-fold axis" (sides² 16/5 and (13+5√5)/10) above is withdrawn: its plane is perpendicular to (0, 1, φ), which is not a symmetry axis of this solid. The three-fold (regular hexagon, side φ) and two-fold (mirror hexagon) sections stand. (Found by the Frustruus study, 2026-12-09-frustruus-cube-dodeca.)

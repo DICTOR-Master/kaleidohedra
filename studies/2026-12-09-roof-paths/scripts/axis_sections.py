@@ -6,7 +6,7 @@ for s1,s2 in itertools.product((1,-1),repeat=2):
         w=[0, s1/p, s2*p]; V.append(sp.Matrix(w[-c:]+w[:-c]))
 S=lambda x: sp.nsimplify(sp.radsimp(sp.expand(x)))
 E2=S((2/p)**2); E=[(i,j) for i,j in itertools.combinations(range(20),2) if S((V[i]-V[j]).dot(V[i]-V[j]))==E2]
-for name,n in (('3-fold (1,1,1)',sp.Matrix([1,1,1])),('5-fold (0,1,phi)',sp.Matrix([0,1,p])),('2-fold (1,0,0)',sp.Matrix([1,0,0]))):
+for name,n in (('3-fold (1,1,1)',sp.Matrix([1,1,1])),('5-fold (0,phi,1)',sp.Matrix([0,p,1])),('2-fold (1,0,0)',sp.Matrix([1,0,0]))):
     on=[i for i in range(20) if S(n.dot(V[i]))==0]; pts=[V[i] for i in on]
     for i,j in E:
         si,sj=S(n.dot(V[i])),S(n.dot(V[j]))
