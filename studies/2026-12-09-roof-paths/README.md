@@ -88,3 +88,12 @@ Exact (Q(√5), cube edge 2): scripts/hexplanes.py, centralhex.py, axis_sections
 - Tied to vertices, off-centre: the 20 six-vertex planes are the only planes through 6 corners; all are truncated triangles (above). No central plane holds 6 corners.
 - Through the centre and 4 corners (+2 edge points): 45 hexagons: 15 mirror planes (two opposite dodecahedron edges; angles 121.72°, 116.57°; other sides (5+√5)/2 squared) and 30 planes with two opposite pentagon diagonals (angles 113.61°, 132.79°; other sides (7−√5)/2 squared). Irregular hexagons.
 - Through the centre and NO corner: the central section across each three-fold axis is a REGULAR hexagon, side φ (squared (3+√5)/2), all angles 120°; 10 of them. Along each three-fold axis: truncated triangle (−√3/3), regular hexagon (0), truncated triangle (+√3/3) — the truncated triangle evening out into the regular hexagon, as in the permutohedron (truncated octahedron) and the cube's central hexagon across a diagonal (DICTO's observation of the likeness).
+
+## 9 Dec: Pacioli-style solids from the truncated triangle (DICTO: "not build the dodecahedron ... build other solids"; "in the same way that more of Pacioli's rectangles form an icosahedron through repetition and rotation")
+Copies of the roof truncated triangle (sides 2 and 2/φ alternating, 120°), all through the centre, normal on a 3-fold axis, repeated by a rotation group; hull of the corners. FLOAT FIRST LOOK (1° scan of the in-plane angle; to be made exact):
+- T or O, special angle A: 4 copies, 24 corners, 32 triangles + 6 squares (snub cube pattern, chiral), 3 edge lengths.
+- T, special angle B: 4 copies, 24 corners, 6 squares + 8 hexagons (truncated octahedron pattern), 3 edge lengths.
+- O, special angle B: 8 copies, 48 corners, 12 squares + 8 hexagons + 6 octagons (truncated cuboctahedron pattern), 3 edge lengths.
+- I, special angle: 90 corners, 60 triangles + 12 pentagons + 20 hexagons (to identify).
+Generic angles: only triangulated hulls; the solids appear at single configurations. Also found: smallest set of truncated triangles touching all 20 dodecahedron corners = 5 (120 sets); no set short of all 20 uses every corner equally.
+Next: exact special angles (Q(√5)), exact face counts, copies coloured renders; then DICTO's read.
