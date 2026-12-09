@@ -339,3 +339,6 @@
 [336] 2026-11-20 | SETTLED | Alexandrov's condition for the 319 polar orbit sets with no die in the Aequi search box | retry: never
 [337] 2026-11-20 | SETTLED | Exact existence of the fair dice without central symmetry by Alexandrov's condition (no numerics) | retry: never
 [338] 2026-11-20 | SETTLED | Build the Palomar entry for Grünbaum's zone question at k = 10 with GET B as witness | retry: never (the build); submit after the GET paper
+[339] 2026-12-04 | SETTLED | #93 Table 1: which of the ten wedge combinations of R12 occur in tilings (gap L1) | retry: never for occurrence; open only: E320/E121 in a three-periodic tiling (two-frame module)
+[340] 2026-12-04 | SETTLED | TRD centre pyramids: tilings other than the TRD tiling (#93 open point 2) | retry: never; open only prior art
+[341] 2026-12-04 | UNDECIDED | #47 question 4: C + T + O (edge 1, no connector) periodic in three directions | retry: only with another frame (octet (111) planes and cube faces together, Q(sqrt2, sqrt3)), larger lattices or heights, or a proof of impossibility
