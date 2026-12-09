@@ -586,3 +586,10 @@ Float check on the compute host (OG corners from the app data DICTO_SC_OGDOECONT
 - Hexagon plane distance / circumradius: 0.934 (90-corner) vs 0.896 (OG); hexagon longest side / circumradius 0.437 vs 0.342. So the likeness is in the face pattern (hexagons on the 3-fold axes, faces in sixties, five-fold points opened into pentagons), not in the planes: not the same planes after scaling, and the hexagons differ (truncated triangles vs regular).
 - Dual (polar): 92 corners (60 three-valent, 12 five-valent, 20 six-valent), 90 quadrilaterals: 30 parallelograms (sides 1 : 0.609, angles 56.8°/123.2°) and 60 irregular quadrilaterals (sides 1, 0.738, 0.738, 0.609; angles 141.2°, 56.8°, 92.7°, 69.3°); chiral.
 Float only; exact forms to follow if DICTO wants them.
+
+## 9 Dec: the DUAL of the 90-corner solid fits the loose step O ⊂ rTI (#35) touching both — FLOAT, to be made exact
+DICTO: "see if they can fit gaps in shell constructions" (icosahedral shells first). The heptahedral shells have no gaps (exact, 8 Dec). Tested against the open loose step O ⊂ rTI (#35; stations from studies/2026-11-25-stellation-cycle/data/stations.json, Dharma frame, which shares this study's five-fold axes (0, φ, 1)):
+- 90-corner solid (either hand): fits loosely (slack 2.96 %) in frame A; does not fit in the frame turned 90°.
+- Its DUAL (either hand), frame A: scale holding O = 2.137615800567 = scale staying inside rTI (difference 1.3e-15 at full float64 precision; scripts/loose_step_dual.py). Contacts: the 30 two-fold corners of O lie on faces of the dual; 20 corners of the dual lie on 20 faces of rTI (full symmetry orbits). So it touches both: a closing solid, if exact (the Penta-die, 5 Dec, was the first certified closing die).
+- Note: rTI has 90 corners and 92 faces, the counts of the 90-corner solid.
+NEXT: exact certification in Q(√3, √5) (or interval arithmetic with a proof of equality); then DICTO's word on naming and route (#35 next version / Golden Cycle book open problem (1)).
