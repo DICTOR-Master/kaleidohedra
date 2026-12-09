@@ -13576,6 +13576,14 @@
   "#129 Goldberg Revisited Part I": [
    "next version (DICTO 6 Dec, decision 3): Goldberg's later space-filling pentahedra (5-XV, 1977 p. 106 / 1976 p. 520; the five-faced half of the diamond-seven, 1976 p. 523); Palomar id at the next real version only",
    "cite Part II (#134, DICTO DOI 10.5281/zenodo.24992921) for 5-II-1 = half of 6-II-1 and the TRD trapezoid pyramid = 5-II-0 as the half of the TRD hexahedron = 6-II-0 (#134 Corollary 5); Palomar id PALOMAR-2026-12-06-000062 (9 Dec 2026, #134 release)"
+  ],
+  "#134": [
+   {
+    "paper": "#134",
+    "date": "2026-12-10",
+    "fix": "Table 2: 6-VII '(every trigonal rhombohedron)' -> 'for every nondegenerate trigonal rhombohedron, its specified one-sixth piece'; 6-VIII (and 6-X, 6-XIV) 'first half-plane through (1, a, −1 − a)' -> 'd = (1, a, −1 − a) in the parent's edge basis, i.e. along (r − s)(1, a, −1 − a) in ambient coordinates' (6-XIV: through the corner (3/2, a + 1/2, −a − 1/2)); verified symbolically (perp. component = (r − s)(1, a, −1 − a)/(2(a + 1))). Source: Palomar automated review of the Lean entry, 9 Dec. Also cite the Palomar id once registered.",
+    "study": "goldberg-revisited-part2-lean wording fix"
+   }
   ]
  },
  "waiting": [
