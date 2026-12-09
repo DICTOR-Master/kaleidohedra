@@ -521,3 +521,6 @@ Step 2a and the "worked example" gap above excluded it by reading the printed 5-
 2026-12-05-goldberg-revisited: the construction gives DE (c, gamma), EF (c, pi - gamma), FD (b, pi/2) where the table prints DE (b, pi - gamma),
 EF (c, gamma), FD (c, pi/2)). With the corrected row it matches exactly. So it is NOT a gap in Goldberg's tables; the half-turn-stacking
 "gap" built on it must be re-examined before it is listed.
+
+## Order (DICTO 10 Dec 2026: "we will do goldberg in order and treat narcissus accordingly")
+Goldberg Revisited goes part by part in Goldberg's order; the Narcissus = 10-XII question (metric identity; 7-XXIX as one sixth of the triangular prism) is settled in the part covering 7-XXIX and 10-XII, not ahead of it.
