@@ -56,3 +56,6 @@ Right: the hull of the cube's 24 heptahedra is a truncated cube (6 octagons with
 
 ## Correction (DICTO 10 Dec: "is that what you do drop something when you fail to complete?!")
 The app option is NOT dropped. The completed version 2 is the STAR FILL (first section): heptahedra (8/9) + corner stars (1/9) = the solid itself, outside exactly the cube / dodecahedron / ..., for all five; exact by #126 (each cut corner 1/27 of its tetrahedron). The hull fill is kept only as a record of what it gives (a truncated cube for C). App option (e) = star fill.
+
+## The question closed (DICTO 10 Dec: "I wanted to cover all bases and make sure a simpler full solid version wasn't possible and it isn't")
+No finite set of DICTO heptahedra (any sizes, any number) makes the full tetrahedron, octahedron, icosahedron or dodecahedron: every heptahedron has Dehn invariant 0 (#126 Prop. 4), and of the Platonic solids only the cube has Dehn invariant 0 (classical; Dehn 1901 for the tetrahedron). The cube is made whole by two octahedron heptahedra (#126 Prop. 3). So the star fill is the only way to the full solid for the other four.
