@@ -103,3 +103,10 @@ scripts/axis_sections.py used (0, 1, φ) as a five-fold axis; for this dodecahed
 
 ## 9 Dec: axles — Partial Vacuus with the lines in structural form (DICTO: "partial vacuus could use the lines in structural form"; "see how the constructions build most logically")
 Proposal: 10 rods on the three-fold axes, each carrying three plates (truncated triangle at ±√3/3, regular hexagon through the centre). Check (scripts/axles.py, float): whole plates collide — tt/tt: 30 share an edge, 150 cross, 10 parallel; hex/tt: 180 cross, 20 parallel; hex/hex: all 45 cross (common centre). So whole plates do not build. What builds: each truncated-triangle plate trimmed to its 3 pit-wall triangles of the excavated dodecahedron (Vacuus-Solid (dodecahedron, 5 − 2√5), DICTO's Partial Vacuus), which meet only along edges; the central hexagons only slotted (as physical Pacioli models). Render RENDER-axles-first-look-0912.png (whole plates, first look). Next: trimmed form (rods + 60 wall triangles), rod-wall contact check.
+
+## 9 Dec: the trimmed form and its fins (DICTO: "render the trimmed version"; "I felt like the sunken lines were partitions for smaller structures of fins")
+scripts/axles_trim.py, scripts/fins.py (float, closed forms matched to 9 digits):
+- Trimmed: the 60 pit walls of the excavated dodecahedron (Vacuus-Solid (dodecahedron, 5 − 2√5); pit depth 2√5 − 4 of the inradius), 3 walls in each of the 20 truncated-triangle planes; no two walls cross. The walls are EQUILATERAL triangles of side 2/φ (the dodecahedron's edge): the classical excavated dodecahedron (60 equilateral faces, a stellation of the icosahedron).
+- Rods: the 10 three-fold rods meet the walls only at the 20 dodecahedron corners (120 contacts = 20 × 6 walls); none passes through a wall, edge or pit apex.
+- Fins (DICTO's partition): from the centre to all 90 edges (30 outer, 60 sunken). Rooms: 60 congruent tetrahedra (centre, pit apex, two corners), one kind, each with a mirror; volume (3 − √5)/6 each, 30 − 10√5 in all = (10 + 2√5) − (12√5 − 20).
+Renders: RENDER-axles-trimmed-0912.png, RENDER-partial-vacuus-fins-0912.png.
