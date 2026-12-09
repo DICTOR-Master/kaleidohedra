@@ -599,3 +599,12 @@ Exact in Q(√2, √3, √5) (sympy; rotation cos θ = √6(√5+1)/8; the icosa
 scale holding O = √(7/3 + √5) = √30/6 + √6/2 = scale staying inside rTI (exact difference 0). Contacts: 30 (O corner, solid corner) pairs, 20 rTI faces touched; every other pair strictly clear (margins 0.0099 inside, 0.096 outside, 60-digit arithmetic). So the dual (either hand) is a closing solid of the loose step, touching both O and rTI.
 Its combinatorics are those of the rhombic enneacontahedron (DICTO 9 Dec: "the dual seems like a relative of the rhombic enneacontahedron"): 90 quadrilaterals (30 + 60), 92 corners (12 five-, 20 six-, 60 three-valent), 180 edges, here twisted (chiral) with 30 parallelograms and 60 irregular quadrilaterals. The rhombic enneacontahedron's dual is the rectified truncated icosahedron rTI, the outer station; the 90-corner solid has rTI's counts (60 triangles, 12 pentagons, 20 hexagons, 90 corners): a chiral twin of rTI whose dual closes the step into rTI.
 Route: #35 next version / Golden Cycle book open problem (1) (DICTO to confirm); name: DICTO's choice.
+
+## 9 Dec: lines along the axes (DICTO, on Kyushindo Cores §8: "the cut lines, is this a manifestation of Frustruus perhaps?")
+Frustruus answer (his definition): the Kyushindo shells are all icosahedral, so shell-to-shell meetings are commensurate: not a Frustruus. Section 8's line rhythm (15 families along two-fold axes on most shells; 6 along five-fold on the RT; none on the OG) is a tension between axis kinds inside one order.
+Edge directions tested intrinsically (an edge direction counts if the rotation about the line through the centre in that direction, by 1/2, 1/3 or 1/5 turn, maps the corners to themselves; scripts/axes_edges.py, float 1e-7):
+| solid | edges | along two-fold | three-fold | five-fold |
+| OG (control; Kyushindo §8: none) | 180 | 0 | 0 | 0 |
+| Dancing Star | 180 | 0 | 0 | 0 |
+| Dancing Sun | 180 | 0 | 60 (6 per three-fold direction) | 0 |
+So the Dancing Star shares the OG's "no line along any axis"; the Dancing Sun's lines run along the three-fold axes (the axes of the roof truncated triangles), a kind the Kyushindo sequences do not show.
