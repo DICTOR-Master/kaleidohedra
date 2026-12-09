@@ -82,3 +82,9 @@ short edges = the dodecahedron's edges (6 ridges + 24 slants, length 2/φ at h =
 Cards: `renders/cards/roof-paths.png` (one pair, all 20, along the pair's axis), `renders/cards/roof-paths-sphericus.png` (small circles,
 heart, pit walls). Colours: dodecahedron violet, cube green, icosahedron blue (app colours of those solids); path, circle and wall colours
 label the ten axes (neutral palette).
+
+## 9 Dec: the two sets of hexagons (DICTO: "hexagons that go through the centre and hexagons that don't; ones tied to vertices and ones that aren't")
+Exact (Q(√5), cube edge 2): scripts/hexplanes.py, centralhex.py, axis_sections.py.
+- Tied to vertices, off-centre: the 20 six-vertex planes are the only planes through 6 corners; all are truncated triangles (above). No central plane holds 6 corners.
+- Through the centre and 4 corners (+2 edge points): 45 hexagons: 15 mirror planes (two opposite dodecahedron edges; angles 121.72°, 116.57°; other sides (5+√5)/2 squared) and 30 planes with two opposite pentagon diagonals (angles 113.61°, 132.79°; other sides (7−√5)/2 squared). Irregular hexagons.
+- Through the centre and NO corner: the central section across each three-fold axis is a REGULAR hexagon, side φ (squared (3+√5)/2), all angles 120°; 10 of them. Along each three-fold axis: truncated triangle (−√3/3), regular hexagon (0), truncated triangle (+√3/3) — the truncated triangle evening out into the regular hexagon, as in the permutohedron (truncated octahedron) and the cube's central hexagon across a diagonal (DICTO's observation of the likeness).
