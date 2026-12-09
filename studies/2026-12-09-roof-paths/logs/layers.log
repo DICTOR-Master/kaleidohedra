@@ -1,0 +1,65 @@
+  ok  20 corners, all at distance √3 from the centre
+  ok  30 edges of length 2/φ (found 30)
+  ok  10 three-fold axes, 15 two-fold axes (10, 15)
+three-fold axes:
+  ok    axis through corner [1, 1, 1]: layers [1, 3, 6, 6, 3, 1] at heights ['-sqrt(3)', '-sqrt(15)/3', '-sqrt(3)/3', 'sqrt(3)/3', 'sqrt(15)/3', 'sqrt(3)']
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok      six-layer at height -sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      six-layer at height sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok    axis through corner [1, 1, -1]: layers [1, 3, 6, 6, 3, 1] at heights ['-sqrt(3)', '-sqrt(15)/3', '-sqrt(3)/3', 'sqrt(3)/3', 'sqrt(15)/3', 'sqrt(3)']
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok      six-layer at height -sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      six-layer at height sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok    axis through corner [1, -1, 1]: layers [1, 3, 6, 6, 3, 1] at heights ['-sqrt(3)', '-sqrt(15)/3', '-sqrt(3)/3', 'sqrt(3)/3', 'sqrt(15)/3', 'sqrt(3)']
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok      six-layer at height -sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      six-layer at height sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok    axis through corner [1, -1, -1]: layers [1, 3, 6, 6, 3, 1] at heights ['-sqrt(3)', '-sqrt(15)/3', '-sqrt(3)/3', 'sqrt(3)/3', 'sqrt(15)/3', 'sqrt(3)']
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok      six-layer at height -sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      six-layer at height sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok    axis through corner [0, (-1 + sqrt(5))/2 + 1, 1 - (1 - sqrt(5))**2/4]: layers [1, 3, 6, 6, 3, 1] at heights ['-sqrt(3)', '-sqrt(15)/3', '-sqrt(3)/3', 'sqrt(3)/3', 'sqrt(15)/3', 'sqrt(3)']
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok      six-layer at height -sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      six-layer at height sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok    axis through corner [1 - (1 - sqrt(5))**2/4, 0, (-1 + sqrt(5))/2 + 1]: layers [1, 3, 6, 6, 3, 1] at heights ['-sqrt(3)', '-sqrt(15)/3', '-sqrt(3)/3', 'sqrt(3)/3', 'sqrt(15)/3', 'sqrt(3)']
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok      six-layer at height -sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      six-layer at height sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok    axis through corner [(-1 + sqrt(5))/2 + 1, 1 - (1 - sqrt(5))**2/4, 0]: layers [1, 3, 6, 6, 3, 1] at heights ['-sqrt(3)', '-sqrt(15)/3', '-sqrt(3)/3', 'sqrt(3)/3', 'sqrt(15)/3', 'sqrt(3)']
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok      six-layer at height -sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      six-layer at height sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok    axis through corner [0, (-1 + sqrt(5))/2 + 1, -1 + (1 - sqrt(5))**2/4]: layers [1, 3, 6, 6, 3, 1] at heights ['-sqrt(3)', '-sqrt(15)/3', '-sqrt(3)/3', 'sqrt(3)/3', 'sqrt(15)/3', 'sqrt(3)']
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok      six-layer at height -sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      six-layer at height sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok    axis through corner [-1 + (1 - sqrt(5))**2/4, 0, (-1 + sqrt(5))/2 + 1]: layers [1, 3, 6, 6, 3, 1] at heights ['-sqrt(3)', '-sqrt(15)/3', '-sqrt(3)/3', 'sqrt(3)/3', 'sqrt(15)/3', 'sqrt(3)']
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok      six-layer at height -sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      six-layer at height sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok    axis through corner [(-1 + sqrt(5))/2 + 1, -1 + (1 - sqrt(5))**2/4, 0]: layers [1, 3, 6, 6, 3, 1] at heights ['-sqrt(3)', '-sqrt(15)/3', '-sqrt(3)/3', 'sqrt(3)/3', 'sqrt(15)/3', 'sqrt(3)']
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+  ok      six-layer at height -sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      six-layer at height sqrt(3)/3: truncated triangle, sides² [6 - 2*sqrt(5), 4]
+  ok      control: the three-layer is an equilateral triangle of side 2 (pentagon diagonals), not a hexagon
+control: the other axes
+  two-fold axis [1, (-1 + sqrt(5))/2 + 2, 2 - (1 - sqrt(5))**2/4] layers [2, 4, 2, 4, 2, 4, 2]
+  ok    no truncated-triangle layer on a two-fold axis
+  five-fold axis [5, 5, 5, 5]
+  ok    five-fold axis: four layers of five (pentagons), no hexagon
+  ok  20 truncated triangles, in 10 parallel pairs at ±1/√3 (a third of the circumradius √3)
+  ok  every corner lies on 6 of the 20 planes
+  pairs of planes by shared corners: {0: 10, 1: 60, 2: 120}
+  ok    the 10 parallel pairs share no corner; 60 pairs share one corner; 120 share two (30 along a common edge, 90 two corners not joined by an edge)
+  ok  each of the 12 edges of Euclid’s cube is a long side of exactly one truncated triangle (the other 48 long sides are edges of the other four cubes)
+FINAL ok

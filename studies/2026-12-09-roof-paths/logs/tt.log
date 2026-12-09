@@ -1,0 +1,11 @@
+planes through 6 corners, off-centre: 20
+family cube corners/cube edges (2, 1) 12
+family cube corners/cube edges (3, 0) 8
+distance from centre {0.577350269189626} 1/sqrt3 = 0.5773502691896257  circumradius 1.7320508075688772
+angular radius of the small circle on the circumsphere 70.52877936550931
+sides pattern {'edeLed', 'ededed', 'eLeded'}
+t on dodecahedron face axes {(-2.2360679775, -2.2360679775, -2.2360679775, 0.527864045, 0.527864045, 0.527864045)}
+t on cube face axes [[(0, 1.0, 0.6180339887498949), (1, 1.0, -1.618033988749895)], [(0, 1.0, -1.618033988749895), (2, 1.0, 0.6180339887498949)], [(1, 1.0, 0.6180339887498949), (2, 1.0, -1.618033988749895)], [(0, 1.0, -1.618033988749895), (2, -1.0, 0.6180339887498949)]]
+corners on each normal line (2 = a 3-fold axis through opposite corners): {2}
+control h = 1/2: planes through six corners 0
+FINAL ok

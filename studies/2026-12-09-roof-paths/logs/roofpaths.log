@@ -1,0 +1,76 @@
+1. straightest continuations
+  long  h=1/phi closed True  pieces  26  corner passes  11  corners [0, 1, 11, 17, 19]  length 42.7768353718  max angle from best central plane 18.434949
+  short h=1/phi closed True  pieces   6  corner passes   4  corners [8, 9, 10, 11]  length 10.0805880854  max angle from best central plane 0.0
+  long  h=1/4   closed False  pieces 599  corner passes   1  corners [0, 1]  length 713.033528508  max angle from best central plane None
+  short h=1/4   closed True  pieces   6  corner passes   4  corners [8, 9, 10, 11]  length 8.90388203202  max angle from best central plane 0.0
+  long  h=1/2   closed True  pieces  53  corner passes   9  corners [0, 1, 2, 3]  length 69.0935685816  max angle from best central plane 50.755694
+  short h=1/2   closed True  pieces   6  corner passes   4  corners [8, 9, 10, 11]  length 9.7082039325  max angle from best central plane 0.0
+  long  h=3/4   closed False  pieces 599  corner passes   1  corners [0, 1]  length 824.14651778  max angle from best central plane None
+  short h=3/4   closed True  pieces   6  corner passes   4  corners [8, 9, 10, 11]  length 10.5  max angle from best central plane 0.0
+  long  h=9/10  closed False  pieces 599  corner passes   1  corners [0, 1]  length 808.376896225  max angle from best central plane None
+  short h=9/10  closed True  pieces   6  corner passes   4  corners [8, 9, 10, 11]  length 10.9847542758  max angle from best central plane 0.0
+  ok  short edge: straightest path closed and on a great circle (h = 1/φ)
+2. truncated-triangle planes (h = 1/φ)
+  ok  20 off-centre planes through six corners (found 20)
+  ok  all 20 sections are truncated triangles (six 120° angles, sides 2 and 2/φ alternating)
+  ok  all at distance 1/√3 from the centre (circumradius √3: one third of it)
+  ok  on the surface every corner of every path turns 18° from straight
+  family: 2 cube corners, 1 cube edge(s), 1 ridge(s) as sides: 12 planes; side kinds ['RdsLsd', 'sLsdRd']
+  family: 3 cube corners, 0 cube edge(s), 0 ridge(s) as sides: 8 planes; side kinds ['sdsdsd']
+  ok  each cube edge is a side of exactly one of the 20
+  ok  each of the 30 dodecahedron edges (ridges and slants) is a side of exactly two
+  ok  the long sides are the 60 pentagon diagonals, once each (12 cube edges + 48 others)
+  ok  the 20 normals lie on the 10 three-fold axes (two parallel planes each), found 10
+  Sphericus of the 20 small circles: crossing points by (circles through it, at a corner?, crossing angles, tangent):
+    60 points: (2, False, (75.522488,), np.False_)
+    20 points: (6, True, (15.522488, 44.477512, 60.0, 75.522488), np.False_)
+  ok  six circles through each of the 20 corners
+3. Vacuus test
+  ok  dodecahedron: 60 (face, edge) walls, all distinct, one t = ['0.527864045000420607181652662537']
+  ok  t = 5 − 2√5 (≈ 0.5279): the 60 pit walls of the Vacuus-Solid (dodecahedron, 5 − 2√5) lie on the 20 planes, three walls per plane
+  ok  the other face at each edge: the plane meets its axis at −√5 (beyond the centre): not a wall
+  ok  cube: each of the 12 cube-edge planes is a wall (tip at t = 1/φ) of one of the two cube faces at its edge: 2 of each face’s 4 walls
+  cube faces: walled edges run along axis [((0, -1), 2), ((0, 1), 2), ((1, -1), 0), ((1, 1), 0), ((2, -1), 1), ((2, 1), 1)]  (ridge of that face along {(0, 1): 1, (0, -1): 1, (1, 1): 2, (1, -1): 2, (2, 1): 0, (2, -1): 0} )
+4. along the slider
+  h = 0.0500  T12 defect 0.2180883555  T8 defect 0.2735196900 (formula |1 − h − h²|/(2√3) = 0.2735196900)
+  h = 0.1000  T12 defect 0.2104524876  T8 defect 0.2569208698 (formula |1 − h − h²|/(2√3) = 0.2569208698)
+  h = 0.1500  T12 defect 0.2006647623  T8 defect 0.2388786739 (formula |1 − h − h²|/(2√3) = 0.2388786739)
+  h = 0.2000  T12 defect 0.1886941426  T8 defect 0.2193931023 (formula |1 − h − h²|/(2√3) = 0.2193931023)
+  h = 0.2500  T12 defect 0.1745126221  T8 defect 0.1984641550 (formula |1 − h − h²|/(2√3) = 0.1984641550)
+  h = 0.3000  T12 defect 0.1580949032  T8 defect 0.1760918321 (formula |1 − h − h²|/(2√3) = 0.1760918321)
+  h = 0.3500  T12 defect 0.1394181106  T8 defect 0.1522761335 (formula |1 − h − h²|/(2√3) = 0.1522761335)
+  h = 0.4000  T12 defect 0.1184615385  T8 defect 0.1270170592 (formula |1 − h − h²|/(2√3) = 0.1270170592)
+  h = 0.4500  T12 defect 0.0952064248  T8 defect 0.1003146093 (formula |1 − h − h²|/(2√3) = 0.1003146093)
+  h = 0.5000  T12 defect 0.0696357518  T8 defect 0.0721687836 (formula |1 − h − h²|/(2√3) = 0.0721687836)
+  h = 0.5500  T12 defect 0.0417340681  T8 defect 0.0425795824 (formula |1 − h − h²|/(2√3) = 0.0425795824)
+  h = 0.6000  T12 defect 0.0114873305  T8 defect 0.0115470054 (formula |1 − h − h²|/(2√3) = 0.0115470054)
+  h = 0.6500  T12 defect 0.0211172369  T8 defect 0.0209289473 (formula |1 − h − h²|/(2√3) = 0.0209289473)
+  h = 0.7000  T12 defect 0.0560912685  T8 defect 0.0548482756 (formula |1 − h − h²|/(2√3) = 0.0548482756)
+  h = 0.7500  T12 defect 0.0934453688  T8 defect 0.0902109796 (formula |1 − h − h²|/(2√3) = 0.0902109796)
+  h = 0.8000  T12 defect 0.1331892132  T8 defect 0.1270170592 (formula |1 − h − h²|/(2√3) = 0.1270170592)
+  h = 0.8500  T12 defect 0.1753316370  T8 defect 0.1652665146 (formula |1 − h − h²|/(2√3) = 0.1652665146)
+  h = 0.9000  T12 defect 0.2198807159  T8 defect 0.2049593456 (formula |1 − h − h²|/(2√3) = 0.2049593456)
+  h = 0.9500  T12 defect 0.2668438375  T8 defect 0.2460955522 (formula |1 − h − h²|/(2√3) = 0.2460955522)
+  h = 0.6180  T12 defect 0.0000000000  T8 defect 0.0000000000 (formula |1 − h − h²|/(2√3) = 0.0000000000)
+  ok  T8 defect = |1 − h − h²|/(2√3) at every sample
+  h = 1/4: truncated-triangle sections among planes through 3 corners: [(8, 'RRR', 0.180422)]
+  h = 1/2: truncated-triangle sections among planes through 3 corners: [(8, 'RRR', 0.433013)]
+  h = 3/4: truncated-triangle sections among planes through 3 corners: [(8, 'CCC', 0.57735)]
+  h = 1/10: truncated-triangle sections among planes through 3 corners: [(8, 'RRR', 0.063509)]
+  h = 9/10: truncated-triangle sections among planes through 3 corners: [(8, 'CCC', 0.57735)]
+  h = 1/phi: truncated-triangle sections among planes through 3 corners: [(12, 'CCRRRR', -0.57735), (8, 'CCCRRR', 0.57735)]
+5. pairs and core
+  ok  10 parallel pairs, each plane and its partner on opposite sides at the same distance 1/√3 (gap 2/√3)
+  ok  30 pairs meet along a shared dodecahedron edge (on the surface); the other 150 cross through the interior
+  ok  all 180 non-parallel pairs cross inside the solid (shortest common chord 1.236068)
+  planes parallel to a face of: {'dodecahedron (roofed cube)': 0, 'cube': 0, 'rhombic dodecahedron': 0, 'octahedron': 8}
+  ok  no plane is parallel to a face of the roofed cube, the cube or the rhombic dodecahedron; the 8 three-cube-corner planes are parallel to the octahedron’s faces
+  h = 0.0000: octahedral core |x|+|y|+|z| ≤ 0.000000, share of the roofed cube 0.000000
+  h = 0.2000: octahedral core |x|+|y|+|z| ≤ 0.240000, share of the roofed cube 0.001778
+  h = 0.4000: octahedral core |x|+|y|+|z| ≤ 0.560000, share of the roofed cube 0.018667
+  h = 0.6000: octahedral core |x|+|y|+|z| ≤ 0.960000, share of the roofed cube 0.082286
+  h = 0.8000: octahedral core |x|+|y|+|z| ≤ 1.000000, share of the roofed cube 0.085734
+  h = 1.0000: octahedral core |x|+|y|+|z| ≤ 1.000000, share of the roofed cube 0.083333
+  h = 0.6180: octahedral core |x|+|y|+|z| ≤ 1.000000, share of the roofed cube 0.092131
+  ok  control: the plane through corners 0, 1, 8 is not a truncated triangle (5-gon)
+FINAL ok

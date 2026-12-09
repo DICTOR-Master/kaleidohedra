@@ -1,0 +1,17 @@
+h = 1/phi: directed-edge graph 84 nodes 120 arcs; 108 simple cycles (≤ 24), 7 up to symmetry
+   6 sides LssLss                   copies   12  dev [18.0, 54.0, 18.0, 18.0, 54.0, 18.0]
+   8 sides LsRsLsRs                 copies   12  dev [18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 54.0, 18.0]
+   8 sides LsRsLsRs                 copies   12  dev [18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 54.0, 18.0]
+  14 sides LsRsLssLsRsLss           copies   12  dev [18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 18.0, 18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 18.0]
+  14 sides LsRsLssLsRsLss           copies   12  dev [18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 18.0, 18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 18.0]
+  22 sides LsRsLsRsLssLsRsLsRsLss   copies   24  dev [18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 18.0, 18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 18.0]
+  22 sides LsRsLsRsLssLsRsLsRsLss   copies   24  dev [18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 18.0, 18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 54.0, 18.0, 18.0, 54.0, 18.0]
+h = 1/2: directed-edge graph 84 nodes 96 arcs; 12 simple cycles (≤ 24), 1 up to symmetry
+   6 sides sLssLs                   copies   12  dev [24.095, 24.095, 41.81, 24.095, 24.095, 41.81]
+h = 3/4: directed-edge graph 84 nodes 96 arcs; 24 simple cycles (≤ 24), 2 up to symmetry
+   8 sides sLsRsLsR                 copies   12  dev [11.31, 11.31, 46.848, 46.848, 11.31, 11.31, 46.848, 46.848]
+   8 sides sLsRsLsR                 copies   12  dev [11.31, 11.31, 46.848, 46.848, 11.31, 11.31, 46.848, 46.848]
+h = 1/4: directed-edge graph 84 nodes 96 arcs; 12 simple cycles (≤ 24), 1 up to symmetry
+   6 sides sLssLs                   copies   12  dev [36.04, 36.04, 17.92, 36.04, 36.04, 17.92]
+shortest cycle at 1/φ: LssLss, out-of-plane singular value 0.441056 (skew)
+FINAL ok

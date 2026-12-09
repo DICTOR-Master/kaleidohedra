@@ -1,0 +1,39 @@
+A. h = 1/φ
+  ok  family 2 cube corners: the six corners [18, 1, 0, 16, 14, 15] are coplanar
+  ok    distance from the centre sqrt(3)/3 = 1/√3
+  ok    all six angles 120°
+  ok    sides alternate 2/φ and 2 (squares 6 - 2*sqrt(5), 4): a truncated triangle
+  ok    its normal runs through a corner (a three-fold axis)
+  ok  family 3 cube corners: the six corners [19, 5, 12, 0, 9, 3] are coplanar
+  ok    distance from the centre sqrt(3)/3 = 1/√3
+  ok    all six angles 120°
+  ok    sides alternate 2/φ and 2 (squares 6 - 2*sqrt(5), 4): a truncated triangle
+  ok    its normal runs through a corner (a three-fold axis)
+  ok  small circle on the circumsphere √3: cos(angular radius) = (1/√3)/√3 = 1/3, radius arccos(1/3) ≈ 70.53°
+B. Vacuus
+  ok    family 2, edge [1, 18]: t = [-sqrt(5), 5 - 2*sqrt(5)] (−√5 and 5 − 2√5)
+  ok    family 2, cube edge [0, 1], cube face x0 = 1: t = -1/2 + sqrt(5)/2
+  ok    family 2, cube edge [0, 1], cube face x1 = 1: t = -sqrt(5)/2 - 1/2
+  ok    family 2, edge [0, 16]: t = [-sqrt(5), 5 - 2*sqrt(5)] (−√5 and 5 − 2√5)
+  ok    family 2, edge [14, 15]: t = [-sqrt(5), 5 - 2*sqrt(5)] (−√5 and 5 − 2√5)
+  ok    family 3, edge [5, 19]: t = [-sqrt(5), 5 - 2*sqrt(5)] (−√5 and 5 − 2√5)
+  ok    family 3, edge [0, 12]: t = [-sqrt(5), 5 - 2*sqrt(5)] (−√5 and 5 − 2√5)
+  ok    family 3, edge [3, 9]: t = [-sqrt(5), 5 - 2*sqrt(5)] (−√5 and 5 − 2√5)
+  ok  the 20 planes are the faces of a regular icosahedron of edge 2/φ² (inradius 1/√3)
+  ok  the pit tips (t = 5 − 2√5 of the face distance sqrt(2*sqrt(5)/5 + 1)) are its 12 corners: distance sqrt(5 - 2*sqrt(5))
+  volumes: dodecahedron 2*sqrt(5) + 10, inner icosahedron 70/3 - 10*sqrt(5), ratio 25/6 - 11*sqrt(5)/6 ≈ 0.067209
+  the 12 pits together: -4 + 2*sqrt(5) ≈ 0.472136 of the dodecahedron
+C. along the slider
+  T12: non-zero 4-point determinants factor as ['-2*(h - 1)*(h + 1)**2*(h**2 + h - 1)', '2*(h + 1)*(h**2 + h - 1)', '2*(h + 1)**2*(h**2 + h - 1)'] ...; roots in (0, 1): {-1/2 + sqrt(5)/2}
+  ok    T12 corners coplanar only at h = 1/φ
+  T8: non-zero 4-point determinants factor as ['(h + 1)**2*(h**2 - 3*h + 3)*(h**2 + h - 1)', '-(h + 1)**2*(h**2 - 3*h + 3)*(h**2 + h - 1)', '-2*(h + 1)*(h**2 + h - 1)'] ...; roots in (0, 1): {-1/2 + sqrt(5)/2}
+  ok    T8 corners coplanar only at h = 1/φ
+  ok    T8: its corners sit on two levels [h*(h + 1), 1] along the axis [1, 1, -1]: defect |1 − h − h²|/(2√3)
+  ok    T8 plane [1, 1, -1]·x = h*(h + 1) through three ridge ends (h ≤ 1/φ): a truncated triangle for every h in the range; sides² 2*(h + 1)**2*(h**2 - h + 1)**2/(h**2 + h + 1) and 2*(h + 1)**2*(h**2 - h - 1)**2/(h**2 + h + 1)
+  ok    the section is a hexagon at 7 sample heights across the range (same edges cut)
+  ok    at h = 0 the level h + h² is 0: the plane is central, the section the cube’s regular hexagon
+  ok    T8 plane [1, 1, -1]·x = 1 through three cube corners (h ≥ 1/φ): a truncated triangle for every h in the range; sides² 8*h**2/(h**2 + h + 1) and 8/(h**2 + h + 1)
+  ok    the section is a hexagon at 7 sample heights across the range (same edges cut)
+D. straightest continuation of a ridge
+  ok    the coordinate planes are mirrors of the roofs for every h; a ridge lies in one; a path in a mirror plane makes equal angles on both sides at every edge and corner it meets, so it is the straightest continuation (Polthier–Schmies rule), closed, a great circle (roofpaths.py: closed at h = 1/4, 1/2, 1/φ, 3/4, 9/10 with angle 0 from the plane)
+FINAL ok
