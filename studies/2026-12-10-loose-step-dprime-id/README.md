@@ -15,7 +15,11 @@ Both one-parameter families (only 5- and 3-fold) cross r = 1 at b = 0.8389390482
 - Axis hull 5+3 (the dodecahedron–icosahedron hull family, the Metaxyhexecontahedron's family): a pentakis-dodecahedron FORM (32 corners, 60 triangles). Contacts: 20 corners of D′ on its faces; 12 of its corners on faces of ID.
 The two appear at the same parameter and scale (likely polars of each other; to check). So D′ ⊂ ID is closed (float) — the third of the three loose steps, by a member of the same family that closed RT ⊂ I·φ³ (M, §3) and by its truncated-icosahedron partner.
 
-## Penta-die families (DICTO: "penta-die") — job dprime-dice, running
-The free-depth fair-dice screen of gap R14/L4 rerun with D′ and ID as the stations (dice/, stations O → D′, rTI → ID).
+## Penta-die families (DICTO: "penta-die") — job dprime-dice, FINAL ok (dice/logs/screen.txt, dice/data/screen.json)
+The free-depth fair-dice screen of gap R14/L4 rerun with D′ and ID as the stations (dice/, stations O → D′, rTI → ID; 23 families, 200 values each; double precision, a locator only).
+- Sign changes of t₁ − 1 (a fair die touching D′ and ID), screen level: Ih I20 + 60, RT30 + 60, I20 + RT30 + 60 on the arc D–I; Ih I20 + 60, RT30 + 60, I20 + RT30 + 60 on the arc I–RT; Th C6 + 12, O8 + 12, C6 + O8 + 12 on the pyritohedral arc; and the first family through Goi.
+- The Penta-die's own family (Ih D12 + 60, arcs D–I, I–RT, D–RT) fits D′ ⊂ ID everywhere and never touches both: the Penta-die does not close this step.
+- The old Goi control value (t₁ = 0.99707) belongs to O ⊂ rTI and does not apply here (stations changed); Goi itself gives t₁ = 0.8686 against D′ ⊂ ID.
+- Not certified: certify.py with D′ and ID exact would pin each crossing (as on 4 Dec for O ⊂ rTI).
 
 NEXT: exact b* and λ (Q(√5) or a quadratic over it), polarity of the two members, names (DICTO), and the dice result.
