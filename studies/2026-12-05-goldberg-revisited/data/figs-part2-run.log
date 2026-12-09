@@ -1,0 +1,133 @@
+== scancrops
+scan-1977-p101-6VI.png (980, 210) ink pixels 25648
+scan-1977-p101-6X.png (980, 280) ink pixels 28905
+scan-1977-p102-6XIV.png (980, 300) ink pixels 39296
+FINAL ok
+== parallelepiped
+6-II-1 copies 2 parallelepiped volume 24 piece 12 ok
+6-III-1 copies 4 parallelepiped volume 80 piece 20 ok
+6-IV-1 copies 4 parallelepiped volume 32 piece 8 ok
+6-V-1 copies 2 parallelepiped volume 32 piece 16 ok
+FINAL ok
+== hexprism
+6-I 2 copies; hexagonal prism faces [4, 4, 4, 4, 4, 4, 6, 6] volume 57 ok
+6-XVIII 4 copies; hexagonal prism faces [4, 4, 4, 4, 4, 4, 6, 6] volume 18 ok
+FINAL ok
+== patches
+6-VI certificate True period 4 patch 8 ok
+6-IX certificate True period 12 patch 12 ok
+6-XVI certificate True period 12 patch 12 ok
+6-XX certificate True period 8 patch 12 ok
+FINAL ok
+== volume
+6-VIII rhombohedron copies 6 parent volume 20 ok
+6-X cube / rhombohedron copies 3 parent volume 8 ok
+6-XI octahedral double pyramid (two cube pyramids) copies 4 parent volume 8/3 ok
+6-XII truncated octahedron copies 24 parent volume 32 ok
+6-XIV 16-faced space-filler (Voronoi cell of the diamond structure) copies 12 parent volume 8 ok
+6-XV 5-XII copies 2 parent volume 3/4 ok
+6-XVII clam (6-XVI) copies 2 parent volume 1/3 ok
+6-XIX prism copies 2 parent volume 4 ok
+FINAL ok
+== transfers
+6-VII(-1,1) (Lean corners) parts fill the half rhombohedron: True {'V': 8, 'E': 12, 'F': 6, 'faces': (3, 3, 4, 4, 5, 5), 'degrees': (3, 3, 3, 3, 3, 3, 3, 3)} ; mirror y = z image = 6-XIII: True ; congruence signs {1, -1}
+6-XX stretched by diag(1,2,1) = 6-XX-0(2): True ; certificates True True
+FINAL ok
+== 6XX12
+6-XX-1 schematic {'V': 7, 'E': 11, 'F': 6, 'faces': (3, 3, 3, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 4)} ; 6-XX-2 schematic {'V': 6, 'E': 10, 'F': 6, 'faces': (3, 3, 3, 3, 4, 4), 'degrees': (3, 3, 3, 3, 4, 4)}
+FINAL ok
+== 16faced
+rho 1/4 = diamond cell: True ; faces 16 16 ; volumes 73/9 8 ; dihedral cosines at 1/3: {-5/17, -11*sqrt(17)/51, 1/3}
+FINAL ok
+== trd
+6-II-0 with q = sqrt3 p (rhombus angle 120 deg at the corner whose lateral edge vanishes, 60 deg at the others), s = 1/sqrt2, rhombus side 1/sqrt3, h = 2 s p = 1/sqrt6 (construction in units p, q, s p: True); distance-preserving vertex map onto shape (c): {'A': 'F', 'B': 'B', 'C': 'A', 'D': 'D', 'E': 'G', 'F': 'C', 'H': 'E'}
+TRD corners 14 ; trapezoids [['D', 'E', 'F', 'G'], ['B', 'C', 'F', 'G']] ; ok True
+FINAL ok
+== families
+6-I (4, 5, 3, 1, 2, 1, 1, 3) 8 12 57/2 ok
+6-I (3, 4, 4, -1, 2, 2, -1, 4) 8 12 48 ok
+6-I (2, 2, 2, 0, 2, 0, 0, 2) 8 12 8 ok
+6-I (4, 3, 2, 1, 2, 2, 0, 1) 8 12 6 ok
+6-II-1 (2, 1, Fraction(1, 4), 3) 8 12 12 ok
+6-II-1 (1, 1, Fraction(1, 2), 2) 8 12 4 ok
+6-II-1 (2, 1, Fraction(1, 2), Fraction(5, 2)) 8 12 10 ok
+6-II-1 (1, 2, 1, 3) 8 12 12 ok
+6-II-0 (2, 1, Fraction(1, 4)) 7 11 4 ok
+6-II-0 (1, 1, Fraction(1, 2)) 7 11 2 ok
+6-II-0 (1, 2, 1) 7 11 8 ok
+6-II-0 (2, 1, 1) 7 11 16 ok
+6-III-1 (3, 2, 2, 2, 0) 8 12 20 ok
+6-III-1 (3, 2, 2, 2, Fraction(1, 2)) 8 12 20 ok
+6-III-1 (3, 2, 2, 2, Fraction(3, 4)) 8 12 20 ok
+6-III-1 (4, 1, 3, 1, Fraction(1, 2)) 8 12 15 ok
+6-III-0 (3, 2, 2, 2) 7 11 20 ok
+6-III-0 (4, 1, 2, 2) 7 11 20 ok
+6-III-0 (3, 2, 4, 1) 7 11 20 ok
+6-III-0 (Fraction(5, 2), 2, 1, 2) 7 11 9 ok
+6-IV-1 (Fraction(1, 2), Fraction(1, 4), 2) 8 12 8 ok
+6-IV-1 (Fraction(1, 2), Fraction(1, 4), Fraction(3, 2)) 8 12 6 ok
+6-IV-1 (1, Fraction(1, 2), Fraction(5, 2)) 8 12 10 ok
+6-IV-1 (Fraction(1, 2), Fraction(-1, 4), 2) 8 12 8 ok
+6-IV-0 (Fraction(1, 2), Fraction(1, 4)) 7 11 4 ok
+6-IV-0 (Fraction(1, 2), Fraction(1, 8)) 7 11 4 ok
+6-IV-0 (1, Fraction(1, 2)) 7 11 8 ok
+6-IV-0 (Fraction(1, 2), Fraction(2, 5)) 7 11 4 ok
+6-V-1 (Fraction(1, 2), Fraction(1, 4), 2) 8 12 16 ok
+6-V-1 (Fraction(1, 2), Fraction(1, 4), 1) 8 12 8 ok
+6-V-1 (1, Fraction(1, 2), 2) 8 12 16 ok
+6-V-1 (Fraction(1, 4), 0, 1) 8 12 8 ok
+6-V-0 (Fraction(1, 2), Fraction(1, 4)) 7 11 6 ok
+6-V-0 (1, Fraction(1, 4)) 7 11 10 ok
+6-V-0 (Fraction(1, 4), Fraction(1, 4)) 7 11 4 ok
+6-V-0 (1, 1) 7 11 16 ok
+6-VII (3, 1) 8 12 10/3 ok
+6-VII (2, 0) 8 12 4/3 ok
+6-VII (1, 2) 8 12 5/6 ok
+6-VII (-1, 1) 8 12 2/3 ok
+6-VIII (3, 1, 1) 7 11 10/3 ok
+6-VIII (2, 0, Fraction(1, 2)) 7 11 4/3 ok
+6-VIII (2, 0, 3) 7 11 4/3 ok
+6-VIII (3, 1, Fraction(1, 4)) 7 11 10/3 ok
+6-X (2, 0, Fraction(-1, 4)) 6 10 8/3 ok
+6-X (2, 0, Fraction(1, 3)) 6 10 8/3 ok
+6-X (2, 0, Fraction(3, 4)) 6 10 8/3 ok
+6-X (3, 1, 0) 6 10 20/3 ok
+6-XI (0,) 5 9 2/3 ok
+6-XI (Fraction(1, 4),) 5 9 2/3 ok
+6-XI (Fraction(1, 2),) 5 9 2/3 ok
+6-XI (Fraction(3, 4),) 5 9 2/3 ok
+6-XIV (Fraction(-3, 4),) 7 11 2/3 ok
+6-XIV (Fraction(-1, 2),) 7 11 2/3 ok
+6-XIV (Fraction(-1, 3),) 7 11 2/3 ok
+6-XIV (Fraction(-1, 8),) 7 11 2/3 ok
+6-XV (Fraction(1, 2), 1, 3) 8 12 3/8 ok
+6-XV (Fraction(1, 2), 1, Fraction(5, 2)) 8 12 3/8 ok
+6-XV (Fraction(1, 3), Fraction(1, 2), 2) 8 12 5/24 ok
+6-XV (1, 1, 4) 8 12 1/2 ok
+6-XVII (Fraction(1, 4),) 6 10 1/6 ok
+6-XVII (Fraction(1, 2),) 6 10 1/6 ok
+6-XVII (1,) 6 10 1/6 ok
+6-XVII (3,) 6 10 1/6 ok
+6-XVIII (1, 1, 1, 3, 0) 8 12 9/2 ok
+6-XVIII (2, 1, 3, 2, 1) 8 12 10 ok
+6-XVIII (1, 2, Fraction(1, 2), 2, 0) 8 12 9/2 ok
+6-XVIII (1, Fraction(1, 2), 2, 3, -1) 8 12 9/2 ok
+6-XIX (1, 2, 2, 0, Fraction(1, 2)) 8 12 2 ok
+6-XIX (2, 1, 3, 1, 1) 8 12 3 ok
+6-XIX (1, 2, 2, 0, Fraction(1, 4)) 8 12 2 ok
+6-XIX (1, 1, 3, 1, Fraction(3, 4)) 8 12 3/2 ok
+6-XX-0 (Fraction(1, 2),) 5 9 1/4 ok
+6-XX-0 (1,) 5 9 1/2 ok
+6-XX-0 (2,) 5 9 1 ok
+6-XX-0 (3,) 5 9 3/2 ok
+6-XXI (Fraction(1, 2),) 8 12 7/6 ok
+6-XXI (1,) 8 12 7/3 ok
+6-XXI (Fraction(3, 2),) 8 12 7/2 ok
+6-XXI (2,) 8 12 14/3 ok
+FINAL ok
+== 6XIV
+6-XIV a = -3/4 {'V': 7, 'E': 11, 'F': 6, 'faces': (3, 3, 3, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 4)}
+6-XIV a = -1/2 {'V': 7, 'E': 11, 'F': 6, 'faces': (3, 3, 3, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 4)}
+6-XIV a = -1/3 {'V': 7, 'E': 11, 'F': 6, 'faces': (3, 3, 3, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 4)}
+6-XIV a = -1/8 {'V': 7, 'E': 11, 'F': 6, 'faces': (3, 3, 3, 4, 4, 5), 'degrees': (3, 3, 3, 3, 3, 3, 4)}
+FINAL ok
