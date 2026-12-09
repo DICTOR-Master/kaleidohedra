@@ -50,3 +50,6 @@ Exact arithmetic (sympy, radicals only; every pit corner solved exactly as the m
 | octahedron | 4/3 | 32/27 | 32/27 | 0 | none | 0 |
 Correction to the float table: the cube's corner pit piece is a tetrahedron (4 corners, 4 faces), not 7/7 (the float union counted points on edges).
 Icosahedron and dodecahedron: job hullfill-exact (plan ~/dicto-alerts/plans/hullfill-exact.plan).
+
+## DICTO 10 Dec on the filled renders: "someone forgot what the shape of the cube should be"
+Right: the hull of the cube's 24 heptahedra is a truncated cube (6 octagons with sides 2/3 and 2√2/3, 8 triangles; corners at the permutations of (±1, ±1, ±1/3)), so the hull fill gives a cube with its corners sliced off, not the cube. Only the corner stars (not heptahedra) restore the corners. Decision: no "flat outside" app option; the clean cubes are two octahedron heptahedra (Prop. 3) and the cube grid (infinite expansion). For #126 next version: one line that filling a stopped build to its hull truncates the solid.
