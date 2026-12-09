@@ -1,0 +1,33 @@
+A done
+B Wulff done
+C axis hull done
+B Wulff: grid cells where r crosses 1 (closing members exist along a curve): 150; r range 0.9472..1.3090
+C axis hull: grid cells where r crosses 1 (closing members exist along a curve): 107; r range 0.9472..1.3090
+closest members (|r-1|, name, r = lam_max/lam_min, corners, faces):
+  0.001265  B Wulff b=0.8400 c=0.8850  r=1.001265  corners 120  faces {4: 30, 6: 20, 10: 12}
+  0.001265  B Wulff b=0.8400 c=0.8900  r=1.001265  corners 120  faces {4: 30, 6: 20, 10: 12}
+  0.001265  B Wulff b=0.8400 c=0.8950  r=1.001265  corners 120  faces {4: 30, 6: 20, 10: 12}
+  0.001265  B Wulff b=0.8400 c=0.9200  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=0.9550  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=0.9600  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=0.9650  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=0.9700  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=0.9750  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=0.9800  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=0.9850  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=0.9900  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=0.9950  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0000  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0050  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0100  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0150  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0200  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0250  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0300  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0350  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0400  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0450  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0500  r=1.001265  corners 60  faces {5: 12, 6: 20}
+  0.001265  B Wulff b=0.8400 c=1.0550  r=1.001265  corners 60  faces {5: 12, 6: 20}
+FINAL ok
+[exit 0]

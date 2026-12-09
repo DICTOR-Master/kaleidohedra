@@ -1,0 +1,21 @@
+# The last loose step D′ ⊂ ID of the twelve-station golden cycle (10 Dec 2026)
+DICTO (10 Dec): "is this step still loose" → yes (Vajrayana §2: the Cleo-star dodecahedron D′ = (2/3)·D sits loosely in ID); then "continue with jobs on compute machine", "penta-die". With Claude (Anthropic). Float (double precision, bisection to 1e-12); exact form to follow.
+
+A solid S closes the step when, with common centre and axes, λmin (least scale holding D′) = λmax (largest scale inside ID); r = λmax/λmin. Stations: I, ID from stations.json (Dharma frame); D′ = 2 × face centres of I (Cleo star tips).
+
+## Search (scripts/search.py, job dprime-id, FINAL ok; logs/search.txt)
+- A. Dancing copies (20 roof truncated triangles through the centre, every angle 0–60° in 0.05°): no crossing.
+- B. Wulff shapes (planes on 5-, 3-, 2-fold axes at 1, b, c): r 0.9472–1.3090; crossing cells 150 (a curve of closing members).
+- C. Axis hulls (points on 5-, 3-, 2-fold axes at 1, b, c): r 0.9472–1.3090; crossing cells 107.
+- Fixed: O, rTI do not close it.
+
+## The closing members on the simplest edge (scripts/refine.py)
+Both one-parameter families (only 5- and 3-fold) cross r = 1 at b = 0.838939048243, scale λ = 1.1135163644:
+- Wulff 5+3: a truncated-icosahedron FORM (60 corners; 12 pentagons, 20 hexagons; not the Archimedean one). Contacts: all 20 corners of D′ on its faces AND all 60 of its corners on faces of ID: tight on both sides.
+- Axis hull 5+3 (the dodecahedron–icosahedron hull family, the Metaxyhexecontahedron's family): a pentakis-dodecahedron FORM (32 corners, 60 triangles). Contacts: 20 corners of D′ on its faces; 12 of its corners on faces of ID.
+The two appear at the same parameter and scale (likely polars of each other; to check). So D′ ⊂ ID is closed (float) — the third of the three loose steps, by a member of the same family that closed RT ⊂ I·φ³ (M, §3) and by its truncated-icosahedron partner.
+
+## Penta-die families (DICTO: "penta-die") — job dprime-dice, running
+The free-depth fair-dice screen of gap R14/L4 rerun with D′ and ID as the stations (dice/, stations O → D′, rTI → ID).
+
+NEXT: exact b* and λ (Q(√5) or a quadratic over it), polarity of the two members, names (DICTO), and the dice result.
