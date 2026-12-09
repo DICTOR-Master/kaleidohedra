@@ -33,3 +33,11 @@ The star fill above (fill S) gives back the smooth parent solid, which needs no 
 | tetrahedron | 4 | 16, 16 | none: the body is already convex | 0 |
 | octahedron | 8 | 24, 14 | none: the body is already convex | 0 |
 Fill H is the version for the app option (now.md item 10(e)); the star-fill card is kept as the first draft.
+
+## Infinite expansion: no pits, heptahedra only (DICTO 10 Dec: "but how about infinite expansion" → "yes put it in the study")
+Answer to the first question ("do we need gaps in heptahedra for the platonic solids"): for a finite piece, yes (the pits above); in infinite expansion, no. This is #126 Theorem 7 (cone part machine-checked: disjoint11/12/22, half1/2_shift_cone, window_cover, module Shells):
+- In the cone of each tetrahedron (O, X1, X2, X3), with steps a_i = (2/3)(X_i − O), a growth piece H(T) + Σ n_i a_i and a window piece H′(T) + Σ n_i a_i together make the parallelepiped at n; these parallelepipeds (n_i ≥ 0) tile the cone, and the cones of the solid's tetrahedra tile space. So the build grown for ever with its windows filled fills all space, with no gaps and no extra pieces.
+- Every pit, the central body's included, is filled in the limit by window pieces. A window piece is a heptahedron of the same solid: translated for C, O, D, I (centrally symmetric), turned through its centre for T (Theorem 7(d)).
+- Pits exist only at a stopped stage: the filled build of depth d contains the solid scaled by 2(d+1)/3 (Theorem 7(c)) and its outer layer is dented.
+- The octahedron, the cube's dual: X_i = the unit points on the axes, a_i = (2/3)e_i, so each parallelepiped is a cube of edge 2/3 with corners on (2/3)ℤ³, cut into its two halves (each an octahedron heptahedron, #126 Proposition 3). Its infinite expansion is the ordinary cube grid, every cube in two halves: the cube grid grown from the cube's dual. Its body (8 pieces) is already convex: the truncated octahedron.
+So the flat-outside version (hull fill) is needed only for a finite build that must stop with a flat outside, and only for D, I and C built from its own pieces (T and O bodies are convex; a cube can also be made pit-free as two octahedron heptahedra).
