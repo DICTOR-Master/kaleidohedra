@@ -1335,14 +1335,14 @@
    "notes": [
     "Published 9 Dec 2026 (Version 1, 10.5281/zenodo.24992921; concept 10.5281/zenodo.24992920; folder papers/2026-12-09-goldberg-revisited-part2; study 2026-12-05-goldberg-revisited (README Hexahedra section, LEAN.md Part II sections, data/hexahedra.json, hexahedra-run.log, figs_part2_*.py)). DICTO 9 Dec 'goldberg read ok great figures'; status-box decisions (a)-(d) as proposed (6-XX-0 marked inside Theorem 1; Prop 4 in this Part; Corollary 5 kept; subtitle).",
     "Results: Theorem 1: every member of all twenty-six rebuilt hexahedra families (Goldberg 1977 6-I to 6-XX, 1980 6-XXI, and our reconstruction 6-XX-0) fills space under the strict FillsSpace definition of Part I, Lean 4 + Palomar comparator with three kernels; 6-XX-1, 6-XX-2 not reconstructable from the text. Theorem 2 / Table 3: 108 checks of the table against the constructions, 106 agree, 2 differ (6-XIV has 11 edges not 12, and its V = E - 4); text: six misstatements and two narrower scopes; 6-X caption '1/3 of cube' is right (600 dpi). Proposition 3: the seven-faced parts of the 16-faced space-filler are halves of the rhombohedron (-1,1,1),(1,-1,1),(1,1,-1); 6-XIII, 6-XIV are 6-VII, 6-VIII of it; (6-XIII)+(6-XIV) = a 5-IV. Proposition 4: the 16-faced solid with cap height 1/3 as printed has nonzero Dehn invariant (volume 73/9), so does not fill space; with height 1/4 it is the Voronoi cell of diamond (triakis truncated tetrahedron). Corollary 5: the TRD hexahedron is Goldberg's 6-II-0 (p, q, s = sqrt3/6, 1/2, sqrt2/2). Proposition 6: exact certificates with directly congruent copies and Dehn invariant zero for one member of each family; 10 chiral, 16 achiral.",
-    "Lean entry: https://github.com/DICTOR-Master/goldberg-revisited-part2-lean, commit a9f5b48cf3efc11eb574263cf9966983918ac1b3 (a9f5b48), 26 compared theorems (GoldbergRevisited.Hexahedra.goldberg6I ... goldberg6XXI _fillsSpace); release gate hexa-release-gate 9 Dec (fresh clone: metadata parser ok, Palomar source rules ok, build 266 s, peak 12.8 GB process / 20.9 GB cgroup, 26/26 standard axioms, comparator three kernels, controls rejected). Not in Lean: direct copies, mirror-only members, 6-III k >= X/m, fractions/edge counts, Theorem 2, Props 3 (except goldberg6XIII_eq), 4, Cor 5, Dehn invariants.",
-    "Palomar: ready, not submitted (DICTO posts the short note after CI is green; full block PALOMAR-BLOCK.md in the paper folder)."
+    "Lean entry: https://github.com/DICTOR-Master/goldberg-revisited-part2-lean, commit 87d87461ff387d9725ed40fbe641178468d9cb0d (87d8746), 26 compared theorems (GoldbergRevisited.Hexahedra.goldberg6I ... goldberg6XXI _fillsSpace); release gate hexa-release-gate 9 Dec (fresh clone: metadata parser ok, Palomar source rules ok, build 266 s, peak 12.8 GB process / 20.9 GB cgroup, 26/26 standard axioms, comparator three kernels, controls rejected). Not in Lean: direct copies, mirror-only members, 6-III k >= X/m, fractions/edge counts, Theorem 2, Props 3 (except goldberg6XIII_eq), 4, Cor 5, Dehn invariants.",
+    "Palomar: submitted by DICTO 10 Dec 2026 (commit 87d8746, CI green); awaiting review."
    ],
    "lean": {
     "repository": "https://github.com/DICTOR-Master/goldberg-revisited-part2-lean",
-    "commit": "a9f5b48cf3efc11eb574263cf9966983918ac1b3",
+    "commit": "87d87461ff387d9725ed40fbe641178468d9cb0d",
     "compared_theorems": 26,
-    "palomar": "submitted to Palomar by DICTO 9 Dec 2026 (a9f5b48, CI green); awaiting review"
+    "palomar": "submitted to Palomar by DICTO 10 Dec 2026 (87d8746, CI green, palomar_check OK); awaiting review"
    }
   }
  },
