@@ -1,7 +1,8 @@
 // Euclid's roofs · the 20 truncated triangles (DICTO 2026-12-09) in the Euclid–Kepler–Pacioli cell world, through the real UI on a
-// desktop (1400×1000): the view picked from the View menu after Euclid's roofs; one pair (flat, both planes, the caption naming the
-// truncated triangle), every pair in the menu; all 20 with the heart; along a three-fold axis; the small circles and the pit walls;
-// the roof height off 1/φ (the six corners leave their plane, the caption says so) and back (snaps to 1/φ). No page errors.
+// desktop (1400×1000): the view picked from the View menu after Euclid's roofs; the default (one pair + the heart, a quiet frame: no
+// cube edges, corner dots only for one pair, a one-line caption); every pair in the menu; all 20 with the heart; along a three-fold
+// axis; the hexagon kinds one at a time (Combine adds a second); heart, circles, walls one at a time; the stack (one axis upright);
+// the roof height off 1/φ (not flat) and back (snaps to 1/φ). No page errors.
 // Screenshots in $SHOTS (default /tmp/roof-tt-shots).
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
@@ -35,93 +36,108 @@ ok(true, 'the EKP world opens from the menu');
 
 const probe = async () => (await page.evaluate(() => window.__roofFoldProbe())).triangles;
 const caption = () => page.locator(`${RP} .rf-tt-caption`).textContent();
+const hLabel = () => page.locator(`${RP} .rf-tt-h-label`).textContent();
+const pairSel = `${RP} [data-select="ttPair"]`;
+const active = async (k) => (await page.locator(`${RP} button[data-tt="${k}"].active`).count()) === 1;
+const click = async (k, ms = 700) => { await page.click(`${RP} button[data-tt="${k}"]`); await page.waitForTimeout(ms); };
+const setTT = async (k, on) => { if ((await active(k)) !== on) await click(k); };
+const slide = async (u) => { await page.locator(`${RP} .rf-tt-h-row input`).fill(String(u)); await page.waitForTimeout(900); };
 const options = await page.locator(`${RP} [data-select="mode"] option`).evaluateAll((o) => o.map((x) => [x.value, x.textContent]));
 const at = options.findIndex(([v]) => v === 'roofTT');
 ok(at > 0 && options[at - 1][0] === 'roofs' && options[at][1] === "Euclid's roofs · the 20 truncated triangles", `View menu: "${options[at]?.[1]}" after Euclid's roofs`);
-await page.selectOption(`${RP} [data-select="mode"]`, 'roofTT'); await page.waitForTimeout(1200);
-// reset to the default state (the view is remembered between visits)
-const pairSel = `${RP} [data-select="ttPair"]`;
-await page.selectOption(pairSel, '0'); await page.waitForTimeout(600);
-const setTT = async (k, on) => { if ((await page.locator(`${RP} button[data-tt="${k}"].active`).count() === 1) !== on) { await page.click(`${RP} button[data-tt="${k}"]`); await page.waitForTimeout(500); } };
-for (const k of ['regular', 'mirror', 'diagonal', 'stack', 'heart', 'circles', 'walls', 'along']) await setTT(k, false);
-await setTT('tri', true);
-const slide = async (u) => { await page.locator(`${RP} .rf-tt-h-row input`).fill(String(u)); await page.waitForTimeout(900); };
-await slide(505); await page.waitForTimeout(800);
+await page.selectOption(`${RP} [data-select="mode"]`, 'roofTT'); await page.waitForTimeout(1400);
+
+// the default: one pair of truncated triangles and the heart, nothing else
 let pr = await probe(), cap = await caption();
-ok(pr && pr.flat && pr.loops === 2 && pr.pair === 0 && pr.defect < 1e-9, `one pair at h = 1/φ: two flat loops (${JSON.stringify(pr)})`);
-ok(cap.includes('truncated triangle') && cap.includes('every angle 120°') && cap.includes('h = 1/φ') && cap.includes('±√3/3'), `caption: "${cap}"`);
-ok(!(await page.locator(`${RP} [data-select="piece"]`).isVisible()) && await page.locator(`${RP} .rf-tt-h-row`).isVisible(), 'the build\'s Piece menu hidden; the roof-height slider shown');
+ok(pr && pr.flat && pr.pair === 0 && pr.loops === 2 && pr.heart && !pr.cube && pr.dots && !pr.circles && !pr.walls && pr.regular + pr.mirror + pr.diagonal === 0 && pr.defect < 1e-9, `default: one flat pair + the heart, no cube edges (${JSON.stringify(pr)})`);
+ok(cap === 'Truncated triangles · 3 long + 3 short · 20, in 10 parallel pairs', `one-line caption: "${cap}"`);
+ok((await hLabel()).includes('= 1/φ') && !(await page.locator(`${RP} [data-select="piece"]`).isVisible()), `slider label "${await hLabel()}"; the build's Piece menu hidden`);
 const pairs = await page.locator(`${pairSel} option`).evaluateAll((o) => o.map((x) => x.textContent));
-ok(pairs.length === 11 && pairs.filter((p) => p.includes('through a cube edge')).length === 6 && pairs.filter((p) => p.includes('across a cube diagonal')).length === 4, `pair menu: all 20 + 10 pairs, 6 through a cube edge, 4 across a diagonal`);
+ok(pairs.length === 11 && pairs.filter((p) => p.includes('through a cube edge')).length === 6 && pairs.filter((p) => p.includes('across a cube diagonal')).length === 4, 'pair menu: all 20 + 10 pairs, 6 through a cube edge, 4 across a diagonal');
+await page.screenshot({ path: `${SH}/00-default.png` });
+// the details live in the Info panel
+await click('info');
+const info = await page.locator('#worldrooffold-info').textContent();
+ok(await page.locator('#worldrooffold-info').isVisible() && info.includes('every angle 120°') && info.includes('regular icosahedron of edge 2/φ²'), 'Info: the details (120°, the heart)');
+await click('info');
+await setTT('heart', false);
+pr = await probe();
+ok(!pr.heart && pr.loops === 2, 'heart off: the pair alone');
 await page.screenshot({ path: `${SH}/01-view.png` });
-// one pair across a cube diagonal
 await page.selectOption(pairSel, '2'); await page.waitForTimeout(1000);
 pr = await probe();
-ok(pr.pair === 2 && pr.loops === 2 && pr.flat, 'pair 3 (across a cube diagonal): two flat loops');
+ok(pr.pair === 2 && pr.loops === 2 && pr.flat && pr.dots, 'pair 3 (across a cube diagonal): two flat loops, corner dots');
 await page.screenshot({ path: `${SH}/02-one-pair.png` });
-// all 20 with the heart
+// all 20 with the heart: no corner dots
 await page.selectOption(pairSel, 'all'); await page.waitForTimeout(800);
-await page.click(`${RP} button[data-tt="heart"]`); await page.waitForTimeout(1000);
-pr = await probe(); cap = await caption();
-ok(pr.pair === 'all' && pr.loops === 20 && pr.heart && cap.includes('regular icosahedron of edge 2/φ²'), `all 20 with the heart (${JSON.stringify(pr)})`);
+await setTT('heart', true); await page.waitForTimeout(400);
+pr = await probe();
+ok(pr.pair === 'all' && pr.loops === 20 && pr.heart && !pr.dots, 'all 20 with the heart; no corner dots');
 await page.screenshot({ path: `${SH}/03-all-20-heart.png` });
-// along a three-fold axis
-await page.click(`${RP} button[data-tt="along"]`); await page.waitForTimeout(1200);
-ok(await page.locator(`${RP} button[data-tt="along"].active`).count() === 1, 'along the axis: on');
+await setTT('along', true); await page.waitForTimeout(600);
 await page.screenshot({ path: `${SH}/04-along-axis.png` });
-await page.click(`${RP} button[data-tt="heart"]`); await page.waitForTimeout(800);
+await setTT('heart', false);
 await page.screenshot({ path: `${SH}/05-along-axis-no-heart.png` });
-await page.click(`${RP} button[data-tt="along"]`); await page.waitForTimeout(900);
-// small circles
-await page.click(`${RP} button[data-tt="circles"]`); await page.waitForTimeout(1200);
-pr = await probe(); cap = await caption();
-ok(pr.circles && cap.includes('arccos(1/3)'), 'small circles drawn, caption arccos(1/3)');
+await setTT('along', false); await page.waitForTimeout(500);
+// heart, circles, walls one at a time
+await setTT('heart', true); await setTT('circles', true); await page.waitForTimeout(600);
+pr = await probe();
+ok(pr.circles && !pr.heart && await active('circles') && !(await active('heart')), 'small circles turn the heart off');
 await page.screenshot({ path: `${SH}/06-small-circles.png` });
-await page.click(`${RP} button[data-tt="circles"]`); await page.waitForTimeout(600);
-// pit walls
-await page.click(`${RP} button[data-tt="walls"]`); await page.waitForTimeout(1000);
-pr = await probe(); cap = await caption();
-ok(pr.walls && cap.includes('Vacuus-Solid (dodecahedron, 5 − 2√5)'), 'pit walls drawn, caption Vacuus-Solid (dodecahedron, 5 − 2√5)');
+await setTT('walls', true);
+pr = await probe();
+ok(pr.walls && !pr.circles, 'pit walls turn the circles off');
 await page.screenshot({ path: `${SH}/07-pit-walls.png` });
-await page.click(`${RP} button[data-tt="walls"]`); await page.waitForTimeout(600);
-// the hexagon kinds by their sides: 6 equal (10 regular), 4 long + 2 short (15 mirror), 2 long + 4 short (30 diagonal)
+await setTT('walls', false);
+// the hexagon kinds one at a time
 const btns = await page.locator(`${RP} .rf-tt-options button`).evaluateAll((x) => x.map((e) => e.textContent));
-ok(['3 long + 3 short', '6 equal', '4 long + 2 short', '2 long + 4 short', 'Stack'].every((w) => btns.includes(w)), `toggles: ${btns.join(' | ')}`);
-await setTT('regular', true); await page.waitForTimeout(600);
+ok(['3 long + 3 short', '6 equal', '4 long + 2 short', '2 long + 4 short', 'Combine', 'Stack', 'Cube edges'].every((w) => btns.includes(w)), `toggles: ${btns.join(' | ')}`);
+await setTT('regular', true);
 pr = await probe(); cap = await caption();
-ok(pr.regular === 10 && pr.loops === 20 && cap.includes('Regular hexagons, 10, central: 6 equal (φ)'), `all 20 with the 10 regular central hexagons (${pr.regular})`);
+ok(pr.regular === 10 && pr.loops === 0 && !(await active('tri')) && cap === 'Regular hexagons · 6 equal · 10, through the centre', `6 equal turns the truncated triangles off: "${cap}"`);
 await page.screenshot({ path: `${SH}/09-regular-hexagons.png` });
-await setTT('regular', false); await setTT('tri', false); await setTT('mirror', true); await page.waitForTimeout(600);
+await setTT('mirror', true);
 pr = await probe(); cap = await caption();
-ok(pr.mirror === 15 && pr.loops === 0 && cap.includes('4 long (√((5 + √5)/2) ≈ 1.902) + 2 short'), 'the 15 mirror-plane hexagons, 4 long + 2 short');
+ok(pr.mirror === 15 && pr.regular === 0 && cap === 'Mirror-plane hexagons · 4 long + 2 short · 15, through the centre', `the 15 mirror-plane hexagons alone: "${cap}"`);
 await page.screenshot({ path: `${SH}/10-mirror-hexagons.png` });
-await setTT('mirror', false); await setTT('diagonal', true); await page.waitForTimeout(600);
+await setTT('diagonal', true);
 pr = await probe(); cap = await caption();
-ok(pr.diagonal === 30 && cap.includes('2 long (pentagon diagonals, 2) + 4 short'), 'the 30 diagonal hexagons, 2 long + 4 short');
+ok(pr.diagonal === 30 && pr.mirror === 0 && cap === 'Diagonal hexagons · 2 long + 4 short · 30, through the centre', `the 30 diagonal hexagons alone: "${cap}"`);
 await page.screenshot({ path: `${SH}/11-diagonal-hexagons.png` });
-await setTT('diagonal', false); await setTT('tri', true);
-// the stack: one axis, truncated triangle, regular hexagon, truncated triangle
-await setTT('stack', true); await page.waitForTimeout(1300);
+// Combine: truncated triangles with the regular hexagons
+await setTT('combine', true); await setTT('tri', true); await setTT('regular', true);
+pr = await probe();
+ok(pr.loops === 20 && pr.regular === 10 && pr.diagonal === 0, 'Combine: truncated triangles + regular hexagons (the last two)');
+await page.screenshot({ path: `${SH}/14-combine.png` });
+await setTT('combine', false);
+pr = await probe();
+ok(pr.regular === 10 && pr.loops === 0, 'Combine off: the last turned on stays');
+await setTT('tri', true);
+// the cube edges on their toggle
+await setTT('cube', true);
+ok((await probe()).cube, 'cube edges on their toggle');
+await setTT('cube', false);
+// the stack: one axis upright, only its three layers and the faint frame
+await page.selectOption(pairSel, '0'); await page.waitForTimeout(600);
+await setTT('heart', true); await setTT('stack', true); await page.waitForTimeout(800);
 pr = await probe(); cap = await caption();
-ok(pr.stack && pr.pair === 0 && pr.loops === 2 && pr.regular === 1 && cap.includes('truncated triangle (−√3/3), regular hexagon (0), truncated triangle (+√3/3)'), `stack: ${JSON.stringify(pr)}`);
+ok(pr.stack && pr.upright > 0.999999 && pr.pair === 0 && pr.loops === 2 && pr.regular === 1 && !pr.heart && !pr.dots && !pr.cube && cap.startsWith('One axis · truncated triangle, regular hexagon, truncated triangle'), `stack: ${JSON.stringify(pr)}`);
 await page.screenshot({ path: `${SH}/12-stack.png` });
 await page.selectOption(pairSel, '2'); await page.waitForTimeout(1200);
-ok((await probe()).pair === 2, 'stack on pair 3 (across a cube diagonal)');
+pr = await probe();
+ok(pr.pair === 2 && pr.upright > 0.999999, 'stack on pair 3 (across a cube diagonal), its axis upright');
 await page.screenshot({ path: `${SH}/13-stack-pair3.png` });
-await setTT('stack', false);
-// the roof height off 1/φ: not flat; one pair to see it
+await setTT('stack', false); await setTT('heart', false);
+// the roof height off 1/φ: not flat
 await page.selectOption(pairSel, '0'); await page.waitForTimeout(800);
 await slide(300);
-pr = await probe(); cap = await caption();
-ok(!pr.flat && pr.defect > 0.01 && cap.includes('not flat') && cap.includes('flat only at h = 1/φ'), `h off 1/φ: not flat (defect ${pr.defect.toFixed(4)}), "${cap.split('·').slice(-1)[0].trim()}"`);
+pr = await probe();
+ok(!pr.flat && pr.defect > 0.01 && (await hLabel()).includes('not flat'), `h off 1/φ: not flat (defect ${pr.defect.toFixed(4)}), label "${await hLabel()}"`);
 await page.screenshot({ path: `${SH}/08-h-off.png` });
 await slide(488);
-pr = await probe();
-ok(pr.flat && pr.defect < 1e-9, 'the slider snaps back to h = 1/φ: flat');
-// the build's views still work
+ok((await probe()).flat, 'the slider snaps back to h = 1/φ: flat');
 await page.selectOption(`${RP} [data-select="mode"]`, 'roofs'); await page.waitForTimeout(800);
 ok((await page.evaluate(() => window.__roofFoldProbe())).roofs?.roofs === 6 && !(await page.locator(`${RP} .rf-tt-row`).isVisible()), 'Euclid\'s roofs still works; the triangle controls hide');
-await page.selectOption(`${RP} [data-select="mode"]`, 'roofTT'); await page.waitForTimeout(800);
 ok(errors.length === 0, `no page errors (${errors.join(' | ')})`);
 console.log(`${checks} checks passed`);
 await b.close();

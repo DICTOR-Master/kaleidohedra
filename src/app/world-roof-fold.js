@@ -20,7 +20,7 @@ import * as THREE from 'three';
 import { ROOF_FOLD_KINDS, ROOF_FOLD_COLOURS, ROOF_FOLD_WORLD_SCALE as WS, roofFoldSolids, mergedDodecaSurface, mergedDodecaEdges, ROOF_FOLD_PATTERNS, siteParity, turnPoint } from '../krp-core/src/geometry-extensions/roof-fold.js';
 import { request } from '../krp-core/src/request.js';
 import { ROOF_STOPS, ROOF_STOP_U, roofHOfU, roofStopOf, roofsAt, roofCube } from './euclid-roofs.js';
-import { TT_H, TT_AXIS_COLOURS, TT_COLOURS, HEX_KIND_COLOURS, ttPlanes, ttLoops, roofedSolid, cubeEdges as ttCubeEdges, pitWalls, heart, smallCircles, centralHexagons, irregularCentralHexagons, ttViewDir } from './roof-truncated-triangles.js';
+import { TT_H, TT_AXES, TT_AXIS_COLOURS, TT_COLOURS, HEX_KIND_COLOURS, ttPlanes, ttLoops, roofedSolid, cubeEdges as ttCubeEdges, pitWalls, heart, smallCircles, centralHexagons, irregularCentralHexagons, ttViewDir, TT_DEFAULTS, TT_GROUPS, ttToggle } from './roof-truncated-triangles.js';
 import { PAPER_FIGS, PARTIAL_STOPS, PARTIAL_STOP_U, partialStopOfU, partialTOfU, paperScene, DICE } from './ekp-paper-views.js';
 import { objectId } from '../krp-core/src/vocabulary.js';
 import { t } from './i18n.js';
@@ -83,10 +83,10 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   // ---- state ----
   const solids = new Map(); // solidKey -> { site: [x, y, z], kind }
   const view = { piece: 'dodeca', mode: 'built', parity: false, vertices: 'off', pattern: 'xyz', xray: false, turnOdd: false, roofU: ROOF_STOP_U.dodeca, partialU: PARTIAL_STOP_U.excavated,
-    ttPair: 0, ttHeart: false, ttCircles: false, ttWalls: false, ttAlong: false, ttU: ROOF_STOP_U.dodeca,
-    ttTri: true, ttRegular: false, ttMirror: false, ttDiagonal: false, ttStack: false };
-  // the toggles of the truncated-triangle view: the four hexagon kinds (by their sides), the stack, the heart, circles, walls, axis
-  const TT_TOGGLES = { tri: 'ttTri', regular: 'ttRegular', mirror: 'ttMirror', diagonal: 'ttDiagonal', stack: 'ttStack', heart: 'ttHeart', circles: 'ttCircles', walls: 'ttWalls', along: 'ttAlong' };
+    ...TT_DEFAULTS, ttU: ROOF_STOP_U.dodeca };
+  // the toggles of the truncated-triangle view: one thing at a time (TT_GROUPS, ttToggle); Combine lets a second of each group join
+  const TT_TOGGLES = { tri: 'ttTri', regular: 'ttRegular', mirror: 'ttMirror', diagonal: 'ttDiagonal', combine: 'ttCombine', stack: 'ttStack', heart: 'ttHeart', circles: 'ttCircles', walls: 'ttWalls', cube: 'ttCube', along: 'ttAlong' };
+  const ttOnOrder = []; // within a group, the order they were turned on (Combine keeps the last two)
   const roofsOn = () => view.mode === 'roofs';
   const ttOn = () => view.mode === 'roofTT';
   const paperFig = () => (view.mode.startsWith('paper-') ? view.mode.slice(6) : null);
@@ -120,6 +120,8 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
       if (Number.isFinite(data.view?.partialU)) view.partialU = Math.max(0, Math.min(1000, Math.round(data.view.partialU)));
       if (data.view?.ttPair === 'all' || (Number.isInteger(data.view?.ttPair) && data.view.ttPair >= 0 && data.view.ttPair < 10)) view.ttPair = data.view.ttPair;
       for (const k of Object.values(TT_TOGGLES)) if (typeof data.view?.[k] === 'boolean') view[k] = data.view[k];
+      // one at a time unless combined (at most two)
+      for (const G of TT_GROUPS) { let n = 0; for (const k of G) if (view[k] && ++n > (view.ttCombine ? 2 : 1)) view[k] = false; }
       if (Number.isFinite(data.view?.ttU)) view.ttU = Math.max(0, Math.min(1000, Math.round(data.view.ttU)));
     }
   } catch { /* corrupt or blocked storage: start empty */ }
@@ -291,21 +293,26 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     // the stack shows one axis (the chosen pair's, or the first): truncated triangle, regular hexagon, truncated triangle
     const pair = stack && view.ttPair === 'all' ? 0 : view.ttPair, one = pair !== 'all';
     const loops = stack || view.ttTri ? ttLoops(h).filter((l, i) => !one || ttPlanes()[i].axis === pair) : [];
-    const walls = flat && view.ttWalls, heartOn = flat && view.ttHeart, circles = flat && view.ttCircles;
+    // the stack: only the three layers of one axis and the faint frame
+    const walls = flat && !stack && view.ttWalls, heartOn = flat && !stack && view.ttHeart, circles = flat && !stack && view.ttCircles;
+    // the stack is turned so its axis stands upright (the whole drawing; every other view keeps the world's frame)
+    if (stack) group.quaternion.setFromUnitVectors(new THREE.Vector3(...TT_AXES[pair]), new THREE.Vector3(0, 1, 0));
     const mat = (o, extra = {}) => new THREE.MeshStandardMaterial({ vertexColors: true, side: THREE.DoubleSide, transparent: o < 1, opacity: o, depthWrite: o >= 1, ...extra });
-    const lineMat = (hex) => new THREE.LineBasicMaterial({ color: skeleton ? GHOST_COLOR() : hex });
-    const put = (polys, edges, o, edgeHex, order, extra) => {
+    const lineMat = (hex, lo = 1) => new THREE.LineBasicMaterial({ color: skeleton ? GHOST_COLOR() : hex, transparent: lo < 1, opacity: lo, depthWrite: lo >= 1 });
+    const put = (polys, edges, o, edgeHex, order, extra, lineO = 1) => {
       const [m, l] = meshOf(polys, edges, mat(o * opacity, extra), edgeHex, 'roofTT');
-      l.material.dispose(); l.material = lineMat(edgeHex);
+      l.material.dispose(); l.material = lineMat(edgeHex, lineO);
       m.userData.ownMaterial = true; m.renderOrder = order; m.visible = !skeleton && polys.length > 0;
       group.add(m, l);
     };
     const col = (hex) => new THREE.Color(hex);
-    // the solid, drawn 0.8% small (as the cards) so the loops on its faces stay in view; walls replace its faces
+    // the quiet frame: the solid very faint (its faces at 0.06, its edges at 0.3), drawn 0.8% small (as the cards) so the loops on its
+    // faces stay in view; walls replace its faces. The cube's edges only on their toggle.
     const S = roofedSolid(h), k = 0.992, sm = (p) => p.map((c) => c * k);
     put(walls ? [] : S.faces.map((f) => ({ polygon: f.map(sm), offset: O, colour: col(TT_COLOURS.dodeca), record: null })),
-      S.edges.map(([a, b]) => ({ a: sm(a), b: sm(b), offset: O })), one ? 0.16 : 0.12, TT_COLOURS.dodecaEdge, 2, { polygonOffset: true, polygonOffsetFactor: 2, polygonOffsetUnits: 2 });
-    put([], ttCubeEdges().map(([a, b]) => ({ a, b, offset: O })), 1, TT_COLOURS.cube, 0);
+      S.edges.map(([a, b]) => ({ a: sm(a), b: sm(b), offset: O })), 0.06, TT_COLOURS.dodeca, 2, { polygonOffset: true, polygonOffsetFactor: 2, polygonOffsetUnits: 2 }, 0.3);
+    const cubeOn = view.ttCube && !stack;
+    if (cubeOn) put([], ttCubeEdges().map(([a, b]) => ({ a, b, offset: O })), 1, TT_COLOURS.cube, 0);
     // the loops: their sides in the axis colour (one LineSegments per axis colour); one pair filled (0.42), all 20 filled faintly with the heart
     const byAxis = new Map();
     for (const l of loops) { if (!byAxis.has(l.axis)) byAxis.set(l.axis, []); byAxis.get(l.axis).push(l); }
@@ -326,14 +333,15 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
       const o = kind === 'regular' && one ? 0.55 : kind === 'regular' ? 0.2 : 0.1;
       put(H.map((x) => ({ polygon: x.points, offset: O, colour: col(HEX_KIND_COLOURS[kind]), record: null })), H.flatMap((x) => x.points.map((a, i) => ({ a, b: x.points[(i + 1) % 6], offset: O }))), o, HEX_KIND_COLOURS[kind], 3);
     }
-    if (one && loops.length) {
+    // corner dots only with a single pair (not in the stack)
+    if (one && !stack && loops.length) {
       const mesh = new THREE.InstancedMesh(nodeGeometry, new THREE.MeshStandardMaterial({ color: TT_AXIS_COLOURS[pair] }), 12);
       const mx = new THREE.Matrix4(), s = new THREE.Matrix4().makeScale(0.6, 0.6, 0.6);
       loops.flatMap((l) => l.points).forEach((p, i) => mesh.setMatrixAt(i, mx.makeTranslation(...p.map((c) => c * WS)).multiply(s)));
       mesh.userData.ownMaterial = true;
       group.add(mesh);
     }
-    if (heartOn) { const H = heart(); put(H.faces.map((f) => ({ polygon: f.polygon, offset: O, colour: col(TT_COLOURS.ico), record: null })), H.edges.map(([a, b]) => ({ a, b, offset: O })), 1, TT_COLOURS.icoEdge, 0); }
+    if (heartOn) { const H = heart(); put(H.faces.map((f) => ({ polygon: f.polygon, offset: O, colour: col(TT_COLOURS.ico), record: null })), H.edges.map(([a, b]) => ({ a, b, offset: O })), 1, TT_COLOURS.icoEdge, 0, { polygonOffset: true, polygonOffsetFactor: 2, polygonOffsetUnits: 2 }); } // its faces lie in the 20 planes: pushed back so a filled pair shows over them
     if (walls) { const { walls: W } = pitWalls(); put(W.map((w) => ({ polygon: w.polygon, offset: O, colour: col(TT_AXIS_COLOURS[ttPlanes()[w.plane].axis]), record: null })), W.flatMap((w) => w.polygon.map((a, i) => ({ a, b: w.polygon[(i + 1) % 3], offset: O }))), 1, TT_COLOURS.wallEdge, 0); }
     if (circles) {
       const C = smallCircles().filter((c) => !one || c.axis === pair);
@@ -343,11 +351,12 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
       group.add(m);
     }
     const count = (k) => hexes.filter((x) => x.kind === k).length;
-    ttDrawn = { h, flat, pair, stack, loops: loops.length, defect: loops.length ? Math.max(...loops.map((l) => l.defect)) : 0, heart: heartOn, circles, walls,
+    ttDrawn = { h, flat, pair, stack, loops: loops.length, defect: loops.length ? Math.max(...loops.map((l) => l.defect)) : 0, heart: heartOn, circles, walls, cube: cubeOn, dots: one && !stack && loops.length > 0,
+      upright: stack ? new THREE.Vector3(...TT_AXES[pair]).applyQuaternion(group.quaternion).y : null,
       regular: count('regular'), mirror: count('mirror'), diagonal: count('diagonal') };
   }
   const ttAxis = () => (view.ttPair === 'all' ? 0 : view.ttPair);
-  const ttDir = () => (view.ttAlong ? ttViewDir('along', ttAxis()) : view.ttStack ? ttViewDir('stack', ttAxis()) : view.ttPair === 'all' ? ttViewDir('all') : ttViewDir('pair', view.ttPair));
+  const ttDir = () => (view.ttStack ? ttViewDir('stack') : view.ttAlong ? ttViewDir('along', ttAxis()) : view.ttPair === 'all' ? ttViewDir('all') : ttViewDir('pair', view.ttPair));
   const fitTriangles = () => fitView([0, 0, 0], (view.ttCircles && roofHOfU(view.ttU) === TT_H ? 1.85 : 1.8) * WS, ttDir(), true);
   // The paper's views: each figure's scene (cell units, scaled here), one material per layer, the insphere where the figure has it.
   let paperDrawn = null; // the browser tests' probe
@@ -391,9 +400,10 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   function rebuild() {
     renderInfo();
     clearGroup();
+    group.quaternion.identity(); // the truncated triangles' stack turns the drawing; every other view keeps the world's frame
     if (!active) return;
     if (roofsOn()) { drawRoofs(); renderPanel(); return; }
-    if (ttOn()) { drawTriangles(); renderPanel(); return; }
+    if (ttOn()) { drawTriangles(); renderInfo(); renderPanel(); return; }
     if (paperFig()) { drawPaper(); renderPanel(); return; }
     pieceMaterial.transparent = opacity < 1;
     pieceMaterial.opacity = opacity;
@@ -507,10 +517,23 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   info.setAttribute('aria-live', 'polite');
   document.body.appendChild(info);
   function renderInfo() {
-    const show = active && infoOpen && !ownScene();
+    const show = active && infoOpen && (!ownScene() || ttOn());
     info.classList.toggle('visible', show);
     if (!show) return;
     const L = lang();
+    // the truncated triangles: the details the one-line caption leaves out
+    if (ttOn()) {
+      const h = roofHOfU(view.ttU), flat = h === TT_H, num = (x) => x.toLocaleString(L, { minimumFractionDigits: 3, maximumFractionDigits: 3 });
+      const lines = [t('roofFold.tt.cap', L), `h = ${flat ? `1/φ ≈ ${num(h)}` : num(h)} · ${flat ? t('roofFold.tt.flat', L) : t('roofFold.tt.skew', L, { d: num(ttDrawn?.defect ?? 0) })}`];
+      if (view.ttStack) lines.push(t('roofFold.tt.capStack', L));
+      else {
+        if (view.ttPair !== 'all') lines.push(t('roofFold.tt.capPair', L));
+        for (const [k, c] of [['ttTri', 'capTri'], ['ttRegular', 'capRegular'], ['ttMirror', 'capMirror'], ['ttDiagonal', 'capDiagonal'], ['ttHeart', 'capHeart'], ['ttCircles', 'capCircles'], ['ttWalls', 'capWalls']]) if (flat && view[k]) lines.push(t(`roofFold.tt.${c}`, L));
+      }
+      if (!flat && TT_GROUPS.flat().concat('ttStack').some((k) => k !== 'ttTri' && view[k])) lines.push(t('roofFold.tt.onlyFlat', L));
+      info.replaceChildren(...lines.map((text) => { const d = document.createElement('div'); d.textContent = text; return d; }));
+      return;
+    }
     const all = [...solids.values()];
     const count = (k) => all.filter((s) => s.kind === k).length;
     const S = sites();
@@ -597,25 +620,21 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
       const hex6 = (c) => `#${c.toString(16).padStart(6, '0')}`;
       const SW = { tri: TT_AXIS_COLOURS[0], regular: HEX_KIND_COLOURS.regular, mirror: HEX_KIND_COLOURS.mirror, diagonal: HEX_KIND_COLOURS.diagonal };
       const btn = (key) => `<button type="button" data-tt="${key}" class="${view[TT_TOGGLES[key]] ? 'active' : ''}">${SW[key] !== undefined ? `<span aria-hidden="true" style="display:inline-block;width:0.8em;height:0.8em;border-radius:2px;margin-right:0.35em;vertical-align:-0.05em;background:${hex6(SW[key])}"></span>` : ''}${t(`roofFold.tt.${key}`, L)}</button>`;
-      ttOptions.innerHTML = Object.keys(TT_TOGGLES).map(btn).join('');
-      panel.querySelector('.rf-tt-h-label').textContent = t('roofFold.roofs.h', L);
+      // two rows: the hexagon kinds (and Combine), then the stack, the heart, circles, walls, the cube, the axis, Info
+      const brk = '<div style="flex-basis:100%;height:0"></div>';
+      ttOptions.innerHTML = ['tri', 'regular', 'mirror', 'diagonal', 'combine'].map(btn).join('') + brk
+        + ['stack', 'heart', 'circles', 'walls', 'cube', 'along'].map(btn).join('')
+        + `<button type="button" data-tt="info" class="${infoOpen ? 'active' : ''}">${t('hyper.info', L)}</button>`;
+      // the slider's label carries h, and whether the six corners are flat
+      panel.querySelector('.rf-tt-h-label').textContent = `${t('roofFold.roofs.h', L)} = ${flat ? '1/φ' : num(h, 3)}${flat ? '' : ` · ${t('roofFold.tt.notFlat', L)}`}`;
       ttInput.value = String(view.ttU);
-      const d = ttDrawn?.defect ?? 0;
-      const lines = [t('roofFold.view.roofTT', L), t('roofFold.tt.cap', L),
-        `h = ${flat ? `1/φ ≈ ${num(h, 3)}` : num(h, 3)} · ${flat ? t('roofFold.tt.flat', L) : t('roofFold.tt.skew', L, { d: num(d, 3) })}`];
-      if (view.ttStack) lines.push(t('roofFold.tt.capStack', L));
-      else {
-        if (view.ttPair !== 'all') lines.push(t('roofFold.tt.capPair', L));
-        if (flat && view.ttTri) lines.push(t('roofFold.tt.capTri', L));
-        if (flat && view.ttRegular) lines.push(t('roofFold.tt.capRegular', L));
-        if (flat && view.ttMirror) lines.push(t('roofFold.tt.capMirror', L));
-        if (flat && view.ttDiagonal) lines.push(t('roofFold.tt.capDiagonal', L));
-      }
-      if (flat && view.ttHeart) lines.push(t('roofFold.tt.capHeart', L));
-      if (flat && view.ttCircles) lines.push(t('roofFold.tt.capCircles', L));
-      if (flat && view.ttWalls) lines.push(t('roofFold.tt.capWalls', L));
-      if (!flat && (view.ttHeart || view.ttCircles || view.ttWalls || view.ttRegular || view.ttMirror || view.ttDiagonal || view.ttStack)) lines.push(t('roofFold.tt.onlyFlat', L));
-      ttCaption.replaceChildren(...lines.map((text, i) => { const e = document.createElement(i ? 'div' : 'strong'); e.textContent = text; e.style.flexBasis = '100%'; return e; }));
+      // one line: the name and the long/short pattern of what is shown (details in the Info panel)
+      const shown = view.ttStack ? [t('roofFold.tt.lineStack', L)]
+        : [['ttTri', 'lineTri'], ['ttRegular', 'lineRegular'], ['ttMirror', 'lineMirror'], ['ttDiagonal', 'lineDiagonal']].filter(([k]) => view[k] && (flat || k === 'ttTri')).map(([, c]) => t(`roofFold.tt.${c}`, L));
+      const line = document.createElement('strong');
+      line.textContent = shown.length ? shown.join(' | ') : t('roofFold.view.roofTT', L);
+      line.style.flexBasis = '100%';
+      ttCaption.replaceChildren(line);
     }
     if (roofs) {
       const h = roofHOfU(view.roofU), st = roofStopOf(h);
@@ -658,11 +677,10 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   ttOptions.addEventListener('click', (ev) => {
     const b = ev.target.closest('button[data-tt]');
     if (!b) return;
+    if (b.dataset.tt === 'info') { infoOpen = !infoOpen; rebuild(); return; }
     const k = TT_TOGGLES[b.dataset.tt];
     if (!k) return;
-    view[k] = !view[k];
-    if (k === 'ttStack' && view.ttStack) view.ttAlong = false;
-    if (k === 'ttAlong' && view.ttAlong) view.ttStack = false;
+    ttToggle(view, k, ttOnOrder);
     save(); rebuild();
     if (['ttAlong', 'ttCircles', 'ttStack'].includes(k)) fitTriangles();
   });

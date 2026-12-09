@@ -33,7 +33,7 @@ export const TT_AXIS_COLOURS = [0xd6b46a, 0x7f93a8, 0xc99e95, 0x9c7448, 0x8f8a80
 // truncated triangles keep their axis colours above; the three central kinds one label colour each (neutral, no solid's colour).
 export const HEX_KIND_COLOURS = { regular: 0xefe6d2, mirror: 0xd98c5f, diagonal: 0x6fb3b8 };
 // The solids in the app's colours for them (as the cards): dodecahedron violet, cube green, icosahedron blue.
-export const TT_COLOURS = { dodeca: 0x8a5cc4, dodecaEdge: 0x6a4a96, cube: 0x488e48, ico: 0x3a70cd, icoEdge: 0x1f3f78, wallEdge: 0x2b261e };
+export const TT_COLOURS = { dodeca: 0x8a5cc4, cube: 0x488e48, ico: 0x3a70cd, icoEdge: 0x1f3f78, wallEdge: 0x2b261e };
 
 // a frame (u, w) in the plane perpendicular to n
 const planeFrame = (n) => { const u = unit(Math.abs(n[0]) < 0.9 ? cross(n, [1, 0, 0]) : cross(n, [0, 1, 0])); return [u, cross(n, u)]; };
@@ -160,9 +160,9 @@ export function ttViewDir(kind, axis = 0) {
   const n = TT_AXES[axis];
   if (kind === 'pair') { const s = unit(cross(n, [0, 1, 0])); return unit(add(scale(n, Math.cos(0.55)), scale(cross(s, n), Math.sin(0.55)))); }
   if (kind === 'along') return unit(add(n, [0, 1e-3, 0]));
-  // the stack (one axis: truncated triangle, regular hexagon, truncated triangle) seen from the side, tipped 0.7 rad towards the axis
-  // and a little from above, so the three layers show as three open shapes one behind another
-  if (kind === 'stack') { const s = unit(cross([0, 1, 0], n)); return unit(add(add(scale(s, Math.cos(0.7)), scale(n, Math.sin(0.7))), [0, 0.3, 0])); }
+  // the stack (one axis: truncated triangle, regular hexagon, truncated triangle), drawn with its axis turned upright: seen a little
+  // from above, so the three layers show as three open shapes one over another
+  if (kind === 'stack') return unit([0.6, 0.42, 1]);
   return unit([0.42, 0.55, 1]);
 }
 
@@ -202,4 +202,33 @@ export function irregularCentralHexagons() {
     out.push({ kind: edgeSides === 2 ? 'mirror' : 'diagonal', points: P, normal: n });
   }
   return (irregularCache = out);
+}
+
+// ---- the view's toggles (DICTO 2026-12-09: "the views are all a bit too busy"): one thing at a time ----
+/** The defaults: one pair of truncated triangles and the heart, nothing else (cube edges off, the roof at 1/φ is the world's). */
+export const TT_DEFAULTS = { ttPair: 0, ttTri: true, ttRegular: false, ttMirror: false, ttDiagonal: false, ttHeart: true, ttCircles: false, ttWalls: false,
+  ttCombine: false, ttCube: false, ttStack: false, ttAlong: false };
+/** Exclusive groups: the four hexagon kinds (by their sides), and the heart, circles and walls. */
+export const TT_GROUPS = [['ttTri', 'ttRegular', 'ttMirror', 'ttDiagonal'], ['ttHeart', 'ttCircles', 'ttWalls']];
+/** Flip toggle k in view (changed in place). Within a group one is on at a time; with Combine, the last two turned on (order: the keys
+ *  in the order they were turned on, kept by the caller). Combine off returns each group to its last one. Stack and Along exclude
+ *  each other. */
+export function ttToggle(view, k, order = []) {
+  view[k] = !view[k];
+  const G = TT_GROUPS.find((g) => g.includes(k));
+  if (G) {
+    const i = order.indexOf(k); if (i >= 0) order.splice(i, 1);
+    if (view[k]) {
+      order.push(k);
+      const keep = new Set(view.ttCombine ? order.filter((x) => G.includes(x) && view[x]).slice(-2) : [k]);
+      for (const x of G) if (x !== k && view[x] && !keep.has(x)) view[x] = false;
+    }
+  }
+  if (k === 'ttCombine' && !view.ttCombine) for (const g of TT_GROUPS) {
+    const on = g.filter((x) => view[x]);
+    if (on.length > 1) { const last = [...order].reverse().find((x) => on.includes(x)) ?? on[0]; for (const x of on) if (x !== last) view[x] = false; }
+  }
+  if (k === 'ttStack' && view.ttStack) view.ttAlong = false;
+  if (k === 'ttAlong' && view.ttAlong) view.ttStack = false;
+  return view;
 }

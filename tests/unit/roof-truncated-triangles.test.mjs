@@ -6,7 +6,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { roofVertices } from '../../src/app/euclid-roofs.js';
-import { TT_H, TT_AXES, TT_AXIS_COLOURS, centralHexagons, irregularCentralHexagons, ttPlanes, layerSizes, ttLoops, roofedSolid, cubeEdges, dodecaPentagons, pitWalls, heart, smallCircles, flatnessDefect } from '../../src/app/roof-truncated-triangles.js';
+import { TT_DEFAULTS, ttToggle, ttViewDir, TT_H, TT_AXES, TT_AXIS_COLOURS, centralHexagons, irregularCentralHexagons, ttPlanes, layerSizes, ttLoops, roofedSolid, cubeEdges, dodecaPentagons, pitWalls, heart, smallCircles, flatnessDefect } from '../../src/app/roof-truncated-triangles.js';
 
 const PHI = (1 + Math.sqrt(5)) / 2, E = 1e-12;
 const sub = (a, b) => a.map((x, i) => x - b[i]);
@@ -139,4 +139,24 @@ test('the 45 irregular central hexagons: 4 corners + 2 edge points; 15 mirror pl
     assert.equal(S.filter((x) => near(x, short, 1e-9)).length, 6 - nl, `${h.kind}: ${6 - nl} short`);
   }
   assert.deepEqual(kinds, { mirror: 15, diagonal: 30 });
+});
+
+test('the view: one pair + the heart by default; one at a time in each group, Combine keeps two; stack and along exclusive', () => {
+  const v = { ...TT_DEFAULTS }, order = [];
+  assert.deepEqual([v.ttPair, v.ttTri, v.ttHeart, v.ttCube, v.ttRegular, v.ttMirror, v.ttDiagonal, v.ttCircles, v.ttWalls, v.ttStack], [0, true, true, false, false, false, false, false, false, false]);
+  ttToggle(v, 'ttRegular', order);
+  assert.ok(v.ttRegular && !v.ttTri, 'a hexagon kind turns the others off');
+  ttToggle(v, 'ttCircles', order);
+  assert.ok(v.ttCircles && !v.ttHeart && v.ttRegular, 'heart, circles, walls: one at a time, beside the chosen kind');
+  ttToggle(v, 'ttCombine', order); ttToggle(v, 'ttMirror', order);
+  assert.ok(v.ttRegular && v.ttMirror, 'Combine adds a second');
+  ttToggle(v, 'ttDiagonal', order);
+  assert.ok(v.ttMirror && v.ttDiagonal && !v.ttRegular, 'Combine keeps the last two');
+  ttToggle(v, 'ttCombine', order);
+  assert.ok(v.ttDiagonal && !v.ttMirror && !v.ttRegular, 'Combine off: the last one stays');
+  ttToggle(v, 'ttAlong', order); ttToggle(v, 'ttStack', order);
+  assert.ok(v.ttStack && !v.ttAlong);
+  // the stack is drawn with its axis upright and seen a little from above
+  const d = ttViewDir('stack');
+  assert.ok(near(len(d), 1) && d[1] > 0.2 && d[1] < 0.5);
 });
