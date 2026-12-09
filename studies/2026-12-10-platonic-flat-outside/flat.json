@@ -1,0 +1,131 @@
+{
+ "tetrahedron": {
+  "heptahedra": 4,
+  "stars": 4,
+  "star_kinds": 1,
+  "stars_convex": false,
+  "volume_check": 4.440892098500626e-16,
+  "kinds": [
+   {
+    "count": 4,
+    "corners": 4,
+    "faces": 4,
+    "dihedrals_deg": [
+     70.528779
+    ],
+    "irrational_multiples_of_pi": [
+     70.528779
+    ]
+   }
+  ]
+ },
+ "octahedron": {
+  "heptahedra": 8,
+  "stars": 6,
+  "star_kinds": 1,
+  "stars_convex": true,
+  "volume_check": 6.661338147750939e-16,
+  "kinds": [
+   {
+    "count": 6,
+    "corners": 5,
+    "faces": 5,
+    "dihedrals_deg": [
+     54.73561,
+     109.471221
+    ],
+    "irrational_multiples_of_pi": [
+     54.73561,
+     109.471221
+    ]
+   }
+  ]
+ },
+ "cube": {
+  "heptahedra": 24,
+  "stars": 14,
+  "star_kinds": 2,
+  "stars_convex": true,
+  "volume_check": 7.993605777301127e-15,
+  "kinds": [
+   {
+    "count": 6,
+    "corners": 5,
+    "faces": 5,
+    "dihedrals_deg": [
+     45.0,
+     120.0
+    ],
+    "irrational_multiples_of_pi": []
+   },
+   {
+    "count": 8,
+    "corners": 5,
+    "faces": 6,
+    "dihedrals_deg": [
+     90.0,
+     120.0
+    ],
+    "irrational_multiples_of_pi": []
+   }
+  ]
+ },
+ "icosahedron": {
+  "heptahedra": 20,
+  "stars": 12,
+  "star_kinds": 1,
+  "stars_convex": true,
+  "volume_check": 3.552713678800501e-15,
+  "kinds": [
+   {
+    "count": 12,
+    "corners": 7,
+    "faces": 10,
+    "dihedrals_deg": [
+     69.094843,
+     138.189685,
+     144.0
+    ],
+    "irrational_multiples_of_pi": [
+     69.094843,
+     138.189685
+    ]
+   }
+  ]
+ },
+ "dodecahedron": {
+  "heptahedra": 60,
+  "stars": 32,
+  "star_kinds": 2,
+  "stars_convex": true,
+  "volume_check": 2.842170943040401e-14,
+  "kinds": [
+   {
+    "count": 12,
+    "corners": 6,
+    "faces": 6,
+    "dihedrals_deg": [
+     58.282526,
+     120.0
+    ],
+    "irrational_multiples_of_pi": [
+     58.282526
+    ]
+   },
+   {
+    "count": 20,
+    "corners": 8,
+    "faces": 9,
+    "dihedrals_deg": [
+     90.0,
+     116.565051,
+     120.0,
+     144.0
+    ],
+    "irrational_multiples_of_pi": [
+     116.565051
+    ]
+   }
+  ]
+ }
+}
