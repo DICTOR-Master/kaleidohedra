@@ -1,0 +1,218 @@
+{
+ "elements": {
+  "identity": [
+   1,
+   1
+  ],
+  "mirror": [
+   15,
+   3
+  ],
+  "C3": [
+   20,
+   8
+  ],
+  "S6": [
+   20,
+   8
+  ],
+  "C5\u00b2": [
+   12,
+   0
+  ],
+  "C5": [
+   12,
+   0
+  ],
+  "S10": [
+   12,
+   0
+  ],
+  "S10\u00b3": [
+   12,
+   0
+  ],
+  "C2": [
+   15,
+   3
+  ],
+  "inversion": [
+   1,
+   1
+  ]
+ },
+ "axes": [
+  [
+   "5-fold axes of the dodecahedron",
+   6,
+   0,
+   6,
+   "\u2014"
+  ],
+  [
+   "3-fold axes of the dodecahedron",
+   10,
+   4,
+   6,
+   "3-fold of the cube"
+  ],
+  [
+   "2-fold axes of the dodecahedron",
+   15,
+   3,
+   12,
+   "4-fold of the cube"
+  ],
+  [
+   "axes of the cube that are no axis of the dodecahedron",
+   6,
+   0,
+   0,
+   "6 two-fold (edge-midpoint) axes, cubic-only"
+  ],
+  [
+   "mirror planes of the dodecahedron",
+   15,
+   3,
+   12,
+   "cube has 9: 6 diagonal ones cubic-only"
+  ]
+ ],
+ "families": [
+  {
+   "family": "truncated triangles (20 off-centre planes \u27c2 3-fold axes, six corners each)",
+   "planes": 20,
+   "kinds": [
+    [
+     "True",
+     "6",
+     "('4', '6 \u2212 2\u221a5')",
+     "3",
+     "('8',)",
+     "1/4 + 3/4\u221a5",
+     8
+    ],
+    [
+     "False",
+     "6",
+     "('4', '6 \u2212 2\u221a5')",
+     "4",
+     "('18 \u2212 6\u221a5', '4')",
+     "1 + 1/4\u221a5",
+     12
+    ]
+   ]
+  },
+  {
+   "family": "regular central hexagons (10 planes through the centre \u27c2 3-fold axes)",
+   "planes": 10,
+   "kinds": [
+    [
+     "True",
+     "6",
+     "('3/2 + 1/2\u221a5',)",
+     "6",
+     "('2',)",
+     "3/4 + 1/4\u221a5",
+     4
+    ],
+    [
+     "False",
+     "6",
+     "('3/2 + 1/2\u221a5',)",
+     "4",
+     "('18 \u2212 6\u221a5', '4')",
+     "3/4 + 3/8\u221a5",
+     6
+    ]
+   ]
+  },
+  {
+   "family": "mirror planes (15 through the centre)",
+   "planes": 15,
+   "kinds": [
+    [
+     "False",
+     "6",
+     "('5/2 + 1/2\u221a5', '6 \u2212 2\u221a5')",
+     "4",
+     "('10 \u2212 2\u221a5', '18 \u2212 6\u221a5')",
+     "5/8 + 3/8\u221a5",
+     12
+    ],
+    [
+     "True",
+     "6",
+     "('5/2 + 1/2\u221a5', '6 \u2212 2\u221a5')",
+     "4",
+     "('4',)",
+     "5/4 + 1/4\u221a5",
+     3
+    ]
+   ]
+  },
+  {
+   "family": "diagonal hexagons (30 planes through the centre and two opposite pentagon diagonals)",
+   "planes": 30,
+   "kinds": [
+    [
+     "True",
+     "6",
+     "('4', '7/2 \u2212 1/2\u221a5')",
+     "4",
+     "('4', '8')",
+     "3/4 + 1/4\u221a5",
+     6
+    ],
+    [
+     "False",
+     "6",
+     "('4', '7/2 \u2212 1/2\u221a5')",
+     "4",
+     "('26/5 + 2/5\u221a5', '26/5 \u2212 2/5\u221a5')",
+     "5/8 + 3/8\u221a5",
+     12
+    ],
+    [
+     "False",
+     "6",
+     "('4', '7/2 \u2212 1/2\u221a5')",
+     "4",
+     "('18 \u2212 6\u221a5', '98 \u2212 42\u221a5')",
+     "7/8 + 3/8\u221a5",
+     12
+    ]
+   ]
+  },
+  {
+   "family": "cube face planes (6, \u27c2 the shared 2-fold axes at distance 1)",
+   "planes": 6,
+   "kinds": [
+    [
+     "True",
+     "4",
+     "('4',)",
+     "4",
+     "('4',)",
+     "1",
+     6
+    ]
+   ]
+  },
+  {
+   "family": "central planes \u27c2 the 5-fold axes (6)",
+   "planes": 6,
+   "kinds": [
+    [
+     "False",
+     "10",
+     "('1',)",
+     "4",
+     "('10 \u2212 2\u221a5', '4')",
+     "15/16 + 5/16\u221a5",
+     6
+    ]
+   ]
+  }
+ ]
+}

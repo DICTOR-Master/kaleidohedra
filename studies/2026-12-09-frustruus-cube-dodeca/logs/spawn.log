@@ -1,0 +1,13 @@
+ok   h = 1/φ: the 30 edges are 6 ridges + 24 slants, all of length 2/φ (squared 6 − 2√5), so the 12 pentagons are regular
+ok   the Ih-images of the 12 cube edges are exactly the 60 pentagon diagonals (each cube edge = one diagonal; 5 cubes × 12)
+ok   Ih has 5 cosets of Th: the six roofs of Euclid's cube go to six roofs over each of the five cubes (30 roofs, one kind)
+ok   Pacioli: the 30 edges are equal only at t² − t − 1 = 0, t = φ (golden rectangles)
+  Pacioli rectangles (0, ±1, ±t): symmetries in the Ih of Euclid's dodecahedron: [('1/2', 24), ('1', 24), ('1/2 + sqrt(5)/2', 120), ('2', 24)]
+ok   Ih (120) at t = φ, Th (24) at t = 1/2, 1, 2: the same golden condition as the roofs, and the same Ih
+ok   Pacioli's icosahedron (0, ±1, ±φ) lies on the 12 face axes of Euclid's dodecahedron: the dual pair, one group
+ok   the second dodecahedron (0, ±1/φ, ±φ) also keeps Th and contains the cube; the two are mirror images in x = y
+ok   (a) five cubes; every dodecahedron corner is a corner of exactly two of them (40 = 2 × 20), so the hull of the five cubes is the dodecahedron
+ok   hypothesis check: both dodecahedra lie in S: each roof is the hull of its cube face and its ridge, and each ridge end has one |x_k| > 1 (the roof's axis) and the other two ≤ 1, so the roof lies in the prism over its face
+ok   (c) in each of the 12 pentagons two diagonals cross inside both (exact)
+ok   control: φ × dodecahedron keeps Ih and contains the cube but leaves S — the hypothesis is needed
+FINAL ok

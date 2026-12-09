@@ -1,0 +1,29 @@
+ok   tets10: 10 inscribed solids
+ok   ten tetrahedra = two chiral sets of five
+ok   20 face planes of the inscribed solids; 15 mirror planes
+ok   the face planes form one Ih-invariant set (so Ih maps the cells onto cells)
+cells: 1320  (2 s)
+ok   cell volumes sum to the dodecahedron 10 + 2√5
+volumes, depths done (3 s)
+ok   cell images located; centroid images exact (every 7th element checked exactly on every cell)
+action done (9 s)
+k = 0: volume -50 + 26√5 ≈ 8.137767 | parts 1 | rooms 120 | layer symmetry Ih (120) | part kinds 1 × -50 + 26√5 [Ih (120)]
+k = 1: volume -160 + 72√5 ≈ 0.996894 | parts 120 | rooms 120 | layer symmetry Ih (120) | part kinds 120 × -4/3 + 3/5√5 [C1 (1)]
+k = 2: volume 360 − 160√5 ≈ 2.229124 | parts 80 | rooms 240 | layer symmetry Ih (120) | part kinds 60 × 13/3 − 29/15√5 [Cs (2)]; 20 × 5 − 11/5√5 [C3v (6)]
+k = 3: empty
+k = 4: volume -160 + 72√5 ≈ 0.996894 | parts 60 | rooms 120 | layer symmetry Ih (120) | part kinds 60 × -8/3 + 6/5√5 [Cs (2)]
+k = 5: empty
+k = 6: volume 50 − 22√5 ≈ 0.806504 | parts 30 | rooms 120 | layer symmetry Ih (120) | part kinds 30 × 5/3 − 11/15√5 [C2v (4)]
+k = 7: empty
+k = 8: volume -160/3 + 24√5 ≈ 0.332298 | parts 20 | rooms 120 | layer symmetry Ih (120) | part kinds 20 × -8/3 + 6/5√5 [C3v (6)]
+k = 9: empty
+k = 10: volume 70/3 − 10√5 ≈ 0.972654 | parts 1 | rooms 120 | layer symmetry Ih (120) | part kinds 1 × 70/3 − 10√5 [Ih (120)]
+ok   control: the layers sum to the dodecahedron
+ok   control: Σ k·vol(layer k) = 10 × solid volume
+ok   the core is one convex cell
+core: 20 faces of sizes [3] ; 12 corners; squared edges ['14 − 6√5'] ; volume 70/3 − 10√5
+ok   core = regular icosahedron: 20 triangles, 12 corners, one edge length
+ok   it is the heart of the roof-paths study: volume 70/3 − 10√5, edge² (2/φ²)² = 14 − 6√5
+union (k ≥ 1): 60 − 24√5 ≈ 6.334368540005045 | leftover in the hull (k = 0): -50 + 26√5 ≈ 8.137767414994535
+time 9 s
+FINAL ok

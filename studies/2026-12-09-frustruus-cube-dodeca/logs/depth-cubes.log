@@ -1,0 +1,24 @@
+ok   cubes: 5 inscribed solids
+ok   30 face planes of the inscribed solids; 15 mirror planes
+ok   the face planes form one Ih-invariant set (so Ih maps the cells onto cells)
+cells: 1200  (2 s)
+ok   cell volumes sum to the dodecahedron 10 + 2√5
+volumes, depths done (2 s)
+ok   cell images located; centroid images exact (every 7th element checked exactly on every cell)
+action done (8 s)
+k = 0: volume 490 − 218√5 ≈ 2.537181 | parts 102 | rooms 360 | layer symmetry Ih (120) | part kinds 30 × -11/3 + 5/3√5 [C2v (4)]; 60 × 47/6 − 7/2√5 [Cs (2)]; 12 × 65/6 − 29/6√5 [C5v (10)]
+k = 1: volume -1340 + 600√5 ≈ 1.640786 | parts 180 | rooms 240 | layer symmetry Ih (120) | part kinds 120 × -29/6 + 13/6√5 [C1 (1)]; 60 × -38/3 + 17/3√5 [Cs (2)]
+k = 2: volume 1300 − 580√5 ≈ 3.080573 | parts 80 | rooms 240 | layer symmetry Ih (120) | part kinds 60 × 47/3 − 7√5 [Cs (2)]; 20 × 18 − 8√5 [C3v (6)]
+k = 3: volume -580 + 260√5 ≈ 1.377674 | parts 60 | rooms 120 | layer symmetry Ih (120) | part kinds 60 × -29/3 + 13/3√5 [Cs (2)]
+k = 4: volume 180 − 80√5 ≈ 1.114562 | parts 30 | rooms 120 | layer symmetry Ih (120) | part kinds 30 × 6 − 8/3√5 [C2v (4)]
+k = 5: volume -40 + 20√5 ≈ 4.721360 | parts 1 | rooms 120 | layer symmetry Ih (120) | part kinds 1 × -40 + 20√5 [Ih (120)]
+ok   control: the layers sum to the dodecahedron
+ok   control: Σ k·vol(layer k) = 5 × solid volume
+ok   the core is one convex cell
+core: 30 faces of sizes [4] ; 32 corners; squared edges ['5 − 2√5'] ; volume -40 + 20√5
+core rhombi: squared diagonal ratio {'3/2 + 1/2√5'}
+ok   core = rhombic triacontahedron: 30 rhombi, 32 corners, one edge length, diagonals in ratio φ (squared φ²)
+ok   its 32 corners lie at two distances from the centre (12 on the five-fold axes, 20 on the three-fold axes)
+union (k ≥ 1): -480 + 220√5 ≈ 11.934955049953771 | leftover in the hull (k = 0): 490 − 218√5 ≈ 2.5371809050458296
+time 8 s
+FINAL ok

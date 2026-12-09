@@ -1,0 +1,23 @@
+ok   Ih has 120 elements; those keeping Euclid's cube: 24 (pyritohedral Th)
+ok   Oh ∩ Ih = Th (24): a proper subgroup of both, index 2 in Oh, 5 in Ih: incommensurable orders
+Frustruus volume 2 + 2√5 ; cube 8
+ok   cube volume 8; Frustruus (cube, dodecahedron) = (10 + 2√5) − 8 = 2 + 2√5
+parts 6 volumes {'1/3 + 1/3√5'} | rooms 24 volumes {'1/12 + 1/12√5'}
+ok   6 parts (the six roofs), each (1 + √5)/3
+ok   24 Frustruus-Rooms (each roof cut by the 2 shared mirror planes through its axis), each (1 + √5)/12 = one sector of Th
+ok   wedge formula 2·(1/φ)·(4 + 2/φ)/6 = (1 + √5)/3
+ok   the 24 elements of Th send one room onto all 24: rooms = sectors
+ok   odd axis swaps keep the roofs only at 1 + h = 1 − h²: no h in (0, 1] except h = 1 handled apart (b = 0)
+ok   ridge = slant only at h⁴ − 3h² + 1 = 0, h = 1/φ
+  h = 0               symmetries in Oh: 48   in Ih:  24
+  h = 1/4             symmetries in Oh: 24   in Ih:  24
+  h = 1/2             symmetries in Oh: 24   in Ih:  24
+  h = -1/2 + sqrt(5)/2  symmetries in Oh: 24   in Ih: 120
+  h = 3/4             symmetries in Oh: 24   in Ih:  24
+  h = 9/10            symmetries in Oh: 24   in Ih:  24
+  h = 1               symmetries in Oh: 48   in Ih:  24
+ok   Oh at h = 0 (cube) and h = 1 (rhombic dodecahedron); Ih only at h = 1/φ; Th (24) at every other h sampled
+ok   roofs along the slider: 4h(3 − h²); 2 + 2√5 at 1/φ, 8 at h = 1 (rhombic dodecahedron 16 minus cube 8)
+ok   control: the rhombic dodecahedron keeps all 48 of Oh = the cube's group: commensurate, not a Frustruus
+ok   control: index of the shared group (cube, RD) = (1, 1); (cube, dodecahedron) = (2, 5)
+FINAL ok

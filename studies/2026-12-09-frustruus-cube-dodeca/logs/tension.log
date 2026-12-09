@@ -1,0 +1,33 @@
+  5-fold axes of the dodecahedron | 6 | 0 | 6 | —
+  3-fold axes of the dodecahedron | 10 | 4 | 6 | 3-fold of the cube
+  2-fold axes of the dodecahedron | 15 | 3 | 12 | 4-fold of the cube
+  axes of the cube that are no axis of the dodecahedron | 6 | 0 | 0 | 6 two-fold (edge-midpoint) axes, cubic-only
+  mirror planes of the dodecahedron | 15 | 3 | 12 | cube has 9: 6 diagonal ones cubic-only
+ok   5-fold: 6 axes, none shared; 3-fold: 10, 4 shared (the cube diagonals); 2-fold: 15, 3 shared (the cube's 4-fold axes, here 2-fold)
+ok   mirrors: 15, 3 shared (coordinate planes); cube's 6 diagonal mirrors and 6 edge-midpoint 2-fold axes are cubic-only
+  Ih elements by class (shared with Th): {'identity': '1 (1)', 'mirror': '15 (3)', 'C3': '20 (8)', 'S6': '20 (8)', 'C5²': '12 (0)', 'C5': '12 (0)', 'S10': '12 (0)', 'S10³': '12 (0)', 'C2': '15 (3)', 'inversion': '1 (1)'}
+ok   elements: 120 of Ih, 24 shared: 1 identity, 3 C2, 8 C3, inversion, 3 mirrors, 8 S6; all 48 five-fold elements (C5, S10) icosahedral-only
+  truncated triangles (20 off-centre planes ⟂ 3-fold axes, six corners each): 20 planes
+      8 × SHARED: dodecahedron 6-gon, sides² ['4', '6 − 2√5'] | cube 3-gon ['8'] | area dodeca/cube 1/4 + 3/4√5
+     12 × icosahedral-only: dodecahedron 6-gon, sides² ['4', '6 − 2√5'] | cube 4-gon ['18 − 6√5', '4'] | area dodeca/cube 1 + 1/4√5
+ok   the 20 truncated-triangle planes: 8 shared (⟂ cube diagonals), 12 icosahedral-only; all hexagons with sides² 4 and 6 − 2√5
+  regular central hexagons (10 planes through the centre ⟂ 3-fold axes): 10 planes
+      4 × SHARED: dodecahedron 6-gon, sides² ['3/2 + 1/2√5'] | cube 6-gon ['2'] | area dodeca/cube 3/4 + 1/4√5
+      6 × icosahedral-only: dodecahedron 6-gon, sides² ['3/2 + 1/2√5'] | cube 4-gon ['18 − 6√5', '4'] | area dodeca/cube 3/4 + 3/8√5
+ok   central hexagons: 4 shared; there the cube's own central hexagon is regular with side √2, the dodecahedron's side φ (squared (3 + √5)/2); area ratio φ²/2 = (3 + √5)/4
+  mirror planes (15 through the centre): 15 planes
+      3 × SHARED: dodecahedron 6-gon, sides² ['5/2 + 1/2√5', '6 − 2√5'] | cube 4-gon ['4'] | area dodeca/cube 5/4 + 1/4√5
+     12 × icosahedral-only: dodecahedron 6-gon, sides² ['5/2 + 1/2√5', '6 − 2√5'] | cube 4-gon ['10 − 2√5', '18 − 6√5'] | area dodeca/cube 5/8 + 3/8√5
+ok   mirror hexagons: 3 shared (coordinate planes: the cube's section is its 2 × 2 square), 12 icosahedral-only
+  diagonal hexagons (30 planes through the centre and two opposite pentagon diagonals): 30 planes
+      6 × SHARED: dodecahedron 6-gon, sides² ['4', '7/2 − 1/2√5'] | cube 4-gon ['4', '8'] | area dodeca/cube 3/4 + 1/4√5
+     12 × icosahedral-only: dodecahedron 6-gon, sides² ['4', '7/2 − 1/2√5'] | cube 4-gon ['26/5 + 2/5√5', '26/5 − 2/5√5'] | area dodeca/cube 5/8 + 3/8√5
+     12 × icosahedral-only: dodecahedron 6-gon, sides² ['4', '7/2 − 1/2√5'] | cube 4-gon ['18 − 6√5', '98 − 42√5'] | area dodeca/cube 7/8 + 3/8√5
+ok   the 30 diagonal-hexagon planes are the diagonal mirror planes of the five cubes (6 each); none is a mirror of the dodecahedron; the 6 of Euclid's cube are cubic mirrors (shared as planes of the cube, not as symmetry of the dodecahedron)
+  cube face planes (6, ⟂ the shared 2-fold axes at distance 1): 6 planes
+      6 × SHARED: dodecahedron 4-gon, sides² ['4'] | cube 4-gon ['4'] | area dodeca/cube 1
+ok   on the cube's face planes the dodecahedron's section is the cube face itself (each roof meets the plane only in its base)
+  central planes ⟂ the 5-fold axes (6): 6 planes
+      6 × icosahedral-only: dodecahedron 10-gon, sides² ['1'] | cube 4-gon ['10 − 2√5', '4'] | area dodeca/cube 15/16 + 5/16√5
+ok   ⟂ 5-fold axes: central sections are regular decagons, all icosahedral-only; no plane ⟂ a five-fold axis holds six corners (layers 5, 5, 5, 5)
+FINAL ok
