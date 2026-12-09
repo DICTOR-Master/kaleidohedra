@@ -98,7 +98,11 @@ def c_6X(r, s, a):
 def H_halfrh(r, s):
     u, v, w = rh_vec(r, s)
     return H_parallelepiped(u, v, w) + [(S(1,1,1), R(3,2)*(r+2*s))]
-def c_6VII(r, s): return 'H', H_halfrh(r, s) + H_wedge3(S(1, R(-1,2), R(-1,2)))
+def c_6VII(r, s):
+    # Valid only for r > s (9 Dec 2026: for r < s this half-space cut gives a 7-corner piece, not 6-VII;
+    # figures use the corners of goldberg6VII in the Lean statement there). Certificates use r, s = 3, 1.
+    assert r > s, 'c_6VII: use the Lean goldberg6VII corners when r < s'
+    return 'H', H_halfrh(r, s) + H_wedge3(S(1, R(-1,2), R(-1,2)))
 def c_6VIII(r, s, a): return 'H', H_halfrh(r, s) + H_wedge3(S(1, a, -1-a))
 
 def c_6IX():
