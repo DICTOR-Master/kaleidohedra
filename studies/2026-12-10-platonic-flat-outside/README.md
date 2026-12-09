@@ -53,3 +53,6 @@ Icosahedron and dodecahedron: job hullfill-exact (plan ~/dicto-alerts/plans/hull
 
 ## DICTO 10 Dec on the filled renders: "someone forgot what the shape of the cube should be"
 Right: the hull of the cube's 24 heptahedra is a truncated cube (6 octagons with sides 2/3 and 2√2/3, 8 triangles; corners at the permutations of (±1, ±1, ±1/3)), so the hull fill gives a cube with its corners sliced off, not the cube. Only the corner stars (not heptahedra) restore the corners. Decision: no "flat outside" app option; the clean cubes are two octahedron heptahedra (Prop. 3) and the cube grid (infinite expansion). For #126 next version: one line that filling a stopped build to its hull truncates the solid.
+
+## Correction (DICTO 10 Dec: "is that what you do drop something when you fail to complete?!")
+The app option is NOT dropped. The completed version 2 is the STAR FILL (first section): heptahedra (8/9) + corner stars (1/9) = the solid itself, outside exactly the cube / dodecahedron / ..., for all five; exact by #126 (each cut corner 1/27 of its tetrahedron). The hull fill is kept only as a record of what it gives (a truncated cube for C). App option (e) = star fill.
