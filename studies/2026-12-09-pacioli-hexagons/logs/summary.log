@@ -1,0 +1,4 @@
+cases 35 distinct special solids 276
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

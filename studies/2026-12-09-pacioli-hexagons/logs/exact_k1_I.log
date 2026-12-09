@@ -1,0 +1,45 @@
+kind 1 group I events
+PROGRESS 0/20 kind 1 I
+  event θ = 0.000000000° tanθ = 0 | certified True  | corners 120 faces {4: 30, 6: 20, 10: 12} | edges ['4 - 16*sqrt(5)/9', '2/3 - 2*sqrt(5)/9', '4/9'] | sym Ih (achiral) | isog True isoh False reg False | ['truncated icosidodecahedron'] | {'4.6.10': 120} | 0.5s
+PROGRESS 1/20 kind 1 I
+  event θ = 7.761243940° tanθ = sqrt(3)*(-2 + sqrt(5))/3 | certified True  | corners 90 faces {3: 60, 5: 12, 6: 20} | edges ['14/3 - 2*sqrt(5)', '10/3 - 4*sqrt(5)/3', '2 - 2*sqrt(5)/3'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.5.6': 60, '3.3.6.6': 30} | 0.5s
+PROGRESS 2/20 kind 1 I
+  event θ = 15.108024833° tanθ = √3 × u, root u ≈ 0.155867812238114 of (1)·u^2 + (-5/6 + sqrt(5)/2)·u^1 + (1/18 - sqrt(5)/18)·u^0 = 0 (irreducible over the base field) | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['≈ 0.174419943169 (exact in the field)', '≈ 0.184475327418 (exact in the field)', '≈ 0.262022665741 (exact in the field)', '≈ 0.889260985845 (exact in the field)'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.4.4.4': 60, '3.3.4.5': 60} | 2.7s
+PROGRESS 3/20 kind 1 I
+  event θ = 19.911675341° tanθ = √3 × u, root u ≈ 0.209130954792647 of (1)·u^2 + (2/3 - 2*sqrt(5)/3)·u^1 + (-1/27 + 2*sqrt(5)/27)·u^0 = 0 (irreducible over the base field) | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['≈ 0.076567583545 (exact in the field)', '≈ 0.135549147606 (exact in the field)', '≈ 0.463745248007 (exact in the field)', '≈ 0.472548911106 (exact in the field)', '≈ 0.930538481896 (exact in the field)'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.3.3.4.4': 60, '4.4.5': 60} | 2.6s
+PROGRESS 4/20 kind 1 I
+  event θ = 24.710496653° tanθ = sqrt(3)*(sqrt(5) + 6)/31 | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['872/171 - 128*sqrt(5)/57', '32/57 - 4*sqrt(5)/19', '835/171 - 121*sqrt(5)/57', '320/57 - 40*sqrt(5)/19', '344/171 - 8*sqrt(5)/19'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.4.4.4': 60, '3.3.4.5': 60} | 1.2s
+PROGRESS 5/20 kind 1 I
+  event θ = 30.000000000° tanθ = sqrt(3)/3 | certified True  | corners 60 faces {3: 20, 4: 30, 5: 12} | edges ['14/3 - 2*sqrt(5)', '4/3'] | sym Ih (achiral) | isog True isoh False reg False | ['rhombicosidodecahedron'] | {'3.4.4.5': 60} | 0.4s
+PROGRESS 6/20 kind 1 I
+  event θ = 35.289503347° tanθ = sqrt(3)*(10 - sqrt(5))/19 | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['872/171 - 128*sqrt(5)/57', '32/57 - 4*sqrt(5)/19', '835/171 - 121*sqrt(5)/57', '320/57 - 40*sqrt(5)/19', '344/171 - 8*sqrt(5)/19'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.4.4.4': 60, '3.3.4.5': 60} | 1.1s
+PROGRESS 7/20 kind 1 I
+  event θ = 40.088324660° tanθ = √3 × u, root u ≈ 0.485973032399682 of (1)·u^2 + (-22/57 - 2*sqrt(5)/19)·u^1 + (-29/171 + 2*sqrt(5)/19)·u^0 = 0 (irreducible over the base field) | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['≈ 0.076567583545 (exact in the field)', '≈ 0.135549147606 (exact in the field)', '≈ 0.463745248007 (exact in the field)', '≈ 0.472548911106 (exact in the field)', '≈ 0.930538481896 (exact in the field)'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.3.3.4.4': 60, '4.4.5': 60} | 2.3s
+PROGRESS 8/20 kind 1 I
+  event θ = 44.891975167° tanθ = √3 × u, root u ≈ 0.575177303789722 of (1)·u^2 + (5/3 + sqrt(5))·u^1 + (-4/3 - 5*sqrt(5)/9)·u^0 = 0 (irreducible over the base field) | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['≈ 0.174419943169 (exact in the field)', '≈ 0.184475327418 (exact in the field)', '≈ 0.262022665741 (exact in the field)', '≈ 0.889260985845 (exact in the field)'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.4.4.4': 60, '3.3.4.5': 60} | 2.2s
+PROGRESS 9/20 kind 1 I
+  event θ = 52.238756060° tanθ = sqrt(15)/3 | certified True  | corners 90 faces {3: 60, 5: 12, 6: 20} | edges ['14/3 - 2*sqrt(5)', '10/3 - 4*sqrt(5)/3', '2 - 2*sqrt(5)/3'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.5.6': 60, '3.3.6.6': 30} | 0.6s
+PROGRESS 10/20 kind 1 I
+  event θ = 60.000000000° tanθ = sqrt(3) | certified True  | corners 120 faces {4: 30, 6: 20, 10: 12} | edges ['4 - 16*sqrt(5)/9', '2/3 - 2*sqrt(5)/9', '4/9'] | sym Ih (achiral) | isog True isoh False reg False | ['truncated icosidodecahedron'] | {'4.6.10': 120} | 0.5s
+PROGRESS 11/20 kind 1 I
+  event θ = 67.761243940° tanθ = sqrt(3)*(2 + sqrt(5))/3 | certified True  | corners 90 faces {3: 60, 5: 12, 6: 20} | edges ['14/3 - 2*sqrt(5)', '10/3 - 4*sqrt(5)/3', '2 - 2*sqrt(5)/3'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.5.6': 60, '3.3.6.6': 30} | 0.6s
+PROGRESS 12/20 kind 1 I
+  event θ = 75.108024833° tanθ = √3 × u, root u ≈ 2.171065502573378 of (1)·u^2 + (-5/3 - sqrt(5)/3)·u^1 + (-2/9 + sqrt(5)/3)·u^0 = 0 (irreducible over the base field) | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['≈ 0.174419943169 (exact in the field)', '≈ 0.184475327418 (exact in the field)', '≈ 0.262022665741 (exact in the field)', '≈ 0.889260985845 (exact in the field)'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.4.4.4': 60, '3.3.4.5': 60} | 2.1s
+PROGRESS 13/20 kind 1 I
+  event θ = 79.911675341° tanθ = √3 × u, root u ≈ 3.245055822063188 of (1)·u^2 + (-4/3)·u^1 + (-29/9 - 4*sqrt(5)/3)·u^0 = 0 (irreducible over the base field) | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['≈ 0.076567583545 (exact in the field)', '≈ 0.135549147606 (exact in the field)', '≈ 0.463745248007 (exact in the field)', '≈ 0.472548911106 (exact in the field)', '≈ 0.930538481896 (exact in the field)'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.3.3.4.4': 60, '4.4.5': 60} | 2.3s
+PROGRESS 14/20 kind 1 I
+  event θ = 84.710496653° tanθ = sqrt(3)*(sqrt(5) + 4) | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['872/171 - 128*sqrt(5)/57', '32/57 - 4*sqrt(5)/19', '835/171 - 121*sqrt(5)/57', '320/57 - 40*sqrt(5)/19', '344/171 - 8*sqrt(5)/19'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.4.4.4': 60, '3.3.4.5': 60} | 1.2s
+PROGRESS 15/20 kind 1 I
+  event θ = 90.000000000° tanθ = inf | certified True  | corners 60 faces {3: 20, 4: 30, 5: 12} | edges ['14/3 - 2*sqrt(5)', '4/3'] | sym Ih (achiral) | isog True isoh False reg False | ['rhombicosidodecahedron'] | {'3.4.4.5': 60} | 0.2s
+PROGRESS 16/20 kind 1 I
+  event θ = 95.289503347° tanθ = sqrt(3)*(-4 - sqrt(5)) | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['872/171 - 128*sqrt(5)/57', '32/57 - 4*sqrt(5)/19', '835/171 - 121*sqrt(5)/57', '320/57 - 40*sqrt(5)/19', '344/171 - 8*sqrt(5)/19'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.4.4.4': 60, '3.3.4.5': 60} | 1.0s
+PROGRESS 17/20 kind 1 I
+  event θ = 100.088324660° tanθ = √3 × u, root u ≈ -3.245055822063188 of (1)·u^2 + (4/3)·u^1 + (-29/9 - 4*sqrt(5)/3)·u^0 = 0 (irreducible over the base field) | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['≈ 0.076567583545 (exact in the field)', '≈ 0.135549147606 (exact in the field)', '≈ 0.463745248007 (exact in the field)', '≈ 0.472548911106 (exact in the field)', '≈ 0.930538481896 (exact in the field)'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.3.3.4.4': 60, '4.4.5': 60} | 2.3s
+PROGRESS 18/20 kind 1 I
+  event θ = 104.891975167° tanθ = √3 × u, root u ≈ -2.171065502573378 of (1)·u^2 + (sqrt(5)/3 + 5/3)·u^1 + (-2/9 + sqrt(5)/3)·u^0 = 0 (irreducible over the base field) | certified True  | corners 120 faces {3: 80, 4: 60, 5: 12} | edges ['≈ 0.174419943169 (exact in the field)', '≈ 0.184475327418 (exact in the field)', '≈ 0.262022665741 (exact in the field)', '≈ 0.889260985845 (exact in the field)'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.4.4.4': 60, '3.3.4.5': 60} | 2.4s
+PROGRESS 19/20 kind 1 I
+  event θ = 112.238756060° tanθ = sqrt(3)*(-sqrt(5) - 2)/3 | certified True  | corners 90 faces {3: 60, 5: 12, 6: 20} | edges ['14/3 - 2*sqrt(5)', '10/3 - 4*sqrt(5)/3', '2 - 2*sqrt(5)/3'] | sym I (chiral) | isog False isoh False reg False | [] | {'3.3.5.6': 60, '3.3.6.6': 30} | 0.6s
+all certified: True
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

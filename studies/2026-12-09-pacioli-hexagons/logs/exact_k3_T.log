@@ -1,0 +1,45 @@
+kind 3 group T events
+PROGRESS 0/20 kind 3 T
+  event θ = 14.643698026° tanθ = √1 × u, root u ≈ 0.261295072977245 of (1)·u^2 + (-12 + 5*sqrt(5))·u^1 + (7/2 - 3*sqrt(5)/2)·u^0 = 0 (irreducible over the base field) | certified True  | corners 36 faces {3: 20, 4: 24} | edges ['≈ 0.142743893722 (exact in the field)', '≈ 0.227420614235 (exact in the field)', '≈ 0.766938563220 (exact in the field)', '≈ 1.312244934058 (exact in the field)', '≈ 3.161782749249 (exact in the field)'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.4.4': 12, '3.3.4.4.4.4': 12, '3.4.4': 12} | 0.3s
+PROGRESS 1/20 kind 3 T
+  event θ = 20.905157448° tanθ = 3/2 - sqrt(5)/2 | certified True  | corners 30 faces {3: 56} | edges ['3/2 - sqrt(5)/2', '5/2 - 5*sqrt(5)/6', '6 - 2*sqrt(5)', '17/6 - sqrt(5)/2', '6 - 4*sqrt(5)/3'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 18, '3.3.3.3.3.3.3.3': 12} | 0.1s
+PROGRESS 2/20 kind 3 T
+  event θ = 24.094842536° tanθ = sqrt(5)/5 | certified True  | corners 36 faces {3: 20, 4: 24} | edges ['6 - 8*sqrt(5)/3', '3/2 - sqrt(5)/2', '2 - 2*sqrt(5)/3', '6 - 2*sqrt(5)', '3'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.4.4': 12, '3.3.4.4.4.4': 12, '3.4.4': 12} | 0.1s
+PROGRESS 3/20 kind 3 T
+  event θ = 26.565051173° tanθ = 1/2 | certified True  | corners 24 faces {3: 44} | edges ['14/5 - 6*sqrt(5)/5', '6 - 2*sqrt(5)', '8/5', '24/5 - 4*sqrt(5)/5'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 12, '3.3.3.3.3.3.3': 12} | 0.1s
+PROGRESS 4/20 kind 3 T
+  event θ = 45.000000000° tanθ = 1 | certified True  | corners 24 faces {4: 6, 6: 8} | edges ['1', '6 - 2*sqrt(5)'] | sym Oh (achiral) | isog True isoh False reg False | ['truncated octahedron'] | {'4.6.6': 24} | 0.0s
+PROGRESS 5/20 kind 3 T
+  event θ = 63.434948827° tanθ = 2 | certified True  | corners 24 faces {3: 44} | edges ['14/5 - 6*sqrt(5)/5', '6 - 2*sqrt(5)', '8/5', '24/5 - 4*sqrt(5)/5'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 12, '3.3.3.3.3.3.3': 12} | 0.1s
+PROGRESS 6/20 kind 3 T
+  event θ = 65.905157463° tanθ = sqrt(5) | certified True  | corners 36 faces {3: 20, 4: 24} | edges ['6 - 8*sqrt(5)/3', '3/2 - sqrt(5)/2', '2 - 2*sqrt(5)/3', '6 - 2*sqrt(5)', '3'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.4.4': 12, '3.3.4.4.4.4': 12, '3.4.4': 12} | 0.1s
+PROGRESS 7/20 kind 3 T
+  event θ = 69.094842552° tanθ = sqrt(5)/2 + 3/2 | certified True  | corners 30 faces {3: 56} | edges ['3/2 - sqrt(5)/2', '5/2 - 5*sqrt(5)/6', '6 - 2*sqrt(5)', '17/6 - sqrt(5)/2', '6 - 4*sqrt(5)/3'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 18, '3.3.3.3.3.3.3.3': 12} | 0.1s
+PROGRESS 8/20 kind 3 T
+  event θ = 75.356301973° tanθ = √1 × u, root u ≈ 3.827090915285202 of (1)·u^2 + (-9/2 - sqrt(5)/2)·u^1 + (3*sqrt(5)/2 + 7/2)·u^0 = 0 (irreducible over the base field) | certified True  | corners 36 faces {3: 20, 4: 24} | edges ['≈ 0.142743893722 (exact in the field)', '≈ 0.227420614235 (exact in the field)', '≈ 0.766938563220 (exact in the field)', '≈ 1.312244934058 (exact in the field)', '≈ 3.161782749249 (exact in the field)'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.4.4': 12, '3.3.4.4.4.4': 12, '3.4.4': 12} | 0.2s
+PROGRESS 9/20 kind 3 T
+  event θ = 90.000000000° tanθ = inf | certified True  | corners 12 faces {3: 20} | edges ['6 - 2*sqrt(5)', '4'] | sym Th (achiral) | isog True isoh False reg False | ['icosahedron'] | {'3.3.3.3.3': 12} | 0.1s
+PROGRESS 10/20 kind 3 T
+  event θ = 104.643698026° tanθ = √1 × u, root u ≈ -3.827090915285202 of (1)·u^2 + (sqrt(5)/2 + 9/2)·u^1 + (3*sqrt(5)/2 + 7/2)·u^0 = 0 (irreducible over the base field) | certified True  | corners 36 faces {3: 20, 4: 24} | edges ['≈ 0.142743893722 (exact in the field)', '≈ 0.227420614235 (exact in the field)', '≈ 0.766938563220 (exact in the field)', '≈ 1.312244934058 (exact in the field)', '≈ 3.161782749249 (exact in the field)'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.4.4': 12, '3.3.4.4.4.4': 12, '3.4.4': 12} | 0.3s
+PROGRESS 11/20 kind 3 T
+  event θ = 110.905157448° tanθ = -3/2 - sqrt(5)/2 | certified True  | corners 30 faces {3: 56} | edges ['3/2 - sqrt(5)/2', '5/2 - 5*sqrt(5)/6', '6 - 2*sqrt(5)', '17/6 - sqrt(5)/2', '6 - 4*sqrt(5)/3'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 18, '3.3.3.3.3.3.3.3': 12} | 0.1s
+PROGRESS 12/20 kind 3 T
+  event θ = 114.094842536° tanθ = -sqrt(5) | certified True  | corners 36 faces {3: 20, 4: 24} | edges ['6 - 8*sqrt(5)/3', '3/2 - sqrt(5)/2', '2 - 2*sqrt(5)/3', '6 - 2*sqrt(5)', '3'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.4.4': 12, '3.3.4.4.4.4': 12, '3.4.4': 12} | 0.1s
+PROGRESS 13/20 kind 3 T
+  event θ = 116.565051173° tanθ = -2 | certified True  | corners 24 faces {3: 44} | edges ['14/5 - 6*sqrt(5)/5', '6 - 2*sqrt(5)', '8/5', '24/5 - 4*sqrt(5)/5'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 12, '3.3.3.3.3.3.3': 12} | 0.1s
+PROGRESS 14/20 kind 3 T
+  event θ = 135.000000000° tanθ = -1 | certified True  | corners 24 faces {4: 6, 6: 8} | edges ['1', '6 - 2*sqrt(5)'] | sym Oh (achiral) | isog True isoh False reg False | ['truncated octahedron'] | {'4.6.6': 24} | 0.1s
+PROGRESS 15/20 kind 3 T
+  event θ = 153.434948827° tanθ = -1/2 | certified True  | corners 24 faces {3: 44} | edges ['14/5 - 6*sqrt(5)/5', '6 - 2*sqrt(5)', '8/5', '24/5 - 4*sqrt(5)/5'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 12, '3.3.3.3.3.3.3': 12} | 0.1s
+PROGRESS 16/20 kind 3 T
+  event θ = 155.905157463° tanθ = -sqrt(5)/5 | certified True  | corners 36 faces {3: 20, 4: 24} | edges ['6 - 8*sqrt(5)/3', '3/2 - sqrt(5)/2', '2 - 2*sqrt(5)/3', '6 - 2*sqrt(5)', '3'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.4.4': 12, '3.3.4.4.4.4': 12, '3.4.4': 12} | 0.2s
+PROGRESS 17/20 kind 3 T
+  event θ = 159.094842552° tanθ = -3/2 + sqrt(5)/2 | certified True  | corners 30 faces {3: 56} | edges ['3/2 - sqrt(5)/2', '5/2 - 5*sqrt(5)/6', '6 - 2*sqrt(5)', '17/6 - sqrt(5)/2', '6 - 4*sqrt(5)/3'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 18, '3.3.3.3.3.3.3.3': 12} | 0.2s
+PROGRESS 18/20 kind 3 T
+  event θ = 165.356301973° tanθ = √1 × u, root u ≈ -0.261295072977245 of (1)·u^2 + (12 - 5*sqrt(5))·u^1 + (7/2 - 3*sqrt(5)/2)·u^0 = 0 (irreducible over the base field) | certified True  | corners 36 faces {3: 20, 4: 24} | edges ['≈ 0.142743893722 (exact in the field)', '≈ 0.227420614235 (exact in the field)', '≈ 0.766938563220 (exact in the field)', '≈ 1.312244934058 (exact in the field)', '≈ 3.161782749249 (exact in the field)'] | sym Th (achiral) | isog False isoh False reg False | [] | {'3.3.4.4': 12, '3.3.4.4.4.4': 12, '3.4.4': 12} | 0.5s
+PROGRESS 19/20 kind 3 T
+  event θ = 180.000000000° tanθ = 0 | certified True  | corners 12 faces {3: 20} | edges ['6 - 2*sqrt(5)', '4'] | sym Th (achiral) | isog True isoh False reg False | ['icosahedron'] | {'3.3.3.3.3': 12} | 0.0s
+all certified: True
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

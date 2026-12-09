@@ -1,0 +1,21 @@
+kind 1 group O events
+PROGRESS 0/8 kind 1 O
+  event θ = 7.761243907° tanθ = sqrt(3)*(-2 + sqrt(5))/3 | certified True  | corners 24 faces {3: 32, 4: 6} | edges ['4 - 4*sqrt(5)/3', '6 - 2*sqrt(5)', '10/3 - 2*sqrt(5)/3'] | sym O (chiral) | isog True isoh False reg False | ['snub cube'] | {'3.3.3.3.4': 24} | 0.1s
+PROGRESS 1/8 kind 1 O
+  event θ = 30.000000000° tanθ = sqrt(3)/3 | certified True  | corners 36 faces {3: 56, 4: 6} | edges ['14/3 - 2*sqrt(5)', '4/3', '6 - 2*sqrt(5)', '2'] | sym O (chiral) | isog False isoh False reg False | [] | {'3.3.3.3': 12, '3.3.3.3.3.4': 24} | 0.1s
+PROGRESS 2/8 kind 1 O
+  event θ = 37.761243907° tanθ = sqrt(15)/5 | certified True  | corners 48 faces {4: 12, 6: 8, 8: 6} | edges ['14/9 - 2*sqrt(5)/3', '28/9 - 4*sqrt(5)/3', '6 - 2*sqrt(5)'] | sym Oh (achiral) | isog True isoh False reg False | ['truncated cuboctahedron'] | {'4.6.8': 48} | 0.1s
+PROGRESS 3/8 kind 1 O
+  event θ = 45.522487814° tanθ = sqrt(3)*(4 - sqrt(5))/3 | certified True  | corners 36 faces {3: 56, 4: 6} | edges ['14/3 - 2*sqrt(5)', '4/3', '6 - 2*sqrt(5)', '2'] | sym O (chiral) | isog False isoh False reg False | [] | {'3.3.3.3': 12, '3.3.3.3.3.4': 24} | 0.1s
+PROGRESS 4/8 kind 1 O
+  event θ = 67.761243907° tanθ = sqrt(3)*(2 + sqrt(5))/3 | certified True  | corners 24 faces {3: 32, 4: 6} | edges ['4 - 4*sqrt(5)/3', '6 - 2*sqrt(5)', '10/3 - 2*sqrt(5)/3'] | sym O (chiral) | isog True isoh False reg False | ['snub cube'] | {'3.3.3.3.4': 24} | 0.1s
+PROGRESS 5/8 kind 1 O
+  event θ = 90.000000000° tanθ = inf | certified True  | corners 36 faces {3: 56, 4: 6} | edges ['14/3 - 2*sqrt(5)', '4/3', '6 - 2*sqrt(5)', '2'] | sym O (chiral) | isog False isoh False reg False | [] | {'3.3.3.3': 12, '3.3.3.3.3.4': 24} | 0.1s
+PROGRESS 6/8 kind 1 O
+  event θ = 97.761243907° tanθ = sqrt(3)*(-sqrt(5) - 2) | certified True  | corners 48 faces {4: 12, 6: 8, 8: 6} | edges ['14/9 - 2*sqrt(5)/3', '28/9 - 4*sqrt(5)/3', '6 - 2*sqrt(5)'] | sym Oh (achiral) | isog True isoh False reg False | ['truncated cuboctahedron'] | {'4.6.8': 48} | 0.1s
+PROGRESS 7/8 kind 1 O
+  event θ = 105.522487814° tanθ = sqrt(3)*(-4 - sqrt(5))/3 | certified True  | corners 36 faces {3: 56, 4: 6} | edges ['14/3 - 2*sqrt(5)', '4/3', '6 - 2*sqrt(5)', '2'] | sym O (chiral) | isog False isoh False reg False | [] | {'3.3.3.3': 12, '3.3.3.3.3.4': 24} | 0.1s
+all certified: True
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

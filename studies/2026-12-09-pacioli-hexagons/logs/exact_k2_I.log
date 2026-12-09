@@ -1,0 +1,13 @@
+kind 2 group I events
+PROGRESS 0/4 kind 2 I
+  event θ = 22.238756093° tanθ = sqrt(3)*(-2 + sqrt(5)) | certified True  | corners 60 faces {3: 20, 4: 30, 5: 12} | edges ['3/4 - sqrt(5)/4', 'sqrt(5)/4 + 3/4'] | sym Ih (achiral) | isog True isoh False reg False | ['rhombicosidodecahedron'] | {'3.4.4.5': 60} | 0.3s
+PROGRESS 1/4 kind 2 I
+  event θ = 30.000000000° tanθ = sqrt(3)/3 | certified True  | corners 60 faces {5: 12, 6: 20} | edges ['1/2 - sqrt(5)/6', '4/3'] | sym Ih (achiral) | isog True isoh False reg False | ['truncated icosahedron'] | {'5.6.6': 60} | 0.2s
+PROGRESS 2/4 kind 2 I
+  event θ = 37.761243907° tanθ = sqrt(15)/5 | certified True  | corners 60 faces {3: 20, 4: 30, 5: 12} | edges ['3/4 - sqrt(5)/4', 'sqrt(5)/4 + 3/4'] | sym Ih (achiral) | isog True isoh False reg False | ['rhombicosidodecahedron'] | {'3.4.4.5': 60} | 0.3s
+PROGRESS 3/4 kind 2 I
+  event θ = 60.000000000° tanθ = sqrt(3) | certified True  | corners 30 faces {3: 20, 5: 12} | edges ['1'] | sym Ih (achiral) | isog True isoh False reg True | ['icosidodecahedron'] | {'3.3.5.5': 30} | 0.1s
+all certified: True
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

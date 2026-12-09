@@ -1,0 +1,487 @@
+{
+ "1": [
+  {
+   "group": "T",
+   "theta_deg": 7.7612439,
+   "tan": "sqrt(3)*(-2 + sqrt(5))/3",
+   "copies": 4,
+   "planes": 4,
+   "corners": 24,
+   "faces": {
+    "3": 32,
+    "4": 6
+   },
+   "identified": [
+    "snub cube"
+   ],
+   "sym_group": "O",
+   "chirality": "chiral",
+   "edge_classes": 3,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "T",
+   "theta_deg": 37.7612439,
+   "tan": "sqrt(15)/5",
+   "copies": 4,
+   "planes": 4,
+   "corners": 24,
+   "faces": {
+    "4": 6,
+    "6": 8
+   },
+   "identified": [
+    "truncated octahedron"
+   ],
+   "sym_group": "Td",
+   "chirality": "achiral",
+   "edge_classes": 3,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "O",
+   "theta_deg": 37.7612439,
+   "tan": "sqrt(15)/5",
+   "copies": 8,
+   "planes": 4,
+   "corners": 48,
+   "faces": {
+    "4": 12,
+    "6": 8,
+    "8": 6
+   },
+   "identified": [
+    "truncated cuboctahedron"
+   ],
+   "sym_group": "Oh",
+   "chirality": "achiral",
+   "edge_classes": 3,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "I",
+   "theta_deg": 7.7612439,
+   "tan": "sqrt(3)*(-2 + sqrt(5))/3",
+   "copies": 20,
+   "planes": 10,
+   "corners": 90,
+   "faces": {
+    "3": 60,
+    "5": 12,
+    "6": 20
+   },
+   "identified": [],
+   "sym_group": "I",
+   "chirality": "chiral",
+   "edge_classes": 3,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "T",
+   "theta_deg": 76.80235185000956,
+   "tan": "1231*sqrt(3)/500",
+   "copies": 4,
+   "planes": 4,
+   "corners": 24,
+   "faces": {
+    "3": 44
+   },
+   "identified": [],
+   "sym_group": "T",
+   "chirality": "chiral",
+   "edge_classes": 6,
+   "regular_faced": false,
+   "generic": true
+  }
+ ],
+ "2": [
+  {
+   "group": "I",
+   "theta_deg": 22.2387561,
+   "tan": "sqrt(3)*(-2 + sqrt(5))",
+   "copies": 20,
+   "planes": 10,
+   "corners": 60,
+   "faces": {
+    "3": 20,
+    "4": 30,
+    "5": 12
+   },
+   "identified": [
+    "rhombicosidodecahedron"
+   ],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 2,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "T",
+   "theta_deg": 37.7612416,
+   "tan": "sqrt(15)/5",
+   "copies": 4,
+   "planes": 4,
+   "corners": 12,
+   "faces": {
+    "3": 8,
+    "4": 6
+   },
+   "identified": [
+    "cuboctahedron"
+   ],
+   "sym_group": "Oh",
+   "chirality": "achiral",
+   "edge_classes": 1,
+   "regular_faced": true,
+   "generic": false
+  },
+  {
+   "group": "I",
+   "theta_deg": 22.2387561,
+   "tan": "sqrt(3)*(-2 + sqrt(5))",
+   "copies": 20,
+   "planes": 10,
+   "corners": 60,
+   "faces": {
+    "3": 20,
+    "4": 30,
+    "5": 12
+   },
+   "identified": [
+    "rhombicosidodecahedron"
+   ],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 2,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "I",
+   "theta_deg": 30.0,
+   "tan": "sqrt(3)/3",
+   "copies": 10,
+   "planes": 10,
+   "corners": 60,
+   "faces": {
+    "5": 12,
+    "6": 20
+   },
+   "identified": [
+    "truncated icosahedron"
+   ],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 2,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "O",
+   "theta_deg": 52.7771018591842,
+   "tan": "19*sqrt(3)/25",
+   "copies": 8,
+   "planes": 4,
+   "corners": 48,
+   "faces": {
+    "4": 12,
+    "6": 8,
+    "8": 6
+   },
+   "identified": [
+    "truncated cuboctahedron"
+   ],
+   "sym_group": "Oh",
+   "chirality": "achiral",
+   "edge_classes": 3,
+   "regular_faced": false,
+   "generic": true
+  }
+ ],
+ "3": [
+  {
+   "group": "I",
+   "theta_deg": 90.0,
+   "tan": "inf",
+   "copies": 15,
+   "planes": 15,
+   "corners": 20,
+   "faces": {
+    "5": 12
+   },
+   "identified": [
+    "dodecahedron"
+   ],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 1,
+   "regular_faced": true,
+   "generic": false
+  },
+  {
+   "group": "I",
+   "theta_deg": 10.812317,
+   "tan": "3/4 - sqrt(5)/4",
+   "copies": 30,
+   "planes": 15,
+   "corners": 72,
+   "faces": {
+    "3": 60,
+    "6": 20
+   },
+   "identified": [],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 3,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "T",
+   "theta_deg": 45.0,
+   "tan": "1",
+   "copies": 6,
+   "planes": 3,
+   "corners": 24,
+   "faces": {
+    "4": 6,
+    "6": 8
+   },
+   "identified": [
+    "truncated octahedron"
+   ],
+   "sym_group": "Oh",
+   "chirality": "achiral",
+   "edge_classes": 2,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "T",
+   "theta_deg": 14.643698,
+   "tan": "\u221a1 \u00d7 u, root u \u2248 0.261295072977245 of (1)\u00b7u^2 + (-12 + 5*sqrt(5))\u00b7u^1 + (7/2 - 3*sqrt(5)/2)\u00b7u^0 = 0 (irreducible over the base field)",
+   "copies": 6,
+   "planes": 3,
+   "corners": 36,
+   "faces": {
+    "3": 20,
+    "4": 24
+   },
+   "identified": [],
+   "sym_group": "Th",
+   "chirality": "achiral",
+   "edge_classes": 5,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "T",
+   "theta_deg": 54.20913018774823,
+   "tan": "1387/1000",
+   "copies": 6,
+   "planes": 3,
+   "corners": 24,
+   "faces": {
+    "3": 44
+   },
+   "identified": [],
+   "sym_group": "Th",
+   "chirality": "achiral",
+   "edge_classes": 4,
+   "regular_faced": false,
+   "generic": true
+  }
+ ],
+ "4": [
+  {
+   "group": "I",
+   "theta_deg": 90.0,
+   "tan": "inf",
+   "copies": 15,
+   "planes": 15,
+   "corners": 60,
+   "faces": {
+    "3": 20,
+    "4": 30,
+    "5": 12
+   },
+   "identified": [
+    "rhombicosidodecahedron"
+   ],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 2,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "I",
+   "theta_deg": 66.9818641,
+   "tan": "(-5*sqrt(2) - 3*sqrt(5) + 3*sqrt(10))/2 + 9/2",
+   "copies": 30,
+   "planes": 15,
+   "corners": 72,
+   "faces": {
+    "3": 140
+   },
+   "identified": [],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 3,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "I",
+   "theta_deg": 33.8304529,
+   "tan": "-1/2 + (-sqrt(5) + sqrt(2) + sqrt(10))/2",
+   "copies": 30,
+   "planes": 15,
+   "corners": 80,
+   "faces": {
+    "3": 120,
+    "5": 12
+   },
+   "identified": [],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 3,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "I",
+   "theta_deg": 75.6407678,
+   "tan": "1/2 + (sqrt(2) + sqrt(5) + sqrt(10))/2",
+   "copies": 30,
+   "planes": 15,
+   "corners": 80,
+   "faces": {
+    "4": 60,
+    "5": 12
+   },
+   "identified": [],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 3,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "T",
+   "theta_deg": 115.09764340216903,
+   "tan": "-427/200",
+   "copies": 6,
+   "planes": 3,
+   "corners": 24,
+   "faces": {
+    "3": 44
+   },
+   "identified": [],
+   "sym_group": "Th",
+   "chirality": "achiral",
+   "edge_classes": 4,
+   "regular_faced": false,
+   "generic": true
+  }
+ ],
+ "6": [
+  {
+   "group": "I",
+   "theta_deg": 90.0,
+   "tan": "inf",
+   "copies": 30,
+   "planes": 15,
+   "corners": 90,
+   "faces": {
+    "3": 20,
+    "4": 60,
+    "5": 12
+   },
+   "identified": [],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 3,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "I",
+   "theta_deg": 34.8940991,
+   "tan": "sqrt(sqrt(5) + 13)*(sqrt(82) + sqrt(410))/164",
+   "copies": 60,
+   "planes": 15,
+   "corners": 120,
+   "faces": {
+    "3": 80,
+    "4": 60,
+    "5": 12
+   },
+   "identified": [],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 4,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "I",
+   "theta_deg": 89.3066444,
+   "tan": "24 + (75*sqrt(82*sqrt(5) + 1066) + 1312*sqrt(5) + 51*sqrt(410*sqrt(5) + 5330))/164",
+   "copies": 60,
+   "planes": 15,
+   "corners": 140,
+   "faces": {
+    "3": 120,
+    "4": 60,
+    "5": 12
+   },
+   "identified": [],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 4,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "I",
+   "theta_deg": 11.5056726,
+   "tan": "(-1345*sqrt(82*sqrt(5) + 1066) - 1312*sqrt(5) + 135*sqrt(410*sqrt(5) + 5330))/68716 + 328/419",
+   "copies": 60,
+   "planes": 15,
+   "corners": 132,
+   "faces": {
+    "3": 140,
+    "4": 60
+   },
+   "identified": [],
+   "sym_group": "Ih",
+   "chirality": "achiral",
+   "edge_classes": 5,
+   "regular_faced": false,
+   "generic": false
+  },
+  {
+   "group": "T",
+   "theta_deg": 62.451274339341175,
+   "tan": "1917/1000",
+   "copies": 12,
+   "planes": 3,
+   "corners": 36,
+   "faces": {
+    "3": 68
+   },
+   "identified": [],
+   "sym_group": "Th",
+   "chirality": "achiral",
+   "edge_classes": 6,
+   "regular_faced": false,
+   "generic": true
+  }
+ ]
+}

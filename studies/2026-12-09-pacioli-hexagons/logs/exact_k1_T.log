@@ -1,0 +1,21 @@
+kind 1 group T events
+PROGRESS 0/8 kind 1 T
+  event θ = 7.761243907° tanθ = sqrt(3)*(-2 + sqrt(5))/3 | certified True  | corners 24 faces {3: 32, 4: 6} | edges ['4 - 4*sqrt(5)/3', '6 - 2*sqrt(5)', '10/3 - 2*sqrt(5)/3'] | sym O (chiral) | isog True isoh False reg False | ['snub cube'] | {'3.3.3.3.4': 24} | 0.1s
+PROGRESS 1/8 kind 1 T
+  event θ = 25.845847426° tanθ = √3 × u, root u ≈ 0.279672198894619 of (1)·u^3 + (-10/21 - sqrt(5)/7)·u^2 + (-5/21 + 4*sqrt(5)/63)·u^1 + (2/63 + sqrt(5)/63)·u^0 = 0 (irreducible over the base field) | certified True  | corners 24 faces {3: 20, 4: 12} | edges ['≈ 0.367980797520 (exact in the field)', '≈ 1.117253932814 (exact in the field)', '≈ 1.527864045000 (exact in the field)', '≈ 2.240381225526 (exact in the field)', '≈ 3.783920599480 (exact in the field)'] | sym T (chiral) | isog False isoh False reg False | [] | {'3.3.3.4.4': 12, '3.3.4.4': 12} | 0.4s
+PROGRESS 2/8 kind 1 T
+  event θ = 37.761243907° tanθ = sqrt(15)/5 | certified True  | corners 24 faces {4: 6, 6: 8} | edges ['14/9 - 2*sqrt(5)/3', '6 - 2*sqrt(5)', '2*sqrt(5)/3 + 14/9'] | sym Td (achiral) | isog True isoh False reg False | ['truncated octahedron'] | {'4.6.6': 24} | 0.1s
+PROGRESS 3/8 kind 1 T
+  event θ = 49.676640388° tanθ = √3 × u, root u ≈ 0.680225666982262 of (1)·u^3 + (5/3)·u^2 + (-5/3 - 2*sqrt(5)/9)·u^1 + (-1/9 + 2*sqrt(5)/9)·u^0 = 0 (irreducible over the base field) | certified True  | corners 24 faces {3: 20, 4: 12} | edges ['≈ 0.367980797520 (exact in the field)', '≈ 1.117253932814 (exact in the field)', '≈ 1.527864045000 (exact in the field)', '≈ 2.240381225526 (exact in the field)', '≈ 3.783920599480 (exact in the field)'] | sym T (chiral) | isog False isoh False reg False | [] | {'3.3.3.4.4': 12, '3.3.4.4': 12} | 0.4s
+PROGRESS 4/8 kind 1 T
+  event θ = 67.761243907° tanθ = sqrt(3)*(2 + sqrt(5))/3 | certified True  | corners 24 faces {3: 32, 4: 6} | edges ['4 - 4*sqrt(5)/3', '6 - 2*sqrt(5)', '10/3 - 2*sqrt(5)/3'] | sym O (chiral) | isog True isoh False reg False | ['snub cube'] | {'3.3.3.3.4': 24} | 0.2s
+PROGRESS 5/8 kind 1 T
+  event θ = 85.845847426° tanθ = √3 × u, root u ≈ 7.949093959590150 of (1)·u^3 + (-5*sqrt(5)/3 - 10/3)·u^2 + (-41/9 - 4*sqrt(5)/3)·u^1 + (7*sqrt(5)/9 + 2)·u^0 = 0 (irreducible over the base field) | certified True  | corners 24 faces {3: 20, 4: 12} | edges ['≈ 0.367980797520 (exact in the field)', '≈ 1.117253932814 (exact in the field)', '≈ 1.527864045000 (exact in the field)', '≈ 2.240381225526 (exact in the field)', '≈ 3.783920599480 (exact in the field)'] | sym T (chiral) | isog False isoh False reg False | [] | {'3.3.3.4.4': 12, '3.3.4.4': 12} | 0.6s
+PROGRESS 6/8 kind 1 T
+  event θ = 97.761243907° tanθ = sqrt(3)*(-sqrt(5) - 2) | certified True  | corners 24 faces {4: 6, 6: 8} | edges ['14/9 - 2*sqrt(5)/3', '6 - 2*sqrt(5)', '2*sqrt(5)/3 + 14/9'] | sym Td (achiral) | isog True isoh False reg False | ['truncated octahedron'] | {'4.6.6': 24} | 0.2s
+PROGRESS 7/8 kind 1 T
+  event θ = 109.676640388° tanθ = √3 × u, root u ≈ -1.614550591061039 of (1)·u^3 + (-2*sqrt(5)/3 - 1/3)·u^2 + (-29/9 - 4*sqrt(5)/3)·u^1 + (-5/9 - 2*sqrt(5)/9)·u^0 = 0 (irreducible over the base field) | certified True  | corners 24 faces {3: 20, 4: 12} | edges ['≈ 0.367980797520 (exact in the field)', '≈ 1.117253932814 (exact in the field)', '≈ 1.527864045000 (exact in the field)', '≈ 2.240381225526 (exact in the field)', '≈ 3.783920599480 (exact in the field)'] | sym T (chiral) | isog False isoh False reg False | [] | {'3.3.3.4.4': 12, '3.3.4.4': 12} | 0.4s
+all certified: True
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

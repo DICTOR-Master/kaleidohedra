@@ -1,0 +1,9 @@
+kind 2 group Td generic samples
+PROGRESS 0/2 kind 2 Td
+  interval θ = 22.741301286° tanθ = 121*sqrt(3)/500 | certified True  | corners 48 faces {4: 12, 6: 8, 8: 6} | edges ['364615/1175692 - 5685*sqrt(5)/167956', '364615/587846 - 5685*sqrt(5)/83978', '1309383/1175692 - 31099*sqrt(5)/167956'] | sym Oh (achiral) | isog True isoh False reg False | ['truncated cuboctahedron'] | {'4.6.8': 48} | 0.1s
+PROGRESS 1/2 kind 2 Td
+  interval θ = 52.777101859° tanθ = 19*sqrt(3)/25 | certified True  | corners 48 faces {4: 12, 6: 8, 8: 6} | edges ['635/1708 - 15*sqrt(5)/244', '635/854 - 15*sqrt(5)/122', '1587/1708 - 25*sqrt(5)/244'] | sym Oh (achiral) | isog True isoh False reg False | ['truncated cuboctahedron'] | {'4.6.8': 48} | 0.2s
+all certified: True
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

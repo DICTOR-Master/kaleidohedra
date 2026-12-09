@@ -1,0 +1,182 @@
+[
+ {
+  "planes": 60,
+  "corners_on_plane": [
+   3
+  ],
+  "central": [
+   false
+  ],
+  "found_by": [
+   "through corners"
+  ],
+  "sides2": [
+   "20 \u2212 8\u00b7\u221a5",
+   "34 \u2212 14\u00b7\u221a5",
+   "34 \u2212 14\u00b7\u221a5",
+   "20 \u2212 8\u00b7\u221a5",
+   "14/5 + 2/5\u00b7\u221a5",
+   "14/5 + 2/5\u00b7\u221a5"
+  ],
+  "angles": [
+   113.3185,
+   132.018,
+   114.6635,
+   132.018,
+   113.3185,
+   114.6635
+  ],
+  "sym_order": 2,
+  "rot_order": 1,
+  "normal_example": [
+   "-1 + \u221a5",
+   "3 + \u221a5",
+   "-3 \u2212 \u221a5"
+  ],
+  "offset_example": "-1 + \u221a5"
+ },
+ {
+  "planes": 30,
+  "corners_on_plane": [
+   4
+  ],
+  "central": [
+   true
+  ],
+  "found_by": [
+   "through corners"
+  ],
+  "sides2": [
+   "7/2 \u2212 1/2\u00b7\u221a5",
+   "7/2 \u2212 1/2\u00b7\u221a5",
+   "4",
+   "7/2 \u2212 1/2\u00b7\u221a5",
+   "7/2 \u2212 1/2\u00b7\u221a5",
+   "4"
+  ],
+  "angles": [
+   113.6061,
+   132.7878,
+   113.6061,
+   113.6061,
+   132.7878,
+   113.6061
+  ],
+  "sym_order": 4,
+  "rot_order": 2,
+  "normal_example": [
+   "-4",
+   "4",
+   "0"
+  ],
+  "offset_example": "0"
+ },
+ {
+  "planes": 20,
+  "corners_on_plane": [
+   6
+  ],
+  "central": [
+   false
+  ],
+  "found_by": [
+   "through corners"
+  ],
+  "sides2": [
+   "6 \u2212 2\u00b7\u221a5",
+   "4",
+   "6 \u2212 2\u00b7\u221a5",
+   "4",
+   "6 \u2212 2\u00b7\u221a5",
+   "4"
+  ],
+  "angles": [
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0
+  ],
+  "sym_order": 6,
+  "rot_order": 3,
+  "normal_example": [
+   "-2",
+   "3 \u2212 \u221a5",
+   "0"
+  ],
+  "offset_example": "1 \u2212 \u221a5"
+ },
+ {
+  "planes": 15,
+  "corners_on_plane": [
+   4
+  ],
+  "central": [
+   true
+  ],
+  "found_by": [
+   "through corners + central \u22a5 Ih 2-fold"
+  ],
+  "sides2": [
+   "5/2 + 1/2\u00b7\u221a5",
+   "6 \u2212 2\u00b7\u221a5",
+   "5/2 + 1/2\u00b7\u221a5",
+   "5/2 + 1/2\u00b7\u221a5",
+   "6 \u2212 2\u00b7\u221a5",
+   "5/2 + 1/2\u00b7\u221a5"
+  ],
+  "angles": [
+   116.5651,
+   121.7175,
+   121.7175,
+   116.5651,
+   121.7175,
+   121.7175
+  ],
+  "sym_order": 4,
+  "rot_order": 2,
+  "normal_example": [
+   "2",
+   "-1 + \u221a5",
+   "-1 \u2212 \u221a5"
+  ],
+  "offset_example": "0"
+ },
+ {
+  "planes": 10,
+  "corners_on_plane": [
+   0
+  ],
+  "central": [
+   true
+  ],
+  "found_by": [
+   "central \u22a5 Ih 3-fold"
+  ],
+  "sides2": [
+   "3/2 + 1/2\u00b7\u221a5",
+   "3/2 + 1/2\u00b7\u221a5",
+   "3/2 + 1/2\u00b7\u221a5",
+   "3/2 + 1/2\u00b7\u221a5",
+   "3/2 + 1/2\u00b7\u221a5",
+   "3/2 + 1/2\u00b7\u221a5"
+  ],
+  "angles": [
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0
+  ],
+  "sym_order": 12,
+  "rot_order": 6,
+  "normal_example": [
+   "1",
+   "1",
+   "1"
+  ],
+  "offset_example": "0"
+ }
+]

@@ -1,0 +1,320 @@
+kind 1 O : points 48, period 120°, events 8
+    event θ = 7.761243907°: {'points': 24, 'corners': 24, 'faces': {3: 32, 4: 6}, 'nfaces': 38, 'edges': 60}
+    event θ = 30.000000000°: {'points': 36, 'corners': 36, 'faces': {3: 56, 4: 6}, 'nfaces': 62, 'edges': 96}
+    event θ = 37.761243907°: {'points': 48, 'corners': 48, 'faces': {4: 12, 6: 8, 8: 6}, 'nfaces': 26, 'edges': 72}
+    event θ = 45.522487814°: {'points': 36, 'corners': 36, 'faces': {3: 56, 4: 6}, 'nfaces': 62, 'edges': 96}
+    event θ = 67.761243907°: {'points': 24, 'corners': 24, 'faces': {3: 32, 4: 6}, 'nfaces': 38, 'edges': 60}
+    event θ = 90.000000000°: {'points': 36, 'corners': 36, 'faces': {3: 56, 4: 6}, 'nfaces': 62, 'edges': 96}
+    event θ = 97.761243907°: {'points': 48, 'corners': 48, 'faces': {4: 12, 6: 8, 8: 6}, 'nfaces': 26, 'edges': 72}
+    event θ = 105.522487814°: {'points': 36, 'corners': 36, 'faces': {3: 56, 4: 6}, 'nfaces': 62, 'edges': 96}
+    interval 7.7612°–30.0000°: {'points': 48, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    interval 30.0000°–37.7612°: {'points': 48, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    interval 37.7612°–45.5225°: {'points': 48, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    interval 45.5225°–67.7612°: {'points': 48, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    interval 67.7612°–90.0000°: {'points': 48, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    interval 90.0000°–97.7612°: {'points': 48, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    interval 97.7612°–105.5225°: {'points': 48, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    interval 105.5225°–127.7612°: {'points': 48, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+kind 1 T : points 24, period 120°, events 8
+    event θ = 7.761243907°: {'points': 24, 'corners': 24, 'faces': {3: 32, 4: 6}, 'nfaces': 38, 'edges': 60}
+    event θ = 25.845847426°: {'points': 24, 'corners': 24, 'faces': {3: 20, 4: 12}, 'nfaces': 32, 'edges': 54}
+    event θ = 37.761243907°: {'points': 24, 'corners': 24, 'faces': {4: 6, 6: 8}, 'nfaces': 14, 'edges': 36}
+    event θ = 49.676640388°: {'points': 24, 'corners': 24, 'faces': {3: 20, 4: 12}, 'nfaces': 32, 'edges': 54}
+    event θ = 67.761243907°: {'points': 24, 'corners': 24, 'faces': {3: 32, 4: 6}, 'nfaces': 38, 'edges': 60}
+    event θ = 85.845847426°: {'points': 24, 'corners': 24, 'faces': {3: 20, 4: 12}, 'nfaces': 32, 'edges': 54}
+    event θ = 97.761243907°: {'points': 24, 'corners': 24, 'faces': {4: 6, 6: 8}, 'nfaces': 14, 'edges': 36}
+    event θ = 109.676640388°: {'points': 24, 'corners': 24, 'faces': {3: 20, 4: 12}, 'nfaces': 32, 'edges': 54}
+    interval 7.7612°–25.8458°: {'points': 24, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    interval 25.8458°–37.7612°: {'points': 24, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    interval 37.7612°–49.6766°: {'points': 24, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    interval 49.6766°–67.7612°: {'points': 24, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    interval 67.7612°–85.8458°: {'points': 24, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    interval 85.8458°–97.7612°: {'points': 24, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    interval 97.7612°–109.6766°: {'points': 24, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    interval 109.6766°–127.7612°: {'points': 24, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+kind 6 O : points 144, period 360°, events 68
+    event θ = 9.780670434°: {'points': 144, 'corners': 96, 'faces': {3: 56, 4: 30, 5: 24}, 'nfaces': 110, 'edges': 204}
+    event θ = 10.491807660°: {'points': 144, 'corners': 96, 'faces': {3: 72, 4: 30, 6: 8}, 'nfaces': 110, 'edges': 192}
+    event θ = 20.211801806°: {'points': 126, 'corners': 54, 'faces': {3: 104}, 'nfaces': 104, 'edges': 156}
+    event θ = 32.668251630°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 6, 6: 24}, 'nfaces': 110, 'edges': 204}
+    event θ = 33.853826041°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    event θ = 34.523808511°: {'points': 128, 'corners': 80, 'faces': {3: 96, 4: 30}, 'nfaces': 126, 'edges': 204}
+    event θ = 34.894099097°: {'points': 120, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    event θ = 35.264389683°: {'points': 112, 'corners': 80, 'faces': {3: 96, 4: 30}, 'nfaces': 126, 'edges': 204}
+    event θ = 35.930607153°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    event θ = 44.243802660°: {'points': 144, 'corners': 120, 'faces': {3: 128, 4: 24, 8: 6}, 'nfaces': 158, 'edges': 264}
+    event θ = 45.756197331°: {'points': 144, 'corners': 120, 'faces': {3: 80, 4: 30, 6: 24}, 'nfaces': 134, 'edges': 252}
+    event θ = 55.105900903°: {'points': 120, 'corners': 72, 'faces': {3: 32, 4: 54}, 'nfaces': 86, 'edges': 156}
+    event θ = 57.331748371°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 24, 8: 6}, 'nfaces': 110, 'edges': 192}
+    event θ = 69.788198194°: {'points': 132, 'corners': 60, 'faces': {3: 104, 4: 6}, 'nfaces': 110, 'edges': 168}
+    event θ = 74.947412123°: {'points': 128, 'corners': 56, 'faces': {3: 48, 4: 30}, 'nfaces': 78, 'edges': 132}
+    event θ = 87.847718628°: {'points': 144, 'corners': 72, 'faces': {3: 8, 4: 30, 5: 24}, 'nfaces': 62, 'edges': 132}
+    event θ = 90.000000000°: {'points': 60, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 92.152281372°: {'points': 144, 'corners': 72, 'faces': {3: 8, 4: 30, 5: 24}, 'nfaces': 62, 'edges': 132}
+    event θ = 105.052587877°: {'points': 128, 'corners': 56, 'faces': {3: 48, 4: 30}, 'nfaces': 78, 'edges': 132}
+    event θ = 110.211801806°: {'points': 132, 'corners': 60, 'faces': {3: 104, 4: 6}, 'nfaces': 110, 'edges': 168}
+    event θ = 122.668251629°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 24, 8: 6}, 'nfaces': 110, 'edges': 192}
+    event θ = 124.894099097°: {'points': 120, 'corners': 72, 'faces': {3: 32, 4: 54}, 'nfaces': 86, 'edges': 156}
+    event θ = 134.243802669°: {'points': 144, 'corners': 120, 'faces': {3: 80, 4: 30, 6: 24}, 'nfaces': 134, 'edges': 252}
+    event θ = 135.756197340°: {'points': 144, 'corners': 120, 'faces': {3: 128, 4: 24, 8: 6}, 'nfaces': 158, 'edges': 264}
+    event θ = 144.069392847°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    event θ = 144.735610317°: {'points': 112, 'corners': 80, 'faces': {3: 96, 4: 30}, 'nfaces': 126, 'edges': 204}
+    event θ = 145.105900903°: {'points': 120, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    event θ = 145.476191489°: {'points': 128, 'corners': 80, 'faces': {3: 96, 4: 30}, 'nfaces': 126, 'edges': 204}
+    event θ = 146.146173959°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    event θ = 147.331748370°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 6, 6: 24}, 'nfaces': 110, 'edges': 204}
+    event θ = 159.788198194°: {'points': 126, 'corners': 54, 'faces': {3: 104}, 'nfaces': 104, 'edges': 156}
+    event θ = 169.508192340°: {'points': 144, 'corners': 96, 'faces': {3: 72, 4: 30, 6: 8}, 'nfaces': 110, 'edges': 192}
+    event θ = 170.219329566°: {'points': 144, 'corners': 96, 'faces': {3: 56, 4: 30, 5: 24}, 'nfaces': 110, 'edges': 204}
+    event θ = 180.000000000°: {'points': 72, 'corners': 60, 'faces': {3: 104, 4: 6}, 'nfaces': 110, 'edges': 168}
+    event θ = 189.780670434°: {'points': 144, 'corners': 96, 'faces': {3: 56, 4: 30, 5: 24}, 'nfaces': 110, 'edges': 204}
+    event θ = 190.491807660°: {'points': 144, 'corners': 96, 'faces': {3: 72, 4: 30, 6: 8}, 'nfaces': 110, 'edges': 192}
+    event θ = 200.211801806°: {'points': 126, 'corners': 54, 'faces': {3: 104}, 'nfaces': 104, 'edges': 156}
+    event θ = 212.668251630°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 6, 6: 24}, 'nfaces': 110, 'edges': 204}
+    event θ = 213.853826041°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    event θ = 214.523808511°: {'points': 128, 'corners': 80, 'faces': {3: 96, 4: 30}, 'nfaces': 126, 'edges': 204}
+    event θ = 214.894099097°: {'points': 120, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    event θ = 215.264389683°: {'points': 112, 'corners': 80, 'faces': {3: 96, 4: 30}, 'nfaces': 126, 'edges': 204}
+    event θ = 215.930607153°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    event θ = 224.243802660°: {'points': 144, 'corners': 120, 'faces': {3: 128, 4: 24, 8: 6}, 'nfaces': 158, 'edges': 264}
+    event θ = 225.756197331°: {'points': 144, 'corners': 120, 'faces': {3: 80, 4: 30, 6: 24}, 'nfaces': 134, 'edges': 252}
+    event θ = 235.105900903°: {'points': 120, 'corners': 72, 'faces': {3: 32, 4: 54}, 'nfaces': 86, 'edges': 156}
+    event θ = 237.331748371°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 24, 8: 6}, 'nfaces': 110, 'edges': 192}
+    event θ = 249.788198194°: {'points': 132, 'corners': 60, 'faces': {3: 104, 4: 6}, 'nfaces': 110, 'edges': 168}
+    event θ = 254.947412123°: {'points': 128, 'corners': 56, 'faces': {3: 48, 4: 30}, 'nfaces': 78, 'edges': 132}
+    event θ = 267.847718628°: {'points': 144, 'corners': 72, 'faces': {3: 8, 4: 30, 5: 24}, 'nfaces': 62, 'edges': 132}
+    event θ = 270.000000000°: {'points': 60, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 272.152281372°: {'points': 144, 'corners': 72, 'faces': {3: 8, 4: 30, 5: 24}, 'nfaces': 62, 'edges': 132}
+    event θ = 285.052587877°: {'points': 128, 'corners': 56, 'faces': {3: 48, 4: 30}, 'nfaces': 78, 'edges': 132}
+    event θ = 290.211801806°: {'points': 132, 'corners': 60, 'faces': {3: 104, 4: 6}, 'nfaces': 110, 'edges': 168}
+    event θ = 302.668251629°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 24, 8: 6}, 'nfaces': 110, 'edges': 192}
+    event θ = 304.894099097°: {'points': 120, 'corners': 72, 'faces': {3: 32, 4: 54}, 'nfaces': 86, 'edges': 156}
+    event θ = 314.243802669°: {'points': 144, 'corners': 120, 'faces': {3: 80, 4: 30, 6: 24}, 'nfaces': 134, 'edges': 252}
+    event θ = 315.756197340°: {'points': 144, 'corners': 120, 'faces': {3: 128, 4: 24, 8: 6}, 'nfaces': 158, 'edges': 264}
+    event θ = 324.069392847°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    event θ = 324.735610317°: {'points': 112, 'corners': 80, 'faces': {3: 96, 4: 30}, 'nfaces': 126, 'edges': 204}
+    event θ = 325.105900903°: {'points': 120, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    event θ = 325.476191489°: {'points': 128, 'corners': 80, 'faces': {3: 96, 4: 30}, 'nfaces': 126, 'edges': 204}
+    event θ = 326.146173959°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    event θ = 327.331748370°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 6, 6: 24}, 'nfaces': 110, 'edges': 204}
+    event θ = 339.788198194°: {'points': 126, 'corners': 54, 'faces': {3: 104}, 'nfaces': 104, 'edges': 156}
+    event θ = 349.508192340°: {'points': 144, 'corners': 96, 'faces': {3: 72, 4: 30, 6: 8}, 'nfaces': 110, 'edges': 192}
+    event θ = 350.219329566°: {'points': 144, 'corners': 96, 'faces': {3: 56, 4: 30, 5: 24}, 'nfaces': 110, 'edges': 204}
+    event θ = 360.000000000°: {'points': 72, 'corners': 60, 'faces': {3: 104, 4: 6}, 'nfaces': 110, 'edges': 168}
+    interval 9.7807°–10.4918°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 10.4918°–20.2118°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 20.2118°–32.6683°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 32.6683°–33.8538°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 33.8538°–34.5238°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 34.5238°–34.8941°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 34.8941°–35.2644°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 35.2644°–35.9306°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 35.9306°–44.2438°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 44.2438°–45.7562°: {'points': 144, 'corners': 120, 'faces': {3: 128, 4: 54}, 'nfaces': 182, 'edges': 300}
+    interval 45.7562°–55.1059°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 55.1059°–57.3317°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 57.3317°–69.7882°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 69.7882°–74.9474°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 74.9474°–87.8477°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 87.8477°–90.0000°: {'points': 144, 'corners': 72, 'faces': {3: 32, 4: 54}, 'nfaces': 86, 'edges': 156}
+    interval 90.0000°–92.1523°: {'points': 144, 'corners': 72, 'faces': {3: 32, 4: 54}, 'nfaces': 86, 'edges': 156}
+    interval 92.1523°–105.0526°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 105.0526°–110.2118°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 110.2118°–122.6683°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 122.6683°–124.8941°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 124.8941°–134.2438°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 134.2438°–135.7562°: {'points': 144, 'corners': 120, 'faces': {3: 128, 4: 54}, 'nfaces': 182, 'edges': 300}
+    interval 135.7562°–144.0694°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 144.0694°–144.7356°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 144.7356°–145.1059°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 145.1059°–145.4762°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 145.4762°–146.1462°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 146.1462°–147.3317°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 147.3317°–159.7882°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 159.7882°–169.5082°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 169.5082°–170.2193°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 170.2193°–180.0000°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 180.0000°–189.7807°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 189.7807°–190.4918°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 190.4918°–200.2118°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 200.2118°–212.6683°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 212.6683°–213.8538°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 213.8538°–214.5238°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 214.5238°–214.8941°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 214.8941°–215.2644°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 215.2644°–215.9306°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 215.9306°–224.2438°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 224.2438°–225.7562°: {'points': 144, 'corners': 120, 'faces': {3: 128, 4: 54}, 'nfaces': 182, 'edges': 300}
+    interval 225.7562°–235.1059°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 235.1059°–237.3317°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 237.3317°–249.7882°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 249.7882°–254.9474°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 254.9474°–267.8477°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 267.8477°–270.0000°: {'points': 144, 'corners': 72, 'faces': {3: 32, 4: 54}, 'nfaces': 86, 'edges': 156}
+    interval 270.0000°–272.1523°: {'points': 144, 'corners': 72, 'faces': {3: 32, 4: 54}, 'nfaces': 86, 'edges': 156}
+    interval 272.1523°–285.0526°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 285.0526°–290.2118°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 290.2118°–302.6683°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 302.6683°–304.8941°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 304.8941°–314.2438°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 314.2438°–315.7562°: {'points': 144, 'corners': 120, 'faces': {3: 128, 4: 54}, 'nfaces': 182, 'edges': 300}
+    interval 315.7562°–324.0694°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 324.0694°–324.7356°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 324.7356°–325.1059°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 325.1059°–325.4762°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 325.4762°–326.1462°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 326.1462°–327.3317°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 327.3317°–339.7882°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 339.7882°–349.5082°: {'points': 144, 'corners': 72, 'faces': {3: 80, 4: 30}, 'nfaces': 110, 'edges': 180}
+    interval 349.5082°–350.2193°: {'points': 144, 'corners': 96, 'faces': {3: 80, 4: 54}, 'nfaces': 134, 'edges': 228}
+    interval 350.2193°–360.0000°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+    interval 360.0000°–369.7807°: {'points': 144, 'corners': 96, 'faces': {3: 128, 4: 30}, 'nfaces': 158, 'edges': 252}
+kind 6 T : points 72, period 360°, events 72
+    event θ = 0.756197332°: {'points': 72, 'corners': 48, 'faces': {3: 60, 6: 8}, 'nfaces': 68, 'edges': 114}
+    event θ = 5.643387507°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 10.105900903°: {'points': 72, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    event θ = 10.862098243°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 20.211801806°: {'points': 66, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 34.894099097°: {'points': 60, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    event θ = 44.196110249°: {'points': 72, 'corners': 48, 'faces': {3: 56, 4: 12}, 'nfaces': 68, 'edges': 108}
+    event θ = 44.243802668°: {'points': 72, 'corners': 60, 'faces': {3: 80, 5: 12}, 'nfaces': 92, 'edges': 150}
+    event θ = 45.000000000°: {'points': 72, 'corners': 60, 'faces': {3: 8, 4: 54}, 'nfaces': 62, 'edges': 120}
+    event θ = 45.756197332°: {'points': 72, 'corners': 60, 'faces': {3: 80, 5: 12}, 'nfaces': 92, 'edges': 150}
+    event θ = 45.803889751°: {'points': 72, 'corners': 48, 'faces': {3: 56, 4: 12}, 'nfaces': 68, 'edges': 108}
+    event θ = 55.105900903°: {'points': 60, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    event θ = 69.788198194°: {'points': 66, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 79.137901757°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 79.894099097°: {'points': 72, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    event θ = 84.356612493°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 89.243802668°: {'points': 72, 'corners': 48, 'faces': {3: 60, 6: 8}, 'nfaces': 68, 'edges': 114}
+    event θ = 90.000000000°: {'points': 36, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 90.756197332°: {'points': 72, 'corners': 48, 'faces': {3: 60, 6: 8}, 'nfaces': 68, 'edges': 114}
+    event θ = 95.643387507°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 100.105900903°: {'points': 72, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    event θ = 100.862098243°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 110.211801806°: {'points': 66, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 124.894099097°: {'points': 60, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    event θ = 134.196110249°: {'points': 72, 'corners': 48, 'faces': {3: 56, 4: 12}, 'nfaces': 68, 'edges': 108}
+    event θ = 134.243802668°: {'points': 72, 'corners': 60, 'faces': {3: 80, 5: 12}, 'nfaces': 92, 'edges': 150}
+    event θ = 135.000000000°: {'points': 72, 'corners': 60, 'faces': {3: 8, 4: 54}, 'nfaces': 62, 'edges': 120}
+    event θ = 135.756197332°: {'points': 72, 'corners': 60, 'faces': {3: 80, 5: 12}, 'nfaces': 92, 'edges': 150}
+    event θ = 135.803889751°: {'points': 72, 'corners': 48, 'faces': {3: 56, 4: 12}, 'nfaces': 68, 'edges': 108}
+    event θ = 145.105900903°: {'points': 60, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    event θ = 159.788198194°: {'points': 66, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 169.137901757°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 169.894099097°: {'points': 72, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    event θ = 174.356612493°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 179.243802668°: {'points': 72, 'corners': 48, 'faces': {3: 60, 6: 8}, 'nfaces': 68, 'edges': 114}
+    event θ = 180.000000000°: {'points': 36, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 180.756197332°: {'points': 72, 'corners': 48, 'faces': {3: 60, 6: 8}, 'nfaces': 68, 'edges': 114}
+    event θ = 185.643387507°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 190.105900903°: {'points': 72, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    event θ = 190.862098243°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 200.211801806°: {'points': 66, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 214.894099097°: {'points': 60, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    event θ = 224.196110249°: {'points': 72, 'corners': 48, 'faces': {3: 56, 4: 12}, 'nfaces': 68, 'edges': 108}
+    event θ = 224.243802668°: {'points': 72, 'corners': 60, 'faces': {3: 80, 5: 12}, 'nfaces': 92, 'edges': 150}
+    event θ = 225.000000000°: {'points': 72, 'corners': 60, 'faces': {3: 8, 4: 54}, 'nfaces': 62, 'edges': 120}
+    event θ = 225.756197332°: {'points': 72, 'corners': 60, 'faces': {3: 80, 5: 12}, 'nfaces': 92, 'edges': 150}
+    event θ = 225.803889751°: {'points': 72, 'corners': 48, 'faces': {3: 56, 4: 12}, 'nfaces': 68, 'edges': 108}
+    event θ = 235.105900903°: {'points': 60, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    event θ = 249.788198194°: {'points': 66, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 259.137901757°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 259.894099097°: {'points': 72, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    event θ = 264.356612493°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 269.243802668°: {'points': 72, 'corners': 48, 'faces': {3: 60, 6: 8}, 'nfaces': 68, 'edges': 114}
+    event θ = 270.000000000°: {'points': 36, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 270.756197332°: {'points': 72, 'corners': 48, 'faces': {3: 60, 6: 8}, 'nfaces': 68, 'edges': 114}
+    event θ = 275.643387507°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 280.105900903°: {'points': 72, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    event θ = 280.862098243°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 290.211801806°: {'points': 66, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 304.894099097°: {'points': 60, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    event θ = 314.196110249°: {'points': 72, 'corners': 48, 'faces': {3: 56, 4: 12}, 'nfaces': 68, 'edges': 108}
+    event θ = 314.243802668°: {'points': 72, 'corners': 60, 'faces': {3: 80, 5: 12}, 'nfaces': 92, 'edges': 150}
+    event θ = 315.000000000°: {'points': 72, 'corners': 60, 'faces': {3: 8, 4: 54}, 'nfaces': 62, 'edges': 120}
+    event θ = 315.756197332°: {'points': 72, 'corners': 60, 'faces': {3: 80, 5: 12}, 'nfaces': 92, 'edges': 150}
+    event θ = 315.803889751°: {'points': 72, 'corners': 48, 'faces': {3: 56, 4: 12}, 'nfaces': 68, 'edges': 108}
+    event θ = 325.105900903°: {'points': 60, 'corners': 24, 'faces': {3: 44}, 'nfaces': 44, 'edges': 66}
+    event θ = 339.788198194°: {'points': 66, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    event θ = 349.137901757°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 349.894099097°: {'points': 72, 'corners': 48, 'faces': {3: 80, 4: 6}, 'nfaces': 86, 'edges': 132}
+    event θ = 354.356612493°: {'points': 72, 'corners': 48, 'faces': {3: 44, 4: 24}, 'nfaces': 68, 'edges': 114}
+    event θ = 359.243802668°: {'points': 72, 'corners': 48, 'faces': {3: 60, 6: 8}, 'nfaces': 68, 'edges': 114}
+    event θ = 360.000000000°: {'points': 36, 'corners': 30, 'faces': {3: 56}, 'nfaces': 56, 'edges': 84}
+    interval 0.7562°–5.6434°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 5.6434°–10.1059°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 10.1059°–10.8621°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 10.8621°–20.2118°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 20.2118°–34.8941°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 34.8941°–44.1961°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 44.1961°–44.2438°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 44.2438°–45.0000°: {'points': 72, 'corners': 60, 'faces': {3: 116}, 'nfaces': 116, 'edges': 174}
+    interval 45.0000°–45.7562°: {'points': 72, 'corners': 60, 'faces': {3: 116}, 'nfaces': 116, 'edges': 174}
+    interval 45.7562°–45.8039°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 45.8039°–55.1059°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 55.1059°–69.7882°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 69.7882°–79.1379°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 79.1379°–79.8941°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 79.8941°–84.3566°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 84.3566°–89.2438°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 89.2438°–90.0000°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 90.0000°–90.7562°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 90.7562°–95.6434°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 95.6434°–100.1059°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 100.1059°–100.8621°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 100.8621°–110.2118°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 110.2118°–124.8941°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 124.8941°–134.1961°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 134.1961°–134.2438°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 134.2438°–135.0000°: {'points': 72, 'corners': 60, 'faces': {3: 116}, 'nfaces': 116, 'edges': 174}
+    interval 135.0000°–135.7562°: {'points': 72, 'corners': 60, 'faces': {3: 116}, 'nfaces': 116, 'edges': 174}
+    interval 135.7562°–135.8039°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 135.8039°–145.1059°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 145.1059°–159.7882°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 159.7882°–169.1379°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 169.1379°–169.8941°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 169.8941°–174.3566°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 174.3566°–179.2438°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 179.2438°–180.0000°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 180.0000°–180.7562°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 180.7562°–185.6434°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 185.6434°–190.1059°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 190.1059°–190.8621°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 190.8621°–200.2118°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 200.2118°–214.8941°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 214.8941°–224.1961°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 224.1961°–224.2438°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 224.2438°–225.0000°: {'points': 72, 'corners': 60, 'faces': {3: 116}, 'nfaces': 116, 'edges': 174}
+    interval 225.0000°–225.7562°: {'points': 72, 'corners': 60, 'faces': {3: 116}, 'nfaces': 116, 'edges': 174}
+    interval 225.7562°–225.8039°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 225.8039°–235.1059°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 235.1059°–249.7882°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 249.7882°–259.1379°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 259.1379°–259.8941°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 259.8941°–264.3566°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 264.3566°–269.2438°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 269.2438°–270.0000°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 270.0000°–270.7562°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 270.7562°–275.6434°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 275.6434°–280.1059°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 280.1059°–280.8621°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 280.8621°–290.2118°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 290.2118°–304.8941°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 304.8941°–314.1961°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 314.1961°–314.2438°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 314.2438°–315.0000°: {'points': 72, 'corners': 60, 'faces': {3: 116}, 'nfaces': 116, 'edges': 174}
+    interval 315.0000°–315.7562°: {'points': 72, 'corners': 60, 'faces': {3: 116}, 'nfaces': 116, 'edges': 174}
+    interval 315.7562°–315.8039°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 315.8039°–325.1059°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 325.1059°–339.7882°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 339.7882°–349.1379°: {'points': 72, 'corners': 36, 'faces': {3: 68}, 'nfaces': 68, 'edges': 102}
+    interval 349.1379°–349.8941°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 349.8941°–354.3566°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 354.3566°–359.2438°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 359.2438°–360.0000°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+    interval 360.0000°–360.7562°: {'points': 72, 'corners': 48, 'faces': {3: 92}, 'nfaces': 92, 'edges': 138}
+time 23.1 s
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

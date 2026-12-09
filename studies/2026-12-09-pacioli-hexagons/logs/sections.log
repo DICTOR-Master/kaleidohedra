@@ -1,0 +1,13 @@
+distinct planes through >= 3 corners: 319
+axes: defaultdict(<class 'int'>, {'Ih 2-fold': 15, 'Ih 3-fold': 10, 'Ih 5-fold': 6})
+ 60 planes | corners on plane [3] | central [False] | symmetry order 2 (rotations 1) | sides² ['20 − 8·√5', '34 − 14·√5', '34 − 14·√5', '20 − 8·√5', '14/5 + 2/5·√5', '14/5 + 2/5·√5'] | angles [113.3185, 132.018, 114.6635, 132.018, 113.3185, 114.6635] | ['through corners']
+ 30 planes | corners on plane [4] | central [True] | symmetry order 4 (rotations 2) | sides² ['7/2 − 1/2·√5', '7/2 − 1/2·√5', '4', '7/2 − 1/2·√5', '7/2 − 1/2·√5', '4'] | angles [113.6061, 132.7878, 113.6061, 113.6061, 132.7878, 113.6061] | ['through corners']
+ 20 planes | corners on plane [6] | central [False] | symmetry order 6 (rotations 3) | sides² ['6 − 2·√5', '4', '6 − 2·√5', '4', '6 − 2·√5', '4'] | angles [120.0, 120.0, 120.0, 120.0, 120.0, 120.0] | ['through corners']
+ 15 planes | corners on plane [4] | central [True] | symmetry order 4 (rotations 2) | sides² ['5/2 + 1/2·√5', '6 − 2·√5', '5/2 + 1/2·√5', '5/2 + 1/2·√5', '6 − 2·√5', '5/2 + 1/2·√5'] | angles [116.5651, 121.7175, 121.7175, 116.5651, 121.7175, 121.7175] | ['through corners + central ⊥ Ih 2-fold']
+ 10 planes | corners on plane [0] | central [True] | symmetry order 12 (rotations 6) | sides² ['3/2 + 1/2·√5', '3/2 + 1/2·√5', '3/2 + 1/2·√5', '3/2 + 1/2·√5', '3/2 + 1/2·√5', '3/2 + 1/2·√5'] | angles [120.0, 120.0, 120.0, 120.0, 120.0, 120.0] | ['central ⊥ Ih 3-fold']
+kind 1 truncated triangle found 20
+kind 2 regular hexagon found 10
+hexagon congruence classes: 5
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

@@ -1,0 +1,9 @@
+kind 2 group O events
+PROGRESS 0/2 kind 2 O
+  event θ = 7.761243907° tanθ = sqrt(3)*(-2 + sqrt(5))/3 | certified True  | corners 24 faces {3: 8, 4: 18} | edges ['sqrt(5)/6 + 1/2', 'sqrt(5)/3 + 1'] | sym Oh (achiral) | isog True isoh False reg False | ['rhombicuboctahedron'] | {'3.4.4.4': 24} | 0.1s
+PROGRESS 1/2 kind 2 O
+  event θ = 37.761243907° tanθ = sqrt(15)/5 | certified True  | corners 12 faces {3: 8, 4: 6} | edges ['sqrt(5)/2 + 3/2'] | sym Oh (achiral) | isog True isoh False reg True | ['cuboctahedron'] | {'3.3.4.4': 12} | 0.1s
+all certified: True
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

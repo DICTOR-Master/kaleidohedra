@@ -1,0 +1,45 @@
+kind 4 group Td events
+PROGRESS 0/20 kind 4 Td
+  event θ = 9.735610317° tanθ = 3 - 2*sqrt(2) | certified True  | corners 60 faces {3: 8, 4: 54} | edges ['(-6*sqrt(2) - 2*sqrt(10) + 3*sqrt(5))/6 + 3/2', '17/6 - 7*sqrt(5)/6', '6 - 4*sqrt(2)', '3 - 4*sqrt(2)/3', '3'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.4.4.4.4': 12, '4.4.4': 24, '4.4.4.4': 24} | 0.2s
+PROGRESS 1/20 kind 4 Td
+  event θ = 11.520252292° tanθ = (-2*sqrt(2) + sqrt(5))/2 + 1/2 | certified True  | corners 48 faces {4: 30, 6: 8} | edges ['(-160*sqrt(5) - 42*sqrt(10) + 86*sqrt(2))/89 + 370/89', '6 - 4*sqrt(2)', '(-49*sqrt(5) - 34*sqrt(10) - 66*sqrt(2))/89 + 397/89', '(-39*sqrt(5) - 38*sqrt(2) + 2*sqrt(10))/89 + 385/89'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'4.4.4': 24, '4.4.6.6': 24} | 0.2s
+PROGRESS 2/20 kind 4 Td
+  event θ = 33.479747711° tanθ = -2/3 + (-sqrt(2) + sqrt(5) + sqrt(10))/3 | certified True  | corners 48 faces {4: 30, 6: 8} | edges ['(-80*sqrt(5) - 21*sqrt(10) + 43*sqrt(2))/89 + 185/89', '6 - 4*sqrt(2)', '(-64*sqrt(5) - 19*sqrt(2) + sqrt(10))/89 + 237/89', '(-98*sqrt(5) - 68*sqrt(10) - 132*sqrt(2))/89 + 794/89'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'4.4.4': 24, '4.4.6.6': 24} | 0.3s
+PROGRESS 3/20 kind 4 Td
+  event θ = 35.264389683° tanθ = sqrt(2)/2 | certified True  | corners 54 faces {3: 24, 4: 24, 6: 8} | edges ['17/6 - 7*sqrt(5)/6', '(-6*sqrt(2) - 2*sqrt(10) + 3*sqrt(5))/3 + 3', '6 - 4*sqrt(2)', '2/3', 'sqrt(5)/3 + 1'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 6, '3.3.4.4': 24, '4.4.6.6': 24} | 0.2s
+PROGRESS 4/20 kind 4 Td
+  event θ = 45.000000000° tanθ = 1 | certified True  | corners 36 faces {3: 8, 4: 30} | edges ['3 - 2*sqrt(2)', '(-2*sqrt(10) - 2*sqrt(2) + sqrt(5))/2 + 9/2', 'sqrt(5)/2 + 3/2'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.4.4.4.4': 12, '4.4.4': 24} | 0.1s
+PROGRESS 5/20 kind 4 Td
+  event θ = 54.735610317° tanθ = sqrt(2) | certified True  | corners 54 faces {3: 24, 4: 24, 6: 8} | edges ['17/6 - 7*sqrt(5)/6', '(-6*sqrt(2) - 2*sqrt(10) + 3*sqrt(5))/3 + 3', '6 - 4*sqrt(2)', '2/3', 'sqrt(5)/3 + 1'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 6, '3.3.4.4': 24, '4.4.6.6': 24} | 0.2s
+PROGRESS 6/20 kind 4 Td
+  event θ = 56.520252289° tanθ = -sqrt(5) - sqrt(2) + 2 + sqrt(10) | certified True  | corners 48 faces {4: 30, 6: 8} | edges ['(-80*sqrt(5) - 21*sqrt(10) + 43*sqrt(2))/89 + 185/89', '6 - 4*sqrt(2)', '(-64*sqrt(5) - 19*sqrt(2) + sqrt(10))/89 + 237/89', '(-98*sqrt(5) - 68*sqrt(10) - 132*sqrt(2))/89 + 794/89'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'4.4.4': 24, '4.4.6.6': 24} | 0.3s
+PROGRESS 7/20 kind 4 Td
+  event θ = 78.479747708° tanθ = 3/2 + (sqrt(2) + sqrt(5) + sqrt(10))/2 | certified True  | corners 48 faces {4: 30, 6: 8} | edges ['(-160*sqrt(5) - 42*sqrt(10) + 86*sqrt(2))/89 + 370/89', '6 - 4*sqrt(2)', '(-49*sqrt(5) - 34*sqrt(10) - 66*sqrt(2))/89 + 397/89', '(-39*sqrt(5) - 38*sqrt(2) + 2*sqrt(10))/89 + 385/89'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'4.4.4': 24, '4.4.6.6': 24} | 0.2s
+PROGRESS 8/20 kind 4 Td
+  event θ = 80.264389683° tanθ = 2*sqrt(2) + 3 | certified True  | corners 60 faces {3: 8, 4: 54} | edges ['(-6*sqrt(2) - 2*sqrt(10) + 3*sqrt(5))/6 + 3/2', '17/6 - 7*sqrt(5)/6', '6 - 4*sqrt(2)', '3 - 4*sqrt(2)/3', '3'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.4.4.4.4': 12, '4.4.4': 24, '4.4.4.4': 24} | 0.2s
+PROGRESS 9/20 kind 4 Td
+  event θ = 90.000000000° tanθ = inf | certified True  | corners 30 faces {3: 24, 6: 8} | edges ['6 - 4*sqrt(2)', '(-2*sqrt(10) - 2*sqrt(2) + sqrt(5))/2 + 9/2', '2'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 6, '3.3.6.6': 24} | 0.1s
+PROGRESS 10/20 kind 4 Td
+  event θ = 99.735610317° tanθ = -3 - 2*sqrt(2) | certified True  | corners 60 faces {3: 8, 4: 54} | edges ['(-6*sqrt(2) - 2*sqrt(10) + 3*sqrt(5))/6 + 3/2', '17/6 - 7*sqrt(5)/6', '6 - 4*sqrt(2)', '3 - 4*sqrt(2)/3', '3'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.4.4.4.4': 12, '4.4.4': 24, '4.4.4.4': 24} | 0.2s
+PROGRESS 11/20 kind 4 Td
+  event θ = 101.520252292° tanθ = (-sqrt(10) - sqrt(5) - sqrt(2))/2 - 3/2 | certified True  | corners 48 faces {4: 30, 6: 8} | edges ['(-160*sqrt(5) - 42*sqrt(10) + 86*sqrt(2))/89 + 370/89', '6 - 4*sqrt(2)', '(-49*sqrt(5) - 34*sqrt(10) - 66*sqrt(2))/89 + 397/89', '(-39*sqrt(5) - 38*sqrt(2) + 2*sqrt(10))/89 + 385/89'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'4.4.4': 24, '4.4.6.6': 24} | 0.1s
+PROGRESS 12/20 kind 4 Td
+  event θ = 123.479747711° tanθ = -sqrt(10) - 2 + sqrt(2) + sqrt(5) | certified True  | corners 48 faces {4: 30, 6: 8} | edges ['(-80*sqrt(5) - 21*sqrt(10) + 43*sqrt(2))/89 + 185/89', '6 - 4*sqrt(2)', '(-64*sqrt(5) - 19*sqrt(2) + sqrt(10))/89 + 237/89', '(-98*sqrt(5) - 68*sqrt(10) - 132*sqrt(2))/89 + 794/89'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'4.4.4': 24, '4.4.6.6': 24} | 0.3s
+PROGRESS 13/20 kind 4 Td
+  event θ = 125.264389683° tanθ = -sqrt(2) | certified True  | corners 54 faces {3: 24, 4: 24, 6: 8} | edges ['17/6 - 7*sqrt(5)/6', '(-6*sqrt(2) - 2*sqrt(10) + 3*sqrt(5))/3 + 3', '6 - 4*sqrt(2)', '2/3', 'sqrt(5)/3 + 1'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 6, '3.3.4.4': 24, '4.4.6.6': 24} | 0.1s
+PROGRESS 14/20 kind 4 Td
+  event θ = 135.000000000° tanθ = -1 | certified True  | corners 36 faces {3: 8, 4: 30} | edges ['3 - 2*sqrt(2)', '(-2*sqrt(10) - 2*sqrt(2) + sqrt(5))/2 + 9/2', 'sqrt(5)/2 + 3/2'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.4.4.4.4': 12, '4.4.4': 24} | 0.1s
+PROGRESS 15/20 kind 4 Td
+  event θ = 144.735610317° tanθ = -sqrt(2)/2 | certified True  | corners 54 faces {3: 24, 4: 24, 6: 8} | edges ['17/6 - 7*sqrt(5)/6', '(-6*sqrt(2) - 2*sqrt(10) + 3*sqrt(5))/3 + 3', '6 - 4*sqrt(2)', '2/3', 'sqrt(5)/3 + 1'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 6, '3.3.4.4': 24, '4.4.6.6': 24} | 0.1s
+PROGRESS 16/20 kind 4 Td
+  event θ = 146.520252289° tanθ = (-sqrt(10) - sqrt(5) + sqrt(2))/3 + 2/3 | certified True  | corners 48 faces {4: 30, 6: 8} | edges ['(-80*sqrt(5) - 21*sqrt(10) + 43*sqrt(2))/89 + 185/89', '6 - 4*sqrt(2)', '(-64*sqrt(5) - 19*sqrt(2) + sqrt(10))/89 + 237/89', '(-98*sqrt(5) - 68*sqrt(10) - 132*sqrt(2))/89 + 794/89'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'4.4.4': 24, '4.4.6.6': 24} | 0.2s
+PROGRESS 17/20 kind 4 Td
+  event θ = 168.479747708° tanθ = -1/2 + (-sqrt(5) + 2*sqrt(2))/2 | certified True  | corners 48 faces {4: 30, 6: 8} | edges ['(-160*sqrt(5) - 42*sqrt(10) + 86*sqrt(2))/89 + 370/89', '6 - 4*sqrt(2)', '(-49*sqrt(5) - 34*sqrt(10) - 66*sqrt(2))/89 + 397/89', '(-39*sqrt(5) - 38*sqrt(2) + 2*sqrt(10))/89 + 385/89'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'4.4.4': 24, '4.4.6.6': 24} | 0.2s
+PROGRESS 18/20 kind 4 Td
+  event θ = 170.264389683° tanθ = -3 + 2*sqrt(2) | certified True  | corners 60 faces {3: 8, 4: 54} | edges ['(-6*sqrt(2) - 2*sqrt(10) + 3*sqrt(5))/6 + 3/2', '17/6 - 7*sqrt(5)/6', '6 - 4*sqrt(2)', '3 - 4*sqrt(2)/3', '3'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.4.4.4.4': 12, '4.4.4': 24, '4.4.4.4': 24} | 0.1s
+PROGRESS 19/20 kind 4 Td
+  event θ = 180.000000000° tanθ = 0 | certified True  | corners 30 faces {3: 24, 6: 8} | edges ['6 - 4*sqrt(2)', '(-2*sqrt(10) - 2*sqrt(2) + sqrt(5))/2 + 9/2', '2'] | sym Oh (achiral) | isog False isoh False reg False | [] | {'3.3.3.3': 6, '3.3.6.6': 24} | 0.1s
+all certified: True
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok

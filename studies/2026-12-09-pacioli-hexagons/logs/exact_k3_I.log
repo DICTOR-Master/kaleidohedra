@@ -1,0 +1,41 @@
+kind 3 group I events
+PROGRESS 0/18 kind 3 I
+  event θ = 10.812316964° tanθ = 3/4 - sqrt(5)/4 | certified True  | corners 72 faces {3: 60, 6: 20} | edges ['2/3 - 2*sqrt(5)/15', '4 - 8*sqrt(5)/5', '16/3 - 32*sqrt(5)/15'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.3.3.3': 12, '3.3.6.6': 60} | 0.3s
+PROGRESS 1/18 kind 3 I
+  event θ = 20.905157448° tanθ = 3/2 - sqrt(5)/2 | certified True  | corners 90 faces {3: 140, 5: 12} | edges ['1/2 - sqrt(5)/6', '5 - 2*sqrt(5)', '9/2 - 3*sqrt(5)/2'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.3.3.3.3.3.3': 30, '3.3.3.5': 60} | 0.3s
+PROGRESS 2/18 kind 3 I
+  event θ = 26.565051182° tanθ = 1/2 | certified True  | corners 120 faces {3: 60, 5: 12, 9: 20} | edges ['14/5 - 6*sqrt(5)/5', '28/5 - 12*sqrt(5)/5', '6/5 - 2*sqrt(5)/5'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.5.9': 60, '3.9.9': 60} | 0.4s
+PROGRESS 3/18 kind 3 I
+  event θ = 31.717474412° tanθ = -1/2 + sqrt(5)/2 | certified True  | corners 120 faces {3: 20, 4: 60, 10: 12} | edges ['7/2 - 3*sqrt(5)/2', '4 - 8*sqrt(5)/5', 'sqrt(5)/10 + 1/2'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.4.4.10': 60, '4.4.10': 60} | 0.4s
+PROGRESS 4/18 kind 3 I
+  event θ = 38.973447341° tanθ = 1/4 + sqrt(5)/4 | certified True  | corners 120 faces {3: 80, 5: 12, 6: 30} | edges ['38/29 - 14*sqrt(5)/29', '130/29 - 54*sqrt(5)/29'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.5.6': 60, '3.3.6.6': 60} | 0.4s
+PROGRESS 5/18 kind 3 I
+  event θ = 48.189685104° tanθ = sqrt(5)/2 | certified True  | corners 80 faces {3: 120, 5: 12} | edges ['4 - 16*sqrt(5)/9', '4 - 4*sqrt(5)/3', '6 - 2*sqrt(5)'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.3.3.3.3.3.3.3': 20, '3.3.3.5': 60} | 0.4s
+PROGRESS 6/18 kind 3 I
+  event θ = 52.622631859° tanθ = sqrt(5)/4 + 3/4 | certified True  | corners 72 faces {3: 140} | edges ['10/3 - 22*sqrt(5)/15', '2*sqrt(5)/15 + 2/3', '2 - 2*sqrt(5)/5'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.3.3.3': 60, '3.3.3.3.3.3.3.3.3.3': 12} | 0.4s
+PROGRESS 7/18 kind 3 I
+  event θ = 69.094842539° tanθ = sqrt(5)/2 + 3/2 | certified True  | corners 90 faces {3: 60, 5: 12, 6: 20} | edges ['1/3', '3/2 - sqrt(5)/2'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.5.6': 60, '3.3.6.6': 30} | 0.3s
+PROGRESS 8/18 kind 3 I
+  event θ = 90.000000000° tanθ = inf | certified True  | corners 20 faces {5: 12} | edges ['6 - 2*sqrt(5)'] | sym Ih (achiral) | isog True isoh True reg True | ['dodecahedron'] | {'5.5.5': 20} | 0.1s
+PROGRESS 9/18 kind 3 I
+  event θ = 110.905157461° tanθ = -3/2 - sqrt(5)/2 | certified True  | corners 90 faces {3: 60, 5: 12, 6: 20} | edges ['1/3', '3/2 - sqrt(5)/2'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.5.6': 60, '3.3.6.6': 30} | 0.3s
+PROGRESS 10/18 kind 3 I
+  event θ = 127.377368141° tanθ = -3/4 - sqrt(5)/4 | certified True  | corners 72 faces {3: 140} | edges ['10/3 - 22*sqrt(5)/15', '2*sqrt(5)/15 + 2/3', '2 - 2*sqrt(5)/5'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.3.3.3': 60, '3.3.3.3.3.3.3.3.3.3': 12} | 0.3s
+PROGRESS 11/18 kind 3 I
+  event θ = 131.810314896° tanθ = -sqrt(5)/2 | certified True  | corners 80 faces {3: 120, 5: 12} | edges ['4 - 16*sqrt(5)/9', '4 - 4*sqrt(5)/3', '6 - 2*sqrt(5)'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.3.3.3.3.3.3.3': 20, '3.3.3.5': 60} | 0.3s
+PROGRESS 12/18 kind 3 I
+  event θ = 141.026552659° tanθ = -sqrt(5)/4 - 1/4 | certified True  | corners 120 faces {3: 80, 5: 12, 6: 30} | edges ['38/29 - 14*sqrt(5)/29', '130/29 - 54*sqrt(5)/29'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.5.6': 60, '3.3.6.6': 60} | 0.4s
+PROGRESS 13/18 kind 3 I
+  event θ = 148.282525589° tanθ = 1/2 - sqrt(5)/2 | certified True  | corners 120 faces {3: 20, 4: 60, 10: 12} | edges ['7/2 - 3*sqrt(5)/2', '4 - 8*sqrt(5)/5', 'sqrt(5)/10 + 1/2'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.4.4.10': 60, '4.4.10': 60} | 0.4s
+PROGRESS 14/18 kind 3 I
+  event θ = 153.434948818° tanθ = -1/2 | certified True  | corners 120 faces {3: 60, 5: 12, 9: 20} | edges ['14/5 - 6*sqrt(5)/5', '28/5 - 12*sqrt(5)/5', '6/5 - 2*sqrt(5)/5'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.5.9': 60, '3.9.9': 60} | 0.4s
+PROGRESS 15/18 kind 3 I
+  event θ = 159.094842552° tanθ = -3/2 + sqrt(5)/2 | certified True  | corners 90 faces {3: 140, 5: 12} | edges ['1/2 - sqrt(5)/6', '5 - 2*sqrt(5)', '9/2 - 3*sqrt(5)/2'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.3.3.3.3.3.3': 30, '3.3.3.5': 60} | 0.3s
+PROGRESS 16/18 kind 3 I
+  event θ = 169.187683037° tanθ = -3/4 + sqrt(5)/4 | certified True  | corners 72 faces {3: 60, 6: 20} | edges ['2/3 - 2*sqrt(5)/15', '4 - 8*sqrt(5)/5', '16/3 - 32*sqrt(5)/15'] | sym Ih (achiral) | isog False isoh False reg False | [] | {'3.3.3.3.3': 12, '3.3.6.6': 60} | 0.2s
+PROGRESS 17/18 kind 3 I
+  event θ = 180.000000000° tanθ = 0 | certified True  | corners 60 faces {5: 12, 6: 20} | edges ['7/2 - 3*sqrt(5)/2', '6 - 2*sqrt(5)'] | sym Ih (achiral) | isog True isoh False reg False | ['truncated icosahedron'] | {'5.6.6': 60} | 0.1s
+all certified: True
+Pacioli positive control (golden rectangles, T, θ = 0): corners 12 faces 20 edge² set {4} -> ok
+Pacioli negative control (tanθ = 1/3): corners 24 faces 44 all triangles, certified: True
+FINAL ok
