@@ -46,7 +46,7 @@ ri = [r for r in rows if r['member'] == 'rhombic icosahedron'][0]
 big = cell + 2 * lab_h - 20 * K
 paste(im, os.path.join(R, 'family', f'p{len(rows)}.png'), 80 * K, y, big)
 lines = [f"{ri['hepta']['pieces']} heptahedra, {ri['hepta']['kinds']} kinds, every kind chiral, " + ', '.join(f'{n} ({h.split()[1]})' for n, h in ri['hepta']['list']),
-         'each heptahedron fills space alone (#126), so the non-tiler is built from 4 space-filling shapes, in both hands',
+         'each heptahedron fills space with its mirror image (#126), so the non-tiler is built from 4 shapes that do, in both hands',
          'dihedral angles 108° and 144°: every edge point carries exactly 108 + 108 + 144 (no edge inside a face);',
          'per piece the 108° edges are 1/3 of the 144° length, a tiling needs 2/1: no tiling, any lengths, mirror copies allowed',
          'triacontahedron type: 144 only, 360 − 144 = 216 is no sum of 144s and 180s · all 28: every dihedral a multiple of 36°, so Dehn = 0']

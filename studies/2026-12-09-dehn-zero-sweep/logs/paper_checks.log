@@ -1,0 +1,17 @@
+  ok   axis 0: the other five project to five lines, 5 pairs at 36 deg and 5 at 72 deg
+  ok   axis 1: the other five project to five lines, 5 pairs at 36 deg and 5 at 72 deg
+  ok   axis 2: the other five project to five lines, 5 pairs at 36 deg and 5 at 72 deg
+  ok   axis 3: the other five project to five lines, 5 pairs at 36 deg and 5 at 72 deg
+  ok   axis 4: the other five project to five lines, 5 pairs at 36 deg and 5 at 72 deg
+  ok   axis 5: the other five project to five lines, 5 pairs at 36 deg and 5 at 72 deg
+  ok   360 - 144 = 216 = 108 + 108 only
+  ok   360 - 108 = 252 = 108 + 144 only
+  ok   360 - 144 = 216: no sum of 144s and 180s (six axes)
+  ok   6^m > (m + 2)^3 first at m = 3 (216 > 125)
+  k = 3: interior belt angles (half the belt) [(36, 144), (72, 108)]
+  k = 4: interior belt angles (half the belt) [(72, 144, 144), (108, 108, 144)]
+  k = 5: interior belt angles (half the belt) [(108, 144, 144, 144)]
+  ok   k = 5: every belt octagon has angles 144, 144, 144, 108 (twice)
+  k = 6: interior belt angles (half the belt) [(144, 144, 144, 144, 144)]
+  ok   k = 6: every belt decagon has all angles 144
+FINAL ok

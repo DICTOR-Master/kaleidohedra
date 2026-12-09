@@ -1,0 +1,5 @@
+edges 40 by angle {144: 30, 108: 10}
+zones 5 [108, 108, 144, 144, 144, 144, 144, 144]
+view for the angle scene [-0.601  0.8    0.   ] visible 108 length 16.987
+scenes 6 heptahedra 80 kinds 4
+FINAL ok
