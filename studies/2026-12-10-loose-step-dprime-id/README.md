@@ -23,3 +23,14 @@ The free-depth fair-dice screen of gap R14/L4 rerun with D′ and ID as the stat
 - Not certified: certify.py with D′ and ID exact would pin each crossing (as on 4 Dec for O ⊂ rTI).
 
 NEXT: exact b* and λ (Q(√5) or a quadratic over it), polarity of the two members, names (DICTO), and the dice result.
+
+## The Keystone exactly, in the cycle's own frame (11 Dec; scripts/ks_station.py, data_keystone_exact.json; roadmap L1d.4)
+Exact in Q(sqrt5) with fraction pairs (no floats in any decision). Planes: across the ten 3-fold axes through the 20 corners q of D′
+(q·x <= |q|^2 = 1/2 + sqrt5/6, so D′ touches) and across the six 5-fold axes, the 12 corners p of I (p·x <= t5). The 5-fold constant
+is in Q(sqrt5): t5 = |p||q|/b* = (3 + sqrt5)/8 = phi^2/4 (b* = sqrt((20 - 8 sqrt5)/3), Vajrayana #35 v5 §2; computed as the square
+root in Q(sqrt5) of t5^2, checked by squaring). Result: 60 corners (each on its 3 planes, inside all 32, exact); D′ inside, all
+20 corners of D′ on its faces; the Keystone inside ID, all 60 of its corners on ID's 32 faces. In Z[phi] its corners need
+denominator 4, which divides the golden cycle's common scale 228: the Keystone is a station of the cycle like the others.
+Independent run of scripts/exact_dprime.py (job keystone-exact, FINAL ok): b* minimal polynomial 9x^4 - 120x^2 + 80, lambda
+minimal polynomial 80x^4 - 100x^2 + 1, both forms certified tight at 60 digits. Lean: DictoNesting/Cycle/St_ks.lean and
+StepsKS.lean (scripts/keystone_lean.py), build running.
