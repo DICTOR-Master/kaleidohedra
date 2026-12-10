@@ -48,3 +48,13 @@ Readings (exact on all 26 solids):
 
 Next: build the destinations one at a time, exact study + app entry (pieces under "Built from"), Archimedean solid with its Catalan dual,
 in the table's order; 23 new destinations.
+
+## Built into the app (11 Dec, NOT deployed)
+krp-core branch heptahedra-families-built-up 67575fd (on the host copy; not pushed): src/polyhedra/family-hepta.js cuts the 23 solids from
+the app's own corners as above (double precision, tolerance 1e-9 of the scale); unit test tests/unit/family-hepta.test.mjs checks every
+destination's shapes, counts and hands against data/exact.json, plus the three controls; 3/3 pass. Full krp-core suite: 199 of 203 pass;
+the 4 failures predate this change (same 4 with it set aside: the "right after the … heptahedra" order tests left by ec055be's go-live order).
+App branch roof-hexagons-by-cube: one entry per destination, pieces under "Built from", gold like the other heptahedra; browser check
+14/14 FINAL ok, screenshots APP-families-*-1112.png. Piece names are descriptive placeholders for DICTO's choice: Archimedean "(<face>)",
+Catalan "(edge p–q)" by the corners' degrees, twins "(…, mirror twin)". Contact colours and edge marks (as the truncated icosahedron's) not
+yet: one neutral tone per piece. Deploy needs DICTO's word and the krp-core push.
