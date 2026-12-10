@@ -1,0 +1,43 @@
+ok   truncated tetrahedron: 12 corners on one sphere, one edge length, 8 faces
+  truncated tetrahedron: 36 pieces, 2 shape(s): 12 (achiral, faces [3]); 24 (achiral, faces [6])
+  triakis tetrahedron: 36 pieces, 2 shape(s): 24 (chiral 12+12, faces [3]); 12 (achiral, faces [3])
+ok   cuboctahedron: 12 corners on one sphere, one edge length, 14 faces
+  cuboctahedron: 48 pieces, 2 shape(s): 24 (achiral, faces [3]); 24 (achiral, faces [4])
+  rhombic dodecahedron: 48 pieces, 1 shape(s): 48 (chiral 24+24, faces [4])
+ok   truncated cube: 24 corners on one sphere, one edge length, 14 faces
+  truncated cube: 72 pieces, 2 shape(s): 24 (achiral, faces [3]); 48 (achiral, faces [8])
+  triakis octahedron: 72 pieces, 2 shape(s): 48 (chiral 24+24, faces [3]); 24 (achiral, faces [3])
+ok   truncated octahedron: 24 corners on one sphere, one edge length, 14 faces
+  truncated octahedron: 72 pieces, 2 shape(s): 24 (achiral, faces [4]); 48 (achiral, faces [6])
+  tetrakis hexahedron: 72 pieces, 2 shape(s): 48 (chiral 24+24, faces [3]); 24 (achiral, faces [3])
+ok   rhombicuboctahedron: 24 corners on one sphere, one edge length, 26 faces
+  rhombicuboctahedron: 96 pieces, 2 shape(s): 24 (achiral, faces [3]); 72 (achiral, faces [4])
+  deltoidal icositetrahedron: 96 pieces, 2 shape(s): 48 (chiral 24+24, faces [4]); 48 (achiral, faces [4])
+ok   truncated cuboctahedron: 48 corners on one sphere, one edge length, 26 faces
+  truncated cuboctahedron: 144 pieces, 3 shape(s): 48 (achiral, faces [4]); 48 (achiral, faces [6]); 48 (achiral, faces [8])
+  disdyakis dodecahedron: 144 pieces, 3 shape(s): 48 (chiral 24+24, faces [3]); 48 (chiral 24+24, faces [3]); 48 (chiral 24+24, faces [3])
+ok   snub cube: 24 corners on one sphere, one edge length, 38 faces
+  snub cube: 120 pieces, 2 shape(s): 96 (achiral, faces [3]); 24 (achiral, faces [4])
+  pentagonal icositetrahedron: 120 pieces, 2 shape(s): 48 (chiral 24+24, faces [5]); 72 (achiral, faces [5])
+ok   icosidodecahedron: 30 corners on one sphere, one edge length, 32 faces
+  icosidodecahedron: 120 pieces, 2 shape(s): 60 (achiral, faces [3]); 60 (achiral, faces [5])
+  rhombic triacontahedron: 120 pieces, 1 shape(s): 120 (chiral 60+60, faces [4])
+ok   truncated dodecahedron: 60 corners on one sphere, one edge length, 32 faces
+  truncated dodecahedron: 180 pieces, 2 shape(s): 60 (achiral, faces [3]); 120 (achiral, faces [10])
+  triakis icosahedron: 180 pieces, 2 shape(s): 120 (chiral 60+60, faces [3]); 60 (achiral, faces [3])
+ok   truncated icosahedron: 60 corners on one sphere, one edge length, 32 faces
+  truncated icosahedron: 180 pieces, 2 shape(s): 120 (achiral, faces [6]); 60 (achiral, faces [5])
+  pentakis dodecahedron: 180 pieces, 2 shape(s): 60 (achiral, faces [3]); 120 (chiral 60+60, faces [3])
+ok   rhombicosidodecahedron: 60 corners on one sphere, one edge length, 62 faces
+  rhombicosidodecahedron: 240 pieces, 3 shape(s): 60 (achiral, faces [3]); 120 (achiral, faces [4]); 60 (achiral, faces [5])
+  deltoidal hexecontahedron: 240 pieces, 2 shape(s): 120 (chiral 60+60, faces [4]); 120 (chiral 60+60, faces [4])
+ok   truncated icosidodecahedron: 120 corners on one sphere, one edge length, 62 faces
+  truncated icosidodecahedron: 360 pieces, 3 shape(s): 120 (achiral, faces [4]); 120 (achiral, faces [6]); 120 (achiral, faces [10])
+  disdyakis triacontahedron: 360 pieces, 3 shape(s): 120 (chiral 60+60, faces [3]); 120 (chiral 60+60, faces [3]); 120 (chiral 60+60, faces [3])
+ok   snub dodecahedron: 60 corners on one sphere, one edge length, 92 faces
+  snub dodecahedron: 300 pieces, 2 shape(s): 240 (achiral, faces [3]); 60 (achiral, faces [5])
+  pentagonal hexecontahedron: 300 pieces, 2 shape(s): 120 (chiral 60+60, faces [5]); 180 (achiral, faces [5])
+ok   control: truncated icosahedron 180 pieces, 2 shapes (P 60, H 120), both achiral (exact study 6 Dec)
+ok   control: rhombic dodecahedron 48 pieces, 1 shape, chiral 24 + 24 (the RD heptahedron and its twin)
+ok   control: pentagonal hexecontahedron 300 pieces, 2 shapes: S 180 achiral, L 120 chiral 60 + 60 (exact study 6 Dec)
+FINAL ok
