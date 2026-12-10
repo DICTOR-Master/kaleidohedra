@@ -62,3 +62,4 @@ Open (DICTO's choice): for a holdable build, round the knife edges slightly or a
 
 ## Cube + 4 roofs, the other two folded in (DICTO 10 Dec: "it's not an inverted cube I'm building"; "the cube with four roofs, turning in the other two") — scripts/four_out_two_in.py
 Roofs out on ±y, ±z; the ±x roofs folded into the cube (each reflected in its own base plane). Exists cleanly: NO knife edges (the two hollows are on opposite faces, 0.76 apart at cube edge 2); outward roofs pair into flat pentagons across 4 edges (normals 0°); outward roof meets folded-in roof along 8 edges at ordinary angles (normals 63.435° and 116.565°); hollows inside the cube. So the obstacle in DICTO's model is not geometric. Net 2 roofs out: does not fill space alone; balances with its exact negative (cube with 2 roofs out, 4 folded in).
+BUILT by DICTO (10 Dec): "I've done it" — the cube with four roofs out and the other two folded in, physically built.
