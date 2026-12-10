@@ -46,3 +46,18 @@ for label, mk in (("all six turned 90°", turned), ("all six plain", folded)):
 # four in on ±y, ±z, all turned
 four = [(1, 1), (1, -1), (2, 1), (2, -1)]
 print("four turned (±y, ±z): crossing pairs:", [(a, b) for a, b in itertools.combinations(four, 2) if overlap(turned(*a), turned(*b)) > 1e-9] or "none")
+# DICTO: "with a central band all turned the same way there are shallower walls already created at the two ends that any
+# direction will cross". All 64 combinations of plain / turned for the six folded-in roofs: which have no crossing pair?
+def ridge_dir(k, t):                 # ridge axis of the roof over face k: plain (k+1) mod 3, turned (k+2) mod 3
+    return "xyz"[(k + 1) % 3] if not t else "xyz"[(k + 2) % 3]
+good = []
+for bits in itertools.product((0, 1), repeat=6):
+    T = dict(zip(keys, bits)); mk = lambda a: turned(*a) if T[a] else folded(*a)
+    cross = [(a, b) for a, b in itertools.combinations(keys, 2) if overlap(mk(a), mk(b)) > 1e-9]
+    if not cross: good.append(bits)
+print("combinations with no crossing:", len(good), "of 64")
+for g in good:
+    print("   ", ", ".join(f"{'+-'[s < 0]}{'xyz'[i]}: ridge along {ridge_dir(i, t)}" for (i, s), t in zip(keys, g)))
+# the band (±y, ±z) with all four ridges along the band axis x: y turned, z plain
+T = {(1, 1): 1, (1, -1): 1, (2, 1): 0, (2, -1): 0}; mk = lambda a: turned(*a) if T[a] else folded(*a)
+print("band with all four ridges along x (y turned, z plain): crossing pairs:", [(a, b) for a, b in itertools.combinations(list(T), 2) if overlap(mk(a), mk(b)) > 1e-9] or "none")
