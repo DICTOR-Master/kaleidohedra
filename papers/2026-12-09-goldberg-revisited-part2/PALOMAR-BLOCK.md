@@ -1,7 +1,6 @@
 # #134 Lean entry: Palomar submission block (11 Dec 2026)
 
-Status: PUSHED to public main 11 Dec; GitHub CI on 0b01a80 all five jobs success. NOT submitted: DICTO submits as a NEW
-submission, Existing Palomar ID blank. Gate on this exact commit (job gb2-fixgate5, fresh clone): FINAL ok.
+Status: SUBMITTED by DICTO 11 Dec as a NEW submission (commit 0b01a80; GitHub CI all five jobs success). Palomar id: to record.
 
 ```
 Repository: https://github.com/DICTOR-Master/goldberg-revisited-part2-lean

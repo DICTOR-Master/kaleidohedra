@@ -143,3 +143,10 @@ twisted bilayers (Mele 2010 arXiv:1001.5190; Universal symmetries in twisted moi
 commensurate twisted bilayers, arXiv:2502.03106): N and the D3/D6 Wyckoff analysis found, the count K not found. Studies:
 2026-12-07-ekp-fair-die, 2026-12-07-meteorite-interface, 2026-12-08-twisted-bilayer, 2026-11-25-stellation-cycle, 2026-10-16-progenitors,
 2026-12-07-hybrid-vacuus-table; papers #35 (progenitors-2), #126.
+
+## Survey for Lean L2.3 (11 Dec 2026)
+scripts/survey_l23.py (job l23-survey4; data/survey_l23.json, survey_l23.txt): angle classes of every edge of both solids of each of
+the ten convex golden shells. I ⊂ D′ and D′ ⊂ ID use only angles with tan θ ∈ K (the valuation classes). Each of the other eight has a
+nonzero part in a class with tan²θ not a square class of K, and each such class holds ONE angle per shell: cos²θ = 51/109 + 18√5/109
+(ID ⊂ O, O ⊂ rTI, rTI ⊂ TI), 43/72 + √5/8 (TI ⊂ H, H ⊂ jtI, jtI ⊂ RT), 289/324 (H ⊂ jtI, jtI ⊂ RT), 17362121/21652805 +
+1427256√5/21652805 (RT ⊂ M, M ⊂ I·φ³). These eight are proved in Lean by isolating that one angle (field argument, no valuations).
