@@ -95,6 +95,14 @@ const att = await page.evaluate(async () => {
   return out;
 });
 console.log(JSON.stringify(att));
+// only valid placements: a wrong piece of the family, a piece of another kind, and a triangle pit wall are all refused
+const bad = await page.evaluate(() => {
+  const pr = window.__polyBuildProbes.find((q) => q.count() > 0), n = pr.count();
+  return { wrongPiece: pr.attach(0, 4, 'FAM_HEPTA_TRUNCATED_CUBE_OCT_OCT'), cube: pr.attach(0, 6, 'CUBE'), pit: pr.attach(0, 0, 'FAM_HEPTA_TRUNCATED_CUBE_TRI'), added: pr.count() - n };
+});
+const flip = await page.evaluate(() => { const pr = window.__polyBuildProbes.find((q) => q.count() > 0); return pr.attach(0, pr.hexFace(0), 'FAM_HEPTA_TRUNCATED_CUBE_OCT_TRI'); });
+ok(flip, 'the hexagon takes the piece\'s flip (its point reflection, #126)');
+ok(!bad.wrongPiece && !bad.cube && !bad.pit && bad.added === 0, `invalid placements refused (${JSON.stringify(bad)})`);
 // Best fits on a one-piece build of this solid: only this solid's pieces, each in a true contact (one colour, marks lined up)
 await page.locator('[data-best]').first().click(); await page.waitForTimeout(6000);
 const picks = await page.locator('[data-best-pick]').allTextContents();

@@ -832,9 +832,15 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     const spec = POLYHEDRA[id], mine = placedSolid(spec, position, quaternion), convex = isConvex(spec);
     return nodes.some((x) => !(convex && isConvex(POLYHEDRA[x.shape])) && solidsOverlap(placedOf(x), mine));
   };
+  // Only valid placements from a heptahedra piece with true contacts (DICTO 2026-12-11: "they should only offer valid pieces for
+  // placement"): a true contact (one colour, marks lined up), the hexagon flip, or a placement of a verified build. No look-alikes, so
+  // the picker lists only the pieces that have one, and attaching or turning never falls back to a fitting look-alike.
+  const validPlacement = (n, fi, id) => (o) => trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, POLYHEDRA[id], o.position.toArray(), o.quaternion.toArray())
+    || isVerified(n.shape, n.transform.position, n.transform.quaternion, id, o.position.toArray(), o.quaternion.toArray());
   const cleanOptions = (id, n, fi) => {
     const incoming = fittingFaces(id, n, fi);
-    return incoming.length ? faceAttachOptions(POLYHEDRA[n.shape], fi, matrixOf(n), POLYHEDRA[id], incoming).filter((o) => !clashes(id, o.position.toArray(), o.quaternion.toArray())) : [];
+    const opts = incoming.length ? faceAttachOptions(POLYHEDRA[n.shape], fi, matrixOf(n), POLYHEDRA[id], incoming).filter((o) => !clashes(id, o.position.toArray(), o.quaternion.toArray())) : [];
+    return hasTrueContacts(POLYHEDRA[n.shape]) ? opts.filter(validPlacement(n, fi, id)) : opts;
   };
   // Offered only where at least one turn is clean.
   const fits = (id, n, fi) => fittingFaces(id, n, fi).length > 0 && cleanOptions(id, n, fi).length > 0;
