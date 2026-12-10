@@ -33,8 +33,12 @@ that face; each cut at F, a, b by a third, O kept. A shape is the tetrahedron up
 Readings (each from the table, exact study to confirm per destination):
 - An Archimedean solid gives one shape per kind of face, all achiral: its corners lie on one sphere, so every face of one kind sits at one
   distance from O, and each piece has the mirror through O, the face centre and the edge's midpoint. Even the chiral snubs give achiral pieces.
-- A Catalan solid's pieces carry the chirality: its faces are not regular, and a piece is achiral only where the face's own mirror runs
-  through the edge (the edge is cut in half by the mirror line, as the hexecontahedron's middle short edge).
+- The rule for every solid: a piece is achiral exactly when its edge's two ends lie at one distance from O. F is the foot of the
+  perpendicular from O, so |Fa|² = |Oa|² − |OF|² (Pythagoras): equal distances from O give equal distances from F, and the plane through
+  O, F and the edge's midpoint is then a mirror of the piece, whether or not it is a mirror of the face (the deltoidal icositetrahedron's
+  long edges: no mirror of the kite, yet achiral pieces). The survey tested every odd exchange of F, a, b; in all 26 solids the achiral
+  pieces are exactly these. So every Archimedean piece is achiral (all corners on one sphere), and a Catalan piece is chiral exactly when
+  its edge joins corners of two different kinds (e.g. the rhombic dodecahedron's 3-fold to 4-fold corners: all 48 chiral).
 - Every piece fills space (#126 Corollary 2): an achiral piece by congruent copies alone; a chiral one with its mirror twin.
 - The pentakis dodecahedron here is the true Catalan solid; the GBFCK C60 solid is a pentakis dodecahedron in C60's proportions (a different solid).
 
