@@ -1,8 +1,7 @@
 # Keyed stackings Lean entry (#133, #131): Palomar submission block (11 Dec 2026)
 
-Status: ready, NOT pushed, NOT submitted. Commit 42bb1b1 on branch fable-wording of the local clone: a fast-forward of the
-public main 5169fd6; the same tree as the gated commit (gate ks-gate4 FINAL ok, two Fable passes applied). Palomar check OK.
-Submit as a NEW submission; Existing Palomar ID blank.
+Status: PUSHED to public main 11 Dec (commit 42bb1b1); GitHub CI all five jobs success. NOT submitted: DICTO submits as a
+NEW submission, Existing Palomar ID blank. Gate ks-gate4 FINAL ok on the same tree; Palomar check OK.
 
 ```
 Repository: https://github.com/DICTOR-Master/dicto-keyed-stackings-lean
