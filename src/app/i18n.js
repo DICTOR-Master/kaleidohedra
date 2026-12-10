@@ -2366,6 +2366,7 @@ const en = {
   'catHepta.kit.flips': "Pentagonal hexecontahedron · body + flips",
   'catHepta.kit.flipsShell1': "Pentagonal hexecontahedron · body + flips + shell 1",
   'catHepta.hint': "Same colour, marks lined up: that is how the pieces meet in the pentagonal hexecontahedron.",
+  'famHepta.hint': "Same colour, marks lined up: that is how the pieces meet in their solid.",
   'wiz.poly.kitsCatHepta': "Build step by step (exact recipes)",
   // Fullerene heptahedra (study, DICTO 2026-12-06): C60 first, the C60-proportioned pentakis dodecahedron and its piece (names by DICTO).
   'fullHepta.name.C60.K': "C60 GBFCK-Heptahedron",
@@ -4802,6 +4803,7 @@ const ja = {
   'catHepta.kit.flips': "五角六十面体 · 本体 + 反転",
   'catHepta.kit.flipsShell1': "五角六十面体 · 本体 + 反転 + 第1殻",
   'catHepta.hint': "同じ色で印がそろう面どうしが、五角六十面体の中で接する面です。",
+  'famHepta.hint': "同じ色で印がそろう面どうしが、もとの立体の中で接する面です。",
   'wiz.poly.kitsCatHepta': "一歩ずつ組み立てる（正確なレシピ）",
   // Fullerene heptahedra (study, DICTO 2026-12-06): C60 first, the C60-proportioned pentakis dodecahedron and its piece (names by DICTO).
   'fullHepta.name.C60.K': "C60 GBFCK-Heptahedron",
@@ -7238,6 +7240,7 @@ const es = {
   'catHepta.kit.flips': "Hexecontaedro pentagonal · cuerpo + volteos",
   'catHepta.kit.flipsShell1': "Hexecontaedro pentagonal · cuerpo + volteos + capa 1",
   'catHepta.hint': "Mismo color y marcas alineadas: así se unen las piezas en el hexecontaedro pentagonal.",
+  'famHepta.hint': "Mismo color y marcas alineadas: así se unen las piezas en su sólido.",
   'wiz.poly.kitsCatHepta': "Construir paso a paso (recetas exactas)",
   // Fullerene heptahedra (study, DICTO 2026-12-06): C60 first, the C60-proportioned pentakis dodecahedron and its piece (names by DICTO).
   'fullHepta.name.C60.K': "C60 GBFCK-Heptahedron",
@@ -9674,6 +9677,7 @@ const fr = {
   'catHepta.kit.flips': "Hexacontaèdre pentagonal · corps + retournements",
   'catHepta.kit.flipsShell1': "Hexacontaèdre pentagonal · corps + retournements + couche 1",
   'catHepta.hint': "Même couleur, repères alignés : c’est ainsi que les pièces se touchent dans l’hexacontaèdre pentagonal.",
+  'famHepta.hint': "Même couleur, repères alignés : c’est ainsi que les pièces se touchent dans leur solide.",
   'wiz.poly.kitsCatHepta': "Construire pas à pas (recettes exactes)",
   // Fullerene heptahedra (study, DICTO 2026-12-06): C60 first, the C60-proportioned pentakis dodecahedron and its piece (names by DICTO).
   'fullHepta.name.C60.K': "C60 GBFCK-Heptahedron",
@@ -12110,6 +12114,7 @@ const ko = {
   'catHepta.kit.flips': "오각 육십면체 · 몸체 + 뒤집기",
   'catHepta.kit.flipsShell1': "오각 육십면체 · 몸체 + 뒤집기 + 1겹",
   'catHepta.hint': "같은 색이고 표시가 맞닿는 면끼리 오각 육십면체 안에서 만납니다.",
+  'famHepta.hint': "같은 색이고 표시가 맞닿는 면끼리 원래 입체 안에서 만납니다.",
   'wiz.poly.kitsCatHepta': "한 단계씩 만들기 (정확한 레시피)",
   // Fullerene heptahedra (study, DICTO 2026-12-06): C60 first, the C60-proportioned pentakis dodecahedron and its piece (names by DICTO).
   'fullHepta.name.C60.K': "C60 GBFCK-Heptahedron",
@@ -14546,6 +14551,7 @@ const zh = {
   'catHepta.kit.flips': "五角六十面体 · 本体 + 翻转",
   'catHepta.kit.flipsShell1': "五角六十面体 · 本体 + 翻转 + 第一层",
   'catHepta.hint': "颜色相同、标记对齐：这就是各块在五角六十面体中相接的方式。",
+  'famHepta.hint': "颜色相同、标记对齐：这就是各块在其立体中相接的方式。",
   'wiz.poly.kitsCatHepta': "逐步搭建（精确配方）",
   // Fullerene heptahedra (study, DICTO 2026-12-06): C60 first, the C60-proportioned pentakis dodecahedron and its piece (names by DICTO).
   'fullHepta.name.C60.K': "C60 GBFCK-Heptahedron",
@@ -16982,6 +16988,7 @@ const ru = {
   'catHepta.kit.flips': "Пентагональный гексеконтаэдр · тело + перевороты",
   'catHepta.kit.flipsShell1': "Пентагональный гексеконтаэдр · тело + перевороты + слой 1",
   'catHepta.hint': "Тот же цвет и совпавшие метки: так детали сходятся в пентагональном гексеконтаэдре.",
+  'famHepta.hint': "Тот же цвет и совпавшие метки: так детали сходятся в своём многограннике.",
   'wiz.poly.kitsCatHepta': "Собрать шаг за шагом (точные рецепты)",
   // Fullerene heptahedra (study, DICTO 2026-12-06): C60 first, the C60-proportioned pentakis dodecahedron and its piece (names by DICTO).
   'fullHepta.name.C60.K': "C60 GBFCK-Heptahedron",

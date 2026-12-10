@@ -50,9 +50,13 @@ const ARCH_TI_PIECE_IDS = ARCH_HEPTA_PIECE_KEYS.map(archHeptaId);
 const isArchTiBuild = (nodes) => nodes.length > 0 && nodes.every((n) => ARCH_TI_PIECE_IDS.includes(n.shape));
 // Catalan heptahedra (DICTO 2026-12-06): the pentagonal hexecontahedron's pieces, with true-contact colours and marks as the Penta-die's.
 import { phMarksAlign } from '../krp-core/src/polyhedra/catalan-contacts.js';
+import { famMarksAlign, FAM_HEPTA_DESTINATIONS } from '../krp-core/src/polyhedra/family-hepta.js';
 import { CAT_HEPTA_PIECE_KEYS, catHeptaId } from '../krp-core/src/polyhedra/catalan-hepta.js';
 const CAT_PH_PIECE_IDS = CAT_HEPTA_PIECE_KEYS.map(catHeptaId);
 const isCatPhBuild = (nodes) => nodes.length > 0 && nodes.every((n) => CAT_PH_PIECE_IDS.includes(n.shape));
+// the families built up (DICTO 2026-12-11): a build of one solid's family pieces offers only that solid's pieces, true contacts first
+const famSolidOf = (nodes) => { const s = nodes.length ? POLYHEDRA[nodes[0].shape]?.famHepta?.solid : null;
+  return s && !POLYHEDRA[nodes[0].shape].famHepta.dest && nodes.every((n) => POLYHEDRA[n.shape]?.famHepta?.solid === s && !POLYHEDRA[n.shape].famHepta.dest) ? s : null; };
 // Fullerene heptahedra (DICTO 2026-12-06): each cage's pieces, with true-contact colours and marks as the Penta-die's.
 import { cageMarksAlign } from '../krp-core/src/polyhedra/fullerene-contacts.js';
 import { FULLERENE_CAGES, FULLERENE_CAGE_KEYS, fullHeptaId } from '../krp-core/src/polyhedra/fullerene-hepta.js';
@@ -80,10 +84,10 @@ const verifiedTableOf = (shape) => {
   return tb?.poses ?? null;
 };
 const isVerified = (sa, pa, qa, sb, pb, qb) => { const tb = verifiedTableOf(sa); return !!tb && isVerifiedPlacement(tb, sa, pa, qa, sb, pb, qb); };
-const trueContact = (sa, pa, qa, fa, sb, pb, qb) => isHexFlip(sa, pa, qa, fa, sb, pb, qb) || (sa.fullHepta ? cageMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.catHepta ? phMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.archHepta ? tiMarksAlign(sa, pa, qa, fa, sb, pb, qb) : pentaDieMarksAlign(sa, pa, qa, fa, sb, pb, qb));
-const hasTrueContacts = (s) => !!(s?.pentaHepta?.contact || s?.archHepta?.contact || s?.catHepta?.contact || s?.fullHepta?.contact);
+const trueContact = (sa, pa, qa, fa, sb, pb, qb) => isHexFlip(sa, pa, qa, fa, sb, pb, qb) || (sa.famHepta ? famMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.fullHepta ? cageMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.catHepta ? phMarksAlign(sa, pa, qa, fa, sb, pb, qb) : sa.archHepta ? tiMarksAlign(sa, pa, qa, fa, sb, pb, qb) : pentaDieMarksAlign(sa, pa, qa, fa, sb, pb, qb));
+const hasTrueContacts = (s) => !!(s?.pentaHepta?.contact || s?.archHepta?.contact || s?.catHepta?.contact || s?.fullHepta?.contact || s?.famHepta?.contact);
 // the hint naming what the colours and marks mean, per family
-const contactHint = (s) => (s?.fullHepta ? `fullHepta.hint.${s.fullHepta.cage}` : s?.catHepta ? 'catHepta.hint' : s?.archHepta ? 'archHepta.hint' : 'pentaHepta.hint');
+const contactHint = (s) => (s?.famHepta ? 'famHepta.hint' : s?.fullHepta ? `fullHepta.hint.${s.fullHepta.cage}` : s?.catHepta ? 'catHepta.hint' : s?.archHepta ? 'archHepta.hint' : 'pentaHepta.hint');
 import { kitSlots, kitFrame, kitIcosahedron, goldenRectangles } from '../krp-core/src/assembly/kitHints.js';
 import { t } from './i18n.js';
 import { polyShapeName } from './poly-shapes.js';
@@ -478,7 +482,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
         let slots = [];
         // a build of Penta-die pieces only: only those pieces, the true die contacts first (DICTO 2026-12-05)
         // (and so for the truncated icosahedron's pieces and the pentagonal hexecontahedron's, DICTO 2026-12-06)
-        const pd = isPentaDieBuild(nodes) ? { shapes: PENTA_DIE_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isArchTiBuild(nodes) ? { shapes: ARCH_TI_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isCatPhBuild(nodes) ? { shapes: CAT_PH_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : fullCageOf(nodes) ? { shapes: cagePieceIds(fullCageOf(nodes)), prefer: pentaDieTrueFit, only: true } : {};
+        const pd = isPentaDieBuild(nodes) ? { shapes: PENTA_DIE_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isArchTiBuild(nodes) ? { shapes: ARCH_TI_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isCatPhBuild(nodes) ? { shapes: CAT_PH_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : fullCageOf(nodes) ? { shapes: cagePieceIds(fullCageOf(nodes)), prefer: pentaDieTrueFit, only: true } : famSolidOf(nodes) ? { shapes: FAM_HEPTA_DESTINATIONS[`FAM_HEPTA_${famSolidOf(nodes)}`], prefer: pentaDieTrueFit, only: true } : {};
         try { slots = isHeptaBuild(nodes) ? heptaRuleSlots(nodes, POLYHEDRA, { count: 6 }) : bestFits(nodes, POLYHEDRA, { near: last?.transform.position, chosen, preferred: queue(), count: 3, maxFaces: 8, ...pd }); } catch (err) { console.warn('best fits', err); }
         bestState = { key, slots: slots.map((sl, i) => ({ ...sl, colour: BEST_COLOURS[i] })), glow: glowFor(slots), busy: false };
         if (active && view.bestFits) { rebuild(); renderPanel(); }
@@ -1000,7 +1004,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
       ranked = [...ranked.filter((r) => rd(r.option)), ...ranked.filter((r) => !rd(r.option))];
     }
     // Penta-die pieces: the true die contact (same colour, marks lined up) first, then the rest (DICTO 2026-12-05)
-    if ((POLYHEDRA[n.shape].pentaHepta?.contact && spec.pentaHepta?.contact) || (POLYHEDRA[n.shape].archHepta?.contact && spec.archHepta?.contact) || (POLYHEDRA[n.shape].catHepta?.contact && spec.catHepta?.contact) || (POLYHEDRA[n.shape].fullHepta?.contact && spec.fullHepta?.contact)) {
+    if ((POLYHEDRA[n.shape].pentaHepta?.contact && spec.pentaHepta?.contact) || (POLYHEDRA[n.shape].archHepta?.contact && spec.archHepta?.contact) || (POLYHEDRA[n.shape].catHepta?.contact && spec.catHepta?.contact) || (POLYHEDRA[n.shape].fullHepta?.contact && spec.fullHepta?.contact) || (POLYHEDRA[n.shape].famHepta?.contact && spec.famHepta?.contact)) {
       const tf = (r) => trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, spec, r.option.position.toArray(), r.option.quaternion.toArray())
         || isVerified(n.shape, n.transform.position, n.transform.quaternion, spec.id, r.option.position.toArray(), r.option.quaternion.toArray());
       // on a face with a true contact, only the true contacts (the look-alikes dropped; DICTO 2026-12-06)
