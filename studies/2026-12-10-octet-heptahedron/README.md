@@ -16,3 +16,6 @@ DICTO (10 Dec): "no a normal octet pair only has four sides but sticking an extr
 - 2 O + 2 T (the octet pair, two arrangements): 8 faces, convex: four trapezoids (3 triangles each) + 4 triangles — the "four sides".
 - 2 O + 3 T (the pair + the extra tetrahedron in line): 7 faces, convex: two trapezoids become parallelograms of four triangles — DICTO's piece.
 Other convex joins in the range: 1 O + 2 T (6 faces, two kinds incl. the rhombohedron), 1 O + 3 T (5, the frustum), 1 O + 4 T (4, the tetrahedron of edge 2), 2 O + 4 T (6, two kinds).
+
+## Standing (DICTO 10 Dec: "it must fill space, but it is only derivative?!")
+Piece + tetrahedron (2 O + 4 T, the octet's mix; a convex 2 O + 4 T join is a parallelepiped) fills space because the octet does: derivative. Decision: recorded curiosity only (unique convex 7-faced 2 O + 3 T join; not a space-filler alone, Dehn); no paper, no further runs unless it appears in the HexOct layer work.
