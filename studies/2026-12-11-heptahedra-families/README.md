@@ -6,7 +6,11 @@ Lean); the truncated icosahedron, the Penta-die, the pentagonal hexecontahedron 
 properly"). Question answered: into how many shapes of heptahedra does each solid break, how many of each, which are chiral?
 Computation, checking and drafting with Claude (Anthropic).
 
-> **Status box.** Survey in 50-digit arithmetic (scripts/survey.py, data/survey.json, data/survey.log); controls: the three earlier
+> **Status box.** EXACT (11 Dec, scripts/exact.py, data/exact.json, data/exact.log, 52 checks, FINAL ok): every solid in a number
+> field (Q(√2); the tribonacci field for the snub cube and its dual; the hexecontahedron study's Q(ξ), which contains √5, for every
+> icosahedral solid); each face planar, Euler, each Archimedean solid's corners on one sphere and one edge length, all exact; every
+> count, shape, chirality and hand in the table below equals the 50-digit survey; the chirality rule holds exactly on all 26 solids.
+> First run: survey in 50-digit arithmetic (scripts/survey.py, data/survey.json, data/survey.log); controls: the three earlier
 > exact studies reproduced (truncated icosahedron 60 + 120 achiral; rhombic dodecahedron 48, one chiral shape 24 + 24; pentagonal
 > hexecontahedron S 180 achiral, L 60 + 60), and every Archimedean solid checked (corners on one sphere, one edge length). Each
 > destination gets its own exact study when it is built into the app, one at a time. FINAL ok.
@@ -30,7 +34,7 @@ that face; each cut at F, a, b by a third, O kept. A shape is the tetrahedron up
 | truncated icosidodecahedron | 360 | 3 achiral (120 each: sq, hex, dec) | | disdyakis triacontahedron | 360 | 3, all chiral, 60 + 60 each |
 | snub dodecahedron | 300 | 2 achiral (240 tri, 60 pent) | | pentagonal hexecontahedron (done) | 300 | 2: 180 achiral, 60 + 60 chiral |
 
-Readings (each from the table, exact study to confirm per destination):
+Readings (exact on all 26 solids):
 - An Archimedean solid gives one shape per kind of face, all achiral: its corners lie on one sphere, so every face of one kind sits at one
   distance from O, and each piece has the mirror through O, the face centre and the edge's midpoint. Even the chiral snubs give achiral pieces.
 - The rule for every solid: a piece is achiral exactly when its edge's two ends lie at one distance from O. F is the foot of the

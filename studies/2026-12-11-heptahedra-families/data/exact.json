@@ -1,0 +1,627 @@
+[
+ {
+  "solid": "truncated tetrahedron",
+  "shapes": [
+   {
+    "count": 12,
+    "achiral": true,
+    "hands": {
+     "+": 12,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 24,
+    "achiral": true,
+    "hands": {
+     "+": 24,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "triakis tetrahedron",
+  "shapes": [
+   {
+    "count": 24,
+    "achiral": false,
+    "hands": {
+     "+": 12,
+     "-": 12
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 12,
+    "achiral": true,
+    "hands": {
+     "+": 12,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "cuboctahedron",
+  "shapes": [
+   {
+    "count": 24,
+    "achiral": true,
+    "hands": {
+     "+": 24,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 24,
+    "achiral": true,
+    "hands": {
+     "+": 24,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "rhombic dodecahedron",
+  "shapes": [
+   {
+    "count": 48,
+    "achiral": false,
+    "hands": {
+     "+": 24,
+     "-": 24
+    },
+    "ends_equal": false
+   }
+  ]
+ },
+ {
+  "solid": "truncated cube",
+  "shapes": [
+   {
+    "count": 24,
+    "achiral": true,
+    "hands": {
+     "+": 24,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 48,
+    "achiral": true,
+    "hands": {
+     "+": 48,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "triakis octahedron",
+  "shapes": [
+   {
+    "count": 48,
+    "achiral": false,
+    "hands": {
+     "+": 24,
+     "-": 24
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 24,
+    "achiral": true,
+    "hands": {
+     "+": 24,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "truncated octahedron",
+  "shapes": [
+   {
+    "count": 24,
+    "achiral": true,
+    "hands": {
+     "+": 24,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 48,
+    "achiral": true,
+    "hands": {
+     "+": 48,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "tetrakis hexahedron",
+  "shapes": [
+   {
+    "count": 48,
+    "achiral": false,
+    "hands": {
+     "+": 24,
+     "-": 24
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 24,
+    "achiral": true,
+    "hands": {
+     "+": 24,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "rhombicuboctahedron",
+  "shapes": [
+   {
+    "count": 24,
+    "achiral": true,
+    "hands": {
+     "+": 24,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 72,
+    "achiral": true,
+    "hands": {
+     "+": 72,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "deltoidal icositetrahedron",
+  "shapes": [
+   {
+    "count": 48,
+    "achiral": true,
+    "hands": {
+     "+": 48,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 48,
+    "achiral": false,
+    "hands": {
+     "+": 24,
+     "-": 24
+    },
+    "ends_equal": false
+   }
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "shapes": [
+   {
+    "count": 48,
+    "achiral": true,
+    "hands": {
+     "+": 48,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 48,
+    "achiral": true,
+    "hands": {
+     "+": 48,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 48,
+    "achiral": true,
+    "hands": {
+     "+": 48,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "disdyakis dodecahedron",
+  "shapes": [
+   {
+    "count": 48,
+    "achiral": false,
+    "hands": {
+     "+": 24,
+     "-": 24
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 48,
+    "achiral": false,
+    "hands": {
+     "+": 24,
+     "-": 24
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 48,
+    "achiral": false,
+    "hands": {
+     "+": 24,
+     "-": 24
+    },
+    "ends_equal": false
+   }
+  ]
+ },
+ {
+  "solid": "snub cube",
+  "shapes": [
+   {
+    "count": 96,
+    "achiral": true,
+    "hands": {
+     "+": 96,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 24,
+    "achiral": true,
+    "hands": {
+     "+": 24,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "pentagonal icositetrahedron",
+  "shapes": [
+   {
+    "count": 48,
+    "achiral": false,
+    "hands": {
+     "+": 24,
+     "-": 24
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 72,
+    "achiral": true,
+    "hands": {
+     "+": 72,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "icosidodecahedron",
+  "shapes": [
+   {
+    "count": 60,
+    "achiral": true,
+    "hands": {
+     "+": 60,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "hands": {
+     "+": 60,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "rhombic triacontahedron",
+  "shapes": [
+   {
+    "count": 120,
+    "achiral": false,
+    "hands": {
+     "+": 60,
+     "-": 60
+    },
+    "ends_equal": false
+   }
+  ]
+ },
+ {
+  "solid": "truncated dodecahedron",
+  "shapes": [
+   {
+    "count": 120,
+    "achiral": true,
+    "hands": {
+     "+": 120,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "hands": {
+     "+": 60,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "triakis icosahedron",
+  "shapes": [
+   {
+    "count": 120,
+    "achiral": false,
+    "hands": {
+     "+": 60,
+     "-": 60
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "hands": {
+     "+": 60,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "truncated icosahedron",
+  "shapes": [
+   {
+    "count": 60,
+    "achiral": true,
+    "hands": {
+     "+": 60,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 120,
+    "achiral": true,
+    "hands": {
+     "+": 120,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "pentakis dodecahedron",
+  "shapes": [
+   {
+    "count": 120,
+    "achiral": false,
+    "hands": {
+     "+": 60,
+     "-": 60
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "hands": {
+     "+": 60,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "rhombicosidodecahedron",
+  "shapes": [
+   {
+    "count": 60,
+    "achiral": true,
+    "hands": {
+     "+": 60,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "hands": {
+     "+": 60,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 120,
+    "achiral": true,
+    "hands": {
+     "+": 120,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "deltoidal hexecontahedron",
+  "shapes": [
+   {
+    "count": 120,
+    "achiral": false,
+    "hands": {
+     "+": 60,
+     "-": 60
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 120,
+    "achiral": false,
+    "hands": {
+     "+": 60,
+     "-": 60
+    },
+    "ends_equal": false
+   }
+  ]
+ },
+ {
+  "solid": "truncated icosidodecahedron",
+  "shapes": [
+   {
+    "count": 120,
+    "achiral": true,
+    "hands": {
+     "+": 120,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 120,
+    "achiral": true,
+    "hands": {
+     "+": 120,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 120,
+    "achiral": true,
+    "hands": {
+     "+": 120,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "disdyakis triacontahedron",
+  "shapes": [
+   {
+    "count": 120,
+    "achiral": false,
+    "hands": {
+     "+": 60,
+     "-": 60
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 120,
+    "achiral": false,
+    "hands": {
+     "+": 60,
+     "-": 60
+    },
+    "ends_equal": false
+   },
+   {
+    "count": 120,
+    "achiral": false,
+    "hands": {
+     "+": 60,
+     "-": 60
+    },
+    "ends_equal": false
+   }
+  ]
+ },
+ {
+  "solid": "snub dodecahedron",
+  "shapes": [
+   {
+    "count": 240,
+    "achiral": true,
+    "hands": {
+     "+": 240,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 60,
+    "achiral": true,
+    "hands": {
+     "+": 60,
+     "-": 0
+    },
+    "ends_equal": true
+   }
+  ]
+ },
+ {
+  "solid": "pentagonal hexecontahedron",
+  "shapes": [
+   {
+    "count": 180,
+    "achiral": true,
+    "hands": {
+     "+": 180,
+     "-": 0
+    },
+    "ends_equal": true
+   },
+   {
+    "count": 120,
+    "achiral": false,
+    "hands": {
+     "+": 60,
+     "-": 60
+    },
+    "ends_equal": false
+   }
+  ]
+ }
+]
