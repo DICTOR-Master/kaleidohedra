@@ -20,3 +20,10 @@ scripts/bridge_hepta.py (sampled): in each of the dodecahedron's 60 #126 cones (
 The mismatch (window bumps against pits) shrinks with depth but does not vanish. Not a proof: tilted lattices and non-lattice arrangements not tested. Conclusion for DICTO's question: the formulations made of whole DICTO heptahedra remain stacking and growth; the conventional periodic route (cubic lattice of dodecahedra) works through the cube bridges, which are pieces of their own.
 
 ## Names (DICTO, 10 Dec 2026, from the suggestions): Eave (the bridge piece), Gable (two Eaves across a shared face); and for #47's connectors: Roofed Cube (was Y), Hollow-Roof Cube (was X).
+
+## A dodecahedron with six Eaves (DICTO 11 Dec: "with the 12 bridge pieces dodecahedra how about one with six bridge pieces as a space filler"; "12 it becomes a cube") — IMPOSSIBLE, every choice of six
+Exact, by the Dehn invariant (no computation): the cube = D + 12 congruent Eaves and Dehn(cube) = 0, so Dehn(Eave) = −Dehn(D)/12, and
+Dehn(D + k Eaves) = (1 − k/12)·Dehn(D). Dehn(D) ≠ 0 (dihedral arccos(−1/√5) not a rational multiple of π: Dehn 1901). A polyhedron whose
+congruent copies fill space has Dehn invariant 0 (Debrunner 1980). So D + 6 Eaves, on any six cube edges, does not fill space; nor does
+D + k Eaves for any k = 0, …, 11; nor any mixture of such pieces (all invariants positive multiples of Dehn(D)). Only adding loose
+Eaves (six per piece) gives invariant 0, and that is the cube lattice again. Twelve is forced.
