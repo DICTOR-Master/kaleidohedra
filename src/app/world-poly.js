@@ -51,6 +51,7 @@ const isArchTiBuild = (nodes) => nodes.length > 0 && nodes.every((n) => ARCH_TI_
 // Catalan heptahedra (DICTO 2026-12-06): the pentagonal hexecontahedron's pieces, with true-contact colours and marks as the Penta-die's.
 import { phMarksAlign } from '../krp-core/src/polyhedra/catalan-contacts.js';
 import { famMarksAlign, FAM_HEPTA_DESTINATIONS } from '../krp-core/src/polyhedra/family-hepta.js';
+import { arrangementOf, registrations, isRegisteredPlacement } from '../krp-core/src/assembly/registered.js';
 import { CAT_HEPTA_PIECE_KEYS, catHeptaId } from '../krp-core/src/polyhedra/catalan-hepta.js';
 const CAT_PH_PIECE_IDS = CAT_HEPTA_PIECE_KEYS.map(catHeptaId);
 const isCatPhBuild = (nodes) => nodes.length > 0 && nodes.every((n) => CAT_PH_PIECE_IDS.includes(n.shape));
@@ -482,7 +483,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
         let slots = [];
         // a build of Penta-die pieces only: only those pieces, the true die contacts first (DICTO 2026-12-05)
         // (and so for the truncated icosahedron's pieces and the pentagonal hexecontahedron's, DICTO 2026-12-06)
-        const pd = isPentaDieBuild(nodes) ? { shapes: PENTA_DIE_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isArchTiBuild(nodes) ? { shapes: ARCH_TI_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isCatPhBuild(nodes) ? { shapes: CAT_PH_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : fullCageOf(nodes) ? { shapes: cagePieceIds(fullCageOf(nodes)), prefer: pentaDieTrueFit, only: true } : famSolidOf(nodes) ? { shapes: FAM_HEPTA_DESTINATIONS[`FAM_HEPTA_${famSolidOf(nodes)}`], prefer: pentaDieTrueFit, only: true } : {};
+        const pd = isPentaDieBuild(nodes) ? { shapes: PENTA_DIE_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isArchTiBuild(nodes) ? { shapes: ARCH_TI_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : isCatPhBuild(nodes) ? { shapes: CAT_PH_PIECE_IDS, prefer: pentaDieTrueFit, only: true } : fullCageOf(nodes) ? { shapes: cagePieceIds(fullCageOf(nodes)), prefer: (n, fi, shape, position, quaternion) => (cageRegistered(shape, position, quaternion) ? 0 : false), only: true } : famSolidOf(nodes) ? { shapes: FAM_HEPTA_DESTINATIONS[`FAM_HEPTA_${famSolidOf(nodes)}`], prefer: pentaDieTrueFit, only: true } : {};
         try { slots = isHeptaBuild(nodes) ? heptaRuleSlots(nodes, POLYHEDRA, { count: 6 }) : bestFits(nodes, POLYHEDRA, { near: last?.transform.position, chosen, preferred: queue(), count: 3, maxFaces: 8, ...pd }); } catch (err) { console.warn('best fits', err); }
         bestState = { key, slots: slots.map((sl, i) => ({ ...sl, colour: BEST_COLOURS[i] })), glow: glowFor(slots), busy: false };
         if (active && view.bestFits) { rebuild(); renderPanel(); }
@@ -837,9 +838,21 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   // the picker lists only the pieces that have one, and attaching or turning never falls back to a fitting look-alike.
   const validPlacement = (n, fi, id) => (o) => trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, POLYHEDRA[id], o.position.toArray(), o.quaternion.toArray())
     || isVerified(n.shape, n.transform.position, n.transform.quaternion, id, o.position.toArray(), o.quaternion.toArray());
+  // C60 and the other cages (DICTO 2026-12-11: "isn't offering accurate placement on third placement (inverted) positions"): one piece
+  // kind, so a pose between two pieces says little; a placement is offered only if the whole build with it sits inside ONE copy of
+  // the cage's verified build (body, flips, shell 1) (krp-core registered.js). The Penta-die keeps its own rule (the guideline).
+  const cageArr = new Map(); let cageRegs = { key: '', regs: [] };
+  const cageRegistered = (id, p, q) => {
+    verifiedTableOf(nodes[0].shape); const tb = verifiedTables.get(nodes[0].shape); if (!tb) return false;   // the verified build's pieces (not its pose index)
+    if (!cageArr.has(tb)) cageArr.set(tb, arrangementOf(tb.entries, POLYHEDRA));
+    const A = cageArr.get(tb), key = JSON.stringify(nodes.map((x) => [x.shape, x.transform]));
+    if (cageRegs.key !== key) cageRegs = { key, regs: registrations(A, nodes.map((x) => ({ shape: x.shape, position: x.transform.position, quaternion: x.transform.quaternion }))) };
+    return isRegisteredPlacement(A, cageRegs.regs, id, p, q);
+  };
   const cleanOptions = (id, n, fi) => {
     const incoming = fittingFaces(id, n, fi);
     const opts = incoming.length ? faceAttachOptions(POLYHEDRA[n.shape], fi, matrixOf(n), POLYHEDRA[id], incoming).filter((o) => !clashes(id, o.position.toArray(), o.quaternion.toArray())) : [];
+    if (POLYHEDRA[n.shape]?.fullHepta && fullCageOf(nodes)) return opts.filter((o) => cageRegistered(id, o.position.toArray(), o.quaternion.toArray()));
     return POLYHEDRA[n.shape]?.famHepta ? opts.filter(validPlacement(n, fi, id)) : opts;   // the families built up only; the Penta-die and the other built families keep their rules unchanged (DICTO)
   };
   // Offered only where at least one turn is clean.
