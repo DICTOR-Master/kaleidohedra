@@ -1,0 +1,65 @@
+{
+ "cube": {
+  "solid": "8",
+  "body": "64/9",
+  "hull": "616/81",
+  "pits": 14,
+  "pit_total": "40/81",
+  "share": "5/77",
+  "kinds": [
+   {
+    "count": 6,
+    "corners": 5,
+    "faces": 5,
+    "volume": "4/81"
+   },
+   {
+    "count": 8,
+    "corners": 4,
+    "faces": 4,
+    "volume": "2/81"
+   }
+  ],
+  "exact_check": true
+ },
+ "icosahedron": {
+  "solid": "10 + 10/3*sqrt(5)",
+  "body": "80/9 + 80/27*sqrt(5)",
+  "hull": "250/27 + 86/27*sqrt(5)",
+  "pits": 12,
+  "pit_total": "10/27 + 2/9*sqrt(5)",
+  "share": "-1/319 + 8/319*sqrt(5)",
+  "kinds": [
+   {
+    "count": 12,
+    "corners": 6,
+    "faces": 6,
+    "volume": "5/162 + 1/54*sqrt(5)"
+   }
+  ],
+  "exact_check": true
+ },
+ "dodecahedron": {
+  "solid": "10 + 2*sqrt(5)",
+  "body": "80/9 + 16/9*sqrt(5)",
+  "hull": "250/27 + 182/81*sqrt(5)",
+  "pits": 32,
+  "pit_total": "10/27 + 38/81*sqrt(5)",
+  "share": "-151/4961 + 288/4961*sqrt(5)",
+  "kinds": [
+   {
+    "count": 12,
+    "corners": 6,
+    "faces": 6,
+    "volume": "5/162 + 1/162*sqrt(5)"
+   },
+   {
+    "count": 20,
+    "corners": 7,
+    "faces": 10,
+    "volume": "8/405*sqrt(5)"
+   }
+  ],
+  "exact_check": true
+ }
+}

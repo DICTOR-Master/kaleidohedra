@@ -59,3 +59,10 @@ The app option is NOT dropped. The completed version 2 is the STAR FILL (first s
 
 ## The question closed (DICTO 10 Dec: "I wanted to cover all bases and make sure a simpler full solid version wasn't possible and it isn't")
 No finite set of DICTO heptahedra (any sizes, any number) makes the full tetrahedron, octahedron, icosahedron or dodecahedron: every heptahedron has Dehn invariant 0 (#126 Prop. 4), and of the Platonic solids only the cube has Dehn invariant 0 (classical; Dehn 1901 for the tetrahedron). The cube is made whole by two octahedron heptahedra (#126 Prop. 3). So the star fill is the only way to the full solid for the other four.
+
+## Exact, icosahedron and dodecahedron (scripts/hullfill_q5.py, Q(√5) as pairs of fractions; FINAL ok)
+The sympy run (job hullfill-exact) finished the icosahedron and hit its cap on the dodecahedron (radical simplification too slow); the plan's fallback, exact arithmetic in Q(√5) as pairs of fractions, reproduces the cube and the icosahedron exactly (control) and finishes the dodecahedron.
+| solid | solid volume | hull | pit pieces | pit volumes | pits / hull |
+| icosahedron | 10 + 10√5/3 | 250/27 + 86√5/27 | 12 | 12 × (5/162 + √5/54) (6 corners, 6 faces) | (8√5 − 1)/319 ≈ 5.2942% |
+| dodecahedron | 10 + 2√5 | 250/27 + 182√5/81 | 32 | 12 × (5/162 + √5/162) (face centres: 6 corners, 6 faces) + 20 × 8√5/405 (corners: 7 corners, 10 faces) | (288√5 − 151)/4961 ≈ 9.9373% |
+Body + pits = hull exactly for all five. Correction to the float table: the dodecahedron's corner pit piece has 7 corners (not 9).
