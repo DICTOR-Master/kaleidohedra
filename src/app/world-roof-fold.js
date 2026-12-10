@@ -84,7 +84,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   // ---- state ----
   const solids = new Map(); // solidKey -> { site: [x, y, z], kind }
   const view = { piece: 'dodeca', mode: 'built', parity: false, vertices: 'off', pattern: 'xyz', xray: false, turnOdd: false, roofU: ROOF_STOP_U.dodeca, partialU: PARTIAL_STOP_U.excavated,
-    ...TT_DEFAULTS, ttU: ROOF_STOP_U.dodeca, pqShow: 'pair', pqApart: 400, pqTurn: true };
+    ...TT_DEFAULTS, ttU: ROOF_STOP_U.dodeca, pqShow: 'pair', pqApart: 400 };
   // the toggles of the truncated-triangle view: one thing at a time (TT_GROUPS, ttToggle); Combine lets a second of each group join
   const TT_TOGGLES = { tri: 'ttTri', regular: 'ttRegular', mirror: 'ttMirror', diagonal: 'ttDiagonal', combine: 'ttCombine', stack: 'ttStack', heart: 'ttHeart', circles: 'ttCircles', walls: 'ttWalls', cube: 'ttCube', along: 'ttAlong', align: 'ttAlign', kaleido: 'ttKaleido' };
   const ttOnOrder = []; // within a group, the order they were turned on (Combine keeps the last two)
@@ -128,7 +128,6 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
       if (Number.isFinite(data.view?.ttU)) view.ttU = Math.max(0, Math.min(1000, Math.round(data.view.ttU)));
       if (PQ_SHOWS.includes(data.view?.pqShow)) view.pqShow = data.view.pqShow;
       if (Number.isFinite(data.view?.pqApart)) view.pqApart = Math.max(0, Math.min(1000, Math.round(data.view.pqApart)));
-      if (typeof data.view?.pqTurn === 'boolean') view.pqTurn = data.view.pqTurn;
     }
   } catch { /* corrupt or blocked storage: start empty */ }
   function save() {
@@ -297,7 +296,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   const PQ_COLOUR = { P: { out: 0x7a5cc8, in: 0xe0b850 }, Q: { out: 0x3f9a8a, in: 0xd8d0b8 } };
   function drawRoofPQ() {
     const items = pqLayout(view.pqShow, view.pqApart / 1000), polys = [], edges = [];
-    const faces = { P: pqPieceFaces('P', { turn: view.pqTurn }), Q: pqPieceFaces('Q', { turn: view.pqTurn }) };
+    const faces = { P: pqPieceFaces('P', { turn: true }), Q: pqPieceFaces('Q', { turn: true }) };   // the folded-in roofs turned 90°, as DICTO built it (one way only, DICTO 2026-12-11)
     for (const it of items) for (const f of faces[it.kind]) {
       polys.push({ polygon: f.polygon, offset: it.offset, colour: new THREE.Color(PQ_COLOUR[it.kind][f.part]), record: null });
       f.polygon.forEach((a, i) => { const b = f.polygon[(i + 1) % f.polygon.length]; edges.push({ a, b, offset: it.offset }); });
@@ -307,7 +306,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     m.userData.ownMaterial = true; m.visible = !skeleton;
     if (skeleton) l.material.color.setHex(GHOST_COLOR());
     group.add(m, l);
-    pqDrawn = { show: view.pqShow, pieces: items.map((it) => it.kind).join(''), faces: polys.length, turn: view.pqTurn, apart: view.pqApart };
+    pqDrawn = { show: view.pqShow, pieces: items.map((it) => it.kind).join(''), faces: polys.length, apart: view.pqApart };
   }
   const fitPQ = () => fitView([0, 0, 0], (view.pqShow === 'block' ? 4.2 : view.pqShow === 'pair' ? 3.2 : 2.2) * (1 + 0.35 * view.pqApart / 1000) * WS);
   // Euclid's roofs · the 20 truncated triangles: the roofed cube at h (violet, see-through; true edges only), the cube's edges (green),
@@ -649,7 +648,6 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     <div class="w4d-row ch-param-caption rf-tt-caption" aria-live="polite"></div>
     <div class="w4d-row rf-pq-row"><label class="hull-pick"><span class="rf-pq-show-label"></span> <select class="hull-select" data-select="pqShow"></select></label></div>
     <div class="w4d-row rf-pq-apart-row"><label class="hull-pick"><span class="rf-pq-apart-label"></span> <input type="range" class="st-slider" min="0" max="1000" step="1"></label></div>
-    <div class="w4d-row w4d-options rf-pq-options"></div>
     <div class="w4d-row ch-param-caption rf-pq-caption" aria-live="polite"></div>
     <div class="w4d-row rf-pattern-row"><label class="hull-pick"><span class="rf-pattern-label"></span> <select class="hull-select" data-select="pattern"></select></label></div>
     <div class="w4d-row w4d-options"></div>`;
@@ -657,7 +655,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   addPanelMinimiser(panel, 'roof-fold');
   const pieceSelect = panel.querySelector('[data-select="piece"]');
   const modeSelect = panel.querySelector('[data-select="mode"]');
-  const optionsRow = panel.querySelector('.w4d-options:not(.rf-tt-options):not(.rf-pq-options)');
+  const optionsRow = panel.querySelector('.w4d-options:not(.rf-tt-options)');
   const patternRow = panel.querySelector('.rf-pattern-row');
   const patternSelect = panel.querySelector('[data-select="pattern"]');
   const roofRow = panel.querySelector('.rf-roof-row'), roofInput = roofRow.querySelector('input'), roofCaption = panel.querySelector('.rf-roof-caption');
@@ -697,7 +695,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   }
   window.addEventListener('resize', () => requestAnimationFrame(placeTtStops));
   const pqRow = panel.querySelector('.rf-pq-row'), pqSelect = pqRow.querySelector('select'), pqApartRow = panel.querySelector('.rf-pq-apart-row'), pqApartInput = pqApartRow.querySelector('input');
-  const pqOptions = panel.querySelector('.rf-pq-options'), pqCaption = panel.querySelector('.rf-pq-caption');
+  const pqCaption = panel.querySelector('.rf-pq-caption');
   const ttHRow = panel.querySelector('.rf-tt-h-row'), ttInput = ttHRow.querySelector('input'), ttCaption = panel.querySelector('.rf-tt-caption');
   function renderPanel() {
     panel.classList.toggle('visible', active);
@@ -732,13 +730,12 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     roofRow.style.display = roofCaption.style.display = roofs ? '' : 'none';
     pieceSelect.closest('.w4d-row').style.display = optionsRow.style.display = roofs || fig || ttOn() || pqOn() ? 'none' : '';
     const pq = pqOn();
-    pqRow.style.display = pqApartRow.style.display = pqOptions.style.display = pqCaption.style.display = pq ? '' : 'none';
+    pqRow.style.display = pqApartRow.style.display = pqCaption.style.display = pq ? '' : 'none';
     if (pq) {
       panel.querySelector('.rf-pq-show-label').textContent = t('roofFold.pq.show', L);
       pqSelect.innerHTML = PQ_SHOWS.map((k) => `<option value="${k}"${k === view.pqShow ? ' selected' : ''}>${t(`roofFold.pq.${k}`, L)}</option>`).join('');
       panel.querySelector('.rf-pq-apart-label').textContent = t('roofFold.pq.apart', L);
       pqApartInput.value = String(view.pqApart);
-      pqOptions.innerHTML = `<button type="button" data-pq="turn" class="${view.pqTurn ? 'active' : ''}">${t('roofFold.pq.turn', L)}</button>`;
       pqCaption.textContent = t(`roofFold.pq.cap.${view.pqShow}`, L);
     }
     // Euclid's roofs · the 20 truncated triangles: which pair, the toggles, the roof height, the caption (one line each)
@@ -809,10 +806,6 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
     const u = Math.max(0, Math.min(1000, Number(pqApartInput.value)));
     if (u === view.pqApart) return;
     view.pqApart = u; save(); rebuild();
-  });
-  pqOptions.addEventListener('click', (ev) => {
-    if (!ev.target.closest('button[data-pq="turn"]')) return;
-    view.pqTurn = !view.pqTurn; save(); rebuild();
   });
   pieceSelect.addEventListener('change', () => {
     if (!ROOF_FOLD_KINDS.includes(pieceSelect.value)) return;

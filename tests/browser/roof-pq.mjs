@@ -34,7 +34,7 @@ const at = options.findIndex(([v]) => v === 'roofPQ');
 ok(at > 0 && options[at - 1][0] === 'roofTT', `View menu: "${options[at]?.[1]}" after the truncated triangles`);
 await page.selectOption(`${RP} [data-select="mode"]`, 'roofPQ'); await page.waitForTimeout(1400);
 let pr = await probe();
-ok(pr && pr.show === 'pair' && pr.pieces === 'PQ' && pr.turn === true, `default: the pair, turned as DICTO built it (${JSON.stringify(pr)})`);
+ok(pr && pr.show === 'pair' && pr.pieces === 'PQ', `default: the pair (roofs turned as DICTO built it, the only way) (${JSON.stringify(pr)})`);
 await page.screenshot({ path: `${SH}/pq-pair.png` });
 for (const [show, pieces, faces] of [['P', 'P', 24], ['Q', 'Q', 24], ['block', 'PQQPQPPQ', 192]]) {
   await page.selectOption(`${RP} [data-select="pqShow"]`, show); await page.waitForTimeout(1200);
@@ -44,8 +44,7 @@ for (const [show, pieces, faces] of [['P', 'P', 24], ['Q', 'Q', 24], ['block', '
 }
 await page.locator(`${RP} .rf-pq-apart-row input`).fill('0'); await page.waitForTimeout(1000);
 pr = await probe(); ok(pr.apart === 0, 'block put together (apart 0)'); await page.screenshot({ path: `${SH}/pq-block-together.png` });
-await page.click(`${RP} button[data-pq="turn"]`); await page.waitForTimeout(900);
-pr = await probe(); ok(pr.turn === false, 'turn off'); await page.screenshot({ path: `${SH}/pq-block-unturned.png` });
+ok(!(await page.locator(`${RP} button[data-pq="turn"]`).count()), 'no roof switch (one way only, DICTO)');
 const cap = await page.locator(`${RP} .rf-pq-caption`).textContent();
 ok(cap.includes('fill space'), `caption: "${cap}"`);
 ok(errors.length === 0, `no page errors (${errors.join(' | ')})`);
