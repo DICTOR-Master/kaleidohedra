@@ -37,3 +37,12 @@ def overlap(H1,H2):
 print("turned +y with turned +z: overlap volume", round(overlap(turned(1,1),turned(2,1)),6), "; common part when grown:", None if common(turned(1,1),turned(2,1),1e-5) is None else np.round(common(turned(1,1),turned(2,1),1e-5),6))
 print("turned +y with plain +z:  overlap volume", round(overlap(turned(1,1),folded(2,1)),6), "; common part when grown:", None if common(turned(1,1),folded(2,1),1e-5) is None else np.round(common(turned(1,1),folded(2,1),1e-5),6))
 print("plain +y with plain +z:   overlap volume", round(overlap(folded(1,1),folded(2,1)),6))
+# DICTO: "four can all be turned in but six can't". All pairs among six folded-in roofs, all turned alike / all plain.
+keys = [(i, s) for i in range(3) for s in (1, -1)]
+for label, mk in (("all six turned 90°", turned), ("all six plain", folded)):
+    worst = max(((overlap(mk(*a), mk(*b)), a, b) for a, b in itertools.combinations(keys, 2)), key=lambda t: t[0])
+    bad = [(a, b, round(overlap(mk(*a), mk(*b)), 6)) for a, b in itertools.combinations(keys, 2) if overlap(mk(*a), mk(*b)) > 1e-9]
+    print(f"{label}: pairs that cross (overlap > 0): {bad if bad else 'none'}")
+# four in on ±y, ±z, all turned
+four = [(1, 1), (1, -1), (2, 1), (2, -1)]
+print("four turned (±y, ±z): crossing pairs:", [(a, b) for a, b in itertools.combinations(four, 2) if overlap(turned(*a), turned(*b)) > 1e-9] or "none")
