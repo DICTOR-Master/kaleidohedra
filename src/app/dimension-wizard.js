@@ -62,6 +62,8 @@ import { PENTA_DIE_KITS } from './penta-die-kits.js';
 import { ARCH_TI_KITS } from './archimedean-kits.js';
 import { CAT_PH_KITS } from './catalan-kits.js';
 import { FULL_HEPTA_KITS, FULL_HEPTA_KIT_GROUPS } from './fullerene-kits.js';
+import { destinationIds, piecesOf, HEPTA_DEST_FAMILIES } from './hepta-destinations.js';
+import { FAM_HEPTA_ADDITION_IDS } from '../krp-core/src/polyhedra/family-hepta.js';
 import { heptaSliderPreviewEdges } from './hepta-slider-geometry.js';
 import { heptaStarsPreviewEdges } from './hepta-stars-geometry.js';
 import { heptaConesPreviewEdges } from './hepta-cones-geometry.js';
@@ -784,8 +786,11 @@ const DICTO_POLY = { key: 'DICTO_PIECES', label: "DICTO's pieces", ids: [...NARC
 export const DICTO_PIECE_IDS = DICTO_POLY.ids;
 // The shape a face was tapped on, while picking: its space-filling partners come first (as the old site).
 let partnerIds = [];
-const gold = (id) => (DICTO_POLY.ids.includes(id) || TRANSITIONAL_IDS.includes(id) || REULEAUX_ADDITION_IDS.includes(id) || HEPTA_ADDITION_IDS.includes(id) || PENTA_HEPTA_ADDITION_IDS.includes(id) || ARCH_HEPTA_ADDITION_IDS.includes(id) || CAT_HEPTA_ADDITION_IDS.includes(id) || FULL_HEPTA_ADDITION_IDS.includes(id) ? ' dicto-gold' : '');
-const polyIds = (key) => (key === 'PARTNERS' ? partnerIds : key === DICTO_POLY.key ? DICTO_POLY.ids.filter((id) => polyShapeName(id) !== id) : key === 'FAVOURITES' ? favourites() : key === 'RECENT' ? recent() : key === 'STARS' ? STAR_POLYHEDRON_IDS : familyIds(key));
+const gold = (id) => (DICTO_POLY.ids.includes(id) || TRANSITIONAL_IDS.includes(id) || REULEAUX_ADDITION_IDS.includes(id) || HEPTA_ADDITION_IDS.includes(id) || PENTA_HEPTA_ADDITION_IDS.includes(id) || ARCH_HEPTA_ADDITION_IDS.includes(id) || CAT_HEPTA_ADDITION_IDS.includes(id) || FAM_HEPTA_ADDITION_IDS.includes(id) || FULL_HEPTA_ADDITION_IDS.includes(id) ? ' dicto-gold' : '');
+const polyIds = (key) => browseIds(key, polyIdsAll(key));
+// While picking a face's piece every piece is offered; browsing shows one entry per heptahedra destination shape.
+const browseIds = (key, ids) => destinationIds(key, ids);
+const polyIdsAll = (key) => (key === 'PARTNERS' ? partnerIds : key === DICTO_POLY.key ? DICTO_POLY.ids.filter((id) => polyShapeName(id) !== id) : key === 'FAVOURITES' ? favourites() : key === 'RECENT' ? recent() : key === 'STARS' ? STAR_POLYHEDRON_IDS : familyIds(key));
 // A family's shown name: the heptahedra's own, translated (DICTO 2026-12-04: "Heptahedra" as the section name); the others' as in families.js.
 const FAMILY_KEYS = { DICTO_HEPTAHEDRA: 'wiz.poly.hepta', ARCHIMEDEAN_HEPTAHEDRA: 'wiz.poly.famArch', CATALAN_HEPTAHEDRA: 'wiz.poly.famCat',
   PENTA_DIE_HEPTAHEDRA: 'wiz.poly.famPentaDie', FULLERENE_HEPTAHEDRA: 'wiz.poly.famGbfck' };   // the heptahedra families in all seven languages
@@ -1396,7 +1401,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     titleEl.textContent = picker.title ?? t('poly.pickTitle', L);
     let grid = '';
     for (const key of ['PARTNERS', ...(picker.keepOpen ? ['FAVOURITES', 'RECENT'] : []), DICTO_POLY.key, ...POLY_FAMILIES]) {
-      const ids = polyIds(key).filter(picker.fits);
+      const ids = polyIdsAll(key).filter(picker.fits);
       if (!ids.length) continue;
       grid += `
         <button type="button" class="dim-wizard-card-btn" data-family="${key}">
@@ -1436,19 +1441,20 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     const L = getSettings().language;
     const fits = (x) => !picker || picker.fits(x);
     // The Mosseri–Sadoc tiles (DICTO 2026-10-23): DICTO's names there carry their M-S number, e.g. "AXE (M-S t6)".
+    const cap = (x) => (HEPTA_DEST_FAMILIES.has(key) ? x.charAt(0).toUpperCase() + x.slice(1) : x);   // destination shapes read alike ("Rhombic dodecahedron")
     const ms = (id) => (key === 'MOSSERI_SADOC' && mosseriSadocTile(id)?.dictoName ? ` (M-S t${mosseriSadocTile(id).n})` : '');
     const card = (id) => `
         <button type="button" class="dim-wizard-card-btn dim-wizard-piece${gold(id)}" data-action="tool:polyShape:${id}">
           ${previewSlot(() => polyShapeEdges(id))}
-          <span class="dim-wizard-row-text"><span class="dim-wizard-label">${polyShapeName(id).replaceAll('_', ' ')}${ms(id)}</span></span>
+          <span class="dim-wizard-row-text"><span class="dim-wizard-label">${cap(polyShapeName(id).replaceAll('_', ' '))}${ms(id)}</span></span>
         </button>`;
     const sections = familySections(key, L);
     const style = blockStyle(key === DICTO_POLY.key ? 'dicto' : 'polyhedraverse');
     const blocks = sections
-      ? sections.map((sec) => ({ ...sec, ids: sec.ids.filter((id) => polyIds(key).includes(id) && fits(id)) })).filter((sec) => sec.ids.length)
+      ? sections.map((sec) => ({ ...sec, ids: sec.ids.filter((id) => (picker ? polyIdsAll(key) : polyIds(key)).includes(id) && fits(id)) })).filter((sec) => sec.ids.length)
         .map((sec) => `<div class="poly-section" data-section="${sec.id}"><div class="poly-section-title">${sec.title}</div>
           <div class="dim-wizard-grid dicto-block${sec.pair ? ' poly-pair' : ''}" style="${style}">${sec.ids.map(card).join(sec.pair ? '<span class="poly-pair-plus">+</span>' : '')}</div></div>`).join('')
-      : `<div class="dim-wizard-grid dicto-block" style="${style}">${polyIds(key).filter(fits).map(card).join('')}</div>`;
+      : `<div class="dim-wizard-grid dicto-block" style="${style}">${(picker ? polyIdsAll(key) : polyIds(key)).filter(fits).map(card).join('')}</div>`;
     // The 13s kits (DICTO 2026-10-13, docs/PLAN-13.md): each starts a build of the whole kit, outlines showing the next pieces.
     // Kits to build, a section per group (the 13s; the DICTO Icosahedral Octet, DICTO 2026-10-13).
     const kitCards = (group) => Object.entries(KITS13).filter(([, k]) => (k.group ?? '13') === group).map(([id, k]) => `
@@ -1632,6 +1638,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     const curved = !!s.curved; // the Reuleaux bodies: curved faces (ball patches), no 4D prism or extension of a curved body
     const fams = star ? ['Kepler–Poinsot'] : familiesFor(id).map((f) => familyLabel(f));
     const pairs = star ? [] : pairPartners(id).filter((x) => POLYHEDRA[x]);
+    const pieces = star ? [] : piecesOf(id).filter((x) => POLYHEDRA[x]);   // the heptahedra that build it (DICTO 10 Dec)
     const fav = isFavourite(id);
     bodyEl.innerHTML = `
       ${back(L)}
@@ -1655,6 +1662,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
           <dt>${t('poly.d.vertices', L)}</dt><dd>${s.vertices.length}</dd>
           <dt>${t('poly.d.shape', L)}</dt><dd>${isConvex(s) ? t('poly.d.convex', L) : t('poly.d.notConvex', L)}</dd>
           ${star ? `<dt>Schläfli</dt><dd>${STAR_POLYHEDRON_META[id].schlafli}</dd><dt>${t('poly.d.density', L)}</dt><dd>${STAR_POLYHEDRON_META[id].density}</dd>` : ''}
+          ${pieces.length ? `<dt>${t('poly.d.pieces', L)}</dt><dd>${pieces.map((x) => `<button type="button" class="poly-detail-pair" data-shape="${x}">${polyShapeName(x).replaceAll('_', ' ')}</button>`).join(' ')}</dd>` : ''}
           ${pairs.length ? `<dt>${t('poly.d.pairs', L)}</dt><dd>${pairs.map((x) => `<button type="button" class="poly-detail-pair" data-shape="${x}">${polyShapeName(x).replaceAll('_', ' ')}</button>`).join(' ')}</dd>` : ''}
         </dl>
       </div>`;
