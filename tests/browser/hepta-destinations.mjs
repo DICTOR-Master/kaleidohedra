@@ -95,8 +95,7 @@ const att = await page.evaluate(async () => {
   return out;
 });
 console.log(JSON.stringify(att));
-// only valid placements: a wrong piece of the family and a piece of another kind are refused (a pit wall takes a piece only if pit
-// colour meets pit colour with its axis through the centre)
+// only valid placements: a wrong piece of the family, a piece of another kind, and a triangle pit wall are all refused
 const bad = await page.evaluate(() => {
   const pr = window.__polyBuildProbes.find((q) => q.count() > 0), n = pr.count();
   return { wrongPiece: pr.attach(0, 4, 'FAM_HEPTA_TRUNCATED_CUBE_OCT_OCT'), cube: pr.attach(0, 6, 'CUBE'), pit: pr.attach(0, 0, 'FAM_HEPTA_TRUNCATED_CUBE_TRI'), added: pr.count() - n };
