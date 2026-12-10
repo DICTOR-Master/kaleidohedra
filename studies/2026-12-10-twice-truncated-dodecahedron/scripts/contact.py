@@ -24,3 +24,16 @@ for eps in (1e-3,1e-5):
     print(f"grow {eps}: common part of the +y and +z folded roofs, spread along its three main directions:", None if s is None else np.round(s,6))
 s=common(folded(0,1),folded(1,1),1e-5); print("control pair +x,+y:", None if s is None else np.round(s,6))
 s=common(folded(1,1),folded(1,-1),1e-5); print("control opposite +y,-y:", None if s is None else np.round(s,6))
+# DICTO: "maybe because I turned them 90 degrees". Turn each folded-in roof 90° about its face normal (through the face centre).
+def turned(i,s):
+    H=folded(i,s).copy(); j,k=[a for a in range(3) if a!=i]
+    R=np.eye(3); R[[j,j,k,k],[j,k,j,k]]=[0,-1,1,0]          # 90° about axis i (face centre lies on axis i)
+    n=H[:,:3]@R.T; return np.hstack([n,H[:,3:4]])           # planes rotate with the solid (rotation fixes the axis through the centre)
+def overlap(H1,H2):
+    H=np.vstack([H1,H2]); A=np.hstack([H[:,:3],np.linalg.norm(H[:,:3],axis=1)[:,None]])
+    r=linprog([0,0,0,-1],A_ub=A,b_ub=-H[:,3],bounds=[(None,None)]*3+[(0,None)])
+    if not r.success or r.x[3]<1e-12: return 0.0
+    return ConvexHull(HalfspaceIntersection(H,r.x[:3]).intersections).volume
+print("turned +y with turned +z: overlap volume", round(overlap(turned(1,1),turned(2,1)),6), "; common part when grown:", None if common(turned(1,1),turned(2,1),1e-5) is None else np.round(common(turned(1,1),turned(2,1),1e-5),6))
+print("turned +y with plain +z:  overlap volume", round(overlap(turned(1,1),folded(2,1)),6), "; common part when grown:", None if common(turned(1,1),folded(2,1),1e-5) is None else np.round(common(turned(1,1),folded(2,1),1e-5),6))
+print("plain +y with plain +z:   overlap volume", round(overlap(folded(1,1),folded(2,1)),6))
