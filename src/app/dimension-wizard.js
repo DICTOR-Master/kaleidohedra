@@ -63,6 +63,7 @@ import { ARCH_TI_KITS } from './archimedean-kits.js';
 import { CAT_PH_KITS } from './catalan-kits.js';
 import { FULL_HEPTA_KITS, FULL_HEPTA_KIT_GROUPS } from './fullerene-kits.js';
 import { destinationIds, piecesOf, HEPTA_DEST_FAMILIES } from './hepta-destinations.js';
+import { FAM_HEPTA_ADDITION_IDS } from '../krp-core/src/polyhedra/family-hepta.js';
 import { heptaSliderPreviewEdges } from './hepta-slider-geometry.js';
 import { heptaStarsPreviewEdges } from './hepta-stars-geometry.js';
 import { heptaConesPreviewEdges } from './hepta-cones-geometry.js';
@@ -785,7 +786,7 @@ const DICTO_POLY = { key: 'DICTO_PIECES', label: "DICTO's pieces", ids: [...NARC
 export const DICTO_PIECE_IDS = DICTO_POLY.ids;
 // The shape a face was tapped on, while picking: its space-filling partners come first (as the old site).
 let partnerIds = [];
-const gold = (id) => (DICTO_POLY.ids.includes(id) || TRANSITIONAL_IDS.includes(id) || REULEAUX_ADDITION_IDS.includes(id) || HEPTA_ADDITION_IDS.includes(id) || PENTA_HEPTA_ADDITION_IDS.includes(id) || ARCH_HEPTA_ADDITION_IDS.includes(id) || CAT_HEPTA_ADDITION_IDS.includes(id) || FULL_HEPTA_ADDITION_IDS.includes(id) ? ' dicto-gold' : '');
+const gold = (id) => (DICTO_POLY.ids.includes(id) || TRANSITIONAL_IDS.includes(id) || REULEAUX_ADDITION_IDS.includes(id) || HEPTA_ADDITION_IDS.includes(id) || PENTA_HEPTA_ADDITION_IDS.includes(id) || ARCH_HEPTA_ADDITION_IDS.includes(id) || CAT_HEPTA_ADDITION_IDS.includes(id) || FAM_HEPTA_ADDITION_IDS.includes(id) || FULL_HEPTA_ADDITION_IDS.includes(id) ? ' dicto-gold' : '');
 const polyIds = (key) => browseIds(key, polyIdsAll(key));
 // While picking a face's piece every piece is offered; browsing shows one entry per heptahedra destination shape.
 const browseIds = (key, ids) => destinationIds(key, ids);

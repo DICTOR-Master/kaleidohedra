@@ -20,8 +20,13 @@ const d3 = page.locator('.dim-wizard-card-btn[data-dim="3D"]');
 const toShapes = async () => { await page.waitForTimeout(600); if (!(await page.locator('[data-family]').count()) && await d3.count()) { await d3.first().click(); await page.waitForTimeout(900); } };
 await toShapes();
 const WANT = {
-  ARCHIMEDEAN_HEPTAHEDRA: [['ARCH_HEPTA_TI_TI'], { ARCH_HEPTA_TI_TI: 3 }],
-  CATALAN_HEPTAHEDRA: [['CAT_HEPTA_PH_PH', 'RHOMBIC_DODECAHEDRON'], { CAT_HEPTA_PH_PH: 5, RHOMBIC_DODECAHEDRON: 2 }],
+  ARCHIMEDEAN_HEPTAHEDRA: [['ARCH_HEPTA_TI_TI', 'FAM_HEPTA_TRUNCATED_TETRAHEDRON', 'FAM_HEPTA_CUBOCTAHEDRON', 'FAM_HEPTA_TRUNCATED_CUBE', 'FAM_HEPTA_TRUNCATED_OCTAHEDRON',
+    'FAM_HEPTA_RHOMBICUBOCTAHEDRON', 'FAM_HEPTA_TRUNCATED_CUBOCTAHEDRON', 'FAM_HEPTA_SNUB_CUBE', 'FAM_HEPTA_ICOSIDODECAHEDRON', 'FAM_HEPTA_TRUNCATED_DODECAHEDRON',
+    'FAM_HEPTA_RHOMBICOSIDODECAHEDRON', 'FAM_HEPTA_TRUNCATED_ICOSIDODECAHEDRON', 'FAM_HEPTA_SNUB_DODECAHEDRON'], { ARCH_HEPTA_TI_TI: 3, FAM_HEPTA_TRUNCATED_CUBOCTAHEDRON: 3 }],
+  CATALAN_HEPTAHEDRA: [['CAT_HEPTA_PH_PH', 'RHOMBIC_DODECAHEDRON', 'FAM_HEPTA_TRIAKIS_TETRAHEDRON', 'FAM_HEPTA_TRIAKIS_OCTAHEDRON', 'FAM_HEPTA_TETRAKIS_HEXAHEDRON',
+    'FAM_HEPTA_DELTOIDAL_ICOSITETRAHEDRON', 'FAM_HEPTA_DISDYAKIS_DODECAHEDRON', 'FAM_HEPTA_PENTAGONAL_ICOSITETRAHEDRON', 'FAM_HEPTA_RHOMBIC_TRIACONTAHEDRON',
+    'FAM_HEPTA_TRIAKIS_ICOSAHEDRON', 'FAM_HEPTA_PENTAKIS_DODECAHEDRON', 'FAM_HEPTA_DELTOIDAL_HEXECONTAHEDRON', 'FAM_HEPTA_DISDYAKIS_TRIACONTAHEDRON'],
+    { CAT_HEPTA_PH_PH: 5, RHOMBIC_DODECAHEDRON: 2, FAM_HEPTA_TRIAKIS_TETRAHEDRON: 3, FAM_HEPTA_DISDYAKIS_TRIACONTAHEDRON: 6 }],
   PENTA_DIE_HEPTAHEDRA: [['PENTA_DIE_HEPTA_DIE'], { PENTA_DIE_HEPTA_DIE: 7 }],
   FULLERENE_HEPTAHEDRA: [['FULL_HEPTA_C60_SOLID'], { FULL_HEPTA_C60_SOLID: 1 }],
   DICTO_HEPTAHEDRA: [['DICTO_HEPTA_D', 'DICTO_HEPTA_I', 'DICTO_HEPTA_C', 'DICTO_HEPTA_T', 'DICTO_HEPTA_O'], {}],
@@ -35,7 +40,8 @@ const backHome = async () => { while (await page.locator('.dim-wizard-back').cou
 for (const [fam, [ids, pieces]] of Object.entries(WANT)) {
   await openFamily(fam);
   const shown = await page.locator('.dim-wizard-piece[data-action^="tool:polyShape:"]').evaluateAll((e) => e.map((x) => x.dataset.action.slice('tool:polyShape:'.length)));
-  ok(JSON.stringify(shown) === JSON.stringify(ids), `${fam}: ${shown.length} entr${shown.length === 1 ? 'y' : 'ies'} (${shown.join(', ')})`);
+  ok(shown.length === ids.length && [...shown].sort().join() === [...ids].sort().join(),   // the app sorts each list its own way
+     `${fam}: ${shown.length} entr${shown.length === 1 ? 'y' : 'ies'} (${shown.join(', ')})`);
   await page.screenshot({ path: `${SH}/${fam}.png` });
   for (const [dest, n] of Object.entries(pieces)) {
     await page.locator(`.dim-wizard-piece[data-action="tool:polyShape:${dest}"]`).first().click({ modifiers: [] }).catch(() => {});
