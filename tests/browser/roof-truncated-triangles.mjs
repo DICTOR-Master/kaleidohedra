@@ -1,8 +1,9 @@
 // Euclid's roofs · the 20 truncated triangles (DICTO 2026-12-09) in the Euclid–Kepler–Pacioli cell world, through the real UI on a
 // desktop (1400×1000): the view picked from the View menu after Euclid's roofs; the default (one pair + the heart, a quiet frame: no
 // cube edges, corner dots only for one pair, a one-line caption); every pair in the menu; all 20 with the heart; along a three-fold
-// axis; the hexagon kinds one at a time (Combine adds a second); heart, circles, walls one at a time; the stack (one axis upright);
-// the roof height off 1/φ (not flat) and back (snaps to 1/φ). No page errors.
+// axis; the hexagon kinds one at a time (Combine adds a second); the mirror and diagonal hexagons by cube (cube 1, cube 4, all five)
+// and Align (most planes edge-on), the kaleidoscope (120 triangles); heart, circles, walls one at a time; the stack (one axis upright);
+// the roof height off 1/φ (not flat; the solid firm, the loops bold, at h = 0, 0.3, 1/φ, 0.8, 1) and back (snaps to 1/φ); its stops tapped (desktop and phone). No page errors.
 // Screenshots in $SHOTS (default /tmp/roof-tt-shots).
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
@@ -96,14 +97,54 @@ await setTT('regular', true);
 pr = await probe(); cap = await caption();
 ok(pr.regular === 10 && pr.loops === 0 && !(await active('tri')) && cap === 'Regular hexagons · 6 equal · 10, through the centre', `6 equal turns the truncated triangles off: "${cap}"`);
 await page.screenshot({ path: `${SH}/09-regular-hexagons.png` });
+const cubeSel = `${RP} [data-select="ttCubeSet"]`;
+ok(!(await page.locator(cubeSel).isVisible()) && !(await page.locator(`${RP} button[data-tt="align"]`).count()), 'Cube picker and Align hidden without the mirror or diagonal hexagons');
+// the mirror and diagonal hexagons by cube: cube 1 by default (its set filled lightly, the cube faint), or all five (outlines by cube)
 await setTT('mirror', true);
 pr = await probe(); cap = await caption();
-ok(pr.mirror === 15 && pr.regular === 0 && cap === 'Mirror-plane hexagons · 4 long + 2 short · 15, through the centre', `the 15 mirror-plane hexagons alone: "${cap}"`);
-await page.screenshot({ path: `${SH}/10-mirror-hexagons.png` });
+ok(pr.mirror === 3 && pr.regular === 0 && pr.cubeSet === 0 && pr.refCube && cap === 'Mirror-plane hexagons · 4 long + 2 short · cube 1: its 3 face-parallel mirror planes (15 in all)', `mirror, cube 1: "${cap}"`);
+const cubeOpts = await page.locator(`${cubeSel} option`).evaluateAll((o) => o.map((x) => x.textContent));
+ok(await page.locator(cubeSel).isVisible() && cubeOpts.join('|') === 'cube 1|cube 2|cube 3|cube 4|cube 5|all five', `Cube picker: ${cubeOpts.join(' | ')}`);
+await page.screenshot({ path: `${SH}/17-mirror-cube1.png` });
+await page.selectOption(cubeSel, 'all'); await page.waitForTimeout(900);
+pr = await probe(); cap = await caption();
+ok(pr.mirror === 15 && !pr.refCube && pr.cubesShown.join() === '0,1,2,3,4' && cap === 'Mirror-plane hexagons · 4 long + 2 short · all five cubes, 3 face-parallel mirror planes each (15 in all)', `mirror, all five: "${cap}"`);
+await page.screenshot({ path: `${SH}/18-mirror-all.png` });
+await page.selectOption(cubeSel, '0'); await page.waitForTimeout(700);
 await setTT('diagonal', true);
 pr = await probe(); cap = await caption();
-ok(pr.diagonal === 30 && pr.mirror === 0 && cap === 'Diagonal hexagons · 2 long + 4 short · 30, through the centre', `the 30 diagonal hexagons alone: "${cap}"`);
-await page.screenshot({ path: `${SH}/11-diagonal-hexagons.png` });
+ok(pr.diagonal === 6 && pr.mirror === 0 && pr.refCube && pr.cubesShown.join() === '0' && cap === 'Diagonal hexagons · 2 long + 4 short · cube 1: its 6 diagonal mirror planes (30 in all)', `diagonal, cube 1: "${cap}"`);
+await page.screenshot({ path: `${SH}/15-diag-cube1.png` });
+await page.selectOption(cubeSel, '3'); await page.waitForTimeout(700);
+pr = await probe();
+ok(pr.diagonal === 6 && pr.cubesShown.join() === '3' && (await caption()).includes('cube 4: its 6'), 'diagonal, cube 4: its own 6');
+await page.selectOption(cubeSel, 'all'); await page.waitForTimeout(900);
+pr = await probe(); cap = await caption();
+ok(pr.diagonal === 30 && !pr.refCube && pr.cubesShown.join() === '0,1,2,3,4' && cap === 'Diagonal hexagons · 2 long + 4 short · all five cubes, 6 diagonal mirror planes each (30 in all)', `diagonal, all five: "${cap}"`);
+await page.screenshot({ path: `${SH}/16-diag-all.png` });
+// Align: the direction seeing the most planes edge-on (all five diagonal: a three-fold axis, 6 of 30; cube 1: 3 of 6)
+await setTT('align', true); await page.waitForTimeout(600);
+pr = await probe(); cap = await caption();
+ok(pr.align?.family === 'three' && pr.align.count === 6 && pr.align.of === 30 && cap.endsWith(' · aligned along a three-fold axis (a cube diagonal): 6 of 30 planes edge-on'), `aligned, all five: "${cap}"`);
+await page.screenshot({ path: `${SH}/20-aligned-diag-all.png` });
+await page.selectOption(cubeSel, '0'); await page.waitForTimeout(900);
+pr = await probe(); cap = await caption();
+ok(pr.align?.family === 'three' && pr.align.count === 3 && pr.align.of === 6 && cap.endsWith('3 of 6 planes edge-on'), `aligned, cube 1: "${cap}"`);
+await page.screenshot({ path: `${SH}/19-aligned-diag-cube1.png` });
+await setTT('mirror', true); await page.waitForTimeout(600);
+pr = await probe();
+ok(pr.align?.family === 'edge' && pr.align.count === 2 && pr.align.of === 3, 'aligned, mirror cube 1: a cube edge, 2 of 3 edge-on');
+// the 15 mirror hexagons aligned: a five-fold axis (one pentagon facing, its 5 mirror planes edge-on); the kaleidoscope's 120 triangles
+await page.selectOption(cubeSel, 'all'); await page.waitForTimeout(900);
+pr = await probe();
+ok(pr.align?.family === 'five' && pr.align.count === 5 && pr.align.of === 15 && (await caption()).endsWith('aligned along a five-fold axis: 5 of 15 planes edge-on'), `aligned, mirror all five: ${JSON.stringify(pr.align)}`);
+await page.screenshot({ path: `${SH}/21-mirror-fivefold.png` });
+await setTT('kaleido', true);
+pr = await probe(); cap = await caption();
+ok(pr.kaleido === 120 && cap.includes('15 mirror planes · each pentagon cut into 10 · 120 triangles, one per symmetry'), `kaleidoscope: 120 triangles: "${cap}"`);
+await page.screenshot({ path: `${SH}/22-kaleidoscope.png` });
+await setTT('kaleido', false); await page.selectOption(cubeSel, '0'); await page.waitForTimeout(600);
+await setTT('align', false); await setTT('diagonal', true);
 // Combine: truncated triangles with the regular hexagons
 await setTT('combine', true); await setTT('tri', true); await setTT('regular', true);
 pr = await probe();
@@ -130,10 +171,41 @@ await page.screenshot({ path: `${SH}/13-stack-pair3.png` });
 await setTT('stack', false); await setTT('heart', false);
 // the roof height off 1/φ: not flat
 await page.selectOption(pairSel, '0'); await page.waitForTimeout(800);
+// the slider's stops: tap each, h jumps there, its label highlighted; 44 px targets; short labels on a phone
+const stopBtn = (k) => page.locator(`${RP} .rf-tt-stops button[data-stop="${k}"]`);
+for (const [k, h] of [['cube', 0], ['rhombic', 1], ['dodeca', 1 / ((1 + Math.sqrt(5)) / 2)]]) {
+  await stopBtn(k).click(); await page.waitForTimeout(700);
+  pr = await probe();
+  const bb = await stopBtn(k).boundingBox();
+  ok(Math.abs(pr.h - h) < 1e-12 && (await stopBtn(k).getAttribute('class')).includes('active') && bb.width >= 44 && bb.height >= 44, `stop "${await stopBtn(k).textContent()}": h = ${pr.h.toFixed(4)}, highlighted, ${Math.round(bb.width)}×${Math.round(bb.height)} px`);
+}
+// the tick sits under the thumb's centre at h = 1/φ
+const thumbX = await page.locator(`${RP} .rf-tt-h-row input`).evaluate((e) => { const r = e.getBoundingClientRect(); return r.left + 20 + (Number(e.value) / 1000) * (r.width - 40); });
+const tickX = await page.locator(`${RP} .rf-tt-stops .tick[data-stop="dodeca"]`).evaluate((e) => { const r = e.getBoundingClientRect(); return r.left + r.width / 2; });
+ok(Math.abs(thumbX - tickX) < 2, `the 1/φ tick under the thumb (${thumbX.toFixed(1)} vs ${tickX.toFixed(1)})`);
+await page.screenshot({ path: `${SH}/28-slider-stops.png` });
+await page.setViewportSize({ width: 390, height: 844 }); await page.waitForTimeout(900);
+const shortTxt = await page.locator(`${RP} .rf-tt-stops button`).evaluateAll((x) => x.map((e) => e.innerText.trim()));
+const boxes = await page.locator(`${RP} .rf-tt-stops button`).evaluateAll((x) => x.map((e) => { const r = e.getBoundingClientRect(); return [r.left, r.right, r.width, r.height]; }));
+ok(shortTxt.join('|') === 'Cube|Dodeca|RD' && boxes.every(([l, r, w, hh]) => l >= 0 && r <= 390 && w >= 44 && hh >= 44), `phone: short labels ${shortTxt.join(' · ')}, on screen, 44 px targets`);
+await stopBtn('rhombic').click(); await page.waitForTimeout(700);
+ok((await probe()).h === 1, 'phone: tap RD → h = 1');
+await page.screenshot({ path: `${SH}/29-slider-stops-phone.png` });
+await stopBtn('dodeca').click(); await page.waitForTimeout(500);
+await page.setViewportSize({ width: 1400, height: 1000 }); await page.waitForTimeout(900);
 await slide(300);
 pr = await probe();
 ok(!pr.flat && pr.defect > 0.01 && (await hLabel()).includes('not flat'), `h off 1/φ: not flat (defect ${pr.defect.toFixed(4)}), label "${await hLabel()}"`);
 await page.screenshot({ path: `${SH}/08-h-off.png` });
+// the slider view reads as a solid (DICTO 2026-12-09: "nearly invisible"): off 1/φ firm faces and edges, the cube green, the loops bold
+for (const [u, name] of [[0, '23-slider-h0'], [243, '24-slider-h03'], [500, '25-slider-hphi'], [738, '26-slider-h08'], [1000, '27-slider-h1']]) {
+  await slide(u); await page.waitForTimeout(300);
+  pr = await probe(); cap = await caption();
+  if (u === 500) ok(pr.flat && pr.quiet && pr.tubes === 0, `h = 1/φ with the truncated triangles: the quiet frame (${name})`);
+  else ok(!pr.quiet && pr.cube && pr.tubes === 12 && (u === 0 || u === 1000 || cap.includes('off one plane')), `h at u = ${u}: solid faces, cube edges, 2 bold loops; caption "${cap}" (${name})`);
+  await page.screenshot({ path: `${SH}/${name}.png` });
+}
+await slide(300);
 await slide(488);
 ok((await probe()).flat, 'the slider snaps back to h = 1/φ: flat');
 await page.selectOption(`${RP} [data-select="mode"]`, 'roofs'); await page.waitForTimeout(800);

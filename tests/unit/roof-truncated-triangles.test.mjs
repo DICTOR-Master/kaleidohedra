@@ -6,7 +6,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { roofVertices } from '../../src/app/euclid-roofs.js';
-import { TT_DEFAULTS, ttToggle, ttViewDir, TT_H, TT_AXES, TT_AXIS_COLOURS, centralHexagons, irregularCentralHexagons, ttPlanes, layerSizes, ttLoops, roofedSolid, cubeEdges, dodecaPentagons, pitWalls, heart, smallCircles, flatnessDefect } from '../../src/app/roof-truncated-triangles.js';
+import { TT_DEFAULTS, ttToggle, ttViewDir, TT_H, TT_AXES, TT_AXIS_COLOURS, centralHexagons, irregularCentralHexagons, ttPlanes, layerSizes, ttLoops, roofedSolid, cubeEdges, dodecaPentagons, pitWalls, heart, smallCircles, flatnessDefect, fiveCubes, hexagonCube, ttAlign, FIVE_AXES, CUBE_SET_COLOURS, kaleidoscopeTriangles } from '../../src/app/roof-truncated-triangles.js';
 
 const PHI = (1 + Math.sqrt(5)) / 2, E = 1e-12;
 const sub = (a, b) => a.map((x, i) => x - b[i]);
@@ -159,4 +159,86 @@ test('the view: one pair + the heart by default; one at a time in each group, Co
   // the stack is drawn with its axis upright and seen a little from above
   const d = ttViewDir('stack');
   assert.ok(near(len(d), 1) && d[1] > 0.2 && d[1] < 0.5);
+});
+
+// the hexagons by cube (DICTO 2026-12-09: "less noisy"); study k-research studies/2026-12-09-frustruus-cube-dodeca (tension.py)
+const reflect = (p, n) => { const k = 2 * dot(p, n); return p.map((x, i) => x - k * n[i]); };
+const keepsSet = (P, n) => P.every((p) => P.some((q) => len(sub(reflect(p, n), q)) < 1e-9));
+
+test('the five cubes in the dodecahedron: 8 corners each, edge 2, every corner on exactly two; cube 1 = Euclid\'s (±1, ±1, ±1)', () => {
+  const C = fiveCubes();
+  assert.equal(C.length, 5);
+  for (const c of C) {
+    assert.equal(c.corners.length, 8); assert.equal(c.edges.length, 12); assert.equal(c.faceNormals.length, 3); assert.equal(c.diagonalNormals.length, 6);
+    for (const p of c.corners) assert.ok(V.some((v) => len(sub(v, p)) < 1e-9));
+    for (const [a, b] of c.edges) assert.ok(near(len(sub(a, b)), 2, 1e-9));
+  }
+  for (const v of V) assert.equal(C.filter((c) => c.corners.some((p) => len(sub(v, p)) < 1e-9)).length, 2);
+  for (const p of C[0].corners) assert.ok(p.every((x) => near(Math.abs(x), 1, 1e-12)));
+  // muted label colours, none a solid's app colour (D violet, I blue, C green, T red, O yellow)
+  assert.equal(new Set(CUBE_SET_COLOURS).size, 5);
+});
+
+test('the 30 diagonal hexagons = 5 × 6, the diagonal mirror planes of the five cubes; the 15 mirror hexagons = 5 × 3, their face-parallel mirrors', () => {
+  const H = irregularCentralHexagons(), C = fiveCubes();
+  const tally = { mirror: [0, 0, 0, 0, 0], diagonal: [0, 0, 0, 0, 0] };
+  for (const x of H) {
+    const c = hexagonCube(x);
+    assert.ok(c >= 0, `${x.kind} hexagon without a cube`);
+    tally[x.kind][c]++;
+    // the hexagon's plane is a mirror of its cube; a diagonal one is not a mirror of the dodecahedron, a mirror one is
+    assert.ok(keepsSet(C[c].corners, x.normal), 'a mirror of its cube');
+    assert.equal(keepsSet(V, x.normal), x.kind === 'mirror', `${x.kind}: mirror of the dodecahedron? ${x.kind === 'mirror'}`);
+    // exactly one cube has it as a mirror of this type
+    assert.equal(C.filter((k) => (x.kind === 'diagonal' ? k.diagonalNormals : k.faceNormals).some((n) => near(Math.abs(dot(n, x.normal)), 1, 1e-9))).length, 1);
+  }
+  assert.deepEqual(tally, { mirror: [3, 3, 3, 3, 3], diagonal: [6, 6, 6, 6, 6] });
+  // and every one of each cube's 6 diagonal and 3 face-parallel mirrors is one of the hexagons
+  for (const c of C) {
+    for (const n of c.diagonalNormals) assert.ok(H.some((x) => x.kind === 'diagonal' && near(Math.abs(dot(n, x.normal)), 1, 1e-9)));
+    for (const n of c.faceNormals) assert.ok(H.some((x) => x.kind === 'mirror' && near(Math.abs(dot(n, x.normal)), 1, 1e-9)));
+  }
+});
+
+test('Align: the edge-on counts of each kind along each candidate direction; the best direction is used', () => {
+  const H = irregularCentralHexagons();
+  const set = (kind, cube) => H.filter((x) => x.kind === kind && (cube === 'all' || hexagonCube(x) === cube));
+  const expect = {
+    diagonal: { one: [{ edge: 2, three: 3, five: 0, faceDiag: 1 }, 'three', 3, 6], all: [{ edge: 2, three: 6, five: 0, faceDiag: 1 }, 'three', 6, 30] },
+    mirror: { one: [{ edge: 2, three: 0, five: 1, faceDiag: 1 }, 'edge', 2, 3], all: [{ edge: 2, three: 3, five: 5, faceDiag: 1 }, 'five', 5, 15] },
+  };
+  for (const kind of ['diagonal', 'mirror']) {
+    for (let c = 0; c < 5; c++) { const a = ttAlign(set(kind, c), c), [counts, family, count, of] = expect[kind].one; assert.deepEqual([a.counts, a.family, a.count, a.of], [counts, family, count, of], `${kind} cube ${c + 1}`); }
+    const a = ttAlign(set(kind, 'all'), 'all'), [counts, family, count, of] = expect[kind].all;
+    assert.deepEqual([a.counts, a.family, a.count, a.of], [counts, family, count, of], `${kind} all five`);
+    // edge-on: the direction lies in exactly count of the planes
+    assert.equal(set(kind, 'all').filter((x) => near(dot(x.normal, a.dir), 0, 1e-9)).length, count);
+  }
+  assert.equal(FIVE_AXES.length, 6);
+  // defaults and exclusions: cube 1, Align off; Align excludes the stack and the axis view
+  const v = { ...TT_DEFAULTS };
+  assert.deepEqual([v.ttCubeSet, v.ttAlign], [0, false]);
+  ttToggle(v, 'ttAlong'); ttToggle(v, 'ttAlign');
+  assert.ok(v.ttAlign && !v.ttAlong && !v.ttStack);
+  ttToggle(v, 'ttStack');
+  assert.ok(v.ttStack && !v.ttAlign);
+});
+
+test('the kaleidoscope: 120 triangles, 10 per pentagon, all congruent (sides R, r, 1/φ of the pentagon of side 2/φ), their sides in the 15 mirror planes', () => {
+  const K = kaleidoscopeTriangles(), M = irregularCentralHexagons().filter((x) => x.kind === 'mirror').map((x) => x.normal);
+  assert.equal(K.length, 120);
+  const perFace = Array(12).fill(0); for (const k of K) perFace[k.face]++;
+  assert.deepEqual(perFace, Array(12).fill(10));
+  // pentagon of side s = 2/φ: circumradius s/(2 sin 36°), inradius s/(2 tan 36°), half side 1/φ; right angle at the midpoint
+  const s = 2 / PHI, a36 = Math.PI / 5, want = [1 / PHI, s / (2 * Math.tan(a36)), s / (2 * Math.sin(a36))];
+  for (const { polygon: [c, v, m] } of K) {
+    const got = [len(sub(v, m)), len(sub(c, m)), len(sub(c, v))];
+    got.forEach((x, i) => assert.ok(near(x, want[i], 1e-12), `side ${i}: ${x} vs ${want[i]}`));
+    assert.ok(near(dot(sub(c, m), sub(v, m)), 0, 1e-12), 'right angle at the edge midpoint');
+    // centre–corner and centre–midpoint lie in mirror planes through the centre of the solid
+    for (const p of [v, m]) assert.ok(M.some((n) => near(dot(n, c), 0, 1e-12) && near(dot(n, p), 0, 1e-12)), 'a side in a mirror plane');
+  }
+  // the five-fold axes are the pentagons' centre directions; Align on all 15 mirror hexagons: a five-fold axis, 5 planes edge-on
+  const F = dodecaPentagons().map((f) => { const c = f.reduce((q, p) => q.map((x, i) => x + p[i] / 5), [0, 0, 0]); return c.map((x) => x / len(c)); });
+  for (const a of FIVE_AXES) assert.equal(F.filter((c) => near(Math.abs(dot(a, c)), 1, 1e-12)).length, 2);
 });
