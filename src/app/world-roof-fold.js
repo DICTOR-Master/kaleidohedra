@@ -657,7 +657,7 @@ export function createRoofFoldWorld({ scene, onChange = () => {}, showHudPrompt 
   addPanelMinimiser(panel, 'roof-fold');
   const pieceSelect = panel.querySelector('[data-select="piece"]');
   const modeSelect = panel.querySelector('[data-select="mode"]');
-  const optionsRow = panel.querySelector('.w4d-options:not(.rf-tt-options)');
+  const optionsRow = panel.querySelector('.w4d-options:not(.rf-tt-options):not(.rf-pq-options)');
   const patternRow = panel.querySelector('.rf-pattern-row');
   const patternSelect = panel.querySelector('[data-select="pattern"]');
   const roofRow = panel.querySelector('.rf-roof-row'), roofInput = roofRow.querySelector('input'), roofCaption = panel.querySelector('.rf-roof-caption');
