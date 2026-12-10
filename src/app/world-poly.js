@@ -67,6 +67,7 @@ const fullCageOf = (nodes) => (nodes.length ? FULLERENE_CAGE_KEYS.find((c) => no
 // a placement of `sb` on face fa of `sa` is a true contact (same colour, marks lined up), for each family's pieces
 // the hexagon to hexagon flip is a true contact too (DICTO 2026-12-06: the true flip first, the turned look-alike dropped)
 import { isHexFlip } from '../krp-core/src/polyhedra/hepta-flip-contact.js';
+import { placedCorners } from '../krp-core/src/polyhedra/penta-die-contacts.js';
 // Verified placements (DICTO 2026-12-06): in these families Best fits and face attach offer only placements from the verified build (body,
 // flips, shell 1), as relative poses between neighbouring pieces of the family's programmed builds (krp-core truePlacements.js).
 import { verifiedPoseTable, isVerifiedPlacement } from '../krp-core/src/assembly/truePlacements.js';
@@ -471,8 +472,7 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
   let bestState = { key: '', slots: [], glow: new Map(), busy: false };
   // Penta-die heptahedra (DICTO 2026-12-05): a placement of `shape` on face fi of node n is a true die contact (same colour, marks lined up)
   // rank 0: a true contact (colours and marks, or the flip); rank 1: another placement of the verified build (a shell copy); else not offered
-  const pentaDieTrueFit = (n, fi, shape, position, quaternion) => (trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, POLYHEDRA[shape], position, quaternion) ? 0
-    : isVerified(n.shape, n.transform.position, n.transform.quaternion, shape, position, quaternion) ? 1 : false);
+  const pentaDieTrueFit = (n, fi, shape, position, quaternion) => (perfectPlacement(n, fi, shape, position, quaternion) ? 0 : false);
   function bestHints() {
     const key = JSON.stringify([chosen, nodes.map((n) => [n.shape, n.transform])]);
     if (bestState.key !== key && !bestState.busy) {
@@ -832,11 +832,29 @@ export function createPolyWorld({ scene, colorOf, getMaterial, onChange = () => 
     const spec = POLYHEDRA[id], mine = placedSolid(spec, position, quaternion), convex = isConvex(spec);
     return nodes.some((x) => !(convex && isConvex(POLYHEDRA[x.shape])) && solidsOverlap(placedOf(x), mine));
   };
-  // Only valid placements from a heptahedra piece with true contacts (DICTO 2026-12-11: "they should only offer valid pieces for
-  // placement"): a true contact (one colour, marks lined up), the hexagon flip, or a placement of a verified build. No look-alikes, so
-  // the picker lists only the pieces that have one, and attaching or turning never falls back to a fitting look-alike.
-  const validPlacement = (n, fi, id) => (o) => trueContact(POLYHEDRA[n.shape], n.transform.position, n.transform.quaternion, fi, POLYHEDRA[id], o.position.toArray(), o.quaternion.toArray())
-    || isVerified(n.shape, n.transform.position, n.transform.quaternion, id, o.position.toArray(), o.quaternion.toArray());
+  // The placement rule for heptahedra pieces with true contacts (DICTO 2026-12-11: "follow penta-die rules for all heptahedra ... offers
+  // only perfect placement"; "alignment of longest axes to centre and color matching"; "flips offer when two conditions are met"): a
+  // placement is offered only when (1) the colours match face to face (a pentagon: one colour with the marks lined up; the hexagon: the
+  // exact flip; a triangle pit wall takes nothing) and (2) the new piece's axis, from its kept corner O (corner 0) through its
+  // hexagon's centre, passes through the build's centre (the first piece's O). No look-alikes and no fallback: the picker lists only
+  // pieces with such a placement, and attaching or turning takes only those.
+  const axisPoints = (spec, p, q) => { const P = placedCorners(spec, p, q), h = spec.faces.find((f) => f.length === 6);
+    return [P[0], h.reduce((a, i) => a.map((x, k) => x + P[i][k] / h.length), [0, 0, 0]), P]; };
+  const buildCentre = () => placedCorners(POLYHEDRA[nodes[0].shape], nodes[0].transform.position, nodes[0].transform.quaternion)[0];
+  const centred = (spec, p, q) => {
+    const [O, H, P] = axisPoints(spec, p, q), C = buildCentre(), u = H.map((x, k) => x - O[k]), w = C.map((x, k) => x - O[k]);
+    const cr = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]];
+    const size = Math.max(...P.map((v) => Math.hypot(v[0] - O[0], v[1] - O[1], v[2] - O[2])));
+    return Math.hypot(...cr) / Math.hypot(...u) < 1e-5 * size;
+  };
+  const coloursMatch = (n, fi, id, p, q) => {
+    const sa = POLYHEDRA[n.shape], sb = POLYHEDRA[id], k = sa.faces[fi].length;
+    if (k === 6) return isHexFlip(sa, n.transform.position, n.transform.quaternion, fi, sb, p, q);
+    if (k === 5) return trueContact(sa, n.transform.position, n.transform.quaternion, fi, sb, p, q);
+    return false;   // a triangle is a pit wall: it stays open (every centred pit placement overlaps the verified build: tested on C60, TI, PH, Penta-die)
+  };
+  const perfectPlacement = (n, fi, id, p, q) => hasTrueContacts(POLYHEDRA[id]) && coloursMatch(n, fi, id, p, q) && centred(POLYHEDRA[id], p, q);
+  const validPlacement = (n, fi, id) => (o) => perfectPlacement(n, fi, id, o.position.toArray(), o.quaternion.toArray());
   const cleanOptions = (id, n, fi) => {
     const incoming = fittingFaces(id, n, fi);
     const opts = incoming.length ? faceAttachOptions(POLYHEDRA[n.shape], fi, matrixOf(n), POLYHEDRA[id], incoming).filter((o) => !clashes(id, o.position.toArray(), o.quaternion.toArray())) : [];
