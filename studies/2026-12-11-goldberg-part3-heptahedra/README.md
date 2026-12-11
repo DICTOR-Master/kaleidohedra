@@ -36,8 +36,8 @@ checking and drafting with Claude (Anthropic).
 > prism and its point reflection fill the hexagonal prism, which tiles by its lattice (HexData.fillsSpace, the 6-I
 > pattern of Part II). Volume by three triangular prisms fanned from one corner.
 > Proved so far: 7-I, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
-> Next: the prisms 7-II to 7-IX (types 2-9: their tilings need 3, 4, 6 or 8 copies per lattice cell, so no single
-> hexagon of two copies; each needs its own cell argument).
+> Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
+> hexagon of two copies does it; each needs its own cell argument).
 
 ## Points to settle
 
