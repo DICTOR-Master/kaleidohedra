@@ -1,0 +1,406 @@
+{
+ "source": "M. Goldberg, On the space-filling heptahedra, Geom. Dedicata 7 (1978) 175-184 (received 9 Nov 1976)",
+ "rows": [
+  {
+   "sym": "7-I",
+   "name": "Pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "based on pentagon of Type 1 [Kershner 1968]",
+   "pentagon": "A + B + C = 2π"
+  },
+  {
+   "sym": "7-II",
+   "name": "Pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "based on pentagon of Type 2 [Kershner 1968]",
+   "pentagon": "A + B + D = 2π; a = d"
+  },
+  {
+   "sym": "7-III",
+   "name": "Pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "based on pentagon of Type 3 [Kershner 1968]",
+   "pentagon": "A = C = D = 2π/3; a = b, d = c + e"
+  },
+  {
+   "sym": "7-IV",
+   "name": "Pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "based on pentagon of Type 4 [Kershner 1968]",
+   "pentagon": "A = C = π/2; a = b, c = d"
+  },
+  {
+   "sym": "7-V",
+   "name": "Pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "based on pentagon of Type 5 [Kershner 1968]",
+   "pentagon": "A = π/3, C = 2π/3; a = b, c = d"
+  },
+  {
+   "sym": "7-VI",
+   "name": "Pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "based on pentagon of Type 6 [Kershner 1968]",
+   "pentagon": "A + B + D = 2π, A = 2C; a = b = e, c = d (R. B. Kershner)"
+  },
+  {
+   "sym": "7-VII",
+   "name": "Pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "based on pentagon of Type 7 [Kershner 1968]",
+   "pentagon": "2B + C = 2D + A = 2π; a = b = c = d (R. B. Kershner)"
+  },
+  {
+   "sym": "7-VIII",
+   "name": "Pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "based on pentagon of Type 8 [Kershner 1968]",
+   "pentagon": "2A + B = 2D + C = 2π; a = b = c = d (R. B. Kershner)"
+  },
+  {
+   "sym": "7-IX",
+   "name": "Pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "based on pentagon of Type 9 [Kershner 1968; Schattschneider, James]",
+   "pentagon": "E = π/2, A = π − D, B = (π + D)/2, C = π − D/2; e = a = d + b (Richard E. James, III)"
+  },
+  {
+   "sym": "7-I-s",
+   "name": "Truncated pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "1/2 of the pentagonal prism on a symmetric pentagon of Type 1"
+  },
+  {
+   "sym": "7-II-s",
+   "name": "Truncated pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "1/2 of the pentagonal prism on a symmetric pentagon of Type 2"
+  },
+  {
+   "sym": "7-III-s",
+   "name": "Truncated pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "1/2 of the pentagonal prism on a symmetric pentagon of Type 3"
+  },
+  {
+   "sym": "7-IV-s",
+   "name": "Truncated pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "1/2 of the pentagonal prism on a symmetric pentagon of Type 4"
+  },
+  {
+   "sym": "7-IX-s",
+   "name": "Truncated pentagonal prism (right or inclined)",
+   "F": 23,
+   "edges": 15,
+   "how": "1/2 of the pentagonal prism on a symmetric pentagon of Type 9"
+  },
+  {
+   "sym": "7-II-s-0",
+   "name": "Truncated pentagonal prism",
+   "F": 24,
+   "edges": 14,
+   "how": "1/2 of the pentagonal prism on a symmetric pentagon of Type 2; eliminate one edge"
+  },
+  {
+   "sym": "7-III-s-0",
+   "name": "Truncated pentagonal prism",
+   "F": 24,
+   "edges": 14,
+   "how": "1/2 of the pentagonal prism on a symmetric pentagon of Type 3; eliminate one edge"
+  },
+  {
+   "sym": "7-IX-s-0",
+   "name": "Truncated pentagonal prism",
+   "F": 24,
+   "edges": 14,
+   "how": "1/2 of the pentagonal prism on a symmetric pentagon of Type 9; eliminate one edge"
+  },
+  {
+   "sym": "7-X",
+   "name": "Ungulated pentagonal prism",
+   "F": 20,
+   "edges": 15,
+   "how": "1/2 of pentagonal prism"
+  },
+  {
+   "sym": "7-X-0",
+   "name": "Ungulated pentagonal prism",
+   "F": 22,
+   "edges": 14,
+   "how": "1/2 of pentagonal prism"
+  },
+  {
+   "sym": "7-XI",
+   "name": "Truncated hexagonal prism",
+   "F": 11,
+   "edges": 15,
+   "how": "1/2 of hexagonal prism"
+  },
+  {
+   "sym": "7-XII",
+   "name": "Ungula of hexagonal prism",
+   "F": 23,
+   "edges": 15,
+   "how": "1/2 of hexagonal prism"
+  },
+  {
+   "sym": "7-XII-0",
+   "name": "Ungula of hexagonal prism",
+   "F": 30,
+   "edges": 13,
+   "how": "1/2 of hexagonal prism"
+  },
+  {
+   "sym": "7-XIII",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 36,
+   "edges": 13,
+   "how": "1/3 of skewed double bee-cell"
+  },
+  {
+   "sym": "7-XIII-0",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 44,
+   "edges": 11,
+   "how": "1/3 of skewed double bee-cell, 1/2 of space-filling octahedron"
+  },
+  {
+   "sym": "7-XIV",
+   "name": "Three-fold truncation of triangular prism",
+   "F": 18,
+   "edges": 13,
+   "how": "1/4 of double rhombic dodecahedron (augmented diamond-seven)"
+  },
+  {
+   "sym": "7-XIV-0",
+   "name": "Three-fold truncation of triangular prism",
+   "F": 44,
+   "edges": 11,
+   "how": "1/4 of double rhombic honeycomb (diamond-seven)"
+  },
+  {
+   "sym": "7-XV",
+   "name": "Three-fold truncation of triangular prism",
+   "F": 22,
+   "edges": 14,
+   "how": "1/2 of rhombic honeycomb"
+  },
+  {
+   "sym": "7-XV-0",
+   "name": "Three-fold truncation of triangular prism",
+   "F": 44,
+   "edges": 11,
+   "how": "1/2 of rhombic honeycomb"
+  },
+  {
+   "sym": "7-XVI",
+   "name": "Ungulated symmetric quadrilateral prism",
+   "F": 12,
+   "edges": 15,
+   "how": "1/2 of symmetric quadrilateral prism"
+  },
+  {
+   "sym": "7-XVII",
+   "name": "Ungulated triangular pyramid",
+   "F": 12,
+   "edges": 15,
+   "how": "1/2 of rhombohedron"
+  },
+  {
+   "sym": "7-XVIII",
+   "name": "Three-fold truncation of triangular prism",
+   "F": 18,
+   "edges": 13,
+   "how": "1/4 of unsymmetric dodecahedron"
+  },
+  {
+   "sym": "7-XVIII-0",
+   "name": "(as 7-XVIII)",
+   "F": 44,
+   "edges": 11,
+   "how": "(1/4 of unsymmetric dodecahedron)"
+  },
+  {
+   "sym": "7-XIX",
+   "name": "Three-fold truncation of triangular prism",
+   "F": 13,
+   "edges": 15,
+   "how": "1/2 of skewed square honeycomb"
+  },
+  {
+   "sym": "7-XX",
+   "name": "Doubly truncated rectangular prism",
+   "F": 23,
+   "edges": 15,
+   "how": "1/2 of rectangular honeycomb"
+  },
+  {
+   "sym": "7-XX-0",
+   "name": "Doubly truncated rectangular prism",
+   "F": 30,
+   "edges": 13,
+   "how": "1/2 of rectangular honeycomb"
+  },
+  {
+   "sym": "7-XXI",
+   "name": "Truncated pentagonal pyramid",
+   "F": 23,
+   "edges": 15,
+   "how": "1/12 of truncated octahedron"
+  },
+  {
+   "sym": "7-XXII",
+   "name": "Doubly truncated quadrilateral pyramid",
+   "F": 20,
+   "edges": 15,
+   "how": "1/8 of 14-faced truncated octahedron"
+  },
+  {
+   "sym": "7-XXII-0",
+   "name": "Doubly truncated quadrilateral pyramid",
+   "F": 28,
+   "edges": 14,
+   "how": "1/8 of 14-faced truncated octahedron"
+  },
+  {
+   "sym": "7-XXIII",
+   "name": "Triply truncated triangular pyramid",
+   "F": 29,
+   "edges": 13,
+   "how": "singular, 1/4 of ten-of-diamonds"
+  },
+  {
+   "sym": "7-XXIV",
+   "name": "Triply truncated quadrilateral prism",
+   "F": 43,
+   "edges": 11,
+   "how": "singular, 1/2 of ten-of-diamonds"
+  },
+  {
+   "sym": "7-XXV",
+   "name": "Triply truncated triangular prism",
+   "F": 30,
+   "edges": 14,
+   "how": "infinite family, 1/2 of 7-XIV-0"
+  },
+  {
+   "sym": "7-XXVI",
+   "name": "Triply truncated triangular prism",
+   "F": 25,
+   "edges": 15,
+   "how": "infinite family, 1/2 of 7-XIV"
+  },
+  {
+   "sym": "7-XXVII",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 42,
+   "edges": 12,
+   "how": "1/8 of square prism"
+  },
+  {
+   "sym": "7-XXVII-1",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 28,
+   "edges": 14,
+   "how": "add quadrilateral prism to base of 7-XXVII"
+  },
+  {
+   "sym": "7-XXVIII",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 42,
+   "edges": 12,
+   "how": "1/12 of regular hexagonal prism"
+  },
+  {
+   "sym": "7-XXVIII-1",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 28,
+   "edges": 14,
+   "how": "add quadrilateral prism to base of 7-XXVIII"
+  },
+  {
+   "sym": "7-XXIX",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 42,
+   "edges": 12,
+   "how": "1/6 of equilateral triangular prism"
+  },
+  {
+   "sym": "7-XXIX-1",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 28,
+   "edges": 14,
+   "how": "add quadrilateral prism to base of 7-XXIX"
+  },
+  {
+   "sym": "7-XXX",
+   "name": "Truncated hexagonal prism",
+   "F": 11,
+   "edges": 15,
+   "how": "1/3 of inclined prism of regular hexagonal section"
+  },
+  {
+   "sym": "7-XXXI",
+   "name": "Truncated hexagonal prism",
+   "F": 11,
+   "edges": 15,
+   "how": "1/2 of 7-XXX"
+  },
+  {
+   "sym": "7-XXXII",
+   "name": "Hexagonal prismatoid",
+   "F": 18,
+   "edges": 13,
+   "how": "1/2 of pencil cube"
+  },
+  {
+   "sym": "7-XXXIII",
+   "name": "Ungula of hexagonal prismatoid",
+   "F": 22,
+   "edges": 14,
+   "how": "1/4 of pencil cube"
+  },
+  {
+   "sym": "7-XXXIV",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 36,
+   "edges": 13,
+   "how": "1/8 of pencil cube"
+  },
+  {
+   "sym": "7-XXXIV-1",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 36,
+   "edges": 13,
+   "how": "1/4 of capped quadrilateral prism"
+  },
+  {
+   "sym": "7-XXXIV-2",
+   "name": "Doubly truncated quadrilateral prism",
+   "F": 36,
+   "edges": 13,
+   "how": "1/4 of capped quadrilateral prism"
+  },
+  {
+   "sym": "7-XXXV",
+   "name": "Truncated quadrilateral prism",
+   "F": 40,
+   "edges": 12,
+   "how": "1/4 of pencil cube"
+  }
+ ]
+}
