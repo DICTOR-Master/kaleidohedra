@@ -81,12 +81,18 @@ checking and drafting with Claude (Anthropic).
 > planes for near ones; scripts/gen_aug.py generates and checks the table); volume 1 + g (five tetrahedra on the
 > corners) is a quarter of the covolume. The half-turn about the z-axis halves it by every plane through the axis
 > (7-XXVI, all t; Goldberg's |t| < 2/g is the five-face range).
+> lean/Hepta7XXVII.lean (built, standard axioms; no certificate): 7-XXVII and 7-XXVII-1 for every 0 <= f <= 1/2, g >= 0,
+> H > 0. The square prism [-1,1]^2 x [-H-g, H+g] is cut through its centre into 8 pieces (the pinwheel of the square at
+> fraction f carried to the centre, its quarter-turns, their half-turns about the x-axis; g = the quadrilateral prism
+> under the base). Far lattice translates: coordinate planes (one box lemma); the 28 pairs inside a prism: planes
+> through the centre with normals polynomial in f (scripts/gen_pin.py); volume 1 + g from seven cone tetrahedra; height
+> H by the stretch along z, which commutes with the 8 motions. The division holds exactly for 0 < f <= 1/2 (f = 1/2
+> drops a face); the proof covers 0 <= f <= 1/2.
 > Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XIX,
-> 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1,
-> 7-XXXIV-2, 7-XXXV (29 of the 56 symbols).
+> 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXXII, 7-XXXIII, 7-XXXIV,
+> 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (31 of the 56 symbols).
 > Still open: the pentagonal prisms 7-II to 7-IX and their -s, -s-0 halves; 7-XIII, 7-XIII-0, 7-XXVIII, 7-XXVIII-1,
-> 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI (hexagonal symmetry, irrational coordinates: the certificate machinery is rational); 7-XXVII,
-> 7-XXVII-1 (pinwheel of the square prism); 7-XVIII, 7-XVIII-0 (no construction yet).
+> 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI (hexagonal symmetry, irrational coordinates: the certificate machinery is rational); 7-XVIII, 7-XVIII-0 (no construction yet).
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
