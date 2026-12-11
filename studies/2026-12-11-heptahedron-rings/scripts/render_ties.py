@@ -3,6 +3,9 @@
 # the ring pulled into a sharp triangle) and B1NR (three ties per ring, one at the middle of each shared side; the free
 # corners stay round). Same layout as render_rings.py (120 rings of side 1/2, a cut face = 4 rings). The solid is convex, so a
 # face is wholly in front or wholly behind: rings and tie heads are drawn over the shaded front faces.
+# B1NR corrected (DICTO 11 Dec: "three connections per ring, not three zip ties"): each ring spans the midpoints of its
+# grid triangle and is joined tip to tip to its three neighbours (one connection at each grid-edge midpoint); open gaps round
+# every grid point (V − E + F = 2: 62 gaps). With the same rings the B1NR build is twice as large across as the six-tie build.
 # Usage (compute host): LOGO=<dicto-logo.png> python3 render_ties.py <outdir>. With Claude (Anthropic).
 import os, sys, math, numpy as np
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
@@ -34,7 +37,8 @@ def rounded(P, k):
         codes += ([Path.MOVETO] if not codes else [Path.LINETO]) + [Path.CURVE3, Path.CURVE3]
     verts.append(verts[0]); codes.append(Path.CLOSEPOLY); return Path(verts, codes)
 STYLE = {'six': dict(k=0.10, ts=(0.25, 0.75), shrink=0.035, title='six ties per ring (two per side): 120 rings, 360 ties'),
-         'b1nr': dict(k=0.30, ts=(0.5,), shrink=0.06, title='B1NR, three ties per ring (one per side): 120 rings, 180 ties')}
+         'b1nr': dict(k=0.14, ts=(), tips=True, shrink=0.0, mid=True,
+                      title='B1NR, three connections per ring, tip to tip: 120 rings, 180 connections, 62 open gaps')}
 FACE, CUT, RING, TIE, EDGE = np.array([0.85, 0.66, 0.2]), np.array([0.95, 0.85, 0.55]), '#f7f7f2', '#111111', '#1c1c1c'
 for name, st in STYLE.items():
     fig, axs = plt.subplots(1, 2, figsize=(12, 6.3), dpi=160)
@@ -48,6 +52,7 @@ for name, st in STYLE.items():
             for T in rings:
                 ax.add_patch(Polygon(pr(T), closed=True, fc=np.clip(base, 0, 1), ec='none', zorder=1))
             for T in rings:
+                if st.get('mid'): T = [(T[m] + T[(m + 1) % 3]) / 2 for m in range(3)]   # B1NR: the ring spans the midpoints
                 c3 = sum(T) / 3; Ti = [c3 + (p - c3) * (1 - st['shrink']) for p in T]
                 ax.add_patch(PathPatch(rounded(pr(Ti), st['k']), fc='none', ec=RING, lw=2.2, zorder=2, capstyle='round'))
                 ax.add_patch(PathPatch(rounded(pr(Ti), st['k']), fc='none', ec='#5a5a52', lw=0.5, zorder=3))
@@ -55,6 +60,8 @@ for name, st in STYLE.items():
                     a, b = Ti[m], Ti[(m + 1) % 3]
                     for t in st['ts']:
                         p = pr([a + (b - a) * t])[0]; ax.plot(*p, marker='s', ms=2.2, color=TIE, zorder=4)
+                if st.get('tips'):
+                    for p in pr(Ti): ax.plot(*p, marker='s', ms=2.4, color=TIE, zorder=4)
         ax.set_aspect('equal'); ax.autoscale_view(); ax.axis('off'); ax.set_title(vt, fontsize=10)
     fig.suptitle(f'Simplest DICTO heptahedron in security rings, {st["title"]}', fontsize=10)
     if LOGO:
