@@ -1,0 +1,13 @@
+# The simplest DICTO heptahedron in security rings (11 December 2026)
+
+DICTO 11 Dec 2026: "render only simplest type first, caps on all faces, scale of four security ring triangles at the face of the
+amputations". The heptahedron of #126 from a regular tetrahedron (edge 3; three corners cut off by a third, the fourth kept), with
+a PET-bottle-cap security ring laid as a triangle of side 1/2 over every face, so each cut face is 4 rings.
+
+Counts (scripts/render_rings.py, checked in the script): the three faces at the kept corner 28 rings each (a triangle of side 3
+less two corner triangles of side 1: 36 − 8), the base hexagon 24 (36 − 12), the three cut faces 4 each: **120 rings**.
+
+Render: figures/heptahedron-rings.png (z-buffer renderer of studies/2026-10-31-hexoct-ring-build; gold faces, cut faces light,
+ring sides drawn thin). Copy in the reading folder: RENDER-heptahedron-rings-1112.png. Ties not drawn (to confirm with DICTO:
+B1NR three points per ring, or two per shared side as in the HexOct ring build).
+With Claude (Anthropic).
