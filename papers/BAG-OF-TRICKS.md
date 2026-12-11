@@ -67,3 +67,18 @@ Gram matrices of (A-O, B-O, C-O) agree up to a simultaneous permutation. Compute
 rounding float distances: rounding after a frame rotation split equal values (DICTO FCC 12 -> 16 at 7 digits). Also: before applying a
 named map (shear, Bain stretch) to a built structure, CHECK the map does what it is named for on that structure (neighbours onto the target
 lattice; bcc has 8 + 6 neighbours) - a frame mix-up voided a whole table (studies/2026-12-07-parallelohedra-map/scripts/exact_*.py).
+
+## Generated parametric separation table (Goldberg Part III, 12 Dec 2026)
+To prove in Lean that a parametric solid P(g) tiles space (for every value of the parameters, not one rational
+member), use `tiling_of_cells` with explicit motions and a lattice, and close every overlap by a separating plane:
+1. List the facets of P(g) once as inequalities with g-independent normals and offsets affine in g (`augDS_ineq`,
+   `gab_ineq`); prove them from the corners by `hull_inner_le`.
+2. Far lattice vectors: a coordinate plane (piece boxes; split on the integer lattice coordinates by `omega`).
+3. Near vectors: a generator (scripts/gen_aug.py) finds for every pair (k, k', x) a facet normal of either piece and
+   an affine offset valid at g = 0 and on the slopes, and writes one Lean branch per case; every inequality is
+   closed by `linarith` from the facets (LP duality: a supported plane is a nonnegative combination of facets).
+4. Covering for free: volume >= covolume (pieces on the corners, a.e. disjoint by planes) and `tiling_of_cells`.
+Inserting a slab (Goldberg's augmentation) keeps the motions if each fixes the slab direction: copy k moves by g l_k,
+the lattice is stretched by 1 + g. Pitfalls met: invert lattice coordinates exactly (check the inversion on a box);
+`ring` inside `first` does not fail (use `ring1`); simp can leave `1 + 1 = 2 ∨ g = 0`.
+First uses: studies/2026-12-11-goldberg-part3-heptahedra/lean/Hepta7XIX.lean (by hand), Hepta7XIV.lean (generated).
