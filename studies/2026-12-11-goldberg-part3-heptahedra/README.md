@@ -63,8 +63,17 @@ checking and drafting with Claude (Anthropic).
 > certified with copies under +- permutation matrices only (each pencil cube = the half and its point reflection;
 > scripts/gen_pencil.py), so the stretch along (1,1,1) (circulant) carries it to every lam. 7-XXXIII: every plane through
 > the axis (1,1,0) (half-turn (x,y,z) -> (y,x,-z)), member lam = 1. 7-XXXV: single shape, certificate (24 copies).
+> lean/Hepta7XXXIV.lean (built, standard axioms): 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2 for every t: the capped square prism
+> CP(L), L = 1 (half pencil cube), 2 and 4 (arms of Stein's 7-cube and 13-cube crosses), each with its own certificate
+> (scripts/gen_cp.py; the 13-cube cross lattice in a reduced basis), quartered by the planes through the axis in the
+> directions (1, t), (-t, 1) (quarter-turns, quadrants of (t x - y, x + t y); fillsSpace_inter_of_cover).
 > Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0,
-> 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXXII, 7-XXXIII, 7-XXXV.
+> 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV
+> (26 of the 56 symbols).
+> Still open: the pentagonal prisms 7-II to 7-IX and their -s, -s-0 halves; 7-XIII, 7-XIII-0, 7-XXVIII, 7-XXVIII-1,
+> 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI (hexagonal symmetry, irrational coordinates: the certificate machinery is rational);
+> 7-XIV and 7-XXVI (augmented diamond-seven, a slab of free width g); 7-XIX (gabled cells, three heights); 7-XXVII,
+> 7-XXVII-1 (pinwheel of the square prism); 7-XVIII, 7-XVIII-0 (no construction yet).
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
