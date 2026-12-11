@@ -18,8 +18,13 @@ checking and drafting with Claude (Anthropic).
 > 7-XI 7/15 (faces 6,6,4,4,4,3,3), 7-XII 7/15 (5,5,4,4,4,4,4), 7-XII-0 7/13, 7-X 7/15 (5,5,5,4,4,4,3)
 > (scripts/hexpieces.py, exact rationals; the 7-X slopes are in the 5 Dec study). lean/Hepta7XVI.lean now also has
 > `goldberg7XVII_fillsSpace` (the centre plane normal to a + b + e). Proved so far: 7-X, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII.
-> Next: 7-XX and 7-XX-0 (the nine-faced rectangular honeycomb cell must first be proved to fill space), 7-X-0 (the
-> symmetric type-3 pentagonal prism).
+> lean/HeptaCell.lean: the rectangular honeycomb cell (prism |x| ≤ a, |y| ≤ b, 0 ≤ z ≤ L under the rhombic cap
+> z + h(|x|/a + |y|/b) ≤ L + 2h; all a, b, h > 0, L ≥ 0) fills space: with its point reflection it tiles by the lattice
+> (2a,0,0), (0,2b,0), (a,b,2L+2h) (six slabs; every non-zero lattice vector moves one slab by its width; volume
+> ≥ 4ab(L+h) from the prism and six cap tetrahedra). Every plane through its axis halves it into space-fillers;
+> 7-XX (L > 0) and 7-XX-0 (L = 0) are the halves by x = 0 (scripts/cellpieces.py: 7/15 with faces 5,5,4,4,4,4,4;
+> 7/13 with faces 5,4,4,4,3,3,3). Proved so far: 7-X, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
+> Next: 7-X-0 (the symmetric type-3 pentagonal prism), then the prisms 7-I to 7-IX.
 
 ## Points to settle
 
