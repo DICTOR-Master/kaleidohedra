@@ -13609,6 +13609,9 @@
   ],
   "#42 The DICTO Sunstar": [
    "Hart wording (DICTO 10 Dec: 'and Hart hasn't proved it possible'): the tiling by dodecahedra and stellation 8 (Dogstar) — 'observed by Hart (1996, stated without proof); proved exactly in #42'."
+  ],
+  "80": [
+   "Table 1, truncated dodecahedron: the decimal is 1.443636 (exact (5179 − 2238√5)/121), not 1.443640 (found 11 Dec 2026 while proving the chains in Lean, dicto-geometry-lean Chains/TruncDodeca). Also: the Table 1 chains in Q and Q(√5) are now machine-checked (roadmap L5), as chains of the rule on solids."
   ]
  },
  "waiting": [
