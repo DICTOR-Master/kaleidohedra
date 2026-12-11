@@ -52,8 +52,11 @@ checking and drafting with Claude (Anthropic).
 > ten-of-diamonds through its axis) and 7-XXIII (the part z <= 1/2 of 7-XXIV), motions read off the 5 Dec ten-of-diamonds
 > tiling (scripts/gen_td.py). Corners and certificates exact (scripts/gen7XXI.py, gencert_core.py); 7-XXIII's check is
 > split by rows (24 copies).
-> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0, 7-XXI,
-> 7-XXII-0, 7-XXIII, 7-XXIV.
+> lean/Hepta7XIV0.lean (built, standard axioms; decide +kernel certificate): 7-XIV-0, the diamond-seven. Its half y >= 0
+> is Part II's 6-XX and the eight 6-XX copies pair up under y -> -y, so four diamond-sevens tile by the same BCC lattice
+> (scripts/gen_ds.py). 7-XXV for every t (indeed every plane through the axis): the half-turn about the z-axis.
+> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0,
+> 7-XXI, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV.
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
