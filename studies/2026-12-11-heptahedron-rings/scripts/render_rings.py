@@ -98,4 +98,5 @@ fig.suptitle(f'Simplest DICTO heptahedron in security rings: {total} rings (28 +
              f'24 on the base hexagon, 4 on each cut face)', fontsize=10)
 if LOGO:
     lg = plt.imread(LOGO); ax2 = fig.add_axes([0.9, 0.02, 0.08, 0.08]); ax2.imshow(lg); ax2.axis('off')
-fig.savefig(os.path.join(OUT, 'heptahedron-rings.png'), dpi=150, bbox_inches='tight'); print('FINAL ok')
+fig.savefig(os.path.join(OUT, 'heptahedron-rings.png'), dpi=150, bbox_inches='tight')
+print('FINAL ok' if total == 120 and os.path.exists(os.path.join(OUT, 'heptahedron-rings.png')) else 'FINAL FAIL')
