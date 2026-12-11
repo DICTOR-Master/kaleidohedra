@@ -30,8 +30,14 @@ checking and drafting with Claude (Anthropic).
 > pentagons + 1 quadrilateral + 3 triangles (scripts/splayed.py). Fills space for all s, t, u > 0: a tiling certificate
 > at s = t = u = 1 (scripts/gen7X0.py; 4 copies, lattice det 28, reach 1, 20 normals, 7 tetrahedra; decide +kernel)
 > carried by diag(s, t, u). Before any Palomar use this decide +kernel certificate must pass palomar_kcheck.sh.
-> Proved so far: 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
-> Next: the prisms 7-I to 7-IX (a prism over a plane tiler fills space; no general lemma in the library yet).
+> lean/Hepta7I.lean (built, axioms propext, Classical.choice, Quot.sound): 7-I, the prism (right or inclined) over
+> every Kershner type-1 pentagon (= every convex pentagon with two parallel sides), for all parameters. The pentagon and
+> its half-turn about the midpoint of the side between the parallel sides form a centrally symmetric hexagon; the
+> prism and its point reflection fill the hexagonal prism, which tiles by its lattice (HexData.fillsSpace, the 6-I
+> pattern of Part II). Volume by three triangular prisms fanned from one corner.
+> Proved so far: 7-I, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
+> Next: the prisms 7-II to 7-IX (types 2-9: their tilings need 3, 4, 6 or 8 copies per lattice cell, so no single
+> hexagon of two copies; each needs its own cell argument).
 
 ## Points to settle
 
