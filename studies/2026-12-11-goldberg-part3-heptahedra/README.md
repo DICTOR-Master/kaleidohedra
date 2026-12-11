@@ -67,12 +67,18 @@ checking and drafting with Claude (Anthropic).
 > CP(L), L = 1 (half pencil cube), 2 and 4 (arms of Stein's 7-cube and 13-cube crosses), each with its own certificate
 > (scripts/gen_cp.py; the 13-cube cross lattice in a reduced basis), quartered by the planes through the axis in the
 > directions (1, t), (-t, 1) (quarter-turns, quadrants of (t x - y, x + t y); fillsSpace_inter_of_cover).
-> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0,
-> 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV
-> (26 of the 56 symbols).
+> lean/Hepta7XIX.lean (built, standard axioms; no certificate): 7-XIX for every a > 0, g1, g2 >= 0. The crossed gabled
+> cell (square prism |x|, |y| <= 1, |z| <= a; top ridge (±1, 0, a + g1), bottom ridge (0, ±1, -a - g2)) and its half-turn
+> (x, y, z) -> (x, 1 - y, 2a + g1 - z) tile by the lattice (2,0,0), (0,2,0), (1,1,4a + g1 + g2): every two pieces are
+> separated by a coordinate plane or a gable plane (case table by the lattice coordinates; gab_ineq), and the volume
+> 8a + 2g1 + 2g2 (prism and two gable prisms) is half the covolume. The half-turn about the z-axis halves the cell by
+> every plane through the axis; 7-XIX is the plane x + y = 0 through two opposite lateral edges (10 corners).
+> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XIX, 7-XX,
+> 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV
+> (27 of the 56 symbols).
 > Still open: the pentagonal prisms 7-II to 7-IX and their -s, -s-0 halves; 7-XIII, 7-XIII-0, 7-XXVIII, 7-XXVIII-1,
 > 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI (hexagonal symmetry, irrational coordinates: the certificate machinery is rational);
-> 7-XIV and 7-XXVI (augmented diamond-seven, a slab of free width g); 7-XIX (gabled cells, three heights); 7-XXVII,
+> 7-XIV and 7-XXVI (augmented diamond-seven, a slab of free width g); 7-XXVII,
 > 7-XXVII-1 (pinwheel of the square prism); 7-XVIII, 7-XVIII-0 (no construction yet).
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
