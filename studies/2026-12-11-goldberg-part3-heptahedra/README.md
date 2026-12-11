@@ -46,7 +46,14 @@ checking and drafting with Claude (Anthropic).
 > edge midpoints), for all A, B, h > 0, L >= 0. The rhombic cell is the image of the square cell of HeptaCell under a
 > linear map; that tiling uses only I and -I, which commute with every linear map, so it carries over (tiles_map;
 > HeptaCell now exposes cell_isTiling). The mirror x = 0 halves it.
-> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
+> lean/Hepta7XXI.lean, lean/Hepta7XXIII.lean (built, standard axioms; decide +kernel certificates, so the three-kernel
+> gate applies before Palomar): the four single shapes. 7-XXI (1/12 of the truncated octahedron, cone x >= y, x >= z,
+> y + z >= 0; 12 tetrahedral rotations, BCC lattice) and 7-XXII-0 (1/8 of it, t = 1/2); 7-XXIV (half of the
+> ten-of-diamonds through its axis) and 7-XXIII (the part z <= 1/2 of 7-XXIV), motions read off the 5 Dec ten-of-diamonds
+> tiling (scripts/gen_td.py). Corners and certificates exact (scripts/gen7XXI.py, gencert_core.py); 7-XXIII's check is
+> split by rows (24 copies).
+> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0, 7-XXI,
+> 7-XXII-0, 7-XXIII, 7-XXIV.
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
