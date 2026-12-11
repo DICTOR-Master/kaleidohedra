@@ -35,9 +35,22 @@ checking and drafting with Claude (Anthropic).
 > its half-turn about the midpoint of the side between the parallel sides form a centrally symmetric hexagon; the
 > prism and its point reflection fill the hexagonal prism, which tiles by its lattice (HexData.fillsSpace, the 6-I
 > pattern of Part II). Volume by three triangular prisms fanned from one corner.
-> Proved so far: 7-I, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
+> lean/Hepta7Is.lean (built, standard axioms): 7-I-s. A symmetric type-1 pentagon is either a house (walls parallel;
+> 7-I-s = goldberg7X at shallow slopes, HeptaHex) or splayed (a wall parallel to the opposite roof side:
+> (-a,0), (a,0), (p,q), (0,r), (-p,q) with (p-a) r = q (2p-a)). The splayed prism with lateral (dx, 0, L) is a
+> goldberg7I, and the half-turn about its centre line along the mirror halves it by every plane through that line
+> (goldberg7Is_fillsSpace, every slope m; steep planes give the 7-X kind on this pentagon, 7-X-0 among them).
+> Inclination is across the mirror line only: no isometry exchanges the ends of a symmetric prism inclined along it.
+> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
+> Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
+> For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
+> R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
+> reflection in space). Translations and half-turns always lift (that is how 7-I is proved for every E); glides lift
+> only for e along or across their axis; 90-, 120- and 60-degree rotations never lift. Kershner's tilings of types 3 (p3),
+> 4 (p4) and 5 (p6), and of types 2, 7, 8, 9 (glides, for general e), therefore give no tiling of the inclined prism;
+> whether those inclined prisms fill space at all is not settled here.
 
 ## Points to settle
 
