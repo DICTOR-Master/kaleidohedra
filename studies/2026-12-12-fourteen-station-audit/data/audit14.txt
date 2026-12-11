@@ -1,0 +1,23 @@
+corner counts: {'I': 12, 'Cleo star tips': 20, 'D′': 20, 'ID': 30, 'OG': 102, 'rTI': 90, 'TI': 60, 'H': 80, 'jtI': 92, 'RT': 32, 'M': 32, 'I·φ³': 12, 'KS': 60}
+TI distinct squared norms 1  least squared distance 3/2 - sqrt(5)/2  R^2/dmin^2 = 9*sqrt(5)/8 + 29/8 = 6.1405764746872634085
+KS distinct squared norms 1  least squared distance 9/4 - sqrt(5)  R^2/dmin^2 = 20*sqrt(5) + 45 = 89.721359549995793928
+KS vs TI: invariants differ exactly: True
+DS corners 92  scale 2.1376158005668659049
+DS distinct squared norms 3 ['1.79989836726555', '1.89442719099992', '1.96352549156242']  ratios ['1.05251897854542', '1.09090909090909']
+jtI distinct squared norms 3 ['2.34549150281253', '2.44671797305315', '2.57827057593821']  ratios ['1.04315789254373', '1.0992453278328']
+DS vs jtI: ratio lists differ exactly: True
+TI Star vs KS*phi^-2: tips ON the boundary 0 (on extended face planes 0), tips at corners 0, station corners on the spike hull 0; margins 2.446e+00 2.452e+00 2.201e+00
+TI Star vs KS*phi^-1: tips ON the boundary 0 (on extended face planes 0), tips at corners 0, station corners on the spike hull 0; margins 2.189e+00 2.190e+00 1.953e+00
+TI Star vs KS*phi^0: tips ON the boundary 0 (on extended face planes 20), tips at corners 0, station corners on the spike hull 0; margins 1.763e+00 1.766e+00 1.552e+00
+TI Star vs KS*phi^1: tips ON the boundary 0 (on extended face planes 0), tips at corners 0, station corners on the spike hull 0; margins 1.075e+00 1.087e+00 9.029e-01
+TI Star vs KS*phi^2: tips ON the boundary 0 (on extended face planes 0), tips at corners 0, station corners on the spike hull 0; margins 3.835e-02 2.656e-01 1.469e-01
+TI Star vs KS*phi^3: tips ON the boundary 0 (on extended face planes 0), tips at corners 0, station corners on the spike hull 0; margins 1.155e+00 1.889e+00 1.846e+00
+TI Star vs KS*phi^4: tips ON the boundary 0 (on extended face planes 0), tips at corners 0, station corners on the spike hull 0; margins 3.600e+00 4.805e+00 4.594e+00
+TI Star vs DS*phi^-2: tips ON the boundary 0 (on extended face planes 20), tips at corners 0, station corners on the spike hull 0; margins 2.118e+00 2.267e+00 2.094e+00
+TI Star vs DS*phi^-1: tips ON the boundary 0 (on extended face planes 0), tips at corners 0, station corners on the spike hull 0; margins 1.809e+00 1.936e+00 1.780e+00
+TI Star vs DS*phi^0: tips ON the boundary 0 (on extended face planes 20), tips at corners 0, station corners on the spike hull 0; margins 1.309e+00 1.401e+00 1.273e+00
+TI Star vs DS*phi^1: tips ON the boundary 0 (on extended face planes 20), tips at corners 0, station corners on the spike hull 0; margins 5.000e-01 5.352e-01 4.514e-01
+TI Star vs DS*phi^2: tips ON the boundary 0 (on extended face planes 0), tips at corners 0, station corners on the spike hull 0; margins 6.910e-01 7.265e-01 6.570e-01
+TI Star vs DS*phi^3: tips ON the boundary 0 (on extended face planes 0), tips at corners 0, station corners on the spike hull 0; margins 2.809e+00 2.954e+00 2.671e+00
+TI Star vs DS*phi^4: tips ON the boundary 0 (on extended face planes 0), tips at corners 0, station corners on the spike hull 0; margins 6.236e+00 6.557e+00 5.929e+00
+FINAL ok

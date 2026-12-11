@@ -24,7 +24,22 @@ some tips lie on extended face planes of KS (k = 0) and DS (k = −2, 0, 1) but 
 boundary test (signed distance 0) is the right one and finds none. The statement holds with fourteen stations.
 
 ## 3. #54 Proposition 1 (the windows S_j ⊂ s·X ⊂ S_j+1): rerun (scripts/gnomon14.py, data/gnomon14.txt)
-Running (job audit14).
+Job gnomon14b, FINAL ok (13 nestings S_j ⊂ S_j+1 hold; 13 convex solids × 13 gaps). Exact in Q(sqrt5) wherever DS takes
+no part; the three DS windows at 70 digits (exact forms still to identify).
+- **24 windows** (12 stations: 23). **Every one is now a single scale at which s·X touches both neighbours**: the thin
+  shells and wide windows are gone, because both split steps are tight (D′ touches KS, OG touches DS).
+- Gone (13): the one-step gnomons D′ ⊂ s·D′ ⊂ ID and OG ⊂ s·OG ⊂ rTI; every window in the old gaps D′·φ³ → ID·φ³ and
+  OG·φ³ → rTI·φ³ (including 2·M to φ²·M and ID·s, s in [1 + √5, φ³)).
+- Kept (10, same gap and value): φ·ID and φ·OG between M and I·φ³; (φ³/3)·rTI, (φ³/3)·TI between M and I·φ³;
+  (φ³/3)·RT between I·φ³ and the Cleo star·φ³ (star test); (3/2 − √5/6)·jtI between RT and M; H, jtI, RT at
+  11/18 + 5√5/18 between M and I·φ³; rTI between ID·φ³ and OG·φ³.
+- New (14), exact values: in the gap D′·φ³ → KS·φ³ (each twice its value between M and I·φ³): ID and OG at 1 + √5,
+  rTI and TI at 4/3 + 2√5/3 = 2φ³/3, H, jtI, RT at 11/9 + 5√5/9, M at exactly 2, DS at 2.8240453183 (= 2φ³/3 to 70
+  digits); in KS·φ³ → ID·φ³: rTI and TI at 31/19 + 14√5/19; between M and I·φ³: KS at 1 + √5/2 = φ³/2, DS at
+  1.4120226592 (= φ³/3 to 70 digits); between RT and M: DS at 1.2811529494 (closed form not identified yet).
+- Shortest gnomon: 2 steps (jtI between RT and M; RT between M and I·φ³); no one-step gnomon remains.
+- Theorem A (the cycle's own stations as they are: only the whole turn is a gnomon) is unchanged; Proposition 1's
+  numbers and its sentence "down to a single step (D′ and OG in thin shells)" change.
 
 ## 4. Frustruus of the two Keystone steps (scripts/frust_ks.py, exact Q(sqrt5), FINAL ok)
 The method of study 2026-12-08-frustruus-additions (cycle12.py, frust_lib) on the new pairs; the published row D′ ⊂ ID

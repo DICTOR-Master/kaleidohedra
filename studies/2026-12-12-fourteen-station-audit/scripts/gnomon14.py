@@ -41,6 +41,15 @@ class MP:
     def __float__(s): return float(s.v)
     def __repr__(s): return mp.nstr(s.v, 30)
 
+# an exact Q5 meeting a 70-digit MP hands the operation to MP (only in the DS path)
+for _op in ('__add__', '__radd__', '__sub__', '__rsub__', '__mul__', '__rmul__', '__truediv__', '__lt__', '__le__', '__gt__', '__ge__', '__eq__'):
+    def _mk(op, orig):
+        def f(s, o):
+            if isinstance(o, MP): return getattr(MP(s), op)(o)
+            return orig(s, o)
+        return f
+    setattr(Q5, _op, _mk(_op, getattr(Q5, _op)))
+Q5.__hash__ = lambda s: hash((s.a, s.b))
 raw = json.load(open(ST + '2026-10-25-gnomon-shapes/stations-exact.json'))
 S = {k: [tuple(Q5(Fr(c[0]), Fr(c[1])) for c in p) for p in v] for k, v in raw.items()}
 S['KS'] = [tuple(Q5(Fr(c[0]), Fr(c[1])) for c in p) for p in json.load(open(ST + '2026-12-10-loose-step-dprime-id/data_keystone_exact.json'))['KS']]

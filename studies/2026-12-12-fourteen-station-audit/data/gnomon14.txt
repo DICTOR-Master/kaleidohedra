@@ -1,0 +1,34 @@
+facets: {'I': 20, 'Cleo star': 12, 'D′': 12, 'KS': 32, 'ID': 32, 'OG': 80, 'DS': 90, 'rTI': 92, 'TI': 32, 'H': 102, 'jtI': 90, 'RT': 30, 'M': 60, 'I·φ³': 20}
+PASS every nesting S_j ⊂ hull(S_j+1) holds (13 steps) [True, True, True, True, True, True, True, True, True, True, True, True, True]
+PASS windows computed for 13 convex solids × 13 gaps
+
+WINDOWS (14 stations): 24
+  KS     in M → I·φ³               s in [2.1180339887, 2.1180339887]  touching both  exact Q(sqrt5)  (10 steps)
+  ID     in M → I·φ³               s in [1.6180339887, 1.6180339887]  touching both  exact Q(sqrt5)  (9 steps)
+  ID     in D′·φ³ → KS·φ³          s in [3.2360679775, 3.2360679775]  touching both  exact Q(sqrt5)  (12 steps)
+  OG     in M → I·φ³               s in [1.6180339887, 1.6180339887]  touching both  exact Q(sqrt5)  (8 steps)
+  OG     in D′·φ³ → KS·φ³          s in [3.2360679775, 3.2360679775]  touching both  exact Q(sqrt5)  (11 steps)
+  DS     in RT → M                 s in [1.2811529494, 1.2811529494]  touching both  70 digits  (6 steps)
+  DS     in M → I·φ³               s in [1.4120226592, 1.4120226592]  touching both  70 digits  (7 steps)
+  DS     in D′·φ³ → KS·φ³          s in [2.8240453183, 2.8240453183]  touching both  70 digits  (10 steps)
+  rTI    in M → I·φ³               s in [1.4120226592, 1.4120226592]  touching both  exact Q(sqrt5)  (6 steps)
+  rTI    in D′·φ³ → KS·φ³          s in [2.8240453183, 2.8240453183]  touching both  exact Q(sqrt5)  (9 steps)
+  rTI    in KS·φ³ → ID·φ³          s in [3.2792079834, 3.2792079834]  touching both  exact Q(sqrt5)  (10 steps)
+  rTI    in ID·φ³ → OG·φ³          s in [3.6967233146, 3.6967233146]  touching both  exact Q(sqrt5)  (11 steps)
+  TI     in M → I·φ³               s in [1.4120226592, 1.4120226592]  touching both  exact Q(sqrt5)  (5 steps)
+  TI     in D′·φ³ → KS·φ³          s in [2.8240453183, 2.8240453183]  touching both  exact Q(sqrt5)  (8 steps)
+  TI     in KS·φ³ → ID·φ³          s in [3.2792079834, 3.2792079834]  touching both  exact Q(sqrt5)  (9 steps)
+  H      in M → I·φ³               s in [1.2322411049, 1.2322411049]  touching both  exact Q(sqrt5)  (4 steps)
+  H      in D′·φ³ → KS·φ³          s in [2.4644822097, 2.4644822097]  touching both  exact Q(sqrt5)  (7 steps)
+  jtI    in RT → M                 s in [1.1273220038, 1.1273220038]  touching both  exact Q(sqrt5)  (2 steps)
+  jtI    in M → I·φ³               s in [1.2322411049, 1.2322411049]  touching both  exact Q(sqrt5)  (3 steps)
+  jtI    in D′·φ³ → KS·φ³          s in [2.4644822097, 2.4644822097]  touching both  exact Q(sqrt5)  (6 steps)
+  RT     in M → I·φ³               s in [1.2322411049, 1.2322411049]  touching both  exact Q(sqrt5)  (2 steps)
+  RT     in I·φ³ → Cleo star·φ³    s in [1.4120226592, 1.4120226592]  touching both  exact Q(sqrt5)  (3 steps)
+  RT     in D′·φ³ → KS·φ³          s in [2.4644822097, 2.4644822097]  touching both  exact Q(sqrt5)  (5 steps)
+  M      in D′·φ³ → KS·φ³          s in [2.0000000000, 2.0000000000]  touching both  exact Q(sqrt5)  (4 steps)
+
+12-station windows: 23 ; kept with the same gap: 10
+  gone: [('D′', 'D′ → ID'), ('H', 'D′·φ³ → ID·φ³'), ('ID', 'D′·φ³ → ID·φ³'), ('M', 'D′·φ³ → ID·φ³'), ('OG', 'D′·φ³ → ID·φ³'), ('OG', 'OG → rTI'), ('RT', 'D′·φ³ → ID·φ³'), ('TI', 'D′·φ³ → ID·φ³'), ('TI', 'OG·φ³ → rTI·φ³'), ('jtI', 'D′·φ³ → ID·φ³'), ('jtI', 'OG·φ³ → rTI·φ³'), ('rTI', 'D′·φ³ → ID·φ³'), ('rTI', 'OG·φ³ → rTI·φ³')]
+  new: [('DS', 'D′·φ³ → KS·φ³'), ('DS', 'M → I·φ³'), ('DS', 'RT → M'), ('H', 'D′·φ³ → KS·φ³'), ('ID', 'D′·φ³ → KS·φ³'), ('KS', 'M → I·φ³'), ('M', 'D′·φ³ → KS·φ³'), ('OG', 'D′·φ³ → KS·φ³'), ('RT', 'D′·φ³ → KS·φ³'), ('TI', 'D′·φ³ → KS·φ³'), ('TI', 'KS·φ³ → ID·φ³'), ('jtI', 'D′·φ³ → KS·φ³'), ('rTI', 'D′·φ³ → KS·φ³'), ('rTI', 'KS·φ³ → ID·φ³')]
+FINAL ok
