@@ -11,3 +11,10 @@ Render: figures/heptahedron-rings.png (z-buffer renderer of studies/2026-10-31-h
 ring sides drawn thin). Copy in the reading folder: RENDER-heptahedron-rings-1112.png. Ties not drawn (to confirm with DICTO:
 B1NR three points per ring, or two per shared side as in the HexOct ring build).
 With Claude (Anthropic).
+
+## The five Platonic solids (DICTO 11 Dec: "more interested in the platonic solids initially", option 2)
+Every DICTO heptahedron is an affine image of the regular one, so the heptahedra of the five #126 Platonic bodies (cone from the
+centre over each face, squares and pentagons split at their centres) take the same 120-ring layout; only the ring shapes change.
+Ring sides against the mean side s, and ring angles (scripts/platonic_rings.py, float; platonic-rings.json per face):
+dodecahedron 0.76–1.26 s, 37°–90°; icosahedron 0.98–1.03 s, 58°–63° (almost no strain); cube 0.65–1.29 s, 35°–90°;
+tetrahedron 0.77–1.26 s, 35°–109°; octahedron 0.84–1.19 s, 45°–90°. Renders: figures/platonic-rings-b1nr.png, -six.png.

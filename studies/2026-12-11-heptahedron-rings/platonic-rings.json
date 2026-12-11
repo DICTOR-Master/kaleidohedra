@@ -1,0 +1,257 @@
+[
+ {
+  "solid": "dodecahedron",
+  "side_min": 0.7619682247390747,
+  "side_max": 1.2551736511097635,
+  "angle_min": 37.37736814064969,
+  "angle_max": 90.00000000000001,
+  "faces": {
+   "OAB": {
+    "side_min": 0.762,
+    "side_max": 1.2552,
+    "ang_min": 37.3774,
+    "ang_max": 90.0
+   },
+   "OBC": {
+    "side_min": 0.8957,
+    "side_max": 1.2552,
+    "ang_min": 41.8103,
+    "ang_max": 69.0948
+   },
+   "OCA": {
+    "side_min": 0.762,
+    "side_max": 1.2552,
+    "ang_min": 37.3774,
+    "ang_max": 90.0
+   },
+   "ABC": {
+    "side_min": 0.762,
+    "side_max": 0.8957,
+    "ang_min": 54.0,
+    "ang_max": 72.0
+   },
+   "cut A": {
+    "side_min": 0.8957,
+    "side_max": 1.2552,
+    "ang_min": 41.8103,
+    "ang_max": 69.0948
+   },
+   "cut B": {
+    "side_min": 0.762,
+    "side_max": 1.2552,
+    "ang_min": 37.3774,
+    "ang_max": 90.0
+   },
+   "cut C": {
+    "side_min": 0.762,
+    "side_max": 1.2552,
+    "ang_min": 37.3774,
+    "ang_max": 90.0
+   }
+  }
+ },
+ {
+  "solid": "icosahedron",
+  "side_min": 0.9765475231135622,
+  "side_max": 1.0268028307273573,
+  "angle_min": 58.282525588538974,
+  "angle_max": 63.43494882292203,
+  "faces": {
+   "OAB": {
+    "side_min": 0.9765,
+    "side_max": 1.0268,
+    "ang_min": 58.2825,
+    "ang_max": 63.4349
+   },
+   "OBC": {
+    "side_min": 0.9765,
+    "side_max": 1.0268,
+    "ang_min": 58.2825,
+    "ang_max": 63.4349
+   },
+   "OCA": {
+    "side_min": 0.9765,
+    "side_max": 1.0268,
+    "ang_min": 58.2825,
+    "ang_max": 63.4349
+   },
+   "ABC": {
+    "side_min": 1.0268,
+    "side_max": 1.0268,
+    "ang_min": 60.0,
+    "ang_max": 60.0
+   },
+   "cut A": {
+    "side_min": 0.9765,
+    "side_max": 1.0268,
+    "ang_min": 58.2825,
+    "ang_max": 63.4349
+   },
+   "cut B": {
+    "side_min": 0.9765,
+    "side_max": 1.0268,
+    "ang_min": 58.2825,
+    "ang_max": 63.4349
+   },
+   "cut C": {
+    "side_min": 0.9765,
+    "side_max": 1.0268,
+    "ang_min": 58.2825,
+    "ang_max": 63.4349
+   }
+  }
+ },
+ {
+  "solid": "cube",
+  "side_min": 0.6473720748280404,
+  "side_max": 1.2947441496560812,
+  "angle_min": 35.26438968275465,
+  "angle_max": 90.00000000000003,
+  "faces": {
+   "OAB": {
+    "side_min": 0.6474,
+    "side_max": 1.1213,
+    "ang_min": 35.2644,
+    "ang_max": 90.0
+   },
+   "OBC": {
+    "side_min": 1.1213,
+    "side_max": 1.2947,
+    "ang_min": 54.7356,
+    "ang_max": 70.5288
+   },
+   "OCA": {
+    "side_min": 0.6474,
+    "side_max": 1.1213,
+    "ang_min": 35.2644,
+    "ang_max": 90.0
+   },
+   "ABC": {
+    "side_min": 0.9155,
+    "side_max": 1.2947,
+    "ang_min": 45.0,
+    "ang_max": 90.0
+   },
+   "cut A": {
+    "side_min": 1.1213,
+    "side_max": 1.2947,
+    "ang_min": 54.7356,
+    "ang_max": 70.5288
+   },
+   "cut B": {
+    "side_min": 0.6474,
+    "side_max": 1.1213,
+    "ang_min": 35.2644,
+    "ang_max": 90.0
+   },
+   "cut C": {
+    "side_min": 0.6474,
+    "side_max": 1.1213,
+    "ang_min": 35.2644,
+    "ang_max": 90.0
+   }
+  }
+ },
+ {
+  "solid": "tetrahedron",
+  "side_min": 0.7719642299223368,
+  "side_max": 1.2606123086601866,
+  "angle_min": 35.26438968275463,
+  "angle_max": 109.4712206344907,
+  "faces": {
+   "OAB": {
+    "side_min": 0.772,
+    "side_max": 1.2606,
+    "ang_min": 35.2644,
+    "ang_max": 109.4712
+   },
+   "OBC": {
+    "side_min": 0.772,
+    "side_max": 1.2606,
+    "ang_min": 35.2644,
+    "ang_max": 109.4712
+   },
+   "OCA": {
+    "side_min": 0.772,
+    "side_max": 1.2606,
+    "ang_min": 35.2644,
+    "ang_max": 109.4712
+   },
+   "ABC": {
+    "side_min": 1.2606,
+    "side_max": 1.2606,
+    "ang_min": 60.0,
+    "ang_max": 60.0
+   },
+   "cut A": {
+    "side_min": 0.772,
+    "side_max": 1.2606,
+    "ang_min": 35.2644,
+    "ang_max": 109.4712
+   },
+   "cut B": {
+    "side_min": 0.772,
+    "side_max": 1.2606,
+    "ang_min": 35.2644,
+    "ang_max": 109.4712
+   },
+   "cut C": {
+    "side_min": 0.772,
+    "side_max": 1.2606,
+    "ang_min": 35.2644,
+    "ang_max": 109.4712
+   }
+  }
+ },
+ {
+  "solid": "octahedron",
+  "side_min": 0.8380124720345581,
+  "side_max": 1.1851286033890769,
+  "angle_min": 44.999999999999986,
+  "angle_max": 90.0,
+  "faces": {
+   "OAB": {
+    "side_min": 0.838,
+    "side_max": 1.1851,
+    "ang_min": 45.0,
+    "ang_max": 90.0
+   },
+   "OBC": {
+    "side_min": 0.838,
+    "side_max": 1.1851,
+    "ang_min": 45.0,
+    "ang_max": 90.0
+   },
+   "OCA": {
+    "side_min": 0.838,
+    "side_max": 1.1851,
+    "ang_min": 45.0,
+    "ang_max": 90.0
+   },
+   "ABC": {
+    "side_min": 1.1851,
+    "side_max": 1.1851,
+    "ang_min": 60.0,
+    "ang_max": 60.0
+   },
+   "cut A": {
+    "side_min": 0.838,
+    "side_max": 1.1851,
+    "ang_min": 45.0,
+    "ang_max": 90.0
+   },
+   "cut B": {
+    "side_min": 0.838,
+    "side_max": 1.1851,
+    "ang_min": 45.0,
+    "ang_max": 90.0
+   },
+   "cut C": {
+    "side_min": 0.838,
+    "side_max": 1.1851,
+    "ang_min": 45.0,
+    "ang_max": 90.0
+   }
+  }
+ }
+]
