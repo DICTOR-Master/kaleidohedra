@@ -8,6 +8,10 @@ checking and drafting with Claude (Anthropic).
 > **Status box.** Step 1 DONE: the table transcribed (data/table.json): 56 symbols (35 classes 7-I … 7-XXXV and their
 > variants -s, -s-0, -0, -1, -2), each with Federico number, edges and Goldberg's derivation. Constructions are in the text
 > (Sections 4–5) for all but the prisms 7-I … 7-IX (the pentagon types of Kershner and James).
+> Step 3 begun (Lean, on the Part II library, branch part3-dev of a copy of the Part II entry): lean/HeptaHalf.lean
+> `fillsSpace_half` (a half of a space-filler by a plane whose sides a symmetry of it exchanges fills space);
+> lean/Hepta7XVI.lean `goldberg7XVI_fillsSpace`: every half of every parallelepiped by every plane through its centre
+> fills space (7-XVI; 7-XVII, the half of a rhombohedron, is a member); axioms propext, Classical.choice, Quot.sound.
 
 ## Points to settle (not claims; decided by the exact constructions of step 2)
 
