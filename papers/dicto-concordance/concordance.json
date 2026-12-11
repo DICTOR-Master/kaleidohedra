@@ -13611,7 +13611,14 @@
    "Hart wording (DICTO 10 Dec: 'and Hart hasn't proved it possible'): the tiling by dodecahedra and stellation 8 (Dogstar) — 'observed by Hart (1996, stated without proof); proved exactly in #42'."
   ],
   "80": [
-   "Table 1 decimals (found 11 Dec 2026 while proving the chains in Lean): truncated dodecahedron 1.443635 (exact (5179 − 2238√5)/121 = 1.4436352…), not 1.443640; truncated cube 2.299423 (271 − 190√2 = 2.2994231…), not 2.299420; rhombicuboctahedron 1.642524 ((2281 − 1556√2)/49 = 1.6425244…), not 1.642521. The exact gains are right. The Table 1 chains in Q, Q(√5) and Q(√2) are machine-checked as chains of the rule on solids (dicto-geometry-lean Chains/, S2/Chains/)."
+   "Table 1 decimals (found 11 Dec 2026 while proving the chains in Lean): truncated dodecahedron 1.443635 (exact (5179 − 2238√5)/121 = 1.4436352…), not 1.443640; truncated cube 2.299423 (271 − 190√2 = 2.2994231…), not 2.299420; rhombicuboctahedron 1.642524 ((2281 − 1556√2)/49 = 1.6425244…), not 1.642521. The exact gains are right. The Table 1 chains in Q, Q(√5) and Q(√2) are machine-checked as chains of the rule on solids (dicto-geometry-lean Chains/, S2/Chains/).",
+   "Samson and Delilah machine-checked (11 Dec 2026, dicto-geometry-lean C2/Chains/, exact arithmetic in Z[cbrt2]): Delilah period 2, gain 3; Samson enters after one step (4 of its 16 corner planes are not faces of the next solid), period 4, gain 46449/13225 − (56792/13225)∛2 + (47936/13225)∛4 ≈ 3.855518, whose square is the printed squared gain exactly. So every chain of Table 1 is machine-checked."
+  ],
+  "81": [
+   "Table 2 machine-checked (11 Dec 2026, dicto-geometry-lean CoreCyc/, C2/CoreCyc/, ZT/CoreCyc/): for all 29 convex shapes and the four further solids, each turn of the core (families by number of sides and distance, the hull of each used family, passed-over families flat) and the return W_K = g W_e, with every entry turn and radius² gain as printed (Lahdeli in its own cubic field, Samson and Delilah in Q(∛2)). The similarity form of (d) remains unformalised (needs face theory)."
+  ],
+  "91": [
+   "Main Theorem (a) and Lemma 6 for the 600-cell × 120-cell family machine-checked (11 Dec 2026, dicto-geometry-lean Sweep.lean, Cells600/): every corner cut is P ∩ μP* at μ = R² − x e²/2; on its facet, a tetrahedral cell (15 corners over μ ∈ [r², 1]) and a dodecahedral cell (63) of S(μ) are cut by their own constraints alone (exact Farkas certificates for all 711 and 687 other constraints). One cell of each kind (symmetry not formalised)."
   ]
  },
  "waiting": [
