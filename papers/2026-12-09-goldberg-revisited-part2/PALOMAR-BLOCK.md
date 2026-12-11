@@ -1,7 +1,7 @@
 # #134 Lean entry: Palomar submission block (11 Dec 2026)
 
 Status: commit 823768b PUSHED to public main 12 Dec (README: 6-III two-stage route, 6-XVIII by pr_stack2_fillsSpace; code
-unchanged); gate gb2-readmegate FINAL ok on this commit; Palomar check OK. CI green 12 Dec (run 48636674988, 5 of 5). Then DICTO submits.
+unchanged); gate gb2-readmegate FINAL ok on this commit; Palomar check OK. CI green 12 Dec (run 48636674988, 5 of 5). SUBMITTED by DICTO 12 Dec (823768b); waiting for verification and review.
 
 ```
 Repository: https://github.com/DICTOR-Master/goldberg-revisited-part2-lean
