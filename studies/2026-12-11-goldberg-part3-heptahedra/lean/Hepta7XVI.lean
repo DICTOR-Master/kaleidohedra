@@ -72,4 +72,14 @@ theorem goldberg7XVI_fillsSpace (o a b e n : Space) (h : rdet a b e ≠ 0) (hn :
     (fun z => by simp only [pointReflection_ppdCentre, c]; module) hn _ (fun z => ?_)
   rw [AffineIsometryEquiv.pointReflection_apply, vsub_eq_sub, vadd_eq_add, inner_add_right, inner_sub_right]; ring
 
+/-- **Goldberg's 7-XVII** (½ of a rhombohedron): the half of the parallelepiped by the plane through its centre normal
+to `a + b + e`, the 3-fold axis when the edges `a, b, e` have equal lengths and equal angles (a rhombohedron); it fills
+space for every parallelepiped. -/
+theorem goldberg7XVII_fillsSpace (o a b e : Space) (h : rdet a b e ≠ 0) :
+    FillsSpace (goldberg7XVI o a b e (a + b + e)) := by
+  refine goldberg7XVI_fillsSpace o a b e (a + b + e) h fun h0 => h ?_
+  have hc : ∀ i, e i = -a i - b i := fun i => by
+    have := congrArg (fun z : Space => z i) h0; simp at this; linarith
+  simp only [rdet, hc]; ring
+
 end GoldbergRevisited

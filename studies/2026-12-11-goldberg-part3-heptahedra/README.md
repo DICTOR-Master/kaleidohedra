@@ -12,16 +12,28 @@ checking and drafting with Claude (Anthropic).
 > `fillsSpace_half` (a half of a space-filler by a plane whose sides a symmetry of it exchanges fills space);
 > lean/Hepta7XVI.lean `goldberg7XVI_fillsSpace`: every half of every parallelepiped by every plane through its centre
 > fills space (7-XVI; 7-XVII, the half of a rhombohedron, is a member); axioms propext, Classical.choice, Quot.sound.
+> lean/HeptaHex.lean (built, axioms propext, Classical.choice, Quot.sound): the hexagonal prism over every hexagon with a centre and a mirror fills space; its halves by
+> every plane through either 2-fold axis fill space: 7-XI, 7-XII, 7-XII-0; and the halves of the house prism of 6-XVIII by
+> every plane through its axis: 7-X (and 7-I-s for that pentagon). Exact pieces (face and edge counts) match the table:
+> 7-XI 7/15 (faces 6,6,4,4,4,3,3), 7-XII 7/15 (5,5,4,4,4,4,4), 7-XII-0 7/13, 7-X 7/15 (5,5,5,4,4,4,3)
+> (scripts/hexpieces.py, exact rationals; the 7-X slopes are in the 5 Dec study). lean/Hepta7XVI.lean now also has
+> `goldberg7XVII_fillsSpace` (the centre plane normal to a + b + e). Proved so far: 7-X, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII.
+> Next: 7-XX and 7-XX-0 (the nine-faced rectangular honeycomb cell must first be proved to fill space), 7-X-0 (the
+> symmetric type-3 pentagonal prism).
 
-## Points to settle (not claims; decided by the exact constructions of step 2)
+## Points to settle
 
-1. Federico types: the text (Section 3) says "of the 34 possible types of heptahedra, only 16 types have been found"; the
-   table carries 17 distinct Federico numbers (11, 12, 13, 18, 20, 22, 23, 24, 25, 28, 29, 30, 36, 40, 42, 43, 44).
-2. The text says "the 13 space-fillers of this type [F23]"; the table has 17 symbols with F23 (7-I … 7-IX, the five -s,
-   7-XII, 7-XX, 7-XXI).
-3. The text (Section 4) names "7-XI and 7-XI-0"; the table has 7-XI only.
-4. Each symbol's edge count fixes its corner count (E − 5, as Goldberg notes); the Federico number fixes the combinatorial
-   type: both are checked on each exact piece. Federico's own list (Geom. Dedicata 3 (1975) 468–481) is needed for item 1.
+Step 2 (exact constructions) was done in the study of 5 Dec 2026 (`studies/2026-12-05-goldberg-revisited`, "Heptahedra"
+section): 47 pieces rebuilt exactly, every printed cell compared, an exact tiling certificate and Dehn invariant for each.
+Its findings settle two of the points first listed here:
+
+1. Federico types, "only 16 types" against 17 printed numbers: settled there (finding 3). The caption of 7-XXVI is a misprint
+   (F22 with 14 edges, not F25 with 15); with it corrected the table has exactly 16 types, as the text says.
+2. Open: "the 13 space-fillers of this type [F23]"; the table has 17 symbols with F23 (7-I … 7-IX, the five -s, 7-XII, 7-XX,
+   7-XXI). Not addressed in the 5 Dec study.
+3. 7-XI-0, named in the text, has no table row and no construction: settled there (finding 5). Only the plane through a top
+   edge and the opposite bottom edge gives a heptahedron; recomputed here on two exact parameter sets (other planes through
+   that axis: 8 faces).
 
 ## Plan (small steps, as Parts I and II)
 
