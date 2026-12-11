@@ -100,11 +100,18 @@ checking and drafting with Claude (Anthropic).
 > the x-axis), in Euclidean coordinates with sq3 = Real.sqrt 3 exact (sq3 * sq3 = 3; no oblique frame, no rounding).
 > Far translates: the three slabs of the hexagon; 66 internal pairs by planes through the centre (scripts/gen_pin6.py);
 > volume from seven cone tetrahedra; every height by the stretch along z. This is the first of the sqrt 3 group.
+> lean/Hepta7XXIX.lean (built, standard axioms; no certificate): 7-XXIX and 7-XXIX-1 for every 0 <= f <= 1/2,
+> g >= 0, H > 0: the same pinwheel recipe on the equilateral triangular prism (6 pieces: rotations by 120 degrees,
+> half-turns about the x-axis; corners match the 5 Dec construction). The triangular prisms tile in two orientations:
+> 12 motions, the second six followed by the half-turn about the vertical line through an edge midpoint; the two prisms
+> make a rhombic prism, a cell of the lattice of 7-XXVIII. Far translates by the rhombic slabs; 66 pairs by generated
+> planes (scripts/gen_pin3.py); seven cone tetrahedra; every height by the stretch along z.
 > Proved so far: 7-I, 7-I-s, 7-IV, 7-IV-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
 > 7-XVII, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
-> 7-XXVIII-1, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (35 of the 56 symbols; 7-IV for right prisms).
+> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (37 of the 56 symbols; 7-IV for
+> right prisms).
 > Still open: the pentagonal prisms 7-II, 7-III, 7-V to 7-IX and their -s, -s-0 halves (7-VI to 7-IX: no exact
-> construction yet); 7-XIII, 7-XIII-0, 7-XXIX, 7-XXIX-1, 7-XXX,
+> construction yet); 7-XIII, 7-XIII-0, 7-XXX,
 > 7-XXXI (hexagonal symmetry: now possible with sq3 exact, as in Hepta7XXVIII); 7-XVIII, 7-XVIII-0 (no construction yet).
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
