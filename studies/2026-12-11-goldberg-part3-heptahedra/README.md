@@ -24,7 +24,14 @@ checking and drafting with Claude (Anthropic).
 > ≥ 4ab(L+h) from the prism and six cap tetrahedra). Every plane through its axis halves it into space-fillers;
 > 7-XX (L > 0) and 7-XX-0 (L = 0) are the halves by x = 0 (scripts/cellpieces.py: 7/15 with faces 5,5,4,4,4,4,4;
 > 7/13 with faces 5,4,4,4,3,3,3). Proved so far: 7-X, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
-> Next: 7-X-0 (the symmetric type-3 pentagonal prism), then the prisms 7-I to 7-IX.
+> lean/Hepta7X0.lean: 7-X-0 (our reconstruction, as in the 5 Dec study, but on a rational pentagon): the half of the right
+> prism of height 2u over (-s,0), (s,0), (2s,t), (0,3t), (-2s,t) (symmetric Kershner type 1, sides AB ∥ CD, walls not
+> parallel) by the plane through its 2-fold axis and the corners (-s,0,0), (s,0,2u): 9 corners, 14 edges, faces 3
+> pentagons + 1 quadrilateral + 3 triangles (scripts/splayed.py). Fills space for all s, t, u > 0: a tiling certificate
+> at s = t = u = 1 (scripts/gen7X0.py; 4 copies, lattice det 28, reach 1, 20 normals, 7 tetrahedra; decide +kernel)
+> carried by diag(s, t, u). Before any Palomar use this decide +kernel certificate must pass palomar_kcheck.sh.
+> Proved so far: 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
+> Next: the prisms 7-I to 7-IX (a prism over a plane tiler fills space; no general lemma in the library yet).
 
 ## Points to settle
 
