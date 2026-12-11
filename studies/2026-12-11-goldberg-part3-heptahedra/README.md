@@ -73,12 +73,19 @@ checking and drafting with Claude (Anthropic).
 > separated by a coordinate plane or a gable plane (case table by the lattice coordinates; gab_ineq), and the volume
 > 8a + 2g1 + 2g2 (prism and two gable prisms) is half the covolume. The half-turn about the z-axis halves the cell by
 > every plane through the axis; 7-XIX is the plane x + y = 0 through two opposite lateral edges (10 corners).
-> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XIX, 7-XX,
-> 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV
-> (27 of the 56 symbols).
+> lean/Hepta7XIV.lean (built, standard axioms; no certificate): 7-XIV and 7-XXVI for every g >= 0. The augmented
+> diamond-seven (halves y <= 0, y >= 0 of the diamond-seven moved apart by g, the triangular prism between; 8 corners,
+> 7 faces) and four copies tile with the diamond-seven lattice stretched along y by 1 + g: every copy of the
+> diamond-seven tiling is cut by a plane y = l and every motion fixes the y-direction, so copy k moves by g l. Every two
+> pieces are separated by a plane with normal independent of g (coordinate planes for far lattice vectors, 40 listed
+> planes for near ones; scripts/gen_aug.py generates and checks the table); volume 1 + g (five tetrahedra on the
+> corners) is a quarter of the covolume. The half-turn about the z-axis halves it by every plane through the axis
+> (7-XXVI, all t; Goldberg's |t| < 2/g is the five-face range).
+> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XIX,
+> 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1,
+> 7-XXXIV-2, 7-XXXV (29 of the 56 symbols).
 > Still open: the pentagonal prisms 7-II to 7-IX and their -s, -s-0 halves; 7-XIII, 7-XIII-0, 7-XXVIII, 7-XXVIII-1,
-> 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI (hexagonal symmetry, irrational coordinates: the certificate machinery is rational);
-> 7-XIV and 7-XXVI (augmented diamond-seven, a slab of free width g); 7-XXVII,
+> 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI (hexagonal symmetry, irrational coordinates: the certificate machinery is rational); 7-XXVII,
 > 7-XXVII-1 (pinwheel of the square prism); 7-XVIII, 7-XVIII-0 (no construction yet).
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
