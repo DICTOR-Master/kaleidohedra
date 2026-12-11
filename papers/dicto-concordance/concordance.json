@@ -13611,7 +13611,7 @@
    "Hart wording (DICTO 10 Dec: 'and Hart hasn't proved it possible'): the tiling by dodecahedra and stellation 8 (Dogstar) — 'observed by Hart (1996, stated without proof); proved exactly in #42'."
   ],
   "80": [
-   "Table 1, truncated dodecahedron: the decimal is 1.443636 (exact (5179 − 2238√5)/121), not 1.443640 (found 11 Dec 2026 while proving the chains in Lean, dicto-geometry-lean Chains/TruncDodeca). Also: the Table 1 chains in Q and Q(√5) are now machine-checked (roadmap L5), as chains of the rule on solids."
+   "Table 1 decimals (found 11 Dec 2026 while proving the chains in Lean): truncated dodecahedron 1.443635 (exact (5179 − 2238√5)/121 = 1.4436352…), not 1.443640; truncated cube 2.299423 (271 − 190√2 = 2.2994231…), not 2.299420; rhombicuboctahedron 1.642524 ((2281 − 1556√2)/49 = 1.6425244…), not 1.642521. The exact gains are right. The Table 1 chains in Q, Q(√5) and Q(√2) are machine-checked as chains of the rule on solids (dicto-geometry-lean Chains/, S2/Chains/)."
   ]
  },
  "waiting": [
