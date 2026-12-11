@@ -1,7 +1,7 @@
 # Keyed stackings Lean entry (#133, #131): Palomar submission block (11 Dec 2026)
 
 Status: SUBMITTED by DICTO 11 Dec as a NEW submission (commit 42bb1b1; GitHub CI all five jobs success; README route
-sweep against the Lean proofs clean). Palomar verification: success (12 Dec); review PASSED (DICTO 12 Dec). Palomar id: to record.
+sweep against the Lean proofs clean). Palomar verification: success (11 Dec); review PASSED (DICTO 11 Dec). Palomar id: to record.
 
 ```
 Repository: https://github.com/DICTOR-Master/dicto-keyed-stackings-lean
