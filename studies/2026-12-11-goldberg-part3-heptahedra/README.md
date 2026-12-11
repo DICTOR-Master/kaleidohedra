@@ -88,10 +88,18 @@ checking and drafting with Claude (Anthropic).
 > through the centre with normals polynomial in f (scripts/gen_pin.py); volume 1 + g from seven cone tetrahedra; height
 > H by the stretch along z, which commutes with the 8 motions. The division holds exactly for 0 < f <= 1/2 (f = 1/2
 > drops a face); the proof covers 0 <= f <= 1/2.
-> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XIX,
-> 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXXII, 7-XXXIII, 7-XXXIV,
-> 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (31 of the 56 symbols).
-> Still open: the pentagonal prisms 7-II to 7-IX and their -s, -s-0 halves; 7-XIII, 7-XIII-0, 7-XXVIII, 7-XXVIII-1,
+> lean/Hepta7IV.lean (built, standard axioms; no certificate): 7-IV (right prisms) and 7-IV-s. Normal form A = 0,
+> C = (1, 0), B = (b1, b2), D = (1 + b2, 1 - b1), E = (-b2, b1) (area 1/2); convex exactly on the triangle b2 <= 0,
+> b1 + b2 >= 0, b1 - b2 <= 1; the proof takes b1 + b2 > 0 and b1 - b2 < 1 strictly (genuine pentagons; the excluded
+> edges are the corners E or D straightened). Four quarter-turns about A and the lattice (1,-1,0), (1,1,0), (0,0,h);
+> all 76 near pairs separated by planes with normals polynomial in b (scripts/gen_t4.py); volume h/2 from three
+> triangular prisms. Every C != 0 by the rotation-dilation (t4C_fillsSpace). 7-IV-s: b1 = 1/2, every plane through
+> the 2-fold axis x = 1/2, z = h/2. Inclined prisms not covered (point 4).
+> Proved so far: 7-I, 7-I-s, 7-IV, 7-IV-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
+> 7-XVII, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXXII,
+> 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (33 of the 56 symbols; 7-IV for right prisms).
+> Still open: the pentagonal prisms 7-II, 7-III, 7-V to 7-IX and their -s, -s-0 halves (7-VI to 7-IX: no exact
+> construction yet); 7-XIII, 7-XIII-0, 7-XXVIII, 7-XXVIII-1,
 > 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI (hexagonal symmetry, irrational coordinates: the certificate machinery is rational); 7-XVIII, 7-XVIII-0 (no construction yet).
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
