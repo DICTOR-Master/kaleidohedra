@@ -27,7 +27,7 @@ X=verts(H); print('corners',len(X))
 faces=[]
 for n,l in H:
     on=[p for p in X if dot(n,p)==l]
-    if len(on)>=3: faces.append((n,on))
+    if len(on)>=3 and not any(set(on)==set(o) for _,o in faces): faces.append((n,on))
 print('faces',len(faces))
 mots=[(tuple(tuple(F(x) for x in r) for r in A),tuple(F(x) for x in t)) for A,t in mots]
 basis=[tuple(F(x) for x in b) for b in basis]

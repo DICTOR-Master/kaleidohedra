@@ -59,8 +59,12 @@ checking and drafting with Claude (Anthropic).
 > piece Q ∩ C of a filler Q fills space when symmetries of Q carry C onto sets that cover and have disjoint interiors.
 > Here Q is the truncated octahedron (one-copy BCC certificate) and C the wedge z >= 0 between (1, t) and (-t, 1); its 8
 > images are the quadrants of (t x - y, x + t y) above z = 0 and of (t x + y, x - t y) below (scripts/gen7XXII.py).
+> lean/Hepta7XXXII.lean (built, standard axioms): 7-XXXII for every lam > 0: the half x + y <= 0 of the pencil cube,
+> certified with copies under +- permutation matrices only (each pencil cube = the half and its point reflection;
+> scripts/gen_pencil.py), so the stretch along (1,1,1) (circulant) carries it to every lam. 7-XXXIII: every plane through
+> the axis (1,1,0) (half-turn (x,y,z) -> (y,x,-z)), member lam = 1. 7-XXXV: single shape, certificate (24 copies).
 > Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0,
-> 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV.
+> 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXXII, 7-XXXIII, 7-XXXV.
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.

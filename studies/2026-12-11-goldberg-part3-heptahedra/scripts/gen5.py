@@ -44,7 +44,7 @@ for a, b, c in itertools.combinations(ref, 3):
 basis = lat
 PFX = 't' + which.lower()
 OUT = '/tmp/%scert.lean' % PFX
-exec(open(__file__.replace('gen_td.py', 'gencert_core.py')).read())
+exec(open(__file__.replace('gen5.py', 'gencert_core.py')).read())
 def circok(A):
     rs = [sum(r) for r in A]; cs = [sum(A[i][j] for i in range(3)) for j in range(3)]
     return len(set(rs + cs)) == 1
