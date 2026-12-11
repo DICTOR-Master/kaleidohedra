@@ -41,7 +41,12 @@ checking and drafting with Claude (Anthropic).
 > goldberg7I, and the half-turn about its centre line along the mirror halves it by every plane through that line
 > (goldberg7Is_fillsSpace, every slope m; steep planes give the 7-X kind on this pentagon, 7-X-0 among them).
 > Inclination is across the mirror line only: no isometry exchanges the ends of a symmetric prism inclined along it.
-> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
+> lean/Hepta7XV.lean (built, standard axioms): 7-XV (L > 0) and 7-XV-0 (L = 0), our reconstruction as in the 5 Dec
+> study: the half x <= 0 of the rhombic honeycomb cell (prism over the rhombus (±A,0), (0,±B), capped through the
+> edge midpoints), for all A, B, h > 0, L >= 0. The rhombic cell is the image of the square cell of HeptaCell under a
+> linear map; that tiling uses only I and -I, which commute with every linear map, so it carries over (tiles_map;
+> HeptaCell now exposes cell_isTiling). The mirror x = 0 halves it.
+> Proved so far: 7-I, 7-I-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XV, 7-XV-0, 7-XVI, 7-XVII, 7-XX, 7-XX-0.
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.

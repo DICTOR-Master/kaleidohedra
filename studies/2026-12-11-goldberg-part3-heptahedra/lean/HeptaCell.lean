@@ -414,8 +414,12 @@ theorem cell_z_ge (hh : 0 < h) (hL : 0 ≤ L) : ∀ z ∈ cell a b h L, 0 ≤ in
   rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;>
     simp [inner3] <;> linarith
 
-/-- **the rectangular honeycomb cell fills space** (`a, b, h > 0`, `L ≥ 0`) -/
-theorem cell_fillsSpace (ha : 0 < a) (hb : 0 < b) (hh : 0 < h) (hL : 0 ≤ L) : FillsSpace (cell a b h L) := by
+/-- **the tiling of the rectangular honeycomb cell**: the cell and its point reflection `-I`, followed by the lattice
+translations (exposed so that it can be carried by any invertible linear map, `tiles_map`) -/
+theorem cell_isTiling (ha : 0 < a) (hb : 0 < b) (hh : 0 < h) (hL : 0 ≤ L) :
+    IsTiling (cell a b h L) (fun p : Fin 2 × (Fin 3 → ℤ) =>
+      (![AffineIsometryEquiv.refl ℝ Space, rho0] p.1).trans
+        (AffineIsometryEquiv.constVAdd ℝ Space (latR (cellB a b h L) p.2))) := by
   have hdet : rdet (cellB a b h L 0) (cellB a b h L 1) (cellB a b h L 2) = 8 * a * b * (L + h) := by
     simp [cellB, rdet]; ring
   have hpos : 0 < 8 * a * b * (L + h) := by positivity
@@ -430,8 +434,8 @@ theorem cell_fillsSpace (ha : 0 < a) (hb : 0 < b) (hh : 0 < h) (hL : 0 ≤ L) : 
   have hz' : ∀ z ∈ rho0 '' cell a b h L, inner ℝ (!₂[0, 0, 1] : Space) z ≤ 0 := by
     rintro _ ⟨z, hz0, rfl⟩; rw [rho0_apply, inner_neg_right]; linarith [hz z hz0]
   have nz : (!₂[0, 0, 1] : Space) ≠ 0 := ne_zero_of_coord 2 (by simp)
-  refine ⟨_, _, tiling_of_cells (b := cellB a b h L) (by rw [hdet]; exact hpos.ne') (isCompact_cell a b h L)
-    (convex_cell a b h L) g ?_ ?_⟩
+  refine tiling_of_cells (b := cellB a b h L) (by rw [hdet]; exact hpos.ne') (isCompact_cell a b h L)
+    (convex_cell a b h L) g ?_ ?_
   · intro k k' x hkx
     by_cases hx : x = 0
     · subst hx
@@ -454,6 +458,10 @@ theorem cell_fillsSpace (ha : 0 < a) (hb : 0 < b) (hh : 0 < h) (hL : 0 ≤ L) : 
           rw [show 8 * a * b * (L + h) = 4 * a * b * (L + h) + 4 * a * b * (L + h) by ring]
           exact ENNReal.ofReal_add_le
       _ ≤ _ := add_le_add hv hv
+
+/-- **the rectangular honeycomb cell fills space** for all parameters -/
+theorem cell_fillsSpace (ha : 0 < a) (hb : 0 < b) (hh : 0 < h) (hL : 0 ≤ L) : FillsSpace (cell a b h L) :=
+  ⟨_, _, cell_isTiling ha hb hh hL⟩
 
 /-! ### The halves: 7-XX and 7-XX-0 -/
 
