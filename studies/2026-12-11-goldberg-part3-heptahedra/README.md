@@ -206,7 +206,7 @@ checking and drafting with Claude (Anthropic).
 > isTiling_conj (a linear map commuting with the motions carries a tiling to a tiling; here diag(p, q, a), all motions
 > being sign matrices with translations); lean/Hepta7XVIIIQ.lean goldberg7XVIII_fillsSpace (every p, q, a > 0, H >= 0,
 > 0 < u < a; the cell's 18 corners explicit, the quarter x, y >= 0, fillsSpace_inter_of_cover with the half-turns about
-> the z-axis and the x- and y-axes at height H/2) and goldberg7XVIII0_fillsSpace (H = 0).
+> the z-axis and the x- and y-axes at height H/2) and goldberg7XVIII0_fillsSpace (H = 0). Checked by dbb job p3-7xviii4 (12 Dec 22:59, FINAL ok: all modules built, the three axiom lines standard; read 13 Dec).
 > The data note "Goldberg's unsymmetric dodecahedron" (Downloads, 12 Dec) is superseded: its tristable dodecahedron
 > (non-convex, triangles) and pyritohedron are not this solid; its lead to the 1981 paper was right.
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
