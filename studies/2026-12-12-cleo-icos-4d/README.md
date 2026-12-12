@@ -64,3 +64,13 @@ Control: 2 x 96 faces shared among them + 288 shared with star cells = 4 x 120. 
 remains when the 24 stars are removed; its 120 tetrahedra are these clusters.) In heptahedra: every cell can carry one cut
 piece; the stars keep their centre corner; how the clusters keep corners (centre cell and its four caps) is the next
 choice to make.
+
+## Prior art for the twenty-heptahedra sphere (12 Dec, two web searches; DICTO "has anyone built a twenty heptahedra sphere before")
+Adds to the 30 Nov check (study 2026-11-30-heptahedron-spacefiller, README "PRIOR ART"). Not found stated: twenty
+three-corner-cut tetrahedra round one point (the pitted truncated icosahedron), nor any build of it. Known and related:
+the face pattern (20 hexagons, 12 pentagons: the truncated icosahedron; here the pentagons are pits); the 20-tetrahedron
+icosahedral cluster with its gaps for regular tetrahedra (Wolfram Demonstrations "Twenty Tetrahedra in Icosahedral Cluster";
+the "20G" ball of the Elser–Sloane quasicrystal, arXiv 1311.3994, arXiv 1702.06824); Conway and Torquato's icosahedral packing of
+regular tetrahedra (20 per cell, PNAS 2006, PMC1502280); dense packings of truncated tetrahedra (Jiao and Torquato,
+arXiv 1107.2300); the Mackay icosahedron; icosahedral twins of truncated tetrahedra by seeded growth (RSC Nanoscale Horiz. 2022).
+Searches cannot show that nobody has built it; they show it is not stated in these places.
