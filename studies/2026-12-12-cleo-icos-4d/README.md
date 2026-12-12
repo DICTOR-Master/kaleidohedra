@@ -101,3 +101,11 @@ it). For k = 2 and k = φ: 80 pieces, adding up exactly to (k^3 - 1) vol B (cont
 Per original piece: one hexagonal frustum and three triangular frusta. Every shell of a run in ratio k repeats the same
 shapes, k times larger: concentric skins round the centre at any k, as DICTO expected; the price is that the shell pieces
 are frusta, not the heptahedron itself.
+
+## Grooves for the 14-cap rim-node ball (13 Dec 2026)
+DICTO asked for a groove pattern to orient the user, as the other DICTOspheres carry the RD diamonds, the cuboctahedron squares
+and truncated triangles, and 12 pentagons. DECIDED (DICTO 13 Dec: "faces"): the grooves are the face edges of the caps (each cap
+in the middle of its own face, edges = points equally far from two caps): 12 pentagons + 2 hexagons (closing caps 13, 14 = the
+hexagons, an axis for orientation). scripts/ball14_grooves.py (exact count, FINAL ok: 36 edges, 27 of them between tied caps,
+9 between near but untied caps), ball14_grooves_fig.py, renders/RENDER-rim-node-14cap-grooves-1312.png (caps as true spherical
+circles, angular radius 25.1 deg). The alternative (grooves along the 27 tie lines, 15 faces) was not chosen.
