@@ -210,18 +210,20 @@ if __name__ == '__main__':
         members = [m for m in (member(typ, t) for t in ts) if m is not None]
         members = members[:: max(1, len(members) // 5)][:5]
     print(f'type {typ} (Goldberg numbering), k = {k}: members {len(members)}', flush=True)
-    P0, ang0 = members[1 if len(members) > 1 else 0]
-    lens0 = sorted({round(float(np.linalg.norm(P0[(i + 1) % 5] - P0[i])), 9) for i in range(5)})
-    found = []
-    for bi, pieces in enumerate(blocks(P0, k)):
-        B = boundary(pieces)
-        if B is None: continue
-        prs = pairings(B, lens0, pieces)
-        nt = 0
-        for gens, desc in prs:
-            r = grow(pieces, gens, 6.0)
-            if r == 'tiles': nt += 1; found.append((bi, desc))
-        print(f'  block {bi}: {len(B)} corners, pairings {len(prs)}{" (CAPPED)" if len(prs) > 20000 else ""}, tiling {nt}', flush=True)
+    per = []
+    for mi, (P0, ang0) in enumerate(members):
+        lens0 = sorted({round(float(np.linalg.norm(P0[(i + 1) % 5] - P0[i])), 9) for i in range(5)})
+        got = set()
+        for bi, pieces in enumerate(blocks(P0, k)):
+            B = boundary(pieces)
+            if B is None: continue
+            for gens, desc in pairings(B, lens0, pieces):
+                if grow(pieces, gens, 6.0) == 'tiles': got.add((bi, tuple(desc)))
+        print(f'  member {mi}: tilings {len(got)}', flush=True)
+        per.append(got)
+    common = set.intersection(*per) if per else set()
+    found = sorted(common)
+    print('in every member:', len(found))
     print('found', len(found))
     for f in found[:10]: print('  ', f)
     print('FINAL ok' if found else 'FINAL none')

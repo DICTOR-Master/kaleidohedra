@@ -195,6 +195,11 @@ checking and drafting with Claude (Anthropic).
 > James's pentagon, type 10 in the current numbering (Mann et al. credit type 10 to R. James; their type 9 is M. Rice's
 > 2E + B = 2D + C = 2 pi, not in Goldberg's table). Their Table 3 has type 10 only with n = 17, 18 nodes, i.e. 3-blocks.
 > So: 7-VI, 7-VII, 7-VIII from 2-tile blocks (n = 10); 7-IX from 3-tile blocks. Goldberg's types 6-8 = current 6-8.
+> BLOCK SEARCH (12 Dec; scripts/t_block.py; float): two copies glued along equal full sides; the block boundary covered by
+> paired arcs (half-turn, mirror, direct or opposite motion), the pairing motions grown with the separating-line overlap test
+> and a covered disc. Controls: type 5 (k = 1) and type 1 (k = 1) found. Job p3-blk2, one member of each family: type 6
+> 196 tiling pairings (6 blocks), type 7 24 (4 blocks), type 8 12 (3 blocks). Next: p3-blk3, the pairings that tile for all
+> five members tried; then exact coordinates and Lean.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
