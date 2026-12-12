@@ -1,0 +1,172 @@
+[
+ {
+  "piece": "dodecahedron",
+  "det": -1,
+  "convex": false,
+  "sums": [
+   180.0,
+   180.0,
+   243.4349,
+   180.0,
+   180.0,
+   116.5651
+  ],
+  "central": false,
+  "hull_vs_union": 1.041667,
+  "rot_deg": -0.0,
+  "inplane": "rotation"
+ },
+ {
+  "piece": "dodecahedron",
+  "det": 1,
+  "convex": true,
+  "sums": [
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0
+  ],
+  "central": true,
+  "hull_vs_union": 1.0,
+  "rot_deg": 108.0,
+  "inplane": "reflection"
+ },
+ {
+  "piece": "icosahedron",
+  "det": -1,
+  "convex": false,
+  "sums": [
+   138.1897,
+   221.8103,
+   138.1897,
+   221.8103,
+   138.1897,
+   221.8103
+  ],
+  "central": false,
+  "hull_vs_union": 1.041667,
+  "rot_deg": 0.0,
+  "inplane": "rotation"
+ },
+ {
+  "piece": "icosahedron",
+  "det": 1,
+  "convex": true,
+  "sums": [
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0
+  ],
+  "central": true,
+  "hull_vs_union": 1.0,
+  "rot_deg": 0.0,
+  "inplane": "reflection"
+ },
+ {
+  "piece": "cube",
+  "det": -1,
+  "convex": false,
+  "sums": [
+   180.0,
+   180.0,
+   270.0,
+   180.0,
+   180.0,
+   90.0
+  ],
+  "central": false,
+  "hull_vs_union": 1.041667,
+  "rot_deg": 0.0,
+  "inplane": "rotation"
+ },
+ {
+  "piece": "cube",
+  "det": 1,
+  "convex": true,
+  "sums": [
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0
+  ],
+  "central": true,
+  "hull_vs_union": 1.0,
+  "rot_deg": -90.0,
+  "inplane": "reflection"
+ },
+ {
+  "piece": "tetrahedron",
+  "det": -1,
+  "convex": false,
+  "sums": [
+   289.4712,
+   70.5288,
+   289.4712,
+   70.5288,
+   289.4712,
+   70.5288
+  ],
+  "central": false,
+  "hull_vs_union": 1.041667,
+  "rot_deg": 0.0,
+  "inplane": "rotation"
+ },
+ {
+  "piece": "tetrahedron",
+  "det": 1,
+  "convex": true,
+  "sums": [
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0
+  ],
+  "central": true,
+  "hull_vs_union": 1.0,
+  "rot_deg": 0.0,
+  "inplane": "reflection"
+ },
+ {
+  "piece": "octahedron",
+  "det": -1,
+  "convex": false,
+  "sums": [
+   109.4712,
+   250.5288,
+   109.4712,
+   250.5288,
+   109.4712,
+   250.5288
+  ],
+  "central": false,
+  "hull_vs_union": 1.041667,
+  "rot_deg": -0.0,
+  "inplane": "rotation"
+ },
+ {
+  "piece": "octahedron",
+  "det": 1,
+  "convex": true,
+  "sums": [
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0
+  ],
+  "central": true,
+  "hull_vs_union": 1.0,
+  "rot_deg": -0.0,
+  "inplane": "reflection"
+ }
+]

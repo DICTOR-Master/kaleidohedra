@@ -13670,6 +13670,11 @@
    "study": "studies/2026-12-09-pacioli-hexagons (scripts/loose_step_exact.py)",
    "home": "Golden Cycle book v5, Chapter 9 §4 (DICTO 9 Dec: 'put it in the golden cycle book'); names Dancing Star / Dancing Sun",
    "by": "DICTO's line: roof hexagons (Euclid's roofs) → Pacioli-style copies → 'see if they can fit gaps in shell constructions'; 'the dual seems like a relative of the rhombic enneacontahedron'"
+  },
+  {
+   "result": "Hexagon pairs (DICTO 12 Dec): each of the five heptahedra meets a copy across its hexagon point-down in exactly two ways: twisted (point reflection) = parallelepiped (#126 Cor. 2, known) and mirror (point over point) = non-convex, notched; mirror-pair tiling open; float pilot",
+   "study": "2026-12-12-hexagon-pairs",
+   "goes_to": "#126 next version (remark) after exact check; asks DICTO which pair he means"
   }
  ],
  "book_homes": {
