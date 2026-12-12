@@ -49,4 +49,15 @@ The method of study 2026-12-08-frustruus-additions (cycle12.py, frust_lib) on th
 | D′ ⊂ KS | 305/144 − 53√5/432 (≈ 1.843723) | 0.4481 | tight: 20 corners of D′ on 20 faces of KS | 1 |
 | KS ⊂ ID | 5/12 + 5√5/4 (≈ 3.211752) | 0.4384 | tight: 60 corners of KS on the 12 pentagons of ID (60 contact edges, 12 contact faces: KS's pentagons lie in ID's) | 1 |
 Controls: the two add up exactly to the published D′ ⊂ ID value; cycle12.json and the Keystone data share one frame; ID ⊂ KS
-(wrong order) reports inside False. The two Dancing Sun steps (OG ⊂ DS, DS ⊂ rTI) need the library in Q(sqrt2, sqrt3, sqrt5).
+(wrong order) reports inside False. The two Dancing Sun steps follow in section 5.
+
+## 5. The Dancing Sun at 70 digits (scripts/ds_exact.py, job dsexact, FINAL ok)
+Corners exact in Q(sqrt2, sqrt3, sqrt5); volumes and incidences evaluated at 70 digits (exact simplification over that field
+was too slow); closed forms by integer relation (mpmath findpoly, degree <= 8), each polynomial factored by hand into a
+quadratic over Q (or its square). These are 70-digit identifications, not yet exact proofs.
+- vol DS = (45 + 15√5)/8 (root of 16x² − 180x + 225): in Q(sqrt5) although its corners are not.
+- OG ⊂ DS: Frustruus (295 − 20√5)/228 (≈ 1.097713), 0.1118 of DS; tight: 30 corners of OG on 30 faces of DS; parts 1.
+- DS ⊂ rTI: Frustruus (−105 + 58√5)/8 (≈ 3.086493), 0.2392 of rTI; tight: 20 corners of DS on 20 faces of rTI; parts 1.
+- Control: the two add up exactly (as written) to the published O ⊂ rTI Frustruus −5395/456 + 1633√5/228.
+- Windows: DS between M and I·φ³ at φ³/3 (polynomial (9x² − 12x − 1)², the value of rTI and TI); between D′·φ³ and KS·φ³
+  at 2φ³/3; between RT and M at (−15 + 9√5)/4 ≈ 1.2811529494 (polynomial (4x² + 30x − 45)²).

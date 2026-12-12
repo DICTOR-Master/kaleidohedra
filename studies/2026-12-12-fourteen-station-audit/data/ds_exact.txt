@@ -1,0 +1,11 @@
+corner counts: {'I': 12, 'Cleo star tips': 20, 'D′': 20, 'ID': 30, 'OG': 102, 'rTI': 90, 'TI': 60, 'H': 80, 'jtI': 92, 'RT': 32, 'M': 32, 'I·φ³': 12, 'KS': 60}
+DS faces 90  volume 9.81762745781210568076720062887
+  vol DS integer polynomial (70 digits): [16, -180, 225]
+control: vol rTI - vol OG = published O ⊂ rTI Frustruus: True
+OG ⊂ DS: Frustruus 1.0977133353070359915 (0.1118 of DS); integer polynomial (70 digits) [2736, -7080, 4475]; tight: 30 corners of OG on 30 faces of DS, 0 contact edges, 0 contact faces; parts 1
+DS ⊂ rTI: Frustruus 3.086492836873475299 (0.2392 of rTI); integer polynomial (70 digits) [-64, -1680, 5795]; tight: 20 corners of DS on 20 faces of rTI, 0 contact edges, 0 contact faces; parts 1
+control: the two add up to the published O ⊂ rTI value: True
+DS window RT → M: s = 1.28115294937452681692064075465; integer polynomial (70 digits): [-16, -240, -540, 2700, -2025]; phi^3/3: -0.13087, 2 phi^3/3: -1.5429
+DS window M → I·φ³: s = 1.41202265916659656546972455624; integer polynomial (70 digits): [81, -216, 126, 24, 1]; phi^3/3: -3.7587e-30, 2 phi^3/3: -1.412
+DS window D′·φ³ → KS·φ³: s = 2.82404531833319313093944911249; integer polynomial (70 digits): [81, -432, 504, 192, 16]; phi^3/3: 1.412, 2 phi^3/3: 2.4825e-30
+FINAL ok
