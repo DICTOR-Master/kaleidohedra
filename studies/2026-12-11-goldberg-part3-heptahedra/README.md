@@ -141,8 +141,8 @@ checking and drafting with Claude (Anthropic).
 > FINAL ok).
 > Proved so far: 7-I, 7-I-s, 7-II, 7-II-s, 7-II-s-0, 7-III, 7-III-s, 7-III-s-0, 7-IV, 7-IV-s, 7-V, 7-VI, 7-VII, 7-VIII, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
 > 7-XVII, 7-XVIII, 7-XVIII-0, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
-> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (55 of the 56 symbols; 7-II, 7-IV, 7-VI, 7-VII,
-> 7-VIII for right prisms).
+> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (56 of the 56 symbols; 7-II, 7-IV, 7-VI, 7-VII,
+> 7-VIII, 7-IX for right prisms).
 > Still open: the pentagonal prism 7-IX (James's pentagon). 13 Dec: p3-t9a (member D = 1.2 rad, 213 blocks, FINAL ok)
 > found 4 three-block tilings; scripts/t9_check.py shows none recurs at D = 1.1 or 1.6 (special to the sample, not a
 > family tiling). The search did not find James's own (family-wide) tiling, so it is not a negative control: next, build
@@ -392,8 +392,18 @@ plane with congruent pentagons', Math. Mag. 51 (1978). Credit: James (via Gardne
    per cell; the exact cell tested at 9 members across the whole range: no overlap, window fully covered. Range: all sides
    positive exactly for `√5 - 2 < w < (√5 - 1)/2`, i.e. `53.13° < D < 126.87°`. Three-length members exactly:
    `BC = CD` at the root of `w³ - 5w² - 7w + 3` (`D = 76.764199°`), `BC = AB` at the root of `w³ + 6w² + w - 2`
-   (`D = 103.235801°`). Next: the generator to Lean (7-IX, the 56th).
+   (`D = 103.235801°`). 
 
+
+7. **Lean (14 Dec).** `lean/Hepta7IX.lean` `goldberg7IX_fillsSpace` (built, standard axioms, honesty scan ok; host 287c14f):
+   for every `w` with `0 < w² + 4w - 1`, `0 < 1 - w - w²` and the pentagon convex, the right prism of every height fills
+   space; `t9_member` at `w = 1/3`; `t9_sides` (right angle at `E`, `EA = DE`, `EA = AB + CD`, `A + D = π`). New library
+   `lean/PentaStrip.lean`: `strip_chart`, `side_split` (charts for tilings that are not edge-to-edge). Generator
+   `scripts/gen_t9.py` + `Hepta7IX.template`: six pieces (two mirrored) moved by the lattice, 34 charts (30 corners, 4
+   junctions), 30 side lemmas; every positivity fact as `cr2 · den = num · T` (ring) with `num`, `den` products of
+   `w² + 4w - 1`, `1 - w - w²`, `1 + 2w - w²`, `w² + 1`, `w`.
+8. **Second block search** (p3-t9b, member `D = 2.0`, FINAL ok): 2 three-block tilings with whole-side gluing; not checked
+   on other members (the `D = 1.2` ones were special to their member); not needed for 7-IX.
 
 ## Points to settle
 
