@@ -1,0 +1,8 @@
+k = 2: 80 shell pieces; volume 108.599928422 vs (k^3 - 1) vol B = 108.599928422
+   60 pieces: 6 corners, 5 faces, volume 0.452500
+   20 pieces: 12 corners, 8 faces, volume 4.072497
+k = φ: 80 shell pieces; volume 50.205250104 vs (k^3 - 1) vol B = 50.205250104
+   60 pieces: 6 corners, 5 faces, volume 0.209189
+   20 pieces: 12 corners, 8 faces, volume 1.882697
+pits: the triangle faces cut off at the corners are the pit walls; their 60 frusta make 12 pentagonal cup-frusta, one per pit;
+the hexagon faces give 20 hexagonal frusta (two hexagons and six trapezoids: 8 faces).

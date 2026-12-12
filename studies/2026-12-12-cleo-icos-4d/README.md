@@ -90,3 +90,14 @@ So a larger drop gives 12 separate pentagonal cups, one per pit, each a shell of
 (for small lifts), and each star floats in its own cup. They do not join into a net (the stars never touched), so this is
 not a Vacuus-like net of the whole shell. Compensation is simple: one pentagonal cup spacer (five equal plates) per pit
 restores every contact. For a large lift (k about 1.25 and above) the star leaves the pit entirely (first pilot).
+
+## Radial growth (scripts/radial_shell.py, float pilot; DICTO 12 Dec "projected lines from a common center", "yes pilot")
+The shell between the 20-piece body B and k B (scaled about the centre), cut by the planes through the centre that bound the
+pieces: each outer face of each piece gives one frustum (the cone from the centre over the face, between the face and k times
+it). For k = 2 and k = φ: 80 pieces, adding up exactly to (k^3 - 1) vol B (control):
+- 20 hexagonal frusta (12 corners, 8 faces: two hexagons and six trapezoids), over the hexagons;
+- 60 triangular frusta (6 corners, 5 faces), over the pit walls; the five round a pit join into one pentagonal cup-frustum,
+  so the pits of k B are those of B scaled by k (they carry over at any k).
+Per original piece: one hexagonal frustum and three triangular frusta. Every shell of a run in ratio k repeats the same
+shapes, k times larger: concentric skins round the centre at any k, as DICTO expected; the price is that the shell pieces
+are frusta, not the heptahedron itself.
