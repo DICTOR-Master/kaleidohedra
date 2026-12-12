@@ -183,9 +183,14 @@ checking and drafting with Claude (Anthropic).
 > corner set of 3 or 4 whose angles add up to 2 pi for all members (type 6: ABD, AEE, BCCD, CCEE; 7: ADD, BBC, ACEE; 8: AAB, CDD,
 > BCEE; 9: ABB, BCE, CCD, AADD, ADEE, EEEE), every arrangement, alone and in pairs: NO tile-transitive tiling for any of them.
 > Control: the same method finds type 5 from A x 6 + C x 3. This agrees with the classification of tile-transitive (isohedral)
-> pentagon tilings (Heesch and Kienzle 1963, recalled, SOURCE TO CHECK): all belong to Reinhardt's types 1 to 5. So the tilings
-> of 7-VI to 7-IX have two or three classes of tiles; the search must start from a cluster of 2 or 3 tiles (a fundamental
-> patch), which is also what the Lean cell framework and Poincare's theorem need (k copies per cell, any k).
+> pentagon tilings: a convex pentagon with a tile-transitive tiling is of types 1 to 5 (K. Reinhardt; the 24 isohedral pentagon
+> tilings of Grunbaum and Shephard use only these types), as stated in C. Mann, J. McLoud-Mann, D. Von Derau, Convex pentagons
+> that admit i-block transitive tilings, arXiv:1510.01186 (2015), section 1 (checked 12 Dec; local copy
+> sources/mann-2015-iblock). Their Table 3 (exhaustive computer search) lists types 6, 7, 8 and 9 among the pentagons with
+> 2-block transitive tilings (2-blocks with n = 10 nodes; their Figure 3 is a type 7 tiling by 2-blocks). So for 7-VI to 7-IX
+> the cell is a block of two pentagons whose copies tile transitively: the search starts from 2-tile blocks, which fits the
+> Lean cell framework (2k copies per lattice cell). Sources checked: arXiv:1510.01186 v1; Heesch and Kienzle (1963) is their
+> reference [5] for the general classification of tile shapes, not the pentagon result (my earlier recall was wrong there).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
