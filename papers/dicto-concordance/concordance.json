@@ -7725,6 +7725,13 @@
     "goes_to": "Goldberg Revisited Part III (paper, 7-IX section: method and search)",
     "date": "2026-12-13",
     "status": "waiting (exact cell and Lean next)"
+   },
+   {
+    "result": "James pentagons with three side lengths: only D = pi/2 (1, 1/2, sqrt2/2) and the mirror pair D ~ 76.76 / 103.24 deg (1, 0.67403, 0.32597); none with two. DICTO 13 Dec: pentagons can have more edge lengths but dodecahedra cannot be built with them (his PET-bottle dodecahedra: three at most), so only these members are dodecahedron candidates",
+    "study": "2026-12-11-goldberg-part3-heptahedra",
+    "goes_to": "Goldberg Revisited Part III (7-IX, buildable members)",
+    "date": "2026-12-13",
+    "status": "waiting (exact values next)"
    }
   ]
  },

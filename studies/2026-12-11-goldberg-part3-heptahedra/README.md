@@ -378,6 +378,13 @@ plane with congruent pentagons', Math. Mag. 51 (1978). Credit: James (via Gardne
    per cell, a third of them mirror images, half-turns (group p2), 3 tile classes. This is the published description of
    James's tiling (3-isohedral, 6-tile unit, p2), recovered without using his figure.
 4. **The range.** Members with `D > π/2` are the mirror images of `π - D` (`AB` and `CD` swap).
+5. **Three edge lengths: the link to dodecahedra** (DICTO 13 Dec: "I have created dodecahedra based on regular ones with pet
+   bottles and three was the maximum edge length posible without changing angles"; "pentagons can have more edge lengths but
+   you cant build dodecahedra with them"). The James pentagon has four side lengths in general (`EA = DE`, `AB`, `BC`, `CD`);
+   three only at `D = π/2` (`1, 1/2, √2/2`; its halves are 7-IX-s, 7-IX-s-0, proved) and at the mirror pair
+   `D ≈ 76.76°, 103.24°` (`BC = CD` or `BC = AB`; `1, 0.67403, 0.32597`, float; exact values next). No member has two.
+   So only these members are candidates for dodecahedra built with James-pentagon faces.
+
 Next: the 6-tile cell exact in `D`; generator to Lean (3 classes, mirror images, half-turns) = 7-IX, the 56th.
 
 ## Points to settle
