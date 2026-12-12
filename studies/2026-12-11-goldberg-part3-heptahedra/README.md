@@ -191,6 +191,10 @@ checking and drafting with Claude (Anthropic).
 > the cell is a block of two pentagons whose copies tile transitively: the search starts from 2-tile blocks, which fits the
 > Lean cell framework (2k copies per lattice cell). Sources checked: arXiv:1510.01186 v1; Heesch and Kienzle (1963) is their
 > reference [5] for the general classification of tile shapes, not the pentagon result (my earlier recall was wrong there).
+> NUMBERING: Goldberg's "Type 9" (7-IX: E = pi/2, A = pi - D, B = (pi + D)/2, C = pi - D/2; e = a = d + b, R. E. James) is
+> James's pentagon, type 10 in the current numbering (Mann et al. credit type 10 to R. James; their type 9 is M. Rice's
+> 2E + B = 2D + C = 2 pi, not in Goldberg's table). Their Table 3 has type 10 only with n = 17, 18 nodes, i.e. 3-blocks.
+> So: 7-VI, 7-VII, 7-VIII from 2-tile blocks (n = 10); 7-IX from 3-tile blocks. Goldberg's types 6-8 = current 6-8.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
