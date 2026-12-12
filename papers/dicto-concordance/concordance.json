@@ -13675,6 +13675,11 @@
    "result": "Hexagon pairs (DICTO 12 Dec): each of the five heptahedra meets a copy across its hexagon point-down in exactly two ways: twisted (point reflection) = parallelepiped (#126 Cor. 2, known) and mirror (point over point) = non-convex, notched; mirror-pair tiling open; float pilot",
    "study": "2026-12-12-hexagon-pairs",
    "goes_to": "#126 next version (remark) after exact check; asks DICTO which pair he means"
+  },
+  {
+   "result": "DICTO's six-ball pair (12 Dec, Zome photos): two heptahedra pentagon to pentagon, offset, one point up one down; piece 2 = point reflection through the midpoint of the two long-edge tips; each piece's hexagon corners at the other's long-edge midpoints; exact for all five pieces; occurs in the #126 brick tiling (shift -(2/3)Z in L)",
+   "study": "2026-12-12-hexagon-pairs",
+   "goes_to": "#126 next version (remark: how the pieces meet), Zome build sheet"
   }
  ],
  "book_homes": {
