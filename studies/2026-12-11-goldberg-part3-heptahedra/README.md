@@ -336,3 +336,8 @@ Its findings settle two of the points first listed here:
 3. Lean, class by class, reusing the Part I/II library (`FillsSpace`): first the prisms 7-I … 7-IX (a prism over a plane tiler
    fills space), then the halvings and quarterings of solids already proved to fill space in Parts I and II.
 4. Draft, scope check, his read.
+> RESUME POINT (12 Dec, end of session): lean/PrismLift.lean (M2b: prism_mem, prism_proj; points of the prism over a
+> polygon = polygon point x height in [0, H]) WRITTEN, NOT YET BUILT: next step copy to the host GoldbergRevisited/,
+> pilot-build (timeout 280), fix, scan, axioms, commit. Then M2c: assemble 7-II (planar group words s, g, G and lattice;
+> U3 invariance by composition identities; charts from t2_local / t2_line: corners A, B, D, E, C, the far break point F
+> with the case split on |BC| - |DE|, edge points), using cones_cover_of_balanced, corner_cover, tiling_of_local_cover.
