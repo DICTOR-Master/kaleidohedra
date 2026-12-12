@@ -270,7 +270,8 @@ theorem t5_far {HY} {{A B : Set Space}} (hA : ∀ z ∈ A, InT5 c1 c2 h z) (hBx 
         tries = ' | '.join(f'exact t5_near_{k}_{kk}_{q} {HA} x ha hb hc' for q in range(len(nr)))
         w(f'  interval_cases a <;> interval_cases b <;> first | omega | {tries}')
         w('')
-    # volume: cones from corner 0 (A at z = 0)
+    # volume: cones from corner 0 (A at z = 0). SUPERSEDED 12 Dec: this dissection needs c1 > 1/2 (true on the region,
+    # beyond nlinarith); lean/Hepta7VT.lean's t5T0..t5T8 and t5_volume come from gen_t5_vol.py (fan from A, all linear).
     P1 = np.array([[ev(x, (1.0, -1.2, 1.0)) for x in p] for p in PS]); hull = ConvexHull(P1)
     tets = []
     for tri in hull.simplices:
