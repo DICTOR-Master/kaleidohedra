@@ -134,6 +134,19 @@ checking and drafting with Claude (Anthropic).
 > construction yet); 7-XVIII, 7-XVIII-0 (no construction: Goldberg's "unsymmetric dodecahedron" is not specified in the held pages).
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
+> 7-II PILOT (12 Dec; scripts/t2_explore.py, t2_normal.py; float, FINAL ok): the type-2 tiling ("A + B + D = 2 pi; a = d",
+> i.e. C + E = pi, EA = CD) is NOT edge-to-edge (a C and an E meet on the straight edge of a third tile), which is why the
+> edge-pairing search found nothing generic. Searching the corner A + B + D = 2 pi instead (both cyclic orders, each neighbour
+> turned or mirrored): exactly one arrangement tiles every generic member (10 of 10): the tile across AB is the half-turn about
+> the midpoint of AB; the tile across EA is the glide reflection gamma with gamma(D) = A, gamma(C) = E. Normal form for Lean
+> (polynomial): gamma(x, y) = (x + 1, -y); A = (0, a2), D = (-1, -a2); C = B + lam (D' - B) with D' = gamma^-1(D) = (-2, a2)
+> (C on the segment B D': this IS the condition C + E = pi); E = gamma(C); free a2, b1, b2, 0 < lam < 1 (four, as the type).
+> Group: 4 motions per cell (id, gamma, sigma, sigma gamma; sigma gamma is the glide (x, y) -> (b1 - 1 - x, y + a2 + b2) with a
+> vertical axis), lattice (2, 0), (0, 2(a2 + b2)); cell = 4 pentagons; tiling grown to radius 8 for 8 random members.
+> Fault met (fixed, guarded): shapely 2.2 (GEOS) reported a full-tile intersection for two tiles sharing an edge whose endpoints
+> differ by 1e-16; overlap is now decided by the separating-line test for convex polygons (sat_overlap); an earlier 'model 1
+> fails on 40%' reading was this fault. Next: gen_t2.py (from gen_t5.py), four parameters; near pairs that share an edge line
+> are separated by that line using only the convexity hypotheses.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
