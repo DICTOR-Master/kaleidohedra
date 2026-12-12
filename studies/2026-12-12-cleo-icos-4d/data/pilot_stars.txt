@@ -1,0 +1,9 @@
+5-cell: 5 vertices, 5 cells, edge 1.414214; star of a vertex: 4 cells (link has 4 corners); neighbours in one hyperplane True; v -> link centre True; star cells regular True; cutting at 1/3 commutes with the shadow True
+  P1 exact cover of the 5 cells by vertex stars: NONE
+16-cell: 8 vertices, 16 cells, edge 1.414214; star of a vertex: 8 cells (link has 6 corners); neighbours in one hyperplane True; v -> link centre True; star cells regular True; cutting at 1/3 commutes with the shadow True
+  P1 exact cover of the 16 cells by vertex stars: FOUND 2 vertices [0, 1]
+600-cell: 120 vertices, 600 cells, edge 0.618034; star of a vertex: 20 cells (link has 12 corners); neighbours in one hyperplane True; v -> link centre True; star cells regular True; cutting at 1/3 commutes with the shadow True
+  shadow piece similar to the Cleo-Icos (pairwise distances up to scale): True; scale 1.618034
+  flat 3D: five regular tetrahedra round an edge leave 7.3561 degrees
+  P1 exact cover of the 600 cells by vertex stars: NONE
+FINAL ok

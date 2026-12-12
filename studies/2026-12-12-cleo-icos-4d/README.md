@@ -1,0 +1,30 @@
+# Cleo-Icos and the 600-cell (12 Dec 2026)
+DICTO 12 Dec: "perhaps heptahedra could build the surface of the 120-cell or 600-cell anyway ... so a fold wouldn't be needed";
+"start pilots, I like the Cleo-Icos idea" (Scutoid-Frusta 4D cells on the back burner). With Claude (Anthropic).
+The cells of a regular 4D polytope are flat; the curvature is only in the gluing (5 regular tetrahedra round an edge leave
+7.3561 degrees in flat 3D; none in the 600-cell). So pieces that fill each cell, matching across faces, fill the surface.
+
+## P3: the DICTO Heptahedra T, O, I are shadows of 4D vertex stars (scripts/pilot_stars.py, data/pilot_stars.txt, FINAL ok)
+The regular polytopes with tetrahedral cells {3,3,q} (q = 3, 4, 5: 5-cell, 16-cell, 600-cell) have as vertex links the
+tetrahedron, octahedron and icosahedron. Exactly (sympy, Q(sqrt5)): the neighbours of a vertex v lie in one hyperplane; the
+orthogonal projection along v onto it sends v to the centre of the link and each regular cell (v, a, b, c) of the star to the
+centre tetrahedron (centre, a, b, c) of the link solid. The projection is affine, so cutting the three outer corners at 1/3
+commutes with it. Hence: **the regular tetrahedron cut at three corners by 1/3 (Conway and Torquato's heptahedron), placed
+in every cell of the vertex star with v kept, has as its shadow the DICTO Heptahedron of the link solid**: 4 pieces of the
+5-cell -> T, 8 of the 16-cell -> O, 20 of the 600-cell -> I, the Cleo-Icos (checked against the Cleo-Icos itself up to
+similarity: scale φ). The three heptahedra on triangular faces are one 4D piece seen from the three polytopes with
+tetrahedral cells: regular in 4D, squashed in the shadow, and with gaps (7.36 degrees round each edge for 20) if laid flat
+unsquashed. (D and C come from pentagon and square faces and are not of this kind.)
+
+## P1: the whole surface from cut pieces, one kept corner per cell
+Every cell can keep one corner and lose the other three (at 1/3): the surface is then 600 cut pieces plus 1800 small corner
+tetrahedra (edge 1/3 of the cell edge) gathered round the vertices. The neat version, every chosen vertex keeping its
+whole star (30 stars of 20 = 30 Cleo-Icos clusters in 4D), needs an exact cover of the 600 cells by vertex stars:
+- 600-cell: NONE (Algorithm X, exhaustive). No set of vertices has exactly one in every cell.
+- 16-cell: yes, two antipodal vertices (16 cells = 2 stars of 8: the surface = 16 O-type cut pieces + small corners).
+- 5-cell: none (5 cells, stars of 4; control).
+So the 16-cell's surface is two whole O stars; the 600-cell's can be built from cut pieces only with partial stars.
+
+NEXT (pilots): how many kept-corner assignments give the most whole Cleo-Icos stars (largest packing of disjoint vertex
+stars, i.e. vertices pairwise not sharing a cell); whether the small corner tetrahedra can be merged with neighbouring pieces
+into heptahedra; the 120-cell (dodecahedral cells, link tetrahedron: its stars give T-type shadows of a different piece).
