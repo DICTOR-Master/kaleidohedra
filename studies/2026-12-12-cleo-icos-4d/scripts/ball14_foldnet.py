@@ -26,6 +26,9 @@ ang = lambda i, j: float(np.degrees(np.arccos(np.clip(W[i] @ W[j], -1, 1))))
 rho = np.arcsin(0.5 / Rb)
 ties = {(i, j): ang(i, j) - 2 * np.degrees(rho) for i, j in itertools.combinations(range(14), 2) if ang(i, j) <= max(amin + 3.0, 60.5)}
 assert all(t in adj for t in ties)
+for (f, g) in adj:                                      # DICTO 13 Dec: hexagon caps 13, 14 tie to ALL SIX neighbours
+    if 12 in (f, g) or 13 in (f, g): ties.setdefault((f, g), ang(f, g) - 2 * np.degrees(rho))
+print('hexagon ties: 13 ->', sorted(g + 1 for (f, g) in ties if f == 12) + sorted(f + 1 for (f, g) in ties if g == 12), ' 14 ->', sorted(f + 1 for (f, g) in ties if g == 13))
 def local(f):                                            # 2D coords of face f in a right-handed frame with outward normal
     nrm = W[f]; e1 = n(np.cross(nrm, [0.3, 0.5, 0.8])); e2 = np.cross(nrm, e1); c = W[f] * Rb
     return {k: np.array([(V3[k] - c) @ e1, (V3[k] - c) @ e2]) for k in regs[f]}, np.zeros(2)
@@ -85,7 +88,7 @@ for (f, g), (a, b) in adj.items():
         L = next(letters); c_ = col(ties[(f, g)])
         for q, r in ((f, g), (g, f)):
             A, B = place[q][0][a], place[q][0][b]; m = (A + B) / 2; cq = place[q][1]; inw = n(cq - m)
-            ax.plot(*zip(m, m + 0.32 * inw), color=c_, lw=9, solid_capstyle='butt', zorder=2.5, path_effects=OUT)
+            ax.plot(*zip(m, cq - 0.5 * inw), color=c_, lw=9, solid_capstyle='butt', zorder=2.5, path_effects=OUT)
             ax.text(*(m + 0.08 * inw - 0.12 * n(np.array([-(B - A)[1], (B - A)[0]])) * 0), L, ha='center', va='center', fontsize=11, weight='bold', color='black', zorder=4,
                     bbox=dict(boxstyle='circle,pad=0.2', fc=c_, ec='black', lw=2))
 ax.set_aspect('equal'); ax.axis('off'); ax.autoscale_view()
