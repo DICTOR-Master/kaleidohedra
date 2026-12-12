@@ -1,0 +1,6 @@
+DS corners 92  scale 1/2√6 + 1/6√30
+vol DS = 45/8 + 15/8√5 ; equals (45 + 15√5)/8 exactly: True
+control: vol rTI - vol OG = published O ⊂ rTI Frustruus exactly: True
+OG ⊂ DS: Frustruus 295/228 + -5/57√5 (= the 70-digit closed form exactly: True); inside True; 30 corners of OG on 30 faces of DS, 0 contact edges, 0 contact faces; parts 1
+DS ⊂ rTI: Frustruus -105/8 + 29/4√5 (= the 70-digit closed form exactly: True); inside True; 20 corners of DS on 20 faces of rTI, 0 contact edges, 0 contact faces; parts 1
+FINAL ok

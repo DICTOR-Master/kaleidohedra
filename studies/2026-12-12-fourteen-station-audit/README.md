@@ -61,3 +61,14 @@ quadratic over Q (or its square). These are 70-digit identifications, not yet ex
 - Control: the two add up exactly (as written) to the published O ⊂ rTI Frustruus −5395/456 + 1633√5/228.
 - Windows: DS between M and I·φ³ at φ³/3 (polynomial (9x² − 12x − 1)², the value of rTI and TI); between D′·φ³ and KS·φ³
   at 2φ³/3; between RT and M at (−15 + 9√5)/4 ≈ 1.2811529494 (polynomial (4x² + 30x − 45)²).
+
+## 6. The Dancing Sun EXACTLY (python-flint; scripts/q235.py, ds_exact2.py, gnomon14x.py; jobs FINAL ok)
+q235.py: exact arithmetic in Q(sqrt2, sqrt3, sqrt5) (8 rational coordinates, FLINT fmpq; inverse via the Galois
+conjugates; signs by Arb balls with proved error bounds). With it every Dancing Sun number of section 5 is now exact:
+- DS corners exact (scale √6/2 + √30/6, as in the 9 Dec study); every facet checked exactly planar and supporting.
+- vol DS = 45/8 + 15√5/8 exactly; vol rTI − vol OG = the published O ⊂ rTI Frustruus exactly (control).
+- OG ⊂ DS = 295/228 − 5√5/57, DS ⊂ rTI = −105/8 + 29√5/4 exactly (= the section 5 closed forms); contacts exact: 30
+  corners of OG on 30 faces of DS, 20 corners of DS on 20 faces of rTI; one part each.
+- #54 Proposition 1 rerun with DS exact (gnomon14x.py): the same 24 windows; the three DS windows are exact single
+  touching scales: −15/4 + 9√5/4 (RT → M), 2/3 + √5/3 = φ³/3 (M → I·φ³), 4/3 + 2√5/3 = 2φ³/3 (D′·φ³ → KS·φ³).
+So the whole fourteen-station audit is exact; nothing rests on numerical identification.
