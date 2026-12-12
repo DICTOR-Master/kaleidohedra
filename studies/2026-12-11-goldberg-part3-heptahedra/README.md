@@ -257,7 +257,8 @@ checking and drafting with Claude (Anthropic).
 > lattice that COVER space, with volumes adding up to at most the cell volume, form a tiling (null overlaps follow:
 > null_inter_of_tsum_le, lattice_null_of_cover; then tiling_of_cells). Built, standard axioms, honesty scan ok. So the
 > Poincare argument only has to give coverage; disjointness (the covering-space part, steps 1-2) is no longer needed.
-> For 7-VII the volume side is exact already (8 copies per pgg cell); coverage is what remains.
+> For 7-VII: the volume side is one identity still to check (8 copies of the pentagon per lattice cell of the pgg group);
+> coverage is the main remaining part.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
