@@ -165,6 +165,14 @@ checking and drafting with Claude (Anthropic).
 > with side pairings whose corner cycles close up, angle sums 2 pi, generates a discrete group and tiles the plane by its
 > images). For type 2 the polygon is the pentagon with the straight point where C and E meet marked as a corner of angle pi.
 > The same theorem would serve types 6 to 9 and the other isohedral prisms.
+> 7-VI TO 7-IX PILOT (12 Dec, decision 2; scripts/t69_explore.py, t_lib.py, t_control.py; float): each of types 6, 7, 8, 9
+> (Goldberg's conditions, sides a = EA ... e = DE) is a one-parameter family; members solved from the conditions. Search: every
+> corner set of 3 or 4 whose angles add up to 2 pi for all members (type 6: ABD, AEE, BCCD, CCEE; 7: ADD, BBC, ACEE; 8: AAB, CDD,
+> BCEE; 9: ABB, BCE, CCD, AADD, ADEE, EEEE), every arrangement, alone and in pairs: NO tile-transitive tiling for any of them.
+> Control: the same method finds type 5 from A x 6 + C x 3. This agrees with the classification of tile-transitive (isohedral)
+> pentagon tilings (Heesch and Kienzle 1963, recalled, SOURCE TO CHECK): all belong to Reinhardt's types 1 to 5. So the tilings
+> of 7-VI to 7-IX have two or three classes of tiles; the search must start from a cluster of 2 or 3 tiles (a fundamental
+> patch), which is also what the Lean cell framework and Poincare's theorem need (k copies per cell, any k).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
