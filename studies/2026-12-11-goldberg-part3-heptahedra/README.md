@@ -140,11 +140,11 @@ checking and drafting with Claude (Anthropic).
 > prism cut into three tetrahedra: every sign is h times a sum of the convexity conditions (scripts/gen_t5_vol.py, exact,
 > FINAL ok).
 > Proved so far: 7-I, 7-I-s, 7-III, 7-III-s, 7-III-s-0, 7-IV, 7-IV-s, 7-V, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
-> 7-XVII, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
-> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (45 of the 56 symbols; 7-IV for
+> 7-XVII, 7-XVIII, 7-XVIII-0, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
+> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (47 of the 56 symbols; 7-IV for
 > right prisms).
 > Still open: the pentagonal prisms 7-II, 7-VI to 7-IX, the -s, -s-0 halves of 7-II and 7-V to 7-IX (7-VI to 7-IX: no exact
-> construction yet); 7-XVIII, 7-XVIII-0 (construction found 12 Dec, pilot exact; see 7-XVIII below; no Lean yet).
+> construction yet); 
 > 7-XVIII (12 Dec). Source: Goldberg 1978, sec. 5 (p. 181): "An unsymmetric rhombic dodecahedral space-filler can be
 > divided by two skew planes through the axis into four congruent heptahedra, shown as 7-XVIII and 7-XVIII-0." (The
 > earlier note here missed this sentence.) The solid itself comes from Goldberg 1981, Geom. Dedicata 10, 79-89
@@ -158,7 +158,13 @@ checking and drafting with Claude (Anthropic).
 > (p,q,0), (p,-q,0), each next layer the mirror image moved by (p,0,H+a); interface heights match at every grid point,
 > the unmirrored layer fails; volumes add up. Controls: u = v gives mirrors (the symmetric cell, 7-XIV's family);
 > the square gains mirrors x = +-y. scripts/t18_pilot.py, data/t18_pilot.txt, exact, FINAL ok.
-> Next (Lean): the cell fills space (two copies per lattice cell), then fillsSpace_inter_of_cover with the half-turns.
+> LEAN (12 Dec, built, standard axioms, honesty scan ok): lean/t18/ (Hepta7XVIII base, 4 pair modules, Hepta7XVIIIT:
+> t18_isTiling, the normalised cell p = q = a = 1, every H >= 0, 0 < u < 1, two cells per lattice cell, 106 near pairs by
+> generated planes, volume 2H + 2 as four quarters of 6 tetrahedra; scripts/gen_t18.py); lean/HeptaStretch.lean
+> isTiling_conj (a linear map commuting with the motions carries a tiling to a tiling; here diag(p, q, a), all motions
+> being sign matrices with translations); lean/Hepta7XVIIIQ.lean goldberg7XVIII_fillsSpace (every p, q, a > 0, H >= 0,
+> 0 < u < a; the cell's 18 corners explicit, the quarter x, y >= 0, fillsSpace_inter_of_cover with the half-turns about
+> the z-axis and the x- and y-axes at height H/2) and goldberg7XVIII0_fillsSpace (H = 0).
 > The data note "Goldberg's unsymmetric dodecahedron" (Downloads, 12 Dec) is superseded: its tristable dodecahedron
 > (non-convex, triangles) and pyritohedron are not this solid; its lead to the 1981 paper was right.
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
