@@ -253,6 +253,11 @@ checking and drafting with Claude (Anthropic).
 > STEP 1 DONE (12 Dec): lean/Poincare.lean covering_injective_of_simplyConnected: a covering map p : E -> X with X
 > simply connected and locally path-connected and E connected is injective (lift id to a section s; s o p = id by unique
 > lifting). Built, axioms propext, Classical.choice, Quot.sound; honesty scan ok. Next: step 2 (polygon with paired arcs).
+> SHORTER ROUTE (12 Dec): lean/PoincareCover.lean tiling_of_cover: finitely many compact convex copies repeated by a
+> lattice that COVER space, with volumes adding up to at most the cell volume, form a tiling (null overlaps follow:
+> null_inter_of_tsum_le, lattice_null_of_cover; then tiling_of_cells). Built, standard axioms, honesty scan ok. So the
+> Poincare argument only has to give coverage; disjointness (the covering-space part, steps 1-2) is no longer needed.
+> For 7-VII the volume side is exact already (8 copies per pgg cell); coverage is what remains.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
