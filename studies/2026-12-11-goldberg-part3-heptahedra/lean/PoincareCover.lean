@@ -144,4 +144,60 @@ theorem tiling_of_cover {ι : Type} [Fintype ι] {P : Set Space} (hPc : IsCompac
 
 end LatticeCover
 
+section Cones
+
+/-- 2D cross product -/
+def cr2 (u v : ℝ × ℝ) : ℝ := u.1 * v.2 - u.2 * v.1
+
+/-- the closed cone spanned by `u` and `v` (the directions turning positively from `u` to `v`, less than `π`) -/
+def cone2 (u v : ℝ × ℝ) : Set (ℝ × ℝ) := {d | ∃ a b : ℝ, 0 ≤ a ∧ 0 ≤ b ∧ d = a • u + b • v}
+
+/-- **three cones round a point cover the plane** when their edge directions turn positively, each by less than `π`:
+every direction lies in one of the cones -/
+theorem cones3_cover {u0 u1 u2 : ℝ × ℝ} (h01 : 0 < cr2 u0 u1) (h12 : 0 < cr2 u1 u2) (h20 : 0 < cr2 u2 u0)
+    (d : ℝ × ℝ) : d ∈ cone2 u0 u1 ∨ d ∈ cone2 u1 u2 ∨ d ∈ cone2 u2 u0 := by
+  -- Cramer: d = (cr2 d u1 / cr2 u0 u1) u0 + (cr2 u0 d / cr2 u0 u1) u1, and likewise for the other pairs
+  have key : ∀ {p q : ℝ × ℝ}, 0 < cr2 p q → d = (cr2 d q / cr2 p q) • p + (cr2 p d / cr2 p q) • q := by
+    intro p q hpq
+    have hne : cr2 p q ≠ 0 := hpq.ne'
+    ext
+    · simp only [Prod.smul_fst, Prod.fst_add, smul_eq_mul]
+      rw [div_mul_eq_mul_div, div_mul_eq_mul_div, ← add_div, eq_div_iff hne]
+      simp only [cr2]; ring
+    · simp only [Prod.smul_snd, Prod.snd_add, smul_eq_mul]
+      rw [div_mul_eq_mul_div, div_mul_eq_mul_div, ← add_div, eq_div_iff hne]
+      simp only [cr2]; ring
+  have cone_of : ∀ {p q : ℝ × ℝ}, 0 < cr2 p q → 0 ≤ cr2 d q → 0 ≤ cr2 p d → d ∈ cone2 p q := by
+    intro p q hpq h1 h2
+    exact ⟨_, _, div_nonneg h1 hpq.le, div_nonneg h2 hpq.le, key hpq⟩
+  -- the signs s_i = cr2 u_i d: d is in cone (u_i, u_{i+1}) when s_i >= 0 and s_{i+1} <= 0
+  by_cases a0 : 0 ≤ cr2 u0 d
+  · by_cases a1 : 0 ≤ cr2 u1 d
+    · by_cases a2 : 0 ≤ cr2 u2 d
+      · -- all three >= 0: impossible unless d = 0 (then any cone)
+        have hsum : cr2 u1 u2 * cr2 u0 d + cr2 u2 u0 * cr2 u1 d + cr2 u0 u1 * cr2 u2 d = 0 := by
+          simp only [cr2]; ring
+        have e0 : cr2 u0 d = 0 := by nlinarith [mul_nonneg h12.le a0, mul_nonneg h20.le a1, mul_nonneg h01.le a2]
+        have e1 : cr2 u1 d = 0 := by nlinarith [mul_nonneg h12.le a0, mul_nonneg h20.le a1, mul_nonneg h01.le a2]
+        left
+        exact cone_of h01 (by simp only [cr2] at *; linarith) (le_of_eq e0.symm)
+      · right; left
+        exact cone_of h12 (by simp only [cr2] at *; linarith) a1
+    · left
+      exact cone_of h01 (by simp only [cr2] at *; linarith) a0
+  · by_cases a2 : 0 ≤ cr2 u2 d
+    · right; right
+      exact cone_of h20 (by simp only [cr2] at *; linarith) a2
+    · by_cases a1 : 0 ≤ cr2 u1 d
+      · right; left
+        exact cone_of h12 (by simp only [cr2] at *; linarith) a1
+      · -- all three < 0: impossible
+        exfalso
+        have hsum : cr2 u1 u2 * cr2 u0 d + cr2 u2 u0 * cr2 u1 d + cr2 u0 u1 * cr2 u2 d = 0 := by
+          simp only [cr2]; ring
+        simp only [not_le] at a0 a1 a2
+        nlinarith [mul_pos h12 (neg_pos.mpr a0), mul_pos h20 (neg_pos.mpr a1), mul_pos h01 (neg_pos.mpr a2)]
+
+end Cones
+
 end GoldbergRevisited

@@ -259,6 +259,12 @@ checking and drafting with Claude (Anthropic).
 > Poincare argument only has to give coverage; disjointness (the covering-space part, steps 1-2) is no longer needed.
 > For 7-VII: the volume side is one identity still to check (8 copies of the pentagon per lattice cell of the pgg group);
 > coverage is the main remaining part.
+> COVERAGE PLAN: union of the copies closed (locally finite, as in lattice_cover) and open (each point has a covered
+> disc: inside a copy; across an arc the paired neighbour; at a corner the cycle's copies, which near the corner are cones).
+> cones3_cover (PoincareCover.lean, built, standard axioms): three cones whose edge directions turn positively, each by
+> less than pi, cover the plane (Cramer + the identity cr(u1,u2) u0 + cr(u2,u0) u1 + cr(u0,u1) u2 = 0). Cycles of 2
+> (pi + pi, half-planes) and of 4 (merge two cones when their union is convex) reduce to this. Next: a convex polygon
+> equals its corner cone near the corner; then the open-closed argument.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
