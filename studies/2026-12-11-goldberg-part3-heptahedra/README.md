@@ -287,6 +287,24 @@ checking and drafting with Claude (Anthropic).
 > less than pi, cover the plane (Cramer + the identity cr(u1,u2) u0 + cr(u2,u0) u1 + cr(u0,u1) u2 = 0). Cycles of 2
 > (pi + pi, half-planes) and of 4 (merge two cones when their union is convex) reduce to this. Next: a convex polygon
 > equals its corner cone near the corner; then the open-closed argument.
+> M1 DONE (12 Dec; lean/PolyLocal.lean, built, standard axioms): corner_cover (cones round a point that cover all
+> directions, each with its corner triangle in a set Q_j: a whole ball round the point lies in the union; the ball's
+> radius comes from Cramer's rule and |cr2 d v| <= 2 |d| |v|), cones4_cover, mem_hull3. M2a DONE (PoincareCover.lean):
+> lattice_union_univ_of_open (lattice copies of compact pieces whose union contains a ball round each of its points fill
+> space: closed by local finiteness, open, space connected) and tiling_of_local_cover (with the volume bound: a tiling).
+> So 7-II, 7-VII etc. need only LOCAL charts: for each point of the base copies, a ball covered by nearby copies; the
+> copies at a corner or edge are the same for every member, so no bound over the family is needed.
+> Simplification noted for the charts: a family of directions D_i with a vanishing combination sum mu_i D_i = 0
+> (mu_i >= 0, not all 0) is covered by the cones (D_i, D_i+1): otherwise all cr2(D_i, d) have one strict sign. For a
+> point x of P the weights are those of x in P (any point, no half-plane description needed); for a corner cycle
+> they come from the Plucker identity; for an edge point from its position on the edge.
+> 7-II LOCAL STRUCTURE (12 Dec; scripts/t2_local.py, t2_line.py, float): neighbours (s = half-turn about the midpoint of
+> AB, g = glide, G = g^-1): corner A: P(A), g(D), s(B); corner B: P(B), s(A), sg(D); corner D: P(D), G(A), Gs(B); across
+> AB: s; across CD: G (its EA); across EA: g (its CD). The line through B, C, D' = G(D) carries P's BC and G(P)'s DE;
+> the far side carries sg(P)'s DE and sgg(P)'s BC covering EXACTLY the segment B..D' (400 of 400 members), with its break
+> point F at |BF| = |DE|, while this side breaks at C, |BC| from B. C before F and F before C both occur (203 / 197);
+> so the charts on that line split by the sign of |BC| - |DE| (and C = F when they are equal). The same holds on the
+> line through E, D and its image (corner E: P(E), g(C) and a far copy whose edge holds E).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point

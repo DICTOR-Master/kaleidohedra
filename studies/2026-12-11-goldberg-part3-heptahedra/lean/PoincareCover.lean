@@ -200,4 +200,48 @@ theorem cones3_cover {u0 u1 u2 : ℝ × ℝ} (h01 : 0 < cr2 u0 u1) (h12 : 0 < cr
 
 end Cones
 
+section OpenCover
+
+variable {b : Fin 3 → Space} (hb : rdet (b 0) (b 1) (b 2) ≠ 0)
+include hb
+
+/-- **open and closed**: a union of lattice translates of finitely many compact pieces in which every point has a
+ball round it inside the union is all of space (the union is closed by local finiteness; space is connected) -/
+theorem lattice_union_univ_of_open {ι : Type} [Fintype ι] (K : ι → Set Space) (hK : ∀ k, IsCompact (K k))
+    (hne : ∃ k, (K k).Nonempty)
+    (hopen : ∀ z ∈ (⋃ k, ⋃ x : Fin 3 → ℤ, latR b x +ᵥ K k), ∃ ε > 0,
+      Metric.ball z ε ⊆ ⋃ k, ⋃ x : Fin 3 → ℤ, latR b x +ᵥ K k) :
+    (⋃ k, ⋃ x : Fin 3 → ℤ, latR b x +ᵥ K k) = univ := by
+  set U := ⋃ k, ⋃ x : Fin 3 → ℤ, latR b x +ᵥ K k with hU
+  have hUG : U = ⋃ k, ⋃ g : GBR hb, (g : Space) +ᵥ K k := by
+    rw [hU]; ext z; simp only [mem_iUnion]
+    constructor
+    · rintro ⟨k, x, hz⟩; exact ⟨k, ⟨latR b x, (mem_GBR hb).mpr ⟨x, rfl⟩⟩, hz⟩
+    · rintro ⟨k, g, hz⟩
+      obtain ⟨x, hx⟩ := (mem_GBR hb).mp g.2
+      exact ⟨k, x, by rw [← hx]; exact hz⟩
+  have hUc : IsClosed U := by
+    rw [hUG]
+    exact isClosed_iUnion_of_finite fun k =>
+      (GBR_locallyFinite hb (hK k)).isClosed_iUnion fun g => by
+        rw [← Set.image_vadd]; exact ((hK k).image (continuous_const.add continuous_id)).isClosed
+  have hUo : IsOpen U := Metric.isOpen_iff.mpr hopen
+  obtain ⟨k, w, hw⟩ := hne
+  have hUne : U.Nonempty := ⟨latR b 0 +ᵥ w, mem_iUnion.mpr ⟨k, mem_iUnion.mpr ⟨0, vadd_mem_vadd_set hw⟩⟩⟩
+  exact (isClopen_iff.mp ⟨hUc, hUo⟩).resolve_left hUne.ne_empty
+
+/-- **tiling from local covering**: compact convex copies `g k '' P`, repeated by a lattice, with volumes adding up to
+at most the cell volume, in which every point of the union has a ball round it inside the union, form a tiling -/
+theorem tiling_of_local_cover {ι : Type} [Fintype ι] [Nonempty ι] {P : Set Space} (hPc : IsCompact P)
+    (hPv : Convex ℝ P) (hPne : P.Nonempty) (g : ι → Space ≃ᵃⁱ[ℝ] Space)
+    (hopen : ∀ z ∈ (⋃ k, ⋃ x : Fin 3 → ℤ, latR b x +ᵥ g k '' P), ∃ ε > 0,
+      Metric.ball z ε ⊆ ⋃ k, ⋃ x : Fin 3 → ℤ, latR b x +ᵥ g k '' P)
+    (hvol : ∑ k, volume (g k '' P) ≤ ENNReal.ofReal |rdet (b 0) (b 1) (b 2)|) :
+    IsTiling P (fun p : ι × (Fin 3 → ℤ) => (g p.1).trans (AffineIsometryEquiv.constVAdd ℝ Space (latR b p.2))) :=
+  tiling_of_cover hb hPc hPv g
+    (lattice_union_univ_of_open hb (fun k => g k '' P) (fun k => hPc.image (g k).continuous)
+      ⟨Classical.arbitrary ι, hPne.image _⟩ hopen) hvol
+
+end OpenCover
+
 end GoldbergRevisited
