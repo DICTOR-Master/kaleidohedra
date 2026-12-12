@@ -1,0 +1,5 @@
+face contacts in the exact growth (k = 1): 150 ; body-star 60 ; star-star (different pits) 0 ; within one star 60 ; body-body 30
+per unit (k - 1): contacts that open into plates 60  (thickness 1.0787 to 1.0787 ); contacts that only slide 90  (body-body and within a star: 90 )
+contacts that would close (overlap): 0
+sliding contacts between a star and something outside it: 0  -> every star is enclosed by opened plates: a closed net
+plate volume per unit (k - 1) (sum of thickness x area, small k): 11.635707

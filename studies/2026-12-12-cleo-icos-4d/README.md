@@ -81,8 +81,12 @@ k (2/3)V: k = 1 (control): no overlap, pits exactly full. k > 1: still no overla
 gaps open of two kinds:
 - in each pit, a pentagonal cup under the lifted star (the pit is shallow: depth about 0.28 for |V| = 1.90, so already at
   k = 1.1 about 83% of the pit, 0.060 of 0.072, is empty; at k = 1.25 the star clears the pit entirely);
-- between the stars of neighbouring pits, slabs over their shared faces, of thickness up to 1.08 (k - 1) (zero where the
-  relative motion lies in the face).
-So a larger drop gives an "exploded" growth: no clashes, but plate-shaped gaps (slabs) and pentagonal cups. These are not
-heptahedra; filling them means plates between the pieces, the Vacuus idea of plates on the shared faces. Exact shapes and
-whether the plates of one shell make a closed Vacuus-like net: not computed (next step if wanted).
+- CORRECTED by scripts/pit_net.py (face contacts with positive shared area): the stars of different pits never touch in
+  the exact 80-piece growth (0 contacts; the first pilot's "330 contacts between pits" came from a faulty contact test, so its
+  "slabs between neighbouring stars" are withdrawn). The exact growth has 150 face contacts: 60 body-star, 60 within a star,
+  30 body-body. Lifting the stars opens exactly the 60 body-star contacts, all by the same thickness 1.0787 (k - 1) (the lift
+  times the cosine of the pit wall's angle to the axis); the other 90 only slide; none closes.
+So a larger drop gives 12 separate pentagonal cups, one per pit, each a shell of five equal plates of uniform thickness
+(for small lifts), and each star floats in its own cup. They do not join into a net (the stars never touched), so this is
+not a Vacuus-like net of the whole shell. Compensation is simple: one pentagonal cup spacer (five equal plates) per pit
+restores every contact. For a large lift (k about 1.25 and above) the star leaves the pit entirely (first pilot).
