@@ -144,7 +144,23 @@ checking and drafting with Claude (Anthropic).
 > 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (45 of the 56 symbols; 7-IV for
 > right prisms).
 > Still open: the pentagonal prisms 7-II, 7-VI to 7-IX, the -s, -s-0 halves of 7-II and 7-V to 7-IX (7-VI to 7-IX: no exact
-> construction yet); 7-XVIII, 7-XVIII-0 (no construction: Goldberg's "unsymmetric dodecahedron" is not specified in the held pages).
+> construction yet); 7-XVIII, 7-XVIII-0 (construction found 12 Dec, pilot exact; see 7-XVIII below; no Lean yet).
+> 7-XVIII (12 Dec). Source: Goldberg 1978, sec. 5 (p. 181): "An unsymmetric rhombic dodecahedral space-filler can be
+> divided by two skew planes through the axis into four congruent heptahedra, shown as 7-XVIII and 7-XVIII-0." (The
+> earlier note here missed this sentence.) The solid itself comes from Goldberg 1981, Geom. Dedicata 10, 79-89
+> (sources/goldberg-1981-dodecahedral): honeycomb cells, rhombic prisms whose ends are corrugated interfaces between
+> layers. Reading tested: rhombus |x|/p+|y|/q <= 1 (p != q), corners at z = +-H/2; top: apex H/2+a, side midpoints
+> H/2+u on one pair of opposite sides and H/2+v on the other (u + v = a, u, v > 0); bottom: the top turned over by
+> the half-turn about the x-axis (midpoint values swap). For u != v its only symmetries are the half-turns about x, y,
+> z: no plane of symmetry ("unsymmetric"); the planes x = 0, y = 0 through the axis and the lateral edges are not
+> symmetry planes ("skew"); they cut it into 4 directly congruent quarters with 8 corners, 7 faces, 13 edges (H > 0;
+> Goldberg's 7-XVIII: F18, 13 edges) and 6, 7, 11 (H = 0; 7-XVIII-0: F44, 11 edges). It fills space: layers by
+> (p,q,0), (p,-q,0), each next layer the mirror image moved by (p,0,H+a); interface heights match at every grid point,
+> the unmirrored layer fails; volumes add up. Controls: u = v gives mirrors (the symmetric cell, 7-XIV's family);
+> the square gains mirrors x = +-y. scripts/t18_pilot.py, data/t18_pilot.txt, exact, FINAL ok.
+> Next (Lean): the cell fills space (two copies per lattice cell), then fillsSpace_inter_of_cover with the half-turns.
+> The data note "Goldberg's unsymmetric dodecahedron" (Downloads, 12 Dec) is superseded: its tristable dodecahedron
+> (non-convex, triangles) and pyritohedron are not this solid; its lead to the 1981 paper was right.
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
 > 7-II PILOT (12 Dec; scripts/t2_explore.py, t2_normal.py; float, FINAL ok): the type-2 tiling ("A + B + D = 2 pi; a = d",
