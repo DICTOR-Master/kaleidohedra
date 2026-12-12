@@ -28,3 +28,14 @@ So the 16-cell's surface is two whole O stars; the 600-cell's can be built from 
 NEXT (pilots): how many kept-corner assignments give the most whole Cleo-Icos stars (largest packing of disjoint vertex
 stars, i.e. vertices pairwise not sharing a cell); whether the small corner tetrahedra can be merged with neighbouring pieces
 into heptahedra; the 120-cell (dodecahedral cells, link tetrahedron: its stars give T-type shadows of a different piece).
+
+## Whole stars (scripts/max_stars.py, FINAL ok)
+The most whole vertex stars the 600-cell holds (vertices pairwise not in a cell = not adjacent; exact maximum independent
+set, networkx): 24, covering 480 of the 600 cells; the 24 vertices are those of an inscribed 24-cell (mutual distances 1,
+√2, √3, 2). 120 cells are left for partial stars.
+
+## Zometool (scripts/zome_check.py; DICTO 12 Dec: "is there a build recipe we can make for zome tool for heptahedra?")
+Only the Cleo-Icos (I) is standard Zome: every edge is red (5-fold) or blue (2-fold), and with the icosahedron of edge
+3 blue struts (radius 3 red struts of the same size) every edge is 1 or 2 struts of one size. One piece: 12 red, 6 blue,
+13 balls (the three edges from the centre are 2 red in a row). The 20-piece cluster round one centre: 84 red, 90 blue,
+85 balls. T, O and C have edges off the red/yellow/blue directions (need green struts); D has edges in no Zome direction.
