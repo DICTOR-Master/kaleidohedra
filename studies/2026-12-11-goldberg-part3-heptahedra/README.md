@@ -143,7 +143,10 @@ checking and drafting with Claude (Anthropic).
 > 7-XVII, 7-XVIII, 7-XVIII-0, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
 > 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (55 of the 56 symbols; 7-II, 7-IV, 7-VI, 7-VII,
 > 7-VIII for right prisms).
-> Still open: the pentagonal prism 7-IX (James's pentagon; 3-block search jobs p3-t9a, p3-t9b running 13 Dec).
+> Still open: the pentagonal prism 7-IX (James's pentagon). 13 Dec: p3-t9a (member D = 1.2 rad, 213 blocks, FINAL ok)
+> found 4 three-block tilings; scripts/t9_check.py shows none recurs at D = 1.1 or 1.6 (special to the sample, not a
+> family tiling). The search did not find James's own (family-wide) tiling, so it is not a negative control: next, build
+> James's tiling exactly (credited to him) as the route to 7-IX and as a control for the search; p3-t9b (D = 2.0) running.
 > LEAN 7-IX-s, 7-IX-s-0 (13 Dec, built, standard axioms, honesty ok): lean/Hepta7IXs.lean goldberg7IXs_fillsSpace. The only
 > symmetric James pentagon is the square with one corner cut off (E = A = D = pi/2, B = C = 3pi/4, AB = CD = EA/2); it is
 > the splayed type-1 pentagon of Hepta7Is (a = 1/2, p = 1, q = 1/2, r = 3/2), so every half by a plane through its 2-fold
