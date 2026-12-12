@@ -13685,6 +13685,11 @@
    "result": "The six-ball pair as one piece tiles space by translations alone (lattice L): Q + L = the #126 brick tiling regrouped, since the shift -(2/3)Z lies in L; three such pairs per piece (one per pentagon) plus the brick pair; all five heptahedra; Q non-convex",
    "study": "2026-12-12-hexagon-pairs",
    "goes_to": "#126 next version (with the six-ball pair remark)"
+  },
+  {
+   "result": "Trimmed six-ball pair (points cut at the long-edge midpoints): convex, centrally symmetric, 6 pentagons + 2 triangles; no lattice tiling (Minkowski); Dehn invariant -2D(T)/3, nonzero for D, I, T, O pieces, so no tiling at all (Debrunner); cube piece open",
+   "study": "2026-12-12-hexagon-pairs",
+   "goes_to": "#126 next version (remark) after exact recheck; cube case pilot"
   }
  ],
  "book_homes": {

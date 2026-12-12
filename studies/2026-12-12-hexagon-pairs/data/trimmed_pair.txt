@@ -1,0 +1,6 @@
+dodecahedron: hull/union 1.000000000912; convex True; faces [3, 3, 5, 5, 5, 5, 5, 5] (8 faces, 12 corners); centrally symmetric True
+icosahedron: hull/union 1.000000000635; convex True; faces [3, 3, 5, 5, 5, 5, 5, 5] (8 faces, 12 corners); centrally symmetric True
+cube: hull/union 1.000000000000; convex True; faces [3, 3, 5, 5, 5, 5, 5, 5] (8 faces, 12 corners); centrally symmetric True
+tetrahedron: hull/union 1.000000001053; convex True; faces [3, 3, 5, 5, 5, 5, 5, 5] (8 faces, 12 corners); centrally symmetric True
+octahedron: hull/union 0.999999999209; convex True; faces [3, 3, 5, 5, 5, 5, 5, 5] (8 faces, 12 corners); centrally symmetric True
+FINAL ok

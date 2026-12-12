@@ -41,3 +41,23 @@ Q = P u (2m - P) = P u ((2c - P) - (2/3)Z) (pent_pair.py). Since -(2/3)Z is in L
 and every (2c - P) + l exactly once: Q + L IS the brick tiling, regrouped. So Q tiles space by the lattice L, for all five
 heptahedra. Same for the other two pentagons (shifts -(2/3)X, -(2/3)Y): each piece has three six-ball pairs, besides the
 brick pair (shift 0), and all four tile by L. Q is not convex (a lattice tile that is not a parallelohedron).
+
+## The trimmed pair (DICTO 12 Dec: "if the two sticking out tetrahedra are removed so all faces are irregular pentagons")
+Each piece's point cut off through the middle balls of its three long edges: each piece becomes the tetrahedron cut at all
+four corners at 1/3; the two share a whole hexagon (the old hexagon of contact), turned through its centre m.
+- Shape (scripts/trimmed_pair.py, float pilot, FINAL ok; the reasons are exact): CONVEX and centrally symmetric, with
+  8 faces: 6 pentagons and 2 triangles, 12 corners, for all five pieces. Exact reason: at each edge of the shared hexagon
+  the face of one piece and the face of the other are parallel planes through that edge (a corner-cut triangle is parallel
+  to the opposite face of the tetrahedron, and the turn keeps planes parallel), so they lie in one plane; each hexagon +
+  triangle merges into a pentagon (two straight angles). The 2 triangles left are the far corner cuts (at Z), one per piece:
+  not all faces are pentagons.
+- By translations alone: NO, for all five. A convex solid that tiles by translations has centrally symmetric faces
+  (Minkowski); a pentagon is not.
+- With turns allowed: the Dehn invariant. The removed points are copies of the centre tetrahedron T at 1/3 size, so
+  D(trimmed pair) = D(pair) - 2 D(T)/3 = -2 D(T)/3 (the pair tiles, so D(pair) = 0). A space-filler has Dehn invariant 0
+  (Debrunner 1980). D(T) is nonzero for the dodecahedron, icosahedron, tetrahedron and octahedron pieces: in each, every
+  dihedral angle of T is a rational multiple of pi except the one at the three outer edges (half the solid's dihedral angle:
+  cos^2 = 1/5, 5/9 for the half-angle doubled, cos = 1/3 doubled; for the octahedron arccos(1/sqrt3), cos^2 = 1/3), which is
+  not (cos^2 of a rational multiple of pi, when rational, is 0, 1/4, 1/2, 3/4 or 1). So for D, I, T, O: the trimmed pair
+  fills space in NO way. For the cube piece T is Sommerville's No. 2 (it tiles), D(T) = 0: not excluded; whether the trimmed
+  cube pair fills space with turns is OPEN (next pilot).
