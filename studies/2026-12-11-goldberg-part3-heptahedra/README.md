@@ -147,6 +147,13 @@ checking and drafting with Claude (Anthropic).
 > differ by 1e-16; overlap is now decided by the separating-line test for convex polygons (sat_overlap); an earlier 'model 1
 > fails on 40%' reading was this fault. Next: gen_t2.py (from gen_t5.py), four parameters; near pairs that share an edge line
 > are separated by that line using only the convexity hypotheses.
+> 7-II BLOCKER (12 Dec; scripts/t2_pairs.py, t2_extent.py, float): the near/far method of 7-III to 7-V needs the cluster of
+> copies to stay within a fixed box of lattice coordinates over the whole family. For type 2 it does not: over 20,000 convex
+> members the 4-copy cluster reaches 8.47 lattice steps (when a2 + b2 is small the lattice step 2(a2 + b2) is short while the
+> pentagon stays long), and even typical members have 140 to 780 near pairs, of which only 28 share an edge line. So 7-II
+> needs a different proof structure. Proposed: a BAND lemma: the glide copies gamma^k(P) share whole edges (gamma(P)'s DC lies
+> on P's AE) and form a band between two periodic zigzag lines; prove the band is exactly that region, then that the
+> half-turn and the lattice translates of the band fill the plane. Reusable for the other glide types (7, 8, 9).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
