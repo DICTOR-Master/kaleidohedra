@@ -154,6 +154,17 @@ checking and drafting with Claude (Anthropic).
 > needs a different proof structure. Proposed: a BAND lemma: the glide copies gamma^k(P) share whole edges (gamma(P)'s DC lies
 > on P's AE) and form a band between two periodic zigzag lines; prove the band is exactly that region, then that the
 > half-turn and the lattice translates of the band fill the plane. Reusable for the other glide types (7, 8, 9).
+> 7-II BAND PILOT (12 Dec, DICTO "yes to all 123"; scripts/t2_band.py, float, 300 members): (a) the shared edge lines all
+> face one way along the glide axis: 300 of 300. (b) strict order (each shared line has all earlier tiles on one side, all later
+> on the other): 271 of 300; (c) a vertical line meets each band in one interval and different bands apart: 270 of 300. The
+> failures are the bent and sliver members (angles 160 to 178 degrees): consecutive shared lines cross, so a single line no
+> longer orders the band. Finding: the family is non-compact in shape, and near its degenerate members a tile spans
+> unboundedly many symmetry translates (cell area 4 x area(P) with the diameter unbounded), so ANY proof that checks pairs of
+> copies must check unboundedly many; the band lemma alone does not escape this. What does: the combinatorics are the same for
+> every member (one isohedral tiling type), so the right tool is Poincare's polygon theorem in its Euclidean form (a polygon
+> with side pairings whose corner cycles close up, angle sums 2 pi, generates a discrete group and tiles the plane by its
+> images). For type 2 the polygon is the pentagon with the straight point where C and E meet marked as a corner of angle pi.
+> The same theorem would serve types 6 to 9 and the other isohedral prisms.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
