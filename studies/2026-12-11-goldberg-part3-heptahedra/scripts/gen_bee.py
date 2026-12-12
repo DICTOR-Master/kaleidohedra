@@ -244,7 +244,7 @@ theorem bee_box {HY} : ∀ w ∈ bee H u t, InBee0 H u t w := by
 ''')
     for k in range(NP):
         w('set_option maxHeartbeats 2000000 in')
-        w(f'theorem bm{k}_box {HY} : ∀ z ∈ bm{k} H \'\' bee H u t, InBee H u t z := by')
+        w(f'theorem bm{k}_box {HY} : ∀ z ∈ bm{k} H \'\' bee H u t, InBee H t z := by')
         w(f'  rintro _ ⟨w, hw, rfl⟩')
         w(f'  obtain ⟨b1, b2, b3, b4, b5, b6, b7, b8⟩ := bee_box {HA} w hw')
         w(f'  simp only [InBee, bm{k}_apply]; refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;> (try simp) <;>')
@@ -253,7 +253,7 @@ theorem bee_box {HY} : ∀ w ∈ bee H u t, InBee0 H u t w := by
         w(f'      mul_le_mul_of_nonneg_left b3 sq3_pos.le, mul_le_mul_of_nonneg_left b4 sq3_pos.le,')
         w(f'      mul_le_mul_of_nonneg_left b5 sq3_pos.le, mul_le_mul_of_nonneg_left b6 sq3_pos.le]')
     w(f'''
-theorem beeFam_box {HY} (k : Fin 6) : ∀ z ∈ beeFam H k '' bee H u t, InBee H u t z := by
+theorem beeFam_box {HY} (k : Fin 6) : ∀ z ∈ beeFam H k '' bee H u t, InBee H t z := by
   fin_cases k
 ''' + '\n'.join(f'  · exact bm{k}_box {HA}' for k in range(NP)) + '\n')
     # far conditions for th = (2, 0): y: |x0 + 2 x1| >= 2; s x + y: |2 x0 + x1 + 2 x2| >= 3; s x - y: |x0 - x1 + 2 x2| >= 3
@@ -261,7 +261,7 @@ theorem beeFam_box {HY} (k : Fin 6) : ∀ z ∈ beeFam H k '' bee H u t, InBee H
     assert farconds(th) == [((1, 2, 0), 2), ((2, 1, 2), 3), ((1, -1, 2), 3)], farconds(th)
     w(f'''set_option maxHeartbeats 2000000 in
 /-- **far translates of the box of the two cells are separated** -/
-theorem bee_far {HY} {{A B : Set Space}} (hA : ∀ z ∈ A, InBee H u t z) (hB : ∀ z ∈ B, InBee H u t z)
+theorem bee_far {HY} {{A B : Set Space}} (hA : ∀ z ∈ A, InBee H t z) (hB : ∀ z ∈ B, InBee H t z)
     {{x : Fin 3 → ℤ}} (hfar : {FARD}) : volume (A ∩ (latR (beeB H) x +ᵥ B)) = 0 := by
   have hc : (0 : ℝ) ≤ 2 * H := by linarith
   have hs := sq3_pos
@@ -307,28 +307,51 @@ theorem bee_far {HY} {{A B : Set Space}} (hA : ∀ z ∈ A, InBee H u t z) (hB :
     · rintro _ ⟨w, hw, rfl⟩; obtain ⟨_, _, _, _, _, h6, _, _⟩ := hB w hw
       simp [inner3, latR_beeB, vadd_eq_add]; nlinarith [mul_le_mul_of_nonneg_left hr hs.le, sq3_mul]
 ''')
+    BASE = L; PAIRS = {(k, kk): [] for k in range(NP) for kk in range(NP)}
     for (k, kk), nr in cases.items():
+        w = PAIRS[(k, kk)].append
         same = k == kk
+        # one lemma per near translate: each has its own heartbeat budget and they elaborate in parallel
+        for q, ((X, Y, Z), (N, c)) in enumerate(nr):
+            w('set_option maxHeartbeats 8000000 in')
+            w(f'theorem bee_near_{k}_{kk}_{q} {HY} :')
+            w(f'    volume (bm{k} H \'\' bee H u t ∩ (({vec(lat(th, (X, Y, Z)))} : Space) +ᵥ bm{kk} H \'\' bee H u t)) = 0 := by')
+            w('  simp only [bee, image_hull, ← convexHull_vadd]')
+            w(f'  refine sep_null !₂[{", ".join(lean(x)[1:-1] for x in N)}] {nzterm(N)} {lean(c)} ?_ ?_')
+            w('  · rintro _ ⟨v, hv, rfl⟩')
+            w('    simp only [beePts, mem_insert_iff, mem_singleton_iff] at hv')
+            w(f'    rcases hv with {rc} <;> rw [inner3] <;> simp [bm{k}_apply] <;> {NLH}')
+            w('  · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩')
+            w('    simp only [beePts, mem_insert_iff, mem_singleton_iff] at hv')
+            w(f'    rcases hv with {rc} <;> rw [inner3] <;> simp [bm{kk}_apply, vadd_eq_add] <;> {NLH}')
+            w('')
+        for q, ((X, Y, Z), _) in enumerate(nr):
+            w(f'theorem bee_nearx_{k}_{kk}_{q} {HY} (x : Fin 3 → ℤ) (h0 : x 0 = {X}) (h1 : x 1 = {Y}) (h2 : x 2 = {Z}) :')
+            w(f'    volume (bm{k} H \'\' bee H u t ∩ (latR (beeB H) x +ᵥ bm{kk} H \'\' bee H u t)) = 0 := by')
+            w('  rw [show latR (beeB H) x = (' + vec(lat(th, (X, Y, Z))) + ' : Space) by rw [latR_beeB, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]')
+            w(f'  exact bee_near_{k}_{kk}_{q} {HA}')
+            w('')
         w('set_option maxHeartbeats 8000000 in')
         w(f'theorem bee_null_{k}_{kk} {HY} (x : Fin 3 → ℤ)' + (' (hx : x ≠ 0)' if same else '') + ' :')
         w(f'    volume (bm{k} H \'\' bee H u t ∩ (latR (beeB H) x +ᵥ bm{kk} H \'\' bee H u t)) = 0 := by')
         if same:
             w('  have hx\' : ¬ (x 0 = 0 ∧ x 1 = 0 ∧ x 2 = 0) := fun ⟨a, b, c⟩ => hx (funext fun r => by fin_cases r <;> simp [a, b, c])')
-        disj = ['(' + FARD + ')'] + [f'(x 0 = {X} ∧ x 1 = {Y} ∧ x 2 = {Z})' for (X, Y, Z), _ in nr]
-        w('  rcases (by omega : ' + ' ∨\n      '.join(disj) + ') with ' + ' | '.join(['hc'] * len(disj)))
-        w(f'  · exact bee_far {HA} (bm{k}_box {HA}) (bm{kk}_box {HA}) hc')
-        for (X, Y, Z), (N, c) in nr:
-            w('  · obtain ⟨h0, h1, h2⟩ := hc')
-            w('    rw [show latR (beeB H) x = ' + vec(lat(th, (X, Y, Z))) + ' by rw [latR_beeB, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]')
-            w('    simp only [bee, image_hull, ← convexHull_vadd]')
-            w(f'    refine sep_null !₂[{", ".join(lean(x)[1:-1] for x in N)}] {nzterm(N)} {lean(c)} ?_ ?_')
-            w('    · rintro _ ⟨v, hv, rfl⟩')
-            w('      simp only [beePts, mem_insert_iff, mem_singleton_iff] at hv')
-            w(f'      rcases hv with {rc} <;> rw [inner3] <;> simp [bm{k}_apply] <;> {NLH}')
-            w('    · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩')
-            w('      simp only [beePts, mem_insert_iff, mem_singleton_iff] at hv')
-            w(f'      rcases hv with {rc} <;> rw [inner3] <;> simp [bm{kk}_apply, vadd_eq_add] <;> {NLH}')
+        w(f'  by_cases hfar : {FARD}')
+        w(f'  · exact bee_far {HA} (bm{k}_box {HA}) (bm{kk}_box {HA}) hfar')
+        w('  obtain ⟨a, ha⟩ : ∃ a, x 0 = a := ⟨_, rfl⟩')
+        w('  obtain ⟨b, hb⟩ : ∃ b, x 1 = b := ⟨_, rfl⟩')
+        w('  obtain ⟨c, hc⟩ : ∃ c, x 2 = c := ⟨_, rfl⟩')
+        w('  rw [ha, hb, hc] at hfar' + (' hx\'' if same else ''))
+        w('  have ba0 : -3 ≤ a := by omega')
+        w('  have ba1 : a ≤ 3 := by omega')
+        w('  have bb0 : -1 ≤ b := by omega')
+        w('  have bb1 : b ≤ 1 := by omega')
+        w('  have bc0 : -1 ≤ c := by omega')
+        w('  have bc1 : c ≤ 1 := by omega')
+        tries = ' | '.join(f'exact bee_nearx_{k}_{kk}_{q} {HA} x ha hb hc' for q in range(len(nr)))
+        w(f'  interval_cases c <;> interval_cases a <;> interval_cases b <;> first | omega | {tries}')
         w('')
+    w = BASE.append
     # volume: cones from the apex (corner 0)
     P1 = np.array([[ev(x, (1.0, 0.4, 0.5)) for x in p] for p in PS]); hull = ConvexHull(P1)
     tets = []
@@ -399,6 +422,7 @@ theorem bee_far {HY} {{A B : Set Space}} (hA : ∀ z ∈ A, InBee H u t z) (hB :
     sumexpr = ''.join(f'{VOL} + (' for _ in range(NP)) + '0' + ')' * NP
     chain = 'hv0'
     for _ in range(NP): chain = f'(hs _ _ _ _ hv {chain})'
+    FIN = []; w = FIN.append
     w(f'''/-- **the tiling of the third of the skewed double bee-cell** -/
 theorem bee_isTiling {HY} :
     IsTiling (bee H u t) (fun p : Fin 6 × (Fin 3 → ℤ) =>
@@ -439,7 +463,16 @@ theorem goldberg7XIII0_fillsSpace (hu : 0 < u) (huH : u ≤ H) : FillsSpace (gol
 end BeeCell
 
 end GoldbergRevisited''')
-    open(OUT, 'w').write('\n'.join(L) + '\n')
+    import os
+    D = os.path.dirname(OUT) or '.'
+    HDR = lambda imps, doc: ('module\n\n' + ''.join(f'public import GoldbergRevisited.{m}\n' for m in imps) +
+        '\n@[expose] public section\n\n/-! ' + doc + ' -/\n\nnamespace GoldbergRevisited\n\nopen Set MeasureTheory\nopen scoped Pointwise\n\n'
+        'section BeeCell\n\nvariable {H u t : ℝ}\n\n')
+    END = '\nend BeeCell\n\nend GoldbergRevisited\n'
+    open(f'{D}/Hepta7XIII.lean', 'w').write('\n'.join(BASE) + '\n' + END)
+    for (k, kk) in PAIRS:
+        open(f'{D}/Hepta7XIIIp{k}{kk}.lean', 'w').write(HDR(['Hepta7XIII'], f'7-XIII: piece {k} against the near translates of piece {kk} (generated by `scripts/gen_bee.py`)') + '\n'.join(PAIRS[(k, kk)]) + '\n' + END)
+    open(f'{D}/Hepta7XIIIT.lean', 'w').write(HDR([f'Hepta7XIIIp{k}{kk}' for (k, kk) in PAIRS], '7-XIII and 7-XIII-0: the tiling (generated by `scripts/gen_bee.py`)') + '\n'.join(FIN).replace('\nend BeeCell\n\nend GoldbergRevisited', '') + '\n' + END)
     print('lines', len(L), 'near cases', sum(len(v) for v in cases.values()), 'tets', len(tets), file=sys.stderr)
 
 if __name__ == '__main__' and sys.argv[1] == 'lean':

@@ -113,12 +113,19 @@ checking and drafting with Claude (Anthropic).
 > (0, -sq3/3, 0), (1/2, -sq3/6, 0), (0, 0, 3a). 7-XXXI: the half by the plane through the 2-fold axis and the opposite
 > edge, 6 pieces per period. Far translates by the hexagon slabs and |x2| >= 2; the translates by (0, 0, +-3a) and the
 > pairs in one period by generated planes (scripts/gen_xxx.py, 21 and 87 cases); eight cone tetrahedra each.
-> Proved so far: 7-I, 7-I-s, 7-IV, 7-IV-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
+> lean/bee/ (Hepta7XIII base, 36 pair modules Hepta7XIIIpkl, tiling Hepta7XIIIT; built, standard axioms): 7-XIII and
+> 7-XIII-0 (t = H) for every 0 < u <= H, 0 < t <= H: the regular hexagonal prism (sq3 exact) with bee caps of slopes u
+> above and t below (turned 60 degrees), cut into thirds by half-planes through the axis; 6 pieces per lattice cell
+> (rotations by 120 degrees and the half-turn about x = 1/2, z = H), lattice (3/2, sq3/2, 0), (0, sq3, 0), (2, 0, 2H).
+> Far translates by the box of the two cells; 462 near cases, one lemma each (scripts/gen_bee.py); each pair assembled
+> by bounding x to a 7x3x3 box and interval_cases (a single omega over the 22-way case split timed out); six cone
+> tetrahedra. One module overran the 60 GB job cage, so the proof is split into 38 modules.
+> Proved so far: 7-I, 7-I-s, 7-IV, 7-IV-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
 > 7-XVII, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
-> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (39 of the 56 symbols; 7-IV for
+> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (41 of the 56 symbols; 7-IV for
 > right prisms).
 > Still open: the pentagonal prisms 7-II, 7-III, 7-V to 7-IX and their -s, -s-0 halves (7-VI to 7-IX: no exact
-> construction yet); 7-XIII, 7-XIII-0 (hexagonal symmetry: now possible with sq3 exact, as in Hepta7XXVIII); 7-XVIII, 7-XVIII-0 (no construction yet).
+> construction yet); 7-XVIII, 7-XVIII-0 (no construction: Goldberg's "unsymmetric dodecahedron" is not specified in the held pages).
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
