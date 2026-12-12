@@ -1,0 +1,13 @@
+== block ((0, 0, 1, False),)
+  member 0: cycle of 2 nodes: 2*B + C = 2 pi exactly: True, float +0.0e+00
+  member 0: cycle of 3 nodes: A + 2*D = 2 pi exactly: True, float +0.0e+00
+  member 0: cycle of 2 nodes: 2*pi = 2 pi exactly: True, float +0.0e+00
+  member 0: cycle of 2 nodes: 2*pi = 2 pi exactly: True, float +0.0e+00
+  member 0: cycle of 3 nodes: A + C + 2*E = 2 pi exactly: True, float +0.0e+00
+== block ((0, 0, 2, False),)
+  member 0: cycle of 2 nodes: 2*B + C = 2 pi exactly: True, float +0.0e+00
+  member 0: cycle of 4 nodes: A + C + 2*E = 2 pi exactly: True, float +0.0e+00
+  member 0: cycle of 2 nodes: A + 2*D = 2 pi exactly: True, float +0.0e+00
+  member 0: cycle of 2 nodes: 2*pi = 2 pi exactly: True, float +0.0e+00
+  member 0: cycle of 2 nodes: 2*pi = 2 pi exactly: True, float +0.0e+00
+FINAL ok

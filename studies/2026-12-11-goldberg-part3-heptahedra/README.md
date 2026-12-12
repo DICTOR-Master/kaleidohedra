@@ -228,7 +228,13 @@ checking and drafting with Claude (Anthropic).
 > cp^2 + sp^2 - 1, c (sp - s cp) - s^2 sp> (Groebner basis; e = -2 (s (sp - s cp) + c s sp)). Exact for the family: closure;
 > the block-2 copy Q (Q C = P B, Q D = P A, a turn by w); the half-turn h1 (P B <-> Q B, P C <-> Q A, one centre); the
 > glide g (P A -> P D, P E -> P C, Q D -> P D, Q E -> P E). Controls fail as they must (closure with +q^2; g with P A -> P C).
-> The third motion is the half-turn about the midpoint of Q E, Q A. Still to do exactly: the corner cycles (angle sums).
+> The third motion is the half-turn about the midpoint of Q E, Q A.
+> CORNER CYCLES (scripts/t7_cycles.py, data/t7_cycles.txt, FINAL ok): the pairing motions join the block's boundary nodes
+> into cycles; every cycle's angle sum is 2 pi, exactly as a consequence of A + B + C + D + E = 3 pi, 2B + C = 2 pi,
+> 2D + A = 2 pi (linear algebra), and in floats on three members. Block 1: 2B + C; A + 2D; A + C + 2E; two cycles of
+> nodes inside sides (pi + pi). Block 2: 2B + C; A + 2D; A + C + 2E (4 nodes); two of pi + pi. (A + C + 2E = 2 pi follows:
+> 6 pi - (2B + C) - (A + 2D).) With the exact pairing identities, block 2 meets Poincare's conditions for the whole family.
+> Lean route: Poincare's polygon theorem (decision 1) + these identities; block 1's motions still to check exactly.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
