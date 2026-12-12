@@ -81,3 +81,15 @@ So the whole fourteen-station audit is exact; nothing rests on numerical identif
 - Dancing Sun rows: D(OG ⊂ DS) + D(DS ⊂ rTI) = the published D(O ⊂ rTI) ≠ 0, so at least one is nonzero; each alone needs
   Dehn invariants with angles of Q(sqrt2, sqrt3, sqrt5) (the library is Q(sqrt5) only): open. Rooms: the Dancing Sun is
   chiral (rotations only), so its pairs share no mirror with OG or rTI and each Frustruus is one room (not 120).
+
+## 8. The step pieces of the four new steps (scripts/pieces14.py, method of [S3]; FINAL ok)
+Labels (DICTO 12 Dec): G3′, G3″, G5′, G5″, with a face letter where a step adds two kinds. Each step's pieces add up exactly
+to its volume.
+- G3′ (D′ → KS): 12 pieces over D′'s pentagons, 15 corners (5 triangles, 7 pentagons), 4 edge lengths; one part; added
+  65/72 + 431√5/360 times vol I.
+- G3″ (KS → ID): 20 pieces over KS's hexagons, 9 corners (4 triangles, 3 quadrilaterals, 1 hexagon), 4 edge lengths (KS's
+  pentagons lie in ID's faces and get no piece); added 4 + √5 times vol I.
+- G5′ (OG → DS): G5′q, 60 over OG's quadrilaterals (10 corners); G5′h, 20 over OG's hexagons (22 corners); added
+  39/76 + 55√5/76 times vol I (exact in Q(sqrt2, sqrt3, sqrt5); the sum lies in Q(sqrt5)).
+- G5″ (DS → rTI): G5″p, 30 over DS's parallelograms (11 corners); G5″q, 60 over its other quadrilaterals (14 corners);
+  added 111/8 − 141√5/40 times vol I. (DS is chiral, so its pieces come in one hand.)

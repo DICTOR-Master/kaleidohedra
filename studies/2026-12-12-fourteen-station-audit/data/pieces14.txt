@@ -1,0 +1,11 @@
+D′ → KS: 12 pieces add up to vol KS − vol D′ exactly: True; added / I = 65/72 + 431/360√5
+   12 pieces over the 5-gon faces of D′: 15 corners, faces {3: 5, 5: 7}, 4 edge lengths, shape: polyhedron
+KS → ID: 20 pieces add up to vol ID − vol KS exactly: True; added / I = 4 + 1√5
+   20 pieces over the 6-gon faces of KS: 9 corners, faces {3: 4, 4: 3, 6: 1}, 4 edge lengths, shape: polyhedron
+OG → DS: 80 pieces add up to vol DS − vol OG exactly: True; added / I = 39/76 + 55/76√5
+   60 pieces over the 4-gon faces of OG: 10 corners, faces {3: 2, 4: 4, 5: 2}, 12 edge lengths, shape: polyhedron
+   20 pieces over the 6-gon faces of OG: 22 corners, faces {3: 3, 4: 3, 5: 9, 6: 1}, 11 edge lengths, shape: polyhedron
+DS → rTI: 90 pieces add up to vol rTI − vol DS exactly: True; added / I = 111/8 + -141/40√5
+   30 pieces over the 4-gon faces of DS: 11 corners, faces {3: 4, 4: 1, 5: 4}, 9 edge lengths, shape: polyhedron
+   60 pieces over the 4-gon faces of DS: 14 corners, faces {3: 3, 4: 2, 5: 3, 6: 2}, 16 edge lengths, shape: polyhedron
+FINAL ok
