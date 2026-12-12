@@ -54,3 +54,13 @@ RENDER-cleo-icos-zome-1212.png (first) and -v2-1212.png (single piece turned to 
 the 20-piece cluster in Zome colours with part counts.
 
 ## Decision 3: 7-XVIII, 7-XVIII-0 stay open (Goldberg's "unsymmetric dodecahedron" not specified in the held table pages).
+
+## Decision 2 (DICTO "yes to all 123", 12 Dec): the cells outside the 24 whole stars (scripts/leftover.py, FINAL ok)
+With the 24 whole Cleo-Icos stars on the inscribed 24-cell (480 cells), the other 120 cells use exactly the 96 vertices
+outside the 24-cell (5 left cells at each) and fall into **24 clusters of 5: a central tetrahedron with a tetrahedron on
+each of its four faces** (face graph: 24 components of 5 cells and 4 shared faces; 24 cells of degree 4, 96 of degree 1).
+Control: 2 x 96 faces shared among them + 288 shared with star cells = 4 x 120. So the 600-cell's surface is exactly
+24 Cleo-Icos stars (20 cells each) + 24 five-tetrahedron clusters (24 x 20 + 24 x 5 = 600). (The snub 24-cell is what
+remains when the 24 stars are removed; its 120 tetrahedra are these clusters.) In heptahedra: every cell can carry one cut
+piece; the stars keep their centre corner; how the clusters keep corners (centre cell and its four caps) is the next
+choice to make.

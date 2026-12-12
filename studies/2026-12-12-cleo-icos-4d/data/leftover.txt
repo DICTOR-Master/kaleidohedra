@@ -1,0 +1,5 @@
+cells: 480 in whole stars, 120 left; cells with 2+ chosen vertices: 0
+left cells use 96 vertices (the 96 outside the 24-cell), [5] left cells at each
+face-sharing pairs among the left cells: 96; faces shared with star cells: 288 (4 x 120 = 480)
+left-cell face graph: components (cells, shared faces) -> {(5, 4): 24} ; degrees {1: 96, 4: 24}
+FINAL ok
