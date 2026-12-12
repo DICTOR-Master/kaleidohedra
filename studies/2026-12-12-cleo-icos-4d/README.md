@@ -109,3 +109,4 @@ in the middle of its own face, edges = points equally far from two caps): 12 pen
 hexagons, an axis for orientation). scripts/ball14_grooves.py (exact count, FINAL ok: 36 edges, 27 of them between tied caps,
 9 between near but untied caps), ball14_grooves_fig.py, renders/RENDER-rim-node-14cap-grooves-1312.png (caps as true spherical
 circles, angular radius 25.1 deg). The alternative (grooves along the 27 tie lines, 15 faces) was not chosen.
+DICTO 13 Dec: the redraw of the earlier hub figures (RENDER-pet-hubs-1212/-v2) is not wanted ("dont bother"); the 14-cap ball with face grooves stands.
