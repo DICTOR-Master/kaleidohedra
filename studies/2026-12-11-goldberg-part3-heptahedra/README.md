@@ -361,6 +361,11 @@ checking and drafting with Claude (Anthropic).
 
 Goldberg's 7-IX is the right prism over R. E. James's pentagon (1975; Kershner type 10 today): `E = π/2`, `A = π - D`,
 `B = (π + D)/2`, `C = π - D/2`, `EA = DE = AB + CD`. Its tiling is James's; the work here is how it was reached and checked.
+Sources checked (13 Dec): Goldberg, heptahedra paper (Geom. Dedicata 7, 1978): 7-IX by James's angle conditions only, no
+figure; its Section 4 cites "Schattschneider [6]" = D. Schattschneider, 'General Paving Pattern of Richard James III', private
+communication. Goldberg, dodecahedral space-fillers: no pentagon tilings (only Kershner type-3 hexagons, 12-X). Printed
+figure of James's tiling, to verify before citing: M. Gardner, Scientific American, July 1975; D. Schattschneider, 'Tiling the
+plane with congruent pentagons', Math. Mag. 51 (1978). Credit: James (via Gardner, Schattschneider), not Goldberg.
 
 1. **Block search, whole sides (no family tiling).** `t_block.py` / `t9_search.py` glue 3 pentagons along whole sides and
    pair the block's boundary. Member `D = 1.2`: 213 blocks, 4 tilings (dbb job p3-t9a, FINAL ok); none recurs at `D = 1.1`
