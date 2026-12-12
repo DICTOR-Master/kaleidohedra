@@ -139,12 +139,21 @@ checking and drafting with Claude (Anthropic).
 > (I - R120) C and its turn by 60 degrees (scripts/gen_t5.py). Volume by the fan of the pentagon from A, each triangular
 > prism cut into three tetrahedra: every sign is h times a sum of the convexity conditions (scripts/gen_t5_vol.py, exact,
 > FINAL ok).
-> Proved so far: 7-I, 7-I-s, 7-III, 7-III-s, 7-III-s-0, 7-IV, 7-IV-s, 7-V, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
+> Proved so far: 7-I, 7-I-s, 7-II, 7-II-s, 7-II-s-0, 7-III, 7-III-s, 7-III-s-0, 7-IV, 7-IV-s, 7-V, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
 > 7-XVII, 7-XVIII, 7-XVIII-0, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
-> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (47 of the 56 symbols; 7-IV for
+> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (50 of the 56 symbols; 7-II and 7-IV for
 > right prisms).
-> Still open: the pentagonal prisms 7-II, 7-VI to 7-IX, the -s, -s-0 halves of 7-II and 7-V to 7-IX (7-VI to 7-IX: no exact
-> construction yet); 
+> Still open: the pentagonal prisms 7-VI to 7-IX and the halves 7-IX-s, 7-IX-s-0 (no exact construction yet).
+> LEAN 7-II (12 Dec, built, standard axioms, honesty scan ok): lean/Hepta7II.lean goldberg7II_fillsSpace, the right prism of
+> every height over every convex type-2 pentagon in normal form (four parameters, 0 < l < 1, ConvexPos5), by local charts
+> (int_chart, edge_chart, corner charts, line_chart on the line B C D' where C and F meet off the corners) and the volume
+> bound (prism5_volume_le); member a2 = 1, b1 = -1/2, b2 = 3, l = 1/2 shows the hypotheses are met. Generic modules:
+> lean/PlaneChart.lean, PentaChart.lean, PrismVolume.lean (reusable for 7-VI to 7-IX); exact cone data scripts/t2_exact.py.
+> lean/Hepta7IIs.lean t2Half_fillsSpace (every symmetric member, any reflection mapping corners to corners, every plane
+> through the 2-fold axis) and goldberg7IIs_fillsSpace (the member a2 = 3/8, b1 = -1/4, b2 = 5/8, l = 1/2: right angles
+> at C, E, four equal sides, mirror y = x + 5/8; every slope k, every H). Shapes (scripts/t2s_edges.py, exact, FINAL ok):
+> 10/7/15 (7-II-s) at general slopes, 9/7/14 (7-II-s-0) at four slopes, 12/8/18 (octahedron) between.
+> 
 > 7-XVIII (12 Dec). Source: Goldberg 1978, sec. 5 (p. 181): "An unsymmetric rhombic dodecahedral space-filler can be
 > divided by two skew planes through the axis into four congruent heptahedra, shown as 7-XVIII and 7-XVIII-0." (The
 > earlier note here missed this sentence.) The solid itself comes from Goldberg 1981, Geom. Dedicata 10, 79-89
