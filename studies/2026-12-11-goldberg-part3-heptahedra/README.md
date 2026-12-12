@@ -133,11 +133,17 @@ checking and drafting with Claude (Anthropic).
 > through B, E) and +-h (through C, D) give 9 corners, 7 faces, 14 edges, the 7-III-s-0 form; slopes strictly
 > between 2h/3 and h in size give 12 corners, 8 faces, 18 edges (not a heptahedron); every other slope gives 10
 > corners, 7 faces, 15 edges, the 7-III-s form.
-> Proved so far: 7-I, 7-I-s, 7-III, 7-III-s, 7-III-s-0, 7-IV, 7-IV-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
+> lean/t5/ (Hepta7V base, 36 pair modules Hepta7Vpkl, tiling Hepta7VT; built, standard axioms): goldberg7V_fillsSpace,
+> the right prism of every height h on every convex type-5 pentagon in normal form (A = 0, E = (1, 0), B = R(-60) E,
+> C = (c1, c2) free under the three convexity conditions hB, hE, hD): the six rotations by 60 degrees about A, lattice
+> (I - R120) C and its turn by 60 degrees (scripts/gen_t5.py). Volume by the fan of the pentagon from A, each triangular
+> prism cut into three tetrahedra: every sign is h times a sum of the convexity conditions (scripts/gen_t5_vol.py, exact,
+> FINAL ok).
+> Proved so far: 7-I, 7-I-s, 7-III, 7-III-s, 7-III-s-0, 7-IV, 7-IV-s, 7-V, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
 > 7-XVII, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
-> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (44 of the 56 symbols; 7-IV for
+> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (45 of the 56 symbols; 7-IV for
 > right prisms).
-> Still open: the pentagonal prisms 7-II, 7-V to 7-IX and their -s, -s-0 halves (7-V: 38 of 39 modules built, the tiling module next) (7-VI to 7-IX: no exact
+> Still open: the pentagonal prisms 7-II, 7-VI to 7-IX, the -s, -s-0 halves of 7-II and 7-V to 7-IX (7-VI to 7-IX: no exact
 > construction yet); 7-XVIII, 7-XVIII-0 (no construction: Goldberg's "unsymmetric dodecahedron" is not specified in the held pages).
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
