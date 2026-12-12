@@ -385,7 +385,15 @@ plane with congruent pentagons', Math. Mag. 51 (1978). Credit: James (via Gardne
    `D ≈ 76.76°, 103.24°` (`BC = CD` or `BC = AB`; `1, 0.67403, 0.32597`, float; exact values next). No member has two.
    So only these members are candidates for dodecahedra built with James-pentagon faces.
 
-Next: the 6-tile cell exact in `D`; generator to Lean (3 classes, mirror images, half-turns) = 7-IX, the 56th.
+6. **Exact (13 Dec).** `t9_exact.py` (FINAL ok): with `w = tan(D/4)`, `AB = (1 - 4w - w²)/(w² - 2w - 1)`,
+   `CD = 2(w² + w - 1)/(w² - 2w - 1)`, `BC = (w⁴ + 8w³ + 2w² - 8w + 1)/((w² + 1)(w² - 2w - 1))`; all 160 tiles of the grown patch
+   placed exactly (turns `a·90° + b·D/2`, six kinds: four direct, two mirrored); 674 corner contacts and 190 corners on sides
+   are identities in `w`. `t9_cell.py` (FINAL ok): exact lattice `e1, e2` (in the output), `|cell| = 6 |tile|` exactly, 6 tiles
+   per cell; the exact cell tested at 9 members across the whole range: no overlap, window fully covered. Range: all sides
+   positive exactly for `√5 - 2 < w < (√5 - 1)/2`, i.e. `53.13° < D < 126.87°`. Three-length members exactly:
+   `BC = CD` at the root of `w³ - 5w² - 7w + 3` (`D = 76.764199°`), `BC = AB` at the root of `w³ + 6w² + w - 2`
+   (`D = 103.235801°`). Next: the generator to Lean (7-IX, the 56th).
+
 
 ## Points to settle
 
