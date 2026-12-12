@@ -110,4 +110,4 @@ hexagons, an axis for orientation). scripts/ball14_grooves.py (exact count, FINA
 9 between near but untied caps), ball14_grooves_fig.py, renders/RENDER-rim-node-14cap-grooves-1312.png (caps as true spherical
 circles, angular radius 25.1 deg). The alternative (grooves along the 27 tie lines, 15 faces) was not chosen.
 DICTO 13 Dec: the redraw of the earlier hub figures (RENDER-pet-hubs-1212/-v2) is not wanted ("dont bother"); the 14-cap ball with face grooves stands.
-Net (13 Dec, DICTO asked for a net of how the 14 caps connect): scripts/ball14_net.py, renders/RENDER-rim-node-14cap-net-1312.png; stereographic from cap 13; the 27 ties have rim-to-rim gaps 0.1 to 9.9 deg (6 under 1.5 deg, 12 of 5 deg or more).
+Net (13 Dec, DICTO asked for a net of how the 14 caps connect): scripts/ball14_net.py, renders/RENDER-rim-node-14cap-net-1312.png; stereographic from cap 13; the 27 ties have rim-to-rim gaps 0.1 to 9.9 deg: 12 touching (0.1 to 2.4 deg) and 15 bridging (5.4 to 9.9 deg), no gaps between. v2 (DICTO 13 Dec): touching ties green, bridging ties orange, renders/RENDER-rim-node-14cap-net-v2-1312.png.

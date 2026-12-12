@@ -18,6 +18,8 @@ def circ(c, r, k=180):
     a = n(np.cross(c, [0.3, 0.5, 0.8])); b = np.cross(c, a)
     return np.array([st(np.cos(r) * c + np.sin(r) * (np.cos(t) * a + np.sin(t) * b)) for t in np.linspace(0, 2 * np.pi, k)])
 touch = amin + 3.0
+TOUCH = 4.0                                              # rim gap (deg) at or below which caps touch; gaps fall 0.1-2.4 then 5.4-9.9
+col = lambda g: '#2e8b3e' if g <= TOUCH else '#e07b00'
 ang = lambda i, j: float(np.degrees(np.arccos(np.clip(W[i] @ W[j], -1, 1))))
 ties = [(i, j) for i, j in itertools.combinations(range(14), 2) if ang(i, j) <= max(touch, 60.5)]
 fig, ax = plt.subplots(figsize=(13, 13))
@@ -36,9 +38,9 @@ for i, j in ties:                                        # bar from rim to rim a
     P = np.array([st((np.sin((1 - s) * om) * W[i] + np.sin(s * om) * W[j]) / np.sin(om)) for s in np.linspace(s0 - 0.02, s1 + 0.02, 20)])
     if 12 in (i, j):
         continue
-    ax.plot(P[:, 0], P[:, 1], color='#1f5f8b', lw=6, solid_capstyle='round', zorder=2)
+    ax.plot(P[:, 0], P[:, 1], color=col(gap), lw=6, solid_capstyle='round', zorder=2)
     m = P[len(P) // 2]; ax.text(m[0], m[1], f'{gap:.0f}°', fontsize=8, color='white', ha='center', va='center', zorder=6,
-                                bbox=dict(boxstyle='round,pad=0.15', fc='#1f5f8b', ec='none'))
+                                bbox=dict(boxstyle='round,pad=0.15', fc=col(gap), ec='none'))
 for k in range(14):
     if k == 12: continue
     C = circ(W[k], rho); c = '#7a4a1e' if k < 6 else '#e8dfcc'
@@ -51,16 +53,18 @@ R = np.abs(C13).max()
 nb13 = [j for i, j in ties if i == 12] + [i for i, j in ties if j == 12]
 for k in nb13:                                           # ties to cap 13: bars from the cap to the outer circle
     p = st(W[k]); d = p / np.linalg.norm(p); q0 = st(np.cos(rho) * W[k] + np.sin(rho) * n(pole - (pole @ W[k]) * W[k]))
-    ax.plot([q0[0], d[0] * R * 0.985], [q0[1], d[1] * R * 0.985], color='#1f5f8b', lw=6, solid_capstyle='round', zorder=2)
     g = ang(k, 12) - 2 * np.degrees(rho); m = (q0 + d * R) / 2
-    ax.text(m[0], m[1], f'{g:.0f}°', fontsize=8, color='white', ha='center', va='center', zorder=6, bbox=dict(boxstyle='round,pad=0.15', fc='#1f5f8b', ec='none'))
+    ax.plot([q0[0], d[0] * R * 0.985], [q0[1], d[1] * R * 0.985], color=col(g), lw=6, solid_capstyle='round', zorder=2)
+    ax.text(m[0], m[1], f'{g:.0f}°', fontsize=8, color='white', ha='center', va='center', zorder=6, bbox=dict(boxstyle='round,pad=0.15', fc=col(g), ec='none'))
 ax.text(0, -R * 1.06, 'outer red circle = rim of cap 13 (the back hexagon): the net is opened out from it', ha='center', fontsize=11, color='#c0392b')
 ax.set_title('Net of the 14-cap rim-node ball: which caps tie to which\n'
-             'brown = 6 sockets, pale = closing caps, red = the two hexagon caps 13 and 14; blue bar = a tie, with the gap between the rims\n'
-             '(0° = rims touching); dashed = face grooves. Circles and contacts are true (stereographic projection).', fontsize=11)
+             'brown = 6 sockets, pale = closing caps, red = the two hexagon caps 13 and 14; GREEN = touching tie (rim gap 2.4° or less, under 0.05 of a cap width),\n'
+             'ORANGE = bridging tie (rim gap 5.4° to 9.9°, the tie spans the gap); dashed = face grooves. Circles and contacts are true (stereographic projection).', fontsize=11)
 ax.set_aspect('equal'); ax.axis('off'); lim = R * 1.1; ax.set_xlim(-lim, lim); ax.set_ylim(-lim * 1.12, lim)
 key = '\n'.join(f'{k + 1}: {NM[k]}' for k in range(14))
 ax.text(-lim, -lim * 1.1, key, fontsize=9, va='bottom', family='monospace')
 fig.text(0.5, 0.02, 'With Claude (Anthropic). DICTO', ha='center', fontsize=9)
+gaps = [ang(i, j) - 2 * np.degrees(rho) for i, j in ties]
+print('touching', sum(g <= TOUCH for g in gaps), 'bridging', sum(g > TOUCH for g in gaps), 'max touching', round(max(g for g in gaps if g <= TOUCH), 2), 'min bridging', round(min(g for g in gaps if g > TOUCH), 2))
 fig.savefig(sys.argv[1], dpi=140, bbox_inches='tight')
 print('ties', len(ties), 'gaps', sorted(round(ang(i, j) - 2 * np.degrees(rho), 1) for i, j in ties))
