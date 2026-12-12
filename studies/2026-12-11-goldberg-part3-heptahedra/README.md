@@ -297,7 +297,8 @@ checking and drafting with Claude (Anthropic).
 > Simplification noted for the charts: a family of directions D_i with a vanishing combination sum mu_i D_i = 0
 > (mu_i >= 0, not all 0) is covered by the cones (D_i, D_i+1): otherwise all cr2(D_i, d) have one strict sign. For a
 > point x of P the weights are those of x in P (any point, no half-plane description needed); for a corner cycle
-> they come from the Plucker identity; for an edge point from its position on the edge.
+> they come from the Plucker identity; for an edge point from its position on the edge. PROVED 12 Dec: PolyLocal.lean
+> cones_cover_of_balanced (any n; built, standard axioms).
 > 7-II LOCAL STRUCTURE (12 Dec; scripts/t2_local.py, t2_line.py, float): neighbours (s = half-turn about the midpoint of
 > AB, g = glide, G = g^-1): corner A: P(A), g(D), s(B); corner B: P(B), s(A), sg(D); corner D: P(D), G(A), Gs(B); across
 > AB: s; across CD: G (its EA); across EA: g (its CD). The line through B, C, D' = G(D) carries P's BC and G(P)'s DE;

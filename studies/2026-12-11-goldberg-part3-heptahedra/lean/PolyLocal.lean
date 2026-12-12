@@ -168,6 +168,63 @@ theorem cones4_cover {u0 u1 u2 u3 : ℝ × ℝ} (h01 : 0 < cr2 u0 u1) (h12 : 0 <
        | nlinarith [mul_pos h12 (show 0 < cr2 u0 d by linarith), mul_pos h01 (show 0 < cr2 u2 d by linarith)]
        | nlinarith [mul_pos h12 (show 0 < -cr2 u0 d by linarith), mul_pos h01 (show 0 < -cr2 u2 d by linarith)])
 
+/-- `cr2` is additive in its first argument over finite sums -/
+theorem cr2_sum {n : ℕ} (μ : Fin n → ℝ) (D : Fin n → ℝ × ℝ) (d : ℝ × ℝ) :
+    cr2 (∑ i, μ i • D i) d = ∑ i, μ i * cr2 (D i) d := by
+  simp only [cr2, Prod.fst_sum, Prod.snd_sum, Prod.smul_fst, Prod.smul_snd, smul_eq_mul, Finset.sum_mul,
+    ← Finset.sum_sub_distrib]
+  exact Finset.sum_congr rfl fun i _ => by ring
+
+open Fin.NatCast in
+/-- **balanced directions cover the plane**: if a combination of the directions `D i` with nonnegative weights, not
+all zero, vanishes, then every direction lies in one of the cones `(D i, D (i + 1))` (indices cyclic) -/
+theorem cones_cover_of_balanced {n : ℕ} (D : Fin (n + 1) → ℝ × ℝ) (μ : Fin (n + 1) → ℝ) (hμ : ∀ i, 0 ≤ μ i)
+    (hμ1 : 0 < ∑ i, μ i) (hbal : ∑ i, μ i • D i = 0) (d : ℝ × ℝ) :
+    ∃ i, 0 ≤ cr2 (D i) d ∧ 0 ≤ cr2 d (D (i + 1)) := by
+  by_contra hno
+  push Not at hno
+  have anti : ∀ x y : ℝ × ℝ, cr2 x y = -cr2 y x := fun x y => by simp only [cr2]; ring
+  -- s i ≥ 0 forces s (i + 1) > 0
+  have step : ∀ i, 0 ≤ cr2 (D i) d → 0 < cr2 (D (i + 1)) d := fun i h => by
+    have := hno i h; rw [anti] at this; linarith
+  have hsum0 : ∑ i, μ i * cr2 (D i) d = 0 := by rw [← cr2_sum, hbal]; simp [cr2]
+  have hall : (∀ i, 0 < cr2 (D i) d) ∨ (∀ i, cr2 (D i) d < 0) := by
+    by_cases hex : ∃ j, 0 ≤ cr2 (D j) d
+    · obtain ⟨j, hj⟩ := hex
+      left
+      have hk : ∀ k : ℕ, 0 < cr2 (D (j + ((k + 1 : ℕ) : Fin (n + 1)))) d := by
+        intro k
+        induction k with
+        | zero => simpa using step j hj
+        | succ k ih =>
+          have := step _ ih.le
+          rwa [add_assoc, show ((k + 1 : ℕ) : Fin (n + 1)) + 1 = ((k + 1 + 1 : ℕ) : Fin (n + 1)) by
+            push_cast; ring] at this
+      intro i
+      by_cases hij : i = j
+      · subst hij
+        have := hk n
+        rwa [show ((n + 1 : ℕ) : Fin (n + 1)) = 0 by simp, add_zero] at this
+      · have h0 : (i - j).val ≠ 0 := by
+          intro h; apply hij; have : i - j = 0 := Fin.ext h; exact sub_eq_zero.mp this
+        obtain ⟨k, hk'⟩ := Nat.exists_eq_succ_of_ne_zero h0
+        have := hk k
+        rwa [show k + 1 = (i - j).val from hk'.symm, Fin.cast_val_eq_self, add_sub_cancel] at this
+    · right; push Not at hex; exact hex
+  obtain ⟨i0, hi0⟩ : ∃ i, 0 < μ i := by
+    by_contra h; push Not at h
+    have : ∑ i, μ i ≤ 0 := Finset.sum_nonpos fun i _ => h i
+    linarith
+  rcases hall with h | h
+  · have : 0 < ∑ i, μ i * cr2 (D i) d :=
+      Finset.sum_pos' (fun i _ => mul_nonneg (hμ i) (h i).le) ⟨i0, Finset.mem_univ _, mul_pos hi0 (h i0)⟩
+    linarith
+  · have : ∑ i, μ i * cr2 (D i) d < 0 := by
+      have := Finset.sum_pos' (fun i _ => mul_nonneg (hμ i) (neg_pos.mpr (h i)).le)
+        ⟨i0, Finset.mem_univ _, mul_pos hi0 (neg_pos.mpr (h i0))⟩
+      simp only [mul_neg, Finset.sum_neg_distrib] at this; linarith
+    linarith
+
 end PolyLocal
 
 end GoldbergRevisited
