@@ -234,7 +234,11 @@ checking and drafting with Claude (Anthropic).
 > 2D + A = 2 pi (linear algebra), and in floats on three members. Block 1: 2B + C; A + 2D; A + C + 2E; two cycles of
 > nodes inside sides (pi + pi). Block 2: 2B + C; A + 2D; A + C + 2E (4 nodes); two of pi + pi. (A + C + 2E = 2 pi follows:
 > 6 pi - (2B + C) - (A + 2D).) With the exact pairing identities, block 2 meets Poincare's conditions for the whole family.
-> Lean route: Poincare's polygon theorem (decision 1) + these identities; block 1's motions still to check exactly.
+> Lean route: Poincare's polygon theorem (decision 1) + these identities.
+> Block 1 exact too (same script): Q1 = turn by -conj(w) about B (Q1 B = P B, Q1 C = P A); its motions with two point
+> pairs each have equal lengths for the family (P C, P D -> P B, Q1 A; glide P D, P E -> Q1 D, Q1 E; glide P A, Q1 D ->
+> Q1 E, Q1 A); control fails. Two point pairs only fix the motion: that the whole arc (with corners between) goes along
+> is checked in floats so far; block 2's glide and half-turn are checked on four points each.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point

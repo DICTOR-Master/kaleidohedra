@@ -56,5 +56,15 @@ checks.append(('h1 is a half-turn (midpoints agree)', zero((P['B'] + Q['B']) - (
 checks.append(('g glide: P A, P E, Q D, Q E -> P D, P C, P D, P E',
                motion([(P['A'], P['D']), (P['E'], P['C']), (Q['D'], P['D']), (Q['E'], P['E'])], True)))
 checks.append(('CONTROL (must fail): g taking P A to P C', not motion([(P['A'], P['C']), (P['E'], P['D']), (Q['E'], P['E'])], True)))
+# block 1: Q1 with Q1 B = P B, Q1 C = P A: z -> beta (z - B) + B, beta = (A - B)/(C - B) = -1/w = -conj(w)
+beta = -conj(w)
+Q1 = {k: sp.expand(beta * (v - B) + B) for k, v in P.items()}
+checks.append(('block 1: Q1(B) = P(B)', zero(Q1['B'] - P['B'])))
+checks.append(('block 1: Q1(C) = P(A)', zero(Q1['C'] - P['A'])))
+checks.append(('block 1 direct motion: P C -> P B, P D -> Q1 A (lengths)', motion([(P['C'], P['B']), (P['D'], Q1['A'])], False)))
+checks.append(('block 1 glide: P D -> Q1 D, P E -> Q1 E', motion([(P['D'], Q1['D']), (P['E'], Q1['E'])], True)))
+checks.append(('block 1 glide: P A -> Q1 E, Q1 D -> Q1 A (lengths)', motion([(P['A'], Q1['E']), (Q1['D'], Q1['A'])], True)))
+checks.append(('CONTROL (must fail): block 1 glide P D -> Q1 E, P E -> Q1 D, P A -> Q1 C',
+               not motion([(P['D'], Q1['E']), (P['E'], Q1['D']), (P['A'], Q1['C'])], True)))
 for name, ok in checks: print(('ok   ' if ok else 'FAIL ') + name)
 print('FINAL ok' if all(ok for _, ok in checks) else 'FINAL fail')

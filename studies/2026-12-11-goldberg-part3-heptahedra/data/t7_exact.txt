@@ -7,4 +7,10 @@ ok   h1 half-turn: P B, P C, Q B, Q A -> Q B, Q A, P B, P C
 ok   h1 is a half-turn (midpoints agree)
 ok   g glide: P A, P E, Q D, Q E -> P D, P C, P D, P E
 ok   CONTROL (must fail): g taking P A to P C
+ok   block 1: Q1(B) = P(B)
+ok   block 1: Q1(C) = P(A)
+ok   block 1 direct motion: P C -> P B, P D -> Q1 A (lengths)
+ok   block 1 glide: P D -> Q1 D, P E -> Q1 E
+ok   block 1 glide: P A -> Q1 E, Q1 D -> Q1 A (lengths)
+ok   CONTROL (must fail): block 1 glide P D -> Q1 E, P E -> Q1 D, P A -> Q1 C
 FINAL ok
