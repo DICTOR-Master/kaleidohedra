@@ -88,3 +88,18 @@ cap = [f for f in faces if any(np.allclose(apex, v) for v in f)]
 print('cap of 5 round one corner: struts', parts([piece(O, list(f)) for f in cap])[0], ' balls', parts([piece(O, list(f)) for f in cap])[1])
 two = cap[:2]
 print('two neighbouring pieces: struts', parts([piece(O, list(f)) for f in two])[0], ' balls', parts([piece(O, list(f)) for f in two])[1])
+# DICTO's kits (12 Dec): per size 60 blue, 40 yellow, 24 red; 120 balls. Largest groups of pieces round one centre within
+# 24 red, 60 blue, 120 balls (one strut size): search over connected sets of faces of the icosahedron.
+adj = {i: [j for j in range(20) if i != j and sum(any(np.allclose(a, b) for b in faces[j]) for a in faces[i]) >= 1] for i in range(20)}
+best = {}
+def grow(S):
+    r = parts([piece(O, list(faces[i])) for i in S]); red, blue = r[0].get('red', 0), r[0].get('blue', 0)
+    if red > 24 or blue > 60 or r[1] > 120: return
+    key = len(S)
+    if key not in best or red < best[key][1]: best[key] = (sorted(S), red, blue, r[1])
+    if len(S) >= 4: return
+    for i in S:
+        for j in adj[i]:
+            if j not in S and j > min(S): grow(S | {j})
+grow({0})
+for n, (S, red, blue, balls) in sorted(best.items()): print(f'{n} pieces round one centre: {red} red, {blue} blue, {balls} balls')
