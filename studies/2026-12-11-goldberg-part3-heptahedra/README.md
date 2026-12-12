@@ -215,6 +215,14 @@ checking and drafting with Claude (Anthropic).
 > Block AB-CD: two half-turns about the midpoints of two boundary arcs and one glide pair; the glide axis angle and the
 > centres move with the member. Next: exact form with the pentagon given by points (a = b = c = d = 1, the two angle
 > conditions as polynomial identities on unit vectors), each motion fixed by the corners it matches, checked symbolically.
+> EXACT PAIRINGS (job p3-t7z, data/t7_pairings.txt; Q = the glued copy; same in both members): block 1 (Q's BC on P's AB):
+> half-turns about the midpoints of P's BC and P's EA; one glide taking P's side DE onto Q's side DE (D to D, E to E);
+> a direct motion taking P's CD onto the arc Q A - P B; a glide taking the arc P A - Q D onto Q E - Q A. Block 2 (Q's CD
+> on P's AB): direct motion P B C onto Q A B; glide P C D onto P E A; glide P D E onto P A - Q D E (in three pieces at
+> distance 1, one motion); half-turns about the midpoints of Q's EA and of Q B - P B. Every motion is fixed by block
+> corners, so it is exact in the pentagon's corners. This is Poincare's setting (decision 1): a polygon with paired arcs;
+> the tiling follows from the pairing identities plus the angle sums at the corner cycles, which here are the type-7
+> conditions 2B + C = 2D + A = 2 pi. Next: the pairing identities and corner cycles exactly (sympy, family parameter).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point

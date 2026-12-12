@@ -1,0 +1,41 @@
+common 2
+== block ((0, 0, 1, False),)
+  angles deg [167.933 129.87  100.259  96.034  45.904] sides [1.     1.     1.     2.3812 1.    ]
+  pairing [('C', 0, 1), ('T', 1, 2, 11, 12), ('G', 2, 3, 7, 8), ('G', 3, 4, 8, 9), ('G', 4, 5, 9, 10), ('C', 5, 6), ('G', 6, 7, 10, 11)]
+      C PB PC
+      T PC PD QA PB
+      G PD PDE@1 QD QDE@1
+      G PDE@1 PDE@-1 QDE@1 QDE@-1
+      G PDE@-1 PE QDE@-1 QE
+      C PE PA
+      G PA QD QE QA
+  angles deg [121.115 137.51   84.98  119.443  76.952] sides [1.     1.     1.     1.5954 1.    ]
+  pairing [('C', 0, 1), ('T', 1, 2, 11, 12), ('G', 2, 3, 7, 8), ('G', 3, 4, 8, 9), ('G', 4, 5, 9, 10), ('C', 5, 6), ('G', 6, 7, 10, 11)]
+      C PB PC
+      T PC PD QA PB
+      G PD PDE@-1 QD QDE@-1
+      G PDE@-1 PDE@1 QDE@-1 QDE@1
+      G PDE@1 PE QDE@1 QE
+      C PE PA
+      G PA QD QE QA
+== block ((0, 0, 2, False),)
+  angles deg [167.933 129.87  100.259  96.034  45.904] sides [1.     1.     1.     2.3812 1.    ]
+  pairing [('T', 0, 1, 10, 11), ('G', 1, 2, 5, 6), ('G', 2, 3, 6, 7), ('G', 3, 4, 7, 8), ('G', 4, 5, 8, 9), ('C', 9, 10), ('C', 11, 12)]
+      T PB PC QA QB
+      G PC PD PE PA
+      G PD PDE@1 PA QDE@1
+      G PDE@1 PDE@-1 QDE@1 QDE@-1
+      G PDE@-1 PE QDE@-1 QE
+      C QE QA
+      C QB PB
+  angles deg [121.115 137.51   84.98  119.443  76.952] sides [1.     1.     1.     1.5954 1.    ]
+  pairing [('T', 0, 1, 10, 11), ('G', 1, 2, 5, 6), ('G', 2, 3, 6, 7), ('G', 3, 4, 7, 8), ('G', 4, 5, 8, 9), ('C', 9, 10), ('C', 11, 12)]
+      T PB PC QA QB
+      G PC PD PE PA
+      G PD PDE@-1 PA QDE@-1
+      G PDE@-1 PDE@1 QDE@-1 QDE@1
+      G PDE@1 PE QDE@1 QE
+      C QE QA
+      C QB PB
+FINAL ok
+[exit 0]
