@@ -111,9 +111,9 @@ theorem t18_conj (hp : 0 < p) (hq : 0 < q) (ha : 0 < a) (k : Fin 2) (x : Fin 3 �
   rw [add_comm, add_comm _ (t18D p q a _ (latR _ x))]
   congr 1
   fin_cases k
-  · simp only [t18Fam, t18gFam, Fin.zero_eta, Matrix.cons_val_zero, tm0_apply]
+  · simp only [t18Fam, t18gFam, Fin.zero_eta, Matrix.cons_val_zero, t18m0_apply]
     rw [t18D_apply]; ext i; fin_cases i <;> simp [isoR_coord, t18M0, t18D_apply]
-  · simp only [t18Fam, t18gFam, Fin.mk_one, Matrix.cons_val_one, Matrix.cons_val_zero, tm1_apply]
+  · simp only [t18Fam, t18gFam, Fin.mk_one, Matrix.cons_val_one, Matrix.cons_val_zero, t18m1_apply]
     rw [t18D_apply]; ext i; fin_cases i <;> simp [isoR_coord, t18M1, t18D_apply] <;> field_simp <;> ring
 
 /-- **the unsymmetric rhombic dodecahedral cell fills space** -/

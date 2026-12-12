@@ -47,12 +47,12 @@ theorem convex_t18cell : Convex ℝ (t18cell H u) := convex_convexHull ℝ _
 noncomputable def t18M0 : Fin 3 → Fin 3 → ℝ := ![![1, 0, 0], ![0, 1, 0], ![0, 0, 1]]
 theorem t18M0_ortho : OrthoR t18M0 := by
   unfold OrthoR; refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> simp [t18M0]
-noncomputable def tm0 : Space ≃ᵃⁱ[ℝ] Space := isoR t18M0 t18M0_ortho !₂[0, 0, 0 + 0 * H]
+noncomputable def t18m0 : Space ≃ᵃⁱ[ℝ] Space := isoR t18M0 t18M0_ortho !₂[0, 0, 0 + 0 * H]
 noncomputable def t18M1 : Fin 3 → Fin 3 → ℝ := ![![-1, 0, 0], ![0, 1, 0], ![0, 0, 1]]
 theorem t18M1_ortho : OrthoR t18M1 := by
   unfold OrthoR; refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> simp [t18M1]
-noncomputable def tm1 : Space ≃ᵃⁱ[ℝ] Space := isoR t18M1 t18M1_ortho !₂[1, 0, H + 1]
-noncomputable def t18Fam : Fin 2 → Space ≃ᵃⁱ[ℝ] Space := ![tm0 H, tm1 H]
+noncomputable def t18m1 : Space ≃ᵃⁱ[ℝ] Space := isoR t18M1 t18M1_ortho !₂[1, 0, H + 1]
+noncomputable def t18Fam : Fin 2 → Space ≃ᵃⁱ[ℝ] Space := ![t18m0 H, t18m1 H]
 
 /-- the lattice of the two-layer comb -/
 noncomputable def t18B : Fin 3 → Space := ![!₂[1, 1, 0], !₂[-1, 1, 0], !₂[0, 0, 2 * H + 2]]
@@ -67,10 +67,10 @@ def InT18 (z : Space) : Prop :=
 
 variable {H u}
 
-theorem tm0_apply (z : Space) : tm0 H z = !₂[z 0, z 1, z 2] := by
-  ext i; fin_cases i <;> simp [tm0, isoR_coord, t18M0] <;> ring
-theorem tm1_apply (z : Space) : tm1 H z = !₂[1 - z 0, z 1, H + z 2 + 1] := by
-  ext i; fin_cases i <;> simp [tm1, isoR_coord, t18M1] <;> ring
+theorem t18m0_apply (z : Space) : t18m0 H z = !₂[z 0, z 1, z 2] := by
+  ext i; fin_cases i <;> simp [t18m0, isoR_coord, t18M0] <;> ring
+theorem t18m1_apply (z : Space) : t18m1 H z = !₂[1 - z 0, z 1, H + z 2 + 1] := by
+  ext i; fin_cases i <;> simp [t18m1, isoR_coord, t18M1] <;> ring
 
 theorem latR_t18B (x : Fin 3 → ℤ) :
     latR (t18B H) x = !₂[(x 0 : ℝ) - (x 1 : ℝ), (x 0 : ℝ) + (x 1 : ℝ), (2 * H + 2) * (x 2 : ℝ)] := by
@@ -100,20 +100,20 @@ theorem t18_box (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) : ∀ w ∈ t18cell H 
   refine ⟨by linarith, by linarith, by linarith, by linarith, by linarith, by linarith⟩
 
 set_option maxHeartbeats 2000000 in
-theorem tm0_box (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) : ∀ z ∈ tm0 H '' t18cell H u, InT18 H z := by
+theorem t18m0_box (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) : ∀ z ∈ t18m0 H '' t18cell H u, InT18 H z := by
   rintro _ ⟨w, hw, rfl⟩
   obtain ⟨b1, b2, b3, b4, b5, b6⟩ := t18_box hH hu hu1 w hw
-  simp only [InT18, tm0_apply]; refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> (try simp) <;> linarith
+  simp only [InT18, t18m0_apply]; refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> (try simp) <;> linarith
 set_option maxHeartbeats 2000000 in
-theorem tm1_box (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) : ∀ z ∈ tm1 H '' t18cell H u, InT18 H z := by
+theorem t18m1_box (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) : ∀ z ∈ t18m1 H '' t18cell H u, InT18 H z := by
   rintro _ ⟨w, hw, rfl⟩
   obtain ⟨b1, b2, b3, b4, b5, b6⟩ := t18_box hH hu hu1 w hw
-  simp only [InT18, tm1_apply]; refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> (try simp) <;> linarith
+  simp only [InT18, t18m1_apply]; refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> (try simp) <;> linarith
 
 theorem t18Fam_box (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (k : Fin 2) : ∀ z ∈ t18Fam H k '' t18cell H u, InT18 H z := by
   fin_cases k
-  · exact tm0_box hH hu hu1
-  · exact tm1_box hH hu hu1
+  · exact t18m0_box hH hu hu1
+  · exact t18m1_box hH hu hu1
 
 set_option maxHeartbeats 2000000 in
 /-- **far translates of the box of the two cells are separated** -/

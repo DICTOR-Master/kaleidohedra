@@ -193,8 +193,8 @@ variable (H u : ℝ)
         w(f'noncomputable def t18M{k} : Fin 3 → Fin 3 → ℝ := ![{rows}]')
         w(f'theorem t18M{k}_ortho : OrthoR t18M{k} := by')
         w(f'  unfold OrthoR; refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> simp [t18M{k}]')
-        w(f'noncomputable def tm{k} : Space ≃ᵃⁱ[ℝ] Space := isoR t18M{k} t18M{k}_ortho {tv}')
-    w('noncomputable def t18Fam : Fin 2 → Space ≃ᵃⁱ[ℝ] Space := ![' + ', '.join(f'tm{k} H' for k in range(NP)) + ']')
+        w(f'noncomputable def t18m{k} : Space ≃ᵃⁱ[ℝ] Space := isoR t18M{k} t18M{k}_ortho {tv}')
+    w('noncomputable def t18Fam : Fin 2 → Space ≃ᵃⁱ[ℝ] Space := ![' + ', '.join(f't18m{k} H' for k in range(NP)) + ']')
     w('''
 /-- the lattice of the two-layer comb -/
 noncomputable def t18B : Fin 3 → Space := ![!₂[1, 1, 0], !₂[-1, 1, 0], !₂[0, 0, 2 * H + 2]]
@@ -212,8 +212,8 @@ variable {H u}
     for k, (M, tt) in enumerate(MOTS):
         zs = sp.Matrix(sp.symbols('z0 z1 z2')); img = M * zs + tt
         rs = ', '.join(lean(img[r])[1:-1].replace('z0', 'z 0').replace('z1', 'z 1').replace('z2', 'z 2') for r in range(3))
-        w(f'theorem tm{k}_apply (z : Space) : tm{k} H z = !₂[{rs}] := by')
-        w(f'  ext i; fin_cases i <;> simp [tm{k}, isoR_coord, t18M{k}] <;> ring')
+        w(f'theorem t18m{k}_apply (z : Space) : t18m{k} H z = !₂[{rs}] := by')
+        w(f'  ext i; fin_cases i <;> simp [t18m{k}, isoR_coord, t18M{k}] <;> ring')
     w(f'''
 theorem latR_t18B (x : Fin 3 → ℤ) :
     latR (t18B H) x = !₂[(x 0 : ℝ) - (x 1 : ℝ), (x 0 : ℝ) + (x 1 : ℝ), (2 * H + 2) * (x 2 : ℝ)] := by
@@ -244,14 +244,14 @@ theorem t18_box {HY} : ∀ w ∈ t18cell H u, InT18c H w := by
 ''')
     for k in range(NP):
         w('set_option maxHeartbeats 2000000 in')
-        w(f'theorem tm{k}_box {HY} : ∀ z ∈ tm{k} H \'\' t18cell H u, InT18 H z := by')
+        w(f'theorem t18m{k}_box {HY} : ∀ z ∈ t18m{k} H \'\' t18cell H u, InT18 H z := by')
         w(f'  rintro _ ⟨w, hw, rfl⟩')
         w(f'  obtain ⟨b1, b2, b3, b4, b5, b6⟩ := t18_box {HA} w hw')
-        w(f'  simp only [InT18, tm{k}_apply]; refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> (try simp) <;> linarith')
+        w(f'  simp only [InT18, t18m{k}_apply]; refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> (try simp) <;> linarith')
     w(f'''
 theorem t18Fam_box {HY} (k : Fin 2) : ∀ z ∈ t18Fam H k '' t18cell H u, InT18 H z := by
   fin_cases k
-''' + '\n'.join(f'  · exact tm{k}_box {HA}' for k in range(NP)) + '\n')
+''' + '\n'.join(f'  · exact t18m{k}_box {HA}' for k in range(NP)) + '\n')
     FARD = '2 ≤ x 0 ∨ x 0 ≤ -2 ∨ 2 ≤ x 1 ∨ x 1 ≤ -2 ∨ 2 ≤ x 2 ∨ x 2 ≤ -2'
     w(f'''set_option maxHeartbeats 2000000 in
 /-- **far translates of the box of the two cells are separated** -/
@@ -298,29 +298,29 @@ theorem t18_far (hH : 0 ≤ H) {{A B : Set Space}} (hA : ∀ z ∈ A, InT18 H z)
         for q, ((X, Y, Z), (N, c)) in enumerate(nr):
             w('set_option maxHeartbeats 8000000 in')
             w(f'theorem t18_near_{k}_{kk}_{q} {HY} :')
-            w(f'    volume (tm{k} H \'\' t18cell H u ∩ (({vec(lat((X, Y, Z)))} : Space) +ᵥ tm{kk} H \'\' t18cell H u)) = 0 := by')
+            w(f'    volume (t18m{k} H \'\' t18cell H u ∩ (({vec(lat((X, Y, Z)))} : Space) +ᵥ t18m{kk} H \'\' t18cell H u)) = 0 := by')
             w('  simp only [t18cell, image_hull, ← convexHull_vadd]')
             w(f'  refine sep_null !₂[{", ".join(lean(x)[1:-1] for x in N)}] {nzterm(N)} {lean(c)} ?_ ?_')
             w('  · rintro _ ⟨v, hv, rfl⟩')
             w('    simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv')
-            w(f'    rcases hv with {rc} <;> rw [inner3] <;> simp [tm{k}_apply] <;> {NLH}')
+            w(f'    rcases hv with {rc} <;> rw [inner3] <;> simp [t18m{k}_apply] <;> {NLH}')
             w('  · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩')
             w('    simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv')
-            w(f'    rcases hv with {rc} <;> rw [inner3] <;> simp [tm{kk}_apply, vadd_eq_add] <;> {NLH}')
+            w(f'    rcases hv with {rc} <;> rw [inner3] <;> simp [t18m{kk}_apply, vadd_eq_add] <;> {NLH}')
             w('')
         for q, ((X, Y, Z), _) in enumerate(nr):
             w(f'theorem t18_nearx_{k}_{kk}_{q} {HY} (x : Fin 3 → ℤ) (h0 : x 0 = {X}) (h1 : x 1 = {Y}) (h2 : x 2 = {Z}) :')
-            w(f'    volume (tm{k} H \'\' t18cell H u ∩ (latR (t18B H) x +ᵥ tm{kk} H \'\' t18cell H u)) = 0 := by')
+            w(f'    volume (t18m{k} H \'\' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m{kk} H \'\' t18cell H u)) = 0 := by')
             w('  rw [show latR (t18B H) x = (' + vec(lat((X, Y, Z))) + ' : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]')
             w(f'  exact t18_near_{k}_{kk}_{q} {HA}')
             w('')
         w('set_option maxHeartbeats 8000000 in')
         w(f'theorem t18_null_{k}_{kk} {HY} (x : Fin 3 → ℤ)' + (' (hx : x ≠ 0)' if same else '') + ' :')
-        w(f'    volume (tm{k} H \'\' t18cell H u ∩ (latR (t18B H) x +ᵥ tm{kk} H \'\' t18cell H u)) = 0 := by')
+        w(f'    volume (t18m{k} H \'\' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m{kk} H \'\' t18cell H u)) = 0 := by')
         if same:
             w('  have hx\' : ¬ (x 0 = 0 ∧ x 1 = 0 ∧ x 2 = 0) := fun ⟨a, b, c⟩ => hx (funext fun r => by fin_cases r <;> simp [a, b, c])')
         w(f'  by_cases hfar : {FARD}')
-        w(f'  · exact t18_far hH (tm{k}_box {HA}) (tm{kk}_box {HA}) hfar')
+        w(f'  · exact t18_far hH (t18m{k}_box {HA}) (t18m{kk}_box {HA}) hfar')
         w('  obtain ⟨a, ha⟩ : ∃ a, x 0 = a := ⟨_, rfl⟩')
         w('  obtain ⟨b, hb⟩ : ∃ b, x 1 = b := ⟨_, rfl⟩')
         w('  obtain ⟨c, hc⟩ : ∃ c, x 2 = c := ⟨_, rfl⟩')

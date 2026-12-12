@@ -17,452 +17,452 @@ variable {H u : ℝ}
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_0 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[0, -2, -2*H - 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[0, -2, -2*H - 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[1/2 - u, -1/2, -1/2] (ne_zero_of_coord 1 (by simp)) (3/2 - u) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_1 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[0, -2, 0] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[0, -2, 0] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[-1, -1, 0] (ne_zero_of_coord 0 (by simp)) (0) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_2 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[0, -2, 2*H + 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[0, -2, 2*H + 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[u - 1/2, -1/2, 1/2] (ne_zero_of_coord 1 (by simp)) (3*H/2 + u + 3/2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_3 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[-1, -1, -2*H - 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[-1, -1, -2*H - 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[0, 0, -1] (ne_zero_of_coord 2 (by simp)) (-H) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_4 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[-1, -1, 0] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[-1, -1, 0] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[-1, -1, 0] (ne_zero_of_coord 0 (by simp)) (0) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_5 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[-1, -1, 2*H + 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[-1, -1, 2*H + 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[0, 0, 1] (ne_zero_of_coord 2 (by simp)) (2*H + 2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_6 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[-2, 0, -2*H - 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[-2, 0, -2*H - 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[-1/2, 1/2 - u, -1/2] (ne_zero_of_coord 0 (by simp)) (1/2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_7 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[-2, 0, 0] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[-2, 0, 0] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[-1, -1, 0] (ne_zero_of_coord 0 (by simp)) (0) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_8 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[-2, 0, 2*H + 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[-2, 0, 2*H + 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[-1/2, 1/2 - u, 1/2] (ne_zero_of_coord 0 (by simp)) (H + 1/2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_9 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[1, -1, -2*H - 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[1, -1, -2*H - 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[0, 0, -1] (ne_zero_of_coord 2 (by simp)) (-H) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_10 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[1, -1, 0] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[1, -1, 0] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[1, -1, 0] (ne_zero_of_coord 0 (by simp)) (2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_11 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[1, -1, 2*H + 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[1, -1, 2*H + 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[0, 0, 1] (ne_zero_of_coord 2 (by simp)) (2*H + 2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_12 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[0, 0, -2*H - 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[0, 0, -2*H - 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[0, 0, -1] (ne_zero_of_coord 2 (by simp)) (-H) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_13 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[0, 0, 2*H + 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[0, 0, 2*H + 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[0, 0, 1] (ne_zero_of_coord 2 (by simp)) (2*H + 2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_14 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[-1, 1, -2*H - 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[-1, 1, -2*H - 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[0, 0, -1] (ne_zero_of_coord 2 (by simp)) (-H) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_15 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[-1, 1, 0] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[-1, 1, 0] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[-1, 1, 0] (ne_zero_of_coord 0 (by simp)) (0) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_16 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[-1, 1, 2*H + 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[-1, 1, 2*H + 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[0, 0, 1] (ne_zero_of_coord 2 (by simp)) (2*H + 2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_17 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[2, 0, -2*H - 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[2, 0, -2*H - 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[1/2, u - 1/2, -1/2] (ne_zero_of_coord 0 (by simp)) (3/2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_18 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[2, 0, 0] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[2, 0, 0] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[1, 1, 0] (ne_zero_of_coord 0 (by simp)) (2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_19 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[2, 0, 2*H + 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[2, 0, 2*H + 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[1/2, u - 1/2, 1/2] (ne_zero_of_coord 0 (by simp)) (H + 3/2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_20 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[1, 1, -2*H - 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[1, 1, -2*H - 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[0, 0, -1] (ne_zero_of_coord 2 (by simp)) (-H) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_21 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[1, 1, 0] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[1, 1, 0] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[1, 1, 0] (ne_zero_of_coord 0 (by simp)) (2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_22 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[1, 1, 2*H + 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[1, 1, 2*H + 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[0, 0, 1] (ne_zero_of_coord 2 (by simp)) (2*H + 2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_23 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[0, 2, -2*H - 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[0, 2, -2*H - 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[1/2 - u, 1/2, -1/2] (ne_zero_of_coord 1 (by simp)) (-H/2 - u + 1/2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_24 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[0, 2, 0] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[0, 2, 0] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[1, 1, 0] (ne_zero_of_coord 0 (by simp)) (2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 set_option maxHeartbeats 8000000 in
 theorem t18_near_1_1_25 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) :
-    volume (tm1 H '' t18cell H u ∩ ((!₂[0, 2, 2*H + 2] : Space) +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ ((!₂[0, 2, 2*H + 2] : Space) +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   simp only [t18cell, image_hull, ← convexHull_vadd]
   refine sep_null !₂[u - 1/2, 1/2, 1/2] (ne_zero_of_coord 1 (by simp)) (H + u + 1/2) ?_ ?_
   · rintro _ ⟨v, hv, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
   · rintro _ ⟨_, ⟨v, hv, rfl⟩, rfl⟩
     simp only [t18Pts, mem_insert_iff, mem_singleton_iff] at hv
-    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [tm1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
+    rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rw [inner3] <;> simp [t18m1_apply, vadd_eq_add] <;> first | linarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH] | nlinarith [hH, hu.le, sub_nonneg.2 hu1.le, mul_nonneg hH hu.le, mul_nonneg hH (sub_nonneg.2 hu1.le), mul_pos hu (sub_pos.2 hu1), mul_nonneg hH hH]
 
 theorem t18_nearx_1_1_0 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = -1) (h1 : x 1 = -1) (h2 : x 2 = -1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[0, -2, -2*H - 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_0 hH hu hu1
 
 theorem t18_nearx_1_1_1 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = -1) (h1 : x 1 = -1) (h2 : x 2 = 0) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[0, -2, 0] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_1 hH hu hu1
 
 theorem t18_nearx_1_1_2 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = -1) (h1 : x 1 = -1) (h2 : x 2 = 1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[0, -2, 2*H + 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_2 hH hu hu1
 
 theorem t18_nearx_1_1_3 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = -1) (h1 : x 1 = 0) (h2 : x 2 = -1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[-1, -1, -2*H - 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_3 hH hu hu1
 
 theorem t18_nearx_1_1_4 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = -1) (h1 : x 1 = 0) (h2 : x 2 = 0) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[-1, -1, 0] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_4 hH hu hu1
 
 theorem t18_nearx_1_1_5 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = -1) (h1 : x 1 = 0) (h2 : x 2 = 1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[-1, -1, 2*H + 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_5 hH hu hu1
 
 theorem t18_nearx_1_1_6 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = -1) (h1 : x 1 = 1) (h2 : x 2 = -1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[-2, 0, -2*H - 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_6 hH hu hu1
 
 theorem t18_nearx_1_1_7 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = -1) (h1 : x 1 = 1) (h2 : x 2 = 0) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[-2, 0, 0] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_7 hH hu hu1
 
 theorem t18_nearx_1_1_8 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = -1) (h1 : x 1 = 1) (h2 : x 2 = 1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[-2, 0, 2*H + 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_8 hH hu hu1
 
 theorem t18_nearx_1_1_9 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 0) (h1 : x 1 = -1) (h2 : x 2 = -1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[1, -1, -2*H - 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_9 hH hu hu1
 
 theorem t18_nearx_1_1_10 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 0) (h1 : x 1 = -1) (h2 : x 2 = 0) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[1, -1, 0] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_10 hH hu hu1
 
 theorem t18_nearx_1_1_11 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 0) (h1 : x 1 = -1) (h2 : x 2 = 1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[1, -1, 2*H + 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_11 hH hu hu1
 
 theorem t18_nearx_1_1_12 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 0) (h1 : x 1 = 0) (h2 : x 2 = -1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[0, 0, -2*H - 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_12 hH hu hu1
 
 theorem t18_nearx_1_1_13 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 0) (h1 : x 1 = 0) (h2 : x 2 = 1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[0, 0, 2*H + 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_13 hH hu hu1
 
 theorem t18_nearx_1_1_14 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 0) (h1 : x 1 = 1) (h2 : x 2 = -1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[-1, 1, -2*H - 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_14 hH hu hu1
 
 theorem t18_nearx_1_1_15 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 0) (h1 : x 1 = 1) (h2 : x 2 = 0) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[-1, 1, 0] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_15 hH hu hu1
 
 theorem t18_nearx_1_1_16 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 0) (h1 : x 1 = 1) (h2 : x 2 = 1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[-1, 1, 2*H + 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_16 hH hu hu1
 
 theorem t18_nearx_1_1_17 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 1) (h1 : x 1 = -1) (h2 : x 2 = -1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[2, 0, -2*H - 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_17 hH hu hu1
 
 theorem t18_nearx_1_1_18 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 1) (h1 : x 1 = -1) (h2 : x 2 = 0) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[2, 0, 0] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_18 hH hu hu1
 
 theorem t18_nearx_1_1_19 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 1) (h1 : x 1 = -1) (h2 : x 2 = 1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[2, 0, 2*H + 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_19 hH hu hu1
 
 theorem t18_nearx_1_1_20 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 1) (h1 : x 1 = 0) (h2 : x 2 = -1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[1, 1, -2*H - 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_20 hH hu hu1
 
 theorem t18_nearx_1_1_21 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 1) (h1 : x 1 = 0) (h2 : x 2 = 0) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[1, 1, 0] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_21 hH hu hu1
 
 theorem t18_nearx_1_1_22 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 1) (h1 : x 1 = 0) (h2 : x 2 = 1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[1, 1, 2*H + 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_22 hH hu hu1
 
 theorem t18_nearx_1_1_23 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 1) (h1 : x 1 = 1) (h2 : x 2 = -1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[0, 2, -2*H - 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_23 hH hu hu1
 
 theorem t18_nearx_1_1_24 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 1) (h1 : x 1 = 1) (h2 : x 2 = 0) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[0, 2, 0] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_24 hH hu hu1
 
 theorem t18_nearx_1_1_25 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (h0 : x 0 = 1) (h1 : x 1 = 1) (h2 : x 2 = 1) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   rw [show latR (t18B H) x = (!₂[0, 2, 2*H + 2] : Space) by rw [latR_t18B, h0, h1, h2]; ext i; fin_cases i <;> simp <;> ring]
   exact t18_near_1_1_25 hH hu hu1
 
 set_option maxHeartbeats 8000000 in
 theorem t18_null_1_1 (hH : 0 ≤ H) (hu : 0 < u) (hu1 : u < 1) (x : Fin 3 → ℤ) (hx : x ≠ 0) :
-    volume (tm1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ tm1 H '' t18cell H u)) = 0 := by
+    volume (t18m1 H '' t18cell H u ∩ (latR (t18B H) x +ᵥ t18m1 H '' t18cell H u)) = 0 := by
   have hx' : ¬ (x 0 = 0 ∧ x 1 = 0 ∧ x 2 = 0) := fun ⟨a, b, c⟩ => hx (funext fun r => by fin_cases r <;> simp [a, b, c])
   by_cases hfar : 2 ≤ x 0 ∨ x 0 ≤ -2 ∨ 2 ≤ x 1 ∨ x 1 ≤ -2 ∨ 2 ≤ x 2 ∨ x 2 ≤ -2
-  · exact t18_far hH (tm1_box hH hu hu1) (tm1_box hH hu hu1) hfar
+  · exact t18_far hH (t18m1_box hH hu hu1) (t18m1_box hH hu hu1) hfar
   obtain ⟨a, ha⟩ : ∃ a, x 0 = a := ⟨_, rfl⟩
   obtain ⟨b, hb⟩ : ∃ b, x 1 = b := ⟨_, rfl⟩
   obtain ⟨c, hc⟩ : ∃ c, x 2 = c := ⟨_, rfl⟩
