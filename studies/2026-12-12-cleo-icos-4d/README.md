@@ -74,3 +74,15 @@ the "20G" ball of the Elser–Sloane quasicrystal, arXiv 1311.3994, arXiv 1702.0
 regular tetrahedra (20 per cell, PNAS 2006, PMC1502280); dense packings of truncated tetrahedra (Jiao and Torquato,
 arXiv 1107.2300); the Mackay icosahedron; icosahedral twins of truncated tetrahedra by seeded growth (RSC Nanoscale Horiz. 2022).
 Searches cannot show that nobody has built it; they show it is not stated in these places.
+
+## Pit drop larger than exact (scripts/pit_drop.py, float pilot; DICTO 12 Dec "pilot")
+Cleo-Icos growth: each of the 12 pentagonal pits is filled by the 5 pieces round its axis moved out by (2/3)V. With the drop
+k (2/3)V: k = 1 (control): no overlap, pits exactly full. k > 1: still no overlap anywhere (the pit stars only move apart);
+gaps open of two kinds:
+- in each pit, a pentagonal cup under the lifted star (the pit is shallow: depth about 0.28 for |V| = 1.90, so already at
+  k = 1.1 about 83% of the pit, 0.060 of 0.072, is empty; at k = 1.25 the star clears the pit entirely);
+- between the stars of neighbouring pits, slabs over their shared faces, of thickness up to 1.08 (k - 1) (zero where the
+  relative motion lies in the face).
+So a larger drop gives an "exploded" growth: no clashes, but plate-shaped gaps (slabs) and pentagonal cups. These are not
+heptahedra; filling them means plates between the pieces, the Vacuus idea of plates on the shared faces. Exact shapes and
+whether the plates of one shell make a closed Vacuus-like net: not computed (next step if wanted).

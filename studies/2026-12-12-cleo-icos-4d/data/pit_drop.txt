@@ -1,0 +1,6 @@
+k = 1.0: total overlap 0.000e+00; empty part of each pit 0.000000 (pit volume 0.072273, piece 0.775714)
+k = 1.1: total overlap 0.000e+00; empty part of each pit 0.060065 (pit volume 0.072273, piece 0.775714)
+k = 1.25: total overlap 0.000e+00; empty part of each pit 0.072273 (pit volume 0.072273, piece 0.775714)
+face contacts between pieces of different pits at k = 1: 330
+k = 1.1: those contacts open into slabs of thickness 0.0000 to 0.1079 (k - 1 times 0.0000 to 1.0787)
+k = 1.25: those contacts open into slabs of thickness 0.0000 to 0.2697 (k - 1 times 0.0000 to 1.0787)
