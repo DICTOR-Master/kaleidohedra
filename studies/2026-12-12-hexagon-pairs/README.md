@@ -56,8 +56,8 @@ four corners at 1/3; the two share a whole hexagon (the old hexagon of contact),
 - With turns allowed: the Dehn invariant. The removed points are copies of the centre tetrahedron T at 1/3 size, so
   D(trimmed pair) = D(pair) - 2 D(T)/3 = -2 D(T)/3 (the pair tiles, so D(pair) = 0). A space-filler has Dehn invariant 0
   (Debrunner 1980). D(T) is nonzero for the dodecahedron, icosahedron, tetrahedron and octahedron pieces: in each, every
-  dihedral angle of T is a rational multiple of pi except the one at the three outer edges (half the solid's dihedral angle:
-  cos^2 = 1/5, 5/9 for the half-angle doubled, cos = 1/3 doubled; for the octahedron arccos(1/sqrt3), cos^2 = 1/3), which is
-  not (cos^2 of a rational multiple of pi, when rational, is 0, 1/4, 1/2, 3/4 or 1). So for D, I, T, O: the trimmed pair
+  dihedral angle of T is a rational multiple of pi except the one at the three outer edges (half the solid's dihedral
+  angle delta, with cos^2 delta = 1/5 for the dodecahedron, 5/9 for the icosahedron, 1/9 for the tetrahedron; for the octahedron
+  the angle itself is arccos(1/sqrt3), cos^2 = 1/3), which is not (cos^2 of a rational multiple of pi, when rational, is 0, 1/4, 1/2, 3/4 or 1). So for D, I, T, O: the trimmed pair
   fills space in NO way. For the cube piece T is Sommerville's No. 2 (it tiles), D(T) = 0: not excluded; whether the trimmed
   cube pair fills space with turns is OPEN (next pilot).
