@@ -72,3 +72,12 @@ conjugates; signs by Arb balls with proved error bounds). With it every Dancing 
 - #54 Proposition 1 rerun with DS exact (gnomon14x.py): the same 24 windows; the three DS windows are exact single
   touching scales: −15/4 + 9√5/4 (RT → M), 2/3 + √5/3 = φ³/3 (M → I·φ³), 4/3 + 2√5/3 = 2φ³/3 (D′·φ³ → KS·φ³).
 So the whole fourteen-station audit is exact; nothing rests on numerical identification.
+
+## 7. #132 Theorems 5 and 6 for the new rows (scripts/dehn_ks.py, exact Q(sqrt5), FINAL ok)
+- D(D′ ⊂ KS) ≠ 0 and D(KS ⊂ ID) ≠ 0 (classes G(1,5,2), G(1,5,3), G(5,3,1), G(5,3,2)); they add up to the published
+  D(D′ ⊂ ID) (control); D(cube) = 0 (control). So Theorem 5 (no space-filler fills a room) holds for both Keystone rows.
+- Theorem 6 (no solids with faces in the 31 icosahedral planes): no class outside the 31-plane classes, for both rows as
+  for the published D′ ⊂ ID; so Theorem 6 does not reach them (as before for that step).
+- Dancing Sun rows: D(OG ⊂ DS) + D(DS ⊂ rTI) = the published D(O ⊂ rTI) ≠ 0, so at least one is nonzero; each alone needs
+  Dehn invariants with angles of Q(sqrt2, sqrt3, sqrt5) (the library is Q(sqrt5) only): open. Rooms: the Dancing Sun is
+  chiral (rotations only), so its pairs share no mirror with OG or rTI and each Frustruus is one room (not 120).
