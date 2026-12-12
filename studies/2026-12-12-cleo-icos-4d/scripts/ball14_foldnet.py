@@ -78,23 +78,18 @@ for f in range(14):
     c = place[f][1]; fc = '#7a4a1e' if f < 6 else '#e8dfcc'
     ax.add_patch(plt.Circle(c, 0.5, fc=fc, ec='#c0392b' if f >= 12 else '#333', lw=3 if f >= 12 else 1.2, zorder=2))
     ax.text(c[0], c[1], str(f + 1), ha='center', va='center', fontsize=16, weight='bold', color='white' if f < 6 else 'black', zorder=3)
-letters = iter('ABCDEFGHIJKLMNOPQRSTUVWXYZ')
-for (f, g), (a, b) in adj.items():
-    if (f, g) in tree:
-        A, B = place[f][0][a], place[f][0][b]; ax.plot(*zip(A, B), color='#555', lw=1.5, ls=(0, (6, 4)), zorder=1.6)
-        if (f, g) in ties:
-            cf, cg = place[f][1], place[g][1]; u = n(cg - cf); ax.plot(*zip(cf + 0.5 * u, cg - 0.5 * u), color=col(ties[(f, g)]), lw=9, solid_capstyle='butt', zorder=2.5, path_effects=OUT)
-    elif (f, g) in ties:
-        L = next(letters); c_ = col(ties[(f, g)])
-        for q, r in ((f, g), (g, f)):
-            A, B = place[q][0][a], place[q][0][b]; m = (A + B) / 2; cq = place[q][1]; inw = n(cq - m)
-            ax.plot(*zip(m, cq - 0.5 * inw), color=c_, lw=9, solid_capstyle='butt', zorder=2.5, path_effects=OUT)
-            ax.text(*(m + 0.08 * inw - 0.12 * n(np.array([-(B - A)[1], (B - A)[0]])) * 0), L, ha='center', va='center', fontsize=11, weight='bold', color='black', zorder=4,
-                    bbox=dict(boxstyle='circle,pad=0.2', fc=c_, ec='black', lw=2))
+for (f, g), (a, b) in adj.items():                      # fold lines dashed
+    if (f, g) in tree: ax.plot(*zip(place[f][0][a], place[f][0][b]), color='#555', lw=1.5, ls=(0, (6, 4)), zorder=1.6)
+for (f, g), gap in ties.items():                         # contact point on each cap rim: square to the shared edge
+    a, b = adj[(f, g)]
+    for q in (f, g):
+        A, B = place[q][0][a], place[q][0][b]; c = place[q][1]; e = n(B - A); foot = A + ((c - A) @ e) * e
+        pt = c + 0.5 * n(foot - c)
+        ax.add_patch(plt.Circle(pt, 0.075, fc=col(gap), ec='black', lw=2, zorder=5))
 ax.set_aspect('equal'); ax.axis('off'); ax.autoscale_view()
 ax.set_title('Folding net of the 14-cap rim-node ball (all caps the same size, d = cap diameter; ball radius 1.18 d)\n'
              'solid lines = cut edges, dashed = fold lines; fold up so the caps face inward and the faces close into 12 pentagons + 2 hexagons\n'
-             'green = touching tie, orange = bridging tie; a lettered mark on a cut edge meets the same letter when folded', fontsize=11)
+             'dots on the cap rims = contact points with the neighbouring caps (bright green = touching, bright orange = bridging)', fontsize=11)
 key = '  '.join(f'{k + 1} {NAMES[k]}' for k in range(6)) if False else ('sockets (brown): 1 pit strut; 2, 4, 6 rim struts; 3, 5 struts to hexagon middles.   '
       'closing caps (pale): 7-14; red ring = the two hexagon faces 13, 14.')
 fig.text(0.5, 0.06, key, ha='center', fontsize=10); fig.text(0.5, 0.035, 'With Claude (Anthropic). DICTO', ha='center', fontsize=9)
