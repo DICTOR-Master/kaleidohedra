@@ -7718,6 +7718,20 @@
     "result": "Scaling medium: any convex shape scales by 1 + 2d/3 about O with heptahedra, no gaps, no new kinds after the body; discrete factors only; flat exterior needs non-heptahedral fillers; affine maps commute",
     "study": "2026-12-09-heptahedra-scaling",
     "goes_to": "#130 or #126 next version (remark), applications note"
+   },
+   {
+    "result": "Goldberg 7-IX: James's tiling of the type-9 (Kershner 10) pentagon recovered by patch growth with partial side contact (6 tiles per cell, a third mirrored, p2, 3 classes; float at D = 1.15, 1.37); whole-side 3-block search does not reach it; credit R. E. James 1975",
+    "study": "2026-12-11-goldberg-part3-heptahedra",
+    "goes_to": "Goldberg Revisited Part III (paper, 7-IX section: method and search)",
+    "date": "2026-12-13",
+    "status": "waiting (exact cell and Lean next)"
+   },
+   {
+    "result": "James pentagons with three side lengths: only D = pi/2 (1, 1/2, sqrt2/2) and the mirror pair D ~ 76.76 / 103.24 deg (1, 0.67403, 0.32597); none with two (DICTO's PET-bottle three-length limit)",
+    "study": "2026-12-11-goldberg-part3-heptahedra",
+    "goes_to": "Goldberg Revisited Part III (7-IX, buildable members)",
+    "date": "2026-12-13",
+    "status": "waiting (exact values next)"
    }
   ]
  },

@@ -357,6 +357,30 @@ checking and drafting with Claude (Anthropic).
 > 4 (p4) and 5 (p6), and of types 2, 7, 8, 9 (glides, for general e), therefore give no tiling of the inclined prism;
 > whether those inclined prisms fill space at all is not settled here.
 
+## 7-IX: the search and the discovery (13 Dec 2026; for the Part III paper)
+
+Goldberg's 7-IX is the right prism over R. E. James's pentagon (1975; Kershner type 10 today): `E = π/2`, `A = π - D`,
+`B = (π + D)/2`, `C = π - D/2`, `EA = DE = AB + CD`. Its tiling is James's; the work here is how it was reached and checked.
+
+1. **Block search, whole sides (no family tiling).** `t_block.py` / `t9_search.py` glue 3 pentagons along whole sides and
+   pair the block's boundary. Member `D = 1.2`: 213 blocks, 4 tilings (dbb job p3-t9a, FINAL ok); none recurs at `D = 1.1`
+   or `1.6` (`t9_check.py`), so they belong to that member only (float; not taken further). James's tiling is not among
+   them: it needs partial side contact.
+2. **Why partial sides.** Counting angles (each tile has one `B` and one `C`; the generic angle sums are `B + C + E`,
+   `2B + A`, `2C + D`, `A + D (+ side)`, `4E`, `2E + A + D`) and `EA = AB + CD` force corners that meet partway along a side.
+3. **Patch growth (the tiling found).** `t9_grow.py`: depth-first growth round a seed, a corner may lie inside another
+   tile's side, vertex sums limited to the generic sums, mirror images allowed. Without mirror images no patch grows; with
+   them a 160-tile patch grows at `D = 1.37` and at `D = 1.15`. `t9_lattice.py` (FINAL ok at both): a lattice with 6 tiles
+   per cell, a third of them mirror images, half-turns (group p2), 3 tile classes. This is the published description of
+   James's tiling (3-isohedral, 6-tile unit, p2), recovered without using his figure.
+4. **The range.** Members with `D > π/2` are the mirror images of `π - D` (`AB` and `CD` swap).
+5. **Three edge lengths** (DICTO 13 Dec: his PET-bottle dodecahedra built from regular ones allow at most three edge lengths
+   without changing angles). The James pentagon has four side lengths in general; three only at `D = π/2` (the symmetric
+   member: `1, 1/2, √2/2`; its halves are 7-IX-s, 7-IX-s-0, proved) and at the mirror pair `D ≈ 76.76°, 103.24°`
+   (`BC = CD` or `BC = AB`; lengths `1, 0.67403, 0.32597`, float, exact values next). No member has two.
+
+Next: the 6-tile cell exact in `D`; generator to Lean (3 classes, mirror images, half-turns) = 7-IX, the 56th.
+
 ## Points to settle
 
 Step 2 (exact constructions) was done in the study of 5 Dec 2026 (`studies/2026-12-05-goldberg-revisited`, "Heptahedra"
