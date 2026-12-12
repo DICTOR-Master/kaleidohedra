@@ -147,6 +147,11 @@ checking and drafting with Claude (Anthropic).
 > found 4 three-block tilings; scripts/t9_check.py shows none recurs at D = 1.1 or 1.6 (special to the sample, not a
 > family tiling). The search did not find James's own (family-wide) tiling, so it is not a negative control: next, build
 > James's tiling exactly (credited to him) as the route to 7-IX and as a control for the search; p3-t9b (D = 2.0) running.
+> 13 Dec, float: scripts/t9_grow.py (patch growth, partial side contact, mirrors allowed) + t9_lattice.py find at D = 1.37 and
+> D = 1.15 a periodic tiling with 6 tiles per cell (a third mirrored), half-turns (p2), 3 tile classes: matches the published
+> description of James's tiling (3-isohedral, 6-tile unit, p2). The block search missed it: its blocks glue whole sides only.
+> Members D > pi/2 are mirrors of pi - D. Next: exact cell as functions of D, then the generator to Lean.
+> Three-length members (DICTO 13 Dec, PET-bottle limit of three edge lengths): D = pi/2 and the mirror pair D ~ 76.76 / 103.24 deg.
 > LEAN 7-IX-s, 7-IX-s-0 (13 Dec, built, standard axioms, honesty ok): lean/Hepta7IXs.lean goldberg7IXs_fillsSpace. The only
 > symmetric James pentagon is the square with one corner cut off (E = A = D = pi/2, B = C = 3pi/4, AB = CD = EA/2); it is
 > the splayed type-1 pentagon of Hepta7Is (a = 1/2, p = 1, q = 1/2, r = 3/2), so every half by a plane through its 2-fold
