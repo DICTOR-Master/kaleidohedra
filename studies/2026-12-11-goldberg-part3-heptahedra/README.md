@@ -139,11 +139,18 @@ checking and drafting with Claude (Anthropic).
 > (I - R120) C and its turn by 60 degrees (scripts/gen_t5.py). Volume by the fan of the pentagon from A, each triangular
 > prism cut into three tetrahedra: every sign is h times a sum of the convexity conditions (scripts/gen_t5_vol.py, exact,
 > FINAL ok).
-> Proved so far: 7-I, 7-I-s, 7-II, 7-II-s, 7-II-s-0, 7-III, 7-III-s, 7-III-s-0, 7-IV, 7-IV-s, 7-V, 7-VII, 7-VIII, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
+> Proved so far: 7-I, 7-I-s, 7-II, 7-II-s, 7-II-s-0, 7-III, 7-III-s, 7-III-s-0, 7-IV, 7-IV-s, 7-V, 7-VI, 7-VII, 7-VIII, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
 > 7-XVII, 7-XVIII, 7-XVIII-0, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
-> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (52 of the 56 symbols; 7-II, 7-IV, 7-VII, 7-VIII
-> for right prisms).
-> Still open: the pentagonal prisms 7-VI, 7-IX and the halves 7-IX-s, 7-IX-s-0.
+> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (53 of the 56 symbols; 7-II, 7-IV, 7-VI, 7-VII,
+> 7-VIII for right prisms).
+> Still open: the pentagonal prism 7-IX and the halves 7-IX-s, 7-IX-s-0 (James's pentagon; 3-blocks).
+> LEAN 7-VI (13 Dec, built, standard axioms, honesty scan ok): lean/Hepta7VI.lean goldberg7VI_fillsSpace (scripts/gen_t6.py,
+> Hepta7VI.template). The type-6 family is rational in w = e^{iC}: EA = 1, AB = -conj(w)^2, DE = conj(w), and the closure
+> gives c v = (conj(w)^2 - conj(w) - 1)/(1 - conj(w)) for BC (scripts/t6_explore.py; convex for 0.268 < t < 1 in a float
+> scan). The 4-of-5 type-6 result above was a labelling artefact: the block (0, 3, 0) (Q's AB on P's DE) and (0, 0, 3) are
+> the same block with P and Q swapped, and its glide tiling is in all five members (pieces relabelled, same corner pairs).
+> Group pgg (t6_frame.py, exact, FINAL ok): glide P D -> P C, half-turn about the midpoint of AB; a = 4t (t^4 + 18t^2 + 1),
+> q = -(t^2 + 1)(t^4 + 34t^2 + 1); eight pentagons per cell; edge-to-edge. Member t = 1/2 checked.
 > LEAN 7-VIII (12 Dec, built, standard axioms, honesty scan ok): lean/Hepta7VIII.lean goldberg7VIII_fillsSpace (scripts/gen_t8.py,
 > Hepta7VIII.template). Type 8 is rational in t as type 7 (only mu^2 enters); convex exactly for 0 < t < 1 (float scan
 > |t| <= 10, scripts/t8_explore.py; P(-t) is the mirror of P(t), exact). Block (data/t_block_type8.txt): Q the mirror copy
