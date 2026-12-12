@@ -7732,6 +7732,13 @@
     "goes_to": "Goldberg Revisited Part III (7-IX, buildable members)",
     "date": "2026-12-13",
     "status": "waiting (exact values next)"
+   },
+   {
+    "result": "Inclined pentagonal prisms: column construction (prism over P with lateral v fills space if P', P squeezed along the lean, tiles); Lean goldberg7IIi_along / _across: every inclined 7-II leaning along or across the glide axis fills space (host ba7b650); float survey: types 3-9 no squeeze to type 2 or own type (120 + 16 members); other inclined 7-II..7-IX open (blockers: columns not forced; Rao classification + exact 15-type search)",
+    "study": "2026-12-11-goldberg-part3-heptahedra",
+    "goes_to": "Goldberg Revisited Part III (section 4.8)",
+    "date": "2026-12-13",
+    "status": "in draft 13 Dec"
    }
   ]
  },

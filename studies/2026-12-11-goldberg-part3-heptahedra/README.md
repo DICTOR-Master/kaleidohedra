@@ -405,6 +405,38 @@ plane with congruent pentagons', Math. Mag. 51 (1978). Credit: James (via Gardne
 8. **Second block search** (p3-t9b, member `D = 2.0`, FINAL ok): 2 three-block tilings with whole-side gluing; not checked
    on other members (the `D = 1.2` ones were special to their member); not needed for 7-IX.
 
+## Inclined prisms (13 Dec 2026; DICTO: "try settling inclined forms of pentagonal prisms, our own constructions")
+
+Goldberg lists 7-I to 7-IX as "right or inclined" and gives no construction for the inclined ones; the constructions here are ours.
+
+1. **Column construction (proposition, proof in the paper).** The inclined prism Π over P with lateral vector v is stacked by
+   translates along v into a full column over P', the projection of P along v onto the plane normal to v. A motion g of that
+   plane, extended by the identity along v, carries Π to a set filling the column over g(P'). So **Π fills space whenever P'
+   tiles the plane.** P' is P squeezed by cos θ along the lean direction (θ the angle of lean); up to similarity every
+   affine image of P occurs. Which inclined prisms fill space by columns is thus: which affine images of P tile.
+2. **7-I:** two parallel sides survive every affine map, so every P' is type 1 again: every inclined 7-I (already proved).
+3. **7-II, Lean** (`lean/Hepta7IIi.lean`, host ba7b650, built, standard axioms, honesty scan clean): `goldberg7IIi_along`,
+   `goldberg7IIi_across`: every inclined prism over every convex type-2 pentagon (normal form of Hepta7II) whose lateral edges
+   lean along the glide axis, (κH, 0, H), or across it, (0, κH, H), fills space, every κ, every H. Proof: the shear
+   (x, y, z) -> (x + κ1 z, y + κ2 z, z) commutes with a motion of linear part diag(s1, s2, s3) iff s1 = s3 (for κ1 ≠ 0) and
+   s2 = s3 (for κ2 ≠ 0); the motions of the 7-II tiling that reverse x (or y) are composed with the flip z -> H - z, which maps
+   the right prism to itself (same copies, `t2cellS_image`); conjugating by the shear (`isTiling_conj`) gives the tiling.
+4. **Survey (float; scripts/incl_pilot.py, incl_survey.py, FINAL ok):** for each member, every squeeze (direction φ, factor λ)
+   and all 10 labellings, solve for P' of type 2 (two conditions, two unknowns) and of the member's own type.
+   Type 2 (6 random members, glide frame): all solutions lie on the squeezes along or across the glide axis (62 to 67 per member,
+   a curve), none off them. Types 3 to 9: 120 members (20 each of types 3, 4, 5; 15 each of 6, 7, 8, 9), no squeeze gives
+   type 2; 16 members tested for their own type: only λ = 1 (the right prism). Types 6, 7, 8: the 2-block tilings contain a
+   turn or mirror P -> Q besides the pgg motions, so the shear does not commute with them (my first expectation, that the
+   pgg frame gives inclined 7-VI to 7-VIII as for 7-II, was wrong; the survey shows it).
+5. **Special members:** a member of types 3 to 9 with two parallel sides (an adjacent angle pair adding to π) is type 1 as
+   well, so its inclined prisms fill space in every direction by 7-I: type 3 with B or E = 60°; type 4 with a third right
+   angle at B, D or E; James's pentagon only at D = 90° (the square with a corner cut off).
+6. **Status.** Possible (proved): every inclined 7-I; inclined 7-II leaning along or across the glide axis; inclined prisms of
+   the special members of 5. Open: every other inclined 7-II to 7-IX. Blockers: (a) no theorem that a tiling of space by a
+   prism must consist of columns; (b) the column construction fails only if P' tiles in no way, which needs the classification
+   of convex pentagons that tile (M. Rao 2017, computer-assisted, as the source to check) and an exact search over all fifteen
+   types, not only type 2 and the member's own type.
+
 ## Points to settle
 
 Step 2 (exact constructions) was done in the study of 5 Dec 2026 (`studies/2026-12-05-goldberg-revisited`, "Heptahedra"

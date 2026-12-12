@@ -25,9 +25,14 @@ Study: studies/2026-12-11-goldberg-part3-heptahedra (README, lean/, scripts/, da
 | 7-XVIII sentence p. 181, the 1981 cell | README 7-XVIII |
 | Convex ranges (float) | README 7-VI, 7-VII, 7-VIII entries; Hepta7IX docstring |
 | Later Goldberg papers, volumes/pages, "at least" counts | PDFs in Downloads, first pages (read 13 Dec) |
+| Inclined: column proposition | proof in paper §4.8 (by hand; not Lean) |
+| Inclined 7-II along/across glide axis | lean/Hepta7IIi.lean, host ba7b650, axioms standard, honesty clean |
+| Inclined survey numbers (6 type-2 members, 62-67 on axes; 120 members types 3-9, 0 type-2; 16 own type only identity) | scripts/incl_pilot.py, incl_survey.py runs 13 Dec (FINAL ok) |
+| Special members with parallel sides | angle conditions by hand (README Inclined item 5) |
 | Part I/II DOIs | Part II paper.html meta and references |
 
 ## To do before release
+0. Rao 2017 (arXiv:1708.00274): abstract seen 13 Dec; read the paper before release.
 1. Open Gardner (Sci. Am., July 1975) and Schattschneider (Math. Mag. 51, 1978) for James's tiling; replace ref [10].
 2. Reinhardt 1918 is cited via [7]; keep "as cited".
 3. Section 5 row-by-row table from the 5 Dec study.
