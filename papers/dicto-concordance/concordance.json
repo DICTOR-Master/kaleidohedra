@@ -13680,6 +13680,11 @@
    "result": "DICTO's six-ball pair (12 Dec, Zome photos): two heptahedra pentagon to pentagon, offset, one point up one down; piece 2 = point reflection through the midpoint of the two long-edge tips; each piece's hexagon corners at the other's long-edge midpoints; exact for all five pieces; occurs in the #126 brick tiling (shift -(2/3)Z in L)",
    "study": "2026-12-12-hexagon-pairs",
    "goes_to": "#126 next version (remark: how the pieces meet), Zome build sheet"
+  },
+  {
+   "result": "The six-ball pair as one piece tiles space by translations alone (lattice L): Q + L = the #126 brick tiling regrouped, since the shift -(2/3)Z lies in L; three such pairs per piece (one per pentagon) plus the brick pair; all five heptahedra; Q non-convex",
+   "study": "2026-12-12-hexagon-pairs",
+   "goes_to": "#126 next version (with the six-ball pair remark)"
   }
  ],
  "book_homes": {

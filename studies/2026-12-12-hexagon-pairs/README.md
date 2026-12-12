@@ -33,3 +33,11 @@ through m = (X + Y)/3, the midpoint of the two tips (point reflection); the six 
 sides of the pentagon plane (no overlap); 2(m - c) = -(2/3)Z, a step of the brick lattice L, so this contact occurs in the
 brick tiling of #126 and in the shell growth (the neighbour across a pentagon). Control: turned through the hexagon centre
 instead (the brick pair), the six-ball contact is absent (5 of 5).
+
+## The six-ball pair as ONE piece fills space (DICTO 12 Dec: "if that was one piece could it fill space")
+Yes, by translations alone. Proof (exact, from #126 Corollary 2): the brick tiling is {P + l, (2c - P) + l : l in L}
+(P the piece, c its hexagon centre, L the lattice of the shell moves (2/3)X, (2/3)Y, (2/3)Z). The six-ball pair is
+Q = P u (2m - P) = P u ((2c - P) - (2/3)Z) (pent_pair.py). Since -(2/3)Z is in L, the translates Q + L contain every P + l
+and every (2c - P) + l exactly once: Q + L IS the brick tiling, regrouped. So Q tiles space by the lattice L, for all five
+heptahedra. Same for the other two pentagons (shifts -(2/3)X, -(2/3)Y): each piece has three six-ball pairs, besides the
+brick pair (shift 0), and all four tile by L. Q is not convex (a lattice tile that is not a parallelohedron).
