@@ -250,6 +250,9 @@ checking and drafting with Claude (Anthropic).
 > group); (4) local covering at inner points, arc points (two copies), corners (cycle condition: angles 2 pi); (5) the
 > tiling statement in the form tiling_of_cells / IsTiling uses, so 7-II, 7-VI, 7-VII, 7-VIII plug in. Step (4) at corners
 > is the heart; (2) quotient topology is the main cost. Start: (1), alone and small.
+> STEP 1 DONE (12 Dec): lean/Poincare.lean covering_injective_of_simplyConnected: a covering map p : E -> X with X
+> simply connected and locally path-connected and E connected is injective (lift id to a section s; s o p = id by unique
+> lifting). Built, axioms propext, Classical.choice, Quot.sound; honesty scan ok. Next: step 2 (polygon with paired arcs).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
