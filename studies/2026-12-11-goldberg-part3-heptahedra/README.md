@@ -124,8 +124,8 @@ checking and drafting with Claude (Anthropic).
 > BC = 1 - e, DE = e, 0 < e < 1, A = 0; sq3 exact) for every height h: three rotations by 120 degrees about A, lattice
 > (I - R)(C - A), (I - R)(D - A) (independent of e); the cluster lies within lattice coordinates 2/3, so far translates
 > are cut off by the dual slabs and the 78 near cases by lateral face planes (scripts/gen_t3.py); nine cone tetrahedra.
-> Every type-3 pentagon is similar to one in normal form (the similarity step to every size, as t4C for 7-IV, is still to
-> add). Inclined prisms not covered (point 4).
+> lean/Hepta7IIIC.lean (built, standard axioms): t3C_fillsSpace, every type-3 pentagon (A = 0, turned and scaled by any
+> (c1, c2) != 0) by the rotation-dilation about A, as t4C for 7-IV. Inclined prisms not covered (point 4).
 > Proved so far: 7-I, 7-I-s, 7-III, 7-IV, 7-IV-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
 > 7-XVII, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
 > 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (42 of the 56 symbols; 7-IV for
