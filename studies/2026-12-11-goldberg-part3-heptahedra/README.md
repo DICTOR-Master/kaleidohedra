@@ -151,7 +151,6 @@ checking and drafting with Claude (Anthropic).
 > D = 1.15 a periodic tiling with 6 tiles per cell (a third mirrored), half-turns (p2), 3 tile classes: matches the published
 > description of James's tiling (3-isohedral, 6-tile unit, p2). The block search missed it: its blocks glue whole sides only.
 > Members D > pi/2 are mirrors of pi - D. Next: exact cell as functions of D, then the generator to Lean.
-> Three-length members (DICTO 13 Dec, PET-bottle limit of three edge lengths): D = pi/2 and the mirror pair D ~ 76.76 / 103.24 deg.
 > LEAN 7-IX-s, 7-IX-s-0 (13 Dec, built, standard axioms, honesty ok): lean/Hepta7IXs.lean goldberg7IXs_fillsSpace. The only
 > symmetric James pentagon is the square with one corner cut off (E = A = D = pi/2, B = C = 3pi/4, AB = CD = EA/2); it is
 > the splayed type-1 pentagon of Hepta7Is (a = 1/2, p = 1, q = 1/2, r = 3/2), so every half by a plane through its 2-fold
@@ -379,11 +378,6 @@ plane with congruent pentagons', Math. Mag. 51 (1978). Credit: James (via Gardne
    per cell, a third of them mirror images, half-turns (group p2), 3 tile classes. This is the published description of
    James's tiling (3-isohedral, 6-tile unit, p2), recovered without using his figure.
 4. **The range.** Members with `D > π/2` are the mirror images of `π - D` (`AB` and `CD` swap).
-5. **Three edge lengths** (DICTO 13 Dec: his PET-bottle dodecahedra built from regular ones allow at most three edge lengths
-   without changing angles). The James pentagon has four side lengths in general; three only at `D = π/2` (the symmetric
-   member: `1, 1/2, √2/2`; its halves are 7-IX-s, 7-IX-s-0, proved) and at the mirror pair `D ≈ 76.76°, 103.24°`
-   (`BC = CD` or `BC = AB`; lengths `1, 0.67403, 0.32597`, float, exact values next). No member has two.
-
 Next: the 6-tile cell exact in `D`; generator to Lean (3 classes, mirror images, half-turns) = 7-IX, the 56th.
 
 ## Points to settle
