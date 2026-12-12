@@ -35,8 +35,8 @@ def blocks(P, k):
     """lists of pentagons (k of them), P first, glued along equal full sides, no overlap"""
     L = [np.linalg.norm(P[(i + 1) % 5] - P[i]) for i in range(5)]
     out = []
-    def rec(pieces):
-        if len(pieces) == k: out.append(pieces); return
+    def rec(pieces, how=()):
+        if len(pieces) == k: out.append((how, pieces)); return
         for host in pieces:
             for i in range(5):
                 for j in range(5):
@@ -45,14 +45,14 @@ def blocks(P, k):
                         g = glue(P, i, host, j, refl); Q = apply(g, P)
                         if refl: Q = Q[::-1].copy()          # keep ccw
                         if any(sat_overlap(Q, X) for X in pieces): continue
-                        rec(pieces + [Q])
+                        rec(pieces + [Q], how + ((pieces.index(host) if False else [id(x) for x in pieces].index(id(host)), i, j, refl),))
     rec([P])
     # dedupe by the union's corner set up to the P-fixed frame
     uniq = []
-    for b in out:
+    for how, b in out:
         key = sorted(np.round(np.vstack(b[1:]), 6).tolist()) if len(b) > 1 else []
-        if key not in [u[0] for u in uniq]: uniq.append((key, b))
-    return [b for _, b in uniq]
+        if key not in [u[0] for u in uniq]: uniq.append((key, how, b))
+    return [(how, b) for _, how, b in uniq]
 
 
 def boundary(pieces):
@@ -131,6 +131,23 @@ def grow(pieces, gens, R0):
     U = unary_union([Polygon(Y) for b in placed for Y in b])
     disc = Point(cen).buffer(R0 - 2.5 * rad)
     return 'tiles' if disc.difference(U).area < 1e-6 else 'gap'
+
+
+def signature(pieces, gens):
+    """member-independent description: for every motion, which corner (piece a, corner p) goes onto which corner
+    (piece b, corner q) of the block, and whether it turns or mirrors"""
+    sig = set()
+    for g in gens:
+        d = int(round(np.linalg.det(g[0])))
+        pairs = []
+        for a, X in enumerate(pieces):
+            Y = apply(g, X)
+            for p_, y in enumerate(Y):
+                for b, Z in enumerate(pieces):
+                    for q, z in enumerate(Z):
+                        if np.linalg.norm(y - z) < 1e-6: pairs.append((a, p_, b, q))
+        sig.add((d, tuple(sorted(pairs))))
+    return frozenset(sig)
 
 
 def clash(pieces, g, nbrs):
@@ -214,14 +231,19 @@ if __name__ == '__main__':
     for mi, (P0, ang0) in enumerate(members):
         lens0 = sorted({round(float(np.linalg.norm(P0[(i + 1) % 5] - P0[i])), 9) for i in range(5)})
         got = set()
-        for bi, pieces in enumerate(blocks(P0, k)):
+        for bi, (how, pieces) in enumerate(blocks(P0, k)):
             B = boundary(pieces)
             if B is None: continue
             for gens, desc in pairings(B, lens0, pieces):
-                if grow(pieces, gens, 6.0) == 'tiles': got.add((bi, tuple(desc)))
+                if grow(pieces, gens, 6.0) == 'tiles': got.add((how, signature(pieces, gens)))
         print(f'  member {mi}: tilings {len(got)}', flush=True)
         per.append(got)
     common = set.intersection(*per) if per else set()
+    from collections import Counter
+    cnt = Counter(key for got in per for key in got)
+    print('members per tiling:', sorted(Counter(cnt.values()).items()))
+    for key, c in cnt.items():
+        if c >= len(per) - 1: print('  in', c, 'members:', [mi for mi, got in enumerate(per) if key in got], 'block', key[0])
     found = sorted(common)
     print('in every member:', len(found))
     print('found', len(found))

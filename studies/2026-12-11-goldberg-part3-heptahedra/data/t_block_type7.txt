@@ -1,0 +1,15 @@
+type 7 (Goldberg numbering), k = 2: members 5
+  member 0: tilings 5
+  member 1: tilings 4
+  member 2: tilings 2
+  member 3: tilings 3
+/tmp/tb/t_block.py:88: RuntimeWarning: divide by zero encountered in scalar divide
+  t = (x - cum[i]) / (cum[i + 1] - cum[i]); return B[i] + t * (B[(i + 1) % n] - B[i])
+/tmp/tb/t_block.py:88: RuntimeWarning: invalid value encountered in multiply
+  t = (x - cum[i]) / (cum[i + 1] - cum[i]); return B[i] + t * (B[(i + 1) % n] - B[i])
+  member 4: tilings 5
+in every member: 2
+found 2
+   (((0, 0, 1, False),), frozenset({(1, ((0, 1, 0, 2), (0, 2, 0, 1), (0, 2, 1, 1), (0, 3, 1, 0), (1, 0, 0, 3), (1, 1, 0, 2))), (-1, ((0, 0, 1, 4), (1, 2, 1, 4), (1, 3, 1, 0))), (-1, ((1, 0, 1, 3), (1, 4, 0, 0), (1, 4, 1, 2))), (-1, ((0, 3, 1, 3), (0, 4, 1, 4))), (1, ((0, 0, 0, 4), (0, 4, 0, 0), (0, 4, 1, 2), (1, 2, 0, 4))), (-1, ((1, 3, 0, 3), (1, 4, 0, 4)))}))
+   (((0, 0, 2, False),), frozenset({(1, ((1, 0, 1, 4), (1, 4, 1, 0))), (-1, ((0, 0, 0, 3), (0, 4, 0, 2), (1, 3, 0, 3), (1, 4, 0, 4))), (-1, ((0, 2, 0, 4), (0, 3, 0, 0), (0, 3, 1, 3), (0, 4, 1, 4))), (1, ((0, 1, 1, 1), (0, 2, 1, 0), (1, 0, 0, 2), (1, 1, 0, 1), (1, 1, 1, 2), (1, 2, 1, 1)))}))
+FINAL ok

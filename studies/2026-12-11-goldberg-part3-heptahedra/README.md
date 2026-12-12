@@ -200,6 +200,11 @@ checking and drafting with Claude (Anthropic).
 > and a covered disc. Controls: type 5 (k = 1) and type 1 (k = 1) found. Job p3-blk2, one member of each family: type 6
 > 196 tiling pairings (6 blocks), type 7 24 (4 blocks), type 8 12 (3 blocks). Next: p3-blk3, the pairings that tile for all
 > five members tried; then exact coordinates and Lean.
+> p3-blk3 compared tilings across members by boundary node numbers, which shift between members (no common tiling found:
+> not a result). p3-blk4 keys each tiling by the block gluing and, for every pairing motion, which pentagon corners go onto
+> which (member-independent): type 5 control 1 in both members; type 7: 2 tilings in all five members (data/t_block_type7.txt);
+> type 8: 1 in all five (data/t_block_type8.txt); type 6: 4 to 11 per member, none in all five (p3-blk5 counts members per
+> tiling). Float; members are sampled, so these are candidates for the exact construction, not yet a family-wide result.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
