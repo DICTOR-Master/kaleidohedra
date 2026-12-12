@@ -1,0 +1,11 @@
+dodecahedron: convex True; faces 6; volume = brick lattice cell (16/9 T): True; corner at Z = corner at O moved by (2/3)Z: True
+icosahedron: convex True; faces 6; volume = brick lattice cell (16/9 T): True; corner at Z = corner at O moved by (2/3)Z: True
+cube: convex True; faces 6; volume = brick lattice cell (16/9 T): True; corner at Z = corner at O moved by (2/3)Z: True
+tetrahedron: convex True; faces 6; volume = brick lattice cell (16/9 T): True; corner at Z = corner at O moved by (2/3)Z: True
+octahedron: convex True; faces 6; volume = brick lattice cell (16/9 T): True; corner at Z = corner at O moved by (2/3)Z: True
+FINAL ok
+dodecahedron: corners = the box on edges (2/3)(O-Z), (2/3)(X-Z), (2/3)(Y-Z): True; edge lengths [1.73205, 1.05146, 1.23607]; angles {'01': 52.6226, '02': 69.0948, '12': 54.0}; rhombus face pairs 0 of 3
+icosahedron: corners = the box on edges (2/3)(O-Z), (2/3)(X-Z), (2/3)(Y-Z): True; edge lengths [1.90211, 2.0, 2.0]; angles {'01': 58.2825, '02': 58.2825, '12': 60.0}; rhombus face pairs 1 of 3
+cube: corners = the box on edges (2/3)(O-Z), (2/3)(X-Z), (2/3)(Y-Z): True; edge lengths [1.73205, 1.41421, 2.0]; angles {'01': 35.2644, '02': 54.7356, '12': 45.0}; rhombus face pairs 0 of 3
+tetrahedron: corners = the box on edges (2/3)(O-Z), (2/3)(X-Z), (2/3)(Y-Z): True; edge lengths [1.22474, 2.0, 2.0]; angles {'01': 35.2644, '02': 35.2644, '12': 60.0}; rhombus face pairs 1 of 3
+octahedron: corners = the box on edges (2/3)(O-Z), (2/3)(X-Z), (2/3)(Y-Z): True; edge lengths [1.41421, 2.0, 2.0]; angles {'01': 45.0, '02': 45.0, '12': 60.0}; rhombus face pairs 1 of 3

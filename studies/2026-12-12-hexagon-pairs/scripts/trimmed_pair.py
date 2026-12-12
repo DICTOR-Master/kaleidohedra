@@ -22,7 +22,10 @@ ok = True
 for nm in ['dodecahedron', 'icosahedron', 'cube', 'tetrahedron', 'octahedron']:
     T = np.array(S[nm][0]); O, X, Y, Z = T; X, Y, Z = X - O, Y - O, Z - O
     A = trunc([np.zeros(3), X, Y, Z]); m = (X + Y) / 3; B = 2 * m - A
-    U = np.unique(np.round(np.vstack([A, B]), 9), axis=0)
+    U = []
+    for q in np.vstack([A, B]):                       # merge near-duplicates by distance (rounding can split them)
+        if not any(np.linalg.norm(q - r) < 1e-7 for r in U): U.append(q)
+    U = np.array(U)
     vA = ConvexHull(A).volume; hu = ConvexHull(U); convex = abs(hu.volume / (2 * vA) - 1) < 1e-7  # float hull; exact reason in README
     Fs = faces(U); kinds = sorted(len(f) for f in Fs)
     cs = all(np.min(np.linalg.norm(U - (2 * m - p), axis=1)) < 1e-8 for p in U)

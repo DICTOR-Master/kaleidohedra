@@ -13690,6 +13690,11 @@
    "result": "Trimmed six-ball pair (points cut at the long-edge midpoints): convex, centrally symmetric, 6 pentagons + 2 triangles; no lattice tiling (Minkowski); Dehn invariant -2D(T)/3, nonzero for D, I, T, O pieces, so no tiling at all (Debrunner); cube piece open",
    "study": "2026-12-12-hexagon-pairs",
    "goes_to": "#126 next version (remark) after exact recheck; cube case pilot"
+  },
+  {
+   "result": "Trimmed six-ball pair with the two points moved onto the far triangles (a translation by (2/3)Z) = a parallelepiped, the brick of #126 Cor. 2 with the far corner kept; one pair of faces 60-degree rhombi for I, T, O pieces, none for D, C; I piece's other faces near-rhombi (sides 2 and 1.902)",
+   "study": "2026-12-12-hexagon-pairs",
+   "goes_to": "#126 next version (remark with the six-ball pair)"
   }
  ],
  "book_homes": {

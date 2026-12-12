@@ -61,3 +61,16 @@ four corners at 1/3; the two share a whole hexagon (the old hexagon of contact),
   the angle itself is arccos(1/sqrt3), cos^2 = 1/3), which is not (cos^2 of a rational multiple of pi, when rational, is 0, 1/4, 1/2, 3/4 or 1). So for D, I, T, O: the trimmed pair
   fills space in NO way. For the cube piece T is Sommerville's No. 2 (it tiles), D(T) = 0: not excluded; whether the trimmed
   cube pair fills space with turns is OPEN (next pilot).
+
+## The points moved to the far ends: a parallelepiped (DICTO 12 Dec: "if you put them back at the now truncated ends it becomes a parallelepiped", "with six diamond faces")
+Yes, a parallelepiped (scripts/points_moved.py, float with corners merged by distance, FINAL ok; the reason is exact): the
+point cut off at O is a copy of the missing corner at Z moved by (2/3)Z (both are T shrunk to 1/3, about O and about Z), so
+the two points slide onto the two far triangles. The result is T cut at O, X, Y with Z kept, joined to its turn through the
+centre of its hexagon: #126 Corollary 2 for the same tetrahedron with Z as the kept corner. Six faces, convex, volume
+(16/9) T = the cell of the brick lattice; its corners are the box on the edges (2/3)(O - Z), (2/3)(X - Z), (2/3)(Y - Z).
+Diamonds (rhombi): one pair of the three pairs of faces, for the icosahedron, tetrahedron and octahedron pieces (the pair
+spanned by the two equal edges (2/3)(X - Z), (2/3)(Y - Z): a 60/120 rhombus); none for the dodecahedron and cube pieces.
+Icosahedron piece (DICTO's build): edges 2, 2 and 3 sin 72 * 2/3 = 1.90211 (edge 3 solid), angles 60, 58.28, 58.28 deg: the
+other four faces are close to diamonds (sides 2 and 1.902) but not exactly.
+(Fault met and fixed: corners merged by rounding left near-duplicates and gave 8 faces for D and I; now merged by distance,
+also in trimmed_pair.py.)
