@@ -9,18 +9,20 @@ figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#33
 </head><body>
 <img class="watermark" src="../dicto-logo.png" alt="">
 <img class="logo" src="../dicto-logo.png" alt="DICTO">
-<h1>Frustruus<br><span style="font-size:0.72em;font-weight:normal">The Space Where Two Orders Meet: Cellular Cases across Two Cycles, Network Cases in Meteorite Iron and Twisted Graphene, and Why Heptahedra Cannot Fill Them</span></h1>
+<h1>Frustruus<br><span style="font-size:0.72em;font-weight:normal">The Space Where Two Orders Meet: Cellular Cases across Two Cycles, Network Cases in Meteorite Iron and Twisted Graphene, and Why No Space-Filler Can Fill Them</span></h1>
 <div class="meta">
 <b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
-Paper #132 · Version 1 · 8 December 2026 · DICTO DOI: 10.5281/zenodo.24972605 (all versions: 10.5281/zenodo.24972604) · Licence CC BY-SA 4.0 · Scripts, exact checks and data are attached to this record · with Claude (Anthropic).</div>
+Paper #132 · Version 2 (draft, 12 December 2026; Version 1: 8 December 2026) · DICTO DOI: 10.5281/zenodo.24972605 (all versions: 10.5281/zenodo.24972604) · Licence CC BY-SA 4.0 · Scripts, exact checks and data are attached to this record · with Claude (Anthropic).</div>
+<div class="status"><b>Draft notes (Version 2; delete at publication).</b> (1) Title and Theorem 5 now lead with "no space-filler fills a room" (DICTO 12 Dec); the DICTO Heptahedra are an instance. (2) Table 1 has the fourteen stations: the Keystone and Dancing Sun rows replace the loose steps D′ ⊂ ID and O ⊂ rTI (exact; Theorem 5 checked for the two Keystone rows; the two Dancing Sun rows open individually). (3) Theorem 6 now seven of thirteen pairs (the O ⊂ rTI case splits into the two open Dancing Sun pairs). (4) The fourteen-station cycle and the names Keystone and Dancing Sun follow Vajrayana #35 Version 5, itself waiting for "read ok": release this version only after it. (5) The same table goes into the Golden Cycle book chapter (DICTO 12 Dec).</div>
 <p><b>Known, new, and the question.</b> Known: nested polyhedra of the golden and stellation cycles (#35, #42), their volumes and the
 stellation cells (Coxeter et al.); the Dehn invariant as the obstruction to cutting one polyhedron into another (Dehn; Debrunner; Lagarias and Moews); coincidence
 lattices of crystal interfaces and of twisted graphene, with their atom counts (Ranganathan; Bollmann; Lopes dos Santos et al.; Shallcross et
 al.; Mele). New: the space between two orders, named <b>Frustruus</b> by DICTO, studied as an object in its own right, cellular between nested
 solids and network between crystals. We compute it exactly for every neighbouring pair of both cycles and prove what decides its form
 (Theorem 2: the contact of the two boundaries); we count its rooms exactly at every approximant of two crystal interfaces, with a formula
-for twisted graphene (Theorem 4); and we prove that none of these rooms can be filled by DICTO heptahedra, and, for eight of the eleven golden
-pairs, not by any solids with faces in the 31 icosahedral planes (Theorems 5 and 6). The question answered: what shape does the space between two incompatible orders take, and can
+for twisted graphene (Theorem 4); and we prove that none of these rooms can be filled by any polyhedron that tiles space (DICTO heptahedra among them; the two
+rooms of the Dancing Sun steps open), and, for seven of the thirteen golden pairs, not by any solids with faces in the 31 icosahedral
+planes (Theorems 5 and 6). The question answered: what shape does the space between two incompatible orders take, and can
 either order's pieces fill it?</p>
 <h2>1. The Cellular-Frustruus (D0, Sunstar), exactly</h2>
 <div class="thm"><b>Theorem 1.</b> The Frustruus (D0, Sunstar) has volume 314/3 − 2√5 (hull 344/3, D0 10 + 2√5). The Sunstar's hull crosses
@@ -57,17 +59,22 @@ volume in every pair.</p>
 <table><tr><th>golden cycle (#35)</th><th>Frustruus volume</th><th>contact</th><th>parts</th></tr>
 <tr><td>I ⊂ Cleo star</td><td>(5√5 − 5)/12 = vol I</td><td>the edges of I</td><td>20</td></tr>
 <tr><td>Cleo star ⊂ D′</td><td>35/18 − 17√5/54</td><td>20 tips at the corners of D′</td><td>1</td></tr>
-<tr><td>D′ ⊂ ID</td><td>365/144 + 487√5/432</td><td>none (loose)</td><td>1</td></tr>
+<tr><td>D′ ⊂ Keystone</td><td>305/144 − 53√5/432</td><td>20 corners of D′ on faces of the Keystone</td><td>1</td></tr>
+<tr><td>Keystone ⊂ ID</td><td>5/12 + 5√5/4</td><td>12 pentagons of the Keystone in faces of ID</td><td>1</td></tr>
 <tr><td>ID ⊂ O</td><td>625/912 + 289√5/912</td><td>20 triangles of ID on faces of O</td><td>12</td></tr>
-<tr><td>O ⊂ rTI</td><td>−5395/456 + 1633√5/228</td><td>none (loose)</td><td>1</td></tr>
+<tr><td>O ⊂ Dancing Sun</td><td>295/228 − 5√5/57</td><td>30 corners of O on faces of the Dancing Sun</td><td>1</td></tr>
+<tr><td>Dancing Sun ⊂ rTI</td><td>−105/8 + 29√5/4</td><td>20 corners of the Dancing Sun on faces of rTI</td><td>1</td></tr>
 <tr><td>rTI ⊂ TI</td><td>−5/4 + 5√5/8</td><td>32 faces</td><td>60</td></tr>
 <tr><td>TI ⊂ H</td><td>−165/2 + 75√5/2</td><td>12 pentagons and 90 edges</td><td>20</td></tr>
 <tr><td>H ⊂ jtI</td><td>5/76 + 9√5/76</td><td>90 faces</td><td>12</td></tr>
 <tr><td>jtI ⊂ RT</td><td>−1665/38 + 765√5/38</td><td>30 faces</td><td>12</td></tr>
 <tr><td>RT ⊂ M</td><td>1765/12 − 745√5/12</td><td>12 corners of RT</td><td>1</td></tr>
 <tr><td>M ⊂ I·φ³</td><td>15/2 + 10√5/3 (volume ratio φ)</td><td>20 corners of M</td><td>1</td></tr></table>
-<p style="font-size:8.6pt">Table 1. The eleven Frustrua of the twelve-station golden cycle (Dharma frame of #35; exact). They sum to
-(φ⁹ − 1) vol I, and the outer two equal #35's 30 and 60 pieces (controls). Every pair has 120 Frustruus-Rooms, one per sector.</p>
+<p style="font-size:8.6pt">Table 1. The thirteen Frustrua of the fourteen-station golden cycle (Dharma frame of #35; exact; the Keystone and Dancing Sun
+rows split the two loose steps D′ ⊂ ID and O ⊂ rTI of Version 1, whose volumes they add up to; the Dancing Sun rows computed exactly in
+ℚ(√2, √3, √5), study 2026-12-12-fourteen-station-audit). They sum to
+(φ⁹ − 1) vol I, and the outer two equal #35's 30 and 60 pieces (controls). Every pair has 120 Frustruus-Rooms, one per sector, except the two Dancing Sun pairs: the Dancing Sun is
+chiral, shares no mirror with O or rTI, and each of its two Frustrua is a single room.</p>
 <table><tr><th>stellation cycle</th><th>Frustruus volume</th><th>vol Q / vol P</th><th>parts</th><th>one part</th></tr>
 <tr><td>D0 ⊂ small stellated dodecahedron</td><td>8√5</td><td>√5</td><td>12 pyramids</td><td>2√5/3</td></tr>
 <tr><td>small stellated ⊂ great dodecahedron</td><td>20</td><td>φ</td><td>30 wedges</td><td>2/3</td></tr>
@@ -141,15 +148,17 @@ different extensions are independent modulo π; inside the extension ℚ(i, √5
 ℚ(√−5); inside the others, relations were found numerically and then verified exactly. What makes this a proof: every dihedral angle θ
 has cos²θ in ℚ(√5); each class is tied to one base angle by relations verified exactly in its field; and the base angle is not a rational
 multiple of π, because cos 2θ is none of ±1, ±½, 0, (±1 ± √5)/4, the only such cosines in ℚ(√5).</p>
-<div class="thm"><b>Theorem 5.</b> Every Frustruus of Tables 1 and 2 has nonzero Dehn invariant, and so has Frustruus (D0, Sunstar) with both
-its parts, the six Dogstars and the part outside the Sunstar; so has each room. Hence no Frustruus-Room of either cycle is a finite union
-without overlaps of DICTO heptahedra (of any tetrahedra, any sizes, together with their point-reflected partners, the window pieces of #126,
-Theorem 7), nor of polyhedra each of which tiles space by congruent copies of itself.</div>
+<div class="thm"><b>Theorem 5 (no space-filler fills a room).</b> Every Frustruus of Tables 1 and 2 except the two Dancing Sun pairs has nonzero Dehn invariant, and so has Frustruus (D0, Sunstar) with both
+its parts, the six Dogstars and the part outside the Sunstar; so has each room. Hence none of these Frustruus-Rooms is a finite union
+without overlaps of polyhedra each of which tiles space by congruent copies of itself; in particular not of DICTO heptahedra (of any
+tetrahedra, any sizes, together with their point-reflected partners, the window pieces of #126, Theorem 7). For the two Dancing Sun
+pairs the two invariants add up to that of O ⊂ rTI, which is nonzero, so at least one of them is; each alone is open (its angles lie in
+ℚ(√2, √3, √5)).</div>
 <p>The rooms of one pair are congruent or mirror images, so a room carries the invariant of its Frustruus divided by the number of rooms.
-Controls: the cube and the regular heptahedron of #126 give zero, the regular tetrahedron does not, and the eleven golden Frustrua add up to
+Controls: the cube and the regular heptahedron of #126 give zero, the regular tetrahedron does not, and the golden Frustrua add up to
 the invariant of I·φ³ minus that of I.</p>
 <div class="thm"><b>Theorem 6.</b> Call the 31 planes through O normal to the icosahedral axes (6 fivefold, 10 threefold, 15 twofold) the 31
-icosahedral planes. For the eight golden pairs from ID ⊂ O to M ⊂ I·φ³, the Dehn invariant has a part in angles that no two of these
+icosahedral planes. For the seven golden pairs ID ⊂ O and rTI ⊂ TI to M ⊂ I·φ³, the Dehn invariant has a part in angles that no two of these
 planes make with each other. So no finite mix of solids with faces parallel to those planes, any sizes and translations (for example the
 excavated dodecahedron, the great dodecahedron, #62's 12-dented icosahedron, the Kepler–Poinsot polyhedra and the stellation cells), fills
 their rooms.</div>
@@ -182,9 +191,15 @@ coincidence and O-lattices; Nishiyama, Wassermann, Kurdjumov and Sachs (orientat
 dislocations); Wenninger (excavated dodecahedron); G. W. Hart (Dogstar, via #42). No source checked treats the space between nested
 stations as an object with parts and rooms.</p>
 <h2>8. Contributions</h2>
-<p>The gap (d) closed negatively with its exact cause; the exact volume and rooms of Frustruus (D0, Sunstar); the cubic signature; the
-reading of the octahedron's Vacuus as the meeting of the mirrors; the parts law (Theorem 2) and the exact Frustrua of both cycles; the
-room count of twisted graphene (Theorem 4) and the exact room kinds of the meteorite approximants; the proof that heptahedra cannot fill
-any of these rooms, and, for eight of the eleven golden pairs, no solids with faces in the 31 icosahedral planes (Theorems 5, 6). Directions, the question of filling and all names
+<h2>Contributions</h2>
+<ul>
+<li>The gap (d) closed negatively, with its exact cause.</li>
+<li>The exact volume and rooms of Frustruus (D0, Sunstar), and its cubic signature.</li>
+<li>The reading of the octahedron's Vacuus as the meeting of the mirrors.</li>
+<li>The parts law (Theorem 2) and the exact Frustrua of both cycles, the golden cycle with its fourteen stations.</li>
+<li>The room count of twisted graphene (Theorem 4) and the exact room kinds of the meteorite approximants.</li>
+<li>The proof that no space-filler (DICTO heptahedra among them) can fill any of these rooms (the two Dancing Sun rooms open), and, for seven of the thirteen golden pairs, no solids with faces in the 31 icosahedral planes (Theorems 5, 6).</li>
+</ul>
+<p>Directions, the question of filling and all names
 DICTO's; computations with Claude (Anthropic). Credited as above; built on #8, #35, #42, #62, #123, #126.</p>
 </body></html>
