@@ -342,7 +342,7 @@ theorem t5_far {HY} {{A B : Set Space}} (hA : ∀ z ∈ A, InT5 c1 c2 h z) (hBx 
 theorem t5_isTiling {HY} :
     IsTiling (t5 c1 c2 h) (fun p : Fin 6 × (Fin 3 → ℤ) =>
       (t5Fam p.1).trans (AffineIsometryEquiv.constVAdd ℝ Space (latR (t5B c1 c2 h) p.2))) := by
-  have hdet : rdet (t5B c1 c2 h 0) (t5B c1 c2 h 1) (t5B c1 c2 h 2) = 3 * {VOL} := by
+  have hdet : rdet (t5B c1 c2 h 0) (t5B c1 c2 h 1) (t5B c1 c2 h 2) = 6 * {VOL} := by
     simp [t5B, rdet]; ring_nf; try nlinarith [sq3_mul, congrArg (· * h) sq3_mul, congrArg (· * (c1 * c1 * h)) sq3_mul, congrArg (· * (c2 * c2 * h)) sq3_mul, congrArg (· * (c1 * c2 * h)) sq3_mul]
   have hpos : 0 < 6 * {VOL} := by nlinarith [sq3_pos, mul_pos hh sq3_pos, sq_nonneg c1, sq_nonneg c2, mul_pos hB hB, congrArg (· * h) sq3_mul]
   refine tiling_of_cells (b := t5B c1 c2 h) (by rw [hdet]; exact hpos.ne') (isCompact_t5 c1 c2 h) (convex_t5 c1 c2 h) t5Fam ?_ ?_
@@ -361,7 +361,7 @@ theorem t5_isTiling {HY} :
     rw [show 6 * {VOL} = {VOL} + ({VOL} + ({VOL} + ({VOL} + ({VOL} + ({VOL} + 0))))) by ring]
     exact hs _ _ _ _ hv (hs _ _ _ _ hv (hs _ _ _ _ hv (hs _ _ _ _ hv (hs _ _ _ _ hv (hs _ _ _ _ hv hv0)))))
 
-variable (e h) in
+variable (c1 c2 h) in
 /-- **Goldberg's 7-V** (right prisms): the right prism of height `h` on the type-5 pentagon in normal form -/
 def goldberg7V : Set Space := t5 c1 c2 h
 
