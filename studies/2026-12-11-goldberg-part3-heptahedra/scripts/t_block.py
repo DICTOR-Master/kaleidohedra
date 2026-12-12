@@ -239,6 +239,7 @@ if __name__ == '__main__':
         print(f'  member {mi}: tilings {len(got)}', flush=True)
         per.append(got)
     common = set.intersection(*per) if per else set()
+    import pickle; pickle.dump({'members': [m[0].tolist() for m in members], 'per': [list(g) for g in per]}, open(f'keys_{typ}_{k}.pkl', 'wb'))
     from collections import Counter
     cnt = Counter(key for got in per for key in got)
     print('members per tiling:', sorted(Counter(cnt.values()).items()))

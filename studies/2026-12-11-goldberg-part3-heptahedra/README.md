@@ -205,6 +205,10 @@ checking and drafting with Claude (Anthropic).
 > which (member-independent): type 5 control 1 in both members; type 7: 2 tilings in all five members (data/t_block_type7.txt);
 > type 8: 1 in all five (data/t_block_type8.txt); type 6: 4 to 11 per member, none in all five (p3-blk5 counts members per
 > tiling). Float; members are sampled, so these are candidates for the exact construction, not yet a family-wide result.
+> Type 6 (p3-blk5, p3-blk6, scripts/t_block_subset.py): no tiling in all five, and none contained (corner pairs as
+> subsets) in a tiling of every member; two blocks each tile in 4 of 5 members: P glued to a copy along side 3 (DE) against
+> side 0 (AB) in members 0-3, against side 4 (EA) in members 0, 1, 3, 4; together they cover all five. Member 2 missing the
+> second while 1 and 3 have it looks like a search miss (node candidates), not a split of the family: to settle exactly.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
