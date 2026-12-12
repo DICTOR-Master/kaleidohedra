@@ -120,11 +120,17 @@ checking and drafting with Claude (Anthropic).
 > Far translates by the box of the two cells; 462 near cases, one lemma each (scripts/gen_bee.py); each pair assembled
 > by bounding x to a 7x3x3 box and interval_cases (a single omega over the 22-way case split timed out); six cone
 > tetrahedra. One module overran the 60 GB job cage, so the proof is split into 38 modules.
-> Proved so far: 7-I, 7-I-s, 7-IV, 7-IV-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
+> lean/Hepta7III.lean (built, standard axioms): 7-III, right prisms on the type-3 pentagon in normal form (CD = 1,
+> BC = 1 - e, DE = e, 0 < e < 1, A = 0; sq3 exact) for every height h: three rotations by 120 degrees about A, lattice
+> (I - R)(C - A), (I - R)(D - A) (independent of e); the cluster lies within lattice coordinates 2/3, so far translates
+> are cut off by the dual slabs and the 78 near cases by lateral face planes (scripts/gen_t3.py); nine cone tetrahedra.
+> Every type-3 pentagon is similar to one in normal form (the similarity step to every size, as t4C for 7-IV, is still to
+> add). Inclined prisms not covered (point 4).
+> Proved so far: 7-I, 7-I-s, 7-III, 7-IV, 7-IV-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
 > 7-XVII, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
-> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (41 of the 56 symbols; 7-IV for
+> 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (42 of the 56 symbols; 7-IV for
 > right prisms).
-> Still open: the pentagonal prisms 7-II, 7-III, 7-V to 7-IX and their -s, -s-0 halves (7-VI to 7-IX: no exact
+> Still open: the pentagonal prisms 7-II, 7-V to 7-IX and their -s, -s-0 halves (7-VI to 7-IX: no exact
 > construction yet); 7-XVIII, 7-XVIII-0 (no construction: Goldberg's "unsymmetric dodecahedron" is not specified in the held pages).
 > Next: the prisms 7-II to 7-IX (types 2-9: their generic tilings have 3, 4, 6 or 8 copies per lattice cell, so no
 > hexagon of two copies does it; each needs its own cell argument).
