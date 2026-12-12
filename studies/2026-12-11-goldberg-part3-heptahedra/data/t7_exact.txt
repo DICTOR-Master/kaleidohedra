@@ -1,0 +1,10 @@
+ok   closure E + EA = A (EA = -q^2)
+ok   sides AB, BC, CD = 1 (|w| = 1)
+ok   CONTROL (must fail): closure with EA = +q^2
+ok   Q(C) = P(B)
+ok   Q(D) = P(A)
+ok   h1 half-turn: P B, P C, Q B, Q A -> Q B, Q A, P B, P C
+ok   h1 is a half-turn (midpoints agree)
+ok   g glide: P A, P E, Q D, Q E -> P D, P C, P D, P E
+ok   CONTROL (must fail): g taking P A to P C
+FINAL ok

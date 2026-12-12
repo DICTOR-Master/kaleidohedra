@@ -223,6 +223,12 @@ checking and drafting with Claude (Anthropic).
 > corners, so it is exact in the pentagon's corners. This is Poincare's setting (decision 1): a polygon with paired arcs;
 > the tiling follows from the pairing identities plus the angle sums at the corner cycles, which here are the type-7
 > conditions 2B + C = 2D + A = 2 pi. Next: the pairing identities and corner cycles exactly (sympy, family parameter).
+> EXACT PILOT (scripts/t7_exact.py, data/t7_exact.txt, FINAL ok): the whole type-7 family as A = 0, B = 1, C = 1 + w,
+> D = C - conj(w), E = D + e conj(w) q (w = c + i s, q = cp + i sp unit; EA = -q^2), modulo the ideal <c^2 + s^2 - 1,
+> cp^2 + sp^2 - 1, c (sp - s cp) - s^2 sp> (Groebner basis; e = -2 (s (sp - s cp) + c s sp)). Exact for the family: closure;
+> the block-2 copy Q (Q C = P B, Q D = P A, a turn by w); the half-turn h1 (P B <-> Q B, P C <-> Q A, one centre); the
+> glide g (P A -> P D, P E -> P C, Q D -> P D, Q E -> P E). Controls fail as they must (closure with +q^2; g with P A -> P C).
+> The third motion is the half-turn about the midpoint of Q E, Q A. Still to do exactly: the corner cycles (angle sums).
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
