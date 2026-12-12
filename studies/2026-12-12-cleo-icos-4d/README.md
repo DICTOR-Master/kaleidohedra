@@ -39,3 +39,18 @@ Only the Cleo-Icos (I) is standard Zome: every edge is red (5-fold) or blue (2-f
 3 blue struts (radius 3 red struts of the same size) every edge is 1 or 2 struts of one size. One piece: 12 red, 6 blue,
 13 balls (the three edges from the centre are 2 red in a row). The 20-piece cluster round one centre: 84 red, 90 blue,
 85 balls. T, O and C have edges off the red/yellow/blue directions (need green struts); D has edges in no Zome direction.
+
+## Decision 1: heptahedra only on the 600-cell surface? (DICTO "yes to all 123", 12 Dec)
+- With one kept corner per cell, no: a cell holds one cut piece and three separate corner tetrahedra, and pieces cannot
+  cross cells (the cells lie in different hyperplanes). Inside one cell, putting k corners back gives 7 - k faces (6, 5, 4),
+  never a second heptahedron.
+- Filling a cell with smaller cut pieces: scripts/cell_fill.py (exact, FINAL ok) tests the space tiling of study
+  2026-11-30-heptahedron-spacefiller. No regular tetrahedron of edge 3, 6, 9 or 12 (piece edge 3), in the piece's
+  orientation or the reflected one, at any integer position, is an exact union of its tiles (some tile always crosses the
+  boundary). So that tiling gives no heptahedra-only cell; other arrangements of the piece remain untested.
+
+## Decision 2: render (scripts/render_zome.py)
+RENDER-cleo-icos-zome-1212.png (first) and -v2-1212.png (single piece turned to show it in 3D), reading folder: one piece and
+the 20-piece cluster in Zome colours with part counts.
+
+## Decision 3: 7-XVIII, 7-XVIII-0 stay open (Goldberg's "unsymmetric dodecahedron" not specified in the held table pages).
