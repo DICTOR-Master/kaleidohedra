@@ -1,0 +1,105 @@
+common 2
+== block ((0, 0, 1, False),)
+  angles deg [167.933 129.87  100.259  96.034  45.904] sides [1.     1.     1.     2.3812 1.    ]
+  pairing [('C', 0, 1), ('T', 1, 2, 11, 12), ('G', 2, 3, 7, 8), ('G', 3, 4, 8, 9), ('G', 4, 5, 9, 10), ('C', 5, 6), ('G', 6, 7, 10, 11)]
+    det +1 angle -180.000 t [2.6411 0.7675] centre [1.3205 0.3837]
+    det +1 angle -180.000 t [2.6411 0.7675] centre [1.3205 0.3837]
+    det +1 angle  180.000 t [2.6411 0.7675] centre [1.3205 0.3837]
+    det -1 angle -162.456 t [ 1.2381 -2.1462] centre None
+    det -1 angle -162.456 t [0.5336 2.4195] centre None
+    det -1 angle -162.456 t [ 1.2381 -2.1462] centre None
+    det -1 angle -162.456 t [0.5336 2.4195] centre None
+    det -1 angle -162.456 t [ 1.2381 -2.1462] centre None
+    det -1 angle -162.456 t [0.5336 2.4195] centre None
+    det +1 angle  180.000 t [-0.9779  0.2091] centre [-0.489   0.1045]
+    det -1 angle   17.544 t [ 2.1075 -1.6521] centre None
+    det -1 angle   17.544 t [-1.5115 -2.2105] centre None
+  angles deg [121.115 137.51   84.98  119.443  76.952] sides [1.     1.     1.     1.5954 1.    ]
+  pairing [('C', 0, 1), ('T', 1, 2, 11, 12), ('G', 2, 3, 7, 8), ('G', 3, 4, 8, 9), ('G', 4, 5, 9, 10), ('C', 5, 6), ('G', 6, 7, 10, 11)]
+    det +1 angle -180.000 t [2.7374 0.6755] centre [1.3687 0.3377]
+    det +1 angle -180.000 t [2.7374 0.6755] centre [1.3687 0.3377]
+    det +1 angle  180.000 t [2.7374 0.6755] centre [1.3687 0.3377]
+    det -1 angle  173.644 t [ 0.9318 -2.4495] centre None
+    det -1 angle  173.644 t [1.1972 2.3313] centre None
+    det -1 angle  173.644 t [ 0.9318 -2.4495] centre None
+    det -1 angle  173.644 t [1.1972 2.3313] centre None
+    det -1 angle  173.644 t [ 0.9318 -2.4495] centre None
+    det -1 angle  173.644 t [1.1972 2.3313] centre None
+    det +1 angle  180.000 t [-0.5168  0.8561] centre [-0.2584  0.4281]
+    det -1 angle   -6.356 t [ 1.5402 -1.6558] centre None
+    det -1 angle   -6.356 t [-1.714  -1.4751] centre None
+  angles deg [ 87.008 145.149  69.701 136.496 101.645] sides [1.     1.     1.     0.9587 1.    ]
+  pairing [('T', 0, 1, 2, 3), ('C', 1, 2), ('T', 3, 4, 19, 20), ('T', 4, 5, 18, 19), ('T', 5, 6, 17, 18), ('G', 6, 7, 13, 14), ('T', 7, 8, 9, 10), ('C', 8, 9), ('G', 10, 11, 14, 15), ('G', 11, 12, 15, 16), ('G', 12, 13, 16, 17)]
+    det +1 angle -180.000 t [2.8206 0.5714] centre [1.4103 0.2857]
+    det +1 angle  180.000 t [2.8206 0.5714] centre [1.4103 0.2857]
+    det +1 angle -180.000 t [2.8206 0.5714] centre [1.4103 0.2857]
+    det +1 angle -180.000 t [2.8206 0.5714] centre [1.4103 0.2857]
+    det +1 angle  180.000 t [2.8206 0.5714] centre [1.4103 0.2857]
+    det +1 angle -180.000 t [2.8206 0.5714] centre [1.4103 0.2857]
+    det +1 angle  180.000 t [2.8206 0.5714] centre [1.4103 0.2857]
+    det +1 angle -180.000 t [2.8206 0.5714] centre [1.4103 0.2857]
+    det +1 angle  180.000 t [2.8206 0.5714] centre [1.4103 0.2857]
+    det -1 angle  162.456 t [ 0.9559 -2.3291] centre None
+    det -1 angle  162.456 t [1.6135 1.9326] centre None
+    det +1 angle -180.000 t [0.0522 0.9986] centre [0.0261 0.4993]
+    det +1 angle  180.000 t [0.0522 0.9986] centre [0.0261 0.4993]
+    det +1 angle  180.000 t [0.0522 0.9986] centre [0.0261 0.4993]
+    det -1 angle  -17.544 t [ 1.2071 -1.3611] centre None
+    det -1 angle  -17.544 t [-1.5613 -0.9339] centre None
+    det -1 angle  -17.544 t [ 1.2071 -1.3611] centre None
+    det -1 angle  -17.544 t [-1.5613 -0.9339] centre None
+    det -1 angle  -17.544 t [ 1.2071 -1.3611] centre None
+    det -1 angle  -17.544 t [-1.5613 -0.9339] centre None
+== block ((0, 0, 2, False),)
+  angles deg [167.933 129.87  100.259  96.034  45.904] sides [1.     1.     1.     2.3812 1.    ]
+  pairing [('T', 0, 1, 10, 11), ('G', 1, 2, 5, 6), ('G', 2, 3, 6, 7), ('G', 3, 4, 7, 8), ('G', 4, 5, 8, 9), ('C', 9, 10), ('C', 11, 12)]
+    det +1 angle -180.000 t [ 2.1781 -0.984 ] centre [ 1.0891 -0.492 ]
+    det +1 angle  180.000 t [ 2.1781 -0.984 ] centre [ 1.0891 -0.492 ]
+    det -1 angle  117.803 t [-0.8913 -1.6005] centre None
+    det -1 angle  117.803 t [1.    1.535] centre None
+    det -1 angle  117.803 t [-0.8913 -1.6005] centre None
+    det -1 angle  117.803 t [1.    1.535] centre None
+    det -1 angle  117.803 t [-0.8913 -1.6005] centre None
+    det -1 angle  117.803 t [1.    1.535] centre None
+    det -1 angle  117.803 t [-0.8913 -1.6005] centre None
+    det -1 angle  117.803 t [1.    1.535] centre None
+    det +1 angle -180.000 t [ 0.2868 -4.1195] centre [ 0.1434 -2.0598]
+    det +1 angle -180.000 t [ 2.1781 -0.984 ] centre [ 1.0891 -0.492 ]
+  angles deg [121.115 137.51   84.98  119.443  76.952] sides [1.     1.     1.     1.5954 1.    ]
+  pairing [('T', 0, 1, 10, 11), ('G', 1, 2, 5, 6), ('G', 2, 3, 6, 7), ('G', 3, 4, 7, 8), ('G', 4, 5, 8, 9), ('C', 9, 10), ('C', 11, 12)]
+    det +1 angle -180.000 t [ 1.9125 -0.9962] centre [ 0.9563 -0.4981]
+    det +1 angle  180.000 t [ 1.9125 -0.9962] centre [ 0.9563 -0.4981]
+    det -1 angle   78.625 t [-1.5216 -0.7139] centre None
+    det -1 angle   78.625 t [1.     1.3509] centre None
+    det -1 angle   78.625 t [-1.5216 -0.7139] centre None
+    det -1 angle   78.625 t [1.     1.3509] centre None
+    det -1 angle   78.625 t [-1.5216 -0.7139] centre None
+    det -1 angle   78.625 t [1.     1.3509] centre None
+    det -1 angle   78.625 t [-1.5216 -0.7139] centre None
+    det -1 angle   78.625 t [1.     1.3509] centre None
+    det +1 angle -180.000 t [-0.6091 -3.061 ] centre [-0.3046 -1.5305]
+    det +1 angle -180.000 t [ 1.9125 -0.9962] centre [ 0.9563 -0.4981]
+  angles deg [ 87.008 145.149  69.701 136.496 101.645] sides [1.     1.     1.     0.9587 1.    ]
+  pairing [('T', 0, 1, 16, 17), ('T', 1, 2, 15, 16), ('T', 2, 3, 14, 15), ('G', 3, 4, 7, 8), ('G', 4, 5, 8, 9), ('G', 5, 6, 9, 10), ('G', 6, 7, 10, 11), ('T', 11, 12, 13, 14), ('C', 12, 13), ('T', 17, 18, 19, 20), ('C', 18, 19)]
+    det +1 angle -180.000 t [ 1.6531 -0.9379] centre [ 0.8265 -0.4689]
+    det +1 angle  180.000 t [ 1.6531 -0.9379] centre [ 0.8265 -0.4689]
+    det +1 angle -180.000 t [ 1.6531 -0.9379] centre [ 0.8265 -0.4689]
+    det +1 angle  180.000 t [ 1.6531 -0.9379] centre [ 0.8265 -0.4689]
+    det +1 angle  180.000 t [ 1.6531 -0.9379] centre [ 0.8265 -0.4689]
+    det +1 angle -180.000 t [ 1.6531 -0.9379] centre [ 0.8265 -0.4689]
+    det -1 angle   52.157 t [-1.516  -0.0885] centre None
+    det -1 angle   52.157 t [1.     1.1429] centre None
+    det -1 angle   52.157 t [-1.516  -0.0885] centre None
+    det -1 angle   52.157 t [1.     1.1429] centre None
+    det -1 angle   52.157 t [-1.516  -0.0885] centre None
+    det -1 angle   52.157 t [1.     1.1429] centre None
+    det -1 angle   52.157 t [-1.516  -0.0885] centre None
+    det -1 angle   52.157 t [1.     1.1429] centre None
+    det +1 angle  180.000 t [-0.8629 -2.1693] centre [-0.4315 -1.0847]
+    det +1 angle -180.000 t [-0.8629 -2.1693] centre [-0.4315 -1.0847]
+    det +1 angle  180.000 t [-0.8629 -2.1693] centre [-0.4315 -1.0847]
+    det +1 angle  180.000 t [ 1.6531 -0.9379] centre [ 0.8265 -0.4689]
+    det +1 angle -180.000 t [ 1.6531 -0.9379] centre [ 0.8265 -0.4689]
+    det +1 angle -180.000 t [ 1.6531 -0.9379] centre [ 0.8265 -0.4689]
+FINAL ok
+[exit 0]

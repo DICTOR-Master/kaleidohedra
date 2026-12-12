@@ -209,6 +209,12 @@ checking and drafting with Claude (Anthropic).
 > subsets) in a tiling of every member; two blocks each tile in 4 of 5 members: P glued to a copy along side 3 (DE) against
 > side 0 (AB) in members 0-3, against side 4 (EA) in members 0, 1, 3, 4; together they cover all five. Member 2 missing the
 > second while 1 and 3 have it looks like a search miss (node candidates), not a split of the family: to settle exactly.
+> 7-VII motions (job p3-t7x, scripts/t7_extract.py, data/t7_extract.txt; float, 3 members): both common blocks glue a
+> direct copy onto P's side AB (its side BC, or its side CD). Their pairing motions are only half-turns and glide
+> reflections (no translations as generators, no rotations other than half-turns), as for Kershner's type-7 tiling (pgg).
+> Block AB-CD: two half-turns about the midpoints of two boundary arcs and one glide pair; the glide axis angle and the
+> centres move with the member. Next: exact form with the pentagon given by points (a = b = c = d = 1, the two angle
+> conditions as polynomial identities on unit vectors), each motion fixed by the corners it matches, checked symbolically.
 > Point 4 (open): Goldberg lists 7-I to 7-IX as "right or inclined". For a right prism a plane tiling lifts to columns.
 > For an inclined prism (lateral E with a horizontal part e) a copy under a plane motion with linear part R has lateral
 > R E, so the columns lift only motions with R e = e (with z kept) or R e = -e (with z reversed: a half-turn or point
