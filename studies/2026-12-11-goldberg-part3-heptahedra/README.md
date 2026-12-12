@@ -395,7 +395,7 @@ plane with congruent pentagons', Math. Mag. 51 (1978). Credit: James (via Gardne
    (`D = 103.235801°`). 
 
 
-7. **Lean (14 Dec).** `lean/Hepta7IX.lean` `goldberg7IX_fillsSpace` (built, standard axioms, honesty scan ok; host 287c14f):
+7. **Lean (13 Dec).** `lean/Hepta7IX.lean` `goldberg7IX_fillsSpace` (built, standard axioms, honesty scan ok; host 287c14f):
    for every `w` with `0 < w² + 4w - 1`, `0 < 1 - w - w²` and the pentagon convex, the right prism of every height fills
    space; `t9_member` at `w = 1/3`; `t9_sides` (right angle at `E`, `EA = DE`, `EA = AB + CD`, `A + D = π`). New library
    `lean/PentaStrip.lean`: `strip_chart`, `side_split` (charts for tilings that are not edge-to-edge). Generator

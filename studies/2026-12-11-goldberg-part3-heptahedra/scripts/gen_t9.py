@@ -1,4 +1,4 @@
-"""Generator of lean/Hepta7IX.lean (13-14 Dec 2026; with Claude (Anthropic)): Goldberg's 7-IX, the right prism over every
+"""Generator of lean/Hepta7IX.lean (13 Dec 2026; with Claude (Anthropic)): Goldberg's 7-IX, the right prism over every
 James pentagon (type 9 in Goldberg's numbering), from James's tiling made exact (scripts/t9_exact.py, t9_cell.py).
 Coordinates: the exact cell scaled by L = (w^2 + 1)^4 (1 + 2w - w^2) (polynomials in w = tan(D/4)).
 Six pieces (the cell tiles; two mirrored), each moved only by the lattice. Charts at the 30 corners of the cell tiles and
