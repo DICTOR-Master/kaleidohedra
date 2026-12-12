@@ -128,9 +128,11 @@ checking and drafting with Claude (Anthropic).
 > (c1, c2) != 0) by the rotation-dilation about A, as t4C for 7-IV. Inclined prisms not covered (point 4).
 > lean/Hepta7IIIs.lean (built, standard axioms): goldberg7IIIs_fillsSpace, the right prism on the type-3 pentagon
 > with BC = DE (e = 1/2), height h, cut by any plane through the half-turn axis (slope m, every m): the half-turn
-> about that axis swaps the two halves and maps the prism to itself (t3Half_fillsSpace). Slopes +-2h/3 (plane through
-> B, E) and +-h (through C, D) give 7 faces and 14 edges, the 7-III-s-0 form; every other slope gives 15 edges
-> (scripts t3s_edges pilot, 12 Dec).
+> about that axis swaps the two halves and maps the prism to itself (t3Half_fillsSpace). Shapes of the half
+> (scripts/t3s_edges.py, exact, slopes k h/12 for |k| <= 30, data/t3s_edges.txt, FINAL ok): slopes +-2h/3 (plane
+> through B, E) and +-h (through C, D) give 9 corners, 7 faces, 14 edges, the 7-III-s-0 form; slopes strictly
+> between 2h/3 and h in size give 12 corners, 8 faces, 18 edges (not a heptahedron); every other slope gives 10
+> corners, 7 faces, 15 edges, the 7-III-s form.
 > Proved so far: 7-I, 7-I-s, 7-III, 7-III-s, 7-III-s-0, 7-IV, 7-IV-s, 7-X, 7-X-0, 7-XI, 7-XII, 7-XII-0, 7-XIII, 7-XIII-0, 7-XIV, 7-XIV-0, 7-XV, 7-XV-0, 7-XVI,
 > 7-XVII, 7-XIX, 7-XX, 7-XX-0, 7-XXI, 7-XXII, 7-XXII-0, 7-XXIII, 7-XXIV, 7-XXV, 7-XXVI, 7-XXVII, 7-XXVII-1, 7-XXVIII,
 > 7-XXVIII-1, 7-XXIX, 7-XXIX-1, 7-XXX, 7-XXXI, 7-XXXII, 7-XXXIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2, 7-XXXV (44 of the 56 symbols; 7-IV for
