@@ -82,3 +82,9 @@ def parts(pieces):
 faces = [v for v in itertools.combinations(ico, 3) if all(abs(np.linalg.norm(a - b) - 2) < 1e-9 for a, b in itertools.combinations(v, 2))]
 print('one Cleo-Icos piece: struts', parts([piece(O, list(f))])[0], ' balls', parts([piece(O, list(f))])[1])
 print('cluster of 20 round one centre: struts', parts([piece(O, list(f)) for f in faces])[0], ' balls', parts([piece(O, list(f)) for f in faces])[1])
+# smaller builds: the pieces round one 5-fold axis (a cap of 5) and round one 3-fold axis... (pieces sharing one icosahedron corner)
+apex = ico[0]
+cap = [f for f in faces if any(np.allclose(apex, v) for v in f)]
+print('cap of 5 round one corner: struts', parts([piece(O, list(f)) for f in cap])[0], ' balls', parts([piece(O, list(f)) for f in cap])[1])
+two = cap[:2]
+print('two neighbouring pieces: struts', parts([piece(O, list(f)) for f in two])[0], ' balls', parts([piece(O, list(f)) for f in two])[1])
