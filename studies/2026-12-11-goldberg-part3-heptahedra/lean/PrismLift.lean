@@ -1,6 +1,7 @@
 module
 
 public import GoldbergRevisited.PolyLocal
+public import GoldbergRevisited.HexaHouse
 
 @[expose] public section
 
