@@ -431,7 +431,14 @@ Goldberg lists 7-I to 7-IX as "right or inclined" and gives no construction for 
 5. **Special members:** a member of types 3 to 9 with two parallel sides (an adjacent angle pair adding to π) is type 1 as
    well, so its inclined prisms fill space in every direction by 7-I: type 3 with B or E = 60°; type 4 with a third right
    angle at B, D or E; James's pentagon only at D = 90° (the square with a corner cut off).
-6. **Status.** Possible (proved): every inclined 7-I; inclined 7-II leaning along or across the glide axis; inclined prisms of
+6. **Prior art (13 Dec, DICTO "prior art?", "library search too").** The column construction is Goldberg's: 1974, Three
+   infinite families, p. 350: "every triangular prism, either right or inclined" fills space; "identical inclined triangular
+   prisms can be assembled into infinitely long prismatic fibers, and these fibers can be bundled tightly together to fill
+   three-space" (correcting Sommerville). Credited at Proposition 3. Greenfeld and Lev, J. Funct. Anal. 271 (2016) 2808-2821:
+   a cylinder tiles by translations iff its base does (translations only). Rao, arXiv:1708.00274 (abstract seen). Our library:
+   Part II proved the house-pentagon prism inclined along its base edge (HexaStatement, lateral (dx, 0, L)); Concordance and
+   BAG-OF-TRICKS have no other inclined-prism result. Web: Wikipedia space-filling polyhedron (right prisms only).
+7. **Status.** Possible (proved): every inclined 7-I; inclined 7-II leaning along or across the glide axis; inclined prisms of
    the special members of 5. Open: every other inclined 7-II to 7-IX. Blockers: (a) no theorem that a tiling of space by a
    prism must consist of columns; (b) the column construction fails only if P' tiles in no way, which needs the classification
    of convex pentagons that tile (M. Rao 2017, computer-assisted, as the source to check) and an exact search over all fifteen
