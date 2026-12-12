@@ -13,8 +13,8 @@ Kershner's type 8 (`2A + B = 2D + C = 2π`; `a = b = c = d`, i.e. `EA = AB = BC 
 
 **The family.** With `E = -1`, `A = 0`, turn `z = (1 - t² + 2 i t)/(1 + t²)` at `A`, the conditions give `B = z`,
 `C = z - z̄`, and `D` from the closure through `μ²`, where the unit `μ` is parallel to `(r, 1 - p)`, `p + i r = z + z² - 1`;
-only `μ²` enters, so the whole pentagon is rational in `t`; it is convex exactly for `0 < t < 1` (negative `t`: mirror
-images) (study, `scripts/t8_explore.py`, `t8_frame.py`). Placed in the frame of its tiling (a similarity), its corners
+only `μ²` enters, so the whole pentagon is rational in `t`; a float scan finds it convex for `0 < t < 1` (negative `t`
+gives mirror images) (study, `scripts/t8_explore.py`, `t8_frame.py`); the theorem assumes convexity. Placed in the frame of its tiling (a similarity), its corners
 are the polynomials `t8A … t8E` below.
 
 **The tiling** (a 2-block tiling, two pentagons `P` and its mirror copy `Q = ρ P`, glued along `P`'s side `BC`; C. Mann,
