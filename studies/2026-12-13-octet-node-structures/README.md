@@ -62,3 +62,7 @@ triangles), each small tetrahedron meets 4 truncated tetrahedra (its 4 faces), e
 graph, so a perfect matching exists (Konig) and the frame regroups into a space filling by heptahedra (Conway-Torquato 2006).
 Same bottles, same nodes; only the grouping changes; many groupings (count to be checked exactly).
 Renders (dbb job node-blocks, 13 Dec, FINAL ok): renders/RENDER-octet-node-three-frames-1312.png (octet blue | pyrochlore orange | truncated octahedra green), renders/RENDER-cuboctahedral-node-three-frames-1312.png (cubes blue | RD honeycomb orange | tetrahedral green).
+
+DICTO 13 Dec: "you could also have mixed networks of RD plus Tet or plus cube etc." (mixed networks inside one region, not
+only region by region: to be set out after he confirms). Also: "my one remaining piece builds some deltahedra including
+icosahedron and tetrahedron ... that's the dodecahedral sphere" (the dodecahedral-node piece builds deltahedra: next study).
