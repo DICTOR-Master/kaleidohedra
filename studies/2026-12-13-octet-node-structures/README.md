@@ -31,3 +31,13 @@ NOT FOUND so far: a source naming one octet (RD) node kit that builds octet, pyr
    space-frame node literature).
 2. Exact script: which sub-frames of the octet truss one RD node builds (ports used per node), incl. pyrochlore and TO.
 3. Home: asked DICTO where it goes (own paper or a chapter).
+
+## Exact checks (13 Dec)
+- Octet (RD-face) node, one strut (octet step, length sqrt2): scripts/mixed_block.py: block octet | pyrochlore | truncated
+  octahedra (honeycomb placed at shift (0,0,2) to share 13 border nodes with the pyrochlore): 659 nodes, 2368 struts, all on
+  the octet grid, every strut one octet strut, ONE connected structure; interior ports 12 | 6 | 4; borders 8-10 and 4-6. FINAL ok.
+- Cuboctahedral-face node (DICTO: "ON THE FACES ... the dual of the RD face sphere"; 14 ports = 6 axes + 8 body diagonals),
+  bcc grid, TWO struts: axis (length 2) and diagonal (length sqrt3, ratio 0.866): scripts/mixed_block_bcc.py: block cubes |
+  RD honeycomb | tetrahedral (bcc tetrahedral honeycomb, 4 diagonal + 2 axis edges per tetrahedron): 416 nodes, 1512 struts,
+  all on the bcc grid, ONE connected structure; interior (axis, diagonal) ports: cubes (6, 0); RD honeycomb (0, 4) and (0, 8);
+  tetrahedral (6, 8) = all 14 (fewer at the box faces). FINAL ok.
