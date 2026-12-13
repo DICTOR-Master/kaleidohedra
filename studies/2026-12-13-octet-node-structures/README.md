@@ -41,3 +41,11 @@ NOT FOUND so far: a source naming one octet (RD) node kit that builds octet, pyr
   RD honeycomb | tetrahedral (bcc tetrahedral honeycomb, 4 diagonal + 2 axis edges per tetrahedron): 416 nodes, 1512 struts,
   all on the bcc grid, ONE connected structure; interior (axis, diagonal) ports: cubes (6, 0); RD honeycomb (0, 4) and (0, 8);
   tetrahedral (6, 8) = all 14 (fewer at the box faces). FINAL ok.
+
+## Pyrochlore = truncated tetrahedra sharing tetrahedra (DICTO 13 Dec)
+DICTO: "as it's single bottle length for pyrochlore they share the tetrahedral tips"; "its basically truncated tetrahedra
+sharing tetrahedra - a pyrochlore network". Classical: tetrahedra sharing corners (pyrochlore) with truncated tetrahedra in
+the spaces = the quarter-cubic honeycomb (Andreini 1905; to open). Every truncated-tetrahedron edge is a tetrahedron edge, so
+the orange pyrochlore region of mixed_block.py IS this frame, one bottle length. Heptahedra version: four tetrahedron
+heptahedra round a centre make the T body of the 30 Nov study (close to a truncated tetrahedron, with small triangular
+bumps), so in the heptahedra network the bumps meet the shared tetrahedra: to check exactly.
