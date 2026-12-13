@@ -1213,6 +1213,16 @@
    "status": "submitted",
    "aixiv": "2612.01859",
    "date": "2026-12-05 08:54"
+  },
+  {
+   "n": "135",
+   "title": "Goldberg's Space-Fillers Revisited: Part III",
+   "zenodo": "10.5281/zenodo.25150972",
+   "tier": "lean",
+   "categories": "['math.MG']",
+   "label": "ai-derived",
+   "flag": "released 14 Dec",
+   "status": "queued"
   }
  ],
  "PAUSED": "lifted 2026-11-25 (DICTO: 'start', Lean papers first); restart confirmed 26 Nov ('lean verified first was plan')"
