@@ -1,0 +1,148 @@
+{
+ "tetrahedron": {
+  "corners": 4,
+  "edges": 6,
+  "degrees": [
+   3
+  ],
+  "largest bend (deg)": 2.11,
+  "bend per corner": [
+   2.11,
+   2.11,
+   2.11,
+   2.11
+  ]
+ },
+ "triangular bipyramid": {
+  "corners": 5,
+  "edges": 9,
+  "degrees": [
+   3,
+   4
+  ],
+  "largest bend (deg)": 3.55,
+  "bend per corner": [
+   2.11,
+   3.55,
+   3.55,
+   3.55,
+   2.11
+  ]
+ },
+ "octahedron": {
+  "corners": 6,
+  "edges": 12,
+  "degrees": [
+   4
+  ],
+  "largest bend (deg)": 13.28,
+  "bend per corner": [
+   13.28,
+   13.28,
+   13.28,
+   13.28,
+   13.28,
+   13.28
+  ]
+ },
+ "pentagonal bipyramid": {
+  "corners": 7,
+  "edges": 15,
+  "degrees": [
+   4,
+   5
+  ],
+  "largest bend (deg)": 5.15,
+  "bend per corner": [
+   4.28,
+   4.28,
+   4.28,
+   4.28,
+   4.28,
+   5.15,
+   5.15
+  ]
+ },
+ "triaugmented triangular prism": {
+  "corners": 9,
+  "edges": 21,
+  "degrees": [
+   4,
+   5
+  ],
+  "largest bend (deg)": 14.7,
+  "bend per corner": [
+   14.7,
+   14.7,
+   14.7,
+   14.7,
+   14.7,
+   14.7,
+   13.28,
+   13.28,
+   13.28
+  ]
+ },
+ "gyroelongated square bipyramid": {
+  "corners": 10,
+  "edges": 24,
+  "degrees": [
+   4,
+   5
+  ],
+  "largest bend (deg)": 13.28,
+  "bend per corner": [
+   13.28,
+   13.28,
+   13.28,
+   13.28,
+   13.28,
+   13.28,
+   13.28,
+   13.28,
+   13.28,
+   13.28
+  ]
+ },
+ "icosahedron": {
+  "corners": 12,
+  "edges": 30,
+  "degrees": [
+   5
+  ],
+  "largest bend (deg)": 5.15,
+  "bend per corner": [
+   5.15,
+   5.15,
+   5.15,
+   5.15,
+   5.15,
+   5.15,
+   5.15,
+   5.15,
+   5.15,
+   5.15,
+   5.15,
+   5.15
+  ]
+ },
+ "snub disphenoid": {
+  "corners": 8,
+  "edges": 18,
+  "degrees": [
+   4,
+   5
+  ],
+  "largest bend (deg)": 17.45,
+  "bend per corner": [
+   17.45,
+   9.13,
+   9.13,
+   17.45,
+   17.45,
+   9.13,
+   17.45,
+   9.13
+  ]
+ }
+}
