@@ -74,3 +74,12 @@ Icosahedron piece (DICTO's build): edges 2, 2 and 3 sin 72 * 2/3 = 1.90211 (edge
 other four faces are close to diamonds (sides 2 and 1.902) but not exactly.
 (Fault met and fixed: corners merged by rounding left near-duplicates and gave 8 faces for D and I; now merged by distance,
 also in trimmed_pair.py.)
+
+## Both pairs in one model (DICTO 13 Dec, from his PET-bottle model of the six-ball pair)
+DICTO: resting on a side with the points horizontal and opposite, "the central up and down axis could become two heptahedra
+hexagon to hexagon with just the addition of two tetrahedral caps". Yes, from the two exact results above: six-ball pair Q =
+trimmed pair + the 2 points (at O); trimmed pair + 2 caps on the far triangles (at Z) = the parallelepiped = two heptahedra
+(T cut at O, X, Y, corner Z kept) hexagon to hexagon. So Q + the 2 caps = the vertical hexagon-to-hexagon pair (the brick
+cell) with the 2 horizontal points still on: both pairs share the trimmed core. Each cap = T at 1/3 size (same as a point).
+The vertical heptahedra keep an outer corner (Z), not the centre corner: for D, I, T, O pieces they are not congruent to the
+DICTO Heptahedron of that solid (cube: to be checked).
