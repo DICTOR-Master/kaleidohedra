@@ -1,12 +1,10 @@
 # Part III Lean entry: Palomar submission block (DRAFT, 13 Dec 2026)
 
-Status (DRAFT, delete at submission): entry commit c1d0ee6 (statement copies in Statement.lean, one module). Build ok, DefEqCheck 0 errors,
-three kernels FINAL ok (54 theorems, standard axioms; NanoDa 2490 s peak 18.6 GB, con-ron 3080 s peak 36.1 GB). Comparator: statement
-match PASSES (it reached its kernel replay; on 55f3b39 it had stopped at "Const does not match ... goldberg7XXXV"); its kernel replay was
-stopped by the 60 GB memory cage (it runs NanoDa and con-ron together). Negative control (13 Dec, job p3-negctl, on c1d0ee6): goldberg7I hypothesis |s| <= 1/2 changed to |s| <= 1 -> comparator "Challenge and solution theorem statement do not match: 'GoldbergRevisited.Heptahedra.goldberg7I_fillsSpace'", exit 1 (rejected, as it must be; the job's own grep looked for "does not match" and so printed FINAL FAIL). TO FILL before
-submission: public repository and release commit (paper + Lean at one commit), paper number, Version 1 date, DOI; README
-correspondence table; full comparator run on a machine with more free memory (or Palomar's own run). Release only after
-"Part III read ok". palomar_check.py must print OK on the final block + repository.
+Status (DRAFT, delete at submission): entry commit c1d0ee6 (statement copies in Statement.lean, one module); public repository goldberg-revisited-part3-lean at d466b3b (the same Lean files; README and formalization.yaml added; test/DefEqCheck.lean left out). Build ok, DefEqCheck 0 errors,
+three kernels FINAL ok (54 theorems, standard axioms; NanoDa 2490 s peak 18.6 GB, con-ron 3080 s peak 36.1 GB). Full comparator (13 Dec, job p3-entry-comp3, clean clone of c1d0ee6, con-ron run single-threaded locally with --jobs=1 because the all-core run exceeded the 60 GB cage): "Your solution is okay!": statements match, con-ron, NanoDa and the Lean kernel accept, exit 0; 18:06 to 19:39 JST (about 1 h 33 min), about 46 GB available throughout.
+Negative control (13 Dec, job p3-negctl, on c1d0ee6): goldberg7I hypothesis |s| <= 1/2 changed to |s| <= 1 -> comparator "Challenge and solution theorem statement do not match: 'GoldbergRevisited.Heptahedra.goldberg7I_fillsSpace'", exit 1 (rejected, as it must be; the job's own grep looked for "does not match" and so printed FINAL FAIL).
+TO FILL before submission: paper Version 1 published (DOI 10.5281/zenodo.25150972 reserved; paper #135); release commit d466b3b; abstract and notes. Waiting: the added figures DICTO asked for (13 Dec), then release.
+palomar_check.py must print OK on the final block + repository.
 
 ```
 Repository: https://github.com/DICTOR-Master/goldberg-revisited-part3-lean   [TO CREATE]
