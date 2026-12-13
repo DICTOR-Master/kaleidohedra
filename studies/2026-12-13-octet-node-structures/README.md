@@ -49,3 +49,10 @@ the spaces = the quarter-cubic honeycomb (Andreini 1905; to open). Every truncat
 the orange pyrochlore region of mixed_block.py IS this frame, one bottle length. Heptahedra version: four tetrahedron
 heptahedra round a centre make the T body of the 30 Nov study (close to a truncated tetrahedron, with small triangular
 bumps), so in the heptahedra network the bumps meet the shared tetrahedra: to check exactly.
+DICTO 13 Dec (his octet version): "it is regular hexagons and tetrahedra cut at thirds; the edge length is three bottles and
+four nodes when it becomes a full tetrahedron". So: regular tetrahedron, edge 3 bottles (4 nodes), cut at thirds: all four
+corners = the Archimedean truncated tetrahedron (flat, regular hexagons, edges 1 bottle; no bumps); three corners = his
+heptahedron (one tip kept: 1 regular hexagon, 3 pentagons, 3 triangles); the corners = tetrahedra of edge 1 bottle. Truncated
+tetrahedra + small tetrahedra fill space (Conway & Torquato, PNAS 2006, credited at first use; quarter-cubic honeycomb) = his
+pyrochlore network; one bottle length; every corner and third point on the octet grid. (The low corner points found 13 Dec
+belong to the tetrahedron's centre-pyramid piece, not to his regular-tetrahedron piece.)
