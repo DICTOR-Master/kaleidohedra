@@ -1,0 +1,10 @@
+# Escher-like space station (DICTO 13 Dec 2026)
+DICTO: the twenty-hexagon construction with one extra skin filling the pits; hexagons = main floors, inhabited on both faces;
+the tetrahedral triangular parts = ports and staircases; cut-through of about 4 interconnecting heptahedra, paired one point
+up one down (as the Zome six-ball pair, study 2026-12-12-hexagon-pairs); ball centre to next ball 10 m (edges 10 m).
+With Claude (Anthropic).
+- scripts/station.py (Blender): icosahedron piece (Cleo-Icos), edge-30 m solid: hexagon floors side 10 m, long edges 19.0 m
+  (two 9.5 m spans), floors of a pair 15.1 m apart. Piece P (point down) + its three six-ball partners 2m - P (point up);
+  walls facing the camera cut away; 48 people (on both floor faces, those below upside down); stairs in the corner ports.
+- renders/RENDER-escher-station-above-1312.png, RENDER-escher-station-below-1312.png (1600 px, 48 samples).
+- Next (DICTO): whole sphere colony shot, and a cut-through repeating the small scene.
