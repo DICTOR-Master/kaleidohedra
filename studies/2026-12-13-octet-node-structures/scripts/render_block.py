@@ -17,15 +17,15 @@ COL = {'octet': mat('o', (0.05, 0.25, 0.9)), 'pyrochlore': mat('p', (1.0, 0.25, 
        'cubes': mat('c', (0.05, 0.25, 0.9)), 'RD honeycomb': mat('r', (1.0, 0.25, 0.0)), 'tetrahedral': mat('h', (0.0, 0.75, 0.05))}
 NODE = mat('n', (0.12, 0.12, 0.12))
 HL = bool(data.get('cells'))
-if HL:                      # bold-cell version: the frame thin and see-through so the ruling cells show (DICTO 13 Dec)
+if HL:                      # ruling-cell version: SAME strut and node sizes everywhere (DICTO 13 Dec: thinner frame made the cells look like intruders); the frame faded, the cells in strong colour
     for m_ in list(COL.values()) + [NODE]: m_.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = 0.3
 nodes = set()
 for A, B, reg in data['edges']:
     A, B = Vector(A), Vector(B); d = B - A; nodes.add(tuple(A)); nodes.add(tuple(B))
-    bpy.ops.mesh.primitive_cylinder_add(vertices=8, radius=0.05 if HL else 0.09, depth=d.length * 0.82, location=(A + B) / 2)
+    bpy.ops.mesh.primitive_cylinder_add(vertices=8, radius=0.09, depth=d.length * 0.82, location=(A + B) / 2)
     o = bpy.context.object; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = d.to_track_quat('Z', 'Y'); o.data.materials.append(COL[reg])
 for p in nodes:
-    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.12 if HL else 0.2, location=p); bpy.context.object.data.materials.append(NODE)
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.2, location=p); bpy.context.object.data.materials.append(NODE)
 
 DARK = {'octet': (0.0, 0.05, 0.45), 'pyrochlore': (0.55, 0.08, 0.0), 'truncated octahedra': (0.0, 0.35, 0.0)}
 import bmesh
@@ -38,7 +38,7 @@ for cell in data.get('cells', []):
             for j in range(i + 1, len(pts)):
                 d = pts[j] - pts[i]
                 if abs(d.length - 2 ** 0.5) < 1e-6:
-                    bpy.ops.mesh.primitive_cylinder_add(vertices=12, radius=0.16, depth=d.length, location=(pts[i] + pts[j]) / 2)
+                    bpy.ops.mesh.primitive_cylinder_add(vertices=12, radius=0.09, depth=d.length * 0.82, location=(pts[i] + pts[j]) / 2)
                     o = bpy.context.object; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = d.to_track_quat('Z', 'Y'); o.data.materials.append(md)
         me = bpy.data.meshes.new('cellhull'); bm = bmesh.new()
         for p_ in pts: bm.verts.new(p_)

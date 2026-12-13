@@ -73,8 +73,8 @@ for k in sorted(tab): print(f'  ports used per node, {k} (interior): {dict(sorte
 # HIGHLIGHT CELLS (DICTO 13 Dec: "a bold figure in the middle of each coloured patch showing the ruling structure")
 sq = lambda u, v: sum((u[i] - v[i]) ** 2 for i in range(3))
 cells = []
-c = (-4, 4, 3); octa = [tuple(c[i] + d * (i == j) for i in range(3)) for j in range(3) for d in (1, -1)]
-tet4 = (-3, 5, 4); face = [(-3, 4, 3), (-4, 5, 3), (-4, 4, 4)]
+c = (-4, 1, 4); octa = [tuple(c[i] + d * (i == j) for i in range(3)) for j in range(3) for d in (1, -1)]
+tet4 = (-3, 0, 5); face = [(-4, 1, 5), (-4, 0, 4), (-3, 1, 4)]
 assert all(sq(tet4, f) == 2 for f in face) and all(q in nodes for q in octa + [tet4])
 cells.append({'region': 'octet', 'parts': [octa, face + [tet4]]})
 pyn = sorted({q for e in regions['pyrochlore'] for q in e})
