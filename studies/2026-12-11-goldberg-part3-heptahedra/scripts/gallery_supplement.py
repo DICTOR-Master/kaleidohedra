@@ -1,7 +1,7 @@
 # Corners for the 56-piece gallery (Part III Figure): the ten table symbols the 5 Dec study did not build: prisms on types
 # 6, 7, 8, 9 (one member each, from t69_explore.member), the halves 7-II-s / 7-II-s-0 (t2s_edges.py pentagon) and
 # 7-IX-s / 7-IX-s-0 (t9s_edges.py pentagon), 7-XVIII / 7-XVIII-0 (quarters of the t18_pilot.py cell). Float corners, for
-# drawing only; counts checked against the exact scripts (corners/faces/edges). Writes data/gallery_supplement.json.
+# drawing only; 7-X-0 from the corners of the Lean definition (it replaces the 5 Dec construction); counts checked against the exact scripts (corners/faces/edges). Writes data/gallery_supplement.json.
 # With Claude (Anthropic).
 import json, itertools, numpy as np, os, sys
 from scipy.spatial import ConvexHull
@@ -56,7 +56,10 @@ def cell(H, a=1.0, u=0.3, v=0.7, p=1.0, q=1.0):                              # t
 for H, sym in ((1.0, '7-XVIII'), (0.0, '7-XVIII-0')):
     C = cell(H); C = C[ConvexHull(C).vertices]
     out[sym] = clip(clip(C, np.array([-1.0, 0, 0]), 0), np.array([0, -1.0, 0]), 0)
-want = {'7-VI': (10, 7, 15), '7-VII': (10, 7, 15), '7-VIII': (10, 7, 15), '7-IX': (10, 7, 15), '7-II-s': (10, 7, 15), '7-II-s-0': (9, 7, 14),
+def x0(s, t, u):                                                             # Lean goldberg7X0 (Challenge.lean), our reconstruction
+    return np.array([(-s, 0, 0), (-2 * s, t, 0), (-s, 2 * t, 0), (s, 0, 2 * u), (-s, 0, 2 * u), (0, 3 * t, 2 * u), (s, 2 * t, 2 * u), (-2 * s, t, 2 * u), (0, 3 * t, u)], float)
+out['7-X-0'] = x0(1.0, 1.0, 1.0)
+want = {'7-X-0': (9, 7, 14), '7-VI': (10, 7, 15), '7-VII': (10, 7, 15), '7-VIII': (10, 7, 15), '7-IX': (10, 7, 15), '7-II-s': (10, 7, 15), '7-II-s-0': (9, 7, 14),
         '7-IX-s': (10, 7, 15), '7-IX-s-0': (9, 7, 14), '7-XVIII': (8, 7, 13), '7-XVIII-0': (6, 7, 11)}
 for s, w in want.items():
     got = counts(out[s]) if s in out else None; print(s, got, 'expected', w); ok &= got == w
