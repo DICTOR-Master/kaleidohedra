@@ -23,6 +23,24 @@ for A, B, reg in data['edges']:
     o = bpy.context.object; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = d.to_track_quat('Z', 'Y'); o.data.materials.append(COL[reg])
 for p in nodes:
     bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.2, location=p); bpy.context.object.data.materials.append(NODE)
+
+DARK = {'octet': (0.0, 0.05, 0.45), 'pyrochlore': (0.55, 0.08, 0.0), 'truncated octahedra': (0.0, 0.35, 0.0)}
+import bmesh
+for cell in data.get('cells', []):
+    reg = cell['region']; md = mat('hl' + reg, DARK[reg]); mf = mat('hf' + reg, tuple(COL[reg].node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value)[:3])
+    mf.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = 0.45
+    for part in cell['parts']:
+        pts = [Vector(q) for q in part]
+        for i in range(len(pts)):
+            for j in range(i + 1, len(pts)):
+                d = pts[j] - pts[i]
+                if abs(d.length - 2 ** 0.5) < 1e-6:
+                    bpy.ops.mesh.primitive_cylinder_add(vertices=12, radius=0.2, depth=d.length, location=(pts[i] + pts[j]) / 2)
+                    o = bpy.context.object; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = d.to_track_quat('Z', 'Y'); o.data.materials.append(md)
+        me = bpy.data.meshes.new('cellhull'); bm = bmesh.new()
+        for p_ in pts: bm.verts.new(p_)
+        bmesh.ops.convex_hull(bm, input=bm.verts); bm.to_mesh(me); bm.free()
+        ob = bpy.data.objects.new('cellhull', me); sc.collection.objects.link(ob); ob.data.materials.append(mf)
 ctr = Vector((4, 4, 4)); cp = ctr + Vector((6, -34, 16))
 bpy.ops.object.camera_add(location=cp); cam = bpy.context.object; sc.camera = cam
 cam.rotation_mode = 'QUATERNION'; cam.rotation_quaternion = (ctr - cp).to_track_quat('-Z', 'Y'); cam.data.lens = 40

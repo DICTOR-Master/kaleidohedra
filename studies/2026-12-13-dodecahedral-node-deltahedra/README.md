@@ -12,3 +12,4 @@ assignments, best 30 refined); not yet certified exact. data/deltahedra_bend.jso
 Pattern: every four-edged corner needs >= 13.28 deg; the four deltahedra with only 3- and 5-edged corners (tetrahedron,
 triangular bipyramid, pentagonal bipyramid, icosahedron) build with at most 5.15 deg. Agrees with DICTO's builds.
 Next: certify the four-edged corner bound exactly; non-convex deltahedra if he wants.
+DICTO 13 Dec: "the octahedron can be made by the RD" (his octet RD node: the octahedron's 4-edged corners are 4 octet directions, 60/90 deg, exact, no bend). Next possibility: mixed nodes (RD at 4-edged corners, dodecahedral at 3- and 5-edged) for the other three deltahedra.

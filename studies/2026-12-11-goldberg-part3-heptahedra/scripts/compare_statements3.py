@@ -1,11 +1,10 @@
 # Goldberg Revisited Part III (DICTO, with Claude (Anthropic)): check that every theorem stated in Challenge.lean is stated
 # word for word in Solution.lean, and that the definitions block of Challenge.lean (from `namespace GoldbergRevisited` to
-# `-- END DEFINITIONS`) is exactly the definitions block of GoldbergRevisited/Statement.lean (Parts I and II, from
-# `namespace GoldbergRevisited` to its last `end GoldbergRevisited`) followed by the block of
-# GoldbergRevisited/HeptaStatement.lean (from `namespace Heptahedra` to `-- END DEFINITIONS`), verbatim. Definitions of
-# the Parts I-II block must not be defined again elsewhere in the library (Lean names auxiliary proof terms after the
-# first definition of a file that needs one, so a definition split across modules gives a different constant); no
-# other library file may open the namespace Heptahedra. The comparator (scripts/verify-comparator.sh) is the final judge.
+# `-- END DEFINITIONS`) is exactly the definitions block of GoldbergRevisited/Statement.lean (Parts I and II, then the
+# Part III copies in namespace Heptahedra), verbatim, in ONE module: Lean names auxiliary proof terms after the first
+# definition of a module that needs one and reuses them, so a block split across modules gives different constants (met
+# 13 Dec: the comparator rejected goldberg7XXXV). Definitions of the Parts I-II block must not be defined again elsewhere;
+# no other library file may open the namespace Heptahedra. The comparator (scripts/verify-comparator.sh) is the final judge.
 # Usage: python3 compare_statements3.py <Challenge.lean> <Solution.lean> <dir containing GoldbergRevisited/>
 import re, sys, os
 ch, so, root = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -22,15 +21,14 @@ for n, t in tc.items():
         bad += 1; print('THEOREM DIFFERS OR MISSING:', n)
 lib = os.path.join(root, 'GoldbergRevisited')
 stmt = open(os.path.join(lib, 'Statement.lean')).read()
-hst = open(os.path.join(lib, 'HeptaStatement.lean')).read()
-sblock = stmt[stmt.index('namespace GoldbergRevisited'):stmt.rindex('end GoldbergRevisited')].rstrip()
-hblock = hst[hst.index('namespace Heptahedra'):hst.index('-- END DEFINITIONS') + len('-- END DEFINITIONS')]
+full = stmt[stmt.index('namespace GoldbergRevisited'):stmt.index('-- END DEFINITIONS') + len('-- END DEFINITIONS')]
+sblock = full[:full.index('namespace Heptahedra')].rstrip(); hblock = full[full.index('namespace Heptahedra'):]
 cblock = C[C.index('namespace GoldbergRevisited'):C.index('-- END DEFINITIONS') + len('-- END DEFINITIONS')]
-if cblock != sblock + '\n\n' + hblock:
-    bad += 1; print('DEFINITIONS BLOCK OF Challenge.lean IS NOT Statement block + HeptaStatement block, verbatim')
+if cblock != full:
+    bad += 1; print('DEFINITIONS BLOCK OF Challenge.lean IS NOT THE DEFINITIONS BLOCK OF Statement.lean, verbatim')
 d1 = defs(sblock)
 for f in sorted(os.listdir(lib)):
-    if not f.endswith('.lean') or f in ('Statement.lean', 'HeptaStatement.lean'):
+    if not f.endswith('.lean') or f == 'Statement.lean':
         continue
     src = open(os.path.join(lib, f)).read()
     if re.search(r'^namespace (GoldbergRevisited\.)?Heptahedra\b', src, re.M):

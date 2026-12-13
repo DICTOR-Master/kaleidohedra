@@ -69,5 +69,44 @@ print('nodes', len(nodes), 'struts', len(allE), {k: len(v) for k, v in regions.i
 print('all nodes on the octet grid:', ok_grid, '| every strut one octet strut:', ok_strut, '| one connected structure:', ok_conn)
 for k in sorted(tab): print(f'  ports used per node, {k} (interior): {dict(sorted(tab[k].items()))}')
 # pyrochlore sanity: each interior pyrochlore node in exactly 2 tetrahedra (6 struts), tetrahedra = 4-cliques
-json.dump({'edges': [[list(a), list(b), next(k for k, v in regions.items() if (a, b) in v)] for a, b in sorted(allE)]}, open('data/mixed_block.json', 'w'))
+
+# HIGHLIGHT CELLS (DICTO 13 Dec: "a bold figure in the middle of each coloured patch showing the ruling structure")
+sq = lambda u, v: sum((u[i] - v[i]) ** 2 for i in range(3))
+cells = []
+c = (-4, 4, 3); octa = [tuple(c[i] + d * (i == j) for i in range(3)) for j in range(3) for d in (1, -1)]
+tet4 = (-3, 5, 4); face = [(-3, 4, 3), (-4, 5, 3), (-4, 4, 4)]
+assert all(sq(tet4, f) == 2 for f in face) and all(q in nodes for q in octa + [tet4])
+cells.append({'region': 'octet', 'parts': [octa, face + [tet4]]})
+pyn = sorted({q for e in regions['pyrochlore'] for q in e})
+best_tt = None
+for cx in [h / 2 for h in range(1, 16, 2)]:
+    for cy in [h / 2 for h in range(1, 16, 2)]:
+        for cz in [h / 2 for h in range(1, 16, 2)]:
+            cc = (cx, cy, cz); vs = [q for q in pyn if abs(sq(q, cc) - 2.75) < 1e-9]
+            if len(vs) == 12:
+                d = sq(cc, (4, 4, 4))
+                if best_tt is None or d < best_tt[0]: best_tt = (d, cc, vs)
+assert best_tt, 'no truncated tetrahedron found'
+_, cc, tt = best_tt
+assert sum(1 for a, b in itertools.combinations(tt, 2) if sq(a, b) == 2) == 18
+tets = []
+for tri in itertools.combinations(tt, 3):
+    if all(sq(a, b) == 2 for a, b in itertools.combinations(tri, 2)):
+        for q in pyn:
+            if q not in tt and all(sq(q, t) == 2 for t in tri): tets.append(list(tri) + [q])
+print('pyrochlore cell: truncated tetrahedron centre', cc, 'with', len(tets), 'corner tetrahedra')
+cells.append({'region': 'pyrochlore', 'parts': [tt] + tets})
+ton = sorted({q for e in regions['truncated octahedra'] for q in e})
+best_to = None
+for cx in range(8, 17):
+    for cy in range(0, 9):
+        for cz in range(0, 9):
+            cc = (cx, cy, cz); vs = [q for q in ton if sq(q, cc) == 5]
+            if len(vs) == 24:
+                d = sq(cc, (12, 4, 4))
+                if best_to is None or d < best_to[0]: best_to = (d, cc, vs)
+assert best_to, 'no full truncated octahedron found'
+print('truncated octahedron cell centre', best_to[1])
+cells.append({'region': 'truncated octahedra', 'parts': [best_to[2]]})
+json.dump({'cells': [{'region': c_['region'], 'parts': [[list(map(float, q)) for q in part] for part in c_['parts']]} for c_ in cells], 'edges': [[list(a), list(b), next(k for k, v in regions.items() if (a, b) in v)] for a, b in sorted(allE)]}, open('data/mixed_block.json', 'w'))
 print('FINAL ok' if ok_grid and ok_strut and ok_conn else 'FINAL fail')
