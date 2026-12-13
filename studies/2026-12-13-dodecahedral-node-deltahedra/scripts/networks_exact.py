@@ -77,7 +77,16 @@ def fit(D):        # best node position for the edge set D (numerical, for drawi
     return best
 out = {}
 pyro_nodes = sorted({v for T in tets for v in T if v in up and all(-2 <= x <= 10 for x in v)})
-pt = [T for T in tets if all(v in pyro_nodes for v in T)]
+pt = [T for T in tets if all(v in up for v in T)]
+cen = lambda T: np.mean(np.array(T, float), 0)
+pt = [T for T in pt if np.linalg.norm(cen(T) - np.array([4, 4, 4])) < 7.5]      # compact cluster round the middle
+while True:                                                                      # every tetrahedron shares >= 2 corners
+    cnt = {}
+    for T in pt:
+        for v in T: cnt[v] = cnt.get(v, 0) + 1
+    keep = [T for T in pt if sum(cnt[v] > 1 for v in T) >= 2]
+    if len(keep) == len(pt): break
+    pt = keep
 nodes = []; mb = 0
 for v in sorted({v for T in pt for v in T}):
     D = np.array([e for e in up[v] + dn[v]], float); D /= np.linalg.norm(D, axis=1)[:, None]

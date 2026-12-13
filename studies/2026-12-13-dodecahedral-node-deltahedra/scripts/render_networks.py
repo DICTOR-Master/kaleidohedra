@@ -38,7 +38,7 @@ for n in D['nodes']:
 ctr = sum(allp, Vector()) / len(allp); rad = max((p - ctr).length for p in allp)
 cd = Vector((1.0, -1.5, 0.9)).normalized()
 cam = bpy.data.cameras.new('c'); cam.lens = 50; co = bpy.data.objects.new('c', cam); sc.collection.objects.link(co); sc.camera = co
-co.location = ctr + cd * rad * 3.0; co.rotation_euler = (-cd).to_track_quat('-Z', 'Y').to_euler()
+co.location = ctr + cd * rad * 3.9; co.rotation_euler = (-cd).to_track_quat('-Z', 'Y').to_euler()
 for loc, e in (((1, -1, 2), 4), ((-2, -1, 1), 2)):
     l = bpy.data.lights.new('s', 'SUN'); l.energy = e; lo = bpy.data.objects.new('s', l); sc.collection.objects.link(lo)
     lo.rotation_euler = (-Vector(loc)).to_track_quat('-Z', 'Y').to_euler()
