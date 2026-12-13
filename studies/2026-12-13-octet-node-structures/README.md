@@ -66,3 +66,4 @@ Renders (dbb job node-blocks, 13 Dec, FINAL ok): renders/RENDER-octet-node-three
 DICTO 13 Dec: "you could also have mixed networks of RD plus Tet or plus cube etc." (mixed networks inside one region, not
 only region by region: to be set out after he confirms). Also: "my one remaining piece builds some deltahedra including
 icosahedron and tetrahedron ... that's the dodecahedral sphere" (the dodecahedral-node piece builds deltahedra: next study).
+Bold-cell render (DICTO 13 Dec "a bold figure in the middle of each coloured patch showing the ruling structure"): renders/RENDER-octet-node-three-frames-bold-cells-1312.png: octahedron + tetrahedron (blue), truncated tetrahedron + 4 corner tetrahedra (orange, centre (2.5,4.5,4.5)), truncated octahedron (green, centre (11,2,4)); frame thin and see-through.
