@@ -8,3 +8,4 @@ With Claude (Anthropic).
   walls facing the camera cut away; 48 people (on both floor faces, those below upside down); stairs in the corner ports.
 - renders/RENDER-escher-station-above-1312.png, RENDER-escher-station-below-1312.png (1600 px, 48 samples).
 - Next (DICTO): whole sphere colony shot, and a cut-through repeating the small scene.
+- v2 scripts/station2.py (13 Dec): four gravities per room, Escher stair hubs in the corner tetrahedra, drums between flip floors; pilot renders/station2-drum-pilot-1312.png (dbb station2-pilot): drums in but the cut-away by facing walls hides the inside; next: true section cut (running).

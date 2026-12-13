@@ -61,3 +61,4 @@ tetrahedron + one of its corner tetrahedra. In the network each truncated tetrah
 triangles), each small tetrahedron meets 4 truncated tetrahedra (its 4 faces), equal numbers: a 4-regular bipartite contact
 graph, so a perfect matching exists (Konig) and the frame regroups into a space filling by heptahedra (Conway-Torquato 2006).
 Same bottles, same nodes; only the grouping changes; many groupings (count to be checked exactly).
+Renders (dbb job node-blocks, 13 Dec, FINAL ok): renders/RENDER-octet-node-three-frames-1312.png (octet blue | pyrochlore orange | truncated octahedra green), renders/RENDER-cuboctahedral-node-three-frames-1312.png (cubes blue | RD honeycomb orange | tetrahedral green).
