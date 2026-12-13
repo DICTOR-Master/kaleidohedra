@@ -30,7 +30,7 @@ for k in keys:
     Rv = view(best[1]); proj = (P - c) @ Rv.T; lim = np.abs(proj[:, :2]).max() * 1.18
     im = render([(P, TONE)], Rv, lim, c)
     panels.append((im, k, e.get('goldberg_name') or e.get('caption') or e.get('goldberg_caption') or e.get('name') or ''))
-cols = 5; rows = (len(panels) + cols - 1) // cols; s = W1 // 3
+cols = int(os.environ.get("COLS", 5)); rows = (len(panels) + cols - 1) // cols; s = W1 // 3
 cv = Image.new('RGB', (cols * s + 40, rows * (s + 62) + 70), 'white'); dr = ImageDraw.Draw(cv)
 fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 20); fr = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 14)
 dr.text((20, 10), os.environ.get('TITLE', "Goldberg's 19 space-filling pentahedra (1972, 1974), rebuilt exactly from his constructions"), fill=(30, 30, 30), font=fb)
