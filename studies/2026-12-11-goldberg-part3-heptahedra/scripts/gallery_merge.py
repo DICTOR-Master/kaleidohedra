@@ -1,0 +1,14 @@
+# Merge the 5 Dec study's exact heptahedra with data/gallery_supplement.json into data/gallery56.json, in the order of
+# Goldberg's table (data/table.json), names from the table. Input to render_pentahedra.py (PREFIX=7-). With Claude (Anthropic).
+import json, os
+H = os.path.expanduser('~/k-research/studies')
+rows = json.load(open(f'{H}/2026-12-11-goldberg-part3-heptahedra/data/table.json'))['rows']
+d5 = json.load(open(f'{H}/2026-12-05-goldberg-revisited/data/heptahedra.json'))
+sup = json.load(open(f'{H}/2026-12-11-goldberg-part3-heptahedra/data/gallery_supplement.json'))
+out = {}
+for r in rows:
+    s = r['sym']; e = d5.get(s) if s in d5 and isinstance(d5[s], dict) and 'certificate_data' in d5[s] else sup.get(s)
+    if e is None: print('MISSING', s); continue
+    out[s] = {'metric_G': e['metric_G'], 'certificate_data': {'pieces': [e['certificate_data']['pieces'][0]]}, 'goldberg_name': r['name']}
+json.dump(out, open(f'{H}/2026-12-11-goldberg-part3-heptahedra/data/gallery56.json', 'w'))
+print('pieces', len(out)); print('FINAL ok' if len(out) == 56 else 'FINAL FAIL')
