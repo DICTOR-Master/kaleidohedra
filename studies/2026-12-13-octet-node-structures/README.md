@@ -56,3 +56,8 @@ heptahedron (one tip kept: 1 regular hexagon, 3 pentagons, 3 triangles); the cor
 tetrahedra + small tetrahedra fill space (Conway & Torquato, PNAS 2006, credited at first use; quarter-cubic honeycomb) = his
 pyrochlore network; one bottle length; every corner and third point on the octet grid. (The low corner points found 13 Dec
 belong to the tetrahedron's centre-pyramid piece, not to his regular-tetrahedron piece.)
+DICTO 13 Dec: "simultaneously creating heptahedra connections and a pyrochlore network". Exact reason: heptahedron = truncated
+tetrahedron + one of its corner tetrahedra. In the network each truncated tetrahedron meets 4 small tetrahedra (its 4
+triangles), each small tetrahedron meets 4 truncated tetrahedra (its 4 faces), equal numbers: a 4-regular bipartite contact
+graph, so a perfect matching exists (Konig) and the frame regroups into a space filling by heptahedra (Conway-Torquato 2006).
+Same bottles, same nodes; only the grouping changes; many groupings (count to be checked exactly).
