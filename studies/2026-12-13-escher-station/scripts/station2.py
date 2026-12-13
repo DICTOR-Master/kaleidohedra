@@ -244,7 +244,7 @@ for j in range(1, len(pieces)):
 
 # TRUE CUT-THROUGH: vertical section plane through the cluster centre, facing the camera; everything in front removed,
 # floors / hubs / drums / walls sliced by a boolean cutter (DICTO asked for a cut-through render).
-cn = V(cam_dir.x, cam_dir.y, 0).normalized(); OFF = 2.0
+cn = V(cam_dir.x, cam_dir.y, 0).normalized(); OFF = -2.0
 bpy.ops.mesh.primitive_cube_add(size=1, location=ctr + cn * (OFF + 150)); cutter = bpy.context.object
 cutter.scale = (300, 300, 300); cutter.rotation_mode = 'QUATERNION'; cutter.rotation_quaternion = cn.to_track_quat('X', 'Z')
 cutter.hide_render = True; cutter.display_type = 'WIRE'
@@ -256,7 +256,10 @@ for ob in list(sc.objects):
     if (wc - ctr).length > 200: continue                       # stars
     big = ob.name.split('.')[0] in ('floor', 'hub', 'drum', 'wall')
     if big:
-        m = ob.modifiers.new('cut', 'BOOLEAN'); m.operation = 'DIFFERENCE'; m.object = cutter; m.solver = 'EXACT'
+        import bmesh                                   # open surfaces: slice by the plane, keep the far side (booleans fail on them)
+        bm = bmesh.new(); bm.from_mesh(ob.data); bm.transform(ob.matrix_world)
+        bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=ctr + cn * OFF, plane_no=cn, clear_outer=True)
+        bm.transform(ob.matrix_world.inverted()); bm.to_mesh(ob.data); bm.free()
     elif front(wc):
         dele.append(ob)
 for ob in dele: bpy.data.objects.remove(ob, do_unlink=True)
