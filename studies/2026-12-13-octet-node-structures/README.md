@@ -1,0 +1,33 @@
+# One octet node, three structures: octet, pyrochlore, truncated octahedra (13 Dec 2026)
+
+DICTO 13 Dec 2026: "is it classical knowledge that octet RD nodes can form octet and pyrochlore structures... and Truncated
+octahedra too?" ... "it seems worth doing a paper on whoever else is creditable". With Claude (Anthropic).
+
+## Facts checked by me (coordinates; to be made exact in a script)
+- Pyrochlore corners = half the points of an fcc lattice (16 per cubic cell a^3 vs 32 for fcc of spacing a/2); its edges =
+  fcc nearest-neighbour bonds (both a sqrt2/4). So pyrochlore is a sub-frame of the octet truss: 6 of 12 ports per node.
+- Truncated octahedron (corners: permutations of (0, +-1, +-2)): every edge along a face diagonal = an octet direction;
+  corners on an fcc lattice: 3 of 12 ports per node.
+- Octet: all 12 ports (RD face normals = the 12 fcc neighbour directions).
+
+## Prior art: sources checked (quick search 13 Dec, snippets only; each to be opened before citing)
+- Octet truss: Fuller, US 2,986,241 (1961); A. G. Bell tetrahedral frames (early 1900s); MathWorld "Octet Truss";
+  grunch.net/synergetics/octet.html.
+- Anne Tyng and L. Kahn, City Tower (octet; Bell, Fuller): arXiv 2508.08561.
+- Octet space frame connector: US 4,869,041. Space structures from two nodal polyhedra: US 5,448,868.
+  Non-regular polyhedral nodes: US 5,505,035. Modeling kits: US 4,701,131 (Hildebrandt, Pelletier), US 4,686,800, US 3,921,360.
+  Octahedral building truss: US 3,354,591.
+- RD as a node for the isotropic vector matrix (12 struts): hobbyist 3D-print listing (myminifactory 92806).
+- Zometool node (small rhombicosidodecahedron): different directions (not octet).
+- Pyrochlore: spinel B sites (Anderson 1956, to open); pyrochlore as the simplest isostatic 3D frame (6 bars per hinge) and
+  topological mechanical metamaterials: arXiv 1707.01504, 1606.00301 (kagome planes in the tetrahedra faces),
+  PRL 117, 068001 (2016), par.nsf.gov 10282549, arXiv 2409.02607 (fully polarized isostatic pyrochlore, 2024 preprint).
+- Truncated octahedron: Kelvin 1887 (bcc Voronoi cell), to open.
+NOT FOUND so far: a source naming one octet (RD) node kit that builds octet, pyrochlore and truncated-octahedron frames.
+
+## Next
+1. Open each source; full prior-art search (Fuller Synergetics 420.xx on IVM sub-frames, Tyng 1950s papers, Pearce
+   "Structure in Nature is a Strategy for Design" 1978, Williams "The Geometrical Foundation of Natural Structure" 1979,
+   space-frame node literature).
+2. Exact script: which sub-frames of the octet truss one RD node builds (ports used per node), incl. pyrochlore and TO.
+3. Home: asked DICTO where it goes (own paper or a chapter).
