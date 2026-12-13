@@ -13,3 +13,4 @@ Pattern: every four-edged corner needs >= 13.28 deg; the four deltahedra with on
 triangular bipyramid, pentagonal bipyramid, icosahedron) build with at most 5.15 deg. Agrees with DICTO's builds.
 Next: certify the four-edged corner bound exactly; non-convex deltahedra if he wants.
 DICTO 13 Dec: "the octahedron can be made by the RD" (his octet RD node: the octahedron's 4-edged corners are 4 octet directions, 60/90 deg, exact, no bend). Next possibility: mixed nodes (RD at 4-edged corners, dodecahedral at 3- and 5-edged) for the other three deltahedra.
+DICTO 13 Dec: "the dodecahedron can be made by the cuboctahedron" (cuboctahedral node, 14 ports): each dodecahedron corner on 3 mutually tetrahedral diagonal ports (109.47 vs 108 deg); bend per bottle arccos(1/3) - arccos(sqrt((1+2cos108)/3)) = 70.53 - 69.09 = 1.43 deg (symmetric fit; exact formula, numerical check to add). No zero-bend version: a pentagon (flat or skew) cannot have all angles 109.47 (sum 547 > 540).
