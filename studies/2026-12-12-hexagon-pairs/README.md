@@ -83,3 +83,4 @@ trimmed pair + the 2 points (at O); trimmed pair + 2 caps on the far triangles (
 cell) with the 2 horizontal points still on: both pairs share the trimmed core. Each cap = T at 1/3 size (same as a point).
 The vertical heptahedra keep an outer corner (Z), not the centre corner: for D, I, T, O pieces they are not congruent to the
 DICTO Heptahedron of that solid (cube: to be checked).
+DICTO 13 Dec: his PET-bottle pair model is built on the octet RD sphere (octahedron or tetrahedron piece; asked which), not the Cleo-Icos. Octahedron piece: kept centre corner = three right angles; the vertical pieces keep an outer corner (face angles 45, 45, 60): not congruent.
