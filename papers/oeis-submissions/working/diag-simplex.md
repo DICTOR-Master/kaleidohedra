@@ -43,7 +43,8 @@ REFERENCES (each checked at the source, 14 Dec):
   668, 716, 892 (764 settled: D. Z. Djokovic, Hadamard matrices of order 764 exist, arXiv:math/0703312).
 - H. Kharaghani and B. Tayfeh-Rezaie, A Hadamard matrix of order 428, J. Combin. Des. 13 (2005), 435-440 (after it, 668 is the
   smallest order with no known Hadamard matrix).
-LINKS: Wikipedia, Hadamard matrix (https://en.wikipedia.org/wiki/Hadamard_matrix).
+LINKS: DICTO, paper #137 (TO-pyrochlore; the 28-honeycomb table and the n-dimensional body-diagonal section), Zenodo, DICTO DOI: to add at release (DICTO 14 Dec: link our paper).
+  Wikipedia, Hadamard matrix (https://en.wikipedia.org/wiki/Hadamard_matrix).
 CROSSREFS (checked to exist and fit): A124505 (regular n-simplices inscribed in the n-cube; nonzero only for n = 4k+3),
   A108973 (its nonzero terms), A005864 (coding function A(n,4)).
 KEYWORD suggestions: nonn, easy (closed form from classical results).
