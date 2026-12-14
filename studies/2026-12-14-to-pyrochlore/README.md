@@ -273,5 +273,6 @@ mostly confirmation. Verdict: low novelty; at most a short credited section in t
 - LEAN (andreini/HyperDiag.lean, 14 Dec; compiled 9.8 s; standard axioms only): dot_parity (all n), no_dot_neg_one_even (all even
   n: 4D, 6D, ... impossible), flip_dot (sign-flip invariance), no_simplex_five (the 10 normalised candidates in 5D: no 5 pairwise
   dot -1), simplex_three, simplex_seven (Sylvester order 8). Negative control HyperDiagNeg.lean (the same impossibility claimed in
-  3D) is refused: "decide proved that the proposition ... is false". OPEN: the bridge theorem in Lean (any 6 sign vectors in 5D
-  with pairwise dot -1 normalise, via flip_dot, into five); stated in the docstring, not yet a theorem.
+  3D) is refused: "decide proved that the proposition ... is false". Bridge CLOSED: no_simplex_dim5, for ALL +-1 vectors
+  (normalise by flip_dot, the others have entry sum -1 so lie in the ten, injective, so 5 of them pairwise -1: refused); 6.9 s,
+  standard axioms. So in Lean: body-diagonal diamond nodes impossible in every even dimension and in dimension 5; exist in 3 and 7.

@@ -11,6 +11,7 @@ with vertices among those of a cube correspond to Hadamard matrices.
 * `flip_dot`: multiplying all vectors entrywise by one ±1 vector keeps every dot product (lets the first vector be all ones).
 * `no_simplex_five`: in dimension 5 no five vectors with three -1 entries each (dot -1 with the all-ones vector) have pairwise
   dot -1; with `flip_dot` this is: no regular simplex of diagonals in dimension 5.
+* `no_simplex_dim5`: the bridge, for ALL ±1 vectors: no regular simplex of diagonals in dimension 5.
 * `simplex_three`, `simplex_seven`: witnesses in dimensions 3 and 7.
 -/
 
@@ -59,6 +60,58 @@ theorem five_length : five.length = 10 := by decide
 theorem no_simplex_five :
     ∀ S ∈ five.sublistsLen 5, ¬ (S.Pairwise fun a b => dot a b = -1) := by
   decide +kernel
+
+/-- the same, as finsets (for the bridge) -/
+theorem no_simplex_five' : ∀ T ∈ (five.toFinset).powersetCard 5,
+    ¬ (∀ a ∈ T, ∀ b ∈ T, a ≠ b → dot a b = -1) := by
+  decide +kernel
+
+/-- a ±1 vector of dimension 5 with entry sum -1 is one of the ten -/
+theorem mem_five_of_sum (u : Fin 5 → ℤ) (hu : IsSign u) (hs : ∑ k, u k = -1) : u ∈ five := by
+  have key : ∀ b : Fin 5 → Bool, (∑ k, (if b k then (-1 : ℤ) else 1)) = -1 →
+      (fun k => if b k then (-1 : ℤ) else 1) ∈ five := by decide +kernel
+  have hu' : u = fun k => if decide (u k = -1) then (-1 : ℤ) else 1 := by
+    funext k; rcases hu k with h | h <;> simp [h]
+  rw [hu'] at hs ⊢; exact key _ hs
+
+/-- THE 5D IMPOSSIBILITY: no six ±1 vectors in dimension 5 have pairwise dot product -1 -/
+theorem no_simplex_dim5 (v : Fin 6 → Fin 5 → ℤ) (hv : ∀ i, IsSign (v i)) :
+    ¬ ∀ i j, i ≠ j → dot (v i) (v j) = -1 := by
+  intro h
+  set w : Fin 6 → Fin 5 → ℤ := fun i => v i * v 0 with hw
+  have hwd : ∀ i j, dot (w i) (w j) = dot (v i) (v j) := fun i j => flip_dot _ _ _ (hv 0)
+  have hsign : ∀ i, IsSign (w i) := by
+    intro i k; simp only [hw, Pi.mul_apply]
+    rcases hv i k with a | a <;> rcases hv 0 k with b | b <;> simp [a, b]
+  have hw0 : w 0 = fun _ => 1 := by
+    funext k; simp only [hw, Pi.mul_apply]; rcases hv 0 k with b | b <;> simp [b]
+  have hmem : ∀ i : Fin 5, w i.succ ∈ five := by
+    intro i
+    refine mem_five_of_sum _ (hsign _) ?_
+    have := hwd 0 i.succ
+    rw [h 0 i.succ (Fin.succ_ne_zero i).symm, hw0] at this
+    simpa [dot] using this
+  have hinj : Function.Injective fun i : Fin 5 => w i.succ := by
+    intro i j hij
+    by_contra hne
+    have h1 := hwd i.succ j.succ
+    rw [h _ _ (fun e => hne (Fin.succ_injective _ e))] at h1
+    simp only at hij; rw [hij] at h1
+    have h2 : dot (w j.succ) (w j.succ) = 5 := by
+      unfold dot; rw [show (5 : ℤ) = ∑ _k : Fin 5, (1 : ℤ) by simp]
+      refine Finset.sum_congr rfl fun k _ => ?_
+      rcases hsign j.succ k with c | c <;> simp [c]
+    omega
+  refine no_simplex_five' (Finset.univ.image fun i : Fin 5 => w i.succ) ?_ ?_
+  · rw [Finset.mem_powersetCard]
+    refine ⟨?_, ?_⟩
+    · intro x hx; rw [Finset.mem_image] at hx; obtain ⟨i, -, rfl⟩ := hx
+      exact List.mem_toFinset.2 (hmem i)
+    · rw [Finset.card_image_of_injective _ hinj]; simp
+  · intro a ha b hb hab
+    rw [Finset.mem_image] at ha hb; obtain ⟨i, -, rfl⟩ := ha; obtain ⟨j, -, rfl⟩ := hb
+    have hij : i ≠ j := fun e => hab (by rw [e])
+    rw [hwd]; exact h _ _ (fun e => hij (Fin.succ_injective _ e))
 
 def simplex3 : Fin 4 → Fin 3 → ℤ := ![![1, 1, 1], ![1, -1, -1], ![-1, 1, -1], ![-1, -1, 1]]
 
