@@ -69,3 +69,20 @@ rendered in Blender Cycles (scripts/fig_blender.py, 1400 px, 96 samples), laid o
 (scripts/fig_compose.py). Colours: regular tetrahedra red (the agreed tetrahedron colour); TO, RD, cube sand/slate and the four
 hexagon classes and kagome triangles neutral labels (said in the captions). One edge thickness throughout each panel.
 The corner panel is viewed down the corner's own axis (the four hexagon centres repeat by a quarter turn and flip about it).
+
+## Pyrochlore heptahedra in the icosahedral network, reading 2: by cells (DICTO 14 Dec: "now wondering if pyrochlore heptahedra could form icosahedral networks"; "2 first and then 1")
+Exact, three steps, each with a failing control:
+1. scripts/hepta_contacts.py: inside a cone the heptahedra touch exactly as the fcc lattice: 6 by face patches (offsets +-e_i,
+   triangle in pentagon) and 6 by edges (+-(e_i - e_j)); no corner-only contacts. (Control: cut at |n| + 5/2 FAILs.)
+2. scripts/hepta_pyro_cone.py: inside a cone exactly 8 selections (unions of classes n mod 2) are pyrochlores: 4 complementary
+   pairs; each pair splits all the cone's heptahedra into two pyrochlores (as the RDs). In each tetrahedron of heptahedra one piece
+   meets three by faces, or the contacts mix faces and edges.
+3. scripts/hepta_pyro_net2.py (L = 5, 1120 heptahedra): every axis O-X has the frame vector (2/3)X in all its cones, so across a wall
+   both cones use the same wall coordinates: pieces facing each other touch face to face (the wall glues two mirror-image halves).
+   Spot check of 12 cross-cone pairs by exact geometry (cuboctahedral network, rationals): 0 mismatches. The contact graph is the same
+   for the cuboctahedral and icosahedral networks. A heptahedron touches 12 others inside a cone, 14 on a wall, 16 on an axis, 18 at the
+   centre. Exhaustive search over the 8^20 cone choices: NO choice makes the whole network a pyrochlore, also not when the
+   heptahedra within 2 steps of the centre are excused; failures at walls and axes far out. (Control: the same search on the inside
+   heptahedra only finds solutions.)
+Answer: possible inside every cone (two pyrochlores per cone); impossible across the walls, in the cuboctahedral and the icosahedral
+network alike, because each wall is a mirror twin in which the facing heptahedra touch by whole faces (14 contacts, not 12).
