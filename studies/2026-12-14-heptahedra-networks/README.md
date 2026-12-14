@@ -1,0 +1,51 @@
+# The DICTO-Heptahedra networks: lattice, sectors, seams (14 Dec 2026)
+
+With Claude (Anthropic). Computation on the compute host. DICTO 14 Dec: the networks "fill space infinitely but are subtly
+different to each other because of parent solid. Are they similar to or equivalent to lattices ... spherical lattices perhaps as the
+longest lines always point to or away from epicentres ... is it possible that other families of solids exist within the networks?"
+
+**Known, new, question.** Known: #126 Theorem 7 and #130 Proposition 3 (the shell build over the cones of any convex solid fills
+space; cone part in Lean). New here: what that build is, as a lattice. Question: are the networks lattices, and what makes the five
+differ?
+
+## Results (scripts/frames.py, scripts/seams.py, depth 3, FINAL ok; numeric 1e-9, exact form to follow)
+
+1. **Each sector is the cube grid.** In a cone (O, X, Y, Z) take the frame a = (2/3)(X − O), b, c likewise. Every network piece
+   is a unit cube of the positive octant cut by its hexagonal plane u + v + w = s + 3/2 (s = the cube's corner sum): the DICTO
+   Heptahedron is the lower half, the window piece the upper half. Checked on all 1140 + 380 + 456 + 76 + 152 pieces of the
+   shell build (D, I, C, T, O): every one is such a half-cube (#126's half-cube form, Lean M1, here per cone).
+2. **Concentric shells of the parent.** The hexagonal planes are parallel to the parent's faces: the hexagons of corner sum s lie
+   on the parent scaled by 1 + 2s/3, the grid points of sum d on the parent scaled by 2d/3, forming the frequency-d subdivision
+   of its faces. Scale 1 for the icosahedron: 20 hexagons round 12 pentagonal pits (DICTO's twenty-hexagon sphere).
+3. **Walls meet face to face.** Neighbouring cones share two corners, hence two frame vectors; on the wall both sides show the
+   same squares cut by the same lines (all 174 walls checked).
+4. **The longest lines** are the grid lines: straight lines of edges parallel to a sector's corner rays. Those through the
+   centre (the spines) are the lines where sectors meet. Elsewhere the lines are parallel to the spines, not through the centre.
+5. **Seams: what differs between the five** (scripts/seams.py). Wall between (O,X,Y,Z) and (O,X,Y,Z'): the grid continues iff
+   Z' = −Z + pX + qY with p, q whole numbers; the hexagonal planes bend unless both cones lie over one flat face.
+
+   | parent | sectors | walls where the grid continues | walls where the grid breaks | bend of the hexagonal planes |
+   |---|---|---|---|---|
+   | tetrahedron | 4 | all 6 | none | 70.53° at every wall |
+   | octahedron | 8 | all 12 | none | 70.53° at every wall |
+   | cube | 24 cones = 6 face sectors | 24 (inside faces, flat) | 12 (cube edges) | 90° at the edges |
+   | icosahedron | 20 | none | all 30 | 41.81° at every wall |
+   | dodecahedron | 60 cones, 12 faces | none | 60 inside faces (flat) + 30 edges | 63.43° at the edges |
+
+   So: **T and O are one lattice** (one global grid of parallelepipeds), cut in 4 or 8 directions by sector. **C** is six lattice
+   regions (one pyramid per face) joined at the 12 edges. **I** is twenty lattice sectors, all walls seams: a twinned lattice
+   (like the 20 fcc tetrahedra of an icosahedral twinned particle; prior art to check). **D** breaks its grid even inside a face
+   (the pentagon is golden, not a lattice), with flat planes there: 60 sectors.
+
+Answer to the question: none of the networks is one periodic tiling (the hexagonal cuts change direction from sector to sector);
+T and O carry one lattice of points; C, I, D are twinned lattices, the parent fixing the number of sectors, where the grid breaks,
+and the bend.
+
+## Next (decisions given to DICTO 14 Dec)
+
+- Exact form of results 1-5 (sympy, Q(√5)); Lean: the per-cone frame is already #126's cone part.
+- Prior art before any claim: twinned particles (Ino 1969, Marks, Mackay 1962), geodesic subdivision / Goldberg polyhedra (Goldberg
+  1937), Caspar-Klug.
+- The shells as faceted spheres: the hexagon pattern on the scale 1 + 2s/3 copy for s = 1, 2, 3 of the icosahedron (20, 60, 120,
+  200 hexagons round 12 pentagonal pits?) against Goldberg polyhedra.
+- Families inside: convex unions of 2-6 pieces of the half-cube grid, mapped to each sector.
