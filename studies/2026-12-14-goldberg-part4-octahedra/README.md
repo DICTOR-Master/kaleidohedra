@@ -1,0 +1,71 @@
+# Goldberg Revisited, Part IV: the octahedra (preparation, 14 Dec 2026)
+
+Source: M. Goldberg, "On the space-filling octahedra", Geom. Dedicata 10 (1981) 323-335, doi:10.1007/BF01447431 (DICTO's PDF,
+all 13 pages read 14 Dec 2026). With Claude (Anthropic).
+
+## What Goldberg gives
+
+Sections 2-7 construct the pieces; Section 8 explains the Federico number and the face and vertex formulas; Section 9 tabulates
+the octahedra with a drawing each. Abstract: "The number of types is found to be at least 49." He notes the classes are not
+mutually exclusive and "it is not known if the list is complete". Of the 257 types of octahedra, 26 occur among his space-fillers;
+F54 (hexagonal prism) is the most common.
+
+| Symbol(s) | Construction (Goldberg's words, short) | F | E | faces-vertices |
+|---|---|---|---|---|
+| 8-I, 8-II, 8-III | right or inclined prisms over the three plane-filling hexagon types (Reinhardt; Kershner [9]) | 54 | 18 | 2060-(12) |
+| 8-I-s, 8-II-s, 8-III-s | halves of prisms over symmetric hexagons (truncated prisms) | 54 | 18 | 2060-(12) |
+| 8-I-s-0, 8-II-s-0, 8-III-s-0 | the same, shortest lateral edge reduced to zero | 74 | 17 | 2042-1(10) |
+| 8-I-1, 8-I-2 | 1/6 and 1/3 of the uniformly sliced inclined prism of regular section (Fig. 1); the third segment is 8-I-s | 54 | 18 | 2060-(12) |
+| 8-I-1-0, 8-I-2-0 | the same, shortest edge reduced to zero (text only, Section 2; not in the table) | | | |
+| 8-IV | ungulated hexagonal prism, 1/2 of a symmetric hexagonal prism cut through its centre | 52 | 18 | 2222-(12) |
+| 8-V | deformed equilateral octahedron: two square pyramids of the cube, stretched along x = y = z (Fig. 2) | 300 | 12 | 8-60 |
+| 8-VI | gabled rhombohedron (rhombohedra slab grooved on both sides, Fig. 3) | 58 | 18 | 440-(12) |
+| 8-VI-0 | reduced gabled rhombohedron (four lateral edges to zero) | 287 | 14 | 44-44 |
+| 8-VII-1, -2, -3 | 1/2 of the nine-faced capped cube, double cube, half-cube (Stein's star clusters [11]) | 236 | 15 | 143-36 |
+| 8-VIII | 1/2 of the double bee-cell | 137 | 16 | 1052-28 |
+| 8-IX | 1/2 of the 12-faced rectangular honeycomb cell | 54 | 18 | 2060-(12) |
+| 8-X | 1/4 of the ten-of-diamonds | 133 | 16 | 1052-109 |
+| 8-XI | 1/2 of the ten-of-diamonds | 222 | 15 | 143-117 |
+| 8-XII | 1/4 of the 12-faced pencil cube | 282 | 14 | 44-44 |
+| 8-XIII | 1/4 of the rhombic dodecahedron | 233 | 15 | 143-36 |
+| 8-XIV | 1/3 of the 13-faced triangular prism honeycomb | 136 | 16 | 1052-28 |
+| 8-XV | 1/4 of the square honeycomb, cut through hexagons (1/4 of truncated octahedron 14-I) | 80 | 17 | 1232-1(10) |
+| 8-XVI | 1/4 of the square honeycomb, cut through edges (1/6 of 14-I) | 117 | 16 | 1214-28 |
+| 8-XVII | 1/4 of the square honeycomb, cut through quadrilaterals and hexagons | 55 | 18 | 1412-(12) |
+| 8-XVIII, 8-XIX, 8-XXXI | 1/6 of the truncated octahedron 14-I | 117, 58, 171 | 16, 18, 16 | 1214-28, 440-(12), 161-28 |
+| 8-XX | 1/2 of the 12-faced space-filler 12-V | 54 | 18 | 2060-(12) |
+| 8-XXI, 8-XXII, 8-XXIII | joins of two 7-XXVII, 7-XXVIII, 7-XXIX of different heights | 271 | 14 | 125-44 |
+| 8-XXI-1, 8-XXII-1, 8-XXIII-1 | the same with a prism inserted | 137 | 16 | 1052-28 |
+| 8-XXIV | 1/8 of the square prism: slices off top and bottom of 7-XXVII | 66 | 17 | 2204-1(10) |
+| 8-XXV | 1/12 of the hexagonal prism: slices off 7-XXVIII | 66 | 17 | 2204-1(10) |
+| 8-XXVI | 1/6 of the triangular prism: slices off 7-XXIX | 66 | 17 | 2204-1(10) |
+| 8-XXVII | 1/6 of a hexagonal prism cut from the triangular prism of six 7-XXIX; 1/6 of 14-I | 95 | 17 | 341-1(10) |
+| 8-XXVII-0 | the bottom prism of 8-XXVII removed | 206 | 15 | 224-36 |
+| 8-XXVIII | 1/2 of the symmetric pentagonal prism (ungulated) | 46 | 18 | 11213-(12) |
+| 8-XXIX | 1/2 of the deformed equilateral octahedron 8-V | 191 | 15 | 1034-36 |
+| 8-XXX | 1/4 of the regular hexagonal prism | 50 | 18 | 3113-(12) |
+| 8-XXXII | 1/3 of the nine-faced space-filler, 1/12 of the 16-faced space-filler (16-I) | 235 | 15 | 143-36 |
+| 8-XXXIII, 8-XXXIV | 1/4 of the 16-faced space-filler, two divisions | 215, 265 | 15, 14 | 224-36, 125-44 |
+| 8-XXXV | 1/2 of the pencil cube | 299 | 13 | 26-52 |
+| 8-XXXVI | 1/4 of the 16-faced space-filler; 1/2 of the 11-faced space-filler | 105 | 16 | 2024-28 |
+
+Also new in this paper: the heptahedron **7-XXXVI** (Section 5: 1/3 of the nine-faced quarter of the 16-faced space-filler, the
+cutting planes containing edges of the nine-faced piece), "F36, 13 edges, 52-36". It is not in the 1978 heptahedra table, so not in
+Part III (#135).
+
+## Checks of the printed numbers (scripts/table_check.py)
+
+Every octahedron row is consistent: 8 faces, 2E = sum of face sides = sum of vertex degrees, V = E - 6. The one inconsistent entry
+is 7-XXXVI: with 13 edges a heptahedron has 8 vertices and degree sum 26, but the printed vertex formula 36 gives 9 vertices and
+degree sum 30 (26 would fit). To settle from the solid itself once it is rebuilt.
+
+Also noted from the text: (1) the symbol 8-VI-0 is used twice, in Section 4 (the reduced gabled rhombohedron, as in the table) and in
+Section 6 (the fusion of two triangular-prism slabs); (2) 8-I-1-0 and 8-I-2-0 are named in Section 2 but have no table row;
+(3) the abstract's "at least 49" types is to be compared with the symbols listed (to be counted with the classes settled).
+
+## Routes from Parts I-III (to be confirmed class by class)
+
+Prisms over plane-filling hexagons (8-I to 8-III, right and inclined) and their halves: the prism route of Part II/III. Fractions of a
+known space-filler (8-VII, 8-VIII, 8-IX, 8-X to 8-XX, 8-XXIV to 8-XXXVI): the covering/half routes, the pieces being congruent parts
+of a cell already proved to tile. Joins (8-XXI to 8-XXIII and -1): from the Part III heptahedra 7-XXVII to 7-XXIX. 8-V and 8-VI: lattice
+tilings (one-parameter family; slab grooving).
