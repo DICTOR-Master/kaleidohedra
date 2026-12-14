@@ -26,3 +26,20 @@ The TO's hexagons and the pyrochlore's hexagonal rings are the same size (side o
 orientations. scripts/hex_match.py (exact, every placement of the TO on the octet grid): a TO can lie with at most ONE of its
 eight hexagons on a pyrochlore hexagon. Half the placements of the TO honeycomb achieve this for every TO at once: each TO then
 shares one hexagon, 9 of its 36 edges and 12 of its 24 corners with the pyrochlore; the other half share nothing.
+
+## Paper plan (DICTO 14 Dec: "a paper on TO-Pyrochlore... reason before code"; "starting off with the node realization of three shared networks")
+Arc: one octet node realizes the three networks (octet, pyrochlore, TO; 2026-12-13-octet-node-structures) -> TO honeycomb = four
+diamond nets of hexagon links, its hexagons = four pyrochlores, the five-TO cluster as unit -> hexagon match (at most one per TO)
+and the super octet (impossible at strut scale, open larger).
+
+## Prior art: sources checked (14 Dec, web search snippets; each to be opened before citing)
+- Pyrochlore points = midpoints of diamond bonds; pyrochlore = line graph (medial lattice) of diamond: arXiv 1108.3792 (kagome/
+  diamond generalisations), arXiv 2310.17607. Spinel picture classical. -> credit, not ours.
+- Diamond sites lie on a bcc grid (all-even / all-odd coordinates in units a/4): standard. -> credit.
+- TO honeycomb (bitruncated cubic) = Voronoi of bcc; its hexagons carry the Petrie-Coxeter skew polyhedron {6,4|4} (muoctahedron;
+  Coxeter 1937; arXiv 1610.03168 says it consists of the hexagons of the TO tessellation). Nearest known structure: to compare with
+  our four-diamond / four-pyrochlore split before any claim.
+- Eppstein, "Isometric diamond subgraphs" (Graph Drawing 2009): to open (diamond subgraphs of lattices).
+- Space-frame connectors (US 4,869,041; 5,448,868; 4,711,062; 4,792,319): octet only; none builds pyrochlore and TO with one node.
+NOT FOUND: the TO honeycomb split into four diamond nets by hexagon links with its hexagon centres as four pyrochlores; a TO-pyrochlore
+network; one node building octet + pyrochlore + TO.
