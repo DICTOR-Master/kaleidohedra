@@ -168,6 +168,15 @@ is a whole number only at t = 1 in [1, phi]. So: the lattice of points continues
 starts, all 30 walls become seams at once, and stay so to the icosahedron, where k = −1 again (the walls become mirror planes).
 No stage in between reconnects.
 
+## Lean: the seams (lean/Seams.lean; host project dicto-heptahedra, module DictoHeptahedra.Seams; 14 Dec)
+
+SameLattice X Y Z Z' (Z' = iX + jY − Z, whole i, j: the lattices are equal) for tetrahedron, octahedron, cube in-face, cuboctahedron
+(square and triangle-square walls); Seam X Y Z Z' (no whole i, j, k with Z' = iX + jY + kZ) for cube edge, dodecahedron in-face and
+edge (irrationality of sqrt5), jitterbug square and edge walls for every t > 1, icosahedron (= jitterbug at t = phi > 1). One wall per
+kind; the others by the symmetry group (paper). 11 theorems, axioms propext, Classical.choice, Quot.sound; no sorry, no
+native_decide (lean/SeamsCheck.lean). Negative control lean/SeamsNeg.lean (Seam at the cuboctahedron): fails, as it must (1 < 1).
+Next Lean milestone: the families proposition (piece or box).
+
 ## Papers (DICTO 14 Dec: "just this study for now ... 1 definitely.. and the rest as appropriate")
 
 Paper 1 (decided): the DICTO-Heptahedra networks are twinned lattices (seam classification + results 1-5 + shell surfaces). As

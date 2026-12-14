@@ -16,7 +16,9 @@ for F, G in itertools.combinations(faces, 2):
     if len(sh) != 2: continue
     nw += 1; X, Y = V[sh[0]], V[sh[1]]; Z = V[(set(F) - set(sh)).pop()]; Z2 = V[(set(G) - set(sh)).pop()]
     c = sp.Matrix.hstack(X, Y, Z).LUsolve(Z2).applyfunc(sp.simplify)     # Z' = iX + jY + kZ
-    key = f"(i, j, k) = ({c[0]}, {c[1]}, {c[2]})"; kinds[key] = kinds.get(key, 0) + 1; exprs |= set(c)
+    key = f"(i, j, k) = ({c[0]}, {c[1]}, {c[2]})"
+    if key not in kinds: print('  REP', key, 'X', list(X), 'Y', list(Y), 'Z', list(Z), "Z'", list(Z2))
+    kinds[key] = kinds.get(key, 0) + 1; exprs |= set(c)
     at1.append(all(sp.simplify(x.subs(t, 1)).is_integer for x in c))
     atphi.append(all(sp.nsimplify(sp.simplify(x.subs(t, f))).is_integer for x in c))
 for k, v in kinds.items(): print(f"  {v} walls: {k}")
