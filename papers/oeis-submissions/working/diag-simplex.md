@@ -76,5 +76,6 @@ CREDIT note for the comments: every case follows from classical results (parity;
 
 ## 6. Status
 14 Dec 2026: DICTO "yes, but we need to get good references"; data and references supplied; waiting for a queue slot.
-CAUTION for DICTO: the sequence is simple (closed form from classical facts); editors may judge it close to A124505. Its
-  distinct content: the MAXIMUM (2 for n = 4k+1, 1 for even n), not the count.
+STANDING (DICTO 14 Dec): a new, infinite sequence whose every term is explained: 1 for even n (parity, all n),
+  2 for n = 4k+1 (odd distance, all n), n+1 for n = 4k+3 (Hadamard; certain to n = 663; beyond, exactly the Hadamard
+  conjecture: the first open term is a(667)). Distinct from A124505 (a count of simplices): this is the maximum.
