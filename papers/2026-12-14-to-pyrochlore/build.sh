@@ -20,5 +20,5 @@ R=${PRINT_DIR:-kaleidohedra-papers}
 OUT=DRAFT-to-pyrochlore.pdf
 rsync -a --delete --exclude '*.pdf' --exclude 'CHECKLIST.md' ./ $H:$R/$D/
 rsync -a ../paper.css ../dicto-logo.png ../print.mjs ../figcheck.mjs $H:$R/
-ssh $H "cd ~/$R && node figcheck.mjs $D && LIGHT_DPI=${LIGHT_DPI:-150} node print.mjs $D $OUT \"The Heptahedra Networks\" draft"
+ssh $H "cd ~/$R && node figcheck.mjs $D && LIGHT_DPI=${LIGHT_DPI:-150} node print.mjs $D $OUT \"The TO-Pyrochlore Network\" draft"
 rsync -a $H:$R/$D/$OUT ./
