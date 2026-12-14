@@ -177,6 +177,16 @@ kind; the others by the symmetry group (paper). 11 theorems, axioms propext, Cla
 native_decide (lean/SeamsCheck.lean). Negative control lean/SeamsNeg.lean (Seam at the cuboctahedron): fails, as it must (1 < 1).
 Next Lean milestone: the families proposition (piece or box).
 
+## The anti-Mackay shell (item 3; reasoning, exact; corroborated by the shell surfaces)
+
+Mackay's anti-Mackay shell (one outer shell in hcp stacking, ABCABCB; attributed via Canestrari-Nelli-Ferrando 2025) is a stacking
+change across a layer parallel to the faces. In the networks it would be a flat seam on a plane σ = u + v + w = c in a sector.
+**Impossible (exact scope: flat seams parallel to the parent's faces, made of whole pieces):** every such plane meets the interior of
+a piece. If |n| < c < |n| + 3/2 for a cube n of the sector it crosses the heptahedron H_n; if |n| + 3/2 < c < |n| + 3, the window W_n;
+if c = |n| + 3/2, take a cube m of the sector with |m| = |n| + 1: c = |m| + 1/2 crosses H_m. (Corroborated: the shell surfaces
+σ = s + 3/2 carry triangles, which are sections through pieces.) So the anti-Mackay termination has no counterpart by whole cells;
+this separates the networks from Mackay's packing. Open (not pursued unless DICTO asks): stepped seams.
+
 ## Papers (DICTO 14 Dec: "just this study for now ... 1 definitely.. and the rest as appropriate")
 
 Paper 1 (decided): the DICTO-Heptahedra networks are twinned lattices (seam classification + results 1-5 + shell surfaces). As
@@ -198,7 +208,7 @@ lattice in one, fully twinned in the other, turned into each other by Fuller's m
 5. Shell surfaces: twenty hexagons and twelve pentagons at scale 1 (DICTO's twenty-hexagon sphere), kagome shells after, Goldberg
    counts but not Goldberg polyhedra.
 6. Prestige: no other families inside a sector (Proposition: piece or box), so the networks are exactly twinned lattices of one cell.
-7. (If clean) the anti-Mackay shell as a face-parallel seam.
+7. The anti-Mackay shell has no counterpart by whole cells (every face-parallel plane cuts pieces): where the networks differ from Mackay.
 8. Lean: what is machine-checked; prior art and sources checked; contributions (Winston close).
 
 ## Next (decisions given to DICTO 14 Dec)
