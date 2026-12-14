@@ -41,6 +41,23 @@ Answer to the question: none of the networks is one periodic tiling (the hexagon
 T and O carry one lattice of points; C, I, D are twinned lattices, the parent fixing the number of sectors, where the grid breaks,
 and the bend.
 
+## Exact seams (scripts/seams_exact.py, sympy in Q(√5), one wall per kind, FINAL ok)
+
+Z + Z' = pX + qY: tetrahedron (p, q) = (−1, −1), octahedron (0, 0), cube in-face (2, 0): whole numbers, the grid continues;
+cube edge (1/2, 1/2), icosahedron (1/φ, 1/φ), dodecahedron in-face (5/2 − √5/2, 1/φ), dodecahedron edge (1/2 + √5/10, twice):
+the grid breaks. cos(bend) = 1/3 (T, O), 0 (cube edge), √5/3 (I), 1/√5 (D edge), 1 (in-face walls of C and D).
+
+## Shell surfaces (scripts/shell_surfaces.py, s = 0..3, FINAL ok: Euler 2 every shell, every edge paired)
+
+The shell at scale 1 + 2s/3 is cut into hexagons (real faces: heptahedron / window) and triangles (sections through pieces), the
+kagome pattern on each face. Icosahedron: hexagons 20, 60, 120, 200 = 20 T(s+1); triangles 60, 140, 260, 420; 12 five-valent
+vertices; hexagons share edges only across the icosahedron's edges (30(s+1) such edges). s = 0 is the truncated icosahedron with each
+pentagon cut into five triangles (DICTO's twenty-hexagon sphere). For s >= 1 the hexagon count equals that of the Goldberg polyhedron
+GP(s+1, 1) (T = s^2 + 3s + 3, hexagons 10(T − 1)), but the shells are not Goldberg polyhedra: within a face the hexagons are kept apart
+by triangles, and the shells keep the full mirror symmetry while GP(s+1, 1) is chiral for s >= 1. The same holds per parent:
+D 60 T(s+1) hexagons (12 five-valent and 20 six-valent vertices), C 24 T(s+1) (8 six-valent), T 4 T(s+1) (4 three-valent),
+O 8 T(s+1) (all four-valent).
+
 ## Next (decisions given to DICTO 14 Dec)
 
 - Exact form of results 1-5 (sympy, Q(√5)); Lean: the per-cone frame is already #126's cone part.
