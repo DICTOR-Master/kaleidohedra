@@ -123,3 +123,14 @@ complementary cell round each AB TO centre has 16 faces, 12 pentagons + 4 hexago
 volume per AB site: they fill space exactly. Control: the same cut with the AB hexagon centres (16c) gives other cells. Known and
 credited: Frank & Kasper (the Z12/Z16 cells of C15). To search before citing: C15 as a foam beside Kelvin's TO foam and
 Weaire-Phelan (A15).
+
+## Prior art for the icosahedra / cells (searched 14 Dec)
+- Eppstein, Sullivan, Üngör, "Tiling space and slabs with acute tetrahedra", arXiv cs/0302027 (READ, p. 11): "the C15 structure arises
+  from the diamond lattice by adding selected circumcenters"; A15 = BCC lattice + circumcentres of the black Delaunay tetrahedra;
+  Fig. 12 the Voronoi cells of A15, Z, C15. -> credit: C15 from a diamond plus added points is theirs (and Frank-Kasper's); ours is the
+  reading inside the TO honeycomb: diamond = one diamond net of TO centres, added points = hexagon centres of the complementary pairing.
+- Frank & Kasper (1958-59); Laves; Voronoi indices Z12 (0,0,0,0,12,0), Z16 (0,0,0,0,12,4): arXiv 2103.09514 (LaCA) - to cite the originals.
+- Foams: Kusner & Sullivan, Forma 11 (1996) 233-242 (C15 foam costs more than Kelvin's; to open); "Quasicrystalline three-dimensional
+  foams" arXiv 1610.09286 (Kelvin, Weaire-Phelan, C15 foams from weighted Voronoi of BCC, A15, C15; to open); Kraynik's
+  "Friauf-Laves" foam (report only).
+NOT FOUND: C15 located in the TO (Kelvin) honeycomb as TO centres of one diamond net + hexagon centres of the complementary pairing.
