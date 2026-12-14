@@ -115,3 +115,11 @@ each corner; next neighbours at 24 and 27); 8 : 11 = the ideal C15 ratio. Contro
 make an icosahedron (8 faces).
 So the TO-pyrochlore holds the icosahedra: two of its four diamond / pyrochlore pairings together are MgCu2. Prior art to search:
 whether this placement in the TO honeycomb is stated (Frank-Kasper / Laves literature, bcc Voronoi).
+
+## The icosahedra as cells (DICTO 14 Dec: "how could they be cut to be actual cells, and what structure would the complementary cells be to fill space") scripts/c15_cells.py, exact
+Cut by nearness (Voronoi) of the C15 points in the TO honeycomb: the cell round each CD hexagon centre (centre of an icosahedron) is a
+12-faced cell of 12 pentagons (the icosahedron's dual, a distorted pentagonal dodecahedron, Frank-Kasper Z12), volume 14267/720; the
+complementary cell round each AB TO centre has 16 faces, 12 pentagons + 4 hexagons (Z16), volume 8773/360; 2 Z12 + 1 Z16 = 64 = the
+volume per AB site: they fill space exactly. Control: the same cut with the AB hexagon centres (16c) gives other cells. Known and
+credited: Frank & Kasper (the Z12/Z16 cells of C15). To search before citing: C15 as a foam beside Kelvin's TO foam and
+Weaire-Phelan (A15).
