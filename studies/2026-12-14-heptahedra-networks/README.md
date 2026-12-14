@@ -277,3 +277,8 @@ F*T(s+1), Euler 2, no unpaired edge), grid_points_exact.py (1, 13, 55, 147, 309)
 snub disphenoid in Q(t, s), [Q(t,s):Q] = 6). exact_fans.py: Q(sqrt5) arithmetic, exact Platonic fans, point keys. Controls fail as
 they should (wrong scale; windows to depth D; pentagonal bipyramid expected 0 seams). delta.py remains only as the source of the
 numerical solids whose face lists delta_exact.py then certifies. Paper build.sh refuses any cited non-figure script not *_exact.py.
+
+## DECIDED (DICTO's words; do not re-ask)
+- Title (DICTO 14 Dec 09:47 JST "a twin lattice icosahedral and cuboctahedral seems significant"; 10:37 JST "should it not mention the 6D
+  shadow aspect"): "The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions", subtitle
+  "Cuboctahedral and Icosahedral: Seams, Shells and Families". Paper #136. "read okay" 14 Dec 14:3x JST; Fable review before release.
