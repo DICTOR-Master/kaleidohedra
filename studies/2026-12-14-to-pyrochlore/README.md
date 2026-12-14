@@ -11,3 +11,11 @@ sharing). The TO honeycomb holds two such networks, interpenetrating, joined to 
 Known and used: the pyrochlore points are the midpoints of the bonds of a diamond net (spinel: diamond A sites, pyrochlore B sites).
 
 Super octet "made of the two": definition awaited from DICTO.
+
+## Reading 2 (DICTO: "2 and or something else"): TO frame and pyrochlore frame on one octet grid, laid together
+
+scripts/super_octet.py (exact integers, one octet strut): the TO honeycomb frame alone has 4 struts at every node (also when only
+the TOs of one diamond net are kept: every TO edge is shared by three TOs, one of them always in the net). Adding a pyrochlore of
+octet struts gives nodes of 4, 6 and 8 struts, never the 12 of the octet truss: at the strut's own scale the union is not an octet
+truss. Adding the pyrochlore of the hexagon centres (each edge two struts, straight through a middle node) gives 2, 4 and 6.
+Open: an octet truss at a LARGER scale inside the union; needs DICTO's choice of which points are its nodes.
