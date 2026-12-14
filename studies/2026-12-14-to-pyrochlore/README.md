@@ -293,3 +293,9 @@ mostly confirmation. Verdict: low novelty; at most a short credited section in t
   #137's Lean entry with the honeycomb classification (no separate entry, no new repo). Main theorem = ours (classification +
   n-dimensional diamond-node law); classical lemmas credited inside (parity; odd distances; n+1 bound; Schoenberg/Hadamard).
   OEIS entry links #137.
+- SOURCES CHECK, item 2 (7D), 14 Dec: hyperdiamonds exist in EVERY dimension d (d+1 bond vectors at cos -1/d; Z^n split by
+  parity, odd half shifted; 8D hyperdiamond = E8, Conway-Sloane; arXiv 0907.3774, 0812.0332; cp4space 'Diamonds' 2018;
+  Baez week247; Nebe lattice catalogue E7*). Ours differs: bonds ALONG THE CUBE'S DIAGONALS, possible only for Hadamard orders.
+  In 7D our 8 vectors = the binary simplex code [7,3,4] (8 words pairwise at distance 4 = (7+1)/2), dual of the Hamming code,
+  whose Construction A gives the E7 family (MacWilliams-Sloane; Conway-Sloane): KNOWN territory, credit. Verdict: no 7D
+  honeycomb build now; one credited paragraph in #137 ("in 7D the nodes are the simplex code / E7 family").
