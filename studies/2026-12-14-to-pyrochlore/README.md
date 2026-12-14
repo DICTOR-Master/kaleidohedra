@@ -134,3 +134,10 @@ Weaire-Phelan (A15).
   foams" arXiv 1610.09286 (Kelvin, Weaire-Phelan, C15 foams from weighted Voronoi of BCC, A15, C15; to open); Kraynik's
   "Friauf-Laves" foam (report only).
 NOT FOUND: C15 located in the TO (Kelvin) honeycomb as TO centres of one diamond net + hexagon centres of the complementary pairing.
+
+## Point 4 proved by a complete check (hex_match.py)
+Both the TO honeycomb and the pyrochlore are invariant under the cube's symmetries about a common point, so only translations matter.
+A TO corner (doubled coordinates perms(0, +-2, +-4) + t) can be a pyrochlore point (all-odd coordinates) only if t is all-odd; the
+pyrochlore repeats with period 8 in each coordinate, so t in {1,3,5,7}^3 = 64 cases cover every placement. hex_match.py tests all 64:
+32 give exactly one TO hexagon on a pyrochlore ring for every TO, 32 give none. Hence: at most one, and the honeycomb placement with
+exactly one per TO exists. (Lean: a decidable statement over the 64 cases, to formalise with points 2-3.)
