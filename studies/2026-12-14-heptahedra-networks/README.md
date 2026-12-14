@@ -285,3 +285,6 @@ numerical solids whose face lists delta_exact.py then certifies. Paper build.sh 
 - Cube <-> rhombic dodecahedron twin pair (Fable review finding 1, verified exactly 14 Dec: s=1 cube 24 continue/12 seams; 1<s<2 all
   36 seams; s=2 rhombic dodecahedron all 36 continue, cone det 4, body-centred cubic): DICTO 14 Dec "yes add to paper highly
   important finding" -> a result in #136 (section + Lean theorem) before release. Fable findings 2-10: rewording fixes, same pass.
+- DICTO 14 Dec: Lean scope: everything into the entry now except (a) Euler characteristic of the shells and (b) the smooth Fano
+  classification ("so it was euler and fanotypes to go on roadmap"; ROADMAP.md entry). DICTO: "maybe we can update this paper soon
+  with those roadmap entries added" -> a new version of #136 (Zenodo version + Palomar update) when (a)/(b) are done.
