@@ -39,8 +39,8 @@ FIGS['FIG-topy-octet-hex'] = ("The truncated octet: truncated octahedra and trun
     ('oct_hex_a', 'One diamond: TOs and TTs', 'linked through hexagons (teal), pulled apart'),
     ('oct_hex_b', 'A breathing pyrochlore', 'large tetrahedra round TOs, small round TTs'),
     ('oct_cage', 'A CO in every cage (DICTO)', 'at the centre of a pyrochlore void')])
-FIGS['FIG-topy-octet-tri'] = ("The truncated octet: cuboctahedra and truncated tetrahedra through triangles",
-   "The same reading through the triangles: a second diamond, a second breathing pyrochlore; TOs sit in its cages",
+FIGS['FIG-topy-octet-tri'] = ("The truncated octet through its triangles",
+   "COs (ivory) and TTs (slate): a second diamond and breathing pyrochlore; TOs sit in its cages",
    [('oct_tri_a', 'One diamond: COs and TTs', 'linked through triangles (teal), pulled apart'),
     ('oct_tri_b', 'A breathing pyrochlore', 'tetrahedra round COs and round TTs, edges 4 : 5')])
 logo = Image.open(LOGO).convert('RGBA')

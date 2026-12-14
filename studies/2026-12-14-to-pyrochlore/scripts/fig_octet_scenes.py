@@ -3,7 +3,7 @@ Exact integer geometry of tt_to_net.py: octet nodes n = 6*(even-sum integer poin
 n+(6,0,0) (corners +perms(+-4,+-2,0)), TT up/down at n+-(3,3,3) (corners: tetrahedron cut at a third). Faces from the hull of the
 corners; shared faces = common corners (equal edges, face to face). Splits: TO-TTup through hexagons, CO-TTup through triangles (the
 TTdown halves are the twin networks). Red = regular tetrahedra of shared-face centres (the agreed tetrahedron colour); TO sand, TT slate,
-CO pale grey-blue: neutral labels. Checks: every drawn tetrahedron regular; every cell of the split in the block has 4 links."""
+CO ivory: neutral labels. Checks: every drawn tetrahedron regular; every cell of the split in the block has 4 links."""
 import itertools, json, math, sys
 from fractions import Fraction as Fr
 OUT = sys.argv[1]
@@ -40,7 +40,7 @@ def cells(R):
             out.append((tag, t, sorted({tuple(a[i] + (b[i] - a[i]) // 3 for i in range(3)) for a in vs for b in vs if a != b})))
     return out
 ALL = [c for c in cells(3) if max(map(abs, c[1])) <= 15]
-SAND = (0.80, 0.68, 0.46); SLATE = (0.48, 0.55, 0.64); PALE = (0.74, 0.78, 0.82); RED = (0.80, 0.22, 0.14)
+SAND = (0.80, 0.68, 0.46); SLATE = (0.48, 0.55, 0.64); PALE = (0.92, 0.89, 0.80); RED = (0.80, 0.22, 0.14)
 COL = {'TO': SAND, 'TTu': SLATE, 'TTd': SLATE, 'CO': PALE}
 def poly(F, col, a=1.0, edge=True): return {'t': 'poly', 'faces': F, 'col': col, 'a': a, 'edge': edge}
 def tet(P): return poly([list(q) for q in itertools.combinations(P, 3)], RED)
@@ -82,7 +82,16 @@ for key, kind, gon in (('hex', 'TO', 6), ('tri', 'CO', 3)):
     sel, links, tets, good = split(kind, gon, 14); ok &= good
     P = [p for c in sel for p in c[2]]; s = fit(P)
     scenes[f'oct_{key}_a'] = {'objs': [poly(shrink(c, 0.70), COL[c[0]]) for c in sel] + [poly([f], (0.30, 0.72, 0.72)) for f in links], 'cam': camf(0), 'ctr': (0, 0, 0), 'scale': s}
-    scenes[f'oct_{key}_b'] = {'objs': [poly(faces(c[2]), COL[c[0]], 0.12) for c in sel] + [tet(t) for t in tets], 'cam': camf(0), 'ctr': (0, 0, 0), 'scale': s}
+    selb, _, tetsb, goodb = split(kind, gon, 10); ok &= goodb; sb = fit([p for c in selb for p in c[2]])
+    scenes[f'oct_{key}_b'] = {'objs': [poly(faces(c[2]), COL[c[0]], 0.12) for c in selb] + [tet(t) for t in tetsb], 'cam': camf(0), 'ctr': (0, 0, 0), 'scale': sb}
+    if key == 'hex':      # DICTO: "theres a co in the pyrochlore": one CO at the centre of a void, with every tetrahedron of the cage
+        cage = [t for t in tets if any(abs(sum(x * x for x in q) - 24) < 1e-9 for q in t)]
+        pts = {tuple(q) for t in cage for q in t if abs(sum(x * x for x in q) - 24) < 1e-9}
+        on = sorted(sum(1 for q in t if abs(sum(x * x for x in q) - 24) < 1e-9) for t in cage)
+        ok &= len(pts) == 12 and on == [2] * 6 + [3] * 4    # 6 large tetrahedra with an edge on the cage, 4 small with a face
+        co = next(c for c in ALL if c[0] == 'CO' and c[1] == (0, 0, 0))
+        scenes['oct_cage'] = {'objs': [poly(faces(co[2]), PALE)] + [tet(t) for t in cage], 'cam': camf(0), 'ctr': (0, 0, 0), 'scale': fit([q for t in cage for q in t], 1.18)}
+        print('cage: 12 points', len(pts), '; tetrahedra round the void', len(cage))
     print(key, 'cells', len(sel), 'links', len(links), 'tetrahedra', len(tets), 'regular, 4 links each:', good)
 json.dump(scenes, open(OUT, 'w')); print({k: len(v['objs']) for k, v in scenes.items()})
 print('FINAL ok' if ok else 'FINAL FAIL')

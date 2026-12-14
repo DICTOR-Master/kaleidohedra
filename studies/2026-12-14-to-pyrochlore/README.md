@@ -64,7 +64,7 @@ honeycomb." Discovered by J. F. Petrie (1926); Coxeter, Proc. London Math. Soc. 
 of {6,4|4} in four classes (four pyrochlores), one class of each at every vertex. Credit Petrie/Coxeter for the surface.
 
 ## Figures (14 Dec, DICTO: "nice gold standard fig/renders for this study")
-figures/FIG-topy-unit.png, FIG-topy-network.png, FIG-topy-four.png, FIG-topy-cube-rd.png. Scenes exact (scripts/fig_scenes.py),
+figures/FIG-topy-unit.png, FIG-topy-network.png, FIG-topy-four.png, FIG-topy-cube-rd.png; truncated octet (14 Dec): FIG-topy-octet-hex.png, FIG-topy-octet-tri.png (scripts/fig_octet_scenes.py, exact; checks: every red tetrahedron regular, 4 links per cell, cage = 6 large + 4 small tetrahedra). Scenes exact (scripts/fig_scenes.py),
 rendered in Blender Cycles (scripts/fig_blender.py, 1400 px, 96 samples), laid out in the #43 style with the DICTO mark
 (scripts/fig_compose.py). Colours: regular tetrahedra red (the agreed tetrahedron colour); TO, RD, cube sand/slate and the four
 hexagon classes and kagome triangles neutral labels (said in the captions). One edge thickness throughout each panel.
