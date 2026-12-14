@@ -86,3 +86,11 @@ Exact, three steps, each with a failing control:
    heptahedra only finds solutions.)
 Answer: possible inside every cone (two pyrochlores per cone); impossible across the walls, in the cuboctahedral and the icosahedral
 network alike, because each wall is a mirror twin in which the facing heptahedra touch by whole faces (14 contacts, not 12).
+
+## Reading 1: by faces, the heptahedra's hexagons (scripts/hepta_hexagons.py, exact, FINAL ok; control at height |n| + 1 FAILs)
+Each hexagon lies in its layer plane y0 + y1 + y2 = |n| + 3/2, so hexagons meet only within a layer: for offsets +-(e_i - e_j), at
+one corner; every corner is shared by exactly two hexagons; each hexagon meets 6; three meet mutually, four never. So each layer
+of a cone is the trihexagonal (kagome) tiling, the triangles being sections of the neighbouring pieces: the flat version, as with
+the cubes. No tetrahedra of hexagons, so no pyrochlore from the hexagons alone. On a wall the hexagon meets the wall in a whole
+edge, and the facing hexagon of the next cone has the same edge (same wall coordinates): across walls hexagons share edges, the
+mirror twin again.
