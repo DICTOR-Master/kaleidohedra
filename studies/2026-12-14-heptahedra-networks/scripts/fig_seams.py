@@ -7,28 +7,6 @@ counts T 0, O 0, C 12, I 30, D 90, t = 1: 0, t = 1.3: 30. Writes FIG-net-seams.p
 import sys; OUT = sys.argv[1]; sys.argv = sys.argv[:1]
 from netfig_common import *
 from PIL import ImageDraw
-def hullfaces(V):
-    return [idx for n, idx in faces(V)]
-def cones(V, split):
-    """triangular cones as corner triples: faces that are triangles as they are; other faces split from their centre (split='centre')
-    or, for the jitterbug, the given triples"""
-    out = []
-    for idx in hullfaces(V):
-        if len(idx) == 3: out.append([V[i] for i in idx])
-        else:
-            c = V[idx].mean(0)
-            for a in range(len(idx)): out.append([c, V[idx[a]], V[idx[(a + 1) % len(idx)]]])
-    return out
-def classify(C):
-    """walls between cones sharing two corners; returns list of (p, q, seam?)"""
-    key = lambda p: tuple(np.round(p, 7)); walls = []
-    for A, B in itertools.combinations(C, 2):
-        ka = {key(p): p for p in A}; kb = {key(p): p for p in B}; sh = set(ka) & set(kb)
-        if len(sh) != 2: continue
-        X, Y = [ka[k] for k in sh]; Z = [p for k, p in ka.items() if k not in sh][0]; Z2 = [p for k, p in kb.items() if k not in sh][0]
-        c = np.linalg.solve(np.array([X, Y, Z]).T, Z2)
-        walls.append((X, Y, not np.allclose(c, np.round(c), atol=1e-9)))
-    return walls
 s3 = 3 ** 0.5; P = PHI
 T = np.array([(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)], float)
 O = np.array([(1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)], float)

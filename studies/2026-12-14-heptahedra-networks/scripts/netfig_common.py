@@ -56,6 +56,40 @@ def cone_pieces(O, X, Y, Z, level, which='both'):
             out.append((V, kind))
     return out
 
+def hullfaces(V):
+    return [idx for n, idx in faces(V)]
+def cones(V, split):
+    """triangular cones as corner triples: faces that are triangles as they are; other faces split from their centre (split='centre')
+    or, for the jitterbug, the given triples"""
+    out = []
+    for idx in hullfaces(V):
+        if len(idx) == 3: out.append([V[i] for i in idx])
+        else:
+            c = V[idx].mean(0)
+            for a in range(len(idx)): out.append([c, V[idx[a]], V[idx[(a + 1) % len(idx)]]])
+    return out
+def classify(C):
+    """walls between cones sharing two corners; returns list of (p, q, seam?)"""
+    key = lambda p: tuple(np.round(p, 7)); walls = []
+    for A, B in itertools.combinations(C, 2):
+        ka = {key(p): p for p in A}; kb = {key(p): p for p in B}; sh = set(ka) & set(kb)
+        if len(sh) != 2: continue
+        X, Y = [ka[k] for k in sh]; Z = [p for k, p in ka.items() if k not in sh][0]; Z2 = [p for k, p in kb.items() if k not in sh][0]
+        c = np.linalg.solve(np.array([X, Y, Z]).T, Z2)
+        walls.append((X, Y, not np.allclose(c, np.round(c), atol=1e-9)))
+    return walls
+
+def draw_walls(V, C, R, lim, size, im):
+    """the parent's surface with its cone walls: grey where the lattice continues, dark red at seams (front faces only)"""
+    from PIL import ImageDraw
+    W = classify(C); dr = ImageDraw.Draw(im); FV = faces(V)
+    for X, Y, sm in sorted(W, key=lambda w: w[2]):
+        vis = any((R @ n)[2] > 1e-6 for n, idx in FV if abs(n @ X - n @ V[idx[0]]) < 1e-4 and abs(n @ Y - n @ V[idx[0]]) < 1e-4)
+        if not vis: continue
+        a = proj(R, lim, np.zeros(3), size, X); b = proj(R, lim, np.zeros(3), size, Y)
+        dr.line([a[:2], b[:2]], fill=SEAM if sm else CONT, width=9 if sm else 5)
+    return W
+
 def proj(R, lim, center, size, p):
     v = (np.asarray(p) - center) @ R.T
     return ((v[0] / lim + 1) * size / 2, (1 - v[1] / lim) * size / 2, v[2])
@@ -69,7 +103,7 @@ def sheet(cells, cols, title, cell=460, lab=62, out='out.png', note=None):
     for i, (im, t1, t2) in enumerate(cells):
         r, c = divmod(i, cols); x = 20 + c * cell; y = top + r * (cell + lab)
         if im is not None: cv.paste(im.resize((cell, cell), Image.LANCZOS), (x, y))
-        if t1: dr.text((x + 8, y + cell + 2), t1, fill=(30, 30, 30), font=font(18, True))
+        if t1: dr.text((x + 8, y + cell + 2), t1, fill=(30, 30, 30), font=font(16 if cell < 400 else 18, True))
         for li, t in enumerate((t2 or '').split('\n')[:2]): dr.text((x + 8, y + cell + 24 + 17 * li), t, fill=(80, 80, 80), font=font(15))
     lg = Image.open(LOGO).convert('RGBA'); lg.thumbnail((56, 56)); cv.paste(lg, (W - lg.width - 14, Hh - lg.height - 8), lg)
     dr.text((W - lg.width - 210, Hh - 34), 'DICTO · dictospheres.com', fill=(120, 110, 95), font=font(14))
