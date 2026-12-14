@@ -43,3 +43,13 @@ and the super octet (impossible at strut scale, open larger).
 - Space-frame connectors (US 4,869,041; 5,448,868; 4,711,062; 4,792,319): octet only; none builds pyrochlore and TO with one node.
 NOT FOUND: the TO honeycomb split into four diamond nets by hexagon links with its hexagon centres as four pyrochlores; a TO-pyrochlore
 network; one node building octet + pyrochlore + TO.
+
+## Cube and RD equivalents (DICTO 14 Dec: "maybe there is a cubic/RD equivalent of pyrochlore")
+scripts/cube_rd_analogue.py, exact, FINAL ok; controls (cubes without alternation; wrong pyrochlore basis) FAIL.
+- CUBE: cubes linked through the three faces round one corner (alternating corners by parity, as the TO's alternate hexagons)
+  form flat layers (x+y+z = 2k, 2k+1); each layer is the honeycomb net, and the shared-face centres form a kagome (two triangles
+  per point). The cube gives the flat version: honeycomb -> kagome, as the TO gives diamond -> pyrochlore.
+- RD: no four RD faces point to a regular tetrahedron, so no diamond net through faces. Instead the RD cells THEMSELVES form the
+  pyrochlore: RDs on the pyrochlore points share 6 of their 12 faces and form corner-sharing regular tetrahedra, each RD in two; the
+  other half of the RDs is a second pyrochlore; together all RDs (spinel 16c + 16d, to cite). As the TO honeycomb = two TO-pyrochlore
+  networks. This is the octet node's pyrochlore (6 of 12 ports) drawn as cells.
