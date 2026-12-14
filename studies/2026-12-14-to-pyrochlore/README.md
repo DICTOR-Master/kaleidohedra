@@ -263,3 +263,10 @@ KNOWN (credit, not ours): C15 MgCu2: Mg on cubic diamond, Cu on pyrochlore; C14 
 Laves predictions are textbook. NOT FOUND: a complete pass over the Frank-Kasper types asking which carry a diamond split by
 one face kind of their cells (our definition). Expected outcome: C15 and its intergrowths only (C14 lonsdaleite, A15 chains):
 mostly confirmation. Verdict: low novelty; at most a short credited section in the TO-pyrochlore paper.
+- CROSS-PROOF in n dimensions (DICTO 14 Dec "more cross-proofs ... 4D or even 6D"): hyper_diag.py, exhaustive exact search for
+  n+1 hypercube diagonals {+-1}^n with pairwise dot -1 (regular simplex = the diamond's tetrahedral node), n = 3..8. FOUND n = 3, 7;
+  none n = 4, 5, 6, 8. Both predictions agree on every n: PARITY (dot = n mod 2: even n impossible) and HADAMARD (exists iff a
+  Hadamard matrix of order n+1 exists; n = 5 is the case parity allows but none exists). Classical link (regular simplices in the
+  cube <-> Hadamard matrices) to credit, not ours. CONSEQUENCE: a body-diagonal diamond split is impossible in 4D and 6D; any 4D/6D
+  diamond analogue must use other link directions (e.g. the A_n hyperdiamond). Ties to #136 (icosahedral network = 6D cubic
+  lattice image): its 6D lattice cannot carry a body-diagonal split.
