@@ -137,6 +137,20 @@ Affine maps keep convexity, so in every sector of every parent the convex unions
 parallelepipeds of whole cells (cell = heptahedron + window). The k <= 6 enumeration agrees (control). In each sector: the only families inside are the piece itself and the parallelepipeds of whole cells
 (affine boxes). Across walls: boxes continue where the grid continues (T, O everywhere; C inside faces); elsewhere open.
 
+## Fuller's movement (scripts/jitterbug.py, exact, FINAL ok)
+
+**Proposition (same fan, same network).** If the cones of two convex parents correspond one to one with matching corners, the map
+that is linear on each cone (sending each cone's three corners to its partner's) carries the network of one onto the network of the
+other, piece to piece. Proof: by result 1 each sector is the cut cube grid in its cone's frame, and the linear map sends frame to
+frame; neighbouring cones share two corners, so the maps agree on the wall. So the network depends only on how the cones fit
+together; the geometry decides the stretch per sector and which walls are seams.
+
+Cuboctahedron with each square split by a diagonal so that every corner has five triangles (2 choices, a mirror pair = the two turns
+of Fuller's movement): 20 cones matching the icosahedron's. Seams: grid continues across all 30 walls, (p, q) = (1, 1) inside the
+squares (flat), (1, 0) or (0, 1) at the triangle-square edges (bend arccos(1/sqrt3) = 54.7356 deg). So the cuboctahedron network is
+ONE lattice, and the icosahedron network (all 30 walls seams) is its image under the cone-by-cone map: Fuller's movement takes a single
+lattice to a fully twinned one, piece for piece, the cell-level form of Mackay's "the whole assembly can be distorted" (p. 916).
+
 ## Papers (DICTO 14 Dec: "just this study for now ... 1 definitely.. and the rest as appropriate")
 
 Paper 1 (decided): the DICTO-Heptahedra networks are twinned lattices (seam classification + results 1-5 + shell surfaces). As
