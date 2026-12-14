@@ -247,9 +247,11 @@ pyrochlore network and its twin filling its voids.
   (triangles) at most 2 each; T-O: a slab tetrahedron has 3 octahedron links; a slab octahedron keeps 6 of its 8 face directions
   and slab_check.py (exact) finds no regular tetrahedron among them (control: full octet octahedron gives exactly the 2
   alternating sets). No split.
-  RESULT: diamond splits occur only in G1 alternated cubic (octet), G10 cantic (truncated octet), G28 bitruncated (Kelvin),
-  rectified cubic (CO-O); every other uniform honeycomb has none. Next: the 28-row table with each dual named, theorem stated
-  and checked against every row.
+  RESULT (CORRECTED 14 Dec, evening; the first RESULT line wrongly named only 4): diamond splits occur in 12 of the 13 Wythoff
+  honeycombs (every one but the cubic G22) and in none of the other 15. In all 12 the split runs through faces normal to the
+  3-fold axes (triangles or hexagons): G1, G5, G6, G7, G8, G9, G10, G20, G21, G25, G27, G28. LAW (holds on all 28 rows): a uniform
+  honeycomb has a diamond split by one face kind iff it has cubic symmetry with cells meeting across faces on the body diagonals.
+  Next: the 28-row table with each dual named; the law stated and checked against every row.
 
 ### Sources check, idea 1: close-packed (Frank-Kasper) structures (14 Dec, DICTO "start that sources check")
 Checked: own studies (2026-10-28-halves-physics: Laves stackings exact; 2026-12-05-residual-goldberg: C15 Z16 cell exact;
