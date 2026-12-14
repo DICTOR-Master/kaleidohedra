@@ -32,7 +32,8 @@ differ?
    | icosahedron | 20 | none | all 30 | 41.81° at every wall |
    | dodecahedron | 60 cones, 12 faces | none | 60 inside faces (flat) + 30 edges | 63.43° at the edges |
 
-   So: **T and O are one lattice** (one global grid of parallelepipeds), cut in 4 or 8 directions by sector. **C** is six lattice
+   So: **T and O carry one lattice of points** (O also one grid of cells: Z' = −Z, the cells continue; T's cells shear at every
+   wall), cut in 4 or 8 directions by sector. **C** is six lattice
    regions (one pyramid per face) joined at the 12 edges. **I** is twenty lattice sectors, all walls seams: a twinned lattice
    (like the 20 fcc tetrahedra of an icosahedral twinned particle; prior art to check). **D** breaks its grid even inside a face
    (the pentagon is golden, not a lattice), with flat planes there: 60 sectors.
@@ -147,15 +148,49 @@ together; the geometry decides the stretch per sector and which walls are seams.
 
 Cuboctahedron with each square split by a diagonal so that every corner has five triangles (2 choices, a mirror pair = the two turns
 of Fuller's movement): 20 cones matching the icosahedron's. Seams: grid continues across all 30 walls, (p, q) = (1, 1) inside the
-squares (flat), (1, 0) or (0, 1) at the triangle-square edges (bend arccos(1/sqrt3) = 54.7356 deg). So the cuboctahedron network is
-ONE lattice, and the icosahedron network (all 30 walls seams) is its image under the cone-by-cone map: Fuller's movement takes a single
+squares (flat), (1, 0) or (0, 1) at the triangle-square edges (bend arccos(1/sqrt3) = 54.7356 deg). So the cuboctahedron network carries
+ONE lattice of points (its cells shear at the walls), and the icosahedron network (all 30 walls seams) is its image under the cone-by-cone map: Fuller's movement takes a single
 lattice to a fully twinned one, piece for piece, the cell-level form of Mackay's "the whole assembly can be distorted" (p. 916).
+
+## Wording correction (14 Dec): points versus cells
+
+"The grid continues" (whole-number test) means the lattice POINTS of the two sectors are one lattice. The cells (parallelepipeds)
+continue only when Z' = −Z (octahedron only); otherwise they shear at the wall. General test (needed where walls are not mirror
+planes): Z' = iX + jY + kZ with i, j, k whole numbers; for the five regular parents every wall is a mirror, k = −1, and the table
+above stands.
+
+## Along the jitterbug (scripts/jitterbug_path.py, exact in t, FINAL ok)
+
+Fuller's jitterbug up to scale: corners (0, ±1, ±t) and cyclic shifts, t = 1 cuboctahedron, t = phi icosahedron; 20 triangles, five
+at a corner, throughout (one network by the Proposition). Wall coefficients: 6 walls (1/t, 1/t, −1); 13 walls ((t^3−1)/(t^3+1),
+2t/(t^3+1), −2t^2/(t^3+1)) up to order; 11 walls (1/t, (t^3−1)/(2t^2), −(t^3+1)/(2t^2)) up to order. Each kind has a coefficient that
+is a whole number only at t = 1 in [1, phi]. So: the lattice of points continues only at the cuboctahedron; as soon as the jitterbug
+starts, all 30 walls become seams at once, and stay so to the icosahedron, where k = −1 again (the walls become mirror planes).
+No stage in between reconnects.
 
 ## Papers (DICTO 14 Dec: "just this study for now ... 1 definitely.. and the rest as appropriate")
 
 Paper 1 (decided): the DICTO-Heptahedra networks are twinned lattices (seam classification + results 1-5 + shell surfaces). As
 appropriate: core-shape fact into #126 next version; families inside as a section of paper 1 unless a theorem of its own; twinned
 crystals as credited context after prior art; exact seams in Lean for a later Palomar entry.
+
+## Paper 1 outline (DICTO 14 Dec: "yes to all, a twin lattice icosahedral and cuboctahedral seems significant")
+
+Working line for the headline (DICTO's): the cuboctahedral and icosahedral networks are one twin lattice: the same network, single
+lattice in one, fully twinned in the other, turned into each other by Fuller's movement. One line per section:
+0. Known, new, question: #126 shells fill space; Mackay's icosahedral packing (1962) is called a distortion of close packing; question:
+   what are the networks as lattices, and what does the parent change?
+1. Pledge: Aristotle's pyramid (Cleo-Icos, #44) against Mackay's distorted tetrahedra: an exact solid where crystallography sees strain.
+2. Each sector is the cut cube grid (result 1, from #126 Thm 7 and the half-cube form); concentric parent shells (result 2); walls face
+   to face, not face to face inside a sector (result 3); the grid lines and spines (result 4).
+3. Turn: same fan, same network (Proposition); seams decide everything: the whole-number test, exact bends (table, five parents).
+4. The twin pair (Fuller's jitterbug, credited): cuboctahedron (one lattice of points, no seam) and icosahedron (20 sectors, all seams) carried piece to piece by Fuller's
+   movement: the exact, cell-level form of Mackay's distortion; all 30 seams appear at once as the jitterbug starts.
+5. Shell surfaces: twenty hexagons and twelve pentagons at scale 1 (DICTO's twenty-hexagon sphere), kagome shells after, Goldberg
+   counts but not Goldberg polyhedra.
+6. Prestige: no other families inside a sector (Proposition: piece or box), so the networks are exactly twinned lattices of one cell.
+7. (If clean) the anti-Mackay shell as a face-parallel seam.
+8. Lean: what is machine-checked; prior art and sources checked; contributions (Winston close).
 
 ## Next (decisions given to DICTO 14 Dec)
 
