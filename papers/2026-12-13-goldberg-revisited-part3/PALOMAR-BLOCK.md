@@ -1,6 +1,6 @@
 # Part III Lean entry: Palomar submission block (14 Dec 2026)
 
-Status (delete at submission): submission commit 5ff8747 (59 theorems: the five convex members added; CLAIMS.md; all modules in lanes, full build 1.9 h in the 28 GiB / 16-core cage). palomar_check OK. OFFICIAL GATE palomar-gate-p3b running. DICTO submits as a new submission, Palomar ID blank, after the gate passes.
+Status (delete at submission): submission commit 5ff8747 (59 theorems: the five convex members added; CLAIMS.md; all modules in lanes, full build 1.9 h in the 28 GiB / 16-core cage). palomar_check OK. OFFICIAL GATE PASSED 15 Dec 2026 on 5ff8747 (PalomarSubmission e54accd, mode full, caged to the default runner, 16 cores / 28 GiB): status pass, stage complete; con-ron accepted 57074 declarations, NanoDa accepted; 8964 s (budget 19800); peak 16.80 GiB. Warning only: Challenge above the preferred 32 KiB / 300-line review surface (931 lines; limit 1,000). READY: DICTO submits as a new submission, Palomar ID blank.
 palomar_check.py must print OK on the final block + repository.
 
 ```
