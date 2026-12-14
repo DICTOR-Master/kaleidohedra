@@ -98,6 +98,14 @@ icosahedron built of 20 distorted tetrahedra with fcc stacking (ABCABC); (ii) a 
 Mackay shells are the achiral Caspar-Klug shells on a coordinate axis, (h, 0), 10T + 2 particles; (iv) neighbouring shells about 5%
 closer than spheres in one shell. Royal Society memoir of Mackay and the PMC copy: refused automated reading (403 / bot check).
 Not found anywhere: the density Mackay gave, or any statement of his on cells or filling space.
+FRAMING (DICTO 14 Dec: "he calls it a distortion not one of aristotles pyramids"): Mackay (p. 916) treats the 20 sectors as
+regular close-packing tetrahedra distorted (a 'movement' from the cuboctahedron, 5% contraction): a strain to be measured. In
+DICTO's reading (#44 Aristotle's Pyramid) the same region is an exact solid of its own, the Cleo-Icos (face edge 1, centre edges
+about 0.951), twenty of which close the icosahedron exactly. So the icosahedron network is exact, not a distorted packing: each
+sector is the Cleo-Icos grid, its three-corner-cut pieces fill space with no strain, the only joins being the seams (exact bend
+arccos(sqrt5/3)). Turn for paper 1: where crystallography sees distorted tetrahedra there is an exact pyramid, Aristotle's, whose
+cut pieces fill all space. Credit: Mackay for the points and shells in his own terms; the shape also older (Bradwardine).
+
 IDEA from page 916 (to test): since every sector is an affine image of the same cut cube grid, two parents whose cone fans match
 cone for cone (Fuller's movement: the icosahedron and the cuboctahedron with each square split into two triangles) have networks
 carried onto each other piece by piece by one piecewise-affine map, the exact, cell-level form of Mackay's "the whole assembly can
