@@ -1,6 +1,6 @@
 """Figure: the shell surfaces of the icosahedral network. The plane u+v+w = s + 3/2 in every cone's frame (the icosahedron scaled
 1 + 2s/3) meets the network in hexagons (real faces: heptahedron against window, cubes of corner sum s) and triangles (sections
-through pieces, cubes of sum s - 1 and s + 1); as shell_surfaces.py. Shells s = 0, 1, 2; s = 0 is twenty hexagons with the twelve
+through pieces, cubes of sum s - 1 and s + 1); as shell_surfaces_exact.py (whose counts are exact; this script only draws). Shells s = 0, 1, 2; s = 0 is twenty hexagons with the twelve
 pentagons each split into five triangles (the truncated icosahedron's pattern). Checks: hexagons per shell
 20 T(s+1) with T(m) = m(m+1)/2 (README), Euler characteristic 2. Writes FIG-net-shells.png; FINAL ok only if all checks pass."""
 import sys; OUT = sys.argv[1]; sys.argv = sys.argv[:1]

@@ -267,3 +267,13 @@ lattice in one, fully twinned in the other, turned into each other by Fuller's m
 - The shells as faceted spheres: the hexagon pattern on the scale 1 + 2s/3 copy for s = 1, 2, 3 of the icosahedron (20, 60, 120,
   200 hexagons round 12 pentagonal pits?) against Goldberg polyhedra.
 - Families inside: convex unions of 2-6 pieces of the half-cube grid, mapped to each sector.
+
+## 14 Dec: every check exact (DICTO: "make the math exact before you request a push")
+
+The floating-point checks are replaced and deleted: frames_exact.py (Proposition 1: cut piece = half-cube in rationals; hexagons on
+the scaled parent by exact gauge; walls face to face by exact keys), shell_surfaces_exact.py (Proposition 3, s <= 3: hexagon count
+F*T(s+1), Euler 2, no unpaired edge), grid_points_exact.py (1, 13, 55, 147, 309), families_exact.py (connected unions 1, 3, 10, 77,
+625, 6256; hulls certified exactly, volumes exact; convex: piece, cell, boxes), delta_exact.py (all eight deltahedra; faces certified;
+snub disphenoid in Q(t, s), [Q(t,s):Q] = 6). exact_fans.py: Q(sqrt5) arithmetic, exact Platonic fans, point keys. Controls fail as
+they should (wrong scale; windows to depth D; pentagonal bipyramid expected 0 seams). delta.py remains only as the source of the
+numerical solids whose face lists delta_exact.py then certifies. Paper build.sh refuses any cited non-figure script not *_exact.py.
