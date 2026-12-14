@@ -31,8 +31,8 @@ const probe = (page) => page.evaluate(() => window.__heptaNetworksProbe());
 const shot = (page, name) => page.screenshot({ path: `${SH}/${name}.png` });
 // what each step draws: convex pieces by kind
 const DRAWN = {
-  cone: { tan: 1, glass: 1, faint: 1, guide: 1 },
-  wall: { tan: 1, slate: 1, glass: 1 },
+  cone: { tan: 1, glass: 1, guide: 1 },
+  wall: { tan: 2, slate: 1 },
   centre: { tan: 19, slate: 1 },
   volume: { tan: 1, glass: 1, slate: 1 },
 };

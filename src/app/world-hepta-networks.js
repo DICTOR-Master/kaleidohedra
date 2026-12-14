@@ -1,9 +1,9 @@
 // Heptahedra Networks (DICTO 2026-12-15: "can we do apps for the most recent DICTO heptahedra papers that demonstrate the proofs"), in
 // Polyhedraverse's DICTO Heptahedra family: paper #136 (DICTO DOI 10.5281/zenodo.25209516), one view per theorem. The first view is
 // Theorem 5, "Six dimensions" (hepta-networks-geometry.js), shown step by step as the proof goes:
-//   One cone    one face of a faint icosahedron, its first cube as the heptahedron (tan, solid) and the window (glass), and the three
+//   One cone    one face (cyan) and its cone's edges, its first cube as the heptahedron (tan, solid) and the window (glass), and the three
 //               axes of six-dimensional space its corners come from;
-//   A wall      any of the 30 walls (previous / next): the two first cubes (tan, slate) and the oblate rhombohedron between them (glass);
+//   A wall      any of the 30 walls (previous / next): the two first cubes (tan, moved a little apart) and the oblate rhombohedron between them (slate);
 //   The centre  the twenty first cubes (the rhombic hexecontahedron), one in slate, with Pull apart along the face normals so the
 //               shared central rhombi are seen;
 //   Volume      the prolate and oblate volumes and their ratio φ, and why no solid with an oblate part is made of pieces.
@@ -37,7 +37,7 @@ const TEXT = {
   'step.cone': 'One cone', 'step.wall': 'A wall', 'step.centre': 'The centre', 'step.volume': 'Volume',
   apart: 'Pull apart', prev: '‹ Previous', next: 'Next ›',
   'caption.cone': (f) => `Face ${f + 1} of 20 · corners ${FACES[f].map((i) => `${CORNERS[i].sign > 0 ? '+' : '−'}v${CORNERS[i].axis}`).join(', ')} · from the axes ${faceAxes(f)} of six-dimensional space · heptahedron (tan) and window (glass)`,
-  'caption.wall': (w) => `Wall ${w + 1} of 30 · cos = 1/√5, 1/√5, −1/√5: oblate · first cubes tan and slate, the oblate rhombohedron in glass`,
+  'caption.wall': (w) => `Wall ${w + 1} of 30 · cos = 1/√5, 1/√5, −1/√5: oblate · first cubes tan (moved a little apart), the oblate rhombohedron slate between them`,
   'caption.centre': () => 'The twenty first cubes: the rhombic hexecontahedron · 60 central rhombi shared in 30 pairs, 60 outer',
   'caption.volume': () => `Prolate (8/27)(3+√5) = ${fmt(VOL_PROLATE)} · oblate (8/27)(1+√5) = ${fmt(VOL_OBLATE)} · ratio ${fmt(VOL_PROLATE / VOL_OBLATE)} = φ · every piece has half the prolate volume; √5 is irrational, so no solid with an oblate part is made of pieces`,
   'note.cone': `The twelve corners of the icosahedron are ±v1 … ±v6, v1 = (0,1,φ), v2 = (0,−1,φ), v3 = (1,φ,0), v4 = (−1,φ,0), v5 = (φ,0,1), v6 = (φ,0,−1); the corner ±vk comes from the axis ±ek of six-dimensional space. Over a face X, Y, Z the cone's frame map u ↦ (2/3)(u1 X + u2 Y + u3 Z) takes the unit cube to the first cube, a prolate golden rhombohedron (all three cosines 1/√5), and the plane u1 + u2 + u3 = 3/2 cuts it into the heptahedron and the window. Lean: golden_rhombohedron, cell_rhombohedron. ${PAPER}.`,
@@ -97,19 +97,23 @@ export function createHeptaNetworksWorld({ scene, fitView = () => {} }) {
     if (step === 'cone') {
       const f = 0, M = frame(f);
       pieces.push({ P: H0.map((u) => mapBy(M, u)), kind: 'tan' }, { P: W0.map((u) => mapBy(M, u)), kind: 'glass' });
-      // the faint icosahedron and the highlighted face
-      const ico = CORNERS.map((c) => c.p);
-      pieces.push({ P: ico, kind: 'faint' });
+      // the face (cyan) and the cone's three edges from the centre to its corners; no icosahedron shell over the pieces
       const tri = FACES[f].map((i) => CORNERS[i].p);
       pieces.push({ P: tri, kind: 'guide', flat: true });
       extra.push({ segs: [tri[0], tri[1], tri[1], tri[2], tri[2], tri[0]].flat(), color: GUIDE, width: 2.5, opacity: 1 });
-      const cn = faceNormal(f);
-      viewDir = [cn[0] + 0.35, cn[1] + 0.3, cn[2] + 0.15];
+      extra.push({ segs: tri.flatMap((q) => [0, 0, 0, ...q]), color: GUIDE, width: 1.5, opacity: 0.6 });
+      // seen from the side of the cone, so the heptahedron (centre end) and the window (face end) are both in view
+      const cn = faceNormal(f), e = tri[0].map((x, k) => x - tri[1][k]), el = Math.hypot(...e);
+      viewDir = cn.map((x, k) => 0.55 * x + e[k] / el);
     } else if (step === 'wall') {
       const w = WALLS[view.wall];
-      pieces.push({ P: cellOf(w.f), kind: 'tan' }, { P: cellOf(w.g), kind: 'slate' }, { P: box(wallRows(w)), kind: 'glass' });
-      const n = faceNormal(w.f).map((x, k) => x + faceNormal(w.g)[k]);
-      viewDir = [n[0] + 0.25, n[1] - 0.2, n[2] + 0.1];
+      // the two first cubes (tan) moved a little out along their own face normals, so the oblate rhombohedron (slate) between them shows
+      const out = 0.35;
+      pieces.push({ P: shift(cellOf(w.f), faceNormal(w.f).map((x) => x * out)), kind: 'tan' },
+        { P: shift(cellOf(w.g), faceNormal(w.g).map((x) => x * out)), kind: 'tan' }, { P: box(wallRows(w)), kind: 'slate' });
+      // seen from outside over the shared corner a, where the oblate rhombohedron sits in the notch between the two cubes
+      const av = CORNERS[w.a].p, al = Math.hypot(...av), n = faceNormal(w.f).map((x, k) => x + faceNormal(w.g)[k]);
+      viewDir = av.map((x, k) => x / al + 0.3 * n[k]);
     } else if (step === 'centre') {
       for (let f = 0; f < 20; f++) pieces.push({ P: shift(cellOf(f), faceNormal(f).map((x) => x * view.apart * 1.6)), kind: f === 0 ? 'slate' : 'tan' });
       viewDir = [0.62, 0.38, 0.69];
