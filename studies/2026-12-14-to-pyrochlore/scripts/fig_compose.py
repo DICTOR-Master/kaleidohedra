@@ -33,6 +33,16 @@ FIGS['FIG-topy-node'] = ("One node, three networks",
     ('node_6', 'Pyrochlore: 6 ports', 'two tetrahedra at every node'),
     ('node_4', 'Truncated octahedra: 4 ports', 'unused ports dark'),
     ('node_block', 'The three in one block', 'one grid, one strut; a ruling cell in each region')])
+FIGS['FIG-topy-octet-hex'] = ("The truncated octet: truncated octahedra and truncated tetrahedra through hexagons",
+   "A classical honeycomb, read by one face kind: TO (sand), TT (slate), CO (ivory) are labels only; red = regular tetrahedra of shared-face centres",
+   [('oct_a', 'The truncated octet', 'TO, TT and CO (cantic cubic honeycomb)'),
+    ('oct_hex_a', 'One diamond: TOs and TTs', 'linked through hexagons (teal), pulled apart'),
+    ('oct_hex_b', 'A breathing pyrochlore', 'large tetrahedra round TOs, small round TTs'),
+    ('oct_cage', 'A CO in every cage (DICTO)', 'at the centre of a pyrochlore void')])
+FIGS['FIG-topy-octet-tri'] = ("The truncated octet: cuboctahedra and truncated tetrahedra through triangles",
+   "The same reading through the triangles: a second diamond, a second breathing pyrochlore; TOs sit in its cages",
+   [('oct_tri_a', 'One diamond: COs and TTs', 'linked through triangles (teal), pulled apart'),
+    ('oct_tri_b', 'A breathing pyrochlore', 'tetrahedra round COs and round TTs, edges 4 : 5')])
 logo = Image.open(LOGO).convert('RGBA')
 ok = True
 for name, (title, sub, panels) in FIGS.items():

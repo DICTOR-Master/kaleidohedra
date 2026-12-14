@@ -31,3 +31,28 @@ normal to the 3-fold axes)? The law says: split <=> LAW yes. It holds on all 28 
 Count: 13 Wythoff (12 split, cubic none) + 10 prismatic + 5 gyrated/elongated = 28. Split in 12 of 28.
 In n dimensions (hyper_diag.py, HyperDiag.lean): body-diagonal diamond nodes exist only where a Hadamard matrix of order n+1
 exists (3, 7, 11, ...): impossible in 4D, 5D, 6D.
+
+## Breathing ratio of each split (andreini/breathing.py, exact with sqrt 2, true uniform cells; FINAL ok; 14 Dec, DICTO "yes make it so")
+Each split's face centres form a pyrochlore; its tetrahedra alternate in size by the ratio of the two cells' centre-to-face distances.
+| Honeycomb | Cells and face | Ratio | Pyrochlore |
+|---|---|---|---|
+| G28 Kelvin | TO-TO hexagons | 1 | uniform |
+| G27 omnitruncated cubic | tCO-tCO hexagons | 1 | uniform |
+| G6 quarter cubic | TT-TT hexagons | 1 | uniform |
+| G7 rectified cubic | CO-O triangles | 2 | breathing |
+| G1 octet | O-T triangles | 2 | breathing |
+| G10 truncated octet | TO-TT hexagons | 2 | breathing |
+| G10 truncated octet | TT-CO triangles | 5/4 | breathing |
+| G6 quarter cubic | TT-T triangles | 5 | breathing |
+| G8 truncated cubic | tC-O triangles | 2 + 3√2/2 = 4.121 | breathing |
+| G9 cantellated cubic | rCO-CO triangles | 1/2 + 3√2/4 = 1.561 | breathing |
+| G25 cantitruncated cubic | tCO-TO hexagons | 1 + √2/2 = 1.707 | breathing |
+| G20 runcitruncated cubic | tC-rCO triangles | (5 + 3√2)/7 = 1.320 | breathing |
+| G5 runcic cubic | rCO-T triangles | 2 + 3√2 = 6.243 | breathing |
+| G21 runcicantic cubic | tCO-TT hexagons | 2 + √2 = 3.414 | breathing |
+| G21 runcicantic cubic | tC-TT triangles | (4 + 3√2)/5 = 1.649 | breathing |
+Uniform exactly when the two cells are the same kind (3 of 15; the "same kind gives 1" half is automatic, the other half holds by
+the values). Rational ratios only in the honeycombs without √2 in their cells: 2, 2, 2, 5/4, 5. Control: the truncated octet computed
+directly from its cells (co_in_pyro.py) gives 2 and 5/4, agreeing. Sources checked 14 Dec: Okamoto et al. PRL 110, 097203 (2013)
+(term); arXiv 2502.14089 (breathing pyrochlores in spinels); spinel polyhedral views; patent US 4723382 (TT/CO/TO space filling, no
+pyrochlore): none states honeycomb face centres as breathing pyrochlores. NOT FOUND so far (not a claim of priority).
