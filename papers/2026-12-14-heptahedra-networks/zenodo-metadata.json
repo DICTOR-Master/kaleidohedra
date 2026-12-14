@@ -11,10 +11,10 @@
  "language": "eng",
  "license": "cc-by-sa-4.0",
  "access_right": "open",
- "version": "2",
- "publication_date": "2026-12-14",
+ "version": "3",
+ "publication_date": "2026-12-15",
  "title": "The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions. Cuboctahedral and Icosahedral: Seams, Shells and Families",
- "description": "<p>The DICTO Heptahedra (#126) fill all space around a convex parent solid. Inside every cone from the centre to a face the network is one cut cube grid seen through a linear map, so everything happens at the walls between cones, where a whole-number test decides whether the lattice of points continues or breaks in a seam. We classify the walls of the five Platonic parents exactly. Fuller's jitterbug carries the cuboctahedral network, one face-centred cubic lattice, piece by piece to the icosahedral one, all thirty walls becoming seams at once: one twin lattice. A second twin pair: moving the cube's face centres outward carries its network to the rhombic dodecahedron, one body-centred cubic lattice. Inside a sector the only convex unions of pieces are the piece and boxes of whole cells; the parents that can tie are the smooth Fano polytopes; the icosahedral network is the shadow of the six-dimensional cubic lattice.</p><p>Lean 4 / Mathlib entry (101 compared theorems; all but the shells' Euler characteristic, the cited Fano classification and the wall counts of the non-Platonic deltahedra): https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean, commit 05f7403 (fixed).</p><p>Version 2 cites the rebuilt Lean entry: every wall of every parent, Theorem 3 both ways, Theorem 4's equivalence, and points and cells in the cones (Theorem 5). No result changes.</p><p>Paper #136. Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
+ "description": "<p>The DICTO Heptahedra (#126) fill all space around a convex parent solid. Inside every cone from the centre to a face the network is one cut cube grid seen through a linear map, so everything happens at the walls between cones, where a whole-number test decides whether the lattice of points continues or breaks in a seam. We classify the walls of the five Platonic parents exactly. Fuller's jitterbug carries the cuboctahedral network, one face-centred cubic lattice, piece by piece to the icosahedral one, all thirty walls becoming seams at once: one twin lattice. A second twin pair: moving the cube's face centres outward carries its network to the rhombic dodecahedron, one body-centred cubic lattice. Inside a sector the only convex unions of pieces are the piece and boxes of whole cells; the parents that can tie are the smooth Fano polytopes; the icosahedral network is the shadow of the six-dimensional cubic lattice.</p><p>Lean 4 / Mathlib entry (130 compared theorems; all but the shells' Euler characteristic, the cited Fano classification and the wall counts of the non-Platonic deltahedra): https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean, commit 615fbe4 (fixed).</p><p>Version 3 extends Theorem 5: the selected points of the six-dimensional lattice, golden rhombohedra (prolate in the cones, oblate across the walls). No result changes.</p><p>Paper #136. Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
  "keywords": [
   "DICTO",
   "DICTO Heptahedra",
@@ -59,7 +59,7 @@
    "scheme": "doi"
   },
   {
-   "identifier": "https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean/tree/05f7403cb70e0b47b590d6593130bf0d514f0b23",
+   "identifier": "https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean/tree/615fbe4b8c01b36bf4e6e8754c1c03c4f7040968",
    "relation": "isSupplementedBy",
    "scheme": "url"
   },
