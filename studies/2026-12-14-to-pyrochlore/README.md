@@ -276,3 +276,11 @@ mostly confirmation. Verdict: low novelty; at most a short credited section in t
   3D) is refused: "decide proved that the proposition ... is false". Bridge CLOSED: no_simplex_dim5, for ALL +-1 vectors
   (normalise by flip_dot, the others have entry sum -1 so lie in the ten, injective, so 5 of them pairwise -1: refused); 6.9 s,
   standard axioms. So in Lean: body-diagonal diamond nodes impossible in every even dimension and in dimension 5; exist in 3 and 7.
+- OEIS candidate (DICTO 14 Dec "no theorized oeis ideas?!"): a(n) = largest set of +-1 vectors of length n with pairwise dot -1
+  (largest body-diagonal 'diamond node'). diag_seq.py exact, n = 1..9: 2, 1, 4, 1, 2, 1, 8, 1, 2. PROOF of the pattern:
+  even n: 1 (parity, Lean no_dot_neg_one_even); n = 4k+1: 2 (normalise first to all ones; the others have 2k+1 entries -1;
+  two of them have dot 4|overlap| - 4k - 3 = 1 mod 4, never -1); n = 4k+3: n+1 iff a Hadamard matrix of order n+1 exists
+  (every order up to 664 is known; Hadamard conjecture beyond). n = 9 computed a = 2 as predicted (independent check).
+  OEIS: term searches match only unrelated A356166 (gcd), A266073 (Rule 3 automaton); keyword searches find the COUNT of
+  inscribed regular simplices, A124505 / A108973 (ours: 2 at n=3, 480 at n=7: AGREE, cross-check, not ours). The maximum-size
+  sequence itself: not found. Not drafted: OEIS entries only on DICTO's decision.
