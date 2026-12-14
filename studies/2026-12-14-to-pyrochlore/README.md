@@ -196,6 +196,13 @@ to COs, 6 edges to TTs. CO: 6 squares to TOs, 8 triangles to TTs; COs never touc
 orientation (up/down) into two diamonds, each TO in both (4+4), hexagon centres = a pyrochlore for each (the same pattern as Kelvin's
 honeycomb, Theorem 1); CO-TT through triangles: the same, triangle centres two pyrochlores. Around every TT: 4 TOs and 4 COs on the
 alternate corners of a cube. TO+TT arrangement = fluorite (TOs Ca on fcc, TTs F on the tetrahedral holes): classical; the split is a reading.
+CORRECTION + DICTO's observation (14 Dec, "theres a co in the pyrochlore"; scripts/co_in_pyro.py, exact): both pyrochlores here are
+BREATHING pyrochlores (corner-sharing regular tetrahedra of two sizes, alternating; term: Okamoto, Nilsen, Attfield, Hiroi, Phys.
+Rev. Lett. 110, 097203 (2013)), not the uniform one of Kelvin's honeycomb. Hexagon pyrochlore (TO-TTup): tetrahedra round a TO edge^2
+32, round a TTup edge^2 8 (edge ratio 2). Triangle pyrochlore (CO-TTup): round a CO 128/9, round a TTup 200/9 (ratio 5/4). DICTO is
+right: every CO sits at the exact centre of a void of the hexagon pyrochlore (12 points at equal distance, a truncated-tetrahedron
+cage: 4 small triangles + 6 long edges), the TTdowns in the other voids; in the triangle pyrochlore the TOs and TTdowns fill the voids.
+So the third cell kind sits in the cages of each split's pyrochlore.
 
 ## THE ANDREINI CLASSIFICATION (DICTO 14 Dec: "is there potentially somewhere new we could apply this reading" -> 28 -> "make it so!")
 PURPOSE: for each of the 28 convex uniform honeycombs (Grünbaum 1994 numbering G1-G28; Johnson 1991; list from the Wikipedia article
