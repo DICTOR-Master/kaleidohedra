@@ -53,3 +53,12 @@ scripts/cube_rd_analogue.py, exact, FINAL ok; controls (cubes without alternatio
   pyrochlore: RDs on the pyrochlore points share 6 of their 12 faces and form corner-sharing regular tetrahedra, each RD in two; the
   other half of the RDs is a second pyrochlore; together all RDs (spinel 16c + 16d, to cite). As the TO honeycomb = two TO-pyrochlore
   networks. This is the octet node's pyrochlore (6 of 12 ports) drawn as cells.
+
+## Points 2-3 exact, and the comparison with Petrie's {6,4|4} (scripts/four_diamonds.py, FINAL ok; control by first coordinate FAILs)
+Hexagon links join A-B, C-D, A-D, B-C only; each pairing is a diamond net; every TO in exactly two, its eight hexagons 4 + 4; every
+hexagon in exactly one pairing; each pairing's hexagon centres form a pyrochlore. Every TO corner carries 4 hexagons, one from each of
+the four pairings.
+Source read (arXiv 1610.03168, Schulte & Williams 2016, Sec. 5.4): {6,4|4} = regular hexagons, four at each vertex; no mention of
+truncated octahedra, diamond or pyrochlore. Polytope Wiki (Muoctahedron): "Its faces are the hexagonal faces of the bitruncated cubic
+honeycomb." Discovered by J. F. Petrie (1926); Coxeter, Proc. London Math. Soc. 43 (1937) 33-62 (to open). So: our split = the faces
+of {6,4|4} in four classes (four pyrochlores), one class of each at every vertex. Credit Petrie/Coxeter for the surface.
