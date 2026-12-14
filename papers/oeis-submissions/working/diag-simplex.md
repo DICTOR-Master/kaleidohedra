@@ -79,3 +79,17 @@ CREDIT note for the comments: every case follows from classical results (parity;
 STANDING (DICTO 14 Dec): a new, infinite sequence whose every term is explained: 1 for even n (parity, all n),
   2 for n = 4k+1 (odd distance, all n), n+1 for n = 4k+3 (Hadamard; certain to n = 663; beyond, exactly the Hadamard
   conjecture: the first open term is a(667)). Distinct from A124505 (a count of simplices): this is the maximum.
+
+## 7. Q and A (justification for editors; facts for DICTO, 14 Dec)
+Q1 Not just A124505? No: A124505 counts simplices of full size (0 when none); this is the LARGEST set in every n (2 for
+   n = 4k+1 where A124505 is 0). They agree only on when the maximum reaches n+1.
+Q2 Why 1 for even n? Dot product of two ±1 vectors has the parity of n; even n: never -1. All n; Lean.
+Q3 Why 2 for n = 4k+1? Required distance (n+1)/2 is odd; the three distances among any three binary words sum to an even
+   number, so not all odd; two words always work. All n.
+Q4 Why n+1 for n = 4k+3, never more? Normalised Hadamard rows without the all-ones column give n+1; the Gram matrix
+   (n+1)I - J of m vectors has eigenvalue n+1-m >= 0, so m <= n+1.
+Q5 Infinite, known? Defined for every n; exact for even n and n = 4k+1; for 4k+3 certain to n = 663 (all Hadamard orders
+   below 668 known); first open term a(667) = 668 iff a Hadamard matrix of order 668 exists.
+Q6 Checked how? Exhaustive search n = 1..9 agrees; parity law and the 5D impossibility proved in Lean.
+Q7 New vs classical? Classical (credited): parity, Hadamard matrices (Sylvester, Hadamard, Paley), Schoenberg 1937. New: the
+   sequence (the maximum in every n), absent from OEIS; its origin: diamond nodes along the cube's body diagonals.
