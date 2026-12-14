@@ -284,3 +284,8 @@ mostly confirmation. Verdict: low novelty; at most a short credited section in t
   OEIS: term searches match only unrelated A356166 (gcd), A266073 (Rule 3 automaton); keyword searches find the COUNT of
   inscribed regular simplices, A124505 / A108973 (ours: 2 at n=3, 480 at n=7: AGREE, cross-check, not ours). The maximum-size
   sequence itself: not found. Not drafted: OEIS entries only on DICTO's decision.
+- LEAN, full law of the sequence (14 Dec, evening): card_le (any n: at most n+1 vectors; |sum|^2 = m(n+1-m) >= 0),
+  no_triple_four_k_one (n = 4k+1: no three; per coordinate the three products sum to 3 or -1, both 3 mod 4), with
+  no_dot_neg_one_even (even n: no two) and the witnesses (3D, 7D). Standard axioms only. Negative controls HyperDiagNeg2.lean
+  (no-three claimed for 4k+3; bound tightened to m <= n): both refused (omega; mod_cast). So a(n) = 1 (even), 2 (4k+1),
+  <= n+1 with equality at 3 and 7, all in Lean; equality for general 4k+3 = Hadamard existence (not formalised).

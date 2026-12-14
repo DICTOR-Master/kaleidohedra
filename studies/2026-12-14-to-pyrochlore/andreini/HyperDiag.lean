@@ -113,6 +113,53 @@ theorem no_simplex_dim5 (v : Fin 6 → Fin 5 → ℤ) (hv : ∀ i, IsSign (v i))
     have hij : i ≠ j := fun e => hab (by rw [e])
     rw [hwd]; exact h _ _ (fun e => hij (Fin.succ_injective _ e))
 
+/-- three ±1 vectors of length 4k+1 never have pairwise dot product -1 (so a(4k+1) = 2) -/
+theorem no_triple_four_k_one (k : ℕ) (u v w : Fin (4 * k + 1) → ℤ) (hu : IsSign u) (hv : IsSign v) (hw : IsSign w) :
+    ¬ (dot u v = -1 ∧ dot v w = -1 ∧ dot u w = -1) := by
+  rintro ⟨h1, h2, h3⟩
+  have key : ∀ i, (u i * v i + v i * w i + u i * w i - 3) % 4 = 0 := by
+    intro i
+    rcases hu i with a | a <;> rcases hv i with b | b <;> rcases hw i with c | c <;> simp [a, b, c]
+  have hsum : dot u v + dot v w + dot u w - 3 * (4 * k + 1 : ℕ) =
+      ∑ i, (u i * v i + v i * w i + u i * w i - 3) := by
+    simp [dot, Finset.sum_add_distrib, Finset.sum_sub_distrib]
+    ring
+  have hmod : (dot u v + dot v w + dot u w - 3 * (4 * k + 1 : ℕ)) % 4 = 0 := by
+    rw [hsum, Finset.sum_int_mod]; simp [key]
+  rw [h1, h2, h3] at hmod
+  push_cast at hmod
+  omega
+
+/-- at most n + 1 vectors with pairwise dot product -1: the squared length of their sum is m (n + 1 - m) -/
+theorem card_le {n m : ℕ} (v : Fin m → Fin n → ℤ) (hv : ∀ i, IsSign (v i))
+    (h : ∀ i j, i ≠ j → dot (v i) (v j) = -1) : m ≤ n + 1 := by
+  have hself : ∀ i, dot (v i) (v i) = n := by
+    intro i; unfold dot
+    rw [show (n : ℤ) = ∑ _k : Fin n, (1 : ℤ) by simp]
+    refine Finset.sum_congr rfl fun k _ => ?_
+    rcases hv i k with c | c <;> simp [c]
+  have hsq : 0 ≤ ∑ k, (∑ i, v i k) ^ 2 := Finset.sum_nonneg fun _ _ => sq_nonneg _
+  have hexp : ∑ k, (∑ i, v i k) ^ 2 = ∑ i, ∑ j, dot (v i) (v j) := by
+    simp only [sq, Finset.sum_mul_sum, dot]
+    rw [Finset.sum_comm]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    rw [Finset.sum_comm]
+  have hval : ∑ i, ∑ j, dot (v i) (v j) = m * n - m * (m - 1 : ℤ) := by
+    have : ∀ i, ∑ j, dot (v i) (v j) = n - (m - 1 : ℤ) := by
+      intro i
+      rw [← Finset.add_sum_erase _ _ (Finset.mem_univ i), hself]
+      rw [Finset.sum_congr rfl fun j hj => h i j (Finset.ne_of_mem_erase hj).symm]
+      have hm : 1 ≤ m := Nat.one_le_iff_ne_zero.mpr (Fin.pos i).ne'
+      simp [Finset.card_erase_of_mem]
+      push_cast [Nat.cast_sub hm]
+      ring
+    simp only [this, Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+    ring
+  rw [hexp, hval] at hsq
+  by_contra hc
+  have : (n : ℤ) + 1 < m := by exact_mod_cast (not_le.mp hc)
+  nlinarith
+
 def simplex3 : Fin 4 → Fin 3 → ℤ := ![![1, 1, 1], ![1, -1, -1], ![-1, 1, -1], ![-1, -1, 1]]
 
 theorem simplex_three : ∀ i j : Fin 4, i ≠ j → dot (simplex3 i) (simplex3 j) = -1 := by decide +kernel
