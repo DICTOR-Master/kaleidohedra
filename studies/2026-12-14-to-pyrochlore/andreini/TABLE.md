@@ -21,7 +21,7 @@ normal to the 3-fold axes)? The law says: split <=> LAW yes. It holds on all 28 
 | G5 | runcic cubic | tetrahedron, rhombicuboctahedron, cube | quarter cubille | rCO-T triangles, 2 | yes | yes |
 | G21 | runcicantic cubic | truncated tetrahedron, truncated cuboctahedron, truncated cube | half pyramidille | tC-TT triangles, 2; tCO-TT hexagons, 2 | yes | yes |
 | G6 | quarter cubic | tetrahedron, truncated tetrahedron | oblate cubille | T-TT triangles (3 selections, 2 diamonds); TT-TT hexagons, 1 | yes | yes |
-| P1-P10 | the 10 prismatic stacks (triangular, square counted as cubic above, hexagonal, trihexagonal, truncated hexagonal, rhombitrihexagonal, snub hexagonal, truncated trihexagonal, elongated triangular, snub square, truncated square prismatic) | upright prisms in layers | prismatic duals | none (proof: every link vertical or horizontal; a regular tetrahedron has no vertical edge-vector and is not planar) | no | yes |
+| P1-P10 | the 10 prismatic stacks (triangular, hexagonal, trihexagonal, truncated hexagonal, rhombitrihexagonal, snub hexagonal, truncated trihexagonal, elongated triangular, snub square, truncated square prismatic) | upright prisms in layers | prismatic duals | none (proof: every link vertical or horizontal; a regular tetrahedron has no vertical edge-vector and is not planar) | no | yes |
 | G12 | gyrated triangular prismatic | triangular prism | - | none (prism proof) | no | yes |
 | G15 | gyroelongated triangular prismatic | triangular prism, cube | - | none (prism proof) | no | yes |
 | G2 | gyrated alternated cubic | tetrahedron, octahedron | - | none (layers.py + split2.py, exact) | no (hexagonal symmetry) | yes |
