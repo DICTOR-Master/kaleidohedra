@@ -20,6 +20,9 @@ def regular_tet(vs):
     return len(L) == 1 and len(D) == 1 and next(iter(D)) * 3 == 8 * next(iter(L))     # edge^2 = 8/3 r^2 for a regular tetrahedron
 def run(G, REP=4):
     d = pickle.load(open(f'cache/{G}.pkl', 'rb')); info, B = d['info'], d['B']
+    global dot
+    if 'gram' in d:                                              # layer coordinates (layers.py): metric by Gram matrix, exact
+        g = d['gram']; dot = lambda a, b: sum(a[i] * g[i][j] * b[j] for i in range(3) for j in range(3))
     Mi = sympy.Matrix([[sympy.Rational(B[j][i]) for j in range(3)] for i in range(3)]).inv()
     def ckey(c):
         co = Mi * sympy.Matrix([sympy.Rational(x) for x in c['P']]); return (c['k'], c['kind'], tuple((x / 2) - sympy.floor(x / 2) for x in co))
@@ -47,6 +50,19 @@ def run(G, REP=4):
             if key not in und: und[key] = len(und)
             inc[a].append((und[key], vec))
         nodes = sorted(inc); opts = {}
+        byedge = defaultdict(list)                                # visit cells neighbour by neighbour (BFS over shared links):
+        for v in nodes:                                           # same exhaustive search, conflicts caught at once
+            for e, _ in inc[v]: byedge[e].append(v)
+        order, seen = [], set()
+        for r in nodes:
+            if r in seen: continue
+            dq = deque([r]); seen.add(r)
+            while dq:
+                v = dq.popleft(); order.append(v)
+                for e, _ in inc[v]:
+                    for w in byedge[e]:
+                        if w not in seen: seen.add(w); dq.append(w)
+        assert sorted(order) == nodes; nodes = order
         for v in nodes:
             opts[v] = [frozenset(e for e, _ in S) for S in itertools.combinations(inc[v], 4) if regular_tet([x for _, x in S])]
         vecof = {(v, e): x for v in nodes for e, x in inc[v]}

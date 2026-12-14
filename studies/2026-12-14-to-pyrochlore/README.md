@@ -231,3 +231,11 @@ pyrochlore network and its twin filling its voids.
   prismatic is all upright prisms in layers: the prismatic proof applies unchanged (every link vertical or horizontal). So 24 of 28
   settled; remaining 4: G2 gyrated alternated cubic, G3/G4 elongated and gyroelongated alternated cubic, G15 gyroelongated triangular
   prismatic (layering to check). split.py (first version, superseded by split2.py) deleted.
+- layers.py (14 Dec, evening): tetrahedra + octahedra from close-packed layers, exact (Gram metric, rational coordinates). Octet (ABC)
+  as control and G2 (AB) both certified (census T, O; faces paired; repeat volume = det; O = 4 T).
+- split2.py: cells now visited breadth-first over shared links (same exhaustive search; the sorted order blew up in the layer frame,
+  72 cells per doubled repeat). Controls unchanged (G1 2 diamonds, G10 as before); octet in the layer frame = G1 exactly (192 link
+  classes, 2 diamonds, all links shared): builder confirmed.
+- G2 gyrated alternated cubic: NO split by any single face kind (O-O, O-T, T-T: no cell has 4 such links on a regular tetrahedron).
+  The lonsdaleite expectation was wrong for single-kind links: across each gyrated plane a tetrahedron trades one O neighbour for a
+  T, an octahedron two T for two O. 25 of 28 settled; remaining G3, G4 (elongated: prism layers), G15 (gyroelongated triangular).
