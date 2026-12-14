@@ -270,3 +270,8 @@ mostly confirmation. Verdict: low novelty; at most a short credited section in t
   cube <-> Hadamard matrices) to credit, not ours. CONSEQUENCE: a body-diagonal diamond split is impossible in 4D and 6D; any 4D/6D
   diamond analogue must use other link directions (e.g. the A_n hyperdiamond). Ties to #136 (icosahedral network = 6D cubic
   lattice image): its 6D lattice cannot carry a body-diagonal split.
+- LEAN (andreini/HyperDiag.lean, 14 Dec; compiled 9.8 s; standard axioms only): dot_parity (all n), no_dot_neg_one_even (all even
+  n: 4D, 6D, ... impossible), flip_dot (sign-flip invariance), no_simplex_five (the 10 normalised candidates in 5D: no 5 pairwise
+  dot -1), simplex_three, simplex_seven (Sylvester order 8). Negative control HyperDiagNeg.lean (the same impossibility claimed in
+  3D) is refused: "decide proved that the proposition ... is false". OPEN: the bridge theorem in Lean (any 6 sign vectors in 5D
+  with pairwise dot -1 normalise, via flip_dot, into five); stated in the docstring, not yet a theorem.
