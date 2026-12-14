@@ -104,3 +104,14 @@ triangle faces a triangle, so the rule breaks along every wall edge (mirror seam
 as at an icosahedron corner. Shell totals (k = 2..5): hexagons 120, 200, 300, 420; triangles 260, 420, 620, 860; wall edges breaking the
 rule 210, 270, 330, 390. (The hexagon/triangle totals agree with Paper 1's shell surfaces, 120/260 and 200/420.)
 Answer: an icosahedral kagome in 20 sectors joined by mirror seams; a true kagome on the whole shell, no.
+
+## The icosahedra (DICTO 14 Dec: "I was also looking for the elusive connection of Icosahedra") scripts/c15_icosahedra.py, exact
+Known and credited: the C15 Laves phase MgCu2 (Laves; Frank & Kasper, Acta Cryst. 1958/1959): Mg on a diamond net, Cu on a pyrochlore
+(16d), every Cu at the centre of an icosahedron of 6 Cu + 6 Mg; the simplest Frank-Kasper phase, filling space with tetrahedra
+(icosahedral order, Frank 1952). In the TO honeycomb (exact): Mg = centres of the TOs of one diamond net (AB), Cu = centres of the
+hexagons of the complementary pairing (CD); the AB hexagons are the bond midpoints (16c). Every CD hexagon centre has its 6 nearest
+CD hexagon centres (squared distance 8) and 6 nearest AB TO centres (11) at the corners of an icosahedron (hull: 20 triangles, 5 at
+each corner; next neighbours at 24 and 27); 8 : 11 = the ideal C15 ratio. Control: with the AB hexagons (16c) the 12 nearest do not
+make an icosahedron (8 faces).
+So the TO-pyrochlore holds the icosahedra: two of its four diamond / pyrochlore pairings together are MgCu2. Prior art to search:
+whether this placement in the TO honeycomb is stated (Frank-Kasper / Laves literature, bcc Voronoi).
