@@ -187,6 +187,23 @@ if c = |n| + 3/2, take a cube m of the sector with |m| = |n| + 1: c = |m| + 1/2 
 σ = s + 3/2 carry triangles, which are sections through pieces.) So the anti-Mackay termination has no counterpart by whole cells;
 this separates the networks from Mackay's packing. Open (not pursued unless DICTO asks): stepped seams.
 
+## Lean: the families (lean/Families.lean; module DictoHeptahedra.Families; 14 Dec)
+
+Cut cube grid on Z^3 (heptahedron below sigma = |n| + 3/2, window above). H_imp_W: if the union K S of a finite set S of at least two
+pieces is convex, each heptahedron in S comes with its window (hexagon on the boundary, then the three triangle faces and three pentagon
+faces each force a neighbour that crosses the hexagon plane, then a second piece must lie in the same cube). W_imp_H by the point
+reflection x -> -x. pair, union_eq: K S is a union of whole cubes. Axioms propext, Classical.choice, Quot.sound; no sorry
+(lean/FamCheck.lean). Negative control lean/FamNeg.lean (drop "at least two"): fails. Not yet in Lean: "convex union of unit cubes is a box".
+
+## Side question (DICTO 14 Dec): the other deltahedra (scripts/delta.py; NUMERICAL scan, centre = the symmetry centre)
+
+Does an all-triangle parent tie its sectors closer? No: the triangles alone do not decide it. Walls where the lattice continues:
+tetrahedron 6/6, triangular bipyramid 9/9 (any height: the equator corners sum to zero, S = -N), octahedron 12/12,
+pentagonal bipyramid 5/15 (equator walls continue, S = -N; meridian walls break with coefficient 1/phi, as in the icosahedron),
+snub disphenoid 0/18, triaugmented triangular prism 0/21, gyroelongated square bipyramid 0/24, icosahedron 0/30.
+What decides it is whole-number relations among the corners (mirror poles, corner sums zero), not triangle faces.
+Exact for the bipyramids by the two relations above; the three Johnson solids numerical only.
+
 ## Papers (DICTO 14 Dec: "just this study for now ... 1 definitely.. and the rest as appropriate")
 
 Paper 1 (decided): the DICTO-Heptahedra networks are twinned lattices (seam classification + results 1-5 + shell surfaces). As
