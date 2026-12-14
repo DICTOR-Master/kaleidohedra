@@ -84,6 +84,10 @@ for key, kind, gon in (('hex', 'TO', 6), ('tri', 'CO', 3)):
     scenes[f'oct_{key}_a'] = {'objs': [poly(shrink(c, 0.70), COL[c[0]]) for c in sel] + [poly([f], (0.30, 0.72, 0.72)) for f in links], 'cam': camf(0), 'ctr': (0, 0, 0), 'scale': s}
     selb, _, tetsb, goodb = split(kind, gon, 10); ok &= goodb; sb = fit([p for c in selb for p in c[2]])
     scenes[f'oct_{key}_b'] = {'objs': [poly(faces(c[2]), COL[c[0]], 0.12) for c in selb] + [tet(t) for t in tetsb], 'cam': camf(0), 'ctr': (0, 0, 0), 'scale': sb}
+    _, _, tbig, gbig = split(kind, gon, 24); ok &= gbig     # the pyrochlore alone from a larger patch (no partial edge), trimmed to a ball
+    tets_c = [t for t in tbig if sum(sum(q[i] for q in t) ** 2 for i in range(3)) / 16 <= 15 * 15]
+    print(key, 'alone: tetrahedra', len(tets_c))
+    scenes[f'oct_{key}_c'] = {'objs': [tet(t) for t in tets_c], 'cam': camf(0), 'ctr': (0, 0, 0), 'scale': fit([q for t in tets_c for q in t])}   # DICTO 14 Dec: the pyrochlore alone
     if key == 'hex':      # DICTO: "theres a co in the pyrochlore": one CO at the centre of a void, with every tetrahedron of the cage
         cage = [t for t in tets if any(abs(sum(x * x for x in q) - 24) < 1e-9 for q in t)]
         pts = {tuple(q) for t in cage for q in t if abs(sum(x * x for x in q) - 24) < 1e-9}
