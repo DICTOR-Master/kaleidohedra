@@ -1,6 +1,6 @@
 # #136 Lean entry: Palomar submission block (15 Dec 2026)
 
-Status (delete at submission): NEW submission after review 2, commit ab8d64f (121 theorems: selected points of Z^6, cones cover space, discrete grid vertices, cells as lattice half-cubes, prolate and oblate golden rhombohedra, first cubes). palomar_check OK. OFFICIAL GATE PASSED 15 Dec 2026 on ab8d64f (PalomarSubmission e54accd, mode full, default runner cage): status pass, stage complete; con-ron accepted 34760 declarations, NanoDa accepted; peak 8.08 GiB. Warning only: Challenge above the preferred review surface (774 lines, 34 KB; allowed, limit 1,000). READY: DICTO submits as a new submission, Palomar ID blank.
+Status: SUBMITTED 15 Dec 2026 by DICTO (ID to record). Was: NEW submission after review 2, commit ab8d64f (121 theorems: selected points of Z^6, cones cover space, discrete grid vertices, cells as lattice half-cubes, prolate and oblate golden rhombohedra, first cubes). palomar_check OK. OFFICIAL GATE PASSED 15 Dec 2026 on ab8d64f (PalomarSubmission e54accd, mode full, default runner cage): status pass, stage complete; con-ron accepted 34760 declarations, NanoDa accepted; peak 8.08 GiB. Warning only: Challenge above the preferred review surface (774 lines, 34 KB; allowed, limit 1,000). READY: DICTO submits as a new submission, Palomar ID blank.
 
 ```
 Repository: https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean
