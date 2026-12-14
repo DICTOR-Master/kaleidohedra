@@ -282,3 +282,6 @@ numerical solids whose face lists delta_exact.py then certifies. Paper build.sh 
 - Title (DICTO 14 Dec 09:47 JST "a twin lattice icosahedral and cuboctahedral seems significant"; 10:37 JST "should it not mention the 6D
   shadow aspect"): "The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions", subtitle
   "Cuboctahedral and Icosahedral: Seams, Shells and Families". Paper #136. "read okay" 14 Dec 14:3x JST; Fable review before release.
+- Cube <-> rhombic dodecahedron twin pair (Fable review finding 1, verified exactly 14 Dec: s=1 cube 24 continue/12 seams; 1<s<2 all
+  36 seams; s=2 rhombic dodecahedron all 36 continue, cone det 4, body-centred cubic): DICTO 14 Dec "yes add to paper highly
+  important finding" -> a result in #136 (section + Lean theorem) before release. Fable findings 2-10: rewording fixes, same pass.
