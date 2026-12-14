@@ -141,3 +141,23 @@ A TO corner (doubled coordinates perms(0, +-2, +-4) + t) can be a pyrochlore poi
 pyrochlore repeats with period 8 in each coordinate, so t in {1,3,5,7}^3 = 64 cases cover every placement. hex_match.py tests all 64:
 32 give exactly one TO hexagon on a pyrochlore ring for every TO, 32 give none. Hence: at most one, and the honeycomb placement with
 exactly one per TO exists. (Lean: a decidable statement over the 64 cases, to formalise with points 2-3.)
+
+## Node figure (14 Dec): figures/FIG-topy-node.png (scripts/fig_node_scene.py from the 13 Dec block data; job topy-node FINAL ok)
+Three nodes (ports used read from interior nodes of the exact block: octet 12, pyrochlore 6, TO 4) and the block with one ruling cell
+per region: octahedron yellow + tetrahedron red; truncated tetrahedron neutral + its four tetrahedra red; TO sand; region struts in
+neutral label colours, faded, one strut size. Replaces the 13 Dec blue/orange/green version for the paper (colour rule 14 Dec).
+
+## Framing settled (DICTO 14 Dec: "it just seems like TOs connecting in regular way"; "I want pushback not 180 degree change")
+In the full honeycomb nothing connects differently: the four-way split and C15 are READINGS of Kelvin's honeycomb (credited parts).
+DICTO's TO-pyrochlore network is HALF the honeycomb (the TOs of one diamond, A u B): inside it TOs meet only through hexagons, four
+each, tetrahedrally, never through squares (square neighbours are A-C, B-D: a square step changes the coordinate sum by 2 and keeps
+parity); its squares and its other four hexagons open onto the space of its twin (C u D), the same network shifted. Built alone it is a
+different structure from the honeycomb (a frame, not a honeycomb); the five-TO cluster is its unit. Square links of the honeycomb form
+two simple cubic grids (A u C, B u D), each threading both halves.
+
+## OEIS (scripts/counts_oeis.py, exact BFS from the honeycomb alone)
+TOs of the network at n hexagon steps 1, 4, 12, 24, 42, 64, 92, ... = A008253 (diamond); shared hexagons at n steps through the
+network 1, 6, 18, 48, 78, 126, 182, ... = A299268 ("crs", the pyrochlore); TOs of the honeycomb at n face steps 1, 14, 50, 110, 194, ...
+= A005914; heptahedra kagome shells: hexagons 10n(n+1) = A163761, triangles per cone = A002061 (whole shell 20 x A002061, not in OEIS,
+a plain multiple). No new sequence; the agreement is independent evidence for the reading (diamond, pyrochlore). Not lonsdaleite:
+A008264 is 1, 4, 12, 25, 44, ... (parts at the 4th term). OEIS comment on A299268 possible once the paper has a DOI (DICTO writes).

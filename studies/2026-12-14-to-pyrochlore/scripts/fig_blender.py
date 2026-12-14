@@ -7,7 +7,7 @@ for name, sc_ in S.items():
     if ONLY and name not in ONLY: continue
     bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene
     sc.render.engine = 'CYCLES'; sc.cycles.samples = SAMP; sc.cycles.use_denoising = True
-    sc.render.resolution_x = sc.render.resolution_y = RES; sc.render.film_transparent = False
+    sc.render.resolution_x = RES; sc.render.resolution_y = int(RES * sc_.get('aspect', 1)); sc.render.film_transparent = False
     sc.view_settings.view_transform = 'Standard'
     w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True
     w.node_tree.nodes['Background'].inputs[0].default_value = (0.0065, 0.0050, 0.0042, 1); w.node_tree.nodes['Background'].inputs[1].default_value = 1.0
@@ -19,11 +19,18 @@ for name, sc_ in S.items():
         lin = [c ** 2.2 for c in rgb]
         b.inputs['Base Color'].default_value = (*lin, 1); b.inputs['Roughness'].default_value = 0.38
         b.inputs['Specular IOR Level'].default_value = 0.35
-        if alpha < 1: b.inputs['Alpha'].default_value = alpha
+        if alpha < 1: b.inputs['Alpha'].default_value = alpha; b.inputs['Specular IOR Level'].default_value = 0.12
         mats[k] = m; return m
-    er = 0.022 * sc_['scale'] / 7
+    er = sc_.get('er', 0.022 * sc_['scale'] / 7)
     edges_done = {}
     for o in sc_['objs']:
+        if o['t'] == 'tube':
+            A, B = Vector(o['a']), Vector(o['b']); d = B - A
+            bpy.ops.mesh.primitive_cylinder_add(vertices=10, radius=er, depth=d.length, location=(A + B) / 2)
+            c = bpy.context.object; c.rotation_mode = 'QUATERNION'; c.rotation_quaternion = d.to_track_quat('Z', 'Y')
+            c.data.materials.append(mat(o['col'], o.get('alpha', 1.0))); continue
+        if o['t'] == 'ball':
+            bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=2.2 * er, location=o['p']); bpy.context.object.data.materials.append(mat(o['col'], o.get('alpha', 1.0))); continue
         me = bpy.data.meshes.new('p'); bm = bmesh.new(); vid = {}
         for f in o['faces']:
             vs = []

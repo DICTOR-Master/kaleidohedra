@@ -63,6 +63,20 @@ for c in cells:
     tets.append([add(mul(2, c), d) for d in D])
 scenes['net_a'] = {'objs': [poly(TO(c), SAND if cls(c) == 'A' else SLATE) for c in cells], 'cam': (26, -38, 22), 'ctr': (0, 0, 0), 'scale': 28}
 scenes['net_b'] = {'objs': [poly(TO(c), SAND if cls(c) == 'A' else SLATE, 0.10) for c in cells] + [tet(t) for t in tets], 'cam': (26, -38, 22), 'ctr': (0, 0, 0), 'scale': 28}
+# the network alone, its twin's space empty (DICTO 14 Dec: the TOs of one diamond meet only through hexagons; the squares open onto the
+# space of the other half): a larger block seen nearly along a cube axis, so the empty channels show
+cellsW = [c for c in itertools.product(range(-4, 5), repeat=3) if len({x % 2 for x in c}) == 1 and cls(c) in 'AB' and max(map(abs, c)) <= 3]
+for nm, cam in (('net_v1', (5, -40, 7)), ('net_v2', (12, -40, 14)), ('net_v3', (40, -40, 40))):
+    scenes[nm] = {'objs': [poly(TO(c), SAND if cls(c) == 'A' else SLATE) for c in cellsW], 'cam': cam, 'ctr': (0, 0, 0), 'scale': 22}
+# pulled apart (DICTO 14 Dec: "it just seems like TOs connecting in regular way"): each TO shrunk about its centre to 0.62, the shared
+# hexagons (the network's links) drawn full size in place as teal plates, so the diamond links and the pyrochlore show
+def shrinkTO(c, k=0.62): C = mul(2, c); return [[add(C, mul(k, sub(p, C))) for p in f] for f in TO(c)]
+links = []
+for c in cells:
+    for d in (EVEN if cls(c) == 'A' else ODD):
+        if add(c, d) in cells and cls(c) == 'A': links.append(TOhex(c, d))
+scenes['net_pa'] = {'objs': [poly(shrinkTO(c), SAND if cls(c) == 'A' else SLATE) for c in cells] + [poly([h], LAB['AB']) for h in links], 'cam': (26, -38, 22), 'ctr': (0, 0, 0), 'scale': 28}
+scenes['net_pb'] = {'objs': [poly(shrinkTO(c), SAND if cls(c) == 'A' else SLATE, 0.22) for c in cells] + [poly([h], LAB['AB'], 0.55) for h in links] + [tet(t) for t in tets], 'cam': (26, -38, 22), 'ctr': (0, 0, 0), 'scale': 28}
 scenes['net_c'] = {'objs': [tet(t) for t in tets], 'cam': (26, -38, 22), 'ctr': (0, 0, 0), 'scale': 28}
 # ---- Fig 3: four pyrochlores: hexagons of a TO honeycomb patch coloured by pairing; one corner with its four hexagons
 patch = [c for c in itertools.product(range(-2, 3), repeat=3) if len({x % 2 for x in c}) == 1 and sum(map(abs, c)) <= 3]

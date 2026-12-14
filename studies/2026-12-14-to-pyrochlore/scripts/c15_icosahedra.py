@@ -36,7 +36,11 @@ Pi = [tuple(int(v) for v in np.round(p)) for p in P]
 def nrm(t):
     a, b, c = (np.array(Pi[i]) for i in t); n = np.cross(b - a, c - a); g = np.gcd.reduce(np.abs(n)); n = tuple(n // g); off = int(np.dot(n, a)); return n, off
 for t in tri: faces.setdefault(nrm(t), set()).update(t)
+# exact certificate: every face plane (integer normal n, offset off) has all 12 points on one side, and holds exactly its corners
+cert = all((all(sum(a * b for a, b in zip(n, q)) <= off for q in Pi) or all(sum(a * b for a, b in zip(n, q)) >= off for q in Pi))
+           and {i for i, q in enumerate(Pi) if sum(a * b for a, b in zip(n, q)) == off} == v for (n, off), v in faces.items())
+print('hull certified exactly (integers):', cert)
 sizes = sorted(len(v) for v in faces.values()); deg = [sum(1 for v in faces.values() if i in v) for i in range(12)]
-ico = len(faces) == 20 and set(sizes) == {3} and set(deg) == {5}
+ico = cert and len(faces) == 20 and set(sizes) == {3} and set(deg) == {5}
 print('hull of the 12 neighbours: faces', len(faces), 'face sizes', sorted(set(sizes)), 'faces at each corner', sorted(set(deg)), '-> icosahedron:', ico)
 print('FINAL ok' if ico != CTRL else 'FINAL FAIL')
