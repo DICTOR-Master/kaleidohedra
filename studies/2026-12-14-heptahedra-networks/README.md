@@ -80,7 +80,7 @@ Phil. Mag. 1984), Mackay icosahedron, Goldberg polyhedra (classes, chirality), s
 shells (nothing found), Mackay icosahedron as a space-filling cell tiling (nothing found). OEIS (14 Dec): all totals are known sequences, to credit, not claim: D A005904 (centred dodecahedral
 numbers), I A005902 (centred icosahedral / cuboctahedral numbers), C A005917 (rhombic dodecahedral numbers), T A005894 (centred
 tetrahedral numbers), O A001845 (centred octahedral numbers); per level A005903, A005901, A005914, A005893, A005899 (points on
-surfaces). Mackay 1962: page 916 read (DICTO's photo, 14 Dec; low resolution; pages 917-918 not seen: only paid or subscription access (DICTO 14 Dec); no further attempts). What it
+surfaces). Mackay 1962: page 916 read (the opening page as displayed by the publisher, 14 Dec; pages 917-918 not seen: only paid or subscription access (DICTO 14 Dec); no further attempts). What it
 says: in cubic close packing each sphere has 12 neighbours at the corners of a cuboctahedron, the second layer 42, the n-th layer
 10n^2 + 2 spheres. R. Buckminster Fuller (private communication, 1962) pointed out that a cuboctahedron of rigid rods jointed at its
 12 vertices can be distorted into a regular icosahedron (and further into an octahedron), the distances from the vertices to the
