@@ -1358,11 +1358,12 @@
     "Lean entry: https://github.com/DICTOR-Master/goldberg-revisited-part3-lean, commit 89ffaa22f32d5488a10f996775c47a015122c967 (89ffaa2; code as d466b3b and the checked entry c1d0ee6), 54 compared theorems (namespace GoldbergRevisited.Heptahedra); full comparator 'Your solution is okay!' (13 Dec, con-ron --jobs=1 locally), negative control rejected. Not in Lean: other inclined prisms (open), Section 5 table check, completeness of the list (open), Dehn invariants.",
     "Palomar: ready, not submitted (DICTO submits after the repo CI is green; PALOMAR-BLOCK.md in the paper folder).",
     "Submission commit 5356964 (14 Dec): README/yaml corrected after an independent Fable review (convexity members t2_member, t2s_convex, t6-t9_member; scope up to similarity; larger-set statements; 7-V, 7-X rows; Part II id); Lean files as 89ffaa2, which the paper meta line cites.",
-    "next version: meta line Lean commit 89ffaa2 -> 5356964 (the Palomar submission commit; same Lean files). Not a separate upload (DICTO 14 Dec)."
+    "next version: meta line Lean commit 89ffaa2 -> 770969e (the Palomar submission commit; same Lean files). Not a separate upload (DICTO 14 Dec).",
+    "Submission commit 770969e (14 Dec): CI memory fixes (one module at a time, swap 40G/24G, con-ron one job; the 5356964 run lost its runner after 49 min). Lean files unchanged."
    ],
    "lean": {
     "repository": "https://github.com/DICTOR-Master/goldberg-revisited-part3-lean",
-    "commit": "535696490538b9f0fa75fca69a1e7d6cc7088eb1",
+    "commit": "770969ee6ab6f7a74e1d92b496396b3d975cdac6",
     "compared_theorems": 54,
     "palomar": "ready, not submitted"
    }
