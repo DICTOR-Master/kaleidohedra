@@ -24,7 +24,9 @@ def dist(k, gon):
     out = set()
     for n in itertools.product((1, -1), repeat=3):
         vals = [sp.simplify(sum(v[i] * n[i] for i in range(3))) for v in P[k]]
-        m = max(vals, key=lambda x: float(x)); on = sum(1 for x in vals if sp.simplify(x - m) == 0)
+        m = max(vals, key=lambda x: float(x))                     # float only to pick the candidate; confirmed exactly below
+        assert all(sp.simplify(m - x).is_nonnegative for x in vals), (k, n)
+        on = sum(1 for x in vals if sp.simplify(x - m) == 0)
         if on == gon: out.add(sp.simplify(m / sp.sqrt(3) / E[k]))
     assert len(out) == 1, (k, gon, out); return out.pop()
 SPLITS = [('G28 bitruncated cubic (Kelvin)', 'TO', 'TO', 6), ('G27 omnitruncated cubic', 'tCO', 'tCO', 6),
