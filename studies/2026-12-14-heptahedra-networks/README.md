@@ -76,8 +76,12 @@ grid is Mackay's packing: credit Mackay for the points and the shells; new here 
 seam classification for the five parents, the shell surfaces. Others: D 1, 32, 122, 272, 482 (30 d^2 + 2); C 1, 14, 50, 110, 194
 (12 d^2 + 2); T 1, 4, 10, 20, 34 (2 d^2 + 2); O 1, 6, 18, 38, 66 (4 d^2 + 2). Searches (14 Dec): icosahedral twins (Wikipedia; Marks,
 Phil. Mag. 1984), Mackay icosahedron, Goldberg polyhedra (classes, chirality), space-filling cones / twin boundaries / concentric
-shells (nothing found), Mackay icosahedron as a space-filling cell tiling (nothing found). To do before the paper: OEIS for the
-other four sequences; the full Mackay paper.
+shells (nothing found), Mackay icosahedron as a space-filling cell tiling (nothing found). OEIS (14 Dec): all totals are known sequences, to credit, not claim: D A005904 (centred dodecahedral
+numbers), I A005902 (centred icosahedral / cuboctahedral numbers), C A005917 (rhombic dodecahedral numbers), T A005894 (centred
+tetrahedral numbers), O A001845 (centred octahedral numbers); per level A005903, A005901, A005914, A005893, A005899 (points on
+surfaces). Mackay 1962 full text: NOT READ (doi.org and journals.iucr.org refuse automated access, 403, 14 Dec); his construction
+is cited from secondary sources (Nature 1998 summary: sphere centres of successive shells on icosahedra; 20 slightly distorted fcc
+tetrahedra) until the original is read; the paper must not state more than those sources say.
 
 ## Families inside (scripts/families.py, k <= 6 pieces, FINAL ok)
 
@@ -85,10 +89,23 @@ Inside a sector the tiling is NOT face to face (each piece has 10 neighbours; on
 planes cut different diagonals, one unit apart); across walls it is (result 3). Convex unions of k pieces, up to translation and
 the 12 symmetries of the cut grid: k = 1: the piece (7 faces, 10 corners, 15 edges); k = 2: the cube (H + window); k = 3, 5: none;
 k = 4: 1 x 1 x 2 box; k = 6: 1 x 1 x 3 box (connected sets checked: 1, 3, 10, 77, 625, 6256).
-Proof that this holds for every k (by hand, to write out): if a convex union holds a piece H of a cube but not its window, the
-hexagon of H is on its boundary, so the union lies on H's side of that plane; every other piece below it would expose its own
-hexagon on a lower plane, which H crosses: impossible. So a convex union is one piece, or whole cubes only, and a convex union
-of unit cubes is a box. In each sector: the only families inside are the piece itself and the parallelepipeds of whole cells
+**Proposition (families inside a sector).** In the cut cube grid (cubes C_n = n + [0,1]^3, n in Z^3; σ = u + v + w; |n| = n1+n2+n3;
+H_n = C_n ∩ {σ <= |n| + 3/2}, W_n = C_n ∩ {σ >= |n| + 3/2}), a convex union K of k >= 2 pieces is a box of whole cubes.
+
+*Proof.* (i) A point in the interior of a piece lies in no other piece (interiors are disjoint and each piece is the closure of
+its interior), so K holds it iff K holds that piece. (ii) Suppose H_n ⊂ K but W_n ⊄ K. At a point p of the relative interior of
+the hexagon Q = H_n ∩ W_n, K contains a half-ball below Q (in H_n), and the half-ball above lies in int W_n, outside K by (i). A
+supporting plane of the convex K at p must contain the half-ball on one side, so it is σ = |n| + 3/2 and K ⊂ {σ <= |n| + 3/2}.
+(iii) Across the triangle face of H_n on u = n1 + 1 (points with (v − n2) + (w − n3) < 1/2) lies the interior of H_{n+e1}, whose
+top reaches σ = |n| + 5/2: not in K by (ii) and (i). So K is supported by u = n1 + 1 there: K ⊂ {u <= n1 + 1}; likewise for v, w.
+(iv) Across the pentagon face of H_n on u = n1, at points with 1/2 < (v − n2) + (w − n3) < 3/2, lies the interior of W_{n−e1},
+whose top reaches σ = |n| + 2: not in K. So K ⊂ {u >= n1}; likewise for v, w. (v) Then K ⊂ C_n ∩ {σ <= |n| + 3/2} = H_n, so K = H_n
+and k = 1, a contradiction. (vi) The case W_n ⊂ K, H_n ⊄ K follows by the symmetry x -> −x, which maps the cut grid to itself and
+swaps H and W (C_n -> C_{−n−(1,1,1)}, and σ = |n| + 3/2 -> σ = |m| + 3/2 for m = −n − (1,1,1)). (vii) So K is a union of whole
+unit cubes; its facets lie in grid planes u, v, w = const, so the convex K is a box. ∎
+
+Affine maps keep convexity, so in every sector of every parent the convex unions of pieces are the piece itself and the
+parallelepipeds of whole cells (cell = heptahedron + window). The k <= 6 enumeration agrees (control). In each sector: the only families inside are the piece itself and the parallelepipeds of whole cells
 (affine boxes). Across walls: boxes continue where the grid continues (T, O everywhere; C inside faces); elsewhere open.
 
 ## Papers (DICTO 14 Dec: "just this study for now ... 1 definitely.. and the rest as appropriate")
