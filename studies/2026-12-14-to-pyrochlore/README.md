@@ -62,3 +62,10 @@ Source read (arXiv 1610.03168, Schulte & Williams 2016, Sec. 5.4): {6,4|4} = reg
 truncated octahedra, diamond or pyrochlore. Polytope Wiki (Muoctahedron): "Its faces are the hexagonal faces of the bitruncated cubic
 honeycomb." Discovered by J. F. Petrie (1926); Coxeter, Proc. London Math. Soc. 43 (1937) 33-62 (to open). So: our split = the faces
 of {6,4|4} in four classes (four pyrochlores), one class of each at every vertex. Credit Petrie/Coxeter for the surface.
+
+## Figures (14 Dec, DICTO: "nice gold standard fig/renders for this study")
+figures/FIG-topy-unit.png, FIG-topy-network.png, FIG-topy-four.png, FIG-topy-cube-rd.png. Scenes exact (scripts/fig_scenes.py),
+rendered in Blender Cycles (scripts/fig_blender.py, 1400 px, 96 samples), laid out in the #43 style with the DICTO mark
+(scripts/fig_compose.py). Colours: regular tetrahedra red (the agreed tetrahedron colour); TO, RD, cube sand/slate and the four
+hexagon classes and kagome triangles neutral labels (said in the captions). One edge thickness throughout each panel.
+The corner panel is viewed down the corner's own axis (the four hexagon centres repeat by a quarter turn and flip about it).
