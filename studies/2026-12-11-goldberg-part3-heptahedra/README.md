@@ -477,3 +477,9 @@ Its findings settle two of the points first listed here:
 Comparator with the three kernels (con-ron run with --jobs=1), 18:06-19:39 JST, about 46 GB available: "Your solution is okay!",
 all three kernels accept the 54 theorems, exit 0. Negative control (7-I hypothesis |s| <= 1/2 changed to |s| <= 1): rejected
 ("theorem statement do not match"). Lean files identical in the public entry commits d466b3b, 89ffaa2 and 5356964 (14 Dec: docs only).
+
+### Palomar entry measurements (moved from PALOMAR-BLOCK.md status, 14 Dec)
+Status (DRAFT, delete at submission): entry commit c1d0ee6 (statement copies in Statement.lean, one module); public repository goldberg-revisited-part3-lean at d466b3b (the same Lean files; README and formalization.yaml added; test/DefEqCheck.lean left out). Build ok, DefEqCheck 0 errors,
+three kernels FINAL ok (54 theorems, standard axioms; NanoDa 2490 s peak 18.6 GB, con-ron 3080 s peak 36.1 GB). Full comparator (13 Dec, job p3-entry-comp3, clean clone of c1d0ee6, con-ron run single-threaded locally with --jobs=1 because the all-core run exceeded the 60 GB cage): "Your solution is okay!": statements match, con-ron, NanoDa and the Lean kernel accept, exit 0; 18:06 to 19:39 JST (about 1 h 33 min), about 46 GB available throughout.
+Negative control (13 Dec, job p3-negctl, on c1d0ee6): goldberg7I hypothesis |s| <= 1/2 changed to |s| <= 1 -> comparator "Challenge and solution theorem statement do not match: 'GoldbergRevisited.Heptahedra.goldberg7I_fillsSpace'", exit 1 (rejected, as it must be; the job's own grep looked for "does not match" and so printed FINAL FAIL).
+- 14 Dec: official Palomar workflow on 770969e stopped at the 1,000-line Challenge cap (fixed in 381b1c2). The 36.1 GB con-ron peak above is with ONE worker (KJOBS=1, job p3-entry-k); Palomar runs 2 workers on a 28 GiB-minimum runner, so its con-ron will run out of memory and con-leche decides.

@@ -1,14 +1,11 @@
 # Part III Lean entry: Palomar submission block (DRAFT, 13 Dec 2026)
 
-Status (DRAFT, delete at submission): entry commit c1d0ee6 (statement copies in Statement.lean, one module); public repository goldberg-revisited-part3-lean at d466b3b (the same Lean files; README and formalization.yaml added; test/DefEqCheck.lean left out). Build ok, DefEqCheck 0 errors,
-three kernels FINAL ok (54 theorems, standard axioms; NanoDa 2490 s peak 18.6 GB, con-ron 3080 s peak 36.1 GB). Full comparator (13 Dec, job p3-entry-comp3, clean clone of c1d0ee6, con-ron run single-threaded locally with --jobs=1 because the all-core run exceeded the 60 GB cage): "Your solution is okay!": statements match, con-ron, NanoDa and the Lean kernel accept, exit 0; 18:06 to 19:39 JST (about 1 h 33 min), about 46 GB available throughout.
-Negative control (13 Dec, job p3-negctl, on c1d0ee6): goldberg7I hypothesis |s| <= 1/2 changed to |s| <= 1 -> comparator "Challenge and solution theorem statement do not match: 'GoldbergRevisited.Heptahedra.goldberg7I_fillsSpace'", exit 1 (rejected, as it must be; the job's own grep looked for "does not match" and so printed FINAL FAIL).
-Released 14 Dec: paper #135 Version 1 published (10.5281/zenodo.25150972; its meta line cites 89ffaa2, same Lean files). Submission commit 770969e (CI memory fixes after 5356964; README/yaml corrected after an independent Fable review 14 Dec: convexity members, scope, Part II id). Before submission: repo CI green.
+Released 14 Dec: paper #135 Version 1 published (10.5281/zenodo.25150972; its meta line cites 89ffaa2: same theorems and definitions). Submission commit 381b1c2: Challenge.lean without blank lines and comments (1567 -> 921 lines, under Palomar's 1,000-line cap; code unchanged byte for byte; compare_statements.py compares code lines; README/yaml as corrected after the independent Fable review 14 Dec). Before submission: Palomar's OFFICIAL workflow passes on 381b1c2 (render machine, default-runner cage); GitHub CI advisory only.
 palomar_check.py must print OK on the final block + repository.
 
 ```
 Repository: https://github.com/DICTOR-Master/goldberg-revisited-part3-lean
-Commit (full hash): 770969ee6ab6f7a74e1d92b496396b3d975cdac6
+Commit (full hash): 381b1c228458e060ca91882569415a8bdaff9194
 Branch: main
 Comparator configuration path: comparator.json
 Relationship: I am a responsible author/maintainer of the formalisation.
@@ -26,7 +23,7 @@ theorem goldberg7IX_fillsSpace {w H : ℝ} (hH : 0 < H) (hw1 : 0 < w ^ 2 + 4 * w
 theorem goldberg7XXXV_fillsSpace : FillsSpace goldberg7XXXV
 with FillsSpace P := ∃ (ι : Type) (g : ι → Space ≃ᵃⁱ[ℝ] Space), IsTiling P g (Part I's definition, unchanged).
 
-Axioms: propext, Classical.choice, Quot.sound only (54 of 54 compared theorems). No sorry outside Challenge.lean. Challenge.lean (1567 lines, 66,283 bytes): its definitions block is a verbatim copy of GoldbergRevisited/Statement.lean (Parts I and II, then the Part III definitions in namespace Heptahedra), in one module, checked by scripts/compare_statements.py.
+Axioms: propext, Classical.choice, Quot.sound only (54 of 54 compared theorems). No sorry outside Challenge.lean. Challenge.lean (921 lines, 48,473 bytes): its definitions block is, line for line in its code, a copy of GoldbergRevisited/Statement.lean (Parts I and II, then the Part III definitions in namespace Heptahedra), in one module, checked by scripts/compare_statements.py.
 
 Comment / notes for the reviewer: Scope: Theorem 1 of paper #135 for all 56 symbols of Goldberg's 1978 table; the pentagonal prisms 7-II to 7-IX as right prisms (types 2 and 6 to 9 in the normal forms of Section 4 of the paper, under the convexity of the pentagon; types 3 and 4 in every position and size), 7-I right or inclined, inclined 7-II leaning along or across the glide axis; the other inclined prisms are open, and the completeness of the list is not decided. 7-X-0, 7-XV and 7-XV-0 are our reconstructions (no construction in the text). FillsSpace allows reflections. Checks: lake build; the comparator with the three kernels accepts all 54 theorems (on a 90 GB machine the kernel replays took about 1 h 33 min; con-ron alone peaked at about 36 GB); a copy with the 7-I hypothesis |s| <= 1/2 changed to |s| <= 1 is rejected (theorem statements do not match). The statements and proofs were written with an AI agent (Claude Code, Opus); no independent human line-by-line audit; the paper has not had human peer review.
 ```
