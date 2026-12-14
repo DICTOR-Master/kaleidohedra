@@ -29,3 +29,9 @@ Axioms: propext, Classical.choice, Quot.sound only (68 of 68 compared theorems).
 
 Comment / notes for the reviewer: Scope: one wall per kind is proved; the other walls of a kind are images under the parent's symmetry group (paper). The families are stated in the frame of one cone; same_fan and wall_agree carry the grid to any cone. Theorem 4 is formalised for the reshaped pentagonal bipyramid; the bound on corners and the classification of smooth Fano 3-polytopes are cited. Not formalised: the Euler characteristic of the shells (Proposition 3), and the wall counts of the non-Platonic deltahedra (exact computer algebra in the paper's study). Checks: lake build; the comparator with the three kernels accepts all 68 theorems; copies with a seam claimed at the rhombic dodecahedron (s = 2) and with the half-cube's cutting plane at x + y + z <= 2 are rejected. The statements and proofs were written with an AI agent (Claude Code, Opus); no independent human line-by-line audit; the paper has not had human peer review.
 ```
+
+INTERNAL (14 Dec 2026, evening; not for Palomar notes): automated review "Problems were identified", registration not offered.
+Liked: the convex-union classification (Theorem 3). Judged too weak: the seam results (representative walls and two one-parameter
+families: no obstruction or classification), and the six-dimensional statements (indexing of six vectors and the icosahedron's
+faces/edges: no projection result for the heptahedral cells or their incidences). Their instruction: update the repository and submit
+the corrected commit as a NEW submission (Palomar ID left blank), or withdraw to close this one.
