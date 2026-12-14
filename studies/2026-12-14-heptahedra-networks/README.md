@@ -244,6 +244,10 @@ lattice in one, fully twinned in the other, turned into each other by Fuller's m
    counts but not Goldberg polyhedra.
 6. Prestige: no other families inside a sector (Proposition: piece or box), so the networks are exactly twinned lattices of one cell.
 7. The anti-Mackay shell has no counterpart by whole cells (every face-parallel plane cuts pieces): where the networks differ from Mackay.
+7a. Tied networks: an all-triangle parent ties only through whole-number corner relations; the eight convex deltahedra (table); by
+   reshaping, exactly the smooth Fano parents tie (at most 8 corners; pentagonal bipyramid yes, icosahedron never; Batyrev,
+   Casagrande, Watanabe-Watanabe credited).
+7b. Prestige close: the icosahedron ties in 6D: the twin lattice is one 6D cubic lattice in shadow (Kramer-Neri, Duneau-Katz, Elser).
 8. Lean: what is machine-checked; prior art and sources checked; contributions (Winston close).
 
 ## Next (decisions given to DICTO 14 Dec)
