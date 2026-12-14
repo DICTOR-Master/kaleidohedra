@@ -79,9 +79,23 @@ Phil. Mag. 1984), Mackay icosahedron, Goldberg polyhedra (classes, chirality), s
 shells (nothing found), Mackay icosahedron as a space-filling cell tiling (nothing found). OEIS (14 Dec): all totals are known sequences, to credit, not claim: D A005904 (centred dodecahedral
 numbers), I A005902 (centred icosahedral / cuboctahedral numbers), C A005917 (rhombic dodecahedral numbers), T A005894 (centred
 tetrahedral numbers), O A001845 (centred octahedral numbers); per level A005903, A005901, A005914, A005893, A005899 (points on
-surfaces). Mackay 1962 full text: NOT READ (doi.org and journals.iucr.org refuse automated access, 403, 14 Dec); his construction
-is cited from secondary sources (Nature 1998 summary: sphere centres of successive shells on icosahedra; 20 slightly distorted fcc
-tetrahedra) until the original is read; the paper must not state more than those sources say.
+surfaces). Mackay 1962: page 916 read (DICTO's photo, 14 Dec; low resolution; pages 917-918 not seen, automated access refused, 403). What it
+says: in cubic close packing each sphere has 12 neighbours at the corners of a cuboctahedron, the second layer 42, the n-th layer
+10n^2 + 2 spheres. R. Buckminster Fuller (private communication, 1962) pointed out that a cuboctahedron of rigid rods jointed at its
+12 vertices can be distorted into a regular icosahedron (and further into an octahedron), the distances from the vertices to the
+centre contracting uniformly by 5%, each square face splitting into two equilateral triangles (Figs. 1, 2). The coordination
+polyhedron in hexagonal close packing is the twinned cuboctahedron. The icosahedral packing (Fig. 3, third layer shown): on each
+triangular face the layers succeed each other in the cubic close-packing sequence; each sphere not on an edge or vertex touches only
+6 neighbours, 3 above and 3 below, and is separated by 5% of its radius from its 6 neighbours in the plane of the face; the whole
+assembly can be distorted by the movement of Figs. 1-2 to cubic close packing in the form of a cuboctahedron.
+Credit in paper 1: the point counts (10n^2 + 2), the icosahedral packing with close packing on each face, and the distortion to the
+cuboctahedron are Mackay's (with Fuller's cuboctahedron-icosahedron movement, credited by Mackay). Not claimed from Mackay: anything
+on pages 917-918 (cells, density) until read.
+IDEA from page 916 (to test): since every sector is an affine image of the same cut cube grid, two parents whose cone fans match
+cone for cone (Fuller's movement: the icosahedron and the cuboctahedron with each square split into two triangles) have networks
+carried onto each other piece by piece by one piecewise-affine map, the exact, cell-level form of Mackay's "the whole assembly can
+be distorted". Under it the icosahedron's 20 twinned sectors would map to sectors of a cuboctahedron network; check which of its
+walls are seams.
 
 ## Families inside (scripts/families.py, k <= 6 pieces, FINAL ok)
 
