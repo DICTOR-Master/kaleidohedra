@@ -195,7 +195,16 @@ faces each force a neighbour that crosses the hexagon plane, then a second piece
 reflection x -> -x. pair, union_eq: K S is a union of whole cubes. Axioms propext, Classical.choice, Quot.sound; no sorry
 (lean/FamCheck.lean). Negative control lean/FamNeg.lean (drop "at least two"): fails. Not yet in Lean: "convex union of unit cubes is a box".
 
-## Side question (DICTO 14 Dec): the other deltahedra (scripts/delta.py; NUMERICAL scan, centre = the symmetry centre)
+## 14 Dec, DICTO "123 do please": exact Johnson counts and the box step
+
+2. scripts/delta_exact.py (FINAL ok): triaugmented triangular prism 21/21 and gyroelongated square bipyramid 24/24 walls are seams,
+exact in radicals (a coefficient whose minimal polynomial is not x - n); snub disphenoid 18/18 seams by elimination (lex Groebner of
+the edge equations and c*den - num; the factor the real solid satisfies, picked by the numerical c, is an irreducible cubic, e.g.
+8x^3 - 4x^2 - 3x + 1, so c is irrational). Table 2 of paper 1 now fully exact.
+3. lean/Box.lean (host 35a7900): box (convex union of the cubes of any set T: every cube coordinatewise between two cubes of T is in
+T) and pieces_box (Theorem 3 in full). Standard axioms; negative control lean/BoxNeg.lean (no convexity) fails.
+
+## Proposal (DICTO 14 Dec): the other deltahedra (scripts/delta.py; NUMERICAL scan, centre = the symmetry centre)
 
 Does an all-triangle parent tie its sectors closer? No: the triangles alone do not decide it. Walls where the lattice continues:
 tetrahedron 6/6, triangular bipyramid 9/9 (any height: the equator corners sum to zero, S = -N), octahedron 12/12,

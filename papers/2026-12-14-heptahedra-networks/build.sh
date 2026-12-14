@@ -7,6 +7,8 @@ TODAY=$(TZ=Asia/Tokyo date +%s)
 for d in $(grep -oE "[0-9]{1,2} December 2026" paper.html | sort -u | tr " " "_"); do
   t=$(TZ=Asia/Tokyo date -d "$(echo $d | tr _ " ")" +%s); [ "$t" -le "$TODAY" ] || { echo "FUTURE DATE in paper.html: $d"; exit 1; }
 done
+# guard (DICTO 14 Dec 2026, rule feedback-dicto-proposed): his ideas are proposals, never questions
+if grep -n -i -E "DICTO asked|DICTO wondered|DICTO's question|its questions|the questions? (on|whether)|questions? to (DICTO|us)" paper.html; then echo "QUESTION FRAMING of DICTO's ideas: write 'DICTO proposed'"; exit 1; fi
 D=2026-12-14-heptahedra-networks
 H=${PRINT_HOST:?set PRINT_HOST to the print host}
 R=${PRINT_DIR:-kaleidohedra-papers}
