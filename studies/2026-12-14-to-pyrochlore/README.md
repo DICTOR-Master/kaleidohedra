@@ -161,3 +161,12 @@ network 1, 6, 18, 48, 78, 126, 182, ... = A299268 ("crs", the pyrochlore); TOs o
 = A005914; heptahedra kagome shells: hexagons 10n(n+1) = A163761, triangles per cone = A002061 (whole shell 20 x A002061, not in OEIS,
 a plain multiple). No new sequence; the agreement is independent evidence for the reading (diamond, pyrochlore). Not lonsdaleite:
 A008264 is 1, 4, 12, 25, 44, ... (parts at the 4th term). OEIS comment on A299268 possible once the paper has a DOI (DICTO writes).
+
+## Truncated tetrahedra at TO corners (DICTO 14 Dec: "can they share any kind of tip combination" -> corners; "a possible shared
+## pyrochlore network"). scripts/tt_corners.py, tt_shared.py: exact (integer planes, rational vertices); control TT at centre overlaps.
+Equal edges. 256 placements with a TT corner on a TO corner: 80 overlap, 80 face, 48 edge, 48 corner only (2 per TO corner, mirror
+images, which overlap each other). Around one lone TO all 24 corners can carry a corner-only TT at once (maximum cliques: 24, 64 ways);
+the TTs then touch each other (24 face, 8 edge, 12 corner contacts). Inside the TO-pyrochlore network (the TO and its 4 linked TOs):
+24 of the 48 avoid the linked TOs; at most 12 together (4096 ways); each of those meets a linked TO face to face (hexagon), so it is
+corner-shared with one TO and face-shared with the next. Octet truncated at a third: TT + TO + cuboctahedra at the nodes = cantic
+cubic honeycomb (classical); at a half: octahedra + cuboctahedra (rectified cubic, classical).
