@@ -188,3 +188,11 @@ Block = convex hull of the cluster: 4 regular hexagons (the outer TOs' far faces
 centrally symmetric; Minkowski / Venkov-McMullen). (2) Copies on the honeycomb grid, shifted and/or inverted (the two orientations the
 cube's symmetries give): NO; no copy can cover the space just outside any of the 4 uneven hexagons, so not even one surround exists.
 Control: a single TO finds its surround of 14 (Kelvin's honeycomb). Not covered: copies off the honeycomb grid or at other angles.
+
+## TO and TT in the truncated octet (DICTO 14 Dec: "the COs dont count as anything like pyrochlore or kagome when connecting TO and
+## ... TT network?"). scripts/tt_to_net.py, exact; FINAL ok (repeat filled exactly; no overlaps; control: a wrong split fails).
+Contacts per cell: TO: 8 hexagons to TTs, 6 squares to COs, 12 edges to TOs (never a TO face). TT: 4 hexagons to TOs, 4 triangles
+to COs, 6 edges to TTs. CO: 6 squares to TOs, 8 triangles to TTs; COs never touch each other. TO-TT through hexagons splits by the TT's
+orientation (up/down) into two diamonds, each TO in both (4+4), hexagon centres = a pyrochlore for each (the same pattern as Kelvin's
+honeycomb, Theorem 1); CO-TT through triangles: the same, triangle centres two pyrochlores. Around every TT: 4 TOs and 4 COs on the
+alternate corners of a cube. TO+TT arrangement = fluorite (TOs Ca on fcc, TTs F on the tetrahedral holes): classical; the split is a reading.
