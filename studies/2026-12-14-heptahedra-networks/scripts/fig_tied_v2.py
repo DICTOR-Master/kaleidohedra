@@ -1,6 +1,6 @@
 """Figure: tied networks, v2 (DICTO 14 Dec: the Platonic solids in their colours; the first draft fig_tied.py is kept).
-Tetrahedron red, octahedron yellow, icosahedron blue; the other deltahedra, not Platonic, neutral. Walls as in fig_seams_v2.py:
-thin white where the lattice continues, thick near-black at seams.
+Tetrahedron red, octahedron yellow, icosahedron blue; the other deltahedra, not Platonic, neutral. Walls as in fig_seams_v2.py (wallstyle.py): seam thick black
+with a white edge, lattice continues thin dashed white; drawn key.
 Figure: tied networks. Top two rows: the eight convex deltahedra (centre = symmetry centre; coordinates as delta.py), walls grey
 where the lattice of points continues, dark red at seams; expected seam counts 0, 0, 0, 10, 18, 21, 24, 30 (delta.py). Then the
 pentagonal bipyramid reshaped to whole-number corners (Lean DictoHeptahedra.Lift: all 15 walls continue) and the icosahedron with
@@ -10,7 +10,14 @@ import sys; OUT = sys.argv[1]; sys.argv = sys.argv[:1]
 from netfig_common import *
 from PIL import ImageDraw
 import netfig_common
-netfig_common.SEAM = (28, 28, 28); netfig_common.CONT = (255, 255, 255)        # v2 wall colours (red would clash with the tetrahedron)
+from wallstyle import seg, keyed
+def draw_walls(V, C, R, lim, size, im):
+    W = classify(C); dr = ImageDraw.Draw(im); FV = faces(V)
+    for X, Y, sm in sorted(W, key=lambda w: w[2]):
+        vis = any((R @ n)[2] > 1e-6 for n, idx in FV if abs(n @ X - n @ V[idx[0]]) < 1e-4 and abs(n @ Y - n @ V[idx[0]]) < 1e-4)
+        if not vis: continue
+        a = proj(R, lim, np.zeros(3), size, X); b = proj(R, lim, np.zeros(3), size, Y); seg(dr, a[:2], b[:2], sm)
+    return W
 COLOURS = {'tetrahedron': (205, 62, 40), 'octahedron': (232, 200, 82), 'icosahedron': (58, 112, 205)}
 exec(open('delta.py').read().split("for name,P in S.items():")[0])      # the eight deltahedra S (name -> corners)
 expect = {'tetrahedron': 0, 'triangular bipyramid': 0, 'octahedron': 0, 'pentagonal bipyramid': 10, 'snub disphenoid': 18,
@@ -43,5 +50,6 @@ for p, a in zip(V, axis):
     x, y, _ = proj(R, lim, np.zeros(3), size, p); dr.ellipse([x - 26, y - 26, x + 26, y + 26], fill=AX[a], outline=(40, 40, 40), width=3)
 cells.append((im, 'icosahedron, lifted to 6D', 'corner colour = 6D axis (±v_k)\nevery face: three axes'))
 sheet(cells, 5, 'Tied networks: what makes the lattice continue', out=OUT, cell=320,
-      note='white: lattice continues; black: seam. Not the triangles but whole-number corner relations decide; the icosahedron ties only in 6D')
+      note='Not the triangles but whole-number corner relations decide; the icosahedron ties only in 6D')
+keyed(OUT, 320)
 print('FINAL ok' if ok else 'FAIL')
