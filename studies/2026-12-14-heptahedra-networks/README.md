@@ -58,6 +58,12 @@ by triangles, and the shells keep the full mirror symmetry while GP(s+1, 1) is c
 D 60 T(s+1) hexagons (12 five-valent and 20 six-valent vertices), C 24 T(s+1) (8 six-valent), T 4 T(s+1) (4 three-valent),
 O 8 T(s+1) (all four-valent).
 
+## Papers (DICTO 14 Dec: "just this study for now ... 1 definitely.. and the rest as appropriate")
+
+Paper 1 (decided): the DICTO-Heptahedra networks are twinned lattices (seam classification + results 1-5 + shell surfaces). As
+appropriate: core-shape fact into #126 next version; families inside as a section of paper 1 unless a theorem of its own; twinned
+crystals as credited context after prior art; exact seams in Lean for a later Palomar entry.
+
 ## Next (decisions given to DICTO 14 Dec)
 
 - Exact form of results 1-5 (sympy, Q(√5)); Lean: the per-cone frame is already #126's cone part.
