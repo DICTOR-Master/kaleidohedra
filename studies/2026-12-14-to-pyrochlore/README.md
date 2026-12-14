@@ -289,3 +289,7 @@ mostly confirmation. Verdict: low novelty; at most a short credited section in t
   no_dot_neg_one_even (even n: no two) and the witnesses (3D, 7D). Standard axioms only. Negative controls HyperDiagNeg2.lean
   (no-three claimed for 4k+3; bound tightened to m <= n): both refused (omega; mod_cast). So a(n) = 1 (even), 2 (4k+1),
   <= n+1 with equality at 3 and 7, all in Lean; equality for general 4k+3 = Hadamard existence (not formalised).
+- DECIDED (DICTO 14 Dec, "you seem to be advising both"): ONE home. The n-dimensional Lean theorems (HyperDiag.lean) go into
+  #137's Lean entry with the honeycomb classification (no separate entry, no new repo). Main theorem = ours (classification +
+  n-dimensional diamond-node law); classical lemmas credited inside (parity; odd distances; n+1 bound; Schoenberg/Hadamard).
+  OEIS entry links #137.
