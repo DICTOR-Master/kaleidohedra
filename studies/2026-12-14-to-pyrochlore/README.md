@@ -239,3 +239,14 @@ pyrochlore network and its twin filling its voids.
 - G2 gyrated alternated cubic: NO split by any single face kind (O-O, O-T, T-T: no cell has 4 such links on a regular tetrahedron).
   The lonsdaleite expectation was wrong for single-kind links: across each gyrated plane a tetrahedron trades one O neighbour for a
   T, an octahedron two T for two O. 25 of 28 settled; remaining G3, G4 (elongated: prism layers), G15 (gyroelongated triangular).
+- CLASSIFICATION COMPLETE, 28 of 28 (14 Dec, evening):
+  G15 gyroelongated triangular prismatic (triangular prisms + cubes): every cell an upright prism in horizontal layers (gyration
+  shifts layers only): prismatic proof, no split.
+  G3 elongated / G4 gyroelongated alternated cubic: one-layer octet slab between prism layers (source: each prism meets a
+  tetrahedron at one end, an octahedron at the other). By single face kind: prism-prism (squares) 3 links, prism-T and prism-O
+  (triangles) at most 2 each; T-O: a slab tetrahedron has 3 octahedron links; a slab octahedron keeps 6 of its 8 face directions
+  and slab_check.py (exact) finds no regular tetrahedron among them (control: full octet octahedron gives exactly the 2
+  alternating sets). No split.
+  RESULT: diamond splits occur only in G1 alternated cubic (octet), G10 cantic (truncated octet), G28 bitruncated (Kelvin),
+  rectified cubic (CO-O); every other uniform honeycomb has none. Next: the 28-row table with each dual named, theorem stated
+  and checked against every row.
