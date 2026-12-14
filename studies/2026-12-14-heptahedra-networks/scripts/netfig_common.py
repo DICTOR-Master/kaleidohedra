@@ -2,7 +2,7 @@
 Geometry: each cone (O, X, Y, Z) of a parent carries the frame a_k = (2/3)(X_k - O); the cube n + [0,1]^3 is cut by
 x0 + x1 + x2 = |n| + 3/2 into the heptahedron H_n (below; 10 corners, a translate of H_0) and the window W_n (above).
 Drawing: the house renderer render_cleo.py (solid faces, crisp edges, z-buffer, orthographic). Colours label the two pieces
-(heptahedron tan, window slate) or walls (continuing grey, seam dark red); never solids."""
+(heptahedron tan, window slate) or walls; a Platonic solid itself is drawn in its agreed colour (DICTO 14 Dec)."""
 import sys, os, itertools, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from scipy.spatial import ConvexHull
