@@ -6,8 +6,9 @@ pieces (u+v+w >= 3/2 halves, s <= D-1) included. Numeric, tolerance 1e-9 (exact 
 import sys, itertools, numpy as np
 exec(open('layer2.py').read().split('def spawn')[0].replace('DEPTH = int(sys.argv[1]); ', ''))
 D = int(sys.argv[1]); S = solids(); allok = True
-HC = np.array([(0, 0, 0)] + list(set(itertools.permutations((1, .5, 0)))))          # half-cube u+v+w <= 3/2, corners
-WC = np.array([(1, 1, 1)] + list(set(itertools.permutations((0, .5, 1)))))          # its window half
+HC = np.array([(0, 0, 0)] + list(set(itertools.permutations((1, 0, 0)))) + list(set(itertools.permutations((1, .5, 0)))))   # half-cube u+v+w <= 3/2: 10 corners
+WC = 1 - HC                                                                          # its window half (point reflection in the cube centre): 10 corners
+assert len(HC) == 10
 for nm in ['dodecahedron', 'icosahedron', 'cube', 'tetrahedron', 'octahedron']:
     tets = [np.array(T, float) for T in S[nm]]
     faces = []                                                   # parent face planes n.x = h (outer triangles of cones, merged)
@@ -22,9 +23,7 @@ for nm in ['dodecahedron', 'icosahedron', 'cube', 'tetrahedron', 'octahedron']:
         for n in itertools.product(range(D + 1), repeat=3):
             if sum(n) > D: continue
             P = (HC + n) @ M.T; npieces += 1
-            c = (Mi @ P.T).T - n
-            ok1 &= np.allclose(np.sort(c, 0), np.sort(HC, 0), atol=1e-9)
-            hexv = P[1:]; ok2 &= all(abs(gauge(x) - (1 + 2 * sum(n) / 3)) < 1e-9 for x in hexv)
+            hexv = P[4:]; ok2 &= all(abs(gauge(x) - (1 + 2 * sum(n) / 3)) < 1e-9 for x in hexv)
     # (1) also against the layer2.py shell build itself: every built piece is one of these half-cubes
     L = [(T, O) for T in S[nm]]; have = {}; lay = L
     for _ in range(D):
@@ -34,6 +33,8 @@ for nm in ['dodecahedron', 'icosahedron', 'cube', 'tetrahedron', 'octahedron']:
     for T, t in have.values():
         M = np.array([2 / 3 * (T[k] - T[0]) for k in (1, 2, 3)]).T; n = np.linalg.solve(M, t)
         okb &= np.allclose(n, np.round(n), atol=1e-9) and (np.round(n) >= 0).all()
+        G = cut(T) + t; Hn = (HC + np.round(n)) @ M.T
+        ok1 &= len(G) == 10 and all(min(np.linalg.norm(Hn - g, axis=1)) < 1e-9 for g in G) and all(min(np.linalg.norm(G - h, axis=1)) < 1e-9 for h in Hn)
     # (3) walls
     def wall_faces(T, X, Y):
         M = np.array([2 / 3 * (T[k] - T[0]) for k in (1, 2, 3)]).T
@@ -54,6 +55,6 @@ for nm in ['dodecahedron', 'icosahedron', 'cube', 'tetrahedron', 'octahedron']:
         X, Y = sh; A = wall_faces(tets[i], X, Y); B_ = wall_faces(tets[j], X, Y); nw += 1
         ok3 &= (A == B_ and len(A) > 0)
     ok = ok1 and ok2 and okb and ok3; allok &= ok
-    print(f"{nm}: {len(tets)} cones, {npieces} half-cubes; frame form {ok1}; layer2 pieces on the grid {okb} ({len(have)}); "
+    print(f"{nm}: {len(tets)} cones, {npieces} half-cubes; built pieces = half-cubes of their cone's grid (10 corners each) {ok1}; layer2 pieces on the grid {okb} ({len(have)}); "
           f"hexagons on scale 1+2s/3 {ok2}; walls {nw}, face to face {ok3}", flush=True)
 print('FINAL ok' if allok else 'FINAL FAIL')

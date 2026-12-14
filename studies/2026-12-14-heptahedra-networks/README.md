@@ -58,6 +58,39 @@ by triangles, and the shells keep the full mirror symmetry while GP(s+1, 1) is c
 D 60 T(s+1) hexagons (12 five-valent and 20 six-valent vertices), C 24 T(s+1) (8 six-valent), T 4 T(s+1) (4 three-valent),
 O 8 T(s+1) (all four-valent).
 
+## Correction to scripts/frames.py (14 Dec, same day)
+
+The first run used a half-cube with 7 of its 10 corners, and its "frame form" test compared a set with itself. Fixed: the half-cube
+has 10 corners (origin, three of (1,0,0) type, six of (1,1/2,0) type); test (1) now compares every piece the layer2 rule builds,
+corner for corner, with the half-cube of its cube in its cone's frame. Rerun: all five parents FINAL ok, walls face to face with the
+full pieces.
+
+## Mackay (prior art, item 2) and grid points (scripts/grid_points.py, FINAL ok)
+
+Grid points per level d (distinct (2/3)(n1 X + n2 Y + n3 Z), sum d): icosahedron 1, 12, 42, 92, 162 = 10 d^2 + 2, totals 1, 13, 55,
+147, 309: the shells of the Mackay icosahedron (A. L. Mackay, A dense non-crystallographic packing of equal spheres, Acta Cryst. 15
+(1962) 916-918, doi:10.1107/S0365110X6200239X: sphere centres of successive shells on icosahedra, 20 slightly distorted fcc
+tetrahedra round a common vertex; the same 20-tetrahedra structure as icosahedral twinned particles, Ino, J. Phys. Soc. Japan 27
+(1969) 941-953; Marks 1984). So the icosahedron network is a tiling of all space by heptahedra and their windows whose corners'
+grid is Mackay's packing: credit Mackay for the points and the shells; new here (as far as checked): the space-filling cells, the
+seam classification for the five parents, the shell surfaces. Others: D 1, 32, 122, 272, 482 (30 d^2 + 2); C 1, 14, 50, 110, 194
+(12 d^2 + 2); T 1, 4, 10, 20, 34 (2 d^2 + 2); O 1, 6, 18, 38, 66 (4 d^2 + 2). Searches (14 Dec): icosahedral twins (Wikipedia; Marks,
+Phil. Mag. 1984), Mackay icosahedron, Goldberg polyhedra (classes, chirality), space-filling cones / twin boundaries / concentric
+shells (nothing found), Mackay icosahedron as a space-filling cell tiling (nothing found). To do before the paper: OEIS for the
+other four sequences; the full Mackay paper.
+
+## Families inside (scripts/families.py, k <= 6 pieces, FINAL ok)
+
+Inside a sector the tiling is NOT face to face (each piece has 10 neighbours; on a square shared by two cubes the two hexagonal
+planes cut different diagonals, one unit apart); across walls it is (result 3). Convex unions of k pieces, up to translation and
+the 12 symmetries of the cut grid: k = 1: the piece (7 faces, 10 corners, 15 edges); k = 2: the cube (H + window); k = 3, 5: none;
+k = 4: 1 x 1 x 2 box; k = 6: 1 x 1 x 3 box (connected sets checked: 1, 3, 10, 77, 625, 6256).
+Proof that this holds for every k (by hand, to write out): if a convex union holds a piece H of a cube but not its window, the
+hexagon of H is on its boundary, so the union lies on H's side of that plane; every other piece below it would expose its own
+hexagon on a lower plane, which H crosses: impossible. So a convex union is one piece, or whole cubes only, and a convex union
+of unit cubes is a box. In each sector: the only families inside are the piece itself and the parallelepipeds of whole cells
+(affine boxes). Across walls: boxes continue where the grid continues (T, O everywhere; C inside faces); elsewhere open.
+
 ## Papers (DICTO 14 Dec: "just this study for now ... 1 definitely.. and the rest as appropriate")
 
 Paper 1 (decided): the DICTO-Heptahedra networks are twinned lattices (seam classification + results 1-5 + shell surfaces). As
