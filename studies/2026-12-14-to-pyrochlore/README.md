@@ -196,3 +196,38 @@ to COs, 6 edges to TTs. CO: 6 squares to TOs, 8 triangles to TTs; COs never touc
 orientation (up/down) into two diamonds, each TO in both (4+4), hexagon centres = a pyrochlore for each (the same pattern as Kelvin's
 honeycomb, Theorem 1); CO-TT through triangles: the same, triangle centres two pyrochlores. Around every TT: 4 TOs and 4 COs on the
 alternate corners of a cube. TO+TT arrangement = fluorite (TOs Ca on fcc, TTs F on the tetrahedral holes): classical; the split is a reading.
+
+## THE ANDREINI CLASSIFICATION (DICTO 14 Dec: "is there potentially somewhere new we could apply this reading" -> 28 -> "make it so!")
+PURPOSE: for each of the 28 convex uniform honeycombs (Grünbaum 1994 numbering G1-G28; Johnson 1991; list from the Wikipedia article
+"Convex uniform honeycomb", saved in andreini/ with date), and each kind of face, decide exactly whether the cells linked through
+those faces split into diamond nets (each cell's faces of that kind in sets of four, tetrahedrally), the face centres then forming
+pyrochlores - possibility AND impossibility.
+METHOD: (1) exact cells for all 28 (Wythoff with rational seeds of the right combinatorial type for the 13 cubic-family forms; layered
+constructions for the 11 prismatic and 5 non-Wythoffian forms; affine images keep every face adjacency); fill certified by volume per
+repeat. (2) Link graph per face class (cell kinds + polygon). (3) Splits: cells sorted into classes modulo the doubled translation
+lattice; exhaustive search for selections of edge classes giving every chosen cell degree 4; each candidate tested as a diamond
+(labelled quotient graph = diamond's, and coordination sequence A008253). Scope stated in the result: splits periodic under the
+doubled lattice. CONTROLS: Kelvin (G28 bitruncated) and the truncated octet (G10 cantic) must find their known splits; the cubic
+honeycomb (G22) must find none. Prismatic forms: every lateral link stays in one layer (planar), every end link is a vertical chain:
+the search must confirm no diamond.
+
+## DICTO's proposal (14 Dec): duals have equal bearing ("in any question or situation the dual has equal bearing on the resolution...
+## demonstrating their intrinsic link"). In this classification: cells linked through faces = the edge skeleton of the DUAL honeycomb
+(dual vertex per cell, dual edge through each face); every split found is a diamond in the dual's frame. Table rows will name the
+dual (Conway's catoptric tessellations). Earlier instances: octet node = rhombic dodecahedron (dual of the cuboctahedron); the TO-
+pyrochlore network and its twin filling its voids.
+
+### Andreini progress (14 Dec, afternoon)
+- build_cache.py: all 13 Wythoff honeycombs built and certified (census, face pairing, exact fill per repeat).
+- split2.py (tetrahedral links, diamond PROVED by one tetrahedron T or -T at every cell; exact cover): controls pass - cubic none;
+  Kelvin hexagons 4 diamonds (squares none); truncated octet TO-TT hexagons 2, CO-TT triangles 2. New: rectified cubic CO-O triangles
+  4 diamonds, each cell in two (Kelvin's pattern).
+- PRISMATIC (11, Grünbaum list incl. the cubic): NO split, proof: every cell an upright prism in horizontal layers, every link vertical
+  or horizontal; a regular tetrahedron's four vectors have mutual dot -r^2/3 (nonzero), so none can be vertical (a vertical one forces
+  the others to have a vertical component yet not be vertical), and four horizontal vectors are coplanar. Exact, for every face kind.
+- Remaining: the 5 non-Wythoff (G2 gyrated alternated cubic: lonsdaleite expected; G3, G4 elongated; G12 gyrated triangular prismatic;
+  G15 gyroelongated triangular prismatic: check layering before applying the prism argument).
+- Count check (14 Dec, 16:00): 28 = 13 Wythoff + 10 prismatic (cubic counted once) + 5 gyrated/elongated. G12 gyrated triangular
+  prismatic is all upright prisms in layers: the prismatic proof applies unchanged (every link vertical or horizontal). So 24 of 28
+  settled; remaining 4: G2 gyrated alternated cubic, G3/G4 elongated and gyroelongated alternated cubic, G15 gyroelongated triangular
+  prismatic (layering to check). split.py (first version, superseded by split2.py) deleted.
