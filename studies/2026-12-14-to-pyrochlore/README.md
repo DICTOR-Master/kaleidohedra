@@ -19,3 +19,10 @@ the TOs of one diamond net are kept: every TO edge is shared by three TOs, one o
 octet struts gives nodes of 4, 6 and 8 struts, never the 12 of the octet truss: at the strut's own scale the union is not an octet
 truss. Adding the pyrochlore of the hexagon centres (each edge two struts, straight through a middle node) gives 2, 4 and 6.
 Open: an octet truss at a LARGER scale inside the union; needs DICTO's choice of which points are its nodes.
+
+## The hexagon reading (DICTO: "the scale seeming similar for the hexagon basis of the TO and the known pyrochlore network")
+
+The TO's hexagons and the pyrochlore's hexagonal rings are the same size (side one octet strut) and lie in the same four
+orientations. scripts/hex_match.py (exact, every placement of the TO on the octet grid): a TO can lie with at most ONE of its
+eight hexagons on a pyrochlore hexagon. Half the placements of the TO honeycomb achieve this for every TO at once: each TO then
+shares one hexagon, 9 of its 36 edges and 12 of its 24 corners with the pyrochlore; the other half share nothing.
