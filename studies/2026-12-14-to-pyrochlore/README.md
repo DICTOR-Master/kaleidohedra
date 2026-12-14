@@ -250,3 +250,14 @@ pyrochlore network and its twin filling its voids.
   RESULT: diamond splits occur only in G1 alternated cubic (octet), G10 cantic (truncated octet), G28 bitruncated (Kelvin),
   rectified cubic (CO-O); every other uniform honeycomb has none. Next: the 28-row table with each dual named, theorem stated
   and checked against every row.
+
+### Sources check, idea 1: close-packed (Frank-Kasper) structures (14 Dec, DICTO "start that sources check")
+Checked: own studies (2026-10-28-halves-physics: Laves stackings exact; 2026-12-05-residual-goldberg: C15 Z16 cell exact;
+2026-10-16-ocd-pyrochlore prior art: Frank-Kasper disclination models); web: Wikipedia Laves phase / MgCu2; Giesselmann et al.
+2023 (Z. anorg. allg. Chem., Laves superstructures); Hynninen/van Blaaderen-group colloidal C15 (ACS Nano 2017, "diamond of
+large spheres + pyrochlore of small"); Nature Commun. 2023 clathrate hydrates <-> Frank-Kasper duals; Chen et al. 2022 Angew.
+(A15 rod network, dual of Weaire-Phelan); AFLOW C14 prototype; kagome-sublattice database (arXiv 2103.06187).
+KNOWN (credit, not ours): C15 MgCu2: Mg on cubic diamond, Cu on pyrochlore; C14 MgZn2: Mg lonsdaleite-like; C36 mixed. So the
+Laves predictions are textbook. NOT FOUND: a complete pass over the Frank-Kasper types asking which carry a diamond split by
+one face kind of their cells (our definition). Expected outcome: C15 and its intergrowths only (C14 lonsdaleite, A15 chains):
+mostly confirmation. Verdict: low novelty; at most a short credited section in the TO-pyrochlore paper.
