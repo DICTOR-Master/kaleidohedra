@@ -1225,6 +1225,16 @@
    "status": "submitted",
    "aixiv": "2612.04421",
    "date": "2026-12-14 09:30"
+  },
+  {
+   "n": "136",
+   "title": "The DICTO Heptahedra Networks",
+   "zenodo": "10.5281/zenodo.25179193",
+   "tier": "lean",
+   "categories": "['math.MG']",
+   "label": "ai-derived",
+   "flag": "released 14 Dec",
+   "status": "queued"
   }
  ],
  "PAUSED": "lifted 2026-11-25 (DICTO: 'start', Lean papers first); restart confirmed 26 Nov ('lean verified first was plan')"

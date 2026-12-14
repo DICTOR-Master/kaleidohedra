@@ -1367,6 +1367,25 @@
     "compared_theorems": 54,
     "palomar": "ready, not submitted"
    }
+  },
+  "136": {
+   "title": "The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions. Cuboctahedral and Icosahedral: Seams, Shells and Families",
+   "doi": "25179192",
+   "doi_v1": "25179193",
+   "date": "2026-12-14",
+   "version": 1,
+   "notes": [
+    "Published 14 Dec 2026 (Version 1, 10.5281/zenodo.25179193; concept 10.5281/zenodo.25179192; folder papers/2026-12-14-heptahedra-networks; study 2026-12-14-heptahedra-networks). DICTO 14 Dec 'heptahedra networks read ok' (after the Fable review fixes and the cube to rhombic dodecahedron result); then 'yes' to one correction (the non-Platonic deltahedra wall counts are computer algebra, not Lean).",
+    "Results: Proposition 1 (each sector = the cut cube grid of #126 in the cone's frame), Proposition 2 (same fan, same network), Theorem 1 (exact seams of the five Platonic parents: tetrahedron, octahedron none; cube 12 edges; icosahedron 30; dodecahedron 90), Theorem 2 (Fuller's jitterbug: cuboctahedron one fcc lattice, every t > 1 all 30 walls seams: one twin lattice; DICTO's conjecture), Theorem 2b (second twin pair, found in the Fable review: cube face centres to (s,0,0): 1<s<2 all 36 walls seams, s = 2 rhombic dodecahedron one bcc lattice; DICTO 'highly important finding'), Proposition 3 (shells: T(s+1) hexagons per cone, sphere surfaces; Goldberg counts, not Goldberg polyhedra), Theorem 3 (families inside a sector: piece or box), Proposition 4 (no flat seam: no anti-Mackay counterpart), Theorem 4 (tied all-triangle parents = smooth Fano polytopes; pentagonal bipyramid reshaped ties; icosahedron never), Theorem 5 (icosahedral network = shadow of Z^6).",
+    "Lean entry: https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean, commit 06ada867c4c88e435ae573af077e211d976391f4 (06ada86; Lean files as e369a1d, comparator 'Your solution is okay!' with three kernels, negative controls rejected), 68 compared theorems (namespace DictoHeptahedra.Networks). Not in Lean: Euler characteristic of the shells and the smooth Fano classification (Lean roadmap; DICTO plans a new version when done), wall counts of the non-Platonic deltahedra (exact computer algebra).",
+    "Palomar: ready, not submitted (DICTO submits after the repo CI is green; PALOMAR-BLOCK.md in the paper folder)."
+   ],
+   "lean": {
+    "repository": "https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean",
+    "commit": "06ada867c4c88e435ae573af077e211d976391f4",
+    "compared_theorems": 68,
+    "palomar": "ready, not submitted"
+   }
   }
  },
  "strands": [
@@ -14127,6 +14146,14 @@
    "doi": "10.5281/zenodo.25150972",
    "concept": "10.5281/zenodo.25150971",
    "adds": "new paper: all 56 heptahedra symbols fill space (Lean; prisms right, 7-I/7-II inclined as stated), local-chart method, James's tiling exact over the family, two caption misprints (7-XXV, 7-XXVI), 13 figures"
+  },
+  {
+   "date": "2026-12-14",
+   "paper": "#136 The DICTO Heptahedra Networks",
+   "version": 1,
+   "doi": "10.5281/zenodo.25179193",
+   "concept": "10.5281/zenodo.25179192",
+   "adds": "new paper: every sector is one cut cube grid; exact seams of the Platonic parents; two twin pairs (jitterbug cuboctahedron-icosahedron; cube-rhombic dodecahedron); families; tied parents = smooth Fano polytopes; six-dimensional shadow; 68 Lean theorems"
   }
  ],
  "status_box": [
