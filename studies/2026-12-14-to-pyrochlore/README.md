@@ -170,3 +170,14 @@ the TTs then touch each other (24 face, 8 edge, 12 corner contacts). Inside the 
 24 of the 48 avoid the linked TOs; at most 12 together (4096 ways); each of those meets a linked TO face to face (hexagon), so it is
 corner-shared with one TO and face-shared with the next. Octet truncated at a third: TT + TO + cuboctahedra at the nodes = cantic
 cubic honeycomb (classical); at a half: octahedra + cuboctahedra (rectified cubic, classical).
+
+## Resin pockets of the five-TO cluster (DICTO 14 Dec: "resin fill to see what shape would be sharing the corners"; "compute five TO
+## resin pockets"). scripts/resin_pockets.py, exact; FINAL ok (volumes add up exactly; no overlap; resin connected by sampling).
+Resin = convex hull of the cluster minus the five TOs. Hull: 8 hexagons + 6 squares (a large truncated-octahedron shape), volume
+6464/3 (TO = 256, doubled coordinates). Resin volume 2624/3 (41/12 TO), ONE connected piece. Split as the honeycomb splits it (the
+other TOs of Kelvin's honeycomb cut by the hull): 10 convex pieces, one on each free face of the centre TO:
+- 6 on its squares: 8 faces (full TO square toward the centre; 2 full regular hexagons against two outer TOs; 2 half-hexagon trapezoids;
+  on the shell a 3x1 rectangle and 2 trapezoids 1,2,1,3), 12 corners, volume 96 = 3/8 TO;
+- 4 on its free hexagons: 8 faces (full hexagon toward the centre; 3 full squares against the three outer TOs; 3 half-hexagon trapezoids;
+  on the shell a truncated triangle, sides 1,2,1,2,1,2), 12 corners, volume 224/3 = 7/24 TO.
+6 x 96 + 4 x 224/3 = 2624/3. The pieces meet each other on the half-hexagons.
