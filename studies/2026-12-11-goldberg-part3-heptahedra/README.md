@@ -471,3 +471,9 @@ Its findings settle two of the points first listed here:
 > pilot-build (timeout 280), fix, scan, axioms, commit. Then M2c: assemble 7-II (planar group words s, g, G and lattice;
 > U3 invariance by composition identities; charts from t2_local / t2_line: corners A, B, D, E, C, the far break point F
 > with the case split on |BC| - |DE|, edge points), using cones_cover_of_balanced, corner_cover, tiling_of_local_cover.
+
+## Full comparator on the Palomar entry (job p3-entry-comp3, 13 Dec 2026)
+
+Comparator with the three kernels (con-ron run with --jobs=1), 18:06-19:39 JST, about 46 GB available: "Your solution is okay!",
+all three kernels accept the 54 theorems, exit 0. Negative control (7-I hypothesis |s| <= 1/2 changed to |s| <= 1): rejected
+("theorem statement do not match"). Lean files identical in the public entry commits d466b3b, 89ffaa2 and 5356964 (14 Dec: docs only).
