@@ -245,7 +245,7 @@ let stackingsWorld = null; // The Stackings World: the rule of halves on the sta
 let hexoctWorld = null; // HexOct: the two layer tiles of #75 stacked into any close-packed stacking, in Kaleidohedra (DICTO 2026-10-31; moved from Polyhedraverse 2026-11-01)
 let pentaGpWorld = null; // Penta-die ↔ Goldberg GP(2,1) (title a placeholder): the slider GP(1,2) ← Penta-die → GP(2,1) and the layer of Scutoid-Frusta (study, DICTO 2026-12-05)
 let heptaConesWorld = null; // The 120 Cones: the dodecahedron's 60 tetrahedra and the icosahedron's 20 Cleo-Icos, two pairings of the same 120 thin cones (DICTO 2026-12-04)
-let heptaNetworksWorld = null; // Heptahedra Networks: paper #136 theorem by theorem, first Theorem 5 "Six dimensions" (golden rhombohedra round the icosahedron) (DICTO 2026-12-15)
+let heptaNetworksWorld = null; // Heptahedra Networks: paper #136 theorem by theorem (Theorems 1 seams, 2 and 2b the twin pairs, 3 families, 5 six dimensions) (DICTO 2026-12-15)
 let heptaStarsWorld = null; // The Stars: the corners cut by the DICTO Heptahedra cut gather into one solid star at each vertex (DICTO 2026-12-04)
 let heptaSliderWorld = null; // The Heptahedron Slider: choose one of the five DICTO Heptahedra (D I C T O), then expand its build (DICTO 2026-12-03)
 let mandalaWorld = null; // Golamandalas: the DICTO Yantra as spinning tetrahedra in nested cones, the Cleo sphere and the 81 sphere (DICTO 2026-11-08)
@@ -4506,7 +4506,7 @@ async function init() {
           heptaConesWorld?.setChain(action.slice('tool:heptaConesWorld:'.length));
           action = 'tool:heptaConesWorld';
         }
-        // Heptahedra Networks: tool:heptaNetworksWorld:<sixd> opens on that theorem's view
+        // Heptahedra Networks: tool:heptaNetworksWorld:<seams|twin|families|sixd> opens on that theorem's view
         if (action?.startsWith('tool:heptaNetworksWorld:')) {
           heptaNetworksWorld?.setChain(action.slice('tool:heptaNetworksWorld:'.length));
           action = 'tool:heptaNetworksWorld';
@@ -5118,7 +5118,7 @@ async function init() {
     const openHeptaSlider = new URLSearchParams(location.search).get('open')?.match(/^heptaslider(?::([dicto]))?(?::(hull|piece|tiling))?(?::([0-3]))?$/i);
     const openHeptaStars = new URLSearchParams(location.search).get('open')?.match(/^heptastars(?::(ch|c|h|cube|perm))?$/i);
     const openHeptaCones = new URLSearchParams(location.search).get('open')?.match(/^heptacones(?::(cones|dodeca|icosa|both))?$/i);
-    const openHeptaNetworks = new URLSearchParams(location.search).get('open')?.match(/^heptanet(?::(sixd))?$/i);
+    const openHeptaNetworks = new URLSearchParams(location.search).get('open')?.match(/^heptanet(?::(seams|twin|families|sixd))?$/i);
     const openPentaGp = new URLSearchParams(location.search).get('open')?.match(/^pentagp(?::(-?\d*\.?\d+))?$/i);
     const openMandala = new URLSearchParams(location.search).get('open')?.match(/^mandala(?::(yantra|cleo|81|sphere81))?$/i);
     const openBitrunc = new URLSearchParams(location.search).get('open')?.match(/^bitrunc(?::(sweep|shadow|shells|whole|sectors|swap|vertex|edge|face|cell|generic))?$/i);
@@ -5185,7 +5185,7 @@ async function init() {
       // ?open=heptacones[:<cones|dodeca|icosa|both>] (DICTO 2026-12-04): the 120 Cones in Polyhedraverse on that view (as it was left when none is given).
       setTimeout(() => dimensionWizard.go(`tool:heptaConesWorld${openHeptaCones[1] ? `:${openHeptaCones[1].toLowerCase()}` : ''}`, 'polyhedraverse', t('heptaCones.title', getSettings().language)), 0);
     } else if (openHeptaNetworks) {
-      // ?open=heptanet[:sixd] (DICTO 2026-12-15): Heptahedra Networks in Polyhedraverse on that theorem's view (as it was left when none is given).
+      // ?open=heptanet[:seams|twin|families|sixd] (DICTO 2026-12-15): Heptahedra Networks in Polyhedraverse on that theorem's view (as it was left when none is given).
       setTimeout(() => dimensionWizard.go(`tool:heptaNetworksWorld${openHeptaNetworks[1] ? `:${openHeptaNetworks[1].toLowerCase()}` : ''}`, 'polyhedraverse', t('heptaNetworks.title', getSettings().language)), 0);
     } else if (openPentaGp) {
       // ?open=pentagp[:<t>] (DICTO 2026-12-05): Penta-die ↔ GP(2,1) in Polyhedraverse with the slider at t (−1 to 1; as it was left when none is given).
@@ -6472,6 +6472,7 @@ async function init() {
     window.__heptaStarsProbe = () => heptaStarsWorld?.probe?.() ?? null;
     window.__heptaConesProbe = () => heptaConesWorld?.probe?.() ?? null;
     window.__heptaNetworksProbe = () => heptaNetworksWorld?.probe?.() ?? null;
+    window.__heptaNetworksPieceAt = (i) => heptaNetworksWorld?.pieceScreen?.(i) ?? null;
     window.__pentaGpProbe = () => pentaGpWorld?.probe?.() ?? null;
     window.__roofFoldProbe = () => roofFoldWorld?.probe?.() ?? null;
     window.__hexoctKitProbe = () => hexoctKitWorld?.probe?.() ?? null;
@@ -6653,7 +6654,7 @@ async function init() {
   heptaStarsWorld = createHeptaStarsWorld({ scene: realScene, fitView: fitCameraTo });
   // its link to Aristotle's Pyramid (Kaleidohedra), where the pieces are cut
   pentaGpWorld = createPentaGpWorld({ scene: realScene, fitView: fitCameraTo });
-  heptaNetworksWorld = createHeptaNetworksWorld({ scene: realScene, fitView: fitCameraTo });
+  heptaNetworksWorld = createHeptaNetworksWorld({ scene: realScene, fitView: fitCameraTo, camera, canvas: renderer.domElement });
   heptaConesWorld = createHeptaConesWorld({ scene: realScene, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: 'kaleidohedra' }, null) });
   hexoctKitWorld = createHexoctKitWorld({
     scene: realScene,

@@ -101,10 +101,13 @@ export function hullFaces(P) {
     const on = P.map((p, m) => m).filter((m) => Math.abs(dot(nv, P[m]) - off) < eps), key = on.join(',');
     if (seen.has(key)) continue;
     seen.add(key);
-    const c = scale(on.reduce((s, m) => add(s, P[m]), [0, 0, 0]), 1 / on.length);
-    const e1 = sub(P[on[0]], c), e2 = cross(nv, e1);
-    on.sort((x, y) => Math.atan2(dot(sub(P[x], c), e2), dot(sub(P[x], c), e1)) - Math.atan2(dot(sub(P[y], c), e2), dot(sub(P[y], c), e1)));
-    faces.push(on);
+    // the face's polygon: the 2D convex hull of the points on its plane (monotone chain, counter-clockwise seen from outside), so a
+    // point inside the face or on one of its edges (as in a union of pieces) is not taken for a corner
+    const e1 = sub(P[on[1]], P[on[0]]), e1n = scale(e1, 1 / norm(e1)), e2 = cross(nv, e1n);
+    const q = on.map((m) => ({ m, x: dot(P[m], e1n), y: dot(P[m], e2) })).sort((A, B) => A.x - B.x || A.y - B.y);
+    const turn = (o, A, B) => (A.x - o.x) * (B.y - o.y) - (A.y - o.y) * (B.x - o.x);
+    const chain = (pts) => { const h = []; for (const r of pts) { while (h.length >= 2 && turn(h[h.length - 2], h[h.length - 1], r) <= eps) h.pop(); h.push(r); } h.pop(); return h; };
+    faces.push([...chain(q), ...chain([...q].reverse())].map((r) => r.m));
   }
   return faces;
 }
@@ -124,4 +127,147 @@ export function heptaNetworksPreviewEdges() {
     for (const [a, b] of E) { const id = [k(C[a]), k(C[b])].sort().join('/'); if (!seen.has(id)) { seen.add(id); out.push([C[a], C[b]]); } }
   }
   return out;
+}
+
+// ---- Theorems 1, 2 and 2b: parents, their cones and walls, and the whole-number test (as the study's seams_exact.py,
+// netfig_common.py classify and jitterbug_path.py; here in floating point with a tolerance of 1e-9, the exact statements in Lean) ----
+//   Cones: a triangular face is a cone with the centre O = 0; any other face is coned from its centre (cube, dodecahedron).
+//   Wall: two cones (O, X, Y, Z), (O, X, Y, Z′) sharing two corners. Write Z′ = iX + jY + kZ: the lattice of points continues across
+//   the wall when i, j are whole numbers and k = −1; when no whole i, j, k exist it is a seam; whole i, j, k with k ≠ −1 is neither
+//   (it occurs in none of these parents).
+const solve3 = (A, B, C, P) => { const d = det3(A, B, C); return [det3(P, B, C) / d, det3(A, P, C) / d, det3(A, B, P) / d]; };
+const WHOLE = 1e-9;
+export const isWhole = (x) => Math.abs(x - Math.round(x)) < WHOLE;
+/** The whole-number test on a wall (O, X, Y, Z | Z′): { i, j, k, kind: 'continues' | 'seam' | 'neither' }. */
+export function wallTest(X, Y, Z, Z2) {
+  const [i, j, k] = solve3(X, Y, Z, Z2);
+  const kind = !(isWhole(i) && isWhole(j) && isWhole(k)) ? 'seam' : Math.abs(k + 1) < WHOLE ? 'continues' : 'neither';
+  return { i, j, k, kind };
+}
+const IP = 1 / PHI;
+const PARENT_CORNERS = {
+  tetra: [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]],
+  octa: [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]],
+  cube: CUBE.map((u) => u.map((x) => 2 * x - 1)),
+  ico: V6.flatMap((v) => [v, v.map((x) => -x)]),
+  dodeca: [...CUBE.map((u) => u.map((x) => 2 * x - 1)),
+    ...[1, -1].flatMap((a) => [1, -1].flatMap((b) => [[0, a * IP, b * PHI], [a * IP, b * PHI, 0], [b * PHI, 0, a * IP]]))],
+};
+export const PARENT_KEYS = Object.keys(PARENT_CORNERS);
+/** Cones over the faces of the convex hull of V: corner triples (points); faces that are not triangles coned from their centre. */
+export function conesOf(V) {
+  const out = [];
+  for (const f of hullFaces(V)) {
+    if (f.length === 3) { out.push(f.map((i) => V[i])); continue; }
+    const c = scale(f.reduce((s, i) => add(s, V[i]), [0, 0, 0]), 1 / f.length);
+    for (let a = 0; a < f.length; a++) out.push([c, V[f[a]], V[f[(a + 1) % f.length]]]);
+  }
+  return out;
+}
+const pkey = (p) => p.map((x) => (Math.abs(x) < 5e-8 ? 0 : x).toFixed(7)).join(',');
+/** The walls between cones sharing two corners: { a, b (cone indices), X, Y (shared), Z (far corner of a), Z2 (of b), ...wallTest }. */
+export function wallsOf(C) {
+  const out = [];
+  for (let a = 0; a < C.length; a++) for (let b = a + 1; b < C.length; b++) {
+    const kb = C[b].map(pkey), sh = C[a].filter((p) => kb.includes(pkey(p)));
+    if (sh.length !== 2) continue;
+    const Z = C[a].find((p) => !sh.includes(p)), Z2 = C[b].find((p) => !sh.map(pkey).includes(pkey(p)));
+    out.push({ a, b, X: sh[0], Y: sh[1], Z, Z2, ...wallTest(sh[0], sh[1], Z, Z2) });
+  }
+  return out;
+}
+const network = (V, C = conesOf(V)) => {
+  const walls = wallsOf(C), seams = walls.filter((w) => w.kind === 'seam').length;
+  return { V, cones: C, walls, seams, continues: walls.filter((w) => w.kind === 'continues').length };
+};
+/** One of the five Platonic parents (Theorem 1). */
+export const parent = (key) => network(PARENT_CORNERS[key]);
+/** Fuller's movement: corners (0, ±1, ±t) and their cyclic shifts; the icosahedron's twenty triangles at every t (Theorem 2). */
+export const jitterCorners = (t) => [1, -1].flatMap((a) => [1, -1].flatMap((b) => { const q = [0, a, b * t]; return [q, [q[1], q[2], q[0]], [q[2], q[0], q[1]]]; }));
+const JITTER_FACES = (() => {
+  const V = jitterCorners(PHI), out = [];
+  for (let i = 0; i < 12; i++) for (let j = i + 1; j < 12; j++) for (let k = j + 1; k < 12; k++)
+    if ([[i, j], [j, k], [i, k]].every(([x, y]) => Math.abs(norm(sub(V[x], V[y])) - 2) < 1e-9)) out.push([i, j, k]);
+  return out;
+})();
+export const jitterParent = (t) => { const V = jitterCorners(t); return network(V, JITTER_FACES.map((f) => f.map((i) => V[i]))); };
+/** The cube's movement: corners (±1, ±1, ±1) and the face centres moved out to (±s, 0, 0), …; a low pyramid on each face (Theorem 2b). */
+export function cubeSParent(s) {
+  const V = [...PARENT_CORNERS.cube], C = [];
+  for (let ax = 0; ax < 3; ax++) for (const sg of [1, -1]) {
+    const apex = [0, 0, 0]; apex[ax] = sg * s; V.push(apex);
+    const [p, q] = [(ax + 1) % 3, (ax + 2) % 3], ring = [[1, 1], [-1, 1], [-1, -1], [1, -1]].map(([x, y]) => { const c = [0, 0, 0]; c[ax] = sg; c[p] = x; c[q] = y; return c; });
+    for (let r = 0; r < 4; r++) C.push([apex, ring[r], ring[(r + 1) % 4]]);
+  }
+  return network(V, C);
+}
+/** The proved classification of the two movements (Lean jitterbug_classify, cube_rd_classify): walls that continue at the value. */
+export function twinClassification(move, x) {
+  if (move === 'fuller') return x === 1 ? { total: 30, continues: 30, lattice: 'fcc' } : { total: 30, continues: 0, lattice: null };
+  if (x === 1) return { total: 36, continues: 24, lattice: null };
+  return x === 2 ? { total: 36, continues: 36, lattice: 'bcc' } : { total: 36, continues: 0, lattice: null };
+}
+/** The paper's representative walls of each movement (proofs of Theorems 2 and 2b): [label, X, Y, Z, Z′]. */
+export function twinRepresentatives(move, x) {
+  if (move === 'fuller') {
+    const t = x;
+    return [['inside a former square', [0, 1, t], [0, -1, t], [t, 0, 1], [-t, 0, 1]],
+      ['triangle to former square', ...edgeRep(t)]];
+  }
+  const s = x;
+  return [['inside a former face', [s, 0, 0], [1, 1, 1], [1, -1, 1], [1, 1, -1]], ['across a former edge', [1, 1, 1], [1, 1, -1], [s, 0, 0], [0, s, 0]]];
+}
+// the triangle-to-square wall of the jitterbug: a wall whose shared corners have their zero coordinate in different places (the two
+// corners of a former square's diagonal, (0, 1, t) and (0, −1, t), have it in the same place)
+const zeroAt = (p) => p.findIndex((x) => x === 0);
+function edgeRep(t) {
+  const w = jitterParent(t).walls.find((v) => zeroAt(v.X) !== zeroAt(v.Y));
+  return [w.X, w.Y, w.Z, w.Z2];
+}
+/** Grid points of the cone (X, Y, Z) up to level L: (2/3)(n1 X + n2 Y + n3 Z), n ≥ 0, |n| ≤ L. */
+export function sectorPoints(X, Y, Z, L) {
+  const out = [];
+  for (let a = 0; a <= L; a++) for (let b = 0; a + b <= L; b++) for (let c = 0; a + b + c <= L; c++) out.push({ n: [a, b, c], p: scale(add(add(scale(X, a), scale(Y, b)), scale(Z, c)), 2 / 3) });
+  return out;
+}
+/** Sector a's lattice continued across the wall into cone b: its points (2/3)(aX + bY + cZ), a, b, c whole, that lie in cone b up to
+ *  level L of b's frame; and how many of b's own points up to level L lie on it. */
+export function acrossWall(w, L) {
+  const R = 3 * L + 3, inB = [];
+  for (let a = -R; a <= R; a++) for (let b = -R; b <= R; b++) for (let c = -R; c <= 0; c++) {
+    const p = scale(add(add(scale(w.X, a), scale(w.Y, b)), scale(w.Z, c)), 2 / 3), u = solve3(w.X, w.Y, w.Z2, scale(p, 1.5));
+    if (u.every((x) => x > -1e-9) && u[0] + u[1] + u[2] < L + 1e-9) inB.push(p);
+  }
+  const own = sectorPoints(w.X, w.Y, w.Z2, L), keys = new Set(inB.map(pkey));
+  const on = own.filter((q) => keys.has(pkey(q.p)));
+  return { inB, own: own.length, on: on.length, onWall: own.filter((q) => q.n[2] === 0).length };
+}
+
+// ---- Theorem 3: families inside a sector. The cut cube grid in its own frame (every sector is a linear image of it; affine maps keep
+// convexity). A block of 2 × 2 × 2 unit cubes, each cut by σ = |n| + 3/2 into the heptahedron H_n and the window W_n: 16 pieces. A union
+// of pieces is convex exactly when its volume (count / 2) equals the volume of its convex hull; all corners are halves, so the hull
+// volume is a multiple of 1/48 and a tolerance of 1e-9 decides exactly. ----
+export const FAMILY_PIECES = CUBE.flatMap((n) => [{ kind: 'H', n }, { kind: 'W', n }]);
+export const pieceCorners = (p) => (p.kind === 'H' ? H0 : W0).map((u) => add(u, p.n));
+export const pieceName = (p) => `${p.kind}(${p.n.join(',')})`;
+const frac48 = (x) => { const r = Math.round(x * 48); let a = r, b = 48; const g = (m, n) => (n ? g(n, m % n) : m); const d = g(Math.abs(a), b) || 1; a /= d; b /= d; return b === 1 ? `${a}` : `${a}/${b}`; };
+/** The convexity check for a set of piece indices: { count, union, hull (volumes), unionText, hullText, convex, hullP, hullF, lone, box }.
+ *  lone: a piece in the set whose partner (its cell's other half) is not, when there are two or more pieces (the proof's step);
+ *  box: [a, b, c] cells when the set is whole cells filling a box. */
+export function familyCheck(sel) {
+  const ids = [...new Set(sel)].filter((i) => i >= 0 && i < FAMILY_PIECES.length).sort((a, b) => a - b);
+  if (!ids.length) return { count: 0, convex: false };
+  const seen = new Map();
+  for (const i of ids) for (const p of pieceCorners(FAMILY_PIECES[i])) seen.set(pkey(p), p);
+  const P = [...seen.values()], F = hullFaces(P), hull = hullVolume(P, F), union = ids.length / 2;
+  const convex = Math.abs(hull - union) < 1e-9;
+  const lone = ids.length >= 2 ? ids.find((i) => !ids.includes(i ^ 1)) : undefined;
+  let boxDims = null;
+  if (lone === undefined && ids.length >= 2) {
+    const cells = ids.filter((i) => i % 2 === 0).map((i) => FAMILY_PIECES[i].n);
+    const lo = [0, 1, 2].map((k) => Math.min(...cells.map((n) => n[k]))), hi = [0, 1, 2].map((k) => Math.max(...cells.map((n) => n[k])));
+    const dims = lo.map((x, k) => hi[k] - x + 1);
+    if (dims[0] * dims[1] * dims[2] === cells.length) boxDims = dims;
+  }
+  return { count: ids.length, union, hull, unionText: frac48(union), hullText: frac48(hull), convex, hullP: P, hullF: F, lone, box: boxDims };
 }

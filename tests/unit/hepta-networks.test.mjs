@@ -80,3 +80,90 @@ test('the preview: the rhombic hexecontahedron edges, each once', () => {
   const E = heptaNetworksPreviewEdges();
   assert.ok(E.length > 0 && E.length < 240);
 });
+
+// ---- Theorems 1, 2, 2b, 3 (the world's other three views), checked in floating point against the paper's statements (Lean:
+// tetra_every_wall, octa_every_wall, cube_every_wall, cube_edge_count, icosahedron_every_wall, dodecahedron_every_wall; jitterbug_classify,
+// cube_rd_classify, cubeS_convex; convex_iff, pair, union_eq, box, pieces_box) ----
+import { PARENT_KEYS, parent, jitterParent, cubeSParent, twinClassification, twinRepresentatives, wallTest, acrossWall, jitterCorners,
+  FAMILY_PIECES, familyCheck, pieceName } from '../../src/app/hepta-networks-geometry.js';
+
+test('Theorem 1, Table 1: cones, walls and seams of the five Platonic parents, and (i, j) per kind', () => {
+  const want = { tetra: [4, 6, 0], octa: [8, 12, 0], cube: [24, 36, 12], ico: [20, 30, 30], dodeca: [60, 90, 90] };
+  assert.deepEqual(PARENT_KEYS, Object.keys(want));
+  for (const k of PARENT_KEYS) {
+    const n = parent(k);
+    assert.deepEqual([n.cones.length, n.walls.length, n.seams], want[k], k);
+    assert.equal(n.continues + n.seams, n.walls.length, `${k}: no wall of the third kind`);
+    for (const w of n.walls) assert.ok(close(w.k, -1, 1e-9), `${k}: every wall a mirror, k = −1`);
+  }
+  const ij = (k) => new Set(parent(k).walls.map((w) => [w.i, w.j].map((x) => x.toFixed(6)).sort().join(' ')));
+  assert.deepEqual([...ij('tetra')], ['-1.000000 -1.000000']);
+  assert.deepEqual([...ij('octa')], ['0.000000 0.000000']);
+  assert.deepEqual([...ij('cube')].sort(), ['0.000000 2.000000', '0.500000 0.500000']);
+  assert.deepEqual([...ij('ico')], [`${(1 / PHI).toFixed(6)} ${(1 / PHI).toFixed(6)}`]);
+  assert.deepEqual([...ij('dodeca')].sort(), [[(5 - S5) / 2, 1 / PHI].map((x) => x.toFixed(6)).sort().join(' '), `${(0.5 + S5 / 10).toFixed(6)} ${(0.5 + S5 / 10).toFixed(6)}`].sort());
+  // the cube's seams are exactly its 12 edges (both ends corners), its continuing walls run from a face centre
+  const corner = (p) => p.every((x) => Math.abs(Math.abs(x) - 1) < 1e-12);
+  for (const w of parent('cube').walls) assert.equal(w.kind === 'seam', corner(w.X) && corner(w.Y));
+});
+
+test('Theorem 1, across a wall: sector B lies on sector A\'s lattice where the lattice continues, not all at a seam', () => {
+  for (const k of PARENT_KEYS) for (const w of parent(k).walls.slice(0, 3)) {
+    const a = acrossWall(w, 3);
+    assert.equal(a.own, 20);
+    if (w.kind === 'continues') assert.equal(a.on, 20, k); else assert.ok(a.on < 20 && a.on >= a.onWall, k);
+    if (k === 'ico' || k === 'dodeca') assert.equal(a.on, a.onWall, `${k}: only the wall`);
+    assert.equal(a.onWall, 10);
+  }
+});
+
+test('Theorem 2, Fuller\'s movement: t = 1 all 30 walls continue (fcc); t = 1.3, φ, 2: none', () => {
+  const n1 = jitterParent(1);
+  assert.equal(n1.walls.length, 30); assert.equal(n1.continues, 30);
+  assert.deepEqual(twinClassification('fuller', 1), { total: 30, continues: 30, lattice: 'fcc' });
+  for (const t of [1.013, 1.3, PHI, 2]) {
+    const n = jitterParent(t);
+    assert.equal(n.walls.length, 30); assert.equal(n.continues, 0, `t = ${t}`); assert.equal(n.seams, 30);
+    assert.equal(twinClassification('fuller', t).continues, 0);
+    const [sq] = twinRepresentatives('fuller', t), w = wallTest(...sq.slice(1));
+    assert.ok(close(w.i, 1 / t) && close(w.j, 1 / t) && close(w.k, -1), 'inside a former square Z′ = (1/t)(X + Y) − Z');
+  }
+  // convex for every t ≥ 1 checked here: every one of the twenty triangles a supporting plane
+  for (const t of [1, 1.5, PHI, 2]) {
+    const V = jitterCorners(t);
+    for (const [X, Y, Z] of jitterParent(t).cones) {
+      const nv = [(Y[1] - X[1]) * (Z[2] - X[2]) - (Y[2] - X[2]) * (Z[1] - X[1]), (Y[2] - X[2]) * (Z[0] - X[0]) - (Y[0] - X[0]) * (Z[2] - X[2]), (Y[0] - X[0]) * (Z[1] - X[1]) - (Y[1] - X[1]) * (Z[0] - X[0])];
+      const sgn = Math.sign(nv[0] * X[0] + nv[1] * X[1] + nv[2] * X[2]);
+      for (const p of V) assert.ok(sgn * (nv[0] * (p[0] - X[0]) + nv[1] * (p[1] - X[1]) + nv[2] * (p[2] - X[2])) < 1e-9);
+    }
+  }
+});
+
+test('Theorem 2b, the cube\'s movement: s = 1: 24 continue, 12 seams; s = 1.5: none; s = 2: all 36 (bcc)', () => {
+  const want = { 1: 24, 1.2: 0, 1.5: 0, 1.9: 0, 2: 36 };
+  for (const [s, c] of Object.entries(want)) {
+    const n = cubeSParent(Number(s));
+    assert.equal(n.cones.length, 24); assert.equal(n.walls.length, 36);
+    assert.equal(n.continues, c, `s = ${s}`); assert.equal(twinClassification('cube', Number(s)).continues, c);
+  }
+  assert.equal(twinClassification('cube', 2).lattice, 'bcc');
+  const [face, edge] = twinRepresentatives('cube', 1.5).map((r) => wallTest(...r.slice(1)));
+  assert.ok(close(face.i, 2 / 1.5) && close(edge.i, 0.75) && face.kind === 'seam' && edge.kind === 'seam');
+});
+
+test('Theorem 3, families: every single piece convex; a 2×1×1 box convex; heptahedron + neighbouring heptahedron not; heptahedron + its window (a cell) convex', () => {
+  assert.equal(FAMILY_PIECES.length, 16);
+  for (let i = 0; i < 16; i++) { const c = familyCheck([i]); assert.ok(c.convex && c.unionText === '1/2' && c.hullText === '1/2', pieceName(FAMILY_PIECES[i])); }
+  const idx = (kind, n) => FAMILY_PIECES.findIndex((p) => p.kind === kind && p.n.join() === n.join());
+  const box = familyCheck([idx('H', [0, 1, 1]), idx('W', [0, 1, 1]), idx('H', [1, 1, 1]), idx('W', [1, 1, 1])]);
+  assert.ok(box.convex); assert.deepEqual(box.box, [2, 1, 1]); assert.equal(box.hullText, '2');
+  const two = familyCheck([idx('H', [0, 0, 0]), idx('H', [0, 0, 1])]);
+  assert.ok(!two.convex); assert.equal(two.hullText, '11/8'); assert.equal(two.lone, idx('H', [0, 0, 0]));
+  const cell = familyCheck([idx('H', [1, 0, 1]), idx('W', [1, 0, 1])]);
+  assert.ok(cell.convex); assert.deepEqual(cell.box, [1, 1, 1]);
+  // a cell and one more heptahedron (Figure 4): hull 13/8 > 3/2; whole cells not filling a box: not convex
+  assert.equal(familyCheck([idx('H', [0, 0, 0]), idx('W', [0, 0, 0]), idx('H', [0, 1, 0])]).hullText, '13/8');
+  const L = familyCheck([0, 1, 2, 3, 4, 5].map((k) => [idx('H', [[0, 0, 0], [1, 0, 0], [0, 1, 0]][k >> 1]), idx('W', [[0, 0, 0], [1, 0, 0], [0, 1, 0]][k >> 1])][k & 1]));
+  assert.ok(!L.convex && L.lone === undefined && L.box === null);
+  assert.ok(familyCheck([...Array(16).keys()]).convex);
+});
