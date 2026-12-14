@@ -181,3 +181,10 @@ other TOs of Kelvin's honeycomb cut by the hull): 10 convex pieces, one on each 
 - 4 on its free hexagons: 8 faces (full hexagon toward the centre; 3 full squares against the three outer TOs; 3 half-hexagon trapezoids;
   on the shell a truncated triangle, sides 1,2,1,2,1,2), 12 corners, volume 224/3 = 7/24 TO.
 6 x 96 + 4 x 224/3 = 2624/3. The pieces meet each other on the half-hexagons.
+
+## Does the five-TO block fill space? (DICTO 14 Dec: "check that"). scripts/hull_tiles.py, exact; FINAL ok.
+Block = convex hull of the cluster: 4 regular hexagons (the outer TOs' far faces), 4 uneven hexagons (truncated triangles, sides
+1,2,1,2,1,2, over the centre TO's free hexagons), 6 rectangles 3x1; edge angles exactly the TO's. (1) Shifted copies only: NO (not
+centrally symmetric; Minkowski / Venkov-McMullen). (2) Copies on the honeycomb grid, shifted and/or inverted (the two orientations the
+cube's symmetries give): NO; no copy can cover the space just outside any of the 4 uneven hexagons, so not even one surround exists.
+Control: a single TO finds its surround of 14 (Kelvin's honeycomb). Not covered: copies off the honeycomb grid or at other angles.
