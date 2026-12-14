@@ -204,6 +204,24 @@ snub disphenoid 0/18, triaugmented triangular prism 0/21, gyroelongated square b
 What decides it is whole-number relations among the corners (mirror poles, corner sums zero), not triangle faces.
 Exact for the bipyramids by the two relations above; the three Johnson solids numerical only.
 
+## Tied networks: distortion and 6D lift (DICTO "yes to all", 14 Dec; lean/Lift.lean, module DictoHeptahedra.Lift)
+
+1. Distortion. Every wall continues (Z' = iX + jY - Z, whole) iff, up to a linear map, the corners are whole-number points and every
+face with the centre is a lattice basis: a smooth Fano 3-polytope (toric geometry). Sources read (arXiv, free): Casagrande,
+math/0411073 (a smooth Fano d-polytope has at most 3d vertices, 3d only for d even; so at most 8 in 3D); Batyrev, math/9801107
+Thm 2.5.2 (18 types; vertex counts 4:1, 5:4, 6:7, 7:4, 8:2; classification also Watanabe-Watanabe 1982), Prop 2.5.9 (7 vertices:
+pentagonal-bipyramid type E), Prop 2.5.8 (8 vertices: type F, six vertices in a plane = hexagonal bipyramid).
+Deltahedra: tetrahedron, triangular bipyramid, octahedron tie already; pentagonal bipyramid ties once distorted (Lean: corners
+(1,0,0),(1,1,0),(0,1,0),(-1,0,0),(0,-1,0),(0,0,+-1); 15 walls SameLattice, 10 faces det +-1); snub disphenoid (8 corners, degrees
+4,4,4,4,5,5,5,5, not type F), triaugmented triangular prism (9), gyroelongated square bipyramid (10), icosahedron (12): never,
+whatever the angles (exact, by the classification).
+2. Lift. The 12 icosahedron corners are +-v_k (k < 6); the six v_k are independent over Z (Lean ico_indep, by irrationality of
+sqrt5), so the corner group is a one-to-one image of Z^6; each of the 20 faces is +-v_a, +-v_b, +-v_c with distinct a, b, c (Lean
+faces_distinct, 30 edges of length 2), so every sector's lattice is the image of a coordinate 3-lattice of one 6D cubic lattice;
+in 3D a rank-6 group cannot be a lattice, hence the seams. Cut-and-project picture: Kramer-Neri 1984, Duneau-Katz 1985, Elser 1985
+(credit at point of use). Negative control lean/LiftNeg.lean: at t = 1 the six vectors are dependent; the same proof fails.
+Axioms: standard (faces_distinct: propext only). Candidate closing section of paper 1: the twin lattice as one 6D lattice in shadow.
+
 ## Papers (DICTO 14 Dec: "just this study for now ... 1 definitely.. and the rest as appropriate")
 
 Paper 1 (decided): the DICTO-Heptahedra networks are twinned lattices (seam classification + results 1-5 + shell surfaces). As
