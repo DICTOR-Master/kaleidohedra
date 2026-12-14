@@ -91,6 +91,13 @@ assembly can be distorted by the movement of Figs. 1-2 to cubic close packing in
 Credit in paper 1: the point counts (10n^2 + 2), the icosahedral packing with close packing on each face, and the distortion to the
 cuboctahedron are Mackay's (with Fuller's cuboctahedron-icosahedron movement, credited by Mackay). Not claimed from Mackay: anything
 on pages 917-918 (cells, density) until read.
+Secondary source for pages 917-918 (read 14 Dec, arXiv 2406.07137 = Nature Communications 2025, 'General theory for packing
+icosahedral shells into multi-component aggregates'): it attributes to Mackay 1962 (i) the shells around a central particle, the
+icosahedron built of 20 distorted tetrahedra with fcc stacking (ABCABC); (ii) a possible termination by one shell in hcp stacking
+(ABCABCB), now called the anti-Mackay shell ('Shells with q = 0 have been described in the original work of Mackay'); (iii) the
+Mackay shells are the achiral Caspar-Klug shells on a coordinate axis, (h, 0), 10T + 2 particles; (iv) neighbouring shells about 5%
+closer than spheres in one shell. Royal Society memoir of Mackay and the PMC copy: refused automated reading (403 / bot check).
+Not found anywhere: the density Mackay gave, or any statement of his on cells or filling space.
 IDEA from page 916 (to test): since every sector is an affine image of the same cut cube grid, two parents whose cone fans match
 cone for cone (Fuller's movement: the icosahedron and the cuboctahedron with each square split into two triangles) have networks
 carried onto each other piece by piece by one piecewise-affine map, the exact, cell-level form of Mackay's "the whole assembly can
