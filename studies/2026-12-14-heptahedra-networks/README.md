@@ -26,7 +26,7 @@ differ?
 
    | parent | sectors | walls where the grid continues | walls where the grid breaks | bend of the hexagonal planes |
    |---|---|---|---|---|
-   | tetrahedron | 4 | all 6 | none | 70.53° at every wall |
+   | tetrahedron | 4 | all 6 | none | 109.47° at every wall (arccos(−1/3); corrected 14 Dec, the first exact run took abs(cos)) |
    | octahedron | 8 | all 12 | none | 70.53° at every wall |
    | cube | 24 cones = 6 face sectors | 24 (inside faces, flat) | 12 (cube edges) | 90° at the edges |
    | icosahedron | 20 | none | all 30 | 41.81° at every wall |
