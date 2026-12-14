@@ -94,3 +94,13 @@ of a cone is the trihexagonal (kagome) tiling, the triangles being sections of t
 the cubes. No tetrahedra of hexagons, so no pyrochlore from the hexagons alone. On a wall the hexagon meets the wall in a whole
 edge, and the facing hexagon of the next cone has the same edge (same wall coordinates): across walls hexagons share edges, the
 mirror twin again.
+(DICTO: results go in the TO-pyrochlore paper, 14 Dec.)
+
+## Kagome as icosahedra? (DICTO 14 Dec: "so they can form a kagome network as Icosahedra?") scripts/hepta_kagome_shell.py, exact, FINAL ok; control (cut at k+1) FAILs
+Each layer shell k of the network: in every one of the 20 cones the layer plane is tiled exactly by hexagons (the heptahedra's cut
+faces) and triangles (sections of the neighbouring pieces), and every edge inside a cone has a hexagon on one side and a triangle on
+the other: the kagome rule. On the 30 walls the two cones are mirror images (same wall coordinates): a hexagon faces a hexagon and a
+triangle faces a triangle, so the rule breaks along every wall edge (mirror seams). At each of the 12 axis points five triangles meet,
+as at an icosahedron corner. Shell totals (k = 2..5): hexagons 120, 200, 300, 420; triangles 260, 420, 620, 860; wall edges breaking the
+rule 210, 270, 330, 390. (The hexagon/triangle totals agree with Paper 1's shell surfaces, 120/260 and 200/420.)
+Answer: an icosahedral kagome in 20 sectors joined by mirror seams; a true kagome on the whole shell, no.
