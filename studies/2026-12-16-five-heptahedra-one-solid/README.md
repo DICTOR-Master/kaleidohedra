@@ -259,3 +259,15 @@ Shell shape, first look (scripts/shell_shape.py, float, 17 Dec): every D piece c
 the 60 pieces: 36 pieces are cut by one cube face, 24 by two (cube-edge pieces); parts inside the cube 0.0233 to 0.0494 (piece volume
 0.2144), summing to 64/27 (check). So the shell = 60 × (D piece minus its central part): the pitted roofs are not unions of whole D
 pieces; next: the six regions over the cube faces (Euclid's roof positions) and their faces.
+
+## The pitted roofs (17 Dec, DICTO "keep going with the pitted roofs"; scripts/roof_sector.py, render_roof.py,
+## figures/pitted-roof-working.png = working picture, not a release render)
+Split the shell (pitted dodecahedron minus the cube |x|,|y|,|z| ≤ 2/3) by the cube's six diagonal sectors (x ≥ |y|, |z| etc.): SIX
+congruent PITTED ROOFS, one over each cube face, where Euclid's roofs stand. Each: volume 1.748958 (= shell/6, check), x from 2/3 to φ,
+made of parts of 14 D pieces (no whole piece).
+DEHN ZERO (proof): the pyritohedral group (order 24) keeps the pitted dodecahedron and the cube and permutes the six sectors, so the
+six pitted roofs are congruent; 6 D(roof) = D(shell) = 0 − 0, and the Dehn group is a Q-vector space, so D(pitted roof) = 0.
+CONTRAST: Euclid's roof has 6 D(roof) = D(dodecahedron) ≠ 0. The pits remove exactly what blocks the roof.
+So each pitted roof is scissors-congruent to a cube (Sydler 1965, to open), hence to a block of O pieces: the whole pitted dodecahedron
+is scissors-congruent to cubes of O pieces. Open: a DIRECT split of the pitted roof into DICTO Heptahedra (any of the five kinds).
+Note: the 14 D pieces per roof and the 12/14 of DICTO's remark: a count, not yet a reason.
