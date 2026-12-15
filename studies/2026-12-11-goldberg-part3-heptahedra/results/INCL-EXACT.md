@@ -166,3 +166,11 @@ Groebner elimination ideal in (b1, b2) of the type-4 conditions + s(r − q²)(r
 and the inadmissible r = −1 excluded). Labellings (0,4), (1,1) (the untilted labellings): no member at all. The other eight: a
 zero-dimensional set of members (generators of degree 11-13), none of them in the convex region. So no member of 7-IV has a
 lean other than the identity that keeps it type 4.
+
+## 7-V: a SECOND new space-filling inclination, type 3 (16 Dec 2026, Singular exhaustive run incl-spts5)
+Member (c1, c) = ((7 + √5)/8, −(3 + √5)/8) ≈ (1.154508, −0.654508), labellings (0,0) and (1,4): the lean q = ±(√3 − 1),
+r = 3√3 − 2 makes P′ a type-3 pentagon (TRUE residual 3.1e-61). Independent check (incl_fam5_rao3.py, 50 digits): corners 120,
+97.761244, 120, 120, 82.238756; the 120° corners are A, C, D with C, D adjacent; the two sides at A equal (1.239314), and the side
+opposite A equals the sum of the other two (1.417927 = 0.541600 + 0.876327): type 3 (Kershner: A = C = D = 120°, a = b, d = c + e).
+No adjacent angles add to 180°: no parallel sides. So 7-V has two isolated new space-filling inclinations: type 4 at (5/4, −3/4),
+type 3 at this golden member.

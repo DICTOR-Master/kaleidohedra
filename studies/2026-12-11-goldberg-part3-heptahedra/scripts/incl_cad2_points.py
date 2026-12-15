@@ -82,6 +82,11 @@ def job(arg):
                 ue = sp.together(u) if u.has(b2) else u
                 try: res = C.test_member([sp.numer(sp.together(f.subs(b1, ue))) for f in Fc], {}, K=K, m=m, var=b2, Q=[sp.together(z.subs(b1, ue)) for z in Q])
                 except Exception as e: res = f'ERROR in exact test {str(e)[:80]}'
+            elif x.is_Rational and isinstance(u, sp.CRootOf) or (x.is_Rational and u.is_algebraic and not u.is_Rational):
+                m = sp.minimal_polynomial(u, b1); k0 = [i for i, z in enumerate(sp.Poly(m, b1).real_roots()) if z == u][0]
+                K = sp.QQ.algebraic_field(sp.CRootOf(m, k0))
+                try: res = C.test_member([sp.expand(f.subs(b2, x)) for f in Fc], {}, K=K, m=m, var=b1, Q=[sp.expand(z.subs(b2, x)) for z in Q])
+                except Exception as e: res = f'ERROR in exact test {str(e)[:80]}'
             else: res = f'b1 not exact (no linear generator): numeric member, exact test pending'
             u = un
             out.append(f'     member ({u if u.is_Rational else sp.N(u, 12)}, {x if x.is_Rational else sp.N(x, 12)}): {res}')
