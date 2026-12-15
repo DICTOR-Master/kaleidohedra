@@ -42,3 +42,18 @@ piece); and D(P) = 0 (the bodies' Dehn invariants are 0), separately in each of 
 the angle test does NOT rule P out. None of the five DICTO Heptahedra (each has angles of one family only) can be P.
 Next, if pursued: a constructive search for such a P (a tetrahedron or three-corner-cut tetrahedron whose dihedral angles mix the
 families) — a real search, not cheap.
+
+## Which Catalan and Archimedean pieces go part way? (DICTO 16 Dec; scripts/bridge_pieces.py, results/bridge_table_2026-12-16.txt)
+For the 39 distinct DICTO-type pieces of the piece table: the angle classes of each piece's dihedral angles, and its faces similar
+(any scale) to faces of the five DICTO Heptahedra.
+- The angle c = arcsin(2/3) is NOT only icosahedral: the TRUNCATED OCTAHEDRON's pieces have dihedral angles 48.189685° =
+  π/2 − c (square-face piece) and 65.905157° = (π + 2c)/4... precisely 4β = π + 2c (hexagon-face piece), beside a-class angles
+  (70.53°, 54.74°) — PSLQ at 80 digits. So the TO pieces carry the cubic class a AND the class c of the icosahedron.
+- The ICOSIDODECAHEDRON's triangle-face piece uses exactly b and c (dodecahedral and icosahedral classes, nothing else).
+- So no single known piece has all three classes, but two go part way and chain the families: a–c (truncated octahedron) and b–c
+  (icosidodecahedron). Pieces marked "other" (most Catalan, truncated and rhombi- pieces) also have angles outside the span of
+  π, a, b, c: they cannot appear in a dissection of the bodies at an angle that is not compensated by another such angle.
+- Face bridges (similar faces): the regular hexagon joins I, T, O with every hexagon-face piece (TO, truncated tetrahedron,
+  truncated icosahedron, truncated cuboctahedron, truncated icosidodecahedron) and the oblate Penrose half; the C faces appear in the
+  square-face pieces (TO, cuboctahedron, truncated cuboctahedron, truncated icosidodecahedron, rhombi- pieces, tetrakis hexahedron);
+  the D faces in the pentagon-face pieces (icosidodecahedron, truncated icosahedron, rhombicosidodecahedron, pentakis dodecahedron).

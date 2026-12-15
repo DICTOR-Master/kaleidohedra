@@ -1,0 +1,45 @@
+================ BRIDGE TABLE ================
+Platonic             dodecahedron                     face-centre split            classes b            faces similar to DICTO pieces: D
+Platonic             icosahedron                      face pyramid                 classes c            faces similar to DICTO pieces: ITO
+Platonic             cube                             face-centre split            classes rational only faces similar to DICTO pieces: C
+Platonic             tetrahedron                      face pyramid                 classes a            faces similar to DICTO pieces: ITO
+Platonic             octahedron                       face pyramid                 classes a            faces similar to DICTO pieces: ITO
+Catalan              triakis tetrahedron              face pyramid                 classes other        faces similar to DICTO pieces: T
+Catalan              tetrakis hexahedron              face pyramid                 classes b            faces similar to DICTO pieces: C
+Catalan              triakis octahedron               face pyramid                 classes other        faces similar to DICTO pieces: O
+Catalan              disdyakis dodecahedron           face pyramid                 classes other        faces similar to DICTO pieces: -
+Catalan              pentakis dodecahedron            face pyramid                 classes other        faces similar to DICTO pieces: D
+Catalan              triakis icosahedron              face pyramid                 classes other        faces similar to DICTO pieces: I
+Catalan              disdyakis triacontahedron        face pyramid                 classes other        faces similar to DICTO pieces: -
+Archimedean          truncated tetrahedron            triangle face                classes aother       faces similar to DICTO pieces: -
+Archimedean          truncated tetrahedron            hexagon face                 classes aother       faces similar to DICTO pieces: ITO
+Archimedean          truncated octahedron             square face                  classes ac           faces similar to DICTO pieces: C
+Archimedean          truncated octahedron             hexagon face                 classes ac           faces similar to DICTO pieces: ITO
+Archimedean          truncated cube                   triangle face                classes aother       faces similar to DICTO pieces: -
+Archimedean          truncated cube                   octagon face                 classes other        faces similar to DICTO pieces: -
+Archimedean          truncated cuboctahedron          square face                  classes aother       faces similar to DICTO pieces: C
+Archimedean          truncated cuboctahedron          hexagon face                 classes other        faces similar to DICTO pieces: ITO
+Archimedean          truncated cuboctahedron          octagon face                 classes aother       faces similar to DICTO pieces: -
+Archimedean          truncated icosahedron            pentagon face                classes bcother      faces similar to DICTO pieces: D
+Archimedean          truncated icosahedron            hexagon face                 classes cother       faces similar to DICTO pieces: ITO
+Archimedean          truncated dodecahedron           decagon face                 classes bother       faces similar to DICTO pieces: -
+Archimedean          truncated dodecahedron           triangle face                classes bcother      faces similar to DICTO pieces: -
+Archimedean          truncated icosidodecahedron      decagon face                 classes cother       faces similar to DICTO pieces: -
+Archimedean          truncated icosidodecahedron      hexagon face                 classes bother       faces similar to DICTO pieces: ITO
+Archimedean          truncated icosidodecahedron      square face                  classes bcother      faces similar to DICTO pieces: C
+Archimedean          cuboctahedron                    triangle face                classes a            faces similar to DICTO pieces: C
+Archimedean          cuboctahedron                    square face                  classes a            faces similar to DICTO pieces: CO
+Archimedean          icosidodecahedron                pentagon face                classes b            faces similar to DICTO pieces: D
+Archimedean          icosidodecahedron                triangle face                classes bc           faces similar to DICTO pieces: -
+Archimedean          rhombicuboctahedron              triangle face                classes aother       faces similar to DICTO pieces: -
+Archimedean          rhombicuboctahedron              square face                  classes other        faces similar to DICTO pieces: C
+Archimedean          rhombicosidodecahedron           pentagon face                classes bother       faces similar to DICTO pieces: D
+Archimedean          rhombicosidodecahedron           triangle face                classes bcother      faces similar to DICTO pieces: -
+Archimedean          rhombicosidodecahedron           square face                  classes bother       faces similar to DICTO pieces: C
+Penrose (3D)         oblate golden rhombohedron       half (hexagonal cut)         classes c            faces similar to DICTO pieces: ITO
+Regular tetrahedron  regular tetrahedron              corner kept, three cut       classes a            faces similar to DICTO pieces: ITO
+
+pieces using the cubic class AND a golden class (part way to a common piece): 2
+    ('Archimedean', 'truncated octahedron', 'square face')
+    ('Archimedean', 'truncated octahedron', 'hexagon face')
+FINAL ok
