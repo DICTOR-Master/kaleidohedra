@@ -113,3 +113,27 @@ volume, so at equal volume the five pieces are scissors-congruent to each other:
 can be reassembled into any other. (Sydler and Debrunner to be opened before any public statement.)
 So the open question (sense 2, face-to-face, sizes free) is combinatorial and metric, not Dehn: whole-face contact is impossible
 (only the hexagon is shared, by I, T, O; step 1), so a solid from all five needs partial-face contacts.
+
+## Step 1 EXACT (scripts/faces_exact.py, FINAL ok, 16 Dec)
+Exact over Q(√5): a piece's faces are fixed by its tetrahedron's triangles (cut triangle at Z ~ OXY; pentagon from OXY with O uncut;
+hexagon from XYZ), so face similarity = triangle similarity. Result as by floats: 17 face shapes; the ONLY face shared between kinds
+is the regular hexagon, by I, T, O; D and C share no face shape with any other kind.
+
+## ALL SENSES of "one shape from all five, and only the five" (DICTO 16 Dec: "multifaceted approach in all possible senses")
+1. Face-to-face, whole faces, closed solid: IMPOSSIBLE at any sizes (step 1 exact: D and C share no face shape with anything).
+2. Finite solid, faces meeting in part allowed: trivially POSSIBLE (pieces glued on parts of faces); not interesting by itself.
+3. SPACE FILLED by the five kinds and only them (non-face-to-face): POSSIBLE, by construction ("layer cake"):
+   each piece + its point reflection = a parallelepiped (Lean M2a; hulls: O → cube, I → prolate golden rhombohedron,
+   T → 109.47° rhombohedron, C and D → parallelepipeds). Parallelepipeds of one shape fill a slab between two planes parallel to a
+   face pair; slabs of any five shapes stack (turn each so its boundary plane is horizontal; sizes free). Stack slabs C, D, I, T, O
+   (repeat as wished): every point of space in exactly one piece, all five kinds present, no others. Pieces of different kinds meet
+   on parts of faces across the slab planes. Not periodic in general (the in-plane lattices, e.g. square and golden rhombus, are not
+   commensurable); the stacking order is free (uncountably many tilings). Lean route: M2a + slab tiling (new module, to plan).
+4. Finite CONVEX solid tiled by all five (partial contacts allowed): OPEN. Each layer's lateral sides are slanted unless its
+   parallelepiped has an edge normal to the layer (only the cube from O does), so the layer cake does not close to a convex prism.
+5. Common piece for the five bodies: impossible for the Platonic solids (Dehn: cube 0, tetrahedron not); for the pitted bodies no
+   piece in two searches (tetrahedra on 156 points: 0; Scutoid-Frusta heptahedra on 12+14 directions: impossible by the π/2 argument;
+   on 50 directions: running, sf-search50).
+6. Scissors congruence: the five pieces have Dehn invariant 0, so by Sydler (1965) each is scissors-congruent to a cube of equal
+   volume, hence to each other (to open Sydler before public use).
+7. Higher-dimensional shadows (DICTO): lead, followups.list (600-cell, 6-cube).

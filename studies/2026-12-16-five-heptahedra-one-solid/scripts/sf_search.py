@@ -90,11 +90,13 @@ if __name__ == '__main__':
     import multiprocessing as mpc
     W = int(sys.argv[1]) if len(sys.argv) > 1 else 4
     sets = []; buf = []
-    for S in itertools.combinations(range(len(DIRS)), 7):
+    if os.environ.get('PILOT'):
+        rng = np.random.default_rng(1); R = np.sort(np.array([rng.choice(len(DIRS), 7, replace=False) for _ in range(20 * int(os.environ['PILOT']))]), axis=1)
+        sets = sorted({tuple(int(x) for x in r) for r in canonical_chunk(R)})[:int(os.environ['PILOT'])]
+    for S in ([] if os.environ.get('PILOT') else itertools.combinations(range(len(DIRS)), 7)):
         buf.append(S)
         if len(buf) == 1000000: sets += [tuple(int(x) for x in r) for r in canonical_chunk(buf)]; buf = []
     if buf: sets += [tuple(int(x) for x in r) for r in canonical_chunk(buf)]
-    if os.environ.get('PILOT'): sets = sets[::max(1, len(sets) // int(os.environ['PILOT']))]
     print(f'{len(DIRS)} directions, {len(sets)} sets of 7 normals up to the order-24 symmetry, {SAMPLES} offset samples each', flush=True)
     t0 = time.time(); cnt = {'F4': 0, 'F3': 0, 'SURVIVOR': 0}; done = 0; FB = {}
     with mpc.Pool(W) as pool:
