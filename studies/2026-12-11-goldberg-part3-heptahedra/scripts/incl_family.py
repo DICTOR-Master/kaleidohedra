@@ -22,7 +22,15 @@ def fam7(t):
     return [x + I*y for x, y in [(t**6 - 29*t**4 + 3*t**2 + 1, -t**7 - 15*t**5 - 11*t**3 + 3*t), (7*t**6 - 19*t**4 + 5*t**2 - 1, t**7 - 9*t**5 - 5*t**3 + 5*t),
             (-3*t**6 - 25*t**4 + 7*t**2 - 3, -t**7 + t**5 + 5*t**3 + 3*t), (-t**6 - 35*t**4 - 3*t**2 - 1, t**7 + 15*t**5 + 11*t**3 - 3*t),
             (-t**6 - 19*t**4 + 13*t**2 - 1, t**7 - t**5 - 5*t**3 - 3*t)]]
-FAM = {8: (fam8, 8, (0, 3)), 6: (fam6, 6, None), 7: (fam7, 7, None)}
+def fam3(e):    # Lean t3Pts at height 0, after the affine map y -> y/sqrt3 (allowed: the squeeze covers every affine image), so rational
+    h = sp.Rational(1, 2)
+    return [x + I*y for x, y in [(0, 0), (e*h - 1, -e*h), (-h, -h), (h, -h), (e*h + h, e*h - h)]]
+def fam9(w):    # Lean t9P0A..E (James's pentagon), as incl_exact.lean9
+    Xw = -w**10 + 2*w**9 - 3*w**8 + 8*w**7 - 2*w**6 + 12*w**5 + 2*w**4 + 8*w**3 + 3*w**2 + 2*w + 1
+    return [x + I*y for x, y in [(Xw, 0), (6*w**9 - 8*w**8 - 8*w**7 - 8*w**6 - 28*w**5 + 8*w**4 - 8*w**3 + 8*w**2 + 6*w, -4*w**9 - 16*w**8 - 16*w**6 + 8*w**5 + 16*w**4 + 16*w**2 - 4*w),
+            (8*w**9 + 8*w**8 + 8*w**6 - 16*w**5 - 8*w**4 - 8*w**2 + 8*w, w**10 + 4*w**9 - 13*w**8 - 14*w**6 - 8*w**5 + 14*w**4 + 13*w**2 + 4*w - 1),
+            (0, Xw), (0, 0)]]
+FAM = {8: (fam8, 8, (0, 3)), 6: (fam6, 6, None), 7: (fam7, 7, None), 3: (fam3, 3, None), 9: (fam9, 10, None)}
 def convex_intervals(f):
     """exact: the open T-intervals (endpoints real roots of the corner cross products) on which the pentagon is strictly convex"""
     P = f(T)

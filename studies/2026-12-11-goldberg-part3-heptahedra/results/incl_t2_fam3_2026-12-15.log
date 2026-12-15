@@ -1,0 +1,60 @@
+family 7- 3 convex T-intervals: [(0.0, 1.0)]
+   removed (r - q^2)^ (0, 1)
+(0, 0) degrees 4 5
+   r = q^2: common factor q**2 + 1
+   deg_r R = 3, critical T in (0,1): [0.618034]  (0 s)
+   at T = 0.618034: basis not [1], zero-dim False (0 s)
+      common factor degree 2 : q**2 + q*r*(1 + 2*CRootOf(T**2 + T - 1, 1)) + q*(1 + 2*CRootOf(T**2 + T - 1, 1)) + r**2/2 + 1/2
+      sampled real points with r > q^2: [(-3.0, 12.98645272216984), (-2.95, 12.785124236234536), (-2.9, 12.583711354822562), (-2.85, 12.382210302542816), (-2.8, 12.180617071346672), (-2.75, 11.978927402008628)] 58
+   sample T = 4/13: none
+   sample T = 17/21: none
+   removed (r - q^2)^ (0, 1)
+(0, 1) degrees 4 5
+   r = q^2: common factor (T - 1)*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): []  (1 s)
+   sample T = 1/2: none
+   removed (r - q^2)^ (0, 1)
+(0, 2) degrees 4 5
+   r = q^2: common factor q**2 + 1
+   deg_r R = 3, critical T in (0,1): []  (1 s)
+   sample T = 1/2: none
+   removed (r - q^2)^ (0, 1)
+(0, 3) degrees 4 5
+   r = q^2: common factor T*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): []  (1 s)
+   sample T = 1/2: none
+   removed (r - q^2)^ (0, 1)
+(0, 4) degrees 4 5
+   r = q^2: common factor q**2 + 1
+   deg_r R = 3, critical T in (0,1): []  (1 s)
+   sample T = 1/2: none
+   removed (r - q^2)^ (0, 1)
+(1, 0) degrees 4 5
+   r = q^2: common factor T*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): []  (1 s)
+   sample T = 1/2: none
+   removed (r - q^2)^ (0, 1)
+(1, 1) degrees 4 5
+   r = q^2: common factor q**2 + 1
+   deg_r R = 3, critical T in (0,1): []  (2 s)
+   sample T = 1/2: none
+   removed (r - q^2)^ (0, 1)
+(1, 2) degrees 4 5
+   r = q^2: common factor (T - 1)*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): []  (2 s)
+   sample T = 1/2: none
+   removed (r - q^2)^ (0, 1)
+(1, 3) degrees 4 5
+   r = q^2: common factor q**2 + 1
+   deg_r R = 3, critical T in (0,1): []  (2 s)
+   sample T = 1/2: none
+   removed (r - q^2)^ (0, 1)
+(1, 4) degrees 4 5
+   r = q^2: common factor q**2 + 1
+   deg_r R = 3, critical T in (0,1): [0.381966]  (2 s)
+   at T = 0.381966: basis not [1], zero-dim False (0 s)
+      common factor degree 2 : q**2 + q*r*(3 - 2*CRootOf(T**2 - 3*T + 1, 0)) + q*(3 - 2*CRootOf(T**2 - 3*T + 1, 0)) + r**2/2 + 1/2
+      sampled real points with r > q^2: [(-3.0, 12.98645272216984), (-2.95, 12.785124236234536), (-2.9, 12.583711354822562), (-2.85, 12.382210302542816), (-2.8, 12.180617071346672), (-2.75, 11.978927402008628)] 58
+   sample T = 4/21: none
+   sample T = 9/13: none
+[exit 0]

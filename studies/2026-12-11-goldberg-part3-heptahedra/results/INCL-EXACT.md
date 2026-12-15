@@ -52,3 +52,7 @@ The new-kind curves recur: at isolated members of each family, the equal-sides c
 - types 7, 8: none (the resultant 'finite' flag had no admissible real solution);
 - type 10 (labellings (0,2), (1,2), mirror pair): ONE tilt, q = ∓(5√3 − 6)/13, r = (3 + 4√3)/13, true residual 1.2e-60. Independent check from Rao's definition (incl_6root3_rao10.py): interior angles 90, 90, 135, 135, 90, sides a = b = 14.9930, c = e = 7.4965 (c + e = a), d = 10.6017: A = 90, B + E = 180, 2D + E = 360, 2C + B = 360 exactly. The cross-section is a square with one corner cut off at half the side: a pentagon of type 10 that is also type 1.
 - all other types: none. So in 7-VI the only tilts to types 3-15 are at T = ±1/√3 (the type-10 square-with-cut-corner); everything else is excluded.
+
+## Family 7-III, target pentagon type 2 (15 Dec 2026, incl_t2crit.py --fam 3 --atK; log incl_t2_fam3_2026-12-15.log)
+
+Worked on the rational affine image y -> y/√3 of the Lean t3 pentagon (allowed: the squeeze covers every affine image; the untilted solid is q = 0, r = √3 there). Convex for 0 < e < 1. No type-2 tilt at any member between critical values. Curves of type-2 tilts, NOT through the untilted point, at e = 1/φ = (√5 − 1)/2 (labelling (0,0)) and e = 1/φ² = (3 − √5)/2 (labelling (1,4)); the two members are mirror images (equal side lists). True-condition check (incl_curvecheck.py): q = −41/20, r = 9.14194 (r − q² = 4.94), residual 3.1e-61 for both. (A first run used a stale script copy that ignored --fam and repeated 7-VIII; discarded.)
