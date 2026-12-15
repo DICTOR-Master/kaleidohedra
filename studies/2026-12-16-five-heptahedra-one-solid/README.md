@@ -255,3 +255,7 @@ DODECAHEDRON WITH ITS CORNERS IN EIGHT OF THE TWENTY PITS (Euclid's eight). Exac
 the grid) DONE: scripts/cube_in_pits_exact.py, FINAL ok (exact over Q(√5): the cube |x|,|y|,|z| ≤ 2/3 is separated from all 180 small cut
 tetrahedra; 48 of the separations are tight, i.e. the cube touches those pits). Shell = pitted D − cube: Dehn 0, volume 10.494; next: its shape (the "pitted roofs": six pieces over the cube faces?)
 and whether it splits into D, C, I, T pieces, which would give a solid with D, O and more.
+Shell shape, first look (scripts/shell_shape.py, float, 17 Dec): every D piece contains the centre, so the cube takes a part of EACH of
+the 60 pieces: 36 pieces are cut by one cube face, 24 by two (cube-edge pieces); parts inside the cube 0.0233 to 0.0494 (piece volume
+0.2144), summing to 64/27 (check). So the shell = 60 × (D piece minus its central part): the pitted roofs are not unions of whole D
+pieces; next: the six regions over the cube faces (Euclid's roof positions) and their faces.
