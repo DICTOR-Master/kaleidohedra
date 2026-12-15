@@ -354,3 +354,17 @@ pieces); for t < 1/3 it points along D(T), for t > 1/3 the OPPOSITE way. So hept
 (sign of each D(T) to read off), and the 1/3 pieces for Dehn 0. The Dehn bound of 4 blocks can therefore be met by heptahedra alone
 (e.g. T-heptahedra at t = 1/4 and t = 2/5 for +a and −a, a D- and an I-heptahedron for −b and −c): Dehn allows it; actual assemblies
 of the five solids from such blocks are the open question (they no longer fill space alone).
+
+## Building the five from dialled heptahedra (DICTO 16 Dec: "try building the five from dialled heptahedra"), first results
+(1) THE DIAL KEEPS EVERY ANGLE (proof): the cut planes are parallel to the opposite faces, so H_t has the tetrahedron's dihedral
+angles at its kept edges and their supplements at the cut edges, for every t: only lengths, hence the Dehn ray (1 − 3t)D(T), change.
+So the edge-angle tests (a cube edge of 90°, a dodecahedron edge of 116.57°, ...) are the same for all t; only the Dehn balance moves.
+(2) INFINITE BUILD, for every solid and any t (construction): solid = its cells (centre + face, or face-centre splits for C, D); each
+cell = H_t + 3 corner tetrahedra similar to the cell (scale t); cut each corner again as a heptahedron (kept corner toward the
+centre) and repeat. Volume left after n rounds = (3t³)^n of the start → 0. So each Platonic solid is filled by countably many
+heptahedra of its own kind, even with t = 1/3 (DICTO pieces only), up to a set of measure zero (a Cantor-like dust of limit points).
+Not a finite tiling: Dehn's theory applies to finite dissections only, which is why the infinite build escapes it.
+(3) FINITE BUILD: open. Dehn allows it (four dialled shapes give every ray); a finite build must close the last corners with
+heptahedra too, i.e. a corner tetrahedron (Dehn ≠ 0) must itself be a finite union of dialled heptahedra. Next: search the smallest
+case, the regular tetrahedron T from T-type H_t (t ≠ 1/3) and O-type pieces: its Dehn 12e·a must equal Σ (1 − 3t_i) d_i over the
+pieces used, with the edge angles 70.53° filled by 70.53° (the cell's outer-edge angle a? to list) — an exact small enumeration.
