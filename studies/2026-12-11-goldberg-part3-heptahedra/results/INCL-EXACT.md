@@ -160,3 +160,9 @@ New candidate lines checked: "FOR EVERY T" with factors (q, r − 1) or (q, r² 
 equilateral (all five sides equal). Candidates the fix added for 7-IX type 5 (w ≈ −2.069229, −2.00403, 0.483272, 0.498994): none.
 7-IX types 11-15 rerun with the gap-fixed script: nothing (no candidate gives an admissible real lean). With the reruns above,
 7-III, 7-VI, 7-VII, 7-VIII and 7-IX are SETTLED for types 3-15 by the fixed method; the one-parameter results stand as listed.
+
+## 7-IV, own type 4, exhaustive (16 Dec 2026, incl_cad2_points.py 4 4 with OWN=1; log incl_own4_2026-12-16.log)
+Groebner elimination ideal in (b1, b2) of the type-4 conditions + s(r − q²)(r + 1) = 1 + u(q² + (r − 1)²) = 1 (the untilted shape
+and the inadmissible r = −1 excluded). Labellings (0,4), (1,1) (the untilted labellings): no member at all. The other eight: a
+zero-dimensional set of members (generators of degree 11-13), none of them in the convex region. So no member of 7-IV has a
+lean other than the identity that keeps it type 4.
