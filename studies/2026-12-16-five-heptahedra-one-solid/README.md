@@ -170,3 +170,23 @@ By additivity:
 So NO shell piece, and no Platonic solid except the cube, is a union of DICTO Heptahedra. The cube is (two O pieces make a cube,
 Lean M2a). In the nesting picture the five kinds can only appear as decorations or surfaces, not as the solid filling of a shell.
 Conclusion for sense 8: the nested figure (outer body the dodecahedron, Dehn ≠ 0) cannot be filled by the five kinds.
+
+## Crossover with Goldberg (DICTO 16 Dec: "there must be a lot of crossover from Goldberg work that could point us towards some
+## resolutions"; scripts/goldberg_sf_concordance.py, results/goldberg_sf_concordance_2026-12-16.txt, FINAL ok)
+Concordance of the 56 Goldberg heptahedra classes of Part III (#135, one exact member each, data/gallery56.json) with the seven
+heptahedral Scutoid-Frusta types (k ≤ 2 enumeration): 25 classes are simple, hence convex Scutoid-Frusta (often for several choices
+of ends; type = solid + ends). EVERY ONE of the seven heptahedral types occurs among Goldberg's space-fillers:
+  SF 5-5-0 and SF 4-4-2.3: the pentagonal prisms 7-I to 7-IX, their -s halves, 7-XII, 7-XX, 7-XXI (17 classes, one solid F23);
+  SF 3-5-2.2: 7-XVI, 7-XVII (the DICTO Heptahedra's type; 7-XVII = half a rhombohedron = DICTO's piece + point reflection);
+  SF 4-5-1: 7-X, 7-XXII;   SF 4-4-2.2: 7-XI, 7-XXX, 7-XXXI;   SF 3-5-2.1 and SF 4-4-2.1: 7-XIX.
+(Other end choices give k = 3, 4: outside the k ≤ 2 enumeration, listed as "unlisted".) Since Part III proves in Lean that every
+member of every class fills space: EVERY HEPTAHEDRAL SCUTOID-FRUSTUM TYPE IS REALISED BY A SPACE-FILLER (a corollary of Part III +
+the enumeration, to state in the Scutoid-Frusta paper with credit to Goldberg 1978).
+Leads for the five-heptahedra question from this crossover:
+- The DICTO pieces are five points of Goldberg's 7-XVII family (half of a parallelepiped on any three vectors). The family is a
+  continuum: the "common piece" and "layer cake" questions can be asked inside it (all members fill space; layers by Part III's
+  method (b), halves by symmetry: fillsSpace_half gives the Lean route for sense 3).
+- Part III's inclined prisms (the open point: tilts making a convex pentagon tile) are SF 5-5-0 results: each tilt found is a new
+  space-filling Scutoid-Frustum of that type.
+- The convex-solid sense (4) asks for a convex body tiled by several 7-XVII members; Part III's method (a) (a lattice and finitely
+  many copies) is the test to run on candidate clusters.
