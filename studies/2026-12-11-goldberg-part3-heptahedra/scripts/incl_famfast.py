@@ -28,6 +28,7 @@ for wt in [int(a) for a in sys.argv[1:] if a.isdigit()]:
         R1 = {}
         for i, j in pairs:
             R1[(i, j)] = sp.resultant(F[i], F[j], q)
+            if sum(1 for k in R1 if R1[k] != 0) >= 3: break
         if '-v' in sys.argv: print('   ', lb, 'zero q-resultants:', [k for k in R1 if R1[k] == 0], 'gcds:', [(i, j, str(sp.factor(sp.gcd(F[i], F[j])))[:80]) for i, j in pairs if R1[(i, j)] == 0], flush=True)
         keys = [k for k in R1 if R1[k] != 0]
         for a, b in itertools.combinations(keys, 2):
@@ -42,10 +43,15 @@ for wt in [int(a) for a in sys.argv[1:] if a.isdigit()]:
                 H = h if H is None else sp.gcd(H, h)
             if H is not None and not sp.Poly(H, T).free_symbols - {T} and sp.Poly(H, T).degree() <= 0: break
         for ph in shared:                                 # a factor shared by two resultants: a possible family; test it exactly
-            ph1 = ph if ph.coeff(r, sp.Poly(ph, r).degree()).is_number else ph
-            G = sp.groebner(F + [ph, s*(r - q**2) - 1], s, q, r, T, order='lex')
-            el = [e for e in G.exprs if e.free_symbols <= {T}]
-            if G.exprs == [1]: tag = 'none'
+            # eliminate r with phi, then q, by resultants: a polynomial in T alone, or zero (a family for every T)
+            E2 = [x for x in (sp.resultant(f, ph, r) for f in F) if x != 0]
+            el = []
+            for u, v in itertools.combinations(E2, 2):
+                gg = sp.gcd(u, v)
+                u2, v2 = (sp.quo(u, gg, q, T), sp.quo(v, gg, q, T)) if sp.Poly(gg, q, T).degree(q) > 0 else (u, v)
+                h = sp.resultant(u2, v2, q)
+                if h != 0: el = [h]; break
+            if False: tag = 'none'
             elif el:
                 cs = roots01(el[0]); tag = f'finite T {[round(float(x), 6) for x in cs]}'
                 for x in cs:

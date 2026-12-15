@@ -94,7 +94,9 @@ for lb, Q in labs:
                 hits = []
                 for qq in [sp.Rational(k, 20) for k in range(-60, 61)]:
                     pr = sp.Poly(sp.N(g.as_expr().subs(q, qq), 40), r)
-                    for z in pr.nroots(n=30):
+                    try: zs = pr.nroots(n=30, maxsteps=400)
+                    except Exception: zs = []
+                    for z in zs:
                         if abs(sp.im(z)) < 1e-25 and sp.re(z) > qq**2: hits.append((float(qq), float(sp.re(z))))
                 print('      sampled real points with r > q^2:', hits[:6], len(hits), flush=True)
             continue

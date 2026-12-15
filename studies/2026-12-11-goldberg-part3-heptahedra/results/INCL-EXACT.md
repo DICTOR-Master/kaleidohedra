@@ -31,3 +31,13 @@ FINDING: at T0 = the root ≈ 0.928593 of T⁶ + 11T⁴ + 35T² − 39, labellin
 - T = √15/5: none. T ≈ 0.518392 (T³ + T² + 5T − 3): only r = 1 with q² ∓ 1.15276q + 1 = 0, discriminant < 0: none.
 RESULT (type-2 target, whole 7-VIII family, 0 < T < 1): a tilt making the pentagon type 2 exists only for the four members above: three that are themselves type 2 (glide lines) and T0 ≈ 0.928593 (a curve). Every other member has none.
 Pentagon types 3 and 4 (incl_famfast.py, resultants q then r, eliminant in T): no member of the family in 0 < T < 1 admits a tilt of either type (agrees with the Groebner job on type 3). Types 5-15: job incl-famfast8.
+
+## Families 7-VI and 7-VII, target pentagon type 2 (15 Dec 2026, incl_t2crit.py --fam 6/7 --atK; log incl_t2_fam67_2026-12-15.log)
+
+Exact convex intervals: 7-VI for 0.267949 < |T| < 1; 7-VII for 0 < |T| < 0.485868 (both families symmetric under T -> -T).
+7-VI, all ten labellings: no type-2 tilt at any sampled member between critical values. At critical values:
+- glide lines through the untilted shape (the member is itself type 2): T ≈ ±0.880081 (root of T⁶ + 35T⁴ − 29T² + 1);
+- curves of type-2 tilts NOT through the untilted shape (new kind, as 7-VIII's T0): T ≈ ±0.331608 (57T⁶ − 189T⁴ + 11T² + 1), ±0.441582 (17T⁶ − 45T⁴ + 3T² + 1), ±0.297701 (21T⁸ + 48T⁶ − 222T⁴ + 8T² + 1), ±0.747665 (29T⁴ − 18T² + 1);
+- none at ±0.577350, and at ±0.459459, ±0.735210 only r = 1 with q² ± cq + 1, |c| < 2: no real tilt.
+7-VII, labellings (0,0)-(0,2): glide line at T ≈ ±0.350864 (T⁴ + 8T² − 1); new-kind curve at T ≈ ±0.341574 (degree-14 minimal polynomial); none elsewhere sampled; (0,3)-(1,4) rerunning (job incl-t2-fam7b; the first run stopped on a root-finder failure in the real-point scan).
+The new-kind curves recur: at isolated members of each family, the equal-sides condition c = e forces B + D = π along a whole curve of tilts. Their real points are found by sampling; each needs the true-condition check as done for 7-VIII's T0 before it is stated.
