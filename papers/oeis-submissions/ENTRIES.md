@@ -462,3 +462,4 @@ STATUS 15 Dec 2026 (DICTO): moving A403658 text into A403319 now (worksheet upda
 
 STATUS 15 Dec 2026 (DICTO): A403319 SUBMITTED (moved from A403658, A403005 in place of A403320); note on A403658 asking Michel Marcus to recycle it. Next edits, one at a time: A403317 (drop A403320, name A403005), then A403005 (8H comment + Cf. A403317), then A403318 (drop A403320) when its review allows.
 STATUS 15 Dec 2026 (DICTO): three entries open (the limit); A403658 waits in editing with its recycle note until a slot opens, then press submit. Queue after that: A403317 edit, A403005 comment, A403318 crossref.
+STATUS 15 Dec 2026 (DICTO): A403658 submitted back to proposed with its recycle note.
