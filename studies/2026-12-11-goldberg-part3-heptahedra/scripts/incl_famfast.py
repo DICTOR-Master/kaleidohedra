@@ -22,7 +22,14 @@ def roots01(H):
 t0 = time.time()
 for wt in [int(a) for a in sys.argv[1:] if a.isdigit()]:
     for lb, Q in X.labellings(P):
-        F = sorted([g for g in (strip(f) for f in X.polys(wt, X.squeezeS(Q))) if g != 0], key=lambda g: sp.Poly(g, q, r, T).total_degree())
+        if wt == 15:                                      # necessary conditions only: a = c, a = e, b = 2a, E = 90 deg (Re w_E = 0)
+            Ap = [Q[4]-Q[0], Q[0]-Q[1], Q[1]-Q[2], Q[2]-Q[3], Q[3]-Q[4]]
+            QQ = X.squeezeS(Q); sd = [QQ[4]-QQ[0], QQ[0]-QQ[1], QQ[1]-QQ[2], QQ[2]-QQ[3], QQ[3]-QQ[4]]
+            L2 = [sp.expand(sp.re(v)**2 + sp.im(v)**2) for v in sd]
+            wE = sp.expand((QQ[3]-QQ[4]) * sp.conjugate(QQ[0]-QQ[4]))
+            F = [g for g in (strip(f) for f in [L2[0]-L2[2], L2[0]-L2[4], L2[1]-4*L2[0], sp.re(wE)]) if g != 0]
+        else:
+          F = sorted([g for g in (strip(f) for f in X.polys(wt, X.squeezeS(Q))) if g != 0], key=lambda g: sp.Poly(g, q, r, T).total_degree())
         H = None; shared = set()
         pairs = list(itertools.combinations(range(len(F)), 2))
         R1 = {}
