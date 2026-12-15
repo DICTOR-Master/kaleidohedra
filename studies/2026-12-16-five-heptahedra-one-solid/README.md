@@ -190,3 +190,13 @@ Leads for the five-heptahedra question from this crossover:
   space-filling Scutoid-Frustum of that type.
 - The convex-solid sense (4) asks for a convex body tiled by several 7-XVII members; Part III's method (a) (a lattice and finitely
   many copies) is the test to run on candidate clusters.
+
+## Sense 4 (convex solid), first test: zonohedra (16 Dec; argument)
+Each piece + point reflection is a parallelepiped (7-XVII), and a zonohedron on vectors V is tiled by the parallelepipeds on ALL
+triples of V (one each). For a convex zonohedron of the five kinds only, every triple must give a hull similar (sizes free, edge signs
+free) to one of the five hulls. Cube-system test, V = 3 axes (length 1) + 4 diagonals (±1, ±1, ±1): 3 axes → cube (O) ✓; 3 diagonals →
+the 109.47° rhombohedron (T) ✓; 1 axis + 2 diagonals → angles 54.74, 54.74, 70.53, edges 1, √3, √3 = the C hull ✓; but 2 axes + 1
+diagonal → angles 90, 54.74, 54.74, edges 1, 1, √3: NOT one of the five (its half is a 7-XVII member of another shape) ✗. So the
+cube-system zonohedron (V = 7) has O, T, C pieces plus one foreign kind; dropping one axis removes O. Mixed icosahedral + cubic V
+make more foreign triples. Fine zonotopal tilings will not give sense 4; a convex solid needs non-face-to-face tilings (cubes of
+different sizes in a box, etc.). Open.
