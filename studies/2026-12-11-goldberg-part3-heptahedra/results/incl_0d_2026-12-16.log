@@ -1,0 +1,74 @@
+(0, 0): 8 critical curves, 36 0D systems (174 s)
+   vertical/singular point (0.519269039609, -0.0727859443959): curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=118.73153 true residual 4.2576e-52
+   1 convex 0D points tested
+(0, 0): 0D done (180 s)
+(0, 1): 8 critical curves, 36 0D systems (113 s)
+   vertical/singular point (0.565203182902, -0.359611796798): curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=16.989879 true residual 4.0159e-51
+   crossing at b1 = -0.207106781187: b2 not linear in the basis: OPEN
+   crossing at b1 = 1.20710678119: b2 not linear in the basis: OPEN
+   1 convex 0D points tested
+(0, 1): 0D done (116 s)
+(0, 2): 8 critical curves, 36 0D systems (316 s)
+   0 convex 0D points tested
+(0, 2): 0D done (319 s)
+(0, 3): 8 critical curves, 36 0D systems (88 s)
+   0 convex 0D points tested
+(0, 3): 0D done (90 s)
+(0, 4): 8 critical curves, 35 0D systems (2 s)
+   0 convex 0D points tested
+(0, 4): 0D done (4 s)
+(1, 0): 8 critical curves, 36 0D systems (157 s)
+   0 convex 0D points tested
+(1, 0): 0D done (159 s)
+(1, 1): 8 critical curves, 35 0D systems (2 s)
+   0 convex 0D points tested
+(1, 1): 0D done (4 s)
+(1, 2): 8 critical curves, 36 0D systems (145 s)
+   vertical/singular point (0.480730960391, -0.0727859443959): curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=118.73153 true residual 4.2576e-52
+   1 convex 0D points tested
+(1, 2): 0D done (150 s)
+(1, 3): 8 critical curves, 36 0D systems (72 s)
+   vertical/singular point (0.434796817098, -0.359611796798): curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=16.989879 true residual 4.0159e-51
+   crossing at b1 = -0.207106781187: b2 not linear in the basis: OPEN
+   crossing at b1 = 1.20710678119: b2 not linear in the basis: OPEN
+   1 convex 0D points tested
+(1, 3): 0D done (76 s)
+(1, 4): 8 critical curves, 36 0D systems (393 s)
+   0 convex 0D points tested
+(1, 4): 0D done (397 s)
+FINAL ok
+(0, 0): 7 critical curves, 28 0D systems (184 s)
+   0 convex 0D points tested
+(0, 0): 0D done (187 s)
+(0, 1): 6 critical curves, 21 0D systems (175 s)
+   vertical/singular point (1.10255836933, -0.780669391158): curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=33.055178 true residual 5.7893e-51
+   1 convex 0D points tested
+(0, 1): 0D done (183 s)
+(0, 2): 7 critical curves, 28 0D systems (91 s)
+   0 convex 0D points tested
+(0, 2): 0D done (93 s)
+(0, 3): 7 critical curves, 28 0D systems (73 s)
+   0 convex 0D points tested
+(0, 3): 0D done (76 s)
+(0, 4): 7 critical curves, 28 0D systems (47 s)
+   0 convex 0D points tested
+(0, 4): 0D done (48 s)
+(1, 0): 7 critical curves, 28 0D systems (211 s)
+   0 convex 0D points tested
+(1, 0): 0D done (214 s)
+(1, 1): 7 critical curves, 28 0D systems (49 s)
+   0 convex 0D points tested
+(1, 1): 0D done (51 s)
+(1, 2): 7 critical curves, 28 0D systems (80 s)
+   vertical/singular point (1.14647214346, -0.855879942616): curve NOT through the untilted shape (new kind); factor degree 2; point q=-47/20 r=5.6358592 true residual 5.5414e-52
+   1 convex 0D points tested
+(1, 2): 0D done (84 s)
+(1, 3): 6 critical curves, 21 0D systems (66 s)
+   vertical/singular point (1.20885894798, -0.616128720549): curve NOT through the untilted shape (new kind); factor degree 2; point q=-31/20 r=2.4912474 true residual 5.4869e-52
+   1 convex 0D points tested
+(1, 3): 0D done (71 s)
+(1, 4): 7 critical curves, 28 0D systems (234 s)
+   0 convex 0D points tested
+(1, 4): 0D done (239 s)
+FINAL ok
+[exit 0]

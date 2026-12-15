@@ -201,3 +201,15 @@ give q = ±0.20463493, r = 1.5456931 with true residual 1.0472 (fails). Logs: in
 SO, for 7-IV, the only tilts that make a pentagon of types 3, 5–15 are the type-5 tilt at (6/13, −4/13) and its mirror (7/13, −4/13)
 (recorded above). With own type 4 (only the untilted shape) and type 2 (curves, no open sets), 7-IV is settled for every type
 except the type-2 0D crossing cells (not yet tested).
+
+## 7-IV and 7-V, type 2: the 0D cells (incl-0d, 16 Dec 2026, scripts/incl_cad2_0d.py, FINAL ok; log incl_0d_2026-12-16.log)
+Every crossing of two critical curves, and every vertical-tangent or singular point of one (h = ∂h/∂b2 = 0), found exactly (lex basis,
+exact real roots, b2 rational or a polynomial in b1); the points in the convex region tested exactly as members (incl_cad2.test_member).
+7-IV: 4 convex 0D points, in labellings (0,0), (0,1), (1,2), (1,3) (mirror pairs (0.519269, −0.072786)/(0.480731, −0.072786) and
+(0.565203, −0.359612)/(0.434797, −0.359612)); 7-V: 3 convex points, (1.102558, −0.780669), (1.146472, −0.855880), (1.208859, −0.616129).
+Each is a vertical-tangent point of a member curve and carries the curve of new-kind type-2 leans already recorded (true residuals
+1e-51). The four "OPEN" crossings at b1 = −0.2071 and 1.2071 (7-IV) lie outside the convex region 0 < b1 < 1 (printed before the
+convexity filter): irrelevant. No other 0D point in the convex region.
+SO type 2 is SETTLED for 7-IV and 7-V in every cell (2D: no tilt; 1D: the member curves; 0D: points of those curves).
+With types 3–15 (exhaustive) and the own types: 7-IV is SETTLED for all types; 7-V for all types except own type 5 in labellings
+(0,1), (0,3), (0,4) (incl-sown5r running).
