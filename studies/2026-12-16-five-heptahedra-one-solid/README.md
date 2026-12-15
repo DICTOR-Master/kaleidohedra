@@ -101,3 +101,15 @@ class c; with the prolate and oblate halves the icosahedron's family closes up (
 dodecahedral class b must come from other pieces: the truncated-octahedron pieces bring a with c, the icosidodecahedron's triangle
 piece brings b with c (bridge table above). Lead: one assembly with golden halves + TO pieces + icosidodecahedron triangle pieces,
 whose Dehn invariants cancel class by class.
+
+## The five DICTO Heptahedra all have Dehn invariant 0 (16 Dec; numeric per-class check, and by construction)
+Per-class Dehn coefficients (a, b, c) of the D, I, C, T, O pieces, computed edge by edge (every dihedral angle classified exactly):
+0, 0, 0 for all five. This is forced by the construction (study 2026-11-30-heptahedron-spacefiller, "why one third"): cutting three
+corners at 1/3 removes three copies of the tetrahedron scaled 1/3, so D(piece) = (1 − 3·1/3) D(tetrahedron) = 0, for ANY tetrahedron.
+Consequences: (1) Dehn's invariant puts NO obstruction on building any space-filling solid (cube, block, layer) from the five pieces,
+sizes free: the obstruction found earlier belongs to the pitted BODIES and the Platonic solids, not to the pieces. (2) By Sydler's
+theorem (1965: equal volume and equal Dehn invariant imply scissors congruence), each piece is scissors-congruent to a cube of the same
+volume, so at equal volume the five pieces are scissors-congruent to each other: cut into finitely many polyhedral parts, any one
+can be reassembled into any other. (Sydler and Debrunner to be opened before any public statement.)
+So the open question (sense 2, face-to-face, sizes free) is combinatorial and metric, not Dehn: whole-face contact is impossible
+(only the hexagon is shared, by I, T, O; step 1), so a solid from all five needs partial-face contacts.
