@@ -122,3 +122,10 @@ curve meeting the convex region tested exactly at up to three members on it (rat
 admissible solutions checked): none, all 120 (type, labelling) pairs. So for 7-IV no lean makes the pentagon of types 3, 5-15,
 except possibly at isolated members (crossings of candidate curves, not yet tested). Own type 4: not yet done (the untilted shape
 is always a solution; needs the famfast-style resolve).
+
+## 7-IX (James's pentagon), types 3, 7, 8, 9, 10, 14, 15: done (16 Dec 2026; logs incl_f9t3_2026-12-16.log, incl_f9t_7-15_2026-12-16.log)
+Every labelling, whole family (both convex w-intervals): candidates at w = √2 − 1 and its image −1 − √2 (types 7, 8, 9, 14, 15):
+no admissible real solution or none; shared factor r − 1 (types 3, 7, 8, 9, 10: the lean line r = 1) with candidate members
+w ≈ −3.489366, −3.400296, −2.414214, 0.286585, 0.294092, 0.414214 (type 3) and −3.069635, 0.325772 (types 7, 8, 9): none at each.
+7-IX SETTLED for types 2-15: type 2 on the two curves at w ≈ 0.348494, 0.483136 (and images); types 5 and 6 at the single member
+w = √2 − 1 (parallel sides, already type 1); nothing else.

@@ -1,0 +1,104 @@
+family 7- 9 convex T-intervals: [(-4.236068, -1.618034), (0.236068, 0.618034)]
+  type 7 (0, 0): start (0 s)
+  type 7 (0, 1): start (20 s)
+  type 7 (0, 2): start (40 s)
+  type 7 (0, 2): candidate T [(-2.414214, 'finite no admissible real solution'), (0.414214, 'finite no admissible real solution')]
+  type 7 (0, 3): start (62 s)
+  type 7 (0, 4): start (86 s)
+  type 7 (1, 0): start (111 s)
+  type 7 (1, 1): start (135 s)
+  type 7 (1, 2): start (153 s)
+  type 7 (1, 3): start (169 s)
+  type 7 (1, 3): candidate T [(-2.414214, 'finite no admissible real solution'), (0.414214, 'finite no admissible real solution')]
+  type 7 (1, 4): start (186 s)
+  type 7 (1, 4): shared factor r - 1: finite T [-3.069635, 0.325772] [-3.069635: none] [0.325772: none]
+target type 7 done (199 s)
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+[exit 0]
+family 7- 9 convex T-intervals: [(-4.236068, -1.618034), (0.236068, 0.618034)]
+  type 8 (0, 0): start (0 s)
+  type 8 (0, 1): start (23 s)
+  type 8 (0, 2): start (42 s)
+  type 8 (0, 2): candidate T [(-2.414214, 'finite no admissible real solution'), (0.414214, 'finite no admissible real solution')]
+  type 8 (0, 3): start (64 s)
+  type 8 (0, 4): start (82 s)
+  type 8 (1, 0): start (105 s)
+  type 8 (1, 1): start (130 s)
+  type 8 (1, 2): start (154 s)
+  type 8 (1, 3): start (174 s)
+  type 8 (1, 3): candidate T [(-2.414214, 'finite no admissible real solution'), (0.414214, 'finite no admissible real solution')]
+  type 8 (1, 4): start (193 s)
+  type 8 (1, 4): shared factor r - 1: finite T [-3.069635, 0.325772] [-3.069635: none] [0.325772: none]
+target type 8 done (207 s)
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+[exit 0]
+family 7- 9 convex T-intervals: [(-4.236068, -1.618034), (0.236068, 0.618034)]
+  type 9 (0, 0): start (0 s)
+  type 9 (0, 1): start (17 s)
+  type 9 (0, 2): start (38 s)
+  type 9 (0, 3): start (63 s)
+  type 9 (0, 4): start (86 s)
+  type 9 (1, 0): start (109 s)
+  type 9 (1, 1): start (130 s)
+  type 9 (1, 2): start (153 s)
+  type 9 (1, 3): start (174 s)
+  type 9 (1, 3): candidate T [(-2.414214, 'none'), (0.414214, 'none')]
+  type 9 (1, 4): start (196 s)
+  type 9 (1, 4): shared factor r - 1: finite T [-3.069635, 0.325772] [-3.069635: none] [0.325772: none]
+target type 9 done (214 s)
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+[exit 0]
+family 7- 9 convex T-intervals: [(-4.236068, -1.618034), (0.236068, 0.618034)]
+  type 10 (0, 0): start (0 s)
+  type 10 (0, 1): start (20 s)
+  type 10 (0, 2): start (36 s)
+  type 10 (0, 3): start (51 s)
+  type 10 (0, 4): start (65 s)
+  type 10 (0, 4): shared factor r - 1: finite T []
+  type 10 (1, 0): start (77 s)
+  type 10 (1, 0): shared factor r - 1: finite T []
+  type 10 (1, 1): start (88 s)
+  type 10 (1, 2): start (108 s)
+  type 10 (1, 3): start (125 s)
+  type 10 (1, 4): start (140 s)
+target type 10 done (153 s)
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+[exit 0]
+family 7- 9 convex T-intervals: [(-4.236068, -1.618034), (0.236068, 0.618034)]
+  type 14 (0, 0): start (0 s)
+  type 14 (0, 1): start (14 s)
+  type 14 (0, 1): candidate T [(-2.414214, 'none'), (0.414214, 'none')]
+  type 14 (0, 2): start (25 s)
+  type 14 (0, 3): start (32 s)
+  type 14 (0, 4): start (38 s)
+  type 14 (1, 0): start (46 s)
+  type 14 (1, 1): start (55 s)
+  type 14 (1, 2): start (66 s)
+  type 14 (1, 2): candidate T [(-2.414214, 'none'), (0.414214, 'none')]
+  type 14 (1, 3): start (76 s)
+  type 14 (1, 4): start (83 s)
+target type 14 done (91 s)
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+[exit 0]
+family 7- 9 convex T-intervals: [(-4.236068, -1.618034), (0.236068, 0.618034)]
+  type 15 (0, 0): start (0 s)
+  type 15 (0, 1): start (1 s)
+  type 15 (0, 1): candidate T [(-2.414214, 'none'), (0.414214, 'none')]
+  type 15 (0, 2): start (3 s)
+  type 15 (0, 3): start (5 s)
+  type 15 (0, 4): start (6 s)
+  type 15 (1, 0): start (8 s)
+  type 15 (1, 1): start (10 s)
+  type 15 (1, 2): start (11 s)
+  type 15 (1, 2): candidate T [(-2.414214, 'none'), (0.414214, 'none')]
+  type 15 (1, 3): start (12 s)
+  type 15 (1, 4): start (14 s)
+target type 15 done (16 s)
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+[exit 0]

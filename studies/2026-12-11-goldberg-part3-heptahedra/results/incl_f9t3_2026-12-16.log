@@ -1,0 +1,22 @@
+family 7- 9 convex T-intervals: [(-4.236068, -1.618034), (0.236068, 0.618034)]
+  type 3 (0, 0): start (0 s)
+  type 3 (0, 1): start (169 s)
+  type 3 (0, 2): start (318 s)
+  type 3 (0, 3): start (401 s)
+  type 3 (0, 4): start (476 s)
+  type 3 (0, 4): shared factor r - 1: finite T [-3.489366, -3.400296, -2.414214, 0.286585, 0.294092, 0.414214] [-3.489366: none] [-3.400296: none] [-2.414214: none] [0.286585: none] [0.294092: none] [0.414214: none]
+target type 3 done (497 s)
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+[exit 0]
+family 7- 9 convex T-intervals: [(-4.236068, -1.618034), (0.236068, 0.618034)]
+  type 3 (1, 0): start (0 s)
+  type 3 (1, 0): shared factor r - 1: finite T [-3.489366, -3.400296, -2.414214, 0.286585, 0.294092, 0.414214] [-3.489366: none] [-3.400296: none] [-2.414214: none] [0.286585: none] [0.294092: none] [0.414214: none]
+  type 3 (1, 1): start (127 s)
+  type 3 (1, 2): start (250 s)
+  type 3 (1, 3): start (334 s)
+  type 3 (1, 4): start (420 s)
+target type 3 done (494 s)
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+[exit 0]
