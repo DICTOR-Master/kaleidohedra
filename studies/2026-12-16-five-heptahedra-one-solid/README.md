@@ -293,7 +293,7 @@ SO, for the 60 D pieces (one set): cutting each piece by its cap plane gives the
 exact); in it the tetrahedron on 4 alternate corners, the octahedron on that tetrahedron's 6 edge midpoints, the icosahedron on the
 octahedron's 12 edges at the golden points (the octet). Every one of these solids is cut out of the same 60 D pieces by planes:
   D' ⊃ C ⊃ T ⊃ O ⊃ I, volumes (dodecahedron units as here): D' 4.28804 (= 14.472136 × 8/27), C 64/27 = 2.37037, T 64/81 = 0.79012,
-  O 32/81 = 0.39506, I = O × (30 + 10√5)/(36 + 16√5) ≈ 0.28822.
+  O 32/81 = 0.39506, I = O × (30 + 10√5)/(36 + 16√5) ≈ 0.28820.
 Shells: 6 Euclid roofs (D' − C), 4 corner pyramids (C − T), 4 small tetrahedra (T − O), 6 octet wedges (O − I), all cut from D pieces;
 and the outer caps (pitted D − D') as the pitted surface. The Dehn invariants of the shells are not 0 (above), so these are CUTS of the
 pieces, not tilings by whole pieces: the answer in the sense "nested, by cuts across one set" is YES, explicitly.
