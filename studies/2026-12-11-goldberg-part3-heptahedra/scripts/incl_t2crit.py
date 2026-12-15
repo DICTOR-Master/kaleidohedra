@@ -64,6 +64,22 @@ for lb, Q in labs:
             G = sp.groebner(F0, s, q, r, order='lex', domain=K)
             if G.exprs == [1]: print(f'   at T = {float(x):.6f}: none ({time.time()-tt:.0f} s)', flush=True); continue
             print(f'   at T = {float(x):.6f}: basis not [1], zero-dim {G.is_zero_dimensional} ({time.time()-tt:.0f} s)', flush=True)
+            if G.is_zero_dimensional:                     # finitely many: numeric roots of the r-eliminant at 60 digits, then q, then the true conditions
+                ur = [g for g in G.exprs if g.free_symbols <= {r}][0]
+                print('      basis sizes', [sp.Poly(g, s, q, r).degree_list() for g in G.exprs], '| r-eliminant degree', sp.Poly(ur, r).degree(), flush=True)
+                PT = [sp.expand(z.subs(T, al)) for z in X.squeezeS(Q)]
+                print('      r0 =', sp.N(sp.solve(ur, r)[0], 20), '; q-equation at r0:', sp.N(sp.expand([g for g in G.exprs if sp.Poly(g, s, q, r).degree_list() == (0, 2, 0)][0].subs(r, sp.solve(ur, r)[0])), 15) if any(sp.Poly(g, s, q, r).degree_list() == (0, 2, 0) for g in G.exprs) else '', flush=True)
+                for rr in []:
+                    if abs(sp.im(rr)) > 1e-40: print(f'      r = {sp.N(rr, 8)} not real (|Im| {float(abs(sp.im(rr))):.2e})', flush=True); continue
+                    rr = sp.re(rr)
+                    if not rr > 0: print(f'      r = {sp.N(rr, 8)} <= 0: no squeeze', flush=True); continue
+                    uq = [g for g in G.exprs if g.free_symbols <= {q, r} and g.has(q)]
+                    for qq in sp.Poly(sp.N(uq[-1].subs(r, rr), 60), q).nroots(n=50):
+                        if abs(sp.im(qq)) > 1e-35: continue
+                        qq = sp.re(qq)
+                        ok = rr - qq**2 > 0
+                        res = X.true_check(2, [sp.N(z.subs({q: qq, r: rr}), 50) for z in PT]) if ok else None
+                        print(f'      r = {sp.N(rr, 10)}, q = {sp.N(qq, 10)}: r > q^2 {ok}, true residual {X.mp_fmt(res) if res is not None else "-"}', flush=True)
             if not G.is_zero_dimensional:                 # f1, f2 share a factor at T0: print it and its real points with r > q^2
                 g = sp.gcd(sp.Poly(F0[0], q, r, domain=K), sp.Poly(F0[1], q, r, domain=K))
                 print('      common factor degree', g.total_degree(), ':', str(g.as_expr())[:300], flush=True)
