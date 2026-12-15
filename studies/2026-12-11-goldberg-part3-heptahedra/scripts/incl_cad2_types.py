@@ -35,16 +35,23 @@ def elim(F):
         e = sp.resultant(g, sp.resultant(F[0], F[-1], q), r) if len(F) > 2 else 0
         if e != 0: E = e if E is None else sp.expand(E * e)
     return shared, E
+def conds(T, Q):
+    """the conditions; type 15: necessary conditions only (a = c, a = e, b = 2a, E = 90 deg), as in incl_famfast"""
+    if T != 15: return X.polys(T, X.squeezeS(Q))
+    QQ = X.squeezeS(Q); sd = [QQ[4]-QQ[0], QQ[0]-QQ[1], QQ[1]-QQ[2], QQ[2]-QQ[3], QQ[3]-QQ[4]]
+    L2 = [sp.expand(sp.re(v)**2 + sp.im(v)**2) for v in sd]
+    wE = sp.expand((QQ[3]-QQ[4]) * sp.conjugate(QQ[0]-QQ[4]))
+    return [L2[0]-L2[2], L2[0]-L2[4], L2[1]-4*L2[0], sp.re(wE)]
 def job(arg):
     T, lb, Q = arg; t0 = time.time(); out = []
-    try: shared, E = elim(X.polys(T, X.squeezeS(Q)))
+    try: shared, E = elim(conds(T, Q))
     except Exception as e: return f'type {T} {lb}: ERROR {e}'
     if shared is not None and shared != 1:
         out.append(f'type {T} {lb}: ALL conditions share {sp.factor(shared)} (a lean curve for every member where it is admissible)')
     # generic member, exact: does any lean give this type? (a positive answer would be a two-parameter set)
     smp = {b1: C.smp[0], b2: C.smp[1]} if C.convex_at(*C.smp) else None
     if smp:
-        Fs = [sp.expand(f.subs(smp)) for f in X.polys(T, X.squeezeS(Q)) if sp.expand(f.subs(smp)) != 0]
+        Fs = [sp.expand(f.subs(smp)) for f in conds(T, Q) if sp.expand(f.subs(smp)) != 0]
         G = sp.groebner(Fs + [X.s*(r - q**2) - 1], X.s, q, r, order='grevlex') if Fs else None
         out.append(f'type {T} {lb}: generic member {C.smp}: ' + ('none' if G is not None and list(G.exprs) == [1] else 'SOLUTIONS (check)'))
     if E is None: out.append(f'type {T} {lb}: no eliminant (fewer than two independent conditions after the shared factor)'); return '\n'.join(out)
@@ -57,7 +64,7 @@ def job(arg):
             if any(C.convex_at(u, x) for x in hb.real_roots()): meet.append(h); break
     out.append(f'type {T} {lb}: {len(fs)} member-curve factors, {len(meet)} meet the convex region, degrees {[sp.Poly(h, b1, b2).total_degree() for h in meet]} ({time.time()-t0:.0f} s)')
     C.TTYPE = T
-    F = [sp.expand(f) for f in X.polys(T, X.squeezeS(Q)) if sp.expand(f) != 0]
+    F = [sp.expand(f) for f in conds(T, Q) if sp.expand(f) != 0]
     for h in meet:                          # test the member curve exactly at up to 3 points (rational b1, algebraic b2)
         res_h = []
         for u in [sp.Rational(k, 16) for k in range(1, 16 * 6)]:
@@ -79,7 +86,8 @@ def job(arg):
 if __name__ == '__main__':
     import multiprocessing as mp
     import os; W = int(os.environ.get('W', '20'))
-    args = [(T, lb, Q) for T in map(int, sys.argv[2:]) for lb, Q in C.labs]
+    LABS = os.environ.get('LABS')   # e.g. '0,3;1,1'
+    args = [(T, lb, Q) for T in map(int, sys.argv[2:]) for lb, Q in C.labs if not LABS or lb in [tuple(map(int, x.split(','))) for x in LABS.split(';')]]
     with mp.Pool(W) as pool:
         for line in pool.imap_unordered(job, args): print(line, flush=True)
-    print('FINAL ok (run complete; results above are the outcome, read and recorded by hand)', flush=True)
+    print('run complete; results above are the outcome, read and recorded by hand', flush=True); print('FINAL ok', flush=True)

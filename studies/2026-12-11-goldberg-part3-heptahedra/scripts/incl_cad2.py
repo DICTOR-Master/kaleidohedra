@@ -140,4 +140,4 @@ def main():
 
 if __name__ == '__main__':
     main()
-    print('FINAL ok (run complete; results above are the outcome, read and recorded by hand)', flush=True)
+    print('run complete; results above are the outcome, read and recorded by hand', flush=True); print('FINAL ok', flush=True)

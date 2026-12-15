@@ -132,4 +132,4 @@ for lb, Q in labs:
         print(f'   sample T = {T0}: {k}' + (f', genuine {hit}' if k == "CANDIDATE" else ''), flush=True)
 
 
-print('FINAL ok (run complete; results above are the outcome, read and recorded by hand)', flush=True)
+print('run complete; results above are the outcome, read and recorded by hand', flush=True); print('FINAL ok', flush=True)

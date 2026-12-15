@@ -48,4 +48,4 @@ if __name__ == '__main__':
             print(f'7-{["", "", "", "", "IV", "V"][fno]} ({a}, {b}) parallel={par}: ' + ('none' if not real else str(real)) + (f'  [untilted types {sorted({h[0] for h in hits if h[2] == "untilted"})}]' if any(h[2] == 'untilted' for h in hits) else ''), flush=True)
     print(f'convex members tested: {n} ({time.time()-t0:.0f} s)', flush=True)
 
-print('FINAL ok (run complete; results above are the outcome, read and recorded by hand)', flush=True)
+print('run complete; results above are the outcome, read and recorded by hand', flush=True); print('FINAL ok', flush=True)

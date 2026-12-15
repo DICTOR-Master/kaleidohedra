@@ -114,4 +114,4 @@ for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.arg
         if cand: print(f'  type {wt} {lb}: candidate T {verdict}', flush=True)
     print(f'target type {wt} done ({time.time()-t0:.0f} s)', flush=True)
 
-print('FINAL ok (run complete; results above are the outcome, read and recorded by hand)', flush=True)
+print('run complete; results above are the outcome, read and recorded by hand', flush=True); print('FINAL ok', flush=True)
