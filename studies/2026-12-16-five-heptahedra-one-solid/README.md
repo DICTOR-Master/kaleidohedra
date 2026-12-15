@@ -368,3 +368,15 @@ Not a finite tiling: Dehn's theory applies to finite dissections only, which is 
 heptahedra too, i.e. a corner tetrahedron (Dehn ≠ 0) must itself be a finite union of dialled heptahedra. Next: search the smallest
 case, the regular tetrahedron T from T-type H_t (t ≠ 1/3) and O-type pieces: its Dehn 12e·a must equal Σ (1 − 3t_i) d_i over the
 pieces used, with the edge angles 70.53° filled by 70.53° (the cell's outer-edge angle a? to list) — an exact small enumeration.
+
+## The D cores in detail (DICTO 16 Dec: "what kind of shapes do cores of D come out at"; scripts/cores_detail.py, float; coordinates
+## in units of the cube half-edge, values 0.618034 = 1/φ and 0.381966 = 1/φ² read as exact, to confirm)
+Every core is a cone from the centre over a piece of the cube's surface; on each cube face (shown for z = −1, coordinates (x, y)):
+- A, 12 cores (2 per face), volume 0.023315: base triangle (−1/φ, 0), (0, −1/φ²), (0, 1/φ²);
+- B, 24 cores (4 per face), volume 0.037725: base triangle with a cube corner: (−1, 1), (−1/φ, 0), (0, 1/φ²);
+- C, 24 cores (2 per cube edge), volume 0.049383: base bent over a cube edge: (−1, 0, −1) (edge midpoint), (−1, 1, −1) (corner),
+  (−1/φ, 0, −1) on one face and (−1, 0, −1/φ²) on the other.
+So the dodecahedron's planes draw on each cube face a GOLDEN RHOMBUS in the middle (vertices (±1/φ, 0), (0, ±1/φ²): diagonals 2/φ and
+2/φ², ratio φ), split into the two A triangles; four B triangles run from the rhombus to the corners, and the C halves meet the edge
+midpoints. The rhombi turn by 90° from face to face in the pyritohedral way (the long diagonal is the cube-face line under the
+dodecahedron edge of Euclid's roof). DICTO's golden rhombus (earlier tonight) appears here on every face of the cube.
