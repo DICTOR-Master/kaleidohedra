@@ -15,7 +15,7 @@ def strip(f):
     f = sp.expand(f)
     while f != 0 and sp.expand(f.subs(r, q**2)) == 0: f = sp.quo(f, r - q**2, r)
     return f
-ID_R = {3: sp.sqrt(3)}                                   # the untilted solid's (q, r): (0, 1), or (0, sqrt3) for the rational 7-III image
+ID_R = {3: sp.sqrt(3), 51: sp.sqrt(3)}                                   # the untilted solid's (q, r): (0, 1), or (0, sqrt3) for the rational 7-III image
 def resolve(G, al, Q, wt):
     """zero-dimensional lex basis G (s > q > r) at member al: every real solution with r > q^2, at 60 digits, with the TRUE conditions"""
     import mpmath as mpm
@@ -63,7 +63,7 @@ for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.arg
             F = [g for g in (strip(f) for f in [L2[0]-L2[2], L2[0]-L2[4], L2[1]-4*L2[0], sp.re(wE)]) if g != 0]
         else:
           F = sorted([g for g in (strip(f) for f in X.polys(wt, X.squeezeS(Q))) if g != 0], key=lambda g: sp.Poly(g, q, r, T).total_degree())
-        H = None; shared = set()
+        H = None; shared = set(); extraT = []
         pairs = list(itertools.combinations(range(len(F)), 2))
         R1 = {}
         for i, j in pairs:
@@ -73,6 +73,8 @@ for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.arg
         keys = [k for k in R1 if R1[k] != 0]
         for a, b in itertools.combinations(keys, 2):
             g = sp.gcd(R1[a], R1[b])
+            for ph, _ in sp.factor_list(g)[1]:            # 16 Dec GAP FIX: a factor in T alone vanishes both resultants: candidate members
+                if ph.has(T) and not ph.has(r): extraT.append(sp.expand(ph))
             if sp.Poly(g, r, T).degree(r) > 0:
                 for ph, _ in sp.factor_list(g)[1]:
                     if ph.has(r) and sp.expand(ph - (r + 1)) != 0 and sp.expand(ph + (r + 1)) != 0: shared.add(sp.expand(ph))
@@ -90,6 +92,15 @@ for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.arg
                 gg = sp.gcd(u, v)
                 u2, v2 = (sp.quo(u, gg, q, T), sp.quo(v, gg, q, T)) if sp.Poly(gg, q, T).degree(q) > 0 else (u, v)
                 h = sp.resultant(u2, v2, q)
+                # 16 Dec GAP FIX: solutions inside the common factor gg were dropped; each factor of gg in q is tested against
+                # the eliminated conditions it does not divide (a polynomial in T), and T-only factors are candidates themselves
+                for fi, _ in sp.factor_list(gg)[1]:
+                    if fi.has(q):
+                        oth = [e for e in E2 if not sp.rem(e, fi, q).is_zero]
+                        if not oth: print(f'  type {wt} {lb}: shared factor {str(sp.factor(ph))[:60]} and q-factor {str(fi)[:60]}: ALL conditions, FOR EVERY T (check)', flush=True); continue
+                        hh = sp.resultant(fi, oth[0], q)
+                        if hh != 0: h = sp.expand(h * hh) if h != 0 else hh
+                    elif fi.has(T): h = sp.expand(h * fi) if h != 0 else fi
                 if h != 0: el = [h]; break
             if False: tag = 'none'
             elif el:
@@ -105,7 +116,7 @@ for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.arg
                 tag = 'FOR EVERY T' + (' (the untilted member: q = 0, r = 1)' if ident else '')
             print(f'  type {wt} {lb}: shared factor {str(sp.factor(ph))[:80]}: {tag}', flush=True)
         if H is None: print(f'  type {wt} {lb}: no nonzero eliminant: OPEN', flush=True); continue
-        cand = roots01(H)
+        cand = sorted(set(roots01(H)) | set(x for ph in extraT for x in roots01(ph)), key=float)
         verdict = []
         for x in cand:
             m = sp.minimal_polynomial(x, T); k0 = [i for i, z in enumerate(sp.Poly(m, T).real_roots()) if z == x][0]

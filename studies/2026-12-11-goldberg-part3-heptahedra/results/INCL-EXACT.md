@@ -129,3 +129,13 @@ no admissible real solution or none; shared factor r − 1 (types 3, 7, 8, 9, 10
 w ≈ −3.489366, −3.400296, −2.414214, 0.286585, 0.294092, 0.414214 (type 3) and −3.069635, 0.325772 (types 7, 8, 9): none at each.
 7-IX SETTLED for types 2-15: type 2 on the two curves at w ≈ 0.348494, 0.483136 (and images); types 5 and 6 at the single member
 w = √2 − 1 (parallel sides, already type 1); nothing else.
+
+## GAP FOUND AND FIXED in incl_famfast (16 Dec 2026) — all types 3-15 results for 7-III, 7-VI, 7-VII, 7-VIII, 7-IX to be RERUN
+Found by a control: 7-V restricted to the candidate conic 3c1² − 10c1c − 10c1 − 9c² + 2c + 5 = 0 (family 51 in incl_family.py)
+has an exact type-4 lean at (c1, c) = (5/4, −3/4) (q = ±1/3, r = 7/3; Groebner at the single member: (4q ∓ r ± 1, (r + 3)(3r − 7))),
+but incl_famfast reported "finite T []". Two places dropped solutions: (1) in the shared-factor branch, the common factor gg of two
+eliminated conditions was divided out and never followed; (2) in the main branch, factors in T alone of the gcd of two resultants
+(members where both vanish for every r) were divided out and never made candidates. Both now followed (each q-factor of gg tested
+against a condition it does not divide; T-only factors added to the candidates). The fix only adds candidates: every tilt found
+before stays. After the fix the control finds the tilt (true residual 1.2e-60). Until the reruns finish, the "none" results for
+types 3-15 in the sections above are NOT final. Type-2 results (incl_t2crit, a different method) are not affected.

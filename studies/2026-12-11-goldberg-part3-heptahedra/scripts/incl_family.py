@@ -78,3 +78,19 @@ if __name__ == '__main__':
             res = elim(X.polys(wt, X.squeezeS(Q)))
             if res != ['none', 'none']: print(f'  type {wt} {lb}: {res}', flush=True)
         print(f'target type {wt} done ({time.time()-t0:.0f} s)', flush=True)
+# 16 Dec: 7-V restricted to the conic 3c1^2 - 10c1c - 10c1 - 9c^2 + 2c + 5 = 0 (candidate member curve of a type-4 lean, found by
+# incl_cad2_types at (c1, c) = (5/4, -3/4)), parametrised rationally through that point by the slope m: c1 = 5/4 + t(m), c = -3/4 + m t(m)
+def _conic_t():
+    m, t = sp.symbols('m t')
+    u, v = sp.Rational(5, 4) + t, sp.Rational(-3, 4) + m*t
+    e = sp.expand(3*u**2 - 10*u*v - 10*u - 9*v**2 + 2*v + 5)
+    pl = sp.Poly(e, t); assert pl.coeff_monomial(1) == 0
+    return sp.simplify(-pl.coeff_monomial(t) / pl.coeff_monomial(t**2)), m
+_TM, _M = _conic_t()
+def fam51(x):
+    tt = _TM.subs(_M, x); c1, c = sp.Rational(5, 4) + tt, sp.Rational(-3, 4) + x*tt
+    pts = [(0, 0), (sp.Rational(1, 2), -sp.Rational(1, 2)), (c1, c), (3*c1/2 - 3*c/2 - 1, c1/2 + 3*c/2), (1, 0)]
+    D = sp.denom(sp.together(_TM))   # scale by the denominator (a similarity): polynomial coordinates in m
+    D = D.subs(_M, x)
+    return [sp.expand(sp.cancel(sp.Integer(2) * D * X_) ) + sp.I*sp.expand(sp.cancel(sp.Integer(2) * D * Y_)) for X_, Y_ in pts]
+FAM[51] = (fam51, 5, None)
