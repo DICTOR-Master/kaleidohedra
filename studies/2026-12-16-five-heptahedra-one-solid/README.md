@@ -63,3 +63,15 @@ No. All 39 pieces have the same face kinds: 3 triangles (the cut faces), 3 penta
 (outer face cut at three corners): the three-corner cut of a tetrahedron always gives this. No piece has a square or a regular
 pentagon face. The three shapes together belong to a BODY, the rhombicosidodecahedron (3.4.5.4); its three piece kinds (triangle,
 square, pentagon faces) use the angle classes b, c and others, not the cubic class a.
+
+## Scutoid-Frusta heptahedra as another way in (DICTO 16 Dec: "how about a heptahedra of a Scutoid-Frusta, that could provide
+another way in"; data: studies/2026-11-24-scutoid-frusta-enumeration/data/type_list.csv)
+Seven-faced convex Scutoid-Frusta: lateral faces = 5 = (n + m + k)/2, so n + m + k = 10; the enumeration has exactly seven types:
+SF 3-5-2.1 (chiral; lateral 3 4 4 5 6), SF 3-5-2.2 (3 3 5 5 6), SF 4-4-2.1 (chiral; 3 3 5 5 6), SF 4-4-2.2 (3 3 4 6 6),
+SF 4-4-2.3 (4 4 4 5 5), SF 4-5-1 (3 4 4 5 5), SF 5-5-0 (the pentagonal frustum, 4 4 4 4 4).
+FINDING (combinatorial, by inspection): every DICTO Heptahedron (three-corner-cut tetrahedron, corners O kept, X, Y, Z cut) IS a
+Scutoid-Frustum of type SF 3-5-2.2: ends = the cut triangle at X and the side pentagon OYZ (disjoint); lateral faces = hexagon,
+pentagons OXY, OZX, triangles at Y and Z (sides 6 5 5 3 3); the two vertices on neither end are Y-corners (k = 2). So the
+Goldberg type F12 (7-XVI/7-XVII) of the pieces is the Scutoid-Frustum type 3-5-2.2. To confirm by the enumeration's own checker.
+The other six heptahedral types have square faces (SF 4-5-1: triangle, squares and pentagons; SF 4-4-2.3: squares and pentagons)
+and so are candidates beyond the three-corner cut for a common piece (not yet searched).
