@@ -17,11 +17,18 @@ tmid = sp.nsimplify(float(tmid), rational=True, tolerance=1e-3)
 if not (sp.factor(sum(sp.im(sp.conjugate(P[i]) * P[(i+1) % 5]) for i in range(5))).subs(T, tmid) > 0): P = P[::-1]
 Q = dict(X.labellings(P))[lb]
 Q0 = [sp.expand(z.subs(T, al)) for z in Q]
-F = [sp.expand(f.subs(T, al)) for f in X.polys(2, X.squeezeS(Q))]
-g = sp.gcd(sp.Poly(F[0], q, r, domain=K), sp.Poly(F[1], q, r, domain=K))
+WT = int(sys.argv[5]) if len(sys.argv) > 5 else 2
+F = [sp.expand(f.subs(T, al)) for f in X.polys(WT, X.squeezeS(Q))]
+F = [f for f in F if f != 0]
+g = sp.Poly(F[0], q, r, domain=K)
+for f in F[1:]: g = sp.gcd(g, sp.Poly(f, q, r, domain=K))
+g = sp.Poly(sp.quo(g.as_expr(), sp.gcd(g.as_expr(), (r - q**2)), q, r), q, r, domain=K) if False else g
 print(f'7-{sys.argv[1]} {lb} T0 = {sp.N(al, 15)}: shared factor total degree {g.total_degree()}; f1 divisible: {sp.Poly(F[0], q, r, domain=K).rem(g).is_zero}; member parallel sides: {X.parallel_sides(Q0)}')
 Zc = [complex(sp.N(z, 30)) for z in Q0]
 sides = [abs(Zc[4]-Zc[0]), abs(Zc[0]-Zc[1]), abs(Zc[1]-Zc[2]), abs(Zc[2]-Zc[3]), abs(Zc[3]-Zc[4])]
+print('   shared factor:', str(g.as_expr())[:200])
+if sp.Poly(g.as_expr(), r).degree() == 0 and g.total_degree() == 1:   # a line q = q0: take r well above q0^2
+    q0 = sp.solve(g.as_expr(), q)[0]; print('   line q =', sp.N(q0, 15))
 print('   untilted sides a..e:', [round(x, 6) for x in sides])
 best = None
 for qq in [sp.Rational(j, 20) for j in range(-80, 81)]:
@@ -31,11 +38,14 @@ for qq in [sp.Rational(j, 20) for j in range(-80, 81)]:
         if abs(sp.im(z)) < 1e-45 and sp.re(z) - qq**2 > 0:
             gap = sp.re(z) - qq**2
             if best is None or gap > best[2]: best = (qq, sp.re(z), gap)
+if best is None and sp.Poly(g.as_expr(), r).degree() == 0 and g.total_degree() == 1:
+    q0 = sp.solve(g.as_expr(), q)[0]
+    if sp.im(sp.N(q0, 30)) == 0: best = (sp.re(sp.N(q0, 60)), sp.re(sp.N(q0, 60))**2 + sp.Rational(1, 2), sp.Rational(1, 2))
 if best is None: print('   no real point with r > q^2 found on the shared factor'); sys.exit()
 qq, rr, gap = best
 Zt = [sp.N(z.subs({q: qq, r: rr}), 60) for z in X.squeezeS(Q0)]
 ar = sum(sp.im(sp.conjugate(Zt[i]) * Zt[(i+1) % 5]) for i in range(5))
 if ar < 0: Zt = [sp.conjugate(z) for z in Zt]          # clockwise: reflect (lengths, angles and labels kept) so angles are interior
 print('   orientation of the tilted pentagon:', 'counterclockwise' if ar > 0 else 'clockwise, reflected for the check')
-res = X.true_check(2, Zt)
-print(f'   point q = {qq}, r = {sp.N(rr, 15)} (r - q^2 = {sp.N(gap, 6)}): true type-2 residual {X.mp_fmt(res)}')
+res = X.true_check(WT, Zt)
+print(f'   point q = {qq}, r = {sp.N(rr, 15)} (r - q^2 = {sp.N(gap, 6)}): true type-{WT} residual {X.mp_fmt(res)}')

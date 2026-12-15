@@ -30,7 +30,8 @@ FINDING: at T0 = the root ≈ 0.928593 of T⁶ + 11T⁴ + 35T² − 39, labellin
 - T ≈ 0.928593 (T⁶ + 11T⁴ + 35T² − 39): the curve c = e above, not through the untilted shape (the member is not type 2 in that labelling): new.
 - T = √15/5: none. T ≈ 0.518392 (T³ + T² + 5T − 3): only r = 1 with q² ∓ 1.15276q + 1 = 0, discriminant < 0: none.
 RESULT (type-2 target, whole 7-VIII family, 0 < T < 1): a tilt making the pentagon type 2 exists only for the four members above: three that are themselves type 2 (glide lines) and T0 ≈ 0.928593 (a curve). Every other member has none.
-Pentagon types 3 and 4 (incl_famfast.py, resultants q then r, eliminant in T): no member of the family in 0 < T < 1 admits a tilt of either type (agrees with the Groebner job on type 3). Types 5-15: job incl-famfast8.
+Pentagon types 3 and 4 (incl_famfast.py, resultants q then r, eliminant in T): no member of the family in 0 < T < 1 admits a tilt of either type (agrees with the Groebner job on type 3).
+Pentagon types 5-14 (log incl_famfast8_5to14_2026-12-15.log; shared factors tested by resultants): candidates only at T ≈ 0.459459 and 0.518392, each tested exactly over Q(T0): none; the shared factor r − 1 (types 7, 8, 9) is the untilted member, with nothing else; the type-8 "curve" at 0.459459 (labelling (1,0)) lies on r = −1 (all type-8 conditions share only r + 1 there), not a squeeze. So no member of the family admits a tilt of any of the types 3-14. Type 15: rerunning with conditions sorted by degree (the first run hit the memory cap).
 
 ## Families 7-VI and 7-VII, target pentagon type 2 (15 Dec 2026, incl_t2crit.py --fam 6/7 --atK; log incl_t2_fam67_2026-12-15.log)
 

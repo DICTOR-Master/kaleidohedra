@@ -22,7 +22,7 @@ def roots01(H):
 t0 = time.time()
 for wt in [int(a) for a in sys.argv[1:] if a.isdigit()]:
     for lb, Q in X.labellings(P):
-        F = [g for g in (strip(f) for f in X.polys(wt, X.squeezeS(Q))) if g != 0]
+        F = sorted([g for g in (strip(f) for f in X.polys(wt, X.squeezeS(Q))) if g != 0], key=lambda g: sp.Poly(g, q, r, T).total_degree())
         H = None; shared = set()
         pairs = list(itertools.combinations(range(len(F)), 2))
         R1 = {}
