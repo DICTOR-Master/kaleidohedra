@@ -148,5 +148,13 @@ So D and C meet through the roof, not through shared pieces or faces.
 SENSE 8 (from this): NESTING. The classical chain of inscribed solids D ⊃ C ⊃ T ⊃ O ⊃ I holds all five in one figure: the cube on
 8 dodecahedron vertices (Euclid XIII.17), the tetrahedron on 4 cube vertices, the octahedron on the tetrahedron's 6 edge midpoints,
 the icosahedron on the octahedron's 12 edges at the golden points (classical; source to cite before public use). The shells between
-neighbours: 6 roofs (D − C), 4 corner pyramids (C − T), 4 small tetrahedra (T − O), octahedron − icosahedron (pieces to count).
+neighbours: 6 roofs (D − C), 4 corner pyramids (C − T), 4 small tetrahedra (T − O), 6 vertex wedges (O − I, below).
 Lead: are the shells, or the whole nested figure, made of DICTO Heptahedra of the five kinds (the pitted-body layers suggest a test).
+
+## O and I: the octet (DICTO 16 Dec: "the connection between octahedron and icosahedron is the octet it can fit")
+Exact (sympy, 16 Dec): the icosahedron (0, ±1, ±φ) cyclic lies in the octahedron |x| + |y| + |z| = φ², one vertex on each of the 12
+octahedron edges at a golden point, and EIGHT of its 20 faces lie in the octahedron's eight faces (the octet: (0,1,φ), (φ,0,1),
+(1,φ,0) has x + y + z = φ²). The gap is 6 congruent pieces, one at each octahedron vertex: e.g. at (φ², 0, 0) the solid on
+(φ,0,±1), (1,±φ,0) (two tetrahedra on two icosahedron faces sharing the edge (φ,0,1)–(φ,0,−1)); volume (1 + √5)/3 each.
+Check: octahedron 12 + 16√5/3 = icosahedron 10 + 10√5/3 + 6 × (1 + √5)/3. So the nesting shells are: 6 roofs (D − C), 4 corner
+pyramids (C − T), 4 small tetrahedra (T − O), 6 vertex wedges (O − I), with the octet of shared faces between O and I.
