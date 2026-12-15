@@ -5,7 +5,7 @@ Usage: incl_famfast.py TARGET [TARGET...]"""
 import sys, time, itertools
 import sympy as sp
 import incl_exact as X, incl_family as Fm
-from incl_toK import toK
+from incl_toK import toK, GB
 q, r, s, T = X.q, X.r, X.s, Fm.T
 FAMNO = int(sys.argv[sys.argv.index('--fam') + 1]) if '--fam' in sys.argv else 8
 fam = Fm.FAM[FAMNO][0]; P = fam(T)
@@ -96,7 +96,7 @@ for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.arg
                     m = sp.minimal_polynomial(x, T); k0 = [i for i, z in enumerate(sp.Poly(m, T).real_roots()) if z == x][0]
                     al = sp.CRootOf(m, k0) if sp.degree(m, T) > 1 else x
                     dom = dict(domain=sp.QQ.algebraic_field(al)) if sp.degree(m, T) > 1 else {}
-                    G2 = sp.groebner(([toK(f, T, m, dom['domain'], (s, q, r)) for f in F] + [sp.Poly(s*(r - q**2) - 1, s, q, r, domain=dom['domain'])]) if dom else ([sp.expand(f.subs(T, al)) for f in F] + [s*(r - q**2) - 1]), s, q, r, order='lex', **dom)
+                    G2 = GB([toK(f, T, m, dom['domain'], (s, q, r)) for f in F] + [sp.Poly(s*(r - q**2) - 1, s, q, r, domain=dom['domain'])], (s, q, r), dom['domain']) if dom else sp.groebner([sp.expand(f.subs(T, al)) for f in F] + [s*(r - q**2) - 1], s, q, r, order='lex')
                     tag += f' [{round(float(x), 6)}: ' + ('none' if G2.exprs == [1] else (f'finite {resolve(G2, al, Q, wt)}' if G2.is_zero_dimensional else 'curve')) + ']'
             else:
                 ident = all(sp.expand(f.subs({q: 0, r: 1})) == 0 for f in F) and sp.expand(ph.subs(r, 1)) == 0
@@ -109,7 +109,7 @@ for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.arg
             m = sp.minimal_polynomial(x, T); k0 = [i for i, z in enumerate(sp.Poly(m, T).real_roots()) if z == x][0]
             al = sp.CRootOf(m, k0) if sp.degree(m, T) > 1 else x
             dom = dict(domain=sp.QQ.algebraic_field(al)) if sp.degree(m, T) > 1 else {}
-            G = sp.groebner(([toK(f, T, m, dom['domain'], (s, q, r)) for f in F] + [sp.Poly(s*(r - q**2) - 1, s, q, r, domain=dom['domain'])]) if dom else ([sp.expand(f.subs(T, al)) for f in F] + [s*(r - q**2) - 1]), s, q, r, order='lex', **dom)
+            G = GB([toK(f, T, m, dom['domain'], (s, q, r)) for f in F] + [sp.Poly(s*(r - q**2) - 1, s, q, r, domain=dom['domain'])], (s, q, r), dom['domain']) if dom else sp.groebner([sp.expand(f.subs(T, al)) for f in F] + [s*(r - q**2) - 1], s, q, r, order='lex')
             verdict.append((round(float(x), 6), 'none' if G.exprs == [1] else (f'finite {resolve(G, al, Q, wt)}' if G.is_zero_dimensional else 'curve')))
         if cand: print(f'  type {wt} {lb}: candidate T {verdict}', flush=True)
     print(f'target type {wt} done ({time.time()-t0:.0f} s)', flush=True)

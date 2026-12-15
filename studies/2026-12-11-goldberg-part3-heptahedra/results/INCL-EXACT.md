@@ -71,3 +71,9 @@ Convex on (−2 − √5, −φ) and (√5 − 2, 1/φ); the two intervals carry
 - w ≈ 0.348494 (and −2.869487), root of w⁸ − 24w⁷ − 76w⁶ + 40w⁵ + 102w⁴ − 40w³ − 76w² + 24w + 1, labelling (0,0): true residual 3.1e-61 at q = −1/4, r = 0.673532;
 - w ≈ 0.483136 (and −2.069812), root of 3w⁸ + 8w⁷ + 60w⁶ + 72w⁵ − 142w⁴ − 72w³ + 60w² − 8w + 3, labelling (1,1): true residual 3.1e-61 at q = −8/5, r = 6.505028.
 At w = √2 − 1 (and −1 − √2): zero-dimensional, no admissible real tilt, or none. Curve check moved to exact field arithmetic too (control 7-VIII T0: 2.0e-59).
+
+## Family 7-IX, pentagon types 3-15 (15 Dec 2026, incl_famfast.py --fam 9, seven type groups; partial)
+
+Done: types 4, 5, 6, 11, 12, 13 (and the candidates of 7, 8, 9 seen so far: no admissible real solution, or none).
+- At w = √2 − 1 (and −1 − √2): ONE tilt, q = 2 − √3, r = 1, makes the cross-section a pentagon of type 5 (labellings (0,4), (1,0)) AND type 6 (labellings (0,3), (1,4)); true residuals 1.6e-61, 3.1e-61; independent Rao checks (incl_fam9_rao56.py) 8e-51, 9e-50. The shape: interior angles 60, 120, 120, 120, 120, sides 2, 1, 1, 1, 2 (times 1.6158): a 60° rhombus of side 2 with one 120° corner cut off by a unit equilateral triangle; two pairs of parallel sides, so also type 1. Parallelism survives every affine map, so the untilted member w = √2 − 1 already has parallel sides: its prism filled space already; this tilt adds types 5 and 6, no new space-filling member (as 7-VI's T = 1/√3).
+- other candidates (w ≈ −2.069, 0.483, −2.004, 0.499, −2.068, 0.484): none.
