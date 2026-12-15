@@ -483,3 +483,9 @@ Status (DRAFT, delete at submission): entry commit c1d0ee6 (statement copies in 
 three kernels FINAL ok (54 theorems, standard axioms; NanoDa 2490 s peak 18.6 GB, con-ron 3080 s peak 36.1 GB). Full comparator (13 Dec, job p3-entry-comp3, clean clone of c1d0ee6, con-ron run single-threaded locally with --jobs=1 because the all-core run exceeded the 60 GB cage): "Your solution is okay!": statements match, con-ron, NanoDa and the Lean kernel accept, exit 0; 18:06 to 19:39 JST (about 1 h 33 min), about 46 GB available throughout.
 Negative control (13 Dec, job p3-negctl, on c1d0ee6): goldberg7I hypothesis |s| <= 1/2 changed to |s| <= 1 -> comparator "Challenge and solution theorem statement do not match: 'GoldbergRevisited.Heptahedra.goldberg7I_fillsSpace'", exit 1 (rejected, as it must be; the job's own grep looked for "does not match" and so printed FINAL FAIL).
 - 14 Dec: official Palomar workflow on 770969e stopped at the 1,000-line Challenge cap (fixed in 381b1c2). The 36.1 GB con-ron peak above is with ONE worker (KJOBS=1, job p3-entry-k); Palomar runs 2 workers on a 28 GiB-minimum runner, so its con-ron will run out of memory and con-leche decides.
+
+## Job ledger (read 16 Dec 2026, alerts cleared)
+- p3-modmem, p3-asyncmem, p3-splitmem (14 Dec): Lean memory measurements for the Palomar CI (Hepta7XXI split 690 s, 10.5 GB; 7-XXIII async off 514 s, 11.4 GB); led to the CI memory fixes in submission commit 770969e. p3-lanes-build ok.
+- p3-cage28 failed (HexaClam.lean:79 type mismatch), fixed: p3-cage28b build ok.
+- palomar-gate-p3 failed (lake oom-kill, exit 137); palomar-gate-p3b FINAL ok (limits ok, nanoda kernel accepted); Part III then submitted.
+- incl-type8 (15 members, float: no tilted squeeze tiles), incl-exact-all (types 2-9, one Lean member each, open cases []): recorded in results/INCL-EXACT.md; incl-all15 (float survey) ended with a control FAIL and is superseded by the exact runs.

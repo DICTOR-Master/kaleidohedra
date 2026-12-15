@@ -32,3 +32,8 @@ Comment / notes for the reviewer: Each parent is given by its corner coordinates
 
 ## Automated review of the submission at 15338820 (reviewed 2026-12-15T07:53:58Z, codex:gpt-6.2-sol)
 No problems were identified. Mechanical verification passed; no blocking editorial problem; judged plausibly of interest to specialists in discrete geometry and tilings (wall classifications, convex unions in the cut cube grid, six-dimensional icosahedral construction). Nothing to change. Palomar ID: not yet given.
+
+## Job ledger (read 16 Dec 2026, alerts cleared)
+- heptanet-rd, heptanet-props (14 Dec): Lean builds ok ("Your solution is okay!"; Challenge.lean:362 sorry is the challenge statement placeholder, as in the template).
+- palomar-gate-136 failed (KeyError PALOMAR_INPUTS: gate run without its environment); palomar-gate-136b FINAL ok (limits ok, nanoda kernel accepted).
+- panel-compare-136: 5 of 9 reports; rerun panel-compare-136b: 8 of 9 (qwen122b reviewer returned text in the rerun); used for the brainstorm panel.
