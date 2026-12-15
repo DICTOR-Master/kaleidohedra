@@ -137,3 +137,16 @@ is the regular hexagon, by I, T, O; D and C share no face shape with any other k
 6. Scissors congruence: the five pieces have Dehn invariant 0, so by Sydler (1965) each is scissors-congruent to a cube of equal
    volume, hence to each other (to open Sydler before public use).
 7. Higher-dimensional shadows (DICTO): lead, followups.list (600-cell, 6-cube).
+
+## D and C: the Euclid roof link (DICTO 16 Dec: "D and C share the Euclid roof construction, even though incompatible on whole
+## face meeting")
+Body-level link, not face-level: the dodecahedron = its inscribed cube + six Euclid roofs (Euclid XIII.17; DICTO's Roofed Cube,
+Eave, Gable names, study 2026-12-10-dodecahedron-cube-bridges). The cube's edges are diagonals of the pentagons.
+Checked against the pieces: the two piece decompositions do not refine each other (the C cuts lie in the cube's diagonal planes such as
+x = y, which are not mirror planes of the dodecahedron; the D cuts lie in the dodecahedron's own mirror planes and edge planes).
+So D and C meet through the roof, not through shared pieces or faces.
+SENSE 8 (from this): NESTING. The classical chain of inscribed solids D ⊃ C ⊃ T ⊃ O ⊃ I holds all five in one figure: the cube on
+8 dodecahedron vertices (Euclid XIII.17), the tetrahedron on 4 cube vertices, the octahedron on the tetrahedron's 6 edge midpoints,
+the icosahedron on the octahedron's 12 edges at the golden points (classical; source to cite before public use). The shells between
+neighbours: 6 roofs (D − C), 4 corner pyramids (C − T), 4 small tetrahedra (T − O), octahedron − icosahedron (8 + 12 pieces).
+Lead: are the shells, or the whole nested figure, made of DICTO Heptahedra of the five kinds (the pitted-body layers suggest a test).
