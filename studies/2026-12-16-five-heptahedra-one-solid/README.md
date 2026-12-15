@@ -91,3 +91,13 @@ by the icosahedral group needed).
 620,620 tetrahedra (O, X, Y, Z) on 156 icosahedral points: 7,496 have all angles in the span but miss a class; 3,336 have all three
 classes but non-zero Dehn invariant; 0 pass Dehn; ALL FOUR PASSED: 0. Within this search space there is no common piece.
 CONFIRMED (all 325 pairs of the 12 + 14 directions, exact classify): every angle between them has rational part a multiple of π/2.
+
+## Golden rhombohedra broken into heptahedra (DICTO 16 Dec: "so maybe a golden rhombus broken down into heptahedra")
+The two golden rhombohedra (faces golden rhombi) have RATIONAL dihedral angles: prolate 72° and 108°, oblate 36° and 144°; so
+their Dehn invariant is 0 at once, and both fill space. Each splits by its hexagonal cut into two congruent DICTO-type pieces
+(piece table, "Penrose halves"); the prolate half has the same shape as the icosahedron's piece (same key in the piece table).
+Piece angles: prolate half 72° (x3) and π/2 − c/2 (x3); oblate half 144° (x3) and c/2 (x3). So the golden pieces carry only the
+class c; with the prolate and oblate halves the icosahedron's family closes up (I piece = prolate half). The cubic class a and the
+dodecahedral class b must come from other pieces: the truncated-octahedron pieces bring a with c, the icosidodecahedron's triangle
+piece brings b with c (bridge table above). Lead: one assembly with golden halves + TO pieces + icosidodecahedron triangle pieces,
+whose Dehn invariants cancel class by class.
