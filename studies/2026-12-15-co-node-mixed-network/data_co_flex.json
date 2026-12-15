@@ -1,0 +1,131 @@
+{
+ "tetrahedron": {
+  "largest_flex_deg": 6.0921,
+  "corners": {
+   "3": [
+    [
+     6.0921,
+     [
+      "axis",
+      "diag",
+      "diag"
+     ]
+    ]
+   ]
+  }
+ },
+ "cube": {
+  "largest_flex_deg": 0,
+  "corners": {
+   "3": [
+    [
+     0.0,
+     [
+      "axis",
+      "axis",
+      "axis"
+     ]
+    ]
+   ]
+  }
+ },
+ "octahedron": {
+  "largest_flex_deg": 9.7356,
+  "corners": {
+   "4": [
+    [
+     9.7356,
+     [
+      "axis",
+      "axis",
+      "diag",
+      "diag"
+     ]
+    ]
+   ]
+  }
+ },
+ "rhombic dodecahedron": {
+  "largest_flex_deg": 0,
+  "corners": {
+   "3": [
+    [
+     0.0,
+     [
+      "diag",
+      "diag",
+      "diag"
+     ]
+    ]
+   ],
+   "4": [
+    [
+     0.0,
+     [
+      "diag",
+      "diag",
+      "diag",
+      "diag"
+     ]
+    ]
+   ]
+  }
+ },
+ "cuboctahedron": {
+  "largest_flex_deg": 9.7356,
+  "corners": {
+   "4": [
+    [
+     9.7356,
+     [
+      "axis",
+      "axis",
+      "diag",
+      "diag"
+     ]
+    ],
+    [
+     9.7356,
+     [
+      "diag",
+      "diag",
+      "diag",
+      "diag"
+     ]
+    ]
+   ]
+  }
+ },
+ "icosahedron": {
+  "largest_flex_deg": 15.5753,
+  "corners": {
+   "5": [
+    [
+     15.5753,
+     [
+      "axis",
+      "axis",
+      "axis",
+      "diag",
+      "diag"
+     ]
+    ]
+   ]
+  }
+ },
+ "regular dodecahedron": {
+  "largest_flex_deg": 1.4339,
+  "corners": {
+   "3": [
+    [
+     1.4339,
+     [
+      "diag",
+      "diag",
+      "diag"
+     ]
+    ]
+   ]
+  }
+ }
+}
