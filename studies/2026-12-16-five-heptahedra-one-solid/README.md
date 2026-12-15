@@ -305,3 +305,7 @@ whole chain inside the 60 translucent D pieces. Working picture (matplotlib; som
 release render; a three.js render to the render standard if wanted.
 DICTO: "many of them can form a cube anyway": the cube recurs: 2 O pieces (hull), the 60 D-piece cores (above), and Kepler's rhombic
 dodecahedron = 8 T pieces = cube + 6 pyramids.
+Three.js render (17 Dec, DICTO "yes do the three.js render"): renders/nested.html (+ gen.py for data.js, shot.mjs headless on the
+render machine), figures/nested-chain-threejs.png; PDF in the reading folder as nested-chain-pitted-dodecahedron-1612-0841.pdf.
+Solid faces with polygon offset, fat edges (LineSegments2), element colours. Looked at: the cube corners sit on the 2/3 dodecahedron's
+vertices, the octahedron on the tetrahedron's edge midpoints, the icosahedron's vertices on the octahedron's edges.

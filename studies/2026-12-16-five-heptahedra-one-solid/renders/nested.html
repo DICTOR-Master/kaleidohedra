@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Nested chain in the pitted dodecahedron</title>
+<style>body{margin:0;background:#fff;font-family:Georgia,serif}#g{display:grid;grid-template-columns:repeat(3,800px);grid-template-rows:repeat(2,860px)}
+.p{position:relative;width:800px;height:860px}.p canvas{position:absolute;top:60px;left:0}.t{position:absolute;top:8px;width:100%;text-align:center;font-size:21px;line-height:26px}
+#f{font-size:18px;text-align:center;padding:10px 0 18px}</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<script src="data.js"></script></head><body><div id="g"></div>
+<div id="f">DICTO · all five Platonic solids nested, cut from the 60 D pieces of the pitted dodecahedron (17 Dec 2026) · with Claude Code</div>
+<script type="module">
+import * as THREE from 'three';
+import {LineSegments2} from 'three/addons/lines/LineSegments2.js';
+import {LineSegmentsGeometry} from 'three/addons/lines/LineSegmentsGeometry.js';
+import {LineMaterial} from 'three/addons/lines/LineMaterial.js';
+const COL={D:0x8a5cc4,I:0x3a70cd,C:0x488e48,T:0xcd3e28,O:0xe8c852};
+const NAME={D2:'dodecahedron at 2/3 (caps cut off)',C:'Euclid cube (= 2 O pieces)',T:'tetrahedron',O:'octahedron',I:'icosahedron (the octet)'};
+function mesh(polys,col,opacity){const pos=[];for(const P of polys){for(let i=1;i<P.length-1;i++){pos.push(...P[0],...P[i],...P[i+1]);}}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();
+ const m=new THREE.MeshStandardMaterial({color:col,roughness:0.55,metalness:0.05,flatShading:true,transparent:opacity<1,opacity,depthWrite:opacity>=1,side:THREE.DoubleSide,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1});
+ return new THREE.Mesh(g,m);}
+function edges(polys,col,w,res,opacity=1){const s=[];for(const P of polys){for(let i=0;i<P.length;i++){s.push(...P[i],...P[(i+1)%P.length]);}}
+ const g=new LineSegmentsGeometry();g.setPositions(s);const m=new LineMaterial({color:col,linewidth:w,transparent:opacity<1,opacity});m.resolution.set(res,res);return new LineSegments2(g,m);}
+function dark(c,k){const x=new THREE.Color(c);x.multiplyScalar(k);return x;}
+const steps=[['pieces','D2'],['D2','C'],['C','T'],['T','O'],['O','I'],['all','I']];
+const cfg=[[3.3],[2.2],[1.55],[1.4],[1.0],[3.3]];
+steps.forEach((st,k)=>{const div=document.createElement('div');div.className='p';document.getElementById('g').appendChild(div);
+ const t=document.createElement('div');t.className='t';const [o,i]=st;
+ t.innerHTML=k<5?`<b>${NAME[i]}</b><br>inside ${o==='pieces'?'the pitted dodecahedron (60 D pieces)':NAME[o]}`:'<b>the whole chain D ⊃ C ⊃ T ⊃ O ⊃ I</b><br>inside the pitted dodecahedron';div.appendChild(t);
+ const S=800,r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(2);r.setSize(S,S);r.setClearColor(0xffffff);div.appendChild(r.domElement);
+ const sc=new THREE.Scene();const cam=new THREE.PerspectiveCamera(30,1,0.1,100);const d=cfg[k][0]/Math.tan(15*Math.PI/180);
+ const dir=new THREE.Vector3(0.62,0.42,0.66).normalize();cam.position.copy(dir.multiplyScalar(d));cam.lookAt(0,0,0);
+ sc.add(new THREE.HemisphereLight(0xffffff,0x888899,1.1));const L=new THREE.DirectionalLight(0xffffff,1.6);L.position.set(3,5,4);sc.add(L);const L2=new THREE.DirectionalLight(0xffffff,0.5);L2.position.set(-4,-2,3);sc.add(L2);
+ const res=S*2;const key=(n)=>n==='D2'?'D':n;
+ if(o==='pieces'||o==='all'){for(const P of DATA.pieces){sc.add(mesh(P,COL.D,0.08));sc.add(edges(P,dark(COL.D,0.75),1.2,res,0.55));}}
+ if(o!=='pieces'&&o!=='all'){sc.add(edges(DATA[o],dark(COL[key(o)],0.8),3.2,res));}
+ if(o==='all'){for(const n of ['D2','C','T','O']) sc.add(edges(DATA[n],dark(COL[key(n)],0.8),3.0,res));}
+ sc.add(mesh(DATA[i],COL[key(i)],1));sc.add(edges(DATA[i],0x151515,3.0,res));
+ r.render(sc,cam);});
+window.READY=true;
+</script></body></html>
