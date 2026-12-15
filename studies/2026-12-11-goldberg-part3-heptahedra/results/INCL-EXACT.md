@@ -113,3 +113,12 @@ Each curve cell lies on one critical curve h(b1, b2) = 0 of members; every membe
   b1⁴ − 2b1³ + 6b1²b2² + 4b1²b2 − 6b1b2² − 6b1b2 + b1 + 9b2⁴ + 12b2³ + 6b2² + 3b2 (each "= 0").
 2D cells (open sets of members): no tilt at all, both families. Still to do: 0D cells (crossings of these curves), the arcs' convex
 ranges stated exactly, types 3-15 for 7-IV and 7-V by the same decomposition.
+
+## 7-IV, types 3 and 5-15, whole family (16 Dec 2026, incl_cad2_types.py 4; log incl_cadt4_2026-12-16.log)
+For each type and labelling, q and r eliminated by resultants (factors shared between resultants kept as candidates): the members
+where a lean can give that type lie on finitely many curves h(b1, b2) = 0 (degrees 1 to 18); type 15 by its necessary conditions
+(a = c, a = e, b = 2a, E = 90°). Exact test at an ordinary member (2/3, −1/4): no lean, every type and labelling. Each candidate
+curve meeting the convex region tested exactly at up to three members on it (rational b1, algebraic b2, Groebner over Q(b2), real
+admissible solutions checked): none, all 120 (type, labelling) pairs. So for 7-IV no lean makes the pentagon of types 3, 5-15,
+except possibly at isolated members (crossings of candidate curves, not yet tested). Own type 4: not yet done (the untilted shape
+is always a solution; needs the famfast-style resolve).
