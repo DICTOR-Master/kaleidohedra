@@ -5,6 +5,7 @@ and their real roots in (0, 1)."""
 import sys, time
 import sympy as sp
 import incl_exact as X, incl_family as Fm
+from incl_toK import toK
 q, r, T, s = X.q, X.r, Fm.T, X.s
 FAMNO = int(sys.argv[sys.argv.index('--fam') + 1]) if '--fam' in sys.argv else 8
 fam = Fm.FAM[FAMNO][0]; P = fam(T)
@@ -65,7 +66,7 @@ for lb, Q in labs:
         if '--atK' in sys.argv:                           # single-member test over K = Q(T0): Groebner in s, q, r only
             m = sp.minimal_polynomial(x, T); k0 = [i for i, z in enumerate(sp.Poly(m, T).real_roots()) if z == x][0]
             al = sp.CRootOf(m, k0); K = sp.QQ.algebraic_field(al); tt = time.time()
-            F0 = [sp.expand(f.as_expr().subs(T, al)) for f in (f1, f2)] + [s*(r - q**2) - 1]
+            F0 = [toK(f.as_expr(), T, m, K, (s, q, r)) for f in (f1, f2)] + [sp.Poly(s*(r - q**2) - 1, s, q, r, domain=K)]
             G = sp.groebner(F0, s, q, r, order='lex', domain=K)
             if G.exprs == [1]: print(f'   at T = {float(x):.6f}: none ({time.time()-tt:.0f} s)', flush=True); continue
             print(f'   at T = {float(x):.6f}: basis not [1], zero-dim {G.is_zero_dimensional} ({time.time()-tt:.0f} s)', flush=True)
