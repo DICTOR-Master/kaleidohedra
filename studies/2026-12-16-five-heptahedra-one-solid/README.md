@@ -169,6 +169,4 @@ By additivity:
   are independent, CRS 1998).
 So NO shell piece, and no Platonic solid except the cube, is a union of DICTO Heptahedra. The cube is (two O pieces make a cube,
 Lean M2a). In the nesting picture the five kinds can only appear as decorations or surfaces, not as the solid filling of a shell.
-What remains open in the nesting sense: shells whose Dehn invariants cancel in sum, e.g. a solid made of a whole nested stack minus
-the inner bodies with Dehn 0 (only the cube qualifies), i.e. the D − C roof shell together with the C − T − O − I part: Dehn of
-(dodecahedron) ≠ 0 again. Conclusion for sense 8: the nested figure itself cannot be filled by the five kinds.
+Conclusion for sense 8: the nested figure (outer body the dodecahedron, Dehn ≠ 0) cannot be filled by the five kinds.
