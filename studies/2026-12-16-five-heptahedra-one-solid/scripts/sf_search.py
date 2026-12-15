@@ -16,6 +16,28 @@ P12 = [(0, s1, s2 * phi) for s1 in (1, -1) for s2 in (1, -1)]; P12 = [p for v in
 AX = [tuple(s * np.eye(3)[i]) for i in range(3) for s in (1, -1)]; DG = list(itertools.product((1, -1), repeat=3))
 DIRS = np.array([np.array(v, float) / np.linalg.norm(v) for v in P12 + AX + DG])
 NAME = ['P'] * 12 + ['A'] * 6 + ['G'] * 8
+if os.environ.get('TWOFOLD'):   # add the 24 two-fold directions not on the cube axes (icosahedron edge midpoints, cyclic (+-phi, +-1/phi, +-1))
+    M = []
+    for v in [(phi, 1 / phi, 1), (1, phi, 1 / phi), (1 / phi, 1, phi)]:
+        for sg in itertools.product((1, -1), repeat=3):
+            w = np.array([sg[i] * v[i] for i in range(3)]); w /= np.linalg.norm(w)
+            if not any(np.allclose(w, d) for d in list(DIRS) + M): M.append(w)
+    DIRS = np.r_[DIRS, np.array(M)]; NAME += ['E'] * len(M)
+# symmetry of the direction set: the pyritohedral group (cyclic coordinate shifts x sign changes, order 24)
+GROUP = []
+for k in range(3):
+    for sg in itertools.product((1, -1), repeat=3):
+        Mx = np.zeros((3, 3))
+        for i in range(3): Mx[i, (i + k) % 3] = sg[i]
+        GROUP.append(np.array([int(np.argmin(np.linalg.norm(DIRS - Mx @ d, axis=1))) for d in DIRS]))
+assert all(sorted(g) == list(range(len(DIRS))) for g in GROUP)
+def canonical_chunk(C):
+    C = np.asarray(C); best = np.ones(len(C), bool)
+    for g in GROUP[1:]:
+        I = np.sort(g[C], axis=1); d = I - C
+        nz = d != 0; first = np.where(nz.any(1), d[np.arange(len(C)), nz.argmax(1)], 0)
+        best &= first >= 0
+    return C[best]
 SAMPLES = int(os.environ.get('SAMPLES', '150'))
 def dih_class(i, j):
     return CS.classify(np.pi - np.arccos(np.clip(DIRS[i] @ DIRS[j], -1, 1)))
@@ -67,9 +89,13 @@ def job(S):
 if __name__ == '__main__':
     import multiprocessing as mpc
     W = int(sys.argv[1]) if len(sys.argv) > 1 else 4
-    sets = [S for S in itertools.combinations(range(len(DIRS)), 7)]
+    sets = []; buf = []
+    for S in itertools.combinations(range(len(DIRS)), 7):
+        buf.append(S)
+        if len(buf) == 1000000: sets += [tuple(int(x) for x in r) for r in canonical_chunk(buf)]; buf = []
+    if buf: sets += [tuple(int(x) for x in r) for r in canonical_chunk(buf)]
     if os.environ.get('PILOT'): sets = sets[::max(1, len(sets) // int(os.environ['PILOT']))]
-    print(f'{len(DIRS)} directions, {len(sets)} sets of 7 normals, {SAMPLES} offset samples each', flush=True)
+    print(f'{len(DIRS)} directions, {len(sets)} sets of 7 normals up to the order-24 symmetry, {SAMPLES} offset samples each', flush=True)
     t0 = time.time(); cnt = {'F4': 0, 'F3': 0, 'SURVIVOR': 0}; done = 0; FB = {}
     with mpc.Pool(W) as pool:
         for res in pool.imap_unordered(job, sets, chunksize=200):

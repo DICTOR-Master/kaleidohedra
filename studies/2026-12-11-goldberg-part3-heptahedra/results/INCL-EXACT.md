@@ -194,3 +194,10 @@ makes P′ a type-5 pentagon (Groebner at the member: (24q + 5r − 5, 937r² �
 (incl_fam4_rao5.py, 50 digits): corners 60, 139.106605, 70.893395, 120, 150; the 60° and 120° corners are not adjacent; the sides
 at the 60° corner are equal (0.460395) and so are the sides at the 120° corner (0.398714): type 5 (Kershner: A = 60°, D = 120°,
 a = b, d = e). No adjacent angles add to 180°: no parallel sides.
+
+## 7-IV, types 3 and 5–15: SETTLED (exhaustive elimination; incl-spts4 120/120 labellings + rerun incl-spts4r of the 4 type-5 labellings with algebraic b1, 16 Dec 2026)
+Rerun result: the algebraic members (0.427519…, −1/3), (0.572480…, −1/3) have no real tilt ("none"); the members (0.4, −1/5), (0.6, −1/5)
+give q = ±0.20463493, r = 1.5456931 with true residual 1.0472 (fails). Logs: incl_spts4_2026-12-16.log, incl_spts4r_2026-12-16.log.
+SO, for 7-IV, the only tilts that make a pentagon of types 3, 5–15 are the type-5 tilt at (6/13, −4/13) and its mirror (7/13, −4/13)
+(recorded above). With own type 4 (only the untilted shape) and type 2 (curves, no open sets), 7-IV is settled for every type
+except the type-2 0D crossing cells (not yet tested).

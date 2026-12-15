@@ -86,3 +86,8 @@ never equal 216° = 6π/5. So NO piece whose face normals all lie in the 12 + 14
 run is not needed. The fifths of π come from planes through the five-fold axes, i.e. normals along the 15 two-fold axes (the
 30 edge-midpoint directions): the next search must include them (56 signed directions; 231 million sets of 7; symmetry reduction
 by the icosahedral group needed).
+
+## Tetrahedron search, full run (common-search, 16 Dec, 569 s, FINAL ok; results/common_search_2026-12-16.log)
+620,620 tetrahedra (O, X, Y, Z) on 156 icosahedral points: 7,496 have all angles in the span but miss a class; 3,336 have all three
+classes but non-zero Dehn invariant; 0 pass Dehn; ALL FOUR PASSED: 0. Within this search space there is no common piece.
+CONFIRMED (all 325 pairs of the 12 + 14 directions, exact classify): every angle between them has rational part a multiple of π/2.

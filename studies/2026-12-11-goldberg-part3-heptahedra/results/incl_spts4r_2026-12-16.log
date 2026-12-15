@@ -1,0 +1,15 @@
+type 5 (1, 3): elimination ideal in (b1, b2): 5 generators, degrees [31, 31, 31, 31, 32] (3292 s)
+     member (0.427519435514, -1/3): none
+     member (0.600000000000, -1/5): finite ['q=-0.20463493 r=1.5456931 true residual 1.0472']
+type 5 (0, 1): elimination ideal in (b1, b2): 5 generators, degrees [31, 31, 31, 31, 32] (3329 s)
+     member (0.572480564486, -1/3): none
+     member (0.400000000000, -1/5): finite ['q=-0.20463493 r=1.5456931 true residual 1.0472']
+type 5 (1, 0): elimination ideal in (b1, b2): 5 generators, degrees [31, 31, 31, 31, 32] (3350 s)
+     member (0.572480564486, -1/3): none
+     member (0.400000000000, -1/5): finite ['q=0.20463493 r=1.5456931 true residual 1.0472']
+type 5 (0, 3): elimination ideal in (b1, b2): 5 generators, degrees [31, 31, 31, 31, 32] (3425 s)
+     member (0.427519435514, -1/3): none
+     member (0.600000000000, -1/5): finite ['q=0.20463493 r=1.5456931 true residual 1.0472']
+run complete
+FINAL ok
+[exit 0]
