@@ -299,3 +299,9 @@ and the outer caps (pitted D − D') as the pitted surface. The Dehn invariants 
 pieces, not tilings by whole pieces: the answer in the sense "nested, by cuts across one set" is YES, explicitly.
 Also: the cube C is itself two O pieces (hull), so the O kind enters as whole pieces, not only as a cut.
 Exact checks to do: the D' and nested-chain inclusions in exact arithmetic (by the lemma, D' ⊂ pitted D is already proved).
+Render (17 Dec, DICTO "render the nested chain inside the pitted dodecahedron"): figures/nested-chain-working.png (scripts/render_nested.py;
+element colours D violet, C green, T red, O yellow, I blue): five steps (each solid solid-faced inside the previous one as wire) and the
+whole chain inside the 60 translucent D pieces. Working picture (matplotlib; some face-order artefacts in the octahedron panel), not a
+release render; a three.js render to the render standard if wanted.
+DICTO: "many of them can form a cube anyway": the cube recurs: 2 O pieces (hull), the 60 D-piece cores (above), and Kepler's rhombic
+dodecahedron = 8 T pieces = cube + 6 pyramids.
