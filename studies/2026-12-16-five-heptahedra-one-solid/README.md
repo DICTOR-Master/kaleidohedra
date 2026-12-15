@@ -252,5 +252,6 @@ with a 9 × 9 surface grid): the largest cube in Euclid's orientation inside the
 (2/3)v is exactly the deepest point of the vertex pit (every D piece with cut corner v has (2/3)v as a corner of its cut triangle).
 So: the one-third cut that makes the pits is the same one third that sizes the cube: THE CUBE OF O PIECES SITS IN THE PITTED
 DODECAHEDRON WITH ITS CORNERS IN EIGHT OF THE TWENTY PITS (Euclid's eight). Exact check of the containment (edges and faces, not only
-the grid) to do. Shell = pitted D − cube: Dehn 0, volume 10.494; next: its shape (the "pitted roofs": six pieces over the cube faces?)
+the grid) DONE: scripts/cube_in_pits_exact.py, FINAL ok (exact over Q(√5): the cube |x|,|y|,|z| ≤ 2/3 is separated from all 180 small cut
+tetrahedra; 48 of the separations are tight, i.e. the cube touches those pits). Shell = pitted D − cube: Dehn 0, volume 10.494; next: its shape (the "pitted roofs": six pieces over the cube faces?)
 and whether it splits into D, C, I, T pieces, which would give a solid with D, O and more.
