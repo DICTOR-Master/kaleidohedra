@@ -36,3 +36,19 @@ DICTO's (his Hollow-Roof Cube is the cube minus ONE roof).
 Mixing (not yet built): each white cube is split either into six pyramids (giving pyramid caps: RD side) or kept hollow with
 six inward roofs (giving roof caps: dodecahedron side); a black cell is its cube plus its six caps, so pure RDs and pure
 dodecahedra sit where all six white neighbours agree, cells with mixed caps (Roofed-Cube-like) in between.
+
+## Mixing patterns (DICTO 15 Dec: "yes work out the mixing patterns"; scripts/mix_patterns.py, mix_interfaces.py; exact integers)
+White cube P = split into six pyramids (RD side), R = hollow with six inward roofs (dodecahedron side); black cell = cube + 6 caps.
+- Pure dodecahedron and pure RD can never share a white neighbour (it would have to be both R and P), so between a dodecahedron
+  region and an RD region there is always at least one layer of mixed cells.
+- Optimisation over all periodic colourings (milp): "most pure cells" is trivial (one lone dodecahedron among RDs; fraction -> 1 as
+  the period grows); with equal numbers (period 4): 6 + 6 pure of 32, the other 20 all three-roof cells.
+- Flat borders between a dodecahedron region and an RD region (every offset):
+  (100): two mixed layers, 5-roof cells then 1-roof cells; 1 mixed cell per unit area (cube edge 1 = one checker step);
+  (110): two layers, 4-roof then 2-roof; 0.707 per unit area;
+  (111): ONE layer, all three-roof cells (roofs on the three faces meeting at the corner toward the dodecahedra, pyramids on the
+  other three); 0.289 per unit area: the thinnest possible border (one layer is the least) and the sparsest of the three.
+- So the cleanest mixed network: slabs of dodecahedra and slabs of RDs stacked along a body diagonal, each pair of slabs joined
+  by one layer of three-roof cells (any slab thickness). The three-roof cell is NOT convex: on the edges where a roof meets a
+  pyramid, the roof's triangle face (slope 58.3 deg) and the pyramid face (45 deg) fold inward (58.3 + 45 > 90).
+Open: other border shapes (stepped, curved) might use fewer mixed cells per area than (111); not searched.
