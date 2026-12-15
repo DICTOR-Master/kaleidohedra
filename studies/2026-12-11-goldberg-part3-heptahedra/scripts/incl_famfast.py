@@ -2,7 +2,7 @@
 H = gcd over pairs of Res_r(Res_q(f_i, f_j), Res_q(f_i, f_k)) (polynomials in T alone); only the real roots of H in (0, 1) can admit
 a squeeze of the target type. Each such T0 is then tested exactly over Q(T0) (Groebner in s, q, r with s*(r - q^2) = 1).
 Usage: incl_famfast.py TARGET [TARGET...]"""
-import sys, time, itertools
+import sys, os, time, itertools
 import sympy as sp
 import incl_exact as X, incl_family as Fm
 from incl_toK import toK, GB
@@ -53,6 +53,8 @@ def roots01(H):
 t0 = time.time()
 for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.argv[i] != '--fam']:
     for lb, Q in X.labellings(P):
+        if os.environ.get('LABS') and lb not in [tuple(map(int, x.split(','))) for x in os.environ['LABS'].split(';')]: continue
+        print(f'  type {wt} {lb}: start ({time.time()-t0:.0f} s)', flush=True)
         if wt == 15:                                      # necessary conditions only: a = c, a = e, b = 2a, E = 90 deg (Re w_E = 0)
             Ap = [Q[4]-Q[0], Q[0]-Q[1], Q[1]-Q[2], Q[2]-Q[3], Q[3]-Q[4]]
             QQ = X.squeezeS(Q); sd = [QQ[4]-QQ[0], QQ[0]-QQ[1], QQ[1]-QQ[2], QQ[2]-QQ[3], QQ[3]-QQ[4]]
