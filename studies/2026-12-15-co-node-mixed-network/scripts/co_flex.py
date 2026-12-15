@@ -35,14 +35,15 @@ def corner_flex(dirs):
     f = lambda rv: np.degrees(np.arccos(np.clip(np.sum((dirs @ (Rot.from_rotvec(rv).as_matrix() @ R0).T) * B, 1), -1, 1))).max()
     res = min((minimize(f, x0, method='Nelder-Mead', options=dict(xatol=1e-11, fatol=1e-11, maxiter=20000)) for x0 in [np.zeros(3)] + [np.random.default_rng(i).normal(scale=.05, size=3) for i in range(6)]), key=lambda r: r.fun)
     return min(m0, res.fun), [('axis' if p < 6 else 'diag') for p in perm]
-out = {}
-for name, X in solids().items():
-    E = edges(X); worst = 0; kinds = {}
-    for v in range(len(X)):
-        nb = [j for e in E for j in e if v in e and j != v]
-        dirs = np.array([(X[j] - X[v]) / np.linalg.norm(X[j] - X[v]) for j in nb])
-        fl, used = corner_flex(dirs); worst = max(worst, fl)
-        kinds.setdefault(len(nb), set()).add((round(fl, 4), tuple(sorted(used))))
-    out[name] = dict(largest_flex_deg=round(worst, 4), corners={k: sorted(v) for k, v in kinds.items()})
-    print(f'{name:22s} largest flex {worst:8.4f} deg   per corner degree: { {k: sorted(v) for k, v in kinds.items()} }', flush=True)
-json.dump(out, open('../data_co_flex.json', 'w'), indent=1, default=str)
+if __name__ == '__main__':
+    out = {}
+    for name, X in solids().items():
+        E = edges(X); worst = 0; kinds = {}
+        for v in range(len(X)):
+            nb = [j for e in E for j in e if v in e and j != v]
+            dirs = np.array([(X[j] - X[v]) / np.linalg.norm(X[j] - X[v]) for j in nb])
+            fl, used = corner_flex(dirs); worst = max(worst, fl)
+            kinds.setdefault(len(nb), set()).add((round(fl, 4), tuple(sorted(used))))
+        out[name] = dict(largest_flex_deg=round(worst, 4), corners={k: sorted(v) for k, v in kinds.items()})
+        print(f'{name:22s} largest flex {worst:8.4f} deg   per corner degree: { {k: sorted(v) for k, v in kinds.items()} }', flush=True)
+    json.dump(out, open('../data_co_flex.json', 'w'), indent=1, default=str)
