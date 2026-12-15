@@ -14,7 +14,28 @@ def fam8(t):
     pts = [(t**4-12*t**2+3, -6*t**3-6*t), (-t**4-8*t**2+9, 2*t**3+2*t), (t**4+4*t**2+3, 2*t**3+18*t),
            (-t**4-4*t**2-3, -2*t**3+14*t), (-t**4-20*t**2-3, -2*t**3-2*t)]
     return [x + I*y for x, y in pts]
-FAM = {8: (fam8, 8, (0, 3))}     # family, own type, search box for the convex range
+def fam6(t):
+    return [x + I*y for x, y in [(2*t**5 - 28*t**3 + 2*t, t**6 - 15*t**4 - 49*t**2 - 1), (-2*t**5 + 28*t**3 - 2*t, -3*t**6 - 55*t**4 - 21*t**2 - 1),
+            (-2*t**5 + 28*t**3 - 2*t, -t**6 - 17*t**4 + 17*t**2 + 1), (-6*t**5 - 44*t**3 - 6*t, t**6 + 17*t**4 - 17*t**2 - 1),
+            (-18*t**5 - 52*t**3 - 2*t, -3*t**6 - 7*t**4 - 37*t**2 - 1)]]
+def fam7(t):
+    return [x + I*y for x, y in [(t**6 - 29*t**4 + 3*t**2 + 1, -t**7 - 15*t**5 - 11*t**3 + 3*t), (7*t**6 - 19*t**4 + 5*t**2 - 1, t**7 - 9*t**5 - 5*t**3 + 5*t),
+            (-3*t**6 - 25*t**4 + 7*t**2 - 3, -t**7 + t**5 + 5*t**3 + 3*t), (-t**6 - 35*t**4 - 3*t**2 - 1, t**7 + 15*t**5 + 11*t**3 - 3*t),
+            (-t**6 - 19*t**4 + 13*t**2 - 1, t**7 - t**5 - 5*t**3 - 3*t)]]
+FAM = {8: (fam8, 8, (0, 3)), 6: (fam6, 6, None), 7: (fam7, 7, None)}
+def convex_intervals(f):
+    """exact: the open T-intervals (endpoints real roots of the corner cross products) on which the pentagon is strictly convex"""
+    P = f(T)
+    cr = [sp.expand(sp.im(sp.conjugate(P[(i+1) % 5] - P[i]) * (P[(i+2) % 5] - P[(i+1) % 5]))) for i in range(5)]
+    rts = sorted({x for c in cr for g, _ in sp.factor_list(c)[1] if g.has(T) for x in sp.Poly(g, T).real_roots()}, key=float)
+    cuts = [None] + rts + [None]; out = []
+    for lo, hi in zip(cuts, cuts[1:]):
+        t0 = (sp.Rational(-10**6) if lo is None else sp.nsimplify(float(lo))) if hi is None and lo is None else None
+        a_ = float(lo) if lo is not None else float(hi) - 1; b_ = float(hi) if hi is not None else float(lo) + 1
+        t0 = sp.nsimplify((a_ + b_) / 2, rational=True, tolerance=(b_ - a_) / 10)
+        sg = [sp.sign(c.subs(T, t0)) for c in cr]
+        if all(x == sg[0] for x in sg) and sg[0] != 0: out.append((lo, hi))
+    return out     # family, own type, search box for the convex range
 
 def convex_range(f, box, n=4000):
     import numpy as np

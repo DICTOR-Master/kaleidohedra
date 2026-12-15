@@ -23,7 +23,7 @@ t0 = time.time()
 for wt in [int(a) for a in sys.argv[1:] if a.isdigit()]:
     for lb, Q in X.labellings(P):
         F = [g for g in (strip(f) for f in X.polys(wt, X.squeezeS(Q))) if g != 0]
-        H = None
+        H = None; shared = set()
         pairs = list(itertools.combinations(range(len(F)), 2))
         R1 = {}
         for i, j in pairs:
@@ -32,13 +32,32 @@ for wt in [int(a) for a in sys.argv[1:] if a.isdigit()]:
         keys = [k for k in R1 if R1[k] != 0]
         for a, b in itertools.combinations(keys, 2):
             g = sp.gcd(R1[a], R1[b])
-            if '-v' in sys.argv and sp.Poly(g, r, T).degree(r) > 0: print('      gcd of', a, b, 'in r:', str(sp.factor(g))[:200], flush=True)
+            if sp.Poly(g, r, T).degree(r) > 0:
+                for ph, _ in sp.factor_list(g)[1]:
+                    if ph.has(r) and sp.expand(ph - (r + 1)) != 0 and sp.expand(ph + (r + 1)) != 0: shared.add(sp.expand(ph))
             A_, B_ = (sp.quo(R1[a], g, r, T), sp.quo(R1[b], g, r, T)) if sp.Poly(g, r, T).degree(r) > 0 else (R1[a], R1[b])
             h = sp.resultant(A_, B_, r)
             if h != 0:
                 h = sp.Poly(h, T).as_expr()
                 H = h if H is None else sp.gcd(H, h)
             if H is not None and not sp.Poly(H, T).free_symbols - {T} and sp.Poly(H, T).degree() <= 0: break
+        for ph in shared:                                 # a factor shared by two resultants: a possible family; test it exactly
+            ph1 = ph if ph.coeff(r, sp.Poly(ph, r).degree()).is_number else ph
+            G = sp.groebner(F + [ph, s*(r - q**2) - 1], s, q, r, T, order='lex')
+            el = [e for e in G.exprs if e.free_symbols <= {T}]
+            if G.exprs == [1]: tag = 'none'
+            elif el:
+                cs = roots01(el[0]); tag = f'finite T {[round(float(x), 6) for x in cs]}'
+                for x in cs:
+                    m = sp.minimal_polynomial(x, T); k0 = [i for i, z in enumerate(sp.Poly(m, T).real_roots()) if z == x][0]
+                    al = sp.CRootOf(m, k0) if sp.degree(m, T) > 1 else x
+                    dom = dict(domain=sp.QQ.algebraic_field(al)) if sp.degree(m, T) > 1 else {}
+                    G2 = sp.groebner([sp.expand(f.subs(T, al)) for f in F] + [s*(r - q**2) - 1], s, q, r, order='lex', **dom)
+                    tag += f' [{round(float(x), 6)}: ' + ('none' if G2.exprs == [1] else ('finite' if G2.is_zero_dimensional else 'curve')) + ']'
+            else:
+                ident = all(sp.expand(f.subs({q: 0, r: 1})) == 0 for f in F) and sp.expand(ph.subs(r, 1)) == 0
+                tag = 'FOR EVERY T' + (' (the untilted member: q = 0, r = 1)' if ident else '')
+            print(f'  type {wt} {lb}: shared factor {str(sp.factor(ph))[:80]}: {tag}', flush=True)
         if H is None: print(f'  type {wt} {lb}: no nonzero eliminant: OPEN', flush=True); continue
         cand = roots01(H)
         verdict = []

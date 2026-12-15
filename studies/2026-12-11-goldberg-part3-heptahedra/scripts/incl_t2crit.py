@@ -6,10 +6,15 @@ import sys, time
 import sympy as sp
 import incl_exact as X, incl_family as Fm
 q, r, T, s = X.q, X.r, Fm.T, X.s
-P = Fm.fam8(T)
-if not (sp.factor(sum(sp.im(sp.conjugate(P[i]) * P[(i+1) % 5]) for i in range(5))).subs(T, sp.Rational(1, 2)) > 0): P = P[::-1]
+FAMNO = int(sys.argv[sys.argv.index('--fam') + 1]) if '--fam' in sys.argv else 8
+fam = Fm.FAM[FAMNO][0]; P = fam(T)
+INTS = [(sp.Integer(0), sp.Integer(1))] if FAMNO == 8 else Fm.convex_intervals(fam)
+print('family 7-', FAMNO, 'convex T-intervals:', [(None if a is None else round(float(a), 6), None if b is None else round(float(b), 6)) for a, b in INTS], flush=True)
+tmid = INTS[0][0] + 1 if INTS[0][1] is None else (INTS[0][1] - 1 if INTS[0][0] is None else (INTS[0][0] + INTS[0][1]) / 2)
+tmid = sp.nsimplify(float(tmid), rational=True, tolerance=1e-3)
+if not (sp.factor(sum(sp.im(sp.conjugate(P[i]) * P[(i+1) % 5]) for i in range(5))).subs(T, tmid) > 0): P = P[::-1]
 t0 = time.time(); labs = X.labellings(P)
-pick = [tuple(map(int, a.split(','))) for a in sys.argv[1:] if ',' in a] or [lb for lb, _ in labs]
+pick = [tuple(map(int, a.split(','))) for a in sys.argv[1:] if ',' in a and not a.startswith('-')] or [lb for lb, _ in labs]
 for lb, Q in labs:
     if lb not in pick: continue
     def strip(f):                                         # remove (r - q^2)^k: the degenerate squeeze (det S = 0), never a tilt
@@ -49,7 +54,7 @@ for lb, Q in labs:
                 print('   ZERO critical polynomial', ci, flush=True); continue
         for g, _ in sp.factor_list(c.as_expr())[1]:
             for x in sp.Poly(g, T).real_roots():
-                if 0 < x < 1: roots.add(x)
+                if any((a is None or x > a) and (b is None or x < b) for a, b in INTS): roots.add(x)
     rs = sorted(roots, key=lambda x: float(x))
     print(f'   deg_r R = {R.degree()}, critical T in (0,1): {[round(float(x), 6) for x in rs]}  ({time.time()-t0:.0f} s)', flush=True)
     # exact test AT each critical value: add its minimal polynomial; all arithmetic stays over Q
@@ -99,8 +104,14 @@ for lb, Q in labs:
         sols = sp.solve_poly_system(G.exprs, s, q, r, T)
         adm = [so for so in sols if all(sp.im(sp.N(v, 50)) == 0 or abs(sp.im(sp.N(v, 50))) < 1e-45 for v in so) and abs(sp.N(so[3] - x, 40)) < 1e-30 and sp.N(so[2] - so[1]**2, 40) > 0]
         print(f'   at T = {float(x):.6f} (root of {m.as_expr()}): {len(sols)} complex solutions, real admissible {[(sp.N(so[1], 8), sp.N(so[2], 8)) for so in adm]}', flush=True)
-    cuts = [sp.Integer(0)] + rs + [sp.Integer(1)]
-    for lo, hi in zip(cuts, cuts[1:]):
+    segs = []
+    for A_, B_ in INTS:
+        inner = [x for x in rs if (A_ is None or x > A_) and (B_ is None or x < B_)]
+        lo_ = A_ if A_ is not None else (inner[0] if inner else (B_ if B_ is not None else sp.Integer(0))) - 2
+        hi_ = B_ if B_ is not None else (inner[-1] if inner else (A_ if A_ is not None else sp.Integer(0))) + 2
+        cs = [lo_] + inner + [hi_]
+        segs += list(zip(cs, cs[1:]))
+    for lo, hi in segs:
         T0 = sp.nsimplify((sp.N(lo, 30) + sp.N(hi, 30)) / 2, rational=True, tolerance=(float(hi) - float(lo)) / 10)
         assert lo < T0 < hi
         F0 = [sp.expand(f.as_expr().subs(T, T0)) for f in (f1, f2)]
