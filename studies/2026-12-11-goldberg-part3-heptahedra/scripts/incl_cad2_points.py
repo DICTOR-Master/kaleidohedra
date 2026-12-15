@@ -32,8 +32,15 @@ def job(arg):
         ub = set()
         for g in E:
             if not g.has(b1): continue
-            for u in sp.Poly(sp.N(g.subs(b2, x), 60), b1).nroots(n=40):
-                if abs(sp.im(u)) < 1e-30: ub.add(sp.nsimplify(sp.re(u), rational=False, tolerance=1e-25))
+            gx = sp.expand(g.subs(b2, x))
+            if x.is_Rational:
+                rts = [u for h, _ in sp.factor_list(gx, b1)[1] if sp.degree(h, b1) > 0 for u in sp.Poly(h, b1).real_roots()]
+            else:
+                try: rts = sp.Poly(sp.N(gx, 80), b1).nroots(n=40, maxsteps=800)
+                except Exception: rts = [sp.Float(str(z), 40) for z in __import__('mpmath').polyroots([complex(c) for c in sp.Poly(sp.N(gx, 80), b1).all_coeffs()], maxsteps=2000, extraprec=400)]
+            for u in rts:
+                if u.is_Rational or (u.is_real and not u.is_Float): ub.add(u)
+                elif abs(sp.im(u)) < 1e-30: ub.add(sp.nsimplify(sp.re(u), rational=False, tolerance=1e-25))
             break
         for u in ub:
             if not C.convex_at(sp.N(u, 40), sp.N(x, 40)): continue

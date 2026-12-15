@@ -158,3 +158,5 @@ New candidate lines checked: "FOR EVERY T" with factors (q, r − 1) or (q, r² 
 "curve" (7-VI types 5, 6 at ±1/√3; 7-VIII type 8 at T ≈ 0.459459, T⁴ + 14T² − 3) have the shared factor r + 1 only
 (incl_curvecheck with target type, exact over Q(T0)): no real lean (r > q² fails). Aside: the 7-VIII member T ≈ 0.459459 is
 equilateral (all five sides equal). Candidates the fix added for 7-IX type 5 (w ≈ −2.069229, −2.00403, 0.483272, 0.498994): none.
+7-IX types 11-15 rerun with the gap-fixed script: nothing (no candidate gives an admissible real lean). With the reruns above,
+7-III, 7-VI, 7-VII, 7-VIII and 7-IX are SETTLED for types 3-15 by the fixed method; the one-parameter results stand as listed.
