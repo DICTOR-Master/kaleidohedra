@@ -200,3 +200,28 @@ diagonal → angles 90, 54.74, 54.74, edges 1, 1, √3: NOT one of the five (its
 cube-system zonohedron (V = 7) has O, T, C pieces plus one foreign kind; dropping one axis removes O. Mixed icosahedral + cubic V
 make more foreign triples. Fine zonotopal tilings will not give sense 4; a convex solid needs non-face-to-face tilings (cubes of
 different sizes in a box, etc.). Open.
+
+## Sense 4: Fable's answer (16 Dec night, sent on DICTO's "yes send the sense 4 question to Fable"), reviewed by Claude Code
+STATUS: partial result. Not settled in full.
+THEOREM 1 (Fable, proof reviewed: steps (a), (c) classical/clear; (b) a fibre-length argument, plausible, to write out in full).
+If a convex polytope Z is tiled by finitely many parallelepipeds (any sizes, not face-to-face):
+(a) Z is a zonohedron (each facet is tiled by parallelograms, so it is centrally symmetric; Alexandrov);
+(b) every edge direction of every tile is an edge direction of Z;
+(c) for edge directions a, b of Z, some tile has a parallelogram face with sides ∥ a and ∥ b.
+COROLLARY A: a box (any parallelepiped) tiled by parallelepipeds has only tiles with its own three edge directions; so no non-cube hull
+can be hidden in a box with cubes. COROLLARY B: the angle between any two tile edge directions is a face angle of some tile.
+THEOREM 2 (Fable; the exact step RECHECKED independently by Claude Code in sympy, 465 pairs, 0 and 0 hits). No convex polyhedron is
+tiled by whole HULLS (each piece paired with its point reflection) with a cube (O) together with a D or an I hull. Proof: the hull face
+angles have cos² in {0, 1/5, 1/9, 1/3, 5/9, (5 + 2√5)/15}; any edge direction d makes angles with the cube's three edges whose cos² sum
+to 1, which forces d to be an axis, a cube diagonal or one of 24 lines (±√5, ±√3, ±1)/3 (31 lines); an I hull needs two edges with
+cos² = 1/5, a D hull two with cos² = (5 + 2√5)/15; among the 31 lines neither occurs. So HULL-ONLY tilings never give all five.
+ANGLE FACTS (Fable's table, matches ours): in each piece the irrational dihedral angles are only on the 6 hexagon edges, alternately δ and
+π − δ; all five hulls have only rational dihedral angles; the D piece has exactly two b-edges. So edge-angle bookkeeping gives no obstruction.
+CONVEX CLUSTERS OF ONE KIND (Fable): 8 O pieces around the kept corner = the regular TRUNCATED OCTAHEDRON (octahedron |x|+|y|+|z| ≤ 1
+cut by |x|,|y|,|z| ≤ 2/3; clear from the definition); 4 T pieces around the kept corner = a convex body (4 regular hexagons + 12 triangles;
+volume checked numerically by Fable); 4 T hulls + 4 C hulls = the elongated dodecahedron (zonotope on 4 diagonals + 1 axis; derived, not
+computed: TO CHECK). I, D, C clusters around the kept corner are not convex (reasoned). Cross-kind gluing along the shared regular hexagon
+always breaks convexity (alternate edge sums exceed 180°).
+OPEN (Fable's conjecture): no convex polyhedron with unpaired pieces either; route: extend Theorem 1(b) to the piece H (4 face-plane
+directions, 6 edge directions) and control the exposed D b-edges.
+Correction noted by Fable: our brief described D with "two adjacent vertices" (correct); his check used Y = (1,1,1), Z = (0, 1/φ, φ).
