@@ -174,3 +174,15 @@ r = 3√3 − 2 makes P′ a type-3 pentagon (TRUE residual 3.1e-61). Independen
 opposite A equals the sum of the other two (1.417927 = 0.541600 + 0.876327): type 3 (Kershner: A = C = D = 120°, a = b, d = c + e).
 No adjacent angles add to 180°: no parallel sides. So 7-V has two isolated new space-filling inclinations: type 4 at (5/4, −3/4),
 type 3 at this golden member.
+
+## 7-V, types 3, 4, 6-15: EXHAUSTIVE (16 Dec 2026; Singular modStd elimination, incl-spts5 + rerun incl-spts5r; logs incl_spts5*_2026-12-16.log)
+All 120 (type, labelling) pairs finished, none open. For each, the elimination ideal in (c1, c) of all conditions with
+s(r − q²)(r + 1) = 1 is zero-dimensional or a curve with no convex member (factor c1 + c only); every real member in the convex
+region tested exactly (Groebner over Q, Q(c) or Q(c1)) and against the TRUE conditions. Members with a lean of the type:
+- type 4 at (5/4, −3/4) (labellings (0,2), (1,3)): NEW, see above;
+- type 3 at ((7 + √5)/8, −(3 + √5)/8) (labellings (0,0), (1,4)): NEW, see above;
+- type 10 at (1, −1/2): this member has parallel sides (already type 1; its untilted types are 5 and 6);
+- polynomial solutions failing the true conditions (not tilts): (6/7, −3/7) for type 4 (residual π/2); five type-15 candidates
+  from the necessary conditions (residuals 0.09 to 1.6);
+- otherwise the untilted shape (members also of type 6), "none" or no admissible real solution.
+So 7-V is SETTLED for types 3, 4, 6-15. Own type 5 (non-identity leans): running (incl-sown5).

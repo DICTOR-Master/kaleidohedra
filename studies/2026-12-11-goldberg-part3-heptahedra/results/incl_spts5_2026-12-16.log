@@ -1,0 +1,180 @@
+type 3 (1, 1): elimination ideal in (b1, b2): 2 generators, degrees [1, 1] (160 s)
+type 3 (0, 3): elimination ideal in (b1, b2): 2 generators, degrees [1, 1] (189 s)
+type 3 (0, 2): elimination ideal in (b1, b2): 3 generators, degrees [11, 11, 12] (193 s)
+type 3 (1, 2): elimination ideal in (b1, b2): 3 generators, degrees [11, 11, 12] (195 s)
+type 4 (0, 0): elimination ideal in (b1, b2): 4 generators, degrees [15, 15, 15, 16] (43 s)
+     member (0.857142857143, -3/7): finite ['q=0.47826087 r=1.2608696 true residual 1.5708']
+type 4 (0, 2): elimination ideal in (b1, b2): 3 generators, degrees [2, 5, 6] (10 s)
+     member (1.25000000000, -3/4): finite ['q=0.33333333 r=2.3333333 true residual 1.5558e-61']
+     member (0.857142857143, -3/7): finite ['q=0.33333333 r=2.3333333 true residual 1.5708']
+type 4 (0, 3): elimination ideal in (b1, b2): 3 generators, degrees [16, 16, 17] (22 s)
+type 4 (0, 1): elimination ideal in (b1, b2): 5 generators, degrees [16, 16, 16, 16, 17] (85 s)
+type 4 (0, 4): elimination ideal in (b1, b2): 2 generators, degrees [2, 4] (11 s)
+     curve of members (no polynomial in b2 alone): (b1 + b2)*(b1 - 3*b2 - 2); (b1 + b2)*(2*b2 + 1)**3/8
+       on b1 + b2: no convex member found (b1 in [-10, 12), step 1/16)
+type 4 (1, 1): elimination ideal in (b1, b2): 2 generators, degrees [2, 4] (12 s)
+     curve of members (no polynomial in b2 alone): (b1 + b2)*(b1 - 3*b2 - 2); (b1 + b2)*(2*b2 + 1)**3/8
+       on b1 + b2: no convex member found (b1 in [-10, 12), step 1/16)
+type 4 (1, 0): elimination ideal in (b1, b2): 4 generators, degrees [15, 15, 15, 16] (35 s)
+     member (0.857142857143, -3/7): finite ['q=-0.47826087 r=1.2608696 true residual 1.5708']
+type 4 (1, 2): elimination ideal in (b1, b2): 3 generators, degrees [16, 16, 17] (21 s)
+type 4 (1, 3): elimination ideal in (b1, b2): 3 generators, degrees [2, 5, 6] (8 s)
+     member (1.25000000000, -3/4): finite ['q=-0.33333333 r=2.3333333 true residual 1.5558e-61']
+     member (0.857142857143, -3/7): finite ['q=-0.33333333 r=2.3333333 true residual 1.5708']
+type 6 (0, 0): elimination ideal in (b1, b2): 2 generators, degrees [1, 4] (32 s)
+type 6 (0, 1): elimination ideal in (b1, b2): 4 generators, degrees [5, 5, 4, 6] (22 s)
+type 4 (1, 4): elimination ideal in (b1, b2): 5 generators, degrees [16, 16, 16, 16, 17] (80 s)
+type 6 (0, 2): elimination ideal in (b1, b2): 2 generators, degrees [3, 4] (25 s)
+type 6 (0, 4): elimination ideal in (b1, b2): 2 generators, degrees [5, 6] (11 s)
+     member (1.00000000000, -1/2): finite ['untilted']
+type 6 (0, 3): elimination ideal in (b1, b2): 2 generators, degrees [5, 6] (21 s)
+type 6 (1, 0): elimination ideal in (b1, b2): 2 generators, degrees [5, 6] (19 s)
+type 6 (1, 2): elimination ideal in (b1, b2): 2 generators, degrees [1, 4] (22 s)
+type 6 (1, 1): elimination ideal in (b1, b2): 4 generators, degrees [10, 10, 10, 11] (35 s)
+     member (3.77491721764, -3/2): b1 not exact (no linear generator): numeric member, exact test pending
+     member (1.68614066163, -1): b1 not exact (no linear generator): numeric member, exact test pending
+type 6 (1, 3): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 3] (11 s)
+     member (1.00000000000, -1/2): finite ['untilted']
+type 6 (1, 4): elimination ideal in (b1, b2): 2 generators, degrees [1, 4] (47 s)
+type 7 (0, 0): elimination ideal in (b1, b2): 3 generators, degrees [7, 7, 8] (72 s)
+     member (2.00000000000, -1): none
+type 7 (0, 2): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 4] (30 s)
+type 7 (0, 1): elimination ideal in (b1, b2): 3 generators, degrees [8, 8, 9] (66 s)
+     member (1.30901699438, -1): b1 not exact (no linear generator): numeric member, exact test pending
+type 7 (0, 3): elimination ideal in (b1, b2): 3 generators, degrees [2, 3, 3] (31 s)
+     member (1.00000000000, -1/2): finite no admissible real solution
+type 7 (0, 4): elimination ideal in (b1, b2): 4 generators, degrees [3, 3, 3, 4] (37 s)
+type 7 (1, 1): elimination ideal in (b1, b2): 3 generators, degrees [4, 4, 5] (28 s)
+type 7 (1, 0): elimination ideal in (b1, b2): 4 generators, degrees [6, 6, 6, 7] (58 s)
+type 7 (1, 2): elimination ideal in (b1, b2): 3 generators, degrees [3, 3, 4] (33 s)
+     member (1.50000000000, -1): none
+     member (1.00000000000, -1/2): finite no admissible real solution
+type 7 (1, 3): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 4] (39 s)
+type 3 (0, 0): elimination ideal in (b1, b2): 3 generators, degrees [10, 10, 11] (89 s)
+     member (1.15450849719, -0.654508497188): finite ['q=0.73205081 r=3.1961524 true residual 3.1115e-61']
+     member (1.14285714286, -4/7): none
+     member (0.857142857143, -4/7): finite ['untilted']
+     member (0.769230769231, -6/13): finite ['untilted']
+     member (1.23076923077, -6/13): none
+type 3 (1, 4): elimination ideal in (b1, b2): 3 generators, degrees [10, 10, 11] (102 s)
+     member (1.15450849719, -0.654508497188): finite ['q=-0.73205081 r=3.1961524 true residual 3.1115e-61']
+     member (1.14285714286, -4/7): none
+     member (0.857142857143, -4/7): finite ['untilted']
+     member (0.769230769231, -6/13): finite ['untilted']
+     member (1.23076923077, -6/13): none
+type 8 (0, 0): elimination ideal in (b1, b2): 3 generators, degrees [11, 11, 12] (68 s)
+     member (2.00000000000, -1): none
+type 7 (1, 4): elimination ideal in (b1, b2): 3 generators, degrees [8, 8, 9] (101 s)
+     member (1.30901699438, -1): b1 not exact (no linear generator): numeric member, exact test pending
+type 8 (0, 2): elimination ideal in (b1, b2): 3 generators, degrees [2, 4, 5] (32 s)
+type 8 (0, 3): elimination ideal in (b1, b2): 3 generators, degrees [3, 3, 4] (40 s)
+     member (1.50000000000, -1): none
+     member (1.00000000000, -1/2): finite no admissible real solution
+type 8 (0, 1): elimination ideal in (b1, b2): 5 generators, degrees [10, 10, 10, 10, 11] (91 s)
+type 8 (0, 4): elimination ideal in (b1, b2): 2 generators, degrees [2, 3] (54 s)
+     curve of members (no polynomial in b2 alone): (b1 + b2)*(b1 - 3*b2 - 2); (b1 + b2)*(2*b2 + 1)**2/4
+       on b1 + b2: no convex member found (b1 in [-10, 12), step 1/16)
+type 8 (1, 1): elimination ideal in (b1, b2): 2 generators, degrees [2, 5] (21 s)
+     curve of members (no polynomial in b2 alone): (b1 + b2)*(b1 - 3*b2 - 2); (b1 + b2)*(2*b2 + 1)**4/16
+       on b1 + b2: no convex member found (b1 in [-10, 12), step 1/16)
+type 8 (1, 0): elimination ideal in (b1, b2): 3 generators, degrees [9, 9, 10] (80 s)
+     member (2.00000000000, -1): none
+type 8 (1, 2): elimination ideal in (b1, b2): 3 generators, degrees [5, 5, 6] (49 s)
+     member (1.50000000000, -1): none
+     member (1.00000000000, -1/2): finite no admissible real solution
+type 8 (1, 3): elimination ideal in (b1, b2): 3 generators, degrees [2, 3, 4] (37 s)
+type 8 (1, 4): elimination ideal in (b1, b2): 4 generators, degrees [9, 9, 9, 10] (50 s)
+     member (2.04812490342, -1): b1 not exact (no linear generator): numeric member, exact test pending
+type 9 (0, 2): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 2] (31 s)
+type 9 (0, 0): elimination ideal in (b1, b2): 3 generators, degrees [8, 8, 9] (44 s)
+type 9 (0, 1): elimination ideal in (b1, b2): 4 generators, degrees [8, 8, 8, 9] (47 s)
+type 9 (0, 3): elimination ideal in (b1, b2): 2 generators, degrees [1, 2] (38 s)
+type 9 (0, 4): elimination ideal in (b1, b2): 2 generators, degrees [2, 3] (28 s)
+     curve of members (no polynomial in b2 alone): (b1 + b2)*(b1 - 3*b2 - 2); (b1 + b2)*(4*b2 + 1)*(4*b2 + 3)/16
+       on b1 + b2: no convex member found (b1 in [-10, 12), step 1/16)
+type 9 (1, 0): elimination ideal in (b1, b2): 3 generators, degrees [5, 5, 6] (25 s)
+type 9 (1, 2): elimination ideal in (b1, b2): 2 generators, degrees [1, 4] (40 s)
+type 9 (1, 1): elimination ideal in (b1, b2): 2 generators, degrees [2, 5] (47 s)
+     curve of members (no polynomial in b2 alone): (b1 + b2)*(b1 - 3*b2 - 2); (b1 + b2)*(2*b2 + 1)**2*(6*b2 + 1)*(6*b2 + 5)/144
+       on b1 + b2: no convex member found (b1 in [-10, 12), step 1/16)
+type 9 (1, 4): elimination ideal in (b1, b2): 3 generators, degrees [4, 4, 5] (38 s)
+type 9 (1, 3): elimination ideal in (b1, b2): 2 generators, degrees [3, 4] (39 s)
+type 10 (0, 0): elimination ideal in (b1, b2): 2 generators, degrees [1, 2] (17 s)
+     member (1.00000000000, -1/2): finite ['q=0.33333333 r=2.3333333 true residual 7.7788e-62']
+type 10 (0, 4): elimination ideal in (b1, b2): 3 generators, degrees [2, 3, 6] (39 s)
+type 10 (0, 1): elimination ideal in (b1, b2): 2 generators, degrees [4, 3] (77 s)
+     curve of members (no polynomial in b2 alone): (b1 + b2)**2*(2*b1**2 - 4*b1*b2 - 7*b1 + 6*b2**2 + 14*b2 + 7)/2; (b1 + b2)**2*(4*b2 + 1)/4
+       on b1 + b2: no convex member found (b1 in [-10, 12), step 1/16)
+type 10 (0, 3): elimination ideal in (b1, b2): 5 generators, degrees [4, 4, 4, 6, 7] (125 s)
+type 10 (1, 0): elimination ideal in (b1, b2): 3 generators, degrees [2, 3, 5] (80 s)
+type 10 (0, 2): elimination ideal in (b1, b2): 4 generators, degrees [9, 9, 9, 10] (150 s)
+type 10 (1, 3): elimination ideal in (b1, b2): 2 generators, degrees [4, 3] (20 s)
+     curve of members (no polynomial in b2 alone): (b1 + b2)**2*(2*b1**2 - 4*b1*b2 - 7*b1 + 6*b2**2 + 14*b2 + 7)/2; (b1 + b2)**2*(4*b2 + 1)/4
+       on b1 + b2: no convex member found (b1 in [-10, 12), step 1/16)
+type 11 (0, 0): no member at all (11 s)
+type 10 (1, 2): elimination ideal in (b1, b2): 4 generators, degrees [11, 11, 11, 12] (39 s)
+type 10 (1, 4): elimination ideal in (b1, b2): 2 generators, degrees [1, 2] (15 s)
+     member (1.00000000000, -1/2): finite ['q=-0.33333333 r=2.3333333 true residual 6.223e-61']
+type 11 (0, 2): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 2] (20 s)
+type 11 (0, 4): elimination ideal in (b1, b2): 3 generators, degrees [3, 3, 4] (34 s)
+type 11 (0, 3): elimination ideal in (b1, b2): 3 generators, degrees [2, 5, 6] (81 s)
+type 11 (0, 1): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 3] (102 s)
+type 11 (1, 1): elimination ideal in (b1, b2): 3 generators, degrees [2, 3, 4] (22 s)
+type 11 (1, 0): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 3] (63 s)
+type 11 (1, 4): elimination ideal in (b1, b2): 2 generators, degrees [1, 2] (20 s)
+type 10 (1, 1): elimination ideal in (b1, b2): 5 generators, degrees [4, 5, 4, 5, 7] (229 s)
+type 12 (0, 0): no member at all (10 s)
+type 11 (1, 3): elimination ideal in (b1, b2): 3 generators, degrees [2, 3, 3] (44 s)
+type 11 (1, 2): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 2] (95 s)
+type 12 (0, 2): no member at all (72 s)
+type 12 (0, 1): elimination ideal in (b1, b2): 2 generators, degrees [4, 5] (84 s)
+type 12 (0, 4): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 2] (29 s)
+type 12 (0, 3): elimination ideal in (b1, b2): 3 generators, degrees [2, 5, 6] (88 s)
+type 12 (1, 3): elimination ideal in (b1, b2): 3 generators, degrees [4, 4, 5] (40 s)
+type 3 (0, 1): elimination ideal in (b1, b2): 4 generators, degrees [3, 3, 3, 8] (1421 s)
+type 13 (0, 0): elimination ideal in (b1, b2): 2 generators, degrees [5, 6] (15 s)
+type 12 (1, 4): no member at all (18 s)
+type 12 (1, 0): elimination ideal in (b1, b2): 3 generators, degrees [2, 3, 3] (79 s)
+type 12 (1, 2): no member at all (83 s)
+type 12 (1, 1): elimination ideal in (b1, b2): 3 generators, degrees [3, 3, 4] (85 s)
+type 13 (0, 2): elimination ideal in (b1, b2): 3 generators, degrees [5, 5, 6] (16 s)
+type 13 (0, 1): elimination ideal in (b1, b2): 2 generators, degrees [1, 1] (17 s)
+type 13 (1, 0): no member at all (12 s)
+type 13 (0, 4): elimination ideal in (b1, b2): 3 generators, degrees [5, 5, 6] (14 s)
+type 13 (1, 1): elimination ideal in (b1, b2): 2 generators, degrees [7, 8] (15 s)
+type 13 (1, 3): elimination ideal in (b1, b2): 3 generators, degrees [7, 7, 8] (12 s)
+type 13 (1, 4): elimination ideal in (b1, b2): 3 generators, degrees [4, 4, 5] (14 s)
+type 13 (0, 3): elimination ideal in (b1, b2): 3 generators, degrees [12, 12, 13] (38 s)
+type 14 (0, 0): no member at all (16 s)
+type 14 (0, 3): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 4] (7 s)
+type 14 (0, 1): elimination ideal in (b1, b2): 2 generators, degrees [1, 1] (14 s)
+type 14 (0, 4): elimination ideal in (b1, b2): 2 generators, degrees [1, 1] (7 s)
+type 14 (1, 1): elimination ideal in (b1, b2): 2 generators, degrees [1, 1] (8 s)
+type 14 (1, 0): elimination ideal in (b1, b2): 2 generators, degrees [1, 2] (11 s)
+type 14 (1, 2): no member at all (6 s)
+type 14 (0, 2): no member at all (21 s)
+type 13 (1, 2): elimination ideal in (b1, b2): 3 generators, degrees [7, 7, 8] (50 s)
+type 15 (0, 0): elimination ideal in (b1, b2): 2 generators, degrees [7, 8] (4 s)
+     member (1.78634282438, -0.906062596219): finite ['q=1.3906657 r=8.2310311 true residual 1.6025']
+type 14 (1, 4): no member at all (7 s)
+type 15 (0, 1): elimination ideal in (b1, b2): 2 generators, degrees [3, 4] (5 s)
+type 14 (1, 3): elimination ideal in (b1, b2): 3 generators, degrees [2, 2, 3] (9 s)
+type 15 (1, 0): elimination ideal in (b1, b2): 2 generators, degrees [3, 4] (3 s)
+type 15 (0, 3): elimination ideal in (b1, b2): 3 generators, degrees [8, 8, 9] (6 s)
+     member (1.46153846154, -14/13): none
+type 15 (0, 2): elimination ideal in (b1, b2): 2 generators, degrees [9, 10] (5 s)
+     member (1.25273529731, -0.680185681512): finite ['q=0.67804441 r=1.9391672 true residual 0.094973']
+     member (0.971671849581, -0.636958772725): finite ['q=0.72136969 r=1.4671176 true residual 1.2228']
+type 15 (0, 4): elimination ideal in (b1, b2): 3 generators, degrees [6, 6, 7] (7 s)
+     member (0.848406444816, -0.693605358930): finite ['q=0.22539033 r=0.89679234 true residual 0.92224']
+type 15 (1, 1): elimination ideal in (b1, b2): 2 generators, degrees [9, 10] (9 s)
+type 15 (1, 3): elimination ideal in (b1, b2): 3 generators, degrees [6, 6, 7] (6 s)
+type 15 (1, 2): elimination ideal in (b1, b2): 3 generators, degrees [7, 7, 8] (8 s)
+type 15 (1, 4): elimination ideal in (b1, b2): 2 generators, degrees [7, 8] (4 s)
+     member (1.22880785661, -0.692890958367): finite ['q=-0.70353892 r=1.8897420 true residual 1.1998']
+type 3 (1, 3): elimination ideal in (b1, b2): 4 generators, degrees [3, 3, 3, 8] (1401 s)
+type 3 (0, 4): elimination ideal in (b1, b2): 2 generators, degrees [1, 1] (1983 s)
+type 3 (1, 0): elimination ideal in (b1, b2): 2 generators, degrees [1, 1] (1991 s)
+run complete
+FINAL ok
+[exit 0]
