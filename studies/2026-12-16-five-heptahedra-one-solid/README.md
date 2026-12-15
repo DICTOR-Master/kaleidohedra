@@ -327,3 +327,19 @@ tetrahedra and octahedra: its 90° edges are not sums of 70.53° and 109.47°).
 Candidates from our work: the Lotus-seed gap pieces AXE, CLEO, FUJI (paper 10.5281/zenodo.23351291) with the icosahedron; the nesting
 shells (roofs, corner pyramids, small tetrahedra, octet wedges); the DICTO Heptahedra (Dehn 0: useful only as fillers). To compute:
 the Dehn rays of AXE, CLEO, FUJI and the shells.
+
+## Dehn rays of AXE, CLEO, FUJI (DICTO 16 Dec: "compute the Dehn rays of AXE CLEO FUJI"; scripts/dehn_rays.py, coordinates restored
+## exactly in Q(√5) from the 9-decimal nets/pieces.json of paper 10.5281/zenodo.23351291; results/dehn_rays_2026-12-16.txt, FINAL ok)
+Units: icosahedron edge 1. Components (a, b, c), every edge angle classified (no other class):
+  AXE (0, −(5 − √5)/2, +3) = (0, −1.381966, +3);  CLEO (0, +3(5 − √5)/4, +3(√5 − 1)/4) = (0, +2.072949, +0.927051);
+  FUJI (0, +3(5 − √5)/4, 3 + 3(5 − √5)/4) = (0, +2.072949, +5.072949);  J11 (0, +2.5, −22.5);  controls: dodecahedron (0, −30, 0),
+  icosahedron (0, 0, −30).
+So the Lotus-seed pieces are purely icosahedral (no a-part): with D and I they reach every (b, c) direction, but never T or O.
+FOUR BLOCKS ARE ALLOWED BY DEHN: e.g. {regular tetrahedron (+a), regular octahedron (−a), AXE, J11}: the cone of AXE and J11 contains
+−b (J11 + 7.5 AXE) and −c (J11 + 1.809 AXE), and T + O-combinations give ±a and 0. Even {T, O, D, I} passes Dehn.
+BUT the cube cannot be built from regular T, O, D, I at any sizes (proof): along a cube edge the blocks meeting there fill the 90°
+with their dihedral angles (none can contribute 180° there), and these are 70.53°, 109.47°, 116.57°, 138.19°: no sum is 90°. So a
+four-block set needs a block with suitable angles for the cube (90°, 45°, …) as well as the Dehn rays: open, the next search.
+On "a heptahedron of these pieces and other famous tiles" (DICTO): the three-corner cut of ANY tetrahedron has Dehn 0, so heptahedra of
+AXE/CLEO/FUJI cells, Hill or Sommerville tetrahedra, orthoschemes etc. all have Dehn 0: they fill space (Goldberg 7-XVII family) and can
+serve as fillers, but cannot supply the ±a, −b, −c rays the four blocks need.
