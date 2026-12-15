@@ -139,3 +139,14 @@ eliminated conditions was divided out and never followed; (2) in the main branch
 against a condition it does not divide; T-only factors added to the candidates). The fix only adds candidates: every tilt found
 before stays. After the fix the control finds the tilt (true residual 1.2e-60). Until the reruns finish, the "none" results for
 types 3-15 in the sections above are NOT final. Type-2 results (incl_t2crit, a different method) are not affected.
+
+## 7-V: a NEW space-filling inclination, type 4 (16 Dec 2026)
+Member (c1, c) = (5/4, −3/4) of the rational image of Lean t5 (c2 = √3c), labellings (0,2) and (1,3): the lean q = ±1/3, r = 7/3
+makes P′ a type-4 pentagon. Exact: Groebner at the member (4q ∓ r ± 1, (r + 3)(3r − 7)); TRUE residual 1.6e-61. Independent check
+(incl_fam5_rao4.py, 50 digits): corners 90, 135, 108.434949, 90, 116.565051 (sum 540); the two right angles are not adjacent and
+each sits between equal sides (1.054093 = 1.054093; 1.178511 = 1.178511): type 4 (Kershner; B = D = 90°, b = c, d = e). No two
+adjacent angles add up to 180°: no parallel sides, so not already type 1. The exhaustive search (incl_cad2_points, Groebner
+elimination ideal in (b1, b2)) finds exactly two members for this labelling, (5/4, −3/4) and (6/7, −3/7); the second satisfies the
+polynomial conditions but not the true angle conditions (residual π/2): not a tilt.
+NOTE: the earlier 7-IV/7-V types 3-15 "none" results (incl_cad2_types) tested three members per candidate curve: a SAMPLE, not
+exhaustive (this member was hit by the sampling). Superseded by the exhaustive runs incl-pts4, incl-pts5 (running).
