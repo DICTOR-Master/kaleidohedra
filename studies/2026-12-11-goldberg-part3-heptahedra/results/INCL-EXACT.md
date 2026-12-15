@@ -85,3 +85,14 @@ mirror-symmetric about x = 1/2: there the two type-2 polynomials share the facto
 through the untilted shape and is all type 2 (true residuals 1e-51 at q = −9/10; incl_grid4_mirror.py): these members are type 2
 themselves and the line is their glide line (Proposition 4), nothing new. A pilot only: the whole two-parameter family needs a
 decomposition of the (b1, b2) region by the critical curves (next).
+
+## Family 7-IV, type 2, whole family by cell decomposition (16 Dec 2026, incl_cad2.py 4)
+Convex region decomposed by the critical curves of R = Res_q(f1, f2) and the convexity boundaries (8 curves per labelling, degree
+<= 4). 2D cells (one rational member each, exact): no admissible real tilt anywhere. Critical lines b1 = const (exact over Q(c)):
+none, except b1 = 1/2 (mirror-symmetric members, type 2 themselves: glide line). CURVE CELLS: along certain critical curves of
+members (labellings (0,0), (0,1), (0,2) and their mirrors (1,2), (1,3), (1,4) under b1 -> 1 − b1), every member has a whole
+curve of type-2 tilts NOT through the untilted shape (shared factor of degree 2 over Q(b2)); true residuals 2e-52 to 7e-51 at
+sample points (e.g. b1 = 1/4, b2 = −0.220829: q = −57/20, r = 8.26784). So 7-IV has ONE-PARAMETER SUBFAMILIES of members whose
+inclined prisms fill space along a curve of leans (two-parameter analogue of the isolated members of 7-III, 7-VI to 7-IX).
+To do: name the curves (their equations h(b1, b2) = 0 and ranges), the 0D cells (crossings), labellings (0,3), (1,0) (no curve
+cells), types 3-15 for 7-IV and 7-V.
