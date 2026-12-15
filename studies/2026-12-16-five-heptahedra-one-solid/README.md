@@ -279,3 +279,23 @@ three shapes: 12 tetrahedra (volume 0.023315, one cube face), 24 tetrahedra (0.0
 (0.049383; 4 triangles + 1 quadrilateral, bent over a cube edge: cut by two cube faces). Check: 12·0.023315 + 24·0.037725 +
 24·0.049383 = 2.37037 = 64/27. So the cube is tiled by the 60 D-piece cores (3 shapes, the dodecahedron's planes through the centre
 drawn on the cube), and each D piece = core (in the cube) + outer part (in a pitted roof). Exact check of the three shapes to do.
+
+## ALL FIVE PLATONIC SOLIDS NESTED, CUT FROM ONE SET OF HEPTAHEDRA (DICTO 17 Dec: "maybe the answer is all the platonic shapes nested
+## created by cuts across one set of heptahedra")
+LEMMA (proof, barycentric): a DICTO Heptahedron H(O; X, Y, Z) contains the tetrahedron O + (2/3)(T − O), i.e. (O, (2/3)X, (2/3)Y,
+(2/3)Z) for O at the origin. Proof: the removed corner at X is the set of points of T with barycentric weight at X at least 2/3; the
+scaled tetrahedron has weight at O at least 1/3, so its weights at X, Y, Z are at most 2/3: it meets the removed corners only on their
+boundary. Its outer face is the plane through the three apices (2/3)X, (2/3)Y, (2/3)Z of the cut triangles. ∎
+COROLLARY: every pitted body contains its Platonic solid at 2/3 scale exactly: the union of the 2/3-tetrahedra of its pieces (they
+tile the solid scaled by 2/3). Each piece = its 2/3-tetrahedron + an outer cap (between that plane and the hexagon).
+SO, for the 60 D pieces (one set): cutting each piece by its cap plane gives the dodecahedron D' = (2/3) × dodecahedron (vertices the
+20 pit bottoms (2/3)v: the pits are exactly where D' touches); Euclid's cube of D' is the cube |x|, |y|, |z| ≤ 2/3 (found above,
+exact); in it the tetrahedron on 4 alternate corners, the octahedron on that tetrahedron's 6 edge midpoints, the icosahedron on the
+octahedron's 12 edges at the golden points (the octet). Every one of these solids is cut out of the same 60 D pieces by planes:
+  D' ⊃ C ⊃ T ⊃ O ⊃ I, volumes (dodecahedron units as here): D' 4.28804 (= 14.472136 × 8/27), C 64/27 = 2.37037, T 64/81 = 0.79012,
+  O 32/81 = 0.39506, I = O × (30 + 10√5)/(36 + 16√5) ≈ 0.28822.
+Shells: 6 Euclid roofs (D' − C), 4 corner pyramids (C − T), 4 small tetrahedra (T − O), 6 octet wedges (O − I), all cut from D pieces;
+and the outer caps (pitted D − D') as the pitted surface. The Dehn invariants of the shells are not 0 (above), so these are CUTS of the
+pieces, not tilings by whole pieces: the answer in the sense "nested, by cuts across one set" is YES, explicitly.
+Also: the cube C is itself two O pieces (hull), so the O kind enters as whole pieces, not only as a cut.
+Exact checks to do: the D' and nested-chain inclusions in exact arithmetic (by the lemma, D' ⊂ pitted D is already proved).
