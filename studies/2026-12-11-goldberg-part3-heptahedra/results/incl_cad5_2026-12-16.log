@@ -1,0 +1,206 @@
+(0, 0): 7 critical curves, 6 critical b1 values (28 s)
+   2D cell (5/8, -19/34): finite no admissible real solution
+   2D cell (43/56, -8/13): finite no admissible real solution
+   2D cell (25/28, -13/20): finite no admissible real solution
+   2D cell (134/129, -47/49): finite no admissible real solution
+   2D cell (134/129, -11/18): finite no admissible real solution
+   curve cell b1 = 134/129, b2 = -0.879797: curve NOT through the untilted shape (new kind); factor degree 2; point q=4/5 r=0.95205913 true residual 1.1808e-50
+   2D cell (9/7, -14/15): finite no admissible real solution
+   2D cell (9/7, -1/2): finite no admissible real solution
+   curve cell b1 = 9/7, b2 = -0.576530: curve NOT through the untilted shape (new kind); factor degree 2; point q=1/20 r=0.075537568 true residual 6.4947e-56
+   2D cell (6, -4): finite no admissible real solution
+   line cell b1 = 0.750000, b2 = -14/23: finite no admissible real solution
+   line cell b1 = 0.785748, b2 = -18/29: finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -2/3: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -12/13: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -13/23: finite no admissible real solution
+   line cell b1 = 1.500000, b2 = -1: finite no admissible real solution
+(0, 0): done, non-empty cells 16 (30 s); 0D cells (crossings) not yet tested
+(0, 1): 6 critical curves, 5 critical b1 values (21 s)
+   2D cell (3/4, -5/8): finite no admissible real solution
+   2D cell (3/4, -129/266): finite no admissible real solution
+   curve cell b1 = 3/4, b2 = -0.502809: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=28.647260 true residual 5.2736e-51
+   2D cell (134/129, -1): finite no admissible real solution
+   2D cell (134/129, -11/14): finite no admissible real solution
+   2D cell (134/129, -12/25): finite no admissible real solution
+   curve cell b1 = 134/129, b2 = -0.955696: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=142.31628 true residual 5.261e-51
+   curve cell b1 = 134/129, b2 = -0.614327: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=21.105000 true residual 8.5905e-52
+   2D cell (206/189, -39/40): finite no admissible real solution
+   2D cell (206/189, -25/32): finite no admissible real solution
+   2D cell (206/189, -8/15): finite no admissible real solution
+   curve cell b1 = 206/189, b2 = -0.859424: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=48.816511 true residual 2.9383e-51
+   curve cell b1 = 206/189, b2 = -0.703341: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=25.670386 true residual 5.3696e-51
+   2D cell (4/3, -8/9): finite no admissible real solution
+   2D cell (6, -4): finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -15/19: finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -5/11: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -53/54: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -18/23: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -16/31: finite no admissible real solution
+   line cell b1 = 1.102558, b2 = -16/17: finite no admissible real solution
+   line cell b1 = 1.102558, b2 = -458739548242687171071311072/587623331257351180749338019: finite no admissible real solution
+   line cell b1 = 1.102558, b2 = -4/7: finite no admissible real solution
+   line cell b1 = 1.563738, b2 = -1: finite no admissible real solution
+(0, 1): done, non-empty cells 24 (23 s); 0D cells (crossings) not yet tested
+(0, 2): 7 critical curves, 5 critical b1 values (12 s)
+   2D cell (5/8, -3/5): finite no admissible real solution
+   2D cell (5/8, -8/15): finite no admissible real solution
+   curve cell b1 = 5/8, b2 = -0.574665: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=43.286831 true residual 5.4825e-52
+   2D cell (7/8, -19/25): finite no admissible real solution
+   2D cell (7/8, -17/32): finite no admissible real solution
+   curve cell b1 = 7/8, b2 = -0.644054: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=23.921898 true residual 1.0705e-51
+   curve cell b1 = 7/8, b2 = -0.420115: finite no admissible real solution
+   2D cell (134/129, -6/7): finite no admissible real solution
+   2D cell (134/129, -16/31): finite no admissible real solution
+   curve cell b1 = 134/129, b2 = -0.673014: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=21.231774 true residual 1.0455e-52
+   2D cell (7, -14/3): finite no admissible real solution
+   2D cell (7, -191/81): finite no admissible real solution
+   curve cell b1 = 7, b2 = -2.382659: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=85.485702 true residual 1.8826e-50
+   line cell b1 = 0.750000, b2 = -43/63: finite no admissible real solution
+   line cell b1 = 0.750000, b2 = -33/61: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -22/25: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -14/27: finite no admissible real solution
+(0, 2): done, non-empty cells 17 (13 s); 0D cells (crossings) not yet tested
+(0, 3): 7 critical curves, 7 critical b1 values (8 s)
+   2D cell (5/8, -9/16): finite no admissible real solution
+   2D cell (5/8, -251/506): finite no admissible real solution
+   2D cell (7/8, -11/16): finite no admissible real solution
+   2D cell (7/8, -23/50): finite no admissible real solution
+   curve cell b1 = 7/8, b2 = -0.420115: finite no admissible real solution
+   2D cell (134/129, -10/13): finite no admissible real solution
+   2D cell (134/129, -3/7): finite no admissible real solution
+   2D cell (134/129, -291/829): finite no admissible real solution
+   curve cell b1 = 134/129, b2 = -0.355793: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=33.124371 true residual 1.7033e-51
+   2D cell (9/7, -8/9): finite no admissible real solution
+   2D cell (9/7, -53/110): finite no admissible real solution
+   2D cell (9/7, -120/269): finite no admissible real solution
+   curve cell b1 = 9/7, b2 = -0.463665: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=149.88856 true residual 2.743e-51
+   2D cell (29/18, -11/10): finite no admissible real solution
+   2D cell (7, -14/3): finite no admissible real solution
+   line cell b1 = 0.749477, b2 = -5/8: finite no admissible real solution
+   line cell b1 = 0.749477, b2 = -133/275: finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -3/4: finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -5/12: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -11/14: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -32/73: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -71/193: finite no admissible real solution
+   line cell b1 = 1.500000, b2 = -1: finite no admissible real solution
+   line cell b1 = 1.723223, b2 = -8/7: finite no admissible real solution
+(0, 3): done, non-empty cells 24 (10 s); 0D cells (crossings) not yet tested
+(0, 4): 7 critical curves, 4 critical b1 values (6 s)
+   2D cell (3/4, -14/23): finite no admissible real solution
+   2D cell (134/129, -161/159): finite no admissible real solution
+   2D cell (134/129, -2/3): finite no admissible real solution
+   curve cell b1 = 134/129, b2 = -0.986394: curve THROUGH the untilted shape (member is type 2: glide line); factor degree 2; point q=-9/10 r=0.90573779 true residual 4.6456e-52
+   2D cell (9/7, -15/14): finite no admissible real solution
+   2D cell (9/7, -9/14): finite no admissible real solution
+   curve cell b1 = 9/7, b2 = -0.857143: curve
+   2D cell (6, -4): finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -2/3: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -42/41: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -2/3: finite no admissible real solution
+   line cell b1 = 1.500000, b2 = -1: finite no admissible real solution
+(0, 4): done, non-empty cells 12 (6 s); 0D cells (crossings) not yet tested
+(1, 0): 7 critical curves, 7 critical b1 values (27 s)
+   2D cell (49/88, -86/163): finite no admissible real solution
+   2D cell (18/23, -18/29): finite no admissible real solution
+   curve cell b1 = 18/23, b2 = -0.782609: finite no admissible real solution
+   2D cell (211/216, -2/3): finite no admissible real solution
+   2D cell (134/129, -11/15): finite no admissible real solution
+   2D cell (134/129, -5/13): finite no admissible real solution
+   curve cell b1 = 134/129, b2 = -0.423580: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=10.323297 true residual 3.9805e-51
+   2D cell (9/7, -10/11): finite no admissible real solution
+   2D cell (9/7, -40/83): finite no admissible real solution
+   curve cell b1 = 9/7, b2 = -0.534923: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=23.339663 true residual 4.6857e-52
+   2D cell (18/11, -11/10): finite no admissible real solution
+   2D cell (7, -14/3): finite no admissible real solution
+   line cell b1 = 0.613431, b2 = -31/56: finite no admissible real solution
+   line cell b1 = 0.953611, b2 = -2/3: finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -2/3: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -7/9: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -27/65: finite no admissible real solution
+   line cell b1 = 1.500000, b2 = -1: finite no admissible real solution
+   line cell b1 = 1.771945, b2 = -7/6: finite no admissible real solution
+(1, 0): done, non-empty cells 19 (28 s); 0D cells (crossings) not yet tested
+(1, 1): 7 critical curves, 4 critical b1 values (5 s)
+   2D cell (3/4, -5/8): finite no admissible real solution
+   2D cell (3/4, -103/213): finite no admissible real solution
+   2D cell (134/129, -161/159): finite no admissible real solution
+   2D cell (134/129, -14/19): finite no admissible real solution
+   2D cell (134/129, -11/26): finite no admissible real solution
+   curve cell b1 = 134/129, b2 = -0.986394: curve THROUGH the untilted shape (member is type 2: glide line); factor degree 2; point q=-3 r=9.5429633 true residual 2.0384e-51
+   2D cell (9/7, -15/14): finite no admissible real solution
+   2D cell (9/7, -19/28): finite no admissible real solution
+   2D cell (9/7, -13/28): finite no admissible real solution
+   curve cell b1 = 9/7, b2 = -0.857143: curve
+   2D cell (6, -4): finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -3/4: finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -5/12: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -42/41: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -14/19: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -3/7: finite no admissible real solution
+   line cell b1 = 1.500000, b2 = -1: finite no admissible real solution
+(1, 1): done, non-empty cells 17 (6 s); 0D cells (crossings) not yet tested
+(1, 2): 7 critical curves, 5 critical b1 values (11 s)
+   2D cell (3/4, -24/37): finite no admissible real solution
+   2D cell (3/4, -36/71): finite no admissible real solution
+   curve cell b1 = 3/4, b2 = -0.546985: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=31.121948 true residual 5.4183e-52
+   2D cell (134/129, -86/85): finite no admissible real solution
+   2D cell (134/129, -21/25): finite no admissible real solution
+   2D cell (134/129, -13/25): finite no admissible real solution
+   curve cell b1 = 134/129, b2 = -0.984827: curve NOT through the untilted shape (new kind); factor degree 2; point q=-11/10 r=1.3079526 true residual 9.0511e-50
+   curve cell b1 = 134/129, b2 = -0.694506: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=13.661838 true residual 2.2403e-52
+   2D cell (159/143, -43/42): finite no admissible real solution
+   2D cell (159/143, -40/47): finite no admissible real solution
+   2D cell (159/143, -4/7): finite no admissible real solution
+   curve cell b1 = 159/143, b2 = -0.935396: curve NOT through the untilted shape (new kind); factor degree 2; point q=-8/5 r=2.6558744 true residual 2.5807e-51
+   curve cell b1 = 159/143, b2 = -0.766409: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=10.271834 true residual 1.6407e-51
+   2D cell (7, -14/3): finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -50/49: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -11/13: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -13/24: finite no admissible real solution
+   line cell b1 = 1.146472, b2 = -10/13: finite no admissible real solution
+(1, 2): done, non-empty cells 18 (13 s); 0D cells (crossings) not yet tested
+(1, 3): 6 critical curves, 5 critical b1 values (7 s)
+   2D cell (5/8, -19/34): finite no admissible real solution
+   2D cell (7/8, -11/17): finite no admissible real solution
+   curve cell b1 = 7/8, b2 = -0.420115: finite no admissible real solution
+   2D cell (134/129, -1): finite no admissible real solution
+   2D cell (134/129, -2/3): finite no admissible real solution
+   2D cell (134/129, -48/137): finite no admissible real solution
+   curve cell b1 = 134/129, b2 = -0.959574: curve NOT through the untilted shape (new kind); factor degree 2; point q=-1 r=1.0841217 true residual 2.0463e-50
+   curve cell b1 = 134/129, b2 = -0.354478: curve NOT through the untilted shape (new kind); factor degree 2; point q=-11/4 r=7.6354088 true residual 9.7452e-53
+   2D cell (8/7, -31/32): finite no admissible real solution
+   2D cell (8/7, -12/19): finite no admissible real solution
+   2D cell (8/7, -39/95): finite no admissible real solution
+   curve cell b1 = 8/7, b2 = -0.823341: curve NOT through the untilted shape (new kind); factor degree 2; point q=-23/20 r=1.4464065 true residual 1.5789e-51
+   curve cell b1 = 8/7, b2 = -0.440048: curve NOT through the untilted shape (new kind); factor degree 2; point q=-43/20 r=4.7189571 true residual 1.0979e-51
+   2D cell (6, -4): finite no admissible real solution
+   line cell b1 = 0.750000, b2 = -14/23: finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -2/3: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -1: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -11/17: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -160/433: finite no admissible real solution
+   line cell b1 = 1.208859, b2 = -4/5: finite no admissible real solution
+(1, 3): done, non-empty cells 20 (9 s); 0D cells (crossings) not yet tested
+(1, 4): 7 critical curves, 9 critical b1 values (32 s)
+   2D cell (21/32, -4/7): finite no admissible real solution
+   2D cell (10/11, -13/20): finite no admissible real solution
+   2D cell (134/129, -9/13): finite no admissible real solution
+   2D cell (19/15, -5/6): finite no admissible real solution
+   2D cell (220/149, -1): finite no admissible real solution
+   2D cell (22/13, -7/6): finite no admissible real solution
+   2D cell (22/13, -26/43): finite no admissible real solution
+   curve cell b1 = 22/13, b2 = -0.644948: curve NOT through the untilted shape (new kind); factor degree 2; point q=-3 r=32.021197 true residual 8.4605e-51
+   2D cell (7, -37/6): finite no admissible real solution
+   2D cell (7, -15/4): finite no admissible real solution
+   curve cell b1 = 7, b2 = -5.245001: curve NOT through the untilted shape (new kind); factor degree 2; point q=-49/20 r=6.1724005 true residual 1.8054e-50
+   line cell b1 = 0.818431, b2 = -12/19: finite no admissible real solution
+   line cell b1 = 1.000000, b2 = -2/3: finite no admissible real solution
+   line cell b1 = 1.077350, b2 = -5/7: finite no admissible real solution
+   line cell b1 = 1.452999, b2 = -1: finite no admissible real solution
+   line cell b1 = 1.500000, b2 = -1: finite no admissible real solution
+   line cell b1 = 1.880511, b2 = -4/3: finite no admissible real solution
+   line cell b1 = 1.880511, b2 = -44/63: finite no admissible real solution
+(1, 4): done, non-empty cells 18 (36 s); 0D cells (crossings) not yet tested
+[exit 0]

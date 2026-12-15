@@ -113,3 +113,5 @@ for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.arg
             verdict.append((round(float(x), 6), 'none' if G.exprs == [1] else (f'finite {resolve(G, al, Q, wt)}' if G.is_zero_dimensional else 'curve')))
         if cand: print(f'  type {wt} {lb}: candidate T {verdict}', flush=True)
     print(f'target type {wt} done ({time.time()-t0:.0f} s)', flush=True)
+
+print('FINAL ok (run complete; results above are the outcome, read and recorded by hand)', flush=True)

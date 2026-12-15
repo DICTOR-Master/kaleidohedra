@@ -11,7 +11,7 @@ q, r, s, I = X.q, X.r, X.s, sp.I
 b1, b2 = sp.symbols('b1 b2', real=True)
 R_ = sp.Rational
 FAMS = {4: (lambda u, v: [(0, 0), (u, v), (1, 0), (v + 1, 1 - u), (-v, u)], (R_(2, 3), R_(-1, 4)), (0, 1), 1),
-        5: (lambda u, v: [(0, 0), (R_(1, 2), -R_(1, 2)), (u, v), (3*u/2 - 3*v/2 - 1, u/2 + 3*v/2), (1, 0)], (R_(9, 10), R_(-3, 4) / 1), (0, 12), sp.sqrt(3))}
+        5: (lambda u, v: [(0, 0), (R_(1, 2), -R_(1, 2)), (u, v), (3*u/2 - 3*v/2 - 1, u/2 + 3*v/2), (1, 0)], (R_(9, 10), R_(-3, 4) / 1), (0, None), sp.sqrt(3))}
 FNO = int(sys.argv[1]); mk, smp, (A0, A1), RID = FAMS[FNO]
 P = [x + I*y for x, y in mk(b1, b2)]
 cross = [sp.expand(sp.im(sp.conjugate(P[(i+1) % 5] - P[i]) * (P[(i+2) % 5] - P[(i+1) % 5]))) for i in range(5)]
@@ -44,8 +44,9 @@ def describe_curve(Fs, K, m, var, Q, subs):
     g = sp.Poly.from_dict(dict(gk.items()), q, r, domain=K).as_expr()
     al = sp.N(K.ext.as_expr() if hasattr(K.ext, 'as_expr') else K.ext, 60)
     gn = sp.N(g.subs(var, al), 60) if g.has(var) else sp.N(g, 60)
+    return curve_point(gn, [sp.N(sp.expand(z).subs(var, al), 70) for z in Q], sp.Poly(g, q, r).total_degree())
+def curve_point(gn, Qn, deg):
     through = abs(sp.N(gn.subs({q: 0, r: RID}), 40)) < 1e-30
-    Qn = [sp.N(sp.expand(z).subs(var, al), 70) for z in Q]
     for qq in [sp.Rational(k, 20) for k in range(-60, 61)]:
         pr = sp.Poly(sp.expand(gn.subs(q, qq)), r)
         if pr.degree() < 1: continue
@@ -55,7 +56,7 @@ def describe_curve(Fs, K, m, var, Q, subs):
                 if through and abs(qq) < 1e-30: continue
                 Zt = [sp.N(z.subs({q: qq, r: rr}), 60) for z in X.squeezeS(Qn)]
                 if sum(sp.im(sp.conjugate(Zt[i]) * Zt[(i+1) % 5]) for i in range(5)) < 0: Zt = [sp.conjugate(z) for z in Zt]
-                return f"curve {'THROUGH the untilted shape (member is type 2: glide line)' if through else 'NOT through the untilted shape (new kind)'}; factor degree {sp.Poly(g, q, r).total_degree()}; point q={qq} r={sp.N(rr, 8)} true residual {X.mp_fmt(X.true_check(2, Zt))}"
+                return f"curve {'THROUGH the untilted shape (member is type 2: glide line)' if through else 'NOT through the untilted shape (new kind)'}; factor degree {deg}; point q={qq} r={sp.N(rr, 8)} true residual {X.mp_fmt(X.true_check(2, Zt))}"
     return f"curve {'through' if through else 'not through'} the untilted shape; no real point r > q^2 found"
 def test_member(F, subs, K=None, m=None, var=None, Q=None):
     """F polys in q, r, b1, b2; subs dict to rationals; if K: var is the algebraic parameter with minimal polynomial m"""
@@ -63,8 +64,11 @@ def test_member(F, subs, K=None, m=None, var=None, Q=None):
     if K is None:
         G = sp.groebner([f for f in Fs if f != 0] + [s*(r - q**2) - 1], s, q, r, order='lex')
         if G.exprs == [1]: return 'none'
-        kind = 'finite' if G.is_zero_dimensional else 'curve'
-        return kind if kind == 'curve' else f'finite {RS.resolve_zero_dim(G, 0, [sp.expand(z.subs(subs)) for z in Q], 2, var or b1, RID)}'
+        if not G.is_zero_dimensional:
+            Fq = [f for f in Fs if f != 0]; g = Fq[0]
+            for f in Fq[1:]: g = sp.gcd(g, f)
+            return curve_point(g, [sp.expand(z.subs(subs)) for z in Q], sp.Poly(g, q, r).total_degree())
+        return f'finite {RS.resolve_zero_dim(G, 0, [sp.expand(z.subs(subs)) for z in Q], 2, var or b1, RID)}'
     G = GB([toK(f, var, m, K, (s, q, r)) for f in Fs if f != 0] + [sp.Poly(s*(r - q**2) - 1, s, q, r, domain=K)], (s, q, r), K)
     if G.exprs == [1]: return 'none'
     if not G.is_zero_dimensional: return describe_curve(Fs, K, m, var, Q, subs)
@@ -92,7 +96,7 @@ for lb, Q in labs:
         else: cb |= realroots(h, b1, A0, A1)
     for h, k in itertools.combinations([h for h in fac if h.has(b2)], 2):
         cb |= realroots(sp.resultant(h, k, b2), b1, A0, A1)
-    cb = sorted(cb, key=lambda x: float(x)); edges = [sp.Integer(A0)] + cb + [sp.Integer(A1)]
+    cb = sorted(cb, key=lambda x: float(x)); edges = [sp.Integer(A0)] + cb + [sp.Integer(A1) if A1 is not None else sp.ceiling(max([A0] + [float(c) for c in cb])) + 2]   # unbounded: one member beyond the last critical value
     print(f'{lb}: {len(fac)} critical curves, {len(cb)} critical b1 values ({time.time()-t0:.0f} s)', flush=True)
     found = []
     def b2roots(u, K=None):
@@ -116,7 +120,9 @@ for lb, Q in labs:
                 m = sp.minimal_polynomial(x, b2); k0 = [i for i, z in enumerate(sp.Poly(m, b2).real_roots()) if z == x][0]
                 al = sp.CRootOf(m, k0); K = sp.QQ.algebraic_field(al)
                 res = test_member([sp.expand(f.subs(b1, u)) for f in F], {}, K=K, m=m, var=b2, Q=[sp.expand(z.subs(b1, u)) for z in Q])
-            if res != 'none': found.append(('1D-curve', u, float(x), res)); print(f'   curve cell b1 = {u}, b2 = {float(x):.6f}: {res}', flush=True)
+            if res != 'none':
+                on = [h for h in fac if h.has(b2) and abs(sp.N(h.subs({b1: u, b2: x}), 40)) < 1e-25]
+                found.append(('1D-curve', u, float(x), res)); print(f'   curve cell b1 = {u}, b2 = {float(x):.6f}: {res}\n      on the member curve {[sp.factor(h) for h in on]}', flush=True)
     for c in cb:                                                   # 1D cells on the critical lines b1 = c
         if c.is_Rational: K = None
         else:
@@ -129,3 +135,5 @@ for lb, Q in labs:
             res = test_member(F, {b1: c, b2: v}, Q=Q) if K is None else test_member([sp.expand(f.subs(b2, v)) for f in F], {}, K=K, m=m, var=b1, Q=[sp.expand(z.subs(b2, v)) for z in Q])
             if res != 'none': found.append(('1D-line', float(c), v, res)); print(f'   line cell b1 = {float(c):.6f}, b2 = {v}: {res}', flush=True)
     print(f'{lb}: done, non-empty cells {len(found)} ({time.time()-t0:.0f} s); 0D cells (crossings) not yet tested', flush=True)
+
+print('FINAL ok (run complete; results above are the outcome, read and recorded by hand)', flush=True)

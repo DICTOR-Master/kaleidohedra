@@ -96,3 +96,20 @@ sample points (e.g. b1 = 1/4, b2 = −0.220829: q = −57/20, r = 8.26784). So 7
 inclined prisms fill space along a curve of leans (two-parameter analogue of the isolated members of 7-III, 7-VI to 7-IX).
 To do: name the curves (their equations h(b1, b2) = 0 and ranges), the 0D cells (crossings), labellings (0,3), (1,0) (no curve
 cells), types 3-15 for 7-IV and 7-V.
+
+## 7-IV and 7-V, type 2: the member curves named (16 Dec 2026, incl_cad2.py; logs incl_cadn4/5_2026-12-16.log, incl_cad5_2026-12-16.log)
+Each curve cell lies on one critical curve h(b1, b2) = 0 of members; every member of that arc has a degree-2 curve of type-2 leans.
+7-IV (b1, b2 of Lean t4Pts; mirror b1 -> 1 − b1 swaps the pairs), all NOT through the untilted shape (new kind):
+  2b1²b2 + 2b1² − 3b1b2 − 3b1 + 2b2³ + b2² + b2 + 1 = 0  |  2b1²b2 + 2b1² − b1b2 − b1 + 2b2³ + b2² = 0
+  2b1³ + b1²b2 − 3b1² + 2b1b2² − 2b1b2 + b1 + b2³ + b2² + b2 = 0  |  2b1³ − b1²b2 − 3b1² + 2b1b2² + b1 − b2³ − 3b2² = 0
+  b1⁴ − 3b1³ + 2b1²b2² + 2b1² − 3b1b2² + b2⁴ + 2b2² + b2 = 0  |  b1⁴ − b1³ + 2b1²b2² − b1² − b1b2² + b1 + b2⁴ + b2² + b2 = 0
+7-V (b1 = c1, b2 = c of the rational image, c2 = √3c; convex region unbounded, decomposition now covers it whole):
+  type-2 members: b1² − b1 + 3b2² + 3b2 = 0 (curve THROUGH the untilted shape: the member is type 2, glide line; incl. c1 = 9/7, c = −6/7);
+  no tilt: b1 + b2 = 0 and b1² − b1 + 3b2² + b2 = 0 at the tested points ("no admissible real solution");
+  new kind on 8 curves (degrees 3-4): b1³ + 3b1²b2 − 2b1² + 3b1b2² − 2b1b2 + b1 + 9b2³ + 12b2² + 5b2, b1³ + 3b1²b2 − b1² + 3b1b2² − 2b1b2 + b1 + 9b2³ + 3b2² − b2 − 1,
+  b1³ + b1²b2 − 2b1² + 3b1b2² + 2b1b2 + b1 + 3b2³ + 4b2² − b2, b1³ + b1²b2 − 2b1² + 3b1b2² + b1 + 3b2³ − 6b2² − 5b2 − 1,
+  b1³ − b1²b2 − 2b1² + 3b1b2² + 2b1b2 + 2b1 − 3b2³ − 4b2² + 2b2, b1³ − b1²b2 − 3b1² + 3b1b2² + b1 − 3b2³ − 9b2² − 3b2,
+  b1⁴ − 2b1³ + 6b1²b2² + 4b1²b2 + 2b1² − 6b1b2² − 6b1b2 − 2b1 + 9b2⁴ + 12b2³ − 2b2,
+  b1⁴ − 2b1³ + 6b1²b2² + 4b1²b2 − 6b1b2² − 6b1b2 + b1 + 9b2⁴ + 12b2³ + 6b2² + 3b2 (each "= 0").
+2D cells (open sets of members): no tilt at all, both families. Still to do: 0D cells (crossings of these curves), the arcs' convex
+ranges stated exactly, types 3-15 for 7-IV and 7-V by the same decomposition.

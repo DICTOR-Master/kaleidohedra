@@ -131,3 +131,5 @@ for lb, Q in labs:
             hit = [(qv, rv) for qv, rv in G if X.true_check(2, [sp.expand(z.subs({q: qv, r: rv})) for z in PT]) < 1e-40]
         print(f'   sample T = {T0}: {k}' + (f', genuine {hit}' if k == "CANDIDATE" else ''), flush=True)
 
+
+print('FINAL ok (run complete; results above are the outcome, read and recorded by hand)', flush=True)
