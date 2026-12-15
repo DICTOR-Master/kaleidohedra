@@ -158,3 +158,17 @@ octahedron edges at a golden point, and EIGHT of its 20 faces lie in the octahed
 (φ,0,±1), (1,±φ,0) (two tetrahedra on two icosahedron faces sharing the edge (φ,0,1)–(φ,0,−1)); volume (1 + √5)/3 each.
 Check: octahedron 12 + 16√5/3 = icosahedron 10 + 10√5/3 + 6 × (1 + √5)/3. So the nesting shells are: 6 roofs (D − C), 4 corner
 pyramids (C − T), 4 small tetrahedra (T − O), 6 vertex wedges (O − I), with the octet of shared faces between O and I.
+
+## The nesting shells cannot be built of DICTO Heptahedra (Dehn, 16 Dec; argument with classical values)
+Every DICTO Heptahedron has Dehn invariant 0 (above), so ANY solid built of them (any kinds, sizes, partial contacts) has Dehn 0.
+Classical values (edge e): tetrahedron 6e ⊗ arccos(1/3) (class a, non-zero: Dehn 1901), octahedron 12e ⊗ (π − arccos(1/3)) (class a,
+non-zero), icosahedron 30e ⊗ (π − arccos(√5/3)) (class c, non-zero), dodecahedron 30e ⊗ (π − arctan 2) (class b, non-zero), cube 0.
+By additivity:
+- roof: 6 D(roof) = D(dodecahedron) − 0 ≠ 0;      - corner pyramid: 4 D(pyramid) = 0 − D(tetrahedron) ≠ 0;
+- small tetrahedron: regular, ≠ 0;                - O − I wedge: 6 D(wedge) = D(octahedron) − D(icosahedron) ≠ 0 (classes a and c
+  are independent, CRS 1998).
+So NO shell piece, and no Platonic solid except the cube, is a union of DICTO Heptahedra. The cube is (two O pieces make a cube,
+Lean M2a). In the nesting picture the five kinds can only appear as decorations or surfaces, not as the solid filling of a shell.
+What remains open in the nesting sense: shells whose Dehn invariants cancel in sum, e.g. a solid made of a whole nested stack minus
+the inner bodies with Dehn 0 (only the cube qualifies), i.e. the D − C roof shell together with the C − T − O − I part: Dehn of
+(dodecahedron) ≠ 0 again. Conclusion for sense 8: the nested figure itself cannot be filled by the five kinds.
