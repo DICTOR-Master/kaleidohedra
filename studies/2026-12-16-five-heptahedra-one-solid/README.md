@@ -75,3 +75,14 @@ pentagons OXY, OZX, triangles at Y and Z (sides 6 5 5 3 3); the two vertices on 
 Goldberg type F12 (7-XVI/7-XVII) of the pieces is the Scutoid-Frustum type 3-5-2.2. To confirm by the enumeration's own checker.
 The other six heptahedral types have square faces (SF 4-5-1: triangle, squares and pentagons; SF 4-4-2.3: squares and pentagons)
 and so are candidates beyond the three-corner cut for a common piece (not yet searched).
+
+## Scutoid-Frusta search, normals from DICTO's 12 + 14 directions (scripts/sf_search.py, pilot 3004 of 657,800 normal sets)
+Pilot: 10,312 chambers (7-faced heptahedra) use all three angle classes; every one fails the body-angle test, most often at the
+pitted dodecahedron's 216° edges (and its 90°, 121.7°, 116.6° edges).
+WHY, in general (argument): the angle between any two of the 12 + 14 directions is one of b, π − b, b/2, π/2 ± b/2, c/2, π − c/2,
+π/2 ± c/2 ... , 2a, π − 2a, π/2 ± a, π/2: its rational part is a multiple of π/2 [to confirm over all 325 pairs by the classify
+table]. So every dihedral angle of such a piece, and every sum of them plus m π, has rational part a multiple of π/2, and can
+never equal 216° = 6π/5. So NO piece whose face normals all lie in the 12 + 14 directions builds the pitted dodecahedron: the full
+run is not needed. The fifths of π come from planes through the five-fold axes, i.e. normals along the 15 two-fold axes (the
+30 edge-midpoint directions): the next search must include them (56 signed directions; 231 million sets of 7; symmetry reduction
+by the icosahedral group needed).
