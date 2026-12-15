@@ -14,6 +14,34 @@ def strip(f):
     f = sp.expand(f)
     while f != 0 and sp.expand(f.subs(r, q**2)) == 0: f = sp.quo(f, r - q**2, r)
     return f
+ID_R = {3: sp.sqrt(3)}                                   # the untilted solid's (q, r): (0, 1), or (0, sqrt3) for the rational 7-III image
+def resolve(G, al, Q, wt):
+    """zero-dimensional lex basis G (s > q > r) at member al: every real solution with r > q^2, at 60 digits, with the TRUE conditions"""
+    import mpmath as mpm
+    rid = ID_R.get(FAMNO, 1)
+    sub = lambda e: sp.N(sp.expand(e).subs(T, al), 70) if hasattr(al, 'is_number') else e
+    gr = [g for g in G.exprs if not g.has(s) and not g.has(q)]
+    if not gr: return 'unresolved'
+    out = []
+    for r0 in sp.Poly(sub(gr[0].as_expr()), r).nroots(n=60, maxsteps=500):
+        if abs(sp.im(r0)) > 1e-40 or sp.re(r0) <= 0: continue
+        r0 = sp.re(r0)
+        gq = [sp.expand(sub(g.as_expr()).subs(r, r0)) for g in G.exprs if g.has(q) and not g.has(s)]
+        gq = [g for g in gq if sp.Poly(g, q).degree() > 0]
+        if not gq: continue
+        g0 = min(gq, key=lambda g: sp.Poly(g, q).degree())
+        for q0 in sp.Poly(g0, q).nroots(n=60, maxsteps=500):
+            if abs(sp.im(q0)) > 1e-40: continue
+            q0 = sp.re(q0)
+            if any(abs(sp.N(g.subs(q, q0), 60)) > 1e-30 * (1 + max(abs(c) for c in sp.Poly(g, q).coeffs())) for g in gq): continue
+            if r0 - q0**2 <= 0: continue
+            if abs(q0) < 1e-40 and abs(r0 - sp.N(rid, 60)) < 1e-40: out.append('untilted'); continue
+            Zt = [sp.N(sp.N(z.subs(T, al), 70).subs({q: q0, r: r0}), 60) for z in X.squeezeS(Q)]
+            if sum(sp.im(sp.conjugate(Zt[i]) * Zt[(i+1) % 5]) for i in range(5)) < 0: Zt = [sp.conjugate(z) for z in Zt]
+            res = X.true_check(wt, Zt)
+            out.append(f'q={sp.N(q0, 8)} r={sp.N(r0, 8)} true residual {X.mp_fmt(res)}')
+    return out if out else 'no admissible real solution'
+
 def roots01(H):
     out = set()
     for g, _ in sp.factor_list(H)[1]:
@@ -68,7 +96,7 @@ for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.arg
                     al = sp.CRootOf(m, k0) if sp.degree(m, T) > 1 else x
                     dom = dict(domain=sp.QQ.algebraic_field(al)) if sp.degree(m, T) > 1 else {}
                     G2 = sp.groebner([sp.expand(f.subs(T, al)) for f in F] + [s*(r - q**2) - 1], s, q, r, order='lex', **dom)
-                    tag += f' [{round(float(x), 6)}: ' + ('none' if G2.exprs == [1] else ('finite' if G2.is_zero_dimensional else 'curve')) + ']'
+                    tag += f' [{round(float(x), 6)}: ' + ('none' if G2.exprs == [1] else (f'finite {resolve(G2, al, Q, wt)}' if G2.is_zero_dimensional else 'curve')) + ']'
             else:
                 ident = all(sp.expand(f.subs({q: 0, r: 1})) == 0 for f in F) and sp.expand(ph.subs(r, 1)) == 0
                 tag = 'FOR EVERY T' + (' (the untilted member: q = 0, r = 1)' if ident else '')
@@ -81,6 +109,6 @@ for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.arg
             al = sp.CRootOf(m, k0) if sp.degree(m, T) > 1 else x
             dom = dict(domain=sp.QQ.algebraic_field(al)) if sp.degree(m, T) > 1 else {}
             G = sp.groebner([sp.expand(f.subs(T, al)) for f in F] + [s*(r - q**2) - 1], s, q, r, order='lex', **dom)
-            verdict.append((round(float(x), 6), 'none' if G.exprs == [1] else ('finite' if G.is_zero_dimensional else 'curve')))
+            verdict.append((round(float(x), 6), 'none' if G.exprs == [1] else (f'finite {resolve(G, al, Q, wt)}' if G.is_zero_dimensional else 'curve')))
         if cand: print(f'  type {wt} {lb}: candidate T {verdict}', flush=True)
     print(f'target type {wt} done ({time.time()-t0:.0f} s)', flush=True)

@@ -56,3 +56,11 @@ The new-kind curves recur: at isolated members of each family, the equal-sides c
 ## Family 7-III, target pentagon type 2 (15 Dec 2026, incl_t2crit.py --fam 3 --atK; log incl_t2_fam3_2026-12-15.log)
 
 Worked on the rational affine image y -> y/√3 of the Lean t3 pentagon (allowed: the squeeze covers every affine image; the untilted solid is q = 0, r = √3 there). Convex for 0 < e < 1. No type-2 tilt at any member between critical values. Curves of type-2 tilts, NOT through the untilted point, at e = 1/φ = (√5 − 1)/2 (labelling (0,0)) and e = 1/φ² = (3 − √5)/2 (labelling (1,4)); the two members are mirror images (equal side lists). True-condition check (incl_curvecheck.py): q = −41/20, r = 9.14194 (r − q² = 4.94), residual 3.1e-61 for both. (A first run used a stale script copy that ignored --fam and repeated 7-VIII; discarded.)
+
+## Family 7-III, pentagon types 3-15 (15 Dec 2026, incl_famfast.py --fam 3; logs incl_fam3 (types 3-15; its type-2 part was the stale 7-VIII copy, discarded) and incl_fam3r (types 3, 5 with every zero-dimensional case resolved: real tilts r > q², true conditions at 60 digits, untilted solid (q, r) = (0, √3) labelled))
+
+- type 3: the members flagged (e = 1/2 and ten roots of shared-factor eliminants) have only the untilted solid, which is type 3 already;
+- type 5: ONE tilt at e = 1/φ² (labelling (0,0)), and its mirror at e = 1/φ (labelling (1,4)): q = 0.292350554 (11q⁴ + 26q³ + 10q² − 2q − 1 = 0), r = 5.007601018 (11r⁴ − 12r³ − 290r² + 396r − 121 = 0), true residual 1.6e-61. Independent check from Rao's definition (incl_fam3_rao5.py): interior angles 60, 135.522, 82.239, 120, 142.239; a = b = c = 1.47341, d = e = 1.04186; a = b, d = e, A = 60, D = 120 to 2.7e-51. A generic type-5 pentagon (no parallel sides): this inclined prism fills space;
+- the other two type-5 labellings at the same members: the polynomial consequences hold but the true angle is off by 60° (residual π/3): rejected;
+- types 4, 6-15: none (candidates tested exactly; shared factor r − 1 has no member in range; note r − 1 is NOT the untilted solid in the rational image, whose point is r = √3).
+RESULT for the whole 7-III family: type 2 at e = 1/φ, 1/φ² (curves); type 5 at the same two members (one tilt each); nothing else.
