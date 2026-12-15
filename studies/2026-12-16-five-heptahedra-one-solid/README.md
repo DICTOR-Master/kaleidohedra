@@ -232,7 +232,7 @@ Correction noted by Fable: our brief described D with "two adjacent vertices" (c
 SURVIVORS 0. First failing body angle, by count: the pitted dodecahedron's 116.565° = π − b edges (328,645), 121.717° (136,596),
 90° (81,763), 216° (71,768), 240° (35,696); then the icosahedron body's 138.19° and 110.905°, and the cube body's 90°.
 So within these directions no seven-faced piece builds all five pitted bodies; the dodecahedron body is the barrier. (F4 counts
-sums of at most 6 dihedral angles below 2π, plus multiples of π; a deeper test allows more sums and could let more through: rerun with DEPTH 10 launched.)
+sums of at most 6 dihedral angles below 2π, plus multiples of π; a deeper test allows more sums: the rerun with sums of up to 10 angles (sf-search50d10, FINAL ok, 3534 s) gives the SAME: 711,162 fail F4, 0 survivors.)
 
 ## Cube and dodecahedron through the roofs, with PITTED bodies (DICTO 17 Dec: "I feel there is more between at least cube and
 ## dodecahedron based on the roofs"; scripts/roof_pitted.py, float pilot)
