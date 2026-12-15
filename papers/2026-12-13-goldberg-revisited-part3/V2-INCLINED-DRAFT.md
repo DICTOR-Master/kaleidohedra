@@ -16,8 +16,22 @@ and the new tilts once more from the published definition of the type (Mann, McL
 | 7-VI (t) | 2 − √3 < |t| < 1 | glide lines at the type-2 members ±0.880081; curves at ±0.297701, ±0.331608, ±0.441582, ±0.747665 | at t = ±1/√3 (parallel sides, already type 1): untilted type 5; one tilt to type 10 (a square with a corner cut off); else none |
 | 7-VII (t) | 0 < |t| < 0.485868 | glide lines at ±0.350864, ±0.459459; curves at ±0.308967, ±0.326413, ±0.341574, ±0.387766, ±(√2 − 1) | none |
 | 7-VIII (t) | 0 < t < 1 | glide lines at 0.284938, 0.459459, 0.681250; curve at 0.928593 | none |
-| 7-IX (w) | √5 − 2 < w < 1/φ (and its image under w -> −1/w) | curves at 0.348494, 0.483136 | at w = √2 − 1 (parallel sides): one tilt to types 5 and 6 (a cut 60° rhombus); remaining types running |
-Two-parameter families 7-IV, 7-V and four-parameter 7-II: grid pilots of exact single-member tests (running).
+| 7-IX (w) | √5 − 2 < w < 1/φ (and its image under w -> −1/w) | curves at 0.348494, 0.483136 | at w = √2 − 1 (parallel sides): one tilt to types 5 and 6 (a cut 60° rhombus); else none |
+(Types 3-15 rerun 16 Dec with the gap-fixed incl_famfast: unchanged.)
+
+## Two-parameter families (16 Dec)
+- 7-IV, type 2: open sets of members: no lean; on six member curves (degrees 3-4, mirror pairs) every member has a curve of
+  type-2 leans of the new kind; on b1 = 1/2 the members are type 2 (glide line). Types 3, 5-15: exhaustive run pending (sampled:
+  none). Own type 4: only the untilted shape (exhaustive).
+- 7-V, type 2: open sets: no lean; eight member curves of the new kind; on b1² − b1 + 3b2² + 3b2 = 0 the members are type 2.
+  NEW: the member (c1, c) = (5/4, −3/4) leaned at q = ±1/3, r = 7/3 is a type-4 pentagon (corners 90, 135, 108.43, 90, 116.57),
+  no parallel sides. Types 3, 4, 6-15 exhaustive and own type 5: running.
+- 7-II (four parameters): beyond the glide axes, not attempted.
+
+## Method note for the paper (honesty)
+The resultant method first dropped solutions inside common factors; found by a control (the 7-V type-4 lean) and fixed; all
+one-parameter runs repeated with the fixed method. The two-parameter claims rest on Groebner elimination ideals (exhaustive), not
+on sampling.
 
 ## Wording for the paper (to set once all jobs are in)
 - New Proposition 5 (new space-filling inclinations): at the isolated members listed, a whole curve of leans (7-VI, 7-VII, 7-VIII,
