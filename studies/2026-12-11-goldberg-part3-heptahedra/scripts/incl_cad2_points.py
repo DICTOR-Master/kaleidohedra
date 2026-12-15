@@ -11,16 +11,18 @@ q, r, s, b1, b2 = X.q, X.r, X.s, C.b1, C.b2
 def job(arg):
     T, lb, Q = arg; t0 = time.time()
     F = [C.strip(f) for f in CT.conds(T, Q) if sp.expand(f) != 0]
+    import subprocess
+    lab = f'{lb[0]},{lb[1]}'
+    cmd = [sys.executable, '-u', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'incl_sing_elim.py'), str(C.FNO), str(T), lab] + (['own'] if os.environ.get('OWN') else [])
     try:
-        u_ = sp.Symbol('u_')
-        extra = []
-        if os.environ.get('OWN'):      # own type: the untilted shape (q, r) = (0, RID) always solves; exclude it (and only it)
-            extra = [u_*(q**2 + (r - 1)**2) - 1] if C.RID == 1 else [u_*(q**2 + (r**2 - 3)**2) - 1]
-        G = sp.groebner(F + [s*(r - q**2)*(r + 1) - 1] + extra,   # r = -1 never admissible (r > q^2): excluded, so it cannot mask points
-                        *([u_] if extra else []), s, q, r, b1, b2, order='lex')
-    except Exception as e: return f'type {T} {lb}: ERROR {str(e)[:100]}'
-    if list(G.exprs) == [1]: return f'type {T} {lb}: no member at all ({time.time()-t0:.0f} s)'
-    E = [g for g in G.exprs if not (g.has(s) or g.has(q) or g.has(r) or g.has(sp.Symbol('u_')))]
+        out_ = subprocess.run(cmd, capture_output=True, text=True, timeout=int(os.environ.get('TMO', '3600'))).stdout
+    except subprocess.TimeoutExpired: return f'type {T} {lb}: TIMEOUT in the Singular elimination ({os.environ.get("TMO", "3600")} s): OPEN'
+    gens = [sp.sympify(l[4:], locals={'b1': b1, 'b2': b2}) for l in out_.splitlines() if l.startswith('GEN ')]
+    if not out_.strip() or not any(l.startswith('FAM') for l in out_.splitlines()): return f'type {T} {lb}: ERROR Singular gave no output: OPEN'
+    if gens == [1] or any(g.is_number and g != 0 for g in gens): return f'type {T} {lb}: no member at all ({time.time()-t0:.0f} s)'
+    gens = [g for g in gens if g != 0]
+    if not gens: E = []
+    else: E = list(sp.groebner(gens, b1, b2, order='lex').exprs)   # lex basis in two variables (shape lemma)
     out = [f'type {T} {lb}: elimination ideal in (b1, b2): {len(E)} generators, degrees {[sp.Poly(g, b1, b2).total_degree() for g in E]} ({time.time()-t0:.0f} s)']
     if not E: out.append('     EMPTY elimination ideal: a two-parameter set of members (check)'); return '\n'.join(out)
     eb2 = [g for g in E if not g.has(b1)]
