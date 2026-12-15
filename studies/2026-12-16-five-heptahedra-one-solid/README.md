@@ -343,3 +343,14 @@ four-block set needs a block with suitable angles for the cube (90°, 45°, …)
 On "a heptahedron of these pieces and other famous tiles" (DICTO): the three-corner cut of ANY tetrahedron has Dehn 0, so heptahedra of
 AXE/CLEO/FUJI cells, Hill or Sommerville tetrahedra, orthoschemes etc. all have Dehn 0: they fill space (Goldberg 7-XVII family) and can
 serve as fillers, but cannot supply the ±a, −b, −c rays the four blocks need.
+
+## Rays FROM heptahedra (DICTO 16 Dec: "but if heptahedra form those pieces you can get their rays")
+(1) Anything built only of DICTO Heptahedra (cut at 1/3) has Dehn 0, so AXE, CLEO, FUJI (non-zero rays) are NOT unions of DICTO
+Heptahedra: a proof, by additivity.
+(2) THE CUT FRACTION IS THE DIAL (proof): cut the three corners of a tetrahedron T at fraction t (0 < t < 1/2) by planes parallel to the
+opposite faces. Each removed corner is T scaled by t, so D(H_t) = D(T) − 3t·D(T) = (1 − 3t)·D(T). At t = 1/3 the ray is 0 (the DICTO
+pieces); for t < 1/3 it points along D(T), for t > 1/3 the OPPOSITE way. So heptahedra of ONE combinatorial type (Scutoid-Frustum
+3-5-2.2) supply every ray: from the T-tetrahedron ±a (t either side of 1/3), from the D-tetrahedron ±b, from the I-tetrahedron ±c
+(sign of each D(T) to read off), and the 1/3 pieces for Dehn 0. The Dehn bound of 4 blocks can therefore be met by heptahedra alone
+(e.g. T-heptahedra at t = 1/4 and t = 2/5 for +a and −a, a D- and an I-heptahedron for −b and −c): Dehn allows it; actual assemblies
+of the five solids from such blocks are the open question (they no longer fill space alone).
