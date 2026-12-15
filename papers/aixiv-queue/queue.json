@@ -1234,7 +1234,9 @@
    "categories": "['math.MG']",
    "label": "ai-derived",
    "flag": "released 14 Dec",
-   "status": "queued"
+   "status": "submitted",
+   "aixiv": "2612.04766",
+   "date": "2026-12-15 09:30"
   }
  ],
  "PAUSED": "lifted 2026-11-25 (DICTO: 'start', Lean papers first); restart confirmed 26 Nov ('lean verified first was plan')"
