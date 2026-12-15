@@ -32,8 +32,10 @@ O 109.471221, 125.26439 (the O body is the flat truncated octahedron). Modulo ra
 a = arctan(1/√2) = 35.264° (C, T, O: 70.53 = 2a, 109.47 = π − 2a, 125.26 = π/2 + a, 144.74 = π − a), b = arctan 2 = 63.435°
 (D: 116.565 = π − b, 121.717 = π/2 + b/2), c = arcsin(2/3) = 41.810° (I: 138.19 = π − c, 110.905 = π/2 + c/2). No integer relation
 among π, a, b, c (PSLQ, coefficients up to 10^6, at 60 and 200 digits); all four have rational squared trigonometric functions,
-the class treated by Conway, Radin and Sadun (1999, "On angles whose squared trigonometric functions are rational") — to open
-before stating independence as a theorem.
+the class treated by Conway, Radin and Sadun, "On angles whose squared trigonometric functions are rational" (arXiv
+math-ph/9812019, 1998; READ 16 Dec, HTML v1; journal reference not given on arXiv). Their Theorem 1 (basis pi and <p>_d) with
+Theorem 2 gives a = pi/2 − <3>_2, b = <5>_1, c = pi/2 − 2<3>_5 (classes d = 2, 1, 5): the coefficient matrix has determinant 2,
+so pi, a, b, c ARE linearly independent over Q (theorem, CRS 1998).
 Consequence: if one piece P (any sizes, mirrors) builds all five pitted bodies, each body angle is a non-negative integer sum of
 P's dihedral angles plus a multiple of π, so P's dihedral angles must reach all of a, b, c (cubic AND golden families in one
 piece); and D(P) = 0 (the bodies' Dehn invariants are 0), separately in each of the three angle classes. Not a contradiction:
