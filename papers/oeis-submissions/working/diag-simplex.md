@@ -70,12 +70,13 @@ CREDIT note for the comments: every case follows from classical results (parity;
   %Y Cf. A005865, A005866; A001839, A001843, A169763.   %K nonn,hard,nice,more   %A _N. J. A. Sloane_
 
 ## 4. DICTO's entry
-(pasted back by DICTO)
+15 Dec 2026, final as verified: Name 'Maximum number of vertices of the n-cube {-1,1}^n whose pairwise dot products are all -1.'; Data n = 1..114; Offset 1; Comment 'n = 4k+1: two such corners lie at Hamming distance (n+1)/2, which is odd; three corners cannot all be at an odd distance, because their three distances add up to an even number; two corners always work; a(n) = 2. n = 4k+3: the rows of a normalised Hadamard matrix of order n+1, without its all-ones column, give n+1 such corners, the corners of a regular simplex centred at the cube's centre; n+1 is the most possible.'; References Horadam 2007, MacWilliams-Sloane 1977; Links Djokovic arXiv, Schoenberg 1937; Formula option 1; Example a(3) = 4; Program Python; Crossrefs Cf. A005864, A108973, A124505; Keywords nonn,easy.
 
 ## 5. Verification
-(mine, after 4)
+15 Dec 2026: every field verified (data and program run against the formula; facts as section 2).
 
 ## 6. Status
+15 Dec 2026: worksheet published https://claude.ai/artifact/L6GGLL3kBeC8Bn9nRxsavN (DICTO: this one next).
 14 Dec 2026: DICTO "yes, but we need to get good references"; data and references supplied; waiting for a queue slot.
 STANDING (DICTO 14 Dec): a new, infinite sequence whose every term is explained: 1 for even n (parity, all n),
   2 for n = 4k+1 (odd distance, all n), n+1 for n = 4k+3 (Hadamard; certain to n = 663; beyond, exactly the Hadamard

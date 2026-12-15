@@ -47,7 +47,7 @@ families) — a real search, not cheap.
 For the 39 distinct DICTO-type pieces of the piece table: the angle classes of each piece's dihedral angles, and its faces similar
 (any scale) to faces of the five DICTO Heptahedra.
 - The angle c = arcsin(2/3) is NOT only icosahedral: the TRUNCATED OCTAHEDRON's pieces have dihedral angles 48.189685° =
-  π/2 − c (square-face piece) and 65.905157° = (π + 2c)/4... precisely 4β = π + 2c (hexagon-face piece), beside a-class angles
+  π/2 − c (square-face piece) and 65.905157° = (π + 2c)/4 (hexagon-face piece), beside a-class angles
   (70.53°, 54.74°) — PSLQ at 80 digits. So the TO pieces carry the cubic class a AND the class c of the icosahedron.
 - The ICOSIDODECAHEDRON's triangle-face piece uses exactly b and c (dodecahedral and icosahedral classes, nothing else).
 - So no single known piece has all three classes, but two go part way and chain the families: a–c (truncated octahedron) and b–c
