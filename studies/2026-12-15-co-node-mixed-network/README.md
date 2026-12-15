@@ -14,3 +14,6 @@ as CELLS; "the CO node can build all three". CO node = his cuboctahedral sphere:
 Agrees with DICTO: the three cells he names are the CO node's own (RD exact, dodecahedron 1.4, tetrahedron 6.1), the
 octahedron is not (it is the RD/octet node's). Observation: a dodecahedron corner and an RD 3-corner use the SAME port triple
 (three diagonals), so one node can serve both.
+
+DICTO 15 Dec: "tetrahedrons only work as skeletal single structures with the CO node". So the network's built cells are
+regular dodecahedra and RDs; a tetrahedron is a lone frame only (not joined into the network).
