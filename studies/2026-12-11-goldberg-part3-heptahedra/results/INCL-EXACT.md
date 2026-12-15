@@ -77,3 +77,11 @@ At w = √2 − 1 (and −1 − √2): zero-dimensional, no admissible real tilt
 Done: types 4, 5, 6, 11, 12, 13 (and the candidates of 7, 8, 9 seen so far: no admissible real solution, or none).
 - At w = √2 − 1 (and −1 − √2): ONE tilt, q = 2 − √3, r = 1, makes the cross-section a pentagon of type 5 (labellings (0,4), (1,0)) AND type 6 (labellings (0,3), (1,4)); true residuals 1.6e-61, 3.1e-61; independent Rao checks (incl_fam9_rao56.py) 8e-51, 9e-50. The shape: interior angles 60, 120, 120, 120, 120, sides 2, 1, 1, 1, 2 (times 1.6158): a 60° rhombus of side 2 with one 120° corner cut off by a unit equilateral triangle; two pairs of parallel sides, so also type 1. Parallelism survives every affine map, so the untilted member w = √2 − 1 already has parallel sides: its prism filled space already; this tilt adds types 5 and 6, no new space-filling member (as 7-VI's T = 1/√3).
 - other candidates (w ≈ −2.069, 0.483, −2.004, 0.499, −2.068, 0.484): none.
+
+## Family 7-IV (two parameters b1, b2), grid pilot (15 Dec 2026, incl_grid.py 4 16; log incl_grid4_2026-12-15.log)
+Convex region: 0 < b1 < 1, −1/2 < b2 < 0 (float map). Exact single-member tests (all types 2-15, all labellings, true conditions)
+at the 49 convex members of the 1/16 grid: 42 none (untilted type 4 only). The other 7 all lie on b1 = 1/2, where the member is
+mirror-symmetric about x = 1/2: there the two type-2 polynomials share the factor (r − 1)(r + 1); the line r = 1 (|q| < 1) passes
+through the untilted shape and is all type 2 (true residuals 1e-51 at q = −9/10; incl_grid4_mirror.py): these members are type 2
+themselves and the line is their glide line (Proposition 4), nothing new. A pilot only: the whole two-parameter family needs a
+decomposition of the (b1, b2) region by the critical curves (next).
