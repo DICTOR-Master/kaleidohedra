@@ -271,3 +271,11 @@ CONTRAST: Euclid's roof has 6 D(roof) = D(dodecahedron) ≠ 0. The pits remove e
 So each pitted roof is scissors-congruent to a cube (Sydler 1965, to open), hence to a block of O pieces: the whole pitted dodecahedron
 is scissors-congruent to cubes of O pieces. Open: a DIRECT split of the pitted roof into DICTO Heptahedra (any of the five kinds).
 Note: the 14 D pieces per roof and the 12/14 of DICTO's remark: a count, not yet a reason.
+
+## 60 D pieces cut to form a cube (DICTO 17 Dec: "60 D pieces cut to form a cube"; scripts/cube_from_D.py, float)
+The cube planes |x|, |y|, |z| = 2/3 cut each of the 60 D pieces in two: the 60 INNER parts make up exactly the cube (volumes sum to
+64/27), the 60 outer parts make the six pitted roofs. The inner parts are cones from the centre over regions of the cube's surface, in
+three shapes: 12 tetrahedra (volume 0.023315, one cube face), 24 tetrahedra (0.037725, one cube face), 24 five-faced pyramids
+(0.049383; 4 triangles + 1 quadrilateral, bent over a cube edge: cut by two cube faces). Check: 12·0.023315 + 24·0.037725 +
+24·0.049383 = 2.37037 = 64/27. So the cube is tiled by the 60 D-piece cores (3 shapes, the dodecahedron's planes through the centre
+drawn on the cube), and each D piece = core (in the cube) + outer part (in a pitted roof). Exact check of the three shapes to do.
