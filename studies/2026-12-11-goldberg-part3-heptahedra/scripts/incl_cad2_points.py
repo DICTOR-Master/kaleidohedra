@@ -12,10 +12,14 @@ def job(arg):
     T, lb, Q = arg; t0 = time.time()
     F = [C.strip(f) for f in CT.conds(T, Q) if sp.expand(f) != 0]
     try:
-        G = sp.groebner(F + [s*(r - q**2) - 1], s, q, r, b1, b2, order='lex')
+        u_ = sp.Symbol('u_')
+        extra = []
+        if os.environ.get('OWN'):      # own type: the untilted shape (q, r) = (0, RID) always solves; exclude it (and only it)
+            extra = [u_*(q**2 + (r - 1)**2) - 1] if C.RID == 1 else [u_*(q**2 + (r**2 - 3)**2) - 1]
+        G = sp.groebner(F + [s*(r - q**2) - 1] + extra, *([u_] if extra else []), s, q, r, b1, b2, order='lex')
     except Exception as e: return f'type {T} {lb}: ERROR {str(e)[:100]}'
     if list(G.exprs) == [1]: return f'type {T} {lb}: no member at all ({time.time()-t0:.0f} s)'
-    E = [g for g in G.exprs if not (g.has(s) or g.has(q) or g.has(r))]
+    E = [g for g in G.exprs if not (g.has(s) or g.has(q) or g.has(r) or g.has(sp.Symbol('u_')))]
     out = [f'type {T} {lb}: elimination ideal in (b1, b2): {len(E)} generators, degrees {[sp.Poly(g, b1, b2).total_degree() for g in E]} ({time.time()-t0:.0f} s)']
     if not E: out.append('     EMPTY elimination ideal: a two-parameter set of members (check)'); return '\n'.join(out)
     eb2 = [g for g in E if not g.has(b1)]
