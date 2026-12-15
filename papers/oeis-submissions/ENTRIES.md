@@ -457,3 +457,5 @@ STATUS 15 Dec 2026: Hugo Pfoertner on A403320: "Where does this differ from A403
 STATUS 15 Dec 2026 (DICTO, 05:03): replied to Hugo Pfoertner: same as A403005 as far as computed (n = 200); asked to recycle A403320; will add the 8H interpretation as a comment on A403005. Checked: all four atoms of both middle cubic bilayers of 8H (bilayers 3 and 7 of ABACBABC) give A403005 (n <= 80 here, n = 200 before). Next edits: A403005 comment + Cf. A403317; remove A403320 from A403317 (comment + Crossrefs), A403318, A403319/A403658.
 
 STATUS 15 Dec 2026 (DICTO): A403320 deleted (recycled) by the editors. One edit slot free: edits one at a time: 1 A403317 (point to A403005, drop A403320), 2 A403005 (8H comment + Cf. A403317), 3 A403318 and A403319/A403658 drop A403320 when their reviews allow.
+
+STATUS 15 Dec 2026 (DICTO): moving A403658 text into A403319 now (worksheet updated, A403005 in place of A403320; Example line corrected before submitting). Then: line on A403658 asking to recycle; then A403317 edit; then A403005 comment.
