@@ -29,10 +29,22 @@ DH=[hs(P) for P in Dp]; CH=[hs(P) for P in Cp]
 vD=sum(v for _,v in DH); vC=sum(v for _,v in CH)
 print('volume pitted D',round(vD,6),' pitted C',round(vC,6),' dodecahedron',round(ConvexHull(DV).volume,6),' cube 8')
 def inside(x,H): return any(np.all(E[:,:3]@x+E[:,3]<=1e-9) for E,_ in H)
-rng=np.random.default_rng(0); N=60000; out=0; tot=0
+rng=np.random.default_rng(0); N=0; out=0; tot=0
 for x in rng.uniform(-1,1,(N,3)):
     if inside(x,CH):
         tot+=1
         if not inside(x,DH): out+=1
 print('sample points in pitted C:',tot,' of them outside pitted D:',out)
 # where are the outside points? fraction near cube faces vs pits
+# DICTO 17 Dec: the cube need not be pitted: from O pieces (two O pieces = a whole cube). Largest s with s x Euclid cube inside pitted D
+def cube_in(s, n=9):
+    g=np.linspace(-s,s,n); pts=[np.array(p) for p in itertools.product(g,repeat=3) if max(abs(np.array(p)))>=s-1e-12]
+    return all(inside(x,DH) for x in pts)
+lo,hi=0.5,1.0
+for _ in range(30):
+    m=(lo+hi)/2
+    if cube_in(m): lo=m
+    else: hi=m
+print('largest s (cube half-edge, Euclid cube = 1) with the whole cube inside pitted D, surface grid 9x9:',round(lo,6),' cube volume',round(8*lo**3,6),' shell volume',round(vD-8*lo**3,6))
+for s in (lo,):
+    for v in [np.array(p)*s for p in itertools.product((1,-1),repeat=3)][:1]: print('corner inside:',inside(v,DH))

@@ -244,3 +244,13 @@ Pilot, Euclid position (cube on 8 dodecahedron vertices, both bodies at that sca
 exact position the pitted cube pokes out (where: to locate; likely near the cube corners, which are cut corners of D pieces too).
 Next: (1) locate the poking parts; (2) the largest scale s with s × pitted C inside pitted D (sizes free); (3) the shell
 pitted D − s × pitted C: its pieces ("pitted roofs"), and whether they split into D and C pieces (Dehn allows it).
+
+## The cube need not be pitted (DICTO 17 Dec: "cube isn't necessarily pitted, from octahedron version")
+Two O pieces make a WHOLE cube (O hull), so the inner body can be an unpitted cube of O pieces. Pilot (roof_pitted.py, float bisection
+with a 9 × 9 surface grid): the largest cube in Euclid's orientation inside the pitted dodecahedron has half-edge 2/3 of Euclid's cube
+(volume 64/27 = 2.37037; shell 10.49375). Its 8 corners are the points (2/3)v at the 8 dodecahedron vertices v of Euclid's cube, and
+(2/3)v is exactly the deepest point of the vertex pit (every D piece with cut corner v has (2/3)v as a corner of its cut triangle).
+So: the one-third cut that makes the pits is the same one third that sizes the cube: THE CUBE OF O PIECES SITS IN THE PITTED
+DODECAHEDRON WITH ITS CORNERS IN EIGHT OF THE TWENTY PITS (Euclid's eight). Exact check of the containment (edges and faces, not only
+the grid) to do. Shell = pitted D − cube: Dehn 0, volume 10.494; next: its shape (the "pitted roofs": six pieces over the cube faces?)
+and whether it splits into D, C, I, T pieces, which would give a solid with D, O and more.
