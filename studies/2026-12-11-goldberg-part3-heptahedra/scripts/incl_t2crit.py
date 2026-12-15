@@ -5,7 +5,7 @@ and their real roots in (0, 1)."""
 import sys, time
 import sympy as sp
 import incl_exact as X, incl_family as Fm
-from incl_toK import toK
+from incl_toK import toK, GB
 q, r, T, s = X.q, X.r, Fm.T, X.s
 FAMNO = int(sys.argv[sys.argv.index('--fam') + 1]) if '--fam' in sys.argv else 8
 fam = Fm.FAM[FAMNO][0]; P = fam(T)
@@ -67,14 +67,17 @@ for lb, Q in labs:
             m = sp.minimal_polynomial(x, T); k0 = [i for i, z in enumerate(sp.Poly(m, T).real_roots()) if z == x][0]
             al = sp.CRootOf(m, k0); K = sp.QQ.algebraic_field(al); tt = time.time()
             F0 = [toK(f.as_expr(), T, m, K, (s, q, r)) for f in (f1, f2)] + [sp.Poly(s*(r - q**2) - 1, s, q, r, domain=K)]
-            G = sp.groebner(F0, s, q, r, order='lex', domain=K)
+            G = GB(F0, (s, q, r), K)
             if G.exprs == [1]: print(f'   at T = {float(x):.6f}: none ({time.time()-tt:.0f} s)', flush=True); continue
             print(f'   at T = {float(x):.6f}: basis not [1], zero-dim {G.is_zero_dimensional} ({time.time()-tt:.0f} s)', flush=True)
             if G.is_zero_dimensional:                     # finitely many: numeric roots of the r-eliminant at 60 digits, then q, then the true conditions
                 ur = [g for g in G.exprs if g.free_symbols <= {r}][0]
                 print('      basis sizes', [sp.Poly(g, s, q, r).degree_list() for g in G.exprs], '| r-eliminant degree', sp.Poly(ur, r).degree(), flush=True)
                 PT = [sp.expand(z.subs(T, al)) for z in X.squeezeS(Q)]
-                print('      r0 =', sp.N(sp.solve(ur, r)[0], 20), '; q-equation at r0:', sp.N(sp.expand([g for g in G.exprs if sp.Poly(g, s, q, r).degree_list() == (0, 2, 0)][0].subs(r, sp.solve(ur, r)[0])), 15) if any(sp.Poly(g, s, q, r).degree_list() == (0, 2, 0) for g in G.exprs) else '', flush=True)
+                if True:
+                    import incl_famfast_resolve as RS
+                    print('      real tilts:', RS.resolve_zero_dim(G, al, Q, 2, T), flush=True)
+                if False: print('      r0 =', sp.N(sp.solve(ur, r)[0], 20), '; q-equation at r0:', sp.N(sp.expand([g for g in G.exprs if sp.Poly(g, s, q, r).degree_list() == (0, 2, 0)][0].subs(r, sp.solve(ur, r)[0])), 15) if any(sp.Poly(g, s, q, r).degree_list() == (0, 2, 0) for g in G.exprs) else '', flush=True)
                 for rr in []:
                     if abs(sp.im(rr)) > 1e-40: print(f'      r = {sp.N(rr, 8)} not real (|Im| {float(abs(sp.im(rr))):.2e})', flush=True); continue
                     rr = sp.re(rr)
@@ -87,7 +90,10 @@ for lb, Q in labs:
                         res = X.true_check(2, [sp.N(z.subs({q: qq, r: rr}), 50) for z in PT]) if ok else None
                         print(f'      r = {sp.N(rr, 10)}, q = {sp.N(qq, 10)}: r > q^2 {ok}, true residual {X.mp_fmt(res) if res is not None else "-"}', flush=True)
             if not G.is_zero_dimensional:                 # f1, f2 share a factor at T0: print it and its real points with r > q^2
-                g = sp.gcd(sp.Poly(F0[0], q, r, domain=K), sp.Poly(F0[1], q, r, domain=K))
+                from sympy.polys.rings import ring as _ring
+                Rq, *_ = _ring('q,r', K)
+                gq = [Rq.from_dict({k[1:]: v for k, v in P_.as_dict(native=True).items()}) for P_ in F0[:2]]   # F0[0], F0[1] have no s
+                g = sp.Poly.from_dict(dict(gq[0].gcd(gq[1]).items()), q, r, domain=K)
                 print('      common factor degree', g.total_degree(), ':', str(g.as_expr())[:300], flush=True)
                 import mpmath as mp; mp.mp.dps = 40
                 gn = sp.lambdify((q, r), sp.N(g.as_expr(), 40), 'mpmath')
