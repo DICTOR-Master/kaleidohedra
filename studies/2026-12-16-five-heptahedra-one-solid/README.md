@@ -57,3 +57,9 @@ For the 39 distinct DICTO-type pieces of the piece table: the angle classes of e
   truncated icosahedron, truncated cuboctahedron, truncated icosidodecahedron) and the oblate Penrose half; the C faces appear in the
   square-face pieces (TO, cuboctahedron, truncated cuboctahedron, truncated icosidodecahedron, rhombi- pieces, tetrakis hexahedron);
   the D faces in the pentagon-face pieces (icosidodecahedron, truncated icosahedron, rhombicosidodecahedron, pentakis dodecahedron).
+
+## A piece with a triangle, a regular pentagon and a square? (DICTO 16 Dec; scripts/face_kinds.py, FINAL ok)
+No. All 39 pieces have the same face kinds: 3 triangles (the cut faces), 3 pentagons (side faces cut at two corners), 1 hexagon
+(outer face cut at three corners): the three-corner cut of a tetrahedron always gives this. No piece has a square or a regular
+pentagon face. The three shapes together belong to a BODY, the rhombicosidodecahedron (3.4.5.4); its three piece kinds (triangle,
+square, pentagon faces) use the angle classes b, c and others, not the cubic class a.
