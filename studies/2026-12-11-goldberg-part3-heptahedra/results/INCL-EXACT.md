@@ -20,3 +20,9 @@ Controls: each member is found as its own type unsqueezed. Non-generic members m
 Scope: exact for these eight members; it rests on the completeness of the fifteen types (Rao) and on the conditions as transcribed (types 8 and 10 checked against Schattschneider 1978 and Mann et al. 2018). The families as a whole stay open.
 
 Log: results/incl_exact_2026-12-15.log.
+
+## Whole 7-VIII family, target pentagon type 2 (15 Dec 2026, scripts/incl_family.py, incl_t2crit.py, incl_t2_0928check.py)
+
+Parameter T symbolic (convex for 0 < T < 1). For type 2 the two conditions (c = e; B + D = π as Im(w_B w_D) = 0, which for a convex pentagon means exactly B + D = π) are exact, so every real solution with r > q² is a genuine tilt. Per labelling: resultant in q, critical T from the discriminant, leading coefficient, T-only factors and the boundary r = q² (the degenerate factor r − q² and the boundary factor q² + 1, no real points, removed); exact test at one rational T per interval: none in every interval of every labelling. Exact test at the critical values: T = √15/5: none.
+
+FINDING: at T0 = the root ≈ 0.928593 of T⁶ + 11T⁴ + 35T² − 39, labelling (0, 2) (sides a = b = d = e ≈ 15.962, c ≈ 20.275; no parallel sides), the condition c = e divides the condition B + D = π exactly (gcd over Q(T0)), so every tilt with c = e is a type-2 pentagon: a one-parameter curve of real tilts with r > q² (for example q = −3, r ≈ 17.50691; true type-2 residual 1.6e-50 at 60 digits). The inclined prisms of this member along that curve fill space (columns over the type-2 tiling). Remaining: the other critical values and labellings; the other target types (job incl-family8).

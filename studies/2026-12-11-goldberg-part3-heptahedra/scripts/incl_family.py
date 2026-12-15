@@ -1,0 +1,51 @@
+"""Whole-family exact test (Part III, inclined prisms): the member parameter T stays a symbol.
+For each target type and labelling: F(q, r, T) = 0, with s*(r - q^2) = 1 (a squeeze) and the image not the member itself
+(two cases: q != 0, or q = 0 and r != 1). Lex Groebner basis s > s2 > q > r > T. A nonzero polynomial in T alone means only
+finitely many members admit such a squeeze: its real roots inside the convex range are listed and each is tested as a single
+member (incl_exact). A zero elimination ideal is reported as OPEN. Usage: incl_family.py GTYPE [targets...]"""
+import sys, time
+import sympy as sp
+from sympy import I
+import incl_exact as X
+q, r, s = X.q, X.r, X.s
+T = sp.Symbol('T', real=True); s2 = sp.Symbol('s2')
+
+def fam8(t):
+    pts = [(t**4-12*t**2+3, -6*t**3-6*t), (-t**4-8*t**2+9, 2*t**3+2*t), (t**4+4*t**2+3, 2*t**3+18*t),
+           (-t**4-4*t**2-3, -2*t**3+14*t), (-t**4-20*t**2-3, -2*t**3-2*t)]
+    return [x + I*y for x, y in pts]
+FAM = {8: (fam8, 8, (0, 3))}     # family, own type, search box for the convex range
+
+def convex_range(f, box, n=4000):
+    import numpy as np
+    ok = []
+    for k in range(1, n):
+        t = box[0] + (box[1]-box[0])*k/n
+        P = [complex(sp.N(z.subs(T, t))) for z in f(T)]
+        cr = [((P[(i+1)%5]-P[i]).conjugate()*(P[(i+2)%5]-P[(i+1)%5])).imag for i in range(5)]
+        ok.append((t, all(c > 0 for c in cr) or all(c < 0 for c in cr)))
+    return ok
+
+def elim(F):
+    base = [sp.expand(x) for x in F if sp.expand(x) != 0] + [s*(r - q**2) - 1]
+    out = []
+    for extra in ([s2*q - 1], [q, s2*(r - 1) - 1]):
+        G = sp.groebner(base + extra, s, s2, q, r, T, order='lex')
+        if G.exprs == [1]: out.append('none'); continue
+        uni = [g for g in G.exprs if g.free_symbols <= {T}]
+        out.append(sp.factor(uni[0]) if uni else 'OPEN')
+    return out
+
+if __name__ == '__main__':
+    gt = int(sys.argv[1]); f, own, box = FAM[gt]; t0 = time.time()
+    cr = convex_range(f, box); inside = [t for t, k in cr if k]
+    print(f'convex for T in about [{min(inside):.4f}, {max(inside):.4f}] (sampled; T > 0 side)', flush=True)
+    P = f(T)
+    a2 = sp.factor(sum(sp.im(sp.conjugate(P[i]) * P[(i+1) % 5]) for i in range(5))); print('twice area', a2, flush=True)
+    if not (a2.subs(T, sp.Rational(1, 2)) > 0): P = P[::-1]
+    targets = [int(x) for x in sys.argv[2:]] or list(range(2, 16))
+    for wt in targets:
+        for lb, Q in X.labellings(P):
+            res = elim(X.polys(wt, X.squeezeS(Q)))
+            if res != ['none', 'none']: print(f'  type {wt} {lb}: {res}', flush=True)
+        print(f'target type {wt} done ({time.time()-t0:.0f} s)', flush=True)
