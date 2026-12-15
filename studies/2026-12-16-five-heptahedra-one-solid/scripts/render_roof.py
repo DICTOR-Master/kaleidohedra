@@ -21,6 +21,6 @@ for k,(el,az,title) in enumerate([(22,35,'pitted dodecahedron (60 D pieces) with
         for h in parts: ax.add_collection3d(Poly3DCollection(faces(h),facecolor=(0.45,0.3,0.7,0.85),edgecolor='k',lw=0.4))
     for a in (ax.set_xlim,ax.set_ylim,ax.set_zlim): a(-1.6,1.6)
     ax.view_init(el,az); ax.set_axis_off(); ax.set_title(title,fontsize=10)
-fig.text(0.5,0.02,'DICTO · pitted roofs (17 Dec 2026) · with Claude Code',ha='center',fontsize=8)
+fig.text(0.5,0.02,'DICTO · pitted roofs (16 Dec 2026) · with Claude Code',ha='center',fontsize=8)
 plt.savefig('pitted_roof.png',bbox_inches='tight')
 print('ok')

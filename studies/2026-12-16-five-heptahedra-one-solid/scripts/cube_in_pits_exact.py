@@ -1,4 +1,4 @@
-"""EXACT check (DICTO 17 Dec: "cube isn't necessarily pitted, from octahedron version"): the cube |x|, |y|, |z| <= 2/3 lies inside the
+"""EXACT check (DICTO 16 Dec: "cube isn't necessarily pitted, from octahedron version"): the cube |x|, |y|, |z| <= 2/3 lies inside the
 pitted dodecahedron (60 D pieces; dodecahedron (+-1,+-1,+-1), (0, +-1/phi, +-phi) cyclic), with its 8 corners at the deepest points
 (2/3)v of the vertex pits at Euclid's 8 vertices v = (+-1,+-1,+-1). Method: the pitted dodecahedron = dodecahedron minus the 180 small
 cut tetrahedra (each piece's corners at Fc, a, b scaled by 1/3 about that corner). The cube is inside the dodecahedron (its corners

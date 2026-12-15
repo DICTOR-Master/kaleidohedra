@@ -36,7 +36,7 @@ for x in rng.uniform(-1,1,(N,3)):
         if not inside(x,DH): out+=1
 print('sample points in pitted C:',tot,' of them outside pitted D:',out)
 # where are the outside points? fraction near cube faces vs pits
-# DICTO 17 Dec: the cube need not be pitted: from O pieces (two O pieces = a whole cube). Largest s with s x Euclid cube inside pitted D
+# DICTO 16 Dec: the cube need not be pitted: from O pieces (two O pieces = a whole cube). Largest s with s x Euclid cube inside pitted D
 def cube_in(s, n=9):
     g=np.linspace(-s,s,n); pts=[np.array(p) for p in itertools.product(g,repeat=3) if max(abs(np.array(p)))>=s-1e-12]
     return all(inside(x,DH) for x in pts)

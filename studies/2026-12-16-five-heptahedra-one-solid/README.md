@@ -234,7 +234,7 @@ SURVIVORS 0. First failing body angle, by count: the pitted dodecahedron's 116.5
 So within these directions no seven-faced piece builds all five pitted bodies; the dodecahedron body is the barrier. (F4 counts
 sums of at most 6 dihedral angles below 2π, plus multiples of π; a deeper test allows more sums: the rerun with sums of up to 10 angles (sf-search50d10, FINAL ok, 3534 s) gives the SAME: 711,162 fail F4, 0 survivors.)
 
-## Cube and dodecahedron through the roofs, with PITTED bodies (DICTO 17 Dec: "I feel there is more between at least cube and
+## Cube and dodecahedron through the roofs, with PITTED bodies (DICTO 16 Dec: "I feel there is more between at least cube and
 ## dodecahedron based on the roofs"; scripts/roof_pitted.py, float pilot)
 KEY POINT: Euclid's roof has Dehn invariant ≠ 0 (above), but the PITTED bodies are unions of DICTO Heptahedra, so they have Dehn 0;
 any shell between a pitted dodecahedron (60 D pieces) and a pitted cube (24 C pieces) inside it has Dehn 0 − 0 = 0. The obstruction
@@ -245,7 +245,7 @@ exact position the pitted cube pokes out (where: to locate; likely near the cube
 Next: (1) locate the poking parts; (2) the largest scale s with s × pitted C inside pitted D (sizes free); (3) the shell
 pitted D − s × pitted C: its pieces ("pitted roofs"), and whether they split into D and C pieces (Dehn allows it).
 
-## The cube need not be pitted (DICTO 17 Dec: "cube isn't necessarily pitted, from octahedron version")
+## The cube need not be pitted (DICTO 16 Dec: "cube isn't necessarily pitted, from octahedron version")
 Two O pieces make a WHOLE cube (O hull), so the inner body can be an unpitted cube of O pieces. Pilot (roof_pitted.py, float bisection
 with a 9 × 9 surface grid): the largest cube in Euclid's orientation inside the pitted dodecahedron has half-edge 2/3 of Euclid's cube
 (volume 64/27 = 2.37037; shell 10.49375). Its 8 corners are the points (2/3)v at the 8 dodecahedron vertices v of Euclid's cube, and
@@ -255,12 +255,12 @@ DODECAHEDRON WITH ITS CORNERS IN EIGHT OF THE TWENTY PITS (Euclid's eight). Exac
 the grid) DONE: scripts/cube_in_pits_exact.py, FINAL ok (exact over Q(√5): the cube |x|,|y|,|z| ≤ 2/3 is separated from all 180 small cut
 tetrahedra; 48 of the separations are tight, i.e. the cube touches those pits). Shell = pitted D − cube: Dehn 0, volume 10.494; next: its shape (the "pitted roofs": six pieces over the cube faces?)
 and whether it splits into D, C, I, T pieces, which would give a solid with D, O and more.
-Shell shape, first look (scripts/shell_shape.py, float, 17 Dec): every D piece contains the centre, so the cube takes a part of EACH of
+Shell shape, first look (scripts/shell_shape.py, float, 16 Dec): every D piece contains the centre, so the cube takes a part of EACH of
 the 60 pieces: 36 pieces are cut by one cube face, 24 by two (cube-edge pieces); parts inside the cube 0.0233 to 0.0494 (piece volume
 0.2144), summing to 64/27 (check). So the shell = 60 × (D piece minus its central part): the pitted roofs are not unions of whole D
 pieces; next: the six regions over the cube faces (Euclid's roof positions) and their faces.
 
-## The pitted roofs (17 Dec, DICTO "keep going with the pitted roofs"; scripts/roof_sector.py, render_roof.py,
+## The pitted roofs (16 Dec, DICTO "keep going with the pitted roofs"; scripts/roof_sector.py, render_roof.py,
 ## figures/pitted-roof-working.png = working picture, not a release render)
 Split the shell (pitted dodecahedron minus the cube |x|,|y|,|z| ≤ 2/3) by the cube's six diagonal sectors (x ≥ |y|, |z| etc.): SIX
 congruent PITTED ROOFS, one over each cube face, where Euclid's roofs stand. Each: volume 1.748958 (= shell/6, check), x from 2/3 to φ,
@@ -272,7 +272,7 @@ So each pitted roof is scissors-congruent to a cube (Sydler 1965, to open), henc
 is scissors-congruent to cubes of O pieces. Open: a DIRECT split of the pitted roof into DICTO Heptahedra (any of the five kinds).
 Note: the 14 D pieces per roof and the 12/14 of DICTO's remark: a count, not yet a reason.
 
-## 60 D pieces cut to form a cube (DICTO 17 Dec: "60 D pieces cut to form a cube"; scripts/cube_from_D.py, float)
+## 60 D pieces cut to form a cube (DICTO 16 Dec: "60 D pieces cut to form a cube"; scripts/cube_from_D.py, float)
 The cube planes |x|, |y|, |z| = 2/3 cut each of the 60 D pieces in two: the 60 INNER parts make up exactly the cube (volumes sum to
 64/27), the 60 outer parts make the six pitted roofs. The inner parts are cones from the centre over regions of the cube's surface, in
 three shapes: 12 tetrahedra (volume 0.023315, one cube face), 24 tetrahedra (0.037725, one cube face), 24 five-faced pyramids
@@ -280,7 +280,7 @@ three shapes: 12 tetrahedra (volume 0.023315, one cube face), 24 tetrahedra (0.0
 24·0.049383 = 2.37037 = 64/27. So the cube is tiled by the 60 D-piece cores (3 shapes, the dodecahedron's planes through the centre
 drawn on the cube), and each D piece = core (in the cube) + outer part (in a pitted roof). Exact check of the three shapes to do.
 
-## ALL FIVE PLATONIC SOLIDS NESTED, CUT FROM ONE SET OF HEPTAHEDRA (DICTO 17 Dec: "maybe the answer is all the platonic shapes nested
+## ALL FIVE PLATONIC SOLIDS NESTED, CUT FROM ONE SET OF HEPTAHEDRA (DICTO 16 Dec: "maybe the answer is all the platonic shapes nested
 ## created by cuts across one set of heptahedra")
 LEMMA (proof, barycentric): a DICTO Heptahedron H(O; X, Y, Z) contains the tetrahedron O + (2/3)(T − O), i.e. (O, (2/3)X, (2/3)Y,
 (2/3)Z) for O at the origin. Proof: the removed corner at X is the set of points of T with barycentric weight at X at least 2/3; the
@@ -299,13 +299,13 @@ and the outer caps (pitted D − D') as the pitted surface. The Dehn invariants 
 pieces, not tilings by whole pieces: the answer in the sense "nested, by cuts across one set" is YES, explicitly.
 Also: the cube C is itself two O pieces (hull), so the O kind enters as whole pieces, not only as a cut.
 Exact checks to do: the D' and nested-chain inclusions in exact arithmetic (by the lemma, D' ⊂ pitted D is already proved).
-Render (17 Dec, DICTO "render the nested chain inside the pitted dodecahedron"): figures/nested-chain-working.png (scripts/render_nested.py;
+Render (16 Dec, DICTO "render the nested chain inside the pitted dodecahedron"): figures/nested-chain-working.png (scripts/render_nested.py;
 element colours D violet, C green, T red, O yellow, I blue): five steps (each solid solid-faced inside the previous one as wire) and the
 whole chain inside the 60 translucent D pieces. Working picture (matplotlib; some face-order artefacts in the octahedron panel), not a
 release render; a three.js render to the render standard if wanted.
 DICTO: "many of them can form a cube anyway": the cube recurs: 2 O pieces (hull), the 60 D-piece cores (above), and Kepler's rhombic
 dodecahedron = 8 T pieces = cube + 6 pyramids.
-Three.js render (17 Dec, DICTO "yes do the three.js render"): renders/nested.html (+ gen.py for data.js, shot.mjs headless on the
-render machine), figures/nested-chain-threejs.png; PDF in the reading folder as nested-chain-pitted-dodecahedron-1612-0841.pdf.
+Three.js render (16 Dec, DICTO "yes do the three.js render"): renders/nested.html (+ gen.py for data.js, shot.mjs headless on the
+render machine), figures/nested-chain-threejs.png; PDF in the reading folder as nested-chain-pitted-dodecahedron-1612-0842.pdf.
 Solid faces with polygon offset, fat edges (LineSegments2), element colours. Looked at: the cube corners sit on the 2/3 dodecahedron's
 vertices, the octahedron on the tetrahedron's edge midpoints, the icosahedron's vertices on the octahedron's edges.
