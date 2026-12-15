@@ -225,3 +225,11 @@ always breaks convexity (alternate edge sums exceed 180°).
 OPEN (Fable's conjecture): no convex polyhedron with unpaired pieces either; route: extend Theorem 1(b) to the piece H (4 face-plane
 directions, 6 edge directions) and control the exposed D b-edges.
 Correction noted by Fable: our brief described D with "two adjacent vertices" (correct); his check used Y = (1,1,1), Z = (0, 1/φ, φ).
+
+## Scutoid-Frusta search, 50 directions: FULL RUN (sf-search50, 16 Dec, 3419 s, FINAL ok; results/sf_search50_2026-12-16.log)
+4,165,384 sets of 7 normals (12 pentagon + 14 cube + 24 two-fold directions, up to the order-24 symmetry), 150 offset samples each.
+711,162 seven-faced chambers use all three angle classes; EVERY ONE fails the body-angle test (F4), none reaches the Dehn test;
+SURVIVORS 0. First failing body angle, by count: the pitted dodecahedron's 116.565° = π − b edges (328,645), 121.717° (136,596),
+90° (81,763), 216° (71,768), 240° (35,696); then the icosahedron body's 138.19° and 110.905°, and the cube body's 90°.
+So within these directions no seven-faced piece builds all five pitted bodies; the dodecahedron body is the barrier. (F4 counts
+sums of at most 6 dihedral angles below 2π, plus multiples of π; a deeper test would only remove more.)
