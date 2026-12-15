@@ -309,3 +309,21 @@ Three.js render (16 Dec, DICTO "yes do the three.js render"): renders/nested.htm
 render machine), figures/nested-chain-threejs.png; PDF in the reading folder as nested-chain-pitted-dodecahedron-1612-0842.pdf.
 Solid faces with polygon offset, fat edges (LineSegments2), element colours. Looked at: the cube corners sit on the 2/3 dodecahedron's
 vertices, the octahedron on the tetrahedron's edge midpoints, the icosahedron's vertices on the octahedron's edges.
+
+## Wider frame: the fewest BLOCKS that build all five Platonic solids (DICTO 16 Dec: "maybe the heptahedra frame is too narrow; what
+## is the minimal amount of blocks we need to build the five; comes back to the axes and Cleos of the nesting builds")
+Question: the least number of block SHAPES (any polyhedra; copies of a shape at any size allowed, so "shape" = up to similarity) from
+which each of D, I, C, T, O can be assembled exactly.
+LOWER BOUND 4 (proof, Dehn). The Dehn group is a real vector space on the Q-independent angles π (dropped), a, b, c (CRS 1998), plus
+other classes. Components (edge e, signs from the dihedral angles): T 6e·(2a) = +12e·a; O 12e·(π − 2a) → −24e·a; D 30e·(π − b) → −30e·b;
+I 30e·(π − c) → −30e·c; C 0. A solid built from copies of blocks B_i scaled by λ_ij has D = Σ λ_ij D(B_i): every D(solid) lies in the
+closed convex cone K spanned by the D(B_i). K must contain +a and −a (T and O), a negative b-ray and a negative c-ray. A cone
+spanned by 3 vectors is either pointed (3 independent vectors: contains no line, so not both ±a) or lies in a plane (cannot contain
+the a, b and c directions). Blocks of Dehn 0 add nothing to K. So AT LEAST 4 BLOCK SHAPES with non-zero Dehn invariant are needed
+(any other classes they carry must cancel too, which only adds). The five solids themselves are 5 blocks.
+OPEN: are 4 enough? Needed: four shapes whose Dehn rays give ±a, −b, −c in combination, and actual assemblies (the cube from blocks
+whose a-parts cancel, as T and O do in the tetrahedral-octahedral honeycomb, though the cube itself is not a union of regular
+tetrahedra and octahedra: its 90° edges are not sums of 70.53° and 109.47°).
+Candidates from our work: the Lotus-seed gap pieces AXE, CLEO, FUJI (paper 10.5281/zenodo.23351291) with the icosahedron; the nesting
+shells (roofs, corner pyramids, small tetrahedra, octet wedges); the DICTO Heptahedra (Dehn 0: useful only as fillers). To compute:
+the Dehn rays of AXE, CLEO, FUJI and the shells.
