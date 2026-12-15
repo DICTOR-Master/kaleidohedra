@@ -186,3 +186,11 @@ region tested exactly (Groebner over Q, Q(c) or Q(c1)) and against the TRUE cond
   from the necessary conditions (residuals 0.09 to 1.6);
 - otherwise the untilted shape (members also of type 6), "none" or no admissible real solution.
 So 7-V is SETTLED for types 3, 4, 6-15. Own type 5 (non-identity leans): running (incl-sown5).
+
+## 7-IV: a NEW space-filling inclination, type 5 (16 Dec 2026, Singular exhaustive run incl-spts4)
+Member (b1, b2) = (6/13, −4/13) of Lean t4Pts (labellings (0,0), (1,2); mirror member (7/13, −4/13)): the lean
+q = 5(1 − r)/24, r = (25 + 312√3)/937 (the positive root of 937r² − 50r − 311; r ≈ 0.603415, q ≈ 0.082622)
+makes P′ a type-5 pentagon (Groebner at the member: (24q + 5r − 5, 937r² − 50r − 311); TRUE residual 3.1e-61). Independent check
+(incl_fam4_rao5.py, 50 digits): corners 60, 139.106605, 70.893395, 120, 150; the 60° and 120° corners are not adjacent; the sides
+at the 60° corner are equal (0.460395) and so are the sides at the 120° corner (0.398714): type 5 (Kershner: A = 60°, D = 120°,
+a = b, d = e). No adjacent angles add to 180°: no parallel sides.
