@@ -150,3 +150,11 @@ elimination ideal in (b1, b2)) finds exactly two members for this labelling, (5/
 polynomial conditions but not the true angle conditions (residual π/2): not a tilt.
 NOTE: the earlier 7-IV/7-V types 3-15 "none" results (incl_cad2_types) tested three members per candidate curve: a SAMPLE, not
 exhaustive (this member was hit by the sampling). Superseded by the exhaustive runs incl-pts4, incl-pts5 (running).
+
+## Reruns with the gap-fixed incl_famfast (16 Dec 2026, log incl_fx_2026-12-16.log)
+Done: 7-III, 7-VI, 7-VII, 7-VIII types 3-15; 7-IX types 3-10 (types 11-15 running). Results UNCHANGED: every tilt found before is
+found again (7-III type 5 at e = 1/φ, 1/φ²; 7-VI type 10 at ±1/√3; 7-IX types 5, 6 at w = √2 − 1 and its image), and nothing new.
+New candidate lines checked: "FOR EVERY T" with factors (q, r − 1) or (q, r² − 3) are the untilted shape (own type). Lines tagged
+"curve" (7-VI types 5, 6 at ±1/√3; 7-VIII type 8 at T ≈ 0.459459, T⁴ + 14T² − 3) have the shared factor r + 1 only
+(incl_curvecheck with target type, exact over Q(T0)): no real lean (r > q² fails). Aside: the 7-VIII member T ≈ 0.459459 is
+equilateral (all five sides equal). Candidates the fix added for 7-IX type 5 (w ≈ −2.069229, −2.00403, 0.483272, 0.498994): none.
