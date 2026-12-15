@@ -52,3 +52,5 @@ White cube P = split into six pyramids (RD side), R = hollow with six inward roo
   by one layer of three-roof cells (any slab thickness). The three-roof cell is NOT convex: on the edges where a roof meets a
   pyramid, the roof's triangle face (slope 58.3 deg) and the pyramid face (45 deg) fold inward (58.3 + 45 > 90).
 Open: other border shapes (stepped, curved) might use fewer mixed cells per area than (111); not searched.
+
+Render (DICTO 15 Dec "render the slabs with the three-roof layer"): renders/RENDER-roof-rd-slabs-1512.png (scripts/slab_cells.py, render_slabs.py; Blender, cut-away block): violet dodecahedra | one layer of sand three-roof cells | green RDs. Each three-roof cell built face by face; checked: 18 faces each (3 pentagons, 3 rhombi + 3 roof trapezoids, 9 triangles), so every drawn line is a true edge.
