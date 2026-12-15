@@ -30,6 +30,7 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:8px;p
 <header style="display:flex;flex-direction:column;gap:8px">
 <h1>OEIS worksheet: A403319, Coordination sequence for the cubic-layer atoms of the 8H (ABACBABC) stacking of diamond that lie next to a hexagonal layer and are bonded to the middle cubic layer</h1>
 <p class="status">Terms checked two independent ways to n = 200 (the A403005 program; a geometric count) and confirmed to n = 6 from a model of the structure built of DICTO heptahedra; g.f. checked to n = 200; OEIS searched 8 Dec 2026: not found (study 2026-12-07-oeis-entry4-6H). Reserved number A403319.</p>
+<p><b>15 Dec 2026: the move from A403658.</b> The editors ask you to move the text yourself: open the reserved A403319, paste these fields, and submit; then add a line on A403658 that its text is now in A403319, so it can be recycled. A403320 was recycled (it equals A403005), so the comment, example and crossrefs below now name A403005 instead. An OEIS search of the terms finds no other sequence.</p>
 <p>How to use it: the fields are in the same order as the OEIS submission form. Each field says what it is and whether it is <b>required</b> or <b>optional</b>. Under <b>Ready to paste</b> are complete texts: choose one and press Copy. The box at the bottom of each field is yours to write in. At the end, <b>Copy my entry</b> collects what you wrote.</p>
 </header>
 
@@ -47,7 +48,7 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:8px;p
 <textarea id="f-offset" data-label="Offset" aria-label="Your Offset" placeholder="Your offset (paste or write here)"></textarea></div>
 <div class="card"><div class="top"><span class="lab">Comments</span><span class="tag o">optional</span></div><p class="what">Ready to paste, in the style of A403291.</p>
 <p class="sub">Ready to paste</p>
-<div class="opt"><pre>In the 8H polytype of diamond (8H-SiC network, stacking ABACBABC, Zhdanov symbol (44)) the bilayers run h c c c. This is the coordination sequence of the cubic atoms next to a hexagonal bilayer whose three interlayer bonds go to the middle cubic bilayer; the other atom classes of 8H are A403317, A403318, A403320. Terms checked to n = 200 by two independent methods.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><pre>In the 8H polytype of diamond (8H-SiC network, stacking ABACBABC, Zhdanov symbol (44)) the bilayers run h c c c. This is the coordination sequence of the cubic atoms next to a hexagonal bilayer that have their three interlayer bonds to the middle cubic bilayer; the other atom classes of 8H are A403317, A403318, and A403005 (the middle cubic bilayers). Terms checked to n = 200 by two independent methods.</pre><button type="button" class="cp">Copy</button></div>
 <textarea id="f-comments" data-label="Comments" aria-label="Your Comments" placeholder="Your comments (paste or write here)"></textarea></div>
 <div class="card"><div class="top"><span class="lab">References</span><span class="tag o">optional</span></div><p class="what">Optional.</p>
 <p class="sub">Ready to paste</p>
@@ -64,7 +65,7 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:8px;p
 <textarea id="f-formula" data-label="Formula" aria-label="Your Formula" placeholder="Your formula (paste or write here)"></textarea></div>
 <div class="card"><div class="top"><span class="lab">Example</span><span class="tag o">optional</span></div><p class="what">Optional.</p>
 <p class="sub">Ready to paste</p>
-<div class="opt"><pre>a(5) = 65, while the middle cubic atoms (A403320) have a(5) = 66.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><pre>a(5) = 65, while the middle cubic atoms (A403005) have a(5) = 66.</pre><button type="button" class="cp">Copy</button></div>
 <textarea id="f-example" data-label="Example" aria-label="Your Example" placeholder="Your example (paste or write here)"></textarea></div>
 <div class="card"><div class="top"><span class="lab">Program</span><span class="tag o">optional</span></div><p class="what">The program of A403005, unchanged, with this last line.</p>
 <p class="sub">Ready to paste</p>
@@ -73,7 +74,7 @@ print(coordseq(&#x27;ABACBABC&#x27;, 0, 0, 50))</pre><button type="button" class
 <textarea id="f-program" data-label="Program" aria-label="Your Program" placeholder="Your program (paste or write here)"></textarea></div>
 <div class="card"><div class="top"><span class="lab">Crossrefs</span><span class="tag o">optional</span></div><p class="what">Optional.</p>
 <p class="sub">Ready to paste</p>
-<div class="opt"><pre>Cf. A002895, A008253, A008264, A400949, A403005, A403066, A403291, A401417, A403317, A403318, A403320.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><pre>Cf. A002895, A008253, A008264, A400949, A403005, A403066, A403291, A401417, A403317, A403318.</pre><button type="button" class="cp">Copy</button></div>
 <textarea id="f-xref" data-label="Crossrefs" aria-label="Your Crossrefs" placeholder="Your crossrefs (paste or write here)"></textarea></div>
 <div class="card"><div class="top"><span class="lab">Keywords</span><span class="tag r">required</span></div><p class="what">Required.</p>
 <p class="sub">Ready to paste</p>

@@ -5,13 +5,13 @@ models={a:open(a+'.txt').read().strip() for a in ['A008264','A301299','A008253']
 F=[('name', 'Name', True, 'A one-line title (simple name; the precise description is in the comment).', ['Coordination sequence for the cubic-layer atoms of the 8H (ABACBABC) stacking of diamond that lie next to a hexagonal layer and are bonded to the middle cubic layer.'], ''),
 ('data', 'Data', True, 'n = 0..50, within the 280-character limit.', ['1,4,12,24,43,65,94,129,168,213,262,317,379,444,516,592,674,760,852,948,1051,1157,1270,1389,1512,1641,1774,1913,2059,2208,2364,2524,2690,2860,3036,3216,3403,3593,3790,3993,4200,4413,4630,4853,5083,5316,5556,5800,6050,6304,6564'], ''),
 ('offset', 'Offset', True, 'The index of the first term.', ['0,2'], ''),
-('comments', 'Comments', False, 'Ready to paste, in the style of A403291.', ['In the 8H polytype of diamond (8H-SiC network, stacking ABACBABC, Zhdanov symbol (44)) the bilayers run h c c c. This is the coordination sequence of the cubic atoms next to a hexagonal bilayer whose three interlayer bonds go to the middle cubic bilayer; the other atom classes of 8H are A403317, A403318, A403320. Terms checked to n = 200 by two independent methods.'], ''),
+('comments', 'Comments', False, 'Ready to paste, in the style of A403291.', ['In the 8H polytype of diamond (8H-SiC network, stacking ABACBABC, Zhdanov symbol (44)) the bilayers run h c c c. This is the coordination sequence of the cubic atoms next to a hexagonal bilayer that have their three interlayer bonds to the middle cubic bilayer; the other atom classes of 8H are A403317, A403318, and A403005 (the middle cubic bilayers). Terms checked to n = 200 by two independent methods.'], ''),
 ('references', 'References', False, 'Optional.', ['M. O\'Keeffe, Topological and geometrical characterization of sites in silicon carbide polytypes, Chemistry of Materials 3 (1991), 332-335.'], ''),
 ('links', 'Links', False, 'Optional.', ['M. O\'Keeffe, <a href="https://doi.org/10.1021/cm00014a025">Topological and geometrical characterization of sites in silicon carbide polytypes</a>, Chem. Mater. 3 (1991), 332-335.', 'DICTO, <a href="https://doi.org/10.5281/zenodo.23730421">Spin Ice and Kagome Magnets on Every Stacking</a>, Zenodo (2026).'], ''),
 ('formula', 'Formula', False, 'Checked to n = 200.', ['Empirical g.f.: (1 + 2*x + 5*x^2 + 4*x^3 + 7*x^4 + 3*x^5 + 7*x^6 + 6*x^7 + 4*x^8 + 6*x^9 + 4*x^10 + 6*x^11 + 7*x^12 + 3*x^13 + 7*x^14 + 4*x^15 + 5*x^16 + 2*x^17 + x^18)/((1-x)^2*(1-x^16)).'], ''),
-('example', 'Example', False, 'Optional.', ['a(5) = 65, while the middle cubic atoms (A403320) have a(5) = 66.'], ''),
+('example', 'Example', False, 'Optional.', ['a(5) = 65, while the middle cubic atoms (A403005) have a(5) = 66.'], ''),
 ('program', 'Program', False, 'The program of A403005, unchanged, with this last line.', ["(Python) # coordseq() as in A403005\nprint(coordseq('ABACBABC', 0, 0, 50))"], ''),
-('xref', 'Crossrefs', False, 'Optional.', ['Cf. A002895, A008253, A008264, A400949, A403005, A403066, A403291, A401417, A403317, A403318, A403320.'], ''),
+('xref', 'Crossrefs', False, 'Optional.', ['Cf. A002895, A008253, A008264, A400949, A403005, A403066, A403291, A401417, A403317, A403318.'], ''),
 ('keyword', 'Keywords', True, 'Required.', ['nonn,easy'], '')]
 
 o=[]
@@ -47,6 +47,7 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:8px;p
 <header style="display:flex;flex-direction:column;gap:8px">
 <h1>OEIS worksheet: A403319, Coordination sequence for the cubic-layer atoms of the 8H (ABACBABC) stacking of diamond that lie next to a hexagonal layer and are bonded to the middle cubic layer</h1>
 <p class="status">Terms checked two independent ways to n = 200 (the A403005 program; a geometric count) and confirmed to n = 6 from a model of the structure built of DICTO heptahedra; g.f. checked to n = 200; OEIS searched 8 Dec 2026: not found (study 2026-12-07-oeis-entry4-6H). Reserved number A403319.</p>
+<p><b>15 Dec 2026: the move from A403658.</b> The editors ask you to move the text yourself: open the reserved A403319, paste these fields, and submit; then add a line on A403658 that its text is now in A403319, so it can be recycled. A403320 was recycled (it equals A403005), so the comment, example and crossrefs below now name A403005 instead. An OEIS search of the terms finds no other sequence.</p>
 <p>How to use it: the fields are in the same order as the OEIS submission form. Each field says what it is and whether it is <b>required</b> or <b>optional</b>. Under <b>Ready to paste</b> are complete texts: choose one and press Copy. The box at the bottom of each field is yours to write in. At the end, <b>Copy my entry</b> collects what you wrote.</p>
 </header>
 ''')
