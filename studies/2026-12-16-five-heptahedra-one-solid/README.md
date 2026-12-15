@@ -380,3 +380,16 @@ So the dodecahedron's planes draw on each cube face a GOLDEN RHOMBUS in the midd
 2/φ², ratio φ), split into the two A triangles; four B triangles run from the rhombus to the corners, and the C halves meet the edge
 midpoints. The rhombi turn by 90° from face to face in the pyritohedral way (the long diagonal is the cube-face line under the
 dodecahedron edge of Euclid's roof). DICTO's golden rhombus (earlier tonight) appears here on every face of the cube.
+Render (DICTO "render the cube with the golden rhombi"): renders/rhombi.html, figures/cube-golden-rhombi.png, reading folder
+cube-golden-rhombi-1612-0855.pdf: the cube (green) with the 12 A bases in gold (6 golden rhombi), and the same cube in the 2/3
+dodecahedron (each rhombus under a roof ridge). Looked at: rhombi turn by 90° face to face.
+
+## "So 60 Scutoid-Frusta with golden rhombi faces" (DICTO 16 Dec; scripts/outer_sf.py, float)
+The OUTER parts (D piece minus its core), with the cube face as one end:
+- 12 (over the A cores): convex, simple, 8 faces (4 triangles, 4 hexagons), 12 vertices: convex SCUTOID-FRUSTA of type 3-6-3 (small end
+  = half a golden rhombus on the cube, large end a hexagon, 3 Y-corners; octahedra, not heptahedra). They are mirror images in pairs
+  across the coordinate planes (the rhombus's short diagonal lies in one), so 6 pairs, each pair standing on a whole golden rhombus.
+- 24 (over the B cores): convex, 8 faces (4 triangles, 2 pentagons, 2 hexagons), 11 vertices, NOT simple (a four-edged corner at the
+  cube corner): Scutoid-Frusta of the general tier, type 3-6-2.
+- 24 (over the C cores, bent over a cube edge): not convex.
+So partly yes: 12 + 24 of the 60 are Scutoid-Frusta standing on the cube, the 12 on golden-rhombus halves. Exact check to do.

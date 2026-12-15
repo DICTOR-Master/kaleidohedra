@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Cube with golden rhombi</title>
+<style>body{margin:0;background:#fff;font-family:Georgia,serif}#g{display:grid;grid-template-columns:repeat(2,1000px)}.p{position:relative;width:1000px;height:1080px}
+.p canvas{position:absolute;top:70px;left:0}.t{position:absolute;top:8px;width:100%;text-align:center;font-size:23px;line-height:28px}#f{font-size:19px;text-align:center;padding:4px 0 16px}</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<script src="rh.js"></script></head><body><div id="g"></div>
+<div id="f">DICTO · the cube of O pieces cut out of the 60 D pieces: a golden rhombus on every face (16 Dec 2026) · with Claude Code</div>
+<script type="module">
+import * as THREE from 'three';
+import {LineSegments2} from 'three/addons/lines/LineSegments2.js';
+import {LineSegmentsGeometry} from 'three/addons/lines/LineSegmentsGeometry.js';
+import {LineMaterial} from 'three/addons/lines/LineMaterial.js';
+function mesh(polys,col,op=1){const pos=[];for(const P of polys){for(let i=1;i<P.length-1;i++)pos.push(...P[0],...P[i],...P[i+1]);}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();
+ return new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:col,roughness:0.5,metalness:0.1,flatShading:true,side:THREE.DoubleSide,transparent:op<1,opacity:op,depthWrite:op>=1,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1}));}
+function edges(polys,col,w,res){const s=[];for(const P of polys)for(let i=0;i<P.length;i++)s.push(...P[i],...P[(i+1)%P.length]);
+ const g=new LineSegmentsGeometry();g.setPositions(s);const m=new LineMaterial({color:col,linewidth:w});m.resolution.set(res,res);return new LineSegments2(g,m);}
+const panels=[['cube with the golden rhombi','A: golden rhombus halves (gold) · B, C: the other cores (green)',false],['the same cube in the dodecahedron at 2/3','each rhombus lies under a roof ridge',true]];
+panels.forEach(([t1,t2,dod])=>{const div=document.createElement('div');div.className='p';document.getElementById('g').appendChild(div);
+ const t=document.createElement('div');t.className='t';t.innerHTML=`<b>${t1}</b><br>${t2}`;div.appendChild(t);
+ const S=1000,r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(2);r.setSize(S,S);r.setClearColor(0xffffff);div.appendChild(r.domElement);
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,0.1,100);const d=(dod?1.75:1.2)/Math.tan(15*Math.PI/180);
+ cam.position.copy(new THREE.Vector3(0.62,0.5,0.6).normalize().multiplyScalar(d));cam.lookAt(0,0,0);
+ sc.add(new THREE.HemisphereLight(0xffffff,0x8888aa,1.1));const L=new THREE.DirectionalLight(0xffffff,1.5);L.position.set(3,5,4);sc.add(L);
+ const res=2*S;
+ sc.add(mesh(RH.tris.A,0xd4a72c));sc.add(mesh(RH.tris.B,0x488e48));sc.add(mesh(RH.tris.C,0x3f7d3f));
+ sc.add(edges(RH.tris.B.concat(RH.tris.C),0x1d3a1d,1.6,res));sc.add(edges(RH.tris.A,0x5a3d00,2.6,res));
+ if(dod){sc.add(mesh(RH.D2,0x8a5cc4,0.13));sc.add(edges(RH.D2,0x5b3a8a,3.0,res));}
+ r.render(sc,cam);});
+window.READY=true;
+</script></body></html>
