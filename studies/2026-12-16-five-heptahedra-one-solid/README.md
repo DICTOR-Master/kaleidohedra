@@ -233,3 +233,14 @@ SURVIVORS 0. First failing body angle, by count: the pitted dodecahedron's 116.5
 90° (81,763), 216° (71,768), 240° (35,696); then the icosahedron body's 138.19° and 110.905°, and the cube body's 90°.
 So within these directions no seven-faced piece builds all five pitted bodies; the dodecahedron body is the barrier. (F4 counts
 sums of at most 6 dihedral angles below 2π, plus multiples of π; a deeper test allows more sums and could let more through: rerun with DEPTH 10 launched.)
+
+## Cube and dodecahedron through the roofs, with PITTED bodies (DICTO 17 Dec: "I feel there is more between at least cube and
+## dodecahedron based on the roofs"; scripts/roof_pitted.py, float pilot)
+KEY POINT: Euclid's roof has Dehn invariant ≠ 0 (above), but the PITTED bodies are unions of DICTO Heptahedra, so they have Dehn 0;
+any shell between a pitted dodecahedron (60 D pieces) and a pitted cube (24 C pieces) inside it has Dehn 0 − 0 = 0. The obstruction
+that kills Euclid's roofs vanishes for "pitted roofs".
+Pilot, Euclid position (cube on 8 dodecahedron vertices, both bodies at that scale): volumes pitted D 12.8641, pitted C 7.1111
+(dodecahedron 14.4721, cube 8); 925 of 53,536 sample points of the pitted cube lie OUTSIDE the pitted dodecahedron (1.7%), so in this
+exact position the pitted cube pokes out (where: to locate; likely near the cube corners, which are cut corners of D pieces too).
+Next: (1) locate the poking parts; (2) the largest scale s with s × pitted C inside pitted D (sizes free); (3) the shell
+pitted D − s × pitted C: its pieces ("pitted roofs"), and whether they split into D and C pieces (Dehn allows it).
