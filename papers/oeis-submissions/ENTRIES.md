@@ -459,3 +459,5 @@ STATUS 15 Dec 2026 (DICTO, 05:03): replied to Hugo Pfoertner: same as A403005 as
 STATUS 15 Dec 2026 (DICTO): A403320 deleted (recycled) by the editors. One edit slot free: edits one at a time: 1 A403317 (point to A403005, drop A403320), 2 A403005 (8H comment + Cf. A403317), 3 A403318 and A403319/A403658 drop A403320 when their reviews allow.
 
 STATUS 15 Dec 2026 (DICTO): moving A403658 text into A403319 now (worksheet updated, A403005 in place of A403320; Example line corrected before submitting). Then: line on A403658 asking to recycle; then A403317 edit; then A403005 comment.
+
+STATUS 15 Dec 2026 (DICTO): A403319 SUBMITTED (moved from A403658, A403005 in place of A403320); note on A403658 asking Michel Marcus to recycle it. Next edits, one at a time: A403317 (drop A403320, name A403005), then A403005 (8H comment + Cf. A403317), then A403318 (drop A403320) when its review allows.
