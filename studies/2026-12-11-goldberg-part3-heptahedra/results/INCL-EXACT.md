@@ -64,3 +64,10 @@ Worked on the rational affine image y -> y/√3 of the Lean t3 pentagon (allowed
 - the other two type-5 labellings at the same members: the polynomial consequences hold but the true angle is off by 60° (residual π/3): rejected;
 - types 4, 6-15: none (candidates tested exactly; shared factor r − 1 has no member in range; note r − 1 is NOT the untilted solid in the rational image, whose point is r = √3).
 RESULT for the whole 7-III family: type 2 at e = 1/φ, 1/φ² (curves); type 5 at the same two members (one tilt each); nothing else.
+
+## Family 7-IX (James's pentagon, own type 10), target pentagon type 2 (15 Dec 2026, incl_t2crit.py --fam 9 --atK; log incl_t2_fam9_2026-12-15.log)
+
+Convex on (−2 − √5, −φ) and (√5 − 2, 1/φ); the two intervals carry the same pentagons (w -> −1/w: each critical member pairs with one in the other interval, with identical results). Exact arithmetic over Q(w0) in the polynomial ring (incl_toK: coefficients reduced modulo the minimal polynomial; the first two runs crashed in sympy's expression conversion; controls on 7-VIII reproduce). No type-2 tilt at any member between critical values. Curves of type-2 tilts, not through the untilted shape:
+- w ≈ 0.348494 (and −2.869487), root of w⁸ − 24w⁷ − 76w⁶ + 40w⁵ + 102w⁴ − 40w³ − 76w² + 24w + 1, labelling (0,0): true residual 3.1e-61 at q = −1/4, r = 0.673532;
+- w ≈ 0.483136 (and −2.069812), root of 3w⁸ + 8w⁷ + 60w⁶ + 72w⁵ − 142w⁴ − 72w³ + 60w² − 8w + 3, labelling (1,1): true residual 3.1e-61 at q = −8/5, r = 6.505028.
+At w = √2 − 1 (and −1 − √2): zero-dimensional, no admissible real tilt, or none. Curve check moved to exact field arithmetic too (control 7-VIII T0: 2.0e-59).

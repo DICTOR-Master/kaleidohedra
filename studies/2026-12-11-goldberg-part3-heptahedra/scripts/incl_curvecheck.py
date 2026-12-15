@@ -16,14 +16,18 @@ tmid = INTS[0][0] + 1 if INTS[0][1] is None else (INTS[0][1] - 1 if INTS[0][0] i
 tmid = sp.nsimplify(float(tmid), rational=True, tolerance=1e-3)
 if not (sp.factor(sum(sp.im(sp.conjugate(P[i]) * P[(i+1) % 5]) for i in range(5))).subs(T, tmid) > 0): P = P[::-1]
 Q = dict(X.labellings(P))[lb]
-Q0 = [sp.expand(z.subs(T, al)) for z in Q]
+Q0 = [sp.N(sp.expand(z).subs(T, sp.N(al, 80)), 75) for z in Q]      # the member at 75 digits (exact work below is over K)
 WT = int(sys.argv[5]) if len(sys.argv) > 5 else 2
-F = [sp.expand(f.subs(T, al)) for f in X.polys(WT, X.squeezeS(Q))]
-F = [f for f in F if f != 0]
-g = sp.Poly(F[0], q, r, domain=K)
-for f in F[1:]: g = sp.gcd(g, sp.Poly(f, q, r, domain=K))
-g = sp.Poly(sp.quo(g.as_expr(), sp.gcd(g.as_expr(), (r - q**2)), q, r), q, r, domain=K) if False else g
-print(f'7-{sys.argv[1]} {lb} T0 = {sp.N(al, 15)}: shared factor total degree {g.total_degree()}; f1 divisible: {sp.Poly(F[0], q, r, domain=K).rem(g).is_zero}; member parallel sides: {X.parallel_sides(Q0)}')
+from incl_toK import toK
+from sympy.polys.rings import ring as _ring
+Rq, *_ = _ring('q,r', K)
+Fk = [toK(f, T, m, K, (q, r)) for f in X.polys(WT, X.squeezeS(Q))]
+Fk = [Rq.from_dict(dict(f.as_dict(native=True))) for f in Fk if not f.is_zero]
+gk = Fk[0]
+for f in Fk[1:]: gk = gk.gcd(f)
+g = sp.Poly.from_dict(dict(gk.items()), q, r, domain=K)
+par = any(abs(sp.im(sp.conjugate(Q0[(i+1) % 5] - Q0[i]) * (Q0[(j+1) % 5] - Q0[j]))) < 1e-50 for i in range(5) for j in range(i+1, 5))
+print(f'7-{sys.argv[1]} {lb} T0 = {sp.N(al, 15)}: shared factor total degree {g.total_degree()}; f1 divisible: {(Fk[0].rem(gk) == 0)}; member parallel sides: {par}')
 Zc = [complex(sp.N(z, 30)) for z in Q0]
 sides = [abs(Zc[4]-Zc[0]), abs(Zc[0]-Zc[1]), abs(Zc[1]-Zc[2]), abs(Zc[2]-Zc[3]), abs(Zc[3]-Zc[4])]
 print('   shared factor:', str(g.as_expr())[:200])

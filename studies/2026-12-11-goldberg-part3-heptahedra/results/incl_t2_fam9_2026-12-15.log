@@ -1,0 +1,110 @@
+family 7- 9 convex T-intervals: [(-4.236068, -1.618034), (0.236068, 0.618034)]
+   removed (r - q^2)^ (0, 1)
+(0, 0) degrees 21 42
+   r = q^2: common factor 2*(T**2 + 1)**4*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): [-2.869487, 0.348494]  (2 s)
+   at T = -2.869487: basis not [1], zero-dim False (0 s)
+      common factor degree 2 : q**2 + q*r*(1123*CRootOf(x**8 - 24*x**7 - 76*x**6 + 40*x**5 + 102*x**4 - 40*x**3 - 76*x**2 + 24*x + 1, 0)**5/520 + 837*CRootOf(x**8 - 24*x**7 - 76*x**6 + 40*x**5 + 102*x**4 - 40*x**3 - 76*x**2 + 24*x + 1, 0)/520 - 23*CRootOf(x**8 - 24*x**7 - 76*x**6 + 40*x**5 + 102*x**4 - 40*x**3 - 76*x**2 + 24*x + 
+      sampled real points with r > q^2: [(-0.85, 0.7978720115644065), (-0.8, 0.8043030689607242), (-0.75, 0.8070525636163641), (-0.7, 0.8064589007078732), (-0.65, 0.8027677922815739), (-0.6, 0.7961565673378727)] 23
+   at T = 0.348494: basis not [1], zero-dim False (0 s)
+      common factor degree 2 : q**2 + q*r*(-891*CRootOf(x**8 - 24*x**7 - 76*x**6 + 40*x**5 + 102*x**4 - 40*x**3 - 76*x**2 + 24*x + 1, 2)**3/520 - 23*CRootOf(x**8 - 24*x**7 - 76*x**6 + 40*x**5 + 102*x**4 - 40*x**3 - 76*x**2 + 24*x + 1, 2)**2/52 - CRootOf(x**8 - 24*x**7 - 76*x**6 + 40*x**5 + 102*x**4 - 40*x**3 - 76*x**2 + 24*x + 1,
+      sampled real points with r > q^2: [(-0.85, 0.7978720115644065), (-0.8, 0.8043030689607242), (-0.75, 0.8070525636163641), (-0.7, 0.8064589007078732), (-0.65, 0.8027677922815739), (-0.6, 0.7961565673378727)] 23
+   sample T = -25/7: none
+   sample T = -9/4: none
+   sample T = 19/65: none
+   sample T = 14/29: none
+   removed (r - q^2)^ (0, 1)
+(0, 1) degrees 22 42
+   r = q^2: common factor (T**2 + 1)**4*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): [-2.414214, 0.414214]  (7 s)
+   at T = -2.414214: none (0 s)
+   at T = 0.414214: none (0 s)
+   sample T = -10/3: none
+   sample T = -2: none
+   sample T = 13/40: none
+   sample T = 16/31: none
+   removed (r - q^2)^ (0, 1)
+(0, 2) degrees 22 41
+   r = q^2: common factor (T**2 + 1)**4*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): [-2.414214, 0.414214]  (9 s)
+   at T = -2.414214: none (0 s)
+   at T = 0.414214: none (0 s)
+   sample T = -10/3: none
+   sample T = -2: none
+   sample T = 13/40: none
+   sample T = 16/31: none
+   removed (r - q^2)^ (0, 1)
+(0, 3) degrees 22 41
+   r = q^2: common factor (T**2 + 1)**4*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): []  (10 s)
+   sample T = -3: none
+   sample T = 3/7: none
+   removed (r - q^2)^ (0, 1)
+(0, 4) degrees 22 41
+   r = q^2: common factor (T**2 + 1)**4*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): [-2.414214, 0.414214]  (12 s)
+   at T = -2.414214: basis not [1], zero-dim True (0 s)
+      basis sizes [(1, 0, 0), (0, 2, 0), (0, 0, 1)] | r-eliminant degree 1
+      real tilts: no admissible real solution
+   at T = 0.414214: basis not [1], zero-dim True (0 s)
+      basis sizes [(1, 0, 0), (0, 2, 0), (0, 0, 1)] | r-eliminant degree 1
+      real tilts: no admissible real solution
+   sample T = -10/3: none
+   sample T = -2: none
+   sample T = 13/40: none
+   sample T = 16/31: none
+   removed (r - q^2)^ (0, 1)
+(1, 0) degrees 22 42
+   r = q^2: common factor (T**2 + 1)**4*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): [-2.414214, 0.414214]  (15 s)
+   at T = -2.414214: basis not [1], zero-dim True (0 s)
+      basis sizes [(1, 0, 0), (0, 2, 0), (0, 0, 1)] | r-eliminant degree 1
+      real tilts: no admissible real solution
+   at T = 0.414214: basis not [1], zero-dim True (0 s)
+      basis sizes [(1, 0, 0), (0, 2, 0), (0, 0, 1)] | r-eliminant degree 1
+      real tilts: no admissible real solution
+   sample T = -10/3: none
+   sample T = -2: none
+   sample T = 13/40: none
+   sample T = 16/31: none
+   removed (r - q^2)^ (0, 1)
+(1, 1) degrees 22 41
+   r = q^2: common factor (T**2 + 1)**4*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): [-2.069812, 0.483136]  (16 s)
+   at T = -2.069812: basis not [1], zero-dim False (0 s)
+      common factor degree 2 : q**2 + q*r*(2271*CRootOf(3*x**8 + 8*x**7 + 60*x**6 + 72*x**5 - 142*x**4 - 72*x**3 + 60*x**2 - 8*x + 3, 0)**5/520 + 111*CRootOf(3*x**8 + 8*x**7 + 60*x**6 + 72*x**5 - 142*x**4 - 72*x**3 + 60*x**2 - 8*x + 3, 0)**7/520 - 1727*CRootOf(3*x**8 + 8*x**7 + 60*x**6 + 72*x**5 - 142*x**4 - 72*x**3 + 60*x**2 - 8
+      sampled real points with r > q^2: [(-3.0, 11.121982818991025), (-2.95, 10.954572625470199), (-2.9, 10.787278934955992), (-2.85, 10.62010693306609), (-2.8, 10.45306211119245), (-2.75, 10.286150288845992)] 83
+   at T = 0.483136: basis not [1], zero-dim False (0 s)
+      common factor degree 2 : q**2 + q*r*(-1727*CRootOf(3*x**8 + 8*x**7 + 60*x**6 + 72*x**5 - 142*x**4 - 72*x**3 + 60*x**2 - 8*x + 3, 2)**2/260 - 4759*CRootOf(3*x**8 + 8*x**7 + 60*x**6 + 72*x**5 - 142*x**4 - 72*x**3 + 60*x**2 - 8*x + 3, 2)**3/520 - 41/130 + 111*CRootOf(3*x**8 + 8*x**7 + 60*x**6 + 72*x**5 - 142*x**4 - 72*x**3 + 6
+      sampled real points with r > q^2: [(-3.0, 11.121982818991025), (-2.95, 10.954572625470199), (-2.9, 10.787278934955992), (-2.85, 10.62010693306609), (-2.8, 10.45306211119245), (-2.75, 10.286150288845992)] 83
+   sample T = -16/5: none
+   sample T = -35/19: none
+   sample T = 9/25: none
+   sample T = 38/69: none
+   removed (r - q^2)^ (0, 1)
+(1, 2) degrees 22 41
+   r = q^2: common factor (T**2 + 1)**4*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): [-2.414214, 0.414214]  (21 s)
+   at T = -2.414214: none (0 s)
+   at T = 0.414214: none (0 s)
+   sample T = -10/3: none
+   sample T = -2: none
+   sample T = 13/40: none
+   sample T = 16/31: none
+   removed (r - q^2)^ (0, 1)
+(1, 3) degrees 22 41
+   r = q^2: common factor (T**2 + 1)**4*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): [-2.414214, 0.414214]  (23 s)
+   at T = -2.414214: none (0 s)
+   at T = 0.414214: none (0 s)
+   sample T = -10/3: none
+   sample T = -2: none
+   sample T = 13/40: none
+   sample T = 16/31: none
+   removed (r - q^2)^ (0, 1)
+(1, 4) degrees 21 42
+   r = q^2: common factor 2*(T**2 + 1)**4*(q**2 + 1)
+   deg_r R = 3, critical T in (0,1): []  (25 s)
+   sample T = -3: none
+   sample T = 3/7: none
+[exit 0]
