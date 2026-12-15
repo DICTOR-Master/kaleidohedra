@@ -30,4 +30,4 @@ FINDING: at T0 = the root ≈ 0.928593 of T⁶ + 11T⁴ + 35T² − 39, labellin
 - T ≈ 0.928593 (T⁶ + 11T⁴ + 35T² − 39): the curve c = e above, not through the untilted shape (the member is not type 2 in that labelling): new.
 - T = √15/5: none. T ≈ 0.518392 (T³ + T² + 5T − 3): only r = 1 with q² ∓ 1.15276q + 1 = 0, discriminant < 0: none.
 RESULT (type-2 target, whole 7-VIII family, 0 < T < 1): a tilt making the pentagon type 2 exists only for the four members above: three that are themselves type 2 (glide lines) and T0 ≈ 0.928593 (a curve). Every other member has none.
-Remaining: the other target types (job incl-family8).
+Pentagon types 3 and 4 (incl_famfast.py, resultants q then r, eliminant in T): no member of the family in 0 < T < 1 admits a tilt of either type (agrees with the Groebner job on type 3). Types 5-15: job incl-famfast8.
