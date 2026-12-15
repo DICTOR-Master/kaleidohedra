@@ -6,8 +6,10 @@ import sys, time, itertools
 import sympy as sp
 import incl_exact as X, incl_family as Fm
 q, r, s, T = X.q, X.r, X.s, Fm.T
-P = Fm.fam8(T)
-if not (sp.factor(sum(sp.im(sp.conjugate(P[i]) * P[(i+1) % 5]) for i in range(5))).subs(T, sp.Rational(1, 2)) > 0): P = P[::-1]
+FAMNO = int(sys.argv[sys.argv.index('--fam') + 1]) if '--fam' in sys.argv else 8
+fam = Fm.FAM[FAMNO][0]; P = fam(T)
+INTS = [(sp.Integer(0), sp.Integer(1))] if FAMNO == 8 else Fm.convex_intervals(fam)
+print('family 7-', FAMNO, 'convex T-intervals:', [(None if a is None else round(float(a), 6), None if b is None else round(float(b), 6)) for a, b in INTS], flush=True)
 def strip(f):
     f = sp.expand(f)
     while f != 0 and sp.expand(f.subs(r, q**2)) == 0: f = sp.quo(f, r - q**2, r)
@@ -17,10 +19,10 @@ def roots01(H):
     for g, _ in sp.factor_list(H)[1]:
         if g.has(T):
             for x in sp.Poly(g, T).real_roots():
-                if 0 < x < 1: out.add(x)
+                if any((a is None or x > a) and (b is None or x < b) for a, b in INTS): out.add(x)
     return sorted(out, key=float)
 t0 = time.time()
-for wt in [int(a) for a in sys.argv[1:] if a.isdigit()]:
+for wt in [int(a) for i, a in enumerate(sys.argv[1:]) if a.isdigit() and sys.argv[i] != '--fam']:
     for lb, Q in X.labellings(P):
         if wt == 15:                                      # necessary conditions only: a = c, a = e, b = 2a, E = 90 deg (Re w_E = 0)
             Ap = [Q[4]-Q[0], Q[0]-Q[1], Q[1]-Q[2], Q[2]-Q[3], Q[3]-Q[4]]
