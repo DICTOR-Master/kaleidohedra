@@ -1,0 +1,239 @@
+c layer 0 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+c layer 0 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+   c: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+h layer 0 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+h layer 0 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+   h: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+ch layer 0 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ch layer 0 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ch layer 1 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ch layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+   ch: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+cch layer 0 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cch layer 0 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cch layer 1 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cch layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cch layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cch layer 2 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+   cch: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+chh layer 0 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chh layer 0 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chh layer 1 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chh layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chh layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chh layer 2 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+   chh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+ccch layer 0 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccch layer 0 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccch layer 1 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccch layer 1 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccch layer 2 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccch layer 2 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccch layer 3 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ccch layer 3 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+   ccch: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+cchh layer 0 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchh layer 0 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchh layer 1 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchh layer 1 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchh layer 2 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchh layer 2 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchh layer 3 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchh layer 3 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+   cchh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+chhh layer 0 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chhh layer 0 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chhh layer 1 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chhh layer 1 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhh layer 2 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhh layer 2 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhh layer 3 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhh layer 3 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+   chhh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+cccch layer 0 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cccch layer 0 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cccch layer 1 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cccch layer 1 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccch layer 2 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccch layer 2 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccch layer 3 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccch layer 3 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccch layer 4 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccch layer 4 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+   cccch: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+ccchh layer 0 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+ccchh layer 0 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ccchh layer 1 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccchh layer 1 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchh layer 2 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchh layer 2 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchh layer 3 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchh layer 3 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccchh layer 4 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ccchh layer 4 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+   ccchh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+cchch layer 0 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchch layer 0 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchch layer 1 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchch layer 1 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchch layer 2 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchch layer 2 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchch layer 3 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchch layer 3 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchch layer 4 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchch layer 4 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+   cchch: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+cchhh layer 0 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchhh layer 0 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchhh layer 1 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchhh layer 1 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchhh layer 2 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchhh layer 2 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchhh layer 3 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchhh layer 3 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchhh layer 4 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchhh layer 4 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+   cchhh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+chchh layer 0 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chchh layer 0 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chchh layer 1 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chchh layer 1 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chchh layer 2 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chchh layer 2 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chchh layer 3 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chchh layer 3 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chchh layer 4 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chchh layer 4 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+   chchh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+chhhh layer 0 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhh layer 0 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chhhh layer 1 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chhhh layer 1 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chhhh layer 2 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chhhh layer 2 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhh layer 3 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhh layer 3 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhh layer 4 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhh layer 4 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+   chhhh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+ccccch layer 0 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccccch layer 0 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccccch layer 1 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ccccch layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ccccch layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccccch layer 2 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccccch layer 3 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccccch layer 3 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccccch layer 4 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccccch layer 4 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccccch layer 5 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccccch layer 5 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+   ccccch: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+cccchh layer 0 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cccchh layer 0 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cccchh layer 1 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cccchh layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cccchh layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cccchh layer 2 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccchh layer 3 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccchh layer 3 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccchh layer 4 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccchh layer 4 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccchh layer 5 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cccchh layer 5 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+   cccchh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+ccchch layer 0 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccchch layer 0 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccchch layer 1 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ccchch layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ccchch layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccchch layer 2 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchch layer 3 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchch layer 3 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchch layer 4 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchch layer 4 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccchch layer 5 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ccchch layer 5 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+   ccchch: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+ccchhh layer 0 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+ccchhh layer 0 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+ccchhh layer 1 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+ccchhh layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ccchhh layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccchhh layer 2 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchhh layer 3 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchhh layer 3 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchhh layer 4 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+ccchhh layer 4 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+ccchhh layer 5 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+ccchhh layer 5 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+   ccchhh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+cchchh layer 0 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchchh layer 0 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchchh layer 1 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchchh layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchchh layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchchh layer 2 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchchh layer 3 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchchh layer 3 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchchh layer 4 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchchh layer 4 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchchh layer 5 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchchh layer 5 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+   cchchh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+cchhch layer 0 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchhch layer 0 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchhch layer 1 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchhch layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchhch layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchhch layer 2 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchhch layer 3 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchhch layer 3 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchhch layer 4 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchhch layer 4 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchhch layer 5 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchhch layer 5 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+   cchhch: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+cchhhh layer 0 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchhhh layer 0 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchhhh layer 1 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchhhh layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchhhh layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchhhh layer 2 (c) upper: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchhhh layer 3 (c) lower: faces {3: 12, 6: 4} total 16, bond faces 4, corners 16, volume 0.353553390593 
+cchhhh layer 3 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+cchhhh layer 4 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+cchhhh layer 4 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchhhh layer 5 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+cchhhh layer 5 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+   cchhhh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+chchhh layer 0 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chchhh layer 0 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chchhh layer 1 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chchhh layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chchhh layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chchhh layer 2 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chchhh layer 3 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chchhh layer 3 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chchhh layer 4 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chchhh layer 4 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chchhh layer 5 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chchhh layer 5 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+   chchhh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+chhhhh layer 0 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhhh layer 0 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhhh layer 1 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhhh layer 1 (h) upper: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chhhhh layer 2 (c) lower: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chhhhh layer 2 (c) upper: faces {3: 10, 6: 4} total 14, bond faces 4, corners 15, volume 0.349870542775 
+chhhhh layer 3 (h) lower: faces {3: 9, 6: 3, 9: 1} total 13, bond faces 4, corners 16, volume 0.357236238412 
+chhhhh layer 3 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhhh layer 4 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhhh layer 4 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhhh layer 5 (h) lower: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+chhhhh layer 5 (h) upper: faces {3: 7, 6: 3, 9: 1} total 11, bond faces 4, corners 15, volume 0.353553390593 
+   chhhhh: the cells of one period fill its volume: mean 0.353553390593 vs per atom 0.353553390593
+cell shapes found (faces by sides, bond faces): count of atoms {(((3, 12), (6, 4)), 4): 52, (((3, 7), (6, 3), (9, 1)), 4): 52, (((3, 10), (6, 4)), 4): 54, (((3, 9), (6, 3), (9, 1)), 4): 54}
+control: the c cell is the 16-I (12 triangles, 4 hexagons on the 4 bonds): True ; the cells of every period fill its volume: True
+FINAL ok (cells exact in Fractions; volumes checked in floats)
+[exit 0]

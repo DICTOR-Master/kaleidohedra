@@ -149,3 +149,10 @@ and the bond faces give the atom sequence A005893.
   counts; only 2 of them have equal cell counts, and both are the same structure turned over (cchchh / cchhch). c: 1, 16, 66, 156, 286,
   456, 666, 916, 1206.
 Next: the four cells exactly (as cell_from_T.py did for the 16-I), and whether heptahedra build the 11-, 13- and 14-faced cells.
+
+## The atom cells, exact (job atomcell-exact, FINAL ok; results/atomcell_exact_p6_2026-12-16.txt)
+scripts/atomcell_exact.py: the Voronoi cells in Fractions (frame (u, v√3, w√6), rational dot products), all 23 words of period ≤ 6,
+212 cells. **Exactly the four shapes of the survey and no other:** the 16-I (12 triangles, 4 hexagons; 52 atoms), 11 faces (7 triangles,
+3 hexagons, a 9-gon; 52), 14 faces (10 triangles, 4 hexagons; 54), 13 faces (9 triangles, 3 hexagons, a 9-gon; 54); every cell has 4
+bond faces. Controls: the c cell is the 16-I; in every word the cells of one period fill its volume (the c- and h-type cells of mixed
+stackings differ in volume; only their mean is the volume per atom).
