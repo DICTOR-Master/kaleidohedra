@@ -77,3 +77,11 @@ pyrochlore idea (tetrahedra filling the gaps of truncated tetrahedra, as in the 
   DICTO "small tetrahedral star?!": a small cage with small tetrahedra on its four triangles is a small tetrahedral star (TT core +
   four tetrahedron limbs); but each small tetrahedron faces four small cages and there is one per cage, so as a partition each small
   cage takes one (open: whether groove-fillers complete the other three limbs).
+  Render (DICTO "render it with the cages"): scripts/render_star_pyro_cages.py, figures/star-pyrochlore-cages.png (one star + four
+  small tetrahedra + the four large cages see-through; one small cage see-through with its four small tetrahedra).
+- DICTO "do we have the complementary shape a TO?!" (for the TO-core star): its six grooves are not tetrahedra but WEDGES: 2 <= x <= 3,
+  |y-z| <= 3-x, |y+z| <= x-1 for the groove over the TO square x = 2: square floor (side sqrt2), two trapezoids flush with the big
+  faces (sides sqrt2 and 2 sqrt2), two triangles (the limbs' triangles), ridge = a stretch of the big edge, 2 sqrt2 long; volume 4/3
+  each (integral of 2(3-x)(x-1)); six fill the hull: 64 + 8 = 72. No TO arises: pyrochlore cages are always truncated tetrahedra
+  (triangles + hexagons, no squares), and a large truncated tetrahedron is not a union of TOs (its faces lie in tetrahedron planes, a
+  TO's squares do not).
