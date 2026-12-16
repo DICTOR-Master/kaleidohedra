@@ -263,3 +263,5 @@ Sources checked 16 Dec (web search, standard/extended; one full text read):
    OEIS A403005 (4H hexagonal atoms).
 Consequence: the rule paper credits Conway–Sloane for the mechanism; its claims are the tetrahedral version, the coincidence criterion,
 the Voronoi-graph (cell-contact) sequences and the heptahedra.
+
+**Full test (job rule-split, results/rule_split_p12_n60_2026-12-16.txt):** period ≤ 12 (102 stackings, 2130 atom kinds), n ≤ 60: 10222 pairs with equal atom counts = 10222 pairs with equal split profiles (up to the mirror); both differences 0. Bounded, not proved.

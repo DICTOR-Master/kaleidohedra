@@ -1,0 +1,6 @@
+period <= 12, n <= 60: 2130 atom kinds, 102 stackings
+pairs (different stackings) with equal atom counts: 10222; with equal profiles (up to the mirror): 10222
+equal profile but different counts: 0 (must be 0: the per-layer rule)
+equal counts but different profiles: 0
+RULE EXPLAINS ALL ; run complete (read by hand)
+[exit 0]
