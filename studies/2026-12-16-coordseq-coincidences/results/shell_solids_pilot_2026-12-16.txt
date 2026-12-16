@@ -1,0 +1,93 @@
+AB (hh) bilayer 0 [h] lower:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 25 atoms, 21 on hull, faces 10x3 12x4 1x6; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 32, 'regular octahedron': 6}
+   shell 4: 44 atoms, 30 on hull, faces 12x3 18x4 2x6; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 82, 'regular octahedron': 24}
+AB (hh) bilayer 0 [h] upper:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 25 atoms, 21 on hull, faces 10x3 12x4 1x6; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 32, 'regular octahedron': 6}
+   shell 4: 44 atoms, 30 on hull, faces 12x3 18x4 2x6; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 82, 'regular octahedron': 24}
+AB (hh) bilayer 1 [h] lower:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 25 atoms, 21 on hull, faces 10x3 12x4 1x6; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 32, 'regular octahedron': 6}
+   shell 4: 44 atoms, 30 on hull, faces 12x3 18x4 2x6; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 82, 'regular octahedron': 24}
+AB (hh) bilayer 1 [h] upper:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 25 atoms, 21 on hull, faces 10x3 12x4 1x6; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 32, 'regular octahedron': 6}
+   shell 4: 44 atoms, 30 on hull, faces 12x3 18x4 2x6; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 82, 'regular octahedron': 24}
+ABC (ccc) bilayer 0 [c] lower:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 24 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 31, 'regular octahedron': 4}
+   shell 4: 42 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 79, 'regular octahedron': 18}
+ABC (ccc) bilayer 0 [c] upper:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 24 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 31, 'regular octahedron': 4}
+   shell 4: 42 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 79, 'regular octahedron': 18}
+ABC (ccc) bilayer 1 [c] lower:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 24 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 31, 'regular octahedron': 4}
+   shell 4: 42 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 79, 'regular octahedron': 18}
+ABC (ccc) bilayer 1 [c] upper:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 24 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 31, 'regular octahedron': 4}
+   shell 4: 42 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 79, 'regular octahedron': 18}
+ABC (ccc) bilayer 2 [c] lower:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 24 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 31, 'regular octahedron': 4}
+   shell 4: 42 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 79, 'regular octahedron': 18}
+ABC (ccc) bilayer 2 [c] upper:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 24 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 31, 'regular octahedron': 4}
+   shell 4: 42 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 79, 'regular octahedron': 18}
+ABAC (chch) bilayer 0 [c] lower:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 25 atoms, 15 on hull, faces 4x3 9x4 1x6; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 32, 'regular octahedron': 6}
+   shell 4: 44 atoms, 30 on hull, faces 12x3 18x4 2x6 centrosymmetric; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 82, 'regular octahedron': 24}
+ABAC (chch) bilayer 0 [c] upper:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 25 atoms, 15 on hull, faces 4x3 9x4 1x6; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 32, 'regular octahedron': 6}
+   shell 4: 44 atoms, 30 on hull, faces 12x3 18x4 2x6 centrosymmetric; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 82, 'regular octahedron': 24}
+ABAC (chch) bilayer 1 [h] lower:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 24 atoms, 18 on hull, faces 14x3 9x4; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 31, 'regular octahedron': 4}
+   shell 4: 42 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 79, 'regular octahedron': 18}
+ABAC (chch) bilayer 1 [h] upper:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 24 atoms, 18 on hull, faces 14x3 9x4; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 31, 'regular octahedron': 4}
+   shell 4: 42 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 79, 'regular octahedron': 18}
+ABAC (chch) bilayer 2 [c] lower:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 25 atoms, 15 on hull, faces 4x3 9x4 1x6; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 32, 'regular octahedron': 6}
+   shell 4: 44 atoms, 30 on hull, faces 12x3 18x4 2x6 centrosymmetric; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 82, 'regular octahedron': 24}
+ABAC (chch) bilayer 2 [c] upper:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 centrosymmetric = cuboctahedron; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 25 atoms, 15 on hull, faces 4x3 9x4 1x6; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 32, 'regular octahedron': 6}
+   shell 4: 44 atoms, 30 on hull, faces 12x3 18x4 2x6 centrosymmetric; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 82, 'regular octahedron': 24}
+ABAC (chch) bilayer 3 [h] lower:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 24 atoms, 18 on hull, faces 14x3 9x4; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 31, 'regular octahedron': 4}
+   shell 4: 42 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 79, 'regular octahedron': 18}
+ABAC (chch) bilayer 3 [h] upper:
+   shell 1: 4 atoms, 4 on hull, faces 4x3 = tetrahedron; regular tetrahedra (edge = layer spacing) in shells 0..1: {'regular tetrahedron': 1}
+   shell 2: 12 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..2: {'regular tetrahedron': 9}
+   shell 3: 24 atoms, 18 on hull, faces 14x3 9x4; regular tetrahedra (edge = layer spacing) in shells 0..3: {'regular tetrahedron': 31, 'regular octahedron': 4}
+   shell 4: 42 atoms, 12 on hull, faces 8x3 6x4 = triangular orthobicupola; regular tetrahedra (edge = layer spacing) in shells 0..4: {'regular tetrahedron': 79, 'regular octahedron': 18}
+coincidence pair ('ABAC', 0, 0) vs ('ABACBABC', 2, 0): shells with the same SHAPE (pairwise distances): [1, 2, 3] of 1..4
+coincidence pair ('ABAC', 0, 1) vs ('ABACBABC', 2, 1): shells with the same SHAPE (pairwise distances): [1, 2] of 1..4
+survey report (no claim)

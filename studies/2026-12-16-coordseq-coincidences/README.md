@@ -25,3 +25,13 @@ Survey period <= 12, n <= 60 (job coinc-p12, FINAL ok; results/coinc_p12_n60_202
 Heptahedra test (DICTO idea): pilot on 4H done (results/hepta_contacts_pilot_4H_2026-12-16.txt): in #127's one-piece tiling the hexagon
 contacts reproduce the atom sequences (control passes); the full contact network (10 contacts per piece) has two sequences in 4H,
 1,10,38,91,178,... at the pieces whose atoms are hexagonal-layer (A403005) and 1,10,39,99,188,... at the others. 8H: job hepta-contacts.
+
+## Shell SHAPES (DICTO 16 Dec, confirmed: shell counts across stackings -> parent structures of the Platonic solids)
+scripts/shell_solids.py places the atoms (bond 1; rise 1/3 and run sqrt(8)/3 for the oblique bonds) and gives each shell its hull.
+Pilot (2H, 3C, 4H; n <= 4; results/shell_solids_pilot_2026-12-16.txt; float, no claim yet):
+- shell 1 is always the regular tetrahedron; shell 2 (12 atoms) is the CUBOCTAHEDRON at an atom of a c layer and the TRIANGULAR
+  ORTHOBICUPOLA at an atom of an h layer (10 and 8 of the 18 atom kinds): the letter h/c is the shape of shell 2.
+- regular octahedra (edge = layer spacing) first appear among the atoms of shells 0..3; regular tetrahedra throughout.
+- the coincidence pair 4H h / 8H middle c: equal COUNTS in every layer, but equal SHAPES only up to shell 3 (lower atom) and shell 2
+  (upper atom). The coincidence is combinatorial, not a congruence of neighbourhoods: input for the rule paper.
+Next: cubes (edge = layer spacing x sqrt2) among the atoms; every coincidence of the period <= 8 survey: first shell where shapes differ.
