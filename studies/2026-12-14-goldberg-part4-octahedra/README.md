@@ -183,3 +183,11 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   by the point reflection plus a half-cell shift (T(u + 1/2) = 1 - T(u)), but by no rotation of the rhombohedral lattice (the 2-fold
   rotations swap u and v): so the overturned layers may be MIRROR images. To settle with his Fig. 3 (groove displaced along the slab
   normal or along c) before claiming a tiling by congruent copies; then the joins 8-XXI..XXIII(-1).
+- 8-VI-0 EXACT by Goldberg's Section 6 (FUSION; scripts/exact_vi0_fusion.py, results/exact_vi0_fusion_2026-12-17.txt, FINAL ok):
+  slabs of triangular prisms, axes x and y alternately, every slab plane divided into the same a x b rectangles (all prism bases);
+  each slab-1 prism fused with the slab-2 prism across its base rectangle. Piece convex (hull volume = sum of the two prisms),
+  F8 E14 44-44 = Goldberg's, for three shapes (apexes strictly inside the bases; an apex over a base edge gives a coplanar pair and
+  only seven faces). The two kinds of piece in the stack are point reflections of each other; when one triangle is isosceles, also
+  a half-turn (proper congruence). For general triangles proper congruence is NOT shown (the piece may be chiral: to test as the
+  achiral rule asks before any claim). Note: Section 6 says these fused pieces "are shown as 8-VI-0", the same symbol as the reduced
+  gabled rhombohedron of Section 4; same formula 44-44, F287. FOURTEEN Part IV pieces exact.

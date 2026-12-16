@@ -1,0 +1,4 @@
+a 2, b 1, apexes 1/3/1/2, 1/2/3/4: A convex True, F8 E14 44-44; B = point reflection of A True; B = half-turn of A False (slab-1 triangle isosceles: False)  ok
+a 3, b 2, apexes 1/2/1, 1/3/1/2: A convex True, F8 E14 44-44; B = point reflection of A True; B = half-turn of A True (slab-1 triangle isosceles: True)  ok
+a 2, b 1, apexes 1/4/2/3, 1/5/1: A convex True, F8 E14 44-44; B = point reflection of A True; B = half-turn of A False (slab-1 triangle isosceles: False)  ok
+FINAL ok (8-VI-0 by fusion, exact)
