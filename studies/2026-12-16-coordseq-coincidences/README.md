@@ -270,3 +270,10 @@ the Voronoi-graph (cell-contact) sequences and the heptahedra.
 Walk sets are Minkowski sums of the crossings' triangles (order-free), nested by T + (−T) ∋ 0, so W_n(t) = S(a + m, b + m) with |S(p, q)| = T_{p+q+1} + pq (Conway–Sloane P(a, b)): count in layer t = T_{s+1} + ab at first reach, then 3(s + 2m). Corollary S(n) = D(n) + a⁺b⁺ + a⁻b⁻ (D = cubic diamond A005893), the tetrahedral form of Conway–Sloane (4.3). Checked: scripts/split_formula_check.py, period ≤ 8, n ≤ 40, 190 atom kinds, 0 mismatches for both. The way = Hägg's sign (1943). Open: Lemma 2 reference/proof; "only if" of Theorem 2.
 
 **Theorem 2 proved (16 Dec, both directions):** S(2k) − D(2k) and S(2k − 1) − D(2k − 1) interleave the up and down products, so the counts determine each side's product (k² − w_k²)/4 and so |w_k| (w = running sum of Hägg signs). Equal counts ⇔ equal **Hägg counts** (DICTO's name, 16 Dec: the unordered number of + and − among the crossings between two layers) at every layer, up to the mirror. Coincidences = stretches of the sign sequence between balance points turned over.
+- Hägg-era search (16 Dec, DICTO's intuition that an older form of the rule exists; web searches standard/extended, sources checked):
+  IUCr nomenclature report (Acta Cryst. A40, 1984) and teaching pamphlets (Hägg 1943 ±, Zhdanov 1945, Jagodzinski 1949, Ramsdell
+  1947); Krishna & Pandey, Close-Packed Structures (IUCr pamphlet 5); ChemTexts 11:2 (2025) review "Periodic arrangements of closely
+  packed spheres" (read: Hägg/Zhdanov/Pauling h/c tables, no coordination sequences); PRB 35, 557 (MD lattice sums, abstract only);
+  arXiv 1706.07852, 1407.7159 (Hägg spins, pair correlations). **No statement of neighbour counts by the numbers of + and − found.**
+  Note: the review attributes the h/c letters also to Pauling. Next if wanted: Verma & Krishna, Polymorphism and Polytypism in Crystals
+  (1966); Zhdanov's own papers (1945); O'Keeffe 1991 (not accessible).
