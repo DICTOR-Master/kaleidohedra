@@ -40,4 +40,13 @@ for k in (Fr(0), Fr(1, 2), Fr(2)):
         ok = ok and sorted(pyr) == sorted([(Fr(0), Fr(y), Fr(z)) for y in (-H, H) for z in (-H, H)] + [(H, Fr(0), Fr(0))])
     res.append(ok)
     print(f'stretch k = {k}: B {sB}, volume {vol} (= {det}/3); half {sh}, volume {volh}; other half = point reflection: {sorted(other) == refl}  {"ok" if ok else "FAIL"}')
+# Goldberg calls the unstretched one "equilateral": its edges, squared, are 1 (square) and 3/4 (lateral). Under S = I + kJ an edge v has
+# |Sv|^2 = |v|^2 + (2k + 3k^2) s^2, s = sum(v): square edges s = +-1, lateral edges s = +-1/2 or +-3/2, so lateral edges with s = 1/2 and
+# 3/2 are equal only for 2k + 3k^2 = 0 (k = 0 or the degenerate k = -2/3), where lateral 3/4 != square 1: NO stretch is equilateral.
+import sympy as sp
+kk = sp.Symbol('k', real=True); q = 2*kk + 3*kk**2
+L = {'square': 1 + q, 'lateral s=1/2': sp.Rational(3, 4) + q/4, 'lateral s=3/2': sp.Rational(3, 4) + sp.Rational(9, 4)*q}
+sol = sp.solve([L['square'] - L['lateral s=1/2'], L['lateral s=1/2'] - L['lateral s=3/2']], kk)
+print(f'edges squared under the stretch: {L}; all equal for k in {sol} (none: never equilateral; at k = 0 the eight faces are congruent isosceles triangles, sides 1, sqrt3/2, sqrt3/2)')
+res.append(sol == [])
 print('FINAL ok (8-V and 8-XXIX exact)' if all(res) else 'FINAL FAIL (see above)')
