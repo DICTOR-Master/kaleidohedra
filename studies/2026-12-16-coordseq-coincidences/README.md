@@ -116,3 +116,8 @@ convex, the Platonic halves turned on the hexagon plane fold inward: the turned 
   contacts = bonds, so hexagon-contact shells = atom shells by construction; the h-boundary cell is the changed (turned-cap) variant.
   DICTO: "sounds like what im trying to build with heptahedra". Tests: build the cells per stacking (control: hexagon contacts = bonds),
   full contact sequences 4H vs 8H, and 16-I = four T-heptahedra exactly.
+- EXACT (scripts/cell_from_T.py, results/cell_from_T_2026-12-16.txt, FINAL ok): the Voronoi cell of an atom of cubic diamond (16
+  corners, 16 faces: 4 hexagons facing the bonds + 12 triangles facing the second neighbours, volume 8 = Goldberg's 16-I) is exactly the
+  union of four DICTO T-heptahedra (volume 2 each) meeting at the atom. Prior art to check (diamond Voronoi cell = triakis truncated
+  tetrahedron is classical; the four-piece split: Conway-Torquato piece, credit). Next: the cells of the other stackings (the h-boundary
+  cell), hexagon contacts = bonds (control), full contact sequences 4H vs 8H; can the h cell be built from heptahedra?
