@@ -68,3 +68,12 @@ pyrochlore idea (tetrahedra filling the gaps of truncated tetrahedra, as in the 
   net with bonds 6b, small tetrahedra (edge 1 core edge) at the B sites; every star corner shared with exactly one small tetrahedron;
   no overlaps (13 stars + 28 small tetrahedra drawn). Open framework (pyrochlore cages empty). Links to the 14 Dec breathing
   pyrochlores of the truncated octet (studies/2026-12-14-to-pyrochlore: ratios 2 and 5/4).
+- Star Pyrochlore cages (DICTO 16 Dec "an interesting fill could go in connected voids / cages"; scripts/star_pyro_cages.py, exact
+  volumes + overlap LP on a patch of 115 pieces, FINAL ok): the cages are two truncated tetrahedra whose hexagons have sides alternating
+  5 and 1 core edges (truncated triangles): LARGE cage around the empty sites A + 6b = tetrahedron of edge 22 cut at 10 (its triangles
+  are star faces, edge 10), volume 2216; SMALL cage around A - 12b = tetrahedron of edge 14 cut at 2 (its triangles are small-tetrahedron
+  faces), volume 904. Per repeat: star with grooves filled 1000/3 + small tetrahedron 8/3 + 2216 + 904 = 3456 exactly; no overlaps: the
+  four kinds TILE space. With the grooves open, grooves and cages form the connected voids.
+  DICTO "small tetrahedral star?!": a small cage with small tetrahedra on its four triangles is a small tetrahedral star (TT core +
+  four tetrahedron limbs); but each small tetrahedron faces four small cages and there is one per cage, so as a partition each small
+  cage takes one (open: whether groove-fillers complete the other three limbs).

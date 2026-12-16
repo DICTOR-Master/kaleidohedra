@@ -1,0 +1,6 @@
+empty site A + 6b (6, 6, 6): distances^2 of the nearest corners [Fraction(123, 1)] (next 171); faces {6: 4, 3: 4}; edge lengths^2 [Fraction(8, 1), Fraction(200, 1)]; volume 2216
+empty site A - 12b (= B - 6b) (-12, -12, -12): distances^2 of the nearest corners [Fraction(99, 1)] (next 147); faces {6: 4, 3: 4}; edge lengths^2 [Fraction(8, 1), Fraction(200, 1)]; volume 904
+per star: repeat volume 3456; big tetrahedron (grooves filled) 1000/3 + small 8/3 + cages 2216 + 904 = 3456
+FINAL ok (fill by tetrahedra + two cages per star exact by volume)
+patch: 115 pieces (Counter({'cage2': 46, 'small': 28, 'cage1': 28, 'big': 13})), overlapping pairs: 0
+FINAL ok (no overlaps; with the exact volume balance the pieces tile space)
