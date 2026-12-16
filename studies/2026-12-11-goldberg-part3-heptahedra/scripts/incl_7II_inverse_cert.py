@@ -13,9 +13,14 @@ P, sl, extra = INV.form(T)
 XY = [(sp.cancel(sp.re(z)), sp.cancel(sp.im(z))) for z in P]
 den = sp.lcm([sp.denom(c) for M in XY for c in M]); XYp = [tuple(sp.expand(sp.cancel(c*den)) for c in M) for M in XY]
 def ivals(expr, I):
-    v = sp.lambdify(t, expr, modules='mpmath')(I)
-    if not hasattr(v, 'a'): r_ = sp.Rational(sp.nsimplify(v)); v = mp.iv.mpf(int(r_.p)) / int(r_.q)
-    return v
+    """exact rational function of t evaluated in interval arithmetic: numerator and denominator polynomials, rational coefficients"""
+    nu, de = sp.fraction(sp.cancel(sp.together(expr)))
+    def ev(pexpr):
+        c = sp.Poly(sp.expand(pexpr), t).all_coeffs(); acc = mp.iv.mpf(0)
+        for x in c:
+            x = sp.Rational(x); acc = acc*I + mp.iv.mpf(int(x.p))/int(x.q)
+        return acc
+    return ev(nu) / ev(de)
 def tests(I):
     V = [(ivals(x, I), ivals(y, I)) for x, y in XYp]
     det = lambda a, b, c: (b[0]-a[0])*(c[1]-a[1]) - (b[1]-a[1])*(c[0]-a[0])
