@@ -138,3 +138,7 @@ words carry which solids, and whose cells Goldberg's parents are); to be restate
   "square honeycomb" (dodecahedral paper) was the key. Congruence of the 4 parts holds in the search; the motions carrying them to each
   other to be written down for the proofs. 8-XXX (3113-(12)) NOT found by the vertical + oblique scan of the regular hexagonal prism:
   reread p334's drawing.
+- 8-XXX second reading (scripts/xxx_halves.py: halve through the axis, then halve each half through its own centre; heights 0.5..1.5):
+  NOT found; no part with three hexagons arises. 3113-(12) needs 3 hexagonal faces, which plane cuts of a prism's rectangles and ends give
+  only when a cut crosses many faces: next reading = Goldberg's p334 drawing (prism lying on its side, long wedge with a triangular
+  face) rebuilt by hand, or a cut plane not through the centre (his Section 2 'sliced' prisms advance the cut along the axis).
