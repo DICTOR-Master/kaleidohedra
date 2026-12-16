@@ -1,0 +1,25 @@
+8-XIII = 1/4 rhombic dodecahedron: 4 parts; volumes sum to the cell exactly: True (16 of 16); every part onto the first by a cell symmetry: True; part F8 E15 143-36 (Goldberg 143-36): ok
+8-XVIII = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E16 1214-28 (Goldberg 1214-28): ok
+8-XIX = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E18 440-(12) (Goldberg 440-(12)): ok
+8-XXVII = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E17 341-1(10) (Goldberg 341-1(10)): ok
+8-XV = 1/4 square honeycomb cell (H = t = 1/2): 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E17 1232-1(10) (Goldberg 1232-1(10)): ok
+8-XVI = 1/4 square honeycomb cell: 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E16 1214-28 (Goldberg 1214-28): ok
+8-XVII = 1/4 square honeycomb cell: 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E18 1412-(12) (Goldberg 1412-(12)): ok
+FINAL ok
+  symmetric: plane ('0', '1', '0').x = 0 through 4 edges: F8 E18 2060-(12) | F8 E18 2060-(12); volumes sum True; congruent by mirror y (also half-turn)
+  symmetric: plane ('1', '0', '0').x = 0 through 4 edges: F8 E18 2060-(12) | F8 E18 2060-(12); volumes sum True; congruent by mirror x (also half-turn)
+symmetric: layer tiling volume check (cell volume = lattice cell volume per cell): True
+symmetric: cell F12 E28 4080-2(16) (12-II: 4 hexagons, 8 quadrilaterals; 2 + 16 corners): True; planes through four edges giving congruent 2060-(12) halves: 2
+  symmetric, other: plane ('0', '1', '0').x = 0 through 4 edges: F8 E18 2060-(12) | F8 E18 2060-(12); volumes sum True; congruent by mirror y (also half-turn)
+  symmetric, other: plane ('1', '0', '0').x = 0 through 4 edges: F8 E18 2060-(12) | F8 E18 2060-(12); volumes sum True; congruent by mirror x (also half-turn)
+symmetric, other: layer tiling volume check (cell volume = lattice cell volume per cell): True
+symmetric, other: cell F12 E28 4080-2(16) (12-II: 4 hexagons, 8 quadrilaterals; 2 + 16 corners): True; planes through four edges giving congruent 2060-(12) halves: 2
+  asymmetric: plane ('0', '1', '0').x = 0 through 4 edges: F8 E18 2060-(12) | F8 E18 2060-(12); volumes sum True; congruent by mirror y (also half-turn)
+  asymmetric: plane ('1', '0', '0').x = 0 through 4 edges: F8 E18 2060-(12) | F8 E18 2060-(12); volumes sum True; congruent by mirror x (also half-turn)
+asymmetric: layer tiling volume check (cell volume = lattice cell volume per cell): True
+asymmetric: cell F12 E28 4080-2(16) (12-II: 4 hexagons, 8 quadrilaterals; 2 + 16 corners): True; planes through four edges giving congruent 2060-(12) halves: 2
+  asymmetric, other: plane ('0', '1', '0').x = 0 through 4 edges: F8 E18 2060-(12) | F8 E18 2060-(12); volumes sum True; congruent by mirror y (also half-turn)
+  asymmetric, other: plane ('1', '0', '0').x = 0 through 4 edges: F8 E18 2060-(12) | F8 E18 2060-(12); volumes sum True; congruent by mirror x (also half-turn)
+asymmetric, other: layer tiling volume check (cell volume = lattice cell volume per cell): True
+asymmetric, other: cell F12 E28 4080-2(16) (12-II: 4 hexagons, 8 quadrilaterals; 2 + 16 corners): True; planes through four edges giving congruent 2060-(12) halves: 2
+FINAL ok (8-IX = 1/2 rectangular honeycomb cell, Goldberg 2060-(12), exact, symmetric and asymmetric caps)

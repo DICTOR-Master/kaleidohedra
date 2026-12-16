@@ -221,3 +221,14 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   half-cube star by the body-centred lattice (2,0,0), (0,2,0), (1,1,1) in cube units); the capped cube (pyramid + box) has nine faces;
   its half by a plane through the axis not containing an edge is F8 E15 143-36 = Goldberg's, the halves exchanged by the half-turn
   about the axis (proper congruence). TWENTY-FOUR Part IV pieces exact.
+- 8-VIII EXACT (scripts/exact_viii.py, results/exact_viii.txt, FINAL ok): the double bee-cell = trapezo-rhombic dodecahedron (Voronoi
+  cell of ideal hcp, rational corners: neighbours (1,-1,0)-type in the layer x + y + z = 0, (-1,-1,0)-type below, (1/3,1/3,4/3)-type
+  above; F12 E24 (12)0-68, 12 symmetries). Every plane through two disjoint, coplanar edges not on one face tested: exactly 3 planes
+  (the three vertical mirror planes through the centre, 12 edge pairs) give two congruent parts, each F8 E16 1052-28 = Goldberg's;
+  the parts are carried onto each other by a mirror AND by a half-turn of the cell (so directly congruent; each half keeps the
+  horizontal mirror). Other planes give 191-58 | 123-16, 32-6 | 92-66, (10)(10)0-4(10) | 1024-26: not congruent.
+- 8-IX EXACT (scripts/exact_ix.py, results/exact_ix.txt, FINAL ok): the rectangular honeycomb cell 12-II rebuilt from the dodecahedral
+  paper (rectangle [-a,a] x [-b,b], caps z <= T - p|x| - q|y|, z >= -B + p'|x| + q'|y|), F12 E28 4080-2(16) = Goldberg's 12-II, at
+  four rational parameter sets (two symmetric, two asymmetric); the layer tiling checked by volume (one lattice for symmetric caps,
+  alternate layers turned over for asymmetric). The planes x = 0 and y = 0 (each through four edges: two ridges of each cap) give two
+  halves F8 E18 2060-(12) = Goldberg's, congruent by the mirror and by the half-turn about the axis. TWENTY-SIX Part IV pieces exact.
