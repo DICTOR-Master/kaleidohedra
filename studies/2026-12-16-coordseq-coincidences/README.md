@@ -268,3 +268,5 @@ the Voronoi-graph (cell-contact) sequences and the heptahedra.
 
 ## PROOF of the split rule (16 Dec; papers/plan-rule-paper/proof-theorem1.html)
 Walk sets are Minkowski sums of the crossings' triangles (order-free), nested by T + (−T) ∋ 0, so W_n(t) = S(a + m, b + m) with |S(p, q)| = T_{p+q+1} + pq (Conway–Sloane P(a, b)): count in layer t = T_{s+1} + ab at first reach, then 3(s + 2m). Corollary S(n) = D(n) + a⁺b⁺ + a⁻b⁻ (D = cubic diamond A005893), the tetrahedral form of Conway–Sloane (4.3). Checked: scripts/split_formula_check.py, period ≤ 8, n ≤ 40, 190 atom kinds, 0 mismatches for both. The way = Hägg's sign (1943). Open: Lemma 2 reference/proof; "only if" of Theorem 2.
+
+**Theorem 2 proved (16 Dec, both directions):** S(2k) − D(2k) and S(2k − 1) − D(2k − 1) interleave the up and down products, so the counts determine each side's product (k² − w_k²)/4 and so |w_k| (w = running sum of Hägg signs). Equal counts ⇔ equal **Hägg counts** (DICTO's name, 16 Dec: the unordered number of + and − among the crossings between two layers) at every layer, up to the mirror. Coincidences = stretches of the sign sequence between balance points turned over.
