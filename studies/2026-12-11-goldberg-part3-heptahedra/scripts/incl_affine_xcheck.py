@@ -33,7 +33,8 @@ def direct(Tv, Vq, tv):
     N = mp.matrix([[B[1][0] - B[0][0], B[2][0] - B[0][0]], [B[1][1] - B[0][1], B[2][1] - B[0][1]]])
     L = N * mp.inverse(M)
     err = max(abs((L * mp.matrix([A[i][0] - A[0][0], A[i][1] - A[0][1]]))[j] - (B[i][j] - B[0][j])) for i in (3, 4) for j in (0, 1))
-    return err, mp.det(L)
+    sim = abs(L[0,0] - L[1,1]) < 1e-30 and abs(L[0,1] + L[1,0]) < 1e-30      # L = lambda x rotation: no squeeze, the member itself
+    return err, mp.det(L), sim
 for Tt in types:
     Pq, sl, extra = INV.form(Tt)
     if Tt in (14, 15):
@@ -68,9 +69,9 @@ for Tt in types:
         verdicts = []
         for Tv, tv in cands:
             try:
-                err, dt = direct(Tv, Vq, tv)
+                err, dt, sim = direct(Tv, Vq, tv)
                 if err < mp.mpf(10) ** -30 and dt > 0 and all(sp.N(s_.subs(t, tv)) > 0 for s_ in sl):
-                    verdicts.append(f'AFFINE IMAGE at T = {sp.N(Tv, 12)}, t = {sp.N(tv, 12)} (det {mp.nstr(dt, 8)})')
+                    verdicts.append(('SIMILAR (no squeeze: the member itself is of this type) at' if sim else 'AFFINE IMAGE (a lean) at') + f' T = {sp.N(Tv, 12)}, t = {sp.N(tv, 12)} (det {mp.nstr(dt, 8)})')
             except Exception as e: pass
         print(f'7-{fam_no} type {Tt} lab {lab}: {len(cands)} candidate (T, t) pairs; ' + ('; '.join(sorted(set(verdicts))) if verdicts else 'no affine image'), flush=True)
 print(f'FINAL ok (7-{fam_no}, types {types})')

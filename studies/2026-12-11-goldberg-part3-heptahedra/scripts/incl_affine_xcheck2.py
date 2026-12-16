@@ -44,10 +44,11 @@ def convex(Z):
 def direct(A, B):
     M = mp.matrix([[A[1][0]-A[0][0], A[2][0]-A[0][0]], [A[1][1]-A[0][1], A[2][1]-A[0][1]]])
     N = mp.matrix([[B[1][0]-B[0][0], B[2][0]-B[0][0]], [B[1][1]-B[0][1], B[2][1]-B[0][1]]])
-    if abs(mp.det(M)) < 1e-40: return mp.inf, 0
+    if abs(mp.det(M)) < 1e-40: return mp.inf, 0, False
     L = N * mp.inverse(M)
     err = max(abs((L * mp.matrix([A[i][0]-A[0][0], A[i][1]-A[0][1]]))[j] - (B[i][j]-B[0][j])) for i in (3, 4) for j in (0, 1))
-    return err, mp.det(L)
+    sim = abs(L[0,0] - L[1,1]) < 1e-30 and abs(L[0,1] + L[1,0]) < 1e-30      # L = lambda x rotation: no squeeze, the member itself
+    return err, mp.det(L), sim
 def realroots(expr, x):
     p = sp.Poly(sp.N(sp.expand(expr), 80), x)
     return [sp.re(z) for z in (p.nroots(n=50, maxsteps=400) if p.degree() > 0 else []) if abs(sp.im(z)) < 1e-30]
@@ -74,7 +75,25 @@ for Tt in types:
             R1 = []
             for h in gg: R1 += [sp.resultant(h, F[j], u) for j in range(4)]
             R1 = [x for x in R1 if sp.expand(x) != 0]
-            R = [sp.resultant(R1[0], R1[j], v) for j in range(1, len(R1))] if len(R1) > 1 else []
+            # clean: factors in T alone are candidate members for every v (kept as candidates); factors in v alone are target values
+            # for every member (reported); the rest kept; pairwise common factors in (T, v) reported as curves and divided out
+            Tonly, R1c = [], []
+            for x in R1:
+                core = sp.Integer(1)
+                for h, _ in sp.factor_list(x)[1]:
+                    if h.has(T) and not h.has(v): Tonly.append(h)
+                    elif h.has(v) and not h.has(T): pass
+                    elif h.has(T): core *= h
+                if core != 1: R1c.append(sp.expand(core))
+            R = []
+            for j in range(1, len(R1c)):
+                g2 = sp.gcd(R1c[0], R1c[j])
+                if sp.Poly(g2, T, v).total_degree() > 0 and g2.has(v): curves.append('pair ' + str(sp.factor(g2))[:60])
+                A_, B_ = sp.quo(R1c[0], g2), sp.quo(R1c[j], g2)
+                if A_.has(v) and B_.has(v): R.append(sp.resultant(A_, B_, v))
+            R = [x for x in R if sp.expand(x) != 0] + Tonly
+            R1 = R1c if R1c else R1
+            msg = f'curve factors {curves}; ' if curves else ''
         else:
             R1 = [sp.resultant(F[0], F[j], u) for j in (1, 2, 3)]
             R1 = [x for x in R1 if sp.expand(x) != 0]
@@ -82,7 +101,9 @@ for Tt in types:
         R = [x for x in R if sp.expand(x) != 0]
         if not R: print(f'7-{fam_no} type {Tt} lab {lab}: {msg}elimination degenerate (CHECK)', flush=True); continue
         H = sp.Poly(R[0], T)
-        for x in R[1:]: H = sp.gcd(H, sp.Poly(x, T))
+        if Tt in CONSTRAINT: H = sp.Poly(sp.prod([sp.Poly(x, T).as_expr() for x in R]), T)   # union of candidates (each tested directly)
+        else:
+            for x in R[1:]: H = sp.gcd(H, sp.Poly(x, T))
         Tc = sorted({x for f, _ in sp.factor_list(H.as_expr())[1] if f.has(T) for x in sp.Poly(f, T).real_roots() if inrange(x)}, key=float)
         verdicts = []
         for T0 in Tc:
@@ -96,9 +117,9 @@ for Tt in types:
             for so in sols:
                 B = num(Vq, so)
                 if not convex(B): continue
-                err, dt = direct(A, B)
+                err, dt, sim = direct(A, B)
                 if err < mp.mpf(10) ** -30 and dt > 0:
                     if Tt == own and abs(dt - 1) < 1e-30 and all(abs(A[i][j] - B[i][j]) < 1e-30 for i in range(5) for j in (0, 1)): continue
-                    verdicts.append(f'AFFINE IMAGE at T = {sp.N(T0, 12)}, target {{{", ".join(f"{k} = {sp.N(w, 10)}" for k, w in so.items())}}} (det {mp.nstr(dt, 8)})')
+                    verdicts.append(('SIMILAR (no squeeze: the member itself is of this type) at' if sim else 'AFFINE IMAGE (a lean) at') + f' T = {sp.N(T0, 12)}, target {{{", ".join(f"{k} = {sp.N(w, 10)}" for k, w in so.items())}}} (det {mp.nstr(dt, 8)})')
         print(f'7-{fam_no} type {Tt} lab {lab}: {msg}{len(Tc)} candidate members; ' + ('; '.join(sorted(set(verdicts))) if verdicts else 'no affine image'), flush=True)
 print(f'FINAL ok (7-{fam_no}, types {types})')
