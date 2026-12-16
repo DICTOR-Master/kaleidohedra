@@ -32,6 +32,7 @@ for m in (0, 1):
     Vs = [sp.Matrix(M) for M in XYp] if m == 0 else [sp.Matrix([M[0], -M[1]]) for M in XYp[::-1]]
     for k in range(5):
         lab = (m, k); V = Vs[k:] + Vs[:k]
+        if len(sys.argv) > 2 and f'{m},{k}' not in sys.argv[2].split(';'): continue
         Phi = sp.expand(structure(V)[3])
         if Phi == 0: print(f'lab {lab}: Phi = 0 identically (CHECK)'); continue
         out = []
