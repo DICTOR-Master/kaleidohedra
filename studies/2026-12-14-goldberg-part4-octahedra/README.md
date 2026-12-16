@@ -162,3 +162,7 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   (12 per prism) and triangular pinwheel 7-XXIX (6 per prism) sliced to |z| <= h, f = 1/4, 1/3, h = 1/4, 1/2, 3/4: volume exactly
   1/12 (1/6) of the sliced prism, formula F8 E17 2204-1(10) = Goldberg's. ELEVEN Part IV pieces exact: 8-XIII, XV, XVI, XVII, XVIII,
   XIX, XXIV, XXV, XXVI, XXVII, XXXI. Open: 8-XXX; joins and prisms not yet started.
+- 8-XXX third reading (scripts/xxx_voronoi.py, from the p334 drawing: three hexagons means each piece meets all three others, so the
+  four pieces meet at the centre): pieces = cells of the 4 images of a point under order-4 symmetry groups of the prism (D2, C2v, C2h),
+  heights 0.5..1.5: octahedra found 2204-1(10), 1331-(12), 2222-(12), 440-(12) (all D2), NOT 3113-(12). Open; a Dirichlet cell is
+  only one of the convex fundamental domains (the three interface planes may turn about the 2-fold axes independently): next scan.
