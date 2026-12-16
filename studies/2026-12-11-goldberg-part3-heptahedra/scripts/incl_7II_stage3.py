@@ -41,4 +41,6 @@ E = A[0].resultant(A[1], 'r'); print(f'  E: {len(E)} terms, degrees {E.degrees()
 if E == 0: print('  E = 0: R_01, R_02 share a factor (CHECK)', flush=True); print(f'  shared: {A[0].gcd(A[1])}'); sys.exit()
 c, fl = E.factor()
 for h, e in fl: print(f'  E factor^{e}: {len(h)} terms, degrees {h.degrees()}' + (f' = {h}' if len(h) < 30 else ''), flush=True)
+with open(f's3_{T}_{lab[0]},{lab[1]}.factors', 'w') as fo:
+    for h, e in fl: fo.write(f'{e} {h}\n')
 print(f'FINAL ok (type {T} lab {lab}, {time.time()-t0:.0f} s)')
