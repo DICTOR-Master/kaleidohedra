@@ -124,3 +124,7 @@ words carry which solids, and whose cells Goldberg's parents are); to be restate
   a few points 9- and 10-faced hulls (to check: f outside the range where the Part III piece is convex - the survey takes hulls). Same
   space-filling argument as 8-XXIV (the cut planes are carried to each other by each prism's group). Next: exact (f, h) regions, then
   Lean (the three Part III pinwheel files + one cut).
+- Types settled by f alone (scripts/slice_types.py, face tolerance 1e-4; the stray 9- and 10-faced hulls above were float splitting of
+  near-coplanar faces): for all three pinwheels and every h in (0, 1): f < 1/2 gives Goldberg's 2204-1(10) (8-XXIV, 8-XXV, 8-XXVI);
+  f = 1/2 a heptahedron 1303-(10); f > 1/2 gives 2222-(12) (8-IV's formula); for 7-XXIX also 331-(10) from about f = 0.68 (to compare with
+  Part III's convex range of f). Exact proof of the f = 1/2 switch next (the edge q1-X meets the axis plane at f = 1/2).
