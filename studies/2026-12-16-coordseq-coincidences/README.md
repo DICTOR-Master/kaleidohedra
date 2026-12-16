@@ -20,3 +20,8 @@ coordination sequences of the nonequivalent sites and relate them to local site 
   hexagonal layers matter, in a coarser way than the full word. Rule not found yet. Both 4H-h and 8H-middle-c atoms have their nearest
   hexagonal bilayers at distance 2 above and below and are not hexagonal-adjacent themselves.
 Render (DICTO 16 Dec: 'render both atoms shell by shell'): renders/shells.html, figures/shells-two-atoms.png, reading folder shells-two-atoms-1612-1044.pdf; shells n <= 6 coloured by distance, with atoms-per-layer tables (identical).
+Survey period <= 12, n <= 60 (job coinc-p12, FINAL ok; results/coinc_p12_n60_2026-12-16.txt): 102 polytypes, 905 distinct sequences,
+124 shared by atoms of two or more different polytypes. Controls reappear (4H h = 8H middle c; lonsdaleite family).
+Heptahedra test (DICTO idea): pilot on 4H done (results/hepta_contacts_pilot_4H_2026-12-16.txt): in #127's one-piece tiling the hexagon
+contacts reproduce the atom sequences (control passes); the full contact network (10 contacts per piece) has two sequences in 4H,
+1,10,38,91,178,... at the pieces whose atoms are hexagonal-layer (A403005) and 1,10,39,99,188,... at the others. 8H: job hepta-contacts.
