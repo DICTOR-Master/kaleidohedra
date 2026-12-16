@@ -470,3 +470,4 @@ STATUS 16 Dec 2026: A403317 still needs its Comment fixed (names A403320); given
 WORKSHEET 16 Dec 2026: A403317 edit sheet (Comments + Crossrefs) working/A403317-edit-1612.html, private page https://claude.ai/artifact/SfRRTGzZCA16MccXnyVNrP
 STATUS 16 Dec 2026 (DICTO): A403317 edit SUBMITTED (Comments + Crossrefs, A403320 removed, middle cubic = A403005). Next: A403005 sheet.
 WORKSHEET 16 Dec 2026: A403005 edit sheet (new 8H comment line + Cf. A403317) working/A403005-edit-1612.html, https://claude.ai/artifact/VSKJnYPBP5BLtUfiMpuEw9
+STATUS 16 Dec 2026 (DICTO): A403005 edit SUBMITTED (8H middle-cubic sentence + Cf. A403317). Next: A403318 (Comments + Crossrefs drop A403320).
