@@ -207,3 +207,18 @@ DICTO 16 Dec: "probably at least notes". Atoms joined when their Voronoi cells s
   crystal and must agree. So, to period 6 and 10 shells, **the cell-contact counts tell every two different stackings apart**, where the
   atom counts merge 164 pairs of atom kinds. Bounded (period ≤ 6, n ≤ 10): not a proof. This does not yet give the rule for WHEN atom
   counts agree.
+
+## THE SPLIT RULE (16 Dec 2026; DICTO "yes test it on the 164 pairs"; scripts/layer_rule2.py, rule_split_pairs.py)
+Reasoning first: each crossing of a bilayer moves the reachable sites by a small triangle pointing one of two ways; an h turns the way,
+a c keeps it. Distance across several crossings combines the crossings' triangles in a way that does not depend on their ORDER (an
+infimal convolution of the triangle gauges), so the count in a far layer should depend only on HOW MANY crossings point each way.
+- Per layer (layer_rule2.py, period ≤ 8, n ≤ 30, |j| ≤ 12): the number of atoms in atomic layer j at each distance depends only on
+  (j, the atom's side, and the unordered split {a, b} of the crossings between the start and end bilayers into the two ways). Key (l):
+  116 keys, 0 inconsistent, and no column carried by two splits (the split is also NECESSARY). Order-free counts of h (key (e)) or of
+  ways taken from the start letter (keys (i)-(k)) fail (28 inconsistent): what matters is the split of the WAYS, the start and end
+  labels do not.
+- Whole counts (rule_split_pairs.py): an atom's PROFILE = its split for every layer within reach. Atom counts equal ⇔ profiles equal up
+  to the mirror z ↦ −z (which swaps the side and reverses the layers): period ≤ 6, n ≤ 8: 84 pairs = 84; n ≤ 40: 80 = 80; period ≤ 8,
+  n ≤ 40: 476 = 476; both differences 0. (The 164 of the hepta survey count the same coincidences over c/h words up to rotation only, so
+  mirror pairs twice.) Full test period ≤ 12, n = 60: job rule-split. Bounded, not proved; the proof idea is the order-free combination
+  above. DICTO 16 Dec: then to Fable to review and formalize.
