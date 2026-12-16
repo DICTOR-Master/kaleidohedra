@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Rule paper: outline, 16 December 2026</title>
+<link rel="stylesheet" href="../paper.css">
+<style>table{border-collapse:collapse;font-size:8.8pt;margin:3mm 0;width:100%} td,th{border-bottom:1px solid #ddd;padding:1mm 1.6mm;text-align:left;vertical-align:top} th{background:#f4efe4} tr{break-inside:avoid}
+.status{border:2px solid #a00;border-radius:2mm;padding:2mm 3mm;margin:3mm 0;font-size:9pt;color:#300;background:#fff6f6} p.hook{font-style:italic;color:#4a3f2a;border-left:2px solid #c9a24a;padding-left:3mm}</style>
+</head><body>
+<img class="watermark" src="../dicto-logo.png" alt="">
+<img class="logo" src="../dicto-logo.png" alt="DICTO">
+<h1>The rule paper<br><span style="font-size:0.72em;font-weight:normal">Outline of 16 December 2026, for DICTO's yes</span></h1>
+<div class="meta"><b>DICTO</b> (artist, Osaka, Japan)<br>PLAN, not for publication. Drafting with Claude (Anthropic).</div>
+<div class="status"><b>For DICTO's decision.</b> The title is DICTO's to choose; the working title below is only a placeholder. No release until the rule is proved (DICTO, 16 December). Numbers below are exact computations, bounded as stated; nothing is claimed beyond them. Prior art first (DICTO, 16 December).</div>
+<p class="hook">Two crystals built from the same tetrahedral bonds can count their neighbours identically, shell after shell, although their layers are stacked differently. Why, and when?</p>
+
+<h2>Working title (placeholder)</h2>
+<p>When do two stackings of diamond count alike? A rule for the atom counts, the rooms of the atoms, and their heptahedra.</p>
+
+<h2>Known, new, and the question (first paragraph)</h2>
+<table>
+<tr><th></th><th>content</th><th>source</th></tr>
+<tr><td>Known</td><td>Stackings of the diamond network as words in c and h (Jagodzinski); coordination sequences of their sites (O'Keeffe 1991 for SiC; the 1999 Θ-series paper); for close-packed SPHERES, the crystal ball is a stack of hexagons H(a, b), one side shrinking per layer, giving S(n) = fcc(n) + a<sub>−n</sub>b<sub>−n</sub> + a<sub>n</sub>b<sub>n</sub> (Conway and Sloane 1997, §4). The four atom cells and the hexagonal cell = DICTO's three-heptahedra solid (#131).</td><td>refs 1–5</td></tr>
+<tr><td>New</td><td>The rule for the tetrahedral networks (Theorem 1), the coincidence criterion (Theorem 2), every atom cell built from heptahedra of the bond tetrahedron (Theorem 3), the face-to-face tiling (Proposition 4), and the cell-contact sequences (Section 6): the Voronoi graphs that Conway and Sloane asked about for lattices, taken up for these networks.</td><td>this paper</td></tr>
+<tr><td>Question</td><td>When do two atoms in different stackings have the same atom counts at every distance?</td><td></td></tr>
+</table>
+
+<h2>Sections</h2>
+<table>
+<tr><th>§</th><th>content</th><th>status</th></tr>
+<tr><td>1</td><td>Stackings, layers, crossings. Each crossing of a bilayer moves the reachable sites by a triangle pointing one of two ways; an h (eclipsed, boat rings) turns the way, a c (staggered, chair rings) keeps it.</td><td>definitions</td></tr>
+<tr><td>2</td><td><b>Theorem 1 (the split rule).</b> The number of atoms of atomic layer j at distance n depends only on j, the atom's side of its vertical bond, and the unordered split {a, b} of the crossings between into the two ways. Proof idea: graph distance across the crossings is a combination of the crossings' triangle gauges that does not depend on their order (the tetrahedral version of Conway and Sloane's hexagons).</td><td>exact data: period ≤ 8, n ≤ 30, |j| ≤ 12: 116 keys, 0 inconsistent, no column carried by two splits. <b>Proof to write</b>; Lean target.</td></tr>
+<tr><td>3</td><td><b>Theorem 2 (when counts agree).</b> Two atoms have equal atom counts at every distance if and only if their split profiles agree, up to the mirror z ↦ −z. Examples: 4H hexagonal = 8H middle cubic = an 18R atom (A403005); chair/boat reading: two boats in a row act as two chairs.</td><td>exact data: period ≤ 12, n ≤ 60, 102 stackings, 2130 atom kinds: 10 222 = 10 222 pairs. "If" follows from Theorem 1; <b>"only if" to prove</b>.</td></tr>
+<tr><td>4</td><td><b>Theorem 3 (the rooms are heptahedra).</b> Every atom's cell lies in its bond tetrahedron; coned from the atom (four pieces) or from the vertical-bond midpoint (three pieces), with the top corner cut as the two letters say, it is a union of heptahedra. The 16-faced and 11-faced cells use #126 pieces; the 14- and 13-faced cells use heptahedra cut unevenly at one corner. The small pyramid on the top corner, volume = the two mixed cells' difference from the mean.</td><td>exact (corner bijection, all four cells). Prior art on the 16-I as four Conway–Torquato pieces to check.</td></tr>
+<tr><td>5</td><td><b>Proposition 4 (one tiling).</b> All the cells' heptahedra fill space face to face in every stacking.</td><td>exact for all words of period ≤ 6; general proof to write (follows from the cells' faces?)</td></tr>
+<tr><td>6</td><td><b>The cell-contact sequences</b> (Voronoi graphs; Conway and Sloane 1997, §5). Cubic 1, 16, 66, 156, 286, …; hexagonal 1, 11, 41, 95, 173, …; 4H vs 8H separated. They tell every two different stackings apart (period ≤ 6, 10 shells); the heptahedra's own contact counts nearly so (4 pairs agree to 7 shells). Full tables as the paper's data (Zenodo), the basis of later OEIS entries.</td><td>exact; c formula 20n² − 10n + 6 to prove; tables to extend (period ≤ 8)</td></tr>
+<tr><td>7</td><td>What is open: the heptahedra contact pairs; a cell-contact rule like Theorem 1; the forcing question (Book Eleven, Chapter 3).</td><td></td></tr>
+</table>
+
+<h2>References (checked 16 December)</h2>
+<ol style="font-size:9pt">
+<li>J. H. Conway, N. J. A. Sloane, Low-dimensional lattices VII: coordination sequences, Proc. R. Soc. Lond. A 453 (1997) 2369–2389 (read).</li>
+<li>M. O'Keeffe, Topological and geometrical characterization of sites in silicon carbide polytypes, Chem. Mater. 3 (1991) 332–335 (not seen).</li>
+<li>Differences in the atomic environment of nonequivalent sites in SiC-polytype structures, Phys. Solid State 41 (1999) 160–163 (abstract only).</li>
+<li>R. W. Grosse-Kunstleve, G. O. Brunner, N. J. A. Sloane, Algebraic description of coordination sequences and exact topological densities for zeolites, Acta Cryst. A 52 (1996).</li>
+<li>DICTO #126, #127, #131, #102; OEIS A403005, A008264, A005893.</li>
+</ol>
+
+<h2>Before drafting</h2>
+<p>(1) Proof of Theorem 1 written out (the order-free combination); (2) the "only if" of Theorem 2; (3) Fable: review and formalize Theorems 1–2 with the exact data (DICTO, 16 December), narrow remit; (4) prior art on the 16-I split; (5) OEIS only after the paper, a few entries plus perhaps one table entry, after DICTO asks the editors (agreed 16 December).</p>
+</body></html>
