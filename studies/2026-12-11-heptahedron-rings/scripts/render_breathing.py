@@ -45,8 +45,8 @@ for ax, (nsh, title, az, el) in zip(axs, ((0, 'one star and its four small tetra
         for k, P in enumerate(s): T += tris_of(P, CORE2 if k == 0 else GOLDC, fid); fid += 100
     for P in sm: T += tris_of(P, BLUE, fid); fid += 100
     ax.imshow(np.clip(render3d(T, View(az, el), 1000, 1000, ring_px=0.01, edge_px=1.6), 0, 1), interpolation='lanczos'); ax.axis('off'); ax.set_title(title, fontsize=9.5)
-fig.suptitle('Breathing pyrochlore 5 : 1 - TT-core stars (large, gold) and small tetrahedra (blue) sharing corners; an open framework', fontsize=11)
+fig.suptitle('Star Pyrochlore (DICTO): a breathing pyrochlore 5 : 1 - TT-core stars (large, gold) and small tetrahedra (blue) sharing corners; open framework', fontsize=11)
 if LOGO:
     lg = plt.imread(LOGO); ax2 = fig.add_axes([0.92, 0.02, 0.06, 0.06]); ax2.imshow(lg); ax2.axis('off')
-fig.savefig(os.path.join(OUT, 'breathing-pyrochlore-stars.png'), dpi=150, bbox_inches='tight')
+fig.savefig(os.path.join(OUT, 'star-pyrochlore.png'), dpi=150, bbox_inches='tight')
 print('FINAL ok' if shared and over == 0 and len(stars) == 13 and len(smalls) == 28 else 'FINAL FAIL')
