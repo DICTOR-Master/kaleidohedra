@@ -7,6 +7,7 @@ see-through). Exact geometry (Fractions / integers) from the study scripts, chec
   to   TO Star Pyrochlore 6:1: 13 TO-core stars + 28 small tetrahedra; 'fill': the 6 groove wedges per star.
   hex  hexagon pyrochlore of the truncated octet (TO-TT through hexagons), ratio 2:1: cells (TO, TT up, TT down); tetrahedra of the
        up half (around TOs and TT ups, hexagon centres) and of the down half; both halves = a stella octangula at every TO.
+  space the TT stars up and turned over fill space with small tetrahedra (the quarter cubic honeycomb grouped into stars).
   tri  triangle pyrochlore (CO-TT through triangles), ratio 5:4: cells (CO, TT up, TT down); tetrahedra of the two halves.
 Each piece: kind, corners (floats), faces (corner index lists, outward order), group centre (for Pull apart). With Claude (Anthropic)."""
 import itertools, json, math, os, sys
@@ -114,6 +115,33 @@ for key, kind, gon in (('hex', 'TO', 6), ('tri', 'CO', 3)):
     cl = [piece('cell' + a[0], a[2], a[1]) for a in ALL if a[0] in (kind, 'TTu', 'TTd') and max(map(abs, a[1])) <= RAD - 3]
     NET[key] = {'up': up, 'down': down, 'cells': cl}
 checks.append(('hex, tri: every tetrahedron regular, exactly (Fractions)', all(EXACT_REG) and len(EXACT_REG) > 300))
+# ---- space: the TT stars fill space with small tetrahedra (DICTO 16 Dec: "1 yes sort the six first"; heptahedron-rings
+# star_pair_exact.py tiling 1, the only one up to congruence; = the quarter cubic honeycomb grouped into stars): stars up (core,
+# limb), stars turned over (coreD, limbD), small tetrahedra; every body whose centre lies within RS of the origin.
+cwd2 = os.getcwd(); os.chdir(HR)
+nsS = {}; exec(open('render_tt_star.py').read().split('vTT = vol(TT)')[0], nsS)
+os.chdir(cwd2)
+TTs, limbS = nsS['TT'], nsS['limb']
+STARS = [TTs] + [limbS(i, 2) for i in range(4)]
+TETs = [tuple(Fr(x) for x in v) for v in [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]]
+negS = lambda P: [tuple(-x for x in p) for p in P]
+La, Lb, Lc, Ld, Le, Lf = 8, 4, 0, 20, 12, 4; BASIS = [(La, 0, 0), (Lb, Ld, 0), (Lc, Le, Lf)]
+BOD = [('up', STARS, (0, 0, 0)), ('down', [negS(P) for P in STARS], (2, 6, 2)), ('tet', [TETs], (6, 6, 2)), ('tet', [negS(TETs)], (4, 0, 0))]
+RS = 13; space = []; nbod = {'up': 0, 'down': 0, 'tet': 0}; vsum = Fr(0)
+for m in itertools.product(range(-6, 7), repeat=3):
+    v = tuple(sum(m[i] * BASIS[i][k] for i in range(3)) for k in range(3))
+    for kind, parts, t in BOD:
+        tt = tuple(v[k] + t[k] for k in range(3)); Ps = [tr(Q, tt) for Q in parts]
+        cen = [sum(float(p[k]) for Q in Ps for p in Q) / sum(len(Q) for Q in Ps) for k in range(3)]
+        if math.sqrt(sum(x * x for x in cen)) > RS: continue
+        nbod[kind] += 1; g = tuple(Fr(round(x * 1000), 1000) for x in cen)
+        for j, Q in enumerate(Ps):
+            k = 'small' if kind == 'tet' else ('core' if j == 0 else 'limb') + ('D' if kind == 'down' else '')
+            space.append(piece(k, Q, g)); vsum += vol(Q)
+checks.append(('space: per period 2 stars + 2 small tetrahedra fill the period exactly (952/3 x 2 + 8/3 x 2 = 640 = covolume)',
+               2 * sum(vol(P) for P in STARS) + 2 * vol(TETs) == La * Ld * Lf))
+checks.append((f'space: patch of {nbod["up"]} stars up, {nbod["down"]} turned over, {nbod["tet"]} small tetrahedra', nbod['up'] > 5 and nbod['down'] > 5))
+NET['space'] = {'base': space}
 for nm, ok in checks: print(('ok   ' if ok else 'FAIL ') + nm)
 meta = {k: {g: len(v) for g, v in d.items()} for k, d in NET.items()}
 with open(OUT, 'w') as f:
