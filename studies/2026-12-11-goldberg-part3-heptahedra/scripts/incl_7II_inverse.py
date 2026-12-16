@@ -52,7 +52,7 @@ def convex_ok(Z):
     return cv, par
 def true_res(T, Z):
     return X.true_check(T, [sp.Float(str(z.real), 60) + I*sp.Float(str(z.imag), 60) for z in Z])
-types = [int(x) for x in sys.argv[1].split(',')] if len(sys.argv) > 1 else [10, 11, 12, 13, 14, 15]
+types = ([int(x) for x in sys.argv[1].split(',')] if len(sys.argv) > 1 else [10, 11, 12, 13, 14, 15]) if __name__ == '__main__' else []
 for T in types:
     P, sl, extra = form(T)
     tvals = [sp.Rational(1, 5), sp.Rational(2, 5), sp.Rational(3, 5), sp.Rational(1, 3), sp.Rational(3, 4)]
@@ -100,4 +100,4 @@ for T in types:
             img = [mp.mpc(Sq[0, 0]*z.real + Sq[0, 1]*z.imag, Sq[1, 0]*z.real + Sq[1, 1]*z.imag) for z in Ql]
             print(f'  lab {lab}: ROOT t = {sp.N(x, 20)}: P\' convex, no parallel sides; TRUE type-{T} of P\' {sp.N(true_res(T, Z), 3)}; '
                   f'its image TRUE type 2 {sp.N(true_res(2, img), 3)} -> NEW inclined 7-II lean (to prove exactly)', flush=True)
-print('FINAL ok (inverse route done for types ' + ','.join(map(str, types)) + ')')
+if types: print('FINAL ok (inverse route done for types ' + ','.join(map(str, types)) + ')')

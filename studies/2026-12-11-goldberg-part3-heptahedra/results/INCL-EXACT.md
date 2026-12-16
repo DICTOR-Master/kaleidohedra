@@ -321,3 +321,10 @@ type T with S^-1 P' of type 2, decided by the type-2 lemma (Phi_L(P') = 0). Exac
   (metric G = I + k w w^T) with TRUE type-2 residual <= 2e-59: NEW space-filling inclined 7-II prisms whose cross-section is of type 10,
   12 or 13. Roots with negative t may be the same shapes as positive ones (half-angle beyond pi/2): to sort in the exact proof.
 - Type 11: running. Next: exact proof per root (exact factor of Phi, isolating interval, convexity certified), then Part III v2 text.
+- EXACT CERTIFICATE (incl_7II_inverse_cert.py, logs results/incl7II/cert_T.log): every root above isolated by an exact rational interval
+  of width < 1e-40 (sympy intervals on the exact factor of Phi_L), and on it, in 200-bit interval arithmetic: sides > 0, all ten corner
+  triples of one sign (convex), no two sides parallel. The normal form satisfies the type-T conditions identically; Phi_L = 0 exactly;
+  so by the type-2 lemma each is a lean. Since e^{ih} = (1+it)/(1-it), t and -1/t give the same pentagon: the negative roots repeat the
+  positive ones. DISTINCT NEW LEANS (one pentagon each): type 10 lab (0,1) h = 2 atan 0.48313557, lab (1,0) h = 2 atan 0.34849439;
+  type 12 lab (0,4) h = 72.9492673...°; type 13 lab (0,0) h = 56.25° EXACTLY (angles 112.5, 90, 112.5, 135, 90), lab (1,0) h = 49.8678...°,
+  lab (1,3) h = 55.3524...°. Type 11: one root so far (lab (0,2), t = 0.7744383...), search running.
