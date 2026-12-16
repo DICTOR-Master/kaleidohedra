@@ -3,7 +3,7 @@ Newton on (h1, h2) at 80 digits; at it the type-5 conditions F_i(q, r) are solve
 tilted solution (S != I) is checked on ALL conditions and by the TRUE type-5 conditions (incl_exact.true_check). Survey: a candidate
 with a tilted solution of true residual < 1e-20 is a member to be confirmed exactly; none means the candidate is spurious for the
 squeeze. With Claude (Anthropic). Solver (16 Dec rev.): the conditions have degree <= 4 in q and r, so all common solutions come from Res_q of each pair; control: a planted solution. Usage: incl_sown5_member.py c01.out h1 h2"""
-import sys, re, ast, time, itertools
+import sys, os, re, ast, time, itertools
 import mpmath as mp, sympy as sp
 mp.mp.dps = 80
 OUT, HF = sys.argv[1], sys.argv[2:4]
@@ -17,7 +17,8 @@ B1, B2 = sp.symbols('b1 b2')
 h = [sp.sympify(open(f).read().strip()) for f in HF]
 hf = [sp.lambdify((B1, B2), e, 'mpmath') for e in h]
 J = [[sp.lambdify((B1, B2), sp.diff(e, v), 'mpmath') for v in (B1, B2)] for e in h]
-Q = dict(C.labs)[(0, 1)]
+LAB = tuple(map(int, os.environ.get("LAB", "0,1").split(",")))   # labelling (env LAB, default (0,1))
+Q = dict(C.labs)[LAB]
 def allroots(c):
     n = len(c) - 1; M = mp.zeros(n)
     for j in range(n): M[0, j] = -c[j + 1] / c[0]
