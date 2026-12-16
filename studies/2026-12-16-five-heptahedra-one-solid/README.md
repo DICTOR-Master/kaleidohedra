@@ -437,3 +437,12 @@ So the crossover DOES give one common block set for all five (each solid is a un
 above the Dehn floor of 4. WARNING: the icosahedron count (5 cells) does not fit its symmetry; membership is by cell centroid only and
 the volume control (cells of each solid summing to its volume) is not yet in the script. Treat these numbers as unchecked until the
 control is added and passes.
+
+## EXACT: the cube from the 60 D cores and its golden rhombi (16 Dec; scripts/cores_exact.py, own Q(√5) arithmetic, FINAL ok;
+## results/cores_exact_2026-12-16.txt) — DICTO decision 16 Dec: exact checks in gaps, for the paper
+Cube |x_i| <= 2/3 inside the dodecahedron (vertices (±1,±1,±1), cyclic (0, ±1/φ, ±φ)); core = D piece ∩ cube. Exact volumes:
+  A: 12 x 8(√5 − 2)/81 (0.023315);  B: 24 x 4(3 − √5)/81 (0.037725);  C: 24 x 4/81 (0.049383);
+  sum = 64/27 = the cube's volume EXACTLY (control passed).
+Each face carries exactly the golden rhombus with vertices (±1/φ, 0), (0, ±1/φ²) (half-edge units); long diagonal along y on the
+x-faces, along z on the y-faces, along x on the z-faces: the cyclic (pyritohedral) turn. The float values recorded earlier are confirmed.
+Still to make exact: the outer parts as Scutoid-Frusta (outer_sf.py is float).

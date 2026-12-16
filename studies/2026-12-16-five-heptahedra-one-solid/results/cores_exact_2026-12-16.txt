@@ -1,0 +1,15 @@
+core volumes (exact):
+   12 x (-16/81 + 8/81√5)  (~0.023315)
+   24 x (4/27 + -4/81√5)  (~0.037725)
+   24 x 4/81  (~0.049383)
+sum of the 60 core volumes = 64/27 ; cube volume = 64/27: EQUAL
+A bases per cube face (half-edge units, the face's other two axes in order), golden rhombus (±1/φ, 0), (0, ±1/φ²):
+   face x0 = -2/3: [((1/2 + -1/2√5), 0), (0, (-3/2 + 1/2√5)), (0, (3/2 + -1/2√5)), ((-1/2 + 1/2√5), 0)]: golden rhombus, long diagonal along axis 1
+   face x0 = +2/3: [((1/2 + -1/2√5), 0), (0, (-3/2 + 1/2√5)), (0, (3/2 + -1/2√5)), ((-1/2 + 1/2√5), 0)]: golden rhombus, long diagonal along axis 1
+   face x1 = -2/3: [((-3/2 + 1/2√5), 0), (0, (1/2 + -1/2√5)), (0, (-1/2 + 1/2√5)), ((3/2 + -1/2√5), 0)]: golden rhombus, long diagonal along axis 2
+   face x1 = +2/3: [((-3/2 + 1/2√5), 0), (0, (1/2 + -1/2√5)), (0, (-1/2 + 1/2√5)), ((3/2 + -1/2√5), 0)]: golden rhombus, long diagonal along axis 2
+   face x2 = -2/3: [((1/2 + -1/2√5), 0), (0, (-3/2 + 1/2√5)), (0, (3/2 + -1/2√5)), ((-1/2 + 1/2√5), 0)]: golden rhombus, long diagonal along axis 0
+   face x2 = +2/3: [((1/2 + -1/2√5), 0), (0, (-3/2 + 1/2√5)), (0, (3/2 + -1/2√5)), ((-1/2 + 1/2√5), 0)]: golden rhombus, long diagonal along axis 0
+FINAL ok
+
+[exited with code 0]
