@@ -222,3 +222,7 @@ infimal convolution of the triangle gauges), so the count in a far layer should 
   n ≤ 40: 476 = 476; both differences 0. (The 164 of the hepta survey count the same coincidences over c/h words up to rotation only, so
   mirror pairs twice.) Full test period ≤ 12, n = 60: job rule-split. Bounded, not proved; the proof idea is the order-free combination
   above. DICTO 16 Dec: then to Fable to review and formalize.
+- Chair/boat reading of the split rule (DICTO 16 Dec "boat and chair?"): a c boundary is staggered (chair rings across it) and keeps the
+  way; an h boundary is eclipsed (boat rings) and turns it. The test asked above ("do the numbers of chair and boat rings fix the counts?")
+  is answered NO by key (e) (number of h = number of boat boundaries: 28 inconsistent); what fixes the counts is how many crossings point
+  each way, i.e. the parity of boats passed so far at each crossing: two boats in a row turn the way back.
