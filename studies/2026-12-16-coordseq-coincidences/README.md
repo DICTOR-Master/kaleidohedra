@@ -159,7 +159,9 @@ stackings differ in volume; only their mean is the volume per atom).
 
 **Render (16 Dec, DICTO "render the four heptahedra forming the 16 sided solid"):** figures/atom-cell-four-heptahedra.png (scripts/render_atom_cell.py, FINAL ok: pieces 2 each, cell 8, 12 triangles + 4 hexagons, each piece 7 faces).
 
-## The h atom cell IS the three-heptahedra solid (scripts/hcell_vs_three.py, results/hcell_vs_three_2026-12-16.txt, FINAL ok)
+**ALREADY PUBLISHED (found 16 Dec evening, my failure to check our own papers first):** the four cells, their dependence on two letters, their faces, corners and volumes are Theorem 1 of #131 (Four Cells Build Every Ice Stacking, 8 Dec, v2 9 Dec; ice oxygens = the diamond network). This job REPRODUCES #131 Theorem 1 independently; not new.
+
+## The h atom cell IS the three-heptahedra solid (= #131 Theorem 2, reproduced) (scripts/hcell_vs_three.py, results/hcell_vs_three_2026-12-16.txt, FINAL ok)
 DICTO 16 Dec: "similar to the three heptahedra solid we used in stackings". Exact: the 11-faced atom cell of an h atom (word h; 7
 triangles, 3 hexagons, a nine-gon, 15 corners) is congruent to the three-heptahedra solid of #127 Theorem 5 (the three heptahedra of
 the triangular bipyramid round one apex) scaled by 3/2: a bijection of the 15 corners preserving all 105 squared distances
@@ -168,6 +170,8 @@ the same tetrahedron as the four T-heptahedra of the c cell (16-I). So, at one s
 centre into four heptahedra; h atom (pure h) = a regular tetrahedron coned from the centre of one face into three heptahedra.**
 Prior art to check (the lonsdaleite Voronoi cell itself is classical; the heptahedra description is #127's piece). Next: the 13- and
 14-faced cells of mixed stackings in the same terms.
+
+**ALREADY PUBLISHED:** this is Theorem 2 of #131 (hexagonal-ice cell similar to the three-heptahedra solid, ratio 2/3, all 15 corners, exact_same.py there). Reproduced independently; not new.
 
 ## All four atom cells from heptahedra (scripts/cells_from_corners.py, results/cells_from_corners_2026-12-16.txt, FINAL ok)
 DICTO 16 Dec: "get on with finding a suitable heptahedra construction for the other two ... reverse engineer them ... how and where
@@ -187,6 +191,8 @@ Render of the h cell: figures/atom-cell-h-three-heptahedra.png (scripts/render_h
 result goes in the rule paper.
 
 Render of the 13- and 14-faced cells: figures/atom-cells-13-14-heptahedra.png (scripts/render_mixed_cells.py, FINAL ok: faces as the Voronoi cells, the N-corner pyramid volume 2/81 = 16-I minus 14 = 13 minus 11, every piece 7 faces).
+
+**Against #131 (published):** #131 Theorem 1 has the four cells and Theorem 2 the h cell = three-heptahedra solid; #131 says the other cells are not made of heptahedra by coning the CELL from its centre with #126 cuts (8/9 filled). New here (to be checked against prior art, Conway-Torquato [#127 ref 7] in particular for the 16-I = four T-heptahedra): every cell is a union of heptahedra coned from the BOND TETRAHEDRON (from the atom or from the vertical-bond midpoint), the two letters of #131 Theorem 1 deciding the N corner and the other three corners. Honest scope: in the 14- and 13-faced cells the pieces at N are heptahedra but NOT #126 pieces (their N corner is cut at 4/9 resp. 1/4 of the wall edge, not at a third); whether those pieces fill space alone is open.
 
 ## The heptahedra of all cells over a whole stacking (scripts/cellpieces_tiling.py; DICTO decision 2, 16 Dec)
 Pilot (words c, h, 3 shells): every cell's pieces have 7 faces and fill it exactly; the tiling of space by all the pieces is FACE-TO-FACE (1792 + 1344 contacts, all whole faces of both pieces, 0 partial, 0 overlaps). Full job cellpieces-tiling (all 23 words to period 6, 7 shells) running.
