@@ -1,0 +1,119 @@
+lab (0, 0): factor of degree 6, degrees {a2: 1, b1: 2, b2: 1, l: 3}; solved for a2 (degree 1)
+  1500 trials: {'not convex': 1464, 'ok': 34, 'degenerate': 2}
+  member (a2, b1, b2, l) = (52101/120940, -13/20, 63/20, 7/20)
+    conic F1 = -2187*(184918609*q**2 - 267603938*q*r - 267603938*q + 148352400*r**2 + 36566209)/146264836000
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = 1/5, r = 659123/3654000 + sqrt(1294648210729)/3654000 (= 0.491775886657), r - q^2 = 0.45177589: F1 = 0, F2 = 0; TRUE type-2 residual 7.7788e-62
+      direct: S = [[1, 1/5], [1/5, r]] applied to P, then labelling (0, 0): TRUE residual 7.7788e-62; parallel sides False
+  member (a2, b1, b2, l) = (-201/634, -3/5, 9/4, 7/20)
+    conic F1 = -147*(7013449*q**2 - 10711430*q*r - 10711430*q + 5405625*r**2 + 1607824)/401956000
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = 1/5, r = 34553/174375 + sqrt(2622232534)/174375 (= 0.491817858093), r - q^2 = 0.45181786: F1 = 0, F2 = 0; TRUE type-2 residual 3.1115e-61
+      direct: S = [[1, 1/5], [1/5, r]] applied to P, then labelling (0, 0): TRUE residual 3.1115e-61; parallel sides False
+  control (b) Groebner member test at the member: ['CURVE']; control (c) moved off (a2 + 1/7, status ok, Phi = 163581/2800000): []
+FINAL ok (lab (0, 0), 5 s)
+lab (0, 1): Phi = 0; F1 = -4*q*(r + 1)*(a2*l + a2 - b2*l + b2)*(b1*l - b1 + 2*l - 1); F2 = -2*l*q*(l - 1)*(q**2 - r)*(r + 1)*(2*a2*b1 + 3*a2 + b2)*(2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2)
+FINAL ok (control a)
+lab (0, 2): factor of degree 7, degrees {a2: 2, b1: 2, b2: 2, l: 3}; solved for a2 (degree 2)
+  grid b1 = i/60 (|b1| <= 3), l = j/60, b2 = 1, rational roots a2: {'not convex': 220, 'ok': 8}
+  1500 trials: {}
+  member (a2, b1, b2, l) = (1/3, -3/5, 1, 2/3)
+    conic F1 = -16*(68*q**2 - 75*q*r - 75*q + 50*r**2 + 18)/2025
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = 1/2, r = 3/8 + sqrt(305)/40 (= 0.811606229914), r - q^2 = 0.56160623: F1 = 0, F2 = 0; TRUE type-2 residual 3.8894e-62
+      direct: S = [[1, 1/2], [1/2, r]] applied to P, then labelling (0, 2): TRUE residual 3.8894e-62; parallel sides False
+  member (a2, b1, b2, l) = (1/4, -7/10, 1, 1/2)
+    conic F1 = -9*(87*q**2 - 100*q*r - 100*q + 75*r**2 + 12)/1600
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = 1/5, r = 2/15 + sqrt(439)/75 (= 0.412697691197), r - q^2 = 0.37269769: F1 = 0, F2 = 0; TRUE type-2 residual 0.0
+      direct: S = [[1, 1/5], [1/5, r]] applied to P, then labelling (0, 2): TRUE residual 0.0; parallel sides False
+  control (b) Groebner member test at the member: ['CURVE']; control (c) moved off (a2 + 1/7, status ok, Phi = 736/6615): []
+FINAL ok (lab (0, 2), 2 s)
+lab (0, 3): factor of degree 5, degrees {a2: 2, b1: 2, b2: 2, l: 2}; solved for a2 (degree 2)
+  grid b1 = i/60 (|b1| <= 3), l = j/60, b2 = 1, rational roots a2: {'not convex': 536, 'ok': 50, 'parallel': 2}
+  1500 trials: {}
+  member (a2, b1, b2, l) = (2/3, 0, 1, 3/4)
+    conic F1 = -(q**2 - 12*q*r - 12*q - 35*r**2 + 36)/18
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = 1/5, r = -6/175 + sqrt(29471)/175 (= 0.946692556293), r - q^2 = 0.90669256: F1 = 0, F2 = 0; TRUE type-2 residual 1.5558e-61
+      direct: S = [[1, 1/5], [1/5, r]] applied to P, then labelling (0, 3): TRUE residual 1.5558e-61; parallel sides False
+  member (a2, b1, b2, l) = (0, -1/2, 1, 1/6)
+    conic F1 = (4*q**2 - 3*q*r - 3*q + 4*r**2)/6
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = 1/5, r = 3/40 + sqrt(185)/40 (= 0.415036762718), r - q^2 = 0.37503676: F1 = 0, F2 = 0; TRUE type-2 residual 3.8894e-62
+      direct: S = [[1, 1/5], [1/5, r]] applied to P, then labelling (0, 3): TRUE residual 3.8894e-62; parallel sides False
+  control (b) Groebner member test at the member: ['CURVE']; control (c) moved off (a2 + 1/7, status ok, Phi = -2/49): []
+FINAL ok (lab (0, 3), 2 s)
+lab (0, 4): factor of degree 6, degrees {a2: 2, b1: 2, b2: 2, l: 2}; solved for a2 (degree 2)
+  grid b1 = i/60 (|b1| <= 3), l = j/60, b2 = 1, rational roots a2: {'not convex': 292, 'ok': 18, 'parallel': 64}
+  1500 trials: {}
+  member (a2, b1, b2, l) = (0, 2/5, 1, 2/3)
+    conic F1 = (227*q**2 + 210*q*r + 210*q + 200*r**2 + 27)/225
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = -1/5, r = 21/200 + sqrt(65)/40 (= 0.306556443707), r - q^2 = 0.26655644: F1 = 0, F2 = 0; TRUE type-2 residual 3.1115e-61
+      direct: S = [[1, -1/5], [-1/5, r]] applied to P, then labelling (0, 4): TRUE residual 3.1115e-61; parallel sides False
+  member (a2, b1, b2, l) = (0, 4/3, 1, 4/5)
+    conic F1 = (197*q**2 + 210*q*r + 210*q + 72*r**2 + 125)/75
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = -1, r = sqrt(329)/24 + 35/24 (= 2.21409821447), r - q^2 = 1.2140982: F1 = 0, F2 = 0; TRUE type-2 residual 7.7788e-62
+      direct: S = [[1, -1], [-1, r]] applied to P, then labelling (0, 4): TRUE residual 7.7788e-62; parallel sides False
+  control (b) Groebner member test at the member: ['CURVE']; control (c) moved off (a2 + 1/7, status not convex, Phi = 368/1225): []
+FINAL ok (lab (0, 4), 2 s)
+lab (1, 0): factor of degree 5, degrees {a2: 2, b1: 2, b2: 2, l: 1}; solved for l (degree 1)
+  1500 trials: {'not convex': 1349, 'ok': 111, 'degenerate': 40}
+  member (a2, b1, b2, l) = (1/2, -7/20, 31/20, 1802/2079)
+    conic F1 = 2*(4100230*q**2 + 6264874*q*r + 6264874*q + 1181831*r**2 + 2918399)/12006225
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = -1/2, r = 447491/337666 - sqrt(122004277799)/337666 (= 0.290819604197), r - q^2 = 0.040819604: F1 = 0, F2 = 0; TRUE type-2 residual 6.223e-61
+      direct: S = [[1, 1/2], [1/2, r]] applied to P, then labelling (1, 0): TRUE residual 6.223e-61; parallel sides False
+  member (a2, b1, b2, l) = (19/20, -2/5, 57/20, 187/208)
+    conic F1 = 1311*(4319*q**2 + 6560*q*r + 6560*q + 2527*r**2 + 1792)/4326400
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = -1/2, r = 1640/2527 + sqrt(14884991)/5054 (= 1.41236786276), r - q^2 = 1.1623679: F1 = 0, F2 = 0; TRUE type-2 residual 6.223e-61
+      direct: S = [[1, 1/2], [1/2, r]] applied to P, then labelling (1, 0): TRUE residual 6.223e-61; parallel sides False
+  control (b) Groebner member test at the member: ['CURVE']; control (c) moved off (l + 1/7, status not convex, Phi = -2099/161700): []
+FINAL ok (lab (1, 0), 5 s)
+lab (1, 1): factor of degree 7, degrees {a2: 2, b1: 2, b2: 2, l: 3}; solved for a2 (degree 2)
+  grid b1 = i/60 (|b1| <= 3), l = j/60, b2 = 1, rational roots a2: {'not convex': 333, 'ok': 5}
+  1500 trials: {}
+  member (a2, b1, b2, l) = (11/17, -1/3, 1, 2/3)
+    conic F1 = -28*(251*q**2 - 204*q*r - 204*q + 540*r**2 - 289)/7803
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = 1/5, r = 17/450 + sqrt(120199)/450 (= 0.808216165089), r - q^2 = 0.76821616: F1 = 0, F2 = 0; TRUE type-2 residual 1.5558e-61
+      direct: S = [[1, -1/5], [-1/5, r]] applied to P, then labelling (1, 1): TRUE residual 1.5558e-61; parallel sides False
+  member (a2, b1, b2, l) = (11/31, -7/10, 1, 3/10)
+    conic F1 = -9*(15578*q**2 - 775*q*r - 775*q + 17500*r**2 - 1922)/120125
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = 1/5, r = 31/7000 + 3*sqrt(18097)/1400 (= 0.292696622707), r - q^2 = 0.25269662: F1 = 0, F2 = 0; TRUE type-2 residual 3.1115e-61
+      direct: S = [[1, -1/5], [-1/5, r]] applied to P, then labelling (1, 1): TRUE residual 3.1115e-61; parallel sides False
+  control (b) Groebner member test at the member: ['CURVE']; control (c) moved off (a2 + 1/7, status ok, Phi = 4912/11907): []
+FINAL ok (lab (1, 1), 2 s)
+lab (1, 2): factor of degree 5, degrees {a2: 1, b1: 2, b2: 1, l: 2}; solved for a2 (degree 1)
+  1500 trials: {'not convex': 1179, 'ok': 319, 'parallel': 2}
+  member (a2, b1, b2, l) = (195/5008, 11/10, 13/4, 4/5)
+    conic F1 = 3*(7004185401*q**2 - 5134020060*q*r - 5134020060*q + 6464964025*r**2 + 539221376)/1959380000
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = 1/5, r = 31926/402025 + sqrt(248185999)/80405 (= 0.275345067040), r - q^2 = 0.23534507: F1 = 0, F2 = 0; TRUE type-2 residual 0.0
+      direct: S = [[1, -1/5], [-1/5, r]] applied to P, then labelling (1, 2): TRUE residual 0.0; parallel sides False
+  member (a2, b1, b2, l) = (4867/6742, 7/20, 31/20, 9/10)
+    conic F1 = 9*(37685834830*q**2 - 31242245966*q*r - 31242245966*q + 34288106171*r**2 + 3397728659)/454545640000
+    q = 0 line in the conic: False; (0, 1) on the conic (P itself type 2 in this labelling): False
+    lean q = 1/5, r = 279793/3070705 + 12*sqrt(3108945046)/3070705 (= 0.309013068917), r - q^2 = 0.26901307: F1 = 0, F2 = 0; TRUE type-2 residual 3.1115e-61
+      direct: S = [[1, -1/5], [-1/5, r]] applied to P, then labelling (1, 2): TRUE residual 3.1115e-61; parallel sides False
+  control (b) Groebner member test at the member: ['CURVE']; control (c) moved off (a2 + 1/7, status ok, Phi = 322677/153125): []
+FINAL ok (lab (1, 2), 4 s)
+lab (1, 3): no OTHER factor: every zero of Phi has three corners in line or two parallel sides: no lean
+FINAL ok (lab (1, 3), 1 s)
+lab (1, 4): factor of degree 1, degrees {a2: 0, b1: 0, b2: 0, l: 1}; solved for l (degree 1)
+  on the zero set l = 1/2: F1 = -q*(a2 - b2)*(b1 + 2)*(r + 1)  -> only q = 0 (leans along the axes), for every member of the set
+  1500 trials: {'ok': 371, 'not convex': 1121, 'parallel': 8}
+  member (a2, b1, b2, l) = (47/20, -4/5, 73/20, 1/2)
+    conic F1 = 39*q*(r + 1)/25
+    q = 0 line in the conic: True; (0, 1) on the conic (P itself type 2 in this labelling): True
+    leans: q = 0 only (along the axes, Proposition 4); nothing new
+  member (a2, b1, b2, l) = (27/10, -9/20, 22/5, 1/2)
+    conic F1 = 527*q*(r + 1)/200
+    q = 0 line in the conic: True; (0, 1) on the conic (P itself type 2 in this labelling): True
+    leans: q = 0 only (along the axes, Proposition 4); nothing new
+  control (b) Groebner member test at the member: []; control (c) moved off (l + 1/7, status ok, Phi = 662423/61250): []
+FINAL ok (lab (1, 4), 2 s)

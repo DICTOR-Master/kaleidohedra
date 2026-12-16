@@ -290,3 +290,21 @@ the sympy files). Part III v2 no longer held on this point.
   labelling, most meeting the convex region; l = 0 and l = 1 are degenerate (two corners coincide). Stage 2e (one level down) running.
   Where one condition vanishes identically on such a set, the members checked so far have two parallel sides (b2 = a2(-2b1-3): sides
   1,2 and 3,4; b1 = (1-2l)/(l-1) and a2 = b2(l-1)/(l+1): sides 2,4; a2 = b2(2b1l-2b1+4l-3)/(2b1l+4l+1): sides 1,4 and 2,3), so type 1, covered by 7-I.
+
+## Inclined 7-II off the glide axes, target type 2: NEW LEANS (Fable, 16 Dec 2026 night; scripts incl_7II_stage2f*.py, logs results/incl7II/stage2f_*)
+Structure lemma (proof in incl_7II_stage2f.py): for a convex ccw pentagon ABCDE with u = C - B, v = E - D not parallel, M the linear map
+swapping u and v: S(ABCDE) is type 2 iff G(u,u) = G(v,v) (G = S^T S) and M(A - B) = -t(C - D), t > 0; for convex P the sign is automatic.
+So P (without parallel sides) leans to type 2 in labelling L iff Phi_L(P) = det(W, C - D) = 0, W = det(u, A-B) u + det(A-B, v) v, and then
+the leans form the whole conic G(u,u) = G(v,v) in r > q^2 (a curve of leans). Checked against the polynomial conditions in all ten
+labellings (F1 = +-(G(u,u) - G(v,v)); det(u,v) F2 = (r - q^2)(Su.Su) Phi_L mod F1, exact). Convex region (all ten corner-triple
+determinants > 0) forces 0 < l < 1, a2 < b2, 2a2b1 + 3a2 + b2 > 0.
+- (0,1) own labelling: q = 0 only (Proposition 4). (1,3), (1,4): no lean (factors not convex or parallel sides; l = 1/2 gives q = 0 only).
+- (0,0), (0,2), (0,3), (0,4), (1,0), (1,1), (1,2): Phi_L has a factor (degree 5-7) meeting the convex region in a 3-dimensional set:
+  NEW space-filling inclined 7-II prisms (by Proposition 3), exact rational members for each, e.g. (0,2): (a2, b1, b2, l) =
+  (1/3, -3/5, 1, 2/3), q = 1/2, r = 3/8 + sqrt(305)/40 (rechecked by me: all ten determinants > 0, no parallel sides, type-2 polynomials
+  0 exactly, true conditions 4e-62, P itself not type 2 in that labelling). Controls: own labelling reproduces q(r + 1); members give
+  CURVE in the independent Groebner test; moved off the set they give nothing.
+- Correction to earlier stages: convex() in incl_7II_stage2.py tests only consecutive turns (admits pentagrams); stage 2f uses all ten.
+  The 3000-member sweep found nothing because these sets have measure zero.
+- Meaning: pairs of type-2 pentagons related by an off-axis squeeze (P type 2 in its own labelling, SP type 2 in another).
+- Open: closed description of each set in the convex region; stage 3 (targets 10-15) running.
