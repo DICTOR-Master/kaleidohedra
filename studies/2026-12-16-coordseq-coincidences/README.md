@@ -42,3 +42,11 @@ In #127's one-piece tilings, every pair of pieces sharing a whole hexagon (a bon
 4H 335 + 53 not convex (the non-convex pairs at the eclipsed h planes). Pieces share 1-4 hexagons, so these pairs do not tile on their
 own. Cubes from two heptahedra joined at the hexagon belong to the half-cube heptahedron (#136, piece = half cube, cell = cube).
 602-(12) is not in Goldberg's octahedra table (Part IV note).
+
+## Stacked heptahedra, full result (job hepta-contacts, FINAL ok; results/hepta_contacts_4H_8H_2026-12-16.txt)
+4H (545 pieces, 24 kinds) and 8H (929 pieces, 48 kinds), exact contacts, rules consistent and closed. The hexagon contacts give the atom
+sequences in both (control). The pieces whose atoms carry A403005 (1,4,12,24,42,66,96,...): FULL contact network
+4H: 1, 10, 38, 91, 178, 298, 452, 636, 854, 1099, 1376
+8H middle c: 1, 10, 33, 78, 153, 253, 384, 546, 739, 962, 1213
+All 144 atom-equal pairs: contact sequences DIFFERENT. The heptahedra see the difference that the atoms' bond counts hide (with the
+shell shapes above: the coincidence is in the bond graph only).

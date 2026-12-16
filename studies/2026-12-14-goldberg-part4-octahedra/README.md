@@ -111,3 +111,7 @@ then clarified: the Diamond walks = "what we are working on now: shell counts ac
 2026-12-16-coordseq-coincidences: the layer rule, a layer's count fixed by the h/c word between atom and layer; #127's one-piece
 heptahedron tilings of every stacking). Lead: read the rule as a way to find parent structures for the Platonic solids (which stacking
 words carry which solids, and whose cells Goldberg's parents are); to be restated with DICTO before work starts.
+- Full central-cut run (job p4-fractions, results/p4_fractions_2026-12-16.txt): TO/4 gives 8-XV (1232-1(10)); 8-XVI's formula 1214-28
+  already comes as a TO sixth (Goldberg's caption says 1/6 of 14-I); 8-XVII (1412-(12)) not by central cuts of the TO (his parent is the
+  "square honeycomb", to rebuild from his text). The prism fractions 8-XXIV, 8-XXV, 8-XXVII (as prism/6), 8-XXX are NOT central
+  cuts: Goldberg makes 8-XXIV..XXVI by slicing top and bottom off 7-XXVII..XXIX (Part III pieces) -> rebuild from those, next.
