@@ -105,3 +105,10 @@ pyrochlore idea (tetrahedra filling the gaps of truncated tetrahedra, as in the 
   STAGGERED (point reflection through the hexagon's centre; no eclipsed contact). That is the quarter cubic honeycomb (Föppl 1914; the
   all-c member of the heptahedra stacking family). So: the filling of space is KNOWN; what is new is the grouping of the quarter cubic
   honeycomb into congruent TT-core stars (two orientations) plus loose small tetrahedra.
+
+## The grooves in the tiling (DICTO 16 Dec: are the stars Vacuus-like, tetrahedra carved along their edges? scripts/tt_groove_fill.py, FINAL ok)
+Each TT star is the regular tetrahedron (volume 1000/3) less six grooves, each a small regular tetrahedron of volume 8/3 (tt_star_grooves.py).
+In the tiling the six grooves of a star are filled thus: 2 are exactly small tetrahedra of the tiling (same corners); each of the other 4 lies
+wholly inside one limb of a neighbouring star the RIGHT WAY UP (exact facet test), not at that limb's corners. The turned-over stars
+fill none of them. So the right-way-up stars interlock through each other's grooves; the turned-over stars and the other small
+tetrahedra fill what lies outside the stars' tetrahedra.

@@ -1,0 +1,11 @@
+groove 0: corners equal to a tiling piece: [('tet-', (-1, 0, 0))]; met by 1 pieces, volumes tet- 2.666667; sum 2.666666667 (8/3 = 2.666666667)
+groove 1: corners equal to a tiling piece: none; met by 1 pieces, volumes up limb 2.666667; sum 2.666666667 (8/3 = 2.666666667)
+groove 2: corners equal to a tiling piece: none; met by 1 pieces, volumes up limb 2.666667; sum 2.666666667 (8/3 = 2.666666667)
+groove 3: corners equal to a tiling piece: none; met by 1 pieces, volumes up limb 2.666667; sum 2.666666667 (8/3 = 2.666666667)
+groove 4: corners equal to a tiling piece: none; met by 1 pieces, volumes up limb 2.666667; sum 2.666666667 (8/3 = 2.666666667)
+groove 5: corners equal to a tiling piece: [('tet-', (0, 0, 0))]; met by 1 pieces, volumes tet- 2.666667; sum 2.666666667 (8/3 = 2.666666667)
+FINAL ok (every groove covered exactly)
+groove 1: inside the limb of the up star in cell (0, -1, 1) (exact); its corners are corners of that limb: False
+groove 2: inside the limb of the up star in cell (0, 1, -2) (exact); its corners are corners of that limb: False
+groove 3: inside the limb of the up star in cell (1, -1, 2) (exact); its corners are corners of that limb: False
+groove 4: inside the limb of the up star in cell (-1, 1, -1) (exact); its corners are corners of that limb: False
