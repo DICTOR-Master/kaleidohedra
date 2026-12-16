@@ -22,10 +22,15 @@ if METHOD == 'modstd':      # block order (eliminated variables first); exact Gr
               'ideal GB = modStd(I); ideal E; int k; int n = 0;\n'
               'for (k = 1; k <= ncols(GB); k++) { if (GB[k] != 0) { if (deg(GB[k], intvec(' + ','.join(['1'] * nel) + ',0,0)) == 0) { n++; E[n] = GB[k]; } } }\n'
               'print("BEGIN"); E; print("END"); quit;\n')
+elif METHOD == 'slim':      # 16 Dec: slimgb in the block order (lighter memory, different reduction strategy); exact over Q
+    script = ('option(redSB); ring R = 0, (' + vars_ + '), (dp(' + str(nel) + '), dp(2));\n' + ideal_I +
+              'ideal GB = slimgb(I); ideal E; int k; int n = 0;\n'
+              'for (k = 1; k <= ncols(GB); k++) { if (GB[k] != 0) { if (deg(GB[k], intvec(' + ','.join(['1'] * nel) + ',0,0)) == 0) { n++; E[n] = GB[k]; } } }\n'
+              'print("BEGIN"); E; print("END"); quit;\n')
 else:
     script = ('option(redSB); ring R = 0, (' + vars_ + '), dp;\n' + ideal_I + 'ideal E = eliminate(I, ' + prod + ');\n'
               'print("BEGIN"); E; print("END"); quit;\n')
-SING = [p for p in __import__('glob').glob('~/pyenv/lib/python3*/site-packages/sage_wheels/bin/Singular')][0]
+SING = [p for p in __import__('glob').glob(os.path.join(sys.prefix, 'lib/python3*/site-packages/sage_wheels/bin/Singular'))][0]
 t0 = time.time()
 out = subprocess.run([SING, '-q', '--no-tty'], input=script, capture_output=True, text=True).stdout
 body = out.split('BEGIN', 1)[1].split('END', 1)[0]

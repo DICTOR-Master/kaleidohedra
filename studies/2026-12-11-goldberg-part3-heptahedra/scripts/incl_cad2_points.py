@@ -14,9 +14,12 @@ def job(arg):
     import subprocess
     lab = f'{lb[0]},{lb[1]}'
     cmd = [sys.executable, '-u', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'incl_sing_elim.py'), str(C.FNO), str(T), lab] + (['own'] if os.environ.get('OWN') else [])
+    pr = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)   # own process group
     try:
-        out_ = subprocess.run(cmd, capture_output=True, text=True, timeout=int(os.environ.get('TMO', '3600'))).stdout
-    except subprocess.TimeoutExpired: return f'type {T} {lb}: TIMEOUT in the Singular elimination ({os.environ.get("TMO", "3600")} s): OPEN'
+        out_ = pr.communicate(timeout=int(os.environ.get('TMO', '3600')))[0]
+    except subprocess.TimeoutExpired:
+        import signal; os.killpg(pr.pid, signal.SIGKILL); pr.communicate()     # 16 Dec fix: kill Singular too (it was left orphaned)
+        return f'type {T} {lb}: TIMEOUT in the Singular elimination ({os.environ.get("TMO", "3600")} s): OPEN'
     gens = [sp.sympify(l[4:], locals={'b1': b1, 'b2': b2}) for l in out_.splitlines() if l.startswith('GEN ')]
     if not out_.strip() or not any(l.startswith('FAM') for l in out_.splitlines()): return f'type {T} {lb}: ERROR Singular gave no output: OPEN'
     if gens == [1] or any(g.is_number and g != 0 for g in gens): return f'type {T} {lb}: no member at all ({time.time()-t0:.0f} s)'

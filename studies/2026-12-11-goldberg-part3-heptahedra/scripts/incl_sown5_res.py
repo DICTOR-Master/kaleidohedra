@@ -42,6 +42,7 @@ for a, b in itertools.combinations(range(len(R1)), 2):
     h = sp.resultant(A_, B_, r)
     if h == 0: pr(f'  Res_r(R{a}, R{b}) = 0'); continue
     h = sp.expand(h)
+    open(f'h_{lab[0]}{lab[1]}_{a}{b}.txt', 'w').write(str(h))
     pr(f'  Res_r(R{a}, R{b}): degrees (b1, b2) ({sp.degree(h, b1)}, {sp.degree(h, b2)}), terms {len(sp.Add.make_args(h))}')
     H = h if H is None else sp.gcd(H, h)
     pr(f'  gcd so far: degrees ({sp.degree(H, b1)}, {sp.degree(H, b2)})')
