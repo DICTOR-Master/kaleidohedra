@@ -17,7 +17,7 @@ job, outcome). Size estimate (Fable, 16-17 Dec): ~1,200 elementary rational ineq
 | M3 | Window in Lean | the atoms within distance 3/2 of an atom of layer t are determined by e on t-3 .. t+3 (3 x 2 x 32 cases); reduction of `∀ e` to the 192 windows | DONE 17 Dec (reduction to 16 local cases, not 192 windows) |
 | M4 | Touching direction | generated Lean per window: each network neighbour has its witness point (linarith / norm_num on rationals) | DONE 17 Dec (all 16 cases) |
 | M5 | Non-touching direction | generated Lean per window: each other candidate excluded by its Farkas certificate (linear_combination) | DONE 17 Dec (all 16 cases) |
-| M6 | Assembly and gate | `neighbour_rule` proved; `#print axioms` standard; palomar_kcheck.sh FINAL ok; committed to the library | open: `neighbour_rule` proved and built 17 Dec, axioms standard; three-kernel gate and commit to the library NOT yet done |
+| M6 | Assembly and gate | `neighbour_rule` proved; `#print axioms` standard; palomar_kcheck.sh FINAL ok; committed to the library | DONE 17 Dec |
 | M7 | Paper and entry | rule paper Theorem 3 marked "in Lean"; Palomar entry packaging (Challenge/Solution, CLAIMS.md, scope sweep) | open |
 
 ## Log
@@ -53,3 +53,5 @@ job, outcome). Size estimate (Fable, 16-17 Dec): ~1,200 elementary rational ineq
   the doc lines of CellTouch / CellContact that say "not proved in Lean" then need their update (those five modules were
   not edited). The project lakefile got one new lean_lib entry (NeighbourRule, globs NeighbourRule.+). Nothing committed.
 - 17 Dec 2026 (Claude, verification): clean rebuild of NeighbourRule.Rule on the host ok; #print axioms StackingGeometry.neighbour_rule = [propext, Classical.choice, Quot.sound]; its statement is CellTouch's NeighbourRule (no redefinition in NeighbourRule/); scan: no sorry/native_decide/decide/axiom. Three-kernel gate launched as job nr-m6-gate.
+
+- 17 Dec 2026: M6 DONE. Job nr-m6-gate: export 147 MB (9 s), nanoda ok (11 s, 0.17 GB), con-ron accepted 19,272 declarations (19 s, 0.48 GB), FINAL ok. The 20 modules committed to the library (lib/NeighbourRule/). Left: M7 (rule paper Theorem 3 'in Lean'; stale 'not proved in Lean' doc lines of CellTouch/CellContact; Palomar entry packaging).
