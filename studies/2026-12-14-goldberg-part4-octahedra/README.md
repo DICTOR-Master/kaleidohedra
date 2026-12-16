@@ -200,3 +200,6 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   chiral (identity its only symmetry), and the column uses J and its mirror image (J' = J reflected in a horizontal plane); for
   H1 = H2 it is achiral. So this construction fills space with congruent copies only if mirror images count. SIXTEEN Part IV pieces
   exact. Next: 8-XXII, 8-XXIII (-1) in Q(sqrt3), the same way.
+- CONVENTION (checked 17 Dec): Part III's Theorem 1 tilings use "isometric images" (mirror images allowed), and Goldberg's text never
+  restricts to rotations. So 8-VI-0 (scalene), 8-XXI, 8-XXI-1 fill space by the series' convention; the paper should add one sentence
+  per piece saying the tiling uses both hands (found exactly here), as a remark, not a restriction.
