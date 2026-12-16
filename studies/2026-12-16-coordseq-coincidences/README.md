@@ -196,3 +196,14 @@ Render of the 13- and 14-faced cells: figures/atom-cells-13-14-heptahedra.png (s
 
 ## The heptahedra of all cells over a whole stacking (scripts/cellpieces_tiling.py; DICTO decision 2, 16 Dec)
 Pilot (words c, h, 3 shells): every cell's pieces have 7 faces and fill it exactly; the tiling of space by all the pieces is FACE-TO-FACE (1792 + 1344 contacts, all whole faces of both pieces, 0 partial, 0 overlaps). Full job cellpieces-tiling (all 23 words to period 6, 7 shells) running.
+
+## Cell-contact counts, exact (job cellcontact-counts, FINAL ok; results/cellcontact_counts_p6_K10_2026-12-16.txt) — NOTES
+DICTO 16 Dec: "probably at least notes". Atoms joined when their Voronoi cells share a face; shells to n = 10; all 23 words to period 6,
+212 atom kinds. Controls: bond faces alone give the atom counts (c: 1, 4, 12, 24, 42, 64, … A005893); c's cells as the survey.
+- c: 1, 16, 66, 156, 286, 456, 666, 916, 1206, 1536, 1906 (fits 20n² − 10n + 6 for n ≥ 1 to n = 10; not proved). h: 1, 11, 41, 95,
+  173, 275, 401, … Neither in the OEIS (searched 16 Dec).
+- 106 distinct sequences. **Shared between different words: only the pair cchchh / cchhch** (12 sequences), which are one word read
+  backwards (cchchh reversed is hhchcc, a rotation of cchhch): the mirror z ↦ −z carries one crystal onto the other, so they are the same
+  crystal and must agree. So, to period 6 and 10 shells, **the cell-contact counts tell every two different stackings apart**, where the
+  atom counts merge 164 pairs of atom kinds. Bounded (period ≤ 6, n ≤ 10): not a proof. This does not yet give the rule for WHEN atom
+  counts agree.
