@@ -238,3 +238,5 @@ FACE-TO-FACE in every stacking** (0 partial contacts, 0 overlaps). 89 distinct p
 of which 9 are the mirror pair cchchh/cchhch and 4 are NOT mirror pairs (cccch/ccccch 2, ccchh/cccchh 1, cchh/cchhhh 1) at 7 shells —
 the piece contacts separate less than the cell contacts (which separate every non-mirror pair to 10 shells); whether these 4 part
 further out is open.
+
+DICTO 16 Dec: the sequence families go into the rule paper as notes first (its table); OEIS entries only later, on his word.
