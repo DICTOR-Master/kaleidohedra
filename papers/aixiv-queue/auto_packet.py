@@ -29,8 +29,9 @@ open(f'{P}/{pdfs[0]["key"]}', 'wb').write(data)
 leanrepos = [u for u in repos if 'lean' in u.split('github.com/')[1].split('/')[1].lower()]
 lean = bool(leanrepos)                     # Lean claimed only when a linked repository is a Lean repository
 repos = leanrepos + [u for u in repos if u not in leanrepos]
-f = {'title': m['title'], 'authors': 'DICTO', 'abstract': ab, 'primary_category': json.loads(e['categories'].replace("'", '"'))[0],
-     'categories': json.loads(e['categories'].replace("'", '"')), 'license': 'CC BY-SA 4.0', 'ai_contribution': 'ai-derived',
+cats = e['categories'] if isinstance(e['categories'], list) else json.loads(e['categories'].replace("'", '"'))   # 16 Dec: the queue now stores lists
+f = {'title': m['title'], 'authors': 'DICTO', 'abstract': ab, 'primary_category': cats[0],
+     'categories': cats, 'license': 'CC BY-SA 4.0', 'ai_contribution': 'ai-derived',
      'ai_models': 'Claude Code (Opus)',
      'ai_statement': "DICTO directed the work: the questions, the constructions he proposed and the names are his. Proofs, exact computations" + (", the Lean formalisation" if lean else "") + " and drafting were done with Claude (Anthropic). Results due to others are credited in the paper.",
      'process_summary': f"DICTO posed the questions; the results were computed exactly and checked as described in the paper{' and in part machine-checked in Lean 4' if lean else ''}. Published on Zenodo {m.get('publication_date', '')}.",
