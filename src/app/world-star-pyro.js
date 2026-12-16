@@ -6,6 +6,8 @@
 //        small cages (see-through) that with the stars and small tetrahedra fill space exactly.
 //   to   TO Star Pyrochlore: stars of a truncated octahedron core and four heptahedra, 6 : 1. Fill the grooves: six wedges.
 //   hex  the hexagon pyrochlore of the truncated octet (TO and TT through hexagons), 2 : 1;
+//   space the TT stars, up (gold) and turned over (amber), fill space with the small tetrahedra (blue): the quarter cubic
+//        honeycomb grouped into stars (k-research heptahedron-rings star_pair_exact.py, exact; Föppl 1914).
 //   tri  the triangle pyrochlore (CO and TT through triangles), 5 : 4. Each shown half at a time (DICTO: "could show half the
 //        network at a time"): the up half, the down half, or both (both: a stella octangula at every truncated octahedron),
 //        the cells see-through behind.
@@ -20,10 +22,10 @@ import { getSettings, onSettingsChange } from './settings.js';
 import { addPanelMinimiser } from './panel-minimiser.js';
 import { storageKey } from './site.js';
 
-export const STAR_PYRO_NETS = ['tt', 'to', 'hex', 'tri'];
+export const STAR_PYRO_NETS = ['tt', 'to', 'hex', 'tri', 'space'];
 export const STAR_PYRO_HALVES = ['up', 'down', 'both'];
 // stars gold, small tetrahedra blue (D3); the grooves' fill a deeper gold; cages and cells see-through
-export const STAR_PYRO_COLOURS = { core: 0xf2b632, coreTO: 0xf2b632, limb: 0xffd36e, small: 0x3f8fe0, groove: 0xc98a1c, wedge: 0xc98a1c,
+export const STAR_PYRO_COLOURS = { core: 0xf2b632, coreTO: 0xf2b632, limb: 0xffd36e, coreD: 0xc97f1e, limbD: 0xe09a3a, small: 0x3f8fe0, groove: 0xc98a1c, wedge: 0xc98a1c,
   pyroK: 0xffc857, pyroT: 0x3f8fe0, cageL: 0xb8c4d6, cageS: 0x7fd1c4, cellTO: 0xd2b27a, cellCO: 0xeee6d0, cellTTu: 0x8a9bb0, cellTTd: 0x8a9bb0 };
 const GLASS_KINDS = new Set(['cageL', 'cageS', 'cellTO', 'cellCO', 'cellTTu', 'cellTTd']);
 const GLASS = 0.22, EDGE = 0x0b1220, GLASS_EDGE = 0xe8eefc;
@@ -37,7 +39,9 @@ const dist2 = (a, b) => (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 + (a[2] - b[2]) 
 export function starPyroPieces(v) {
   const N = DATA[v.net];
   let pieces;
-  if (v.net === 'tt' || v.net === 'to') {
+  if (v.net === 'space') {
+    pieces = N.base;
+  } else if (v.net === 'tt' || v.net === 'to') {
     pieces = [...N.base, ...(v.fill ? N.fill : []), ...(v.net === 'tt' && v.cages ? N.cages : [])];
     if (v.one) {
       // the middle star, its four small tetrahedra and (filled) its grooves; with cages, the eight cages round it
@@ -162,7 +166,7 @@ export function createStarPyroWorld({ scene, fitView = () => {} }) {
     panel.querySelectorAll('[data-sp-net]').forEach((b) => { b.textContent = t(`starPyro.net.${b.dataset.spNet}`, L); press(b, b.dataset.spNet === view.net); });
     panel.querySelector('.sp-caption').textContent = t(`starPyro.caption.${view.net}`, L);
     panel.querySelector('.sp-star-row').hidden = !isStar();
-    panel.querySelector('.sp-half-row').hidden = isStar();
+    panel.querySelector('.sp-half-row').hidden = isStar() || view.net === 'space';
     fillBtn.textContent = t('starPyro.fill', L); press(fillBtn, view.fill);
     cagesBtn.textContent = t('starPyro.cages', L); press(cagesBtn, view.cages); cagesBtn.hidden = view.net !== 'tt';
     oneBtn.textContent = t('starPyro.one', L); press(oneBtn, view.one);
