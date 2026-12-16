@@ -1,0 +1,250 @@
+hc: 545 pieces, 8 core classes, 52 voids checked; takers per void {4: 52}
+   valid hand-overs: 10000 of 4^8 (the #127 tiling itself is among them: control)
+PROGRESS 0.000 hc hand-over 1 of 61
+   choice (1, 3, 0, 2, 1, 0, 3, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 94, 183, 300, 451], [1, 10, 42, 102, 195, 314, 465]]
+PROGRESS 0.016 hc hand-over 2 of 61
+   choice (0, 0, 3, 1, 2, 3, 0, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 90, 176, 291, 432], [1, 9, 37, 97, 187, 300, 443], [1, 10, 42, 102, 191, 307, 452], [1, 10, 44, 107, 197, 313, 460]]
+PROGRESS 0.033 hc hand-over 3 of 61
+   choice (3, 1, 3, 0, 3, 0, 2, 0): consistent True; contacts per piece [7, 9]; A403005 pieces contact sequences [[1, 7, 20, 50, 105, 188, 295], [1, 9, 36, 81, 149, 245, 351]]
+PROGRESS 0.049 hc hand-over 4 of 61
+   choice (3, 0, 3, 1, 3, 3, 2, 3): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 78, 159, 276, 425], [1, 9, 36, 84, 162, 280, 428], [1, 10, 43, 103, 190, 306, 449], [1, 10, 44, 109, 202, 315, 459]]
+PROGRESS 0.066 hc hand-over 5 of 61
+   choice (0, 1, 3, 1, 1, 3, 2, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 102, 196, 316, 475], [1, 10, 42, 106, 201, 319, 466], [1, 10, 42, 106, 201, 325, 477], [1, 10, 44, 108, 201, 319, 470]]
+PROGRESS 0.082 hc hand-over 6 of 61
+   choice (0, 0, 2, 0, 2, 3, 3, 0): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 76, 154, 260, 402], [1, 9, 36, 85, 161, 276, 412], [1, 10, 42, 105, 195, 307, 445], [1, 10, 43, 100, 186, 298, 440]]
+PROGRESS 0.098 hc hand-over 7 of 61
+   choice (0, 0, 2, 2, 0, 3, 0, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 94, 185, 303, 449], [1, 10, 42, 102, 193, 311, 462], [1, 10, 42, 106, 199, 317, 464], [1, 10, 44, 108, 200, 319, 467]]
+PROGRESS 0.115 hc hand-over 8 of 61
+   choice (1, 1, 2, 2, 0, 3, 3, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 104, 195, 316, 471], [1, 10, 42, 104, 198, 318, 471], [1, 10, 42, 104, 198, 319, 470], [1, 10, 44, 110, 204, 325, 477]]
+PROGRESS 0.131 hc hand-over 9 of 61
+   choice (1, 0, 1, 2, 2, 0, 1, 3): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 77, 155, 264, 410], [1, 9, 38, 90, 170, 290, 438], [1, 10, 41, 100, 182, 295, 440], [1, 10, 42, 103, 195, 309, 454]]
+PROGRESS 0.148 hc hand-over 10 of 61
+   choice (2, 0, 3, 1, 1, 0, 2, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 31, 78, 154, 257, 390], [1, 9, 35, 87, 169, 276, 415], [1, 10, 42, 98, 184, 299, 441], [1, 10, 42, 103, 193, 308, 448]]
+PROGRESS 0.164 hc hand-over 11 of 61
+   choice (1, 0, 3, 1, 2, 0, 2, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 85, 160, 263, 394], [1, 9, 35, 87, 165, 270, 404]]
+PROGRESS 0.180 hc hand-over 12 of 61
+   choice (1, 2, 1, 1, 2, 2, 1, 3): consistent True; contacts per piece [7, 9]; A403005 pieces contact sequences [[1, 7, 20, 52, 109, 202, 313], [1, 9, 38, 85, 159, 257, 369]]
+PROGRESS 0.197 hc hand-over 13 of 61
+   choice (1, 2, 3, 3, 0, 2, 3, 2): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 75, 150, 250, 391], [1, 9, 36, 85, 161, 276, 412], [1, 10, 41, 97, 179, 287, 429], [1, 10, 42, 105, 195, 307, 445]]
+PROGRESS 0.213 hc hand-over 14 of 61
+   choice (2, 0, 0, 3, 2, 0, 3, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 91, 178, 294, 441], [1, 10, 42, 103, 193, 312, 457]]
+PROGRESS 0.230 hc hand-over 15 of 61
+   choice (0, 1, 0, 2, 0, 1, 0, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 88, 168, 274, 408]]
+PROGRESS 0.246 hc hand-over 16 of 61
+   choice (1, 3, 0, 0, 2, 1, 3, 0): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 78, 158, 273, 422], [1, 9, 38, 89, 170, 290, 436], [1, 10, 42, 103, 195, 308, 451], [1, 10, 43, 102, 190, 307, 451]]
+PROGRESS 0.262 hc hand-over 17 of 61
+   choice (1, 2, 0, 1, 0, 2, 2, 3): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 75, 146, 250, 386], [1, 9, 35, 87, 166, 265, 392], [1, 9, 36, 87, 163, 266, 393], [1, 9, 38, 87, 160, 269, 405]]
+PROGRESS 0.279 hc hand-over 18 of 61
+   choice (2, 3, 3, 0, 2, 0, 0, 0): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 72, 137, 224, 349], [1, 9, 34, 84, 156, 252, 373], [1, 9, 35, 87, 167, 266, 392], [1, 9, 36, 83, 149, 251, 377]]
+PROGRESS 0.295 hc hand-over 19 of 61
+   choice (0, 2, 3, 1, 1, 2, 3, 3): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 75, 150, 248, 387], [1, 9, 36, 85, 159, 274, 410], [1, 10, 41, 97, 177, 285, 427], [1, 10, 42, 105, 195, 307, 445]]
+PROGRESS 0.311 hc hand-over 20 of 61
+   choice (2, 0, 0, 3, 0, 0, 3, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 92, 180, 297, 438], [1, 9, 37, 95, 185, 299, 445], [1, 10, 38, 94, 182, 298, 445], [1, 10, 44, 105, 193, 311, 461]]
+PROGRESS 0.328 hc hand-over 21 of 61
+   choice (0, 1, 3, 3, 1, 1, 3, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 105, 203, 337, 510], [1, 10, 42, 108, 208, 340, 512], [1, 10, 42, 109, 208, 334, 501], [1, 10, 44, 110, 207, 337, 504]]
+PROGRESS 0.344 hc hand-over 22 of 61
+   choice (0, 1, 2, 3, 0, 3, 2, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 31, 78, 156, 261, 399], [1, 9, 35, 88, 174, 287, 427], [1, 10, 38, 89, 171, 287, 434], [1, 10, 38, 91, 177, 295, 442]]
+PROGRESS 0.361 hc hand-over 23 of 61
+   choice (3, 3, 0, 0, 3, 0, 3, 0): consistent True; contacts per piece [7, 9]; A403005 pieces contact sequences [[1, 7, 20, 50, 103, 191, 297], [1, 9, 36, 79, 148, 241, 349]]
+PROGRESS 0.377 hc hand-over 24 of 61
+   choice (2, 0, 0, 1, 1, 1, 2, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 104, 201, 326, 491], [1, 10, 42, 105, 201, 330, 491], [1, 10, 44, 110, 206, 328, 486], [1, 10, 44, 111, 206, 327, 487]]
+PROGRESS 0.393 hc hand-over 25 of 61
+   choice (1, 3, 2, 3, 2, 3, 3, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 90, 177, 286, 423], [1, 9, 35, 93, 177, 287, 426], [1, 10, 42, 104, 194, 310, 451], [1, 10, 44, 105, 194, 310, 453]]
+PROGRESS 0.410 hc hand-over 26 of 61
+   choice (0, 0, 1, 3, 2, 1, 1, 1): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 76, 153, 267, 416], [1, 9, 36, 82, 157, 273, 421], [1, 10, 42, 103, 195, 306, 447], [1, 10, 43, 103, 191, 306, 446]]
+PROGRESS 0.426 hc hand-over 27 of 61
+   choice (2, 1, 3, 3, 1, 0, 3, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 100, 195, 317, 478], [1, 10, 42, 103, 197, 314, 465], [1, 10, 42, 105, 200, 319, 466], [1, 10, 42, 106, 201, 328, 484]]
+PROGRESS 0.443 hc hand-over 28 of 61
+   choice (0, 3, 3, 2, 2, 0, 3, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 94, 184, 306, 460], [1, 9, 37, 95, 186, 305, 459], [1, 10, 42, 101, 191, 314, 473], [1, 10, 42, 106, 197, 319, 478]]
+PROGRESS 0.459 hc hand-over 29 of 61
+   choice (3, 3, 3, 1, 3, 3, 3, 3): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 76, 156, 271, 420], [1, 9, 36, 87, 167, 286, 432], [1, 10, 42, 105, 198, 310, 449], [1, 10, 43, 102, 189, 302, 443]]
+PROGRESS 0.475 hc hand-over 30 of 61
+   choice (2, 0, 0, 1, 2, 3, 3, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 89, 171, 285, 427], [1, 10, 42, 103, 195, 312, 455]]
+PROGRESS 0.492 hc hand-over 31 of 61
+   choice (2, 0, 0, 2, 2, 1, 2, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 89, 179, 301, 459], [1, 9, 35, 95, 187, 310, 467], [1, 10, 42, 106, 198, 322, 485], [1, 10, 44, 108, 200, 325, 488]]
+PROGRESS 0.508 hc hand-over 32 of 61
+   choice (1, 1, 3, 1, 2, 3, 3, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 88, 177, 299, 456], [1, 9, 35, 95, 188, 311, 469], [1, 10, 42, 105, 197, 321, 484], [1, 10, 44, 108, 200, 325, 488]]
+PROGRESS 0.525 hc hand-over 33 of 61
+   choice (0, 2, 1, 0, 1, 2, 1, 0): consistent True; contacts per piece [7, 9]; A403005 pieces contact sequences [[1, 7, 18, 43, 99, 183, 272], [1, 7, 20, 51, 100, 183, 296], [1, 7, 25, 59, 129, 227, 331], [1, 9, 37, 80, 151, 246, 348]]
+PROGRESS 0.541 hc hand-over 34 of 61
+   choice (2, 3, 0, 2, 2, 3, 3, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 93, 188, 310, 459], [1, 10, 42, 101, 196, 317, 467], [1, 10, 42, 104, 197, 315, 465], [1, 10, 42, 106, 199, 318, 468]]
+PROGRESS 0.557 hc hand-over 35 of 61
+   choice (0, 2, 2, 3, 1, 2, 2, 1): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 74, 141, 239, 373], [1, 9, 34, 86, 162, 263, 386], [1, 9, 36, 81, 151, 259, 395], [1, 9, 37, 91, 174, 276, 407]]
+PROGRESS 0.574 hc hand-over 36 of 61
+   choice (1, 1, 1, 1, 0, 3, 1, 2): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 76, 154, 260, 402], [1, 9, 36, 85, 160, 274, 410], [1, 10, 42, 105, 195, 310, 447], [1, 10, 43, 100, 187, 298, 440]]
+PROGRESS 0.590 hc hand-over 37 of 61
+   choice (0, 1, 3, 1, 1, 0, 0, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 37, 97, 184, 299, 438], [1, 9, 37, 97, 188, 299, 441], [1, 10, 42, 102, 191, 306, 448], [1, 10, 44, 108, 198, 313, 457]]
+PROGRESS 0.607 hc hand-over 38 of 61
+   choice (1, 1, 0, 3, 1, 0, 0, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 95, 188, 313, 467], [1, 10, 42, 106, 201, 322, 481], [1, 10, 42, 106, 201, 330, 486], [1, 10, 44, 107, 205, 329, 491]]
+PROGRESS 0.623 hc hand-over 39 of 61
+   choice (2, 0, 0, 1, 1, 1, 2, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 104, 198, 320, 481], [1, 10, 42, 104, 199, 323, 480], [1, 10, 42, 104, 200, 323, 481], [1, 10, 44, 110, 205, 328, 489]]
+PROGRESS 0.639 hc hand-over 40 of 61
+   choice (2, 3, 2, 2, 0, 3, 2, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 108, 206, 339, 509], [1, 10, 42, 108, 207, 339, 507], [1, 10, 42, 108, 208, 338, 507], [1, 10, 44, 110, 207, 340, 510]]
+PROGRESS 0.656 hc hand-over 41 of 61
+   choice (0, 1, 0, 1, 1, 3, 3, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 105, 202, 329, 489], [1, 10, 44, 110, 206, 330, 484], [1, 10, 44, 110, 208, 334, 497], [1, 10, 44, 111, 208, 328, 485]]
+PROGRESS 0.672 hc hand-over 42 of 61
+   choice (1, 1, 2, 0, 1, 1, 0, 0): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 72, 138, 231, 356], [1, 9, 34, 84, 155, 252, 375], [1, 9, 35, 84, 161, 259, 384], [1, 9, 36, 84, 154, 259, 393]]
+PROGRESS 0.689 hc hand-over 43 of 61
+   choice (1, 0, 1, 3, 1, 1, 1, 3): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 76, 156, 271, 420], [1, 9, 36, 87, 167, 286, 432], [1, 10, 42, 107, 200, 313, 456], [1, 10, 43, 102, 189, 304, 448]]
+PROGRESS 0.705 hc hand-over 44 of 61
+   choice (2, 1, 0, 2, 1, 0, 0, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 102, 200, 325, 489], [1, 10, 42, 106, 204, 332, 493], [1, 10, 42, 109, 204, 332, 495], [1, 10, 44, 109, 209, 335, 495]]
+PROGRESS 0.721 hc hand-over 45 of 61
+   choice (1, 1, 3, 1, 2, 1, 2, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 90, 174, 284, 419], [1, 9, 35, 90, 176, 286, 423], [1, 10, 38, 89, 171, 285, 427], [1, 10, 42, 101, 189, 306, 448]]
+PROGRESS 0.738 hc hand-over 46 of 61
+   choice (2, 1, 0, 2, 1, 0, 3, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 103, 200, 321, 476], [1, 10, 42, 104, 201, 319, 469], [1, 10, 42, 105, 201, 322, 471], [1, 10, 44, 110, 205, 331, 485]]
+PROGRESS 0.754 hc hand-over 47 of 61
+   choice (1, 0, 0, 3, 1, 1, 3, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 105, 199, 328, 487], [1, 10, 42, 105, 201, 325, 488]]
+PROGRESS 0.770 hc hand-over 48 of 61
+   choice (0, 0, 2, 2, 2, 3, 2, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 109, 208, 340, 511], [1, 10, 44, 109, 209, 341, 512]]
+PROGRESS 0.787 hc hand-over 49 of 61
+   choice (1, 1, 0, 3, 1, 3, 0, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 87, 177, 301, 460], [1, 9, 35, 94, 187, 312, 471], [1, 10, 42, 104, 196, 321, 481], [1, 10, 42, 105, 197, 322, 482]]
+PROGRESS 0.803 hc hand-over 50 of 61
+   choice (0, 3, 2, 2, 1, 1, 0, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 90, 174, 283, 418], [1, 9, 35, 90, 174, 284, 418], [1, 9, 37, 92, 174, 283, 420], [1, 9, 37, 92, 176, 286, 422]]
+PROGRESS 0.820 hc hand-over 51 of 61
+   choice (3, 1, 0, 3, 3, 0, 0, 3): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 75, 153, 262, 408], [1, 9, 36, 88, 168, 288, 436], [1, 10, 41, 100, 184, 297, 445], [1, 10, 44, 109, 202, 320, 468]]
+PROGRESS 0.836 hc hand-over 52 of 61
+   choice (3, 3, 2, 2, 3, 3, 0, 1): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 76, 154, 260, 402], [1, 9, 36, 85, 160, 274, 410], [1, 10, 38, 95, 183, 295, 433], [1, 10, 43, 100, 185, 296, 438]]
+PROGRESS 0.852 hc hand-over 53 of 61
+   choice (1, 1, 0, 1, 2, 0, 2, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 90, 175, 285, 421], [1, 10, 42, 101, 189, 305, 447]]
+PROGRESS 0.869 hc hand-over 54 of 61
+   choice (1, 0, 3, 1, 0, 3, 3, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 96, 189, 311, 466], [1, 10, 42, 104, 198, 319, 476], [1, 10, 42, 106, 200, 326, 477], [1, 10, 44, 108, 200, 322, 480]]
+PROGRESS 0.885 hc hand-over 55 of 61
+   choice (2, 1, 1, 2, 2, 1, 1, 2): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 72, 139, 235, 367], [1, 9, 34, 82, 154, 252, 371], [1, 9, 35, 87, 166, 265, 394], [1, 9, 36, 85, 158, 267, 403]]
+PROGRESS 0.902 hc hand-over 56 of 61
+   choice (1, 0, 0, 3, 0, 3, 0, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 35, 85, 165, 278, 422], [1, 9, 35, 91, 177, 291, 435]]
+PROGRESS 0.918 hc hand-over 57 of 61
+PROGRESS 0.934 hc hand-over 58 of 61
+   choice (0, 3, 1, 2, 1, 0, 1, 2): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 7, 27, 78, 159, 276, 425], [1, 9, 36, 83, 162, 281, 429], [1, 10, 42, 106, 199, 317, 465], [1, 10, 43, 103, 193, 312, 460]]
+PROGRESS 0.951 hc hand-over 59 of 61
+   choice (0, 1, 2, 1, 1, 1, 2, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 9, 31, 80, 161, 271, 414], [1, 9, 37, 93, 182, 297, 445], [1, 10, 38, 92, 176, 293, 441], [1, 10, 42, 103, 192, 311, 462]]
+PROGRESS 0.967 hc hand-over 60 of 61
+   choice (2, 1, 2, 1, 0, 3, 0, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 103, 198, 319, 473], [1, 10, 42, 105, 199, 320, 474]]
+PROGRESS 0.984 hc hand-over 61 of 61
+   choice (2, 3, 3, 3, 1, 0, 3, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 42, 101, 193, 312, 462], [1, 10, 42, 102, 195, 311, 459], [1, 10, 42, 105, 201, 321, 469], [1, 10, 42, 106, 199, 317, 462]]
+hccc: 929 pieces, 16 core classes, 153 voids checked; takers per void {4: 153}
+   valid hand-overs: 45212176 of 4^16 (the #127 tiling itself is among them: control)
+PROGRESS 0.000 hccc hand-over 1 of 61
+   choice (1, 3, 0, 2, 1, 0, 3, 2, 1, 0, 3, 2, 1, 0, 3, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 33, 78, 153, 254, 387], [1, 10, 33, 78, 153, 257, 395], [1, 10, 34, 87, 171, 280, 420], [1, 10, 37, 89, 170, 279, 420]]
+PROGRESS 0.016 hccc hand-over 2 of 61
+   choice (0, 0, 2, 3, 1, 0, 3, 3, 2, 1, 2, 2, 0, 3, 0, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 41, 103, 189, 306, 452], [1, 10, 42, 102, 191, 312, 464], [1, 10, 42, 104, 192, 313, 463], [1, 10, 42, 107, 203, 327, 479]]
+PROGRESS 0.033 hccc hand-over 3 of 61
+   choice (2, 3, 2, 1, 2, 1, 0, 1, 1, 1, 3, 3, 1, 0, 0, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 40, 104, 199, 322, 479], [1, 10, 42, 108, 203, 330, 489], [1, 10, 42, 109, 206, 330, 481], [1, 10, 42, 110, 206, 332, 478]]
+PROGRESS 0.049 hccc hand-over 4 of 61
+   choice (2, 1, 3, 2, 2, 1, 2, 2, 1, 0, 0, 2, 1, 1, 3, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 36, 89, 171, 288, 436], [1, 10, 39, 95, 180, 296, 445], [1, 10, 41, 99, 182, 296, 437], [1, 10, 44, 107, 198, 317, 460]]
+PROGRESS 0.066 hccc hand-over 5 of 61
+   choice (2, 1, 2, 3, 2, 1, 0, 2, 0, 1, 0, 3, 0, 3, 2, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 39, 100, 190, 310, 459], [1, 10, 40, 103, 198, 318, 469], [1, 10, 40, 105, 201, 327, 484], [1, 10, 40, 106, 202, 326, 474]]
+PROGRESS 0.082 hccc hand-over 6 of 61
+   choice (0, 1, 2, 0, 0, 3, 3, 0, 0, 0, 2, 0, 0, 3, 0, 0): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 10, 34, 86, 175, 279, 413], [1, 10, 40, 95, 170, 278, 409], [1, 10, 41, 94, 181, 303, 469], [1, 10, 41, 99, 186, 308, 461]]
+PROGRESS 0.098 hccc hand-over 7 of 61
+   choice (0, 0, 0, 3, 2, 3, 2, 2, 0, 0, 2, 2, 0, 1, 0, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 40, 104, 196, 315, 462], [1, 10, 40, 104, 197, 321, 479], [1, 10, 41, 103, 193, 312, 463], [1, 10, 42, 108, 199, 319, 465]]
+PROGRESS 0.115 hccc hand-over 8 of 61
+   choice (0, 0, 2, 1, 1, 3, 0, 3, 0, 0, 2, 3, 1, 0, 2, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 37, 90, 176, 292, 442], [1, 10, 40, 105, 197, 315, 464], [1, 10, 42, 106, 196, 317, 465], [1, 10, 44, 108, 201, 321, 477]]
+PROGRESS 0.131 hccc hand-over 9 of 61
+   choice (1, 0, 2, 3, 2, 0, 0, 1, 0, 3, 0, 3, 2, 1, 2, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 96, 189, 313, 463], [1, 10, 40, 102, 197, 322, 479], [1, 10, 42, 102, 195, 318, 470], [1, 10, 43, 107, 198, 321, 475]]
+PROGRESS 0.148 hccc hand-over 10 of 61
+   choice (0, 3, 3, 1, 1, 3, 2, 3, 1, 3, 3, 3, 1, 3, 0, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 36, 91, 185, 313, 465], [1, 10, 40, 102, 201, 332, 496], [1, 10, 41, 103, 196, 320, 478], [1, 10, 44, 110, 206, 335, 490]]
+PROGRESS 0.164 hccc hand-over 11 of 61
+   choice (1, 3, 2, 2, 1, 1, 3, 3, 1, 1, 0, 3, 1, 3, 2, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 40, 101, 189, 311, 466], [1, 10, 40, 101, 191, 309, 452], [1, 10, 40, 102, 190, 310, 453], [1, 10, 41, 101, 187, 304, 451]]
+PROGRESS 0.180 hccc hand-over 12 of 61
+   choice (1, 0, 0, 1, 1, 3, 0, 2, 2, 3, 3, 3, 0, 1, 3, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 39, 100, 188, 301, 441], [1, 10, 40, 103, 192, 308, 454], [1, 10, 40, 106, 198, 315, 463], [1, 10, 42, 105, 197, 315, 461]]
+PROGRESS 0.197 hccc hand-over 13 of 61
+   choice (1, 1, 0, 1, 1, 1, 2, 3, 0, 1, 2, 2, 2, 1, 3, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 35, 86, 167, 279, 422], [1, 10, 37, 95, 185, 306, 453], [1, 10, 41, 102, 192, 309, 450], [1, 10, 42, 102, 195, 315, 460]]
+PROGRESS 0.213 hccc hand-over 14 of 61
+   choice (3, 0, 3, 3, 3, 0, 2, 2, 3, 3, 2, 2, 3, 3, 3, 2): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 10, 34, 87, 179, 290, 443], [1, 10, 40, 97, 174, 286, 431], [1, 10, 40, 101, 191, 319, 475], [1, 10, 41, 99, 190, 313, 479]]
+PROGRESS 0.230 hccc hand-over 15 of 61
+   choice (1, 1, 0, 2, 2, 1, 3, 3, 1, 0, 0, 1, 0, 3, 3, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 40, 102, 195, 315, 466], [1, 10, 41, 98, 186, 305, 453], [1, 10, 42, 107, 197, 320, 469], [1, 10, 44, 110, 204, 327, 473]]
+PROGRESS 0.246 hccc hand-over 16 of 61
+   choice (1, 3, 0, 2, 0, 3, 3, 3, 0, 0, 0, 2, 2, 3, 3, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 39, 96, 185, 301, 443], [1, 10, 39, 99, 186, 299, 440], [1, 10, 40, 100, 191, 310, 457], [1, 10, 42, 104, 193, 308, 450]]
+PROGRESS 0.262 hccc hand-over 17 of 61
+   choice (0, 0, 3, 2, 1, 3, 2, 3, 2, 3, 0, 2, 0, 1, 0, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 40, 102, 201, 331, 489], [1, 10, 41, 104, 198, 323, 477], [1, 10, 42, 108, 206, 336, 494], [1, 10, 43, 107, 198, 322, 475]]
+PROGRESS 0.279 hccc hand-over 18 of 61
+   choice (1, 1, 0, 3, 0, 1, 3, 3, 1, 1, 3, 1, 2, 0, 3, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 38, 103, 196, 318, 467], [1, 10, 39, 96, 184, 303, 448], [1, 10, 40, 103, 194, 316, 463], [1, 10, 42, 105, 196, 316, 463]]
+PROGRESS 0.295 hccc hand-over 19 of 61
+   choice (1, 0, 3, 3, 2, 1, 3, 2, 2, 0, 2, 3, 2, 0, 3, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 35, 86, 168, 282, 427], [1, 10, 40, 102, 190, 305, 448], [1, 10, 42, 104, 192, 309, 457], [1, 10, 44, 107, 198, 316, 463]]
+PROGRESS 0.311 hccc hand-over 20 of 61
+   choice (2, 1, 0, 3, 0, 1, 0, 2, 2, 3, 3, 2, 0, 1, 0, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 42, 103, 192, 317, 467], [1, 10, 42, 103, 193, 313, 465], [1, 10, 42, 104, 197, 320, 469], [1, 10, 42, 105, 197, 319, 469]]
+PROGRESS 0.328 hccc hand-over 21 of 61
+   choice (0, 1, 3, 1, 0, 3, 0, 3, 0, 3, 0, 1, 0, 1, 2, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 91, 173, 291, 440], [1, 10, 38, 95, 185, 307, 464], [1, 10, 39, 98, 191, 315, 470], [1, 10, 40, 103, 199, 324, 481]]
+PROGRESS 0.344 hccc hand-over 22 of 61
+   choice (1, 3, 0, 1, 2, 3, 0, 2, 2, 3, 0, 1, 2, 0, 0, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 35, 86, 171, 291, 441], [1, 10, 38, 95, 188, 309, 464], [1, 10, 38, 95, 189, 309, 462], [1, 10, 42, 105, 197, 320, 469]]
+PROGRESS 0.361 hccc hand-over 23 of 61
+   choice (0, 1, 2, 2, 0, 1, 2, 2, 1, 0, 2, 2, 0, 3, 3, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 38, 93, 178, 292, 438], [1, 10, 41, 101, 190, 308, 456], [1, 10, 42, 105, 196, 316, 464], [1, 10, 44, 110, 201, 320, 471]]
+PROGRESS 0.377 hccc hand-over 24 of 61
+   choice (0, 1, 0, 3, 0, 0, 3, 2, 1, 0, 2, 1, 0, 1, 2, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 36, 89, 172, 290, 443], [1, 10, 37, 93, 177, 291, 433], [1, 10, 42, 104, 195, 311, 453], [1, 10, 42, 106, 197, 311, 452]]
+PROGRESS 0.393 hccc hand-over 25 of 61
+   choice (2, 2, 3, 2, 2, 2, 2, 3, 2, 2, 2, 1, 0, 2, 3, 2): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 10, 34, 83, 169, 276, 419], [1, 10, 40, 88, 167, 282, 438], [1, 10, 42, 96, 169, 280, 417], [1, 10, 43, 102, 188, 312, 460]]
+PROGRESS 0.410 hccc hand-over 26 of 61
+   choice (1, 2, 3, 3, 0, 2, 0, 2, 0, 2, 3, 1, 0, 2, 3, 3): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 10, 34, 86, 175, 289, 440], [1, 10, 40, 96, 186, 318, 479], [1, 10, 42, 98, 181, 305, 455], [1, 10, 43, 102, 195, 322, 489]]
+PROGRESS 0.426 hccc hand-over 27 of 61
+   choice (1, 1, 3, 1, 2, 0, 0, 2, 1, 3, 0, 1, 1, 1, 2, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 38, 90, 170, 284, 428], [1, 10, 38, 92, 177, 292, 434], [1, 10, 39, 99, 184, 298, 441], [1, 10, 42, 103, 192, 311, 460]]
+PROGRESS 0.443 hccc hand-over 28 of 61
+   choice (0, 0, 0, 3, 2, 0, 0, 3, 1, 0, 2, 3, 2, 3, 0, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 39, 101, 197, 325, 481], [1, 10, 41, 99, 193, 319, 470], [1, 10, 42, 106, 200, 327, 483], [1, 10, 44, 110, 210, 339, 498]]
+PROGRESS 0.459 hccc hand-over 29 of 61
+   choice (2, 0, 2, 1, 1, 1, 3, 2, 0, 3, 3, 3, 2, 1, 2, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 38, 91, 172, 291, 437], [1, 10, 41, 102, 190, 311, 460], [1, 10, 42, 101, 191, 315, 465], [1, 10, 42, 101, 191, 315, 468]]
+PROGRESS 0.475 hccc hand-over 30 of 61
+   choice (0, 3, 2, 1, 1, 0, 2, 1, 0, 0, 2, 1, 1, 0, 2, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 40, 102, 191, 312, 465], [1, 10, 40, 102, 191, 312, 466], [1, 10, 42, 104, 194, 317, 469], [1, 10, 44, 107, 197, 319, 471]]
+PROGRESS 0.492 hccc hand-over 31 of 61
+   choice (2, 3, 0, 2, 2, 1, 0, 2, 1, 3, 3, 2, 1, 0, 3, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 36, 93, 178, 292, 432], [1, 10, 38, 99, 192, 309, 451], [1, 10, 39, 96, 185, 301, 445], [1, 10, 40, 100, 186, 302, 444]]
+PROGRESS 0.508 hccc hand-over 32 of 61
+   choice (1, 3, 0, 1, 0, 1, 3, 2, 2, 3, 2, 3, 2, 0, 2, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 40, 101, 195, 321, 474], [1, 10, 42, 109, 206, 337, 495], [1, 10, 43, 104, 194, 317, 468], [1, 10, 44, 108, 204, 331, 484]]
+PROGRESS 0.525 hccc hand-over 33 of 61
+   choice (1, 3, 0, 1, 2, 0, 3, 1, 2, 1, 0, 1, 1, 3, 2, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 36, 90, 172, 289, 434], [1, 10, 40, 105, 198, 321, 477], [1, 10, 41, 102, 193, 316, 467], [1, 10, 42, 105, 198, 320, 468]]
+PROGRESS 0.541 hccc hand-over 34 of 61
+   choice (1, 0, 3, 2, 1, 1, 2, 1, 1, 3, 0, 2, 2, 3, 0, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 38, 95, 184, 303, 452], [1, 10, 38, 97, 183, 302, 446], [1, 10, 39, 94, 181, 302, 451], [1, 10, 41, 100, 190, 310, 460]]
+PROGRESS 0.557 hccc hand-over 35 of 61
+   choice (0, 1, 2, 3, 0, 1, 2, 2, 1, 0, 3, 1, 1, 0, 3, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 98, 187, 305, 456], [1, 10, 38, 98, 189, 304, 456], [1, 10, 39, 100, 189, 307, 452], [1, 10, 42, 105, 197, 317, 464]]
+PROGRESS 0.574 hccc hand-over 36 of 61
+   choice (2, 0, 3, 2, 1, 3, 2, 2, 2, 0, 3, 3, 2, 1, 0, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 36, 95, 185, 305, 450], [1, 10, 41, 101, 191, 311, 467], [1, 10, 43, 107, 197, 317, 468], [1, 10, 44, 109, 200, 319, 463]]
+PROGRESS 0.590 hccc hand-over 37 of 61
+   choice (0, 1, 2, 3, 2, 3, 3, 1, 2, 0, 0, 3, 2, 1, 3, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 41, 100, 190, 307, 457], [1, 10, 41, 101, 187, 302, 444], [1, 10, 42, 104, 194, 308, 448], [1, 10, 42, 105, 194, 308, 448]]
+PROGRESS 0.607 hccc hand-over 38 of 61
+   choice (1, 0, 2, 2, 0, 0, 2, 3, 0, 3, 0, 3, 1, 1, 0, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 36, 93, 180, 295, 442], [1, 10, 40, 104, 198, 319, 473], [1, 10, 42, 105, 195, 312, 458], [1, 10, 43, 107, 197, 313, 463]]
+PROGRESS 0.623 hccc hand-over 39 of 61
+   choice (2, 3, 2, 1, 0, 0, 0, 1, 1, 0, 3, 1, 1, 1, 3, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 40, 100, 193, 319, 478], [1, 10, 41, 104, 193, 318, 471], [1, 10, 42, 107, 203, 332, 492], [1, 10, 44, 110, 204, 330, 484]]
+PROGRESS 0.639 hccc hand-over 40 of 61
+   choice (0, 1, 0, 3, 2, 3, 2, 3, 1, 0, 2, 3, 2, 1, 0, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 39, 100, 189, 308, 456], [1, 10, 39, 102, 192, 312, 456], [1, 10, 41, 104, 194, 311, 450], [1, 10, 42, 102, 191, 310, 454]]
+PROGRESS 0.656 hccc hand-over 41 of 61
+   choice (1, 0, 2, 1, 1, 1, 3, 2, 0, 1, 2, 2, 2, 3, 0, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 41, 101, 191, 312, 464], [1, 10, 42, 102, 194, 318, 468], [1, 10, 42, 102, 195, 318, 467], [1, 10, 42, 102, 195, 320, 475]]
+PROGRESS 0.672 hccc hand-over 42 of 61
+   choice (1, 2, 3, 2, 2, 2, 2, 3, 1, 2, 3, 2, 0, 2, 2, 3): consistent True; contacts per piece [7, 9, 10]; A403005 pieces contact sequences [[1, 10, 34, 84, 174, 291, 431], [1, 10, 40, 89, 169, 284, 436], [1, 10, 41, 96, 179, 296, 443], [1, 10, 44, 99, 176, 286, 418]]
+PROGRESS 0.689 hccc hand-over 43 of 61
+   choice (2, 1, 0, 1, 2, 3, 0, 3, 0, 3, 2, 2, 1, 0, 3, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 38, 101, 195, 315, 462], [1, 10, 40, 102, 192, 309, 456], [1, 10, 41, 102, 190, 305, 444], [1, 10, 42, 104, 192, 313, 462]]
+PROGRESS 0.705 hccc hand-over 44 of 61
+   choice (0, 0, 3, 2, 0, 3, 3, 3, 0, 3, 0, 3, 1, 3, 0, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 37, 90, 172, 288, 434], [1, 10, 38, 95, 186, 308, 462], [1, 10, 38, 97, 185, 307, 458], [1, 10, 44, 110, 207, 333, 485]]
+PROGRESS 0.721 hccc hand-over 45 of 61
+   choice (1, 0, 2, 2, 2, 0, 2, 3, 0, 3, 0, 3, 0, 1, 3, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 36, 93, 180, 298, 444], [1, 10, 37, 94, 183, 299, 441], [1, 10, 41, 102, 191, 306, 446], [1, 10, 42, 104, 197, 314, 458]]
+PROGRESS 0.738 hccc hand-over 46 of 61
+   choice (0, 3, 3, 1, 2, 1, 0, 2, 0, 0, 2, 3, 0, 3, 2, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 38, 101, 193, 311, 462], [1, 10, 39, 96, 182, 301, 449], [1, 10, 41, 102, 191, 309, 454], [1, 10, 42, 109, 199, 318, 465]]
+PROGRESS 0.754 hccc hand-over 47 of 61
+   choice (1, 3, 3, 2, 0, 1, 3, 2, 1, 1, 0, 3, 1, 1, 2, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 35, 86, 167, 280, 420], [1, 10, 40, 101, 189, 306, 451], [1, 10, 42, 104, 192, 310, 455], [1, 10, 43, 104, 192, 307, 448]]
+PROGRESS 0.770 hccc hand-over 48 of 61
+   choice (1, 0, 3, 2, 1, 0, 2, 3, 2, 1, 3, 2, 0, 3, 3, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 39, 98, 187, 301, 439], [1, 10, 41, 101, 187, 298, 438], [1, 10, 42, 105, 194, 307, 445], [1, 10, 43, 107, 197, 312, 455]]
+PROGRESS 0.787 hccc hand-over 49 of 61
+   choice (1, 3, 3, 2, 0, 3, 0, 2, 2, 0, 0, 1, 1, 0, 0, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 37, 90, 171, 283, 427], [1, 10, 39, 102, 192, 307, 449], [1, 10, 40, 105, 199, 318, 464], [1, 10, 42, 104, 191, 309, 462]]
+PROGRESS 0.803 hccc hand-over 50 of 61
+   choice (0, 3, 2, 3, 2, 3, 2, 2, 2, 1, 3, 1, 2, 3, 3, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 38, 93, 181, 303, 464], [1, 10, 38, 95, 184, 308, 463], [1, 10, 40, 103, 196, 317, 468], [1, 10, 42, 107, 198, 323, 474]]
+PROGRESS 0.820 hccc hand-over 51 of 61
+   choice (2, 3, 3, 3, 1, 0, 2, 3, 2, 1, 0, 3, 0, 0, 3, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 40, 105, 200, 321, 467], [1, 10, 41, 102, 192, 310, 454], [1, 10, 41, 105, 196, 313, 457], [1, 10, 42, 103, 192, 313, 460]]
+PROGRESS 0.836 hccc hand-over 52 of 61
+   choice (0, 0, 2, 2, 0, 0, 0, 1, 1, 3, 0, 1, 2, 1, 0, 1): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 36, 93, 184, 298, 442], [1, 10, 38, 102, 198, 318, 470], [1, 10, 39, 99, 186, 302, 452], [1, 10, 44, 110, 199, 317, 462]]
+PROGRESS 0.852 hccc hand-over 53 of 61
+   choice (1, 0, 2, 1, 2, 0, 0, 2, 1, 1, 2, 3, 0, 1, 0, 2): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 40, 100, 190, 307, 450], [1, 10, 40, 101, 191, 311, 459], [1, 10, 40, 102, 191, 310, 458], [1, 10, 40, 105, 199, 316, 458]]
+PROGRESS 0.869 hccc hand-over 54 of 61
+   choice (0, 3, 0, 2, 0, 3, 0, 2, 2, 3, 2, 3, 0, 3, 0, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 35, 84, 167, 283, 427], [1, 10, 40, 104, 197, 317, 470], [1, 10, 41, 102, 192, 310, 457], [1, 10, 42, 104, 193, 312, 457]]
+PROGRESS 0.885 hccc hand-over 55 of 61
+   choice (2, 1, 3, 1, 2, 0, 2, 1, 0, 3, 0, 3, 1, 0, 0, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 40, 100, 189, 307, 452], [1, 10, 42, 100, 186, 304, 449], [1, 10, 42, 103, 192, 310, 458], [1, 10, 44, 107, 197, 315, 460]]
+PROGRESS 0.902 hccc hand-over 56 of 61
+   choice (2, 3, 3, 1, 1, 3, 0, 3, 0, 1, 0, 1, 1, 1, 0, 3): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 39, 102, 191, 308, 456], [1, 10, 40, 105, 201, 321, 475], [1, 10, 41, 102, 190, 307, 457], [1, 10, 44, 109, 202, 325, 476]]
+PROGRESS 0.918 hccc hand-over 57 of 61
+   choice (2, 3, 0, 2, 0, 3, 0, 2, 2, 1, 3, 1, 2, 0, 0, 1): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 34, 88, 171, 282, 420], [1, 10, 37, 88, 171, 282, 424], [1, 10, 40, 102, 193, 309, 451], [1, 10, 42, 106, 195, 312, 455]]
+PROGRESS 0.934 hccc hand-over 58 of 61
+   choice (1, 0, 0, 3, 2, 0, 0, 1, 0, 3, 2, 1, 2, 0, 2, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 39, 100, 188, 307, 459], [1, 10, 40, 102, 193, 319, 469], [1, 10, 40, 105, 201, 319, 464], [1, 10, 42, 106, 198, 319, 459]]
+PROGRESS 0.951 hccc hand-over 59 of 61
+   choice (1, 0, 0, 1, 0, 3, 3, 3, 0, 3, 3, 3, 0, 1, 3, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 34, 85, 165, 274, 418], [1, 10, 37, 88, 163, 275, 417], [1, 10, 39, 101, 192, 309, 451], [1, 10, 42, 104, 196, 316, 464]]
+PROGRESS 0.967 hccc hand-over 60 of 61
+   choice (1, 3, 3, 3, 2, 0, 0, 2, 0, 0, 2, 1, 1, 1, 0, 3): consistent True; contacts per piece [9, 10]; A403005 pieces contact sequences [[1, 10, 40, 102, 195, 318, 472], [1, 10, 41, 104, 194, 313, 455], [1, 10, 42, 106, 201, 326, 478], [1, 10, 44, 108, 203, 325, 474]]
+PROGRESS 0.984 hccc hand-over 61 of 61
+   choice (0, 3, 2, 3, 2, 0, 3, 2, 2, 0, 3, 3, 1, 0, 0, 2): consistent True; contacts per piece [10]; A403005 pieces contact sequences [[1, 10, 36, 91, 173, 284, 427], [1, 10, 37, 92, 181, 302, 447], [1, 10, 41, 101, 190, 307, 449], [1, 10, 43, 106, 201, 320, 465]]
+A403005 pieces: contact sequences reachable in 4H 202 , in 8H 244 ; COMMON: []
+survey report (no claim)
+[exit 0]

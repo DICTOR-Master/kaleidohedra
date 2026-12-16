@@ -57,3 +57,9 @@ Space-filling, by the Dehn invariant (additive; alpha = arccos 1/3; s = TT edge)
 -6s (x) alpha != 0, so the TT star CANNOT fill space alone in any arrangement (Debrunner). It can only with a partner that cancels:
 one small regular tetrahedron of the core's edge per star (D = +6s (x) alpha): star + tetrahedron = 952/3 + 8/3 = 320. That is the
 pyrochlore idea (tetrahedra filling the gaps of truncated tetrahedra, as in the quarter cubic honeycomb): search next.
+- DICTO "the star then becomes a tetrahedron star no?": EXACT (scripts/tt_star_grooves.py, FINAL ok): the six V-grooves of the
+  setting-2 TT star are exactly six small regular tetrahedra of the core's edge (8/3 each); filling all six completes the regular
+  tetrahedron of edge 5 core edges (952/3 + 16 = 1000/3). But that whole tetrahedron cannot fill space (Dehn invariant = that of a
+  regular tetrahedron, not zero). Filling exactly ONE groove makes the invariant zero (core -6s + one tetrahedron +6s): the
+  tetrahedron with five grooves is the candidate one-piece space-filler; the search with separate tetrahedra (job ttstar-pair) covers
+  the same balance.

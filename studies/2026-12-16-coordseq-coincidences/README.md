@@ -121,3 +121,8 @@ convex, the Platonic halves turned on the hexagon plane fold inward: the turned 
   union of four DICTO T-heptahedra (volume 2 each) meeting at the atom. Prior art to check (diamond Voronoi cell = triakis truncated
   tetrahedron is classical; the four-piece split: Conway-Torquato piece, credit). Next: the cells of the other stackings (the h-boundary
   cell), hexagon contacts = bonds (control), full contact sequences 4H vs 8H; can the h cell be built from heptahedra?
+- Hand-over search (job handover, results/handover_2026-12-16.txt): seeded samples of valid hand-overs of the small tetrahedra
+  (4H: 61 evaluated; 8H: counted then sampled): the A403005 pieces reach 202 different contact sequences in 4H and 244 in 8H, and
+  NONE is common. Within this search no hand-over makes the 4H and 8H pieces' contacts equal. Bounded (samples, RAD 6): not a proof
+  of impossibility. This supports the change of model: the atom's own cell (four T-heptahedra in cubic diamond, exact) instead of
+  single heptahedra.
