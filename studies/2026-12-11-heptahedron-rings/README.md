@@ -85,3 +85,7 @@ pyrochlore idea (tetrahedra filling the gaps of truncated tetrahedra, as in the 
   each (integral of 2(3-x)(x-1)); six fill the hull: 64 + 8 = 72. No TO arises: pyrochlore cages are always truncated tetrahedra
   (triangles + hexagons, no squares), and a large truncated tetrahedron is not a union of TOs (its faces lie in tetrahedron planes, a
   TO's squares do not).
+- Two Star Pyrochlores (DICTO 16 Dec "two star pyrochlores?!"): scripts/render_to_star_pyro.py, figures/two-star-pyrochlores.png,
+  FINAL ok: the TO-core star (regular tetrahedron of edge 6 TO edges, wedge grooves) with small tetrahedra of one TO edge, corner to
+  corner on a diamond net with bonds 7/2 n: breathing 6 : 1 (13 stars + 28 small tetrahedra, shared corners exact, no overlaps), beside
+  the TT one (5 : 1).
