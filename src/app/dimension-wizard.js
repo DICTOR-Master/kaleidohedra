@@ -573,6 +573,12 @@ export const LATTICES_3D = [
   { key: 'breathing', label: 'Golden Breathing Pyrochlore', pieces: [
     { label: 'Golden Breathing Pyrochlore', action: 'tool:breathingWorld' },
   ] },
+  // Star Pyrochlores (DICTO 2026-12-16): the TT and TO Star Pyrochlores (stars of a core and four DICTO heptahedra with small
+  // tetrahedra; the TT one's cages) and the truncated octet's two breathing pyrochlores half at a time (world-star-pyro.js).
+  // DICTO's, next to the Golden Breathing Pyrochlore.
+  { key: 'starPyro', label: 'Star Pyrochlores', pieces: [
+    { label: 'Star Pyrochlores', action: 'tool:starPyroWorld' },
+  ] },
   // Golden Bodhi Pyrochlore Networks (DICTO 2026-10-15): the DICTO Ogdoecontahedron joined on its hexagons: pyrochlore networks,
   // the double network with its gap pieces, the five voices and the five-fold chorus with its Fibonacci spine (world-bodhi-pyro.js).
   { key: 'bodhiPyro', label: 'Golden Bodhi Pyrochlore Networks', pieces: [
@@ -776,7 +782,7 @@ const POLY_FAMILIES = ['DICTO_TRANSITIONAL', 'REULEAUX_PLATONIC', 'DICTO_HEPTAHE
 // DICTO's own work, shown in DICTO's livery (silver) at the top of its app's block (DICTO 2026-10-09);
 // it still opens in its app. Lattices and worlds by key, single pieces by action, and DICTO's
 // Polyhedraverse pieces gathered from across its families.
-const DICTO_WORK = new Set(['breathing', 'bodhiPyro', 'bitrunc', 'perm4', 'mandala', 'starCores', 'whiteQueen', 'queensWalls', 'bloom', 'stackings', 'hexoct', 'dictonic', 'globalWeb', 'platonicMix', 'reuleaux', 'aristotle', 'up', 'octetTruss', 'vajrayana', 'ocdStella', 'doubleVision', 'cycles', 'theaetetus', 'chains', 'thirteens', 'octet', 'octetBuild', 'icosa', 'dodeca', 'roofFold', 'studies', 'stellaJewel', 'sunstar', 'targets', 'shells', 'golden', 'dictofcc', 'djTetra', 'djOcta', 'djOctet', 'djKagome', 'ssTetra', 'ssOcta', 'ssOctet', 'ssKagome', 'djHexa']);
+const DICTO_WORK = new Set(['breathing', 'starPyro', 'bodhiPyro', 'bitrunc', 'perm4', 'mandala', 'starCores', 'whiteQueen', 'queensWalls', 'bloom', 'stackings', 'hexoct', 'dictonic', 'globalWeb', 'platonicMix', 'reuleaux', 'aristotle', 'up', 'octetTruss', 'vajrayana', 'ocdStella', 'doubleVision', 'cycles', 'theaetetus', 'chains', 'thirteens', 'octet', 'octetBuild', 'icosa', 'dodeca', 'roofFold', 'studies', 'stellaJewel', 'sunstar', 'targets', 'shells', 'golden', 'dictofcc', 'djTetra', 'djOcta', 'djOctet', 'djKagome', 'ssTetra', 'ssOcta', 'ssOctet', 'ssKagome', 'djHexa']);
 const DICTO_PIECE_ACTIONS = new Set(['tool:pieceType:dictohex']);
 // The newest work carries a small "new" mark in its row instead of moving to the top.
 const NEW_WORK = new Set(['bitrunc', 'perm4', 'queensWalls']);

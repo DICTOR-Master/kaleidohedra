@@ -6,7 +6,7 @@
 
 // Each world: key = the world's key in the wizard's lists (K_WORLDS / LATTICES_3D) or one of EXTRA_WORLDS below; papers = its papers.
 export const BOOKS = [
-  { id: 'One', title: 'Quanta of Space I and II', cover: 'quanta', worlds: [['dodeca', '#13, #14'], ['breathing', '#20'], ['bodhiPyro', '#30, #31, #36'], ['ocdStella', '#31a'], ['octetTruss', '#37, #37a, #40'], ['icosa', '']] },
+  { id: 'One', title: 'Quanta of Space I and II', cover: 'quanta', worlds: [['dodeca', '#13, #14'], ['breathing', '#20'], ['starPyro', ''], ['bodhiPyro', '#30, #31, #36'], ['ocdStella', '#31a'], ['octetTruss', '#37, #37a, #40'], ['icosa', '']] },
   { id: 'Two', title: 'Space-Fillers and Lattice Moves', cover: 'space-fillers', worlds: [['stellaJewel', '#17, #18, #41'], ['thirteens', '#19, #25, #26'], ['sunstar', '#42'], ['octet', '#48'], ['octetBuild', ''], ['dictofcc', ''], ['dictohex', '']] },
   { id: 'Three', title: 'DICTONIC Bonds', cover: 'dictonic-bonds', worlds: [['dictonic', '#51, #52'], ['globalWeb', '#53'], ['bloom', '#59']] },
   { id: 'Four', title: 'The Golden Cycle', cover: 'golden-cycle', worlds: [['chains', '#22, #23, #24'], ['cycles', '#27, #28'], ['kpFilm', '#27'], ['theaetetus', '#29'], ['doubleVision', '#32, #33'], ['vajrayana', '#34, #34a, #35, #35a, #35b'], ['up', '#38, #38a, #39'], ['upFilm', '#38']] },
