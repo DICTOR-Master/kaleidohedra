@@ -73,6 +73,7 @@ for T in types:
             Pc = P if m == 0 else [sp.conjugate(z) for z in P[::-1]]
             for k in range(5): yield (m, k), V[k:] + V[:k], Pc[k:] + Pc[:k]
     for lab, V, Q in labs():
+        if len(sys.argv) > 2 and f'{lab[0]},{lab[1]}' not in sys.argv[2].split(';'): continue
         u, v, W, Phi, Sg, duv = structure(V)
         num = sp.expand(Phi)
         if num == 0: print(f'  lab {lab}: Phi = 0 identically (P\' itself type 2 here?) CHECK', flush=True); continue
