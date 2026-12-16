@@ -103,3 +103,7 @@ shell 2 on they differ (orthobicupola at the h atom, cuboctahedron at the c atom
 is in the counts alone. Survey (job shape-vs-count, primitive words, period <= 8, n <= 8; results/shape_vs_count_p8_n8_2026-12-16.txt):
 15 stackings, 190 atoms; cross-stacking pairs with equal counts to n = 8, first shell where shapes differ: 2 (432 pairs: an h atom with
 a c atom), 5 (152), 6 (96), same to n = 8 (40, atoms whose surroundings agree beyond the reach).
+EKP step 2 (scripts/ekp_gyro.py): the turned solids built. Rebuilt (c join): all five exact (control). Turned 60 degrees (h join): all
+four whose halves still meet face to face (cube, octahedron, dodecahedron, icosahedron) give NON-CONVEX solids (the convex hull of the
+union is larger than the union), and the tetrahedron too. Unlike the cuboctahedron, whose turned form (triangular orthobicupola) stays
+convex, the Platonic halves turned on the hexagon plane fold inward: the turned solids are twisted, notched forms, not new convex solids.
