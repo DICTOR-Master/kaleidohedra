@@ -126,3 +126,12 @@ convex, the Platonic halves turned on the hexagon plane fold inward: the turned 
   NONE is common. Within this search no hand-over makes the 4H and 8H pieces' contacts equal. Bounded (samples, RAD 6): not a proof
   of impossibility. This supports the change of model: the atom's own cell (four T-heptahedra in cubic diamond, exact) instead of
   single heptahedra.
+
+## Survey of every stacking of period ≤ 6 (job hepta-survey, survey report, no claim; results/hepta_survey_p6_2026-12-16.txt)
+DICTO 16 Dec: "progress on heptahedra parallel counts with atoms?". All 22 primitive c/h words of length ≤ 6; for each #127 heptahedron
+kind its atom sequence and full contact sequence to n = 8 (RAD 6, KMAX 8). Controls pass: every word's rules consistent and closed,
+the hexagon rule consistent; c (cccc) gives one contact sequence for every piece, 1, 10, 33, 72, 127, 198, … (as #127).
+- **Atom-equal never means contact-equal:** 176 pairs of pieces in different stackings have equal atom sequences; none of them has
+  equal contact sequences (0). So the heptahedra's contact counts separate what the atom counts merge (to n = 8).
+- **Contact-equal across stackings:** only four sequences, each shared by pieces of chhhh and chhhhh (e.g. 1, 10, 43, 102, 197, …),
+  to n = 8 only; whether they part further out is open.
