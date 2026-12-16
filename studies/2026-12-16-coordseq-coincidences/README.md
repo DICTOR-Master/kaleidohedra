@@ -35,3 +35,10 @@ Pilot (2H, 3C, 4H; n <= 4; results/shell_solids_pilot_2026-12-16.txt; float, no 
 - the coincidence pair 4H h / 8H middle c: equal COUNTS in every layer, but equal SHAPES only up to shell 3 (lower atom) and shell 2
   (upper atom). The coincidence is combinatorial, not a congruence of neighbourhoods: input for the rule paper.
 Next: cubes (edge = layer spacing x sqrt2) among the atoms; every coincidence of the period <= 8 survey: first shell where shapes differ.
+
+## DICTO 16 Dec: "cubes can form when two heptahedra meet at hexagons?!" (scripts/hexpairs.py, float pilot, RAD 4)
+In #127's one-piece tilings, every pair of pieces sharing a whole hexagon (a bond): 3C 536 pairs, all convex, each an 8-faced solid with
+12 corners, 18 edges, faces 2 triangles + 6 pentagons, all corners of degree 3 (602-(12)) - not a cube; 2H 277 such + 107 not convex;
+4H 335 + 53 not convex (the non-convex pairs at the eclipsed h planes). Pieces share 1-4 hexagons, so these pairs do not tile on their
+own. Cubes from two heptahedra joined at the hexagon belong to the half-cube heptahedron (#136, piece = half cube, cell = cube).
+602-(12) is not in Goldberg's octahedra table (Part IV note).
