@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Shells of two atoms</title>
+<style>body{margin:0;background:#fff;font-family:Georgia,serif;width:2000px}#g{display:grid;grid-template-columns:repeat(2,1000px)}.p{position:relative;width:1000px}
+.t{text-align:center;font-size:23px;line-height:28px;padding-top:8px}canvas{display:block}
+table{margin:4px auto 0;border-collapse:collapse;font-size:17px}td,th{padding:2px 9px;text-align:right;border-bottom:1px solid #ddd}th{color:#444}
+#key{text-align:center;font-size:19px;padding:6px}#f{font-size:17px;text-align:center;padding:4px 0 14px}.sw{display:inline-block;width:16px;height:16px;border-radius:8px;margin:0 4px -2px 14px}</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<script src="data.js"></script></head><body><div id="g"></div><div id="key"></div>
+<div id="f">DICTO · the coordination shells of two atoms, 4H hexagonal and 8H middle cubic: the same number of atoms in every layer at every distance (checked to n = 30) · 16 Dec 2026 · with Claude Code</div>
+<script type="module">
+import * as THREE from 'three';
+import {LineSegments2} from 'three/addons/lines/LineSegments2.js';
+import {LineSegmentsGeometry} from 'three/addons/lines/LineSegmentsGeometry.js';
+import {LineMaterial} from 'three/addons/lines/LineMaterial.js';
+const N=SH.N, COLS=['#111111','#cd3e28','#e07b1f','#e8c852','#488e48','#3a70cd','#8a5cc4'];
+document.getElementById('key').innerHTML='distance n: '+COLS.map((c,i)=>`<span class="sw" style="background:${c}"></span>${i}`).join('');
+const P=[['A','4H (ABAC), atom of a hexagonal bilayer','stacking from the atom: down … c h c [h] c h c …'],['B','8H (ABACBABC), atom of a middle cubic bilayer','stacking from the atom: down … c c h c [c] c h c c …']];
+P.forEach(([k,t1,t2])=>{const D=SH[k];const div=document.createElement('div');div.className='p';document.getElementById('g').appendChild(div);
+ div.insertAdjacentHTML('beforeend',`<div class="t"><b>${t1}</b><br>${t2}</div>`);
+ const S=1000,H=900,r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(2);r.setSize(S,H);r.setClearColor(0xffffff);div.appendChild(r.domElement);
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(28,S/H,0.1,200);cam.position.set(9,12,26);cam.lookAt(0,0,0);
+ sc.add(new THREE.HemisphereLight(0xffffff,0x8888aa,1.2));const L=new THREE.DirectionalLight(0xffffff,1.4);L.position.set(5,9,7);sc.add(L);
+ const g=new THREE.SphereGeometry(0.22,16,12);
+ for(const [x,y,z,n] of D.atoms){const m=new THREE.Mesh(n===0?new THREE.SphereGeometry(0.34,16,12):g,new THREE.MeshStandardMaterial({color:COLS[n],roughness:0.45}));m.position.set(x,y,z);sc.add(m);}
+ const s=[];for(const [i,j] of D.bonds){s.push(...D.atoms[i].slice(0,3),...D.atoms[j].slice(0,3));}
+ const lg=new LineSegmentsGeometry();lg.setPositions(s);const lm=new LineMaterial({color:0x9a9a9a,linewidth:1.6});lm.resolution.set(2*S,2*H);sc.add(new LineSegments2(lg,lm));
+ r.render(sc,cam);
+ let rows='';const js=[...new Set(D.atoms.map(a=>a[4]))].sort((a,b)=>b-a);
+ for(const j of js){rows+=`<tr><th>layer ${j>0?'+':''}${j} (${D.labels[j]})</th>`+Array.from({length:N},(_,i)=>`<td>${D.tab[j+','+(i+1)]||''}</td>`).join('')+'</tr>';}
+ rows+='<tr><th>total</th>'+Array.from({length:N},(_,i)=>`<td><b>${D.atoms.filter(a=>a[3]===i+1).length}</b></td>`).join('')+'</tr>';
+ div.insertAdjacentHTML('beforeend',`<table><tr><th>atoms per layer, n =</th>${Array.from({length:N},(_,i)=>`<th>${i+1}</th>`).join('')}</tr>${rows}</table>`);});
+window.READY=true;
+</script></body></html>

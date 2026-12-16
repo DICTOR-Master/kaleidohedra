@@ -19,3 +19,4 @@ coordination sequences of the nonequivalent sites and relate them to local site 
   sequence occurs with two different distance pairs) but NOT sufficient (17 distance pairs carry more than one sequence). So farther
   hexagonal layers matter, in a coarser way than the full word. Rule not found yet. Both 4H-h and 8H-middle-c atoms have their nearest
   hexagonal bilayers at distance 2 above and below and are not hexagonal-adjacent themselves.
+Render (DICTO 16 Dec: 'render both atoms shell by shell'): renders/shells.html, figures/shells-two-atoms.png, reading folder shells-two-atoms-1612-1044.pdf; shells n <= 6 coloured by distance, with atoms-per-layer tables (identical).
