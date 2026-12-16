@@ -302,3 +302,22 @@ results/cc_rule_reverse_p10_n30): non-opposite reversals keep the count 0 / 33,8
 OPEN: exact condition + proof of the cancellation; proofs of the neighbour rule (all stackings) and of the 3 sigma law; Lean.
 - Census period <= 13, n <= 36 (node, results/cc_rule_search_p13_n36_2026-12-16.txt): 1,377 words, 32,444 atom kinds; 3-sigma law holds for all; 16,083 distinct sequences for 16,222 environments up to mirror; 137 classes with more than one environment. Period <= 16 running.
 - Census period <= 16 (node, results/cc_rule_search_p16_n36_2026-12-16.txt): 8,800 words, 260,972 atom kinds; 3-sigma law holds for all; 129,364 sequences for 130,486 environments up to mirror; 1,092 coincidence classes.
+
+## CELL-CONTACT RULE PROVED (Fable, 16 Dec 2026 evening; every run repeated by me on the compute host, FINAL ok each; Lean build ok)
+- **Neighbour rule** (cc_nbr_proof.py, exact Fractions): every cell's candidates lie within bilayers k-3..k+3, so 192 window cases x 2 atoms
+  = 384 exact Voronoi cells (largest corner distance^2 41/96 < 9/16, so the cells are true); face neighbours = the network in all 384.
+  Refinement: the neighbours depend on letters k-1, k, k+1 only (3-letter window, not 5); totals 16, 14, 13 or 11.
+- **Walk sets and count** (paper proof + Lean lib/CellContact.lean, imports HaggCount, no sorry, axioms propext/choice/Quot.sound):
+  layer t within n steps = S(Tri, negTri; p, q), p - q = w(t) - w(t0) (w a potential), p + q = sigma_n(t) (largest size, by Lemma 1);
+  count T_{s+1} + pq (ball_eq, ball_card, ball_four_card, ball_cases, shell_card). The network is a Lean definition (Bond); that it is the
+  network of touching cells is the computation above. cc_model_check.py (point sets from the Lean network, no formula): p8/K10 944 kinds,
+  K20 90 kinds, 0 mismatches.
+- **3 sigma law PROVED** (paper + finite table, cc_sigma_law.py): with cost 2 - size, layer t is reached iff n >= d(t), and
+  sigma_n(t) = 2n - kappa(t) for all n >= d(t) (a fewest-step walk can be chosen of least cost). Certificate (d, kappa) built bilayer by
+  bilayer; the normalised states form a 10-state, 20-transition table, all conditions hold; control 4,096 window/start pairs = two
+  shortest-path searches, 0 mismatches. Lean: sigma_law (certificate => law) and ball_of_certificate; the existence of the certificate
+  for every stacking is NOT in Lean (a hypothesis there).
+- **Corollary** (analogue of Theorem 1): Count(n) = sum_{d(t)=n} [T_{s+1} + (s^2 - w^2)/4] at s = 2n - kappa(t) + sum_{d(t)<n} 3(2n - kappa(t)).
+- **Coincidences (still open):** B(n) = (3n^2+3n+1) N(n) - 3n K(n) + Q(n)/4 (N layers reached, K sum kappa, Q sum 3kappa(kappa-2) - w^2):
+  equal per-arrival sums suffice; not necessary (period <= 13: 142 equal-sequence pairs, 63 with equal sums, 79 without). The per-layer
+  list (d, kappa, |w|) separates all 16,222 environments. The exact condition (reversal of a block opposite the atom) stays conjecture.
