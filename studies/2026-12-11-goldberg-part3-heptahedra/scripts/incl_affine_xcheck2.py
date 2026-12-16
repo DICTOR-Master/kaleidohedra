@@ -6,15 +6,27 @@ two-parameter forms of 7-IV and 7-V (incl_grid fam4(b1, b2), fam5(c1, c) rationa
 (4 equations). A common factor of the four in all unknowns is reported as a CURVE (e.g. the member itself when T = own type: the
 untilted shape) and divided out; the rest is eliminated by resultants to a polynomial in the member parameter, whose real roots in the
 convex range are tested DIRECTLY (affine map from three corners, the other two at 60 digits, det > 0, both pentagons strictly convex).
-Type 9 has no normal form here (to be done separately). With Claude (Anthropic). Usage: FAM [types]"""
+Type 9 from its definition (type9(): two angle parameters on one constraint curve; the constraint joins the elimination). With Claude (Anthropic). Usage: FAM [types]"""
 import sys, itertools, sympy as sp, mpmath as mp
 import incl_family as Fm
 from incl_grid import fam4, fam5
 mp.mp.dps = 60; T = Fm.T
-fam_no = int(sys.argv[1]); types = [int(x) for x in sys.argv[2].split(',')] if len(sys.argv) > 2 else [3, 4, 5, 6, 7, 8]
+fam_no = int(sys.argv[1]); types = [int(x) for x in sys.argv[2].split(',')] if len(sys.argv) > 2 else [3, 4, 5, 6, 7, 8, 9]
 fam, own, _ = Fm.FAM[fam_no]; P = [sp.expand(z) for z in fam(T)]; INTS = Fm.convex_intervals(fam)
 t, u, v = sp.symbols('t u v', real=True)
-TARGET = {3: ([t], Fm.fam3(t)), 6: ([t], Fm.fam6(t)), 7: ([t], Fm.fam7(t)), 8: ([t], Fm.fam8(t)), 4: ([u, v], fam4(u, v)), 5: ([u, v], fam5(u, v))}
+def type9():
+    """type 9 (Rice 1977: b = c = d = e, 2A + C = 2 pi, D + 2E = 2 pi) from its definition: then B = A + E - pi, and with A, E the side
+    directions are 0, -(A+E), A-E-pi, A+E, A+pi (sides AB, BC, CD, DE, EA, unit except EA). x = e^{iA}, y = e^{iE} by half-angle
+    tangents u, v. Closure: a e^{i(A+pi)} = -(1 + 1/(xy) - x/y + xy), and a real gives ONE constraint G(u, v) = 0: a curve."""
+    x = (1 + sp.I*u) / (1 - sp.I*u); y = (1 + sp.I*v) / (1 - sp.I*v)
+    d1, d2, d3 = 1/(x*y), -x/y, x*y
+    Bv = sp.Integer(1); Cv = Bv + d1; Dv = Cv + d2; Ev = Dv + d3
+    a = sp.together(Ev / x)                                  # a e^{iA} ... E = a e^{iA} on the ray from A at angle A: a = E / x must be real
+    G = sp.numer(sp.together(sp.expand_complex(sp.im(sp.expand_complex(a)))))
+    return [sp.Integer(0), Bv, Cv, Dv, Ev], sp.factor(G)
+P9, G9 = type9()
+CONSTRAINT = {9: G9}
+TARGET = {9: ([u, v], P9), 3: ([t], Fm.fam3(t)), 6: ([t], Fm.fam6(t)), 7: ([t], Fm.fam7(t)), 8: ([t], Fm.fam8(t)), 4: ([u, v], fam4(u, v)), 5: ([u, v], fam5(u, v))}
 def xy(Z): return [(sp.cancel(sp.re(sp.expand(z))), sp.cancel(sp.im(sp.expand(z)))) for z in Z]
 def ears(V):
     return [sp.cancel((V[i][0] - V[i-1][0]) * (V[(i+1) % 5][1] - V[i][1]) - (V[i][1] - V[i-1][1]) * (V[(i+1) % 5][0] - V[i][0])) for i in range(5)]
@@ -57,6 +69,12 @@ for Tt in types:
         if all(sp.expand(f) == 0 for f in F): print(f'7-{fam_no} type {Tt} lab {lab}: {msg}nothing else', flush=True); continue
         if len(pars) == 1:
             R = [sp.resultant(F[0], F[j], t) for j in (1, 2, 3)]
+        elif Tt in CONSTRAINT:
+            Gc = sp.expand(CONSTRAINT[Tt]); gg = [h for h, _ in sp.factor_list(Gc)[1] if h.has(u) and h.has(v)]
+            R1 = []
+            for h in gg: R1 += [sp.resultant(h, F[j], u) for j in range(4)]
+            R1 = [x for x in R1 if sp.expand(x) != 0]
+            R = [sp.resultant(R1[0], R1[j], v) for j in range(1, len(R1))] if len(R1) > 1 else []
         else:
             R1 = [sp.resultant(F[0], F[j], u) for j in (1, 2, 3)]
             R1 = [x for x in R1 if sp.expand(x) != 0]
@@ -73,7 +91,8 @@ for Tt in types:
             else:
                 sols = []
                 for y in realroots(R1[0].subs(T, T0), v):
-                    sols += [{u: z, v: y} for z in realroots(F[0].subs({T: T0, v: y}), u)]
+                    src = CONSTRAINT[Tt] if Tt in CONSTRAINT else F[0]
+                    sols += [{u: z, v: y} for z in realroots(sp.expand(src).subs({T: T0, v: y}), u)]
             for so in sols:
                 B = num(Vq, so)
                 if not convex(B): continue
