@@ -115,3 +115,7 @@ words carry which solids, and whose cells Goldberg's parents are); to be restate
   already comes as a TO sixth (Goldberg's caption says 1/6 of 14-I); 8-XVII (1412-(12)) not by central cuts of the TO (his parent is the
   "square honeycomb", to rebuild from his text). The prism fractions 8-XXIV, 8-XXV, 8-XXVII (as prism/6), 8-XXX are NOT central
   cuts: Goldberg makes 8-XXIV..XXVI by slicing top and bottom off 7-XXVII..XXIX (Part III pieces) -> rebuild from those, next.
+- 8-XXIV FOUND (scripts/slice_xxvii.py): Part III's 7-XXVII (F7, 12 edges) cut at |z| <= h: on half the (f, h) grid it is Goldberg's
+  F8, 17 edges, 2204-1(10); on the other half F8, 18 edges, 2222-(12) (the formula of 8-IV). The 8 pieces of the square prism stay
+  congruent under the cut (the group carries z = h to z = -h), so every member fills space: Part III's parts method applies directly.
+  To do: the (f, h) boundary between the two types exactly; 8-XXV, 8-XXVI the same way from 7-XXVIII, 7-XXIX.
