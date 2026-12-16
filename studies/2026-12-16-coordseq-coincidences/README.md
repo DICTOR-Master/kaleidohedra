@@ -277,3 +277,9 @@ Walk sets are Minkowski sums of the crossings' triangles (order-free), nested by
   arXiv 1706.07852, 1407.7159 (Hägg spins, pair correlations). **No statement of neighbour counts by the numbers of + and − found.**
   Note: the review attributes the h/c letters also to Pauling. Next if wanted: Verma & Krishna, Polymorphism and Polytypism in Crystals
   (1966); Zhdanov's own papers (1945); O'Keeffe 1991 (not accessible).
+- DICTO's screenshots (16 Dec): C. E. Ryan et al., "Silicon carbide polytypes" chapter in a 1960s AFCRL volume (running head
+  "Non-stoichiometry and phase relations", pp. 178-179). §2 Polymorphism and polytypism; §3 Close-packed structures and nomenclature
+  (cites Verma & Krishna 1966, Chap. 4). Key line: "Since polytypes differ geometrically only in third- and higher-nearest-neighbor
+  spacing, all of them have very nearly the same energy"; earlier view: alpha polytypes linked to third-nearest-neighbour energy
+  differences. = the energy (interaction) tradition; no shell counts by Hägg signs in these pages. Consistent with the rule: atom
+  counts first differ at n = 3 (first shell reaching two slanted crossings of opposite sign).
