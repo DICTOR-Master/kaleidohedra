@@ -213,3 +213,10 @@ convexity filter): irrelevant. No other 0D point in the convex region.
 SO type 2 is SETTLED for 7-IV and 7-V in every cell (2D: no tilt; 1D: the member curves; 0D: points of those curves).
 With types 3–15 (exhaustive) and the own types: 7-IV is SETTLED for all types; 7-V for all types except own type 5 in labellings
 (0,1), (0,3), (0,4) (incl-sown5r running).
+
+## 7-V own type 5, labellings (0,1), (0,3), (0,4): rerun incl-sown5r (16 Dec 2026, TMO 21600 s, W = 3): all three TIMEOUT, OPEN
+The Singular modStd elimination did not finish in 6 h for any of the three (log incl_sown5r_2026-12-16.log). The other three
+labellings of own type 5 (incl-sown5) gave only the untilted shape or members failing the true check (residual 1.0472).
+Note: on timeout the Singular children were left running (orphans, killed by hand after checking they were this job's); the driver
+must kill the process group on timeout (fix before any rerun). Next method for these three: split the ideal (fix the labelling's
+own-type condition first, or eliminate with a different block order), or sample-free resultant chains as in famfast.
