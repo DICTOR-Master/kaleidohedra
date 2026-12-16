@@ -1,0 +1,27 @@
+16-I: F16 E30 400(12)-(12)4; faces by size [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 6]; volume 64
+nine-faced part: F9 E18 333-38; volume x 4 = 16-I: True
+(a) third of the nine-faced part, t = -4/3: F8 E15 143-36
+(a) third of the nine-faced part, t = -1/3: F7 E13 52-26
+(a) third of the nine-faced part, t = 0: F8 E15 143-36
+(a) third of the nine-faced part, t = 1/3: F6 E11 123-16
+(a) third of the nine-faced part, t = 4/3: F8 E15 143-36
+eleven-faced half: F11 E21 2036-66; volume x 2 = 16-I: True
+(b) half of the eleven-faced part, normal (0, 1, -4): F9 E18 1224-38
+(b) half of the eleven-faced part, normal (0, 1, -3): F9 E17 1125-127
+(b) half of the eleven-faced part, normal (0, 1, -2): F11 E24 1010054-3(12)
+(b) half of the eleven-faced part, normal (0, 1, -1): F9 E19 101034-2(10)
+(b) half of the eleven-faced part, normal (0, 1, -2/3): F11 E24 1010054-3(12)
+(b) half of the eleven-faced part, normal (0, 1, -1/3): F9 E17 1125-127
+(b) half of the eleven-faced part, normal (0, 1, -1/6): F9 E18 1224-38
+(b) half of the eleven-faced part, normal (0, 1, 0): F8 E14 125-44
+(b) half of the eleven-faced part, normal (0, 1, 1): F8 E15 224-36
+7-XXXVI (printed 52-36; 13 edges force vertex formula 26) (52-26): found ['F7 E13 52-26']
+8-XXXII (143-36): found ['F8 E15 143-36']
+8-XXXIII (224-36): found ['F8 E15 224-36']
+8-XXXIV (125-44): found ['F8 E14 125-44']
+8-XXXVI (2024-28): NOT found
+(c) 8-faced halves of an 11-faced half: F8 E14 125-44: 6, e.g. [(('0', '0', '1'), ('0', '1', '0'), '0'), (('0', '0', '1'), ('1', '0', '0'), '0')]
+(c) 8-faced halves of an 11-faced half: F8 E15 224-36: 3, e.g. [(('0', '0', '1'), ('1', '-1', '0'), '0'), (('0', '1', '0'), ('1', '0', '-1'), '0')]
+(c) 8-faced halves of an 11-faced half: F8 E16 404-28: 6, e.g. [(('0', '1', '-1'), ('0', '1', '1'), '0'), (('0', '1', '1'), ('0', '1', '-1'), '0')]
+8-XXXVI (2024-28) in (c): False
+FINAL ok (16-I divisions exact)

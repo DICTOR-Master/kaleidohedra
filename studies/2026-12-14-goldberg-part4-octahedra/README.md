@@ -183,6 +183,20 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   by the point reflection plus a half-cell shift (T(u + 1/2) = 1 - T(u)), but by no rotation of the rhombohedral lattice (the 2-fold
   rotations swap u and v): so the overturned layers may be MIRROR images. To settle with his Fig. 3 (groove displaced along the slab
   normal or along c) before claiming a tiling by congruent copies; then the joins 8-XXI..XXIII(-1).
+- 16-I DIVISIONS EXACT (scripts/exact_16i.py, results/exact_16i_2026-12-17.txt): 16-I = hull of the regular tetrahedron
+  (3,3,3), (3,-3,-3), (-3,3,-3), (-3,-3,3) truncated at a third of its edges plus the cap apices (2,2,2) etc. (a quarter of the corner
+  tetrahedron's height): F16 E30, 4 hexagons + 12 triangles (Goldberg's text says "six regular hexagons"; four, exact). (a) The
+  nine-faced quarter (points nearest one corner direction; three planes normal to edges), F9 E18 333-38, cut in three by half-planes
+  from its 3-fold axis at 120 degrees: between breakpoints F8 E15 143-36 = Goldberg's 8-XXXII; at the breakpoint through edges
+  F7 E13 52-26 = 7-XXXVI (Goldberg prints 52-36, impossible with 13 edges: confirmed exactly 26); at another breakpoint a hexahedron
+  123-16. (b) The 11-faced half x >= 0 (perpendicular bisector plane of the common perpendicular of two opposite edges),
+  F11 E21 2036-66, halved through its 2-fold axis: plane y = 0 gives F8 E14 125-44 = 8-XXXIV, the plane y = -z gives F8 E15 224-36
+  = 8-XXXIII (his "two different ways"); other planes through the axis give 9- and 11-faced parts. (c) Search of every central plane
+  through corners/edge midpoints/face centres and every second cut of each congruent 11-faced half: besides 125-44 and 224-36 only
+  F8 E16 404-28 (the half by the mirror y = z cut by the mirror y = -z; its parts are mirror images). 8-XXXVI (2024-28, "1/4 of 16-I,
+  1/2 of 11-faced") NOT found: within the symmetries of 16-I the x >= 0 half has no other congruent halving (planes through its axis
+  all scanned; its other symmetries are the mirrors y = +-z), and the y >= z half's only symmetry is a mirror. As with 8-XXX, its two
+  parts are probably congruent by a motion that is not a symmetry of the parent: OPEN, next from his p. 335 drawing.
 - 8-X, 8-XI EXACT (scripts/exact_tod.py, results/exact_tod_2026-12-17.txt, FINAL ok). The ten-of-diamonds of Goldberg 1976 [5]
   rebuilt: the body-centred cubic Delaunay tetrahedron T = (+-1,0,0), (0,+-1,1) (Sommerville No. 1) plus, on each face, the cone
   from the neighbour's centre (a quarter of the neighbour, the No. 4 piece) = the convex hull of the rhombs (+-1,0,0), (0,+-1/2,0)
