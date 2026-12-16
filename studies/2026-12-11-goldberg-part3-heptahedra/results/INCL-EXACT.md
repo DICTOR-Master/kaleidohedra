@@ -249,3 +249,8 @@ gcd = (b1² − 3b1 + 3b2² + 3b2 + 3)² for (0,3) and (b1² − b1 + 3b2² + 3b
 
 ## 7-V own type 5 (0,3): candidates + member test (16 Dec 2026, job incl-sown5-0304, l03)
 Quotient h/gcd: eliminant real roots 165; common real (b1, b2) with b1 in (-1, 2): 182; **25 convex**. Member test (complete resultant solve, planted-solution control found at all 25): **0 tilted solutions, 0 members** (survey, 75 digits). (0,4): 32 convex candidates, member test running.
+
+## 7-V own type 5 (0,4): candidates + member test (16 Dec 2026, job incl-sown5-0304, l04)
+Quotient h/gcd: eliminant real roots 195; common real (b1, b2) with b1 in (-1, 2): 188; **32 convex** (26 distinct after polishing). Member test: planted-solution control found at all 26; **0 tilted solutions, 0 members** (survey, 75 digits).
+
+**7-V own type 5, all three remaining labellings (0,1), (0,3), (0,4): no tilted member (survey).** With types 3-15 and the other own types settled, 7-V is settled at survey level. Before Part III v2 states it: an exact/certified version (certified root isolation of the eliminant factors is already rigorous; still to certify: the convexity filter and the absence of a real tilted solution at each of the 29 + 25 + 26 candidates).
