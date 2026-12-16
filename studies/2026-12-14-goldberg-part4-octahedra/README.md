@@ -82,3 +82,17 @@ Source now in the library: sources/goldberg-1981-octahedra/goldberg1981o.pdf (+ 
 Note for the paper (crossover, to place carefully): Goldberg's 16-faced space-filler 16-I ("fundamental domain of the diamond
 crystal", Section 5) is the triakis truncated tetrahedron = the four DICTO T-heptahedra of the tetrahedron (#126); its divisions
 8-XXXII..XXXIV, 8-XXXVI and 7-XXXVI are divisions of that union (to check piece by piece before any claim).
+
+## Method (DICTO, 16 Dec 2026): read across Goldberg's papers, not in our order
+"when we struggle with goldberg maybe potential answers are in his other earlier or subsequent papers ... what he had figured out
+before writing other papers in a different order to our assumption." Applied here: the octahedra's parent cells are described in other
+papers, and the enneahedra paper (1982) cuts the SAME parents in halves where the octahedra paper cuts quarters:
+- ten-of-diamonds (8-X = 1/4, 8-XI = 1/2): defined in "Several new space-filling polyhedra" (sources/goldberg-1979-several-new; its
+  Fig. 6 shows the ten-of-diamonds and its derivatives); 9-VII = 1/2 in the enneahedra paper.
+- pencil cube (8-XII = 1/4, 8-XXXV = 1/2): built in the enneahedra paper (cube + two of its six centre pyramids; 9-II, 9-II-0 = halves).
+- 12-V trapezoidal honeycomb cell (8-XX = 1/2): the dodecahedral paper (Fig. 4, sources/goldberg-1981-dodecahedral); 9-XI-1/2 halves.
+- 8-V (cube pyramids paired, stretched along x = y = z): the same stretch makes 9-I-1..3 in the enneahedra paper.
+So each Part IV fraction is rebuilt from the parent as Goldberg drew it there, and the 8- and 9- pieces of one parent are checked together.
+Applied to Part III (7-V own type 5, open): every paper read for "inclined" (16 Dec); Goldberg only states the column argument (a right or
+inclined prism over a plane-filler fills space; hexahedra 6-XVIII adds the condition "bases at right angles to the plane containing the
+base-edges"). Nothing bears on our open own-type-5 labellings; they stay with the exact computation.
