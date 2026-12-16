@@ -287,3 +287,16 @@ Walk sets are Minkowski sums of the crossings' triangles (order-free), nested by
 ## Cell contacts beside atom counts (16 Dec, period ≤ 8, K = 10; results/cellcontact_counts_p8_K10_2026-12-16.txt, FINAL ok)
 470 distinct cell-contact sequences. 84 atom-count classes containing more than one stacking: all 84 split by the cell contacts. Shared cell-contact sequences: 136, of which 134 mirror (reversed word); 2 not: cccchhh = ccchchh = ccchhch and ccccchhh = ccchcchh = ccchhcch (to shell 10; extend). Shown to DICTO as DRAFT-cell-contacts-beside-atom-counts-1612.pdf before rule-paper text.
 - Shell 20 (results/cellcontact_coinc_K20_2026-12-16.txt, FINAL ok): both non-mirror cell coincidences HOLD to shell 20: cccchhh 5↓ = cccchhh 6↑ = ccchchh 5↑ = ccchhch 5↓; ccccchhh 1↑ = ccccchhh 7↓ = ccchcchh 7↑ = ccchhcch 7↓. A rule for the cell contacts is still to find.
+
+## THE CELL-CONTACT RULE (Fable, 16 Dec 2026; checked by me: cc_rule.py on both data files, FINAL ok, 0 mismatches)
+Cell neighbours (cc_nbrs.py, read off the exact cells by 5-letter window): 6 in-layer, the 4 bonds; letter c: lower atom of bilayer k
+touches 3 lower atoms of k+1 and upper of k-1 touches 3 upper of k ("c-steps"); letter h: upper of j-1 touches the one atom straight above
+in j+1 ("h-step"). Sizes: in-layer 2, slanted bond / c-step 1, vertical bond / h-step 0. Layer t within n steps = hexagon S(P, M) with
+P + M = sigma_n(t) (largest walk size), P - M = w(t) (signed Hägg crossings): Count(n) = sum_t [F(sigma_n, w) - F(sigma_{n-1}, w)],
+F(s, w) = T_{s+1} + (s^2 - w^2)/4. "3 sigma law": sigma_n(t) = 2n - kappa(t) once reached (verified, period <= 11, n <= 36; unproved).
+Same Minkowski mechanism as the Hägg count rule. Tests: p8/K10 944 kinds 0 mismatches; K20 90 kinds 0 mismatches. Invariant = per-layer
+(arrival, kappa, |w|) ~ the whole environment up to mirror: 472 classes, 470 sequences; the 8 extra pairs = the two known coincidences.
+Coincidences (formula, period <= 11, n <= 36; results/cc_rule_search_p11_n36): 30 non-mirror; all are reversals of a letter block lying
+OPPOSITE the atom in the period (seen at equal distance above and below); 23 of 30 are c^k hh <-> hh c^k. Converse (period <= 10, n <= 30,
+results/cc_rule_reverse_p10_n30): non-opposite reversals keep the count 0 / 33,854; opposite 26 / 4,878 (mirror cases not yet removed).
+OPEN: exact condition + proof of the cancellation; proofs of the neighbour rule (all stackings) and of the 3 sigma law; Lean.

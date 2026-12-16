@@ -1,0 +1,32 @@
+  cchchhc = cchhhcc: blocks (start, length) [(3, 3)]; layers that differ all inside the blocks: True; differing layers within reach 16 block centre above at +7.5, below at -6.5
+  cchcchhc = cchhhccc: blocks (start, length) [(3, 4)]; layers that differ all inside the blocks: True; differing layers within reach 19 block centre above at +8.5, below at -7.5
+  cchccchhc = cchhhcccc: blocks (start, length) [(3, 5)]; layers that differ all inside the blocks: True; differing layers within reach 28 block centre above at +9.5, below at -8.5
+  cchcchhcc = cchchhccc: blocks (start, length) [(4, 3)]; layers that differ all inside the blocks: True; differing layers within reach 10 block centre above at +9.5, below at -8.5
+  cchchhhhc = cchhhhhcc: blocks (start, length) False; layers that differ all inside the blocks: False; differing layers within reach 24
+  hhccchhhc = hhcchhchc: blocks (start, length) [(4, 3)]; layers that differ all inside the blocks: True; differing layers within reach 12 block centre above at +9.5, below at -8.5
+  cchcccchhc = cchhhccccc: blocks (start, length) [(3, 6)]; layers that differ all inside the blocks: True; differing layers within reach 36 block centre above at +10.5, below at -9.5
+  cchccchhcc = cchchhcccc: blocks (start, length) [(4, 4)]; layers that differ all inside the blocks: True; differing layers within reach 19 block centre above at +10.5, below at -9.5
+  cchcchhhhc = cchhhhhccc: blocks (start, length) False; layers that differ all inside the blocks: False; differing layers within reach 35
+  cchchhchhc = cchhhchhcc: blocks (start, length) [(3, 3), (6, 3)]; layers that differ all inside the blocks: True; differing layers within reach 22
+  hhcccchhhc = hhcchhcchc: blocks (start, length) [(4, 4)]; layers that differ all inside the blocks: True; differing layers within reach 19 block centre above at +10.5, below at -9.5
+  cchccccchhc = cchhhcccccc: blocks (start, length) [(3, 7)]; layers that differ all inside the blocks: True; differing layers within reach 39 block centre above at +11.5, below at -10.5
+  cchcccchhcc = cchchhccccc: blocks (start, length) [(4, 5)]; layers that differ all inside the blocks: True; differing layers within reach 26 block centre above at +11.5, below at -10.5
+  cchccchhccc = cchcchhcccc: blocks (start, length) [(5, 3)]; layers that differ all inside the blocks: True; differing layers within reach 12 block centre above at +11.5, below at -10.5
+  cchccchhhhc = cchhhhhcccc: blocks (start, length) False; layers that differ all inside the blocks: False; differing layers within reach 39
+  cchcchhchhc = cchhhchhccc: blocks (start, length) False; layers that differ all inside the blocks: False; differing layers within reach 33
+  cchcchhhhcc = cchchhhhccc: blocks (start, length) False; layers that differ all inside the blocks: False; differing layers within reach 19
+  cchchhcchhc = cchhhcchhcc: blocks (start, length) [(3, 3), (7, 3)]; layers that differ all inside the blocks: True; differing layers within reach 19
+  cchchhhhhhc = cchhhhhhhcc: blocks (start, length) False; layers that differ all inside the blocks: False; differing layers within reach 31
+  cchhhchhchh = cchhhhhcchh: blocks (start, length) [(5, 3)]; layers that differ all inside the blocks: True; differing layers within reach 12 block centre above at +11.5, below at -10.5
+  cchhhchhhhc = cchhhhhchhc: blocks (start, length) [(5, 3)]; layers that differ all inside the blocks: True; differing layers within reach 12 block centre above at +11.5, below at -10.5
+  chcccchhhch = chccchhchch: blocks (start, length) [(5, 3)]; layers that differ all inside the blocks: True; differing layers within reach 10 block centre above at +11.5, below at -10.5
+  chcchchhcch = chcchhhccch: blocks (start, length) [(5, 3)]; layers that differ all inside the blocks: True; differing layers within reach 12 block centre above at +11.5, below at -10.5
+  chhchchhchh = chhchhhcchh: blocks (start, length) [(5, 3)]; layers that differ all inside the blocks: True; differing layers within reach 12 block centre above at +11.5, below at -10.5
+  chhchchhhhc = chhchhhchhc: blocks (start, length) [(5, 3)]; layers that differ all inside the blocks: True; differing layers within reach 12 block centre above at +11.5, below at -10.5
+  hchhhchhcch = hchhhhhccch: blocks (start, length) [(5, 3)]; layers that differ all inside the blocks: True; differing layers within reach 12 block centre above at +11.5, below at -10.5
+  hhccccchhhc = hhcchhccchc: blocks (start, length) [(4, 5)]; layers that differ all inside the blocks: True; differing layers within reach 27 block centre above at +11.5, below at -10.5
+  hhcccchhchc = hhccchhcchc: blocks (start, length) [(5, 3)]; layers that differ all inside the blocks: True; differing layers within reach 10 block centre above at +11.5, below at -10.5
+  hhccchhhhhc = hhcchhhhchc: blocks (start, length) False; layers that differ all inside the blocks: False; differing layers within reach 23
+  hhhchchhcch = hhhchhhccch: blocks (start, length) [(5, 3)]; layers that differ all inside the blocks: True; differing layers within reach 12 block centre above at +11.5, below at -10.5
+30 coincidences (period <= 11, n <= 36): 23 are moves c^k hh <-> hh c^k; 23 have every other layer unchanged
+single moves chh -> hhc away from the atom's own bilayer, all environments: 3492; of these the count is kept in 13

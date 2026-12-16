@@ -1,0 +1,8 @@
+1966 environments (period <= 10), 38732 block reversals, n <= 30
+   block opposite the atom: False  count kept: False  33854
+   block opposite the atom: True   count kept: False  4852
+   block opposite the atom: True   count kept: True   26
+opposite blocks, by (inner borders equal above/below, outer borders equal above/below):
+   borders (False, False)  count kept: False  4852
+   borders (False, False)  count kept: True   26
+kept, block not opposite (first 12): []
