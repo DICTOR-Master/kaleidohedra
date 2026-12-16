@@ -1,0 +1,58 @@
+✔ [8939/8955] Built NeighbourRule.L_fft (13s)
+✔ [8940/8955] Built NeighbourRule.U_ttt (14s)
+✔ [8941/8955] Built NeighbourRule.U_fff (15s)
+✔ [8942/8955] Built NeighbourRule.U_ttf (15s)
+✔ [8943/8955] Built NeighbourRule.U_tft (15s)
+✔ [8944/8955] Built NeighbourRule.U_ftf (15s)
+✔ [8945/8955] Built NeighbourRule.L_ftf (16s)
+✔ [8946/8955] Built NeighbourRule.L_tft (15s)
+✔ [8947/8955] Built NeighbourRule.L_tff (16s)
+✔ [8948/8955] Built NeighbourRule.L_ttf (16s)
+✔ [8949/8955] Built NeighbourRule.L_ftt (16s)
+✔ [8950/8955] Built NeighbourRule.U_fft (16s)
+✔ [8951/8955] Built NeighbourRule.U_ftt (16s)
+✔ [8952/8955] Built NeighbourRule.U_tff (16s)
+✔ [8953/8955] Built NeighbourRule.L_fff (16s)
+✔ [8954/8955] Built NeighbourRule.Local (1.8s)
+✔ [8955/8955] Built NeighbourRule.Rule (1.8s)
+Build completed successfully (8955 jobs).
+lake build exit 0, 24 s
+scan NeighbourRule/L_fff.lean: 334 lines, 17667 bytes, forbidden words: 0
+scan NeighbourRule/L_fft.lean: 334 lines, 17017 bytes, forbidden words: 0
+scan NeighbourRule/L_ftf.lean: 314 lines, 15631 bytes, forbidden words: 0
+scan NeighbourRule/L_ftt.lean: 314 lines, 16064 bytes, forbidden words: 0
+scan NeighbourRule/L_tff.lean: 314 lines, 16149 bytes, forbidden words: 0
+scan NeighbourRule/L_tft.lean: 314 lines, 15541 bytes, forbidden words: 0
+scan NeighbourRule/L_ttf.lean: 334 lines, 16924 bytes, forbidden words: 0
+scan NeighbourRule/L_ttt.lean: 334 lines, 17387 bytes, forbidden words: 0
+scan NeighbourRule/U_fff.lean: 334 lines, 17659 bytes, forbidden words: 0
+scan NeighbourRule/U_fft.lean: 314 lines, 16150 bytes, forbidden words: 0
+scan NeighbourRule/U_ftf.lean: 314 lines, 15631 bytes, forbidden words: 0
+scan NeighbourRule/U_ftt.lean: 334 lines, 16917 bytes, forbidden words: 0
+scan NeighbourRule/U_tff.lean: 334 lines, 17012 bytes, forbidden words: 0
+scan NeighbourRule/U_tft.lean: 314 lines, 15545 bytes, forbidden words: 0
+scan NeighbourRule/U_ttf.lean: 314 lines, 16059 bytes, forbidden words: 0
+scan NeighbourRule/U_ttt.lean: 334 lines, 17375 bytes, forbidden words: 0
+scan NeighbourRule/Local.lean: 65 lines, 1850 bytes, forbidden words: 0
+scan NeighbourRule/Rule.lean: 45 lines, 1810 bytes, forbidden words: 0
+'StackingGeometry.local_L_fff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_L_fft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_L_ftf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_L_ftt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_L_tff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_L_tft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_L_ttf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_L_ttt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_U_fff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_U_fft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_U_ftf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_U_ftt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_U_tff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_U_tft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_U_ttf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_U_ttt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.local_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.neighbour_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.touch_count_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+FINAL ok

@@ -1,0 +1,17 @@
+Build completed successfully (8937 jobs).
+lake build exit 0, 4 s
+scan NeighbourRule/Basic.lean: 309 lines, 14478 bytes, forbidden words: 0
+scan NeighbourRule/Window.lean: 458 lines, 24838 bytes, forbidden words: 0
+'StackingGeometry.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.far_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.touch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.TouchN_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.near_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.near_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.small_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.contact_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.contact_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.rule_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.rule_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackingGeometry.rule_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+FINAL ok

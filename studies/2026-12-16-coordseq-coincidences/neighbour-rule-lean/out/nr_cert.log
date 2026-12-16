@@ -1,0 +1,19 @@
+case L_ttt: 28 atoms at squared distance <= 41; network 16; witnesses 16 (least margin 1); certificates 12 (places used: [2]); touching = network: True
+case L_ttf: 28 atoms at squared distance <= 41; network 13; witnesses 13 (least margin 1); certificates 15 (places used: [2]); touching = network: True
+case L_tft: 26 atoms at squared distance <= 41; network 11; witnesses 11 (least margin 1); certificates 15 (places used: [2]); touching = network: True
+case L_tff: 26 atoms at squared distance <= 41; network 14; witnesses 14 (least margin 1); certificates 12 (places used: [2]); touching = network: True
+case L_ftt: 26 atoms at squared distance <= 41; network 14; witnesses 14 (least margin 1); certificates 12 (places used: [2]); touching = network: True
+case L_ftf: 26 atoms at squared distance <= 41; network 11; witnesses 11 (least margin 1); certificates 15 (places used: [2]); touching = network: True
+case L_fft: 28 atoms at squared distance <= 41; network 13; witnesses 13 (least margin 1); certificates 15 (places used: [2]); touching = network: True
+case L_fff: 28 atoms at squared distance <= 41; network 16; witnesses 16 (least margin 1); certificates 12 (places used: [2]); touching = network: True
+case U_ttt: 28 atoms at squared distance <= 41; network 16; witnesses 16 (least margin 1); certificates 12 (places used: [2]); touching = network: True
+case U_ttf: 26 atoms at squared distance <= 41; network 14; witnesses 14 (least margin 1); certificates 12 (places used: [2]); touching = network: True
+case U_tft: 26 atoms at squared distance <= 41; network 11; witnesses 11 (least margin 1); certificates 15 (places used: [2]); touching = network: True
+case U_tff: 28 atoms at squared distance <= 41; network 13; witnesses 13 (least margin 1); certificates 15 (places used: [2]); touching = network: True
+case U_ftt: 28 atoms at squared distance <= 41; network 13; witnesses 13 (least margin 1); certificates 15 (places used: [2]); touching = network: True
+case U_ftf: 26 atoms at squared distance <= 41; network 11; witnesses 11 (least margin 1); certificates 15 (places used: [2]); touching = network: True
+case U_fft: 26 atoms at squared distance <= 41; network 14; witnesses 14 (least margin 1); certificates 12 (places used: [2]); touching = network: True
+case U_fff: 28 atoms at squared distance <= 41; network 16; witnesses 16 (least margin 1); certificates 12 (places used: [2]); touching = network: True
+16 local cases; network sizes [11, 13, 14, 16] (must be 11, 13, 14, 16): True; elementary inequalities certified: 6712
+control: 192 windows, 384 exact cells; local cases met: 16 of 16; in every cell the atoms at squared distance <= 41 are K and the face atoms are N: True
+FINAL ok (neighbour-rule certificates: exact, all local cases, 384 cells compared)
