@@ -188,6 +188,7 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   each slab-1 prism fused with the slab-2 prism across its base rectangle. Piece convex (hull volume = sum of the two prisms),
   F8 E14 44-44 = Goldberg's, for three shapes (apexes strictly inside the bases; an apex over a base edge gives a coplanar pair and
   only seven faces). The two kinds of piece in the stack are point reflections of each other; when one triangle is isosceles, also
-  a half-turn (proper congruence). For general triangles proper congruence is NOT shown (the piece may be chiral: to test as the
-  achiral rule asks before any claim). Note: Section 6 says these fused pieces "are shown as 8-VI-0", the same symbol as the reduced
+  a half-turn (proper congruence). CHIRALITY decided (scripts/vi0_chiral.py, results/vi0_chiral_2026-12-17.txt, exact symmetry search):
+  with an isosceles triangle the piece is achiral (a mirror symmetry), so the stack uses one piece up to rotation; with two scalene
+  triangles it is CHIRAL (its only symmetry the identity), and Goldberg's stack uses the piece AND its mirror image in equal numbers. Note: Section 6 says these fused pieces "are shown as 8-VI-0", the same symbol as the reduced
   gabled rhombohedron of Section 4; same formula 44-44, F287. FOURTEEN Part IV pieces exact.
