@@ -64,9 +64,17 @@ for T in types:
     good = [x for x in tvals if convex_ok(numP(P, x))[0] and all(sp.N(s_.subs(t, x)) > 0 for s_ in sl)]
     rc = [true_res(T, numP(P, x)) for x in good[:2]]
     print(f'type {T}: normal form built; convex sample t: {good[:3]}; TRUE type-{T} residuals there: {[sp.N(x, 3) for x in rc]}', flush=True)
-    for lab, Q in X.labellings(P):
-        u, v, W, Phi, Sg, duv = structure([sp.expand(z) for z in Q])
-        num = sp.numer(sp.together(Phi))
+    XY = [sp.Matrix([sp.cancel(sp.re(z)), sp.cancel(sp.im(z))]) for z in P]       # real coordinates, rational in t, once
+    den = sp.lcm([sp.denom(c) for M in XY for c in M]); bad = [x for f, _ in sp.factor_list(den)[1] for x in sp.Poly(f, t).real_roots()]
+    XY = [M.applyfunc(lambda c: sp.expand(sp.cancel(c*den))) for M in XY]   # polynomial coordinates (Phi is homogeneous: same zeros where den != 0)
+    def labs():
+        for m in (0, 1):
+            V = XY if m == 0 else [sp.Matrix([M[0], -M[1]]) for M in XY[::-1]]
+            Pc = P if m == 0 else [sp.conjugate(z) for z in P[::-1]]
+            for k in range(5): yield (m, k), V[k:] + V[:k], Pc[k:] + Pc[:k]
+    for lab, V, Q in labs():
+        u, v, W, Phi, Sg, duv = structure(V)
+        num = sp.expand(Phi)
         if num == 0: print(f'  lab {lab}: Phi = 0 identically (P\' itself type 2 here?) CHECK', flush=True); continue
         if T in (14, 15):
             val = sp.N(num.subs(t, tvals[0]), 40) if tvals else None
@@ -75,6 +83,7 @@ for T in types:
         for f, _ in sp.factor_list(num)[1]:
             if not f.has(t): continue
             for x in sp.Poly(f, t).real_roots():
+                if x in bad: continue
                 Z = numP(P, x); cv, par = convex_ok(Z)
                 if cv and not par and all(sp.N(s_.subs(t, x)) > 0 for s_ in sl): hits.append(x)
         if not hits: print(f'  lab {lab}: no convex root without parallel sides', flush=True); continue
