@@ -410,3 +410,8 @@ the core of this shadow; "projecting outwards" = the next shells (dodecahedron w
 icosidodecahedron with octahedron); "cutting inwards" = the nesting chain inside each shell (as with the 60 D pieces above).
 Next (lead): build the shadow's shells from pieces: Cleo-Icos core; D pieces for the dodecahedron shell (its cube and tetrahedron cut
 from them as above); the gap between consecutive shells as pieces (Dehn of each gap from the shells' invariants).
+Render (DICTO "render the 600-cell shells with the five solids"): renders/s600.html (+ gen600.py, shot600.mjs), figures/
+cell600-shells-five-solids.png, reading folder cell600-shells-five-solids-1612-0906.pdf. Six panels: inner icosahedron; dodecahedron with
+Euclid's cube and tetrahedron; the larger icosahedron around the dodecahedron; icosidodecahedron with the octahedron; all shells;
+the five solids alone at their shell sizes. Looked at. NOTE: in the shadow the shells are CONCENTRIC, not a single chain: the inner
+icosahedron (radius 0.588) is inside the dodecahedron but overlaps the tetrahedron (inradius 0.289) and the cube.

@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>600-cell shells with the five solids</title>
+<style>body{margin:0;background:#fff;font-family:Georgia,serif}#g{display:grid;grid-template-columns:repeat(3,800px)}.p{position:relative;width:800px;height:870px}
+.p canvas{position:absolute;top:70px;left:0}.t{position:absolute;top:8px;width:100%;text-align:center;font-size:21px;line-height:26px}#f{font-size:18px;text-align:center;padding:6px 0 16px}</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<script src="s600.js"></script></head><body><div id="g"></div>
+<div id="f">DICTO · the 600-cell seen from a vertex: its slices are concentric shells holding all five Platonic solids (exact; classical, after Coxeter) · 16 Dec 2026 · with Claude Code</div>
+<script type="module">
+import * as THREE from 'three';
+import {LineSegments2} from 'three/addons/lines/LineSegments2.js';
+import {LineSegmentsGeometry} from 'three/addons/lines/LineSegmentsGeometry.js';
+import {LineMaterial} from 'three/addons/lines/LineMaterial.js';
+const COL={I1:0x3a70cd,I2:0x3a70cd,D:0x8a5cc4,C:0x488e48,T:0xcd3e28,O:0xe8c852,ID:0x8c8c8c};
+function mesh(polys,col,op=1){const pos=[];for(const P of polys){for(let i=1;i<P.length-1;i++)pos.push(...P[0],...P[i],...P[i+1]);}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();
+ return new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:col,roughness:0.5,metalness:0.08,flatShading:true,side:THREE.DoubleSide,transparent:op<1,opacity:op,depthWrite:op>=1,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1}));}
+function edges(polys,col,w,res){const s=[];for(const P of polys)for(let i=0;i<P.length;i++)s.push(...P[i],...P[(i+1)%P.length]);
+ const g=new LineSegmentsGeometry();g.setPositions(s);const m=new LineMaterial({color:col,linewidth:w});m.resolution.set(res,res);return new LineSegments2(g,m);}
+function dk(c,k=0.72){const x=new THREE.Color(c);x.multiplyScalar(k);return x;}
+const P=[
+ ['slice 1: icosahedron (12 vertices)','the core: DICTO\'s Cleo-Icos basis',[['I1','solid']]],
+ ['slice 2: dodecahedron (20)','with Euclid\'s cube (8, one 24-cell) and its tetrahedron',[['D','glass'],['C','wire'],['T','solid']]],
+ ['slice 3: the larger icosahedron (12)','φ times slice 1, around the dodecahedron',[['I2','glass'],['D','wire']]],
+ ['middle slice: icosidodecahedron (30)','with the octahedron (6, the same 24-cell)',[['ID','glass'],['O','solid']]],
+ ['all shells in one shadow','I ⊂ D ⊃ C ⊃ T, ⊂ I ⊂ icosidodecahedron ⊃ O',[['ID','wire'],['I2','wire'],['D','wire'],['C','wire'],['O','wire'],['T','solid'],['I1','solid']]],
+ ['the five solids alone, as they sit','D, I (inner), C, T, O at their shell sizes',[['D','wire'],['C','wire'],['O','wire'],['T','glass'],['I1','solid']]]];
+P.forEach(([t1,t2,items])=>{const div=document.createElement('div');div.className='p';document.getElementById('g').appendChild(div);
+ const t=document.createElement('div');t.className='t';t.innerHTML=`<b>${t1}</b><br>${t2}`;div.appendChild(t);
+ const S=800,r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(2);r.setSize(S,S);r.setClearColor(0xffffff);div.appendChild(r.domElement);
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,0.1,100);cam.position.copy(new THREE.Vector3(0.6,0.45,0.66).normalize().multiplyScalar(1.12/Math.tan(15*Math.PI/180)));cam.lookAt(0,0,0);
+ sc.add(new THREE.HemisphereLight(0xffffff,0x8888aa,1.1));const L=new THREE.DirectionalLight(0xffffff,1.5);L.position.set(3,5,4);sc.add(L);const res=2*S;
+ for(const [k,m] of items){const D=S6[k];if(m==='solid'){sc.add(mesh(D,COL[k]));sc.add(edges(D,0x151515,2.6,res));}
+  else if(m==='glass'){sc.add(mesh(D,COL[k],0.16));sc.add(edges(D,dk(COL[k]),2.6,res));} else sc.add(edges(D,dk(COL[k]),2.8,res));}
+ r.render(sc,cam);});
+window.READY=true;
+</script></body></html>
