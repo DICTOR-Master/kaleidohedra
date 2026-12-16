@@ -170,3 +170,9 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   checked to fill the prism; 15-degree grid, h = 0.5): the same four octahedra (2204-1(10), 1331-(12), 2222-(12), 440-(12)), not 3113-(12).
   So within the symmetries of the prism no quarter has three hexagons: Goldberg's four pieces are probably NOT carried onto each other by
   symmetries of the prism (pairs fitted by other motions). PARKED; next: read his reference for the hexagonal-prism division, if any.
+- 8-V, 8-XXIX EXACT (scripts/exact_v_xxix.py, results/exact_v_xxix_2026-12-17.txt, FINAL ok). Reading (to compare with Fig. 2 when
+  DICTO's PDF is next opened): 8-V = the square bipyramid of two of the cube's six centre pyramids, across a face of the cubic tiling
+  (the classical tiling by these bipyramids, three per cube), stretched along x = y = z (affine, so still a tiling): F8 E12 8-60 =
+  Goldberg's, for stretches k = 0, 1/2, 2. 8-XXIX = half of it, cut through the centre separating one face's corners from the
+  opposite face's: F8 E15 1034-36 = Goldberg's, the other half its point reflection (a symmetry of the bipyramid), so the halves tile.
+  THIRTEEN Part IV pieces exact. Next by the order: 8-VI / 8-VI-0 (grooved slabs), then the joins 8-XXI..XXIII(-1).
