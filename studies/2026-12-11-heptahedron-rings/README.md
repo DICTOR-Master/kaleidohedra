@@ -18,3 +18,12 @@ centre over each face, squares and pentagons split at their centres) take the sa
 Ring sides against the mean side s, and ring angles (scripts/platonic_rings.py, float; platonic-rings.json per face):
 dodecahedron 0.76–1.26 s, 37°–90°; icosahedron 0.98–1.03 s, 58°–63° (almost no strain); cube 0.65–1.29 s, 35°–90°;
 tetrahedron 0.77–1.26 s, 35°–109°; octahedron 0.84–1.19 s, 45°–90°. Renders: figures/platonic-rings-b1nr.png, -six.png.
+
+## Scutoid-Frustum, hexagon to pentagon, in rings (DICTO 16 Dec 2026: built the heptahedron from B1NR; "yes render the 108-ring
+## scutoid frustum")
+Found by studies/2026-12-16-coordseq-coincidences sf_rings.py: in the heptahedron's own lattice (faces in the four tetrahedron plane
+directions = the stella octangula planes, corners on the lattice, so every face tiles by whole ring triangles), the only
+hexagon-to-pentagon Scutoid-Frustum with offsets 0..6: ends hexagon 30 rings and parallel pentagon 23; sides two pentagons 15 + 15,
+three quadrilaterals 8 + 8 + 8, one triangle 1 whose lower corner is the scutoid corner; 12 corners, three edges at each: 108 rings
+(the heptahedron: 120). Render scripts/render_sf_rings.py (counts asserted in the script), figures/scutoid-frustum-rings.png. Ties not
+drawn.
