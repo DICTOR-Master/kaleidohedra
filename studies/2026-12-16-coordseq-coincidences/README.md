@@ -156,3 +156,5 @@ scripts/atomcell_exact.py: the Voronoi cells in Fractions (frame (u, v√3, w√
 3 hexagons, a 9-gon; 52), 14 faces (10 triangles, 4 hexagons; 54), 13 faces (9 triangles, 3 hexagons, a 9-gon; 54); every cell has 4
 bond faces. Controls: the c cell is the 16-I; in every word the cells of one period fill its volume (the c- and h-type cells of mixed
 stackings differ in volume; only their mean is the volume per atom).
+
+**Render (16 Dec, DICTO "render the four heptahedra forming the 16 sided solid"):** figures/atom-cell-four-heptahedra.png (scripts/render_atom_cell.py, FINAL ok: pieces 2 each, cell 8, 12 triangles + 4 hexagons, each piece 7 faces).
