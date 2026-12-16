@@ -8,3 +8,14 @@ characterizes SiC polytype sites by coordination sequences and may state such co
 Prior art found 16 Dec (not opened, Springer): a Russian paper computing Θ series of SiC polytypes, whose expansions give the
 coordination sequences of the nonequivalent sites and relate them to local site symmetry: https://link.springer.com/article/10.1134/1.1130748
 (to identify authors/year and read if a free copy exists). O'Keeffe 1991 itself: no free copy found yet.
+
+## Why? First tests (16 Dec, DICTO: "can we test why with our app models?")
+- scripts/profile.py: the 4H hexagonal atom and the 8H middle-cubic atom have the SAME number of atoms in EVERY atomic layer at every
+  distance n <= 30 (lower atom vs lower atom, upper vs upper; lower vs upper equal after reflection). So the equality is slab by slab,
+  not a cancellation between layers, although the stackings differ from the 3rd bilayer out (4H up: c h c h ..., 8H up: c h c c c h).
+- scripts/layer_rule.py (period <= 8, n <= 16): the count in layer j is fixed by the h/c word of the bilayers between, and the start
+  bilayer's own label and the end bilayer's label do not matter; at n <= 16 many inner words give the same column.
+- scripts/nearest_h.py (period <= 9, n <= 40): the distances to the nearest hexagonal bilayer above and below are NECESSARY (no
+  sequence occurs with two different distance pairs) but NOT sufficient (17 distance pairs carry more than one sequence). So farther
+  hexagonal layers matter, in a coarser way than the full word. Rule not found yet. Both 4H-h and 8H-middle-c atoms have their nearest
+  hexagonal bilayers at distance 2 above and below and are not hexagonal-adjacent themselves.
