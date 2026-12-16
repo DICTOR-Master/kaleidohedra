@@ -119,3 +119,8 @@ words carry which solids, and whose cells Goldberg's parents are); to be restate
   F8, 17 edges, 2204-1(10); on the other half F8, 18 edges, 2222-(12) (the formula of 8-IV). The 8 pieces of the square prism stay
   congruent under the cut (the group carries z = h to z = -h), so every member fills space: Part III's parts method applies directly.
   To do: the (f, h) boundary between the two types exactly; 8-XXV, 8-XXVI the same way from 7-XXVIII, 7-XXIX.
+- 8-XXV and 8-XXVI FOUND (scripts/slice_pin.py): 7-XXVIII (hexagonal pinwheel) and 7-XXIX (triangular pinwheel) cut at |z| <= h give
+  Goldberg's F8, 17 edges, 2204-1(10) on a large part of the (f, h) grid (153 and 168 of 361 points); elsewhere 2222-(12) again, and at
+  a few points 9- and 10-faced hulls (to check: f outside the range where the Part III piece is convex - the survey takes hulls). Same
+  space-filling argument as 8-XXIV (the cut planes are carried to each other by each prism's group). Next: exact (f, h) regions, then
+  Lean (the three Part III pinwheel files + one cut).
