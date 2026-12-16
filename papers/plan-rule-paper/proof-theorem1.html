@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Rule paper: proof of Theorem 1, 16 December 2026</title>
+<link rel="stylesheet" href="../paper.css">
+<style>.status{border:2px solid #a00;border-radius:2mm;padding:2mm 3mm;margin:3mm 0;font-size:9pt;color:#300;background:#fff6f6} .thm{border-left:3px solid #c9a24a;padding-left:3mm;margin:2mm 0}</style>
+</head><body>
+<img class="watermark" src="../dicto-logo.png" alt="">
+<img class="logo" src="../dicto-logo.png" alt="DICTO">
+<h1>The rule paper: proof of Theorem 1<br><span style="font-size:0.72em;font-weight:normal">Working draft of 16 December 2026 (DICTO: "write the proof first")</span></h1>
+<div class="meta"><b>DICTO</b> (artist, Osaka, Japan)<br>PLAN, not for publication. Drafting with Claude (Anthropic).</div>
+<div class="status"><b>Status.</b> A complete argument, checked against the exact coordination sequences of every atom of every stacking of period ≤ 8 to n = 40 (190 atom kinds, 0 mismatches for Theorem 1 and for the Corollary, script split_formula_check.py). One step uses a standard fact about lattice polygons (Lemma 2), cited, not re-proved here. For Fable's review and formalization. The mechanism is Conway and Sloane's for sphere packings (1997, §4); what is ours is its form for the tetrahedral networks and its consequences.</div>
+
+<h2>1. The network in layers</h2>
+<p>Number the atomic layers of a stacking by t: in bilayer k the lower atoms are layer 2k and the upper atoms layer 2k + 1. Every bond joins two consecutive layers: between 2k and 2k + 1 the vertical bond (no sideways move); between 2k + 1 and 2k + 2 the three slanted bonds, which move an atom sideways by one of the three vectors of a small triangle T or of the opposite triangle −T (T = {d₁, d₂, d₃}, d₁ + d₂ + d₃ = 0). Which of the two is fixed by the stacking: the move from layer k to k + 1 is cyclic (A→B→C) or anticyclic, which is exactly <b>Hägg's sign + or − (1943)</b>; going down through the same bonds gives the opposite triangle. In Jagodzinski's letters, an h turns the sign and a c keeps it.</p>
+
+<h2>2. Statement</h2>
+<div class="thm"><b>Theorem 1.</b> Let an atom lie in layer t₀ and let t be another layer, d = |t − t₀|. Among the slanted crossings between t₀ and t, let a go one way (T) and b the other (−T), counted in the direction from t₀ to t. Then the number of atoms of layer t at distance n from the atom is 0 if n &lt; d or n − d is odd, and otherwise
+<br>&nbsp;&nbsp;T<sub>s+1</sub> + ab &nbsp;if n = d, &nbsp;&nbsp;&nbsp;&nbsp; 3(s + 2m) &nbsp;if n = d + 2m, m ≥ 1,
+<br>where s = a + b and T<sub>r</sub> = r(r + 1)/2; for t = t₀: 1 at n = 0 and 3n at even n ≥ 2. In particular it depends only on d, s and the unordered split {a, b}.</div>
+<div class="thm"><b>Corollary (the count of an atom).</b> S(n) = D(n) + a⁺ₙ b⁺ₙ + a⁻ₙ b⁻ₙ, where D(n) is the coordination sequence of cubic diamond (A005893) and (a⁺ₙ, b⁺ₙ), (a⁻ₙ, b⁻ₙ) are the splits of the crossings up to the layer n above and down to the layer n below. (The tetrahedral form of Conway and Sloane's S(n) = fcc(n) + a₋ₙb₋ₙ + aₙbₙ.)</div>
+
+<h2>3. Proof</h2>
+<p><b>Walks.</b> The network is bipartite by the parity of t and every bond changes t by one. Let W<sub>n</sub>(t) be the set of sideways displacements of the ends of walks of length n from the atom that end in layer t. A walk can go along a bond and back, so W<sub>n</sub>(t) ⊆ W<sub>n+2</sub>(t); hence the atoms of layer t at distance exactly n are those in W<sub>n</sub>(t) but not in W<sub>n−2</sub>(t), and the count is |W<sub>n</sub>(t)| − |W<sub>n−2</sub>(t)|.</p>
+<p><b>Order does not matter.</b> A walk crosses each layer of bonds some number of times up and down; each slanted crossing adds a free choice from T or −T, each vertical crossing adds nothing. So the displacements of all walks with given crossing numbers form the Minkowski sum S(p, q) = T + … + T + (−T) + … + (−T) (p and q copies), whatever the ORDER of the crossings. Between t₀ and t every layer of bonds is crossed once more in the direction of t than back; outside it, equally often each way. A slanted layer crossed r + 1 times forward and r times back gives (r + 1) copies of its triangle and r of the opposite one. Adding up: a walk of length n = d + 2m with R extra slanted back-and-forths has displacement set S(a + R, b + R), R ≤ m.</p>
+<p><b>Lemma 1 (nesting).</b> S(p, q) ⊆ S(p + 1, q + 1), because T + (−T) contains 0 (dᵢ − dᵢ). So W<sub>n</sub>(t) = S(a + m, b + m): every atom stands next to a slanted layer of bonds (an upper atom above it, a lower atom below it), so each extra two steps can be spent on a slanted back-and-forth, R = m is reached, and every smaller R gives a subset.</p>
+<p><b>Lemma 2 (counting).</b> S(p, q) is the set of lattice points of the hexagon pT + q(−T) with sides p, q, p, q, p, q, and |S(p, q)| = T<sub>p+q+1</sub> + pq. (In the plane the lattice points of a Minkowski sum of lattice polygons are the sums of their lattice points; the count of the hexagon is Conway and Sloane's P(a, b) = T<sub>a+b+1</sub> + ab, 1997, §4. To cite precisely, or to prove directly by induction on p + q.)</p>
+<p><b>Conclusion.</b> At n = d (m = 0) the count is |S(a, b)| = T<sub>s+1</sub> + ab. For m ≥ 1 it is |S(a + m, b + m)| − |S(a + m − 1, b + m − 1)| = (T<sub>s+2m+1</sub> − T<sub>s+2m−1</sub>) + (a + m)(b + m) − (a + m − 1)(b + m − 1) = (2(s + 2m) + 1) + (s + 2m − 1) = 3(s + 2m), independent of the split. At t = t₀, S(m, m) gives 1 and then 3n. ∎</p>
+<p><b>Corollary.</b> Sum over all layers. The layers with m ≥ 1 and the layer t₀ give amounts depending only on d and s, the same as in cubic diamond (where every split is (s, 0) and every product 0); only the two layers at d = n exactly carry a product ab. So S(n) = D(n) + a⁺ₙb⁺ₙ + a⁻ₙb⁻ₙ. ∎</p>
+
+<h2>4. Consequences</h2>
+<p>(i) Two atoms whose split profiles agree (up to the mirror) have equal counts at every distance: Theorem 2, "if". The "only if" (equal counts force equal profiles) holds in every case computed (period ≤ 12, n ≤ 60: 10 222 = 10 222 pairs) and is <b>not yet proved</b>: equal sums a⁺b⁺ + a⁻b⁻ at every n must be shown to force equal splits on each side.</p>
+<p>(ii) Cubic diamond has the least count at every distance (all products 0); the largest products come from alternating signs, as in lonsdaleite: the tetrahedral counterpart of Conway and Sloane's Theorem 4.1 (fcc least, hcp greatest).</p>
+<p>(iii) In Hägg's notation (+ and − for each layer move, 1943) the rule is immediate to read: count the + and the − between the two layers. Zhdanov's run lengths (1945) and Jagodzinski's h/c (1949) hide it; DICTO's intuition (16 December) that the rule belongs to the older notation is borne out in this sense. Whether Hägg or a later author stated such a count: to search.</p>
+
+<h2>For Fable (narrow remit)</h2>
+<p>Review Sections 1–3; give Lemma 2 a precise reference or a short proof; attempt the "only if" of Theorem 2; formalize Theorem 1 in Lean (the walk sets as Minkowski sums of finite sets in ℤ²). Data: results/rule_split_p12_n60, split_formula_check.py.</p>
+</body></html>

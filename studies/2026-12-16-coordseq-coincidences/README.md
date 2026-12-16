@@ -265,3 +265,6 @@ Consequence: the rule paper credits Conway–Sloane for the mechanism; its claim
 the Voronoi-graph (cell-contact) sequences and the heptahedra.
 
 **Full test (job rule-split, results/rule_split_p12_n60_2026-12-16.txt):** period ≤ 12 (102 stackings, 2130 atom kinds), n ≤ 60: 10222 pairs with equal atom counts = 10222 pairs with equal split profiles (up to the mirror); both differences 0. Bounded, not proved.
+
+## PROOF of the split rule (16 Dec; papers/plan-rule-paper/proof-theorem1.html)
+Walk sets are Minkowski sums of the crossings' triangles (order-free), nested by T + (−T) ∋ 0, so W_n(t) = S(a + m, b + m) with |S(p, q)| = T_{p+q+1} + pq (Conway–Sloane P(a, b)): count in layer t = T_{s+1} + ab at first reach, then 3(s + 2m). Corollary S(n) = D(n) + a⁺b⁺ + a⁻b⁻ (D = cubic diamond A005893), the tetrahedral form of Conway–Sloane (4.3). Checked: scripts/split_formula_check.py, period ≤ 8, n ≤ 40, 190 atom kinds, 0 mismatches for both. The way = Hägg's sign (1943). Open: Lemma 2 reference/proof; "only if" of Theorem 2.
