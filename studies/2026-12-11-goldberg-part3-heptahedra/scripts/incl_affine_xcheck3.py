@@ -131,6 +131,8 @@ for lab, Vq in labellings(xy(Pt)):
                         if Hc != 0 and sp.expand(Hc).has(b1):
                             for z in realroots(Hc, b1): curvecands.append((z, sp.N(b2c.subs(b1, z), 60)))
                             curves.append(f'pair curve followed: {str(h)[:50]}')
+                        elif Hc != 0 and not sp.expand(Hc).has(b1):
+                            curves.append(f'pair curve {str(h)[:50]}: no solution on it (the conditions on the curve are inconsistent)')
                         else:
                             samp = [float(z) for z in [sp.Rational(i, 40) for i in range(-80, 81, 2)] if (lambda d: d != 0)(sp.denom(sp.cancel(b2c)).subs(b1, z)) and convex(num(VP, {b1: z, b2: b2c.subs(b1, z)}))]
                             curves.append(f'pair curve {str(h)[:50]}: everything vanishes on it; convex members on it: ' + (str(samp[:5]) + ' (CHECK)' if samp else 'none'))
