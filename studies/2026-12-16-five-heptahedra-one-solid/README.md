@@ -428,3 +428,12 @@ So the shells between the slices are built from seven kinds of tetrahedra, the c
 Cleo-Icos inside the icosahedron", "projecting outwards" layer by layer. Each tile has its DICTO cut (a 7-XVII heptahedron, Dehn 0)
 plus three corners; seven tile shapes give seven heptahedra. Next: the exact shapes (edge lengths in Q(√5)), each tile's Dehn ray,
 and whether the cut corners of neighbouring tiles fit together into pieces again (as the pits did in the pitted bodies).
+
+## Crossover as a construction aid (DICTO 16 Dec: "could the crossover aid construction rather than hinder";
+## scripts/crossover_cells.py on compute-host, results/crossover_cells_2026-12-16.txt; float, NOT YET CONTROLLED)
+The five concentric solids of the 600-cell shadow cut by all 74 of their face planes: 2153 cells in the hull, 1265 inside the union,
+95 distinct cell shapes (mirrors together). Per solid: I 5 cells (2 shapes), D 1079 (83), C 341 (30), T 61 (8), O 661 (49).
+So the crossover DOES give one common block set for all five (each solid is a union of cells), but a large one: 95 shapes, far
+above the Dehn floor of 4. WARNING: the icosahedron count (5 cells) does not fit its symmetry; membership is by cell centroid only and
+the volume control (cells of each solid summing to its volume) is not yet in the script. Treat these numbers as unchecked until the
+control is added and passes.
