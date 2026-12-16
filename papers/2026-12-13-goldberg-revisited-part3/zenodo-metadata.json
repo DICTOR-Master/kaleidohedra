@@ -11,10 +11,10 @@
  "language": "eng",
  "license": "cc-by-sa-4.0",
  "access_right": "open",
- "version": "1",
+ "version": "2",
  "publication_date": "2026-12-14",
  "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part III: The Heptahedra. All Fifty-Six Shapes Fill Space, Machine-Checked, the Pentagonal Prisms as Right Prisms; James's Pentagon Tiling Found Again by Search, Made Exact and Proved",
- "description": "<p>Michael Goldberg's table of the known convex space-filling heptahedra (1978) has fifty-six symbols in thirty-five classes, most of them infinite families. We rebuilt every one exactly and prove in Lean 4 with Mathlib, under a strict definition of filling space, that every member of every family fills space: the pentagonal prisms 7-II to 7-IX as right prisms, 7-I right or inclined, and inclined 7-II leaning along or across its glide axis. Palomar's comparator, run by us with three independent kernels, accepts the statements and proofs. The prisms over pentagons of types 2 and 6 to 9 need a covering argument from local charts; James's tiling of his pentagon was found again by search, made exact over the whole family and proved. Two captions of the table are misprints (7-XXV, 7-XXVI).</p><p>Every construction is Goldberg's, except three marked reconstructions (7-X-0, 7-XV, 7-XV-0); the plane tilings are Kershner's and James's.</p><p>Lean 4 / Mathlib entry (54 compared theorems): https://github.com/DICTOR-Master/goldberg-revisited-part3-lean, commit 89ffaa2 (fixed).</p><p>Paper #135, Part III of Goldberg's Space-Fillers Revisited (Part I: DICTO DOI 10.5281/zenodo.24885696; Part II: 10.5281/zenodo.24992921). Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
+ "description": "<p>Michael Goldberg's table of the known convex space-filling heptahedra (1978) has fifty-six shapes, classified by Roman numerals in thirty-five classes, most of them infinite families. We rebuilt every one exactly and prove in Lean 4 with Mathlib, under a strict definition of filling space, that every member of every family fills space: the pentagonal prisms 7-II to 7-IX as right prisms, 7-I right or inclined, and inclined 7-II leaning along or across its glide axis. Palomar's comparator, run by us with three independent kernels, accepts the statements and proofs. The prisms over pentagons of types 2 and 6 to 9 need a covering argument from local charts; James's tiling of his pentagon was found again by search, made exact over the whole family and proved. Two captions of the table are misprints (7-XXV, 7-XXVI).</p><p>Every construction is Goldberg's, except three marked reconstructions (7-X-0, 7-XV, 7-XV-0); the plane tilings are Kershner's and James's.</p><p>Lean 4 / Mathlib entry (54 compared theorems): https://github.com/DICTOR-Master/goldberg-revisited-part3-lean, commit 89ffaa2 (fixed).</p><p>Version 2 adds an exact computer-algebra search for inclined pentagonal prisms (new space-filling ones over 7-II to 7-IX, eight to pentagon types 10 to 13), checked twice; scripts: kaleidohedra repository, commit 158b875.</p><p>Paper #135, Part III of Goldberg's Space-Fillers Revisited (Part I: DICTO DOI 10.5281/zenodo.24885696; Part II: 10.5281/zenodo.24992921). Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
  "keywords": [
   "DICTO",
   "space-filling polyhedra",
@@ -80,6 +80,11 @@
    "identifier": "10.1080/00029890.1968.11971075",
    "relation": "references",
    "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/158b875/studies/2026-12-11-goldberg-part3-heptahedra",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
   }
  ]
 }

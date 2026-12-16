@@ -1347,11 +1347,11 @@
    }
   },
   "135": {
-   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part III: The Heptahedra. All Fifty-Six Symbols Fill Space, Machine-Checked, the Pentagonal Prisms as Right Prisms; James's Pentagon Tiling Found Again by Search, Made Exact and Proved",
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part III: The Heptahedra. All Fifty-Six Shapes Fill Space, Machine-Checked, the Pentagonal Prisms as Right Prisms; James's Pentagon Tiling Found Again by Search, Made Exact and Proved",
    "doi": "25150971",
    "doi_v1": "25150972",
    "date": "2026-12-14",
-   "version": 1,
+   "version": 2,
    "notes": [
     "Published 14 Dec 2026 (Version 1, 10.5281/zenodo.25150972; concept 10.5281/zenodo.25150971; folder papers/2026-12-13-goldberg-revisited-part3; study 2026-12-11-goldberg-part3-heptahedra (scripts, data/table.json, fig_*.py, figs_part3_families.py)). DICTO 13 Dec 'Goldberg part three read ok', then 'needs more figures' (Figures 2-13 added); 14 Dec 'Goldberg part 3 read okay'.",
     "Results: Theorem 1: every member of every one of the 56 symbols of Goldberg's 1978 heptahedra table fills space (strict FillsSpace of Parts I-II), Lean 4 + Palomar comparator with three kernels; 7-II to 7-IX as right prisms, 7-I right or inclined, inclined 7-II along/across the glide axis (Proposition 4); Proposition 3 (columns: P' tiles => inclined prism fills space). Local-chart covering method for tilings of types 2, 6-9 (incl. non-edge-to-edge: strip_chart, side_split). Proposition 2: James's type-9 tiling found again by search, exact in w = tan(D/4) over sqrt5-2 < w < (sqrt5-1)/2. Halves 7-II-s/-III-s/-IV-s/-IX-s and -0 forms at every slope (10/7/15, 9/7/14, 12/8/18 between). Section 5: table vs text; two caption misprints (7-XXVI is F22 with 14 edges, not F25/15; 7-XXV has 13 edges, not 14); reconstructions ours: 7-X-0, 7-XV, 7-XV-0. James pentagon: three side lengths only at D = 90 deg and the mirror pair D = 76.764199/103.235801 deg (candidates for PET-bottle dodecahedra).",
@@ -1359,14 +1359,16 @@
     "Palomar: ready, not submitted (DICTO submits after the repo CI is green; PALOMAR-BLOCK.md in the paper folder).",
     "Submission commit 5356964 (14 Dec): README/yaml corrected after an independent Fable review (convexity members t2_member, t2s_convex, t6-t9_member; scope up to similarity; larger-set statements; 7-V, 7-X rows; Part II id); Lean files as 89ffaa2, which the paper meta line cites.",
     "next version: meta line Lean commit 89ffaa2 -> 770969e (the Palomar submission commit; same Lean files). Not a separate upload (DICTO 14 Dec).",
-    "Submission commit 770969e (14 Dec): CI memory fixes (one module at a time, swap 40G/24G, con-ron one job; the 5356964 run lost its runner after 49 min). Lean files unchanged."
+    "Submission commit 770969e (14 Dec): CI memory fixes (one module at a time, swap 40G/24G, con-ron one job; the 5356964 run lost its runner after 49 min). Lean files unchanged.",
+    "Version 2 published 17 Dec 2026 (10.5281/zenodo.25306905; DICTO 17 Dec 'read ok ... 1 yes part III'): Section 4.8 exact computer-algebra search for inclined pentagonal prisms (Propositions 5, 6, Table 4; 7-II off its glide axes with the type-2 Lemma; eight new inclined prisms to types 10-13, none to 14, 15; independent second check by corner-triangle areas, studies/2026-12-11-goldberg-part3-heptahedra results/INCL-EXACT.md, scripts at kaleidohedra 158b875); Table 1 7-VIII 2D+C; Schattschneider 1978 [16]; [10] journal 2018; shapes classified by Roman numerals (not 'symbols'). Lean entry unchanged (89ffaa2)."
    ],
    "lean": {
     "repository": "https://github.com/DICTOR-Master/goldberg-revisited-part3-lean",
     "commit": "770969ee6ab6f7a74e1d92b496396b3d975cdac6",
     "compared_theorems": 54,
     "palomar": "ready, not submitted"
-   }
+   },
+   "doi_v2": "25306905"
   },
   "136": {
    "title": "The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions. Cuboctahedral and Icosahedral: Seams, Shells and Families",
