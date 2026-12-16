@@ -328,3 +328,7 @@ type T with S^-1 P' of type 2, decided by the type-2 lemma (Phi_L(P') = 0). Exac
   positive ones. DISTINCT NEW LEANS (one pentagon each): type 10 lab (0,1) h = 2 atan 0.48313557, lab (1,0) h = 2 atan 0.34849439;
   type 12 lab (0,4) h = 72.9492673...°; type 13 lab (0,0) h = 56.25° EXACTLY (angles 112.5, 90, 112.5, 135, 90), lab (1,0) h = 49.8678...°,
   lab (1,3) h = 55.3524...°. Type 11: one root so far (lab (0,2), t = 0.7744383...), search running.
+- TYPE 11 CERTIFIED (17 Dec, cert11_*.log): lab (0,2) and (0,4) the same pentagon, t0 = 0.774438324... (degree-16 factor),
+  h = 75.5111463...°; lab (1,1) t0 = 0.754115611... (degree-24 factor), h = 74.0410327...°.
+  SUMMARY, inclined 7-II off the glide axes: leans to type 2 (conic, Fable's lemma), to types 10 (2 shapes), 11 (2), 12 (1), 13 (3, one
+  with h = 56.25° exactly); none to 1, 14, 15; types 3-9 by the inverse squeeze searches. All roots certified exactly.
