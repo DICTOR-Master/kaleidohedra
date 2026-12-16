@@ -87,7 +87,7 @@ crystal", Section 5) is the triakis truncated tetrahedron = the four DICTO T-hep
 "when we struggle with goldberg maybe potential answers are in his other earlier or subsequent papers ... what he had figured out
 before writing other papers in a different order to our assumption." Applied here: the octahedra's parent cells are described in other
 papers, and the enneahedra paper (1982) cuts the SAME parents in halves where the octahedra paper cuts quarters:
-- ten-of-diamonds (8-X = 1/4, 8-XI = 1/2): defined in "Several new space-filling polyhedra" (sources/goldberg-1979-several-new; its
+- ten-of-diamonds (8-X = 1/4, 8-XI = 1/2): defined in "Several new space-filling polyhedra" (sources/goldberg-1976-several-new (Geom. Dedicata 5 (1976) 517-523); its
   Fig. 6 shows the ten-of-diamonds and its derivatives); 9-VII = 1/2 in the enneahedra paper.
 - pencil cube (8-XII = 1/4, 8-XXXV = 1/2): built in the enneahedra paper (cube + two of its six centre pyramids; 9-II, 9-II-0 = halves).
 - 12-V trapezoidal honeycomb cell (8-XX = 1/2): the dodecahedral paper (Fig. 4, sources/goldberg-1981-dodecahedral); 9-XI-1/2 halves.
