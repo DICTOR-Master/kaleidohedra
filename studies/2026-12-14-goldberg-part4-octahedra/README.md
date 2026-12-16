@@ -232,3 +232,11 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   four rational parameter sets (two symmetric, two asymmetric); the layer tiling checked by volume (one lattice for symmetric caps,
   alternate layers turned over for asymmetric). The planes x = 0 and y = 0 (each through four edges: two ridges of each cap) give two
   halves F8 E18 2060-(12) = Goldberg's, congruent by the mirror and by the half-turn about the axis. TWENTY-SIX Part IV pieces exact.
+- 8-XX EXACT as a HALF (scripts/exact_xx.py, results/exact_xx.txt, FINAL ok): the trapezoidal honeycomb cell 12-V rebuilt from the
+  dodecahedral paper's Fig. 4 and text (read from the page image): isosceles trapezoid, A its circumcentre, the four cap faces of
+  equal slope through the corners (plane at corner K: z = T + k (X - K).(A - K)), bottom cap the same turned over. At four rational
+  parameter sets the cell is F12 E28 4080-2(16) = Goldberg's 12-V, each cap plane meets it in its quadrilateral, and the symmetry plane
+  x = 0 (through the four edges AE, AJ, top and bottom) cuts it into halves F8 E18 2060-(12) = Goldberg's 8-XX, mirror images; for
+  equal caps also by the half-turn about the y-axis (directly congruent), for unequal caps only the mirror. OPEN: the tiling by 12-V
+  itself (layers of trapezoids paired into hexagons, alternate layers at right angles, Fig. 3, 5): to rebuild and check exactly,
+  including which cap slopes the layers allow. TWENTY-SEVEN Part IV pieces exact (8-XX as a half, its parent's tiling open).
