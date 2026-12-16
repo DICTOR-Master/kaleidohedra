@@ -72,3 +72,26 @@ A B C A (three steps the same way round), i.e. iff the two middle layers are bot
 bilayers k..k+3 (needs l(k+1) l(k+2) = cc) and of the one over k-3..k (needs l(k-2) l(k-1) = cc), and a middle corner of 3 cubes over
 k-1..k+2 (needs l(k) l(k+1) = cc) and 3 over k-2..k+1 (needs l(k-1) l(k) = cc): this is the 1 + 3 + 3 + 1 formula. To write exactly
 (and that no cube has another orientation) before any claim.
+
+## CORRECTION (16 Dec 2026): the hexagon-pair test above joined the CORES, not the pieces
+hexpairs.py took field 'C' (the core, a truncated tetrahedron with 4 hexagons), so its "8-faced solid 602-(12)" is two cores fused at a
+hexagon, not two heptahedra. Redone with the pieces' own hexagonal faces (scripts/hexface_pairs.py): every hexagon shared by two
+heptahedra joins them by POINT REFLECTION into a parallelepiped (8 corners, 6 faces): 3C 131 of 131; 2H and 4H 97 of 97 (51 in the
+first orientation, 46 turned). Each heptahedron has one hexagon, so these pairs pair off the pieces: H + its point reflection =
+parallelepiped (Part III, Lean M2a). In 3C its 6 face normals are of type (+-1,+-1,+-1): its face planes are 6 of the 8 face planes of
+the stella octangula (DICTO's question), the missing pair parallel to the hexagon. With edges along (0,1,1), (1,0,1), (1,1,0) this is the
+60-degree rhombohedron, the primitive cell of the fcc lattice: one regular octahedron + two regular tetrahedra (to confirm on the piece
+coordinates exactly before any claim).
+Heptahedra in the atom cubes (scripts/hepta_cubes.py, 3C pilot, 6 cubes): no whole piece inside a cube; 31-33 pieces cut by each cube,
+the same fractions every time (0.0104 x3, 0.0417 x6, 0.0521 x6, 0.0703 x4, 0.1693 x3, 0.2109, 0.4792 x3, 0.5208 x3, 0.8437 x3, 0.875);
+cover 1.0000 (control). The atom cubes are not unions of the #127 pieces.
+
+## DICTO 16 Dec: "if we make cubes of the EKP into heptahedra, can they carry or rebuild the platonic solids?" (scripts/ekp_halves.py)
+Cut each EKP cube through its centre perpendicular to a body diagonal: two half-cube heptahedra. The body diagonal is a 3-fold axis of
+all five solids as placed in the cube (cube; tetrahedron on alternate corners; octahedron on face centres; Euclid's dodecahedron;
+pyritohedral icosahedron), so each solid is halved into two congruent halves, one carried by each heptahedron.
+- c join (point reflection, as in the cube): all five rebuilt.
+- h join (turned 60 degrees, the eclipsed join of the stackings): the central sections are a regular hexagon (cube, octahedron,
+  dodecahedron) and an equal-sided 12-gon (icosahedron), all unchanged by the 60 degree turn: their halves still meet face to face,
+  giving turned ("gyro") solids, as the cuboctahedron becomes the orthobicupola. The tetrahedron's section is a triangle, NOT unchanged:
+  its halves no longer match. Float survey; next: build the turned solids, convexity and faces, exactly.
