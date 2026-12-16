@@ -166,3 +166,7 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   four pieces meet at the centre): pieces = cells of the 4 images of a point under order-4 symmetry groups of the prism (D2, C2v, C2h),
   heights 0.5..1.5: octahedra found 2204-1(10), 1331-(12), 2222-(12), 440-(12) (all D2), NOT 3113-(12). Open; a Dirichlet cell is
   only one of the convex fundamental domains (the three interface planes may turn about the 2-fold axes independently): next scan.
+- 8-XXX fourth reading (scripts/xxx_d2planes.py: three central planes, one through each 2-fold axis of D2, each turned freely, images
+  checked to fill the prism; 15-degree grid, h = 0.5): the same four octahedra (2204-1(10), 1331-(12), 2222-(12), 440-(12)), not 3113-(12).
+  So within the symmetries of the prism no quarter has three hexagons: Goldberg's four pieces are probably NOT carried onto each other by
+  symmetries of the prism (pairs fitted by other motions). PARKED; next: read his reference for the hexagonal-prism division, if any.
