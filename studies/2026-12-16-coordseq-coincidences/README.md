@@ -107,3 +107,12 @@ EKP step 2 (scripts/ekp_gyro.py): the turned solids built. Rebuilt (c join): all
 four whose halves still meet face to face (cube, octahedron, dodecahedron, icosahedron) give NON-CONVEX solids (the convex hull of the
 union is larger than the union), and the tetrahedron too. Unlike the cuboctahedron, whose turned form (triangular orthobicupola) stays
 convex, the Platonic halves turned on the hexagon plane fold inward: the turned solids are twisted, notched forms, not new convex solids.
+
+## DICTO 16 Dec: chair/boat and the atom's own cell
+- "is it to do with chair and boat atoms": yes: a c boundary = staggered bond, chair rings; h boundary = eclipsed bond, boat rings. The
+  "nearest h" result = nearest boat rings. Test: do the numbers of chair and boat rings at each distance fix the shell counts?
+- "another geometric structure subtly different to our heptahedrons ... more accurate": the atom's Voronoi cell: in cubic diamond the
+  truncated tetrahedron with four shallow caps (16 faces, Goldberg's 16-I, "fundamental domain of the diamond crystal"); hexagon
+  contacts = bonds, so hexagon-contact shells = atom shells by construction; the h-boundary cell is the changed (turned-cap) variant.
+  DICTO: "sounds like what im trying to build with heptahedra". Tests: build the cells per stacking (control: hexagon contacts = bonds),
+  full contact sequences 4H vs 8H, and 16-I = four T-heptahedra exactly.
