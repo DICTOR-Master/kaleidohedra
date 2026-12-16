@@ -98,3 +98,10 @@ pyrochlore idea (tetrahedra filling the gaps of truncated tetrahedra, as in the 
   tetrahedron moved) overlaps. Tiling 1: period HNF (8,4,0,20,12,4), star turned over at (2,6,2), tetrahedra at (6,6,2) and (4,0,0)
   (turned over). Render scripts/render_tt_tiling.py, figures/tt-star-tiling.png. The 6 lattices: congruence classes not yet sorted
   (likely related by the cube's symmetries). Dehn invariants cancel as planned (2 x -6s + 2 x 6s).
+- **Sorted and identified (16 Dec, DICTO "sort the six first"; "is it known or possibly ours?").** scripts/star_pair_classes.py: the 6
+  tilings are ONE tiling (each maps onto every other by a rotation; 8 symmetries fixing a star; negative control not congruent).
+  scripts/star_pair_decompose.py (FINAL ok): each limb = a truncated tetrahedron of the core's size + its apex tetrahedron (exact), so a
+  star = 5 TT + 4 small tetrahedra; per period 10 TT + 10 small tetrahedra; every interior TT shares all four hexagons with TTs, all
+  STAGGERED (point reflection through the hexagon's centre; no eclipsed contact). That is the quarter cubic honeycomb (Föppl 1914; the
+  all-c member of the heptahedra stacking family). So: the filling of space is KNOWN; what is new is the grouping of the quarter cubic
+  honeycomb into congruent TT-core stars (two orientations) plus loose small tetrahedra.
