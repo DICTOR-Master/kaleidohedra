@@ -142,3 +142,11 @@ words carry which solids, and whose cells Goldberg's parents are); to be restate
   NOT found; no part with three hexagons arises. 3113-(12) needs 3 hexagonal faces, which plane cuts of a prism's rectangles and ends give
   only when a cut crosses many faces: next reading = Goldberg's p334 drawing (prism lying on its side, long wedge with a triangular
   face) rebuilt by hand, or a cut plane not through the centre (his Section 2 'sliced' prisms advance the cut along the axis).
+
+## EXACT check of seven fractions (scripts/exact_parts.py, Fractions; results/exact_parts_2026-12-16.txt; FINAL ok)
+8-XIII (1/4 RD), 8-XVIII, 8-XIX, 8-XXVII (1/6 TO), 8-XV, 8-XVI, 8-XVII (1/4 square honeycomb cell, H = t = 1/2): for each, the parts
+cover the cell exactly (volumes 16, 32, 8), every part is carried onto the first by a signed permutation (so all parts congruent), and
+the part has Goldberg's printed formula. Since each parent fills space, each part does (every cell is a union of congruent copies).
+For the Lean: the RD and TO tilings are in the library; the square honeycomb cell (Goldberg's dodecahedral paper) needs its own lattice
+proof first (cubes in layers shifted by (1,1), corrugated interfaces). Still in float only: 8-XXXI (wedges halved), 8-XXIV..XXVI (slices
+of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
