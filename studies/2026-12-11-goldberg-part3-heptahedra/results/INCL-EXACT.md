@@ -308,3 +308,16 @@ determinants > 0) forces 0 < l < 1, a2 < b2, 2a2b1 + 3a2 + b2 > 0.
   The 3000-member sweep found nothing because these sets have measure zero.
 - Meaning: pairs of type-2 pentagons related by an off-axis squeeze (P type 2 in its own labelling, SP type 2 in another).
 - Open: closed description of each set in the convex region; stage 3 (targets 10-15) running.
+
+## Inclined 7-II off the glide axes, targets 10-15 (16-17 Dec 2026 night; incl_7II_inverse.py, logs results/incl7II/inv_T.log)
+The four-parameter elimination (stage 3) ran out of memory (killed); replaced by the INVERSE ROUTE: P type 2 with SP of type T <=> P' of
+type T with S^-1 P' of type 2, decided by the type-2 lemma (Phi_L(P') = 0). Exact normal forms of types 10-15 built from the definitions
+(one half-angle parameter t; types 14, 15 rigid), each checked by the TRUE type-T conditions at 60 digits (residuals <= 1e-59).
+- Type 15: no lean (Phi_L nonzero at the shape in all ten labellings). Type 14: no lean (Phi_L nonzero in all ten).
+- Type 10: roots in labellings (0,1) t = 0.48313557..., (1,0) t = 0.34849439...
+- Type 12: roots in labelling (0,4) t = 0.73927616..., -1.35267448...
+- Type 13: roots in (0,0) t = 0.53451114..., -1.87086841...; (1,0) t = 0.46490395..., -2.15098194...; (1,3) t = 0.52448203..., -1.90664302...
+  At every root: P' convex (ten corner triples) without parallel sides, TRUE type-T residual <= 1e-59, and an explicit type-2 image
+  (metric G = I + k w w^T) with TRUE type-2 residual <= 2e-59: NEW space-filling inclined 7-II prisms whose cross-section is of type 10,
+  12 or 13. Roots with negative t may be the same shapes as positive ones (half-angle beyond pi/2): to sort in the exact proof.
+- Type 11: running. Next: exact proof per root (exact factor of Phi, isolating interval, convexity certified), then Part III v2 text.
