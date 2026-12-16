@@ -237,3 +237,6 @@ Jobs incl-sown5-res (compute-host: (0,1) with 6 resultants) and incl-sown5-res-n
 
 ## 7-V own type 5 (0,1): candidates (16 Dec 2026, job incl-sown5-cand, FINAL; c01.out)
 Eliminant e(b1) = Res_b2(h1, h2), degree 2356, 38 factors; 162 real roots; 181 common real (b1, b2) with b1 in (-1, 2); **32 convex** (several near-duplicates). Roots: python-flint isolation, Newton-polished; near-repeated fibre roots by companion-matrix eigenvalues. Next: member test of the 32 (incl-sown5-member, running): tilted solutions of all type-5 conditions + TRUE check, with the S = I control.
+
+## 7-V own type 5 (0,3), (0,4): resultant chains, 6 pairs, CAP (16 Dec 2026, job incl-sown5-res-node, exit 124 after 3 h)
+Both labellings: the gcd of the step-2 polynomials in (b1, b2) **stabilised at degrees (4, 4)** from the second r-resultant on, through 9 resultants ((0,3): r03.out; (0,4): r04.out). A non-constant common factor: a possible CURVE of members (unlike (0,1), gcd 1). The factor itself was not printed before the cap; rerun with 3 pairs to factor it (incl-sown5-res3, running). (0,1) member test: incl-sown5-member, running.
