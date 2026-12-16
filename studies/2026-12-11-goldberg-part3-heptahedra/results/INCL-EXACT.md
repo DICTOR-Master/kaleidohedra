@@ -348,3 +348,9 @@ prisms fill space for every lean already (type 1), so nothing changes. DISCREPAN
 7-VI type 5 at +-1/sqrt3 (shared factor r + 1 only); the affine route finds one. Effect on the results: none (parallel-sided member);
 effect on the method: incl_famfast's curve branch can miss leans at members with parallel sides — to look at before reusing it.
 Types 9 and 10-15: running (type 9 has no positive control yet).
+- Cross-check, types 9-14 (logs results/affx/affx_F.log, affx9_F.log): types 10-14, every family, all labellings: the only affine image
+  is 7-VI type 10 at T = 1/sqrt3 (labellings (0,3), (1,2)), the recorded lean (a parallel-sided member); 7-IX against type 10 is
+  "identically" in its own labelling (the untilted shape); nothing else. Type 9 (form from the definition; elimination fixed after a
+  first run that produced nothing): no affine image in any family or labelling, as recorded. CAVEAT: the type-9 run has no positive
+  control (no family is type 9, and no rational point of the type-9 curve with A > 90 deg was found to plant one). Type 15: the first
+  run crashed on an unused line (fixed); rerunning.
