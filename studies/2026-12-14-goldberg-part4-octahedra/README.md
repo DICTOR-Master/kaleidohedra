@@ -101,3 +101,15 @@ base-edges"). Nothing bears on our open own-type-5 labellings; they stay with th
 - 8-XIII (1/4 RD) FOUND: 143-36, F8 E15, planes z = 0 and normal (3,1,0) — the skew line of Goldberg's drawing.
 - 1/6 of the truncated octahedron by three planes 60 degrees apart about a 3-fold axis: 8-XVIII (1214-28), 8-XIX (440-(12)) and
   8-XXVII (341-1(10)) FOUND; 8-XXXI (161-28) NOT among these (other cut needed; open). Full run: job p4-fractions.
+- 8-XXXI FOUND (scripts/fractions_wedges.py, Goldberg's half-plane reading): 161-28, F8 E16 = the truncated octahedron cut into three
+  120-degree wedges about a 3-fold axis, each halved by the central plane perpendicular to that axis. All four TO sixths (8-XVIII,
+  8-XIX, 8-XXVII, 8-XXXI) now come from one 3-fold axis; also a fifth sixth 12132-(14), F9 (an enneahedron: to check against Goldberg 1982).
+
+## DICTO idea (16 Dec 2026), to study after step 1
+"perhaps the answer to the Diamond walks may help with finding parent structures that the platonic solids can be derived from."
+Restated: the networks whose walks we counted (diamond: A002895 closed walks; its line graph the pyrochlore by the shift
+x -> x/(1-2x); the fcc, bcc and simple cubic lattices with their own walk series) each have a cell that fills space: diamond -> 16-I
+(Goldberg's "fundamental domain of the diamond crystal"), fcc -> rhombic dodecahedron, bcc -> truncated octahedron, simple cubic ->
+cube. These are exactly Goldberg's PARENTS in Part IV. Lead: one table network -> walk series -> cell -> Goldberg fractions -> the
+Platonic pieces each network carries (tetrahedron and octahedron in fcc, cube in sc, the T-heptahedra in diamond; icosahedral ones only
+through the 600-cell shadow).
