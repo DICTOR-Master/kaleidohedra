@@ -106,10 +106,8 @@ base-edges"). Nothing bears on our open own-type-5 labellings; they stay with th
   8-XIX, 8-XXVII, 8-XXXI) now come from one 3-fold axis; also a fifth sixth 12132-(14), F9 (an enneahedron: to check against Goldberg 1982).
 
 ## DICTO idea (16 Dec 2026), to study after step 1
-"perhaps the answer to the Diamond walks may help with finding parent structures that the platonic solids can be derived from."
-Restated: the networks whose walks we counted (diamond: A002895 closed walks; its line graph the pyrochlore by the shift
-x -> x/(1-2x); the fcc, bcc and simple cubic lattices with their own walk series) each have a cell that fills space: diamond -> 16-I
-(Goldberg's "fundamental domain of the diamond crystal"), fcc -> rhombic dodecahedron, bcc -> truncated octahedron, simple cubic ->
-cube. These are exactly Goldberg's PARENTS in Part IV. Lead: one table network -> walk series -> cell -> Goldberg fractions -> the
-Platonic pieces each network carries (tetrahedron and octahedron in fcc, cube in sc, the T-heptahedra in diamond; icosahedral ones only
-through the 600-cell shadow).
+"perhaps the answer to the Diamond walks may help with finding parent structures that the platonic solids can be derived from"; he
+then clarified: the Diamond walks = "what we are working on now: shell counts across different diamond stackings" (study
+2026-12-16-coordseq-coincidences: the layer rule, a layer's count fixed by the h/c word between atom and layer; #127's one-piece
+heptahedron tilings of every stacking). Lead: read the rule as a way to find parent structures for the Platonic solids (which stacking
+words carry which solids, and whose cells Goldberg's parents are); to be restated with DICTO before work starts.
