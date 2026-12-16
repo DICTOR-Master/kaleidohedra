@@ -32,7 +32,11 @@ for f in facs:
         rts = []
         for P in h:
             c = [sum(mp.mpf(int(a)) * u**i for (i, j), a in zip(P.monoms(), P.coeffs()) if j == d) for d in range(P.degree(B2), -1, -1)]
-            rts.append([x.real for x in mp.polyroots(c, maxsteps=400, extraprec=400) if abs(x.imag) < mp.mpf(10)**-30])
+            try: R = mp.polyroots(c, maxsteps=400, extraprec=400)
+            except mp.NoConvergence:
+                R = [mp.mpc(mp.mpf(z.real.mid().str(60, radius=False)), mp.mpf(z.imag.mid().str(60, radius=False)))
+                     for z in flint.acb_poly([flint.acb(mp.nstr(x, 70)) for x in reversed(c)]).roots()]
+            rts.append([x.real for x in R if abs(x.imag) < mp.mpf(10)**-30])
         for v in rts[0]:
             if any(abs(v - w) < mp.mpf(10)**-25 for w in rts[1]):
                 cv = C.convex_at(sp.Float(str(u), 60), sp.Float(str(v), 60))
