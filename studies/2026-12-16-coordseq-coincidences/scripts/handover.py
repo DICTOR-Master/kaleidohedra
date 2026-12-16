@@ -85,7 +85,8 @@ for unit in WORDS:
     seenseq = set()
     import random; random.seed(127); reg_first = [reg] if reg in valid else []
     sample = reg_first + random.sample([c for c in valid if c != reg], min(MAXV, len(valid) - len(reg_first)))   # control first, then a seeded sample
-    for choice in sample:
+    for ni, choice in enumerate(sample):
+        print(f'PROGRESS {ni / max(1, len(sample)):.3f} {unit} hand-over {ni + 1} of {len(sample)}', flush=True)
         Q = []
         for i, q in enumerate(P):
             cs, dirs, kept, cls = info[i]; d = dlist[cls][choice[cidx[cls]]]; j = dirs.index(d)

@@ -18,7 +18,9 @@ def hcwords(pmax):
             if c not in seen: seen.add(c); out.append(c)
     return out
 atom = defaultdict(set); cont = defaultdict(set); both = {}
-for unit in hcwords(PMAX):
+WL = hcwords(PMAX)
+for wi, unit in enumerate(WL):
+    print(f'PROGRESS {wi / len(WL):.3f} word {unit} ({wi + 1} of {len(WL)})', flush=True)
     p = len(unit); L = 6 * p + 5; w = (unit * L)[:L - 1]
     ctx = lambda j, u=unit: ''.join(u[(m - 1) % len(u)] for m in (j - 1, j, j + 1, j + 2))
     P = apply_word(build(L, RAD), w); E = contacts_exact(P)
