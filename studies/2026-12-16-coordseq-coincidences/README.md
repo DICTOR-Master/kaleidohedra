@@ -135,3 +135,17 @@ the hexagon rule consistent; c (cccc) gives one contact sequence for every piece
   equal contact sequences (0). So the heptahedra's contact counts separate what the atom counts merge (to n = 8).
 - **Contact-equal across stackings:** only four sequences, each shared by pieces of chhhh and chhhhh (e.g. 1, 10, 43, 102, 197, …),
   to n = 8 only; whether they part further out is open.
+
+## Atom counts with the atom cell itself (job atomcell-counts, survey with floating Voronoi, no claim; results/atomcell_counts_p6_2026-12-16.txt)
+DICTO 16 Dec: "atom counts using the new 16-sided shape?". scripts/atomcell_counts.py: for all 23 c/h words of period ≤ 6 (a word and
+its reverse counted apart: cchchh and cchhch are one structure turned over), the Voronoi cell of every kind of atom, and two counts to
+n = 8: through the faces on the bonds, and through every face. Control passes: in c the cell is the 16-I (12 triangles + 4 hexagons)
+and the bond faces give the atom sequence A005893.
+- **Only four cell shapes occur:** the 16-I (12 triangles, 4 hexagons; c); 14 faces (10 triangles, 4 hexagons); 11 faces (7 triangles,
+  3 hexagons and one 9-gon on the bond along the stacking axis, in h, where the neighbours are eclipsed); 13 faces (9 triangles, 3
+  hexagons, one 9-gon).
+- **The bond faces reproduce the atom counts** in every stacking (e.g. h: 1, 4, 12, 25, 44, 67, 96, 130, 170).
+- **Through every face the cells tell apart what the atom counts merge:** 164 pairs of atoms in different stackings have equal atom
+  counts; only 2 of them have equal cell counts, and both are the same structure turned over (cchchh / cchhch). c: 1, 16, 66, 156, 286,
+  456, 666, 916, 1206.
+Next: the four cells exactly (as cell_from_T.py did for the 16-I), and whether heptahedra build the 11-, 13- and 14-faced cells.

@@ -1,0 +1,122 @@
+stacking c:
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 42, 64, 92, 124, 162]; through all faces [1, 16, 66, 156, 286, 456, 666, 916, 1206]
+stacking h:
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 170]; through all faces [1, 11, 41, 95, 173, 275, 401, 551, 725]
+stacking ch:
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 170]; through all faces [1, 14, 53, 125, 227, 362, 527, 725, 953]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 66, 96, 130, 170]; through all faces [1, 13, 51, 124, 227, 361, 525, 724, 953]
+stacking cch:
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 96, 129, 169]; through all faces [1, 14, 58, 135, 247, 401, 581, 794, 1054]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 64, 92, 127, 168]; through all faces [1, 13, 54, 130, 245, 401, 581, 793, 1051]
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 67, 96, 130, 169]; through all faces [1, 16, 58, 137, 256, 394, 581, 808, 1042]
+stacking chh:
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 96, 130, 169]; through all faces [1, 11, 46, 112, 202, 324, 475, 649, 858]
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 67, 96, 129, 169]; through all faces [1, 13, 49, 112, 205, 326, 475, 653, 859]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 129, 168]; through all faces [1, 14, 50, 112, 207, 327, 474, 656, 860]
+stacking ccch:
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 65, 94, 129, 168]; through all faces [1, 16, 61, 140, 262, 422, 611, 832, 1103]
+   layer c lower: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 42, 66, 96, 130, 170]; through all faces [1, 16, 63, 142, 263, 424, 612, 832, 1103]
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 94, 127, 168]; through all faces [1, 14, 58, 142, 257, 409, 607, 845, 1103]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 64, 92, 124, 162]; through all faces [1, 13, 54, 134, 249, 407, 607, 844, 1103]
+stacking cchh:
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 67, 96, 129, 168]; through all faces [1, 16, 58, 124, 222, 360, 524, 710, 934]
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 96, 129, 168]; through all faces [1, 14, 55, 123, 222, 356, 521, 711, 934]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 65, 94, 129, 168]; through all faces [1, 13, 52, 122, 223, 353, 516, 712, 937]
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 94, 127, 168]; through all faces [1, 11, 46, 120, 223, 349, 510, 712, 937]
+stacking chhh:
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 170]; through all faces [1, 14, 50, 110, 197, 317, 461, 629, 827]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 67, 96, 129, 168]; through all faces [1, 13, 49, 109, 195, 316, 460, 628, 827]
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 96, 129, 168]; through all faces [1, 11, 43, 105, 195, 309, 454, 629, 827]
+   layer h lower: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 170]; through all faces [1, 11, 44, 107, 197, 311, 455, 629, 827]
+stacking cccch:
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 42, 64, 94, 129, 169]; through all faces [1, 16, 66, 145, 269, 431, 634, 877, 1123]
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 42, 66, 94, 128, 169]; through all faces [1, 16, 63, 149, 266, 429, 632, 860, 1140]
+   layer c lower: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 65, 94, 126, 165]; through all faces [1, 16, 61, 144, 262, 428, 628, 857, 1139]
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 94, 127, 165]; through all faces [1, 14, 58, 142, 266, 419, 611, 853, 1135]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 64, 92, 124, 162]; through all faces [1, 13, 54, 134, 254, 408, 610, 854, 1132]
+stacking ccchh:
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 42, 66, 96, 129, 168]; through all faces [1, 16, 63, 135, 234, 372, 550, 762, 990]
+   layer c lower: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 65, 94, 129, 168]; through all faces [1, 16, 61, 134, 235, 372, 550, 757, 989]
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 94, 127, 168]; through all faces [1, 14, 55, 130, 235, 372, 545, 748, 988]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 65, 94, 126, 165]; through all faces [1, 13, 52, 126, 235, 374, 541, 742, 984]
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 94, 127, 165]; through all faces [1, 11, 46, 120, 234, 374, 536, 736, 978]
+stacking cchch:
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 96, 130, 170]; through all faces [1, 14, 58, 130, 242, 382, 555, 773, 1001]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 64, 94, 129, 169]; through all faces [1, 13, 54, 127, 242, 382, 554, 770, 998]
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 66, 94, 128, 169]; through all faces [1, 13, 51, 127, 239, 383, 556, 758, 1007]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 129, 168]; through all faces [1, 14, 53, 130, 240, 382, 557, 760, 1009]
+stacking cchhh:
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 96, 130, 169]; through all faces [1, 14, 55, 121, 214, 339, 499, 691, 901]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 65, 94, 129, 168]; through all faces [1, 13, 52, 119, 211, 334, 497, 689, 899]
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 94, 127, 168]; through all faces [1, 11, 43, 108, 208, 335, 485, 671, 899]
+   layer h lower: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 44, 67, 96, 129, 168]; through all faces [1, 11, 44, 112, 213, 339, 489, 673, 899]
+stacking chchh:
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 66, 96, 129, 168]; through all faces [1, 13, 51, 117, 210, 334, 497, 688, 897]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 169]; through all faces [1, 14, 53, 119, 214, 339, 499, 689, 899]
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 129, 169]; through all faces [1, 14, 50, 118, 214, 341, 499, 679, 905]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 67, 96, 130, 170]; through all faces [1, 13, 49, 119, 215, 341, 500, 680, 904]
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 96, 130, 170]; through all faces [1, 11, 46, 112, 215, 341, 491, 682, 892]
+stacking chhhh:
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 96, 130, 169]; through all faces [1, 11, 43, 103, 190, 304, 442, 607, 800]
+   layer h lower: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 169]; through all faces [1, 11, 44, 104, 190, 304, 442, 609, 801]
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 44, 67, 96, 129, 169]; through all faces [1, 11, 41, 100, 190, 304, 442, 604, 798]
+stacking ccccch:
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 94, 127, 165]; through all faces [1, 14, 58, 142, 266, 430, 621, 853, 1139]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 64, 92, 124, 162]; through all faces [1, 13, 54, 134, 254, 414, 607, 854, 1142]
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 65, 94, 126, 165]; through all faces [1, 16, 61, 144, 267, 424, 635, 874, 1143]
+   layer c lower: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 42, 66, 94, 128, 166]; through all faces [1, 16, 63, 149, 275, 430, 635, 880, 1148]
+stacking cccchh:
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 94, 127, 165]; through all faces [1, 11, 46, 120, 234, 388, 565, 763, 1002]
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 65, 94, 126, 165]; through all faces [1, 13, 52, 126, 240, 388, 565, 769, 1008]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 94, 127, 165]; through all faces [1, 14, 55, 130, 244, 387, 562, 774, 1015]
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 65, 94, 126, 165]; through all faces [1, 16, 61, 138, 247, 386, 562, 780, 1025]
+   layer c lower: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 42, 66, 94, 127, 168]; through all faces [1, 16, 63, 142, 247, 384, 562, 780, 1031]
+stacking ccchch:
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 129, 168]; through all faces [1, 14, 53, 130, 247, 395, 577, 792, 1033]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 66, 94, 128, 166]; through all faces [1, 13, 51, 127, 243, 394, 580, 791, 1031]
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 64, 94, 126, 166]; through all faces [1, 13, 54, 131, 242, 401, 577, 787, 1045]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 94, 128, 169]; through all faces [1, 14, 58, 137, 245, 399, 577, 788, 1048]
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 65, 94, 129, 169]; through all faces [1, 16, 61, 140, 254, 394, 577, 800, 1048]
+   layer c lower: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 42, 66, 96, 130, 170]; through all faces [1, 16, 63, 142, 254, 394, 577, 800, 1049]
+stacking ccchhh:
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 44, 67, 96, 129, 168]; through all faces [1, 11, 44, 112, 220, 359, 521, 707, 931]
+   layer h lower: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 94, 127, 165]; through all faces [1, 11, 43, 108, 212, 351, 515, 701, 929]
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 65, 94, 126, 165]; through all faces [1, 13, 52, 123, 223, 352, 513, 719, 949]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 94, 128, 169]; through all faces [1, 14, 55, 128, 227, 358, 521, 721, 953]
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 65, 94, 129, 169]; through all faces [1, 16, 61, 134, 230, 356, 526, 734, 971]
+   layer c lower: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 42, 66, 96, 129, 168]; through all faces [1, 16, 63, 135, 231, 358, 527, 736, 972]
+stacking cchchh:
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 96, 129, 169]; through all faces [1, 11, 46, 117, 220, 365, 527, 713, 946]
+   layer h lower: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 94, 128, 169]; through all faces [1, 11, 46, 115, 218, 364, 525, 711, 944]
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 65, 94, 129, 169]; through all faces [1, 13, 52, 122, 230, 361, 525, 724, 955]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 96, 129, 169]; through all faces [1, 14, 55, 123, 229, 362, 527, 725, 955]
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 67, 96, 130, 169]; through all faces [1, 16, 58, 131, 232, 358, 527, 736, 958]
+   layer c lower: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 67, 96, 129, 169]; through all faces [1, 16, 58, 130, 229, 356, 526, 734, 956]
+stacking cchhch:
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 129, 168]; through all faces [1, 14, 53, 124, 225, 358, 521, 721, 951]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 66, 94, 127, 168]; through all faces [1, 13, 51, 120, 220, 351, 513, 719, 950]
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 64, 94, 129, 168]; through all faces [1, 13, 54, 127, 223, 350, 513, 719, 967]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 96, 130, 169]; through all faces [1, 14, 58, 130, 226, 358, 521, 721, 967]
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 67, 96, 129, 169]; through all faces [1, 16, 58, 130, 229, 356, 526, 734, 956]
+   layer c lower: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 67, 96, 130, 169]; through all faces [1, 16, 58, 131, 232, 358, 527, 736, 958]
+stacking cchhhh:
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 44, 67, 96, 129, 168]; through all faces [1, 11, 44, 109, 201, 324, 475, 649, 854]
+   layer h lower: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 94, 128, 169]; through all faces [1, 11, 43, 106, 200, 325, 475, 649, 851]
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 65, 94, 129, 169]; through all faces [1, 13, 52, 119, 209, 326, 475, 653, 864]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 43, 66, 96, 130, 169]; through all faces [1, 14, 55, 121, 211, 327, 474, 656, 869]
+   layer c upper: faces by sides {3: 12, 6: 4} (total 16); through the bond faces [1, 4, 12, 24, 43, 67, 96, 129, 169]; through all faces [1, 16, 58, 124, 214, 328, 474, 660, 872]
+stacking chchhh:
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 170]; through all faces [1, 11, 44, 107, 203, 329, 479, 653, 860]
+   layer h lower: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 96, 129, 169]; through all faces [1, 11, 43, 105, 202, 329, 479, 653, 859]
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 67, 96, 130, 169]; through all faces [1, 13, 49, 116, 208, 328, 479, 661, 865]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 170]; through all faces [1, 14, 50, 116, 209, 329, 479, 662, 866]
+   layer c upper: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 170]; through all faces [1, 14, 53, 119, 209, 329, 479, 662, 875]
+   layer h lower: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 42, 66, 96, 129, 168]; through all faces [1, 13, 51, 117, 207, 328, 479, 661, 873]
+stacking chhhhh:
+   layer h upper: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 170]; through all faces [1, 11, 44, 104, 188, 299, 437, 599, 791]
+   layer h lower: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 96, 130, 169]; through all faces [1, 11, 43, 103, 187, 297, 435, 597, 790]
+   layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 67, 96, 129, 169]; through all faces [1, 13, 49, 109, 193, 301, 435, 604, 796]
+   layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 170]; through all faces [1, 14, 50, 110, 194, 302, 437, 605, 797]
+control c (16-I: 12 triangles + 4 hexagons; bonds give A005893): True
+FINAL ok (survey ran; no claim)
+[exit 0]
