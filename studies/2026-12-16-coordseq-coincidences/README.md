@@ -187,3 +187,6 @@ Render of the h cell: figures/atom-cell-h-three-heptahedra.png (scripts/render_h
 result goes in the rule paper.
 
 Render of the 13- and 14-faced cells: figures/atom-cells-13-14-heptahedra.png (scripts/render_mixed_cells.py, FINAL ok: faces as the Voronoi cells, the N-corner pyramid volume 2/81 = 16-I minus 14 = 13 minus 11, every piece 7 faces).
+
+## The heptahedra of all cells over a whole stacking (scripts/cellpieces_tiling.py; DICTO decision 2, 16 Dec)
+Pilot (words c, h, 3 shells): every cell's pieces have 7 faces and fill it exactly; the tiling of space by all the pieces is FACE-TO-FACE (1792 + 1344 contacts, all whole faces of both pieces, 0 partial, 0 overlaps). Full job cellpieces-tiling (all 23 words to period 6, 7 shells) running.
