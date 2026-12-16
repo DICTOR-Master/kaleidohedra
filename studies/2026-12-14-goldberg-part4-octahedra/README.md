@@ -154,3 +154,7 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   starting toward an edge direction (1,-1,0) (or its negative), halved by x+y+z = 0: six parts cover exactly (32), all carried onto one
   by a cell symmetry, part 161-28 F8 E16 = Goldberg's. Control: starting toward (2,-1,-1) gives two different parts (440-(12) and the
   enneahedron 1440-(14)), not congruent. Eight of Part IV's pieces now exact.
+- 8-XXIV EXACT (scripts/exact_slice24.py, FINAL ok): 7-XXVII (8 per prism over the square |x|+|y| <= 1) sliced to |z| <= h, for
+  f = 1/4, 1/3, 2/5 and h = 1/4, 1/2, 3/4: volume exactly 1/8 of the sliced prism, formula F8 E17 2204-1(10) = Goldberg's. (First run
+  FAILED only because the test assumed the square [-1,1]^2; corrected to Part III's square.) Nine pieces now exact; 8-XXV, 8-XXVI need
+  Q(sqrt3).
