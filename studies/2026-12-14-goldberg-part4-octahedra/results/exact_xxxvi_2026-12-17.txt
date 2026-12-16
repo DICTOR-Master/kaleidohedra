@@ -1,0 +1,19 @@
+control: 8-XXXIII halves congruent: proper; control 2 (plane y + 2z = 0, halves congruent by the half-turn): proper
+x >= 0: F11 E21 2036-66; 44 points, 7138 planes
+x >= 0: plane ('0', '0', '1') . p = 0: congruent 8-faced halves F8 E14 125-44 (proper)
+x >= 0: plane ('0', '1', '0') . p = 0: congruent 8-faced halves F8 E14 125-44 (proper)
+x >= 0: plane ('0', '1', '1') . p = 0: congruent 8-faced halves F8 E15 224-36 (proper)
+PROGRESS x >= 0 2000/7138
+PROGRESS x >= 0 4000/7138
+PROGRESS x >= 0 6000/7138
+y >= z: F11 E22 11207-58; 46 points, 8378 planes
+y >= z: plane ('0', '1', '1') . p = 0: congruent 8-faced halves F8 E16 404-28 (improper)
+PROGRESS y >= z 2000/8378
+PROGRESS y >= z 4000/8378
+PROGRESS y >= z 6000/8378
+PROGRESS y >= z 8000/8378
+SUMMARY ('x >= 0', 'F8 E14 125-44', 'proper'): 2 planes
+SUMMARY ('x >= 0', 'F8 E15 224-36', 'proper'): 1 planes
+SUMMARY ('y >= z', 'F8 E16 404-28', 'improper'): 1 planes
+8-XXXVI (2024-28) found: False
+FINAL ok (search complete)

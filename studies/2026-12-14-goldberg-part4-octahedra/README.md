@@ -197,6 +197,13 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   1/2 of 11-faced") NOT found: within the symmetries of 16-I the x >= 0 half has no other congruent halving (planes through its axis
   all scanned; its other symmetries are the mirrors y = +-z), and the y >= z half's only symmetry is a mirror. As with 8-XXX, its two
   parts are probably congruent by a motion that is not a symmetry of the parent: OPEN, next from his p. 335 drawing.
+- 8-XXXVI wider search (scripts/exact_xxxvi.py, results/exact_xxxvi_2026-12-17.txt, FINAL ok = search complete): both 11-faced
+  halves of 16-I (x >= 0 and y >= z), every plane through three of their corners/edge midpoints/face centres (7138 + more planes),
+  parts of equal volume and formula tested for congruence by ANY isometry, solved exactly (controls: the 8-XXXIII halves found
+  congruent, by a rotation). Congruent 8-faced halvings: only 125-44 (8-XXXIV), 224-36 (8-XXXIII, by a rotation) and 404-28 (mirror
+  images). 2024-28 does NOT arise. So 8-XXXVI is not a congruent halving of a half of 16-I through such points; either its cut is
+  generic (a one-parameter family whose parts are congruent, which for a non-symmetry motion is unexpected) or the "11-faced
+  space-filler" of his row is another solid. TEXT POINT for the paper; PARKED with 8-XXX.
 - 8-X, 8-XI EXACT (scripts/exact_tod.py, results/exact_tod_2026-12-17.txt, FINAL ok). The ten-of-diamonds of Goldberg 1976 [5]
   rebuilt: the body-centred cubic Delaunay tetrahedron T = (+-1,0,0), (0,+-1,1) (Sommerville No. 1) plus, on each face, the cone
   from the neighbour's centre (a quarter of the neighbour, the No. 4 piece) = the convex hull of the rhombs (+-1,0,0), (0,+-1/2,0)
