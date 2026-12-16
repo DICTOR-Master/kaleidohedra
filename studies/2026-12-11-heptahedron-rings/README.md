@@ -89,3 +89,5 @@ pyrochlore idea (tetrahedra filling the gaps of truncated tetrahedra, as in the 
   FINAL ok: the TO-core star (regular tetrahedron of edge 6 TO edges, wedge grooves) with small tetrahedra of one TO edge, corner to
   corner on a diamond net with bonds 7/2 n: breathing 6 : 1 (13 stars + 28 small tetrahedra, shared corners exact, no overlaps), beside
   the TT one (5 : 1).
+
+**Cleo-Icos star (16 Dec): CLOSED by DICTO** ("both the TO and TT worked so wasn't needed"). Kept only the fact checked: a solid of Cleo-Icos pyramids alone has nonzero Dehn invariant and cannot fill space alone.
