@@ -69,3 +69,16 @@ Prisms over plane-filling hexagons (8-I to 8-III, right and inclined) and their 
 known space-filler (8-VII, 8-VIII, 8-IX, 8-X to 8-XX, 8-XXIV to 8-XXXVI): the covering/half routes, the pieces being congruent parts
 of a cell already proved to tile. Joins (8-XXI to 8-XXIII and -1): from the Part III heptahedra 7-XXVII to 7-XXIX. 8-V and 8-VI: lattice
 tilings (one-parameter family; slab grooving).
+
+## Plan (16 Dec 2026; DICTO: "if Part III is blocked or waiting move to new priority" -> Part IV now)
+Source now in the library: sources/goldberg-1981-octahedra/goldberg1981o.pdf (+ .txt). Steps, simplest classes first:
+1. Exact rebuild of every class in Goldberg's free parameters; compare every printed cell (F, E, faces-vertices) by script.
+   Order: fractions of cells already proved (8-XIII RD/4, 8-XV/XVI/XVII/XVIII/XIX/XXXI from the truncated octahedron, 8-XXIV/XXV/
+   XXVI/XXVII/XXX prisms, 8-IX, 8-VIII, 8-XX), then 8-V/8-XXIX (one-parameter stretch), 8-VI/8-VI-0 (grooved slabs), the joins
+   8-XXI..XXIII(-1) from Part III's 7-XXVII..XXIX, the 16-I divisions (8-XXXII..XXXIV, 8-XXXVI, and the new heptahedron 7-XXXVI),
+   the prisms over the three hexagon types 8-I..III and halves (right; inclined by the column route of Part III), 8-VII, 8-X..XII, 8-XXXV.
+2. Lean by the four methods of Parts I-III (lattice + planes/certificate; parts by symmetry; linear stretch; local charts).
+3. Text points: 8-VI-0 used twice; 8-I-1-0, 8-I-2-0 without rows; 7-XXXVI vertex formula; "at least 49" against the symbols.
+Note for the paper (crossover, to place carefully): Goldberg's 16-faced space-filler 16-I ("fundamental domain of the diamond
+crystal", Section 5) is the triakis truncated tetrahedron = the four DICTO T-heptahedra of the tetrahedron (#126); its divisions
+8-XXXII..XXXIV, 8-XXXVI and 7-XXXVI are divisions of that union (to check piece by piece before any claim).
