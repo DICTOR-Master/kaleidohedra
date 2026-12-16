@@ -31,6 +31,16 @@ def polish(c, z):                 # Newton steps on the polynomial with coeffici
         dz = f / df; z -= dz
         if abs(dz) < mp.mpf(10) ** -70: break
     return z
+def allroots(c):                 # flint isolation; near-repeated roots -> companion-matrix eigenvalues (mpmath), then Newton polish
+    while len(c) > 1 and c[0] == 0: c = c[1:]
+    if len(c) < 2: return []
+    try:
+        return [acbmid(z) for z in flint.acb_poly([flint.acb(mp.nstr(x, 90)) for x in reversed(c)]).roots(maxprec=8000)]
+    except ValueError:
+        n = len(c) - 1; M = mp.zeros(n)
+        for j in range(n): M[0, j] = -c[j + 1] / c[0]
+        for i in range(1, n): M[i, i - 1] = 1
+        return list(mp.eig(M, left=False, right=False))
 def acbmid(z): return mp.mpc(mp.mpf(z.real.mid().str(60, radius=False)), mp.mpf(z.imag.mid().str(60, radius=False)))
 for f in facs:
     fp = flint.fmpz_poly([int(c) for c in reversed(f.all_coeffs())])
@@ -41,8 +51,8 @@ for f in facs:
         rts = []
         for P in h:
             c = [sum(mp.mpf(int(a)) * u**i for (i, j), a in zip(P.monoms(), P.coeffs()) if j == d) for d in range(P.degree(B2), -1, -1)]
-            R = [polish(c, acbmid(z)) for z in flint.acb_poly([flint.acb(mp.nstr(x, 90)) for x in reversed(c)]).roots()]
-            rts.append([x.real for x in R if abs(x.imag) < mp.mpf(10)**-40])
+            R = [polish(c, z) for z in allroots(c)]
+            rts.append([x.real for x in R if abs(x.imag) < mp.mpf(10)**-20])
         for v in rts[0]:
             if any(abs(v - w) < mp.mpf(10)**-25 for w in rts[1]):
                 cv = C.convex_at(sp.Float(str(u), 60), sp.Float(str(v), 60))
