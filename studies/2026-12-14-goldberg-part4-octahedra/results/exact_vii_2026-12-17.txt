@@ -1,0 +1,13 @@
+7-cube star (8-VII-1): 7 unit cells; tiles by translations of the lattice with basis ((7, 0, 0), (2, 1, 0), (3, 0, 1))
+13-cube star (8-VII-2): 13 unit cells; tiles by translations of the lattice with basis ((13, 0, 0), (3, 1, 0), (4, 0, 1))
+half-cube star, half units (8-VII-3): 32 unit cells; tiles by translations of the lattice with basis ((4, 0, 0), (0, 4, 0), (2, 2, 2))
+8-VII-1: capped cube F9, volume 7/6; plane y + 0 z = 0: half F8 E15 143-36, volume 7/12, other half = half-turn about the axis True  ok
+8-VII-1: capped cube F9, volume 7/6; plane y + 1/3 z = 0: half F8 E15 143-36, volume 7/12, other half = half-turn about the axis True  ok
+8-VII-1: capped cube F9, volume 7/6; plane y + 2 z = 0: half F8 E15 143-36, volume 7/12, other half = half-turn about the axis True  ok
+8-VII-2: capped cube F9, volume 13/6; plane y + 0 z = 0: half F8 E15 143-36, volume 13/12, other half = half-turn about the axis True  ok
+8-VII-2: capped cube F9, volume 13/6; plane y + 1/3 z = 0: half F8 E15 143-36, volume 13/12, other half = half-turn about the axis True  ok
+8-VII-2: capped cube F9, volume 13/6; plane y + 2 z = 0: half F8 E15 143-36, volume 13/12, other half = half-turn about the axis True  ok
+8-VII-3: capped cube F9, volume 2/3; plane y + 0 z = 0: half F8 E15 143-36, volume 1/3, other half = half-turn about the axis True  ok
+8-VII-3: capped cube F9, volume 2/3; plane y + 1/3 z = 0: half F8 E15 143-36, volume 1/3, other half = half-turn about the axis True  ok
+8-VII-3: capped cube F9, volume 2/3; plane y + 2 z = 0: half F8 E15 143-36, volume 1/3, other half = half-turn about the axis True  ok
+FINAL ok (8-VII-1, -2, -3 exact)

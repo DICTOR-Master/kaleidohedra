@@ -216,3 +216,8 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   give HEPTAHEDRA instead (250-(10), 151-18, 133-26; to compare with the Part III table) or, missing a base, 2060-(12) / 2042-1(10)
   (the truncated prisms 8-I-s / 8-I-s-0). So "a plane through its center which cuts the opposite bases" needs Goldberg's drawing to
   fix the class; the formula does. TWENTY-ONE Part IV pieces exact.
+- 8-VII-1, -2, -3 EXACT (scripts/exact_vii.py, results/exact_vii_2026-12-17.txt, FINAL ok): the three star clusters tile by lattices
+  (found over all sublattices of the right index: 7-cube star x + 2y + 3z = 0 mod 7; 13-cube star x + 3y + 4z = 0 mod 13; the
+  half-cube star by the body-centred lattice (2,0,0), (0,2,0), (1,1,1) in cube units); the capped cube (pyramid + box) has nine faces;
+  its half by a plane through the axis not containing an edge is F8 E15 143-36 = Goldberg's, the halves exchanged by the half-turn
+  about the axis (proper congruence). TWENTY-FOUR Part IV pieces exact.
