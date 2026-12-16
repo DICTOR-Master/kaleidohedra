@@ -50,7 +50,7 @@ for Tt in types:
         if Tt in (14, 15):
             for tv in tvs:
                 G = [sp.expand(f.subs(t, tv)) if f.has(t) else f for f in F]
-                g = sp.gcd_list([sp.Poly(sp.N(x, 80) if tv.is_Rational is False else x, T) for x in G if x != 0]) if Tt == 15 else None
+                pass
                 # numeric for 14 (t0 algebraic): real T roots of the first nonzero condition, others checked directly
                 g0 = next(x for x in G if x != 0)
                 for x in sp.Poly(sp.N(g0, 80), T).nroots(n=50, maxsteps=300):
