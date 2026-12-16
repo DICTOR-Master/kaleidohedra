@@ -192,3 +192,11 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   with an isosceles triangle the piece is achiral (a mirror symmetry), so the stack uses one piece up to rotation; with two scalene
   triangles it is CHIRAL (its only symmetry the identity), and Goldberg's stack uses the piece AND its mirror image in equal numbers. Note: Section 6 says these fused pieces "are shown as 8-VI-0", the same symbol as the reduced
   gabled rhombohedron of Section 4; same formula 44-44, F287. FOURTEEN Part IV pieces exact.
+- 8-XXI, 8-XXI-1 EXACT (scripts/exact_join21.py, results/exact_join21_2026-12-17.txt, FINAL ok). FOUND: in Part III's prism of
+  7-XXVII the top pinwheel of quads is the MIRROR of the bottom one, so two such prisms do not meet quad to quad; a column of
+  ordinary and mirrored prisms (heights 2 H1, 2 H2 alternately) does, and fusing across every quad uses each piece once. J =
+  ordinary piece (quad on top) + mirrored piece above: convex, F8 E14 125-44 = Goldberg's 8-XXI; with a prism over the quad inserted,
+  F8 E16 1052-28 = 8-XXI-1 (f = 1/4, 1/3; three height choices). CHIRALITY: for H1 != H2 (Goldberg's "different heights") J is
+  chiral (identity its only symmetry), and the column uses J and its mirror image (J' = J reflected in a horizontal plane); for
+  H1 = H2 it is achiral. So this construction fills space with congruent copies only if mirror images count. SIXTEEN Part IV pieces
+  exact. Next: 8-XXII, 8-XXIII (-1) in Q(sqrt3), the same way.
