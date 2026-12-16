@@ -132,3 +132,9 @@ words carry which solids, and whose cells Goldberg's parents are); to be restate
   scripts/square_honeycomb.py builds |x|,|y| <= 1, |z| <= H + t(2 - |x| - |y|), check 4080-2(16) passes). Quarters by two perpendicular
   planes through its axis give 1052-28 (generic angle), 60-8 (0 deg), 1024-26 (45 deg): none of 8-XV..XVII. Wider search (any two
   central planes) and the 8-XXX scan: job p4-sqhc-xxx.
+- 8-XV, 8-XVI, 8-XVII ALL FOUND as quarters of the square honeycomb cell (job p4-sqhc-xxx, results/p4_sqhc_xxx_2026-12-16.txt; H = t = 1/2):
+  each by a vertical plane through the cell's axis and a second central plane: 8-XV 1232-1(10) (second normal (-1,-1,2)/sqrt6),
+  8-XVI 1214-28 (second normal (1,1,1)/sqrt3), 8-XVII 1412-(12) (planes y = 0 and normal (3,0,-4)/5). The cross-paper reading of
+  "square honeycomb" (dodecahedral paper) was the key. Congruence of the 4 parts holds in the search; the motions carrying them to each
+  other to be written down for the proofs. 8-XXX (3113-(12)) NOT found by the vertical + oblique scan of the regular hexagonal prism:
+  reread p334's drawing.
