@@ -35,3 +35,10 @@ A (flush): all 12 heptahedron pentagons lie in the planes of the TO's other four
 regular tetrahedron of edge 6 TO edges (volume 72) except a groove along each of the six edges (floor = a TO square, walls = two
 heptahedron triangles); the six grooves together = 8 = exactly one heptahedron. Corners sharp (the restored corners).
 B (turned 60 degrees): no faces flush: an open four-armed star (same volume 64).
+Could stars interlock (DICTO 16 Dec)? scripts/star_tiling.py (results-star-tiling-2026-12-16.txt): stars at every point of 4Z^3, all
+alike, would match in volume (64 per point = two TO cells; each cell at 4Z^3 + (2,2,2) receives four heptahedra) but the four
+heptahedra entering a cell OVERLAP (settings A and B). Reason: each heptahedron runs from the cell's hexagon to the centre of the
+opposite hexagon, so it passes through the cell's centre: a cell holds at most one, leaving 3/4 of it empty. So no tiling with the
+star cores on the TO frame. Not excluded: tilings off that frame; the angles do not forbid it (dihedral angles of star A: 70.53
+corner edges, 109.47 triangle/big face, 125.26 groove floor/big face, reflex 234.74 groove floor/triangle; 125.26 + 234.74 = 360 and
+70.53 + 109.47 = 180, so a groove floor edge can take another star's reflex edge).
