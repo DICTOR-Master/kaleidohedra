@@ -1,0 +1,63 @@
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+7-6 type 3 lab (0, 0): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 3 lab (0, 1): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 2 candidate members; no affine image
+7-6 type 3 lab (0, 2): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 3 lab (0, 3): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 2 candidate members; no affine image
+7-6 type 3 lab (0, 4): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 3 lab (1, 0): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 2 candidate members; no affine image
+7-6 type 3 lab (1, 1): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 3 lab (1, 2): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 2 candidate members; no affine image
+7-6 type 3 lab (1, 3): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 3 lab (1, 4): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 4 lab (0, 0): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 4 lab (0, 1): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 4 lab (0, 2): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 4 lab (0, 3): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 4 lab (0, 4): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 4 lab (1, 0): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 4 lab (1, 1): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 4 lab (1, 2): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 4 lab (1, 3): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 4 lab (1, 4): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 5 lab (0, 0): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 5 lab (0, 1): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 5 lab (0, 2): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 2 candidate members; no affine image
+7-6 type 5 lab (0, 3): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 2 candidate members; AFFINE IMAGE at T = 0.577350269190, target {u = 1.000000000, v = -0.5000000000} (det 0.0016055616)
+7-6 type 5 lab (0, 4): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 5 lab (1, 0): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 5 lab (1, 1): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 2 candidate members; no affine image
+7-6 type 5 lab (1, 2): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 2 candidate members; AFFINE IMAGE at T = 0.577350269190, target {u = 1.000000000, v = -0.5000000000} (det 0.0016055616)
+7-6 type 5 lab (1, 3): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 5 lab (1, 4): curve factors ['T', 'T**2 + 1', 'T**4 + 18*T**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 6 lab (0, 0): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', '-T + t', 'T + t', 't**2 + 1', 't**4 + 18*t**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 6 lab (0, 1): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1', 't**4 + 18*t**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 6 lab (0, 2): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1', 't**4 + 18*t**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 6 lab (0, 3): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1', 't**4 + 18*t**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 6 lab (0, 4): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1', 't**4 + 18*t**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 6 lab (1, 0): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1', 't**4 + 18*t**2 + 1'] (member = target shape: own type/untilted if T, t equal); 2 candidate members; AFFINE IMAGE at T = -0.577350269190, target {t = -0.5773502692} (det 1.0); AFFINE IMAGE at T = 0.577350269190, target {t = 0.5773502692} (det 1.0)
+7-6 type 6 lab (1, 1): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1', 't**4 + 18*t**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 6 lab (1, 2): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1', 't**4 + 18*t**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 6 lab (1, 3): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1', 't**4 + 18*t**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 6 lab (1, 4): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1', 't**4 + 18*t**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 7 lab (0, 0): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 7 lab (0, 1): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 7 lab (0, 2): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 7 lab (0, 3): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 7 lab (0, 4): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 7 lab (1, 0): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 7 lab (1, 1): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 7 lab (1, 2): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 7 lab (1, 3): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 7 lab (1, 4): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 8 lab (0, 0): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 8 lab (0, 1): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 8 lab (0, 2): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 8 lab (0, 3): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 8 lab (0, 4): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 8 lab (1, 0): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 8 lab (1, 1): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 8 lab (1, 2): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 8 lab (1, 3): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+7-6 type 8 lab (1, 4): curve factors ['T**2 + 1', 'T**4 + 18*T**2 + 1', 'T', 't', 't**2 + 1'] (member = target shape: own type/untilted if T, t equal); 0 candidate members; no affine image
+FINAL ok (7-6, types [3, 4, 5, 6, 7, 8])

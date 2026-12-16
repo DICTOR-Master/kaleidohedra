@@ -1,0 +1,13 @@
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+7-3 type 5 lab (0, 0): 1 candidate members; AFFINE IMAGE (a lean) at T = 0.618033988750, target {u = 1.154508497, v = -0.6545084972} (det 1.309017)
+7-3 type 5 lab (0, 1): 0 candidate members; no affine image
+7-3 type 5 lab (0, 2): 0 candidate members; no affine image
+7-3 type 5 lab (0, 3): 0 candidate members; no affine image
+7-3 type 5 lab (0, 4): 0 candidate members; no affine image
+7-3 type 5 lab (1, 0): 0 candidate members; no affine image
+7-3 type 5 lab (1, 1): 0 candidate members; no affine image
+7-3 type 5 lab (1, 2): 0 candidate members; no affine image
+7-3 type 5 lab (1, 3): 0 candidate members; no affine image
+7-3 type 5 lab (1, 4): 1 candidate members; AFFINE IMAGE (a lean) at T = 0.381966011250, target {u = 1.154508497, v = -0.6545084972} (det 1.309017)
+FINAL ok (7-3, types [5])

@@ -332,3 +332,19 @@ type T with S^-1 P' of type 2, decided by the type-2 lemma (Phi_L(P') = 0). Exac
   h = 75.5111463...°; lab (1,1) t0 = 0.754115611... (degree-24 factor), h = 74.0410327...°.
   SUMMARY, inclined 7-II off the glide axes: leans to type 2 (conic, Fable's lemma), to types 10 (2 shapes), 11 (2), 12 (1), 13 (3, one
   with h = 56.25° exactly); none to 1, 14, 15; types 3-9 by the inverse squeeze searches. All roots certified exactly.
+
+## INDEPENDENT CROSS-CHECK, one-parameter families, target types 3-8 (17 Dec 2026; DICTO: the groups where no member qualified
+"seemed dubious"; scripts incl_affine_xcheck2.py, logs results/affx/)
+Second method: a lean to type T exists iff the member is an orientation-preserving affine image of a type-T pentagon, not a similarity
+(any such map = rotation x squeeze); necessary condition: the five ear areas proportional (exact resultants), each candidate then tested
+directly at 60 digits (map from three corners, the other two compared, det > 0, both convex, similarity excluded). Targets: the Lean
+normal forms (3, 6, 7, 8) and the two-parameter forms of 4, 5 (the test is affine-invariant, so rational affine images serve).
+Controls: 7-III type 5 at 1/phi, 1/phi^2 (recorded) found again, as squeezes.
+RESULT for 7-III, 7-VI, 7-VII, 7-VIII, 7-IX x types 3-8 (all ten labellings): every recorded lean found again (7-III type 5;
+7-IX types 5, 6 at w = -1 - sqrt2); nothing new for any family. Extra hits sorted: 7-VI type 6 lab (1,0) and 7-VIII type 8 lab (1,1)
+are SIMILARITIES (the member is itself of that type: untilted); 7-VI type 5 at T = 1/sqrt3 (lab (0,3), (1,2)) is a real squeeze, BUT
+that member has two pairs of parallel sides (exact: sides (0,2), (1,3)), as has 7-IX at -1 - sqrt2 (sides (0,3), (2,4)): their inclined
+prisms fill space for every lean already (type 1), so nothing changes. DISCREPANCY noted: incl_famfast reported "no real lean" for
+7-VI type 5 at +-1/sqrt3 (shared factor r + 1 only); the affine route finds one. Effect on the results: none (parallel-sided member);
+effect on the method: incl_famfast's curve branch can miss leans at members with parallel sides — to look at before reusing it.
+Types 9 and 10-15: running (type 9 has no positive control yet).
