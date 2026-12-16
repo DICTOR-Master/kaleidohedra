@@ -209,3 +209,10 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   chiral for different heights, achiral for equal. All six joins exact: TWENTY Part IV pieces exact (8-V, VI-0, XIII, XV-XIX, XXI-
   XXIII and -1, XXIV-XXVII, XXIX, XXXI). Open: 8-I..III (-s, -s-0, -1, -2), 8-IV, 8-VI, 8-VII-1..3, 8-VIII, 8-IX, 8-X, 8-XI, 8-XII,
   8-XIV, 8-XX, 8-XXVII-0, 8-XXVIII, 8-XXX, 8-XXXII..XXXVI.
+- 8-IV EXACT (scripts/exact_iv.py, results/exact_iv_2026-12-17.txt, FINAL ok): prism over a centrally symmetric hexagon (it tiles),
+  cut by a plane through its centre; when the plane cuts both bases AND crosses the lateral faces as Goldberg draws, the half is
+  F8 E18 2222-(12) = Goldberg's, volume half the prism, the other half its point reflection. Three such planes found (affinely regular
+  hexagon); the half is CHIRAL in each (both hands in the tiling, by the series' convention allowed). Most planes that cut both bases
+  give HEPTAHEDRA instead (250-(10), 151-18, 133-26; to compare with the Part III table) or, missing a base, 2060-(12) / 2042-1(10)
+  (the truncated prisms 8-I-s / 8-I-s-0). So "a plane through its center which cuts the opposite bases" needs Goldberg's drawing to
+  fix the class; the formula does. TWENTY-ONE Part IV pieces exact.
