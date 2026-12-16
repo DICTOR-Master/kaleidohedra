@@ -7,6 +7,7 @@ to the exact member test; none left means no tilted type-5 member in (0,1) (to b
 import sys, os, glob, subprocess, time
 import mpmath as mp, flint, sympy as sp
 mp.mp.dps = 80
+flint.ctx.prec = 400
 SING = glob.glob(os.path.join(sys.prefix, 'lib/python3*/site-packages/sage_wheels/bin/Singular'))[0]
 t0 = time.time(); pr = lambda *a: print(f'[{time.time()-t0:7.1f} s]', *a, flush=True)
 H = [open(f).read().strip() for f in sys.argv[1:3]]
@@ -28,7 +29,6 @@ for f in facs:
         if not z.imag.contains(0): continue
         nreal += 1; u = mp.mpf(z.real.mid().str(40, radius=False))
         if not (-1 < u < 2): continue
-        u = mp.findroot(lambda x: sum(mp.mpf(int(c)) * x**k for k, c in enumerate(reversed(f.all_coeffs()))), u)
         rts = []
         for P in h:
             c = [sum(mp.mpf(int(a)) * u**i for (i, j), a in zip(P.monoms(), P.coeffs()) if j == d) for d in range(P.degree(B2), -1, -1)]
