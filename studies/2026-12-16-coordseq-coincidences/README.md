@@ -286,3 +286,4 @@ Walk sets are Minkowski sums of the crossings' triangles (order-free), nested by
 
 ## Cell contacts beside atom counts (16 Dec, period ≤ 8, K = 10; results/cellcontact_counts_p8_K10_2026-12-16.txt, FINAL ok)
 470 distinct cell-contact sequences. 84 atom-count classes containing more than one stacking: all 84 split by the cell contacts. Shared cell-contact sequences: 136, of which 134 mirror (reversed word); 2 not: cccchhh = ccchchh = ccchhch and ccccchhh = ccchcchh = ccchhcch (to shell 10; extend). Shown to DICTO as DRAFT-cell-contacts-beside-atom-counts-1612.pdf before rule-paper text.
+- Shell 20 (results/cellcontact_coinc_K20_2026-12-16.txt, FINAL ok): both non-mirror cell coincidences HOLD to shell 20: cccchhh 5↓ = cccchhh 6↑ = ccchchh 5↑ = ccchhch 5↓; ccccchhh 1↑ = ccccchhh 7↓ = ccchcchh 7↑ = ccchhcch 7↓. A rule for the cell contacts is still to find.
