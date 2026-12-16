@@ -158,3 +158,13 @@ bond faces. Controls: the c cell is the 16-I; in every word the cells of one per
 stackings differ in volume; only their mean is the volume per atom).
 
 **Render (16 Dec, DICTO "render the four heptahedra forming the 16 sided solid"):** figures/atom-cell-four-heptahedra.png (scripts/render_atom_cell.py, FINAL ok: pieces 2 each, cell 8, 12 triangles + 4 hexagons, each piece 7 faces).
+
+## The h atom cell IS the three-heptahedra solid (scripts/hcell_vs_three.py, results/hcell_vs_three_2026-12-16.txt, FINAL ok)
+DICTO 16 Dec: "similar to the three heptahedra solid we used in stackings". Exact: the 11-faced atom cell of an h atom (word h; 7
+triangles, 3 hexagons, a nine-gon, 15 corners) is congruent to the three-heptahedra solid of #127 Theorem 5 (the three heptahedra of
+the triangular bipyramid round one apex) scaled by 3/2: a bijection of the 15 corners preserving all 105 squared distances
+(rational in the frame (u, v√3, w√6)), volume ratio 8/27. Scale: the solid's tetrahedron has edge 3/2 in units of the layer spacing,
+the same tetrahedron as the four T-heptahedra of the c cell (16-I). So, at one scale: **c atom = a regular tetrahedron coned from its
+centre into four heptahedra; h atom (pure h) = a regular tetrahedron coned from the centre of one face into three heptahedra.**
+Prior art to check (the lonsdaleite Voronoi cell itself is classical; the heptahedra description is #127's piece). Next: the 13- and
+14-faced cells of mixed stackings in the same terms.

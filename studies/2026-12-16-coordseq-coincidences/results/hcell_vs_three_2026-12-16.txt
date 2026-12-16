@@ -1,0 +1,3 @@
+h cell: 15 corners, faces [3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 9]; three-heptahedra solid: 15 corners; volume ratio 0.296296296; squared scale 4/9
+distance multisets equal: True ; distance-preserving bijection: [0, 11, 4, 1, 14, 3, 2, 12, 7, 6, 13, 10, 8, 9, 5]
+FINAL ok: CONGRUENT (h atom cell = three-heptahedra solid, scaled)
