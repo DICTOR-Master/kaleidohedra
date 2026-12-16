@@ -158,3 +158,7 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   f = 1/4, 1/3, 2/5 and h = 1/4, 1/2, 3/4: volume exactly 1/8 of the sliced prism, formula F8 E17 2204-1(10) = Goldberg's. (First run
   FAILED only because the test assumed the square [-1,1]^2; corrected to Part III's square.) Nine pieces now exact; 8-XXV, 8-XXVI need
   Q(sqrt3).
+- 8-XXV, 8-XXVI EXACT (scripts/exact_slice25_26.py, exact arithmetic in Q(sqrt3), FINAL ok): Part III's hexagonal pinwheel 7-XXVIII
+  (12 per prism) and triangular pinwheel 7-XXIX (6 per prism) sliced to |z| <= h, f = 1/4, 1/3, h = 1/4, 1/2, 3/4: volume exactly
+  1/12 (1/6) of the sliced prism, formula F8 E17 2204-1(10) = Goldberg's. ELEVEN Part IV pieces exact: 8-XIII, XV, XVI, XVII, XVIII,
+  XIX, XXIV, XXV, XXVI, XXVII, XXXI. Open: 8-XXX; joins and prisms not yet started.
