@@ -1,0 +1,14 @@
+k = 0, e1 = 1/3, e2 = 1/3: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = 0, e1 = 1/2, e2 = 1/5: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = 0, e1 = 1, e2 = 2: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = 2, e1 = 1/3, e2 = 1/3: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = 2, e1 = 1/2, e2 = 1/5: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = 2, e1 = 1, e2 = 2: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = 3, e1 = 1/3, e2 = 1/3: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = 3, e1 = 1/2, e2 = 1/5: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = 3, e1 = 1, e2 = 2: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = -1/2, e1 = 1/3, e2 = 1/3: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = -1/2, e1 = 1/2, e2 = 1/5: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+k = -1/2, e1 = 1, e2 = 2: F8 E18 440-(12); volume ok True; half-turn carries S onto S True; swaps the sides True; control (about the ridge) carries S onto S: False
+formulas: ['F8 E18 440-(12)'] (Goldberg 8-VI: F8 E18 440-(12))
+FINAL ok (8-VI: the gabled rhombohedron fills space by congruent copies, layers turned by half-turns)

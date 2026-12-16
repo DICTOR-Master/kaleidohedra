@@ -183,6 +183,15 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   by the point reflection plus a half-cell shift (T(u + 1/2) = 1 - T(u)), but by no rotation of the rhombohedral lattice (the 2-fold
   rotations swap u and v): so the overturned layers may be MIRROR images. To settle with his Fig. 3 (groove displaced along the slab
   normal or along c) before claiming a tiling by congruent copies; then the joins 8-XXI..XXIII(-1).
+- 8-VI EXACT (scripts/exact_vi.py, results/exact_vi_2026-12-17.txt, FINAL ok; reading from Goldberg's Section 4 and Fig. 3, both
+  side views showing outward gables): in lattice coordinates of the rhombohedral cell, the piece is 0 <= u, v <= 1,
+  -e2 T(v) <= w <= 1 + e1 T(u) (T the tent, ridge heights e1, e2 > 0 free), convex; its translates by a, b fill the grooved slab.
+  The top surface is a cylinder along b over a zigzag of two alternating segment vectors, which the half-turn about the midpoint of
+  any segment carries onto itself: so the half-turn about the line through the middle of a top strip, parallel to b, carries the
+  slab onto a congruent slab above it, and the overturned layers are DIRECTLY congruent (a rotation, not the point reflection; this
+  settles the mirror worry noted above). Checked for a = (k,1,1), b = (1,k,1), c = (1,1,k), k = 0, 2, 3, -1/2, three pairs (e1, e2):
+  F8 E18 440-(12) = Goldberg's every time, volume exact, every zigzag vertex carried onto the surface, sides swapped; control: the
+  half-turn about the ridge line fails. (8-XIX has the same formula 440-(12); different solids.)
 - 8-VI-0 EXACT by Goldberg's Section 6 (FUSION; scripts/exact_vi0_fusion.py, results/exact_vi0_fusion_2026-12-17.txt, FINAL ok):
   slabs of triangular prisms, axes x and y alternately, every slab plane divided into the same a x b rectangles (all prism bases);
   each slab-1 prism fused with the slab-2 prism across its base rectangle. Piece convex (hull volume = sum of the two prisms),
