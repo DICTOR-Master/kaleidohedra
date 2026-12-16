@@ -231,3 +231,10 @@ infimal convolution of the triangle gauges), so the count in a far layer should 
   (word ccch, layer 1) 1, 16, 63, 142, 263, 424, 612, 832, 1103, 1414, 1743. A third atom with the same atom counts (word ccchch,
   layer 1): 1, 16, 63, 142, 254, 394, 577, 800, 1049, 1334, 1652. None of the three in the OEIS (searched 16 Dec). So the cell contacts
   give the 8H atom its own sequence. Candidate for an entry only on DICTO's word.
+
+## Heptahedra tiling of every stacking, full (job cellpieces-tiling, FINAL ok; results/cellpieces_tiling_p6_K7_2026-12-16.txt)
+All 23 words to period 6, 7 shells: every cell's pieces 7-faced and filling it exactly; **the tiling by all the cells' heptahedra is
+FACE-TO-FACE in every stacking** (0 partial contacts, 0 overlaps). 89 distinct piece contact sequences; shared by different words: 13,
+of which 9 are the mirror pair cchchh/cchhch and 4 are NOT mirror pairs (cccch/ccccch 2, ccchh/cccchh 1, cchh/cchhhh 1) at 7 shells —
+the piece contacts separate less than the cell contacts (which separate every non-mirror pair to 10 shells); whether these 4 part
+further out is open.
