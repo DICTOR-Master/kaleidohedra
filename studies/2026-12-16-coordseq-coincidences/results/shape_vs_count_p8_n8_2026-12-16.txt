@@ -1,0 +1,44 @@
+15 stackings 190 atoms 30 count sequences to n = 8
+   SAME SHAPES to n = 8: ABABAC k0 u0 ~ ABABABAC k0 u0
+   SAME SHAPES to n = 8: ABABAC k0 u0 ~ ABABABAC k6 u1
+   SAME SHAPES to n = 8: ABABAC k0 u1 ~ ABABABAC k0 u1
+   SAME SHAPES to n = 8: ABABAC k0 u1 ~ ABABABAC k6 u0
+   SAME SHAPES to n = 8: ABABAC k2 u0 ~ ABABACAC k2 u0
+   SAME SHAPES to n = 8: ABABAC k2 u0 ~ ABABACAC k2 u1
+   SAME SHAPES to n = 8: ABABAC k2 u0 ~ ABABACAC k6 u0
+   SAME SHAPES to n = 8: ABABAC k2 u0 ~ ABABACAC k6 u1
+   SAME SHAPES to n = 8: ABABAC k2 u1 ~ ABABACAC k2 u0
+   SAME SHAPES to n = 8: ABABAC k2 u1 ~ ABABACAC k2 u1
+   SAME SHAPES to n = 8: ABABAC k2 u1 ~ ABABACAC k6 u0
+   SAME SHAPES to n = 8: ABABAC k2 u1 ~ ABABACAC k6 u1
+   SAME SHAPES to n = 8: ABABAC k4 u0 ~ ABABABAC k0 u1
+   SAME SHAPES to n = 8: ABABAC k4 u0 ~ ABABABAC k6 u0
+   SAME SHAPES to n = 8: ABABAC k4 u1 ~ ABABABAC k0 u0
+   SAME SHAPES to n = 8: ABABAC k4 u1 ~ ABABABAC k6 u1
+   SAME SHAPES to n = 8: ABABC k1 u0 ~ ABABCABC k1 u0
+   SAME SHAPES to n = 8: ABABC k1 u0 ~ ABABCABC k2 u1
+   SAME SHAPES to n = 8: ABABC k2 u1 ~ ABABCABC k1 u0
+   SAME SHAPES to n = 8: ABABC k2 u1 ~ ABABCABC k2 u1
+   SAME SHAPES to n = 8: ABABC k1 u1 ~ ABABCABC k1 u1
+   SAME SHAPES to n = 8: ABABC k1 u1 ~ ABABCABC k2 u0
+   SAME SHAPES to n = 8: ABABC k2 u0 ~ ABABCABC k1 u1
+   SAME SHAPES to n = 8: ABABC k2 u0 ~ ABABCABC k2 u0
+   SAME SHAPES to n = 8: ABABC k4 u0 ~ ABABABC k6 u0
+   SAME SHAPES to n = 8: ABABC k4 u0 ~ ABABABC k6 u1
+   SAME SHAPES to n = 8: ABABC k4 u1 ~ ABABABC k6 u0
+   SAME SHAPES to n = 8: ABABC k4 u1 ~ ABABABC k6 u1
+   SAME SHAPES to n = 8: ABABAC k5 u0 ~ ABABABAC k7 u0
+   SAME SHAPES to n = 8: ABABAC k5 u0 ~ ABABABAC k7 u1
+   SAME SHAPES to n = 8: ABABAC k5 u1 ~ ABABABAC k7 u0
+   SAME SHAPES to n = 8: ABABAC k5 u1 ~ ABABABAC k7 u1
+   SAME SHAPES to n = 8: ABACBC k1 u0 ~ ABABACBC k6 u0
+   SAME SHAPES to n = 8: ABACBC k1 u0 ~ ABABACBC k6 u1
+   SAME SHAPES to n = 8: ABACBC k1 u1 ~ ABABACBC k6 u0
+   SAME SHAPES to n = 8: ABACBC k1 u1 ~ ABABACBC k6 u1
+   SAME SHAPES to n = 8: ABACBC k4 u0 ~ ABABACBC k6 u0
+   SAME SHAPES to n = 8: ABACBC k4 u0 ~ ABABACBC k6 u1
+   SAME SHAPES to n = 8: ABACBC k4 u1 ~ ABABACBC k6 u0
+   SAME SHAPES to n = 8: ABACBC k4 u1 ~ ABABACBC k6 u1
+cross-polytype pairs with equal counts, by first shell where shapes differ: {2: 432, 5: 152, 6: 96, None: 40}
+survey report (no claim)
+[exit 0]

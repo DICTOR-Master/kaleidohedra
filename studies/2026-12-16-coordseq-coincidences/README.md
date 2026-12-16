@@ -95,3 +95,11 @@ pyritohedral icosahedron), so each solid is halved into two congruent halves, on
   dodecahedron) and an equal-sided 12-gon (icosahedron), all unchanged by the 60 degree turn: their halves still meet face to face,
   giving turned ("gyro") solids, as the cuboctahedron becomes the orthobicupola. The tetrahedron's section is a triangle, NOT unchanged:
   its halves no longer match. Float survey; next: build the turned solids, convexity and faces, exactly.
+
+## CORRECTION 2 (16 Dec 2026): the shell-shape pilot compared the wrong 4H atom
+shell_solids.py's pair used ABAC bilayer 0, a c atom (counts 1,4,12,25,...), not the A403005 atom. The true pair, 4H h atom (bilayer 1
+or 3) and 8H middle c atom (bilayer 3 or 7 of ABACBABC = chccchcc): equal counts in every layer, shapes equal at shell 1 ONLY - from
+shell 2 on they differ (orthobicupola at the h atom, cuboctahedron at the c atom). The conclusion stands more strongly: the coincidence
+is in the counts alone. Survey (job shape-vs-count, primitive words, period <= 8, n <= 8; results/shape_vs_count_p8_n8_2026-12-16.txt):
+15 stackings, 190 atoms; cross-stacking pairs with equal counts to n = 8, first shell where shapes differ: 2 (432 pairs: an h atom with
+a c atom), 5 (152), 6 (96), same to n = 8 (40, atoms whose surroundings agree beyond the reach).
