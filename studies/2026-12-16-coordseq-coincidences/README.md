@@ -66,3 +66,9 @@ atom of the two bilayers beside them. Next: exact proof (the cube's corners lie 
 letters), then Lean like #127.
 Correction to the shape survey: its first full run counted repeated words (ABAB = AB) as different stackings; rerun with primitive
 words only (job shape-vs-count).
+Why (scripts/cube_layers.py on 3C): every cube's 8 corners are atoms of one kind (all lower or all upper) in FOUR consecutive bilayers,
+1 + 3 + 3 + 1, so a body diagonal is always across the layers. Four consecutive close-packed layers make such a cube iff they run
+A B C A (three steps the same way round), i.e. iff the two middle layers are both c. An atom is the end corner of the cube over
+bilayers k..k+3 (needs l(k+1) l(k+2) = cc) and of the one over k-3..k (needs l(k-2) l(k-1) = cc), and a middle corner of 3 cubes over
+k-1..k+2 (needs l(k) l(k+1) = cc) and 3 over k-2..k+1 (needs l(k-1) l(k) = cc): this is the 1 + 3 + 3 + 1 formula. To write exactly
+(and that no cube has another orientation) before any claim.
