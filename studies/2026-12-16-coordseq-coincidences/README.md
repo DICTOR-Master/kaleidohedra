@@ -283,3 +283,6 @@ Walk sets are Minkowski sums of the crossings' triangles (order-free), nested by
   spacing, all of them have very nearly the same energy"; earlier view: alpha polytypes linked to third-nearest-neighbour energy
   differences. = the energy (interaction) tradition; no shell counts by Hägg signs in these pages. Consistent with the rule: atom
   counts first differ at n = 3 (first shell reaching two slanted crossings of opposite sign).
+
+## Cell contacts beside atom counts (16 Dec, period ≤ 8, K = 10; results/cellcontact_counts_p8_K10_2026-12-16.txt, FINAL ok)
+470 distinct cell-contact sequences. 84 atom-count classes containing more than one stacking: all 84 split by the cell contacts. Shared cell-contact sequences: 136, of which 134 mirror (reversed word); 2 not: cccchhh = ccchchh = ccchhch and ccccchhh = ccchcchh = ccchhcch (to shell 10; extend). Shown to DICTO as DRAFT-cell-contacts-beside-atom-counts-1612.pdf before rule-paper text.
