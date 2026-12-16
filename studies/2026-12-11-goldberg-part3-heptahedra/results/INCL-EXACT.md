@@ -254,3 +254,27 @@ Quotient h/gcd: eliminant real roots 165; common real (b1, b2) with b1 in (-1, 2
 Quotient h/gcd: eliminant real roots 195; common real (b1, b2) with b1 in (-1, 2): 188; **32 convex** (26 distinct after polishing). Member test: planted-solution control found at all 26; **0 tilted solutions, 0 members** (survey, 75 digits).
 
 **7-V own type 5, all three remaining labellings (0,1), (0,3), (0,4): no tilted member (survey).** With types 3-15 and the other own types settled, 7-V is settled at survey level. Before Part III v2 states it: an exact/certified version (certified root isolation of the eliminant factors is already rigorous; still to certify: the convexity filter and the absence of a real tilted solution at each of the 29 + 25 + 26 candidates).
+
+## 7-V own type 5: CERTIFIED (16 Dec 2026; scripts incl_sown5_certA.py, incl_sown5_certB.py; logs results/cert-sown5/)
+Rigorous for all three labellings (0,1), (0,3), (0,4): no convex member of 7-V has a tilted image meeting the four type-5 conditions.
+- Stage A (exact, python-flint, integers): F_0..F_3, R_ij = Res_q for pairs 01 02 03 12 13; A_ij squarefree, only r+1 removed (no root r >= 0);
+  H1 = Res_r(A_01, A_02), H2 = Res_r(A_01, A_03) (agree with the survey's h files up to constant and power of G); G = 0 only at a
+  degenerate pentagon (sum of squares, exact); l1, l2 factored over Z; every e_ij = Res_b2(f_i, g_j) nonzero and factored (products checked).
+- Stage B (arb balls, 1000 bits): every real root of every e_ij isolated; segment -b1 < b2 < -b1/3 bisected, discarded only on proof
+  (cross product negative, or f_i / g_j nonzero). No window in b1 (the convex region is unbounded in b1).
+- Stage C (acb balls; exact at rational boxes): every root enclosure r of the base A_ij refuted (non-real, or another A_ij nonzero).
+
+| | (0,1) | (0,3) | (0,4) |
+|---|---|---|---|
+| candidate boxes | 40 | 32 | 36 |
+| proved not convex (exact boundary points) | 2 | 3 | 2 |
+| certified convex | 38 | 29 | 34 |
+| no real solution at all | 38 | 29 | 33 |
+| only the untilted (q, r) = (0, sqrt 3) | 0 | 0 | 1, at (b1, b2) = (1, -2/3) (exact Groebner solve) |
+| open | 0 | 0 | 0 |
+
+Corrections to the survey: (1) the survey missed 9, 4, 8 convex candidates (six of the (0,1) ones have b1 > 2, outside its window); every
+survey candidate lies in a certified box; all missed ones are refuted. (2) (0,4) is not "no real solution at all": the untilted shape
+solves the conditions at the member (1, -2/3); "no TILTED member" holds for all three. Rerun PREC=600 identical (Fable); rerun of stage B
+on 16 Dec by me: all three COMPLETE. Trusted: flint/Arb root isolation, resultants, factorisation (factor products checked; H1, H2 match
+the sympy files). Part III v2 no longer held on this point.
