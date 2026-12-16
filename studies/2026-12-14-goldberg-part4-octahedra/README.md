@@ -254,3 +254,11 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   the prism's volume and carried onto the other by the half-turn (directly congruent). TWENTY-EIGHT Part IV pieces exact.
 - 8-XIV BLOCKED on its source: "1/3 of the 13-faced triangular prism honeycomb" (13-III?) is defined in Goldberg, Convex space-fillers
   of more than twelve faces, Geom. Dedicata 8 (1979), not in the library; the enneahedra paper only names 13-III and its thirds 9-IX.
+- 8-XXXV and 8-XII EXACT (scripts/exact_pencil.py, results/exact_pencil.txt, FINAL ok): the pencil cube 12-I (cube [-1,1]^3 with square
+  pyramids to (0, 0, +-2); F12 E20 48-(10)0; volume 32/3 = cube + two of the six pyramids of an exploded cube, three cells per four
+  cubes, as Goldberg's construction requires). Every plane through three of its corners, edge midpoints, face centres and centre
+  (3719 planes) tested for congruent halves, and every pair of central planes for four congruent quarters (congruence by the cell's 16
+  symmetries). Halves 26-52 = Goldberg's 8-XXXV: the 4 planes y = +-z, x = +-z (through the centre and two opposite top/bottom edges
+  of the cube), F8 E13. Quarters 44-44 = Goldberg's 8-XII: the planes x = 0 and y = 0, F8 E14 (the only pair). Other congruent halves
+  and quarters (1036-64, 1024-26, 36-143, 54-54, 32-6, 24-24, 123-16, 34-34, 313-18, 143-36, 1143-38, ...) listed in the log for the
+  other classes. THIRTY Part IV pieces exact (the compressed members of 12-I are affine images: the same cuts apply).

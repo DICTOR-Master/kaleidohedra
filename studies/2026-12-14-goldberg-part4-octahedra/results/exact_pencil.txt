@@ -1,0 +1,28 @@
+8-XIII = 1/4 rhombic dodecahedron: 4 parts; volumes sum to the cell exactly: True (16 of 16); every part onto the first by a cell symmetry: True; part F8 E15 143-36 (Goldberg 143-36): ok
+8-XVIII = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E16 1214-28 (Goldberg 1214-28): ok
+8-XIX = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E18 440-(12) (Goldberg 440-(12)): ok
+8-XXVII = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E17 341-1(10) (Goldberg 341-1(10)): ok
+8-XV = 1/4 square honeycomb cell (H = t = 1/2): 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E17 1232-1(10) (Goldberg 1232-1(10)): ok
+8-XVI = 1/4 square honeycomb cell: 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E16 1214-28 (Goldberg 1214-28): ok
+8-XVII = 1/4 square honeycomb cell: 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E18 1412-(12) (Goldberg 1412-(12)): ok
+FINAL ok
+pencil cube 10 corners F12 E20 48-(10)0 volume 32/3
+tiling volume check: cell volume = 8 + 2 * 4/3 = 32/3 (3 cells per 4 cubes: 3 * 32/3 = 4 * 8): True
+3719 planes
+congruent halves F10 E18 1036-64: 18 planes, e.g. [('1', '3/2', '-1/2', '0'), ('1', '3/2', '1/2', '0')]
+congruent halves F11 E22 100064-58: 24 planes, e.g. [('0', '1', '1/3', '0'), ('1', '1/4', '1/4', '0')]
+congruent halves F11 E22 100226-58: 12 planes, e.g. [('1', '1', '-2/3', '0'), ('1', '-1', '1/2', '0')]
+congruent halves F7 E13 1024-26: 2 planes, e.g. [('1', '-1', '0', '0'), ('1', '1', '0', '0')]
+congruent halves F8 E13 26-52: 4 planes, e.g. [('0', '1', '-1', '0'), ('1', '0', '-1', '0')]
+congruent halves F9 E15 36-143: 4 planes, e.g. [('1', '1', '2', '0'), ('1', '1', '-2', '0')]
+congruent halves F9 E16 54-54: 1 planes, e.g. [('0', '0', '1', '0')]
+congruent quarters F5 E9 32-6: 1 plane pairs, e.g. [(('1', '-1', '0'), ('1', '1', '0'))]
+congruent quarters F6 E10 24-24: 4 plane pairs, e.g. [(('1', '-1', '0'), ('1', '1', '2')), (('1', '-1', '0'), ('1', '1', '-2'))]
+congruent quarters F6 E11 123-16: 2 plane pairs, e.g. [(('1', '-1', '0'), ('0', '0', '1')), (('0', '0', '1'), ('1', '1', '0'))]
+congruent quarters F7 E12 34-34: 4 plane pairs, e.g. [(('0', '1', '0'), ('1', '0', '-1')), (('0', '1', '0'), ('1', '0', '1'))]
+congruent quarters F7 E14 313-18: 12 plane pairs, e.g. [(('1', '1', '-2/3'), ('1', '-1', '0')), (('1', '-1', '1/2'), ('1', '1', '0'))]
+congruent quarters F8 E14 44-44: 1 plane pairs, e.g. [(('0', '1', '0'), ('1', '0', '0'))]
+congruent quarters F8 E15 143-36: 2 plane pairs, e.g. [(('0', '1', '0'), ('0', '0', '1')), (('1', '0', '0'), ('0', '0', '1'))]
+congruent quarters F9 E18 1143-38: 8 plane pairs, e.g. [(('0', '1', '1/3'), ('1', '0', '0')), (('0', '1', '0'), ('1', '0', '-1/2'))]
+8-XXXV (26-52) among the halves: True ; 8-XII (44-44) among the quarters: True
+FINAL ok (8-XXXV = 1/2 and 8-XII = 1/4 pencil cube, Goldberg 26-52 and 44-44, exact)
