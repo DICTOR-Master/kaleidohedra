@@ -42,7 +42,7 @@ panels = [(scene(0), (200, -12), 'assembled: the 11-faced atom cell of an h atom
           (tris_of(pieces[0], COLS[0], 100), (100, 10), 'one heptahedron of the bipyramid:\nhexagon, 3 cut triangles, 3 inner walls')]
 for ax, (T, (az, el), ttl) in zip(axs, panels):
     ax.imshow(np.clip(render3d(T, View(az, el), 900, 900, ring_px=0.01), 0, 1), interpolation='lanczos'); ax.axis('off'); ax.set_title(ttl, fontsize=9.5, loc='left')
-fig.suptitle("The atom cell of an h atom (lonsdaleite) = the three-heptahedra solid of #127 (x 3/2): a regular tetrahedron cut from the centre of one face into three heptahedra (exact)", fontsize=11.5)
+fig.suptitle("The atom cell of an h atom (lonsdaleite) = the three-heptahedra solid (#131 Theorem 2; scale 3/2): a regular tetrahedron cut from the centre of one face into three heptahedra (exact)", fontsize=11.5)
 if LOGO:
     lg = plt.imread(LOGO); ax2 = fig.add_axes([0.93, 0.02, 0.05, 0.12]); ax2.imshow(lg); ax2.axis('off')
 fig.savefig(os.path.join(OUTDIR, 'atom-cell-h-three-heptahedra.png'), dpi=150, bbox_inches='tight')
