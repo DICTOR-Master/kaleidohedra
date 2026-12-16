@@ -63,3 +63,8 @@ pyrochlore idea (tetrahedra filling the gaps of truncated tetrahedra, as in the 
   regular tetrahedron, not zero). Filling exactly ONE groove makes the invariant zero (core -6s + one tetrahedron +6s): the
   tetrahedron with five grooves is the candidate one-piece space-filler; the search with separate tetrahedra (job ttstar-pair) covers
   the same balance.
+- Breathing pyrochlore 5 : 1 (DICTO 16 Dec "breathing pyrochlore again perhaps"; "yes render it"): scripts/render_breathing.py,
+  figures/breathing-pyrochlore-stars.png, FINAL ok: TT stars (large tetrahedra, edge 5 core edges, grooved) at the A sites of a diamond
+  net with bonds 6b, small tetrahedra (edge 1 core edge) at the B sites; every star corner shared with exactly one small tetrahedron;
+  no overlaps (13 stars + 28 small tetrahedra drawn). Open framework (pyrochlore cages empty). Links to the 14 Dec breathing
+  pyrochlores of the truncated octet (studies/2026-12-14-to-pyrochlore: ratios 2 and 5/4).
