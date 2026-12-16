@@ -1,0 +1,21 @@
+8-XIII = 1/4 rhombic dodecahedron: 4 parts; volumes sum to the cell exactly: True (16 of 16); every part onto the first by a cell symmetry: True; part F8 E15 143-36 (Goldberg 143-36): ok
+8-XVIII = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E16 1214-28 (Goldberg 1214-28): ok
+8-XIX = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E18 440-(12) (Goldberg 440-(12)): ok
+8-XXVII = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E17 341-1(10) (Goldberg 341-1(10)): ok
+8-XV = 1/4 square honeycomb cell (H = t = 1/2): 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E17 1232-1(10) (Goldberg 1232-1(10)): ok
+8-XVI = 1/4 square honeycomb cell: 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E16 1214-28 (Goldberg 1214-28): ok
+8-XVII = 1/4 square honeycomb cell: 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E18 1412-(12) (Goldberg 1412-(12)): ok
+FINAL ok
+type 2: k = 1/2 (between): half F7 E15 250-(10); volume half the prism: True; half-turn onto the other half: True
+type 2: k = 1 (corner): half F7 E14 232-18; volume half the prism: True; half-turn onto the other half: True
+type 2: k = 5/2 (between): half F8 E18 11213-(12); volume half the prism: True; half-turn onto the other half: True
+type 2: k = 4 (corner): half F7 E14 313-18; volume half the prism: True; half-turn onto the other half: True
+type 2: k = 8 (beyond): half F7 E15 331-(10); volume half the prism: True; half-turn onto the other half: True
+type 2: 8-faced halves ['F8 E18 11213-(12)'] (Goldberg 8-XXVIII: 11213-(12)): ok
+type 9: k = 1/4 (between): half F7 E15 250-(10); volume half the prism: True; half-turn onto the other half: True
+type 9: k = 1/2 (corner): half F7 E14 232-18; volume half the prism: True; half-turn onto the other half: True
+type 9: k = 3/4 (between): half F8 E18 11213-(12); volume half the prism: True; half-turn onto the other half: True
+type 9: k = 1 (corner): half F7 E14 313-18; volume half the prism: True; half-turn onto the other half: True
+type 9: k = 2 (beyond): half F7 E15 331-(10); volume half the prism: True; half-turn onto the other half: True
+type 9: 8-faced halves ['F8 E18 11213-(12)'] (Goldberg 8-XXVIII: 11213-(12)): ok
+FINAL ok (8-XXVIII = 1/2 symmetric pentagonal prism, Goldberg 11213-(12), exact)

@@ -246,3 +246,11 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   trapezoids with c + g = 2 (the layer-2 cell's bottom face equals the layer-1 top face at each of the four corners, corner for corner);
   control c + g != 2 fails. Goldberg's 45-degree compression (Fig. 5) gives the affine images. So 12-V and its halves 8-XX fill space;
   the 8-XX parameter sets now all have c + g = 2. TWENTY-SEVEN Part IV pieces exact.
+- 8-XXVIII EXACT (scripts/exact_xxviii.py, results/exact_xxviii.txt, FINAL ok): the half of a symmetric pentagonal prism by a plane
+  through its 2-fold axis (Part III Section 4.7, fillsSpace_half), for Part III's symmetric prisms of types 2 and 9. Breakpoints (planes
+  through corners) found exactly; the type of the half is constant between them (it changes only when the plane passes a corner), so
+  one rational slope per interval decides it: 250-(10) (-s), 232-18 (-s-0), then F8 E18 11213-(12) = Goldberg's 8-XXVIII between the
+  two corner slopes (k in (1, 4) for type 2, (1/2, 1) for type 9: Part III's grey regime), then 313-18 and 331-(10). Each half is half
+  the prism's volume and carried onto the other by the half-turn (directly congruent). TWENTY-EIGHT Part IV pieces exact.
+- 8-XIV BLOCKED on its source: "1/3 of the 13-faced triangular prism honeycomb" (13-III?) is defined in Goldberg, Convex space-fillers
+  of more than twelve faces, Geom. Dedicata 8 (1979), not in the library; the enneahedra paper only names 13-III and its thirds 9-IX.
