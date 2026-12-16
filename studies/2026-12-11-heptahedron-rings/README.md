@@ -27,3 +27,11 @@ hexagon-to-pentagon Scutoid-Frustum with offsets 0..6: ends hexagon 30 rings and
 three quadrilaterals 8 + 8 + 8, one triangle 1 whose lower corner is the scutoid corner; 12 corners, three edges at each: 108 rings
 (the heptahedron: 120). Render scripts/render_sf_rings.py (counts asserted in the script), figures/scutoid-frustum-rings.png. Ties not
 drawn.
+
+## Tetrahedral star: TO core + four heptahedra (DICTO 16 Dec 2026: "what would a tetrahedral star of 4 heptahedra and TO core look like")
+scripts/render_tet_star.py (exact checks in Fractions, then render figures/tetrahedral-star-TO-heptahedra.png). TO corners = permutations
+of (0, +-1, +-2); a heptahedron of the same edge on each of four alternate hexagons, restored corner outward. Two settings, 60 degrees apart:
+A (flush): all 12 heptahedron pentagons lie in the planes of the TO's other four hexagons; the star (volume 64 = TO 32 + 4 x 8) fills a
+regular tetrahedron of edge 6 TO edges (volume 72) except a groove along each of the six edges (floor = a TO square, walls = two
+heptahedron triangles); the six grooves together = 8 = exactly one heptahedron. Corners sharp (the restored corners).
+B (turned 60 degrees): no faces flush: an open four-armed star (same volume 64).
