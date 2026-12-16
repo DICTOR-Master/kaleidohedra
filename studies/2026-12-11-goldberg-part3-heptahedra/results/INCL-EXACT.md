@@ -278,3 +278,15 @@ survey candidate lies in a certified box; all missed ones are refuted. (2) (0,4)
 solves the conditions at the member (1, -2/3); "no TILTED member" holds for all three. Rerun PREC=600 identical (Fable); rerun of stage B
 on 16 Dec by me: all three COMPLETE. Trusted: flint/Arb root isolation, resultants, factorisation (factor products checked; H1, H2 match
 the sympy files). Part III v2 no longer held on this point.
+
+## Inclined 7-II off the glide axes, target type 2 (16 Dec 2026; PLAN-inclined-7II-off-axis.md)
+- Stage 2 sweep (incl_7II_stage2.py, results/incl_7II_sweep_3000_2026-12-16.log, FINAL ok): 3000 random exact convex members x 10
+  labellings: 0 with a real admissible lean q != 0; planted control (P = S1 P', S0 = [[1, 3/10], [3/10, 17/10]]) found.
+- Stage 2b/2c, four parameters symbolic (python-flint resultants; incl_7II_stage2b.py, 2c; logs): in every labelling every factor of
+  Res_q(F1, F2) is (i) linear in r with common root q giving r - q^2 = 0 identically (S degenerate), (ii) r = -1 or r = 0 (not admissible),
+  or (iii) quadratic in r with discriminant = -(positive constant) x (squares): non-real except on the zero sets of the squares. In the
+  normal form's labelling (0,1) the conditions share q(r + 1) (the known leans along the axes, q = 0) and nothing else generically.
+- Stage 2d (incl_7II_stage2d.py): the exceptional member sets (square factors, leading coefficients, parameter-only factors): 5 to 11 per
+  labelling, most meeting the convex region; l = 0 and l = 1 are degenerate (two corners coincide). Stage 2e (one level down) running.
+  Where one condition vanishes identically on such a set, the members checked so far have two parallel sides (b2 = a2(-2b1-3): sides
+  1,2 and 3,4; b1 = (1-2l)/(l-1) and a2 = b2(l-1)/(l+1): sides 2,4; a2 = b2(2b1l-2b1+4l-3)/(2b1l+4l+1): sides 1,4 and 2,3), so type 1, covered by 7-I.

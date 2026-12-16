@@ -1,0 +1,96 @@
+lab (0, 1): 6 exceptional polynomials (1 s)
+  phi (degree 2, Res factor, leading coeff in q): MEETS the convex region, e.g. [0.49672783, -0.31495413, 0.90840978, 0.40654435]  b1*l - b1 + 2*l - 1
+  phi (degree 2, Res factor, leading coeff in q): no convex point on 200 lines  a2*l + a2 - b2*l + b2
+  phi (degree 1, leading coeff in q): MEETS the convex region, e.g. [1.5750000, 0.058333333, 5.2750000, 1.0000000]  l - 1
+  phi (degree 1, leading coeff in q): MEETS the convex region, e.g. [1.6000000, -0.75000000, 2.1000000, 6.6819118e-52]  l
+  phi (degree 2, leading coeff in q): MEETS the convex region, e.g. [-0.38871446, -0.077821386, 1.1056428, 1.6443572]  2*a2*b1 + 3*a2 + b2
+  phi (degree 3, leading coeff in q): MEETS the convex region, e.g. [1.7177889, -1.6904913, 3.3917197, 0.41073702]  2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2
+FINAL ok (lab (0, 1): 6 polynomials, 5 meet the convex region; 15 s)
+lab (0, 2): 10 exceptional polynomials (2 s)
+  phi (degree 1, leading coeff in r): MEETS the convex region, e.g. [0.55000000, -0.45000000, 4.6000000, 6.6819118e-52]  l
+  phi (degree 1, discriminant, leading coeff in q, leading coeff in r): MEETS the convex region, e.g. [1.6750000, 0, 1.6750000, 0.60000000]  a2 - b2
+  phi (degree 1, leading coeff in r): no convex point on 200 lines  l - 2
+  phi (degree 1, discriminant): MEETS the convex region, e.g. [1.0642857, -1.0000000, 2.5357143, 0.11428571]  b1 + 1
+  phi (degree 2, discriminant): MEETS the convex region, e.g. [0.062098142, -0.31209814, 0.78790186, 0.71209814]  a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2
+  phi (degree 2, leading coeff in r): no convex point on 200 lines  a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2 + 1
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [0.70000000, 0.30000000, 1.4250000, 1.0000000]  l - 1
+  phi (degree 7, Res factor): MEETS the convex region, e.g. [0.96048491, -0.93064654, 2.4604849, 0.12983836]  4*a2**2*b1**2*l**3 - 8*a2**2*b1**2*l**2 + 14*a2**2*b1*l**3 - 22*a2**2*b1*l**2 + 4*a2**2*b1*l + 4*a2**2*b1 + 12*a2**2*l**
+  phi (degree 4, leading coeff in q): MEETS the convex region, e.g. [0.77991401, -0.41168100, 1.2182330, 0.63504299]  a2**2*l**2 - 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2*l + b1**2*l**2 - 2*b1**2*l + 4*b1*l**2 - 8*b1*l + 4*b1 + b2**2*l**2 - 2*
+  phi (degree 4, leading coeff in q): no convex point on 200 lines  a2**2*l**2 + 2*a2**2*l + a2**2 - 2*a2*b2*l**2 + 2*a2*b2 + b1**2*l**2 - 2*b1**2*l + b1**2 + 4*b1*l**2 - 6*b1*l + 2*b1 + b
+FINAL ok (lab (0, 2): 10 polynomials, 7 meet the convex region; 18 s)
+lab (0, 3): 10 exceptional polynomials (3 s)
+  phi (degree 1, leading coeff in r): no convex point on 200 lines  a2 + b2
+  phi (degree 2, leading coeff in r): MEETS the convex region, e.g. [0.14857876, -0.48873097, 0.50984779, 0.91126903]  2*a2*l + a2 - 2*b2*l + b2
+  phi (degree 3, discriminant): MEETS the convex region, e.g. [1.5703124, -1.9865623, 1.6134377, 0.20406248]  2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2
+  phi (degree 3, discriminant): MEETS the convex region, e.g. [-0.0096549161, -1.0193098, 0.94620655, 0.46724181]  a2**2*l + a2**2 - 2*a2*b2*l + b1**2*l - b1**2 + 4*b1*l - 3*b1 + b2**2*l - b2**2 + 4*l - 2
+  phi (degree 6, leading coeff in r): no convex point on 200 lines  4*a2**4*l**2 + 8*a2**4*l + 4*a2**4 - 16*a2**3*b2*l**2 - 16*a2**3*b2*l + 4*a2**2*b1**2*l**2 + 16*a2**2*b1*l**2 + 4*a2**2*
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [2.2437500, -0.63750000, 2.4000000, 6.6819118e-52]  l
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [1.4562500, -0.82500000, 2.0687500, 1.0000000]  l - 1
+  phi (degree 5, Res factor): MEETS the convex region, e.g. [0.64474709, 0.026329450, 0.86316472, 0.76841764]  4*a2**2*b1**2*l + 4*a2**2*b1*l**2 + 10*a2**2*b1*l - 2*a2**2*b1 + 8*a2**2*l**2 + 6*a2**2*l - 3*a2**2 - 4*a2*b1**2*b2*l + 
+  phi (degree 3, leading coeff in q): MEETS the convex region, e.g. [0.63121131, -0.10772546, 2.0265141, 0.72818303]  2*a2**2*l + a2**2 + 2*a2*b2 - 2*b1**2*l + b1**2 - 6*b1*l + 2*b1 - 2*b2**2*l + b2**2 - 4*l + 1
+  phi (degree 4, leading coeff in q): MEETS the convex region, e.g. [2.2728536, -1.2771464, 2.8150041, 0.41214226]  2*a2**3*b1 + 2*a2**3*l + 5*a2**3 - 4*a2**2*b1*b2 - 6*a2**2*b2*l - 7*a2**2*b2 + 2*a2*b1**3 + 2*a2*b1**2*l + 5*a2*b1**2 + 
+FINAL ok (lab (0, 3): 10 polynomials, 8 meet the convex region; 28 s)
+lab (0, 4): 9 exceptional polynomials (2 s)
+  phi (degree 2, leading coeff in r): no convex point on 200 lines  a2*l - b2*l + 2*b2
+  phi (degree 2, leading coeff in r): MEETS the convex region, e.g. [0.16354963, -0.49039440, 0.52315523, 0.90960560]  a2*l + 2*a2 - b2*l
+  phi (degree 2, discriminant): MEETS the convex region, e.g. [0.096179600, -0.80764080, 0.43842720, 0.72696600]  2*a2*b1 - 2*a2*l + a2 + 2*b2*l - b2
+  phi (degree 3, discriminant): MEETS the convex region, e.g. [1.5765668, -1.8117166, 2.1179839, 0.83514974]  a2**2*l + a2**2 - 2*a2*b2*l - b1**2*l + b1**2 - 2*b1*l + b1 + b2**2*l - b2**2
+  phi (degree 6, leading coeff in r): no convex point on 200 lines  4*a2**4*l**2 + 8*a2**4*l + 4*a2**4 - 16*a2**3*b2*l**2 - 16*a2**3*b2*l + 4*a2**2*b1**2 - 8*a2**2*b1*l + 4*a2**2*b1 + 24*a
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [1.8000000, -0.45000000, 3.7000000, 6.6819118e-52]  l
+  phi (degree 6, Res factor): MEETS the convex region, e.g. [2.1234925, -1.3147613, 3.0265075, 0.014761293]  2*a2**2*b1**2*l**2 - 2*a2**2*b1**2 + 7*a2**2*b1*l**2 - 5*a2**2*b1 + 6*a2**2*l**2 + a2**2*l - 2*a2**2 - 2*a2*b1**2*b2*l**
+  phi (degree 4, leading coeff in q): MEETS the convex region, e.g. [0.13425468, -0.56430296, 0.69002414, 0.78425468]  a2**2*l**2 + 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2 + b1**2*l**2 - 2*b1**2*l + 4*b1*l**2 - 6*b1*l + 2*b1 + b2**2*l**2 - 2*b2
+  phi (degree 6, leading coeff in q): MEETS the convex region, e.g. [-0.0050078280, -0.24499217, 0.72750391, 0.60249087]  a2**3*b1*l**2 - a2**3*b1 + a2**3*l**2 - a2**3*l - 2*a2**3 - 3*a2**2*b1*b2*l**2 + 2*a2**2*b1*b2*l + a2**2*b1*b2 - 3*a2**2
+FINAL ok (lab (0, 4): 9 polynomials, 7 meet the convex region; 26 s)
+lab (1, 0): 11 exceptional polynomials (2 s)
+  phi (degree 2, leading coeff in r): no convex point on 200 lines  a2*l - b2*l + 2*b2
+  phi (degree 2, leading coeff in r): MEETS the convex region, e.g. [0.16354963, -0.49039440, 0.52315523, 0.90960560]  a2*l + 2*a2 - b2*l
+  phi (degree 2, discriminant): MEETS the convex region, e.g. [0.096179600, -0.80764080, 0.43842720, 0.72696600]  2*a2*b1 - 2*a2*l + a2 + 2*b2*l - b2
+  phi (degree 3, discriminant): MEETS the convex region, e.g. [1.5765668, -1.8117166, 2.1179839, 0.83514974]  a2**2*l + a2**2 - 2*a2*b2*l - b1**2*l + b1**2 - 2*b1*l + b1 + b2**2*l - b2**2
+  phi (degree 6, leading coeff in r): no convex point on 200 lines  4*a2**4*l**2 + 8*a2**4*l + 4*a2**4 - 16*a2**3*b2*l**2 - 16*a2**3*b2*l + 4*a2**2*b1**2 - 8*a2**2*b1*l + 4*a2**2*b1 + 24*a
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [1.8000000, -0.45000000, 3.7000000, 6.6819118e-52]  l
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [0.50000000, 0.050000000, 9.7000000, 1.0000000]  l - 1
+  phi (degree 5, Res factor): MEETS the convex region, e.g. [0.22321299, -0.44642598, 0.66027078, 0.91339351]  4*a2**2*b1**2*l + 14*a2**2*b1*l - 2*a2**2*b1 + 12*a2**2*l - a2**2 - 4*a2*b1**2*b2*l + 4*a2*b1**2*b2 - 12*a2*b1*b2*l + 20
+  phi (degree 4, leading coeff in q): MEETS the convex region, e.g. [0.36427889, -1.2023825, 3.2357211, 0.17619123]  a2**2*l**2 + 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2 + b1**2*l**2 - 2*b1**2*l + 4*b1*l**2 - 6*b1*l + 2*b1 + b2**2*l**2 - 2*b2
+  phi (degree 3, leading coeff in q): MEETS the convex region, e.g. [2.0787102, -0.021289810, 2.4214112, 0.35717755]  2*a2*b1*l + 2*a2*l - a2 - 2*b1*b2*l + 2*b1*b2 - 2*b2*l + b2
+  phi (degree 2, leading coeff in q): no convex point on 200 lines  a2**2 - 2*a2*b2 + b1**2 + 4*b1 + b2**2 + 4
+FINAL ok (lab (1, 0): 11 polynomials, 8 meet the convex region; 29 s)
+lab (1, 1): 9 exceptional polynomials (3 s)
+  phi (degree 1, leading coeff in r): no convex point on 200 lines  a2 + b2
+  phi (degree 2, leading coeff in r): MEETS the convex region, e.g. [0.14857876, -0.48873097, 0.50984779, 0.91126903]  2*a2*l + a2 - 2*b2*l + b2
+  phi (degree 3, discriminant): MEETS the convex region, e.g. [1.5703124, -1.9865623, 1.6134377, 0.20406248]  2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2
+  phi (degree 3, discriminant): MEETS the convex region, e.g. [-0.0096549161, -1.0193098, 0.94620655, 0.46724181]  a2**2*l + a2**2 - 2*a2*b2*l + b1**2*l - b1**2 + 4*b1*l - 3*b1 + b2**2*l - b2**2 + 4*l - 2
+  phi (degree 6, leading coeff in r): no convex point on 200 lines  4*a2**4*l**2 + 8*a2**4*l + 4*a2**4 - 16*a2**3*b2*l**2 - 16*a2**3*b2*l + 4*a2**2*b1**2*l**2 + 16*a2**2*b1*l**2 + 4*a2**2*
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [2.2437500, -0.63750000, 2.4000000, 6.6819118e-52]  l
+  phi (degree 7, Res factor): MEETS the convex region, e.g. [0.14963986, -0.82662063, 0.47626049, 0.84963986]  2*a2**2*b1**2*l**3 - 2*a2**2*b1**2*l + 6*a2**2*b1*l**3 - a2**2*b1*l**2 - 4*a2**2*b1*l + a2**2*b1 + 4*a2**2*l**3 - 3*a2**
+  phi (degree 3, leading coeff in q): MEETS the convex region, e.g. [0.37069232, -0.62069232, 0.62413847, 0.73103075]  2*a2**2*l + a2**2 + 2*a2*b2 - 2*b1**2*l + b1**2 - 6*b1*l + 2*b1 - 2*b2**2*l + b2**2 - 4*l + 1
+  phi (degree 6, leading coeff in q): MEETS the convex region, e.g. [1.6275800, -0.75863000, 1.8396800, 0.79137000]  a2**3*b1*l**2 - a2**3*b1 + a2**3*l**2 - a2**3*l - 2*a2**3 - 3*a2**2*b1*b2*l**2 + 2*a2**2*b1*b2*l + a2**2*b1*b2 - 3*a2**2
+FINAL ok (lab (1, 1): 9 polynomials, 7 meet the convex region; 29 s)
+lab (1, 2): 10 exceptional polynomials (2 s)
+  phi (degree 1, Res factor, leading coeff in q, leading coeff in r): MEETS the convex region, e.g. [0.55000000, -0.45000000, 4.6000000, 6.6819118e-52]  l
+  phi (degree 1, Res factor, discriminant, leading coeff in r): MEETS the convex region, e.g. [1.6750000, 0, 1.6750000, 0.60000000]  a2 - b2
+  phi (degree 1, leading coeff in r): no convex point on 200 lines  l - 2
+  phi (degree 1, discriminant): MEETS the convex region, e.g. [1.0642857, -1.0000000, 2.5357143, 0.11428571]  b1 + 1
+  phi (degree 2, discriminant): MEETS the convex region, e.g. [0.062098142, -0.31209814, 0.78790186, 0.71209814]  a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2
+  phi (degree 2, leading coeff in r): no convex point on 200 lines  a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2 + 1
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [0.70000000, 0.30000000, 1.4250000, 1.0000000]  l - 1
+  phi (degree 5, Res factor): MEETS the convex region, e.g. [0.93601939, -0.89802585, 2.4360194, 0.13799354]  2*a2*b1**2*l**2 - 4*a2*b1**2*l + 2*a2*b1**2 + 7*a2*b1*l**2 - 12*a2*b1*l + 7*a2*b1 + 6*a2*l**2 - 10*a2*l + 5*a2 + b1*b2*l
+  phi (degree 4, leading coeff in q): MEETS the convex region, e.g. [0.77991401, -0.41168100, 1.2182330, 0.63504299]  a2**2*l**2 - 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2*l + b1**2*l**2 - 2*b1**2*l + 4*b1*l**2 - 8*b1*l + 4*b1 + b2**2*l**2 - 2*
+  phi (degree 4, leading coeff in q): MEETS the convex region, e.g. [1.3727350, -1.2920513, 1.9852137, 0.82615379]  2*a2**3*b1 + 2*a2**3*l + 5*a2**3 - 4*a2**2*b1*b2 - 6*a2**2*b2*l - 7*a2**2*b2 + 2*a2*b1**3 + 2*a2*b1**2*l + 5*a2*b1**2 + 
+FINAL ok (lab (1, 2): 10 polynomials, 8 meet the convex region; 14 s)
+lab (1, 3): 5 exceptional polynomials (1 s)
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [0.87500000, -0.51250000, 2.5375000, 1.0000000]  l - 1
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [1.1125000, -1.8458333, 1.1125000, 0.46666667]  a2 - b2
+  phi (degree 2, Res factor, discriminant, leading coeff in q): MEETS the convex region, e.g. [0.40268025, -0.42365988, 0.75268024, 0.36561914]  b1*l - b1 + 2*l - 1
+  phi (degree 2, Res factor, discriminant, leading coeff in q, leading coeff in r): no convex point on 200 lines  a2*l + a2 - b2*l + b2
+  phi (degree 4, leading coeff in q): no convex point on 200 lines  a2**2*l**2 + 2*a2**2*l + a2**2 - 2*a2*b2*l**2 + 2*a2*b2 + b1**2*l**2 - 2*b1**2*l + b1**2 + 4*b1*l**2 - 6*b1*l + 2*b1 + b
+FINAL ok (lab (1, 3): 5 polynomials, 3 meet the convex region; 17 s)
+lab (1, 4): 8 exceptional polynomials (1 s)
+  phi (degree 1, Res factor, leading coeff in q, leading coeff in r): MEETS the convex region, e.g. [1.9833333, -1.1833333, 2.0166667, 0.50000000]  2*l - 1
+  phi (degree 1, discriminant, leading coeff in r): MEETS the convex region, e.g. [0.65000000, -0.10000000, 0.65000000, 0.95000000]  a2 - b2
+  phi (degree 1, discriminant): no convex point on 200 lines  b1 + 2
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [2.0875000, -0.50625000, 3.4875000, 6.6819118e-52]  l
+  phi (degree 1, Res factor, leading coeff in q): MEETS the convex region, e.g. [1.0500000, -0.15000000, 3.1125000, 1.0000000]  l - 1
+  phi (degree 2, Res factor, leading coeff in q): MEETS the convex region, e.g. [3.8644078, -2.3453398, 6.5334758, 1.1262719]  2*a2*b1 + 3*a2 + b2
+  phi (degree 3, Res factor, leading coeff in q): MEETS the convex region, e.g. [1.9808835, -1.7794136, 3.1367631, 0.44706018]  2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2
+  phi (degree 2, leading coeff in q): no convex point on 200 lines  a2**2 - 2*a2*b2 + b1**2 + 4*b1 + b2**2 + 4
+FINAL ok (lab (1, 4): 8 polynomials, 6 meet the convex region; 13 s)
