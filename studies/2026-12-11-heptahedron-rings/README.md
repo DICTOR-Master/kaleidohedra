@@ -42,3 +42,18 @@ opposite hexagon, so it passes through the cell's centre: a cell holds at most o
 star cores on the TO frame. Not excluded: tilings off that frame; the angles do not forbid it (dihedral angles of star A: 70.53
 corner edges, 109.47 triangle/big face, 125.26 groove floor/big face, reflex 234.74 groove floor/triangle; 125.26 + 234.74 = 360 and
 70.53 + 109.47 = 180, so a groove floor edge can take another star's reflex edge).
+Interlock search, TO-core stars (job star-interlock, scripts/star_interlock.py; control: TO alone finds exactly the bcc lattice):
+periods in Z^3, all 10,795 lattices with one star per period and all 43,435 with two (second same way up or turned over, every integer
+offset): NO tiling for star A or star B (192 resp. 96 lattices pack one star; none takes a second).
+
+## Tetrahedral star with a TT core (DICTO 16 Dec: "I meant a TT core from the beginning ... four limbs ... tetrahedral star ... regular
+## tetrahedron"; "TO" was a typo for TT)
+scripts/render_tt_star.py (results-tt-star-2026-12-16.txt, figures/tetrahedral-star-TT-heptahedra.png): TT core (corners permutations
+of (3,1,1), even minus signs, edge 2 sqrt2, volume 184/3), a heptahedron of the same edge (volume 64) on each of its four hexagons.
+Setting 1 (limb mirrors the core): open four-armed star. Setting 2 (limb turned 60 degrees): all 12 limb pentagons flush with the core's
+4 triangles; the star (952/3) fills a regular tetrahedron of edge 5 core edges (1000/3) except a V-groove along each edge (together 16).
+Space-filling, by the Dehn invariant (additive; alpha = arccos 1/3; s = TT edge): D(heptahedron) = D(TT) + D(corner tetrahedron)
+= -6s (x) alpha + 6s (x) alpha = 0, so D(TO star) = 0 (no obstruction; but the search above found no tiling); D(TT star) = D(TT) =
+-6s (x) alpha != 0, so the TT star CANNOT fill space alone in any arrangement (Debrunner). It can only with a partner that cancels:
+one small regular tetrahedron of the core's edge per star (D = +6s (x) alpha): star + tetrahedron = 952/3 + 8/3 = 320. That is the
+pyrochlore idea (tetrahedra filling the gaps of truncated tetrahedra, as in the quarter cubic honeycomb): search next.
