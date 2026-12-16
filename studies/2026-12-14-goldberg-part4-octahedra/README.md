@@ -96,3 +96,8 @@ So each Part IV fraction is rebuilt from the parent as Goldberg drew it there, a
 Applied to Part III (7-V own type 5, open): every paper read for "inclined" (16 Dec); Goldberg only states the column argument (a right or
 inclined prism over a plane-filler fills space; hexahedra 6-XVIII adds the condition "bases at right angles to the plane containing the
 base-edges"). Nothing bears on our open own-type-5 labellings; they stay with the exact computation.
+
+## Step 1 pilot (16 Dec 2026, scripts/fractions_search2.py, float, central cuts through the parent's own points)
+- 8-XIII (1/4 RD) FOUND: 143-36, F8 E15, planes z = 0 and normal (3,1,0) — the skew line of Goldberg's drawing.
+- 1/6 of the truncated octahedron by three planes 60 degrees apart about a 3-fold axis: 8-XVIII (1214-28), 8-XIX (440-(12)) and
+  8-XXVII (341-1(10)) FOUND; 8-XXXI (161-28) NOT among these (other cut needed; open). Full run: job p4-fractions.
