@@ -240,3 +240,26 @@ the piece contacts separate less than the cell contacts (which separate every no
 further out is open.
 
 DICTO 16 Dec: the sequence families go into the rule paper as notes first (its table); OEIS entries only later, on his word.
+
+## PRIOR ART for the rule paper (DICTO 16 Dec: "a rule paper and maybe some references along these lines first")
+Sources checked 16 Dec (web search, standard/extended; one full text read):
+1. **Conway & Sloane, Low-dimensional lattices VII: Coordination sequences, Proc. R. Soc. Lond. A 453 (1997) 2369–2389, §4 (READ,
+   neilsloane.com/doc/Me220.pdf).** For Barlow (close-packed SPHERE) packings: the n-th crystal ball is a stack of hexagons H(a_i, b_i);
+   from each layer to the next exactly one of a_i, b_i drops by 1 (fcc: always the same one; hcp: alternately), and
+   S(n) = fcc(n) + a_{−n} b_{−n} + a_n b_n (eq. 4.3). **This is the mechanism of our split rule** (which side drops = our "way"; the
+   layer count depends on the pair (a_i, b_i) = our split), for the sphere packings. Their Theorem 4.1 (fcc least, hcp greatest; O'Keeffe's
+   conjecture 1995). OUR rule is the analogue for the tetrahedral (diamond-type) networks of the stackings, with the coincidence criterion
+   (counts equal ⇔ split profiles equal up to the mirror); whether this is stated anywhere for the tetrahedral nets: not found yet.
+   Their §5 asks for coordination sequences of VORONOI GRAPHS (cells sharing a face) — our cell-contact counts are exactly that, for the
+   stackings' networks.
+2. O'Keeffe, Topological and geometrical characterization of sites in silicon carbide polytypes, Chem. Mater. 3 (1991) 332–335 (title
+   and venue confirmed; full text not available to us): characterizes SiC polytype sites, probably by coordination sequences.
+3. Differences in the atomic environment of nonequivalent sites in SiC-polytype structures, Phys. Solid State 41 (1999) 160–163,
+   doi 10.1134/1.1130748 (abstract only): Θ series → coordination sequences of the nonequivalent sites of the main SiC polytypes, related
+   to their local symmetry. Authors to name from the record; may contain coincidences.
+4. Grosse-Kunstleve, Brunner & Sloane, Algebraic description of coordination sequences and exact topological densities for zeolites,
+   Acta Cryst. A 52 (1996) (neilsloane.com/doc/ac96cs): methods for periodic nets.
+5. DICTO's own: #131 (the four cells, h cell = three-heptahedra solid; keep-and-swap), #127, #126, #102 (closed walks equal to diamond's),
+   OEIS A403005 (4H hexagonal atoms).
+Consequence: the rule paper credits Conway–Sloane for the mechanism; its claims are the tetrahedral version, the coincidence criterion,
+the Voronoi-graph (cell-contact) sequences and the heptahedra.
