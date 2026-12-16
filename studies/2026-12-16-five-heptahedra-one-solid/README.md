@@ -415,3 +415,16 @@ cell600-shells-five-solids.png, reading folder cell600-shells-five-solids-1612-0
 Euclid's cube and tetrahedron; the larger icosahedron around the dodecahedron; icosidodecahedron with the octahedron; all shells;
 the five solids alone at their shell sizes. Looked at. NOTE: in the shadow the shells are CONCENTRIC, not a single chain: the inner
 icosahedron (radius 0.588) is inside the dodecahedron but overlaps the tetrahedron (inradius 0.289) and the cube.
+
+## The shells built from pieces: the 600-cell's own cells (DICTO 16 Dec: "keep going, build the shells from pieces";
+## scripts/cell600_cells.py, FINAL ok; results/cell600_cells_2026-12-16.txt; float, volumes to 1e-9)
+The shadow (the icosidodecahedron of radius 1) is TILED by the orthogonal projections of the 270 cells of the 600-cell facing the vertex
+(sum of projected volumes 3.530057 = the icosidodecahedron's; the 60 equator cells project flat). The tiles come in SEVEN layers, each
+layer ONE tetrahedron shape (corners on the slices: apex, I, D, I* (larger icosahedron), ID):
+  1. apex + I + I + I: 20 (vol 0.025751) — centre + an icosahedron face: exactly the CLEO-ICOS cells (cut at 1/3: the 20 Cleo-Icos);
+  2. I I I D: 20 (0.021994);  3. I I D D: 30 (0.019672);  4. I D D I*: 60 (0.015915);  5. D D I* ID: 60 (0.009836);
+  6. D I* ID ID: 60 (0.006079);  7. D ID ID ID: 20 (0.003757).   (20 + 20 + 30 + 60 + 60 + 60 + 20 = 270)
+So the shells between the slices are built from seven kinds of tetrahedra, the core from the 20 Cleo-Icos cells: DICTO's "basis of
+Cleo-Icos inside the icosahedron", "projecting outwards" layer by layer. Each tile has its DICTO cut (a 7-XVII heptahedron, Dehn 0)
+plus three corners; seven tile shapes give seven heptahedra. Next: the exact shapes (edge lengths in Q(√5)), each tile's Dehn ray,
+and whether the cut corners of neighbouring tiles fit together into pieces again (as the pits did in the pitted bodies).

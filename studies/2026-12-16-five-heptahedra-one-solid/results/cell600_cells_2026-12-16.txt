@@ -1,0 +1,10 @@
+600 cells; facing the vertex (centroid w > 0): 270; on the equator: 60
+sum of projected volumes 3.530057; shadow (icosidodecahedron) volume 3.530057: TILING (volumes equal)
+  corners on slices ['apex', 'I (12)', 'I (12)', 'I (12)']: 20 cells, 1 shape(s): 20 x vol 0.025751
+  corners on slices ['I (12)', 'I (12)', 'I (12)', 'D (20)']: 20 cells, 1 shape(s): 20 x vol 0.021994
+  corners on slices ['I (12)', 'I (12)', 'D (20)', 'D (20)']: 30 cells, 1 shape(s): 30 x vol 0.019672
+  corners on slices ['I (12)', 'D (20)', 'D (20)', 'I* (12)']: 60 cells, 1 shape(s): 60 x vol 0.015915
+  corners on slices ['D (20)', 'D (20)', 'I* (12)', 'ID (30)']: 60 cells, 1 shape(s): 60 x vol 0.009836
+  corners on slices ['D (20)', 'I* (12)', 'ID (30)', 'ID (30)']: 60 cells, 1 shape(s): 60 x vol 0.006079
+  corners on slices ['D (20)', 'ID (30)', 'ID (30)', 'ID (30)']: 20 cells, 1 shape(s): 20 x vol 0.003757
+FINAL ok
