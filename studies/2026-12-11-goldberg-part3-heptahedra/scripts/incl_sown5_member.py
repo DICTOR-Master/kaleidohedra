@@ -2,7 +2,7 @@
 Newton on (h1, h2) at 80 digits; at it the type-5 conditions F_i(q, r) are solved by Newton from a grid of starts (r > q^2); every
 tilted solution (S != I) is checked on ALL conditions and by the TRUE type-5 conditions (incl_exact.true_check). Survey: a candidate
 with a tilted solution of true residual < 1e-20 is a member to be confirmed exactly; none means the candidate is spurious for the
-squeeze. With Claude (Anthropic). Usage: incl_sown5_member.py c01.out h1 h2"""
+squeeze. With Claude (Anthropic). Solver (16 Dec rev.): the conditions have degree <= 4 in q and r, so all common solutions come from Res_q of each pair; control: a planted solution. Usage: incl_sown5_member.py c01.out h1 h2"""
 import sys, re, ast, time, itertools
 import mpmath as mp, sympy as sp
 mp.mp.dps = 80
@@ -18,11 +18,29 @@ h = [sp.sympify(open(f).read().strip()) for f in HF]
 hf = [sp.lambdify((B1, B2), e, 'mpmath') for e in h]
 J = [[sp.lambdify((B1, B2), sp.diff(e, v), 'mpmath') for v in (B1, B2)] for e in h]
 Q = dict(C.labs)[(0, 1)]
+def allroots(c):
+    n = len(c) - 1; M = mp.zeros(n)
+    for j in range(n): M[0, j] = -c[j + 1] / c[0]
+    for i in range(1, n): M[i, i - 1] = 1
+    rts = mp.eig(M, left=False, right=False)
+    out = []
+    for z in rts:                                   # Newton polish
+        z = mp.mpc(z)
+        for _ in range(100):
+            f, df = mp.polyval(c, z, derivative=True)
+            if df == 0: break
+            dz = f / df; z -= dz
+            if abs(dz) < mp.mpf(10) ** -70: break
+        out.append(z)
+    return out
 F = [C.strip(f) for f in CT.conds(5, Q) if sp.expand(f) != 0]
 F = [sp.expand(sp.numer(sp.together(f))) for f in F]
 Ff = [sp.lambdify((q, r, b1, b2), f, 'mpmath') for f in F]
 FJ = [[sp.lambdify((q, r, b1, b2), sp.diff(f, v), 'mpmath') for v in (q, r)] for f in F]
 QS = X.squeezeS(Q)
+RES = {}
+for i, j in itertools.combinations(range(len(F)), 2):
+    RES[(i, j)] = sp.expand(sp.resultant(F[i], F[j], q)); pr(f'  Res_q(F{i}, F{j}) exact: degree r {sp.degree(RES[(i, j)], r)}')
 members = 0; seen = set()
 for (u0, v0) in cands:
     u, v = mp.mpf(u0), mp.mpf(v0)
@@ -35,26 +53,38 @@ for (u0, v0) in cands:
     key = (mp.nstr(u, 18), mp.nstr(v, 18))
     if key in seen: continue
     seen.add(key)
-    sols = []; hitI = False
-    for i, j in itertools.combinations(range(len(F)), 2):
-        for qs in [mp.mpf(k) / 4 for k in range(-12, 13)]:
-            for rs in [qs ** 2 + mp.mpf(k) / 4 for k in (1, 2, 4, 8, 16, 32)]:
-                Q0, R0 = qs, rs
-                try:
-                    for _ in range(80):
-                        a, b = Ff[i](Q0, R0, u, v), Ff[j](Q0, R0, u, v)
-                        M = mp.matrix([[FJ[i][0](Q0, R0, u, v), FJ[i][1](Q0, R0, u, v)], [FJ[j][0](Q0, R0, u, v), FJ[j][1](Q0, R0, u, v)]])
-                        d = mp.lu_solve(M, mp.matrix([a, b])); Q0 -= d[0]; R0 -= d[1]
-                        if mp.norm(d) < mp.mpf(10) ** -60 or abs(Q0) > 1e6: break
-                except (ZeroDivisionError, ValueError): continue
-                if abs(Q0) < 1e-20 and abs(R0 - 1) < 1e-20: hitI = True; continue      # control: the untilted S = I must be found
-                if not (R0 > Q0 ** 2 + mp.mpf(10) ** -8): continue
-                if any(abs(s_[0] - Q0) < 1e-20 and abs(s_[1] - R0) < 1e-20 for s_ in sols): continue
-                res = max(abs(f(Q0, R0, u, v)) for f in Ff)
-                if res > mp.mpf(10) ** -30: continue
-                sols.append((Q0, R0))
-        if len(sols) > 20: break
-    line = f'candidate b1={mp.nstr(u, 22)} b2={mp.nstr(v, 22)} (|h| {mp.nstr(max(abs(hf[0](u, v)), abs(hf[1](u, v))), 3)}): {len(sols)} tilted solutions of all conditions; control S = I found: {hitI}'
+    sub0 = {b1: sp.Float(mp.nstr(u, 75), 75), b2: sp.Float(mp.nstr(v, 75), 75)}
+    Fn = [sp.Poly(sp.expand(f.subs(sub0)), q, r) for f in F]
+    def solve_all(Fn, shift=None):
+        """every common real solution (q, r) of the conditions: Res_q of each pair (degree <= 8 in r), its roots r, then q from the pair"""
+        out = []
+        for i, j in itertools.combinations(range(len(Fn)), 2):
+            if shift is None: R = sp.Poly(sp.expand(RES[(i, j)].subs(sub0)), r)
+            else: R = sp.Poly(sp.resultant(sp.Poly(Fn[i].as_expr(), q).as_expr(), sp.Poly(Fn[j].as_expr(), q).as_expr(), q, method='bezout'), r)
+            cs = [mp.mpf(str(c)) for c in R.all_coeffs()]
+            if len(cs) < 2 or max(abs(c) for c in cs) < mp.mpf(10) ** -50: continue
+            while abs(cs[0]) < mp.mpf(10) ** -50 * max(abs(c) for c in cs): cs = cs[1:]
+            for rr in allroots(cs):
+                if abs(rr.imag) > mp.mpf(10) ** -20: continue
+                rr = rr.real
+                pq = [mp.mpf(str(c)) for c in sp.Poly(Fn[i].as_expr().subs(r, sp.Float(mp.nstr(rr, 75), 75)), q).all_coeffs()]
+                while len(pq) > 1 and abs(pq[0]) < mp.mpf(10) ** -50: pq = pq[1:]
+                for qq in (allroots(pq) if len(pq) > 1 else []):
+                    if abs(qq.imag) > mp.mpf(10) ** -20: continue
+                    qq = qq.real
+                    res = max(abs(mp.mpf(str(f.as_expr().subs({q: sp.Float(mp.nstr(qq, 75), 75), r: sp.Float(mp.nstr(rr, 75), 75)})))) for f in Fn)
+                    if res < mp.mpf(10) ** -25 and not any(abs(o[0] - qq) < 1e-20 and abs(o[1] - rr) < 1e-20 for o in out): out.append((qq, rr))
+        return out
+    # control: shift the conditions so that a chosen (q0, r0) = (3/10, 17/10) solves them all; the solver must find it
+    q0, r0 = sp.Rational(3, 10), sp.Rational(17, 10)
+    Fs = [sp.Poly(f - f.subs({q: q0, r: r0}), q, r) for f in F]      # exact planted system, resultants exact then evaluated
+    RES_s = {k: sp.expand(sp.resultant(Fs[k[0]].as_expr(), Fs[k[1]].as_expr(), q)) for k in [(0, 1)]}
+    Rc = sp.Poly(sp.expand(RES_s[(0, 1)].subs(sub0)), r)
+    csc = [mp.mpf(str(c)) for c in Rc.all_coeffs()]
+    ctl = [z.real for z in allroots(csc) if abs(z.imag) < 1e-20]
+    hitI = any(abs(b_ - mp.mpf(17) / 10) < mp.mpf(10) ** -20 for b_ in ctl)
+    sols = [(a_, b_) for a_, b_ in solve_all(Fn) if b_ > a_ ** 2 + mp.mpf(10) ** -8 and not (abs(a_) < 1e-20 and abs(b_ - 1) < 1e-20)]
+    line = f'candidate b1={mp.nstr(u, 22)} b2={mp.nstr(v, 22)} (|h| {mp.nstr(max(abs(hf[0](u, v)), abs(hf[1](u, v))), 3)}): {len(sols)} tilted solutions of all conditions; control (planted solution found): {hitI}'
     for (Q0, R0) in sols:
         sub = {b1: sp.Float(mp.nstr(u, 70), 70), b2: sp.Float(mp.nstr(v, 70), 70), q: sp.Float(mp.nstr(Q0, 70), 70), r: sp.Float(mp.nstr(R0, 70), 70)}
         Zt = [sp.N(z.subs(sub), 60) for z in QS]
