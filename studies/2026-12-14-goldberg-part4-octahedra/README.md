@@ -128,3 +128,7 @@ words carry which solids, and whose cells Goldberg's parents are); to be restate
   near-coplanar faces): for all three pinwheels and every h in (0, 1): f < 1/2 gives Goldberg's 2204-1(10) (8-XXIV, 8-XXV, 8-XXVI);
   f = 1/2 a heptahedron 1303-(10); f > 1/2 gives 2222-(12) (8-IV's formula); for 7-XXIX also 331-(10) from about f = 0.68 (to compare with
   Part III's convex range of f). Exact proof of the f = 1/2 switch next (the edge q1-X meets the axis plane at f = 1/2).
+- Square honeycomb cell (DICTO's cross-paper method: defined in the dodecahedral paper 1981, "Honeycomb cells": 8 rhombs + 4 hexagons;
+  scripts/square_honeycomb.py builds |x|,|y| <= 1, |z| <= H + t(2 - |x| - |y|), check 4080-2(16) passes). Quarters by two perpendicular
+  planes through its axis give 1052-28 (generic angle), 60-8 (0 deg), 1024-26 (45 deg): none of 8-XV..XVII. Wider search (any two
+  central planes) and the 8-XXX scan: job p4-sqhc-xxx.
