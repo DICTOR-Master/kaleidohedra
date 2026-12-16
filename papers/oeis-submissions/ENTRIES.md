@@ -468,3 +468,4 @@ STATUS 16 Dec 2026 (DICTO): A403318 PUBLISHED (live %K nonn,easy,new). Live chec
 STATUS 16 Dec 2026 (DICTO): A403317 Crossrefs edit done (drop A403320). Note: A403317's comment also names A403320 ("the other atom classes of 8H are A403318, A403319, A403320"), told DICTO. Next: A403005 8H comment + Cf. A403317 (DICTO writes the comment; facts given), then A403318 Crossrefs.
 STATUS 16 Dec 2026: A403317 still needs its Comment fixed (names A403320); given to DICTO alone. A403005 and A403318 edits held back until he says A403317 is done.
 WORKSHEET 16 Dec 2026: A403317 edit sheet (Comments + Crossrefs) working/A403317-edit-1612.html, private page https://claude.ai/artifact/SfRRTGzZCA16MccXnyVNrP
+STATUS 16 Dec 2026 (DICTO): A403317 edit SUBMITTED (Comments + Crossrefs, A403320 removed, middle cubic = A403005). Next: A403005 sheet.
