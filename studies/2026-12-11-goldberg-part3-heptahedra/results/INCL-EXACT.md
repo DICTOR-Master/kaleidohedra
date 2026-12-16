@@ -246,3 +246,6 @@ Both labellings: the gcd of the step-2 polynomials in (b1, b2) **stabilised at d
 
 ## 7-V own type 5 (0,3), (0,4): the common factor (16 Dec 2026, from h_03_01/02, h_04_01/02)
 gcd = (b1² − 3b1 + 3b2² + 3b2 + 3)² for (0,3) and (b1² − b1 + 3b2² + 3b2 + 1)² for (0,4): sums of squares (b1 − 3/2)² + 3(b2 + 1/2)² and (b1 − 1/2)² + 3(b2 + 1/2)², real zeros only (3/2, −1/2) and (1/2, −1/2), both degenerate pentagons (three corners on a line). No curve of members. Quotients h/gcd: candidate search + member test running (incl-sown5-0304).
+
+## 7-V own type 5 (0,3): candidates + member test (16 Dec 2026, job incl-sown5-0304, l03)
+Quotient h/gcd: eliminant real roots 165; common real (b1, b2) with b1 in (-1, 2): 182; **25 convex**. Member test (complete resultant solve, planted-solution control found at all 25): **0 tilted solutions, 0 members** (survey, 75 digits). (0,4): 32 convex candidates, member test running.

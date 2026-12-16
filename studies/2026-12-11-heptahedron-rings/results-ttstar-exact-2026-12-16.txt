@@ -1,0 +1,10 @@
+negative control (tetrahedron moved by (1,1,0)): L = (8, 4, 0, 20, 12, 4): volumes 640 vs covolume 640: equal; lattice vectors within 25: 215; piece pairs tested 30908, overlapping 2
+tiling 1: L = (8, 4, 0, 20, 12, 4): volumes 640 vs covolume 640: equal; lattice vectors within 25: 215; piece pairs tested 30908, overlapping 0
+tiling 2: L = (8, 4, 4, 20, 8, 4): volumes 640 vs covolume 640: equal; lattice vectors within 41: 935; piece pairs tested 134588, overlapping 0
+tiling 3: L = (40, 12, 20, 4, 0, 4): volumes 640 vs covolume 640: equal; lattice vectors within 57: 2451; piece pairs tested 352892, overlapping 0
+tiling 4: L = (40, 20, 12, 4, 0, 4): volumes 640 vs covolume 640: equal; lattice vectors within 57: 2451; piece pairs tested 352892, overlapping 0
+tiling 5: L = (40, 20, 28, 4, 0, 4): volumes 640 vs covolume 640: equal; lattice vectors within 73: 5051; piece pairs tested 727292, overlapping 0
+tiling 6: L = (40, 28, 20, 4, 0, 4): volumes 640 vs covolume 640: equal; lattice vectors within 73: 5051; piece pairs tested 727292, overlapping 0
+exact tilings: 6 of 6; negative control fails as it must: True
+FINAL ok (exact; read by hand)
+[exit 0]

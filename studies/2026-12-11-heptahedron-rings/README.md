@@ -91,3 +91,10 @@ pyrochlore idea (tetrahedra filling the gaps of truncated tetrahedra, as in the 
   the TT one (5 : 1).
 
 **Cleo-Icos star (16 Dec): CLOSED by DICTO** ("both the TO and TT worked so wasn't needed"). Kept only the fact checked: a solid of Cleo-Icos pyramids alone has nonzero Dehn invariant and cannot fill space alone.
+- **TT STARS + SMALL TETRAHEDRA FILL SPACE (16 Dec 2026, EXACT).** Job ttstar-pair (sample points): setting 1 no tiling (334,645
+  lattices of covolume 640); setting 2: 6 lattices with a tiling by two stars (one turned over) + two small tetrahedra per period. Exact
+  check scripts/star_pair_exact.py (results-ttstar-exact-2026-12-16.txt, FINAL ok): all 6 exact: volumes 2 x 952/3 + 2 x 8/3 = 640 =
+  covolume, and no two convex pieces overlap over ALL lattice vectors in the box (separating axes, Fractions); negative control (one
+  tetrahedron moved) overlaps. Tiling 1: period HNF (8,4,0,20,12,4), star turned over at (2,6,2), tetrahedra at (6,6,2) and (4,0,0)
+  (turned over). Render scripts/render_tt_tiling.py, figures/tt-star-tiling.png. The 6 lattices: congruence classes not yet sorted
+  (likely related by the cube's symmetries). Dehn invariants cancel as planned (2 x -6s + 2 x 6s).
