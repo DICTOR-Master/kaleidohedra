@@ -234,3 +234,6 @@ four conditions, then Res_r of pairs, giving polynomials in (b1, b2) alone.
 - Control (0,2) (settled earlier: only the untilted shape or members failing the true check): the chain leaves nothing outside the
   fixed-r factors r² − 3 (the untilted value) and r² + 4r − 23, consistent with the earlier result.
 Jobs incl-sown5-res (compute-host: (0,1) with 6 resultants) and incl-sown5-res-node ((0,3), (0,4)) running.
+
+## 7-V own type 5 (0,1): candidates (16 Dec 2026, job incl-sown5-cand, FINAL; c01.out)
+Eliminant e(b1) = Res_b2(h1, h2), degree 2356, 38 factors; 162 real roots; 181 common real (b1, b2) with b1 in (-1, 2); **32 convex** (several near-duplicates). Roots: python-flint isolation, Newton-polished; near-repeated fibre roots by companion-matrix eigenvalues. Next: member test of the 32 (incl-sown5-member, running): tilted solutions of all type-5 conditions + TRUE check, with the S = I control.
