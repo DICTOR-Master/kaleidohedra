@@ -357,3 +357,8 @@ Types 9 and 10-15: running (type 9 has no positive control yet).
 - Cross-check, type 15 (logs results/affx/affx15_F.log; root finding made robust after a non-convergence): no affine image in any
   family or labelling, as recorded. CROSS-CHECK COMPLETE for types 3-15 x the five one-parameter families: it agrees with the
   records everywhere (type 9 without a positive control).
+- Type-9 CONTROL (incl_affx9_control2.py): the planted type-9 control over Q(sqrt 28921) was too slow (killed); instead the constraint
+  path that type 9 uses was run on type 10 written in the same layout (target P10(u), constraint v - u): it finds the recorded 7-VI
+  type-10 lean at T = 1/sqrt3 in labellings (0,3), (1,2) (t = -1 - sqrt2, the same pentagon as t = sqrt2 - 1), FINAL ok. So the
+  type-9 path finds planted solutions; with the type-9 form checked by the true conditions (11 samples), its "none" stands as the
+  others do.
