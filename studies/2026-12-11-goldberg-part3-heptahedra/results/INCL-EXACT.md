@@ -362,3 +362,15 @@ Types 9 and 10-15: running (type 9 has no positive control yet).
   type-10 lean at T = 1/sqrt3 in labellings (0,3), (1,2) (t = -1 - sqrt2, the same pentagon as t = sqrt2 - 1), FINAL ok. So the
   type-9 path finds planted solutions; with the type-9 form checked by the true conditions (11 samples), its "none" stands as the
   others do.
+
+## INDEPENDENT CROSS-CHECK, two-parameter families 7-IV, 7-V (17 Dec 2026, scripts/incl_affine_xcheck3.py, job incl-affx3b FINAL ok; logs results/affx/affx3_F_T.log)
+Method as for the one-parameter families (ear areas proportional; resultants to a polynomial in b1; every real candidate solved back and
+tested directly at 60 digits; common curves followed, by substitution or by resultant with the curve, or shown degenerate or
+inconsistent). Targets: types 3, 6, 7, 8, 10-15 (one-parameter or rigid normal forms), all ten labellings. Planted control (a 7-VI
+member with one corner moved by b2) finds the recorded type-10 lean at (1/sqrt3, 0) as an isolated point.
+- 7-V type 3: the recorded lean at ((7 + sqrt5)/8, -(3 + sqrt5)/8), labellings (0,0), (1,4): found again.
+- 7-V type 10 at (1, -1/2): the recorded member with parallel sides; 7-V type 6 at (1, -1/2): the member itself (similarity judged in
+  the TRUE coordinates; 7-V is computed in its rational image).
+- 7-V type 3, curve c1 + c = 1 (labellings (0,1), (1,0)): convex members, but the conditions on it are inconsistent (Groebner basis [1]).
+- 7-IV: curves b1^2 + b2^2 (degenerate) and b1^2 + b2^2 + b2 (followed): no lean. Everything else: no affine image.
+AGREES with the exhaustive records for every type tested; nothing new. (Types 4, 5 for these families rest on the exhaustive runs.)

@@ -1,0 +1,13 @@
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+7-CONTROL type 10 lab (0, 0): CURVES ['pair curve 4*b1**9 + 72*b1**7 - 72*b1**3 + 3*b1**2*: an ear of the member vanishes on it (three corners in line: not a convex pentagon)']; 7 candidate b1; no affine image
+7-CONTROL type 10 lab (0, 1): CURVES ['pair curve 4*b1**9 + 72*b1**7 - 72*b1**3 + 3*b1**2*: an ear of the member vanishes on it (three corners in line: not a convex pentagon)']; 13 candidate b1; no affine image
+7-CONTROL type 10 lab (0, 2): CURVES ['pair curve 4*b1**9 + 72*b1**7 - 72*b1**3 + 3*b1**2*: an ear of the member vanishes on it (three corners in line: not a convex pentagon)']; 19 candidate b1; no affine image
+7-CONTROL type 10 lab (0, 3): CURVES ['pair curve 4*b1**9 + 72*b1**7 - 72*b1**3 + 3*b1**2*: an ear of the member vanishes on it (three corners in line: not a convex pentagon)']; 19 candidate b1; AFFINE IMAGE (a lean) at (b1, b2) = (0.5773502692, -6.764864374E-51), t = -2.414213562; AFFINE IMAGE (a lean) at (b1, b2) = (0.5773502692, -6.764864374E-51), t = 0.4142135624
+7-CONTROL type 10 lab (0, 4): CURVES ['pair curve 4*b1**9 + 72*b1**7 - 72*b1**3 + 3*b1**2*: an ear of the member vanishes on it (three corners in line: not a convex pentagon)']; 31 candidate b1; no affine image
+7-CONTROL type 10 lab (1, 0): CURVES ['pair curve 4*b1**9 + 72*b1**7 - 72*b1**3 + 3*b1**2*: an ear of the member vanishes on it (three corners in line: not a convex pentagon)']; 13 candidate b1; no affine image
+7-CONTROL type 10 lab (1, 1): CURVES ['pair curve 4*b1**9 + 72*b1**7 - 72*b1**3 + 3*b1**2*: an ear of the member vanishes on it (three corners in line: not a convex pentagon)']; 19 candidate b1; no affine image
+7-CONTROL type 10 lab (1, 2): CURVES ['pair curve 4*b1**9 + 72*b1**7 - 72*b1**3 + 3*b1**2*: an ear of the member vanishes on it (three corners in line: not a convex pentagon)']; 19 candidate b1; AFFINE IMAGE (a lean) at (b1, b2) = (0.5773502692, -6.764864374E-51), t = -2.414213562; AFFINE IMAGE (a lean) at (b1, b2) = (0.5773502692, -6.764864374E-51), t = 0.4142135624
+7-CONTROL type 10 lab (1, 3): CURVES ['pair curve 4*b1**9 + 72*b1**7 - 72*b1**3 + 3*b1**2*: an ear of the member vanishes on it (three corners in line: not a convex pentagon)']; 31 candidate b1; no affine image
+7-CONTROL type 10 lab (1, 4): CURVES ['pair curve 4*b1**9 + 72*b1**7 - 72*b1**3 + 3*b1**2*: an ear of the member vanishes on it (three corners in line: not a convex pentagon)']; 7 candidate b1; no affine image
+FINAL ok (7-0 type 10)

@@ -1,0 +1,13 @@
+run complete; results above are the outcome, read and recorded by hand
+FINAL ok
+7-V type 3 lab (0, 0): 5 candidate b1; AFFINE IMAGE (a lean) at (b1, b2) = (1.154508497, -0.6545084972), t = 0.6180339888
+7-V type 3 lab (0, 1): CURVES ['pair curve b1 + b2 - 1: everything vanishes on it; convex members on it: [1.55, 1.6, 1.65, 1.7, 1.75] (CHECK)']; 0 candidate b1; no affine image
+7-V type 3 lab (0, 2): 2 candidate b1; no affine image
+7-V type 3 lab (0, 3): CURVES ['pair curve followed: b1 + b2 - 1']; 0 candidate b1; no affine image
+7-V type 3 lab (0, 4): 0 candidate b1; no affine image
+7-V type 3 lab (1, 0): CURVES ['pair curve b1 + b2 - 1: everything vanishes on it; convex members on it: [1.55, 1.6, 1.65, 1.7, 1.75] (CHECK)']; 0 candidate b1; no affine image
+7-V type 3 lab (1, 1): 2 candidate b1; no affine image
+7-V type 3 lab (1, 2): CURVES ['pair curve followed: b1 + b2 - 1']; 0 candidate b1; no affine image
+7-V type 3 lab (1, 3): 0 candidate b1; no affine image
+7-V type 3 lab (1, 4): 5 candidate b1; AFFINE IMAGE (a lean) at (b1, b2) = (1.154508497, -0.6545084972), t = 0.3819660112
+FINAL ok (7-5 type 3)
