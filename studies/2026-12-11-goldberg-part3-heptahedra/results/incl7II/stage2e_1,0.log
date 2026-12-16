@@ -1,0 +1,81 @@
+lab (1, 0): 11 exceptional polynomials (1 s)
+  phi (degree 2, leading coeff in r): no convex point on 0 lines  a2*l - b2*l + 2*b2
+  phi (degree 2, leading coeff in r): no convex point on 0 lines  a2*l + 2*a2 - b2*l
+  phi (degree 2, discriminant): no convex point on 0 lines  2*a2*b1 - 2*a2*l + a2 + 2*b2*l - b2
+  phi (degree 3, discriminant): no convex point on 0 lines  a2**2*l + a2**2 - 2*a2*b2*l - b1**2*l + b1**2 - 2*b1*l + b1 + b2**2*l - b2**2
+  phi (degree 6, leading coeff in r): no convex point on 0 lines  4*a2**4*l**2 + 8*a2**4*l + 4*a2**4 - 16*a2**3*b2*l**2 - 16*a2**3*b2*l + 4*a2**2*b1**2 - 8*a2**2*b1*l + 4*a2**2*b1 + 24*a
+  phi (degree 1, Res factor, leading coeff in q): no convex point on 0 lines  l
+  phi (degree 1, Res factor, leading coeff in q): no convex point on 0 lines  l - 1
+  phi (degree 5, Res factor): no convex point on 0 lines  4*a2**2*b1**2*l + 14*a2**2*b1*l - 2*a2**2*b1 + 12*a2**2*l - a2**2 - 4*a2*b1**2*b2*l + 4*a2*b1**2*b2 - 12*a2*b1*b2*l + 20
+  phi (degree 4, leading coeff in q): no convex point on 0 lines  a2**2*l**2 + 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2 + b1**2*l**2 - 2*b1**2*l + 4*b1*l**2 - 6*b1*l + 2*b1 + b2**2*l**2 - 2*b2
+  phi (degree 3, leading coeff in q): no convex point on 0 lines  2*a2*b1*l + 2*a2*l - a2 - 2*b1*b2*l + 2*b1*b2 - 2*b2*l + b2
+  phi (degree 2, leading coeff in q): no convex point on 0 lines  a2**2 - 2*a2*b2 + b1**2 + 4*b1 + b2**2 + 4
+FINAL ok (lab (1, 0): 11 polynomials, 0 meet the convex region; 1 s)
+phi a2*l - b2*l + 2*b2: also the sub-case a2-coefficient l = 0 with phi = 0 (stage 2f)
+phi a2*l - b2*l + 2*b2: a2 = b2*(l - 2)/l
+    r linear: r = q^2
+    r quadratic: discriminant = -4 x squares
+    param factor l - 1
+    param factor b1*l + 2*l - 1
+    param factor b2
+    param factor b1*l - 2*b1 + 2*l - 1
+    r = -1 (not admissible)
+phi a2*l + 2*a2 - b2*l: also the sub-case b2-coefficient -l = 0 with phi = 0 (stage 2f)
+phi a2*l + 2*a2 - b2*l: b2 = a2*(l + 2)/l
+    r linear: r = q^2
+    r quadratic: discriminant = -4 x squares
+    param factor l - 1
+    param factor b1*l - 2*b1 + 2*l - 1
+    param factor b1*l + 2*l - 1
+    param factor a2
+    r = -1 (not admissible)
+phi 2*a2*b1 - 2*a2*l + a2 + 2*b2*l - b2: also the sub-case b1-coefficient 2*a2 = 0 with phi = 0 (stage 2f)
+phi 2*a2*b1 - 2*a2*l + a2 + 2*b2*l - b2: b1 = l - 1/2 - b2*l/a2 + b2/(2*a2)
+    param factor l
+    param factor l - 1
+    param factor a2 - b2
+    param factor a2*l + a2 - b2*l + b2
+    param factor 2*a2*l + a2 - 2*b2*l + b2
+    param factor a2
+    param factor a2*l - b2*l + 2*b2
+    param factor a2*l + 2*a2 - b2*l
+    r = -1 (not admissible)
+    r linear: r = (2*l - 1)**2/(4*a2**2), common in q of degree 2 (CHECK)
+phi a2**2*l + a2**2 - 2*a2*b2*l - b1**2*l + b1**2 - 2*b1*l + b1 + b2**2*l - b2**2: also the sub-case l-coefficient a2**2 - 2*a2*b2 - b1**2 - 2*b1 + b2**2 = 0 with phi = 0 (stage 2f)
+phi a2**2*l + a2**2 - 2*a2*b2*l - b1**2*l + b1**2 - 2*b1*l + b1 + b2**2*l - b2**2: l = (a2**2 + b1**2 + b1 - b2**2)/(-a2**2 + 2*a2*b2 + b1**2 + 2*b
+    r linear: r = q^2
+    r linear: r = q^2
+    param factor 2*a2*b1 + 3*a2 + b2
+    param factor a2**2 + b1**2 + b1 - b2**2
+    param factor a2**2 - 2*a2*b2 - b1**2 - 2*b1 + b2**2
+    param factor a2**2 - 2*a2*b2 + b1**2 + b2**2
+    param factor 2*a2**2 - 2*a2*b2 - b1
+    param factor 4*a2**4*b1**2 + 16*a2**4*b1 + 13*a2**4 - 8*a2**3*b1**2*b2 - 36*a2**3*b1*b2 - 28*a2**3*b2 +
+    r linear: r = 1, common in q of degree 2 (CHECK)
+    r = -1 (not admissible)
+phi 4*a2**4*l**2 + 8*a2**4*l + 4*a2**4 - 16*a2**3*b2*l**2 - 16*a2**3*b2*l + 4*a2**2*: NONLINEAR
+phi l: l = 0: fewer than two conditions left (CHECK)
+phi l - 1: l = 1: fewer than two conditions left (CHECK)
+phi 4*a2**2*b1**2*l + 14*a2**2*b1*l - 2*a2**2*b1 + 12*a2**2*l - a2**2 - 4*a2*b1**2*b: also the sub-case l-coefficient 2*(a2 - b2)*(b1 + 2)*(2*a2*b1 + 3*a2 + b2) = 0 with phi = 0 (stage 2f)
+phi 4*a2**2*b1**2*l + 14*a2**2*b1*l - 2*a2**2*b1 + 12*a2**2*l - a2**2 - 4*a2*b1**2*b: l = (-a2**2*b1 - a2**2/2 + 2*a2*b1**2*b2 + 10*a2*b1*b2 + 9*a2*b2
+    SHARED 4*a2**4*b1*q**2 + 4*a2**4*b1*r**2 + 5*a2**4*q**2 + 5*a2**4*r**2 - 16*a2**3*b1**3*q*r - 16*a2**3*b1**3*q + 8*a2**3*b1**2*b2*q**2 + 8*a2**3*b1**2*b2*r**2 - 72*a2**3*b1**2*q*r - 72*a2**3*b1**2*q + 12*a2**3*b1*b2*q**2 + 12*a2**3*b1*b2*r**2 - 106*a2**3*b1*q*r - 106*a2**3*b1*q + 4*a2**3*b2*q**2 + 4*a2**3*b2*r**2 - 52*a2**3*q*r - 52*a2**3*q + 32*a2**2*b1**3*b2*q*r + 32*a2**2*b1**3*b2*q + 4*a2**2*b1**3*q**2 + 4*a2**2*b1**3 - 20*a2**2*b1**2*b2**2*q**2 - 20*a2**2*b1**2*b2**2*r**2 + 128*a2**2*b1**2*b2*q*r + 128*a2**2*b1**2*b2*q + 21*a2**2*b1**2*q**2 + 21*a2**2*b1**2 - 44*a2**2*b1*b2**2*q**2 - 44*a2**2*b1*b2**2*r**2 + 158*a2**2*b1*b2*q*r + 158*a2**2*b1*b2*q + 36*a2**2*b1*q**2 + 36*a2**2*b1 - 26*a2**2*b2**2*q**2 - 26*a2**2*b2**2*r**2 + 60*a2**2*b2*q*r + 60*a2**2*b2*q + 20*a2**2*q**2 + 20*a2**2 + 8*a2*b1**4*b2*q**2 + 8*a2*b1**4*b2 - 24*a2*b1**3*b2**2*q*r - 24*a2*b1**3*b2**2*q + 52*a2*b1**3*b2*q**2 + 52*a2*b1**3*b2 + 16*a2*b1**2*b2**3*q**2 + 16*a2*b1**2*b2**3*r**2 - 88*a2*b1**2*b2**2*q*r - 88*a2*b1**2*b2**2*q + 126*a2*b1**2*b2*q**2 + 126*a2*b1**2*b2 + 36*a2*b1*b2**3*q**2 + 36*a2*b1*b2**3*r**2 - 94*a2*b1*b2**2*q*r - 94*a2*b1*b2**2*q + 136*a2*b1*b2*q**2 + 136*a2*b1*b2 + 20*a2*b2**3*q**2 + 20*a2*b2**3*r**2 - 28*a2*b2**2*q*r - 28*a2*b2**2*q + 56*a2*b2*q**2 + 56*a2*b2 - 4*b1**4*b2**2*q**2 - 4*b1**4*b2**2 + 8*b1**3*b2**3*q*r + 8*b1**3*b2**3*q - 24*b1**3*b2**2*q**2 - 24*b1**3*b2**2 - 4*b1**2*b2**4*q**2 - 4*b1**2*b2**4*r**2 + 32*b1**2*b2**3*q*r + 32*b1**2*b2**3*q - 51*b1**2*b2**2*q**2 - 51*b1**2*b2**2 - 8*b1*b2**4*q**2 - 8*b1*b2**4*r**2 + 42*b1*b2**3*q*r + 42*b1*b2**3*q - 44*b1*b2**2*q**2 - 44*b1*b2**2 - 3*b2**4*q**2 - 3*b2**4*r**2 + 20*b2**3*q*r + 20*b2**3*q - 12*b2**2*q**2 - 12*b2**2
+    param factor 2*a2*b1 + a2 + 3*b2
+    param factor 2*a2*b1 + 5*a2 - b2
+phi a2**2*l**2 + 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2 + b1**2*l**2 - 2*b1**2*l + 4*b1*: NONLINEAR
+phi 2*a2*b1*l + 2*a2*l - a2 - 2*b1*b2*l + 2*b1*b2 - 2*b2*l + b2: also the sub-case a2-coefficient 2*b1*l + 2*l - 1 = 0 with phi = 0 (stage 2f)
+phi 2*a2*b1*l + 2*a2*l - a2 - 2*b1*b2*l + 2*b1*b2 - 2*b2*l + b2: a2 = b2*(2*b1*l - 2*b1 + 2*l - 1)/(2*b1*l + 2*l - 1)
+    param factor b1*l + 2*l - 1
+    param factor b1*l - 2*b1 + 2*l - 1
+    r linear: r = q^2
+    r linear: r = q^2
+    r quadratic: discriminant = -16 x squares
+    param factor l
+    param factor l - 1
+    param factor b1
+    param factor b1 + 1
+    param factor b1*l - b1 + 2*l - 1
+    param factor 2*b1*l + 2*l - 1
+    param factor b2
+    r = -1 (not admissible)
+phi a2**2 - 2*a2*b2 + b1**2 + 4*b1 + b2**2 + 4: NONLINEAR
+FINAL ok (lab (1, 0), 177 s)

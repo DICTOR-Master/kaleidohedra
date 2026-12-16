@@ -1,0 +1,57 @@
+lab (0, 4): 9 exceptional polynomials (1 s)
+  phi (degree 2, leading coeff in r): no convex point on 0 lines  a2*l - b2*l + 2*b2
+  phi (degree 2, leading coeff in r): no convex point on 0 lines  a2*l + 2*a2 - b2*l
+  phi (degree 2, discriminant): no convex point on 0 lines  2*a2*b1 - 2*a2*l + a2 + 2*b2*l - b2
+  phi (degree 3, discriminant): no convex point on 0 lines  a2**2*l + a2**2 - 2*a2*b2*l - b1**2*l + b1**2 - 2*b1*l + b1 + b2**2*l - b2**2
+  phi (degree 6, leading coeff in r): no convex point on 0 lines  4*a2**4*l**2 + 8*a2**4*l + 4*a2**4 - 16*a2**3*b2*l**2 - 16*a2**3*b2*l + 4*a2**2*b1**2 - 8*a2**2*b1*l + 4*a2**2*b1 + 24*a
+  phi (degree 1, Res factor, leading coeff in q): no convex point on 0 lines  l
+  phi (degree 6, Res factor): no convex point on 0 lines  2*a2**2*b1**2*l**2 - 2*a2**2*b1**2 + 7*a2**2*b1*l**2 - 5*a2**2*b1 + 6*a2**2*l**2 + a2**2*l - 2*a2**2 - 2*a2*b1**2*b2*l**
+  phi (degree 4, leading coeff in q): no convex point on 0 lines  a2**2*l**2 + 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2 + b1**2*l**2 - 2*b1**2*l + 4*b1*l**2 - 6*b1*l + 2*b1 + b2**2*l**2 - 2*b2
+  phi (degree 6, leading coeff in q): no convex point on 0 lines  a2**3*b1*l**2 - a2**3*b1 + a2**3*l**2 - a2**3*l - 2*a2**3 - 3*a2**2*b1*b2*l**2 + 2*a2**2*b1*b2*l + a2**2*b1*b2 - 3*a2**2
+FINAL ok (lab (0, 4): 9 polynomials, 0 meet the convex region; 2 s)
+phi a2*l - b2*l + 2*b2: also the sub-case a2-coefficient l = 0 with phi = 0 (stage 2f)
+phi a2*l - b2*l + 2*b2: a2 = b2*(l - 2)/l
+    r linear: r = q^2
+    r quadratic: discriminant = -4 x squares
+    param factor l - 1
+    param factor b1 + 2
+    param factor b2
+    param factor b1*l - 2*b1 + 2*l - 1
+    r = -1 (not admissible)
+phi a2*l + 2*a2 - b2*l: also the sub-case b2-coefficient -l = 0 with phi = 0 (stage 2f)
+phi a2*l + 2*a2 - b2*l: b2 = a2*(l + 2)/l
+    r linear: r = q^2
+    r quadratic: discriminant = -4 x squares
+    param factor b1*l - b1 + 2*l
+    param factor b1*l + 2*l - 1
+    param factor a2
+    r = -1 (not admissible)
+phi 2*a2*b1 - 2*a2*l + a2 + 2*b2*l - b2: also the sub-case b1-coefficient 2*a2 = 0 with phi = 0 (stage 2f)
+phi 2*a2*b1 - 2*a2*l + a2 + 2*b2*l - b2: b1 = l - 1/2 - b2*l/a2 + b2/(2*a2)
+    param factor l
+    param factor 2*l - 1
+    param factor a2 - b2
+    param factor a2
+    param factor a2*l - b2*l + 2*b2
+    param factor a2*l + a2 - b2*l + b2
+    param factor a2*l + 2*a2 - b2*l
+    r = -1 (not admissible)
+    r linear: r = (2*l - 1)**2/(4*a2**2), common in q of degree 2 (CHECK)
+phi a2**2*l + a2**2 - 2*a2*b2*l - b1**2*l + b1**2 - 2*b1*l + b1 + b2**2*l - b2**2: also the sub-case l-coefficient a2**2 - 2*a2*b2 - b1**2 - 2*b1 + b2**2 = 0 with phi = 0 (stage 2f)
+phi a2**2*l + a2**2 - 2*a2*b2*l - b1**2*l + b1**2 - 2*b1*l + b1 + b2**2*l - b2**2: l = (a2**2 + b1**2 + b1 - b2**2)/(-a2**2 + 2*a2*b2 + b1**2 + 2*b
+    r linear: r = q^2
+    r linear: r = q^2
+    param factor a2 - b2
+    param factor a2**2 + b1**2 + b1 - b2**2
+    param factor a2**2 - 2*a2*b2 - b1**2 - 2*b1 + b2**2
+    param factor a2**2 - 2*a2*b2 + b1**2 + b2**2
+    param factor a2**4 - 4*a2**3*b2 + 4*a2**2*b1**3 + 12*a2**2*b1**2 + 7*a2**2*b1 + 6*a2**2*b2**2 + 4*a2*b1
+    r linear: r = 1, common in q of degree 2 (CHECK)
+    param factor 2*a2*b1 + 3*a2 + b2
+    r = -1 (not admissible)
+phi 4*a2**4*l**2 + 8*a2**4*l + 4*a2**4 - 16*a2**3*b2*l**2 - 16*a2**3*b2*l + 4*a2**2*: NONLINEAR
+phi l: l = 0: fewer than two conditions left (CHECK)
+phi 2*a2**2*b1**2*l**2 - 2*a2**2*b1**2 + 7*a2**2*b1*l**2 - 5*a2**2*b1 + 6*a2**2*l**2: NONLINEAR
+phi a2**2*l**2 + 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2 + b1**2*l**2 - 2*b1**2*l + 4*b1*: NONLINEAR
+phi a2**3*b1*l**2 - a2**3*b1 + a2**3*l**2 - a2**3*l - 2*a2**3 - 3*a2**2*b1*b2*l**2 +: NONLINEAR
+FINAL ok (lab (0, 4), 156 s)

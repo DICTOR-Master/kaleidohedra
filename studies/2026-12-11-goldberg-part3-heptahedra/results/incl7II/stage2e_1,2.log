@@ -1,0 +1,40 @@
+lab (1, 2): 10 exceptional polynomials (1 s)
+  phi (degree 1, Res factor, leading coeff in q, leading coeff in r): no convex point on 0 lines  l
+  phi (degree 1, Res factor, discriminant, leading coeff in r): no convex point on 0 lines  a2 - b2
+  phi (degree 1, leading coeff in r): no convex point on 0 lines  l - 2
+  phi (degree 1, discriminant): no convex point on 0 lines  b1 + 1
+  phi (degree 2, discriminant): no convex point on 0 lines  a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2
+  phi (degree 2, leading coeff in r): no convex point on 0 lines  a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2 + 1
+  phi (degree 1, Res factor, leading coeff in q): no convex point on 0 lines  l - 1
+  phi (degree 5, Res factor): no convex point on 0 lines  2*a2*b1**2*l**2 - 4*a2*b1**2*l + 2*a2*b1**2 + 7*a2*b1*l**2 - 12*a2*b1*l + 7*a2*b1 + 6*a2*l**2 - 10*a2*l + 5*a2 + b1*b2*l
+  phi (degree 4, leading coeff in q): no convex point on 0 lines  a2**2*l**2 - 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2*l + b1**2*l**2 - 2*b1**2*l + 4*b1*l**2 - 8*b1*l + 4*b1 + b2**2*l**2 - 2*
+  phi (degree 4, leading coeff in q): no convex point on 0 lines  2*a2**3*b1 + 2*a2**3*l + 5*a2**3 - 4*a2**2*b1*b2 - 6*a2**2*b2*l - 7*a2**2*b2 + 2*a2*b1**3 + 2*a2*b1**2*l + 5*a2*b1**2 + 
+FINAL ok (lab (1, 2): 10 polynomials, 0 meet the convex region; 1 s)
+phi l: l = 0: fewer than two conditions left (CHECK)
+phi a2 - b2: a2 = b2
+    SHARED q**2 + 1
+    param factor b1*l + 2*l - 2
+    param factor b1*l - 2*b1 + 2*l - 2
+phi l - 2: l = 2
+    r linear: r = q^2
+    r quadratic: discriminant = -4 x squares
+    param factor a2 - b2
+    param factor 2*a2*b1 + 9*a2 - b2
+    param factor b1 + 1
+    r = -1 (not admissible)
+phi b1 + 1: b1 = -1
+    param factor l - 1
+    param factor a2 - b2
+    param factor a2 + b2
+    param factor l - 2
+    r = -1 (not admissible)
+    r linear: r = (a2 - b2)**(-2), common in q of degree 2 (CHECK)
+    param factor l
+phi a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2: NONLINEAR
+phi a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2 + 1: NONLINEAR
+phi l - 1: l = 1: fewer than two conditions left (CHECK)
+phi 2*a2*b1**2*l**2 - 4*a2*b1**2*l + 2*a2*b1**2 + 7*a2*b1*l**2 - 12*a2*b1*l + 7*a2*b: also the sub-case b2-coefficient b1*l**2 - 4*b1*l + 3*b1 + 2*l**2 - 6*l + 3 = 0 with phi = 0 (stage 2f)
+phi 2*a2*b1**2*l**2 - 4*a2*b1**2*l + 2*a2*b1**2 + 7*a2*b1*l**2 - 12*a2*b1*l + 7*a2*b: b2 = a2*(-2*b1**2*l**2 + 4*b1**2*l - 2*b1**2 - 7*b1*l**2 + 12*b1*
+    SHARED 4*a2**2*b1**4*l**6*q**2 + 4*a2**2*b1**4*l**6*r**2 - 24*a2**2*b1**4*l**5*q**2 - 24*a2**2*b1**4*l**5*r**2 + 56*a2**2*b1**4*l**4*q**2 + 56*a2**2*b1**4*l**4*r**2 - 64*a2**2*b1**4*l**3*q**2 - 64*a2**2*b1**4*l**3*r**2 + 36*a2**2*b1**4*l**2*q**2 + 36*a2**2*b1**4*l**2*r**2 - 8*a2**2*b1**4*l*q**2 - 8*a2**2*b1**4*l*r**2 + 32*a2**2*b1**3*l**6*q**2 + 32*a2**2*b1**3*l**6*r**2 - 192*a2**2*b1**3*l**5*q**2 - 192*a2**2*b1**3*l**5*r**2 + 456*a2**2*b1**3*l**4*q**2 + 456*a2**2*b1**3*l**4*r**2 - 544*a2**2*b1**3*l**3*q**2 - 544*a2**2*b1**3*l**3*r**2 + 328*a2**2*b1**3*l**2*q**2 + 328*a2**2*b1**3*l**2*r**2 - 80*a2**2*b1**3*l*q**2 - 80*a2**2*b1**3*l*r**2 + 96*a2**2*b1**2*l**6*q**2 + 96*a2**2*b1**2*l**6*r**2 - 576*a2**2*b1**2*l**5*q**2 - 576*a2**2*b1**2*l**5*r**2 + 1376*a2**2*b1**2*l**4*q**2 + 1376*a2**2*b1**2*l**4*r**2 - 1664*a2**2*b1**2*l**3*q**2 - 1664*a2**2*b1**2*l**3*r**2 + 1028*a2**2*b1**2*l**2*q**2 + 1028*a2**2*b1**2*l**2*r**2 - 264*a2**2*b1**2*l*q**2 - 264*a2**2*b1**2*l*r**2 + 128*a2**2*b1*l**6*q**2 + 128*a2**2*b1*l**6*r**2 - 768*a2**2*b1*l**5*q**2 - 768*a2**2*b1*l**5*r**2 + 1824*a2**2*b1*l**4*q**2 + 1824*a2**2*b1*l**4*r**2 - 2176*a2**2*b1*l**3*q**2 - 2176*a2**2*b1*l**3*r**2 + 1312*a2**2*b1*l**2*q**2 + 1312*a2**2*b1*l**2*r**2 - 320*a2**2*b1*l*q**2 - 320*a2**2*b1*l*r**2 + 64*a2**2*l**6*q**2 + 64*a2**2*l**6*r**2 - 384*a2**2*l**5*q**2 - 384*a2**2*l**5*r**2 + 896*a2**2*l**4*q**2 + 896*a2**2*l**4*r**2 - 1024*a2**2*l**3*q**2 - 1024*a2**2*l**3*r**2 + 576*a2**2*l**2*q**2 + 576*a2**2*l**2*r**2 - 128*a2**2*l*q**2 - 128*a2**2*l*r**2 - 4*a2*b1**4*l**6*q*r - 4*a2*b1**4*l**6*q + 32*a2*b1**4*l**5*q*r + 32*a2*b1**4*l**5*q - 104*a2*b1**4*l**4*q*r - 104*a2*b1**4*l**4*q + 184*a2*b1**4*l**3*q*r + 184*a2*b1**4*l**3*q - 188*a2*b1**4*l**2*q*r - 188*a2*b1**4*l**2*q + 104*a2*b1**4*l*q*r + 104*a2*b1**4*l*q - 24*a2*b1**4*q*r - 24*a2*b1**4*q - 32*a2*b1**3*l**6*q*r - 32*a2*b1**3*l**6*q + 248*a2*b1**3*l**5*q*r + 248*a2*b1**3*l**5*q - 784*a2*b1**3*l**4*q*r - 784*a2*b1**3*l**4*q + 1344*a2*b1**3*l**3*q*r + 1344*a2*b1**3*l**3*q - 1328*a2*b1**3*l**2*q*r - 1328*a2*b1**3*l**2*q + 720*a2*b1**3*l*q*r + 720*a2*b1**3*l*q - 168*a2*b1**3*q*r - 168*a2*b1**3*q - 96*a2*b1**2*l**6*q*r - 96*a2*b1**2*l**6*q + 720*a2*b1**2*l**5*q*r + 720*a2*b1**2*l**5*q - 2200*a2*b1**2*l**4*q*r - 2200*a2*b1**2*l**4*q + 3608*a2*b1**2*l**3*q*r + 3608*a2*b1**2*l**3*q - 3372*a2*b1**2*l**2*q*r - 3372*a2*b1**2*l**2*q + 1704*a2*b1**2*l*q*r + 1704*a2*b1**2*l*q - 360*a2*b1**2*q*r - 360*a2*b1**2*q - 128*a2*b1*l**6*q*r - 128*a2*b1*l**6*q + 928*a2*b1*l**5*q*r + 928*a2*b1*l**5*q - 2720*a2*b1*l**4*q*r - 2720*a2*b1*l**4*q + 4208*a2*b1*l**3*q*r + 4208*a2*b1*l**3*q - 3640*a2*b1*l**2*q*r - 3640*a2*b1*l**2*q + 1664*a2*b1*l*q*r + 1664*a2*b1*l*q - 312*a2*b1*q*r - 312*a2*b1*q - 64*a2*l**6*q*r - 64*a2*l**6*q + 448*a2*l**5*q*r + 448*a2*l**5*q - 1248*a2*l**4*q*r - 1248*a2*l**4*q + 1792*a2*l**3*q*r + 1792*a2*l**3*q - 1408*a2*l**2*q*r - 1408*a2*l**2*q + 576*a2*l*q*r + 576*a2*l*q - 96*a2*q*r - 96*a2*q + b1**4*l**6*q**2 + b1**4*l**6 - 10*b1**4*l**5*q**2 - 10*b1**4*l**5 + 38*b1**4*l**4*q**2 + 38*b1**4*l**4 - 68*b1**4*l**3*q**2 - 68*b1**4*l**3 + 57*b1**4*l**2*q**2 + 57*b1**4*l**2 - 18*b1**4*l*q**2 - 18*b1**4*l + 8*b1**3*l**6*q**2 + 8*b1**3*l**6 - 76*b1**3*l**5*q**2 - 76*b1**3*l**5 + 278*b1**3*l**4*q**2 + 278*b1**3*l**4 - 496*b1**3*l**3*q**2 - 496*b1**3*l**3 + 454*b1**3*l**2*q**2 + 454*b1**3*l**2 - 204*b1**3*l*q**2 - 204*b1**3*l + 36*b1**3*q**2 + 36*b1**3 + 24*b1**2*l**6*q**2 + 24*b1**2*l**6 - 216*b1**2*l**5*q**2 - 216*b1**2*l**5 + 756*b1**2*l**4*q**2 + 756*b1**2*l**4 - 1316*b1**2*l**3*q**2 - 1316*b1**2*l**3 + 1213*b1**2*l**2*q**2 + 1213*b1**2*l**2 - 570*b1**2*l*q**2 - 570*b1**2*l + 108*b1**2*q**2 + 108*b1**2 + 32*b1*l**6*q**2 + 32*b1*l**6 - 272*b1*l**5*q**2 - 272*b1*l**5 + 904*b1*l**4*q**2 + 904*b1*l**4 - 1504*b1*l**3*q**2 - 1504*b1*l**3 + 1332*b1*l**2*q**2 + 1332*b1*l**2 - 600*b1*l*q**2 - 600*b1*l + 108*b1*q**2 + 108*b1 + 16*l**6*q**2 + 16*l**6 - 128*l**5*q**2 - 128*l**5 + 400*l**4*q**2 + 400*l**4 - 624*l**3*q**2 - 624*l**3 + 516*l**2*q**2 + 516*l**2 - 216*l*q**2 - 216*l + 36*q**2 + 36
+phi a2**2*l**2 - 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2*l + b1**2*l**2 - 2*b1**2*l + 4*b: NONLINEAR
+phi 2*a2**3*b1 + 2*a2**3*l + 5*a2**3 - 4*a2**2*b1*b2 - 6*a2**2*b2*l - 7*a2**2*b2 + 2: also the sub-case l-coefficient 2*(a2 - b2)*(a2**2 - 2*a2*b2 + b1**2 + 4*b1 + b2**2 + 4) = 0 with phi = 0 (stage 2f)

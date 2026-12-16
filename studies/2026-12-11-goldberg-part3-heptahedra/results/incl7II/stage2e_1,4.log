@@ -1,0 +1,35 @@
+lab (1, 4): 8 exceptional polynomials (0 s)
+  phi (degree 1, Res factor, leading coeff in q, leading coeff in r): no convex point on 0 lines  2*l - 1
+  phi (degree 1, discriminant, leading coeff in r): no convex point on 0 lines  a2 - b2
+  phi (degree 1, discriminant): no convex point on 0 lines  b1 + 2
+  phi (degree 1, Res factor, leading coeff in q): no convex point on 0 lines  l
+  phi (degree 1, Res factor, leading coeff in q): no convex point on 0 lines  l - 1
+  phi (degree 2, Res factor, leading coeff in q): no convex point on 0 lines  2*a2*b1 + 3*a2 + b2
+  phi (degree 3, Res factor, leading coeff in q): no convex point on 0 lines  2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2
+  phi (degree 2, leading coeff in q): no convex point on 0 lines  a2**2 - 2*a2*b2 + b1**2 + 4*b1 + b2**2 + 4
+FINAL ok (lab (1, 4): 8 polynomials, 0 meet the convex region; 0 s)
+phi 2*l - 1: l = 1/2
+    SHARED q*(r + 1)
+    param factor b1 + 2
+    param factor a2 - b2
+phi a2 - b2: a2 = b2
+    param factor l
+    param factor l - 1
+    param factor 2*l - 1
+    param factor b2
+    r = -1 (not admissible)
+    param factor b1 + 2
+phi b1 + 2: b1 = -2
+    param factor l
+    param factor l - 1
+    param factor 2*l - 1
+    r = 0 (not admissible)
+    r = -1 (not admissible)
+    param factor a2 - b2
+phi l: l = 0: fewer than two conditions left (CHECK)
+phi l - 1: l = 1: fewer than two conditions left (CHECK)
+phi 2*a2*b1 + 3*a2 + b2: b2 = a2*(-2*b1 - 3): fewer than two conditions left (CHECK)
+phi 2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2: also the sub-case a2-coefficient 2*b1*l + 4*l + 1 = 0 with phi = 0 (stage 2f)
+phi 2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2: a2 = b2*(2*b1*l - 2*b1 + 4*l - 3)/(2*b1*l + 4*l + 1): fewer than two conditions left (CHECK)
+phi a2**2 - 2*a2*b2 + b1**2 + 4*b1 + b2**2 + 4: NONLINEAR
+FINAL ok (lab (1, 4), 0 s)

@@ -1,0 +1,18 @@
+lab (0, 1): 6 exceptional polynomials (1 s)
+  phi (degree 2, Res factor, leading coeff in q): no convex point on 0 lines  b1*l - b1 + 2*l - 1
+  phi (degree 2, Res factor, leading coeff in q): no convex point on 0 lines  a2*l + a2 - b2*l + b2
+  phi (degree 1, leading coeff in q): no convex point on 0 lines  l - 1
+  phi (degree 1, leading coeff in q): no convex point on 0 lines  l
+  phi (degree 2, leading coeff in q): no convex point on 0 lines  2*a2*b1 + 3*a2 + b2
+  phi (degree 3, leading coeff in q): no convex point on 0 lines  2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2
+FINAL ok (lab (0, 1): 6 polynomials, 0 meet the convex region; 1 s)
+phi b1*l - b1 + 2*l - 1: also the sub-case b1-coefficient l - 1 = 0 with phi = 0 (stage 2f)
+phi b1*l - b1 + 2*l - 1: b1 = (1 - 2*l)/(l - 1): fewer than two conditions left (CHECK)
+phi a2*l + a2 - b2*l + b2: also the sub-case a2-coefficient l + 1 = 0 with phi = 0 (stage 2f)
+phi a2*l + a2 - b2*l + b2: a2 = b2*(l - 1)/(l + 1): fewer than two conditions left (CHECK)
+phi l - 1: l = 1: fewer than two conditions left (CHECK)
+phi l: l = 0: fewer than two conditions left (CHECK)
+phi 2*a2*b1 + 3*a2 + b2: b2 = a2*(-2*b1 - 3): fewer than two conditions left (CHECK)
+phi 2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2: also the sub-case a2-coefficient 2*b1*l + 4*l + 1 = 0 with phi = 0 (stage 2f)
+phi 2*a2*b1*l + 4*a2*l + a2 - 2*b1*b2*l + 2*b1*b2 - 4*b2*l + 3*b2: a2 = b2*(2*b1*l - 2*b1 + 4*l - 3)/(2*b1*l + 4*l + 1): fewer than two conditions left (CHECK)
+FINAL ok (lab (0, 1), 0 s)

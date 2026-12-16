@@ -1,0 +1,47 @@
+lab (0, 2): 10 exceptional polynomials (1 s)
+  phi (degree 1, leading coeff in r): no convex point on 0 lines  l
+  phi (degree 1, discriminant, leading coeff in q, leading coeff in r): no convex point on 0 lines  a2 - b2
+  phi (degree 1, leading coeff in r): no convex point on 0 lines  l - 2
+  phi (degree 1, discriminant): no convex point on 0 lines  b1 + 1
+  phi (degree 2, discriminant): no convex point on 0 lines  a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2
+  phi (degree 2, leading coeff in r): no convex point on 0 lines  a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2 + 1
+  phi (degree 1, Res factor, leading coeff in q): no convex point on 0 lines  l - 1
+  phi (degree 7, Res factor): no convex point on 0 lines  4*a2**2*b1**2*l**3 - 8*a2**2*b1**2*l**2 + 14*a2**2*b1*l**3 - 22*a2**2*b1*l**2 + 4*a2**2*b1*l + 4*a2**2*b1 + 12*a2**2*l**
+  phi (degree 4, leading coeff in q): no convex point on 0 lines  a2**2*l**2 - 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2*l + b1**2*l**2 - 2*b1**2*l + 4*b1*l**2 - 8*b1*l + 4*b1 + b2**2*l**2 - 2*
+  phi (degree 4, leading coeff in q): no convex point on 0 lines  a2**2*l**2 + 2*a2**2*l + a2**2 - 2*a2*b2*l**2 + 2*a2*b2 + b1**2*l**2 - 2*b1**2*l + b1**2 + 4*b1*l**2 - 6*b1*l + 2*b1 + b
+FINAL ok (lab (0, 2): 10 polynomials, 0 meet the convex region; 1 s)
+phi l: l = 0
+    r linear: r = q^2
+    r quadratic: discriminant = -4 x squares
+    param factor b1 + 1
+    param factor a2 + b2
+    r = -1 (not admissible)
+phi a2 - b2: a2 = b2
+    param factor l - 1
+    param factor b1
+    param factor b1 + 2
+    param factor b1*l + 2*l - 2
+    param factor b1*l - 2*b1 + 2*l - 2
+    param factor b2
+    r = -1 (not admissible)
+phi l - 2: l = 2
+    r linear: r = q^2
+    r quadratic: discriminant = -4 x squares
+    param factor b1 + 1
+    param factor 3*a2 - b2
+    r = -1 (not admissible)
+phi b1 + 1: b1 = -1
+    param factor l - 1
+    param factor a2 + b2
+    param factor 2*a2*l + a2 - 2*b2*l + b2
+    param factor l
+    param factor l - 2
+    r = -1 (not admissible)
+    r linear: r = (a2 - b2)**(-2), common in q of degree 2 (CHECK)
+phi a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2: NONLINEAR
+phi a2**2 - 2*a2*b2 + b1**2 + 2*b1 + b2**2 + 1: NONLINEAR
+phi l - 1: l = 1: fewer than two conditions left (CHECK)
+phi 4*a2**2*b1**2*l**3 - 8*a2**2*b1**2*l**2 + 14*a2**2*b1*l**3 - 22*a2**2*b1*l**2 + : NONLINEAR
+phi a2**2*l**2 - 2*a2**2*l - 2*a2*b2*l**2 + 4*a2*b2*l + b1**2*l**2 - 2*b1**2*l + 4*b: NONLINEAR
+phi a2**2*l**2 + 2*a2**2*l + a2**2 - 2*a2*b2*l**2 + 2*a2*b2 + b1**2*l**2 - 2*b1**2*l: NONLINEAR
+FINAL ok (lab (0, 2), 1 s)
