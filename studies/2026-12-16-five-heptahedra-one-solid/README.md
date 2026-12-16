@@ -446,3 +446,10 @@ Cube |x_i| <= 2/3 inside the dodecahedron (vertices (±1,±1,±1), cyclic (0, ±
 Each face carries exactly the golden rhombus with vertices (±1/φ, 0), (0, ±1/φ²) (half-edge units); long diagonal along y on the
 x-faces, along z on the y-faces, along x on the z-faces: the cyclic (pyritohedral) turn. The float values recorded earlier are confirmed.
 Still to make exact: the outer parts as Scutoid-Frusta (outer_sf.py is float).
+
+## Sources for the paper (gap reading, 16 Dec)
+- Sydler, Conditions nécessaires et suffisantes pour l'équivalence des polyèdres de l'espace euclidien à trois dimensions,
+  Comment. Math. Helv. 40 (1965) 43-80, doi:10.1007/BF02564364 (bibliography confirmed by search; full text NOT yet read: try
+  e-periodica (CMH back issues free) or Jessen, Math. Scand. 22 (1968) "The algebra of polyhedra and the Dehn-Sydler theorem").
+  Encyclopedia of Mathematics "Sydler theorem" page: HTTP 502 on 16 Dec, retry.
+- Debrunner: not yet located.
