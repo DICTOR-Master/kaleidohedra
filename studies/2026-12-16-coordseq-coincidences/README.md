@@ -168,3 +168,20 @@ the same tetrahedron as the four T-heptahedra of the c cell (16-I). So, at one s
 centre into four heptahedra; h atom (pure h) = a regular tetrahedron coned from the centre of one face into three heptahedra.**
 Prior art to check (the lonsdaleite Voronoi cell itself is classical; the heptahedra description is #127's piece). Next: the 13- and
 14-faced cells of mixed stackings in the same terms.
+
+## All four atom cells from heptahedra (scripts/cells_from_corners.py, results/cells_from_corners_2026-12-16.txt, FINAL ok)
+DICTO 16 Dec: "get on with finding a suitable heptahedra construction for the other two ... reverse engineer them ... how and where
+to attach". Every atom's cell lies in its bond tetrahedron (the four planes bisecting its bonds, the same for every atom); the
+neighbours further out trim its four corners. The corner N on the axis (opposite the vertical bond) is trimmed by the stacking on one
+side, the other three corners by the stacking on the other side; c and h trim differently, so 2 × 2 = 4 cells:
+| cell | coned from | pieces | N corner |
+|---|---|---|---|
+| 16-I (12 tri, 4 hex) | centre C | 4 T-heptahedra | three triangles (cut at 1/3 of the wall edge N–C) |
+| 11 (7 tri, 3 hex, nine-gon) | O, centre of the face opposite N | 3 bipyramid heptahedra (#127 Th. 5) | flat: one equilateral triangle |
+| 14 (10 tri, 4 hex) | C | 4 heptahedra: the bottom one a T-heptahedron, the three at N cut flat (4/9 of N–C) | flat |
+| 13 (9 tri, 3 hex, nine-gon) | O | 3 heptahedra, N corner cut as in c (1/4 of N–O) | three triangles |
+Every piece keeps 7 faces (hexagon, 3 cut triangles, 3 walls). Exact: each union convex, congruent to the Voronoi cell by a corner
+bijection preserving all squared distances (cells of words c, h, ch layer 0, ch layer 1). Equivalently: 14-cell = 16-I minus the small
+triangular pyramid on the N corner; 13-cell = 11-cell plus it (volume difference 0.003683 = the pyramid, checks the survey volumes).
+Render of the h cell: figures/atom-cell-h-three-heptahedra.png (scripts/render_hcell.py, FINAL ok). DICTO decision 16 Dec: the cells
+result goes in the rule paper.

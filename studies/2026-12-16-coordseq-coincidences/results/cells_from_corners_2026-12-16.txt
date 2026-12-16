@@ -1,0 +1,6 @@
+Voronoi cell shapes reached: {(3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 6): ('c', 0, False), (3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 9): ('h', 0, False), (3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 6): ('ch', 0, False), (3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 6, 6, 9): ('ch', 1, False)}
+cone C, N corner c: 4 pieces, faces per piece [7, 7, 7, 7], convex union True, corners 16; Voronoi cell 12 tri 4 hex 0 nine-gon (word c, layer 0): congruent True
+cone O, N corner flat (h): 3 pieces, faces per piece [7, 7, 7], convex union True, corners 15; Voronoi cell 7 tri 3 hex 1 nine-gon (word h, layer 0): congruent True
+cone C, N corner flat (h): 4 pieces, faces per piece [7, 7, 7, 7], convex union True, corners 15; Voronoi cell 10 tri 4 hex 0 nine-gon (word ch, layer 0): congruent True
+cone O, N corner c: 3 pieces, faces per piece [7, 7, 7], convex union True, corners 16; Voronoi cell 9 tri 3 hex 1 nine-gon (word ch, layer 1): congruent True
+FINAL ok: all four atom cells are unions of heptahedra as predicted
