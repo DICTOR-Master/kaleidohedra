@@ -50,3 +50,10 @@ sequences in both (control). The pieces whose atoms carry A403005 (1,4,12,24,42,
 8H middle c: 1, 10, 33, 78, 153, 253, 384, 546, 739, 962, 1213
 All 144 atom-equal pairs: contact sequences DIFFERENT. The heptahedra see the difference that the atoms' bond counts hide (with the
 shell shapes above: the coincidence is in the bond graph only).
+
+## Cubes among the atoms (DICTO 16 Dec: "certain types of diamond and rare ices have cubic crystals"; scripts/atom_cubes.py, float pilot)
+Cubes whose 8 corners are atoms: only of edge a = 4/sqrt3 bonds (the cell of cubic diamond / ice Ic oxygens). 3C: 8 cubes at every atom
+(2 with the body diagonal on the stacking axis) - control. 2H (ice Ih, lonsdaleite), 4H (chch) and 9R (hhc): NONE. Every stacking with
+two neighbouring c letters has cubes; the count at an atom (0..8) followed the five letters around its bilayer in every case seen
+(e.g. ccccc 8, cccch 7, hccch 6, chccc 4, hcchc 3, cchcc at an h atom 2, hhchh 0). So the cubic cells sit exactly in the cubic
+(c-c) stretches of a stacking, as in stacking-disordered ice. Full test (period <= 10): job cubes-rule.
