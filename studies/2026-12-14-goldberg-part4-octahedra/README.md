@@ -183,6 +183,19 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   by the point reflection plus a half-cell shift (T(u + 1/2) = 1 - T(u)), but by no rotation of the rhombohedral lattice (the 2-fold
   rotations swap u and v): so the overturned layers may be MIRROR images. To settle with his Fig. 3 (groove displaced along the slab
   normal or along c) before claiming a tiling by congruent copies; then the joins 8-XXI..XXIII(-1).
+- 8-X, 8-XI EXACT (scripts/exact_tod.py, results/exact_tod_2026-12-17.txt, FINAL ok). The ten-of-diamonds of Goldberg 1976 [5]
+  rebuilt: the body-centred cubic Delaunay tetrahedron T = (+-1,0,0), (0,+-1,1) (Sommerville No. 1) plus, on each face, the cone
+  from the neighbour's centre (a quarter of the neighbour, the No. 4 piece) = the convex hull of the rhombs (+-1,0,0), (0,+-1/2,0)
+  and (0,+-1,1), (+-1/2,0,1): F10 E16 28-404, 8 congruent isosceles triangles and 2 rhombs, volume 2 vol(T), T and the cones inside
+  (so the union is the hull). Tiling: the face adjacency of the bcc Delaunay tetrahedra is bipartite (tested on 2250 tetrahedra;
+  it is the edge graph of the bitruncated cubic honeycomb, all faces even); one class keeps its tetrahedra, the other is cut into
+  cones given to the neighbours. Fragments: the octagon-ten (D cut midway between the diamonds) halved by a plane through the axis,
+  each part a quarter of D, the two halves exchanged by the half-turn (-x,-y,z), the upper octagon-ten the image of the lower under
+  (y,-x,1-z): normal (1, +-1/2, 0) gives F8 E16 1052-109 = Goldberg's 8-X; the diagonal planes x = +-y give F8 E15 143-117 =
+  Goldberg's 8-XI; through the rhomb diagonals 7 faces (133-107, 133-26), steeper 9 faces (2133-10(11)), as his 1976 text says.
+  TEXT POINT: his Section 5 calls 8-XI "one-half of the ten-of-diamonds", his table (p. 330) prints 1/4; exact: a QUARTER (half of
+  the octagon-ten). Also found: congruent 8-faced halves of D by oblique central planes, F8 E14 125-125 (not in his list of
+  octahedra from D), and quarters by two vertical planes, 242-109.
 - 8-VI EXACT (scripts/exact_vi.py, results/exact_vi_2026-12-17.txt, FINAL ok; reading from Goldberg's Section 4 and Fig. 3, both
   side views showing outward gables): in lattice coordinates of the rhombohedral cell, the piece is 0 <= u, v <= 1,
   -e2 T(v) <= w <= 1 + e1 T(u) (T the tent, ridge heights e1, e2 > 0 free), convex; its translates by a, b fill the grooved slab.
