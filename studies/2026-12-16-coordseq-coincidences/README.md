@@ -300,3 +300,4 @@ Coincidences (formula, period <= 11, n <= 36; results/cc_rule_search_p11_n36): 3
 OPPOSITE the atom in the period (seen at equal distance above and below); 23 of 30 are c^k hh <-> hh c^k. Converse (period <= 10, n <= 30,
 results/cc_rule_reverse_p10_n30): non-opposite reversals keep the count 0 / 33,854; opposite 26 / 4,878 (mirror cases not yet removed).
 OPEN: exact condition + proof of the cancellation; proofs of the neighbour rule (all stackings) and of the 3 sigma law; Lean.
+- Census period <= 13, n <= 36 (node, results/cc_rule_search_p13_n36_2026-12-16.txt): 1,377 words, 32,444 atom kinds; 3-sigma law holds for all; 16,083 distinct sequences for 16,222 environments up to mirror; 137 classes with more than one environment. Period <= 16 running.
