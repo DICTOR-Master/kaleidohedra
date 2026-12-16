@@ -301,3 +301,4 @@ OPPOSITE the atom in the period (seen at equal distance above and below); 23 of 
 results/cc_rule_reverse_p10_n30): non-opposite reversals keep the count 0 / 33,854; opposite 26 / 4,878 (mirror cases not yet removed).
 OPEN: exact condition + proof of the cancellation; proofs of the neighbour rule (all stackings) and of the 3 sigma law; Lean.
 - Census period <= 13, n <= 36 (node, results/cc_rule_search_p13_n36_2026-12-16.txt): 1,377 words, 32,444 atom kinds; 3-sigma law holds for all; 16,083 distinct sequences for 16,222 environments up to mirror; 137 classes with more than one environment. Period <= 16 running.
+- Census period <= 16 (node, results/cc_rule_search_p16_n36_2026-12-16.txt): 8,800 words, 260,972 atom kinds; 3-sigma law holds for all; 129,364 sequences for 130,486 environments up to mirror; 1,092 coincidence classes.
