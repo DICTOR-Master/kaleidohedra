@@ -1,0 +1,11 @@
+slices w = const of the 600-cell (vertex at w = 1), shadow = (x, y, z):
+  w = 1                1 vertices: point              | of these in one 24-cell:  1: point       
+  w = 1/4 + sqrt(5)/4  12 vertices: icosahedron        | of these in one 24-cell:  0: -           
+  w = 1/2             20 vertices: dodecahedron       | of these in one 24-cell:  8: cube         | one 16-cell half: 4 points, degree 3
+  w = -1/4 + sqrt(5)/4  12 vertices: icosahedron        | of these in one 24-cell:  0: -           
+  w = 0               30 vertices: icosidodecahedron  | of these in one 24-cell:  6: octahedron  
+  w = 1/4 - sqrt(5)/4  12 vertices: icosahedron        | of these in one 24-cell:  0: -           
+  w = -1/2            20 vertices: dodecahedron       | of these in one 24-cell:  8: cube         | one 16-cell half: 4 points, degree 3
+  w = -sqrt(5)/4 - 1/4  12 vertices: icosahedron        | of these in one 24-cell:  0: -           
+  w = -1               1 vertices: point              | of these in one 24-cell:  1: point       
+FINAL ok

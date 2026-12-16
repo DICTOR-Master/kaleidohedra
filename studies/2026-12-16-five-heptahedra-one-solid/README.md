@@ -393,3 +393,20 @@ The OUTER parts (D piece minus its core), with the cube face as one end:
   cube corner): Scutoid-Frusta of the general tier, type 3-6-2.
 - 24 (over the C cores, bent over a cube edge): not convex.
 So partly yes: 12 + 24 of the 60 are Scutoid-Frusta standing on the cube, the 12 on golden-rhombus halves. Exact check to do.
+
+## ALL FIVE IN ONE 4D SHADOW: the 600-cell seen from a vertex (DICTO 16 Dec: "building from the basis of Cleo-Icos inside the
+## icosahedron ... projecting lines outwards and cutting inwards, also bearing in mind higher dimensional shadows";
+## scripts/cell600_layers.py, exact over Q(√5), FINAL ok; results/cell600_layers_2026-12-16.txt)
+The 120 vertices of the 600-cell (radius 1) in slices w = const from a vertex, with the share of ONE of its five inscribed 24-cells:
+  w = 1: a point | w = φ/2: ICOSAHEDRON (12) | w = 1/2: DODECAHEDRON (20) ⊃ CUBE (8, the 24-cell) ⊃ TETRAHEDRON (4, one 16-cell half)
+  | w = 1/(2φ): icosahedron (12) | w = 0: icosidodecahedron (30) ⊃ OCTAHEDRON (6, the 24-cell) | then the same mirrored to w = −1.
+(The tetrahedron is printed as "4 points, degree 3": four mutually equidistant points.) Radii of the slices: icosahedron 0.5878,
+dodecahedron + cube + tetrahedron 0.8660, icosahedron 0.9511 (= φ × 0.5878), icosidodecahedron + octahedron 1.
+So ONE 4D figure, cast as a shadow along a vertex axis, holds all five Platonic solids as concentric shells, and the w = 1/2 shell is
+exactly EUCLID'S CUBE IN THE DODECAHEDRON (the roof relation), with the tetrahedron on alternate cube corners: the five 24-cells give the
+five cubes of the dodecahedron (the compound of five cubes) — classical (Coxeter, Regular Polytopes; to cite exactly), recomputed here.
+The innermost shell is the icosahedron: DICTO's "basis of Cleo-Icos inside the icosahedron" (20 Cleo-Icos pieces build it, pitted) is
+the core of this shadow; "projecting outwards" = the next shells (dodecahedron with cube and tetrahedron, larger icosahedron,
+icosidodecahedron with octahedron); "cutting inwards" = the nesting chain inside each shell (as with the 60 D pieces above).
+Next (lead): build the shadow's shells from pieces: Cleo-Icos core; D pieces for the dodecahedron shell (its cube and tetrahedron cut
+from them as above); the gap between consecutive shells as pieces (Dehn of each gap from the shells' invariants).
