@@ -57,7 +57,7 @@ def words(P):
             out.append(w)
     return out
 import multiprocessing as mp
-WS = words(MAXP)
+WS = os.environ['WORDS'].split(',') if os.environ.get('WORDS') else words(MAXP)   # WORDS: test chosen words only
 with mp.get_context('fork').Pool(min(16, len(WS))) as pool: RES = pool.map(run, WS)
 ok = True; allseq = {}
 for w, res in zip(WS, RES):
