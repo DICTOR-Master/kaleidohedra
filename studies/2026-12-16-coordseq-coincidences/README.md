@@ -185,3 +185,5 @@ bijection preserving all squared distances (cells of words c, h, ch layer 0, ch 
 triangular pyramid on the N corner; 13-cell = 11-cell plus it (volume difference 0.003683 = the pyramid, checks the survey volumes).
 Render of the h cell: figures/atom-cell-h-three-heptahedra.png (scripts/render_hcell.py, FINAL ok). DICTO decision 16 Dec: the cells
 result goes in the rule paper.
+
+Render of the 13- and 14-faced cells: figures/atom-cells-13-14-heptahedra.png (scripts/render_mixed_cells.py, FINAL ok: faces as the Voronoi cells, the N-corner pyramid volume 2/81 = 16-I minus 14 = 13 minus 11, every piece 7 faces).
