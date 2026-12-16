@@ -240,3 +240,9 @@ Eliminant e(b1) = Res_b2(h1, h2), degree 2356, 38 factors; 162 real roots; 181 c
 
 ## 7-V own type 5 (0,3), (0,4): resultant chains, 6 pairs, CAP (16 Dec 2026, job incl-sown5-res-node, exit 124 after 3 h)
 Both labellings: the gcd of the step-2 polynomials in (b1, b2) **stabilised at degrees (4, 4)** from the second r-resultant on, through 9 resultants ((0,3): r03.out; (0,4): r04.out). A non-constant common factor: a possible CURVE of members (unlike (0,1), gcd 1). The factor itself was not printed before the cap; rerun with 3 pairs to factor it (incl-sown5-res3, running). (0,1) member test: incl-sown5-member, running.
+
+## 7-V own type 5 (0,1): member test (16 Dec 2026, job incl-sown5-member, FINAL ok; complete resultant solve)
+29 distinct convex candidates after polishing (|h1|, |h2| < 1e-47). At each, all real solutions (q, r) of the four type-5 conditions from the exact Res_q of every pair (degrees 4-16 in r); control (a planted solution (3/10, 17/10) of the shifted system) found at all 29. **Tilted solutions: 0 at every candidate; members: 0.** Survey result (numerical, 75 digits): no tilted type-5 member in (0,1); to be certified exactly before any claim.
+
+## 7-V own type 5 (0,3), (0,4): the common factor (16 Dec 2026, from h_03_01/02, h_04_01/02)
+gcd = (b1² − 3b1 + 3b2² + 3b2 + 3)² for (0,3) and (b1² − b1 + 3b2² + 3b2 + 1)² for (0,4): sums of squares (b1 − 3/2)² + 3(b2 + 1/2)² and (b1 − 1/2)² + 3(b2 + 1/2)², real zeros only (3/2, −1/2) and (1/2, −1/2), both degenerate pentagons (three corners on a line). No curve of members. Quotients h/gcd: candidate search + member test running (incl-sown5-0304).
