@@ -37,6 +37,7 @@ def direct(A, B):
     if abs(mp.det(M)) < 1e-40: return mp.inf, 0, False
     L = N * mp.inverse(M)
     err = max(abs((L * mp.matrix([A[i][0]-A[0][0], A[i][1]-A[0][1]]))[j] - (B[i][j]-B[0][j])) for i in (3, 4) for j in (0, 1))
+    if fam_no == 5: L = L * mp.matrix([[1, 0], [0, 1/mp.sqrt(3)]])   # 7-V: from the TRUE member (image y = true y / sqrt3)
     return err, mp.det(L), abs(L[0, 0]-L[1, 1]) < 1e-30 and abs(L[0, 1]+L[1, 0]) < 1e-30
 def realroots(expr, x):
     p = sp.Poly(sp.N(sp.expand(expr), 100), x)
@@ -75,6 +76,31 @@ for lab, Vq in labellings(xy(Pt)):
                 for h, _ in sp.factor_list(g2)[1]:
                     if not (h.has(b1) and h.has(b2)) or h in pairdone: continue
                     pairdone.add(h)
+                    if sp.degree(h, b2) > 1:
+                        hp = sp.Poly(h, b2)
+                        if all(sp.rem(sp.numer(sp.cancel(e)), h, b2) == 0 for e in EP[:1]) or not any(realroots(h.subs(b1, sp.Rational(i, 40)), b2) for i in range(-80, 81)):
+                            curves.append(f'pair curve {str(h)[:40]}: no real point for b1 in [-2, 2] or member degenerate on it'); continue
+                        Fc = strip([sp.resultant(sp.numer(sp.cancel(f)), h, b2) for f in F], [b1])
+                        Hc = sp.Integer(0)
+                        if tvals is None and len(Fc) >= 2:
+                            Rc = strip([sp.resultant(Fc[0], Fc[j], t) for j in range(1, len(Fc))], [b1])
+                            if Rc:
+                                Hc = Rc[0]
+                                for z in Rc[1:]: Hc = sp.gcd(Hc, z)
+                        elif Fc: Hc = Fc[0]
+                        if Hc != 0 and sp.expand(Hc).has(b1):
+                            for z in realroots(Hc, b1):
+                                for y in realroots(h.subs(b1, z), b2): curvecands.append((z, y))
+                            curves.append(f'pair curve followed (resultant): {str(h)[:40]}')
+                        else:   # sample the curve directly
+                            samp = []
+                            for i in range(-80, 81, 2):
+                                z = sp.Rational(i, 40)
+                                for y in realroots(h.subs(b1, z), b2):
+                                    A = num(VP, {b1: z, b2: y})
+                                    if convex(A): samp.append(float(z))
+                            curves.append(f'pair curve {str(h)[:40]}: everything vanishes on it; convex members on it: ' + (str(samp[:5]) + ' (CHECK)' if samp else 'none'))
+                        continue
                     if sp.degree(h, b2) == 1:     # follow the curve: b2 = b2(b1), then the system in (b1, t) as for one parameter
                         b2c = sp.solve(h, b2)[0]
                         if any(sp.cancel(e.subs(b2, b2c)) == 0 for e in EP):
@@ -105,8 +131,9 @@ for lab, Vq in labellings(xy(Pt)):
                         if Hc != 0 and sp.expand(Hc).has(b1):
                             for z in realroots(Hc, b1): curvecands.append((z, sp.N(b2c.subs(b1, z), 60)))
                             curves.append(f'pair curve followed: {str(h)[:50]}')
-                        else: curves.append(f'pair curve {str(h)[:50]}: everything vanishes on it (CHECK)')
-                    else: curves.append(f'pair curve {str(h)[:50]} not linear in b2 (CHECK)')
+                        else:
+                            samp = [float(z) for z in [sp.Rational(i, 40) for i in range(-80, 81, 2)] if (lambda d: d != 0)(sp.denom(sp.cancel(b2c)).subs(b1, z)) and convex(num(VP, {b1: z, b2: b2c.subs(b1, z)}))]
+                            curves.append(f'pair curve {str(h)[:50]}: everything vanishes on it; convex members on it: ' + (str(samp[:5]) + ' (CHECK)' if samp else 'none'))
             A_, B_ = sp.expand(sp.radsimp(sp.quo(R[0], g2))), sp.expand(sp.radsimp(sp.quo(R[j], g2)))
             if A_.has(b2) and B_.has(b2):
                 E = sp.expand(sp.radsimp(sp.resultant(A_, B_, b2)))
