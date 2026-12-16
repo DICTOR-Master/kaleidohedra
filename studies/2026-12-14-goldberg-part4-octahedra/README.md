@@ -237,6 +237,12 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   equal slope through the corners (plane at corner K: z = T + k (X - K).(A - K)), bottom cap the same turned over. At four rational
   parameter sets the cell is F12 E28 4080-2(16) = Goldberg's 12-V, each cap plane meets it in its quadrilateral, and the symmetry plane
   x = 0 (through the four edges AE, AJ, top and bottom) cuts it into halves F8 E18 2060-(12) = Goldberg's 8-XX, mirror images; for
-  equal caps also by the half-turn about the y-axis (directly congruent), for unequal caps only the mirror. OPEN: the tiling by 12-V
-  itself (layers of trapezoids paired into hexagons, alternate layers at right angles, Fig. 3, 5): to rebuild and check exactly,
-  including which cap slopes the layers allow. TWENTY-SEVEN Part IV pieces exact (8-XX as a half, its parent's tiling open).
+  equal caps also by the half-turn about the y-axis (directly congruent), for unequal caps only the mirror.
+- 12-V TILING EXACT (scripts/exact_12v_tiling.py, results/exact_12v_tiling.txt, FINAL ok): the caps of two layers meet face to face
+  exactly when layer 2 = the Voronoi cells of layer 1's corners (its corners at layer 1's circumcentres, its circumcentres at layer 1's
+  corners: every perpendicular bisector AD, AF, AE, AJ is half an edge of layer 2). The Voronoi cell of a corner is a trapezoid with
+  parallel sides 2 - 2y0, 2 + 2y0 at distance c + g: congruent to the cell's plan turned 90 degrees iff c + g = 2 (height of the
+  trapezoid = its median; then y0 = (c - g)/2), with equal cap slopes (unequal: alternate layers turned over). Checked exactly at three
+  trapezoids with c + g = 2 (the layer-2 cell's bottom face equals the layer-1 top face at each of the four corners, corner for corner);
+  control c + g != 2 fails. Goldberg's 45-degree compression (Fig. 5) gives the affine images. So 12-V and its halves 8-XX fill space;
+  the 8-XX parameter sets now all have c + g = 2. TWENTY-SEVEN Part IV pieces exact.

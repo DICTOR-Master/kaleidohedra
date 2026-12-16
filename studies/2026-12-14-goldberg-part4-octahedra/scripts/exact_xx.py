@@ -26,10 +26,10 @@ def cell(c, g, T, B, k, kk):
         H.append(((-k * w[0], -k * w[1], 1), T - k * kd))
         H.append(((-kk * w[0], -kk * w[1], -1), B - kk * kd))
     return [(tuple(R(x) for x in n), R(d)) for n, d in H], A, K
-SETS = [('equal caps', (R(3, 2), R(1, 2), 2, 2, R(1, 3), R(1, 3))), ('equal caps, other', (R(7, 4), R(2, 3), 3, 3, R(1, 4), R(1, 4))),
-        ('unequal caps', (R(3, 2), R(1, 2), 2, R(5, 2), R(1, 3), R(1, 5))), ('unequal caps, other', (R(6, 5), R(1, 3), R(5, 2), 2, R(2, 7), R(1, 2)))]
+SETS = [('equal caps', (R(3, 2), R(1, 2), 2, 2, R(1, 3), R(1, 3))), ('equal caps, other', (R(5, 4), R(3, 4), 3, 3, R(1, 4), R(1, 4))),
+        ('unequal caps', (R(3, 2), R(1, 2), 2, R(5, 2), R(1, 3), R(1, 5))), ('unequal caps, other', (R(7, 5), R(3, 5), R(5, 2), 2, R(2, 7), R(1, 2)))]
 allok = True
-for name, prm in SETS:
+for name, prm in (SETS if __name__ == '__main__' else []):   # c + g = 2: the cells that tile (exact_12v_tiling.py)
     H, A, K = cell(*prm); V0 = polytope(H); F0 = faces(V0, H); vol0 = volume(V0, F0); s0 = signature(V0, F0)
     tops = [f for f, (n, d) in zip([frozenset(v for v in V0 if dot(n, v) == d) for n, d in H], H) if n[2] == 1]
     part_ok = all(len(f) == 4 for f in tops) and len(tops) == 4
@@ -43,4 +43,4 @@ for name, prm in SETS:
     ok = s0 == 'F12 E28 4080-2(16)' and part_ok and s1 == s2 == 'F8 E18 2060-(12)' and mir and volume(V1, F1) + volume(V2, F2) == vol0 and on == 4
     print(f'{name}: cell {s0} (12-V: 4080-2(16)); each top plane meets the cell in a quadrilateral: {part_ok}; edges in x = 0: {on}; halves {s1} | {s2}; mirror: {mir}; half-turn about the y-axis: {turn}; volumes sum: {volume(V1, F1) + volume(V2, F2) == vol0} -> {"ok" if ok else "FAIL"}')
     allok = allok and ok
-if allok: print('FINAL ok (8-XX = 1/2 trapezoidal honeycomb cell 12-V, Goldberg 2060-(12), exact)')
+if allok and __name__ == '__main__': print('FINAL ok (8-XX = 1/2 trapezoidal honeycomb cell 12-V, Goldberg 2060-(12), exact)')
