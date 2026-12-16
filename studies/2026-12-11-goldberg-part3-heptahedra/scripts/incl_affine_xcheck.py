@@ -53,7 +53,11 @@ for Tt in types:
                 pass
                 # numeric for 14 (t0 algebraic): real T roots of the first nonzero condition, others checked directly
                 g0 = next(x for x in G if x != 0)
-                for x in sp.Poly(sp.N(g0, 80), T).nroots(n=50, maxsteps=300):
+                gp = sp.Poly(sp.sqf_part(sp.Poly(sp.nsimplify(g0) if False else g0, T).as_expr()), T)
+                try: rts = sp.Poly(sp.N(gp.as_expr(), 100), T).nroots(n=50, maxsteps=3000)
+                except Exception: rts = [complex(z) for z in mp.polyroots([mp.mpf(str(sp.re(c))) for c in sp.Poly(sp.N(gp.as_expr(), 100), T).all_coeffs()], maxsteps=5000, extraprec=600)]
+                for x in rts:
+                    x = sp.sympify(x)
                     if abs(sp.im(x)) < 1e-30 and inrange(sp.re(x)): cands.append((sp.re(x), tv))
         else:
             R1 = sp.resultant(F[0], F[1], t); R2 = sp.resultant(F[0], F[2], t)

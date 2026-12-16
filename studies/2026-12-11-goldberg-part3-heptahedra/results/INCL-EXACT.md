@@ -354,3 +354,6 @@ Types 9 and 10-15: running (type 9 has no positive control yet).
   first run that produced nothing): no affine image in any family or labelling, as recorded. CAVEAT: the type-9 run has no positive
   control (no family is type 9, and no rational point of the type-9 curve with A > 90 deg was found to plant one). Type 15: the first
   run crashed on an unused line (fixed); rerunning.
+- Cross-check, type 15 (logs results/affx/affx15_F.log; root finding made robust after a non-convergence): no affine image in any
+  family or labelling, as recorded. CROSS-CHECK COMPLETE for types 3-15 x the five one-parameter families: it agrees with the
+  records everywhere (type 9 without a positive control).
