@@ -226,3 +226,8 @@ infimal convolution of the triangle gauges), so the count in a far layer should 
   way; an h boundary is eclipsed (boat rings) and turns it. The test asked above ("do the numbers of chair and boat rings fix the counts?")
   is answered NO by key (e) (number of h = number of boat boundaries: 28 inconsistent); what fixes the counts is how many crossings point
   each way, i.e. the parity of boats passed so far at each crossing: two boats in a row turn the way back.
+- The 4H / 8H pair (DICTO 16 Dec: "the 8H that was the same as 4H h"): same atom counts (A403005), DIFFERENT cell-contact counts
+  (exact, 10 shells): 4H hexagonal atom (word ch, layer 1) 1, 13, 51, 124, 227, 361, 525, 724, 953, 1213, 1503; 8H middle cubic atom
+  (word ccch, layer 1) 1, 16, 63, 142, 263, 424, 612, 832, 1103, 1414, 1743. A third atom with the same atom counts (word ccchch,
+  layer 1): 1, 16, 63, 142, 254, 394, 577, 800, 1049, 1334, 1652. None of the three in the OEIS (searched 16 Dec). So the cell contacts
+  give the 8H atom its own sequence. Candidate for an entry only on DICTO's word.
