@@ -224,3 +224,13 @@ own-type condition first, or eliminate with a different block order), or sample-
 ## 7-V own type 5 (0,1), (0,3), (0,4): METHOD=slim (slimgb) OOM (16 Dec 2026, job incl-sown5-slim)
 Killed by the 22 GB memory cap after 18 min (3 labellings in parallel, kernel oom-kill; log incl_sown5_slim_2026-12-16.log): no result,
 still OPEN. METHOD=elim (Singular eliminate) runs on compute-host-2 (incl-sown5-elim). Next if that fails too: resultant chains (famfast style).
+
+## 7-V own type 5 (0,1), (0,3), (0,4): METHOD=elim (Singular eliminate) TIMEOUT (16 Dec 2026, job incl-sown5-elim, compute-host-2)
+All three labellings hit the 21 600 s limit inside the elimination (log incl_sown5_elim_2026-12-16.log); still OPEN. The 20 h
+modStd run (incl-sown5-long) continues. Next method, as planned: resultant chains (scripts/incl_sown5_res.py): Res_q of pairs of the
+four conditions, then Res_r of pairs, giving polynomials in (b1, b2) alone.
+- Pilot (0,1), 3 resultants, 15 s: two polynomials in (b1, b2) of degrees (58, 58) and (50, 50) with constant gcd. So no curve of
+  members carries a tilted type-5 squeeze in this labelling: at most finitely many (b1, b2), to be found and tested exactly.
+- Control (0,2) (settled earlier: only the untilted shape or members failing the true check): the chain leaves nothing outside the
+  fixed-r factors r² − 3 (the untilted value) and r² + 4r − 23, consistent with the earlier result.
+Jobs incl-sown5-res (compute-host: (0,1) with 6 resultants) and incl-sown5-res-node ((0,3), (0,4)) running.
