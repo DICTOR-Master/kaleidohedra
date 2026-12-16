@@ -112,3 +112,13 @@ In the tiling the six grooves of a star are filled thus: 2 are exactly small tet
 wholly inside one limb of a neighbouring star the RIGHT WAY UP (exact facet test), not at that limb's corners. The turned-over stars
 fill none of them. So the right-way-up stars interlock through each other's grooves; the turned-over stars and the other small
 tetrahedra fill what lies outside the stars' tetrahedra.
+
+## Name and prior art (16 Dec 2026)
+DICTO named the form: **Sulcus-Solid (tetrahedron, 1/5)** = regular tetrahedron of edge 5 (small-tetrahedron edges) with six small
+regular tetrahedra cut out along its edges; = 5 truncated tetrahedra + 4 tetrahedra (5 x 184/3 + 4 x 8/3 = 952/3 = 1000/3 - 6 x 8/3).
+Sulcus-Solids = solids grooved along their edges (edge twin of Vacuus-Solids). Prior-art search (web, standard + extended): quarter
+cubic honeycomb pages (Wikipedia; Föppl 1914 cited there), triakis truncated tetrahedron and its honeycomb (TT with four low pyramids,
+not this), truncated tetrahedron pages (MathWorld, Wikipedia), the space-filling truncated tetrahedron (Damasceno, Engel, Glotzer 2012),
+Vismath edge-truncation article (edges cut by a cube, a different construction), inside-out dissections (arXiv 2411.06584): no name found
+for this 5 TT + 4 T cluster or for a tetrahedron grooved along its edges. Not searched: Wenninger, Holden, the polytope wikis' cluster
+lists in full.
