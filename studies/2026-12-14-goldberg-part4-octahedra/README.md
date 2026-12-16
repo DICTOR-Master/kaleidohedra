@@ -150,3 +150,7 @@ the part has Goldberg's printed formula. Since each parent fills space, each par
 For the Lean: the RD and TO tilings are in the library; the square honeycomb cell (Goldberg's dodecahedral paper) needs its own lattice
 proof first (cubes in layers shifted by (1,1), corrugated interfaces). Still in float only: 8-XXXI (wedges halved), 8-XXIV..XXVI (slices
 of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
+- 8-XXXI EXACT (scripts/exact_wedges.py, results/exact_wedges_2026-12-16.txt, FINAL ok): half-planes through the 3-fold axis (1,1,1)
+  starting toward an edge direction (1,-1,0) (or its negative), halved by x+y+z = 0: six parts cover exactly (32), all carried onto one
+  by a cell symmetry, part 161-28 F8 E16 = Goldberg's. Control: starting toward (2,-1,-1) gives two different parts (440-(12) and the
+  enneahedron 1440-(14)), not congruent. Eight of Part IV's pieces now exact.

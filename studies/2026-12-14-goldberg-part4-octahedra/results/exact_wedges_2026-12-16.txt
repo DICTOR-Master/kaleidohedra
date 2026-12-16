@@ -1,0 +1,5 @@
+half-planes from (2, -1, -1): 6 parts, cover exactly True (32 of 32), all congruent by a cell symmetry False, part ['F8 E18 440-(12)', 'F9 E21 1440-(14)']
+half-planes from (-2, 1, 1): 6 parts, cover exactly True (32 of 32), all congruent by a cell symmetry False, part ['F8 E18 440-(12)', 'F9 E21 1440-(14)']
+half-planes from (1, -1, 0): 6 parts, cover exactly True (32 of 32), all congruent by a cell symmetry True, part ['F8 E16 161-28']  <- Goldberg 8-XXXI, ok
+half-planes from (-1, 1, 0): 6 parts, cover exactly True (32 of 32), all congruent by a cell symmetry True, part ['F8 E16 161-28']  <- Goldberg 8-XXXI, ok
+FINAL ok (8-XXXI exact)
