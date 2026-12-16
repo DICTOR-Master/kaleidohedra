@@ -203,3 +203,9 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
 - CONVENTION (checked 17 Dec): Part III's Theorem 1 tilings use "isometric images" (mirror images allowed), and Goldberg's text never
   restricts to rotations. So 8-VI-0 (scalene), 8-XXI, 8-XXI-1 fill space by the series' convention; the paper should add one sentence
   per piece saying the tiling uses both hands (found exactly here), as a remark, not a restriction.
+- 8-XXII, 8-XXIII, 8-XXII-1, 8-XXIII-1 EXACT in Q(sqrt3) (scripts/exact_join22_23.py, results/exact_join22_23_2026-12-17.txt,
+  FINAL ok): as 8-XXI, from 7-XXVIII and 7-XXIX (the half-turn about the axis through a base corner is in the prism group, so the
+  top pinwheel is the mirror of the bottom one; columns of ordinary and mirrored prisms); formulas 125-44 and 1052-28 = Goldberg's;
+  chiral for different heights, achiral for equal. All six joins exact: TWENTY Part IV pieces exact (8-V, VI-0, XIII, XV-XIX, XXI-
+  XXIII and -1, XXIV-XXVII, XXIX, XXXI). Open: 8-I..III (-s, -s-0, -1, -2), 8-IV, 8-VI, 8-VII-1..3, 8-VIII, 8-IX, 8-X, 8-XI, 8-XII,
+  8-XIV, 8-XX, 8-XXVII-0, 8-XXVIII, 8-XXX, 8-XXXII..XXXVI.
