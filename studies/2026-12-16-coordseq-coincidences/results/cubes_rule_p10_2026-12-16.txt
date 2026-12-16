@@ -1,0 +1,115 @@
+AB hh done
+ABC ccc done
+ABAB hhhh done
+ABAC chch done
+ABABC chhcc done
+ABABAB hhhhhh done
+ABABAC chhhch done
+ABACBC chcchc done
+ABCABC cccccc done
+ABABABC chhhhcc done
+ABABCAC chhcchh done
+ABACABC chchccc done
+ABABABAB hhhhhhhh done
+ABABABAC chhhhhch done
+ABABACAC chhhchhh done
+ABABACBC chhhcchc done
+ABABCABC chhccccc done
+ABABCBAC chhchcch done
+ABACABAC chchchch done
+ABACBABC chccchcc done
+ABABABABC chhhhhhcc done
+ABABABCAC chhhhcchh done
+ABABACABC chhhchccc done
+ABABCABAC chhccchch done
+ABABCACBC chhcchchc done
+ABABCBCAC chhchhchh done
+ABACBACBC chccccchc done
+ABCABCABC ccccccccc done
+ABABABABAB hhhhhhhhhh done
+ABABABABAC chhhhhhhch done
+ABABABACAC chhhhhchhh done
+ABABABACBC chhhhhcchc done
+ABABABCABC chhhhccccc done
+ABABABCBAC chhhhchcch done
+ABABACABAC chhhchchch done
+ABABACACBC chhhchhchc done
+ABABACBABC chhhccchcc done
+ABABACBCBC chhhcchhhc done
+ABABCABABC chhccchhcc done
+ABABCABCAC chhccccchh done
+ABABCABCBC chhcccchhc done
+ABABCACBAC chhcchccch done
+ABABCBABAC chhchchhch done
+ABACABACBC chchchcchc done
+ABACABCABC chchcccccc done
+ABACBACABC chcccchccc done
+46 stackings; 64 windows; window conflicts for (b): {}
+(a) atoms with cubes but no cc in the window: [] 0
+windows with cc but no cubes: []
+   ccccc lower: [8]
+   ccccc upper: [8]
+   cccch lower: [7]
+   cccch upper: [7]
+   ccchc lower: [4]
+   ccchc upper: [4]
+   ccchh lower: [4]
+   ccchh upper: [4]
+   cchcc lower: [2]
+   cchcc upper: [2]
+   cchch lower: [1]
+   cchch upper: [1]
+   cchhc lower: [1]
+   cchhc upper: [1]
+   cchhh lower: [1]
+   cchhh upper: [1]
+   chccc lower: [4]
+   chccc upper: [4]
+   chcch lower: [3]
+   chcch upper: [3]
+   chchc lower: [0]
+   chchc upper: [0]
+   chchh lower: [0]
+   chchh upper: [0]
+   chhcc lower: [1]
+   chhcc upper: [1]
+   chhch lower: [0]
+   chhch upper: [0]
+   chhhc lower: [0]
+   chhhc upper: [0]
+   chhhh lower: [0]
+   chhhh upper: [0]
+   hcccc lower: [7]
+   hcccc upper: [7]
+   hccch lower: [6]
+   hccch upper: [6]
+   hcchc lower: [3]
+   hcchc upper: [3]
+   hcchh lower: [3]
+   hcchh upper: [3]
+   hchcc lower: [1]
+   hchcc upper: [1]
+   hchch lower: [0]
+   hchch upper: [0]
+   hchhc lower: [0]
+   hchhc upper: [0]
+   hchhh lower: [0]
+   hchhh upper: [0]
+   hhccc lower: [4]
+   hhccc upper: [4]
+   hhcch lower: [3]
+   hhcch upper: [3]
+   hhchc lower: [0]
+   hhchc upper: [0]
+   hhchh lower: [0]
+   hhchh upper: [0]
+   hhhcc lower: [1]
+   hhhcc upper: [1]
+   hhhch lower: [0]
+   hhhch upper: [0]
+   hhhhc lower: [0]
+   hhhhc upper: [0]
+   hhhhh lower: [0]
+   hhhhh upper: [0]
+FINAL ok
+[exit 0]

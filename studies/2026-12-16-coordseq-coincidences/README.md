@@ -57,3 +57,12 @@ Cubes whose 8 corners are atoms: only of edge a = 4/sqrt3 bonds (the cell of cub
 two neighbouring c letters has cubes; the count at an atom (0..8) followed the five letters around its bilayer in every case seen
 (e.g. ccccc 8, cccch 7, hccch 6, chccc 4, hcchc 3, cchcc at an h atom 2, hhchh 0). So the cubic cells sit exactly in the cubic
 (c-c) stretches of a stacking, as in stacking-disordered ice. Full test (period <= 10): job cubes-rule.
+Full test (job cubes-rule, FINAL ok; results/cubes_rule_p10_2026-12-16.txt): all stackings of period <= 10, 64 windows (5 letters x
+lower/upper): no conflicts; cubes exactly where 'cc' occurs in the window; lower and upper atoms always equal. The table fits ONE
+formula (checked on all 64 windows, 0 mismatches): with letters l(k-2) .. l(k+2) around the atom's bilayer k,
+   cubes at the atom = 3 [l(k-1) l(k) = cc] + 3 [l(k) l(k+1) = cc] + [l(k-2) l(k-1) = cc] + [l(k+1) l(k+2) = cc].
+3C: 3 + 3 + 1 + 1 = 8. Every neighbouring cc pair is a cubic stretch; it puts 3 cubes at each atom of its two bilayers and 1 at each
+atom of the two bilayers beside them. Next: exact proof (the cube's corners lie in 4 consecutive bilayers; which corners need which
+letters), then Lean like #127.
+Correction to the shape survey: its first full run counted repeated words (ABAB = AB) as different stackings; rerun with primitive
+words only (job shape-vs-count).

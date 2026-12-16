@@ -19,7 +19,8 @@ words = set()
 for p in range(2, PMAX + 1):
     for w in itertools.product('ABC', repeat=p):
         w = ''.join(w)
-        if all(w[i] != w[(i + 1) % p] for i in range(p)): words.add(canon(w))
+        prim = not any(p % q == 0 and w == w[:q] * (p // q) for q in range(1, p))
+        if prim and all(w[i] != w[(i + 1) % p] for i in range(p)): words.add(canon(w))   # primitive words only (16 Dec fix: ABAB = AB)
 groups = defaultdict(list)
 for st in sorted(words, key=lambda x: (len(x), x)):
     for k in range(len(st)):
