@@ -220,3 +220,7 @@ labellings of own type 5 (incl-sown5) gave only the untilted shape or members fa
 Note: on timeout the Singular children were left running (orphans, killed by hand after checking they were this job's); the driver
 must kill the process group on timeout (fix before any rerun). Next method for these three: split the ideal (fix the labelling's
 own-type condition first, or eliminate with a different block order), or sample-free resultant chains as in famfast.
+
+## 7-V own type 5 (0,1), (0,3), (0,4): METHOD=slim (slimgb) OOM (16 Dec 2026, job incl-sown5-slim)
+Killed by the 22 GB memory cap after 18 min (3 labellings in parallel, kernel oom-kill; log incl_sown5_slim_2026-12-16.log): no result,
+still OPEN. METHOD=elim (Singular eliminate) runs on compute-host-2 (incl-sown5-elim). Next if that fails too: resultant chains (famfast style).
