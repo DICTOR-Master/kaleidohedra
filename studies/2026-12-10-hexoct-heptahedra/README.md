@@ -18,3 +18,18 @@ Next: Q3 (#133's close-packed heptahedra tiling against HexOct), Q4 (the RD / TR
 #133's heptahedra are those of the BALL cells (study 2026-12-07-metal-stacking-key): RD (c layer) 48 heptahedra, 1 kind; TRD (h layer) 48, 3 kinds (one the RD's) — at most 3 kinds for every metal stacking. HexOct's pieces are GAP-centred (at λ = 3/8 each cube sits round a tetrahedral hole, balls and octahedral holes at alternate corners). Two different partitions of one stacking; not the same tiling at any weight.
 Link (exact as geometry): the λ = 3/8 cube is the pair hull of an octahedron heptahedron whose octahedron sits on a ball with corners 3/2 × the octahedral-hole distance (not packing sites); the c layers at λ = 3/8 are that octahedron's infinite expansion (the cube grid in halves), anchored on the balls. Whether this is meaningful or a coincidence of scale: DICTO's judgement.
 Q4 OPEN: is each HexOct cube a union of ball-cell heptahedra and window pieces? Expectation no (the cube round a tetrahedral hole contains that hole's whole pit star), not yet checked.
+
+## Q5 (18 Dec 2026) HexOct pieces and atom counts (DICTO: "did you ever try HexOct pieces with atom counts to see if they matched")
+scripts/q5_counts.py, results/q5_counts_pilot_2026-12-18.txt (PILOT, lambda = 3/8 only, n <= 7; adjacency = a shared face of
+positive area, exact). Not tried before 18 Dec.
+- **Pieces.** At 3/8 the octahedral pieces vanish; the pieces are the c cubes and the h squared-off cubes. In cubic stacking the
+  cubes meet 6 each and count outward 1, 6, 18, 38, 66, 102, 146, 198: the simple cubic lattice (the cube grid). In hcp the h pieces
+  meet 10 each: 1, 10, 33, 73, 128, 199, 285, 388. Neither is the atom count of the diamond stackings (1, 4, 12, 24, ...; 1, 4, 12, 25,
+  ...) nor the atomic-cell contact count (1, 16, 66, ...; 1, 11, 41, ...).
+- **Whole tiles (one per ball).** h tiles (the twisted cube, 12 faces): 1, 12, 44, 96, 170, 264, 380, 516 = the hcp sphere-packing
+  sequence exactly. c tiles (the brick of two cubes, 10 faces): 1, 10, 34, 74, 130, 202, 290, 394 = 8n^2 + 2 (n >= 1), NOT the fcc
+  sequence 1, 12, 42, 92, ...: the c tiles meet 10 tiles, the balls 12. 4H: c tile 1, 10, 40, 92, 166, ...; h tile 1, 12, 42, 96, 170, ...
+  6H: h tile 1, 12, 42, 92, 168, ...; c tiles 1, 10, 37, 88, 161, ....
+- So at 3/8: no match with atom counts or cell contacts; the h tiles follow the balls, the c tiles do not. (First run had the
+  engine's pieces at arbitrary lattice translates, so tiles fell apart; fixed by taking each piece's translate nearest its ball.)
+  Open: other weights (the octahedral pieces return); whether tile counts obey a Hägg-sum-type rule layer by layer.
