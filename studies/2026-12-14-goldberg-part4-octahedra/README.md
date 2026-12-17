@@ -197,6 +197,14 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   1/2 of 11-faced") NOT found: within the symmetries of 16-I the x >= 0 half has no other congruent halving (planes through its axis
   all scanned; its other symmetries are the mirrors y = +-z), and the y >= z half's only symmetry is a mirror. As with 8-XXX, its two
   parts are probably congruent by a motion that is not a symmetry of the parent: OPEN, next from his p. 335 drawing.
+- 8-I-1, 8-I-2, 8-I-s, 8-I-1-0, 8-I-s-0 EXACT in Q(sqrt3) (scripts/exact_i_slices.py, results/exact_i_slices_2026-12-17.txt,
+  FINAL ok). Fig. 1: the column over the regular hexagon cut by planes P_k: z = k d + t u_k.(x, y), u_k turning by 60 degrees; the
+  screw (60 degrees, d) is a symmetry of the column carrying each segment onto the next, so the segments of j pieces fill the column.
+  j = 1, 2, 3 above the critical spacing: F8 E18 2060-(12) = Goldberg's 8-I-1, 8-I-2, 8-I-s; at the critical spacing (shortest
+  lateral edge zero): j = 1 and j = 3 give F8 E17 2042-1(10) (8-I-1-0, 8-I-s-0). FINDING: for j = 2 the shortest lateral edge occurs
+  TWICE (u_0 - u_2 points midway between two corners), so the reduction removes two edges and gives a HEPTAHEDRON F7 E15 2032-(10):
+  Goldberg's 8-I-2-0 (named in Section 2, no table row) is not an octahedron. TEXT POINT for the paper (with "8-I-1-0, 8-I-2-0
+  without rows").
 - 8-XXVII-0 EXACT in Q(sqrt3) (scripts/exact_xxvii0.py, results/exact_xxvii0_2026-12-17.txt, FINAL ok). 8-XXVII = Part III's 7-XXIX
   (triangular prism, -1 <= z <= 1) cut by the regular hexagon of inradius 1/2, six per hexagonal prism (3-fold rotation and the
   half-turn about the x-axis): 341-1(10). Its lowest part is a prism over its bottom face, of height p (p = 2/7, 1/5, 1/11 for
