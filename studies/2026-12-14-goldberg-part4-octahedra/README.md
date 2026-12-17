@@ -368,3 +368,9 @@ entry gate as Parts I-III (comparator, palomar_kcheck, CLAIMS.md, scope sweep).
   GoldbergRevisited/P4PentaHalf.lean: goldberg8XXVIII = Part III's goldberg7IIs (every slope); the octahedral regime
   H/2 < |k| < 2H is 11213-(12) exactly (scripts/exact_xxviii_lean.py, FINAL ok). Control found on the way: the house prism
   (6-XVIII) has NO 8-faced half, so 8-XXVIII needs the type-2 (or type-9) prism. Standard axioms. Thirteen symbols in Lean.
+- LEAN 6 (18 Dec, DICTO "start the slicing result"): GoldbergRevisited/P4Slice.lean: fillsSpace_slice (general: a tiled piece P,
+  finitely many copies sliced by a closed convex S inside a cell Q that fills space, every copy meeting int Q among them ->
+  P ∩ S fills space; cover by closure of the interior, no volume count), sbox_fillsSpace (box [-1,1]^2 x [-h,h]),
+  goldberg8XXIV_fillsSpace (pinH f 0 H ∩ {|z| <= h}, all 0 <= f <= 1/2, 0 < h <= H). Standard axioms. Fourteen symbols in Lean.
+  Next: 8-XXVI (cell = rhombic prism slice = linear preimage of a box, tiles by tiles_map), 8-XXV (cell = hexagonal prism slice:
+  needs its own tiling, volume >= three rhombic prisms), then 8-XXVII-0.
