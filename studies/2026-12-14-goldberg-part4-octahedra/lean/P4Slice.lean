@@ -54,6 +54,25 @@ theorem lt_coord_of_mem_interior {A : Set Space} {z : Space} (hz : z ∈ interio
   simp at this
   linarith
 
+theorem lin_lt_of_mem_interior {A : Set Space} {z : Space} (hz : z ∈ interior A) {n0 n1 n2 c : ℝ}
+    (hn : 0 < n0 ^ 2 + n1 ^ 2 + n2 ^ 2) (hA : ∀ w ∈ A, n0 * w 0 + n1 * w 1 + n2 * w 2 ≤ c) :
+    n0 * z 0 + n1 * z 1 + n2 * z 2 < c := by
+  obtain ⟨ε, hε, hball⟩ := Metric.mem_nhds_iff.mp (mem_interior_iff_mem_nhds.mp hz)
+  set N : Space := !₂[n0, n1, n2] with hN
+  have hN0 := norm_nonneg N
+  set t := ε / (2 * (‖N‖ + 1)) with ht_def
+  have ht : 0 < t := by positivity
+  have hw : z + t • N ∈ A := by
+    apply hball
+    rw [Metric.mem_ball, dist_eq_norm, add_sub_cancel_left, norm_smul, Real.norm_eq_abs, abs_of_pos ht]
+    have e : t * ‖N‖ = ε * ‖N‖ / (2 * (‖N‖ + 1)) := by rw [ht_def]; ring
+    rw [e, div_lt_iff₀ (by positivity)]
+    nlinarith
+  have h1 := hA _ hw
+  simp only [hN, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul, PiLp.toLp_apply, Matrix.cons_val_zero,
+    Matrix.cons_val_one, Matrix.cons_val_two, Matrix.head_cons, Matrix.tail_cons] at h1
+  nlinarith [mul_pos ht hn]
+
 /-- **slices of a tiled cell fill space** -/
 theorem fillsSpace_slice {ι : Type} {m : ℕ} {P Q S : Set Space} {G : ι → Space ≃ᵃⁱ[ℝ] Space}
     (hT : IsTiling P G) (hQ : FillsSpace Q) (hQc : IsClosed Q) (hQv : Convex ℝ Q) (hQi : (interior Q).Nonempty)
@@ -135,11 +154,12 @@ theorem sbox_interior (h : ℝ) (hh : 0 < h) : (interior (sbox h)).Nonempty := b
   have a2 := abs_le.mp ((hc 2).trans h2.le)
   exact ⟨by linarith, by linarith, by linarith, by linarith, by linarith, by linarith⟩
 
-/-- **the box `[-1, 1]² × [-h, h]` fills space** -/
-theorem sbox_fillsSpace (h : ℝ) (hh : 0 < h) : FillsSpace (sbox h) := by
+/-- **the box `[-1, 1]² × [-h, h]` tiles space by translations** -/
+theorem sbox_isTiling (h : ℝ) (hh : 0 < h) : IsTiling (sbox h) (fun p : Fin 1 × (Fin 3 → ℤ) =>
+    (AffineIsometryEquiv.refl ℝ Space).trans (AffineIsometryEquiv.constVAdd ℝ Space (latR (sboxB h) p.2))) := by
   have hdet : rdet (sboxB h 0) (sboxB h 1) (sboxB h 2) = 8 * h := by simp [sboxB, rdet]; ring
-  refine ⟨_, _, tiling_of_cells (b := sboxB h) (by rw [hdet]; positivity) (isCompact_sbox h) (convex_sbox h)
-    (fun _ : Fin 1 => AffineIsometryEquiv.refl ℝ Space) ?_ ?_⟩
+  refine tiling_of_cells (b := sboxB h) (by rw [hdet]; positivity) (isCompact_sbox h) (convex_sbox h)
+    (fun _ : Fin 1 => AffineIsometryEquiv.refl ℝ Space) ?_ ?_
   · intro k k' x hkx
     have hx : x ≠ 0 := fun hx => hkx ⟨Subsingleton.elim _ _, hx⟩
     simp only [AffineIsometryEquiv.coe_refl, image_id]
@@ -177,6 +197,9 @@ theorem sbox_fillsSpace (h : ℝ) (hh : 0 < h) : FillsSpace (sbox h) := by
           funext r; fin_cases r <;> simp [e0, e1, e2]
   · simp only [Finset.univ_unique, Finset.sum_singleton, AffineIsometryEquiv.coe_refl, image_id, volume_sbox h hh, hdet]
     exact le_of_eq (by rw [abs_of_pos (by positivity)])
+
+/-- **the box `[-1, 1]² × [-h, h]` fills space** -/
+theorem sbox_fillsSpace (h : ℝ) (hh : 0 < h) : FillsSpace (sbox h) := ⟨_, _, sbox_isTiling h hh⟩
 
 /-! ### 8-XXIV -/
 
