@@ -353,3 +353,6 @@ entry gate as Parts I-III (comparator, palomar_kcheck, CLAIMS.md, scope sweep).
 - LEAN 2 (17 Dec, pilot build 3 s): GoldbergRevisited/P4CapHalves.lean (copy in lean/): goldberg8VII1/2/3_fillsSpace for every plane
   through the axis (normal (a, b, 0) ≠ 0), from Part III's capPrism2/4/1 by fillsSpace_half with the half-turn about the axis;
   standard axioms only. Seven Part IV symbols now in Lean.
+- LEAN 3 (17 Dec): GoldbergRevisited/P4Bipyramid.lean: goldberg8V_fillsSpace (every stretch lam > 0 along x = y = z; Part III's
+  bipyramid certificate re-placed by cyclic permutations so the motions commute with the stretch, Cert.tiles_conj) and
+  goldberg8XXIX_fillsSpace (every central half of every member, point reflection, fillsSpace_half). Standard axioms. Nine symbols in Lean.
