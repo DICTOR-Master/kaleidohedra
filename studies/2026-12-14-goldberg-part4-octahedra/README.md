@@ -377,3 +377,7 @@ entry gate as Parts I-III (comparator, palomar_kcheck, CLAIMS.md, scope sweep).
 - LEAN 7 (18 Dec): GoldbergRevisited/P4Slice3.lean: goldberg8XXVI_fillsSpace (pin3H f 0 H ∩ {|z| <= h}, all 0 <= f <= 1/2,
   0 < h <= H); the cell is the rhombic prism of height 2h, a translated linear image of the box (tiles_map). P4Slice.lean gains
   sbox_isTiling and lin_lt_of_mem_interior. Standard axioms. Fifteen symbols in Lean. Next: 8-XXV (hexagonal prism slice), 8-XXVII-0.
+- LEAN 8 (18 Dec): GoldbergRevisited/P4Slice6.lean: hexS_fillsSpace (regular hexagonal prism, circumradius 1, height 2h, by
+  tiling_of_cells: slabs separate lattice translates; volume >= 3√3 h from three rhombic prisms, translated linear images of the
+  box, a.e. disjoint), goldberg8XXV_fillsSpace (pin6H f 0 H ∩ {|z| <= h}, all 0 <= f <= 1/2, 0 < h <= H). Standard axioms.
+  Sixteen symbols in Lean; the three pinwheel slices 8-XXIV/XXV/XXVI all done. Next: 8-XXVII-0.
