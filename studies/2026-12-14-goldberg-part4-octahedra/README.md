@@ -391,3 +391,14 @@ Exact match (`scripts/exact_xxvii0_lean.py` → `results/exact_xxvii0_lean_2026-
 h = 1 gives 8-XXVII F8 E17 341-1(10); h = 1 − p gives 8-XXVII-0 F8 E15 224-36, the same vertex set as A0 of exact_xxvii0.py;
 control h = 1 − p/2 is not 224-36. (The first run failed on a sign slip in the check's own bottom cut, z ≥ 1 − p for z ≥ −1 + p;
 corrected, then all three members ok.) Seventeen Part IV symbols in Lean.
+
+## LEAN 10 (18 Dec 2026): 12-II and 8-IX in Lean
+`P4Cell12.lean` (host part4-dev): `cell12 a b u w L` = hull of eighteen corners (|x| ≤ a, |y| ≤ b, ±z + u|x|/a + w|y|/b ≤ L + u + w;
+equal caps above and below, the symmetric members; u ≠ w allowed, so more than Part III's cell joined to its reflection).
+`cell12_isTiling`: the lattice (2a,0,0), (0,2b,0), (a,b,2L+u+w) alone (slab gap as Part III's cell_gap, generalised; volume ≥ covolume
+from the upper half = box + six cap tetrahedra, and its point reflection). `goldberg8IX = cell12 ∩ {x ≤ 0}`,
+`cell12Half_fillsSpace` for every plane through the axis (half-turn, fillsSpace_half). Axioms: propext, Classical.choice, Quot.sound.
+Exact match (`scripts/exact_ix_lean.py` → `results/exact_ix_lean_2026-12-18.txt`, FINAL ok): Lean's corners are the vertices of
+exact_ix.py's cell (two symmetric sets of exact_ix.py, and u = w); cell F12 E28 4080-2(16); halves x ≤ 0 and y ≤ 0 F8 E18 2060-(12),
+half volume each; control plane x = y gives F10. Not in Lean: the asymmetric 12-II (different slopes above and below, alternate layers
+turned over), checked exactly in exact_ix.py. Eighteen Part IV symbols in Lean.
