@@ -360,3 +360,11 @@ entry gate as Parts I-III (comparator, palomar_kcheck, CLAIMS.md, scope sweep).
   hexQ (hexagon (0, ±(b+c)), (±w, ±b), lateral (dx, 0, L)) by a plane through its centre (point reflection, fillsSpace_half).
   Standard axioms. Ten symbols in Lean. NOTE for tier B: 8-IX's 12-II is NOT Part III's nine-faced rectangular cell; it is that cell
   joined to its point reflection (needs its own tiling proof).
+- DICTO 17 Dec: "1 b 2 a": simpler halves before the slicing lemma; Part IV is released only when every exact symbol is in Lean.
+- LEAN 5 (17 Dec): GoldbergRevisited/P4Pencil.lean: pencil_fillsSpace (new certificate pcCert, six pencil cubes per 4Z^3 = the
+  paired copies of Part III's half-pencil certificate; scripts/gen_pc.py simulates it exactly, results/gen_pc_2026-12-17.txt),
+  goldberg8XXXV_fillsSpace (every plane through the x-axis; Goldberg's y = z), goldberg8XII_fillsSpace (half x <= 0, then mirror
+  half y <= 0). Lean definitions checked exactly against Goldberg's numbers: scripts/exact_pencil_lean.py (FINAL ok).
+  GoldbergRevisited/P4PentaHalf.lean: goldberg8XXVIII = Part III's goldberg7IIs (every slope); the octahedral regime
+  H/2 < |k| < 2H is 11213-(12) exactly (scripts/exact_xxviii_lean.py, FINAL ok). Control found on the way: the house prism
+  (6-XVIII) has NO 8-faced half, so 8-XXVIII needs the type-2 (or type-9) prism. Standard axioms. Thirteen symbols in Lean.
