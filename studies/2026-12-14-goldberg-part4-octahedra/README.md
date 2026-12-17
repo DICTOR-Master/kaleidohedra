@@ -356,3 +356,7 @@ entry gate as Parts I-III (comparator, palomar_kcheck, CLAIMS.md, scope sweep).
 - LEAN 3 (17 Dec): GoldbergRevisited/P4Bipyramid.lean: goldberg8V_fillsSpace (every stretch lam > 0 along x = y = z; Part III's
   bipyramid certificate re-placed by cyclic permutations so the motions commute with the stretch, Cert.tiles_conj) and
   goldberg8XXIX_fillsSpace (every central half of every member, point reflection, fillsSpace_half). Standard axioms. Nine symbols in Lean.
+- LEAN 4 (17 Dec): GoldbergRevisited/P4HexHalves.lean: goldberg8IV_fillsSpace, every half of Part III's symmetric hexagonal prism
+  hexQ (hexagon (0, ±(b+c)), (±w, ±b), lateral (dx, 0, L)) by a plane through its centre (point reflection, fillsSpace_half).
+  Standard axioms. Ten symbols in Lean. NOTE for tier B: 8-IX's 12-II is NOT Part III's nine-faced rectangular cell; it is that cell
+  joined to its point reflection (needs its own tiling proof).
