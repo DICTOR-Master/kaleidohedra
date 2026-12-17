@@ -197,6 +197,13 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   1/2 of 11-faced") NOT found: within the symmetries of 16-I the x >= 0 half has no other congruent halving (planes through its axis
   all scanned; its other symmetries are the mirrors y = +-z), and the y >= z half's only symmetry is a mirror. As with 8-XXX, its two
   parts are probably congruent by a motion that is not a symmetry of the parent: OPEN, next from his p. 335 drawing.
+- 8-XXVII-0 EXACT in Q(sqrt3) (scripts/exact_xxvii0.py, results/exact_xxvii0_2026-12-17.txt, FINAL ok). 8-XXVII = Part III's 7-XXIX
+  (triangular prism, -1 <= z <= 1) cut by the regular hexagon of inradius 1/2, six per hexagonal prism (3-fold rotation and the
+  half-turn about the x-axis): 341-1(10). Its lowest part is a prism over its bottom face, of height p (p = 2/7, 1/5, 1/11 for
+  f = 1/5, 1/4, 3/10), and its top lies at 1 - p: so the slab -1 <= z <= -1 + p of the hexagonal prism is exactly the bottom
+  prisms of the three pieces of one class (volume checked), the top slab those of the other class. Removing both slabs leaves a
+  hexagonal prism of height 2 - 2p filled by six congruent copies of A0 = 8-XXVII without its bottom prism: F8 E15 224-36 =
+  Goldberg's 8-XXVII-0 (his "bottom removed to eliminate two edges": 17 -> 15).
 - 8-XXXVI wider search (scripts/exact_xxxvi.py, results/exact_xxxvi_2026-12-17.txt, FINAL ok = search complete): both 11-faced
   halves of 16-I (x >= 0 and y >= z), every plane through three of their corners/edge midpoints/face centres (7138 + more planes),
   parts of equal volume and formula tested for congruence by ANY isometry, solved exactly (controls: the 8-XXXIII halves found

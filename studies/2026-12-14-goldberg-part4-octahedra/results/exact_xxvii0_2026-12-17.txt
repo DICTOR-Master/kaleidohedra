@@ -1,0 +1,4 @@
+f = 1/5: 8-XXVII F8 E17 341-1(10), six fill the prism True; bottom prism height p = 2/7, a prism over the bottom face True, three fill the slab True; top at 5/7 <= 1 - p True; A0 F8 E15 224-36, six fill the prism of height 2 - 2p True  ok
+f = 1/4: 8-XXVII F8 E17 341-1(10), six fill the prism True; bottom prism height p = 1/5, a prism over the bottom face True, three fill the slab True; top at 4/5 <= 1 - p True; A0 F8 E15 224-36, six fill the prism of height 2 - 2p True  ok
+f = 3/10: 8-XXVII F8 E17 341-1(10), six fill the prism True; bottom prism height p = 1/11, a prism over the bottom face True, three fill the slab True; top at 10/11 <= 1 - p True; A0 F8 E15 224-36, six fill the prism of height 2 - 2p True  ok
+FINAL ok (8-XXVII-0 exact: the end slabs are the end prisms of one class)
