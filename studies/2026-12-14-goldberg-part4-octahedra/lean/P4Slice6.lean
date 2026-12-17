@@ -195,12 +195,13 @@ theorem latR_hexSB (h : ℝ) (x : Fin 3 → ℤ) :
   ext i; fin_cases i <;> simp [latR, hexSB, Fin.sum_univ_three] <;> ring
 
 set_option maxHeartbeats 2000000 in
-/-- **the regular hexagonal prism of height `2h` fills space** -/
-theorem hexS_fillsSpace (h : ℝ) (hh : 0 < h) : FillsSpace (hexS h) := by
+/-- **the regular hexagonal prism of height `2h` tiles space by translations** -/
+theorem hexS_isTiling (h : ℝ) (hh : 0 < h) : IsTiling (hexS h) (fun p : Fin 1 × (Fin 3 → ℤ) =>
+    (AffineIsometryEquiv.refl ℝ Space).trans (AffineIsometryEquiv.constVAdd ℝ Space (latR (hexSB h) p.2))) := by
   have hs := sq3_pos
   have hdet : rdet (hexSB h 0) (hexSB h 1) (hexSB h 2) = 3 * sq3 * h := by simp [hexSB, rdet]; ring
-  refine ⟨_, _, tiling_of_cells (b := hexSB h) (by rw [hdet]; positivity) (isCompact_hexS h) (convex_hexS h)
-    (fun _ : Fin 1 => AffineIsometryEquiv.refl ℝ Space) ?_ ?_⟩
+  refine tiling_of_cells (b := hexSB h) (by rw [hdet]; positivity) (isCompact_hexS h) (convex_hexS h)
+    (fun _ : Fin 1 => AffineIsometryEquiv.refl ℝ Space) ?_ ?_
   · intro k k' x hkx
     have hx : x ≠ 0 := fun hx => hkx ⟨Subsingleton.elim _ _, hx⟩
     simp only [AffineIsometryEquiv.coe_refl, image_id]
@@ -255,6 +256,9 @@ theorem hexS_fillsSpace (h : ℝ) (hh : 0 < h) : FillsSpace (hexS h) := by
   · simp only [Finset.univ_unique, Finset.sum_singleton, AffineIsometryEquiv.coe_refl, image_id, hdet]
     rw [abs_of_pos (by positivity)]
     exact volume_hexS_ge h hh
+
+/-- **the regular hexagonal prism of height `2h` fills space** -/
+theorem hexS_fillsSpace (h : ℝ) (hh : 0 < h) : FillsSpace (hexS h) := ⟨_, _, hexS_isTiling h hh⟩
 
 /-! ### 8-XXV -/
 

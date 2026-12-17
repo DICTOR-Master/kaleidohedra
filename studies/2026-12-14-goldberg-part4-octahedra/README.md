@@ -381,3 +381,13 @@ entry gate as Parts I-III (comparator, palomar_kcheck, CLAIMS.md, scope sweep).
   tiling_of_cells: slabs separate lattice translates; volume >= 3√3 h from three rhombic prisms, translated linear images of the
   box, a.e. disjoint), goldberg8XXV_fillsSpace (pin6H f 0 H ∩ {|z| <= h}, all 0 <= f <= 1/2, 0 < h <= H). Standard axioms.
   Sixteen symbols in Lean; the three pinwheel slices 8-XXIV/XXV/XXVI all done. Next: 8-XXVII-0.
+
+## LEAN 9 (18 Dec 2026): 8-XXVII-0 in Lean
+`P4Slice27.lean` (host part4-dev): `goldberg8XXVII0 f H h = pin3H f 0 H ∩ hexT h` (Part III's 7-XXIX cut by the regular hexagonal
+prism of inradius 1/2, height 2h), `goldberg8XXVII0_fillsSpace` for all 0 ≤ f ≤ 1/2, 0 < h ≤ H, by `fillsSpace_slice`: the six
+copies at the origin (tr0–tr5 keep the hexagon) fill `hexT h`; the six copies of the neighbouring prism lie beyond x + √3y = 1.
+`hexT` = linear image of `hexS` (tiles_map; `hexS_isTiling` now exposed in P4Slice6). Axioms: propext, Classical.choice, Quot.sound.
+Exact match (`scripts/exact_xxvii0_lean.py` → `results/exact_xxvii0_lean_2026-12-18.txt`, FINAL ok): Lean's corners are 7-XXIX's;
+h = 1 gives 8-XXVII F8 E17 341-1(10); h = 1 − p gives 8-XXVII-0 F8 E15 224-36, the same vertex set as A0 of exact_xxvii0.py;
+control h = 1 − p/2 is not 224-36. (The first run failed on a sign slip in the check's own bottom cut, z ≥ 1 − p for z ≥ −1 + p;
+corrected, then all three members ok.) Seventeen Part IV symbols in Lean.
