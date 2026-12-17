@@ -310,8 +310,18 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   one rational slope per interval decides it: 250-(10) (-s), 232-18 (-s-0), then F8 E18 11213-(12) = Goldberg's 8-XXVIII between the
   two corner slopes (k in (1, 4) for type 2, (1/2, 1) for type 9: Part III's grey regime), then 313-18 and 331-(10). Each half is half
   the prism's volume and carried onto the other by the half-turn (directly congruent). TWENTY-EIGHT Part IV pieces exact.
-- 8-XIV BLOCKED on its source: "1/3 of the 13-faced triangular prism honeycomb" (13-III?) is defined in Goldberg, Convex space-fillers
-  of more than twelve faces, Geom. Dedicata 8 (1979), not in the library; the enneahedra paper only names 13-III and its thirds 9-IX.
+- 8-XIV: source FOUND 17 Dec (DICTO had it: Goldberg 1979, more than twelve faces, Geom. Dedicata 8, doi:10.1007/BF00183263, in
+  Downloads; to copy into sources/). 13-III, 13-III-0 and 8-XIV EXACT in Q(sqrt3) (scripts/exact_xiv.py, results/exact_xiv_2026-12-17.txt,
+  FINAL ok). Construction (ours, matching every number of his 1979 text and table): A, B, C the three cosets of the triangular lattice
+  refined by its centres; interfaces Phi_n = n h + (k/2)(d(X, S_{n+1})^2 - d(X, S_n)^2), S_0 = A u B, S_1 = B u C, S_2 = C u A
+  (piecewise linear); layer n cut by vertical walls over the Voronoi triangles of S_n; each piece convex (cap concave, base convex),
+  layer n+1 = layer n moved by (B - A, h). Up piece (h = 2, 3): 3 octagons, 1 hexagon, 3 quads, 6 triangles; vertices 1 of degree 6,
+  18 of degree 3; 30 edges = Goldberg's 13-III (one end a flat hexagon and three triangles, the other three triangles and three rhombs
+  round the 6-valent apex); down piece = its image under a half-turn about a horizontal axis; volumes h x triangle area. At h = 1 the
+  prismatic edges vanish: 4 hexagons, 3 quads, 6 triangles, vertices 1, 0, 3, 12, 27 edges = 13-III-0. Thirds by half-planes from the
+  3-fold axis: through the corners of the flat hexagon (30 or 90 degrees mod 120 from a corner of the triangle; mirror images)
+  F8 E16 1052-28 = Goldberg's 8-XIV, carried onto each other by the 120-degree rotation, volume 1/3; other directions give 9 or 10
+  faces. (The same cut of 13-III-0 gives 143-36.) FORTY-TWO table symbols exact.
 - 8-XXXV and 8-XII EXACT (scripts/exact_pencil.py, results/exact_pencil.txt, FINAL ok): the pencil cube 12-I (cube [-1,1]^3 with square
   pyramids to (0, 0, +-2); F12 E20 48-(10)0; volume 32/3 = cube + two of the six pyramids of an exploded cube, three cells per four
   cubes, as Goldberg's construction requires). Every plane through three of its corners, edge midpoints, face centres and centre
@@ -320,3 +330,20 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   of the cube), F8 E13. Quarters 44-44 = Goldberg's 8-XII: the planes x = 0 and y = 0, F8 E14 (the only pair). Other congruent halves
   and quarters (1036-64, 1024-26, 36-143, 54-54, 32-6, 24-24, 123-16, 34-34, 313-18, 143-36, 1143-38, ...) listed in the log for the
   other classes. THIRTY Part IV pieces exact (the compressed members of 12-I are affine images: the same cuts apply).
+
+## Lean plan (DICTO 17 Dec: "2 y" = a Lean entry for Part IV before release)
+Base: the Part III library (goldberg-hepta, part3-dev; Lean v4.35.0-rc2; IsTiling/FillsSpace in Statement.lean; tools fillsSpace_half
+(HeptaHalf), fillsSpace_inter_of_cover (Hepta7XXII), isTiling_conj (HeptaStretch), Cert.fillsSpace (decide +kernel certificates),
+tiling_of_cells (volume route)). Mapping of parents (read 17 Dec):
+- PRESENT: truncated octahedron truncOct_fillsSpace; pencil-cube half halfPencil_fillsSpace; capped prisms capPrism1/2/4 (Stein arms);
+  rectangular cell cell_fillsSpace (12-II); pinwheels pin/pin6/pin3 (+ heights); square bipyramid octCert (certificate, no named
+  theorem yet); hexagonal prisms hexQ / HexData (centrally symmetric); symmetric pentagonal prisms t2Half, splHalf; parallelepipeds.
+- ABSENT: regular rhombic dodecahedron; full pencil cube and ten-of-diamonds (halves only); double bee-cell; square honeycomb cell;
+  12-V; 16-I and its 11-faced half; 13-III; gabled rhombohedron; fused prisms; joins; sliced column.
+Order (simplest first, tier A = parent present, only cuts): 8-XVIII, 8-XIX, 8-XXVII, 8-XXXI (truncOct + cover); 8-V, 8-XXIX (octCert +
+stretch + half); 8-VII-1..3 (capPrism halves); 8-IX (cell halves); 8-XXIV..XXVI and 8-XXVII-0 (pin slices); 8-IV, 8-I-s..III-s(-0)
+(prism halves); 8-XXVIII (pentagonal-prism half); 8-XII, 8-XXXV (pencil). Tier B (new parent tilings, certificates or volume route):
+RD (8-XIII), ten-of-diamonds (8-X, 8-XI), square honeycomb (8-XV..XVII), double bee-cell (8-VIII), 16-I (8-XXXII..XXXIV, 7-XXXVI),
+12-V (8-XX, Proposition 2), 13-III (8-XIV, Proposition 4), 8-VI, 8-VI-0, joins 8-XXI..XXIII(-1), sliced column 8-I-1, 8-I-2.
+Each module: statement for the family where the cut is parametric, else at the exact members; jobs through dbbjob.sh with plan files;
+entry gate as Parts I-III (comparator, palomar_kcheck, CLAIMS.md, scope sweep).
