@@ -402,3 +402,10 @@ Exact match (`scripts/exact_ix_lean.py` → `results/exact_ix_lean_2026-12-18.tx
 exact_ix.py's cell (two symmetric sets of exact_ix.py, and u = w); cell F12 E28 4080-2(16); halves x ≤ 0 and y ≤ 0 F8 E18 2060-(12),
 half volume each; control plane x = y gives F10. Not in Lean: the asymmetric 12-II (different slopes above and below, alternate layers
 turned over), checked exactly in exact_ix.py. Eighteen Part IV symbols in Lean.
+- LEAN 11 (18 Dec, FINAL ok): GoldbergRevisited/P4RD.lean (host commit 9f4f7ef, copy in lean/). The rhombic dodecahedron is the
+  member a = b = sqrt2, u = w = 1, L = 0 of 12-II (its corners turned 45 degrees about z are the RD's fourteen). cell12Up_fillsSpace
+  (the half z >= 0 of every member of 12-II: point reflection), cell12Quarter_fillsSpace (that half cut by any plane through the
+  z-axis: half-turn sigZ), goldberg8XIII_fillsSpace (the RD quarter by z = 0 and 2x - y = 0). Standard axioms, no native_decide,
+  sorry or axiom. Exact: scripts/exact_xiii_lean.py, results/exact_xiii_lean_2026-12-18.txt (scaled X = x/sqrt2, Y = y/sqrt2:
+  turned cell = RD, turned Lean quarter = exact_parts' part RD ∩ {z >= 0} ∩ {3x + y <= 0}, F8 E15 143-36 with a quarter of the
+  volume; control plane X = 0 gives F7 E13 133-26). Nineteen symbols in Lean.
