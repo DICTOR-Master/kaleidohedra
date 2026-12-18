@@ -1,0 +1,488 @@
+TRIAGE OF THE SWEEP CLAIMS, RECORDS 003-039: WHAT LEAN ALREADY PROVES, WHAT IT COULD PROVE, AND WHAT NEEDS A WORDING OR NUMBER FIX
+(18 Dec 2026; read and grep only, no computation run. Inputs: batch1a-003-010, batch1b-011-019, batch2a-020-028, batch2b-029-039.
+Lean library: the Lean library lib. Every theorem named below was found by grep; the statement's first line is quoted where it matters.)
+
+Classes: L = proved in Lean (L-partial = Lean covers part; the missing part is named) · F = feasible in Lean, standard axioms (S an afternoon,
+M a few days, H large) · E = exact recomputation is right, Lean is not · W = wording fix only (say what the support is) · X = plain error (fix given).
+Not triaged: NEW lines (novelty searches, already qualified in every paper) and history lines (PET-cap build of 006).
+Recurring approaches:
+  ZP   = ℤ[φ] certificate as in DictoNesting/Basic.lean (insideB, touch, contactCount, faceSolid_eq_cornerSolid; checked by decide +kernel)
+  FAN  = exact volume and face/corner lists from a fan certificate (DictoNesting/VolFan.lean, VolZ.lean; script vol_fan.py)
+  DISS = dissection certificate: each piece insideB the hull and outside the core, pairwise separating planes (exact Farkas, DictoNesting/Farkas5.lean
+         `zfarkas`, Packets/Exact.lean), FAN volumes summing to the shell; icosahedral orbits reduce the piece list to one piece per kind
+  ANG  = dihedral-angle identities by the cosine addition formula in ℚ(√5), as in DehnCanon/Dehn5Angles.lean
+  GRAM = congruence of pieces by Gram matrices, DictoNesting/Kinds.lean `sameKind_of_gram`
+  NORM = "not a power of φ" from the norm: a power of φ has norm ±1 in ℤ[φ]
+
+003 | §2 Table 2 caption | each shell filled core→hull exactly, no overlap, remainder 0 | F | M: DISS (six piece kinds, icosahedral orbits)
+003 | §2 Table 2 | exact volumes of the six piece kinds | F | S: FAN per kind (checked here: 12 spires × (5/3 + 3√5/4) = (√5 − 1)·D(φ) as stated)
+003 | Abstract, Table 1 | small stellated dodecahedron = √5 × core; 12 spires = (√5 − 1)·D1 (great star 3×) | F | S: FAN of star pieces, then one ℤ[φ] identity
+003 | Abstract, Table 1 | spires φ² and φ × face radius; hull steps ×φ then ×φ² | F | S: squared ratios from explicit coordinates, ring identities in ℚ(√5)
+003 | §2, Table 3 | golden reciprocity: inward pyramids at 1/φ², 1/φ; (h/r)² = φ⁻⁴, φ⁻²; products exactly 1 | F | S: ring identities in ℚ(√5)
+003 | Abstract, §2 | first-shell pieces are CLEO, cap and AXE | L-partial | CLEO and AXE are exact solids in DehnCanon/Dehn4Words.lean (`cleo_isTetraData`, `axe_isTetraData`); matching this paper's pieces to them is GRAM (F, S); the cap is not in Lean
+003 | §3 | perspective corrections ×0.94, ×1.03; 2.9×, 2.1× squatter | W | pinhole-model numerics, already marked float; keep the label
+
+004 | §1, Abstract | of 5 forms × 3 axis families only I and RT close at golden sizes | F | M: 15 cases, ZP nesting/overlap witnesses; "centre not a power of φ" by NORM. Until then W: say "program search"
+004 | §2, Abstract | RT(φ²) holds 12 RT(1) + RT(1/φ) touching, no overlap | F | S: ZP insideB for 13 copies, shared face planes as separating planes
+004 | §2 | each copy touches five others face to face, 30 contacts; centre spacing = 2 × inradius | F | S: exact centres; squared spacing identity (12·5/2 = 30 checked)
+004 | §2, Abstract | volumes 220.907161, 147.728810, 2.906170; gap 31.8% | F | S: the ratios are φ⁹ and 12 and φ⁻³ times RT(1) (220.907/2.906 = 76.01 = φ⁹); state gap = (φ⁹ − 12 − φ⁻³)·RT(1) exactly
+004 | §3, Abstract | the twelve enclose exactly a rhombic hexecontahedron RH(1) | F | S: ZP plane matching: RH's 60 face planes are outer face planes of the twelve
+004 | §3 | inner pocket = 60 Vajras; union not convex, so no three-fold inner piece | F | S: exact non-convexity witness (two points of the union, midpoint outside)
+004 | Abstract | gap = 80 prolate + 20 oblate rhombohedra by volume, "though these do not tile it" | F/W | volume identity F (S); the non-tiling clause has no support: drop it or prove it (W now)
+004 | §5, Abstract | both kits fill the gap exactly, no overlapping pairs (float separating axes, sampling) | F | M: DISS with icosahedral orbits
+004 | §5, Abstract | copies of a type congruent; each kit invariant under the 120 symmetries | F | S: GRAM + the 120 matrices in ℤ[φ] permuting the piece list (decide)
+004 | Abstract, §4 table | every corner exact; every dihedral a multiple of 6° | F | M: Packets/Exact.lean edge data from ℤ[φ] codes; match each dihedral cosine to cos(k·6°) by its minimal polynomial
+004 | §4 table | piece volumes (Vajra φ²O/6, Crown Jewel (7φ − 3)O/2, Diadem O/3, B2 (3 + 5φ)O/6, B3 O/(3φ)) and face/corner counts | F | S: FAN per piece
+004 | §4 | three types minimal; at least two since the gap has two pockets | E/W | minimality is an exact-cover search: E (exact re-run); "at least two" W: write the one-line pocket argument
+004 | §2, Abstract | hand build matches export "to six decimals" | W | say: built by hand, coordinates agree to 6 decimals; the exact statement is the line above (RT(φ²) holds 13)
+
+005 | §1, Abstract "We show" | D(1) = I(1/φ) + 12 J2 + 30 AXE + 20 CLEO and I(φ²) = D(1) + 12 J11 + 30 AXE + 20 FUJI exactly | F | M: DISS; AXE, CLEO, FUJI corners already exact in DehnCanon/Dehn4Words.lean and Dehn5Fuji.lean
+005 | Abstract, §4 | piece shapes: AXE edges; FUJI height 1/√3, cube corner at apex; base angles α and δ | L-partial | DehnCanon/Dehn5Fuji.lean `fuji_dist_one`, `fuji_dist_gold` (edge lengths), `apex_form`; height 1/√3 and the cube corner: F, S
+005 | Abstract, §3 | every dihedral of the kit is an integer combination of α and δ mod 180° (PSLQ) | L-partial | DehnCanon/Dehn5Angles.lean `word_angle_relation : wordAlpha + 2 * wordBeta - wordGamma = π`, `word_angle_sum`, `wordBeta_eq_gamma_add_eps` cover AXE, CLEO, FUJI (paper's α, δ = canon γ, ε); J2, J11, I, D dihedrals by ANG (F, S)
+005 | Abstract, §3 | φ²·AXE, φ²·FUJI, φ²·CLEO not rebuildable from the edge-1 kit (Dehn) | L-partial | words in Lean: Dehn4Words `dehnSet_axe`, `dehnSet_cleo`, Dehn5Fuji `dehn_fuji_alpha_beta`; independence DehnCanon/Dehn6Indep.lean `word_angles_int_indep`; missing: J2, J11 words and the ℕ-combination impossibility (F, S: linear algebra over ℚ(√5))
+005 | §3 | φ²·AXE has the volume of 9 AXE + 2 FUJI + 2 CLEO | F | S: FAN volumes of the three words, one ℚ(√5) identity
+005 | §2, Abstract | chain steps 1-3 built (113, 1,569, 20,497 pieces), volume φ⁶ⁿ I(1) to 3·10⁻⁹ | F | S once the two shells are proved: induction by scaling; the tolerance line then goes
+005 | §4 | FUJI = cube corner + three CLEO-volume pieces; also 12 right-angled pieces sloping at 41.81° and 37.38° | F | S: small DISS; the slopes are canon γ = arccos(√5/3) and ε (Dehn5Angles.lean): give them exactly
+005 | §6 | halves exchangeable at every scale | W | rests on 013 (Spheres of Dharma); cite it; becomes F with 013's half-split line
+005 | §7 | small icosahedron = 600-cell's first shell; 13 centres = centre vertex + 12 neighbours × φ² | F | S: finite point-set equality in ℚ(√5) (600-cell corners as in DehnHadwiger/DH11Cell600Defs.lean)
+005 | §7 | fullerene chain surface 60 triangles + 20 truncated triangles, "face pattern of C60"; not Goldberg | F/W | counts F (S, FAN); say which pattern of C60 is meant (C60 has 12 pentagons, 20 hexagons): W
+005 | §8 | roofed icosahedra in octet octahedra + capped icosahedra in tetrahedra fill space exactly | F | M: DISS of one octahedron and one tetrahedron in ℤ[φ]; the octet tiling itself is classical
+005 | Point to check (§9 "Proved: the shells, the exact fits and the counts") | no written proof in the paper | F | M: the shells and fits (lines 1 and 4 above); meanwhile W: "checked by exact computation"
+
+006 | Abstract, §2 | at each of 60 edges the three dihedrals sum to exactly 360° | F | S: ANG: 116.5651° = π − α (canon), 142.6226° = π − ε (Dehn5Angles `word_angle_sum`), so the claim is "third angle = α + ε": one cosine identity
+006 | Abstract, §2 | D's face is exactly a J63 pentagon; every corner closed; 33 pieces meet only in whole faces | F | M: ZP face-plane coincidences and corner checks on exact coordinates
+006 | Abstract, §6 | 33 pieces do not overlap; whole icosahedra do | F | S: separating planes per orbit pair; overlap witness = one exact interior point of both
+006 | Abstract, §3 | J63 = icosahedron minus exactly the three overlapping pyramids | F | S: ZP: J63 face solid = icosahedron ∩ three half-spaces
+006 | §1, §4 | search showed it is forced: an ID edge closes only with D and J63 | F/W | F, M: finite angle enumeration over regular-faced solids' exact dihedral cosines; now W in §1: "a computer search found" (as §4 already says)
+006 | Abstract, §4 | does not continue into a space-filling; 26% labyrinth; centres 4.97980 apart; no lattice of stars | W | studied, not claimed (§4 says so): make the abstract say the same
+006 | §4 | 245-piece shell gaps 0.0067-0.263, 76.2% of hull | W | numerical report; label float
+006 | Point to check (krp-core scripts, exact or float unstated) | 360° closure, no overlap rest on krp-core | W | state the arithmetic; the closure is F, S (line 1), the no-overlap F, S (line 3)
+
+007 | Abstract | the 13-dodecahedron cluster is unique (outer = mirror image of centre) | W | write the one-line reason (face-to-face across each face fixes the copy); "unique" needs that rule stated
+007 | Abstract | 12 outer never overlap; touch only along the centre's 30 edges | F | S: ZP separating planes for neighbouring outer pairs (one orbit)
+007 | Abstract, §2 | gaps filled exactly by 30 wedges + 20 needles; one closed solid, no inner gap | F | M: DISS
+007 | Abstract, §2 | wedge φ³/20, needle (45 − 19√5)/600; outside 72 pentagons, 60 trapezoids, 20 triangles | F | S volumes (FAN); M for the outer face count of the non-convex union
+007 | §3, Abstract | finned units lift straight out | F | S: for each unit a direction d with every contact normal n·d ≥ 0 (exact signs)
+007 | §4 Hull | hull TI topology; hexagon edges 1 and √((27 + 7√5)/10); volume 142.955; 74.19% | F | S: FAN on the hull; give the exact volume in place of 142.955
+007 | Abstract, §4 | densest translation packing bcc, density 0.7154 (54,406 lattices) | E/W | rigorous lattice optimisation is E; now W: "best of 54,406 lattices tried"
+007 | §4 | cluster + grown fins fills space by bcc translations; fins exact | F | M: lattice tiling certificate (cell volume = lattice determinant, finitely many neighbour separations), as GET/Tiling.lean does for its parallelohedron
+007 | §4 | outer dodecahedron turns 36° and moves 0.262866 | F | S: exact shift in ℚ(√5) in place of the decimal
+007 | §4 | at most 3 corner-sharing neighbours, no lattice; only face-to-face repeat a column | F | M: finite overlap matrix over the 12 axes, max clique and lattice triples by decide (same data as 012 lines 9-11); now W: cite as computer finding
+007 | §4 | second shell ≤ 68%, saturates at 162 per cell (67.35%) | W | marked "studied, not claimed": keep
+007 | §5 | Mosseri-Sadoc tile planes meet at ≥ 10.81°, so the 10.3048° wedge cannot be built | F | S: finite list of MS tile dihedral cosines, exact comparison
+007 | Point to check (as 006) | exact gap filling rests on krp-core | W | state the arithmetic; F, M via DISS (line 3)
+
+008 | §1 | Jewel = cube + 2/3 of each roof, volume exactly 12; 12 windows, 48 triangles | F | S: FAN of the Jewel (jewel_exact.py data, record 028)
+008 | Abstract, §1 | Jewels and stellas fill space 3:1 | W→F | cite 028 §2; F, M there (DISS of the odd cell)
+008 | Abstract, §2 | eight Jewels form a cube of edge 4 with 24 roofs, volume 80, overlap 16 | F | S: FAN volumes; overlap by inclusion-exclusion of exact pieces
+008 | Abstract, §2 | no shear makes eight Jewels meet face to face as a cube | W | only a sketch; state precisely (which maps), then F, M
+008 | Abstract, §3 | Hexas mate only window to window | E | exact re-run of the mating scan; define "mate" first
+008 | Abstract, §3 | gap at FCC spacing 4 is one solid, the Hexa-Key (48); Hexas + Hexa-Keys fill space 5:3 | F | M: lattice tiling certificate (as 007 bcc line); volume 48 already exact
+008 | §4 | splits A, B without overlap; trimmed Jewel 8; face to face | F | S: small DISS
+008 | §5 | rhombohedral cluster 36 windows, Key sealed, volume 688; diamond cluster 556 | F | S: FAN volumes, window count by decide
+008 | §5 | every Jewel in exactly two Hexas impossible; diamond network with stellas fills (sampling) | E | exact overlap recheck of the design study
+008 | §5 | nothing turns; only a hanging piece turns (180°, one flip) | E | exact re-run of the turning table
+008 | §6 | Jewel walls 22.24° off every icosahedral two-fold axis | F | S: exact cosine from the normals; give the exact form
+
+009 | §1 | O's 90 corners = TI's 90 edge midpoints; no corner of H inside O or of O inside H | F | S: ZP on the cycle data DictoNesting/Cycle/St_h.lean, St_o.lean rescaled to the compound size 9/4
+009 | Abstract, Table 1 | 182 faces/182 corners; core H∩O = rTI (90 corners on midsphere); hull = rhombic enneacontahedron | L-partial | counts: DictoNesting/Vol/H.lean (102 faces, 80 corners) + Vol/O.lean (80 faces, 102 corners); H∩O = rTI and the hull: F, S (ZP both inclusions, Farkas5 `zfarkas` for the faces)
+009 | §1 | TI's midsphere touches H's 90 rhombi and triangles | F | S: ZP touch (plane distance = midradius, touch point inside the face)
+009 | §2 | rTI and jtI are stations of the golden cycle | L | DictoNesting/Cycle/Steps.lean `rti_subset_ti`, `ti_subset_h`, `h_subset_jti`, `jti_subset_rt` (`theorem h_subset_jti : cornerSolid hP ⊆ cornerSolid jtiP`); cite it
+
+010 | Abstract, §1 Table 1 | 32 corners, 90 edges, 60 congruent isosceles triangles; radii; insphere; no midsphere; volume 410/27 + 550√5/81 | L-partial | DictoNesting/Vol/Metaxy0.lean `theorem volume_unit : volume ((1 / 9 : ℝ) • sol (nR sA) (bR sB)) = ENNReal.ofReal (ev (36720, 59400) / (6 * 9 ^ 3))` = 410/27 + 550√5/81 exactly, and its fan certificate (60 faces, 32 corners); congruence, radii, no midsphere: F, S
+010 | §2 | no convex icosahedral solid touches both neighbours | W | float table, marked: keep
+010 | §2 | RT reaches only 0.812 of the way | F/W | exact ratio from ZP (S), or label float
+010 | Abstract, §2 | 12 five-fold corners are RT's; 20 three-fold corners on face centres of I·φ³ | L-partial | DictoNesting/Cycle/Steps.lean `rt_m_contacts : contactCount mA mB rtP = 60` (RT's 12 corners on M's faces), `m_ip3_contacts : contactCount ip3A ip3B mP = 20`; "are M's corners" and "face centres" F, S
+010 | Abstract, §2 | RT→M = 30 pieces of one kind; M→I·φ³ = 60 of one kind; M takes 0.356 | F | M: DISS by orbits; 0.356 exact from Vol/Rt, Vol/Ip3 + an M volume in the cycle frame
+010 | §2 | polar closes the matching step of the polar-reversed cycle | F | S: polar_eq for M as in DictoNesting/PolarPairs/HO.lean, plus ZP nesting
+010 | §3 | 9/φ⁴ is the exact gain of the tightest progenitor cycle | W | cite 022 §2 (F there); the identity 9/φ⁴ = (63 − 27√5)/2 is checked
+
+011 | Abstract, §1 Table 1 | 32 corners, 60 triangles each half an RD rhombus (cos² 1/9, 1/3, 1/3); 90 edges | L-partial | DictoNesting/Vol/Palin0.lean fan certificate (60 faces, 32 corners); the cos² values F, S
+011 | §1 | hull of I and k·D has edge ratio φ/k; X at k = φ√5/3, ratio 3/√5 | F | S for X; M for the statement in k (parametric)
+011 | Table 1 | squared edges 20/9, 5/3; radii; insphere 7/4 + 3√5/4; no midsphere; volume 50/3 + 50√5/9 | L-partial | DictoNesting/Vol/Palin0.lean `theorem volume_unit : volume ((1 / 3 : ℝ) • sol (nR sA) (bR sB)) = ENNReal.ofReal (ev (1800, 1800) / (6 * 3 ^ 3))` = 50/3 + 50√5/9 exactly; edges and radii F, S
+011 | Abstract, §2 | RT's 32 axes with the reciprocal radius ratio (RT turned inside out) | F | S: show the radius identity
+011 | §2 | X lies inside the next turn's D′ | F | S: ZP insideB
+011 | §2 | 99.46% of X inside the next Cleo star (20,000 samples) | E/W | exact volume of X ∩ Cleo star (non-convex) is E; now marked float: keep
+011 | §2 | icosahedron's first stellation tips at 3/√5 × face distance | F | S: ring identity
+
+012 | §1 | Jewel volume 12, 12 windows, 48 triangles | W | cite 028 (F, S there)
+012 | §1 | Jewels on even cells + stellas on odd cells fill space 3:1 | W→F | cite 028 §2 (F, M there)
+012 | Abstract, §2 | any two clusters share ≤ 1 piece; each shared piece in exactly two clusters | F | S: integer check on lattice residues (periodic, so finite), decide
+012 | Table, §2 | rhombohedral hull a perfect Kagome net; ¼ of odd cells sealed; 8⅓ Jewels | F | S: counting modulo the lattice, decide
+012 | Table, §2 | piece counts, anchor lattices, neighbour numbers 8, 12, 12, 8, 14, 6 | F | S: decide over residues
+012 | Abstract, §3 | rule: n hull corners ↔ n neighbours | W | seen in six cases: call it an observation (each case F, S)
+012 | §4 | Dodeca-13 clusters sharing one outer dodecahedron meet only across opposite faces, shift 4 × inradius | F | S: finite exact case split (12 choices)
+012 | §4 | adjacent five-fold axes (63.43°) always overlap; 116.57° never | F | S: ZP overlap witness and separating plane
+012 | Abstract, §4 | at most 3 corner-sharing neighbours (20 such sets) | F | M: exact pairwise overlap matrix, max clique by decide
+012 | Abstract, §4 | no lattice: every lattice of three five-fold shifts overlaps; only the chain repeats | F | M: finite list of shift triples, overlap witness each
+012 | §4 | face to face only a column of mirror images (spacing 6 × inradius) | F | M: same method
+012 | §4 | densest stacking bcc 0.71537; gap one connected labyrinth | E/W | as 007: W now ("best found")
+
+013 | Abstract, Checks | 237 pieces pairwise free of overlap, inside I(φ²), volume to 1e-12 | F | M: DISS with icosahedral orbits (few kinds)
+013 | §2 | TI(1/φ) holds D with corners on hexagon centres; gap = 12 twisted pentagonal frusta + 30 t1 | F | M: ZP touch + DISS
+013 | §3 | cage + 12 + 20 caps + 60 wedges fill RT exactly (6-decimal sum) | F | M: DISS
+013 | §4 | 30 edge + 20 face pieces close RT → I φ²; 12 pyramids + 20 frusta fill inside ID | F | M: DISS
+013 | Abstract, Checks | RT edge exactly ½√(45 − 18√5) | F | S: squared edge in ℚ(√5)
+013 | §5 | each half fills its side exactly (volumes only), so the four combinations are exact | F | M: half-space split per structure (every piece insideB one closed half) + DISS
+013 | Abstract, §5 | only the Lotus seed branches; the Dharma grows concentrically | W | descriptive; say so
+013 | §6 | the five inscribed cubes have all 60 edges in the seams | F | S: each cube edge in a face plane shared by two pieces (exact incidence)
+013 | §6 | five octahedra hold the icosahedron, each corner on an edge of every octahedron | F | S: exact incidence (Pacioli's position, credited)
+013 | §6 | octahedral variant ("suggesting") | W | already hedged
+013 | Abstract | RT is the only other form found to branch | W | say "of the forms tried" and list them
+
+014 | Abstract, §1, §7 | of 183 index-13 sublattices exactly 8 work; turns of one arrangement; no handed forms | F | S: Hermite normal forms (13² + 13 + 1 = 183 checked), residue test by decide, the 6-element group acting on the 8
+014 | §1 | shortest vectors 6 of √10, 2 of √12, 6 of √14; point group order 6 | F | S: integer Gram matrix, bounded vector enumeration by decide
+014 | Abstract, §2 table | minimum-surface block values (SQP, five starts) | W | numerical optimum: "the roundest block found"
+014 | Abstract, §3 | block has the order-6 symmetry, so three piece shapes | W | numerical output; say "the optimiser returned"
+014 | Abstract, §2 | Voronoi cell is the roundest convex tile with these translations | W | no support: call it a conjecture or drop
+014 | §2 | Voronoi cell 14 faces; surface 46.7464; roundness 0.748 | F/W | 14 faces F, S (integer Gram); surface and roundness are decimals: W
+014 | §3 table | piece volumes, surfaces, edge and dihedral ranges | W | numerical design data: label it
+014 | Abstract, §5, §7 | each block meets 14 others across 84 faces (54/12/18); centres never meet; one network | W | checked on the numerical block: say so (F only if the block is made exact)
+014 | §2, §7 | faces flat to 10⁻¹³ | W | design condition met numerically
+014 | Abstract, §4 | free centre gains ≤ 0.01; centre not a Fedorov parallelohedron; corners within 1% of a sphere | W | numerical; label
+014 | §7 | every kit placement to 10⁻⁴; every kit builds | W | app check; label
+
+015 | §1 table | contact types and distances (1.5388, 2.2270, 2.2882 …) | F/W | exact distances in ℚ(√5) or ℚ(√2): F, S; else label decimals
+015 | §1 | 30 contacts follow the icosahedron's edges; 24 follow the cuboctahedron's | F | S: contact graph equality, decide
+015 | §1 | TO 13 "4 + 5 + 4", two open windows | W | figure description
+015 | Abstract, §5 | 24 kits checked piece by piece, buildable (10⁻⁴, flatness 1.5·10⁻⁵ to 10⁻¹³) | W | app check: say so
+015 | Abstract, §2 | Icosa-13 and Bodhi seed close exactly into a φ²-larger copy | F | S: ZP; for Bodhi use 004's exact RT(φ²) line instead of five-place data
+015 | §2 table | kit volumes and hull ratios (0.742 …) | W/F | golden ones exact by FAN (S); others label numerical
+015 | Abstract, §3, §5 | every periodic block fills by translation: 13 points distinct modulo 8 of 183 sublattices | F | S: as 014 line 1, decide
+015 | §3, §5 | seven blocks free of overlap (20,000 samples) | E | exact overlap recheck of the seven blocks
+015 | Abstract, §3 | the seven periodic thirteens are one tiling (explicit integer matrix); Jewels on FCC | F | S: integer matrix identity by decide
+015 | §3 | Jewel 13 blocks cover the Stella-Jewel sites the same way | F | S: integer residue check
+
+016 | Abstract, §2 | convex; 102 faces (12 regular pentagons, 30 rhombi, 60 isosceles triangles), 80 corners, 180 edges; one height makes triangle pairs coplanar | L-partial | DictoNesting/Cycle/St_h.lean (h is both the hull of its corners and the solid of its planes), DictoNesting/Vol/H.lean `theorem fan : ZFan hA hB hP fL fG fM 8889264` (102 faces, 80 corners); face shapes and the height: F, S
+016 | Abstract, §3 | 20 Shield apices = canonical pentakis dodecahedron's 3-fold corners; face planes = jtI's 90 + 12 pentagon planes | F | S: ZP plane matching (as `planeIs` in DictoNesting/CoreTurn.lean)
+016 | Abstract, §2-3 | 90 rhombi and triangles on the midsphere (1.5); pentagons at 1.4384, no insphere | F | S: ZP plane distances compared in ℤ[φ]
+016 | Abstract, §4 | polar = Ogdoecontahedron; self-dual compound 182/182; hull jtI; core rTI | L-partial | DictoNesting/PolarPairs/HO.lean `theorem polar_eq : polar stH = (ev (2, -1) / 38988) • stO` and OH.lean (the reverse); hull and core: F, S (as 009)
+016 | Abstract, §2 | only two edge angles, 159.45° and 163.53° (app shape) | F | S: Packets/Exact.lean edge data on the exact h; give the exact cosines
+016 | §2 table | rhombus sides 0.65097, angles, radii, volume 14.4042 (app shape) | L-partial | DictoNesting/Vol/H.lean `volume_eq` = (−9849304512 + 6720283584φ)/6 in the cycle frame (×228); unit-frame volume and lengths F, S; replace app-shape decimals by exact values
+
+017 | Abstract, §4.1 | I + 20 CLEO = great stellated dodecahedron (10⁻⁴) | F | S: ZP: each CLEO is one spike (corner-set equality)
+017 | Abstract, §4.2 | + 30 AXE = excavated dodecahedron, all 32 corners kept; volume = D − 12 J2 | F | S: ZP + FAN identity
+017 | §4.3 | Dodecahedral Chain stage 4 closes the regular dodecahedron | F | S: ZP
+017 | §4.4 | Samsara stage 2 = excavated D at 1/φ, stage 4 = great stellated D at φ² | W→F | say whether it was among the 25 checks; F, S as lines 1-2
+017 | Abstract, §4.5 | centre + 60 Vajra (fine) = rhombic hexecontahedron | F | S: ZP
+017 | Abstract, §4.6 | stage 7 convex, 102 faces, rhombi/triangles tangent at 1.5, pentagons at 1.4384 | L-partial | = h: DictoNesting/Cycle/St_h.lean, Vol/H.lean (102 faces, 80 corners); tangency F, S (016 line 3)
+017 | §2 Table 1 | stage counts Dharma 11/107 (8)/5,569; Lotus 6/7 (2)/124; Bodhi 6/10 (2)/363 | E | exact recount with an exact convexity test
+017 | §2 | fused volume = sum of pieces in every case | E | exact recomputation (thousands of cases); say exact or float now
+017 | §3 Table 2 | dihedrals, volumes, symmetries of the 21 pieces | F | S: Packets/Exact edge data and FAN; decimals as derived values
+017 | §3 | every Bodhi piece dihedral a multiple of 6° | F | M: as 004 (same pieces)
+017 | §3 | Cleo-low has the shape of t3 at half size | F | S: GRAM
+017 | §4.7 | stage 10 inward-pyramid apices are the Shields' apices | F | S: point equality in ℚ(√5)
+017 | §4.8 | 45 convex partial stages with 36 face patterns (17 to 86 faces) | E | exact re-enumeration
+017 | §4.8 | each a new convex form between two classical ones | W | novelty wording: "not found in the catalogues checked"
+
+018 | Abstract, §3 | I(φ²) = 12 I(1) + I(1/φ) + 60 AXE + 20 FUJI + 20 CLEO, no overlaps, volume (235 + 105√5)/12 | F | M: DISS on the DehnCanon corner data; volume identity checked here (φ⁶·(15 + 5√5)/12 = (235 + 105√5)/12)
+018 | §2 | FUJI's apex at a corner of the inner dodecahedron | F | S: exact point membership
+018 | §3 | each of the 20 large faces = three icosahedron faces + one FUJI base | F | S: coplanarity + 2D exact tiling of the triangle
+018 | §3, Fig. 5 | Hasu 21 parts, 45 faces; 12 Hasu + centre = Lotus seed; each lifts out along its axis | F | S: FAN counts; lifting as 007 (sign test)
+018 | §2 | angle relations 63.43° = π − α − 2δ, 79.19° = α + δ, 116.57° = α + 2δ, 142.62° = π − δ ("120 digits") | L | DehnCanon/Dehn5Angles.lean `theorem wordBeta_eq_gamma_add_eps : wordBeta = wordGamma + wordEps`, `theorem wordAlpha_add_wordBeta : wordAlpha + wordBeta = π - wordEps`, `theorem word_angle_sum : wordAlpha + wordBeta + wordEps = π`; the paper's α, δ are the canon's γ, ε; replace "to 120 digits" by the Lean reference
+018 | §6 | Dehn table: FUJI ≠ 3 AXE + CLEO + t1 (proof with checked inputs) | L-partial | inputs now proved (line above); FUJI, AXE, CLEO words in Dehn5Fuji `dehn_fuji_alpha_beta`, Dehn4Words; missing: t1's edge data and word (F, S via Packets/Exact)
+018 | §4 | D(1) = I(1/φ) + 12 J2 + 30 AXE + 20 CLEO, built through the star solids | F | M: = 005 line 1
+018 | §5 | Lotus substitution fills φ⁴, φ⁶, … exactly; 113, 1,569, 20,497 pieces | F | S given line 1: induction by scaling
+018 | §5 | enlarged pieces cannot be cut back (Dehn) | L-partial | as 005 Dehn line; DehnCanon/Dehn6Pairs.lean `cleo_axe_not_proportional`, `cleo_fuji_not_proportional`, `axe_fuji_not_proportional` already exclude scaled single pieces; combinations F, S
+018 | §5 | Stella-Corona closed, whole-face contacts, volume (120 + 47√5)/3; "first periodic network in this work" | F/W | F, M: ZP + lattice tiling certificate; "first … in this work" W (self-reference)
+018 | §6 | search over six tiles at four scales finds other mixes with FUJI's volume and Dehn invariant | F | S: small integer linear search over the two Dehn coordinates + volume, by decide
+018 | §6 | CLEO fits inside FUJI and grows to 1.023 | F/W | exact largest scale is a small LP in ℚ(√5) (S); else label float
+018 | Abstract, §2, §6 | FUJI "is new", "a genuinely new piece" | W | limit to what the proof covers (MS tiles at FUJI's scale or larger)
+
+019 | §5.2 | t = 1/2 truncated tetrahedron's hexagons have sides 2 : 1 | F | S: from coordinates
+019 | §5.3 | the two truncated tetrahedra share one hexagon, twins in Damasceno's family | W/F | cite Damasceno; the shared hexagon F, S
+019 | §5.5 | four wheels: blunted corners keep hub and crossings clear (any r > 0) | F | S: one-parameter polynomial inequality
+019 | §5.5 | five octagonal wheels impossible: the one simple arrangement of five great circles | F/W | cite the classification of simple arrangements of 5 great circles (W now); exact angle comparison 65.53°, 114.47° vs 122.25° F, S
+019 | §5.5 | twenty CLEOs cover about 29% of directions | W | approximate value: keep "about", say computed numerically
+019 | §5.6 | twenty Cleo-Icos alone do not fill space (no 72°/180° combination makes 360°; 69.09°) | L-partial | ring condition proved in Packets/Lemma2.lean `localAngleCondition_of_tiling`; the angle step F, S (exact cosines, independence as next lines)
+019 | §5.7 | Cleo-Icos Dehn invariant nonzero; Antonius's = −2 × Cleo-Icos's | F | S: Packets/Exact edge data on the exact Cleo and Antonius of DictoNesting/Aristotle44.lean
+019 | §5.7 | octahedron = 20 Cleo-Icos + 12 half caps (φ²/24, φ/24, φ⁶/6); = 8 Cleo-Icos + 12 kite pyramids (sampling) | F | M: DISS; the volume identity S
+019 | §5.7 | Cleo-Icos + half caps cannot fill space: π, arccos(−√5/3), arccos(1/√3) rationally independent | L-partial | DehnCanon/Dehn8Indep.lean `theorem tet_word_angles_indep (p q r : ℚ)` (θ = arccos(1/3) independent of α, β mod π) + Dehn5Angles `word_angle_relation` (γ = α + 2β − π); arccos(−√5/3) = π − γ and 2·arccos(1/√3) = π − θ, so a short glue lemma finishes it (F, S)
+019 | §5.7 | space needs a piece with tetrahedral angles, the tetrahedron, giving back the octet | W | the need is argued; "the regular tetrahedron" is a choice, not forced: reword
+
+020 | §1 | Hecatodihedron and 3·I: neither contains the other (float) | F | S: ZP insideB = false both ways (St_h, St_ico data, rescaled)
+020 | §2 | RT → D layer holds about 93% of the turn | F/W | exact ratio from FAN (S), or keep "(float)"
+020 | §2 | five of the reversed turn's seven stations lie inside the original I | F | S: ZP insideB
+020 | §2 | reversed icosahedron is exactly 3·I | F | S: ZP corner equality (polar scaling as in DictoNesting/PolarPairs/IcoDp.lean)
+020 | §2 | icosahedron scalable only within [(45√5 − 99)/2, 1 + 2√5/5] | F | S: two ZP touching limits (least/greatest scale = min/max of plane-to-corner ratios)
+020 | §3 | cone cut gives 174 pieces in one turn | E | exact recount (or F, M by orbits)
+020 | §3 | every original piece = sum of its parts; every layer remainder 0 | E | hundreds of pieces: exact recomputation; Lean only F, H
+020 | Abstract, §4 | Interlock set 1: 536 pieces of 12 kinds per turn | F | H: DISS by 12 orbit representatives; E is the practical route
+020 | Abstract, §5 | Interlock set 2: 502 pieces of 11 kinds | F | H: as above
+020 | Tables 1-2 caption | corner and face counts from cleaned float corners | F | S: recount from exact corners (FAN per kind, 23 kinds)
+020 | Tables 1-2 | exact volume of each of the 23 kinds | F | M: 23 FAN certificates
+020 | §5 | middle setting: 30 roofs, 20 pyramids, 20 tetrahedra each inside one reversed piece | F | S: ZP insideB per kind
+020 | §6 | 60 H→RT tetrahedra pass through whole (I1·10 = I2·9) | F | S: GRAM
+020 | §6 | I1·11 and I2·10: equal volume (1 + √5)/576, different shapes (5, 4 corners) | F | S: FAN
+020 | Table 3 | piece counts per layer | F | S given the orbit data of 020 lines 8-9
+
+021 | §1, Table 1 | no skin closes; about a third covered twice; coverages (4000 directions) | W | float, marked; exact coverage would be E
+021 | §1 | flipped pieces rest on the inner solid and never cut it | F | S: ZP insideB per orbit
+021 | §1 | outer D exactly φ³ × inner; volume closes at 38 + 17√5 = φ⁹ | F | S: ZP + ring identity (φ⁹ = 34φ + 21 = 38 + 17√5 checked)
+021 | §2 | Ogdoecontahedron: 20 regular hexagons, 60 kites, 102 corners, 180 edges | L-partial | DictoNesting/Vol/O.lean fan certificate (80 faces, 102 corners; Euler gives 180 edges); hexagon regularity and kites F, S
+021 | §3 table | one kind per layer (12, 12, 20, 60, 20, 30), exact volumes, remainder 0 | F | M: DISS by orbits
+021 | §4 | RT could grow ×1.894, inner D ×1.232 (float) | F | S: exact touching scales (ZP min ratios)
+021 | §4 | tightening factors 11/18 + 5√5/18 and 5 − 2√5; tight nest one kind per layer | F | M: ZP + DISS
+021 | §4 | inradii step evenly (0.495 … 0.898); outer layer falls from 25.2 to 1.9 | W | decimals; "evenly" undefined: say what is meant
+021 | §4 | tight cycle ratio 1.8146, squared (49815 − 22275√5)/2, not a power of φ | F | S: NORM: the squared ratio has norm 164025 ≠ ±1 (computed here), so it is no power of φ (cf. VacuusResonus/GoldenThree.lean `goldenRatio_zpow_ne_three`)
+021 | §5 | great icosahedron does not fit; great dodecahedron and small stellated D float between two sizes | F | S: exact interval ends by ZP
+021 | §5 | great stellated dodecahedron fits at exactly one size; points on D's corners, valleys on I's | F | S: ZP
+021 | §5 | 60 tetrahedra (188/3 − 28√5) + 60 pentagonal pyramids (112/3 − 248√5/15), remainder 0 | F | M: FAN + DISS
+021 | §6 | none of the four stars fits the inner gap | F | S: ZP witnesses
+021 | §6 | the Hecatodihedron fits the inner gap, floats ×1.232 | F | S: exact range by ZP
+021 | §6 | no icosahedral Archimedean-Catalan pair locks | F/W | five non-chiral pairs F, M (ZP); the snub pair is outside ℚ(√5): say "of the five non-chiral pairs" (W)
+021 | §6 | disdyakis triacontahedron in truncated icosidodecahedron: scales 9 − 3√5, 2/15, play √5·φ³/9; decagons in ID's pentagons | F | S: ZP
+021 | §6 | layers cut into 12 + 120 + 50 caps of two kinds, remainder 0 | F | M: DISS
+021 | §6 | nearest pair to a lock: play 62/123 + 137√5/615 ≈ 1.00218 | F | S: ring arithmetic from the exact scales
+021 | §7 | 15 golden rectangles of I·φ³ clear the nest; smallest I around D not enough | F | S: ZP
+021 | §10 | the 60 tetrahedra are exactly φ² × Hafner's volume | F | S: ring identity with Hafner's published value
+
+022 | §2 | H ⊂ s·O (s = 81/8 − 27√5/8, 20 touch); O ⊂ t·H (t = (170 + 2√5)/361, 12 touch); s·t ≈ 1.246 not a power of φ | F | S: ZP insideB/contactCount on DictoNesting/Cycle/St_h.lean, St_o.lean data scaled by s, t; NORM: N(s·t) = 5263380/521284 ≠ ±1 (checked here; s·t = (3375 − 1107√5)/722 also checked)
+022 | §2 | none of six quartet orders closes on a power of φ; tightest gains exactly 9/φ⁴ | F | S: TI, H, O, PD in ℤ[φ]; least scales by ZP; six products; NORM
+022 | Abstract, §2 | all 8,742 tight cycles never return on a power of φ | E | exhaustive exact search (Lean H, not worth it)
+022 | §3, Table 1 | nine-station cycle nests exactly with the listed contacts; closure φ⁹ | L-partial | DictoNesting/Cycle/Steps.lean `id_subset_o`, `id_o_contacts : contactCount oA oB idP = 120`, `o_subset_rti`, `rti_ti_contacts … = 180`, `ti_h_contacts … = 240`, `h_jti_contacts … = 300`, `jti_rt_contacts … = 120` (all match Table 1); missing: Lean goes I ⊂ D′ ⊂ ID and RT ⊂ M ⊂ I·φ³, so "I ⊂ ID loose" and "RT ⊂ I·φ³ loose" are not stated (F, S); φ⁹ from Vol/Ico.lean and Vol/Ip3.lean volumes (ratio = φ⁹ checked; one-line lemma F, S)
+022 | §3 | O and D cross | F | S: ZP insideB = false both ways
+022 | §3 | Hecatogdoecontahedron 182/182, self-dual | L-partial | DictoNesting/PolarPairs/HO.lean, OH.lean (`polar_eq`) give the compound's self-polarity up to scale; counts from Vol/H.lean, Vol/O.lean
+022 | §4 | Antiprism sweep of 840 Conway forms matches neither H nor O | W | outside-software search; report as such
+022 | §5 | twelve-station cycle closes the loose steps (deferred) | L-partial | DictoNesting/Cycle/StepsKS.lean `dp_ks_id` (Keystone closes D′ ⊂ ID), DictoNesting/CycleDS.lean (Dancing Sun closes O ⊂ rTI), Cycle/Steps.lean `rt_subset_m`, `m_subset_ip3`; the Cleo star (not convex) is not in Lean
+
+023 | §1 | DICTO-ICOSA star: 185 regular-faced pieces, no overlaps (no method) | F | M: DISS by orbits
+023 | §1 | 32 inward pyramids never overlap (496 pairs, separating axes, exact) | F | S: separating-plane certificates per orbit pair
+023 | §1, Abstract | edge-2/√5 core loose; first touch at 13.7°, 14.3°, 13.45°, 13.5° | W | numerical rotation test: label
+023 | §2 | Cleo-Icos meet each other only at shell corners and the core only at points (10⁻¹⁶) | F | S: ZP touch certificates
+023 | §2, Abstract | held so, the core cannot turn or shift (sampled) | F | M: first-order rigidity: exact rank of the contact constraint matrix in ℚ(√5); now W: "no motion found in 303 sampled directions"
+023 | §2 | forty Cleo-Icos each locked by neighbours (1,200 samples) | F | M: same rigidity method
+023 | §2 | two icosahedra leave exactly 5 + 2√5 of the hollow empty | F | S: FAN
+023 | §2 | Aetos side edges 0.951057 = the Cleo-Ico's | F | S: = √((5 + √5)/8), already derived in §3: point to it
+023 | §3 | no two of 33 solids overlap; points covered once; 60 contacts whole faces | F | M: DISS (volumes already exact)
+023 | §3 | Cleo-Ico : Sphen : Sphenion = 3 : 2 : 1; antiprism = 4 Cleo-Icos; Aetos = √5 Cleo-Icos | L-partial | DictoNesting/Aristotle44.lean `theorem antonius_eq : volume Antonius = 4 * volume Cleo` (Antonius = this antiprism at edge 2: side triangles 2, |v|, |v| = 1 : 0.951 : 0.951); 3 : 2 : 1 and Aetos F, S (FAN)
+023 | §3 | Sphen and Sphenion are not AXE, CLEO, FUJI, J2 or MS tiles; symmetric groupings all dented | F | S: edge length 1/√3 is not in ℚ(√5) (decides the first part); dents by exact non-convexity witnesses (S)
+023 | §4 | ratio 1 is a new first step vs Dharma's φ²/2 | W | comparison only
+023 | §4 | search of every face-sharing pair for convex unions found three | F | S: union of two convex pieces is convex iff hull volume = sum (FAN on the hull)
+023 | §5 | every fused kind of the 82-piece fusion has a dent | F | S: one exact non-convexity witness per kind
+023 | §5 | Kion: 10 corners, 7 faces | F | S: FAN
+023 | Abstract, §5-6 | both stories (215, 102 pieces) sum to 3350 − 1486√5, remainder 0; hollow 15/2 + 17√5/6 | F | M: FAN sums S; full DISS M
+023 | §5 | corner cone = Cleo-Ico + Kion = 1/2 + √5/10 | F | S
+023 | §5 | no one-to-one pairing of pieces with faces found | W | already marked
+
+024 | §2 | kite angles 117.85/68.62/55.69°; corner degrees; two edge distances so no midsphere | L-partial | DictoNesting/Vol/O.lean fan certificate (face cycles give the corner degrees); angles as exact cosines F, S (angle sum 360° checked)
+024 | §2 | face arrangement = pentakis dodecahedron cut at six-fold corners, dual of L0(D) | F | S: combinatorial isomorphism of face lists, decide
+024 | §3 | 20 hexagon directions contain exactly five inscribed cubes | F | S: finite choice of 8 of 20 directions, decide
+024 | §3 | joints simple cubic; diamond sub-networks on pyrochlore lattices | F | S: integer coordinates
+024 | §3 | voices related by 44.4775° about a three-fold axis | F | S: exact cosine
+024 | Abstract, §4 | overlap-free to radius 10 (2,756 sites, 385 removed, 7,465 close pairs; exact test, choice float) | E/W | exact already (completeness argued); Lean only F, H. W: say the float choice does not affect the exact overlap result
+024 | §4 | minimal symmetric removal at radius 5 = 16 rings, not unique; 72 without symmetry | E | exact clash matrix + integer-program optimality certificate
+024 | §5 | ring squared distances φ², φ⁴, φ⁶, φ⁸ × innermost | F | S
+024 | §5 | removed copies + centre = canonical Fibonacci chain, window [0, W), |h| < 10 | F | M: cut-and-project test by decide; LoopEquality/Fibonacci.lean gives the Sturmian word (`isH_eq_word`)
+024 | §5 | to heights ±45: 54 points, 33 long, 20 short gaps, a factor of the Fibonacci word | F | S: decide against `fibWord` (LoopEquality/Fibonacci.lean)
+024 | §6 | removed copy overlaps ring-mates, kept clears (t < 1.6); tc² = 8/9 + 8√5/45 | F | M: polynomial inequalities in t; tc S
+024 | §6 | 144° ring-mates clear beyond t ≈ 0.701 (float) | F | S: exact threshold root
+024 | Abstract, §6 | no plane lattice point with tc ≤ t < W for |h| < 12.812; first at 12.812, −22.71, 34.77, −44.66 | F | S: bounded search in the ℤ[φ] lattice, decide
+024 | §6 | removal pattern around h = 12.81 (float) | W | marked
+024 | §7 | core copy at 12.81 overlaps exactly one of seven near copies; the rival two more | F | S: ZP overlap witnesses and separations
+024 | §7 | overlap sliver 0.71%; 0.046 to separate | W | marked float
+024 | Abstract, §7 | at the first four departures keeping the core copy is cheaper by one ring | E | exact integer program with certificates
+024 | Abstract, §7, §9 | minimal removal thins the spine to a three-gap chain beyond 12.81 | W | abstract: "at the first four departure points (computed)"; open beyond, as §10 says
+024 | §7 | greedy rule removes 555 instead of 385 | W | report as a run
+024 | §8 | vacancies grow like area; diffraction I/N = 46.6 | W | float, marked
+
+025 | §1 | hull C: 72 corners, 30 hexagons, 20 triangles, volume (−18880 + 9760√5)/2187 | F | S: FAN (vol_fan.py)
+025 | §1 | C is Conway t3jD | F | S: combinatorial isomorphism, decide (or W: cite the Antiprism run)
+025 | Table 1 | S: 48 corners, 50 faces (6/24/12/8), volume (−4064 + 2240√5)/729 | L-partial | DictoNesting/CoreCyc/Vol/CcOcdStella0.lean `theorem volume_eq : volume (sol (nR sA) (bR sB)) = ENNReal.ofReal (ev (-37824, 26880) / 6)` = −4064 + 2240√5 at the module's integer scale (÷ 9³ gives the paper's value), fan certificate 50 faces, 48 corners; face-type split and unit-scale line F, S
+025 | Abstract, Table 1 | fills 151/2 − 267√5/8 ≈ 87.12%; copies meet face to face at all 8 joints | F | S: ring identity from FAN volume and the cell; ZP face match
+025 | Table 1 | pyritohedral, 24 symmetries | F | S: 24 matrices preserve the exact corner set (decide), the others do not
+025 | §2 | seed: 30 pairs at gauge 1, 36 at φ; closes at φ²; gap −69 + 31√5 | F | S: ZP + FAN
+025 | Table 2 | space groups Im-3, Fd-3, Fm-3; sites of symmetry 23 (spglib, float) | W | float symmetry finder on exact data; F, S if wanted (generators as matrices)
+025 | §3 | icosahedra face to face: 84.60%; gap in four kinds of convex piece; 58.2% | F | M: DISS
+025 | §3 | octahedron 9/8 of a cell; tips 1/48; notch 392/2187 − 88√5/1215; fills 96.33%, 91.72% | F | S: FAN + ring arithmetic
+025 | §3 Atom 13 | distance 1.56743, gap 0.31, fill 49.82% … (float) | W | marked
+
+026 | §2 Proposition (i) | T(ID) = RT, T(RT) = GTI, T(GTI) = FPD, T(FPD) = (10/φ⁴)·ID exactly | L | DictoNesting/Chains/Icosidodeca.lean `step0`-`step3` (`theorem step0 : growth (zcorn VolIcosidodeca0.sP) = (ev (2, 0) / ((1 : ℕ) : ℝ)) • sol …`) and `gain_eq` (gain 35 − 15√5 = 10/φ⁴); caveat in the header: that every listed point is a true corner was checked in Python
+026 | §2 Proposition (ii) | each solid lies inside the next | F | S: ZP insideB on Vol/Icosidodeca0-3 data (rescaled)
+026 | §2 (iii), Table 2 | each shell filled by one piece per face, one or two congruence classes, exact volumes | F | M: DISS by face cones; GRAM
+026 | §2 (iv) | the chain is self-polar about radius² 15 − 5√5 | L-partial | DictoNesting/PolarPairs/IdRt.lean `theorem polar_eq : polar stId = (ev (2, -1) / 38988) • stRt` and RtId.lean; GTI ↔ FPD and the common radius² 15 − 5√5: F, S
+026 | §1, Table 2 caption | in every shell each face where two pieces meet is a triangle | F | S: from the DISS data
+026 | Table 1 | GTI = icosahedron cut at 1/(2 + φ) of each edge (sides 1 : φ); FPD flatter than the Catalan pentakis | L-partial | DictoNesting/Sweep.lean `corner_cut_eq_sweep` (corner cut at fraction x = station of the sweep); the value x = 1/(2 + φ) and the FPD comparison F, S
+026 | §5 stage 1 | Cleo star: 82 pieces fill D′, no overlap | F | M: DISS
+026 | §5 stage 2 | tightest ID around D′: D′'s corners at triangle centres; 12 frusta (145 + 37√5)/648 | F | S: ZP touch + FAN (not the cycle's ID: Cycle/Steps.lean `dp_id_contacts = 0` is a larger ID)
+026 | §5 stage 3 | 92-piece cut, no overlap; five-sided Vajra convex, 55/108 + 5√5/36 | F | M: DISS
+026 | §5 | three-sided pyramid is not CLEO (about 2.17 against φ²) | F | S: exact edge-ratio comparison
+026 | §5 | OG fits exactly between ID and RT; pieces, volumes, no overlap | F | M: ZP + DISS
+026 | §7 vs Abstract | twelve OGs packed freely show no symmetry "(float search)", while the abstract says "Every claim is checked exactly" | X | fix the abstract: "every claim except the float packing search of §7 is checked exactly"
+026 | §7 | the OG rule gives KRE, PHE, TPP, DPHP, nesting only as far as TPP | L-partial | the four solids are certified exact solids in DictoNesting/CoreCyc/Kre.lean, Phe.lean, Tpp.lean, Dphp.lean (core cycles of #81); the nesting limit F, S
+026 | §2 "prove" / "proved exactly" (sweep note) | proof is the exact computer check | W | (i) can now cite Lean; (ii)-(iv) say "checked by exact computation" until F lines are done
+
+027 | §1 | any word layer by layer; layer k at x + y + z = 2kR; octahedron above octahedron at h planes | F | M: rational maps per letter; reuse the turn-at-h-plane scheme of DictoStacking/Stacking.lean and Compose.lean (built there for the heptahedron's diamond stackings, not for the OG family)
+027 | Table 1 | OG, OTT, DBT, envelope: centrosymmetric, 120° turn, no layer mirror, mirror = 60° turn, inside octahedron/layer | F | S: symmetry matrices on exact corner sets, decide
+027 | Table 1 | OCD Stella symmetry (float) | F | S: same check on the exact corners of DictoNesting/CoreCyc/Vol/CcOcdStella0.lean
+027 | Abstract, Table 1 | shares of space OG 1025/114 − 145√5/38, OTT 176/3 − 26√5, DBT 493/6 − 73√5/2 | L-partial | OTT and DBT are certified exact solids with `volume_eq` in DictoNesting/CoreCyc/Vol/CcOtt0.lean (38 faces, 24 corners) and CcDbt0.lean (32 faces, 30 corners); share = volume ÷ cell at the paper's scale: F, S; OG F, S
+027 | §3 | DBT stays in its layer, so it fits every stacking; no overlap cc, ch, hc, hh | F | S: ZP DBT ⊂ slab; the fit rule is proved in writing
+027 | Abstract, §3 | envelope overlaps at an h plane by exactly (−88 + 40√5)/81, the two tips | F | S: FAN of the tips
+027 | §3 | OG's caps congruent up to hand (4 left, 4 right) | F | S: GRAM with a reflection
+027 | §6 | Jewel centrosymmetric, three-fold axes, no layer mirror (float) | F/X | F, S exact (028's data); and align with 028, which calls the same check exact (see 028 line 5)
+
+028 | §1 | roof (1 + √5)/192; stella removes (√5 − 1)/192; carved roof 1/96; Jewel 3/16 | F | S: FAN (difference checked: 2/192 = 1/96)
+028 | §1 | each carved roof = four tetrahedra (in roof, miss stella, meet in faces, sum 1/96) | F | S: DISS of 4 pieces
+028 | Abstract, §1 | 38 corners, 60 faces (12 windows in D planes, 48 triangles) | F | S: FAN (Euler: 38 − 96 + 60 = 2 checked)
+028 | §1 | windows are thick Penrose rhombi: side 1/(2φ), diagonal 1/2, 108°/72° | F | S: exact lengths and cos 72° = (√5 − 1)/4
+028 | §1 | symmetry order 24, pyritohedral, no diagonal mirror or four-fold turn | F/X | F, S: decide on matrices; X (label): 027 §6 calls this same check "float" and 028 "exact": make both say exact (jewel_exact.py)
+028 | §2 | odd cell = stella + six carved roofs meeting only in faces, so Jewels and stellas tile 3 : 1 | F | M: DISS of the odd cell (7 pieces) + the written checkerboard argument
+028 | §3 | face-neighbour Jewels share exactly one window; two apart share none | F | S: ZP intersection certificates
+028 | §3 | face counts 228, 288, 396 | F | S: arithmetic from the counted shared windows, decide
+028 | §3 | Jewel-Tetras on all-even cells use every Jewel once | F | S: integer residue check
+028 | Abstract, §3 | Jewel-Octa tiles with loose stellas on exactly 12 lattices of index 12, one up to symmetry | F | S: Hermite normal forms of the index-12 sublattices + residue test, decide
+028 | §3 table | lattice tilings 4, 12, 25 (2, 1, 9 up to symmetry) | F | S: same method
+028 | §3 | Jewel-Rhombi meet on 18 windows; stella sealed | F | S: ZP
+028 | §4 | Hexa 5/4, Hexa-Key 3/4 (8 stellas + 12 double roofs); 24 recesses = roofs; 5 : 3 | F | S: FAN + ZP
+028 | §4 | each Hexa meets 12 neighbours on exactly two whole windows; no roofs overlap | F | S: ZP
+028 | §5 | (111) twin left about 4% uncovered, 4% twice | W | marked
+028 | §6 | 48 window edges on Lalvani's 15 two-fold axes, the other 48 not (float) | F | S: parallelism = zero cross product in ℤ[φ], decide
+
+029 | §1 Dogstar | six roofs entering an odd cell meet only in faces (intersection volume 0) | F | S: ZP separating planes (the written tiling argument rests on this)
+029 | §1 | core's 12 planes give 63 cells; Dogstar = core + 12 pyramids + 24 of 30 wedges + 8 of 20 spikes | F | M: exact sign vectors of the stellation arrangement, decide
+029 | §1 | Dogstar lies wholly inside its cube's stella octangula | F | S: ZP insideB per convex cell (Dogstar's cube and icosahedron are exact in DictoNesting/Frustruus132.lean)
+029 | §2 | six Dogstars of the 1/φ³ Sunstar inside the great star; 24 tips on its surface; tight at exactly 1/φ³ | F | M: ZP over the 63 cells
+029 | §3 | neighbouring dodecahedra touch on exactly one thick rhombus, 108° at the ridge point | F | S: ZP intersection = rhombus (Farkas5 for "this is all of it")
+029 | §3 | dodecahedra two cells apart along an axis do not touch (no support) | F | S: one separating plane with positive gap; until then W
+029 | §3 | Sunstar-Octa meets on 12 rhombi; Sunstar-Rhombi on 18 | F | S: ZP
+029 | §3 | cluster tilings on 4, 12, 25 lattices (cites [2]) | W→F | cite 028 (F, S there)
+029 | §3 | octet pattern; pyrochlore network of Sunstar-Tetras (analogy) | W | say "by analogy with the Jewel"; F, S if checked
+029 | §3 | at most one Dogstar in six inside a Sunstar-Octa (no support) | F | S: finite residue/overlap check; until then W
+029 | §4 | 24 roofs pairwise without overlap; Key's double roofs share a base; each Hexa meets 12 on two rhombi | F | S: ZP
+029 | §5 | lattices share cells and roofs; D minus six tips = Jewel; tip (√5 − 1)/192 inside the neighbour's stella | L-partial | D0 exact with `d0_volume : volume D0 = ENNReal.ofReal (10 + 2 * √5)` (DictoNesting/Frustruus132.lean); Jewel = D0 ∩ half-spaces and the tip F, S
+029 | Point to check 10 | "at most one in six" and "two cells apart do not touch" unsupported | F | S: lines 6 and 10 above
+
+030 | §2 | belt had 10 or 12 rhombi (2,000 directions) | W | sample result, marked
+030 | §3 table | face counts per special direction (body diagonal, five-fold …) | F | S: faces of D + [0, t]u = faces of D plus one parallelogram per silhouette edge; exact silhouette in ℤ[φ], decide
+030 | §4 Fig. 4 | face-diagonal rhombus angles 45/135, 55/125, 69/111 | F | S: exact cosines
+030 | §4 | for any slide length the faces keep their kinds | F | S on paper (Minkowski sum with a segment: face lattice constant for t > 0); Lean M
+030 | §5 Corollary | three caps 12/15/2 (29 faces); four caps 12/18/4 (34) | F | S: exact coordinates, FAN counts
+030 | App. A | triangle/tetrahedron edges not parallel to D's edges (needed for the corollary) | F | S: nonzero cross products in ℤ[φ], decide
+030 | §5 | a turned two-cap belt cannot become triangles (best band off by 0.336) | F | M: state the parameter space, exact optimum; now W: "not found in the search"
+030 | §6 | stretched/capped tetrahedron and octahedron give cuboctahedron, truncated tetrahedron, J7, J3, J15; cube gives box, hexagonal prism, zonohedron | F | S: exact corner matching
+030 | §6 table | icosahedron family face counts | F | S: as line 2
+030 | App. B | void between two dodecahedra: volume φ³ + ½, no overlap | F | S: FAN + ZP (same φ³ + ½ as 031's F7 solid)
+030 | §7, App. B | nets lie flat, no faces overlapping | F/W | 2D exact polygon separation (S) or say "checked numerically"
+030 | §7 | telescoping model extends to about 2.7 edges | W | physical model
+030 | Point to check 8 | face counts, identifications and "It cannot" rest on numpy only | F | S for counts and identifications, M for the impossibility; relabel now
+
+031 | §3 Main theorem | five solids tile by translation, corners in the field, congruent to the classical constructions, Table 1 data (223 exact checks) | F | M: per solid a lattice tiling certificate as GET/Tiling.lean (parallelohedron: translates cover, interiors disjoint) + GRAM
+031 | §3 proof | classical gluings: pieces disjoint, inside, add up | F | S: small DISS
+031 | §3 | shrinking the stretch zone gives the Bain RD; one of 6 zones the regular-hexagon ED; a 60° pair a hexagonal prism | F/W | zonotope generator deletion, exact (S); method not stated: W now
+031 | §3 | perfect point: every face regular or two equilateral triangles | F | S: exact edge lengths
+031 | §4 | Bain third free line: 8 rhombi of 60°, hexagons 135/135/90, volume 2 + 2√2 | F | S: ℤ[√2] arithmetic (Packets/Exact.lean ℤ[√d])
+031 | §4 F7 | free-line angles; both F7 solids C2h, faces, volumes φ² + 2 and φ³ + ½; they tile | F | M: Lemma 1 (written) + exact data; tiling as line 1
+031 | §4 | first two lines icosahedral two-fold axes, third not; "why F7 has exactly two members" | F/W | axes F, S; "this is why" needs the argument written (W)
+031 | §5 Prop. 3(a),(c) | γ = 36°, Cell = 1 gives Bilinski; B ≅ T minus any 2 zones (15 pairs); glued from 2 + 2 rhombohedra in two ways | F | M: zone deletion for 15 pairs by symmetry (S); "in two ways" needs an exhaustive dissection enumeration (M)
+031 | Point to check 3 | Main theorem and Prop. 3(a),(c) listed "Proved here", proof is exact replay | W | relabel "checked by exact computation" until the F lines are done
+
+032 | §3 Main theorem (i)-(iii) | power cells at λ = 3/4: Goliath (20 faces, 12 corners of degree 5, volume 7/2) and David (1/6); 2 + 6 per cell; David meets only Goliaths | F | S: rational Laguerre-cell inequalities of the A15 sites, rational FAN + insideB; the written containment-plus-volume reduction stays
+032 | §3 | λ = 3/4 is a flip (Cr-Cr bonds die, Si-Si born); not a switch point | W/F | cite #53 (own); bond distances are rational inequalities (F, S)
+032 | §4 Cor. 1 | 12 Cr nearest Si(1,1,1) are Goliath + (1,1,1); David + (1,1,1) an empty Cr4 tetrahedron | F | S: rational distances, decide
+032 | Table 1, §5 rock salt | at 4 − 2√3: 6 squares, 12 hexagons, 32 corners, 48 edges, edges 2√3 − 3, volumes 137 − 78√3, 78√3 − 135 | F | S: ℤ[√3] FAN (Packets/Exact.lean ℤ[√d]); counts satisfy Euler (checked)
+032 | §5 zinc blende | λ = 1: capped regular octahedron + regular tetrahedron; edges 2√2, √3; volumes 40/3, 8/3 | F | S: exact coordinates, FAN
+032 | §5 | rock salt pair = RD honeycomb with four-valent corners cut to cubes at the equal-edge cut | F | S: exact cell equality
+032 | §5 | each cap is a quarter of a regular tetrahedron cut from its centre; re-glued octet | F | S: exact DISS
+032 | Table 1 | Weaire-Phelan, octet, CsCl rows "exact in [1, 2]" | L-partial | CsCl pair: DictoNesting/CubicPairings93.lean `theorem volume_pair {μ : ℝ} (h1 : 1 < μ) (h2 : μ < 2)` (|P μ| + |Q μ| = 8); WP and octet rows: cite own papers (W)
+032 | Point to check 5 | rock salt and zinc blende rows "proved exactly here" with exact_pairs.py only; two bare descriptions | F | S: lines 4-7
+
+033 | §3 Theorem | twinned walk stops at −1/8, 5/24, 3/8 with the stated pieces, counts, volumes; "no stop is missed" | F | M: pieces S each (rational FAN); "no stop missed": certify the cell complex constant on each open λ-interval (parametric rational Farkas certificates, Farkas5 pattern)
+033 | §3 | cubic octet walk has no stop between octet and cubes | F | M: same method
+033 | §3 | bonds per piece at each stop | F | S: rational distances, decide
+033 | §4 Counts | Sonsam 19/30/13, Lahdeli 12/18/8, Ian Dury 16/27/13, Blockhead 10/18/10 | L-partial | Lahdeli: DictoNesting/ZT/CoreCyc/Vol/CcLahdeli0.lean (certified exact solid, 8 faces, 12 corners, in the cubic field of DictoZT/ZT.lean, at the equal-volume point); the other three F, S (all four satisfy Euler, checked)
+033 | §4 | Ian Dury has only cube-family angles (35.26°, 54.74°, 90°, 120°, 135°) | F | S: rational normals, exact cosines
+033 | §4 | Sonsam's 9-gon on a mirror plane; Lahdeli = Delilah's twin; each twinned piece has a mirrored cubic twin | F | S: mirror matrices on rational data; Delilah certified in DictoNesting/C2/CoreCyc (CcDelilah0: 8 faces, 6 corners)
+033 | §1 | ratio search: rock salt, zinc blende same two shapes throughout; Laves classical; only twinned octet new | E | exact parametric re-run (or F, M per family as line 1)
+033 | §5 | three keyings pass; K volumes floats | W | marked
+033 | §5 | smaller keys same shapes, larger make knife edges | W | descriptive
+033 | §6 | Sunstar as rock salt's keyed switch point: app solids agree to 10⁻⁷ | F | S: exact comparison (cube ± roofs exact in ℤ[φ])
+033 | §7 | at λ = 3/8 Blockheads touch only Blockheads (no source) | F | S: finite rational check
+033 | Point to check 7 (033 part) | "Proof" is a census run ("no stop is missed") | W | say "by exact census"; F, M line 1
+
+034 | §2 Table 2 | rTI and jtI volumes; volumes grow strictly | L-partial | rTI, jtI certified solids in DictoNesting/Cycle/St_rti.lean, St_jti.lean; their volumes are not yet in DictoNesting/Vol (F, S: vol_fan.py on the same data); strict growth from strict nesting (`rti_not_subset_o` etc.) + a volume monotonicity lemma (S)
+034 | §3 Thm A(i) | Cleo star, RT, M pairwise not similar; only I and I·φ³ similar | L-partial | RT and M already differ in face count: DictoNesting/Vol/Rt.lean (30 faces, 32 corners) vs Vol/Metaxy0.lean (60 faces, 32 corners); Cleo star (not convex) F, S
+034 | Table 4 | pieces of a kind congruent; face counts; parts; sums to the layer; none regular | F | M: DISS by orbits + GRAM
+034 | Table 4 | nearest classical forms (G4 ~ J9 …) | W | descriptive
+034 | §3 | no piece kind similar to another step's kind or a station | F | S: exact similarity invariants (sorted squared edge ratios)
+034 | Corollary A | Cleo = 2I, RT = 81I/φ², M = φ⁸I; ten neat ratios; four golden steps | L-partial | DictoNesting/Vol/Rt.lean and Vol/Ico.lean `volume_eq`: (−14400607680 + 9600405120φ)/6 and (−59261760 + 59261760φ)/6, ratio 162 − 81φ = 81/φ² (checked here; lemma not yet stated); M needs a volume certificate for station m (data in St_m.lean); Cleo star F, S
+034 | Prop. 1 | 23 windows, 11 single-point windows, Dharma D fits nowhere; stations invariant under 120 symmetries | F | M: exact windows by ZP scale bounds; symmetry by decide
+034 | Prop. 1 proof | Cleo star in each face cone is exactly conv(0, F, tipF) | F | S: ZP
+034 | Prop. 2(i) proof | six surviving heights: "tested at 60 digits", no closing triple (point to check 1) | F | M: exact sign certificates for algebraic numbers (root isolation by rational bounds, as DictoZT/ZT.lean `root_mem`); until then W: "checked at 60 digits", drop "exact"
+034 | Prop. 2(ii) | golden polars' apex edges close in no combination (nearest miss 0.51°) | F | S: finite integer combinations; rigorous interval or exact cosine signs; until then W
+034 | Thm B(iv) | dent poles ≈ 37.38° from the hexagon direction | L-partial | 37.38° is the canon angle ε, DehnCanon/Dehn5Angles.lean (cos ε = (√5 + 1)/√(3(10 − 2√5))); identifying the pole angle with ε F, S
+034 | §5 | Tricap placement: corners on the Unborn and the cube; dents inside the icosahedron, pairwise apart | F | S: ZP (the Unborn is exact in DictoNesting/GoldenSplit48.lean)
+034 | Remarks | Tricap polar edges in ratio 1 : tan 72° | F | S: ring identity (tan² 72° = 5 + 2√5)
+
+035 | throughout | every "Precisely (#NN)" statement (#47-#57) | W | survey: cite each; no Lean for #47-#57 yet
+035 | §1 | Polyhedraverse: a slightly irregular truncated octahedron still filled space | W | app play: say so
+035 | §1 | gaps filled with bi- and tridiminished icosahedra | W | app play
+035 | §2 | ball-touching range ends exactly at Pauling's limits | F/W | exact radius-ratio identities (F, S); not in any "Precisely" box: W now (point to check 9)
+
+036 | §2a Locality | every corner within squared distance 11/32 of its site | F | S: rational, per piece type, decide
+036 | §2a | a layer symmetry carries every piece and half onto its pure counterpart 384/384; congruent at 12 weights 768/768 | F | M: rational checks; for all weights a piecewise argument in λ (as 033 line 1); now W: "at 12 weights"
+036 | §4 | 3C stops ±3/8, ±1/4; holes 23√2/96; 2H stop list | F | M: walk events as 033
+036 | §4 | regular pyrochlore tetrahedra are exact pieces only on cubic layers | W | general claim from the 2H run: restrict to "on 2H" or prove (F, M by locality)
+036 | §2 | 4H Janus volumes 0.346, 0.325; 0.339 cubic, 0.332 hexagonal (float division) | F | S: give the exact rationals
+036 | §3 | every corner in exactly two tetrahedra (checked 3C, 2H, 4H, 6H) | F | M: locality window (a corner sees finitely many layers) + 2ᵏ letter cases by decide, as NeighbourRule/Window.lean does for c/h diamond; now W: name the four
+036 | §3 | the two empty holes are exactly the network's open spaces | W | define or drop
+036 | Point to check 7 (036 part) | "Proof" = engine run (384/384); general "every corner" from four stackings | W | lines 2 and 6
+
+037 | §3 Theorem / §5 | s ≥ ½: every piece = pure lower half + pure upper half (1070 Farkas certificates; domination arguments not given) | F/W | F, H: port the rational Farkas certificates (Farkas5 `zfarkas` pattern) and formalise the reduction; W now: write the lateral and vertical domination arguments (point to check 4)
+037 | §3 | weight range contains the whole cubic walk for s ≥ ½ and every stacking's for s ≥ 1 | F | S: inequality between the bisector bounds; write it
+037 | Cor. 2 | s ≥ 1 far halves equal (38 certificates); ½ ≤ s < 1 the c far half is a proper part (interior points, concave cutting function) | F | M: certificates + explicit points
+037 | Cor. 3 | octahedral volumes exactly 4 : 5 : 6 on 5/24 < λ < 3/8 | F/W | F, M: piecewise-polynomial volumes in λ, identity on each piece; W now: argued only near the end of the walk
+037 | §4 map | Swap Rule at every spacing tested (15/16 to ¼), stackings ≤ 6 layers | W | say "at the tested spacings, up to six layers" (partly said)
+037 | Fig. 1 | Ganesha part volumes 0.058005, 0.196269 | F | S: exact values
+037 | §5 Sharpness | halves fail at s = 2/5 and above U(s); 4992/4992 | F | S: one explicit exact counterexample each
+037 | Thm 2 | ¼ ≤ s < ½: V = A(t) + B(t′) (1706 certificates); "the bound ¼ is exact" | F/X | certificates F, H; X: failure shown only at s = 1/5, so "the bound ¼ is exact" is unsupported: say "fails at s = 1/5" or prove failure for all s < ¼ (F, M)
+037 | §5 Range | bounds λ₋ and U from bisector sums, four cases, symbolic, not shown | W | write the four cases (then F, S)
+
+038 | §3 Theorem | four families, stackings ≤ 6 layers: volume fixed by 4 layers (6 for Laves foot); Swap Rule 299/299 | F | M: finite set of words, rational certificates, decide
+038 | Thm (2) | rock salt, CdI₂: rule of halves in full | F | M: polynomial comparison per piece
+038 | Thm (3) | zinc blende: balls 40, second atoms 34 of 43 windows keep halves; 4 of 43 holes fixed mixtures | F | M
+038 | Thm (4) | Laves −11/32 < λ < 17/96: every Laves stacking cut into the same pieces (≤ 6 layers) | F | M; "every" only with the locality lemma of line 5
+038 | §2, §5 | Laves network on every stacking: icosahedral neighbourhoods, squared distances ¼, 11/32, 3/8, next ≥ 31/96; MgCu₂, MgZn₂ | F | M: locality window (neighbours within a bounded distance fixed by finitely many letters) + cases by decide, as NeighbourRule/Window.lean and StackingGeometry.lean do for the c/h diamond stackings
+038 | Abstract, §8, title | "prove, exactly, that the Swap Rule holds … on every stacking"; theorem covers ≤ 6 layers | X | fix: "on every stacking of up to six layers" (or prove the locality lemma, line 5) (point to check 2)
+038 | §4 | the Swap Rule outlasts the halves because each volume is a sum of one share per layer | W | label as explanation, not proof
+
+039 | §3 | 62 patterns (9/17/21/15); largest slices 132/142/144/144 vertices; V/E/F appendix (float hulls, exact face checks) | F | H: one FAN certificate per slice (62, ℤ[φ]); the one-pattern-per-gap lemma is written
+039 | §4 Theorem | exactly twelve of the 62 slice patterns are all triangles | F | M given the slice certificates: face sizes by decide (point to check 6)
+039 | §3 | 1636 four-sided faces, 46 squares, 104 kites with 104 symmetric cells | F | M: same data
+039 | §5 | shadow counts (42/80; 52, 60 + 20; 56, 84 + 12; 44, 72 + 6) | F | M: projected hulls in ℤ[φ]
+039 | §6 Halves | front cells fill the shadow exactly once (projected volumes add up) | F/W | volume equality does not exclude overlap: add pairwise separation (F, H); W now: "projected volumes add up exactly" (point to check 6)
+039 | §6 table | front/back/side-on counts; front piece kinds 7/22/33/20 | F | M
+039 | §6 turnings | 14 moments, 20 patterns; 300/298/294 front cells; accounts for every view | F | M
+039 | §6 Cleo shells | 15 shells; each shell's cells share six edge lengths in perspective | F | M: exact perspective images in ℚ(√5)
+039 | §6 RCP | 16 face-step shells 1, 4, 12, …, 1 | F | S: breadth-first layers of the 600 cells' adjacency graph, decide (600-cell data as DehnHadwiger/DH11Cell600Defs.lean)
+039 | §6 | "in 31 layers of height from a cell" (no support) | F | S: distinct heights of the corners along a cell axis, decide
+039 | §7 | Fallen Humpty non-convex, dihedrals 81.75°-243.20° (from #62) | F | S: exact normals; a reflex edge as non-convexity witness
+039 | Conclusion | "a complete, proved atlas" | W | say "a complete atlas, enumerated by exact computation" until the F lines are done (point to check 6)
+
+ENTRY GROUPS (smallest first; each group = one future Lean entry; L items listed are already in the library and can be cited or reused)
+1. Golden numbers, no geometry (S, a day): 021 tight-cycle ratio not a power of φ; 022 s·t not a power of φ and 9/φ⁴; 003 reciprocity identities;
+   004 gap = (φ⁹ − 12 − φ⁻³)·RT(1); 005 φ²·AXE = 9 AXE + 2 FUJI + 2 CLEO (needs the three volumes); 021 φ⁹ = 38 + 17√5; 034 tan² 72° line.
+   Reuses VacuusResonus/GoldenThree.lean.
+2. Angle identities and independence (S): 006 360° closure; 018 angle relations (already L, Dehn5Angles); 019 rational independence (glue on
+   Dehn8Indep + Dehn5Angles) and the Cleo-Icos ring argument (Packets/Lemma2); 034 Thm B(iv) angle = ε; 007 Mosseri-Sadoc 10.81° bound.
+3. Lattice counts by decide (S): 014 the 183 index-13 sublattices, 8 work, shortest vectors; 015 periodic thirteens and the one-tiling matrix;
+   028 index-12 lattice tilings (4, 12, 25); 012 shared-piece and neighbour counts; 024 five cubes, Fibonacci factor to ±45 (LoopEquality/Fibonacci).
+4. AXE, CLEO, FUJI and the Chain of Karma (M): 005 and 018 shells (DISS), FUJI shape lines, Dehn non-rebuild (on Dehn4Words, Dehn5Fuji,
+   Dehn6Indep, Dehn6Pairs), t1's word for 018 §6, 019 Cleo-Icos/Antonius Dehn (Aristotle44 solids), 023 3 : 2 : 1 (antonius_eq already L).
+5. Golden cycle completion (S-M, extends DictoNesting/Cycle): volumes of rTI, jtI, M in the cycle frame (034), RT = 81I/φ² and φ⁹ closure
+   lemmas (022, 034), "I ⊂ ID" and "RT ⊂ I·φ³" loose contacts (022), H-O compound core/hull (009, 016), H ⊂ s·O and the quartet (022 §2),
+   016 midsphere and plane matching, 010 and 011 radii and triangle shapes (volumes already L: Vol/Metaxy0, Vol/Palin0).
+6. PiTet chain (S-M, extends Chains/Icosidodeca, already L for (i)): nesting (ii), GTI ↔ FPD polarity and radius² 15 − 5√5 (iv), GTI cut
+   fraction via Sweep.lean, shells (iii) by DISS; 026 stages 1-3 of §5.
+7. Jewel, Sunstar, Hexa (M): 028 volumes, windows, symmetry, odd-cell DISS and the 3 : 1 tiling; 008 Hexa/Hexa-Key 5 : 3; 029 roofs, rhombus
+   contacts, 63-cell stellation; 012 cluster facts (uses Frustruus132's D0 and Dogstar data).
+8. OCD Stella and OG family on c/h stackings (M): 025 (S already partly L in CoreCyc/Vol/CcOcdStella0), 027 symmetries, shares (OTT, DBT
+   already certified), DBT fit rule, envelope tips; reuse the turn-at-h-plane scheme of DictoStacking.
+9. Dissection shells of the icosahedral cycles (M-H): 003 Kepler-Poinsot shells, 004 Bodhi kits, 007 Dodeca-13 gaps, 013 Spheres of Dharma,
+   021 inverted shells, 023 Theaetetus stories, 034 Table 4; one DISS framework (pieces by orbit, separating planes, FAN sums) serves all.
+10. Power cells and the weight walks (M-H): 032 Goliath/David (S, rational), 033 Sonsam/Lahdeli stops (Lahdeli solid already L in ZT),
+   036 Janus locality, 037 Swap Rule certificates, 038 crystals and the locality lemma that turns "≤ 6 layers" into "every stacking"
+   (template: NeighbourRule/Window.lean).
+11. Zonohedra and stretched solids (M): 030 face counts and the slide lemma, 031 five translation tilings (template GET/Tiling.lean), Bilinski
+   zone deletions.
+12. 600-cell atlas (H): 039 slices, all-triangle theorem, shadows, RCP shells (600-cell data from DehnHadwiger/DH11Cell600Defs.lean); 005 §7
+   600-cell matches (S) can go first.
