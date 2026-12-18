@@ -1,0 +1,28 @@
+{
+ "dir": "~/k-research/papers/real-materials-4",
+ "out": "v2",
+ "old_line": "Paper #72 · Version 1 · 28 October 2026 ·",
+ "new_line": "Paper #72 · Version 2 · 18 December 2026 ·",
+ "concept_doi": "10.5281/zenodo.23728287",
+ "version": "2",
+ "short_title": "The Hexagonality Law in Real Materials IV",
+ "pdf": "DRAFT-real-materials-4-v2.pdf",
+ "reps": [
+  [
+   "the volumes of four BaRuO<sub>3</sub> polytypes lie on one straight line in h (within 0.2% for the three precisely measured ones)",
+   "the volumes of four BaRuO<sub>3</sub> polytypes lie close to one straight line in h (within 0.2% for the three precisely measured ones, through which the line is fitted; 1% for 6H, whose cell is known to two figures)"
+  ],
+  [
+   "Their volumes per formula unit lie on one straight line:",
+   "Their volumes per formula unit lie close to one straight line, fitted by least squares through the three precisely measured phases (3C, 4H, 9R):"
+  ],
+  [
+   "O1 (1, x = 0).</div>",
+   "O1 (1, x = 0).</div>\n<p><i>Proof.</i> By Theorem (ii) lithium shares a face with a metal octahedron in every O1 and every O2 gap, so it sits only in O3 gaps, at most one site's worth per gap. The O3 gaps are at most the gaps that are not O1, a share 1 − h<sub>gap</sub>. ∎ (Lean 4 with Mathlib, standard axioms only: <code>lithium_bound</code> in the module StackingWords, attached to this version.)</p>"
+  ]
+ ],
+ "vline_before": "<p class=\"prec\"><b>Sources checked</b>",
+ "vline": "<p class=\"prec\"><b>Version 2</b> (18 December 2026) says how the BaRuO<sub>3</sub> line was fitted (least squares through 3C, 4H and 9R; 6H lies 0.97% below it) and adds the written proof of the lithium bound and its Lean proof (module StackingWords, attached).</p>",
+ "box_after": "The ideas and names are DICTO's. Computation and proof with Claude (Anthropic).</div>",
+ "box": "DRAFT of Version 2 (18 December 2026), corrections from the claims sweep of the released papers: (1) the abstract said the four BaRuO3 volumes lie on one straight line; the line is fitted through the three precisely measured phases, and 6H lies 0.97% below it; both are now said, in the abstract and in §3; (2) the lithium bound, listed as “stated here with proofs”, had no written proof; it now has one, and a Lean proof (module StackingWords, standard axioms only, attached at release). DICTO's read ok releases it as a new version of the same record."
+}

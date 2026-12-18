@@ -1,0 +1,32 @@
+{
+ "dir": "~/k-research/papers/real-materials-3",
+ "out": "v2",
+ "old_line": "Paper #71 · Version 1 · 28 October 2026 ·",
+ "new_line": "Paper #71 · Version 2 · 18 December 2026 ·",
+ "concept_doi": "10.5281/zenodo.23726064",
+ "version": "2",
+ "short_title": "The Hexagonality Law in Real Materials III",
+ "pdf": "DRAFT-real-materials-3-v2.pdf",
+ "reps": [
+  [
+   "<tr><td>24R</td><td>8 layers</td><td>ABCBCBCBCABABABABCACACAC</td><td>3/4</td></tr></table>",
+   "<tr><td>24R</td><td>8 layers</td><td>ABCBCBCBCABABABABCACACAC</td><td>3/4</td></tr></table>\n<p>The four hexagonalities are proved in Lean (module StackingWords, theorems <code>hex_10H</code>, <code>hex_18R</code>, <code>hex_14H</code>, <code>hex_24R</code>; standard axioms only; attached to this version).</p>"
+  ],
+  [
+   "giving their 6.0, 5.0, 4.3 and 3.7%",
+   "giving 6, 5, 4.29 and 3.75%, which they print as 6.0, 5.0, 4.3 and 3.7% (Mg<sub>96.3</sub>(Zn,Y)<sub>3.7</sub>, rounded so that the composition adds up to 100)"
+  ],
+  [
+   "about four fifths of a fault's cost is the per-cubic-layer term",
+   "in our fit about four fifths of a fault's cost is the per-cubic-layer term"
+  ],
+  [
+   "The 10H of iron in that set is the same stacking as the magnesium 10H of §3.",
+   "The 10H of iron in that set, written ABC-BC-B-A-CA-C there, is the same stacking as the magnesium 10H of §3 (Lean: <code>iron_10H_eq_mg_10H</code>)."
+  ]
+ ],
+ "vline_before": "<p class=\"prec\"><b>Sources checked</b>",
+ "vline": "<p class=\"prec\"><b>Version 2</b> (18 December 2026) says that the 3.7% of the 24R phase is the authors' rounding of 3.75%, marks the four-fifths share as a result of our fit, and adds the Lean proofs of the four LPSO hexagonalities and of the iron 10H stacking (module StackingWords, attached).</p>",
+ "box_after": "The ideas and names are DICTO's. Computation and proof with Claude (Anthropic).</div>",
+ "box": "DRAFT of Version 2 (18 December 2026), corrections from the claims sweep of the released papers: (1) 15% × (1 − 3/4) is 3.75%; the 3.7% is Abe et al.'s own rounding (Mg96.3(Zn,Y)3.7), now said; (2) “about four fifths of a fault's cost” is a result of our fit of published data, now said; (3) new: the hexagonalities 3/5, 2/3, 5/7, 3/4 and the identity of the iron and magnesium 10H stackings are proved in Lean (module StackingWords, standard axioms only, attached at release). The edge-sharing count 6 − 3h stays “computed, not proved here”. DICTO's read ok releases it as a new version of the same record."
+}

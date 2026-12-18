@@ -1,0 +1,40 @@
+{
+ "dir": "~/k-research/papers/real-materials-5",
+ "out": "v2",
+ "old_line": "Paper #73 · Version 1 · 28 October 2026 ·",
+ "new_line": "Paper #73 · Version 2 · 18 December 2026 ·",
+ "concept_doi": "10.5281/zenodo.23728921",
+ "version": "2",
+ "short_title": "The Hexagonality Law in Real Materials V",
+ "pdf": "DRAFT-real-materials-5-v2.pdf",
+ "reps": [
+  [
+   "This closes the series on real materials.",
+   "This closes the series on real materials (#68, #70–#73); one further study, on magnets (#74), followed."
+  ],
+  [
+   "With this paper the series on real materials (#68, #70–#73) is complete.",
+   "With this paper the series on real materials (#68, #70–#73) is complete; one further study, on magnets (#74), followed."
+  ],
+  [
+   "Both counts were checked from explicit coordinates on 3C, 2H, 4H, 6H, 9R and 15R (tetra_counts.py).",
+   "Both counts were checked from explicit coordinates on 3C, 2H, 4H, 6H, 9R and 15R (tetra_counts.py). The distances of (ii) are proved in Lean for every stacking: theorem <code>letters_across</code> (squared distances 25/3 or 49/3 across a hexagonal plane, 11 or 19 across a cubic one, with the bond squared 3) in the Lean entry heptahedron-diamond-stackings-lean (github.com/DICTOR-Master/heptahedron-diamond-stackings-lean)."
+  ],
+  [
+   "Germanium's 6H and 4H lie within 6% of the law line (4.5 and 7.1 meV per atom against 5.3 and 8.0); silicon's lie 21–24% below it (1.2 and 2.5 against 3.2 and 4.9).",
+   "Germanium's 6H and 4H lie within 6% of the law's full change from 3C to 2H below the line (4.5 and 7.1 meV per atom against 5.3 and 8.0; as a share of the values themselves, 15% and 11%); silicon's lie 21–24% of the full change below it (1.2 and 2.5 against 3.2 and 4.9)."
+  ],
+  [
+   "Diamond sits at the same distance as cobalt and iron in #71.",
+   "Diamond's distance from the law, (|J2| + |J3|)/J1 = 0.15, is not the measure #71 gave for cobalt and iron (|J2/J1| = 0.15 and 0.17); in that measure diamond has |J2/J1| = 0.135, close to theirs."
+  ],
+  [
+   "Near the law one stacking wins clearly; far from it, many compete.",
+   "In these materials, near the law one stacking wins clearly; far from it, many compete."
+  ]
+ ],
+ "vline_before": "<p class=\"prec\"><b>Sources checked</b>",
+ "vline": "<p class=\"prec\"><b>Version 2</b> (18 December 2026) says what the percentages for germanium and silicon are taken of, compares diamond with cobalt and iron in one measure, limits the last sentence of §4 to the materials studied, notes that one further materials study (#74) followed, and cites the Lean proof of the distances in Theorem (ii).</p>",
+ "box_after": "The ideas and names are DICTO's. Computation and proof with Claude (Anthropic).</div>",
+ "box": "DRAFT of Version 2 (18 December 2026), corrections from the claims sweep of the released papers: (1) “within 6%” and “21–24% below” are shares of the law's full change from 3C to 2H; now said (as shares of the values, germanium is 15% and 11% off); (2) “diamond sits at the same distance as cobalt and iron” compared two different measures; now one measure; (3) “near the law one stacking wins” rests on these materials only; now said; (4) the paper closed the series on real materials, but #74 (magnets) followed; now said; (5) new: the distances of Theorem (ii) are cited from the Lean entry heptahedron-diamond-stackings-lean. DICTO's read ok releases it as a new version of the same record."
+}

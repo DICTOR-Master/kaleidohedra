@@ -1,0 +1,32 @@
+{
+ "dir": "~/k-research/papers/random-stackings-faults",
+ "out": "v4",
+ "old_line": "Paper #67 · Version 3 · 28 October 2026 ·",
+ "new_line": "Paper #67 · Version 4 · 18 December 2026 ·",
+ "concept_doi": "10.5281/zenodo.23718636",
+ "version": "4",
+ "short_title": "Random Stackings and Stacking Faults",
+ "pdf": "DRAFT-random-stackings-v4.pdf",
+ "reps": [
+  [
+   "each kind of piece averages exactly",
+   "each kind of piece that obeys the Swap Rule averages exactly"
+  ],
+  [
+   "every kind of piece by exactly",
+   "every kind of piece that obeys the Swap Rule by exactly"
+  ],
+  [
+   "<p><i>Proof.</i> Theorem 1 with the same N and the same end layers: T changes by (Δn<sub>h</sub>)F(h, h) + (Δn<sub>c</sub>)F(c, c) with Δn<sub>c</sub> = −Δn<sub>h</sub>. ∎</p>",
+   "<p><i>Proof.</i> Theorem 1 with the same N and the same end layers: T changes by (Δn<sub>h</sub>)F(h, h) + (Δn<sub>c</sub>)F(c, c) with Δn<sub>c</sub> = −Δn<sub>h</sub>. ∎</p>\n<p><b>Checked in Lean.</b> Both theorems are proved in Lean 4 with Mathlib, using the standard axioms only, in the module StackingWords: <code>run_law</code> gives the exact total over any run of layers, repeating or not (the layer shares F(c, c) and F(h, h) less two end terms, which is Theorem 1's bound), <code>run_fault</code> is Theorem 2, and <code>fault_twin</code>, <code>fault_intrinsic</code>, <code>fault_extrinsic</code>, <code>fault_I1</code>, <code>fault_I2</code>, <code>fault_E</code> count the layers of the six classical faults in the table below. The module is attached to this version.</p>"
+  ],
+  [
+   "(ABACACB, ABABACB, ABCBACB, ABACBACB, ABCBABAB, ABCBCBAB, ABCBCACB, ABCACBAB, ABCABACB)",
+   "(ABACACB, ABABACB, ABCBACB, ABACBACB, ABCBABAB, ABCBCBAB, ABCBCACB, ABCACBAB, ABCABACB; these are all the stackings of seven and eight layers, up to shifts, reversal and mirror: Lean, <code>polytypes_7</code> and <code>polytypes_8</code> in StackingWords)"
+  ]
+ ],
+ "vline_before": "<p class=\"prec\"><b>Version 3</b>",
+ "vline": "<p class=\"prec\"><b>Version 4</b> (18 December 2026) limits Theorems 1 and 2 in the abstract to the pieces that obey the Swap Rule, as the theorems state, and adds the Lean proofs of both theorems, of the fault counts, and of the completeness of the stackings of seven and eight layers (module StackingWords, attached).</p>",
+ "box_after": "The ideas and names are DICTO's. Computation and proof with Claude (Anthropic).</div>",
+ "box": "DRAFT of Version 4 (18 December 2026), corrections from the claims sweep of the released papers: (1) the abstract stated Theorems 1 and 2 for every kind of piece; they are proved for the pieces that obey the Swap Rule, as the theorems say; (2) new: Theorems 1 and 2, the six fault counts and the completeness of the nine stackings of seven and eight layers are proved in Lean (module StackingWords, standard axioms only, attached at release). The Laves tests (390 of 390) and the rock-salt values stay exact computation. DICTO's read ok releases it as a new version of the same record."
+}

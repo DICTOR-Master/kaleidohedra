@@ -1,0 +1,24 @@
+{
+ "dir": "~/k-research/papers/real-polytypes",
+ "out": "v3",
+ "old_line": "Paper #68 · Version 2 · 28 October 2026 ·",
+ "new_line": "Paper #68 · Version 3 · 18 December 2026 ·",
+ "concept_doi": "10.5281/zenodo.23719275",
+ "version": "3",
+ "short_title": "Real Polytypes and the Hexagonality Law",
+ "pdf": "DRAFT-real-polytypes-v3.pdf",
+ "reps": [
+  [
+   "J2 are of the size of J1, a relaxation that ideal geometry does not have.",
+   "J2 are a large fraction of J1 (J2/J1 = 0.31 for germanium; 0.45 and 1.14 for silicon from two data sets that disagree), a relaxation that ideal geometry does not have."
+  ],
+  [
+   "∎</p>",
+   "∎</p>\n<p><b>Checked in Lean.</b> The Proposition is proved in Lean 4 with Mathlib, using the standard axioms only, in the module StackingWords: <code>annni_linear_iff</code> is (i), with the layer-model values of 3C, 6H, 4H and 2H computed from their Hägg signs; <code>annni_faults</code> and <code>annni_fault_ratios</code> are (ii). The module is attached to this version.</p>"
+  ]
+ ],
+ "vline_before": "<p class=\"prec\"><b>Version 2</b>",
+ "vline": "<p class=\"prec\"><b>Version 3</b> (18 December 2026) gives the silicon and germanium coupling ratios in the abstract (J2/J1 = 0.31 for germanium, 0.45 and 1.14 for silicon), in place of “of the size of J1”, and adds the Lean proof of the Proposition (module StackingWords, attached).</p>",
+ "box_after": "The ideas and names are DICTO's. Computation and proof with Claude (Anthropic).</div>",
+ "box": "DRAFT of Version 3 (18 December 2026), corrections from the claims sweep of the released papers: (1) the abstract said the silicon and germanium volume couplings J2 are “of the size of J1”; the table gives J2/J1 = 0.31 (Ge) and 0.45 and 1.14 for the two silicon data sets, which disagree; the abstract now gives the numbers; (2) new: the Proposition, (i) and (ii), is proved in Lean (module StackingWords, standard axioms only, attached at release). The readings of published data are unchanged. DICTO's read ok releases it as a new version of the same record."
+}
