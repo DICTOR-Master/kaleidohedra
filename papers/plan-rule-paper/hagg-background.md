@@ -34,3 +34,12 @@ only; nothing here goes into the paper until checked against the source itself.
 - NEW to check: A. E. Madison, Phys. Solid State 41 (1999) 160–163: coordination sequences of nonequivalent SiC-polytype sites
   computed from theta series (this may be the Springer Θ-series paper already noted).
 - No paper was found that writes shell counts as a function of the Hägg or Zhdanov symbols.
+
+## Independent work (checked 18 Dec 2026)
+- Ryu Keonwoo, github aircloud09/a403005 @945b256 (created 18 Dec 2026 04:53Z): general formula for every diamond-type stacking
+  and every atom, 4 a(n) = 12n^2 - 3(L^2 + R^2) + 8 - w(L)^2 - w(-R)^2 (L = floor(n/2), R = ceil(n/2), w the integer lift of the
+  stacking letters = partial Hägg sums); proves the A403005 recurrence (n >= 11) and the A403291, A403317, A403318 formulas. Builds
+  here (job ryu-lean, FINAL ok): Diamond.coordination, A403005, A403291, A403317, A403318 use only propext, Classical.choice,
+  Quot.sound. He credits James Baker for the sequences and conjectures and the 6H note saiarung27/oeis-a403066 (Zenodo, 14 Dec
+  2026) for the method. Our Hägg sum rule was proved and publicly committed 16 Dec 2026 (k-research 49ca31216). To cite as the
+  first public proof of those formulas (DICTO 18 Dec "1 a"); our corollary derives them from Theorem 1.
