@@ -1,0 +1,93 @@
+{
+ "dir": "~/k-research/papers/2026-11-06-five-in-octet/five-in-octet-v2base",
+ "out": "v3",
+ "old_line": "Paper #99 · Version 2 · 7 November 2026 (Version 1: 6 November 2026) · __DOI__ ·",
+ "new_line": "Paper #99 · Version 3 · 19 December 2026 (Version 2: 7 November 2026; Version 1: 6 November 2026) · __DOI__ ·",
+ "concept_doi": "10.5281/zenodo.24012439",
+ "version": "3",
+ "short_title": "Plato's Five in the Octet",
+ "pdf": "DRAFT-platos-five-v3.pdf",
+ "reps": [
+  [
+   "The plan: put all five Platonic solids into the octet with pieces of the solids themselves between them, nest them in several combinations and at several scales, the supercells from the 120-cell, the 600-cell and the middle slice (his UNITY), filling the gaps with harmonics, waves and golden skin, and the ladder to a universal lattice. Computation,",
+   "The plan, to put all five Platonic solids into the octet with pieces of the solids themselves between them, to nest them in several combinations and at several scales, the supercells from the 120-cell, the 600-cell and the middle slice (his UNITY), filling the gaps with harmonics, waves and golden skin, and the ladder to a universal lattice, is DICTO's idea. Computation,"
+  ],
+  [
+   "Studies: 2026-11-06-five-in-octet, 2026-11-06-nest-supercells, 2026-11-06-approximant-ladder (research branch)<br>",
+   "Studies: 2026-11-06-five-in-octet, 2026-11-06-nest-supercells, 2026-11-06-approximant-ladder (research branch) · Lean proofs (Lean 4 with Mathlib, standard axioms only): platos-five-lean.zip, attached<br>"
+  ],
+  [
+   "the icosahedral seats are the triacontahedral vertices, at least √3 φ² apart, and each carries a nest.",
+   "the icosahedral seats are the triacontahedral vertices, at least √3 φ² apart on the rungs 1/1 to 21/13, and each carries a nest. The nests, inscriptions, chains, gap pieces, supercells and tile counts are proved in Lean."
+  ],
+  [
+   "The octet is periodic (fcc), so the nests are too. Every step was checked in exact arithmetic in Q(√2, √5) (proof/exact_nest.py; all factors and sizes of §§2–3 in proof/exact_audit.py). ∎</p>",
+   "The octet is periodic (fcc), so the nests are too. Every step was checked in exact arithmetic in Q(√2, √5) (proof/exact_nest.py; all factors and sizes of §§2–3 in proof/exact_audit.py) and is proved in Lean, with coordinates in ℤ[φ]: each solid inside the one before with its corners on the outer one's faces, the edges and their factors, and C = O's dual cube (module Five060Chain: factor_I, factor_D, factor_C, factor_T, C_dual, O_D_contacts). ∎</p>"
+  ],
+  [
+   "Exact check proof/exact_loops.py. ∎</p>",
+   "Exact check proof/exact_loops.py; in Lean, Op_eq (O′ = O/3, same orientation) and loop_eq (factor φ/3, same orientation). ∎</p>"
+  ],
+  [
+   "With the truncated tetrahedron U: T ⊃ U 1/3, U ⊃ O 3/2, U ⊃ T 5/3. These give fourteen chains through all five solids, and eighteen through all six with U (data-nest-catalogue*.txt).",
+   "With the truncated tetrahedron U: T ⊃ U 1/3, U ⊃ O 3/2, U ⊃ T 5/3 (on the centres of U's four triangles). These give fourteen chains through all five solids, and eighteen through all six with U (data-nest-catalogue*.txt). In Lean (modules Five060Ins1–3, Five060Pieces): each of the fifteen inscriptions (inside, corners on the outer faces, edge factor, number of contacts) and the counts of fourteen and eighteen chains (chains5, chains6)."
+  ],
+  [
+   "base edge = D's edge, slant edges exactly √3/φ × base)",
+   "base edge = D's edge, slant edges exactly √3/φ × base, sheriff_factor in Lean)"
+  ],
+  [
+   "crossing at right angles; its other four edges equal).",
+   "crossing at right angles; its other four edges equal, and equal to the Sheriff's slant; lonestar in Lean)."
+  ],
+  [
+   "and with each outer nest the mirror image of the central one in their common face, all 13 nests are regular and nested; six outer octahedra are parallel to the central one, six turned by 26.57° (numerical).",
+   "and with each outer nest the mirror image of the central one in their common face, all 13 nests are regular and nested (Lean, modules Five060D13b1–3); each of the twelve outer octahedra shares one axis with the central one and is turned about it by exactly arctan(1/2) = 26.57°."
+  ],
+  [
+   "built with regular tetrahedra, are pairwise disjoint and leave 14.1% of their hull open (numerical)",
+   "built with regular tetrahedra, meet only in their boundaries (all share the corner; each pair is separated by a face plane of one of them, exact) and leave 14.14% of their hull open (exact: the hull has volume (230 + 115√2 − 40√5 − 49√10)/54 and the tetrahedra 5√2/3)"
+  ],
+  [
+   "the caps are disjoint (total volume (5 + √5)/2), and their tips form a regular icosahedron of edge exactly 2/√5 at UNITY's heart, clear of every cap.</p>",
+   "the caps meet only in their boundaries (total volume (5 + √5)/2), and their tips form a regular icosahedron of edge exactly 2/√5 at UNITY's heart, which meets each cap only at its tip (Lean, modules Five060Unity and Five060UnityVol).</p>"
+  ],
+  [
+   "and the wedges and needles lie in the hull of the thirteen. So the cluster's extent in every face direction is exactly 3r, and the largest copy inside the slab |p · n<sub>k</sub>| ≤ r is at scale 1/3. ∎</p>",
+   "and the wedges and needles lie in the hull of the thirteen (their corners are corners of the thirteen). So the cluster's extent in every face direction is exactly 3r, and the largest copy with the same centre and orientation inside the slab |p · n<sub>k</sub>| ≤ r is at scale 1/3. In Lean (Five060D13a): all 260 corners of the cluster at 1/3 lie in the central dodecahedron, five on each face, and 2r/√5 + R &lt; 3r exactly. ∎</p>"
+  ],
+  [
+   "<tr><td>5/3</td><td>body-centred cubic, side 2φ⁵</td><td>754 + 466 = 1220</td><td>16</td><td>0.9969</td></tr>",
+   "<tr><td>5/3</td><td>body-centred cubic, side 2φ⁵</td><td>754 + 466 = 1220</td><td>15</td><td>0.9969</td></tr>"
+  ],
+  [
+   "with nothing else within distance 2 (Q4",
+   "with no other point at distance 2 or less (Q4"
+  ],
+  [
+   "(c) two such seats are never closer than √3 φ² = 4.5346, the prolate rhombohedron's long diagonal, and that distance occurs from 3/2 on.",
+   "(c) on the rungs 1/1 to 21/13, two such seats are never closer than √3 φ² = 4.5346, the prolate rhombohedron's long diagonal, and that distance occurs from 3/2 on."
+  ],
+  [
+   "a finite enumeration on every rung finds none shorter than √3 φ². The seat counts 1, 6, 16 are generic values (expected 1.38, 6.8, 15.8), and the seat share tends to τ⁻⁹ = 0.01316, the known frequency of the triacontahedral vertex (Henley 1986; Baake and Grimm 2012); on 5/3 it is already 0.0131. ∎</p>",
+   "a finite enumeration on each rung from 1/1 to 21/13, for any shift of the window (the box |d<sub>i</sub>| ≤ 4 suffices by a linear bound), finds none shorter than √3 φ²; a proof for every rung is open. The seat counts 1, 6, 15 are generic values (expected 1.38, 6.8, 15.8), and the seat share tends to τ⁻⁹ = 0.01316, the known frequency of the triacontahedral vertex (Henley 1986; Baake and Grimm 2012); on 8/5 it is 136/10 336 = 0.01316 and on 13/8 576/43 784 = 0.01316. ∎</p>"
+  ],
+  [
+   "The tile counts in the table are exact (integer arithmetic from Theorem 3a, script exact_counts.py); the seat counts are those of our window shift,",
+   "The tile counts in the table are exact (integer arithmetic from Theorem 3a, script exact_counts.py) and proved in Lean (module Five060Tiles, with the next rung 21/13: 57 314 + 35 422); the seat counts are those of our window shift, counted exactly (seats_exact.py; 136 on 8/5 and 576 on 13/8),"
+  ],
+  [
+   "New within the sources checked: that the nest's cube is the octahedron's dual cube, and the octet as a lattice",
+   "New within the sources checked: the octet as a lattice"
+  ],
+  [
+   "(Theorem 1); the nest for ever by thirds",
+   "(Theorem 1; that the nest's cube is the octahedron's dual cube follows from the classical inscriptions of §2); the nest for ever by thirds"
+  ]
+ ],
+ "vline_before": "<p class=\"hook\">",
+ "vline": "<p class=\"small\"><b>Version 3 corrects</b> (19 December 2026): on 5/3 the seats per cell are 15, not 16 (exact count); all twelve outer octahedra of the Dodeca-13 are turned by arctan(1/2) about a shared axis, none is parallel; the spacing of seats is proved on the rungs 1/1 to 21/13, not on every rung; the dual cube is not new, being one of the classical inscriptions; U ⊃ T uses the centres of U's triangles; the 600-cell's tetrahedra and UNITY's caps meet in their boundaries, and the heart meets each cap at its tip. The nests, inscriptions, chains, gap pieces, supercells and tile counts are now proved in Lean, and the 14.1% is exact. Theorems 1 and 2 are unchanged.</p>",
+ "box_after": "supplied the proofs of Theorem 3.</div>",
+ "box": "DRAFT of Version 3 (19 December 2026), corrections from the claims sweep: (1) table and Theorem 3 proof: seats on 5/3 = 15, not 16 (exact, seats_exact.py; share 0.0123), 8/5 and 13/8 values filled in (136, 576); (2) §3: “six parallel, six turned by 26.57°” was wrong: all twelve turned by arctan(1/2) (Lean, and the study's own nest13-aligned.json); (3) Theorem 3(c) limited to the rungs checked, 1/1 to 21/13, any shift; (4) §5: dual cube removed from “new” (it is the classical O ⊃ C); (5) §2: U ⊃ T “triangles”; (6) §3: “pairwise disjoint” → meet only in boundaries; 14.1% exact (14.14%); UNITY caps meet in boundaries, heart touches each cap at its tip; (7) Proposition: “largest” scoped to same centre and orientation; wedges and needles by their corners; (8) Lean: 12 modules, 344 theorems, standard axioms (Five060*), cited in place; Lean zip attached; (9) header credit line reworded (“is DICTO's idea”).",
+ "errata_done": []
+}

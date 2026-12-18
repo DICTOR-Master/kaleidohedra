@@ -1,0 +1,33 @@
+{
+ "dir": "~/k-research/papers/2026-11-05-reading-the-voids/voids-v3base",
+ "out": "v4",
+ "old_line": "Paper #96 · version 3 · 5 November 2026 · __DOI__ ·",
+ "new_line": "Paper #96 · Version 4 · 19 December 2026 (Versions 1–3: 5 November 2026) · __DOI__ · Lean proofs (standard axioms only): reading-the-voids-lean.zip, attached ·",
+ "concept_doi": "10.5281/zenodo.23968272",
+ "version": "4",
+ "short_title": "Reading the Voids",
+ "pdf": "DRAFT-reading-the-voids-v4.pdf",
+ "reps": [
+  [
+   "the densest lattice packing of the cut OG, never mapped before;",
+   "the densest lattice packing of the cut OG we found (299 local searches), not mapped in the sources checked;"
+  ],
+  [
+   "<b>Exact certificates.</b> Every kept brick lies wholly inside its room and every pair of bricks is disjoint, checked one by one with solid booleans (the Manifold library, Lalish et al.);",
+   "<b>Certificates.</b> Every kept brick lies wholly inside its room and every pair of bricks is disjoint, checked one by one with solid booleans (the Manifold library, Lalish et al., in floating point, not exact arithmetic);"
+  ],
+  [
+   "Each cosine has degree at most 4, so an angle kπ/n would need φ(n) ≤ 8, n ≤ 30; no such angle matches. ∎</p>",
+   "The hexagon-rim angle θ is not: cos 2θ = p + q√5 with p, q rational, and if θ were a rational multiple of π then 2 cos 2θ would be an algebraic integer, so its minimal polynomial X² − 2pX + (p² − 5q²) would have integer coefficients; but 2p = −28/109. So neither invariant vanishes. (The other two angles are not rational multiples of π either: 2p = 276/109 and 6916/11881.) Proved in Lean (Lean 4 with Mathlib, standard axioms only; module Packets/OGDehn of DICTO's Lean library, attached): og_dehn and cutOG_dehn give both invariants as exact two-term sums over the 180 edges, og_dehn_ne_zero and cutOG_dehn_ne_zero show they are not zero, for every similar copy as well. ∎</p>"
+  ],
+  [
+   "The densest lattice packing of the cut OG (density 0.776244) had never been looked at.",
+   "The densest lattice packing of the cut OG that we found (density 0.776244, the best of 299 local searches in floating point; not proved densest) had not been looked at in the sources checked."
+  ]
+ ],
+ "vline_before": "<p class=\"hook\">",
+ "vline": "<p class=\"small\"><b>Version 4 corrects</b> (19 December 2026) the last step of the proof of Theorem 1, which rested on a finite check that was not shown: it is now a short argument, and the whole theorem is proved in Lean. The brick certificates of §1 are no longer called exact (the solid booleans run in floating point), and the densest lattice packing of the cut OG is now described as the densest one found, by 299 local searches, and as not mapped in the sources checked. No result changes.</p>",
+ "box_after": "Computation, proofs and drafting with Claude (Anthropic).</div>",
+ "box": "DRAFT of Version 4 (19 December 2026), corrections from the claims sweep: (1) Theorem 1, last step: “φ(n) ≤ 8, n ≤ 30; no such angle matches” was an unshown finite check; replaced by the integrality argument (2p = −28/109), and Theorem 1 proved in Lean (Packets/OGDehn: og_dehn, cutOG_dehn, og_dehn_ne_zero, cutOG_dehn_ne_zero, similar copies; standard axioms; negative controls fail as they must); (2) §1 “Exact certificates” → “Certificates”, Manifold booleans in floating point; (3) abstract and §3: “densest lattice packing” = best of 299 local searches (densest-300.log), not proved densest; “never mapped before / had never been looked at” → “not … in the sources checked”; (4) Lean zip attached. The data of Theorem 1 (edge lengths, angles) were rechecked exactly: no errors.",
+ "errata_done": []
+}
