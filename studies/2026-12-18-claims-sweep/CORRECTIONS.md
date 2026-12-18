@@ -13,6 +13,9 @@ only (recompute exactly on the host), W wording only, X plain error. The correct
 The Focus v3 and Fibonacci v3 drafts are held until their triage says whether the library already proves the
 Hexagonality Law / Swap Rule statements they use.
 
+DICTO 18 Dec "1a 2a": a corrected paper is released once its own claims are settled, citing the Lean module; its Palomar
+entry may follow later. The entry groups (smallest first) are shown to DICTO before any Lean work starts.
+
 Two kinds of finding:
 - **A, plain errors:** a wrong number, sign, count or name, or a sentence its own paper contradicts. Fix the text.
 - **B, claim beyond support:** "proved" where the support is a computer check, float run or finite list.
