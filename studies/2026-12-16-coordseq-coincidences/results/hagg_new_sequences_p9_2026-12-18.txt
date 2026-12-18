@@ -1,0 +1,139 @@
+A008264   30 atom kinds in 5 stackings: AB(hh), ABABABAC(chhhhhch), ABABAC(chhhch), ABABACAC(chhhchhh) ... | 1,4,12,25,44,67,96,130,170,214,264,319,380,445,516,592
+A008253    6 atom kinds in 1 stackings: ABC(ccc) | 1,4,12,24,42,64,92,124,162,204,252,304,362,424,492,564
+A403005    8 atom kinds in 2 stackings: ABAC(chch), ABACBABC(chccchcc) | 1,4,12,24,42,66,96,130,170,214,264,318,378,444,516,592
+NEW?       2 atom kinds in 1 stackings: ABABC(chhcc) | 1,4,12,24,43,65,94,129,168,211,260,313,372,435,508,581
+NEW?       2 atom kinds in 1 stackings: ABABC(chhcc) | 1,4,12,25,43,66,94,127,168,211,260,313,372,439,508,582
+NEW?       2 atom kinds in 1 stackings: ABABC(chhcc) | 1,4,12,24,43,65,94,126,165,211,260,313,375,438,508,581
+NEW?       2 atom kinds in 1 stackings: ABABC(chhcc) | 1,4,12,25,43,66,94,127,165,208,260,316,375,439,508,582
+NEW?       2 atom kinds in 1 stackings: ABABC(chhcc) | 1,4,12,24,42,66,96,129,168,211,260,313,372,435,504,582
+A401417    6 atom kinds in 2 stackings: ABABAC(chhhch), ABACBC(chcchc) | 1,4,12,24,43,67,96,130,169,213,264,319,380,445,516,591
+A403291    6 atom kinds in 2 stackings: ABABAC(chhhch), ABACBC(chcchc) | 1,4,12,25,43,66,96,129,169,214,264,319,380,445,516,592
+NEW?       2 atom kinds in 1 stackings: ABABAC(chhhch) | 1,4,12,24,42,66,96,129,168,213,264,319,380,445,516,591
+A403066    4 atom kinds in 1 stackings: ABACBC(chcchc) | 1,4,12,24,42,64,92,127,168,213,264,319,380,445,516,591
+NEW?       2 atom kinds in 1 stackings: ABABABC(chhhhcc) | 1,4,12,24,43,65,94,129,169,212,262,318,378,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABABC(chhhhcc) | 1,4,12,25,43,66,94,128,169,213,262,316,378,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABABC(chhhhcc) | 1,4,12,24,43,65,94,126,166,212,262,315,375,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABABC(chhhhcc) | 1,4,12,25,43,66,94,128,166,210,262,316,375,439,512,589
+NEW?       2 atom kinds in 1 stackings: ABABABC(chhhhcc) | 1,4,12,25,44,67,96,129,168,211,260,316,375,439,512,589
+NEW?       2 atom kinds in 1 stackings: ABABABC(chhhhcc) | 1,4,12,25,44,67,96,129,168,211,260,313,375,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABABC(chhhhcc) | 1,4,12,24,42,66,96,129,168,213,264,318,378,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABCAC(chhcchh) | 1,4,12,25,44,67,96,129,168,211,260,316,378,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABCAC(chhcchh) | 1,4,12,24,43,67,96,129,168,211,262,315,375,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABCAC(chhcchh) | 1,4,12,25,43,66,96,129,168,213,262,316,375,439,512,589
+NEW?       2 atom kinds in 1 stackings: ABABCAC(chhcchh) | 1,4,12,25,43,66,94,128,169,213,262,316,375,439,512,589
+NEW?       2 atom kinds in 1 stackings: ABABCAC(chhcchh) | 1,4,12,24,43,65,94,129,169,212,262,315,375,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABCAC(chhcchh) | 1,4,12,25,43,66,96,129,168,213,262,316,378,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABCAC(chhcchh) | 1,4,12,24,43,67,96,129,168,211,262,318,378,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABACABC(chchccc) | 1,4,12,24,43,65,94,126,166,212,262,318,378,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABACABC(chchccc) | 1,4,12,25,43,66,94,128,166,210,262,316,378,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABACABC(chchccc) | 1,4,12,24,42,64,94,126,166,208,258,315,375,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABACABC(chchccc) | 1,4,12,24,42,66,94,128,166,210,258,312,375,439,512,589
+NEW?       2 atom kinds in 1 stackings: ABACABC(chchccc) | 1,4,12,25,44,67,96,129,168,211,260,313,372,439,512,589
+NEW?       2 atom kinds in 1 stackings: ABACABC(chchccc) | 1,4,12,24,42,66,94,128,169,213,264,318,378,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABACABC(chchccc) | 1,4,12,24,42,64,94,129,169,214,264,318,378,442,512,586
+NEW?       8 atom kinds in 3 stackings: ABABABAC(chhhhhch), ABABACBC(chhhcchc), ABABCBAC(chhchcch) | 1,4,12,24,43,67,96,130,170,214,264,319,379,444,516,592
+NEW?       8 atom kinds in 3 stackings: ABABABAC(chhhhhch), ABABACBC(chhhcchc), ABABCBAC(chhchcch) | 1,4,12,25,43,66,96,130,170,214,264,318,379,445,516,592
+NEW?       8 atom kinds in 3 stackings: ABABABAC(chhhhhch), ABABACBC(chhhcchc), ABABCBAC(chhchcch) | 1,4,12,25,44,67,96,129,168,213,264,319,380,445,516,592
+NEW?       2 atom kinds in 1 stackings: ABABABAC(chhhhhch) | 1,4,12,24,42,66,96,129,168,213,264,318,378,444,516,592
+NEW?       6 atom kinds in 2 stackings: ABABACAC(chhhchhh), ABABACBC(chhhcchc) | 1,4,12,24,43,67,96,129,168,213,264,319,379,444,516,592
+NEW?       6 atom kinds in 2 stackings: ABABACAC(chhhchhh), ABABACBC(chhhcchc) | 1,4,12,25,43,66,96,129,168,213,264,318,379,445,516,592
+A403319    6 atom kinds in 2 stackings: ABABACBC(chhhcchc), ABACBABC(chccchcc) | 1,4,12,24,43,65,94,129,168,213,262,317,379,444,516,592
+A403318    6 atom kinds in 2 stackings: ABABACBC(chhhcchc), ABACBABC(chccchcc) | 1,4,12,25,43,66,94,127,168,211,262,318,379,445,516,592
+NEW?       2 atom kinds in 1 stackings: ABABACBC(chhhcchc) | 1,4,12,24,42,64,92,127,168,211,260,316,378,444,516,592
+NEW?       2 atom kinds in 1 stackings: ABABCABC(chhccccc) | 1,4,12,24,43,65,94,126,165,207,256,308,367,435,504,577
+NEW?       2 atom kinds in 1 stackings: ABABCABC(chhccccc) | 1,4,12,25,43,66,94,127,165,208,256,309,367,430,504,577
+NEW?       2 atom kinds in 1 stackings: ABABCABC(chhccccc) | 1,4,12,24,43,65,94,126,165,207,256,308,367,429,498,577
+NEW?       2 atom kinds in 1 stackings: ABABCABC(chhccccc) | 1,4,12,25,43,66,94,127,165,208,256,309,367,430,498,571
+NEW?       2 atom kinds in 1 stackings: ABABCABC(chhccccc) | 1,4,12,24,42,66,94,127,165,208,256,309,372,435,504,577
+NEW?       2 atom kinds in 1 stackings: ABABCABC(chhccccc) | 1,4,12,24,42,64,94,126,165,207,256,313,372,435,504,577
+NEW?       2 atom kinds in 1 stackings: ABABCABC(chhccccc) | 1,4,12,24,42,64,92,127,165,208,260,313,372,435,504,577
+NEW?       2 atom kinds in 1 stackings: ABABCABC(chhccccc) | 1,4,12,24,42,64,92,124,165,211,260,313,372,435,504,577
+NEW?       2 atom kinds in 1 stackings: ABABCBAC(chhchcch) | 1,4,12,24,42,66,94,127,168,211,262,318,378,444,516,592
+NEW?       2 atom kinds in 1 stackings: ABABCBAC(chhchcch) | 1,4,12,24,42,64,94,129,168,213,262,316,378,444,516,592
+A403317    4 atom kinds in 1 stackings: ABACBABC(chccchcc) | 1,4,12,24,42,64,92,124,162,208,260,316,378,444,516,592
+NEW?       2 atom kinds in 1 stackings: ABABABABC(chhhhhhcc) | 1,4,12,24,43,65,94,129,169,212,262,318,379,443,514,591
+NEW?       2 atom kinds in 1 stackings: ABABABABC(chhhhhhcc) | 1,4,12,25,43,66,94,128,169,213,262,317,379,444,514,589
+NEW?       2 atom kinds in 1 stackings: ABABABABC(chhhhhhcc) | 1,4,12,24,43,65,94,126,166,212,262,315,376,443,514,588
+NEW?       2 atom kinds in 1 stackings: ABABABABC(chhhhhhcc) | 1,4,12,25,43,66,94,128,166,210,262,317,376,441,514,589
+NEW?       2 atom kinds in 1 stackings: ABABABABC(chhhhhhcc) | 1,4,12,25,44,67,96,129,169,212,262,318,378,442,512,589
+NEW?       2 atom kinds in 1 stackings: ABABABABC(chhhhhhcc) | 1,4,12,25,44,67,96,130,169,213,262,316,378,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABABABC(chhhhhhcc) | 1,4,12,25,44,67,96,129,169,212,262,315,375,442,512,586
+NEW?       2 atom kinds in 1 stackings: ABABABABC(chhhhhhcc) | 1,4,12,25,44,67,96,130,169,213,262,316,375,439,512,589
+NEW?       2 atom kinds in 1 stackings: ABABABABC(chhhhhhcc) | 1,4,12,24,42,66,96,129,168,213,264,318,378,444,516,591
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,44,67,96,129,169,212,262,318,378,442,512,589
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,44,67,96,130,169,213,262,316,378,442,512,589
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,24,43,67,96,129,169,212,262,315,375,442,514,588
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,43,66,96,130,169,213,262,316,375,441,514,589
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,44,67,96,130,169,213,262,316,378,442,512,589
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,44,67,96,129,169,212,262,318,378,442,512,586
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,44,67,96,129,168,213,264,318,378,442,512,586
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,44,67,96,129,168,213,264,318,378,442,512,589
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,43,66,94,128,169,213,262,317,376,441,514,589
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,24,43,65,94,129,169,212,262,315,376,443,514,588
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,43,66,96,130,169,213,262,316,378,444,514,589
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,24,43,67,96,129,169,212,262,318,378,442,514,591
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,24,43,67,96,129,168,213,264,318,378,442,514,591
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,43,66,96,129,168,213,264,318,378,444,514,589
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,24,43,65,94,129,169,212,262,318,379,443,514,588
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,43,66,94,128,169,213,262,317,379,444,514,589
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,25,43,66,96,129,168,213,264,318,378,444,514,589
+NEW?       1 atom kinds in 1 stackings: ABABABCAC(chhhhcchh) | 1,4,12,24,43,67,96,129,168,213,264,318,378,442,514,588
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,24,43,65,94,126,166,212,262,318,379,443,514,591
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,25,43,66,94,128,166,210,262,317,379,444,514,589
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,24,43,65,94,126,165,207,258,315,376,443,514,588
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,25,43,66,94,127,165,210,258,313,376,441,514,589
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,25,44,67,96,129,169,212,262,315,375,442,512,589
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,25,44,67,96,130,169,213,262,316,375,439,512,586
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,25,43,66,96,129,169,212,262,315,375,438,508,586
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,24,43,67,96,130,169,213,262,316,375,439,508,585
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,25,44,67,96,130,169,213,262,316,375,439,512,586
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,25,44,67,96,129,169,212,262,315,375,442,512,586
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,24,42,66,94,127,165,210,258,313,376,441,510,585
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,24,42,64,94,126,165,207,258,315,376,439,510,588
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,25,43,66,94,128,166,210,262,317,376,441,514,589
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,24,43,65,94,126,166,212,262,315,376,443,514,591
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,24,42,66,94,128,169,213,262,317,379,444,516,591
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,24,42,64,94,129,169,212,262,318,379,445,516,591
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,24,42,64,94,129,168,213,264,318,379,445,516,591
+NEW?       1 atom kinds in 1 stackings: ABABACABC(chhhchccc) | 1,4,12,24,42,66,94,127,168,213,264,319,379,444,516,591
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,25,44,67,96,130,169,213,262,316,375,439,512,589
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,25,44,67,96,129,169,212,262,315,375,442,512,589
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,24,43,67,96,130,169,213,262,316,378,442,514,588
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,25,43,66,96,129,169,212,262,318,378,444,514,589
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,25,43,66,94,128,166,210,262,317,379,444,514,589
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,24,43,65,94,126,166,212,262,318,379,443,514,588
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,25,43,66,94,127,168,213,264,319,379,444,514,589
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,24,43,65,94,129,168,213,264,318,379,443,514,591
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,24,42,66,96,129,169,212,262,318,378,444,516,591
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,24,42,66,96,130,169,213,262,316,378,444,516,591
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,24,43,65,94,129,169,212,262,315,376,443,514,591
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,25,43,66,94,128,169,213,262,317,376,441,514,589
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,24,42,64,94,126,166,212,262,315,376,439,510,588
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,24,42,66,94,128,166,210,262,317,376,441,510,585
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,25,44,67,96,129,169,212,262,318,378,442,512,586
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,25,44,67,96,130,169,213,262,316,378,442,512,586
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,24,42,66,96,130,169,213,262,316,375,441,510,585
+NEW?       1 atom kinds in 1 stackings: ABABCABAC(chhccchch) | 1,4,12,24,42,66,96,129,169,212,262,315,375,438,510,588
+NEW?       2 atom kinds in 1 stackings: ABABCACBC(chhcchchc) | 1,4,12,24,43,67,96,130,169,213,262,316,378,442,514,591
+NEW?       2 atom kinds in 1 stackings: ABABCACBC(chhcchchc) | 1,4,12,25,43,66,96,129,169,212,262,318,378,444,514,589
+NEW?       2 atom kinds in 1 stackings: ABABCACBC(chhcchchc) | 1,4,12,24,43,65,94,129,168,213,264,318,379,443,514,588
+NEW?       2 atom kinds in 1 stackings: ABABCACBC(chhcchchc) | 1,4,12,25,43,66,94,127,168,213,264,319,379,444,514,589
+NEW?       2 atom kinds in 1 stackings: ABABCACBC(chhcchchc) | 1,4,12,24,43,67,96,129,169,212,262,315,375,442,514,591
+NEW?       2 atom kinds in 1 stackings: ABABCACBC(chhcchchc) | 1,4,12,25,43,66,96,130,169,213,262,316,375,441,514,589
+NEW?       2 atom kinds in 1 stackings: ABABCACBC(chhcchchc) | 1,4,12,24,42,64,94,129,169,212,262,315,376,439,510,588
+NEW?       2 atom kinds in 1 stackings: ABABCACBC(chhcchchc) | 1,4,12,24,42,66,94,128,169,213,262,317,376,441,510,585
+NEW?       2 atom kinds in 1 stackings: ABABCACBC(chhcchchc) | 1,4,12,25,44,67,96,129,168,213,264,318,378,442,512,586
+NEW?       6 atom kinds in 1 stackings: ABABCBCAC(chhchhchh) | 1,4,12,25,44,67,96,129,168,213,264,318,378,442,512,589
+NEW?       6 atom kinds in 1 stackings: ABABCBCAC(chhchhchh) | 1,4,12,24,43,67,96,129,169,212,262,318,378,442,514,588
+NEW?       6 atom kinds in 1 stackings: ABABCBCAC(chhchhchh) | 1,4,12,25,43,66,96,130,169,213,262,316,378,444,514,589
+NEW?       2 atom kinds in 1 stackings: ABACBACBC(chccccchc) | 1,4,12,24,43,67,96,130,169,213,262,316,375,439,508,582
+NEW?       2 atom kinds in 1 stackings: ABACBACBC(chccccchc) | 1,4,12,25,43,66,96,129,169,212,262,315,375,438,508,586
+NEW?       2 atom kinds in 1 stackings: ABACBACBC(chccccchc) | 1,4,12,24,42,64,92,127,165,210,258,313,371,436,510,585
+NEW?       2 atom kinds in 1 stackings: ABACBACBC(chccccchc) | 1,4,12,24,42,64,92,124,165,207,258,310,371,439,510,588
+NEW?       2 atom kinds in 1 stackings: ABACBACBC(chccccchc) | 1,4,12,25,43,66,94,127,165,210,258,313,376,441,514,589
+NEW?       2 atom kinds in 1 stackings: ABACBACBC(chccccchc) | 1,4,12,24,43,65,94,126,165,207,258,315,376,443,514,591
+NEW?       2 atom kinds in 1 stackings: ABACBACBC(chccccchc) | 1,4,12,24,42,66,94,128,166,210,262,317,379,444,516,591
+NEW?       2 atom kinds in 1 stackings: ABACBACBC(chccccchc) | 1,4,12,24,42,64,94,126,166,212,262,318,379,445,516,591
+NEW?       2 atom kinds in 1 stackings: ABACBACBC(chccccchc) | 1,4,12,24,42,64,92,127,168,213,264,319,380,445,516,591
+22 stackings, 316 atom kinds (per period), 137 distinct sequences, 9 known
+FINAL ok
