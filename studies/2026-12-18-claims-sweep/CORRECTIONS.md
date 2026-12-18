@@ -10,8 +10,10 @@ DICTO 18 Dec: "use as opportunity to get everything lean and palomar ready as ap
 version is drafted, each flagged claim is triaged (triage-*.txt): L already proved in the Lean library (cite it), F feasible
 in Lean with standard axioms (prove it, library first, then a Palomar entry by topic, simplest first), E exact computation
 only (recompute exactly on the host), W wording only, X plain error. The corrected version then cites the Lean proofs.
-The Focus v3 and Fibonacci v3 drafts are held until their triage says whether the library already proves the
-Hexagonality Law / Swap Rule statements they use.
+Group 1 (stacking words) is proved: library module StackingWords (18 Dec, standard axioms; the Hexagonality Law and its
+converse, two kinds, faults; polytypes of 2-8 layers complete; LPSO and fault counts; Fibonacci share 1/φ² and the four
+approximants; ANNNI Proposition of #68; lithium bound of #72). At release, attach StackingWords.lean (with a lakefile and
+the Mathlib version) to each new version that cites it. The Focus v3 and Fibonacci v3 now cite it (reading folder, 1812-2045).
 
 DICTO 18 Dec "1a 2a": a corrected paper is released once its own claims are settled, citing the Lean module; its Palomar
 entry may follow later. The entry groups (smallest first) are shown to DICTO before any Lean work starts.
