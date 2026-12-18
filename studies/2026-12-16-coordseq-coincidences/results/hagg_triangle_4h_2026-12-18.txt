@@ -1,0 +1,6 @@
+two ways agree, n < 50: True; bilayer 0 (cubic) outward: [1, 0, 1, 0, 1, 0, 1, 0]; bilayer 1 (hexagonal) outward: [1, 2, 1, 0, 1, 2, 1, 0]
+DATA rows n = 1..12, 232 chars
+1,0,1,1,2,1,0,1,0,1,1,0,1,2,1,0,1,0,1,0,1,1,2,1,0,1,2,1,0,1,0,1,0,1,0,1,1,0,1,2,1,0,1,2,1,0,1,0,1,0,1,0,1,0,1,1,2,1,0,1,2,1,0,1,2,1,0,1,0,1,0,1,0,1,0,1,0,1
+FINAL ok
+formula via A000035 / A007877: True; worksheet program prints the Data: True
+FINAL ok

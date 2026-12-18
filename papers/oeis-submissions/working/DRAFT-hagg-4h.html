@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OEIS Worksheet: DRAFT Hagg sums of 4H</title>
+<meta name="claude:search" content="A copy-and-paste worksheet for one proposed OEIS sequence, the triangle of Hagg sums between the layers of the 4H stacking. Each field of the OEIS submission form has ready texts with Copy buttons and a box to write in; model entries are shown at the end. Single-column form, plain and quiet.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+/* Layout: one column in OEIS form order; each field: what it is, paste-ready choices, your box. */
+:root{--bg:#f6f7f9;--panel:#fff;--fg:#1d232b;--muted:#5a6573;--line:#d9dee5;--accent:#2f5d8a;--code:#eef1f5;--ok:#2e7d4f;--req:#a3461f;--note:#fbf6e8;
+--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#13171c;--panel:#1b2128;--fg:#e4e8ee;--muted:#9aa5b2;--line:#2c343e;--accent:#8db7e0;--code:#222a33;--ok:#6cc08f;--req:#e59a74;--note:#2a2618;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#13171c;--panel:#1b2128;--fg:#e4e8ee;--muted:#9aa5b2;--line:#2c343e;--accent:#8db7e0;--code:#222a33;--ok:#6cc08f;--req:#e59a74;--note:#2a2618;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--sans);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1{font-size:1.5rem;margin:0;text-wrap:balance}h2{font-size:1.1rem;margin:10px 0 0;color:var(--accent)}p{margin:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.lab{font-weight:600;font-size:1.05rem}
+.tag{font:600 .72rem var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;border:1px solid}
+.tag.r{color:var(--req);border-color:var(--req)}.tag.o{color:var(--muted);border-color:var(--line)}
+.what{color:var(--muted)}
+.sub{font:600 .78rem var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.opt{display:flex;gap:8px;align-items:flex-start}
+.n{font:600 .8rem var(--sans);color:var(--muted);padding-top:9px;min-width:1.4em}
+pre{flex:1;min-width:0;margin:0;background:var(--code);border-radius:6px;padding:8px 10px;font:.86rem/1.5 var(--mono);white-space:pre-wrap;word-break:break-word}
+.bg{background:var(--note);border-radius:6px;padding:8px 10px}
+textarea{width:100%;box-sizing:border-box;min-height:3.4em;font:.9rem/1.5 var(--mono);color:var(--fg);background:var(--bg);border:1px dashed var(--line);border-radius:6px;padding:8px}
+button{font:600 .8rem var(--sans);color:var(--accent);background:none;border:1px solid var(--accent);border-radius:6px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+button.ok{color:var(--ok);border-color:var(--ok)}button:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px}summary{cursor:pointer;font-weight:600}
+.status{border-left:3px solid var(--accent);padding-left:12px}
+</style>
+
+<main>
+<header style="display:flex;flex-direction:column;gap:8px">
+<h1>OEIS worksheet (DRAFT, held): Hagg sums between the bilayers of the 4H (ABAC) stacking</h1>
+<p class="status">DRAFT, 18 December 2026; held until the rule paper is released (DICTO, "1 c"). Data computed two independent ways, n &lt; 50; formula and program checked to print the Data; OEIS searched 18 Dec 2026: not found. No A-number yet.</p>
+<p><b>Before submitting:</b> the rule paper has its DOI (Links); a place is free among your 3 open submissions; the OEIS is searched again; the IUCr report's DOI is looked up and opened.</p>
+<p>How to use it: the fields are in the same order as the OEIS submission form. Each field says what it is and whether it is <b>required</b> or <b>optional</b>. Under <b>Ready to paste</b> are complete texts: choose one and press Copy. The box at the bottom of each field is yours to write in. At the end, <b>Copy my entry</b> collects what you wrote.</p>
+</header>
+
+<div class="card"><div class="top"><span class="lab">Name</span><span class="tag r">required</span></div><p class="what">A one-line title. ASCII only on the OEIS (Hagg without the umlaut).</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>Triangle read by rows: T(n,k) is the Hagg sum between bilayers k and n (0 &lt;= k &lt; n) of the 4H (ABAC) stacking of close-packed layers.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>Triangle read by rows: T(n,k) = |S(n) - S(k)|, 0 &lt;= k &lt; n, where S(m) is the sum of the first m Hagg signs of the 4H (ABAC) stacking.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-name" data-label="Name" aria-label="Your Name" placeholder="Your name (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Data</span><span class="tag r">required</span></div><p class="what">Rows n = 1..12, 232 characters with &quot;, &quot;.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>1,0,1,1,2,1,0,1,0,1,1,0,1,2,1,0,1,0,1,0,1,1,2,1,0,1,2,1,0,1,0,1,0,1,0,1,1,0,1,2,1,0,1,2,1,0,1,0,1,0,1,0,1,0,1,1,2,1,0,1,2,1,0,1,2,1,0,1,0,1,0,1,0,1,0,1,0,1</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-data" data-label="Data" aria-label="Your Data" placeholder="Your data (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Offset</span><span class="tag r">required</span></div><p class="what">First row index, then the position of the first term &gt; 1.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>1,5</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-offset" data-label="Offset" aria-label="Your Offset" placeholder="Your offset (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Comments</span><span class="tag o">optional</span></div><p class="what">Yours to write (OEIS policy). The facts to choose from are below; the model entries at the end show the style.</p>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">For you to write in your own words (OEIS policy). Facts, each checked: (1) Close-packed layers sit in three positions A, B, C; the 4H stacking repeats ABAC. Hagg&#x27;s notation (1943) gives each step between neighbouring layers a sign: + if the positions go on A-&gt;B-&gt;C, - otherwise; 4H reads + - - + repeated. (2) The Hagg sum between two layers (your name, 2026) is the size of the sum of the signs between them; T(n,k) is the Hagg sum between bilayers k and n. (3) In the tetrahedral (diamond-type, SiC-type) network on this stacking, an atom&#x27;s coordination sequence depends only on its Hagg sums to the other layers (the Hagg sum rule, your rule paper); the count in a far layer is A008867&#x27;s truncated triangular number. (4) Read outward from one bilayer (k fixed, n = k+1, k+2, ...): the cubic bilayers (k even) give 1, 0, 1, 0, ...; the hexagonal ones (k odd) 1, 2, 1, 0, .... The middle cubic bilayers of 8H give the same 1, 2, 1, 0, ..., which is why their atoms and the 4H hexagonal atoms share the coordination sequence A403005. (5) Over all bilayers, the Hagg sums tell every stacking of period &lt;= 12 apart (a stacking and its upside-down copy counted as one). Checked two ways (running sums of the signs; net cyclic steps read from the letters), n &lt; 50; OEIS searched 18 Dec 2026: not found.</p>
+<textarea id="f-comments" data-label="Comments" aria-label="Your Comments" placeholder="Your comments (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">References</span><span class="tag o">optional</span></div><p class="what">Only works opened and checked. Hagg 1943 itself was not seen: cite the IUCr nomenclature report that presents his notation (read), as a link.</p>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">Planned: the IUCr report (Bailey et al., Acta Cryst. A40 (1984), 499), link with its DOI once looked up and opened.</p>
+<textarea id="f-references" data-label="References" aria-label="Your References" placeholder="Your references (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Links</span><span class="tag o">optional</span></div><p class="what">Added when the rule paper has its DICTO DOI. Until then leave empty.</p>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">Planned: DICTO, The Hagg Sum: A Counting Rule for ..., Zenodo (2026), DOI to come; and the IUCr report above.</p>
+<textarea id="f-links" data-label="Links" aria-label="Your Links" placeholder="Your links (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Formula</span><span class="tag o">optional</span></div><p class="what">Proved: T is |S(n) - S(k)| by definition, and the signs repeat + - - +. Choose one, or both on two lines.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>T(n,k) = |S(n) - S(k)|, where S(m) = Sum_{j=0..m-1} e(j) and e(j) = 1, -1, -1, 1 for j == 0, 1, 2, 3 (mod 4).</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>T(n,k) = A000035(n-k) for even k and A007877(n-k) for odd k.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-formula" data-label="Formula" aria-label="Your Formula" placeholder="Your formula (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Example</span><span class="tag o">optional</span></div><p class="what">Optional; the first rows as a triangle, or one case.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>Triangle begins:
+  1;
+  0, 1;
+  1, 2, 1;
+  0, 1, 0, 1;
+  1, 0, 1, 2, 1;
+  ...</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>T(3,1) = 2: between bilayers 1 and 3 the steps B-&gt;A and A-&gt;C both have sign -, and |-1 - 1| = 2.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-example" data-label="Example" aria-label="Your Example" placeholder="Your example (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Program</span><span class="tag o">optional</span></div><p class="what">Prints the Data. Read the line-by-line note before submitting (OEIS policy: you must understand the program).</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>(Python)
+def hagg(N):  # rows n = 1..N
+    s = [0]
+    for j in range(N): s.append(s[-1] + [1, -1, -1, 1][j % 4])
+    return [abs(s[n] - s[k]) for n in range(1, N + 1) for k in range(n)]
+print(hagg(12))</pre><button type="button" class="cp">Copy</button></div>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">Line by line: [1, -1, -1, 1] are the Hagg signs of the steps A-&gt;B, B-&gt;A, A-&gt;C, C-&gt;A of ABAC (+ when the letters go on A-&gt;B-&gt;C); s is their running sum, s[m] the sum of the first m signs; the Hagg sum between bilayers k and n is the size of the sum of the signs between them, abs(s[n] - s[k]); the last line lists the rows n = 1..12. Checked 18 Dec: prints exactly the Data.</p>
+<textarea id="f-program" data-label="Program" aria-label="Your Program" placeholder="Your program (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Crossrefs</span><span class="tag o">optional</span></div><p class="what">Choose one.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>Cf. A000035, A007877, A008867, A403005, A403317.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>Cf. A403005 (coordination sequence of the hexagonal atoms), A008867, A000035, A007877, A403317.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-xref" data-label="Crossrefs" aria-label="Your Crossrefs" placeholder="Your crossrefs (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Keywords</span><span class="tag r">required</span></div><p class="what">Required.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>nonn,tabl,easy</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>nonn,tabl</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-keyword" data-label="Keywords" aria-label="Your Keywords" placeholder="Your keywords (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Your whole entry</span><button type="button" id="all">Copy my entry</button></div><p class="what">Copies every field you filled in, labelled, in form order. Paste it back to me and I check it field by field.</p></div>
+<h2>Model entries to look at</h2><p class="what">Existing entries of the same kind, in full as the OEIS shows them. The letters mean: %N name, %S data, %F formula, %H links, %o program, %Y crossrefs, %K keywords, %O offset.</p>
+<details><summary>A008867: a triangle read by rows (tabl): how name, offset and example are set out; its numbers are the layer counts of the rule.</summary><pre style="margin-top:8px">%I A008867 #61 Dec 15 2023 23:55:32
+%S A008867 1,3,3,6,7,6,10,12,12,10,15,18,19,18,15,21,25,27,27,25,21,28,33,36,37,
+%T A008867 36,33,28,36,42,46,48,48,46,42,36,45,52,57,60,61,60,57,52,45,55,63,69,
+%U A008867 73,75,75,73,69,63,55,66,75,82,87,90,91,90,87,82,75,66,78,88,96,102,106,108,108,106,102,96,88,78
+%N A008867 Triangle of truncated triangular numbers: k-th term in n-th row is number of dots in hexagon of sides k, n-k, k, n-k, k, n-k.
+%C A008867 Closely related to A109439. The current sequence is made of truncated triangular numbers, the latter gives the full description. Both can help to build a cube with layers perpendicular to the great diagonal. E.g.: 15,18,19,18,15 in A008867 is a truncation of the lesser triangular numbers of 1,3,6,10,15,18,19,18,15,10,6,3,1 in A109439. - M. Dauchez (mdzzdm(AT)yahoo.fr), Sep 02 2005
+%C A008867 The sequence is a triangle read by rows where the n-th row is obtained by multiplying by (1/3)*(n+1)*(2*(n+1)^2+1) the first row of the limit as k approaches infinity of P(n)^k where P(n) is the stochastic matrix associated with a variant of the Ehrenfest model using n balls. The elements of the stochastic matrix P(n) we have considered are given by P(n)[i,j] = n+1-(max(i,j)-min(i,j)), where each row must be normalized using the L1 norm and where i,j belong to the set {0,1,2,...,n}. They are defined as the probabilities of arriving in a state j given the previous state i. In particular the sum of every row of a stochastic matrix must be 1, and so the sum of the terms of the n-th row of this triangle is (1/3)*(n+1)*(2*(n+1)^2+1) (since the limit of a stochastic matrix is again a stochastic matrix). Furthermore, by the properties of Markov chains, we can interpret P(n)^k as the k-step transition matrix of this variant of the Ehrenfest model using n balls. It is important to note that the rows of the limit of the stochastic matrix are identical and since we know the first we know all the others. - _Luca Onnis_, Oct 29 2023
+%D A008867 Paul and Tatjana Ehrenfest, Über zwei bekannte Einwände gegen das Boltzmannsche H-Theorem, Physikalische Zeitschrift, vol. 8 (1907), pp. 311-314.
+%H A008867 Hugo Pfoertner, &lt;a href=&quot;/A008867/b008867.txt&quot;&gt;Table of n, a(n) for n = 2..1226&lt;/a&gt;, rows 1..50, flattened.
+%H A008867 J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (&lt;a href=&quot;http://neilsloane.com/doc/Me220.pdf&quot;&gt;pdf&lt;/a&gt;).
+%H A008867 Luca Onnis, &lt;a href=&quot;/A008867/a008867.gif&quot;&gt;Animation of this variant of the Ehrenfest model using n = 15 balls&lt;/a&gt;.
+%H A008867 Wikipedia, &lt;a href=&quot;https://en.wikipedia.org/wiki/Ehrenfest_model&quot;&gt;Ehrenfest model&lt;/a&gt;.
+%F A008867 T(n,k) = n*(n-3)/2 - k^2 + k*n + 1.
+%e A008867 Triangle begins:
+%e A008867 n = 0:  1;
+%e A008867 n = 1:  3,  3;
+%e A008867 n = 2:  6,  7,  6;
+%e A008867 n = 3: 10, 12, 12, 10;
+%e A008867 n = 4: 15, 18, 19, 18, 15;
+%e A008867 n = 5: 21, 25, 27, 27, 25, 21;
+%e A008867 n = 6: 28, 33, 36, 37, 36, 33, 28;
+%p A008867 T:= (n, k)-&gt; n*(n-3)/2 - k^2+k*n+1:
+%p A008867 seq(seq(T(n,k), k=1..n-1), n=2..14);
+%t A008867 T[n_,k_] := n*(n-3)/2 - k^2 + k*n + 1; Table[T[n,k], {n,3,20}, {k,n,2,-1}] // Flatten (* _Amiram Eldar_, Dec 12 2018 *)
+%Y A008867 Row sums are A005900(n-1).
+%Y A008867 Cf. A109439.
+%K A008867 nonn,tabl,easy
+%O A008867 2,2
+%A A008867 _N. J. A. Sloane_, _J. H. Conway_ and _R. K. Guy_</pre><p><a href="https://oeis.org/A008867" target="_blank" rel="noopener">Open A008867 on the OEIS</a></p></details>
+<details><summary>A007877: the periodic sequence 0, 1, 2, 1: the hexagonal bilayers of 4H read outward.</summary><pre style="margin-top:8px">%I A007877 #120 Aug 04 2025 07:35:16
+%S A007877 0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,0,1,
+%T A007877 2,1,0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,
+%U A007877 0,1,2,1,0,1,2,1,0,1,2,1,0,1,2,1,0
+%N A007877 Period 4 zigzag sequence: repeat [0,1,2,1].
+%C A007877 Euler transform of finite sequence [2,-2,0,1]. - _Michael Somos_, Sep 17 2004
+%C A007877 This is the r = 2 member in the r-family of sequences S_r(n) defined in A092184 where more information can be found.
+%C A007877 a(n+1) is the transform of sqrt(1+2x)/sqrt(1-2x) (A063886) under the Chebyshev transformation A(x) -&gt; (1/(1 + x^2))A(x/(1 + x^2)). See also A084099. - _Paul Barry_, Oct 12 2004
+%C A007877 Multiplicative with a(2) = 2, a(2^e) = 0 if e &gt;= 2, a(p^e) = 1 otherwise. - _David W. Wilson_, Jun 12 2005
+%C A007877 The e.g.f. of 1, 2, 1, 0, 1, 2, 1, 0, ... (shifted left, offset zero) is exp(x) + sin(x).
+%C A007877 Binomial transform is A000749(n+2). - _Wesley Ivan Hurt_, Dec 30 2015
+%C A007877 Decimal expansion of 11/909. - _David A. Corneth_, Dec 12 2016
+%C A007877 Ternary expansion of 1/5. - _J. Conrad_, Aug 14 2017
+%H A007877 P. Liu, &lt;a href=&quot;/A007877/a007877.pdf&quot;&gt;Efficient recognition of integer sequences&lt;/a&gt;, Master&#x27;s Essay, University of Waterloo, Dec. 1994. (Annotated scanned copy)
+%H A007877 &lt;a href=&quot;/index/Ch#Cheby&quot;&gt;Index entries for sequences related to Chebyshev polynomials.&lt;/a&gt;
+%H A007877 &lt;a href=&quot;/index/Rec#order_03&quot;&gt;Index entries for linear recurrences with constant coefficients&lt;/a&gt;, signature (1,-1,1).
+%F A007877 Multiplicative with a(p^e) = 2 if p = 2 and e = 0; 0 if p = 2 and e &gt; 0; 1 if p &gt; 2. - _David W. Wilson_, Aug 01 2001
+%F A007877 a(n) = -Sum_{k=0..n} (-1)^C(k+2, 2) (Offset -1). - _Paul Barry_, Jul 07 2003
+%F A007877 a(n) = 1 - cos(n*Pi/2); a(n) = a(n-1) - a(n-2) + a(n-3) for n&gt;2. - Lee Reeves (leereeves(AT)fastmail.fm), May 10 2004
+%F A007877 a(n) = -a(n-2) + 2, n &gt;= 2, a(0) = 0, a(1) = 1.
+%F A007877 G.f.: x*(1+x)/((1-x)*(1+x^2)) = x*(1+x)/(1-x+x^2-x^3).
+%F A007877 a(n) = 1 - T(n, 0) = 1 - A056594(n) with Chebyshev&#x27;s polynomials T(n, x) of the first kind. Note that T(n, 0) = S(n, 0).
+%F A007877 a(n) = b(n) + b(n-1), n &gt;= 1, with b(n) := A021913(n+1) the partial sums of S(n,0) = U(n,0) = A056594(n) (Chebyshev&#x27;s polynomials evaluated at x=0).
+%F A007877 a(n) = 1 + (1/2){(-1)^[(n-1)/2] - (-1)^[n/2]}. - _Ralf Stephan_, Jun 09 2005
+%F A007877 Non-reduced g.f.: x*(1+x)^2/(1-x^4). - _Jaume Oliver Lafont_, Mar 27 2009
+%F A007877 a(n+1) = (S(n, sqrt(2)))^2, n &gt;= 0, with the Chebyshev S-polynomials A049310. See the W. Lang link under A181878. - _Wolfdieter Lang_, Dec 15 2010
+%F A007877 Dirichlet g.f. (1 + 1/2^s - 2/4^s)*zeta(s). - _R. J. Mathar_, Feb 24 2011
+%F A007877 a(n) = (n mod 4) - (n^3 mod 4) + (n^2 mod 4). - _Gary Detlefs_, Apr 17 2011
+%F A007877 a(n) = (n mod 2) + 2*floor(((n+1) mod 4)/3). - _Gary Detlefs_, Jul 19 2011
+%F A007877 a(n) = sqrt(n^2 mod 8). - _Wesley Ivan Hurt_, Jan 01 2014
+%F A007877 a(n) = (n AND 4*k+2)-(n AND 4*k+1) + 2*floor(((n+2) mod 4)/3), for any k. - _Gary Detlefs_, Jun 08 2014
+%F A007877 a(n) = Sum_{i=1..n} (-1)^floor((i-1)/2). - _Wesley Ivan Hurt_, Dec 26 2015
+%F A007877 a(n) = a(n-4) for n &gt;= 4. - _Wesley Ivan Hurt_, Sep 07 2022
+%F A007877 a(n) = n - 2*floor(n/4) - 2*floor((n+1)/4). - _Ridouane Oudra_, Jan 22 2024
+%F A007877 E.g.f.: exp(x) - cos(x). - _Stefano Spezia_, Aug 04 2025
+%p A007877 A007877:=n-&gt;sqrt(n^2 mod 8); seq(A007877(n), n=0..100); # _Wesley Ivan Hurt_, Jan 01 2014
+%t A007877 f[n_] := Mod[n, 4] - Mod[n^3, 4] + Mod[n^2, 4] (* Or *)
+%t A007877 f[n_] := Mod[n, 2] + 2 Floor[Mod[n + 1, 4]/3] (* Or *)
+%t A007877 f[n_] := Switch[Mod[n, 4], 0, 0, 1, 1, 2, 2, 3, 1]; Array[f, 105, 0] (* _Robert G. Wilson v_, Aug 08 2011 *)
+%t A007877 Table[Sqrt[Mod[n^2,8]], {n,0,100}] (* _Wesley Ivan Hurt_, Jan 01 2014 *)
+%t A007877 LinearRecurrence[{1, -1, 1}, {0, 1, 2}, 80] (* _Vincenzo Librandi_, Dec 27 2015 *)
+%t A007877 PadRight[{},100,{0,1,2,1}] (* _Harvey P. Dale_, Oct 24 2023 *)
+%o A007877 (PARI) a(n)=[0,1,2,1][1+n%4] \\ _Jaume Oliver Lafont_, Mar 27 2009
+%o A007877 (PARI) concat(0, Vec(x*(1+x)/(1-x+x^2-x^3) + O(x^100))) \\ _Altug Alkan_, Dec 29 2015
+%o A007877 (Magma) &amp;cat [[0,1,2,1]^^25]; // _Vincenzo Librandi_, Dec 27 2015
+%o A007877 (Python)
+%o A007877 def A007877(n): return (0,1,2,1)[n&amp;3] # _Chai Wah Wu_, Jan 26 2023
+%Y A007877 Cf. A000749, A021913, A049310, A056594, A063886, A084099, A092184, A181878.
+%Y A007877 Period k zigzag sequences: A000035 (k=2), this sequence (k=4), A260686 (k=6), A266313 (k=8), A271751 (k=10), A271832 (k=12), A279313 (k=14), A279319 (k=16), A158289 (k=18).
+%K A007877 nonn,easy,mult
+%O A007877 0,3
+%A A007877 Christopher Lam Cham Kee (Topher(AT)CyberDude.Com)
+%E A007877 Chebyshev comments from _Wolfdieter Lang_, Sep 10 2004</pre><p><a href="https://oeis.org/A007877" target="_blank" rel="noopener">Open A007877 on the OEIS</a></p></details>
+<details><summary>A403005: your 4H entry: the coordination sequence these sums explain.</summary><pre style="margin-top:8px">%I A403005 #7 Dec 07 2026 09:49:34
+%S A403005 1,4,12,24,42,66,96,130,170,214,264,318,378,444,516,592,674,760,852,
+%T A403005 948,1050,1158,1272,1390,1514,1642,1776,1914,2058,2208,2364,2524,2690,
+%U A403005 2860,3036,3216,3402,3594,3792,3994,4202,4414,4632,4854,5082,5316,5556,5800,6050,6304,6564,6828
+%N A403005 Coordination sequence for the atoms of the hexagonal layers of the 4H (ABAC) stacking of the tetrahedral (diamond-type) network.
+%C A403005 The network: close-packed bilayers stacked ABAC repeated, each atom bonded to the atom straight above or below it in its bilayer and to three atoms of the neighboring bilayer. The atoms of the A bilayers have the lonsdaleite sequence A008264. The closed walks (A002895) and closed non-backtracking walks (A400949) at these atoms are those of diamond, at every length (see the DICTO link, Theorem 1).
+%H A403005 DICTO, &lt;a href=&quot;https://doi.org/10.5281/zenodo.24037664&quot;&gt;Every Site Hears the Same: the Loop Equality Is a Theorem&lt;/a&gt;, Zenodo (2026).
+%F A403005 Empirical: a(n) = 2*a(n-1) - a(n-2) + a(n-8) - 2*a(n-9) + a(n-10) for n &gt;= 11.
+%e A403005 a(5) = 66, between diamond (64) and lonsdaleite (67).
+%o A403005 (Python)
+%o A403005 def coordseq(stack, k0, u0, N):
+%o A403005     # tetrahedral (SiC-type) net on the periodic stacking `stack` of close-packed bilayers.
+%o A403005     # Atom (k,x,y,u): bilayer k, in-plane point (x*a1+y*a2)/3, u = 0 lower / 1 upper atom.
+%o A403005     p = len(stack); L = [&#x27;ABC&#x27;.index(c) for c in stack]
+%o A403005     D = [(1,1), (-2,1), (1,-2)]          # the 3 shortest vectors from a point of A to B
+%o A403005     eps = lambda k: 1 if (L[(k+1)%p]-L[k%p]) % 3 == 1 else -1
+%o A403005     def nbrs(v):
+%o A403005         k, x, y, u = v
+%o A403005         if u: e = eps(k);  return [(k,x,y,0)] + [(k+1,x+e*a,y+e*b,0) for a,b in D]
+%o A403005         e = eps(k-1);      return [(k,x,y,1)] + [(k-1,x-e*a,y-e*b,1) for a,b in D]
+%o A403005     v0 = (k0, L[k0], L[k0], u0); seen = {v0}; front = {v0}; out = [1]
+%o A403005     for _ in range(N):
+%o A403005         front = {w for v in front for w in nbrs(v) if w not in seen}
+%o A403005         seen |= front; out.append(len(front))
+%o A403005     return out
+%o A403005 print(coordseq(&#x27;ABAC&#x27;, 1, 0, 57))
+%Y A403005 Cf. A002895, A008253, A008264, A400949.
+%K A403005 nonn,easy,new
+%O A403005 0,2
+%A A403005 _James Baker_, Nov 30 2026</pre><p><a href="https://oeis.org/A403005" target="_blank" rel="noopener">Open A403005 on the OEIS</a></p></details>
+</main>
+<script>
+function flash(b,t){var o=b.id==='all'?'Copy my entry':'Copy';b.textContent=t;b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1500)}
+function copy(text,b,sel){try{navigator.clipboard.writeText(text).then(function(){flash(b,'Copied')},function(){sel&&sel();b.textContent='Selected'})}catch(e){sel&&sel();b.textContent='Selected'}}
+document.querySelectorAll('button.cp').forEach(function(b){b.addEventListener('click',function(){var p=b.previousElementSibling;copy(p.innerText,b,function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r)})})});
+document.querySelectorAll('textarea').forEach(function(t){try{var v=localStorage.getItem('hagg-4h-'+t.id);if(v)t.value=v}catch(e){}t.addEventListener('input',function(){try{localStorage.setItem('hagg-4h-'+t.id,t.value)}catch(e){}})});
+document.getElementById('all').addEventListener('click',function(){var s=[];document.querySelectorAll('textarea').forEach(function(t){if(t.value.trim())s.push(t.dataset.label+':\n'+t.value.trim())});copy(s.join('\n\n')||'(nothing written yet)',this)});
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script></body></html>
