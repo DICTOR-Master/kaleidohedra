@@ -44,3 +44,11 @@ Two kinds of finding:
 
 ## Kind B
 Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, after kind A.
+
+## Found by the triage (18 Dec)
+- Library (private, in no Palomar entry and cited by no paper): every `scale_eq` in DictoNesting/CoreCyc/*.lean states
+  `x = x` (checked: TiStarCore line 139, and the module README calls it "the scale over the period"). Replace each with a real
+  statement (hull scale after two turns equals the stated number) before any paper cites it.
+- 081 Star Cores: CoreCyc has 30 shapes entering at turns 0/1/2 as 5/21/4; the paper says 29 shapes, 2/22/5. Reconcile.
+- 080 Table 2 "1 + 1/φ": not an error (the source has the superscript; text extraction lost it).
+- 053 vs 056 symmetry: 053 (icosahedral) is right, 056's "pyritohedral" is the error; confirm with an exact symmetry check.
