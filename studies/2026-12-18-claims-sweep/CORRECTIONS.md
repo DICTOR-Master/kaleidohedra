@@ -75,3 +75,12 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - #71 Real Materials III v2: redrafted 2120 with the written + Lean proof of the 6 − 3h edge count (DICTO: "make watertight").
 - #67 v3 released: 10.5281/zenodo.25382603 (study zip cleaned of machine names)
 - #71 v2 released: 10.5281/zenodo.25382634
+
+## Group 2 (golden numbers), Lean module GoldenNumbers (18 Dec, library b3d8a5e; standard axioms; controls pass and fail)
+- #3 Table 3: φ^±4, φ^±2 as a + b√5, products 1 (`reciprocal_pairs`, `phi_inv_*`).
+- #4: exact gap (3√5 − 1)·RT(1), share 31√5 − 69 ≈ 31.8% (`rt_gap`, `rt_gap_share`). Note: the volume ratio is φ⁶, not φ⁹ as the triage line said; the paper's decimals are right. Wording: give the exact forms; drop "though these do not tile it" (no support).
+- #21: φ⁹ = 38 + 17√5; tight ratio and its square no power of φ (`tight_ratio_ne_zpow`, `tight_ratio_root_ne_zpow`).
+- #22: s·t = (3375 − 1107√5)/722, no power of φ; 9/φ⁴ = (63 − 27√5)/2 = (3/φ²)², no power of φ. "None of the six orders" and "8,742 cycles": exact computation (E), not in Lean.
+- #34: tan² 72° = 5 + 2√5.
+- #79/#80: t = 1/(1 + √2φ), 1/(1 + √2/φ) are roots of z⁴ − 8z³ + 4z − 1; the cut x = (1 − t)/2 is a root of 4z⁴ + 8z³ − 18z² + 8z − 1 (#79 §9 correction). Not yet in Lean: irreducibility (degree 4), 080 rank-6 modules, field witness.
+- Papers wait for their other groups before a new version (one version per paper): #3 (7, 14), #4 (14), #21 (14), #22 (7), #34 (3, 7), #79 (8); #80 needs the rest of its group-2 items (irreducibility, rank 6, field witness).
