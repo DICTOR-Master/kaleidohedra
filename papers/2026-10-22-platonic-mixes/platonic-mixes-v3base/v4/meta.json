@@ -1,0 +1,69 @@
+{
+ "title": "Every Mix of the Platonic Solids Fills Space",
+ "publication_date": "2026-12-19",
+ "description": "<p><b>Main theorem.</b> Every non-empty set of the five Platonic solids D, I, C, T, O (the letters of DICTO), all of edge 1, fills space using exactly those solids together with connectors from one kit of seven: the half octahedron P, the tetrahedron's face pyramid Q, the same pyramid Q′ at size φ²/√2, DICTO's Admiral Caps A, the Dogstar S, and a cube of edge φ with one of Euclid's roofs taken away (X) or added (Y). Tiles need not meet face to face. The proof stacks flat slabs, one for each solid's world.</p><p>Corollaries: the cube alone and the octet need no connector, while every mix with D or I, and T alone, O alone, C + T and C + O, need one; cubes, tetrahedra and octahedra fill space together with no connector, never face to face (Theorem 2); the six Admiral Caps of one icosahedron and one Dogstar have the same volume, φ/2.</p><p>Version 4 proves in Lean (Lean 4 with Mathlib, standard axioms only, attached) every volume of the kit, which pieces are convex, the icosahedron's octahedron decomposition and both halves of Corollary 1; it recomputes the connector table exactly (all 31 rows agree) and adds the proof of Lemma 2. No result changes.</p><p>The idea, to connect all the Platonic solids in any combination, is DICTO's, as are the Admiral Caps. Computation and proofs with Claude (Anthropic). Licence CC BY-SA 4.0. More at <a href=\"https://dictospheres.com\">dictospheres.com</a>.</p>",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "keywords": [
+  "DICTO",
+  "Platonic solids",
+  "space-filling",
+  "tiling",
+  "dodecahedron",
+  "icosahedron",
+  "octet",
+  "Dogstar",
+  "Admiral Caps",
+  "golden ratio"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23529497",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23497702",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23284390",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/PhysRevE.86.041141",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1073/pnas.1105594108",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ],
+ "version": "4",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "imprint_publisher": "Zenodo",
+ "communities": [
+  {
+   "identifier": "dicto"
+  }
+ ],
+ "notes": "Version 2 (22 October 2026): rewords the credit line (\"The question … by combining the earlier work, is DICTO's idea\" is now \"The idea … by building on the earlier work, is DICTO's\"), widens the prior-art search (Gabbrielli, Jiao and Torquato 2012 already show the cases of one or two solids in Corollary 1; Conway, Jiao and Torquato 2011; Kepler 1619) and adds the table of library sources searched; the mathematics is unchanged. Version 1: 22 October 2026. #47 in DICTO's numbering (dictospheres.com). Scripts and checks attached as a zip of studies/2026-10-22-platonic-mix-step1 (research branch, commit cea1e4a).",
+ "upload_type": "publication",
+ "publication_type": "preprint"
+}

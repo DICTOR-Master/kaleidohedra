@@ -1,0 +1,65 @@
+{
+ "dir": "~/k-research/papers/2026-10-22-platonic-mixes/platonic-mixes-v3base",
+ "out": "v4",
+ "old_line": "Version 3 · 6 November 2026 (Version 2: 22 October 2026; Version 1: 22 October 2026) · __DOI__ ·",
+ "new_line": "Paper #47 · Version 4 · 19 December 2026 (Version 3: 6 November 2026; Versions 2 and 1: 22 October 2026) · __DOI__ ·",
+ "concept_doi": "10.5281/zenodo.23551326",
+ "version": "4",
+ "short_title": "Every Mix of the Platonic Solids Fills Space",
+ "pdf": "DRAFT-every-mix-v4.pdf",
+ "reps": [
+  [
+   "(research branch, commit cea1e4a; also attached to this record)<br>",
+   "(research branch, commit cea1e4a; also attached to this record) · Lean proofs (Lean 4 with Mathlib, standard axioms only): platonic-mixes-lean.zip, attached<br>"
+  ],
+  [
+   "no connector (Theorem 2, new), but never face to face;",
+   "no connector (Theorem 2, new within the sources checked), but never face to face;"
+  ],
+  [
+   "A, S and X are not. Volumes from volumes.py, closed forms checked against direct computation.</p>",
+   "A, S and X are not. All of this is proved in Lean from exact corners in ℤ[φ] (module DictoNesting/Vol/Mix057, attached): every volume by a fan certificate (roof_volume, X_volume, Y_volume, dogstar_volume, cap_volume, P_volume, Q_volume, Q'_volume), the convexity of P, Q, Q′ and Y, and that A, S and X are not convex, each by two of its points whose midpoint lies outside it (cap_not_convex, dogstar_not_convex, X_not_convex).</p>"
+  ],
+  [
+   "<p><b>Lemma 2 (cube slab).</b> Edge-1 cubes tile any slab of integer thickness between planes parallel to a face. ∎</p>",
+   "<p><b>Lemma 2 (cube slab).</b> Edge-1 cubes tile any slab of integer thickness between planes parallel to a face.</p>\n<p><i>Proof.</i> The cubes [0, 1]³ + v with v in ℤ³ tile space: each point x lies in ⌊x⌋ + [0, 1]³, and two cubes with v ≠ v′ differ by at least 1 in some coordinate, so their interiors are disjoint. Those with k ≤ v<sub>z</sub> &lt; m tile the slab k ≤ z ≤ m. ∎</p>"
+  ],
+  [
+   "each layer made of whole tetrahedra and octahedra. ∎</p>",
+   "each layer made of whole tetrahedra and octahedra. In Lean (octa_decomp): the icosahedron and the twelve tetrahedra of the six caps lie in the octahedron, meet pairwise only in sets of volume zero, and fill it up to a set of volume zero. ∎</p>"
+  ],
+  [
+   "(log mixes3.log; steps 1 and 2 in mixes.py and mixes2.py). volumes.py checks the volumes of Table 1.</p>",
+   "(log mixes3.log; steps 1 and 2 in mixes.py and mixes2.py). The connector table of Appendix A was recomputed exactly: in one period of each slab the exact volumes of its pieces add up to the period's volume (dodecahedron slab: one D, one S, two X and two Y, 6φ³; cube slab: 1; octet slab: √2; icosahedron slab: one I, six A and eight Q′, 9/4 + √5), and all 31 rows agree with the table.</p>"
+  ],
+  [
+   "for the other four).",
+   "for the other four). Proved in Lean (module PlatonicFill, attached), for similar copies of any sizes, tiles not necessarily face to face, together with any convex pieces whose dihedral angles are rational multiples of π: aristotle_error (T alone), octa_alone (O alone), cube_tetra_no_tetra (C + T), cube_octa_no_octa (C + O) and platonic_mix (no tile is a D or an I); there the angles are written with π, arctan φ, arccos(1/√6) and arccos √(2/3), and the counting map is a weight that adds up to at most 2 round each edge. The first half is proved there too: cube_tiling and octet_tiling."
+  ],
+  [
+   "<p>DICTO proposed the question and suggested bridges:",
+   "<p>The question is DICTO's idea, and so are the bridges:"
+  ],
+  [
+   "<li><b>Proved here:</b> the main theorem with Lemmas 1–5, and Corollaries 1–3.</li>",
+   "<li><b>Proved here:</b> the main theorem with Lemmas 1–5, and Corollaries 1–3. Proved in Lean (attached): the volumes and convexity facts of Table 1, the decomposition of Lemma 4, and both halves of Corollary 1.</li>"
+  ],
+  [
+   "<li><b>Checked by computer:</b> all 31 stacks (random points, signed convex parts) and the volumes of Table 1.</li>",
+   "<li><b>Checked by computer:</b> all 31 stacks (random points, signed convex parts). Recomputed exactly: the connector table of Appendix A.</li>"
+  ],
+  [
+   "(Figures 1–4). Python 3 with numpy and scipy.</p>",
+   "(Figures 1–4). Python 3 with numpy and scipy. Lean (platonic-mixes-lean.zip): PlatonicFill/Positive.lean, Fill.lean and Mixes.lean (Corollary 1), DictoNesting/Vol/Mix057.lean (Table 1, Lemma 4), with the parts of DICTO's Lean library they use; build with lake build.</p>"
+  ],
+  [
+   "<p>The connectors used by the stack of the proof, mix by mix (mixes3.log). A mix of one solid also fills space without slab faces: the tetrahedron with P, the octahedron with Q, the dodecahedron with S, the icosahedron with A and Q′.</p>",
+   "<p>The connectors used by the stack of the proof, mix by mix (mixes3.log; recomputed exactly, §2). A mix of one solid also fills space without slab faces: the tetrahedron with P (the octet with every octahedron cut into two P), the octahedron with Q (the octet with every tetrahedron cut into its four Q), the dodecahedron with S (Hart's tiling [4], exact in #42 [5]), the icosahedron with A and Q′ (the octet of edge L, each octahedron an icosahedron with six A and each tetrahedron four Q′).</p>"
+  ]
+ ],
+ "vline_before": "Version 3 answers open question 1",
+ "vline": "<b>Version 4 corrects</b> (19 December 2026) the support stated for Table 1: its check of the volumes partly reused the closed forms, and the caps were never tested on their own; every volume, the convexity of P, Q, Q′ and Y and the non-convexity of A, S and X are now proved in Lean, as are the decomposition of Lemma 4 and both halves of Corollary 1. It adds the proof of Lemma 2, says how each one-solid filling of Appendix A is built, gives the exact recomputation of the connector table (all 31 rows agree), and says “new within the sources checked” for Theorem 2. No result changes.<br>",
+ "box_after": "computation, proofs and drafting with Claude (Anthropic).",
+ "box": "DRAFT of Version 4 (19 December 2026), corrections from the claims sweep: (1) Table 1 said “closed forms checked against direct computation”, but volumes.py reused the closed forms for Q, Q′ and A and tested no cap on its own: all volumes, convexity and non-convexity now proved in Lean (Mix057); (2) Lemma 4: octa_decomp in Lean; (3) Corollary 1 now cites its Lean theorems, including the first half (cube_tiling, octet_tiling, new) and C + T, C + O (packaged, new); (4) Lemma 2 gets its proof; (5) Appendix A: how each one-solid filling is built; connector table recomputed exactly, 0 differences; (6) header: Theorem 2 “new within the sources checked”; (7) §5 “DICTO proposed” reworded; (8) the study zip (cleaned) and the Lean zip go with the record (Version 3's record held the PDF only although the header says the scripts are attached).",
+ "errata_done": []
+}
