@@ -1,0 +1,93 @@
+AUDIT OF UNPROVED CLAIMS: papers 097 to 105 (100, 101 and 103 skipped: book-length, separate pass)
+(I read all six files in full. Where I say "verified" or "wrong", I redid the arithmetic myself.)
+
+097  The Global Web of Bonds: How Bonds Hand Over Across Crystal Networks  (10.5281/zenodo.24409074)
+EXACT-COMPUTED | Main Thm, App. B | every walk of the census hands bonds over as stated: 648 checks (543+41+47+12+5) plus 417 in §6, 1065 in all | exact rational walk by program; no written proof of the full census | yes ("Proof (computer-assisted, exact)")
+EXACT-COMPUTED | Thm E (zinc blende part) | the zinc blende case of Theorem E | "exact finite check" | yes
+UNCLEAR | Prop D | τA + τB ≤ 0 | hand proof covers only the case where the gap interval meets the range; the edge cases hold but are not argued | partly
+UNCLEAR | Thm C | proof is two lines; the step from the circuit sum to the flip value is stated, not shown | hand proof (brief) | no
+UNCLEAR | Cor. 3, Figs 2-3, heading | ±(2√2−2), 1−√3, ±(2√2−1), 4−2√3 are "stops" that "the census finds" | every stop and flip of the walk is rational; these are equal-edge points inside intervals, found by solving, not by the walk | no
+UNCLEAR | Cor. 6 | (0,1) is "the corner" of the region | the region is the rectangle with corners (±2, ±1); (0,1) is the midpoint of its edge μ = 1 | no
+NEW | §8 | Prop 1, Thm B(3), Thm E, Prop D and the full walks not found in the sources read | library and web search listed | yes
+Proved by hand (checked): Prop 1, Thms A, B, Thm E(i) for CsCl, Cor. F, Cor. H. Verified: fluorite circuit (S₀ = −1/8, S_A = 1), every flip ratio incl. hcp −11/24, the d² list, C15/A15 distances, CsCl face areas (1+λ)²/2 and (√3/4)(3−λ²), Tables 4-5 τ sums, App. C face counts.
+Counts: EXACT-COMPUTED 2, UNCLEAR 4, NEW 1
+
+098  DICTO 1:2 Truncated Octahedron: The 4D Vacuus of the Permutohedron  (10.5281/zenodo.24142706)
+EXACT-COMPUTED | Thm 1 | the shapes of the 65 slices (20+30+10+5) | exact slicing by program; the count is proved by hand, the shape list is not | partly
+EXACT-COMPUTED | Thm 2b | the slice-table formula | hand proof plus a computer check to 21 values | yes
+UNCLEAR | §5 | the 1:2 and the 2:1 are "mirror images of each other in proportion" | both solids are achiral and not congruent; the 2:1 just has the reversed ratio, so "mirror images" is misleading | no
+NEW | §9 | the 65 slices, the heart, Thm 2b, and N(n) (not in the OEIS) | OEIS and library search | yes
+Verified: the normal formula and both orthogonality checks; the four table normals; 90 squares and 60 hexagons; Euler numbers of the slices; Thm 2 (hexagon of radius 2√2) and Lemma 2a; N(n) = 3, 15, 65, 225, 770, 2443, 7761 for n = 3..9 and its closed form; Thm 4 (x = (q−p)/(2p), τ³ = 2τ+1); shells x = 1/(n−3); the 15 cards (3·4 + 12·2 = 36); Mahonian rows sum to 120; Eulerian 1, 26, 66, 26, 1.
+Counts: EXACT-COMPUTED 2, UNCLEAR 1, NEW 1
+
+099  DICTO Kyushindo Cores  (10.5281/zenodo.24153218)
+UNCLEAR | §8 ribbons | "parallel sides of squared length (38367+17019√5)/13448 and (6615+2925√5)/3362 (≈ 2.3839 and 1.9781)" | the decimals are the lengths; the squared values are ≈ 5.6828 and 3.9130 | no (plain error)
+UNCLEAR | §7, Table 7 and Table 9 captions, Data | "down 5 to down 10 are built exactly; of down 11 only the exact points"; "beat 12 has not been computed"; "Not computed for k ≥ 9"; "down 12 still building" | contradicted by Thm 5 and Table 10 (v3): D0..D14 built in ℚ(√5), tmin exact for k ≤ 13, certified to k = 40 | no (stale text)
+EXACT-COMPUTED | Thm 5, Table 10 | tmin values and the containment bound to k = 40 | exact build to k ≤ 13, certified interval computation to 40 | yes
+FLOAT | Table 9 | hull face kinds of down 5..11 | float tests | yes ("not yet proved exactly")
+OBSERVED | Prop 6 / Conj. 1 | the limit shape and its tmin | open | yes
+UNCLEAR | §8 | "the nine solids" | 8 distinct boundaries, 9 only if the TQP of Table 5 is counted | no
+UNCLEAR | Thm 5 | (R/H)² uses H, which is not defined | - | no
+Verified: 15−6√5 < φ (841 < 845); c² = (5+2√5)/15; Möbius triangle sides; Thm 4 moment (1−3m²)/(9m) and Cor. 7 (m ≥ 1/3); c = 35−15√5, ρ² = 15−5√5; tower counts 186 and 184; Aktis shares incl. (65−3√5)/110 and the hexagon pyramid (−2+2√5)/81; Oktaktis inradius² (6−2√5)/27; Tables 1, 2, 3, 4a, 4b, 5, 7, 8, 9 (Euler checks), Table 10 face counts.
+Counts: EXACT-COMPUTED 1, FLOAT 1, OBSERVED 1, UNCLEAR 4
+
+102  Every Site Hears the Same: the Loop Equality Is a Theorem  (10.5281/zenodo.24241321)
+UNCLEAR | Abstract | "Theorem 1 and its explicit count are also verified formally" | Lean proves Thm 1 (loop_equality, loop_count_eq, W_closed; 11 modules, no sorry, no native_decide); the Ihara–Bass series for all m is checked only for m ≤ 12 and is not in Lean; Bala's identity, the Fibonacci letters and Cors 2-3 are not formalised | partly
+EXACT-COMPUTED | Thm 5 | the half-count tables | exact finite tables (halves.py) | yes
+EXACT-COMPUTED | §6 | length-22 and 24 lines | "identities checked ..., not theorems" | yes
+EXACT-COMPUTED | §7 | Nagle coefficients | computed on 11 stackings | yes
+FLOAT | §8 | King / Guttman / shortest-path ring statistics | computation | yes
+Proved: Thm 1 (hand and Lean), Thm 4 (hand). Verified: t2 = 0; W2 = 4, W4 = 28, W6 = 256; pyrochlore loops 12 and 12; fcc 48; lonsdaleite p18 = 349236−108 = 349128 and p20 = 2362200−360 = 2361840; Cor. 6 sums 108 and 360; 2 × 174618 = 349236, 2 × 1181100 = 2362200; t18 = 1509072; Lemmas 4, 6, 7.
+Counts: EXACT-COMPUTED 3, FLOAT 1, UNCLEAR 1
+
+104  Knitting vs Crocheting Crystals  (10.5281/zenodo.24247023)
+FLOAT | Result 1 | "direct radiation through twelve sheets" is "the same in every stacking" | Table 1: 0.14% (3C, 2H) against 0.02–0.04% for others, up to 7×; sampling noise not stated | no
+FLOAT | Part 2, §3 | compression "the same to 4 digits"; "the same for all sequences in every variant"; "E3 is identical" | with in-sheet members the paper itself gives 14.810–14.865 and 13.44–13.52 | no
+FLOAT | Parts 2-3 | porosity at r = 0.05 | 0.9406 in Part 2, 0.9395 in Part 3 | no
+FLOAT | Abstract, crochet build | the cells tile "in every stacking", "checked exactly" | 5 stackings plus #75/#98; volume sum, 20000 random points, face matching | partly
+FLOAT | all mechanics and comfort results | stiffness, compression, radiation, comfort | idealised float models | yes ("idealised")
+Verified: link geometry and self-centring inequality; gauge M = 14 (+1.0%), N = 30, M = 26 (0.07%); test-piece link counts; yarn amounts; Hägg means 1/11, −1/11, ±5/11; ratios 10.7× and 17.5×; Maxwell 3j−b = 108 → 105 + 3, s = 1191; cos² = 2/3; Narcissus E = 18; twisted cube 11 corners, 12 faces, volume √2/4; cells 54, 36, 72, 108, 162 and face matches 162, 180, 288, 396, 702; crochet lengths and angles 119.95°, 35.27°; face areas 555 and 542 cm²; core sizes at 95.8%; seams 18 and 12.
+Counts: FLOAT 5
+
+105  Silent Running: Twisted Silence  (10.5281/zenodo.24295161)
+EXACT-COMPUTED | Thm 4 | F_ρ ≥ 0 on every orbit | kernels computed for k ≤ 20; "checked exactly on every orbit for k ≤ 30", a finite check inside the proof | partly
+UNCLEAR | Prop 6(c) | the census families are of types (a), (b), (c) | "not proved in general here; it was checked by computing every automorphism"; header says "Exact for (a), (b)" | partly
+EXACT-COMPUTED | §6 census | silences of the listed families | exhaustive over the listed families only | yes
+EXACT-COMPUTED | §6, Table 3b | Thm 1 criterion agrees with direct sums on 38 classes and on dihedral classes; the W(H4) product rule on 70 class products to k = 20 | direct exact sums (two implementations) | yes
+FLOAT | §7 faces and interior | 259 roots, 55 certified, "every certified generic orbit carries exactly its defining silences" | Newton search from 300 starts with Krawczyk certification; "The search is not exhaustive" | yes
+UNCLEAR | §7 inverse question | {1, 2, 5, 7} is realised "by X and −X only", {1, 2, 3, 6} "by F and −F only" | exact on the edge circles, a non-exhaustive search elsewhere; open problem 3 admits it | partly ("numerical elsewhere" for the first only; none for the second)
+OBSERVED | Table 3a, Open problem 1 | degree-8 silences of five unions | no explanation found | yes
+FLOAT | §8 | no extinct Bragg peaks among 16488 | numerical pilot | yes
+UNCLEAR | §9 | "every similarity between members comes from a diagram automorphism" (normaliser argument) | stated, proof not in this paper | no
+EXACT-COMPUTED | §9 | 416 coincidences, all explained with (T); 820 subgroup orbits, golden pair the only (T) case | exact search | yes ("within the scope of the census")
+NEW | §10.5, App. A | silence theorem for twisted classes, the golden signatures, class pair, bizonal root, crystallographic reading | long source list, library and web | yes
+Proved by hand: Main theorem (Thm 1 character argument plus the mod-12 Klein-form step), Prop 7, Prop 8, the E8 bizonal root. Verified: |a|² = 3, |d|² = 2 from 40|a|²+60|b|² = 120; harmonic Molien series (1+t¹⁰)/((1−t³)(1−t⁴)(1−t⁵)) gives 0,0,1,1,1,1,1,2,2,3,2,3; h = 5s²−5s+1 with roots (1 ± 1/√5)/2, and Δh = 24a + 24b − 3·8(a+b) = 0; Chebyshev zeros at θ = 36°, 72°, 60°, 90°; D16 and D24 rows of Table 3b (cos 45c° = 0 gives 4, 12, 20, 28 and 6, 18, 30); 38 classes = 7+3 (2T) + 8+6 (2O) + 9+5 (2I); Newton tally 55+105+97+2 = 259; diamond 1 + e^{3πi} = 0.
+Note: ref. 7 quotes a Goethals–Seidel title containing the word DICTO bans for the truncated icosahedron; it is a cited title, so check whether to keep it.
+Counts: EXACT-COMPUTED 4, FLOAT 2, OBSERVED 1, UNCLEAR 3, NEW 1
+
+POINTS TO CHECK FIRST
+
+Plain errors I checked myself:
+1. 099, §8 ribbons: the decimals 2.3839 and 1.9781 are lengths, not "squared length". (38367+17019·2.23607)/13448 = (38367+38055)/13448 ≈ 5.6828, and √5.6828 ≈ 2.3839; (6615+2925·2.23607)/3362 = (6615+6540)/3362 ≈ 3.9130, and √3.9130 ≈ 1.9781. Either drop "squared" or give 5.6828 and 3.9130.
+2. 099, stale build status: §7 ("down 5 to down 10 are built exactly"; "beat 12 has not been computed"), Table 7 caption ("Not computed for k ≥ 9"), Table 9 caption (faces of down 5..11 "by float tests ... not yet proved exactly") and Data ("down 12 still building") contradict Thm 5 and Table 10 of the same version: D0..D14 exact in ℚ(√5), tmin exact for k ≤ 13, certified to k = 40.
+3. 104, Result 1: radiation "the same in every stacking", but Table 1 gives 0.14% for 3C and 2H against 0.02–0.04% for the rest (0.14/0.02 = 7×).
+4. 104, Part 2 and §3: compression "the same to 4 digits ... for all sequences in every variant" and "E3 is identical", but the in-sheet variant gives 14.810–14.865 and 13.44–13.52 (differ in the 3rd digit).
+5. 104: porosity at r = 0.05 is 0.9406 in Part 2 and 0.9395 in Part 3.
+6. 097, Cor. 6: (0,1) is called "the corner" of the region, but the rectangle |λ| ≤ 2, |μ| ≤ 1 has corners (±2, ±1); (0,1) is the midpoint of the edge μ = 1.
+7. 097, Cor. 3, Figs 2-3: ±(2√2−2), 1−√3, ±(2√2−1), 4−2√3 are called "stops" the census finds, yet every stop of the walk is rational. They are equal-edge points inside intervals.
+8. 098, §5: the 1:2 and 2:1 are not "mirror images": both are achiral and they are not congruent; one has the reversed ratio.
+9. 099, §8: "the nine solids" counts 8 distinct boundaries plus the TQP; Thm 5 uses an undefined H in (R/H)².
+
+Called "theorem", "proved", "exactly" or "every", but the support covers less:
+10. 097 Main Thm is a computer walk (1065 exact checks) with no written or Lean proof; marked. Prop D's proof skips the edge cases.
+11. 102 Abstract: "Theorem 1 and its explicit count are also verified formally" — Thm 1 is in Lean, but the Ihara–Bass series for all m is checked only to m = 12 and is not formalised.
+12. 104 Abstract: "checked exactly" for the crochet tiling rests on 5 stackings, a volume sum, 20000 random points and face matching; "every stacking" is extrapolated.
+13. 105 §7: "{1, 2, 5, 7} by X and −X only" and "{1, 2, 3, 6} by F and −F only" rest off the edge circles on a search the paper calls not exhaustive (open problem 3); only the first is marked "numerical elsewhere".
+14. 105 Thm 4 uses a finite exact check (k ≤ 30) inside its proof; Prop 6(c) is "not proved in general here".
+15. 098 Thm 1: the 65 slice shapes come from an exact program, not a written proof; only the count is proved.
+
+Inconsistencies within or between papers:
+16. 105's footer DOI is 10.5281/zenodo.24272473 v2, the record is 24295161; its ref. 27 cites 098 as "#105, 10.5281/zenodo.24121177", while 098's record is 24142706. Probably concept vs version DOIs; check.
+17. 105 ref. 7 quotes a cited title that contains the word banned for the truncated icosahedron; decide whether to keep it.
+
+Checked and correct: 097 flip ratios, fluorite circuit, CsCl areas, App. B and C totals; 098 normals, N(n), Thm 2, Thm 4, card counts; 099 Tables 1-10 and all exact volumes and shares; 102 every loop count and the lonsdaleite subtractions; 104 every gauge, link, cell and face-match count; 105 the Molien dimensions, the bizonal root and its harmonicity, Table 3b dihedral rows, the 38-class tally and the Newton tally.

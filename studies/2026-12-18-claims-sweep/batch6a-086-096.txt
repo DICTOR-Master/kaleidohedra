@@ -1,0 +1,126 @@
+AUDIT OF UNPROVED CLAIMS: papers 086 to 096 (087 skipped: book-length, separate pass)
+(I read all ten files in full. Where I say "verified" or "wrong", I redid the arithmetic myself by hand. Claims proved by hand in the paper are not listed unless I found a problem.)
+
+086  The Rule of Halves: the Holes of Every Close-Packed Stacking  (10.5281/zenodo.24091619)
+EXACT-COMPUTED | Step 1(i) | in all 16 windows, on every stretch, every corner of every piece of gap k lies within squared distance 1/2 of its hole (176 cases) | rational census engine, checked at stretch ends; the rest of Step 1 is by hand (I verified ((2.5d)^2 - 11/24)^2/(25d^2) = 23763/28800 > 1/2) | yes ("Exact computation")
+EXACT-COMPUTED | Step 2 | each piece is carried onto its stated pure piece or halves by one of 24 motions: "176 of 176 pieces, 0 failures", "all 160 halves" | program search on corner functions | yes; but the count 160 does not fit (point 4)
+EXACT-COMPUTED | Step 3 | at a stop each piece is the limit of the pieces on the two neighbouring stretches | "the engine checks" | yes
+UNCLEAR | Corollary (i); Appendix | "21 combinatorial kinds, listed in the Appendix" | the Appendix has 23 rows; 4 rows repeat a row on the next stretch (hexagonal tetrahedron, cubic 16-corner piece, HH 24-corner piece, CC octahedron), leaving 19; neither gives 21 | no
+EXACT-COMPUTED | Appendix | the volume of every piece as a polynomial in lambda, per stretch | appendix.json; I verified: mixed = mean of CC and HH on all four stretches; continuity at -1/8 (sqrt2/12 on both sides) and 5/24; volume per ball sqrt2/2 at lambda = 0 in both pure stackings; Fang 5sqrt2/324, Chucky 383sqrt2/768, TT 79sqrt2/324; Euler counts of all face lists | no (scripts named, no method per formula)
+NEW | Abstract; §6 | the rule of halves, the finite list of pieces and the Janus pieces were not found | library (8 queries), 5 web searches, Hales read by a local model | yes
+Counts: EXACT-COMPUTED 4, UNCLEAR 1, NEW 1
+
+088  The Icosaxes Hexa: Bloom, Bud and Seed  (10.5281/zenodo.24091680)
+EXACT-COMPUTED | Thm (i); §4 First touch | first touch at d = phi^2 sqrt3/2 | separating-direction gaps, "exact, sympy" | yes
+EXACT-COMPUTED | Thm (ii); §4 Windows | the windows close at d = phi sqrt3/2 | two-variable linear programme "solved exactly" | yes
+OBSERVED | §4 Windows and Hollow | "by symmetry" the last point of a window is on its five-fold axis, and the last point of the hollow is the centre | no proof; the box says these steps "are what the sweeps show" (manifold3d mesh sweeps) | partly ("are what the sweeps show")
+OBSERVED | §4 Lotus Jewel Axes | the Lotus Jewel Axes touch and close at the same distances, because the meeting places avoid the dents | stated in words; the "a hair further out / in" step is not shown | no
+FLOAT | §4 Checks | joined-solid sweeps agree at every stop | manifold3d | yes
+UNCLEAR | §5 | the central Icosaxes overlaps each corner piece by sqrt5/24; Hexa volume 9 + 17sqrt5/3 | no method stated; arithmetic verified: 8(1 + 2sqrt5/3) + (1 + sqrt5/3) = 9 + 17sqrt5/3, and 1 + 2sqrt5/3 - 8 sqrt5/24 = 1 + sqrt5/3 | no
+UNCLEAR | §6 | other hulls hold 74%, 42%, 24% of Icosaxes twice | method not stated | no
+UNCLEAR | §6 | keyed network: "No two pieces overlap" | check-net.py, method not stated (volume phi^2 verified: 1 + 2sqrt5/3 + 4(3 - sqrt5)/24 = (3 + sqrt5)/2) | no
+NEW | §7 | truncated octahedra on a dodecahedron's corners, the golden stops and the network were not found | library of 302 references and the web | yes
+Counts: EXACT-COMPUTED 2, OBSERVED 2, FLOAT 1, UNCLEAR 3, NEW 1
+
+089  Scutoid Tissues in Four Dimensions  (10.5281/zenodo.24122364)
+FLOAT | Thm 1' confirmation; Thm 2, 4 | 5-cube, 5D and 4D permutohedra, three random simple 4-polytopes, the bitruncated 600-cell in nine directions give the predicted counts | float sweeps, predictions first; the theorems are proved by hand (I verified h2 = 366, 966, 2166; max cut of W5 = 7; 720 - 118 - 1 = 601; 1200 = 601 + 598 + 1; 2166 - 1202 = 964; shells 1+32+142+242+232+71 = 720) | yes ("floating point, predictions first")
+FLOAT | before Thm 4 | along cell-first, let-go and meet totals of the bitruncated 600-cell are equal (1782 each) and equal at every height without a birth or death | computer sweep, not named | no
+EXACT-COMPUTED | Thm 3 | the Swap defect closed forms for every s in [1/8, 1/4] in the six stackings | exact re-solve over Q(s), Bernstein sign tests, 35,561,184 checks, certificate logs with MD5, clean re-run (I verified the two regimes join continuously at -(4 - s)/24 and vanish at s = 1/4, and the neighbourhood bound 3/8 + 0.29 < 0.67, (sqrt24 - 0.82)^2 - 0.82^2 > 15.9) | yes ("computer-assisted proof")
+UNCLEAR | Thm 3 | for any stacking other than the six, the result assumes the four-layer condition, which is not proved | stated as an assumption | yes
+OBSERVED | §2; Thm 3 | "Below lambda = -9s/8 it fails: a piece reaches two gaps" | no check named | no
+UNCLEAR | Verification, Domain | "lambda from -9s/8 ... (from -(4 - s)/24 when s <= 1/7)" | for s < 1/7, -(4 - s)/24 lies below -9s/8 (s = 1/8: -31/192 = -0.161 < -9/64 = -0.141), i.e. inside the region the paper calls open; the theorem itself starts at -9s/8 | no
+UNCLEAR | §2 "What happens at the walls" | at s = 1/5: 57 for 57, 21 for 21, 126 for 126, 31 lost and 173 gained; six cells meet and four holes lie in one plane | computed at one spacing, method not stated | no
+UNCLEAR | §2 walls | the slices of the lambda-stack "change by the 3D T1 moves of Theorem 1' for d = 5" | Theorem 1' is about slices of a simple polytope; the link to a weight walk with tied weights is not shown | partly (an interpretation)
+UNCLEAR | §3; Fig. 5 | 25 holes with faces ending at lambda = -1/8; 17 faces before, 14 after | computed, method not stated | no
+NEW | Sources checked | no source reads the sweep as a scutoid tissue or links scutoids to the h-vector | 5 web searches, listed sources | yes
+Counts: FLOAT 2, EXACT-COMPUTED 1, UNCLEAR 5, OBSERVED 1, NEW 1
+
+090  The Golden Split: Icosahedra, Unborns and AXE Become Two Convex Space-Fillers  (10.5281/zenodo.24123953)
+EXACT-COMPUTED | Main thm (a)-(f), proof | convexity by equal volumes of union and exact hull; corner sets; congruent hexagons; shared faces | exact Q(sqrt5) program [8a], 21 tests; the hull is found by program, not by hand (I verified the volumes 1 + 2sqrt5/3, 1 + sqrt5/3, hexagon sides 1/sqrt2 and 1/(phi sqrt2), and that the AXE pyramids give t/12 and (1 - t)/12 per AXE) | yes ("checked with exact arithmetic")
+FLOAT | Main thm proof | 500,000-point filling test | float, second check | yes
+EXACT-COMPUTED | Thm 2 proof | for all 24 (apex, face) pairs the signed distance is zero at t = 1/phi with d1 > 0 (d1 < 0 for the Unborn) | exact program; the main argument is by hand (I verified the four planes meet at (0, phi/2, 1/2) = p(1/phi)) | partly
+FLOAT | Table 1; Fig. 3 | fill of hull 58.2% ... 76.0%; star 68.2%; I(0.85) 83.9%, U(0.35) 76.4% | float | yes (Table 1); no (Fig. 3)
+EXACT-COMPUTED | §6 Remark | the octet family in t: rhombic dodecahedra at 0, cut shapes on (0, 1/3) and (1/3, 1), octet at 1/3, cubes at 1 | "checked exactly ... at six values of t"; the shapes for every t rest on six samples (t = 1/3 verified: inradius ratio 1 : 2) | yes ("first computation", "six values of t")
+NEW | §8 | the route from the icosahedron lattice, the golden split and its uniqueness, the keyed pair were not found | Appendix A | yes
+Counts: EXACT-COMPUTED 3, FLOAT 2, NEW 1
+
+091  The Web of Bonds: How the DICTONIC Bonds Hand Over  (10.5281/zenodo.24123954)
+EXACT-COMPUTED | Main thm (i) proof | every facet plane is a power bisector, all slacks >= 0 on each whole regime | symbolic program [S1, A1, A2]; far-site bound by hand (verified (4 - sqrt2)^2 = 6.69 >= 3, 4 >= 1 + 3/4) | yes
+EXACT-COMPUTED | Table 1; (ii) | closed-form bond areas | [S1, A3]; I rederived all six formulas and the sample values phi^2/8, 1/2, 1/(2phi^2), (sqrt3 + 3sqrt15)/16, 2^(1/3) sqrt3/8, 1/2 - 2^(1/3)/4 | yes
+FLOAT | (ii) | the app's web agrees to 1e-9 | float | yes
+EXACT-COMPUTED | Cor. 1, 3, 4 | bond counts per piece; dual cells and "one subdivision throughout, no flip" on 0 < x < infinity | incidences read at exact samples [S1, B3, B6, B8] (dual volumes verified: 12 x 2/3 = 8; 4/3 + 8/12 = 2; 1 + 6/6 = 2) | partly
+EXACT-COMPUTED | Tables 2, 3 | placements and areas of 17 compounds | [S2, B2]; I recomputed every x, t, rho and area from the radii: all agree to the last digit | yes
+FLOAT | §6; Table 4 | pressure, temperature, gravity and misfit estimates | literature values, mostly abstracts | yes ("estimates")
+UNCLEAR | §6 | "crystal radii ... shifts rho by 21-37 %" | true for the four misfits (UO2 -21%, CeO2 -21.5%, ZrO2 -23%, Li2O +37%) but not for every row (CsI: 1.88/2.06 = 0.913 against 0.791, +15%); scope not stated | no
+NEW | §8 | closed-form areas, flip contrast, contact maps, packing range not found | Appendix A; "may well be known" | yes
+Counts: EXACT-COMPUTED 4, FLOAT 2, UNCLEAR 1, NEW 1
+
+092  DICTO Vacuus Solids  (10.5281/zenodo.24123971)
+FLOAT | after the Theorem | polar law holds to 4.4e-16, 3.5e-10, 2.0e-10 over 92 convex solids | float check of a theorem proved by hand | yes
+EXACT-COMPUTED | §4; Table 1 | fin classes, length classes, discs, rational angles for 92 solids | exact program in Q(sqrt d); 8 solids in float64 (I verified Kagemusha's struts 1 : 0.8740 : 0.6180 and fins 45, 49.12, 55.11, 72 degrees; David 2 x 90 + 4 x 120; all Euler counts; isofin 5 + 13 + 2 + 1 = 21) | yes
+FLOAT | §4 | symmetry orbits; "in 18 of DICTO's solids fins of different orbits are congruent" | orbits to 1e-7 | partly ("to 10^-7")
+FLOAT | §5 Isofin | "exactly 21" includes Delilah, known only in float64 | float64 | partly
+UNCLEAR | §6 "Exact folding check" | nets fold back to 1.9e-15, gap 3.1e-15, rim 3e-15 | these are floating-point residuals; the check is numerical, not exact | no (headed "Exact")
+OBSERVED | §6 Cardboard | a Vacuus can be slotted from flat board "exactly when" its fins close into whole discs | no argument | no
+OBSERVED | §6 Metal | own weight holds the pieces; drop-in tabs lock them | no analysis | no
+UNCLEAR | Prop 2 (a), (b) | for every P of Prop 1, Star(P) has volume exactly 2V and dihedral 2 delta | proof by reflection; it does not show the turned-out pyramids are disjoint, and for non-convex P they are not (point 2); "checked" on ten solids, which only sums the pyramid volumes | no
+FLOAT | §8 | (b) checked on the tetrahedron to 1e-13; ten Star volumes to 7e-16 | float | yes
+UNCLEAR | §8 | "the Star and the Vacuus are mirror images of each other (Proposition 2)" | Prop 2(c) says only that each fin is reflected in its own face plane | no
+NEW | §7 | fins and struts as built solids, polar law, census, origami method | listed sources | yes
+Counts: FLOAT 4, EXACT-COMPUTED 1, UNCLEAR 3, OBSERVED 2, NEW 1
+
+093  Every Platonic Solid Has Exactly Two Golden Cuts  (10.5281/zenodo.24123978)
+EXACT-COMPUTED | Thm 1 | every 3-fold hexagon in the 69 solids is a truncated triangle; the lists and ratios of Table 1 | sympy exact (fet_proof.py, symmetry_census.py) | yes
+EXACT-COMPUTED | Thm 3(b) | the 120-cell sections at t = 1/phi^2, 1/2, 1/phi are the Greater cut, the Archimedean and the Lesser cut icosahedra | exact comparison of scale-free distances (exact_cmp.py); I verified the heights (47 + 21sqrt5)/32 x (3 - sqrt5)/2 = 9/16 + sqrt5/4 and x (sqrt5 - 1)/2 = 29/32 + 13sqrt5/32 | yes
+EXACT-COMPUTED | §6 | White Knight is the section at 1/(2phi) (7,140 = C(120,2) distances); TI Star core at t = 3(sqrt5 - 2) (height verified: (33 + 15sqrt5)/32); Icosaxes as a vertex-first section | exact comparisons | yes
+FLOAT | §6 search | 2,400 heights in four directions of six polytopes; Golden Clasp, GTI and Unborn Axes (outside the 24-cell) not found | float | yes
+EXACT-COMPUTED | §7 table | cutting depths and cuts of GTI and TI Star core | trunc_exact.py (I verified the ratios: 1/x - 2 = 1 + 3sqrt5/5 and sqrt5/5) | partly
+NEW | §9 | the golden-face rule and its two solutions, the census, the section pattern | listed sources | yes
+(Thm 2 and Thm 3(a) are proved by hand; verified x = 1/3, (7 - sqrt5)/22, 0.3479, 0.2332 and the 24-cell section points.)
+Counts: EXACT-COMPUTED 4, FLOAT 1, NEW 1
+
+094  One Double Pyramid, Two Splits  (10.5281/zenodo.24123981)
+EXACT-COMPUTED | Lemma 2; Thms A, B | the stabiliser of every face equals its group of labelled isometries | checked by program at 15 CsCl and 9 Delian stations; the theorems claim every mu and t, and no hand argument covers the rest | partly ("for all faces and stations checked")
+FLOAT | §3 Verification | face combinatorics at the 7 irrational CsCl and 4 Delian stations | 60-digit arithmetic | yes
+FLOAT | Thm E | in every tiling by C6 the pyramids make whole cubes | depth-first search with a numpy separating-axis test, margin 0.444 | yes ("computer-assisted, with a margin")
+UNCLEAR | Thm D | every lateral edge is shared end to end by three C6 | "the proof of #92, Proposition 7 applies word for word"; not reproduced | partly
+EXACT-COMPUTED | §4 Verification | three 384-tile patches; even-corner cut | finite patches, Fractions | yes
+UNCLEAR | Thm C statement and proof; Fig. 2 caption | an R12 belongs to a whole rhombic dodecahedron when the squares round its apex are "cut through that apex"; Fig. 2: apexes "at the ends of the chosen diagonal" | wording is inverted (point 3) | no
+NEW | §8 | uniqueness of the bcc, rectified cubic, truncated cubic and fcc tilings by their cells; Thm C | sources listed | yes
+(Prop 4 verified by hand: A(mu) + A(3 - mu) = 6 + 12sqrt3 - (16sqrt3 - 24)u^2, W(3/2) = (3 + 6sqrt3)/8, W(1) = (3 + 2sqrt3)/4; Table 1 counts verified: 7 and 3 combinations for R12; mu_G = 2.304, mu_L = 2.534.)
+Counts: EXACT-COMPUTED 2, FLOAT 2, UNCLEAR 2, NEW 1
+
+095  One World for the Platonic Solids  (10.5281/zenodo.24126401)
+FLOAT | Thm 1; §1 | each of the 31 mixes fills space in two worlds meeting in one flat seam | "random points: every point lies in exactly one piece"; no written proof | partly ("by random points"), but stated as a theorem
+FLOAT | Thm 2; §4 | each of the 127 mixes fills space in one world | random points; §4 says "every point counted exactly once", which is true only of the sampled points | partly
+EXACT-COMPUTED | Tables 1, 2 | skin and kit volumes | exact in sqrt5; I rechecked every entry (e.g. 4(2 + sqrt5)/6 + 6(7 + 3sqrt5)/24 = (37 + 17sqrt5)/12; octahedron minus icosahedron = (1 + sqrt5)/4 = 6 Admiral Caps) | yes
+UNCLEAR | Thm 1 | "the connectors form a kit of six" | the six are not listed (Table 2 lists the one-world kit) | no
+EXACT-COMPUTED | Thm 3; Fig. 3 | the flat Karma layer puts an icosahedron face exactly on every CLEO | checked for 60 CLEOs in a window | partly ("in a window")
+NEW | Sources checked | no filling of all five Platonic solids together found elsewhere | library and web | yes
+Counts: FLOAT 2, EXACT-COMPUTED 2, UNCLEAR 1, NEW 1
+
+096  The Vacuus of the Queens  (10.5281/zenodo.24126801)
+FLOAT | after Thm 1 | the Mirror Law agrees with direct measurement in 228 cases | mirror_law.py; the law is proved by hand | yes
+EXACT-COMPUTED | Cor. 2 | no other central slice carries a face; both Queens use all 60 mirrors | computed (mirror_check.py) | yes ("was checked by computing")
+UNCLEAR | §3 | the off-mirror faces lie two on each of 1200 central slices | computed (2400/1200 = 2 is consistent) | yes ("computed")
+UNCLEAR | Fig. 1 | slice sizes: 42 corners and 80 triangles; 80; 240 | computed, method not stated | no
+OBSERVED | opening paragraph | "the cube's edges lie on no such slice at all" | wrong (point 1) | no
+UNCLEAR | Thm 1 wording | "include one orthogonal to alpha_j for every j in J" | the proof needs one root orthogonal to all alpha_j at once; the statement can be read as one root per j | partly
+NEW | §6 | Thm 1 not found | library and one web search; "may be known" | yes
+(Verified: face counts of all five stages and four middles, 1200/60 = 20, 720/60 = 12, orbit sizes 12 and 24 in Cor. 4.)
+Counts: FLOAT 1, EXACT-COMPUTED 1, UNCLEAR 3, OBSERVED 1, NEW 1
+
+POINTS TO CHECK FIRST
+1. 096, opening paragraph (plain error). "The cube's edges lie on no such slice at all" contradicts the paper's own Corollary 2 (every (n-2)-face of a regular polytope lies on a mirror; in 3D these are the edges). Check: the cube [-1,1]^3 has the edges (1, 1, z) and (-1, -1, z), both in the plane x = y, a mirror of B3; the 12 edges lie two by two on the 6 planes x = +-y, y = +-z, z = +-x. Paper 092 itself says the cube's opposite fins "share a plane but meet only at O". Likely meant: the cube's edges form no closed disc.
+2. 092, Proposition 2 (plain error in scope). Prop 2 is stated for every P of Prop 1, which includes non-convex solids, and Figure 10 says the Star volume is twice the solid for ten solids including Kagemusha. Check: Kagemusha is two J11 glued on their pentagons; the pentagonal antiprism's pentagon-triangle dihedral is 104.48 degrees, so Kagemusha's dihedral at the five pentagon edges is 2 x 104.48 = 208.96 degrees, and Prop 2(b) gives 2 delta = 417.9 degrees, more than a full turn: the two turned-out pyramids at such an edge overlap, so the Star (a union) has volume less than 2V. The "2V" check only adds the pyramid volumes. Even for convex P the proof does not show the turned-out pyramids are disjoint. Restrict Prop 2 to convex P and add a disjointness argument, or say volumes are counted with multiplicity.
+3. 094, Theorem C and Figure 2 (wording inverted). Take the square v, v+e1, v+e1+e2, v+e2 with bipyramid apexes c+- = v + (1/2, 1/2, +-1/2). The R12 with apex v has base rhombus v+e1, c+, v+e2, c-, which lies in the plane through the diagonal v+e1 to v+e2; that cut does not pass through v. So the R12 round v come from cuts along the diagonal NOT through v, and the two R12 of a cut have their apexes at the ends of the OTHER diagonal. "cut through that apex" (statement), "cut through v" (proof) and "apexes at the ends of the chosen diagonal" (Fig. 2) say the opposite. Proposition 3's own proof uses the correct reading.
+4. 086, Step 2 (count). "all 160 halves" cannot be right with "176 of 176 pieces". Check: 16 windows x 4 stretches = 64 octahedral pieces, so 128 halves; tetrahedral pieces 16 x 2 x 4 = 128 minus 16 cubic ones that are points on (-11/24, -3/8) (each of layers k, k+1 is c in 8 of 16 windows) = 112; 112 + 64 = 176, the stated total. So 128 halves, unless the windows have extra stretches, in which case 176 is wrong.
+5. 086, Corollary (i) (count). "21 combinatorial kinds, listed in the Appendix": the Appendix has 23 rows; four rows repeat the row of the next stretch with the same formula (hexagonal tetrahedron, cubic 16-corner piece, HH 24-corner piece, CC octahedron), leaving 19. Neither 23 nor 19 is 21. If "combinatorial kind" means combinatorial type, the number is smaller still (all 4-corner pieces are tetrahedra; CH and HC are mirror images).
+6. 089, Verification of Theorem 3 (internal contradiction). "lambda from -9s/8 ... (from -(4 - s)/24 when s <= 1/7)": for s < 1/7, -(4 - s)/24 is below -9s/8 (s = 1/8: -0.161 against -0.141), which is the region the theorem calls open. The theorem's domain starts at -9s/8 for every s; the bracket should go.
+7. 092, §6: "Exact folding check" reports floating-point residuals (1.9e-15, 3.1e-15). Call it a numerical check, or fold with the exact cos^2 psi values.
+8. 095, Theorems 1 and 2: the space-filling of all 31 and 127 mixes is supported only by random points ("every point counted exactly once" refers to the sampled points). The exact volumes and the roof-inside-centre-pyramid geometry would give a short proof; as printed the theorems are sampled checks.
+9. 094, Lemma 2: the stabiliser condition, needed for Theorems A and B at every mu and t, is checked only at 15 + 9 stations. A one-line argument (the symmetry group is the same along each open walk, except Kelvin's hexagons and the silver octagons) would close it.
+10. 088, §4: the two symmetry steps (last point of a window on its axis; last point of the hollow at the centre) and the Lotus Jewel same-distance claim rest on mesh sweeps; the paper says so for the first two but states them in the proof.
+11. 090, §6 Remark: the octet family's shapes for every t are drawn from six sampled values; the Remark is labelled a first computation, so this is a scope note only.
+12. 091, §6: "crystal radii shift rho by 21-37 %" holds for the four misfits only (CsI shifts +15%); say "for the four misfits".
+13. 089: "1782 each" (cell-first sweep) and the s = 1/5 wall counts are computer counts with no method named.

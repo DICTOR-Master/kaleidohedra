@@ -1,0 +1,60 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "version": "3",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "publication_date": "2026-12-18",
+ "access_right": "open",
+ "title": "The Hexagonality Law and the Fibonacci Stacking: the Golden Ratio in the Volumes of a Never-Repeating Crystal",
+ "description": "<p>Close-packed layers stacked in the never-repeating Fibonacci order (c → ch, h → c): we prove that the share of hexagonal layers is exactly 1/φ² and that hexagonal layers never touch, so only three of the four kinds of piece between neighbouring layers occur, in the proportions 1/φ³ : 1/φ² : 1/φ². By the Hexagonality Law (#66), every kind of piece fixed by its two neighbouring layers then averages exactly V(cc) + (V(hh) − V(cc))/φ² per layer. Repeating the Fibonacci words of lengths 5, 8, 13 and 21 gives periodic stackings of 15, 16, 26 and 63 layers, with hexagonalities 2/5, 3/8, 5/13 and 8/21; on the first three the Laves phases keep the law exactly in all 90 tests.</p><p>Version 3 corrects the closing of the approximants, limits the law in the abstract to the pieces fixed by their two neighbouring layers, and adds the Lean proofs (Lean 4 with Mathlib, standard axioms only; module StackingWords attached).</p><p>The ideas and names are DICTO's. Computation and proof with Claude (Anthropic). Study and Lean module attached. Licence CC BY-SA 4.0. More at <a href=\"https://dictospheres.com\">dictospheres.com</a>.</p>",
+ "keywords": [
+  "DICTO",
+  "Hexagonality Law",
+  "Fibonacci stacking",
+  "golden ratio",
+  "quasiperiodic",
+  "aperiodic order",
+  "approximants",
+  "polytypes",
+  "close packing",
+  "rock salt",
+  "Laves phases",
+  "supersymmetric lattice fermions",
+  "hard-core fermions"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23717687",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23718636",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23396361",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23719275",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://dictospheres.com",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  }
+ ]
+}
