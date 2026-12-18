@@ -1,0 +1,8 @@
+cell F12 E28 4080-2(16) volume 899/40 corners 18
+motions 2 lattice [(Fraction(2, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(3, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(899, 120))] det 899/20 = 2 x vol: True
+dual functionals [(1, 0, 0), (0, 1, 0), (0, 0, 1)] [Fraction(2, 1), Fraction(3, 1), Fraction(899, 120)]
+near pairs 16 (face planes)
+fan from (Fraction(0, 1), Fraction(0, 1), Fraction(2, 1)) : 24 tetrahedra, volumes sum 899/40
+Lean 8-IX (unequal caps) half F8 E18 2060-(12) volume 899/80 of 899/40 | control plane x = y: F10 E22 3052-2(12)
+written P4Cell12Asym.lean, 1057 lines
+FINAL ok
