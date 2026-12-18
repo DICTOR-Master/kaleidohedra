@@ -81,7 +81,7 @@ def predict(stack, k0, up, control=False):
     return out
 kinds = mism = ctrl_hit = ctrl_n = 0
 D = bfs('ABC', (0, 0, 0))
-print(f'cubic diamond from coordinates: {D[:8]} (A005893: 1, 4, 12, 24, 42, 64, 92, 124)', flush=True)
+print(f'cubic diamond from coordinates: {D[:8]} (A008253: 1, 4, 12, 24, 42, 64, 92, 124)', flush=True)
 print(f'lonsdaleite from coordinates: {bfs("AB", (0, 0, 0))[:8]}', flush=True)
 for i, s in enumerate(stacks):
     for k in range(len(s)):

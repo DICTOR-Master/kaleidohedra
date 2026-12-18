@@ -117,6 +117,6 @@ stacking chhhhh:
    layer h lower: faces by sides {3: 7, 6: 3, 9: 1} (total 11); through the bond faces [1, 4, 12, 25, 43, 66, 96, 130, 169]; through all faces [1, 11, 43, 103, 187, 297, 435, 597, 790]
    layer h upper: faces by sides {3: 9, 6: 3, 9: 1} (total 13); through the bond faces [1, 4, 12, 24, 43, 67, 96, 129, 169]; through all faces [1, 13, 49, 109, 193, 301, 435, 604, 796]
    layer c lower: faces by sides {3: 10, 6: 4} (total 14); through the bond faces [1, 4, 12, 25, 44, 67, 96, 130, 170]; through all faces [1, 14, 50, 110, 194, 302, 437, 605, 797]
-control c (16-I: 12 triangles + 4 hexagons; bonds give A005893): True
+control c (16-I: 12 triangles + 4 hexagons; bonds give A008253): True
 FINAL ok (survey ran; no claim)
 [exit 0]

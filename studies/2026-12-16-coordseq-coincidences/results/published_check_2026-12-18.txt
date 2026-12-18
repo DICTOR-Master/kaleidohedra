@@ -1,0 +1,11 @@
+fast evaluation equals indep_3d_check.predict (period <= 6, n <= 40, every atom): True
+A008253 diamond (independent): n = 0..1000, mismatches 0
+A008264 lonsdaleite (independent): n = 0..1000, mismatches 0
+  control (Hägg sums ignored) differs from A008264 at 38 of 41 terms (must be > 0)
+A403005 (DICTO, not independent) ABAC: n = 0..51, atoms matching every term: [(1, 0), (1, 1), (3, 0), (3, 1)]
+A403066 (DICTO, not independent) ABCACB: n = 0..50, atoms matching every term: [(0, 0), (0, 1), (3, 0), (3, 1)]
+A401417 (DICTO, not independent) ABCACB: n = 0..50, atoms matching every term: [(1, 1), (2, 0), (4, 1), (5, 0)]
+A403291 (DICTO, not independent) ABCACB: n = 0..50, atoms matching every term: [(1, 0), (2, 1), (4, 0), (5, 1)]
+A403317 (DICTO, not independent) ABACBABC: n = 0..50, atoms matching every term: [(1, 0), (1, 1), (5, 0), (5, 1)]
+A403318 (DICTO, not independent) ABACBABC: n = 0..50, atoms matching every term: [(0, 1), (2, 0), (4, 1), (6, 0)]
+FINAL ok

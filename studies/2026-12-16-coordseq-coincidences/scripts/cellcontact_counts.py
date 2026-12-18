@@ -1,6 +1,6 @@
 """DICTO 16 Dec 2026 ("probably at least notes"): the cell-contact counts, EXACT. Two atoms are joined when their Voronoi cells share a
 face (exact cells of atomcell_exact.py); shell n = atoms at graph distance n. For every primitive c/h word up to MAXP, each atom kind of one
-period: the sequence to K shells. Control: the bond faces alone give the known atom counts (c: 1, 4, 12, 24, 42, 64, ... = A005893);
+period: the sequence to K shells. Control: the bond faces alone give the known atom counts (c: 1, 4, 12, 24, 42, 64, ... = A008253);
 c's cell-contact counts compared with the floating survey (1, 16, 66, 156, 286, ...). Kinds by absolute layer (no symmetry assumed).
 With Claude (Anthropic). Usage: cellcontact_counts.py MAXP K"""
 import sys, os, itertools, time

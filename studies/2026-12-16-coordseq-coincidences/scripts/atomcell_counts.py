@@ -1,7 +1,7 @@
 """Atom counts with the atom cell itself (DICTO 16 Dec: "atom counts using the new 16-sided shape?"). The atom cell of a tetrahedral
 stacking (c = diamond, h = lonsdaleite, and the polytypes) is its Voronoi cell; in diamond it is Goldberg's 16-I (4 hexagons on the
 bonds, 12 triangles on the second neighbours) = four DICTO T-heptahedra (cell_from_T.py). For each stacking: the cell's faces by kind
-(sides), and two counting sequences from each kind of atom: through hexagons only (the bonds: must give the atom sequence, A005893 for
+(sides), and two counting sequences from each kind of atom: through hexagons only (the bonds: must give the atom sequence, A008253 for
 c) and through every face (the cells' own contact sequence). Survey with floating Voronoi (scipy), no claim; controls: c cell has 16
 faces, 4 hexagons + 12 triangles; c hexagon sequence = 1, 4, 12, 24, 42, 64, 92, 124, 162. With Claude (Anthropic)."""
 import sys, math, itertools, numpy as np
@@ -81,5 +81,5 @@ for w in words:
         print(f'   layer {lt} {"upper" if up else "lower"}: faces by sides {faces} (total {sum(faces.values())}); through the bond faces {hexs}; through all faces {alls}')
 c = run('c'); f, h, a = next(iter(c.values()))
 ok = f == {3: 12, 6: 4} and h == [1, 4, 12, 24, 42, 64, 92, 124, 162]
-print('control c (16-I: 12 triangles + 4 hexagons; bonds give A005893):', ok)
+print('control c (16-I: 12 triangles + 4 hexagons; bonds give A008253):', ok)
 print('FINAL ok (survey ran; no claim)' if ok else 'FINAL FAIL')

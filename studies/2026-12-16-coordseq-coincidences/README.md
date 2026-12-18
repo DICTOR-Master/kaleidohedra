@@ -140,7 +140,7 @@ the hexagon rule consistent; c (cccc) gives one contact sequence for every piece
 DICTO 16 Dec: "atom counts using the new 16-sided shape?". scripts/atomcell_counts.py: for all 23 c/h words of period ≤ 6 (a word and
 its reverse counted apart: cchchh and cchhch are one structure turned over), the Voronoi cell of every kind of atom, and two counts to
 n = 8: through the faces on the bonds, and through every face. Control passes: in c the cell is the 16-I (12 triangles + 4 hexagons)
-and the bond faces give the atom sequence A005893.
+and the bond faces give the atom sequence A008253.
 - **Only four cell shapes occur:** the 16-I (12 triangles, 4 hexagons; c); 14 faces (10 triangles, 4 hexagons); 11 faces (7 triangles,
   3 hexagons and one 9-gon on the bond along the stacking axis, in h, where the neighbours are eclipsed); 13 faces (9 triangles, 3
   hexagons, one 9-gon).
@@ -199,7 +199,7 @@ Pilot (words c, h, 3 shells): every cell's pieces have 7 faces and fill it exact
 
 ## Cell-contact counts, exact (job cellcontact-counts, FINAL ok; results/cellcontact_counts_p6_K10_2026-12-16.txt) — NOTES
 DICTO 16 Dec: "probably at least notes". Atoms joined when their Voronoi cells share a face; shells to n = 10; all 23 words to period 6,
-212 atom kinds. Controls: bond faces alone give the atom counts (c: 1, 4, 12, 24, 42, 64, … A005893); c's cells as the survey.
+212 atom kinds. Controls: bond faces alone give the atom counts (c: 1, 4, 12, 24, 42, 64, … A008253); c's cells as the survey.
 - c: 1, 16, 66, 156, 286, 456, 666, 916, 1206, 1536, 1906 (fits 20n² − 10n + 6 for n ≥ 1 to n = 10; not proved). h: 1, 11, 41, 95,
   173, 275, 401, … Neither in the OEIS (searched 16 Dec).
 - 106 distinct sequences. **Shared between different words: only the pair cchchh / cchhch** (12 sequences), which are one word read
@@ -267,7 +267,7 @@ the Voronoi-graph (cell-contact) sequences and the heptahedra.
 **Full test (job rule-split, results/rule_split_p12_n60_2026-12-16.txt):** period ≤ 12 (102 stackings, 2130 atom kinds), n ≤ 60: 10222 pairs with equal atom counts = 10222 pairs with equal split profiles (up to the mirror); both differences 0. Bounded, not proved.
 
 ## PROOF of the split rule (16 Dec; papers/plan-rule-paper/proof-theorem1.html)
-Walk sets are Minkowski sums of the crossings' triangles (order-free), nested by T + (−T) ∋ 0, so W_n(t) = S(a + m, b + m) with |S(p, q)| = T_{p+q+1} + pq (Conway–Sloane P(a, b)): count in layer t = T_{s+1} + ab at first reach, then 3(s + 2m). Corollary S(n) = D(n) + a⁺b⁺ + a⁻b⁻ (D = cubic diamond A005893), the tetrahedral form of Conway–Sloane (4.3). Checked: scripts/split_formula_check.py, period ≤ 8, n ≤ 40, 190 atom kinds, 0 mismatches for both. The way = Hägg's sign (1943). Open: Lemma 2 reference/proof; "only if" of Theorem 2.
+Walk sets are Minkowski sums of the crossings' triangles (order-free), nested by T + (−T) ∋ 0, so W_n(t) = S(a + m, b + m) with |S(p, q)| = T_{p+q+1} + pq (Conway–Sloane P(a, b)): count in layer t = T_{s+1} + ab at first reach, then 3(s + 2m). Corollary S(n) = D(n) + a⁺b⁺ + a⁻b⁻ (D = cubic diamond A008253), the tetrahedral form of Conway–Sloane (4.3). Checked: scripts/split_formula_check.py, period ≤ 8, n ≤ 40, 190 atom kinds, 0 mismatches for both. The way = Hägg's sign (1943). Open: Lemma 2 reference/proof; "only if" of Theorem 2.
 
 **Theorem 2 proved (16 Dec, both directions):** S(2k) − D(2k) and S(2k − 1) − D(2k − 1) interleave the up and down products, so the counts determine each side's product (k² − w_k²)/4 and so |w_k| (w = running sum of Hägg signs). Equal counts ⇔ equal **Hägg counts** (DICTO's name, 16 Dec: the unordered number of + and − among the crossings between two layers) at every layer, up to the mirror. Coincidences = stretches of the sign sequence between balance points turned over.
 - Hägg-era search (16 Dec, DICTO's intuition that an older form of the rule exists; web searches standard/extended, sources checked):

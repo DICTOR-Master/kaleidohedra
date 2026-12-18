@@ -322,7 +322,7 @@ def ice_series(nb, root, cyc_counts, EMAX=18):
 A038515 = [1, 0, 0, 6, 12, 120, 564, 4074, 25008, 174618, 1181100, 8358306, 59167872]   # closed 2n-step SAWs on diamond
 DIAMOND_CYC = {2 * n: 2 * A038515[n] for n in range(3, len(A038515))}                  # cycles through a site = 2 a(n)
 NB102 = {6: 24, 8: 48, 10: 480, 12: 3432, 14: 25704, 16: 194256, 18: 1509072, 20: 11820000, 22: 93722376, 24: 750276792}
-CS_DIA = [1, 4, 12, 24, 42, 64, 92, 124, 162]         # A005893-type, diamond coordination sequence
+CS_DIA = [1, 4, 12, 24, 42, 64, 92, 124, 162]         # A008253, diamond coordination sequence
 CS_LON = [1, 4, 12, 25, 44, 67, 96, 130, 170]         # A008264, lonsdaleite / wurtzite / tridymite
 
 NAMED = [('3C', 'c'), ('2H', 'h'), ('4H', 'hc'), ('6H', 'hcc'), ('8H', 'hccc'), ('9R', 'hhc'), ('10H', 'hcccc'),
