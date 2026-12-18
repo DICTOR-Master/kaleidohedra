@@ -1,0 +1,104 @@
+{
+ "title": "The Focus: One Study of Space in Pieces, and the Hexagonality Law",
+ "publication_date": "2026-12-18",
+ "description": "<p>DICTO concluded that \"everything is the same study now: all aspects of everything we have been looking at have come to a focus\". This paper sets out that focus: one map of how the threads of the recent papers meet, with the status of every link, and one theorem that ties the flat stackings together. <b>The Hexagonality Law:</b> in every stacking of close-packed layers, each kind of piece totals exactly what its layers would hold in their own pure stackings, so the total is a straight line in the number of hexagonal layers, whatever their order. It is proved from the Swap Rule (#61), and equivalent to it, wherever a piece is fixed by its neighbouring layers, and checked exactly in 1064 cases across pyrochlore, rock salt, cadmium iodide, zinc blende and the Laves phases.</p><p>Proof: the Theorem is proved in Lean 4 with Mathlib (module StackingWords, standard axioms only, attached); exact checks in rational arithmetic, none failing.</p><p>Version 3 corrects the sign of the 600-cell's dihedral cosine, states the per-kind Swap Rule as the hypothesis of the two-kinds law, limits the single-hexagonality failures to the stackings tested, replaces the open problem on the Laves foot atom by its solution, and adds the Lean proof and three figures.</p><p>The ideas and names are DICTO's. Computation and proof with Claude (Anthropic). The study and the Lean module are attached. Licence CC BY-SA 4.0. More at <a href=\"https://dictospheres.com\">dictospheres.com</a>.</p>",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "keywords": [
+  "DICTO",
+  "The Focus",
+  "Hexagonality Law",
+  "Swap Rule",
+  "rule of halves",
+  "polytypes",
+  "hexagonality",
+  "close packing",
+  "power diagram",
+  "ANNNI",
+  "600-cell",
+  "120-cell",
+  "quanta of space",
+  "regular polytopes",
+  "4-polytopes",
+  "cross-sections",
+  "Schlegel diagram",
+  "polytypism",
+  "stacking faults"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 51M20: Polyhedra and polytopes; regular figures",
+   "identifier": "https://zbmath.org/classification/?q=cc:51M20",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B11: n-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B11",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52C17: Packing and covering in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C17",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23647898",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23678750",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23682596",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23709753",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23690856",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23716140",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://dictospheres.com",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  }
+ ],
+ "version": "3",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "imprint_publisher": "Zenodo",
+ "communities": [
+  {
+   "identifier": "dicto"
+  }
+ ],
+ "upload_type": "publication",
+ "publication_type": "preprint"
+}
