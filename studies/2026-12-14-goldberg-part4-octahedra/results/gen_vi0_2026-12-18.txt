@@ -1,0 +1,7 @@
+piece F8 E14 44-44 volume 5/4 corners 8
+motions 2 lattice [(Fraction(2, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(5, 4))] det 5/2 = 2 x vol: True
+dual functionals [(1, 0, 0), (0, 1, 0), (0, 0, 1)] [Fraction(2, 1), Fraction(1, 1), Fraction(5, 4)]
+near pairs 16 (face planes)
+fan from (Fraction(2, 1), Fraction(1, 1), Fraction(0, 1)) : 6 tetrahedra, volumes sum 5/4
+written P4Fused.lean, 666 lines
+FINAL ok

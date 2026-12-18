@@ -469,3 +469,8 @@ turned over), checked exactly in exact_ix.py. Eighteen Part IV symbols in Lean.
   the middle line of a top strip (along b) and of a bottom strip (along a), searched exactly and reduced modulo its translations:
   6 motions, LLL-reduced lattice (0,1,1), (1,0,1), (16/3,16/3,-16/3), covolume 16 = 6 x 8/3; 262 near pairs by face planes;
   13-tetrahedron fan. goldberg8VI_fillsSpace, standard axioms; no sorry, native_decide or axiom.
+- LEAN 20 (18 Dec, job p4-lean-vi0, FINAL ok): GoldbergRevisited/P4Fused.lean (scripts/gen_vi0.py, results/gen_vi0_2026-12-18.txt).
+  8-VI-0 by fusion (Section 6), one member (exact_vi0_fusion.py first set: rectangle [0,2] x [0,1], apex lines y = 1/3, z = -1/2
+  and x = 1, z = 3/4; volume 5/4). The piece and its point reflection z -> (3, 4/3, 3/4) - z, lattice (2,0,0), (0,1,0), (0,0,5/4)
+  (covolume 5/2); 16 near pairs; 6-tetrahedron fan. goldberg8VI0_fillsSpace, standard axioms. This member's triangles are scalene
+  on one side, so the tiling uses the piece and its point reflection (isometric images, the series' convention).
