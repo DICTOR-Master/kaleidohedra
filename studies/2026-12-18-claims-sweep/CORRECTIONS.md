@@ -94,3 +94,12 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 ## 19 Dec
 - #67 v4 (25383906) and #69 v4 (25384615) PUBLISHED 18 Dec 22:19 after the Zenodo outage.
 - #90 v3 RELEASED (25397107) on DICTO's read ok of box item 7 (Theorem 2 in Lean): PDF + golden-numbers-lean.zip (GoldenNumbers, GoldenModules; identical to the library at 56022f4).
+
+## Group 3 (angles), Lean (19 Dec; standard axioms; controls fail as they must; work copies on the render machine, to merge into the library)
+- 006 DICTO-Star: `dicto_star_closure` (ID π − ε, D π − α, J63 π − β read from exact solids; sum 2π) and `dicto_star_edges` (which face kinds). J63's third angle kind is pentagon–pentagon 63.43° (not a second pentagon–triangle angle).
+- 019 FUJI Family §5.6/5.7: `no_tiling_cleoIcos`; `no_tiling_cleo_halfcap_antonius` (no tile is a half cap, every tile may be any of the three); `pi_gamma_halftet_indep`. Half cap angles 54.74°, 110.91°, 109.47°, 41.81°; Antonius 110.91°, 108°.
+- 051 TI Star: Theorem 4 (a), (b) of #117 extended with the truncated tetrahedron (`theorem4a_copies_tt`, `theorem4b_copies_tt`): no tile is a TI in any tiling by TI, TT and the other listed pieces.
+- 034 One Turn Is a Gnomon, Thm B(iv): `wallPole_angle` = ε exactly (wall poles are five-fold axes, |p|² = 10 − 2√5 = (4 sin 36°)²; hexagon pole 2√3/φ²).
+- 007 Dodeca-13 §5: KIND A ERROR: planes normal to the five- and three-fold axes meet at 37.38° (= ε) at the least, not 10.81° (`axes_cos_le`, `axes_eps_attained`); the conclusion stands (`wedge_lt_eps`: the 10.3048° wedge, cos 11/(5√5), is narrower).
+- 054 Reading the Voids Thm 1: OG Dehn invariants, in progress.
+- 018: already in Lean (Dehn5Angles); cite.
