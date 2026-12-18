@@ -8,4 +8,7 @@ A401417 (DICTO, not independent) ABCACB: n = 0..50, atoms matching every term: [
 A403291 (DICTO, not independent) ABCACB: n = 0..50, atoms matching every term: [(1, 0), (2, 1), (4, 0), (5, 1)]
 A403317 (DICTO, not independent) ABACBABC: n = 0..50, atoms matching every term: [(1, 0), (1, 1), (5, 0), (5, 1)]
 A403318 (DICTO, not independent) ABACBABC: n = 0..50, atoms matching every term: [(0, 1), (2, 0), (4, 1), (6, 0)]
+A403319 (DICTO, awaiting publication) ABACBABC: n = 0..50, atoms matching every term: [(0, 0), (2, 1), (4, 0), (6, 1)]
+4H cubic atoms (bilayers A) = A008264 at every term n = 0..1000: True
+8H middle cubic atoms (bilayers 3, 7) = 4H hexagonal atoms = A403005, n = 0..1000: True
 FINAL ok

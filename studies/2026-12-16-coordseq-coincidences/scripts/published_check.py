@@ -61,4 +61,16 @@ for a, stack in [('403005', 'ABAC'), ('403066', 'ABCACB'), ('401417', 'ABCACB'),
     pub = bfile(a); N = len(pub) - 1
     hits = [(k0, up) for k0 in range(len(stack)) for up in (0, 1) if fast(stack, k0, up, N) == pub]
     print(f'A{a} (DICTO, not independent) {stack}: n = 0..{N}, atoms matching every term: {hits}', flush=True); allok &= bool(hits)
+# A403319 (DICTO, submitted, awaiting publication): terms from the submitted text, file b403319.txt made from it
+pub = bfile('403319'); N = len(pub) - 1
+hits = [(k0, up) for k0 in range(8) for up in (0, 1) if fast('ABACBABC', k0, up, N) == pub]
+print(f'A403319 (DICTO, awaiting publication) ABACBABC: n = 0..{N}, atoms matching every term: {hits}', flush=True); allok &= bool(hits)
+# the statements in DICTO's entries that tie classes to other sequences, to n = 1000: 4H cubic atoms = A008264 (comment on A403005),
+# 8H middle cubic atoms = A403005 (A403005 and A403317 comments; compared to A403005's published terms and to 4H h atoms to n = 1000)
+lon = bfile('008264'); Nl = len(lon) - 1
+c4 = all(fast('ABAC', k0, up, Nl) == lon for k0 in (0, 2) for up in (0, 1))
+print(f'4H cubic atoms (bilayers A) = A008264 at every term n = 0..{Nl}: {c4}', flush=True); allok &= c4
+h4 = fast('ABAC', 1, 0, 1000); mid = [fast('ABACBABC', k0, up, 1000) for k0 in (3, 7) for up in (0, 1)]
+c8 = all(m == h4 for m in mid) and h4[:len(bfile('403005'))] == bfile('403005')
+print(f'8H middle cubic atoms (bilayers 3, 7) = 4H hexagonal atoms = A403005, n = 0..1000: {c8}', flush=True); allok &= c8
 print('FINAL ok' if allok else 'FINAL FAIL')
