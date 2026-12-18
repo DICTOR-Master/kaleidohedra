@@ -472,3 +472,4 @@ STATUS 16 Dec 2026 (DICTO): A403317 edit SUBMITTED (Comments + Crossrefs, A40332
 WORKSHEET 16 Dec 2026: A403005 edit sheet (new 8H comment line + Cf. A403317) working/A403005-edit-1612.html, https://claude.ai/artifact/VSKJnYPBP5BLtUfiMpuEw9
 STATUS 16 Dec 2026 (DICTO): A403005 edit SUBMITTED (8H middle-cubic sentence + Cf. A403317). Next: A403318 (Comments + Crossrefs drop A403320).
 WORKSHEET 16 Dec 2026: A403318 edit sheet (Comments + Crossrefs, A403320 out) working/A403318-edit-1612.html, https://claude.ai/artifact/DruXW3Le3vQTPHowMTo7tR
+STATUS 18 Dec 2026: A403318 PUBLISHED (OEIS keyword new, checked 18 Dec; DICTO confirmed). A403319 still 'allocated' (not published): dropped from the Hägg paper until it is.
