@@ -1,0 +1,36 @@
+# Corrections register (DICTO 18 Dec 2026: "start working towards rectifying")
+
+Each released paper with a finding from the sweep gets one new version that fixes all of its findings at once.
+Order: oldest first. Each new version is shown as a DRAFT PDF in the reading folder; DICTO's "read ok" releases it
+(zen_newversion.py), never before. Every new version carries one permanent "Version N corrects ..." line.
+
+Each new version fixes all of that paper's findings, kinds A and B, so no paper needs two new versions.
+
+Two kinds of finding:
+- **A, plain errors:** a wrong number, sign, count or name, or a sentence its own paper contradicts. Fix the text.
+- **B, claim beyond support:** "proved" where the support is a computer check, float run or finite list.
+  Fix: prove it (Lean where possible, PROVE BEFORE POSTING), or else say exactly what the support is.
+
+## Kind A (first pass)
+
+| rec | paper | finding | fix | status |
+|---|---|---|---|---|
+| 041 | #66 The Focus | cosine sign; plus kind B: two-kinds hypothesis, ≤6-layer limit, "proved" label, §6 clause | all fixed in v3 | DRAFT in reading folder 18 Dec |
+| 044 | #69 Fibonacci stacking | "close after repeating once, twice or three times": none closes after one | correct the list | to do |
+| 046 | #71 Real Materials III | 15% × 1/4 written 3.7% | 3.75% | to do |
+| 048 | #73 Real Materials V | "same distance as cobalt and iron": different measures | state both measures | to do |
+| 051 | TI Star | "1/φ³" left in 8 places after the v3 core correction | (10 − √5)/19 throughout | to do |
+| 053 | Ogdoecontahedron | corners "three-fold" vs "six-fold"; forbidden ball name | one count; truncated icosahedron | to do |
+| 058/059 | Narcissus papers | disagree on Goldberg type/citation; "heptahedron" with ten faces; Fig. 3 caption reversed | align | to do |
+| 060 | Plato's Five in the Octet | O ⊃ C both classical (§2) and new (§5) | drop the "new" claim | to do |
+| 063 | Pentagons for the Kites | forbidden ball name (3 places) | truncated icosahedron | to do |
+| 075 | HexOct Family | 402 weights; λ = 1/10 counted twice | 401 | to do |
+| 076 | Silent Golden Station | (C) constants 6 and 3 should both be 24; (E) listed proved, no proof; "or" joins two different numbers | fix constants; prove (E) or relabel; fix the number | to do |
+| 077 | Dehn Test | corner counts (7, 10, 10, then 12); hexagons are centrally symmetric (reason false); eleven beyond the uniform one | fix all three | to do |
+| 079 | All Five Golden Pairs | minimal polynomial is 4z⁴ + 8z³ − 18z² + 8z − 1 for x; ℚ(√5) sentence contradicted by Thm B; header/footer version mismatch | fix | to do |
+| 080 | Golden on the Octahedron | "any dimension" overstates Main Thm (b); header/footer mismatch; check 1/φ² in Table 2 | fix | to do |
+| 081 | Star Cores | "0.2 to 4 per cent" vs table 0.07–4.4 | 0.07 to 4.4 | to do |
+| books | Quanta I/II and translations | "rigorously verified"; 79 vs 89 papers; Au–Yb "about 2%" | fix in the next edition | to do |
+
+## Kind B
+Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, after kind A.
