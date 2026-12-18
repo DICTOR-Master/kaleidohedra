@@ -1,0 +1,7 @@
+13-III up piece (frame) F13 E30 301036-100(18) frame volume 3 corners 19
+motions 2 frame lattice [(Fraction(1, 1), Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(2, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1), Fraction(2, 1))] det 6 = 2 x frame vol: True
+dual functionals [(2, 1, 1), (-2, 2, -1), (0, 0, 1)] [Fraction(3, 1), Fraction(6, 1), Fraction(2, 1)]
+near pairs 88 (face planes)
+fan from (Fraction(0, 1), Fraction(0, 1), Fraction(5, 2)) : 25 tetrahedra, volumes sum 3
+written P4Cell13.lean, 2189 lines
+FINAL ok

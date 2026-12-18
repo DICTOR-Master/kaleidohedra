@@ -482,3 +482,11 @@ turned over), checked exactly in exact_ix.py. Eighteen Part IV symbols in Lean.
   Lattice (1,-1,0), (1,1,0), (0,0,3) (resp. 11/3), covolume 8 x volume; 64 near pairs; fans of 6 and 9 tetrahedra. Standard axioms.
   CORRECTION to the 17 Dec note above ("fills space with congruent copies only if mirror images count"): the column there used J
   and its mirror J', but this tiling uses directly congruent copies of J only. 8-XXI and 8-XXI-1 fill space by rotations alone.
+- LEAN 22 (18 Dec, job p4-lean-13, FINAL ok): GoldbergRevisited/P4Frame.lean (NEW, general) and P4Cell13.lean (scripts/gen_xiii.py,
+  results/gen_xiii_2026-12-18.txt). P4Frame: tiling_of_frame moves a tiling found in a linear frame E (cell P, invertible affine
+  maps h k, lattice b) into space as a tiling by isometric copies g k '' (E '' P), given g k (E z) = E (h k z); affR (affine maps
+  with inverse matrix), volume_affR_image; hexF the triangular frame (u, v, z) -> (u + v/2, sqrt3/2 v, z). 13-III, one member
+  (exact_xiv.py, k = 1, h = 2; 19 corners, faces 3 octagons, 1 hexagon, 3 quads, 6 triangles): frame corners rational; up piece and
+  down piece (real half-turn (x,y,z) -> (-1-x, y, 2-z), frame [[-1,-1,0],[0,1,0],[0,0,-1]]); frame lattice (1,1,0), (-1,2,0),
+  (-1,0,2) = real (3/2, sqrt3/2, 0), (0, sqrt3, 0), (-1, 0, 2); 88 near pairs; 25-tetrahedron fan. goldberg13III_fillsSpace and
+  goldberg13III_eq (the corners in space, with sqrt3), standard axioms.
