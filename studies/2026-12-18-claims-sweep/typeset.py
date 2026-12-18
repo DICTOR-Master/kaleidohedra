@@ -6,7 +6,7 @@ rows=[];cur=None;papers=[]
 for f in files:
     for line in open(f):
         s=line.strip()
-        m=re.match(r'^(\d{3})\s{2,}(.+?)\s+\((10\.5281/zenodo\.\d+)[^)]*\)\s*$',s)
+        m=re.match(r'^(\d{3})\s{2,}(.+?)\s+\((10\.5281/zenodo\.\d+)[^)]*\)',s)
         if m: cur=[m.group(1),m.group(2),m.group(3),[]]; papers.append(cur); continue
         if cur and s.count(' | ')>=3:
             parts=[p.strip() for p in s.split(' | ')]

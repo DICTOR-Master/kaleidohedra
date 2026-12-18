@@ -1,0 +1,133 @@
+AUDIT OF PAPERS 040-049 (#65-#74): CLAIMS WITHOUT A WRITTEN OR LEAN PROOF
+
+I read all ten files in full. The fields on each line are: kind | section clue | claim | support the paper gives | does the paper itself mark it as only checked or conjectural?
+
+040  The Red Queen 120-cell  (10.5281/zenodo.23717292)
+EXACT-COMPUTED | §2 | 120-cell built from the White Queen: corners are her 600 cell centres; 1200 edges, 720 regular pentagons, 120 regular dodecahedra | "Checked exactly ... (13 of 13 checks)" in Q(√5) | no
+UNCLEAR | §2 Layers and core | 600 corners in fifteen layers 20, 20, 30, 60, ...: "exactly the Cleo shells of the White Queen" | one-line reason (her cell centres are the corners); how the counts were obtained not stated | no
+OBSERVED | §2 | the 120 cells stand in nine layers, "each one kind of piece in the perspective view" | perspective render (Fig. 1) | no
+OBSERVED | §2 | "The two cores exchange one for one": 20 Cleo-Icos to 20 corners, 12 icosahedron corners to 12 pentagons | asserted | no
+OBSERVED | §2 How it closes | "In the perspective view the pieces close with no gaps and no overlaps, slightly bent" | perspective view | no
+FLOAT | §2 | three dodecahedra fill 349.7°, leaving a 10.3° gap; five tetrahedra leave 7.36° | decimal degrees | no
+EXACT-COMPUTED | §3 Main theorem (1)-(3) | the five pyramids are perspective cores; shadows have exactly the edge² ratios 3/8, 1/2, 3/4, (5+√5)/8, (9+3√5)/8 | "Proof": exact build and projection, "All ten cases agree exactly (10 of 10)" | no (called Theorem and Proof)
+EXACT-COMPUTED | §5 | {5/2,5,3}: spike side edge "exactly φ times its base edge"; the twelve spikes cast Aristotle's dodecahedron pyramids | "checked exactly" | partly (says "checked")
+EXACT-COMPUTED | §6 | one-pattern-per-gap lemma "holds here too (cuts at ¼, ½ and ¾ of every gap cross the same edges), so this list is complete" | three sample heights per gap | no
+EXACT-COMPUTED | §6 Atlas | 124 slice patterns (31, 45, 33, 15), with the face and vertex ranges given | exact slicing in Q(√5) plus 17 atlas checks | no
+EXACT-COMPUTED | §6 | cell-first slices pass through the rhombicosidodecahedron, truncated icosahedron, truncated dodecahedron and icosidodecahedron; dodecahedra are "her only all-pentagon slices" | exact slices | no
+EXACT-COMPUTED | §6 Shadows | four shadows (table of counts); each "filled exactly once by its front cells and once by its back cells" | "exact volume" | no
+EXACT-COMPUTED | §6 | each shadow is the polar of the White Queen's middle slice, and each middle slice the polar of her shadow | among the 17 checks | no
+OBSERVED | §6 | "Every face that is not a pentagon is a side-on cell seen flat" | asserted | no
+NEW | §7 | "We found no earlier statement that Aristotle's five pyramids are exactly the perspective cores ... nor of the star core of {5/2,5,3}" | library, web, Coxeter and Boole Stott listed | qualified
+
+041  The Focus  (10.5281/zenodo.23717731)
+EXACT-COMPUTED | §3 Exact check | Hexagonality Law checked in 1064 cases across five families with no failure | exact rational weight walks, polynomial identities in λ | yes (labelled "Exact check")
+EXACT-COMPUTED | §3 | the hypothesis that a piece is fixed by its two neighbouring layers holds for every role except the Laves foot atom above λ = 17/96 | "checked in #64" | no
+EXACT-COMPUTED | §3 | for the Laves foot atom, "the law holds in every test above" | exact tests | yes ("open problem")
+EXACT-COMPUTED | §3 Two kinds of layer | a single hexagonality "fails exactly for the stackings ABCB and ABCBAB" | 320 tests, 74 failures, stackings of at most 6 layers only | no
+EXACT-COMPUTED | §5 map, RCP row | counted face to face from one cell, the 600-cell's cells "fall into 16 shells" | status "shell counts exact" | yes (status column)
+EXACT-COMPUTED | §5 map, Six turnings | "six turnings between the main views; 14 swap moments; cells swap front and back in pairs" | status "proved (exact)", meaning computed in a study, not in a paper | yes (status defined)
+OBSERVED | §5 map, Kyushindo | golden nested shells echoed by the 600-cell's slices and shadows | none | yes ("to test")
+OBSERVED | §5 map, Gnomon ladders | "every turning angle has cosine √(a + b√5)" | none | yes ("stage 0")
+OBSERVED | §5 map, Scutoids | the Janus, Ganesha and pure pieces "are scutoids" | visual likeness | yes ("likeness only")
+OBSERVED | §6 | when a view or a stacking changes, pieces change "by swapping, never by appearing from nothing" (the 600-cell included) | asserted; a theorem only for stackings | partly
+NEW | §7 | "We found no statement that the volumes ... are exactly linear in the hexagonality, or that this is equivalent to the Swap Rule" | library and web searches listed | qualified
+
+042  Random Stackings and Stacking Faults  (10.5281/zenodo.23718814)
+EXACT-COMPUTED | §4 table | classical faults turn 1, 2, 2 layers hexagonal (cubic crystals) and 1, 2, 3 layers cubic (hexagonal crystals) | Jagodzinski count on 18-layer sequences (faults.py); I re-checked two by hand and they agree | no
+EXACT-COMPUTED | §4 Rock salt | at λ = 1/3, changes per hexagonal layer +71/3456, −215/10368, +1/10368, +1/10368; V(cc) and V(hh) given as decimals | exact weight walks | no
+FLOAT | Fig. 1 | piece volumes "agree with the exact volumes of the run to nine decimals"; tetrahedral holes "about a thousandth" of the others | rendered cells | no
+EXACT-COMPUTED | §2 | two-layer dependence holds "for every role computed except the Laves foot atom above λ = 17/96" | "#64 found this" | no
+EXACT-COMPUTED | §5 Result | all 13 non-pure stackings up to 8 layers, all windows, every Laves role including M0: "390 of 390 exact tests" | exact rational walks, census checks | yes ("open problem")
+UNCLEAR | §5 / Abstract | the nine listed 7- and 8-layer stackings are all of them ("every stacking up to eight layers") | enumeration method not stated | no
+NEW | §7 | "We found no statement that the volumes ... are fixed exactly by its hexagonality, or that faults change them by whole multiples" | searches listed | qualified
+
+043  Real Polytypes and the Hexagonality Law  (10.5281/zenodo.23719276)
+FLOAT | §3 SiC | computed SiC volumes lie on the line in h "to within the rounding" (largest departure 0.008–0.011 Å³) | arithmetic on published lattice constants | yes ("within the precision")
+FLOAT | §3 | measured SiC volumes differ between laboratories by up to 0.13 Å³, more than the whole effect | published data | no
+FLOAT | §3 Si/Ge | Si and Ge bend by up to 0.019 and 0.016 Å³ (about 0.04%); volume J2 "of the size of" J1 | solved from Keller et al.'s 3-decimal volumes | partly (the two silicon sets disagree)
+FLOAT | §4 | fault ratios Ge 2.25 : 2.06 : 1, Si 4.10 : 2.38 : 1 | published energies | no
+FLOAT | §5 | SiC band-gap line misses by up to 0.2 eV; J1 = 0.43, J2 = 0.19, J3 = 0.06 eV | published gaps | no
+FLOAT | §6 | dhcp cerium has 1.2% more volume than fcc, "thirty times" the SiC or Si change | published lattice constants | yes ("a line cannot be tested")
+NEW | §8 | linear in h exactly when J2 = J3 = 0: "we did not find it stated in this form, nor its link to" #66 | sources listed; also called "a direct consequence" | qualified
+
+044  The Hexagonality Law and the Fibonacci Stacking  (10.5281/zenodo.23723070)
+EXACT-COMPUTED | §3 | rock salt, λ = 1/3, Fibonacci averages: ball 10999/20736 − (71/6912)√5, octahedral 9715/20736 + (215/20736)√5, tetrahedral 11/20736 − (1/20736)√5 | exact walks (golden.py); I checked they agree with #67's changes and sum to 1 | no
+FLOAT | Fig. 1 | 16-layer render volumes "agree with the exact run to nine decimals" | render | no
+EXACT-COMPUTED | §4 | Fibonacci words of length 5, 8, 13, 21 "close after repeating them once, twice or three times" into 15-, 16-, 26- and 63-layer stackings | fib_words.py; four cases | no
+EXACT-COMPUTED | §4 Result | every Laves role including M0 keeps the law on the 15-, 16- and 26-layer approximants: "90 of 90 tests" | exact walks | yes ("the law is not proved")
+EXACT-COMPUTED | §5 | hard-core configuration counts for N = 2 to 15 agree with Fendley–Schoutens–de Boer, and so does the Witten index | enumeration (count.py) | no
+EXACT-COMPUTED | §5 | for N = 6 the closing configurations are the cubic stacking and the three positions of 6H | enumeration | no
+NEW | §7 | "We found no statement that a Fibonacci order of the layer types gives the golden proportions ... or exact golden-ratio volumes" | searches listed; Farkas-Jahnke credited | qualified
+
+045  The Hexagonality Law in Real Materials II  (10.5281/zenodo.23723566)
+FLOAT | §3 | at close packing the stacking entropy is "about 90% of the law's form" | ratio 55 : 6 from Mau–Huse | partly ("the form only, not the numbers")
+FLOAT | §4 table | nearest shares 0.78, 0.39, 0.70; margin changes from +0.17 to −0.57 meV per pair per GPa | first-order pressure.py on published data | yes ("at first order")
+FLOAT | §4 | silicon's margin over 6H closes near 8 GPa; germanium's at 24–50 GPa | first order | yes ("a tilt, not a predicted phase")
+OBSERVED | Abstract | in Si and Ge, pressure tilts toward hexagonal-type stackings "mainly through the farther term" | asserted | no
+
+046  The Hexagonality Law in Real Materials III  (10.5281/zenodo.23726065)
+UNCLEAR | §2 | edge-sharing tetrahedral pairs (0.707a apart) number 6 − 3h per ball | explicit coordinates, six stackings; arithmetic type not stated | yes ("computed, not proved here")
+FLOAT | §2 | face-sharing pair 0.408a: 1.20 Å in Ti, 1.32 Å in Zr; edge pairs 2.28 Å in Zr, 2.09 Å in Ti; real c/a shifts distances about 3% | decimal arithmetic | partly ("no claim made" for Ti)
+EXACT-COMPUTED | §3 table | LPSO stackings 10H, 18R, 14H, 24R have h = 3/5, 2/3, 5/7, 3/4 | "checked with Jagodzinski's rule" (lpso.py); 10H re-checked by hand | no
+FLOAT | §3 | Zn + Y content 15% × (1 − h) gives "their 6.0, 5.0, 4.3 and 3.7%" | arithmetic (15/4 = 3.75) | no
+FLOAT | §4 table | cobalt energy per cubic layer within ±20% of one constant; iron volume linear within 0.1 Bohr³, 4H 12 meV above the line; |J2/J1| = 0.15, 0.17 | published data | no
+FLOAT | §4 | CrCoNi: the law's ESF = ISF misses by 15–36 mJ/m²; 2σ ≈ 18 mJ/m² | published data | no
+FLOAT | §4 | Co and Fe: "about four fifths of a fault's cost is the per-cubic-layer term" | fitted numbers | no
+OBSERVED | §4 | "The 10H of iron in that set is the same stacking as the magnesium 10H of §3" | asserted | no
+
+047  The Hexagonality Law in Real Materials IV  (10.5281/zenodo.23728288)
+FLOAT | §3 / Abstract | volumes of four BaRuO3 polytypes "lie on one straight line", 64.25 + 6.82h (within 0.2% for three; 6H −0.97%) | measured volumes; how the line was fitted is not stated | partly (6H "c known to two figures")
+FLOAT | §3 | BaMnO3: 4H volume 0.5% below the 3C–2H line; energy 278 meV below it | Chen–Millis DFT values | no
+OBSERVED | §4 Proposition | lithium bound x ≤ 1 − h_gap | stated with no written proof | no
+FLOAT | §4 | H1-3 layer spacing 4.52 Å lies on the law line (4.525 Å), within 0.11% | published spacings | partly ("this agreement is expected")
+OBSERVED | Abstract | Pauling's third rule and the tolerance factor "are measured by one number, the hexagonality" | face count proved; the tolerance link rests only on observed trends | no
+
+048  The Hexagonality Law in Real Materials V  (10.5281/zenodo.23728922)
+OBSERVED | §2 Theorem (ii) | eclipsed third neighbours "at 5/3 of the bond length (staggered third neighbours lie at 1.915 and 2.517 bond lengths)" | not derived in the Proof | no
+OBSERVED | §2 | "The eclipsed bond is the only geometric difference ... up to third neighbours, so any property that is a sum of local bond terms is a straight line in h" | asserted | no
+FLOAT | §3 table | III-V: ΔEc within 4% of the law line, Δcf 7%, ΔEv 10%, Eg 11% | Belabbes et al. data | no
+FLOAT | §4 | distance from the law: tin 0.02, Ge 0.08, diamond 0.15, Si 0.32, SiC 1.03 | (|J2|+|J3|)/J1 from Ziembicki et al. | no
+FLOAT | §4 | Ge 6H and 4H "within 6% of the law line"; Si "21–24% below it" | Keller energies; basis of the % not stated | no
+OBSERVED | §4 | "Near the law one stacking wins clearly; far from it, many compete" | five materials | no
+OBSERVED | §5 Prediction | disordered ice of cubicity Φ releases 37.7Φ J/mol; its excess vapour pressure scales by Φ | follows from the law | yes ("Prediction", "untested")
+NEW | §5 | "we found no published set that pairs cubicity with enthalpy" | web searches | qualified
+
+049  Spin Ice and Kagome Magnets on Every Stacking  (10.5281/zenodo.24038200)
+UNCLEAR | §2 / Abstract | per tetrahedron, 3h/2 boat-shaped six-loops, 2 − 3h/2 chair-shaped, three eight-loops, in every stacking | "Counted from explicit coordinates" on 3C, 2H, 4H, 6H, 9R | no
+UNCLEAR | §3 | loop counts for lengths 6 to 34 (24, 48, 480, ..., 27416593190640) "identical to the last digit" on five stackings | program on a 36×36×36+ cell; "every bond checked against its length"; the equality itself is cited as proved in #102 | yes ("computed here")
+UNCLEAR | §3 / Fig. 1 | neighbour shells of 4H lie in between; shells "differ by up to 5%" | coordseq.py | no
+UNCLEAR | §4 | each Mn has 8 Mn and 4 X neighbours, 2 in-layer and 6 tilted triangles, and one third of an Mn-only octahedral hole, in all stackings | "counted from explicit coordinates" on five stackings | no
+OBSERVED | §3 Entropy | spin ice and water ice have the same frozen-in entropy in every stacking, disordered ice included | equal loop counts | yes (§5(2): "not exact")
+OBSERVED | §4 | the Swap Rule "applies to these layers unchanged" | asserted | yes ("we do not test it again")
+NEW | §7 | "We found no earlier statement that diamond-like networks of different stacking have equal counts of non-backtracking loops" | searches; closed walks credited to Nagle and Thorpe | qualified
+
+COUNTS BY KIND
+040: OBSERVED 4, FLOAT 1, EXACT-COMPUTED 8, UNCLEAR 1, NEW 1
+041: OBSERVED 4, FLOAT 0, EXACT-COMPUTED 6, UNCLEAR 0, NEW 1
+042: OBSERVED 0, FLOAT 1, EXACT-COMPUTED 4, UNCLEAR 1, NEW 1
+043: OBSERVED 0, FLOAT 6, EXACT-COMPUTED 0, UNCLEAR 0, NEW 1
+044: OBSERVED 0, FLOAT 1, EXACT-COMPUTED 5, UNCLEAR 0, NEW 1
+045: OBSERVED 1, FLOAT 3, EXACT-COMPUTED 0, UNCLEAR 0, NEW 0
+046: OBSERVED 1, FLOAT 5, EXACT-COMPUTED 1, UNCLEAR 1, NEW 0
+047: OBSERVED 2, FLOAT 3, EXACT-COMPUTED 0, UNCLEAR 0, NEW 0
+048: OBSERVED 4, FLOAT 3, EXACT-COMPUTED 0, UNCLEAR 0, NEW 1
+049: OBSERVED 2, FLOAT 0, EXACT-COMPUTED 0, UNCLEAR 4, NEW 1
+
+POINTS TO CHECK FIRST
+1. #65 (040) uses "prove" with only a computer check. The abstract says "We prove that all five of these pyramids ...", and §3 is headed "Theorem" with a "Proof". That proof is an exact computer check of ten cases ("10 of 10"), with no written argument. Its atlas claims "so this list is complete" on the strength of cuts at three sample heights per gap; the lemma itself is cited from #63.
+2. The status labels in #66 (041) disagree with #65. #66 defines "Proved" as "an exact proof in a published paper" and "Proved (exact)" as exact computation, yet its map marks #65's five pyramids and Red Queen (and #63's White Queen) as "proved". #65's support is exact computation.
+3. #66 (041), the two-kinds law for cadmium iodide: "The same proof, with f and g allowed to depend on the kind, gives T = ..." is a one-sentence sketch. The Swap Rule for each kind, which it needs, is not stated as a hypothesis.
+4. #66 (041), RCP row of the map: "neighbouring cells meet at the angle with cosine (1 + 3√5)/8". The 600-cell's dihedral angle (about 164.48°) has cosine −(1 + 3√5)/8; the positive value belongs to the angle between the cell normals. The wording should be checked.
+5. "Exactly" is stated wider than the theorems. The abstract of #67 (042) says "each kind of piece averages exactly" and "both are exact", but Theorems 1 and 2 need the Swap Rule, and the Laves foot atom is only tested. The abstract of #69 (044) says "every kind of piece then averages exactly", while its Theorem (iv) is limited to pieces "to which the Hexagonality Law applies". #69 §1 says the Hexagonality Law (with the rule of halves and the Swap Rule) "hold on every stacking", while #66 and #67 call the Laves foot case an open problem.
+6. #67 (042) says the law holds exactly "on every stacking up to eight layers". This depends on the nine listed 7- and 8-layer stackings being all of them, and the enumeration is not described. The count of 9 does match the known polytype counts (3 and 6).
+7. #69 (044) §4 says the words close "after repeating them once, twice or three times". None of the four cases listed closes after one repeat, and the general statement rests on four cases.
+8. The abstract of #70 (045) says Si and Ge tilt "mainly through the farther term". Its own table gives germanium a nearest share of 0.70, so the nearest term is larger there; only silicon (0.39) fits the sentence.
+9. #71 (046) writes 15% × 1/4 as "3.7%", attributed to the authors; it is 3.75.
+10. #72 (047):
+   - The abstract says the four BaRuO3 volumes "lie on one straight line", but 6H is off by −0.97%, and how the line 64.25 + 6.82h was fitted is not stated.
+   - §7 says the lithium bound is "stated here with proofs", but the Proposition has no written proof.
+11. #73 (048), Theorem (ii): the distances 5/3, 1.915 and 2.517 appear in a Theorem whose Proof does not derive them. In §4, "within 6%" and "21–24% below" do not say what the percentages are taken of. As a share of the value itself, 4.5 against 5.3 is 15% off; the 6% only fits as a share of the full change.
+12. #73 (048) says "Diamond sits at the same distance as cobalt and iron in #71". #73 measures distance as (|J2|+|J3|)/J1 = 0.15, while #71 reports |J2/J1| = 0.15 and 0.17. These are different measures; diamond's |J2/J1| is 0.135.
+13. Which paper ends the materials series? #73 says "This closes the series on real materials" and that the series is complete. #74 then presents itself as "the last materials study" and says it "closes the line of work on materials".
+14. The abstract of #74 (049) lists the boat and chair loop counts (3h/2 and 2 − 3h/2) under "We count exactly". They are only counted on five stackings and are not part of Theorem 1.
+15. The abstract of #68 (043) says the Si and Ge volume couplings J2 "are of the size of J1". Its table gives J2/J1 = 0.31 for Ge and 0.45 to 1.14 for the two Si sets, which disagree with each other.

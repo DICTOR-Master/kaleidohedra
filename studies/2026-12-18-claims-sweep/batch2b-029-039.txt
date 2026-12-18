@@ -1,0 +1,164 @@
+AUDIT OF PAPERS 029–039: CLAIMS NOT PROVED IN WRITING
+(All eleven files read in full. Kinds: OBSERVED, FLOAT, EXACT = exact computer check with no written proof and no Lean, UNCLEAR, NEW. Results these papers cite from DICTO's own earlier papers are marked "own paper". Those are not work published by others, but nothing in the present paper supports them.)
+
+029  The DICTO Sunstar  (10.5281/zenodo.23497703)
+EXACT | §1 Dogstar | the six roofs entering an odd cell "meet each other only in faces (exact: pairwise intersection volume 0)". The written tiling argument rests on this | ℚ(√5) script sunstar_exact.py | no
+EXACT | §1 Which stellation | the core's 12 planes give 63 cells, each wholly inside or outside; Dogstar = core + 12 pyramids + 24 of 30 wedges + 8 of 20 spikes | exact script | no
+EXACT | §1 | "The Dogstar also lies wholly inside its own cube's stella octangula (exact)" | exact script | no
+EXACT | §2 | the six Dogstars of the 1/φ³ Sunstar lie wholly inside the great star; 24 tips on its surface; "the fit is tight, at exactly 1/φ³" | exact script, plus a star-shaped argument "checked for all 63" | no
+EXACT | §3 Contacts | neighbouring dodecahedra "do not overlap and touch on exactly one thick Penrose rhombus", 108° at the ridge point | exact clipping (the "this is all of it" step is argued in writing) | no
+OBSERVED | §3 | "Dodecahedra two cells apart along an axis do not touch." | none stated | no
+EXACT | §3 | Sunstar-Octa meets on 12 rhombi; Sunstar-Rhombi on 18 (12 along edges, 6 along short diagonals) | sunstar_clusters.py | no
+EXACT | §3 How they fill space | the clusters tile with loose Dogstars on 4, 12, 25 lattices (2, 1, 9 up to symmetry); 4, 5, 7 loose Dogstars per piece | "checked in [2] (cluster_exact.py)", own paper | no
+OBSERVED | §3 | octet pattern (8 Sunstar-Tetras round each Octa) and pyrochlore network of Sunstar-Tetras | by analogy with the Jewel only | no
+OBSERVED | §3 | "without overlap at most one Dogstar in six can be inside a Sunstar-Octa" | none stated | no
+EXACT | §4 | 24 roofs pairwise without overlap; the Key's double roofs share their base; each Sunstar-Hexa meets 12 neighbours on exactly two rhombi, no overlaps | "checked in full", exact | no
+OBSERVED | §5 | Sunstar and Stella–Jewel lattices share cells and roofs; a dodecahedron minus its six tips is the Jewel; tip (√5−1)/192 lies inside the neighbour's stella octangula | asserted, leans on [2] | no
+NEW | §1 "What follows is new"; §6 | Star Chain Reaction, clusters as solids, Sunstar-Hexa and Hexa-Key not found | library full text plus web searches on 8–9 and 20 Oct | yes (limited to sources checked)
+
+030  The Polyhedral Stretching Theorem  (10.5281/zenodo.23567586)
+FLOAT | §2 | the dodecahedron's belt "had 10 or 12 rhombi" | 2,000 random directions, numpy | yes ("what the sample showed")
+FLOAT | §3 table | face counts for each special direction (e.g. body diagonal: 12 pentagons, 12 rhombi, six of them squares; five-fold: 10 alike rhombi of 58°/122°) | sweep_theorem.py, numpy | no
+FLOAT | §4 Fig. 4 | face-diagonal rhombi: 2 at 45°/135°, 4 at 55°/125°, 4 at 69°/111° | numpy | no
+OBSERVED | §4 | "For any slide length the faces keep their kinds; only the belt's long sides change" | asserted | no
+FLOAT | §5 Corollary | three caps: 12 pentagons, 15 rhombi, 2 triangles (29 faces); four caps: 12, 18, 4 (34). The equal-edge part is argued | caps34.py, numpy | no
+OBSERVED | App. A | the triangle/tetrahedron edges are "not parallel to edges of the dodecahedron in the positions used" (the corollary needs this) | asserted | no
+FLOAT | §5 | a turned two-cap belt "cannot" become triangles: the best band is off by a third of an edge (0.336) | gyro_caps.py, numpy | no
+FLOAT | §6 | stretched/capped tetrahedron and octahedron give the cuboctahedron, truncated tetrahedron, J7, J3, J15; the stretched cube is a box, hexagonal prism or zonohedron | identify.py, numpy | no
+FLOAT | §6 table | face counts of the icosahedron family (e.g. three caps: 15 triangles, 3 rhombi, 3 pentagons, 2 hexagons) | icosa_family.py, numpy | no
+FLOAT | App. B | void between two dodecahedra: volume φ³ + ½, no overlap | void_volume.py, numpy | no
+FLOAT | §7 / App. B | the nets were "checked to lie flat with no faces overlapping" | nets.py, numpy | no
+OBSERVED | §7 | the telescoping model "extends to about 2.7 edges" | paper model | no
+NEW | §6, §8 | stretched icosahedra "none was found in the sources checked" ("new-looking"); the face-diagonal, body-diagonal and five-fold sweeps and the cap forms were not found | library plus web, 22 Oct | yes ("may exist somewhere unnamed")
+
+031  One Move Each  (10.5281/zenodo.23606895)
+EXACT | §3 Main theorem | each of the 5 solids tiles by translation, has corners in the stated field, is congruent to its classical construction, and has the faces, symmetry and volume of Table 1 | exact replay, 223 checks. Lemma 1 is written; the "Proof" is the computation | no (listed under "Proved here")
+EXACT | §3 proof | the classical gluings: pieces are disjoint, lie inside, and add up | exact check | no
+UNCLEAR | §3 "Two further facts" | shrinking the stretch zone gives back the Bain RD; shrinking any one of 6 zones gives the regular-hexagon ED; a 60° pair gives a hexagonal prism | "come out of the Bain rows"; method not stated | no
+EXACT | §3 | perfect point: "every face is a regular polygon or ... two equilateral triangles" | exact data | no
+EXACT | §4 | Bain third free line: 8 rhombi of 60°, hexagons 135°/135°/90°, volume 2+2√2 | data file | no
+EXACT | §4 F7 | free-line angles (60/60/36/36, 36/36/72/72, 37.76/…); both F7 solids C2h, with the faces and volumes φ²+2 and φ³+½; they tile | Lemma 1 applied by exact computation | no
+OBSERVED | §4 | the first two lines are icosahedral 2-fold axes, the third is not; "this is why F7 has exactly two members" | asserted | no
+EXACT | §5 Prop. 3(a),(c) | γ=36°, Cell=1 gives Bilinski exactly; B congruent to T minus any 2 zones (all 15 pairs); glued from 2 acute + 2 obtuse rhombohedra "in two ways" | "rows of the exact study" | no ("Proved here")
+NEW | §4 | Theorem 2 "we did not find it written out ... expect that it is known" | library | yes
+NEW | §5 Remark | F1 as a linear image of B "stated nowhere"; the 2+2 count is given by no source | library full text, 23 Oct | yes
+
+032  David and Goliath  (10.5281/zenodo.23632359)
+EXACT | §3 Main theorem (i)–(iii) | power cells at λ=3/4 are Goliath (20 faces, 12 corners of degree 5, volume 7/2) and David (1/6); 2+6 per cell; David meets only Goliaths | exact rational computation; a written containment-plus-volume argument reduces the theorem to it | no
+EXACT | §3 | λ=3/4 is a flip (Cr–Cr bonds die, Si–Si axis bonds are born); "not a switch point" | census of #53, own paper | no
+EXACT | §4 Cor. 1 | the 12 Cr nearest Si(1,1,1) are exactly Goliath+(1,1,1); David+(1,1,1) is an empty Cr4 tetrahedron | exact_pairs.txt | no
+EXACT | Table 1 / §5 rock salt | at 4−2√3: 6 squares, 12 hexagons, 32 corners, 48 edges, all edges 2√3−3, volumes 137−78√3 and 78√3−135 | exact_pairs.py in ℚ(√3); called "proved exactly here" | no
+EXACT | §5 zinc blende | at λ=1: a capped regular octahedron and a regular tetrahedron; edges 2√2 and √3; volumes 40/3 and 8/3 | exact_pairs.py; "proved exactly here" | no
+OBSERVED | §5 | the rock salt pair "is the rhombic dodecahedral honeycomb with its four-valent corners cut off into cubes, at the one cut where all edges are equal" | asserted | no
+OBSERVED | §5 | "Each cap is one quarter of a regular tetrahedron ... cut from its centre"; so the tiling is a re-glued octet | asserted | no
+EXACT | Table 1 | Weaire–Phelan, octet and CsCl rows "exact in [1, 2]" | own papers | no
+EXACT | §5 Observation 1 | in 5 of 6 pairs the smaller piece has only unlike bonds | read off #53 | yes ("observation, not a theorem")
+NEW | §4, §7 | the walk landing exactly at 3/4, the plain statement Z12 = Jessen hull, and any tiling by Jessen hulls + tetrahedra: none found | library, ~5 web searches, wikis | yes
+
+033  Sonsam and Lahdeli  (10.5281/zenodo.23635824)
+EXACT | §3 Theorem | twinned walk stops at −1/8, 5/24, 3/8 with the stated pieces, face counts and volumes; "no stop is missed" | census engine (exact, sympy); only irreducibility is argued in writing | no
+EXACT | §3 | the cubic octet walk has "no stop between" octet and cubes | census engine | no
+EXACT | §3 Webs of bonds | bonds per piece at each stop (e.g. Ian Dury: 3 rhombohedron + 10 Ian Dury bonds) | census, own paper | no
+EXACT | §4 Counts | Sonsam 19/30/13, Lahdeli 12/18/8, Ian Dury 16/27/13, Blockhead 10/18/10 | census data plus Euler check | no
+UNCLEAR | §4 | "Ian Dury has only the angles of the cube family (35.26°, 54.74°, 90°, 120°, 135°)" | none stated | no
+OBSERVED | §4 | Sonsam's 9-gon "lies on a mirror plane"; "Lahdeli ... is Delilah's twin"; every twinned piece "has a mirrored twin of a cubic piece" | asserted | no
+OBSERVED | §1 | ratio search: on rock salt and zinc blende "the ratio passes every value with the same two shapes"; Laves gives the classical cells; only the twinned octet gives new shapes | search described, arithmetic not stated | no
+FLOAT | §5 | "three keyings pass" for each pair; Sonsam-K ≈0.1735, Lahdeli-K ≈0.3602, Ian Dury-K ≈0.3111, Rhombo-K ≈0.0849 | manifold3d, double precision | yes ("These volumes are floats")
+OBSERVED | §5 | "smaller keys give the same shapes in miniature, larger ones make knife edges" | none | no
+FLOAT | §6 | Sunstar as rock salt's keyed switch point: "the app's solids agree with cube ± roofs to 10⁻⁷" | float comparison (the keying lemma is written) | yes (tolerance given)
+UNCLEAR | §7 | "At λ = 3/8 Blockheads touch only Blockheads" | no source stated | no
+NEW | abstract, §8 | Sonsam, Lahdeli, Ian Dury, Blockhead, the twinned equal-volume point, the keyed forms and the Sunstar reading: not found | 4 library queries, 2 web searches | yes ("an unnamed drawing ... may exist")
+
+034  One Turn Is a Gnomon  (10.5281/zenodo.24409083)
+EXACT | §2 Table 2 | rTI and jtI volumes; "The volumes grow strictly" | exact hull sums. Coordinates were first recovered from float data (error <10⁻⁶), later rebuilt exactly [S3] | no
+EXACT | §3 Thm A(i) | Cleo star, RT and M (32 corners each) are pairwise not similar, so only I and I·φ³ are similar; parts (ii)–(v) follow in writing | exact corner-matching test | yes ("computer-verified in exact arithmetic")
+EXACT | Table 4 | all pieces of a kind congruent; piece face counts; numbers of separate parts; pieces sum to the layer; "none is regular (2 to 7 edge lengths)" | exact [S3]; floats propose the matchings | no
+OBSERVED | Table 4 | nearest classical forms (G4 ~ J9, G8 ~ J2, G9 ~ J1, Pimentels ~ J12) | descriptive | no
+EXACT | §3 Shapes across the cycle | no piece kind is similar to another step's piece kind, nor to any station | exact [S3] | no
+EXACT | Corollary A | Cleo = 2I, RT = 81I/φ², M = φ⁸I; the ten neat ratios; four golden steps | exact ℚ(√5); the exhaustive φ-power test is argued | yes ("computer-verified")
+EXACT | Prop. 1 | 23 windows, 11 single-point windows, "Dharma dodecahedron fits nowhere"; all stations invariant under 120 symmetries | float hull proposes facets, checked exactly | no (labelled exact)
+OBSERVED | Prop. 1 proof | the Cleo star in each face cone "is exactly the bipyramid conv(0, F, tipF)" | asserted | no
+FLOAT | Prop. 2(i) proof | at the six surviving heights, "tested at 60 digits, both P(h) and P(1−h) have an edge type with no closing triple" | 60-digit numerics (the root isolation is exact) | no; the proposition is labelled "exact"
+UNCLEAR | Prop. 2(ii) | apex edges of the golden polars "close in no combination (the nearest miss is 0.51°)" | decimal angles; whether the decision is exact is not said | no
+FLOAT | Thm B(iv) | dent poles ≈37.38° from the hexagon direction | floats (Appendix) | yes
+EXACT | §5 | Tricap placement: corners on the Unborn and the cube; dents inside the icosahedron, pairwise apart | exact [S2] | no
+EXACT | Remarks | Tricap polar edges in ratio 1 : tan 72° | [S2] | yes ("side fact")
+NEW | Thm B proof, §8 | (i) "not found ... likely known"; plus the list of results not found | library (8 queries), own papers, no web search | yes ("not a claim of novelty")
+
+035  From the Octet to Every Stacking  (10.5281/zenodo.23665945)  [series survey]
+Own paper | throughout | every "Precisely (#NN)" statement (#47: all 31 mixes with 7 connectors; #48: the only convex cut point; #51, #52, #53, #55, #56; #57: rule of halves) | "proved in the paper named"; no support in this paper | no
+OBSERVED | §1 | in Polyhedraverse "a slightly irregular truncated octahedron that still filled space" | app play | no
+OBSERVED | §1 | filled gaps of dodecahedral/icosahedral structures with bidiminished and tridiminished icosahedra | app play | no
+OBSERVED | §2 | "the range where the balls can touch ends exactly at the limits Linus Pauling gave" | none; not in the #52 box | no
+
+036  DICTO Janus c/h Pyrochlore  (10.5281/zenodo.23678751)
+EXACT | §2a Locality | every corner lies within squared distance 11/32 of its site | #57 engine (rational arithmetic) | no
+EXACT | §2a | a layer symmetry carries every piece and half onto its pure counterpart, 384/384; congruent at 12 weights, 768/768 | engine; this is the whole "Proof" | no
+EXACT | §4 | 3C stops ±3/8, ±1/4, holes 23√2/96; the 2H stop list | engine | no
+EXACT | §4 | "regular pyrochlore tetrahedra are exact pieces only on cubic layers" | general claim from the 2H run | no
+UNCLEAR | §2 | 4H Janus volumes 0.346 and 0.325; 0.339 cubic, 0.332 hexagonal | decimals; halves.py is "float division" | no
+EXACT | §3 | every corner belongs to exactly two tetrahedra | checked for 3C, 2H, 4H, 6H only | yes (names the four)
+OBSERVED | §3 | "the two empty holes are exactly the network's open spaces" | asserted | no
+NEW | §5 | rule of halves for pyrochlore stackings not found | 302-reference library plus web | yes ("most seen as titles and abstracts")
+
+037  The Swap Rule  (10.5281/zenodo.23683033)
+EXACT | §3 Theorem / §5 | for s ≥ ½, every piece = pure lower half + pure upper half | 1070 Farkas certificates. "Lateral and vertical domination arguments reduce the outside holes to finite lists": not given | no
+OBSERVED | §3 | the weight range "contains the whole walk of the cubic stacking for every s ≥ ½, and ... of every stacking for s ≥ 1" | asserted | no
+EXACT | Cor. 2 / Border | s ≥ 1: far halves equal (38 certificates); ½ ≤ s < 1: the c far half is a proper part of the h far half ("interior points are exhibited"; the cutting function is "concave") | certificates | no
+UNCLEAR | Cor. 3 | octahedral volumes exactly 4 : 5 : 6 on 5/24 < λ < 3/8 | reasoning given only "near the end of the walk" | no
+EXACT | §4 map | Swap Rule at every spacing tested from 15/16 to ¼; "every window has a rule" (stackings ≤ 6 layers) | rule finder, exact values | partly (theorem covers s ≥ ½)
+FLOAT | Fig. 1 | Ganesha part volumes 0.058005 and 0.196269 | decimals | no
+EXACT | §5 Sharpness | halves fail at s = 2/5 and above U(s); 4992/4992 comparisons | engine | no
+EXACT | Thm 2 | for ¼ ≤ s < ½, V = A(t) + B(t′); "The bound ¼ is exact" | 1706 certificates; the failure shown only at s = 1/5 | no
+UNCLEAR | §5 Range | bounds λ₋ and U from bisector sums, "four cases, symbolic" | not shown | no
+NEW | §7 | "No source checked states a halves rule or a Swap Rule" | library (1007 references) plus web | partly
+
+038  The Swap Rule in Crystals  (10.5281/zenodo.23709754)
+EXACT | §3 Theorem | four families, stackings of up to six layers: volume fixed by 4 layers (6 for the Laves foot atom); Swap Rule 299/299 | exact walks; locality "0 clashes" over the finite set only | no
+EXACT | Thm (2) | rock salt and CdI₂: rule of halves in full | polynomial comparison | no
+EXACT | Thm (3) | zinc blende: balls 40 and second atoms 34 of 43 windows keep halves; empty octahedral holes fixed mixtures in 4 of 43 | exact | no
+EXACT | Thm (4) | Laves, −11/32 < λ < 17/96: "every Laves stacking is cut into exactly the same pieces" | exact, ≤ 6 layers | no
+EXACT | §2, §5 | Laves network "on every stacking": icosahedral neighbourhoods; squared distances ¼, 11/32, 3/8; next neighbours ≥ 31/96; gives MgCu₂ and MgZn₂ | "checked exactly", up to six layers | no
+OBSERVED | abstract, §8 | "prove, exactly, that the Swap Rule holds in all four", "on every stacking" | the theorem covers ≤ 6 layers only | no
+OBSERVED | §4 | the Swap Rule outlasts the halves "because each piece's volume stays a sum of one share from each neighbouring layer" | asserted | no
+NEW | §7 | "no earlier statement" of either rule for these crystals | library plus one web search | partly
+
+039  The White Queen 600-cell  (10.5281/zenodo.23717227)
+EXACT | §3 | 62 patterns (9/17/21/15); largest slices 132/142/144/144 vertices; Appendix V/E/F | float hulls with exact face checks; the one-pattern-per-gap lemma is written | no
+EXACT | §4 Theorem | "Exactly twelve of the 62 slice patterns are made only of triangles" | enumeration only | no
+EXACT | §3 | 1636 four-sided faces, 46 squares, 104 kites with 104 symmetric cells | "checked exactly" | no
+EXACT | §5 | shadow counts (42/80; 52, 60+20; 56, 84+12; 44, 72+6) | exact modules | no
+EXACT | §6 Halves | front cells "fill the shadow exactly once, without gaps or overlaps" | projected volumes add up, exact | no
+EXACT | §6 table | front/back/side-on counts; kinds of front piece 7/22/33/20 | exact | no
+EXACT | §6 turnings | 14 moments, 20 patterns; 300/298/294 front cells; "accounts for every view" | exact ℚ(√5) | no
+EXACT | §6 Cleo shells | 15 shells; each shell's cells have the same six edge lengths in the perspective view (the palindrome is argued in writing) | exact | no
+EXACT | §6 RCP | 16 face-step shells 1, 4, 12, …, 1 | schlegel_shells.py | no
+OBSERVED | §6 | "in 31 layers of height from a cell" | none stated | no
+UNCLEAR | §7 | Fallen Humpty non-convex, dihedral angles 81.75°–243.20° | from #62 data; arithmetic not stated | no
+NEW | §8 | the full atlas, the all-triangle list, Humpty Dumpty and the layer counts: not found | library plus web | yes
+
+COUNTS BY KIND
+029: EXACT 8, OBSERVED 4, NEW 1
+030: FLOAT 9, OBSERVED 3, NEW 1
+031: EXACT 6, UNCLEAR 1, OBSERVED 1, NEW 2
+032: EXACT 7, OBSERVED 2, NEW 1
+033: EXACT 4, UNCLEAR 2, OBSERVED 3, FLOAT 2, NEW 1
+034: EXACT 8, OBSERVED 2, FLOAT 2, UNCLEAR 1, NEW 1
+035: OBSERVED 3, own-paper results restated 1 line (all of them)
+036: EXACT 5, UNCLEAR 1, OBSERVED 1, NEW 1
+037: EXACT 5, UNCLEAR 2, OBSERVED 1, FLOAT 1, NEW 1
+038: EXACT 5, OBSERVED 2, NEW 1
+039: EXACT 9, OBSERVED 1, UNCLEAR 1, NEW 1
+No paper in this batch mentions Lean or any other proof assistant.
+
+POINTS TO CHECK FIRST (the paper says "proved", "prove" or "exact", but gives no written proof or the support falls short)
+1. 034, Prop. 2(i): labelled "exact", and the Version 3 note says it "makes the float remark of Version 2 exact". But the six surviving heights are decided by a check "tested at 60 digits", which is high-precision floating point. Prop. 2(ii) rests on decimal angles ("nearest miss is 0.51°") with no statement that the decision is exact.
+2. 038: the title, abstract and conclusion say "prove, exactly ... on every stacking". The theorem covers only stackings of up to six layers, and locality rests on "0 clashes" in that finite set.
+3. 031: under "Proved here" it lists the Main theorem and Prop. 3(a),(c), including the two gluings of B. Their "Proof" is an exact computer replay (223 checks). Only Lemma 1, Theorem 2 and Prop. 3(b) are proved in writing.
+4. 037: the Theorem's proof depends on "lateral and vertical domination arguments" that reduce the outside holes to finite lists, and these are not given. The range bounds ("four cases, symbolic") are not shown. Cor. 3 (4:5:6 on the whole interval 5/24 < λ < 3/8) is argued only near the end of the walk. "The bound ¼ is exact" is shown by a failure at s = 1/5 only.
+5. 032: Table 1 says the rock salt and zinc blende rows are "proved exactly here", but the only support is exact_pairs.py. The added descriptions (rock salt as cut-down RD honeycomb; caps as quarters of tetrahedra) are bare assertions.
+6. 039: the conclusion calls it "a complete, proved atlas". The Theorem (twelve all-triangle patterns) is proved by enumeration only, and "fill the shadow exactly once, without gaps or overlaps" is supported by volume sums alone.
+7. 036 and 033: what each calls a "Proof" is a run of the census engine (384/384; "no stop is missed"). 036 states "every corner belongs to exactly two tetrahedra" in general but checked only 3C, 2H, 4H and 6H.
+8. 030: the abstract and §6 state face counts, Johnson and Archimedean identifications, and an impossibility ("It cannot", the antiprism belt) supported only by numpy floating-point runs. Only the edge-length theorem is proved.
+9. 035: it says "Every result told here is proved in the paper named". The Pauling-limits sentence and the Polyhedraverse remarks are not covered by any of its "Precisely" boxes.
+10. 029: "without overlap at most one Dogstar in six can be inside a Sunstar-Octa" and "Dodecahedra two cells apart ... do not touch" have no support stated.

@@ -1,0 +1,162 @@
+AUDIT OF PAPERS 050–056: CLAIMS WITHOUT A PROOF (plain text)
+
+I read all seven files in full. Below, "marked" means the paper itself labels the claim as float, checked only, open or conjectural.
+
+050  Eccentric Pieces  (10.5281/zenodo.23866680)
+FLOAT | §4 Thm (d) | at t=φ, α=α′: open "at step three if and only if δ ≤ 128.17°, and at every step if and only if δ ≤ 112.20°" | roots found by bisection to 10⁻¹⁰; "grows with δ" argued for step two only | no
+OBSERVED | §4, after proof | the common cut-back stops two valley spikes where β=0, "and their faces through e then lie in one plane" | asserted, no argument | no
+FLOAT | Abstract; §5 Table 2 | sharpest dihedral angle sorts growth: 14 shapes with δmin≤120° add 16.5–57.5% at step 3, 30 others ≤4.2% (26 <0.1%); 120° "separates the growth exactly" | valley runs of #79, float64 separating-axis tests | yes (partly: "observed in the runs, not proved here")
+FLOAT | §5 Table 2 | full spikes at step 2 "in every shape" (14) and "none" (30); valleys open for ever at t=φ in every sharp shape, in no round shape | runs; open-for-ever bound proved only for α=α′ | no
+FLOAT | §2 Table 1 | dihedral angles of the seven pieces to 0.01°; edge counts for δ≤120°, δ≤90° and open for ever at φ | valley_law.py, float64, δ checked to 10⁻⁹ | no
+FLOAT | §1, §8 | "The pieces keep growing because they have sharp edges"; "Symmetry plays no part in it" | theorem covers the valleys only; the rest comes from the runs | yes ("that the rule then uses them is again what the runs show")
+FLOAT | §6 Lahdeli | all 36 step-two spikes full, volume ×2.31; at step three "exactly 12 spikes are full, two per open edge" | valley run, float64 | no
+FLOAT | §6 Samson/Triskelion | at 4×90° = 360° exactly the full spikes "would just touch"; "Samson keeps all 24"; the Triskelion has none full yet adds 39% | float64 test at an exact touching case | no
+FLOAT | §6 Chucky | 15 valleys of exactly 120° take both full spikes (β2=0), closed for good; 42 of 60 full; step 3 none full, +44% | float64 run at an exact β=0 boundary | no
+FLOAT | §6 Wedge, Fang | Wedge at t=φ "grows most after Kagemusha"; Fang 12 full at step 2, none at step 3, +37% | valley runs | no
+FLOAT | §6 Kagemusha, Table 4 | edge classes A/B/C with angles; β2 = +15.25°, −11.91°; β3 = −48.19°; C-valley spikes full; ridges give 60% / 93% of step-3 growth | runs; spike sums to 7×10⁻¹⁵ | no
+FLOAT | §6 Kagemusha | "This is why Kagemusha grows most of all the pieces at t = φ (×1.79 over steps two and three)" | Table 3 run values | no
+FLOAT | §6 notch variants | "In every run both pieces lie outside the solid and clear of every other piece" (Maedate, Kuwagata) | kagemusha_variants.py, float64 | no
+FLOAT | Table 5 caption | "Every surface is closed with Euler characteristic 2, and the volumes add up exactly" | float64 runs; "exactly" not qualified | no
+FLOAT | §6, §7, §8 | with Kuwagata at t=2 "the star stops: step three gives ×1.000000000"; "the one non-convex piece also reaches a finished form" | three steps only; nine figures, float | no
+FLOAT | §6 Table 5 | Maedate grows most at t=2 (×3.058) and "keeps growing at both spike factors"; at t=φ Kuwagata gives the largest star (×2.715) | three-step runs | no
+FLOAT | §6 sloping bases, Table 6 | sloping bases needed at 31 valleys, usable at one (Dodeca-13 Wedge); "So no convex piece stops" | sloping_six.py; volumes to 10⁻¹⁴ | no
+NEW | §7 | new: the valley law, the bounds, sorting of 44 shapes, empty-notch corollary, Maedate/Kuwagata, the Kuwagata star stopping | library queries (top five hits) plus one web search | yes ("as far as the sources checked show")
+
+051  The Truncated Icosahedron Star (TI Star)  (10.5281/zenodo.23897414)
+EXACT-COMPUTED | §2 Table 1 | heights, volumes and base-edge angles of the TI and truncated-tetrahedron pyramids in closed form; TI volume (125+43√5)/4 | pyramids.py "exact pyramids, angles"; no derivation shown | no
+UNCLEAR | §2 | the angles round an edge "exclude TI from every face-to-face tiling by the two solids"; closest edge star with TI misses by 1.57° | edge-star search in pyramids.py; arithmetic not stated | no
+FLOAT | §3 Theorem (b),(c) | each layer "filled exactly" by 60 corner and 90 edge tetrahedra, for s=2 and s=φ | sketch of closure; volumes sum to 10⁻¹² "in double precision" | no
+UNCLEAR | Theorem (a) | K(s) is a pentakis dodecahedron with 60 congruent triangles, "not the Catalan one" | "the computed hull": face planes all at one distance | no
+UNCLEAR | Abstract, §3 | "333 pieces per turn are free of overlap" | separating-axis test; arithmetic not stated | no
+FLOAT | Table 2 | volumes 6.067694, 3.212896 and the layer tetrahedra; closed forms 30+22√5, √5/10, 1/12 | double precision; "recognised from the numbers, not proved" | yes
+FLOAT | §4 Prop 2(a),(b) | nesting TI = DTI∩ITI ⊂ … ⊂ K ⊂ s·TI; spikes pierce the faces of Dh and Ip; K is both a spiked Dh and a spiked Ip | inclusions tested to 10⁻⁹ | no
+FLOAT | Prop 2(c), v3 note | core has all corners on one sphere, hexagon edge ratio √5, "the icosahedron truncated at (10 − √5)/19", "the deeper of the two cuts" | ratio √5 to 10⁻⁸; truncation value asserted | no
+FLOAT | Prop 2(d) | the growth rule carries K to s·TI, Ip to s·DTI, Dh to s·ITI | identities hold to 10⁻⁹ in volume | no
+UNCLEAR | Prop 2(e) | list complete in three senses; of 256 family unions only TI, K, s·TI are convex; closure under the rule except TI, ITI, DTI | families.py, rule_chains.py; arithmetic not stated | no
+FLOAT | §4 "Where the list stops" | side chains "never land on a station", growing 1.172168 and 1.583592 per two steps, "wind through the turns without closing" | numerical factors; "neither factor is a power of s" | no
+FLOAT | §5 Prop 3 | Ip and Dh polar to each other, K polar to the core; fourteen nested solids per turn | polar identities to 10⁻⁸; merged-turn.json | no
+EXACT-COMPUTED | §6 Prop 4 | star chain of period four (S4 has the shape of TI); T-gain "exactly (17745 − 7712√5)/361" per turn | chain_exact.py in ℚ(√5), "checked exactly to eight steps" | no
+FLOAT | Prop 4, Table 4 | both layers "filled exactly" at every step; 305 pieces from a pentakis; shapes compared by corner radii and edge lengths | fills to 10⁻⁹; separating-axis test, steps 0–3 | no
+UNCLEAR | §6 Kepler's spikes | Kepler layer "fills exactly … with no overlap"; hulls return to the TI shape after two steps, ×(105 − 18√5)/55 | kepler_chain.py; arithmetic not stated | no
+FLOAT | §6 Kepler full hull | triangles triple at unchanged radius; gap falls from 28% to 0.16%, "a refinement towards a rounded limit rather than a cycle" | four steps; floating point unreliable beyond | yes
+OBSERVED | §6 | "No natural spike rule tried makes the four-step factors exactly 5 or 12" | rules tried in kepler_chain.py, kepler_cycle.py | yes ("tried")
+EXACT-COMPUTED | Prop 5(a)–(c) | core's own turn gives a uniform TI, s²(5+2√5)/15 in size; q(TI)·q(C) = 1; hull of C's tips is the Catalan pentakis | core_cycle_exact.py, exact in ℚ(√5) | no
+FLOAT | Prop 5(d) | C's star is s times its volume; the layer fills exactly with 150 pieces, no overlap | 10⁻⁹ in volume; separating-axis test | no
+UNCLEAR | Abstract, §7 | tips touch no station of the twelve-station cycle "at any golden scale", "so the two cycles are new and separate" | contacts.json; body tests only k = −2…4 | no
+NEW | §8 | the Theorem and Props 1–5 (incl. "the 1/φ³ core") are new | one library query; own papers | yes ("as far as the sources checked show")
+
+052  Aristotle's Pyramid  (10.5281/zenodo.23930107)
+EXACT-COMPUTED | §3 Cor. 3 | Antonius is "a trigonal antiprism of exactly 4 times the Cleo-Icos's volume (the rhombohedron is 6 times)" | "Checked exactly in pyramid_checks.py"; no written volume argument | no
+EXACT-COMPUTED | §5 Table 2 | icosahedron + 6 edge roofs is the regular octahedron; the icosahedral octet fills space with icosahedra at (175−75√5)/12 ≈ 60.79% | "exact (released finding F21; not a separate paper)" | no
+EXACT-COMPUTED | §5 Table 2 | dodecahedra with Dogstars take (5+√5)/8 ≈ 90.45% of space | cited "exact: The DICTO Sunstar, #42" (own) | no
+NEW | §8 | "what is new is the classification of the face-pyramid sets" | full text of 81 library sources; 175 link-only not searched | yes
+
+053  The DICTO Ogdoecontahedron  (10.5281/zenodo.23968833)
+EXACT-COMPUTED | §1 | reversed chain dodecahedron ⊂ … ⊂ dodecahedron φ³ larger; every station classical except the OG | reciprocated "exactly in ℚ(√5)" (polar.py) | no
+UNCLEAR | §1 | "Turning each layer's pieces over does not close any layer into a shell" | companion paper; flip.py; arithmetic not stated | no
+EXACT-COMPUTED | §2 | 80 faces, 102 corners, 180 edges; two edge lengths; kite angles 117.85°, 68.62°, 55.69°; 90 corners on the sphere of radius 2/3 | exact ℚ(√5) coordinates; no derivation shown | no
+EXACT-COMPUTED | §2 | no insphere, no midsphere; volume (−1000+1240√5)/1539; "convex and centrally symmetric (checked exactly), with full icosahedral symmetry" | exact check | no
+FLOAT | §2 | "Two dihedral angles (float): 156.20° … 156.72°" | float | yes
+EXACT-COMPUTED | Abstract, §2 | OG = pentakis dodecahedron with its 20 corners cut off at TI's hexagon planes | exact coordinates; Hecatodihedron paper v2 | no
+EXACT-COMPUTED | §3 | 90 corners on the icosidodecahedron's sphere, 30 its own corners; hexagons hold its triangles; kites lie in the pentakis faces | exact ℚ(√5) | no
+EXACT-COMPUTED | §4 | face arrangement is the dual of L0(D) | exact isomorphism search with controls; Antiprism itself not run | no
+EXACT-COMPUTED | §5 | diamond network: "no two copies overlap … the only contacts are full-hexagon joints" | exact test on 60 sites (1,770 pairs), then said of the whole network | no
+OBSERVED | §5 | second network "fits with no overlap and touches the first only on hexagons"; bcc packing with eight neighbours | no test stated | no
+EXACT-COMPUTED | Abstract, §5 | the bcc packing fills exactly (9225−3915√5)/608 ≈ 77.43% | closed form; derivation not shown | no
+FLOAT | §5 | a denser lattice packing, 0.789260, 12 neighbours; all 200 starts converge to it | float local search | yes ("not proved to be the densest")
+UNCLEAR | §6 | lift needs scale 171; perpendicular radius 116; fits after nine golden inflations | bridge.py; arithmetic not stated | no
+FLOAT | §6 | 60 sphere corners at 16.47° from a five-fold axis, matching neither the Bergman (20.08°) nor the Tsai (17.78°) shell | angles to 0.01° | no
+UNCLEAR | §6 | no face corner angle can be made from golden-rhombus or Penrose angles with up to six tiles | search; arithmetic not stated | no
+UNCLEAR | §6 | "So it is neither a patch nor a cluster of the canonical icosahedral quasicrystal" | lift, edge and shell tests | yes (partly: other lattices and windows not tested)
+OBSERVED | §6 | "Its 20 hexagon directions contain exactly five inscribed cubes, so it has five body-centred cubic packings" | asserted | no
+OBSERVED | §8 | one plane cut at each five-fold corner leaves the rectified truncated icosahedron; the 90 corners are edge midpoints of a regular TI | asserted; points to #95 | no
+NEW | Abstract, §4, §7 | polar of the Hecatodihedron "not found named"; metric solid and its packings not found | McCooey (553 scanned), library, web; printed catalogues not read | yes
+
+054  Reading the Voids  (10.5281/zenodo.23969511)
+OBSERVED | Opening section | cubic tone "falls silent exactly once, at Icosaxes"; the 600-cell is silent "through every tone up to degree 11" | restated from own #94; no support here | no
+EXACT-COMPUTED | §2 Thm 1 proof, last step | "an angle kπ/n would need φ(n) ≤ 8, n ≤ 30; no such angle matches" | finite check implied, not shown | no
+FLOAT | §3 | at the network's wavelength the darkest half of space lies wholly in the gaps, covering 80% of them | FFT wave field | yes (tools labelled float)
+FLOAT | Abstract, §3 | "The densest lattice packing of the cut OG (density 0.776244)" | no method or source stated; "densest" not qualified | no
+NEW | Abstract, §3 | the gaps of that packing were "never mapped before"; it "had never been looked at" | none stated | no
+FLOAT | §3 | per copy 1 atom, 5 bonds, 5 rings, 1 cage; one room with eight windows; a weak contact | grids 48 and 72 agree | yes
+FLOAT | §3 | Void Keeper is one solid without holes, 0.326555, "exactly the gap per copy"; with the cut OG it fills space by translation | Voronoi construction; float volumes | yes
+FLOAT | §3 | Void Keeper fills 31% of its hull; sphericity 0.374 | float | yes
+FLOAT | §4 | golden bricks 39% vs rhombic-dodecahedron bricks 37%; φ-step fills 27–84%; half the harmonic weight in l=4 | greedy growth, float | yes
+UNCLEAR | §1, §4 | "Exact certificates": bricks inside the room and pairwise disjoint; 1055 bricks fill 38%; whole + trimmed = room to 7×10⁻⁵ | Manifold library booleans; the sum is labelled float | no (called "exact")
+FLOAT | §4 | Golden Skin halves with the brick edge (32.3…2.9% of space); at m=96, 93% of the gap is whole bricks; OG density 0.5633 | float | yes
+FLOAT | §5 | Bull-horns adaptor: whole bricks fill 25–66% in five φ-steps (12483 bricks); sum to 3×10⁻⁵ | float | yes
+FLOAT | §6 | no relation between β, δ, π and the OG angles; "no fill by golden pieces alone can close around the OG" | PSLQ at 80 digits, coefficients ≤10⁶ | yes ("strong numerical evidence")
+NEW | Known and new | Theorems 1–2, the gap reading, the Void Keeper, the golden fills and the Golden Skin are new | library searches 5 Nov; O–P abstract and introduction only | yes ("as far as the sources checked go")
+
+055  Golden Bodhi Pyrochlore  (10.5281/zenodo.23969651)
+EXACT-COMPUTED | §1 | gap V − OCD = 22.57%; 72 convex cone pieces "of 3 kinds", remainder 0; "None of their faces is a rhombus" | gaps.py, exact ℚ(√5); how kinds and rhombi were tested not stated | no
+FLOAT | §2 | partner hull twice its volume; twinning 15.52°, 12-gon 94.4%; octahedral bridge fills 19.0%; tetrahedral-site planes do not close | float | yes
+FLOAT | §3 | "Each free hexagon has exactly one limb that hits no other copy" (0.522476, 79.19°); 3 limbs fill 12.9% | float | yes
+EXACT-COMPUTED | §3 | crossing zone has 12 corners and 10 quadrilaterals; "Exactly two of them are golden rhombi" | conflict_exact.py, exact | no
+FLOAT | §3 | rhombus edges along five-fold axes; six limbs fill 23.8%; four trimmed Cleo-Ico tips close into a ring, face to face | float | yes
+OBSERVED | §4 | "By symmetry there are only two junction angles" (20.905° on a hexagon, 11.6407° on a kite) | asserted; kite angle float | partly
+FLOAT | §4 | 300 bricks grew; 12 Cleo-Icos fill 27.3%; envelope volume 1.398921; split 77.4 / 11.8 / 10.7% | float | yes
+OBSERVED | §4 | every face of all five Bodhi pieces lies in a golden-rhombus plane | asserted; cites the Bodhi Seed | no
+EXACT-COMPUTED | §5 | canonical cut: 16,204 cells, 8,027 golden, 561 kinds, only 5 Bodhi pieces; exactly five-fold symmetric | chorus_exact.py; how kinds were classified not stated | no
+UNCLEAR | §5 | "a first, non-canonical cut already gave 1,624 small pieces" | none stated | no
+EXACT-COMPUTED | §6 | GBPC edges and volume (−44+20√5)/2187; all 24 congruent, no overlaps | exact test over 254 nearby pairs | no
+OBSERVED | §6 | GBPC "is the central pyramid of the great icosahedron, as the Cleo-Ico is of the icosahedron" | inferred from the squared ratio only | no
+FLOAT | §6 | G′'s 48 convex edges "all open at 36°", "so no local obstruction is left" | float, plus an exact corner-cone test | partly
+EXACT-COMPUTED | §6 | G′ has no face-to-face tiling by one size of golden rhombohedra, "periodic or not" (−30 oblates) | exact wall and count tests; Fable check; non-periodic step sketched in two sentences | no
+FLOAT | §6 | no face-to-face tiling with golden rhombohedra of any sizes | "uses that G′ is connected, checked in float" | yes
+EXACT-COMPUTED | §6 | greedy build 46.5% (184 tiles); Hadwiger invariant vanishes; joined envelopes overlap in exactly one oblate; periodic count −10/243 | gbpc_build.py, gbpc_hadwiger.py, exact | no
+EXACT-COMPUTED | §6 | best builds 63.1% / 66.9%; at least 90 Mudras or 20 Crown Jewels; puzzler's build 15.83% | exact separating-axis test; restarts only | yes (completion open)
+EXACT-COMPUTED | §6 | slab 0.104919 thick, "exactly two layers thick"; none of the searched sizes stacks to it | slab_exact.py | partly ("oblique layers … not yet checked")
+EXACT-COMPUTED | §7 | Bull-horns volume (18728−6296√5)/41553, one third of the gap; exactly six copies bite; remainder 0 | hole_piece.py, exact | no
+UNCLEAR | §7 | piece is "one solid without holes, centrally symmetric with a mirror plane (so … no left- and right-handed forms)" | method not stated | no
+FLOAT | §7 | 22.7% of the surface golden; sphericity 0.515 | float | yes
+EXACT-COMPUTED | §8 | offsets of 2/3 and 4/3 of the tip radius; "no thick Penrose rhombus joins facing stars" | exact; only φ-powers −4…4 tested | no
+OBSERVED | §8 | "In the octet arrangement the same pair closes exactly into a thick Penrose rhombus" | "companion paper, in preparation" | no
+FLOAT | §8 | Hecatodihedron at 4/9 passes its 102 faces through OCD corners; holes of the densest packing form one labyrinth | float; voxel flood fill | yes
+NEW | §10 | the gap fill, limbs and crossing zone, canonical shattering and the one-piece Bull-horns division "not found" | 71 library sources; web 16 and 18 Oct | yes
+
+056  The DICTO Ogdoecontahedron on the Gyrated Octet  (10.5281/zenodo.23969696)
+EXACT-COMPUTED | §2 | joint hexagon covers (7−3√5)/2 of the face; the twin is the OG turned 60°; wedge cosine (7−36√5)/109 | check.py, twin.py, exact | no
+OBSERVED | §2 | "the OG, a pyritohedral solid, has no mirror plane perpendicular to a three-fold axis" | asserted | no
+EXACT-COMPUTED | §3 | caps (277−79√5)/1539, chiral, 4+4 hands; twin cap mirror-symmetric, (554−158√5)/1539 | kit.py, hand.py, exact | no
+FLOAT | §4 | octet middle piece fails at a twin layer (0.0399 of 0.0797 beyond); stars no longer face (0.1407, 105.25°) | float | yes
+FLOAT | §4 | Mg is one solid, mirror-symmetric, and "overlaps nothing" (its volume is exact) | float check against 43 pieces | yes
+EXACT-COMPUTED | Abstract, §4 | the Penrose-core kit "fills every stacking with three added shapes" | exact sums for three stackings round one layer, then generalised | partly (one-solid check is float)
+EXACT-COMPUTED | §5 | OCD Stella fills 77.44% of the octahedron; joint triangle twice the hexagon; twin = Stella turned 60° | stella_twin_exact.py | no
+FLOAT | §5 | envelope corners poke 0.0909 beyond the faces; twin envelopes overlap by ≈0.0175 | float | yes
+FLOAT | §5, Abstract | the Jewel packing does not twin (4.0/4.2%, 5.1/5.9%); the Jewel solid twins like the OG | ray-parity sampling; float check | yes
+EXACT-COMPUTED | §6 | DBT: 30 corners, 60 edges, 32 faces; volume; D3d; 36 OG corners touch it | dbt_exact.py | no
+EXACT-COMPUTED | §6 | "no DBT overlaps another" in the gyrated octet; the DBTs fill 55.02% | exact separating planes for 56 neighbours | no
+EXACT-COMPUTED | §7 | OTT: 24 corners, 38 faces; volume; symmetry Th; a true twin; fills 52.89% | cut8_exact.py, ott_twin_exact.py | no
+FLOAT | §7 | the OTT face triangle has the same corners as the Stella's joint triangle | float check | yes
+FLOAT | §7 | size sweep: touching at s=φ²/3; 48 new corners; at φ²/√5, 62.44% | float | yes
+FLOAT | §7 | lattice packings 0.906282 (OTT) and 0.828621 (DBT) | lattice search, 26 nearest copies | yes ("lower bounds")
+EXACT-COMPUTED | §8 | each solid plus one fill shape fills space; "each set has one shape throughout" | exact volumes and isometries for the 6, 6 and 8 pieces round the central solid | partly (one-solid check is float)
+FLOAT | §8 | F2 and F3 are left and right; the piece has no mirror symmetry of its own | float check | yes
+NEW | §9 | gyrated-octet placement, twins, cell kit, twin cap, Mg, boundary pieces, DBT, OTT and fill sets "not found" | 80 library sources; web searches 20 Oct | yes
+
+COUNTS BY KIND
+050: FLOAT 16, OBSERVED 1, EXACT-COMPUTED 0, UNCLEAR 0, NEW 1 (18 lines)
+051: FLOAT 10, UNCLEAR 6, EXACT-COMPUTED 3, OBSERVED 1, NEW 1 (21)
+052: EXACT-COMPUTED 3, NEW 1 (4)
+053: EXACT-COMPUTED 8, UNCLEAR 4, FLOAT 3, OBSERVED 3, NEW 1 (19)
+054: FLOAT 9, NEW 2, OBSERVED 1, EXACT-COMPUTED 1, UNCLEAR 1 (14)
+055: EXACT-COMPUTED 10, FLOAT 8, OBSERVED 4, UNCLEAR 2, NEW 1 (25)
+056: EXACT-COMPUTED 8, FLOAT 8, OBSERVED 1, NEW 1 (18)
+
+POINTS TO CHECK FIRST
+1. 051 contradicts itself. Its v3 note corrects the core from "1/φ³" to (10 − √5)/19, and the abstract and Prop 2(c) follow the correction. But "1/φ³" is still in Prop 4 (S2), the Figure 4 caption, the Prop 5 text ("TI and its 1/φ³ core"), the Figure 5 caption, the §8 new list (twice) and the Conclusion.
+2. 051's abstract says "All volumes are exact". The proof says "volumes in double precision", and Table 2 says its closed forms are "recognised from the numbers, not proved". The Main Theorem's "filled exactly" ends with ∎, but rests on a 10⁻¹² float sum plus a sketch.
+3. 051's abstract says the tips touch no station "at any golden scale". §7 tested only k = −2…4.
+4. 050 Theorem (d) says "if and only if" for step three and for every step. Those bounds are bisection roots, and monotonicity is argued only for step two.
+5. 050 Table 5 says "the volumes add up exactly" for float64 runs. "Stops growing" and "reaches a finished form" (Kuwagata) rest on three steps and ×1.000000000. Exact touching cases (Samson at 4×90° = 360°, Chucky at β2 = 0) were decided by a float64 separating-axis test.
+6. 054 calls its brick checks "Exact certificates", but they were made with the Manifold library's mesh booleans, which the paper does not show to be exact arithmetic. The last step of Theorem 1's proof ("no such angle matches") is an unshown finite check. "Densest lattice packing of the cut OG (0.776244)" has no stated method, and "never mapped before" is not qualified.
+7. 055 §6 claims no tiling "periodic or not". The step from periodic to non-periodic is a two-sentence sketch that leans on Fable notes, and the "any sizes" claim depends on a float connectivity check.
+8. The papers disagree on the OG's symmetry. 053 says the OG has "full icosahedral symmetry". 056 calls it "a pyritohedral solid" and calls the OTT's Th "the OG's own pyritohedral symmetry".
+9. 053 names the same 20 corners two ways: "20 three-fold corners" in the abstract, "20 six-fold corners" in §2. Its §6 also concludes "neither a patch …" right after saying its corners do fit inside a large enough patch after nine inflations.
+10. Several claims about whole packings or every stacking rest on finite checks: 053's diamond network (60 sites), 056's DBT packing (56 neighbours) and 056's "every stacking" (three stackings tested).
+11. 052 §4 says "every statement above is proved", but Corollary 3's 4× volume is supported only by "Checked exactly in pyramid_checks.py". §5's icosahedral-octet density comes from a release finding (F21) that is not a separate paper.
+12. Names:
+  - The same piece is "Cleo-Icos" in 052 and "Cleo-Ico" in 055.
+  - 053 §8 says the forbidden ball name for the truncated icosahedron.
+  - Cross-paper numbers I spot-checked agree: OG volume, hexagon side, the 77.43% bcc density, the Bull-horns volume 0.111898, and 66% vs 66.3%.
