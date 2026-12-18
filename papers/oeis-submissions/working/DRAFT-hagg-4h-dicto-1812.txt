@@ -1,0 +1,33 @@
+DICTO's text for the 4H Hagg sum triangle (18 Dec 2026), kept as he wrote it; held until the rule paper is out.
+
+Name:
+the Hägg sums of the layers of the 4H (ABAC) stacking of diamond, layer by layer outward.
+
+Data:
+1,0,1,1,2,1,0,1,0,1,1,0,1,2,1,0,1,0,1,0,1,1,2,1,0,1,2,1,0,1,0,1,0,1,0,1,1,0,1,2,1,0,1,2,1,0,1,0,1,0,1,0,1,0,1,1,2,1,0,1,2,1,0,1,2,1,0,1,0,1,0,1,0,1,0,1,0,1
+
+Offset:
+1,5
+
+Comments:
+Triangle read by rows: T(n,k) = |S(n) - S(k)|, 0 <= k < n, where S(m) is the sum of the first m Hagg signs of the 4H (ABAC) stacking.
+
+Formula:
+T(n,k) = |S(n) - S(k)|, where S(m) = Sum_{j=0..m-1} e(j) and e(j) = 1, -1, -1, 1 for j == 0, 1, 2, 3 (mod 4).
+
+Example:
+T(3,1) = 2: between bilayers 1 and 3 the steps B->A and A->C both have sign -, and |-1 - 1| = 2.
+
+Program:
+(Python)
+def hagg(N):  # rows n = 1..N
+    s = [0]
+    for j in range(N): s.append(s[-1] + [1, -1, -1, 1][j % 4])
+    return [abs(s[n] - s[k]) for n in range(1, N + 1) for k in range(n)]
+print(hagg(12))
+
+Crossrefs:
+Cf. A000035, A007877, A008867, A403005, A403317.
+
+Keywords:
+nonn,tabl,easy
