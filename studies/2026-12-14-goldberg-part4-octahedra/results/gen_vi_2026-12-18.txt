@@ -1,0 +1,9 @@
+cell F8 E18 440-(12) volume 8/3 corners 12
+reduced lattice [(Fraction(0, 1), Fraction(1, 1), Fraction(1, 1)), (Fraction(1, 1), Fraction(0, 1), Fraction(1, 1)), (Fraction(16, 3), Fraction(16, 3), Fraction(-16, 3))]
+motions 6 lattice [(Fraction(0, 1), Fraction(1, 1), Fraction(1, 1)), (Fraction(1, 1), Fraction(0, 1), Fraction(1, 1)), (Fraction(16, 3), Fraction(16, 3), Fraction(-16, 3))] det 16 x vol 16
+dual functionals [(-1, 2, 1), (2, -1, 1), (1, 1, -1)] [Fraction(3, 1), Fraction(3, 1), Fraction(16, 1)]
+near pairs 262 (face planes)
+fan from (Fraction(7, 3), Fraction(11, 6), Fraction(3, 2)) : 13 tetrahedra, volumes sum 8/3
+control: the half-turn about the ridge line does not carry the top surface onto itself (exact_vi.py control)
+written P4Gable.lean, 6582 lines
+FINAL ok
