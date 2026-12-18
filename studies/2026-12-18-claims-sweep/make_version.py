@@ -18,6 +18,21 @@ import json, os, shutil, subprocess, sys
 spec = json.load(open(sys.argv[1]))
 d = os.path.expanduser(spec["dir"]); out = os.path.join(d, spec["out"]); os.makedirs(out, exist_ok=True)
 s = open(os.path.join(d, "paper.src.html")).read()
+# ERRATA GUARD (18 Dec: #67 v3 and #69 v3 went out without the 12 Nov Laves erratum logged in a study README): every
+# erratum line naming this paper, in the Concordance or a study README, must be listed in spec["errata_done"].
+import re as _re, glob as _glob
+_m = _re.search(r"#(\d+)", spec["old_line"]); _num = _m.group(1) if _m else None
+if _num:
+    _hits = []
+    _srcs = [os.path.expanduser("~/k-research/papers/dicto-concordance/concordance.json")] + _glob.glob(os.path.expanduser("~/k-research/studies/*/README.md"))
+    for _f in _srcs:
+        for _ln in open(_f, errors="ignore"):
+            if _re.search(r"rratum", _ln) and _re.search(r"#" + _num + r"\b", _ln):
+                _hits.append(os.path.relpath(_f, os.path.expanduser("~/k-research")))
+                break
+    _todo = [h for h in _hits if h not in spec.get("errata_done", [])]
+    if _todo:
+        sys.exit("REFUSED: erratum notes name paper #" + _num + " in " + ", ".join(_todo) + "; apply them and list the files in errata_done")
 for a, b in [[spec["old_line"], spec["new_line"]]] + spec["reps"]:
     n = s.count(a)
     if n != 1:

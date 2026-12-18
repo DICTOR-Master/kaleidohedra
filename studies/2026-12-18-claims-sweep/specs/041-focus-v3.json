@@ -1,15 +1,68 @@
-{"dir": "~/k-research/papers/the-focus", "out": "v3",
- "old_line": "Paper #66 · Version 2 · 28 October 2026 ·", "new_line": "Paper #66 · Version 3 · 18 December 2026 ·",
- "concept_doi": "10.5281/zenodo.23717687", "version": "3", "short_title": "The Focus", "pdf": "DRAFT-the-focus-v3.pdf",
+{
+ "dir": "~/k-research/papers/the-focus",
+ "out": "v3",
+ "old_line": "Paper #66 · Version 2 · 28 October 2026 ·",
+ "new_line": "Paper #66 · Version 3 · 18 December 2026 ·",
+ "concept_doi": "10.5281/zenodo.23717687",
+ "version": "3",
+ "short_title": "The Focus",
+ "pdf": "DRAFT-the-focus-v3.pdf",
  "reps": [
-  ["neighbouring cells meet at the angle with cosine (1 + 3√5)/8,", "neighbouring cells meet at the angle (about 164.48°) with cosine −(1 + 3√5)/8,"],
-  ["<i>Proved</i>: an exact proof in a published paper or this one.", "<i>Proved</i>: proved in a published paper or this one, by a written proof or by an exact computer check (the White Queen, Cleo shell, five-pyramid and Red Queen rows rest on exact computer checks)."],
-  ["The same proof, with f and g allowed to depend on the kind, gives", "If the Swap Rule holds for each kind of layer separately (as #64 checked), the same proof, with f and g allowed to depend on the kind, gives"],
-  ["A single hexagonality is not enough there: it fails exactly for the stackings ABCB and ABCBAB,", "A single hexagonality is not enough there: among the stackings up to six layers it fails exactly for ABCB and ABCBAB,"],
-  ["the pieces change by swapping, never by appearing from nothing. For the stackings", "the pieces change by swapping, never by appearing from nothing, in every case we have seen. For the stackings"],
-  ["∎</p>", "∎</p>\n<p><b>Checked in Lean.</b> The Theorem, both directions, is also proved in Lean 4 with Mathlib, using the standard axioms only: module StackingWords, theorems <code>hexagonality_law</code> (for every word of layer types, so for every stacking) and <code>law_iff_swap</code>; the two-kinds statement below is <code>law_kinds</code>, and <code>polytypes_2</code> to <code>polytypes_6</code> prove that the six stackings of the exact check are all the stackings of up to six layers. The module is attached to this version.</p>"]
+  [
+   "neighbouring cells meet at the angle with cosine (1 + 3√5)/8,",
+   "neighbouring cells meet at the angle (about 164.48°) with cosine −(1 + 3√5)/8,"
+  ],
+  [
+   "<i>Proved</i>: an exact proof in a published paper or this one.",
+   "<i>Proved</i>: proved in a published paper or this one, by a written proof or by an exact computer check (the White Queen, Cleo shell, five-pyramid and Red Queen rows rest on exact computer checks)."
+  ],
+  [
+   "The same proof, with f and g allowed to depend on the kind, gives",
+   "If the Swap Rule holds for each kind of layer separately (as #64 checked), the same proof, with f and g allowed to depend on the kind, gives"
+  ],
+  [
+   "A single hexagonality is not enough there: it fails exactly for the stackings ABCB and ABCBAB,",
+   "A single hexagonality is not enough there: among the stackings up to six layers it fails exactly for ABCB and ABCBAB,"
+  ],
+  [
+   "the pieces change by swapping, never by appearing from nothing. For the stackings",
+   "the pieces change by swapping, never by appearing from nothing, in every case we have seen. For the stackings"
+  ],
+  [
+   "∎</p>",
+   "∎</p>\n<p><b>Checked in Lean.</b> The Theorem, both directions, is also proved in Lean 4 with Mathlib, using the standard axioms only: module StackingWords, theorems <code>hexagonality_law</code> (for every word of layer types, so for every stacking) and <code>law_iff_swap</code>; the two-kinds statement below is <code>law_kinds</code>, and <code>polytypes_2</code> to <code>polytypes_6</code> prove that the six stackings of the exact check are all the stackings of up to six layers. The module is attached to this version.</p>"
+  ],
+  [
+   "It holds even for the one Laves piece that reads three layers, where it is not yet proved.",
+   "It holds for the Laves phases too: their foot atom, once thought to read three layers, reads two, and the theorem covers it."
+  ],
+  [
+   "Everything is exact in rational arithmetic, with volumes as polynomials in λ.</p>",
+   "Everything is exact in rational arithmetic, with volumes as polynomials in λ.</p>\n<figure><img src=\"figures/focus-stackings.png\"><figcaption>Figure 1. The six close-packed stackings of up to six layers used in the exact check (§3), one period each, from the bottom up, with the repeat faded above the dashed line; each layer sits in position A, B or C. A layer is cubic (open) when its two neighbours sit in different positions and hexagonal (filled) when they sit in the same one (Jagodzinski); h is the share of hexagonal layers. The fill marks the layer type only.</figcaption></figure>"
+  ],
+  [
+   "The theorem's hypothesis, that a piece is fixed by its two neighbouring layers, was checked in #64 for every role except the Laves foot atom above λ = 17/96, which reads three layer types. For that role the law holds in every test above, but the proof does not apply: it is an open problem whether it holds for every stacking.</p>",
+   "The theorem's hypothesis holds for every Laves role. The foot atom M0 sits in the lower layer of its gap; above λ = 17/96 its piece is fixed by the types of that layer and the layer below (#64 keyed it to the layer above, hence “three layer types”), and on that pair it obeys the Swap Rule exactly. Every Laves piece is fixed by the six layers round its gap (exact Farkas certificates, every window of λ; study 2026-11-12-laves-three-layer-swap, Parts I and II). So the law holds for the Laves phases, M0 included, on every stacking.</p>\n<figure><img src=\"figures/focus-law.png\"><figcaption>Figure 2. The Hexagonality Law on the exact weight walks. (a) Rock salt / nickel arsenide at weight λ = −1/16: the volume per layer of the octahedral atom's piece (yellow, an octahedral site) on the six stackings of Figure 1 lies exactly on the straight line through the pure stackings 3C and 2H. (b) Cadmium chloride / iodide at λ = −1/4, where filled and empty layers alternate: a tetrahedral hole (red, a tetrahedral site; apex in the lower layer) lies on the line on four stackings; ABCB and ABCBAB, whose two kinds of layer have different hexagonalities, fall off it (open circles) and obey the law for each kind of layer separately. Volumes exact, from the walks of #60 and #64, in units of the ball spacing cubed.</figcaption></figure>"
+  ],
+  [
+   "<td>proved; exact computation for one Laves role</td>",
+   "<td>proved (the Laves phases with exact locality certificates)</td>"
+  ],
+  [
+   "<h2>6. Conclusion</h2>",
+   "<figure><img src=\"figures/focus-map.png\"><figcaption>Figure 3. The map of this section as a diagram: the threads on stackings (left) and on four-dimensional solids (right) round the focus, and the open leads (below). The border of each box gives its status, as in the table: proved, proved (exact), classical, read and credited, to test or stage 0, likeness only. The border styles mark status only.</figcaption></figure>\n\n<h2>6. Conclusion</h2>"
+  ],
+  [
+   "</style>",
+   "figure{margin:10pt 0}figure img{width:100%;display:block;border-radius:2pt}figcaption{font-size:8pt;color:#444;margin-top:4pt}</style>"
+  ]
  ],
  "vline_before": "<p class=\"prec\"><b>Version 2</b>",
- "vline": "<p class=\"prec\"><b>Version 3</b> (18 December 2026) corrects the sign of the 600-cell's dihedral cosine (−(1 + 3√5)/8), states the per-kind Swap Rule as the hypothesis of the two-kinds law, limits the single-hexagonality failures to the stackings tested (up to six layers), says that the status “proved” includes exact computer checks, and adds the Lean proof of the Theorem (module StackingWords, attached).</p>",
+ "vline": "<p class=\"prec\"><b>Version 3</b> (18 December 2026) corrects the sign of the 600-cell's dihedral cosine (−(1 + 3√5)/8), states the per-kind Swap Rule as the hypothesis of the two-kinds law, limits the single-hexagonality failures to the stackings tested (up to six layers), says that the status “proved” includes exact computer checks, adds the Lean proof of the Theorem (module StackingWords, attached), replaces the open problem on the Laves foot atom by its solution (study 2026-11-12-laves-three-layer-swap), and adds three figures: the stackings of the exact check, the law on exact totals, and the map.</p>",
  "box_after": "The ideas and names are DICTO's. Computation and proof with Claude (Anthropic).</div>",
- "box": "DRAFT of Version 3 (18 December 2026), corrections from the claims sweep of the released papers: (1) the 600-cell's dihedral cosine is −(1 + 3√5)/8, not +; (2) the two-kinds law now states its hypothesis, the Swap Rule for each kind of layer; (3) the single-hexagonality failures are limited to the stackings tested; (4) the status “proved” now says it includes exact computer checks; (5) one clause in §6 is marked as seen, not proved; (6) new: the Theorem and its converse are proved in Lean (module StackingWords, standard axioms only, attached at release), and the six stackings tested are proved to be all stackings of up to six layers. The per-family Swap Rule stays an exact computation. DICTO's read ok releases it as a new version of the same record."}
+ "box": "DRAFT of Version 3 (18 December 2026), corrections from the claims sweep of the released papers: (1) the 600-cell's dihedral cosine is −(1 + 3√5)/8, not +; (2) the two-kinds law now states its hypothesis, the Swap Rule for each kind of layer; (3) the single-hexagonality failures are limited to the stackings tested; (4) the status “proved” now says it includes exact computer checks; (5) one clause in §6 is marked as seen, not proved; (6) new: the Theorem and its converse are proved in Lean (module StackingWords, standard axioms only, attached at release), and the six stackings tested are proved to be all stackings of up to six layers. (7) the Laves foot atom: the open problem of §3 was settled on 12 November (it reads two layers, obeys the Swap Rule, and every Laves piece is local, by exact certificates); the abstract, §3 and the map now say so; (8) new: three figures (the six stackings with their layer types; the law on exact totals for rock salt and for cadmium iodide; the map as a diagram). The per-family Swap Rule stays an exact computation. DICTO's read ok releases it as a new version of the same record.",
+ "errata_done": [
+  "papers/dicto-concordance/concordance.json",
+  "studies/2026-11-12-laves-three-layer-swap/README.md"
+ ]
+}
