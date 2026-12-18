@@ -1,0 +1,97 @@
+{
+ "title": "Random Stackings and Stacking Faults: the Hexagonality Law at Work",
+ "publication_date": "2026-12-18",
+ "description": "<p>The Hexagonality Law (#66) says that in a stacking of close-packed layers, where space is shared out by weight among atoms and holes, each kind of piece totals exactly what its layers hold in their own pure stackings. Looking for where this matters in real matter is DICTO's idea. Two results follow, both exact for every kind of piece that obeys the Swap Rule. <b>Theorem 1 (any stacking):</b> however the layers are stacked, repeating, faulted or random, with any correlations, each such piece averages exactly V(cc) + h·(V(hh) − V(cc)) per layer, where h is the share of hexagonal layers; so the single number that diffraction measures in randomly stacked colloids and in stacking-disordered ice fixes every hole volume exactly. <b>Theorem 2 (faults):</b> a stacking fault changes the total of each such piece by exactly the number of layers it turns hexagonal (or cubic) times V(hh) − V(cc); the classical faults of cubic crystals (twin, intrinsic, extrinsic) turn 1, 2 and 2 layers hexagonal, those of hexagonal crystals (I1, I2, E) turn 1, 2 and 3 layers cubic. In rock salt the balls gain at each fault exactly what the holes lose. The one piece the law's proof does not cover, the Laves foot atom that reads three layers, keeps the law exactly on every stacking up to eight layers (390 of 390 exact tests).</p><p>Both theorems, the fault counts and the list of all stackings of seven and eight layers are proved in Lean 4 with Mathlib (standard axioms only; module StackingWords attached); rock salt values and the Laves tests are exact computation. Version 3 limits the theorems in this summary to pieces that obey the Swap Rule, adds the Lean proofs and shows the three figures in full.</p><p>The ideas and names are DICTO's. Computation and proof with Claude (Anthropic). The study and the Lean module are attached. Licence CC BY-SA 4.0. More at <a href=\"https://dictospheres.com\">dictospheres.com</a>.</p>",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "keywords": [
+  "DICTO",
+  "Hexagonality Law",
+  "Swap Rule",
+  "random stacking",
+  "random hexagonal close packing",
+  "colloidal crystals",
+  "stacking-disordered ice",
+  "stacking faults",
+  "polytypes",
+  "Laves phases",
+  "close packing",
+  "power diagram",
+  "polytypism",
+  "close-packed structures",
+  "hexagonality",
+  "Voronoi tessellation",
+  "crystal structures"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C17: Packing and covering in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C17",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52C22: Tilings in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 82D25: Statistical mechanics of crystals",
+   "identifier": "https://zbmath.org/classification/?q=cc:82D25",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23717687",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23709753",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23678750",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23647898",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23682596",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://dictospheres.com",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  }
+ ],
+ "version": "3",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "imprint_publisher": "Zenodo",
+ "communities": [
+  {
+   "identifier": "dicto"
+  }
+ ],
+ "upload_type": "publication",
+ "publication_type": "preprint"
+}

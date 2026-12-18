@@ -73,3 +73,5 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - #68 Real Polytypes v2: 10.5281/zenodo.25382280 (renumbered: the October Version 2 was held, never released; StackingWords attached; study zip cleaned of a private folder name)
 - #67 Random Stackings: read ok given on the draft numbered v4, but the October v3 was never released, so the draft was renumbered Version 3 (carrying the figure fix); waiting for DICTO's ok on the renumbered copy.
 - #71 Real Materials III v2: redrafted 2120 with the written + Lean proof of the 6 − 3h edge count (DICTO: "make watertight").
+- #67 v3 released: 10.5281/zenodo.25382603 (study zip cleaned of machine names)
+- #71 v2 released: 10.5281/zenodo.25382634
