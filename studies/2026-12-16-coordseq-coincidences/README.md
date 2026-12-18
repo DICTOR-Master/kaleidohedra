@@ -321,3 +321,12 @@ OPEN: exact condition + proof of the cancellation; proofs of the neighbour rule 
 - **Coincidences (still open):** B(n) = (3n^2+3n+1) N(n) - 3n K(n) + Q(n)/4 (N layers reached, K sum kappa, Q sum 3kappa(kappa-2) - w^2):
   equal per-arrival sums suffice; not necessary (period <= 13: 142 equal-sequence pairs, 63 with equal sums, 79 without). The per-layer
   list (d, kappa, |w|) separates all 16,222 environments. The exact condition (reversal of a block opposite the atom) stays conjecture.
+
+## 18 Dec 2026: two host builds, read and recorded
+- **lib-hagg-rename** (FINAL ok): the library module HaggCount is renamed HaggSum (DICTO 18 Dec, "1 a"); the library host build
+  completed (8961 jobs); `coordination_lower_any` still depends only on propext, Classical.choice, Quot.sound.
+- **hagg-oeis** (FINAL ok): new module HaggOEIS in diamond-stacking-rules-lean (commits a88651b, e7b0f1d). Proved:
+  cubic diamond in closed form, 4D(n) = 10n^2 + 8 - 2(n mod 2) (n >= 1); every atom of every stacking in closed form,
+  4S(n) = 12n^2 - 3(L^2+R^2) + 8 - w_L^2 - v_R^2 (Ryu Keonwoo's formula, from Theorem 1); A401417's conjectured
+  generating function and order-14 recurrence (`a401417_gf`, `a401417_rec`, first 15 terms by `a401417_val`).
+  Axioms of every named theorem: propext, Classical.choice, Quot.sound. Written into the rule paper as Corollary 2.
