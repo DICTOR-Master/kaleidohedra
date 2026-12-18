@@ -1,0 +1,22 @@
+192 cases (site of bilayer k-3, first sign, letters k-2..k+2), 384 exact cells; candidates per cell 34..38
+largest corner distance^2 over all cells: 41/96 (must be < 9/16): True
+sign convention (slanted bonds going up = TRI exactly for sign +): True
+cell neighbours = the layered network, as exact point sets, in all cells: True
+neighbours by the letters k-1, k, k+1 and the atom (the same for every case with these letters):
+   ccc lower: 16 = 6 c-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   ccc upper: 16 = 6 c-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   cch lower: 16 = 6 c-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   cch upper: 14 = 3 c-step, 1 h-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   chc lower: 13 = 3 c-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   chc upper: 13 = 3 c-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   chh lower: 13 = 3 c-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   chh upper: 11 = 1 h-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   hcc lower: 14 = 3 c-step, 1 h-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   hcc upper: 16 = 6 c-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   hch lower: 14 = 3 c-step, 1 h-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   hch upper: 14 = 3 c-step, 1 h-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   hhc lower: 11 = 1 h-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   hhc upper: 13 = 3 c-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   hhh lower: 11 = 1 h-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+   hhh upper: 11 = 1 h-step, 6 in the layer, 3 slanted bond, 1 vertical bond
+FINAL ok (neighbour rule: exact, all 384 cells)

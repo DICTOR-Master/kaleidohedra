@@ -1,0 +1,36 @@
+case A start L_0: X, Y, Z = ((1, 1), (0, 0), (1, 2))
+case B start U_0: X, Y, Z = {'c': ((1, 1), (1, 2), (0, 0)), 'h': ((2, 3), (1, 2), (0, 0))}  consistent with case A: True
+10 states (letter k; f(U_k-1) - f(L_k); f(U_k) - f(L_k)), 20 transitions; each: (a) downward and (b) checked
+   c0: U_k-1 (-1, -1)  L_k (0, 0)  U_k (0, 0)   
+   c1: U_k-1 (0, -1)  L_k (0, 0)  U_k (-1, -2)   start B
+   c2: U_k-1 (0, -1)  L_k (0, 0)  U_k (1, 0)   
+   c3: U_k-1 (0, 1)  L_k (0, 0)  U_k (1, 2)   
+   c4: U_k-1 (1, 1)  L_k (0, 0)  U_k (1, 2)   start A
+   h5: U_k-1 (-1, -1)  L_k (0, 0)  U_k (1, 2)   
+   h6: U_k-1 (0, -1)  L_k (0, 0)  U_k (1, 2)   
+   h7: U_k-1 (0, 1)  L_k (0, 0)  U_k (1, 2)   
+   h8: U_k-1 (1, 1)  L_k (0, 0)  U_k (-1, -2)   start B
+   h9: U_k-1 (1, 1)  L_k (0, 0)  U_k (1, 2)   start A
+transitions: state, next letter -> state; f(L_k+1) - f(L_k), f(U_k+1) - f(L_k); checks
+   c0 c -> c0   L (1, 1)  U (1, 1)   ok
+   c0 h -> h5   L (1, 1)  U (2, 3)   ok
+   c1 c -> c0   L (0, -1)  U (0, -1)   ok
+   c1 h -> h5   L (0, -1)  U (1, 1)   ok
+   c2 c -> c2   L (1, 1)  U (2, 1)   ok
+   c2 h -> h6   L (1, 1)  U (2, 3)   ok
+   c3 c -> c3   L (1, 1)  U (2, 3)   ok
+   c3 h -> h7   L (1, 1)  U (2, 3)   ok
+   c4 c -> c3   L (1, 1)  U (2, 3)   ok
+   c4 h -> h7   L (1, 1)  U (2, 3)   ok
+   h5 c -> c4   L (0, 1)  U (1, 3)   ok
+   h5 h -> h9   L (0, 1)  U (1, 3)   ok
+   h6 c -> c3   L (1, 1)  U (2, 3)   ok
+   h6 h -> h7   L (1, 1)  U (2, 3)   ok
+   h7 c -> c2   L (1, 3)  U (2, 3)   ok
+   h7 h -> h6   L (1, 3)  U (2, 5)   ok
+   h8 c -> c0   L (0, -1)  U (0, -1)   ok
+   h8 h -> h5   L (0, -1)  U (1, 1)   ok
+   h9 c -> c0   L (2, 3)  U (2, 3)   ok
+   h9 h -> h5   L (2, 3)  U (3, 5)   ok
+control: 4096 (word window, start) pairs, letters -5..5: built pair = the two searches at bilayers -2..2: 0 mismatches
+FINAL ok (3 sigma law: certificate table complete)

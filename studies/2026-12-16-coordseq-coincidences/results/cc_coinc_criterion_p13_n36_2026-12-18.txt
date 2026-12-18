@@ -1,0 +1,17 @@
+1377 words, 32444 atom kinds, period <= 13, n <= 36; the two forms of B(n) agree for all: True
+control c: [1, 16, 66, 156, 286, 456] (exact BFS: 1, 16, 66, 156, 286)
+environments 16222; classes by sequence 16083; by the three sums 16159; by the per-layer list (d, kappa, |w|) 16222
+equal pairs: sequence 142; three sums 63; per-layer list 0
+three sums equal but sequence not: 0 (must be 0: proved); sequence equal but three sums not: 79
+sequence equal and per-layer list not: 142 (the coincidences that are not a relabelling of layers)
+   sequence only: ('cchccccccchhc', 'cchhhcccccccc')
+   sequence only: ('cchcccccchhc', 'cchhhccccccc')
+   sequence only: ('cchccccchhc', 'cchhhcccccc')
+   sequence only: ('cchccccchhhhc', 'cchhhhhcccccc')
+   sequence only: ('cchcccchhc', 'cchhhccccc')
+   sequence only: ('cchcccchhchhc', 'cchhhchhccccc')
+   sequence only: ('cchcccchhhhc', 'cchhhhhccccc')
+   sequence only: ('cchccchchchhc', 'cchhhchchcccc')
+   sequence only: ('cchccchhc', 'cchhhcccc')
+   sequence only: ('cchccchhcchhc', 'cchhhcchhcccc')
+FINAL ok
