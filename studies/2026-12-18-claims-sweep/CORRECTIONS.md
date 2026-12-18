@@ -65,3 +65,11 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 | 046 | #71 Real Materials III | v2 | 3.7% = authors' rounding; "in our fit"; Lean LPSO, iron 10H |
 | 047 | #72 Real Materials IV | v2 | how the BaRuO3 line was fitted; written + Lean proof of lithium bound |
 | 048 | #73 Real Materials V | v2 | % of what; diamond in one measure; "in these materials"; #74 followed; letters_across cited |
+
+## Released 18 Dec (DICTO read ok)
+- #69 Fibonacci v3: 10.5281/zenodo.25381824 (StackingWords attached)
+- #72 Real Materials IV v2: 10.5281/zenodo.25382144 (StackingWords attached)
+- #73 Real Materials V v2: 10.5281/zenodo.25382176 (cites the published entry heptahedron-diamond-stackings-lean)
+- #68 Real Polytypes v2: 10.5281/zenodo.25382280 (renumbered: the October Version 2 was held, never released; StackingWords attached; study zip cleaned of a private folder name)
+- #67 Random Stackings: read ok given on the draft numbered v4, but the October v3 was never released, so the draft was renumbered Version 3 (carrying the figure fix); waiting for DICTO's ok on the renumbered copy.
+- #71 Real Materials III v2: redrafted 2120 with the written + Lean proof of the 6 − 3h edge count (DICTO: "make watertight").
