@@ -85,3 +85,8 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - #79/#80: t = 1/(1 + √2φ), 1/(1 + √2/φ) are roots of z⁴ − 8z³ + 4z − 1; the cut x = (1 − t)/2 is a root of 4z⁴ + 8z³ − 18z² + 8z − 1 (#79 §9 correction). Not yet in Lean: irreducibility (degree 4), 080 rank-6 modules, field witness.
 - Papers wait for their other groups before a new version (one version per paper): #3 (7, 14), #4 (14), #21 (14), #22 (7), #34 (3, 7), #79 (8); #80 needs the rest of its group-2 items (irreducibility, rank 6, field witness).
 - MISSED in #67 v3 / #69 v3: the 12 Nov Laves foot-atom erratum (study 2026-11-12-laves-three-layer-swap). v4 drafts of both made 18 Dec; make_version.py now refuses a spec while an erratum note names the paper and is not listed in errata_done. Attach the Laves study to both v4 at release.
+
+## 18 Dec, late
+- #66 The Focus v3 RELEASED (25383815), with figures, Laves solution, Lean StackingWords; study zip cleaned (the v2 zip on Zenodo still carries machine paths, as does Fibonacci v3's: cleaned copies go with the new versions).
+- #67 v4 and #69 v4: read ok; Zenodo refuses uploads near 3 MB tonight (HTTP 500); a retry loop publishes both.
+- #90 v3: DICTO 1b ("get perfect"): Theorem 2 fully in Lean (GoldenModules: rank 6, phi^3/phi^6 and no smaller power, cubes no lambda but integers; controls fail as they must). New draft placed 1812-2217; release on read ok.
