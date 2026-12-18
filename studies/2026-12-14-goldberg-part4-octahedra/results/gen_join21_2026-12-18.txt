@@ -1,0 +1,15 @@
+join F8 E14 125-44 volume 3/4 corners 8
+motions 8 second kind ([[1, 0, 0], [0, -1, 0], [0, 0, -1]], [Fraction(0, 1), Fraction(0, 1), Fraction(2, 1)]) lattice [(Fraction(1, 1), Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(3, 1))] det 6 = 8 x vol
+dual functionals [(1, -1, 0), (1, 1, 0), (0, 0, 1)] [Fraction(2, 1), Fraction(2, 1), Fraction(3, 1)]
+near pairs 64 (face planes)
+fan from (Fraction(3, 4), Fraction(-1, 4), Fraction(0, 1)) : 6 tetrahedra, volumes sum 3/4
+written P4Join21.lean, 5346 lines
+FINAL ok
+
+join F8 E16 1052-28 volume 11/12 corners 10
+motions 8 second kind ([[1, 0, 0], [0, -1, 0], [0, 0, -1]], [Fraction(0, 1), Fraction(0, 1), Fraction(8, 3)]) lattice [(Fraction(1, 1), Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(11, 3))] det 22/3 = 8 x vol
+dual functionals [(1, -1, 0), (1, 1, 0), (0, 0, 1)] [Fraction(2, 1), Fraction(2, 1), Fraction(11, 3)]
+near pairs 64 (face planes)
+fan from (Fraction(0, 1), Fraction(0, 1), Fraction(4, 3)) : 9 tetrahedra, volumes sum 11/12
+written P4Join21i.lean, 5385 lines
+FINAL ok

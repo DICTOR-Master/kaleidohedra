@@ -259,7 +259,7 @@ of the Part III pinwheels; Q(sqrt3) for the hexagonal ones).
   H1 = H2 it is achiral. So this construction fills space with congruent copies only if mirror images count. SIXTEEN Part IV pieces
   exact. Next: 8-XXII, 8-XXIII (-1) in Q(sqrt3), the same way.
 - CONVENTION (checked 17 Dec): Part III's Theorem 1 tilings use "isometric images" (mirror images allowed), and Goldberg's text never
-  restricts to rotations. So 8-VI-0 (scalene), 8-XXI, 8-XXI-1 fill space by the series' convention; the paper should add one sentence
+  restricts to rotations. So 8-VI-0 (scalene), 8-XXI, 8-XXI-1 fill space by the series' convention; the paper should add one sentence [18 Dec: 8-XXI, 8-XXI-1 need no mirror images, see LEAN 21]
   per piece saying the tiling uses both hands (found exactly here), as a remark, not a restriction.
 - 8-XXII, 8-XXIII, 8-XXII-1, 8-XXIII-1 EXACT in Q(sqrt3) (scripts/exact_join22_23.py, results/exact_join22_23_2026-12-17.txt,
   FINAL ok): as 8-XXI, from 7-XXVIII and 7-XXIX (the half-turn about the axis through a base corner is in the prism group, so the
@@ -474,3 +474,11 @@ turned over), checked exactly in exact_ix.py. Eighteen Part IV symbols in Lean.
   and x = 1, z = 3/4; volume 5/4). The piece and its point reflection z -> (3, 4/3, 3/4) - z, lattice (2,0,0), (0,1,0), (0,0,5/4)
   (covolume 5/2); 16 near pairs; 6-tetrahedron fan. goldberg8VI0_fillsSpace, standard axioms. This member's triangles are scalene
   on one side, so the tiling uses the piece and its point reflection (isometric images, the series' convention).
+- LEAN 21 (18 Dec, job p4-lean-j21, FINAL ok): GoldbergRevisited/P4Join21.lean and P4Join21i.lean (scripts/gen_join21.py, argument
+  1/3 for the inserted prism; results/gen_join21_2026-12-18.txt). 8-XXI (125-44, volume 3/4) and 8-XXI-1 (1052-28, prism of height
+  1/3 inserted, volume 11/12), one member each (f = 1/4, heights 2 x 1/2 and 2 x 1, so H1 != H2: the CHIRAL join). Motions: the four
+  quarter-turns about the column axis and the four half-turns about horizontal axes (x, y and the diagonals), all ROTATIONS
+  (determinant +1); the half-turn about the x-axis moved up by 2 (resp. 8/3) carries the join onto the joins of the next interface.
+  Lattice (1,-1,0), (1,1,0), (0,0,3) (resp. 11/3), covolume 8 x volume; 64 near pairs; fans of 6 and 9 tetrahedra. Standard axioms.
+  CORRECTION to the 17 Dec note above ("fills space with congruent copies only if mirror images count"): the column there used J
+  and its mirror J', but this tiling uses directly congruent copies of J only. 8-XXI and 8-XXI-1 fill space by rotations alone.
