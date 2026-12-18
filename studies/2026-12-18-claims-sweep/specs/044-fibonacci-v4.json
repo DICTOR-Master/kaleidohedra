@@ -1,0 +1,28 @@
+{
+ "dir": "~/k-research/papers/fibonacci-stackings/v3",
+ "out": "v4",
+ "old_line": "Paper #69 · Version 3 · 18 December 2026 ·",
+ "new_line": "Paper #69 · Version 4 · 18 December 2026 ·",
+ "concept_doi": "10.5281/zenodo.23721038",
+ "version": "4",
+ "short_title": "The Hexagonality Law and the Fibonacci Stacking",
+ "pdf": "DRAFT-fibonacci-stacking-v4.pdf",
+ "reps": [
+  [
+   "including the foot atom for which the law is not proved.",
+   "including the foot atom, which the theorem covers."
+  ],
+  [
+   "The Laves foot atom M0 reads three layers above λ = 17/96, where the law is not proved, and #67 found it exact on every stacking up to eight layers.",
+   "The Laves foot atom M0, first said to read three layers above λ = 17/96, reads two and obeys the Swap Rule on them, and every Laves piece is local (exact certificates; study 2026-11-12-laves-three-layer-swap), so the theorem covers it too; #67 found it exact on every stacking up to eight layers."
+  ]
+ ],
+ "vline_before": "<p class=\"prec\"><b>Version 3</b>",
+ "vline": "<p class=\"prec\"><b>Version 4</b> (18 December 2026) replaces “the law is not proved” for the Laves foot atom by the result of 12 November, left out of Version 3 by mistake: it reads two layers and the theorem covers it (study 2026-11-12-laves-three-layer-swap).</p>",
+ "box_after": "The ideas and names are DICTO's. Computation and proof with Claude (Anthropic).</div>",
+ "box": "DRAFT of Version 4 (18 December 2026), one correction left out of Version 3: the abstract and §4 still said the law is not proved for the Laves foot atom; this was settled on 12 November (it reads two layers, obeys the Swap Rule on them, and every Laves piece is local, by exact Farkas certificates). The 90 tests stay as a check. DICTO's read ok releases it as a new version of the same record.",
+ "errata_done": [
+  "papers/dicto-concordance/concordance.json",
+  "studies/2026-11-12-laves-three-layer-swap/README.md"
+ ]
+}

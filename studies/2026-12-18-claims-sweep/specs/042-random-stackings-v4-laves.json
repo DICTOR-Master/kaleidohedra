@@ -1,0 +1,36 @@
+{
+ "dir": "~/k-research/papers/random-stackings-faults/v3c",
+ "out": "v4",
+ "old_line": "Paper #67 · Version 3 · 18 December 2026 ·",
+ "new_line": "Paper #67 · Version 4 · 18 December 2026 ·",
+ "concept_doi": "10.5281/zenodo.23718636",
+ "version": "4",
+ "short_title": "Random Stackings and Stacking Faults",
+ "pdf": "DRAFT-random-stackings-v4.pdf",
+ "reps": [
+  [
+   "The one piece the law's proof does not cover, the Laves foot atom that reads three layers, keeps the law exactly on every stacking up to eight layers (390 of 390 exact tests).",
+   "The Laves foot atom, once thought to read three layers, reads two and is covered by the theorems; it keeps the law exactly on every stacking up to eight layers (390 of 390 exact tests)."
+  ],
+  [
+   "#64 found this for every role computed except the Laves foot atom above λ = 17/96.",
+   "#64 found this for every role computed; the Laves foot atom above λ = 17/96, first said to read three layers, reads two (study 2026-11-12-laves-three-layer-swap)."
+  ],
+  [
+   "In the Laves phases (#64) the foot atom, the big atom M0, reads three layer types above λ = 17/96, so the proof does not apply to it; #66 found the law exact for it on every stacking up to six layers and left it as an open problem.",
+   "In the Laves phases (#64) the foot atom M0 was said to read three layer types above λ = 17/96; it reads two, its own layer and the layer below, obeys the Swap Rule on them, and every Laves piece is local (exact Farkas certificates, every window of λ; study 2026-11-12-laves-three-layer-swap, Parts I and II), so the theorems cover it."
+  ],
+  [
+   "<p>So the law reaches beyond its proof: a piece that depends on three layers still adds up layer by layer on every stacking tested. Whether it does so on every stacking remains an open problem.</p>",
+   "<p>These tests agree with the theorems, which cover the foot atom on every stacking.</p>"
+  ]
+ ],
+ "vline_before": "<p class=\"prec\"><b>Version 3</b>",
+ "vline": "<p class=\"prec\"><b>Version 4</b> (18 December 2026) replaces the open problem of the Laves foot atom by its solution, found on 12 November and left out of Version 3 by mistake: the foot atom reads two layers, obeys the Swap Rule on them, and every Laves piece is local (study 2026-11-12-laves-three-layer-swap).</p>",
+ "box_after": "The ideas and names are DICTO's. Computation and proof with Claude (Anthropic).</div>",
+ "box": "DRAFT of Version 4 (18 December 2026), one correction left out of Version 3: the abstract, §2 and §5 still called the Laves foot atom a piece the proof does not cover and its law an open problem; this was settled on 12 November (it reads two layers, its own and the one below, obeys the Swap Rule on them, and every Laves piece is fixed by the six layers round its gap, by exact Farkas certificates). The 390 tests stay as a check. DICTO's read ok releases it as a new version of the same record.",
+ "errata_done": [
+  "papers/dicto-concordance/concordance.json",
+  "studies/2026-11-12-laves-three-layer-swap/README.md"
+ ]
+}
