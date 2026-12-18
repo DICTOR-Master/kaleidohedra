@@ -90,3 +90,7 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - #66 The Focus v3 RELEASED (25383815), with figures, Laves solution, Lean StackingWords; study zip cleaned (the v2 zip on Zenodo still carries machine paths, as does Fibonacci v3's: cleaned copies go with the new versions).
 - #67 v4 and #69 v4: read ok; Zenodo refuses uploads near 3 MB tonight (HTTP 500); a retry loop publishes both.
 - #90 v3: DICTO 1b ("get perfect"): Theorem 2 fully in Lean (GoldenModules: rank 6, phi^3/phi^6 and no smaller power, cubes no lambda but integers; controls fail as they must). New draft placed 1812-2217; release on read ok.
+
+## 19 Dec
+- #67 v4 (25383906) and #69 v4 (25384615) PUBLISHED 18 Dec 22:19 after the Zenodo outage.
+- #90 v3 RELEASED (25397107) on DICTO's read ok of box item 7 (Theorem 2 in Lean): PDF + golden-numbers-lean.zip (GoldenNumbers, GoldenModules; identical to the library at 56022f4).
