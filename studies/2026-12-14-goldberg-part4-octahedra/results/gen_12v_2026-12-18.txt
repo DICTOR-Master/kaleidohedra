@@ -1,0 +1,8 @@
+cell F12 E28 4080-2(16) volume 58/3 corners 18
+s -1 period 2 third lattice vector (Fraction(2, 1), Fraction(-2, 1), Fraction(29, 3)) det 232/3 motions 4 x vol 232/3
+dual functionals [(29, -29, -12), (1, 1, 0), (0, 0, 1)] [Fraction(116, 1), Fraction(4, 1), Fraction(29, 3)]
+near pairs 128 (face planes)
+fan from (Fraction(0, 1), Fraction(1, 2), Fraction(17, 6)) : 24 tetrahedra, volumes sum 58/3
+Lean 8-XX half F8 E18 2060-(12) volume 29/3 of 58/3 (Goldberg 2060-(12)); control z = 0: F9 E20 450-1(12)
+written P4Trap12V.lean, 3542 lines
+FINAL ok
