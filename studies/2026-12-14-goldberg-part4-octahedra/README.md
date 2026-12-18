@@ -419,3 +419,5 @@ turned over), checked exactly in exact_ix.py. Eighteen Part IV symbols in Lean.
   native_decide, sorry or axiom. First builds failed only on three generator slips (finite-set instance, a ring step, parentheses
   of null_union); fixed. Exact: scripts/exact_tod_lean.py, results/exact_tod_lean_2026-12-18.txt (Lean tod = D, F10 E16 28-404;
   8-X 1052-109, 8-XI 143-117, quarter volumes; control x = 0 gives a heptahedron 133-107). Twenty-one symbols in Lean.
+
+- LEAN 13 (18 Dec, FINAL ok): GoldbergRevisited/P4SqHoneycomb.lean (host part4-dev 24f975a; copy in lean/). The square honeycomb cell IS 12-II with a square base: sqCell = cell12 1 1 1/2 1/2 1/2 (fills space by cell12_fillsSpace). goldberg8XV/XVI/XVII_fillsSpace: halve by the oblique plane n2 (point reflection rho0, cell12Central_fillsSpace: every central plane), then by the mirror plane P1 (x = y: sigXY, needs a = b, u = w; y = 0: sigY), which fixes n2. Axioms propext, Classical.choice, Quot.sound. Exact: exact_sq_lean.py (results/exact_sq_lean_2026-12-18.txt): Goldberg's formulas, quarter volumes, control differs. Symbols in Lean: 24.
