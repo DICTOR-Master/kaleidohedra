@@ -1,0 +1,159 @@
+I read all five papers in full and spot-checked the counts and the arithmetic myself, in exact and floating arithmetic, in a scratchpad script. In the claim lines below, "yes" in the last field means the paper itself says the claim is only checked, computed, numerical or observed. "Partly" means it says so in one place but not in another.
+
+071  The DICTO OG Family: Four Steps Up and Four Down  (10.5281/zenodo.24037758)
+EXACT-COMPUTED | Abstract, §1–3, Tables 1–2 | "All eight are proved exactly in ℚ(√5)": counts of corners, faces and edges, face kinds, and volumes | a float guess of which faces meet at each corner, then exact checks of planes, edges and Euler; volumes from exact determinants | no (called "proved")
+EXACT-COMPUTED | §1, Abstract | each of the eight solids has "the full icosahedral symmetry" | "checked with the 60 exact rotations of the icosahedral group" | no
+EXACT-COMPUTED | §1 | T undoes P on all four downward steps: "T(P(S)) = S is checked exactly" | exact_downward.py | yes
+EXACT-COMPUTED | §1 | the planes at the OG's 12 five-fold corners touch the KRE only at those corners; the KRE has 90 faces; P(KRE) is the hull of the other 90 corners, not the OG | family_facts.py, "(exact)" | no
+EXACT-COMPUTED | §2 | KRE: 30 rhombi with side² 29/18 − √5/2, and 60 kites with second side² (1505 + 315√5)/6498 | exact coordinates | no
+EXACT-COMPUTED | §2 | in the PHE the 12 pentagons and 20 of the hexagons are regular, the other 60 hexagons are not | exact | no
+EXACT-COMPUTED | §2 | the DPHP decagons have "ten equal sides but two alternating angles, so they are not regular" | "(exact)" | no
+EXACT-COMPUTED | §3 | "Every triangle in the family is isosceles; the regular faces are those named in the tables" | "(exact)" | no
+EXACT-COMPUTED | §3 | the first downward step brings the prime 109 into the denominators, the second brings 41 | exact coordinates | no
+EXACT-COMPUTED | §4, Table 3 | six pairs nest; each shell is filled by one piece per face; pieces "sum to the gap with remainder exactly 0"; congruent faces give congruent pieces | exact scripts | no
+EXACT-COMPUTED | §4 | 60 TPP corners lie outside the DPHP, and exactly these give no DPHP face (152 faces); 60 of the TQH's 140 feet lie outside their faces, and these are the TQP's outlying corners | "(exact)" | no
+FLOAT | Table 3 | the outlying corners stand out "by up to 0.0185" (TPP) and "0.0058" (TQP) | float values | no
+FLOAT | §2, §4 | "The DPHP is the roundest" of the nine (radii within 0.56%, against the OG's 4.28% and the TPP's 5.13%) | "Radii are float values of exact corners" | no
+OBSERVED | Abstract, §4 | "The family does not cycle" | corner counts grow over four steps; the body says "we make no claim beyond four steps" | partly (body yes, abstract no)
+FLOAT | Prop 1(a), proof | Ŵ6 = ±0.16975 for all nine, which needs "Q6 ≠ 0" for each solid | Q6 ≥ 0.032, float only | no (part (a) is labelled "Exact")
+FLOAT | Prop 1(b) | the sign pattern − − + + − − + + +: four solids of corner type, five of face type | float values, "far from the rounding level" | yes
+FLOAT | Prop 1(c) | the KRE is quietest (Q10 0.0103, Q12 0.0038, combined 0.042 against 0.108); the TQP has the smallest Q6, 0.032 | float | yes
+FLOAT | Prop 2 | the eight solids other than the OG have nonzero Dehn invariant, so none fills space alone and none is equidecomposable with a cube | PSLQ screen at tolerance 1e-8, calibrated on ten solids | yes
+NEW | Abstract, §6 | "We found the eight solids in no source"; no polyhedron with the counts of the TPP, DPHP, TPH, TQH, TQP or TQHD | 80 library full texts and web searches, 20 Oct 2026 | yes (qualified)
+NEW | §6 | KRE: "what is new is its shape, fixed exactly by the OG" | the type is cited [8] | yes (type not claimed)
+NEW | §6 | the PHE's regular pentagons and 20 regular hexagons with 60 irregular ones "we found nowhere" | sources checked | yes
+NEW | §6 | "we found no study of" the face pedal polyhedron or of the 3-D antipedal step T | sources checked | yes
+NEW | §6 (V2) | the fingerprints and Dehn invariants of the other eight "appear in no source" | inferred from the solids being unfound | no
+
+073  The Window Law  (10.5281/zenodo.24091144)
+EXACT-COMPUTED | §4 model | "each c/h word gives exactly one perovskite, and the A pattern never doubles the period (checked on every stacking)" | checked on the 555 stackings | yes
+EXACT-COMPUTED | §4 Result | 16 of 36 counts are lines in h, 9 are planes in (h, phh), 11 need windows of 3–6; "None needs anything outside the Window Law" | exact fits over 555 stackings | no
+EXACT-COMPUTED | §4 table | A neighbours of B = 8 − 2h (per gap 8, 7, 7, 6), "new (elementary)" | exact on 555 | no
+EXACT-COMPUTED | §4 table | B–B at r² = 2/3, 2, 14/3 gives 2h, 6 − 6h, 12h; the 14/3 shell is new | exact on 555 | no
+EXACT-COMPUTED | §4 table | B with 0/1/2 shared faces = 1 − 2h + phh / 2h − 2phh / phh; strings h − phh; single octahedra 1 − 2h + phh | exact on 555 | no
+EXACT-COMPUTED | §4 table | B–B at r² = 8/3, 4, 20/3, 8 gives 2phh, 12 − 6phh, 12phh, 6 − 6phh | exact on 555 | no
+EXACT-COMPUTED | §4 table | B–B at r² = 6, 22/3, 10, 34/3 need window 3; at 32/3 and 12 window 4; clusters of L octahedra need window L + 1 | exact on 555 | no
+EXACT-COMPUTED | §4 table | constants: edge-sharing 0; X has 8 X + 4 A neighbours; A has 12 X "for every stacking" | 505 bracelets, 0 exceptions | no
+FLOAT | §5 | topology of the 18 real phases; χ, Mg17Al12, Mg23Al30 and Mg21Zn25 are not tetrahedrally close-packed | float periodic Delaunay, then integer checks | yes ("floats only in the Delaunay step")
+EXACT-COMPUTED | §5 | in the layered families every count by kind is window 2, "and none needs more"; every window-2 count fails the Swap Rule | exact on 62 + 119 | no
+OBSERVED | §5 | every window-2 count of both families carries the pattern +1, −2, +1 | "observed (catalogue new)" | yes
+EXACT-COMPUTED | §5 | 22 Z/L patterns agree in all 119 census keys; "No count of the census sees whether a Laves slab sits cubic or hexagonal" | computed families only | partly ("new as stated; elementary")
+OBSERVED | §5 | ΣZ14(σ − 4) + 2ΣZ12(6 − σ) = 8N15 | exact on 199; "observed, not explained" | yes
+EXACT-COMPUTED | §5 | the census matrix of the 199 structures has rank 8 where the identities and YK leave 12 (four further relations) | relations2.txt | no
+EXACT-COMPUTED | §6, 1D | of the 747 words, 157 lie on the lower edge and 590 above it; 47 are balanced, and these are the approximants | enumeration | no
+EXACT-COMPUTED | §6, 1D | "Fn−2/Fn lies on the chain's window-g line exactly when g < Fn+2"; offset = slope × phason strain | "checked for g ≤ 300" | yes
+EXACT-COMPUTED | §6, AB | the six star laws (F = Q, E = 2R − 2Q, …) and "no other star occurs" on 2/3 ≤ t ≤ 3/4 | exact on 42 approximants plus the Pell ones up to 99/140 | yes
+EXACT-COMPUTED | §6, AB | the 9 edge kinds are lines on the chamber; "The counts do not depend on the offset of the strip" | computed | no
+EXACT-COMPUTED | §6, AB | outside the chamber the star X = 2(3a − 2b)² or (4a − 3b)², with shift vector κ | "exact on all 246", 1722 counts | yes
+OBSERVED | §6, AB | the forbidden star grows quadratically "because its acceptance domain is born at a point and grows in two directions" | explanation asserted | no
+EXACT-COMPUTED | §6, AB | "on 229 of 240 random planes moving the strip changes" the vertex counts | computed | no
+EXACT-COMPUTED | §6, 3D | prolate 4(p³ + 3p²q + q³), oblate 4(p³ + 3pq² − q³); prolate share of Fk+1/Fk = F3k+2/F3k+3 | "all nine computed" | yes
+NEW | §4, §7 | clusters 1 − h, A per B 8 − 2h, the same holes in every gap, B with 0/1/2 faces, B–B shells: "new" | sources listed, 31 Oct | no
+NEW | §6 | AB chamber laws "were not found and are new" | Jagannathan–Duneau read; library | yes ("not found")
+NEW | §6 | 3D closed tile formula "not found in the sources checked" | sources | yes
+NEW | §5, §7 | the window-2 catalogue of the Frank–Kasper families is new | no source search named for it specifically | no
+
+074  The DICTO Ogdoecontahedron on the Octet Truss  (10.5281/zenodo.24091154)
+EXACT-COMPUTED | §1 | the OG's 8 joint hexagons lie on |x| + |y| + |z| = 2φ/3; every corner is inside or on it, 48 on it | exact ℚ(√5) | no
+EXACT-COMPUTED | §1 | volumes of OG, caps and cell; the plain kit fills space; the OGs take 45.886% | exact volumes | no
+EXACT-COMPUTED | §2 | key base corners at golden-section points; each key lies inside its tetrahedron; side faces are half golden rhombi; "four keys … never meet" | exact | no
+EXACT-COMPUTED | §2, Table 1 | the golden-key octet fills space ("exact, proved") | Claude Fable's independent exact engine, plus ≥ 4,000,000 sample points | no
+EXACT-COMPUTED | §2 | the dented tetrahedron is chiral (12 rotations, no reflection), and T− is the mirror of T+ | exact; corrected by Fable | no
+EXACT-COMPUTED | §3 | the sideways offset of the facing stars equals the tip radius 0.350487 "exactly"; half turn of 36°; c2 in line with an inner corner | "fixed by the lattice" | no
+FLOAT | §3 | "along the axis c2 is 0.0943 nearer" | float value | no
+UNCLEAR | §3 | c1→c2 "is exactly the long diagonal of a thick Penrose rhombus" of edge tip radius ÷ φ along the spokes; the smaller rhombi reach one tip of each star | no method stated | no
+EXACT-COMPUTED | §3 | H stays within its 2 octahedra and 2 tetrahedra; no two hulls overlap; the three cores are pairwise disjoint; the flanking cores are a mirror pair; core volumes | exact | no
+EXACT-COMPUTED | §3, Table 1 | the Penrose-core octet and the keyless seven-shape kit fill space ("exact, proved") | Fable engine plus sampling | no
+FLOAT | §3 | each merge "made the pieces less chunky" | "(float)" | yes
+EXACT-COMPUTED | §4 | envelopes never overlap (closest 0.0827); fill 90 − 40√5; the φ⁻² cuboctahedron is one third of an envelope and shares a rhombus face with each | exact | no
+EXACT-COMPUTED | §4 | G: 44/72/30, its face kinds, dihedral angles 90°, 108°, 216°, symmetry exactly T; envelope + G fill space ("proved") | exact plus Fable | no
+EXACT-COMPUTED | §4 | the tetartoid: 12 congruent pentagons, symmetry T, its volume | Fable, exact | no
+EXACT-COMPUTED | §4 | the envelope touches all 12 RD faces at golden-section points; the adaptor = 2G, centrosymmetric, "opens into two identical halves" | exact | no
+EXACT-COMPUTED | Table 1 | the two-shape golden octet (envelope + adaptor half) fills space | status "exact" only, not "proved" | no
+OBSERVED | §4 | "the envelope touches each octahedron edge at one point only, so the wedges … cannot be made" | Fable's judgement | no
+EXACT-COMPUTED | §5 | W achiral (m3̄); envelope + W fill space ("proved") | Fable | no
+EXACT-COMPUTED | §5 | WOG: genus 0, symmetry m3̄, 132 faces, "120 imprint faces that together are exactly one whole OG surface"; sockets ≥ 0.18980 apart; OG + WOG fill space | exact plus Fable review | no
+UNCLEAR | §1, §5 | pieces are "one solid", "genus 0" | meshes (manifold3d) | no
+FLOAT | §5 | sharpest edges 86.9°, 75.4°, 77.4°; ψ values; Wstar "the chunkiest glue found" | float | partly (§1 says ψ is float)
+UNCLEAR | §5 | Wstar "contains 97.7% of the middle piece" | no method stated | no
+EXACT-COMPUTED | §5 | Wstar contains "exactly, all three Penrose cores"; 2/m; 32 faces; OG + Wstar fill space ("proved") | exact plus Fable | no
+EXACT-COMPUTED | §5 | the 8 flat W–W faces pair up, none with itself, and the pairing is bipartite | "(exact)" | no
+OBSERVED | §5 | "one kite per face is the most that fits at the star's own scale" | none | no
+FLOAT | §5 | keyed W: one solid of genus 0; each bump fills its dent exactly; fills space (6,000,000 points); no W can slide out (600 directions) | meshes and sampling | yes
+FLOAT | Abstract | "twelve copies lock round one OG" | the 600-direction test | no (abstract)
+FLOAT | §6 | chamber of 230 cells: 162 outer, 60 inner | "geometry only" | yes
+NEW | §8 | not found: triacontahedra in the octet octahedra, the 10/φ⁶ fill, golden-section keys, the φ⁻² cuboctahedron, the triacontahedron touching the rhombic dodecahedron at 12 points, the Penrose link, glue with imprints | 87 library full texts and web, 18–19 Oct | yes
+
+075  The HexOct Family  (10.5281/zenodo.24091198)
+EXACT-COMPUTED | Thm (ii) | the shifted c-tile is one solid joined along faces, with no pinch, "at all 402 weights" | exact rational check at each weight | yes ("not yet done" over whole stretches)
+UNCLEAR | Thm (ii) | "every break point of the walk is a multiple of 1/96" | no support stated | no
+EXACT-COMPUTED | Thm (iii), §5 | at λ = 3/8 both tiles are convex: a brick of two cubes, and a twisted cube with 12 faces, 11 corners, 21 edges and the stated triangle | merged faces are facets of the hull; face counts match | no (called "exact")
+EXACT-COMPUTED | §3, independent check | 0 overlaps in the 42 stackings of period 2–6, for each member | exact separating planes and volumes | yes
+OBSERVED | §3 | at the 12 drawn weights the joining face lies in a plane through the ball and contains a ball–neighbour edge; which pieces meet | drawings at 12 weights | no
+FLOAT | §4 | "the best choice was always the tower shift of the theorem" | ranked by float areas and hull ratios, 16 weights | no
+EXACT-COMPUTED | §4 | "The c-tile was joined at every weight" | search at 16 weights, shifts within ±2 | no
+FLOAT | §4 table | hull ratios 0.800, 0.735, 0.783, 0.745, 0.778 | floats, per the methods note | yes
+EXACT-COMPUTED | §4 | face counts per member; "Only the ends give convex tiles" | 16 search weights | no
+FLOAT | §4 | least contact area below 1e-4 near −3/8, −11/24 and 3/8; "These are not thin necks" | float areas on the dense grid | no
+OBSERVED | §4 table | member D's h-tile is "a regular hexagonal prism"; member B is a regular octahedron plus two regular tetrahedra | asserted | no
+EXACT-COMPUTED | §6 | at −1/3, 1/10 and 1/4 the whole octahedral piece takes 3 shapes, so only the Rule of Halves gives two layer tiles | exact over words covering all contexts | no
+OBSERVED | §6 | "At λ = −1/8 every piece is a regular tetrahedron or octahedron, whatever the stacking" | asserted | no
+EXACT-COMPUTED | §6 | the whole-octahedra tile depends only on the layer letter | "checked exactly over all 42 stackings" | yes
+NEW | §8 | the twisted cube and the brick/twisted-cube layer statement were not found; "nothing here is claimed as new until" Goldberg's lists are read | 6 library and 7 web queries | yes
+
+076  The Silent Golden Station  (10.5281/zenodo.24091207)
+FLOAT | Thm (B) | "Ql ≠ 0 for the other even l ≤ 16" (l = 6, 10, 12, 16) | "the computed value (0.389, 0.313, 0.357, 0.403)" | no
+FLOAT | Thm (D) | "Q4 = 0 at exactly one point" on CO ∩ μRD; uniqueness on (4/3, 2) | "no zero was found on a grid of 2000 points" | no
+UNCLEAR | (D) proof | for 1 < μ < 4/3 the corners are the 24 + 8 stated; 6 squares + 12 hexagons | "computed face census" | no
+FLOAT | (D) proof | from μ = 3/2 on, Q4 stays at 0.1909 "to four decimals" | float | yes (listed as open)
+UNCLEAR | Thm (E) | Q4 = 0 exactly at μ ≈ 0.5538 (root of the quartic) and 1/μ; neither the golden cut nor 3/5 | no proof in the paper; tetra-sweep scripts | no ("Proved here. (A)–(E)")
+OBSERVED | (C) proof | b⁸ − 28b⁶ + 70b⁴ − 28b² + 9 "has no root in (0, 1); Q8 stays above 0.155" | asserted (I find it true) | no
+EXACT-COMPUTED | §1 | K8 is harmonic | "(harmonic, checked)" with sympy | yes
+UNCLEAR | §3 | Q6 vanishes at a² = (17 − √273)/4 (μ ≈ 1.345) and at μ ≈ 2.424, "near Unborn Axes and the truncated cube but at neither" | no derivation given | no
+FLOAT | §4 | on ABCBACB, Q4 = 0.191 at straight balls and 0.097 at twisted ones; this extends to any network node | "checked on all seven letters" | no
+FLOAT | Prop 3(a) | piecewise cubic volumes; maximum f ≈ 15.387 at the root of 12μ³ − 36μ² + 43 | "identified from computed hulls by exact fitting (to 10−9)" | partly ("Computation and proof")
+FLOAT | Prop 3(b) | IQ is largest at μ ≈ 1.5227, IQ ≈ 0.8525 | "(b) is numerical" | yes
+FLOAT | Prop 4 | Q8(O(t)) zeros near 0.095 and 0.205, "nowhere else", "never together with Q4"; T(t) never silent in degree 4; its Q6 zeros near 0.560 and 0.774 | "computed on the study's grid" | yes
+NEW | §8 | no fingerprint of the cube–octahedron family, nor the golden and bronze zeros, found; the Version 2 results "none computed for these families" | sources listed for Version 2 only | yes (Version 1 sources not listed)
+
+COUNTS
+071: EXACT-COMPUTED 11, FLOAT 6, OBSERVED 1, UNCLEAR 0, NEW 5
+073: EXACT-COMPUTED 18, FLOAT 1, OBSERVED 3, UNCLEAR 0, NEW 4
+074: EXACT-COMPUTED 17, FLOAT 6, OBSERVED 2, UNCLEAR 3, NEW 1
+075: EXACT-COMPUTED 7, FLOAT 3, OBSERVED 3, UNCLEAR 1, NEW 1
+076: EXACT-COMPUTED 1, FLOAT 7, OBSERVED 2, UNCLEAR 3, NEW 1
+
+POINTS TO CHECK FIRST
+1. 075, plain counting error. λ = 1/10 is already on the grid: −11/24 + 268/480 = 1/10. So "402 weights" is really 401 distinct weights. The figure appears in the Abstract, Theorem (ii), §7 and the methods note.
+2. 075, DOI mismatch. The header gives DICTO DOI 10.5281/zenodo.23896077, but every page footer gives 10.5281/zenodo.23896076.
+3. 075, the title and Abstract claim more than Part (ii) supports. The title says "at every weight" and the Abstract says "We show that moving one tower … joins the towers along a face". Part (ii) is only checked at a finite grid, and that grid's coverage rests on the unsupported claim "every break point … is a multiple of 1/96". "Only the ends give convex tiles" rests on 16 weights.
+4. 076 Theorem (B): the theorem says Ql ≠ 0 for the other even l ≤ 16, but the only support is float values.
+5. 076 Theorem (D) says "exactly one point", and the Abstract says Q4 "vanishes once". On (4/3, 2) the support is only a 2000-point float grid.
+6. 076 Theorem (E) has no proof in the paper, yet §8 says "Proved here. (A)–(E)". Also, "(3 + 2√5)/11 or (φ + 2)/(3φ + 2)" names two different numbers, about 0.679 and 5 − 2√5 ≈ 0.528. What "or" means there is unclear.
+7. 076, wrong constants in the (C) proof. I summed K8 over the 24 corners: the result is 24 × (the product) for both corner families. The paper writes 6(…) for (1, a, 0) and 3(…) for (1, 1, b), which are wrong and inconsistent with each other. The zeros are not affected.
+8. 076 table gives the dodecahedron's Q6 as 0.368. I compute 0.36851, which rounds to 0.369; 071 prints 0.3685. Minor rounding inconsistency.
+9. 076 Prop 3(a) is presented as "Computation and proof", but its volume formulas come from float hulls fitted to 10⁻⁹.
+10. 071 says "full icosahedral symmetry", but the stated check uses only the 60 rotations. Reflections (the full group of 120) are never said to be checked.
+11. 071 Prop 1(a) is labelled "Exact". Its conclusion Ŵ6 = ±0.16975 needs Q6 ≠ 0 for every solid, and that rests only on float Q6 ≥ 0.032.
+12. 071, wording. "Proved exactly" for the eight solids means an exact computer verification. There is no written proof and no proof assistant. The same applies to 074's "proved" kits (Fable's engine plus sampling). In 074 the two-shape golden octet is marked only "exact", not "proved".
+13. 071's Abstract says "The family does not cycle" without qualification; the body limits this to four steps.
+14. 073, support narrower than the claim. Counts not shown to be fixed by g layers are classified by fitting over 555 stackings only. Examples: A per B = 8 − 2h, the B–B shells, the window-3 and window-4 counts, and "never doubles the period". The same goes for statements made in general form but checked on finite sets:
+   - "Fn−2/Fn … exactly when g < Fn+2" (checked for g ≤ 300);
+   - the AB star laws with "no other star occurs", and the X and κ formulas (42 and 246 approximants);
+   - the 3D share F3k+2/F3k+3 (nine cases);
+   - "No count of the census sees" the Laves c/h letter.
+15. 073, counts that don't reconcile. "All 62 words checked, all primitive words up to length 7 and 30 random words" leaves 32 for the primitive words. I count 41 primitive S/T words up to rotation (38 up to turning over), so it does not match. I did not check the kagome total of 119.
+16. 073, unclear number of rows from [9]. Figure 1 cites "the 29 site-count rows" of [9], but the text names only 13 further known structures plus 3 hypothetical ones (16).
+17. 073, minor wording inconsistency: the cluster proof says 1 − h holds "except 2H", while the table says it is exact on all 555 (2H gives 0, which equals 1 − h).
+18. 074's Abstract says "twelve copies lock round one OG" without qualification. This rests on 600 sampled directions, a float test.
+19. 074, cells unaccounted for: the chamber has 230 cells but only 162 + 60 = 222 are described, leaving 8.
+
+Arithmetic I checked and found correct:
+- 071: Euler counts for all nine solids, the volumes, the side lengths, the shell piece sums, the radius percentages and the Q combinations.
+- 073: the 505, 747, 1101, 246 and 42 counts, all 47 balanced words, the perovskite real-pair table, Z̄, ρ, a0 and the YK unit sums for all 18 phases, the hypothetical a0 values, the AB frequencies and the t = 5/7 example, and the 3D tile counts.
+- 074: all volumes and shares.
+- 075: the 42 stackings and the twisted cube's Euler count and angles.
+- 076: Prop 1 values, the Prop 3 maximum 15.3867, and the quartics in (A), (D) and Prop 4.
+
+My check script is /tmp/claude-1000/s/235942516641/scratchpad/chk.py.
+[Checked 18 Dec: point 2 (DOI mismatch) is NOT an error: 23896076 is the concept DOI (all versions), 23896077 version 1.]

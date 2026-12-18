@@ -1,0 +1,156 @@
+Audit of 061, 062 and 064: claims resting on observation, float, exact computation without proof, or new-claims. I read all three files in full, from compacted pdftotext copies in /tmp/claude-1000/s/235942516641/scratchpad/c/. None of the three papers mentions Lean or any proof assistant. Vol II (062) states for each work whether a check was exact in Q(sqrt5) or floating point, so I used it to sort the manifesto's claims. Claims that the papers prove in writing, or cite from others (Conway–Radin–Sadun, Betke–Henk, Gabbrielli–Jiao–Torquato, Minkowski–Venkov, Koca), are left out.
+
+061  Quanta of Space: A Manifesto (Japanese translation)  (10.5281/zenodo.24028277)
+OBSERVED | Introduction | "every paper behind this book is rigorously verified" | none; many float items below | no
+OBSERVED | Introduction | wherever five-fold symmetry appears, the golden ratio also appears | asserted, no support | no
+FLOAT | #18 Hexa | no shear makes 8 separate jewels meet face to face as a cube; Hexa neighbours cannot rotate | design study: sampled overlap, contact areas, rotation table (Vol II A.18) | no
+NEW | #18 | Hexa results not found | web and library search | yes ("not proof of novelty, no priority")
+FLOAT | #19 | FUJI dihedral relations | integer-relation search to 120 digits (A.19) | no
+FLOAT | #19/#22 | Chain of Karma "built and verified to 20,497 pieces" | volume tolerance 3x10^-9 (A.22) | no
+FLOAT | #22 | gap pieces cannot be cut into smaller pieces, "the Dehn invariant forbids it" | Dehn sieve by PSLQ (A.22) | no
+OBSERVED | #22 | every face-to-face angle in the kit is 41.81 deg or 37.38 deg | stated as decimals only | no
+OBSERVED | #22 | Lotus seed read as a flattened 600-cell | "holds only in projection" | yes
+NEW | #22 | such a filling not seen in the sources | literature search | yes ("search not exhaustive")
+FLOAT | #20 | breathing pyrochlore fills space for r=0.2...1 | numerical check | yes (numerical)
+EXACT-COMPUTED | #20 | Cleo-Icos plus Antonius fill space | 2,187-piece patch checked | no
+NEW | #20 | items not found | searches | yes
+EXACT-COMPUTED | #28 | Hecatodihedron: 102 faces; 90 vertices on the sphere, 12 slightly outside | script tih_v2_check.py in Q(sqrt5); dihedrals float | no
+NEW | #28 | no named solid found | search | yes
+FLOAT | #31 OG | lattice packing density 0.789260 | local Betke–Henk search, float | yes ("not proven densest")
+OBSERVED | #31 | OG is not a quasicrystal tile | only the standard 6D lattice tested | partly
+UNCLEAR | #31 | Antiprism L0 notation | "built from documentation, program not run" | yes
+FLOAT | #31a | space groups; Atom 13 distances 1.56743, 49.82%, 58.20% | float computation | no
+OBSERVED | #31a | "two octahedra cannot meet at a square face" | no support given | no
+FLOAT | #34a | compound volumes | float (counts exact) | no
+NEW | #34a | compound not found | name search, no results | yes
+FLOAT | #35/#35a | no convex icosahedral solid except Metaxy touches both sides | Vajrayana table 3, float, tested list only | partly ("of those tested")
+OBSERVED | #35a | coincidence 9/phi^4 | recorded "without explanation" | yes
+FLOAT | #35b | 99.46% inside the Cleo star | 20,000 sample points; the manifesto says only "measured by computer" | no
+FLOAT | #41 Jewel | Jewel twin: about 4% uncovered, 4% doubly covered | sampling | no
+FLOAT | #41 | Lalvani edge check | lalvani_edges.py, float | no
+EXACT-COMPUTED | #41 | "we found every regular way" (lattice tilings of the clusters) | exact scripts, 21 and 24 PASS; no completeness proof | no
+NEW | #41 | not found in 80 library sources plus web | search | yes
+FLOAT | #45 Reuleaux | arc counts and volumes | radial quadrature, float64 Gauss–Legendre | no
+EXACT-COMPUTED | #45 | minimum colours 4,2,3,3,4 stated as fact | backtracking search | no
+FLOAT | #45 | face axis gives the maximum width | 3,000 directions, 12 digits | yes (conjecture)
+OBSERVED | #49 | band of 10 or 12 rhombi | 2,000 random directions | yes ("count observed")
+FLOAT | #49 | twisted-cap triangle band impossible ("a third of an edge") | float search, best mismatch 0.336 | no
+NEW | #49 | stretched icosahedron, a "second family that looks new" | — | yes
+NEW | #88 | the other eight golden cuts are new | "within the #88 checks"; detail not in these files | yes
+UNCLEAR | #8 EKP | 48 checks (verify-roof-fold.mjs) | arithmetic type not stated | no
+OBSERVED | #8 | Au–Yb alloy "about 2% smaller" (0.613/0.626 against 0.618) | quoted figures | no
+EXACT-COMPUTED | #13 | "We show the gap is filled exactly by two pieces" | 10+11 checks, separating axis; no written proof | no
+FLOAT | #13 | best translative packing bcc 0.7154 | search over 54,406 lattices | no
+OBSERVED | #14 Star | cannot continue to a space-filling by regular-faced pieces; "no lattice of stars fits" | none given | no
+EXACT-COMPUTED | #14 | star closes exactly: 142.6226+116.5651+100.8123=360 | 7 checks, "computer search confirmed exactly"; decimals shown | no
+FLOAT | #14 | gap maze about 26% | — | no
+EXACT-COMPUTED | #17 | rule across 6 hulls; the exception has at most 3 neighbours and no lattice | 18- and 25-item checks; design study within 13^3 | partly
+EXACT-COMPUTED | #25 | "exactly 8 of 183" index-13 sublattices | enumeration | no
+FLOAT | #25 | rounded forms, planar to 10^-13 | SQP; 27 of 40 starts converged | yes (not exhaustive)
+FLOAT | #26 | pieces planar to 1.5x10^-5 (Bodhi kit) and 10^-13 (others); periodic tiling | 20,000 samples plus integer matrices | no
+NEW | #26 | not found | search | yes ("not exhaustive")
+EXACT-COMPUTED | #30 | no overlap to radius 10; Fibonacci agreement to height 12.81 | exact tests over a bounded range | no
+FLOAT | #30 | fork overlap sliver 0.71%; seam statistics | float | no
+EXACT-COMPUTED | #36 | no golden-rhombohedra face-to-face tiling "at any size" | exact count lambda=phi/9 | no
+FLOAT | #36 | pair pieces, bridges, golden wall 22.7%, best fill "about 2/3" (46.5/63.1/66.9%) | greedy and random searches | yes (open)
+FLOAT | #37 | keyed W | mesh plus 6,000,000 sample points | yes ("design")
+OBSERVED | #37a | boundary pieces and fill pieces are each one solid | listed as open | yes
+FLOAT | #37a | golden wrapper overlap 0.0175; Jewel twin 4.0/4.2%; sphericity; sizes s | float | no
+FLOAT | #40 | OCD stella symmetry | float | no
+EXACT-COMPUTED | #42 | tilings 4, 12, 25 (2, 1, 9 up to symmetry) given as the complete list | exact scripts, 12 and 16 PASS | no
+FLOAT | #44 | supporting check | PSLQ to 80 digits (theorem itself proved) | yes
+FLOAT | #47 | all 31 mixes stack | 40,000 random points per stacking | yes ("numerical spot check")
+OBSERVED | #47 | 6 Admiral Caps have the same volume as 1 Sirius | "small coincidence", "reason unknown" | yes
+FLOAT | #48 | packing fractions; Theorem 4 tested with 300,000 points at 9 values of x | sampling (the theorem has a proof sketch) | partly
+OBSERVED | #51 | "only three bonds": the same cut on the cube gives only known solids | trial cut, no proof | no
+NEW | #51 | Samson's proportions, the slider, its equal-edge and half members, the Delian bond | "not found in sources checked" | yes
+EXACT-COMPUTED | #89 | Andreini golden companions | "checked by volume" | no
+OBSERVED | #89 | no golden cuts on any Archimedean solid; no new pair fills space alone like the golden bond | no support shown | no
+EXACT-COMPUTED | Closing / #52 | web-of-bonds results | 371 PASS / 61 PASS (55 symbolic, 211 exact samples, 105 app) | yes ("may be simple consequences")
+OBSERVED | #52 | CsCl, CsBr, TlCl, TlBr, CsI lie in the golden window | Shannon radii transcribed online, not checked against print | yes (caveats)
+FLOAT | #23 | 237 pieces do not overlap and volumes agree exactly | separating axis; volume to 10^-12 | no
+NEW | #23 | not seen | search | yes ("not exhaustive")
+FLOAT | #24 | only the icosahedron and the rhombic triacontahedron close this way | test of listed solids | yes ("of those tested")
+FLOAT | #24 | kits do not overlap; app model matches to 6 decimals | volume to 6x10^-14; 236,269 random points | no
+OBSERVED | #24 | "three piece types is the minimum possible" | none given | no
+FLOAT | #27 | stage identifications | identify.py, tolerance 10^-4 | no
+UNCLEAR | #27 | 107 whole-ring stages; 45 convex stages with 36 face patterns | method not stated | no
+FLOAT | #29 | core can neither rotate nor shift | 200 tests each, float, 2.9x10^-5 | no
+NEW | #29 | not in 183 library entries or web | search | yes ("no priority")
+EXACT-COMPUTED | #34 | no golden closure among 8,742 cycles | search | no
+FLOAT | #32 | flip test; slack 1.894 / 1.232 | float | no
+OBSERVED | #32 | the star locks in the gap | "derived from classical fact, shown as observation" | yes
+FLOAT | #33 | middle setting: last layer about 93% | float | no
+FLOAT | #38a | from inside, the spires look "2 to 3 times stubbier" | camera model (062: 2.9 and 2.1) | no
+FLOAT | #39 | DPHP is the roundest | roundness, float | no
+NEW | #39 | "the other six not found in any source" | search | partly
+FLOAT | #43 | full-turned figures | float | no
+OBSERVED | #43 | tmin <= 3/phi^2 for k<=8 | stated as conjecture | yes
+OBSERVED | #43 | such shells may mirror real matter | "not yet verified" | yes
+EXACT-COMPUTED | #64 | swap rule holds "in all 299 checkable cases" | case check | no
+OBSERVED | #68 | SiC lies on the line "within measurement precision" | data comparison | no
+FLOAT | #70 | about 90% of hard-sphere stacking entropy has the law's form | numerical | no
+UNCLEAR | #63/#76 | 62 section types, 12 all triangles; 1,402 sections | method not stated | no
+UNCLEAR | #77 | at most six DICTO pieces glued face to face make no new deltahedron | method not stated | no
+EXACT-COMPUTED | Discoveries | each F is "verified exactly by script on each code change" | krp-core scripts | yes ("not seen" = search only)
+NEW | F1/F5 | F1 equal-edge member not seen; F5's Bain route is new | search | yes
+EXACT-COMPUTED | Dataset A.D | "712 checks, all pass" | independent sympy program | no
+
+Counts for 061: OBSERVED 21 · FLOAT 35 · EXACT-COMPUTED 17 · UNCLEAR 5 · NEW 15 (93 lines).
+
+062  The DICTOnary of Atoms: Quanta of Space II (Japanese translation)  (10.5281/zenodo.24028642)
+062 holds the per-work data sections (A.8–A.51, A.DB, A.D) behind every manifesto claim above. Each item above is stated in 062 with the same support, and more plainly, as float, sampled or exact. The 061 list therefore applies to 062 as well. The lines below are what 062 adds or states differently.
+NEW | Catalogue | 134 new forms D1–D134, 37 clusters, 27 known forms | DICTO naming plus literature checks | partly
+FLOAT | A.18 | Hexa network, fill and rotation results | design study (sampled overlap, contact areas, scan); the 16 exact checks cover volumes only | yes (design study)
+FLOAT | A.19 | FUJI dihedral relations "hold to 120 digits" | integer-relation search | no
+FLOAT | A.22 | chain to 20,497 pieces | volume error within 3x10^-9 | no
+EXACT-COMPUTED | A.28 | Hecatodihedron coordinates and faces | tih_v2_check.py, exact Q(sqrt5); dihedrals float | no
+FLOAT | A.35a | Metaxy alone touches both neighbours | Vajrayana table 3, float | no
+FLOAT | A.35b and A.35 | 99.46% inside the Cleo star | 20,000 sample points | no
+FLOAT | A.31a | Atom 13 (1.56743, 49.82%, 58.20%) | entirely float | no
+FLOAT | A.48 | packing fractions | float (all else exact in Q(sqrt5)) | no
+EXACT-COMPUTED | A.42 | tiling counts 4, 12, 25 | exact scripts | no
+EXACT-COMPUTED | A.D | 712 checks, 29 solids, 122 rows, D1–D75 | sympy program | no
+OBSERVED | A.DB | compound placements on the loops | Shannon radii not checked against the printed table | yes
+
+Counts for 062 (additional lines only): OBSERVED 1 · FLOAT 7 · EXACT-COMPUTED 3 · UNCLEAR 0 · NEW 1. The inherited 061 claims add OBSERVED 21 · FLOAT 35 · EXACT-COMPUTED 17 · UNCLEAR 5 · NEW 15.
+
+064  Quanta of Space: A Manifesto (Chinese translation)  (10.5281/zenodo.24030228)
+Same claims as 061, line for line. It is a faithful translation of the same English v2.1, and I found no numeric differences across the whole text. Checked figures include: 20,497 pieces, 237 pieces, 183 entries, 8,742 cycles, 299 cases, 1,402 sections, 62/12 section types, 122 rows, D1–D75, 712 checks, "about 90%", "2 to 3 times stubbier", TQP-252 to TQP-672, 89 papers and 7 books.
+Counts for 064: OBSERVED 21 · FLOAT 35 · EXACT-COMPUTED 17 · UNCLEAR 5 · NEW 15.
+
+Points to check first
+1. 061/064 introduction: "every paper behind this book is rigorously verified." Vol II itself labels dozens of results float or sampled (#18, #19, #22, #24, #29, #35b, #41, #47 and others).
+2. Words like "We show", "exactly" and "every" are used with computation only and no written proof:
+   - #13: gap filled by exactly two pieces.
+   - #41: "we found every regular way".
+   - #42: complete list of 4/12/25 tilings.
+   - #14: star closes "exactly", but the only evidence printed is decimals.
+   - #36: no tiling "at any size".
+   - #22: "Dehn invariant forbids" cutting, but the support is a PSLQ sieve.
+3. Statements with no support at all:
+   - #14: no space-filling by regular-faced pieces; no lattice of stars.
+   - #24: three piece types is the minimum.
+   - #31a: two octahedra cannot meet at a square face.
+   - #89: no golden cuts on any Archimedean solid; no new self-filling pair.
+   - #89: "the cube is the exception, proved" — no proof appears in these files.
+   - #51: only three bonds, based on one trial cut on the cube.
+   - #77: at most six pieces make no new deltahedron.
+4. Support covers less than the claim:
+   - #35/#35a "no convex icosahedral solid touches both" and #24 "only two forms": the test list only (062 says "of those tested"; the manifesto text is broader).
+   - #31: "not a quasicrystal tile", with only one 6D lattice tested.
+   - #45: colour minima stated as facts, from backtracking only.
+5. Inconsistency between papers: 061/064 say 132 new forms; 062 says 134 (D1–D134). The dataset (A.D, and the 061/064 dataset page) lists 122 rows with numbers D1–D75 only.
+6. Naming inconsistency: the manifesto (#43) names the downward family TQP-252 to TQP-672. The 062 table uses D62 "TQD-732" and D59 "TQ-320".
+7. Inconsistency within one section (Closing / #52, both 061 and 064): it says "results are new, not yet published as a paper", yet the same page heads it "proved in paper #52" and the source line says "published as paper #52".
+8. 061/064 introduction: the paper count appears as both 79 and 89; the about-author section says 89. This needs a check.
+9. #8 Au–Yb "about 2% smaller": 0.613 and 0.626 against 0.618 are -0.8% and +1.3%, not 2%. Check the wording against the source.
+10. Arithmetic I checked, all consistent:
+    - #14: angle sum = 360.0000.
+    - #25: 6+2+6 = 14 blocks, 54+12+18 = 84 faces.
+    - #22: volume sum matches 7.66311 to 5 decimals.
+    - #47/062: 6 caps = 2phi^3 - (2 + 7phi/2) = phi/2.
+    - #51: 2T = O/2, since O = 4T.
+    - #38a: "about 4 and a quarter" = phi^3 ≈ 4.236.
+    - #34a: 80 + 102 = 182.
+11. Unread prior work that the papers themselves admit: Sallee (#45) and Bilinski's original paper (#50). The #50 three-direction theorem is "probably known to experts".

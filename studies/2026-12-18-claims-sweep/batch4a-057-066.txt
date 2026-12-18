@@ -1,0 +1,114 @@
+I read all six papers in full. Each heading is followed by the claims whose only support is OBSERVED, FLOAT, EXACT-COMPUTED, UNCLEAR or NEW. Claims proved by a written argument, said to be proved in Lean, or cited from others are left out.
+
+057  Every Mix of the Platonic Solids Fills Space  (10.5281/zenodo.24005562)
+UNCLEAR | Table 1 | the kit volumes, including roof (1 + 3φ/2)/6, X = φ³ − roof, Y = φ³ + roof | "Volumes from volumes.py, closed forms checked against direct computation" | no
+OBSERVED | Table 1 caption | "A, S and X are not [convex]" | asserted, no support | no
+OBSERVED | Appendix A | "A mix of one solid also fills space without slab faces: the tetrahedron with P, the octahedron with Q, the dodecahedron with S, the icosahedron with A and Q′" | asserted, no argument at that point | no
+FLOAT | Appendix A | the table of connectors used by each of the 31 mixes | read off mixes3.log (the numerical random-point program) | no
+NEW | §7 | "we found no construction that fills space with every mix of the Platonic solids" | library full text plus web searches, 22 Oct | yes (qualified)
+NEW | header; §7 | the header says "(Theorem 2, new)"; §7 says "Within the sources checked, Theorem 2 was not found" | [9] reread, library | header no, body yes
+Counts: UNCLEAR 1, OBSERVED 2, FLOAT 1, EXACT-COMPUTED 0, NEW 2
+
+058  Narcissus Keyed  (10.5281/zenodo.24005568)
+OBSERVED | §1 | Narcissus has ten faces, ten corners, eighteen edges, volume √2/4, "dihedral angles 90°, 120° and 135° only, and three mirror planes" | asserted (from #75), no computation shown | no
+OBSERVED | §1 | joined on their hexagons, two copies make the twisted cube when straight and Covenant, "a twelve-parallelogram parallelohedron", when turned 60° | cites #86 and a draft chapter | no
+OBSERVED | §2, proof of Thm 1 | "The honeycomb's symmetries that are not symmetries of the layer form a single class, represented by the 60° turn" | asserted inside the proof, no argument | no
+UNCLEAR | §2 | "Each copy touches exactly ten neighbours face to face" | comes after the sampling check; no method stated | no
+OBSERVED | §2 | "all turned gives Covenant pairs (the fcc lattice of Covenants)" | asserted | no
+EXACT-COMPUTED | §4 Existence; §5 | "Kari's tiles also tile such reversed rows: … the carries K − g(i) … use the same fourteen tiles" | rational arithmetic on 300 columns, for each sampled average only | no
+OBSERVED | §4 Existence | "a single copy can turn only by 120° about its axis; so the chains in such layers run in the opposite direction" | asserted | no
+OBSERVED | Intro; §3 | the keys (bumps, hollows, digit and carry keys) can be cut into the faces "so that the keys still let the layers fill space" | no geometric construction of the keys given | no
+UNCLEAR | §5 | "48 of the 64 sequences of six joins admit a keyed tiling"; the 16 that fail all contain three turned joins; four with three turned joins still pass | SAT solver; placements by Kabsch's method and convex hulls, arithmetic not stated | yes (given as checks)
+OBSERVED | §6 | the Culik-type twelve-tile set "allows an all-zero layer, hence a periodic tiling" | "tried and rejected", no details | no
+NEW | §6 | Theorems 1 and 2 are "New within the sources checked" | named sources and two web searches | yes
+NEW | §6 | "No construction coupling a polyhedron's join type to a Wang multiplier was found" | same sources | yes
+Counts: OBSERVED 7, UNCLEAR 2, EXACT-COMPUTED 1, FLOAT 0, NEW 2
+
+059  Narcissus and Covenant  (10.5281/zenodo.24005930)
+OBSERVED | Thm (a); §2 | N has symmetry C3v: "Three mirror planes contain its axis" | asserted from the description of its corners | no
+OBSERVED | §2 | "the dihedral angles are 90°, 120° and 135° only; the volume is √2/4" | asserted | no
+UNCLEAR | §2 | "the Mahler product exactly 34/3 (rational affine image)" | no computation shown | no
+OBSERVED | §2 | "for every larger λ the h-tile is the same two pieces (the walk saturates)" | asserted (from #75) | no
+OBSERVED | Thm (b) | the straight join is the twisted cube "(11 corners, 6 squares and 6 triangles)" | asserted; #86 is cited as a draft | no
+OBSERVED | Thm (b); §3 | turned, the union "is convex and centrally symmetric, and all twelve faces are parallelograms", has 14 corners and is the stated zonohedron | asserted; Figure 2 | no
+OBSERVED | §3 | "Covenant's six face-to-face translations all have length 1 and generate the fcc lattice" | asserted | no
+UNCLEAR | Thm (c); §2 | "Every stacking of c and h layers is filled by copies of N (h layers) and C (c layers)" | 32 five-layer contexts at λ = 3/8 and 2/5; #86 (draft) | partly ("checked")
+UNCLEAR | Fig. 4 | a Fibonacci stacking of eight layers, 112 pieces, "no overlaps (checked)" | method not stated | yes
+OBSERVED | §4 | "twisting one cell's half in a packing leaves gaps and overlaps, and a whole layer twists only if the layers above re-seat" | asserted | no
+UNCLEAR | §4 | the twist is a free choice per layer: "every stacking tested (fcc, hcp, ABCB, ABCACB … ABACBCAC) is filled with no overlap" | tests, method not stated | partly ("tested")
+OBSERVED | §4 | a band "keeps every turn convex exactly when the central cut equals the solid's shadow along the axis" | asserted, no proof | no
+FLOAT | §4 | the RD meets this on its 2-, 3- and 4-fold axes; the truncated octahedron and the cube only on 2- and 4-fold ("cut/shadow 0.84 and 0.75") | decimal ratios | no
+OBSERVED | §4 | "Only a hexagonal cut gives a genuine choice … the banded RD … is a family of space-fillers for every band height and every stacking" | asserted | no
+OBSERVED | §4 | "A leaning band dents at every lean; leaning a whole layer (a shear) keeps the tiling" | asserted | no
+OBSERVED | §4 | "Among the classical solids only the cuboctahedron (to J27) and the RD (to the TRD) turn convexly" | asserted | no
+OBSERVED | §4 | the turned B3 permutohedron "is Dehn-zero but fails that count (a 135° edge with no 90° partner)" | asserted | no
+OBSERVED | §4 | both joins of Narcissus with the RD half "have only 90°, 120° and 135° dihedrals" | asserted | tiling marked "candidates still to be decided"
+EXACT-COMPUTED | Thm (d); §5 | Dehn invariants exactly 36(5/24 − λ)⊗β (h pieces), 0 from 5/24 on, 24(3/8 − λ)⊗β (c pieces); "only d = 1 occurs" | "Computed in exact fractions over the whole walk" | no
+OBSERVED | §5 | "Every dihedral angle of every HexOct piece is a rational multiple of π plus a multiple of β" (seven angles listed) | asserted | no
+UNCLEAR | §6 | cut on a mirror plane, Narcissus "splits into two mirror-image heptahedra, each of volume √2/8 (computed)" | "(computed)" | yes
+NEW | §6 | new within the sources checked: Narcissus self-mirroring and filling alone; its two joins; Covenant as c = 1/3; the cut-equals-shadow criterion; the exact Dehn lines | sources listed; Go78 "not yet read" | yes
+Counts: OBSERVED 14, UNCLEAR 5, FLOAT 1, EXACT-COMPUTED 1, NEW 1
+
+060  Plato's Five in the Octet  (10.5281/zenodo.24015400)
+EXACT-COMPUTED | §2 | the edge factors of the twelve classical inscriptions, and U ⊃ T 5/3, U ⊃ O 3/2, T ⊃ U 1/3 | "all factors and sizes of §§2–3 in proof/exact_audit.py" | no
+UNCLEAR | §2 | "fourteen chains through all five solids, and eighteen through all six with U" | data-nest-catalogue*.txt, method not stated | no
+UNCLEAR | §2 table | Sheriff "slant edges exactly √3/φ × base"; the Lone-star's "other four edges equal" | no support at that point (presumably exact_audit) | no
+NEW | §2 table | Sheriff and Lone-star: "New shapes." | unqualified in the table; qualified in §5 | partly
+FLOAT | §3 | Dodeca-13: "all 13 nests are regular and nested; six outer octahedra … turned by 26.57° (numerical)" | numerical | yes
+FLOAT | §3 | the 600-cell's twenty tetrahedra "are pairwise disjoint and leave 14.1% of their hull open (numerical)" | numerical | yes
+UNCLEAR | §3 | UNITY: the caps are disjoint, total volume (5 + √5)/2, and their tips form a regular icosahedron "of edge exactly 2/√5 … clear of every cap" | exact_audit for sizes; how disjointness was checked not stated | no
+OBSERVED | §3, proof of Proposition | "the wedges and needles lie in the hull of the thirteen"; the bound "2.397 < 3.341" | asserted; decimals | no
+UNCLEAR | Thm 3(c) | "two such seats are never closer than √3 φ² … and that distance occurs from 3/2 on" | "a finite enumeration on every rung" | no (proof called "outline")
+EXACT-COMPUTED | §4 table | tile counts 16, 136, 576, 1220, 10 336, 43 784 and the prolate/oblate splits | integer arithmetic, exact_counts.py | no
+UNCLEAR | §4 table | seats per cell 0, 1, 6, 16 | "those of our window shift" | partly
+FLOAT | abstract; table | ten-fold scores 0.9158 to 0.9977 | numerical | yes
+FLOAT | §4 | seat counts are "generic values (expected 1.38, 6.8, 15.8)"; seat share 0.0131 on 5/3 | numerical | no
+OBSERVED | §4 | "Each seat carries a nest … neighbouring nests never meet" | asserted | no
+FLOAT | §4 | golden skin fills 82% of the gap, against 54% for Platonic gravel | "voxel estimates, grid 48³" | yes
+NEW | §5 | new within the sources checked: the dual cube, five solids in every octet cell, the nest by thirds, the golden loop, Sheriff and Lone-star, the supercells, Dodeca-13 at 1/3, the results of Theorem 3 | 251 PDFs swept, 25 read; key sources "Not seen in full" | yes
+Counts: EXACT-COMPUTED 2, UNCLEAR 5, FLOAT 5, OBSERVED 2, NEW 2
+
+063  Pentagons for the Kites  (10.5281/zenodo.24029393)
+FLOAT | §2 Thm 1 | the cut removes only the twelve off-sphere corners; stars become regular pentagons; the 90 corners are the edge midpoints of a regular truncated icosahedron | "Check": every corner on a midpoint "to within 10−10" | no (called a Theorem)
+FLOAT | §2 | 98.35% of the volume remains; triangle sides 0.2379, angles 55.7° and 62.2°; edge ratio 1.07047 | measured | no
+FLOAT | §2 | the all-equal-edge version exists with icosahedral symmetry and flat faces, hexagon angles 124.72°/115.28°, corners on two spheres (ratio 1.0058) | "numerical, residual 10−6" | yes
+OBSERVED | §2 | "Regular hexagons and equilateral triangles never occur together here" | asserted | no
+UNCLEAR | Thm 2 proof | "Neither angle equals any such kπ/n" (n ≤ 30) | the finite check's method is not stated | no
+FLOAT | §2; abstract | "best density of 0.776244"; 12 neighbours (10 on hexagons, 2 on triangles) | 299 local searches; "verified over lattice coefficients up to 4" | no (abstract says "best")
+FLOAT | §3 | a chiral one-parameter family with truncated-triangle hexagons, convex "at least until the sides reach 0.114 and 0.343" | "numerical, faces flat to 10−9" | yes
+OBSERVED | §3 | "The triangles become scalene, so truncated-triangle hexagons and equilateral triangles never occur together" | asserted | no
+FLOAT | §4 | the octet kit "closes with four shapes and one mirror pair"; the volumes; "no two pieces overlap"; the corner piece is one shape with no left and right | "float, solid booleans with the Manifold library" | yes
+FLOAT | §4 | the pentagons are "turned 36° … 0.206 apart and offset sideways by 0.350" | decimals, no method given | no
+UNCLEAR | §4, gyrated octet | the twin connector (0.015495) is its own mirror image; 168 and 171 connectors; twin pieces 0.07707 and 0.4059; no overlap | "a direct test", method not restated | no
+UNCLEAR | §4, gyrated octet | "Any stacking of octet and twin layers closes with seven shapes, ten counting mirror images" | tests on four- and five-layer stacks | no
+FLOAT | §4, Bull-horns | adaptor volume 0.118230, "exactly one third of a copy's gap"; one solid without holes, symmetric; fills space with two shapes, 76.16%/23.84% | program output; reproduces the published 0.111898 | no
+FLOAT | §4, pyrochlore | each copy lies wholly inside its truncated octahedron and touches it on eight hexagons; 75.43%; rings 2.2898, squares 1.7914; four shapes fill space | "float, solid booleans with the Manifold library" | yes
+OBSERVED | §4, pyrochlore | "a thin twisted hexagonal connector at each joint … makes every join face to face" | asserted; no check or volume | no
+NEW | abstract; §6 | the relation to the OG, the chiral family and the kits were "not found in the sources checked"; the all-equal-edge solid was not found in Wikipedia or McCooey | only two sources named | yes
+NEW | §6 table; §5(3) | connector, corner piece, dented tetrahedra, adaptor, twin pieces, rings and square: "New"; the connector is "a new kind of joint for OG networks" | none stated | no (unqualified)
+Counts: FLOAT 9, OBSERVED 3, UNCLEAR 3, EXACT-COMPUTED 0, NEW 2
+
+066  Held by Shape Alone  (10.5281/zenodo.24030329)
+UNCLEAR | Prop 2 | "every interior Admiral Cap … and every icosahedron is locked against all small slides and twists"; 18 face pyramids locked, 4 free | exact contact polygons plus linear programs; LP arithmetic not stated; 21 caps, 3 icosahedra, 22 pyramids tested | yes ("computer check")
+UNCLEAR | §3; §4 | "Slides alone and slides with twists give the same counts"; calibration gives Dyskin's 21 blocks locked and every cube free | the same programs | yes
+OBSERVED | §3; abstract | "So the Admiral layer holds itself together by shape alone, apart from a skin of face pyramids on its two surfaces" | drawn from a first-order test of one piece at a time on the tested pieces | no
+OBSERVED | Fig. 3 caption | "All 18 locked face pyramids lie inside the layer" | figure | no
+NEW | abstract; §5 | the mixed slab and the Admiral layer "were not found in these sources" | Dyskin 2003 and Akpanya et al. 2024 only | yes for Prop 1; the Prop 2 sentence in §5 is unqualified
+Counts: UNCLEAR 2, OBSERVED 2, FLOAT 0, EXACT-COMPUTED 0, NEW 1
+
+POINTS TO CHECK FIRST
+1. 063 Theorem 1 is called a Theorem, but its only support is a floating-point check ("to within 10−10"). Theorem 2 in the same paper works in exact Q(√5) coordinates.
+2. 063 says "exactly one third of a copy's gap" from a float volume, "Any stacking … closes with seven shapes" from tests on four and five layers, and gives a "best lattice packing" from a local search.
+3. 063 says hexagons as truncated triangles are "possible only in a chiral … family". The impossibility is argued only with all mirrors kept, and the family was found numerically under the 60 rotations. The joint connector in the pyrochlore network is asserted with no check, and it is not reconciled with "Four shapes … fill space". The novelty table and "(3) a new kind of joint" are unqualified.
+4. 060 Theorem 3 says "On every rung", but (c) rests on "a finite enumeration" over six rungs. The table has no seat counts for 8/5 and 13/8, yet the claim is that the distance "occurs from 3/2 on". The proofs are marked "(outline)", while the header says the review "supplied the proofs of Theorem 3".
+5. 060 contradicts itself: §2 lists O ⊃ C (face centres) among the "twelve classical inscriptions", but §5 claims as new "that the nest's cube is the octahedron's dual cube".
+6. 060 Theorem 1(a): the dodecahedron's edge √2/(3φ) and several factors are not derived in the written proof; their support is "checked in exact arithmetic". In the Proposition proof, the hull of the wedges and needles is asserted and the key inequality is given in decimals.
+7. 058 Theorem 2 existence rests on the reversed-row identity, which was checked exactly only on 300 columns for the sampled averages; there is no written proof. In the Theorem 1 proof, the step "form a single class" is asserted. The keys are never constructed geometrically, and the title says "one convex space-filler" although the keyed copies carry bumps and hollows.
+8. 058 and 059 disagree on Goldberg. 058 states "Narcissus is Goldberg's space-filler type 10-XII" and cites [Go78] for how the type is built, but its own sources list names only Go82. 059 says metric membership in 10-XII "needs the 1978 paper, which is not freely available and not yet read".
+9. 059 calls Narcissus "this particular metric heptahedron", but the same paper says it has ten faces.
+10. 059 Figure 3 caption says "straight: … (TRD); turned 60°: … (RD)". The text says "put back straight, the halves make the RD; one turned by 60°, the TRD".
+11. 059 says "only the cuboctahedron … and the RD … turn convexly", but the same paragraph says the truncated octahedron and the cube meet the convexity criterion on their 2- and 4-fold axes. The criterion is stated with "exactly when" but has no proof, and it is claimed as new.
+12. 059 Theorem (c), every stacking, rests on #86 (cited as a draft) plus checks at only two λ values. Theorem (d) is computed "over the whole walk" without saying whether the computation was symbolic in λ or at sampled values.
+13. 057 Corollary 1 is supported only by a parenthetical sketch, yet it is listed under "Proved here". Lemma 2 is closed with ∎ and no argument (it is trivial). The header's "(Theorem 2, new)" is unqualified, while the body says "within the sources checked".
+14. 066 says "every interior Admiral Cap" from a finite patch (21 caps, 3 icosahedra; the outer ring is never tested). "Holds itself together by shape alone" goes beyond a first-order test that moves one piece at a time.
+15. Outside the audit scope: 063 calls the truncated icosahedron by the forbidden ball name in the opening paragraph, §1 and the Figure 2 caption, against the naming rule.

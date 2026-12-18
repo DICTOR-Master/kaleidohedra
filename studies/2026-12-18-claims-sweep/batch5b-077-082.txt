@@ -1,0 +1,121 @@
+AUDIT OF UNPROVED CLAIMS: papers 077 to 082
+(I read all six files in full. Where I say "verified" or "wrong", I redid the arithmetic myself.)
+
+077  The Dehn Test Picks the Lone Tilers  (10.5281/zenodo.24091212)
+EXACT-COMPUTED | Thm 2.4 / Abstract | "all twelve Dehn-zero integer truncations with n ≤ 5, and (5, 3, 0, 0) at n = 8, tile space, each with two pieces per period" | SAT exact cover (CaDiCaL) on fcc tori; no certificate mentioned | yes ("computer-checked")
+EXACT-COMPUTED | Thm 2.4 | "no torus with one piece per period is tiled"; "the smallest period found holds two pieces" | SAT unsatisfiable at index N = number of octahedra | yes
+EXACT-COMPUTED | Table 2.1 caption | "The patches of radius 7.2 to 12 close for every n ≤ 5 piece as well" | SAT patch test | no
+FLOAT | Thm 2.4 proof; Fig. 4 | the real-polytope tilings have "no overlap among 18 489 nearby pairs", and 15 512 random points are each covered once; same for (2,1,0,0)/3 and (1,1,1,0)/3 | random-point sampling, overlap test | yes ("second, geometric check")
+FLOAT | §7 after Conj. 2.5 | the uniform mirror-pair rule "fails" for the golden cut (φ−1, φ−2, 0, 0) at w = 0 | 436 overlapping pairs; 388 of 4000 points uncovered | yes
+EXACT-COMPUTED | Prop. 2.6 | the golden Dehn-zero cut vectors "are exactly the seven of Table 2.2" | program enumeration in ℤ[φ]; "can be checked by hand" | yes ("Proof (exact computation)")
+EXACT-COMPUTED | Table 2.2 / §8 | "Six of the seven have small approximants that tile, and piece 1 has three in a row" | lookup in Table 2.1 | yes ("evidence, not a result")
+UNCLEAR | §8 | "None of the seven is harmonically silent: ... Q3, Q4, Q6, Q8 all nonzero" | golden-harmonic.json | no
+UNCLEAR | Remark §4 | V²/A³ "largest exactly at the octahedron"; Mahler volume 4(μ³−9μ²+27μ−11)/(3μ), maximum at μ* = (11−√33)/4, ≈ 11.3723 | study 2026-11-04-tetra-sweep, part 1 | no
+OBSERVED | §3 after Thm 1.2 | the B3 permutohedron's "hexagons are not centrally symmetric, so it is not a parallelohedron" | bare assertion | no
+OBSERVED | §3 | "Turned on its three-fold axis, it stays Dehn-zero and still fails the angle count" | asserted; deferred to the HexOct book | no
+NEW | box after Prop. 1.3; §9 | new: the Dehn test picks the tilers on all three sweeps, Thms 1.1–1.2, the twelve tilings, the seven golden pieces | two papers and Conway–Radin–Sadun read; "No search was made for earlier statements of Theorems 1.1 and 1.2" | yes (partly)
+Counts: EXACT-COMPUTED 5, FLOAT 2, UNCLEAR 2, OBSERVED 2, NEW 1
+
+078  Face to Face  (10.5281/zenodo.24091292)
+EXACT-COMPUTED | §2 Table 1 | exact apex cosines and dihedral angles of the five face pyramids | "exact values from the study ... (sympy)"; I re-derived all of them and they are correct | no
+UNCLEAR | §3 "Comparison with the angle count" | "26 edge stars ..., 20 of them mixing pyramid kinds" | q1-pyramids.json | no
+FLOAT | Thm 2 (search); Abstract | "DICTO's pieces make exactly two solids with equilateral faces: the regular tetrahedron ... and ... J13" | floating-point search, complete only to two pieces | yes ("screening")
+FLOAT | Table 2 | cluster counts 191 ... 5,143,972; "The counts to five pieces repeat those of Chapter 3 exactly" | floating-point search; duplicates removed by distance signature | yes
+FLOAT | §4 Checks | J13 "found at both scales"; every edge has length 1 to 2×10−16; volume 0.603006 = (5+√5)/12 | floating-point check; "the identification is exact" is asserted from the ℚ(√5) tile corners | no
+FLOAT | §4 end | "No solid of the search uses Antonius, the Admiral Cap, the Tricap, CLEO, AXE, t5, ..." | same search | no
+FLOAT | §7 | "his pieces make no new deltahedron up to six pieces" | search complete to two pieces, restricted beyond | yes
+NEW | §5, §7 | "Theorem 1 is new as far as the sources checked show" | library and web queries listed | yes
+NEW | §7 | the six-piece level is "new, and negative" | the search above | yes
+Counts: EXACT-COMPUTED 1, UNCLEAR 1, FLOAT 5, NEW 2
+
+079  All Five Golden Pairs Are Slices of Four-Dimensional Solids  (10.5281/zenodo.24091298)
+EXACT-COMPUTED | Main Thm (b) | the Greater and Lesser Golden Cut Dodecahedra are 120-cell cell-first sections at 1/φ² and 1/φ of the gap | exact corner matching in ℚ(√5), 1,770 pairs; no written proof | no
+EXACT-COMPUTED | Main Thm (c) | the Greater Golden Cut Tetrahedron is a 120-cell layer of 12 corners; the Lesser is halfway to the next layer | exact matching, 66 pairs | no
+EXACT-COMPUTED | §3 "Icosaxes, now exact" | "Icosaxes is exactly a layer of corners of the 120-cell" (factor 3 − √5 on 276 distances) | program s7 | no
+FLOAT | §3 "Not found" | the golden cubes and the new solids of §4–5 are not among the regular-polytope sections in the corner/edge/face/cell-first directions | 2,400 heights per direction, floating point | yes
+EXACT-COMPUTED | Thm A (120-cell part) | "no section of the 120-cell has a face that is an octagon with all its angles equal" | Gröbner basis {1} for 45 axis choices (s9) | no
+EXACT-COMPUTED | §3, Table A | stabiliser orders and section sequences, e.g. 600-cell centre "84 corners, 152 triangles and 6 squares"; 120-cell "30 octagons, none with equal angles" | "computed exactly" (s9, Part C) | no
+EXACT-COMPUTED | Table B | nine uniform polytopes have golden cube sections; "the other uniform polytopes ... have no golden cube section in these directions" | s9, Part D | no
+FLOAT | Table B caption | for the 120-cell/600-cell family the only cube-symmetric sections are central; "none has 24 corners" | floating point | yes
+EXACT-COMPUTED | §4 after Thm 2 | Lesser Golden Cut Icosidodecahedron volume 13/2 + 97√5/30; Greater 395/54 + 17√5/6; edge counts | exact check from coordinates | no
+FLOAT | Thm 3 proof | the pentagonal icositetrahedron and pentagonal hexecontahedron have no golden cut ("b clearly negative"); Theorem 3's "only" depends on this | floating-point solve | no
+EXACT-COMPUTED | Thm 3 proof | seven other Catalan solids give b < 0; the two disdyakis solids have no solution | sympy solve, no written argument | no
+UNCLEAR | §5 "Greater is deeper" | volumes left 2.94509 vs 3.03758, and 11.9873 vs 12.2076 | method not stated | no
+FLOAT | §6 Star polytopes; Abstract | no golden Kepler–Poinsot cut, and no golden cube, is a section of the ten regular star polytopes in the icosahedral direction | 3,000 heights, 38 chord classes, floating point | yes
+UNCLEAR | §7 | in four classical fillings the cut-off caps "close up into one hole" (octahedra, cuboctahedra, cubes with tetrahedra, disphenoids) | volume check only | yes ("light, constructive check"; "we claim no new filling")
+OBSERVED | §7 end | "No new pair fills space on its own the way Icosaxes and Unborn Axes do" | no support given | no
+EXACT-COMPUTED | §9 | the Golden Cut Cubes' "depths share the minimal polynomial z⁴ − 8z³ + 4z − 1"; Icosaxes at the Fibonacci slope; silver ratio on the cube side | unpublished companion study [12] | no
+OBSERVED | §9 | "a point set over ℚ(√5), or any section or shadow of it, cannot contain them" | refers to the companion study | no
+NEW | §8 | "New within these checks": the Main Theorem sections, Thms 1–3 and A, Tables A and B, "we found no source stating them" | library and web; Coxeter not re-read; no web search on rectified-tesseract sections | yes
+NEW | §4 Zefiro | "the golden reading and the rule of Theorem 2 are new within our checks" | Zefiro's text read, not all figures | yes
+Counts: EXACT-COMPUTED 9, FLOAT 4, UNCLEAR 2, OBSERVED 2, NEW 2
+
+080  Golden on the Octahedron, Silver on the Cube  (10.5281/zenodo.24091327)
+EXACT-COMPUTED | Main Thm (a) proof | the eight non-cube golden cuts have distance field exactly ℚ(√5) | "checked exactly to lie in ℚ(√5) (s2)"; nothing shows the field is not ℚ | no
+EXACT-COMPUTED | Thm 2, Table 1 | every corner module has rank 6; φ³ or φ⁶ maps it into itself (the k column) | Hermite normal forms by program | no
+EXACT-COMPUTED | §5 Cube × cube | with a five-fold rotation the section "has 8 corners and 12 triangles and keeps only 6 of the cube's 48 symmetries" | s3 | no
+EXACT-COMPUTED | Thm 4(a),(b) proof | 454 orbit representatives in {−2..2}⁶ give 38 isolated μ, all of degree ≤ 2, and only φ from norm 2; shortest sweeping orbit has norm 3 | exact program s3 | no
+FLOAT | Thm 4(c) | shortest selecting norms: Icosaxes 2, truncated cube 3, cut cube at 2+1/φ 4, truncated octahedron 5, Unborn Axes 15, cut cube at 2+1/φ² 44 | floating-point search of {−4..4}⁶, answers then confirmed exactly | yes, for 44 only ("in the search box")
+OBSERVED | hook; §10 | "no golden structure in any dimension holds them"; the cubes "lie outside all of them, in any dimension" | Main Thm (b) covers only flats and projections defined over ℚ(√5) | no
+NEW | §9 | field obstruction, Galois pairing, lifts, cut-equals-shadow are new "within these checks" | library and light web search; "The search is not exhaustive" | yes
+Counts: EXACT-COMPUTED 4, FLOAT 1, OBSERVED 1, NEW 1
+
+081  Star Cores of DICTO's Solids  (10.5281/zenodo.24091337)
+UNCLEAR | Table 1, §4, Abstract | under the centre rule only 22 of the 48 fill (groups A and B), 12 are in C and 14 in D; "t = 2 gives the same groups" | star_core.py; arithmetic not stated | no
+FLOAT | §5, Table 2, Abstract | sloping bases: "No two pieces overlap in any of the 24 runs"; for the OCD Stella, DBT and OTT the pieces "fill the convex hull of the tips exactly" | float64, separating-axis test | no
+FLOAT | §5 | for the nine Queens' slices the pieces close into a solid "slightly inside the hull (0.2 to 4 per cent less in volume)" | float64 volumes | no
+EXACT-COMPUTED | §6 | all 29 shapes whose cores keep forming settle into period two (2 at once, 22 after one turn, 5 after two); the other 19 reach no core | exact run (study 2b); the proof is left to Paper B, in preparation | yes
+EXACT-COMPUTED | §6 | the two-turn scale is t²cos²θ: t²(5+2√5)/15, t²/3, t²/9 | exact run; no derivation given | no
+UNCLEAR | §7 | valley rule: "all 100 runs ... end with no clash, and all but one reach the third step" | star_valley.py; arithmetic not stated | no
+OBSERVED | §7, Abstract | "the symmetric shapes freeze into finished stars": 16 at t = φ, 27 at t = 2, under 0.1% volume added at step 3 | runs of three steps only | yes ("whether ... exactly stationary" not decided)
+UNCLEAR | §7, Table 3 | growth factors (Lahdeli ×3.08, ...), Halo volumes, T-chain entries ("period 4", "open (8 steps)") | scripts and survey2.json | no
+NEW | §9 | the polar-spike fill theorem is new "as far as the sources checked show" | 22 library queries, web pages read | yes
+Counts: FLOAT 2, EXACT-COMPUTED 2, UNCLEAR 4, OBSERVED 1, NEW 1
+
+082  HexOct: Two Tiles for Every Stacking  (10.5281/zenodo.24091361)
+EXACT-COMPUTED | Main Thm, §4 | for every stacking and every λ in [−11/24, 3/8] one motion carries each layer tile onto the c-tile or the h-tile | computer algebra on 32 contexts, every sub-interval and breakpoint; no written or Lean proof | no (called "exact proof")
+EXACT-COMPUTED | Cor. (ii) | flat for λ ≤ −7/24, interlocking above; "−7/24 in all 32 contexts, and no other crossing" | solved by program | no
+FLOAT | §8 facts (i)–(iii) | four axis neighbours each with face area ≥ 0.28; exactly one tile above and below when flat; four to six when interlocking | sampled points, 6 stackings, 5 weights | yes ("sampled, not exact")
+FLOAT | §8 clock; Abstract | every tile touches the layers below and above "at exactly three positions ... in every stacking (192 of 192 cases)" | sampled contacts, 32 contexts × 6 weights | yes (Status)
+FLOAT | Table 2 | contact areas 0.013 to 0.50 | sampled | yes
+EXACT-COMPUTED | §8, Fig. 3 | four keyed tiles: an exhaustive search over 3×8, 4×16 and 5×20 windows found "exactly one filling", whose rows count up in binary | exhaustive search | yes
+OBSERVED | §8 | when flat, "the same four tiles can count up the stack instead, one number per layer" | asserted; no run reported | no
+OBSERVED | §8 "Keys on the joints alone" | such tiles accept "exactly the strings a finite machine ... can recognise" and "cannot count without bound or compute" | no argument given | no
+OBSERVED | §8 | Wang computation and undecidability "hold for HexOct-K layers, at every weight of the walk" | rests on fact (i), sampled at five weights | no
+OBSERVED | §8, Abstract | the tiles "run any elementary cellular automaton"; "with Rule 110 the stack is a universal computer" | "follows from [sampled contacts] by construction" | yes (partly, Status)
+OBSERVED | §5 | "At λ = 1/10 the tetrahedral pieces reach a full layer up and down" | asserted (figure) | no
+NEW | §6 | "We found no earlier statement of tiles of this kind" | four library searches plus web | yes
+NEW | §8 | "We found no use of close-packed stacking layers ... as a medium for computation" | web and library searches | yes
+Counts: EXACT-COMPUTED 3, FLOAT 3, OBSERVED 5, NEW 2
+
+POINTS TO CHECK FIRST
+
+Plain errors I checked myself:
+1. 077, Table 2.2 caption: "Piece 1 has 11 corners ... the others have 12" is wrong. Piece 1 has only two nonzero cuts, and they meet on an edge, so it has 2 + 3 + 3 − 1 = 7 corners. Pieces 2 and 3 have three nonzero cuts, so 10 corners each. Only pieces 4 to 7 have 12.
+2. 077, §3: "Its hexagons are not centrally symmetric" is false. The hexagons lie in planes like x+y+z = 6; their corners are the permutations of (1,2,3), which make a regular hexagon of side √2. The conclusion (not a parallelohedron) is still true, since the solid has 26 faces and a parallelohedron has at most 14, but the stated reason is wrong.
+3. 079, §9: "their depths share the minimal polynomial z⁴ − 8z³ + 4z − 1" is false for the depths x that 079 uses. At xG ≈ 0.347943 the polynomial gives 0.069, not 0. The minimal polynomial of xG and xL is 4z⁴ + 8z³ − 18z² + 8z − 1. The quoted polynomial is right for t = 1 − 2x, which is how 080 defines its depth, and 080's derivation checks out.
+4. 079, §9: "a point set over ℚ(√5), or any section or shadow of it, cannot contain them" is contradicted inside 079 itself. The rectified tesseract has rational corners, and Theorem B finds the Golden Cut Cubes among its sections. Main Thm (a) likewise gives cut tetrahedra at every depth from the rational tesseract. 080 states the obstruction correctly, only for flats defined over ℚ(√5).
+5. 080, hook and §10: "no golden structure in any dimension holds them" and "lie outside all of them, in any dimension" overstate Main Thm (b) for the same reason. Main Thm (c) also says "the projection of E8 to H4 or its sections" without the ℚ(√5) condition that §8 does state.
+6. 081, §5: "0.2 to 4 per cent less in volume" does not match Table 2. The actual range is about 0.07% (Alice, 4.0807/4.0835) to 4.4% (Walrus, 3.5368/3.6992).
+7. 077, §9: "the twelve tilings of Theorem 2.4 beyond the uniform one, and the thirteenth at n = 8" miscounts. The twelve with n ≤ 5 already include the uniform one, so there are 11 beyond it, plus the n = 8 case. Also, Fig. 3 says (1,1,0,0) at n = 2 and (2,2,0,0) at n = 4 are the same solid, so the 13 rows hold only 12 distinct shapes, and (1,1,0,0) had been tiled earlier.
+
+Called "theorem", "proved", "exactly" or "every", but the support covers less:
+8. 077 Thm 2.4 is a SAT computation. The "no one-piece period" part rests on the solver's unsatisfiable answers, and no proof certificate is mentioned. Prop. 1.3's "This solid tiles space alone" relies on Thm 2.4 plus the cited β-tin literature.
+9. 078 calls a floating-point screening "Theorem 2", and the Abstract says the search "gives only two solids" without qualification. The search is complete only to two pieces. "The identification is exact" is backed only by floating-point figures (edges to 2×10−16, volume 0.603006).
+10. 079 Theorem 3 ("only" the rhombic dodecahedron and triacontahedron) depends on a floating-point solve for two Catalan solids and on sympy solves for nine more. Nothing in the theorem marks this, even though the Abstract promises "exact ... except where stated".
+11. 079 Theorem A's 120-cell part rests on a Gröbner computation, yet the hook says "we prove it". Main Thm (b) and (c) rest only on exact computer matching.
+12. 079 hook: "every slice is a tetrahedron with its corners cut off" holds only for 0 < h < 1. For 1 < h < 2 the slices are uncut tetrahedra, and at h = 0 the slice is an octahedron.
+13. 079 §7: the claim that the caps "close up into one hole" is checked by volume only, and equal volume does not show the hole's shape.
+14. 080 Thm 4(c): the claimed minimal norms below 25 (Unborn Axes 15, for example) depend on a floating-point search finding nothing smaller.
+15. 081 main proof: "a two-line calculation shows the tetrahedron's orientation is the sign of ρ² − d²" is not shown, and the final covering step is only stated. "Fill the convex hull of the tips exactly" for the sloping bases rests on float64 only. The period-two core result is deferred to Paper B, which is in preparation.
+16. 082: "We prove, exactly" refers to a computer-algebra proof. "In every stacking (192 of 192 cases)" covers six sampled weights with sampled, not exact, contacts, but is claimed for the whole interlocking range; the Rule 110 universality claim rests on it. "At every weight of the walk" for Wang computation rests on fact (i), sampled at five weights. The "keys on the joints alone" argument treats each column as a string, which holds only in the flat range (interlocking tiles touch four to six tiles above and below), yet it is stated in general.
+
+Inconsistencies within or between papers:
+17. 079's header says "Paper #89 · version 1 · ... 10.5281/zenodo.23917932", but its footer says "10.5281/zenodo.23917931 · v2", and it carries a "Version 2 corrects" note. 080 has the same mismatch (header "version 1", footer "v2").
+18. 078's Conclusion says the only sets that fill space are "the cube's pyramid, and the tetrahedron's with the octahedron's". It leaves out the "these three together" case that its own Introduction credits to #44.
+19. 078 Table 2 counts "repeat those of Chapter 3 exactly", but Chapter 3 used 17 pieces and this search uses 21 entries. Chapter 3 also reports 772 equilateral solids, against 0/0/1 at sizes 2 to 4 here. The wording needs checking.
+20. 081 §6: "seven Queens' slices at the second [turn]". The seven shapes with no core at turn 2 include Jubjub and Red King, which are not among the "nine Queens' slices" named in §5. Also, "t²/3 for the octahedral (OCD Stella, OTT, Lahdeli)" groups Th and D3d shapes (per Table 3) under "octahedral".
+21. 079, Main Thm proof: the corner counts "(12, 12, 60 and 60)" are listed in the opposite order to the heights (cell-first, the 60-corner case, comes first in the text). Minor.
+22. 080 Table 2 prints "1 + 1/φ ≈ 1.381966" and "2 + 1/φ ≈ 2.381966". The superscript ² was probably lost in the text extraction (1 + 1/φ² ≈ 1.381966); the PDF should be checked.
+
+Checked and correct: 077's Dehn formulas and their endpoint agreements, the octahedron and tetrahedron counts and lattice indices in Table 2.1, the seven golden sums and the Mahler maximum. 078 Table 1. 079 Tables 1 and 2, Zefiro's distances, the gap positions 1/φ², 1/φ and 1/2, and Table B's depth ranges against the Greater and Lesser entries. 080's polynomial identity in t, μG and μL, and the golden-height a, b values. Every "Pieces = 2V + F − 2" entry in 081 Table 3, its group counts, its core counts 2/22/5/19 and its freeze counts.
