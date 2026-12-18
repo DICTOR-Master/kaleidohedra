@@ -1,0 +1,72 @@
+#### 2H (AB); Hagg signs +-
+== 2H hexagonal atom, bilayer 1 (A), lower atom
+   Hagg sums up [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0]  down [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0]
+   count   [1, 4, 12, 25, 44, 67, 96, 130, 170, 214, 264, 319, 380]
+   extra   [0, 0, 0, 1, 2, 3, 4, 6, 8, 10, 12, 15, 18]
+   1 distinct count sequence(s) in 2H
+#### 6H (ABCACB); Hagg signs +++---
+== 6H hexagonal atom, bilayer 1 (A), lower atom
+   Hagg sums up [1, 2, 3, 2, 1, 0, 1, 2, 3, 2, 1, 0]  down [1, 2, 3, 2, 1, 0, 1, 2, 3, 2, 1, 0]
+   count   [1, 4, 12, 24, 42, 64, 92, 127, 168, 213, 264, 319, 380]
+   extra   [0, 0, 0, 0, 0, 0, 0, 3, 6, 9, 12, 15, 18]
+== 6H cubic atom, bilayer 2 (B), lower atom
+   Hagg sums up [1, 2, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0]  down [1, 0, 1, 2, 1, 0, 1, 0, 1, 2, 1, 0]
+   count   [1, 4, 12, 25, 43, 66, 96, 129, 169, 214, 264, 319, 380]
+   extra   [0, 0, 0, 1, 1, 2, 4, 5, 7, 10, 12, 15, 18]
+== 6H cubic atom, bilayer 2 (B), upper atom
+   Hagg sums up [1, 2, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0]  down [1, 0, 1, 2, 1, 0, 1, 0, 1, 2, 1, 0]
+   count   [1, 4, 12, 24, 43, 67, 96, 130, 169, 213, 264, 319, 380]
+   extra   [0, 0, 0, 0, 1, 3, 4, 6, 7, 9, 12, 15, 18]
+   3 distinct count sequence(s) in 6H
+#### 8H (ABACBABC); Hagg signs +----+++
+== 8H cubic atom, bilayer 1 (A), lower atom
+   Hagg sums up [1, 0, 1, 2, 3, 2, 1, 0, 1, 0, 1, 2]  down [1, 2, 3, 2, 1, 0, 1, 0, 1, 2, 3, 2]
+   count   [1, 4, 12, 24, 43, 65, 94, 129, 168, 213, 262, 317, 379]
+   extra   [0, 0, 0, 0, 1, 1, 2, 5, 6, 9, 10, 13, 17]
+== 8H cubic atom, bilayer 1 (A), upper atom
+   Hagg sums up [1, 0, 1, 2, 3, 2, 1, 0, 1, 0, 1, 2]  down [1, 2, 3, 2, 1, 0, 1, 0, 1, 2, 3, 2]
+   count   [1, 4, 12, 25, 43, 66, 94, 127, 168, 211, 262, 318, 379]
+   extra   [0, 0, 0, 1, 1, 2, 2, 3, 6, 7, 10, 14, 17]
+== 8H hexagonal atom, bilayer 2 (B), lower atom
+   Hagg sums up [1, 2, 3, 4, 3, 2, 1, 0, 1, 2, 3, 4]  down [1, 2, 3, 4, 3, 2, 1, 0, 1, 2, 3, 4]
+   count   [1, 4, 12, 24, 42, 64, 92, 124, 162, 208, 260, 316, 378]
+   extra   [0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 8, 12, 16]
+== 8H cubic atom, bilayer 4 (C), lower atom
+   Hagg sums up [1, 2, 1, 0, 1, 2, 1, 0, 1, 2, 1, 0]  down [1, 2, 1, 0, 1, 2, 1, 0, 1, 2, 1, 0]
+   count   [1, 4, 12, 24, 42, 66, 96, 130, 170, 214, 264, 318, 378]
+   extra   [0, 0, 0, 0, 0, 2, 4, 6, 8, 10, 12, 14, 16]
+   4 distinct count sequence(s) in 8H
+#### 9R (ABACACBCB); Hagg signs +--+--+--
+== 9R hexagonal atom, bilayer 1 (A), lower atom
+   Hagg sums up [1, 0, 1, 0, 1, 2, 1, 2, 3, 2, 3, 4]  down [1, 2, 1, 2, 3, 2, 3, 4, 3, 4, 5, 4]
+   count   [1, 4, 12, 24, 43, 67, 96, 129, 169, 212, 262, 318, 378]
+   extra   [0, 0, 0, 0, 1, 3, 4, 5, 7, 8, 10, 14, 16]
+== 9R hexagonal atom, bilayer 1 (A), upper atom
+   Hagg sums up [1, 0, 1, 0, 1, 2, 1, 2, 3, 2, 3, 4]  down [1, 2, 1, 2, 3, 2, 3, 4, 3, 4, 5, 4]
+   count   [1, 4, 12, 25, 43, 66, 96, 130, 169, 213, 262, 316, 378]
+   extra   [0, 0, 0, 1, 1, 2, 4, 6, 7, 9, 10, 12, 16]
+== 9R cubic atom, bilayer 3 (A), lower atom
+   Hagg sums up [1, 0, 1, 2, 1, 2, 3, 2, 3, 4, 3, 4]  down [1, 0, 1, 2, 1, 2, 3, 2, 3, 4, 3, 4]
+   count   [1, 4, 12, 25, 44, 67, 96, 129, 168, 213, 264, 318, 378]
+   extra   [0, 0, 0, 1, 2, 3, 4, 5, 6, 9, 12, 14, 16]
+   3 distinct count sequence(s) in 9R
+#### 12R (ABCBCABABCAC); Hagg signs ++-+++-+++-+
+== 12R cubic atom, bilayer 1 (A), lower atom
+   Hagg sums up [1, 2, 1, 2, 3, 4, 3, 4, 5, 6, 5, 6]  down [1, 0, 1, 2, 3, 2, 3, 4, 5, 4, 5, 6]
+   count   [1, 4, 12, 25, 43, 66, 96, 129, 168, 211, 260, 316, 375]
+   extra   [0, 0, 0, 1, 1, 2, 4, 5, 6, 7, 8, 12, 13]
+== 12R cubic atom, bilayer 1 (A), upper atom
+   Hagg sums up [1, 2, 1, 2, 3, 4, 3, 4, 5, 6, 5, 6]  down [1, 0, 1, 2, 3, 2, 3, 4, 5, 4, 5, 6]
+   count   [1, 4, 12, 24, 43, 67, 96, 129, 168, 211, 260, 313, 375]
+   extra   [0, 0, 0, 0, 1, 3, 4, 5, 6, 7, 8, 9, 13]
+== 12R hexagonal atom, bilayer 3 (C), lower atom
+   Hagg sums up [1, 0, 1, 2, 1, 2, 3, 4, 3, 4, 5, 6]  down [1, 2, 3, 2, 3, 4, 5, 4, 5, 6, 7, 6]
+   count   [1, 4, 12, 24, 43, 65, 94, 129, 168, 211, 262, 315, 375]
+   extra   [0, 0, 0, 0, 1, 1, 2, 5, 6, 7, 10, 11, 13]
+== 12R hexagonal atom, bilayer 3 (C), upper atom
+   Hagg sums up [1, 0, 1, 2, 1, 2, 3, 4, 3, 4, 5, 6]  down [1, 2, 3, 2, 3, 4, 5, 4, 5, 6, 7, 6]
+   count   [1, 4, 12, 25, 43, 66, 94, 127, 168, 213, 262, 316, 375]
+   extra   [0, 0, 0, 1, 1, 2, 2, 3, 6, 9, 10, 12, 13]
+   4 distinct count sequence(s) in 12R
+diamond [1, 4, 12, 24, 42, 64, 92, 124, 162, 204, 252, 304, 362]
+FINAL ok
