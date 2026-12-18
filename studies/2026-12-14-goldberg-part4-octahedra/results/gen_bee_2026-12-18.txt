@@ -1,0 +1,7 @@
+TRD F12 E24 (12)0-68 volume 2
+near pairs 32 (face planes)
+fan from (Fraction(2, 3), Fraction(2, 3), Fraction(-1, 3)) : 16 tetrahedra, volumes sum 2
+Lean 8-VIII half F8 E16 1052-28 volume 1 (Goldberg 1052-28; half of 2)
+control plane x = 0: F10 E20 181-48 (not 1052-28)
+written P4Bee.lean, 1082 lines
+FINAL ok
