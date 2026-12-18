@@ -1,0 +1,13 @@
+{"dir": "~/k-research/papers/fibonacci-stackings", "out": "v3",
+ "old_line": "Paper #69 · Version 2 · 28 October 2026 ·", "new_line": "Paper #69 · Version 3 · 18 December 2026 ·",
+ "concept_doi": "10.5281/zenodo.23721038", "version": "3", "short_title": "The Hexagonality Law and the Fibonacci Stacking",
+ "pdf": "DRAFT-fibonacci-stacking-v3.pdf",
+ "reps": [
+  ["By the Hexagonality Law (#66), every kind of piece then averages exactly", "By the Hexagonality Law (#66), every kind of piece fixed by its two neighbouring layers then averages exactly"],
+  ["and the Hexagonality Law (#66) hold on every stacking,", "and the Hexagonality Law (#66, for every piece fixed by its two neighbouring layers) hold on every stacking,"],
+  ["The Fibonacci words of Fibonacci lengths close after repeating them once, twice or three times:", "The Fibonacci words of lengths 5, 8, 13 and 21 close after repeating them two or three times:"]
+ ],
+ "vline_before": "<p class=\"prec\"><b>Version 2</b>",
+ "vline": "<p class=\"prec\"><b>Version 3</b> (18 December 2026) corrects the closing of the approximants (two or three repeats, said only of the four words computed) and limits the Hexagonality Law, in the abstract and §1, to the pieces fixed by their two neighbouring layers, as Theorem (iv) states it.</p>",
+ "box_after": "The ideas and names are DICTO's. Computation and proof with Claude (Anthropic).</div>",
+ "box": "DRAFT of Version 3 (18 December 2026), corrections from the claims sweep of the released papers: (1) §4 said the Fibonacci words close after repeating them “once, twice or three times”; none of the four closes after one repeat, and only these four were computed; (2) the abstract and §1 stated the Hexagonality Law for every piece; it is proved for the pieces fixed by their two neighbouring layers, as Theorem (iv) says. Nothing else is changed. DICTO's read ok releases it as a new version of the same record."}

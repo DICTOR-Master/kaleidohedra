@@ -16,10 +16,10 @@ Two kinds of finding:
 | rec | paper | finding | fix | status |
 |---|---|---|---|---|
 | 041 | #66 The Focus | cosine sign; plus kind B: two-kinds hypothesis, ≤6-layer limit, "proved" label, §6 clause | all fixed in v3 | DRAFT in reading folder 18 Dec |
-| 044 | #69 Fibonacci stacking | "close after repeating once, twice or three times": none closes after one | correct the list | to do |
-| 046 | #71 Real Materials III | 15% × 1/4 written 3.7% | 3.75% | to do |
+| 044 | #69 Fibonacci stacking | closing "once, twice or three times"; plus kind B: Hexagonality Law stated for every piece (abstract, §1) | both fixed in v3 | DRAFT in reading folder 18 Dec |
+| 046 | #71 Real Materials III | 15% × 1/4 written 3.7% | NOT AN ERROR: the paper quotes Abe et al., who print Mg96.3(Zn,Y)3.7 (rounded so the composition sums to 100) | no version needed |
 | 048 | #73 Real Materials V | "same distance as cobalt and iron": different measures | state both measures | to do |
-| 051 | TI Star | "1/φ³" left in 8 places after the v3 core correction | (10 − √5)/19 throughout | to do |
+| 051 | TI Star | "1/φ³" left in 8 places after the v3 core correction | (10 − √5)/19 throughout: checked 18 Dec that the star chain's S2 is the (10 − √5)/19 solid (pentagon edge / hexagon–hexagon edge = √5), for s = φ and s = 2; kind B: fills and inclusions are float | waiting on decision: exact recompute first |
 | 053 | Ogdoecontahedron | corners "three-fold" vs "six-fold"; forbidden ball name | one count; truncated icosahedron | to do |
 | 058/059 | Narcissus papers | disagree on Goldberg type/citation; "heptahedron" with ten faces; Fig. 3 caption reversed | align | to do |
 | 060 | Plato's Five in the Octet | O ⊃ C both classical (§2) and new (§5) | drop the "new" claim | to do |
