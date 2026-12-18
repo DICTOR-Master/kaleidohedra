@@ -1,0 +1,48 @@
+{
+ "dir": "~/k-research/papers/six-dimensions-golden-cubes",
+ "out": "v3",
+ "old_line": "Paper #90 · version 1 · 4 November 2026 ·",
+ "new_line": "Paper #90 · Version 3 · 18 December 2026 ·",
+ "concept_doi": "10.5281/zenodo.23931136",
+ "version": "3",
+ "short_title": "Golden on the Octahedron, Silver on the Cube",
+ "pdf": "DRAFT-golden-octahedron-silver-cube-v3.pdf",
+ "reps": [
+  [
+   "so no golden structure in any dimension holds them;",
+   "so no golden structure defined over Q(√5), in any dimension, and no section or shadow of one over Q(√5), holds them;"
+  ],
+  [
+   "the Golden Cut Cubes live in Q(√2, √5) and so lie outside all of them, in any dimension.",
+   "the Golden Cut Cubes live in Q(√2, √5) and so lie outside all of them, and outside their sections and shadows over Q(√5), in any dimension."
+  ],
+  [
+   "in the projection of E8 to H4 or its sections, or in",
+   "in the projection of E8 to H4 or its sections by flats defined over Q(√5), or in"
+  ],
+  [
+   "all their squared-distance ratios were checked exactly to lie in Q(√5) (s2).",
+   "all their squared-distance ratios were checked exactly to lie in Q(√5) (s2). Their distance field is not Q: the two side lengths of a golden face are in ratio φ, so φ<sup>2</sup> = (3 + √5)/2 is a ratio of squared distances. That Q(√2, √5) has degree 4 (√2 is not in Q(√5), and 1, √5, √2, √10 are independent over Q) is proved in Lean 4 with Mathlib, standard axioms only (module GoldenNumbers: <code>sqrt_two_not_mem</code>, <code>indep_four</code>)."
+  ],
+  [
+   "which is their minimal polynomial since both have degree 4 (Main Theorem (a)).",
+   "which is their minimal polynomial since both have degree 4 (Main Theorem (a); in Lean, <code>cube_depth_root</code>, <code>greater_depth_degree_four</code> and <code>lesser_depth_degree_four</code> in GoldenNumbers)."
+  ],
+  [
+   "part (c) is a floating-point search of {−4, …, 4}<sup>6</sup> with each answer confirmed exactly (s4).",
+   "part (c) is an exact search of {−4, …, 4}<sup>6</sup> (s4x: candidates taken with a loose floating tolerance that every exact solution passes, each then decided exactly; the floating search s4 agrees)."
+  ],
+  [
+   "s4_min_norm.py (Theorem 4(c), floating-point search, exact confirmation; 8),",
+   "s4_min_norm.py (Theorem 4(c), floating-point search, exact confirmation; 8), s4x_exact_min_norm.py (Theorem 4(c), exact search; 8),"
+  ],
+  [
+   "75 checks, all pass.",
+   "83 checks, all pass."
+  ]
+ ],
+ "vline_before": "<p class=\"version\"><b>Version 2 corrects</b>",
+ "vline": "<p class=\"version\"><b>Version 3 corrects</b> (18 December 2026) two sentences that said no golden structure “in any dimension” holds the Golden Cut Cubes: the Main Theorem covers golden structures and their sections and shadows defined over Q(√5), and both sentences, with part (c) for E8, now say so. It adds a witness that the distance field of the other golden cuts is not Q, the Lean proofs that Q(√2, √5) and the depths of the cubes have degree 4, and an exact rerun of the search in Theorem 4(c), which confirms every value; the header now carries the version number. No result changes.</p>\n",
+ "box_after": "Computation, proofs, exact checks and drafting with Claude (Anthropic).</div>",
+ "box": "DRAFT of Version 3 (18 December 2026), corrections from the claims sweep of the released papers: (1) the hook and the conclusion said no golden structure “in any dimension” holds the Golden Cut Cubes; the Main Theorem covers structures, sections and shadows defined over Q(√5), and both sentences are restricted to that; (2) Main Theorem (c) now names the Q(√5) condition for the sections of E8; (3) the proof of (a) now shows that the distance field of the other eight cuts is not Q (the golden ratio of their face sides); (4) new: Lean proofs (module GoldenNumbers, standard axioms only, attached at release) that Q(√2, √5) has degree 4 and that both cube depths have the minimal polynomial z⁴ − 8z³ + 4z − 1; (5) Theorem 4(c) rerun exactly (s4x): the norms 2, 3, 4, 5 and 15 are the true minima, 44 the shortest in the box, as printed; (6) the header said “version 1”; it now says Version 3. The ranks and inflations of Theorem 2 and the enumeration of Theorem 4(a), (b) stay exact computation. DICTO's read ok releases it as a new version of the same record."
+}
