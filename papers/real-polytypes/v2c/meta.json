@@ -1,0 +1,74 @@
+{
+ "title": "Real Polytypes and the Hexagonality Law: Silicon Carbide, Silicon, Germanium and Cerium against the Straight Line",
+ "publication_date": "2026-12-18",
+ "description": "<p>The Hexagonality Law (#66) says that in ideal stackings every kind of piece totals a straight line in the share h of hexagonal layers. Testing it against real crystals is DICTO's idea. In the language physicists use for stackings, the axial Ising (ANNNI) model, we prove that a property is a straight line in h exactly when its couplings between layers two and three apart vanish, J2 = J3 = 0, and that its stacking faults then stand intrinsic : extrinsic : twin = 2 : 2 : 1, the ratios of #67. We then read published data. The computed volumes of the silicon carbide polytypes lie on the line within the precision of the published numbers; the measured ones scatter between laboratories by more than the whole effect. Silicon and germanium bend slightly but clearly, by about 0.04% of the volume: their volume couplings J2 are a large fraction of J1 (J2/J1 = 0.31 for germanium, 0.45 and 1.14 for silicon), a relaxation that ideal geometry does not have. Germanium's stacking-fault energies come close to the ideal 2 : 2 : 1 (2.25 : 2.06 : 1), silicon's do not (4.1 : 2.4 : 1). Silicon carbide's band gap is far from straight. In cerium, the double-hexagonal form at h = 1/2 has 1.2% more volume than the cubic form. The straight line is the ideal part of every stacking; the departures measure what real crystals add.</p><p>Version 2 gives these ratios, shows Figure 1 in full and adds the Lean proof of the Proposition.</p><p>The proposition is proved in the paper; crystal data are published values, fitted with the scripts of the attached study.</p><p>The ideas and names are DICTO's. Computation and proof with Claude (Anthropic). Licence CC BY-SA 4.0. More at <a href=\"https://dictospheres.com\">dictospheres.com</a>.</p>",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "keywords": [
+  "DICTO",
+  "Hexagonality Law",
+  "polytypes",
+  "ANNNI",
+  "silicon carbide",
+  "silicon",
+  "germanium",
+  "cerium",
+  "stacking faults",
+  "band gap",
+  "hexagonality",
+  "polytypism",
+  "close-packed structures",
+  "crystal structures"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C17: Packing and covering in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C17",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 82D25: Statistical mechanics of crystals",
+   "identifier": "https://zbmath.org/classification/?q=cc:82D25",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23717687",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23718636",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://dictospheres.com",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  }
+ ],
+ "version": "2",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "imprint_publisher": "Zenodo",
+ "communities": [
+  {
+   "identifier": "dicto"
+  }
+ ],
+ "upload_type": "publication",
+ "publication_type": "preprint"
+}
