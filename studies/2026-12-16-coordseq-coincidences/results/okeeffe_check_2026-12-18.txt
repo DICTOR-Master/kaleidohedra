@@ -1,0 +1,17 @@
+key (type across the bonds, type on the other side): first n where two sequences differ, number of distinct sequences
+  ('c', 'c'): 5, 19
+  ('c', 'h'): 5, 14
+  ('h', 'c'): 6, 14
+  ('h', 'h'): 7, 6
+with the own layer type added:
+  ('c', 'c', 'c'): 5, 10
+  ('c', 'c', 'h'): 5, 10
+  ('c', 'h', 'c'): 5, 9
+  ('c', 'h', 'h'): 5, 9
+  ('h', 'c', 'c'): 6, 9
+  ('h', 'c', 'h'): 6, 9
+  ('h', 'h', 'c'): 7, 4
+  ('h', 'h', 'h'): 7, 4
+O'Keeffe's statement holds under the rule for the first 4 shells (n <= 4) and fails from n = 5
+own layer type splits no key earlier: True
+FINAL ok
