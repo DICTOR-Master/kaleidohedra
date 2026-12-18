@@ -1,0 +1,176 @@
+Audit of papers 020–028: claims whose only support is observation, floating-point work, or exact computer checks with no written proof
+
+Kinds: OBSERVED = seen, asserted, or a literature search ("not found"); FLOAT = floating point or tolerance; EXACT-COMPUTED = exact computer check in Q(√5) or a program search, with no written proof.
+None of the nine papers mentions Lean or any other proof assistant.
+Claims proved by a written argument, and claims cited from others, are left out.
+Line format: kind | where | claim | support | marked as only checked (yes/no)
+
+020  Double Vision – Both Cycles in One Space  (10.5281/zenodo.23484383)
+FLOAT | §1 p2 | the Hecatodihedron and 3·I: "Neither contains the other" | "(float check)" | yes
+FLOAT | §2 Ends setting | the triacontahedron → dodecahedron layer "holds about 93% of the turn's volume" | "(float)" | yes
+OBSERVED | §2 Ends setting | "Five of the reversed turn's seven stations lie inside the original icosahedron" | no support stated | no
+EXACT-COMPUTED | §2 Middle setting | the reversed icosahedron "is exactly 3·I" | "checked in ℚ(√5)", middle_icosa_3I.py | no
+EXACT-COMPUTED | §2 Never both | the icosahedron can be scaled only within [(45√5−99)/2, 1+2√5/5] before the nest breaks | polar form of the exact bend range in Inverted Shells §4 (own computation) | no
+EXACT-COMPUTED | §3 | the original cycle cut by cones gives 174 pieces in one turn | cone-cut script | no
+EXACT-COMPUTED | §3 | every original piece is exactly the sum of its parts, and every layer of its interlock pieces, remainder 0 | exact corners from three planes; float points dropped by a rank test | no
+EXACT-COMPUTED | abstract, §4 | Interlock set 1: 536 pieces of 12 kinds per turn | exact volumes and symmetry orbits agree | no
+EXACT-COMPUTED | abstract, §5 | Interlock set 2: 502 pieces of 11 kinds per turn | same method | no
+FLOAT | Tables 1–2 caption | corner and face counts of each kind | "from the cleaned float corners" | yes
+EXACT-COMPUTED | Tables 1–2 | exact volume of each of the 23 kinds | ℚ(√5) computation | no
+EXACT-COMPUTED | §5 | middle setting: 30 roofs, 20 TI→H pyramids and 20 ID→D tetrahedra each lie inside one reversed piece | interlock computation | no
+EXACT-COMPUTED | §6 | the 60 H→RT tetrahedra pass through whole in both settings (I1·10 = I2·9) | tables | no
+EXACT-COMPUTED | §6 | I1·11 and I2·10: equal volume (1+√5)/576, different shapes (5 and 4 corners) | exact volume; corner counts from float corners | no
+EXACT-COMPUTED | Table 3 | piece counts per layer (80/60/12/60/84/240; 120/20/132/20/180/30) | "exact counts, from Tables 1 and 2" | no
+OBSERVED | §7 | not found: the cycle and its polar reversal in one space, the two toggle settings, the interlock dissections and kinds | library and web search 16 Oct; printed catalogues not read | yes
+
+021  Inverted Shells: The Spheres of Dharma Turned Inside Out  (10.5281/zenodo.23484388)
+FLOAT | §1, Table 1 | "No skin closes into a shell"; about a third of the midway surface covered twice; coverage percentages | float, 4000 sampled directions | yes
+FLOAT | §1 | "In every skin the flipped pieces rest on the inner solid and never cut into it" | flip test (float) | yes (the table is float)
+EXACT-COMPUTED | §1 | outer dodecahedron is exactly φ³ times the inner one; volume closes at 38+17√5 = φ⁹ | poles computed exactly from snapped corners | no
+OBSERVED | §2 | the polar of the Hecatodihedron is "a solid not found named in the sources we checked" | source search | yes
+OBSERVED | §2 | the Ogdoecontahedron has 20 regular hexagons, 60 kites, 102 corners and 180 edges | stated; deferred to the companion paper | no
+EXACT-COMPUTED | §3 table | one kind of piece per layer (12, 12, 20, 60, 20, 30), exact volumes, "sum … minus the layer volume is exactly 0" | exact corners and sums; kinds by symmetry orbit | no
+FLOAT | §4 | the triacontahedron could grow ×1.894 and the inner dodecahedron ×1.232 | "(float)" | yes
+EXACT-COMPUTED | §4 | tightening factors 11/18+5√5/18 and 5−2√5; the tight nest is still one kind per layer, with exact volumes | exact computation | no
+FLOAT | §4 | inradii "step evenly" (0.495 … 0.898); outer layer "falls from 25.2 to 1.9" | decimals only, unlabelled | no
+EXACT-COMPUTED | §4 | the tight cycle repeats at ratio 1.8146 (squared 49815/2 − 22275√5/2), "not a power of φ" | exact value; non-power not argued | no
+unclear | §5 | great icosahedron does not fit; great dodecahedron and small stellated dodecahedron "float between two sizes" | size-range computation, not stated as exact or float | no
+EXACT-COMPUTED | §5 | great stellated dodecahedron "fits at exactly one size", points on the dodecahedron's corners, valleys on the icosahedron's corners | "checked this exactly"; written ratio reason 3φ³/√5 | no (partly argued in writing)
+EXACT-COMPUTED | §5 | 60 congruent tetrahedra (188/3−28√5) and 60 pentagonal pyramids (112/3−248√5/15), remainder 0 | exact computation | no
+OBSERVED | §6 | "none of the four stars fits" the inner gap | no method stated | no
+unclear | §6 | the Hecatodihedron fits the inner gap but floats ×1.232 | not labelled; 1.232 is float elsewhere | no
+EXACT-COMPUTED | §6 | "No icosahedral Archimedean–Catalan pair locks" | five non-chiral pairs tested; snub pair not tested | yes (limited to the pairs tested)
+EXACT-COMPUTED | §6 | disdyakis triacontahedron inside the truncated icosidodecahedron: scales 9−3√5 and 2/15, play √5·φ³/9; decagons lie exactly in the icosidodecahedron's pentagons | "Exactly" | no
+EXACT-COMPUTED | §6 | the layers cut into 12 pieces of one kind, 120 of one kind and 50 caps of two kinds, remainder 0 | exact computation | no
+EXACT-COMPUTED | §6 | nearest pair to a lock: play 62/123+137√5/615 ≈ 1.00218 | exact computation | no
+OBSERVED | §7 | the 15 golden rectangles of I·φ³ clear the whole nest; the smallest icosahedron around the dodecahedron is not enough | no method stated (polar_golden_rect.py) | no
+EXACT-COMPUTED | §10 | the 60 tetrahedra have exactly φ² times Hafner's volume | "checked in ℚ(√5)" | no
+OBSERVED | §10 | not found: reversed Dharma nest with one kind per layer; tight nest; inner-gap pairs; exact pieces and volumes | search 16 Oct; printed catalogues not read | yes
+
+022  Progenitors  (10.5281/zenodo.23484401)
+EXACT-COMPUTED | §2 | H ⊂ s·O with s = 81/8−27√5/8 (20 touch); O ⊂ t·H with t = (170+2√5)/361 (12 touch); s·t ≈ 1.246 "not a power of φ" | exact ℚ(√5) computation | no
+EXACT-COMPUTED | §2 | none of the six quartet orders closes on a power of φ; the tightest gains exactly 9/φ⁴ per round | "(exact)" | no
+EXACT-COMPUTED | abstract, §2 | all 8,742 tight cycles "never return on a power of φ" | exhaustive program search, exact | no
+EXACT-COMPUTED | §3, Table 1 | nine-station cycle nests exactly with the listed contacts; closure φ⁹ | exact sign tests | no
+OBSERVED | §3 | "O and D cross" | no support stated | no
+OBSERVED | §3 | Hecatogdoecontahedron: 182 faces, 182 corners, self-dual | stated; refers to #28 Version 2 | no
+EXACT-COMPUTED | §4 | Antiprism sweep of 840 Conway forms matches neither H nor O; core and hull have the structures of atI and jtI | outside program run 16 Oct | no
+OBSERVED | §4 | not found: a golden cycle containing H and O, or one holding both cores and hulls; the §2 results; the name returns no results | listed sources 16 Oct; print books not read | yes
+OBSERVED | §5 | the twelve-station cycle through the Cleo star, D′ and the Metaxyhexecontahedron closes the loose steps | stated; deferred to a companion paper | no
+
+023  Theaetetus  (10.5281/zenodo.23484406)
+OBSERVED | §1 | DICTO-ICOSA star: 185 regular-faced pieces, "no overlaps" | stated, no method | no
+EXACT-COMPUTED | §1 | the 32 inward pyramids never overlap (496 pairs, separating axes) | "checked that hollow exactly" | no
+FLOAT | §1, abstract | edge-2/√5 core is loose; first touch at 13.7°, 14.3°, 13.45°, 13.5° | numerical rotation test | no
+FLOAT | §2 | Cleo-Icos meet one another only at the shell's corners and the core only at the points; tips within 1·10⁻¹⁶ | "Measured" | no
+FLOAT | §2, abstract | held so, "the core cannot turn or shift" | sampled: 303 directions, turns of 0.5–2°, shifts of 0.001 | no
+FLOAT | §2 | forty Cleo-Icos each locked by their neighbours | 0 free motions in 1,200 sampled shifts and turns | no
+EXACT-COMPUTED | §2 | two icosahedra leave exactly 5+2√5 of the hollow empty | exact value; method unstated | no
+FLOAT | §2 | Aetos side edges "come out at 0.951057, the Cleo-Ico's own" | decimal agreement (§3 later gives the closed form) | no
+FLOAT | §3 | no two of the 33 solids overlap; sampled points each covered once; all 60 contacts are whole faces | point sampling; volumes exact | no
+EXACT-COMPUTED | §3 | Cleo-Ico : Sphen : Sphenion = 3 : 2 : 1; antiprism = 4 Cleo-Icos; Aetos = √5 Cleo-Icos | exact volumes (Table 1) | no
+OBSERVED | §3 | Sphen and Sphenion are not AXE, CLEO, FUJI, J2 or Mosseri–Sadoc tiles; symmetric groupings all have dents | stated | no
+OBSERVED | §4 | ratio 1 is "a new first step" compared with Dharma's φ²/2 | comparison only | no
+EXACT-COMPUTED | §4 | the search of every face-sharing pair for convex unions "found three" | program search (cleo_heca.py) | no
+OBSERVED | §5 | every fused kind of the 82-piece fusion "has a dent" | stated | no
+OBSERVED | §5 | a Kion has 10 corners and 7 faces (core face, 3 pentagons, 3 kites) | stated | no
+EXACT-COMPUTED | abstract, §5–6 | both stories (215 and 102 pieces) sum to 3350−1486√5 with remainder exactly zero; the hollow sums to 15/2+17√5/6 | exact corners and volumes | no
+EXACT-COMPUTED | §5 | each corner cone is exactly a Cleo-Ico plus a Kion, 1/2+√5/10 | exact computation | no
+OBSERVED | §5 | "we have not found a one-to-one pairing of pieces with faces" | stated as not found | yes
+OBSERVED | §8 | not found: edge-1 hold; hollow with ratio 3:2:1; the two stories; the twenty Kion | 183-entry library and web 15 Oct; "no claim of priority" | yes
+
+024  A Fibonacci Spine in a Five-fold Chorus of Ogdoecontahedron Packings  (10.5281/zenodo.23484410)
+EXACT-COMPUTED | §2 | kite angles 117.85/68.62/55.69°; corner degrees; edges at two distances, so no midsphere | exact coordinates (angles given as decimals) | no
+EXACT-COMPUTED | §2 | face arrangement is the pentakis dodecahedron cut at its six-fold corners, the dual of L0(D) | exact face-map comparison with controls | no
+OBSERVED | §2 | not among McCooey's 553 solids; the metric solid not found in any source checked | full scan; print catalogues ruled out by scope | yes
+EXACT-COMPUTED | §3 | the 20 hexagon directions contain exactly five inscribed cubes | "(exact)" | no
+OBSERVED | §3 | joints form a simple cubic lattice; each diamond sub-network has its joints on a pyrochlore lattice | stated | no
+FLOAT | §3 | neighbouring voices are related by 44.4775° about a shared three-fold axis | decimal only | no
+EXACT-COMPUTED | abstract, §4 | overlap-free to radius 10 (2,756 sites, 385 removed, 7,465 close pairs) | exact face-plane test, completeness argued; removal choice float | yes (labelled exact; choice float)
+FLOAT | §4 | minimal symmetric removal at radius 5 is 16 rings, not unique; 72 without symmetry | integer program, float clash test | yes
+EXACT-COMPUTED | §5 | ring squared distances include φ², φ⁴, φ⁶, φ⁸ times the innermost | "(exact)" | no
+EXACT-COMPUTED | §5 | removed plane copies plus centre are exactly the canonical Fibonacci chain, window [0, W), within the build | exact check in the build (|h| < 10) | no
+EXACT-COMPUTED | §5 | to heights ±45: 54 points, 33 long and 20 short gaps, a factor of the Fibonacci word | exact extension | no
+EXACT-COMPUTED | §6 | each removed copy overlaps its ring-mates and each kept one clears them (t < 1.6); tc² = 8/9+8√5/45 | exact; dependence on t alone argued in writing | no
+FLOAT | §6 | 144° ring-mates clear beyond t ≈ 0.701 | "(float)" | yes
+EXACT-COMPUTED | abstract, §6 | no plane lattice point with tc ≤ t < W for |h| < 12.812; first such points at 12.812, −22.71, 34.77, −44.66 | computation (not labelled) | no
+FLOAT | §6 | removal pattern on the patch around h = 12.81 (heights 5.8 to 19.8) | "in float" | yes
+EXACT-COMPUTED | §7 | the core copy at 12.81 overlaps exactly one of seven near copies; the rival overlaps two more | exact cylinder build, 1,135 sites | no
+FLOAT | §7 | overlap sliver 0.71% of a copy; 0.046 needed to separate | float | yes
+FLOAT | abstract, §7 | at the first four departure points, keeping the core copy is cheaper by one ring (43/44, 46/47, 45/46, 42/43); same pattern at the other three | integer program, float clash test, finite patches | yes
+FLOAT | abstract, §7, §9 | minimal removal "thins the spine to a three-gap chain beyond |h| = 12.81" | first four points only, float | yes (open question in §10)
+FLOAT | §7 | self-clash-first greedy rule removes 555 copies instead of 385 | build run with a float choice rule | no
+FLOAT | §8 | seam vacancies grow like area; density still rising; diffraction I/N = 46.6; 15 of 16 peaks near lattice vectors | "(float)" | yes
+OBSERVED | §9 | not found: chain along a five-fold junction; self-clash window; exact junction check; departure from the window | library, web, one Fable review; some papers read via abstracts only | yes
+
+025  The DICTO OCD Stella  (10.5281/zenodo.23486753)
+EXACT-COMPUTED | §1 | hull C: 72 corners, 30 hexagons, 20 triangles, volume (−18880+9760√5)/2187 | exact computation | no
+EXACT-COMPUTED | §1 | combinatorial type of C is Conway t3jD | Antiprism run | no
+EXACT-COMPUTED | Table 1 | S: 48 corners, 50 faces (6/24/12/8), volume (−4064+2240√5)/729 | stella_cut_exact.py | no
+EXACT-COMPUTED | abstract, Table 1 | fills 151/2−267√5/8 ≈ 87.12%; copies meet face to face across all 8 joints | exact computation | no
+OBSERVED | Table 1 | pyritohedral, keeping 24 symmetries | short parenthetical reason only | no
+EXACT-COMPUTED | §2 | seed: 30 pairs at gauge 1, 36 at φ; closes at φ²; gap −69+31√5 | exact plus the Minkowski argument | no
+FLOAT | Table 2 | space groups Im-3, Fd-3, Fm-3; both solids on sites of symmetry 23 | "spglib; float" | yes
+EXACT-COMPUTED | §3 | with icosahedra all face to face, 84.60%; gap falls into exactly four kinds of convex piece (volumes, corner/face counts); icosahedra's gap share 58.2% | exact computation | no
+EXACT-COMPUTED | §3 | octahedron 9/8 of a cell; tips 1/48; notch 392/2187−88√5/1215; notched volume; fills 96.33% and 91.72% | stella_octa_exact.py; parity step argued in writing | no
+FLOAT | §3 Atom 13 | distance 1.56743, gap 0.31, fill 49.82%; flat placement overlaps; icosahedra up to 0.4878; fill 58.20% | "(float)" | yes
+OBSERVED | §4 | not found: the OCD Stella, its 87.12% packing, the seed, the crystals and fills, the gap pieces, the notched Stella, Atom 13 | library and web 17/20 Oct | yes
+
+026  Universal PiTet: The DICTO PiTet Proposition  (10.5281/zenodo.23488955)
+For all of (i)–(iv) below: the paper says "prove" and "every guess is then proved exactly", but the proof is the exact computer check described under "Proof method". There is no written proof. I classed these as EXACT-COMPUTED; whether they count as proved is unclear.
+EXACT-COMPUTED | §2 Proposition (i) | T(ID) = RT, T(RT) = GTI, T(GTI) = FPD, T(FPD) = (10/φ⁴)·ID exactly | exact_cycle.py; float guesses verified exactly, V−E+F check | no
+EXACT-COMPUTED | §2 Proposition (ii) | each solid lies inside the next | same scripts | no
+EXACT-COMPUTED | §2 (iii), Table 2 | each shell filled by one piece per face, one or two congruence classes, exact volumes | exact_shells.py; 60 exact rotations | no
+EXACT-COMPUTED | §2 (iv) | the chain is self-polar about radius² 15−5√5 | exact_polar.py | no
+OBSERVED | §1, Table 2 caption | in every shell, every face where two pieces meet is a triangle | DICTO's observation, stated | no
+EXACT-COMPUTED | Table 1 | GTI is the icosahedron cut at 1/(2+φ) of each edge (sides 1 : φ); FPD flatter than the Catalan pentakis dodecahedron | exact solids implied | no
+EXACT-COMPUTED | §5 stage 1 | Cleo star: 82 pieces fill D′ exactly, no overlap | exact_inner.py | no
+EXACT-COMPUTED | §5 stage 2 | tightest ID around D′ has D′'s corners at triangle centres; 12 congruent frusta (145+37√5)/648 | exact_inner.py | no
+EXACT-COMPUTED | §5 stage 3 | 92-piece cut with no overlap; five-sided Vajra convex, 55/108+5√5/36 | exact_inner.py | no
+FLOAT | §5 | the three-sided pyramid is not CLEO (about 2.17 against φ²) | "corner-by-corner shape test", decimals | no
+EXACT-COMPUTED | §5 | OG fits exactly between ID and RT (stated corners, hexagons in triangle planes); pieces and volumes, no overlap | exact_inner.py | no
+OBSERVED | §6 | not found: T for polyhedra, the 10/φ⁴ cycle, self-polarity, the pieces, Monkey Staff B, the Vajra, hexagonal Cleos | 87 library sources and web 19 Oct | yes
+FLOAT | §7 | twelve OGs packed freely show no symmetry | "(float search)" | yes (but the abstract says "Every claim is checked exactly")
+OBSERVED | §7 | the rule from the OG gives KRE, PHE, TPP, DPHP, nesting only as far as TPP | stated; "to be reported separately" | yes
+
+027  The DICTO OG Family on Every Stacking  (10.5281/zenodo.23490115)
+EXACT-COMPUTED | §1 | any word built layer by layer; layer k at x+y+z = 2kR; octahedron above octahedron exactly at h planes | polytype_exact.py, rational maps; c and h steps also checked by hand | no
+EXACT-COMPUTED | Table 1 | OG, OTT, DBT, envelope: centrosymmetric, 120° turn, no layer mirror, mirror = 60° turn, inside octahedron/layer | exact tests (29 PASS) | no
+FLOAT | Table 1 | OCD Stella: centrosymmetric, all four three-fold axes, no layer mirror | "(float)" | yes
+EXACT-COMPUTED | abstract, Table 1 | shares of space: OG 1025/114−145√5/38, OTT 176/3−26√5, DBT 493/6−73√5/2 | exact computation | no
+EXACT-COMPUTED | §3 | DBT stays in its layer, so it fits every stacking; no overlap for cc, ch, hc, hh | fit rule (proved) plus exact overlap test of its hypothesis | no
+EXACT-COMPUTED | abstract, §3 | envelope overlaps at an h plane by exactly (−88+40√5)/81, the volume of the two tips the DBT removes | exact computation | no
+OBSERVED | §3 | OG's caps congruent up to hand (4 left, 4 right) | "whose symmetry makes", stated | no
+FLOAT | §6 | the Jewel is centrosymmetric with three-fold axes and no layer mirror | "float check", jewel_symmetry.py | yes
+OBSERVED | §6 | the two rules not found stated in this form; the DBT result, envelope, kits and Fibonacci OG crystal claimed | 80 library sources and web 20 Oct | yes
+
+028  The DICTO Jewel  (10.5281/zenodo.23496354)
+EXACT-COMPUTED | §1 | roof (1+√5)/192; stella removes (√5−1)/192; carved roof 1/96; Jewel 3/16 | jewel_exact.py | no
+EXACT-COMPUTED | §1 | each carved roof is exactly four tetrahedra (in the roof, miss the stella, meet in faces, sum 1/96) | "proved exactly" by script | no
+EXACT-COMPUTED | abstract, §1 | 38 corners, 60 faces (12 windows in dodecahedron planes, 48 triangles) | exact; Euler check | no
+EXACT-COMPUTED | §1 | windows are thick Penrose rhombi: side 1/(2φ), diagonal 1/2, angles 108°/72° | exact cosine | no
+EXACT-COMPUTED | §1 | symmetry order 24, pyritohedral, no diagonal mirror or four-fold turn | jewel_exact.py (paper 027 calls the same check float) | no
+EXACT-COMPUTED | §2 | odd cell = stella + six carved roofs meeting only in faces, so Jewels and stellas tile 3 : 1 | exact intersection volume 0 and sums; assembly argued | no
+EXACT-COMPUTED | §3 | face-neighbour Jewels share exactly one window; two apart along an axis share none | cluster_exact.py | no
+unclear | §3 | face counts 228, 288, 396 | written count from computed shared windows and stellas | no
+OBSERVED | §3 | Jewel-Tetras anchored on all-even cells use every Jewel exactly once | stated | no
+EXACT-COMPUTED | abstract, §3 | Jewel-Octa tiles with loose stellas on exactly 12 lattices of index 12, one up to symmetry | exact integer search over all lattices of that index | no
+EXACT-COMPUTED | §3 table | lattice tilings 4, 12, 25 (2, 1, 9 up to symmetry) | exact integer search | no
+EXACT-COMPUTED | §3 | Jewel-Rhombi Jewels meet on 18 windows; stella sealed inside | cluster_exact.py plus short reason | no
+EXACT-COMPUTED | §4 | Hexa 5/4, Hexa-Key 3/4 (8 stellas + 12 double roofs); 24 recesses exactly the roofs; fill 5 : 3 | jewel_exact.py | no
+EXACT-COMPUTED | §4 | each Hexa meets its 12 neighbours on exactly two whole windows; no roofs overlap | jewel_exact.py | no
+FLOAT | §5 | a (111) twin of the packing left about 4% uncovered and 4% covered twice | sampled points, cited [8] | yes
+FLOAT | §6 | 48 window edges lie on Lalvani's 15 two-fold axes, the other 48 do not | lalvani_edges.py, "float" | yes
+OBSERVED | §6 | Jewel, clusters, Hexa, Hexa-Key not found outside DICTO's records | 80 library sources and web 20 Oct | yes
+
+Counts by kind (OBSERVED / FLOAT / EXACT-COMPUTED / unclear)
+020: 2 / 3 / 11 / 0
+021: 5 / 4 / 11 / 2
+022: 3 / 0 / 6 / 0
+023: 7 / 5 / 7 / 0
+024: 2 / 9 / 11 / 0
+025: 2 / 2 / 7 / 0
+026: 3 / 2 / 9 / 0
+027: 2 / 2 / 5 / 0
+028: 2 / 2 / 13 / 1
+Total: 28 / 29 / 80 / 3

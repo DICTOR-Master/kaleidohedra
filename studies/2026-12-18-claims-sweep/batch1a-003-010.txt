@@ -1,0 +1,115 @@
+AUDIT OF PAPERS 003-010: claims that are not proved
+
+How to read this. Kinds: OBSERVED (seen, built, or just asserted), FLOAT, EXACT-COMPUTED, UNCLEAR (a program check where the paper does not say whether the arithmetic was exact or floating). NEW lines record novelty claims and what they rest on. None of the eight papers mentions Lean or any other proof assistant. Each heading gives the record DOI and, in brackets, the paper's own DOI.
+
+003  The DICTO Kepler–Poinsot–UP Cycle  (10.5281/zenodo.23483398 [paper 10.5281/zenodo.23464021])
+EXACT-COMPUTED | §2 Table 2 caption | in each shell "the pieces fill core → hull exactly: the volumes sum to the gap with remainder exactly 0, every piece lies in the hull and outside the core, and no two overlap" | exact_kp.py; "an exact separating plane for every close pair" | no
+EXACT-COMPUTED | §2 Table 2 | exact volumes of the six piece kinds (e.g. 12 spires 5/3 + 3√5/4; 20 inward pyramids 29/24 + 13√5/24) | exact_kp.py, "All exact in ℚ(√5)" | no
+EXACT-COMPUTED | Abstract; Table 1 | the small stellated dodecahedron is "exactly √5×" its core in volume; "12 spires = (√5 − 1)·D1" | exact_kp.py | no
+EXACT-COMPUTED | Abstract; Table 1 | spires stand φ² and φ times their face radius; the hull steps ×φ then ×φ² | "All exact in ℚ(√5)"; no derivation shown | no
+EXACT-COMPUTED | §2 Golden reciprocity, Table 3 | the inward pyramids stand at exactly 1/φ² and 1/φ; (height ÷ base radius)² = φ⁻⁴ and φ⁻²; the products are exactly 1 | exact_reciprocal.py | no
+OBSERVED | Abstract; §2 | "In the first shell these are DICTO's CLEO, cap and AXE" | cites DICTO's own earlier records only | no
+FLOAT | §3 | from outside the spires look almost right ("corrections ×0.94 and ×1.03"); from inside they look 2.9× and 2.1× squatter | pinhole-camera model, perspective.py | yes ("float")
+NEW | §2 | "The second shell's three pieces are not met before"; Table 2 marks them "new here" | no support at this point; the search is in §4 | no (unqualified here)
+NEW | §4 | "Not found": the endless star cycle filled by one pattern; the small stellated dodecahedron as √5× its core; the second shell's fill; the golden reciprocity | full text of 87 library sources plus web searches, 19 Oct 2026 | yes ("in the sources checked")
+
+004  The Bodhi Seed  (10.5281/zenodo.23483403 [paper 10.5281/zenodo.23311353])
+UNCLEAR | §1; Abstract | among the five icosahedral forms × three axis families, "only the icosahedron and the rhombic triacontahedron close" at golden sizes; everything else overlaps or leaves a centre that is not a power of φ | program search, scripts/seeding.py; arithmetic not stated | no
+OBSERVED+FLOAT | §2; Abstract | RT(φ²) holds twelve RT(1) touching it plus RT(1/φ) at the centre, without overlap | hand build in Polyhedraverse; export matches "to six decimals" | no
+FLOAT | §2 | each copy touches five others face to face, 30 contacts (centre spacing 2.752764 = twice the inradius 1.376382) | decimal values; exported build | no
+FLOAT | §2; Abstract | volumes 220.907161, 147.728810, 2.906170; gap 70.272181 = 31.8% | decimals | no
+OBSERVED | §3; Abstract | "The twelve enclose exactly a rhombic hexecontahedron RH(1)" | asserted; no stated support | no
+OBSERVED | §3 | the inner pocket is 60 Vajras, three to each rhombohedron; "that union is not convex, so no single three-fold inner piece exists" | asserted | no
+OBSERVED | Abstract | the gap equals 80 prolate + 20 oblate rhombohedra by volume, "though these do not tile it" | non-tiling asserted without support | no
+FLOAT | §5; Abstract | both kits fill the gap exactly, with no overlapping pairs | separating axes; volume equal to the gap to 6×10⁻¹⁴; 236,269 and 235,529 random points | no
+UNCLEAR | §5; Abstract | all copies of a type are congruent; each kit is invariant under the full icosahedral group (120 symmetries) | listed checks; arithmetic not stated | no
+OBSERVED | Abstract; §4 table | "Every corner is exact and every dihedral angle is a multiple of 6°"; the dihedral lists per piece | asserted | no
+OBSERVED | §4 table | exact piece volumes (Vajra φ²O/6, Crown Jewel (7φ−3)O/2, Diadem O/3, B2 (3+5φ)O/6, B3 O/(3φ)) and their face and corner counts | stated with decimals; no derivation | no
+UNCLEAR | §4 | "three types are minimal for such cuts, and at least two are needed since the gap has two separate pockets" | exact-cover search over one fundamental region; arithmetic not stated; one-line reason for "two" | no
+NEW | Abstract; §7 | the closure inside RT(φ²), the centre, the exact kits and the growth as a seed "were not found" | literature search; Kabai credited for the layer | yes ("The search is not exhaustive")
+
+005  The Chain of Karma  (10.5281/zenodo.23483408 [paper 10.5281/zenodo.23310541])
+FLOAT (UNCLEAR) | §1; Abstract "We show" | D(1) = I(1/φ) + 12 J2 + 30 AXE + 20 CLEO and I(φ²) = D(1) + 12 J11 + 30 AXE + 20 FUJI exactly | 6-decimal volume sums; J2 apex check 1.113516 − 0.525731 = 0.587785. Unclear: §9 says "Proved: the shells, the exact fits and the counts" but no proof appears in the text | no
+OBSERVED | Abstract; §4 | the exact piece shapes: AXE's edges; FUJI of height 1/√3 with a cube corner at its apex; FUJI's faces meet its base at α and δ | asserted | no
+FLOAT | Abstract; §3 | "Every dihedral angle of the kit is, modulo 180°, an integer combination" of α and δ | coordinates in ℚ(√5); "integer relations by PSLQ" | no
+FLOAT/EXACT-COMPUTED (UNCLEAR) | Abstract; §3 | φ²·AXE, φ²·FUJI and φ²·CLEO cannot be rebuilt from the edge-1 kit: "no whole-number combination ... matches their Dehn invariants" | program (ℚ(√5) coordinates, PSLQ); non-existence not argued in the text | no
+EXACT-COMPUTED | §3 | "φ²·AXE has the volume of 9 AXE + 2 FUJI + 2 CLEO" | program | no
+FLOAT | §2; Abstract | chain steps 1–3 "built and checked": 113, 1,569 and 20,497 pieces, volume equal to φ⁶ⁿ I(1) "to within 3 × 10⁻⁹" | tolerance | no
+OBSERVED | §4 | FUJI splits into a cube corner plus three pieces of CLEO's volume, and into 12 right-angled pieces whose faces slope at exactly 41.81° and 37.38° | asserted; decimal volumes | no
+OBSERVED | §6 | each half of either structure fills its side of the dodecahedron exactly, so the two "can be exchanged half by half at every scale" | refers to DICTO's own Spheres of Dharma | no
+EXACT-COMPUTED | §7 | "Two matches are exact": the small icosahedron is the 600-cell's first shell; the 13 centres are the 600-cell's centre vertex and its 12 neighbours scaled by φ² | cell600_match.py | partly ("we do not claim the Lotus seed is a projection")
+UNCLEAR | §7 fullerene chain | the surface is 60 triangles plus 20 truncated triangles, "the face pattern of C60"; step 2 surface described; "not a Goldberg polyhedron" | fullerene_surface.py; arithmetic not stated | no
+OBSERVED | §8 | icosahedra with roofs in the octet truss's octahedra, and smaller capped icosahedra in its tetrahedra, "fill space exactly (our icosahedral octet)" | asserted; no support | no
+NEW | Abstract | "The exact shells and their endless alternation are new" | none at this point | no (unqualified)
+NEW | §10 Status | "we found no description of this solid, exact, alternating filling" | sources listed in the paper and the study folder | yes ("not exhaustive")
+
+006  The DICTO-Star  (10.5281/zenodo.23483420 [paper 10.5281/zenodo.23284213])
+UNCLEAR | Abstract; §2 | at each of the 60 edges the three dihedrals sum "to exactly 360°" (142.6226° + 116.5651° + 100.8123°) | decimals; krp-core check "all 60 edges closed"; no derivation | no
+UNCLEAR | Abstract; §2 | the dodecahedron's face there "is exactly a pentagon of the J63"; "every corner is closed"; the 33 pieces meet only in whole faces | krp-core verify-id-star.mjs; arithmetic not stated | no
+UNCLEAR | Abstract; §6 | the 33 pieces "do not overlap"; whole icosahedra in place of the J63s do overlap | separating-axes check; arithmetic not stated | no
+OBSERVED | Abstract; §3 | "J63 is the icosahedron with exactly the three overlapping pyramids removed" | asserted, plus the overlap check | no
+UNCLEAR | §1; §4 | a computer search "showed that it is forced": "each edge of an icosidodecahedron closes only with a dodecahedron and a J63" | Kaleidohedra search; no detail | §4 yes ("Studied, not claimed"); §1 no
+OBSERVED/FLOAT | Abstract; §4 | "The star does not continue into a space-filling by regular pieces"; the gaps form a labyrinth of about 26%; stars share a dodecahedron with centres 4.97980 apart; "no lattice of stars fits" | study; decimals | §4 yes ("Studied, not claimed"); Abstract no
+FLOAT | §4 | the exact rebuild of the 245-piece shell leaves gaps of 0.0067 to 0.263 of an edge and fills 76.2% of its hull | computation | no
+OBSERVED | §1 | first built physically from PET caps and in Polyhedraverse | history only | n/a
+NEW | Abstract; §5 | the closed arrangement with J63s was "not found"; "a candidate, not a priority claim" | web and library search, 9 and 15 Oct 2026 | yes
+
+007  The DICTO Dodeca-13  (10.5281/zenodo.23483429 [paper 10.5281/zenodo.23284281])
+OBSERVED | Abstract | the 13-dodecahedron cluster "is unique (each outer one is the centre's mirror image across the shared face)" | asserted | no
+UNCLEAR | Abstract | the 12 outer dodecahedra "never overlap; they touch only along the centre's 30 edges" | separating-axes checks; arithmetic not stated | no
+UNCLEAR | Abstract "We show"; §2 | the gaps are filled exactly by 30 wedges and 20 needles; the 63 pieces "form one closed solid with no inner gap" | checks: "every gap face accounted for", no overlap; no written proof | no
+EXACT-COMPUTED | Abstract; §2 | wedge volume φ³/20; needle volume (45 − 19√5)/600; the outside is 72 pentagons, 60 trapezoids and 20 triangles | checks: "exact volumes", "the 72 pentagons" | no
+UNCLEAR | §3; Abstract | the 12 finned units "lift straight out" | the splitting is argued from the mirror and three-fold symmetry; the lifting is only asserted | no
+EXACT-COMPUTED/FLOAT | §4 Hull | hull has truncated-icosahedron topology; hexagon edges alternate 1 and √((27+7√5)/10); volume 142.955; filled cluster 74.19% of it | data files; decimals | no
+FLOAT | Abstract; §4 Packing | the densest translation packing is bcc, density 0.7154 | search of 54,406 lattices "checked independently" | no
+OBSERVED | §4 | the cluster plus grown fins "fills space by bcc translations; the fins are exact" | asserted | no
+FLOAT | §4 | relation to the DICTO-Star: each outer dodecahedron turns 36° and moves out 0.262866 | decimal | no
+OBSERVED | §4 Corner sharing | "at most 3 corner-sharing neighbours and no lattice of them exists"; the only face-to-face repeat is a column | cites Kaleidohedra finding #17 only | no
+FLOAT | §4 Beyond | a second shell fills at most about 68%; saturates at 162 dodecahedra per cell (67.35%) | study | yes ("studied, not claimed")
+OBSERVED | §5 | Mosseri–Sadoc tile planes meet "at 10.81° at the least, so the 10.3048° wedge cannot be built from them" | 10.81° asserted | no
+NEW | Abstract; §5 | the gaps as two exact solid pieces, and the separable units, were "not found" | web search 9 Oct, library 15 Oct | yes ("not proof of novelty")
+
+008  The DICTO Hexa  (10.5281/zenodo.23483437 [paper 10.5281/zenodo.23376320])
+EXACT-COMPUTED | §1 | the DICTO Jewel keeps the cube and 2/3 of each roof, "volume exactly 12"; 12 thick Penrose rhombi (windows) and 48 triangles | checks (roof 2/3, windows) | no
+OBSERVED | Abstract; §1 | Jewels and stella octangulas fill space (Stella–Jewel Lattice, 3 : 1) | cites DICTO's own earlier record only | no
+EXACT-COMPUTED | Abstract; §2 | the eight Jewels form a cube of edge 4 with 24 roofs, volume 80; overlap 16 | checks-hexa.txt exact volumes | no
+UNCLEAR | Abstract; §2 | "No shear makes eight Jewels meet face to face as a cube" | short sketch ("no symmetric map takes the cube's edges to the Jewels' contact directions") | no
+UNCLEAR | Abstract; §3 | Hexas "mate only window to window" | design-study mating scan; arithmetic not stated | no
+OBSERVED/EXACT-COMPUTED | Abstract; §3 | at FCC spacing 4 the gap is a single solid, the Hexa-Key (volume 48), and Hexas and Hexa-Keys fill space as a 5 : 3 checkerboard | volume 48 checked exactly; the space-filling has no stated check | no
+EXACT-COMPUTED | §4 | splits A and B without overlap; trimmed Jewel volume exactly 8; "every part matches its neighbours face to face" | checks ("every parts view adding up") | no
+EXACT-COMPUTED | §5 | rhombohedral cluster: 36 windows, Hexa-Key sealed inside, volume 688; diamond cluster volume 556 | checks exact volumes | no
+FLOAT | §5 | "every Jewel in exactly two Hexas is impossible"; the diamond network with stellas fills space exactly | design study, "overlap by sampling" | no
+UNCLEAR | §5 | "Nothing turns": no join can be turned and still fit; only a hanging piece turns (180° and one flip) | design-study turning table | no
+OBSERVED | §6 | the Jewel's walls lie 22.24° off every icosahedral two-fold axis | asserted decimal | no
+NEW | Abstract; §6 | a cube of carved dodecahedra, this block of eight, and the Jewel itself were "not found" | web 9 Oct, library 15 Oct | yes ("not proof of novelty")
+
+009  The DICTO Hecatogdoecontahedron  (10.5281/zenodo.23483440 [paper 10.5281/zenodo.23430868])
+EXACT-COMPUTED | §1 | O's 90 corners are exactly the truncated icosahedron's 90 edge midpoints; no corner of H lies inside O or of O inside H | oh_compound.py, exact | no
+EXACT-COMPUTED | Abstract; Table 1 | 182 faces and 182 corners; the core H∩O is the rectified truncated icosahedron (90 corners on the midsphere); the hull is the rhombic enneacontahedron | oh_compound.py; counts exact | no
+UNCLEAR | §1 | the truncated icosahedron's midsphere "touches H's 90 rhombi and triangles" | asserted; presumably from the parent paper's computation | no
+OBSERVED | §2 | rTI and jtI are stations of the golden cycle I ⊂ ... ⊂ I·φ³ | cites DICTO's own Progenitors only | no
+NEW | Abstract; §3 | the H–O compound (the pairing) and its name were "not found" | listed web sources, software libraries, 64 library texts, 17 Oct | yes ("limited to those sources")
+
+010  The DICTO Metaxyhexecontahedron  (10.5281/zenodo.23483446 [paper 10.5281/zenodo.23430864])
+EXACT-COMPUTED | Abstract; §1 Table 1 | 32 corners, 90 edges, 60 congruent isosceles triangles; edge and radius values; insphere distance; "midsphere none"; volume 410/27 + 550√5/81 | hull_family_exact.py, "every face plane and every corner tested exactly" | no
+FLOAT | §2 | "Among the convex icosahedral solids none touches both neighbours" | Vajrayana Table 3 | yes ("float")
+FLOAT | §2 | the triacontahedron "reaches only 0.812 of the way" | decimal | no
+EXACT-COMPUTED | Abstract; §2 | its 12 five-fold corners are the triacontahedron's own; its 20 three-fold corners sit exactly on the face centres of I·φ³ | "checked exactly"; gap_member.py | no
+EXACT-COMPUTED/FLOAT | Abstract; §2 | RT → M is 30 pieces of one kind, M → I·φ³ is 60 pieces of one kind; M takes 0.356 of the step's volume | gap_pieces_exact.py (in another record); decimal | no
+OBSERVED | §2 | its polar (12 regular pentagons, 20 hexagons with sides in ratio (14+9√5)/11) "closes the matching step of the polar-reversed cycle" | metaxy_dual.py named; no result shown | no
+OBSERVED | §3 | 9/φ⁴ "is also the exact gain per round of the tightest progenitor cycle in Progenitors" | cites DICTO's own paper; "note without explanation" | no
+NEW | §4 | this member as a distinguished solid, and the 9/φ⁴ ratio as distinguished, were "not found" | listed web sources, OEIS, libraries, 17 Oct | yes ("limited to those sources")
+
+COUNTS BY KIND (a mixed line such as FLOAT/EXACT-COMPUTED is counted once, under its first kind)
+003: EXACT-COMPUTED 5, FLOAT 1, OBSERVED 1, UNCLEAR 0, NEW 2
+004: EXACT-COMPUTED 0, FLOAT 3 (plus 1 counted under OBSERVED+FLOAT), OBSERVED 5 (including the hand build), UNCLEAR 3, NEW 1
+005: EXACT-COMPUTED 2, FLOAT 4 (the 1 FLOAT (UNCLEAR) line and the 1 FLOAT/EXACT-COMPUTED Dehn line are counted here), OBSERVED 3, UNCLEAR 1, NEW 2
+006: EXACT-COMPUTED 0, FLOAT 1 (plus 1 counted under OBSERVED/FLOAT), OBSERVED 3 (including the history line), UNCLEAR 4, NEW 1
+007: EXACT-COMPUTED 2, FLOAT 3, OBSERVED 4, UNCLEAR 3, NEW 1
+008: EXACT-COMPUTED 4, FLOAT 1, OBSERVED 3, UNCLEAR 3, NEW 1
+009: EXACT-COMPUTED 2, FLOAT 0, OBSERVED 1, UNCLEAR 1, NEW 1
+010: EXACT-COMPUTED 3, FLOAT 2, OBSERVED 2, UNCLEAR 0, NEW 1
+
+Two points to check first:
+- 005 says in its Status (§9) "Proved: the shells, the exact fits and the counts", but the text gives only 6-decimal volume sums and a PSLQ integer-relation search. The two shells and the Dehn non-decomposability therefore have no written proof in this paper.
+- 006 and 007 rest their main claims (the 360° closure, no overlap, exact gap filling) on krp-core check scripts. The papers do not say whether those checks use exact or floating-point arithmetic.
