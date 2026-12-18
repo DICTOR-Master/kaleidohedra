@@ -37,12 +37,28 @@
    "s4_min_norm.py (Theorem 4(c), floating-point search, exact confirmation; 8), s4x_exact_min_norm.py (Theorem 4(c), exact search; 8),"
   ],
   [
+   "Ranks and inflations were computed exactly by Hermite normal forms (s2). For the cubes,",
+   "Ranks and inflations were computed exactly by Hermite normal forms (s2) and are proved in Lean 4 with Mathlib (module GoldenModules, standard axioms only). Writing each coordinate as a + bφ turns the corners of each cut into integer vectors in Z<sup>6</sup>, faithfully since 1 and φ are independent over Q, with multiplication by φ an integer map. Integer certificates checked by the Lean kernel show that six vectors independent over Z span M (<code>Cut.rank_six</code>), that φ<sup>k</sup>M ⊆ M for the k of Table 1 (<code>Cut.inflation</code>), and that no smaller power of φ maps M into itself (<code>Cut.no_smaller</code>), so each k in Table 1 is the smallest. For the cubes,"
+  ],
+  [
+   "a rational number that maps a lattice of rank 6 into itself is an integer. □",
+   "a rational number that maps a lattice of rank 6 into itself is an integer. This argument is proved in Lean too (<code>cube_no_lambda_greater</code>, <code>cube_no_lambda_lesser</code>), using the degree-4 lemmas of the Main Theorem, and so is the rank 6 of the cubes' module (<code>cube_ok</code>). □"
+  ],
+  [
+   "Exact (s2, 16 checks).",
+   "Exact (s2, 16 checks); Lean, module GoldenModules (Theorem 2)."
+  ],
+  [
+   "s4x_exact_min_norm.py (Theorem 4(c), exact search; 8),",
+   "s4x_exact_min_norm.py (Theorem 4(c), exact search; 8), s2L_module_certs.py (Theorem 2, the integer certificates for Lean; 9),"
+  ],
+  [
    "75 checks, all pass.",
-   "83 checks, all pass."
+   "92 checks, all pass. Lean 4 with Mathlib, modules GoldenNumbers and GoldenModules (attached), standard axioms only."
   ]
  ],
  "vline_before": "<p class=\"version\"><b>Version 2 corrects</b>",
- "vline": "<p class=\"version\"><b>Version 3 corrects</b> (18 December 2026) two sentences that said no golden structure “in any dimension” holds the Golden Cut Cubes: the Main Theorem covers golden structures and their sections and shadows defined over Q(√5), and both sentences, with part (c) for E8, now say so. It adds a witness that the distance field of the other golden cuts is not Q, the Lean proofs that Q(√2, √5) and the depths of the cubes have degree 4, and an exact rerun of the search in Theorem 4(c), which confirms every value; the header now carries the version number. No result changes.</p>\n",
+ "vline": "<p class=\"version\"><b>Version 3 corrects</b> (18 December 2026) two sentences that said no golden structure “in any dimension” holds the Golden Cut Cubes: the Main Theorem covers golden structures and their sections and shadows defined over Q(√5), and both sentences, with part (c) for E8, now say so. It adds a witness that the distance field of the other golden cuts is not Q, Lean proofs that Q(√2, √5) and the depths of the cubes have degree 4 and of all of Theorem 2 (rank 6, the inflations φ³ and φ⁶ with no smaller power, and the cubes’ “no λ other than an integer”), and an exact rerun of the search in Theorem 4(c), which confirms every value; the header now carries the version number. No result changes.</p>\n",
  "box_after": "Computation, proofs, exact checks and drafting with Claude (Anthropic).</div>",
- "box": "DRAFT of Version 3 (18 December 2026), corrections from the claims sweep of the released papers: (1) the hook and the conclusion said no golden structure “in any dimension” holds the Golden Cut Cubes; the Main Theorem covers structures, sections and shadows defined over Q(√5), and both sentences are restricted to that; (2) Main Theorem (c) now names the Q(√5) condition for the sections of E8; (3) the proof of (a) now shows that the distance field of the other eight cuts is not Q (the golden ratio of their face sides); (4) new: Lean proofs (module GoldenNumbers, standard axioms only, attached at release) that Q(√2, √5) has degree 4 and that both cube depths have the minimal polynomial z⁴ − 8z³ + 4z − 1; (5) Theorem 4(c) rerun exactly (s4x): the norms 2, 3, 4, 5 and 15 are the true minima, 44 the shortest in the box, as printed; (6) the header said “version 1”; it now says Version 3. The ranks and inflations of Theorem 2 and the enumeration of Theorem 4(a), (b) stay exact computation. DICTO's read ok releases it as a new version of the same record."
+ "box": "DRAFT of Version 3 (18 December 2026), corrections from the claims sweep of the released papers: (1) the hook and the conclusion said no golden structure “in any dimension” holds the Golden Cut Cubes; the Main Theorem covers structures, sections and shadows defined over Q(√5), and both sentences are restricted to that; (2) Main Theorem (c) now names the Q(√5) condition for the sections of E8; (3) the proof of (a) now shows that the distance field of the other eight cuts is not Q (the golden ratio of their face sides); (4) new: Lean proofs (module GoldenNumbers, standard axioms only, attached at release) that Q(√2, √5) has degree 4 and that both cube depths have the minimal polynomial z⁴ − 8z³ + 4z − 1; (5) Theorem 4(c) rerun exactly (s4x): the norms 2, 3, 4, 5 and 15 are the true minima, 44 the shortest in the box, as printed; (6) the header said “version 1”; it now says Version 3. (7) new since your first read: all of Theorem 2 in Lean (module GoldenModules, standard axioms only, attached): rank 6 of the ten corner modules, φ³ (dodecahedron, icosahedron, octahedron) and φ⁶ (tetrahedron) map them into themselves and no smaller power does, and for both cubes no real λ other than an integer does; two controls (φ³ for the tetrahedron, a corrupted basis) fail as they must. The listing of Theorem 4(a), (b) (454 orbits, 38 values of μ) stays exact computation; its conclusion for the cubes follows from the Lean degree-4 lemmas. DICTO's read ok releases it as a new version of the same record."
 }
