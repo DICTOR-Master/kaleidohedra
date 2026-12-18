@@ -154,15 +154,17 @@ theorem t13T2_apply (z : Space) : t13T2 z = !₂[z 1, -z 0 - z 1, z 2] := by
   ext i; fin_cases i <;> simp [t13T2, affR_coord, t13R2] <;> ring
 
 /-- the turn by 120 degrees about the z-axis, in space -/
-def t13S1 : Fin 3 → Fin 3 → ℝ := ![![-1/2, -(√3/2), 0], ![√3/2, -1/2, 0], ![0, 0, 1]]
-def t13S2 : Fin 3 → Fin 3 → ℝ := ![![-1/2, √3/2, 0], ![-(√3/2), -1/2, 0], ![0, 0, 1]]
+noncomputable def t13S1 : Fin 3 → Fin 3 → ℝ := ![![-1/2, -(√3/2), 0], ![√3/2, -1/2, 0], ![0, 0, 1]]
+noncomputable def t13S2 : Fin 3 → Fin 3 → ℝ := ![![-1/2, √3/2, 0], ![-(√3/2), -1/2, 0], ![0, 0, 1]]
 
 theorem t13S1_ortho : OrthoR t13S1 := by
   have h3 : √3 * √3 = 3 := Real.mul_self_sqrt (by norm_num)
-  simp only [OrthoR, t13S1]; norm_num; refine ⟨?_, ?_⟩ <;> nlinarith [h3]
+  simp only [OrthoR, t13S1, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.head_cons, Matrix.tail_cons]
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> first | ring1 | linear_combination (1/4 : ℝ) * h3
 theorem t13S2_ortho : OrthoR t13S2 := by
   have h3 : √3 * √3 = 3 := Real.mul_self_sqrt (by norm_num)
-  simp only [OrthoR, t13S2]; norm_num; refine ⟨?_, ?_⟩ <;> nlinarith [h3]
+  simp only [OrthoR, t13S2, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.head_cons, Matrix.tail_cons]
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> first | ring1 | linear_combination (1/4 : ℝ) * h3
 theorem t13I_ortho : OrthoR t13I := by simp only [OrthoR, t13I]; norm_num
 
 noncomputable def t13tau' : Fin 3 → Space ≃ᵃ[ℝ] Space := ![t13T0, t13T1, t13T2]
@@ -170,10 +172,10 @@ noncomputable def t13tau : Fin 3 → Space ≃ᵃⁱ[ℝ] Space :=
   ![isoR t13I t13I_ortho 0, isoR t13S1 t13S1_ortho 0, isoR t13S2 t13S2_ortho 0]
 
 theorem t13_conj : ∀ j z, t13tau j (hexF z) = hexF (t13tau' j z) := by
-  have h3 : √3 * √3 = 3 := Real.mul_self_sqrt (by norm_num)
+  have h3' : √3 ^ 2 = 3 := Real.sq_sqrt (by norm_num)
   intro j z
   fin_cases j <;> (ext i; fin_cases i <;> simp [t13tau, t13tau', isoR_coord, t13I, t13S1, t13S2, hexF_apply, t13T0_apply,
-    t13T1_apply, t13T2_apply] <;> ring_nf <;> nlinarith [h3])
+    t13T1_apply, t13T2_apply] <;> ring_nf <;> (try simp only [h3']) <;> (try ring))
 
 set_option maxHeartbeats 4000000 in
 theorem t13_sub : ∀ j, t13tau' j '' c13 ⊆ c13 := by

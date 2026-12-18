@@ -490,3 +490,8 @@ turned over), checked exactly in exact_ix.py. Eighteen Part IV symbols in Lean.
   down piece (real half-turn (x,y,z) -> (-1-x, y, 2-z), frame [[-1,-1,0],[0,1,0],[0,0,-1]]); frame lattice (1,1,0), (-1,2,0),
   (-1,0,2) = real (3/2, sqrt3/2, 0), (0, sqrt3, 0), (-1, 0, 2); 88 near pairs; 25-tetrahedron fan. goldberg13III_fillsSpace and
   goldberg13III_eq (the corners in space, with sqrt3), standard axioms.
+- LEAN 23 (18 Dec, FINAL ok): GoldbergRevisited/P4Cell13Third.lean (scripts/gen_xiv.py, results/gen_xiv_2026-12-18.txt). 8-XIV =
+  13-III (P4Cell13) cut by the half-planes from its 3-fold axis at 90 and 210 degrees (through corners of the flat hexagon):
+  F8 E16 1052-28 (the 30-degree choice gives it too; CONTROL 0 degrees, a corner of the triangle, gives F9 E19). Cut in the
+  triangular frame (120-degree turn (u, v, z) -> (-u - v, u, z)); fillsSpace_frame_inter_of_cover (in this module) moves the split
+  into space, where it is the turn by 120 degrees about the z-axis (√3 entries, OrthoR and the frame match proved). Standard axioms.

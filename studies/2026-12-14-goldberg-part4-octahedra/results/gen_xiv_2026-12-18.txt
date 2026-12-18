@@ -1,0 +1,8 @@
+FINAL ok
+half-planes at 30 deg (frame direction (Fraction(1, 1), Fraction(1, 1))): F8 E16 1052-28, volume a third: True
+half-planes at 90 deg (frame direction (Fraction(-1, 1), Fraction(2, 1))): F8 E16 1052-28, volume a third: True
+half-planes at 0 (control) deg (frame direction (Fraction(1, 1), Fraction(0, 1))): F9 E19 100305-10(11), volume a third: True
+sign cells -> wedge {(1, 1, 1): 0, (1, 1, -1): 1, (1, -1, 1): 0, (1, -1, -1): 0, (-1, 1, 1): 2, (-1, 1, -1): 1, (-1, -1, 1): 2, (-1, -1, -1): 0}
+picked 90 F8 E16 1052-28 | control F9 E19 100305-10(11)
+written P4Cell13Third.lean, 257 lines
+FINAL ok
