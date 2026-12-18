@@ -1,0 +1,228 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OEIS Worksheet: PILOT diamond cell contacts</title>
+<meta name="claude:search" content="A copy-and-paste worksheet for one proposed OEIS sequence, the face-contact counts of the Voronoi cells of the diamond structure. Each field of the OEIS submission form has ready texts with Copy buttons and a box to write in; model entries are shown at the end. Single-column form, plain and quiet.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+/* Layout: one column in OEIS form order; each field: what it is, paste-ready choices, your box. */
+:root{--bg:#f6f7f9;--panel:#fff;--fg:#1d232b;--muted:#5a6573;--line:#d9dee5;--accent:#2f5d8a;--code:#eef1f5;--ok:#2e7d4f;--req:#a3461f;--note:#fbf6e8;
+--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#13171c;--panel:#1b2128;--fg:#e4e8ee;--muted:#9aa5b2;--line:#2c343e;--accent:#8db7e0;--code:#222a33;--ok:#6cc08f;--req:#e59a74;--note:#2a2618;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#13171c;--panel:#1b2128;--fg:#e4e8ee;--muted:#9aa5b2;--line:#2c343e;--accent:#8db7e0;--code:#222a33;--ok:#6cc08f;--req:#e59a74;--note:#2a2618;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--sans);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1{font-size:1.5rem;margin:0;text-wrap:balance}h2{font-size:1.1rem;margin:10px 0 0;color:var(--accent)}p{margin:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.lab{font-weight:600;font-size:1.05rem}
+.tag{font:600 .72rem var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;border:1px solid}
+.tag.r{color:var(--req);border-color:var(--req)}.tag.o{color:var(--muted);border-color:var(--line)}
+.what{color:var(--muted)}
+.sub{font:600 .78rem var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.opt{display:flex;gap:8px;align-items:flex-start}
+.n{font:600 .8rem var(--sans);color:var(--muted);padding-top:9px;min-width:1.4em}
+pre{flex:1;min-width:0;margin:0;background:var(--code);border-radius:6px;padding:8px 10px;font:.86rem/1.5 var(--mono);white-space:pre-wrap;word-break:break-word}
+.bg{background:var(--note);border-radius:6px;padding:8px 10px}
+textarea{width:100%;box-sizing:border-box;min-height:3.4em;font:.9rem/1.5 var(--mono);color:var(--fg);background:var(--bg);border:1px dashed var(--line);border-radius:6px;padding:8px}
+button{font:600 .8rem var(--sans);color:var(--accent);background:none;border:1px solid var(--accent);border-radius:6px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+button.ok{color:var(--ok);border-color:var(--ok)}button:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px}summary{cursor:pointer;font-weight:600}
+.status{border-left:3px solid var(--accent);padding-left:12px}
+</style>
+
+<main>
+<header style="display:flex;flex-direction:column;gap:8px">
+<h1>OEIS worksheet (PILOT): Coordination sequence for the Voronoi cells of the diamond structure</h1>
+<p class="status">PILOT, 18 December 2026; not for submitting yet. Terms checked three independent ways (exact Voronoi cells to n = 10; the cell-contact rule to n = 200; the program below to n = 30); closed form and g.f. checked to n = 200 against the rule; OEIS searched 18 Dec 2026 for the terms: not found. No A-number yet.</p>
+<p><b>Before submitting:</b> the rule paper is released with its DOI (for the Links line); a place is free among your 3 open submissions; the OEIS is searched again for the terms.</p>
+<p>How to use it: the fields are in the same order as the OEIS submission form. Each field says what it is and whether it is <b>required</b> or <b>optional</b>. Under <b>Ready to paste</b> are complete texts: choose one and press Copy. The box at the bottom of each field is yours to write in. At the end, <b>Copy my entry</b> collects what you wrote.</p>
+</header>
+
+<div class="card"><div class="top"><span class="lab">Name</span><span class="tag r">required</span></div><p class="what">A one-line title.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>Coordination sequence for the Voronoi cells of the diamond structure, two cells being adjacent when they share a face.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>Number of Voronoi cells of the diamond structure reached from a given cell in n steps across shared faces.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-name" data-label="Name" aria-label="Your Name" placeholder="Your name (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Data</span><span class="tag r">required</span></div><p class="what">n = 0..41, 257 characters with &quot;, &quot; (limit about 260).</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>1,16,66,156,286,456,666,916,1206,1536,1906,2316,2766,3256,3786,4356,4966,5616,6306,7036,7806,8616,9466,10356,11286,12256,13266,14316,15406,16536,17706,18916,20166,21456,22786,24156,25566,27016,28506,30036,31606,33216</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-data" data-label="Data" aria-label="Your Data" placeholder="Your data (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Offset</span><span class="tag r">required</span></div><p class="what">The index of the first term, then the position of the first term &gt; 1.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>0,2</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-offset" data-label="Offset" aria-label="Your Offset" placeholder="Your offset (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Comments</span><span class="tag o">optional</span></div><p class="what">Yours to write (OEIS policy). The facts to choose from are below; the model entries at the end show the style.</p>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">For you to write in your own words (OEIS policy: no AI-written comment text). Facts, each checked: (1) The Voronoi cell of an atom of diamond (the region nearer to it than to any other atom) is a 16-faced solid, the triakis truncated tetrahedron: 4 hexagons facing its 4 bonded atoms and 12 triangles facing its 12 next-nearest atoms. (2) These cells fill space; a(n) is the number of cells first reached after n steps from a cell to a neighbour across a shared face. Equivalently: the atoms of diamond joined to their first and second neighbours. (3) The bonds alone give A008253 (1, 4, 12, 24, ...). (4) For lonsdaleite the same count begins 1, 11, 41, 95, 173 (not in the OEIS, possible later entry). (5) Atoms of different stackings that have the same bond counts get different cell counts: the three atoms that share A403005 (the hexagonal atoms of 4H, the middle cubic atoms of 8H, and one more) begin 1, 13, 51, ...; 1, 16, 63, 142, 263, ...; 1, 16, 63, 142, 254, .... (6) Conway and Sloane (1997, section 5) asked for the coordination sequences of such Voronoi graphs. (7) Terms checked three ways: exact Voronoi cells to n = 10, the cell-contact rule of the paper (Theorem 4, proved in Lean) to n = 200, and the program below to n = 30.</p>
+<textarea id="f-comments" data-label="Comments" aria-label="Your Comments" placeholder="Your comments (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">References</span><span class="tag o">optional</span></div><p class="what">None needed: the works are links.</p>
+<textarea id="f-references" data-label="References" aria-label="Your References" placeholder="Your references (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Links</span><span class="tag o">optional</span></div><p class="what">Added when the rule paper has its DICTO DOI (it states the cell-contact rule that gives these terms). Until then leave empty.</p>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">Planned line, in the form of your other entries: DICTO, &lt;a href=&quot;https://doi.org/10.5281/zenodo.???&quot;&gt;The Hagg Sum: A Counting Rule for ...&lt;/a&gt;, Zenodo (2026). Conway and Sloane 1997 may also go in (they ask for these sequences, section 5).</p>
+<textarea id="f-links" data-label="Links" aria-label="Your Links" placeholder="Your links (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Formula</span><span class="tag o">optional</span></div><p class="what">Empirical: agrees with the rule to n = 200, not proved in a paper. Choose one, or both on two lines.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>Empirical: a(n) = 20*n^2 - 10*n + 6 for n &gt;= 1.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>Empirical g.f.: (1 + 13*x + 21*x^2 + 5*x^3)/(1 - x)^3.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-formula" data-label="Formula" aria-label="Your Formula" placeholder="Your formula (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Example</span><span class="tag o">optional</span></div><p class="what">Optional; one simple case.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>a(1) = 16: the Voronoi cell of an atom of diamond has 16 faces, 4 hexagons shared with the cells of its 4 bonded neighbours and 12 triangles shared with those of its 12 next-nearest neighbours.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>a(1) = 4 + 12 = 16: the 4 bonded atoms (across the hexagonal faces of the cell) and the 12 next-nearest atoms (across the triangular faces).</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-example" data-label="Example" aria-label="Your Example" placeholder="Your example (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Program</span><span class="tag o">optional</span></div><p class="what">Prints the Data. Read the line-by-line note before submitting (OEIS policy: you must understand the program).</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>(Python)
+def cellcontacts(N):
+    fcc = [(a, b, 0) for a in (2, -2) for b in (2, -2)]
+    fcc = list({p for (a, b, c) in fcc for p in ((a, b, c), (a, c, b), (c, a, b))})
+    bonds = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]
+    def nbrs(p):
+        s = 1 if p[0] % 2 == 0 else -1
+        return [tuple(p[i] + v[i] for i in range(3)) for v in fcc] + [tuple(p[i] + s * v[i] for i in range(3)) for v in bonds]
+    seen = {(0, 0, 0)}; shell = [(0, 0, 0)]; out = [1]
+    for _ in range(N):
+        new = []
+        for p in shell:
+            for q in nbrs(p):
+                if q not in seen: seen.add(q); new.append(q)
+        shell = new; out.append(len(new))
+    return out
+print(cellcontacts(41))</pre><button type="button" class="cp">Copy</button></div>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">Line by line: the atoms of diamond are taken as integer points (x, y, z); fcc lists the 12 moves (+-2, +-2, 0) in every order, which reach the 12 next-nearest atoms (across the 12 triangular faces of the cell); bonds lists the 4 moves to the bonded atoms (across the 4 hexagons), taken with + from atoms with even coordinates and with - from atoms with odd ones; then the cells are visited shell by shell (breadth-first) and out[n] is the number of new cells in shell n. Printed output = the Data above (checked 18 Dec: program = rule to n = 30).</p>
+<textarea id="f-program" data-label="Program" aria-label="Your Program" placeholder="Your program (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Crossrefs</span><span class="tag o">optional</span></div><p class="what">Choose one.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>Cf. A005901, A008253, A008264.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>Cf. A008253 (the same atoms joined by bonds only), A005901, A008264.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-xref" data-label="Crossrefs" aria-label="Your Crossrefs" placeholder="Your crossrefs (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Keywords</span><span class="tag r">required</span></div><p class="what">Required.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>nonn,easy</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>nonn</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-keyword" data-label="Keywords" aria-label="Your Keywords" placeholder="Your keywords (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Your whole entry</span><button type="button" id="all">Copy my entry</button></div><p class="what">Copies every field you filled in, labelled, in form order. Paste it back to me and I check it field by field.</p></div>
+<h2>Model entries to look at</h2><p class="what">Existing entries of the same kind, in full as the OEIS shows them. The letters mean: %N name, %S data, %F formula, %H links, %o program, %Y crossrefs, %K keywords, %O offset.</p>
+<details><summary>A005901: f.c.c.: its Voronoi cells (rhombic dodecahedra) sharing faces give the f.c.c. net itself; how a closed form and g.f. are given.</summary><pre style="margin-top:8px">%I A005901 M4834 #138 Dec 16 2026 16:37:35
+%S A005901 1,12,42,92,162,252,362,492,642,812,1002,1212,1442,1692,1962,2252,
+%T A005901 2562,2892,3242,3612,4002,4412,4842,5292,5762,6252,6762,7292,7842,
+%U A005901 8412,9002,9612,10242,10892,11562,12252,12962,13692,14442,15212,16002,16812,17642,18492,19362
+%N A005901 Number of points on surface of cuboctahedron (or icosahedron): a(0) = 1; for n &gt; 0, a(n) = 10n^2 + 2. Also coordination sequence for f.c.c. or A_3 or D_3 lattice.
+%C A005901 Sequence found by reading the segment (1, 12) together with the line from 12, in the direction 12, 42, ..., in the square spiral whose vertices are the generalized heptagonal numbers A085787. - _Omar E. Pol_, Jul 18 2012
+%C A005901 For n &gt;= 1, a(n) is also the number of surface points of a pentagonal prism whose two pentagonal faces are each divided into five triangles by joining their vertices to their centers. Each edge of the resulting subdivision is divided into n equal segments, forming triangular and rectangular grids on the faces. There are 12 vertices, 25*(n-1) interior points on edges and 5*(n-1)*(n-2) + 5*(n-1)^2 interior points on faces. Thus a(n) = 12 + 25*(n-1) + 5*(n-1)*(n-2) + 5*(n-1)^2 = 10*n^2 + 2. See link for an interactive illustration. - _Peter M. Chema_, Dec 04 2026
+%D A005901 H. S. M. Coxeter, &quot;Polyhedral numbers,&quot; in R. S. Cohen et al., editors, For Dirk Struik. Reidel, Dordrecht, 1974, pp. 25-35.
+%D A005901 Elena Deza and Michel Marie Deza, Figurate numbers, World Scientific Publishing (2012), page 134.
+%D A005901 Gmelin Handbook of Inorg. and Organomet. Chem., 8th Ed., 1994, TYPIX search code (225) cF4
+%D A005901 Robert W. Marks and R. Buckminster Fuller, The Dymaxion World of Buckminster Fuller. Anchor, NY, 1973, p. 46.
+%D A005901 Sidney Rosen, Wizard of the Dome: R. Buckminster Fuller: Designer for the Future. Little, Brown, Boston, 1969, p. 109.
+%D A005901 N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).
+%H A005901 T. D. Noe, &lt;a href=&quot;/A005901/b005901.txt&quot;&gt;Table of n, a(n) for n = 0..1000&lt;/a&gt;
+%H A005901 Michael Baake, Uwe Grimm, &lt;a href=&quot;https://arxiv.org/abs/cond-mat/9706122&quot;&gt;Coordination sequences for root lattices and related graphs&lt;/a&gt;, arXiv:cond-mat/9706122 [cond-mat.stat-mech], 1997; Zeit. f. Kristallographie, 212 (1997), 253-256.
+%H A005901 Roland Bacher, Pierre de la Harpe, and Boris Venkov, &lt;a href=&quot;https://doi.org/10.1016/S0764-4442(97)83542-2&quot;&gt;Séries de croissance et séries d&#x27;Ehrhart associées aux réseaux de racines&lt;/a&gt;, C. R. Acad. Sci. Paris, 325 (Series 1) (1997), 1137-1142.
+%H A005901 Peter M. Chema, &lt;a href=&quot;https://petermchema.github.io/polyhedral-surface-explorer-ii/&quot;&gt;Three Polyhedra, One Sequence II: Interactive Surface-Point Explorer&lt;/a&gt; (cuboctahedron, icosahedron and pentagonal prism).
+%H A005901 J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (&lt;a href=&quot;https://neilsloane.com/doc/Me220.pdf&quot;&gt;pdf&lt;/a&gt;).
+%H A005901 Ralf W. Grosse-Kunstleve, &lt;a href=&quot;/A005897/a005897.html&quot;&gt;Coordination Sequences and Encyclopedia of Integer Sequences&lt;/a&gt;, 1996.
+%H A005901 Ralf W. Grosse-Kunstleve, G. O. Brunner and N. J. A. Sloane, &lt;a href=&quot;https://neilsloane.com/doc/ac96cs/&quot;&gt;Algebraic Description of Coordination Sequences and Exact Topological Densities for Zeolites&lt;/a&gt;, Acta Cryst., A52 (1996), pp. &lt;a href=&quot;https://doi.org/10.1107/S0108767396007519&quot;&gt;879-889&lt;/a&gt;.
+%H A005901 Branko Grünbaum, &lt;a href=&quot;https://faculty.washington.edu/moishe/branko/BG199.Uniform%20Tilings%20of%203-Space.pdf&quot;&gt;Uniform tilings of 3-space&lt;/a&gt;, Geombinatorics, 4 (1994), 49-56. See tiling #1.
+%H A005901 Gabriele Nebe and N. J. A. Sloane, &lt;a href=&quot;https://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/D3.html&quot;&gt;Home page for this lattice&lt;/a&gt;.
+%H A005901 M. O&#x27;Keeffe, &lt;a href=&quot;https://doi.org/10.1524/zkri.1995.210.12.905&quot;&gt;Coordination sequences for lattices&lt;/a&gt;, Zeit. f. Krist., 210 (1995), 905-908.
+%H A005901 M. O&#x27;Keeffe, &lt;a href=&quot;/A008527/a008527.pdf&quot;&gt;Coordination sequences for lattices&lt;/a&gt;, Zeit. f. Krist., 210 (1995), 905-908. [Annotated scanned copy]
+%H A005901 Simon Plouffe, &lt;a href=&quot;https://arxiv.org/abs/0911.4975&quot;&gt;Approximations de séries génératrices et quelques conjectures&lt;/a&gt;, Dissertation, Université du Québec à Montréal, 1992; arXiv:0911.4975 [math.NT], 2009.
+%H A005901 Simon Plouffe, &lt;a href=&quot;/A000051/a000051_2.pdf&quot;&gt;1031 Generating Functions&lt;/a&gt;, Appendix to Thesis, Montreal, 1992.
+%H A005901 Reticular Chemistry Structure Resource (RCSR), &lt;a href=&quot;http://rcsr.net/nets/fcu&quot;&gt;The fcu tiling (or net)&lt;/a&gt;.
+%H A005901 N. J. A. Sloane, &lt;a href=&quot;/A000292/a000292a.jpg&quot;&gt;A portion of the f.c.c. lattice packing&lt;/a&gt;.
+%H A005901 Boon K. Teo and N. J. A. Sloane, &lt;a href=&quot;https://doi.org/10.1021/ic00220a025&quot;&gt;Magic numbers in polygonal and polyhedral clusters&lt;/a&gt;, Inorgan. Chem. 24 (1985), 4545-4558.
+%H A005901 Kirby Urner, &lt;a href=&quot;https://www.grunch.net/synergetics/virus.html&quot;&gt;Microarchitecture of the Virus&lt;/a&gt;.
+%H A005901 R. Vaughan and N. J. A. Sloane, &lt;a href=&quot;/A005901/a005901.pdf&quot;&gt;Correspondence, 1975&lt;/a&gt;.
+%H A005901 Wikipedia, &lt;a href=&quot;https://en.wikipedia.org/wiki/Cuboctahedron&quot;&gt;Cuboctahedron&lt;/a&gt;.
+%H A005901 &lt;a href=&quot;/index/Fa#fcc&quot;&gt;Index entries for sequences related to f.c.c. lattice&lt;/a&gt;.
+%H A005901 &lt;a href=&quot;/index/Rec#order_03&quot;&gt;Index entries for linear recurrences with constant coefficients&lt;/a&gt;, signature (3,-3,1).
+%F A005901 G.f.: (1+x)*(1+8*x+x^2)/(1-x)^3. - _Simon Plouffe_ in his 1992 dissertation
+%F A005901 G.f. for coordination sequence for A_n lattice is (1-z)^(-n) * Sum_{i=0..n} binomial(n, i)^2*z^i. [Bacher et al.]
+%F A005901 a(n+1) = A027599(n+2) + A092277(n+1) - _Creighton Dement_, Feb 11 2005
+%F A005901 a(n) = 2 + A033583(n), n &gt;= 1. - _Omar E. Pol_, Jul 18 2012
+%F A005901 a(n) = 12 + 24*(n-1) + 8*A000217(n-2) + 6*A000290(n-1). The properties of the cuboctahedron, namely, its number of vertices (12), edges (24), and faces as well as face-type (8 triangles and 6 squares), are involved in this formula. - _Peter M. Chema_, Mar 26 2017
+%F A005901 a(n) = A062786(n) + A062786(n+1). - _R. J. Mathar_, Feb 28 2018
+%F A005901 E.g.f.: -1 + 2*(1 + 5*x + 5*x^2)*exp(x). - _G. C. Greubel_, May 25 2023
+%F A005901 Sum_{n&gt;=0} 1/a(n) = 3/4 + Pi*sqrt(5)*coth(Pi/sqrt(5))/20 = 1.14624... - _R. J. Mathar_, Apr 27 2024
+%F A005901 Sum_{n&gt;=0} (-1)^n/a(n) = 3/4 - Pi*sqrt(5)*cosech(Pi/sqrt(5))/20. - _Amiram Eldar_, Nov 01 2025
+%t A005901 Join[{1},10*Range[40]^2+2] (* _Harvey P. Dale_, May 28 2014 *)
+%t A005901 (* Alternative: *)
+%t A005901 Join[{1},LinearRecurrence[{3,-3,1},{12,42,92},40]] (* _Harvey P. Dale_, May 28 2014 *)
+%o A005901 (PARI) a(n)=if(n&lt;0,0,10*n^2+1+(n&gt;0))
+%o A005901 (Magma) [n eq 0 select 1 else 2*(5*n^2+1): n in [0..55]]; // _G. C. Greubel_, May 25 2023
+%o A005901 (SageMath) [2*(5*n^2 + 1)-int(n==0) for n in range(56)] # _G. C. Greubel_, May 25 2023
+%Y A005901 Cf. A000217, A000290, A004015, A027599.
+%Y A005901 Cf. A033583, A062786, A092277, A206399.
+%Y A005901 Cf. A005914.
+%Y A005901 Partial sums give A005902.
+%Y A005901 The 28 uniform 3D tilings: cab: A299266, A299267; crs: A299268, A299269; fcu: A005901, A005902; fee: A299259, A299265; flu-e: A299272, A299273; fst: A299258, A299264; hal: A299274, A299275; hcp: A007899, A007202; hex: A005897, A005898; kag: A299256, A299262; lta: A008137, A299276; pcu: A005899, A001845; pcu-i: A299277, A299278; reo: A299279, A299280; reo-e: A299281, A299282; rho: A008137, A299276; sod: A005893, A005894; sve: A299255, A299261; svh: A299283, A299284; svj: A299254, A299260; svk: A010001, A063489; tca: A299285, A299286; tcd: A299287, A299288; tfs: A005899, A001845; tsi: A299289, A299290; ttw: A299257, A299263; ubt: A299291, A299292; bnn: A007899, A007202. See the Proserpio link in A299266 for overview.
+%K A005901 nonn,easy,nice,changed
+%O A005901 0,2
+%A A005901 _N. J. A. Sloane_, R. Vaughan</pre><p><a href="https://oeis.org/A005901" target="_blank" rel="noopener">Open A005901 on the OEIS</a></p></details>
+<details><summary>A008253: diamond counted by bonds only: the same atoms, the other way of joining them.</summary><pre style="margin-top:8px">%I A008253 #36 May 31 2022 11:37:57
+%S A008253 1,4,12,24,42,64,92,124,162,204,252,304,362,424,492,564,642,724,812,
+%T A008253 904,1002,1104,1212,1324,1442,1564,1692,1824,1962,2104,2252,2404,2562,
+%U A008253 2724,2892,3064,3242,3424,3612,3804,4002,4204,4412,4624,4842,5064,5292,5524
+%N A008253 Coordination sequence for diamond.
+%D A008253 Inorganic Crystal Structure Database: Collection Code 9327.
+%H A008253 N. J. A. Sloane, &lt;a href=&quot;/A008253/b008253.txt&quot;&gt;Table of n, a(n) for n = 0..1000&lt;/a&gt;
+%H A008253 J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (&lt;a href=&quot;http://neilsloane.com/doc/Me220.pdf&quot;&gt;pdf&lt;/a&gt;).
+%H A008253 R. W. Grosse-Kunstleve, G. O. Brunner and N. J. A. Sloane, &lt;a href=&quot;http://neilsloane.com/doc/ac96cs/&quot;&gt;Algebraic Description of Coordination Sequences and Exact Topological Densities for Zeolites&lt;/a&gt;, Acta Cryst., A52 (1996), pp. 879-889.
+%H A008253 Sean A. Irvine, &lt;a href=&quot;/A008000/a008000_1.pdf&quot;&gt;Generating Functions for Coordination Sequences of Zeolites, after Grosse-Kunstleve, Brunner, and Sloane&lt;/a&gt;
+%H A008253 M. O&#x27;Keeffe, M. A. Peskov, S. J. Ramsden, and O. M. Yaghi, &lt;a href=&quot;https://dx.doi.org/10.1021/ar800124u&quot;&gt;The reticular chemistry structure resource (RCSR) database of, and symbols for, crystal nets&lt;/a&gt;, Accounts of Chemical Research, (2008), 1782-1789. See p. 1786.
+%H A008253 &lt;a href=&quot;/index/Rec#order_04&quot;&gt;Index entries for linear recurrences with constant coefficients&lt;/a&gt;, signature (2,0,-2,1).
+%F A008253 G.f.: (1 + 2*x + 4*x^2 + 2*x^3 + x^4) / ((1 - x)^3*(1 + x)).
+%F A008253 a(2*m) = 10*m^2+2, a(2*m+1) = 10*m^2+10*m+4 (_N. J. A. Sloane_).
+%F A008253 Apart from first term, first differences of A007904(n). - _Alexander Adamchuk_, May 23 2006
+%F A008253 a(n) = 2* ( 2 + Sum_{k=1..n-1} floor((5*k+3)/2) ). - _Alexander Adamchuk_, May 23 2006
+%F A008253 From _Colin Barker_, Mar 21 2017: (Start)
+%F A008253 a(n) = (5*n^2 + 4)/2 for n&gt;0 and even.
+%F A008253 a(n) = (5*n^2 + 3)/2 for n odd.
+%F A008253 a(n) = 2*a(n-1) - 2*a(n-3) + a(n-4) for n&gt;4.
+%F A008253 (End)
+%t A008253 {1}~Join~Table[2 (2 + Sum[Floor[(5 k + 3)/2], {k, n - 1}]), {n, 50}] (* _Alexander Adamchuk_, May 23 2006, edited by _Michael De Vlieger_, May 31 2022 *)
+%o A008253 (PARI) Vec((1 + 2*x + 4*x^2 + 2*x^3 + x^4) / ((1 - x)^3*(1 + x)) + O(x^60)) \\ _Colin Barker_, Mar 21 2017
+%Y A008253 Cf. A007904, A047209.
+%K A008253 nonn,easy
+%O A008253 0,2
+%A A008253 _N. J. A. Sloane_, _Ralf W. Grosse-Kunstleve_</pre><p><a href="https://oeis.org/A008253" target="_blank" rel="noopener">Open A008253 on the OEIS</a></p></details>
+<details><summary>A008264: lonsdaleite: how a coordination sequence of a stacking is named and cross-referenced.</summary><pre style="margin-top:8px">%I A008264 #84 Nov 24 2026 09:22:17
+%S A008264 1,4,12,25,44,67,96,130,170,214,264,319,380,445,516,592,674,760,852,
+%T A008264 949,1052,1159,1272,1390,1514,1642,1776,1915,2060,2209,2364,2524,2690,
+%U A008264 2860,3036,3217,3404,3595,3792,3994,4202,4414,4632,4855,5084,5317,5556,5800
+%N A008264 Coordination sequence for tridymite, lonsdaleite, and wurtzite.
+%C A008264 Empirically also the coordination sequence of every atom of the cubic bilayers of the 4H polytype (stacking ABAC, the network of 4H-SiC with all atoms alike); checked for n &lt;= 100. - _James Baker_, Nov 16 2026
+%D A008264 Inorganic Crystal Structure Database: Collection Code 29343
+%D A008264 Michael O&#x27;Keeffe, Topological and geometrical characterization of sites in silicon carbide polytypes, Chemistry of Materials 3 (2) (1991), 332-335. (Eq. (2) gives an empirical formula for a(n). - _N. J. A. Sloane_, Apr 07 2018)
+%H A008264 Vincenzo Librandi, &lt;a href=&quot;/A008264/b008264.txt&quot;&gt;Table of n, a(n) for n = 0..1000&lt;/a&gt;
+%H A008264 DICTO, &lt;a href=&quot;https://doi.org/10.5281/zenodo.24037664&quot;&gt;Every Site Hears the Same: the Loop Equality Is a Theorem&lt;/a&gt;, Zenodo (2026); the 4H network (stacking ABAC) is defined in Section 1.
+%H A008264 M. L. Glasser, &lt;a href=&quot;https://doi.org/10.1016/0022-3697(59)90080-0&quot;&gt;Symmetry properties of the wurtzite structure&lt;/a&gt;, Journal of Physics and Chemistry of Solids, 10(2-3) (1959), 229-241.
+%H A008264 Ralf W. Grosse-Kunstleve, &lt;a href=&quot;/A005897/a005897.html&quot;&gt;Zeolites, Frameworks, Coordination Sequences and Encyclopedia of Integer Sequences&lt;/a&gt;, 1996.
+%H A008264 Ralf W. Grosse-Kunstleve, G. O. Brunner and N. J. A. Sloane, &lt;a href=&quot;https://neilsloane.com/doc/ac96cs/&quot;&gt;Algebraic Description of Coordination Sequences and Exact Topological Densities for Zeolites&lt;/a&gt;, Acta Cryst., A52 (1996), 879-889.
+%H A008264 Sean A. Irvine, &lt;a href=&quot;/A008000/a008000_1.pdf&quot;&gt;Generating Functions for Coordination Sequences of Zeolites, after Grosse-Kunstleve, Brunner, and Sloane&lt;/a&gt;.
+%H A008264 Michael O&#x27;Keeffe, &lt;a href=&quot;https://doi.org/10.1107/S0108767391006633&quot;&gt;N-dimensional diamond, sodalite and rare sphere packings&lt;/a&gt;, Acta Cryst. A 47 (1991), 749-753.
+%H A008264 Michael O&#x27;Keeffe, &lt;a href=&quot;https://doi.org/10.1021/cm00014a025&quot;&gt;Topological and geometrical characterization of sites in silicon carbide polytypes&lt;/a&gt;, Chemistry of Materials 3 (2) (1991), 332-335.
+%H A008264 Reticular Chemistry Structure Resource (RCSR), &lt;a href=&quot;http://rcsr.net/nets/lon&quot;&gt;The lon net&lt;/a&gt; (lonsdaleite) and &lt;a href=&quot;http://rcsr.net/nets/lon-b&quot;&gt;The lon-b net&lt;/a&gt; (wurtzite).
+%H A008264 &lt;a href=&quot;/index/Rec#order_06&quot;&gt;Index entries for linear recurrences with constant coefficients&lt;/a&gt;, signature (2,-1,0,1,-2,1).
+%F A008264 a(4*m+k) = 42*m^2 + 21*k*m + [ 2, 4, 12, 25 ], 0 &lt;= k &lt; 4 (_N. J. A. Sloane_).
+%F A008264 a(n) = 1 + (42*n^2 + (1 + (-1)^n)*(3 + 2*(-1)^((n - 1)*n/2)) + 6)/16 for n &gt; 0, a(0) = 1. - _Bruno Berselli_, Jul 24 2013
+%F A008264 G.f.: (1 + 2*x + 5*x^2 + 5*x^3 + 5*x^4 + 2*x^5 + x^6)/((1 - x)^3*(1 + x + x^2 + x^3)). - _Bruno Berselli_, Jul 24 2013
+%t A008264 a[n_] := (m = Quotient[n, 4]; k = Mod[n, 4]; 42*m^2 + 21*k*m + Switch[k, 0, 2, 1, 4, 2, 12, 3, 25]); a[0]=1; Table[a[n], {n, 0, 47}] (* _Jean-François Alcover_, Oct 11 2012, from the first formula *)
+%t A008264 (* Alternative: *)
+%t A008264 Join[{1}, Table[1 + (42 n^2 + (1 + (-1)^n) (3 + 2 (-1)^((n - 1) n/2)) + 6)/16, {n, 50}]] (* _Bruno Berselli_, Jul 24 2013 *)
+%t A008264 (* Alternative: *)
+%t A008264 LinearRecurrence[{2,-1,0,1,-2,1},{1,4,12,25,44,67,96},50] (* _Harvey P. Dale_, Dec 27 2016 *)
+%o A008264 (PARI) a(n)=if(n, 1+(42*n^2+(1+(-1)^n)*(3+2*(-1)^((n-1)*n/2))+6)/16, 1) \\ _Charles R Greathouse IV_, Feb 10 2017
+%Y A008264 Cf. A008524 for 4-D analog, A008253 for diamond.
+%Y A008264 Cf. A217511 for theta series.
+%K A008264 nonn,easy,nice,changed
+%O A008264 0,2
+%A A008264 _Ralf W. Grosse-Kunstleve_</pre><p><a href="https://oeis.org/A008264" target="_blank" rel="noopener">Open A008264 on the OEIS</a></p></details>
+</main>
+<script>
+function flash(b,t){var o=b.id==='all'?'Copy my entry':'Copy';b.textContent=t;b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1500)}
+function copy(text,b,sel){try{navigator.clipboard.writeText(text).then(function(){flash(b,'Copied')},function(){sel&&sel();b.textContent='Selected'})}catch(e){sel&&sel();b.textContent='Selected'}}
+document.querySelectorAll('button.cp').forEach(function(b){b.addEventListener('click',function(){var p=b.previousElementSibling;copy(p.innerText,b,function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r)})})});
+document.querySelectorAll('textarea').forEach(function(t){try{var v=localStorage.getItem('cc-dia-'+t.id);if(v)t.value=v}catch(e){}t.addEventListener('input',function(){try{localStorage.setItem('cc-dia-'+t.id,t.value)}catch(e){}})});
+document.getElementById('all').addEventListener('click',function(){var s=[];document.querySelectorAll('textarea').forEach(function(t){if(t.value.trim())s.push(t.dataset.label+':\n'+t.value.trim())});copy(s.join('\n\n')||'(nothing written yet)',this)});
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script></body></html>

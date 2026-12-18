@@ -1,0 +1,9 @@
+15 stackings of period <= 8; layers out to distance 20
+(a, b) pairs met: 50, every pair with a + b <= 10: False
+layer counts compared with A008867: 7600, mismatches 0
+control (cubic value T_(s+1)) wrong where a, b > 0: 5760 of 5760
+FINAL ok
+
+real	0m30.583s
+user	0m30.571s
+sys	0m0.011s
