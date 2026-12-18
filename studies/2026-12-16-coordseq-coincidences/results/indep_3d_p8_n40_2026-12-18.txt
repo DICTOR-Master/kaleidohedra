@@ -1,0 +1,8 @@
+cubic diamond from coordinates: [1, 4, 12, 24, 42, 64, 92, 124] (A005893: 1, 4, 12, 24, 42, 64, 92, 124)
+lonsdaleite from coordinates: [1, 4, 12, 25, 44, 67, 96, 130]
+15 stackings of period <= 8, 190 atoms (every atom position of one period, lower and upper), n <= 40
+bond squared length (x72) found: [27]; next distance: [72]; atoms without exactly 4 bonds: 0
+mismatches between the 3D breadth-first counts and the Hägg sum rule: 0
+control (every Hägg sum replaced by s, the cubic-diamond value): differs from the 3D counts for 184 of 184 non-cubic atoms
+FINAL ok
+[exit 0]
