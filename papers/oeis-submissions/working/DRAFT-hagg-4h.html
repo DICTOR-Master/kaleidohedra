@@ -73,7 +73,7 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:8px;p
   0, 1, 0, 1;
   1, 0, 1, 2, 1;
   ...</pre><button type="button" class="cp">Copy</button></div>
-<div class="opt"><span class="n">2</span><pre>T(3,1) = 2: between bilayers 1 and 3 the steps B-&gt;A and A-&gt;C both have sign -, and |-1 - 1| = 2.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>T(3,1) = 2: between bilayers 1 and 3 the steps B-&gt;A and A-&gt;C both have sign -, and |(-1) + (-1)| = 2.</pre><button type="button" class="cp">Copy</button></div>
 <textarea id="f-example" data-label="Example" aria-label="Your Example" placeholder="Your example (paste or write here)"></textarea></div>
 <div class="card"><div class="top"><span class="lab">Program</span><span class="tag o">optional</span></div><p class="what">Prints the Data. Read the line-by-line note before submitting (OEIS policy: you must understand the program).</p>
 <p class="sub">Ready to paste</p>
@@ -96,6 +96,34 @@ print(hagg(12))</pre><button type="button" class="cp">Copy</button></div>
 <div class="opt"><span class="n">2</span><pre>nonn,tabl</pre><button type="button" class="cp">Copy</button></div>
 <textarea id="f-keyword" data-label="Keywords" aria-label="Your Keywords" placeholder="Your keywords (paste or write here)"></textarea></div>
 <div class="card"><div class="top"><span class="lab">Your whole entry</span><button type="button" id="all">Copy my entry</button></div><p class="what">Copies every field you filled in, labelled, in form order. Paste it back to me and I check it field by field.</p></div>
+<h2>Counts beside the Hagg sums (for you, not for pasting)</h2><p class="what">The count is the number of atoms at each distance; it always grows. The Hagg sums are small numbers made from the + and - signs. The rule links them: count = cubic diamond's count + extra, and the extra is worked out from the Hagg sums alone. Below, for the two kinds of atom of 4H, every row checks (exact check ws_4h_side_by_side.py, n up to 60, FINAL ok).</p>
+<div class="card"><p class="sub">4H, hexagonal atom (its count is A403005)</p><p class="bg">Hagg sums going up, crossing by crossing: 1, 2, 1, 0, 1, 2, 1, 0, ...; going down the same.</p>
+<pre>n    count   cubic diamond   extra
+0      1        1             0
+1      4        4             0
+2     12       12             0
+3     24       24             0
+4     42       42             0
+5     66       64             2
+6     96       92             4
+7    130      124             6
+8    170      162             8
+9    214      204            10
+10   264      252            12</pre></div>
+<div class="card"><p class="sub">4H, cubic atom (its count is A008264, the same as lonsdaleite)</p><p class="bg">Hagg sums going up: 1, 0, 1, 0, ...; going down the same.</p>
+<pre>n    count   cubic diamond   extra
+0      1        1             0
+1      4        4             0
+2     12       12             0
+3     25       24             1
+4     44       42             2
+5     67       64             3
+6     96       92             4
+7    130      124             6
+8    170      162             8
+9    214      204            10
+10   264      252            12</pre></div>
+<p class="what">Where the Hagg sums stay small (signs cancelling), the extra is large; cubic diamond, all signs +, has Hagg sums 1, 2, 3, ... and no extra at all.</p>
 <h2>Model entries to look at</h2><p class="what">Existing entries of the same kind, in full as the OEIS shows them. The letters mean: %N name, %S data, %F formula, %H links, %o program, %Y crossrefs, %K keywords, %O offset.</p>
 <details><summary>A008867: a triangle read by rows (tabl): how name, offset and example are set out; its numbers are the layer counts of the rule.</summary><pre style="margin-top:8px">%I A008867 #61 Dec 15 2023 23:55:32
 %S A008867 1,3,3,6,7,6,10,12,12,10,15,18,19,18,15,21,25,27,27,25,21,28,33,36,37,

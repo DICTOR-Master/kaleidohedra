@@ -8,7 +8,7 @@ F=[('name','Name',True,'A one-line title. ASCII only on the OEIS (Hagg without t
 ('references','References',False,'Only works opened and checked. Hagg 1943 itself was not seen: cite the IUCr nomenclature report that presents his notation (read), as a link.',[],'Planned: the IUCr report (Bailey et al., Acta Cryst. A40 (1984), 499), link with its DOI once looked up and opened.'),
 ('links','Links',False,'Added when the rule paper has its DICTO DOI. Until then leave empty.',[],'Planned: DICTO, The Hagg Sum: A Counting Rule for ..., Zenodo (2026), DOI to come; and the IUCr report above.'),
 ('formula','Formula',False,'Proved: T is |S(n) - S(k)| by definition, and the signs repeat + - - +. Choose one, or both on two lines.',['T(n,k) = |S(n) - S(k)|, where S(m) = Sum_{j=0..m-1} e(j) and e(j) = 1, -1, -1, 1 for j == 0, 1, 2, 3 (mod 4).','T(n,k) = A000035(n-k) for even k and A007877(n-k) for odd k.'],''),
-('example','Example',False,'Optional; the first rows as a triangle, or one case.',['Triangle begins:\n  1;\n  0, 1;\n  1, 2, 1;\n  0, 1, 0, 1;\n  1, 0, 1, 2, 1;\n  ...','T(3,1) = 2: between bilayers 1 and 3 the steps B->A and A->C both have sign -, and |-1 - 1| = 2.'],''),
+('example','Example',False,'Optional; the first rows as a triangle, or one case.',['Triangle begins:\n  1;\n  0, 1;\n  1, 2, 1;\n  0, 1, 0, 1;\n  1, 0, 1, 2, 1;\n  ...','T(3,1) = 2: between bilayers 1 and 3 the steps B->A and A->C both have sign -, and |(-1) + (-1)| = 2.'],''),
 ('program','Program',False,'Prints the Data. Read the line-by-line note before submitting (OEIS policy: you must understand the program).',['(Python)\ndef hagg(N):  # rows n = 1..N\n    s = [0]\n    for j in range(N): s.append(s[-1] + [1, -1, -1, 1][j % 4])\n    return [abs(s[n] - s[k]) for n in range(1, N + 1) for k in range(n)]\nprint(hagg(12))'],'Line by line: [1, -1, -1, 1] are the Hagg signs of the steps A->B, B->A, A->C, C->A of ABAC (+ when the letters go on A->B->C); s is their running sum, s[m] the sum of the first m signs; the Hagg sum between bilayers k and n is the size of the sum of the signs between them, abs(s[n] - s[k]); the last line lists the rows n = 1..12. Checked 18 Dec: prints exactly the Data.'),
 ('xref','Crossrefs',False,'Choose one.',['Cf. A000035, A007877, A008867, A403005, A403317.','Cf. A403005 (coordination sequence of the hexagonal atoms), A008867, A000035, A007877, A403317.'],''),
 ('keyword','Keywords',True,'Required.',['nonn,tabl,easy','nonn,tabl'],'')]
@@ -63,6 +63,34 @@ for key,lab,req,what,opts,bg in F:
         o.append(f'<p class="sub">Background for you (not for pasting)</p><p class="bg">{E(bg)}</p>')
     o.append(f'<textarea id="f-{key}" data-label="{E(lab)}" aria-label="Your {E(lab)}" placeholder="Your {E(lab.lower())} (paste or write here)"></textarea></div>')
 o.append('<div class="card"><div class="top"><span class="lab">Your whole entry</span><button type="button" id="all">Copy my entry</button></div><p class="what">Copies every field you filled in, labelled, in form order. Paste it back to me and I check it field by field.</p></div>')
+o.append('''<h2>Counts beside the Hagg sums (for you, not for pasting)</h2><p class="what">The count is the number of atoms at each distance; it always grows. The Hagg sums are small numbers made from the + and - signs. The rule links them: count = cubic diamond's count + extra, and the extra is worked out from the Hagg sums alone. Below, for the two kinds of atom of 4H, every row checks (exact check ws_4h_side_by_side.py, n up to 60, FINAL ok).</p>
+<div class="card"><p class="sub">4H, hexagonal atom (its count is A403005)</p><p class="bg">Hagg sums going up, crossing by crossing: 1, 2, 1, 0, 1, 2, 1, 0, ...; going down the same.</p>
+<pre>n    count   cubic diamond   extra
+0      1        1             0
+1      4        4             0
+2     12       12             0
+3     24       24             0
+4     42       42             0
+5     66       64             2
+6     96       92             4
+7    130      124             6
+8    170      162             8
+9    214      204            10
+10   264      252            12</pre></div>
+<div class="card"><p class="sub">4H, cubic atom (its count is A008264, the same as lonsdaleite)</p><p class="bg">Hagg sums going up: 1, 0, 1, 0, ...; going down the same.</p>
+<pre>n    count   cubic diamond   extra
+0      1        1             0
+1      4        4             0
+2     12       12             0
+3     25       24             1
+4     44       42             2
+5     67       64             3
+6     96       92             4
+7    130      124             6
+8    170      162             8
+9    214      204            10
+10   264      252            12</pre></div>
+<p class="what">Where the Hagg sums stay small (signs cancelling), the extra is large; cubic diamond, all signs +, has Hagg sums 1, 2, 3, ... and no extra at all.</p>''')
 o.append('<h2>Model entries to look at</h2><p class="what">Existing entries of the same kind, in full as the OEIS shows them. The letters mean: %N name, %S data, %F formula, %H links, %o program, %Y crossrefs, %K keywords, %O offset.</p>')
 notes={'A008867':'a triangle read by rows (tabl): how name, offset and example are set out; its numbers are the layer counts of the rule.','A007877':'the periodic sequence 0, 1, 2, 1: the hexagonal bilayers of 4H read outward.','A403005':'your 4H entry: the coordination sequence these sums explain.'}
 for a in ['A008867','A007877','A403005']:
