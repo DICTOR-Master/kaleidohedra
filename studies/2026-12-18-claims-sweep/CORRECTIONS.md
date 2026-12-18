@@ -54,3 +54,14 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - 081 Star Cores: CoreCyc has 30 shapes entering at turns 0/1/2 as 5/21/4; the paper says 29 shapes, 2/22/5. Reconcile.
 - 080 Table 2 "1 + 1/φ": not an error (the source has the superscript; text extraction lost it).
 - 053 vs 056 symmetry: 053 (icosahedral) is right, 056's "pyritohedral" is the error; confirm with an exact symmetry check.
+
+## Group 1 corrections drafted (18 Dec, reading folder 1812-2056; Lean module StackingWords)
+| rec | paper | new version | what changes |
+|---|---|---|---|
+| 041 | #66 The Focus | v3 | cosine sign; two-kinds hypothesis; ≤6-layer limit; "proved" label; §6 clause; Lean law |
+| 044 | #69 Fibonacci stacking | v3 | approximant repeats; law scope; Lean (i)-(iii), approximants |
+| 042 | #67 Random stackings | v4 | abstract scope (Swap Rule); Lean run_law, run_fault, faults, polytypes 7-8 |
+| 043 | #68 Real polytypes | v3 | J2/J1 numbers in abstract; Lean Proposition |
+| 046 | #71 Real Materials III | v2 | 3.7% = authors' rounding; "in our fit"; Lean LPSO, iron 10H |
+| 047 | #72 Real Materials IV | v2 | how the BaRuO3 line was fitted; written + Lean proof of lithium bound |
+| 048 | #73 Real Materials V | v2 | % of what; diamond in one measure; "in these materials"; #74 followed; letters_across cited |
