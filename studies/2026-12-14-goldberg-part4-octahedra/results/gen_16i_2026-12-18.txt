@@ -1,0 +1,9 @@
+cell F16 E30 400(12)-(12)4 volume 64 corners 16
+motions 2 lattice [(Fraction(4, 1), Fraction(4, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(4, 1), Fraction(4, 1)), (Fraction(4, 1), Fraction(0, 1), Fraction(4, 1))] det 128 = 2 x vol: True
+every face plane bisects 0 and an atom of the diamond crystal
+dual functionals [(1, 1, -1), (-1, 1, 1), (1, -1, 1)] [Fraction(8, 1), Fraction(8, 1), Fraction(8, 1)]
+near pairs 68 (face planes)
+fan from (Fraction(3, 1), Fraction(1, 1), Fraction(1, 1)) : 18 tetrahedra, volumes sum 64
+Lean 8-XXXIV F8 E14 125-44 volume 16 | 8-XXXIII F8 E15 224-36 volume 16 | quarter of 64 | control normal (0,1,3): F9 E17 1125-127
+written P4Cell16.lean, 1727 lines
+FINAL ok
