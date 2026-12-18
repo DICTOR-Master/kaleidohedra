@@ -6,6 +6,13 @@ Order: oldest first. Each new version is shown as a DRAFT PDF in the reading fol
 
 Each new version fixes all of that paper's findings, kinds A and B, so no paper needs two new versions.
 
+DICTO 18 Dec: "use as opportunity to get everything lean and palomar ready as appropriate". So before a paper's corrected
+version is drafted, each flagged claim is triaged (triage-*.txt): L already proved in the Lean library (cite it), F feasible
+in Lean with standard axioms (prove it, library first, then a Palomar entry by topic, simplest first), E exact computation
+only (recompute exactly on the host), W wording only, X plain error. The corrected version then cites the Lean proofs.
+The Focus v3 and Fibonacci v3 drafts are held until their triage says whether the library already proves the
+Hexagonality Law / Swap Rule statements they use.
+
 Two kinds of finding:
 - **A, plain errors:** a wrong number, sign, count or name, or a sentence its own paper contradicts. Fix the text.
 - **B, claim beyond support:** "proved" where the support is a computer check, float run or finite list.
