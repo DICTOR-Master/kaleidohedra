@@ -1,0 +1,47 @@
+8-I hexagon: convex True, families [1]  ok
+8-II hexagon: convex True, families [2]  ok
+8-III hexagon: convex True, families [3]  ok
+8-I-s (j = 3, t = 1, d = d* + 1/4): 12 corners, all vertices True; F8 E18 2060-(12); Goldberg E18 2060-(12)  ok
+8-I-s-0 (j = 3, t = 1, d = d*): 11 corners, all vertices True; F8 E17 2042-1(10); Goldberg E17 2042-1(10)  ok
+8-I-1 (j = 1, t = 1, d = d* + 1/4): 12 corners, all vertices True; F8 E18 2060-(12); Goldberg E18 2060-(12)  ok
+8-I-2 (j = 2, t = 1, d = d* + 1/4): 12 corners, all vertices True; F8 E18 2060-(12); Goldberg E18 2060-(12)  ok
+8-IV (affine-regular hexagon, h 1/2, plane x + z = 0): 12 corners, all vertices True; F8 E18 2222-(12); Goldberg E18 2222-(12)  ok
+8-V (stretch k = 1/2): 6 corners, all vertices True; F8 E12 8-60; Goldberg E12 8-60  ok
+8-VI (k = 2, e1 = e2 = 1/3): 12 corners, all vertices True; F8 E18 440-(12); Goldberg E18 440-(12)  ok
+8-VI-0 (a 2, b 1, apexes 1/3, 1/2 and 1/2, 3/4): 8 corners, all vertices True; F8 E14 44-44; Goldberg E14 44-44  ok
+8-VII-1 (box 1, plane y + z/3 = 0): 9 corners, all vertices True; F8 E15 143-36; Goldberg E15 143-36  ok
+8-VII-2 (box 2, plane y + z/3 = 0): 9 corners, all vertices True; F8 E15 143-36; Goldberg E15 143-36  ok
+8-VII-3 (box 1/2, plane y + z/3 = 0): 9 corners, all vertices True; F8 E15 143-36; Goldberg E15 143-36  ok
+8-VIII (plane y = z): 10 corners, all vertices True; F8 E16 1052-28; Goldberg E16 1052-28  ok
+8-IX (a 1, b 3/2, T = B = 2, p 1/3, q 1/5; x = 0): 12 corners, all vertices True; F8 E18 2060-(12); Goldberg E18 2060-(12)  ok
+8-X (octagon-ten, plane x = y/2): 10 corners, all vertices True; F8 E16 1052-109; Goldberg E16 1052-109  ok
+8-XI (octagon-ten, plane x = y): 9 corners, all vertices True; F8 E15 143-117; Goldberg E15 143-117  ok
+8-XII (planes x = 0, y = 0): 8 corners, all vertices True; F8 E14 44-44; Goldberg E14 44-44  ok
+8-XIII (planes z = 0, 3x + y = 0): 9 corners, all vertices True; F8 E15 143-36; Goldberg E15 143-36  ok
+8-XIV (h 2, k 1, half-planes at 90 deg): 10 corners, all vertices True; F8 E16 1052-28; Goldberg E16 1052-28  ok
+8-XV (H = t = 1/2): 11 corners, all vertices True; F8 E17 1232-1(10); Goldberg E17 1232-1(10)  ok
+8-XVI (H = t = 1/2): 10 corners, all vertices True; F8 E16 1214-28; Goldberg E16 1214-28  ok
+8-XVII (H = t = 1/2): 12 corners, all vertices True; F8 E18 1412-(12); Goldberg E18 1412-(12)  ok
+8-XVIII (TO sixth): 10 corners, all vertices True; F8 E16 1214-28; Goldberg E16 1214-28  ok
+8-XIX (TO sixth): 12 corners, all vertices True; F8 E18 440-(12); Goldberg E18 440-(12)  ok
+8-XXXI (TO wedge from (1,-1,0), halved): 10 corners, all vertices True; F8 E16 161-28; Goldberg E16 161-28  ok
+8-XX (c 3/2, g 1/2, T = B = 2, k = k' = 1/3; x = 0): 12 corners, all vertices True; F8 E18 2060-(12); Goldberg E18 2060-(12)  ok
+8-XXI (f 1/4, H1 1/2, H2 1): 8 corners, all vertices True; F8 E14 125-44; Goldberg E14 125-44  ok
+8-XXII (f 1/4, H1 1/2, H2 1): 8 corners, all vertices True; F8 E14 125-44; Goldberg E14 125-44  ok
+8-XXIII (f 1/4, H1 1/2, H2 1): 8 corners, all vertices True; F8 E14 125-44; Goldberg E14 125-44  ok
+8-XXI-1 (f 1/4, H1 1/2, H2 1, t 1/3): 10 corners, all vertices True; F8 E16 1052-28; Goldberg E16 1052-28  ok
+8-XXII-1 (f 1/4, H1 1/2, H2 1, t 1/3): 10 corners, all vertices True; F8 E16 1052-28; Goldberg E16 1052-28  ok
+8-XXIII-1 (f 1/4, H1 1/2, H2 1, t 1/3): 10 corners, all vertices True; F8 E16 1052-28; Goldberg E16 1052-28  ok
+8-XXIV (f 1/4, h 1/2): 11 corners, all vertices True; F8 E17 2204-1(10); Goldberg E17 2204-1(10)  ok
+8-XXV (f 1/4, h 1/2): 11 corners, all vertices True; F8 E17 2204-1(10); Goldberg E17 2204-1(10)  ok
+8-XXVI (f 1/4, h 1/2): 11 corners, all vertices True; F8 E17 2204-1(10); Goldberg E17 2204-1(10)  ok
+8-XXVII (TO sixth): 11 corners, all vertices True; F8 E17 341-1(10); Goldberg E17 341-1(10)  ok
+8-XXVII-0 (f 1/4 (p = 1/5)): 9 corners, all vertices True; F8 E15 224-36; Goldberg E15 224-36  ok
+8-XXVIII (type-2 pentagonal prism, k 5/2): 12 corners, all vertices True; F8 E18 11213-(12); Goldberg E18 11213-(12)  ok
+8-XXIX (stretch k = 1/2, plane x + 2y = 0 (stretched)): 9 corners, all vertices True; F8 E15 1034-36; Goldberg E15 1034-36  ok
+8-XXXII (t = 0): 9 corners, all vertices True; F8 E15 143-36; Goldberg E15 143-36  ok
+8-XXXIII (plane y = -z): 9 corners, all vertices True; F8 E15 224-36; Goldberg E15 224-36  ok
+8-XXXIV (plane y = 0): 8 corners, all vertices True; F8 E14 125-44; Goldberg E14 125-44  ok
+8-XXXV (plane y = z): 7 corners, all vertices True; F8 E13 26-52; Goldberg E13 26-52  ok
+drawn 42 of 42
+FINAL ok

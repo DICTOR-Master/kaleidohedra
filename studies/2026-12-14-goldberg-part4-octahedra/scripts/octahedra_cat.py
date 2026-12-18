@@ -209,9 +209,10 @@ def g8_XIV():
     if _XIV is None:
         p = os.path.join(HERE, 'exact_xiv.py'); src = open(p).read(); _XIV = {'__file__': p, '__name__': 'cat_xiv'}
         exec(src[:src.index('allok = True; area')], _XIV)
-    g = _XIV; q = g['q']
+    g = _XIV; q = g['q']; Z = g['Z']          # exact_xiv.py has its own copy of the class Q3
     Vu, Fu, Hu = g['piece']((Z, Z), g['C'] + g['A'], g['B'] + g['C'], q(1), q(2), True)
-    w0 = (Z, q(1)); w1 = g['rot'](w0)
+    H3 = g['H3']; rot = lambda p: (-p[0] / 2 - H3 * p[1], H3 * p[0] - p[1] / 2)     # exact_xiv.py's 120-degree turn
+    w0 = (Z, q(1)); w1 = rot(w0)
     return g['polytope'](Hu + [((w0[1], -w0[0], Z), Z), ((-w1[1], w1[0], Z), Z)])
 
 # ---- 8-XX (exact_xx.py: equal caps, c 3/2, g 1/2, T = B = 2, k = k' = 1/3; half x <= 0) ----

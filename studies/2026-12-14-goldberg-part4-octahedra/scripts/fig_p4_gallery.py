@@ -67,7 +67,9 @@ for name, P, want in (('8-I', C.HEX1, lambda t: 1 in t), ('8-II', C.HEX2, lambda
     print(f'{name} hexagon: convex {cv}, families {sorted(t)}  {"ok" if ok else "FAIL"}')
 cells = []; CELL = 340
 meas = ImageDraw.Draw(Image.new('RGB', (10, 10)))
-for sym, fn in C.CAT:
+DROP = {'8-I', '8-II', '8-III', '8-I-1-0'}   # 18 Dec: the gallery shows exactly the paper's forty-two rebuilt symbols
+CAT = [(s_, f_) for s_, f_ in C.CAT if s_ not in DROP]
+for sym, fn in CAT:
     P = fn(); nf, ne, fv, allv = combin(P)
     E0, fv0 = TEXT.get(sym) or GOLD.get(sym, (None, None))
     ok = allv and nf == 8 and ne == E0 and fv == fv0; allok &= ok
@@ -82,8 +84,8 @@ for sym, fn in C.CAT:
     for ln in lines:
         if meas.textlength(ln, font=font(15)) > CELL - 10: print('  label too wide:', ln)
     cells.append((im, sym, '\n'.join(lines)))
-note = ('One member of each exact construction. Not drawn: 8-XXX and 8-XXXVI (not rebuilt, parked); 8-II-s, 8-III-s and their -0 forms '
-        '(not rebuilt); 8-I-2-0 (a heptahedron, not an octahedron).')
+note = ('One member of each exact construction. Not drawn: 8-XXX and 8-XXXVI (open); 8-I, 8-II, 8-III, 8-II-s, 8-III-s and the -0 forms of the last two '
+        '(fill space by Section 3, not rebuilt); 8-I-1-0 and 8-I-2-0 (no table rows; Figure 6).')
 sheet(cells, 8, f"Goldberg's space-filling octahedra (1981), rebuilt exactly: {len(cells)} symbols", cell=CELL, lab=62, out=OUT, note=note)
-print(f'drawn {len(cells)} of {len(C.CAT)}')
-print('FINAL ok' if allok and len(cells) == len(C.CAT) else 'FINAL FAIL')
+print(f'drawn {len(cells)} of {len(CAT)}')
+print('FINAL ok' if allok and len(cells) == len(CAT) == 42 else 'FINAL FAIL')
