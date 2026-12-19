@@ -127,3 +127,11 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - minpoly_tG/tL = X⁴ − 8X³ + 4X − 1, irreducible_pT; minpoly_xG/xL, irreducible_pX (4X⁴ + 8X³ − 18X² + 8X − 1); aeval_xG_pT_ne (x is NOT a root of the t quartic: the #89 (record 079) §9 polynomial is wrong, correction cites this).
 - Field witness: distField_eq, eight_cuts_distField (distance field = ℚ(√5) for all eight non-cube cuts, any scale), witnesses *_phi_sq_ratio (two corner squared distances in ratio φ²). Wording at #90's next version: "two squared distances between corners in ratio φ²", not "the two side lengths of a golden face". Cube half of Main Thm (a) (ℚ(√2, √5)) still prose + degree lemmas.
 - Rank 6 already in GoldenModules (#90 v3, released). No #90 claim false; #90 v4 not needed for these alone (cite at next version).
+
+## 19 Dec (night): record 063 = paper #95 Pentagons for the Kites: Lean (library c18246b, lib/Rec063; 44 headline theorems, standard axioms, rechecked logs; 14 controls fail)
+- Theorem 1 proved: cutOG_eq_og_inter (19·cutOG = OG ∩ 12 tip half-spaces; other 80 faces shared), tips = the 12 off-sphere corners, the other 90 on radius 2/3, penta_regular (side 2/9, diagonal 2φ/9), cog_corner_eq_ti_mid / mu_bij (the 90 corners = (√5−1)·rotZ(edge midpoints) of the library's regular TI, TI edge 4/(9φ) at paper scale; rotZ only a frame turn).
+- Exact: vol cut OG (584√5 − 480)/729, vol OG (1240√5 − 1000)/1539, ratio (1963 − 7√5)/1980 ≈ 0.983509; edge ratio √3/φ = sin60°/sin54°; triangle legs √3(√5−1)/9 ≈ 0.2379 (apex cos (9 − √5)/12, base cos² (3 + √5)/24; not separately in Lean).
+- Thm 2: angles not kπ/n for ALL n (tp_not_kpi_div_n, hex_not_kpi_div_n from OGAngles). Replace the "n ≤ 30" proof by the integrality method.
+- §4: pentagons point-reflected through the edge midpoint (half turn ≡ 36° mod 72°); g² = (290 − 122√5)/405, w² = (10 − 2√5)/45; offset_eq_tipRadius (also cite in #074 §3).
+- Bull-horns: adaptor_third (exactly one third of a copy's gap), value (992 − 328√5)/2187 ≈ 0.118230; the bite decomposition (bite = cell ∩ copy, no other copy meets, separated) checked exactly in Python only: say so.
+- No claim false. Wording per the list above at #95's next version.
