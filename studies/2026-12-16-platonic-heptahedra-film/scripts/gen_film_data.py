@@ -5,7 +5,12 @@ X_j (shell n = moved by a sum of n of them, as a multiset; checked clean to shel
 (point reflection through its parallelepiped centre), and the solid's edges (the ghost outline). Each heptahedron face has a role:
 'outer' (on the solid's face), 'pit' (a cut triangle), 'side' (O, F, X: shared with the next cone round the same face) or 'edge'
 (O, Xa, Xb: shared with the cone across the solid's edge). Scaled so every solid has the same circumradius 1. Writes film-data.json.
-With Claude (Anthropic). Usage: gen_film_data.py OUT.json"""
+With Claude (Anthropic). Usage: gen_film_data.py OUT.json
+20 Dec 2026 CORRECTION (to #126, papers/2026-11-30-dicto-heptahedra): the triangle-faced solids (I, T, O) use the WHOLE face cone
+(O, X1, X2, X3), cut at a third: I 20, T 4, O 8 heptahedra; only the cube (24) and dodecahedron (60) split each face at its centre
+(O, F, Xa, Xb). These are the bodies of the angle sequence (studies/2026-12-20-heptahedra-angle-sequence, layer2.py). Each face now
+also carries its contact class ('c'): 0 = the first contact class met (spoke for C, D; the only class, across the solid's edge, for
+I, T, O), 1 = the edge class of C, D; or an open kind 'hex', 'facePit', 'cornerPit' (the app's family rule, family-hepta.js)."""
 import sys, json, itertools, numpy as np
 from scipy.spatial import ConvexHull
 phi = (1 + 5 ** 0.5) / 2
@@ -44,14 +49,20 @@ for nm in 'DICTO':
     V0 = SOL[nm]; V0 = V0 / np.linalg.norm(V0[0]); Fs = faces_of(V0); O = np.zeros(3); pieces = []
     for f in Fs:
         Fc = V0[f].mean(0)
-        for k in range(len(f)):
-            A, B = V0[f[k]], V0[f[(k + 1) % len(f)]]; V, faces = hepta(O, Fc, A, B)
-            pieces.append({'v': np.round(V, 9).tolist(), 'f': [[int(i) for i in x] for x, _ in faces], 'r': [y for _, y in faces],
-                           'a': [np.round((2 / 3) * (X - O), 9).tolist() for X in (Fc, A, B)],
-                           'flip': np.round(flip(V, O, Fc, A, B), 9).tolist()})
+        if len(f) == 3:   # #126: a triangle face is not split; the whole cone (O, X1, X2, X3), cut at a third
+            cones = [(V0[f[0]], V0[f[1]], V0[f[2]])]
+            roles = ['edge', 'edge', 'edge', 'outer', 'pit', 'pit', 'pit']; cls = [0, 0, 0, 'hex', 'cornerPit', 'cornerPit', 'cornerPit']
+        else:
+            cones = [(Fc, V0[f[k]], V0[f[(k + 1) % len(f)]]) for k in range(len(f))]
+            roles = None; cls = [0, 0, 1, 'hex', 'facePit', 'cornerPit', 'cornerPit']
+        for X1, A, B in cones:
+            V, faces = hepta(O, X1, A, B)
+            pieces.append({'v': np.round(V, 9).tolist(), 'f': [[int(i) for i in x] for x, _ in faces], 'r': roles or [y for _, y in faces], 'c': cls,
+                           'a': [np.round((2 / 3) * (X - O), 9).tolist() for X in (X1, A, B)],
+                           'flip': np.round(flip(V, O, X1, A, B), 9).tolist()})
     edges = sorted({tuple(sorted((f[i], f[(i + 1) % len(f)]))) for f in Fs for i in range(len(f))})
     data['solids'][nm] = {'corners': np.round(V0, 9).tolist(), 'edges': [[int(x) for x in e] for e in edges], 'pieces': pieces}
     print(f'{nm}: {len(V0)} corners, {len(Fs)} faces, {len(edges)} edges, {len(pieces)} heptahedra', flush=True)
-ok = [len(data['solids'][k]['pieces']) for k in 'DICTO'] == [60, 60, 24, 12, 24]
+ok = [len(data['solids'][k]['pieces']) for k in 'DICTO'] == [60, 20, 24, 4, 8]
 json.dump(data, open(sys.argv[1], 'w'), separators=(',', ':'))
-print('FINAL ok (counts 60, 60, 24, 12, 24)' if ok else 'FINAL FAIL (counts)')
+print('FINAL ok (counts 60, 20, 24, 4, 8)' if ok else 'FINAL FAIL (counts)')

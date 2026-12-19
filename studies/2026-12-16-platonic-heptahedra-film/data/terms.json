@@ -1,0 +1,48 @@
+{
+  "about": "The film's number row (DICTO 20 Dec 2026, decision 1a): for each solid, term (a) of the heptahedra angle sequence for its core and shells 1 and 2 = the number of distinct angles round the corner axis per shell. The ONE place the film reads them from; the exact recount confirmed every value (provisional false: no mark in the film).",
+  "provisional": false,
+  "source": "exact recount, 20 Dec 2026 (studies/2026-12-20-heptahedra-angle-sequence, angle_seq.py): confirms the float pilot values",
+  "label": "angles per shell",
+  "solids": {
+    "D": {
+      "name": "Dodecahedron",
+      "terms": [
+        162,
+        516,
+        1140
+      ]
+    },
+    "I": {
+      "name": "Icosahedron",
+      "terms": [
+        50,
+        140,
+        300
+      ]
+    },
+    "C": {
+      "name": "Cube",
+      "terms": [
+        36,
+        96,
+        192
+      ]
+    },
+    "T": {
+      "name": "Tetrahedron",
+      "terms": [
+        9,
+        24,
+        48
+      ]
+    },
+    "O": {
+      "name": "Octahedron",
+      "terms": [
+        12,
+        32,
+        56
+      ]
+    }
+  }
+}
