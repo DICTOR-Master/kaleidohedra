@@ -195,3 +195,11 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - 034 proved: volumes strictly grow along the 11-step chain; vol RT = (81/φ²) vol I, vol M = φ⁸ vol I; rTI −15/2 + 73√5/8 ≈ 12.904, jtI −3465/38 + 900√5/19 ≈ 14.734 (compare with Table 2 at the version).
 - 053 proved, no error: 20 regular hexagons + 60 kites, valences 12/30/60, 180 edges, radii, face distances (no insphere), edge distances (no midsphere), two dihedrals 156.20°, 156.72°, central symmetry, volume (1240√5 − 1000)/1539.
 - Not started: 051 S items, 052, 055, 056.
+
+## 20 Dec: entry group 5, lattice counts (records 012, 014, 015, 024, 028): Lean (library lib/Grp5, 190 theorems, standard axioms rechecked; 17 controls)
+- 012 Kagome Hulls: multiplicities ≤ 2, shares ≤ 1 cell, neighbour counts 6, 8, 12, 12, 8, 14; rhombo8 perfect double cover, rd33 covers; exact histograms (octa6 3/4 and 1/4). Wording: 0.7656 is a finite-window measure, exact 3/4; "n corners ↔ n neighbours" an observation; 8⅓ Jewels rests on volumes not proved here.
+- 014 Spheroid-13: 183 index-13 sublattices, 8 tile, the 24 rotations act transitively, point group order 6, lattice = kernel of x + 3y + 9z mod 13, paper basis covolume 26, short vectors 6/2/6 at 10/12/14. Voronoi, SQP, roundness numerical.
+- 015 ATOM-13×13: 8 index-13 tilings for each block, unimodular maps, Jewel 13 tiles. Wording: integer neighbour coordinates read off float geometry; seven blocks overlap-free (20,000 samples) empirical.
+- 024 Fibonacci spine: five cubes among the 20 directions (exact ℤ[φ]); W² = 64/81 + 128√5/405, t_c² = 8/9 + 8√5/45; chain with |h| < 45: 53 points, 33 L + 19 S, L = φS, Fibonacci factor; the paper's "54 points, 33 long, 20 short" holds only with the script's cutoff |h| < 45.37 (extra point (27, −16)). Wording: say which cutoff. Departures: exactly four points, none with |h| < 12.81. State the assumption (hexagon directions = 20 three-fold axes). Not in Lean: removed copies = window points (overlap geometry, cite script).
+- 028 DICTO Jewel: 4, 12, 25 lattices (index 8, 12, 16), stabilisers 12, 24, 6, classes 2, 1, 9 under the pyritohedral group (6 under the full cube group: name the group), face counts 228, 288, 396 (rely on 60 faces per Jewel, geometric).
+- No claim false.
