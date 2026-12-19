@@ -244,3 +244,4 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - 079 = #89 Golden Cuts beyond Plato v3: golden-cuts-beyond-plato-v3-correction-2012-0606.pdf.
 - 055 = Golden Bodhi Pyrochlore v5: golden-bodhi-pyrochlore-v5-correction-2012-0611.pdf.
 - 078 = #77 Face to Face v3: face-to-face-v3-correction-2012-0617.pdf (Chapter 3 caption, three-together restored, J13 exact, Lean).
+- 20 Dec: Narcissus halves EXACT (lib DictoNesting/Narc058/SixHalves, 107 theorems, standard axioms, 46 controls): six halves (7-XXIX) fill the right triangular prism under D3 about the half-layer corner, cuts at thirds; twisted cube = four halves (two rotated, two mirrored) = 66-92. #97/#98 v2 drafts updated: narcissus-keyed-v2-correction-2012-0619.pdf, narcissus-covenant-v2-correction-2012-0619.pdf (earlier drafts removed). Chirality of the half: exact integer check outside Lean; F42 cited from Federico Table I.
