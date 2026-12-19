@@ -1,0 +1,24 @@
+D: 60 pieces, all congruent to piece 0 (sorted corner distances, largest difference 1.7e-09): True
+I: 20 pieces, all congruent to piece 0 (sorted corner distances, largest difference 9.0e-10): True
+C: 24 pieces, all congruent to piece 0 (sorted corner distances, largest difference 5.6e-17): True
+T: 4 pieces, all congruent to piece 0 (sorted corner distances, largest difference 0.0e+00): True
+O: 8 pieces, all congruent to piece 0 (sorted corner distances, largest difference 0.0e+00): True
+cube: n = 12, 10368 tetrahedra, 15625 unknowns; mesh = shape (volume): True; lambda (true size) [9.86967, 9.86967, 9.86967, 19.73995, 19.73996, 19.74043, 29.61275, 39.48231]
+   CONTROL cube: largest relative error against pi^2 (l^2+m^2+n^2): 1.59e-04
+PROGRESS 0.167 shapes (1 of 6)
+D: n = 12, 5184 tetrahedra, 8047 unknowns; mesh = shape (volume, corners): True; lambda (true size) [27.3507, 75.97234, 76.18739, 131.3141, 158.42643, 170.73836, 205.27209, 250.16866]
+   CROSS-CHECK against the 2 Dec study (volume 1, lowest four): largest relative difference 3.1e-05
+PROGRESS 0.333 shapes (2 of 6)
+I: n = 12, 5184 tetrahedra, 8047 unknowns; mesh = shape (volume, corners): True; lambda (true size) [30.19186, 36.27868, 36.27873, 87.10135, 101.28924, 101.29667, 119.57531, 119.57583]
+   CROSS-CHECK against the 2 Dec study (volume 1, lowest four): largest relative difference 2.3e-05
+PROGRESS 0.500 shapes (3 of 6)
+C: n = 12, 5184 tetrahedra, 8047 unknowns; mesh = shape (volume, corners): True; lambda (true size) [31.67164, 35.50858, 88.31896, 104.31978, 121.8447, 157.0662, 173.15632, 185.1322]
+   CROSS-CHECK against the 2 Dec study (volume 1, lowest four): largest relative difference 2.0e-05
+PROGRESS 0.667 shapes (4 of 6)
+T: n = 12, 5184 tetrahedra, 8047 unknowns; mesh = shape (volume, corners): True; lambda (true size) [16.45084, 16.45106, 46.44262, 52.92704, 52.93061, 90.42831, 90.84038, 99.48581]
+   CROSS-CHECK against the 2 Dec study (volume 1, lowest four): largest relative difference 2.8e-04
+PROGRESS 0.833 shapes (5 of 6)
+O: n = 12, 5184 tetrahedra, 8047 unknowns; mesh = shape (volume, corners): True; lambda (true size) [21.11753, 21.11758, 44.27474, 64.9012, 64.90352, 79.19479, 110.81523, 110.82692]
+   CROSS-CHECK against the 2 Dec study (volume 1, lowest four): largest relative difference 5.8e-05
+PROGRESS 1.000 shapes (6 of 6)
+FINAL ok

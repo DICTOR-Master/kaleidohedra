@@ -69,3 +69,69 @@ platonic-heptahedra-film-pilot-stills-2012-0629.pdf. Render speed 0.4-0.5 s/fram
 **Open for DICTO's look:** the contact-colour choice (the family rule; the Penta-die
 film's own regular-face piece R used orange 0xf28e2b spoke / teal 0x3fb8af edge, an alternative); finished solids going back to the
 line-up; the sound. Not done: the full-length render and encode (waits for DICTO's look at the pilot).
+
+## Step 4: the full film, the loop, the grade and the score (20 Dec; jobs platfilm-tones, platfilm-full, platfilm-mux)
+**Decisions (DICTO 20 Dec):** keep the pilot's colours (the family rule); end with all five finished solids resting in their places
+(yes, as the pilot already did); go ahead with the sound and the full encode; everything in the manner of the approved Penta-die film
+(studies/2026-12-06-penta-die-film, Version 4, its grade and web release; the music study studies/2026-12-06-penta-die-music, sections 5-7).
+
+**Render and loop (scripts/run_film.sh, job platfilm-full FINAL ok):** the forward film rendered unchanged from the pilot page at
+1920x1080, 30 fps (5430 frames, 8 workers, about 0.5 s per frame per worker); the loop = those frames, then the same frames backwards
+(10860 frames, 362.0 s; the end frames each shown twice, a held moment). Everything is at rest at both ends (solids turned to rest, the
+row of five built solids at 181 s, the star field at 0 s), so the loop does not jerk. Seven test stills at 1920x1080 from every passage
+were looked at first, and twelve graded frames of the render (every passage) before the mux: pieces right, numbers legible, nothing clipped.
+
+**Grade (as the Penta-die "Grade matched to DICTO's screenshots"):** scripts/grade_check.py measures mean HSV saturation and brightness
+of the shape pixels (value > 0.12). The pilot stills ungraded: saturation 0.21-0.30, brightness 0.46-0.47 (too bright, as the Penta-die
+film was). The Penta-die grade itself (eq saturation 0.82, contrast 1.10, gamma 1/1.30) gave saturation 0.24-0.35, brightness
+0.34-0.35 here: still too bright and the icosahedron too saturated. Tuned on this film's frames (a grid of saturation 0.55-0.78, gamma
+1/1.40-1/1.60): **eq=saturation 0.62, contrast 1.10, gamma 1/1.40, plus the same light sharpening (unsharp 5:5:0.5)**, one grade for
+the whole film. Measured on frames of the delivered encode (the built solids): saturation 0.23-0.37 (mean about 0.28; the icosahedron's
+teal highest), brightness 0.29-0.32, against the targets saturation 0.25-0.29, brightness 0.29-0.33. (The opening ghosts frame, thin
+element-colour lines only, reads saturation 0.66 by its nature and is not a target.)
+
+**Tones (scripts/tones.py, job platfilm-tones FINAL ok):** the Penta-die music study's exact cell-coordinate mesher (Kuhn triangulation,
+P2 Neumann) on the film's five pieces at film size (one per solid; all pieces of a solid congruent to 1.7e-9), n = 12, 18, 24. Controls:
+cube 1.0e-5 against pi^2 (l^2+m^2+n^2); mesh = piece (volume, corners); cross-check with the 2 Dec study (sound-of-heptahedra, fan
+mesh, volume 1, lowest four) within 1.1e-4; n = 18 -> 24 changes every tone by at most 0.12 c. Tones (Hz; D tone 1 = 220 Hz, the
+Penta-die anchor):
+
+| piece | tones 1-8 (Hz) |
+|---|---|
+| D | 220.00, 366.66, 367.18, 482.04, 529.46, 549.64, 602.65, 665.30 |
+| I | 231.14, 253.37 x2, 392.59, 423.36 x2, 459.98 x2 |
+| C | 236.74, 250.67, 395.32, 429.64, 464.32, 527.18, 553.50, 572.27 |
+| T | 170.62 x2, 286.64, 306.00 x2, 399.89, 400.80, 419.40 |
+| O | 193.31 x2, 279.90, 338.88 x2, 374.32, 442.79, 442.80 |
+
+**Score (scripts/score.py; logs/score.out, data/score-check.png):** the Penta-die score's sound engine unchanged (singing bowls of each
+piece's own eight tones with beating partial pairs, rubbed bowls on the held chord, drone, overtone chant on harmonics within 15 c of a
+computed tone, reverb, slow levelling, -1 dBFS), fitted to data/events.json:
+- every landing that is sparse (gap over 0.10 s, whole above 0.20 s) or opens a shell strikes its own bowl exactly on its landing
+  (226 of 1160: the tetrahedron and octahedron entirely, the openings of the others; audible onset 3.2-5.2 ms before the landing);
+  where landings are dense, the Penta-die 0.25 s pulse, one line per shell, figures growing as the shell fills;
+- harmony by the Penta-die rule: the dodecahedron's chord from its own tones (D2, D1, D6: a just minor chord within 1 c); as each solid
+  comes forward one note changes to one of its tones (I7, C5, T4, O1; chord costs 7-34, as the Penta-die's); a deep bowl of that note on
+  its first landing; the close (174 s, all five resting) the most consonant five notes with one tone of each solid, rolled;
+- each term, as it appears on the strip, a large bowl on one of that solid's own tones (the three most consonant with its chord),
+  rising core -> shell 1 -> shell 2; the fifteen pitches all distinct (closest 12 c);
+- the ground bowl (in place of the Penta-die's symmetry heptahedron): the five pieces' lowest tones together (170.62, 193.31, 220.00,
+  231.14, 236.74 Hz, and 85.31 Hz), struck at 0 s and the first landing (11.10 s), time-reversed into the turn at 181 s;
+- the backwards half: the forward sound reversed in time (the music study's choice for the Penta-die loop); the audio mirror at 362 s
+  and the frame mirror put every event in its own frame.
+Checks: 362.00 s, peak -1.00 dBFS, 0 clipped samples, energy above 4 kHz 0.00%, second half exactly the first reversed, no jump at the turn.
+
+**Encodes and mux (scripts/run_film.sh, scripts/mux.sh; jobs platfilm-full and platfilm-mux, both FINAL ok):** all 1920x1080, 30 fps,
+10860 frames, 362.0 s, graded, with the score; every file decoded end to end (video and audio) with 0 errors, audio decoded to 6:02.00.
+
+| file | what | size |
+|---|---|---|
+| platonic-heptahedra-film-hq.mp4 | for DICTO: H.264 High 4.2, CRF 16 (3.2 Mb/s), AAC 256 kb/s | 157.4 MB |
+| platonic-heptahedra-film.mp4 | site: H.264 Main 4.0, two-pass 950 kb/s, keyframe every 300, AAC 128 kb/s, faststart | 49.2 MB |
+| platonic-heptahedra-film.webm | site: VP9 two-pass 950 kb/s, keyframe every 300, Opus 112 kb/s | 49.4 MB |
+| platonic-heptahedra-film-sheet.pdf | 12 graded frames of the hq encode (10 forward, 2 backwards) with loop and film times | 0.2 MB |
+
+The web encodes use the Penta-die web release's bitrate (950 kb/s) at 1920x1080 as asked (the Penta-die web release itself was
+1280x720 at level 3.1; 1080p needs H.264 level 4.0). Videos stay out of git. Reading folder: platonic-heptahedra-film-2012-0710.mp4
+(the hq file), platonic-heptahedra-film-sheet-2012-0710.pdf. Not deployed to the site (needs DICTO's say). The 5430 rendered frames are
+kept on the compute host, so a new grade or encode needs no re-render.
