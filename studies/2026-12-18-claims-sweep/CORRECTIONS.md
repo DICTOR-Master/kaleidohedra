@@ -248,3 +248,7 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - 024 = A Fibonacci Spine v5: fibonacci-spine-v5-correction-2012-0620.pdf
 - 049 = #74 Spin Ice and Kagome Magnets v3: spin-ice-kagome-v3-correction-2012-0624.pdf
 - 051 = #78 TI Star v4: ti-star-v4-correction-2012-0629.pdf (open: Lean cover of the layer fills, Theorem (b), (c), Prop 5(d))
+
+## 20 Dec: record 031 (#50 One Move Each) main theorem: Lean (library lib/Grp31, 252 theorems, standard axioms; 15 controls, refuted)
+- Proved: Table 1 solids (Bain RD, hexagonal ED, classical ED, Bilinski, 60° rhombohedron; Bain ED z, F1) tile by translation, exact volumes, full isometry groups (D4h, D2h, D4h, D2h, D3d; C2h); classical gluings; TO = Z(6 zones), single deletions = regular-hexagon ED, perpendicular pairs = Bain RD, 60° pairs = hexagonal prism, stretch zone deletion = Bain RD; perfect point; F7a/F7b tile, C2h, volumes; Prop 3(a) (γ = π/5, α = β = π/3) and 3(c) (all 15 pairs; two gluings; the other 14 sign placements overlap); 13|24 stretch leaves ℚ(√5).
+- No kind A. Wording: §3 "a hexagonal prism" → oblique hexagonal prism (2 regular hexagons, 4 rhombi of 60°, 2 squares; C2h, volume 3√2/2); §5 "in two ways" + "and in no other placement of the four parallelepipeds"; §4 "this is why F7 has exactly two members" → field + axis argument (13|24 stretch tiles but leaves ℚ(√5)); §7 status: corners, volumes, symmetry groups, tilings, congruences now "Proved (Lean)". Not done: Theorem 2, Prop 3(b) (proved in writing), "exactly two" among all dissections.
