@@ -1,0 +1,8 @@
+terms used: O 10 T 11 C 8 I 7 I R2 7 D 5 D R2 5
+PROGRESS built Farey rc=0 4s
+PROGRESS built Formulas rc=0 3s
+axioms: 11 of 11 printed, 0 outside {propext, Classical.choice, Quot.sound} (lean exit 0)
+controls: 9 of 9 fail; errors of another kind: 0
+theorems: 64
+files with forbidden words (sorry, native_decide, axiom, admit, machine paths): 0
+FINAL ok

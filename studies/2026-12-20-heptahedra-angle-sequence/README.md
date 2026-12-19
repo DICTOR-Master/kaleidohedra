@@ -78,3 +78,84 @@ Opening (c), the centre beams (O to (2/3)Tx), cone by cone from the axis; azimut
 
 FILES: scripts/angle_seq.py, scripts/opening.py, scripts/formula_search.py, scripts/oeis_search.sh, scripts/layer2.py (copy);
 results/angle_seq.json, terms.txt, opening.json, formula_search.json, oeis_search.txt, has-exact-run.log.
+
+## Formula (20 Dec 2026)
+PURPOSE: DICTO asked for a formula. Result: exact closed formulas for the octahedron, tetrahedron, cube and icosahedron (sums of
+Euler's totient φ plus, for the icosahedron, a quadratic part), equal to EVERY computed term; for the dodecahedron a closed
+count F_D(n) minus a small irregular residual X(n), with the reason no closed formula holds there.
+
+Notation: Σφ[lo..hi | cond] = sum of φ(m) over lo ≤ m ≤ hi with cond; [P] = 1 if P holds, else 0;
+Ψ(n) = Σφ[2..n+1] + Σφ[n+2..2n+3 | m odd] (the distinct angles strictly inside one sector of a cone that holds the axis corner).
+
+Formulas (R1 unless said; n ≥ 0):
+- O: a(n) = 4·(1 + Σφ[2..n+1 | m even] + Σφ[3..2n+3 | m odd]).
+- T: a(n) = 3·(1 + Ψ(n) + Σφ[n+2..2n | m even, m ≡ 2n (mod 6)]).
+- C: a(n) = 6·(1 + Σφ[2..2n+3] + 2·Σ q(m) over odd m, 2n+5 ≤ m ≤ 4n+5), q(m) = number of 1 ≤ r < m/4 prime to m
+  (= Σ over d | m of μ(d)·⌊m/(4d)⌋).
+- I, reading R2: a(n) = 10·(2n² + 3n + 3 + Σφ[3..n+1] + Σφ[n+2..2n+3 | m odd]).
+  I, reading R1: a(0) = 50; for n ≥ 1, a(n) = R2 value + 10·(2⌊n²/4⌋ − n + 1 − 2·[3 | n]).
+- O, T, C: R2 = R1 (the centre corners never add an angle: the same reduced pairs come from the next surface).
+- D: a(n) = F_D(n) − X(n), X(n) ≥ 0, with
+  R1: F_D(0) = 162; n ≥ 1: F_D(n) = 12Ψ(n) + 120n² + 198n + 117 + 3(−1)^n − 120·[3 | n];
+  R2: F_D(n) = 12Ψ(n) + 96n² + 216n + 129 + 9(−1)^n.
+  X(n), R1, n = 0..20: 0, 0, 12, 48, 36, 60, 132, 120, 168, 228, 156, 192, 168, 132, 204, 348, 324, 216, 312, 252, 348;
+  R2: 0, 0, 0, 24, 0, 24, 48, 72, 48, 132, 36, 120, 36, 60, 36, 180, 72, 132, 84, 144, 60 (all 81 terms: results/formula_check.json).
+
+Why (the counting step). In the basis T1, T2, T3 of a cone the nodes of shell n are the triples (al, be, ga) ≥ 0 that are all
+even with sum 2n or 2n+2, or have exactly one odd entry and sum 2n+3 (the two even entries not both 0). Three facts:
+(1) in a cone that holds the axis corner (T1 = ±A) the angle depends only on be : ga, and two nodes have the same angle iff
+be·ga' = be'·ga, iff the pairs are equal in lowest terms; (2) the reduced pairs (p, q), p, q ≥ 1, p + q = m, number φ(m);
+(3) a reduced pair (p, q) is present iff a multiple k·(p, q) is the (be, ga) of a node: p + q ≤ n+1 (k = 2), or p + q odd and
+≤ 2n+3 (k = 1). That gives Ψ(n) per sector.
+- O: every cone holds A or −A; the four quadrants give 4·(1 + ...), the pairs with p + q even needing p + q ≤ n+1.
+- T: three cones hold A; the fourth (opposite face) projects onto the same triangular lattice, (x, y) = (al − ga, be − ga), and
+  adds exactly the directions with p, q odd, p + q = 2n − 6i > n+1 (from al + be + ga = 2n+3, ga odd): the third sum, which
+  depends on n mod 3. Three sectors of 120°.
+- C: all 24 cones project onto one triangular lattice; in a 60° sector the nodes fill: both coordinates even with x + y ≤ 4n+6,
+  or one odd and the other ≡ 0 (mod 4) with x + y ≤ 4n+5. So every reduced pair with p + q ≤ 2n+3 is present, and beyond it
+  those with p + q odd ≤ 4n+5 whose even entry is divisible by 4: 2·q(m) of them for each odd m.
+- I: ten cones hold A or −A (ten 72° sectors, staggered by 36°: 10·Ψ-type counts); the ten middle cones have coordinates in
+  Z[1/φ] and there two nodes have the same angle only if they are on one ray from O or in a mirror plane through the axis
+  (exact computation: with τ = 1/φ, ζ = e^(2πi/5), a middle node projects to (al + ga·τ) + (be + ga·τ)·ζ; equal ratios force
+  al : be = al' : be' and (al − be) : ga = (al' − be') : ga'; between different cones the two equations force a zero
+  coordinate, i.e. a shared face). So the middle cones contribute their number of distinct rays: a quadratic polynomial, with
+  −2 per 36° sector when 3 | n (then (2n/3)·(1, 2, 0) and ((2n+3)/3)·(1, 2, 0) are two nodes on one ray).
+- D: 12 cones hold A or −A (12Ψ(n) + 6 boundary directions), 12 more directions are the planes through the axis and another
+  corner, and the other 48 cones would contribute their distinct rays (the quadratic part). But here rays of DIFFERENT cones do
+  share a half-plane through the axis: the condition is two integer bilinear equations in (al, be, ga), (al', be', ga') (the
+  rational and the √5 part of the cross product of the projections), so a ray has in general one partner ray in another cone,
+  a quadratic function of its coordinates; the pair counts when the partner lies inside that cone and both rays carry a node of
+  shell n, which is a divisibility condition on n. Examples (cone types by corner heights, results/coincidence_classes_D.txt):
+  ray (1, 1, 1) of a type-3 cone with ray (1, 0, 1) of a type-9 cone (present whenever n mod 3 ≠ 1); (5, 4, 2) of type 1
+  with (1, 1, 2) of type 8 (n = 4). X(n) counts these merges; it is irregular (X/n ≤ 25.3 for n ≤ 80; X/a(n) = 0.13 % at
+  n = 80, at most 2.6 %). The icosahedron has none (results/coincidence_classes_I.txt).
+
+Verification (scripts/formula_check.py, results/formula_check.log: FINAL ok; the program only sieves φ, it builds no node):
+O 201 of 201 terms, T 201 of 201, C 121 of 121, I 101 of 101, for R1 and for R2: no mismatch. Controls (one changed piece per
+formula) fail at 201, 199, 97 and 33 terms. D: X(n) = F_D(n) − a(n) ≥ 0 at all 81 terms (R1 and R2) and equal to the X(n)
+measured directly for n ≤ 42. That measurement (scripts/d_structure.py with its own geometry scripts/hgeom.py and its own angle
+key A × X; job hform-dstruct, FINAL ok, results/d_structure.json, d_structure-run.log): own count = terms.txt for n ≤ 42, both
+readings; axis classes = 12Ψ(n) + 6; the quadratic part of F_D is FITTED per n mod 6 on three shells and holds on the other
+24 check points (not proved by hand).
+
+Growth (Σφ(m) over m ≤ x is 3x²/π² + O(x log x); odd m carry 2/3 of it, even m 1/3, 6 | m 1/12, m ≡ 2 or 4 mod 6 1/8 each;
+q(m) = φ(m)/4 up to a bounded-on-average error):
+- O: a(n)/n² → 36/π² = 3.6476 (3.7206 at n = 200; formula at n = 3000: 3.6517).
+- C: → 144/π² = 14.5903 (14.9625 at n = 120; 14.6049 at 3000).
+- I: R1 → 25 + 90/π² = 34.1189 (34.6900 at n = 100; 34.1359 at 3000); R2 → 20 + 90/π² = 29.1189.
+- T: NO single limit: a(n)/n² → 117/(4π²) = 2.9636 along 3 | n and → 243/(8π²) = 3.0776 otherwise (3.1416 at n = 200;
+  formula at n = 2999, 3000, 3001: 3.0816, 2.9670, 3.0811). This is the fluctuation noted under Results.
+- D: F_D(n)/n² → 120 + 108/π² = 130.9427 (R1), 96 + 108/π² = 106.9427 (R2); a(n)/n² has the same limit IF X(n) = o(n²),
+  which the data support (X ≤ 25.3·n for n ≤ 80, mostly 5n to 20n) but which is not proved. At n = 80: a/n² = 133.8206, F_D/n² = 133.9931.
+
+Lean (lean-formula/, module HeptaFormula; needs the HeptaAngles project, where a1, a2 are defined from the 3D model and the
+terms are proved, built next to it; run.sh: FINAL ok, logs/run.out). Proved for all values: red_eq_iff (proportional pairs =
+equal reduced pairs), axis_cone_same_angle and axis_cone_same_angle_iff_red (fact 1, any real vector space, independent u, v),
+card_coprime_pairs (fact 2). Decided by the kernel: a1 = formula for O n < 10, T n < 11, C n < 8, I n < 7 (R1 and R2), and
+for D the gap F_D(n) = a(n) + X(n), n < 5, both readings (as many shells as HeptaAngles had built at the time; run.sh picks
+up more by itself). 64 theorems; axioms of all 11 main theorems within propext, Classical.choice, Quot.sound; 9 controls, all
+fail. NOT in Lean: fact 3 and the formulas for every n (derived above by hand, tested on every term).
+
+FILES: scripts/formula_check.py, hgeom.py, d_structure.py, coincidence_classes.py; results/formula_check.json,
+formula_check.log, d_structure.json, d_structure-run.log, coincidence_classes_D.txt, coincidence_classes_I.txt;
+lean-formula/ (HeptaFormula/Farey.lean, Formulas.lean, Controls.lean, Axioms.lean, py/gen.py, env.sh, run.sh, logs/).

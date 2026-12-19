@@ -1,0 +1,30 @@
+octahedron R1: 201 terms (n = 0..200), mismatches 0 []
+octahedron R2: 201 terms (n = 0..200), mismatches 0 []
+tetrahedron R1: 201 terms (n = 0..200), mismatches 0 []
+tetrahedron R2: 201 terms (n = 0..200), mismatches 0 []
+cube R1: 121 terms (n = 0..120), mismatches 0 []
+cube R2: 121 terms (n = 0..120), mismatches 0 []
+icosahedron R1: 101 terms (n = 0..100), mismatches 0 []
+icosahedron R2: 101 terms (n = 0..100), mismatches 0 []
+control (O without the odd sum to 2n+3 (to 2n+1 instead)): fails at 201 of 201 terms (must be > 0)
+control (T without the bottom-face sum): fails at 199 of 201 terms (must be > 0)
+control (C with phi/4 in place of the quarter count): fails at 97 of 121 terms (must be > 0)
+control (I without the 3 | n term): fails at 33 of 101 terms (must be > 0)
+dodecahedron R1: 81 terms; X(n) = F_D(n) - a(n) >= 0 everywhere: True; equal to the measured X (d_structure): True
+   X = [0, 0, 12, 48, 36, 60, 132, 120, 168, 228, 156, 192, 168, 132, 204, 348, 324, 216, 312, 252, 348, 444, 264, 372, 444, 300, 396, 396, 276, 360, 672, 360, 360, 420, 336, 552, 564, 360, 348, 840, 468, 612, 552, 300, 672, 516, 480, 444, 900, 612, 564, 960, 312, 408, 756, 816, 816, 576, 468, 876, 708, 480, 552, 960, 564, 972, 888, 372, 480, 924, 1032, 852, 1068, 408, 540, 888, 660, 672, 720, 996, 1104]
+   max X/n = 25.3, X/a at the last term = 0.00129, max X/a = 0.0256; F_D(n)/n^2 at the last term 133.9931, a(n)/n^2 133.8206
+dodecahedron R2: 81 terms; X(n) = F_D(n) - a(n) >= 0 everywhere: True; equal to the measured X (d_structure): True
+   X = [0, 0, 0, 24, 0, 24, 48, 72, 48, 132, 36, 120, 36, 60, 36, 180, 72, 132, 84, 144, 60, 204, 72, 264, 144, 96, 144, 192, 24, 252, 156, 276, 24, 228, 96, 228, 132, 228, 72, 564, 24, 432, 108, 192, 252, 192, 144, 288, 276, 276, 96, 600, 24, 300, 144, 396, 132, 288, 96, 636, 96, 360, 156, 420, 72, 528, 300, 228, 24, 588, 192, 696, 204, 264, 132, 348, 144, 372, 144, 840, 120]
+   max X/n = 14.7, X/a at the last term = 0.00017, max X/a = 0.0129; F_D(n)/n^2 at the last term 110.2209, a(n)/n^2 110.2022
+   limits if X(n) = o(n^2) (not proved): R1 120 + 108/pi^2 = 130.9427; R2 96 + 108/pi^2 = 106.9427; F_D(3000)/3000^2 = 131.0211
+  octahedron: a(200)/200^2 = 3.7206   limit 36/pi^2 = 3.6476
+  octahedron: a(3000)/3000^2 = 3.6517   limit 36/pi^2 = 3.6476
+  tetrahedron: a(200)/200^2 = 3.1416   limit (117/4)/pi^2 if 3 | n, (243/8)/pi^2 otherwise = 2.9636 or 3.0776
+  tetrahedron: a(3000)/3000^2 = 2.9670   limit (117/4)/pi^2 if 3 | n, (243/8)/pi^2 otherwise = 2.9636 or 3.0776
+  cube: a(120)/120^2 = 14.9625   limit 144/pi^2 = 14.5903
+  cube: a(3000)/3000^2 = 14.6049   limit 144/pi^2 = 14.5903
+  icosahedron: a(100)/100^2 = 34.6900   limit 25 + 90/pi^2 = 34.1189
+  icosahedron: a(3000)/3000^2 = 34.1359   limit 25 + 90/pi^2 = 34.1189
+  tetrahedron a(n)/n^2 at n = 2999, 3000, 3001: 3.0816, 2.9670, 3.0811
+  icosahedron R2: a(3000)/3000^2 = 29.1392, limit 20 + 90/pi^2 = 29.1189
+FINAL ok
