@@ -28,3 +28,17 @@ Axioms: propext, Classical.choice, Quot.sound only (59 of 59 compared theorems).
 
 Comment / notes for the reviewer: Scope: Theorem 1 of paper #135 for all 56 symbols of Goldberg's 1978 table; the pentagonal prisms 7-II to 7-IX as right prisms (types 2 and 6 to 9 in the normal forms of Section 4 of the paper, under the convexity of the pentagon; types 3 and 4 in every position and size), 7-I right or inclined, inclined 7-II leaning along or across the glide axis; the other inclined prisms are open, and the completeness of the list is not decided. 7-X-0, 7-XV and 7-XV-0 are our reconstructions (no construction in the text). FillsSpace allows reflections. Checks: lake build; the comparator with the three kernels (Lean, NanoDa, con-ron); a copy with the 7-I hypothesis |s| <= 1/2 changed to |s| <= 1 is rejected (theorem statements do not match). The statements and proofs were written with an AI agent (Claude Code, Opus); no independent human line-by-line audit; the paper has not had human peer review.
 ```
+
+
+# Second submission block (19 Dec 2026), commit d1b0552, 60 theorems. Submitted by DICTO 19 Dec 2026 (new submission, Palomar ID blank). palomar_check OK.
+
+```
+Repository: https://github.com/DICTOR-Master/goldberg-revisited-part3-lean
+Commit (full hash): d1b0552a4ee60c6c889ebe449d8019314bd8e122
+Branch: main
+Comparator configuration path: comparator.json
+Palomar ID: (blank)
+Relationship: I am a responsible author/maintainer of the formalisation.
+
+Comment / notes for the reviewer: Theorem 1 of DICTO's paper #135 (DICTO DOI: 10.5281/zenodo.25150972): every class of Goldberg's 1978 table of convex space-filling heptahedra, 7-I to 7-XXXV, fills space for all parameters in the stated ranges; 60 theorems, namespace GoldbergRevisited.Heptahedra. Scope: 7-III and 7-IV are proved for every planar rotation and scaling of the pentagon (c1 + i c2 nonzero), about its corner at the origin with the prism bases horizontal; every other placement is an isometric image. 7-II-s is proved for every base symmetric under a reflection of the plane (goldberg7IIs_symmetric), not only the normal form. 7-X: with delta = L/(2m) - dx/2, the unshifted prism needs m w > L/2; the shifted one 0 < |delta| < w; delta = 0 gives six faces and |delta| > w gives 7-I-s. 7-X-0, 7-XV and 7-XV-0 are our reconstructions (no construction in Goldberg's text), named as such in the opening of README and formalization.yaml. For the prisms over pentagons of types 6 to 8, t = tan(C/2), cot(B/2), cot(A/2) respectively, with the side and angle relations stated in README and checked exactly by scripts/pentagon_relations.py. Pentagonal prisms 7-II to 7-IX as right prisms (7-I right or inclined; inclined 7-II along or across the glide axis); other inclined prisms open; completeness of the list not decided. FillsSpace allows reflections. Checks: Lean 4 v4.35.0-rc2 with Mathlib; axioms propext, Classical.choice, Quot.sound only; Challenge.lean 933 lines; scripts/compare_statements.py; comparator with the three kernels (Lean, NanoDa, con-ron); a copy with the 7-I hypothesis |s| <= 1/2 changed to |s| <= 1 is rejected. The statements and proofs were written with an AI agent (Claude Code, Opus); no independent human line-by-line audit; the paper has not had human peer review.
+```
