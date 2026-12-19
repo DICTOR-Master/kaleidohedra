@@ -1,0 +1,45 @@
+dodecahedron n=0: corners 10, exact turn sum = 360°; numeric 360.000000000000; islands 0 (0 inside the outline); windows 0; union area 17.311969897 = sum 17.311969897; sampled-point mismatches 0/3000
+dodecahedron n=1: corners 10, exact turn sum = 360°; numeric 360.000000000000; islands 2 (0 inside the outline); windows 0; union area 39.965812863 = sum 39.965812863; sampled-point mismatches 0/3000
+dodecahedron n=2: corners 50, exact turn sum = 360°; numeric 360.000000000000; islands 31 (1 inside the outline); windows 1; union area 61.413436658 = sum 61.413436658; sampled-point mismatches 0/3000
+dodecahedron n=3: corners 50, exact turn sum = 360°; numeric 360.000000000000; islands 23 (1 inside the outline); windows 1; union area 103.639854759 = sum 103.639854759; sampled-point mismatches 0/3000
+dodecahedron n=4: corners 50, exact turn sum = 360°; numeric 360.000000000000; islands 71 (1 inside the outline); windows 1; union area 146.026187268 = sum 146.026187269; sampled-point mismatches 0/3000
+dodecahedron n=5: corners 50, exact turn sum = 360°; numeric 360.000000000000; islands 81 (1 inside the outline); windows 1; union area 191.378294948 = sum 191.378294949; sampled-point mismatches 0/3000
+dodecahedron n=6: corners 50, exact turn sum = 360°; numeric 360.000000000000; islands 91 (1 inside the outline); windows 1; union area 255.245222867 = sum 255.245222867; sampled-point mismatches 0/3000
+dodecahedron n=7: corners 50, exact turn sum = 360°; numeric 360.000000000000; islands 129 (1 inside the outline); windows 1; union area 319.820905010 = sum 319.820905010; sampled-point mismatches 0/3000
+dodecahedron: rings that differ from the previous one: [0, 2]
+icosahedron n=0: corners 24, exact turn sum = 360°; numeric 360.000000000000; islands 0 (0 inside the outline); windows 0; union area 17.383683777 = sum 17.383683777; sampled-point mismatches 0/3000
+icosahedron n=1: corners 52, exact turn sum = 360°; numeric 360.000000000000; islands 0 (0 inside the outline); windows 2; union area 47.027291822 = sum 47.027291822; sampled-point mismatches 0/3000
+icosahedron n=2: corners 51, exact turn sum = 360°; numeric 360.000000000000; islands 0 (0 inside the outline); windows 17; union area 86.132658834 = sum 86.132658834; sampled-point mismatches 0/3000
+icosahedron n=3: corners 60, exact turn sum = 360°; numeric 360.000000000000; islands 6 (0 inside the outline); windows 24; union area 129.558935654 = sum 129.558935654; sampled-point mismatches 0/3000
+icosahedron n=4: corners 72, exact turn sum = 360°; numeric 360.000000000000; islands 6 (0 inside the outline); windows 42; union area 174.876449209 = sum 174.876449209; sampled-point mismatches 0/3000
+icosahedron n=5: corners 116, exact turn sum = 360°; numeric 360.000000000000; islands 10 (0 inside the outline); windows 48; union area 229.484825246 = sum 229.484825246; sampled-point mismatches 0/3000
+icosahedron n=6: corners 144, exact turn sum = 360°; numeric 360.000000000000; islands 18 (0 inside the outline); windows 60; union area 305.025090146 = sum 305.025090146; sampled-point mismatches 0/3000
+icosahedron n=7: corners 204, exact turn sum = 360°; numeric 360.000000000000; islands 10 (0 inside the outline); windows 62; union area 383.229296502 = sum 383.229296504; sampled-point mismatches 0/3000
+icosahedron: rings that differ from the previous one: [0, 1, 2, 3, 4, 5, 6, 7]
+cube n=0: corners 16, exact turn sum = 360°; numeric 360.000000000000; islands 0 (0 inside the outline); windows 0; union area 8.000000000 = sum 8.000000000; sampled-point mismatches 0/3000
+cube n=1: corners 32, exact turn sum = 360°; numeric 360.000000000000; islands 0 (0 inside the outline); windows 0; union area 16.000000000 = sum 16.000000000; sampled-point mismatches 0/3000
+cube n=2: corners 48, exact turn sum = 360°; numeric 360.000000000000; islands 4 (0 inside the outline); windows 0; union area 32.000000000 = sum 32.000000000; sampled-point mismatches 0/3000
+cube n=3: corners 64, exact turn sum = 360°; numeric 360.000000000000; islands 4 (0 inside the outline); windows 0; union area 48.000000000 = sum 48.000000000; sampled-point mismatches 0/3000
+cube n=4: corners 80, exact turn sum = 360°; numeric 360.000000000000; islands 8 (0 inside the outline); windows 0; union area 72.000000000 = sum 72.000000000; sampled-point mismatches 0/3000
+cube n=5: corners 96, exact turn sum = 360°; numeric 360.000000000000; islands 8 (0 inside the outline); windows 0; union area 96.000000000 = sum 96.000000000; sampled-point mismatches 0/3000
+cube n=6: corners 112, exact turn sum = 360°; numeric 360.000000000000; islands 12 (0 inside the outline); windows 0; union area 128.000000000 = sum 128.000000000; sampled-point mismatches 0/3000
+cube n=7: corners 128, exact turn sum = 360°; numeric 360.000000000000; islands 12 (0 inside the outline); windows 0; union area 160.000000000 = sum 160.000000000; sampled-point mismatches 0/3000
+cube: rings that differ from the previous one: [0, 1, 2, 3, 4, 5, 6, 7]
+tetrahedron n=0: corners 9, exact turn sum = 360°; numeric 360.000000000000; islands 0 (0 inside the outline); windows 0; union area 2.138000216 = sum 2.138000216; sampled-point mismatches 0/3000
+tetrahedron n=1: corners 15, exact turn sum = 360°; numeric 360.000000000000; islands 0 (0 inside the outline); windows 0; union area 4.790203015 = sum 4.790203015; sampled-point mismatches 0/3000
+tetrahedron n=2: corners 15, exact turn sum = 360°; numeric 360.000000000000; islands 6 (0 inside the outline); windows 0; union area 6.819950055 = sum 6.819950055; sampled-point mismatches 0/3000
+tetrahedron n=3: corners 15, exact turn sum = 360°; numeric 360.000000000000; islands 15 (0 inside the outline); windows 0; union area 9.986355437 = sum 9.986355437; sampled-point mismatches 0/3000
+tetrahedron n=4: corners 39, exact turn sum = 360°; numeric 360.000000000000; islands 7 (7 inside the outline); windows 9; union area 18.538356300 = sum 18.538356300; sampled-point mismatches 0/3000
+tetrahedron n=5: corners 51, exact turn sum = 360°; numeric 360.000000000000; islands 7 (7 inside the outline); windows 10; union area 25.168863297 = sum 25.168863297; sampled-point mismatches 0/3000
+tetrahedron n=6: corners 51, exact turn sum = 360°; numeric 360.000000000000; islands 22 (7 inside the outline); windows 10; union area 29.228357378 = sum 29.228357378; sampled-point mismatches 0/3000
+tetrahedron n=7: corners 51, exact turn sum = 360°; numeric 360.000000000000; islands 32 (7 inside the outline); windows 10; union area 35.561168143 = sum 35.561168143; sampled-point mismatches 0/3000
+tetrahedron: rings that differ from the previous one: [0, 1, 4, 5]
+octahedron n=0: corners 6, exact turn sum = 360°; numeric 360.000000000000; islands 0 (0 inside the outline); windows 0; union area 5.845671476 = sum 5.845671476; sampled-point mismatches 0/3000
+octahedron n=1: corners 6, exact turn sum = 360°; numeric 360.000000000000; islands 4 (0 inside the outline); windows 0; union area 10.392304845 = sum 10.392304845; sampled-point mismatches 0/3000
+octahedron n=2: corners 30, exact turn sum = 360°; numeric 360.000000000000; islands 1 (1 inside the outline); windows 1; union area 22.083647797 = sum 22.083647797; sampled-point mismatches 0/3000
+octahedron n=3: corners 30, exact turn sum = 360°; numeric 360.000000000000; islands 9 (1 inside the outline); windows 1; union area 31.176914536 = sum 31.176914536; sampled-point mismatches 0/3000
+octahedron n=4: corners 54, exact turn sum = 360°; numeric 360.000000000000; islands 2 (2 inside the outline); windows 1; union area 48.713928963 = sum 48.713928963; sampled-point mismatches 0/3000
+octahedron n=5: corners 54, exact turn sum = 360°; numeric 360.000000000000; islands 16 (2 inside the outline); windows 1; union area 62.353829072 = sum 62.353829072; sampled-point mismatches 0/3000
+octahedron n=6: corners 78, exact turn sum = 360°; numeric 360.000000000000; islands 3 (3 inside the outline); windows 1; union area 85.736514974 = sum 85.736514975; sampled-point mismatches 0/3000
+octahedron n=7: corners 78, exact turn sum = 360°; numeric 360.000000000000; islands 23 (3 inside the outline); windows 1; union area 103.923048454 = sum 103.923048454; sampled-point mismatches 0/3000
+octahedron: rings that differ from the previous one: [0, 2, 4, 6]
