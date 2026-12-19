@@ -45,11 +45,11 @@ Comment / notes for the reviewer: Theorem 1 of DICTO's paper #135 (DICTO DOI: 10
 
 Official gate 20 Dec 2026 (PalomarSubmission workflow, mode full, run by us on commit d1b0552, the submitted commit): status pass, stage complete; peak 17.56 GiB (cap 28); 2 h 41 min (budget 5 h 30); kernels con-ron (57,075 declarations) and nanoda accepted; FINAL ok. Warning only: Challenge 933 lines / 49.8 KB above the preferred 300-line review surface.
 
-# Third block (20 Dec 2026): automated review wording, commit 38c2922 (README, formalization.yaml, CLAIMS.md only; Lean files identical to d1b0552, which passed the official gate). palomar_check below.
+# Third block (20 Dec 2026): automated review wording, commit bc1e0d8 (README, formalization.yaml, CLAIMS.md only; Lean files identical to d1b0552, which passed the official gate). palomar_check below.
 
 ```
 Repository: https://github.com/DICTOR-Master/goldberg-revisited-part3-lean
-Commit (full hash): 38c29226f11a1382858b223c5c00ad25d4228f53
+Commit (full hash): bc1e0d8792bcc386dee36fe32cda02f8449a6dd4
 Branch: main
 Comparator configuration path: comparator.json
 Palomar ID: (as the registry shows for this entry; blank if none)
