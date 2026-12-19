@@ -1,0 +1,88 @@
+{
+ "title": "Reading the Voids: Spherical Waves, Harmonics and Golden Bricks in the Gaps of a Packing",
+ "publication_date": "2026-12-19",
+ "description": "<p>We send spherical waves through packings of solids so that the gaps show up dark, read the dark places as rooms joined by windows, and grow golden bricks into them; the Dehn invariant says exactly what can never be filled.</p><p><b>Theorem 1:</b> DICTO's Ogdoecontahedron (OG) and the cut OG have nonzero Dehn invariants. <b>Theorem 2:</b> the room adaptor of every lattice packing of either solid, and DICTO's Bull-horns OG adaptor, carry minus that invariant (or a third of it), so none can be cut into golden rhombohedra or any pieces whose dihedral angles are rational multiples of π.</p><p>Then the tools, in floating point: in the densest lattice packing of the cut OG that we found, the wave field shows one gap room per copy with eight windows; the room closes with one piece, the DICTO Void Keeper; golden rhombohedra fill 84% of the room, and the DICTO Golden Skin round the original OG can be made as thin as wished.</p><p>Version 4 proves Theorem 1 in Lean (Lean 4 with Mathlib, standard axioms only, attached), replacing an unshown finite check in its last step, and states which checks are floating point. No result changes.</p><p>The methods and the Bull-horns adaptor are DICTO's. Computation and proofs with Claude (Anthropic). Licence CC BY-SA 4.0. More at <a href=\"https://dictospheres.com\">dictospheres.com</a>.</p>",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "keywords": [
+  "DICTO",
+  "voids",
+  "gaps",
+  "packing",
+  "spherical waves",
+  "critical points",
+  "spherical harmonics",
+  "Dehn invariant",
+  "golden rhombohedra",
+  "icosahedral tiling",
+  "Ogdoecontahedron",
+  "Bull-horns adaptor",
+  "DICTO Void Keeper",
+  "DICTO Golden Skin"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23968270",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23404688",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23451210",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23351291",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23934349",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23934363",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23966554",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://dictospheres.com",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  }
+ ],
+ "version": "4",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "imprint_publisher": "Zenodo",
+ "communities": [
+  {
+   "identifier": "dicto"
+  }
+ ],
+ "notes": "Version 3 (5 November 2026): §6 answers its open question: golden tetrahedra cannot cancel the OG's Dehn invariant (strong numerical evidence); no completely golden fill.",
+ "upload_type": "publication",
+ "publication_type": "preprint"
+}

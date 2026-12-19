@@ -1,0 +1,79 @@
+{
+ "title": "Plato's Five in the Octet: All Five Platonic Solids Nested in Every Cell, and a Golden Ladder of Crystals to the Quasilattice",
+ "publication_date": "2026-12-19",
+ "description": "<p><b>Theorem 1.</b> In the octet of edge 1 every octahedron holds the nest octahedron &gt; icosahedron (Pacioli) &gt; dodecahedron &gt; cube &gt; tetrahedron, and every tetrahedron holds the same nest at half size: all five Platonic solids sit in every cell of a structure periodic in three directions. <b>Theorem 2.</b> The nest repeats inward and outward by exactly 1/3 per turn, keeping its orientation; the loop cube &gt; icosahedron &gt; dodecahedron &gt; cube repeats by φ/3.</p><p>Also: the fifteen classical inscriptions, fourteen chains through all five solids, the gap pieces Sheriff and Lone-star, supercells from the 120-cell (DICTO's Dodeca-13, which fits in its own central dodecahedron at 1/3), the 600-cell and UNITY. Part 2: on the cubic approximants of the icosahedral quasilattice, rungs 1/1 to 13/8, Theorem 3 counts points = tiles per cell exactly; the icosahedral seats are the triacontahedral vertices, each carrying a nest.</p><p>Version 3 proves the nests, inscriptions, chains, gap pieces, supercells and tile counts in Lean (Lean 4 with Mathlib, standard axioms only, attached), and corrects: 15 seats per cell on 5/3, not 16; all twelve outer octahedra of the Dodeca-13 turned by arctan(1/2); the seat spacing proved on the rungs checked; the dual cube is classical, not new.</p><p>The plan is DICTO's idea, as are UNITY, the Dodeca-13 and the names. Computation and proofs with Claude (Anthropic). Licence CC BY-SA 4.0.</p>",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "keywords": [
+  "DICTO",
+  "Platonic solids",
+  "octet",
+  "Kepler",
+  "Pacioli",
+  "nested polyhedra",
+  "quasicrystal approximants",
+  "golden rhombohedra",
+  "rhombic triacontahedron",
+  "Dodeca-13",
+  "UNITY",
+  "Sheriff",
+  "Lone-star"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C22: Tilings in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 51M20: Polyhedra and polytopes; regular figures, division of spaces",
+   "identifier": "https://zbmath.org/classification/?q=cc:51M20",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52C23: Quasicrystals and aperiodic tilings in discrete geometry",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C23",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23551326",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://dictospheres.com",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.23284106",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ],
+ "version": "3",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "imprint_publisher": "Zenodo",
+ "communities": [
+  {
+   "identifier": "dicto"
+  }
+ ],
+ "notes": "Version 2 (7 November 2026): cites DICTO's Euclid–Kepler–Pacioli cell (#8, DICTO DOI 10.5281/zenodo.23284106), which already nested all five solids in one periodic cell.",
+ "upload_type": "publication",
+ "publication_type": "preprint"
+}

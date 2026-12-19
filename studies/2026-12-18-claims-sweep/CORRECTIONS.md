@@ -108,3 +108,8 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 ## 19 Dec (cont.): 054, 099 Lean and drafts
 - 054 Reading the Voids Thm 1: PROVED in Lean (library 4ef801a, Packets/OGDehn: og_dehn, cutOG_dehn, og_dehn_ne_zero, cutOG_dehn_ne_zero, similar copies, paper scale; three angles not rational multiples of π by integrality, 2p = −28/109, 276/109, 6916/11881). Standard axioms, rechecked. Paper's edge data: no errors. v4 draft: Thm 1 last step replaced; "Exact certificates" → floating-point Manifold booleans; densest lattice = best of 299 local searches (densest-300.log); "never mapped" qualified.
 - 099 Plato's Five in the Octet: 12 Lean modules, 344 theorems, standard axioms (library 34eeb55). Kind A errors found: seats on 5/3 = 15 not 16 (exact); Dodeca-13 outer octahedra all twelve turned by arctan(1/2), none parallel; Thm 3(c) proved only on rungs 1/1–21/13; dual cube listed as new though classical; U ⊃ T needs triangle centres; "disjoint"/"clear of every cap" → meet in boundaries / at tips. 600-cell open share exact 14.1399%. v3 draft placed.
+
+## 19 Dec: released (DICTO "read ok")
+- #47 Every Mix of the Platonic Solids Fills Space, Version 4: Zenodo 25417618 (PDF, study zip cea1e4a, platonic-mixes-lean.zip).
+- #99 Plato's Five in the Octet, Version 3: Zenodo 25417636 (PDF, platos-five-lean.zip).
+- #96 Reading the Voids, Version 4: Zenodo 25417664 (PDF, reading-the-voids-lean.zip).
