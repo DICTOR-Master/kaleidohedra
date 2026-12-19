@@ -1,0 +1,302 @@
+{
+ "dodecahedron R1 from n=0": {
+  "terms": 81,
+  "holdout": 20,
+  "gcd": 6,
+  "a_over_n2_last": [
+   133.98615,
+   134.0199,
+   133.87377,
+   133.84586,
+   133.82063
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 37
+ },
+ "dodecahedron R2 from n=0": {
+  "terms": 81,
+  "holdout": 20,
+  "gcd": 6,
+  "a_over_n2_last": [
+   133.98615,
+   134.0199,
+   133.87377,
+   133.84586,
+   133.82063
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 37
+ },
+ "dodecahedron R1 from n=5": {
+  "terms": 76,
+  "holdout": 19,
+  "gcd": 12,
+  "a_over_n2_last": [
+   133.98615,
+   134.0199,
+   133.87377,
+   133.84586,
+   133.82063
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 34
+ },
+ "dodecahedron R2 from n=5": {
+  "terms": 76,
+  "holdout": 19,
+  "gcd": 6,
+  "a_over_n2_last": [
+   133.98615,
+   134.0199,
+   133.87377,
+   133.84586,
+   133.82063
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 34
+ },
+ "icosahedron R1 from n=0": {
+  "terms": 101,
+  "holdout": 25,
+  "gcd": 10,
+  "a_over_n2_last": [
+   34.66146,
+   34.71995,
+   34.73136,
+   34.71074,
+   34.69
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 46
+ },
+ "icosahedron R2 from n=0": {
+  "terms": 101,
+  "holdout": 25,
+  "gcd": 10,
+  "a_over_n2_last": [
+   34.66146,
+   34.71995,
+   34.73136,
+   34.71074,
+   34.69
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 46
+ },
+ "icosahedron R1 from n=5": {
+  "terms": 96,
+  "holdout": 24,
+  "gcd": 20,
+  "a_over_n2_last": [
+   34.66146,
+   34.71995,
+   34.73136,
+   34.71074,
+   34.69
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 44
+ },
+ "icosahedron R2 from n=5": {
+  "terms": 96,
+  "holdout": 24,
+  "gcd": 10,
+  "a_over_n2_last": [
+   34.66146,
+   34.71995,
+   34.73136,
+   34.71074,
+   34.69
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 44
+ },
+ "cube R1 from n=0": {
+  "terms": 121,
+  "holdout": 30,
+  "gcd": 12,
+  "a_over_n2_last": [
+   15.00357,
+   14.99364,
+   14.97845,
+   14.99809,
+   14.9625
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 55
+ },
+ "cube R2 from n=0": {
+  "terms": 121,
+  "holdout": 30,
+  "gcd": 12,
+  "a_over_n2_last": [
+   15.00357,
+   14.99364,
+   14.97845,
+   14.99809,
+   14.9625
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 55
+ },
+ "cube R1 from n=5": {
+  "terms": 116,
+  "holdout": 29,
+  "gcd": 12,
+  "a_over_n2_last": [
+   15.00357,
+   14.99364,
+   14.97845,
+   14.99809,
+   14.9625
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 52
+ },
+ "cube R2 from n=5": {
+  "terms": 116,
+  "holdout": 29,
+  "gcd": 12,
+  "a_over_n2_last": [
+   15.00357,
+   14.99364,
+   14.97845,
+   14.99809,
+   14.9625
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 52
+ },
+ "tetrahedron R1 from n=0": {
+  "terms": 201,
+  "holdout": 50,
+  "gcd": 3,
+  "a_over_n2_last": [
+   3.13385,
+   3.14401,
+   3.01209,
+   3.13628,
+   3.1416
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 85
+ },
+ "tetrahedron R2 from n=0": {
+  "terms": 201,
+  "holdout": 50,
+  "gcd": 3,
+  "a_over_n2_last": [
+   3.13385,
+   3.14401,
+   3.01209,
+   3.13628,
+   3.1416
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 85
+ },
+ "tetrahedron R1 from n=5": {
+  "terms": 196,
+  "holdout": 49,
+  "gcd": 6,
+  "a_over_n2_last": [
+   3.13385,
+   3.14401,
+   3.01209,
+   3.13628,
+   3.1416
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 83
+ },
+ "tetrahedron R2 from n=5": {
+  "terms": 196,
+  "holdout": 49,
+  "gcd": 6,
+  "a_over_n2_last": [
+   3.13385,
+   3.14401,
+   3.01209,
+   3.13628,
+   3.1416
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 83
+ },
+ "octahedron R1 from n=0": {
+  "terms": 201,
+  "holdout": 50,
+  "gcd": 4,
+  "a_over_n2_last": [
+   3.71658,
+   3.72594,
+   3.71044,
+   3.72172,
+   3.7206
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 85
+ },
+ "octahedron R2 from n=0": {
+  "terms": 201,
+  "holdout": 50,
+  "gcd": 4,
+  "a_over_n2_last": [
+   3.71658,
+   3.72594,
+   3.71044,
+   3.72172,
+   3.7206
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 85
+ },
+ "octahedron R1 from n=5": {
+  "terms": 196,
+  "holdout": 49,
+  "gcd": 8,
+  "a_over_n2_last": [
+   3.71658,
+   3.72594,
+   3.71044,
+   3.72172,
+   3.7206
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 83
+ },
+ "octahedron R2 from n=5": {
+  "terms": 196,
+  "holdout": 49,
+  "gcd": 8,
+  "a_over_n2_last": [
+   3.71658,
+   3.72594,
+   3.71044,
+   3.72172,
+   3.7206
+  ],
+  "linear_recurrence": null,
+  "quasipolynomial_found": null,
+  "quasipolynomial_tried": 83
+ }
+}

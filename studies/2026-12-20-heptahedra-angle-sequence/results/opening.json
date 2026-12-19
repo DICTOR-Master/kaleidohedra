@@ -1,0 +1,212 @@
+{
+ "dodecahedron": [
+  {
+   "polar_deg": 0.0,
+   "n_beams": 1,
+   "angles": []
+  },
+  {
+   "polar_deg": 37.377368141,
+   "n_beams": 3,
+   "angles": [
+    "0\u00b0",
+    "120\u00b0",
+    "240\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 41.810314896,
+   "n_beams": 3,
+   "angles": [
+    "60\u00b0",
+    "180\u00b0",
+    "300\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 70.528779366,
+   "n_beams": 6,
+   "angles": [
+    "0\u00b0 + arctan \u221a(27 - 12*sqrt(5)) = 22.2387560930\u00b0",
+    "120\u00b0 \u2212 arctan \u221a(27 - 12*sqrt(5)) = 97.7612439070\u00b0",
+    "120\u00b0 + arctan \u221a(27 - 12*sqrt(5)) = 142.2387560930\u00b0",
+    "240\u00b0 \u2212 arctan \u221a(27 - 12*sqrt(5)) = 217.7612439070\u00b0",
+    "240\u00b0 + arctan \u221a(27 - 12*sqrt(5)) = 262.2387560930\u00b0",
+    "0\u00b0 \u2212 arctan \u221a(27 - 12*sqrt(5)) = 337.7612439070\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 79.187683036,
+   "n_beams": 3,
+   "angles": [
+    "60\u00b0",
+    "180\u00b0",
+    "300\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 100.812316964,
+   "n_beams": 3,
+   "angles": [
+    "0\u00b0",
+    "120\u00b0",
+    "240\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 109.471220634,
+   "n_beams": 6,
+   "angles": [
+    "60\u00b0 \u2212 arctan \u221a(27 - 12*sqrt(5)) = 37.7612439070\u00b0",
+    "60\u00b0 + arctan \u221a(27 - 12*sqrt(5)) = 82.2387560930\u00b0",
+    "180\u00b0 \u2212 arctan \u221a(27 - 12*sqrt(5)) = 157.7612439070\u00b0",
+    "180\u00b0 + arctan \u221a(27 - 12*sqrt(5)) = 202.2387560930\u00b0",
+    "300\u00b0 \u2212 arctan \u221a(27 - 12*sqrt(5)) = 277.7612439070\u00b0",
+    "300\u00b0 + arctan \u221a(27 - 12*sqrt(5)) = 322.2387560930\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 138.189685104,
+   "n_beams": 3,
+   "angles": [
+    "0\u00b0",
+    "120\u00b0",
+    "240\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 142.622631859,
+   "n_beams": 3,
+   "angles": [
+    "60\u00b0",
+    "180\u00b0",
+    "300\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 180.0,
+   "n_beams": 1,
+   "angles": []
+  }
+ ],
+ "icosahedron": [
+  {
+   "polar_deg": 0.0,
+   "n_beams": 1,
+   "angles": []
+  },
+  {
+   "polar_deg": 63.434948823,
+   "n_beams": 5,
+   "angles": [
+    "0\u00b0",
+    "72\u00b0",
+    "144\u00b0",
+    "216\u00b0",
+    "288\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 116.565051177,
+   "n_beams": 5,
+   "angles": [
+    "36\u00b0",
+    "108\u00b0",
+    "180\u00b0",
+    "252\u00b0",
+    "324\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 180.0,
+   "n_beams": 1,
+   "angles": []
+  }
+ ],
+ "cube": [
+  {
+   "polar_deg": 0.0,
+   "n_beams": 1,
+   "angles": []
+  },
+  {
+   "polar_deg": 54.735610317,
+   "n_beams": 3,
+   "angles": [
+    "0\u00b0",
+    "120\u00b0",
+    "240\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 70.528779366,
+   "n_beams": 3,
+   "angles": [
+    "60\u00b0",
+    "180\u00b0",
+    "300\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 109.471220634,
+   "n_beams": 3,
+   "angles": [
+    "0\u00b0",
+    "120\u00b0",
+    "240\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 125.264389683,
+   "n_beams": 3,
+   "angles": [
+    "60\u00b0",
+    "180\u00b0",
+    "300\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 180.0,
+   "n_beams": 1,
+   "angles": []
+  }
+ ],
+ "tetrahedron": [
+  {
+   "polar_deg": 0.0,
+   "n_beams": 1,
+   "angles": []
+  },
+  {
+   "polar_deg": 109.471220634,
+   "n_beams": 3,
+   "angles": [
+    "0\u00b0",
+    "120\u00b0",
+    "240\u00b0"
+   ]
+  }
+ ],
+ "octahedron": [
+  {
+   "polar_deg": 0.0,
+   "n_beams": 1,
+   "angles": []
+  },
+  {
+   "polar_deg": 90.0,
+   "n_beams": 4,
+   "angles": [
+    "0\u00b0",
+    "90\u00b0",
+    "180\u00b0",
+    "270\u00b0"
+   ]
+  },
+  {
+   "polar_deg": 180.0,
+   "n_beams": 1,
+   "angles": []
+  }
+ ]
+}
