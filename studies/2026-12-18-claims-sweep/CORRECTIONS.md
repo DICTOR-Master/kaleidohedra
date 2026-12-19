@@ -231,3 +231,8 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - 027 OG family: shares exact (OTT 176/3 − 26√5, DBT 493/6 − 73√5/2, OG Rec074); Table 1 exact for OG, OTT, RT; DBT keeps ONLY the (1,1,1) three-fold axis (note in Table 1); DBT leaves the octahedron, envelope leaves the layer; envelope ∩ its h-mirror = 2 corner volumes. Not done: caps congruent up to hand.
 - 030 slide: 22-plane solid = hull of D0 and D0 + u, volume 20 + 8√5, void 4√5 = (2/φ)³(φ³ + ½) (confirms φ³ + ½ at edge 1), 12 pentagons + 10 parallelograms with angles 45°/55.1°/69.3° in counts 2/4/4 (confirms Fig. 4). Not done: the general stretching theorem, other Platonic solids.
 - 031: not done (F7 volumes, cosines, Bain 2 + 2√2 needs ℤ[√2]).
+
+## 20 Dec: correction drafts placed
+- 059 = #98 Narcissus and Covenant v2: narcissus-covenant-v2-correction-2012-0559.pdf (papers/2026-11-04-hexoct-narcissus/v2). Theorem (d) lower lines found exactly 20 Dec: h s = 36(λ + 11/24) on [−11/24, −1/8], c s = 0 on [−11/24, −3/8] and 48(λ + 3/8) on [−3/8, −1/8] (exact at every 1/48).
+- 058 = #97 Narcissus Keyed v2: narcissus-keyed-v2-correction-2012-0603.pdf (papers/2026-11-05-keyed-narcissus/v2).
+- Both wait for the exact 7-XXIX / 66-92 proof (agent running) and the Narc058 zip; release needs DICTO's read ok.
