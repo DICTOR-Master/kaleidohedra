@@ -1,27 +1,66 @@
-HeptaFormula/Controls.lean:14:48: error: Tactic `decide` proved that the proposition
+HeptaFormula/Controls.lean:15:48: error: Tactic `decide` proved that the proposition
   (2, 4) = (1, 2)
 is false
-HeptaFormula/Controls.lean:16:112: error: Tactic `decide` proved that the proposition
+HeptaFormula/Controls.lean:17:112: error: Tactic `decide` proved that the proposition
   {p ∈ Finset.range 1 | 1 ≤ p ∧ p.Coprime (1 - p)}.card = Nat.totient 1
 is false
-HeptaFormula/Controls.lean:18:90: error: Tactic `decide` proved that the proposition
+HeptaFormula/Controls.lean:19:90: error: Tactic `decide` proved that the proposition
   4 * (1 + phiSum 2 (3 + 1) isEven + phiSum 3 (2 * 3 + 1) isOdd) = 88
 is false
-HeptaFormula/Controls.lean:20:44: error: Tactic `decide` proved that the proposition
+HeptaFormula/Controls.lean:21:44: error: Tactic `decide` proved that the proposition
   3 * (1 + psi 4) = 108
 is false
-HeptaFormula/Controls.lean:22:108: error: Tactic `decide` proved that the proposition
+HeptaFormula/Controls.lean:23:108: error: Tactic `decide` proved that the proposition
   6 * (1 + phiSum 2 (2 * 3 + 3) anyM) + 3 * phiSum (2 * 3 + 5) (4 * 3 + 5) isOdd = 300
 is false
-HeptaFormula/Controls.lean:24:67: error: Tactic `decide` proved that the proposition
+HeptaFormula/Controls.lean:25:67: error: Tactic `decide` proved that the proposition
   fI2 3 + 10 * (2 * (3 * 3 / 4) + 1 - 3) = 500
 is false
-HeptaFormula/Controls.lean:26:34: error: Tactic `decide` proved that the proposition
+HeptaFormula/Controls.lean:27:34: error: Tactic `decide` proved that the proposition
   fI 2 = 290
 is false
-HeptaFormula/Controls.lean:28:34: error: Tactic `decide` proved that the proposition
+HeptaFormula/Controls.lean:29:34: error: Tactic `decide` proved that the proposition
   fD 2 = 1140
 is false
-HeptaFormula/Controls.lean:29:36: error: Tactic `decide` proved that the proposition
+HeptaFormula/Controls.lean:30:36: error: Tactic `decide` proved that the proposition
   fD2 3 = 1860
+is false
+HeptaFormula/Controls.lean:33:136: error: Tactic `decide` proved that the proposition
+  fO 3 = 4 * (1 + phiSum 2 (3 + 1) isEven + phiSum 3 (2 * 3 + 1) isOdd)
+is false
+HeptaFormula/Controls.lean:34:140: error: Tactic `decide` proved that the proposition
+  fO 3 = 4 * (1 + phiSum 2 (3 + 1) isEven + phiSum 3 (2 * 3 + 1) isOdd)
+is false
+HeptaFormula/Controls.lean:36:91: error: Tactic `decide` proved that the proposition
+  fT 4 = 3 * (1 + psi 4)
+is false
+HeptaFormula/Controls.lean:37:95: error: Tactic `decide` proved that the proposition
+  fT 4 = 3 * (1 + psi 4)
+is false
+HeptaFormula/Controls.lean:39:141: error: Tactic `decide` proved that the proposition
+  fC 3 = 6 * (1 + phiSum 2 (2 * 3 + 3) anyM) + 3 * phiSum (2 * 3 + 5) (4 * 3 + 5) isOdd
+is false
+HeptaFormula/Controls.lean:40:145: error: Tactic `decide` proved that the proposition
+  fC 3 = 6 * (1 + phiSum 2 (2 * 3 + 3) anyM) + 3 * phiSum (2 * 3 + 5) (4 * 3 + 5) isOdd
+is false
+HeptaFormula/Controls.lean:43:34: error: Tactic `decide` proved that the proposition
+  presO 3 6
+is false
+HeptaFormula/Controls.lean:44:34: error: Tactic `decide` proved that the proposition
+  presT 4 6
+is false
+HeptaFormula/Controls.lean:45:36: error: Tactic `decide` proved that the proposition
+  presC 1 2 5
+is false
+HeptaFormula/Controls.lean:47:62: error: Tactic `decide` proved that the proposition
+  (sector 5 fun m => m ≤ 5).card = 8
+is false
+HeptaFormula/Controls.lean:49:43: error: Tactic `decide` proved that the proposition
+  key2 1 2 = key2 2 1
+is false
+HeptaFormula/Controls.lean:50:63: error: Tactic `decide` proved that the proposition
+  secKey Ms3 (1, 0) = secKey Ms3 (0, 1)
+is false
+HeptaFormula/Controls.lean:52:40: error: Tactic `decide` proved that the proposition
+  quarter 9 = 1
 is false

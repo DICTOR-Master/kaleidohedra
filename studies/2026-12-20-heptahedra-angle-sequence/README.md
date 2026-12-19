@@ -148,14 +148,37 @@ q(m) = φ(m)/4 up to a bounded-on-average error):
 - D: F_D(n)/n² → 120 + 108/π² = 130.9427 (R1), 96 + 108/π² = 106.9427 (R2); a(n)/n² has the same limit IF X(n) = o(n²),
   which the data support (X ≤ 25.3·n for n ≤ 80, mostly 5n to 20n) but which is not proved. At n = 80: a/n² = 133.8206, F_D/n² = 133.9931.
 
-Lean (lean-formula/, module HeptaFormula; needs the HeptaAngles project, where a1, a2 are defined from the 3D model and the
-terms are proved, built next to it; run.sh: FINAL ok, logs/run.out). Proved for all values: red_eq_iff (proportional pairs =
-equal reduced pairs), axis_cone_same_angle and axis_cone_same_angle_iff_red (fact 1, any real vector space, independent u, v),
-card_coprime_pairs (fact 2). Decided by the kernel: a1 = formula for O n < 10, T n < 11, C n < 8, I n < 7 (R1 and R2), and
-for D the gap F_D(n) = a(n) + X(n), n < 5, both readings (as many shells as HeptaAngles had built at the time; run.sh picks
-up more by itself). 64 theorems; axioms of all 11 main theorems within propext, Classical.choice, Quot.sound; 9 controls, all
-fail. NOT in Lean: fact 3 and the formulas for every n (derived above by hand, tested on every term).
+Proved in Lean (20 Dec 2026; lean-formula/, module HeptaFormula; run.sh: FINAL ok, logs/run.out). `a1`, `a2` are the counts
+of readings R1, R2 exactly as defined from the 3D model in the HeptaAngles project (which must be built next to it).
+- PROVED FOR EVERY n (theorems, not term checks), both readings:
+  O: octahedron_formula_all : ∀ n, a1 octahedron n = fO n; octahedron_formula_all_R2 : ∀ n, a2 octahedron n = fO n (Octa.lean);
+  T: tetrahedron_formula_all, tetrahedron_formula_all_R2 (= fT n; Tetra.lean);
+  C: cube_formula_all, cube_formula_all_R2 (= fC n; Cube.lean).
+  So for O, T, C the formula is the sequence, and R2 = R1 at every shell.
+- How. Fact 3 (the presence rule) is now proved: pres_only_if / pres_if (O: p + q even ≤ n+1, or odd ≤ 2n+3);
+  presT_only_if_A, presT_only_if_B, presT_if (T: also p + q even ≤ 2n, ≡ 2n mod 6, from the piece opposite the axis corner);
+  presC_only_if, presC_if (C: p + q ≤ 2n+3, or odd ≤ 4n+5 with the even entry divisible by 4). The angle of a node is
+  turned into a key (key2: signs + reduced pair, O; secKey: sector + reduced pair in the sector, T three sectors of 120°,
+  C six of 60°), proved to be equal exactly for equal angles (key2_eq_iff, secKey_eq_iff, sameDir_111); the symmetry round
+  the axis is checked on the body pieces (tet_mapsTo/Onto, cube_mapsTo/Onto), so one sector is counted (angleCount_111);
+  the reduced pairs with a given p + q number φ(p + q) (card_sector), and for the cube those with 4 | q number quarter(m)
+  (card_S2a_fiber). R2: every direction is reached by an outer corner (the same theorems for any node set between the outer
+  corners and all corners).
+- ONLY FOR CHECKED n (kernel, against the terms proved from the 3D model): I: a1 = fI n and a2 = fI2 n for n < 8;
+  D: the gap F_D(n) = a(n) + X(n) for n < 5, both readings. (O n < 11, T n < 11, C n < 8 are also checked this way,
+  now corollaries.) run.sh picks up more terms by itself.
+- NOT PROVED for every n: the icosahedron formulas (R1, R2). What resists: the ten middle cones have coordinates in Z[φ];
+  one needs (a) two middle nodes have the same angle only on one ray from O or in a mirror plane through the axis (an
+  irrationality argument per pair of cones), (b) the number of distinct rays of a cone's nodes (the quadratic part, with the
+  3 | n coincidence between the planes 2n and 2n+3), (c) the meeting of the two staggered pentagons of axis cones (only the
+  direction (1, 1)). The axis-cone part would reuse Sector.lean. The dodecahedron has no closed formula (see above).
+- Checks: 199 theorems and lemmas; #print axioms of 30 theorems (the 6 for every n, the steps above, the term theorems), all
+  within propext, Classical.choice, Quot.sound; no sorry, native_decide or axiom; 22 controls, all fail (one changed
+  formula per every-n theorem and reading, a false instance of each presence rule, of the pair count, of the keys and of
+  the quarter count, and the 9 earlier ones).
+- Also proved for all values (Farey.lean): red_eq_iff, axis_cone_same_angle, axis_cone_same_angle_iff_red, card_coprime_pairs.
 
 FILES: scripts/formula_check.py, hgeom.py, d_structure.py, coincidence_classes.py; results/formula_check.json,
 formula_check.log, d_structure.json, d_structure-run.log, coincidence_classes_D.txt, coincidence_classes_I.txt;
-lean-formula/ (HeptaFormula/Farey.lean, Formulas.lean, Controls.lean, Axioms.lean, py/gen.py, env.sh, run.sh, logs/).
+lean-formula/ (HeptaFormula/Farey.lean, Defs.lean, Sector.lean, Octa.lean, Plane.lean, Tetra.lean, Cube.lean, Formulas.lean,
+Controls.lean, Axioms.lean, py/gen.py, env.sh, run.sh, logs/).
