@@ -32,3 +32,28 @@ set per solid; the smallest turn stays D 36°, I 15.52° (44.48° at n = 3, 5), 
 SURPRISE: the section of a cluster is not a set of closed nested rings: the shells meet the plane in many separate islands
 (the windows of the shells), and for D, T, O the core part grows only every few shells or not at all.
 OPEN (for DICTO): what the term is (corners, spikes/pits, or turn angles); whether islands should count; another plane.
+
+## Pilot 2: angles round a corner axis (20 Dec 2026)
+DICTO: "so the first part of the DICTO icosahedron sequence should be 0, 72, 144, 216, 288, 360"; "my cut was from counting round the
+beams of my model at the very centre closest to central nodes, just select the most logical to reflect that kind of count".
+METHOD: axis from the centre through one corner of the solid (I 5-fold, O 4-fold, D C T 3-fold); nodes = piece corners, beams =
+piece edges; azimuth round the axis from the body node nearest the axis on the corner's side. Rings: (c) the beams at the centre
+grouped by angle from the axis (cones), (b) nodes by distance from the centre (r²), (a) nodes by shell 0..7.
+Scripts: scripts/beam_angles.py (job hfr-beams7, FINAL ok), scripts/fig_beams.py. Results: results/beams.json, results/beams-run.log.
+Page: figures/heptahedra-beam-angles-pilot-2012-0557.pdf.
+CHECKS: every ring's angle set is invariant under the corner rotation; centre-beam azimuths recomputed at 50 digits; the
+icosahedron test (first cone of centre beams = 0, 72, 144, 216, 288) true. Numerical lesson: the axis must come from the unrounded
+corner (a 1e-9-rounded axis tilts and breaks symmetry at shell 4+).
+RESULTS
+- I: (c) cone 63.43° (the five corners next to the axis corner): 0, 72, 144, 216, 288 (closing at 360) = DICTO's count; next cone
+  116.57°: 36, 108, 180, 252, 324; then the opposite corner on the axis. (b) first sphere: all ten at multiples of 36°; then 50, 20,
+  10, 50, ... angles. (a) shells: 50, 140, 300, 500, 820, 1200, 1560, 2120 angles; smallest gap 1.795° -> 0.00495°; sets not nested.
+- D: (c) cones 0, 120, 240 / 60, 180, 300 (face-centre and corner beams), 6-angle cones at k·120° ± α, α = arctan √(27-12√5)
+  = 22.24°. (a) 162 ... 8136 angles; smallest gap 0.254° -> 0.00028° (not every shell); not nested.
+- C: (c) 0, 120, 240 / 60, 180, 300. (a) 36 ... 1080 angles; gap 8.21° -> 0.0647°, shrinking every shell; each shell holds the previous.
+- T: (c) one cone: 0, 120, 240. (a) 9 (0, 30, 90, 120, 150, 210, 240, 270, 330), 24, 48, 72, 108, 150, 174, 240; gap 30° -> 0.293°;
+  nested for shells 1-3 only.
+- O: (c) 0, 90, 180, 270. (a) 12 (0, 90, ... ± arctan(1/2)), 32, 56, 88, 128, 184, 216, 296; gap 26.57° -> 0.40°; always nested.
+DIVISIONS: by shell the divisions do get finer outwards for all five (smallest gap shrinks; every shell for I, C, T, O); the sets
+refine (each holds the previous) for C and O always, T for shells 1-3, never for I and D. By distance (b) they do not: spheres
+alternate between coarse sets (e.g. I 36°, 18°) and fine ones.
