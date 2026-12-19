@@ -1,0 +1,9459 @@
+{
+ "dodecahedron": {
+  "basis": {
+   "\u03b1": {
+    "label": "arccos \u221a(5/9)",
+    "deg": 41.810314895778596
+   },
+   "\u03b2": {
+    "label": "arccos \u221a(1/3+2/15\u221a5)",
+    "deg": 37.37736814064969
+   }
+  },
+  "relations": [
+   "arccos \u221a(1/2\u22121/6\u221a5) = 90\u00b0 \u2212 1/2\u00b7\u03b1",
+   "arccos \u221a(2/3\u22122/15\u221a5) = 90\u00b0 \u2212 \u03b2"
+  ],
+  "rings": [
+   {
+    "n": 0,
+    "pieces": 60,
+    "closed": {
+     "corners": 212,
+     "spikes": 92,
+     "pits": 120,
+     "flat": 0,
+     "convex": 0,
+     "concave": 32,
+     "saddle": 180,
+     "chi": 2,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 3.1738347472201763e-37,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": -36.0,
+       "count": 60,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 60,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 60,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": [
+      -36.0,
+      -30.189685104,
+      2.754736281,
+      135.735791156,
+      150.948425521
+     ]
+    },
+    "open": {
+     "corners": 212,
+     "spikes": 92,
+     "pits": 120,
+     "flat": 0,
+     "convex": 0,
+     "concave": 32,
+     "saddle": 180,
+     "chi": 2,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 3.1738347472201763e-37,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": -36.0,
+       "count": 60,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 60,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 60,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": [
+      -36.0,
+      -30.189685104,
+      2.754736281,
+      135.735791156,
+      150.948425521
+     ]
+    }
+   },
+   {
+    "n": 1,
+    "pieces": 240,
+    "closed": {
+     "corners": 932,
+     "spikes": 242,
+     "pits": 690,
+     "flat": 0,
+     "convex": 0,
+     "concave": 122,
+     "saddle": 810,
+     "chi": -178,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 1.504632769052528e-36,
+     "total_deficit_num": -64080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      90.0
+     ],
+     "distinct": [
+      {
+       "deg": -252.0,
+       "count": 120,
+       "exact": "-252\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 60,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 30,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 30
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 60,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 60,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 60,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 180,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 120,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 120,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 201.6246339271434,
+       "count": 60,
+       "exact": "360\u00b0 \u2212 2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 60
+       }
+      },
+      {
+       "deg": 210.49052743740123,
+       "count": 30,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 30
+       }
+      }
+     ],
+     "new_values": [
+      -252.0,
+      -216.0,
+      -210.490527437,
+      -201.624633927,
+      -146.754736281,
+      -113.810314896,
+      201.624633927,
+      210.490527437
+     ]
+    },
+    "open": {
+     "corners": 1112,
+     "spikes": 572,
+     "pits": 480,
+     "flat": 60,
+     "convex": 360,
+     "concave": 32,
+     "saddle": 720,
+     "chi": 2,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 3.4089336173846338e-37,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": -146.7547362812994,
+       "count": 60,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 60,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 180,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 120,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -8.865893510257806,
+       "count": 60,
+       "exact": "\u2212 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 60,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 120,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 8.865893510257806,
+       "count": 60,
+       "exact": "2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 37.5277893072396,
+       "count": 120,
+       "exact": "54\u00b0 + 1/2\u00b7\u03b1 \u2212 \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 120
+       }
+      },
+      {
+       "deg": 70.4722106927604,
+       "count": 120,
+       "exact": "54\u00b0 \u2212 1/2\u00b7\u03b1 + \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 120
+       }
+      },
+      {
+       "deg": 72.0,
+       "count": 120,
+       "exact": "72\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 120
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": [
+      -146.754736281,
+      -113.810314896,
+      -8.86589351,
+      0.0,
+      8.86589351,
+      37.527789307,
+      70.472210693,
+      72.0
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "pieces": 600,
+    "closed": {
+     "corners": 2402,
+     "spikes": 452,
+     "pits": 1950,
+     "flat": 0,
+     "convex": 0,
+     "concave": 272,
+     "saddle": 2130,
+     "chi": -778,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 2.407412430484045e-35,
+     "total_deficit_num": -280080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      390.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 60,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 120,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -252.0,
+       "count": 360,
+       "exact": "-252\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 240,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 90,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 90
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 180,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 180,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 180,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 360,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 180,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 180,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 201.6246339271434,
+       "count": 120,
+       "exact": "360\u00b0 \u2212 2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 120
+       }
+      },
+      {
+       "deg": 210.49052743740123,
+       "count": 60,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 60
+       }
+      },
+      {
+       "deg": 243.43494882292202,
+       "count": 60,
+       "exact": "360\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 60
+       }
+      }
+     ],
+     "new_values": [
+      -486.869897646,
+      -368.565051177,
+      243.434948823
+     ]
+    },
+    "open": {
+     "corners": 3002,
+     "spikes": 1592,
+     "pits": 1290,
+     "flat": 120,
+     "convex": 1260,
+     "concave": 32,
+     "saddle": 1710,
+     "chi": -178,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 9.027796614315168e-36,
+     "total_deficit_num": -64080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      90.0
+     ],
+     "distinct": [
+      {
+       "deg": -368.565051177078,
+       "count": 120,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 60,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 30,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 30
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 60,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 180,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 180,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 360,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 180,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -8.865893510257806,
+       "count": 120,
+       "exact": "\u2212 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 120,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 180,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 8.865893510257806,
+       "count": 120,
+       "exact": "2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 32.94442138552079,
+       "count": 60,
+       "exact": "\u2212 \u03b1 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 60
+       }
+      },
+      {
+       "deg": 37.5277893072396,
+       "count": 360,
+       "exact": "54\u00b0 + 1/2\u00b7\u03b1 \u2212 \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 360
+       }
+      },
+      {
+       "deg": 41.810314895778596,
+       "count": 120,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 120
+       }
+      },
+      {
+       "deg": 70.4722106927604,
+       "count": 360,
+       "exact": "54\u00b0 \u2212 1/2\u00b7\u03b1 + \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 360
+       }
+      },
+      {
+       "deg": 72.0,
+       "count": 360,
+       "exact": "72\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 360
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": [
+      -368.565051177,
+      -216.0,
+      -210.490527437,
+      -201.624633927,
+      32.944421386,
+      41.810314896
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "pieces": 1200,
+    "closed": {
+     "corners": 4862,
+     "spikes": 722,
+     "pits": 4140,
+     "flat": 0,
+     "convex": 0,
+     "concave": 482,
+     "saddle": 4380,
+     "chi": -2038,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 1.3240768367662246e-34,
+     "total_deficit_num": -733680.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      1020.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 240,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 480,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -252.0,
+       "count": 720,
+       "exact": "-252\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 720
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 600,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 180,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 360,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 360,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 360,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 600,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 240,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 240,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 201.6246339271434,
+       "count": 180,
+       "exact": "360\u00b0 \u2212 2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 180
+       }
+      },
+      {
+       "deg": 210.49052743740123,
+       "count": 90,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 90
+       }
+      },
+      {
+       "deg": 243.43494882292202,
+       "count": 180,
+       "exact": "360\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 180
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 6122,
+     "spikes": 3152,
+     "pits": 2790,
+     "flat": 180,
+     "convex": 2700,
+     "concave": 32,
+     "saddle": 3390,
+     "chi": -778,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 1.925929944387236e-34,
+     "total_deficit_num": -280080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      390.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 60,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 480,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 240,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 90,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 90
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 180,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 360,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 360,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 600,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 240,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -8.865893510257806,
+       "count": 180,
+       "exact": "\u2212 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 180,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 240,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 8.865893510257806,
+       "count": 180,
+       "exact": "2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 32.94442138552079,
+       "count": 180,
+       "exact": "\u2212 \u03b1 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 180
+       }
+      },
+      {
+       "deg": 37.5277893072396,
+       "count": 720,
+       "exact": "54\u00b0 + 1/2\u00b7\u03b1 \u2212 \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 720
+       }
+      },
+      {
+       "deg": 41.810314895778596,
+       "count": 360,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 360
+       }
+      },
+      {
+       "deg": 70.4722106927604,
+       "count": 720,
+       "exact": "54\u00b0 \u2212 1/2\u00b7\u03b1 + \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 720
+       }
+      },
+      {
+       "deg": 72.0,
+       "count": 720,
+       "exact": "72\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 720
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": [
+      -486.869897646
+     ]
+    }
+   },
+   {
+    "n": 4,
+    "pieces": 2100,
+    "closed": {
+     "corners": 8552,
+     "spikes": 1052,
+     "pits": 7500,
+     "flat": 0,
+     "convex": 0,
+     "concave": 752,
+     "saddle": 7800,
+     "chi": -4198,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 1.7092628256436718e-33,
+     "total_deficit_num": -1511280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      2100.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 600,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 1200,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1200
+       }
+      },
+      {
+       "deg": -252.0,
+       "count": 1200,
+       "exact": "-252\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1200
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 1200,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1200
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 300,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 600,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 600,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 600,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 900,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 300,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 300,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 201.6246339271434,
+       "count": 240,
+       "exact": "360\u00b0 \u2212 2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 240
+       }
+      },
+      {
+       "deg": 210.49052743740123,
+       "count": 120,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 120
+       }
+      },
+      {
+       "deg": 243.43494882292202,
+       "count": 360,
+       "exact": "360\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 360
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 10712,
+     "spikes": 5252,
+     "pits": 5220,
+     "flat": 240,
+     "convex": 4680,
+     "concave": 32,
+     "saddle": 6000,
+     "chi": -2038,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 2.7685242950566515e-34,
+     "total_deficit_num": -733680.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      1020.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 240,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 1200,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1200
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 600,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 180,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 360,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 600,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 600,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 900,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 300,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": -8.865893510257806,
+       "count": 240,
+       "exact": "\u2212 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 240,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 300,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 8.865893510257806,
+       "count": 240,
+       "exact": "2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 32.94442138552079,
+       "count": 360,
+       "exact": "\u2212 \u03b1 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 360
+       }
+      },
+      {
+       "deg": 37.5277893072396,
+       "count": 1200,
+       "exact": "54\u00b0 + 1/2\u00b7\u03b1 \u2212 \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1200
+       }
+      },
+      {
+       "deg": 41.810314895778596,
+       "count": 720,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 720
+       }
+      },
+      {
+       "deg": 70.4722106927604,
+       "count": 1200,
+       "exact": "54\u00b0 \u2212 1/2\u00b7\u03b1 + \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1200
+       }
+      },
+      {
+       "deg": 72.0,
+       "count": 1200,
+       "exact": "72\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1200
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 5,
+    "pieces": 3360,
+    "closed": {
+     "corners": 13712,
+     "spikes": 1442,
+     "pits": 12270,
+     "flat": 0,
+     "convex": 0,
+     "concave": 1082,
+     "saddle": 12630,
+     "chi": -7498,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 5.151862601235856e-33,
+     "total_deficit_num": -2699280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      3750.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 1200,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1200
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 2400,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2400
+       }
+      },
+      {
+       "deg": -252.0,
+       "count": 1800,
+       "exact": "-252\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1800
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 2100,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2100
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 450,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 450
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 900,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 900,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 900,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 1260,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 360,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 360,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 201.6246339271434,
+       "count": 300,
+       "exact": "360\u00b0 \u2212 2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 300
+       }
+      },
+      {
+       "deg": 210.49052743740123,
+       "count": 150,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 150
+       }
+      },
+      {
+       "deg": 243.43494882292202,
+       "count": 600,
+       "exact": "360\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 600
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 17012,
+     "spikes": 7892,
+     "pits": 8820,
+     "flat": 300,
+     "convex": 7200,
+     "concave": 32,
+     "saddle": 9780,
+     "chi": -4198,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 6.7407548053553255e-34,
+     "total_deficit_num": -1511280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      2100.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 600,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 2400,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2400
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 1200,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1200
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 300,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 600,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 900,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 900,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 1260,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 360,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -8.865893510257806,
+       "count": 300,
+       "exact": "\u2212 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 300,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 360,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 8.865893510257806,
+       "count": 300,
+       "exact": "2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 32.94442138552079,
+       "count": 600,
+       "exact": "\u2212 \u03b1 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 600
+       }
+      },
+      {
+       "deg": 37.5277893072396,
+       "count": 1800,
+       "exact": "54\u00b0 + 1/2\u00b7\u03b1 \u2212 \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1800
+       }
+      },
+      {
+       "deg": 41.810314895778596,
+       "count": 1200,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1200
+       }
+      },
+      {
+       "deg": 70.4722106927604,
+       "count": 1800,
+       "exact": "54\u00b0 \u2212 1/2\u00b7\u03b1 + \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1800
+       }
+      },
+      {
+       "deg": 72.0,
+       "count": 1800,
+       "exact": "72\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1800
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 6,
+    "pieces": 5040,
+    "closed": {
+     "corners": 20582,
+     "spikes": 1892,
+     "pits": 18690,
+     "flat": 0,
+     "convex": 0,
+     "concave": 1472,
+     "saddle": 19110,
+     "chi": -12178,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 1.3770399102368736e-32,
+     "total_deficit_num": -4384080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      6090.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 2100,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2100
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 4200,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 4200
+       }
+      },
+      {
+       "deg": -252.0,
+       "count": 2520,
+       "exact": "-252\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2520
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 3360,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 3360
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 630,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 630
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 1260,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 1260,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 1260,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 1680,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 420,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 420,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 201.6246339271434,
+       "count": 360,
+       "exact": "360\u00b0 \u2212 2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 360
+       }
+      },
+      {
+       "deg": 210.49052743740123,
+       "count": 180,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 180
+       }
+      },
+      {
+       "deg": 243.43494882292202,
+       "count": 900,
+       "exact": "360\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 900
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 25262,
+     "spikes": 11072,
+     "pits": 13830,
+     "flat": 360,
+     "convex": 10260,
+     "concave": 32,
+     "saddle": 14970,
+     "chi": -7498,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 4.8629731095777705e-33,
+     "total_deficit_num": -2699280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      3750.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 1200,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1200
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 4200,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 4200
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 2100,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2100
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 450,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 450
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 900,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 1260,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 1260,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 1680,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 420,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": -8.865893510257806,
+       "count": 360,
+       "exact": "\u2212 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 360,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 420,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": 8.865893510257806,
+       "count": 360,
+       "exact": "2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 32.94442138552079,
+       "count": 900,
+       "exact": "\u2212 \u03b1 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 900
+       }
+      },
+      {
+       "deg": 37.5277893072396,
+       "count": 2520,
+       "exact": "54\u00b0 + 1/2\u00b7\u03b1 \u2212 \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 2520
+       }
+      },
+      {
+       "deg": 41.810314895778596,
+       "count": 1800,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1800
+       }
+      },
+      {
+       "deg": 70.4722106927604,
+       "count": 2520,
+       "exact": "54\u00b0 \u2212 1/2\u00b7\u03b1 + \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 2520
+       }
+      },
+      {
+       "deg": 72.0,
+       "count": 2520,
+       "exact": "72\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 2520
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 7,
+    "pieces": 7200,
+    "closed": {
+     "corners": 29402,
+     "spikes": 2402,
+     "pits": 27000,
+     "flat": 0,
+     "convex": 0,
+     "concave": 1922,
+     "saddle": 27480,
+     "chi": -18478,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 2.0318560913285338e-32,
+     "total_deficit_num": -6652080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      9240.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 3360,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 3360
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 6720,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 6720
+       }
+      },
+      {
+       "deg": -252.0,
+       "count": 3360,
+       "exact": "-252\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 3360
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 5040,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 5040
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 840,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 840
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 1680,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 1680,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 1680,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 2160,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2160
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 480,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 480,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 201.6246339271434,
+       "count": 420,
+       "exact": "360\u00b0 \u2212 2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 420
+       }
+      },
+      {
+       "deg": 210.49052743740123,
+       "count": 210,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 210
+       }
+      },
+      {
+       "deg": 243.43494882292202,
+       "count": 1260,
+       "exact": "360\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 1260
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 35702,
+     "spikes": 14792,
+     "pits": 20490,
+     "flat": 420,
+     "convex": 13860,
+     "concave": 32,
+     "saddle": 21810,
+     "chi": -12178,
+     "min_abs": 2.754736281299391,
+     "descartes_err": 4.1022307815448124e-32,
+     "total_deficit_num": -4384080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      6090.0
+     ],
+     "distinct": [
+      {
+       "deg": -486.86989764584405,
+       "count": 2100,
+       "exact": "-720\u00b0 + 2\u00b7\u03b1 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2100
+       }
+      },
+      {
+       "deg": -368.565051177078,
+       "count": 6720,
+       "exact": "-252\u00b0 \u2212 \u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 6720
+       }
+      },
+      {
+       "deg": -216.0,
+       "count": 3360,
+       "exact": "-216\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 3360
+       }
+      },
+      {
+       "deg": -210.49052743740123,
+       "count": 630,
+       "exact": "-360\u00b0 + 4\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 630
+       }
+      },
+      {
+       "deg": -201.6246339271434,
+       "count": 1260,
+       "exact": "-360\u00b0 + 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -146.7547362812994,
+       "count": 1680,
+       "exact": "-72\u00b0 \u2212 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -113.8103148957786,
+       "count": 1680,
+       "exact": "-72\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -36.0,
+       "count": 2160,
+       "exact": "-36\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2160
+       }
+      },
+      {
+       "deg": -30.1896851042214,
+       "count": 480,
+       "exact": "-72\u00b0 + \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -8.865893510257806,
+       "count": 420,
+       "exact": "\u2212 2\u00b7\u03b1 + 2\u00b7\u03b2",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 420,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": 2.754736281299391,
+       "count": 480,
+       "exact": "-72\u00b0 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": 8.865893510257806,
+       "count": 420,
+       "exact": "2\u00b7\u03b1 \u2212 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": 32.94442138552079,
+       "count": 1260,
+       "exact": "\u2212 \u03b1 + 2\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1260
+       }
+      },
+      {
+       "deg": 37.5277893072396,
+       "count": 3360,
+       "exact": "54\u00b0 + 1/2\u00b7\u03b1 \u2212 \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 3360
+       }
+      },
+      {
+       "deg": 41.810314895778596,
+       "count": 2520,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 2520
+       }
+      },
+      {
+       "deg": 70.4722106927604,
+       "count": 3360,
+       "exact": "54\u00b0 \u2212 1/2\u00b7\u03b1 + \u03b2",
+       "sign": "spike",
+       "shapes": {
+        "convex": 3360
+       }
+      },
+      {
+       "deg": 72.0,
+       "count": 3360,
+       "exact": "72\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 3360
+       }
+      },
+      {
+       "deg": 135.73579115610184,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b2",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      },
+      {
+       "deg": 150.948425521107,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": []
+    }
+   }
+  ],
+  "core_sr": [
+   0.209439510239
+  ],
+  "pieces": [
+   60,
+   180,
+   360,
+   600,
+   900,
+   1260,
+   1680,
+   2160
+  ]
+ },
+ "icosahedron": {
+  "basis": {
+   "\u03b1": {
+    "label": "arccos \u221a(1/5)",
+    "deg": 63.43494882292201
+   }
+  },
+  "relations": [
+   "arccos \u221a(1/2\u22121/10\u221a5) = 90\u00b0 \u2212 1/2\u00b7\u03b1"
+  ],
+  "rings": [
+   {
+    "n": 0,
+    "pieces": 20,
+    "closed": {
+     "corners": 72,
+     "spikes": 72,
+     "pits": 0,
+     "flat": 0,
+     "convex": 0,
+     "concave": 12,
+     "saddle": 60,
+     "chi": 2,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 9.4039548065783e-38,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": 3.434948822922011,
+       "count": 60,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": [
+      3.434948823,
+      42.825255885
+     ]
+    },
+    "open": {
+     "corners": 72,
+     "spikes": 72,
+     "pits": 0,
+     "flat": 0,
+     "convex": 0,
+     "concave": 12,
+     "saddle": 60,
+     "chi": 2,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 9.4039548065783e-38,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": 3.434948822922011,
+       "count": 60,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": [
+      3.434948823,
+      42.825255885
+     ]
+    }
+   },
+   {
+    "n": 1,
+    "pieces": 80,
+    "closed": {
+     "corners": 312,
+     "spikes": 162,
+     "pits": 150,
+     "flat": 0,
+     "convex": 0,
+     "concave": 42,
+     "saddle": 270,
+     "chi": -58,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 9.027796614315168e-36,
+     "total_deficit_num": -20880.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      30.0
+     ],
+     "distinct": [
+      {
+       "deg": -240.0,
+       "count": 60,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 60,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 30,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 30
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 120,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 106.26020470831196,
+       "count": 30,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 30
+       }
+      }
+     ],
+     "new_values": [
+      -240.0,
+      -123.434948823,
+      -106.260204708,
+      106.260204708
+     ]
+    },
+    "open": {
+     "corners": 372,
+     "spikes": 252,
+     "pits": 60,
+     "flat": 60,
+     "convex": 120,
+     "concave": 12,
+     "saddle": 240,
+     "chi": 2,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 7.052966104933725e-38,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": -123.43494882292201,
+       "count": 60,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 60,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 120,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 120,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 120
+       }
+      }
+     ],
+     "new_values": [
+      -123.434948823,
+      0.0,
+      60.0
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "pieces": 200,
+    "closed": {
+     "corners": 802,
+     "spikes": 272,
+     "pits": 530,
+     "flat": 0,
+     "convex": 0,
+     "concave": 92,
+     "saddle": 710,
+     "chi": -258,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 4.513898307157584e-35,
+     "total_deficit_num": -92880.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      130.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 60,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 20,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 20
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 180,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 180,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 90,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 90
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 180,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 106.26020470831196,
+       "count": 60,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 60
+       }
+      },
+      {
+       "deg": 169.69515353123396,
+       "count": 20,
+       "exact": "360\u00b0 \u2212 3\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 20
+       }
+      }
+     ],
+     "new_values": [
+      -366.869897646,
+      -339.390307062,
+      169.695153531
+     ]
+    },
+    "open": {
+     "corners": 1002,
+     "spikes": 612,
+     "pits": 270,
+     "flat": 120,
+     "convex": 420,
+     "concave": 12,
+     "saddle": 570,
+     "chi": -58,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 1.2037062152420224e-35,
+     "total_deficit_num": -20880.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      30.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 60,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 180,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 30,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 30
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 120,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 180,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 360,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 360
+       }
+      },
+      {
+       "deg": 63.43494882292201,
+       "count": 60,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 60
+       }
+      }
+     ],
+     "new_values": [
+      -366.869897646,
+      -106.260204708,
+      63.434948823
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "pieces": 400,
+    "closed": {
+     "corners": 1622,
+     "spikes": 402,
+     "pits": 1220,
+     "flat": 0,
+     "convex": 0,
+     "concave": 162,
+     "saddle": 1460,
+     "chi": -678,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 1.023150282955719e-34,
+     "total_deficit_num": -244080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      340.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 240,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 80,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 80
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 360,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 360,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 180,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 240,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 106.26020470831196,
+       "count": 90,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 90
+       }
+      },
+      {
+       "deg": 169.69515353123396,
+       "count": 60,
+       "exact": "360\u00b0 \u2212 3\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 60
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 2042,
+     "spikes": 1152,
+     "pits": 710,
+     "flat": 180,
+     "convex": 900,
+     "concave": 12,
+     "saddle": 1130,
+     "chi": -258,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 4.513898307157584e-35,
+     "total_deficit_num": -92880.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      130.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 240,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 20,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 20
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 360,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 90,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 90
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 180,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 240,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 720,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 720
+       }
+      },
+      {
+       "deg": 63.43494882292201,
+       "count": 180,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 180
+       }
+      }
+     ],
+     "new_values": [
+      -339.390307062
+     ]
+    }
+   },
+   {
+    "n": 4,
+    "pieces": 700,
+    "closed": {
+     "corners": 2852,
+     "spikes": 552,
+     "pits": 2300,
+     "flat": 0,
+     "convex": 0,
+     "concave": 252,
+     "saddle": 2600,
+     "chi": -1398,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 6.620384183831123e-34,
+     "total_deficit_num": -503280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      700.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 600,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 200,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 200
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 600,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 600,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 300,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 300,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 106.26020470831196,
+       "count": 120,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 120
+       }
+      },
+      {
+       "deg": 169.69515353123396,
+       "count": 120,
+       "exact": "360\u00b0 \u2212 3\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 120
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 3572,
+     "spikes": 1872,
+     "pits": 1460,
+     "flat": 240,
+     "convex": 1560,
+     "concave": 12,
+     "saddle": 2000,
+     "chi": -678,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 2.7083389842945504e-34,
+     "total_deficit_num": -244080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      340.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 600,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 80,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 80
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 600,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 600
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 180,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 240,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 300,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 1200,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1200
+       }
+      },
+      {
+       "deg": 63.43494882292201,
+       "count": 360,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 360
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 5,
+    "pieces": 1120,
+    "closed": {
+     "corners": 4572,
+     "spikes": 722,
+     "pits": 3850,
+     "flat": 0,
+     "convex": 0,
+     "concave": 362,
+     "saddle": 4210,
+     "chi": -2498,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 1.4203733339855864e-33,
+     "total_deficit_num": -899280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      1250.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 1200,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1200
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 400,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 400
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 900,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 900,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 450,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 450
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 360,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 106.26020470831196,
+       "count": 150,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 150
+       }
+      },
+      {
+       "deg": 169.69515353123396,
+       "count": 200,
+       "exact": "360\u00b0 \u2212 3\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 200
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 5672,
+     "spikes": 2772,
+     "pits": 2600,
+     "flat": 300,
+     "convex": 2400,
+     "concave": 12,
+     "saddle": 3260,
+     "chi": -1398,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 8.847240682028865e-34,
+     "total_deficit_num": -503280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      700.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 1200,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1200
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 200,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 200
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 900,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 900
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 300,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 300,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 300
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 360,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 1800,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1800
+       }
+      },
+      {
+       "deg": 63.43494882292201,
+       "count": 600,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 600
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 6,
+    "pieces": 1680,
+    "closed": {
+     "corners": 6862,
+     "spikes": 912,
+     "pits": 5950,
+     "flat": 0,
+     "convex": 0,
+     "concave": 492,
+     "saddle": 6370,
+     "chi": -4058,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 1.5166698312049482e-33,
+     "total_deficit_num": -1460880.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      2030.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 2100,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2100
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 700,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 700
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 1260,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 1260,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 630,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 630
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 420,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 106.26020470831196,
+       "count": 180,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 180
+       }
+      },
+      {
+       "deg": 169.69515353123396,
+       "count": 300,
+       "exact": "360\u00b0 \u2212 3\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 300
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 8422,
+     "spikes": 3852,
+     "pits": 4210,
+     "flat": 360,
+     "convex": 3420,
+     "concave": 12,
+     "saddle": 4990,
+     "chi": -2498,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 1.6009292662718898e-33,
+     "total_deficit_num": -899280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      1250.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 2100,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2100
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 400,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 400
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 1260,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1260
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 450,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 450
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 360,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 420,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 2520,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 2520
+       }
+      },
+      {
+       "deg": 63.43494882292201,
+       "count": 900,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 900
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 7,
+    "pieces": 2400,
+    "closed": {
+     "corners": 9802,
+     "spikes": 1122,
+     "pits": 8680,
+     "flat": 0,
+     "convex": 0,
+     "concave": 642,
+     "saddle": 9160,
+     "chi": -6158,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 1.5888922041194696e-33,
+     "total_deficit_num": -2216880.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      3080.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 3360,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 3360
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 1120,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1120
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 1680,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 1680,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 840,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 840
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 480,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 106.26020470831196,
+       "count": 210,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 210
+       }
+      },
+      {
+       "deg": 169.69515353123396,
+       "count": 420,
+       "exact": "360\u00b0 \u2212 3\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 420
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 11902,
+     "spikes": 5112,
+     "pits": 6370,
+     "flat": 420,
+     "convex": 4620,
+     "concave": 12,
+     "saddle": 7270,
+     "chi": -4058,
+     "min_abs": 3.434948822922011,
+     "descartes_err": 1.6370404527291505e-33,
+     "total_deficit_num": -1460880.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      2030.0
+     ],
+     "distinct": [
+      {
+       "deg": -366.86989764584405,
+       "count": 3360,
+       "exact": "-240\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 3360
+       }
+      },
+      {
+       "deg": -339.3903070624679,
+       "count": 700,
+       "exact": "-720\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 700
+       }
+      },
+      {
+       "deg": -123.43494882292201,
+       "count": 1680,
+       "exact": "-60\u00b0 \u2212 \u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -106.26020470831196,
+       "count": 630,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 630
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 420,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": 3.434948822922011,
+       "count": 480,
+       "exact": "-60\u00b0 + \u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": 42.82525588538995,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 5\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 3360,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 3360
+       }
+      },
+      {
+       "deg": 63.43494882292201,
+       "count": 1260,
+       "exact": "\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1260
+       }
+      }
+     ],
+     "new_values": []
+    }
+   }
+  ],
+  "core_sr": [
+   0.628318530718
+  ],
+  "pieces": [
+   20,
+   60,
+   120,
+   200,
+   300,
+   420,
+   560,
+   720
+  ]
+ },
+ "cube": {
+  "basis": {
+   "\u03b1": {
+    "label": "arccos \u221a(1/3)",
+    "deg": 54.735610317245346
+   }
+  },
+  "relations": [
+   "arccos \u221a(2/3) = 90\u00b0 \u2212 \u03b1",
+   "arccos(1/3) = 180\u00b0 \u2212 2\u00b7\u03b1"
+  ],
+  "rings": [
+   {
+    "n": 0,
+    "pieces": 24,
+    "closed": {
+     "corners": 62,
+     "spikes": 38,
+     "pits": 24,
+     "flat": 0,
+     "convex": 0,
+     "concave": 14,
+     "saddle": 48,
+     "chi": 2,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 8.228460455756013e-38,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": -19.47122063449069,
+       "count": 24,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 24,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 8,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 8
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      }
+     ],
+     "new_values": [
+      -19.471220634,
+      19.471220634,
+      31.586338097,
+      77.884882538
+     ]
+    },
+    "open": {
+     "corners": 62,
+     "spikes": 38,
+     "pits": 24,
+     "flat": 0,
+     "convex": 0,
+     "concave": 14,
+     "saddle": 48,
+     "chi": 2,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 8.228460455756013e-38,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": -19.47122063449069,
+       "count": 24,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 24,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 8,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 8
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      }
+     ],
+     "new_values": [
+      -19.471220634,
+      19.471220634,
+      31.586338097,
+      77.884882538
+     ]
+    }
+   },
+   {
+    "n": 1,
+    "pieces": 96,
+    "closed": {
+     "corners": 302,
+     "spikes": 98,
+     "pits": 204,
+     "flat": 0,
+     "convex": 0,
+     "concave": 50,
+     "saddle": 252,
+     "chi": -70,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 2.256949153578792e-36,
+     "total_deficit_num": -25200.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      36.0
+     ],
+     "distinct": [
+      {
+       "deg": -270.0,
+       "count": 48,
+       "exact": "-270\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 24,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 24,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 24,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 12,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 12
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 24,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 48,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 48,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 8,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 8
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 24,
+       "exact": "2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 24
+       }
+      },
+      {
+       "deg": 141.05755873101862,
+       "count": 12,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12
+       }
+      }
+     ],
+     "new_values": [
+      -270.0,
+      -199.471220634,
+      -180.0,
+      -160.528779366,
+      -141.057558731,
+      -109.471220634,
+      109.471220634,
+      141.057558731
+     ]
+    },
+    "open": {
+     "corners": 374,
+     "spikes": 230,
+     "pits": 120,
+     "flat": 24,
+     "convex": 168,
+     "concave": 14,
+     "saddle": 192,
+     "chi": 2,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 7.052966104933725e-38,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": -199.4712206344907,
+       "count": 24,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 24,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -31.586338096527925,
+       "count": 24,
+       "exact": "-360\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 48,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 24,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 48,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": 25.52877936550931,
+       "count": 48,
+       "exact": "135\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 48
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 32,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 24,
+        "concave": 8
+       }
+      },
+      {
+       "deg": 64.47122063449069,
+       "count": 48,
+       "exact": "-45\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 48
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 48,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 48
+       }
+      }
+     ],
+     "new_values": [
+      -199.471220634,
+      -160.528779366,
+      -31.586338097,
+      0.0,
+      25.528779366,
+      64.471220634,
+      90.0
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "pieces": 240,
+    "closed": {
+     "corners": 818,
+     "spikes": 182,
+     "pits": 636,
+     "flat": 0,
+     "convex": 0,
+     "concave": 110,
+     "saddle": 708,
+     "chi": -310,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 4.513898307157584e-36,
+     "total_deficit_num": -111600.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      156.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 48,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 24,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -270.0,
+       "count": 144,
+       "exact": "-270\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 72,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 96,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 72,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 36,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 36
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 72,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 72,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 72,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 8,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 8
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 48,
+       "exact": "2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 48
+       }
+      },
+      {
+       "deg": 141.05755873101862,
+       "count": 24,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 24
+       }
+      },
+      {
+       "deg": 180.0,
+       "count": 24,
+       "exact": "180\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 24
+       }
+      }
+     ],
+     "new_values": [
+      -450.0,
+      -360.0,
+      180.0
+     ]
+    },
+    "open": {
+     "corners": 1058,
+     "spikes": 638,
+     "pits": 372,
+     "flat": 48,
+     "convex": 552,
+     "concave": 14,
+     "saddle": 492,
+     "chi": -70,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 4.137740114894452e-36,
+     "total_deficit_num": -25200.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      36.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 48,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 72,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 24,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 72,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 12,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 12
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 24,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -31.586338096527925,
+       "count": 48,
+       "exact": "-360\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 72,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 48,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 72,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": 25.52877936550931,
+       "count": 144,
+       "exact": "135\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 56,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 48,
+        "concave": 8
+       }
+      },
+      {
+       "deg": 38.94244126898138,
+       "count": 24,
+       "exact": "-180\u00b0 + 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 24
+       }
+      },
+      {
+       "deg": 64.47122063449069,
+       "count": 144,
+       "exact": "-45\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144
+       }
+      },
+      {
+       "deg": 70.52877936550931,
+       "count": 48,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 48
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 144,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144
+       }
+      }
+     ],
+     "new_values": [
+      -450.0,
+      -180.0,
+      -141.057558731,
+      -109.471220634,
+      38.942441269,
+      70.528779366
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "pieces": 480,
+    "closed": {
+     "corners": 1706,
+     "spikes": 290,
+     "pits": 1416,
+     "flat": 0,
+     "convex": 0,
+     "concave": 194,
+     "saddle": 1512,
+     "chi": -814,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 1.8055593228630336e-35,
+     "total_deficit_num": -293040.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      408.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 192,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 192
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 96,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": -270.0,
+       "count": 288,
+       "exact": "-270\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 288
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 144,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 240,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 144,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 72,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 144,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 96,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 96,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 8,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 8
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 72,
+       "exact": "2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 72
+       }
+      },
+      {
+       "deg": 141.05755873101862,
+       "count": 36,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 36
+       }
+      },
+      {
+       "deg": 180.0,
+       "count": 72,
+       "exact": "180\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 72
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 2210,
+     "spikes": 1262,
+     "pits": 876,
+     "flat": 72,
+     "convex": 1152,
+     "concave": 14,
+     "saddle": 1044,
+     "chi": -310,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 2.1064858766735392e-35,
+     "total_deficit_num": -111600.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      156.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 192,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 192
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 24,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 144,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 96,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 144,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 36,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 36
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 72,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -31.586338096527925,
+       "count": 72,
+       "exact": "-360\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 96,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 72,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 96,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": 25.52877936550931,
+       "count": 288,
+       "exact": "135\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 288
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 80,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 72,
+        "concave": 8
+       }
+      },
+      {
+       "deg": 38.94244126898138,
+       "count": 72,
+       "exact": "-180\u00b0 + 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 72
+       }
+      },
+      {
+       "deg": 64.47122063449069,
+       "count": 288,
+       "exact": "-45\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 288
+       }
+      },
+      {
+       "deg": 70.52877936550931,
+       "count": 144,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 288,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 288
+       }
+      }
+     ],
+     "new_values": [
+      -360.0
+     ]
+    }
+   },
+   {
+    "n": 4,
+    "pieces": 840,
+    "closed": {
+     "corners": 3062,
+     "spikes": 422,
+     "pits": 2640,
+     "flat": 0,
+     "convex": 0,
+     "concave": 302,
+     "saddle": 2760,
+     "chi": -1678,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 1.4444474582904269e-34,
+     "total_deficit_num": -604080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      840.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 480,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 240,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -270.0,
+       "count": 480,
+       "exact": "-270\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 240,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 480,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 240,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 120,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 240,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 120,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 120,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 8,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 8
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 96,
+       "exact": "2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 96
+       }
+      },
+      {
+       "deg": 141.05755873101862,
+       "count": 48,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 48
+       }
+      },
+      {
+       "deg": 180.0,
+       "count": 144,
+       "exact": "180\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 144
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 3926,
+     "spikes": 2102,
+     "pits": 1728,
+     "flat": 96,
+     "convex": 1968,
+     "concave": 14,
+     "saddle": 1944,
+     "chi": -814,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 1.1435209044799213e-34,
+     "total_deficit_num": -293040.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      408.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 480,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 96,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 240,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 240,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 240,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 72,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 144,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": -31.586338096527925,
+       "count": 96,
+       "exact": "-360\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 120,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 96,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 120,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 25.52877936550931,
+       "count": 480,
+       "exact": "135\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 480
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 104,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 96,
+        "concave": 8
+       }
+      },
+      {
+       "deg": 38.94244126898138,
+       "count": 144,
+       "exact": "-180\u00b0 + 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144
+       }
+      },
+      {
+       "deg": 64.47122063449069,
+       "count": 480,
+       "exact": "-45\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 480
+       }
+      },
+      {
+       "deg": 70.52877936550931,
+       "count": 288,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 288
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 480,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 480
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 5,
+    "pieces": 1344,
+    "closed": {
+     "corners": 4982,
+     "spikes": 578,
+     "pits": 4404,
+     "flat": 0,
+     "convex": 0,
+     "concave": 434,
+     "saddle": 4548,
+     "chi": -2998,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 7.2222372914521344e-34,
+     "total_deficit_num": -1079280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      1500.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 960,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 960
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 480,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -270.0,
+       "count": 720,
+       "exact": "-270\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 720
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 360,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 840,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 840
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 360,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 180,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 360,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 144,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 144,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 8,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 8
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 120,
+       "exact": "2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 120
+       }
+      },
+      {
+       "deg": 141.05755873101862,
+       "count": 60,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 60
+       }
+      },
+      {
+       "deg": 180.0,
+       "count": 240,
+       "exact": "180\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 240
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 6302,
+     "spikes": 3158,
+     "pits": 3024,
+     "flat": 120,
+     "convex": 3000,
+     "concave": 14,
+     "saddle": 3288,
+     "chi": -1678,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 1.5648180798146291e-34,
+     "total_deficit_num": -604080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      840.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 960,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 960
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 240,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 360,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 480,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 360,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 120,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 240,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -31.586338096527925,
+       "count": 120,
+       "exact": "-360\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 144,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 120,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 144,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": 25.52877936550931,
+       "count": 720,
+       "exact": "135\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 720
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 128,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 120,
+        "concave": 8
+       }
+      },
+      {
+       "deg": 38.94244126898138,
+       "count": 240,
+       "exact": "-180\u00b0 + 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 240
+       }
+      },
+      {
+       "deg": 64.47122063449069,
+       "count": 720,
+       "exact": "-45\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 720
+       }
+      },
+      {
+       "deg": 70.52877936550931,
+       "count": 480,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 480
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 720,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 720
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 6,
+    "pieces": 2016,
+    "closed": {
+     "corners": 7562,
+     "spikes": 758,
+     "pits": 6804,
+     "flat": 0,
+     "convex": 0,
+     "concave": 590,
+     "saddle": 6972,
+     "chi": -4870,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 3.1296361596292583e-34,
+     "total_deficit_num": -1753200.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      2436.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 1680,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 840,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 840
+       }
+      },
+      {
+       "deg": -270.0,
+       "count": 1008,
+       "exact": "-270\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1008
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 504,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 504
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 1344,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1344
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 504,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 504
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 252,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 252
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 504,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 504
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 168,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 168
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 168,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 168
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 8,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 8
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 144,
+       "exact": "2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 144
+       }
+      },
+      {
+       "deg": 141.05755873101862,
+       "count": 72,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 72
+       }
+      },
+      {
+       "deg": 180.0,
+       "count": 360,
+       "exact": "180\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 360
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 9434,
+     "spikes": 4430,
+     "pits": 4860,
+     "flat": 144,
+     "convex": 4248,
+     "concave": 14,
+     "saddle": 5172,
+     "chi": -2998,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 2.624079549227609e-33,
+     "total_deficit_num": -1079280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      1500.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 1680,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1680
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 480,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 504,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 504
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 840,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 840
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 504,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 504
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 180,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 360,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -31.586338096527925,
+       "count": 144,
+       "exact": "-360\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 168,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 168
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 144,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 168,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 168
+       }
+      },
+      {
+       "deg": 25.52877936550931,
+       "count": 1008,
+       "exact": "135\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1008
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 152,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144,
+        "concave": 8
+       }
+      },
+      {
+       "deg": 38.94244126898138,
+       "count": 360,
+       "exact": "-180\u00b0 + 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 360
+       }
+      },
+      {
+       "deg": 64.47122063449069,
+       "count": 1008,
+       "exact": "-45\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1008
+       }
+      },
+      {
+       "deg": 70.52877936550931,
+       "count": 720,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 720
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 1008,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1008
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 7,
+    "pieces": 2880,
+    "closed": {
+     "corners": 10898,
+     "spikes": 962,
+     "pits": 9936,
+     "flat": 0,
+     "convex": 0,
+     "concave": 770,
+     "saddle": 10128,
+     "chi": -7390,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 4.333342374871281e-33,
+     "total_deficit_num": -2660400.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      3696.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 2688,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2688
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 1344,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1344
+       }
+      },
+      {
+       "deg": -270.0,
+       "count": 1344,
+       "exact": "-270\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1344
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 672,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 672
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 2016,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2016
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 672,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 672
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 336,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 336
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 672,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 672
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 192,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 192
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 192,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 192
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 8,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 8
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 168,
+       "exact": "2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 168
+       }
+      },
+      {
+       "deg": 141.05755873101862,
+       "count": 84,
+       "exact": "360\u00b0 \u2212 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 84
+       }
+      },
+      {
+       "deg": 180.0,
+       "count": 504,
+       "exact": "180\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 504
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 13418,
+     "spikes": 5918,
+     "pits": 7332,
+     "flat": 168,
+     "convex": 5712,
+     "concave": 14,
+     "saddle": 7692,
+     "chi": -4870,
+     "min_abs": 19.47122063449069,
+     "descartes_err": 2.4314865547888853e-33,
+     "total_deficit_num": -1753200.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      2436.0
+     ],
+     "distinct": [
+      {
+       "deg": -450.0,
+       "count": 2688,
+       "exact": "-450\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 2688
+       }
+      },
+      {
+       "deg": -360.0,
+       "count": 840,
+       "exact": "-360\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 840
+       }
+      },
+      {
+       "deg": -199.4712206344907,
+       "count": 672,
+       "exact": "-90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 672
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 1344,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1344
+       }
+      },
+      {
+       "deg": -160.5287793655093,
+       "count": 672,
+       "exact": "-270\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 672
+       }
+      },
+      {
+       "deg": -141.05755873101862,
+       "count": 252,
+       "exact": "-360\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 252
+       }
+      },
+      {
+       "deg": -109.47122063449069,
+       "count": 504,
+       "exact": "\u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 504
+       }
+      },
+      {
+       "deg": -31.586338096527925,
+       "count": 168,
+       "exact": "-360\u00b0 + 6\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 168
+       }
+      },
+      {
+       "deg": -19.47122063449069,
+       "count": 192,
+       "exact": "90\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 192
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 168,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 168
+       }
+      },
+      {
+       "deg": 19.47122063449069,
+       "count": 192,
+       "exact": "-90\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "saddle": 192
+       }
+      },
+      {
+       "deg": 25.52877936550931,
+       "count": 1344,
+       "exact": "135\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1344
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 176,
+       "exact": "360\u00b0 \u2212 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 168,
+        "concave": 8
+       }
+      },
+      {
+       "deg": 38.94244126898138,
+       "count": 504,
+       "exact": "-180\u00b0 + 4\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 504
+       }
+      },
+      {
+       "deg": 64.47122063449069,
+       "count": 1344,
+       "exact": "-45\u00b0 + 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1344
+       }
+      },
+      {
+       "deg": 70.52877936550931,
+       "count": 1008,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1008
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 1344,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1344
+       }
+      }
+     ],
+     "new_values": []
+    }
+   }
+  ],
+  "core_sr": [
+   0.523598775598
+  ],
+  "pieces": [
+   24,
+   72,
+   144,
+   240,
+   360,
+   504,
+   672,
+   864
+  ]
+ },
+ "tetrahedron": {
+  "basis": {
+   "\u03b1": {
+    "label": "arccos \u221a(2/3)",
+    "deg": 35.264389682754654
+   }
+  },
+  "relations": [
+   "arccos(1/3) = 2\u00b7\u03b1"
+  ],
+  "rings": [
+   {
+    "n": 0,
+    "pieces": 4,
+    "closed": {
+     "corners": 16,
+     "spikes": 16,
+     "pits": 0,
+     "flat": 0,
+     "convex": 16,
+     "concave": 0,
+     "saddle": 0,
+     "chi": 2,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 0.0,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": 31.586338096527925,
+       "count": 4,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 12,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 12
+       }
+      }
+     ],
+     "new_values": [
+      31.586338097,
+      49.471220634
+     ]
+    },
+    "open": {
+     "corners": 16,
+     "spikes": 16,
+     "pits": 0,
+     "flat": 0,
+     "convex": 16,
+     "concave": 0,
+     "saddle": 0,
+     "chi": 2,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 0.0,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": 31.586338096527925,
+       "count": 4,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 12,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 12
+       }
+      }
+     ],
+     "new_values": [
+      31.586338097,
+      49.471220634
+     ]
+    }
+   },
+   {
+    "n": 1,
+    "pieces": 16,
+    "closed": {
+     "corners": 64,
+     "spikes": 34,
+     "pits": 30,
+     "flat": 0,
+     "convex": 28,
+     "concave": 6,
+     "saddle": 30,
+     "chi": -10,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 1.410593220986745e-37,
+     "total_deficit_num": -3600.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      6.0
+     ],
+     "distinct": [
+      {
+       "deg": -240.0,
+       "count": 12,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 12
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 12,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 12
+       }
+      },
+      {
+       "deg": -77.88488253796277,
+       "count": 6,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 6
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 4,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 24,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 24
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      }
+     ],
+     "new_values": [
+      -240.0,
+      -169.471220634,
+      -77.884882538,
+      77.884882538
+     ]
+    },
+    "open": {
+     "corners": 76,
+     "spikes": 52,
+     "pits": 12,
+     "flat": 12,
+     "convex": 52,
+     "concave": 0,
+     "saddle": 24,
+     "chi": 2,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 2.350988701644575e-38,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": -169.4712206344907,
+       "count": 12,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 12
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 12,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 12
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 4,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 24,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 24
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 24,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 24
+       }
+      }
+     ],
+     "new_values": [
+      -169.471220634,
+      0.0,
+      60.0
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "pieces": 40,
+    "closed": {
+     "corners": 162,
+     "spikes": 62,
+     "pits": 100,
+     "flat": 0,
+     "convex": 40,
+     "concave": 22,
+     "saddle": 100,
+     "chi": -50,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 1.504632769052528e-36,
+     "total_deficit_num": -18000.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      26.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 12,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 12
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 36,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 36
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 36,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 36
+       }
+      },
+      {
+       "deg": -77.88488253796277,
+       "count": 12,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 12
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 4,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 4
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 8,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 4,
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 36,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 36
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 18,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 18
+       }
+      }
+     ],
+     "new_values": [
+      -458.942441269,
+      -63.172676193
+     ]
+    },
+    "open": {
+     "corners": 202,
+     "spikes": 130,
+     "pits": 48,
+     "flat": 24,
+     "convex": 124,
+     "concave": 6,
+     "saddle": 72,
+     "chi": -10,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 3.291384182302405e-37,
+     "total_deficit_num": -3600.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      6.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 12,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 12
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 36,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 36
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 24,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 4,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 36,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 36
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 72,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 72
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 6,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 6
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 12,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 12
+       }
+      }
+     ],
+     "new_values": [
+      -458.942441269,
+      77.884882538,
+      109.471220634
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "pieces": 80,
+    "closed": {
+     "corners": 326,
+     "spikes": 100,
+     "pits": 226,
+     "flat": 0,
+     "convex": 52,
+     "concave": 48,
+     "saddle": 226,
+     "chi": -134,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 0.0,
+     "total_deficit_num": -48240.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      68.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 48,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 72,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 72,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -77.88488253796277,
+       "count": 18,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 18
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 16,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 16
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 16,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 12,
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 48,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 48
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 36,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 36
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 410,
+     "spikes": 250,
+     "pits": 124,
+     "flat": 36,
+     "convex": 232,
+     "concave": 18,
+     "saddle": 160,
+     "chi": -50,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 3.76158192263132e-37,
+     "total_deficit_num": -18000.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      26.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 48,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 72,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 4,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 4
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 36,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 36
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 4,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 48,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 48
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 144,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 18,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 18
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 36,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 36
+       }
+      }
+     ],
+     "new_values": [
+      -63.172676193
+     ]
+    }
+   },
+   {
+    "n": 4,
+    "pieces": 140,
+    "closed": {
+     "corners": 572,
+     "spikes": 148,
+     "pits": 424,
+     "flat": 0,
+     "convex": 64,
+     "concave": 84,
+     "saddle": 424,
+     "chi": -278,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 7.52316384526264e-36,
+     "total_deficit_num": -100080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      140.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 120,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 120,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 120,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -77.88488253796277,
+       "count": 24,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 40,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 40
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 28,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 24,
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 60,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 60
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 60,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 60
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 716,
+     "spikes": 412,
+     "pits": 256,
+     "flat": 48,
+     "convex": 376,
+     "concave": 36,
+     "saddle": 304,
+     "chi": -134,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 7.52316384526264e-37,
+     "total_deficit_num": -48240.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      68.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 120,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 120,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 120
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 16,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 16
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 48,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 48
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 4,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 60,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 60
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 240,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 240
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 36,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 36
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 72,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 72
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 5,
+    "pieces": 224,
+    "closed": {
+     "corners": 916,
+     "spikes": 206,
+     "pits": 710,
+     "flat": 0,
+     "convex": 76,
+     "concave": 130,
+     "saddle": 710,
+     "chi": -498,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 1.8055593228630336e-35,
+     "total_deficit_num": -179280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      250.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 240,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 180,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 180,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -77.88488253796277,
+       "count": 30,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 30
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 80,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 80
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 44,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 40,
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 72,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 72
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 90,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 90
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 1136,
+     "spikes": 616,
+     "pits": 460,
+     "flat": 60,
+     "convex": 556,
+     "concave": 60,
+     "saddle": 520,
+     "chi": -278,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 2.5578757073892976e-35,
+     "total_deficit_num": -100080.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      140.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 240,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 180,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 180
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 40,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 40
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 60,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 60
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 4,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 72,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 72
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 360,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 360
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 60,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 60
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 120,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 120
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 6,
+    "pieces": 336,
+    "closed": {
+     "corners": 1374,
+     "spikes": 274,
+     "pits": 1100,
+     "flat": 0,
+     "convex": 88,
+     "concave": 186,
+     "saddle": 1100,
+     "chi": -810,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 1.6851887013388314e-34,
+     "total_deficit_num": -291600.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      406.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 420,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 252,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 252
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 252,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 252
+       }
+      },
+      {
+       "deg": -77.88488253796277,
+       "count": 36,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 36
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 140,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 140
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 64,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 60,
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 84,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 84
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 126,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 126
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 1686,
+     "spikes": 862,
+     "pits": 752,
+     "flat": 72,
+     "convex": 772,
+     "concave": 90,
+     "saddle": 824,
+     "chi": -498,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 1.504632769052528e-35,
+     "total_deficit_num": -179280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      250.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 420,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 420
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 252,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 252
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 80,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 80
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 72,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 4,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 84,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 84
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 504,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 504
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 90,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 90
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 180,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 180
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 7,
+    "pieces": 480,
+    "closed": {
+     "corners": 1962,
+     "spikes": 352,
+     "pits": 1610,
+     "flat": 0,
+     "convex": 100,
+     "concave": 252,
+     "saddle": 1610,
+     "chi": -1230,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 6.620384183831123e-35,
+     "total_deficit_num": -442800.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      616.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 672,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 672
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 336,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 336
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 336,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 336
+       }
+      },
+      {
+       "deg": -77.88488253796277,
+       "count": 42,
+       "exact": "-360\u00b0 + 8\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 42
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 224,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 224
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 88,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 84,
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 96,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 96
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 168,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 168
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 2382,
+     "spikes": 1150,
+     "pits": 1148,
+     "flat": 84,
+     "convex": 1024,
+     "concave": 126,
+     "saddle": 1232,
+     "chi": -810,
+     "min_abs": 31.586338096527925,
+     "descartes_err": 3.490748024201865e-34,
+     "total_deficit_num": -291600.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      406.0
+     ],
+     "distinct": [
+      {
+       "deg": -458.9424412689814,
+       "count": 672,
+       "exact": "-600\u00b0 + 4\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 672
+       }
+      },
+      {
+       "deg": -169.4712206344907,
+       "count": 336,
+       "exact": "-240\u00b0 + 2\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 336
+       }
+      },
+      {
+       "deg": -63.17267619305585,
+       "count": 140,
+       "exact": "360\u00b0 \u2212 12\u00b7\u03b1",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 140
+       }
+      },
+      {
+       "deg": 0.0,
+       "count": 84,
+       "exact": "0\u00b0",
+       "sign": "flat",
+       "shapes": {
+        "saddle": 84
+       }
+      },
+      {
+       "deg": 31.586338096527925,
+       "count": 4,
+       "exact": "-180\u00b0 + 6\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 4
+       }
+      },
+      {
+       "deg": 49.47122063449069,
+       "count": 96,
+       "exact": "120\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 96
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 672,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 672
+       }
+      },
+      {
+       "deg": 77.88488253796277,
+       "count": 126,
+       "exact": "360\u00b0 \u2212 8\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "concave": 126
+       }
+      },
+      {
+       "deg": 109.47122063449069,
+       "count": 252,
+       "exact": "180\u00b0 \u2212 2\u00b7\u03b1",
+       "sign": "spike",
+       "shapes": {
+        "convex": 252
+       }
+      }
+     ],
+     "new_values": []
+    }
+   }
+  ],
+  "core_sr": [
+   3.14159265359
+  ],
+  "pieces": [
+   4,
+   12,
+   24,
+   40,
+   60,
+   84,
+   112,
+   144
+  ]
+ },
+ "octahedron": {
+  "basis": {},
+  "relations": [],
+  "rings": [
+   {
+    "n": 0,
+    "pieces": 8,
+    "closed": {
+     "corners": 24,
+     "spikes": 24,
+     "pits": 0,
+     "flat": 0,
+     "convex": 24,
+     "concave": 0,
+     "saddle": 0,
+     "chi": 2,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": 30.0,
+       "count": 24,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 24
+       }
+      }
+     ],
+     "new_values": [
+      30.0
+     ]
+    },
+    "open": {
+     "corners": 24,
+     "spikes": 24,
+     "pits": 0,
+     "flat": 0,
+     "convex": 24,
+     "concave": 0,
+     "saddle": 0,
+     "chi": 2,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": 30.0,
+       "count": 24,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 24
+       }
+      }
+     ],
+     "new_values": [
+      30.0
+     ]
+    }
+   },
+   {
+    "n": 1,
+    "pieces": 32,
+    "closed": {
+     "corners": 96,
+     "spikes": 48,
+     "pits": 48,
+     "flat": 0,
+     "convex": 48,
+     "concave": 0,
+     "saddle": 48,
+     "chi": -22,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -7920.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      12.0
+     ],
+     "distinct": [
+      {
+       "deg": -240.0,
+       "count": 24,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 24,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 48,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 48
+       }
+      }
+     ],
+     "new_values": [
+      -240.0,
+      -150.0
+     ]
+    },
+    "open": {
+     "corners": 120,
+     "spikes": 96,
+     "pits": 24,
+     "flat": 0,
+     "convex": 96,
+     "concave": 0,
+     "saddle": 24,
+     "chi": 2,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": 720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      0.0
+     ],
+     "distinct": [
+      {
+       "deg": -150.0,
+       "count": 24,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 48,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 48
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 48,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 48
+       }
+      }
+     ],
+     "new_values": [
+      -150.0,
+      60.0
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "pieces": 80,
+    "closed": {
+     "corners": 256,
+     "spikes": 80,
+     "pits": 176,
+     "flat": 0,
+     "convex": 72,
+     "concave": 8,
+     "saddle": 176,
+     "chi": -102,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -36720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      52.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 24,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 72,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 8,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 8
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 72,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 72,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 72
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 8,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 8
+       }
+      }
+     ],
+     "new_values": [
+      -420.0,
+      -180.0,
+      90.0
+     ]
+    },
+    "open": {
+     "corners": 336,
+     "spikes": 240,
+     "pits": 96,
+     "flat": 0,
+     "convex": 240,
+     "concave": 0,
+     "saddle": 96,
+     "chi": -22,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -7920.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      12.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 24,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 24
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 72,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 72
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 72,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 72
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 144,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 24,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 24
+       }
+      }
+     ],
+     "new_values": [
+      -420.0,
+      90.0
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "pieces": 160,
+    "closed": {
+     "corners": 536,
+     "spikes": 120,
+     "pits": 416,
+     "flat": 0,
+     "convex": 96,
+     "concave": 24,
+     "saddle": 416,
+     "chi": -270,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -97200.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      136.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 96,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 144,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 32,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 32
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 144,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 96,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 96
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 24,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 24
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 704,
+     "spikes": 456,
+     "pits": 248,
+     "flat": 0,
+     "convex": 456,
+     "concave": 0,
+     "saddle": 248,
+     "chi": -102,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -36720.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      52.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 96,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 96
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 8,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 8
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 144,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 144
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 96,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 96
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 288,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 288
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 72,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 72
+       }
+      }
+     ],
+     "new_values": [
+      -180.0
+     ]
+    }
+   },
+   {
+    "n": 4,
+    "pieces": 280,
+    "closed": {
+     "corners": 968,
+     "spikes": 168,
+     "pits": 800,
+     "flat": 0,
+     "convex": 120,
+     "concave": 48,
+     "saddle": 800,
+     "chi": -558,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -200880.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      280.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 240,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 240,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 80,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 80
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 240,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 120,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 120
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 48,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 48
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 1256,
+     "spikes": 744,
+     "pits": 512,
+     "flat": 0,
+     "convex": 744,
+     "concave": 0,
+     "saddle": 512,
+     "chi": -270,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -97200.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      136.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 240,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 32,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 32
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 240,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 240
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 120,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 120
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 480,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 480
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 144,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 5,
+    "pieces": 448,
+    "closed": {
+     "corners": 1584,
+     "spikes": 224,
+     "pits": 1360,
+     "flat": 0,
+     "convex": 144,
+     "concave": 80,
+     "saddle": 1360,
+     "chi": -998,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -359280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      500.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 480,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 360,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 160,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 160
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 360,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 144,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 80,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 80
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 2024,
+     "spikes": 1104,
+     "pits": 920,
+     "flat": 0,
+     "convex": 1104,
+     "concave": 0,
+     "saddle": 920,
+     "chi": -558,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -200880.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      280.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 480,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 480
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 80,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 80
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 360,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 360
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 144,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 144
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 720,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 720
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 240,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 240
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 6,
+    "pieces": 672,
+    "closed": {
+     "corners": 2416,
+     "spikes": 288,
+     "pits": 2128,
+     "flat": 0,
+     "convex": 168,
+     "concave": 120,
+     "saddle": 2128,
+     "chi": -1622,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -583920.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      812.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 840,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 840
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 504,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 504
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 280,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 280
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 504,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 504
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 168,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 168
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 120,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 120
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 3040,
+     "spikes": 1536,
+     "pits": 1504,
+     "flat": 0,
+     "convex": 1536,
+     "concave": 0,
+     "saddle": 1504,
+     "chi": -998,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -359280.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      500.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 840,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 840
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 160,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 160
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 504,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 504
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 168,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 168
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 1008,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1008
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 360,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 360
+       }
+      }
+     ],
+     "new_values": []
+    }
+   },
+   {
+    "n": 7,
+    "pieces": 960,
+    "closed": {
+     "corners": 3496,
+     "spikes": 360,
+     "pits": 3136,
+     "flat": 0,
+     "convex": 192,
+     "concave": 168,
+     "saddle": 3136,
+     "chi": -2462,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -886320.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      1232.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 1344,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1344
+       }
+      },
+      {
+       "deg": -240.0,
+       "count": 672,
+       "exact": "-240\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 672
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 448,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 448
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 672,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 672
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 192,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 192
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 168,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "concave": 168
+       }
+      }
+     ],
+     "new_values": []
+    },
+    "open": {
+     "corners": 4336,
+     "spikes": 2040,
+     "pits": 2296,
+     "flat": 0,
+     "convex": 2040,
+     "concave": 0,
+     "saddle": 2296,
+     "chi": -1622,
+     "min_abs": 30.0,
+     "descartes_err": 0.0,
+     "total_deficit_num": -583920.0,
+     "components": 1,
+     "kinds": [
+      "outer"
+     ],
+     "genus": [
+      812.0
+     ],
+     "distinct": [
+      {
+       "deg": -420.0,
+       "count": 1344,
+       "exact": "-420\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 1344
+       }
+      },
+      {
+       "deg": -180.0,
+       "count": 280,
+       "exact": "-180\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 280
+       }
+      },
+      {
+       "deg": -150.0,
+       "count": 672,
+       "exact": "-150\u00b0",
+       "sign": "pit",
+       "shapes": {
+        "saddle": 672
+       }
+      },
+      {
+       "deg": 30.0,
+       "count": 192,
+       "exact": "30\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 192
+       }
+      },
+      {
+       "deg": 60.0,
+       "count": 1344,
+       "exact": "60\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 1344
+       }
+      },
+      {
+       "deg": 90.0,
+       "count": 504,
+       "exact": "90\u00b0",
+       "sign": "spike",
+       "shapes": {
+        "convex": 504
+       }
+      }
+     ],
+     "new_values": []
+    }
+   }
+  ],
+  "core_sr": [
+   1.570796326795
+  ],
+  "pieces": [
+   8,
+   24,
+   48,
+   80,
+   120,
+   168,
+   224,
+   288
+  ]
+ }
+}

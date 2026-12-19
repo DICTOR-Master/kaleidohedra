@@ -1,0 +1,897 @@
+== dodecahedron ==  pieces per layer [60, 180, 360, 600, 900, 1260, 1680, 2160]
+  basis: α = arccos √(5/9) = 41.8103148958°; β = arccos √(1/3+2/15√5) = 37.3773681406°
+  relation (PSLQ, checked to 1e-30): arccos √(1/2−1/6√5) = 90° − 1/2·α
+  relation (PSLQ, checked to 1e-30): arccos √(2/3−2/15√5) = 90° − β
+  core: 60 pieces at the centre, each solid angle 4π/60 = 0.209439510239 sr = 12° in the 720° measure
+  n=0 closed: corners 212 (spikes 92, pits 120, flat 0; convex 0, concave 32, saddle 180); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 3e-37); min|def| 2.754736°; distinct 5; new values [-36.0, -30.189685104, 2.754736281, 135.735791156, 150.948425521]
+         -36.000000° ×60    pit   {'saddle': 60}  = -36°
+         -30.189685° ×60    pit   {'saddle': 60}  = -72° + α
+           2.754736° ×60    spike {'saddle': 60}  = -72° + 2·β
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+  n=0 open  : corners 212 (spikes 92, pits 120, flat 0; convex 0, concave 32, saddle 180); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 3e-37); min|def| 2.754736°; distinct 5; new values [-36.0, -30.189685104, 2.754736281, 135.735791156, 150.948425521]
+         -36.000000° ×60    pit   {'saddle': 60}  = -36°
+         -30.189685° ×60    pit   {'saddle': 60}  = -72° + α
+           2.754736° ×60    spike {'saddle': 60}  = -72° + 2·β
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+  n=1 closed: corners 932 (spikes 242, pits 690, flat 0; convex 0, concave 122, saddle 810); chi -178 genus [90.0] comps ['outer']; total -64080.000000 = 360·chi (err 2e-36); min|def| 2.754736°; distinct 13; new values [-252.0, -216.0, -210.490527437, -201.624633927, -146.754736281, -113.810314896, 201.624633927, 210.490527437]
+        -252.000000° ×120   pit   {'saddle': 120}  = -252°
+        -216.000000° ×60    pit   {'saddle': 60}  = -216°
+        -210.490527° ×30    pit   {'saddle': 30}  = -360° + 4·β
+        -201.624634° ×60    pit   {'saddle': 60}  = -360° + 2·α + 2·β
+        -146.754736° ×60    pit   {'saddle': 60}  = -72° − 2·β
+        -113.810315° ×60    pit   {'saddle': 60}  = -72° − α
+         -36.000000° ×180   pit   {'saddle': 180}  = -36°
+         -30.189685° ×120   pit   {'saddle': 120}  = -72° + α
+           2.754736° ×120   spike {'saddle': 120}  = -72° + 2·β
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+         201.624634° ×60    spike {'concave': 60}  = 360° − 2·α − 2·β
+         210.490527° ×30    spike {'concave': 30}  = 360° − 4·β
+  n=1 open  : corners 1112 (spikes 572, pits 480, flat 60; convex 360, concave 32, saddle 720); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 3e-37); min|def| 2.754736°; distinct 13; new values [-146.754736281, -113.810314896, -8.86589351, 0.0, 8.86589351, 37.527789307, 70.472210693, 72.0]
+        -146.754736° ×60    pit   {'saddle': 60}  = -72° − 2·β
+        -113.810315° ×60    pit   {'saddle': 60}  = -72° − α
+         -36.000000° ×180   pit   {'saddle': 180}  = -36°
+         -30.189685° ×120   pit   {'saddle': 120}  = -72° + α
+          -8.865894° ×60    pit   {'saddle': 60}  = − 2·α + 2·β
+           0.000000° ×60    flat  {'saddle': 60}  = 0°
+           2.754736° ×120   spike {'saddle': 120}  = -72° + 2·β
+           8.865894° ×60    spike {'saddle': 60}  = 2·α − 2·β
+          37.527789° ×120   spike {'convex': 120}  = 54° + 1/2·α − β
+          70.472211° ×120   spike {'convex': 120}  = 54° − 1/2·α + β
+          72.000000° ×120   spike {'convex': 120}  = 72°
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+  n=2 closed: corners 2402 (spikes 452, pits 1950, flat 0; convex 0, concave 272, saddle 2130); chi -778 genus [390.0] comps ['outer']; total -280080.000000 = 360·chi (err 2e-35); min|def| 2.754736°; distinct 16; new values [-486.869897646, -368.565051177, 243.434948823]
+        -486.869898° ×60    pit   {'saddle': 60}  = -720° + 2·α + 4·β
+        -368.565051° ×120   pit   {'saddle': 120}  = -252° − α − 2·β
+        -252.000000° ×360   pit   {'saddle': 360}  = -252°
+        -216.000000° ×240   pit   {'saddle': 240}  = -216°
+        -210.490527° ×90    pit   {'saddle': 90}  = -360° + 4·β
+        -201.624634° ×180   pit   {'saddle': 180}  = -360° + 2·α + 2·β
+        -146.754736° ×180   pit   {'saddle': 180}  = -72° − 2·β
+        -113.810315° ×180   pit   {'saddle': 180}  = -72° − α
+         -36.000000° ×360   pit   {'saddle': 360}  = -36°
+         -30.189685° ×180   pit   {'saddle': 180}  = -72° + α
+           2.754736° ×180   spike {'saddle': 180}  = -72° + 2·β
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+         201.624634° ×120   spike {'concave': 120}  = 360° − 2·α − 2·β
+         210.490527° ×60    spike {'concave': 60}  = 360° − 4·β
+         243.434949° ×60    spike {'concave': 60}  = 360° − α − 2·β
+  n=2 open  : corners 3002 (spikes 1592, pits 1290, flat 120; convex 1260, concave 32, saddle 1710); chi -178 genus [90.0] comps ['outer']; total -64080.000000 = 360·chi (err 9e-36); min|def| 2.754736°; distinct 19; new values [-368.565051177, -216.0, -210.490527437, -201.624633927, 32.944421386, 41.810314896]
+        -368.565051° ×120   pit   {'saddle': 120}  = -252° − α − 2·β
+        -216.000000° ×60    pit   {'saddle': 60}  = -216°
+        -210.490527° ×30    pit   {'saddle': 30}  = -360° + 4·β
+        -201.624634° ×60    pit   {'saddle': 60}  = -360° + 2·α + 2·β
+        -146.754736° ×180   pit   {'saddle': 180}  = -72° − 2·β
+        -113.810315° ×180   pit   {'saddle': 180}  = -72° − α
+         -36.000000° ×360   pit   {'saddle': 360}  = -36°
+         -30.189685° ×180   pit   {'saddle': 180}  = -72° + α
+          -8.865894° ×120   pit   {'saddle': 120}  = − 2·α + 2·β
+           0.000000° ×120   flat  {'saddle': 120}  = 0°
+           2.754736° ×180   spike {'saddle': 180}  = -72° + 2·β
+           8.865894° ×120   spike {'saddle': 120}  = 2·α − 2·β
+          32.944421° ×60    spike {'convex': 60}  = − α + 2·β
+          37.527789° ×360   spike {'convex': 360}  = 54° + 1/2·α − β
+          41.810315° ×120   spike {'convex': 120}  = α
+          70.472211° ×360   spike {'convex': 360}  = 54° − 1/2·α + β
+          72.000000° ×360   spike {'convex': 360}  = 72°
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+  n=3 closed: corners 4862 (spikes 722, pits 4140, flat 0; convex 0, concave 482, saddle 4380); chi -2038 genus [1020.0] comps ['outer']; total -733680.000000 = 360·chi (err 1e-34); min|def| 2.754736°; distinct 16; new values []
+        -486.869898° ×240   pit   {'saddle': 240}  = -720° + 2·α + 4·β
+        -368.565051° ×480   pit   {'saddle': 480}  = -252° − α − 2·β
+        -252.000000° ×720   pit   {'saddle': 720}  = -252°
+        -216.000000° ×600   pit   {'saddle': 600}  = -216°
+        -210.490527° ×180   pit   {'saddle': 180}  = -360° + 4·β
+        -201.624634° ×360   pit   {'saddle': 360}  = -360° + 2·α + 2·β
+        -146.754736° ×360   pit   {'saddle': 360}  = -72° − 2·β
+        -113.810315° ×360   pit   {'saddle': 360}  = -72° − α
+         -36.000000° ×600   pit   {'saddle': 600}  = -36°
+         -30.189685° ×240   pit   {'saddle': 240}  = -72° + α
+           2.754736° ×240   spike {'saddle': 240}  = -72° + 2·β
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+         201.624634° ×180   spike {'concave': 180}  = 360° − 2·α − 2·β
+         210.490527° ×90    spike {'concave': 90}  = 360° − 4·β
+         243.434949° ×180   spike {'concave': 180}  = 360° − α − 2·β
+  n=3 open  : corners 6122 (spikes 3152, pits 2790, flat 180; convex 2700, concave 32, saddle 3390); chi -778 genus [390.0] comps ['outer']; total -280080.000000 = 360·chi (err 2e-34); min|def| 2.754736°; distinct 20; new values [-486.869897646]
+        -486.869898° ×60    pit   {'saddle': 60}  = -720° + 2·α + 4·β
+        -368.565051° ×480   pit   {'saddle': 480}  = -252° − α − 2·β
+        -216.000000° ×240   pit   {'saddle': 240}  = -216°
+        -210.490527° ×90    pit   {'saddle': 90}  = -360° + 4·β
+        -201.624634° ×180   pit   {'saddle': 180}  = -360° + 2·α + 2·β
+        -146.754736° ×360   pit   {'saddle': 360}  = -72° − 2·β
+        -113.810315° ×360   pit   {'saddle': 360}  = -72° − α
+         -36.000000° ×600   pit   {'saddle': 600}  = -36°
+         -30.189685° ×240   pit   {'saddle': 240}  = -72° + α
+          -8.865894° ×180   pit   {'saddle': 180}  = − 2·α + 2·β
+           0.000000° ×180   flat  {'saddle': 180}  = 0°
+           2.754736° ×240   spike {'saddle': 240}  = -72° + 2·β
+           8.865894° ×180   spike {'saddle': 180}  = 2·α − 2·β
+          32.944421° ×180   spike {'convex': 180}  = − α + 2·β
+          37.527789° ×720   spike {'convex': 720}  = 54° + 1/2·α − β
+          41.810315° ×360   spike {'convex': 360}  = α
+          70.472211° ×720   spike {'convex': 720}  = 54° − 1/2·α + β
+          72.000000° ×720   spike {'convex': 720}  = 72°
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+  n=4 closed: corners 8552 (spikes 1052, pits 7500, flat 0; convex 0, concave 752, saddle 7800); chi -4198 genus [2100.0] comps ['outer']; total -1511280.000000 = 360·chi (err 2e-33); min|def| 2.754736°; distinct 16; new values []
+        -486.869898° ×600   pit   {'saddle': 600}  = -720° + 2·α + 4·β
+        -368.565051° ×1200  pit   {'saddle': 1200}  = -252° − α − 2·β
+        -252.000000° ×1200  pit   {'saddle': 1200}  = -252°
+        -216.000000° ×1200  pit   {'saddle': 1200}  = -216°
+        -210.490527° ×300   pit   {'saddle': 300}  = -360° + 4·β
+        -201.624634° ×600   pit   {'saddle': 600}  = -360° + 2·α + 2·β
+        -146.754736° ×600   pit   {'saddle': 600}  = -72° − 2·β
+        -113.810315° ×600   pit   {'saddle': 600}  = -72° − α
+         -36.000000° ×900   pit   {'saddle': 900}  = -36°
+         -30.189685° ×300   pit   {'saddle': 300}  = -72° + α
+           2.754736° ×300   spike {'saddle': 300}  = -72° + 2·β
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+         201.624634° ×240   spike {'concave': 240}  = 360° − 2·α − 2·β
+         210.490527° ×120   spike {'concave': 120}  = 360° − 4·β
+         243.434949° ×360   spike {'concave': 360}  = 360° − α − 2·β
+  n=4 open  : corners 10712 (spikes 5252, pits 5220, flat 240; convex 4680, concave 32, saddle 6000); chi -2038 genus [1020.0] comps ['outer']; total -733680.000000 = 360·chi (err 3e-34); min|def| 2.754736°; distinct 20; new values []
+        -486.869898° ×240   pit   {'saddle': 240}  = -720° + 2·α + 4·β
+        -368.565051° ×1200  pit   {'saddle': 1200}  = -252° − α − 2·β
+        -216.000000° ×600   pit   {'saddle': 600}  = -216°
+        -210.490527° ×180   pit   {'saddle': 180}  = -360° + 4·β
+        -201.624634° ×360   pit   {'saddle': 360}  = -360° + 2·α + 2·β
+        -146.754736° ×600   pit   {'saddle': 600}  = -72° − 2·β
+        -113.810315° ×600   pit   {'saddle': 600}  = -72° − α
+         -36.000000° ×900   pit   {'saddle': 900}  = -36°
+         -30.189685° ×300   pit   {'saddle': 300}  = -72° + α
+          -8.865894° ×240   pit   {'saddle': 240}  = − 2·α + 2·β
+           0.000000° ×240   flat  {'saddle': 240}  = 0°
+           2.754736° ×300   spike {'saddle': 300}  = -72° + 2·β
+           8.865894° ×240   spike {'saddle': 240}  = 2·α − 2·β
+          32.944421° ×360   spike {'convex': 360}  = − α + 2·β
+          37.527789° ×1200  spike {'convex': 1200}  = 54° + 1/2·α − β
+          41.810315° ×720   spike {'convex': 720}  = α
+          70.472211° ×1200  spike {'convex': 1200}  = 54° − 1/2·α + β
+          72.000000° ×1200  spike {'convex': 1200}  = 72°
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+  n=5 closed: corners 13712 (spikes 1442, pits 12270, flat 0; convex 0, concave 1082, saddle 12630); chi -7498 genus [3750.0] comps ['outer']; total -2699280.000000 = 360·chi (err 5e-33); min|def| 2.754736°; distinct 16; new values []
+        -486.869898° ×1200  pit   {'saddle': 1200}  = -720° + 2·α + 4·β
+        -368.565051° ×2400  pit   {'saddle': 2400}  = -252° − α − 2·β
+        -252.000000° ×1800  pit   {'saddle': 1800}  = -252°
+        -216.000000° ×2100  pit   {'saddle': 2100}  = -216°
+        -210.490527° ×450   pit   {'saddle': 450}  = -360° + 4·β
+        -201.624634° ×900   pit   {'saddle': 900}  = -360° + 2·α + 2·β
+        -146.754736° ×900   pit   {'saddle': 900}  = -72° − 2·β
+        -113.810315° ×900   pit   {'saddle': 900}  = -72° − α
+         -36.000000° ×1260  pit   {'saddle': 1260}  = -36°
+         -30.189685° ×360   pit   {'saddle': 360}  = -72° + α
+           2.754736° ×360   spike {'saddle': 360}  = -72° + 2·β
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+         201.624634° ×300   spike {'concave': 300}  = 360° − 2·α − 2·β
+         210.490527° ×150   spike {'concave': 150}  = 360° − 4·β
+         243.434949° ×600   spike {'concave': 600}  = 360° − α − 2·β
+  n=5 open  : corners 17012 (spikes 7892, pits 8820, flat 300; convex 7200, concave 32, saddle 9780); chi -4198 genus [2100.0] comps ['outer']; total -1511280.000000 = 360·chi (err 7e-34); min|def| 2.754736°; distinct 20; new values []
+        -486.869898° ×600   pit   {'saddle': 600}  = -720° + 2·α + 4·β
+        -368.565051° ×2400  pit   {'saddle': 2400}  = -252° − α − 2·β
+        -216.000000° ×1200  pit   {'saddle': 1200}  = -216°
+        -210.490527° ×300   pit   {'saddle': 300}  = -360° + 4·β
+        -201.624634° ×600   pit   {'saddle': 600}  = -360° + 2·α + 2·β
+        -146.754736° ×900   pit   {'saddle': 900}  = -72° − 2·β
+        -113.810315° ×900   pit   {'saddle': 900}  = -72° − α
+         -36.000000° ×1260  pit   {'saddle': 1260}  = -36°
+         -30.189685° ×360   pit   {'saddle': 360}  = -72° + α
+          -8.865894° ×300   pit   {'saddle': 300}  = − 2·α + 2·β
+           0.000000° ×300   flat  {'saddle': 300}  = 0°
+           2.754736° ×360   spike {'saddle': 360}  = -72° + 2·β
+           8.865894° ×300   spike {'saddle': 300}  = 2·α − 2·β
+          32.944421° ×600   spike {'convex': 600}  = − α + 2·β
+          37.527789° ×1800  spike {'convex': 1800}  = 54° + 1/2·α − β
+          41.810315° ×1200  spike {'convex': 1200}  = α
+          70.472211° ×1800  spike {'convex': 1800}  = 54° − 1/2·α + β
+          72.000000° ×1800  spike {'convex': 1800}  = 72°
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+  n=6 closed: corners 20582 (spikes 1892, pits 18690, flat 0; convex 0, concave 1472, saddle 19110); chi -12178 genus [6090.0] comps ['outer']; total -4384080.000000 = 360·chi (err 1e-32); min|def| 2.754736°; distinct 16; new values []
+        -486.869898° ×2100  pit   {'saddle': 2100}  = -720° + 2·α + 4·β
+        -368.565051° ×4200  pit   {'saddle': 4200}  = -252° − α − 2·β
+        -252.000000° ×2520  pit   {'saddle': 2520}  = -252°
+        -216.000000° ×3360  pit   {'saddle': 3360}  = -216°
+        -210.490527° ×630   pit   {'saddle': 630}  = -360° + 4·β
+        -201.624634° ×1260  pit   {'saddle': 1260}  = -360° + 2·α + 2·β
+        -146.754736° ×1260  pit   {'saddle': 1260}  = -72° − 2·β
+        -113.810315° ×1260  pit   {'saddle': 1260}  = -72° − α
+         -36.000000° ×1680  pit   {'saddle': 1680}  = -36°
+         -30.189685° ×420   pit   {'saddle': 420}  = -72° + α
+           2.754736° ×420   spike {'saddle': 420}  = -72° + 2·β
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+         201.624634° ×360   spike {'concave': 360}  = 360° − 2·α − 2·β
+         210.490527° ×180   spike {'concave': 180}  = 360° − 4·β
+         243.434949° ×900   spike {'concave': 900}  = 360° − α − 2·β
+  n=6 open  : corners 25262 (spikes 11072, pits 13830, flat 360; convex 10260, concave 32, saddle 14970); chi -7498 genus [3750.0] comps ['outer']; total -2699280.000000 = 360·chi (err 5e-33); min|def| 2.754736°; distinct 20; new values []
+        -486.869898° ×1200  pit   {'saddle': 1200}  = -720° + 2·α + 4·β
+        -368.565051° ×4200  pit   {'saddle': 4200}  = -252° − α − 2·β
+        -216.000000° ×2100  pit   {'saddle': 2100}  = -216°
+        -210.490527° ×450   pit   {'saddle': 450}  = -360° + 4·β
+        -201.624634° ×900   pit   {'saddle': 900}  = -360° + 2·α + 2·β
+        -146.754736° ×1260  pit   {'saddle': 1260}  = -72° − 2·β
+        -113.810315° ×1260  pit   {'saddle': 1260}  = -72° − α
+         -36.000000° ×1680  pit   {'saddle': 1680}  = -36°
+         -30.189685° ×420   pit   {'saddle': 420}  = -72° + α
+          -8.865894° ×360   pit   {'saddle': 360}  = − 2·α + 2·β
+           0.000000° ×360   flat  {'saddle': 360}  = 0°
+           2.754736° ×420   spike {'saddle': 420}  = -72° + 2·β
+           8.865894° ×360   spike {'saddle': 360}  = 2·α − 2·β
+          32.944421° ×900   spike {'convex': 900}  = − α + 2·β
+          37.527789° ×2520  spike {'convex': 2520}  = 54° + 1/2·α − β
+          41.810315° ×1800  spike {'convex': 1800}  = α
+          70.472211° ×2520  spike {'convex': 2520}  = 54° − 1/2·α + β
+          72.000000° ×2520  spike {'convex': 2520}  = 72°
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+  n=7 closed: corners 29402 (spikes 2402, pits 27000, flat 0; convex 0, concave 1922, saddle 27480); chi -18478 genus [9240.0] comps ['outer']; total -6652080.000000 = 360·chi (err 2e-32); min|def| 2.754736°; distinct 16; new values []
+        -486.869898° ×3360  pit   {'saddle': 3360}  = -720° + 2·α + 4·β
+        -368.565051° ×6720  pit   {'saddle': 6720}  = -252° − α − 2·β
+        -252.000000° ×3360  pit   {'saddle': 3360}  = -252°
+        -216.000000° ×5040  pit   {'saddle': 5040}  = -216°
+        -210.490527° ×840   pit   {'saddle': 840}  = -360° + 4·β
+        -201.624634° ×1680  pit   {'saddle': 1680}  = -360° + 2·α + 2·β
+        -146.754736° ×1680  pit   {'saddle': 1680}  = -72° − 2·β
+        -113.810315° ×1680  pit   {'saddle': 1680}  = -72° − α
+         -36.000000° ×2160  pit   {'saddle': 2160}  = -36°
+         -30.189685° ×480   pit   {'saddle': 480}  = -72° + α
+           2.754736° ×480   spike {'saddle': 480}  = -72° + 2·β
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+         201.624634° ×420   spike {'concave': 420}  = 360° − 2·α − 2·β
+         210.490527° ×210   spike {'concave': 210}  = 360° − 4·β
+         243.434949° ×1260  spike {'concave': 1260}  = 360° − α − 2·β
+  n=7 open  : corners 35702 (spikes 14792, pits 20490, flat 420; convex 13860, concave 32, saddle 21810); chi -12178 genus [6090.0] comps ['outer']; total -4384080.000000 = 360·chi (err 4e-32); min|def| 2.754736°; distinct 20; new values []
+        -486.869898° ×2100  pit   {'saddle': 2100}  = -720° + 2·α + 4·β
+        -368.565051° ×6720  pit   {'saddle': 6720}  = -252° − α − 2·β
+        -216.000000° ×3360  pit   {'saddle': 3360}  = -216°
+        -210.490527° ×630   pit   {'saddle': 630}  = -360° + 4·β
+        -201.624634° ×1260  pit   {'saddle': 1260}  = -360° + 2·α + 2·β
+        -146.754736° ×1680  pit   {'saddle': 1680}  = -72° − 2·β
+        -113.810315° ×1680  pit   {'saddle': 1680}  = -72° − α
+         -36.000000° ×2160  pit   {'saddle': 2160}  = -36°
+         -30.189685° ×480   pit   {'saddle': 480}  = -72° + α
+          -8.865894° ×420   pit   {'saddle': 420}  = − 2·α + 2·β
+           0.000000° ×420   flat  {'saddle': 420}  = 0°
+           2.754736° ×480   spike {'saddle': 480}  = -72° + 2·β
+           8.865894° ×420   spike {'saddle': 420}  = 2·α − 2·β
+          32.944421° ×1260  spike {'convex': 1260}  = − α + 2·β
+          37.527789° ×3360  spike {'convex': 3360}  = 54° + 1/2·α − β
+          41.810315° ×2520  spike {'convex': 2520}  = α
+          70.472211° ×3360  spike {'convex': 3360}  = 54° − 1/2·α + β
+          72.000000° ×3360  spike {'convex': 3360}  = 72°
+         135.735791° ×20    spike {'concave': 20}  = 360° − 6·β
+         150.948426° ×12    spike {'concave': 12}  = 360° − 5·α
+== icosahedron ==  pieces per layer [20, 60, 120, 200, 300, 420, 560, 720]
+  basis: α = arccos √(1/5) = 63.4349488229°
+  relation (PSLQ, checked to 1e-30): arccos √(1/2−1/10√5) = 90° − 1/2·α
+  core: 20 pieces at the centre, each solid angle 4π/20 = 0.628318530718 sr = 36° in the 720° measure
+  n=0 closed: corners 72 (spikes 72, pits 0, flat 0; convex 0, concave 12, saddle 60); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 9e-38); min|def| 3.434949°; distinct 2; new values [3.434948823, 42.825255885]
+           3.434949° ×60    spike {'saddle': 60}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+  n=0 open  : corners 72 (spikes 72, pits 0, flat 0; convex 0, concave 12, saddle 60); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 9e-38); min|def| 3.434949°; distinct 2; new values [3.434948823, 42.825255885]
+           3.434949° ×60    spike {'saddle': 60}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+  n=1 closed: corners 312 (spikes 162, pits 150, flat 0; convex 0, concave 42, saddle 270); chi -58 genus [30.0] comps ['outer']; total -20880.000000 = 360·chi (err 9e-36); min|def| 3.434949°; distinct 6; new values [-240.0, -123.434948823, -106.260204708, 106.260204708]
+        -240.000000° ×60    pit   {'saddle': 60}  = -240°
+        -123.434949° ×60    pit   {'saddle': 60}  = -60° − α
+        -106.260205° ×30    pit   {'saddle': 30}  = -360° + 4·α
+           3.434949° ×120   spike {'saddle': 120}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+         106.260205° ×30    spike {'concave': 30}  = 360° − 4·α
+  n=1 open  : corners 372 (spikes 252, pits 60, flat 60; convex 120, concave 12, saddle 240); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 7e-38); min|def| 3.434949°; distinct 5; new values [-123.434948823, 0.0, 60.0]
+        -123.434949° ×60    pit   {'saddle': 60}  = -60° − α
+           0.000000° ×60    flat  {'saddle': 60}  = 0°
+           3.434949° ×120   spike {'saddle': 120}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+          60.000000° ×120   spike {'convex': 120}  = 60°
+  n=2 closed: corners 802 (spikes 272, pits 530, flat 0; convex 0, concave 92, saddle 710); chi -258 genus [130.0] comps ['outer']; total -92880.000000 = 360·chi (err 5e-35); min|def| 3.434949°; distinct 9; new values [-366.869897646, -339.390307062, 169.695153531]
+        -366.869898° ×60    pit   {'saddle': 60}  = -240° − 2·α
+        -339.390307° ×20    pit   {'saddle': 20}  = -720° + 6·α
+        -240.000000° ×180   pit   {'saddle': 180}  = -240°
+        -123.434949° ×180   pit   {'saddle': 180}  = -60° − α
+        -106.260205° ×90    pit   {'saddle': 90}  = -360° + 4·α
+           3.434949° ×180   spike {'saddle': 180}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+         106.260205° ×60    spike {'concave': 60}  = 360° − 4·α
+         169.695154° ×20    spike {'concave': 20}  = 360° − 3·α
+  n=2 open  : corners 1002 (spikes 612, pits 270, flat 120; convex 420, concave 12, saddle 570); chi -58 genus [30.0] comps ['outer']; total -20880.000000 = 360·chi (err 1e-35); min|def| 3.434949°; distinct 8; new values [-366.869897646, -106.260204708, 63.434948823]
+        -366.869898° ×60    pit   {'saddle': 60}  = -240° − 2·α
+        -123.434949° ×180   pit   {'saddle': 180}  = -60° − α
+        -106.260205° ×30    pit   {'saddle': 30}  = -360° + 4·α
+           0.000000° ×120   flat  {'saddle': 120}  = 0°
+           3.434949° ×180   spike {'saddle': 180}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+          60.000000° ×360   spike {'convex': 360}  = 60°
+          63.434949° ×60    spike {'convex': 60}  = α
+  n=3 closed: corners 1622 (spikes 402, pits 1220, flat 0; convex 0, concave 162, saddle 1460); chi -678 genus [340.0] comps ['outer']; total -244080.000000 = 360·chi (err 1e-34); min|def| 3.434949°; distinct 9; new values []
+        -366.869898° ×240   pit   {'saddle': 240}  = -240° − 2·α
+        -339.390307° ×80    pit   {'saddle': 80}  = -720° + 6·α
+        -240.000000° ×360   pit   {'saddle': 360}  = -240°
+        -123.434949° ×360   pit   {'saddle': 360}  = -60° − α
+        -106.260205° ×180   pit   {'saddle': 180}  = -360° + 4·α
+           3.434949° ×240   spike {'saddle': 240}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+         106.260205° ×90    spike {'concave': 90}  = 360° − 4·α
+         169.695154° ×60    spike {'concave': 60}  = 360° − 3·α
+  n=3 open  : corners 2042 (spikes 1152, pits 710, flat 180; convex 900, concave 12, saddle 1130); chi -258 genus [130.0] comps ['outer']; total -92880.000000 = 360·chi (err 5e-35); min|def| 3.434949°; distinct 9; new values [-339.390307062]
+        -366.869898° ×240   pit   {'saddle': 240}  = -240° − 2·α
+        -339.390307° ×20    pit   {'saddle': 20}  = -720° + 6·α
+        -123.434949° ×360   pit   {'saddle': 360}  = -60° − α
+        -106.260205° ×90    pit   {'saddle': 90}  = -360° + 4·α
+           0.000000° ×180   flat  {'saddle': 180}  = 0°
+           3.434949° ×240   spike {'saddle': 240}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+          60.000000° ×720   spike {'convex': 720}  = 60°
+          63.434949° ×180   spike {'convex': 180}  = α
+  n=4 closed: corners 2852 (spikes 552, pits 2300, flat 0; convex 0, concave 252, saddle 2600); chi -1398 genus [700.0] comps ['outer']; total -503280.000000 = 360·chi (err 7e-34); min|def| 3.434949°; distinct 9; new values []
+        -366.869898° ×600   pit   {'saddle': 600}  = -240° − 2·α
+        -339.390307° ×200   pit   {'saddle': 200}  = -720° + 6·α
+        -240.000000° ×600   pit   {'saddle': 600}  = -240°
+        -123.434949° ×600   pit   {'saddle': 600}  = -60° − α
+        -106.260205° ×300   pit   {'saddle': 300}  = -360° + 4·α
+           3.434949° ×300   spike {'saddle': 300}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+         106.260205° ×120   spike {'concave': 120}  = 360° − 4·α
+         169.695154° ×120   spike {'concave': 120}  = 360° − 3·α
+  n=4 open  : corners 3572 (spikes 1872, pits 1460, flat 240; convex 1560, concave 12, saddle 2000); chi -678 genus [340.0] comps ['outer']; total -244080.000000 = 360·chi (err 3e-34); min|def| 3.434949°; distinct 9; new values []
+        -366.869898° ×600   pit   {'saddle': 600}  = -240° − 2·α
+        -339.390307° ×80    pit   {'saddle': 80}  = -720° + 6·α
+        -123.434949° ×600   pit   {'saddle': 600}  = -60° − α
+        -106.260205° ×180   pit   {'saddle': 180}  = -360° + 4·α
+           0.000000° ×240   flat  {'saddle': 240}  = 0°
+           3.434949° ×300   spike {'saddle': 300}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+          60.000000° ×1200  spike {'convex': 1200}  = 60°
+          63.434949° ×360   spike {'convex': 360}  = α
+  n=5 closed: corners 4572 (spikes 722, pits 3850, flat 0; convex 0, concave 362, saddle 4210); chi -2498 genus [1250.0] comps ['outer']; total -899280.000000 = 360·chi (err 1e-33); min|def| 3.434949°; distinct 9; new values []
+        -366.869898° ×1200  pit   {'saddle': 1200}  = -240° − 2·α
+        -339.390307° ×400   pit   {'saddle': 400}  = -720° + 6·α
+        -240.000000° ×900   pit   {'saddle': 900}  = -240°
+        -123.434949° ×900   pit   {'saddle': 900}  = -60° − α
+        -106.260205° ×450   pit   {'saddle': 450}  = -360° + 4·α
+           3.434949° ×360   spike {'saddle': 360}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+         106.260205° ×150   spike {'concave': 150}  = 360° − 4·α
+         169.695154° ×200   spike {'concave': 200}  = 360° − 3·α
+  n=5 open  : corners 5672 (spikes 2772, pits 2600, flat 300; convex 2400, concave 12, saddle 3260); chi -1398 genus [700.0] comps ['outer']; total -503280.000000 = 360·chi (err 9e-34); min|def| 3.434949°; distinct 9; new values []
+        -366.869898° ×1200  pit   {'saddle': 1200}  = -240° − 2·α
+        -339.390307° ×200   pit   {'saddle': 200}  = -720° + 6·α
+        -123.434949° ×900   pit   {'saddle': 900}  = -60° − α
+        -106.260205° ×300   pit   {'saddle': 300}  = -360° + 4·α
+           0.000000° ×300   flat  {'saddle': 300}  = 0°
+           3.434949° ×360   spike {'saddle': 360}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+          60.000000° ×1800  spike {'convex': 1800}  = 60°
+          63.434949° ×600   spike {'convex': 600}  = α
+  n=6 closed: corners 6862 (spikes 912, pits 5950, flat 0; convex 0, concave 492, saddle 6370); chi -4058 genus [2030.0] comps ['outer']; total -1460880.000000 = 360·chi (err 2e-33); min|def| 3.434949°; distinct 9; new values []
+        -366.869898° ×2100  pit   {'saddle': 2100}  = -240° − 2·α
+        -339.390307° ×700   pit   {'saddle': 700}  = -720° + 6·α
+        -240.000000° ×1260  pit   {'saddle': 1260}  = -240°
+        -123.434949° ×1260  pit   {'saddle': 1260}  = -60° − α
+        -106.260205° ×630   pit   {'saddle': 630}  = -360° + 4·α
+           3.434949° ×420   spike {'saddle': 420}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+         106.260205° ×180   spike {'concave': 180}  = 360° − 4·α
+         169.695154° ×300   spike {'concave': 300}  = 360° − 3·α
+  n=6 open  : corners 8422 (spikes 3852, pits 4210, flat 360; convex 3420, concave 12, saddle 4990); chi -2498 genus [1250.0] comps ['outer']; total -899280.000000 = 360·chi (err 2e-33); min|def| 3.434949°; distinct 9; new values []
+        -366.869898° ×2100  pit   {'saddle': 2100}  = -240° − 2·α
+        -339.390307° ×400   pit   {'saddle': 400}  = -720° + 6·α
+        -123.434949° ×1260  pit   {'saddle': 1260}  = -60° − α
+        -106.260205° ×450   pit   {'saddle': 450}  = -360° + 4·α
+           0.000000° ×360   flat  {'saddle': 360}  = 0°
+           3.434949° ×420   spike {'saddle': 420}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+          60.000000° ×2520  spike {'convex': 2520}  = 60°
+          63.434949° ×900   spike {'convex': 900}  = α
+  n=7 closed: corners 9802 (spikes 1122, pits 8680, flat 0; convex 0, concave 642, saddle 9160); chi -6158 genus [3080.0] comps ['outer']; total -2216880.000000 = 360·chi (err 2e-33); min|def| 3.434949°; distinct 9; new values []
+        -366.869898° ×3360  pit   {'saddle': 3360}  = -240° − 2·α
+        -339.390307° ×1120  pit   {'saddle': 1120}  = -720° + 6·α
+        -240.000000° ×1680  pit   {'saddle': 1680}  = -240°
+        -123.434949° ×1680  pit   {'saddle': 1680}  = -60° − α
+        -106.260205° ×840   pit   {'saddle': 840}  = -360° + 4·α
+           3.434949° ×480   spike {'saddle': 480}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+         106.260205° ×210   spike {'concave': 210}  = 360° − 4·α
+         169.695154° ×420   spike {'concave': 420}  = 360° − 3·α
+  n=7 open  : corners 11902 (spikes 5112, pits 6370, flat 420; convex 4620, concave 12, saddle 7270); chi -4058 genus [2030.0] comps ['outer']; total -1460880.000000 = 360·chi (err 2e-33); min|def| 3.434949°; distinct 9; new values []
+        -366.869898° ×3360  pit   {'saddle': 3360}  = -240° − 2·α
+        -339.390307° ×700   pit   {'saddle': 700}  = -720° + 6·α
+        -123.434949° ×1680  pit   {'saddle': 1680}  = -60° − α
+        -106.260205° ×630   pit   {'saddle': 630}  = -360° + 4·α
+           0.000000° ×420   flat  {'saddle': 420}  = 0°
+           3.434949° ×480   spike {'saddle': 480}  = -60° + α
+          42.825256° ×12    spike {'concave': 12}  = 360° − 5·α
+          60.000000° ×3360  spike {'convex': 3360}  = 60°
+          63.434949° ×1260  spike {'convex': 1260}  = α
+== cube ==  pieces per layer [24, 72, 144, 240, 360, 504, 672, 864]
+  basis: α = arccos √(1/3) = 54.7356103172°
+  relation (PSLQ, checked to 1e-30): arccos √(2/3) = 90° − α
+  relation (PSLQ, checked to 1e-30): arccos(1/3) = 180° − 2·α
+  core: 24 pieces at the centre, each solid angle 4π/24 = 0.523598775598 sr = 30° in the 720° measure
+  n=0 closed: corners 62 (spikes 38, pits 24, flat 0; convex 0, concave 14, saddle 48); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 8e-38); min|def| 19.471221°; distinct 4; new values [-19.471220634, 19.471220634, 31.586338097, 77.884882538]
+         -19.471221° ×24    pit   {'saddle': 24}  = 90° − 2·α
+          19.471221° ×24    spike {'saddle': 24}  = -90° + 2·α
+          31.586338° ×8     spike {'concave': 8}  = 360° − 6·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+  n=0 open  : corners 62 (spikes 38, pits 24, flat 0; convex 0, concave 14, saddle 48); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 8e-38); min|def| 19.471221°; distinct 4; new values [-19.471220634, 19.471220634, 31.586338097, 77.884882538]
+         -19.471221° ×24    pit   {'saddle': 24}  = 90° − 2·α
+          19.471221° ×24    spike {'saddle': 24}  = -90° + 2·α
+          31.586338° ×8     spike {'concave': 8}  = 360° − 6·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+  n=1 closed: corners 302 (spikes 98, pits 204, flat 0; convex 0, concave 50, saddle 252); chi -70 genus [36.0] comps ['outer']; total -25200.000000 = 360·chi (err 2e-36); min|def| 19.471221°; distinct 12; new values [-270.0, -199.471220634, -180.0, -160.528779366, -141.057558731, -109.471220634, 109.471220634, 141.057558731]
+        -270.000000° ×48    pit   {'saddle': 48}  = -270°
+        -199.471221° ×24    pit   {'saddle': 24}  = -90° − 2·α
+        -180.000000° ×24    pit   {'saddle': 24}  = -180°
+        -160.528779° ×24    pit   {'saddle': 24}  = -270° + 2·α
+        -141.057559° ×12    pit   {'saddle': 12}  = -360° + 4·α
+        -109.471221° ×24    pit   {'saddle': 24}  = − 2·α
+         -19.471221° ×48    pit   {'saddle': 48}  = 90° − 2·α
+          19.471221° ×48    spike {'saddle': 48}  = -90° + 2·α
+          31.586338° ×8     spike {'concave': 8}  = 360° − 6·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+         109.471221° ×24    spike {'concave': 24}  = 2·α
+         141.057559° ×12    spike {'concave': 12}  = 360° − 4·α
+  n=1 open  : corners 374 (spikes 230, pits 120, flat 24; convex 168, concave 14, saddle 192); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 7e-38); min|def| 19.471221°; distinct 11; new values [-199.471220634, -160.528779366, -31.586338097, 0.0, 25.528779366, 64.471220634, 90.0]
+        -199.471221° ×24    pit   {'saddle': 24}  = -90° − 2·α
+        -160.528779° ×24    pit   {'saddle': 24}  = -270° + 2·α
+         -31.586338° ×24    pit   {'saddle': 24}  = -360° + 6·α
+         -19.471221° ×48    pit   {'saddle': 48}  = 90° − 2·α
+           0.000000° ×24    flat  {'saddle': 24}  = 0°
+          19.471221° ×48    spike {'saddle': 48}  = -90° + 2·α
+          25.528779° ×48    spike {'convex': 48}  = 135° − 2·α
+          31.586338° ×32    spike {'convex': 24, 'concave': 8}  = 360° − 6·α
+          64.471221° ×48    spike {'convex': 48}  = -45° + 2·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+          90.000000° ×48    spike {'convex': 48}  = 90°
+  n=2 closed: corners 818 (spikes 182, pits 636, flat 0; convex 0, concave 110, saddle 708); chi -310 genus [156.0] comps ['outer']; total -111600.000000 = 360·chi (err 5e-36); min|def| 19.471221°; distinct 15; new values [-450.0, -360.0, 180.0]
+        -450.000000° ×48    pit   {'saddle': 48}  = -450°
+        -360.000000° ×24    pit   {'saddle': 24}  = -360°
+        -270.000000° ×144   pit   {'saddle': 144}  = -270°
+        -199.471221° ×72    pit   {'saddle': 72}  = -90° − 2·α
+        -180.000000° ×96    pit   {'saddle': 96}  = -180°
+        -160.528779° ×72    pit   {'saddle': 72}  = -270° + 2·α
+        -141.057559° ×36    pit   {'saddle': 36}  = -360° + 4·α
+        -109.471221° ×72    pit   {'saddle': 72}  = − 2·α
+         -19.471221° ×72    pit   {'saddle': 72}  = 90° − 2·α
+          19.471221° ×72    spike {'saddle': 72}  = -90° + 2·α
+          31.586338° ×8     spike {'concave': 8}  = 360° − 6·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+         109.471221° ×48    spike {'concave': 48}  = 2·α
+         141.057559° ×24    spike {'concave': 24}  = 360° − 4·α
+         180.000000° ×24    spike {'concave': 24}  = 180°
+  n=2 open  : corners 1058 (spikes 638, pits 372, flat 48; convex 552, concave 14, saddle 492); chi -70 genus [36.0] comps ['outer']; total -25200.000000 = 360·chi (err 4e-36); min|def| 19.471221°; distinct 17; new values [-450.0, -180.0, -141.057558731, -109.471220634, 38.942441269, 70.528779366]
+        -450.000000° ×48    pit   {'saddle': 48}  = -450°
+        -199.471221° ×72    pit   {'saddle': 72}  = -90° − 2·α
+        -180.000000° ×24    pit   {'saddle': 24}  = -180°
+        -160.528779° ×72    pit   {'saddle': 72}  = -270° + 2·α
+        -141.057559° ×12    pit   {'saddle': 12}  = -360° + 4·α
+        -109.471221° ×24    pit   {'saddle': 24}  = − 2·α
+         -31.586338° ×48    pit   {'saddle': 48}  = -360° + 6·α
+         -19.471221° ×72    pit   {'saddle': 72}  = 90° − 2·α
+           0.000000° ×48    flat  {'saddle': 48}  = 0°
+          19.471221° ×72    spike {'saddle': 72}  = -90° + 2·α
+          25.528779° ×144   spike {'convex': 144}  = 135° − 2·α
+          31.586338° ×56    spike {'convex': 48, 'concave': 8}  = 360° − 6·α
+          38.942441° ×24    spike {'convex': 24}  = -180° + 4·α
+          64.471221° ×144   spike {'convex': 144}  = -45° + 2·α
+          70.528779° ×48    spike {'convex': 48}  = 180° − 2·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+          90.000000° ×144   spike {'convex': 144}  = 90°
+  n=3 closed: corners 1706 (spikes 290, pits 1416, flat 0; convex 0, concave 194, saddle 1512); chi -814 genus [408.0] comps ['outer']; total -293040.000000 = 360·chi (err 2e-35); min|def| 19.471221°; distinct 15; new values []
+        -450.000000° ×192   pit   {'saddle': 192}  = -450°
+        -360.000000° ×96    pit   {'saddle': 96}  = -360°
+        -270.000000° ×288   pit   {'saddle': 288}  = -270°
+        -199.471221° ×144   pit   {'saddle': 144}  = -90° − 2·α
+        -180.000000° ×240   pit   {'saddle': 240}  = -180°
+        -160.528779° ×144   pit   {'saddle': 144}  = -270° + 2·α
+        -141.057559° ×72    pit   {'saddle': 72}  = -360° + 4·α
+        -109.471221° ×144   pit   {'saddle': 144}  = − 2·α
+         -19.471221° ×96    pit   {'saddle': 96}  = 90° − 2·α
+          19.471221° ×96    spike {'saddle': 96}  = -90° + 2·α
+          31.586338° ×8     spike {'concave': 8}  = 360° − 6·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+         109.471221° ×72    spike {'concave': 72}  = 2·α
+         141.057559° ×36    spike {'concave': 36}  = 360° − 4·α
+         180.000000° ×72    spike {'concave': 72}  = 180°
+  n=3 open  : corners 2210 (spikes 1262, pits 876, flat 72; convex 1152, concave 14, saddle 1044); chi -310 genus [156.0] comps ['outer']; total -111600.000000 = 360·chi (err 2e-35); min|def| 19.471221°; distinct 18; new values [-360.0]
+        -450.000000° ×192   pit   {'saddle': 192}  = -450°
+        -360.000000° ×24    pit   {'saddle': 24}  = -360°
+        -199.471221° ×144   pit   {'saddle': 144}  = -90° − 2·α
+        -180.000000° ×96    pit   {'saddle': 96}  = -180°
+        -160.528779° ×144   pit   {'saddle': 144}  = -270° + 2·α
+        -141.057559° ×36    pit   {'saddle': 36}  = -360° + 4·α
+        -109.471221° ×72    pit   {'saddle': 72}  = − 2·α
+         -31.586338° ×72    pit   {'saddle': 72}  = -360° + 6·α
+         -19.471221° ×96    pit   {'saddle': 96}  = 90° − 2·α
+           0.000000° ×72    flat  {'saddle': 72}  = 0°
+          19.471221° ×96    spike {'saddle': 96}  = -90° + 2·α
+          25.528779° ×288   spike {'convex': 288}  = 135° − 2·α
+          31.586338° ×80    spike {'convex': 72, 'concave': 8}  = 360° − 6·α
+          38.942441° ×72    spike {'convex': 72}  = -180° + 4·α
+          64.471221° ×288   spike {'convex': 288}  = -45° + 2·α
+          70.528779° ×144   spike {'convex': 144}  = 180° − 2·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+          90.000000° ×288   spike {'convex': 288}  = 90°
+  n=4 closed: corners 3062 (spikes 422, pits 2640, flat 0; convex 0, concave 302, saddle 2760); chi -1678 genus [840.0] comps ['outer']; total -604080.000000 = 360·chi (err 1e-34); min|def| 19.471221°; distinct 15; new values []
+        -450.000000° ×480   pit   {'saddle': 480}  = -450°
+        -360.000000° ×240   pit   {'saddle': 240}  = -360°
+        -270.000000° ×480   pit   {'saddle': 480}  = -270°
+        -199.471221° ×240   pit   {'saddle': 240}  = -90° − 2·α
+        -180.000000° ×480   pit   {'saddle': 480}  = -180°
+        -160.528779° ×240   pit   {'saddle': 240}  = -270° + 2·α
+        -141.057559° ×120   pit   {'saddle': 120}  = -360° + 4·α
+        -109.471221° ×240   pit   {'saddle': 240}  = − 2·α
+         -19.471221° ×120   pit   {'saddle': 120}  = 90° − 2·α
+          19.471221° ×120   spike {'saddle': 120}  = -90° + 2·α
+          31.586338° ×8     spike {'concave': 8}  = 360° − 6·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+         109.471221° ×96    spike {'concave': 96}  = 2·α
+         141.057559° ×48    spike {'concave': 48}  = 360° − 4·α
+         180.000000° ×144   spike {'concave': 144}  = 180°
+  n=4 open  : corners 3926 (spikes 2102, pits 1728, flat 96; convex 1968, concave 14, saddle 1944); chi -814 genus [408.0] comps ['outer']; total -293040.000000 = 360·chi (err 1e-34); min|def| 19.471221°; distinct 18; new values []
+        -450.000000° ×480   pit   {'saddle': 480}  = -450°
+        -360.000000° ×96    pit   {'saddle': 96}  = -360°
+        -199.471221° ×240   pit   {'saddle': 240}  = -90° − 2·α
+        -180.000000° ×240   pit   {'saddle': 240}  = -180°
+        -160.528779° ×240   pit   {'saddle': 240}  = -270° + 2·α
+        -141.057559° ×72    pit   {'saddle': 72}  = -360° + 4·α
+        -109.471221° ×144   pit   {'saddle': 144}  = − 2·α
+         -31.586338° ×96    pit   {'saddle': 96}  = -360° + 6·α
+         -19.471221° ×120   pit   {'saddle': 120}  = 90° − 2·α
+           0.000000° ×96    flat  {'saddle': 96}  = 0°
+          19.471221° ×120   spike {'saddle': 120}  = -90° + 2·α
+          25.528779° ×480   spike {'convex': 480}  = 135° − 2·α
+          31.586338° ×104   spike {'convex': 96, 'concave': 8}  = 360° − 6·α
+          38.942441° ×144   spike {'convex': 144}  = -180° + 4·α
+          64.471221° ×480   spike {'convex': 480}  = -45° + 2·α
+          70.528779° ×288   spike {'convex': 288}  = 180° − 2·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+          90.000000° ×480   spike {'convex': 480}  = 90°
+  n=5 closed: corners 4982 (spikes 578, pits 4404, flat 0; convex 0, concave 434, saddle 4548); chi -2998 genus [1500.0] comps ['outer']; total -1079280.000000 = 360·chi (err 7e-34); min|def| 19.471221°; distinct 15; new values []
+        -450.000000° ×960   pit   {'saddle': 960}  = -450°
+        -360.000000° ×480   pit   {'saddle': 480}  = -360°
+        -270.000000° ×720   pit   {'saddle': 720}  = -270°
+        -199.471221° ×360   pit   {'saddle': 360}  = -90° − 2·α
+        -180.000000° ×840   pit   {'saddle': 840}  = -180°
+        -160.528779° ×360   pit   {'saddle': 360}  = -270° + 2·α
+        -141.057559° ×180   pit   {'saddle': 180}  = -360° + 4·α
+        -109.471221° ×360   pit   {'saddle': 360}  = − 2·α
+         -19.471221° ×144   pit   {'saddle': 144}  = 90° − 2·α
+          19.471221° ×144   spike {'saddle': 144}  = -90° + 2·α
+          31.586338° ×8     spike {'concave': 8}  = 360° − 6·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+         109.471221° ×120   spike {'concave': 120}  = 2·α
+         141.057559° ×60    spike {'concave': 60}  = 360° − 4·α
+         180.000000° ×240   spike {'concave': 240}  = 180°
+  n=5 open  : corners 6302 (spikes 3158, pits 3024, flat 120; convex 3000, concave 14, saddle 3288); chi -1678 genus [840.0] comps ['outer']; total -604080.000000 = 360·chi (err 2e-34); min|def| 19.471221°; distinct 18; new values []
+        -450.000000° ×960   pit   {'saddle': 960}  = -450°
+        -360.000000° ×240   pit   {'saddle': 240}  = -360°
+        -199.471221° ×360   pit   {'saddle': 360}  = -90° − 2·α
+        -180.000000° ×480   pit   {'saddle': 480}  = -180°
+        -160.528779° ×360   pit   {'saddle': 360}  = -270° + 2·α
+        -141.057559° ×120   pit   {'saddle': 120}  = -360° + 4·α
+        -109.471221° ×240   pit   {'saddle': 240}  = − 2·α
+         -31.586338° ×120   pit   {'saddle': 120}  = -360° + 6·α
+         -19.471221° ×144   pit   {'saddle': 144}  = 90° − 2·α
+           0.000000° ×120   flat  {'saddle': 120}  = 0°
+          19.471221° ×144   spike {'saddle': 144}  = -90° + 2·α
+          25.528779° ×720   spike {'convex': 720}  = 135° − 2·α
+          31.586338° ×128   spike {'convex': 120, 'concave': 8}  = 360° − 6·α
+          38.942441° ×240   spike {'convex': 240}  = -180° + 4·α
+          64.471221° ×720   spike {'convex': 720}  = -45° + 2·α
+          70.528779° ×480   spike {'convex': 480}  = 180° − 2·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+          90.000000° ×720   spike {'convex': 720}  = 90°
+  n=6 closed: corners 7562 (spikes 758, pits 6804, flat 0; convex 0, concave 590, saddle 6972); chi -4870 genus [2436.0] comps ['outer']; total -1753200.000000 = 360·chi (err 3e-34); min|def| 19.471221°; distinct 15; new values []
+        -450.000000° ×1680  pit   {'saddle': 1680}  = -450°
+        -360.000000° ×840   pit   {'saddle': 840}  = -360°
+        -270.000000° ×1008  pit   {'saddle': 1008}  = -270°
+        -199.471221° ×504   pit   {'saddle': 504}  = -90° − 2·α
+        -180.000000° ×1344  pit   {'saddle': 1344}  = -180°
+        -160.528779° ×504   pit   {'saddle': 504}  = -270° + 2·α
+        -141.057559° ×252   pit   {'saddle': 252}  = -360° + 4·α
+        -109.471221° ×504   pit   {'saddle': 504}  = − 2·α
+         -19.471221° ×168   pit   {'saddle': 168}  = 90° − 2·α
+          19.471221° ×168   spike {'saddle': 168}  = -90° + 2·α
+          31.586338° ×8     spike {'concave': 8}  = 360° − 6·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+         109.471221° ×144   spike {'concave': 144}  = 2·α
+         141.057559° ×72    spike {'concave': 72}  = 360° − 4·α
+         180.000000° ×360   spike {'concave': 360}  = 180°
+  n=6 open  : corners 9434 (spikes 4430, pits 4860, flat 144; convex 4248, concave 14, saddle 5172); chi -2998 genus [1500.0] comps ['outer']; total -1079280.000000 = 360·chi (err 3e-33); min|def| 19.471221°; distinct 18; new values []
+        -450.000000° ×1680  pit   {'saddle': 1680}  = -450°
+        -360.000000° ×480   pit   {'saddle': 480}  = -360°
+        -199.471221° ×504   pit   {'saddle': 504}  = -90° − 2·α
+        -180.000000° ×840   pit   {'saddle': 840}  = -180°
+        -160.528779° ×504   pit   {'saddle': 504}  = -270° + 2·α
+        -141.057559° ×180   pit   {'saddle': 180}  = -360° + 4·α
+        -109.471221° ×360   pit   {'saddle': 360}  = − 2·α
+         -31.586338° ×144   pit   {'saddle': 144}  = -360° + 6·α
+         -19.471221° ×168   pit   {'saddle': 168}  = 90° − 2·α
+           0.000000° ×144   flat  {'saddle': 144}  = 0°
+          19.471221° ×168   spike {'saddle': 168}  = -90° + 2·α
+          25.528779° ×1008  spike {'convex': 1008}  = 135° − 2·α
+          31.586338° ×152   spike {'convex': 144, 'concave': 8}  = 360° − 6·α
+          38.942441° ×360   spike {'convex': 360}  = -180° + 4·α
+          64.471221° ×1008  spike {'convex': 1008}  = -45° + 2·α
+          70.528779° ×720   spike {'convex': 720}  = 180° − 2·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+          90.000000° ×1008  spike {'convex': 1008}  = 90°
+  n=7 closed: corners 10898 (spikes 962, pits 9936, flat 0; convex 0, concave 770, saddle 10128); chi -7390 genus [3696.0] comps ['outer']; total -2660400.000000 = 360·chi (err 4e-33); min|def| 19.471221°; distinct 15; new values []
+        -450.000000° ×2688  pit   {'saddle': 2688}  = -450°
+        -360.000000° ×1344  pit   {'saddle': 1344}  = -360°
+        -270.000000° ×1344  pit   {'saddle': 1344}  = -270°
+        -199.471221° ×672   pit   {'saddle': 672}  = -90° − 2·α
+        -180.000000° ×2016  pit   {'saddle': 2016}  = -180°
+        -160.528779° ×672   pit   {'saddle': 672}  = -270° + 2·α
+        -141.057559° ×336   pit   {'saddle': 336}  = -360° + 4·α
+        -109.471221° ×672   pit   {'saddle': 672}  = − 2·α
+         -19.471221° ×192   pit   {'saddle': 192}  = 90° − 2·α
+          19.471221° ×192   spike {'saddle': 192}  = -90° + 2·α
+          31.586338° ×8     spike {'concave': 8}  = 360° − 6·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+         109.471221° ×168   spike {'concave': 168}  = 2·α
+         141.057559° ×84    spike {'concave': 84}  = 360° − 4·α
+         180.000000° ×504   spike {'concave': 504}  = 180°
+  n=7 open  : corners 13418 (spikes 5918, pits 7332, flat 168; convex 5712, concave 14, saddle 7692); chi -4870 genus [2436.0] comps ['outer']; total -1753200.000000 = 360·chi (err 2e-33); min|def| 19.471221°; distinct 18; new values []
+        -450.000000° ×2688  pit   {'saddle': 2688}  = -450°
+        -360.000000° ×840   pit   {'saddle': 840}  = -360°
+        -199.471221° ×672   pit   {'saddle': 672}  = -90° − 2·α
+        -180.000000° ×1344  pit   {'saddle': 1344}  = -180°
+        -160.528779° ×672   pit   {'saddle': 672}  = -270° + 2·α
+        -141.057559° ×252   pit   {'saddle': 252}  = -360° + 4·α
+        -109.471221° ×504   pit   {'saddle': 504}  = − 2·α
+         -31.586338° ×168   pit   {'saddle': 168}  = -360° + 6·α
+         -19.471221° ×192   pit   {'saddle': 192}  = 90° − 2·α
+           0.000000° ×168   flat  {'saddle': 168}  = 0°
+          19.471221° ×192   spike {'saddle': 192}  = -90° + 2·α
+          25.528779° ×1344  spike {'convex': 1344}  = 135° − 2·α
+          31.586338° ×176   spike {'convex': 168, 'concave': 8}  = 360° − 6·α
+          38.942441° ×504   spike {'convex': 504}  = -180° + 4·α
+          64.471221° ×1344  spike {'convex': 1344}  = -45° + 2·α
+          70.528779° ×1008  spike {'convex': 1008}  = 180° − 2·α
+          77.884883° ×6     spike {'concave': 6}  = -360° + 8·α
+          90.000000° ×1344  spike {'convex': 1344}  = 90°
+== tetrahedron ==  pieces per layer [4, 12, 24, 40, 60, 84, 112, 144]
+  basis: α = arccos √(2/3) = 35.2643896828°
+  relation (PSLQ, checked to 1e-30): arccos(1/3) = 2·α
+  core: 4 pieces at the centre, each solid angle 4π/4 = 3.141592653590 sr = 180° in the 720° measure
+  n=0 closed: corners 16 (spikes 16, pits 0, flat 0; convex 16, concave 0, saddle 0); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 0e+00); min|def| 31.586338°; distinct 2; new values [31.586338097, 49.471220634]
+          31.586338° ×4     spike {'convex': 4}  = -180° + 6·α
+          49.471221° ×12    spike {'convex': 12}  = 120° − 2·α
+  n=0 open  : corners 16 (spikes 16, pits 0, flat 0; convex 16, concave 0, saddle 0); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 0e+00); min|def| 31.586338°; distinct 2; new values [31.586338097, 49.471220634]
+          31.586338° ×4     spike {'convex': 4}  = -180° + 6·α
+          49.471221° ×12    spike {'convex': 12}  = 120° − 2·α
+  n=1 closed: corners 64 (spikes 34, pits 30, flat 0; convex 28, concave 6, saddle 30); chi -10 genus [6.0] comps ['outer']; total -3600.000000 = 360·chi (err 1e-37); min|def| 31.586338°; distinct 6; new values [-240.0, -169.471220634, -77.884882538, 77.884882538]
+        -240.000000° ×12    pit   {'saddle': 12}  = -240°
+        -169.471221° ×12    pit   {'saddle': 12}  = -240° + 2·α
+         -77.884883° ×6     pit   {'saddle': 6}  = -360° + 8·α
+          31.586338° ×4     spike {'convex': 4}  = -180° + 6·α
+          49.471221° ×24    spike {'convex': 24}  = 120° − 2·α
+          77.884883° ×6     spike {'concave': 6}  = 360° − 8·α
+  n=1 open  : corners 76 (spikes 52, pits 12, flat 12; convex 52, concave 0, saddle 24); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 2e-38); min|def| 31.586338°; distinct 5; new values [-169.471220634, 0.0, 60.0]
+        -169.471221° ×12    pit   {'saddle': 12}  = -240° + 2·α
+           0.000000° ×12    flat  {'saddle': 12}  = 0°
+          31.586338° ×4     spike {'convex': 4}  = -180° + 6·α
+          49.471221° ×24    spike {'convex': 24}  = 120° − 2·α
+          60.000000° ×24    spike {'convex': 24}  = 60°
+  n=2 closed: corners 162 (spikes 62, pits 100, flat 0; convex 40, concave 22, saddle 100); chi -50 genus [26.0] comps ['outer']; total -18000.000000 = 360·chi (err 2e-36); min|def| 31.586338°; distinct 8; new values [-458.942441269, -63.172676193]
+        -458.942441° ×12    pit   {'saddle': 12}  = -600° + 4·α
+        -240.000000° ×36    pit   {'saddle': 36}  = -240°
+        -169.471221° ×36    pit   {'saddle': 36}  = -240° + 2·α
+         -77.884883° ×12    pit   {'saddle': 12}  = -360° + 8·α
+         -63.172676° ×4     pit   {'saddle': 4}  = 360° − 12·α
+          31.586338° ×8     spike {'concave': 4, 'convex': 4}  = -180° + 6·α
+          49.471221° ×36    spike {'convex': 36}  = 120° − 2·α
+          77.884883° ×18    spike {'concave': 18}  = 360° − 8·α
+  n=2 open  : corners 202 (spikes 130, pits 48, flat 24; convex 124, concave 6, saddle 72); chi -10 genus [6.0] comps ['outer']; total -3600.000000 = 360·chi (err 3e-37); min|def| 31.586338°; distinct 8; new values [-458.942441269, 77.884882538, 109.471220634]
+        -458.942441° ×12    pit   {'saddle': 12}  = -600° + 4·α
+        -169.471221° ×36    pit   {'saddle': 36}  = -240° + 2·α
+           0.000000° ×24    flat  {'saddle': 24}  = 0°
+          31.586338° ×4     spike {'convex': 4}  = -180° + 6·α
+          49.471221° ×36    spike {'convex': 36}  = 120° − 2·α
+          60.000000° ×72    spike {'convex': 72}  = 60°
+          77.884883° ×6     spike {'concave': 6}  = 360° − 8·α
+         109.471221° ×12    spike {'convex': 12}  = 180° − 2·α
+  n=3 closed: corners 326 (spikes 100, pits 226, flat 0; convex 52, concave 48, saddle 226); chi -134 genus [68.0] comps ['outer']; total -48240.000000 = 360·chi (err 0e+00); min|def| 31.586338°; distinct 8; new values []
+        -458.942441° ×48    pit   {'saddle': 48}  = -600° + 4·α
+        -240.000000° ×72    pit   {'saddle': 72}  = -240°
+        -169.471221° ×72    pit   {'saddle': 72}  = -240° + 2·α
+         -77.884883° ×18    pit   {'saddle': 18}  = -360° + 8·α
+         -63.172676° ×16    pit   {'saddle': 16}  = 360° − 12·α
+          31.586338° ×16    spike {'concave': 12, 'convex': 4}  = -180° + 6·α
+          49.471221° ×48    spike {'convex': 48}  = 120° − 2·α
+          77.884883° ×36    spike {'concave': 36}  = 360° − 8·α
+  n=3 open  : corners 410 (spikes 250, pits 124, flat 36; convex 232, concave 18, saddle 160); chi -50 genus [26.0] comps ['outer']; total -18000.000000 = 360·chi (err 4e-37); min|def| 31.586338°; distinct 9; new values [-63.172676193]
+        -458.942441° ×48    pit   {'saddle': 48}  = -600° + 4·α
+        -169.471221° ×72    pit   {'saddle': 72}  = -240° + 2·α
+         -63.172676° ×4     pit   {'saddle': 4}  = 360° − 12·α
+           0.000000° ×36    flat  {'saddle': 36}  = 0°
+          31.586338° ×4     spike {'convex': 4}  = -180° + 6·α
+          49.471221° ×48    spike {'convex': 48}  = 120° − 2·α
+          60.000000° ×144   spike {'convex': 144}  = 60°
+          77.884883° ×18    spike {'concave': 18}  = 360° − 8·α
+         109.471221° ×36    spike {'convex': 36}  = 180° − 2·α
+  n=4 closed: corners 572 (spikes 148, pits 424, flat 0; convex 64, concave 84, saddle 424); chi -278 genus [140.0] comps ['outer']; total -100080.000000 = 360·chi (err 8e-36); min|def| 31.586338°; distinct 8; new values []
+        -458.942441° ×120   pit   {'saddle': 120}  = -600° + 4·α
+        -240.000000° ×120   pit   {'saddle': 120}  = -240°
+        -169.471221° ×120   pit   {'saddle': 120}  = -240° + 2·α
+         -77.884883° ×24    pit   {'saddle': 24}  = -360° + 8·α
+         -63.172676° ×40    pit   {'saddle': 40}  = 360° − 12·α
+          31.586338° ×28    spike {'concave': 24, 'convex': 4}  = -180° + 6·α
+          49.471221° ×60    spike {'convex': 60}  = 120° − 2·α
+          77.884883° ×60    spike {'concave': 60}  = 360° − 8·α
+  n=4 open  : corners 716 (spikes 412, pits 256, flat 48; convex 376, concave 36, saddle 304); chi -134 genus [68.0] comps ['outer']; total -48240.000000 = 360·chi (err 8e-37); min|def| 31.586338°; distinct 9; new values []
+        -458.942441° ×120   pit   {'saddle': 120}  = -600° + 4·α
+        -169.471221° ×120   pit   {'saddle': 120}  = -240° + 2·α
+         -63.172676° ×16    pit   {'saddle': 16}  = 360° − 12·α
+           0.000000° ×48    flat  {'saddle': 48}  = 0°
+          31.586338° ×4     spike {'convex': 4}  = -180° + 6·α
+          49.471221° ×60    spike {'convex': 60}  = 120° − 2·α
+          60.000000° ×240   spike {'convex': 240}  = 60°
+          77.884883° ×36    spike {'concave': 36}  = 360° − 8·α
+         109.471221° ×72    spike {'convex': 72}  = 180° − 2·α
+  n=5 closed: corners 916 (spikes 206, pits 710, flat 0; convex 76, concave 130, saddle 710); chi -498 genus [250.0] comps ['outer']; total -179280.000000 = 360·chi (err 2e-35); min|def| 31.586338°; distinct 8; new values []
+        -458.942441° ×240   pit   {'saddle': 240}  = -600° + 4·α
+        -240.000000° ×180   pit   {'saddle': 180}  = -240°
+        -169.471221° ×180   pit   {'saddle': 180}  = -240° + 2·α
+         -77.884883° ×30    pit   {'saddle': 30}  = -360° + 8·α
+         -63.172676° ×80    pit   {'saddle': 80}  = 360° − 12·α
+          31.586338° ×44    spike {'concave': 40, 'convex': 4}  = -180° + 6·α
+          49.471221° ×72    spike {'convex': 72}  = 120° − 2·α
+          77.884883° ×90    spike {'concave': 90}  = 360° − 8·α
+  n=5 open  : corners 1136 (spikes 616, pits 460, flat 60; convex 556, concave 60, saddle 520); chi -278 genus [140.0] comps ['outer']; total -100080.000000 = 360·chi (err 3e-35); min|def| 31.586338°; distinct 9; new values []
+        -458.942441° ×240   pit   {'saddle': 240}  = -600° + 4·α
+        -169.471221° ×180   pit   {'saddle': 180}  = -240° + 2·α
+         -63.172676° ×40    pit   {'saddle': 40}  = 360° − 12·α
+           0.000000° ×60    flat  {'saddle': 60}  = 0°
+          31.586338° ×4     spike {'convex': 4}  = -180° + 6·α
+          49.471221° ×72    spike {'convex': 72}  = 120° − 2·α
+          60.000000° ×360   spike {'convex': 360}  = 60°
+          77.884883° ×60    spike {'concave': 60}  = 360° − 8·α
+         109.471221° ×120   spike {'convex': 120}  = 180° − 2·α
+  n=6 closed: corners 1374 (spikes 274, pits 1100, flat 0; convex 88, concave 186, saddle 1100); chi -810 genus [406.0] comps ['outer']; total -291600.000000 = 360·chi (err 2e-34); min|def| 31.586338°; distinct 8; new values []
+        -458.942441° ×420   pit   {'saddle': 420}  = -600° + 4·α
+        -240.000000° ×252   pit   {'saddle': 252}  = -240°
+        -169.471221° ×252   pit   {'saddle': 252}  = -240° + 2·α
+         -77.884883° ×36    pit   {'saddle': 36}  = -360° + 8·α
+         -63.172676° ×140   pit   {'saddle': 140}  = 360° − 12·α
+          31.586338° ×64    spike {'concave': 60, 'convex': 4}  = -180° + 6·α
+          49.471221° ×84    spike {'convex': 84}  = 120° − 2·α
+          77.884883° ×126   spike {'concave': 126}  = 360° − 8·α
+  n=6 open  : corners 1686 (spikes 862, pits 752, flat 72; convex 772, concave 90, saddle 824); chi -498 genus [250.0] comps ['outer']; total -179280.000000 = 360·chi (err 2e-35); min|def| 31.586338°; distinct 9; new values []
+        -458.942441° ×420   pit   {'saddle': 420}  = -600° + 4·α
+        -169.471221° ×252   pit   {'saddle': 252}  = -240° + 2·α
+         -63.172676° ×80    pit   {'saddle': 80}  = 360° − 12·α
+           0.000000° ×72    flat  {'saddle': 72}  = 0°
+          31.586338° ×4     spike {'convex': 4}  = -180° + 6·α
+          49.471221° ×84    spike {'convex': 84}  = 120° − 2·α
+          60.000000° ×504   spike {'convex': 504}  = 60°
+          77.884883° ×90    spike {'concave': 90}  = 360° − 8·α
+         109.471221° ×180   spike {'convex': 180}  = 180° − 2·α
+  n=7 closed: corners 1962 (spikes 352, pits 1610, flat 0; convex 100, concave 252, saddle 1610); chi -1230 genus [616.0] comps ['outer']; total -442800.000000 = 360·chi (err 7e-35); min|def| 31.586338°; distinct 8; new values []
+        -458.942441° ×672   pit   {'saddle': 672}  = -600° + 4·α
+        -240.000000° ×336   pit   {'saddle': 336}  = -240°
+        -169.471221° ×336   pit   {'saddle': 336}  = -240° + 2·α
+         -77.884883° ×42    pit   {'saddle': 42}  = -360° + 8·α
+         -63.172676° ×224   pit   {'saddle': 224}  = 360° − 12·α
+          31.586338° ×88    spike {'concave': 84, 'convex': 4}  = -180° + 6·α
+          49.471221° ×96    spike {'convex': 96}  = 120° − 2·α
+          77.884883° ×168   spike {'concave': 168}  = 360° − 8·α
+  n=7 open  : corners 2382 (spikes 1150, pits 1148, flat 84; convex 1024, concave 126, saddle 1232); chi -810 genus [406.0] comps ['outer']; total -291600.000000 = 360·chi (err 3e-34); min|def| 31.586338°; distinct 9; new values []
+        -458.942441° ×672   pit   {'saddle': 672}  = -600° + 4·α
+        -169.471221° ×336   pit   {'saddle': 336}  = -240° + 2·α
+         -63.172676° ×140   pit   {'saddle': 140}  = 360° − 12·α
+           0.000000° ×84    flat  {'saddle': 84}  = 0°
+          31.586338° ×4     spike {'convex': 4}  = -180° + 6·α
+          49.471221° ×96    spike {'convex': 96}  = 120° − 2·α
+          60.000000° ×672   spike {'convex': 672}  = 60°
+          77.884883° ×126   spike {'concave': 126}  = 360° − 8·α
+         109.471221° ×252   spike {'convex': 252}  = 180° − 2·α
+== octahedron ==  pieces per layer [8, 24, 48, 80, 120, 168, 224, 288]
+  basis: 
+  core: 8 pieces at the centre, each solid angle 4π/8 = 1.570796326795 sr = 90° in the 720° measure
+  n=0 closed: corners 24 (spikes 24, pits 0, flat 0; convex 24, concave 0, saddle 0); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 1; new values [30.0]
+          30.000000° ×24    spike {'convex': 24}  = 30°
+  n=0 open  : corners 24 (spikes 24, pits 0, flat 0; convex 24, concave 0, saddle 0); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 1; new values [30.0]
+          30.000000° ×24    spike {'convex': 24}  = 30°
+  n=1 closed: corners 96 (spikes 48, pits 48, flat 0; convex 48, concave 0, saddle 48); chi -22 genus [12.0] comps ['outer']; total -7920.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 3; new values [-240.0, -150.0]
+        -240.000000° ×24    pit   {'saddle': 24}  = -240°
+        -150.000000° ×24    pit   {'saddle': 24}  = -150°
+          30.000000° ×48    spike {'convex': 48}  = 30°
+  n=1 open  : corners 120 (spikes 96, pits 24, flat 0; convex 96, concave 0, saddle 24); chi 2 genus [0.0] comps ['outer']; total 720.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 3; new values [-150.0, 60.0]
+        -150.000000° ×24    pit   {'saddle': 24}  = -150°
+          30.000000° ×48    spike {'convex': 48}  = 30°
+          60.000000° ×48    spike {'convex': 48}  = 60°
+  n=2 closed: corners 256 (spikes 80, pits 176, flat 0; convex 72, concave 8, saddle 176); chi -102 genus [52.0] comps ['outer']; total -36720.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values [-420.0, -180.0, 90.0]
+        -420.000000° ×24    pit   {'saddle': 24}  = -420°
+        -240.000000° ×72    pit   {'saddle': 72}  = -240°
+        -180.000000° ×8     pit   {'saddle': 8}  = -180°
+        -150.000000° ×72    pit   {'saddle': 72}  = -150°
+          30.000000° ×72    spike {'convex': 72}  = 30°
+          90.000000° ×8     spike {'concave': 8}  = 90°
+  n=2 open  : corners 336 (spikes 240, pits 96, flat 0; convex 240, concave 0, saddle 96); chi -22 genus [12.0] comps ['outer']; total -7920.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 5; new values [-420.0, 90.0]
+        -420.000000° ×24    pit   {'saddle': 24}  = -420°
+        -150.000000° ×72    pit   {'saddle': 72}  = -150°
+          30.000000° ×72    spike {'convex': 72}  = 30°
+          60.000000° ×144   spike {'convex': 144}  = 60°
+          90.000000° ×24    spike {'convex': 24}  = 90°
+  n=3 closed: corners 536 (spikes 120, pits 416, flat 0; convex 96, concave 24, saddle 416); chi -270 genus [136.0] comps ['outer']; total -97200.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values []
+        -420.000000° ×96    pit   {'saddle': 96}  = -420°
+        -240.000000° ×144   pit   {'saddle': 144}  = -240°
+        -180.000000° ×32    pit   {'saddle': 32}  = -180°
+        -150.000000° ×144   pit   {'saddle': 144}  = -150°
+          30.000000° ×96    spike {'convex': 96}  = 30°
+          90.000000° ×24    spike {'concave': 24}  = 90°
+  n=3 open  : corners 704 (spikes 456, pits 248, flat 0; convex 456, concave 0, saddle 248); chi -102 genus [52.0] comps ['outer']; total -36720.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values [-180.0]
+        -420.000000° ×96    pit   {'saddle': 96}  = -420°
+        -180.000000° ×8     pit   {'saddle': 8}  = -180°
+        -150.000000° ×144   pit   {'saddle': 144}  = -150°
+          30.000000° ×96    spike {'convex': 96}  = 30°
+          60.000000° ×288   spike {'convex': 288}  = 60°
+          90.000000° ×72    spike {'convex': 72}  = 90°
+  n=4 closed: corners 968 (spikes 168, pits 800, flat 0; convex 120, concave 48, saddle 800); chi -558 genus [280.0] comps ['outer']; total -200880.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values []
+        -420.000000° ×240   pit   {'saddle': 240}  = -420°
+        -240.000000° ×240   pit   {'saddle': 240}  = -240°
+        -180.000000° ×80    pit   {'saddle': 80}  = -180°
+        -150.000000° ×240   pit   {'saddle': 240}  = -150°
+          30.000000° ×120   spike {'convex': 120}  = 30°
+          90.000000° ×48    spike {'concave': 48}  = 90°
+  n=4 open  : corners 1256 (spikes 744, pits 512, flat 0; convex 744, concave 0, saddle 512); chi -270 genus [136.0] comps ['outer']; total -97200.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values []
+        -420.000000° ×240   pit   {'saddle': 240}  = -420°
+        -180.000000° ×32    pit   {'saddle': 32}  = -180°
+        -150.000000° ×240   pit   {'saddle': 240}  = -150°
+          30.000000° ×120   spike {'convex': 120}  = 30°
+          60.000000° ×480   spike {'convex': 480}  = 60°
+          90.000000° ×144   spike {'convex': 144}  = 90°
+  n=5 closed: corners 1584 (spikes 224, pits 1360, flat 0; convex 144, concave 80, saddle 1360); chi -998 genus [500.0] comps ['outer']; total -359280.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values []
+        -420.000000° ×480   pit   {'saddle': 480}  = -420°
+        -240.000000° ×360   pit   {'saddle': 360}  = -240°
+        -180.000000° ×160   pit   {'saddle': 160}  = -180°
+        -150.000000° ×360   pit   {'saddle': 360}  = -150°
+          30.000000° ×144   spike {'convex': 144}  = 30°
+          90.000000° ×80    spike {'concave': 80}  = 90°
+  n=5 open  : corners 2024 (spikes 1104, pits 920, flat 0; convex 1104, concave 0, saddle 920); chi -558 genus [280.0] comps ['outer']; total -200880.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values []
+        -420.000000° ×480   pit   {'saddle': 480}  = -420°
+        -180.000000° ×80    pit   {'saddle': 80}  = -180°
+        -150.000000° ×360   pit   {'saddle': 360}  = -150°
+          30.000000° ×144   spike {'convex': 144}  = 30°
+          60.000000° ×720   spike {'convex': 720}  = 60°
+          90.000000° ×240   spike {'convex': 240}  = 90°
+  n=6 closed: corners 2416 (spikes 288, pits 2128, flat 0; convex 168, concave 120, saddle 2128); chi -1622 genus [812.0] comps ['outer']; total -583920.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values []
+        -420.000000° ×840   pit   {'saddle': 840}  = -420°
+        -240.000000° ×504   pit   {'saddle': 504}  = -240°
+        -180.000000° ×280   pit   {'saddle': 280}  = -180°
+        -150.000000° ×504   pit   {'saddle': 504}  = -150°
+          30.000000° ×168   spike {'convex': 168}  = 30°
+          90.000000° ×120   spike {'concave': 120}  = 90°
+  n=6 open  : corners 3040 (spikes 1536, pits 1504, flat 0; convex 1536, concave 0, saddle 1504); chi -998 genus [500.0] comps ['outer']; total -359280.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values []
+        -420.000000° ×840   pit   {'saddle': 840}  = -420°
+        -180.000000° ×160   pit   {'saddle': 160}  = -180°
+        -150.000000° ×504   pit   {'saddle': 504}  = -150°
+          30.000000° ×168   spike {'convex': 168}  = 30°
+          60.000000° ×1008  spike {'convex': 1008}  = 60°
+          90.000000° ×360   spike {'convex': 360}  = 90°
+  n=7 closed: corners 3496 (spikes 360, pits 3136, flat 0; convex 192, concave 168, saddle 3136); chi -2462 genus [1232.0] comps ['outer']; total -886320.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values []
+        -420.000000° ×1344  pit   {'saddle': 1344}  = -420°
+        -240.000000° ×672   pit   {'saddle': 672}  = -240°
+        -180.000000° ×448   pit   {'saddle': 448}  = -180°
+        -150.000000° ×672   pit   {'saddle': 672}  = -150°
+          30.000000° ×192   spike {'convex': 192}  = 30°
+          90.000000° ×168   spike {'concave': 168}  = 90°
+  n=7 open  : corners 4336 (spikes 2040, pits 2296, flat 0; convex 2040, concave 0, saddle 2296); chi -1622 genus [812.0] comps ['outer']; total -583920.000000 = 360·chi (err 0e+00); min|def| 30.000000°; distinct 6; new values []
+        -420.000000° ×1344  pit   {'saddle': 1344}  = -420°
+        -180.000000° ×280   pit   {'saddle': 280}  = -180°
+        -150.000000° ×672   pit   {'saddle': 672}  = -150°
+          30.000000° ×192   spike {'convex': 192}  = 30°
+          60.000000° ×1344  spike {'convex': 1344}  = 60°
+          90.000000° ×504   spike {'convex': 504}  = 90°
