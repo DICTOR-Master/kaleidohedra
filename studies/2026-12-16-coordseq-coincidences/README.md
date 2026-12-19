@@ -330,3 +330,8 @@ OPEN: exact condition + proof of the cancellation; proofs of the neighbour rule 
   4S(n) = 12n^2 - 3(L^2+R^2) + 8 - w_L^2 - v_R^2 (Ryu Keonwoo's formula, from Theorem 1); A401417's conjectured
   generating function and order-14 recurrence (`a401417_gf`, `a401417_rec`, first 15 terms by `a401417_val`).
   Axioms of every named theorem: propext, Classical.choice, Quot.sound. Written into the rule paper as Corollary 2.
+
+## Checked jobs recorded 20 Dec 2026
+- rule-indep3d (FINAL ok): the Hägg sum rule (Theorem 1 and the Corollary) against a plain breadth-first count on atoms built in 3D from exact integer coordinates, bonds from distances alone (no layer model): 0 mismatches; control (every Hägg sum replaced by s, the cubic value) differs for 184 of 184 non-cubic atoms.
+- rule-rename (FINAL ok): module HaggCount renamed HaggSum (DICTO 18 Dec), docstrings reworded; the rule-paper Lean entry builds unchanged, Solution theorems on standard axioms only.
+- ryu-lean (FINAL ok): Ryu Keonwoo's public Lean proof (aircloud09/a403005 @945b256: general coordination formula for every diamond-type stacking; A403005 recurrence; A403291, A403317, A403318 formulas) builds, standard axioms only (propext, Classical.choice, Quot.sound).
