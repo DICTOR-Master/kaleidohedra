@@ -247,3 +247,4 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - 20 Dec: Narcissus halves EXACT (lib DictoNesting/Narc058/SixHalves, 107 theorems, standard axioms, 46 controls): six halves (7-XXIX) fill the right triangular prism under D3 about the half-layer corner, cuts at thirds; twisted cube = four halves (two rotated, two mirrored) = 66-92. #97/#98 v2 drafts updated: narcissus-keyed-v2-correction-2012-0619.pdf, narcissus-covenant-v2-correction-2012-0619.pdf (earlier drafts removed). Chirality of the half: exact integer check outside Lean; F42 cited from Federico Table I.
 - 024 = A Fibonacci Spine v5: fibonacci-spine-v5-correction-2012-0620.pdf
 - 049 = #74 Spin Ice and Kagome Magnets v3: spin-ice-kagome-v3-correction-2012-0624.pdf
+- 051 = #78 TI Star v4: ti-star-v4-correction-2012-0629.pdf (open: Lean cover of the layer fills, Theorem (b), (c), Prop 5(d))
