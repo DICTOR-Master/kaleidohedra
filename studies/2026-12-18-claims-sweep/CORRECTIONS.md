@@ -135,3 +135,8 @@ Listed in the four sweep PDFs (records 3–82). Second pass, paper by paper, aft
 - §4: pentagons point-reflected through the edge midpoint (half turn ≡ 36° mod 72°); g² = (290 − 122√5)/405, w² = (10 − 2√5)/45; offset_eq_tipRadius (also cite in #074 §3).
 - Bull-horns: adaptor_third (exactly one third of a copy's gap), value (992 − 328√5)/2187 ≈ 0.118230; the bite decomposition (bite = cell ∩ copy, no other copy meets, separated) checked exactly in Python only: say so.
 - No claim false. Wording per the list above at #95's next version.
+
+## 19 Dec (night): record 066 Held by Shape Alone: Lean (library lib/Rec066, 185 theorems, standard axioms rechecked; 79 controls rejected)
+- Exact Q(φ) coordinates (vertices (a+bφ)/8; JSON within 2e-9), exact contact polygons; locking by exact Z[φ] Farkas certificates checked by the kernel (Rec066.locked_of_chk); free pieces by exact exit motions (checked against every face corner, not only detected contacts).
+- Proved: 21/21 interior caps, 3/3 icosahedra, 18 face pyramids locked; 4 free (p012, p042, p050, p057; three down −(1,1,1), one up, as Fig. 3); every locked piece also slide-locked, every free one free by a pure slide; calibration Dyskin 21/21 locked, 12/12 cubes free (cube layer rebuilt, original script not saved).
+- No claim false. Wording: "each of the 21 interior caps and 3 icosahedra tested (outer ring not tested)"; exact certificates, not float LP; "every tested piece is locked against first-order motions of that piece alone, neighbours fixed; collective and second-order motions not tested"; contact polygons computed exactly in Python, not in Lean.
