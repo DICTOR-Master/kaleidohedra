@@ -1,0 +1,135 @@
+<title>Queens Layers Worksheet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+/* Layout: one column in OEIS form order; each field: what it is, paste-ready choices, your box. */
+:root{--bg:#f6f7f9;--panel:#fff;--fg:#1d232b;--muted:#5a6573;--line:#d9dee5;--accent:#2f5d8a;--code:#eef1f5;--ok:#2e7d4f;--req:#a3461f;--note:#fbf6e8;
+--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#13171c;--panel:#1b2128;--fg:#e4e8ee;--muted:#9aa5b2;--line:#2c343e;--accent:#8db7e0;--code:#222a33;--ok:#6cc08f;--req:#e59a74;--note:#2a2618;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#13171c;--panel:#1b2128;--fg:#e4e8ee;--muted:#9aa5b2;--line:#2c343e;--accent:#8db7e0;--code:#222a33;--ok:#6cc08f;--req:#e59a74;--note:#2a2618;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--sans);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1{font-size:1.5rem;margin:0;text-wrap:balance}h2{font-size:1.1rem;margin:10px 0 0;color:var(--accent)}p{margin:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.lab{font-weight:600;font-size:1.05rem}
+.tag{font:600 .72rem var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;border:1px solid}
+.tag.r{color:var(--req);border-color:var(--req)}.tag.o{color:var(--muted);border-color:var(--line)}
+.what{color:var(--muted)}
+.sub{font:600 .78rem var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.opt{display:flex;gap:8px;align-items:flex-start}
+.n{font:600 .8rem var(--sans);color:var(--muted);padding-top:9px;min-width:1.4em}
+pre{flex:1;min-width:0;margin:0;background:var(--code);border-radius:6px;padding:8px 10px;font:.86rem/1.5 var(--mono);white-space:pre-wrap;word-break:break-word}
+.bg{background:var(--note);border-radius:6px;padding:8px 10px}
+textarea{width:100%;box-sizing:border-box;min-height:3.4em;font:.9rem/1.5 var(--mono);color:var(--fg);background:var(--bg);border:1px dashed var(--line);border-radius:6px;padding:8px}
+button{font:600 .8rem var(--sans);color:var(--accent);background:none;border:1px solid var(--accent);border-radius:6px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+button.ok{color:var(--ok);border-color:var(--ok)}button:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px}summary{cursor:pointer;font-weight:600}
+.status{border-left:3px solid var(--accent);padding-left:12px}
+</style>
+<main>
+<header style="display:flex;flex-direction:column;gap:8px">
+<h1>OEIS worksheet: the fifteen layers of the 600-cell's cells (the Red Queen's corners)</h1>
+<p class="status">READY. The 15 numbers are proved in Lean (Rec040: rq_corner_layers) and recomputed independently by the program below; OEIS searched 20 Dec (by the terms): not found. Like for like (rule 14): a new sequence goes in when a sequence place is free.
+<p>How to use it: the fields are in the same order as the OEIS submission form. Each field says what it is and whether it is <b>required</b> or <b>optional</b>. Under <b>Ready to paste</b> are complete texts: choose one and press Copy. The box at the bottom of each field is yours to write in. At the end, <b>Copy my entry</b> collects what you wrote.</p>
+</header>
+
+<div class="card"><div class="top"><span class="lab">Name</span><span class="tag r">required</span></div><p class="what">A one-line title saying what the numbers count. Choose one (option 1 follows A118785, which names the solid and its Schläfli symbol).</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>Number of cells of the 600-cell (or {3,3,5}) in the n-th layer, the cells grouped by the height of their centers along the axis through a vertex.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>Number of vertices of the 120-cell (or {5,3,3}) in the n-th layer perpendicular to the axis through the center of a cell.</pre><button type="button" class="cp">Copy</button></div>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">Both name the same 15 numbers: the corners of the 120-cell are exactly the centers of the cells of the 600-cell (its polar), so a layer of 600-cell cells is a layer of 120-cell corners. Proved in Lean: rq_corners and rq_corner_layers (library module Rec040).</p>
+<textarea id="f-name" data-label="Name" aria-label="Your Name" placeholder="Your name (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Data</span><span class="tag r">required</span></div><p class="what">The 15 numbers, all of them (56 characters with spaces).</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>20, 20, 30, 60, 60, 60, 20, 60, 20, 60, 60, 60, 30, 20, 20</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-data" data-label="Data" aria-label="Your Data" placeholder="Your data (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Offset</span><span class="tag r">required</span></div><p class="what">The first layer is numbered 1; the first number greater than 1 is the first one. Paste exactly.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>1,1</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-offset" data-label="Offset" aria-label="Your Offset" placeholder="Your offset (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Comments</span><span class="tag o">optional</span></div><p class="what">Extra explanation. Choose, mix, or write your own.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>The 600 cells of the 600-cell, grouped by the height of their centers along the axis through one vertex, form 15 layers; the first is the 20 cells at that vertex. The centers of the 600 cells are the 600 vertices of the 120-cell, so these are also the layers of the vertices of the 120-cell along the axis through the center of one cell.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>The sequence is a palindrome because the 600-cell is centrally symmetric. The sum of the terms is 600.</pre><button type="button" class="cp">Copy</button></div>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">Facts checked: 15 distinct heights; counts as listed; first layer = the 20 cells round the vertex; palindrome (central symmetry); sum 600. The White Queen paper (#63) calls these the fifteen Cleo shells (Figure 3 and the paragraph after it). Option 1 follows the A403291 pattern (what the objects are, then what is counted); option 2 follows the A402191 second comment.</p>
+<textarea id="f-comments" data-label="Comments" aria-label="Your Comments" placeholder="Your comments (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">References</span><span class="tag o">optional</span></div><p class="what">Leave EMPTY: both sources have links, so they go under Links only (rule 11).</p>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">Coxeter, Regular Polytopes, may list sections of {3,3,5} and {5,3,3} with these numbers (his tables of sections). Not opened here, so not cited; add it only if you check the page.</p>
+<textarea id="f-references" data-label="References" aria-label="Your References" placeholder="Your references (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Links</span><span class="tag o">optional</span></div><p class="what">Web links to the sources; each states these 15 numbers. Both are DICTO papers; paste both lines.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>DICTO, &lt;a href=&quot;https://doi.org/10.5281/zenodo.23717292&quot;&gt;The Red Queen 120-cell: Aristotle&#x27;s five pyramids as the cores of the regular four-dimensional solids&lt;/a&gt;, Zenodo (2026). See Section 2.
+DICTO, &lt;a href=&quot;https://doi.org/10.5281/zenodo.23717227&quot;&gt;The White Queen 600-cell: an Exact Atlas of the Slices and Shadows of the 600-cell, and its Fifteen Cleo Shells&lt;/a&gt;, Zenodo (2026).</pre><button type="button" class="cp">Copy</button></div>
+<p class="sub">Background for you (not for pasting)</p><p class="bg">Checked: the White Queen PDF (version 3, 23717227) prints &quot;15 shells of 20, 20, 30, 60, 60, 60, 20, 60, 20, 60, 60, 60, 30, 20 and 20 cells&quot;; the Red Queen paper (version 2, 23717292) Section 2 &quot;Layers and core&quot; prints the same list as the 600 corners in fifteen layers.</p>
+<textarea id="f-links" data-label="Links" aria-label="Your Links" placeholder="Your links (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Formula</span><span class="tag o">optional</span></div><p class="what">Leave EMPTY: a finite list has no formula.</p>
+<textarea id="f-formula" data-label="Formula" aria-label="Your Formula" placeholder="Your formula (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Example</span><span class="tag o">optional</span></div><p class="what">One simple case. Choose one.</p>
+<p class="sub">Ready to paste — choose one</p>
+<div class="opt"><span class="n">1</span><pre>a(1) = 20: the 20 cells of the 600-cell that meet at the chosen vertex.</pre><button type="button" class="cp">Copy</button></div>
+<div class="opt"><span class="n">2</span><pre>a(1) = 20: the 20 vertices of one dodecahedral cell of the 120-cell, the cell whose center lies on the axis.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-example" data-label="Example" aria-label="Your Example" placeholder="Your example (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Program</span><span class="tag o">optional</span></div><p class="what">Computer code that prints the Data line. Run and checked (it prints exactly the 15 numbers, in about 7 seconds). It builds the 120 vertices of the 600-cell, finds its 600 cells (four vertices pairwise one edge apart), and groups them by the height of their centers along the vertex (1,0,0,0).</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>(Python)
+from itertools import permutations, product, combinations
+from collections import Counter
+f = (1 + 5**0.5)/2
+V = {tuple(s*(i == j) for j in range(4)) for i in range(4) for s in (1, -1)}
+V |= set(product((0.5, -0.5), repeat=4))
+for a, b, c in product((1, -1), repeat=3):
+    w = (a*f/2, b/2, c/(2*f), 0)
+    for p in permutations(range(4)):
+        if sum(p[i] &gt; p[j] for i in range(4) for j in range(i+1, 4)) % 2 == 0:
+            V.add(tuple(w[k] for k in p))
+V = list(V)
+e = lambda u, v: abs(sum((x-y)**2 for x, y in zip(u, v)) - 1/f**2) &lt; 1e-9
+cells = [c for c in combinations(range(120), 4) if all(e(V[i], V[j]) for i, j in combinations(c, 2))]
+h = Counter(round(sum(V[i][0] for i in c), 6) for c in cells)
+print([h[k] for k in sorted(h, reverse=True)])</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-program" data-label="Program" aria-label="Your Program" placeholder="Your program (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Crossrefs</span><span class="tag o">optional</span></div><p class="what">Related sequences. Paste exactly (each checked to exist: 600-cell and 120-cell coordination sequences, figurate numbers).</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>Cf. A092182, A092183, A108997, A118785.</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-xref" data-label="Crossrefs" aria-label="Your Crossrefs" placeholder="Your crossrefs (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Keywords</span><span class="tag r">required</span></div><p class="what">Short tags: nonnegative, finite, the full list given. Paste exactly.</p>
+<p class="sub">Ready to paste</p>
+<div class="opt"><pre>nonn,fini,full</pre><button type="button" class="cp">Copy</button></div>
+<textarea id="f-keyword" data-label="Keywords" aria-label="Your Keywords" placeholder="Your keywords (paste or write here)"></textarea></div>
+<div class="card"><div class="top"><span class="lab">Your whole entry</span><button type="button" id="all">Copy my entry</button></div><p class="what">Copies every field you filled in, labelled, in form order. Paste it back to me and I check it field by field.</p></div>
+<h2>Model entries to look at</h2><p class="what">Existing entries of the same kind, in full as the OEIS shows them. The letters mean: %N name, %S data, %F formula, %H links, %o program, %Y crossrefs, %K keywords, %O offset.</p>
+<details><summary>A118785: 600-cell coordination sequence: a finite list, keywords nonn,fini,full; look at Name and Keywords.</summary><pre style="margin-top:8px">%I A118785 #21 Oct 30 2026 00:14:45
+%S A118785 1,12,32,42,32,1
+%N A118785 Coordination sequence for 600-cell: number of vertices at graph distance n from a given vertex on the skeleton of the regular 600-cell (or {3,3,5}).
+%D A118785 H. S. M. Coxeter, Regular Polytopes, 3rd ed., Dover, NY, 1973, page 153.
+%H A118785 Eric Weisstein&#x27;s World of Mathematics, &lt;a href=&quot;https://mathworld.wolfram.com/600-Cell.html&quot;&gt;600-Cell&lt;/a&gt;.
+%H A118785 Eric Weisstein&#x27;s World of Mathematics, &lt;a href=&quot;https://mathworld.wolfram.com/600-CellGraph.html&quot;&gt;600-Cell Graph&lt;/a&gt;.
+%H A118785 Eric Weisstein&#x27;s World of Mathematics, &lt;a href=&quot;https://mathworld.wolfram.com/GraphDistance.html&quot;&gt;Graph Distance&lt;/a&gt;.
+%H A118785 &lt;a href=&quot;/index/Con#coordination_sequences&quot;&gt;Index entries for coordination sequences&lt;/a&gt;
+%Y A118785 Cf. A108997, A329499.
+%K A118785 nonn,fini,full
+%O A118785 0,2
+%A A118785 _Eric W. Weisstein_, Apr 29 2006
+%E A118785 Name corrected by _Eric W. Weisstein_, Oct 06 2026</pre><p><a href="https://oeis.org/A118785" target="_blank" rel="noopener">Open A118785 on the OEIS</a></p></details>
+<details><summary>A108997: 120-cell coordination sequence: same kind, with a Comment.</summary><pre style="margin-top:8px">%I A108997 #24 Oct 30 2026 00:14:38
+%S A108997 1,4,12,24,36,52,68,76,78,72,64,56,40,12,4,1
+%N A108997 Coordination sequence for the 120-cell: number of vertices n steps away from a given vertex on the regular 120-cell (hecatonicosachoron or {5,3,3}).
+%C A108997 The adjacency graph of the 120-cell is a 4-regular graph of girth 5 (pentagonal cycles) and diameter 15. There are 30 distinct nonzero distances between vertices of the 120-cell in 4-space. - _Michael Somos_, Aug 09 2005
+%D A108997 H. S. M. Coxeter, Introduction to geometry. 2nd edition, John Wiley &amp; Sons, Inc., 1969, pp. 153, 404. MR0346644 (49 #11369)
+%H A108997 Eric Weisstein&#x27;s World of Mathematics, &lt;a href=&quot;https://mathworld.wolfram.com/120-Cell.html&quot;&gt;120-Cell&lt;/a&gt;.
+%H A108997 Eric Weisstein&#x27;s World of Mathematics, &lt;a href=&quot;https://mathworld.wolfram.com/120-CellGraph.html&quot;&gt;120-Cell Graph&lt;/a&gt;.
+%H A108997 Eric Weisstein&#x27;s World of Mathematics, &lt;a href=&quot;https://mathworld.wolfram.com/GraphDistance.html&quot;&gt;Graph Distance&lt;/a&gt;.
+%H A108997 &lt;a href=&quot;/index/Con#coordination_sequences&quot;&gt;Index entries for coordination sequences&lt;/a&gt;
+%Y A108997 Cf. A118785, A329499.
+%K A108997 fini,full,nonn
+%O A108997 0,2
+%A A108997 _Andrew Weimholt_, Jul 29 2005
+%E A108997 Name corrected by _Eric W. Weisstein_, Oct 06 2026</pre><p><a href="https://oeis.org/A108997" target="_blank" rel="noopener">Open A108997 on the OEIS</a></p></details>
+</main>
+<script>
+function flash(b,t){var o=b.id==='all'?'Copy my entry':'Copy';b.textContent=t;b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1500)}
+function copy(text,b,sel){try{navigator.clipboard.writeText(text).then(function(){flash(b,'Copied')},function(){sel&&sel();b.textContent='Selected'})}catch(e){sel&&sel();b.textContent='Selected'}}
+document.querySelectorAll('button.cp').forEach(function(b){b.addEventListener('click',function(){var p=b.previousElementSibling;copy(p.innerText,b,function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r)})})});
+document.querySelectorAll('textarea').forEach(function(t){try{var v=localStorage.getItem('queens-'+t.id);if(v)t.value=v}catch(e){}t.addEventListener('input',function(){try{localStorage.setItem('queens-'+t.id,t.value)}catch(e){}})});
+document.getElementById('all').addEventListener('click',function(){var s=[];document.querySelectorAll('textarea').forEach(function(t){if(t.value.trim())s.push(t.dataset.label+':\n'+t.value.trim())});copy(s.join('\n\n')||'(nothing written yet)',this)});
+</script>
