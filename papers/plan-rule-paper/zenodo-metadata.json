@@ -1,0 +1,80 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "version": "1",
+ "publication_date": "2026-12-20",
+ "title": "The Hägg Sum: A Counting Rule for the Coordination Sequences of the Atoms and Their Cells in Every Stacking of Diamond",
+ "description": "<p>Two atoms in differently stacked diamond-type crystals can have the same number of atoms at every bond distance. Conway and Sloane (1997) showed that a ball in a close-packed stacking is a stack of hexagons. Gunuganti (14 December 2026) and Ryu (18 December 2026) proved formulas of DICTO's OEIS polytype sequences by slicing the ball by height, Ryu in Lean for every stacking. Not found in the sources we checked: Theorem 1, the Hägg sum rule, gives the count of every atom of every diamond-type stacking from the running sums of Hägg's + and − signs; Theorem 2 gives the exact condition for two atoms of any stackings to have equal counts; Theorem 3 says which atomic cells touch; Theorem 4 counts the cells by contacts, with a 3σ law. The formulas conjectured for A403005, A403291, A403317, A403318 and A401417 follow.</p><p>Lean 4 / Mathlib entry: https://github.com/DICTOR-Master/diamond-stacking-rules-lean, commit 70dbf5a (fixed), archived here as hagg-sum-lean.zip; standard axioms only.</p><p>Paper #138. Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
+ "keywords": [
+  "DICTO",
+  "coordination sequences",
+  "polytypes",
+  "diamond",
+  "stacking",
+  "Hägg notation",
+  "Voronoi cells",
+  "OEIS",
+  "Lean 4",
+  "Mathlib",
+  "formal verification"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C07: Lattices and convex bodies in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C07",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 05C12: Distance in graphs",
+   "identifier": "https://zbmath.org/classification/?q=cc:05C12",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 68V20: Formalization of mathematics in connection with theorem provers",
+   "identifier": "https://zbmath.org/classification/?q=cc:68V20",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/diamond-stacking-rules-lean/tree/70dbf5a851dd224ea4224c478bd7ec08f957c047",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1098/rspa.1997.0126",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25194452",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/aircloud09/a403005/tree/945b256",
+   "relation": "references",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1021/cm00014a025",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ]
+}
