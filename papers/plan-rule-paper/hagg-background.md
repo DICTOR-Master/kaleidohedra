@@ -43,3 +43,7 @@ only; nothing here goes into the paper until checked against the source itself.
   Quot.sound. He credits James Baker for the sequences and conjectures and the 6H note saiarung27/oeis-a403066 (Zenodo, 14 Dec
   2026) for the method. Our Hägg sum rule was proved and publicly committed 16 Dec 2026 (k-research 49ca31216). To cite as the
   first public proof of those formulas (DICTO 18 Dec "1 a"); our corollary derives them from Theorem 1.
+- 20 Dec 2026: Ryu's statements checked against the live OEIS formula lines (fetched 20 Dec): A403005 recurrence for n >= 11
+  (lags 8, 9, 10) exactly; A403291, A403317, A403318: HasGF f P num = coefficients of (1-x)^2 (1-x^(2P)) sum f(n) x^n, numerators
+  identical to the OEIS empirical g.f.s (P = 6: denominator (1-x)^2 (1-x^12); P = 8: (1-x)^2 (1-x^16)); each theorem also fixes the
+  first 51-52 terms to the OEIS data, so the network model is anchored to the published counts.
