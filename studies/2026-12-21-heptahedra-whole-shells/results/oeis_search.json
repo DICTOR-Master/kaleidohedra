@@ -1,0 +1,758 @@
+[
+ {
+  "solid": "dodecahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "raw",
+  "query": "162,648,1596,2844,4788,7176,9624,12936",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "/3",
+  "query": "54,216,532,948,1596,2392,3208,4312",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "/6",
+  "query": "27,108,266,474,798,1196,1604,2156",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "diff",
+  "query": "486,948,1248,1944,2388,2448,3312,3756",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "raw",
+  "query": "1596,2844,4788,7176,9624,12936,16692,20652",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/3",
+  "query": "532,948,1596,2392,3208,4312,5564,6884",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/4",
+  "query": "399,711,1197,1794,2406,3234,4173,5163",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/6",
+  "query": "266,474,798,1196,1604,2156,2782,3442",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/12",
+  "query": "133,237,399,598,802,1078,1391,1721",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "diff",
+  "query": "1248,1944,2388,2448,3312,3756,3960,4632",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "raw",
+  "query": "648,1596,2844,4788,7176,9624,12936,16692",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/3",
+  "query": "216,532,948,1596,2392,3208,4312,5564",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/4",
+  "query": "162,399,711,1197,1794,2406,3234,4173",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/6",
+  "query": "108,266,474,798,1196,1604,2156,2782",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/12",
+  "query": "54,133,237,399,598,802,1078,1391",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "diff",
+  "query": "948,1248,1944,2388,2448,3312,3756,3960",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "raw",
+  "query": "2844,4788,7176,9624,12936,16692,20652,25284",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/3",
+  "query": "948,1596,2392,3208,4312,5564,6884,8428",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/4",
+  "query": "711,1197,1794,2406,3234,4173,5163,6321",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/6",
+  "query": "474,798,1196,1604,2156,2782,3442,4214",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/12",
+  "query": "237,399,598,802,1078,1391,1721,2107",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "dodecahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "diff",
+  "query": "1944,2388,2448,3312,3756,3960,4632,5172",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "raw",
+  "query": "50,160,380,680,1140,1700,2280,3100",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "diff",
+  "query": "110,220,300,460,560,580,820,880",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "raw",
+  "query": "380,680,1140,1700,2280,3100,3980,4900",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/4",
+  "query": "95,170,285,425,570,775,995,1225",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "diff",
+  "query": "300,460,560,580,820,880,920,1120",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "raw",
+  "query": "160,380,680,1140,1700,2280,3100,3980",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/4",
+  "query": "40,95,170,285,425,570,775,995",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "diff",
+  "query": "220,300,460,560,580,820,880,920",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "raw",
+  "query": "680,1140,1700,2280,3100,3980,4900,6020",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/4",
+  "query": "170,285,425,570,775,995,1225,1505",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "icosahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "diff",
+  "query": "460,560,580,820,880,920,1120,1200",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "raw",
+  "query": "36,96,192,300,456,636,828,1080",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "/3",
+  "query": "12,32,64,100,152,212,276,360",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "/4",
+  "query": "9,24,48,75,114,159,207,270",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "/6",
+  "query": "6,16,32,50,76,106,138,180",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "/12",
+  "query": "3,8,16,25,38,53,69,90",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "diff",
+  "query": "60,96,108,156,180,192,252,276",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "raw",
+  "query": "192,300,456,636,828,1080,1356,1620",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/3",
+  "query": "64,100,152,212,276,360,452,540",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/4",
+  "query": "48,75,114,159,207,270,339,405",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/6",
+  "query": "32,50,76,106,138,180,226,270",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/12",
+  "query": "16,25,38,53,69,90,113,135",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "diff",
+  "query": "108,156,180,192,252,276,264,324",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "raw",
+  "query": "96,192,300,456,636,828,1080,1356",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/3",
+  "query": "32,64,100,152,212,276,360,452",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/4",
+  "query": "24,48,75,114,159,207,270,339",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/6",
+  "query": "16,32,50,76,106,138,180,226",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/12",
+  "query": "8,16,25,38,53,69,90,113",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "diff",
+  "query": "96,108,156,180,192,252,276,264",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "raw",
+  "query": "300,456,636,828,1080,1356,1620,1944",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/3",
+  "query": "100,152,212,276,360,452,540,648",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/4",
+  "query": "75,114,159,207,270,339,405,486",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/6",
+  "query": "50,76,106,138,180,226,270,324",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/12",
+  "query": "25,38,53,69,90,113,135,162",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "cube",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "diff",
+  "query": "156,180,192,252,276,264,324,372",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "raw",
+  "query": "9,24,48,72,114,162,186,252",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "/3",
+  "query": "3,8,16,24,38,54,62,84",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "diff",
+  "query": "15,24,24,42,48,24,66,78",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "raw",
+  "query": "48,72,114,162,186,252,330,378",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/3",
+  "query": "16,24,38,54,62,84,110,126",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/6",
+  "query": "8,12,19,27,31,42,55,63",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "diff",
+  "query": "24,42,48,24,66,78,48,84",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "raw",
+  "query": "24,48,72,114,162,186,252,330",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/3",
+  "query": "8,16,24,38,54,62,84,110",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/6",
+  "query": "4,8,12,19,27,31,42,55",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "diff",
+  "query": "24,24,42,48,24,66,78,48",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "raw",
+  "query": "72,114,162,186,252,330,378,462",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/3",
+  "query": "24,38,54,62,84,110,126,154",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/6",
+  "query": "12,19,27,31,42,55,63,77",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "tetrahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "diff",
+  "query": "42,48,24,66,78,48,84,96",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "raw",
+  "query": "12,32,56,88,128,184,216,296",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "/4",
+  "query": "3,8,14,22,32,46,54,74",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 0,
+  "start_term": 1,
+  "variant": "diff",
+  "query": "20,24,32,40,56,32,80,72",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "raw",
+  "query": "56,88,128,184,216,296,368,432",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "/4",
+  "query": "14,22,32,46,54,74,92,108",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 0,
+  "start_term": 3,
+  "variant": "diff",
+  "query": "32,40,56,32,80,72,64,88",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "raw",
+  "query": "32,56,88,128,184,216,296,368",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "/4",
+  "query": "8,14,22,32,46,54,74,92",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 1,
+  "start_term": 1,
+  "variant": "diff",
+  "query": "24,32,40,56,32,80,72,64",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "raw",
+  "query": "88,128,184,216,296,368,432,520",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "/4",
+  "query": "22,32,46,54,74,92,108,130",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "solid": "octahedron",
+  "offset": 1,
+  "start_term": 3,
+  "variant": "diff",
+  "query": "40,56,32,80,72,64,88,96",
+  "results": 0,
+  "ids": []
+ }
+]

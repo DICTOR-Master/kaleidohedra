@@ -1,0 +1,38 @@
+[
+ {
+  "label": "control_squares",
+  "query": "1,4,9,16,25,36,49,64",
+  "results": "?",
+  "ids": [
+   "A000290",
+   "A003132",
+   "A004086",
+   "A048385",
+   "A052041"
+  ]
+ },
+ {
+  "label": "icosahedron off0 term1 /10",
+  "query": "5,16,38,68,114,170,228,310",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "label": "icosahedron off0 term3 /10",
+  "query": "38,68,114,170,228,310,398,490",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "label": "icosahedron off1 term1 /10",
+  "query": "16,38,68,114,170,228,310,398",
+  "results": 0,
+  "ids": []
+ },
+ {
+  "label": "icosahedron off1 term3 /10",
+  "query": "68,114,170,228,310,398,490,602",
+  "results": 0,
+  "ids": []
+ }
+]
