@@ -1,6 +1,6 @@
 # The Hägg Sum: Palomar submission block (20 Dec 2026)
 
-Status (delete at submission): REVIEW: no problems identified (20 Dec 2026); registration requested by DICTO; Palomar ID to come.
+Status: REGISTERED as PALOMAR-2026-12-20-000140 v1 (21 Dec 2026).
 
 ```
 Repository: https://github.com/DICTOR-Master/diamond-stacking-rules-lean
@@ -26,3 +26,6 @@ Axioms: propext, Classical.choice, Quot.sound only (13 of 13 compared theorems).
 
 Comment / notes for the reviewer: Scope: Theorems 1 to 4 and the Corollary of the paper, for every c/h stacking (any sequence of Hägg signs) and every atom, with the atoms as explicit points of space and bonds as the pairs at the least distance. Theorem 3 (which cells touch) is proved for every stacking: every point of space lies within a bounded distance of an atom, so only atoms in six nearby layers can shape a cell, and the sixteen local cases are settled by exact witness points and Farkas refutations (case files written by scripts/nr_cert.py, checked by norm_num and linarith). CellsTouch is the definition used (some point equally far from both atoms and strictly farther from every other); its equivalence with sharing a two-dimensional face is not proved. Not among the compared statements, but proved in the library modules of the repository: the summed count of Theorem 4, Proposition 5, and Corollary 2 in closed form with the A401417 statements (module HaggOEIS, for the layered network, not imported by Solution.lean). Open, as in Section 5 of the paper: the exact condition, in the letters of the stackings, for two cell-contact sequences to coincide. Credits: the Minkowski-sum mechanism and the hexagon count are Conway and Sloane's (1997, §4); Ryu Keonwoo (Lean proof on GitHub, user aircloud09, 18 December 2026) first proved in Lean the general formula of Corollary 2, and Sai Arun Gunuganti's note on 6H (Zenodo, 14 December 2026) used the height-slicing method; both independent of this work; Ryu's formalisation is listed under related_formalizations. The Lean code was written with Claude (Anthropic), as declared in formalization.yaml.
 ```
+
+## REGISTERED
+PALOMAR-2026-12-20-000140 v1 (21 Dec 2026), statement dependencies: Mathlib only. Registry title: "The Hägg sum rule, the neighbour rule and the cell-contact rule for the c/h stackings". Commit e6d75f958a7e5ddebec5dbb721449dc41d1e7a40.
