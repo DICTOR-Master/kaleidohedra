@@ -1,0 +1,17 @@
+warning: mathlib: repository has local changes:
+  .lake/packages/mathlib
+warning: batteries: repository has local changes:
+  .lake/packages/batteries
+Controls/C5_antiprism_n3.lean:13:54: error: linarith failed to find a contradiction
+n : ℕ
+hn : 3 ≤ n
+h : ℝ
+hh : 0 < h
+x : ℝ × ℝ × ℝ
+hx : AEdgeU n h (top n h 0) x
+hp : det3R (top n h 0) (top n h 1) x = 0
+hn' : 3 ≤ ↑n
+hθ : 0 < π / ↑n
+a✝ : π * ↑n < π * 4
+⊢ False
+failed

@@ -1,0 +1,7 @@
+warning: mathlib: repository has local changes:
+  .lake/packages/mathlib
+warning: batteries: repository has local changes:
+  .lake/packages/batteries
+Controls/C3_toct_alternates.lean:6:32: error: Tactic `decide` proved that the proposition
+  toct.Alternates
+is false

@@ -1,0 +1,38 @@
+warning: mathlib: repository has local changes:
+  .lake/packages/mathlib
+warning: batteries: repository has local changes:
+  .lake/packages/batteries
+Controls/C4_stop_changed.lean:21:6: error: linarith failed to find a contradiction
+case h2
+t : ℝ
+h0 : 0 ≤ t
+h1 : t ≤ 1
+hs : √5 ^ 2 = 5
+h5 : √5 < 3
+hid :
+  ∀ (t : ℝ),
+    t ^ 2 * ((400 + 160 * √5) / 5 ^ 2) - 2 * t * ((80 + 32 * √5) / 5) + (24 + 8 * √5) - 16 =
+      (400 + 160 * √5) / 5 ^ 2 * ((t - (√5 - 1) / 2) * (t - (5 - √5) / 2))
+hα : 0 < (400 + 160 * √5) / 5 ^ 2
+h : t ^ 2 * ((400 + 160 * √5) / 5 ^ 2) - 2 * t * ((80 + 32 * √5) / 5) + (24 + 8 * √5) = 16
+h' : 0 = (400 + 160 * √5) / 5 ^ 2 * ((t - (√5 - 1) / 2) * (t - (5 - √5) / 2))
+h'' : t - (√5 - 1) / 2 = 0
+a✝ : (√5 - 1) / 3 < t
+⊢ False
+failed
+Controls/C4_stop_changed.lean:27:4: error: linarith failed to find a contradiction
+case h2
+hs : √5 ^ 2 = 5
+h5 : √5 < 3
+hid :
+  ∀ (t : ℝ),
+    t ^ 2 * ((400 + 160 * √5) / 5 ^ 2) - 2 * t * ((80 + 32 * √5) / 5) + (24 + 8 * √5) - 16 =
+      (400 + 160 * √5) / 5 ^ 2 * ((t - (√5 - 1) / 2) * (t - (5 - √5) / 2))
+hα : 0 < (400 + 160 * √5) / 5 ^ 2
+h0 : 0 ≤ (√5 - 1) / 3
+h1 : (√5 - 1) / 3 ≤ 1
+this :
+  ((√5 - 1) / 2) ^ 2 * ((400 + 160 * √5) / 5 ^ 2) - 2 * ((√5 - 1) / 2) * ((80 + 32 * √5) / 5) + (24 + 8 * √5) - 16 = 0
+a✝ : 16 < ((√5 - 1) / 3) ^ 2 * ((400 + 160 * √5) / 5 ^ 2) - 2 * ((√5 - 1) / 3) * ((80 + 32 * √5) / 5) + (24 + 8 * √5)
+⊢ False
+failed

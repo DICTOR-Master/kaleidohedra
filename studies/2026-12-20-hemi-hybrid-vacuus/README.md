@@ -29,3 +29,19 @@ icosihemidodecahedron, we have not seen stated (no search made yet).
 
 Not checked yet: that the pits fit (meet only at shared corners) for every 0 < t < 1; the four hemipolyhedra on non-convex hulls
 (star faces); that the five rows are all (the three convex quasiregular solids are classical).
+
+## Lean (21 Dec 2026; job hemi-lean FINAL ok; sources in lean/, built on the compute host, Mathlib, toolchain v4.35.0-rc2)
+Numbers exact in Z[sqrt d] (pairs of integers, `Q.val` into ℝ with add/mul/injectivity/sign lemmas); checks by `decide +kernel`.
+47 theorems: no sorry, no native_decide, no axiom declaration; axioms at most propext, Classical.choice, Quot.sound.
+- (A) Possibility, each of the five rows: `X_member` (faces valid: coplanar, supporting, convex cyclic order, every side once each way;
+  alternation; every central plane through an edge holds exactly one polygon of hull edges; each edge a wall of exactly one dug face
+  and a side of exactly one central polygon; face counts 4+3, 8+4, 6+4, 20+6, 12+6). `X_stopCert` + `stop_*`: the equal-edge
+  stops exactly (none; t = 0; t = 0; t = 1/φ; t = 1 + (√10 − 3√2)/2), both nonzero stops in (0, 1).
+- (B) Impossibility: `alternation_forces_even` (general); `uniformTable_even/odd`, `prism_degree`, `antiprism_degree` (arithmetic on
+  the CITED vertex-configuration table); `rco_not_planes`, `rid_not_planes` (the small rhombicuboctahedron and rhombicosidodecahedron
+  alternate, D/K proved, but fail the central-polygon test); `antiprism_no_equator`: every n ≥ 4, every height h > 0.
+- Controls: truncated octahedron fails (in build); n = 3 antiprism (the octahedron) passes, so n ≥ 4 is needed (in build); five
+  control files fail to compile as required (C1–C5).
+Cited, not formalised: closed surface ⇒ all faces; the fan from O fills each central polygon; the identification with the named
+hemipolyhedra; the uniform table (Coxeter, Longuet-Higgins, Miller 1954); the antiprism edge set; the expansion of |t c_F − v|².
+Next (DICTO 20 Dec, 2b): prior-art search, then the Hybrid-Vacuus paper (1a).

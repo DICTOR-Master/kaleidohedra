@@ -1,0 +1,7 @@
+warning: mathlib: repository has local changes:
+  .lake/packages/mathlib
+warning: batteries: repository has local changes:
+  .lake/packages/batteries
+Controls/C1_toct_passes_b.lean:8:67: error: Tactic `decide` proved that the proposition
+  toct.EquatorCert
+is false

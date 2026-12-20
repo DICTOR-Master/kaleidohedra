@@ -1,0 +1,51 @@
+warning: mathlib: repository has local changes:
+  .lake/packages/mathlib
+warning: batteries: repository has local changes:
+  .lake/packages/batteries
+'HybridHemi.Q.val_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.Q.val_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.Q.eq_zero_of_val_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.Q.val_pos_of_posB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.V3.val_det3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.two_nbrs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.Hull.planes_of_cert' depends on axioms: [propext, Quot.sound]
+'HybridHemi.Hull.not_planes_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.alternation_forces_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.octa_member' depends on axioms: [propext, Quot.sound]
+'HybridHemi.cuboSq_member' depends on axioms: [propext, Quot.sound]
+'HybridHemi.cuboTri_member' depends on axioms: [propext, Quot.sound]
+'HybridHemi.icosiPent_member' depends on axioms: [propext, Quot.sound]
+'HybridHemi.icosiTri_member' depends on axioms: [propext, Quot.sound]
+'HybridHemi.octa_counts' does not depend on any axioms
+'HybridHemi.cuboSq_counts' does not depend on any axioms
+'HybridHemi.cuboTri_counts' does not depend on any axioms
+'HybridHemi.icosiPent_counts' does not depend on any axioms
+'HybridHemi.icosiTri_counts' does not depend on any axioms
+'HybridHemi.octa_stopCert' depends on axioms: [propext]
+'HybridHemi.cuboSq_stopCert' depends on axioms: [propext]
+'HybridHemi.cuboTri_stopCert' depends on axioms: [propext]
+'HybridHemi.icosiPent_stopCert' depends on axioms: [propext]
+'HybridHemi.icosiTri_stopCert' depends on axioms: [propext]
+'HybridHemi.stop_octa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.stop_cuboSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.stop_cuboTri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.stop_icosiPent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.stop_icosiPent_eq_inv_gold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.stop_icosiTri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.stops_in_unit_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.uniformTable_even' does not depend on any axioms
+'HybridHemi.uniformTable_odd' does not depend on any axioms
+'HybridHemi.prism_degree' does not depend on any axioms
+'HybridHemi.antiprism_degree' does not depend on any axioms
+'HybridHemi.rco_faces' depends on axioms: [propext, Quot.sound]
+'HybridHemi.rco_alternates' depends on axioms: [propext, Quot.sound]
+'HybridHemi.rco_classes' depends on axioms: [propext]
+'HybridHemi.rco_not_planes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.rid_faces' depends on axioms: [propext, Quot.sound]
+'HybridHemi.rid_alternates' depends on axioms: [propext, Quot.sound]
+'HybridHemi.rid_classes' does not depend on any axioms
+'HybridHemi.rid_not_planes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.toct_faces' depends on axioms: [propext, Quot.sound]
+'HybridHemi.toct_not_planes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.antiprism_no_equator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridHemi.antiprism_three_control' depends on axioms: [propext, Classical.choice, Quot.sound]
