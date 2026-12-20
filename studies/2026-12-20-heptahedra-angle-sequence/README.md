@@ -1,5 +1,8 @@
 # Heptahedra angle sequence: exact terms (20 Dec 2026)
 
+> **SUPERSEDED 21 Dec 2026 (DICTO decision 1a):** the shells here leave out #126's turned window fillers (Theorems 7(b), 8: "skin d ... the filled shell"). Terms, counts and worksheets from this study are NOT DICTO's construction and must not be used or submitted. Whole-shell recompute: studies/2026-12-21-heptahedra-whole-shells.
+
+
 PURPOSE: make DICTO's new sequence legitimate: a precise definition, EXACT counts, many more terms, a formula search and an OEIS
 search, ready for Lean and an OEIS entry. DICTO chose (20 Dec): term (a) = the number of distinct angles round the corner axis per
 shell; (c) his opening 0, 72, 144, 216, 288, 360 for the comments. His words: "counting round the beams of my model at the very

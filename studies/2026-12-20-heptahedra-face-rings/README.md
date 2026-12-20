@@ -1,5 +1,8 @@
 # Face rings of the DICTO Heptahedra clusters (pilot, 20 Dec 2026)
 
+> **SUPERSEDED 21 Dec 2026 (DICTO decision 1a):** the shells here leave out #126's turned window fillers (Theorems 7(b), 8: "skin d ... the filled shell"). Terms, counts and worksheets from this study are NOT DICTO's construction and must not be used or submitted. Whole-shell recompute: studies/2026-12-21-heptahedra-whole-shells.
+
+
 PURPOSE: a pilot picture for DICTO's OEIS idea (20 Dec: "an oeis sequence based on a 2d reading of the angles of my DICTO
 Heptahedron how each shell of each platonic solid adds up to 360 degrees starting from the core outwards and including the pits/
 spikes"; reading A: "through a face each ring going outwards that is different is part of the sequence"; added: "counting upwards
