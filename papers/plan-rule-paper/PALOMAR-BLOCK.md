@@ -1,6 +1,6 @@
 # The Hägg Sum: Palomar submission block (20 Dec 2026)
 
-Status (delete at submission): OFFICIAL GATE PASSED on e6d75f9 (20 Dec 2026, after the review wording fixes); resubmitted by DICTO.
+Status (delete at submission): REVIEW: no problems identified (20 Dec 2026); registration requested by DICTO; Palomar ID to come.
 
 ```
 Repository: https://github.com/DICTOR-Master/diamond-stacking-rules-lean
