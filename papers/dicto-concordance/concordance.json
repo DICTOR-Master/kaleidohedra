@@ -1,6 +1,6 @@
 {
  "status": [
-  "Version 2.5 in detail (3 December 2026): the gap statuses of the checked study 2026-12-03-concordance-gaps (closed, closed in part with what remains, closable now with the method); #124–#127 enter the list and #117–#126 their threads; new names, two concepts, ten new gaps with their three legs, and the waiting rows of the 21 November closures and of #127.",
+  "Version 2.5 in detail (3 to 20 December 2026): the gap statuses of the checked study 2026-12-03-concordance-gaps (closed, closed in part with what remains, closable now with the method); #124–#127 enter the list and #117–#126 their threads; new names, two concepts, ten new gaps with their three legs, and the waiting rows of the 21 November closures and of #127. #129–#136 enter the list and their threads (#134 and #135 in Space-fillers, #135 and #136 in DICTO Heptahedra); the version and date of every paper are read from its latest Zenodo record (20 December 2026).",
   "Version 2.4 in detail (21 November 2026): #109, #110, #115 and #116, which stood in no thread, enter the threads their own abstracts name; a new section 2.13 gives, for every paper, the books of The Five Orders of Space that cite it (survey of 21 November 2026), and lists the papers awaiting a home; the newer Zenodo versions of 20 November are recorded; the ring column of the books names each ring by its solid.",
   "Version 2.3 in detail (15 November 2026): #104–#108, Kyushindo Cores Version 3 and #47 Version 3 enter their threads, Names, the Almanac, the open points and the test table; Part 1 has one more kind of gap, a crossing nobody has computed; running “DICTO's idea / observation” wording is removed, and names keep DICTO at their first mention. Descriptions in Names marked † rest on the entry's own notes and are still to be checked against their papers.",
   "Version 2.2 adds the papers #97–#103 to the list and to their threads, and an eleventh thread, Mandalas and yantras, opened by #103; it removes stale \"draft\" marks (#90 and #91 are published; the book corrections name the published versions; the waiting list names #98, #47 v3 and HexOct v8–11 as published), names the I−D nest pieces Sheriffs and Lone-stars, and adds DICTO's names for the unifying framework, the DICTO Hopscotch (Antipol, hop, step, jump, turn, emergence, dissolution).",
@@ -14,7 +14,7 @@
   "1.5 (was Part 5B): every outside find was checked against its abstract or a reliable record (column “checked”); none is yet read in full, all stand “to read”. Unrefereed preprints found by the search are left out. Library copies: only Hermann is held so far."
  ],
  "title": "The DICTO Concordance",
- "date": "2026-12-03",
+ "date": "2026-12-20",
  "version": "Version 2.5",
  "papers": {
   "1": {
@@ -67,13 +67,15 @@
    "title": "The DICTO Dodeca-13",
    "doi": "23284281",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 2
   },
   "14": {
    "title": "The DICTO-Star",
    "doi": "23284213",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 2
   },
   "15": {
    "title": "DICTO Jewel clusters",
@@ -93,83 +95,96 @@
    "title": "Kagome Hulls",
    "doi": "23376317",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 2
   },
   "18": {
    "title": "The DICTO Hexa",
    "doi": "23376320",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 2
   },
   "19": {
    "title": "AXE, CLEO and FUJI",
    "doi": "23351291",
-   "date": null,
+   "date": "2026-10-20",
    "date_first": false,
-   "in_book": true
+   "in_book": true,
+   "version": 3
   },
   "20": {
    "title": "The FUJI Family",
    "doi": "23357896",
-   "date": null,
+   "date": "2026-10-20",
    "date_first": false,
    "in_book": true,
-   "doi_fix_2026_12_04": "was 23754454 (the Quanta of Space concept record); FUJI Family is 23357896 as in the book and #44"
+   "doi_fix_2026_12_04": "was 23754454 (the Quanta of Space concept record); FUJI Family is 23357896 as in the book and #44",
+   "version": 5
   },
   "22": {
    "title": "The Chain of Karma",
    "doi": "23310541",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 4
   },
   "23": {
    "title": "Spheres of Dharma",
    "doi": "23310833",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 3
   },
   "24": {
    "title": "The Bodhi Seed",
    "doi": "23311353",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 3
   },
   "25": {
    "title": "DICTO Spheroid-13 RD",
    "doi": "23332821",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 3
   },
   "26": {
    "title": "DICTO ATOM-13×13",
    "doi": "23333183",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 3
   },
   "27": {
    "title": "Capturing the In-betweens",
    "doi": "23752452",
-   "date": null,
+   "date": "2026-11-10",
    "date_first": false,
-   "in_book": true
+   "in_book": true,
+   "version": 4
   },
   "28": {
    "title": "The DICTO Hecatodihedron",
    "doi": "23360857",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 3
   },
   "29": {
    "title": "Theaetetus",
    "doi": "23378070",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 3
   },
   "30": {
    "title": "A Fibonacci Spine",
    "doi": "23396361",
-   "date": "2026-10-20",
-   "date_first": false
+   "date": "2026-12-20",
+   "date_first": false,
+   "version": 5
   },
   "31": {
    "title": "The DICTO Ogdoecontahedron",
@@ -191,19 +206,22 @@
    "title": "Inverted Shells: The Spheres of Dharma Turned Inside Out",
    "doi": "23405029",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 4
   },
   "33": {
    "title": "Double Vision – Both Cycles in One Space",
    "doi": "23407106",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 4
   },
   "34": {
    "title": "Progenitors",
    "doi": "23413184",
    "date": "2026-10-20",
-   "date_first": false
+   "date_first": false,
+   "version": 3
   },
   "34a": {
    "title": "The DICTO Hecatogdoecontahedron",
@@ -243,8 +261,9 @@
   "36": {
    "title": "Golden Bodhi Pyrochlore",
    "doi": "23451210",
-   "date": "2026-10-20",
-   "date_first": false
+   "date": "2026-12-20",
+   "date_first": false,
+   "version": 5
   },
   "37": {
    "title": "The DICTO Ogdoecontahedron on the Octet Truss",
@@ -339,7 +358,7 @@
    "title": "Every Mix of the Platonic Solids Fills Space",
    "doi": "23551326",
    "date": "2026-10-22",
-   "version": 3,
+   "version": 4,
    "doi_v3": "23551327",
    "date_first": true
   },
@@ -364,7 +383,7 @@
    "doi": "23606894",
    "date": "2026-10-23",
    "date_first": true,
-   "version": 1,
+   "version": 2,
    "doi_v1": "23606895"
   },
   "51": {
@@ -502,17 +521,17 @@
   "66": {
    "title": "The Focus",
    "doi": "23717687",
-   "date": "2026-10-28",
+   "date": "2026-12-18",
    "date_first": false,
-   "version": 2,
+   "version": 3,
    "doi_v2": "23717731"
   },
   "67": {
    "title": "Random Stackings and Stacking Faults",
    "doi": "23718636",
-   "date": "2026-10-28",
+   "date": "2026-12-18",
    "date_first": false,
-   "version": 3
+   "version": 4
   },
   "68": {
    "title": "Real Polytypes and the Hexagonality Law",
@@ -525,9 +544,9 @@
   "69": {
    "title": "The Hexagonality Law and the Fibonacci Stacking",
    "doi": "23721038",
-   "date": "2026-10-28",
+   "date": "2026-12-18",
    "date_first": false,
-   "version": 2,
+   "version": 4,
    "doi_v2": "23723070"
   },
   "70": {
@@ -543,7 +562,7 @@
    "doi": "23726064",
    "date": "2026-10-28",
    "date_first": true,
-   "version": 1,
+   "version": 2,
    "doi_v1": "23726065"
   },
   "72": {
@@ -551,7 +570,7 @@
    "doi": "23728287",
    "date": "2026-10-28",
    "date_first": true,
-   "version": 1,
+   "version": 2,
    "doi_v1": "23728288"
   },
   "73": {
@@ -559,14 +578,14 @@
    "doi": "23728921",
    "date": "2026-10-28",
    "date_first": true,
-   "version": 1,
+   "version": 2,
    "doi_v1": "23728922"
   },
   "74": {
    "title": "Spin Ice and Kagome Magnets on Every Stacking",
    "doi": "23730421",
    "date": "2026-10-28",
-   "version": 2,
+   "version": 3,
    "doi_v2": "24038200",
    "date_first": true
   },
@@ -598,16 +617,16 @@
    "title": "Face to Face: A New Law of Aristotle's Pyramids",
    "doi": "23779962",
    "date": "2026-10-30",
-   "version": 2,
+   "version": 3,
    "doi_v2": "24091292",
    "date_first": true
   },
   "78": {
    "title": "The Truncated Icosahedron Star (TI Star)",
    "doi": "23782577",
-   "date": "2026-11-03",
+   "date": "2026-12-20",
    "date_first": false,
-   "version": 3,
+   "version": 4,
    "doi_v3": "23790480"
   },
   "79": {
@@ -673,7 +692,8 @@
    "title": "The HexOct Family",
    "doi": "23896076",
    "date": "2026-11-03",
-   "date_first": true
+   "date_first": true,
+   "version": 2
   },
   "87": {
    "title": "DICTO Vacuus Solids",
@@ -695,14 +715,16 @@
    "title": "All Five Golden Pairs Are Slices of Four-Dimensional Solids",
    "doi": "23917931",
    "date": "2026-11-03",
-   "date_first": true
+   "date_first": true,
+   "version": 3
   },
   "90": {
    "title": "Golden on the Octahedron, Silver on the Cube: Six Dimensions and the Golden Cut Cubes",
    "doi": "23931136",
    "date": "2026-11-04",
    "date_first": true,
-   "draft": false
+   "draft": false,
+   "version": 3
   },
   "91": {
    "title": "Four-Dimensional Solids Whose Every Cell Is a Golden Cut",
@@ -760,7 +782,8 @@
    "title": "Reading the Voids",
    "doi": "10.5281/zenodo.23968272",
    "date": "2026-11-05",
-   "date_first": true
+   "date_first": true,
+   "version": 4
   },
   "103": {
    "title": "The DICTO Yantra: Unique and Traditional, Exact but Not Constructible",
@@ -798,7 +821,7 @@
    "doi": "24005567",
    "date": "2026-11-06",
    "date_first": true,
-   "version": 1,
+   "version": 2,
    "doi_v1": "24005568"
   },
   "98": {
@@ -806,7 +829,7 @@
    "doi": "24005929",
    "date": "2026-11-06",
    "date_first": true,
-   "version": 1,
+   "version": 2,
    "doi_v1": "24005930"
   },
   "99": {
@@ -814,7 +837,7 @@
    "doi": "24012439",
    "date": "2026-11-07",
    "date_first": true,
-   "version": 2,
+   "version": 3,
    "doi_v2": "24015400"
   },
   "100": {
@@ -1374,8 +1397,8 @@
    "title": "The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions. Cuboctahedral and Icosahedral: Seams, Shells and Families",
    "doi": "25179192",
    "doi_v1": "25179193",
-   "date": "2026-12-14",
-   "version": 1,
+   "date": "2026-12-15",
+   "version": 3,
    "notes": [
     "Published 14 Dec 2026 (Version 1, 10.5281/zenodo.25179193; concept 10.5281/zenodo.25179192; folder papers/2026-12-14-heptahedra-networks; study 2026-12-14-heptahedra-networks). DICTO 14 Dec 'heptahedra networks read ok' (after the Fable review fixes and the cube to rhombic dodecahedron result); then 'yes' to one correction (the non-Platonic deltahedra wall counts are computer algebra, not Lean).",
     "Results: Proposition 1 (each sector = the cut cube grid of #126 in the cone's frame), Proposition 2 (same fan, same network), Theorem 1 (exact seams of the five Platonic parents: tetrahedron, octahedron none; cube 12 edges; icosahedron 30; dodecahedron 90), Theorem 2 (Fuller's jitterbug: cuboctahedron one fcc lattice, every t > 1 all 30 walls seams: one twin lattice; DICTO's conjecture), Theorem 2b (second twin pair, found in the Fable review: cube face centres to (s,0,0): 1<s<2 all 36 walls seams, s = 2 rhombic dodecahedron one bcc lattice; DICTO 'highly important finding'), Proposition 3 (shells: T(s+1) hexagons per cone, sphere surfaces; Goldberg counts, not Goldberg polyhedra), Theorem 3 (families inside a sector: piece or box), Proposition 4 (no flat seam: no anti-Mackay counterpart), Theorem 4 (tied all-triangle parents = smooth Fano polytopes; pentagonal bipyramid reshaped ties; icosahedron never), Theorem 5 (icosahedral network = shadow of Z^6).",
@@ -1710,6 +1733,14 @@
     {
      "n": "129",
      "adds": "all nineteen families of Goldberg's pentahedra (Table II, 1972, 1974) fill space for every value of their parameters, machine-checked in Lean; 334 printed cells checked, 22 misprints; Palomar PALOMAR-2026-12-06-000062."
+    },
+    {
+     "n": "134",
+     "adds": "Goldberg's 26 hexahedra rebuilt, all fill space, machine-checked in Lean; table and text checked; Palomar PALOMAR-2026-12-12-000015."
+    },
+    {
+     "n": "135",
+     "adds": "Goldberg's 56 heptahedra symbols rebuilt, all fill space, machine-checked in Lean (the pentagonal prisms as right prisms, 7-I and 7-II also inclined); James's pentagon tiling found again by search, exact over its family; Version 2: exact search for inclined prisms."
     }
    ],
    "links": [
@@ -2208,6 +2239,14 @@
     {
      "n": "130",
      "adds": "the #126 cut applied to a lattice's Voronoi cell: at most E/2 kinds per cell, at most eighteen for any lattice, one for fcc and simple cubic, two for bcc (Theorem 2; counting step in Lean, companion repository); DICTO FCC needs exactly 12 kinds."
+    },
+    {
+     "n": "135",
+     "adds": "the heptahedra of Goldberg's table, the general setting of the DICTO Heptahedra, machine-checked in Lean."
+    },
+    {
+     "n": "136",
+     "adds": "every sector of a parent is one cut cube grid; exact seams of the Platonic parents; two twin pairs (cuboctahedron–icosahedron by the jitterbug, cube–rhombic dodecahedron); the six-dimensional shadow; Palomar PALOMAR-2026-12-18-000123."
     }
    ],
    "links": [
@@ -2229,7 +2268,10 @@
      "n": "131",
      "adds": "four oxygen cells build every ice stacking, each fixed by two letters (Theorem 1); the hexagonal-ice cell is the three-heptahedra solid; keep and swap on the bond graph admit exactly the stacking words (Theorem 4, machine-checked); 8 heptahedron shapes and 16 keyed kinds; Palomar entry ready for DICTO to submit."
     },
-    "133"
+    {
+     "n": "133",
+     "adds": "A Key for the Close-Packed Stackings."
+    }
    ],
    "links": [
     "Drafts (8 Dec 2026, not released): A Key for the Close-Packed Stackings (the rhombic and trapezo-rhombic dodecahedra marked on two face classes assemble exactly the stackings of the metals), satellite of #130.",
@@ -2249,7 +2291,10 @@
      "n": "42",
      "adds": "the Sunstar, whose hull is the outer wall of the first Cellular-Frustruus, Frustruus (D0, Sunstar)."
     },
-    "132"
+    {
+     "n": "132",
+     "adds": "Frustruus."
+    }
    ],
    "links": [
     "Draft (8 Dec 2026, not released): Frustruus — Theorem 1, Frustruus (D0, Sunstar) has volume 314/3 − 2√5; room counts at the approximants of meteorite iron (fcc|bcc) and twisted graphene (Theorem 4: (N + 8)/6 room kinds when 3 ∤ r, family D3; (N + 8)/12 when 3 | r, family D6; corrected 8 Dec after review); DICTO heptahedra cannot fill the rooms (Theorems 5, 6 of the draft)."
@@ -7725,7 +7770,7 @@
    },
    {
     "result": "Naming: the fifth Fedorov cell type is called 'box' in #130; use Fedorov's classical 'parallelepiped' ('cuboid' for the right-angled sample) in text, census table and Figure 2's card",
-    "study": "chat 2026-12-08 (DICTO asked where 'box' comes from)",
+    "study": "DICTO's query of 8 December 2026 (where 'box' comes from)",
     "goes_to": "#130 next version"
    },
    {
@@ -13502,7 +13547,7 @@
    ]
   ]
  },
- "version_line": "Version 2.5 adds #124–#127 and the threads of #117–#126, the names DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris and Sphericus, the concepts Dehn packet and Hollow-straw transformation, the gap statuses of 3 December 2026 (nine closed, nine closed in part, nineteen closable now), ten new gaps and eight leads from the cross-check of 4 December 2026.",
+ "version_line": "Version 2.5 adds #124–#127 and #129–#136 and the threads of #117–#136, the names DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris and Sphericus, the concepts Dehn packet and Hollow-straw transformation, the gap statuses of 3 December 2026 (nine closed, nine closed in part, nineteen closable now), ten new gaps and eight leads from the cross-check of 4 December 2026, and the current version of every paper as on Zenodo on 20 December 2026, among them the corrected versions of 18 to 20 December.",
  "oeis": [
   {
    "a": "A400949",
@@ -13727,7 +13772,7 @@
    "result": "Golden zonohedra classified (9 Dec 2026): every zonohedron on the icosahedron's five-fold axes (any positive lengths) has Dehn invariant zero (all dihedral angles multiples of 36°); exactly those on 3 or 4 axes tile space (by translations: golden rhombohedra, Bilinski type); those on 5 axes (rhombic icosahedron type: 10 edges at 108°, 30 at 144°; a tiling needs 108° and 144° edge length 2:1, the piece gives 1:3) and on 6 axes (rhombic triacontahedron: all 144°, local test) do not tile by congruent copies; every member cuts into chiral #126 heptahedra (rhombic icosahedron: 80, 4 kinds). New as far as the sources checked: the 5-axis non-tiling under isometries (completing which golden zonohedra tile) and the cuts; the edge-length count is Chentouf–Sun's method [arXiv:2312.01654, Section 2.3, Prop. 2.11] applied here; Dehn zero of every zonohedron is classical. Credit Fedorov, Bilinski, Kepler, Venkov–McMullen, Chentouf–Sun.",
    "study": "studies/2026-12-09-dehn-zero-sweep (5cb87fb01)",
    "home": "centre-pyramids paper (Dehn-zero non-tilers), next draft",
-   "by": "DICTO asked (9 Dec): classify the golden zonohedra completely"
+   "by": "DICTO proposed (9 Dec): classify the golden zonohedra completely"
   },
   {
    "date": "2026-12-09",
@@ -14157,21 +14202,6 @@
    "concept": "10.5281/zenodo.25179192",
    "adds": "new paper: every sector is one cut cube grid; exact seams of the Platonic parents; two twin pairs (jitterbug cuboctahedron-icosahedron; cube-rhombic dodecahedron); families; tied parents = smooth Fano polytopes; six-dimensional shadow; 68 Lean theorems"
   }
- ],
- "status_box": [
-  "Draft of Version 2.5, 3 December 2026; delete this box at publication. Not on Zenodo; the DOI line still names the concept record of Version 2.4.",
-  "Gap statuses from the checked study 2026-12-03-concordance-gaps: closed R4, R7, R11, the grid cells rhombic triacontahedron × twin and × Dehn, L13, L20, L29, L36; closed in part L17, L19, L26, L28, L33, L37, L43, L44, L48 (each with what remains); closable now, with the method, R12, R14, R15, three grid cells (cuboctahedron × 4D, icosidodecahedron × twin, cube × c/h) and L1, L3, L4, L6, L8, L12, L14, L16, L21, L31, L34, L39, L40; R9 (the RT pyramids) and the other rows stay open.",
-  "Closures whose paper is a draft read \"in the draft of #N vX\": #62 v2, #8 v3, #35 v4; R4 and L33 are in #91 v3 (released 4 December); L13, L20 and R11 are in released versions (#45 v3, #54 v3, #53 v4, all 21 November); L26 in #76 v3, L29 in #80 v4 and #81 v3, L17 in #51 v3 (4 December).",
-  "New papers #124, #125 (Version 2) and #126 (Version 3, 4 December, with Theorem 8 and Proposition 10); #117–#126 enter their threads; #118 Version 2 and #123 Version 3 recorded.",
-  "New names: DICTO Heptahedra, Vacuus-Solids, Vacuus-Polaris, Sphericus (DICTO's name, 25 Nov; not yet in a released paper); first appearances updated for Fullerene Star, Fullerene-Amber Cell, Rollerball, Rollerball-Amber Cell (#117), Resonus (#120); notes for Scutoid-Frusta (#118), Tacitus (#123), Cleo-Icos (#126). New concepts: Dehn packet, Hollow-straw transformation.",
-  "Ten new gaps (1.3, last rows) from the study's Section 4, each with its map, source and engine legs; a missing leg reads \"to fetch\" or \"none yet\".",
-  "Paper versions swept from every folder's zenodo-state.json (meta line where the state file gives no version): 64 entries raised to their current released version (e.g. #116 Version 5), with the latest-version DOI where the state file holds it (not for #67 and #94, whose state files are older than their released Version 3); #20, #27 (book records), #35, #36, #86, #89, #90, #96 (no version recorded) not changed. Waiting row \"three-corner-cut tetrahedron\" marked published in #126 (Corollary 2).",
-  "Eleven rows added to 1.6: the 21 November closures waiting for their drafts or next versions, and #127.",
-  "build.py does not check library paths or app links; for Version 2.5 the legs of the new gaps were checked by hand (library files on the reference host, app links from the site cards).",
-  "#127 One Piece in Every Diamond Stacking was published on 4 December 2026 (Version 1, 10.5281/zenodo.24816786); it is now in the papers list and the releases, and its rows in 1.6 and the loose gaps are updated.",
-  "Cross-check of the week (4 December, study 2026-12-04-crosscheck-week): the note on Vacuus-Solids corrected (\"t = 1 the solid\" only when all faces are equally far from O); the TRD heptahedra gap closed in part; eight leads added as gap rows (L1, L2, L4, L7, L10, L11, L12, L13); four rows added to 1.6 (the vertex stars as Vacuus-Solids, the Hemi RD tiling as rock salt, the stars' silences, #127 with the Window Law).",
-  "Pre-read gate (4 December): this box, the version line, the first note on this version and the note on Part 5B (now 1.5) brought up to date (#127 and #126 Version 3 released, #91 v3 released); gap rows: the Loop Equality at length 20 closed (Palomar, 4 December), the four-dimensional Palomar entry E2 marked done (#116, 21 November); nine waiting rows name #120 (published 25 November) in place of its draft folder, four of them noting the result is not in it; the credit in one waiting row (mixed webs) now reads \"DICTO's idea\".",
-  "Palomar notes brought up to date (4 December): #115 registered as PALOMAR-2026-11-20-000013 (paper note and its waiting row); #116 entry E2 registered 21 November as PALOMAR-2026-11-21-000004 (paper note and two waiting rows); #127 submitted to Palomar on 4 December (heptahedron-diamond-stackings-lean, commit 27c0abb); the Loop Equality gap row at length 20 names its registered entry (loop-equality-lean 54ff4d2)."
  ],
  "methods": {
   "lean_palomar": {
