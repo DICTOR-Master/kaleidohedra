@@ -45,3 +45,12 @@ Numbers exact in Z[sqrt d] (pairs of integers, `Q.val` into ℝ with add/mul/inj
 Cited, not formalised: closed surface ⇒ all faces; the fan from O fills each central polygon; the identification with the named
 hemipolyhedra; the uniform table (Coxeter, Longuet-Higgins, Miller 1954); the antiprism edge set; the expansion of |t c_F − v|².
 Next (DICTO 20 Dec, 2b): prior-art search, then the Hybrid-Vacuus paper (1a).
+
+## The c and h stars are Hybrid-Vacuus (21 Dec; DICTO: "we built some stars ... similar to cuboctahedra and rotated CO")
+Study 2026-12-03-to-turn (renders: data/stars.json rotatable; study 2026-12-04-star-law renders/stars.png, left): the star at a
+c atom has tips = the 12 neighbours / 3 (cuboctahedron) and dents = its Voronoi corners / 3. The 6 octahedron centres / 3 lie ON the
+square faces (flat: squares whole); the 8 tetrahedron centres / 3 are pit apexes at t = 3/4 of the way out to the triangle centres
+(sonar there: deepest echo 0.2041 = tetrahedron centre / 3, against 0.2722 for the triangle face at 1/3 scale; ratio 3/4).
+So c star = (1/3) Hybrid-Vacuus (cuboctahedron, 3/4; triangles): on the same line as the cubohemioctahedron (t = 0).
+h star = (1/3) Hybrid-Vacuus (triangular orthobicupola J27, 3/4; triangles): hull not uniform, and at J27's six equator corners two
+triangles share an edge, so this line has no whole-wall t = 0 member. To confirm in the paper's exact check.
