@@ -1,4 +1,4 @@
-# Pilots page: whole shells (21 Dec 2026; with Claude (Anthropic)). Old (build-only, 20 Dec) and new (whole-shell) R1 terms side by side,
+# Pilots page: whole shells (21 Dec 2026; with Claude (Anthropic)). whole-shell R1 terms,
 # and one picture per solid of whole shell 1: build pieces in the element colour, the turned window pieces in a darker shade, drawn key.
 # Usage: python3 fig_pilot.py OUT.pdf
 import sys, json, textwrap, numpy as np
@@ -20,13 +20,13 @@ fig.text(0.5, 0.968, "\n".join(textwrap.wrap(
     "Whole shell n as #126 defines it (Theorem 7(b), Theorem 8 skin n): the pieces moved by (2/3)(aX1 + bX2 + cX3), a + b + c = n, together with the "
     "window pieces that come in with shell n: the same pieces turned (point reflection in the centre of their parallelepiped), moved by (2/3)(aX1 + bX2 + cX3), "
     "a + b + c = n - 1. (n + 1)^2 pieces per body piece. Term = number of distinct directions round the corner axis of all corners of the pieces of "
-    "whole shell n (reading R1; nodes on the axis left out). Old = the 20 Dec terms without the window pieces (recomputed here, equal).", 190)),
+    "whole shell n (reading R1; nodes on the axis left out).", 190)),
     ha='center', va='top', fontsize=7.6)
-FORM = {'dodecahedron': 'Formula: as on 20 Dec no closed form (new minus the axis-cone totient part 12 Psi(n) fits no quadratic quasi-polynomial of period up to 12).',
+FORM = {'dodecahedron': 'Formula: no closed form (the terms minus the axis-cone totient part 12 Psi(n) fits no quadratic quasi-polynomial of period up to 12).',
         'icosahedron': 'Formula (fits all 101 terms, not yet proved): a(0) = 50; a(n) = 10 (floor(9n^2/2) + 2n + 4 - 2[3|n] + Sum phi[3..n+1] + Sum phi[n+2..2n+3, m odd]).',
-        'cube': 'Formula: the 20 Dec cube formula (proved in Lean for the old terms) equals all 121 new terms: the window pieces add no direction.',
-        'tetrahedron': 'Formula (fits all 201 terms, not yet proved): a(n) = 3 (1 + Psi(n) + Sum phi[n+2..2n, m even, m = 2n or 2n+4 mod 6]); old: m = 2n mod 6 only.',
-        'octahedron': 'Formula: the 20 Dec octahedron formula (proved in Lean for the old terms) equals all 201 new terms: the window pieces add no direction.'}
+        'cube': 'Formula: the cube formula of 20 Dec fits all 121 new terms: the window pieces add no direction.',
+        'tetrahedron': 'Formula (fits all 201 terms, not yet proved): a(n) = 3 (1 + Psi(n) + Sum phi[n+2..2n, m even, m = 2n or 2n+4 mod 6]).',
+        'octahedron': 'Formula: the octahedron formula of 20 Dec fits all 201 new terms: the window pieces add no direction.'}
 order = ['dodecahedron', 'icosahedron', 'cube', 'tetrahedron', 'octahedron']
 el, az = 22, 35
 vd = np.array([np.cos(np.radians(el)) * np.cos(np.radians(az)), np.cos(np.radians(el)) * np.sin(np.radians(az)), np.sin(np.radians(el))])
@@ -57,8 +57,7 @@ for r, nm in enumerate(order):
               loc='lower right', fontsize=6, frameon=False, bbox_to_anchor=(1.02, 0.07))
     R = res[nm]; nshow = 13
     tab = fig.add_axes([0.30, y0 + 0.01, 0.68, 0.15]); tab.set_axis_off()
-    rows = [['n'] + [str(i) for i in range(nshow)], ['new'] + [str(x) for x in R['whole_R1'][:nshow]], ['old'] + [str(x) for x in R['build_R1_recomputed'][:nshow]],
-            ['new−old'] + [str(a - b) for a, b in zip(R['whole_R1'][:nshow], R['build_R1_recomputed'][:nshow])]]
+    rows = [['n'] + [str(i) for i in range(nshow)], ['a(n)'] + [str(x) for x in R['whole_R1'][:nshow]]]
     t = tab.table(cellText=rows, loc='upper left', cellLoc='center'); t.auto_set_font_size(False); t.set_fontsize(6.3); t.scale(1, 1.25)
     for (i, j), cell in t.get_celld().items():
         cell.set_linewidth(0.3)
