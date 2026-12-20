@@ -11,10 +11,10 @@
  "language": "eng",
  "license": "cc-by-sa-4.0",
  "access_right": "open",
- "version": "1",
- "publication_date": "2026-12-08",
- "title": "Frustruus: The Space Where Two Orders Meet. Cellular Cases across Two Cycles, Network Cases in Meteorite Iron and Twisted Graphene, and Why Heptahedra Cannot Fill Them",
- "description": "<p>DICTO names the space between two incompatible orders the Frustruus: cellular between nested solids, network at crystal interfaces. We compute it exactly (in Q(sqrt5)) for every neighbouring pair of the golden cycle of #35 and the stellation cycle, and prove what decides its form: it falls into separate parts exactly when the contact directions of the two boundaries separate the sphere, the parts counted by Euler's formula (Theorem 2). For crystal interfaces we count its rooms (symmetry-distinct atoms) exactly: for twisted bilayer graphene the number of room kinds is (N + 8)/6, or (N + 8)/12 when the two layers share a hexagon centre (Theorem 4; N, the atoms per moire cell, is classical); for meteorite iron at the Nishiyama-Wassermann and Kurdjumov-Sachs orientations, per approximant. Every Frustruus and every room has nonzero Dehn invariant, so none is a union of DICTO heptahedra or of any polyhedra that tile space alone (Theorem 5); for eight of the eleven golden pairs not even mixtures of solids with faces in the 31 icosahedral planes fill them (Theorem 6).</p><p>The idea and the names are DICTO's; computations and proofs with Claude (Anthropic). Scripts, exact checks and data are attached.</p>",
+ "version": "2",
+ "publication_date": "2026-12-20",
+ "title": "Frustruus: The Space Where Two Orders Meet. Cellular Cases across Two Cycles, Network Cases in Meteorite Iron and Twisted Graphene, and Why No Space-Filler Can Fill Them",
+ "description": "<p>DICTO names the space between two incompatible orders the Frustruus: cellular between nested solids, network at crystal interfaces. We compute it exactly for every neighbouring pair of the fourteen-station golden cycle of Vajrayana (#35) and of the stellation cycle (in ℚ(√5); the two Dancing Sun pairs in ℚ(√2, √3, √5)), and prove what decides its form: it falls into separate parts exactly when the contact directions of the two boundaries separate the sphere, the parts counted by Euler's formula (Theorem 2). For crystal interfaces we count its rooms (symmetry-distinct atoms) exactly: for twisted bilayer graphene the number of room kinds is (N + 8)/6, or (N + 8)/12 when the two layers share a hexagon centre (Theorem 4); for meteorite iron at the Nishiyama–Wassermann and Kurdjumov–Sachs orientations, per approximant. No space-filler fills a room: every Frustruus and room except the two of the Dancing Sun steps (open) has nonzero Dehn invariant, so none is a union of polyhedra that tile space alone, DICTO heptahedra among them (Theorem 5); for seven of the thirteen golden pairs not even mixtures of solids with faces in the 31 icosahedral planes fill them (Theorem 6).</p><p>Version 2: Theorem 5 first; the Keystone and Dancing Sun rows split the loose steps D′ ⊂ ID and O ⊂ rTI.</p><p>The idea and the names are DICTO's. Computation, proofs, verification and drafting with Claude (Anthropic). Scripts, exact checks and data are attached.</p>",
  "keywords": [
   "DICTO",
   "Frustruus",
@@ -60,5 +60,6 @@
    "relation": "references",
    "scheme": "doi"
   }
- ]
+ ],
+ "notes": "Version 2 (20 December 2026): leads with Theorem 5 (no space-filler fills a room); the Frustrua of the fourteen-station golden cycle of Vajrayana Version 5 (Keystone and Dancing Sun rows); Theorem 6 for seven of thirteen golden pairs. Data of Version 2: dicto-132-v2-fourteen-stations.zip."
 }
