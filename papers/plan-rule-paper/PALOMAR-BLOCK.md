@@ -1,6 +1,6 @@
 # The Hägg Sum: Palomar submission block (20 Dec 2026)
 
-Status (delete at submission): independent once-over (Claude Fable) READY WITH SMALL FIXES, all ten applied (prose only). Official gate: running on commit 70dbf5a, whose Lean files are identical to the submitted commit (since then README.md, CLAIMS.md, formalization.yaml, one script comment). palomar_check.py must print OK on the final block + repository.
+Status (delete at submission): OFFICIAL GATE PASSED 20 Dec 2026 (PalomarSubmission caa4979, mode full, default profile 16 cores / 28 GiB): status pass, con-ron accepted 21,372 declarations, NanoDa accepted, peak 13.17 GiB, execute 338 s; run on commit 70dbf5a, whose Lean files are identical to the submitted commit 347103e (since then README.md, CLAIMS.md, formalization.yaml, one script comment). Independent once-over (Claude Fable): READY WITH SMALL FIXES, all ten applied. palomar_check OK on 347103e.
 
 ```
 Repository: https://github.com/DICTOR-Master/diamond-stacking-rules-lean
