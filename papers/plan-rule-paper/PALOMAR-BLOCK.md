@@ -1,6 +1,6 @@
 # The Hägg Sum: Palomar submission block (20 Dec 2026)
 
-Status (delete at submission): OFFICIAL GATE PASSED 20 Dec 2026 (PalomarSubmission caa4979, mode full, default profile 16 cores / 28 GiB): status pass, con-ron accepted 21,372 declarations, NanoDa accepted, peak 13.17 GiB, execute 338 s; run on commit 70dbf5a, whose Lean files are identical to the submitted commit 347103e (since then README.md, CLAIMS.md, formalization.yaml, one script comment). Independent once-over (Claude Fable): READY WITH SMALL FIXES, all ten applied. palomar_check OK on 347103e.
+Status (delete at submission): OFFICIAL GATE PASSED on e6d75f9 (20 Dec 2026, after the review wording fixes); resubmitted by DICTO.
 
 ```
 Repository: https://github.com/DICTOR-Master/diamond-stacking-rules-lean
