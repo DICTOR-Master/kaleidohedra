@@ -1,11 +1,11 @@
 # The White Queen and the Red Queen: Palomar submission block (20 Dec 2026)
 
-Status (delete at submission): OFFICIAL GATE PASSED 20 Dec 2026 on commit 30965e7, whose statements and proofs are unchanged in the submitted commit afb2f3b (since then: README.md, CLAIMS.md, formalization.yaml, and comments only in Solution.lean, Queens/Controls.lean and Queens/Rec040/Tables.lean, after the Fable once-over of 20 Dec: READY WITH SMALL FIXES, all applied) (PalomarSubmission workflow, mode full, caged to the default runner, 16 cores / 28 GiB): status pass, stage complete; con-ron accepted 28,156 declarations (--verified), NanoDa accepted; 1 h 45 min (budget 5 h 30); peak 8.57 GiB. Challenge.lean 197 lines, 9,482 bytes (under the 300-line / 32 KiB review surface). Axioms of all 13 compared theorems propext, Classical.choice, Quot.sound. READY: DICTO submits as a new submission, Palomar ID blank.
+Status (delete at submission): OFFICIAL GATE PASSED 20 Dec 2026 on commit 30965e7, whose statements and proofs are unchanged in the submitted commit 4fce017 (since then: README.md, CLAIMS.md, formalization.yaml, and comments only in Solution.lean, Queens/Controls.lean and Queens/Rec040/Tables.lean, after the Fable once-over of 20 Dec: READY WITH SMALL FIXES, all applied) (PalomarSubmission workflow, mode full, caged to the default runner, 16 cores / 28 GiB): status pass, stage complete; con-ron accepted 28,156 declarations (--verified), NanoDa accepted; 1 h 45 min (budget 5 h 30); peak 8.57 GiB. Challenge.lean 197 lines, 9,482 bytes (under the 300-line / 32 KiB review surface). Axioms of all 13 compared theorems propext, Classical.choice, Quot.sound. READY: DICTO submits as a new submission, Palomar ID blank.
 palomar_check.py must print OK on the final block + repository.
 
 ```
 Repository: https://github.com/DICTOR-Master/white-red-queens-lean
-Commit (full hash): afb2f3b555af499e413869c12932768ee906dc4b
+Commit (full hash): 4fce017596e802fdb57836368b1f520ab184b4c3
 Branch: main
 Comparator configuration path: comparator.json
 Palomar ID: (blank)
