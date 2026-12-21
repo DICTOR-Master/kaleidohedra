@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>3D network neighbourhoods (working title): a one-page map</title>
+<style>
+@page { size: A4 landscape; margin: 7mm 8mm; }
+* { box-sizing: border-box; }
+body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 6.35pt; line-height: 1.2; color: #111; margin: 0; }
+header p { margin: 0 0 1.2pt 0; }
+header .t { font-size: 10.5pt; font-weight: bold; margin-bottom: 2pt; }
+header .t span { font-weight: normal; font-size: 7.5pt; color: #555; }
+table { border-collapse: collapse; width: 100%; margin-top: 3pt; table-layout: fixed; }
+th, td { border: 0.5pt solid #999; padding: 1.6pt 2.6pt; vertical-align: top; text-align: left; }
+th { background: #e9e9e9; font-size: 7pt; }
+td.n { font-weight: bold; }
+td.n span { display: block; font-weight: normal; color: #444; }
+tr:nth-child(even) td { background: #f7f7f7; }
+ul { margin: 0; padding-left: 8pt; }
+li { margin: 0 0 0.8pt 0; }
+.k { color: #555; }
+b.p { color: #000; }
+footer { margin-top: 3pt; font-size: 6.2pt; color: #333; }
+footer p { margin: 0 0 1pt 0; }
+</style>
+</head>
+<body>
+<header>
+<p class="t">3D network neighbourhoods <span>(working title, not a name)</span> &middot; DICTO &middot; a map of what is done, 22 December 2026</p>
+<p><b>Purpose:</b> one page on which DICTO can choose the scope (one paper or a book): per tetrahedral network, what our papers have proved (paper #, Lean entry, Palomar ID), what is open, and where the classical theory stands.</p>
+<p><b>DICTO&rsquo;s description:</b> &ldquo;constructive, experimental and formally verified&rdquo;, a geometric theory of tetrahedral network structures built around each atom&rsquo;s neighbourhood as a solid: its cell, its shells of neighbours as polyhedra, the gaps, voids and heptahedra around it.</p>
+</header>
+
+<table>
+<colgroup><col style="width:9%"><col style="width:20%"><col style="width:29%"><col style="width:20%"><col style="width:22%"></colgroup>
+<tr><th>Network</th><th>Neighbourhood solids (ours)</th><th>Proved (source)</th><th>Open</th><th>Classical work (as cited in our papers)</th></tr>
+
+<tr><td class="n">Cubic diamond 3C<span>all letters c</span></td>
+<td><ul><li>Cell: triakis truncated tetrahedron, 16 faces = 16 cell neighbours (#131 Thm 1; #138 Thm 3).</li>
+<li>Cell cut into 60 DICTO Heptahedra, 3 kinds (study 2026-12-07-ice-heptahedra; float).</li>
+<li>The regular heptahedron tiles with its cores on diamond, each bond a whole hexagon (#127).</li></ul></td>
+<td><ul><li><b class="p">Coordination sequence</b> 4D(n) = 10n&sup2; + 8 &minus; 2(n mod 2) (#138 Cor. 2; Lean, PALOMAR-2026-12-20-000140).</li>
+<li><b class="p">16 cell neighbours</b>, and the cell-contact counts (#138 Thms 3, 4; Lean, same entry).</li>
+<li><b class="p">Loop counts</b> 24, 48, 480, 3432, &hellip; per site (#102 Thm 1; Lean, PALOMAR-2026-11-28-000087 v4).</li>
+<li><b class="p">One-piece tiling</b> (#127 Thm 2; Lean, PALOMAR-2026-12-04-000047).</li></ul></td>
+<td><ul><li>The n-th shell of neighbours as a solid (its hull and faces): not in a paper.</li>
+<li>The 60-heptahedra cut: float only.</li>
+<li>Voids of the network read by the methods of #96: not done.</li></ul></td>
+<td><ul><li>Föppl 1914, fundamental domain of the diamond lattice (via Conway, Burgiel, Goodman-Strauss, <i>The Symmetries of Things</i>, 2008).</li>
+<li>O&rsquo;Keeffe, N-dimensional diamond&hellip;, Acta Cryst. A 47 (1991) 748.</li>
+<li>Conway, Torquato, PNAS 103 (2006) 10612 (the heptahedron); Goldberg, Geom. Dedicata 7 (1978) 175.</li>
+<li>RCSR (O&rsquo;Keeffe et al., Acc. Chem. Res. 41, 2008).</li></ul></td></tr>
+
+<tr><td class="n">Lonsdaleite 2H<span>all letters h</span></td>
+<td><ul><li>Cell: 11 faces (7 triangles, 3 hexagons, one nine-gon), 15 corners (#131 Thm 1); it is similar (ratio 2/3) to DICTO&rsquo;s three-heptahedra solid (#131 Thm 2, exact on all 15 corners).</li>
+<li>Cell cut into 48 heptahedra, 6 kinds, one kind shared with 3C (study; float).</li></ul></td>
+<td><ul><li><b class="p">Coordination sequence</b> by the Hägg sum rule; agrees with every published term (#138 Thm 1, &sect;6; Lean, PALOMAR-2026-12-20-000140).</li>
+<li><b class="p">11 cell neighbours</b> (#138 Thm 3; Lean).</li>
+<li><b class="p">Same loop counts as diamond</b> at every length (#102 Thm 1; Lean).</li>
+<li>Built by the same piece, h layers turned 60° (#127 Thm 2; Lean).</li></ul></td>
+<td><ul><li>Shells as solids: not in a paper.</li>
+<li>Ideal axial ratio only (#138 Thm 3 assumes regular tetrahedra); real distorted cells: not treated.</li></ul></td>
+<td><ul><li>Jagodzinski, Acta Cryst. 2 (1949) 201 (c/h letters).</li>
+<li>Thorpe, J. Math. Phys. 13 (1972) 294: closed walks equal in all polytypes.</li>
+<li>OEIS entries for diamond and lonsdaleite (checked in #138 &sect;8).</li></ul></td></tr>
+
+<tr><td class="n">c/h polytypes<span>4H, 6H, 8H, 15R, &hellip; every word, Fibonacci</span></td>
+<td><ul><li>Four kinds of cell neighbourhood: 16, 14, 13 or 11 neighbours, fixed by the three nearest Hägg signs (#138 Thm 3).</li>
+<li>Each layer of heptahedra carries its letter in its triangles (#127 Prop. 3).</li></ul></td>
+<td><ul><li><b class="p">Hägg sum rule</b>: shell counts of every atom of every stacking (#138 Thm 1); equal counts iff equal Hägg sums (Thm 2); the sequences of all atoms fix the stacking up to turning over (Cor. 3, v2). All Lean, PALOMAR-2026-12-20-000140.</li>
+<li><b class="p">Neighbour rule, cell-contact rule</b> (#138 Thms 3, 4; Lean).</li>
+<li><b class="p">Loop equality</b> on every stacking; differences at lengths 18, 20 linear in four nearby letters (#102 Thms 1, 5; Thm 1 and Fibonacci corollary in Lean, PALOMAR-2026-11-28-000087).</li>
+<li><b class="p">One piece, every stacking</b>; the pieces hear the letter within two steps, where closed walks cannot (#127 Thm 2, Prop. 4; PALOMAR-2026-12-04-000047).</li></ul></td>
+<td><ul><li>Letter-level condition for two equal cell-contact sequences, and the reversal of a block as its reason (#138, Open).</li>
+<li>Marks on the piece that force a chosen stacking, e.g. Fibonacci (#127, Open).</li></ul></td>
+<td><ul><li>Hägg 1943; Zhdanov, Dokl. AN SSSR 48 (1945); Ramsdell, Am. Mineral. 32 (1947) 64.</li>
+<li>O&rsquo;Keeffe, Chem. Mater. 3 (1991) 332: site types of SiC polytypes.</li>
+<li>Conway, Sloane, Proc. R. Soc. A 453 (1997) 2369: &sect;4 close-packed stackings only.</li>
+<li>Madison, Phys. Solid State 41 (1999) 160; Nasr, Ganesh, Phys. Rev. E 108 (2023) 035003.</li></ul></td></tr>
+
+<tr><td class="n">Ice<span>Ih, Ic and stacking-disordered (oxygen network)</span></td>
+<td><ul><li>Four oxygen cells (cc, hh, hc, ch), each fixed by two letters (#131 Thm 1, exact).</li>
+<li>Keep-and-swap contact rule; a key on the slanted hexagons (#131).</li></ul></td>
+<td><ul><li><b class="p">Four cells</b> in all stackings (#131 Thm 1, exact).</li>
+<li><b class="p">Keep and swap</b> admit exactly the stacking words (#131 Thm 4; Lean, keyed stackings, PALOMAR-2026-12-11-000058).</li>
+<li><b class="p">Rigidity</b>: every face-to-face tiling of space by the four keyed cells is an ice stacking (#131 Thm 7; exact census, study 2026-12-08-ice-rigidity).</li>
+<li>All c/h results above hold for the oxygen network.</li></ul></td>
+<td><ul><li>Finite clusters; a manufacturable, volume-neutral key; the ices with other networks; converse of Thm 7 in Lean (#131, Open).</li>
+<li>Cells at real (non-ideal) geometry and hydrogen positions: not treated.</li></ul></td>
+<td><ul><li>Malkin et al., PNAS 109 (2012) 1041; Kuhs et al., PNAS 109 (2012) 21259 (stacking disorder).</li>
+<li>Herrero, Ramírez, Phys. Chem. Chem. Phys. 15 (2013) 16676 (coordination sequences of ices).</li>
+<li>Martelli et al., arXiv:1805.02619; Lazar, VoroTop, arXiv:1804.04221.</li></ul></td></tr>
+
+<tr><td class="n">Clathrate cages<span>sI, sII; 12-, 14-, 16-hedra</span></td>
+<td><ul><li>Water cages taken as the cells of Frank&ndash;Kasper A15 (sI) and C15 (sII). sI: 5<sup>12</sup> cage 60 heptahedra (3 kinds), 5<sup>12</sup>6<sup>2</sup> 72 (8 kinds); sII: 5<sup>12</sup> 60 (6 kinds), 5<sup>12</sup>6<sup>4</sup> 84 (4 kinds) (study 2026-12-08-clathrate; float, unpublished).</li></ul></td>
+<td><ul><li>No clathrate theorem yet.</li>
+<li>Nearest proved: carbon cages (Goldberg classes, C60, C240, C140) built from heptahedra, one per atom (#126 Thm 8; Lean, PALOMAR-2026-12-04-000069).</li></ul></td>
+<td><ul><li>Exact cage counts (now float only).</li>
+<li>The strain between the tetrahedral 109.47° and the pentagon&rsquo;s 108°: not treated in our papers.</li>
+<li>Cell contacts and shell counts of sI, sII: not done.</li></ul></td>
+<td><ul><li>Dutour Sikirić, Delgado-Friedrichs, Deza, Space fullerenes: a computer search for new Frank&ndash;Kasper structures, Acta Cryst. A 66 (2010) 602.</li>
+<li>Weaire, Phelan, Phil. Mag. Lett. 69 (1994) 107 (the A15 foam).</li></ul></td></tr>
+
+<tr><td class="n">Silica, zeolites</td>
+<td><ul><li>None of ours yet.</li></ul></td>
+<td><ul><li>No theorem. #102 searched ring statistics of silica, SiC polytypes and the FAU/EMT intergrowth family; no comparison across stackings found there.</li></ul></td>
+<td><ul><li>Whether the c/h results carry over to the frameworks built on these networks: not examined.</li></ul></td>
+<td><ul><li>Grosse-Kunstleve, Brunner, Sloane, Acta Cryst. A 52 (1996) 879 (coordination sequences of zeolites).</li>
+<li>King, Nature 213 (1967) 1112; Guttman, J. Non-Cryst. Solids 116 (1990) 145; Franzblau, Phys. Rev. B 44 (1991) 4925 (rings).</li>
+<li>IZA Database of Disordered Zeolite Structures (FAU/EMT page).</li></ul></td></tr>
+
+<tr><td class="n">Voids, gaps, rooms<span>method row, any network</span></td>
+<td><ul><li>Spherical waves, rooms joined by windows, golden bricks (#96, float tools).</li>
+<li>Frustruus: the space where two orders meet (#132).</li></ul></td>
+<td><ul><li><b class="p">Dehn obstruction</b>: the OG and the cut OG have nonzero Dehn invariants (#96 Thm 1; Lean, PALOMAR-2026-12-21-000041).</li>
+<li><b class="p">No space-filler fills a room</b> of the Frustruus cases (#132 Thm 5, exact).</li>
+<li>Both proved for OG packings and nested solids, not yet for a tetrahedral network.</li></ul></td>
+<td><ul><li>The voids of diamond, lonsdaleite, ice and the clathrates read and filled by these methods.</li>
+<li>Which of their rooms carry a Dehn obstruction.</li></ul></td>
+<td><ul><li>Dehn (1901), as cited in #96, #132; Debrunner, Arch. Math. 35 (1980) 583.</li>
+<li>Conway, Sloane 1997 &sect;1: the Voronoi graph (cells that touch), proposed but not studied there.</li></ul></td></tr>
+</table>
+
+<footer>
+<p><b>Sources:</b> papers #96, #102, #126, #127, #131, #132, #138 (v2) and their reference lists; Palomar registry; studies 2026-12-07-ice-heptahedra, 2026-12-08-clathrate, 2026-12-08-ice-rigidity, 2026-12-20-hagg-prior-art, 2026-12-21-hagg-all-atoms. Float = computed, not exact or published. Classical items not found with details in our sources are listed for checking, not cited here.</p>
+<p>Computation, proofs, verification and drafting with Claude (Anthropic).</p>
+</footer>
+</body>
+</html>
