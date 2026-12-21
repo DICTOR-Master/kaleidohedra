@@ -46,7 +46,7 @@ for nm in SOL:
     apexes = [('centre', np.zeros(3)), ('corner', V[0]), ('edge midpoint', V[list(E[0])].mean(0)), ('face centre', V[F[0][0]].mean(0))]
     for an, A in apexes:
         for f in F:
-            if abs(np.dot(f[1], A) + f[2]) < 1e-9: continue       # face contains the apex
+            if abs(np.dot(f[1], A - V[f[0][0]])) < 1e-5: continue       # face contains the apex
             for sn, tris in splits(V, f):
                 for t in tris: occ.setdefault(shape(A, t), set()).add((nm, an, sn))
 shared = {k: v for k, v in occ.items() if len({x[0] for x in v}) >= 2}

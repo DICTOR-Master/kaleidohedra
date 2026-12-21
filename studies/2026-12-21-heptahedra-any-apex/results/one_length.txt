@@ -1,0 +1,22 @@
+tetrahedron   apex centre         far faces buildable with one length: 0/4 
+tetrahedron   apex corner         far faces buildable with one length: 1/1 ALL
+tetrahedron   apex edge midpoint  far faces buildable with one length: 0/2 
+tetrahedron   apex face centre    far faces buildable with one length: 0/3 
+cube          apex centre         far faces buildable with one length: 0/6 
+cube          apex corner         far faces buildable with one length: 0/3 
+cube          apex edge midpoint  far faces buildable with one length: 0/4 
+cube          apex face centre    far faces buildable with one length: 0/5 
+octahedron    apex centre         far faces buildable with one length: 0/8 
+octahedron    apex corner         far faces buildable with one length: 0/4 
+octahedron    apex edge midpoint  far faces buildable with one length: 0/6 
+octahedron    apex face centre    far faces buildable with one length: 1/7 
+dodecahedron  apex centre         far faces buildable with one length: 0/12 
+dodecahedron  apex corner         far faces buildable with one length: 0/9 
+dodecahedron  apex edge midpoint  far faces buildable with one length: 0/10 
+dodecahedron  apex face centre    far faces buildable with one length: 0/11 
+icosahedron   apex centre         far faces buildable with one length: 0/20 
+icosahedron   apex corner         far faces buildable with one length: 0/15 
+icosahedron   apex edge midpoint  far faces buildable with one length: 0/18 
+icosahedron   apex face centre    far faces buildable with one length: 0/19 
+ONE-LENGTH SETS: [('tetrahedron', 'corner')]
+FINAL ok

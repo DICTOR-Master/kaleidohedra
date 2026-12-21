@@ -1,0 +1,11 @@
+tetrahedron   centre  ports  20 (10 lines)  distinct piece edge lengths  4  one bottle length: no
+tetrahedron   corner  ports  12 (6 lines)  distinct piece edge lengths  2  one bottle length: YES
+cube          centre  ports  26 (13 lines)  distinct piece edge lengths  7  one bottle length: no
+cube          corner  ports  26 (13 lines)  distinct piece edge lengths  9  one bottle length: no
+octahedron    centre  ports  18 (9 lines)  distinct piece edge lengths  4  one bottle length: no
+octahedron    corner  ports  14 (7 lines)  distinct piece edge lengths  4  one bottle length: no
+dodecahedron  centre  ports 122 (61 lines)  distinct piece edge lengths  8  one bottle length: no
+dodecahedron  corner  ports 122 (61 lines)  distinct piece edge lengths 16  one bottle length: no
+icosahedron   centre  ports  42 (21 lines)  distinct piece edge lengths  4  one bottle length: no
+icosahedron   corner  ports  32 (16 lines)  distinct piece edge lengths  6  one bottle length: no
+FINAL ok
