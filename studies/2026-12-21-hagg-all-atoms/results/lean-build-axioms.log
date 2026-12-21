@@ -1,0 +1,6 @@
+# lake env lean HaggAllAtoms.lean (Lean v4.35.0-rc2, Mathlib v4.35.0-rc2), 2026-12-21 UTC
+'HaggAllAtoms.atoms_fix_polytype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaggAllAtoms.control_no_sign_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit: 0
+# grep sorry|native_decide|axiom declarations:
+0
