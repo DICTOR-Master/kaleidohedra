@@ -1,0 +1,21 @@
+[
+	{
+		"number": 8253,
+		"data": "1,4,12,24,42,64,92,124,162,204,252,304,362,424,492,564,642,724,812,904,1002,1104,1212,1324,1442,1564,1692,1824,1962,2104,2252,
+null
+%N A403005 Coordination sequence for the atoms of the hexagonal layers of the 4H (ABAC) stacking of the tetrahedral (diamond-type) network.
+%C A403005 The network: close-packed bilayers stacked ABAC repeated, each atom bonded to the atom straight above or below it in its bilayer and to three atoms of the neighboring bilayer. The atoms of the A bilayers have the lonsdaleite sequence A008264. The closed walks (A002895) and closed non-backtracking walks (A400949) at these atoms are those of diamond, at every length (see the DICTO link, Theorem 1).
+%H A403005 DICTO, <a href="https://doi.org/10.5281/zenodo.24037664">Every Site Hears the Same: the Loop Equality Is a Theorem</a>, Zenodo (2026).
+%F A403005 Empirical: a(n) = 2*a(n-1) - a(n-2) + a(n-8) - 2*a(n-9) + a(n-10) for n >= 11.
+%e A403005 a(5) = 66, between diamond (64) and lonsdaleite (67).
+%Y A403005 Cf. A002895, A008253, A008264, A400949.
+%K A403005 nonn,easy
+%A A403005 _James Baker_, Nov 30 2026
+%N A401417 Coordination sequence for the cubic-layer atoms of the 6H (ABCACB) stacking of diamond that are bonded to the other cubic layer.
+%C A401417 In the 6H polytype of diamond (6H-SiC network, stacking ABCACB) each cubic bilayer lies next to one hexagonal bilayer. This is the coordination sequence of the cubic atoms whose three interlayer bonds go to the other cubic bilayer; the other cubic atoms of the same bilayer, bonded to the hexagonal bilayer, have the coordination sequence A403291.
+%H A401417 DICTO, <a href="https://doi.org/10.5281/zenodo.23730421">Spin Ice and Kagome Magnets on Every Stacking</a>, Zenodo (2026).
+%F A401417 Empirical g.f.: (1 + 2*x + 5*x^2 + 4*x^3 + 7*x^4 + 5*x^5 + 5*x^6 + 5*x^7 + 5*x^8 + 5*x^9 + 7*x^10 + 4*x^11 + 5*x^12 + 2*x^13 + x^14)/((1-x)^2*(1-x^12)).
+%e A401417 a(3) = 24 as in diamond, while the other cubic atoms of the same bilayer have a(3) = 25.
+%Y A401417 Cf. A002895, A008253, A008264, A400949, A403005, A403066, A403291.
+%K A401417 nonn,easy,new
+%A A401417 _James Baker_, Dec 07 2026

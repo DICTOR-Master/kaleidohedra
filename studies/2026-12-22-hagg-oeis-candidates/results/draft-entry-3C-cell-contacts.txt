@@ -1,0 +1,75 @@
+DRAFT OEIS ENTRY (22 Dec 2026, not submitted): cell-contact coordination sequence of cubic diamond (3C), from #138 Theorem 4.
+Wording rule (DICTO 22 Dec): every option is built from DICTO's own phrases, in his approved entries or in #138, with pure facts put in;
+the source of each phrase is given in [brackets] after the option. Sources: A403005 and A401417 as live on 22 Dec 2026; A403317, A403318
+from the phrasebook (fetched live 18 Dec); #138 = paper.html of The Hägg Sum. Fields marked DICTO: his choice / his to write.
+
+NAME (DICTO chooses)
+ 1  Coordination sequence for the atoms of the 3C (ABC) stacking of the tetrahedral (diamond-type) network, calling two atoms neighbors when their cells share a face.
+    ["Coordination sequence for the atoms of the ... stacking of the tetrahedral (diamond-type) network": A403005 %N; "call two atoms neighbours when their cells share a face": #138 Section 4, first sentence]
+ 2  Coordination sequence for the network of touching atomic cells (Voronoi cells) of diamond.
+    ["Coordination sequence for": A403005 / A401417 %N; "the network of touching atomic cells": #138 Introduction ("the network of touching atomic cells (Theorem 3)"); "(its Voronoi cell)": #138 Section 4; "of diamond": A401417 %N "stacking of diamond"]
+
+DATA (n = 0..41, 257 characters; proved terms, checked four ways, see README)
+1,16,66,156,286,456,666,916,1206,1536,1906,2316,2766,3256,3786,4356,4966,5616,6306,7036,7806,8616,9466,10356,11286,12256,13266,14316,15406,16536,17706,18916,20166,21456,22786,24156,25566,27016,28506,30036,31606,33216
+
+OFFSET
+0,2
+
+COMMENTS (DICTO chooses; one option, or lines from both)
+ 1  The network: close-packed bilayers stacked ABC repeated; give each atom its cell, the points nearer to it than to any other atom (its Voronoi cell), and call two atoms neighbors when their cells share a face. The neighbors of an atom in this sense are more than its four bonds: the six nearest atoms in the same layer, the vertical bond, the three slanted bonds, and three atoms of the bilayer above and three of the bilayer below, 16 faces (see the DICTO link, Theorem 3). The bonds alone give the diamond sequence A008253.
+    ["The network: close-packed bilayers stacked ABAC repeated": A403005 %C, ABAC -> ABC; "give each atom its cell, the points nearer to it than to any other atom (its Voronoi cell), and call two atoms neighbours when their cells share a face. The neighbours of an atom in this sense are more than its four bonds.": #138 Section 4; "the six nearest atoms in the same layer; the vertical bond; the three slanted bonds": #138 Theorem 3; "three on each side, 16 faces": #138 Figure 5; "(see the DICTO link, Theorem 1)": A403005 %C, Theorem 1 -> 3; "The atoms of the A bilayers have the lonsdaleite sequence A008264": A403005 %C, edited to the fact "the bonds alone give A008253" (#138 Section 6 "The bonds alone give A008253, which differs from n = 1")]
+ 2  The cell-contact rule gives these terms for every n (see the DICTO link, Theorem 4, proved in Lean for every stacking); for lonsdaleite the rule gives 1, 11, 41, 95, 173, ... . This is the stacking counterpart of the Voronoi graphs that Conway and Sloane proposed to study for lattices. Terms checked to n = 30 by three independent methods.
+    ["For cubic diamond the rule gives 1, 16, 66, 156, 286, …; for lonsdaleite 1, 11, 41, 95, 173, …": #138 Theorem 4 text; "proved in Lean (module CellContact ...) ... for every stacking": #138 Theorem 4 text ("Lean and data"); "the stacking counterpart of the Voronoi graphs that Conway and Sloane proposed to study for lattices": #138 Introduction; "Terms checked to n = 200 by two independent methods.": A403317 %C, facts put in: n = 30 (breadth-first search; the rule and Proposition 5 agree to n = 80) and three methods]
+
+REFERENCES (DICTO chooses; form of A401417 %D)
+ 1  J. H. Conway and N. J. A. Sloane, Low-dimensional lattices VII: coordination sequences, Proc. R. Soc. Lond. A 453 (1997), 2369-2389.
+ 2  (none: the works are links)
+
+LINKS (DICTO chooses one or both lines; form of A403005 %H and A403003 %H)
+ 1  DICTO, <a href="https://doi.org/10.5281/zenodo.25442871">The Hägg Sum: A Counting Rule for the Coordination Sequences of the Atoms and Their Cells in Every Stacking of Diamond</a>, Zenodo (2026), Theorems 3 and 4.
+ 2  DICTO, <a href="https://github.com/DICTOR-Master/diamond-stacking-rules-lean/tree/32580eb44f15558c24ef44241e18ff29603bba7c">The Hägg sum rule: Lean 4 proofs</a> (modules NeighbourRule, CellContact, CellContactLaw; Palomar PALOMAR-2026-12-20-000140), GitHub (2026).
+    [link text of line 2 = the Lean README title "the Hägg sum rule"; DICTO may prefer the repository name]
+
+FORMULA (NOT proved: give as Empirical, the form of A403005 %F / A401417 %F, or prove first; DICTO rule PROVE BEFORE POSTING)
+ 1  Empirical: a(n) = 20*n^2 - 10*n + 6 for n >= 1.
+ 2  Empirical g.f.: (1 + 13*x + 21*x^2 + 5*x^3)/(1 - x)^3.
+    [checked: equal to the proved terms for 1 <= n <= 80 here, 1 <= n <= 200 in the 18 Dec pilot]
+
+EXAMPLE (DICTO chooses)
+ 1  a(1) = 16: 6 in the same layer, the vertical bond, 3 slanted bonds and 6 c-contacts, three on each side, 16 faces.
+    [#138 Figure 5 caption, cubic diamond, verbatim]
+ 2  a(1) = 16, while lonsdaleite has a(1) = 11 and the bonds alone give 4.
+    ["a(3) = 25, while every other atom of 8H has a(3) = 24": A403318 %e; facts: lonsdaleite 11 (#138 Theorem 3 "cubic diamond 16, lonsdaleite 11"), bonds 4 (A008253)]
+
+PROGRAM (checked: prints the Data, results/program_check_2026-12-22.txt; DICTO must understand it, OEIS policy)
+(Python)
+def cellcontacts(N):
+    fcc = [(a, b, 0) for a in (2, -2) for b in (2, -2)]
+    fcc = list({p for (a, b, c) in fcc for p in ((a, b, c), (a, c, b), (c, a, b))})
+    bonds = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]
+    def nbrs(p):
+        s = 1 if p[0] % 2 == 0 else -1
+        return [tuple(p[i] + v[i] for i in range(3)) for v in fcc] + [tuple(p[i] + s * v[i] for i in range(3)) for v in bonds]
+    seen = {(0, 0, 0)}; shell = [(0, 0, 0)]; out = [1]
+    for _ in range(N):
+        new = []
+        for p in shell:
+            for q in nbrs(p):
+                if q not in seen: seen.add(q); new.append(q)
+        shell = new; out.append(len(new))
+    return out
+print(cellcontacts(41))
+    [What it does: diamond's atoms are the integer points with all coordinates even and sum = 0 mod 4, or all odd and sum = 1 mod 4;
+     each is joined to its 12 next-nearest atoms (the triangle faces of its cell) and its 4 bonded atoms (the hexagon faces);
+     a breadth-first search counts the atoms first reached at each step.]
+
+CROSSREFS (DICTO chooses)
+ 1  Cf. A008253 (diamond, bonds only), A008264, A008867, A403005.
+ 2  Cf. A008253, A008264, A008867, A403005, and the lonsdaleite entry if it is submitted.
+    [form of A403066 %Y "Cf. A008253 (diamond, 3C), A008264 (lonsdaleite, 2H), ..."; A008867 = the hexagon counts used by Theorem 4 (#138 credits)]
+
+KEYWORD
+nonn,easy    [as A403005 and A401417]
+
+AUTHOR
+_James Baker_, <date of submission>    [as A403005 / A401417 %A]
