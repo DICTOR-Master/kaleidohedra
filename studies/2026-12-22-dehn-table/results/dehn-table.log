@@ -1,0 +1,89 @@
+# Dehn invariants: D(P) = L_T (x) T + L_A (x) A + L_B (x) B  (T = arccos 1/3, A = arccos 1/sqrt5, B = canon beta)
+T          V=  4 E=  6 | L_T = 6   [regular tetrahedron, edge 1]
+O          V=  6 E= 12 | L_T = -12   [regular octahedron, edge 1]
+C          V=  8 E= 12 |   (zero)   [cube, edge 1]
+D          V= 20 E= 30 | L_A = -30   [regular dodecahedron, edge 1]
+I          V= 12 E= 30 | L_A = -30, L_B = -60   [regular icosahedron, edge 1]
+CO         V= 12 E= 24 | L_T = 12   [cuboctahedron, edge 1]
+RD         V= 14 E= 24 |   (zero)   [rhombic dodecahedron (cube of edge 1 + 6 pyramids)]
+pyr-T      V=  4 E=  6 | L_T = 3/2   [face pyramid of the tetrahedron (= Q of #47), edge 1]
+pyr-O      V=  4 E=  6 | L_T = -3/2   [face pyramid of the octahedron, edge 1]
+pyr-C      V=  5 E=  8 |   (zero)   [face pyramid of the cube, edge 1]
+pyr-D      V=  6 E= 10 | L_A = -5/2   [face pyramid of the dodecahedron, edge 1]
+pyr-I      V=  4 E=  6 | L_A = -3/2, L_B = -3   [face pyramid of the icosahedron (Cleo-Icos), edge 1]
+roof       V=  6 E=  9 | L_A = -5   [Euclid's roof of the dodecahedron of edge 1 (on the cube of edge phi)]
+cube-phi   V=  8 E= 12 |   (zero)   [cube of edge phi]
+Y          V= 10 E= 17 | L_A = -5   [Y = cube of edge phi + one roof (convex; computed directly)]
+P          V=  5 E=  8 | L_T = -6   [P = half octahedron, edge 1]
+O-L        V=  6 E= 12 | L_T = -9*sqrt(2) - 3*sqrt(10)   [octahedron of edge L = phi^2/sqrt2 (#47 icosahedron slab; #106 sphere-unit octahedron)]
+pyr-RD     V=  5 E=  8 |   (zero)   [square pyramid of the RD cell (base cube face, edge phi, height phi/2)]
+ct-phi     V=  4 E=  6 | L_T = -sqrt(9*sqrt(5) + 27)/2   [corner tetrahedron, legs phi (#106 skin of T)]
+ct-phi/2   V=  4 E=  6 | L_T = -sqrt(9*sqrt(5) + 27)/4   [corner tetrahedron, legs phi/2 (#106 skins of O, CO)]
+T-sk       V=  4 E=  6 | L_T = 6*sqrt(sqrt(5) + 3)   [tetrahedron of edge phi*sqrt2 (#106, inside its skin)]
+O-sk       V=  6 E= 12 | L_T = -6*sqrt(sqrt(5) + 3)   [octahedron of edge phi/sqrt2 (#106, inside its skin)]
+CO-sk      V= 12 E= 24 | L_T = 6*sqrt(sqrt(5) + 3)   [cuboctahedron of edge phi/sqrt2 (#106, inside its skin)]
+I-K        V= 12 E= 30 | L_A = 15 - 15*sqrt(5), L_B = 30 - 30*sqrt(5)   [Karma icosahedron, edge 1/phi]
+CLEO       V=  4 E=  6 | L_A = 3, L_B = -3/2 + 3*sqrt(5)/2   [CLEO (#22, Karma scale): icosahedron face + dodecahedron corner]
+pent-pyr   V=  6 E= 10 | L_A = -10, L_B = -15   [pentagonal pyramid of the Karma shell: dodecahedron face + icosahedron corner]
+AXE        V=  4 E=  6 | L_A = 1/2 + sqrt(5)/2, L_B = 6   [AXE (#22, Karma scale): a dodecahedron edge + the icosahedron edge across it]
+lib-ant    V=  6 E= 12 | L_A = 12, L_B = 24   [Antonius (#44), library frame]
+lib-og     V=102 E=180 | L_N1 = 360*sqrt(5) + 3240, L_N2 = -4560*sqrt(3) + 4560*sqrt(15)  !! 2 edge kinds not certified/new   [OG, library frame]
+lib-cog    V= 90 E=180 | L_A = -120, L_N1 = -120, L_N2 = -240*sqrt(3) + 240*sqrt(15)   [cut OG, library frame]
+lib-hc     V=  4 E=  6 | L_T = -3*sqrt(2) - sqrt(10), L_A = 10, L_B = 20   [half Admiral Cap, library frame (icosahedron of edge 4)]
+lib-to     V= 24 E= 36 |   (zero)   [truncated octahedron, library frame]
+lib-tt     V= 12 E= 18 | L_T = -12*sqrt(2)   [truncated tetrahedron, library frame]
+lib-ti     V= 60 E= 90 | L_A = 120   [truncated icosahedron, library frame]
+lib-td     V= 60 E= 90 | L_A = -60 + 60*sqrt(5), L_B = -120 + 120*sqrt(5)   [truncated dodecahedron, library frame]
+lib-tid    V=120 E=180 |   (zero)   [truncated icosidodecahedron, library frame]
+lib-id     V= 30 E= 60 | L_A = 240, L_B = 240   [icosidodecahedron, library frame]
+lib-tco    V= 48 E= 72 |   (zero)   [truncated cuboctahedron, library frame]
+lib-j63    V=  9 E= 15 | L_B = -60   [J63 (tridiminished icosahedron), library frame]
+angles outside span{pi,T,A,B} (numerical, added to the basis): [('N1', '-80/109 - 9*sqrt(5)/109', 2.7352547614903346), ('N2', '-9*sqrt(1766490554702370816 - 786046036302968832*sqrt(5))/1818238592 - 35*sqrt(5)*sqrt(1766490554702370816 - 786046036302968832*sqrt(5))/16364147328', 2.7262011046059667)]
+X          (composite) | L_A = 5
+S          (composite) | L_A = 30
+XR         (composite) | 
+A47        (composite) | L_T = -sqrt(3*sqrt(5) + 7), L_A = 5, L_B = 10
+Qp         (composite) | L_T = sqrt(27*sqrt(5) + 63)/4
+cap        (composite) | L_A = -15/4, L_T = sqrt(27*sqrt(5) + 63)/4
+octant     (composite) | L_T = sqrt(9*sqrt(5) + 27)/4
+PASS cube: D = 0
+PASS rhombic dodecahedron: D = 0
+PASS truncated octahedron: D = 0
+PASS octet: 2 D(T) + D(O) = 0 (same edge)
+PASS tetrahedron edge 1: D = 6 (x) T
+PASS octahedron edge 1: D = -12 (x) T
+PASS dodecahedron edge 1: D = -30 (x) A  (theta_D = pi - A)
+PASS Dehn Canon icosahedron: D(I, edge 1) = -30 (x) A - 60 (x) B  (canon: -120 A - 240 B at edge 4)
+PASS tetrahedron = 4 face pyramids
+PASS octahedron = 8 face pyramids
+PASS dodecahedron = 12 face pyramids
+PASS icosahedron = 20 face pyramids (Cleo-Icos)
+PASS octahedron = 2 P
+PASS Euclid: dodecahedron = cube(phi) + 6 roofs
+PASS Y computed directly = cube(phi) + roof
+PASS Admiral Caps: 6 A (two half caps each, library) = O_L - I at #47 scale
+PASS #106 skin of T: D = T(phi sqrt2) + 4 corner tetrahedra (phi) + 6 roofs
+PASS #106 skin of O: D = O(phi/sqrt2) + 8 octant pieces + 6 roofs
+PASS #106 skin of CO: D = CO(phi/sqrt2) + 8 corner tetrahedra (phi/2) + 6 roofs
+PASS #106 Karma skin: D = I(1/phi) + 12 pentagonal pyramids + 30 AXE + 20 CLEO
+PASS #106 sphere-unit I: D = I(1) + 6 Admiral Caps + 8 caps
+PASS RD cell = cube(phi) + 6 pyramids has D = 0 (RD of edge phi*sqrt3/2)
+PASS negative control: the dodecahedron alone is not zero
+PASS negative control: the icosahedron alone is not zero
+Karma shell volume check (float guard): 7.663118960625 vs dodecahedron 7.663118960625
+UNIT #47 dodecahedron slab (2x2 cubes of edge phi x 3 layers): D + S + 2X + 2Y: with bridges sum = 0;  Platonic solids alone: L_A = -30
+UNIT #47 octet slab, one layer (2s x 2s x s): 4 T + 4 P: with bridges sum = 0;  Platonic solids alone: L_T = 24
+UNIT #47 octet slab without O: same with every O cut into 2 P: with bridges sum = 0;  Platonic solids alone: L_T = 24
+UNIT #47 octet slab without T: 16 Q + 4 P (each T cut into 4 Q): with bridges sum = 0;  Platonic solids alone: 
+UNIT #47 icosahedron slab (one (111) layer of the octet of edge L): I + 6 A + 8 Q': with bridges sum = 0;  Platonic solids alone: L_A = -30, L_B = -60
+   icosahedron slab without its bridges A, Q': L_A = -30, L_B = -60
+UNIT #106 one world, mix D: per block 2x2x3 cells: with bridges 0; solids alone L_A = -60
+UNIT #106 one world, mix I: per block 2x2x3 cells: with bridges 0; solids alone L_A = 30 - 30*sqrt(5), L_B = 60 - 60*sqrt(5)
+UNIT #106 one world, mix C: per block 2x2x3 cells: with bridges 0; solids alone 0
+UNIT #106 one world, mix T: per block 2x2x3 cells: with bridges 0; solids alone L_T = 12*sqrt(sqrt(5) + 3)
+UNIT #106 one world, mix O: per block 2x2x3 cells: with bridges 0; solids alone L_T = -12*sqrt(sqrt(5) + 3)
+UNIT #106 one world, mix RD: per block 2x2x3 cells: with bridges 0; solids alone 0
+UNIT #106 one world, mix CO: per block 2x2x3 cells: with bridges 0; solids alone L_T = 12*sqrt(sqrt(5) + 3)
+UNIT #106 one world, mix D+I+C+T+O+RD+CO: per block 14x14x3 cells: with bridges 0; solids alone L_T = 84*sqrt(sqrt(5) + 3), L_A = -210*sqrt(5) - 210, L_B = 420 - 420*sqrt(5)
+#106 one world: all 127 mixes, Dehn sum per block zero with the bridges: True; solids alone have a nonzero A/B part exactly when D or I is in the mix: True
+FINAL ok

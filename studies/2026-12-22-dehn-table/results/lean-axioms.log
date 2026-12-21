@@ -1,0 +1,7 @@
+'DehnTable.unit_without_bridges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.bridges_alphaPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.alphaPart_dod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.alphaPart_ico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.octet_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.cube_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.dod_alphaPart_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

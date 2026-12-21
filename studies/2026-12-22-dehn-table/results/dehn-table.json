@@ -1,0 +1,378 @@
+{
+ "table": {
+  "T": {
+   "T": "6"
+  },
+  "O": {
+   "T": "-12"
+  },
+  "C": {},
+  "D": {
+   "A": "-30"
+  },
+  "I": {
+   "A": "-30",
+   "B": "-60"
+  },
+  "CO": {
+   "T": "12"
+  },
+  "RD": {},
+  "pyr-T": {
+   "T": "3/2"
+  },
+  "pyr-O": {
+   "T": "-3/2"
+  },
+  "pyr-C": {},
+  "pyr-D": {
+   "A": "-5/2"
+  },
+  "pyr-I": {
+   "A": "-3/2",
+   "B": "-3"
+  },
+  "roof": {
+   "A": "-5"
+  },
+  "cube-phi": {},
+  "Y": {
+   "A": "-5"
+  },
+  "P": {
+   "T": "-6"
+  },
+  "O-L": {
+   "T": "-9*sqrt(2) - 3*sqrt(10)"
+  },
+  "pyr-RD": {},
+  "ct-phi": {
+   "T": "-sqrt(9*sqrt(5) + 27)/2"
+  },
+  "ct-phi/2": {
+   "T": "-sqrt(9*sqrt(5) + 27)/4"
+  },
+  "T-sk": {
+   "T": "6*sqrt(sqrt(5) + 3)"
+  },
+  "O-sk": {
+   "T": "-6*sqrt(sqrt(5) + 3)"
+  },
+  "CO-sk": {
+   "T": "6*sqrt(sqrt(5) + 3)"
+  },
+  "I-K": {
+   "A": "15 - 15*sqrt(5)",
+   "B": "30 - 30*sqrt(5)"
+  },
+  "CLEO": {
+   "A": "3",
+   "B": "-3/2 + 3*sqrt(5)/2"
+  },
+  "pent-pyr": {
+   "A": "-10",
+   "B": "-15"
+  },
+  "AXE": {
+   "A": "1/2 + sqrt(5)/2",
+   "B": "6"
+  },
+  "lib-ant": {
+   "A": "12",
+   "B": "24"
+  },
+  "lib-og": {
+   "N1": "360*sqrt(5) + 3240",
+   "N2": "-4560*sqrt(3) + 4560*sqrt(15)"
+  },
+  "lib-cog": {
+   "A": "-120",
+   "N1": "-120",
+   "N2": "-240*sqrt(3) + 240*sqrt(15)"
+  },
+  "lib-hc": {
+   "T": "-3*sqrt(2) - sqrt(10)",
+   "A": "10",
+   "B": "20"
+  },
+  "lib-to": {
+   "T": "0"
+  },
+  "lib-tt": {
+   "T": "-12*sqrt(2)"
+  },
+  "lib-ti": {
+   "A": "120",
+   "B": "0"
+  },
+  "lib-td": {
+   "A": "-60 + 60*sqrt(5)",
+   "B": "-120 + 120*sqrt(5)"
+  },
+  "lib-tid": {
+   "A": "0",
+   "B": "0"
+  },
+  "lib-id": {
+   "A": "240",
+   "B": "240"
+  },
+  "lib-tco": {
+   "T": "0"
+  },
+  "lib-j63": {
+   "A": "0",
+   "B": "-60"
+  },
+  "X": {
+   "A": "5"
+  },
+  "S": {
+   "A": "30"
+  },
+  "XR": {},
+  "A": {
+   "T": "-6*sqrt(2) - 2*sqrt(10)",
+   "A": "20",
+   "B": "40"
+  },
+  "A47": {
+   "T": "-sqrt(3*sqrt(5) + 7)",
+   "A": "5",
+   "B": "10"
+  },
+  "Q": {
+   "T": "3/2"
+  },
+  "Qp": {
+   "T": "sqrt(27*sqrt(5) + 63)/4"
+  },
+  "cap": {
+   "A": "-15/4",
+   "T": "sqrt(27*sqrt(5) + 63)/4"
+  },
+  "octant": {
+   "T": "sqrt(9*sqrt(5) + 27)/4"
+  },
+  "RDcell": {}
+ },
+ "desc": {
+  "T": "regular tetrahedron, edge 1",
+  "O": "regular octahedron, edge 1",
+  "C": "cube, edge 1",
+  "D": "regular dodecahedron, edge 1",
+  "I": "regular icosahedron, edge 1",
+  "CO": "cuboctahedron, edge 1",
+  "RD": "rhombic dodecahedron (cube of edge 1 + 6 pyramids)",
+  "pyr-T": "face pyramid of the tetrahedron (= Q of #47), edge 1",
+  "pyr-O": "face pyramid of the octahedron, edge 1",
+  "pyr-C": "face pyramid of the cube, edge 1",
+  "pyr-D": "face pyramid of the dodecahedron, edge 1",
+  "pyr-I": "face pyramid of the icosahedron (Cleo-Icos), edge 1",
+  "roof": "Euclid's roof of the dodecahedron of edge 1 (on the cube of edge phi)",
+  "cube-phi": "cube of edge phi",
+  "Y": "Y = cube of edge phi + one roof (convex; computed directly)",
+  "P": "P = half octahedron, edge 1",
+  "O-L": "octahedron of edge L = phi^2/sqrt2 (#47 icosahedron slab; #106 sphere-unit octahedron)",
+  "pyr-RD": "square pyramid of the RD cell (base cube face, edge phi, height phi/2)",
+  "ct-phi": "corner tetrahedron, legs phi (#106 skin of T)",
+  "ct-phi/2": "corner tetrahedron, legs phi/2 (#106 skins of O, CO)",
+  "T-sk": "tetrahedron of edge phi*sqrt2 (#106, inside its skin)",
+  "O-sk": "octahedron of edge phi/sqrt2 (#106, inside its skin)",
+  "CO-sk": "cuboctahedron of edge phi/sqrt2 (#106, inside its skin)",
+  "I-K": "Karma icosahedron, edge 1/phi",
+  "CLEO": "CLEO (#22, Karma scale): icosahedron face + dodecahedron corner",
+  "pent-pyr": "pentagonal pyramid of the Karma shell: dodecahedron face + icosahedron corner",
+  "AXE": "AXE (#22, Karma scale): a dodecahedron edge + the icosahedron edge across it",
+  "lib-ant": "Antonius (#44), library frame",
+  "lib-og": "OG, library frame",
+  "lib-cog": "cut OG, library frame",
+  "lib-hc": "half Admiral Cap, library frame (icosahedron of edge 4)",
+  "lib-to": "truncated octahedron, library frame",
+  "lib-tt": "truncated tetrahedron, library frame",
+  "lib-ti": "truncated icosahedron, library frame",
+  "lib-td": "truncated dodecahedron, library frame",
+  "lib-tid": "truncated icosidodecahedron, library frame",
+  "lib-id": "icosidodecahedron, library frame",
+  "lib-tco": "truncated cuboctahedron, library frame",
+  "lib-j63": "J63 (tridiminished icosahedron), library frame"
+ },
+ "new_angles": [
+  [
+   "N1",
+   "-80/109 - 9*sqrt(5)/109",
+   2.7352547614903346
+  ],
+  [
+   "N2",
+   "-9*sqrt(1766490554702370816 - 786046036302968832*sqrt(5))/1818238592 - 35*sqrt(5)*sqrt(1766490554702370816 - 786046036302968832*sqrt(5))/16364147328",
+   2.7262011046059667
+  ]
+ ],
+ "controls": [
+  [
+   "cube: D = 0",
+   true
+  ],
+  [
+   "rhombic dodecahedron: D = 0",
+   true
+  ],
+  [
+   "truncated octahedron: D = 0",
+   true
+  ],
+  [
+   "octet: 2 D(T) + D(O) = 0 (same edge)",
+   true
+  ],
+  [
+   "tetrahedron edge 1: D = 6 (x) T",
+   true
+  ],
+  [
+   "octahedron edge 1: D = -12 (x) T",
+   true
+  ],
+  [
+   "dodecahedron edge 1: D = -30 (x) A  (theta_D = pi - A)",
+   true
+  ],
+  [
+   "Dehn Canon icosahedron: D(I, edge 1) = -30 (x) A - 60 (x) B  (canon: -120 A - 240 B at edge 4)",
+   true
+  ],
+  [
+   "tetrahedron = 4 face pyramids",
+   true
+  ],
+  [
+   "octahedron = 8 face pyramids",
+   true
+  ],
+  [
+   "dodecahedron = 12 face pyramids",
+   true
+  ],
+  [
+   "icosahedron = 20 face pyramids (Cleo-Icos)",
+   true
+  ],
+  [
+   "octahedron = 2 P",
+   true
+  ],
+  [
+   "Euclid: dodecahedron = cube(phi) + 6 roofs",
+   true
+  ],
+  [
+   "Y computed directly = cube(phi) + roof",
+   true
+  ],
+  [
+   "Admiral Caps: 6 A (two half caps each, library) = O_L - I at #47 scale",
+   true
+  ],
+  [
+   "#106 skin of T: D = T(phi sqrt2) + 4 corner tetrahedra (phi) + 6 roofs",
+   true
+  ],
+  [
+   "#106 skin of O: D = O(phi/sqrt2) + 8 octant pieces + 6 roofs",
+   true
+  ],
+  [
+   "#106 skin of CO: D = CO(phi/sqrt2) + 8 corner tetrahedra (phi/2) + 6 roofs",
+   true
+  ],
+  [
+   "#106 Karma skin: D = I(1/phi) + 12 pentagonal pyramids + 30 AXE + 20 CLEO",
+   true
+  ],
+  [
+   "#106 sphere-unit I: D = I(1) + 6 Admiral Caps + 8 caps",
+   true
+  ],
+  [
+   "RD cell = cube(phi) + 6 pyramids has D = 0 (RD of edge phi*sqrt3/2)",
+   true
+  ],
+  [
+   "negative control: the dodecahedron alone is not zero",
+   true
+  ],
+  [
+   "negative control: the icosahedron alone is not zero",
+   true
+  ],
+  [
+   "Karma volume guard",
+   true
+  ],
+  [
+   "#106 all 127 blocks zero",
+   true
+  ],
+  [
+   "#106 solids alone: A/B part nonzero iff D or I",
+   true
+  ],
+  [
+   "#47 dodecahedron slab (2x2 cubes of edge phi x 3 layers): D + S + 2X + 2Y",
+   true
+  ],
+  [
+   "#47 octet slab, one layer (2s x 2s x s): 4 T + 4 P",
+   true
+  ],
+  [
+   "#47 octet slab without O: same with every O cut into 2 P",
+   true
+  ],
+  [
+   "#47 octet slab without T: 16 Q + 4 P (each T cut into 4 Q)",
+   true
+  ],
+  [
+   "#47 icosahedron slab (one (111) layer of the octet of edge L): I + 6 A + 8 Q'",
+   true
+  ]
+ ],
+ "units": [
+  [
+   "#47 dodecahedron slab (2x2 cubes of edge phi x 3 layers): D + S + 2X + 2Y",
+   true,
+   {
+    "A": "-30"
+   }
+  ],
+  [
+   "#47 octet slab, one layer (2s x 2s x s): 4 T + 4 P",
+   true,
+   {
+    "T": "24"
+   }
+  ],
+  [
+   "#47 octet slab without O: same with every O cut into 2 P",
+   true,
+   {
+    "T": "24"
+   }
+  ],
+  [
+   "#47 octet slab without T: 16 Q + 4 P (each T cut into 4 Q)",
+   true,
+   {}
+  ],
+  [
+   "#47 icosahedron slab (one (111) layer of the octet of edge L): I + 6 A + 8 Q'",
+   true,
+   {
+    "A": "-30",
+    "B": "-60"
+   }
+  ]
+ ]
+}
