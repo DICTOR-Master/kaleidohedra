@@ -30,3 +30,5 @@ Status of results (21 Dec 2026):
 Order: (1) Lean for Platonic finishes; (2) Catalan terms + checks + OEIS search; (3) draft (obvious-next-questions check first); (4) reading folder (UNFINISHED- if any open item); (5) read ok -> release, then Palomar entry submission, then OEIS worksheets (one entry at a time, complete).
 
 Not in this paper: corner/edge/face apex variants (balance paper), bottle lengths, the film (rebuilt from the proved terms).
+
+LEAN AND PALOMAR (DICTO 21 Dec: "and that would be lean and palomar"): the whole counts paper is a unified blueprint release — every count it states is proved in Lean (formulas for every n where possible; exact terms otherwise, labelled), and it gets ONE Palomar entry covering the angle sequences and the gnomon counts (the heptahedra-angle-shells-lean entry grows into it; rename on DICTO's choice when drafting). Paper and Lean released together; the entry is submitted after the paper's DOI exists.
