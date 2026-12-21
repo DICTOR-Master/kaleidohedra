@@ -32,3 +32,9 @@ Order: (1) Lean for Platonic finishes; (2) Catalan terms + checks + OEIS search;
 Not in this paper: corner/edge/face apex variants (balance paper), bottle lengths, the film (rebuilt from the proved terms).
 
 LEAN AND PALOMAR (DICTO 21 Dec: "and that would be lean and palomar"): the whole counts paper is a unified blueprint release — every count it states is proved in Lean (formulas for every n where possible; exact terms otherwise, labelled), and it gets ONE Palomar entry covering the angle sequences and the gnomon counts (the heptahedra-angle-shells-lean entry grows into it; rename on DICTO's choice when drafting). Paper and Lean released together; the entry is submitted after the paper's DOI exists.
+
+## Euler (DICTO 22 Dec 2026)
+Use the built Euler proof (Michal Wallace's eulers-gem, main proof; Kim Morrison's euler-polyhedron, final layers; Apache-2.0;
+studies/2026-12-21-euler-build: standard axioms) for the face, edge and corner counts of the Platonic, Catalan and
+(later) Archimedean bodies in this paper, credited in full. Shares the bridge built for #126's PlatonicTypes
+(faces with p edges, corners meeting q faces, each edge on two faces, from the convex-hull face sets).
