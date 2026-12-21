@@ -39,3 +39,9 @@ In both cases the choice uses the data alone, and the chosen component gives the
 sequences (not even their multiplicities) fixes the polytype up to shift, turning over and changing every sign, whatever
 the period. This explains the search (no collisions to period 23) and settles the comparison across periods.
 Status: PROVED IN LEAN 22 Dec 2026 (lean/HaggAllAtoms.lean, theorem atoms_fix_polytype; standard axioms only; control control_no_sign_change shows the sign change cannot be dropped). Awaits DICTO's read.
+
+## Palomar entry version 2 (22 Dec 2026)
+Added to DICTOR-Master/diamond-stacking-rules-lean (PALOMAR-2026-12-20-000140) as module HaggAllAtoms; compared theorems now 15
+(+ atoms_fix_polytype, control_no_sign_change). Commit 32580eb44f15558c24ef44241e18ff29603bba7c. Local comparator (job haggv2cmp):
+con-ron (21592 declarations), NanoDa and Lean kernel accept, FINAL ok. Official gate (job haggatoms0v2, request_id haggatoms0v2):
+status pass, stage complete, con-ron 21596 declarations and NanoDa accepted, peak 11.72 GiB, FINAL ok. Not submitted; DICTO submits.
