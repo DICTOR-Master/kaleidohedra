@@ -38,7 +38,7 @@ def setup(nm):
     i0 = int(np.lexsort(-Vf.T[::-1])[0]); A0f = Vf[i0]; A0 = V[i0]; kind = os.environ.get('APEX', 'corner')
     if kind == 'edge':      # midpoint of an edge at that corner (nearest other corner)
         dd = np.linalg.norm(Vf - A0f, axis=1); dd[i0] = 1e18; j0 = int(dd.argmin())
-        A0 = tuple((F(a[0] + b[0]) / 2, F(a[1] + b[1]) / 2) for a, b in zip(V[i0], V[j0])); A0f = (Vf[i0] + Vf[j0]) / 2
+        from fractions import Fraction as Fr; A0 = tuple((Fr(a[0] + b[0]) / 2, Fr(a[1] + b[1]) / 2) for a, b in zip(V[i0], V[j0])); A0f = (Vf[i0] + Vf[j0]) / 2
     elif kind == 'face':    # centre of a face at that corner: the apex of #126's cone with that corner nearest
         from scipy.spatial import ConvexHull
         h = ConvexHull(Vf); eqs = {}
