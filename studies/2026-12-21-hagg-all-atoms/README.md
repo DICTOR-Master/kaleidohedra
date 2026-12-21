@@ -38,4 +38,4 @@ exists. So: pick any component that never returns to 0.
 In both cases the choice uses the data alone, and the chosen component gives the word. Hence the set of all atoms'
 sequences (not even their multiplicities) fixes the polytype up to shift, turning over and changing every sign, whatever
 the period. This explains the search (no collisions to period 23) and settles the comparison across periods.
-Status: pen-and-paper draft; to be checked by DICTO and formalised in Lean (finite words over ℤ, decidable steps).
+Status: PROVED IN LEAN 22 Dec 2026 (lean/HaggAllAtoms.lean, theorem atoms_fix_polytype; standard axioms only; control control_no_sign_change shows the sign change cannot be dropped). Awaits DICTO's read.
