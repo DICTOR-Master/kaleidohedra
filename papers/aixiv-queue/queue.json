@@ -1249,5 +1249,6 @@
    "date": "2026-12-15 09:30"
   }
  ],
- "PAUSED": "lifted 2026-11-25 (DICTO: 'start', Lean papers first); restart confirmed 26 Nov ('lean verified first was plan')"
+ "PAUSED": "lifted 2026-11-25 (DICTO: 'start', Lean papers first); restart confirmed 26 Nov ('lean verified first was plan')",
+ "rule_palomar_only": "DICTO 21 Dec 2026 (a): from 22 Dec the daily run posts only papers with a registered Palomar entry, in the released version naming the ID (entry field 'palomar'); otherwise it skips the day. The papers already posted stay; a posted paper's new Palomar version may be posted as an update."
 }

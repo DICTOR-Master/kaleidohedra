@@ -8,6 +8,11 @@ def alert(msg):
 if os.path.exists(A): print('open aiXiv alert; not posting until it is cleared'); sys.exit(0)
 q = json.load(open(f'{here}/queue.json'))
 c = [e for e in q['queue'] if e['status'] == 'queued' and e['n'] not in q['held'] and not e.get('note')]
+# PALOMAR ONLY (DICTO 21 Dec 2026, decision a): post only papers with a registered Palomar entry, in the released version that
+# names the ID. An entry is eligible only when it carries 'palomar' (the ID, set after checking the released version names it).
+# No eligible paper = skip the day (not a failure).
+c = [e for e in c if str(e.get('palomar', '')).startswith('PALOMAR-')]
+if not c: open(f'{here}/daily.log', 'a').write(time.strftime('== %Y-%m-%d %H:%M\n') + 'no Palomar-ready paper today (rule 21 Dec): skipped\n'); print('no Palomar-ready paper today: skipped'); sys.exit(0)
 c.sort(key=lambda e: e.get('tier') != 'lean')
 if not c: print('queue empty'); sys.exit(0)
 e = c[0]
