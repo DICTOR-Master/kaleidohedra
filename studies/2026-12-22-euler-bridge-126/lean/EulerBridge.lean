@@ -14,6 +14,7 @@ PlatonicTypes file (#126). Classical (Euclid XIII; Euler, Schläfli). With Claud
 -/
 import EulerPolyhedron
 import EulersGem.PlatonicOfEuler
+import EdgeTwoFaces
 import Mathlib.Tactic
 
 namespace EulerBridge
@@ -94,6 +95,52 @@ theorem platonic_types_of_polytope {p : Set (EuclideanSpace ℝ (Fin 3))} {a b :
   exact platonic_types a b _ _ _ ha hb heuler
     (by rw [mul_comm a, mul_comm 2]; exact hF) (by rw [mul_comm b, mul_comm 2]; exact hV)
 
+/-- **The five Platonic types for actual convex polyhedra, with no incidence assumption
+beyond regularity.** As `platonic_types_of_polytope`, but "every edge lies in exactly two
+2-faces" is now proved (`ncard_faces_of_edge`), and `3 ≤ a`, `3 ≤ b` are derived: from
+double counting and Euler, with "at least four vertices" (`four_le_vertices`) and "not exactly
+two 2-faces" (`no_two_faces_regular`). The only hypotheses: `p` is a convex polytope of
+affine dimension 3, every 2-face has exactly `a` edges, every vertex lies in exactly `b`
+edges. -/
+theorem platonic_types_of_polytope' {p : Set (EuclideanSpace ℝ (Fin 3))} {a b : ℕ}
+    (hp : IsPolytope p) (hdim : affDim p = 3)
+    (hface_edges : ∀ f ∈ facesOfDim p 2, {e ∈ facesOfDim p 1 | e ⊆ f}.ncard = a)
+    (hvert_edges : ∀ v ∈ facesOfDim p 0, {e ∈ facesOfDim p 1 | v ⊆ e}.ncard = b) :
+    (a, b, (facesOfDim p 0).ncard, (facesOfDim p 1).ncard, (facesOfDim p 2).ncard) ∈
+      [(3, 3, 4, 6, 4), (3, 4, 6, 12, 8), (4, 3, 8, 12, 6), (3, 5, 12, 30, 20), (5, 3, 20, 30, 12)] := by
+  have hedge_faces : ∀ e ∈ facesOfDim p 1, {f ∈ facesOfDim p 2 | e ⊆ f}.ncard = 2 :=
+    fun e he => ncard_faces_of_edge hp hdim he
+  have hfin0 : (facesOfDim p 0).Finite := facesOfDim_finite_of_isPolytope hp 0
+  have hfin1 : (facesOfDim p 1).Finite := facesOfDim_finite_of_isPolytope hp 1
+  have hfin2 : (facesOfDim p 2).Finite := facesOfDim_finite_of_isPolytope hp 2
+  have hedge_verts : ∀ e ∈ facesOfDim p 1, {v ∈ facesOfDim p 0 | v ⊆ e}.ncard = 2 :=
+    fun e he => ncard_vertices_of_edge hp he.1 he.2
+  have hF := ncard_mul_eq_ncard_mul (fun f e : Set (EuclideanSpace ℝ (Fin 3)) => e ⊆ f)
+    hfin2 hfin1 hface_edges hedge_faces
+  have hV := ncard_mul_eq_ncard_mul (fun v e : Set (EuclideanSpace ℝ (Fin 3)) => v ⊆ e)
+    hfin0 hfin1 hvert_edges hedge_verts
+  have heuler : ((facesOfDim p 0).ncard : ℤ) - (facesOfDim p 1).ncard
+      + (facesOfDim p 2).ncard = 2 := EulerPolyhedron.euler_polyhedron hp hdim
+  have hV4 := four_le_vertices hp hdim
+  have hb3 : 3 ≤ b := by
+    by_contra hlt
+    rw [not_le] at hlt
+    interval_cases b
+    · omega
+    · have hF0 : (facesOfDim p 2).ncard = 0 := by omega
+      rw [hF0, zero_mul] at hF
+      omega
+    · exact no_two_faces_regular hp hdim (by norm_num) hvert_edges (by omega)
+  have ha3 : 3 ≤ a := by
+    by_contra hlt
+    rw [not_le] at hlt
+    interval_cases a
+    · have h0 : (facesOfDim p 0).ncard * b = 0 := by omega
+      rcases Nat.mul_eq_zero.mp h0 with h | h <;> omega
+    · omega
+    · omega
+  exact platonic_types_of_polytope hp hdim ha3 hb3 hface_edges hedge_faces hvert_edges
+
 /-- The pair form asked for: `(a, b)` is one of the five Schläfli pairs. -/
 theorem schlafli_pair_of_polytope {p : Set (EuclideanSpace ℝ (Fin 3))} {a b : ℕ}
     (hp : IsPolytope p) (hdim : affDim p = 3) (ha : 3 ≤ a) (hb : 3 ≤ b)
@@ -118,6 +165,7 @@ theorem no_four_four_polytope {p : Set (EuclideanSpace ℝ (Fin 3))}
 end EulerBridge
 
 #print axioms EulerBridge.platonic_types_of_polytope
+#print axioms EulerBridge.platonic_types_of_polytope'
 #print axioms EulerBridge.schlafli_pair_of_polytope
 #print axioms EulerBridge.no_four_four_polytope
 #print axioms EulerBridge.no_four_four

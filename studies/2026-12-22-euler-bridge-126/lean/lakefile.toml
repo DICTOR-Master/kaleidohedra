@@ -7,3 +7,6 @@ path = "../euler-ext/euler-polyhedron"
 
 [[lean_lib]]
 name = "EulerBridge"
+
+[[lean_lib]]
+name = "EdgeTwoFaces"

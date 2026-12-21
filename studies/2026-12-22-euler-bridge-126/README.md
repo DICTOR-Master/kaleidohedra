@@ -30,13 +30,45 @@ vertex lies in exactly `b` edges, and `3 ≤ a`, `3 ≤ b`, then
 
 Euler is no longer an assumption. "Every edge has exactly two vertices" and finiteness are proved.
 
-**Remaining hypotheses** (purely combinatorial, true for every convex polyhedron, not proved
-here):
-1. `hedge_faces`: every edge lies in exactly two 2-faces (the diamond property). Not in
-   eulers-gem or euler-polyhedron (Wallace's file lists it as assumed); proving it needs face-lattice
-   theory (faces of faces, the quotient at an edge) that these libraries do not yet have.
-2. `3 ≤ a`, `3 ≤ b`: every 2-face has at least three edges, every vertex at least three edges.
-   Needed: the counting alone admits degenerate solutions (e.g. a = 2, V = 2, F = E).
+**Update (22 Dec 2026): the remaining hypotheses are now proved** (`lean/EdgeTwoFaces.lean`,
+new theorem `platonic_types_of_polytope'` in `lean/EulerBridge.lean`; the old theorem is kept).
+
+`platonic_types_of_polytope'`: for `p` with `IsPolytope p` and `affDim p = 3`, if every 2-face
+contains exactly `a` edges and every vertex lies in exactly `b` edges, then (a, b, V, E, F) is
+one of the five Platonic types. No other hypothesis: the diamond property and `3 ≤ a`, `3 ≤ b`
+are no longer assumed.
+
+1. `ncard_faces_of_edge`: every edge of a 3-dimensional convex polytope lies in exactly two
+   2-faces. Proof: take the midpoint `x` of the edge and the tangent cone `K` at `x` (the
+   inequalities of a finite halfspace presentation that are tight at `x`). The maps
+   `G ↦ {y ∈ p | y − x ∈ G}` and `g ↦ conicHull (g − x)` match the faces of `K` with the faces
+   of `p` through the edge, keeping dimension. Every nonempty face of `K` contains the line of
+   the edge, so `K` has no 0-face, one 1-face and one 3-face; the Euler relation for polyhedral
+   cones (Σ (−1)^dim = 0) leaves exactly two 2-faces.
+2. `3 ≤ a`, `3 ≤ b` are derived from double counting, Euler and two geometric facts:
+   `four_le_vertices` (a 3-polytope has at least four vertices: it is the hull of its extreme
+   points, Krein–Milman, and three points span at most a plane) and `no_two_faces_regular` (if
+   every vertex lies in an edge, there are not exactly two 2-faces: both would contain every
+   edge, hence every vertex, hence the whole polytope). The cases a ≤ 2 or b ≤ 2 then
+   contradict V − E + F = 2, aF = 2E, bV = 2E. (These are not proved as standalone statements
+   "every 2-face has at least three edges" / "every vertex at least three edges"; under the
+   regularity hypotheses they follow.)
+
+Further credit for the update: Wallace's `faceEulerSum_polyhedral_cone_diff_zero` (the Euler
+relation for polyhedral cones, after Paulson's `Euler_polyhedral_cone`), `conicHull`,
+`faces_dim_eq_finrank_eq_singleton`, `affDim_image_affine`, `isConic_of_isFaceOf`,
+`eq_singleton_of_affDim_eq_zero`, `interior_closedHalfspace`, face finiteness; Morrison's
+`IsPolytope.isPolyhedron` (finite halfspace presentation of a finite convex hull); Mathlib's
+Krein–Milman theorem. Ours: the tangent-cone face correspondence and the counting.
+
+**Axioms of the update** (`results/edge-build.log`): `ncard_faces_of_edge`, `four_le_vertices`,
+`no_two_faces_regular`, `platonic_types_of_polytope'` depend on `[propext, Classical.choice,
+Quot.sound]` only; `results/edge-scan.log`: 0 matches for `sorry`, `native_decide`, `admit`,
+`axiom`. No control was run for the update.
+
+**Earlier remaining hypotheses** (of `platonic_types_of_polytope`, now discharged above):
+1. `hedge_faces`: every edge lies in exactly two 2-faces (the diamond property).
+2. `3 ≤ a`, `3 ≤ b`: the counting alone admits degenerate solutions (e.g. a = 2, V = 2, F = E).
 
 **Axioms** (`results/build.log`): all four theorems depend on `[propext, Classical.choice,
 Quot.sound]` only. No `sorry`, `native_decide`, `admit` or `axiom` (`results/scan.log`: 0 matches).

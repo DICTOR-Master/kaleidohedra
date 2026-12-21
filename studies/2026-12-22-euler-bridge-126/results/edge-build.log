@@ -1,0 +1,117 @@
+⚠ [2454/2731] Replayed EulersGem.Embed
+warning: EulersGem/Embed.lean:129:17: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [add_neg_cancel, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:129:28: This simp argument is unused:
+  add_neg_cancel
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [add_assoc, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:129:44: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [add_assoc, add_neg_cancel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:131:17: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [add_neg_cancel, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:131:28: This simp argument is unused:
+  add_neg_cancel
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [add_assoc, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:131:44: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [add_assoc, add_neg_cancel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:253:37: This simp argument is unused:
+  neg_le_neg_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inner_neg_left, h1, le_refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:276:23: This simp argument is unused:
+  inner_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [heightVec]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:288:12: This simp argument is unused:
+  inner_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:379:25: This simp argument is unused:
+  inner_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [heightVec, inner_sub_left, inner_smul_left, inner_neg_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:403:21: This simp argument is unused:
+  inner_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [heightVec, inner_neg_left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: EulersGem/Embed.lean:499:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [heq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ℹ [3202/3205] Replayed EdgeTwoFaces
+info: EdgeTwoFaces.lean:520:0: 'EulerBridge.ncard_faces_of_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EdgeTwoFaces.lean:521:0: 'EulerBridge.four_le_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EdgeTwoFaces.lean:522:0: 'EulerBridge.no_two_faces_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3204/3205] Replayed EulerBridge
+warning: EulerBridge.lean:39:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: EulerBridge.lean:47:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: EulerBridge.lean:52:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: EulerBridge.lean:167:0: 'EulerBridge.platonic_types_of_polytope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EulerBridge.lean:168:0: 'EulerBridge.platonic_types_of_polytope'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EulerBridge.lean:169:0: 'EulerBridge.schlafli_pair_of_polytope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EulerBridge.lean:170:0: 'EulerBridge.no_four_four_polytope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EulerBridge.lean:171:0: 'EulerBridge.no_four_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3205 jobs).
+exit 0
