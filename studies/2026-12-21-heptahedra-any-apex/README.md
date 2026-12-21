@@ -9,3 +9,5 @@ SHARED SHAPES (scripts/shared_shapes.py, results/shared_shapes.txt; float screen
 ONE BOTTLE LENGTH (DICTO 21 Dec: "platonic should only ever have one bottle length"; scripts/one_length.py, node_table.py; results/): a set needs one bottle size iff every cone edge is a rational multiple of the solid's edge. Among apex = centre, corner, edge midpoint, face centre (all listed splits), the ONLY such set is the tetrahedron's corner variant (12 ports, the RD node A; piece edges 1 and 2 units). Node needs of the others (centre / corner, #126 split): tetrahedron 20 ports, 4 lengths / -; cube 26, 7 / 26, 9; octahedron 18, 4 / 14, 4; dodecahedron 122, 8 / 122, 16; icosahedron 42, 4 / 32, 6.
 
 RENDERS: scripts/render_corner.py (body; body + whole shell 1; element colours, turned pieces darker, apex corner marked). Pieces per whole shell n = (n+1)^2 N, N = cones: corner D 45, I 15, C 12, T 1, O 4 (centre: 60, 20, 24, 4, 8).
+
+KINDS (scripts/kinds.py, results/kinds.txt; float screen): kinds of heptahedron per set (mirrors together / mirror images apart): centre bodies 1 each (#126); corner variants D 9/15, I 3/3, C 2/4, T 1/1, O 1/1.
