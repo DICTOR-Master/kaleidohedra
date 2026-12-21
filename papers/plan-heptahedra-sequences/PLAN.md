@@ -1,0 +1,31 @@
+# PLAN: the angle sequences of the DICTO Heptahedra (whole shells) — separate paper (DICTO 21 Dec 2026, decision 1a)
+
+Purpose: the counting of #126's construction, in its own paper, so #126 stays simple (#126 Version 5 only cites this paper). This paper is the source the OEIS entries and the Palomar entry cite.
+
+Title (advised options to DICTO when drafting; recommended first):
+1. Counting the DICTO Heptahedra: Angle Sequences of Whole Shells
+2. The DICTO Heptahedra, Shell by Shell: Platonic and Catalan Angle Sequences
+3. How Many Directions? The Whole Shells of the DICTO Heptahedra
+
+Lead theorem (theorem-driven): for each one-piece centre set (the five Platonic, then the seven triangle-faced Catalan solids), the number of distinct directions round the solid's axis of the corners of whole shell n (#126 Theorems 7(b), 8: shell n with the window pieces that come in with it) is given by exact formulas: O and C proved for every n (Lean); I and T formulas proved or stated as conjectures with terms proved; D terms proved to a stated shell.
+
+First paragraph (KNOWN / NEW, rule): Known: #126 (the construction, whole shells, Catalan builds, Section 6); Conway and Torquato (2006) for the regular piece; the totient sums that appear (Euler's phi). New: the sequences, their proofs, and the definition of the count on whole shells.
+
+Sections:
+1. The construction recalled in one paragraph (#126's sentence quoted), the whole-shell definition (Theorems 7(b), 8), reading R1 (nodes = all corners; angle = direction of the projection to the plane perpendicular to the axis; axis nodes left out). Axes: D (φ,0,1/φ), I (φ,0,1), C and T (1,1,1), O (1,0,0).
+2. The Platonic sequences: terms table (shells 0-12), formulas, proofs (Lean module + Palomar entry), the T formula's two residue classes, D without closed form.
+3. The seven Catalan sequences (to compute: same exact method; one kind of piece each, #126 Section 6).
+4. Exact checks: no overlaps, no gaps (#126 Th 7(c)), controls; regression against the shells-without-fillers count (method check only, not presented as terms).
+5. OEIS: searches (windows from terms 1 and 3, offsets 0/1, symmetry factors, first differences) and the entries proposed; only one-piece centre sets (DICTO 21 Dec).
+6. Open directions (rule 21 Dec): closable by us next / open for others; also to Concordance.
+Sources checked list; credit line; version line; DICTO mark.
+
+Status of results (21 Dec 2026):
+- Whole-shell terms: computed exactly (study 2026-12-21-heptahedra-whole-shells, d3860433d): D to shell 80, I 100, C 120, T and O 200; overlaps 0, gaps 0, controls fail; 88 OEIS searches, no hit.
+- Lean: agent running (C, O carry-over; I, T formulas; D terms) — entry heptahedra-angle-shells-lean (private), to cite THIS paper (not #126 v5).
+- Catalan: not computed yet.
+- Gnomon counts on whole shells (corners, edges, faces): to recompute (old worksheet withdrawn); decide with DICTO whether they join this paper.
+
+Order: (1) Lean for Platonic finishes; (2) Catalan terms + checks + OEIS search; (3) draft (obvious-next-questions check first); (4) reading folder (UNFINISHED- if any open item); (5) read ok -> release, then Palomar entry submission, then OEIS worksheets (one entry at a time, complete).
+
+Not in this paper: corner/edge/face apex variants (balance paper), bottle lengths, the film (rebuilt from the proved terms).
