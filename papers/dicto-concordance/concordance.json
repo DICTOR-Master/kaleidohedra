@@ -6306,6 +6306,241 @@
     "map": "#131",
     "source": null,
     "engine": null
+   },
+   {
+    "src": "#38a",
+    "what": "LEAN: partly: GoldenNumbers (Table 3 only); shells, volumes not started",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#24",
+    "what": "LEAN: partly: GoldenNumbers (`rt_gap`, `rt_gap_share`); kits, nests not started",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#22",
+    "what": "LEAN: partly: Grp11 (+ Dehn4Words, Dehn5Fuji, Dehn5Angles in the library); the two shells as dissections not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#14",
+    "what": "LEAN: partly: Group 3 angles (`dicto_star_closure`, `dicto_star_edges`; work copies, to merge into the library)",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#13",
+    "what": "LEAN: partly: Group 3 angles (`axes_cos_le`, `axes_eps_attained`, `wedge_lt_eps`)",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#18",
+    "what": "LEAN: partly: Grp12 (Jewel volumes); Hexa items not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#34a",
+    "what": "LEAN: near-done: Grp7 (all but the midsphere-touch line) + Cycle/Steps",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#35a",
+    "what": "LEAN: partly: Grp7 + Vol/Metaxy0, Cycle/Steps; dissections and polar step not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#35b",
+    "what": "LEAN: partly: Grp7 + Vol/Palin0; k-family and turns not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#17",
+    "what": "LEAN: partly: Grp5 (lattice counts); §4 Dodeca-13 overlap claims not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#23",
+    "what": "LEAN: not started: —",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#25",
+    "what": "LEAN: near-done: Grp5 (lattice claims); Voronoi face count not done; rest is numerical by nature",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#26",
+    "what": "LEAN: partly: Grp5 (tilings, unimodular maps, Jewel 13); contact distances, closures not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#28",
+    "what": "LEAN: near-done: Grp7 (+ St_h, Vol/H, PolarPairs/HO); Shield-apex identification not named",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#27",
+    "what": "LEAN: not started: — (existing library: St_h, Vol/H for stage 7)",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#19",
+    "what": "LEAN: partly: Dehn5Angles (library) + Grp11 (t1′, `fuji_no_dissection`)",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#20",
+    "what": "LEAN: partly: Group 3 angles + Grp11; §5.3, §5.5, §5.7 glue not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#33",
+    "what": "LEAN: not started: —",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#32",
+    "what": "LEAN: partly: GoldenNumbers (φ⁹, tight ratio); shells and nests not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#34",
+    "what": "LEAN: partly: Grp7 + GoldenNumbers (+ Cycle/Steps, PolarPairs, StepsKS, CycleDS)",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#29",
+    "what": "LEAN: partly: Grp11 (+ Aristotle44); 185-piece star, rigidity, hollow, dissections not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#31a",
+    "what": "LEAN: partly: Grp12 (+ CcOcdStella0); hull C, seed gauges, §3 crystals not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#38",
+    "what": "LEAN: partly: Chains/Icosidodeca (library) + Grp7 ((ii), (iv)); shells (iii) and §5 stages not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#40",
+    "what": "LEAN: partly: Grp12 (+ CcOtt0, CcDbt0, Rec074 for OG); stacking maps, caps not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#41",
+    "what": "LEAN: partly: Grp5 (lattices) + Grp12 (Jewel volumes, at cube edge 2); windows, symmetry, odd-cell dissection not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#42",
+    "what": "LEAN: partly: Grp12 (Dogstar) + Frustruus132; one-rhombus contact, 63 cells not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#49",
+    "what": "LEAN: partly: Grp12 (slide); general theorem, other solids not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#55",
+    "what": "LEAN: not started: — (library: CubicPairings93 `volume_pair`)",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#56",
+    "what": "LEAN: not started: — (library: CcLahdeli0, CcDelilah0)",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#54",
+    "what": "LEAN: partly: Grp7 + Group 3 (`wallPole_angle`) + GoldenNumbers (tan² 72°); Table 4 dissections, Prop. 1–2 not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#60",
+    "what": "LEAN: not started: —",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#61",
+    "what": "LEAN: not started: —",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#64",
+    "what": "LEAN: not started: —",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#63",
+    "what": "LEAN: not started: —",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#65",
+    "what": "LEAN: partly: Rec040 (§2); §3 shadows, §5 spike, §6 atlas and polars not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#85",
+    "what": "LEAN: not started: —",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#31",
+    "what": "LEAN: partly: Grp7 + Rec071 (symmetry) + Grp5 (five cubes); §5 networks, §6 searches not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#37a",
+    "what": "LEAN: partly: Grp51 (DBT, OTT); §2 joint hexagon, §3, §5, §6 packing, §7 density, §8 not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#95",
+    "what": "LEAN: partly: Rec063 (Thm 1, Thm 2, §4 offsets, Bull-horns third); kits, families, packing not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#39",
+    "what": "LEAN: partly: Rec071 (+ CoreCyc Cc*0); T(P(S)) = S, KRE→PHE, PHE→TPP, Prop 1–2, shell tilings not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#84",
+    "what": "LEAN: partly: Rec073 (§4 window-1/2 rows); window-3/4 shells, clusters of L, §5, §6 not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#37",
+    "what": "LEAN: partly: Rec074 (+ Rec063); kit fillings, genus, mirror parts not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#86",
+    "what": "LEAN: partly: Rec075 (power-cell framework, λ = −1/8 for hcp/fcc); 3/8 brick, member B/D, 42-stacking cover not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#94",
+    "what": "LEAN: partly: Rec076 (Thms A–E, Prop 4, Q6 zeros); Prop 3 volumes, face census, Meyer step not formalised",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#100",
+    "what": "LEAN: partly: Rec077 + RecZ (+ Dehn7CubeOct, Dehn7Gold); Thm 1.1 on [2,3], Thm 1.2 for μ > 4/3, Q-values, Thm 2.4 certificates not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#79",
+    "what": "LEAN: partly: Rec081 (periods of all 32 library shapes); no-core certificates, polar-spike fill, E items not done",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
+   },
+   {
+    "src": "#75",
+    "what": "LEAN: partly: Rec082 (binary counter, §5 reach, flat/interlock at −7/24 for every stacking); main theorem not attempted",
+    "status": "open · LEAN opening (to triage: closable by us next / hard) · added 21 Dec 2026"
    }
   ],
   "waiting": [
@@ -14228,5 +14463,390 @@
     "130": "dicto-lattice-cells-lean (not for Palomar alone; to fold into #126's next entry)"
    }
   }
+ },
+ "lean": {
+  "note": "Lean leg (DICTO 21 Dec 2026, decision a): per paper, what is formalised (none / partial / one item left / full / Palomar ID). Every unformalised claim is an opening, listed in gaps.loose with 'LEAN' and marked closable-by-us-next or hard after triage. Source: studies/2026-12-18-claims-sweep/REMAINING-2026-12-20.md (sweep status) and the Palomar registry (18 registered entries; repos in org PalomarArchive). Update at every release.",
+  "registered_entries": [
+   "dehn-canon (#100s Dehn; PALOMAR-2026-11-20-000003)",
+   "dehn-hadwiger-4d",
+   "dehn-packets (PALOMAR-2026-11-26-000007 v1)",
+   "diamond-stacking-rules (#138; PALOMAR-2026-12-20-000140 v1)",
+   "dicto-heptahedra-networks (#136; PALOMAR-2026-12-18-000123 v1)",
+   "dicto-keyed-stackings (PALOMAR-2026-12-11-000058)",
+   "fair-dice",
+   "goldberg-revisited (#129; PALOMAR-2026-12-06-000062)",
+   "goldberg-revisited-part2 (#134; PALOMAR-2026-12-12-000015 v1)",
+   "goldberg-revisited-part3 (#135)",
+   "grunbaum-k10",
+   "heptahedra-carbon-cages (#126; PALOMAR-2026-12-04-000069)",
+   "heptahedron-diamond-stackings",
+   "kulaichev-yantra",
+   "loop-equality",
+   "permutohedron-planes",
+   "platonic-fill",
+   "white-red-queens (#65 §2; PALOMAR-2026-12-20-000044 v1)"
+  ],
+  "submitted_waiting": [
+   "reading-the-voids (#96 Theorem 1): official gate PASS 21 Dec 2026, block given to DICTO"
+  ],
+  "papers": [
+   {
+    "record": "003",
+    "paper": "#38a Kepler–Poinsot–UP Cycle",
+    "lean": "partly: GoldenNumbers (Table 3 only); shells, volumes not started",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "004",
+    "paper": "#24 The Bodhi Seed",
+    "lean": "partly: GoldenNumbers (`rt_gap`, `rt_gap_share`); kits, nests not started",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "005",
+    "paper": "#22 The Chain of Karma",
+    "lean": "partly: Grp11 (+ Dehn4Words, Dehn5Fuji, Dehn5Angles in the library); the two shells as dissections not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "006",
+    "paper": "#14 The DICTO-Star",
+    "lean": "partly: Group 3 angles (`dicto_star_closure`, `dicto_star_edges`; work copies, to merge into the library)",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "007",
+    "paper": "#13 The DICTO Dodeca-13",
+    "lean": "partly: Group 3 angles (`axes_cos_le`, `axes_eps_attained`, `wedge_lt_eps`)",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "008",
+    "paper": "#18 The DICTO Hexa",
+    "lean": "partly: Grp12 (Jewel volumes); Hexa items not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "009",
+    "paper": "#34a The DICTO Hecatogdoecontahedron",
+    "lean": "near-done: Grp7 (all but the midsphere-touch line) + Cycle/Steps",
+    "palomar": null,
+    "status": "one item left"
+   },
+   {
+    "record": "010",
+    "paper": "#35a The DICTO Metaxyhexecontahedron",
+    "lean": "partly: Grp7 + Vol/Metaxy0, Cycle/Steps; dissections and polar step not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "011",
+    "paper": "#35b The DICTO Palintriacontahedron",
+    "lean": "partly: Grp7 + Vol/Palin0; k-family and turns not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "012",
+    "paper": "#17 Kagome Hulls",
+    "lean": "partly: Grp5 (lattice counts); §4 Dodeca-13 overlap claims not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "013",
+    "paper": "#23 Spheres of Dharma",
+    "lean": "not started: —",
+    "palomar": null,
+    "status": "none"
+   },
+   {
+    "record": "014",
+    "paper": "#25 DICTO Spheroid-13 RD",
+    "lean": "near-done: Grp5 (lattice claims); Voronoi face count not done; rest is numerical by nature",
+    "palomar": null,
+    "status": "one item left"
+   },
+   {
+    "record": "015",
+    "paper": "#26 DICTO ATOM-13×13",
+    "lean": "partly: Grp5 (tilings, unimodular maps, Jewel 13); contact distances, closures not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "016",
+    "paper": "#28 The DICTO Truncated-Icosahedral Hecatodihedron",
+    "lean": "near-done: Grp7 (+ St_h, Vol/H, PolarPairs/HO); Shield-apex identification not named",
+    "palomar": null,
+    "status": "one item left"
+   },
+   {
+    "record": "017",
+    "paper": "#27 Capturing the In-betweens",
+    "lean": "not started: — (existing library: St_h, Vol/H for stage 7)",
+    "palomar": null,
+    "status": "none"
+   },
+   {
+    "record": "018",
+    "paper": "#19 AXE, CLEO and FUJI",
+    "lean": "partly: Dehn5Angles (library) + Grp11 (t1′, `fuji_no_dissection`)",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "019",
+    "paper": "#20 The FUJI Family",
+    "lean": "partly: Group 3 angles + Grp11; §5.3, §5.5, §5.7 glue not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "020",
+    "paper": "#33 Double Vision",
+    "lean": "not started: —",
+    "palomar": null,
+    "status": "none"
+   },
+   {
+    "record": "021",
+    "paper": "#32 Inverted Shells",
+    "lean": "partly: GoldenNumbers (φ⁹, tight ratio); shells and nests not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "022",
+    "paper": "#34 Progenitors",
+    "lean": "partly: Grp7 + GoldenNumbers (+ Cycle/Steps, PolarPairs, StepsKS, CycleDS)",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "023",
+    "paper": "#29 Theaetetus",
+    "lean": "partly: Grp11 (+ Aristotle44); 185-piece star, rigidity, hollow, dissections not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "025",
+    "paper": "#31a The DICTO OCD Stella",
+    "lean": "partly: Grp12 (+ CcOcdStella0); hull C, seed gauges, §3 crystals not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "026",
+    "paper": "#38 Universal PiTet",
+    "lean": "partly: Chains/Icosidodeca (library) + Grp7 ((ii), (iv)); shells (iii) and §5 stages not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "027",
+    "paper": "#40 The DICTO OG Family on Every Stacking",
+    "lean": "partly: Grp12 (+ CcOtt0, CcDbt0, Rec074 for OG); stacking maps, caps not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "028",
+    "paper": "#41 The DICTO Jewel",
+    "lean": "partly: Grp5 (lattices) + Grp12 (Jewel volumes, at cube edge 2); windows, symmetry, odd-cell dissection not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "029",
+    "paper": "#42 The DICTO Sunstar",
+    "lean": "partly: Grp12 (Dogstar) + Frustruus132; one-rhombus contact, 63 cells not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "030",
+    "paper": "#49 The Polyhedral Stretching Theorem",
+    "lean": "partly: Grp12 (slide); general theorem, other solids not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "032",
+    "paper": "#55 David and Goliath",
+    "lean": "not started: — (library: CubicPairings93 `volume_pair`)",
+    "palomar": null,
+    "status": "none"
+   },
+   {
+    "record": "033",
+    "paper": "#56 Sonsam and Lahdeli",
+    "lean": "not started: — (library: CcLahdeli0, CcDelilah0)",
+    "palomar": null,
+    "status": "none"
+   },
+   {
+    "record": "034",
+    "paper": "#54 One Turn Is a Gnomon",
+    "lean": "partly: Grp7 + Group 3 (`wallPole_angle`) + GoldenNumbers (tan² 72°); Table 4 dissections, Prop. 1–2 not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "035",
+    "paper": "#58 From the Octet to Every Stacking (survey)",
+    "lean": "not needed: — (survey; wording only)",
+    "palomar": null,
+    "status": "not needed"
+   },
+   {
+    "record": "036",
+    "paper": "#60 DICTO Janus c/h Pyrochlore",
+    "lean": "not started: —",
+    "palomar": null,
+    "status": "none"
+   },
+   {
+    "record": "037",
+    "paper": "#61 The Swap Rule",
+    "lean": "not started: —",
+    "palomar": null,
+    "status": "none"
+   },
+   {
+    "record": "038",
+    "paper": "#64 The Swap Rule in Crystals",
+    "lean": "not started: —",
+    "palomar": null,
+    "status": "none"
+   },
+   {
+    "record": "039",
+    "paper": "#63 The White Queen 600-cell",
+    "lean": "not started: —",
+    "palomar": null,
+    "status": "none"
+   },
+   {
+    "record": "040",
+    "paper": "#65 The Red Queen 120-cell",
+    "lean": "partly: Rec040 (§2); §3 shadows, §5 spike, §6 atlas and polars not done",
+    "palomar": "PALOMAR-2026-12-20-000044 v1 (§2)",
+    "status": "partial"
+   },
+   {
+    "record": "045",
+    "paper": "#70 Real Materials II",
+    "lean": "not needed: — (published data; wording only)",
+    "palomar": null,
+    "status": "not needed"
+   },
+   {
+    "record": "050",
+    "paper": "#85 Eccentric Pieces",
+    "lean": "not started: —",
+    "palomar": null,
+    "status": "none"
+   },
+   {
+    "record": "052",
+    "paper": "#44 Aristotle's Pyramid",
+    "lean": "done: Aristotle44 (library) + Grp51",
+    "palomar": null,
+    "status": "full"
+   },
+   {
+    "record": "053",
+    "paper": "#31 The DICTO Ogdoecontahedron",
+    "lean": "partly: Grp7 + Rec071 (symmetry) + Grp5 (five cubes); §5 networks, §6 searches not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "056",
+    "paper": "#37a The DICTO Ogdoecontahedron on the Gyrated Octet",
+    "lean": "partly: Grp51 (DBT, OTT); §2 joint hexagon, §3, §5, §6 packing, §7 density, §8 not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "063",
+    "paper": "#95 Pentagons for the Kites",
+    "lean": "partly: Rec063 (Thm 1, Thm 2, §4 offsets, Bull-horns third); kits, families, packing not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "066",
+    "paper": "#101 Held by Shape Alone",
+    "lean": "done: Rec066 (exact ℤ[φ] Farkas certificates)",
+    "palomar": null,
+    "status": "full"
+   },
+   {
+    "record": "071",
+    "paper": "#39 The DICTO OG Family: Four Steps Up and Four Down",
+    "lean": "partly: Rec071 (+ CoreCyc Cc*0); T(P(S)) = S, KRE→PHE, PHE→TPP, Prop 1–2, shell tilings not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "073",
+    "paper": "#84 The Window Law",
+    "lean": "partly: Rec073 (§4 window-1/2 rows); window-3/4 shells, clusters of L, §5, §6 not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "074",
+    "paper": "#37 The DICTO Ogdoecontahedron on the Octet Truss",
+    "lean": "partly: Rec074 (+ Rec063); kit fillings, genus, mirror parts not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "075",
+    "paper": "#86 The HexOct Family",
+    "lean": "partly: Rec075 (power-cell framework, λ = −1/8 for hcp/fcc); 3/8 brick, member B/D, 42-stacking cover not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "076",
+    "paper": "#94 The Silent Golden Station",
+    "lean": "partly: Rec076 (Thms A–E, Prop 4, Q6 zeros); Prop 3 volumes, face census, Meyer step not formalised",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "077",
+    "paper": "#100 The Dehn Test Picks the Lone Tilers",
+    "lean": "partly: Rec077 + RecZ (+ Dehn7CubeOct, Dehn7Gold); Thm 1.1 on [2,3], Thm 1.2 for μ > 4/3, Q-values, Thm 2.4 certificates not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "081",
+    "paper": "#79 Star Cores of DICTO's Solids",
+    "lean": "partly: Rec081 (periods of all 32 library shapes); no-core certificates, polar-spike fill, E items not done",
+    "palomar": null,
+    "status": "partial"
+   },
+   {
+    "record": "082",
+    "paper": "#75 HexOct: Two Tiles for Every Stacking",
+    "lean": "partly: Rec082 (binary counter, §5 reach, flat/interlock at −7/24 for every stacking); main theorem not attempted",
+    "palomar": null,
+    "status": "partial"
+   }
+  ]
  }
 }
