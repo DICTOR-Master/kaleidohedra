@@ -11,3 +11,5 @@ ONE BOTTLE LENGTH (DICTO 21 Dec: "platonic should only ever have one bottle leng
 RENDERS: scripts/render_corner.py (body; body + whole shell 1; element colours, turned pieces darker, apex corner marked). Pieces per whole shell n = (n+1)^2 N, N = cones: corner D 45, I 15, C 12, T 1, O 4 (centre: 60, 20, 24, 4, 8).
 
 KINDS (scripts/kinds.py, results/kinds.txt; float screen): kinds of heptahedron per set (mirrors together / mirror images apart): centre bodies 1 each (#126); corner variants D 9/15, I 3/3, C 2/4, T 1/1, O 1/1.
+
+KINDS EXACT (scripts/kinds_exact.py; results/kinds_exact_*.json; exact in Q(sqrt5): six squared lengths, apex apart; mirror images apart by determinant sign): kinds (mirror apart) centre 1 each (all five; control); corner D 9 (15), I 3 (3), C 2 (4), T 1, O 1; edge midpoint D 14 (25), I 6 (9), C 5 (8), T 1, O 2 (3); face centre D 7 (11), I 5 (7), C 4 (5), T 1, O 3 (3). Only the centre gives one kind for every solid.

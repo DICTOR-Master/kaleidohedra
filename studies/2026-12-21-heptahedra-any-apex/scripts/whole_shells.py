@@ -11,7 +11,7 @@
 # Coordinates: "3x" = 3 X in the basis T1, T2, T3 = 2 s. Build corner: 2n + o; window corner: 2m + (2,2,2) - o, o in OFFS.
 # Usage: python3 whole_shells.py check DCHK      -> exact overlap (SAT) + gap checks of the filled build of depth DCHK, with controls
 #        python3 whole_shells.py angles ND NI NC NT NO -> R1 terms (whole shells, and the old build-only terms as a regression)
-import sys, json, itertools, math, time, random
+import os, sys, json, itertools, math, time, random
 import numpy as np
 src = open('angle_seq_20dec.py').read().split('NMAX = dict(')[0]
 exec(src)
@@ -34,11 +34,21 @@ def setup(nm):
         for i in idx: s_ = tuple(qadd(a, b) for a, b in zip(s_, V[i]))
         c = tuple((a[0] / len(idx), a[1] / len(idx)) for a in s_); assert np.linalg.norm(vf(c) * k - x) < 1e-9; return c
     Tf = [np.array(T, float) for T in Sf[nm]]
-    A0f = Vf[np.lexsort(-Vf.T[::-1])[0]]; A0 = ex(A0f)
+    import os
+    i0 = int(np.lexsort(-Vf.T[::-1])[0]); A0f = Vf[i0]; A0 = V[i0]; kind = os.environ.get('APEX', 'corner')
+    if kind == 'edge':      # midpoint of an edge at that corner (nearest other corner)
+        dd = np.linalg.norm(Vf - A0f, axis=1); dd[i0] = 1e18; j0 = int(dd.argmin())
+        A0 = tuple((F(a[0] + b[0]) / 2, F(a[1] + b[1]) / 2) for a, b in zip(V[i0], V[j0])); A0f = (Vf[i0] + Vf[j0]) / 2
+    elif kind == 'face':    # centre of a face at that corner: the apex of #126's cone with that corner nearest
+        from scipy.spatial import ConvexHull
+        h = ConvexHull(Vf); eqs = {}
+        for sm, eq in zip(h.simplices, h.equations): eqs.setdefault(tuple(np.round(eq, 6)), set()).update(sm)
+        fidx = sorted(next(ix for ix in eqs.values() if i0 in ix))
+        A0f = Vf[fidx].mean(0); A0 = ex(A0f)
     tris = []
     for T in Tf:
         t = T[1:]; n = np.cross(t[1] - t[0], t[2] - t[0])
-        if abs(np.dot(n, A0f - t[0])) > 1e-7 * np.linalg.norm(n): tris.append(t)
+        if abs(np.dot(n, A0f - t[0])) > 1e-7 * np.linalg.norm(n) * np.linalg.norm(t[0]): tris.append(t)
     body = [[tuple(qsub(a, b) for a, b in zip(ex(p_), A0)) for p_ in t] for t in tris]
     L = 1
     for T in body:
@@ -196,7 +206,7 @@ if mode == 'check':
                        centrally_symmetric=sym, window_piece_is_translated_piece=turned_is_translate,
                        control_moved_filler_overlaps=ctrl_a, control_removed_filler_cells_fail=ctrl_b_cells, control_removed_filler_centre_uncovered=ctrl_b_point, ok=ok)
         print(nm, out[nm], f"t {time.time() - t0:.0f}s", flush=True)
-        json.dump(out, open(f'../results/apex_check_depth{D}.json', 'w'), indent=1)
+        json.dump(out, open(f'../results/apex_' + os.environ.get('APEX', 'corner') + f'_check_depth{D}.json', 'w'), indent=1)
     print("FINAL ok" if allok else "FINAL FAIL")
 if mode == 'angles':
     NM = dict(zip(ORDER, map(int, sys.argv[2:7]))); old = json.load(open('../results/old_R1.json')); res = {}; allok = True; t0 = time.time()

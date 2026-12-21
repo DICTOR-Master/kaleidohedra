@@ -1,0 +1,27 @@
+{
+ "dodecahedron": {
+  "cones": 60,
+  "kinds": 1,
+  "kinds_mirror_apart": 1
+ },
+ "icosahedron": {
+  "cones": 20,
+  "kinds": 1,
+  "kinds_mirror_apart": 1
+ },
+ "cube": {
+  "cones": 24,
+  "kinds": 1,
+  "kinds_mirror_apart": 1
+ },
+ "tetrahedron": {
+  "cones": 4,
+  "kinds": 1,
+  "kinds_mirror_apart": 1
+ },
+ "octahedron": {
+  "cones": 8,
+  "kinds": 1,
+  "kinds_mirror_apart": 1
+ }
+}
