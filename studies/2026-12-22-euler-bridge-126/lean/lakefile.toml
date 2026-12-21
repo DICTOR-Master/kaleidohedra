@@ -1,0 +1,9 @@
+name = "euler-bridge"
+defaultTargets = ["EulerBridge"]
+
+[[require]]
+name = "euler-polyhedron"
+path = "../euler-ext/euler-polyhedron"
+
+[[lean_lib]]
+name = "EulerBridge"

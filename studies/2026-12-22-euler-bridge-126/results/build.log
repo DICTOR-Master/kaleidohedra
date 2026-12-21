@@ -1,0 +1,27 @@
+Lean (version 4.35.0-rc1, x86_64-unknown-linux-gnu, commit 86c6347c75e39ec18c40e25ed2143b71a6e04a0a, Release)
+EulerBridge.lean:38:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+EulerBridge.lean:46:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+EulerBridge.lean:51:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'EulerBridge.platonic_types_of_polytope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBridge.schlafli_pair_of_polytope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBridge.no_four_four_polytope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerBridge.no_four_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
