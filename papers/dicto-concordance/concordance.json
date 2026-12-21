@@ -6556,6 +6556,11 @@
     "src": "DICTO 21 Dec",
     "what": "rigidity of node-and-strut builds: body-bar counting (Tay; Katoh-Tanigawa), symmetry-adapted counts (Schulze; Fowler-Guest); first case the RD node lattice",
     "status": "open · new lead (decided 3a, 21 Dec 2026)"
+   },
+   {
+    "src": "#138 last line (raised by DICTO 21 Dec)",
+    "what": "Do the coordination sequences of ALL atoms of a polytype together fix the polytype (up to shift, turning over, and changing every sign)? Method: exact search over all periodic Hägg sign sequences to a period, grouping by the multiset of per-atom (up, down) Hägg-sum sequences; a collision is a counterexample, none to period N is evidence, then a proof.",
+    "status": "open · closable by us (raised 21 Dec 2026)"
    }
   ],
   "waiting": [
