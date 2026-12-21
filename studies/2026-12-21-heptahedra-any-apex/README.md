@@ -15,3 +15,5 @@ KINDS (scripts/kinds.py, results/kinds.txt; float screen): kinds of heptahedron 
 KINDS EXACT (scripts/kinds_exact.py; results/kinds_exact_*.json; exact in Q(sqrt5): six squared lengths, apex apart; mirror images apart by determinant sign): kinds (mirror apart) centre 1 each (all five; control); corner D 9 (15), I 3 (3), C 2 (4), T 1, O 1; edge midpoint D 14 (25), I 6 (9), C 5 (8), T 1, O 2 (3); face centre D 7 (11), I 5 (7), C 4 (5), T 1, O 3 (3). Only the centre gives one kind for every solid.
 
 EDGE-MIDPOINT AND FACE-CENTRE APEX (job apex-check3, FINAL ok; apex-check2 had stopped on a name clash in the script, not on the mathematics): depth 3, all five solids, both apexes: overlapping pairs 0, scaled solid covered (cells + 1500 exact points, 0 uncovered), controls fail as they must. Pieces at depth 3: edge D 1500, I 540, C 480, T 60, O 180; face D 1650, I 570, C 600, T 90, O 210. So the growth holds exactly for apex at the centre, a corner, an edge midpoint and a face centre.
+
+DICTO 21 Dec: no OEIS sequences for the apex variants; OEIS only for the one-piece centre sets (#126).
