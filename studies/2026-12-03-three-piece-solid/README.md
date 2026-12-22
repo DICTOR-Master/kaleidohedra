@@ -71,3 +71,4 @@ three_solid_volume_unit (2√2/27 at edge 1). Generator scripts/gen_vol.py with 
 triangulation tree of ThreeGen.lean; 14 tetrahedra, determinants 864, 864, 432, 144, 432, 864, 864, 1728, 1728, 432, 144, 432,
 864, 576, total 10368 = 6 · 1728; an integer separating plane for every ordered pair). Tetrahedron volume |det|/6 copied from
 the library (DehnCanon vol_corner, DictoNesting volume_tetP) into the entry's VolTet.
+Official gate palomar-gate-hepta127vo (request hepta127v2vo, commit 3a4baf0): status pass, 1279 s, peak 14.66 GiB, con-ron and NanoDa accepted, FINAL ok. Local gate hepta127-volgate FINAL ok (build 681 s, comparator 706 s, 61 of 61 axioms standard, 4 controls rejected).
