@@ -1,0 +1,56 @@
+centre tetrahedra: 39, distinct pieces: 39
+Platonic     tetrahedron / face pyramid                              F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Platonic     octahedron / face pyramid                               F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Platonic     cube / face-centre split                                F=7 E=15 | D = 0 | certified=True | uncut 0 | cut 1/4 0 (control FAILED) | piece+reflection parallelepiped=True, D=0
+Platonic     icosahedron / face pyramid                              F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Platonic     dodecahedron / face-centre split                        F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated tetrahedron / triangle face                   F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated tetrahedron / hexagon face                    F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Catalan      triakis tetrahedron / face pyramid                      F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  cuboctahedron / triangle face                           F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  cuboctahedron / square face                             F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated cube / triangle face                          F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated cube / octagon face                           F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Catalan      triakis octahedron / face pyramid                       F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated octahedron / square face                      F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated octahedron / hexagon face                     F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Catalan      tetrakis hexahedron / face pyramid                      F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  rhombicuboctahedron / triangle face                     F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  rhombicuboctahedron / square face                       F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated cuboctahedron / square face                   F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated cuboctahedron / octagon face                  F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated cuboctahedron / hexagon face                  F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Catalan      disdyakis dodecahedron / face pyramid                   F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  icosidodecahedron / triangle face                       F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  icosidodecahedron / pentagon face                       F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated dodecahedron / triangle face                  F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated dodecahedron / decagon face                   F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Catalan      triakis icosahedron / face pyramid                      F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated icosahedron / pentagon face                   F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated icosahedron / hexagon face                    F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Catalan      pentakis dodecahedron / face pyramid                    F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  rhombicosidodecahedron / triangle face                  F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  rhombicosidodecahedron / square face                    F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  rhombicosidodecahedron / pentagon face                  F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated icosidodecahedron / hexagon face              F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated icosidodecahedron / square face               F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Archimedean  truncated icosidodecahedron / decagon face              F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+Catalan      disdyakis triacontahedron / face pyramid                F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+extra        regular tetrahedron / regular piece                     F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+extra        oblate golden rhombohedron / oblate Penrose half        F=7 E=15 | D = 0 | certified=True | uncut nonzero | cut 1/4 nonzero (control ok) | piece+reflection parallelepiped=True, D=0
+PASS truncated tetrahedron: 12 vertices (want 12), Euler, all edges equal, vertex degree constant
+PASS cuboctahedron: 12 vertices (want 12), Euler, all edges equal, vertex degree constant
+PASS truncated cube: 24 vertices (want 24), Euler, all edges equal, vertex degree constant
+PASS truncated octahedron: 24 vertices (want 24), Euler, all edges equal, vertex degree constant
+PASS rhombicuboctahedron: 24 vertices (want 24), Euler, all edges equal, vertex degree constant
+PASS truncated cuboctahedron: 48 vertices (want 48), Euler, all edges equal, vertex degree constant
+PASS icosidodecahedron: 30 vertices (want 30), Euler, all edges equal, vertex degree constant
+PASS truncated dodecahedron: 60 vertices (want 60), Euler, all edges equal, vertex degree constant
+PASS truncated icosahedron: 60 vertices (want 60), Euler, all edges equal, vertex degree constant
+PASS rhombicosidodecahedron: 60 vertices (want 60), Euler, all edges equal, vertex degree constant
+PASS truncated icosidodecahedron: 120 vertices (want 120), Euler, all edges equal, vertex degree constant
+all 39 heptahedra: D = 0 exactly: True
+MUST-FAIL control, cut at 1/4: nonzero for every piece whose uncut tetrahedron is nonzero: True (uncut tetrahedron zero, all angles rational multiples of pi, any cut gives zero: ['cube'])
+piece + point reflection = parallelepiped of Dehn zero, all: True
+uncut centre tetrahedra with D = 0: 1 of 39
+FINAL ok

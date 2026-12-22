@@ -1,0 +1,875 @@
+[
+ {
+  "group": "Platonic",
+  "solid": "tetrahedron",
+  "label": "face pyramid",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "T": "3*sqrt(2)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Platonic",
+  "solid": "octahedron",
+  "label": "face pyramid",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "T": "-3*sqrt(2)/2"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Platonic",
+  "solid": "cube",
+  "label": "face-centre split",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {},
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": true,
+  "uncut_dehn": {},
+  "quarter_zero": true,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Platonic",
+  "solid": "icosahedron",
+  "label": "face pyramid",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "A": "0",
+   "B": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "A": "-3",
+   "B": "-6"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Platonic",
+  "solid": "dodecahedron",
+  "label": "face-centre split",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "A": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "A": "-sqrt(6 - 2*sqrt(5))/2"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated tetrahedron",
+  "label": "triangle face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(11)",
+   "T": "-3*sqrt(2)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated tetrahedron",
+  "label": "hexagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(11)",
+   "T": "sqrt(2)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Catalan",
+  "solid": "triakis tetrahedron",
+  "label": "face pyramid",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "22*sqrt(2)/15"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "cuboctahedron",
+  "label": "triangle face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "T": "2*sqrt(2)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "cuboctahedron",
+  "label": "square face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "T": "-3*sqrt(2)/2"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated cube",
+  "label": "triangle face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(5 - 2*sqrt(2))",
+   "T": "sqrt(12 - 8*sqrt(2))/2"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated cube",
+  "label": "octagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(5 - 2*sqrt(2))"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Catalan",
+  "solid": "triakis octahedron",
+  "label": "face pyramid",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "sqrt(2) + 2*sqrt(12 - 8*sqrt(2))"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated octahedron",
+  "label": "square face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "A": "0",
+   "B": "0",
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "A": "-2*sqrt(5)",
+   "B": "-4*sqrt(5)",
+   "T": "sqrt(2)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated octahedron",
+  "label": "hexagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "A": "0",
+   "B": "0",
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "A": "sqrt(5)",
+   "B": "2*sqrt(5)",
+   "T": "-sqrt(2)/2"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Catalan",
+  "solid": "tetrakis hexahedron",
+  "label": "face pyramid",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "A": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "A": "-5/3"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "rhombicuboctahedron",
+  "label": "triangle face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(2*sqrt(2) + 5)",
+   "T": "-1"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "rhombicuboctahedron",
+  "label": "square face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(2*sqrt(2) + 5)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated cuboctahedron",
+  "label": "square face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(6*sqrt(2) + 13)",
+   "T": "-1"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated cuboctahedron",
+  "label": "octagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(6*sqrt(2) + 13)",
+   "T": "1"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated cuboctahedron",
+  "label": "hexagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(6*sqrt(2) + 13)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Catalan",
+  "solid": "disdyakis dodecahedron",
+  "label": "face pyramid",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "sqrt(68/147 - 46*sqrt(2)/147) + sqrt(6/49 - 3*sqrt(2)/49) + sqrt(104/147 - 68*sqrt(2)/147)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "icosidodecahedron",
+  "label": "triangle face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "A": "0",
+   "B": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "A": "sqrt(sqrt(5)/2 + 3/2)",
+   "B": "1"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "icosidodecahedron",
+  "label": "pentagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "A": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "A": "1 - sqrt(sqrt(5)/2 + 3/2)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated dodecahedron",
+  "label": "triangle face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "A": "0",
+   "B": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(2*sqrt(5) + 9)",
+   "A": "3*sqrt(6 - 2*sqrt(5))/2",
+   "B": "sqrt(6 - 2*sqrt(5))"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated dodecahedron",
+  "label": "decagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "A": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "A": "-sqrt(6 - 2*sqrt(5))/2",
+   "N1": "2*sqrt(2*sqrt(5) + 9)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Catalan",
+  "solid": "triakis icosahedron",
+  "label": "face pyramid",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "sqrt(14/5 - 6*sqrt(5)/5) + 2*sqrt(206/121 - 90*sqrt(5)/121)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated icosahedron",
+  "label": "pentagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "A": "0",
+   "B": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(9*sqrt(5)/2 + 29/2)",
+   "A": "3",
+   "B": "4"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated icosahedron",
+  "label": "hexagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "A": "0",
+   "B": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(9*sqrt(5)/2 + 29/2)",
+   "A": "-1",
+   "B": "-2"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Catalan",
+  "solid": "pentakis dodecahedron",
+  "label": "face pyramid",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "sqrt(4 - 16*sqrt(5)/9) + 2*sqrt(414/361 - 182*sqrt(5)/361)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "rhombicosidodecahedron",
+  "label": "triangle face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "A": "0",
+   "B": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(4*sqrt(5) + 11)",
+   "A": "-2",
+   "B": "-2"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "rhombicosidodecahedron",
+  "label": "square face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "A": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(4*sqrt(5) + 11)",
+   "A": "1"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "rhombicosidodecahedron",
+  "label": "pentagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "A": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(4*sqrt(5) + 11)",
+   "A": "-2"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated icosidodecahedron",
+  "label": "hexagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "A": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(5*sqrt(5)/2 + 33/2)",
+   "A": "sqrt(6 - 2*sqrt(5))/2"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated icosidodecahedron",
+  "label": "square face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "A": "0",
+   "B": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(5*sqrt(5)/2 + 33/2)",
+   "A": "-sqrt(6 - 2*sqrt(5))",
+   "B": "-sqrt(6 - 2*sqrt(5))"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Archimedean",
+  "solid": "truncated icosidodecahedron",
+  "label": "decagon face",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0",
+   "A": "0",
+   "B": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "2*sqrt(5*sqrt(5)/2 + 33/2)",
+   "A": "sqrt(6 - 2*sqrt(5))/2",
+   "B": "sqrt(6 - 2*sqrt(5))"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "Catalan",
+  "solid": "disdyakis triacontahedron",
+  "label": "face pyramid",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "N1": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 1,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "N1": "sqrt(530/363 - 236*sqrt(5)/363) + sqrt(51/605 - 93*sqrt(5)/3025) + sqrt(4/3 - 44*sqrt(5)/75)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "extra",
+  "solid": "regular tetrahedron",
+  "label": "regular piece",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "T": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "T": "12*sqrt(2)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ },
+ {
+  "group": "extra",
+  "solid": "oblate golden rhombohedron",
+  "label": "oblate Penrose half",
+  "also": "",
+  "edges": 15,
+  "faces": 7,
+  "dehn": {
+   "A": "0",
+   "B": "0"
+  },
+  "zero": true,
+  "certified": true,
+  "new_angles": 0,
+  "uncut_zero": false,
+  "uncut_dehn": {
+   "A": "3*sqrt(9*sqrt(5)/2 + 27/2)/2",
+   "B": "3*sqrt(9*sqrt(5)/2 + 27/2)"
+  },
+  "quarter_zero": false,
+  "parallelepiped": true,
+  "parallelepiped_zero": true
+ }
+]

@@ -1,0 +1,7 @@
+PASS cos N1 = -cKK  (N1 = arccos(-cKK), the OG kite-kite angle of og_dehn)
+PASS cos N2 = -cHex (N2 = arccos(-cHex), the kite-hexagon / hexagon-rim angle of og_dehn, cutOG_dehn)
+PASS control (must fail): cos N2 = -cTP
+PASS 2 arccos(-cTP) + A + N1 is an integer multiple of pi (exact sine zero)
+PASS control (must fail): arccos(-cTP) + A + N1 is not
+cos(2 TP + A + N1) = -1
+FINAL ok

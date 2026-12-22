@@ -1,0 +1,25 @@
+ControlsMustFail.lean:7:79: error: Type mismatch
+  Frame.dehnSet_heptahedron F
+has type
+  dehnSet F.heptahedron = 0
+but is expected to have type
+  dehnSet (F.cell ∩ hsLe (F.n 0 + F.n 1 + F.n 2) 1) = 0
+ControlsMustFail.lean:13:30: error: Type mismatch
+  dehn_sum_space F p hp hdisj
+has type
+  ⋃ k, ⋃ m, shift (F.tr m) (p k) = Set.univ → ∑ k, dehnSet (p k) = 0
+but is expected to have type
+  ∑ k, dehnSet (p k) = 0
+ControlsMustFail.lean:20:104: error: Tactic `assumption` failed
+
+F : Frame
+κ : Type
+inst✝ : Fintype κ
+p : κ → Set R3
+hp : ∀ (k : κ), DehnCanon.Library.IsPoly (p k)
+hdisj :
+  ∀ (k k' : κ) (m m' : Fin 3 → ℤ),
+    (k, m) ≠ (k', m') → Disjoint (interior (shift (F.tr m) (p k))) (interior (shift (F.tr m') (p k')))
+hcov : ⋃ k, ⋃ m, shift (F.tr m) (p k) = Set.univ
+k x✝ : κ
+⊢ PlatonicOrZero (p x✝)

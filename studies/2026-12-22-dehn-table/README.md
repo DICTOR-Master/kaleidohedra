@@ -56,8 +56,15 @@ angles of the OG (below).
 
 Forms like √(63 + 27√5)/4 in the log are the same numbers (e.g. = (9√2 + 3√10)/8 = (3/2)L). OG and cut OG need two further angles,
 N1 = arccos(−(80 + 9√5)/109) and N2 (exact cosine in `results/dehn-table.log`): OG = (3240 + 360√5) ⊗ N1 + 4560(√15 − √3) ⊗ N2,
-cut OG = −120 ⊗ A − 120 ⊗ N1 + 240(√15 − √3) ⊗ N2. Their independence from π, T, A, B is numerical only (PSLQ, 80 digits,
-coefficients up to 10⁶). Library-frame pieces use the exact corners of the generated files of DICTO's Lean library (Packets,
+cut OG = −120 ⊗ A − 120 ⊗ N1 + 240(√15 − √3) ⊗ N2. **These two angles are already in Lean:** the Cancelling Packets entry's
+`og_dehn`, `cutOG_dehn` (module Packets/OGDehn, with `og_dehn_ne_zero`, `cutOG_dehn_ne_zero`) give both invariants exactly in two-term
+form, with `arccos(−cHex) ∉ ℚπ` (`hex_not_ratPi`). Exactly (`scripts/og_angles.py`, FINAL ok): N1 = arccos(−cKK) and
+N2 = arccos(−cHex) (equal cosines, minimal polynomials), so OG here is `og_dehn` term for term (same frame); and
+2·arccos(−cTP) + A + N1 = π exactly (exact sine zero, cosine −1), which turns `cutOG_dehn`'s 240 ⊗ arccos(−cTP) into
+−120 ⊗ A − 120 ⊗ N1. Controls that must fail: cos N2 ≠ −cTP; arccos(−cTP) + A + N1 ∉ ℚπ. Still open: whether N1, N2 are
+independent of T, A, B modulo π (PSLQ: no relation with coefficients up to 10⁶ at 80 digits). Obstacle: both cosines are
+irrational in ℚ(√5), so the rational-squared-cosine criterion of Conway, Radin and Sadun, which gives the independence of T, A, B,
+does not apply, and no Lean or exact tool here decides it. Library-frame pieces use the exact corners of the generated files of DICTO's Lean library (Packets,
 FacePyr, PlatonicFill); the rest are built from exact coordinates in `scripts/dehn_table.py`. Full log: `results/dehn-table.log`,
 machine-readable: `results/dehn-table.json`.
 
@@ -105,18 +112,74 @@ dodecahedron takes; the Admiral Caps (+5 ⊗ A + 10 ⊗ B each, six per icosahed
 
 **What is proved, exactly.** Lean: the implication "zero Dehn sum over the unit ⇒ no dodecahedron, no icosahedron" for tiles that
 are Platonic copies or zero pieces, and the positive budget for the rest. Exact computation (certified angles, minimal
-polynomials): Table A and Table B. **Not formalised:** the classical step that the tiles of one repeating unit of a periodic
-tiling (or of a periodic slab with flat faces) have zero Dehn sum; it enters Lean as the hypothesis `hsum`. The Dehn route
-covers periodic tilings and slab stacks; the local edge count of #44 (platonic-fill `platonic_mix`, Lean) covers every tiling,
-periodic or not, so the necessity of a connector is now proved both ways; the Dehn route adds how much the bridges must carry.
+polynomials): Table A and Table B. The hypothesis `hsum` is now proved for periodic tilings and periodic slabs (next section).
+
+## The fundamental-domain step in Lean (22 Dec, gap `hsum`; library module `DehnTable/Periodic.lean`, copy in `lean/`)
+
+A `Frame` is three normals n_i and three edge vectors v_j with ⟪n_i, v_j⟫ = δ_ij; its cell is the parallelepiped
+0 ≤ ⟪n_i, x⟫ ≤ 1 spanned by the v_j, its lattice the translations tr m = Σ m_j v_j (m ∈ ℤ³). Reused from the Dehn Canon, not
+redone: additivity over dissections (`dehnSet_dissection`), invariance under rigid motions (`dehnSet_image`), scaling
+(`dehnSet_smul_set`). The Cancelling Packets entry has no additivity statement per repeating unit (its tiling theorems, Packets/Tiling
+`theorem4a`, `theorem4b`, use a local angle condition at the edges), so nothing there was reusable for this step.
+
+- `Frame.dehnSet_cell`: **every parallelepiped has Dehn invariant zero.** The cell is cut into eight translates of the half-size
+  cell, so D = 8 · (D/2) = 4D, hence D = 0. (No dihedral angle is computed; this replaces the angle pairing θ + (π − θ).)
+- `dehn_sum_periodic`: finitely many convex tiles whose translates by a set M ∋ 0 of lattice vectors (closed under negation)
+  have pairwise disjoint interiors and fill exactly the union of the translated cells: **Σ D(tiles) = 0.** Proof: each tile is
+  cut by the cells, each piece moved back into the base cell by a lattice translation; the moved pieces dissect the cell
+  (finitely many, since the tiles are bounded).
+- `dehn_sum_space` (M = ℤ³; the translates fill space: the tilings of #106) and `dehn_sum_slab` (M = ℤ² × 0; the translates fill
+  the slab 0 ≤ ⟪n_2, x⟫ ≤ 1: a slab with flat faces, periodic along its planes, i.e. each slab of #47; a stack of such slabs is
+  handled slab by slab).
+- `space_without_bridges`, `slab_without_bridges`: **the necessity theorem with no `hsum` hypothesis**: no periodic tiling of
+  space, and no periodic slab, by similar copies of the Platonic solids and pieces of Dehn invariant zero contains a dodecahedron
+  or an icosahedron. `periodic_bridges_alphaPart`: the bridge budget for every periodic tiling or slab.
+- Controls: `stdFrame` (the unit cube is a frame), `cell_tiles_space` (the hypotheses can be met), `tetra_not_periodic`
+  (negative: no copy of the regular tetrahedron tiles space by the translations of any lattice). Must fail
+  (`lean/ControlsMustFail.lean`, `results/lean-controls-must-fail.log`, three errors as required): the space theorem without
+  the covering hypothesis; the necessity theorem without the tile condition; the heptahedron statement with the cut moved.
+- Axioms: `propext`, `Classical.choice`, `Quot.sound` only, every theorem (`results/lean-axioms-periodic.log`); no `sorry`.
+
+**What remains of gap `hsum`.** (1) Applying the theorems to the three units of #47 (D + S + 2X + 2Y; 4T + 4P; I + 6A + 8Q′) and to
+#106 needs, for each, the tiles as convex polytopes in Lean and a proof of the two tiling hypotheses (disjoint interiors of all
+lattice translates, exact cover of the slab or of space). Obstacle: the Dogstar S, X, Y, the Admiral Cap and Q′ have no Lean
+definitions in the library, and the cover/disjointness over a lattice is a geometric certificate (facet data plus a cell-by-cell
+check) that does not exist yet; the tiling facts stand on the papers' constructions and exact checks. (2) Non-periodic tilings:
+Debrunner's theorem (a polytope that tiles space has Dehn invariant zero; Debrunner 1980, extended by Lagarias and Moews 1995) uses
+an asymptotic averaging argument over large balls; it is not formalised. Not needed for the necessity: the local edge count of #44
+(platonic-fill `platonic_mix`, Lean) covers every tiling, periodic or not; the Dehn route adds the budget the bridges must carry.
+(3) The Dehn invariants of the roof and the Admiral Cap are still exact computations, not Lean, so Table B's equalities (the
+bridges meet the budget exactly) are not yet Lean statements.
+
+## The DICTO Heptahedra (22 Dec, gap 2; library module `DehnTable/Heptahedra.lean`, script `scripts/heptahedra_rows.py`)
+
+**Every DICTO heptahedron has Dehn invariant zero.** Lean: `Frame.dehnSet_centralHalf` (every half of a parallelepiped cut by
+any plane through its centre has D = 0: the point reflection in the centre exchanges the halves, so 0 = D(cell) = 2 D(half));
+`Frame.heptahedron_eq` (the half cut by Σ⟪n_i, x⟫ = 3/2 is exactly the tetrahedron with corner 0 and far corners (3/2)v_i, the
+three far corners cut a third of the way along the edges: #126's piece, by its Proposition 3); `Frame.dehnSet_heptahedron`;
+`exists_frame` (any three independent vectors are the edges of a frame); `dehnSet_dicto_heptahedron` (every DICTO heptahedron, of
+any tetrahedron, in any position: D = 0). Negative control `uncut_tetra_control` (the canon's corner tetrahedron, uncut, is not
+zero). Axioms standard. Goldberg (1978, class 7-XVI) for the halves of parallelepipeds.
+
+Table A rows (exact, `results/heptahedra-rows.log`, `.json`): the 39 pieces of #126 (37 distinct pieces of the 5 Platonic, the 7
+triangle-faced Catalan and the 11 non-snub Archimedean solids, with the regular piece and the oblate Penrose half), each rebuilt
+from exact coordinates (each Archimedean solid checked: vertex count, equal edges, constant degree, Euler):
+
+| pieces | L_T, L_A, L_B and every further angle |
+|---|---|
+| all 39 DICTO heptahedra (Platonic: T, O, I face pyramids, C and D face-centre splits; every face kind of the 11 non-snub Archimedean solids; the 7 triangle-faced Catalan face pyramids; regular piece; oblate Penrose half) | 0 |
+
+Controls (all pass): piece + its point reflection in the centre is a parallelepiped (8 vertices, twice the volume) of exact Dehn
+invariant zero, all 39; the uncut centre tetrahedra are nonzero for 38 of 39 (the cube's, whose angles are all rational multiples
+of π, is zero); MUST FAIL: the same tetrahedra cut at a quarter instead of a third are nonzero for all 38 with nonzero uncut
+tetrahedron. Most pieces have dihedral angles outside span{π, T, A, B}; the zero is certified edge by edge (every angle
+related exactly to the piece's own new angles, the sum zero by its minimal polynomial), so it needs no independence claim.
 
 ## Leads (not done here)
 
-- The DICTO Heptahedra (exact data in the library's `DictoHeptahedra`, but in combinatorial form) are not yet in the table.
-- OG's two extra angles N1, N2: certify independence (or a relation) against π, T, A, B and the Packets entry's angles
-  arccos(1/√6), arctan φ.
-- Formalise the fundamental-domain step (hypothesis `hsum`) and the Dehn invariants of the roof and the Admiral Cap in Lean, to
-  close Table B in Lean.
+- The tiling certificates of the units of #47 and #106 in Lean (see "What remains of gap hsum"), then Table B in Lean with the
+  roof and Admiral Cap invariants.
+- N1, N2 against T, A, B: an exact independence proof (open; obstacle above).
 
 ## Files
 
@@ -124,11 +187,17 @@ periodic or not, so the necessity of a connector is now proved both ways; the De
 - `scripts/dehn_table.py`: the pieces, the controls, the units of #47 and all 127 mixes of #106 (counted from the construction of
   `one_world.py`). Run: `python dehn_table.py` (sympy, mpmath, scipy; about two minutes on the compute host). FINAL ok.
 - `scripts/extract_lib_corners.py` → `results/lib_corners.json`: exact corners of the library pieces.
+- `scripts/heptahedra_rows.py` → `results/heptahedra-rows.log`, `.json`: the 39 heptahedra and their controls (host job, FINAL ok).
+- `scripts/og_angles.py` → `results/og-angles.log`: N1, N2 against the Lean angles of Packets/OGDehn (FINAL ok).
 - `lean/Bridges.lean` (= library `DehnTable/Bridges.lean`), `lean/Axioms.lean`.
+- `lean/Periodic.lean`, `lean/Heptahedra.lean` (= library `DehnTable/Periodic.lean`, `DehnTable/Heptahedra.lean`),
+  `lean/AxiomsPeriodic.lean`, `lean/ControlsMustFail.lean`.
 
 ## Credits and sources
 
-M. Dehn, Über den Rauminhalt, Math. Ann. 55 (1901). J.-P. Sydler (1965) for the converse (not used). Conway, Radin and Sadun
+M. Dehn, Über den Rauminhalt, Math. Ann. 55 (1901). J.-P. Sydler (1965) for the converse (not used). P. Debrunner (1980) and J. C. Lagarias and D. Moews (1995, Discrete Comput. Geom. 13)
+for the zero Dehn invariant of space-filling polytopes (background; the periodic case proved here in Lean). M. Goldberg (1978) for
+the halves of parallelepipeds. Conway, Radin and Sadun
 (1999) for the independence of angles with rational squared cosine. DICTO: the Dehn Canon (#113, PALOMAR-2026-11-20-000003), the
 Cancelling Packets entry (PALOMAR-2026-11-26-000007), platonic-fill (PALOMAR-2026-11-26-000029), #22 (Karma), #42 (Dogstar
 filling), #44 (face pyramids, Antonius, the edge count), #47 (the kit P, Q, Q′, A, S, X, Y; Admiral Caps), #106 (one world, the
