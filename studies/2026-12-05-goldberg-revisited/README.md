@@ -806,3 +806,9 @@ DICTO's Heptahedra: `../2026-11-30-heptahedron-spacefiller/`, `../2026-12-03-hep
 `../2026-12-04-gap-R14-L4/`. J. H. Conway and S. Torquato, PNAS 103 (2006) (the regular cut tetrahedron; cited, not opened here).
 Methods (standard, not ours): Dehn invariant and Debrunner; Kirchhoff's matrix-tree theorem; separating axes; Stein's cross
 lattices (S. K. Stein, Proc. AMS 36, 1972, cited by Goldberg).
+
+**23 Dec 2026, Lean (Proposition 4).** Entry goldberg-revisited-lean commit ca7c53d: `FillsSpaceDirect` (every isometry of
+determinant 1) for all nineteen entries (every member of 5-II-1, 5-II-0, 5-III, 5-IV, 5-VI-1, 5-IX, 5-X; 5-V, 5-VI-0,
+5-VII; Table 4 representatives of the other nine) and the six achiral pieces; 53 compared theorems. dbb jobs gr1d-build
+(baseline build OK) and gr1d-comp (scan, statement comparison, comparator with three kernels: OK, peak 0.86 GB).
+Certificates by `scripts/gen_direct_certs.py` in the entry, from `data/pentahedra.json`.
