@@ -1,0 +1,23 @@
+module
+
+public import Mathlib
+public import GoldbergRevisited.Statement4
+public import GoldbergRevisited.P4Entry
+
+@[expose] public section
+
+/-!
+# Goldberg Revisited, Part IV: Goldberg's space-filling octahedra fill space (proofs)
+
+Each theorem of `Challenge.lean`, stated word for word, proved from the library (`GoldbergRevisited/P4*.lean`). The pieces
+of `Challenge.lean` are the library's pieces, unfolded; the frame `hexF`, the stretch `pcMap` and the maps `dE`, `gE`, `uE`
+of the library are the functions `hexMap`, `stretch111`, `diagMap`, `yzMap`, `axisMap` of the statements
+(`GoldbergRevisited/P4Entry.lean`).
+-/
+
+namespace GoldbergRevisited
+
+open Set
+
+namespace Octahedra
+

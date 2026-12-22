@@ -1,0 +1,216 @@
+"""Part IV (23 Dec 2026): compose the Palomar entry files Challenge.lean, GoldbergRevisited/Statement4.lean and Solution.lean of
+goldberg-revisited-part4-lean from the library sources (corner lists copied verbatim from the modules that define them).
+The definitions block of Challenge.lean is: the Part I-II block of GoldbergRevisited/Statement.lean (verbatim; the library defines
+those definitions there, first in its module, so auxiliary names agree), then namespace Octahedra with self-contained copies of the
+Part IV pieces (no proofs or matches inside definitions, so no auxiliary constants). Statement4.lean holds the Octahedra block.
+Usage (in the entry directory): python3 make_entry.py. With Claude (Anthropic)."""
+import re, os
+LIB = 'GoldbergRevisited'
+def src(f): return open(os.path.join(LIB, f)).read()
+def lit(name, f):
+    s = src(f); m = re.search(r'^def ' + re.escape(name) + r' : Set Space :=\s*(\{.*?\})\s*$', s, re.S | re.M)
+    assert m, (name, f); return ' '.join(m.group(1).split())
+def body(name, f):
+    s = src(f); m = re.search(r'^(?:noncomputable )?def ' + re.escape(name) + r'\b[^\n]*:=\s*(.*?)(?=\n\n|\ntheorem|\n/-)', s, re.S | re.M)
+    assert m, (name, f); return ' '.join(m.group(1).split())
+stmt = src('Statement.lean')
+partI = stmt[stmt.index('namespace GoldbergRevisited'):stmt.index('namespace Heptahedra')].rstrip() + '\n'
+
+D = []   # Octahedra definitions, in order
+def d(text): D.append(text.strip())
+d(f'''/-- Goldberg's gabled rhombohedron (one member) -/
+def gable : Set Space := convexHull ℝ {lit('gablePts', 'P4Gable.lean')}''')
+d(f'''/-- Goldberg's fused triangular prisms (one member) -/
+def fused : Set Space := convexHull ℝ {lit('fusedPts', 'P4Fused.lean')}''')
+d(f'''/-- Goldberg's double bee-cell (the trapezo-rhombic dodecahedron, one member) -/
+def doubleBee : Set Space := convexHull ℝ {lit('beePts', 'P4Bee.lean')}''')
+d(f'''/-- Goldberg's rectangular honeycomb cell 12-II with unequal caps (one member) -/
+def cell12a : Set Space := convexHull ℝ {lit('c12aPts', 'P4Cell12Asym.lean')}''')
+d(f'''/-- Goldberg's trapezoidal honeycomb cell 12-V (one member) -/
+def trap12V : Set Space := convexHull ℝ {lit('trapPts', 'P4Trap12V.lean')}''')
+d(f'''/-- the join of 8-XXI (one member) -/
+def join21 : Set Space := convexHull ℝ {lit('jnPts', 'P4Join21.lean')}''')
+d(f'''/-- the join of 8-XXI-1 (one member) -/
+def join21i : Set Space := convexHull ℝ {lit('jniPts', 'P4Join21i.lean')}''')
+d(f'''/-- Goldberg's ten-of-diamonds -/
+def tenOfDiamonds : Set Space := convexHull ℝ {lit('todPts', 'P4Tod.lean')}''')
+d('''def todLow : Set Space := tenOfDiamonds ∩ {z | inner ℝ (!₂[0, 0, 1] : Space) z ≤ 1 / 2}''')
+d(f'''/-- the pencil cube -/
+def pencil : Set Space := {body('pencil', 'P4Pencil.lean')}''')
+d('''def pencilHalf : Set Space := pencil ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}''')
+d(f'''/-- the truncated octahedron -/
+def truncOct : Set Space := convexHull ℝ {lit('toPts', 'Hepta7XXII.lean')}''')
+for c in ('p4XVIIIcone', 'p4XIXcone', 'p4XXVIIcone', 'p4XXXIcone'):
+    d(f'def {c} : Set Space :=\n  {body(c, "P4TruncOct.lean")}')
+d(f'''/-- Goldberg's sixteen-faced 16-I -/
+def cell16 : Set Space := convexHull ℝ {lit('cell16Pts', 'P4Cell16.lean')}''')
+d('''def cell16Half : Set Space := cell16 ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}''')
+d(f'def q16cone : Set Space :=\n  {body("q16cone", "P4Cell16Twelfths.lean")}')
+d('''def cell16Quarter : Set Space := cell16 ∩ q16cone''')
+for c in ('wXXXIIcone', 'wXXXVIcone'):
+    d(f'def {c} : Set Space :=\n  {body(c, "P4Cell16Twelfths.lean")}')
+for k in ('1', '2', '4'):
+    d(f'def capPrism{k} : Set Space := convexHull ℝ {lit("capPrism" + k + "Pts", "Hepta7XXXIV.lean")}')
+d(f'''def bipyramid : Set Space :=\n  {body('bipyramid', 'P4Bipyramid.lean')}''')
+d(f'''/-- the cell 12-II (and the rhombic dodecahedron, the square honeycomb cell): half-widths `a`, `b`, caps `u`, `w`, half-height `L` -/
+def cell12 (a b u w L : ℝ) : Set Space :=
+  convexHull ℝ {' '.join(re.search(r"def c12Pts : Set Space :=\s*(\{.*?\})", src('P4Cell12.lean'), re.S).group(1).split())}''')
+d(f'''/-- the prism over the centrally symmetric hexagon with a mirror line (Part III) -/
+def hexQ (w b c L dx : ℝ) : Set Space :=
+  convexHull ℝ {' '.join(re.search(r"def hexPts : Set Space :=\s*(\{.*?\})", src('HeptaHex.lean'), re.S).group(1).split())}''')
+def pts(name, f):
+    return ' '.join(re.search(r"def " + name + r" \(H : ℝ\) : Set Space :=\s*(\{.*?\})", src(f), re.S).group(1).split()).replace('sq3', 'Real.sqrt 3')
+d(f'''/-- Part III's pinwheel pieces of height `H` (7-XXVII, 7-XXVIII, 7-XXIX), without the prism below (`g = 0`) -/
+def pinH (f H : ℝ) : Set Space := convexHull ℝ {pts('pinHPts', 'Hepta7XXVII.lean').replace('-H - g', '-H - 0')}''')
+d(f'''def pin6H (f H : ℝ) : Set Space := convexHull ℝ {pts('pin6HPts', 'Hepta7XXVIII.lean').replace('-H - g', '-H - 0')}''')
+d(f'''def pin3H (f H : ℝ) : Set Space := convexHull ℝ {pts('pin3HPts', 'Hepta7XXIX.lean').replace('-H - g', '-H - 0')}''')
+d('''def zslab (h : ℝ) : Set Space := {z | -h ≤ z 2 ∧ z 2 ≤ h}''')
+d('''/-- the regular hexagonal prism of inradius `1/2` and height `2h` (corners on the x- and y-axes as in 8-XXVII-0) -/
+def hexT (h : ℝ) : Set Space :=
+  (fun z : Space => !₂[-(Real.sqrt 3 / 3) * z 1, Real.sqrt 3 / 3 * z 0, z 2]) ''
+    ({z | 0 * z 0 + 1 * z 1 + 0 * z 2 ≤ Real.sqrt 3 / 2} ∩ {z | 0 * z 0 + -1 * z 1 + 0 * z 2 ≤ Real.sqrt 3 / 2} ∩
+      {z | Real.sqrt 3 * z 0 + 1 * z 1 + 0 * z 2 ≤ Real.sqrt 3} ∩ {z | -Real.sqrt 3 * z 0 + -1 * z 1 + 0 * z 2 ≤ Real.sqrt 3} ∩
+      {z | -Real.sqrt 3 * z 0 + 1 * z 1 + 0 * z 2 ≤ Real.sqrt 3} ∩ {z | Real.sqrt 3 * z 0 + -1 * z 1 + 0 * z 2 ≤ Real.sqrt 3} ∩
+      {z | 0 * z 0 + 0 * z 1 + 1 * z 2 ≤ h} ∩ {z | 0 * z 0 + 0 * z 1 + -1 * z 2 ≤ h})''')
+d('''/-- Part III's prism over the type-2 pentagon `(0, 3/8), (-1/4, 5/8), (-11/8, 1/2), (-1, -3/8), (-3/8, -1/2)` of height `H` -/
+def pent7II (H : ℝ) : Set Space :=
+  convexHull ℝ ((fun p : ℝ × ℝ => !₂[p.1, p.2, 0]) '' {(0, 3 / 8), (-1 / 4, 5 / 8), (-1 / 4 - 1 / 2 * (2 + -1 / 4), 5 / 8 + 1 / 2 * (3 / 8 - 5 / 8)), (-1, -(3 / 8)), (-1 / 4 - 1 / 2 * (2 + -1 / 4) + 1, -(5 / 8 + 1 / 2 * (3 / 8 - 5 / 8)))} ∪
+    (fun p : ℝ × ℝ => !₂[p.1, p.2, H]) '' {(0, 3 / 8), (-1 / 4, 5 / 8), (-1 / 4 - 1 / 2 * (2 + -1 / 4), 5 / 8 + 1 / 2 * (3 / 8 - 5 / 8)), (-1, -(3 / 8)), (-1 / 4 - 1 / 2 * (2 + -1 / 4) + 1, -(5 / 8 + 1 / 2 * (3 / 8 - 5 / 8)))})''')
+d('''/-- the stretch by `lam` along `x = y = z` -/
+noncomputable def stretch111 (lam : ℝ) : Space → Space :=
+  fun z => !₂[(2 + lam) / 3 * z 0 + (lam - 1) / 3 * (z 1 + z 2), (2 + lam) / 3 * z 1 + (lam - 1) / 3 * (z 0 + z 2),
+    (2 + lam) / 3 * z 2 + (lam - 1) / 3 * (z 0 + z 1)]''')
+d('''/-- the triangular frame `(u, v, z) ↦ (u + v/2, √3/2 · v, z)` -/
+noncomputable def hexMap : Space → Space := fun z => !₂[z 0 + z 1 / 2, Real.sqrt 3 / 2 * z 1, z 2]''')
+d(f'''/-- Goldberg's thirteen-faced 13-III in the triangular frame (one member) -/
+def cell13 : Set Space := convexHull ℝ {lit('c13Pts', 'P4Cell13.lean')}''')
+d(f'def t13cone : Set Space :=\n  {body("t13cone", "P4Cell13Third.lean")}')
+hp = src('P4HexPrisms.lean')
+for k in ('p8I', 'p8II', 'p8IIs', 'p8III'):
+    d(f'def {k}Prism : Set Space := convexHull ℝ {lit(k + "Pts", "P4HexPrisms.lean")}')
+d('''/-- `diag(a, a, c)` -/
+def diagMap (a c : ℝ) : Space → Space := fun z => !₂[a * z 0, a * z 1, c * z 2]''')
+d('''/-- `x ↦ a x` times the map `[[p, q], [r, s]]` of the `(y, z)`-plane -/
+def yzMap (a p q r s : ℝ) : Space → Space := fun z => !₂[a * z 0, p * z 1 + q * z 2, r * z 1 + s * z 2]''')
+d('''/-- `s I + k u uᵀ`, `u = (1, 1, -1)` -/
+def axisMap (s k : ℝ) : Space → Space := fun z =>
+  !₂[(s + k) * z 0 + k * z 1 - k * z 2, k * z 0 + (s + k) * z 1 - k * z 2, -k * z 0 - k * z 1 + (s + k) * z 2]''')
+d('''/-- the mirror `x ↔ y` -/
+def swapXY : Space → Space := fun z => !₂[z 1, z 0, z 2]''')
+# the pieces
+m3 = re.search(r'def goldberg8IIs \(t r : ℝ\) : Set Space := p8IIsPrism ∩ (\{z \| .*?\})\n', hp).group(1)
+m4 = re.search(r'hexF \'\' \(p8IIIPrism ∩ (\{z \| .*?\})\)\n', hp).group(1)
+P = [
+ ('goldberg8I', '', 'p8IPrism', "8-I (one member): the right prism over a hexagon of the first family, not centrally symmetric"),
+ ('goldberg8II', '', 'p8IIPrism', "8-II (one member): the right prism over a hexagon of the second family only"),
+ ('goldberg8III', '', "hexMap '' p8IIIPrism", "8-III (one member): the right prism over a symmetric hexagon of the third family"),
+ ('goldberg8IIs', ' (t r : ℝ)', f'p8IIsPrism ∩ {m3}', "8-II-s and 8-II-s-0: halves of a symmetric member of 8-II by planes through its 2-fold axis"),
+ ('goldberg8IIIs', ' (t r : ℝ)', f"hexMap '' (p8IIIPrism ∩ {m4})", "8-III-s and 8-III-s-0: halves of 8-III by planes through its 2-fold axis"),
+ ('goldberg8IV', ' (w b c L dx n₀ n₁ n₂ d : ℝ)', 'hexQ w b c L dx ∩ {z | inner ℝ (!₂[n₀, n₁, n₂] : Space) z ≤ d}', "8-IV: central halves of the prism over a centrally symmetric hexagon with a mirror line"),
+ ('goldberg8V', ' (lam : ℝ)', "stretch111 lam '' bipyramid", "8-V: the square bipyramid stretched along its 3-fold axis"),
+ ('goldberg8XXIX', ' (lam : ℝ) (n : Space)', 'goldberg8V lam ∩ {z | inner ℝ n z ≤ 0}', "8-XXIX: central halves of 8-V"),
+ ('goldberg8VI', '', 'gable', "8-VI: the gabled rhombohedron"),
+ ('goldberg8VI0', '', 'fused', "8-VI-0: the fused prisms"),
+ ('goldberg8VII1', ' (a b : ℝ)', 'capPrism2 ∩ {z | inner ℝ (!₂[a, b, 0] : Space) z ≤ 0}', "8-VII-1: halves of the capped cube through its axis"),
+ ('goldberg8VII2', ' (a b : ℝ)', 'capPrism4 ∩ {z | inner ℝ (!₂[a, b, 0] : Space) z ≤ 0}', "8-VII-2: halves of the capped double cube"),
+ ('goldberg8VII3', ' (a b : ℝ)', 'capPrism1 ∩ {z | inner ℝ (!₂[a, b, 0] : Space) z ≤ 0}', "8-VII-3: halves of the capped half-cube"),
+ ('goldberg8VIII', '', 'doubleBee ∩ {z | inner ℝ (!₂[1, -1, 0] : Space) z ≤ 0}', "8-VIII: half of the double bee-cell by its mirror"),
+ ('goldberg8IX', ' (a b u w L : ℝ)', 'cell12 a b u w L ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}', "8-IX: half of 12-II through four edges"),
+ ('goldberg8IXa', '', 'cell12a ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}', "8-IX from 12-II with unequal caps"),
+ ('goldberg8X', '', 'todLow ∩ {z | inner ℝ (!₂[1, 1 / 2, 0] : Space) z ≤ 0}', "8-X: a quarter of the ten-of-diamonds"),
+ ('goldberg8XI', '', 'todLow ∩ {z | inner ℝ (!₂[1, -1, 0] : Space) z ≤ 0}', "8-XI: a quarter of the ten-of-diamonds"),
+ ('goldberg8XII', '', 'pencilHalf ∩ {z | inner ℝ (!₂[0, 1, 0] : Space) z ≤ 0}', "8-XII: a quarter of the pencil cube"),
+ ('goldberg8XIII', '', 'cell12 (Real.sqrt 2) (Real.sqrt 2) 1 1 0 ∩ {z | inner ℝ (!₂[0, 0, -1] : Space) z ≤ 0} ∩ {z | inner ℝ (!₂[2, -1, 0] : Space) z ≤ 0}', "8-XIII: a quarter of the rhombic dodecahedron"),
+ ('goldberg13III', '', "hexMap '' cell13", "13-III (one member)"),
+ ('goldberg8XIV', '', "hexMap '' (cell13 ∩ t13cone)", "8-XIV: a third of 13-III"),
+ ('goldberg8XV', '', '(cell12 1 1 (1 / 2) (1 / 2) (1 / 2) ∩ {z | inner ℝ (!₂[-1, -1, 2] : Space) z ≤ 0}) ∩ {z | inner ℝ (!₂[1, -1, 0] : Space) z ≤ 0}', "8-XV: a quarter of the square honeycomb cell"),
+ ('goldberg8XVI', '', '(cell12 1 1 (1 / 2) (1 / 2) (1 / 2) ∩ {z | inner ℝ (!₂[1, 1, 1] : Space) z ≤ 0}) ∩ {z | inner ℝ (!₂[1, -1, 0] : Space) z ≤ 0}', "8-XVI"),
+ ('goldberg8XVII', '', '(cell12 1 1 (1 / 2) (1 / 2) (1 / 2) ∩ {z | inner ℝ (!₂[3, 0, -4] : Space) z ≤ 0}) ∩ {z | inner ℝ (!₂[0, 1, 0] : Space) z ≤ 0}', "8-XVII"),
+ ('goldberg8XVIII', '', 'truncOct ∩ p4XVIIIcone', "8-XVIII: a sixth of the truncated octahedron"),
+ ('goldberg8XIX', '', 'truncOct ∩ p4XIXcone', "8-XIX"),
+ ('goldberg8XX', '', 'trap12V ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}', "8-XX: half of 12-V by its mirror"),
+ ('goldberg8XXI', '', 'join21', "8-XXI (one member)"),
+ ('goldberg8XXI1', '', 'join21i', "8-XXI-1 (one member)"),
+ ('goldberg8XXIV', ' (f H h : ℝ)', 'pinH f H ∩ zslab h', "8-XXIV: slices of 7-XXVII"),
+ ('goldberg8XXV', ' (f H h : ℝ)', 'pin6H f H ∩ zslab h', "8-XXV: slices of 7-XXVIII"),
+ ('goldberg8XXVI', ' (f H h : ℝ)', 'pin3H f H ∩ zslab h', "8-XXVI: slices of 7-XXIX"),
+ ('goldberg8XXVII', '', 'truncOct ∩ p4XXVIIcone', "8-XXVII"),
+ ('goldberg8XXVII0', ' (f H h : ℝ)', 'pin3H f H ∩ hexT h', "8-XXVII-0: hexagonal cuts of 7-XXIX"),
+ ('goldberg8XXVIII', ' (H k : ℝ)', 'pent7II H ∩ {z | inner ℝ (!₂[k, -k, 1] : Space) z ≤ H / 2 - 5 / 8 * k}', "8-XXVIII: halves of the symmetric pentagonal prism through its 2-fold axis"),
+ ('goldberg8XXXI', '', 'truncOct ∩ p4XXXIcone', "8-XXXI"),
+ ('goldberg8XXXII', '', 'cell16Quarter ∩ wXXXIIcone', "8-XXXII: a third of the nine-faced quarter of 16-I"),
+ ('goldberg8XXXIII', '', 'cell16Half ∩ {z | inner ℝ (!₂[0, 1, -1] : Space) z ≤ 0}', "8-XXXIII: a quarter of 16-I"),
+ ('goldberg8XXXIV', '', 'cell16Half ∩ {z | inner ℝ (!₂[0, 1, 0] : Space) z ≤ 0}', "8-XXXIV: a quarter of 16-I"),
+ ('goldberg8XXXV', '', 'pencil ∩ {z | inner ℝ (!₂[0, 1, -1] : Space) z ≤ 0}', "8-XXXV: half of the pencil cube"),
+ ('goldberg7XXXVI', '', 'cell16Quarter ∩ wXXXVIcone', "7-XXXVI: a third of the nine-faced quarter of 16-I"),
+]
+for n, args, b, doc in P:
+    d(f'/-- **{doc}** -/\ndef {n}{args} : Set Space :=\n  {b}')
+T = [  # (name, binders, conclusion, proof)
+ ('goldberg8I_fillsSpace', '', 'FillsSpace goldberg8I', 'exact _root_.GoldbergRevisited.goldberg8I_fillsSpace'),
+ ('goldberg8II_fillsSpace', '', 'FillsSpace goldberg8II', 'exact _root_.GoldbergRevisited.goldberg8II_fillsSpace'),
+ ('goldberg8III_fillsSpace', '', 'FillsSpace goldberg8III', "have h := _root_.GoldbergRevisited.goldberg8III_fillsSpace\n  rw [_root_.GoldbergRevisited.goldberg8III, hexF_image] at h\n  exact h"),
+ ('goldberg8IIs_fillsSpace', ' (t r : ℝ) (hn : ¬ (t = 0 ∧ r = 0))', 'FillsSpace (goldberg8IIs t r)', 'exact _root_.GoldbergRevisited.goldberg8IIs_fillsSpace t r hn'),
+ ('goldberg8IIIs_fillsSpace', ' (t r : ℝ) (hn : ¬ (t = 0 ∧ r = 0))', 'FillsSpace (goldberg8IIIs t r)', "have h := _root_.GoldbergRevisited.goldberg8IIIs_fillsSpace t r hn\n  rw [_root_.GoldbergRevisited.goldberg8IIIs, hexF_image] at h\n  exact h"),
+ ('goldberg8IV_fillsSpace', ' {w b c L dx : ℝ} (hw : 0 < w) (hb : 0 < b) (hc : 0 < c) (hL : 0 < L) {n₀ n₁ n₂ d : ℝ} (hn : ¬ (n₀ = 0 ∧ n₁ = 0 ∧ n₂ = 0)) (hd : 2 * d = n₀ * dx + n₂ * L)', 'FillsSpace (goldberg8IV w b c L dx n₀ n₁ n₂ d)', 'exact _root_.GoldbergRevisited.goldberg8IV_fillsSpace hw hb hc hL hn hd'),
+ ('goldberg8V_fillsSpace', ' (lam : ℝ) (hl : 0 < lam)', 'FillsSpace (goldberg8V lam)', "have h := _root_.GoldbergRevisited.goldberg8V_fillsSpace lam hl\n  rw [_root_.GoldbergRevisited.goldberg8V, pcMap_image] at h\n  exact h"),
+ ('goldberg8XXIX_fillsSpace', ' (lam : ℝ) (hl : 0 < lam) {n : Space} (hn : n ≠ 0)', 'FillsSpace (goldberg8XXIX lam n)', "have h := _root_.GoldbergRevisited.goldberg8XXIX_fillsSpace lam hl hn\n  rw [_root_.GoldbergRevisited.goldberg8XXIX, _root_.GoldbergRevisited.goldberg8V, pcMap_image] at h\n  exact h"),
+ ('goldberg8VI_fillsSpace', '', 'FillsSpace goldberg8VI', 'exact _root_.GoldbergRevisited.goldberg8VI_fillsSpace'),
+ ('goldberg8VI_image', ' {s k : ℝ} (h : s * s * (s + 3 * k) ≠ 0)', "FillsSpace (axisMap s k '' goldberg8VI)", "have h' := _root_.GoldbergRevisited.goldberg8VI_image h\n  rw [show (⇑(uE h) : Space → Space) = axisMap s k from funext fun z => uE_apply h z] at h'\n  exact h'"),
+ ('goldberg8VI0_fillsSpace', '', 'FillsSpace goldberg8VI0', 'exact _root_.GoldbergRevisited.goldberg8VI0_fillsSpace'),
+ ('goldberg8VI0_image', ' (A : Space ≃L[ℝ] Space)', "FillsSpace (A '' goldberg8VI0)", 'exact _root_.GoldbergRevisited.goldberg8VI0_image A'),
+ ('goldberg8VII1_fillsSpace', ' {a b : ℝ} (hn : ¬ (a = 0 ∧ b = 0))', 'FillsSpace (goldberg8VII1 a b)', 'exact _root_.GoldbergRevisited.goldberg8VII1_fillsSpace hn'),
+ ('goldberg8VII2_fillsSpace', ' {a b : ℝ} (hn : ¬ (a = 0 ∧ b = 0))', 'FillsSpace (goldberg8VII2 a b)', 'exact _root_.GoldbergRevisited.goldberg8VII2_fillsSpace hn'),
+ ('goldberg8VII3_fillsSpace', ' {a b : ℝ} (hn : ¬ (a = 0 ∧ b = 0))', 'FillsSpace (goldberg8VII3 a b)', 'exact _root_.GoldbergRevisited.goldberg8VII3_fillsSpace hn'),
+ ('goldberg8VIII_fillsSpace', '', 'FillsSpace goldberg8VIII', 'exact _root_.GoldbergRevisited.goldberg8VIII_fillsSpace'),
+ ('goldberg8VIII_image', ' (A : Space ≃L[ℝ] Space) (hA : ∀ z, A (swapXY z) = swapXY (A z))', "FillsSpace (A '' goldberg8VIII)", "exact _root_.GoldbergRevisited.goldberg8VIII_image A (fun z => by rw [sigXY_apply, sigXY_apply]; exact hA z)"),
+ ('goldberg8IX_fillsSpace', ' {a b u w L : ℝ} (ha : 0 < a) (hb : 0 < b) (hu : 0 < u) (hw : 0 < w) (hL : 0 ≤ L)', 'FillsSpace (goldberg8IX a b u w L)', 'exact _root_.GoldbergRevisited.goldberg8IX_fillsSpace ha hb hu hw hL'),
+ ('goldberg8IXa_fillsSpace', '', 'FillsSpace goldberg8IXa', 'exact _root_.GoldbergRevisited.goldberg8IXa_fillsSpace'),
+ ('goldberg8IXa_image', ' {a p q r s : ℝ} (h : a * (p * s - q * r) ≠ 0)', "FillsSpace (yzMap a p q r s '' goldberg8IXa)", "have h' := _root_.GoldbergRevisited.goldberg8IXa_image h\n  rw [show (⇑(gE h) : Space → Space) = yzMap a p q r s from funext fun z => gE_apply h z] at h'\n  exact h'"),
+ ('goldberg8X_fillsSpace', '', 'FillsSpace goldberg8X', 'exact _root_.GoldbergRevisited.goldberg8X_fillsSpace'),
+ ('goldberg8XI_fillsSpace', '', 'FillsSpace goldberg8XI', 'exact _root_.GoldbergRevisited.goldberg8XI_fillsSpace'),
+ ('goldberg8XII_fillsSpace', '', 'FillsSpace goldberg8XII', 'exact _root_.GoldbergRevisited.goldberg8XII_fillsSpace'),
+ ('goldberg8XIII_fillsSpace', '', 'FillsSpace goldberg8XIII', 'exact _root_.GoldbergRevisited.goldberg8XIII_fillsSpace'),
+ ('goldberg13III_fillsSpace', '', 'FillsSpace goldberg13III', "have h := _root_.GoldbergRevisited.goldberg13III_fillsSpace\n  rw [_root_.GoldbergRevisited.goldberg13III, hexF_image] at h\n  exact h"),
+ ('goldberg13III_image', ' {a c : ℝ} (ha : a ≠ 0) (hc : c ≠ 0)', "FillsSpace (diagMap a c '' goldberg13III)", "have h := _root_.GoldbergRevisited.c13_image ha hc\n  rw [_root_.GoldbergRevisited.goldberg13III, hexF_image, dE_fun] at h\n  exact h"),
+ ('goldberg8XIV_fillsSpace', '', 'FillsSpace goldberg8XIV', "have h := _root_.GoldbergRevisited.goldberg8XIV_fillsSpace\n  rw [_root_.GoldbergRevisited.goldberg8XIV, hexF_image] at h\n  exact h"),
+ ('goldberg8XIV_image', ' {a c : ℝ} (ha : a ≠ 0) (hc : c ≠ 0)', "FillsSpace (diagMap a c '' goldberg8XIV)", "have h := _root_.GoldbergRevisited.goldberg8XIV_image ha hc\n  rw [_root_.GoldbergRevisited.goldberg8XIV, hexF_image, dE_fun] at h\n  exact h"),
+ ('goldberg8XV_fillsSpace', '', 'FillsSpace goldberg8XV', 'exact _root_.GoldbergRevisited.goldberg8XV_fillsSpace'),
+ ('goldberg8XVI_fillsSpace', '', 'FillsSpace goldberg8XVI', 'exact _root_.GoldbergRevisited.goldberg8XVI_fillsSpace'),
+ ('goldberg8XVII_fillsSpace', '', 'FillsSpace goldberg8XVII', 'exact _root_.GoldbergRevisited.goldberg8XVII_fillsSpace'),
+ ('goldberg8XVIII_fillsSpace', '', 'FillsSpace goldberg8XVIII', 'exact _root_.GoldbergRevisited.goldberg8XVIII_fillsSpace'),
+ ('goldberg8XIX_fillsSpace', '', 'FillsSpace goldberg8XIX', 'exact _root_.GoldbergRevisited.goldberg8XIX_fillsSpace'),
+ ('goldberg8XX_fillsSpace', '', 'FillsSpace goldberg8XX', 'exact _root_.GoldbergRevisited.goldberg8XX_fillsSpace'),
+ ('goldberg8XX_image', ' {a c : ℝ} (ha : a ≠ 0) (hc : c ≠ 0)', "FillsSpace (diagMap a c '' goldberg8XX)", "have h := _root_.GoldbergRevisited.goldberg8XX_image ha hc\n  rw [dE_fun] at h\n  exact h"),
+ ('goldberg8XXI_fillsSpace', '', 'FillsSpace goldberg8XXI', 'exact _root_.GoldbergRevisited.goldberg8XXI_fillsSpace'),
+ ('goldberg8XXI_image', ' {a c : ℝ} (ha : a ≠ 0) (hc : c ≠ 0)', "FillsSpace (diagMap a c '' goldberg8XXI)", "have h := _root_.GoldbergRevisited.goldberg8XXI_image ha hc\n  rw [dE_fun] at h\n  exact h"),
+ ('goldberg8XXI1_fillsSpace', '', 'FillsSpace goldberg8XXI1', 'exact _root_.GoldbergRevisited.goldberg8XXI1_fillsSpace'),
+ ('goldberg8XXI1_image', ' {a c : ℝ} (ha : a ≠ 0) (hc : c ≠ 0)', "FillsSpace (diagMap a c '' goldberg8XXI1)", "have h := _root_.GoldbergRevisited.goldberg8XXI1_image ha hc\n  rw [dE_fun] at h\n  exact h"),
+ ('goldberg8XXIV_fillsSpace', ' {f H h : ℝ} (hf0 : 0 ≤ f) (hf1 : f ≤ 1 / 2) (hH : 0 < H) (hh : 0 < h) (hhH : h ≤ H)', 'FillsSpace (goldberg8XXIV f H h)', 'exact _root_.GoldbergRevisited.goldberg8XXIV_fillsSpace hf0 hf1 hH hh hhH'),
+ ('goldberg8XXV_fillsSpace', ' {f H h : ℝ} (hf0 : 0 ≤ f) (hf1 : f ≤ 1 / 2) (hH : 0 < H) (hh : 0 < h) (hhH : h ≤ H)', 'FillsSpace (goldberg8XXV f H h)', 'exact _root_.GoldbergRevisited.goldberg8XXV_fillsSpace hf0 hf1 hH hh hhH'),
+ ('goldberg8XXVI_fillsSpace', ' {f H h : ℝ} (hf0 : 0 ≤ f) (hf1 : f ≤ 1 / 2) (hH : 0 < H) (hh : 0 < h) (hhH : h ≤ H)', 'FillsSpace (goldberg8XXVI f H h)', 'exact _root_.GoldbergRevisited.goldberg8XXVI_fillsSpace hf0 hf1 hH hh hhH'),
+ ('goldberg8XXVII_fillsSpace', '', 'FillsSpace goldberg8XXVII', 'exact _root_.GoldbergRevisited.goldberg8XXVII_fillsSpace'),
+ ('goldberg8XXVII0_fillsSpace', ' {f H h : ℝ} (hf0 : 0 ≤ f) (hf1 : f ≤ 1 / 2) (hH : 0 < H) (hh : 0 < h) (hhH : h ≤ H)', 'FillsSpace (goldberg8XXVII0 f H h)', "have h' := _root_.GoldbergRevisited.goldberg8XXVII0_fillsSpace hf0 hf1 hH hh hhH\n  rw [_root_.GoldbergRevisited.goldberg8XXVII0, hexT_eq] at h'\n  exact h'"),
+ ('goldberg8XXVIII_fillsSpace', ' {H : ℝ} (hH : 0 < H) (k : ℝ)', 'FillsSpace (goldberg8XXVIII H k)', 'exact _root_.GoldbergRevisited.goldberg8XXVIII_fillsSpace hH k'),
+ ('goldberg8XXXI_fillsSpace', '', 'FillsSpace goldberg8XXXI', 'exact _root_.GoldbergRevisited.goldberg8XXXI_fillsSpace'),
+ ('goldberg8XXXII_fillsSpace', '', 'FillsSpace goldberg8XXXII', 'exact _root_.GoldbergRevisited.goldberg8XXXII_fillsSpace'),
+ ('goldberg8XXXIII_fillsSpace', '', 'FillsSpace goldberg8XXXIII', 'exact _root_.GoldbergRevisited.goldberg8XXXIII_fillsSpace'),
+ ('goldberg8XXXIV_fillsSpace', '', 'FillsSpace goldberg8XXXIV', 'exact _root_.GoldbergRevisited.goldberg8XXXIV_fillsSpace'),
+ ('goldberg8XXXV_fillsSpace', '', 'FillsSpace goldberg8XXXV', 'exact _root_.GoldbergRevisited.goldberg8XXXV_fillsSpace'),
+ ('goldberg7XXXVI_fillsSpace', '', 'FillsSpace goldberg7XXXVI', 'exact _root_.GoldbergRevisited.goldberg7XXXVI_fillsSpace'),
+]
+octa = 'namespace Octahedra\n\nopen Set\n\n' + '\n\n'.join(D) + '\n\nend Octahedra\n'
+HDR = open('scripts/challenge_header.txt').read()
+defs_block = partI + '\n' + octa + '\n-- END DEFINITIONS\n'
+ch = HDR + defs_block + '\nnamespace Octahedra\n\nopen Set\n\n' + '\n\n'.join(
+    f'theorem {n}{b} : {c} := by\n  sorry' for n, b, c, _ in T) + '\n\nend Octahedra\n\nend GoldbergRevisited\n'
+open('Challenge.lean', 'w').write(ch)
+st = open('scripts/statement4_header.txt').read() + 'namespace GoldbergRevisited\n\n' + octa + '\nend GoldbergRevisited\n'
+open(os.path.join(LIB, 'Statement4.lean'), 'w').write(st)
+so = open('scripts/solution_header.txt').read() + '\n\n'.join(
+    f'theorem {n}{b} : {c} := by\n  {p}' for n, b, c, p in T) + '\n\nend Octahedra\n\nend GoldbergRevisited\n'
+open('Solution.lean', 'w').write(so)
+import json
+cj = json.load(open('comparator.json')); cj['theorem_names'] = ['GoldbergRevisited.Octahedra.' + n for n, _, _, _ in T]
+json.dump(cj, open('comparator.json', 'w'), indent=2); open('comparator.json', 'a').write('\n')
+print('Challenge.lean', ch.count('\n'), 'lines', len(ch.encode()), 'bytes;', len(T), 'theorems;', len(D), 'definitions')

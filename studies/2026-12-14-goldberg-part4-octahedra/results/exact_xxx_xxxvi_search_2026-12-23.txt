@@ -1,0 +1,204 @@
+controls: 16-I x >= 0 cap y >= 0: ('F8 E14 125-44', Fraction(16, 1)) (8-XXXIV 125-44, volume 16); x >= 0 cap y + z <= 0: ('F8 E15 224-36', Fraction(16, 1)) (8-XXXIII 224-36, volume 16); (information: hexagonal prism, frame u <= 0 cap v <= 0, a 60-degree wedge: ('F5 E9 32-6', Fraction(1, 1)))
+PROGRESS 0.00 xxx 1/4
+PROGRESS 0.10 xxx 1/4
+PROGRESS 0.19 xxx 1/4
+PROGRESS 0.29 xxx 1/4
+PROGRESS 0.39 xxx 1/4
+PROGRESS 0.48 xxx 1/4
+PROGRESS 0.58 xxx 1/4
+PROGRESS 0.68 xxx 1/4
+PROGRESS 0.78 xxx 1/4
+PROGRESS 0.87 xxx 1/4
+PROGRESS 0.97 xxx 1/4
+8-XXX search, hexagonal prism h = 1/4 (volume 3/2 in frame units): 289 planes, 41616 pairs, 166464 cells, 39396 octahedral cells in 19 formulas; cells with 3113-(12): 0
+   octahedral formulas met: ['1052-28', '1151-1(10)', '1232-1(10)', '125-125', '1331-(12)', '1412-(12)', '143-117', '143-36', '161-28', '2060-(12)', '242-28', '260-1(10)', '341-1(10)', '422-1(10)', '44-44', '440-(12)', '602-(12)', '62-36', '80-28']
+PROGRESS 0.00 xxx 1/2
+PROGRESS 0.10 xxx 1/2
+PROGRESS 0.19 xxx 1/2
+PROGRESS 0.29 xxx 1/2
+PROGRESS 0.39 xxx 1/2
+PROGRESS 0.48 xxx 1/2
+PROGRESS 0.58 xxx 1/2
+PROGRESS 0.68 xxx 1/2
+PROGRESS 0.78 xxx 1/2
+PROGRESS 0.87 xxx 1/2
+PROGRESS 0.97 xxx 1/2
+8-XXX search, hexagonal prism h = 1/2 (volume 3 in frame units): 289 planes, 41616 pairs, 166464 cells, 47798 octahedral cells in 36 formulas; cells with 3113-(12): 208
+   octahedral formulas met: ['10124-28', '10322-(12)', '1034-36', '1052-28', '11213-(12)', '1133-28', '1151-1(10)', '1214-28', '1232-1(10)', '125-125', '1313-1(10)', '1331-(12)', '1412-(12)', '143-117', '143-36', '161-28', '2060-(12)', '2123-1(10)', '2141-(12)', '2204-1(10)', '2222-(12)', '224-117', '224-36', '242-28', '260-1(10)', '3113-(12)', '323-28', '341-1(10)', '4004-(12)', '404-28', '422-1(10)', '44-44', '440-(12)', '602-(12)', '62-36', '80-28']
+PROGRESS 0.00 xxx 3/4
+PROGRESS 0.10 xxx 3/4
+PROGRESS 0.19 xxx 3/4
+PROGRESS 0.29 xxx 3/4
+PROGRESS 0.39 xxx 3/4
+PROGRESS 0.48 xxx 3/4
+PROGRESS 0.58 xxx 3/4
+PROGRESS 0.68 xxx 3/4
+PROGRESS 0.78 xxx 3/4
+PROGRESS 0.87 xxx 3/4
+PROGRESS 0.97 xxx 3/4
+8-XXX search, hexagonal prism h = 3/4 (volume 9/2 in frame units): 289 planes, 41616 pairs, 166464 cells, 52588 octahedral cells in 36 formulas; cells with 3113-(12): 1152
+   octahedral formulas met: ['10124-28', '10322-(12)', '1034-36', '1052-28', '11132-(12)', '11213-(12)', '1133-28', '1151-1(10)', '1214-28', '1232-1(10)', '125-125', '1313-1(10)', '1331-(12)', '1412-(12)', '143-36', '161-28', '2060-(12)', '2123-1(10)', '2141-(12)', '2204-1(10)', '2222-(12)', '224-117', '224-36', '242-28', '260-1(10)', '3113-(12)', '323-28', '341-1(10)', '4004-(12)', '404-28', '422-1(10)', '44-44', '440-(12)', '602-(12)', '62-36', '80-28']
+PROGRESS 0.00 xxx 1
+PROGRESS 0.10 xxx 1
+PROGRESS 0.19 xxx 1
+PROGRESS 0.29 xxx 1
+PROGRESS 0.39 xxx 1
+PROGRESS 0.48 xxx 1
+PROGRESS 0.58 xxx 1
+PROGRESS 0.68 xxx 1
+PROGRESS 0.78 xxx 1
+PROGRESS 0.87 xxx 1
+PROGRESS 0.97 xxx 1
+8-XXX search, hexagonal prism h = 1 (volume 6 in frame units): 289 planes, 41616 pairs, 166464 cells, 43810 octahedral cells in 37 formulas; cells with 3113-(12): 200
+   octahedral formulas met: ['10124-28', '10322-(12)', '1034-36', '1052-28', '11132-(12)', '11213-(12)', '1133-28', '1151-1(10)', '1214-28', '1232-1(10)', '125-125', '1313-1(10)', '1331-(12)', '1412-(12)', '143-117', '143-36', '161-28', '2060-(12)', '2123-1(10)', '2141-(12)', '2204-1(10)', '2222-(12)', '224-117', '224-36', '242-28', '260-1(10)', '3113-(12)', '323-28', '341-1(10)', '4004-(12)', '404-28', '422-1(10)', '44-44', '440-(12)', '602-(12)', '62-36', '80-28']
+PROGRESS 0.00 xxx 3/2
+PROGRESS 0.10 xxx 3/2
+PROGRESS 0.19 xxx 3/2
+PROGRESS 0.29 xxx 3/2
+PROGRESS 0.39 xxx 3/2
+PROGRESS 0.48 xxx 3/2
+PROGRESS 0.58 xxx 3/2
+PROGRESS 0.68 xxx 3/2
+PROGRESS 0.78 xxx 3/2
+PROGRESS 0.87 xxx 3/2
+PROGRESS 0.97 xxx 3/2
+8-XXX search, hexagonal prism h = 3/2 (volume 9 in frame units): 289 planes, 41616 pairs, 166464 cells, 37206 octahedral cells in 36 formulas; cells with 3113-(12): 424
+   octahedral formulas met: ['10124-28', '10322-(12)', '1034-36', '1052-28', '11132-(12)', '11213-(12)', '1133-28', '1151-1(10)', '1214-28', '1232-1(10)', '125-125', '1313-1(10)', '1331-(12)', '1412-(12)', '143-36', '161-28', '2060-(12)', '2123-1(10)', '2141-(12)', '2204-1(10)', '2222-(12)', '224-117', '224-36', '242-28', '260-1(10)', '3113-(12)', '323-28', '341-1(10)', '4004-(12)', '404-28', '422-1(10)', '44-44', '440-(12)', '602-(12)', '62-36', '80-28']
+PROGRESS 0.00 xxx 2
+PROGRESS 0.10 xxx 2
+PROGRESS 0.19 xxx 2
+PROGRESS 0.29 xxx 2
+PROGRESS 0.39 xxx 2
+PROGRESS 0.48 xxx 2
+PROGRESS 0.58 xxx 2
+PROGRESS 0.68 xxx 2
+PROGRESS 0.78 xxx 2
+PROGRESS 0.87 xxx 2
+PROGRESS 0.97 xxx 2
+8-XXX search, hexagonal prism h = 2 (volume 12 in frame units): 289 planes, 41616 pairs, 166464 cells, 27428 octahedral cells in 36 formulas; cells with 3113-(12): 40
+   octahedral formulas met: ['10124-28', '10322-(12)', '1034-36', '1052-28', '11213-(12)', '1133-28', '1151-1(10)', '1214-28', '1232-1(10)', '125-125', '1313-1(10)', '1331-(12)', '1412-(12)', '143-117', '143-36', '161-28', '2060-(12)', '2123-1(10)', '2141-(12)', '2204-1(10)', '2222-(12)', '224-117', '224-36', '242-28', '260-1(10)', '3113-(12)', '323-28', '341-1(10)', '4004-(12)', '404-28', '422-1(10)', '44-44', '440-(12)', '602-(12)', '62-36', '80-28']
+PROGRESS 0.00 xxx 3
+PROGRESS 0.10 xxx 3
+PROGRESS 0.19 xxx 3
+PROGRESS 0.29 xxx 3
+PROGRESS 0.39 xxx 3
+PROGRESS 0.48 xxx 3
+PROGRESS 0.58 xxx 3
+PROGRESS 0.68 xxx 3
+PROGRESS 0.78 xxx 3
+PROGRESS 0.87 xxx 3
+PROGRESS 0.97 xxx 3
+8-XXX search, hexagonal prism h = 3 (volume 18 in frame units): 289 planes, 41616 pairs, 166464 cells, 19112 octahedral cells in 34 formulas; cells with 3113-(12): 24
+   octahedral formulas met: ['10124-28', '10322-(12)', '1034-36', '1052-28', '11213-(12)', '1133-28', '1151-1(10)', '1214-28', '1232-1(10)', '125-125', '1313-1(10)', '1331-(12)', '1412-(12)', '143-36', '161-28', '2060-(12)', '2123-1(10)', '2141-(12)', '2204-1(10)', '2222-(12)', '224-117', '224-36', '242-28', '260-1(10)', '3113-(12)', '323-28', '341-1(10)', '4004-(12)', '404-28', '422-1(10)', '44-44', '440-(12)', '62-36', '80-28']
+PROGRESS 0.00 16i 1
+PROGRESS 0.10 16i 1
+PROGRESS 0.19 16i 1
+PROGRESS 0.29 16i 1
+PROGRESS 0.39 16i 1
+PROGRESS 0.48 16i 1
+PROGRESS 0.58 16i 1
+PROGRESS 0.68 16i 1
+PROGRESS 0.78 16i 1
+PROGRESS 0.87 16i 1
+PROGRESS 0.97 16i 1
+8-XXXVI search, 16-I stretched by 1 along (1,1,1) (volume 64): 289 planes, 41616 pairs, 166464 cells, 24222 octahedral cells; cells with 2024-28: 0
+   octahedral formulas met: ['10043-109', '10124-109', '10124-28', '10142-1(10)', '10223-1(10)', '1034-117', '1052-28', '11033-1(10)', '1115-36', '11213-(12)', '1133-28', '1232-1(10)', '125-125', '125-44', '143-117', '143-36', '161-28', '20042-(12)', '224-36', '26-133', '26-214', '323-28', '404-28', '44-125', '8-222']
+   halves by one plane with eleven faces: {'F11 E22 11207-58': 66, 'F11 E21 2036-66': 21, 'F11 E20 1127-155': 12}
+PROGRESS 0.00 16i 1/3
+PROGRESS 0.10 16i 1/3
+PROGRESS 0.19 16i 1/3
+PROGRESS 0.29 16i 1/3
+PROGRESS 0.39 16i 1/3
+PROGRESS 0.48 16i 1/3
+PROGRESS 0.58 16i 1/3
+PROGRESS 0.68 16i 1/3
+PROGRESS 0.78 16i 1/3
+PROGRESS 0.87 16i 1/3
+PROGRESS 0.97 16i 1/3
+8-XXXVI search, 16-I stretched by 1/3 along (1,1,1) (volume 64/3): 289 planes, 41616 pairs, 166464 cells, 18090 octahedral cells; cells with 2024-28: 0
+   octahedral formulas met: ['10025-117', '10043-109', '10124-109', '10124-28', '10142-1(10)', '10223-1(10)', '1034-117', '1052-28', '11033-1(10)', '11213-(12)', '1133-28', '1214-28', '1232-1(10)', '125-44', '143-36', '161-28', '20042-(12)', '2123-1(10)', '224-36', '26-133', '323-28', '404-28', '44-125']
+   halves by one plane with eleven faces: {'F11 E22 11207-58': 45, 'F11 E21 2036-66': 15}
+PROGRESS 0.00 16i 1/2
+PROGRESS 0.10 16i 1/2
+PROGRESS 0.19 16i 1/2
+PROGRESS 0.29 16i 1/2
+PROGRESS 0.39 16i 1/2
+PROGRESS 0.48 16i 1/2
+PROGRESS 0.58 16i 1/2
+PROGRESS 0.68 16i 1/2
+PROGRESS 0.78 16i 1/2
+PROGRESS 0.87 16i 1/2
+PROGRESS 0.97 16i 1/2
+8-XXXVI search, 16-I stretched by 1/2 along (1,1,1) (volume 32): 289 planes, 41616 pairs, 166464 cells, 20856 octahedral cells; cells with 2024-28: 0
+   octahedral formulas met: ['10043-109', '10124-109', '10124-28', '10142-1(10)', '10223-1(10)', '10304-1(10)', '1034-117', '1052-28', '11033-1(10)', '11213-(12)', '1133-28', '1214-28', '1232-1(10)', '125-125', '125-44', '143-117', '143-36', '161-28', '20042-(12)', '2123-1(10)', '224-36', '26-214', '323-28', '404-28', '44-125']
+   halves by one plane with eleven faces: {'F11 E22 11207-58': 42, 'F11 E21 2036-66': 27}
+PROGRESS 0.00 16i 2/3
+PROGRESS 0.10 16i 2/3
+PROGRESS 0.19 16i 2/3
+PROGRESS 0.29 16i 2/3
+PROGRESS 0.39 16i 2/3
+PROGRESS 0.48 16i 2/3
+PROGRESS 0.58 16i 2/3
+PROGRESS 0.68 16i 2/3
+PROGRESS 0.78 16i 2/3
+PROGRESS 0.87 16i 2/3
+PROGRESS 0.97 16i 2/3
+8-XXXVI search, 16-I stretched by 2/3 along (1,1,1) (volume 128/3): 289 planes, 41616 pairs, 166464 cells, 20961 octahedral cells; cells with 2024-28: 6
+   octahedral formulas met: ['10025-117', '10043-109', '10124-109', '10124-28', '10142-1(10)', '1016-125', '10223-1(10)', '10304-1(10)', '1034-117', '1052-28', '11033-1(10)', '11213-(12)', '1133-28', '1214-28', '1232-1(10)', '125-125', '125-44', '1313-1(10)', '143-117', '143-36', '161-28', '20042-(12)', '2024-28', '2123-1(10)', '224-36', '26-133', '26-214', '323-28', '404-28', '44-125', '8-222']
+   halves by one plane with eleven faces: {'F11 E22 11207-58': 54, 'F11 E21 2036-66': 21, 'F11 E22 2135-58': 3}
+PROGRESS 0.00 16i 3/2
+PROGRESS 0.10 16i 3/2
+PROGRESS 0.19 16i 3/2
+PROGRESS 0.29 16i 3/2
+PROGRESS 0.39 16i 3/2
+PROGRESS 0.48 16i 3/2
+PROGRESS 0.58 16i 3/2
+PROGRESS 0.68 16i 3/2
+PROGRESS 0.78 16i 3/2
+PROGRESS 0.87 16i 3/2
+PROGRESS 0.97 16i 3/2
+8-XXXVI search, 16-I stretched by 3/2 along (1,1,1) (volume 96): 289 planes, 41616 pairs, 166464 cells, 20460 octahedral cells; cells with 2024-28: 6
+   octahedral formulas met: ['10043-109', '10142-1(10)', '10223-1(10)', '10304-1(10)', '1034-117', '1052-28', '11033-1(10)', '1115-117', '11213-(12)', '1133-28', '1214-28', '1232-1(10)', '125-125', '125-44', '1313-1(10)', '143-117', '143-36', '161-28', '20042-(12)', '2024-28', '2123-1(10)', '2204-1(10)', '224-36', '323-28', '404-28', '44-125']
+   halves by one plane with eleven faces: {'F11 E22 11207-58': 63, 'F11 E22 2135-58': 8, 'F11 E21 2036-66': 18}
+PROGRESS 0.00 16i 2
+PROGRESS 0.10 16i 2
+PROGRESS 0.19 16i 2
+PROGRESS 0.29 16i 2
+PROGRESS 0.39 16i 2
+PROGRESS 0.48 16i 2
+PROGRESS 0.58 16i 2
+PROGRESS 0.68 16i 2
+PROGRESS 0.78 16i 2
+PROGRESS 0.87 16i 2
+PROGRESS 0.97 16i 2
+8-XXXVI search, 16-I stretched by 2 along (1,1,1) (volume 128): 289 planes, 41616 pairs, 166464 cells, 22080 octahedral cells; cells with 2024-28: 18
+   octahedral formulas met: ['10025-117', '10043-109', '10124-109', '10124-28', '10142-1(10)', '1016-125', '10223-1(10)', '1034-117', '1052-28', '11033-1(10)', '1115-117', '1115-36', '11213-(12)', '1133-28', '1214-28', '1232-1(10)', '125-125', '125-44', '143-117', '143-36', '161-28', '20042-(12)', '2024-28', '2123-1(10)', '224-117', '224-36', '26-133', '26-214', '323-28', '404-28', '44-125', '8-222']
+   halves by one plane with eleven faces: {'F11 E22 11207-58': 82, 'F11 E21 2036-66': 21, 'F11 E22 2135-58': 2, 'F11 E20 1127-155': 3}
+PROGRESS 0.00 16i 3
+PROGRESS 0.10 16i 3
+PROGRESS 0.19 16i 3
+PROGRESS 0.29 16i 3
+PROGRESS 0.39 16i 3
+PROGRESS 0.48 16i 3
+PROGRESS 0.58 16i 3
+PROGRESS 0.68 16i 3
+PROGRESS 0.78 16i 3
+PROGRESS 0.87 16i 3
+PROGRESS 0.97 16i 3
+8-XXXVI search, 16-I stretched by 3 along (1,1,1) (volume 192): 289 planes, 41616 pairs, 166464 cells, 20208 octahedral cells; cells with 2024-28: 12
+   octahedral formulas met: ['10043-109', '10124-109', '10142-1(10)', '10223-1(10)', '10304-1(10)', '1034-117', '1052-28', '11033-1(10)', '1115-117', '11213-(12)', '1133-28', '1214-28', '1232-1(10)', '125-125', '125-44', '1313-1(10)', '143-117', '143-36', '161-28', '20042-(12)', '2024-28', '2123-1(10)', '2204-1(10)', '224-117', '224-36', '323-28', '404-28', '44-125']
+   halves by one plane with eleven faces: {'F11 E22 11207-58': 78, 'F11 E22 2135-58': 6, 'F11 E21 2036-66': 21, 'F11 E20 1127-155': 3}
+SUMMARY: hits with the formula 2090; quarters of the parent among them 0; quarters with all four cells congruent 0
+FINAL ok (search complete)
+Dirichlet, hexagonal prism h = 1/4: group of order 24, 19 subgroups of order 4, 12000 cells; octahedral formulas ['1331-(12)', '2204-1(10)', '2222-(12)', '323-28', '440-(12)']; cells with 3113-(12): 0
+Dirichlet, hexagonal prism h = 1/3: group of order 24, 19 subgroups of order 4, 12000 cells; octahedral formulas ['1331-(12)', '2204-1(10)', '2222-(12)', '440-(12)']; cells with 3113-(12): 0
+Dirichlet, hexagonal prism h = 1/2: group of order 24, 19 subgroups of order 4, 12000 cells; octahedral formulas ['1331-(12)', '2204-1(10)', '2222-(12)', '323-28', '440-(12)']; cells with 3113-(12): 0
+Dirichlet, hexagonal prism h = 2/3: group of order 24, 19 subgroups of order 4, 12000 cells; octahedral formulas ['1331-(12)', '2204-1(10)', '2222-(12)', '323-28', '440-(12)']; cells with 3113-(12): 0
+Dirichlet, hexagonal prism h = 3/4: group of order 24, 19 subgroups of order 4, 12000 cells; octahedral formulas ['1331-(12)', '2204-1(10)', '2222-(12)', '323-28', '440-(12)']; cells with 3113-(12): 0
+Dirichlet, hexagonal prism h = 1: group of order 24, 19 subgroups of order 4, 12000 cells; octahedral formulas ['1331-(12)', '2204-1(10)', '2222-(12)', '323-28', '440-(12)']; cells with 3113-(12): 0
+Dirichlet, hexagonal prism h = 5/4: group of order 24, 19 subgroups of order 4, 12000 cells; octahedral formulas ['1331-(12)', '2204-1(10)', '2222-(12)', '323-28', '440-(12)']; cells with 3113-(12): 0
+Dirichlet, hexagonal prism h = 3/2: group of order 24, 19 subgroups of order 4, 12000 cells; octahedral formulas ['1331-(12)', '2204-1(10)', '2222-(12)', '323-28', '440-(12)']; cells with 3113-(12): 0
+Dirichlet, hexagonal prism h = 2: group of order 24, 19 subgroups of order 4, 12000 cells; octahedral formulas ['1331-(12)', '2204-1(10)', '2222-(12)', '323-28', '440-(12)']; cells with 3113-(12): 0
+Dirichlet, hexagonal prism h = 3: group of order 24, 19 subgroups of order 4, 12000 cells; octahedral formulas ['1331-(12)', '440-(12)']; cells with 3113-(12): 0
+Dirichlet, 16-I: group of order 24, 7 subgroups of order 4, 4592 cells; octahedral formulas ['125-44', '26-133', '404-28']; cells with 2024-28: 0
+FINAL ok (Dirichlet search complete; hits 0)

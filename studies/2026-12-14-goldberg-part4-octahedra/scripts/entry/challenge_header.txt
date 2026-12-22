@@ -1,0 +1,21 @@
+module
+public import Mathlib
+@[expose] public section
+/-!
+# Goldberg Revisited, Part IV: Goldberg's space-filling octahedra fill space (statements)
+
+**What "fills space" means here** (as in Parts I to III). `IsTiling P g` (for a family `g : ι → Space ≃ᵃⁱ[ℝ] Space` of
+isometries of Euclidean 3-space) says: `P` is a convex body (compact, convex, with non-empty interior); the index type
+is countable; the copies `g i '' P` cover space; they have pairwise disjoint interiors; and they are locally finite.
+`FillsSpace P` says that some such family exists.
+
+**The pieces.** M. Goldberg, "On the space-filling octahedra", Geom. Dedicata 10 (1981) 323–335, the table of the known
+convex space-filling octahedra, 8-I to 8-XXXVI. Each piece is the convex hull of its corners, or the part of a parent solid
+cut off by planes, rebuilt from Goldberg's constructions and from the parents he defines in his other papers (definitions in
+the namespace `GoldbergRevisited.Octahedra` below). Families are stated for every member where the proof covers every member
+(8-IV, 8-V, 8-VII, 8-IX, 8-XXIV to 8-XXVII-0, 8-XXVIII, 8-XXIX, and the halves 8-II-s, 8-III-s through the 2-fold axis); one
+member elsewhere, with the linear images that keep the tiling (`_image`: 8-VI, 8-VI-0, 8-VIII, 8-IX with unequal caps, 8-XIV,
+8-XX, 8-XXI, 8-XXI-1, 13-III). The parent 13-III, the prism 8-III and their parts are given in the triangular frame
+`hexMap : (u, v, z) ↦ (u + v/2, √3/2 · v, z)`. The definitions block begins with the Part I and Part II definitions,
+unchanged, because the statements use `Space`, `FillsSpace` and helpers from them.
+-/

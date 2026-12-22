@@ -1,0 +1,14 @@
+module
+
+public import GoldbergRevisited.Statement
+
+@[expose] public section
+
+/-!
+# Goldberg Revisited, Part IV: the definitions of the statements (copied from Challenge.lean)
+
+The namespace `GoldbergRevisited.Octahedra` of `Challenge.lean`, copied word for word, in the same order. The Part I and
+Part II definitions that precede it in `Challenge.lean` are those of `GoldbergRevisited/Statement.lean`, word for word and
+first in that module. The definitions here contain no proofs and no pattern matches, so they create no auxiliary constants.
+-/
+
