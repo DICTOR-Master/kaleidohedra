@@ -110,3 +110,11 @@ commit 9825601 (lib/HeptaAngles/Whole, HeptaFormula/Whole, HeptaGnomon/Whole, Bl
   open blocks.
 - OEIS: DICTO allows OEIS only for the one-piece centre sets of #126; these angle sequences are not those, so they are not
   OEIS candidates under that rule.
+- 22 Dec, later: DICTO approved the public repository. Source line changed to #126 Version 4 (DICTO DOI 10.5281/zenodo.24830778:
+  the pieces, shells and window fillers, Theorems 7-8; the counts are new in the entry); commit
+  75daa0d8520064cecb9227fcfa13bcc16439ee20 pushed (fast-forward from e8863a5), repository public. Official Palomar gate (job
+  palomar-gate-hashells1, default runner 16 cores / 28 GiB): FAIL, stage resource-exhausted, oom-kill in lake build after 381 s
+  (peak 27.44 GiB): Palomar's lake builds the heavy term modules side by side (WTerms.D13 alone 24.5 GB, I12 19.8 GB), and
+  con-ron needs about 35 GB on the largest declarations. Fix needed before submission: chain the term modules (each importing the
+  previous, so they build one at a time) and split the heaviest region declarations (region_split) until each fits well
+  under 28 GiB in the build and in con-ron; then rerun the gate. Not submitted.
