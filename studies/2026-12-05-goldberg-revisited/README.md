@@ -821,3 +821,4 @@ proved: 5-IX a = 1, right prisms of 5-I, 5-XIII-0 at a, h = √2/4, 3√2/4 (= 5
 (sympy solve per corner permutation): no achiral member of 5-VIII-1, 5-XI, 5-XII, 5-XIII-1, 5-XIV-1 in range; 5-I not
 solved. gr1d-comp on 70 theorems: three kernels accept, peak 0.86 GB.
 Official Palomar gate on 86bb5aa (request gr129chiral5): pass, peak 16.25 GiB, con-ron (47,633 declarations) and NanoDa accepted.
+Official Palomar gate on c77c45d (two README sentences changed; request gr129readme6): pass, peak 16.11 GiB, con-ron and NanoDa accepted.
