@@ -1,0 +1,48 @@
+{
+  "about": "The rebuilt film's number row (DICTO 21-22 Dec 2026, decision 2a): for each solid the heptahedra angle sequence on WHOLE shells (#126: moved pieces plus the turned window pieces), terms for whole shells 0, 1, 2. Read by scripts/gen_film_data_whole.py from the whole-shells study, not retyped.",
+  "provisional": false,
+  "source": "studies/2026-12-21-heptahedra-whole-shells/results/whole_shells_R1.json (whole_R1), exact (job hws-exact)",
+  "label": "angles per shell",
+  "solids": {
+    "D": {
+      "name": "Dodecahedron",
+      "terms": [
+        162,
+        648,
+        1596
+      ]
+    },
+    "I": {
+      "name": "Icosahedron",
+      "terms": [
+        50,
+        160,
+        380
+      ]
+    },
+    "C": {
+      "name": "Cube",
+      "terms": [
+        36,
+        96,
+        192
+      ]
+    },
+    "T": {
+      "name": "Tetrahedron",
+      "terms": [
+        9,
+        24,
+        48
+      ]
+    },
+    "O": {
+      "name": "Octahedron",
+      "terms": [
+        12,
+        32,
+        56
+      ]
+    }
+  }
+}

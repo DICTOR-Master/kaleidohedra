@@ -1,0 +1,16 @@
+D whole shell 0: film 60 pieces (60 distinct, 0 turned), study 60; same set: True
+D whole shell 1: film 240 pieces (240 distinct, 60 turned), study 240; same set: True; controls equal (must be False): unturned False, moved one step too far False
+D whole shell 2: film 540 pieces (540 distinct, 180 turned), study 540; same set: True; controls equal (must be False): unturned False, moved one step too far False
+I whole shell 0: film 20 pieces (20 distinct, 0 turned), study 20; same set: True
+I whole shell 1: film 80 pieces (80 distinct, 20 turned), study 80; same set: True; controls equal (must be False): unturned False, moved one step too far False
+I whole shell 2: film 180 pieces (180 distinct, 60 turned), study 180; same set: True; controls equal (must be False): unturned False, moved one step too far False
+C whole shell 0: film 24 pieces (24 distinct, 0 turned), study 24; same set: True
+C whole shell 1: film 96 pieces (96 distinct, 24 turned), study 96; same set: True; controls equal (must be False): unturned False, moved one step too far False
+C whole shell 2: film 216 pieces (216 distinct, 72 turned), study 216; same set: True; controls equal (must be False): unturned False, moved one step too far False
+T whole shell 0: film 4 pieces (4 distinct, 0 turned), study 4; same set: True
+T whole shell 1: film 16 pieces (16 distinct, 4 turned), study 16; same set: True; controls equal (must be False): unturned False, moved one step too far False
+T whole shell 2: film 36 pieces (36 distinct, 12 turned), study 36; same set: True; controls equal (must be False): unturned False, moved one step too far False
+O whole shell 0: film 8 pieces (8 distinct, 0 turned), study 8; same set: True
+O whole shell 1: film 32 pieces (32 distinct, 8 turned), study 32; same set: True; controls equal (must be False): unturned False, moved one step too far False
+O whole shell 2: film 72 pieces (72 distinct, 24 turned), study 72; same set: True; controls equal (must be False): unturned False, moved one step too far False
+FINAL ok (film whole shells 0-2 = the whole-shells study pieces; (d+1)^2 x core; controls fail)

@@ -135,3 +135,31 @@ The web encodes use the Penta-die web release's bitrate (950 kb/s) at 1920x1080 
 1280x720 at level 3.1; 1080p needs H.264 level 4.0). Videos stay out of git. Reading folder: platonic-heptahedra-film-2012-0710.mp4
 (the hq file), platonic-heptahedra-film-sheet-2012-0710.pdf. Not deployed to the site (needs DICTO's say). The 5430 rendered frames are
 kept on the compute host, so a new grade or encode needs no re-render.
+
+## Step 5: REBUILD on whole shells, the PILOT (22 Dec; page-v2/, job platfilm-whole-pilot FINAL ok)
+**Decisions (DICTO 21-22 Dec, 2a; 22 Dec 1a 2a):** rebuild the film: each solid's heptahedra in its DICTO element colour (contact
+classes as shades), the turned window fillers shown filling, number row from the recomputed (whole-shell) terms; pilot first = a short
+clip of ONE solid with its fillers; the live film (page/, data/film-data.json, data/terms.json, data/events.json, the encodes) is
+replaced only after DICTO watches it. Nothing of the live film was changed.
+
+**Data (scripts/gen_film_data_whole.py, data/film-data-whole.json, data/terms-whole.json; FINAL ok):** gen_film_data.py rerun unchanged
+equals the live film-data.json; each solid gets "whole": whole shell n (#126, studies/2026-12-21-heptahedra-whole-shells) = the core
+pieces moved by a+b+c = n plus the turned pieces (the data's flip: point reflection in the parallelepiped centre) moved by a+b+c = n-1.
+Terms read from that study's results/whole_shells_R1.json: D 162, 648, 1596; I 50, 160, 380; C 36, 96, 192; T 9, 24, 48; O 12, 32, 56.
+**Check (scripts/check_film_whole.py, logs/check_film_whole.out, data/check-whole.json; FINAL ok):** for all five solids and whole
+shells 0-2 the film's pieces equal the study's exact pieces (whole_shells.py geometry) as sets: D 60/240/540, I 20/80/180, C 24/96/216,
+T 4/16/36, O 8/32/72 = (d+1)^2 x core, no duplicates. Controls (all 10 fail as they must): fillers unturned; fillers moved one step too far.
+
+**Page (page-v2/film.js, a copy of page/film.js; scripts/render_v2.mjs = render.mjs serving page-v2/):** faces are shades of the
+element colour by contact class: class 0 the colour itself, class 1 (C, D edge pentagon) 25 % toward white, hexagon 35 % toward white,
+face pit 45 % and corner pits 30 % toward black (the app's light-hexagon / dark-pit roles kept; a first try with hexagon 62 % read pale,
+not blue). Each whole shell is 2 s longer (D, I 5/9/11 s; C, O 6/9/10; T 7/9/10; forward film 201 s): its moved pieces land in the
+first 60 % of the phase, then its turned pieces from 64 % to the end (flights at least 1.0 s), so they visibly arrive into the windows;
+the term appears after the last turned piece lands. Page check: every whole shell (n+1)^2 x core pieces, n(n+1)/2 x core turned.
+Everything else of the approved look unchanged. Timeline: data/events-whole.json (each landing marked turned 0/1).
+
+**Pilot (scripts/run_pilot_whole.sh, job platfilm-whole-pilot FINAL ok):** the icosahedron passage 43-82.5 s (frames 1290-2474,
+1185 frames, 39.5 s), 1280x720, H.264 Main 4.1, 2.4 Mb/s, 12.1 MB, 0 decode errors; six stills (first filler landing and filling in
+whole shells 1 and 2, whole shell 1 complete with 50, 160, whole shell 2 complete with 50, 160, 380) as a contact-sheet PDF, all looked
+at before delivery. Reading folder: platonic-film-pilot-whole-shells-2212-2348.mp4, platonic-film-pilot-whole-shells-stills-2212-2348.pdf.
+Not done: full film render, grade, score and encodes (wait for DICTO's look; the score must be refitted to events-whole.json).
