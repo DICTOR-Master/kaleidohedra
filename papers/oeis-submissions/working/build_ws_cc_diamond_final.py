@@ -12,6 +12,27 @@ F=[('name','Name',True,'A one-line title. Both options from your own phrases (A4
 ('program','Program',False,'Prints the Data. Read the line-by-line note before submitting (OEIS policy: you must understand the program). Test it yourself: paste it into any Python, for example at https://www.online-python.com, and press Run; it prints the Data line.',['(Python)\ndef cellcontacts(N):\n    fcc = [(a, b, 0) for a in (2, -2) for b in (2, -2)]\n    fcc = list({p for (a, b, c) in fcc for p in ((a, b, c), (a, c, b), (c, a, b))})\n    bonds = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]\n    def nbrs(p):\n        s = 1 if p[0] % 2 == 0 else -1\n        return [tuple(p[i] + v[i] for i in range(3)) for v in fcc] + [tuple(p[i] + s * v[i] for i in range(3)) for v in bonds]\n    seen = {(0, 0, 0)}; shell = [(0, 0, 0)]; out = [1]\n    for _ in range(N):\n        new = []\n        for p in shell:\n            for q in nbrs(p):\n                if q not in seen: seen.add(q); new.append(q)\n        shell = new; out.append(len(new))\n    return out\nprint(cellcontacts(41))'],'Line by line: the atoms of diamond are taken as integer points (x, y, z); fcc lists the 12 moves (+-2, +-2, 0) in every order, which reach the 12 next-nearest atoms (across the 12 triangular faces of the cell); bonds lists the 4 moves to the bonded atoms (across the 4 hexagons), taken with + from atoms with even coordinates and with - from atoms with odd ones; then the cells are visited shell by shell (breadth-first) and out[n] is the number of new cells in shell n. Printed output = the Data above (checked 22 Dec: program = rule = Proposition 5 to n = 30).'),
 ('xref','Crossrefs',False,'Choose one (form of A403066 %Y).',['Cf. A008253 (diamond, bonds only), A008264, A008867, A403005.','Cf. A008253 (the same atoms joined by bonds only), A005901, A008264, A403005.'],''),
 ('keyword','Keywords',True,'Required.',['nonn,easy','nonn'],'')]
+
+# FINAL (DICTO's choices, checked 22 Dec): option 1 in every field
+FINAL={
+'name':'Coordination sequence for the atoms of the 3C (ABC) stacking of the tetrahedral (diamond-type) network, calling two atoms neighbors when their cells share a face.',
+'data':'1,16,66,156,286,456,666,916,1206,1536,1906,2316,2766,3256,3786,4356,4966,5616,6306,7036,7806,8616,9466,10356,11286,12256,13266,14316,15406,16536,17706,18916,20166,21456,22786,24156,25566,27016,28506,30036,31606,33216',
+'offset':'0,2',
+'comments':'The network: close-packed bilayers stacked ABC repeated; give each atom its cell, the points nearer to it than to any other atom (its Voronoi cell), and call two atoms neighbors when their cells share a face. The neighbors of an atom in this sense are more than its four bonds: the six nearest atoms in the same layer, the vertical bond, the three slanted bonds, and three atoms of the bilayer above and three of the bilayer below, 16 faces (see the DICTO paper link, Theorem 3). The bonds alone give the diamond sequence A008253.',
+'references':'J. H. Conway and N. J. A. Sloane, Low-dimensional lattices VII: coordination sequences, Proc. R. Soc. Lond. A 453 (1997), 2369-2389.',
+'links':'DICTO, <a href="https://doi.org/10.5281/zenodo.25442871">The Hägg Sum: A Counting Rule for the Coordination Sequences of the Atoms and Their Cells in Every Stacking of Diamond</a>, Zenodo (2026), Theorems 3 and 4.\nDICTO, <a href="https://github.com/DICTOR-Master/diamond-stacking-rules-lean/tree/89ed7e7d19a84d4f7bf94754aed8a4b04b6a29a2">The Hägg sum rule: Lean 4 proofs</a> (modules CellContact, CellContactLaw, CellContactClosed; Palomar PALOMAR-2026-12-20-000140), GitHub (2026).',
+'formula':'a(n) = 20*n^2 - 10*n + 6 for n >= 1 (proved in Lean, theorem touch_count_3C; see the DICTO Lean link).\nG.f.: (1 + 13*x + 21*x^2 + 5*x^3)/(1 - x)^3.',
+'example':'a(1) = 16: 6 in the same layer, the vertical bond, 3 slanted bonds, and 3 atoms of the bilayer above and 3 of the bilayer below, 16 faces.',
+'xref':'Cf. A008253 (the same atoms joined by bonds only), A005901, A008264, A403005.',
+'keyword':'nonn,easy'}
+F2=[]
+for key,lab,req,what,opts,bg in F:
+    if key in FINAL:
+        rest=[t for t in opts if t!=FINAL[key]]
+        opts=[FINAL[key]]+rest
+        what='OPTION 1 = YOUR FINAL TEXT (checked 22 Dec). '+what
+    F2.append((key,lab,req,what,opts,bg))
+F=F2
 o=[]
 o.append('''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>OEIS Worksheet: diamond cell contacts</title>
