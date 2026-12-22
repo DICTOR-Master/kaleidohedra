@@ -313,3 +313,11 @@ workflow as the registered entry's (build, comparator, docs with swap; 360/180 m
 - Gate B at 4 CPUs (job hepta127-gateB2 FINAL ok; same commit eac4cc0, fresh clone, CPUs 16-19, 32 GB cgroup): build 716 s,
   axioms 42 of 42, comparator 460 s (con-ron 2 min 40 s, NanoDa 1 min 18 s, Lean kernel 2 min 40 s), "Your solution is okay!";
   build + comparator 19 min; cgroup peak 21.5 GB.
+
+## Proposition 3 areas as measures (22 Dec 2026)
+Entry commit a9fc739 (64 compared theorems): prop3_shares_lo, prop3_shares_up (a pentagon face meets the faces across the plane
+in the shares 1/7 and 6/7, both occurring, no other) and prop3_seven (a pentagon has the area of seven triangles), for every word;
+planeArea = Lebesgue area in the coordinates (y, z) of the plane. Generator gen_area.py with header FaceArea.head (fan
+triangulations, separating lines, decision trees; areas 126, 18, 108 in coordinates x6). Local gate hepta127-p3agate FINAL ok
+(build 698 s, comparator 768 s, 64 of 64 axioms standard, 5 controls rejected incl. share 2/7, peak 22.2 GB). Official gate
+palomar-gate-hepta127p3 (request hepta127v2p3): status pass, 1318 s, peak 13.96 GiB, con-ron and NanoDa accepted, FINAL ok.
