@@ -17,3 +17,10 @@ Part Three, the heartland (the empty, the echoing, the silent): Vacuus; Resonus 
 Part Four, the void of order (the turn): 9 line of crystals; 10 shadows/window; 11 Queens.
 Part Five, laws from voids: 12–16; 17 scutoids; Coda, the burning heart.
 Geometric only: "void" = measured empty space, never the element (rule feedback-elements-metaphor-only).
+
+Titles decided (DICTO "1a 2a 3 Echoes in the void : Echo Location, Spherical Sonar and the Silences of Tacitus", 22 Dec):
+- Chapter 5b: The void of each atom
+- Part Three: The heartland: the empty, the echoing and the silent
+- Vacuus: the planes through the centre · Listening for the silences: Resonus and Tacitus · Frustruus: where two orders meet
+- New paper: Echoes in the Void: Echo Location, Spherical Sonar and the Silences of Tacitus
+Still open: whether reading voids by waves is its own chapter or runs through Part Three; the opening and closing paragraphs.
