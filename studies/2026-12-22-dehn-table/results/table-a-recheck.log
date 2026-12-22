@@ -1,0 +1,55 @@
+angle N1: published cos = -80/109 - 9*sqrt(5)/109; new cos = -80/109 - 9*sqrt(5)/109; exactly equal: True
+angle N2: published cos = -9*sqrt(1766490554702370816 - 786046036302968832*sqrt(5))/1818238592 - 35*sqrt(5)*sqrt(1766490554702370816 - 786046036302968832*sqrt(5))/16364147328; new cos = -sqrt(1766490554702370816 - 786046036302968832*sqrt(5))*(35*sqrt(5) + 81)/16364147328; exactly equal: True
+SAME    T          published {'T': '6'}  |  new {'T': '6'}
+SAME    O          published {'T': '-12'}  |  new {'T': '-12'}
+SAME    C          published {}  |  new {}
+SAME    D          published {'A': '-30'}  |  new {'A': '-30'}
+SAME    I          published {'A': '-30', 'B': '-60'}  |  new {'A': '-30', 'B': '-60'}
+SAME    CO         published {'T': '12'}  |  new {'T': '12'}
+SAME    RD         published {}  |  new {}
+SAME    pyr-T      published {'T': '3/2'}  |  new {'T': '3/2'}
+SAME    pyr-O      published {'T': '-3/2'}  |  new {'T': '-3/2'}
+SAME    pyr-C      published {}  |  new {}
+SAME    pyr-D      published {'A': '-5/2'}  |  new {'A': '-5/2'}
+SAME    pyr-I      published {'A': '-3/2', 'B': '-3'}  |  new {'A': '-3/2', 'B': '-3'}
+SAME    roof       published {'A': '-5'}  |  new {'A': '-5'}
+SAME    cube-phi   published {}  |  new {}
+SAME    Y          published {'A': '-5'}  |  new {'A': '-5'}
+SAME    P          published {'T': '-6'}  |  new {'T': '-6'}
+SAME    O-L        published {'T': '-9*sqrt(2) - 3*sqrt(10)'}  |  new {'T': '-6*sqrt(3*sqrt(5) + 7)'}
+SAME    pyr-RD     published {}  |  new {}
+SAME    ct-phi     published {'T': '-sqrt(9*sqrt(5) + 27)/2'}  |  new {'T': '-3*sqrt(sqrt(5) + 3)/2'}
+SAME    ct-phi/2   published {'T': '-sqrt(9*sqrt(5) + 27)/4'}  |  new {'T': '-3*sqrt(sqrt(5) + 3)/4'}
+SAME    T-sk       published {'T': '6*sqrt(sqrt(5) + 3)'}  |  new {'T': '6*sqrt(sqrt(5) + 3)'}
+SAME    O-sk       published {'T': '-6*sqrt(sqrt(5) + 3)'}  |  new {'T': '-6*sqrt(sqrt(5) + 3)'}
+SAME    CO-sk      published {'T': '6*sqrt(sqrt(5) + 3)'}  |  new {'T': '6*sqrt(sqrt(5) + 3)'}
+SAME    I-K        published {'A': '15 - 15*sqrt(5)', 'B': '30 - 30*sqrt(5)'}  |  new {'A': '15 - 15*sqrt(5)', 'B': '-30*sqrt(2)*sqrt(3 - sqrt(5))'}
+SAME    CLEO       published {'A': '3', 'B': '-3/2 + 3*sqrt(5)/2'}  |  new {'A': '3', 'B': '-3/2 + 3*sqrt(5)/2'}
+SAME    pent-pyr   published {'A': '-10', 'B': '-15'}  |  new {'A': '-10', 'B': '-15'}
+SAME    AXE        published {'A': '1/2 + sqrt(5)/2', 'B': '6'}  |  new {'A': '1/2 + sqrt(5)/2', 'B': '6'}
+SAME    lib-ant    published {'A': '12', 'B': '24'}  |  new {'A': '12', 'B': '24'}
+SAME    lib-og     published {'N1': '360*sqrt(5) + 3240', 'N2': '-4560*sqrt(3) + 4560*sqrt(15)'}  |  new {'N1': '360*sqrt(5) + 3240', 'N2': '120*sqrt(25992 - 8664*sqrt(5))'}
+SAME    lib-cog    published {'A': '-120', 'N1': '-120', 'N2': '-240*sqrt(3) + 240*sqrt(15)'}  |  new {'A': '-120', 'N1': '-120', 'N2': '120*sqrt(72 - 24*sqrt(5))'}
+SAME    lib-hc     published {'T': '-3*sqrt(2) - sqrt(10)', 'A': '10', 'B': '20'}  |  new {'T': '-sqrt(12*sqrt(5) + 28)', 'A': '10', 'B': '20'}
+SAME    lib-to     published {'T': '0'}  |  new {'T': '0'}
+SAME    lib-tt     published {'T': '-12*sqrt(2)'}  |  new {'T': '-12*sqrt(2)'}
+SAME    lib-ti     published {'A': '120', 'B': '0'}  |  new {'A': '120', 'B': '0'}
+SAME    lib-td     published {'A': '-60 + 60*sqrt(5)', 'B': '-120 + 120*sqrt(5)'}  |  new {'A': '-60 + 60*sqrt(5)', 'B': '-120 + 120*sqrt(5)'}
+SAME    lib-tid    published {'A': '0', 'B': '0'}  |  new {'A': '0', 'B': '0'}
+SAME    lib-id     published {'A': '240', 'B': '240'}  |  new {'A': '240', 'B': '240'}
+SAME    lib-tco    published {'T': '0'}  |  new {'T': '0'}
+SAME    lib-j63    published {'A': '0', 'B': '-60'}  |  new {'A': '0', 'B': '-60'}
+SAME    X          published {'A': '5'}  |  new {'A': '5'}
+SAME    S          published {'A': '30'}  |  new {'A': '30'}
+SAME    XR         published {}  |  new {}
+SAME    A          published {'T': '-6*sqrt(2) - 2*sqrt(10)', 'A': '20', 'B': '40'}  |  new {'T': '-2*sqrt(12*sqrt(5) + 28)', 'A': '20', 'B': '40'}
+SAME    A47        published {'T': '-sqrt(3*sqrt(5) + 7)', 'A': '5', 'B': '10'}  |  new {'T': '-sqrt(3*sqrt(5) + 7)', 'A': '5', 'B': '10'}
+SAME    Q          published {'T': '3/2'}  |  new {'T': '3/2'}
+SAME    Qp         published {'T': 'sqrt(27*sqrt(5) + 63)/4'}  |  new {'T': '(3*sqrt(10) + 9*sqrt(2))/8'}
+SAME    cap        published {'A': '-15/4', 'T': 'sqrt(27*sqrt(5) + 63)/4'}  |  new {'A': '-15/4', 'T': '3*sqrt(3*sqrt(5) + 7)/4'}
+SAME    octant     published {'T': 'sqrt(9*sqrt(5) + 27)/4'}  |  new {'T': '3*sqrt(sqrt(5) + 3)/4'}
+SAME    RDcell     published {}  |  new {}
+rows compared: 49; rows missing on either side: none
+rows changed (exact comparison): none
+new run: controls 32/32 pass; units with bridges all zero: True
+FINAL ok

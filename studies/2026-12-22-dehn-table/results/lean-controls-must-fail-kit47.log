@@ -1,0 +1,13 @@
+ControlsMustFailKit47.lean:6:85: error: unsolved goals
+⊢ (-5) ⊗ₜ[ℚ] Submodule.Quotient.mk wordAlpha = (-4) ⊗ₜ[ℚ] Submodule.Quotient.mk wordAlpha
+ControlsMustFailKit47.lean:11:65: error: unsolved goals
+⊢ (-(√2 * DictoHeptahedraProof.gold ^ 2)) ⊗ₜ[ℚ] Submodule.Quotient.mk tetDihedral +
+        5 ⊗ₜ[ℚ] Submodule.Quotient.mk wordAlpha +
+      10 ⊗ₜ[ℚ] Submodule.Quotient.mk wordBeta =
+    5 ⊗ₜ[ℚ] Submodule.Quotient.mk wordAlpha + 10 ⊗ₜ[ℚ] Submodule.Quotient.mk wordBeta
+ControlsMustFailKit47.lean:15:48: error: ring failed, ring expressions not equal
+⊢ √2 * 12 = 0
+ControlsMustFailKit47.lean:19:73: error: ring failed, ring expressions not equal
+⊢ √2 * DictoHeptahedraProof.gold ^ 2 * (-3 / 2) = 0
+ControlsMustFailKit47.lean:22:32: error: unsolved goals
+⊢ (-30) ⊗ₜ[ℚ] Submodule.Quotient.mk wordAlpha = 0

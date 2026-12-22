@@ -15,21 +15,21 @@ roof       V=  6 E=  9 | L_A = -5   [Euclid's roof of the dodecahedron of edge 1
 cube-phi   V=  8 E= 12 |   (zero)   [cube of edge phi]
 Y          V= 10 E= 17 | L_A = -5   [Y = cube of edge phi + one roof (convex; computed directly)]
 P          V=  5 E=  8 | L_T = -6   [P = half octahedron, edge 1]
-O-L        V=  6 E= 12 | L_T = -9*sqrt(2) - 3*sqrt(10)   [octahedron of edge L = phi^2/sqrt2 (#47 icosahedron slab; #106 sphere-unit octahedron)]
+O-L        V=  6 E= 12 | L_T = -6*sqrt(3*sqrt(5) + 7)   [octahedron of edge L = phi^2/sqrt2 (#47 icosahedron slab; #106 sphere-unit octahedron)]
 pyr-RD     V=  5 E=  8 |   (zero)   [square pyramid of the RD cell (base cube face, edge phi, height phi/2)]
-ct-phi     V=  4 E=  6 | L_T = -sqrt(9*sqrt(5) + 27)/2   [corner tetrahedron, legs phi (#106 skin of T)]
-ct-phi/2   V=  4 E=  6 | L_T = -sqrt(9*sqrt(5) + 27)/4   [corner tetrahedron, legs phi/2 (#106 skins of O, CO)]
+ct-phi     V=  4 E=  6 | L_T = -3*sqrt(sqrt(5) + 3)/2   [corner tetrahedron, legs phi (#106 skin of T)]
+ct-phi/2   V=  4 E=  6 | L_T = -3*sqrt(sqrt(5) + 3)/4   [corner tetrahedron, legs phi/2 (#106 skins of O, CO)]
 T-sk       V=  4 E=  6 | L_T = 6*sqrt(sqrt(5) + 3)   [tetrahedron of edge phi*sqrt2 (#106, inside its skin)]
 O-sk       V=  6 E= 12 | L_T = -6*sqrt(sqrt(5) + 3)   [octahedron of edge phi/sqrt2 (#106, inside its skin)]
 CO-sk      V= 12 E= 24 | L_T = 6*sqrt(sqrt(5) + 3)   [cuboctahedron of edge phi/sqrt2 (#106, inside its skin)]
-I-K        V= 12 E= 30 | L_A = 15 - 15*sqrt(5), L_B = 30 - 30*sqrt(5)   [Karma icosahedron, edge 1/phi]
+I-K        V= 12 E= 30 | L_A = 15 - 15*sqrt(5), L_B = -30*sqrt(2)*sqrt(3 - sqrt(5))   [Karma icosahedron, edge 1/phi]
 CLEO       V=  4 E=  6 | L_A = 3, L_B = -3/2 + 3*sqrt(5)/2   [CLEO (#22, Karma scale): icosahedron face + dodecahedron corner]
 pent-pyr   V=  6 E= 10 | L_A = -10, L_B = -15   [pentagonal pyramid of the Karma shell: dodecahedron face + icosahedron corner]
 AXE        V=  4 E=  6 | L_A = 1/2 + sqrt(5)/2, L_B = 6   [AXE (#22, Karma scale): a dodecahedron edge + the icosahedron edge across it]
 lib-ant    V=  6 E= 12 | L_A = 12, L_B = 24   [Antonius (#44), library frame]
-lib-og     V=102 E=180 | L_N1 = 360*sqrt(5) + 3240, L_N2 = -4560*sqrt(3) + 4560*sqrt(15)  !! 2 edge kinds not certified/new   [OG, library frame]
-lib-cog    V= 90 E=180 | L_A = -120, L_N1 = -120, L_N2 = -240*sqrt(3) + 240*sqrt(15)   [cut OG, library frame]
-lib-hc     V=  4 E=  6 | L_T = -3*sqrt(2) - sqrt(10), L_A = 10, L_B = 20   [half Admiral Cap, library frame (icosahedron of edge 4)]
+lib-og     V=102 E=180 | L_N1 = 360*sqrt(5) + 3240, L_N2 = 120*sqrt(25992 - 8664*sqrt(5))  !! 2 edge kinds not certified/new   [OG, library frame]
+lib-cog    V= 90 E=180 | L_A = -120, L_N1 = -120, L_N2 = 120*sqrt(72 - 24*sqrt(5))   [cut OG, library frame]
+lib-hc     V=  4 E=  6 | L_T = -sqrt(12*sqrt(5) + 28), L_A = 10, L_B = 20   [half Admiral Cap, library frame (icosahedron of edge 4)]
 lib-to     V= 24 E= 36 |   (zero)   [truncated octahedron, library frame]
 lib-tt     V= 12 E= 18 | L_T = -12*sqrt(2)   [truncated tetrahedron, library frame]
 lib-ti     V= 60 E= 90 | L_A = 120   [truncated icosahedron, library frame]
@@ -38,14 +38,14 @@ lib-tid    V=120 E=180 |   (zero)   [truncated icosidodecahedron, library frame]
 lib-id     V= 30 E= 60 | L_A = 240, L_B = 240   [icosidodecahedron, library frame]
 lib-tco    V= 48 E= 72 |   (zero)   [truncated cuboctahedron, library frame]
 lib-j63    V=  9 E= 15 | L_B = -60   [J63 (tridiminished icosahedron), library frame]
-angles outside span{pi,T,A,B} (numerical, added to the basis): [('N1', '-80/109 - 9*sqrt(5)/109', 2.7352547614903346), ('N2', '-9*sqrt(1766490554702370816 - 786046036302968832*sqrt(5))/1818238592 - 35*sqrt(5)*sqrt(1766490554702370816 - 786046036302968832*sqrt(5))/16364147328', 2.7262011046059667)]
+angles outside span{pi,T,A,B} (numerical, added to the basis): [('N1', '-80/109 - 9*sqrt(5)/109', 2.7352547614903346), ('N2', '-sqrt(1766490554702370816 - 786046036302968832*sqrt(5))*(35*sqrt(5) + 81)/16364147328', 2.7262011046059667)]
 X          (composite) | L_A = 5
 S          (composite) | L_A = 30
 XR         (composite) | 
 A47        (composite) | L_T = -sqrt(3*sqrt(5) + 7), L_A = 5, L_B = 10
-Qp         (composite) | L_T = sqrt(27*sqrt(5) + 63)/4
-cap        (composite) | L_A = -15/4, L_T = sqrt(27*sqrt(5) + 63)/4
-octant     (composite) | L_T = sqrt(9*sqrt(5) + 27)/4
+Qp         (composite) | L_T = (3*sqrt(10) + 9*sqrt(2))/8
+cap        (composite) | L_A = -15/4, L_T = 3*sqrt(3*sqrt(5) + 7)/4
+octant     (composite) | L_T = 3*sqrt(sqrt(5) + 3)/4
 PASS cube: D = 0
 PASS rhombic dodecahedron: D = 0
 PASS truncated octahedron: D = 0
@@ -78,12 +78,12 @@ UNIT #47 octet slab without T: 16 Q + 4 P (each T cut into 4 Q): with bridges su
 UNIT #47 icosahedron slab (one (111) layer of the octet of edge L): I + 6 A + 8 Q': with bridges sum = 0;  Platonic solids alone: L_A = -30, L_B = -60
    icosahedron slab without its bridges A, Q': L_A = -30, L_B = -60
 UNIT #106 one world, mix D: per block 2x2x3 cells: with bridges 0; solids alone L_A = -60
-UNIT #106 one world, mix I: per block 2x2x3 cells: with bridges 0; solids alone L_A = 30 - 30*sqrt(5), L_B = 60 - 60*sqrt(5)
+UNIT #106 one world, mix I: per block 2x2x3 cells: with bridges 0; solids alone L_A = 30 - 30*sqrt(5), L_B = -60*sqrt(2)*sqrt(3 - sqrt(5))
 UNIT #106 one world, mix C: per block 2x2x3 cells: with bridges 0; solids alone 0
 UNIT #106 one world, mix T: per block 2x2x3 cells: with bridges 0; solids alone L_T = 12*sqrt(sqrt(5) + 3)
 UNIT #106 one world, mix O: per block 2x2x3 cells: with bridges 0; solids alone L_T = -12*sqrt(sqrt(5) + 3)
 UNIT #106 one world, mix RD: per block 2x2x3 cells: with bridges 0; solids alone 0
 UNIT #106 one world, mix CO: per block 2x2x3 cells: with bridges 0; solids alone L_T = 12*sqrt(sqrt(5) + 3)
-UNIT #106 one world, mix D+I+C+T+O+RD+CO: per block 14x14x3 cells: with bridges 0; solids alone L_T = 84*sqrt(sqrt(5) + 3), L_A = -210*sqrt(5) - 210, L_B = 420 - 420*sqrt(5)
+UNIT #106 one world, mix D+I+C+T+O+RD+CO: per block 14x14x3 cells: with bridges 0; solids alone L_T = 84*sqrt(sqrt(5) + 3), L_A = -210*sqrt(5) - 210, L_B = -420*sqrt(2)*sqrt(3 - sqrt(5))
 #106 one world: all 127 mixes, Dehn sum per block zero with the bridges: True; solids alone have a nonzero A/B part exactly when D or I is in the mix: True
 FINAL ok

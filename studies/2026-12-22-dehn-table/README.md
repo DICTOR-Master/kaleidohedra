@@ -75,6 +75,16 @@ Caps (each two library half caps) = O_L − I; the #106 skins of T, O, CO (each 
 D = I(1/φ) + 12 pentagonal pyramids + 30 AXE + 20 CLEO (also its volume); the sphere-unit skin D = I + 6 A + 8 caps; RD cell zero;
 negative controls: D and I alone are not zero.
 
+**Recheck of Table A (22 Dec, exact edge pass).** The first engine turned squared edge lengths into radicals with sympy's
+`nsimplify`, which guesses a closed form from decimals; one guess was a wrong nested radical. The engine now never guesses
+(`scripts/dehn_engine.py`): face structure verified exactly (face corners on the plane, all other corners strictly inside),
+edge lengths as exact radicals of exact squared lengths, zero tested by minimal polynomial, a shorter form kept only when proved
+equal by minimal polynomial. The whole table was recomputed (host job, FINAL ok) and compared row by row with the published one
+(`scripts/table_a_recheck.py`, `results/dehn-table-published.json` = the table as first published, `results/table-a-recheck.log`):
+**49 of 49 rows the same, exactly; no row changed.** Only display forms differ (e.g. Q′: √(63 + 27√5)/4 now printed as
+(9√2 + 3√10)/8, equal by minimal polynomial). N1 and N2: equal exact cosines. Controls 32/32 pass in the new run; every unit with
+its bridges is zero. The final ok line depends on all of these.
+
 ## Table B: the repeating units (exact)
 
 The tilings are periodic (#106: the block of `one_world.py`, 2n × 2n cells × 3 layers for a mix of n solids, stacked) or stacks
@@ -142,14 +152,55 @@ redone: additivity over dissections (`dehnSet_dissection`), invariance under rig
 
 **What remains of gap `hsum`.** (1) Applying the theorems to the three units of #47 (D + S + 2X + 2Y; 4T + 4P; I + 6A + 8Q′) and to
 #106 needs, for each, the tiles as convex polytopes in Lean and a proof of the two tiling hypotheses (disjoint interiors of all
-lattice translates, exact cover of the slab or of space). Obstacle: the Dogstar S, X, Y, the Admiral Cap and Q′ have no Lean
-definitions in the library, and the cover/disjointness over a lattice is a geometric certificate (facet data plus a cell-by-cell
-check) that does not exist yet; the tiling facts stand on the papers' constructions and exact checks. (2) Non-periodic tilings:
+lattice translates, exact cover of the slab or of space). The pieces of #47 and their invariants are now in Lean (section "Table B in
+Lean" below), and the balances are Lean statements; still open: the cover/disjointness over a lattice, a geometric certificate (facet data
+plus a cell-by-cell check) that does not exist yet; the tiling facts stand on the papers' constructions and exact checks. (2) Non-periodic tilings:
 Debrunner's theorem (a polytope that tiles space has Dehn invariant zero; Debrunner 1980, extended by Lagarias and Moews 1995) uses
 an asymptotic averaging argument over large balls; it is not formalised. Not needed for the necessity: the local edge count of #44
 (platonic-fill `platonic_mix`, Lean) covers every tiling, periodic or not; the Dehn route adds the budget the bridges must carry.
-(3) The Dehn invariants of the roof and the Admiral Cap are still exact computations, not Lean, so Table B's equalities (the
-bridges meet the budget exactly) are not yet Lean statements.
+(3) Done 22 Dec: the roof, Y, X, S, the Admiral Cap, P, Q, Q′ and the three units of #47 in Lean (section "Table B in Lean").
+
+## Table B in Lean (22 Dec; library modules `DehnTable/Kit47.lean`, `DehnTable/Kit47Units.lean`, copies in `lean/`)
+
+The pieces are the exact solids of the #47 kit already in the library (`DictoNesting.Vol.Mix057`: every piece the hull of its
+ℤ[φ] corners with a kernel-checked fan certificate). **No dihedral angle is computed**: every invariant comes from a dissection
+(`dehnSet_dissection`) and the Dehn Canon's values for the dodecahedron, icosahedron, octahedron, tetrahedron and cube.
+
+- Frames (exact matching of face planes): the kit's dodecahedron, icosahedron, octahedron and cube are the canon's, scaled
+  (and for the dodecahedron turned by x ↔ y): `pdod_frame`, `pico_frame`, `pocta_frame`, `pcube_frame`; `dehn_dodeca`
+  (−30 ⊗ A), `dehn_icosa` (−30 ⊗ A − 60 ⊗ B), `dehn_octaL` (octahedron of edge L: −6√2φ² ⊗ T = −(9√2 + 3√10) ⊗ T).
+- `euclid_dissection`: **Euclid XIII.17 in Lean**: the dodecahedron (twice size) is the cube and six roofs, pairwise disjoint
+  interiors. **`dehn_roof`: Euclid's roof has −5 ⊗ A.**
+- **`dehn_Y`: Y = cube(φ) + roof (convex, `Y_dissection`) has −5 ⊗ A.**
+- **`dehn_X`, `dehn_dogstar`**: X = cube(φ) − roof and the Dogstar S = cube(φ) − 6 roofs are not convex; for **every** dissection
+  of them into convex polytopes (with the roofs filling the cube) the pieces add up to **5 ⊗ A** and **30 ⊗ A**.
+- **`dehn_admiralCap`: the Admiral Cap (#47 scale, its two tetrahedra) has −√2φ² ⊗ T + 5 ⊗ A + 10 ⊗ B**
+  (√2φ² = (3√2 + √10)/2, `sqrt2_gold_sq`), from `dehn_POcta_caps`: the octahedron is the icosahedron and six Admiral Caps
+  (Table 2 of #44; the six caps are images of one under the kit's isometries).
+- `dehn_halfOct`: **P (half octahedron, edge 2√2) has −12√2 ⊗ T** (cut `dehnSet_cut` and the mirror z ↦ −z);
+  `tetra_dissection`, **`dehn_tetPyr`: Q (face pyramid of the tetrahedron of edge 2√2) has 3√2 ⊗ T**; `dehn_Q` (edge 1:
+  3/2 ⊗ T); **`dehn_Qp`: Q′ (edge L = φ²/√2) has (3√2φ²/4) ⊗ T = (9√2 + 3√10)/8 ⊗ T.**
+- **The three units of #47**: `octetSlab_balance` (4T + 4P = 0 and 16Q + 4P = 0); `dodSlab_balance` (D + S + 2X + 2Y = 0, for any
+  convex dissections of S and of the two X: `IsSDissection`, `IsXDissection`); `icoSlab_balance` (I + 6A + 8Q′ = 0); also
+  `octaL_Qp` (the octahedron of edge L and eight Q′).
+- **The link to the necessity theorems**: `dodeca_similar`, `icosa_similar` (the kit's D and I are similar copies of the canon's, at
+  scales φ/4 and 1/4, so tiles of `PlatonicOrZero`); **`dod_bridges_budget`, `ico_bridges_budget`**: the bridges of each unit carry
+  the A-reading 30, exactly the budget 30(2√5 − 2)·(φ/4) = 30 resp. 120·(1/4) = 30 that `bridges_alphaPart` /
+  `periodic_bridges_alphaPart` demand.
+- Controls: `dodSlab_without_bridges_ne`, `icoSlab_without_bridges_ne` (the units without bridges are not zero),
+  `icoSlab_without_Qp_ne` (I + 6A is the octahedron of edge L, not zero). Must fail (`lean/ControlsMustFailKit47.lean`,
+  `results/lean-controls-must-fail-kit47.log`, five errors as required): roof with −4; Admiral Cap without its T part; octet slab
+  with three P; icosahedron slab with six Q′; the dodecahedron alone zero.
+- Axioms: `propext`, `Classical.choice`, `Quot.sound` only, all 31 theorems listed in `lean/AxiomsKit47.lean`
+  (`results/lean-axioms-kit47.log`); no `sorry`, no `native_decide`.
+
+**Not proved in Lean (open).** (a) The non-convex X and S are not built as Lean solids: the theorems hold for every convex
+dissection, but no particular dissection is given. Obstacle: the kit has no exact convex pieces filling cube − roof (the obvious
+cut, the cube by the roof's two slanted planes, gives pieces that are not in Mix057; their corners and fan certificates have to be
+generated). (b) The tiling hypotheses of `dehn_sum_slab` for the three units (all lattice translates have disjoint interiors and
+fill the slab): with them `dehn_sum_slab` gives the balances directly from the tiling, and `slab_without_bridges` the necessity
+for #47 itself. Obstacle: a geometric certificate (facet data of every tile, the slab lattice, a cell-by-cell cover check) that does
+not exist yet. (c) #106's 127 mixes: the cap, corner tetrahedra, octant piece and RD pyramid of #106 have no Lean solids.
 
 ## The DICTO Heptahedra (22 Dec, gap 2; library module `DehnTable/Heptahedra.lean`, script `scripts/heptahedra_rows.py`)
 
@@ -177,8 +228,7 @@ related exactly to the piece's own new angles, the sum zero by its minimal polyn
 
 ## Leads (not done here)
 
-- The tiling certificates of the units of #47 and #106 in Lean (see "What remains of gap hsum"), then Table B in Lean with the
-  roof and Admiral Cap invariants.
+- The tiling certificates of the units of #47 and #106 in Lean (see "What remains of gap hsum" and "Table B in Lean", open (a)–(c)).
 - N1, N2 against T, A, B: an exact independence proof (open; obstacle above).
 
 ## Files
@@ -192,6 +242,10 @@ related exactly to the piece's own new angles, the sum zero by its minimal polyn
 - `lean/Bridges.lean` (= library `DehnTable/Bridges.lean`), `lean/Axioms.lean`.
 - `lean/Periodic.lean`, `lean/Heptahedra.lean` (= library `DehnTable/Periodic.lean`, `DehnTable/Heptahedra.lean`),
   `lean/AxiomsPeriodic.lean`, `lean/ControlsMustFail.lean`.
+- `lean/Kit47.lean`, `lean/Kit47Units.lean` (= library `DehnTable/Kit47.lean`, `DehnTable/Kit47Units.lean`), `lean/AxiomsKit47.lean`,
+  `lean/ControlsMustFailKit47.lean`; logs `results/lean-axioms-kit47.log`, `results/lean-controls-must-fail-kit47.log`.
+- `scripts/table_a_recheck.py` → `results/table-a-recheck.log`: the exact recheck of Table A against
+  `results/dehn-table-published.json` (FINAL ok).
 
 ## Credits and sources
 

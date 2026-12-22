@@ -11,6 +11,12 @@ then CERTIFIED EXACTLY: sin(m*theta + c2*T + c3*A + c4*B) is expanded with exact
 polynomial is checked to be x (so the combination is an integer multiple of pi).  An angle with no relation is
 reported as NEW (numerical evidence only) and added to the basis.
 Coefficients L are exact radicals; equalities and zeros are decided by minimal polynomials (sympy), never by floats.
+Exact edge pass (22 Dec recheck): no step guesses a closed form.  Coordinates must be exact (a float raises); squared
+lengths and cosines are only rewritten by exact identities (expand, radsimp); the face structure read from the float hull
+is verified exactly (every face corner on the exact face plane, every other corner strictly inside); a displayed simpler
+form (nsimplify / sqrtdenest) is used only after it is proved equal to the raw exact value by its minimal polynomial.
+(The earlier pass applied nsimplify to squared lengths and to totals, which can return a numerically guessed nested
+radical; seen on the truncated cuboctahedron in heptahedra_rows.py.)
 """
 import itertools, functools
 import sympy as sp
@@ -34,12 +40,24 @@ NEWLOG = []
 
 
 def is_zero(e):
-    e = sp.nsimplify(e) if e.is_number and e.is_Rational else e
+    """exact: e == 0 iff its minimal polynomial is x (no numerical decision)."""
+    e = sp.expand(sp.sympify(e))
     if e == 0:
         return True
-    if abs(complex(sp.N(e, 60))) > 1e-30:
+    if e.is_Rational:
         return False
     return sp.minimal_polynomial(e, X) == X
+
+
+def exact_num(x):
+    """an exact sympy number from an int or sympy expression; floats are refused (no guessing)."""
+    if isinstance(x, sp.Basic):
+        if x.has(sp.Float):
+            raise ValueError(f'inexact coordinate {x}')
+        return x
+    if isinstance(x, int):
+        return sp.Integer(x)
+    raise ValueError(f'inexact coordinate {x!r}')
 
 
 def mpval(e):
@@ -86,7 +104,7 @@ def identify(cos_key):
 class Poly:
     def __init__(self, name, verts, note=''):
         self.name, self.note = name, note
-        self.V = [tuple(sp.nsimplify(x) if not isinstance(x, sp.Basic) else x for x in v) for v in verts]
+        self.V = [tuple(exact_num(x) for x in v) for v in verts]
         self.Vf = np.array([[float(x) for x in v] for v in self.V])
         self._faces()
 
@@ -115,6 +133,15 @@ class Poly:
             if float(sum(n[k] * (a[k] - cen[k]) for k in range(3))) < 0:
                 n = [-x for x in n]
             self.N.append(n)
+        # exact verification of the face structure read from the float hull
+        for f, n in zip(self.faces, self.N):
+            a = self.V[f[0]]
+            for i in range(len(self.V)):
+                val = sp.expand(sum(n[k] * (self.V[i][k] - a[k]) for k in range(3)))
+                if i in f:
+                    assert is_zero(val), (self.name, 'face corner off its plane')
+                else:
+                    assert not is_zero(val) and float(val) < 0, (self.name, 'corner not strictly inside a face plane')
         self.edges = []
         for p, q in itertools.combinations(range(len(self.faces)), 2):
             common = sorted(set(self.faces[p]) & set(self.faces[q]))
@@ -129,13 +156,12 @@ class Poly:
     def edge_data(self):
         out = []
         for p, q, i, j in self.edges:
-            d2 = sp.nsimplify(sp.expand(sum((self.V[i][k] - self.V[j][k]) ** 2 for k in range(3))))
-            L = sp.sqrt(sp.radsimp(d2))
+            d2 = sp.radsimp(sp.expand(sum((self.V[i][k] - self.V[j][k]) ** 2 for k in range(3))))
+            L = sp.sqrt(d2)
             n1, n2 = self.N[p], self.N[q]
             dot = sp.expand(sum(n1[k] * n2[k] for k in range(3)))
             nn = sp.expand(sum(x * x for x in n1) * sum(x * x for x in n2))
-            c = sp.radsimp(-dot / sp.sqrt(nn))  # interior dihedral angle = pi - angle(normals)
-            c = sp.nsimplify(c) if c.is_Rational else sp.sqrtdenest(c)
+            c = sp.radsimp(-dot / sp.sqrt(nn))  # interior dihedral angle = pi - angle(normals); exact, not denested
             out.append((L, c))
         return out
 
@@ -153,9 +179,20 @@ class Poly:
 
 
 def simp(e):
-    e = sp.radsimp(sp.nsimplify(sp.expand(e)))
-    e2 = sp.sqrtdenest(sp.simplify(e))
-    return e2 if sp.count_ops(e2) <= sp.count_ops(e) else e
+    """a shorter form of the exact value e, used only if proved equal to e (minimal polynomial of the difference)."""
+    e = sp.expand(sp.sympify(e))
+    best = e
+    for f in (lambda u: sp.radsimp(u), lambda u: sp.sqrtdenest(sp.radsimp(u)), lambda u: sp.nsimplify(u),
+              lambda u: sp.sqrtdenest(sp.nsimplify(u))):
+        try:
+            c = f(e)
+        except Exception:
+            continue
+        if c.has(sp.Float) or sp.count_ops(c) >= sp.count_ops(best):
+            continue
+        if is_zero(sp.expand(c - e)):
+            best = c
+    return best
 
 
 def scale(verts, t):
