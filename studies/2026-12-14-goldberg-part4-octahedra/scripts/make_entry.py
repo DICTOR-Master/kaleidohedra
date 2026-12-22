@@ -88,6 +88,28 @@ d(f'def t13cone : Set Space :=\n  {body("t13cone", "P4Cell13Third.lean")}')
 hp = src('P4HexPrisms.lean')
 for k in ('p8I', 'p8II', 'p8IIs', 'p8III'):
     d(f'def {k}Prism : Set Space := convexHull ℝ {lit(k + "Pts", "P4HexPrisms.lean")}')
+for k, fm in (('p8I1', 'P4CJ8I'), ('p8I2', 'P4CJ8I'), ('p8XXII', 'P4CJ8XXII'), ('p8XXIII', 'P4CJ8XXIII'), ('p8XXIIi', 'P4CJ8XXIIi'), ('p8XXIIIi', 'P4CJ8XXIIIi')):
+    d(f'def {k}Prism : Set Space := convexHull ℝ {lit(k + "Pts", fm + ".lean")}')
+d('''/-- **face data**: `P` is the convex hull of `nv` distinct corners `V i`; the `nf` planes `⟪(N j).1, z⟫ = (N j).2` have every corner
+on the side `≤`; `I i j` says exactly which corners lie on which plane; each plane carries three corners that are not on a line (a
+face), each corner lies on at least three planes (a vertex), and distinct planes carry distinct corner sets. An edge is a pair of
+planes sharing two corners: there are `ne`, and `nv - ne + nf = 2`. `fs` lists `(k, number of faces with k corners)` and `vs`
+lists `(k, number of corners on k faces)`, each complete; read from the largest `k` down, these are Goldberg's face-vertex formula. -/
+def FaceData (P : Set Space) (nv nf ne : ℕ) (fs vs : List (ℕ × ℕ)) : Prop :=
+  ∃ (V : Fin nv → Space) (N : Fin nf → Space × ℝ) (I : Fin nv → Fin nf → Bool),
+    P = convexHull ℝ (Set.range V) ∧ Function.Injective V ∧
+    (∀ i j, inner ℝ (N j).1 (V i) ≤ (N j).2) ∧
+    (∀ i j, inner ℝ (N j).1 (V i) = (N j).2 ↔ I i j = true) ∧
+    (∀ j, (N j).1 ≠ 0) ∧
+    (∀ j, ∃ a b c, I a j = true ∧ I b j = true ∧ I c j = true ∧ LinearIndependent ℝ ![V b - V a, V c - V a]) ∧
+    (∀ i, 3 ≤ (Finset.univ.filter fun j => I i j = true).card) ∧
+    (∀ j k, j ≠ k → ∃ i, I i j ≠ I i k) ∧
+    (Finset.univ.filter fun p : Fin nf × Fin nf =>
+      p.1 < p.2 ∧ 2 ≤ (Finset.univ.filter fun i => I i p.1 = true ∧ I i p.2 = true).card).card = ne ∧
+    nv + nf = ne + 2 ∧
+    (∀ q ∈ fs, (Finset.univ.filter fun j => (Finset.univ.filter fun i => I i j = true).card = q.1).card = q.2) ∧
+    (∀ q ∈ vs, (Finset.univ.filter fun i => (Finset.univ.filter fun j => I i j = true).card = q.1).card = q.2) ∧
+    (fs.map Prod.snd).sum = nf ∧ (vs.map Prod.snd).sum = nv''')
 d('''/-- `diag(a, a, c)` -/
 def diagMap (a c : ℝ) : Space → Space := fun z => !₂[a * z 0, a * z 1, c * z 2]''')
 d('''/-- `x ↦ a x` times the map `[[p, q], [r, s]]` of the `(y, z)`-plane -/
@@ -104,6 +126,16 @@ P = [
  ('goldberg8I', '', 'p8IPrism', "8-I (one member): the right prism over a hexagon of the first family, not centrally symmetric"),
  ('goldberg8II', '', 'p8IIPrism', "8-II (one member): the right prism over a hexagon of the second family only"),
  ('goldberg8III', '', "hexMap '' p8IIIPrism", "8-III (one member): the right prism over a symmetric hexagon of the third family"),
+ ('goldberg8I1', '', "hexMap '' p8I1Prism", "8-I-1 (one member): the segment of the column over the regular hexagon between planes P_0 and P_1 of Goldberg's Fig. 1"),
+ ('goldberg8I2', '', "hexMap '' p8I2Prism", "8-I-2 (one member): the segment between P_0 and P_2"),
+ ('goldberg8I1fam', ' (c t : ℝ)', ' '.join(re.search(r"def goldberg8I1fam \(c t : ℝ\) : Set Space := (convexHull ℝ \{.*?\})\n", src('P4ColFamily.lean'), re.S).group(1).split()),
+  "8-I-1 for every rise 2c and tilt ct: the column over the regular hexagon of unit circumradius between z = c t u_0 . (x, y) and z = 2 c + c t u_1 . (x, y), u_k turning by 60 degrees"),
+ ('goldberg8I2fam', ' (c t : ℝ)', ' '.join(re.search(r"def goldberg8I2fam \(c t : ℝ\) : Set Space := (convexHull ℝ \{.*?\})\n", src('P4ColFamily.lean'), re.S).group(1).split()),
+  "8-I-2 for every rise 4c and tilt ct: the segment between z = c t u_0 . (x, y) and z = 4 c + c t u_2 . (x, y)"),
+ ('goldberg8XXII', '', "hexMap '' p8XXIIPrism", "8-XXII (one member): the join of two 7-XXVIII pieces of different heights"),
+ ('goldberg8XXIII', '', "hexMap '' p8XXIIIPrism", "8-XXIII (one member): the join of two 7-XXIX pieces of different heights"),
+ ('goldberg8XXII1', '', "hexMap '' p8XXIIiPrism", "8-XXII-1 (one member): 8-XXII with a prism over the quadrilateral inserted"),
+ ('goldberg8XXIII1', '', "hexMap '' p8XXIIIiPrism", "8-XXIII-1 (one member): 8-XXIII with a prism over the quadrilateral inserted"),
  ('goldberg8IIs', ' (t r : ℝ)', f'p8IIsPrism ∩ {m3}', "8-II-s and 8-II-s-0: halves of a symmetric member of 8-II by planes through its 2-fold axis"),
  ('goldberg8IIIs', ' (t r : ℝ)', f"hexMap '' (p8IIIPrism ∩ {m4})", "8-III-s and 8-III-s-0: halves of 8-III by planes through its 2-fold axis"),
  ('goldberg8IV', ' (w b c L dx n₀ n₁ n₂ d : ℝ)', 'hexQ w b c L dx ∩ {z | inner ℝ (!₂[n₀, n₁, n₂] : Space) z ≤ d}', "8-IV: central halves of the prism over a centrally symmetric hexagon with a mirror line"),
@@ -146,10 +178,23 @@ P = [
 ]
 for n, args, b, doc in P:
     d(f'/-- **{doc}** -/\ndef {n}{args} : Set Space :=\n  {b}')
+import json as _json
+_fs = _json.load(open('scripts/facedata_summary.json')) if os.path.exists('scripts/facedata_summary.json') else {}
+_fmt = lambda L: '[' + ', '.join(f'({a}, {b})' for a, b in L) + ']'
+import collections as _co
+FDS = _co.defaultdict(lambda: '0 0 0 [] []', {k: f'{v[1]} {v[2]} {v[3]} {_fmt(v[4])} {_fmt(v[5])}' for k, v in _fs.items()})
 T = [  # (name, binders, conclusion, proof)
  ('goldberg8I_fillsSpace', '', 'FillsSpace goldberg8I', 'exact _root_.GoldbergRevisited.goldberg8I_fillsSpace'),
  ('goldberg8II_fillsSpace', '', 'FillsSpace goldberg8II', 'exact _root_.GoldbergRevisited.goldberg8II_fillsSpace'),
  ('goldberg8III_fillsSpace', '', 'FillsSpace goldberg8III', "have h := _root_.GoldbergRevisited.goldberg8III_fillsSpace\n  rw [_root_.GoldbergRevisited.goldberg8III, hexF_image] at h\n  exact h"),
+ ('goldberg8I1_fillsSpace', '', 'FillsSpace goldberg8I1', "have h := _root_.GoldbergRevisited.goldberg8I1_fillsSpace\n  rw [_root_.GoldbergRevisited.goldberg8I1, hexF_image] at h\n  exact h"),
+ ('goldberg8I2_fillsSpace', '', 'FillsSpace goldberg8I2', "have h := _root_.GoldbergRevisited.goldberg8I2_fillsSpace\n  rw [_root_.GoldbergRevisited.goldberg8I2, hexF_image] at h\n  exact h"),
+ ('goldberg8I1fam_fillsSpace', ' (c t : ℝ) (hc : 0 < c) (ht0 : 0 ≤ t) (ht1 : t < 2)', 'FillsSpace (goldberg8I1fam c t)', 'exact _root_.GoldbergRevisited.goldberg8I1fam_fillsSpace c t hc ht0 ht1'),
+ ('goldberg8I2fam_fillsSpace', ' (c t : ℝ) (hc : 0 < c) (ht0 : 0 ≤ t) (ht1 : t < 8 / 3)', 'FillsSpace (goldberg8I2fam c t)', 'exact _root_.GoldbergRevisited.goldberg8I2fam_fillsSpace c t hc ht0 ht1'),
+ ('goldberg8XXII_fillsSpace', '', 'FillsSpace goldberg8XXII', "have h := _root_.GoldbergRevisited.goldberg8XXII_fillsSpace\n  rw [_root_.GoldbergRevisited.goldberg8XXII, hexF_image] at h\n  exact h"),
+ ('goldberg8XXIII_fillsSpace', '', 'FillsSpace goldberg8XXIII', "have h := _root_.GoldbergRevisited.goldberg8XXIII_fillsSpace\n  rw [_root_.GoldbergRevisited.goldberg8XXIII, hexF_image] at h\n  exact h"),
+ ('goldberg8XXII1_fillsSpace', '', 'FillsSpace goldberg8XXII1', "have h := _root_.GoldbergRevisited.goldberg8XXII1_fillsSpace\n  rw [_root_.GoldbergRevisited.goldberg8XXII1, hexF_image] at h\n  exact h"),
+ ('goldberg8XXIII1_fillsSpace', '', 'FillsSpace goldberg8XXIII1', "have h := _root_.GoldbergRevisited.goldberg8XXIII1_fillsSpace\n  rw [_root_.GoldbergRevisited.goldberg8XXIII1, hexF_image] at h\n  exact h"),
  ('goldberg8IIs_fillsSpace', ' (t r : ℝ) (hn : ¬ (t = 0 ∧ r = 0))', 'FillsSpace (goldberg8IIs t r)', 'exact _root_.GoldbergRevisited.goldberg8IIs_fillsSpace t r hn'),
  ('goldberg8IIIs_fillsSpace', ' (t r : ℝ) (hn : ¬ (t = 0 ∧ r = 0))', 'FillsSpace (goldberg8IIIs t r)', "have h := _root_.GoldbergRevisited.goldberg8IIIs_fillsSpace t r hn\n  rw [_root_.GoldbergRevisited.goldberg8IIIs, hexF_image] at h\n  exact h"),
  ('goldberg8IV_fillsSpace', ' {w b c L dx : ℝ} (hw : 0 < w) (hb : 0 < b) (hc : 0 < c) (hL : 0 < L) {n₀ n₁ n₂ d : ℝ} (hn : ¬ (n₀ = 0 ∧ n₁ = 0 ∧ n₂ = 0)) (hd : 2 * d = n₀ * dx + n₂ * L)', 'FillsSpace (goldberg8IV w b c L dx n₀ n₁ n₂ d)', 'exact _root_.GoldbergRevisited.goldberg8IV_fillsSpace hw hb hc hL hn hd'),
@@ -198,6 +243,21 @@ T = [  # (name, binders, conclusion, proof)
  ('goldberg8XXXIV_fillsSpace', '', 'FillsSpace goldberg8XXXIV', 'exact _root_.GoldbergRevisited.goldberg8XXXIV_fillsSpace'),
  ('goldberg8XXXV_fillsSpace', '', 'FillsSpace goldberg8XXXV', 'exact _root_.GoldbergRevisited.goldberg8XXXV_fillsSpace'),
  ('goldberg7XXXVI_fillsSpace', '', 'FillsSpace goldberg7XXXVI', 'exact _root_.GoldbergRevisited.goldberg7XXXVI_fillsSpace'),
+ ('goldberg8I_faces', '', 'FaceData goldberg8I ' + FDS['p8IPrism'], "exact _root_.GoldbergRevisited.fd_p8IPrism"),
+ ('goldberg8II_faces', '', 'FaceData goldberg8II ' + FDS['p8IIPrism'], "exact _root_.GoldbergRevisited.fd_p8IIPrism"),
+ ('goldberg8III_faces', '', 'FaceData goldberg8III ' + FDS['p8IIIPrism'], "have h := faceData_image (_root_.GoldbergRevisited.fd_p8IIIPrism) hexF.toContinuousLinearEquiv\n  simp only [LinearEquiv.coe_toContinuousLinearEquiv'] at h\n  rw [hexF_image] at h\n  exact h"),
+ ('goldberg8I1_faces', '', 'FaceData goldberg8I1 ' + FDS['p8I1Prism'], "have h := faceData_image (_root_.GoldbergRevisited.fd_p8I1Prism) hexF.toContinuousLinearEquiv\n  simp only [LinearEquiv.coe_toContinuousLinearEquiv'] at h\n  rw [hexF_image] at h\n  exact h"),
+ ('goldberg8I2_faces', '', 'FaceData goldberg8I2 ' + FDS['p8I2Prism'], "have h := faceData_image (_root_.GoldbergRevisited.fd_p8I2Prism) hexF.toContinuousLinearEquiv\n  simp only [LinearEquiv.coe_toContinuousLinearEquiv'] at h\n  rw [hexF_image] at h\n  exact h"),
+ ('goldberg8VI_faces', '', 'FaceData goldberg8VI ' + FDS['gable'], "exact _root_.GoldbergRevisited.fd_gable"),
+ ('goldberg8VI0_faces', '', 'FaceData goldberg8VI0 ' + FDS['fused'], "exact _root_.GoldbergRevisited.fd_fused"),
+ ('goldberg8XXI_faces', '', 'FaceData goldberg8XXI ' + FDS['join21'], "exact _root_.GoldbergRevisited.fd_join21"),
+ ('goldberg8XXI1_faces', '', 'FaceData goldberg8XXI1 ' + FDS['join21i'], "exact _root_.GoldbergRevisited.fd_join21i"),
+ ('goldberg8XXII_faces', '', 'FaceData goldberg8XXII ' + FDS['p8XXIIPrism'], "have h := faceData_image (_root_.GoldbergRevisited.fd_p8XXIIPrism) hexF.toContinuousLinearEquiv\n  simp only [LinearEquiv.coe_toContinuousLinearEquiv'] at h\n  rw [hexF_image] at h\n  exact h"),
+ ('goldberg8XXIII_faces', '', 'FaceData goldberg8XXIII ' + FDS['p8XXIIIPrism'], "have h := faceData_image (_root_.GoldbergRevisited.fd_p8XXIIIPrism) hexF.toContinuousLinearEquiv\n  simp only [LinearEquiv.coe_toContinuousLinearEquiv'] at h\n  rw [hexF_image] at h\n  exact h"),
+ ('goldberg8XXII1_faces', '', 'FaceData goldberg8XXII1 ' + FDS['p8XXIIiPrism'], "have h := faceData_image (_root_.GoldbergRevisited.fd_p8XXIIiPrism) hexF.toContinuousLinearEquiv\n  simp only [LinearEquiv.coe_toContinuousLinearEquiv'] at h\n  rw [hexF_image] at h\n  exact h"),
+ ('goldberg8XXIII1_faces', '', 'FaceData goldberg8XXIII1 ' + FDS['p8XXIIIiPrism'], "have h := faceData_image (_root_.GoldbergRevisited.fd_p8XXIIIiPrism) hexF.toContinuousLinearEquiv\n  simp only [LinearEquiv.coe_toContinuousLinearEquiv'] at h\n  rw [hexF_image] at h\n  exact h"),
+ ('goldberg8V_faces', ' (lam : ℝ) (hl : 0 < lam)', 'FaceData (goldberg8V lam) ' + FDS['bipyramid'], "have h := faceData_image (_root_.GoldbergRevisited.fd_bipyramid) (pcMap lam hl)\n  rw [pcMap_image] at h\n  exact h"),
+ ('goldberg8VI0_image_faces', ' (A : Space ≃L[ℝ] Space)', "FaceData (A '' goldberg8VI0) " + FDS['fused'], 'exact faceData_image (_root_.GoldbergRevisited.fd_fused) A'),
 ]
 octa = 'namespace Octahedra\n\nopen Set\n\n' + '\n\n'.join(D) + '\n\nend Octahedra\n'
 HDR = open('scripts/challenge_header.txt').read()

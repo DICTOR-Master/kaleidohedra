@@ -16,6 +16,7 @@ public import GoldbergRevisited.P4Gable
 public import GoldbergRevisited.P4HexHalves
 public import GoldbergRevisited.P4HexPrisms
 public import GoldbergRevisited.P4Images
+public import GoldbergRevisited.P4ColJoins
 public import GoldbergRevisited.P4Join21
 public import GoldbergRevisited.P4Join21i
 public import GoldbergRevisited.P4Pencil

@@ -3,6 +3,8 @@ module
 public import Mathlib
 public import GoldbergRevisited.Statement4
 public import GoldbergRevisited.P4Entry
+public import GoldbergRevisited.P4FaceData
+public import GoldbergRevisited.P4ColFamily
 
 @[expose] public section
 

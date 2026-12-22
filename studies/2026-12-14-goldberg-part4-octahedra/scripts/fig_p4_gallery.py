@@ -6,9 +6,10 @@ CHECKS (exact, before drawing): for every drawn piece, every corner returned is 
 edges and its face-vertex formula equal Goldberg's printed ones, read from the symbol table of the study's README.md; the one text
 point followed instead is 8-I-1-0 (named in Goldberg's Section 2, no table row; the README records 17 edges, 2042-1(10)). Also: the
 hexagons of 8-I, 8-II, 8-III are convex and meet the conditions of their family (type 1; type 2 and not 1; type 3 and not 1).
-One line per symbol; "FINAL ok" only if every check passes. Not drawn: 8-XXX and 8-XXXVI (not rebuilt), 8-II-s, 8-III-s and their
--0 forms (not rebuilt), 8-I-2-0 (a heptahedron). Usage: fig_p4_gallery.py OUT.png [README.md]. With Claude (Anthropic)."""
+One line per symbol; "FINAL ok" only if every check passes. Not drawn: 8-XXX and 8-XXXVI (not rebuilt), 8-I-2-0 (a heptahedron).
+23 Dec: 8-I, 8-II, 8-III and the halves 8-II-s, 8-III-s, 8-II-s-0, 8-III-s-0 (exact_hexprisms.py) added: forty-nine. Usage: fig_p4_gallery.py OUT.png [README.md]. With Claude (Anthropic)."""
 import sys, os, itertools, re
+from fractions import Fraction as Fr
 from collections import Counter
 OUT = sys.argv[1]; README = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'README.md')
 sys.argv = sys.argv[:1]
@@ -46,7 +47,7 @@ def combin(P):
     return len(Fs), len(E), f'{fmt(fs)}-{fmt(dg)}', allv
 
 NAME = {'8-I': 'right prism, hexagon type 1', '8-II': 'right prism, hexagon type 2', '8-III': 'right prism, hexagon type 3',
-        '8-I-s': 'truncated hexagonal prism', '8-I-s-0': '8-I-s, shortest edge zero', '8-I-1': '1/6 of the sliced column',
+        '8-I-s': 'truncated hexagonal prism', '8-I-s-0': '8-I-s, shortest edge zero', '8-II-s': '1/2 symmetric 8-II', '8-II-s-0': '8-II-s, shortest edge zero', '8-III-s': '1/2 symmetric 8-III', '8-III-s-0': '8-III-s, shortest edge zero', '8-I-1': '1/6 of the sliced column',
         '8-I-2': '1/3 of the sliced column', '8-I-1-0': '8-I-1, shortest edge zero', '8-IV': '1/2 symmetric hexagonal prism',
         '8-V': 'stretched square bipyramid', '8-VI': 'gabled rhombohedron', '8-VI-0': 'fused triangular prisms',
         '8-VII-1': '1/2 capped cube (7-cube star)', '8-VII-2': '1/2 capped cube (13-cube star)', '8-VII-3': '1/2 capped cube (half-cube star)',
@@ -67,8 +68,25 @@ for name, P, want in (('8-I', C.HEX1, lambda t: 1 in t), ('8-II', C.HEX2, lambda
     print(f'{name} hexagon: convex {cv}, families {sorted(t)}  {"ok" if ok else "FAIL"}')
 cells = []; CELL = 340
 meas = ImageDraw.Draw(Image.new('RGB', (10, 10)))
-DROP = {'8-I', '8-II', '8-III', '8-I-1-0'}   # 18 Dec: the gallery shows exactly the paper's forty-two rebuilt symbols
+DROP = {'8-I-1-0'}   # 23 Dec: the gallery shows the paper's forty-nine rebuilt symbols (8-I to 8-III and the -s halves added)
+# the halves 8-II-s, 8-III-s and their -0 forms, as checked in exact_hexprisms.py (symmetric members, prism |z| <= 1, plane z = m s
+# through the 2-fold axis, m half the critical slope or the critical slope)
+_hx = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'exact_hexprisms.py')).read(); _g = {'__name__': 'hx', '__file__': 'exact_hexprisms.py'}
+exec(_hx[:_hx.index('res = []')], _g)
+def _half(Hx, crit):
+    if _g['area2'](Hx).sign() < 0: Hx = Hx[::-1]
+    q = _g['q']; p0, d = _g['mirror_line'](Hx); HP = _g['prism_H'](Hx, 1)
+    nrm = (-d[1], d[0]); s_of = lambda p: nrm[0] * (p[0] - p0[0]) + nrm[1] * (p[1] - p0[1])
+    mcrit = q(1) / max((s_of(p) for p in Hx), key=float); m = mcrit if crit else mcrit / 2
+    cut = ((-m * nrm[0], -m * nrm[1], _g['Q3'](1)), -m * (nrm[0] * p0[0] + nrm[1] * p0[1]))
+    return sorted(_g['polytope'](HP + [cut]), key=lambda v: tuple(float(x) for x in v))
+_H2s = [_g['P'](*p) for p in [(Fr(-39, 50), Fr(24, 25)), (Fr(-9, 50), Fr(44, 25)), (Fr(9, 50), Fr(44, 25)), (Fr(39, 50), Fr(24, 25)), (Fr(1, 2), 0), (Fr(-1, 2), 0)]]
+_Q = _g['Q3']; _H3s = [(_Q(Fr(-1, 4)), _Q(0, Fr(3, 4))), (_Q(0), _Q(0)), (_Q(Fr(5, 4)), _Q(0, Fr(-1, 4))), (_Q(2), _Q(0)), (_Q(2), _Q(0, Fr(1, 2))), (_Q(1), _Q(0, 1))]
+HALVES = [('8-II-s', lambda: _half(_H2s, False)), ('8-II-s-0', lambda: _half(_H2s, True)), ('8-III-s', lambda: _half(_H3s, False)), ('8-III-s-0', lambda: _half(_H3s, True))]
 CAT = [(s_, f_) for s_, f_ in C.CAT if s_ not in DROP]
+_i = [s_ for s_, _ in CAT].index('8-I-s-0') + 1
+CAT = CAT[:_i] + HALVES + CAT[_i:]
+C.MEMBER.update({'8-II-s': 'symmetric 8-II, cos t = 3/5, half slope', '8-II-s-0': 'critical slope', '8-III-s': 'symmetric 8-III, half slope', '8-III-s-0': 'critical slope'})
 for sym, fn in CAT:
     P = fn(); nf, ne, fv, allv = combin(P)
     E0, fv0 = TEXT.get(sym) or GOLD.get(sym, (None, None))
@@ -84,8 +102,7 @@ for sym, fn in CAT:
     for ln in lines:
         if meas.textlength(ln, font=font(15)) > CELL - 10: print('  label too wide:', ln)
     cells.append((im, sym, '\n'.join(lines)))
-note = ('One member of each exact construction. Not drawn: 8-XXX and 8-XXXVI (open); 8-I, 8-II, 8-III, 8-II-s, 8-III-s and the -0 forms of the last two '
-        '(fill space by Section 3, not rebuilt); 8-I-1-0 and 8-I-2-0 (no table rows; Figure 6).')
+note = ('One member of each exact construction. Not drawn: 8-XXX and 8-XXXVI (open); 8-I-1-0 and 8-I-2-0 (no table rows; Figure 6).')
 sheet(cells, 8, f"Goldberg's space-filling octahedra (1981), rebuilt exactly: {len(cells)} symbols", cell=CELL, lab=62, out=OUT, note=note)
 print(f'drawn {len(cells)} of {len(CAT)}')
-print('FINAL ok' if allok and len(cells) == len(CAT) == 42 else 'FINAL FAIL')
+print('FINAL ok' if allok and len(cells) == len(CAT) == 49 else 'FINAL FAIL')

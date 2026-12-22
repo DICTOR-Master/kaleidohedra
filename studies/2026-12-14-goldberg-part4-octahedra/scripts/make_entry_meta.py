@@ -10,6 +10,14 @@ NOTE = {
  'goldberg8I_fillsSpace': "8-I: the right prism over a hexagon of the first family (Reinhardt type 1), not centrally symmetric; one member.",
  'goldberg8II_fillsSpace': "8-II: the right prism over a hexagon of the second family only; one member.",
  'goldberg8III_fillsSpace': "8-III: the right prism over a hexagon of the third family (angles 120 degrees at B, D, F), in the triangular frame; one member.",
+ 'goldberg8I1_fillsSpace': "8-I-1 (Goldberg's Fig. 1): the segment of the column over the regular hexagon between the cutting planes P_0 and P_1; one member (t = 1, rise 2).",
+ 'goldberg8I2_fillsSpace': "8-I-2: the segment between P_0 and P_2; one member (t = 1, rise 4).",
+ 'goldberg8I1fam_fillsSpace': "8-I-1 for every rise 2c > 0 and every tilt ct with 0 <= t < 2 (the critical tilt); the tiling certificate is linear in t.",
+ 'goldberg8I2fam_fillsSpace': "8-I-2 for every rise 4c > 0 and every tilt ct with 0 <= t < 8/3.",
+ 'goldberg8XXII_fillsSpace': "8-XXII: the join of two 7-XXVIII pinwheel pieces of different heights; one member.",
+ 'goldberg8XXIII_fillsSpace': "8-XXIII: the join of two 7-XXIX pinwheel pieces of different heights; one member.",
+ 'goldberg8XXII1_fillsSpace': "8-XXII-1: 8-XXII with a prism over the quadrilateral inserted; one member.",
+ 'goldberg8XXIII1_fillsSpace': "8-XXIII-1: 8-XXIII with a prism over the quadrilateral inserted; one member.",
  'goldberg8IIs_fillsSpace': "8-II-s and 8-II-s-0: the halves of a symmetric member of 8-II by every plane through its 2-fold axis (normal (-a1 t, a0 t, r)), every t, r not both zero.",
  'goldberg8IIIs_fillsSpace': "8-III-s and 8-III-s-0: the halves of 8-III by every plane through its 2-fold axis.",
  'goldberg8IV_fillsSpace': "8-IV: every half by a central plane of every right or inclined prism over a centrally symmetric hexagon with a mirror line.",
@@ -42,16 +50,24 @@ NOTE = {
 }
 def note(n):
     if n in NOTE: return NOTE[n]
+    if n.endswith('_faces'):
+        k = n.replace('_faces', '').replace('goldberg', '')
+        extra = ' for every stretch lam > 0' if k == '8V' else (' for every invertible linear image' if k == '8VI0_image' else '')
+        k = k.replace('_image', '')
+        m = re.match(r'(\d)([IVX]+)(\d?)', k)
+        name = f'{m.group(1)}-{m.group(2)}' + (f'-{m.group(3)}' if m.group(3) == '1' else ('-0' if m.group(3) == '0' else ''))
+        return f'{name}{extra}: corners, face planes and every incidence; eight faces, the number of edges (pairs of faces sharing two corners), Euler, and Goldberg\'s face-vertex formula.'
     s = n.replace('_fillsSpace', '').replace('goldberg', '')
     m = re.match(r'(\d)([IVX]+)(\d?)', s)
     name = f'{m.group(1)}-{m.group(2)}' + (f'-{m.group(3)}' if m.group(3) else '')
     return f'{name}, as rebuilt (one member: the construction has no free parameter in the paper).'
 names = ', '.join(short)
 NOT = ("the inclined prisms over the three hexagon families (as in Part III); the parameter families of 8-VI, 8-VI-0, 8-VIII, "
-       "8-IX with unequal caps, 8-XIV, 8-XX, 8-XXI and 8-XXI-1 beyond the linear images stated (their tilings rest on near-pair "
-       "certificates checked at one member); 8-XXX and 8-XXXVI (not found; Section 6 of the paper); the Federico numbers, edge counts and "
-       "face-vertex formulas (exact Python checks, not Lean); whether Goldberg's list is complete (open); the identification of each "
-       "rebuilt solid with Goldberg's drawing (Table 1 and Section 4 of the paper give the reading).")
+       "8-IX with unequal caps, 8-XIV, 8-XX, 8-XXI, 8-XXI-1 and 13-III beyond the linear images stated, and of 8-XXII, 8-XXIII and their -1 "
+       "forms (one member each); 8-XXX and 8-XXXVI (not found; Section 6 of the paper); the faces of the pieces given as cuts of a parent "
+       "(no lemma here for the corners of a convex hull cut by a plane); the Federico numbers (symmetry and spanning trees of the edge graph: "
+       "exact Python checks, not Lean); whether Goldberg's list is complete (open); the identification of each rebuilt solid with "
+       "Goldberg's drawing (Table 1 and Section 4 of the paper give the reading).")
 y = f'''# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 # formalization.yaml v0.4
 version: "v0.4"
@@ -255,10 +271,19 @@ Not formalised: {NOT}
 Solution.lean .` checks that the statements and definitions agree word for word; `scripts/verify-comparator.sh` runs
 the comparator. Axioms: only `propext`, `Classical.choice`, `Quot.sound`.
 
+The statements and proofs were written with an AI agent (Claude Code, Opus); no independent human line-by-line audit; the
+paper has not had human peer review.
+
+Submission, when the author decides: <https://submit.palomar-registry.org/>.
+
 ## Credits
 
 Goldberg (1974, 1978, 1979, 1981) for the pieces and constructions; Reinhardt and Kershner for the hexagon families;
 Stein and Federico as cited in the paper. Mathlib and the Lean FRO toolchain.
+
+## Licence
+
+Apache-2.0 (code). The paper is CC BY-SA 4.0.
 '''
 open('README.md', 'w').write(r)
 print('formalization.yaml, CLAIMS.md, README.md written;', len(short), 'theorems')
