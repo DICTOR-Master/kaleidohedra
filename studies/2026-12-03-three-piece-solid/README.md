@@ -57,3 +57,17 @@ scripts/tiling_patch.py: 166 copies nearest the centre (83 of each orientation),
 ## Identified (7 Dec 2026, study 2026-12-07-ice-heptahedra)
 To float precision this solid is congruent (up to scale 1/√6) to the oxygen Voronoi cell of ideal hexagonal ice / lonsdaleite
 (same 15 corners, equal sorted distance lists to 1e-7). Exact corner matching and a prior-art check for that cell are next.
+
+## Lean (22 Dec 2026): Theorem 5 proved in the #127 entry
+Entry heptahedron-diamond-stackings-lean, commit 04be090 (59 compared theorems): three_solid_eq, three_solid_convex,
+hepta_disjoint, three_solid_hull, three_solid_extreme, face data, edge_count, three_tiling, two_orientations, shift_control;
+standard axioms. Generator scripts/gen_lean_theorem5.py (exact rationals: cover tree of the fundamental parallelepiped, 14
+leaves; triangulation tree, 15 leaves; extreme corners). Local gate hepta127-t5gate FINAL ok: build 774 s, comparator 705 s
+(con-ron, NanoDa, Lean kernel accept), cgroup peak 27.8 GB, 3 controls rejected.
+Official gate palomar-gate-hepta127t5 (request hepta127v2t5, commit 04be090): status pass, 1283 s, peak 14.95 GiB, con-ron and NanoDa accepted, FINAL ok.
+
+Volume (22 Dec 2026), entry commit 3a4baf0 (61 compared theorems): three_solid_volume (1728 in the ×9 model) and
+three_solid_volume_unit (2√2/27 at edge 1). Generator scripts/gen_vol.py with template scripts/ThreeVol.tmpl (reads the
+triangulation tree of ThreeGen.lean; 14 tetrahedra, determinants 864, 864, 432, 144, 432, 864, 864, 1728, 1728, 432, 144, 432,
+864, 576, total 10368 = 6 · 1728; an integer separating plane for every ordered pair). Tetrahedron volume |det|/6 copied from
+the library (DehnCanon vol_corner, DictoNesting volume_tetP) into the entry's VolTet.
