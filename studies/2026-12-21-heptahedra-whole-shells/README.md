@@ -57,7 +57,7 @@ T 3.48, O 3.72.
 ## Formula forms (scripts/formula_forms.py, results/formula_forms.json, FINAL ok; checks term by term, no node built)
 - O, C: the 20 Dec formulas fO, fC (proved in Lean for the build-only terms) equal ALL new terms (O 201, C 121). Why for O: in an axis
   cone the window corners give reduced pairs already present (sum 2n+1 with one odd entry: p + q odd <= 2n+3, or even pairs <= n;
-  all-even sum 2n+4 with entries >= 2: p + q <= n+1). The Lean proof for whole shells is not yet done.
+  all-even sum 2n+4 with entries >= 2: p + q <= n+1). Proved in Lean for whole shells (22 Dec, below).
 - T (fits all 201 terms; not proved): a(n) = 3 (1 + Psi(n) + Sum phi[n+2..2n | m even, m = 2n or 2n+4 (mod 6)]); the old formula
   had only m = 2n (mod 6). The new class comes from the window corners of sum 2n+1 in the cone opposite the axis corner. The old
   formula fails at 197 of 201 new terms (control).
@@ -75,7 +75,7 @@ match would show. (C and O equal the 20 Dec terms, which were also searched then
 
 ## Pilots PDF
 results/pilot.pdf (scripts/fig_pilot.py), placed in the reading folder as UNFINISHED-heptahedra-whole-shells-pilot-2112-0750.pdf
-(open: the T and I formulas are fitted, not proved; the O and C formulas are not yet proved in Lean for whole shells).
+(open at the time: the T and I formulas were fitted; since 22 Dec O, C and T are proved in Lean for every whole shell, I remains open).
 Old and new terms n = 0..12 side by side; one picture per solid of whole shell 1 (moved pieces in the element colour, the turned
 window pieces in a darker shade of it, drawn key). The window pieces reach further out than the moved pieces (#126: to the solid
 scaled by (2d+4)/3, the build to (2d+3)/3), so they show as the darker points on the surface.
@@ -83,3 +83,30 @@ scaled by (2d+4)/3, the build to (2d+3)/3), so they show as the darker points on
 FILES: scripts/whole_shells.py, formula_forms.py, oeis_search.py, fig_pilot.py, angle_seq_20dec.py (copy), layer2.py (copy);
 results/check_depth3.json, check_depth1.json, check-run.log, whole_shells_R1.json, angles-run.log, old_R1.json, formula_forms.json,
 oeis_search.json, oeis_search_extra.json, oeis_summary.txt, pilot.pdf.
+
+## Lean (22 Dec 2026): entry heptahedra-angle-shells-lean on whole shells
+The entry's definition is now the whole shell of this study: `wholeShellNodes B n = shellNodes B n ∪ windowNodes B n`, the
+window corners being (2/3)(T1 + T2 + T3) − Y + (2/3)(a T1 + b T2 + c T3), a + b + c = n − 1, Y a corner of the piece (3x = 2m +
+(2,2,2) − o, as scripts/whole_shells.py). Entry commit 50fd3c8 (local only, no public repository: needs DICTO's OK); library
+commit 9825601 (lib/HeptaAngles/Whole, HeptaFormula/Whole, HeptaGnomon/Whole, Blocks, WTerms, WholeMain).
+- PROVED (axioms propext, Classical.choice, Quot.sound only): octahedron_formula, cube_formula (every whole shell; same formulas
+  and terms as before), tetrahedron_formula (every whole shell; the new class m ≡ 2n + 4 mod 6 of the fitted form above, which is
+  now a theorem), dodecahedron_terms (whole shells 0..13 = the terms above), icosahedron_terms (whole shells 0..12), plus the
+  icosahedron opening and face_planes. Build (term modules one at a time), statement comparison, validate-formalization, scan
+  (no sorry/native_decide/axiom), comparator CON_RON_JOBS=1: con-ron, NanoDa and the Lean kernel accept (job hwhole-full,
+  21 Dec, FINAL ok; Lean files byte-identical to the commit; 22 Dec: build, axioms, scan, validation rerun on the commit, ok);
+  palomar_check OK.
+- Controls (12, all as expected): old term in place of the whole-shell term rejected (I shell 1: 140 for 160; D shell 1: 516 for
+  648, also in dodecahedron_terms; T shell 4: 108 for 114); term changed by one rejected (O shell 3, an I region at shell 5, last
+  term of icosahedron_terms); tetrahedron formula without the class 2n + 4 rejected; 114 claimed with the fillers of the body
+  tetrahedron opposite the axis corner left out rejected (that count, 108, is accepted).
+- I formula for every whole shell: checked first that the fitted form was fitted on the WHOLE-shell terms (whole_R1; 101 of 101,
+  no refit). Proof attempted, NOT done; obstacle: the ten middle cones are not plane lattices, so the tetrahedron/cube method does
+  not apply. Needed: (a) two middle nodes share an angle only on one ray from O or in a mirror plane through the axis, nodes of
+  different cones only on a shared wall (an irrationality argument in Z[phi], per cone pair; holds for any integer triples, so
+  the 20 Dec analysis carries over to whole shells, not in Lean); (b) the number of distinct directions of the whole-shell triples
+  of one middle cone for every n (levels 2n..2n+4; interior triples (9n^2 - 3n + 2)/2; proportional pairs only for primitive
+  sums 3 and 4, the -2[3 | n]); (c) the axis cones: fillers add no direction, then the existing sector count. In the roadmap's
+  open blocks.
+- OEIS: DICTO allows OEIS only for the one-piece centre sets of #126; these angle sequences are not those, so they are not
+  OEIS candidates under that rule.
