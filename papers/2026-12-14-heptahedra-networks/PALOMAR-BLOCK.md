@@ -37,3 +37,7 @@ No problems were identified. Mechanical verification passed; no blocking editori
 - heptanet-rd, heptanet-props (14 Dec): Lean builds ok ("Your solution is okay!"; Challenge.lean:362 sorry is the challenge statement placeholder, as in the template).
 - palomar-gate-136 failed (KeyError PALOMAR_INPUTS: gate run without its environment); palomar-gate-136b FINAL ok (limits ok, nanoda kernel accepted).
 - panel-compare-136: 5 of 9 reports; rerun panel-compare-136b: 8 of 9 (qwen122b reviewer returned text in the rerun); used for the brainstorm panel.
+- hepta136b1 (22 Dec, four READY roadmap blocks, 147 theorems): job read FINAL ok but the build pipe hid a failure: Solution.lean first_cube_star needed its explicit argument (fixed); the five controls of controls/ReasonsNeg.lean all refused (mirror at t = 2, fcc for the rhombic dodecahedron, tie on a prism wall, 16 snub walls, 60 corners). Rerun as hepta136b2 with pipefail.
+- hepta136b2 (22 Dec): build 8957 jobs OK; #print axioms of the 17 new theorems: propext, Classical.choice, Quot.sound (three use propext only); the job's FAIL was its own over-strict count test, not a result.
+- hepta136cmp (22 Dec): local comparator, CON_RON_JOBS=1: con-ron accepted 44359 declarations, NanoDa and Lean kernel accept, 'Your solution is okay!' (147 theorems); check-lean-sources OK; validate-formalization OK.
+- palomar-gate-hepta136v2g1 (22 Dec): OFFICIAL gate at bf42137 (147 theorems): status pass, stage complete; con-ron accepted 44363 declarations, NanoDa accepted; peak 8.58 GiB; FINAL ok.
