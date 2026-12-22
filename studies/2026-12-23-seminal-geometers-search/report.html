@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Seminal geometers search</title><style>body{font-family:"DejaVu Serif",serif;font-size:10pt;margin:0 6mm;color:#111}h1{font-size:16pt;color:#4a2a6a}h2{font-size:13pt;color:#4a2a6a;border-bottom:1px solid #c9a24a}h3{font-size:11pt}table{border-collapse:collapse;font-size:8.4pt}td,th{border-bottom:.3pt solid #bbb;padding:2px 4px;vertical-align:top;text-align:left}li{margin:1px 0}.mark{color:#b8962e;font-weight:bold;letter-spacing:2px}</style></head><body><p class="mark">DICTO</p><h1>Seminal geometers search: what to take up after Goldberg</h1>
+<p>Study date: 23 December 2026. Read-only web search; no sign-ups, no papers bought. With Claude (Anthropic).</p>
+<p><b>Purpose:</b> pick classical classifications and tables to rebuild exactly and check in Lean, and list the rest of Goldberg's series.</p>
+<p><b>Ranking (DICTO, "low hanging fruit"):</b> fastest to a complete paper plus a gate-clean Lean entry: small closed table, free source, exact coordinates, fits the library as it is, no deep new theory. Seminal value breaks ties.</p>
+<p>Marks: [seen] = page opened and read; [snippet] = search text only; [memory] = not opened in this study.</p>
+<h2>Part A: Goldberg's series</h2>
+<p>All DOIs resolved through the Crossref API [seen].</p>
+<table><tr><th>#</th><th>Year</th><th>Citation</th><th>DOI</th><th>Count / status</th></tr><tr><td>1</td><td>1972</td><td>The space-filling pentahedra, JCTA 13(3) 437–443</td><td>10.1016/0097-3165(72)90077-5</td><td>Part I (#129)</td></tr><tr><td>2</td><td>1974</td><td>Three infinite families of tetrahedral space-fillers, JCTA 16 348–354</td><td>10.1016/0097-3165(74)90058-2</td><td>3 families + 5 earlier cases [snippet]</td></tr><tr><td>3</td><td>1974</td><td>The space-filling pentahedra II, JCTA 17 375–378</td><td>10.1016/0097-3165(74)90101-0</td><td>Part I</td></tr><tr><td>4</td><td>1976</td><td>Several new space-filling polyhedra, Geom. Dedicata 5(4)</td><td>10.1007/BF00150781</td><td>addendum, mixed face counts</td></tr><tr><td>5</td><td>1977</td><td>On the space-filling hexahedra, GD 6</td><td>10.1007/BF00181585</td><td>Part II (#134)</td></tr><tr><td>6</td><td>1978</td><td>On the space-filling heptahedra, GD 7(2) 175–184</td><td>10.1007/BF00181630</td><td>Part III (#135)</td></tr><tr><td>7</td><td>1979</td><td>Convex polyhedral space-fillers of more than twelve faces, GD 8(4) 491–500</td><td>10.1007/BF00183263</td><td>—</td></tr><tr><td>8</td><td>1980</td><td>Some overlooked convex polyhedral space-fillers, GD 9 375–379</td><td>10.1007/BF00181180</td><td>addendum</td></tr><tr><td>9</td><td>1981</td><td>On the dodecahedral space-fillers, GD 10 79–89</td><td>10.1007/BF01447413</td><td>—</td></tr><tr><td>10</td><td>1981</td><td>On the space-filling octahedra, GD 10 323–335</td><td>10.1007/BF01447431</td><td>Part IV (draft)</td></tr><tr><td>11</td><td>1982</td><td>On the space-filling enneahedra, GD 12(3) 297–306</td><td>10.1007/BF00147314</td><td>at least 40 [snippet]</td></tr><tr><td>12</td><td>1982</td><td>On the space-filling decahedra, Structural Topology 7, 39–44</td><td>hdl:2099/990 (open PDF, UPCommons)</td><td>"at least 26" [seen]</td></tr></table>
+<p>Access: the JCTA papers are in Elsevier's free open archive [snippet]; the decahedra paper is open on UPCommons [seen]; the Geometriae Dedicata pages on Springer need a login.</p>
+<p>Gaps: no separate Goldberg paper on eleven-faced fillers found (any would be inside rows 4, 7 or 8). The ten-of-diamonds decahedron is labelled 10-II in one source and 10-XXV in another [snippet]: to check.</p>
+<p>Proposed Parts: V enneahedra (1982); VI decahedra (1982, open source); VII dodecahedra (1981, nearest the rhombic and trapezo-rhombic dodecahedra); VIII more than twelve faces (1979) with the 1980 overlooked shapes. The 1976 and 1980 addenda: each shape to the Part of its face count, after checking Parts I–IV. The 1974 tetrahedra: one Part, merged with candidate 2 below (one shape, one paper).</p>
+<h2>Part B: candidates, ranked by low hanging fruit</h2>
+<h3>1. Fedorov 1885 / Bilinski 1960: convex polyhedra with congruent rhombic faces (about 10 items)</h3>
+<ul>
+<li><b>Source:</b> Grünbaum, "The Bilinski dodecahedron, and assorted parallelohedra, zonohedra, monohedra, isozonohedra and otherhedra", Math. Intelligencer 32(4) (2010) 5–15, doi:10.1007/s00283-010-9138-7; free on the author's university page [seen].</li>
+<li><b>Classification:</b> Fedorov listed four (rhombic triacontahedron, rhombic icosahedron, Kepler's rhombic dodecahedron, rhombohedra); Bilinski found a fifth, a second rhombic dodecahedron, and proved the list complete. All come from the triacontahedron by deleting zones [seen].</li>
+<li><b>Errors named [seen]:</b> Fedorov's omission stood for 75 years; Coxeter (1962) said the Bilinski and Kepler dodecahedra are affinely equivalent, which is false; Schoenflies and Steinitz treated affine images of space partitions as equivalent; Bilinski did not note that his dodecahedron is a parallelohedron. Open: for even k ≥ 10, is there a rhombic monohedral parallelohedron with k faces in every zone?</li>
+<li><b>Fit:</b> golden-rhombus solids in ℤ[φ]; hull = face planes; lattice FillsSpace certificates for both dodecahedra and the rhombohedra; an affine-invariant certificate against Coxeter's claim.</li>
+<li><b>Completeness route (proposed here, not from a source):</b> congruent faces force equiangular zone directions; at most 6 equiangular lines in ℝ³, so a small Gram-determinant case split. To check against Bilinski's own proof (Glasnik Mat.-Fiz. Astr. 15, 1960 [memory], not yet read) and credit his method.</li>
+<li><b>Prior formal work:</b> none found.</li>
+</ul>
+<h3>2. Sommerville 1923 / Hill 1896 space-filling tetrahedra, with Edmonds 2007 (about 8–10 items)</h3>
+<ul>
+<li><b>Sources:</b> Sommerville, Proc. Edinburgh Math. Soc. 41, doi:10.1017/S001309150007783X (free scan, no text layer) [seen]; Hill, Proc. London Math. Soc. 27 (1895–96) 39–53 [snippet; citations differ]; Edmonds, "Sommerville's missing tetrahedra", Discrete Comput. Geom. 2007, doi:10.1007/s00454-006-1293-4 [snippet].</li>
+<li><b>Errata:</b> Sommerville missed case (xi); Edmonds proved the four complete for face-to-face, orientation-preserving tilings; the general question is open.</li>
+<li><b>Fit:</b> FillsSpace and Dehn invariant zero per tile. Merge with Goldberg 1974 (Part A row 2).</li>
+</ul>
+<h3>3. Kepler 1619, Harmonices Mundi Book II: the 11 Archimedean tilings (about 34 items: 21 vertex types, 11 tilings, completeness)</h3>
+<ul>
+<li><b>Sources:</b> free scans on archive.org and the Library of Congress [snippet].</li>
+<li><b>Fit:</b> completeness is an integer case split on the angle sum; coordinates in ℚ(√3). Planar.</li>
+<li><b>Prior formal work:</b> none found. The most seminal of the eight.</li>
+</ul>
+<h3>4. Grünbaum 2009, "An enduring error": the fourteenth Archimedean solid (about 4 items)</h3>
+<ul>
+<li><b>Source:</b> Elem. Math. 64 (2009) 89–101, doi:10.4171/EM/118; free PDF from EMS Press [seen].</li>
+<li><b>Content [seen]:</b> 14 Archimedean solids under the local definition, 13 under the global one; the fourteenth is Miller's pseudorhombicuboctahedron (1930; also Ashkinuse 1957).</li>
+<li><b>Errors it names [seen]:</b> Andreini 1905 counted 25 uniform tilings of space (28 is right); Daublebsky 1895 counted 228 configurations (229 is right); one of Brückner's polytopes does not exist.</li>
+<li><b>Fit:</b> ℤ[√2] coordinates and a graph-orbit certificate. Pairs with 3.</li>
+</ul>
+<h3>5. Andreini 1905 / Grünbaum 1994: the 28 uniform convex honeycombs (about 30 items)</h3>
+<ul>
+<li><b>Source:</b> Grünbaum, "Uniform tilings of 3-space", Geombinatorics 4(2) 1994. Errata in Andreini's list; Deza–Shtogrin say one entry is not uniform and nos. 25–28 were missed [snippet]. Completeness not proved in 1994 [snippet].</li>
+<li><b>Fit:</b> 28 FillsSpace certificates in ℤ[√2]. Free access not confirmed.</li>
+</ul>
+<h3>6. Freudenthal–van der Waerden 1947: the 8 convex deltahedra (about 10 items)</h3>
+<ul>
+<li><b>Source:</b> Simon Stevin 25 (pages differ by source), in Dutch [snippet]; access not confirmed.</li>
+<li><b>Fit:</b> short completeness proof; the snub disphenoid needs cubic coordinates, outside ℤ[φ].</li>
+</ul>
+<h3>7. Hirschhorn–Hunt 1985: equilateral convex pentagons that tile (about 15 items)</h3>
+<ul>
+<li><b>Source:</b> JCTA 39, 1–18 [snippet], free through the JCTA open archive.</li>
+<li><b>Fit:</b> closed case analysis, but planar, outside the 3D library.</li>
+</ul>
+<h3>8. Fedorov 1885 / Delone 1929: the five parallelohedra (5 certificates and one hard theorem)</h3>
+<ul>
+<li><b>Fit:</b> existence is quick; completeness by the Minkowski–Venkov route needs new theory. Delone's 4D list missed one type, added by Shtogrin [snippet]. Shares solids with 1.</li>
+</ul>
+<h3>Not ranked</h3>
+<ul>
+<li><b>Johnson 1966 / Zalgaller 1967, the 92 regular-faced solids:</b> Zalgaller free on Math-Net.Ru [snippet]; about 220 pages, algebraic coordinates. Seminal, not formalised: the long-term prize.</li>
+<li><b>Coxeter–Longuet-Higgins–Miller 1954, the 75 uniform polyhedra:</b> the snubs make exact coordinates hard.</li>
+<li><b>Grünbaum–Shephard 1977, isohedral tilings (81; later 93 in their book; Heesch–Kienzle 28):</b> planar and large [snippet].</li>
+<li><b>Reinhardt / Rao pentagons:</b> half of Rao's proof reproduced by Hales; no formal proof found [snippet].</li>
+<li><b>Dehn-invariant-zero tetrahedra:</b> Kedlaya–Kolpakov–Poonen–Rubinstein 2020; Chentouf–Sun survey arXiv:2312.01282 [seen: abstract]. A cross-check source for 2.</li>
+<li><b>Flyspeck:</b> already formalised (Hales et al.), excluded.</li>
+<li><b>Not low-hanging:</b> Heesch, Laves, Delone–Sandakova stereohedra, Engel's 38-faced stereohedron, Schmitt–Conway–Danzer, Conway–Torquato, the hat monotile.</li>
+<li><b>Japanese source:</b> Akiyama et al., "Atoms for parallelohedra" (Springer 2013) [snippet], not free; a nesting cross-reference for 1 and 8.</li>
+</ul>
+<h2>Recommendation</h2>
+<p><b>First: candidate 1, Fedorov–Bilinski.</b> The smallest closed classification with a free source read in full; three named historical errors checkable exactly (Fedorov's omission, Coxeter's affine claim, Schoenflies/Steinitz); the library almost as it stands (ℤ[φ], hull = face planes, lattice FillsSpace); on DICTO's themes (rhombic dodecahedra, Kepler's triacontahedron, nesting by zone deletion). Risk: the completeness route is proposed here; check it against Bilinski's proof and credit his method.</p>
+<p><b>Second: candidate 2 merged with Goldberg 1974</b>, which is also the next Goldberg Part.</p>
+<h2>Formalisation searches (Lean, Isabelle, Coq, HOL)</h2>
+<p>None found for: Hilbert's third problem / the Dehn invariant (beyond DICTO's own entries), the Platonic, Archimedean or Johnson classifications, Rao's pentagons, the hat monotile, wallpaper groups or Archimedean tilings, parallelohedra. One search each: check mathlib, the Archive of Formal Proofs and the Coq package index before claiming a first formalisation.</p>
+<h2>Sources checked</h2>
+<p>Opened: Crossref records for all Goldberg DOIs; Wikipedia "Honeycomb (geometry)" bibliography; UPCommons 2099/990; Grünbaum's Bilinski article; Grünbaum, "An enduring error"; Sommerville PDF (scan); arXiv:2312.01282 abstract; Springer BF00181180 (login page).</p>
+<p>Snippet only: MathWorld (space-filling polyhedra, deltahedra); Wolfram Demonstrations (space-filling tetrahedra); Wikipedia (Enneahedron, Ten-of-diamonds decahedron, Hill tetrahedron, Convex uniform honeycomb, Deltahedron, Pentagonal tiling, Parallelohedron, Johnson solid); MaRDI (Edmonds; Hirschhorn–Hunt); Elsevier open archive; Math-Net.Ru and EuDML (Zalgaller); archive.org and LoC (Kepler); Quanta 2017 and arXiv:2506.18473 (Rao's proof); Deza–Shtogrin math/9906034; AMS Feature Column 2013 (Fedorov); Garber arXiv:1008.5290; Cambridge (Grünbaum–Shephard 1977); AMS (1979 isogonal erratum); Springer (Akiyama 2013); lean-lang.org eval list; Lean Zulip archive (monotile; convex polytopes); arXiv:2512.05577.</p></body></html>
