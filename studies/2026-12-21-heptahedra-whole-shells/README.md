@@ -118,3 +118,14 @@ commit 9825601 (lib/HeptaAngles/Whole, HeptaFormula/Whole, HeptaGnomon/Whole, Bl
   con-ron needs about 35 GB on the largest declarations. Fix needed before submission: chain the term modules (each importing the
   previous, so they build one at a time) and split the heaviest region declarations (region_split) until each fits well
   under 28 GiB in the build and in con-ron; then rerun the gate. Not submitted.
+- 22 Dec, evening: memory fix. A region piece of D13 needed 18.4 GB however small the region, because every node of every
+  live tetrahedron was built in one kernel check. New module HeptaGnomon.Parts (wregion_of_parts): for each live tetrahedron
+  the coefficient triples of its nodes in the region are stated as a list and checked on their own (partOK), and the count is
+  decided on the keys of the listed nodes alone; the 27 term modules were regenerated this way (same theorem names,
+  statements and terms) and chained, so they build one at a time. Job hsplit-full FINAL ok: build peak 12.0 GB (D13), axioms
+  standard, scan clean, 12 controls as expected; comparator with con-ron (one job, 2 h 44 min, 17.7 GB), NanoDa (8.7 GB) and
+  the Lean kernel (9.2 GB): okay. Entry commit 9f11946bdabc340be3e705b2388f3da3a01051e9 pushed; library 82d7acf.
+- Official Palomar gate on commit 9f11946bdabc340be3e705b2388f3da3a01051e9 (request_id hashells3gat, PalomarSubmission
+  caa4979, default runner 16 cores / 28 GiB / 19800 s): PASS, stage complete, 14414 s, peak 12.46 GiB; con-ron accepted
+  (35796 declarations, --verified), NanoDa accepted. (Run hashells2gat was stopped by a machine-wide out-of-memory event
+  from other jobs, not by its own limits.) Not submitted: paste block given to DICTO.
