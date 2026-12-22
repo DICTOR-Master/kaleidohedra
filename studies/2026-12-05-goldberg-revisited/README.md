@@ -813,3 +813,10 @@ determinant 1) for all nineteen entries (every member of 5-II-1, 5-II-0, 5-III, 
 (baseline build OK) and gr1d-comp (scan, statement comparison, comparator with three kernels: OK, peak 0.86 GB).
 Certificates by `scripts/gen_direct_certs.py` in the entry, from `data/pentahedra.json`.
 Official Palomar gate on ca7c53d (request gr129d4prop4): pass, peak 15.91 GiB, con-ron and NanoDa accepted.
+
+**23 Dec 2026, Lean (Proposition 4, chirality).** Entry commit 86bb5aa: modules Chiral, ChiralPenta (corner-map search
+decided in the kernel; corners polynomial in one parameter with an interval sign test). Chiral at the Table 4
+representatives (all thirteen) and every member of 5-VI-1, 5-X, 5-VIII-0 and of 5-IX except a = 1; achiral members
+proved: 5-IX a = 1, right prisms of 5-I, 5-XIII-0 at a, h = √2/4, 3√2/4 (= 5-XIV-0 at p = q = √2/4). dbb job gr1d-chfam
+(sympy solve per corner permutation): no achiral member of 5-VIII-1, 5-XI, 5-XII, 5-XIII-1, 5-XIV-1 in range; 5-I not
+solved. gr1d-comp on 70 theorems: three kernels accept, peak 0.86 GB.
