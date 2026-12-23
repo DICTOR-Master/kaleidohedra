@@ -547,3 +547,10 @@ turned over), checked exactly in exact_ix.py. Eighteen Part IV symbols in Lean.
   323-28, no table row, met at h = 3/4); Y1 8-XXXVI = 1/2 of 16-I (and stretches 1/2, 2): none; Y2 1/3, 1/6, 1/8: none; Y3 quarter of
   hex prism, TO, RD, ED: none; parents exchanged between the two rows: none. OUTCOME: no single-error reading within these spaces;
   nearest (double) reading of 8-XXX: 1331-(12), F56, quarter of the regular hexagonal prism.
+
+COMPARATOR FIX (23 Dec 2026): the Octahedra definitions now sit in GoldbergRevisited/Statement.lean right after the Parts I-II
+block (Part V's fix, so Lean's auxiliary proof constants match Challenge by name); Statement4.lean only re-exports it
+(scripts/make_entry.py writes both; entry scripts/compare_statements.py checks the one verbatim stretch). Entry commits:
+0dd9cdd (lane imports, rebuild FINAL ok), 15c5b23 (definitions moved). Local three-kernel comparator (con-ron jobs=1): Lean
+kernel, NanoDa and con-ron (67,515 declarations) accept; "Your solution is okay", 47 min, peak 2.0 GB. Not pushed; the official
+gate waits for DICTO's kit fixes. The paper's pencil-cube citation now points to the 1981 dodecahedral paper [5] (12-I).

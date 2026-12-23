@@ -5,10 +5,9 @@ public import GoldbergRevisited.Statement
 @[expose] public section
 
 /-!
-# Goldberg Revisited, Part IV: the definitions of the statements (copied from Challenge.lean)
+# Goldberg Revisited, Part IV (namespace Octahedra): the definitions of the statements
 
-The namespace `GoldbergRevisited.Octahedra` of `Challenge.lean`, copied word for word, in the same order. The Part I and
-Part II definitions that precede it in `Challenge.lean` are those of `GoldbergRevisited/Statement.lean`, word for word and
-first in that module. The definitions here contain no proofs and no pattern matches, so they create no auxiliary constants.
+They are in `GoldbergRevisited/Statement.lean`, right after the Parts I-II block and in the order of `Challenge.lean`, so that
+the definitions block of `Challenge.lean` is one verbatim stretch of that module and Lean's auxiliary proof constants get the
+same names on both sides (the comparator matches them by name). This module only re-exports it.
 -/
-

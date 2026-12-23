@@ -2,19 +2,25 @@
 goldberg-revisited-part4-lean from the library sources (corner lists copied verbatim from the modules that define them).
 The definitions block of Challenge.lean is: the Part I-II block of GoldbergRevisited/Statement.lean (verbatim; the library defines
 those definitions there, first in its module, so auxiliary names agree), then namespace Octahedra with self-contained copies of the
-Part IV pieces (no proofs or matches inside definitions, so no auxiliary constants). Statement4.lean holds the Octahedra block.
+Part IV pieces. The Octahedra block is written into Statement.lean right after the Parts I-II block, so the whole definitions
+block of Challenge.lean is one verbatim stretch of that module (auxiliary proof constants are matched by name); Statement4.lean
+only re-exports it.
 Usage (in the entry directory): python3 make_entry.py. With Claude (Anthropic)."""
 import re, os
 LIB = 'GoldbergRevisited'
 def src(f): return open(os.path.join(LIB, f)).read()
 def lit(name, f):
-    s = src(f); m = re.search(r'^def ' + re.escape(name) + r' : Set Space :=\s*(\{.*?\})\s*$', s, re.S | re.M)
+    s = src(f) + (src(f[:-5] + 'a.lean') if os.path.exists(os.path.join(LIB, f[:-5] + 'a.lean')) else '')  # split halves
+    m = re.search(r'^def ' + re.escape(name) + r' : Set Space :=\s*(\{.*?\})\s*$', s, re.S | re.M)
     assert m, (name, f); return ' '.join(m.group(1).split())
 def body(name, f):
     s = src(f); m = re.search(r'^(?:noncomputable )?def ' + re.escape(name) + r'\b[^\n]*:=\s*(.*?)(?=\n\n|\ntheorem|\n/-)', s, re.S | re.M)
     assert m, (name, f); return ' '.join(m.group(1).split())
 stmt = src('Statement.lean')
-partI = stmt[stmt.index('namespace GoldbergRevisited'):stmt.index('namespace Heptahedra')].rstrip() + '\n'
+# The Octahedra block lives in Statement.lean right after the Parts I-II block (Part V's fix): Challenge's definitions block is then
+# one verbatim stretch of that module, so auxiliary proof constants get the same names on both sides. Rerunning replaces it.
+_cut = stmt.index('namespace Octahedra') if 'namespace Octahedra' in stmt else stmt.index('namespace Heptahedra')
+partI = stmt[stmt.index('namespace GoldbergRevisited'):_cut].rstrip() + '\n'
 
 D = []   # Octahedra definitions, in order
 def d(text): D.append(text.strip())
@@ -265,8 +271,11 @@ defs_block = partI + '\n' + octa + '\n-- END DEFINITIONS\n'
 ch = HDR + defs_block + '\nnamespace Octahedra\n\nopen Set\n\n' + '\n\n'.join(
     f'theorem {n}{b} : {c} := by\n  sorry' for n, b, c, _ in T) + '\n\nend Octahedra\n\nend GoldbergRevisited\n'
 open('Challenge.lean', 'w').write(ch)
-st = open('scripts/statement4_header.txt').read() + 'namespace GoldbergRevisited\n\n' + octa + '\nend GoldbergRevisited\n'
-open(os.path.join(LIB, 'Statement4.lean'), 'w').write(st)
+rest = stmt[stmt.index('namespace Heptahedra'):]
+newstmt = stmt[:stmt.index('namespace GoldbergRevisited')] + partI + '\n' + octa + '\n' + rest
+assert newstmt[newstmt.index('namespace GoldbergRevisited'):].startswith(defs_block[:-len('\n-- END DEFINITIONS\n')])
+open(os.path.join(LIB, 'Statement.lean'), 'w').write(newstmt)
+open(os.path.join(LIB, 'Statement4.lean'), 'w').write(open('scripts/statement4_header.txt').read())
 so = open('scripts/solution_header.txt').read() + '\n\n'.join(
     f'theorem {n}{b} : {c} := by\n  {p}' for n, b, c, p in T) + '\n\nend Octahedra\n\nend GoldbergRevisited\n'
 open('Solution.lean', 'w').write(so)
