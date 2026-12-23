@@ -4588,3 +4588,88 @@ The cube to octahedron relation does not predict it: 4·(45 + 90/π²) = 180 + 3
 ### Programs (scratch, not in the study folder)
 
 r7.py (forms, content law, kernel, least squares; job dod-r7forms-2312, FINAL ok), r7reg.py (boundary curves and wall discriminants), r7dual.py (transform tests, FINAL ok), r7pol.py (polar frames and face-axis positions), r7gen.py (face relations and variant cuts), r7cube.py (cube pairs).
+
+## Round 8: 2D tiling (DICTO)
+
+DICTO's idea: "perhaps there is a 2D math solution in tiling that is applicable": the cube closes because its cones project to a periodic lattice (coprime pairs, Farey), and the dodecahedron's cones live in ℤ[φ], so their projections might be cut-and-project sets of Penrose type whose visible points can be counted. Tested exactly on shells 1..320. With Claude (Anthropic).
+
+### Result
+
+The four-dimensional picture is exact and is written down below, but the node sets are not model sets, and the counting results for visible points of model sets do not apply. No closed formula for a(n) follows. The arithmetic functions of ℤ[φ] (ideals of given norm, Möbius sums over ideals, totients of ℤ[φ], χ₅-twisted totients) fitted on shells 1..200 predict 0 of 120 shells of 201..320. The exact obstacle in this picture has three parts, each checked:
+
+1. A cone's nodes form a lattice of rank 3 in ℚ(√5)² = ℚ⁴, not of rank 4, and they fill a cone, not a strip: the acceptance interval in the internal direction grows in proportion to the distance from the axis. So the projected set is not uniformly discrete and is not Λ(W) for any bounded window W.
+2. The boundaries of round 7 do not become planes in ℤ⁴. Each is the quadric a₀b₁ − a₁b₀ = 0 of rank 4 and signature (2, 2); it is linear only fibre by fibre (for a fixed physical direction the internal direction lies on a line).
+3. The level of a class is not a linear function on ℤ⁴ but a quadratic one (a Hermitian form divided by its content). For the cube it is linear, which is where the totients come from.
+
+### 1. The lift
+
+Notation: a node of cone j with integer triple t projects to z(t) = t₀c₀ + t₁c₁ + t₂c₂ in K² (K = ℚ(√5), c_k the projected corners). K² ≅ ℚ⁴ carries the physical plane (the real embedding) and the internal plane (the Galois conjugate z*). Two nodes have the same angle exactly when z′ = λz with λ in K, λ > 0; then z′* = λ*z*. So an angle class is a point κ of the projective line P¹(K), seen twice: its physical direction and its internal direction, a point of the torus P¹(ℝ) × P¹(ℝ). The merge condition tᵀ(B0 + φB1)t′ = 0 is the vanishing of the determinant of (z, z′) over K, two rational bilinear equations.
+
+Checked (all 48 cones off the axis): the node lattice of a cone has rank 3 in ℚ⁴; all cones together have rank 4; one level slice has rank 2. So one level of one cone projects to a piece of an ordinary periodic lattice in the plane (an affine image of a lattice triangle), and different cones give different, incommensurable lattices with different offsets. In the cube all of these are pieces of one lattice through the axis.
+
+The conic boundaries. Wall r of cone i is spanned by two projected corners e₁, e₂. Write z(t) = αe₁ + βe₂ with α = a₀ + a₁√5, β = b₀ + b₁√5. The partner of t lies on that wall exactly when α : β is rational, that is αβ* − α*β = 0, that is a₀b₁ − a₁b₀ = 0. This quadric of ℚ⁴ has rank 4 and signature (2, 2). Checked for the 18 carrying orbits: restricted to the rank-3 lattice of cone j it is the boundary curve Cn_r of round 7 (proportional integer forms) for 50 of 50 walls where e₁, e₂ are independent over K; 10 of these restrictions are degenerate (the pairs of rational lines), 40 are the true conics. For the 4 remaining walls e₁ and e₂ lie on one line through the axis; these are the 4 pairs of lines over ℚ(√5).
+
+So: 0 of the 40 conics become planes in ℤ⁴ or in the internal space. They become one fixed kind of quadric, "internal direction parallel to physical direction in the frame of the wall", linear in the internal direction when the physical direction is held fixed.
+
+### 2. The recast and the window
+
+Classes of one cone. The map t ↦ (physical direction of z(t), internal direction of z*(t)) sends the triangle of cone j to a region R_j of the torus. It is one-to-one: the physical direction fixes a line through the axis point p of the t-plane, the internal direction fixes a line through the conjugate point p*, and two such lines meet once; a line with coefficients in K and its conjugate meet in a rational point, so every K-point of R_j comes from a rational t. Hence
+
+  classes met by cone j = P¹(K) ∩ R_j,
+
+and R_j is bounded by three curves, one per edge (c_a, c_b) of the cone: with m the physical slope and m* the internal slope,
+
+  m = (y_a + τy_b)/(x_a + τx_b), m* = (y_a* + τy_b*)/(x_a* + τx_b*), τ from 0 to ∞,
+
+that is m* = M_ab(m), a fractional linear map with coefficients in K. This is the window, exactly: a triangle on the torus with three fractional-linear sides. A merge between cones j and i is a point of P¹(K) in R_j ∩ R_i. This part is an argument, confirmed by the quadric check above; it is not machine-checked as a bijection.
+
+Shells. With v = (α, β) a primitive pair of ℤ[φ] for the class κ (unique up to units, class number 1), the triple is t ∝ L(v) × L(v)*/√5 with L linear over K, so each t_k is a Hermitian form in v, an integral quadratic form on ℤ⁴, and the level is h_j(κ) = H_j(v)/g_j(v), H_j the sum of the three forms and g_j their content. So
+
+  a(n) = number of κ in P¹(K) such that, for some cone j, κ lies in R_j and h_j(κ) is a level present in shell n,
+  X(n) = the overcount: classes lying in R_j ∩ R_i with both h_j and h_i present in shell n.
+
+This is the count of Farey type that DICTO expected, with ℤ[φ] in place of ℤ; but the heights h_j, h_i of one class in two cones are two different quadratic forms on ℤ⁴ with unbounded contents, where the cube has one linear form.
+
+Is it a model set? No. A model set Λ(W) projects the lattice points of a strip (window W fixed and bounded in the internal space). Here the points of cone j with levels up to s are about s³/6 in number over an area of order s², so the set is not uniformly discrete; the internal acceptance interval at physical position z has length proportional to |z|. The nodes of a single shell (levels 2n to 2n+4) are five lattice triangles per cone, each periodic. Neither is of Penrose type. What is quasi-periodic in the picture is only the action of the units: z ↦ φz, z* ↦ −z*/φ, which is the golden merge V → φV of round 3 and explains why those links, and only those, are closed (the maps A–E are this inflation, with rational straight boundaries).
+
+### 3. Counting
+
+The results on visible points (Baake, Moody and Pleasants, Discrete Math. 221 (2000); Baake and Grimm, Aperiodic Order, Vol. 1, CUP 2013; both named in the brief, not re-read for this round) give densities and diffraction for the visible points of a lattice and for model sets with fixed windows. Carried over to ℤ[φ]² they give the density of primitive pairs, 1/ζ_K(2), and counts in regions by Möbius inversion over ideals. They would apply if the shell region were a fixed-shape region of ℤ⁴ scaled by n with a linear height. It is not: the region is cut by the two quadratic heights h_j, h_i and by the fractional-linear sides, and it must be taken modulo the units, which act on ℤ⁴ by a hyperbolic map. No counting formula was derived. The totals that such a count does give are already known: all classes of one cone, (9n² − 3n + 2)/2 per cone and shell (no merge inside a cone), and the limit of round 5.
+
+### 4. Test with the arithmetic of ℤ[φ]
+
+Functions (tables checked: ρ = Σχ₅ over divisors for all m < 646; φ_K(m) = number of units of ℤ[φ]/m by direct count for m < 40): ρ(m) ideals of norm m; M_K(m) sum of the Möbius function of ℤ[φ] over ideals of norm m; T_K(m) sum of the ideal totient N(𝔞)Π(1 − 1/N(𝔭)) over ideals of norm m; φ(m); the twisted totient mΠ(1 − χ₅(p)/p); d(m); φ_K(m)/m. Taken at n, n+1, n+2, 2n+1, 2n+3; summed over the ranges of Ψ, over m ≤ n+1 and over the divisors of the five arguments; products ρ·d. Fitted on 1..200, predicted on 201..320:
+
+| target | basis | unexplained on 1..200 | predicted exactly | error share on 201..320 | largest error |
+|---|---|---|---|---|---|
+| Iq | 32 | 8.65 % | 0 of 120 | 24.89 % | 497.1 |
+| Iq | 58 | 5.36 % | 0 of 120 | 40.50 % | 519.0 |
+| Iq | 88 | 3.96 % | 0 of 120 | 49.36 % | 579.0 |
+| X_quad − Iq | 32 | 3.18 % | 0 of 120 | 12.01 % | 426.6 |
+| X_quad − Iq | 58 | 2.14 % | 0 of 120 | 9.29 % | 312.3 |
+| X_quad − Iq | 88 | 1.27 % | 0 of 120 | 10.80 % | 313.3 |
+| X_quad | 32 | 3.65 % | 0 of 120 | 14.00 % | 700.0 |
+| X_quad | 58 | 2.41 % | 0 of 120 | 14.28 % | 555.5 |
+| X_quad | 88 | 1.78 % | 0 of 120 | 16.24 % | 710.6 |
+
+Controls: must-pass series (a combination of basis functions) exact, 120 of 120 predicted; must-fail series (Iq plus a product outside the span) 0 of 120. No fit. The totients φ(m) in the basis take up the trend (the unexplained share is lower than in round 7), but the prediction error does not fall as functions are added. X as a whole was also run (0 of 120), which says little, since its golden part X_lin needs the residue-class totient sums of round 3 that are not in this basis.
+
+### 5. The obstacle in this picture
+
+- Not a model set: rank 3 per cone and a conical, not cylindrical, acceptance region (section 2).
+- Window boundary: three fractional-linear curves on the torus; in ℤ⁴ quadrics of signature (2, 2). Not fractal, but not polyhedral either; polyhedral windows are what the counting theory handles in closed terms.
+- Height: quadratic with unbounded content, two different ones for the two cones of a merge.
+- What closes and why: the unit action (inflation) closes the golden links; the cube closes because rank 2, one lattice, linear height.
+- Not shown: that no formula can exist. No non-closure theorem for this kind of count is known to us; the statement is that the model-set route gives none, with the three exact reasons above.
+
+A possible continuation in DICTO's direction, stated as an idea only: the classes are points of P¹(ℚ(√5)), the cusps of the Hilbert modular group of ℤ[φ], and the heights are Hermitian forms; counts of this kind are the subject of the Hilbert modular (two-dimensional Farey) theory rather than of tilings. Not tested.
+
+### Not settled
+
+- A closed form for X_quad (unchanged from round 7).
+- The one-to-one statement of section 2 is argued, not machine-checked.
+- The two cited sources were not re-read.
+
+### Programs (scratch, not in the study folder)
+
+r8geo.py (ranks in ℚ⁴, quadric against the round 7 boundary curves; FINAL ok), r8.py (tables of ℤ[φ] arithmetic and least squares; FINAL ok). Both light, run directly; available memory was 29 GB at the time, just under the 30 GB mark, and both runs use well under 1 GB.
