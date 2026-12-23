@@ -1,0 +1,14 @@
+member A: mu = (Fraction(0, 1), Fraction(7, 12)), rho = (Fraction(23, 16), Fraction(29, 48)); s = 0.657748104 (in bracket: True), depth = 1.001786906 (in [1.0017852, 1.0018140]: True)
+  corners 110, edges 180, faces 72, Euler 2; face sizes [5]; planes per corner {3: 80, 4: 30}; corners on more than 3 planes forced by symmetry: True
+  every edge on exactly two planes: True; every edge in exactly two faces: True; faces convex (exact): True
+  corners on 3-fold axes 20, on 2-fold axes 30, others 60; 12 regular pentagons: True; 60 irregular: True
+  against DICTO's float Penta-die (k-mix): corners matched one to one True (largest distance 8.19e-05, smallest second distance 4.07e-01); same 72 faces: True
+FINAL ok
+member B: mu = (Fraction(19, 30), Fraction(3, 10)), rho = (Fraction(7, 4), Fraction(13, 28)); s = 0.657710259 (in bracket: True), depth = 1.001798591 (in [1.0017852, 1.0018140]: True)
+  corners 110, edges 180, faces 72, Euler 2; face sizes [5]; planes per corner {3: 80, 4: 30}; corners on more than 3 planes forced by symmetry: True
+  every edge on exactly two planes: True; every edge in exactly two faces: True; faces convex (exact): True
+  corners on 3-fold axes 20, on 2-fold axes 30, others 60; 12 regular pentagons: True; 60 irregular: True
+  against DICTO's float Penta-die (k-mix): corners matched one to one True (largest distance 5.66e-05, smallest second distance 4.07e-01); same 72 faces: True
+FINAL ok
+  plane 0 carries 0 corners: not a face; not the Penta-die's combinatorics
+FINAL FAIL (as a control must)

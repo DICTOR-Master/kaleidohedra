@@ -1,0 +1,43 @@
+0 12 {'point-point': 12}
+1 12 {'point-point': 12}
+2 12 {'point-point': 12}
+3 12 {'point-point': 12}
+4 12 {'point-point': 12}
+5 12 {'point-point': 12}
+6 12 {'point-point': 12}
+7 24 {"('different cones', 'R')": 12, 'point-point': 12}
+8 24 {"('different cones', 'R')": 12, 'point-point': 12}
+9 12 {'point-point': 12}
+10 12 {'point-point': 12}
+11 12 {'point-point': 12}
+12 12 {'point-point': 12}
+13 12 {'point-point': 12}
+14 12 {'point-point': 12}
+15 24 {"('one cone', 'R')": 5, "('different cones', 'R')": 7, 'point-point': 12}
+16 60 {"('one cone', 'R')": 5, "('different cones', 'R')": 43, 'point-point': 12}
+17 24 {"('different cones', 'R')": 12, 'point-point': 12}
+18 24 {"('one cone', 'R')": 12, 'point-point': 12}
+19 24 {"('one cone', 'R')": 12, 'point-point': 12}
+20 24 {"('different cones', 'R')": 12, 'point-point': 12}
+21 36 {"('one cone', 'R')": 12, "('different cones', 'R')": 12, 'point-point': 12}
+22 24 {"('one cone', 'R')": 12, 'point-point': 12}
+23 12 {'point-point': 12}
+24 36 {"('one cone', 'R')": 14, "('different cones', 'R')": 10, 'point-point': 12}
+25 48 {"('one cone', 'R')": 14, "('different cones', 'R')": 22, 'point-point': 12}
+26 12 {'point-point': 12}
+27 84 {"('different cones', 'R')": 48, "('one cone', 'R')": 24, 'point-point': 12}
+28 84 {"('different cones', 'R')": 48, "('one cone', 'R')": 24, 'point-point': 12}
+29 36 {"('different cones', 'R')": 24, 'point-point': 12}
+30 48 {"('one cone', 'R')": 24, "('different cones', 'R')": 12, 'point-point': 12}
+31 48 {"('one cone', 'R')": 24, "('different cones', 'R')": 12, 'point-point': 12}
+32 24 {"('one cone', 'R')": 5, "('different cones', 'R')": 7, 'point-point': 12}
+33 60 {"('one cone', 'R')": 15, "('different cones', 'R')": 33, 'point-point': 12}
+34 60 {"('one cone', 'R')": 36, "('different cones', 'R')": 12, 'point-point': 12}
+35 36 {"('one cone', 'R')": 12, "('different cones', 'R')": 12, 'point-point': 12}
+36 48 {"('one cone', 'R')": 36, 'point-point': 12}
+37 48 {"('one cone', 'R')": 36, 'point-point': 12}
+38 24 {"('one cone', 'R')": 12, 'point-point': 12}
+39 60 {"('one cone', 'R')": 36, "('different cones', 'R')": 12, 'point-point': 12}
+40 60 {"('one cone', 'R')": 36, "('different cones', 'R')": 12, 'point-point': 12}
+sums over the shells: {'point-point': 492, "('different cones', 'R')": 374, "('one cone', 'R')": 406}
+FINAL ok

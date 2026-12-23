@@ -1,0 +1,962 @@
+[
+{
+"j": [
+145,
+16,
+18
+],
+"k": [
+127,
+17,
+71
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+145,
+16,
+18
+],
+"k": [
+127,
+17,
+71
+],
+"plane": [
+640638116882,
+-107718262300,
+294929754075
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+151,
+102,
+108
+],
+"k": [
+127,
+17,
+71
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+151,
+102,
+108
+],
+"k": [
+127,
+17,
+71
+],
+"plane": [
+41737826351772,
+-3802186316900,
+50458244744325
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+148,
+51,
+48
+],
+"k": [
+127,
+71,
+73
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+148,
+51,
+48
+],
+"k": [
+127,
+71,
+73
+],
+"plane": [
+41737826351772,
+50458244744325,
+-3802186316900
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+180,
+15,
+5
+],
+"k": [
+127,
+71,
+73
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+180,
+15,
+5
+],
+"k": [
+127,
+71,
+73
+],
+"plane": [
+640638116882,
+294929754075,
+-107718262300
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+135,
+60,
+62
+],
+"k": [
+139,
+38,
+54
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+135,
+60,
+62
+],
+"k": [
+139,
+38,
+54
+],
+"plane": [
+41737826351772,
+-3802186316900,
+50458244744325
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+169,
+36,
+12
+],
+"k": [
+139,
+38,
+54
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+169,
+36,
+12
+],
+"k": [
+139,
+38,
+54
+],
+"plane": [
+640638116882,
+-107718262300,
+294929754075
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+133,
+70,
+25
+],
+"k": [
+139,
+54,
+57
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+133,
+70,
+25
+],
+"k": [
+139,
+54,
+57
+],
+"plane": [
+41737826351772,
+50458244744325,
+-3802186316900
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+164,
+28,
+21
+],
+"k": [
+139,
+54,
+57
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+164,
+28,
+21
+],
+"k": [
+139,
+54,
+57
+],
+"plane": [
+640638116882,
+294929754075,
+-107718262300
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+146,
+9,
+11
+],
+"k": [
+143,
+96,
+71
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+146,
+9,
+11
+],
+"k": [
+143,
+96,
+71
+],
+"plane": [
+41737826351772,
+-3802186316900,
+50458244744325
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+159,
+98,
+100
+],
+"k": [
+143,
+96,
+71
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+159,
+98,
+100
+],
+"k": [
+143,
+96,
+71
+],
+"plane": [
+640638116882,
+-107718262300,
+294929754075
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+145,
+61,
+16
+],
+"k": [
+143,
+71,
+17
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+145,
+61,
+16
+],
+"k": [
+143,
+71,
+17
+],
+"plane": [
+640638116882,
+294929754075,
+-107718262300
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+178,
+108,
+102
+],
+"k": [
+143,
+71,
+17
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+178,
+108,
+102
+],
+"k": [
+143,
+71,
+17
+],
+"plane": [
+41737826351772,
+50458244744325,
+-3802186316900
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+168,
+41,
+87
+],
+"k": [
+147,
+56,
+54
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+168,
+41,
+87
+],
+"k": [
+147,
+56,
+54
+],
+"plane": [
+41737826351772,
+-3802186316900,
+50458244744325
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+179,
+39,
+91
+],
+"k": [
+147,
+56,
+54
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+179,
+39,
+91
+],
+"k": [
+147,
+56,
+54
+],
+"plane": [
+640638116882,
+-107718262300,
+294929754075
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+123,
+62,
+60
+],
+"k": [
+147,
+54,
+38
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+123,
+62,
+60
+],
+"k": [
+147,
+54,
+38
+],
+"plane": [
+41737826351772,
+50458244744325,
+-3802186316900
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+169,
+104,
+36
+],
+"k": [
+147,
+54,
+38
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+169,
+104,
+36
+],
+"k": [
+147,
+54,
+38
+],
+"plane": [
+640638116882,
+294929754075,
+-107718262300
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+170,
+87,
+41
+],
+"k": [
+167,
+54,
+56
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+170,
+87,
+41
+],
+"k": [
+167,
+54,
+56
+],
+"plane": [
+41737826351772,
+50458244744325,
+-3802186316900
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+179,
+52,
+39
+],
+"k": [
+167,
+54,
+56
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+179,
+52,
+39
+],
+"k": [
+167,
+54,
+56
+],
+"plane": [
+640638116882,
+294929754075,
+-107718262300
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+157,
+25,
+70
+],
+"k": [
+167,
+57,
+54
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+157,
+25,
+70
+],
+"k": [
+167,
+57,
+54
+],
+"plane": [
+41737826351772,
+-3802186316900,
+50458244744325
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+164,
+21,
+23
+],
+"k": [
+167,
+57,
+54
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+164,
+21,
+23
+],
+"k": [
+167,
+57,
+54
+],
+"plane": [
+640638116882,
+-107718262300,
+294929754075
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+129,
+48,
+51
+],
+"k": [
+172,
+73,
+71
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+129,
+48,
+51
+],
+"k": [
+172,
+73,
+71
+],
+"plane": [
+41737826351772,
+-3802186316900,
+50458244744325
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+180,
+5,
+35
+],
+"k": [
+172,
+73,
+71
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+180,
+5,
+35
+],
+"k": [
+172,
+73,
+71
+],
+"plane": [
+640638116882,
+-107718262300,
+294929754075
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+159,
+101,
+98
+],
+"k": [
+172,
+71,
+96
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+159,
+101,
+98
+],
+"k": [
+172,
+71,
+96
+],
+"plane": [
+640638116882,
+294929754075,
+-107718262300
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+175,
+11,
+9
+],
+"k": [
+172,
+71,
+96
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+175,
+11,
+9
+],
+"k": [
+172,
+71,
+96
+],
+"plane": [
+41737826351772,
+50458244744325,
+-3802186316900
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+}
+]

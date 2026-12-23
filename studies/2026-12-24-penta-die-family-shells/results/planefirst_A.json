@@ -1,0 +1,1538 @@
+[
+{
+"j": [
+121,
+102,
+103
+],
+"k": [
+127,
+16,
+69
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+121,
+102,
+103
+],
+"k": [
+127,
+16,
+69
+],
+"plane": [
+802396,
+1480126,
+-1630535
+],
+"least_ray": [
+75,
+6395,
+5842
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+145,
+15,
+17
+],
+"k": [
+127,
+16,
+69
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+145,
+15,
+17
+],
+"k": [
+127,
+16,
+69
+],
+"plane": [
+805771184079,
+-33966680790,
+96950187040
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+151,
+102,
+109
+],
+"k": [
+127,
+16,
+69
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+151,
+102,
+109
+],
+"k": [
+127,
+16,
+69
+],
+"plane": [
+36293627769161,
+452027996607615,
+-44191010496675
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+116,
+20,
+19
+],
+"k": [
+127,
+69,
+71
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+116,
+20,
+19
+],
+"k": [
+127,
+69,
+71
+],
+"plane": [
+802396,
+-1630535,
+1480126
+],
+"least_ray": [
+75,
+5842,
+6395
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+148,
+35,
+19
+],
+"k": [
+127,
+69,
+71
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+148,
+35,
+19
+],
+"k": [
+127,
+69,
+71
+],
+"plane": [
+36293627769161,
+-44191010496675,
+452027996607615
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+180,
+14,
+6
+],
+"k": [
+127,
+69,
+71
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+180,
+14,
+6
+],
+"k": [
+127,
+69,
+71
+],
+"plane": [
+805771184079,
+96950187040,
+-33966680790
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+111,
+59,
+78
+],
+"k": [
+139,
+45,
+43
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+111,
+59,
+78
+],
+"k": [
+139,
+45,
+43
+],
+"plane": [
+802396,
+1480126,
+-1630535
+],
+"least_ray": [
+75,
+6395,
+5842
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+135,
+59,
+18
+],
+"k": [
+139,
+45,
+43
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+135,
+59,
+18
+],
+"k": [
+139,
+45,
+43
+],
+"plane": [
+36293627769161,
+452027996607615,
+-44191010496675
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+169,
+39,
+41
+],
+"k": [
+139,
+45,
+43
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+169,
+39,
+41
+],
+"k": [
+139,
+45,
+43
+],
+"plane": [
+805771184079,
+-33966680790,
+96950187040
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+119,
+91,
+27
+],
+"k": [
+139,
+43,
+26
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+119,
+91,
+27
+],
+"k": [
+139,
+43,
+26
+],
+"plane": [
+802396,
+-1630535,
+1480126
+],
+"least_ray": [
+75,
+5842,
+6395
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+133,
+68,
+27
+],
+"k": [
+139,
+43,
+26
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+133,
+68,
+27
+],
+"k": [
+139,
+43,
+26
+],
+"plane": [
+36293627769161,
+-44191010496675,
+452027996607615
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+164,
+30,
+21
+],
+"k": [
+139,
+43,
+26
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+164,
+30,
+21
+],
+"k": [
+139,
+43,
+26
+],
+"plane": [
+805771184079,
+96950187040,
+-33966680790
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+120,
+9,
+10
+],
+"k": [
+143,
+93,
+69
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+120,
+9,
+10
+],
+"k": [
+143,
+93,
+69
+],
+"plane": [
+802396,
+1480126,
+-1630535
+],
+"least_ray": [
+75,
+6395,
+5842
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+146,
+9,
+11
+],
+"k": [
+143,
+93,
+69
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+146,
+9,
+11
+],
+"k": [
+143,
+93,
+69
+],
+"plane": [
+36293627769161,
+452027996607615,
+-44191010496675
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+159,
+95,
+97
+],
+"k": [
+143,
+93,
+69
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+159,
+95,
+97
+],
+"k": [
+143,
+93,
+69
+],
+"plane": [
+805771184079,
+-33966680790,
+96950187040
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+121,
+100,
+102
+],
+"k": [
+143,
+69,
+16
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+121,
+100,
+102
+],
+"k": [
+143,
+69,
+16
+],
+"plane": [
+802396,
+-1630535,
+1480126
+],
+"least_ray": [
+75,
+5842,
+6395
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+145,
+56,
+15
+],
+"k": [
+143,
+69,
+16
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+145,
+56,
+15
+],
+"k": [
+143,
+69,
+16
+],
+"plane": [
+805771184079,
+96950187040,
+-33966680790
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+178,
+109,
+102
+],
+"k": [
+143,
+69,
+16
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+178,
+109,
+102
+],
+"k": [
+143,
+69,
+16
+],
+"plane": [
+36293627769161,
+-44191010496675,
+452027996607615
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+111,
+58,
+59
+],
+"k": [
+147,
+43,
+45
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+111,
+58,
+59
+],
+"k": [
+147,
+43,
+45
+],
+"plane": [
+802396,
+-1630535,
+1480126
+],
+"least_ray": [
+75,
+5842,
+6395
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+123,
+18,
+59
+],
+"k": [
+147,
+43,
+45
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+123,
+18,
+59
+],
+"k": [
+147,
+43,
+45
+],
+"plane": [
+36293627769161,
+-44191010496675,
+452027996607615
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+169,
+101,
+39
+],
+"k": [
+147,
+43,
+45
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+169,
+101,
+39
+],
+"k": [
+147,
+43,
+45
+],
+"plane": [
+805771184079,
+96950187040,
+-33966680790
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+114,
+50,
+53
+],
+"k": [
+147,
+46,
+43
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+114,
+50,
+53
+],
+"k": [
+147,
+46,
+43
+],
+"plane": [
+802396,
+1480126,
+-1630535
+],
+"least_ray": [
+75,
+6395,
+5842
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+168,
+50,
+90
+],
+"k": [
+147,
+46,
+43
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+168,
+50,
+90
+],
+"k": [
+147,
+46,
+43
+],
+"plane": [
+36293627769161,
+452027996607615,
+-44191010496675
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+179,
+83,
+104
+],
+"k": [
+147,
+46,
+43
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+179,
+83,
+104
+],
+"k": [
+147,
+46,
+43
+],
+"plane": [
+805771184079,
+-33966680790,
+96950187040
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+114,
+51,
+50
+],
+"k": [
+167,
+43,
+46
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+114,
+51,
+50
+],
+"k": [
+167,
+43,
+46
+],
+"plane": [
+802396,
+-1630535,
+1480126
+],
+"least_ray": [
+75,
+5842,
+6395
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+170,
+90,
+50
+],
+"k": [
+167,
+43,
+46
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+170,
+90,
+50
+],
+"k": [
+167,
+43,
+46
+],
+"plane": [
+36293627769161,
+-44191010496675,
+452027996607615
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+179,
+85,
+83
+],
+"k": [
+167,
+43,
+46
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+179,
+85,
+83
+],
+"k": [
+167,
+43,
+46
+],
+"plane": [
+805771184079,
+96950187040,
+-33966680790
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+119,
+27,
+4
+],
+"k": [
+167,
+26,
+43
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+119,
+27,
+4
+],
+"k": [
+167,
+26,
+43
+],
+"plane": [
+802396,
+1480126,
+-1630535
+],
+"least_ray": [
+75,
+6395,
+5842
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+157,
+27,
+68
+],
+"k": [
+167,
+26,
+43
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+157,
+27,
+68
+],
+"k": [
+167,
+26,
+43
+],
+"plane": [
+36293627769161,
+452027996607615,
+-44191010496675
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+164,
+21,
+23
+],
+"k": [
+167,
+26,
+43
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+164,
+21,
+23
+],
+"k": [
+167,
+26,
+43
+],
+"plane": [
+805771184079,
+-33966680790,
+96950187040
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+116,
+19,
+22
+],
+"k": [
+172,
+71,
+69
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+116,
+19,
+22
+],
+"k": [
+172,
+71,
+69
+],
+"plane": [
+802396,
+1480126,
+-1630535
+],
+"least_ray": [
+75,
+6395,
+5842
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+129,
+19,
+35
+],
+"k": [
+172,
+71,
+69
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+129,
+19,
+35
+],
+"k": [
+172,
+71,
+69
+],
+"plane": [
+36293627769161,
+452027996607615,
+-44191010496675
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+180,
+6,
+38
+],
+"k": [
+172,
+71,
+69
+],
+"plane": [
+0,
+0,
+1
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+180,
+6,
+38
+],
+"k": [
+172,
+71,
+69
+],
+"plane": [
+805771184079,
+-33966680790,
+96950187040
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+120,
+7,
+9
+],
+"k": [
+172,
+69,
+93
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+120,
+7,
+9
+],
+"k": [
+172,
+69,
+93
+],
+"plane": [
+802396,
+-1630535,
+1480126
+],
+"least_ray": [
+75,
+5842,
+6395
+],
+"level": 12312,
+"axis_class": [
+1022350,
+3170561
+],
+"first_shell_of_this_ray": 2105350
+},
+{
+"j": [
+159,
+98,
+95
+],
+"k": [
+172,
+69,
+93
+],
+"plane": [
+0,
+1,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+159,
+98,
+95
+],
+"k": [
+172,
+69,
+93
+],
+"plane": [
+805771184079,
+96950187040,
+-33966680790
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+},
+{
+"j": [
+175,
+11,
+9
+],
+"k": [
+172,
+69,
+93
+],
+"plane": [
+1,
+0,
+0
+],
+"least_ray": null,
+"searched_to_level": 5000,
+"region_meets_plane": false
+},
+{
+"j": [
+175,
+11,
+9
+],
+"k": [
+172,
+69,
+93
+],
+"plane": [
+36293627769161,
+-44191010496675,
+452027996607615
+],
+"least_ray": null,
+"searched_to_level": 200000,
+"region_meets_plane": false
+}
+]
