@@ -16,8 +16,14 @@ Credit: the heptahedra, their growth and the carbon-cage link are DICTO's (paper
 - results/check_skins0-12.json, check-run.log: exact check skins 0 to 12 with controls, ALL_OK true.
 - results/pentadie_network.json, pentadie-run.log: the exact Penta-die-family member, skins 0 to 3, controls.
 - results/dual_maps.json: relabelling certificates (build triangles = dual triangulations of C20, C60) used in Lean.
-- lean/AllSkins.lean: the Lean module, also on branch all-skins of the #126 entry repository (commit f46a83c; main untouched).
+- lean/AllSkins.lean: every skin is GC(n+1, 0) of C20 / C60 (bond_iso_gc, ico_skin_GC, dod_skin_GC).
+- lean/CoxNet.lean (24 Dec): GP(h, k) built structurally from Coxeter's net; GC(m,0)[C20] = GP(m,0) and GC(m,0)[C60] = GP(m,m)
+  for every m (gc_GP_ico, gc_GP_dod), and every skin is GP(n+1, 0) / GP(n+1, n+1) (ico_skin_GP, dod_skin_GP).
+- lean/PentaDie.lean (24 Dec, DICTO decided 3a): h^2 + hk + k^2 = 18(n+1)^2 has no solution (pentaDie_T_impossible); no skin
+  of a 360-cone build is a Goldberg cage (pentaDie_not_cage). The Penta-die build data and its octagons stay in the study.
+  All three modules are in the #126 entry, main commit f7c7a14 (80 compared theorems, standard axioms only).
+- results/cox_data.json, cox_tables.json: label maps and the 120 half-triangle tables (exact Z[phi] orientation) for CoxNet.
 
 ## Scripts
-leandata.py (reads the Lean tables), cages_check.py, dual_maps.py, pentadie_network.py. Run on the compute host with the
+leandata.py (reads the Lean tables), cages_check.py, dual_maps.py, pentadie_network.py, cox_data.py, cox_tables.py. Run on the compute host with the
 geometry Python; foreground runs under a minute.
