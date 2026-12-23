@@ -3299,3 +3299,747 @@ for ty, d in sorted(tn.items(), key=lambda kv: -sum(kv[1].values())): print('   
 print('FINAL ok')
 ```
 
+## Round 5: the limit proved (23 Dec 2026)
+
+DICTO asked for the proof to be completed: X(n) = O(n^(3/2+ε)), hence a(n)/n² → 216 + 108/π². He also asked that three of his avenues be finished: the full-solid view, the volume view with our own golden volumes, and the Coxeter contrast with the icosahedron. Each has its subsection and is credited to him there. Work with Claude (Anthropic).
+
+### Result
+
+- **Theorem.** For every ε > 0 there is a constant C_ε with X(n) ≤ C_ε·n^(3/2+ε) for all n ≥ 1. Hence a(n) = F(n) − X(n) = (216 + 108/π²)·n² + O(n^(3/2+ε)), and a(n)/n² → 216 + 108/π².
+- The two details left in outline in round 4 are written out below: the base points (steps 3 and 4) and the uniformity over the level pairs (step 5). Round 3's steps 3 and 5 are not needed for the bound (step 7).
+- Set equality: yes. The 192 ordered cone pairs whose cubic det(B0 + x·B1) vanishes identically are exactly the 192 pairs whose partner map is linear, and exactly the 192 pairs with a constant multiplier (three descriptions, one set; r5.py).
+- C_ε is not explicit: the constant of the cited theorem is not given explicitly. Exact check on the terms: X(n)² ≤ 1296·n³, that is X(n) ≤ 36·n^(3/2), for all 1 ≤ n ≤ 320 (36 is forced by X(1) = 36; 19 is enough for n ≥ 10 and 4 for n ≥ 100; the sharper X(n) ≤ 66·n of round 4 also holds there).
+- Full-solid view (DICTO): decided. Acum(n) = Fc(n) − (merges of the full solid). Fc(n) is a closed form, and the icosahedron's and the cube's Acum are closed forms. The dodecahedron's Acum is not in the span of a basis that contains all three. Its leading term is found: Fc(n) ≈ 32·n³/ζ(3), golden links ≈ (276/455)·n³/ζ(3).
+- Volume view (DICTO): the golden volume is the same for all 60 cones and cancels. The leading constants are rational multiples of 1, 1/π² and 1/ζ(3), given by exact volumes of regions in triple coordinates. No √5 appears in them.
+- Coxeter contrast (DICTO): the icosahedron's partner maps are also quadratic (80 of its 90 cone pairs). What removes its merges is a sign property (S) of the pair of matrices B0, B1. It holds for all 80 pairs of the icosahedron and fails for 312 of the dodecahedron's 2064 quadratic pairs.
+
+### The proof
+
+Notation as in rounds 1 and 4. K = Q(√5). The 48 cones that do not hold the axis corner are the middle cones; G_j is the matrix of the three corners of cone j, so a node of cone j with triple T is G_j·T. For an ordered pair (j, i) of different middle cones, B = B0 + φ·B1 with B[r][c] = det(A, corner r of j, corner c of i), B0 and B1 integer matrices. Q_ji(T) = (B0ᵀT) × (B1ᵀT), three integer quadratic forms; q_ji(T) = the sum of the three entries of Q_ji(T); |T| = the level of T.
+
+Used from round 1 (proof sketch there, resting on finite exact facts about the 60 cones):
+- step 1: the node triples of shell n are integer triples T ≥ 0 with level M in {2n, 2n+1, 2n+2, 2n+3, 2n+4}; so every entry is at most 2n + 4;
+- step 4: two nodes of one middle cone with the same angle lie on one ray or both in the special plane of that cone;
+- step 7: X(n) = Σ (r(c) − 1) over the angle classes c with no ray of an axis cone, + Σ r(c) over the classes of axis cones outside the mirror planes, where r(c) counts the rays of the middle cones that lie in no axis cone and no mirror plane.
+
+**Step 1. The partner equations.** Let X = G_j·T and X′ = G_i·T′ be nodes of two middle cones with the same angle. Then A, X, X′ lie in one plane, so det(A, X, X′) = TᵀB T′ = 0. Since T, T′ are integer and 1, φ are independent over Q: TᵀB0 T′ = 0 and TᵀB1 T′ = 0. So T′ is orthogonal to B0ᵀT and to B1ᵀT. If Q_ji(T) ≠ 0 these two vectors are independent, and T′ = λ·Q_ji(T) with λ rational. As |T′| = M′ > 0, then q_ji(T) ≠ 0 and
+
+    T′ = M′·Q_ji(T) / q_ji(T).
+
+**Step 2. Good and bad rays.** Call a ray of a middle cone j bad if it lies in the special plane of cone j, or if Q_ji(T) = 0 for its triples T and some middle cone i ≠ j. Call the other rays good. (A ray on a wall is taken in one fixed cone that holds it.)
+
+**Step 3. The base points: one rational point, or one line (detail 1).** Q_ji(T) = 0 means that B0ᵀT and B1ᵀT are proportional: (λB0 + μB1)ᵀT = 0 for some (λ : μ), a root of the cubic det(λB0 + μB1).
+- Quadratic pairs (2064 ordered pairs; the three forms of Q_ji have no common factor, r5.py). The cubic is not identically zero (set equality above); its roots are φ, its conjugate and one rational root x₀ (round 4). A rational T cannot belong to the root φ: BᵀT = 0 with T rational gives B0ᵀT = B1ᵀT = 0, so every matrix of the pencil would be singular and the cubic would vanish. The same holds for the conjugate root. So T lies in the kernel of (B0 + x₀B1)ᵀ. This kernel is a line: if it were a plane, Q_ji would vanish on a rational line of the T-plane, and the linear form of that line would divide all three forms. So a quadratic pair has at most one rational base ray.
+- Linear pairs (192 ordered pairs). Q_ji(T) = g(T)·Λ·T with g a rational linear form and Λ an invertible 3×3 matrix (r5.py). So Q_ji(T) = 0 exactly on the line g(T) = 0 of the level plane. This is the lower-dimensional set, counted separately: a line holds at most M + 1 integer points T ≥ 0 of level M.
+- The special plane of cone j is a rational plane through O, hence one line of the level plane: again at most M + 1 points.
+
+**Step 4. The count of bad rays.** By step 3, with five levels M ≤ 2n + 4 per shell: the bad rays present at shell n number at most (48 + 192)·5·(2n + 5) + 2064 = 2400·n + 8064.
+
+**Step 5. Pairs of good rays lie on finitely many surface types (detail 2).** Fix an ordered pair (j, i) of different middle cones and levels M, M′ in the five-element set of step 1. q_ji is not identically zero (r5.py, all 2256 pairs). Let
+
+    S_ji(M, M′) = Zariski closure in affine 6-space of { (T, M′·Q_ji(T)/q_ji(T)) : |T| = M, q_ji(T) ≠ 0 }.
+
+(a) Irreducible, of dimension 2. The set in braces is the image of an open part of a plane under a map that is regular there, and the projection back to T is one-to-one. So S_ji(M, M′) is irreducible over the algebraic closure (geometrically integral with its reduced structure), of dimension 2.
+
+(b) The degree does not depend on the levels. Q_ji(cT)/q_ji(cT) = Q_ji(T)/q_ji(T), so S_ji(M, M′) is the image of S_ji(1, 1) under the invertible linear map (T, T′) ↦ (M·T, M′·T′). An invertible linear map keeps the degree. So δ_ji = deg S_ji(M, M′) depends on the cone pair only: at most 2256 values, none depending on n.
+
+(c) Degree 1 only for 48 pairs, which carry no merge. An irreducible variety of degree 1 is a linear space. S_ji(1, 1) is a plane exactly when T ↦ Q_ji(T)/q_ji(T) is linear on the level plane, that is when Q_k·(a + b + c) = q·ℓ_k for linear forms ℓ_k, k = 1, 2, 3. This holds for exactly 48 ordered pairs, all of them linear pairs (a cone and its opposite; r5.py). For these the partner with positive multiplier is −T up to the cone's coordinates: every entry of the partner matrix is ≤ 0, so the partner is in the opposite of cone i and no merge exists. For the other 2208 ordered pairs δ_ji ≥ 2.
+
+(d) The cited theorem. Pila, "Density of integral and rational points on varieties", Astérisque 228 (1995), 183–187, Theorem A, as stated in Browning, Heath-Brown and Salberger, "Counting rational points on algebraic varieties" (Duke Math. J. 132 (2006); read as arXiv:math/0410117v4, page 3, formula (1.4)):
+
+    #{ t ∈ T ∩ Z^ν : |t| ≤ B } = O_{δ,ε,ν}( B^(μ − 1 + 1/δ + ε) )   for any integral affine variety T ⊂ A^ν of degree δ and dimension μ.
+
+"Integral" there means geometrically integral (same paper, page 1); |t| is the largest absolute value of a coordinate. The implied constant depends only on δ, ε and ν. For curves (μ = 1) this is Bombieri and Pila, Duke Math. J. 59 (1989), 337–357, from which Pila's proof starts by induction on μ; Heath-Brown, Annals of Math. 155 (2002), 553–598, page 554, formulas (1.6) and (1.7), states both and remarks that the estimates are "completely independent of F".
+
+(e) Hypotheses checked. Variety: S_ji(M, M′), geometrically integral by (a). Dimension μ = 2, ambient dimension ν = 6. Degree δ = δ_ji ≥ 2 for the 2208 pairs of (c). Box: B = 2n + 4 (step 1 of round 1). Reducible components: none arise, since each S_ji(M, M′) is irreducible by construction; points of the closure outside the graph only enlarge the count. Height: the coefficients of the equations of S_ji(M, M′) grow with M and M′, but the theorem's constant does not depend on them. Uniformity: by (b) the degree is one of at most 2208 numbers fixed once and for all, so C′_ε = the largest of the constants c(δ_ji, ε, 6) is independent of n and of (M, M′). Therefore
+
+    #{ integer points of S_ji(M, M′) with all coordinates of absolute value ≤ 2n + 4 } ≤ C′_ε·(2n + 4)^(1 + 1/δ_ji + ε) ≤ C′_ε·(2n + 4)^(3/2 + ε).
+
+**Step 6. The rays in classes of axis cones.** Let i be an axis cone with corners C, A (or −A), B, and j a middle cone. If the ray of T in cone j has the angle of a node of cone i, then z_j(T) = λ·(α·z(C) + γ·z(B)) with λ in K and α, γ rational (round 1, steps 2 and 3). So the four vectors z_j(T), φ·z_j(T), z(C), z(B) of the 4-dimensional rational space are dependent: D_ji(T) = det of these four = 0, a rational quadratic form in T. D_ji is not identically zero for any of the 48·12 = 576 pairs (r5.py). On the level plane, T = (x, y, M − x − y), it becomes a polynomial d(x, y) of degree ≤ 2 that is not zero (a form that vanishes on one level plane vanishes everywhere). For each x there are at most 2 values of y, except for at most 2 values of x where d(x, ·) vanishes identically, with at most M + 1 points each. So at most 4(M + 1) points per level, and the rays of middle cones in axis classes number at most 576·5·4·(2n + 5) = 11520·(2n + 5).
+
+**Step 7. The bound.** Let c be a class with no ray of an axis cone, with b(c) bad rays and g(c) good rays. Then r(c) − 1 ≤ b(c) + (number of unordered pairs of different good rays in c). Take such a pair, with triples T in cone j and T′ in cone i. If i = j, step 4 of round 1 puts both rays in the special plane of the cone, so they are bad: hence i ≠ j. Then by steps 1 and 2 the point (T, T′) is an integer point of S_ji(M, M′) with coordinates at most 2n + 4, and (j, i) is not one of the 48 pairs of step 5(c). Different pairs of rays give different points. With steps 4, 5 and 6:
+
+    X(n) ≤ (2400·n + 8064) + 2208·25·C′_ε·(2n + 4)^(3/2 + ε) + 11520·(2n + 5) ≤ C_ε·n^(3/2 + ε).
+
+Only an upper count of pairs is used. Round 3's step 3 (no excluded ray in the source regions) and step 5 (no ray in two golden links) concern the exact value of X_lin; a ray in two links or an excluded ray can only make X smaller than the pair count. They are not needed here. X(n) ≥ 0 holds by its definition.
+
+**Step 8. The limit.** F(n) = 12Ψ(n) + 216n² + O(n). With Φ(x) = Σ φ(m), m ≤ x: Φ(x) = 3x²/π² + O(x log x) (Mertens 1874; Hardy and Wright, An Introduction to the Theory of Numbers, Theorem 330). For odd m, write φ(m) = Σ μ(d)·k over m = d·k: Σ φ(m), m ≤ x, m odd, = Σ over odd d of μ(d)·(sum of the odd k ≤ x/d) = (x²/4)·Σ μ(d)/d² over odd d + O(x log x) = (x²/4)·(6/π²)·(4/3) + O(x log x) = 2x²/π² + O(x log x). So Ψ(n) = 3n²/π² + (2/π²)(4n² − n²) + O(n log n) = 9n²/π² + O(n log n), and
+
+    a(n) = F(n) − X(n) = (216 + 108/π²)·n² + O(n^(3/2 + ε)).
+
+**Status and remaining gaps, exactly.**
+1. The proof is complete on paper given round 1's steps 1, 2, 3, 4 and 7. Those are a proof sketch with each step justified, resting on finite exact facts checked by computation; they are not in Lean.
+2. Pila's Theorem A is used in the wording of Browning, Heath-Brown and Salberger (their formula (1.4)). Pila's own text was not read: the open archive holding Astérisque 228 did not answer on 23 Dec 2026. The page and theorem label are theirs and Heath-Brown's.
+3. C_ε is not explicit, because the cited constant is not. An explicit C needs an explicit version of the theorem for surfaces of degree ≥ 2 in 6-space; none was found in the free sources read.
+4. The finite facts of steps 3, 5(c) and 6 are exact computations (integer polynomial arithmetic, r5.py), not proofs by hand.
+Nothing else is open in the chain.
+
+**Exact check on the terms (shells 1..320, r5.py on the round 4 table).** F(n) equals its closed form and 0 ≤ F(n) − a(n) = X(n) at every shell. X(n)² ≤ 1296·n³ at every shell; X(n)²/n³ = 331.8, 104.0, 45.4, 13.7, 6.2, 0.92 at n = 10, 20, 40, 80, 160, 320. a(n)/((216 + 108/π²)n²) = 1.11411, 1.05859, 1.02911, 1.01492, 1.00745, 1.00394 at the same shells (a(320) = 23,330,652, F(320) = 23,336,136, X(320) = 5484).
+
+### DICTO's full-solid view: is there a closed form for Acum(n)?
+
+DICTO's lead (round 3): the shells together fill the solid, so count the full solid. Acum(n) = distinct angles of shells 0..n. Round 3 left the closed form undecided because its test basis failed on the cube. This is now decided.
+
+**1. The full solid by a bound: proved from the presence rule.** A primitive triple t of level s is present in some shell m ≤ n exactly when s ≤ n + 1, or all entries are positive and s = n + 2, or t has one odd entry and a positive even entry and s ≤ 2n + 3. (From round 1, step 1: s divides m, m + 1, or m + 2 with all entries positive, or 2m + 1, 2m + 3 with one odd entry, for some m ≤ n. Conversely take m = s − 1, m = n, or m = (s − 3)/2.) No divisibility remains.
+
+**2. The count before merging, Fc(n), in closed form.** With J_2 Jordan's function (J_2(s) = s²·Π(1 − 1/p²)) and q4(s) = the number of r < s/4 prime to s:
+
+    P3(s) = (J_2(s) − 3φ(s) + 2[s = 1])/2                         primitive triples of level s with all entries positive
+    I3c(n) = Σ P3(s), s ≤ n+2,  +  Σ (P3(s) − (J_2(s) − [s = 1])/8), s odd, n+3 ≤ s ≤ 2n+3       (inside one cone)
+    bc(n)  = Σ φ(s)/2, 3 ≤ s ≤ n+2,  +  Σ q4(s), s odd, n+3 ≤ s ≤ 2n+3                            (one mirror-plane sector)
+    Fc(n)  = 12Ψ(n) + 6 + [48·I3c(n) + 66·Ψ(n) + 18 − 3(2Ψ(n) + 4·bc(n) + 2 + 2[n ≥ 1])]
+           = 72Ψ(n) + 48·I3c(n) − 12·bc(n) + 12 for n ≥ 1,  Fc(0) = 162.
+
+The bracket is the number of rays of the full solid in the 48 cones outside the axis cones and mirror planes (48 cone interiors, 66 walls with Ψ(n) reduced pairs each, 18 corner rays, minus the mirror-plane rays). Of a primitive positive triple of odd level, either one or all three entries are odd; the all-odd ones number (J_2(s) − [s = 1])/8. The bracket equals the exact cumulative ray count of round 3 at all shells 0..80, and I3c, bc equal the count from the bound at shells 0..12 (r5a.py). Fc(n), n = 0..20: 162, 684, 1668, 3216, 5772, 9168, 13440, 19284, 27132, 34968, 46404, 58404, 73008, 89604, 110784, 130248, 155628, 182676, 213084, 246060, 287064.
+
+**3. Controls: the icosahedron's and the cube's Acum are closed forms.**
+- Icosahedron, n ≥ 1: Acum(n) = a(n) + 10·(I3c(n) − i3(n)) + 10·(Ψ(n) − i2(n)) − 10·(bc(n) − b(n)), with i3(n) = (9n² − 3n + 2)/2, i2(n) = 6n + 1 − 2[3 | n], b(n) = ⌊(5n − 1)/2⌋ (round 1) and a(n) the study's fitted formula. The four constants (10, 10, −10, 0) were solved from shells 3..6 and hold at all shells 1..80. They are the ten middle cones, their ten walls outside the axis cones, and their ten mirror sectors: the icosahedron's full solid has no merges outside the axis classes.
+- Cube: Acum(n) = a(n) = 6(1 + Σ φ[2..2n+3] + 2·Σ q4[odd m, 2n+5..4n+5]) at shells 0..80 (the study's proved formula).
+
+**4. The rank test, in a basis that contains all three.** 39 functions on shells 1..80, rank 37: terms of degree ≤ 1 with period 6, n², n³, (−1)^n·n²; sums of φ and J_2 over m ≤ n, n+1, n+2, 2n+3; sums of φ, J_2 and q4 over odd m ≤ n, n+1, n+2, 2n+1, 2n+3, and of q4 over odd m ≤ 4n+5. In the span: the dodecahedron's Fc, the icosahedron's Acum and a(n), the cube's Acum. Not in the span: the dodecahedron's Acum, Fc − Acum, Xc, the golden links XcL, Xc − XcL, and a(n). Two controls that must fail do fail (icosahedron Acum + X(n); icosahedron Acum + n·φ(n)).
+
+**Verdict.** The dodecahedron's Acum(n) has no closed form of the kind that holds for the other solids (tested with 80 shells against rank 37). The exact form is Acum(n) = Fc(n) − [Fc(n) − Acum(n)], with Fc closed and the bracket the merges of the full solid. The bracket has three parts:
+- golden links XcL(n) = 12·([n ≥ 1] + A + B + C + D + E), the five maps of round 3 counted with the bound of point 1 in place of the divisors (36, 60, 132, 204, 312, 396, 552, 708, 924, 1200 at n = 1..10; 40,896 at n = 40);
+- the other merges Xc(n) − XcL(n): 0, 0, 12, 24, 36, 72, 180, 228, 336, 420, 492 at n = 0..10 and 39,528 at n = 80, all ≥ 0 and multiples of 12, about 4.9·n², 4.7·n², 5.3·n², 6.2·n² at n = 10, 20, 40, 80;
+- rays of the 48 cones in classes of axis cones: 3084 at n = 80.
+Why XcL does not reduce: it counts primitive triples under two bounds with different level forms (the level of t and the level (3a + 6b + 5c)/g or (5a + 6b + 5c)/g of its partner). A count of primitive points under one level form is a sum of J_2 and φ; under two different forms it is not a sum over one level.
+
+**5. The leading term of Acum(n).** Σ J_2(s), s ≤ x, = x³/(3ζ(3)) + O(x²), and over odd s it is 4x³/(21ζ(3)) + O(x²). So I3c(n) ≈ (1/6 + 1/2)·n³/ζ(3) and
+
+    Fc(n) = 32·n³/ζ(3) + O(n² log n)        (ratio Fc(n)·ζ(3)/(32n³): 1.0810, 1.0392, 1.0200 at n = 80, 160, 320).
+
+The golden links are a positive share. For maps A and B (cone interior to cone interior) the count is a number of primitive points in a region of volume ~ n³. Primitive triples are equally spread over the residue classes mod 36 that are primitive mod 2 and mod 3 (39,312 classes); the class fixes the content g and whether t and t′ have one odd entry, hence the two level bounds. With the exact volumes of the regions {a, c ≥ 0, b ≥ c, a + b + c ≤ L, level form of the partner ≤ g·L′} (L, L′ = 1 or 2):
+
+    c_A = 2/77,   c_B = 123/5005,   XcL(n) ≈ 12·(c_A + c_B)·n³/ζ(3) = (276/455)·n³/ζ(3).
+
+Check against the exact counts up to shell 320: 12·A(n)·ζ(3)/(12·c_A·n³) = 0.9646, 0.9813, 0.9919 and the same for B: 1.0320, 1.0130, 1.0081 at n = 80, 160, 320; XcL as a whole 1.1322, 1.0624, 1.0322 (it includes the wall maps C, D, E of order n²). So, if the other merges stay of lower order,
+
+    Acum(n) ≈ (32 − 276/455)·n³/ζ(3) = (14284/455)·n³/ζ(3) ≈ 26.116·n³.
+
+Measured: Acum(n)·ζ(3)/((14284/455)·n³) = 1.7088, 1.3325, 1.1550, 1.0768 at n = 10, 20, 40, 80, falling towards 1 at the rate of Fc.
+
+**Not settled, with the obstacle.**
+- That the other merges are o(n³). The data say about 5 to 6·n². The bound of this round does not give it: summed over the roughly n² level pairs of the full solid it is weaker than n³. Needed: a count of the primitive t of level ≤ 2n + 3 for which the content of Q(t) is at least |Q(t)|/(2n + 3), a lattice-point count modulo the content.
+- Acum(n) beyond shell 80. The class sets of the full solid at shell 320 hold about 10⁹ rays, not a light job. Fc and XcL are exact to shell 320 (Fc(n) − XcL(n) = 14,442,036, 111,122,184, 872,759,688 at n = 80, 160, 320: an upper estimate of Acum).
+- The even spread of primitive triples over residue classes is the standard density argument; it was used, not written out. The constants c_A, c_B are exact given it.
+
+### DICTO's volume view with our own golden volumes
+
+DICTO's lead (round 4): volume of five-fold objects; now with the library's exact volume route on the cones, the shells and the merge regions.
+
+- **Exact golden volumes (r5.py).** The fan sum of the library's volume theorem (one sixth of the sum of the triple products over a fan of triangles on every face; `volume_sol_eq` in DictoNesting/VolZ) was evaluated in exact Z[φ] arithmetic. All 60 cone pieces (O; C, P, Q) have the same triple product det(C, P, Q) = 100 + 50φ in the program's units (edge² = 200 − 100φ). The fan volume of the dodecahedron is V = 1000 + 500φ = 60·det/6, and V = (15 + 7√5)/4·edge³ holds exactly (checked as 16·(30V)² = 900·(8 + 14φ)²·(edge²)³).
+- **Do the golden volumes predict the leading terms? They cancel.** Every count is a count of points of a cone's own node lattice, and the cell of that lattice has the cone piece's golden volume times a fixed rational. So (volume of a region)/(volume of a cell) is a rational number, computed in triple coordinates. The leading constants are:
+
+| count | leading term | where the constant comes from |
+|---|---|---|
+| a(n) | (216 + 108/π²)·n² | 216 = 48·(9/2): the five node layers of a cone, area 9n²/2; 108/π² = 12·9/π²: reduced pairs in the 12 axis cones. Proved (this round). |
+| Fc(n) | 32·n³/ζ(3) | 48·(1/6 + 1/2): the simplex of level ≤ n, and the one-odd triples (3/7 of the primitive ones) of level between n and 2n. Proved (point 5 above). |
+| golden links of the full solid | (276/455)·n³/ζ(3) | 12·(2/77 + 123/5005): exact volumes of the two merge regions, weighted over residue classes. Derived, checked to shell 320. |
+| Acum(n) | (14284/455)·n³/ζ(3) | the difference; holds if the other merges are of lower order (not proved). |
+| X(n) | no volume term | X(n) = O(n^(3/2+ε)), below the area order n²: the merges of a shell lie on surfaces and lines, not in regions. |
+
+  The constants lie in Q, Q/π² and Q/ζ(3). No constant in Q(√5) appears: the golden number enters only as the common scale of all cones.
+- **Tests on n ≤ 320:** the ratios quoted above for a(n) (1.00394 at 320), Fc(n) (1.0200 at 320) and the golden links (0.9919 and 1.0081 at 320). Acum(n) itself is tested to shell 80 (1.0768).
+- **Region volumes used (exact, r5a.py).** Map A, by (level bound of t, g × level bound of t′): (1,1) 1/1188, (1,2) 2/297, (1,3) 1/44, (1,6) 1/12, (2,1) 1/1188, (2,2) 2/297, (2,3) 1/44, (2,6) 2/11. Map B: (1,1) 1/1980, (1,2) 2/495, (1,3) 3/220, (1,4) 16/495, (1,6) 1/12, (1,12) 1/12, (2,1) 1/1980, (2,2) 2/495, (2,3) 3/220, (2,6) 6/55. Control: the half simplex {a, c ≥ 0, b ≥ c, a + b + c ≤ 1} has volume 1/12.
+- **Not done, with the obstacle.** The volume was not passed through a Lean fan certificate: that needs the face and edge multiplier data of the solid and a library build, which is not a light job on the shared host. The golden-zonohedra study data: no study of that name was found among the studies (names and titles searched for "zonohedr"); the zonotope fall-off study concerns the canonical function, not volumes. Which study is meant has to be named before it can be run.
+
+### DICTO's Coxeter contrast: why the icosahedron has no irregular merges
+
+DICTO's clue: the icosahedron has the same group, the same axes and 20 congruent cones, but no irregular merges. The same program was run on both solids with the study's own exact geometry (r5c.py).
+
+**1. What is the same.** Icosahedron: 20 cones, 10 off the axis. The normal classes of their projected lattices (the point ν of the projective line over Q(√5); two cones have a linear partner map exactly when ν is the same) are 5 classes of 2: a cone and its opposite. So 10 ordered pairs are linear, and their sectors about the axis are apart: no merge. The other 80 ordered pairs have a properly quadratic partner map, with the same rank-2 matrices B as in the dodecahedron. So neither "all partner maps linear" nor the rank of B is the reason. Dodecahedron: 48 cones off the axis, 15 classes (three of 8 cones, twelve of 2: the 15 special planes of round 1), hence 192 linear and 2064 quadratic ordered pairs.
+
+**2. The property: (S).** For an ordered pair of cones, say (S) holds if some real combination x·B0 + y·B1 has no negative entry and is not the zero matrix.
+
+Lemma. If (S) holds for (j, i), no merge of the pair has both rays inside their cones. Proof: a merge needs TᵀB0T′ = 0 and TᵀB1T′ = 0 (step 1 of the proof above), so Tᵀ(xB0 + yB1)T′ = 0. With all entries of T and T′ positive, this is a sum of terms ≥ 0 with at least one positive term. ∎
+
+So under (S) merges can occur only on walls, with the product T_r·T′_c = 0 wherever the combination has a positive entry. (S) is a finite exact test: the feasible (x, y) form a cone in the plane bounded by lines through rational points.
+
+**3. The icosahedron has (S) for all 80 quadratic pairs.** Exact sampling of every triple of level 18 (190 per pair) finds no merge inside both cones in any pair. The 180 merges found all have a zero entry in t or t′: one of the two rays is on a wall or a corner. These are the coincidences of walls, corners and mirror planes, not of cone interiors. That is the whole answer for the icosahedron: (S) for every pair with a quadratic map, sectors apart for every pair with a linear map.
+
+A worked pair (by hand; the machine check is (S) for all 80). About its five-fold axis the icosahedron's corners project to ± the fifth roots of unity, ω = e^(2πi/5): the upper ring to ω^k, the lower ring to −ω^k. Take the faces with corners 1, ω, −ω³ and −ω³, −ω⁴, ω, which share an edge, and x = a + bω − cω³, y = −dω³ − eω⁴ + fω with a, …, f ≥ 0. The two rays merge when y/x is real and positive. y·conj(x) = (cd + bf) + (ce + af)·ω − bd·ω² − (ad + be + cf)·ω³ − ae·ω⁴, and Σ c_k ω^k is real exactly when c_1 = c_4 and c_2 = c_3. So the two equations are
+
+    ce + af + ae = 0     and     bd = ad + be + cf.
+
+The first has all coefficients of one sign: it forces ae = af = ce = 0, so the rays are on walls (the shared wall, where the two rays coincide, or a corner against the mirror plane through it). This is (S) for this pair. In the icosahedron every cone corner is a corner of the solid and projects to a unit ±ω^k of Z[ω]; a product of two of them is again such a unit, so each entry of the two equations is a single term with a sign.
+
+**4. The dodecahedron: which pairs lack (S).**
+
+| ordered pairs | (S) | merges inside both cones (level 18) |
+|---|---|---|
+| 1752 quadratic | holds | none (proved by the lemma) |
+| 108 quadratic | fails | yes |
+| 204 quadratic | fails | none found; for 156 of them the sectors about the axis are apart, so none exists |
+| 48 linear | fails | yes (the golden maps A and B) |
+| 120 linear | fails | none found (108 with sectors apart) |
+| 24 linear | holds | none |
+
+So (S) fails for 312 of the 2064 quadratic pairs, and the merges inside the cones are carried by pairs for which (S) fails and the sectors meet: 156 quadratic pairs, of which 108 carry such merges in the sample. For the remaining 48 quadratic pairs (and 12 linear pairs) no merge inside both cones exists at levels 18, 29, 37 and 41. Merges on walls only occur in 252 quadratic pairs (24 of them among the 156). The cones here have a face centre as one corner and are seen about a three-fold axis; their projected corners are not units of one cyclotomic ring, and the two equations have terms of both signs.
+
+**5. What this gives for X_quad.** The quadratic merges inside the cones live on at most 156 ordered cone pairs, found on 108, out of 2064. For the other 1752 + 156 pairs they are excluded by a two-line argument (the lemma, or sectors apart).
+
+**Not settled, with the obstacle.** (a) Whether the 48 quadratic pairs with (S) failing, sectors meeting and no merge found are truly empty: the lemma is one-sided. The exact statement is: two rays merge exactly when they have the same azimuth about the axis and their conjugates (√5 ↦ −√5) have the same azimuth up to a half-turn about the conjugate axis; whether the two images of the cones under this pair of azimuths overlap is a semi-algebraic question, not decided here. (b) The conjugate sectors alone separate nothing: for every pair of both solids they meet (the conjugate cones surround the conjugate axis). (c) That the unit property of the icosahedron's corners gives (S) for every pair was shown for the worked pair by hand and for all 80 pairs by machine, not by one general argument.
+
+### Check output of round 5
+
+```
+== r5.py (finite facts of the proof, set equality, volume, bound on 1..320)
+primitive triples per cone: 64
+ordered pairs: 2256 {('degree of the common factor of Q', 0): 2064, ('degree of the common factor of Q', 1): 192} ; q identically zero: 0
+pairs whose Q has a common linear factor: 192 ; pairs with det(B0 + x B1) identically zero: 192 ; pairs with constant multiplier (w1 parallel w2): 192
+the three sets are equal: True
+linear pairs: the linear map Q / (common factor) is invertible for all: True
+pairs whose graph is a plane: 48 ; all of them linear pairs: True ; for all of them the partner with positive multiplier has no positive entry (so it is not in the cone): True
+same cone: Q(t) = delta(t) t with delta a linear form, for all 48 cones: True ; delta not zero: {True}
+for every cone off the axis and every axis cone the conic of rays in axis classes is not identically zero: True ( 576 pairs )
+det(C, P, Q) of the 60 cones (as a + b phi, corners scaled as in dgeo.py): {(100, 50)}
+fan volume of the dodecahedron: 30 V = (30000, 15000) (a + b phi), edge^2 = (200, -100); V = (15 + 7 sqrt5)/4 edge^3 exactly: True
+exact check on 1..320: X(n)^2 <= 1296 n^3 (X <= 36 n^(3/2)): True; smallest integer c with X(n)^2 <= c^2 n^3: 36
+  for n >= 10: smallest c: 19 ; for n >= 100: 4
+exact check on 1..320: F(n) = 12 Psi(n) + 216 n^2 + 258 n + 129 + 3 (-1)^n - 120 [3 | n] and 0 <= F(n) - a(n) = X(n): True
+largest X(n)^2 / n^3 on 100..320: at n = 126
+interior primitive triples per cone I(n): |2 I(n) - 9 n^2| <= 3 n + 2 on 0..320: True; I(n) = (9n^2 - 3n + 2)/2 for n >= 1: True
+ratios (alpha : beta) of the node triples of shell n number Psi(n) + 2, shells 0..60: True
+FINAL ok
+== r5a.py (full solid; the two lists of the golden links are cut to their first terms here)
+I3c(n) and bc(n): formula = count from the bounded-level rule, shells 0..12: True
+dodecahedron: rays of the full solid outside the axis cones and mirror planes = 48 I3c(n) + 66 Psi(n) + 18 - 3 (2 Psi(n) + 4 bc(n) + 2 + 2[n >= 1]) at shells 0..80: True
+dodecahedron: Fc(n) - Acum(n) (all merges of the full solid), n = 0..80: [0, 36, 72, 168, 264, 420, 612, 816, 1116, 1416, 1776, 2124, 2616, 2988, 3756, 4260, 5064, 5700, 6612, 7392, 8652, 9420, 10824, 11916, 13440, 14724, 16560, 17856, 19764, 21336, 23544, 25200, 28068, 29784, 32616, 34896, 38004, 40260, 44052, 46512, 50232, 52968, 57108, 60132, 65064, 68100, 72720, 76644, 81804, 85824, 92160, 95676, 101856, 106452, 112848, 117720, 125280, 129840, 136872, 142560, 150576, 155988, 165420, 170724, 179496, 186108, 195516, 202452, 213528, 220020, 230040, 237708, 248904, 256788, 269868, 277296, 2888 ...
+  of these, rays of the 48 cones that fall in classes of the axis cones (Fc - Acum - Xc of round 3): [0, 0, 0, 12, 24, 36, 36, 36, 72, 72, 84, 120, 168, 168, 192, 192, 228, 240, 252, 276, 336, 336, 336, 372, 444, 444, 456, 456, 504, 516, 528, 540, 648, 660, 660, 684, 792, 792, 816, 840, 912, 936, 972, 972, 1104, 1104, 1104, 1140, 1260, 1260, 1284, 1284, 1392, 1440, 1464, 1476, 1644, 1644, 1644, 1716, 1896, 1896, 1932, 1932, 2052, 2100, 2136, 2136, 2292, 2292, 2292, 2340, 2556, 2556, 2604, 2604, 2760, 2808, 2832, 2844, 3084]
+icosahedron: Acum(n) - a(n) = c1 (I3c - i3) + c2 (Psi - i2) + c3 (bc - b) + c4 with (c1, c2, c3, c4) = ['10', '10', '-10', '0'] from shells (3, 4, 5, 6) ; holds at all shells 1..80: True
+cube: Acum(n) = a(n) = 6 (1 + Sum phi[2..2n+3] + 2 Sum q4[odd m, 2n+5..4n+5]) at shells 0..80: True
+golden links of the full solid, XcL(n) = 12 ([n >= 1] + A + B + C + D + E counted with the bound in place of the divisors), n = 0..80: [0, 36, 60, 132, 204, 312, 396, 552, 708, 924, 1200, 1428, 1764, 2088, 2616, 3024, 3636, 4140, 4836, 5448, 6420, 7080, 8160, 8988, 10176, 11244, 12744, 13848, 15444, 16740, 18528, 19944, 22248, 23748, 26088, 27924, 30504, 32520, 35712, 37740, 40896, 43236, 46752, 49416, 53568, 56256, 60252, 63480, 67896, 71316, 76752, 79944, 85152, 89124, 94764, 98988, 105564, 109656, 115848, 120768, 127788, 132744, 141024, 145908, 153624, 159480, 167724, 173856, 183468, 189348 ...
+Xc(n) - XcL(n) (merges of the full solid that are not golden links), n = 0..80: [0, 0, 12, 24, 36, 72, 180, 228, 336, 420, 492, 576, 684, 732, 948, 1044, 1200, 1320, 1524, 1668, 1896, 2004, 2328, 2556, 2820, 3036, 3360, 3552, 3816, 4080, 4488, 4716, 5172, 5376, 5868, 6288, 6708, 6948, 7524, 7932, 8424, 8796, 9384, 9744, 10392, 10740, 11364, 12024, 12648, 13248, 14124, 14448, 15312, 15888, 16620, 17256, 18072, 18540, 19380, 20076, 20892, 21348, 22464, 22884, 23820, 24528, 25656, 26460, 27768, 28380, 29328, 30084, 31224, 31968, 33360, 33984, 35004, 35952, 37068, 38040, 39528]
+  all >= 0: True ; all multiples of 12: True
+control, volume of {a, c >= 0, b >= c, a + b + c <= 1}: 1/12 (expected 1/12)
+map A: residue classes mod 36 (one odd entry in t, content g, one odd entry in t'): {(False, 1, False): 11664, (False, 1, True): 3888, (False, 3, False): 5184, (False, 3, True): 1728, (True, 1, False): 3888, (True, 1, True): 7776, (True, 3, False): 1728, (True, 3, True): 3456} of 39312; volumes by (level bound of t, g x level bound of t'): {(1, 1): '1/1188', (1, 2): '2/297', (1, 3): '1/44', (1, 6): '1/12', (2, 1): '1/1188', (2, 2): '2/297', (2, 3): '1/44', (2, 6): '2/11'}; constant c_A = 2/77
+map B: residue classes mod 36 (one odd entry in t, content g, one odd entry in t'): {(False, 1, False): 3888, (False, 1, True): 7776, (False, 2, False): 2916, (False, 2, True): 972, (False, 3, False): 1728, (False, 3, True): 3456, (False, 6, False): 1296, (False, 6, True): 432, (True, 1, False): 3888, (True, 1, True): 7776, (True, 3, False): 1728, (True, 3, True): 3456} of 39312; volumes by (level bound of t, g x level bound of t'): {(1, 1): '1/1980', (1, 2): '2/495', (1, 3): '3/220', (1, 4): '16/495', (1, 6): '1/12', (1, 12): '1/12', (2, 1): '1/1980', (2, 2): '2/495', (2, 3): '3/220', (2, 6): ...
+leading constants (times n^3 / zeta(3)): Fc: 32; golden links: 12 (c_A + c_B) = 276/455 ; Fc - golden links: 14284/455
+n =  10: Fc(n) zeta(3)/(32 n^3) = 1.7431; XcL(n) zeta(3)/(cL n^3) = 2.3779; A-part 0.5553; B-part 1.1739; Acum(n) zeta(3)/(kappa n^3) = 1.7088; Xc(n) - XcL(n) = 492 = 4.9200 n^2
+n =  20: Fc(n) zeta(3)/(32 n^3) = 1.3479; XcL(n) zeta(3)/(cL n^3) = 1.5902; A-part 0.8214; B-part 1.1249; Acum(n) zeta(3)/(kappa n^3) = 1.3325; Xc(n) - XcL(n) = 1896 = 4.7400 n^2
+n =  40: Fc(n) zeta(3)/(32 n^3) = 1.1626; XcL(n) zeta(3)/(cL n^3) = 1.2662; A-part 0.9161; B-part 1.0508; Acum(n) zeta(3)/(kappa n^3) = 1.1550; Xc(n) - XcL(n) = 8424 = 5.2650 n^2
+n =  80: Fc(n) zeta(3)/(32 n^3) = 1.0810; XcL(n) zeta(3)/(cL n^3) = 1.1322; A-part 0.9646; B-part 1.0320; Acum(n) zeta(3)/(kappa n^3) = 1.0768; Xc(n) - XcL(n) = 39528 = 6.1762 n^2
+n = 160: Fc(n) zeta(3)/(32 n^3) = 1.0392; XcL(n) zeta(3)/(cL n^3) = 1.0624; A-part 0.9813; B-part 1.0130
+n = 320: Fc(n) zeta(3)/(32 n^3) = 1.0200; XcL(n) zeta(3)/(cL n^3) = 1.0322; A-part 0.9919; B-part 1.0081
+Fc(n), n = 0..20: [162, 684, 1668, 3216, 5772, 9168, 13440, 19284, 27132, 34968, 46404, 58404, 73008, 89604, 110784, 130248, 155628, 182676, 213084, 246060, 287064]
+Fc(n) - XcL(n) at n = 80, 160, 320: [14442036, 111122184, 872759688]
+rank test: 39 basis functions (period-6 terms of degree <= 1, n^2, n^3, (-1)^n n^2, sums of phi and J_2 over m <= n, n+1, n+2, 2n+3, sums of phi, J_2 and q4 over odd m <= n, n+1, n+2, 2n+1, 2n+3 and of q4 to 4n+5), rank 37, on shells 1..80
+  in the span: dodecahedron Fc (closed form; must be in) -> True
+  in the span: icosahedron Acum (must be in) -> True
+  in the span: cube Acum (must be in) -> True
+  in the span: icosahedron a (must be in) -> True
+  in the span: dodecahedron Acum -> False
+  in the span: dodecahedron Fc - Acum -> False
+  in the span: dodecahedron Xc -> False
+  in the span: dodecahedron golden links XcL -> False
+  in the span: dodecahedron Xc - XcL -> False
+  in the span: dodecahedron a -> False
+  in the span: control: icosahedron Acum + X(n) of the dodecahedron (must be out) -> False
+  in the span: control: icosahedron Acum + n phi(n) (must be out) -> False
+FINAL ok
+== r5c.py 18,29,37,41 icosahedron dodecahedron
+== icosahedron : cones 20 ; cones off the axis 10 ; normal classes nu in P^1(Q(sqrt5)) among them: 5 with sizes [2, 2, 2, 2, 2]
+   ordered pairs 90 ; sampled triples of level 18 : 190 ; merges found 180 (inside both cones: 0 ); pairs carrying a merge: 20
+    10 ('linear', 'sectors apart in space', 'conjugate sectors meet', '(S) fails', 'no merge')
+    60 ('quadratic', 'sectors apart in space', 'conjugate sectors meet', '(S) holds', 'no merge')
+    20 ('quadratic', 'sectors meet in space', 'conjugate sectors meet', '(S) holds', 'merges on walls only')
+   summary: {('linear', '(S) fails', 'none inside'): 10, ('quadratic', '(S) holds', 'none inside'): 80}
+   pairs with sectors meeting in space, (S) failing, and no merge inside both cones at level 18 : 0 ; of these with such a merge at one of the levels [29, 37, 41] : 0
+   (S) holds => no merge inside both cones (proved; here checked): True ; (S) fails => merges inside both cones found in the sample: False
+== dodecahedron : cones 60 ; cones off the axis 48 ; normal classes nu in P^1(Q(sqrt5)) among them: 15 with sizes [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 8, 8, 8]
+   ordered pairs 2256 ; sampled triples of level 18 : 190 ; merges found 12372 (inside both cones: 7092 ); pairs carrying a merge: 408
+    108 ('linear', 'sectors apart in space', 'conjugate sectors meet', '(S) fails', 'no merge')
+    24 ('linear', 'sectors apart in space', 'conjugate sectors meet', '(S) holds', 'no merge')
+    48 ('linear', 'sectors meet in space', 'conjugate sectors meet', '(S) fails', 'merges inside both cones')
+    12 ('linear', 'sectors meet in space', 'conjugate sectors meet', '(S) fails', 'no merge')
+    156 ('quadratic', 'sectors apart in space', 'conjugate sectors meet', '(S) fails', 'no merge')
+    108 ('quadratic', 'sectors apart in space', 'conjugate sectors meet', '(S) holds', 'merges on walls only')
+    1476 ('quadratic', 'sectors apart in space', 'conjugate sectors meet', '(S) holds', 'no merge')
+    108 ('quadratic', 'sectors meet in space', 'conjugate sectors meet', '(S) fails', 'merges inside both cones')
+    24 ('quadratic', 'sectors meet in space', 'conjugate sectors meet', '(S) fails', 'merges on walls only')
+    24 ('quadratic', 'sectors meet in space', 'conjugate sectors meet', '(S) fails', 'no merge')
+    120 ('quadratic', 'sectors meet in space', 'conjugate sectors meet', '(S) holds', 'merges on walls only')
+    48 ('quadratic', 'sectors meet in space', 'conjugate sectors meet', '(S) holds', 'no merge')
+   summary: {('linear', '(S) fails', 'merges inside both cones'): 48, ('linear', '(S) fails', 'none inside'): 120, ('linear', '(S) holds', 'none inside'): 24, ('quadratic', '(S) fails', 'merges inside both cones'): 108, ('quadratic', '(S) fails', 'none inside'): 204, ('quadratic', '(S) holds', 'none inside'): 1752}
+   pairs with sectors meeting in space, (S) failing, and no merge inside both cones at level 18 : 60 ; of these with such a merge at one of the levels [29, 37, 41] : 0
+   (S) holds => no merge inside both cones (proved; here checked): True ; (S) fails => merges inside both cones found in the sample: False
+FINAL ok
+```
+
+### Sources read for round 5
+- T. D. Browning, D. R. Heath-Brown, P. Salberger, "Counting rational points on algebraic varieties", arXiv:math/0410117v4 (pages 1 to 3: the definition of integral, formulas (1.2) to (1.4), Pila's Theorem A).
+- D. R. Heath-Brown, "The density of rational points on curves and surfaces", Annals of Math. 155 (2002), 553–598, arXiv:math/0405392 (page 554: formulas (1.5) to (1.7), Bombieri and Pila, Pila).
+- F. Vermeulen, "Dimension growth for affine varieties", arXiv:2311.05433 (abstract only: improves Pila's theorem; not used).
+- J. Pila, Astérisque 228 (1995), 183–187: bibliographic record only; the text was not reached.
+
+### Programs of round 5
+
+r5.py uses the shared head of r3fam.py (printed in round 3, up to the line before `FAM = {}`); only its own part is printed. r5c.py runs in the study's scripts folder.
+
+#### r5.py
+```python
+# Round 5: the finite exact checks behind the proof of X(n) = O(n^(3/2+eps)) and of the limit (dodecahedron).
+# For every ordered pair (j, i) of the 48 cones off the axis: B = B0 + phi B1, B[r][c] = det(A, corner r of j, corner c of i);
+# partner map Q(t) = (B0^T t) x (B1^T t) (three quadratic forms in t = (a, b, c)); q = sum of its entries; s = a + b + c.
+# Usage: r5.py 2 direct.json terms.json r4long.json   (the first three arguments feed the shared head)
+import sympy as sp
+# ... shared head of r3fam.py (round 3) ...
+a_, b_, c_ = sp.symbols('a b c'); tv = (a_, b_, c_); s_ = a_ + b_ + c_
+def vd(X, Y): return add(add(mul(X[0], Y[0]), mul(X[1], Y[1])), mul(X[2], Y[2]))
+def vx(X, Y): return (sub(mul(X[1], Y[2]), mul(X[2], Y[1])), sub(mul(X[2], Y[0]), mul(X[0], Y[2])), sub(mul(X[0], Y[1]), mul(X[1], Y[0])))
+def Bmat(j, i):
+    B = [[vd(A, vx(CONES[j][r], CONES[i][c])) for c in range(3)] for r in range(3)]
+    return [[B[r][c][0] for c in range(3)] for r in range(3)], [[B[r][c][1] for c in range(3)] for r in range(3)]
+def Qmap(B0, B1):
+    p = [sum(B0[r][c] * tv[r] for r in range(3)) for c in range(3)]; q = [sum(B1[r][c] * tv[r] for r in range(3)) for c in range(3)]
+    return [sp.expand(p[1] * q[2] - p[2] * q[1]), sp.expand(p[2] * q[0] - p[0] * q[2]), sp.expand(p[0] * q[1] - p[1] * q[0])]
+def det3(M): return (M[0][0] * (M[1][1] * M[2][2] - M[1][2] * M[2][1]) - M[0][1] * (M[1][0] * M[2][2] - M[1][2] * M[2][0]) + M[0][2] * (M[1][0] * M[2][1] - M[1][1] * M[2][0]))
+C = collections.Counter(); SET = dict(gcd=set(), cubic=set(), wpar=set(), plane=set()); bad = []; okneg = True; okdetL = True; qzero = 0
+for j in MID:
+    for i in MID:
+        if i == j: continue
+        B0, B1 = Bmat(j, i); Q = Qmap(B0, B1)
+        g = sp.gcd_list(Q) if any(Q) else sp.Integer(0); dg = sp.Poly(g, *tv).total_degree() if g != 0 else -1
+        cub = all(det3([[B0[r][c] + x * B1[r][c] for c in range(3)] for r in range(3)]) == 0 for x in (0, 1, -1, 2))
+        w1 = [sum(x * y for x, y in zip(NV[i], ZF[j][k])) for k in range(3)]; w2 = [sum(x * y for x, y in zip(NV[i], ZPF[j][k])) for k in range(3)]
+        wpar = not any((w1[1] * w2[2] - w1[2] * w2[1], w1[2] * w2[0] - w1[0] * w2[2], w1[0] * w2[1] - w1[1] * w2[0]))
+        C[('degree of the common factor of Q', dg)] += 1
+        if dg >= 1: SET['gcd'].add((j, i))
+        if cub: SET['cubic'].add((j, i))
+        if wpar: SET['wpar'].add((j, i))
+        q = sp.expand(sum(Q))
+        if q == 0: qzero += 1; continue
+        # the graph T' = L' Q(T)/q(T) over the plane |T| = L is a plane iff Q_k * s is q times a linear form, for k = 1, 2, 3
+        pl = True
+        for k in range(3):
+            quo, rem = sp.div(sp.expand(Q[k] * s_), q, *tv)
+            if rem != 0: pl = False; break
+        if pl:
+            SET['plane'].add((j, i))
+            # partner with positive multiplier: linear map M (as in r4lin.py) must have no positive entry
+            kk = next(k for k in range(3) if w1[k] or w2[k]); ua, ub = w2[kk], -w1[kk]; gg = math.gcd(ua, ub); ua, ub = ua // gg, ub // gg
+            if sgn((ua, ub)) < 0: ua, ub = -ua, -ub
+            Mq = [[sum(LINV[i][r][q_] * (ua * ZF[j][c][q_] + ub * ZPF[j][c][q_]) for q_ in range(4)) for c in range(3)] for r in range(3)]
+            okneg &= all(v <= 0 for r in Mq for v in r) and any(v < 0 for r in Mq for v in r)
+        if dg >= 1:
+            Lam = sp.Matrix([[sp.Poly(sp.cancel(Q[k] / g), *tv).coeff_monomial(v) for v in tv] for k in range(3)]); okdetL &= Lam.det() != 0
+print('ordered pairs:', sum(v for k, v in C.items()), dict(C), '; q identically zero:', qzero)
+print('pairs whose Q has a common linear factor:', len(SET['gcd']), '; pairs with det(B0 + x B1) identically zero:', len(SET['cubic']), '; pairs with constant multiplier (w1 parallel w2):', len(SET['wpar']))
+print('the three sets are equal:', SET['gcd'] == SET['cubic'] == SET['wpar'])
+print('linear pairs: the linear map Q / (common factor) is invertible for all:', okdetL)
+print('pairs whose graph is a plane:', len(SET['plane']), '; all of them linear pairs:', SET['plane'] <= SET['gcd'], '; for all of them the partner with positive multiplier has no positive entry (so it is not in the cone):', okneg)
+# ---- same cone: Q(t) = delta(t) t ----
+oks = True; rkW = set()
+for j in MID:
+    B0, B1 = Bmat(j, j); Q = Qmap(B0, B1)
+    d = sp.cancel(Q[0] / a_); oks &= sp.Poly(d, *tv).total_degree() <= 1 and all(sp.expand(Q[k] - d * tv[k]) == 0 for k in range(3)); rkW.add(d != 0)
+print('same cone: Q(t) = delta(t) t with delta a linear form, for all 48 cones:', oks, '; delta not zero:', rkW)
+# ---- axis classes: conic D_ji(t) = det[z_j(t), phi z_j(t), z(C_i), z(P_i)] not identically zero; axis cones among themselves ----
+AX = [ci for ci in range(60) if AXIS[ci]]
+def flat(z): return (z[0][0], z[0][1], z[1][0], z[1][1])
+def zmul(z, u): return (mul(z[0], u), mul(z[1], u))
+AXV = {}
+for i in AX:
+    nz = [flat(g) for g in ZC[i] if any(flat(g))]; assert len(nz) == 2; AXV[i] = nz
+okc = True
+for j in MID:
+    zj = [sum(ZF[j][k][m] * tv[k] for k in range(3)) for m in range(4)]; zpj = [sum(ZPF[j][k][m] * tv[k] for k in range(3)) for m in range(4)]
+    for i in AX:
+        Dm = sp.Matrix([zj, zpj, list(AXV[i][0]), list(AXV[i][1])]); okc &= sp.expand(Dm.det()) != 0
+print('for every cone off the axis and every axis cone the conic of rays in axis classes is not identically zero:', okc, '(', 48 * 12, 'pairs )')
+# ---- exact golden volume of a cone (fan formula: det(C, P, Q) / 6) ----
+dets = set()
+for T in CONES:
+    d = vd(T[0], vx(T[1], T[2])); dets.add(d if sgn(d) > 0 else (-d[0], -d[1]))
+print('det(C, P, Q) of the 60 cones (as a + b phi, corners scaled as in dgeo.py):', dets)
+# fan volume of the whole solid (the sum the library's volume theorem uses: one sixth of the triple products of a fan of
+# triangles on every face, here the fan from the face centre c = (sum of the five corners)/5), against (15 + 7 sqrt5)/4 edge^3
+faces = {}
+for T in CONES: faces.setdefault(T[0], set()).update([T[1], T[2]])
+assert len(faces) == 12 and all(len(v) == 5 for v in faces.values())
+W = Z0; e2s = set()
+for T in CONES:
+    sf = tuple(Z0 for _ in range(3))
+    for V_ in faces[T[0]]: sf = tuple(add(x, y) for x, y in zip(sf, V_))
+    d = vd(sf, vx(T[1], T[2])); W = add(W, d if sgn(d) > 0 else (-d[0], -d[1]))
+    dv = tuple(sub(x, y) for x, y in zip(T[1], T[2])); e2s.add(vd(dv, dv))
+assert len(e2s) == 1; e2 = e2s.pop(); e6 = mul(mul(e2, e2), e2); k = mul((8, 14), (8, 14)); lhs = mul(W, W); lhs = (16 * lhs[0], 16 * lhs[1]); rhs = mul(k, e6); rhs = (900 * rhs[0], 900 * rhs[1])
+okvol = lhs == rhs
+print('fan volume of the dodecahedron: 30 V = %s (a + b phi), edge^2 = %s; V = (15 + 7 sqrt5)/4 edge^3 exactly: %s' % (W, e2, okvol))
+# ---- numerical side on the long data ----
+LONG = json.load(open(sys.argv[4])); NM = len(LONG) - 1
+PH = list(range(2 * NM + 10))
+for p in range(2, len(PH)):
+    if PH[p] == p:
+        for k in range(p, len(PH), p): PH[k] -= PH[k] // p
+def Psi(n): return sum(PH[m] for m in range(2, n + 2)) + sum(PH[m] for m in range(n + 2, 2 * n + 4) if m % 2)
+print('exact check on 1..%d: X(n)^2 <= 1296 n^3 (X <= 36 n^(3/2)): %s; smallest integer c with X(n)^2 <= c^2 n^3: %d' % (NM, all(LONG[n]['X'] ** 2 <= 1296 * n ** 3 for n in range(1, NM + 1)), min(c for c in range(1, 100) if all(LONG[n]['X'] ** 2 <= c * c * n ** 3 for n in range(1, NM + 1)))))
+print('  for n >= 10: smallest c:', min(c for c in range(1, 100) if all(LONG[n]['X'] ** 2 <= c * c * n ** 3 for n in range(10, NM + 1))), '; for n >= 100:', min(c for c in range(1, 100) if all(LONG[n]['X'] ** 2 <= c * c * n ** 3 for n in range(100, NM + 1))))
+print('exact check on 1..%d: F(n) = 12 Psi(n) + 216 n^2 + 258 n + 129 + 3 (-1)^n - 120 [3 | n] and 0 <= F(n) - a(n) = X(n): %s' % (NM, all(LONG[n]['F'] == 12 * Psi(n) + 216 * n * n + 258 * n + 129 + 3 * (-1) ** n - 120 * (n % 3 == 0) and LONG[n]['F'] - LONG[n]['a'] == LONG[n]['X'] >= 0 for n in range(1, NM + 1))))
+print('largest X(n)^2 / n^3 on 100..%d: at n = %d' % (NM, max(range(100, NM + 1), key=lambda n: LONG[n]['X'] ** 2 / n ** 3 if False else __import__('fractions').Fraction(LONG[n]['X'] ** 2, n ** 3))))
+cox = {r['n']: r for r in json.load(open('r4cox.json'))}
+print('interior primitive triples per cone I(n): |2 I(n) - 9 n^2| <= 3 n + 2 on 0..%d: %s; I(n) = (9n^2 - 3n + 2)/2 for n >= 1: %s' % (NM, all(abs(2 * cox[n]['parts'][0] - 9 * n * n) <= 3 * n + 2 for n in range(NM + 1)), all(2 * cox[n]['parts'][0] == 9 * n * n - 3 * n + 2 for n in range(1, NM + 1))))
+# axis cone ratios: number of different (alpha : beta) over the node triples of a shell = Psi(n) + 2
+okr = True
+for n in range(0, 61):
+    S = set()
+    for t in triples(n):
+        if t[0] or t[1]: g = math.gcd(t[0], t[1]); S.add((t[0] // g, t[1] // g))
+    okr &= len(S) == Psi(n) + 2
+print('ratios (alpha : beta) of the node triples of shell n number Psi(n) + 2, shells 0..60:', okr)
+okall = SET['gcd'] == SET['cubic'] == SET['wpar'] and SET['plane'] <= SET['gcd'] and okneg and okdetL and oks and okc and okr and okvol and qzero == 0
+print('FINAL ok' if okall else 'FINAL CHECK')
+```
+
+#### r5a.py
+```python
+# Round 5 (A), DICTO's full-solid view: Acum(n) = distinct angles of shells 0..n together.
+# 1. Fc(n): the count of the full solid before merging, as a closed form in totient-type sums over a bounded level (no divisors);
+#    checked against the cumulative ray count of round 3 (dodecahedron) and against Acum of the icosahedron and the cube.
+# 2. Rank test in a basis that contains these closed forms: is the dodecahedron's Acum (equivalently Xc) in its span?
+# 3. The golden (linear) links of the full solid, counted from the five maps of round 3 up to shell NM, and their leading
+#    constant from exact volumes of the regions in triple coordinates.
+# Exact integers and fractions only.   Usage: r5a.py r3cum_0_80.json r3cum_ctl.json NM
+import sys, json, math, itertools
+from fractions import Fraction as Fr
+import numpy as np
+DOD = json.load(open(sys.argv[1])); CTL = json.load(open(sys.argv[2])); NM = int(sys.argv[3]); N0 = len(DOD) - 1
+LIM = 4 * max(NM, 100) + 20
+PH = list(range(LIM)); J2 = [m * m for m in range(LIM)]
+for p in range(2, LIM):
+    if PH[p] == p:
+        for k in range(p, LIM, p): PH[k] -= PH[k] // p; J2[k] -= J2[k] // (p * p)
+J2[0] = 0; PH[0] = 0
+def q4(m): return sum(1 for r in range(1, (m + 3) // 4) if 4 * r < m and math.gcd(r, m) == 1)
+Q4 = [q4(m) if m % 2 and m <= 4 * 100 + 9 else 0 for m in range(LIM)]
+def S(f, lo, hi, odd=False): return sum(f[m] for m in range(max(lo, 0), hi + 1) if (m % 2 or not odd))
+def Psi(n): return S(PH, 2, n + 1) + S(PH, n + 2, 2 * n + 3, True)
+def P3(s): return (J2[s] - 3 * PH[s] + 2 * (s == 1)) // 2                  # primitive triples, all entries positive, level s
+def P3odd(s): return (J2[s] - (s == 1)) // 8 if s % 2 else 0               # of these: all three entries odd (s odd)
+def I3c(n): return sum(P3(s) for s in range(1, n + 3)) + sum(P3(s) - P3odd(s) for s in range(n + 3, 2 * n + 4) if s % 2)
+def bc(n):                                                                 # reduced (p, q), triple (p, q, q), in the full solid
+    return sum(PH[s] // 2 for s in range(3, n + 3)) + sum(Q4[s] for s in range(n + 3, 2 * n + 4) if s % 2)
+def i3(n): return (9 * n * n - 3 * n + 2) // 2
+def i2(n): return 6 * n + 1 - 2 * (n % 3 == 0)
+def b1(n): return (5 * n - 1) // 2
+def Rc(n): return 48 * I3c(n) + 66 * Psi(n) + 18 - 3 * (2 * Psi(n) + 4 * bc(n) + 2 + 2 * (n >= 1))
+def Fc(n): return 12 * Psi(n) + 6 + Rc(n)
+# brute-force check of P3, P3odd, I3c, bc on small cases (definition against formula)
+def kind(t):
+    odd = [x for x in t if x % 2]; ev = [x for x in t if x % 2 == 0]
+    return (all(x > 0 for x in t), len(odd) == 1 and sum(ev) > 0)
+def incum(t, n):
+    s = sum(t); pos, one = kind(t); return s <= n + 1 or (pos and s == n + 2) or (one and s <= 2 * n + 3)
+okb = True
+for n in range(0, 13):
+    c3 = c2 = 0
+    for a in range(1, 2 * n + 4):
+        for b in range(1, 2 * n + 4 - a):
+            for c in range(1, 2 * n + 4 - a - b):
+                if math.gcd(math.gcd(a, b), c) == 1 and incum((a, b, c), n): c3 += 1
+    for p in range(1, 2 * n + 4):
+        for q in range(1, n + 3):
+            if p + 2 * q <= 2 * n + 3 and math.gcd(p, q) == 1 and incum((p, q, q), n): c2 += 1
+    okb &= c3 == I3c(n) and c2 == bc(n)
+print('I3c(n) and bc(n): formula = count from the bounded-level rule, shells 0..12:', okb)
+ok1 = all(DOD[n]['rays_cum'] == Rc(n) for n in range(N0 + 1))
+print('dodecahedron: rays of the full solid outside the axis cones and mirror planes = 48 I3c(n) + 66 Psi(n) + 18 - 3 (2 Psi(n) + 4 bc(n) + 2 + 2[n >= 1]) at shells 0..%d: %s' % (N0, ok1))
+XcF = [Fc(n) - DOD[n]['Acum'] for n in range(N0 + 1)]
+print('dodecahedron: Fc(n) - Acum(n) (all merges of the full solid), n = 0..%d:' % N0, XcF)
+print('  of these, rays of the 48 cones that fall in classes of the axis cones (Fc - Acum - Xc of round 3):', [XcF[n] - DOD[n]['Xc'] for n in range(N0 + 1)])
+# ---- icosahedron: Acum - a = c1 (I3c - i3) + c2 (Psi - i2) + c3 (bc - b) + c4, constants from four shells, checked on the rest ----
+ICO = CTL['icosahedron']; NI = len(ICO) - 1
+def rowv(n): return [Fr(I3c(n) - i3(n)), Fr(Psi(n) - i2(n)), Fr(bc(n) - b1(n)), Fr(1)]
+def solve(M, B):
+    n = len(M); M = [r[:] + [b] for r, b in zip(M, B)]
+    for i in range(n):
+        p = next((r for r in range(i, n) if M[r][i] != 0), None)
+        if p is None: return None
+        M[i], M[p] = M[p], M[i]; M[i] = [x / M[i][i] for x in M[i]]
+        for r in range(n):
+            if r != i and M[r][i] != 0: M[r] = [x - M[r][i] * y for x, y in zip(M[r], M[i])]
+    return [M[i][n] for i in range(n)]
+co = None
+for base in itertools.combinations(range(3, 12), 4):
+    co = solve([rowv(n) for n in base], [Fr(ICO[n]['Acum'] - ICO[n]['a']) for n in base])
+    if co is not None: break
+oki = co is not None and all(sum(c * v for c, v in zip(co, rowv(n))) == ICO[n]['Acum'] - ICO[n]['a'] for n in range(1, NI + 1))
+print('icosahedron: Acum(n) - a(n) = c1 (I3c - i3) + c2 (Psi - i2) + c3 (bc - b) + c4 with (c1, c2, c3, c4) =', [str(c) for c in co] if co else None, 'from shells', base, '; holds at all shells 1..%d: %s' % (NI, oki))
+CUB = CTL['cube']; NC = len(CUB) - 1
+def fC(n): return 6 * (1 + S(PH, 2, 2 * n + 3) + 2 * S(Q4, 2 * n + 5, 4 * n + 5, True))
+okc = all(CUB[n]['Acum'] == fC(n) == CUB[n]['a'] for n in range(NC + 1))
+print('cube: Acum(n) = a(n) = 6 (1 + Sum phi[2..2n+3] + 2 Sum q4[odd m, 2n+5..4n+5]) at shells 0..%d: %s' % (NC, okc))
+# ---- golden links of the full solid from the five maps (shells 0..NM) ----
+def nmin(a, b, c):
+    s = a + b + c; pos = (a > 0) & (b > 0) & (c > 0); nodd = (a % 2) + (b % 2) + (c % 2)
+    one = (nodd == 1) & (np.where(a % 2 == 0, a, 0) + np.where(b % 2 == 0, b, 0) + np.where(c % 2 == 0, c, 0) > 0)
+    m = s - 1; m = np.where(pos, s - 2, m); m = np.where(one, np.minimum(m, (s - 2) // 2), m); return np.maximum(m, 0)
+MAPS = {'A': (3, lambda a, b, c: (3 * a + 10 * c, 3 * b - 3 * c, 3 * b - 2 * c)), 'B': (3, lambda a, b, c: (4 * a + 10 * c, a + 3 * b - 2 * c, 3 * b - 3 * c)),
+        'C': ('ac', lambda a, b, c: (a, c, c)), 'D': ('bc', lambda a, b, c: (10 * c, 3 * b - 3 * c, 3 * b - 2 * c)), 'E': ('ac', lambda a, b, c: (4 * a, a + 3 * c, 3 * c))}
+HIST = {k: np.zeros(NM + 1, dtype=np.int64) for k in MAPS}
+for d in range(2, 2 * NM + 4):
+    if d > NM + 2 and d % 2 == 0: continue
+    for name, (src, f) in MAPS.items():
+        if src == 3:
+            if d < 3: continue
+            aa = np.repeat(np.arange(1, d - 1, dtype=np.int64), np.arange(d - 2, 0, -1)); idx = np.arange(len(aa), dtype=np.int64)
+            st = np.cumsum(np.concatenate([[0], np.arange(d - 2, 0, -1)]))[:-1]; bb = idx - st[aa - 1] + 1; cc = d - aa - bb
+        elif src == 'ac': aa = np.arange(1, d, dtype=np.int64); bb = np.zeros_like(aa); cc = d - aa
+        else: bb = np.arange(1, d, dtype=np.int64); aa = np.zeros_like(bb); cc = d - bb
+        keep = np.gcd(np.gcd(aa, bb), cc) == 1
+        if name in 'ABD': keep &= bb > cc
+        aa, bb, cc = aa[keep], bb[keep], cc[keep]
+        if not len(aa): continue
+        m1 = nmin(aa, bb, cc); k2 = m1 <= NM; aa, bb, cc, m1 = aa[k2], bb[k2], cc[k2], m1[k2]
+        x, y, z = f(aa, bb, cc); g = np.gcd(np.gcd(x, y), z); assert (np.minimum(np.minimum(x, y), z) > 0).all()
+        m = np.maximum(m1, nmin(x // g, y // g, z // g)); m = m[m <= NM]
+        HIST[name] += np.bincount(m, minlength=NM + 1)
+CUMS = {k: np.cumsum(v) for k, v in HIST.items()}
+XL = [12 * (int(n >= 1) + sum(int(CUMS[k][n]) for k in MAPS)) for n in range(NM + 1)]
+print('golden links of the full solid, XcL(n) = 12 ([n >= 1] + A + B + C + D + E counted with the bound in place of the divisors), n = 0..%d:' % N0, XL[:N0 + 1])
+rest = [DOD[n]['Xc'] - XL[n] for n in range(N0 + 1)]
+print('Xc(n) - XcL(n) (merges of the full solid that are not golden links), n = 0..%d:' % N0, rest)
+print('  all >= 0:', all(r >= 0 for r in rest), '; all multiples of 12:', all(r % 12 == 0 for r in rest))
+# ---- exact volumes of the link regions (triple coordinates) ----
+def feas(cons, x): return all(sum(Fr(c) * xi for c, xi in zip(co_, x)) <= r for co_, r in cons)
+def vol3(cons):
+    cs = set()
+    for tri in itertools.combinations(cons, 3):
+        x = solve([[Fr(v) for v in t[0]] for t in tri], [Fr(t[1]) for t in tri])
+        if x is not None and feas(cons, x): cs.add(x[2])
+    cs = sorted(cs); V = Fr(0)
+    def area(c):
+        c2 = [((al, be), Fr(r) - ga * c) for (al, be, ga), r in cons]; bs = set()
+        for pr in itertools.combinations(c2, 2):
+            x = solve([[Fr(v) for v in t[0]] for t in pr], [t[1] for t in pr])
+            if x is not None and all(Fr(al) * x[0] + Fr(be) * x[1] <= r for (al, be), r in c2): bs.add(x[1])
+        bs = sorted(bs); A = Fr(0)
+        def width(b):
+            lo, hi = None, None
+            for (al, be), r in c2:
+                if al == 0:
+                    if Fr(be) * b > r: return Fr(0)
+                    continue
+                v = (r - Fr(be) * b) / al
+                if al > 0: hi = v if hi is None else min(hi, v)
+                else: lo = v if lo is None else max(lo, v)
+            return max(hi - lo, Fr(0))
+        for b0, b1_ in zip(bs, bs[1:]): A += (width(b0) + width(b1_)) / 2 * (b1_ - b0)
+        return A
+    for c0, c1 in zip(cs, cs[1:]): V += (area(c0) + 4 * area((c0 + c1) / 2) + area(c1)) / 6 * (c1 - c0)
+    return V
+base_c = [((-1, 0, 0), 0), ((0, -1, 1), 0), ((0, 0, -1), 0)]                 # a >= 0, b >= c, c >= 0
+print('control, volume of {a, c >= 0, b >= c, a + b + c <= 1}:', vol3(base_c + [((1, 1, 1), 1)]), '(expected 1/12)')
+LEVF = {'A': (3, 6, 5), 'B': (5, 6, 5)}; DETS = {'A': 9, 'B': 18}; CONST = {}
+for name in 'AB':
+    f = MAPS[name][1]; D = DETS[name]; W = {}; tot = 0
+    for r in itertools.product(range(36), repeat=3):
+        if all(x % 2 == 0 for x in r) or all(x % 3 == 0 for x in r): continue
+        tot += 1; v = f(*r); g = math.gcd(math.gcd(math.gcd(v[0], v[1]), v[2]), D)
+        one_t = sum(x % 2 for x in r) == 1; one_p = sum((x // g) % 2 for x in v) == 1
+        W[(one_t, g, one_p)] = W.get((one_t, g, one_p), 0) + 1
+    cst = Fr(0); cache = {}
+    for (one_t, g, one_p), w in sorted(W.items()):
+        L = 2 if one_t else 1; Y = g * (2 if one_p else 1)
+        if (L, Y) not in cache: cache[(L, Y)] = vol3(base_c + [((1, 1, 1), L), (LEVF[name], Y)])
+        cst += Fr(w, tot) * cache[(L, Y)]
+    CONST[name] = cst
+    print('map %s: residue classes mod 36 (one odd entry in t, content g, one odd entry in t\'): %s of %d; volumes by (level bound of t, g x level bound of t\'): %s; constant c_%s = %s' % (name, {k: v for k, v in sorted(W.items())}, tot, {k: str(v) for k, v in sorted(cache.items())}, name, cst))
+cL = 12 * (CONST['A'] + CONST['B']); kap = 32 - cL
+print('leading constants (times n^3 / zeta(3)): Fc: 32; golden links: 12 (c_A + c_B) =', cL, '; Fc - golden links:', kap)
+Z3 = Fr(1202056903159594285, 10 ** 18)                                         # zeta(3) to 18 places (a rational stand-in, for the ratios only)
+def pm(x): x = Fr(x); return '%d.%04d' % (x.numerator * 10000 // x.denominator // 10000, x.numerator * 10000 // x.denominator % 10000)
+for n in (10, 20, 40, 80, 160, 320):
+    if n > NM: continue
+    line = 'n = %3d: Fc(n) zeta(3)/(32 n^3) = %s; XcL(n) zeta(3)/(cL n^3) = %s; A-part %s; B-part %s' % (n, pm(Fc(n) * Z3 / (32 * n ** 3)), pm(XL[n] * Z3 / (cL * n ** 3)), pm(12 * int(CUMS['A'][n]) * Z3 / (12 * CONST['A'] * n ** 3)), pm(12 * int(CUMS['B'][n]) * Z3 / (12 * CONST['B'] * n ** 3)))
+    if n <= N0: line += '; Acum(n) zeta(3)/(kappa n^3) = %s; Xc(n) - XcL(n) = %d = %s n^2' % (pm(DOD[n]['Acum'] * Z3 / (kap * n ** 3)), rest[n], pm(Fr(rest[n], n * n)))
+    print(line)
+print('Fc(n), n = 0..20:', [Fc(n) for n in range(21)]); print('Fc(n) - XcL(n) at n = 80, 160, 320:', [Fc(n) - XL[n] for n in (80, 160, 320) if n <= NM])
+# ---- rank test ----
+NS = list(range(1, N0 + 1))
+def col(f): return [Fr(f(n)) for n in NS]
+BAS = []
+for r in range(6):
+    BAS.append(('1[n=%d mod 6]' % r, col(lambda n, r=r: n % 6 == r))); BAS.append(('n[n=%d mod 6]' % r, col(lambda n, r=r: n * (n % 6 == r))))
+BAS += [('n^2', col(lambda n: n * n)), ('n^3', col(lambda n: n ** 3)), ('(-1)^n n^2', col(lambda n: (-1) ** n * n * n))]
+for nm_, f in (('phi', PH), ('J2', J2)):
+    for bd, g in (('n', lambda n: n), ('n+1', lambda n: n + 1), ('n+2', lambda n: n + 2), ('2n+3', lambda n: 2 * n + 3)):
+        BAS.append(('Sum %s[m <= %s]' % (nm_, bd), col(lambda n, f=f, g=g: S(f, 1, g(n)))))
+for nm_, f in (('phi', PH), ('J2', J2), ('q4', Q4)):
+    for bd, g in (('n', lambda n: n), ('n+1', lambda n: n + 1), ('n+2', lambda n: n + 2), ('2n+1', lambda n: 2 * n + 1), ('2n+3', lambda n: 2 * n + 3), ('4n+5', lambda n: 4 * n + 5)):
+        if nm_ != 'q4' and bd == '4n+5': continue
+        BAS.append(('Sum %s[odd m <= %s]' % (nm_, bd), col(lambda n, f=f, g=g: S(f, 1, g(n), True))))
+def reduce_basis(cols):
+    rows = []                                                            # echelon form: list of (pivot index, vector)
+    for v in cols:
+        v = v[:]
+        for p, w in rows:
+            if v[p] != 0: fac = v[p]; v = [x - fac * y for x, y in zip(v, w)]
+        p = next((i for i, x in enumerate(v) if x != 0), None)
+        if p is not None: v = [x / v[p] for x in v]; rows.append((p, v))
+    return rows
+ECH = reduce_basis([c for _, c in BAS])
+def inspan(vec):
+    v = [Fr(x) for x in vec]
+    for p, w in ECH:
+        if v[p] != 0: fac = v[p]; v = [x - fac * y for x, y in zip(v, w)]
+    return all(x == 0 for x in v)
+print('rank test: %d basis functions (period-6 terms of degree <= 1, n^2, n^3, (-1)^n n^2, sums of phi and J_2 over m <= n, n+1, n+2, 2n+3, sums of phi, J_2 and q4 over odd m <= n, n+1, n+2, 2n+1, 2n+3 and of q4 to 4n+5), rank %d, on shells 1..%d' % (len(BAS), len(ECH), N0))
+Xd = json.load(open(sys.argv[4])) if len(sys.argv) > 4 else None
+TESTS = [('dodecahedron Fc (closed form; must be in)', [Fc(n) for n in NS]), ('icosahedron Acum (must be in)', [ICO[n]['Acum'] for n in NS]), ('cube Acum (must be in)', [CUB[n]['Acum'] for n in NS]),
+         ('icosahedron a (must be in)', [ICO[n]['a'] for n in NS]),
+         ('dodecahedron Acum', [DOD[n]['Acum'] for n in NS]), ('dodecahedron Fc - Acum', [XcF[n] for n in NS]), ('dodecahedron Xc', [DOD[n]['Xc'] for n in NS]),
+         ('dodecahedron golden links XcL', [XL[n] for n in NS]), ('dodecahedron Xc - XcL', [rest[n] for n in NS]), ('dodecahedron a', [DOD[n]['a'] for n in NS])]
+if Xd: TESTS.append(('control: icosahedron Acum + X(n) of the dodecahedron (must be out)', [ICO[n]['Acum'] + Xd[n]['X'] for n in NS]))
+TESTS.append(('control: icosahedron Acum + n phi(n) (must be out)', [ICO[n]['Acum'] + n * PH[n] for n in NS]))
+RES = {}
+for name, v in TESTS: RES[name] = inspan(v); print('  in the span:', name, '->', RES[name])
+good = okb and ok1 and oki and okc and all(RES[k] for k in RES if 'must be in' in k) and not any(RES[k] for k in RES if 'must be out' in k)
+print('FINAL ok' if good else 'FINAL CHECK')
+```
+
+#### r5c.py
+```python
+# Round 5 (C), DICTO's Coxeter contrast: icosahedron against dodecahedron, same program for both, by the study's own exact
+# geometry (whole_shells.py, read up to its modes). For every ordered pair (j, i) of cones that do not hold the axis:
+#   the multiplier u(t) and the partner t'(t) with z_i(t') = u(t) z_j(t);
+#   linear pair (u constant: the two cones have the same normal class nu in P^1(Q(sqrt5))) or quadratic pair;
+#   the angle sectors of the two cones about the axis, in space and in the conjugate picture (sqrt5 -> -sqrt5);
+#   property (S): some combination x B0 + y B1 of the two rational matrices of the pair (B = B0 + sqrt5 B1,
+#   B[r][c] = det(A, corner r of j, corner c of i)) has no negative entry and is not zero. A merge needs t^T B0 t' = 0 and
+#   t^T B1 t' = 0 with t, t' >= 0, so under (S) no merge has t and t' both inside their cones;
+#   exact sampling of all triples t of level LEV: does the partner fall in cone i with u > 0 (a merge)?
+# Run in the study's scripts folder.   Usage: r5c.py LEV name ...
+import sys, math, itertools, collections
+from fractions import Fraction as Fr
+_args = sys.argv[:]; sys.argv = ['whole_shells.py', 'none']
+exec(open('whole_shells.py').read().split("if mode == 'check':")[0])
+LEV = int(_args[1].split(',')[0]); LEV2 = [int(x) for x in _args[1].split(',')[1:]]
+def conj(x): return (x[0], -x[1])
+def s5(x): return (5 * x[1], x[0])
+def flat(z): return [Fr(z[0][0]), Fr(z[0][1]), Fr(z[1][0]), Fr(z[1][1])]
+def det3(M): return (M[0][0] * (M[1][1] * M[2][2] - M[1][2] * M[2][1]) - M[0][1] * (M[1][0] * M[2][2] - M[1][2] * M[2][0]) + M[0][2] * (M[1][0] * M[2][1] - M[1][1] * M[2][0]))
+def wedge(z1, z2): return qsub(qmul(z1[0], z2[1]), qmul(z1[1], z2[0]))
+def dot2(z1, z2): return qadd(qmul(z1[0], z2[0]), qmul(z1[1], z2[1]))
+def sector(ZPR, cj):                       # extreme rays (a, b), a -> b anticlockwise, of the plane cone of three vectors; None = whole plane
+    sg = (lambda x: qsign(conj(x))) if cj else qsign
+    for a, b in itertools.permutations(range(3), 2):
+        c = 3 - a - b
+        if sg(wedge(ZPR[a], ZPR[b])) > 0 and sg(wedge(ZPR[a], ZPR[c])) >= 0 and sg(wedge(ZPR[c], ZPR[b])) >= 0: return (ZPR[a], ZPR[b])
+    return None
+def meet(S1, S2, cj, flip=False):        # do the open sectors meet (S2 turned by 180 degrees if flip)?
+    if S1 is None or S2 is None: return True
+    sg = (lambda x: qsign(conj(x))) if cj else qsign
+    a1, b1 = S1; a2, b2 = S2
+    if flip: a2, b2 = tuple(qsub((0, 0), x) for x in a2), tuple(qsub((0, 0), x) for x in b2)
+    def inside(x, a, b): return sg(wedge(a, x)) > 0 and sg(wedge(x, b)) > 0
+    return inside(a2, a1, b1) or inside(a1, a2, b2) or (sg(wedge(a1, a2)) == 0 and sg(dot2(a1, a2)) > 0)
+TRI = [(a, b, LEV - a - b) for a in range(LEV + 1) for b in range(LEV + 1 - a)]
+allok = True
+for nm in _args[2:]:
+    body, scale, A = setup(nm); AA = vdot(A, A); best = None
+    for T in body:
+        for o in OFFS:
+            X = comb(T, o); xa = vdot(X, A); dd = qsub(qmul(AA, vdot(X, X)), qmul(xa, xa))
+            if qsign(dd) == 0: continue
+            if best is None or qsign(qsub(dd, best[0])) < 0 or (qsign(qsub(dd, best[0])) == 0 and qsign(qsub(xa, best[1])) > 0): best = (dd, xa, X)
+    N0 = best[2]; w = vsub(vsc(AA, N0), vsc(vdot(N0, A), A)); mv = vcross(A, w)
+    ZPR = [[(vdot(X, w), vdot(X, mv)) for X in T] for T in body]
+    def zero(z): return z[0] == (0, 0) and z[1] == (0, 0)
+    # axis cones: the axis lies in the closed cone or its opposite (A = sum c_k G_k with all c_k of one sign)
+    MID = []
+    for j, T in enumerate(body):
+        d = vdot(T[0], vcross(T[1], T[2])); cs = [vdot(A, vcross(T[1], T[2])), vdot(T[0], vcross(A, T[2])), vdot(T[0], vcross(T[1], A))]
+        sgset = {qsign(c) * qsign(d) for c in cs} - {0}
+        if len(sgset) == 2: MID.append(j)
+    FL = {j: [flat(z) for z in ZPR[j]] for j in MID}; FL5 = {j: [flat((s5(z[0]), s5(z[1]))) for z in ZPR[j]] for j in MID}
+    NV = {}; INV = {}; NU = {}
+    for j in MID:
+        M = FL[j]; n = [(-1) ** k * det3([[M[r][c] for c in range(4) if c != k] for r in range(3)]) for k in range(4)]
+        assert any(n) and all(sum(x * y for x, y in zip(n, M[r])) == 0 for r in range(3)); NV[j] = n
+        k = next(k for k in range(4) if n[k] != 0); cols = [c for c in range(4) if c != k]
+        Mt = [[M[r][c] for r in range(3)] for c in cols]; dd = det3(Mt)                 # 3x3 system: sum_r t'_r M[r][c] = y[c]
+        INV[j] = (cols, Mt, dd)
+        nu1, nu2 = (n[0], n[1] / 5), (n[2], n[3] / 5)                                   # n(z) = half trace of nu1 z1 + nu2 z2
+        if nu1 == (0, 0): NU[j] = 'inf'
+        else:
+            N_ = nu1[0] * nu1[0] - 5 * nu1[1] * nu1[1]; p = qmul(nu2, conj(nu1)); NU[j] = (p[0] / N_, p[1] / N_)
+    def partner(j, i, t):
+        zj = [sum(t[k] * FL[j][k][m] for k in range(3)) for m in range(4)]; zj5 = [sum(t[k] * FL5[j][k][m] for k in range(3)) for m in range(4)]
+        w1 = sum(x * y for x, y in zip(NV[i], zj)); w2 = sum(x * y for x, y in zip(NV[i], zj5))
+        if w1 == 0 and w2 == 0: return None
+        u = (w2, -w1); y = [w2 * a - w1 * b for a, b in zip(zj, zj5)]
+        cols, Mt, dd = INV[i]; yy = [y[c] for c in cols]; tp = []
+        for r in range(3):
+            Mr = [row[:] for row in Mt]
+            for q in range(3): Mr[q][r] = yy[q]
+            tp.append(det3(Mr) / dd)
+        k = next(c for c in range(4) if c not in cols); assert sum(tp[r] * FL[i][r][k] for r in range(3)) == y[k]
+        return u, tp
+    def propS(j, i):
+        Bm = [[vdot(A, vcross(body[j][r], body[i][c])) for c in range(3)] for r in range(3)]
+        B0 = [[Fr(Bm[r][c][0]) for c in range(3)] for r in range(3)]; B1 = [[Fr(Bm[r][c][1]) for c in range(3)] for r in range(3)]
+        best_ = None; cand = [(Fr(1), Fr(0)), (Fr(-1), Fr(0)), (Fr(0), Fr(1)), (Fr(0), Fr(-1))]
+        for r in range(3):
+            for c in range(3):
+                p, q = B0[r][c], B1[r][c]
+                if p or q: cand += [(-q, p), (q, -p)]
+        cand += [(x1 + x2, y1 + y2) for (x1, y1), (x2, y2) in itertools.combinations(cand, 2)]
+        for lam, mu in cand:
+            N = [lam * B0[a][b] + mu * B1[a][b] for a in range(3) for b in range(3)]
+            if min(N) >= 0 and max(N) > 0:
+                k = sum(1 for x in N if x > 0); best_ = k if best_ is None else max(best_, k)
+        return best_
+    cls = collections.Counter(NU.values())
+    SEC = {j: (sector(ZPR[j], False), sector(ZPR[j], True)) for j in MID}
+    TAB = collections.Counter(); SUM = collections.Counter(); AGAIN = []; carry = set(); nmerge = 0; nopen = 0
+    for j in MID:
+        for i in MID:
+            if i == j: continue
+            lin = NU[j] == NU[i]
+            ph = meet(SEC[j][0], SEC[i][0], False); cjm = meet(SEC[j][1], SEC[i][1], True) or meet(SEC[j][1], SEC[i][1], True, True)
+            got = 0; gopen = 0
+            for t in TRI:
+                r = partner(j, i, t)
+                if r is None: continue
+                u, tp = r; su = qsign(u)
+                if su == 0: continue
+                tp = [su * x for x in tp]
+                if min(tp) < 0 or not any(tp): continue
+                X = comb(body[j], t); num = [x.numerator * math.lcm(*[y.denominator for y in tp]) // x.denominator for x in tp]
+                Y = comb(body[i], tuple(num))
+                if all(c == (0, 0) for c in vcross(X, Y)): continue                    # the same ray (on a shared wall)
+                got += 1; gopen += min(t) > 0 and min(tp) > 0
+            nmerge += got; nopen += gopen
+            if got: carry.add((j, i))
+            pS = propS(j, i)
+            if ph and not pS and not gopen: AGAIN.append((j, i))
+            TAB[('linear' if lin else 'quadratic', 'sectors meet in space' if ph else 'sectors apart in space', 'conjugate sectors meet' if cjm else 'conjugate sectors apart', '(S) holds' if pS else '(S) fails', 'merges inside both cones' if gopen else ('merges on walls only' if got else 'no merge'))] += 1
+            SUM[('linear' if lin else 'quadratic', '(S) holds' if pS else '(S) fails', 'merges inside both cones' if gopen else 'none inside')] += 1
+    print('==', nm, ': cones', len(body), '; cones off the axis', len(MID), '; normal classes nu in P^1(Q(sqrt5)) among them:', len(cls), 'with sizes', sorted(cls.values()))
+    print('   ordered pairs', len(MID) * (len(MID) - 1), '; sampled triples of level', LEV, ':', len(TRI), '; merges found', nmerge, '(inside both cones:', nopen, '); pairs carrying a merge:', len(carry))
+    for k, v in sorted(TAB.items()): print('   ', v, k)
+    print('   summary:', dict(sorted(SUM.items())))
+    # second look at the pairs with sectors meeting in space, (S) failing and no merge inside both cones: finer levels
+    found2 = 0
+    for j, i in AGAIN:
+        hit = False
+        for L2 in LEV2:
+            for a in range(1, L2 - 1):
+                for b in range(1, L2 - a):
+                    t = (a, b, L2 - a - b)
+                    if math.gcd(math.gcd(a, b), t[2]) != 1: continue
+                    r = partner(j, i, t)
+                    if r is None: continue
+                    u, tp = r; su = qsign(u)
+                    if su and min(su * x for x in tp) > 0: hit = True; break
+                if hit: break
+            if hit: break
+        found2 += hit
+    print('   pairs with sectors meeting in space, (S) failing, and no merge inside both cones at level', LEV, ':', len(AGAIN), '; of these with such a merge at one of the levels', LEV2, ':', found2)
+    e1 = all(not (k[1] == '(S) holds' and k[2] == 'merges inside both cones') for k in SUM); e2 = all(not (k[1] == '(S) fails' and k[2] == 'none inside') for k in SUM)
+    print('   (S) holds => no merge inside both cones (proved; here checked):', e1, '; (S) fails => merges inside both cones found in the sample:', e2)
+    allok &= e1
+    sys.stdout.flush()
+print('FINAL ok' if allok else 'FINAL FAIL')
+```
