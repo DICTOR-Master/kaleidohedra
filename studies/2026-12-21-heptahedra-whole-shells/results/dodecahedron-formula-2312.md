@@ -5400,3 +5400,626 @@ print('(D) Iq(n), n = 1..%d, from the Hermitian forms (ordered links over the 10
 print('    round 7:', ref[1:NQ + 1]); print('    equal:', half == ref[1:NQ + 1], '; as ordered count equal:', mine == ref[1:NQ + 1], '; control without the level n+2: mismatches', sum(1 for a, b in zip(ctl, mine) if a != b), 'of', NQ)
 print('FINAL ok')
 ```
+
+## Round 11: patterns (DICTO)
+
+Idea credit: DICTO, 23 Dec 2026: "there would be some mathematical pattern within the bounds; there seemed to be correlations in early shells", and, deciding it, "huge patterns". This round looks for large-scale structure in X(n), X_lin(n), X_quad(n), Iq(n) and the three kinds of round 9, and follows the strongest pattern to its source. With Claude (Anthropic).
+
+### Result
+
+- **Data confirmed.** The study's original direct enumeration, run again independently, gives the same a(n) as round 4 for every shell 0..200 (no disagreement). Shells 201..320 are still the table of round 4 alone.
+- **The huge pattern: a second closed family, of order n.** Half of what was called the quadratic part is not quadratic. In 12 of the 48 middle cones the rays t = (a, b, a + 3b) (one plane through the cone) have the same angle as a class of an axis cone. Their number per cone is
+
+  L(n) = Σ over the even N among n, n+1, n+2 with N ≥ 6 of [ (N/2 − 1 − [4 | N])/2 − [4 | N]·c′(N/2) ],  c′(M) = #{1 ≤ b < M/2 : gcd(b, M) = 1, 3 ∤ b},
+
+  and each such ray adds exactly 1 to X(n). **Proved** (section 2), and equal to the count by definition at all shells 1..320. First terms L(1..30): 0, 0, 0, 1, 1, 1, 0, 2, 2, 3, 1, 4, 3, 5, 2, 6, 4, 7, 3, 8, 5, 8, 3, 9, 6, 10, 4, 11, 7, 11.
+- **The decomposition.** a(n) = F(n) − X_lin(n) − 12·L(n) − E(n), with E(n) = Iq(n) + R(n). **Exact on all terms** 1..320: E(n) ≥ 0 and R(n) ≥ 0. Over shells 241..320 the closed terms X_lin + 12L carry 78.0 % of X, Iq 18.7 %, R 3.3 %; the share of E falls from block to block (32.3 %, 28.8 %, 25.1 %, 22.0 %). Must-fail control: with L(n+1), L(n−1) or L at shuffled n in place of L(n), X_quad − Iq − 12L is negative at 135, 128 and 131 of the 320 shells; with L(n) at none.
+- **What the early correlations were.** The even/odd pattern (X_quad is larger at even n at 152 of 159 even shells) and the dependence on n mod 4, 6, 8, 12 come from L(n): the planes hold rays of level 2d only, present when 2d divides n, n+1 or n+2, and an even n has two even numbers among these three. X_quad − Iq correlates with 12·L at 0.989 (shuffled n: −0.056).
+- **The remainder is named, kind by kind** (section 3, exact on shells 1..130): rays on six conics that meet axis classes; wall rays against interior rays for quadratic pairs; one wall ray against an axis class (0 or 12); classes of three or more rays (a correction between −12 and 30).
+- **Size of the open part.** E(n) ≤ 2·T(n)², T(n) = τ(n) + τ(n+1) + τ(n+2) + τ(2n+1) + τ(2n+3): **exact on all terms** 1..320, not proved; the largest quotient per block of 80 shells still creeps up (1.54, 1.75, 1.71, 1.99), so the constant 2 is not claimed beyond 320. E follows T² (correlation 0.925) far better than n (0.685): a **statistical tendency**. The record shells of E are 48, 70, 84, 94, 110, 112, 126, 143, 160, 180, 208, 238, 240, 286, shells where the five numbers have many divisors together (T from 27 to 40).
+- **No closed formula for a(n), and no impossibility theorem.** The open part is E alone. Not proved: any bound for E better than O(n^(3/2+ε)); the obstacle is stated in section 5.
+
+### 1. What was looked at (r11a.py, r11b.py)
+
+All tables are exact integers; the statistics over them are decimals and give sizes only.
+
+1. **Residue classes** (m = 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 30, 60, 120). No class of X, X_lin, X_quad or Iq is zero, constant, or a multiple of a number larger than the overall gcd (12 for X, X_lin, X_quad; 6 for Iq): **exact on all terms**. The share of the variance of S(n)/n explained by n mod m is real for the even moduli only: X_quad 0.25 at m = 2 (shuffled n: 0.00), 0.30 at m = 8 (0.02); X_quad − Iq 0.41 at m = 2 (0.00); nothing at m = 3, 5, 15 (0.00 to 0.02, the level of the shuffled control). For m = 60, 120 the true and shuffled figures agree (too few shells per class).
+2. **Divisor correlation.** S(n)/n against τ of each of the five numbers: weak (|r| ≤ 0.41), negative for n+1. A regression of S(n) on n·[k | one of the five numbers], k ≤ 12, fitted on the independently confirmed shells and predicted on the rest, leaves 42 % of X unexplained, 55 % of X_quad, more than 100 % of Iq and of each of the three kinds, but only 6.4 % of X_quad − Iq (shuffled n: 105 %). That one line is what led to L(n).
+3. **Self-similarity.** X(kn)/X(n) has means 1.92, 2.31, 3.02, 3.02 for k = 2, 3, 4, 5 with spreads 0.54 to 0.79: no scaling law, and no multiplicative one (k = 4 and 5 give the same mean; the mean follows the parity of kn, not k).
+4. **Quotient laws.** X ≤ 66n on 1..320 and 8n ≤ X ≤ 40n for 81 ≤ n ≤ 320: exact on all terms. Iq/(product of the five τ) is not bounded in a stable way (block maxima 1.27, 1.50, 1.76, 1.45). The shares of the three kinds inside Iq stay fixed after the first block: split 55.2, 56.3, 57.2, 57.0 %; norm-form 37.9, 34.3, 33.4, 33.8 %; ℚ(√173) 6.9, 9.5, 9.4, 9.2 % (blocks of 80 shells): a statistical tendency. Iq by kind was rebuilt per shell from the three kernels and its sum equals round 7's Iq at every shell 1..320.
+
+### 2. The plane family L(n): statement and proof
+
+**Setting.** For a middle cone j and an axis cone k with corners (±A, C′, B′), z(±A) = 0 and z(C′), z(B′) are independent over K, so z_j(t) = U(t)·z(C′) + V(t)·z(B′) with U, V linear forms in t with coefficients in K (computed exactly, r11e.py). By step 3 of the proof sketch of round 1 the classes of the axis cone are the reduced pairs (p : q). So t has the angle of the axis class (p : q) iff U(t) : V(t) = p : q with U(t), V(t) > 0. Writing U = u0 + u1φ, V = v0 + v1φ, the quotient U/V is rational iff Q(t) = u0·v1 − u1·v0 = 0: one quadratic form per pair (j, k).
+
+**Computed (r11e.py, exact).** Among the pairs (j, k) that hold such rays, Q is a product of two planes for cone types 3 and 8 (6 cones each), and an irreducible conic for types 1, 10 (one conic each) and 4, 7 (two conics each). For type 8: Q = −b·(a + 3b − c), and on the plane c = a + 3b: p : q = (3c − 4b) : b = (3a + 5b) : b. Type 3 is the mirror image (b and c exchanged). The factor b = 0 is a wall.
+
+**Theorem 11.1.** In each of the 12 cones of types 3 and 8, the rays inside the cone that share their angle with an axis class and lie on the plane are t = (a, b, a + 3b) (type 8), a, b ≥ 1, gcd(a, b) = 1. With d = a + 2b: t is present at shell n iff 2d divides n, n+1 or n+2; its axis class is (3a + 5b, b)/gcd(3, b), of level m = 3d/gcd(3, b), present iff m ≤ n + 1 or m is odd and m ≤ 2n + 3. The number of such rays with both present is L(n) above, and X(n) contains 12·L(n).
+
+Proof. (i) t is primitive iff gcd(a, b) = 1, and its level is 2a + 4b = 2d. The parities of (a, b, a + 3b) are (1,0,1), (0,1,1) or (1,1,0): never exactly one odd entry, so by the presence rule t is present iff 2d | n, n+1 or n+2. (ii) gcd(3a + 5b, b) = gcd(3a, b) = gcd(3, b), so the reduced pair has level m = (3a + 6b)/gcd(3, b); its presence is round 1's rule for axis classes. (iii) Count. 2d | N with N ∈ {n, n+1, n+2} gives d ≤ (n+2)/2. If d is odd then m ≤ 3d ≤ 2n + 3 and m is odd: present. If d is even and 3 | b then m = d ≤ n + 1: present. If d is even and 3 ∤ b then m = 3d is even and the condition is 3d ≤ n + 1; with d = N/(2e) this fails for e = 1 (3N/2 > n + 1) and holds for e ≥ 2 (3N/4 ≤ n + 1 for N ≤ n + 2, n ≥ 2). The pairs with a + 2b = d, gcd(a, b) = 1 are the b < d/2 prime to d: φ(d)/2 of them for d ≥ 3, none for d = 1, 2. Two different N give different d (2d | n and 2d | n + 2 force d = 1). Summing φ(d)/2 over the divisors d ≥ 3 of M = N/2 gives (M − 1 − [M even])/2, and for M even the term d = M loses its c′(M) pairs with 3 ∤ b. (iv) Each such ray is outside the axis cones, and its class holds an axis class, so it adds exactly 1 to the excess (section 3, the counting rule), whatever else the class holds. The 12 cones are the images of one under the symmetries that fix the axis. ∎
+
+Checked: the closed form equals the count by definition at n = 1..320, and the rays found by the direct class count at shells 1..40 in cones of types 3 and 8 are exactly these (r11c.py, listing).
+
+Size: for n odd, 12·L(n) = 3n − 3 when (n+1)/2 is odd, and 3n − 9 − 12·c′((n+1)/2) when it is even; for n even the two terms N = n, n + 2 give 6n − 12 − 12·c′(M) for the one M among n/2, n/2 + 1 that is even. So 12·L(n) is of order n at every shell, with a totient-type term c′.
+
+### 3. The classes behind X(n), by kind (r11c.py)
+
+Counting rule, **exact on shells 1..130**: X(n) = Σ over the angle classes outside the six mirror-plane classes of (number of distinct rays outside the axis cones − 1 + [the class meets an axis cone]). A ray on a wall or a corner is one ray; a ray on a wall of an axis cone belongs to the axis class. Kinds: I inside a middle cone, W on a wall, V a corner ray, X an axis class. Sums over shells 1..130:
+
+| kind | sum | what it is |
+|---|---|---|
+| II | 142,788 | two interior rays: maps A, B of round 3 and the links Iq |
+| IW | 50,064 | wall ray and interior ray: maps C, D, E of round 3 (41,292) and quadratic pairs (8,772) |
+| I+X | 37,620 | interior ray and axis class: the planes, 12·L (31,368), and six conics (6,252) |
+| VW | 1,560 | 12 at every shell (the 1 in X_lin) |
+| W+X | 696 | 0 or 12: one wall ray (1, 3), only at n ≡ 0, 3 mod 4, n ≥ 7 |
+| three or more | 1,524 | classes II+X, III, IIW, IW+X |
+
+R(n) = [I+X − 12L] + [W+X] + [IW − 12(C + D + E)] + [II + (three or more) − 12(A + B) − Iq] at every shell 1..130, the last bracket between −12 and 30.
+
+The six conics (type 1: ab − 2ac + bc − 3c² = 0; type 4: 2ab − 3ac + 2b² − 3c² = 0 and −ab + ac − 3b² + 2c² = 0; types 10 and 7 their mirror images) carry rays whose levels are values of a binary quadratic form: for type 1 the levels seen are the squares 9, 16, 25, 36, 49, 81 with 1, 1, 2, 1, 3, 3 rays, that is φ(w)/2 rays of level w² (observed at levels ≤ 81, not proved). The wall rays against interior rays for a quadratic pair are also one-parameter families (a reduced pair on the wall, the partner's level a binary quadratic form of it). Both kinds are of the type "divisors d of one of the five numbers that a fixed binary form represents": closable family by family in the way family C was, finite work that this round has not done.
+
+### 4. Iq and the three kinds
+
+Iq(n) per shell grows more slowly than n: block means of Iq(n)/n are 7.87, 5.61, 4.32, 3.51, and Iq(n)/T(n)² has block means 0.65, 0.98, 1.08, 1.14. Split, norm-form and ℚ(√173) pairs keep their shares (section 1, item 4), and each of the three, taken alone, is as irregular as Iq: the regression of item 2 explains none of them out of sample. No kind is zero or constant on a residue class.
+
+### 5. What follows, and what does not
+
+- **Proved.** Theorem 11.1: 12·L(n) is a closed term of X(n) of order n. With round 3: X_lin(n) + 12·L(n) is closed.
+- **Exact on all terms, not proved.** E(n) = X(n) − X_lin(n) − 12·L(n) ≥ 0 and R(n) ≥ 0 (1..320); E(n) ≤ 2·T(n)² (1..320). The inequality E ≥ 0 is not automatic: a class of three or more rays is counted once too often by the links, and only the data show that the other kinds outweigh it.
+- **Conjecture (exact statement).** E(n) = O(n^ε) for every ε > 0; in particular a(n) = F(n) − X_lin(n) − 12·L(n) + O(n^ε). The data fit E ≈ T(n)² in size; a fixed constant is not supported (the block maxima of E/T² rise).
+- **Obstacle to a proof of any bound below n^(3/2+ε) for E.** For the conic and wall kinds the content g is bounded and a bound O(n^ε) per family follows from the number of representations by a binary form, once each family is written out. For Iq it does not: the partner's level is |q(t)|/g(t) with t in a two-parameter family and g(t) unbounded (round 10: g = k·content(u(t)·π(t))), and a bound needs the number of t of level s whose two linear forms in ℤ[φ] share a divisor of norm about s²/s′, uniformly in s and s′. That counting lemma is the missing step.
+- **The impossibility step of round 9.** It needs Σ_{n ≤ N} X(n) in residue classes with error below N². The closed part X_lin + 12L has such mean values (divisor and totient sums). What is missing is exactly Σ_{n ≤ N} E(n) = o(N²). The data agree (the block means of E(n)/n fall: 11.51, 6.86, 5.16, 4.13 per block of 80 shells) and the conjecture above would give it, but it is not proved, so the impossibility theorem for the totient kind stays open with this one named lemma.
+
+### Not settled
+
+1. A formula or a proved bound for Iq(n) (obstacle: the counting lemma of section 5).
+2. The six conics and the wall families of the quadratic pairs written as divisor sums (finite work, families named in section 3; not done).
+3. The counting rule of section 3 and R ≥ 0 beyond the shells checked (130 and 320).
+4. Shells 201..320 by the independent count (running; 0..200 confirmed).
+
+### Check output of round 11
+
+r11g.py (decomposition, controls, kinds):
+
+```
+independent direct count: a(n) confirmed for n = 0..200; disagreements: []
+1. a(n) = F(n) - X_lin(n) - 12 L(n) - E(n), E = Iq + R >= 0 at every shell 1..320: True ; R >= 0: True
+   blocks of 80 shells      sum X    sum X_lin   sum 12 L    sum Iq    sum R   | E / X    | max E/n  | max E/tau-sum^2  min E/tau-sum^2 (decimal)
+     1.. 80              105156     59568     11652     25152     8784   | 0.323    | 22.50    | 1.536   0.000
+    81..160              226164    124992     36132     53400    11640   | 0.288    | 12.29    | 1.747   0.746
+   161..240              327840    184956     60504     69024    13356   | 0.251    | 9.87    | 1.710   0.907
+   241..320              420120    242772     84912     78612    13824   | 0.220    | 8.22    | 1.988   0.875
+   exact on 1..320: E(n) <= 3 tau-sum(n)^2: True ; E(n) <= 2 tau-sum^2: True ; largest E/tau-sum^2 at n = 241 ; for n >= 81: E <= 9 n: False ; X_lin + 12 L >= 7 n: True
+   record shells of E: [48, 70, 84, 94, 110, 112, 126, 143, 160, 180, 208, 238, 240, 286] ; their tau-sums: [27, 30, 29, 30, 28, 31, 34, 30, 34, 37, 36, 38, 40, 40]
+2. control (decimal): correlation of X_quad - Iq with 12 L: 0.9888 ; with 12 L at shuffled n: -0.0555 ; shells with X_quad - Iq - 12 L < 0: true n 0, L(n+1) in place of L(n) 135, L(n-1) 128, shuffled 131
+   correlation of E with tau-sum^2: 0.925 ; of E with n: 0.685 ; of Iq with tau-sum^2: 0.931 ; of R with tau-sum^2: 0.604
+3. classes by kind, shells 1..130 (I inside a middle cone, W wall, V corner ray, X an axis class); X(n) = sum of (members - 1), checked at every shell
+   II             sum  142788   first 30: [0, 0, 24, 60, 48, 120, 168, 180, 144, 252, 240, 276, 276, 384, 420, 528, 444, 468, 468, 444, 456, 612, 612, 636, 528, 564, 612, 576, 504, 888]
+   IW             sum   50064   first 30: [24, 60, 84, 108, 108, 204, 252, 156, 240, 240, 156, 276, 204, 192, 288, 360, 252, 228, 336, 300, 336, 264, 240, 396, 276, 324, 468, 288, 216, 372]
+   VW             sum    1560   first 30: [12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]
+   I+X            sum   37620   first 30: [0, 0, 12, 24, 12, 12, 12, 48, 48, 60, 60, 108, 60, 84, 36, 96, 60, 108, 72, 132, 96, 144, 120, 180, 108, 144, 72, 156, 96, 168]
+   W+X            sum     696   first 30: [0, 0, 0, 0, 0, 0, 12, 12, 0, 0, 12, 12, 0, 0, 12, 12, 0, 0, 12, 12, 0, 0, 0, 12, 0, 0, 12, 12, 0, 0]
+   three or more  sum    1524   first 30: [0, 0, 0, 0, 0, 0, 0, 12, 12, 12, 0, 0, 0, 0, 0, 24, 0, 12, 12, 12, 0, 0, 24, 0, 0, 24, 24, 36, 12, 12]
+   I+X - 12 L (rays on the six conics): >= 0 always: True, sum 6252, first 40: [0, 0, 12, 12, 0, 0, 12, 24, 24, 24, 48, 60, 24, 24, 12, 24, 12, 24, 36, 36, 36, 48, 84, 72, 36, 24, 24, 24, 12, 36, 36, 36, 36, 72, 36, 48, 24, 24, 84, 96]
+   W+X equals 12 [4 | n(n+1)] [n >= 7] at every shell: False ; VW = 12 at every shell: True
+   IW - 12 (C + D + E) (wall rays against interior rays, quadratic pairs): min 0, sum 8772, first 40: [0, 12, 12, 0, 24, 60, 48, 36, 60, 48, 12, 60, 36, 36, 36, 48, 48, 60, 108, 96, 84, 24, 36, 60, 36, 60, 84, 84, 60, 84, 72, 48, 12, 48, 48, 36, 36, 72, 120, 120]
+   II + (three or more) - 12 (A + B) - Iq (classes of three or more rays, counted once too often by the links): min -12, max 30, sum 498
+   R = sum of the four lines at every shell: True
+4. kinds of round 9 inside Iq, blocks of 80 shells (sums): split [13896, 30048, 39456, 44820] norm [9528, 18300, 23064, 26556] q173 [1728, 5052, 6504, 7236]
+   mean per shell of Iq / tau-sum^2 per block (decimal): ['0.648', '0.975', '1.082', '1.138'] ; of R / tau-sum: ['5.159', '5.555', '5.875', '5.877']
+5. residue classes of E (decimal means of E per class; n = 81..320): mod 2 ['1138', '861'] mod 3 ['1051', '1030', '917'] mod 4 ['1154', '747', '1122', '975'] mod 5 ['1025', '946', '954', '1015', '1058']
+FINAL ok
+```
+
+r11e.py 26 (planes and conics against the axis cones):
+
+```
+cone type 1 (cone 0), axis cone 24: 4 rays of level <= 26 on Q = 0 with U, V > 0
+    Q = a*b - 2*a*c + b*c - 3*c**2
+    u0/v0 = 5*(3*b - 4*c)/(2*a + 5*c)
+    first rays t -> (p, q): (2, 5, 2)->(5,2) (6, 7, 3)->(5,3) (3, 16, 6)->(10,3) (12, 9, 4)->(5,4)
+cone type 3 (cone 10), axis cone 24: 28 rays of level <= 26 on Q = 0 with U, V > 0
+    Q = -c*(a - b + 3*c)
+    u0/v0 = (3*b - 4*c)/c
+    first rays t -> (p, q): (1, 4, 1)->(8,1) (2, 5, 1)->(11,1) (1, 7, 2)->(13,2) (3, 6, 1)->(14,1) (4, 7, 1)->(17,1) (1, 10, 3)->(6,1) (3, 9, 2)->(19,2) (5, 8, 1)->(20,1) (2, 11, 3)->(7,1) (6, 9, 1)->(23,1) (1, 13, 4)->(23,4) (5, 11, 2)->(25,2) (7, 10, 1)->(26,1) (4, 13, 3)->(9,1)
+cone type 4 (cone 12), axis cone 1: 3 rays of level <= 26 on Q = 0 with U, V > 0
+    Q = 2*a*b - 3*a*c + 2*b**2 - 3*c**2
+    u0/v0 = 5*(3*b - 4*c)/(a - 5*b + 5*c)
+    first rays t -> (p, q): (1, 5, 4)->(5,4) (5, 4, 3)->(5,7) (5, 9, 7)->(1,1)
+cone type 4 (cone 12), axis cone 24: 2 rays of level <= 26 on Q = 0 with U, V > 0
+    Q = -a*b + a*c - 3*b**2 + 2*c**2
+    u0/v0 = -(4*b - 3*c)/(b - c)
+    first rays t -> (p, q): (3, 5, 6)->(2,1) (10, 6, 7)->(3,1)
+cone type 7 (cone 30), axis cone 1: 2 rays of level <= 26 on Q = 0 with U, V > 0
+    Q = a*b - a*c + 2*b**2 - 3*c**2
+    u0/v0 = -(3*b - 4*c)/(b - c)
+    first rays t -> (p, q): (3, 6, 5)->(2,1) (10, 7, 6)->(3,1)
+cone type 7 (cone 30), axis cone 24: 3 rays of level <= 26 on Q = 0 with U, V > 0
+    Q = -3*a*b + 2*a*c - 3*b**2 + 2*c**2
+    u0/v0 = -5*(4*b - 3*c)/(a + 5*b - 5*c)
+    first rays t -> (p, q): (1, 4, 5)->(5,4) (5, 3, 4)->(5,7) (5, 7, 9)->(1,1)
+cone type 8 (cone 31), axis cone 1: 28 rays of level <= 26 on Q = 0 with U, V > 0
+    Q = -b*(a + 3*b - c)
+    u0/v0 = -(4*b - 3*c)/b
+    first rays t -> (p, q): (1, 1, 4)->(8,1) (2, 1, 5)->(11,1) (1, 2, 7)->(13,2) (3, 1, 6)->(14,1) (4, 1, 7)->(17,1) (1, 3, 10)->(6,1) (3, 2, 9)->(19,2) (5, 1, 8)->(20,1) (2, 3, 11)->(7,1) (6, 1, 9)->(23,1) (1, 4, 13)->(23,4) (5, 2, 11)->(25,2) (7, 1, 10)->(26,1) (4, 3, 13)->(9,1)
+cone type 10 (cone 20), axis cone 1: 4 rays of level <= 26 on Q = 0 with U, V > 0
+    Q = -2*a*b + a*c - 3*b**2 + b*c
+    u0/v0 = -5*(4*b - 3*c)/(2*a + 5*b)
+    first rays t -> (p, q): (2, 2, 5)->(5,2) (6, 3, 7)->(5,3) (3, 6, 16)->(10,3) (12, 4, 9)->(5,4)
+FINAL ok
+```
+
+r11a.py (first survey; long lines cut):
+
+```
+independent count confirms a(n) of round 4 for n = 0..18
+(0) exact: gcd of all values n = 1..320: {'X': 12, 'X_lin': 12, 'X_quad': 12, 'Iq': 6, 'W': 6, 'split': 6, 'norm': 12, 'q173': 12}
+    zeros: {'X': [], 'X_lin': [], 'X_quad': [1], 'Iq': [1, 2, 5], 'W': [1], 'split': [1, 2, 5], 'norm': [1, 2, 3, 4, 5], 'q173': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+(1) residue classes: share of the variance of S(n)/n explained by n mod m (decimal); control: the same after shuffling n (mean of 20 shuffles)
+   X       2: 0.09 (0.00) 3: 0.04 (0.01) 4: 0.10 (0.01) 5: 0.00 (0.02) 6: 0.13 (0.02) 8: 0.11 (0.02) 10: 0.10 (0.03) 12: 0.14 (0.04) 15: 0.04 (0.04) 20: 0.11 (0.06) 30: 0.14 (0.10) 60: 0.19 (0.18) 120: 0.30 (0.37)
+   X_lin   2: 0.02 (0.00) 3: 0.05 (0.01) 4: 0.02 (0.01) 5: 0.01 (0.01) 6: 0.07 (0.01) 8: 0.03 (0.02) 10: 0.03 (0.03) 12: 0.07 (0.03) 15: 0.06 (0.05) 20: 0.04 (0.05) 30: 0.09 (0.09) 60: 0.14 (0.19) 120: 0.27 (0.38)
+   X_quad  2: 0.25 (0.00) 3: 0.01 (0.01) 4: 0.26 (0.01) 5: 0.00 (0.01) 6: 0.28 (0.01) 8: 0.30 (0.02) 10: 0.27 (0.03) 12: 0.29 (0.03) 15: 0.02 (0.05) 20: 0.28 (0.06) 30: 0.31 (0.08) 60: 0.34 (0.19) 120: 0.43 (0.39)
+   Iq      2: 0.10 (0.00) 3: 0.02 (0.01) 4: 0.14 (0.01) 5: 0.00 (0.01) 6: 0.14 (0.02) 8: 0.22 (0.02) 10: 0.12 (0.03) 12: 0.19 (0.04) 15: 0.04 (0.04) 20: 0.16 (0.06) 30: 0.17 (0.10) 60: 0.25 (0.19) 120: 0.36 (0.37)
+   W       2: 0.41 (0.00) 3: 0.00 (0.01) 4: 0.42 (0.01) 5: 0.00 (0.01) 6: 0.42 (0.01) 8: 0.43 (0.02) 10: 0.43 (0.03) 12: 0.43 (0.04) 15: 0.01 (0.04) 20: 0.45 (0.06) 30: 0.44 (0.08) 60: 0.48 (0.18) 120: 0.56 (0.37)
+   split   2: 0.12 (0.00) 3: 0.03 (0.01) 4: 0.18 (0.01) 5: 0.01 (0.01) 6: 0.16 (0.02) 8: 0.25 (0.02) 10: 0.15 (0.03) 12: 0.23 (0.04) 15: 0.05 (0.04) 20: 0.22 (0.06) 30: 0.21 (0.10) 60: 0.30 (0.18) 120: 0.41 (0.37)
+   norm    2: 0.04 (0.00) 3: 0.01 (0.01) 4: 0.07 (0.01) 5: 0.00 (0.01) 6: 0.07 (0.02) 8: 0.15 (0.02) 10: 0.05 (0.02) 12: 0.11 (0.03) 15: 0.03 (0.05) 20: 0.08 (0.06) 30: 0.11 (0.09) 60: 0.17 (0.18) 120: 0.31 (0.37)
+   q173    2: 0.03 (0.00) 3: 0.00 (0.01) 4: 0.03 (0.01) 5: 0.01 (0.01) 6: 0.06 (0.01) 8: 0.05 (0.02) 10: 0.04 (0.03) 12: 0.06 (0.03) 15: 0.02 (0.04) 20: 0.07 (0.06) 30: 0.10 (0.09) 60: 0.20 (0.18) 120: 0.36 (0.37)
+   class means of S(n)/n by n mod 2:
+      X        27.93  21.97
+      X_lin    15.25  13.51
+      X_quad   12.68   8.46
+      Iq        6.14   4.51
+      W         6.54   3.94
+   class means of S(n)/n by n mod 3:
+      X        26.33  26.19  22.34
+      X_lin    15.31  15.48  12.36
+      X_quad   11.02  10.71   9.98
+      Iq        5.60   5.58   4.80
+      W         5.42   5.13   5.18
+   class means of S(n)/n by n mod 4:
+      X        28.25  20.70  27.62  23.23
+      X_lin    15.38  12.77  15.12  14.25
+      X_quad   12.86   7.93  12.50   8.99
+      Iq        6.10   3.75   6.18   5.28
+      W         6.77   4.18   6.31   3.71
+   class means of S(n)/n by n mod 6:
+      X        29.72  22.98  24.68  22.95  29.46  19.95
+      X_lin    16.19  14.56  13.19  14.43  16.41  11.52
+      X_quad   13.53   8.42  11.49   8.52  13.04   8.44
+      Iq        6.71   4.54   5.11   4.50   6.63   4.49
+      W         6.82   3.87   6.39   4.02   6.42   3.94
+   class means of S(n)/n by n mod 12:
+      X        30.07  21.83  24.46  24.35  29.84  18.81  29.38  24.13  24.90  21.50  29.06  21.14
+      X_lin    16.22  13.91  13.31  15.47  16.89  11.08  16.17  15.22  13.07  13.35  15.91  11.97
+      X_quad   13.85   7.92  11.15   8.88  12.95   7.73  13.22   8.91  11.83   8.14  13.15   9.17
+      Iq        6.69   3.84   5.04   5.20   6.44   3.63   6.72   5.25   5.18   3.78   6.81   5.39
+      W         7.16   4.08   6.11   3.68   6.50   4.10   6.49   3.66   6.66   4.37   6.33   3.78
+   exact: gcd of the values in each class n mod m, where larger than the overall gcd 12:
+(2) correlation of S(n)/n with tau of the five numbers and their sum (decimal):
+   X       n 0.06 n+1 -0.41 n+2 0.04 2n+1 -0.03 2n+3 -0.02 sum -0.23 | S itself against n: 0.85, against n * tau-sum: 0.94
+   X_lin   n -0.05 n+1 -0.35 n+2 -0.07 2n+1 0.01 2n+3 0.01 sum -0.33 | S itself against n: 0.83, against n * tau-sum: 0.91
+   X_quad  n 0.23 n+1 -0.40 n+2 0.19 2n+1 -0.07 2n+3 -0.06 sum -0.04 | S itself against n: 0.82, against n * tau-sum: 0.91
+   Iq      n 0.13 n+1 -0.24 n+2 0.14 2n+1 -0.02 2n+3 -0.04 sum -0.01 | S itself against n: 0.71, against n * tau-sum: 0.84
+   W       n 0.32 n+1 -0.52 n+2 0.23 2n+1 -0.12 2n+3 -0.08 sum -0.06 | S itself against n: 0.83, against n * tau-sum: 0.89
+   split   n 0.18 n+1 -0.25 n+2 0.15 2n+1 -0.02 2n+3 -0.02 sum 0.03 | S itself against n: 0.66, against n * tau-sum: 0.80
+   norm    n 0.00 n+1 -0.20 n+2 0.08 2n+1 -0.05 2n+3 -0.07 sum -0.13 | S itself against n: 0.71, against n * tau-sum: 0.82
+   q173    n 0.17 n+1 -0.08 n+2 0.13 2n+1 0.05 2n+3 0.04 sum 0.20 | S itself against n: 0.63, against n * tau-sum: 0.70
+   record shells (new maxima of S(n)/n is not used; new maxima of S(n)):
+   X       [38, 40, 48, 52, 66, 70, 84, 94, 104, 108, 110, 112, 126, 136, 160, 180, 192, 220, 240, 286, 304, 318]
+   X_lin   [16, 24, 27, 31, 37, 44, 48, 52, 58, 66, 70, 76, 93, 103, 114, 126, 136, 180, 192, 240, 279, 318]
+   X_quad  [16, 22, 23, 24, 30, 40, 48, 70, 80, 84, 94, 110, 112, 120, 126, 142, 160, 180, 208, 238, 240, 286]
+   Iq      [3, 4, 6, 7, 8, 10, 14, 15, 16, 23, 30, 40, 48, 70, 94, 110, 126, 160, 208, 238, 240, 286]
+(3) scaling: mean of S(kn)/S(n) and its spread (decimal), n with kn <= 320 and S(n) > 0:
+   X       k=2: mean 1.92 sd 0.54 ; k=3: mean 2.31 sd 0.55 ; k=4: mean 3.02 sd 0.67 ; k=5: mean 3.02 sd 0.79
+   X_lin   k=2: mean 1.86 sd 0.70 ; k=3: mean 2.36 sd 0.66 ; k=4: mean 2.82 sd 0.82 ; k=5: mean 2.89 sd 0.87
+   X_quad  k=2: mean 2.09 sd 0.65 ; k=3: mean 2.34 sd 0.82 ; k=4: mean 3.50 sd 1.26 ; k=5: mean 3.35 sd 1.21
+(4) block sums over shells 1-80, 81-160, 161-240, 241-320 and shares of the kinds in Iq:
+   X       [105156, 226164, 327840, 420120]
+   X_lin   [59568, 124992, 184956, 242772]
+   X_quad  [45588, 101172, 142884, 177348]
+   Iq      [25152, 53400, 69024, 78612]
+   W       [20436, 47772, 73860, 98736]
+   split   [13896, 30048, 39456, 44820]
+   norm    [9528, 18300, 23064, 26556]
+   q173    [1728, 5052, 6504, 7236]
+   shares split / norm / q173 of Iq per block: [(0.552, 0.379, 0.069), (0.563, 0.343, 0.095), (0.572, 0.334, 0.094), (0.57, 0.338, 0.092)]
+   block means of S(n)/n: {'X': [36.93, 23.67, 20.46, 18.74], 'X_lin': [22.11, 13.06, 11.53, 10.82], 'X_quad': [14.83, 10.61, 8.93, 7.92], 'Iq': [7.87, 5.61, 4.32, 3.51], 'W': [6.96, 4.99, 4.61, 4.4], 'split': [4.42, 3.15, 2.46, 2.0], 'norm': [2.97, 1.93, 1.45, 1.19], 'q173': [0.47, 0.53, 0.41, 0.32]}
+```
+
+r11b.py (parity, regression, quotients; line (a) is the discriminant at infinity of the partner's level form, kept for the record):
+
+```
+(a) discriminant of the level form q of the partner on the plane al + be + ga = 0, all quadratic ordered pairs: {'square': 648, 'zero': 312, 'positive, not a square': 1032, 'negative': 72} total 2064
+    independent count confirms a(n) for n = 0..171
+(b) parity: sum over even n / sum over odd n, per block of 80 shells:
+   X       ['1.220', '1.321', '1.374', '1.372']
+   X_lin   ['1.085', '1.176', '1.241', '1.225']
+   X_quad  ['1.426', '1.530', '1.571', '1.608']
+   Iq      ['1.326', '1.371', '1.359', '1.370']
+   W       ['1.561', '1.734', '1.805', '1.835']
+   split   ['1.423', '1.455', '1.434', '1.448']
+   norm    ['1.230', '1.243', '1.283', '1.240']
+   q173    ['1.149', '1.379', '1.212', '1.412']
+    exact: W(n) for even n against the two odd neighbours: W(n) > W(n-1) and W(n) > W(n+1) at 151 of 159 even n ; X_quad: 152
+(c) regression S(n) ~ n * (c0 + sum of c[L, k] [k divides L(n)]), L of the five numbers, k in 2, 3, 4, 5, 6, 7, 8, 9, 10, 12; fitted on n <= 171, predicted on the rest:
+   X       true n: unexplained share on the test shells 0.422 (line in n alone: 0.901), largest error 2256 | shuffled n: unexplained share on the test shells 1.072 (line in n alone: 0.901), largest error 4139
+   X_lin   true n: unexplained share on the test shells 0.437 (line in n alone: 0.824), largest error 2047 | shuffled n: unexplained share on the test shells 0.952 (line in n alone: 0.824), largest error 2328
+   X_quad  true n: unexplained share on the test shells 0.547 (line in n alone: 1.142), largest error 986 | shuffled n: unexplained share on the test shells 1.421 (line in n alone: 1.142), largest error 1851
+   Iq      true n: unexplained share on the test shells 1.434 (line in n alone: 1.770), largest error 867 | shuffled n: unexplained share on the test shells 2.189 (line in n alone: 1.770), largest error 1085
+   W       true n: unexplained share on the test shells 0.064 (line in n alone: 0.813), largest error 266 | shuffled n: unexplained share on the test shells 1.051 (line in n alone: 0.813), largest error 987
+   split   true n: unexplained share on the test shells 1.223 (line in n alone: 1.485), largest error 556 | shuffled n: unexplained share on the test shells 1.950 (line in n alone: 1.485), largest error 706
+   norm    true n: unexplained share on the test shells 1.738 (line in n alone: 1.989), largest error 363 | shuffled n: unexplained share on the test shells 2.469 (line in n alone: 1.989), largest error 411
+   q173    true n: unexplained share on the test shells 1.902 (line in n alone: 1.759), largest error 158 | shuffled n: unexplained share on the test shells 2.346 (line in n alone: 1.759), largest error 174
+(d) quotient laws, exact maxima per block of 80 shells:
+   X       max S/n: ['456/7', '766/21', '339/10', '4302/143'] ; min S/n: ['714/37', '1884/155', '1872/173', '2484/281']
+           max S/(n * tau-sum): ['4.343', '1.188', '0.993', '0.818'] ; min: ['0.965', '0.552', '0.464', '0.475']
+   X_lin   max S/n: ['300/7', '375/17', '199/10', '1792/93'] ; min S/n: ['348/37', '696/113', '924/173', '1236/281']
+           max S/(n * tau-sum): ['4.000', '0.763', '0.615', '0.585'] ; min: ['0.444', '0.299', '0.229', '0.235']
+   X_quad  max S/n: ['51/2', '121/7', '15', '1884/143'] ; min S/n: ['0', '864/155', '1092/235', '336/89']
+           max S/(n * tau-sum): ['1.700', '0.596', '0.429', '0.364'] ; min: ['0.000', '0.233', '0.200', '0.172']
+   Iq      max S/n: ['63/4', '498/47', '789/104', '1062/143'] ; min S/n: ['0', '84/31', '384/173', '372/281']
+           max S/(n * tau-sum): ['0.850', '0.353', '0.215', '0.186'] ; min: ['0.000', '0.123', '0.107', '0.060']
+   W       max S/n: ['15', '62/7', '77/10', '134/21'] ; min S/n: ['0', '384/151', '108/47', '180/89']
+           max S/(n * tau-sum): ['0.850', '0.305', '0.247', '0.244'] ; min: ['0.000', '0.106', '0.085', '0.085']
+   Iq / tau-product: max per block ['1.266', '1.500', '1.764', '1.453'] ; Iq <= X_quad at every shell: True
+   exact on all 320 shells: X <= 66 n: True ; for n >= 81: X <= 40 n: True , X >= 8 n: True , W >= 2 n: True , W <= 12 n: True
+FINAL ok
+```
+
+r11c.py 130 (first and last shells):
+
+```
+PROGRESS 1 excess 36 X 36 equal True {'IW': 24, 'MIRROR': 6, 'VW': 12}
+PROGRESS 2 excess 72 X 72 equal True {'IW': 60, 'MIRROR': 6, 'VW': 12}
+PROGRESS 3 excess 132 X 132 equal True {'I+X': 12, 'II': 24, 'IW': 84, 'MIRROR': 6, 'VW': 12}
+PROGRESS 4 excess 204 X 204 equal True {'I+X': 24, 'II': 60, 'IW': 108, 'MIRROR': 6, 'VW': 12}
+PROGRESS 5 excess 180 X 180 equal True {'I+X': 12, 'II': 48, 'IW': 108, 'MIRROR': 6, 'VW': 12}
+PROGRESS 6 excess 348 X 348 equal True {'I+X': 12, 'II': 120, 'IW': 204, 'MIRROR': 6, 'VW': 12}
+PROGRESS 7 excess 456 X 456 equal True {'I+X': 12, 'II': 168, 'IW': 252, 'MIRROR': 6, 'VW': 12, 'W+X': 12}
+PROGRESS 8 excess 420 X 420 equal True {'I+X': 48, 'II': 180, 'IIW': 6, 'IW': 156, 'MIRROR': 6, 'VW': 12, 'W+X': 12}
+...
+PROGRESS 129 excess 2844 X 2844 equal True {'I+X': 420, 'II': 1812, 'IIW': 6, 'IW': 588, 'MIRROR': 6, 'VW': 12}
+PROGRESS 130 excess 3144 X 3144 equal True {'I+X': 708, 'II': 1980, 'IIW': 6, 'IW': 432, 'MIRROR': 6, 'VW': 12}
+X(n) = sum over the classes off the mirror planes of (distinct rays outside the axis cones - 1 + [the class meets an axis cone]), every shell 1..130: True
+FINAL ok
+```
+
+### Programs of round 11 (run in the scratch folder next to dgeo.py, r4long.py, r9lib.py, r9d.py, r7.json and r4long_0_320.json)
+
+r11k.py (Iq by kind; usage r11k.py SHELLS OUT):
+
+```python
+# Round 11: kernel of the links inside both cones, by kind of pair (round 9), with integer forms and numpy; then Iq by kind per shell.
+import sys, json, collections, math
+NQ = int(sys.argv[1]); OUT = sys.argv[2]; sys.argv = [sys.argv[0], '8', '0']
+src = open('r9d.py').read(); exec(src.split("# ---------- (c) non-split pair: automorphism ----------")[0])
+import numpy as np
+E3 = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]
+def intforms(j, i):
+    f = lambda t: Tj(i, zvec(j, t)); co = [[None] * 6 for _ in range(3)]; idx = [(0, 0), (0, 1), (0, 2), (1, 1), (1, 2), (2, 2)]
+    val = {}
+    for a in range(3): val[(a, a)] = f(E3[a])
+    for a in range(3):
+        for b in range(a + 1, 3): w = f(tuple(E3[a][k] + E3[b][k] for k in range(3))); val[(a, b)] = [w[r] - val[(a, a)][r] - val[(b, b)][r] for r in range(3)]
+    allc = [val[k][r] for k in idx for r in range(3)]; den = 1
+    for x in allc: den = den * Fr(x).denominator // math.gcd(den, Fr(x).denominator)
+    C = [[int(val[k][r] * den) for k in idx] for r in range(3)]
+    ul = [lam(i, zvec(j, e)) for e in E3]; du = 1
+    for x in ul:
+        for y in x: du = du * Fr(y).denominator // math.gcd(du, Fr(y).denominator)
+    U = [(int(x[0] * du), int(x[1] * du)) for x in ul]
+    return C, U
+quad = [k for k in sorted(tab) if k[3] == 'quadratic']
+def kind(d): return 'norm' if d == '0' else ('q173' if d == '173' else 'split')
+LMAX = 2 * NQ + 3; KER = {'split': collections.Counter(), 'norm': collections.Counter(), 'q173': collections.Counter()}
+for key in quad:
+    j, i = tab[key][0]; mult = len(tab[key]); C, U = intforms(j, i); kd = kind(key[2])
+    # control of the integer forms on a few triples
+    for t in [(1, 2, 3), (5, 1, 2), (2, 7, 4)]:
+        ex = Tj(i, zvec(j, t)); mine = [C[r][0] * t[0] ** 2 + C[r][1] * t[0] * t[1] + C[r][2] * t[0] * t[2] + C[r][3] * t[1] ** 2 + C[r][4] * t[1] * t[2] + C[r][5] * t[2] ** 2 for r in range(3)]
+        assert ex[0] * mine[1] == ex[1] * mine[0] and ex[0] * mine[2] == ex[2] * mine[0] and (ex[0] > 0) == (mine[0] > 0)
+    for L in range(3, LMAX + 1):
+        a = np.arange(1, L - 1, dtype=np.int64); A, B = np.meshgrid(a, a, indexing='ij'); A = A.ravel(); B = B.ravel(); m = A + B < L; A, B = A[m], B[m]; G = L - A - B
+        m = np.gcd(np.gcd(A, B), G) == 1; A, B, G = A[m], B[m], G[m]
+        P = [C[r][0] * A * A + C[r][1] * A * B + C[r][2] * A * G + C[r][3] * B * B + C[r][4] * B * G + C[r][5] * G * G for r in range(3)]
+        pos = (P[0] > 0) & (P[1] > 0) & (P[2] > 0); neg = (P[0] < 0) & (P[1] < 0) & (P[2] < 0)
+        ua = U[0][0] * A + U[1][0] * B + U[2][0] * G; ub = U[0][1] * A + U[1][1] * B + U[2][1] * G; p = 2 * ua + ub; q = ub
+        su = np.where((p >= 0) & (q >= 0), 1, np.where((p <= 0) & (q <= 0), -1, np.where(p * p > 5 * q * q, np.sign(p), np.sign(q))))
+        ok = (pos & (su > 0)) | (neg & (su < 0))
+        if not ok.any(): continue
+        A, B, G = A[ok], B[ok], G[ok]; P = [np.abs(x[ok]) for x in P]; g = np.gcd(np.gcd(P[0], P[1]), P[2]); P = [x // g for x in P]; s2 = P[0] + P[1] + P[2]
+        keep = s2 <= LMAX; o1 = ((A % 2) + (B % 2) + (G % 2) == 1)[keep]; o2 = ((P[0] % 2) + (P[1] % 2) + (P[2] % 2) == 1)[keep]; s2 = s2[keep]
+        for x, y, z in zip(s2.tolist(), o1.tolist(), o2.tolist()): KER[kd][(L, int(y), x, int(z))] += mult
+    print('PROGRESS', key[2], (j, i), sum(KER[kd].values()), flush=True)
+def pres(s, o, n): return n % s == 0 or (n + 1) % s == 0 or (n + 2) % s == 0 or (o and ((2 * n + 1) % s == 0 or (2 * n + 3) % s == 0))
+res = {k: [0] for k in KER}
+for n in range(1, NQ + 1):
+    for k in KER:
+        tot = sum(c for (s, o, s2, o2), c in KER[k].items() if pres(s, o, n) and pres(s2, o2, n)); assert tot % 2 == 0; res[k].append(tot // 2)
+ref = json.load(open('r7.json'))['Iq']; tot = [res['split'][n] + res['norm'][n] + res['q173'][n] for n in range(NQ + 1)]
+print('Iq by kind rebuilt for shells 1..%d ; sum equals round 7 Iq at every shell:' % NQ, tot[1:] == ref[1:NQ + 1])
+json.dump({'Iq_kind': res, 'kernel': {k: [list(kk) + [c] for kk, c in KER[k].items()] for k in KER}}, open(OUT, 'w')); print('FINAL ok')
+```
+
+r11c.py (classes by kind; usage r11c.py SHELLS):
+
+```python
+# Round 11: the class structure behind X(n). Rays are identified across cones (a ray on a wall or a corner is one ray);
+# every angle class is listed with the kinds of its distinct rays: I inside a middle cone, W on a wall, V a corner ray, and a mark X if the class is also met in an axis cone.
+# Usage: r11c.py NMAX
+import sys, json, collections
+import numpy as np
+NMAX = int(sys.argv[1]); sys.argv = [sys.argv[0], '0', '1', 'r4long_0_320.json', '/dev/null']
+src = open('r4long.py').read(); exec(src.split("MAPS = [")[0].replace("N0, NMAX = int(sys.argv[1]), int(sys.argv[2]); a_ref = json.load(open(sys.argv[3]))['dodecahedron']['whole_R1']; OUT = sys.argv[4]", "").replace("PH = list(range(2 * NMAX + 10))", "PH = list(range(2 * 400 + 10))"))
+L4 = json.load(open('r4long_0_320.json')); Iq = json.load(open('r7.json'))['Iq']
+def keys(ci, ta, tb, tc):
+    g1, g2, g3 = FZ[ci]
+    x0 = ta * g1[0] + tb * g2[0] + tc * g3[0]; x1 = ta * g1[1] + tb * g2[1] + tc * g3[1]; y0 = ta * g1[2] + tb * g2[2] + tc * g3[2]; y1 = ta * g1[3] + tb * g2[3] + tc * g3[3]
+    yz = (y0 == 0) & (y1 == 0); onax = yz & (x0 == 0) & (x1 == 0)
+    c0 = y0 + y1; t0 = x0 * c0 - x1 * y1; t1 = x1 * c0 - x0 * y1 - x1 * y1; N = y0 * y0 + y0 * y1 - y1 * y1
+    sg = np.where(N < 0, -1, 1); t0, t1, N = t0 * sg, t1 * sg, N * sg
+    gg = np.gcd(np.gcd(t0, t1), N); gg = np.where(gg == 0, 1, gg)
+    k = np.stack([np.where(yz, 0, vsgn(y0, y1)), np.where(yz, vsgn(x0, x1), t0 // gg), np.where(yz, 0, t1 // gg), np.where(yz, 0, N // gg)], 1)
+    return k, onax
+SIG = {}; rowsout = []; DET = collections.defaultdict(collections.Counter); allok = True
+for n in range(1, NMAX + 1):
+    ta, tb, tc = shell_triples(n); KK = []; meta = []
+    for ci in range(60):
+        k, onax = keys(ci, ta, tb, tc); m = ~onax; KK.append(k[m]); meta.append(np.stack([np.full(m.sum(), ci), ta[m], tb[m], tc[m]], 1))
+    KK = np.concatenate(KK); MM = np.concatenate(meta); o = np.lexsort((KK[:, 3], KK[:, 2], KK[:, 1], KK[:, 0])); KK = KK[o]; MM = MM[o]
+    brk = np.concatenate([[True], np.any(KK[1:] != KK[:-1], axis=1)]); st = np.flatnonzero(brk); en = np.concatenate([st[1:], [len(KK)]])
+    a = len(st); assert a == L4[n]['a'], (n, a)
+    sig = collections.Counter(); exc = 0
+    for s, e in zip(st.tolist(), en.tolist()):
+        if e - s == 1: continue
+        rays = set(); axr = set(); ax = False
+        for ci, x, y, z in MM[s:e].tolist():
+            t = (x, y, z); nz = [(CONES[ci][k], t[k]) for k in range(3) if t[k]]; rid = (ci, t) if len(nz) == 3 else frozenset(nz)
+            if AXIS[ci]: ax = True; axr.add(rid)
+            else: rays.add(rid)
+        rays -= axr                                                                   # a ray on a wall of an axis cone belongs to the axis class
+        if not rays or (len(rays) == 1 and not ax): continue
+        lab = 'MIRROR' if len(rays) > 6 else ''.join(sorted('I' if isinstance(r, tuple) else ('W' if len(r) == 2 else 'V') for r in rays)) + ('+X' if ax else '')
+        sig[lab] += 1
+        if lab != 'MIRROR': exc += len(rays) - 1 + ax
+        if lab in ('I+X', 'W+X') and n <= 40:
+            for r in rays:
+                if isinstance(r, tuple): DET[n][(lab, TYPE[r[0]]) + r[1]] += 1
+                else: DET[n][(lab, -1) + tuple(sorted(c for _, c in r))] += 1
+    SIG[n] = sig; r = L4[n]; rowsout.append((n, exc, r['X'], r['X_lin'], r['X_quad'], Iq[n]))
+    allok &= exc == r['X']
+    print('PROGRESS', n, 'excess', exc, 'X', r['X'], 'equal', exc == r['X'], dict(sorted(sig.items())), flush=True)
+    json.dump({'sig': {str(n): dict(s) for n, s in SIG.items()}, 'rows': rowsout, 'det': {str(n): sorted([list(k), v] for k, v in d.items()) for n, d in DET.items()}}, open('r11c.json', 'w'))
+print('X(n) = sum over the classes off the mirror planes of (distinct rays outside the axis cones - 1 + [the class meets an axis cone]), every shell 1..%d:' % NMAX, allok); print('FINAL ok')
+```
+
+r11e.py (usage r11e.py LEVEL):
+
+```python
+# Round 11: the rays inside a middle cone that share their angle with a class of an axis cone.
+# For a middle cone j and an axis cone k with corners (A, C', B') (z(A) = 0): z_j(t) = U(t) z(C') + V(t) z(B'), U, V linear in t with coefficients in K.
+# Same angle as the axis class (p : q)  iff  U(t) : V(t) = p : q with U, V > 0;  U/V rational  iff  Q(t) = u0 v1 - u1 v0 = 0  (U = u0 + u1 phi, V = v0 + v1 phi).
+import sys, itertools, math, collections
+from fractions import Fraction as Fr
+import sympy as sp
+from dgeo import *
+def km(x, y): return (x[0] * y[0] + x[1] * y[1], x[0] * y[1] + x[1] * y[0] + x[1] * y[1])
+def kinv(x): n = x[0] * x[0] + x[0] * x[1] - x[1] * x[1]; return ((x[0] + x[1]) / n, -x[1] / n)
+def ksub(x, y): return (x[0] - y[0], x[1] - y[1])
+def kpos(x):                                   # sign of x0 + x1 phi, exact
+    p, q = 2 * x[0] + x[1], x[1]
+    if p >= 0 and q >= 0: return (p != 0 or q != 0)
+    if p <= 0 and q <= 0: return False
+    return (p > 0) if p * p > 5 * q * q else (q > 0)
+Z = [[tuple(tuple(Fr(c) for c in comp) for comp in corner) for corner in ZC[ci]] for ci in range(60)]
+zero = (Fr(0), Fr(0)); a_, b_, c_ = sp.symbols('a b c')
+def forms(j, k):
+    nz = [m for m in range(3) if Z[k][m] != (zero, zero)]; assert len(nz) == 2; zc, zb = Z[k][nz[0]], Z[k][nz[1]]
+    det = ksub(km(zc[0], zb[1]), km(zc[1], zb[0])); di = kinv(det); U = []; V = []
+    for m in range(3):
+        w = Z[j][m]; U.append(km(ksub(km(w[0], zb[1]), km(w[1], zb[0])), di)); V.append(km(ksub(km(zc[0], w[1]), km(zc[1], w[0])), di))
+    return U, V
+def ev(F, t): return (sum(F[m][0] * t[m] for m in range(3)), sum(F[m][1] * t[m] for m in range(3)))
+LMAX = int(sys.argv[1]); mids = [c for c in range(60) if not AXIS[c]]; axes = [c for c in range(60) if AXIS[c]]; seen = {}
+tri = [(x, y, L - x - y) for L in range(3, LMAX + 1) for x in range(1, L - 1) for y in range(1, L - x) if math.gcd(math.gcd(x, y), L - x - y) == 1]
+for T in sorted(set(TYPE[c] for c in mids)):
+    j = min(c for c in mids if TYPE[c] == T)
+    for k in axes:
+        U, V = forms(j, k); hits = []
+        for t in tri:
+            u, v = ev(U, t), ev(V, t)
+            if u[0] * v[1] - u[1] * v[0] == 0 and kpos(u) and kpos(v):
+                r = u[0] / v[0] if v[0] != 0 else u[1] / v[1]; hits.append((t, r.numerator, r.denominator))
+        if not hits: continue
+        s = [a_, b_, c_]; u0 = sum(sp.Rational(U[m][0].numerator, U[m][0].denominator) * s[m] for m in range(3)); u1 = sum(sp.Rational(U[m][1].numerator, U[m][1].denominator) * s[m] for m in range(3))
+        v0 = sum(sp.Rational(V[m][0].numerator, V[m][0].denominator) * s[m] for m in range(3)); v1 = sum(sp.Rational(V[m][1].numerator, V[m][1].denominator) * s[m] for m in range(3))
+        Q = sp.factor(sp.expand(u0 * v1 - u1 * v0)); pq = sp.factor(sp.cancel(u0 / v0)) if v0 != 0 else None
+        print('cone type %d (cone %d), axis cone %d: %d rays of level <= %d on Q = 0 with U, V > 0' % (T, j, k, len(hits), LMAX)); print('    Q =', Q); print('    u0/v0 =', pq)
+        print('    first rays t -> (p, q):', ' '.join('%s->(%d,%d)' % h for h in hits[:14]))
+print('FINAL ok')
+```
+
+r11g.py:
+
+```python
+# Round 11: X_quad = Iq + 12 L + R. Sizes, quotient laws, the kinds of classes behind R, and controls. Integers exact; lines marked decimal give sizes only.
+import json, math, os, random
+L4 = json.load(open('r4long_0_320.json')); Iq = json.load(open('r7.json'))['Iq']; CS = json.load(open('r11c.json'))['sig']; KD = json.load(open('r11k.json'))['Iq_kind']; N = 320
+f = 'indep/results/indep_D_0_200.json' if os.path.exists('indep/results/indep_D_0_200.json') else 'indep/results/indep_D.json'
+ind = json.load(open(f))['dodecahedron_whole']; NC = min(len(ind) - 1, N); bad = [n for n in range(NC + 1) if ind[n] != L4[n]['a']]
+print('independent direct count: a(n) confirmed for n = 0..%d; disagreements: %s' % (NC, bad))
+def L(n):
+    tot = 0
+    for Nn in (n, n + 1, n + 2):
+        if Nn % 2 or Nn < 6: continue
+        M = Nn // 2; tot += (M - 1 - (M % 2 == 0)) // 2
+        if M % 2 == 0: tot -= sum(1 for b in range(1, M // 2) if math.gcd(b, M) == 1 and b % 3)
+    return tot
+def tau(m): return sum(1 for d in range(1, m + 1) if m % d == 0)
+X = [r['X'] for r in L4]; XL = [r['X_lin'] for r in L4]; XQ = [r['X_quad'] for r in L4]; A = [r['a'] for r in L4]; F = [r['F'] for r in L4]
+LL = [0] + [L(n) for n in range(1, N + 1)]; R = [XQ[n] - Iq[n] - 12 * LL[n] for n in range(N + 1)]; E = [Iq[n] + R[n] for n in range(N + 1)]
+ts = [0] + [tau(n) + tau(n + 1) + tau(n + 2) + tau(2 * n + 1) + tau(2 * n + 3) for n in range(1, N + 1)]
+print('1. a(n) = F(n) - X_lin(n) - 12 L(n) - E(n), E = Iq + R >= 0 at every shell 1..320:', all(E[n] >= 0 and A[n] == F[n] - XL[n] - 12 * LL[n] - E[n] for n in range(1, N + 1)), '; R >= 0:', all(x >= 0 for x in R))
+print('   blocks of 80 shells      sum X    sum X_lin   sum 12 L    sum Iq    sum R   | E / X    | max E/n  | max E/tau-sum^2  min E/tau-sum^2 (decimal)')
+for a in (1, 81, 161, 241):
+    r = range(a, a + 80); print('   %3d..%3d            %8d  %8d  %8d  %8d  %7d   | %.3f    | %.2f    | %.3f   %.3f' % (a, a + 79, sum(X[n] for n in r), sum(XL[n] for n in r), 12 * sum(LL[n] for n in r), sum(Iq[n] for n in r), sum(R[n] for n in r), sum(E[n] for n in r) / sum(X[n] for n in r), max(E[n] / n for n in r), max(E[n] / ts[n] ** 2 for n in r), min(E[n] / ts[n] ** 2 for n in r)))
+print('   exact on 1..320: E(n) <= 3 tau-sum(n)^2:', all(E[n] <= 3 * ts[n] ** 2 for n in range(1, N + 1)), '; E(n) <= 2 tau-sum^2:', all(E[n] <= 2 * ts[n] ** 2 for n in range(1, N + 1)), '; largest E/tau-sum^2 at n =', max(range(1, N + 1), key=lambda n: E[n] / ts[n] ** 2), '; for n >= 81: E <= 9 n:', all(E[n] <= 9 * n for n in range(81, N + 1)), '; X_lin + 12 L >= 7 n:', all(XL[n] + 12 * LL[n] >= 7 * n for n in range(81, N + 1)))
+print('   record shells of E:', [n for n in range(1, N + 1) if E[n] > max(E[:n])][-14:], '; their tau-sums:', [ts[n] for n in range(1, N + 1) if E[n] > max(E[:n])][-14:])
+def corr(u, v):
+    mu, mv = sum(u) / len(u), sum(v) / len(v); return sum((x - mu) * (y - mv) for x, y in zip(u, v)) / math.sqrt(sum((x - mu) ** 2 for x in u) * sum((y - mv) ** 2 for y in v))
+W = [XQ[n] - Iq[n] for n in range(1, N + 1)]; l12 = [12 * LL[n] for n in range(1, N + 1)]; random.seed(3); sh = l12[:]; random.shuffle(sh)
+print('2. control (decimal): correlation of X_quad - Iq with 12 L: %.4f ; with 12 L at shuffled n: %.4f ; shells with X_quad - Iq - 12 L < 0: true n %d, L(n+1) in place of L(n) %d, L(n-1) %d, shuffled %d' % (corr(W, l12), corr(W, sh), sum(1 for x, y in zip(W, l12) if x < y), sum(1 for n in range(1, N) if W[n - 1] < 12 * LL[n + 1]), sum(1 for n in range(2, N + 1) if W[n - 1] < 12 * LL[n - 1]), sum(1 for x, y in zip(W, sh) if x < y)))
+print('   correlation of E with tau-sum^2: %.3f ; of E with n: %.3f ; of Iq with tau-sum^2: %.3f ; of R with tau-sum^2: %.3f' % (corr(E[1:], [t * t for t in ts[1:]]), corr(E[1:], list(range(1, N + 1))), corr(Iq[1:N + 1], [t * t for t in ts[1:]]), corr(R[1:], [t * t for t in ts[1:]])))
+NS = len(CS); par = lambda n: L4[n]['parts']
+def exc(lab): return len(lab.replace('+X', '')) - 1 + ('+X' in lab)
+kinds = {'II': [], 'IW': [], 'VW': [], 'I+X': [], 'W+X': [], 'three or more': []}
+for n in range(1, NS + 1):
+    s = CS[str(n)]; row = {k: 0 for k in kinds}
+    for lab, c in s.items():
+        if lab == 'MIRROR': continue
+        row[lab if lab in row else 'three or more'] += c * exc(lab)
+    assert sum(row.values()) == X[n], n
+    for k in kinds: kinds[k].append(row[k])
+print('3. classes by kind, shells 1..%d (I inside a middle cone, W wall, V corner ray, X an axis class); X(n) = sum of (members - 1), checked at every shell' % NS)
+for k in kinds: print('   %-14s sum %7d   first 30: %s' % (k, sum(kinds[k]), kinds[k][:30]))
+ix = [kinds['I+X'][n - 1] - 12 * LL[n] for n in range(1, NS + 1)]; iw = [kinds['IW'][n - 1] - 12 * (par(n)['C'] + par(n)['D'] + par(n)['E']) for n in range(1, NS + 1)]
+ii = [kinds['II'][n - 1] + kinds['three or more'][n - 1] - 12 * (par(n)['A'] + par(n)['B']) - Iq[n] for n in range(1, NS + 1)]
+wx = [kinds['W+X'][n - 1] for n in range(1, NS + 1)]
+print('   I+X - 12 L (rays on the six conics): >= 0 always: %s, sum %d, first 40: %s' % (all(x >= 0 for x in ix), sum(ix), ix[:40]))
+print('   W+X equals 12 [4 | n(n+1)] [n >= 7] at every shell:', all(wx[n - 1] == 12 * ((n * (n + 1)) % 4 == 0 and n >= 7) for n in range(1, NS + 1)), '; VW = 12 at every shell:', all(x == 12 for x in kinds['VW']))
+print('   IW - 12 (C + D + E) (wall rays against interior rays, quadratic pairs): min %d, sum %d, first 40: %s' % (min(iw), sum(iw), iw[:40]))
+print('   II + (three or more) - 12 (A + B) - Iq (classes of three or more rays, counted once too often by the links): min %d, max %d, sum %d' % (min(ii), max(ii), sum(ii)))
+print('   R = sum of the four lines at every shell:', all(R[n] == ix[n - 1] + wx[n - 1] + iw[n - 1] + ii[n - 1] for n in range(1, NS + 1)))
+print('4. kinds of round 9 inside Iq, blocks of 80 shells (sums): split', [sum(KD['split'][a:a + 80]) for a in (1, 81, 161, 241)], 'norm', [sum(KD['norm'][a:a + 80]) for a in (1, 81, 161, 241)], 'q173', [sum(KD['q173'][a:a + 80]) for a in (1, 81, 161, 241)])
+print('   mean per shell of Iq / tau-sum^2 per block (decimal):', ['%.3f' % (sum(Iq[n] / ts[n] ** 2 for n in range(a, a + 80)) / 80) for a in (1, 81, 161, 241)], '; of R / tau-sum:', ['%.3f' % (sum(R[n] / ts[n] for n in range(a, a + 80)) / 80) for a in (1, 81, 161, 241)])
+print('5. residue classes of E (decimal means of E per class; n = 81..320): mod 2', ['%.0f' % (sum(E[n] for n in range(81, N + 1) if n % 2 == c) / sum(1 for n in range(81, N + 1) if n % 2 == c)) for c in range(2)], 'mod 3', ['%.0f' % (sum(E[n] for n in range(81, N + 1) if n % 3 == c) / sum(1 for n in range(81, N + 1) if n % 3 == c)) for c in range(3)], 'mod 4', ['%.0f' % (sum(E[n] for n in range(81, N + 1) if n % 4 == c) / sum(1 for n in range(81, N + 1) if n % 4 == c)) for c in range(4)], 'mod 5', ['%.0f' % (sum(E[n] for n in range(81, N + 1) if n % 5 == c) / sum(1 for n in range(81, N + 1) if n % 5 == c)) for c in range(5)])
+print('FINAL ok')
+```
+
+r11a.py:
+
+```python
+# Round 11, exploration: large-scale structure of X, X_lin, X_quad, Iq, W = X_quad - Iq and the three kinds. Integers exact; statistics in decimals (size only).
+import json, math, random, collections
+import numpy as np
+L4 = json.load(open('r4long_0_320.json')); ind = json.load(open('indep/results/indep_D.json'))['dodecahedron_whole']
+NC = len(ind) - 1; assert all(ind[n] == L4[n]['a'] for n in range(NC + 1)); print('independent count confirms a(n) of round 4 for n = 0..%d' % NC)
+N = 320; K = json.load(open('r11k.json'))['Iq_kind']; Iq = json.load(open('r7.json'))['Iq']
+S = {'X': [r['X'] for r in L4], 'X_lin': [r['X_lin'] for r in L4], 'X_quad': [r['X_quad'] for r in L4], 'Iq': Iq[:N + 1], 'split': K['split'], 'norm': K['norm'], 'q173': K['q173']}
+S['W'] = [S['X_quad'][n] - S['Iq'][n] for n in range(N + 1)]
+names = ['X', 'X_lin', 'X_quad', 'Iq', 'W', 'split', 'norm', 'q173']; ns = np.arange(1, N + 1)
+def tau(m): return sum(1 for d in range(1, m + 1) if m % d == 0)
+def omega(m):
+    c = 0; d = 2
+    while d * d <= m:
+        if m % d == 0:
+            c += 1
+            while m % d == 0: m //= d
+        d += 1
+    return c + (m > 1)
+forms = [lambda n: n, lambda n: n + 1, lambda n: n + 2, lambda n: 2 * n + 1, lambda n: 2 * n + 3]; fn = ['n', 'n+1', 'n+2', '2n+1', '2n+3']
+print('(0) exact: gcd of all values n = 1..320:', {k: math.gcd(*S[k][1:]) for k in names}); print('    zeros:', {k: [n for n in range(1, N + 1) if S[k][n] == 0][:12] for k in names})
+print('(1) residue classes: share of the variance of S(n)/n explained by n mod m (decimal); control: the same after shuffling n (mean of 20 shuffles)')
+random.seed(11)
+def eta2(y, lab):
+    y = np.asarray(y, float); tot = ((y - y.mean()) ** 2).sum(); w = 0.0
+    for c in set(lab): yy = y[[i for i, l in enumerate(lab) if l == c]]; w += ((yy - yy.mean()) ** 2).sum()
+    return 1 - w / tot
+for k in names:
+    y = [S[k][n] / n for n in range(1, N + 1)]; row = []
+    for m in (2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 30, 60, 120):
+        lab = [n % m for n in range(1, N + 1)]; e = eta2(y, lab); sh = []
+        for _ in range(20): l2 = lab[:]; random.shuffle(l2); sh.append(eta2(y, l2))
+        row.append('%d: %.2f (%.2f)' % (m, e, sum(sh) / 20))
+    print('   %-7s' % k, ' '.join(row))
+for m in (2, 3, 4, 6, 12):
+    print('   class means of S(n)/n by n mod %d:' % m)
+    for k in ('X', 'X_lin', 'X_quad', 'Iq', 'W'):
+        print('      %-7s' % k, ' '.join('%6.2f' % np.mean([S[k][n] / n for n in range(1, N + 1) if n % m == c]) for c in range(m)))
+print('   exact: gcd of the values in each class n mod m, where larger than the overall gcd 12:')
+for k in names:
+    for m in (2, 3, 4, 5, 6, 8, 10, 12):
+        for c in range(m):
+            g = math.gcd(*[S[k][n] for n in range(1, N + 1) if n % m == c]); 
+            if g > 12: print('      %s, n = %d mod %d: all values multiples of %d' % (k, c, m, g))
+print('(2) correlation of S(n)/n with tau of the five numbers and their sum (decimal):')
+T = {f: [tau(F(n)) for n in range(1, N + 1)] for f, F in zip(fn, forms)}; T['sum'] = [sum(T[f][i] for f in fn) for i in range(N)]
+for k in names:
+    y = np.array([S[k][n] / n for n in range(1, N + 1)]); y0 = np.array([S[k][n] for n in range(1, N + 1)], float)
+    print('   %-7s' % k, ' '.join('%s %.2f' % (f, np.corrcoef(y, T[f])[0, 1]) for f in fn + ['sum']), '| S itself against n: %.2f, against n * tau-sum: %.2f' % (np.corrcoef(y0, ns)[0, 1], np.corrcoef(y0, ns * np.array(T['sum']))[0, 1]))
+print('   record shells (new maxima of S(n)/n is not used; new maxima of S(n)):')
+for k in ('X', 'X_lin', 'X_quad', 'Iq'):
+    rec = []; mx = -1
+    for n in range(1, N + 1):
+        if S[k][n] > mx: mx = S[k][n]; rec.append(n)
+    print('   %-7s' % k, rec[-22:])
+print('(3) scaling: mean of S(kn)/S(n) and its spread (decimal), n with kn <= 320 and S(n) > 0:')
+for k in ('X', 'X_lin', 'X_quad'):
+    row = []
+    for mul in (2, 3, 4, 5):
+        r = [S[k][mul * n] / S[k][n] for n in range(4, N // mul + 1) if S[k][n] > 0]; row.append('k=%d: mean %.2f sd %.2f' % (mul, np.mean(r), np.std(r)))
+    print('   %-7s' % k, ' ; '.join(row))
+print('(4) block sums over shells 1-80, 81-160, 161-240, 241-320 and shares of the kinds in Iq:')
+for k in names: print('   %-7s' % k, [sum(S[k][a:a + 80]) for a in (1, 81, 161, 241)])
+print('   shares split / norm / q173 of Iq per block:', [tuple(round(sum(S[k][a:a + 80]) / sum(S['Iq'][a:a + 80]), 3) for k in ('split', 'norm', 'q173')) for a in (1, 81, 161, 241)])
+print('   block means of S(n)/n:', {k: [round(float(np.mean([S[k][n] / n for n in range(a, a + 80)])), 2) for a in (1, 81, 161, 241)] for k in names})
+```
+
+r11b.py:
+
+```python
+# Round 11, part 2: (a) the conic of every quadratic pair on a level plane is non-degenerate at infinity (for the bound X(n) = O(n^(1+eps)));
+# (b) parity law per block; (c) regression on small-divisor indicators, fitted on the independently confirmed shells, predicted on the rest, with a shuffled control;
+# (d) quotient laws.  Integers exact; statistics in decimals (size only).
+import sys, json, math, random, collections
+sys.argv = [sys.argv[0], '8', '0']
+src = open('r9d.py').read(); exec(src.split("# ---------- (a) ----------")[0])
+import numpy as np
+E3 = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]
+cnt = collections.Counter()
+for j in MID:
+    zj = [zvec(j, e) for e in E3]
+    for i in MID:
+        if i == j or linflag(j, i): continue
+        qv = lambda t: Hval(i, [sum(t[k] * zj[k][m] for k in range(3)) for m in range(4)])
+        # q on the plane al + be + ga = 0: binary form in (x, y) = (al, be), ga = -x - y
+        A = qv((1, 0, -1)); Cc = qv((0, 1, -1)); B = qv((1, 1, -2)) - A - Cc; D0 = B * B - 4 * A * Cc
+        cnt['zero' if D0 == 0 else ('square' if issq(D0) else ('negative' if D0 < 0 else 'positive, not a square'))] += 1
+print('(a) discriminant of the level form q of the partner on the plane al + be + ga = 0, all quadratic ordered pairs:', dict(cnt), 'total', sum(cnt.values()))
+L4 = json.load(open('r4long_0_320.json')); ind = json.load(open('indep/results/indep_D.json'))['dodecahedron_whole']; NC = len(ind) - 1
+assert all(ind[n] == L4[n]['a'] for n in range(NC + 1)); N = 320; K = json.load(open('r11k.json'))['Iq_kind']; Iq = json.load(open('r7.json'))['Iq']
+S = {'X': [r['X'] for r in L4], 'X_lin': [r['X_lin'] for r in L4], 'X_quad': [r['X_quad'] for r in L4], 'Iq': Iq[:N + 1], 'split': K['split'], 'norm': K['norm'], 'q173': K['q173']}
+S['W'] = [S['X_quad'][n] - S['Iq'][n] for n in range(N + 1)]; names = ['X', 'X_lin', 'X_quad', 'Iq', 'W', 'split', 'norm', 'q173']
+print('    independent count confirms a(n) for n = 0..%d' % NC)
+def tau(m): return sum(1 for d in range(1, m + 1) if m % d == 0)
+forms = [lambda n: n, lambda n: n + 1, lambda n: n + 2, lambda n: 2 * n + 1, lambda n: 2 * n + 3]
+print('(b) parity: sum over even n / sum over odd n, per block of 80 shells:')
+for k in names: print('   %-7s' % k, ['%.3f' % (sum(S[k][n] for n in range(a, a + 80) if n % 2 == 0) / max(1, sum(S[k][n] for n in range(a, a + 80) if n % 2))) for a in (1, 81, 161, 241)])
+print('    exact: W(n) for even n against the two odd neighbours: W(n) > W(n-1) and W(n) > W(n+1) at', sum(1 for n in range(2, 320, 2) if S['W'][n] > S['W'][n - 1] and S['W'][n] > S['W'][n + 1]), 'of', len(range(2, 320, 2)), 'even n ; X_quad:', sum(1 for n in range(2, 320, 2) if S['X_quad'][n] > S['X_quad'][n - 1] and S['X_quad'][n] > S['X_quad'][n + 1]))
+print('(c) regression S(n) ~ n * (c0 + sum of c[L, k] [k divides L(n)]), L of the five numbers, k in 2, 3, 4, 5, 6, 7, 8, 9, 10, 12; fitted on n <= %d, predicted on the rest:' % NC)
+ks = (2, 3, 4, 5, 6, 7, 8, 9, 10, 12)
+def design(nlist, perm=None):
+    rows = []
+    for n in nlist:
+        m = n if perm is None else perm[n]
+        rows.append([n] + [n * (F(m) % k == 0) for F in forms for k in ks] + [1.0])
+    return np.array(rows, float)
+random.seed(5); fit = list(range(1, NC + 1)); tst = list(range(NC + 1, N + 1)); perm = list(range(N + 1)); p2 = perm[1:]; random.shuffle(p2); perm = [0] + p2
+for k in names:
+    y = np.array([S[k][n] for n in range(N + 1)], float); out = []
+    for nm, pm in (('true n', None), ('shuffled n', perm)):
+        Xf = design(fit, pm); co = np.linalg.lstsq(Xf, y[fit], rcond=None)[0]; pr = design(tst, pm) @ co; res = y[tst] - pr
+        base = np.linalg.lstsq(design(fit, pm)[:, [0, -1]], y[fit], rcond=None)[0]; rb = y[tst] - design(tst, pm)[:, [0, -1]] @ base
+        out.append('%s: unexplained share on the test shells %.3f (line in n alone: %.3f), largest error %.0f' % (nm, (res ** 2).sum() / ((y[tst] - y[tst].mean()) ** 2).sum(), (rb ** 2).sum() / ((y[tst] - y[tst].mean()) ** 2).sum(), abs(res).max()))
+    print('   %-7s' % k, ' | '.join(out))
+print('(d) quotient laws, exact maxima per block of 80 shells:')
+tp = [0] + [math.prod(tau(F(n)) for F in forms) for n in range(1, N + 1)]; ts = [0] + [sum(tau(F(n)) for F in forms) for n in range(1, N + 1)]
+from fractions import Fraction as Fr2
+for k in ('X', 'X_lin', 'X_quad', 'Iq', 'W'):
+    print('   %-7s max S/n:' % k, [str(max(Fr2(S[k][n], n) for n in range(a, a + 80))) for a in (1, 81, 161, 241)], '; min S/n:', [str(min(Fr2(S[k][n], n) for n in range(a, a + 80))) for a in (1, 81, 161, 241)])
+    print('           max S/(n * tau-sum):', ['%.3f' % max(S[k][n] / (n * ts[n]) for n in range(a, a + 80)) for a in (1, 81, 161, 241)], '; min:', ['%.3f' % min(S[k][n] / (n * ts[n]) for n in range(a, a + 80)) for a in (1, 81, 161, 241)])
+print('   Iq / tau-product: max per block', ['%.3f' % max(S['Iq'][n] / tp[n] for n in range(a, a + 80)) for a in (1, 81, 161, 241)], '; Iq <= X_quad at every shell:', all(S['Iq'][n] <= S['X_quad'][n] for n in range(N + 1)))
+print('   exact on all 320 shells: X <= 66 n:', all(S['X'][n] <= 66 * n for n in range(1, N + 1)), '; for n >= 81: X <= 40 n:', all(S['X'][n] <= 40 * n for n in range(81, N + 1)), ', X >= 8 n:', all(S['X'][n] >= 8 * n for n in range(81, N + 1)), ', W >= 2 n:', all(S['W'][n] >= 2 * n for n in range(81, N + 1)), ', W <= 12 n:', all(S['W'][n] <= 12 * n for n in range(81, N + 1)))
+print('FINAL ok')
+```
