@@ -30,6 +30,19 @@ d(f"/-- Goldberg's double bee-cell 12-VI (the trapezo-rhombic dodecahedron) -/\n
 d(f"/-- Goldberg's 12-VI-0, the reduced trapezo-rhombic dodecahedron -/\ndef reducedBee : Set Space := convexHull ℝ {lit('rbeePts', 'P6Bee0.lean')}")
 d(blk('p6XVIIIcone', 'P6Halves.lean'))
 d(blk('p6XIXcone', 'P6Halves.lean'))
+d('/-- the member of 10-XXV whose faces are counted (Section 4) -/\ndef fd10XXV : Set Space := tenOfDiamonds ∩ {z | inner ℝ (!₂[0, 0, 1] : Space) z ≤ 1 / 2}')
+d('/-- the member of 10-XIII whose faces are counted (Section 4) -/\ndef fd10XIII : Set Space := pencil ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}')
+d('/-- the member of 10-XX whose faces are counted (Section 4) -/\ndef fd10XX : Set Space := trap12V ∩ {z | inner ℝ (!₂[8, 0, 1] : Space) z ≤ 0}')
+d('/-- the member of 10-XXI whose faces are counted (Section 4) -/\ndef fd10XXI : Set Space := cell12 1 (2 : ℝ) (1 / 2) (1 / 2) 1 ∩ {z | inner ℝ (!₂[3, 1, 0] : Space) z ≤ 0}')
+d('/-- the member of 10-XXII whose faces are counted (Section 4) -/\ndef fd10XXII : Set Space := truncOct ∩ {z | inner ℝ (!₂[2, 2, -1] : Space) z ≤ 0}')
+d('/-- the member of 10-XXVI whose faces are counted (Section 4) -/\ndef fd10XXVI : Set Space := truncOct ∩ {z | inner ℝ (!₂[0, 0, 1] : Space) z ≤ 0}')
+d('/-- the member of 10-XVIII whose faces are counted (Section 4) -/\ndef fd10XVIII : Set Space := truncOct ∩ p6XVIIIcone')
+d('/-- the member of 10-XIX whose faces are counted (Section 4) -/\ndef fd10XIX : Set Space := truncOct ∩ p6XIXcone (1 / 3)')
+d('/-- the member of 10-XV whose faces are counted (Section 4) -/\ndef fd10XV : Set Space := doubleBee ∩ {z | inner ℝ (!₂[2, 1, 3] : Space) z ≤ 0}')
+d('/-- the member of 10-XVI whose faces are counted (Section 4) -/\ndef fd10XVI : Set Space := doubleBee ∩ {z | inner ℝ (!₂[1, 1, 1] : Space) z ≤ 0}')
+d('/-- the member of 10-XVII whose faces are counted (Section 4) -/\ndef fd10XVII : Set Space := doubleBee ∩ {z | inner ℝ (!₂[1, 0, 2] : Space) z ≤ 0}')
+d('/-- the member of 10-XII whose faces are counted (Section 4) -/\ndef fd10XII : Set Space := reducedBee ∩ {z | inner ℝ (!₂[1, 1, 1] : Space) z ≤ 0}')
+d('/-- the member of 10-XIV whose faces are counted (Section 4) -/\ndef fd10XIV : Set Space := reducedBee ∩ {z | inner ℝ (!₂[1, 0, 2] : Space) z ≤ 0}')
 for n in ('sidesSum', 'countSum', 'RowCounts'):
     d(blk(n, 'P6Halves.lean'))
 d('/-- **face data** (as Part IV): `P` is the convex hull of `nv` distinct corners; `nf` face planes with every corner on the side `≤`, the\nincidences, `ne` edges (pairs of planes sharing two corners), Euler, and Goldberg\'s face-vertex formula read from `fs` and `vs` -/\n' + blk('FaceData', 'Statement4.lean'))
@@ -83,6 +96,12 @@ T = [  # name, binders, conclusion, proof, doc
   'control: read as (32) it passes'),
  ('goldberg10_rows_pass', '', 'ROWS', f'exact {G}p6_rows_pass', 'control: every other printed row of the table passes the counts'),
 ]
+CUTS = json.load(open('scripts/cuts6_summary.json'))
+for name, sym, nv, nf, E, fsl, vsl, form in CUTS:
+    fsl = [tuple(x) for x in fsl]; vsl = [tuple(x) for x in vsl]
+    lean = name if name.startswith('fd') else 'reducedBee'
+    T.append((f"goldberg{sym.replace('-', '')}_faces", '', f'FaceData {lean} {nv} {nf} {E} {fsl} {vsl}', f'exact {G}p6_{name}_faces',
+              f'{sym}: corners, faces, edges and formula {form} of the member counted'))
 ROWS = json.load(open('scripts/rows6.json'))
 rowprop = ' ∧\n    '.join(f'RowCounts {r[0]} {r[1]} 10 {r[2]}' for r in ROWS)
 T = [(n, b, c.replace('ROWS', rowprop), p, doc) for n, b, c, p, doc in T]

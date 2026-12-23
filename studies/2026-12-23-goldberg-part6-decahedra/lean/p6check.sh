@@ -35,4 +35,4 @@ PY
 echo "PROGRESS 0.5 comparator"
 bash scripts/verify-comparator.sh 2>&1 | tail -30
 st=$?
-[ "$n" = "21" ] && [ "$bad" = "0" ] && [ $st -eq 0 ] && echo "FINAL ok"
+[ "$n" = "35" ] && [ "$bad" = "0" ] && [ $st -eq 0 ] && echo "FINAL ok"

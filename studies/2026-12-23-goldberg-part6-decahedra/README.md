@@ -22,3 +22,8 @@ Round 2 (23 Dec):
 | scripts/cluster_lattice.py | 74-74 inside the Lean pinwheel tiling of 7-XXVII: no convex union of four tiles is 74-74 (the cluster uses both hands, the tiling one), so the existing certificate does not give 10-XXIII |
 | scripts/fig_parents6.py | Figure 2, the eight parents with exact formulas |
 | lean/gen_facedata6.py | P6FaceData.lean: face data of 10-II (8 corners, 10 faces, 16 edges, 28-404) for goldberg10II_faces |
+Round 3 (23 Dec):
+| script | purpose and outcome |
+|---|---|
+| scripts/cluster_search2.py | tilings of 74-74: none by translates (four triangular faces); no 74-74 among edge-connected 4-tile sets of the pinwheel tiling T1; T2 (point reflection) is not a tiling |
+| lean/P6Cut.lean, lean/gen_cuts6.py, lean/FilledByDef.lean | hull_cut lemma; PCerts (#134 v3 HexaFill) of 7 parents and 16 cut pieces; face data of 13 cut pieces and 12-VI-0 (all equal to Goldberg's printed rows) |
