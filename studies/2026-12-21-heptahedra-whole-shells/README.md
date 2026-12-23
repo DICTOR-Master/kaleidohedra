@@ -136,3 +136,14 @@ commit 9825601 (lib/HeptaAngles/Whole, HeptaFormula/Whole, HeptaGnomon/Whole, Bl
 
 - Job dod-r6hagg-2312 (23 Dec 2026, FINAL ok): DICTO's Hägg parallel for the dodecahedron merges, results/dodecahedron-formula-2312.md, Round 6.
 - Job dod-r7forms-2312 (23 Dec 2026, FINAL ok): quadratic forms, duality and face-centre tests (DICTO), results/dodecahedron-formula-2312.md, Round 7.
+
+## Avenues map (DICTO, 23 Dec 2026: "having discovered this infinite growth of heptahedra, I feel duty bound to explore every possible avenue")
+Order decided 23 Dec (1a 2a). Each avenue ends in a result or a named obstacle.
+- [running] Dodecahedron angles: rounds 1–14 (Ford's method, gap test); OEIS worksheet after.
+- 1. Lean: the proved results made permanent: icosahedron formula, half-shell law, dodecahedron bounds and golden pairs (angle-shells version 2, in progress); then L(n) (Theorem 11.1), the pyritohedron bound G(n) (Theorem 12.3), the conic and wall families (Theorems 12.1, 12.2).
+- 2. Other counts of the same growth: distinct distances from the centre per shell; distinct corner positions; faces and surface per shell.
+- 3. Other bodies: the cuboctahedron and rhombic dodecahedron builds of #126; Archimedean and Catalan solids; the tetrahedra of the tetrahedra paper.
+- 4. The carbon-cage link: compare the shells with fullerene growth series (Goldberg–Coxeter construction).
+- 5. 4D: the same growth on the 120-cell and 600-cell (DICTO's Alice and Red Queen slices).
+- 6. DICTO's subdivision view: shrinking pieces inside a fixed dodecahedron; volume and contact counts as new sequences.
+- 7. A paper gathering the angle sequences (reference for the OEIS entries).
