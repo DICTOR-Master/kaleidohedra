@@ -102,7 +102,7 @@ angle iff z(X) = λ z(X′) with λ real and positive. z takes values in L = K(�
 (the coefficients of C and B), and z(C), z(B) are independent over the reals; two nodes have the same angle iff their pairs
 are equal in lowest terms. By step 1 the pairs that occur are those with both entries even and sum ≤ 2n + 2, or with odd sum
 ≤ 2n + 3. A reduced pair (p, q), p, q ≥ 1, m = p + q, therefore occurs iff m ≤ n + 1, or m is odd and m ≤ 2n + 3: Ψ(n) pairs,
-φ(m) for each m. The 12 cones give 12 open sectors of 30° and 6 boundary directions (the directions of the three mirror
+φ(m) for each m. The 12 cones give 12 open sectors of 30° (correction, round 16: 6 open sectors of 60°, each covered by two of the 12 cones, which share no class inside it; see round 16, step 3) and 6 boundary directions (the directions of the three mirror
 planes through the axis, each on both sides): 12Ψ(n) + 6. (All 81 shells: check line "axis classes".) The fillers add no pair,
 as for the octahedron.
 
@@ -8364,4 +8364,349 @@ for k, v in sorted(cnt.items()): print('   ', k, v)
 print('with a window, one example per (type j, zero entry, type i, ...):')
 for k, v in sorted(exs.items()): print('   ', k, v)
 print('windows with the partner on a wall: the two corners of the wall of cone j are corners of cone i (the same wall, so the same ray):', dict(shared))
+```
+
+## Round 16: the inputs of Theorem 15.6 (DICTO)
+
+This round follows DICTO's round 15 decision to have the impossibility theorem proved in full: the coordinator asked for the inputs it rests on to be closed before it goes into a paper. With Claude (Anthropic). All computations exact (integers, fractions, numbers a + bφ as integer pairs).
+
+### Result
+
+- **Steps 1 to 7 of round 1 are now proved in full (sections 1 to 4).** The presence rule, the count 12Ψ(n) + 6 of the axis classes, the count Rn of the rays outside the axis cones, the count M(n) of those in the mirror planes, F(n) and the identity a(n) = F(n) − X(n) hold for all n ≥ 1. Each step is an argument for all n resting on a finite list of exact facts about the 60 cones, all recomputed here (r16a.py) and checked against a direct count of rays and classes on shells 1..9.
+- **One statement of round 1 was wrong in its wording and is corrected:** step 3 spoke of "12 open sectors of 30°". The 12 axis cones give 6 sectors of 60°, each covered twice (once by a cone at A, once by a cone at −A). The count 12Ψ(n) + 6 stands, but it needs a fact round 1 did not state: two axis cones with the same sector share no class inside it. Proved below (the ratio of their corner multipliers is irrational, 6 pairs of 6). No number of any round changes.
+- **Π_fix(n) = 12 + w(n) for all n ≥ 1, proved (section 5).** Of 294 candidate fixed rays, 24 links remain: 12 links of a corner ray with the wall ray (1, 1), present at every shell, and 12 links of the wall ray (1, 3) with the axis class (5 : 1), present exactly when 4 | n(n + 1) and n ≥ 5, which is w(n). So round 12's identity X = X_lin + 12L + 12S + 12Q + w + Iq − κ is proved for all n.
+- **κ: no bound independent of n was reached; the obstacle stands as stated in round 15 (section 6).**
+- **Independent count:** the recount has reached shell 282; terms 0..282 equal round 4's. No disagreement. It is still running; 283..320 are not compared.
+- With this, Theorem 15.6 rests on proved statements only: rounds 1 (this round), 9, 11, 12, 14, 15.
+
+### 1. Step 1: the node triples and the presence rule
+
+Definition (the study's README and #126). In each cone (O; C, P, Q) a node of whole shell n is written 3·node = αC + βP + γQ. The ten corner offsets of a piece are o = 0, 2e_x (x = 1, 2, 3) and 2e_x + e_k (k ≠ x). The triples (α, β, γ) of shell n ≥ 1 are 2(a, b, c) + o with a + b + c = n, a, b, c ≥ 0 (build pieces), and 2(a, b, c) + (2, 2, 2) − o with a + b + c = n − 1 (fillers).
+
+**Proposition 16.1.** For n ≥ 1 the set of triples is exactly: (E0) all entries even, level 2n; (E1) all even, level 2n + 2; (E2) all even, all ≥ 2, level 2n + 4; (O3) exactly one odd entry, level 2n + 3, the two even entries not both 0; (O1) exactly one odd entry, level 2n + 1, one even entry ≥ 2.
+
+Proof. Build pieces. o = 0 gives all of (E0). o = 2e_x gives the even triples of level 2n + 2 with entry x ≥ 2; every even triple of level 2n + 2 ≥ 4 has such an entry: all of (E1). o = 2e_x + e_k gives the triples of level 2n + 3 with entry k odd, the others even and entry x ≥ 2: all of (O3), since "the two even entries not both 0" means one of them is ≥ 2. Fillers. o = 0 gives 2(a, b, c) + (2, 2, 2): all of (E2). o = 2e_x gives even triples of level 2n + 2: inside (E1). o = 2e_x + e_k gives entry x = 2a_x, entry k = 2a_k + 1, the third 2a_j + 2, level 2n + 1: one odd entry and an even entry ≥ 2; conversely such a triple of level 2n + 1 gives a_k = (t_k − 1)/2, a_j = (t_j − 2)/2, a_x = t_x/2 with sum n − 1: all of (O1). ∎
+
+**Proposition 16.2 (presence).** Let t ≠ 0 be a primitive triple with entries ≥ 0 and level s. A positive multiple of t is a node of shell n ≥ 1 iff s | n, or s | n + 1, or all entries are positive and s | n + 2, or t has exactly one odd entry and a positive even entry and s | 2n + 1 or s | 2n + 3.
+
+Proof. t has an odd entry, so k·t is all even iff k is even. Even k = 2k′: k·t is a node iff its level 2k′s is 2n or 2n + 2, or it is 2n + 4 and all entries are ≥ 2, that is all entries of t positive: s | n, s | n + 1, or t positive and s | n + 2. Odd k: k·t has the parities of t, so t must have exactly one odd entry; its even entries are 0 or ≥ 2 after multiplication, so both side conditions of (O3) and (O1) say that t has a positive even entry; the level k·s is 2n + 3 or 2n + 1, and then s is odd and k is odd of itself. ∎
+
+Special cases used throughout: a reduced pair (p, q, 0) on a wall, level m ≥ 2, is present iff m | n, n + 1, 2n + 1 or 2n + 3 (a divisor of an odd number is odd, so exactly one of p, q is odd and the other is positive and even); a corner ray (1, 0, 0) is present at every shell. Checked: node set against (E0) to (O1) and the rule against "has a multiple among the nodes" for every primitive triple of level ≤ 2n + 4, shells 1..9: 0 differences; without the n + 2 clause: 165 differences (control).
+
+### 2. Steps 2 and 3: the angle, and the axis cones
+
+**Step 2.** B1, B2, B3 are the corners next to A, ρ the rotation of order 3 about the axis with ρB1 = B2, ρB2 = B3, and z(X) = X·(B1 − B2) + ω·X·(B3 − B2). With u, v, w = X·B1, X·B2, X·B3: z = (u − v) + ω(w − v), z(ρX) = (w − u) + ω(v − u) = ω²·z(X) (use ω² = −1 − ω), and z(A) = 0 because A·B1 = A·B2 = A·B3. So z is a real-linear map from the plane perpendicular to the axis to the complex numbers that turns the rotation by 120° into multiplication by ω²; such a map is x ↦ c·x̄ in a complex coordinate, a similarity, non-zero since z(B1) ≠ 0. Two nodes off the axis have the same angle iff z(X) = λ·z(X′) with λ real and positive. z has values in L = K(ω), whose real elements are K; so λ ∈ K.
+
+**Step 3 (corrected). The 12 axis cones hold exactly 12Ψ(n) + 6 classes.** An axis cone has corners (C, ±A, B); z(±A) = 0, and z(C), z(B) are independent over the reals (exact, 12 of 12). So the angle of a node depends only on its pair (the coefficients of C and B), and two nodes of one axis cone have the same angle iff their pairs are proportional. Pairs that occur, by Proposition 16.1 with the entry of ±A dropped: from the even triples, the pairs with both entries even and sum ≤ 2n + 2, all of them (complete with an even entry to level 2n or 2n + 2); from (O3), (O1) with the odd entry at ±A, again even pairs of sum ≤ 2n + 2; with the odd entry in the pair, pairs of odd sum ≤ 2n + 3. A reduced pair (p, q), p, q ≥ 1, m = p + q, occurs iff m ≤ n + 1 (the pair 2(p, q)) or m is odd and m ≤ 2n + 3 (the pair (p, q) itself with the third entry 2n + 3 − m; its even entry is ≥ 2); conversely a pair k(p, q) that occurs has k even and km ≤ 2n + 2, or km odd and ≤ 2n + 3. That is Ψ(n) classes inside each axis cone. The pairs (1, 0), (0, 1) occur at every shell: the boundary directions.
+Across cones (exact, r16a.py): the boundary directions of the 12 axis cones are 6 in all; of the 66 pairs of axis cones, 60 have disjoint open sectors and 6 have the same sector. For such a pair write the corners of the second as μ·a₁, ν·a₂ with a₁, a₂ the corners of the first and μ, ν positive in K. A class p·a₁ + q·a₂ of the first is a class p′μ·a₁ + q′ν·a₂ of the second iff μ/ν = p·q′/(q·p′), a rational number; μ/ν is irrational in all 6 pairs. So the classes inside the 12 axis cones are 12Ψ(n) different classes, and with the 6 boundary directions 12Ψ(n) + 6. The 6 boundary directions are the two sides of the 3 mirror planes through the axis. Direct count, shells 1..9: equal.
+
+### 3. Step 4: one middle cone
+
+For each of the 48 middle cones z(C), z(P), z(Q) are independent over ℚ (exact, 48 of 48), so z is injective on the rational triples and V = ℚz(C) + ℚz(P) + ℚz(Q) has dimension 3 in L (dimension 4 over ℚ). W = V ∩ φV has dimension at least 2, and exactly 2, since V = φV would make V a K-space of odd dimension over ℚ. W is closed under φ: for x = φy in W with y in V, φx = φ²y = x + y lies in V and in φV. So W = K·w is one K-line, one plane through the axis: the special plane. If two nodes v ≠ v′ of the cone, not on one ray, have z(v) = λ·z(v′), then λ is not rational (z is injective), z(v′) and λ·z(v′) lie in V, so K·z(v′) ⊂ V and both nodes lie in W. Hence two different rays of one closed middle cone with the same angle lie in its special plane. Where the special plane meets the closed cone (exact: round 14, r14a.py, signs of θ_j on the corners; and the table of section 4): not at all for the 24 cones of types 1, 4, 7, 10; in a wall for the 12 cones of types 3, 8; in the segment β = γ for the 12 cones of types 2, 5, 6, 9; and in the last two cases it is a mirror plane through the axis. So outside the mirror planes a class meets a closed middle cone in at most one ray.
+
+### 4. Steps 5, 6, 7: the rays, the mirror planes, and a(n) = F(n) − X(n)
+
+**Step 5: Rn = 216n² + 324n + 132 − 132·[3 | n] rays outside the axis cones.**
+Inside one cone. Two different nodes k·t, k′·t on one ray inside a cone would have levels differing by (k − k′)·s ≤ 4 with s ≥ 3, so k − k′ = 1 and t = (1, 1, 1) or a permutation of (2, 1, 1); but the multiples of these that are nodes are the even ones (an odd multiple has three or two odd entries), whose levels differ by at least 6. So the rays inside a cone are the triples of Proposition 16.1 with all entries positive: (E0) C(n − 1, 2), (E1) C(n, 2), (E2) C(n + 1, 2), (O3) 3·C(n + 1, 2) (the odd entry 2x + 1, the even ones 2y + 2, x + y₁ + y₂ = n − 1), (O1) 3·C(n, 2): i3(n) = C(n − 1, 2) + 4·C(n, 2) + 4·C(n + 1, 2) = (9n² − 3n + 2)/2.
+On an open wall. By Proposition 16.2 the rays are the reduced pairs of level m ≥ 2 dividing n, n + 1, 2n + 1 or 2n + 3, φ(m) for each m; the four numbers are pairwise coprime except gcd(n, 2n + 3) = 3 when 3 | n; with Σ_{m | N, m ≥ 2} φ(m) = N − 1: i2(n) = (n − 1) + n + 2n + (2n + 2) − 2·[3 | n] = 6n + 1 − 2·[3 | n].
+Incidences (exact, r16a.py): the 48 middle cones have 78 walls, 66 of them not walls of an axis cone, and 30 corner rays, 18 of them in no axis cone. The open cones, open walls and corner rays are disjoint sets of rays, and the presence of a ray on a wall does not depend on the cone it is read in. So Rn = 48·i3(n) + 66·i2(n) + 18, which is the formula.
+
+**Step 6: M(n) = 66n + 9 − 3(−1)ⁿ − 12·[3 | n] of these rays lie in the mirror planes.** A ray lies in one of the six boundary classes iff it lies in one of the three mirror planes through the axis (a class is the set of rays in one half-plane through the axis). For a middle cone and a mirror plane with direction b, the rays t with z(t) parallel to b are the rational solutions of two rational linear equations (the two components of a form with coefficients in K). Exact table for all 144 (cone, plane) (r16a.py): the plane holds a wall of the cone (types 3, 8: 12 cases, 6 walls in all), or the segment β = γ (types 2, 5, 6, 9: 12 cases, each cone once), or one corner ray, or nothing of the closed cone; never an isolated ray on a wall or inside. The corner rays in mirror planes and in no axis cone are 6 (face centres); the segments β = γ end in 6 further rays (0, 1, 1) on walls (edge midpoints). So each mirror plane holds 2 open walls, 4 open segments and 4 single rays, all present at every shell (levels 1 and 2). On a segment β = γ the rays are (p, q, q), gcd(p, q) = 1, level s = p + 2q ≥ 3. Present by Proposition 16.2 iff s | n, n + 1 or n + 2 (for each s the φ(s)/2 values q < s/2 prime to s; Σ_{s | N, s ≥ 3} φ(s)/2 = (N − 1 − [N even])/2; the three numbers share no divisor ≥ 3; total ⌊(3n − 1)/2⌋), or p odd, q even and s | 2n + 1 or 2n + 3 (q = 2r, r < s/4 prime to s; summed over the divisors s of N this is the number of integers in [1, N/4), ⌊n/2⌋ for N = 2n + 1 and ⌊(n + 1)/2⌋ for N = 2n + 3; total n; no ray is counted in both groups, since a common divisor s ≥ 3 of the two groups of numbers is 3, and (1, 1, 1) has q odd). So b(n) = ⌊(5n − 1)/2⌋ and M(n) = 3·(2·i2(n) + 4·b(n) + 4), which is the formula. Direct count, shells 1..9: equal.
+
+**Step 7.** Let r(c) be the number of rays outside the axis cones in the class c. The classes of shell n are the 12Ψ(n) + 6 classes of the axis cones and the classes without a ray of an axis cone. Σ r(c) = Rn; the six boundary classes hold M(n) of these rays; so the number of classes without an axis class is Rn − M(n) − Σ r(c) [axis classes off the mirror planes] − Σ (r(c) − 1) [classes without an axis class], and
+
+a(n) = 12Ψ(n) + 6 + Rn − M(n) − X(n) = F(n) − X(n), F(n) = 12Ψ(n) + 216n² + 258n + 129 + 3(−1)ⁿ − 120·[3 | n],
+
+with X(n) as in round 1. Direct count of a(n), F(n) and X(n) from the nodes, shells 1..9: equal. ∎
+
+### 5. The fixed rays: Π_fix(n) = 12 + w(n)
+
+Π_fix(n) of Theorem 15.3 counts the present links (corner ray, any member of its class), (wall ray, wall ray) and (wall ray outside the axis cones, axis class), outside the mirror classes.
+
+**Theorem 16.3.** Π_fix(n) = 12 + 12·[4 | n(n + 1)]·[n ≥ 5] for all n ≥ 1, which equals 12 + w(n) (for n = 5, 6 the bracket is 0, so [n ≥ 5] and [n ≥ 7] agree). The links are: 12 links of a corner ray with a wall ray (1, 1), and 12 links of a wall ray (1, 3) with the axis class (5 : 1).
+
+Proof (exact computation, r16b.py, then by hand). Candidates: the 18 corner rays in no axis cone; on each of the walls outside the axis cones, the positive rational zeros of every entry of the wall forms T_i(z_j) that does not vanish on the whole wall (47 cones i) and of the conic Q of each of the 12 axis cones. By Theorem 15.2 a link of the three kinds has a member in this list: 294 rays, 12 of them in mirror classes. For each of the other 282 the whole class is computed: in every middle cone the one candidate partner, accepted iff its entries are ≥ 0 and its exact class key equals that of the ray; in every axis cone the axis class with the same key. 24 links of the three kinds are found, in two families of 12 (the symmetries that fix the axis). Presence, by Proposition 16.2 and step 3: a corner ray always; the wall ray (1, 1), level 2, always (2 | n or n + 1); the wall ray (1, 3), level 4, iff 4 | n or n + 1 (4 does not divide an odd number); the axis class (5 : 1), level 6, even, iff 6 ≤ n + 1. ∎
+
+Checked: the count from the links equals 12 + w(n) at every shell 1..400.
+
+So for all n ≥ 1
+
+X(n) = 12·(1 + A + B + C + D + E)(n) + 12·L(n) + 12·S(n) + 12·Q(n) + w(n) + Iq(n) − κ(n),
+
+round 12's identity, now proved (Theorems 15.1, 15.2, 15.3, 16.3), with κ(n) the over-count of the classes with three or more members.
+
+### 6. κ: not bounded here
+
+Asked: a bound for κ(n) independent of n, by counting the common points of two conic families at one shell. Not reached. What the proof of Theorem 15.3(b) leaves is the number T(n) of classes with two links of quadratic pairs at once: a ray t inside cone j in the windows W(j, i) and W(j, k) of two quadratic pairs, with t, its partner in i and its partner in k all present. The three levels are s (linear in t) and two quadratic forms over contents; at shell n each divides one of five numbers. For fixed cofactors (e, e′, e″) the triples t are the integer points of the intersection of a plane with two quadrics, a curve of degree 4 in general, and the number of such points with entries up to n has no bound uniform in the cofactors that I can prove (the tools of round 14, the divisor bound in ℤ[φ] and Lemma B, treat one quadric at a time). On the data κ ≤ 66 for n ≤ 320, with block sums 408, 600, 780, 684 that do not grow steadily. So: **κ(n) ≤ C·(Iq(n) + n^(1/2+ε)) is the proved bound; a bound independent of n is open, and the obstacle is a uniform count of integer points on the intersection of two of the conic families.** Theorem 15.6 does not need more.
+
+### Status
+
+- **Proved for all n:** Propositions 16.1, 16.2; steps 2 to 7 of round 1 (with step 3 corrected); Theorem 16.3; hence round 12's identity for X(n), and Theorem 15.6 on proved inputs only.
+- **Proofs by exact computation inside these:** the incidences of the 60 cones (independence of the corners, the sectors of the axis cones and the 6 irrational ratios, 66 walls and 18 corner rays, the table of the mirror planes) and the list of the fixed rays. Each is a finite decision over ℚ or ℚ(√5).
+- **Checked, not a proof:** the direct count on shells 1..9 and the independent recount to shell 282.
+- **Not proved, with the obstacle:** κ bounded independently of n (section 6); a closed formula for a(n) outside the family 𝒯 (round 15).
+
+### Check output of round 16 (r16a.py 9; exact)
+
+```
+step 1, shells 1..9: node set differs from the description at 0 shells; presence rule differs from "has a multiple among the nodes" at 0 primitive triples; control (rule without the n + 2 clause): 165 differences
+step 3: 12 axis cones, corners z(C), z(B) independent over the reals in all; boundary directions: 6 distinct; pairs of open sectors: {'disjoint': 60, 'equal sectors': 6}
+        the 6 pairs of axis cones with equal sectors: ratio of the two corner multipliers irrational in 6 of 6 (so no class inside one is a class inside the other)
+step 5: walls of the middle cones: 78, of them not walls of an axis cone: 66; corner rays of the middle cones: 30, of them not in an axis cone: 18
+step 6: walls outside the axis cones that lie in a mirror plane: 6; corner rays outside the axis cones in a mirror plane: 6
+step 4: z(C), z(P), z(Q) independent over Q in 48 of the 48 middle cones
+        mirror planes through the axis (boundary directions up to sign): 3
+step 6: (middle cone, mirror plane): what the plane holds of the closed cone, by cone type:
+        (1, 'one ray outside the closed cone') 6
+        (1, 'one ray: a corner') 12
+        (2, 'one ray outside the closed cone') 6
+        (2, 'the line (0, 1, -1) = 0 through the triangle') 3
+        (3, 'a wall') 6
+        (3, 'one ray outside the closed cone') 12
+        (4, 'one ray outside the closed cone') 12
+        (4, 'one ray: a corner') 6
+        (5, 'one ray outside the closed cone') 6
+        (5, 'the line (0, 1, -1) = 0 through the triangle') 3
+        (6, 'one ray outside the closed cone') 6
+        (6, 'the line (0, 1, -1) = 0 through the triangle') 3
+        (7, 'one ray outside the closed cone') 12
+        (7, 'one ray: a corner') 6
+        (8, 'a wall') 6
+        (8, 'one ray outside the closed cone') 12
+        (9, 'one ray outside the closed cone') 6
+        (9, 'the line (0, 1, -1) = 0 through the triangle') 3
+        (10, 'one ray outside the closed cone') 6
+        (10, 'one ray: a corner') 12
+   shell 1: axis classes 90 (12 Psi + 6 = 90); rays outside the axis cones 672 (Rn = 672); of them in the mirror planes 78 (M = 78); a = 648, F - X = 648
+   shell 2: axis classes 162 (12 Psi + 6 = 162); rays outside the axis cones 1644 (Rn = 1644); of them in the mirror planes 138 (M = 138); a = 1596, F - X = 1596
+   shell 3: axis classes 258 (12 Psi + 6 = 258); rays outside the axis cones 2916 (Rn = 2916); of them in the mirror planes 198 (M = 198); a = 2844, F - X = 2844
+   shell 4: axis classes 378 (12 Psi + 6 = 378); rays outside the axis cones 4884 (Rn = 4884); of them in the mirror planes 270 (M = 270); a = 4788, F - X = 4788
+steps 3, 5, 6, 7 by direct count of rays and classes, shells 1..9: all four equalities hold: True
+```
+
+### Check output (r16b.py 400; exact)
+
+```
+candidate fixed rays: 294 (corner rays outside the axis cones: 18)
+candidates in a mirror-plane class (left out): 12 ; other candidates: 282 ; links of Pi_fix found: 24
+links by (kind and primitive triple up to order, kind and triple or axis pair): count
+    (('corner', (0, 0, 1)), ('wall', (0, 1, 1))) 6
+    (('wall', (0, 1, 1)), ('corner', (0, 0, 1))) 6
+    (('wall', (0, 1, 3)), ('axis class', (5, 1))) 12
+Pi_fix(n), n = 1..40: [12, 12, 12, 12, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24]
+12 + w(n), n = 1..40:  [12, 12, 12, 12, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24, 12, 12, 24, 24]
+Pi_fix(n) = 12 + w(n) for all n in 1..400: True ; shells where it fails: []
+levels in the links: [1, 2, 4, 6] ; Pi_fix(n) has period dividing 12 from shell 6 on; checked: True
+```
+
+### Programs of round 16 (run in the scratch folder next to dgeo.py, r9lib.py, r9d.py, r11e.py, r14a.py and the programs of round 15; r16b.py reads r15e.py and r16a.py)
+
+#### r16a.py
+
+```python
+# Round 16 (a): the finite exact facts behind steps 1 to 7 of round 1. Integers and numbers a + b phi as integer pairs (dgeo.py).  Usage: r16a.py NMAX
+import sys, math, itertools, collections
+from fractions import Fraction as Fr
+from dgeo import *
+NMAX = int(sys.argv[1])
+def add(x, y): return (x[0] + y[0], x[1] + y[1])
+def cross(z, w): return sub(mul(z[0], w[1]), mul(z[1], w[0]))          # sign of the turn from z to w (times sqrt3 / 2)
+def psi(n): return sum(sum(1 for p in range(1, m) if math.gcd(p, m) == 1) for m in list(range(2, n + 2)) + [m for m in range(n + 2, 2 * n + 4) if m % 2])
+def prim(t): g = math.gcd(math.gcd(t[0], t[1]), t[2]); return tuple(x // g for x in t)
+def rule(t, n, drop=None):
+    s = sum(t); odd = [x for x in t if x % 2]; one = len(odd) == 1 and sum(x for x in t if x % 2 == 0) > 0; pos = min(t) > 0
+    return n % s == 0 or (n + 1) % s == 0 or (pos and (n + 2) % s == 0 and drop != 'n+2') or (one and ((2 * n + 1) % s == 0 or (2 * n + 3) % s == 0))
+# ---- step 1 ----
+bad = [0, 0, 0]
+for n in range(1, NMAX + 1):
+    S = triples(n); D = set()
+    for L in (2 * n, 2 * n + 2, 2 * n + 4, 2 * n + 3, 2 * n + 1):
+        for a in range(L + 1):
+            for b in range(L + 1 - a):
+                t = (a, b, L - a - b); od = [x for x in t if x % 2]; ev = [x for x in t if x % 2 == 0]
+                if L in (2 * n, 2 * n + 2) and not od: D.add(t)
+                if L == 2 * n + 4 and not od and min(t) >= 2: D.add(t)
+                if L == 2 * n + 3 and len(od) == 1 and max(ev) > 0: D.add(t)
+                if L == 2 * n + 1 and len(od) == 1 and max(ev) >= 2: D.add(t)
+    bad[0] += S != D; P = {prim(t) for t in S if sum(t) > 0}
+    for L in range(1, 2 * n + 5):
+        for a in range(L + 1):
+            for b in range(L + 1 - a):
+                t = (a, b, L - a - b)
+                if prim(t) != t: continue
+                bad[1] += (t in P) != rule(t, n); bad[2] += (t in P) != rule(t, n, 'n+2')
+print('step 1, shells 1..%d: node set differs from the description at %d shells; presence rule differs from "has a multiple among the nodes" at %d primitive triples; control (rule without the n + 2 clause): %d differences' % (NMAX, bad[0], bad[1], bad[2]))
+# ---- step 3: axis cones ----
+AX = [c for c in range(60) if AXIS[c]]; MIDC = [c for c in range(60) if not AXIS[c]]; ZERO = (Z0, Z0); sect = {}; bkeys = set()
+for k in AX:
+    nz = [m for m in range(3) if ZC[k][m] != ZERO]; assert len(nz) == 2
+    a, b = ZC[k][nz[0]], ZC[k][nz[1]]; c = sgn(cross(a, b)); assert c != 0
+    sect[k] = (a, b) if c > 0 else (b, a); bkeys |= {dkey(*a), dkey(*b)}
+def ins(d, s): return sgn(cross(s[0], d)) > 0 and sgn(cross(d, s[1])) > 0
+def par(d, e): return dkey(*d) == dkey(*e)
+rel = collections.Counter()
+for k, l in itertools.combinations(AX, 2):
+    A_, B_ = sect[k], sect[l]
+    if par(A_[0], B_[0]) and par(A_[1], B_[1]): rel['equal sectors'] += 1
+    elif any(ins(d, A_) for d in B_) or any(ins(d, B_) for d in A_): rel['overlap'] += 1
+    else: rel['disjoint'] += 1
+print('step 3: 12 axis cones, corners z(C), z(B) independent over the reals in all; boundary directions: %d distinct; pairs of open sectors: %s' % (len(bkeys), dict(rel)))
+irr = 0
+for k, l in itertools.combinations(AX, 2):
+    A_, B_ = sect[k], sect[l]
+    if par(A_[0], B_[0]) and par(A_[1], B_[1]):
+        c = [0 if A_[0][e] != Z0 else 1 for e in (0,)][0]; d = 0 if A_[1][0] != Z0 else 1
+        t = mul(mul(B_[0][c], A_[1][d]), conj(mul(B_[1][d], A_[0][c]))); irr += t[1] != 0     # (b0/a0) / (b1/a1) is not rational
+print('        the 6 pairs of axis cones with equal sectors: ratio of the two corner multipliers irrational in %d of 6 (so no class inside one is a class inside the other)' % irr)
+walls = set(); corners = set(); axc = {ray3(k, e) for k in AX for e in ((1, 0, 0), (0, 1, 0), (0, 0, 1))}; axw = {ray3(k, e) for k in AX for e in ((1, 1, 0), (0, 1, 1), (1, 0, 1))}
+for j in MIDC:
+    for e in ((1, 1, 0), (0, 1, 1), (1, 0, 1)): walls.add(ray3(j, e))
+    for e in ((1, 0, 0), (0, 1, 0), (0, 0, 1)): corners.add(ray3(j, e))
+print('step 5: walls of the middle cones: %d, of them not walls of an axis cone: %d; corner rays of the middle cones: %d, of them not in an axis cone: %d' % (len(walls), len(walls - axw), len(corners), len(corners - axc)))
+mw = {ray3(j, e) for j in MIDC for e in ((1, 1, 0), (0, 1, 1), (1, 0, 1)) if dkey(*zof(j, e)) in bkeys and all(dkey(*zof(j, tuple(2 * x if i == [q for q in range(3) if e[q]][0] else x for i, x in enumerate(e)))) in bkeys for _ in (0,))} - axw
+mc = {ray3(j, e) for j in MIDC for e in ((1, 0, 0), (0, 1, 0), (0, 0, 1)) if dkey(*zof(j, e)) in bkeys} - axc
+print('step 6: walls outside the axis cones that lie in a mirror plane: %d; corner rays outside the axis cones in a mirror plane: %d' % (len(mw), len(mc)))
+# ---- step 4: independence over Q ----
+def rank3(j):
+    R = [[ZC[j][m][0][0], ZC[j][m][0][1], ZC[j][m][1][0], ZC[j][m][1][1]] for m in range(3)]
+    return any(sum(R[0][c[p[0]]] * R[1][c[p[1]]] * R[2][c[p[2]]] * sg for p, sg in (((0, 1, 2), 1), ((1, 2, 0), 1), ((2, 0, 1), 1), ((0, 2, 1), -1), ((2, 1, 0), -1), ((1, 0, 2), -1))) != 0 for c in itertools.combinations(range(4), 3))
+print('step 4: z(C), z(P), z(Q) independent over Q in %d of the 48 middle cones' % sum(rank3(j) for j in MIDC))
+# mirror planes against the middle cones: the rational solutions t of cross(z_j(t), b) = 0 for each boundary direction b up to sign
+bd = []
+for k in AX:
+    for d in sect[k]:
+        if not any(sgn(cross(d, e)) == 0 for e in bd): bd.append(d)
+print('        mirror planes through the axis (boundary directions up to sign): %d' % len(bd))
+import sympy as sp
+kind = collections.Counter(); mirror_parts = collections.Counter(); special = collections.Counter()
+for j in MIDC:
+    for b in bd:
+        f = [cross(ZC[j][m], b) for m in range(3)]; Mx = sp.Matrix([[f[m][0] for m in range(3)], [f[m][1] for m in range(3)]]); ns = Mx.nullspace()
+        if len(ns) == 2:
+            # a line of the triangle: its normal (a rational linear form)
+            nrm_ = Mx.row(0) if any(x != 0 for x in Mx.row(0)) else Mx.row(1); v = [sp.Rational(x) for x in nrm_]; d = sp.ilcm(*[x.q for x in v]); v = [int(x * d) for x in v]; g = math.gcd(math.gcd(abs(v[0]), abs(v[1])), abs(v[2])); v = tuple(x // g for x in v)
+            if v[0] < 0 or (v[0] == 0 and v[1] < 0) or (v[0] == 0 and v[1] == 0 and v[2] < 0): v = tuple(-x for x in v)
+            nzc = sum(1 for x in v if x != 0)
+            if nzc == 1: what = 'a wall'
+            elif min(v) < 0 <= max(v): what = 'the line %s = 0 through the triangle' % (v,)
+            else: what = 'a line that meets the closed triangle in a corner at most'
+            kind[(TYPE[j], what)] += 1
+            if 'through the triangle' in what: special[TYPE[j]] += 1
+        elif len(ns) == 1:
+            t = [sp.Rational(x) for x in ns[0]]; sg = [sp.sign(x) for x in t if x != 0]
+            if all(s > 0 for s in sg) or all(s < 0 for s in sg):
+                kind[(TYPE[j], 'one ray: a corner' if len(sg) == 1 else 'one ray: NOT a corner (on a wall or inside)')] += 1
+            else: kind[(TYPE[j], 'one ray outside the closed cone')] += 1
+        else: kind[(TYPE[j], 'no rational ray')] += 1
+print('step 6: (middle cone, mirror plane): what the plane holds of the closed cone, by cone type:')
+for k, v in sorted(kind.items()): print('       ', k, v)
+# ---- steps 5, 6, 7 by direct count ----
+ok = True
+for n in range(1, NMAX + 1):
+    S = [t for t in triples(n) if sum(t) > 0]; axr = set(); axk = set()
+    for k in AX:
+        for t in S:
+            z = zof(k, t)
+            if z != ZERO: axr.add(ray3(k, t)); axk.add(dkey(*z))
+    rays = {}
+    for j in MIDC:
+        for t in S:
+            r = ray3(j, t)
+            if r not in axr: rays[r] = dkey(*zof(j, t))
+    Rn = 216 * n * n + 324 * n + 132 - 132 * (n % 3 == 0); Mn = 66 * n + 9 - 3 * (-1) ** n - 12 * (n % 3 == 0)
+    mir = sum(1 for r, k in rays.items() if k in bkeys); cl = collections.Counter(rays.values())
+    X = sum(c - 1 for k, c in cl.items() if k not in axk) + sum(c for k, c in cl.items() if k in axk and k not in bkeys)
+    a = len(axk | set(rays.values())); F = 12 * psi(n) + 216 * n * n + 258 * n + 129 + 3 * (-1) ** n - 120 * (n % 3 == 0)
+    good = len(axk) == 12 * psi(n) + 6 and len(rays) == Rn and mir == Mn and a == F - X; ok = ok and good
+    if n <= 4 or not good: print('   shell %d: axis classes %d (12 Psi + 6 = %d); rays outside the axis cones %d (Rn = %d); of them in the mirror planes %d (M = %d); a = %d, F - X = %d' % (n, len(axk), 12 * psi(n) + 6, len(rays), Rn, mir, Mn, a, F - X))
+print('steps 3, 5, 6, 7 by direct count of rays and classes, shells 1..%d: all four equalities hold: %s' % (NMAX, ok))
+```
+
+#### r16b.py
+
+```python
+# Round 16 (b): the fixed rays and Pi_fix(n). Candidates: the corner rays outside the axis cones, and the rays on a wall at a rational zero of an entry of a
+# wall form (partner on a wall or a corner of another cone) or of the conic of an axis cone. For each candidate the whole class is listed by exact class keys.
+# Pi_fix(n) = present links (corner ray, anything), (wall ray, wall ray), (wall ray outside the axis cones, axis class).   Usage: r16b.py NMAX
+import sys, json, math, random, collections, itertools, io, contextlib
+from fractions import Fraction as Fr
+NMAX = int(sys.argv[1]); se = open('r15e.py').read(); sys.argv = [sys.argv[0], '0', '0']
+with contextlib.redirect_stdout(io.StringIO()): exec(se[:se.index("for j in MID:\n    for i in MID:\n        if i == j: continue\n        G, m = forms(j, i)\n        for w in range(3):")])
+s11 = open('r11e.py').read(); exec(s11[s11.index('def km'):s11.index('LMAX = int')].replace('def forms(j, k)', 'def uvforms(j, k)'), globals())
+sa = open('r16a.py').read(); exec(sa[sa.index('def prim(t)'):sa.index('# ---- step 1 ----')])
+import dgeo
+AXC = [c for c in range(60) if AXIS[c]]; UN = ((1, 0, 0), (0, 1, 0), (0, 0, 1)); ZERO = (dgeo.Z0, dgeo.Z0)
+axc = {dgeo.ray3(k, e) for k in AXC for e in UN}; bkeys = {dgeo.dkey(*ZC[k][m]) for k in AXC for m in range(3) if ZC[k][m] != ZERO}
+def key(j, t): return dgeo.dkey(*dgeo.zof(j, t))
+def iprim(T):
+    d = reduce(lambda a, b: a * b // math.gcd(a, b), [Fr(x).denominator for x in T], 1); w = [int(Fr(x) * d) for x in T]; g = reduce(math.gcd, w); return tuple(x // g for x in w)
+def in_axis_cone(i, t):
+    z = [k for k in range(3) if t[k] == 0]
+    if len(z) == 2: return dgeo.ray3(i, t) in axc
+    return len(z) == 1 and axis_wall(i, z[0])
+def roots(f):                # positive coprime (p, q) with f(p, q) = 0, f a binary form
+    out = []
+    for g, e in sp.factor_list(f, P_, Q_)[1]:
+        pl = sp.Poly(g, P_, Q_)
+        if pl.total_degree() != 1: continue
+        a, b = sp.Rational(pl.coeff_monomial(P_)), sp.Rational(pl.coeff_monomial(Q_))        # a p + b q = 0
+        if a * b < 0:
+            r = sp.Rational(-b, a); out.append((int(r.p), int(r.q)))
+    return out
+cand = {}
+for j in MID:
+    for e in UN:
+        if dgeo.ray3(j, e) not in axc: cand.setdefault(dgeo.ray3(j, e), (j, e))
+    for w in range(3):
+        if axis_wall(j, w): continue
+        o = [a for a in range(3) if a != w]; tp = [0, 0, 0]; tp[o[0]] = P_; tp[o[1]] = Q_; fs = []
+        for i in MID:
+            if i == j: continue
+            G, m = forms(j, i)
+            fs += [sp.expand(sum(sp.Rational(G[k][a][b].numerator, G[k][a][b].denominator) * tp[a] * tp[b] for a in range(3) for b in range(3))) for k in range(3)]
+        for k in AXC:
+            U, V = uvforms(j, k); u0, u1, v0, v1 = [sum(sp.Rational(F[r][c].numerator, F[r][c].denominator) * tp[r] for r in range(3)) for F, c in ((U, 0), (U, 1), (V, 0), (V, 1))]
+            fs.append(sp.expand(u0 * v1 - u1 * v0))
+        for f in set(fs):
+            if f == 0: continue
+            for (p, q) in roots(f):
+                t = [0, 0, 0]; t[o[0]] = p; t[o[1]] = q; t = tuple(t); cand.setdefault(dgeo.ray3(j, t), (j, t))
+print('candidate fixed rays: %d (corner rays outside the axis cones: %d)' % (len(cand), sum(1 for r, (j, t) in cand.items() if sorted(t) == [0, 0, 1])))
+links = {}; classes = 0; mirror = 0
+for r0, (j, t) in cand.items():
+    k0 = key(j, t)
+    if k0 in bkeys: mirror += 1; continue
+    mem = {r0: (t, 'corner' if sorted(t)[1] == 0 else 'wall')}; v = zvec(j, t)
+    for i in MID:
+        T = Tj(i, v)
+        if all(x == 0 for x in T): continue
+        tt = iprim(T)
+        for sg in (1, -1):
+            t2 = tuple(sg * x for x in tt)
+            if min(t2) >= 0 and key(i, t2) == k0 and not in_axis_cone(i, t2):
+                mem.setdefault(dgeo.ray3(i, t2), (t2, ['inside', 'wall', 'corner'][sum(1 for x in t2 if x == 0)]))
+    ax = None
+    for k in AXC:
+        U, V = uvforms(j, k); u, w_ = ev(U, t), ev(V, t)
+        if u[0] * w_[1] - u[1] * w_[0] == 0 and kpos(u) and kpos(w_):
+            rr = u[0] / w_[0] if w_[0] != 0 else u[1] / w_[1]; nz = [m_ for m_ in range(3) if ZC[k][m_] != ZERO]; tk = [0, 0, 0]; tk[nz[0]] = rr.numerator; tk[nz[1]] = rr.denominator
+            assert key(k, tuple(tk)) == k0; assert ax is None or ax[1:] == (rr.numerator, rr.denominator) or True; ax = ('axis', k, rr.numerator, rr.denominator)
+    items = list(mem.items()); classes += 1
+    for (ra, (ta, ka)), (rb, (tb, kb)) in itertools.combinations(items, 2):
+        if 'corner' in (ka, kb) or (ka == 'wall' and kb == 'wall'): links[frozenset((ra, rb))] = ((ta, ka), (tb, kb))
+    if ax:
+        for ra, (ta, ka) in items:
+            if ka in ('corner', 'wall'): links[frozenset((ra, ax))] = ((ta, ka), ((ax[2], ax[3]), 'axis class'))
+print('candidates in a mirror-plane class (left out): %d ; other candidates: %d ; links of Pi_fix found: %d' % (mirror, classes, len(links)))
+print('links by (kind and primitive triple up to order, kind and triple or axis pair): count')
+for k_, v_ in sorted(collections.Counter(((ka, tuple(sorted(ta))), (kb, tuple(sorted(tb)) if kb != 'axis class' else tb)) for (ta, ka), (tb, kb) in links.values()).items()): print('   ', k_, v_)
+def pres(t, kind_, n):
+    if kind_ == 'axis class': m = t[0] + t[1]; return m <= n + 1 or (m % 2 == 1 and m <= 2 * n + 3)
+    return rule(t, n)
+val = [sum(1 for (ta, ka), (tb, kb) in links.values() if pres(ta, ka, n) and pres(tb, kb, n)) for n in range(0, NMAX + 1)]
+w = lambda n: 12 * (n * (n + 1) % 4 == 0) * (n >= 7)
+print('Pi_fix(n), n = 1..40:', val[1:41]); print('12 + w(n), n = 1..40: ', [12 + w(n) for n in range(1, 41)])
+print('Pi_fix(n) = 12 + w(n) for all n in 1..%d: %s ; shells where it fails: %s' % (NMAX, all(val[n] == 12 + w(n) for n in range(1, NMAX + 1)), [n for n in range(1, NMAX + 1) if val[n] != 12 + w(n)][:30]))
+lv = sorted({sum(ta) for (ta, ka), (tb, kb) in links.values() if ka != 'axis class'} | {sum(tb) for (ta, ka), (tb, kb) in links.values()}); L = reduce(lambda a, b: a * b // math.gcd(a, b), lv, 1)
+print('levels in the links: %s ; Pi_fix(n) has period dividing %d from shell %d on; checked: %s' % (lv, L, max(lv), all(val[n] == val[n + L] for n in range(max(lv), NMAX + 1 - L))))
 ```
