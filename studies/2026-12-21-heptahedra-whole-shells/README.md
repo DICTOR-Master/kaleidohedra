@@ -129,3 +129,9 @@ commit 9825601 (lib/HeptaAngles/Whole, HeptaFormula/Whole, HeptaGnomon/Whole, Bl
   caa4979, default runner 16 cores / 28 GiB / 19800 s): PASS, stage complete, 14414 s, peak 12.46 GiB; con-ron accepted
   (35796 declarations, --verified), NanoDa accepted. (Run hashells2gat was stopped by a machine-wide out-of-memory event
   from other jobs, not by its own limits.) Not submitted: paste block given to DICTO.
+- 23 Dec: text fixes only (README and formalization.yaml wording; no Lean file changed), commit
+  4a4b18259651001e1de95be20edf0b1ccc94fd0f. Official Palomar gate (request_id hashells4tx1, PalomarSubmission caa4979, default
+  runner 16 cores / 28 GiB / 19800 s): PASS, stage complete, 14189 s, peak 11.73 GiB; con-ron accepted (35796 declarations,
+  --verified); NanoDa advisory only (capacity; Palomar: not a rejection). Not submitted: paste block given to DICTO.
+
+- Job dod-r6hagg-2312 (23 Dec 2026, FINAL ok): DICTO's Hägg parallel for the dodecahedron merges, results/dodecahedron-formula-2312.md, Round 6.

@@ -4043,3 +4043,421 @@ for nm in _args[2:]:
     sys.stdout.flush()
 print('FINAL ok' if allok else 'FINAL FAIL')
 ```
+
+## Round 6: DICTO's Hägg parallel (23 Dec 2026)
+
+DICTO: "it seems like there is a parallel rule similar to Hägg in operation with the heptahedra". In a close-packed stacking each layer is c or h by its neighbours; his Hexagonality Law (#66) says every count is linear in the share of h layers, and his Window Law (#84) says a quantity fixed by g consecutive layers has a mean linear in the shares of the words of length g. The parallel tested here, as he set it: each cone pair gets a letter, c if the sign property (S) of round 5 holds and h if it fails. Work with Claude (Anthropic).
+
+### Result
+
+- **The letters are real and now complete (b).** All 48 unresolved quadratic pairs, and the 12 linear ones, are empty: no merge inside both cones exists, proved by exact sign certificates. So the merges inside the cones are carried by exactly 108 quadratic and 48 linear ordered pairs, out of 2256.
+- **No linear law, no window law (a, d).** X_quad(n) is not linear in the count of active h pairs, nor in the candidates, nor in the shares of words by cone adjacency or by the levels (s, s′). Tested exactly on shells 1..320 with 290 to 318 surplus terms; the best basis (30 functions) leaves 3.29 % of the variance and a largest residual of 515. No formula for X_quad follows, and so no closed formula for a(n).
+- **The letter does not separate golden from quadratic (c).** The golden links inside the cones sit on h pairs: 48 linear pairs for which (S) fails. Linear or quadratic is decided by the normal class of round 5, a second, independent mark.
+- **What the letters do give.** X_quad(n) = Iq(n) + (links that touch a wall, and the axis-class rays), where Iq(n) counts the links inside both cones, all on the 108 h pairs. Iq(n) ≤ X_quad(n) at all 320 shells; over shells 1..320 Iq is 226,188 of X_quad's 466,992 (48.4 %).
+
+### (b) The unresolved pairs settled
+
+Letters of the 2256 ordered pairs of cones off the axis (r6.py):
+
+| map | letter | sectors about the axis | pairs | merges inside both cones |
+|---|---|---|---|---|
+| quadratic | c | apart | 1584 | none (lemma of round 5) |
+| quadratic | c | meet | 168 | none (lemma of round 5) |
+| quadratic | h | apart | 156 | none (no common half-plane) |
+| quadratic | h | meet | 108 | yes |
+| quadratic | h | meet | 48 | none: proved here |
+| linear | c | apart | 24 | none |
+| linear | h | apart | 108 | none |
+| linear | h | meet | 48 | yes (the golden maps A and B) |
+| linear | h | meet | 12 | none: proved here |
+
+The proofs for the 48 + 12. With u(t) the multiplier and P(t) = (P_1, P_2, P_3) the three integer quadratic forms of the partner, a merge inside both cones needs t > 0 and either u(t) > 0 with all P_r(t) > 0, or u(t) < 0 with all P_r(t) < 0.
+- 24 quadratic pairs (4 orbits of 6 under the symmetries that keep the axis): one of the forms P_r has no positive coefficient, and another has no negative coefficient. So neither half can hold for t > 0.
+- The other 24 quadratic pairs are the reverses (i, j) of these; a merge inside both cones of (j, i) is one of (i, j) too.
+- 12 linear pairs (4 orbits of 3): the partner is ±Λ·t with a fixed sign, and one row of the signed matrix has no positive entry.
+The direct search agrees: no merge in any of the 60 up to level 40, and none in the 24 reverse pairs up to level 120. So among the pairs where (S) fails, the carriers are exactly those whose sectors meet and that pass these one-form tests: 108 quadratic, 48 linear. The letter h alone is necessary, not sufficient.
+
+### (a) Is X_quad(n) linear in the letters or in the words?
+
+Definitions. A pair is active at shell n if some ray of cone j present at shell n has its partner direction inside cone i. The candidates Hq(n) are the number of such rays over the h pairs. Words by cone adjacency: the candidates of each orbit of h pairs. Words by the levels: the number of level pairs, d(x)·d(y) for x, y among n, n+1, n+2, 2n+1, 2n+3 (d = number of divisors), with the d(x) themselves. Each test is an exact least-squares fit on shells 1..320.
+
+| basis | functions | X_quad in the span | unexplained share of the variance | largest residual |
+|---|---|---|---|---|
+| 1, number of active h pairs | 2 | no | 98.90 % | 2304 |
+| 1, candidates Hq | 2 | no | 41.18 % | 1445 |
+| 1, Hq, n, n² | 4 | no | 14.72 % | 1050 |
+| words by cone adjacency | 10 | no | 8.92 % | 759 |
+| words by the levels | 21 | no | 18.20 % | 1090 |
+| both word sets | 30 | no | 3.29 % | 515 |
+
+For Iq(n) alone the shares are 98.84, 59.02, 30.83, 23.85, 8.00 and 5.89 %. A control series built from the basis is found in the span.
+
+The first line is the direct Hägg test, and it fails for a plain reason: the number of active h pairs is 108 at every shell n ≥ 2 (72 at n = 1). The share of h is a constant of the solid, while X_quad(n) moves from shell to shell. The number of h pairs that actually carry a link at shell n is 0, 0, 24, 48, 0, 72, 72, 84, 84, 84 at n = 1..10 and 108 at n = 26..30.
+
+### (c) Does the letter explain the golden links?
+
+No. The golden links inside the cones (maps A and B of round 3) lie on 48 linear pairs with letter h; the count on these pairs equals 12·(A(n) + B(n)) at shells 1..60, and is 481,656 of X_lin's 612,288 over shells 1..320 (78.7 %). The rest of X_lin are the wall maps C, D, E and the corner link. Only 24 linear pairs have letter c (a cone and its opposite, which carry nothing). So the two marks are independent: the letter (S holds or fails) says whether merges inside the cones are possible; the normal class says whether the partner map is linear (golden) or quadratic.
+
+### (d) Why the Hägg analogy breaks, and the exact residual
+
+- In a stacking, a count is a sum over the layers of a term fixed by the local word, so it is linear in the word shares. Here the letters belong to the cone pairs, which are fixed: every shell has the same 108 h pairs. The shell does not change the word; it only changes which rays are present.
+- A link is a pair of rays (t, t′) with levels s and s′, present when s and s′ each divide one of n, n+1, n+2, 2n+1, 2n+3. The count is a sum of products of two divisor conditions. The number of level pairs, d(x)·d(y), would be its window word; but the number of links per level pair is not constant: it depends on whether the content of Q(t) is large enough for the partner to have the level s′, an arithmetic condition on t. That is the 8.00 % left in Iq by the level words.
+- Exact residual: X_quad(n) − Iq(n) = 0, 12, 24, 24, 36, 72, 72, 102, 114, 114, 84, 180, 96, 120, 84, 144, 108, 174, 198, 246 at n = 1..20 (between 0 and 1884 on 1..320). The residuals of the fits are in the table.
+- So no formula for X_quad is stated, and a(n) keeps the form F(n) − X(n) with the proved bound of round 5.
+
+**Not settled.** The split of X_quad(n) − Iq(n) into its parts (links with a ray on a wall, rays in axis classes, classes of three rays) was not computed beyond the difference itself. The level-word fit of Iq (8 % left) was not pursued with finer words (for example the level pairs weighted by the content): that would need the content distribution of Q(t), the same arithmetic obstacle as in round 4.
+
+### Check output of round 6 (job dod-r6hagg-2312, FINAL ok; PROGRESS lines left out)
+
+```
+symmetries that keep the axis (as permutations of the 60 cones): 6
+integer forms agree with the exact partner (direction and signs) on random triples: True
+letters: {('linear', 'c', 'sectors apart'): 24, ('linear', 'h', 'sectors apart'): 108, ('linear', 'h', 'sectors meet'): 60, ('quadratic', 'c', 'sectors apart'): 1584, ('quadratic', 'c', 'sectors meet'): 168, ('quadratic', 'h', 'sectors apart'): 156, ('quadratic', 'h', 'sectors meet'): 156}
+h pairs with sectors meeting: 216 ; with a merge inside both cones at a level <= 40: 156 ; unresolved: 60 (quadratic 48, linear 12)
+  unresolved orbit of 6 pairs, e.g. (4, 10) quadratic -> ('open', None)
+  unresolved orbit of 3 pairs, e.g. (4, 14) linear -> ('empty: linear map, rows combined', ((1, 0, 0), ['-1', '0', '0']))
+  unresolved orbit of 6 pairs, e.g. (5, 9) quadratic -> ('empty: two halves', ([((0, 0, 1), ((0, 0), (0, 0), (0, 0))), ((1, 0, 0), ((0, 0), (0, 0), (0, 0)))],))
+  unresolved orbit of 6 pairs, e.g. (5, 19) quadratic -> ('empty: two halves', ([((0, 0, 1), ((0, 0), (0, 0), (0, 0))), ((1, 0, 0), ((0, 0), (0, 0), (0, 0)))],))
+  unresolved orbit of 6 pairs, e.g. (9, 5) quadratic -> ('open', None)
+  unresolved orbit of 3 pairs, e.g. (9, 19) linear -> ('empty: linear map, rows combined', ((1, 0, 0), ['-2', '0', '0']))
+  unresolved orbit of 6 pairs, e.g. (10, 4) quadratic -> ('empty: two halves', ([((0, 0, 1), ((0, 0), (0, 0), (0, 0))), ((1, 0, 0), ((0, 0), (0, 0), (0, 0)))],))
+  unresolved orbit of 6 pairs, e.g. (10, 14) quadratic -> ('empty: two halves', ([((0, 0, 1), ((0, 0), (0, 0), (0, 0))), ((1, 0, 0), ((0, 0), (0, 0), (0, 0)))],))
+  unresolved orbit of 3 pairs, e.g. (14, 4) linear -> ('empty: linear map, rows combined', ((1, 0, 0), ['-2', '0', '0']))
+  unresolved orbit of 6 pairs, e.g. (14, 10) quadratic -> ('open', None)
+  unresolved orbit of 6 pairs, e.g. (19, 5) quadratic -> ('open', None)
+  unresolved orbit of 3 pairs, e.g. (19, 9) linear -> ('empty: linear map, rows combined', ((1, 0, 0), ['-1', '0', '0']))
+(b) the unresolved pairs settled: {('linear', 'empty: linear map, rows combined'): 12, ('quadratic', 'empty: by the reverse pair'): 24, ('quadratic', 'empty: two halves'): 24}
+carrying pairs: 156 ; orbits: 26
+ordered counts even at every shell (each link seen from both rays): True
+links inside both cones on quadratic h pairs, Iq(n), n = 1..40: [0, 0, 12, 24, 0, 72, 84, 102, 42, 114, 72, 96, 48, 156, 168, 252, 120, 186, 150, 126, 108, 240, 288, 288, 168, 240, 264, 258, 162, 462, 360, 324, 144, 300, 240, 300, 192, 366, 390, 486]
+X_quad(n), n = 1..40: [0, 12, 36, 48, 36, 144, 156, 204, 156, 228, 156, 276, 144, 276, 252, 396, 228, 360, 348, 372, 288, 408, 468, 540, 312, 432, 420, 504, 324, 720, 528, 564, 288, 576, 408, 576, 360, 660, 696, 924]
+X_quad(n) - Iq(n), n = 1..40: [0, 12, 24, 24, 36, 72, 72, 102, 114, 114, 84, 180, 96, 120, 84, 144, 108, 174, 198, 246, 180, 168, 180, 252, 144, 192, 156, 246, 162, 258, 168, 240, 144, 276, 168, 276, 168, 294, 306, 438]
+  smallest and largest over 1..320: 0, 1884; Iq <= X_quad at 320 of 320 shells
+links inside both cones on linear h pairs, Il(n), n = 1..40: [0, 0, 12, 36, 48, 48, 84, 84, 108, 144, 168, 180, 228, 228, 252, 312, 324, 288, 324, 324, 348, 372, 324, 348, 360, 360, 384, 360, 348, 432, 456, 408, 420, 444, 384, 480, 528, 468, 432, 492]
+X_lin(n), n = 1..40: [36, 60, 96, 156, 144, 204, 300, 216, 300, 348, 324, 408, 408, 396, 516, 636, 540, 468, 564, 540, 612, 624, 540, 696, 612, 636, 780, 576, 516, 732, 864, 684, 660, 732, 684, 708, 888, 804, 732, 780]
+totals 1..320: X_quad 466992, Iq 226188, X_lin 612288, Il 481656
+Il(n) = 12 (A(n) + B(n)) of round 3 at shells 1..60: True ; first differences: []
+active h pairs N_h(n) (quadratic pairs with a present ray whose partner direction is inside the other cone), n = 1..30: [72, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108] ; distinct values over 1..320: [72, 108]
+h pairs carrying a link at shell n, n = 1..30: [0, 0, 24, 48, 0, 72, 72, 84, 84, 84, 72, 72, 72, 84, 96, 108, 96, 108, 84, 84, 72, 72, 96, 108, 96, 108, 108, 108, 108, 108]
+candidates Hq(n), n = 1..12: [120, 540, 1332, 2520, 4104, 5976, 8244, 10896, 13932, 17328, 21156, 25272]
+basis [1, N_h (count of active h pairs)], rank 2 on 320 shells: X_quad in the span: False, unexplained share of its variance 98.90 %, largest residual 2304.0; Iq in the span: False, unexplained 98.84 %, largest residual 1414.9
+basis [1, Hq (candidates on h pairs)], rank 2 on 320 shells: X_quad in the span: False, unexplained share of its variance 41.18 %, largest residual 1445.1; Iq in the span: False, unexplained 59.02 %, largest residual 1051.9
+basis [1, Hq, n, n^2], rank 4 on 320 shells: X_quad in the span: False, unexplained share of its variance 14.72 %, largest residual 1049.6; Iq in the span: False, unexplained 30.83 %, largest residual 759.4
+basis [1 and the candidates of each orbit of h pairs (words by cone adjacency)], rank 10 on 320 shells: X_quad in the span: False, unexplained share of its variance 8.92 %, largest residual 758.9; Iq in the span: False, unexplained 23.85 %, largest residual 596.7
+basis [1, d(x) and d(x) d(y) for x, y in n, n+1, n+2, 2n+1, 2n+3 (words by the levels s, s')], rank 21 on 320 shells: X_quad in the span: False, unexplained share of its variance 18.20 %, largest residual 1089.9; Iq in the span: False, unexplained 8.00 %, largest residual 322.3
+basis [both word sets together], rank 30 on 320 shells: X_quad in the span: False, unexplained share of its variance 3.29 %, largest residual 515.1; Iq in the span: False, unexplained 5.89 %, largest residual 264.0
+control (3 Hq + 7 must be in the span of 1, Hq): True
+FINAL ok
+```
+
+### r6.py
+
+The head (the study's geometry, the partner, the sectors, property (S)) is that of r5c.py as printed in round 5, with the loop restricted to one solid; its own part follows.
+
+```python
+    import numpy as np, json
+    from math import gcd
+    NMX = int(_args[3]); LONG = json.load(open(_args[4])); LB = int(_args[5]); OUT = _args[6]
+    # ---- the 6 symmetries that keep the axis ----
+    def kinv3(M):
+        def mn(a, b, c, d): return qsub(qmul(a, d), qmul(b, c))
+        co = [[mn(M[(r + 1) % 3][(c + 1) % 3], M[(r + 1) % 3][(c + 2) % 3], M[(r + 2) % 3][(c + 1) % 3], M[(r + 2) % 3][(c + 2) % 3]) for c in range(3)] for r in range(3)]
+        dt = qadd(qadd(qmul(M[0][0], co[0][0]), qmul(M[0][1], co[0][1])), qmul(M[0][2], co[0][2])); di = qinv(dt)
+        return [[qmul(co[c][r], di) for c in range(3)] for r in range(3)]
+    def kmm(M1, M2): return [[qadd(qadd(qmul(M1[r][0], M2[0][c]), qmul(M1[r][1], M2[1][c])), qmul(M1[r][2], M2[2][c])) for c in range(3)] for r in range(3)]
+    def kmv(M1, X): return tuple(qadd(qadd(qmul(M1[r][0], X[0]), qmul(M1[r][1], X[1])), qmul(M1[r][2], X[2])) for r in range(3))
+    def fz(X): return tuple((Fr(c[0]), Fr(c[1])) for c in X)
+    AAn = vdot(A, A); NB = []
+    for T in body:
+        if any(fz(G) == fz(A) for G in T):
+            for G in T:
+                if fz(G) != fz(A) and vdot(G, G) == AAn and fz(G) not in [fz(x) for x in NB]: NB.append(G)
+    assert len(NB) == 3, len(NB)
+    def colm(V): return [[V[c][r] for c in range(3)] for r in range(3)]
+    base_i = kinv3(colm([A, NB[0], NB[1]]))
+    ROT = kmm(colm([A, NB[1], NB[2]]), base_i); MIR = kmm(colm([A, NB[1], NB[0]]), base_i)
+    cset = {frozenset(fz(G) for G in T): j for j, T in enumerate(body)}
+    def cperm(M_): return [cset[frozenset(fz(kmv(M_, G)) for G in T)] for T in body]
+    PR, PM = cperm(ROT), cperm(MIR); GRP = {tuple(range(len(body)))}; fr = [tuple(range(len(body)))]
+    while fr:
+        nx = []
+        for g_ in fr:
+            for h_ in (PR, PM):
+                k_ = tuple(h_[x] for x in g_)
+                if k_ not in GRP: GRP.add(k_); nx.append(k_)
+        fr = nx
+    print('symmetries that keep the axis (as permutations of the 60 cones):', len(GRP), flush=True); assert len(GRP) == 6
+    def orbit(j, i): return sorted({(g_[j], g_[i]) for g_ in GRP})
+    # ---- integer forms of a pair: t'_r(t) = sum C[r][k][l] t_k t_l (up to one positive factor), u(t) = ux.t + sqrt5 uy.t ----
+    def ilcm(xs):
+        m = 1
+        for x in xs: m = m * x // gcd(m, x)
+        return m
+    def forms(j, i):
+        a = [sum(x * y for x, y in zip(NV[i], FL[j][k])) for k in range(3)]; b = [sum(x * y for x, y in zip(NV[i], FL5[j][k])) for k in range(3)]
+        cols, Mt, dd = INV[i]
+        Y = [[[b[k] * FL[j][l][m] - a[k] * FL5[j][l][m] for l in range(3)] for k in range(3)] for m in cols]
+        Ci = []
+        for r in range(3):
+            row = []
+            for q in range(3):
+                Mr = [rw[:] for rw in Mt]
+                for q2 in range(3): Mr[q2][r] = Fr(int(q2 == q))
+                row.append(det3(Mr) / dd)
+            Ci.append(row)
+        C = [[[sum(Ci[r][q] * Y[q][k][l] for q in range(3)) for l in range(3)] for k in range(3)] for r in range(3)]
+        C = [[[C[r][k][l] + C[r][l][k] if k < l else (C[r][k][l] if k == l else Fr(0)) for l in range(3)] for k in range(3)] for r in range(3)]
+        fl_ = [x for r in C for k in r for x in k]; den = ilcm([x.denominator for x in fl_]); ints = [int(x * den) for x in fl_]; g0 = 0
+        for x in ints: g0 = gcd(g0, abs(x))
+        Cn = [[[int(C[r][k][l] * den) // g0 for l in range(3)] for k in range(3)] for r in range(3)]
+        uu = b + [-x for x in a]; den2 = ilcm([x.denominator for x in uu]); ui = [int(x * den2) for x in uu]; g1 = 0
+        for x in ui: g1 = gcd(g1, abs(x))
+        ui = [x // g1 for x in ui]
+        assert max(abs(x) for r in Cn for k in r for x in k) * 6 * (2 * NMX + 3) ** 2 < 2 ** 62 and 5 * (sum(abs(x) for x in ui) * (2 * NMX + 3)) ** 2 < 2 ** 62
+        return Cn, ui[:3], ui[3:]
+    def ev(F3, aa, bb, cc):
+        Cn, ux, uy = F3; tt = (aa, bb, cc)
+        tp = [sum(Cn[r][k][l] * tt[k] * tt[l] for k in range(3) for l in range(k, 3) if Cn[r][k][l]) for r in range(3)]
+        X_ = ux[0] * aa + ux[1] * bb + ux[2] * cc; Y_ = uy[0] * aa + uy[1] * bb + uy[2] * cc
+        sgn_ = np.where((X_ >= 0) & (Y_ >= 0), ((X_ > 0) | (Y_ > 0)).astype(np.int64), np.where((X_ <= 0) & (Y_ <= 0), -1, np.where(X_ * X_ > 5 * Y_ * Y_, np.sign(X_), np.sign(Y_))))
+        return [sgn_ * x for x in tp], sgn_
+    def level_arrays(d):
+        aa = np.repeat(np.arange(1, d - 1, dtype=np.int64), np.arange(d - 2, 0, -1)); idx = np.arange(len(aa), dtype=np.int64)
+        st = np.cumsum(np.concatenate([[0], np.arange(d - 2, 0, -1)]))[:-1]; bb = idx - st[aa - 1] + 1; cc = d - aa - bb
+        keep = np.gcd(np.gcd(aa, bb), cc) == 1; return aa[keep], bb[keep], cc[keep]
+    LVA = {}
+    def lv(d):
+        if d not in LVA: LVA[d] = level_arrays(d)
+        return LVA[d]
+    # check of the integer forms against the exact partner on a few triples
+    import random; random.seed(5); okf = True
+    for _ in range(300):
+        j, i = random.sample(MID, 2); t = tuple(random.randint(1, 9) for _ in range(3)); r_ = partner(j, i, t)
+        if r_ is None: continue
+        u_, tp_ = r_; su = qsign(u_); F3 = forms(j, i); tpv, sg_ = ev(F3, *[np.array([x], dtype=np.int64) for x in t]); tpi = [int(x[0]) for x in tpv]
+        ex = [su * x for x in tp_]
+        okf &= int(sg_[0]) == su and all(tpi[r] * ex[0] == tpi[0] * ex[r] for r in range(3)) and all((tpi[r] > 0) == (ex[r] > 0) and (tpi[r] < 0) == (ex[r] < 0) for r in range(3))
+    print('integer forms agree with the exact partner (direction and signs) on random triples:', okf, flush=True)
+    def first_inside(F3, lo, hi):
+        for d in range(lo, hi + 1):
+            aa, bb, cc = lv(d); tp, sg_ = ev(F3, aa, bb, cc); m = (sg_ != 0) & (tp[0] > 0) & (tp[1] > 0) & (tp[2] > 0)
+            if m.any():
+                k = int(np.argmax(m)); return (int(aa[k]), int(bb[k]), int(cc[k]))
+        return None
+    # ---- letters, and (b) ----
+    PAIRS = [(j, i) for j in MID for i in MID if i != j]
+    LET = {}; LIN = {}; PH = {}
+    for j, i in PAIRS:
+        LET[(j, i)] = 'c' if propS(j, i) else 'h'; LIN[(j, i)] = NU[j] == NU[i]; PH[(j, i)] = meet(SEC[j][0], SEC[i][0], False) if False else None
+    SECT = {j: sector(ZPR[j], False) for j in MID}
+    for p in PAIRS: PH[p] = meet(SECT[p[0]], SECT[p[1]], False)
+    cnt = collections.Counter((('linear' if LIN[p] else 'quadratic'), LET[p], 'sectors meet' if PH[p] else 'sectors apart') for p in PAIRS)
+    print('letters:', dict(sorted(cnt.items())), flush=True)
+    FORMS = {}; CARRY = {}; UNRES = []
+    for p in PAIRS:
+        if LET[p] == 'h' and PH[p]:
+            FORMS[p] = forms(*p); w = first_inside(FORMS[p], 3, 40); CARRY[p] = w
+            if w is None: UNRES.append(p)
+    print('h pairs with sectors meeting:', len(FORMS), '; with a merge inside both cones at a level <= 40:', sum(1 for v in CARRY.values() if v), '; unresolved:', len(UNRES), '(quadratic %d, linear %d)' % (sum(1 for p in UNRES if not LIN[p]), sum(1 for p in UNRES if LIN[p])), flush=True)
+    def ksign(x, y):                                   # sign of x + y sqrt5, integers
+        if x >= 0 and y >= 0: return int(x > 0 or y > 0)
+        if x <= 0 and y <= 0: return -1
+        return (1 if x > 0 else -1) if x * x > 5 * y * y else (1 if y > 0 else -1)
+    def cubics(F3):
+        Cn, ux, uy = F3; out = []
+        for r in range(3):
+            d = {}
+            for k in range(3):
+                for l in range(k, 3):
+                    if Cn[r][k][l] == 0: continue
+                    for m in range(3):
+                        key = tuple(sorted((k, l, m))); x, y = d.get(key, (0, 0)); d[key] = (x + ux[m] * Cn[r][k][l], y + uy[m] * Cn[r][k][l])
+            out.append(d)
+        return out
+    MON1 = [(0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1)]
+    def certificate(F3):
+        cb = cubics(F3)
+        # degree 0: lam . c with lam >= 0 integers, not all zero, and no positive coefficient
+        for lam in itertools.product(range(0, 7), repeat=3):
+            if not any(lam): continue
+            keys = set().union(*[set(c) for c in cb]); good = True; neg = False
+            for key in keys:
+                x = sum(l_ * c.get(key, (0, 0))[0] for l_, c in zip(lam, cb)); y = sum(l_ * c.get(key, (0, 0))[1] for l_, c in zip(lam, cb)); s_ = ksign(x, y)
+                if s_ > 0: good = False; break
+                neg |= s_ < 0
+            if good and neg: return ('constants', lam)
+        # degree 1: sum over r, k of lam[r][k] t_k c_r, lam in {0, 1, 2}
+        qk = []
+        for c in cb:
+            for k in range(3):
+                d = {}
+                for key, v in c.items(): d[tuple(sorted(key + (k,)))] = v
+                qk.append(d)
+        keys = sorted(set().union(*[set(c) for c in qk]))
+        vec = [[c.get(key, (0, 0)) for key in keys] for c in qk]
+        for lam in itertools.product(range(0, 3), repeat=9):
+            if not any(lam): continue
+            good = True; neg = False
+            for m in range(len(keys)):
+                x = sum(l_ * v[m][0] for l_, v in zip(lam, vec) if l_); y = sum(l_ * v[m][1] for l_, v in zip(lam, vec) if l_); s_ = ksign(x, y)
+                if s_ > 0: good = False; break
+                neg |= s_ < 0
+            if good and neg: return ('linear forms', lam)
+        return None
+    def cert_linear(F3):                              # linear pair: t' = +-(g.t)^2-free part Lam t; Farkas on the rows of Lam
+        Cn, ux, uy = F3; g_ = ux if any(ux) else uy; k0 = next(k for k in range(3) if g_[k]); Lam = []
+        for r in range(3):
+            def cf(k, l): return Fr(Cn[r][min(k, l)][max(k, l)])
+            row = [None] * 3; row[k0] = cf(k0, k0) / g_[k0]
+            for l in range(3):
+                if l != k0: row[l] = (cf(k0, l) - g_[l] * row[k0]) / g_[k0]
+            for k in range(3):
+                for l in range(k, 3):
+                    if (g_[k] * row[l] + g_[l] * row[k] if k != l else g_[k] * row[k]) != cf(k, l): return None
+            Lam.append(row)
+        t0 = next(t for t in itertools.product(range(1, 6), repeat=3) if sum(g * x for g, x in zip(g_, t)))
+        tpv, sg_ = ev(F3, *[np.array([x], dtype=np.int64) for x in t0]); r0 = next(r for r in range(3) if int(tpv[r][0]))
+        s0 = 1 if (int(tpv[r0][0]) > 0) == (sum(a_ * b_ for a_, b_ in zip(Lam[r0], t0)) > 0) else -1
+        for lam in itertools.product(range(0, 9), repeat=3):
+            if not any(lam): continue
+            v = [s0 * sum(lam[r] * Lam[r][k] for r in range(3)) for k in range(3)]
+            if max(v) <= 0: return ('linear map, rows combined', lam, [str(x) for x in v])
+        return None
+    KM = [(0, 0), (1, 0), (2, 0), (0, 1), (1, 1), (3, 0), (0, 2)]            # multipliers m + n sqrt5 >= 0
+    def cert_halves(F3):                              # on u > 0: lam.P + (mu.t) u <= 0 coefficientwise; on u < 0: -lam.P - (mu.t) u <= 0
+        Cn, ux, uy = F3; mons = [(k, l) for k in range(3) for l in range(k, 3)]; out = []
+        for side in (1, -1):
+            us = [ksign(side * ux[k], side * uy[k]) for k in range(3)]
+            if max(us) <= 0: out.append('u has the other sign on the whole cone'); continue
+            found = None
+            for lam in itertools.product(range(0, 5), repeat=3):
+                base = {m: side * sum(lam[r] * Cn[r][m[0]][m[1]] for r in range(3)) for m in mons}
+                for mu in itertools.product(KM, repeat=3):
+                    if not any(lam) and not any(any(x) for x in mu): continue
+                    good = True; neg = False
+                    for k, l in mons:
+                        x = base[(k, l)]; y = 0
+                        for a_, b_ in ((k, l), (l, k)) if k != l else ((k, l),):
+                            m_, n_ = mu[a_]; x += side * (m_ * ux[b_] + 5 * n_ * uy[b_]); y += side * (m_ * uy[b_] + n_ * ux[b_])
+                        s_ = ksign(x, y)
+                        if s_ > 0: good = False; break
+                        neg |= s_ < 0
+                    if good and neg: found = (lam, mu); break
+                if found: break
+            if not found: return None
+            out.append(found)
+        return ('two halves', out)
+    res_b = collections.Counter(); settled = {}
+    seenorb = set()
+    for p in UNRES:
+        ob = tuple(orbit(*p))
+        if ob in seenorb: continue
+        seenorb.add(ob); F3 = FORMS[ob[0]]; cert = (cert_linear(F3) if LIN[p] else cert_halves(F3)) or certificate(F3); w = None if cert else first_inside(F3, 41, LB)
+        for q_ in ob: settled[q_] = ('empty: ' + cert[0], cert[1:]) if cert else (('merge', w) if w else ('open', None))
+        res_b[('linear' if LIN[p] else 'quadratic', settled[p][0])] += len(ob)
+        print('  unresolved orbit of', len(ob), 'pairs, e.g.', ob[0], 'linear' if LIN[p] else 'quadratic', '->', settled[p], flush=True)
+    for p in UNRES:                                   # a merge inside both cones of (j, i) is one of (i, j) too
+        if settled[p][0] == 'open' and settled.get((p[1], p[0]), ('', 0))[0].startswith('empty'):
+            res_b[('linear' if LIN[p] else 'quadratic', 'open')] -= 1; settled[p] = ('empty: by the reverse pair', None); res_b[('linear' if LIN[p] else 'quadratic', settled[p][0])] += 1
+    res_b = +res_b
+    print('(b) the unresolved pairs settled:', dict(sorted(res_b.items())), flush=True)
+    # ---- (a) the pass over the carrying pairs ----
+    def nodd(a, b, c): return (a % 2) + (b % 2) + (c % 2)
+    def shells(t, s):                                  # shells 1..NMX where the primitive positive triple t of level s is present
+        S_ = set(range(s, NMX + 1, s)) | set(range(s - 1, NMX + 1, s)) | set(range(s - 2, NMX + 1, s))
+        if sum(x % 2 for x in t) == 1:
+            for N_ in range(s, 2 * NMX + 4, 2 * s):   # odd multiples of s
+                for off in (1, 3):
+                    if (N_ - off) % 2 == 0 and 1 <= (N_ - off) // 2 <= NMX: S_.add((N_ - off) // 2)
+        S_.discard(0); S_.discard(-1); return {x for x in S_ if x >= 1}
+    DIVS = [[] for _ in range(2 * NMX + 4)]
+    for d in range(1, 2 * NMX + 4):
+        for m in range(d, 2 * NMX + 4, d): DIVS[m].append(d)
+    carr = [p for p in FORMS if CARRY[p] or settled.get(p, ('', 0))[0] == 'merge']
+    reps = {}
+    for p in carr: reps.setdefault(orbit(*p)[0], len(orbit(*p)))
+    print('carrying pairs:', len(carr), '; orbits:', len(reps), flush=True)
+    ROWS = []; TOP = 2 * NMX + 3
+    for ri, (p, osz) in enumerate(sorted(reps.items())):
+        F3 = FORMS[p] if p in FORMS else forms(*p); call = [0] * (TOP + 1); cone_ = [0] * (TOP + 1); L = [0] * (NMX + 1); nsurv = 0; mx = 0
+        for d in range(3, TOP + 1):
+            if d > NMX + 2 and d % 2 == 0: continue
+            aa, bb, cc = lv(d); tp, sg_ = ev(F3, aa, bb, cc); m = (sg_ != 0) & (tp[0] > 0) & (tp[1] > 0) & (tp[2] > 0)
+            if not m.any(): continue
+            aa, bb, cc = aa[m], bb[m], cc[m]; x, y, z = tp[0][m], tp[1][m], tp[2][m]; mx = max(mx, int(max(x.max(), y.max(), z.max())))
+            one = nodd(aa, bb, cc) == 1; call[d] = int(len(aa)); cone_[d] = int(one.sum())
+            g = np.gcd(np.gcd(x, y), z); x, y, z = x // g, y // g, z // g; s2 = x + y + z; k = s2 <= TOP
+            for a1, b1, c1, x1, y1, z1, sp in zip(aa[k].tolist(), bb[k].tolist(), cc[k].tolist(), x[k].tolist(), y[k].tolist(), z[k].tolist(), s2[k].tolist()):
+                both = shells((a1, b1, c1), d) & shells((x1, y1, z1), sp); nsurv += 1
+                for n_ in both: L[n_] += 1
+        assert mx < 2 ** 62
+        H = [0] * (NMX + 1)
+        for n_ in range(1, NMX + 1):
+            la = set(DIVS[n_]) | set(DIVS[n_ + 1]) | set(DIVS[n_ + 2]); lo_ = (set(DIVS[2 * n_ + 1]) | set(DIVS[2 * n_ + 3])) - la
+            H[n_] = sum(call[s_] for s_ in la) + sum(cone_[s_] for s_ in lo_)
+        ROWS.append(dict(pair=p, orbit=osz, linear=bool(LIN[p]), L=L, H=H, pairs_with_small_partner=nsurv))
+        print('PROGRESS %.3f orbit %s size %d %s: pairs (t, t\') with both levels <= %d: %d; links at shells 1..10: %s' % ((ri + 1) / len(reps), p, osz, 'linear' if LIN[p] else 'quadratic', TOP, nsurv, L[1:11]), flush=True)
+    json.dump(dict(rows=ROWS, letters={str(k): v for k, v in cnt.items()}), open(OUT, 'w'))
+    # ---- series ----
+    NS = list(range(1, NMX + 1))
+    Iq = [sum(r['orbit'] * r['L'][n_] for r in ROWS if not r['linear']) for n_ in range(NMX + 1)]; Il = [sum(r['orbit'] * r['L'][n_] for r in ROWS if r['linear']) for n_ in range(NMX + 1)]
+    print('ordered counts even at every shell (each link seen from both rays):', all(x % 2 == 0 for x in Iq + Il))
+    Iq = [x // 2 for x in Iq]; Il = [x // 2 for x in Il]
+    XQ = [LONG[n_]['X_quad'] for n_ in range(NMX + 1)]; XL = [LONG[n_]['X_lin'] for n_ in range(NMX + 1)]
+    print('links inside both cones on quadratic h pairs, Iq(n), n = 1..40:', Iq[1:41]); print('X_quad(n), n = 1..40:', XQ[1:41])
+    RES = [XQ[n_] - Iq[n_] for n_ in range(NMX + 1)]
+    print('X_quad(n) - Iq(n), n = 1..40:', RES[1:41]); print('  smallest and largest over 1..%d: %d, %d; Iq <= X_quad at %d of %d shells' % (NMX, min(RES[1:]), max(RES[1:]), sum(1 for n_ in NS if Iq[n_] <= XQ[n_]), NMX))
+    print('links inside both cones on linear h pairs, Il(n), n = 1..40:', Il[1:41]); print('X_lin(n), n = 1..40:', XL[1:41])
+    print('totals 1..%d: X_quad %d, Iq %d, X_lin %d, Il %d' % (NMX, sum(XQ[1:]), sum(Iq[1:]), sum(XL[1:]), sum(Il[1:])))
+    # A and B of round 3 (interior -> interior golden maps) for a comparison with Il on shells 1..NCH
+    NCH = min(NMX, 60)
+    def kind_(t): return (all(x > 0 for x in t), sum(x % 2 for x in t) == 1 and sum(x for x in t if x % 2 == 0) > 0)
+    def present(t, n):
+        s = sum(t); pos, one = kind_(t); return n % s == 0 or (n + 1) % s == 0 or (pos and (n + 2) % s == 0) or (one and ((2 * n + 1) % s == 0 or (2 * n + 3) % s == 0))
+    AB = [0] * (NCH + 1)
+    for n_ in range(1, NCH + 1):
+        for d in sorted(set(DIVS[n_] + DIVS[n_ + 1] + DIVS[n_ + 2] + DIVS[2 * n_ + 1] + DIVS[2 * n_ + 3])):
+            for a1 in range(1, d - 1):
+                for b1 in range(1, d - a1):
+                    c1 = d - a1 - b1
+                    if b1 <= c1 or gcd(gcd(a1, b1), c1) != 1 or not present((a1, b1, c1), n_): continue
+                    for v in ((3 * a1 + 10 * c1, 3 * b1 - 3 * c1, 3 * b1 - 2 * c1), (4 * a1 + 10 * c1, a1 + 3 * b1 - 2 * c1, 3 * b1 - 3 * c1)):
+                        g_ = gcd(gcd(v[0], v[1]), v[2]); AB[n_] += present(tuple(x // g_ for x in v), n_)
+    print('Il(n) = 12 (A(n) + B(n)) of round 3 at shells 1..%d: %s' % (NCH, all(Il[n_] == 12 * AB[n_] for n_ in range(1, NCH + 1))), '; first differences:', [(n_, Il[n_], 12 * AB[n_]) for n_ in range(1, NCH + 1) if Il[n_] != 12 * AB[n_]][:5])
+    # ---- exact linear tests ----
+    def lsq(cols, y):                                  # exact least squares; returns (in span, residual sum of squares, largest |residual|)
+        ech = []
+        for v in cols:
+            v = [Fr(x) for x in v]
+            for w_ in ech:
+                dp = sum(a_ * b_ for a_, b_ in zip(v, w_[0])) / w_[1]
+                if dp: v = [a_ - dp * b_ for a_, b_ in zip(v, w_[0])]
+            nn = sum(a_ * a_ for a_ in v)
+            if nn: ech.append((v, nn))
+        r_ = [Fr(x) for x in y]
+        for w_ in ech:
+            dp = sum(a_ * b_ for a_, b_ in zip(r_, w_[0])) / w_[1]
+            if dp: r_ = [a_ - dp * b_ for a_, b_ in zip(r_, w_[0])]
+        return all(x == 0 for x in r_), sum(x * x for x in r_), max(abs(x) for x in r_), len(ech)
+    def dec(x, k=2): x = Fr(x); v = x.numerator * 10 ** k // x.denominator; return '%d.%0*d' % (v // 10 ** k, k, v % 10 ** k)
+    quad = [r for r in ROWS if not r['linear']]
+    one_ = [1] * NMX
+    Nh = [sum(r['orbit'] for r in quad if r['H'][n_] > 0) for n_ in NS]; Hq = [sum(r['orbit'] * r['H'][n_] for r in quad) for n_ in NS]
+    Lh = [sum(r['orbit'] for r in quad if r['L'][n_] > 0) for n_ in NS]
+    print('active h pairs N_h(n) (quadratic pairs with a present ray whose partner direction is inside the other cone), n = 1..30:', Nh[:30], '; distinct values over 1..%d:' % NMX, sorted(set(Nh)))
+    print('h pairs carrying a link at shell n, n = 1..30:', Lh[:30])
+    print('candidates Hq(n), n = 1..12:', Hq[:12])
+    xa = [lambda n: n, lambda n: n + 1, lambda n: n + 2, lambda n: 2 * n + 1, lambda n: 2 * n + 3]
+    dv = [[len(DIVS[f(n_)]) for n_ in NS] for f in xa]
+    words = [[x * y for x, y in zip(dv[a_], dv[b_])] for a_ in range(5) for b_ in range(a_, 5)]
+    BASES = {'1, N_h (count of active h pairs)': [one_, Nh], '1, Hq (candidates on h pairs)': [one_, Hq], '1, Hq, n, n^2': [one_, Hq, NS, [n_ * n_ for n_ in NS]],
+             '1 and the candidates of each orbit of h pairs (words by cone adjacency)': [one_] + [[r['H'][n_] for n_ in NS] for r in quad],
+             '1, d(x) and d(x) d(y) for x, y in n, n+1, n+2, 2n+1, 2n+3 (words by the levels s, s\')': [one_] + dv + words,
+             'both word sets together': [one_] + [[r['H'][n_] for n_ in NS] for r in quad] + dv + words}
+    yq = [XQ[n_] for n_ in NS]; yi = [Iq[n_] for n_ in NS]; mean = Fr(sum(yq), NMX); tot = sum((x - mean) ** 2 for x in yq); meani = Fr(sum(yi), NMX); toti = sum((x - meani) ** 2 for x in yi)
+    for name, cols in BASES.items():
+        ins, rss, mxr, rk = lsq(cols, yq); ins2, rss2, mxr2, _ = lsq(cols, yi)
+        print('basis [%s], rank %d on %d shells: X_quad in the span: %s, unexplained share of its variance %s %%, largest residual %s; Iq in the span: %s, unexplained %s %%, largest residual %s' % (name, rk, NMX, ins, dec(100 * rss / tot), dec(mxr, 1), ins2, dec(100 * rss2 / toti), dec(mxr2, 1)), flush=True)
+    insc, _, _, _ = lsq(BASES['1, Hq (candidates on h pairs)'], [3 * x + 7 for x in Hq]); print('control (3 Hq + 7 must be in the span of 1, Hq):', insc)
+    print('FINAL ok' if okf and insc else 'FINAL CHECK')
+```
