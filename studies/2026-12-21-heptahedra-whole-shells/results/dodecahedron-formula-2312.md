@@ -4673,3 +4673,539 @@ A possible continuation in DICTO's direction, stated as an idea only: the classe
 ### Programs (scratch, not in the study folder)
 
 r8geo.py (ranks in ℚ⁴, quadric against the round 7 boundary curves; FINAL ok), r8.py (tables of ℤ[φ] arithmetic and least squares; FINAL ok). Both light, run directly; available memory was 29 GB at the time, just under the 30 GB mark, and both runs use well under 1 GB.
+
+## Round 9 (fresh)
+
+PURPOSE: find a closed formula for a(n), or prove that no formula of a stated kind exists, building on rounds 1 to 8. Round 8 ended with the lead "cusps of the Hilbert modular group of ℤ[φ] with Hermitian heights"; this round follows it to an exact statement, then works through the other routes (per-orbit counting, recursions, Dirichlet series, gnomon). All checks are exact (integers and fractions), shells 1..320 and levels up to 643 where the round 7 kernel is used. The ideas that this round builds on are DICTO's and are credited in the rounds where he gave them: the gnomon (round 1), the φ-merge and the half-shells (round 3), the quadrants (round 4), the Coxeter view (rounds 4, 5), the Hägg parallel (round 6), quadratic forms, the duality and the face-centre step (round 7), the 2D tiling (round 8). With Claude (Anthropic).
+
+### Result
+
+No closed formula for a(n) was found, and no impossibility theorem is proved for the kind of formula the other four solids have (quasi-polynomial plus totient sums). What is new and exact:
+
+1. **The two levels of a class are the two coordinates of one golden integer (Theorem 9.2).** For a class κ of P¹(ℚ(√5)) and a cone j, the level of its ray is h_j(κ) = |H_j(v)|/c_j(v), where H_j is a Hermitian form (for the conjugation √5 → −√5) and c_j a content. For every ordered pair of cones the pencil x·H_j + H_i has exactly two degenerate members, at the roots of x² + b·x ± 1 (Theorem 9.1). For 60 of the 108 pairs that carry the quadratic merges the roots are powers of φ (φ⁻³, φ⁻¹, φ, φ³, φ⁶), and then
+
+        x₁·H_j(v) + H_i(v) = Ξ₁(v) · Ξ₂(v)*      (Ξ₁, Ξ₂ linear forms over ℚ(√5), * the conjugation).
+
+   So a merge with levels s, s′ and contents c_j, c_i is a factorisation in ℤ[φ] of the number Ω = ± x₁·c_j·s ± c_i·s′, and the merge count is the number of divisors of Ω that fall in a window. This is the same shape as the golden family C of round 3 (pairs with d < d′ < 2d), with the divisors taken in ℤ[φ].
+2. **Three kinds of carrying pair, by the field of the pencil** (108 pairs = 18 orbits of 6):
+   - 60 pairs, discriminant 5, 20 or 320 (field ℚ(√5)): the factorisation above. 55.5 % of the merges inside both cones with both levels ≤ 60.
+   - 24 pairs, discriminant 0 (double root x = −1): H_i − H_j = c·N(Ξ(v)), one norm form of ℤ[φ]. 34.4 %.
+   - 24 pairs, discriminant 173 (field ℚ(√173)): no factorisation over ℚ(√5). The two level forms have a common automorphism g of infinite order, coming from the unit (696690216 + 23688178·√865)/2 of ℚ(√865). 10.0 %.
+3. **The exact obstacle, per kind.** Split pairs: which divisors of Ω lie in the window; in the sample, of 4 to 128 coprime factorisations of Ω, one gives a merge in most cases and two to five in the others, so the count is not a function of the number of divisors. Pairs over ℚ(√173): the classes with given heights form infinite orbits of g, and the window holds at most one point of an orbit in the sample (0 of 642 merge classes has a neighbour g^±1, g^±2 in the window); the count depends on the position in the orbit, not on norms. These are the two classical counts for which no closed form is known: divisors in an interval, and solutions of a norm equation in a range shorter than the regulator.
+4. **Routes 3, 4, 5: negative, with exact tests.** The round 7 kernel is not multiplicative (1269 of 7276 coprime tests agree; K(1, 1) = 0, so its Dirichlet series has no Euler product). X_quad(n+1) − X_quad(n) changes sign 163 to 155 over 1..319 with values from −1968 to 1968. Third differences of X_quad vanish at 1 of 318 places and of its running total at 0 of 318, so the merge count alone is not a gnomon of any polynomial count.
+5. **No formula is claimed, so the prediction test on shells 201..320 has nothing to test.** The identities above are polynomial identities, checked exactly; none was fitted.
+
+### 1. The Hermitian level forms (route 1: classes as cusps)
+
+Setting (rounds 1, 8). K = ℚ(√5), O = ℤ[φ]. A class is a point κ = [v] of P¹(K), v in K² = ℚ⁴; since O has class number one, all classes are one orbit of SL₂(O): they are the cusps of the Hilbert modular group. Cone j (one of the 48 cones off the axis) has the projected lattice Λ_j of rank 3 with rational span V_j = kernel of a rational linear form n_j on ℚ⁴.
+
+- For v in K² put λ_j(v) = n_j(φv) − n_j(v)·φ. Then λ_j(v)·v lies in V_j, and it spans the only rational line of V_j in the class of v (unless v is in the special plane of the cone). λ_j is conjugate-linear: λ_j(μv) = ±μ*·λ_j(v).
+- T_j(v) = the triple of λ_j(v)·v in the three corners of cone j: three quadratic forms on ℚ⁴ with T_j(μv) = ±N(μ)·T_j(v). H_j(v) = the sum of the three: the unnormalised level. H_j(x, y) = a_j·N(x) + b_j·N(y) + Tr(γ_j·x·y*) with a_j, b_j rational and γ_j in K: a Hermitian form for the conjugation of K.
+- The ray of κ in cone j is t_j(κ) = ±T_j(v)/c_j(v), c_j(v) the content of T_j(v), and its level is h_j(κ) = |H_j(v)|/c_j(v). κ is met by cone j when the three entries of T_j(v) have one sign.
+- In triple coordinates of cone j (v = z_j(t), t a primitive triple, ℓ(t) = its level): T_j(z_j(t)) = r(t)·t with r a rational linear form, so H_j = r(t)·ℓ(t); and H_i(z_j(t)) = q(t), the level form of the partner numerator of round 7, so q(t) = ±g(t)·s′ with g the content of round 7.
+
+So a(n) is a Farey count on P¹(K): the number of cusps κ that have, in some cone j that meets them, a level h_j(κ) present at shell n. X_quad counts the cusps met by two cones with both levels present. The heights are not norms N(c·z + d) of the usual cusp counts (those give the totients of ℤ[φ] tested in round 8); they are the forms H_j divided by a content.
+
+**Theorem 9.1 (pencil).** For every ordered pair (j, i) of different cones off the axis (2256 pairs), det(x·C_j + C_i) = A·(x² + b·x + e) with A ≠ 0, b an integer and e = ±1, where C_j is the 2×2 matrix of H_j over K. So the pencil x·H_j + H_i has two degenerate members, at the roots x₁, x₂ of x² + b·x + e, and the roots are units of the field ℚ(√(b² − 4e)).
+Status: computed exactly for all 2256 pairs (r9d.py). The Hermitian shape of H_j follows from λ_j(μv) = ±μ*·λ_j(v) and is also checked on random vectors. Discriminants b² − 4e over all pairs: 0, −3, 5, 8, 13, 20, 21, 29, 32, 53, 60, 68, 77, 85, 117, 125, 173, 192, 221, 260, 285, 320, 365. For the 108 quadratic pairs that carry merges inside both cones: 0 (24 pairs), 5 (24), 20 (24), 320 (12), 173 (24). For the golden (linear) pairs: 5 and 125.
+
+**Theorem 9.2 (factorisation, 60 pairs).** If b² − 4e is 5 times a rational square, the roots lie in K (they are φ⁻³, φ⁻¹, φ, φ³, φ⁶ for the 60 pairs, 12 each), the matrix x₁·C_j + C_i has rank one, and
+
+    x₁·H_j(v) + H_i(v) = Ξ₁(v)·Ξ₂(v)*   for all v in K²,
+
+with Ξ₁, Ξ₂ two K-linear forms on K². Consequences:
+- (a) For a merge with rays t in cone j (level s) and t′ in cone i (level s′): Ξ₁Ξ₂* = Ω := x₁·H_j + H_i = ± x₁·c_j·s ± c_i·s′; in triple coordinates Ω = x₁·r(t)·s ± g(t)·s′.
+- (b) The class is fixed by the pair (Ξ₁(v), Ξ₂(v)) up to a common factor. With the forms scaled to be integral on the node lattice, Ξ₁(v) is a divisor of Ω in O, and two classes with the same Ω and the same divisor up to units differ at most by the sign of Ξ₂. So at most 2·τ(Ω) classes have unnormalised heights (H_j, H_i), τ(Ω) = the number of divisors of Ω in O up to units. No infinite family arises: multiplying v by a unit multiplies Ξ₁ and Ξ₂ by the same unit.
+- (c) The class of the divisor δ has torus coordinates (round 8) fixed by N(δ)/Ω and N(δ)/Ω*, so "inside both cones" is a condition on N(δ) relative to Ω: an interval, or a few, whose ends depend on the ratio Ω/Ω*.
+Status: proved, given the Hermitian shape (a 2×2 matrix of rank one is a product of a column and a row; the program asserts the rank and the identity in exact arithmetic for each of the 60 pairs, and for the 36 golden pairs and the 24 double-root pairs as well: 120 pairs).
+
+Example (pair (0, 30) of the cone list of dgeo.py, cone types 1 and 7; t = (α, β, γ), common factor 2000 removed): r = −(α + β + 2γ), q = α² + 4αβ + 2β² + 5βγ − 3γ², x₁ = φ, and
+
+    φ·r(t)·(α + β + γ) + q(t) = (φ²·α + β + φ³·γ) · ((3 − 2φ)·α + (2 − φ)·β + (5 − 4φ)·γ).
+
+The first merge of this pair is t = (1, 1, 1), t′ = (2, 1, 6), s = 3, s′ = 9, r = −4, g = 1: Ω = 9 − 12φ = (3 + 3φ)·(10 − 7φ), of norm −171 = −9·19.
+
+**Theorem 9.3 (norm form, 24 pairs).** If the root is double (x₁ = −1, discriminant 0), then H_i(v) − H_j(v) = c·N(Ξ(v)) with c rational and Ξ one K-linear form. In the example (10, 12): q(t) − r(t)·ℓ(t) = c·N((1 + 3φ)(α + γ) + 5β), a norm form of rank 2 in α + γ and β. Status: proved as 9.2 (the two factors are conjugate; checked exactly).
+
+**Theorem 9.4 (ℚ(√173), 24 pairs).** For the pairs with x² ± 13x − 1 the roots are not in K. Let M = G_j⁻¹·G_i (G the 4×4 Gram matrices of H_j, H_i), S = 2M − b, S₅ = 2Φ − 1 (Φ = multiplication by φ), W = S₅·S. Then W² = 865 and g = (696690216 + 23688178·W)/2 is K-linear, has infinite order on P¹(K), and satisfies H_j(g·v) = −H_j(v), H_i(g·v) = −H_i(v). So g² keeps both level forms, and the classes with given unnormalised heights are unions of infinite orbits of g².
+Status: the matrix identities are checked exactly for all 24 pairs. The unit is the first solution of p² − 865·q² = ±4 given by the continued fraction of (1 + √865)/2; that it is the fundamental unit is the standard property of that algorithm and was not checked otherwise.
+
+### 2. Counting inside one orbit (route 2)
+
+- Split pairs. By 9.2 the kernel of a pair is
+
+      R(s, s′) = Σ over contents (c_j, c_i) of #{ divisors δ of Ω = ± x₁·c_j·s ± c_i·s′ in O, up to units : the class of δ is inside both cones and has these contents }.
+
+  Test (r9d.py, pairs (0, 20), (0, 30), (0, 31), all merge classes of cone j with level ≤ 20: 409, 232, 288): for each merge, all coprime factorisations of its Ω were mapped back to classes. Of 4 to 128 factorisations (the count includes the fixed small primes of the unscaled forms), the merges inside both cones number 1 in 261 of 409, 198 of 232 and 267 of 288 cases (64 %, 85 %, 93 %) and 2 to 5 in the rest; exactly one of them has the level pair of the starting merge, in every case. So the window admits a small, varying part of the divisors. The count is neither τ(Ω) nor a fixed share of it.
+- One orbit is simpler than the others: for (0, 31) and its mates the form q is a product r(t)·m(t) of two rational linear forms (Ξ₁ = −r), so the partner level is s′ = r(t)·m(t)/g(t). The content g(t) remains.
+- Norm-form pairs: c_i·s′ − c_j·s = ± c·N(ξ), a count of elements of O of given norm with the same window and content conditions.
+- ℚ(√173) pairs: by 9.4 the classes of given heights come in orbits of g. Test (pairs (0, 12) and (12, 0), 319 and 323 merge classes at level ≤ 20): no merge class has any of g^±1, g^±2 of it inside both cones. The window is far smaller than a fundamental domain of g (the unit is about 7·10⁸), so the count is the number of orbits that happen to have their point in the window.
+- Why the golden pairs close and these do not. For a golden pair the level of the partner is a linear function of the triple (round 3). Here the two levels are the coordinates of the product Ξ₁Ξ₂*, divided by two contents, and the window selects among the divisors.
+
+### 3. Recursions, Dirichlet series, gnomon (routes 3, 4, 5)
+
+- Route 4. Kernel K(s, s′) of round 7 (both levels ≤ 643): K(1, 1) = 0, and 12·K(ab, a′b′) = K(a, a′)·K(b, b′) holds for 1269 of 7276 pairs of coprime level pairs with levels ≤ 40 (first failures: (3, 9)·(4, 8): 12, 24 against 36; (3, 9)·(4, 28): 12, 24 against 0). So Σ K(s, s′)·s^(−σ)·s′^(−σ′) is not an Euler product, and not a product of L-functions of ℚ(√5) in the two variables. Theorem 9.2 says what the natural series is: a sum over factorisations Ξ₁Ξ₂* in a window, not over norms.
+- Route 3. X_quad(n+1) − X_quad(n), n = 1..319: 163 positive, 155 negative, 1 zero, from −1968 to 1968. By the presence rule the two shells share the numbers n + 1, n + 2 and 2n + 3; the pairs that involve n or 2n + 1 leave and those that involve n + 3 or 2n + 5 enter, so the difference is again a divisor-pair count of the same kind. A linear recurrence for the differences would give one for X_quad, which round 4 excludes below order 158.
+- Route 5 (DICTO's gnomon on the merge count alone). A gnomon of a polynomial count has vanishing third differences. Third differences of X_quad: 0 at 1 of 318 places; of its running total: 0 at 0 of 318. Round 3 has the same for the full-solid merge count Xc(n).
+
+### 4. Impossibility: what is proved and what is not
+
+- Proved here (narrow). (i) For the 60 split pairs the kernel is a count of divisors in a window and takes different values for numbers Ω with the same count of coprime factorisations (32 factorisations: 1 merge and 2 merges both occur, for each of the three pairs tested). (ii) For the 24 pairs over ℚ(√173) the set of classes with given unnormalised heights is empty or infinite, so the merge count cannot be a function of the solutions of the norm equation up to units; it depends on which point of each orbit lies in the window.
+- Not proved: that a(n) is not a quasi-polynomial plus a finite combination of totient sums over level ranges. Rounds 1 to 8 exclude this for bounded parameters (up to 93 functions on 320 terms). For unbounded parameters finite data cannot decide. A proof would run as follows: such a formula makes a(n + P) − a(n) a quasi-polynomial plus a finite sum Σ e_k·φ(a_k·n + b_k); for two large primes p, p′ the mean of each term over n ≡ c (mod p), n ≡ c′ (mod p′) is a product of a function of c and a function of c′, so the mixed difference of the means over the four classes (0, −1), (0, c′), (c, −1), (c, c′) vanishes for generic c, c′. For X(n) the merges with p | s, p′ | s′, s | n, s′ | n + 1 make this mixed difference positive. Obstacle: this needs the mean of X(n) over residue classes with an error below N², which needs an asymptotic count of the quadratic merges on average; the proved bound X(n) = O(n^(3/2+ε)) (round 5) is too weak. This is the exact open step.
+- So the answer to DICTO's challenge at this point: the dodecahedron has an arithmetic formula of divisor type in ℤ[φ] (and in a field over ℚ(√173) for one family), as the golden part has one of divisor type in ℤ; it is not reduced to totient sums, and neither a reduction nor its impossibility is proved.
+
+### Not settled
+
+- A closed form for X_quad; the two counts named in the Result.
+- The window of 9.2(c) as explicit inequalities on N(δ), per orbit; the contents c_j, c_i as congruence conditions on the divisor. Both are determined by the forms in r9d.py; not written out.
+- The wall and axis-class parts of X_quad − Iq were not put in this form (the forms H_j are the same; the windows are the walls).
+- The impossibility for totient sums: open step named in section 4.
+- Nothing here is in Lean. Theorems 9.1 to 9.4 are finite polynomial identities over ℤ[φ] and would be decidable statements over GoldenModules.
+
+### Check output of round 9 (r9d.py 20 3, r9e.py, r9f.py; exact arithmetic, light, run directly)
+
+```
+(a) carrying ordered pairs (merges inside both cones, levels <= 12): 144
+   det(x H_j + H_i) ~ x^2 + (-11) x + (-1), discriminant 125, linear: 6 pairs, e.g. (4, 31)
+   det(x H_j + H_i) ~ x^2 + (11) x + (-1), discriminant 125, linear: 6 pairs, e.g. (4, 32)
+   det(x H_j + H_i) ~ x^2 + (-3) x + (1), discriminant 5, linear: 12 pairs, e.g. (10, 13)
+   det(x H_j + H_i) ~ x^2 + (3) x + (1), discriminant 5, linear: 12 pairs, e.g. (11, 13)
+   det(x H_j + H_i) ~ x^2 + (2) x + (1), discriminant 0, quadratic: 24 pairs, e.g. (10, 12)
+   det(x H_j + H_i) ~ x^2 + (13) x + (-1), discriminant 173, quadratic: 12 pairs, e.g. (0, 12)
+   det(x H_j + H_i) ~ x^2 + (-13) x + (-1), discriminant 173, quadratic: 12 pairs, e.g. (12, 0)
+   det(x H_j + H_i) ~ x^2 + (4) x + (-1), discriminant 20, quadratic: 12 pairs, e.g. (0, 31)
+   det(x H_j + H_i) ~ x^2 + (-4) x + (-1), discriminant 20, quadratic: 12 pairs, e.g. (10, 20)
+   det(x H_j + H_i) ~ x^2 + (-18) x + (1), discriminant 320, quadratic: 12 pairs, e.g. (0, 20)
+   det(x H_j + H_i) ~ x^2 + (-1) x + (-1), discriminant 5, quadratic: 12 pairs, e.g. (0, 30)
+   det(x H_j + H_i) ~ x^2 + (1) x + (-1), discriminant 5, quadratic: 12 pairs, e.g. (12, 20)
+   all 2256 ordered pairs by (e, discriminant, map): [(('1', '0', 'quadratic'), 312), (('-1', '5', 'quadratic'), 240), (('1', '5', 'quadratic'), 168), (('-1', '20', 'quadratic'), 144), (('-1', '29', 'quadratic'), 144), (('-1', '13', 'quadratic'), 96), (('1', '21', 'quadratic'), 96), (('1', '117', 'quadratic'), 72), (('1', '32', 'quadratic'), 72), (('1', '0', 'linear'), 72), (('1', '-3', 'quadratic'), 72), (('1', '60', 'quadratic'), 48), (('1', '221', 'quadratic'), 48), (('-1', '173', 'quadratic'), 48), (('-1', '365', 'quadratic'), 48), (('1', '320', 'quadratic'), 48), (('-1', '53', 'quadratic'), 48), (('-1', '68', 'quadratic'), 48), (('-1', '260', 'quadratic'), 48), (('-1', '8', 'quadratic'), 48), (('-1', '125', 'quadratic'), 48), (('-1', '85', 'quadratic'), 48), (('-1', '125', 'linear'), 48), (('1', '5', 'linear'), 48), (('1', '77', 'quadratic'), 48), (('1', '285', 'quadratic'), 48), (('1', '192', 'quadratic'), 24), (('-1', '20', 'linear'), 24)]
+(b) identity x1 H_j + H_i = Xi1 Xi2^* for the carrying pairs whose discriminant is a square or 5 times a square:
+   verified (exact, random vectors) for 120 pairs; roots x1 = a + b phi with counts: [(('-1', '0', 'quadratic'), 24), (('-1', '1', 'quadratic'), 12), (('-2', '1', 'linear'), 12), (('-3', '2', 'quadratic'), 12), (('-8', '5', 'linear'), 6), (('0', '1', 'quadratic'), 12), (('1', '1', 'linear'), 12), (('1', '2', 'quadratic'), 12), (('3', '5', 'linear'), 6), (('5', '8', 'quadratic'), 12)]
+(c) pair (0, 12) : third field Q(sqrt 865); unit (696690216 + 23688178 sqrt 865)/2 of norm -1; g commutes with phi: True; g^T G_j g = -1 G_j, g^T G_i g = -1 G_i
+    merge classes of cone j level <= 20: 319 ; number of the four neighbours g^(+-1), g^(+-2) of a merge class that are again merges inside both cones: {0: 319}
+(c) pair (12, 0) : third field Q(sqrt 865); unit (696690216 + 23688178 sqrt 865)/2 of norm -1; g commutes with phi: True; g^T G_j g = -1 G_j, g^T G_i g = -1 G_i
+    merge classes of cone j level <= 20: 323 ; number of the four neighbours g^(+-1), g^(+-2) of a merge class that are again merges inside both cones: {0: 323}
+(b') pair (0, 20) x1 = ('5', '8') : merge classes level <= 20 : 409
+    (coprime factorisations of Omega up to units and sign, of these merges inside both cones, of these with the same level pair) : count -> [((32, 1, 1), 131), ((64, 1, 1), 90), ((32, 2, 1), 53), ((64, 2, 1), 40), ((64, 3, 1), 20), ((48, 1, 1), 14), ((128, 1, 1), 9), ((32, 3, 1), 9), ((96, 1, 1), 6), ((128, 2, 1), 6), ((96, 2, 1), 5), ((24, 1, 1), 4), ((16, 1, 1), 4), ((128, 3, 1), 4)]
+    merges inside both cones among the factorisations of one Omega -> number of Omega: {1: 261, 2: 105, 3: 37, 4: 5, 5: 1} ; same level pair always exactly 1: True
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((1, 1, 3), (5, 264), ('6320', '8000'), 26502400, 32, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((1, 3, 1), (5, 206), ('2720', '6000'), -12281600, 32, 2, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((1, 1, 4), (6, 484), ('-2480', '-3000'), 4590400, 32, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((1, 2, 3), (6, 194), ('30880', '43200'), 421350400, 32, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((1, 4, 1), (6, 386), ('-13280', '-33600'), -506393600, 32, 2, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((2, 3, 1), (6, 117), ('16320', '33600'), -314265600, 64, 1, 1)
+(b') pair (0, 30) x1 = ('0', '1') : merge classes level <= 20 : 232
+    (coprime factorisations of Omega up to units and sign, of these merges inside both cones, of these with the same level pair) : count -> [((32, 1, 1), 121), ((64, 1, 1), 39), ((16, 1, 1), 21), ((32, 2, 1), 18), ((64, 2, 1), 14), ((8, 1, 1), 7), ((48, 1, 1), 4), ((24, 1, 1), 2), ((4, 1, 1), 2), ((128, 1, 1), 1), ((96, 2, 1), 1), ((64, 3, 1), 1), ((96, 1, 1), 1)]
+    merges inside both cones among the factorisations of one Omega -> number of Omega: {1: 198, 2: 33, 3: 1} ; same level pair always exactly 1: True
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((1, 1, 1), (3, 9), ('-180', '240'), -68400, 32, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((2, 1, 1), (4, 8), ('20', '-25'), -725, 8, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((1, 2, 2), (5, 25), ('20', '-28'), -944, 8, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((3, 1, 1), (5, 25), ('20', '-24'), -656, 8, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((3, 2, 1), (6, 48), ('-960', '840'), -590400, 32, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((4, 1, 1), (6, 9), ('-180', '210'), -49500, 32, 1, 1)
+(b') pair (0, 31) x1 = ('-3', '2') : merge classes level <= 20 : 288
+    (coprime factorisations of Omega up to units and sign, of these merges inside both cones, of these with the same level pair) : count -> [((32, 1, 1), 143), ((16, 1, 1), 60), ((64, 1, 1), 42), ((8, 1, 1), 13), ((32, 2, 1), 9), ((64, 2, 1), 7), ((48, 1, 1), 3), ((24, 1, 1), 2), ((128, 1, 1), 2), ((128, 2, 1), 2), ((96, 1, 1), 1), ((128, 3, 1), 1), ((16, 2, 1), 1), ((64, 3, 1), 1)]
+    merges inside both cones among the factorisations of one Omega -> number of Omega: {1: 267, 2: 19, 3: 2} ; same level pair always exactly 1: True
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((2, 1, 2), (5, 28), ('2660', '-1400'), 1391600, 32, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((2, 1, 3), (6, 21), ('4500', '-2160'), 5864400, 32, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((3, 1, 2), (6, 32), ('55', '-30'), 475, 8, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((2, 1, 4), (7, 110), ('6820', '-3080'), 16020400, 32, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((2, 2, 3), (7, 50), ('52', '-28'), 464, 8, 1, 1)
+    sample t, (s, s'), Omega, N(Omega), factorisations, merges, same levels: ((3, 1, 3), (7, 70), ('56', '-28'), 784, 8, 1, 1)
+explicit forms, t = (al, be, ga) the triple of cone j; l = al + be + ga; r(t) t = T_j(z_j(t)); q(t) = level form of the partner numerator:
+  pair (0, 30) cone types (1, 7), x^2 + (-1) x + (-1), disc 5: r = ['-1', '-1', '-2'] ; q = ['1', '4', '0', '2', '5', '-3'] (order al^2, al be, al ga, be^2, be ga, ga^2), common factor 2000 removed
+      x1 = 0 + 1 phi ; x1 r l + q = L1 L2 with L1 = ['10 + 10 phi', '10', '10 + 20 phi'] , L2 = ['600 - 400 phi', '400 - 200 phi', '1000 - 800 phi'] ; L2 proportional to L1: False ; to the conjugate of L1: False
+  pair (12, 0) cone types (4, 1), x^2 + (-13) x + (-1), disc 173: r = ['1', '4', '3'] ; q = ['1/5', '0', '3', '-2', '6', '6'] (order al^2, al be, al ga, be^2, be ga, ga^2), common factor 2000 removed
+  pair (0, 20) cone types (1, 10), x^2 + (-18) x + (1), disc 320: r = ['-1', '-1', '-2'] ; q = ['1/5', '2', '-1', '5', '-1', '-6'] (order al^2, al be, al ga, be^2, be ga, ga^2), common factor 2000 removed
+      x1 = 5 + 8 phi ; x1 r l + q = L1 L2 with L1 = ['6 + 8 phi', '10', '0 + 20 phi'] , L2 = ['-320 - 960 phi', '0 - 1600 phi', '0 - 1600 phi'] ; L2 proportional to L1: False ; to the conjugate of L1: False
+  pair (10, 20) cone types (3, 10), x^2 + (-4) x + (-1), disc 20: r = ['0', '0', '3'] ; q = ['-1', '5', '-8', '5', '-1', '-6'] (order al^2, al be, al ga, be^2, be ga, ga^2), common factor 2000 removed
+      x1 = 1 + 2 phi ; x1 r l + q = L1 L2 with L1 = ['2 + 6 phi', '10', '-6 + 12 phi'] , L2 = ['800 - 600 phi', '1000', '1000'] ; L2 proportional to L1: False ; to the conjugate of L1: False
+  pair (12, 20) cone types (4, 10), x^2 + (1) x + (-1), disc 5: r = ['1', '4', '3'] ; q = ['-1', '-8', '1', '-6', '-6', '2'] (order al^2, al be, al ga, be^2, be ga, ga^2), common factor 2000 removed
+      x1 = -1 + 1 phi ; x1 r l + q = L1 L2 with L1 = ['2 + 6 phi', '-4 + 8 phi', '2 + 6 phi'] , L2 = ['2200 - 1400 phi', '1800 - 1600 phi', '2600 - 1200 phi'] ; L2 proportional to L1: False ; to the conjugate of L1: False
+  pair (0, 12) cone types (1, 4), x^2 + (13) x + (-1), disc 173: r = ['-1', '-1', '-2'] ; q = ['-2/5', '-3', '0', '-5', '-2', '4'] (order al^2, al be, al ga, be^2, be ga, ga^2), common factor 2000 removed
+  pair (10, 12) cone types (3, 4), x^2 + (2) x + (1), disc 0: r = ['0', '0', '3'] ; q = ['1', '-5', '5', '-5', '-2', '4'] (order al^2, al be, al ga, be^2, be ga, ga^2), common factor 2000 removed
+      x1 = -1 ; x1 r l + q = L1 L2 with L1 = ['2 + 6 phi', '10', '2 + 6 phi'] , L2 = ['-800 + 600 phi', '-1000', '-800 + 600 phi'] ; L2 proportional to L1: False ; to the conjugate of L1: True
+  pair (0, 31) cone types (1, 8), x^2 + (4) x + (-1), disc 20: r = ['-1', '-1', '-2'] ; q = ['0', '-2', '3', '-2', '-1', '6'] (order al^2, al be, al ga, be^2, be ga, ga^2), common factor 2000 removed
+      x1 = -3 + 2 phi ; x1 r l + q = L1 L2 with L1 = ['10', '10', '20'] , L2 = ['600 - 400 phi', '200 - 400 phi', '1200 - 400 phi'] ; L2 proportional to L1: False ; to the conjugate of L1: False
+non-split carrying pairs with the automorphism g verified (K-linear, both level forms kept up to the common sign): 24 ; units (p, q, norm sign*4, D): {(696690216, 23688178, -4, 865)}
+   pencil x^2 + (-1) x + (-1), disc 5: 12 pairs, merge classes with both levels <= 60 per pair: 116
+   pencil x^2 + (-13) x + (-1), disc 173: 12 pairs, merge classes with both levels <= 60 per pair: 63
+   pencil x^2 + (-18) x + (1), disc 320: 12 pairs, merge classes with both levels <= 60 per pair: 77
+   pencil x^2 + (-4) x + (-1), disc 20: 12 pairs, merge classes with both levels <= 60 per pair: 194
+   pencil x^2 + (1) x + (-1), disc 5: 12 pairs, merge classes with both levels <= 60 per pair: 116
+   pencil x^2 + (13) x + (-1), disc 173: 12 pairs, merge classes with both levels <= 60 per pair: 63
+   pencil x^2 + (2) x + (1), disc 0: 24 pairs, merge classes with both levels <= 60 per pair: 216
+   pencil x^2 + (4) x + (-1), disc 20: 12 pairs, merge classes with both levels <= 60 per pair: 194
+(1) merges inside both cones, both levels <= 60, by discriminant of the pencil: {'0': (5184, 34.4), '173': (1512, 10.0), '20': (4656, 30.9), '320': (924, 6.1), '5': (2784, 18.5)} total 15060
+(2) kernel K(s, s') (round 7, both levels <= 643): K(1, 1) = 0 ; pairs of coprime level pairs tested for 12 K(ab, a'b') = K(a, a') K(b, b'): 7276 agree: 1269 first failures: [((3, 9), (4, 8), 12, 24, 36), ((3, 9), (4, 28), 12, 24, 0), ((3, 9), (5, 8), 12, 12, 0), ((3, 9), (5, 25), 12, 24, 48)]
+(3) X_quad(n+1) - X_quad(n), n = 1..319: positive 163 negative 155 zero 1 ; smallest -1968 largest 1968
+(5) gnomon test: third differences equal to 0: of X_quad 1 of 318 ; of the running total of X_quad 0 of 318
+FINAL ok
+```
+
+Pair numbers are positions in the cone list of dgeo.py (round 1), not those of round 7. The forms are unscaled: the values of r, q and Ω carry fixed common factors (2000 for r and q). Must-fail controls inside the programs: the rank-one assertion fails for any x that is not a root of the pencil, and the identity is asserted on random vectors for each pair; the automorphism is asserted to keep both Gram matrices up to the common sign.
+
+### Programs of round 9 (run in the scratch folder next to dgeo.py, r7.json and r4long_0_320.json)
+
+#### r9lib.py (Hermitian forms of the cones)
+```python
+# Round 9 library: Hermitian (Galois) forms of the cones. Exact rationals. K = Q(phi), elements as pairs (a, b) = a + b phi.
+import sys, math, itertools
+from fractions import Fraction as Fr
+sys.path.insert(0, '.')      # run in the folder that holds dgeo.py
+from dgeo import *
+MID = [j for j in range(60) if not AXIS[j]]
+def flat(z): return [Fr(z[0][0]), Fr(z[0][1]), Fr(z[1][0]), Fr(z[1][1])]
+def kmul(x, y): return (x[0] * y[0] + x[1] * y[1], x[0] * y[1] + x[1] * y[0] + x[1] * y[1])
+def phimul4(v): # multiply a vector of K^2 = Q^4 by phi
+    return [v[1], v[0] + v[1], v[3], v[2] + v[3]]
+def det3(M): return (M[0][0] * (M[1][1] * M[2][2] - M[1][2] * M[2][1]) - M[0][1] * (M[1][0] * M[2][2] - M[1][2] * M[2][0]) + M[0][2] * (M[1][0] * M[2][1] - M[1][1] * M[2][0]))
+FL = {j: [flat(z) for z in ZC[j]] for j in range(60)}
+NV = {}
+for j in MID:
+    M = FL[j]; n = [(-1) ** k * det3([[M[r][c] for c in range(4) if c != k] for r in range(3)]) for k in range(4)]
+    assert any(n); NV[j] = n
+def dot(a, b): return sum(x * y for x, y in zip(a, b))
+def solve3(j, y):   # coordinates of y in V_j in the basis of the three projected corners
+    M = FL[j]; n = NV[j]; k = next(k for k in range(4) if n[k] != 0); cols = [c for c in range(4) if c != k]
+    Mt = [[M[r][c] for r in range(3)] for c in cols]; dd = det3(Mt); out = []
+    for r in range(3):
+        Mr = [row[:] for row in Mt]
+        for q in range(3): Mr[q][r] = y[cols[q]]
+        out.append(det3(Mr) / dd)
+    return out
+def lam(j, v):      # lambda_j(v) in K with lambda v in V_j
+    return (dot(NV[j], phimul4(v)), -dot(NV[j], v))
+def Zj(j, v):
+    l = lam(j, v); x = kmul(l, (v[0], v[1])); y = kmul(l, (v[2], v[3])); return [x[0], x[1], y[0], y[1]]
+def Tj(j, v): return solve3(j, Zj(j, v))
+E4 = [[Fr(int(a == b)) for b in range(4)] for a in range(4)]
+def gram_of(f):     # symmetric 4x4 matrix of a quadratic form f on Q^4
+    G = [[Fr(0)] * 4 for _ in range(4)]
+    for a in range(4): G[a][a] = f(E4[a])
+    for a in range(4):
+        for b in range(a + 1, 4):
+            v = [E4[a][k] + E4[b][k] for k in range(4)]; G[a][b] = G[b][a] = (f(v) - G[a][a] - G[b][b]) / 2
+    return G
+def Tforms(j):      # three Gram matrices T_j,r and the level Gram H_j
+    Gs = [gram_of(lambda v, r=r: Tj(j, v)[r]) for r in range(3)]
+    H = [[Gs[0][a][b] + Gs[1][a][b] + Gs[2][a][b] for b in range(4)] for a in range(4)]
+    return Gs, H
+def det4(M):
+    M = [r[:] for r in M]; d = Fr(1)
+    for c in range(4):
+        p = next((r for r in range(c, 4) if M[r][c] != 0), None)
+        if p is None: return Fr(0)
+        if p != c: M[c], M[p] = M[p], M[c]; d = -d
+        d *= M[c][c]
+        for r in range(c + 1, 4):
+            f = M[r][c] / M[c][c]
+            for k in range(c, 4): M[r][k] -= f * M[c][k]
+    return d
+def issq(q):
+    if q < 0: return False
+    a, b = q.numerator, q.denominator
+    return math.isqrt(a) ** 2 == a and math.isqrt(b) ** 2 == b
+```
+
+#### r9d.py (pencil, factorisation, automorphism, divisors against the window; usage: r9d.py LEVEL PAIRS)
+```python
+# Round 9: (a) Hermitian pencil of the two level forms for every carrying pair; field of its degenerate members;
+# (b) split pairs: x1 H_j + H_i = Xi1 Xi2^* (K-linear forms), divisors of Omega and the window; (c) non-split pairs: the automorphism g.
+from r9lib import *
+import collections, sys, random
+random.seed(9)
+def kadd(x, y): return (x[0] + y[0], x[1] + y[1])
+def ksub(x, y): return (x[0] - y[0], x[1] - y[1])
+def kconj(x): return (x[0] + x[1], -x[1])
+def knrm(x): return x[0] * x[0] + x[0] * x[1] - x[1] * x[1]
+def kinv(x): n = knrm(x); c = kconj(x); return (c[0] / n, c[1] / n)
+def ksc(c, x): return (c * x[0], c * x[1])
+K0, K1 = (Fr(0), Fr(0)), (Fr(1), Fr(0))
+def sgnK(x):
+    a, b = Fr(x[0]), Fr(x[1]); p, q = 2 * a + b, b
+    if p >= 0 and q >= 0: return 0 if (p == 0 and q == 0) else 1
+    if p <= 0 and q <= 0: return -1
+    return (1 if p > 0 else -1) if p * p > 5 * q * q else (1 if q > 0 else -1)
+def zvec(j, t): return [sum(t[k] * FL[j][k][m] for k in range(3)) for m in range(4)]
+def Hval(j, v): return sum(Tj(j, v))
+def herm(j):       # H_j(x, y) = c11 N(x) + c22 N(y) + Tr(c12 x y^*)
+    c11 = Hval(j, [1, 0, 0, 0]); c22 = Hval(j, [0, 0, 1, 0])
+    t1 = Hval(j, [1, 0, 1, 0]) - c11 - c22; t2 = Hval(j, [0, 1, 1, 0]) - c11 * (-1) - c22     # x = phi: N = -1
+    q = (2 * t2 - t1) / 5; p = (t1 - q) / 2
+    C = (c11, c22, (p, q))
+    for _ in range(6):                                                                      # exact control of the Hermitian shape
+        v = [Fr(random.randint(-5, 5)) for _ in range(4)]; x, y = (v[0], v[1]), (v[2], v[3]); w = kmul((p, q), kmul(x, kconj(y)))
+        assert Hval(j, v) == c11 * knrm(x) + c22 * knrm(y) + 2 * w[0] + w[1]
+    return C
+def side(j, v):
+    T = Tj(j, v)
+    if all(x > 0 for x in T): s = 1
+    elif all(x < 0 for x in T): s = -1
+    else: return 0
+    return s * sgnK(lam(j, v))
+def prim3(P):
+    den = 1
+    for x in P: den = den * Fr(x).denominator // math.gcd(den, Fr(x).denominator)
+    Pi = [int(x * den) for x in P]; g = math.gcd(math.gcd(Pi[0], Pi[1]), Pi[2]); return tuple(abs(x) // g for x in Pi), Fr(g, den)
+def levels(j, i, v):   # (s, s') if the class of v is a merge inside both cones on one side, else None
+    a, b = side(j, v), side(i, v)
+    if a == 0 or a != b: return None
+    return sum(prim3(Tj(j, v))[0]), sum(prim3(Tj(i, v))[0])
+def tris(L): return [(a, b, L - a - b) for a in range(1, L) for b in range(1, L - a) if math.gcd(math.gcd(a, b), L - a - b) == 1]
+HC = {j: herm(j) for j in MID}
+def linflag(j, i):  # is the multiplier lambda_i(z_j(t)) constant up to rationals (linear partner map)?
+    u = [lam(i, zvec(j, e)) for e in ((1, 0, 0), (0, 1, 0), (0, 0, 1))]
+    return all(u[a][0] * u[b][1] == u[a][1] * u[b][0] for a in range(3) for b in range(3))
+# ---------- (a) ----------
+carry = collections.Counter()
+for j in MID:
+    for L in range(3, 13):
+        for t in tris(L):
+            v = zvec(j, t)
+            for i in MID:
+                if i != j and side(i, v) == 1: carry[(j, i)] += 1
+tab = collections.defaultdict(list)
+def pencil(j, i):   # det(x C_j + C_i) = A2 x^2 + A1 x + A0 (rational)
+    (a1, b1, g1), (a2, b2, g2) = HC[j], HC[i]
+    A2 = a1 * b1 - knrm(g1); A0 = a2 * b2 - knrm(g2); m = kmul(g1, kconj(g2)); A1 = a1 * b2 + a2 * b1 - (2 * m[0] + m[1])
+    return A2, A1, A0
+for (j, i) in sorted(carry):
+    A2, A1, A0 = pencil(j, i); b, e = A1 / A2, A0 / A2; tab[(str(b), str(e), str(b * b - 4 * e), 'linear' if linflag(j, i) else 'quadratic')].append((j, i))
+print('(a) carrying ordered pairs (merges inside both cones, levels <= 12):', len(carry))
+for k, v in sorted(tab.items(), key=lambda kv: (kv[0][3], kv[0][2])): print('   det(x H_j + H_i) ~ x^2 + (%s) x + (%s), discriminant %s, %s: %d pairs, e.g. %s' % (k[0], k[1], k[2], k[3], len(v), v[0]))
+allq = collections.Counter()
+for j in MID:
+    for i in MID:
+        if i == j: continue
+        A2, A1, A0 = pencil(j, i)
+        if A2 == 0: allq[('A2 = 0', 'linear' if linflag(j, i) else 'quadratic')] += 1; continue
+        b, e = A1 / A2, A0 / A2; d = b * b - 4 * e; sf = None
+        allq[(str(e), str(d), 'linear' if linflag(j, i) else 'quadratic')] += 1
+print('   all 2256 ordered pairs by (e, discriminant, map):', sorted(allq.items(), key=lambda kv: -kv[1]))
+# ---------- (b) split pair ----------
+def ksqrt(d):       # square root in K of a rational d = 5 f^2 or f^2
+    if issq(Fr(d)): f = Fr(math.isqrt(Fr(d).numerator), math.isqrt(Fr(d).denominator)); return (f, Fr(0))
+    f2 = Fr(d) / 5; assert issq(f2); f = Fr(math.isqrt(f2.numerator), math.isqrt(f2.denominator)); return (-f, 2 * f)   # sqrt5 = 2 phi - 1
+def split(j, i):
+    A2, A1, A0 = pencil(j, i); b, e = A1 / A2, A0 / A2; rt = ksqrt(b * b - 4 * e); x1 = ((-b + rt[0]) / 2, rt[1] / 2)
+    (a1, b1, g1), (a2, b2, g2) = HC[j], HC[i]
+    A = kadd(ksc(a1, x1), (a2, Fr(0))); B = kadd(ksc(b1, x1), (b2, Fr(0))); G = kadd(kmul(x1, g1), g2); Gp = kadd(kmul(x1, kconj(g1)), kconj(g2))
+    # F = sum C_ab v_a v_b^*, C = [[A, G], [Gp, B]] of rank 1: C = p q^T, F = (p.v)(q.v^*)
+    assert kmul(A, B) == kmul(G, Gp)
+    if A != K0 or G != K0:
+        piv = A if A != K0 else G; rr = kmul(Gp if A != K0 else B, kinv(piv)); P = (K1, rr); Qc = (kconj(A), kconj(G))
+    else:
+        P = (K0, K1); Qc = (kconj(Gp), kconj(B))
+    Xi1 = lambda v: kadd(kmul(P[0], (v[0], v[1])), kmul(P[1], (v[2], v[3])))
+    Xi2 = lambda v: kadd(kmul(Qc[0], (v[0], v[1])), kmul(Qc[1], (v[2], v[3])))
+    for _ in range(8):
+        v = [Fr(random.randint(-6, 6)) for _ in range(4)]
+        assert kmul(Xi1(v), kconj(Xi2(v))) == kadd(ksc(Hval(j, v), x1), (Hval(i, v), Fr(0)))
+    return x1, Xi1, Xi2, (P, Qc)
+print('(b) identity x1 H_j + H_i = Xi1 Xi2^* for the carrying pairs whose discriminant is a square or 5 times a square:')
+nsplit = 0; x1s = collections.Counter()
+for (j, i) in sorted(carry):
+    A2, A1, A0 = pencil(j, i); d = (A1 / A2) ** 2 - 4 * A0 / A2
+    if issq(d) or issq(d / 5):
+        x1 = split(j, i)[0]; nsplit += 1; x1s[(str(x1[0]), str(x1[1]), 'linear' if linflag(j, i) else 'quadratic')] += 1
+print('   verified (exact, random vectors) for', nsplit, 'pairs; roots x1 = a + b phi with counts:', sorted(x1s.items()))
+json_out = {}
+# ---------- (c) non-split pair: automorphism ----------
+def mat(f): return [[f(a, b) for b in range(4)] for a in range(4)]
+def mm(A, B): return [[sum(A[a][k] * B[k][b] for k in range(4)) for b in range(4)] for a in range(4)]
+def tr(A): return [[A[b][a] for b in range(4)] for a in range(4)]
+def inv4(A):
+    n = 4; M = [list(map(Fr, A[r])) + [Fr(int(r == c)) for c in range(n)] for r in range(n)]
+    for c in range(n):
+        p = next(r for r in range(c, n) if M[r][c] != 0); M[c], M[p] = M[p], M[c]; d = M[c][c]; M[c] = [x / d for x in M[c]]
+        for r in range(n):
+            if r != c and M[r][c] != 0: f = M[r][c]; M[r] = [x - f * y for x, y in zip(M[r], M[c])]
+    return [row[n:] for row in M]
+I4 = mat(lambda a, b: Fr(int(a == b)))
+PHI4 = tr([phimul4(I4[a]) for a in range(4)])       # column a = phi * e_a
+def gram(j): return gram_of(lambda v: Hval(j, v))
+def autom(j, i):
+    Gj, Gi = gram(j), gram(i); M = mm(inv4(Gj), Gi); A2, A1, A0 = pencil(j, i); b, e = A1 / A2, A0 / A2
+    M2 = mm(M, M); assert all(M2[a][c] - b * M[a][c] + e * I4[a][c] == 0 for a in range(4) for c in range(4)), 'minimal polynomial'
+    D = b * b - 4 * e; S = [[2 * M[a][c] - b * I4[a][c] for c in range(4)] for a in range(4)]; S5 = [[2 * PHI4[a][c] - I4[a][c] for c in range(4)] for a in range(4)]
+    W = mm(S5, S); assert mm(S5, S) == mm(S, S5); W2 = mm(W, W); assert all(W2[a][c] == 5 * D * I4[a][c] for a in range(4) for c in range(4))
+    DD = 5 * D; assert DD.denominator == 1; DD = int(DD); assert DD % 4 == 1; sol = None
+    P_, Q_ = 1, 2; G2, G1 = -1, 2; B2, B1 = 1, 0        # PQa for (1 + sqrt DD)/2: G^2 - DD B^2 = (-1)^(k+1) 2 Q_(k+1)
+    for k in range(100000):
+        a_ = (P_ + math.isqrt(DD)) // Q_ if Q_ > 0 else -((-(P_ + math.isqrt(DD)) - 1) // (-Q_)) - 1
+        G2, G1 = G1, a_ * G1 + G2; B2, B1 = B1, a_ * B1 + B2; P_ = a_ * Q_ - P_; Q_ = (DD - P_ * P_) // Q_
+        val = G1 * G1 - DD * B1 * B1
+        if abs(val) == 4 and B1 > 0: sol = (abs(G1), B1, val); break
+    p, q, sg = sol; g = [[(p * I4[a][c] + q * W[a][c]) / 2 for c in range(4)] for a in range(4)]
+    return g, Gj, Gi, (p, q, sg, DD)
+def congr(g, G): X = mm(tr(g), mm(G, g)); return 1 if X == G else (-1 if X == [[-x for x in row] for row in G] else 0)
+def apply(g, v): return [sum(g[a][c] * v[c] for c in range(4)) for a in range(4)]
+LM = int(sys.argv[1])
+for (j, i) in [tab[k][0] for k in tab if k[3] == 'quadratic' and not (issq(Fr(k[2])) or issq(Fr(k[2]) / 5))][:2]:
+    g, Gj, Gi, (p, q, sg, DD) = autom(j, i); gi = inv4(g)
+    print('(c) pair', (j, i), ': third field Q(sqrt %d); unit (%d + %d sqrt %d)/2 of norm %d; g commutes with phi: %s; g^T G_j g = %+d G_j, g^T G_i g = %+d G_i' % (DD, p, q, DD, sg // 4, mm(g, PHI4) == mm(PHI4, g), congr(g, Gj), congr(g, Gi)))
+    st = collections.Counter(); n = 0; same = 0
+    for L in range(3, LM + 1):
+        for t in tris(L):
+            v = zvec(j, t); lv = levels(j, i, v)
+            if lv is None: continue
+            n += 1; orb = []
+            for gg, name in ((g, '+1'), (gi, '-1')):
+                w = v
+                for k in (1, 2):
+                    w = apply(gg, w); l2 = levels(j, i, w)
+                    if l2 is not None: orb.append((name, k, l2))
+            st[len(orb)] += 1
+            # control: unnormalised heights are kept up to sign
+            w = apply(g, v); assert abs(Hval(j, w)) == abs(Hval(j, v)) and abs(Hval(i, w)) == abs(Hval(i, v))
+    print('    merge classes of cone j level <= %d: %d ; number of the four neighbours g^(+-1), g^(+-2) of a merge class that are again merges inside both cones:' % (LM, n), dict(st))
+# ---------- (b') split pair: divisors of Omega in Z[phi] against the window ----------
+def kint(x): return x[0].denominator == 1 and x[1].denominator == 1
+def kdivides(d, x):
+    q = kmul(x, kinv(d)); return Fr(q[0]).denominator == 1 and Fr(q[1]).denominator == 1
+def kgcd(x, y):
+    x = (Fr(x[0]), Fr(x[1])); y = (Fr(y[0]), Fr(y[1]))
+    while y != K0:
+        q = kmul(x, kinv(y)); qr = (Fr(round(q[0])), Fr(round(q[1]))); x, y = y, ksub(x, kmul(qr, y))
+    return x
+def primes_of(n):
+    out = []; d = 2
+    while d * d <= n:
+        while n % d == 0: out.append(d); n //= d
+        d += 1
+    if n > 1: out.append(n)
+    return out
+def prime_elts(p):
+    if p == 5: return [(Fr(-1), Fr(2))]
+    if p % 5 in (2, 3): return [(Fr(p), Fr(0))]
+    for a in range(0, 4 * p):
+        for b in range(0, a + 2):
+            if abs(a * a + a * b - b * b) == p: x = (Fr(a), Fr(b)); return [x, kconj(x)]
+    raise ValueError(p)
+def divisors(Om):   # divisors of an element of Z[phi] up to units
+    N = abs(int(knrm(Om))); fac = []; rest = Om
+    for p in sorted(set(primes_of(N))):
+        for pi in prime_elts(p):
+            e = 0
+            while kdivides(pi, rest): rest = kmul(rest, kinv(pi)); e += 1
+            if e: fac.append((pi, e))
+    assert abs(knrm(rest)) == 1
+    ds = [K1]
+    for pi, e in fac:
+        new = []; pw = K1
+        for k in range(e + 1):
+            new += [kmul(d, pw) for d in ds]; pw = kmul(pw, pi)
+        ds = new
+    return ds
+def inv2(M):        # 2x2 over K
+    (a, b), (c, d) = M; dt = ksub(kmul(a, d), kmul(b, c)); di = kinv(dt); return ((kmul(d, di), ksc(-1, kmul(b, di))), (ksc(-1, kmul(c, di)), kmul(a, di)))
+for key in [k for k in tab if k[3] == 'quadratic' and (issq(Fr(k[2]) / 5))][:int(sys.argv[2])]:
+    j, i = tab[key][0]; x1, Xi1, Xi2, (P, Qc) = split(j, i); Mi = inv2((P, Qc))
+    def vof(xi1, xi2):
+        x = kadd(kmul(Mi[0][0], xi1), kmul(Mi[0][1], xi2)); y = kadd(kmul(Mi[1][0], xi1), kmul(Mi[1][1], xi2)); return [x[0], x[1], y[0], y[1]]
+    # scale: v integral primitive in the lattice of all cone vectors is replaced by "v with Xi(v) integral and coprime": divide (xi1, xi2) by their gcd
+    stat = collections.Counter(); samp = []; nm = 0
+    for L in range(3, LM + 1):
+        for t in tris(L):
+            v = zvec(j, t); lv = levels(j, i, v)
+            if lv is None: continue
+            nm += 1; xi1, xi2 = Xi1(v), Xi2(v)
+            den = 1
+            for x in xi1 + xi2: den = den * Fr(x).denominator // math.gcd(den, Fr(x).denominator)
+            xi1, xi2 = ksc(den, xi1), ksc(den, xi2); gg = kgcd(xi1, xi2); xi1, xi2 = kmul(xi1, kinv(gg)), kmul(xi2, kinv(gg))
+            Om = kmul(xi1, kconj(xi2)); ds = divisors(Om); tot = 0; mer = 0; samelev = 0
+            for d in ds:
+                co = kconj(kmul(Om, kinv(d)))
+                if abs(knrm(kgcd(d, co))) != 1: continue        # coprime pairs only (primitive classes in these coordinates)
+                for sgn in (1, -1):
+                    tot += 1; w = vof(d, ksc(sgn, co)); l2 = levels(j, i, w)
+                    if l2 is not None: mer += 1; samelev += (l2 == lv)
+            stat[(tot, mer, samelev)] += 1
+            if len(samp) < 6: samp.append((t, lv, (str(Om[0]), str(Om[1])), int(knrm(Om)), tot, mer, samelev))
+    print("(b') pair", (j, i), 'x1 =', (str(x1[0]), str(x1[1])), ': merge classes level <=', LM, ':', nm)
+    print('    (coprime factorisations of Omega up to units and sign, of these merges inside both cones, of these with the same level pair) : count ->', sorted(stat.items(), key=lambda kv: -kv[1])[:14])
+    mc = collections.Counter()
+    for (tot_, mer_, same_), c_ in stat.items(): mc[mer_] += c_
+    print('    merges inside both cones among the factorisations of one Omega -> number of Omega:', dict(sorted(mc.items())), '; same level pair always exactly 1:', all(k[2] == 1 for k in stat))
+    for s_ in samp: print('    sample t, (s, s\'), Omega, N(Omega), factorisations, merges, same levels:', s_)
+```
+
+#### r9e.py (explicit forms per pair type; all pairs over Q(sqrt 173))
+```python
+# Round 9, part 2: explicit forms in triple coordinates for one pair of each root x1; all non-split pairs; the double-root pairs; kernel multiplicativity.
+import sys, json, collections
+sys.argv = [sys.argv[0], '8', '0']
+src = open('r9d.py').read(); exec(src.split("# ---------- (c) non-split pair: automorphism ----------")[0])
+exec("def mat(f)" + src.split("def mat(f)")[1].split("LM = int(sys.argv[1])")[0])
+E3 = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]
+def kstr(x): return ('%s %s %s phi' % (x[0], '+' if x[1] > 0 else '-', abs(x[1]))) if x[1] != 0 else str(x[0])
+seen = set(); print('explicit forms, t = (al, be, ga) the triple of cone j; l = al + be + ga; r(t) t = T_j(z_j(t)); q(t) = level form of the partner numerator:')
+for key in sorted(tab):
+    if key[3] != 'quadratic': continue
+    j, i = tab[key][0]; d = Fr(key[2])
+    r = [lam(j, zvec(j, e))[0] for e in E3]; qv = lambda t: Hval(i, zvec(j, t))
+    qc = {}
+    for a in range(3):
+        qc[(a, a)] = qv(E3[a])
+    for a in range(3):
+        for b in range(a + 1, 3): qc[(a, b)] = qv(tuple(E3[a][k] + E3[b][k] for k in range(3))) - qc[(a, a)] - qc[(b, b)]
+    sc = Fr(1) / 2000
+    line = '  pair %s cone types (%d, %d), x^2 + (%s) x + (%s), disc %s: r = %s ; q = %s (order al^2, al be, al ga, be^2, be ga, ga^2), common factor 2000 removed' % ((j, i), TYPE[j], TYPE[i], key[0], key[1], key[2], [str(x * sc) for x in r], [str(qc[k] * sc) for k in [(0, 0), (0, 1), (0, 2), (1, 1), (1, 2), (2, 2)]])
+    print(line)
+    if issq(d) or issq(d / 5):
+        x1, Xi1, Xi2, _ = split(j, i); L1 = [Xi1(zvec(j, e)) for e in E3]; L2 = [kconj(Xi2(zvec(j, e))) for e in E3]
+        # check on triples: x1 r(t) l(t) + q(t) = L1(t) L2(t)
+        for t in [(1, 2, 3), (2, -1, 5), (7, 3, 1), (0, 1, 1)]:
+            a_ = K0; b_ = K0
+            for k in range(3): a_ = kadd(a_, ksc(t[k], L1[k])); b_ = kadd(b_, ksc(t[k], L2[k]))
+            assert kmul(a_, b_) == kadd(ksc(sum(t[k] * r[k] for k in range(3)) * sum(t), x1), (qv(t), Fr(0)))
+        prop = all(kmul(L1[a], L2[b]) == kmul(L1[b], L2[a]) for a in range(3) for b in range(3))
+        cprop = all(kmul(L1[a], kconj(L2[b])) == kmul(L1[b], kconj(L2[a])) for a in range(3) for b in range(3))
+        print('      x1 = %s ; x1 r l + q = L1 L2 with L1 = %s , L2 = %s ; L2 proportional to L1: %s ; to the conjugate of L1: %s' % (kstr(x1), [kstr(x) for x in L1], [kstr(x) for x in L2], prop, cprop))
+# all non-split carrying pairs
+ok = 0; units = set()
+for key in tab:
+    if key[3] == 'quadratic' and not (issq(Fr(key[2])) or issq(Fr(key[2]) / 5)):
+        for (j, i) in tab[key]:
+            g, Gj, Gi, (p, q, sg, DD) = autom(j, i); units.add((p, q, sg, DD))
+            ok += (mm(g, PHI4) == mm(PHI4, g)) and congr(g, Gj) == sg // 4 and congr(g, Gi) == sg // 4
+print('non-split carrying pairs with the automorphism g verified (K-linear, both level forms kept up to the common sign):', ok, '; units (p, q, norm sign*4, D):', units)
+# kernel multiplicativity (round 7 kernel)
+```
+
+#### r9f.py (shares by pencil type; kernel multiplicativity; differences)
+```python
+# Round 9, part 3: (1) share of the merges by pencil type; (2) the round 7 kernel is not multiplicative; (3) X_quad differences.
+import sys, json, collections
+sys.argv = [sys.argv[0], '8', '0']
+src = open('r9d.py').read(); exec(src.split("# ---------- (c) non-split pair: automorphism ----------")[0])
+LB = 60; tot = collections.Counter()
+for key in sorted(tab):
+    if key[3] != 'quadratic': continue
+    j, i = tab[key][0]; n = 0
+    for L in range(3, LB + 1):
+        for t in tris(L):
+            lv = levels(j, i, zvec(j, t))
+            if lv is not None and lv[1] <= LB: n += 1
+    tot[key[2]] += n * len(tab[key]); print('   pencil x^2 + (%s) x + (%s), disc %s: %d pairs, merge classes with both levels <= %d per pair: %d' % (key[0], key[1], key[2], len(tab[key]), LB, n))
+S = sum(tot.values()); print('(1) merges inside both cones, both levels <= %d, by discriminant of the pencil:' % LB, {k: (v, round(100 * v / S, 1)) for k, v in sorted(tot.items())}, 'total', S)
+R = json.load(open('r7.json'))['R']; K = collections.Counter()
+for s, o, s2, o2, c in R: K[(s, s2)] += c
+agree = 0; tested = 0; bad = []
+keys = [k for k in K if k[0] <= 40 and k[1] <= 40]
+for (a, a2) in keys:
+    for (b, b2) in keys:
+        if math.gcd(a * a2, b * b2) == 1 and a * b <= 643 and a2 * b2 <= 643 and (a, a2) < (b, b2):
+            tested += 1; v = K.get((a * b, a2 * b2), 0)
+            if 12 * v == K[(a, a2)] * K[(b, b2)]: agree += 1
+            elif len(bad) < 4: bad.append(((a, a2), (b, b2), K[(a, a2)], K[(b, b2)], v))
+print('(2) kernel K(s, s\') (round 7, both levels <= 643): K(1, 1) =', K.get((1, 1), 0), '; pairs of coprime level pairs tested for 12 K(ab, a\'b\') = K(a, a\') K(b, b\'):', tested, 'agree:', agree, 'first failures:', bad)
+L4 = json.load(open('r4long_0_320.json')); XQ = [r['X_quad'] for r in L4]; PS = [sum(XQ[:k + 1]) for k in range(len(XQ))]
+def d3(seq): d = seq[:]; [d := [d[k + 1] - d[k] for k in range(len(d) - 1)] for _ in range(3)]; return d
+dq = [XQ[k + 1] - XQ[k] for k in range(1, 320)]
+print('(3) X_quad(n+1) - X_quad(n), n = 1..319: positive', sum(x > 0 for x in dq), 'negative', sum(x < 0 for x in dq), 'zero', sum(x == 0 for x in dq), '; smallest', min(dq), 'largest', max(dq))
+print('(5) gnomon test: third differences equal to 0: of X_quad', sum(x == 0 for x in d3(XQ)), 'of', len(d3(XQ)), '; of the running total of X_quad', sum(x == 0 for x in d3(PS)), 'of', len(d3(PS)))
+print('FINAL ok')
+```
+
