@@ -125,6 +125,25 @@ def axisMap (s k : ℝ) : Space → Space := fun z =>
   !₂[(s + k) * z 0 + k * z 1 - k * z 2, k * z 0 + (s + k) * z 1 - k * z 2, -k * z 0 - k * z 1 + (s + k) * z 2]''')
 d('''/-- the mirror `x ↔ y` -/
 def swapXY : Space → Space := fun z => !₂[z 1, z 0, z 2]''')
+# Part IV item 5: every member of the one-parameter constructions (pfam.py certificates); parameters as in the library modules
+def famlit(name, f):
+    m = re.search(r'^def ' + re.escape(name) + r' (\([^:]*: ℝ\) )+: Set Space :=\s*(\{.*?\})\s*$', src(f), re.S | re.M)
+    assert m, (name, f); return ' '.join(m.group(2).split())
+d(f"""/-- 8-VI-0 for every member: the two-strip piece with ridge offsets `p`, `q` and lower depth `s` -/
+def fusedFam (p q s : ℝ) : Set Space := convexHull ℝ {famlit('fusfPts', 'P4FusedFam.lean')}""")
+d(f"""/-- the double bee-cell with cap ratio `r` in the triangular frame (`hexMap` places it in space) -/
+def beeFam (r : ℝ) : Set Space := convexHull ℝ {famlit('beefPts', 'P4BeeFam.lean')}""")
+d("""def beeHalf : Set Space := {z | 0 ≤ inner ℝ (!₂[0, (-1), 0] : Space) z}""")
+d(f"""/-- 12-II over `[-1, 1]²` with bottom slopes `p1`, `q1` and top slopes `p2`, `q2` (vertical edges of length 1) -/
+def cell12aFam (p1 q1 p2 q2 : ℝ) : Set Space := convexHull ℝ {famlit('c12fPts', 'P4Cell12aFam.lean')}""")
+d(f"""/-- 12-V over the trapezoid `(±c, 1), (±(2 - c), -1)`, top and bottom of slope 1, vertical edges of length `L` -/
+def trap12VFam (c L : ℝ) : Set Space := convexHull ℝ {famlit('trfPts', 'P4Trap12VFam.lean')}""")
+d(f"""/-- 8-XXI: Part III's 7-XXVII piece (pinwheel parameter `f`, height `2 H1`) joined to the mirrored piece of height `2 H2` -/
+def join21Fam (f H1 H2 : ℝ) : Set Space := convexHull ℝ {famlit('jnfPts', 'P4Join21Fam.lean')}""")
+d(f"""/-- 8-XXI-1: the same with a prism of height `d` over the quad between -/
+def join21iFam (f H1 H2 d : ℝ) : Set Space := convexHull ℝ {famlit('jnifPts', 'P4Join21iFam.lean')}""")
+d(f"""/-- 13-III with layer height `h` in the triangular frame (`hexMap` places it in space) -/
+def cell13Fam (h : ℝ) : Set Space := convexHull ℝ {famlit('c13fPts', 'P4Cell13Fam.lean')}""")
 # the pieces
 m3 = re.search(r'def goldberg8IIs \(t r : ℝ\) : Set Space := p8IIsPrism ∩ (\{z \| .*?\})\n', hp).group(1)
 m4 = re.search(r'hexF \'\' \(p8IIIPrism ∩ (\{z \| .*?\})\)\n', hp).group(1)
@@ -249,6 +268,14 @@ T = [  # (name, binders, conclusion, proof)
  ('goldberg8XXXIV_fillsSpace', '', 'FillsSpace goldberg8XXXIV', 'exact _root_.GoldbergRevisited.goldberg8XXXIV_fillsSpace'),
  ('goldberg8XXXV_fillsSpace', '', 'FillsSpace goldberg8XXXV', 'exact _root_.GoldbergRevisited.goldberg8XXXV_fillsSpace'),
  ('goldberg7XXXVI_fillsSpace', '', 'FillsSpace goldberg7XXXVI', 'exact _root_.GoldbergRevisited.goldberg7XXXVI_fillsSpace'),
+ ('goldberg8VI0fam_image', ' (p q s : ℝ) (hp0 : 0 < p) (hp1 : p < 1) (hq0 : 0 < q) (hq1 : q < 1) (hs : 0 < s) (A : Space ≃L[ℝ] Space)', "FillsSpace (A '' fusedFam p q s)", "have h := _root_.GoldbergRevisited.fusf_image p q s hp0 hp1 hq0 hq1 hs A\n  rw [show ((LinearEquiv.refl ℝ Space : Space ≃ₗ[ℝ] Space) : Space → Space) = id from rfl, Set.image_id] at h\n  exact h"),
+ ('goldberg8VIIIfam_fillsSpace', ' (r : ℝ) (hr0 : 0 < r) (hr1 : r < 1)', "FillsSpace (hexMap '' (beeFam r ∩ beeHalf))", "have h := _root_.GoldbergRevisited.beefHalf_fillsSpace r hr0 hr1\n  rw [hexF_image] at h\n  exact h"),
+ ('goldberg8IXfam_image', ' (p1 q1 p2 q2 : ℝ) (h1 : 0 < p1) (h2 : 0 < q1) (h3 : 0 < p2) (h4 : 0 < q2) {a p q r s : ℝ} (h : a * (p * s - q * r) ≠ 0)', "FillsSpace (yzMap a p q r s '' (cell12aFam p1 q1 p2 q2 ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}))", "have h' := _root_.GoldbergRevisited.c12fHalf_image p1 q1 p2 q2 h1 h2 h3 h4 h\n  rw [show (⇑(gE h) : Space → Space) = yzMap a p q r s from funext fun z => gE_apply h z] at h'\n  exact h'"),
+ ('goldberg13IIIfam_image', ' (h : ℝ) (hh : 1 < h) {a c : ℝ} (ha : a ≠ 0) (hc : c ≠ 0)', "FillsSpace (diagMap a c '' (hexMap '' cell13Fam h))", "have h' := _root_.GoldbergRevisited.c13f_image h hh ha hc\n  rw [hexF_image, dE_fun] at h'\n  exact h'"),
+ ('goldberg8XIVfam_image', ' (h : ℝ) (hh : 1 < h) {a c : ℝ} (ha : a ≠ 0) (hc : c ≠ 0)', "FillsSpace (diagMap a c '' (hexMap '' (cell13Fam h ∩ t13cone)))", "have h' := _root_.GoldbergRevisited.c13fThird_image h hh ha hc\n  rw [hexF_image, dE_fun] at h'\n  exact h'"),
+ ('goldberg8XXfam_image', ' (c L : ℝ) (hc1 : 1 < c) (hc2 : c < 2) (hL : 0 < L) {a k : ℝ} (ha : a ≠ 0) (hk : k ≠ 0)', "FillsSpace (diagMap a k '' (trap12VFam c L ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}))", "have h := _root_.GoldbergRevisited.trfHalf_image c L hc1 hc2 hL ha hk\n  rw [dE_fun] at h\n  exact h"),
+ ('goldberg8XXIfam_image', ' (f H1 H2 : ℝ) (hf0 : 0 < f) (hf1 : f < 1 / 2) (hH1 : 0 < H1) (hH2 : 0 < H2) {a k : ℝ} (ha : a ≠ 0) (hk : k ≠ 0)', "FillsSpace (diagMap a k '' join21Fam f H1 H2)", "have h := _root_.GoldbergRevisited.jnf_image f H1 H2 hf0 hf1 hH1 hH2 ha hk\n  rw [show ((LinearEquiv.refl ℝ Space : Space ≃ₗ[ℝ] Space) : Space → Space) = id from rfl, Set.image_id] at h\n  rw [dE_fun] at h\n  exact h"),
+ ('goldberg8XXI1fam_image', ' (f H1 H2 d : ℝ) (hf0 : 0 < f) (hf1 : f < 1 / 2) (hH1 : 0 < H1) (hH2 : 0 < H2) (hd : 0 < d) {a k : ℝ} (ha : a ≠ 0) (hk : k ≠ 0)', "FillsSpace (diagMap a k '' join21iFam f H1 H2 d)", "have h := _root_.GoldbergRevisited.jnif_image f H1 H2 d hf0 hf1 hH1 hH2 hd ha hk\n  rw [show ((LinearEquiv.refl ℝ Space : Space ≃ₗ[ℝ] Space) : Space → Space) = id from rfl, Set.image_id] at h\n  rw [dE_fun] at h\n  exact h"),
  ('goldberg8I_faces', '', 'FaceData goldberg8I ' + FDS['p8IPrism'], "exact _root_.GoldbergRevisited.fd_p8IPrism"),
  ('goldberg8II_faces', '', 'FaceData goldberg8II ' + FDS['p8IIPrism'], "exact _root_.GoldbergRevisited.fd_p8IIPrism"),
  ('goldberg8III_faces', '', 'FaceData goldberg8III ' + FDS['p8IIIPrism'], "have h := faceData_image (_root_.GoldbergRevisited.fd_p8IIIPrism) hexF.toContinuousLinearEquiv\n  simp only [LinearEquiv.coe_toContinuousLinearEquiv'] at h\n  rw [hexF_image] at h\n  exact h"),
