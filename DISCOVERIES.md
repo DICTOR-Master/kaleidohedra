@@ -913,6 +913,71 @@ pieces. Names by DICTO.*
   icosahedra with dodecahedra; the Dogstar and its honeycomb are Hart's (1996). The King of Pentacles, the
   closed Stella-Corona and its network are DICTO's.
 
+## F51. One piece in every diamond stacking (DICTO, 2026-12-04)
+
+- One heptahedron builds every stacking of diamond, cubic and hexagonal layers in any order, hexagon to hexagon, every bond whole; each piece can tell its own layer.
+- Exact; paper #127, DICTO DOI 10.5281/zenodo.24816785 (sources checked are listed there).
+
+## F50. The DICTO Heptahedra (DICTO, 2026-12-04)
+
+- Every tetrahedron, cut at three corners by a third, fills space; moved outward by one rule, the pieces build every Platonic solid in shells whose windows the same pieces, turned, fill exactly.
+- Exact; paper #126, DICTO DOI 10.5281/zenodo.24698637 (sources checked are listed there).
+
+## F49. From a fullerene to a fair die (DICTO, 2026-11-28)
+
+- DICTO's Hollow-Straw transformation grows the fullerene C116 into the fair die Minana #377, both shapes fixed exactly.
+- Exact; paper #124, DICTO DOI 10.5281/zenodo.24603133 (sources checked are listed there).
+
+## F48. Aequus: fair dice from whole orbits (DICTO, 2026-11-20)
+
+- A fair die (Aequus, plural Aequi) whose face families are whole orbits under a point group, every face subtending 4π/N from the centroid; the Aequi enumerated, with the Aequi Mosaici and the two-icosahedron Seraphim.
+- Exact; paper #111, #112, DICTO DOI 10.5281/zenodo.24379796 (sources checked are listed there).
+
+## F47. The 4D scutoid (DICTO, 2026-11-10)
+
+- Four-dimensional cells of the λ-stack of power diagrams whose 3D slices change neighbours along the weight walk, as scutoids do: a scutoid tissue in four dimensions.
+- Exact; paper #104, DICTO DOI 10.5281/zenodo.24111864 (sources checked are listed there).
+
+## F46. The DICTO Yantra (DICTO, 2026-11-08)
+
+- The Śrī Yantra drawn from the Cleo-Antonius slope pair (product 2/φ³): Huet's conditions, Kulaichev's (b), (c) and (d), and the traditional 43 triangles, 18 marmas and 24 sandhis, given exactly.
+- Exact; paper #103, DICTO DOI 10.5281/zenodo.24052633 (sources checked are listed there).
+
+## F45. The Loop Equality (DICTO, 2026-11-07)
+
+- Every site of a close-packed stacking hears the same: its loop counts are equal, proved as a theorem and machine-checked in Lean.
+- Exact; paper #102, DICTO DOI 10.5281/zenodo.24037664 (sources checked are listed there).
+
+## F44. Golden-Regular Cuts and the Galois twins (DICTO, 2026-11-03)
+
+- Every Platonic solid has exactly two golden corner cuts; all five golden pairs are slices of four-dimensional solids; the Greater and Lesser Golden Cut Cubes are Galois twins, their cut depths conjugate roots of one quartic.
+- Exact; paper #88–#90, DICTO DOI 10.5281/zenodo.23896439 (sources checked are listed there).
+
+## F43. Vacuus Solids and the Resonus (DICTO, 2026-11-03)
+
+- Frames keeping only the fins of a solid (the Vacuus), and the Resonus, the planes through the centre one parallel to each face, its sibling through the polar; cited by Wolfram MathWorld.
+- Exact; paper #87, #120, DICTO DOI 10.5281/zenodo.23896015 (sources checked are listed there).
+
+## F42. The Window Law and the Hexagonality Law (DICTO, 2026-11-01)
+
+- For c/h layer stackings: any quantity fixed by g consecutive layers has a mean linear in the shares of length-g layer words; every count and volume of pieces is linear in the share of hexagonal layers.
+- Exact; paper #84, #66, DICTO DOI 10.5281/zenodo.23848832 (sources checked are listed there).
+
+## F41. The Alice and Red Queen slices (DICTO, 2026-10-28)
+
+- Every slice of the 600-cell (White Queen) and the 120-cell (Red Queen) computed exactly and named; all resolved to match Alicia Boole Stott's models, previously seen as contradictory.
+- Exact; paper #63, #65, DICTO DOI 10.5281/zenodo.23690856 (sources checked are listed there).
+
+## F40. The Rule of Halves (DICTO, 2026-10-26)
+
+- In any close-packed stacking, each hole's piece is borrowed whole or in halves from the cubic and hexagonal stackings.
+- Exact; paper #57, DICTO DOI 10.5281/zenodo.23647898 (sources checked are listed there).
+
+## F39. DICTONIC Solids and Bonds (DICTO, 2026-10-24)
+
+- Six convex or keyed solids that fill space in three pairs: golden (Icosaxes, Unborn Axes), keyed (Lotus Jewel Axes, Dodecaxes) and Delian (Samson, Delilah, equal in volume at the Delian bond).
+- Exact; paper #51, DICTO DOI 10.5281/zenodo.23606828 (sources checked are listed there).
+
 ## F38. Universal PiTet: the DICTO PiTet Proposition (DICTO, 2026-10-19)
 
 - DICTO's five-fold octet: from the Cleo star outward in spherical shells, triangles constant. Rule T(S) = {x : v·x ≤ v·v, every corner v}:
