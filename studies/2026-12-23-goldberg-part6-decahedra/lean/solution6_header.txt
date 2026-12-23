@@ -3,6 +3,7 @@ module
 public import Mathlib
 public import GoldbergRevisited.Statement
 public import GoldbergRevisited.P6Halves
+public import GoldbergRevisited.P6FaceData
 
 @[expose] public section
 

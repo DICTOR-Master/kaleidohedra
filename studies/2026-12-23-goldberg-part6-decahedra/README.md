@@ -14,3 +14,11 @@ Exact rational arithmetic throughout. With Claude (Anthropic).
 | scripts/gen_bee0.py | generates the Lean module P6Bee0 (12-VI-0 tiling, 10-XII, 10-XIV) from Part IV's gen_bee.py |
 | lean/ | P6Halves.lean, the entry composer make_entry6.py, statement check compare6.py, printed rows rows6.py, check script p6check.sh |
 Reruns 23 Dec (conditional FINAL lines): bee_halves, fusion, fusion_grid, fusion_grid2 all FINAL ok (results/*.out).
+Round 2 (23 Dec):
+| script | purpose and outcome |
+|---|---|
+| scripts/tod_vs_7XIII.py | 10-II as two 7-XIII: the count (eight triangles, at least six whole in the pieces, 7-XIII has two) rules it out for every member; the mirror halves of the ten-of-diamonds are 16-123, 7-XIII-0 is 16-42, no metric match |
+| scripts/fusion_t18.py | 7-XVIII (Part III construction): 108 members, 540 convex unions of two copies, all nine-faced; no 10-III |
+| scripts/cluster_lattice.py | 74-74 inside the Lean pinwheel tiling of 7-XXVII: no convex union of four tiles is 74-74 (the cluster uses both hands, the tiling one), so the existing certificate does not give 10-XXIII |
+| scripts/fig_parents6.py | Figure 2, the eight parents with exact formulas |
+| lean/gen_facedata6.py | P6FaceData.lean: face data of 10-II (8 corners, 10 faces, 16 edges, 28-404) for goldberg10II_faces |

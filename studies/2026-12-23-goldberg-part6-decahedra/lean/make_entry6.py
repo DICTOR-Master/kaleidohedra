@@ -32,18 +32,21 @@ d(blk('p6XVIIIcone', 'P6Halves.lean'))
 d(blk('p6XIXcone', 'P6Halves.lean'))
 for n in ('sidesSum', 'countSum', 'RowCounts'):
     d(blk(n, 'P6Halves.lean'))
+d('/-- **face data** (as Part IV): `P` is the convex hull of `nv` distinct corners; `nf` face planes with every corner on the side `≤`, the\nincidences, `ne` edges (pairs of planes sharing two corners), Euler, and Goldberg\'s face-vertex formula read from `fs` and `vs` -/\n' + blk('FaceData', 'Statement4.lean'))
 # real numerals of two or more make auxiliary proofs (OfNat ... AtLeastTwo) named after the first declaration that needs them;
 # they are written `nr k` (the natural number k as a real), which makes none and is the same real by unfolding
 NUMR = re.compile(r'(?<![\w.])(\d+)(?![\w.])')
 def realify(t):
     return NUMR.sub(lambda m: m.group(1) if int(m.group(1)) < 2 else f'nr {m.group(1)}', t)
-D = [d_ if re.match(r'(/--.*?-/\n)?def (sidesSum|countSum|RowCounts)\b', d_, re.S) else realify(d_) for d_ in D]
+D = [d_ if re.match(r'(/--.*?-/\n)?def (sidesSum|countSum|RowCounts|FaceData)\b', d_, re.S) else realify(d_) for d_ in D]
 D.insert(0, "/-- the natural number `k` as a real number (real numerals of two or more are written `nr k`) -/\ndef nr (k : ℕ) : ℝ := k")
 ob = 'namespace Decahedra\n\nopen Set\n\n' + '\n\n'.join(D) + '\n\nend Decahedra'
 assert not re.search(r':= by|\bmatch\b|\bfun\s*\|', ob)
 G = '_root_.GoldbergRevisited.'
 T = [  # name, binders, conclusion, proof, doc
  ('goldberg10II_fillsSpace', '', 'FillsSpace tenOfDiamonds', f'exact {G}tod_fillsSpace', '10-II, the ten-of-diamonds'),
+ ('goldberg10II_faces', '', 'FaceData tenOfDiamonds 8 10 16 [(4, 2), (3, 8)] [(5, 4), (4, 0), (3, 4)]', f'exact {G}p6_10II_faces',
+  '10-II: corners, faces, edges and formula 28-404 of the ten-of-diamonds'),
  ('goldberg10XXV_fillsSpace', '', 'FillsSpace todLow', f'exact {G}todLow_fillsSpace', '10-XXV, the octagon-ten'),
  ('goldberg10XIII_fillsSpace', ' {n : Space} (hn : n ≠ 0)', "FillsSpace (pencil ∩ {z | inner ℝ n z ≤ 0})", f'exact {G}p6_pencilHalf hn',
   '10-XIII: every central half of the pencil cube (10-XIII for planes through its axis)'),

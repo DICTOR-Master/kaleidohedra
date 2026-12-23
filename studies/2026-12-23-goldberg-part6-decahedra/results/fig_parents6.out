@@ -1,0 +1,37 @@
+10-I 28-161 16 passes
+10-II 28-404 16 passes
+10-III 46-72 17 passes
+10-IV 64-145 18 passes
+10-V 64-226 18 passes
+10-VI 244-56 19 passes
+10-VII 244-137 19 passes
+10-VIII 244-137 19 passes
+10-IX (10)0-48 20 passes
+10-X 541-3(10) 21 FAILS
+10-XI 640-1(14) 23 passes
+10-XII 1036-64 18 passes
+10-XIII 1036-64 18 passes
+10-XIV 1054-56 19 passes
+10-XV 1072-48 20 passes
+10-XVI 1090-3(10) 21 passes
+10-XVII 1153-48 20 passes
+10-XVIII 1630-(16) 24 passes
+10-XIX 1630-(16) 24 passes
+10-XX 2260-1(14) 23 passes
+10-XXI 3052-2(12) 22 passes
+10-XXII 3250-(16) 24 passes
+10-XXIII 10144-48 20 passes
+10-XXIV 11251-(15) 23 FAILS
+10-XXV 100054-20(10) 20 passes
+10-XXVI 104014-(16) 24 passes
+24 rows pass, 2 fail (10-X, 10-XXIV)
+FINAL ok
+ten-of-diamonds (10-II) (10, 16, '28-404')
+pencil cube 12-I (12, 20, '48-(10)0')
+12-II (one member) (12, 28, '4080-2(16)')
+12-V (one member) (12, 28, '4080-2(16)')
+double bee-cell 12-VI (12, 24, '(12)0-68')
+12-VI-0 (12, 21, '66-92')
+truncated octahedron (14, 36, '8060-(24)')
+74-74 (four 7-XXVII) (11, 20, '74-74')
+FINAL ok
