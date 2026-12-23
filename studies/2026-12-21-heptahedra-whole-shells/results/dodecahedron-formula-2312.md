@@ -6821,7 +6821,7 @@ Setting of round 9: a class is a point [v] of P¹(K), K = ℚ(√5), v in ℤ[φ
 
       H_j(v) = e₁·N(A) + Tr(μ·A*·A′),     H_i(v) = e₂·N(A′) + Tr(μ′·A′*·A),      e₁, e₂ rational, μ, μ′ in K.
 
-  For the 108 carrying quadratic pairs: μ and μ′* are independent over ℚ (all 108); e₁ and e₂ are both non-zero for 84 pairs and exactly one of them is zero for 24 split pairs (types (1, 8), (10, 3) and their reverses); never both. The form G(P) = e₁e₂·N(P) − Tr(μP)·Tr(μ′*P) has two rational zero lines for the 60 split pairs, one for the 24 norm-form pairs, none for the 24 pairs over ℚ(√173); the cusps on these lines (A′/A in ℚ·P₀) lie outside both cones for all 84 pairs (exact: sign patterns of the six quadratics on every interval between their roots).
+  For the 108 carrying quadratic pairs: μ and μ′* are independent over ℚ (all 108); e₁ and e₂ are both non-zero for 84 pairs and exactly one of them is zero for 24 split pairs (types (1, 8), (10, 3) and their reverses); never both. The form G(P) = e₁e₂·N(P) − Tr(μP)·Tr(μ′*P) has two rational zero lines for the 60 split pairs, one for the 24 norm-form pairs, none for the 24 pairs over ℚ(√173); the cusps on these lines (A′/A in ℚ·P₀) lie outside both cones for all 84 pairs [round 17, section 7: read "are never inside both open cones"; on 48 of the 144 lines the class can lie on a wall of one cone] (exact: sign patterns of the six quadratics on every interval between their roots).
 
 With A = c·A₀, A′ = c′·A₀′, m = N(A₀), m′ = N(A₀′), P = A₀*·A₀′, p₁ = Tr(μP), p₂ = Tr(μ′*P), a link with levels s, s′ satisfies, for signs σ, σ′ and constants k, k′ from the finite set:
 
@@ -6856,7 +6856,7 @@ The bound for R is sharp up to n^ε: R(s, s²) = 6·φ(s) (Theorem 14.3).
 **Lemma B (links on a relation).** For non-zero integers e, e′, an integer d and S ≥ 1, the number of links of one carrying quadratic pair with e·s − e′·s′ = d and s, s′ ≤ S is O((|d| + 1)·S^(3/2+ε)), uniformly in e, e′ ≤ S.
 Proof. Fix the signs, k, k′ and dyadic ranges c in (C₀, 2C₀], c′ in (C₀′, 2C₀′]; put a = min, b = max of C₀, C₀′.
 (B1) If e₂ ≠ 0: for given (c, c′, A₀) the relation is α·N(ξ) + Tr(νξ) + c₀ = 0 in ξ = A₀′, with α = −(e′σ′/k′)e₂c′ ≠ 0 and ν = A₀*·((eσc′/k)μ − (e′σ′c/k′)μ′*) ≠ 0 (independence of μ, μ′*). Completing the norm: N(αξ + ν*) = N(ν) − α·c₀, a norm equation, with O(S^ε) solutions up to units and O(log S) unit multiples of each inside the size bounds (Tr(ε·ξ₀ν) is bounded and ξ₀ν ≠ 0), or one solution if the right side is 0. The A₀ up to units number O(S/c). So O(S^(1+ε)·C₀′) links in the box. If e₁ ≠ 0, the same from the other side: O(S^(1+ε)·C₀).
-(B2) Write the relation with (1), (2) as c′·U − c·W = d, U = (eσ/k)p₁ − (e′σ′e₂/k′)m′, W = (e′σ′/k′)p₂ − (eσe₁/k)m. Choose P (|p₁| ≤ CS/C₀′, |p₂| ≤ CS/C₀) and m | N(P): O(S^ε·(S/C₀′ + 1)(S/C₀ + 1)) choices. If U = W = 0 then p₁p₂ = e₁e₂·m·m′, that is G(P) = 0, and the class lies on a zero line of G: excluded by section 1. If exactly one is zero, say W = 0: then d ≠ 0, c′ = d/U is one of O(1) values, p₂ is fixed by m, p₁ by a quadratic or linear equation, so O(S/C₀) triples (P, m, c′), each with at most 2C₀ values of c: O(S). If both are non-zero and d = 0: (c, c′) is proportional to (U, W) with gcd(c, c′) bounded: O(1) per (P, m). If both are non-zero and d ≠ 0: the solutions in the box number at most 1 + D|d|·min(C₀/|DU|, C₀′/|DW|) (D a fixed denominator; gcd(DU, DW) divides D·d); and the number of (P, m) with DU = u is at most the number of (m′, p₂), O((S/C₀′ + 1)(S/C₀ + 1)), since u and m′ fix p₁; likewise for W with (m, p₁). Summing 1/|u|: O(|d|·log S·min(C₀(S/C₀′ + 1)(S/C₀ + 1), C₀′(S/C₀ + 1)(S/C₀′ + 1))) = O(|d|·log S·(S²/b + S)). Together (B2) gives O((|d| + 1)·S^ε·(S²/b + S)).
+(B2) Write the relation with (1), (2) as c′·U − c·W = d, U = (eσ/k)p₁ − (e′σ′e₂/k′)m′, W = (e′σ′/k′)p₂ − (eσe₁/k)m. Choose P (|p₁| ≤ CS/C₀′, |p₂| ≤ CS/C₀) and m | N(P): O(S^ε·(S/C₀′ + 1)(S/C₀ + 1)) choices. If U = W = 0 then p₁p₂ = e₁e₂·m·m′, that is G(P) = 0, and the class lies on a zero line of G: excluded by section 1. If exactly one is zero, say W = 0: then d ≠ 0, c′ = d/U is one of O(1) values [corrected in round 17, Fix 5: O(|d|) values; the stated bound holds], p₂ is fixed by m, p₁ by a quadratic or linear equation, so O(S/C₀) triples (P, m, c′), each with at most 2C₀ values of c: O(S). If both are non-zero and d = 0: (c, c′) is proportional to (U, W) with gcd(c, c′) bounded: O(1) per (P, m). If both are non-zero and d ≠ 0: the solutions in the box number at most 1 + D|d|·min(C₀/|DU|, C₀′/|DW|) (D a fixed denominator; gcd(DU, DW) divides D·d); and the number of (P, m) with DU = u is at most the number of (m′, p₂), O((S/C₀′ + 1)(S/C₀ + 1)), since u and m′ fix p₁; likewise for W with (m, p₁). Summing 1/|u|: O(|d|·log S·min(C₀(S/C₀′ + 1)(S/C₀ + 1), C₀′(S/C₀ + 1)(S/C₀′ + 1))) = O(|d|·log S·(S²/b + S)). Together (B2) gives O((|d| + 1)·S^ε·(S²/b + S)).
 The minimum of (B1) and (B2): if e₁e₂ ≠ 0, min(S·a, S²/b + S) ≤ 2·S^(3/2); if e₂ = 0 (then e₁ ≠ 0), min(S·C₀, S²/b + S) ≤ min(S·C₀, S²/C₀ + S) ≤ 2·S^(3/2); likewise if e₁ = 0. There are O(log² S) boxes. ∎
 
 **Theorem 14.2 (the lemma for Iq).** Σ_{n ≤ N} Iq(n) = O(N^(11/6+ε)). In particular Σ_{n ≤ N} Iq(n) = o(N²).
@@ -7586,7 +7586,7 @@ DICTO decided "1a round 15 to complete the impossibility theorem" (23 Dec 2026).
 
 ### Result
 
-- **The impossibility theorem is proved (Theorem 15.6), given the inputs listed in section 6.** Let 𝒯 be the set of sequences f for which some step P ≥ 1 gives f(n + P) − f(n) = q(n) + Σ_{k ≤ K} e_k(n)·φ(a_k·n + b_k) for all large n, with q a quasi-polynomial, e_k periodic, a_k > 0 and b_k rational (a term counts only where a_k·n + b_k is a positive integer). 𝒯 holds every quasi-polynomial, every totient sum Σ φ(m) over m ≤ αn + β in a residue class, hence F(n), the cube's and the icosahedron's formulas, and all their finite combinations. **The dodecahedron sequence a(n) is not in 𝒯.** So there is no formula for a(n) of the kind that the cube and the icosahedron have, with any number of totient sums, any periods and any polynomial part.
+- **The impossibility theorem is proved (Theorem 15.6), given the inputs listed in section 6.** Let 𝒯 be the set of sequences f for which some step P ≥ 1 gives f(n + P) − f(n) = q(n) + Σ_{k ≤ K} e_k(n)·φ(a_k·n + b_k) for all large n, with q a quasi-polynomial, e_k periodic, a_k > 0 and b_k rational (a term counts only where a_k·n + b_k is a positive integer) [corrected in round 17, Fix 5: a_k rational, and the terms are the partial totients φ_ρ, so that the cube's formula, which holds q(m), lies in 𝒯]. 𝒯 holds every quasi-polynomial, every totient sum Σ φ(m) over m ≤ αn + β in a residue class, hence F(n), the cube's and the icosahedron's formulas, and all their finite combinations. **The dodecahedron sequence a(n) is not in 𝒯.** So there is no formula for a(n) of the kind that the cube and the icosahedron have, with any number of totient sums, any periods and any polynomial part.
 - **Step 1 (windows) is closed, exactly, for all 2256 ordered pairs of middle cones (Theorem 15.1).** 156 pairs have a non-empty window: the 108 quadratic pairs of round 9 and 48 pairs with one special class. The other 2100 windows are empty: 1956 with independent θ and 144 with one special class. The 168 pairs where non-degeneracy fails and the 876 with rational zero lines of G are all among the empty ones, so Theorems 14.1 and 14.2 need no extension. The search of round 9 to level 12 had listed 36 of the 48 linear pairs; the 12 others (types (3, 9) and (8, 2)) are the same 12 pairs read in the other direction, whose first link has level 14 on the starting side.
 - **Step 2 (the split of X) is proved for all n in the form the theorem needs, and the explicit identity of round 12 is proved up to one bounded, eventually periodic term (Theorem 15.3).** Every link between two rays, or a ray and an axis class, lies in one of: the 54 quadratic pairs (Iq), the 24 linear pairs (maps A, B of round 3, 12 each), 168 wall positions (maps C, D, E and Q1 to Q4 of round 12), 48 axis positions (the planes L and the conics S1, S4a, S4b), or finitely many fixed rays. So the lists of Theorems 11.1, 12.1 and 12.2 are complete (round 12 had them as computed). **κ(n) ≤ C·(Iq(n) + n^(1/2+ε)) for all n**, hence Σ_{n ≤ N} κ(n) = O(N^(11/6+ε)). Both open cases of round 14 are settled: three rays in three cones with one special class never share a class (all 24 triple windows empty), and the planes L do not meet the windows of the linear pairs.
 - **Step 3 (mean values) is written out (Lemma 15.4, Lemma 15.5).** The mixed difference of X over the classes {0, c} × {−1, c′} modulo two large primes is at least c₀·N²; over the shifted classes it is o(N²).
@@ -7602,7 +7602,7 @@ DICTO's committee showed that in the two-pole chart cone j is a triangle and con
 
 **Theorem 15.1.** W(j, i) is non-empty for exactly 156 of the 2256 ordered pairs: 108 with independent θ_j, θ_i (the carrying quadratic pairs of round 9, by types (1,4), (1,7), (1,8), (1,10), (3,4), (3,10), (4,10), (7,8), (7,10) and their reverses, 6 each) and 48 with proportional θ (types (2,8), (9,3), (5,3), (6,8) and their reverses, 6 + 6 each). The set of pairs is symmetric.
 
-Proof (exact computation, r15b.py). Put t = (x, y, 1 − x − y). The curves are the three edges, the three conics Q_k = 0 and the line pair N = M·M* = 0 (a rational quadratic; M = 0 is one of its lines). Factor all of them over ℚ. The critical values of x are the roots of the leading coefficients in y, the discriminants in y and the pairwise resultants in y of the distinct irreducible factors; none of these polynomials vanishes identically. Over an open interval of x free of critical values the real branches of the curves are continuous and do not meet, so the triangle above it is cut into bands on which every Q_k and M has one sign; every open cell of the arrangement meets such a band. The program isolates the critical values by rational enclosures, takes one rational x in every gap, encloses the roots in y on that line, takes one rational y in every gap, and tests the point by the exact rule. A window is non-empty exactly when some band point passes. Controls: (i) at 80 random rational points of each triangle the sign vector (Q₁, Q₂, Q₃, M) is one of the sign vectors met on the bands (0 misses in 180,480 points), which is the completeness of the decomposition; (ii) no random point lies in a window declared empty; (iii) all 144 pairs that carried a link to level 12 are found non-empty; (iv) an independent certificate (r15a.py: Bernstein coefficients of the forms on a subdivision of the triangle to depth 4) proves 684 + 84 of the empty windows a second way and contradicts none. 25,380 bands were tested, at most 38 per pair. ∎
+Proof (exact computation, r15b.py). Put t = (x, y, 1 − x − y). The curves are the three edges, the three conics Q_k = 0 and the line pair N = M·M* = 0 (a rational quadratic; M = 0 is one of its lines). Factor all of them over ℚ. The critical values of x are the roots of the leading coefficients in y, the discriminants in y and the pairwise resultants in y of the distinct irreducible factors; none of these polynomials vanishes identically. Over an open interval of x free of critical values the real branches of the curves are continuous and do not meet, so the triangle above it is cut into bands on which every Q_k and M has one sign; every open cell of the arrangement meets such a band. The program isolates the critical values by rational enclosures, takes one rational x in every gap, encloses the roots in y on that line, takes one rational y in every gap, and tests the point by the exact rule. A window is non-empty exactly when some band point passes. Controls: (i) at 80 random rational points of each triangle the sign vector (Q₁, Q₂, Q₃, M) is one of the sign vectors met on the bands (0 misses in 180,480 points), which is the completeness of the decomposition; (ii) no random point lies in a window declared empty; (iii) all 144 pairs that carried a link to level 12 are found non-empty; (iv) an independent certificate (r15a.py: Bernstein coefficients of the forms on a subdivision of the triangle to depth 4) proves 684 + 84 of the empty windows a second way and contradicts none. 25,380 bands were tested, at most 38 per pair. [completeness control added in round 17, Fix 4] ∎
 
 **The 48 linear pairs (r15d.py).** For these, Q_k(t) = ℓ(t)·(M t)_k with an integer matrix M, and the window is {t > 0, M t > 0} (exact on all 264 bands; control with one row negated: 120 differences). Up to the exchange of b and c the maps are
 
@@ -7625,7 +7625,7 @@ A wall of a middle cone is an edge of its triangle, rays (p, q) with p, q > 0 co
 2. In 120 positions the partner lies on a wall of cone i for every ray of the wall and the window is not empty; all 120 are the same wall seen from the neighbouring cone (the two corners are shared), so the same ray. In 480 positions the reduced map is constant: the whole wall is one class (the 6 walls in the mirror planes, seen from both sides, against 40 cones each; their classes are excluded from X). In 84 all three forms vanish (the wall lies in the special class of cone i). No other position has a window.
 3. Of the 576 positions (middle cone, axis cone), the conic Q = 0 of round 11 is degenerate in 240 and proper in 336. A rational line of a degenerate conic crosses the open triangle with U, V > 0 on an open segment in 12 positions only: the planes a − b + 3c = 0 (type 3) and a + 3b − c = 0 (type 8) of Theorem 11.1. None of these 12 segments meets a window of a linear pair.
 
-Proof. As in Theorem 15.1 in one variable: on a wall the signs change only at the roots of the three quadratics and of N; one rational point between consecutive root enclosures is tested exactly. For 3 the two linear forms U, V have coefficients in K; the segment where both are positive has endpoints in K, compared exactly. ∎
+Proof. As in Theorem 15.1 in one variable: on a wall the signs change only at the roots of the three quadratics and of N; one rational point between consecutive root enclosures is tested exactly. For 3 the two linear forms U, V have coefficients in K; the segment where both are positive has endpoints in K, compared exactly. [completeness control added in round 17, Fix 4; the three parts confirmed a second way in round 17, section 6] ∎
 
 Consequence: the count 216 equals the 216 positions that round 12 found by search (a position with a link has a window), so **the lists of Theorems 11.1, 12.1 and 12.2 are complete for all n.**
 
@@ -7667,7 +7667,7 @@ Notation. p, p′ are different primes, large (how large is fixed in section 5).
 
 **Lemma 15.4 (links of a linear pair as lattice points).** Fix a linear pair with map M, σ = a + b + c, σ′ = sum of the rows of M. For integers S, S′ ≥ 1 let N(S, S′) be the number of primitive t in the window with level S whose partner t′ = M t/g has level S′, with any fixed condition on the residues of t and t′ modulo 2 (the shape conditions of the presence rule). Then:
 (i) N(S, S′) = 0 unless ρ₁/6 ≤ S′/S ≤ ρ₂, where (ρ₁, ρ₂) is the range of σ′/σ in the table; and N(S, S′) ≤ C·min(S, S′) + 1.
-(ii) There are a modulus G and, for each g and each class c of (S, S′) modulo G, a Lipschitz function Λ_{g,c} on the positive reals such that for gcd(S, S′) | 6: N(S, S′) = Σ_g S·Λ_{g,c}(g·S′/S) + O(1).
+(ii) There are a modulus G [with only the prime factors 2 and 3: round 17, Fix 5] and, for each g and each class c of (S, S′) modulo G, a Lipschitz function Λ_{g,c} on the positive reals such that for gcd(S, S′) | 6: N(S, S′) = Σ_g S·Λ_{g,c}(g·S′/S) + O(1).
 (iii) In general N(S, S′) = Σ_{d | 6·gcd(S, S′)} μ(d)·N⁰(S/d, S′/d)-type sums, where N⁰ (the count without primitivity) has the form (ii) for all S, S′.
 
 Proof. The content g of M t for primitive t divides the last elementary divisor of M and depends on t modulo that number (for A: g | 3 and g = 3 iff 3 | c; for B: g | 6). The integer solutions of σ(t) = S, σ′(t) = g·S′ are empty or a line t₀ + ℤτ, τ the primitive generator of the kernel, t₀ an integer linear function of (S, gS′) on the sublattice of solvable right sides. The window cuts a segment of length S·Λ(gS′/S) out of the real line, Λ the piecewise linear section function of the polygon of section 1 (zero outside (ρ₁, ρ₂)). The conditions on the content, on the residues modulo 2, and (when gcd(S, S′) | 6, since a common divisor of t divides S and gS′) on primitivity are periodic along the line with a period dividing a fixed G, and depend on t₀ modulo G. So the count is the length times a density, with error at most G. (iii) is Möbius inversion over the common divisors of t. ∎
@@ -7676,41 +7676,41 @@ Write Π_lin(n) = Σ over the 24 pairs and over ordered pairs of forms (ℓ, ℓ
 
 **Lemma 15.5 (mixed differences).** Let 𝒬 be a quadruple.
 (a) If Σ_{n ≤ N} |f(n)| = o(N²) then Δ_f(N; 𝒬) = o(N²).
-(b) For ℓ ≠ ℓ′, split Z^{ℓℓ′} by the cofactors e = ℓ(n)/S, e′ = ℓ′(n)/S′ into the survivors (p | e and p′ | e′, or p′ | e and p | e′; then p·p′ | e·e′ too is allowed) and the rest. The rest has Δ = O(N^(3/2)), and so have the survivors with S·S′ ≤ N. Survivors exist only if a form vanishes modulo p at r₁ or r₂ and a form vanishes modulo p′ at r′₁ or r′₂.
-(c) For ℓ = ℓ′: Δ_{Z^{ℓℓ}}(N; 𝒬) = O(N·log³N) whenever ℓ vanishes modulo p at neither r₁ nor r₂, or modulo p′ at neither r′₁ nor r′₂.
+(b) For ℓ ≠ ℓ′, split Z^{ℓℓ′} by the cofactors e = ℓ(n)/S, e′ = ℓ′(n)/S′ into the survivors (p | e and p′ | e′, or p′ | e and p | e′; then p·p′ | e·e′ too is allowed) and the rest. The rest has Δ = O(N^(3/2)), and so have the survivors with S·S′ ≤ N. Survivors exist only if a form vanishes modulo p at r₁ or r₂ and a form vanishes modulo p′ at r′₁ or r′₂. [corrected in round 17, Fix 1: the survivors are the terms where each of p, p′ divides e·e′]
+(c) For ℓ = ℓ′: Δ_{Z^{ℓℓ}}(N; 𝒬) = O(N·log³N) [corrected in round 17, Fix 2: O(N^(3/2)·log²N), also in (d)] whenever ℓ vanishes modulo p at neither r₁ nor r₂, or modulo p′ at neither r′₁ nor r′₂.
 (d) The same as (c) for f = 12·L.
 
-Proof. (a) is clear. (b) Terms with S·S′ ≤ N, survivors or not: the n ≤ N with S | ℓ(n), S′ | ℓ′(n) number at most 6N/(S·S′) + 6 (gcd(S, S′) | 6), each with N(S, S′) ≤ C·S, and S′ ≍ S by Lemma 15.4(i); so in absolute value they sum to at most Σ_{S ≤ c√N} Σ_{S′ ≍ S} C·S·(6N/(S·S′) + 6) = O(N^(3/2)). Terms with S·S′ > N have e·e′ ≤ 9N. Fix (e, e′), not a survivor, and a class of n modulo G·e·e′; there S and S′ are linear in n in fixed classes modulo G, and by Lemma 15.4(ii) the term is a Lipschitz function of n/N of size O(N/e) plus O(1). If p, p′ ∤ e·e′, αβ has period pp′ along the progression and sums to 0 over a period, so partial summation gives O(N/e) + O(N/(e·e′) + 1). If p | e and p′ ∤ e′, then p | ℓ(n), α is constant and β cancels the same way; likewise with the roles exchanged. Summing over e ≤ 3√N and e′ ≍ e (Lemma 15.4(i)) gives O(N^(3/2)). A survivor needs p | ℓ(n) and p′ | ℓ′(n) (or the reverse) for some n of the quadruple.
-(c) Write S = g·u, S′ = g·v with gcd(u, v) = 1, v ≍ u, and ℓ(n) = g·u·v·h. By Lemma 15.4(iii), for fixed (u, v, h) the term is g·ω(g) + O(τ(g)) with a bounded ω built from Möbius sums over the divisors of g and classes modulo G, and Σ_{g ≤ x, g ≡ γ (pp′)} g·ω(g) = c(γ)·x² + O(x·log x), where c(γ) depends on γ only through gcd(γ, pp′). On the quadruple, n ≡ r fixes g modulo pp′ when p, p′ ∤ u·v·h, and p | g iff p | ℓ(r). If ℓ vanishes modulo p′ at neither r′₁ nor r′₂, then c is the same for the two values of r′, and the sum over r′ with the signs of β cancels the main term; the case of p is the same; a factor p or p′ in u·v·h fixes a residue and leaves the other cancellation. The errors sum to Σ_{u, v ≍ u, h} (N/(u·v·h))·log N = O(N·log³N).
+Proof. (a) is clear. (b) Terms with S·S′ ≤ N, survivors or not: the n ≤ N with S | ℓ(n), S′ | ℓ′(n) number at most 6N/(S·S′) + 6 (gcd(S, S′) | 6), each with N(S, S′) ≤ C·S, and S′ ≍ S by Lemma 15.4(i); so in absolute value they sum to at most Σ_{S ≤ c√N} Σ_{S′ ≍ S} C·S·(6N/(S·S′) + 6) = O(N^(3/2)). Terms with S·S′ > N have e·e′ ≤ 9N. Fix (e, e′), not a survivor, and a class of n modulo G·e·e′; there S and S′ are linear in n in fixed classes modulo G, and by Lemma 15.4(ii) the term is a Lipschitz function of n/N of size O(N/e) plus O(1). If p, p′ ∤ e·e′, αβ has period pp′ along the progression and sums to 0 over a period, so partial summation gives O(N/e) + O(N/(e·e′) + 1). If p | e and p′ ∤ e′, then p | ℓ(n), α is constant and β cancels the same way; likewise with the roles exchanged. [corrected in round 17, Fix 1: this step fails when p·p′ | e; the corrected proof is there] Summing over e ≤ 3√N and e′ ≍ e (Lemma 15.4(i)) gives O(N^(3/2)). A survivor needs p | ℓ(n) and p′ | ℓ′(n) (or the reverse) for some n of the quadruple.
+(c) Write S = g·u, S′ = g·v with gcd(u, v) = 1, v ≍ u, and ℓ(n) = g·u·v·h. By Lemma 15.4(iii), for fixed (u, v, h) the term is g·ω(g) + O(τ(g)) with a bounded ω built from Möbius sums over the divisors of g and classes modulo G, and Σ_{g ≤ x, g ≡ γ (pp′)} g·ω(g) = c(γ)·x² + O(x·log x), where c(γ) depends on γ only through gcd(γ, pp′). On the quadruple, n ≡ r fixes g modulo pp′ when p, p′ ∤ u·v·h, and p | g iff p | ℓ(r). If ℓ vanishes modulo p′ at neither r′₁ nor r′₂, then c is the same for the two values of r′, and the sum over r′ with the signs of β cancels the main term; the case of p is the same; a factor p or p′ in u·v·h fixes a residue and leaves the other cancellation. The errors sum to Σ_{u, v ≍ u, h} (N/(u·v·h))·log N = O(N·log³N). [corrected in round 17, Fix 2: the term is g·u·ω(g), and the errors sum to O(N^(3/2)·log²N)]
 (d) By Theorem 11.1, 12·L(n) is a quasi-polynomial of degree 1 and period 4 minus 12·c′(M) for one M among n/2, (n+1)/2, (n+2)/2, where c′(M) is the number of b < M/2 prime to M with 3 ∤ b: M times a bounded function of the kind ω. The quasi-polynomial has S(N; r, r′) = c·N²/(pp′) + O(N) for all (r, r′), and c′ is treated as in (c) with one form. ∎
 
 ### 5. The theorem
 
-**Theorem 15.6 (impossibility).** The sequence a(n) of the dodecahedron is not in 𝒯: for no P ≥ 1 is a(n + P) − a(n) = q(n) + Σ_{k ≤ K} e_k(n)·φ(a_k·n + b_k) for all large n, with q a quasi-polynomial, e_k periodic and a_k > 0, b_k rational.
+**Theorem 15.6 (impossibility).** The sequence a(n) of the dodecahedron is not in 𝒯: for no P ≥ 1 is a(n + P) − a(n) = q(n) + Σ_{k ≤ K} e_k(n)·φ(a_k·n + b_k) for all large n, with q a quasi-polynomial, e_k periodic and a_k > 0, b_k rational. [corrected in round 17, Fix 5: a_k rational; the theorem holds for the larger class with the partial totients φ_ρ]
 
 Proof. Suppose it is. F is in 𝒯 with any step: F(n + P) − F(n) is a polynomial plus periodic terms plus 12 times a signed sum of φ(m) over at most 4P values m = n + i or 2n + i, each with a periodic indicator (the odd m). So G(n) = X(n + P) − X(n) = q(n) + Σ e_k(n)·φ(a_k·n + b_k) with new q, e_k of the same kind. By Theorem 15.3(c), G(n) = O(n^(1+ε)); the totient terms are O(n); so q has degree at most 1.
 
 Choose primes p ≠ p′, larger than 2P + 5, than every numerator and denominator of the a_k, b_k and prime to the periods of q and of the e_k. Choose c modulo p and c′ modulo p′ such that no form ℓ vanishes modulo p at c or c + P, none vanishes modulo p′ at c′ or c′ + P, and no a_k·n + b_k vanishes modulo p at c or modulo p′ at c′ (finitely many values are excluded). Put 𝒬₀ = {0, c} × {−1, c′} and 𝒬₁ = 𝒬₀ + P.
 
-The formula side. Σ over n ≤ N in one class of q(n) is c_q·N²/(pp′) + O(N), the same for every class, since the period of q is prime to pp′: its mixed difference is O(N). For a totient term, m = a_k·n + b_k runs over a progression, and Σ φ(m) over m ≤ x in a class modulo a number divisible by p equals c·x²·u_p + O(x·log x), where the constant c does not depend on the class modulo p and u_p = 1 − 1/p if p | m on the class, u_p = 1 otherwise (Σ φ(m) = Σ μ(d)·(m/d)); the same for p′; so the main term is C_k·N²·u_p(r)·u_{p′}(r′), with u_p depending on r only and u_{p′} on r′ only. On 𝒬₀, p | a_k·r + b_k only for r = 0 and only if b_k = 0; p′ | a_k·r′ + b_k only for r′ = −1 and only if b_k = a_k. Both cannot hold, so one of the two factors is constant on 𝒬₀ and the mixed difference of the main term is 0. Hence Δ_G(N; 𝒬₀) = O(N·log N).
+The formula side. Σ over n ≤ N in one class of q(n) is c_q·N²/(pp′) + O(N), the same for every class, since the period of q is prime to pp′: its mixed difference is O(N). For a totient term, m = a_k·n + b_k runs over a progression, and Σ φ(m) over m ≤ x in a class modulo a number divisible by p equals c·x²·u_p + O(x·log x), where the constant c does not depend on the class modulo p and u_p = 1 − 1/p if p | m on the class, u_p = 1 otherwise (Σ φ(m) = Σ μ(d)·(m/d)); the same for p′; so the main term is C_k·N²·u_p(r)·u_{p′}(r′), with u_p depending on r only and u_{p′} on r′ only. On 𝒬₀, p | a_k·r + b_k only for r = 0 and only if b_k = 0; p′ | a_k·r′ + b_k only for r′ = −1 and only if b_k = a_k. [corrected in round 17, Fix 3: the second "only if" is false; the two-case argument there replaces these two sentences] Both cannot hold, so one of the two factors is constant on 𝒬₀ and the mixed difference of the main term is 0. Hence Δ_G(N; 𝒬₀) = O(N·log N).
 
 The transfer. Σ_{n ≤ N, n ≡ (r, r′)} G(n) = S_X(N; r + P, r′ + P) − S_X(N; r, r′) + O(P·N^(1+ε)), so
 
 Δ_X(N; 𝒬₁) − Δ_X(N; 𝒬₀) = Δ_G(N; 𝒬₀) + O(N^(1+ε)) = o(N²).
 
-The side of X on 𝒬₁. The residues modulo p in 𝒬₁ are P and c + P, where no form vanishes (the values P, P + 1, P + 2, 2P + 1, 2P + 3 lie strictly between 0 and p). By Theorem 15.3(c) and Lemma 15.5(a) to (d), with no survivors: Δ_X(N; 𝒬₁) = o(N²).
+The side of X on 𝒬₁. The residues modulo p in 𝒬₁ are P and c + P, where no form vanishes (the values P, P + 1, P + 2, 2P + 1, 2P + 3 lie strictly between 0 and p). By Theorem 15.3(c) and Lemma 15.5(a) to (d), with no survivors: Δ_X(N; 𝒬₁) = o(N²). [round 17, Fix 1: one line added here and on 𝒬₀, with the corrected definition of the survivors]
 
 The side of X on 𝒬₀. Modulo p only the form n vanishes, at r = 0; modulo p′ only n + 1, at r′ = −1. By Lemma 15.5(a), (c), (d) the parts R, 12L and Z^{ℓℓ} give o(N²); by (b) the pairs of forms other than (n, n + 1) and (n + 1, n) give O(N^(3/2)), and for these two the non-survivors give O(N^(3/2)). The survivors of (n, n + 1) have S = n/e, S′ = (n + 1)/e′ with p | e, p′ | e′; they occur only for n ≡ (0, −1), where α·β = +1; the same for (n + 1, n). So every survivor enters with the sign + and
 
 Δ_X(N; 𝒬₀) ≥ Σ_{n ≤ N} N_A(n/e₀, (n + 1)/e′₀) − o(N²)   (the survivors with S·S′ ≤ N are inside the o(N²))
 
-for any one pair (e₀, e′₀) with p | e₀, p′ | e′₀, the sum over n ≡ 0 (e₀), n ≡ −1 (e′₀), and N_A the count for one pair with the map A. Take a prime u′ > 10p, different from 3, p, p′, and an integer u prime to p′u′ with 3.5 ≤ p·u/(p′·u′) ≤ 5.5 (the interval for u is longer than 20 and at most two of 20 consecutive integers are multiples of p′ or u′); put e₀ = p·u, e′₀ = p′·u′, which are coprime. For n in the progression with 3 ∤ (n + 1)/e′₀ (a positive proportion) put S = n/e₀, S′ = (n + 1)/e′₀, R = S′ − 3S, so 0.4·S ≤ R ≤ 2.6·S for large n. The triples t = (a, b, c) with a + b + c = S and 3b + 2c = R, that is c ≡ 2R (3), b = (R − 2c)/3, a = S − b − c, have b > c ≥ 1 for c < R/5 and a ≥ 1 for c ≤ 3S − 3 − R: at least S/40 − 2 of them. For each, 3 ∤ c (because 3 ∤ R), so the content of A·t is 1 and σ′(t) = 3a + 6b + 5c = 3S + R = S′; a common divisor of t divides S and S′, which are coprime; so t is primitive of level S | n, its partner t′ = A·t is primitive of level S′ | n + 1, both are present, and t lies in the window b > c. Hence N_A(S, S′) ≥ n/(40·e₀) − 2, and
+for any one pair (e₀, e′₀) with p | e₀, p′ | e′₀, the sum over n ≡ 0 (e₀), n ≡ −1 (e′₀), and N_A the count for one pair with the map A. Take a prime u′ > 10p, different from 3, p, p′, and an integer u prime to p′u′ with 3.5 ≤ p·u/(p′·u′) ≤ 5.5 (the interval for u is longer than 20 and at most two [corrected in round 17, Fix 3: at most three] of 20 consecutive integers are multiples of p′ or u′); put e₀ = p·u, e′₀ = p′·u′, which are coprime. For n in the progression with 3 ∤ (n + 1)/e′₀ (a positive proportion) put S = n/e₀, S′ = (n + 1)/e′₀, R = S′ − 3S, so 0.4·S ≤ R ≤ 2.6·S for large n. The triples t = (a, b, c) with a + b + c = S and 3b + 2c = R, that is c ≡ 2R (3), b = (R − 2c)/3, a = S − b − c, have b > c ≥ 1 for c < R/5 and a ≥ 1 for c ≤ 3S − 3 − R: at least S/40 − 2 of them. For each, 3 ∤ c (because 3 ∤ R), so the content of A·t is 1 and σ′(t) = 3a + 6b + 5c = 3S + R = S′; a common divisor of t divides S and S′, which are coprime; so t is primitive of level S | n, its partner t′ = A·t is primitive of level S′ | n + 1, both are present, and t lies in the window b > c. Hence N_A(S, S′) ≥ n/(40·e₀) − 2, and
 
 liminf Δ_X(N; 𝒬₀)/N² ≥ c₀ > 0, with c₀ of the order 1/(e₀²·e′₀).
 
 This contradicts the transfer and the side of 𝒬₁. ∎
 
-**What the theorem excludes, and what it does not.** Excluded: a(n) = (quasi-polynomial) + Σ c_k·Σ φ(m) over m ≤ α_k·n + β_k, m in a residue class, with rational α_k, β_k: any finite number of terms, any moduli (take P a common multiple of the denominators and periods: the difference is of the stated form). This is the form of F(n) and of the cube's and the icosahedron's formulas. The reason is one sentence: the excess X(n) holds the links of the maps A and B, which pair a divisor of n with a divisor of n + 1, and a totient of one linear form cannot see two numbers at once. Not excluded: formulas with a function of two forms at once, such as sums over pairs of divisors of n and n + 1 with a ratio condition. Π_lin(n) is such a sum (Lemma 15.4) and Iq(n) is one with conics in place of lines (round 14). So "no closed formula of any kind" is not claimed; the theorem says that the totient family, where all the other solids of the study live, cannot hold the dodecahedron.
+**What the theorem excludes, and what it does not.** Excluded: a(n) = (quasi-polynomial) + Σ c_k·Σ φ(m) over m ≤ α_k·n + β_k, m in a residue class, with rational α_k, β_k: any finite number of terms, any moduli (take P a common multiple of the denominators and periods: the difference is of the stated form). This is the form of F(n) and of the cube's and the icosahedron's formulas. [corrected in round 17, Fix 5: for the cube with the partial totient q = φ_{1/4}; the formulas are cited there] The reason is one sentence: the excess X(n) holds the links of the maps A and B, which pair a divisor of n with a divisor of n + 1, and a totient of one linear form cannot see two numbers at once. Not excluded: formulas with a function of two forms at once, such as sums over pairs of divisors of n and n + 1 with a ratio condition. Π_lin(n) is such a sum (Lemma 15.4) and Iq(n) is one with conics in place of lines (round 14). So "no closed formula of any kind" is not claimed; the theorem says that the totient family, where all the other solids of the study live, cannot hold the dodecahedron.
 
 ### 6. Inputs and status
 
@@ -7994,6 +7994,8 @@ for u in und[:6]: print('   ', u)
 
 #### r15b.py
 
+[completeness control added in round 17, Fix 4; the current program is printed in round 17]
+
 ```python
 # Round 15 (b): exact decision of every window by a cylindrical decomposition of the triangle of cone j.
 # Chart: t = (x, y, 1 - x - y), open triangle x, y, 1-x-y > 0.  Curves: the three edges, the three conics Q_k = 0 (entries of T_i), the line pair N = M M* = 0.
@@ -8214,6 +8216,8 @@ print('exact: window = {t > 0, M t > 0} on all %d bands of the 48 pairs: differe
 
 #### r15e.py
 
+[completeness control added in round 17, Fix 4; the current program is printed in round 17]
+
 ```python
 # Round 15 (e): one-parameter families. (1) every wall of every middle cone against every other middle cone: exact window on the wall, degree and level form
 # of the partner map; (2) every middle cone against every axis cone: the conic Q = 0 of round 11, its rational lines inside the triangle, and whether such a
@@ -8322,6 +8326,8 @@ for k, v in sorted(collections.Counter(fam).items()): print('      ', k, v)
 ```
 
 #### r15f.py
+
+[completeness control added in round 17, Fix 4; the current program is printed in round 17]
 
 ```python
 # Round 15 (f): wall to wall. Positions (middle cone j, wall of j, middle cone i) whose partner map has an entry that vanishes on the whole wall:
@@ -8709,4 +8715,1107 @@ print('Pi_fix(n), n = 1..40:', val[1:41]); print('12 + w(n), n = 1..40: ', [12 +
 print('Pi_fix(n) = 12 + w(n) for all n in 1..%d: %s ; shells where it fails: %s' % (NMAX, all(val[n] == 12 + w(n) for n in range(1, NMAX + 1)), [n for n in range(1, NMAX + 1) if val[n] != 12 + w(n)][:30]))
 lv = sorted({sum(ta) for (ta, ka), (tb, kb) in links.values() if ka != 'axis class'} | {sum(tb) for (ta, ka), (tb, kb) in links.values()}); L = reduce(lambda a, b: a * b // math.gcd(a, b), lv, 1)
 print('levels in the links: %s ; Pi_fix(n) has period dividing %d from shell %d on; checked: %s' % (lv, L, max(lv), all(val[n] == val[n + L] for n in range(max(lv), NMAX + 1 - L))))
+```
+
+## Round 17: referee corrections to Theorem 15.6 (DICTO)
+
+DICTO decided to have Theorem 15.6 read by an independent referee before it goes into a paper, and then decided "apply the five fixes and run the three unchecked items" (24 Dec 2026). The referee read rounds 1, 9, 11, 12, 14, 15 and 16 link by link. With Claude (Anthropic). All computations exact (integers, fractions, numbers a + bφ as pairs); no floats.
+
+### Result
+
+- **Verdict of the referee: Theorem 15.6 is proved, with five corrections.** No link of the chain breaks. One lemma was false as stated and true in the form the theorem uses (Fix 1); one bound and one sentence were wrong and harmless (Fixes 2, 3); two proofs by computation lacked a completeness control, now added and passed (Fix 4); the class 𝒯 was stated too loosely and, as stated, did not hold the cube's formula (Fix 5).
+- **Fix 1 (Lemma 15.5(b)).** The survivors are the terms where each of p, p′ divides e·e′. With the old definition the case p·p′ | e was left out and the statement failed for some quadruples. Theorem 15.6 gets one added line; its conclusion is unchanged.
+- **Fix 2 (Lemma 15.5(c), (d)).** The bound is O(N^(3/2)·log²N), not O(N·log³N). The theorem needs o(N²).
+- **Fix 3 (Theorem 15.6, formula side).** The sentence "only if b_k = a_k" is false; a two-case argument replaces it. "At most two of 20 consecutive integers" reads "at most three".
+- **Fix 4 (Theorems 15.1, 15.2).** r15b.py now proves that no critical value in (0, 1) is lost (26,436 factors, exact root counts: 0 differences); r15e.py and r15f.py now prove that every gap they skip is an exact coincidence of two roots (4572 and 492 gaps: 0 unexplained). All results of round 15 are reproduced unchanged.
+- **Fix 5 (the class 𝒯).** The cube's formula holds the function q(m) = number of 1 ≤ r ≤ m/4 prime to m, which is not Euler's totient. 𝒯 is now defined with the partial totients φ_ρ(m) = number of 1 ≤ r ≤ ρ·m prime to m (ρ rational, 0 < ρ ≤ 1; φ₁ = φ, φ_{1/4} = q), with a_k rational. Theorem 15.6 holds for this larger class by the same proof with one added line. So the statement "the cube's and the icosahedron's formulas lie in 𝒯" is now true, and is shown in section 5.
+- **The three items the referee had not checked are checked, each by an independent exact program with a control that fails as it must (sections 6 to 8):** Theorem 15.2 parts 1 to 3 (r17a.py), the facts of round 14 behind Lemma B for the 108 pairs (r17b.py), the incidence tables of round 16 (r17c.py). All three confirm the earlier rounds. No number of any round changes.
+- **Not done:** nothing of the task is left open. Not part of the task and unchanged: κ bounded independently of n; a closed formula for a(n) outside 𝒯 (round 15, Status).
+
+### 1. Fix 1: Lemma 15.5(b), the survivors
+
+The fault. The proof of (b) said: "if p | e and p′ ∤ e′ then α is constant and β cancels". When p·p′ | e and neither prime divides e′, n is fixed modulo both primes along the progression, and nothing cancels. Counterexample to the statement as it stood: 𝒬 = {0, c} × {0, c′} and ℓ = n. The terms with p·p′ | e occur only for n ≡ (0, 0), where α·β = +1, they are non-negative, and by the construction of Theorem 15.6 (with e₀ a multiple of p·p′) they sum to at least a constant times N².
+
+**Lemma 15.5(b), corrected.** For ℓ ≠ ℓ′, split Z^{ℓℓ′} by the cofactors e = ℓ(n)/S, e′ = ℓ′(n)/S′ into the survivors (each of p, p′ divides e·e′) and the rest. The rest has Δ = O(N^(3/2)), and so have the survivors with S·S′ ≤ N. A survivor with α(n)·β(n) ≠ 0 needs a form among ℓ, ℓ′ that vanishes modulo p at r₁ or r₂ and a form among ℓ, ℓ′ that vanishes modulo p′ at r′₁ or r′₂.
+
+Proof of the corrected part (the terms with S·S′ > N that are not survivors; the rest of the proof of round 15 stands). One of the primes, say p′, divides neither e nor e′. Fix (e, e′) and a class of n modulo G·e·e′; its step is prime to p′, since G has only the prime factors 2 and 3 (Fix 5). If p ∤ e·e′, the step is prime to p·p′, α·β has period p·p′ along the class and sums to 0 over a period. If p | e·e′, then p | ℓ(n) or p | ℓ′(n) on the whole class, so n is fixed modulo p, α is constant, and β has period p′ along the class and sums to 0 over a period. In both cases partial summation with the Lipschitz function of Lemma 15.4(ii) gives O(N/e) + O(N/(e·e′) + 1) for the class, and the sum over e ≤ 3√N, e′ ≍ e is O(N^(3/2)). The same with p and p′ exchanged. Last sentence: a survivor has p | e or p | e′, so p | ℓ(n) or p | ℓ′(n), and α(n) ≠ 0 puts n at r₁ or r₂ modulo p; likewise for p′. ∎
+
+**Line added to Theorem 15.6.** On 𝒬₁ no form vanishes modulo p at P or c + P, so no survivor has α·β ≠ 0. On 𝒬₀ only the form n vanishes modulo p (at 0) and only n + 1 modulo p′ (at −1). A survivor with α·β ≠ 0 therefore has p in the cofactor of the form n and p′ in the cofactor of the form n + 1; since ℓ ≠ ℓ′, these are exactly (ℓ, ℓ′) = (n, n + 1) with p | e, p′ | e′, and (n + 1, n) with p′ | e, p | e′. The case p·p′ | e does not occur on 𝒬₀, because it needs one form to vanish modulo p and modulo p′ at residues of the quadruple, and n ≢ 0 (mod p′), n + 1 ≢ 0 (mod p) there. All these survivors sit at n ≡ (0, −1), where α·β = +1. The rest of the proof (the lower bound by the map A) is unchanged.
+
+### 2. Fix 2: Lemma 15.5(c) and (d), the bound
+
+The fault. For fixed (u, v, h) the term is N(g·u, g·v), of the size g·u (Lemma 15.4(i)), so it is g·u·ω(g) + O(τ(g)) with a bounded ω, not g·ω(g) + O(τ(g)). The sum over g ≤ x in a class modulo p·p′ is then u·(c(γ)·x² + O(x·log x)), x = ℓ(N)/(u·v·h). The main terms cancel over the quadruple exactly as in round 15 (the same x for both classes, c(γ) depending on γ only through gcd(γ, p·p′)). The error for one (u, v, h) is O(u·x·log x) = O(N·log N/(v·h)), and
+
+Σ over u ≤ c√N, v ≍ u, h ≤ N of N·log N/(v·h) = O(N^(3/2)·log²N).
+
+**Lemma 15.5(c), corrected.** For ℓ = ℓ′: Δ_{Z^{ℓℓ}}(N; 𝒬) = O(N^(3/2)·log²N) whenever ℓ vanishes modulo p at neither r₁ nor r₂, or modulo p′ at neither r′₁ nor r′₂. **(d), corrected:** the same bound for f = 12·L (the proof is that of (c) with one form; here the error is in fact O(N·log N), since L depends on one number). Theorem 15.6 uses (c) and (d) only as o(N²).
+
+### 3. Fix 3: Theorem 15.6, the formula side
+
+The fault. "p′ | a_k·r′ + b_k only for r′ = −1 and only if b_k = a_k" is false: for a_k = 3, b_k = −4 and p′ = 7 (larger than every numerator and denominator) p′ divides a_k·(−1) + b_k = −7.
+
+**Replacement.** For a term with slope a_k and shift b_k: if b_k = 0, then at r′ = −1 the value is −a_k, and p′ ∤ a_k because p′ is larger than the numerator of a_k; at r′ = c′ the value is not divisible by p′ by the choice of c′; so u_{p′} is the same at both residues r′ of 𝒬₀. If b_k ≠ 0, then at r = 0 the value is b_k, and p ∤ b_k because p is larger than the numerator of b_k; at r = c the choice of c excludes it; so u_p is the same at both residues r of 𝒬₀. In both cases one of the two factors of the main term C_k·N²·u_p(r)·u_{p′}(r′) is constant on 𝒬₀, and its mixed difference is 0. ∎
+
+**Second place.** In the choice of u: "at most two of 20 consecutive integers are multiples of p′ or u′" reads "at most three" (p′ ≥ 11 gives at most two multiples of p′, and u′ > 10p at most one of u′). The interval for u is longer than 20, so u exists as before.
+
+### 4. Fix 4: completeness controls in the proofs by computation
+
+**Theorem 15.1 (r15b.py).** The decomposition is correct as written: the critical values of x are the roots of the leading coefficients, of the discriminants and of the pairwise resultants of the irreducible factors of all curves (the three edges among them). The program kept the root enclosures that lie strictly inside (0, 1) and dropped the others without a test. That is complete only if no enclosure of a root inside (0, 1) touches 0 or 1. Control added: for every irreducible factor f of every critical polynomial, the number of enclosures kept equals the exact number of real roots of f in (0, 1) (Sturm's count on [0, 1] minus the roots at the ends), and no enclosure touches 0 or 1. Result, all 2256 pairs: 26,436 factors (12,480 of degree 2 or more), 0 enclosures touching an end, 0 differences. On a sample line the edges y = 0 and y = 1 − x are among the roots with exact enclosures, and the program refines until all enclosures are disjoint, so nothing is lost there.
+
+**Theorem 15.2 (r15e.py, r15f.py).** On a wall the programs skipped a gap between two root enclosures when it was shorter than 10⁻³⁰. Control added: every skipped gap is an exact coincidence, that is two roots of one polynomial with discriminant 0, two polynomials with a common root (resultant 0, or exact substitution when one is linear), or a root exactly at an end of the wall. Result: r15e.py, 6684 positions, 4572 gaps skipped, 0 unexplained; r15f.py, 564 positions, 492 gaps skipped, 0 unexplained.
+
+With the controls the programs print the same classifications as in round 15 (the two files of r15b.py are identical byte for byte; the outputs of r15e.py and r15f.py differ only by the new line).
+
+What the proof of Theorem 15.1 rests on, stated once more: of the 2100 empty windows, 768 are also certified by the Bernstein coefficients of r15a.py; the other 1332 rest on r15b.py alone. The random points of round 15 (sign vectors, no point in an empty window) are a test, not part of the proof. The proof is the decomposition with the control above.
+
+**The survivor family, a second way (r17k2.py).** With the class keys of the geometry library alone (no forms T, θ): for 6 ordered pairs of cones of types (2, 8), t and A·t (or its image with b and c exchanged) have the same class at every random t with A·t > 0; and the triples of the construction of Theorem 15.6 (c ≡ 2R mod 3, b > c, a ≥ 1) are 6, 20, 67, 166, 17, 10 primitive links with primitive partners of the stated levels at (S, S′) = (101, 403), (200, 901), (997, 4001), (1000, 5501), (503, 1763), (64, 347), each at least S/40 − 2.
+
+### 5. Fix 5: the class 𝒯 and the statement
+
+**Where the other solids' formulas are written.** The counts paper of the DICTO Heptahedra (unfinished draft of 23 December 2026, "Counting the DICTO Heptahedra: Angles Round the Axis, Whole Shell by Whole Shell"), Section 4, Theorem 1, with Ψ(n) = Σφ[2..n+1] + Σφ[n+2..2n+3 | m odd] as in its Notation:
+
+- (a) octahedron: a(n) = 4(1 + Ψ(n));
+- (b) tetrahedron: a(n) = 3(1 + Ψ(n) + Σφ[n+2..2n | m even, m ≡ 2n or 2n + 4 (mod 6)]);
+- (c) cube: a(n) = 6(1 + Σφ[2..2n+3] + 2·Σ q(m) over odd m, 2n + 5 ≤ m ≤ 4n + 5), q(m) = the number of 1 ≤ r ≤ m/4 prime to m;
+- (d) icosahedron: a(0) = 50 and for n ≥ 1, a(n) = 10(⌊9n²/2⌋ + 2n + 4 − 2[3 | n] + Σφ[3..n+1] + Σφ[n+2..2n+3 | m odd]).
+
+The same formulas are in this study's README, section "Formula forms" (T and I), and in this file in round 7, section 5(a) (fO, fC), and in the program r5a.py of round 5 (fC).
+
+**The finding.** (a), (b), (d) are a quasi-polynomial plus sums of Euler's totient over ranges with ends linear in n and a condition on m periodic in (m, n). (c) is not: q is not φ. So 𝒯 as defined in round 15 did not hold the cube's formula, and the sentence "𝒯 holds … the cube's and the icosahedron's formulas" was not shown and, for the cube, not true as worded.
+
+**Definition (corrected).** For rational ρ with 0 < ρ ≤ 1 let φ_ρ(m) be the number of integers 1 ≤ r ≤ ρ·m prime to m; φ₁ = φ and φ_{1/4} = q. 𝒯 is the set of sequences f for which some step P ≥ 1 gives, for all large n,
+
+f(n + P) − f(n) = q(n) + Σ_{k ≤ K} e_k(n)·φ_{ρ_k}(a_k·n + b_k),
+
+with q a quasi-polynomial (a polynomial whose coefficients are periodic in n), e_k periodic, **a_k rational and positive**, b_k rational, ρ_k rational in (0, 1]; a term counts only where a_k·n + b_k is a positive integer.
+
+**Lemma 17.1.** φ_ρ(m) = ρ·φ(m) + O(τ(m)), and so, for every progression, Σ φ_ρ(m) over m ≤ x in the progression equals ρ times the same sum of φ(m), up to O(x·log x).
+Proof. φ_ρ(m) = Σ_{d | m} μ(d)·⌊ρ·m/d⌋ = ρ·m·Σ_{d | m} μ(d)/d − Σ_{d | m} μ(d)·{ρ·m/d} = ρ·φ(m) + O(2^ω(m)), and 2^ω(m) ≤ τ(m), Σ_{m ≤ x} τ(m) = O(x·log x). ∎
+
+**Theorem 15.6 for the corrected class.** a(n) is not in 𝒯. Proof: that of round 15 with Fixes 1 to 3, and two remarks. (i) φ_ρ(m) ≤ m, so the terms are still O(n) and q has degree at most 1. (ii) On the formula side the main term of a term with φ_ρ is ρ_k times that of the same term with φ (Lemma 17.1), with the same factors u_p(r)·u_{p′}(r′) and the same error O(N·log N). Nothing else in the proof looks at the terms of the formula. ∎
+
+**Membership.** A sum Σ φ_ρ(m) over lo(n) ≤ m ≤ hi(n) with a condition periodic in (m, n), where lo and hi are of the form α·n + β with rational α, β (floors allowed), lies in 𝒯: take P a common multiple of the denominators of the slopes and of the periods; then f(n + P) − f(n) is a signed sum of a bounded number of values φ_ρ(α·n + β′ + i) with periodic indicators. With P = 6: the octahedron and the icosahedron (terms φ(n + i), φ(2n + i), and a quadratic quasi-polynomial for the icosahedron); the tetrahedron (the class of m modulo 6 depends on n modulo 3); the cube (terms φ(2n + i), q(2n + i) and q(4n + i) for odd arguments); and F(n). Finite combinations stay in 𝒯 (take a common multiple of the steps).
+
+**Other wording.**
+- Lemma 15.4: the modulus G has only the prime factors 2 and 3 (it comes from the determinants 9 and 18 of the maps A and B, from the residues modulo 2 of the presence rule, and from gcd(S, S′) | 6). In Theorem 15.6 the primes p, p′ are larger than 2P + 5 ≥ 7, so they are prime to G; this is used in Lemma 15.5(b).
+- "No formula with any number of totient sums" reads: no formula a(n) = (quasi-polynomial) + Σ c_k·Σ φ_{ρ_k}(m) over m ≤ α_k·n + β_k in a residue class, with rational α_k, β_k, ρ_k.
+- **Lemma B (round 14), case W = 0.** "c′ = d/U is one of O(1) values" reads "one of O(|d|) values": D·U is a non-zero integer dividing D·d for a fixed denominator D, and c′ = d/U. The count of the case becomes O(|d|·S), inside the stated bound O((|d| + 1)·S^ε·(S²/b + S)). In Theorem 14.2, |d| ≤ 6.
+
+### 6. Check 1: Theorem 15.2, parts 1 to 3, a second way (r17a.py)
+
+Method. No form T, H or θ of rounds 9 to 15 is used. For a ray with projection v, the partner in cone i is the rational line in which the K-line of v meets the 3-space of the cone; it is given by the five maximal minors of the 4 × 5 matrix (z(C_i), z(P_i), z(Q_i), −v, −φv): three entries t′ quadratic in the ray and a multiplier λ in K, linear in the ray, with Σ t′_k·z(corner_k) = λ·v. The class of v has its ray in cone i iff t′_k·λ > 0 for the entries that do not vanish. On a segment these are polynomials of degree at most 2 in one variable; their real roots are handled exactly (a rational number, or a root of an irreducible quadratic with its branch, so that different root objects are different numbers), and one rational point between consecutive roots is tested. Every window found is confirmed at its sample points by the class keys of the two rays (516 points).
+
+Result (all 6768 positions; output below): 84 positions with the wall in the special plane of cone i; 480 with a constant map, on 6 walls in the mirror planes seen from 12 sides; 216 with a window and the partner inside cone i, of which 168 on walls outside the axis cones (72 of degree 1, 96 of degree 2, none with the level form proportional to (p + q)^d) and 48 on walls of axis cones (12 of degree 1 with proportional level form, 36 of degree 2); 120 with the partner on a wall for every ray and a window, the same ray at every sample point. The table equals those of r15e.py and r15f.py line by line (r15f.py's 72 windows with a corner ray as partner are among the 480 constant positions, mirror classes). Part 3: 576 positions, the conic degenerate in 240 and proper in 336; 12 rational lines cross the open triangle with U, V > 0 on an open segment, the planes a − b + 3c = 0 (type 3) and a + 3b − c = 0 (type 8); none of the 12 segments meets a window of a linear partner (192 ordered pairs with one special plane, found from the special planes themselves).
+
+New, and consistent with Theorem 15.3(b): each of the 12 segments does meet the window of one other cone, of type 4 (from type 3) or type 7 (from type 8), the norm-form quadratic pairs. A ray of the plane family L can so share its class with a ray of a quadratic pair as well; such classes are those of case (1) of the proof of Theorem 15.3(b) and are charged to Iq.
+
+Controls that fail as they must: with λ replaced by −λ (the opposite half-plane) the table changes (540 positions with a window against 408); with the three medians of the same 12 triangles in place of the segments, 24 of 36 meet a window of a linear partner.
+
+**Verdict: Theorem 15.2 parts 1, 2 and 3 confirmed.**
+
+### 7. Check 2: the facts of round 14 behind Theorem 14.1 and Lemma B (r17b.py)
+
+Method. n_j, θ_j, λ_j, T_j, H_j are rebuilt from their definitions; r14a.py and r14b.py are not read. The carrying pairs are found again: for every ray inside a middle cone j of level at most 12 and off the mirror planes (9144 rays) and every other middle cone i, the partner by T_i, accepted when inside cone i and confirmed by the class keys.
+
+Result (output below).
+- Tr θ_j = n_j and λ_j = −√5·θ_j* on a basis and its sums (480 of 480 each); θ_j has values in √5·ℚ on V_j and T_j(z_j(t)) = 5·r_j(t)·t (336 of 336), which is N(A) = −c_T·r_j(t).
+- Signs of r_j on the corners: one strict sign for types 1, 4, 7, 10; two zeros and one non-zero for types 3, 8; (−, 0, +) for types 2, 5, 6, 9. So a ray inside a cone of type 1, 3, 4, 7, 8, 10 is never in the special plane.
+- 144 ordered pairs carry a link: 108 with independent θ, all between cones of types 1, 3, 4, 7, 8, 10, and 36 with proportional θ. These are the counts of rounds 9 and 15.
+- For the 108: H_j = e₁·N(A) + Tr(μ·A*·A′) and H_i = e₂·N(A′) + Tr(μ′·A′*·A) are identities of quadratic forms on ℚ⁴ (each verified at the 10 values that fix a quadratic form in four variables; no N(A′) term in H_j, no N(A) term in H_i); μ and μ′* are independent over ℚ in all 108; e₁ = e₂ = 0 never; e₁ = 0 or e₂ = 0 in the 24 pairs of types (3, 10), (8, 1), (1, 8), (10, 3).
+- G has two rational zero lines for 60 pairs, one for 24, none for 24. On each of the 144 zero lines, with one rational point in every interval between the roots of the six entries and both half-planes tested: **no interval lies inside both open cones.** This is what Lemma B uses (case U = W = 0).
+- Finer than round 14: on 48 of the 144 lines there is an interval where the class lies in both closed cones, with one entry (24 lines) or two entries (24 lines) vanishing identically, that is with its ray on a wall or at a corner of one of the cones. These are not links of Iq (Iq counts rays inside both cones), so Theorem 14.1, Lemma B and Theorem 14.2 are not touched. Round 14's wording "the cusps on these lines lie outside both cones" reads "are never inside both cones".
+
+Control that fails as it must: with the line ℚ·P₁ through a link of the pair in place of a zero line (P₁ = θ_i/θ_j at the link), the same test finds an interval inside both cones for 108 of 108 pairs; and G(P₁) ≠ 0 at all 108 links.
+
+**Verdict: the facts of round 14, section 1, used by Theorem 14.1, Lemma B and Theorem 14.2 are confirmed for the 108 pairs.**
+
+### 8. Check 3: the incidence tables of round 16 (r17c.py)
+
+Method. In space, not in the projection: two vectors off the axis have one angle iff they are coplanar with the axis and on one side of it (a determinant and the sign of a scalar product over ℤ[φ]). The projection z and the class key are not used.
+
+Result (output below). The three planes through the axis and an edge at A are mirror planes (the reflection permutes the 20 corners). 12 axis cones, the two corners off the axis independent in all; 6 boundary half-planes, all in mirror planes; of the 66 pairs of axis cones 60 have disjoint open sectors and 6 the same sector, and the ratio of the corner multipliers is irrational in 6 of 6. The corners of each of the 48 middle cones are independent over ℚ modulo the axis. 78 walls, 66 of them not walls of an axis cone; 30 corner rays, 18 in no axis cone; 6 walls and 6 corner rays outside the axis cones lie in mirror planes. The table (middle cone, mirror plane), 144 positions, equals that of round 16 entry by entry. Each mirror plane holds 2 walls outside the axis cones, 4 segments through a cone and 4 single rays, as step 6 uses.
+
+Controls that fail as they must: an axis cone against itself has a rational ratio (0 of 12 irrational); the axis cones have rank 2, not 3 (0 of 12); a plane through the axis and a corner outside the mirror planes holds no wall and no segment of any cone.
+
+**Verdict: the incidence facts of round 16 (steps 3 to 6) are confirmed.**
+
+### Status
+
+- **Proved:** Theorem 15.6 for the corrected class 𝒯 (section 5), with Lemma 15.5(b), (c), (d) as corrected (sections 1, 2), the formula side as corrected (section 3) and Lemma 17.1. Theorems 15.1 and 15.2 are proofs by exact computation whose completeness is now itself computed (section 4).
+- **Confirmed a second way, by independent exact programs:** Theorem 15.2 parts 1 to 3; the facts of round 14 behind Lemma B; the incidence tables of round 16; the survivor family of the map A.
+- **Corrected in place (marked in rounds 14 and 15, texts here):** Lemma 15.5(b), (c), (d) and their proofs; three sentences of Theorem 15.6; the definition of 𝒯 in the Result of round 15, in the statement of Theorem 15.6 and in "What the theorem excludes"; Lemma 15.4 (the modulus G); the proofs of Theorems 15.1 and 15.2; Lemma B, case W = 0; one sentence of round 14, section 1.
+- **Rests on one program:** the 1332 empty windows of Theorem 15.1 that the Bernstein certificate does not reach are decided by r15b.py alone. Obstacle to a second certificate: where the boundary curves of an empty window pass through one point, subdivision never ends; a second independent decomposition (in another chart or by another program) was not written.
+- **Not proved, as before:** κ(n) bounded independently of n; a closed formula for a(n) outside 𝒯 (obstacles in round 15, Status, and round 16, section 6).
+- **Not in Lean:** nothing of rounds 14 to 17.
+
+### Check output of round 17 (r15b.py 0 1128 and r15b.py 1128 2256 with the completeness control; exact; the classification is that of round 15)
+
+```
+pairs 0..1128: {('independent', 'not carrying', 'empty'): 978, ('independent', 'carrying', 'nonempty'): 54, ('same special class', 'not carrying', 'empty'): 72, ('same special class', 'carrying', 'nonempty'): 18, ('same special class', 'not carrying', 'nonempty'): 6} ; bands tested 12690 ; sign vectors of random points not met by a band: 0 of 90240 points ; largest numbers of (x intervals, factors, bands, sign vectors) (9, 8, 38, 8) ; time 45 s ; completeness control: irreducible critical factors 13218, enclosures touching 0 or 1: 0, factors whose kept enclosures differ from the exact number of roots in (0, 1): 0
+   AGAINST THE SEARCH: [10, 21, 3, 9, 'same special class', 'not carrying', ['5/11', '25/88', '23/88']]
+   AGAINST THE SEARCH: [11, 21, 3, 9, 'same special class', 'not carrying', ['5/11', '25/88', '23/88']]
+   AGAINST THE SEARCH: [16, 49, 3, 9, 'same special class', 'not carrying', ['5/11', '25/88', '23/88']]
+   AGAINST THE SEARCH: [17, 49, 3, 9, 'same special class', 'not carrying', ['5/11', '25/88', '23/88']]
+   AGAINST THE SEARCH: [25, 51, 3, 9, 'same special class', 'not carrying', ['5/11', '25/88', '23/88']]
+   AGAINST THE SEARCH: [26, 51, 3, 9, 'same special class', 'not carrying', ['5/11', '25/88', '23/88']]
+pairs 1128..2256: {('independent', 'carrying', 'nonempty'): 54, ('independent', 'not carrying', 'empty'): 978, ('same special class', 'not carrying', 'empty'): 72, ('same special class', 'not carrying', 'nonempty'): 6, ('same special class', 'carrying', 'nonempty'): 18} ; bands tested 12690 ; sign vectors of random points not met by a band: 0 of 90240 points ; largest numbers of (x intervals, factors, bands, sign vectors) (9, 8, 38, 8) ; time 45 s ; completeness control: irreducible critical factors 13218, enclosures touching 0 or 1: 0, factors whose kept enclosures differ from the exact number of roots in (0, 1): 0
+   AGAINST THE SEARCH: [31, 4, 8, 2, 'same special class', 'not carrying', ['5/11', '23/88', '25/88']]
+   AGAINST THE SEARCH: [32, 4, 8, 2, 'same special class', 'not carrying', ['5/11', '23/88', '25/88']]
+   AGAINST THE SEARCH: [42, 7, 8, 2, 'same special class', 'not carrying', ['5/11', '23/88', '25/88']]
+   AGAINST THE SEARCH: [43, 7, 8, 2, 'same special class', 'not carrying', ['5/11', '23/88', '25/88']]
+   AGAINST THE SEARCH: [57, 37, 8, 2, 'same special class', 'not carrying', ['5/11', '23/88', '25/88']]
+   AGAINST THE SEARCH: [58, 37, 8, 2, 'same special class', 'not carrying', ['5/11', '23/88', '25/88']]
+```
+
+### Check output (r15e.py and r15f.py with the completeness control: the new lines; all other lines as in round 15)
+
+```
+r15e.py: completeness control: positions decided 6684 ; gaps skipped as shorter than 1e-30: 4572 ; of them not an exact common root or a root exactly at an end: 0
+r15f.py: completeness control: positions decided 564 ; gaps skipped as shorter than 1e-30: 492 ; of them not an exact common root or a root exactly at an end: 0
+```
+
+### Check output (r17k1.py 0 2256, r17k2.py, r17k3.py: the referee's three checks; exact)
+
+```
+pairs 0..2256: irreducible critical factors 26436 (nonlinear 12480); enclosures touching 0 or 1 dropped 0; factors where roots in (0,1) != kept enclosures: 0 ; time 56 s
+ordered pairs of types (2, 8) where t and M t have the same class key at all random t with M t > 0: 6
+[((4, 31), (2, 8, 0, 164)), ((4, 32), (2, 8, 1, 150)), ((7, 42), (2, 8, 0, 133)), ((7, 43), (2, 8, 1, 142)), ((37, 57), (2, 8, 0, 155)), ((37, 58), (2, 8, 1, 153))]
+pair (4, 31) types (2, 8) : (S, S', triples of the construction, all verified links, bound S/40 - 2): [(101, 403, 6, '21/40'), (200, 901, 20, '3'), (997, 4001, 67, '917/40'), (1000, 5501, 166, '23'), (503, 1763, 17, '423/40'), (64, 347, 10, '-2/5')]
+wall positions tested: 6684 ; gaps skipped as shorter than 1e-30: 4572 ; of them not explained by an exact common root (or a root exactly at an end): 0 ; time 2 s
+```
+
+### Check output (r17a.py: Theorem 15.2 a second way; exact)
+
+```
+(1), (2) positions (middle cone j, wall of j, middle cone i != j): 6768 ; by (partner, window on the wall, degree of the reduced map, wall, level form):
+    ('partner a corner ray of cone i', 'empty', 'degree 0', 'other wall', 'level form proportional to (p+q)^deg') 72
+    ('partner a corner ray of cone i', 'window', 'degree 0', 'other wall', 'level form proportional to (p+q)^deg') 72
+    ('partner inside cone i', 'empty', 'degree 0', 'other wall', 'level form proportional to (p+q)^deg') 288
+    ('partner inside cone i', 'empty', 'degree 1', 'other wall', 'level form proportional to (p+q)^deg') 48
+    ('partner inside cone i', 'empty', 'degree 1', 'other wall', 'not proportional') 696
+    ('partner inside cone i', 'empty', 'degree 1', 'wall of an axis cone', 'level form proportional to (p+q)^deg') 36
+    ('partner inside cone i', 'empty', 'degree 1', 'wall of an axis cone', 'not proportional') 168
+    ('partner inside cone i', 'empty', 'degree 2', 'other wall', 'not proportional') 4368
+    ('partner inside cone i', 'empty', 'degree 2', 'wall of an axis cone', 'not proportional') 300
+    ('partner inside cone i', 'window', 'degree 1', 'other wall', 'not proportional') 72
+    ('partner inside cone i', 'window', 'degree 1', 'wall of an axis cone', 'level form proportional to (p+q)^deg') 12
+    ('partner inside cone i', 'window', 'degree 2', 'other wall', 'not proportional') 96
+    ('partner inside cone i', 'window', 'degree 2', 'wall of an axis cone', 'not proportional') 36
+    ('partner on a wall of cone i', 'empty', 'degree 0', 'other wall', 'level form proportional to (p+q)^deg') 48
+    ('partner on a wall of cone i', 'empty', 'degree 1', 'other wall', 'level form proportional to (p+q)^deg') 240
+    ('partner on a wall of cone i', 'empty', 'degree 1', 'wall of an axis cone', 'level form proportional to (p+q)^deg') 12
+    ('partner on a wall of cone i', 'window', 'degree 1', 'other wall', 'level form proportional to (p+q)^deg') 120
+    ('the wall lies in the special plane of cone i', '-', '-', '-', '-') 84
+    with the partner inside cone i and a window: 216 = 168 on walls outside the axis cones (degree 1: 72, degree 2: 96; level form proportional: 0) + 48 on walls of axis cones (degree 1, proportional: 12; degree 2: 36)
+    partner on a wall of cone i for every ray, with a window: 120 ; the two rays are the same ray at every sample point: {True: 132}
+    constant reduced map (degree 0): 480 positions ; their walls lie in a mirror plane: 6 different walls, seen from 12 (cone, wall) sides ; the wall in the special plane of cone i: 84
+    every window confirmed by the class keys of the two rays at its sample points: 516 points
+    control (the opposite half-plane: lam replaced by -lam): positions with a window 540 against 408 ; tables equal: False
+    time 10 s
+(3) positions (middle cone j, axis cone k): 576 ; degenerate 240, proper 336 ; by (type j, kind):
+    (1, 'degenerate') 24
+    (1, 'proper conic') 48
+    (2, 'degenerate') 24
+    (2, 'proper conic') 12
+    (3, 'degenerate') 48
+    (3, 'proper conic') 24
+    (4, 'proper conic') 72
+    (5, 'degenerate') 24
+    (5, 'proper conic') 12
+    (6, 'degenerate') 24
+    (6, 'proper conic') 12
+    (7, 'proper conic') 72
+    (8, 'degenerate') 48
+    (8, 'proper conic') 24
+    (9, 'degenerate') 24
+    (9, 'proper conic') 12
+    (10, 'degenerate') 24
+    (10, 'proper conic') 48
+    ordered pairs of middle cones with one special plane (linear partners): 192
+    rational lines of Q across the open triangle with U, V > 0 on an open segment: 12 ; by (type j, type of the axis cone, plane, cones i with a window on the segment):
+        (3, 11, 'plane 1 a + -1 b + 3 c = 0', ((4, 'other cone'),)) 6
+        (8, 0, 'plane 1 a + 3 b + -1 c = 0', ((7, 'other cone'),)) 6
+    segments that meet a window of a linear partner: 0
+    control (the medians of the same 12 triangles in place of the segments): medians that meet a window of a linear partner: 24 of 36
+    time 12 s
+```
+
+### Check output (r17b.py 12: the facts of round 14 for the 108 pairs; exact)
+
+```
+identities on the 48 middle cones (basis vectors and their sums): {'Tr theta = n': 480, 'lambda = -sqrt5 theta*': 480, 'theta in sqrt5 Q on V_j, and T_j(z_j(t)) = 5 r_j(t) t': 336}
+signs of r_j = theta_j / sqrt5 on the three corners, by cone type: [((1, (-1, -1, -1)), 2), ((1, (1, 1, 1)), 4), ((2, (-1, 0, 1)), 3), ((3, (-1, 0, 0)), 3), ((3, (0, 0, 1)), 3), ((4, (-1, -1, -1)), 4), ((4, (1, 1, 1)), 2), ((5, (-1, 0, 1)), 3), ((6, (-1, 0, 1)), 3), ((7, (-1, -1, -1)), 2), ((7, (1, 1, 1)), 4), ((8, (-1, 0, 0)), 3), ((8, (0, 0, 1)), 3), ((9, (-1, 0, 1)), 3), ((10, (-1, -1, -1)), 4), ((10, (1, 1, 1)), 2)]
+ordered pairs (j, i) of middle cones with a link inside both cones, the ray of cone j of level at most 12 (9144 rays off the mirror planes tried): 144 ; theta independent: 108 ; theta proportional: 36 ; types of the cones of the independent pairs: [1, 3, 4, 7, 8, 10]
+the 108 pairs with independent theta: H_j = e1 N(A) + Tr(mu A* A'), H_i = e2 N(A') + Tr(mu' A'* A) as identities of quadratic forms on Q^4 (10 values each): proved for all
+failures: {"H_j has an N(A') term": 0, 'H_i has an N(A) term': 0, "mu, mu'* dependent": 0, 'e1 = e2 = 0': 0, 'G = 0 at a link': 0}
+    ('e1 != 0', 'e2 != 0', 'types 1, 10', 'rational zero lines of G: 2') 6
+    ('e1 != 0', 'e2 != 0', 'types 1, 4', 'rational zero lines of G: 0') 6
+    ('e1 != 0', 'e2 != 0', 'types 1, 7', 'rational zero lines of G: 2') 6
+    ('e1 != 0', 'e2 != 0', 'types 10, 1', 'rational zero lines of G: 2') 6
+    ('e1 != 0', 'e2 != 0', 'types 10, 4', 'rational zero lines of G: 2') 6
+    ('e1 != 0', 'e2 != 0', 'types 10, 7', 'rational zero lines of G: 0') 6
+    ('e1 != 0', 'e2 != 0', 'types 3, 4', 'rational zero lines of G: 1') 6
+    ('e1 != 0', 'e2 != 0', 'types 4, 1', 'rational zero lines of G: 0') 6
+    ('e1 != 0', 'e2 != 0', 'types 4, 10', 'rational zero lines of G: 2') 6
+    ('e1 != 0', 'e2 != 0', 'types 4, 3', 'rational zero lines of G: 1') 6
+    ('e1 != 0', 'e2 != 0', 'types 7, 1', 'rational zero lines of G: 2') 6
+    ('e1 != 0', 'e2 != 0', 'types 7, 10', 'rational zero lines of G: 0') 6
+    ('e1 != 0', 'e2 != 0', 'types 7, 8', 'rational zero lines of G: 1') 6
+    ('e1 != 0', 'e2 != 0', 'types 8, 7', 'rational zero lines of G: 1') 6
+    ('e1 != 0', 'e2 = 0', 'types 1, 8', 'rational zero lines of G: 2') 6
+    ('e1 != 0', 'e2 = 0', 'types 10, 3', 'rational zero lines of G: 2') 6
+    ('e1 = 0', 'e2 != 0', 'types 3, 10', 'rational zero lines of G: 2') 6
+    ('e1 = 0', 'e2 != 0', 'types 8, 1', 'rational zero lines of G: 2') 6
+pairs by number of rational zero lines of G: {'rational zero lines of G: 0': 24, 'rational zero lines of G: 2': 60, 'rational zero lines of G: 1': 24}
+zero lines of G against the two cones (one rational point in every interval between the roots of the six entries, both half-planes): [(('intervals with closed signs', 0, '-'), 96), (('intervals with closed signs', 1, 'entries that vanish there: at least 1'), 24), (('intervals with closed signs', 1, 'entries that vanish there: at least 2'), 24), (('open intervals of a zero line inside both cones', 0), 144)]
+control (the line Q P1 through a link of the pair, in place of a zero line): lines with an interval inside both cones: 108 of 108
+time 22 s
+```
+
+### Check output (r17c.py: the incidence facts of round 16 in space; exact)
+
+```
+the three planes through the axis and an edge at A are mirror planes of the solid (the reflection permutes the 20 corners): [True, True, True]
+axis cones: 12 ; the two corners off the axis independent in the plane across the axis (det(A, C, B) != 0): 12
+boundary half-planes of the 12 axis cones: 6 different ; each lies in a mirror plane: True
+pairs of axis cones by their open sectors: {'disjoint': 60, 'equal sectors': 6} ; equal sectors with an irrational ratio of the corner multipliers: 6 of 6
+control (an axis cone against itself): ratio irrational in 0 of 12
+corners independent over Q modulo the axis (rank of t -> A x (t1 C + t2 P + t3 Q)): rank 3 in 48 of the 48 middle cones ; control: rank 3 in 0 of the 12 axis cones
+walls of the middle cones: 78, of them not walls of an axis cone: 66 ; corner rays of the middle cones: 30, of them in no axis cone: 18
+walls outside the axis cones in a mirror plane: 6 ; corner rays outside the axis cones in a mirror plane: 6
+(middle cone, mirror plane): 144 positions ; what the plane holds of the closed cone, by cone type:
+        (1, 'one ray outside the closed cone') 6
+        (1, 'one ray: a corner') 12
+        (2, 'one ray outside the closed cone') 6
+        (2, 'the line (0, 1, -1) = 0 through the triangle') 3
+        (3, 'a wall') 6
+        (3, 'one ray outside the closed cone') 12
+        (4, 'one ray outside the closed cone') 12
+        (4, 'one ray: a corner') 6
+        (5, 'one ray outside the closed cone') 6
+        (5, 'the line (0, 1, -1) = 0 through the triangle') 3
+        (6, 'one ray outside the closed cone') 6
+        (6, 'the line (0, 1, -1) = 0 through the triangle') 3
+        (7, 'one ray outside the closed cone') 12
+        (7, 'one ray: a corner') 6
+        (8, 'a wall') 6
+        (8, 'one ray outside the closed cone') 12
+        (9, 'one ray outside the closed cone') 6
+        (9, 'the line (0, 1, -1) = 0 through the triangle') 3
+        (10, 'one ray outside the closed cone') 6
+        (10, 'one ray: a corner') 12
+    equal to the table of round 16: True
+    per mirror plane (walls outside the axis cones, segments through a cone, single rays = corner rays outside the axis cones and ends of the segments on walls): [(2, 4, 4), (2, 4, 4), (2, 4, 4)]
+control (a plane through the axis and a corner outside the mirror planes, 48 positions): [('one ray on a wall', 4), ('one ray outside the closed cone', 32), ('one ray: a corner', 12)]
+```
+
+### Programs of round 17 (run in the scratch folder next to dgeo.py and the programs of rounds 9 to 16; r17a.py, r17b.py, r17c.py read only r17lib.py and dgeo.py; r17k1.py reads r15b.py, r17k3.py reads r15e.py; r15b.py and r15e.py are the programs of round 15 with the completeness controls of section 4 added, and replace the copies printed in round 15)
+
+#### r17lib.py
+
+```python
+# Round 17 library: independent exact tools. Rationals (fractions) and numbers a + b phi as pairs; no floats. Uses only dgeo.py (the cones and the class key).
+# A class is a half-plane through the axis; z = dgeo.zproj sends a node to K^2 = Q^4 (K = Q(sqrt5)) and kills the axis. Nothing here uses the forms T, H, theta
+# of rounds 9 to 15: the partner of a ray in another cone is found by linear algebra (the K-line of z(ray) cut with the rational 3-space of the cone).
+import math, itertools
+from fractions import Fraction as Fr
+import dgeo
+from dgeo import mul, sgn, conj, nrm, CONES, AXIS, TYPE, ZC
+MID = [c for c in range(60) if not AXIS[c]]; AXC = [c for c in range(60) if AXIS[c]]
+F0 = Fr(0); K0 = (F0, F0)
+def kadd(x, y): return (x[0] + y[0], x[1] + y[1])
+def ksub(x, y): return (x[0] - y[0], x[1] - y[1])
+def kinv(x): c = conj(x); n = Fr(nrm(x)); return (c[0] / n, c[1] / n)
+def kless(x, y): return sgn(ksub(y, x)) > 0
+def tr(x): return 2 * x[0] + x[1]
+def zc(j, k): z = ZC[j][k]; return (Fr(z[0][0]), Fr(z[0][1]), Fr(z[1][0]), Fr(z[1][1]))
+def zvec(j, t): return tuple(sum(t[k] * zc(j, k)[a] for k in range(3)) for a in range(4))
+def phi4(v): return (v[1], v[0] + v[1], v[3], v[2] + v[3])                 # multiplication by phi on K^2
+def kmul4(x, v): a = mul(x, (v[0], v[1])); b = mul(x, (v[2], v[3])); return (a[0], a[1], b[0], b[1])
+def kcross(v, w): return ksub(mul((v[0], v[1]), (w[2], w[3])), mul((v[2], v[3]), (w[0], w[1])))     # x y' - y x' in K
+def det(M):
+    n = len(M)
+    if n == 1: return M[0][0]
+    return sum((-1) ** c * M[0][c] * det([r[:c] + r[c + 1:] for r in M[1:]]) for c in range(n) if M[0][c] != 0)
+def nullspace(rows, n):
+    M = [list(map(Fr, r)) for r in rows]; piv = []; r = 0
+    for c in range(n):
+        p = next((k for k in range(r, len(M)) if M[k][c] != 0), None)
+        if p is None: continue
+        M[r], M[p] = M[p], M[r]; M[r] = [x / M[r][c] for x in M[r]]
+        for k in range(len(M)):
+            if k != r and M[k][c] != 0: M[k] = [x - M[k][c] * y for x, y in zip(M[k], M[r])]
+        piv.append(c); r += 1
+        if r == len(M): break
+    out = []
+    for f in [c for c in range(n) if c not in piv]:
+        v = [F0] * n; v[f] = Fr(1)
+        for k, c in enumerate(piv): v[c] = -M[k][f]
+        out.append(v)
+    return out
+def partner(i, v):
+    # cofactor vector of the 4 x 5 matrix (z(C_i), z(P_i), z(Q_i), -v, -phi v): t' = first three entries, lam = (4th, 5th) as a number of K, with
+    # t'_1 z(C_i) + t'_2 z(P_i) + t'_3 z(Q_i) = lam v.   All five vanish iff K v lies in the 3-space of cone i (v in the special plane of cone i).
+    cols = [zc(i, 0), zc(i, 1), zc(i, 2), tuple(-x for x in v), tuple(-x for x in phi4(v))]
+    n = [(-1) ** c * det([[cols[k][a] for k in range(5) if k != c] for a in range(4)]) for c in range(5)]
+    return n[:3], (n[3], n[4])
+def iprim(T):
+    d = 1
+    for x in T: d = d * Fr(x).denominator // math.gcd(d, Fr(x).denominator)
+    w = [int(Fr(x) * d) for x in T]; g = 0
+    for x in w: g = math.gcd(g, x)
+    return tuple(x // g for x in w)
+def key(j, t): return dgeo.dkey(*dgeo.zof(j, t))
+# ---- exact real roots of rational polynomials of degree <= 2, and one rational point in every gap between them ----
+def is_sq(D):
+    a, b = math.isqrt(D.numerator), math.isqrt(D.denominator); return Fr(a, b) if a * a == D.numerator and b * b == D.denominator else None
+def roots(c0, c1, c2):
+    if c2 == 0: return [] if c1 == 0 else [('q', -c0 / c1)]
+    D = c1 * c1 - 4 * c2 * c0
+    if D < 0: return []
+    s = is_sq(D)
+    if s is not None: return list({('q', (-c1 + s) / (2 * c2)), ('q', (-c1 - s) / (2 * c2))})
+    return [('i', c1 / c2, c0 / c2, 1), ('i', c1 / c2, c0 / c2, -1)]          # roots of the irreducible monic x^2 + b x + c: (-b +- sqrt(b^2 - 4c)) / 2
+def enc(r, sc):
+    if r[0] == 'q': return (r[1], r[1])
+    _, b, c, sg = r; D = b * b - 4 * c; n = D.numerator * D.denominator * sc * sc; s = math.isqrt(n); lo, hi = Fr(s, D.denominator * sc), Fr(s + 1, D.denominator * sc)
+    return ((-b + lo) / 2, (-b + hi) / 2) if sg > 0 else ((-b - hi) / 2, (-b - lo) / 2)
+def ordered(rs):
+    # different root objects are different numbers (a rational, or a root of an irreducible monic quadratic with its branch), so the loop ends
+    rs = list(set(rs)); sc = 10 ** 20
+    while True:
+        e = sorted((enc(r, sc) for r in rs), key=lambda z: z[0])
+        if all(e[k][1] < e[k + 1][0] for k in range(len(e) - 1)): return e
+        sc *= 10 ** 20
+def samples(polys, lo=None, hi=None):
+    # one rational point in every open interval between consecutive real roots of the polynomials (c0, c1, c2), inside (lo, hi), or on the whole line
+    rs = [r for p in polys if any(x != 0 for x in p) for r in roots(*p)]
+    if lo is not None: rs += [('q', Fr(lo)), ('q', Fr(hi))]
+    e = ordered(rs)
+    if lo is None: return ([e[0][0] - 1] if e else [F0]) + [(e[k][1] + e[k + 1][0]) / 2 for k in range(len(e) - 1)] + ([e[-1][1] + 1] if e else [])
+    a, b = e.index((Fr(lo), Fr(lo))), e.index((Fr(hi), Fr(hi))); return [(e[k][1] + e[k + 1][0]) / 2 for k in range(a, b)]
+def quad3(f0, fh, f1): c2 = 2 * f0 - 4 * fh + 2 * f1; return (f0, f1 - f0 - c2, c2)           # c0 + c1 x + c2 x^2 from the values at 0, 1/2, 1
+def pv(p, x): return p[0] + p[1] * x + p[2] * x * x
+def segment(j, E0, E1, i):
+    # partner in cone i of the rays t(x) = E1 + x (E0 - E1) of cone j: three quadratics t'_k(x) and lam(x) = l0(x) + l1(x) phi (linear), as polynomials in x
+    val = []
+    for x in (F0, Fr(1, 2), Fr(1)):
+        t = tuple(E1[a] + x * (E0[a] - E1[a]) for a in range(3)); val.append(partner(i, zvec(j, t)))
+    T = [quad3(val[0][0][k], val[1][0][k], val[2][0][k]) for k in range(3)]; L = [quad3(val[0][1][k], val[1][1][k], val[2][1][k]) for k in range(2)]
+    assert L[0][2] == 0 and L[1][2] == 0
+    N = quad3(*[Fr(nrm(v[1])) for v in val])
+    return T, L, N
+def window(T, L, N, nz, flip=1, extra=(), cond=None):
+    # the class of z_j(t(x)) has its ray in cone i with the entries nz non-zero of one sign: t'_k(x) lam(x) > 0 for k in nz; exact decision on 0 < x < 1
+    hits = []
+    for x in samples([T[k] for k in nz] + [N] + list(extra), 0, 1):
+        s = flip * sgn((pv(L[0], x), pv(L[1], x)))
+        if s != 0 and all(pv(T[k], x) * s > 0 for k in nz) and (cond is None or cond(x)): hits.append(x)
+    return hits
+```
+
+#### r17a.py
+
+```python
+# Round 17 (a): independent check of Theorem 15.2. No form T, H, theta of rounds 9 to 15 is used: partners by r17lib.partner, links confirmed by class keys.
+# (1), (2) every position (middle cone j, wall of j, middle cone i != j); (3) every position (middle cone j, axis cone k).   Usage: r17a.py
+import sys, collections, itertools, time
+from r17lib import *
+T0 = time.time(); UN = [(Fr(1), F0, F0), (F0, Fr(1), F0), (F0, F0, Fr(1))]
+def cross3(X, Y): return tuple(ksub(mul(X[(a + 1) % 3], Y[(a + 2) % 3]), mul(X[(a + 2) % 3], Y[(a + 1) % 3])) for a in range(3))
+NM = [cross3(dgeo.A, B) for B in (dgeo.B1, dgeo.B2, dgeo.B3)]                       # normals of the three mirror planes through the axis
+def in_mirror(X): return any(dgeo.vdot(X, n) == dgeo.Z0 for n in NM)
+def wall_pts(j, w): return frozenset(CONES[j][a] for a in range(3) if a != w)
+AXW = {frozenset(c) for k in AXC for c in itertools.combinations(CONES[k], 2)}
+def pt(E0, E1, x): return tuple(E1[a] + x * (E0[a] - E1[a]) for a in range(3))
+def confirm(j, t, i, T, L, x, nz):          # the link at the sample point, by exact class keys of the two rays
+    tj = iprim(t); s = sgn((pv(L[0], x), pv(L[1], x))); ti = iprim([s * pv(T[k], x) for k in range(3)])
+    assert min(ti) >= 0 and key(j, tj) == key(i, ti); return tj, ti
+def classify(flip):
+    cnt = collections.Counter(); same = collections.Counter(); mwalls = set(); mpos = 0; conf = 0
+    for j in MID:
+        for w in range(3):
+            o = [a for a in range(3) if a != w]; E0, E1 = UN[o[0]], UN[o[1]]
+            for i in MID:
+                if i == j: continue
+                T, L, N = segment(j, E0, E1, i)
+                if all(x == 0 for p in T for x in p) and L[0] == (0, 0, 0) and L[1] == (0, 0, 0): cnt[('the wall lies in the special plane of cone i', '-', '-', '-', '-')] += 1; continue
+                nz = [k for k in range(3) if any(x != 0 for x in T[k])]
+                const = all(T[k][a] * T[l][b] == T[k][b] * T[l][a] for k in range(3) for l in range(3) for a in range(3) for b in range(3))
+                if const: deg = 0
+                elif all(T[k][2] == 0 for k in range(3)): deg = 1                    # common factor p + q
+                else:
+                    k, l = next((k, l) for k in nz for l in nz if any(T[k][a] * T[l][b] != T[k][b] * T[l][a] for a in range(3) for b in range(3)))
+                    d = (T[k][2] * T[l][0] - T[l][2] * T[k][0], T[k][2] * T[l][1] - T[l][2] * T[k][1])        # x^2 eliminated: d[0] + d[1] x
+                    deg = 1 if d[1] != 0 and all(pv(T[m], -d[0] / d[1]) == 0 for m in range(3)) else 2
+                S = tuple(sum(T[k][a] for k in range(3)) for a in range(3))               # level of the partner before the common factor is removed
+                if deg == 0: prop = True
+                elif deg == 2 or all(T[k][2] == 0 for k in range(3)): prop = S[1] == 0 and S[2] == 0
+                else: prop = pv(S, -d[0] / d[1]) == 0 and S[2] == 0               # degree 1 with the common factor x - x0: the reduced level is S / (x - x0), constant iff S = c (x - x0)
+                hits = window(T, L, N, nz, flip)
+                kind = ['partner inside cone i', 'partner on a wall of cone i', 'partner a corner ray of cone i'][3 - len(nz)]
+                cnt[(kind, 'window' if hits else 'empty', 'degree %d' % deg, 'wall of an axis cone' if wall_pts(j, w) in AXW else 'other wall', 'level form proportional to (p+q)^deg' if prop else 'not proportional')] += 1
+                if deg == 0:
+                    mpos += 1
+                    if all(in_mirror(X) for X in wall_pts(j, w)): mwalls.add(wall_pts(j, w))
+                if hits and flip == 1:
+                    for x in hits:
+                        tj, ti = confirm(j, pt(E0, E1, x), i, T, L, x, nz); conf += 1
+                        if len(nz) == 2: same[dgeo.ray3(j, tj) == dgeo.ray3(i, ti)] += 1
+    return cnt, same, mwalls, mpos, conf
+cnt, same, mwalls, mpos, conf = classify(1)
+print('(1), (2) positions (middle cone j, wall of j, middle cone i != j): %d ; by (partner, window on the wall, degree of the reduced map, wall, level form):' % sum(cnt.values()))
+for k, v in sorted(cnt.items()): print('   ', k, v)
+W = lambda *f: sum(v for k, v in cnt.items() if all(x in k for x in f))
+print('    with the partner inside cone i and a window: %d = %d on walls outside the axis cones (degree 1: %d, degree 2: %d; level form proportional: %d) + %d on walls of axis cones (degree 1, proportional: %d; degree 2: %d)' % (
+    W('partner inside cone i', 'window'), W('partner inside cone i', 'window', 'other wall'), W('partner inside cone i', 'window', 'other wall', 'degree 1'), W('partner inside cone i', 'window', 'other wall', 'degree 2'),
+    W('partner inside cone i', 'window', 'other wall', 'level form proportional to (p+q)^deg'), W('partner inside cone i', 'window', 'wall of an axis cone'),
+    W('partner inside cone i', 'window', 'wall of an axis cone', 'degree 1', 'level form proportional to (p+q)^deg'), W('partner inside cone i', 'window', 'wall of an axis cone', 'degree 2')))
+print('    partner on a wall of cone i for every ray, with a window: %d ; the two rays are the same ray at every sample point: %s' % (W('partner on a wall of cone i', 'window'), dict(same)))
+print('    constant reduced map (degree 0): %d positions ; their walls lie in a mirror plane: %d different walls, seen from %d (cone, wall) sides ; the wall in the special plane of cone i: %d' % (
+    mpos, len(mwalls), len({(j, w) for j in MID for w in range(3) if wall_pts(j, w) in mwalls}), W('the wall lies in the special plane of cone i')))
+print('    every window confirmed by the class keys of the two rays at its sample points: %d points' % conf)
+cnt2 = classify(-1)[0]
+print('    control (the opposite half-plane: lam replaced by -lam): positions with a window %d against %d ; tables equal: %s' % (sum(v for k, v in cnt2.items() if 'window' in k), sum(v for k, v in cnt.items() if 'window' in k), cnt2 == cnt))
+print('    time %.0f s' % (time.time() - T0))
+# ---------- (3) middle cone against axis cone ----------
+def special(j):          # a vector of the special plane of cone j: t with phi z_j(t) in the 3-space of the cone
+    ns = nullspace([[phi4(zc(j, k))[a] for k in range(3)] + [-zc(j, k)[a] for k in range(3)] for a in range(4)], 6); assert len(ns) == 2
+    return zvec(j, ns[0][:3])
+SP = {j: special(j) for j in MID}; lin = {(j, i) for j in MID for i in MID if i != j and kcross(SP[j], SP[i]) == K0}
+cq = collections.Counter(); segs = []
+for j in MID:
+    for k in AXC:
+        nzc = [a for a in range(3) if zc(k, a) != (0, 0, 0, 0)]; assert len(nzc) == 2
+        z1, z2 = zc(k, nzc[0]), zc(k, nzc[1]); dd = kinv(kcross(z1, z2))
+        U = [mul(kcross(zc(j, r), z2), dd) for r in range(3)]; V = [mul(kcross(z1, zc(j, r)), dd) for r in range(3)]            # z_j(t) = U(t) z1 + V(t) z2
+        Q = [[(U[r][0] * V[s][1] + U[s][0] * V[r][1] - U[r][1] * V[s][0] - U[s][1] * V[r][0]) / 2 for s in range(3)] for r in range(3)]
+        if all(x == 0 for r in Q for x in r): cq[(TYPE[j], 'Q vanishes identically')] += 1; continue
+        cq[(TYPE[j], 'proper conic' if det(Q) != 0 else 'degenerate')] += 1
+        qf = lambda u: sum(Q[r][s] * u[r] * u[s] for r in range(3) for s in range(3))
+        lines = set()                                                                 # rational lines of a degenerate Q, by their normals
+        if det(Q) == 0:
+            ker = nullspace(Q, 3)
+            if len(ker) == 2: lines.add(tuple(next(r for r in Q if any(x != 0 for x in r))))          # a double line
+            else:
+                kv = ker[0]
+                for w in range(3):                                                    # cut with the line t_w = 0 (not through the singular point)
+                    if kv[w] == 0: continue
+                    o = [a for a in range(3) if a != w]; bf = (Q[o[1]][o[1]], 2 * Q[o[0]][o[1]], Q[o[0]][o[0]])       # Q on (x, 1) at the entries o
+                    if bf == (0, 0, 0): continue                                      # the wall is itself a line of Q; another w gives both lines
+                    ps = [(r[1], Fr(1)) for r in roots(*bf) if r[0] == 'q'] + ([(Fr(1), F0)] if bf[2] == 0 else [])
+                    for x, y in ps:
+                        u = [F0] * 3; u[o[0]] = x; u[o[1]] = y; lines.add(tuple(kv[(a + 1) % 3] * u[(a + 2) % 3] - kv[(a + 2) % 3] * u[(a + 1) % 3] for a in range(3)))
+                    break
+        for nl in {iprim(n) if next(x for x in iprim(n) if x) > 0 else tuple(-x for x in iprim(n)) for n in lines}:
+            if sum(1 for x in nl if x != 0) == 1: continue                            # the line is a wall
+            assert all(qf(tuple(Fr(c) for c in u)) == 0 for u in ((nl[1], -nl[0], 0), (0, nl[2], -nl[1]), (nl[2], 0, -nl[0])))      # the line lies in Q = 0
+            ends = []
+            for w in range(3):
+                o = [a for a in range(3) if a != w]; d = nl[o[1]] - nl[o[0]]
+                if d == 0: continue
+                x = Fr(nl[o[1]], d); u = [F0] * 3; u[o[0]] = x; u[o[1]] = 1 - x
+                if 0 <= x <= 1 and tuple(u) not in ends: ends.append(tuple(u))
+            if len(ends) != 2 or min(pt(ends[0], ends[1], Fr(1, 2))) <= 0: continue
+            E0, E1 = ends
+            ku = lambda F, u: (sum(F[r][0] * u[r] for r in range(3)), sum(F[r][1] * u[r] for r in range(3)))
+            lo, hi, ok = K0, (Fr(1), F0), True
+            for F in (U, V):                                                          # 0 < x < 1 with F(t(x)) > 0, ends in K
+                f1, f0 = ku(F, E0), ku(F, E1); d = ksub(f1, f0)
+                if d == K0: ok = ok and sgn(f0) > 0; continue
+                r = mul(ksub(K0, f0), kinv(d))
+                if sgn(d) > 0: lo = r if kless(lo, r) else lo
+                else: hi = r if kless(r, hi) else hi
+            if not (ok and kless(lo, hi)): continue
+            segs.append((j, k, E0, E1, U, V, nl))
+print('(3) positions (middle cone j, axis cone k): %d ; degenerate %d, proper %d ; by (type j, kind):' % (sum(cq.values()), sum(v for k, v in cq.items() if k[1] == 'degenerate'), sum(v for k, v in cq.items() if k[1] == 'proper conic')))
+for k, v in sorted(cq.items()): print('   ', k, v)
+print('    ordered pairs of middle cones with one special plane (linear partners): %d' % len(lin))
+def meets(j, E0, E1, U, V):
+    out = []; NU = quad3(*[Fr(nrm((sum(U[r][0] * u[r] for r in range(3)), sum(U[r][1] * u[r] for r in range(3))))) for u in (E1, pt(E0, E1, Fr(1, 2)), E0)]); NV = quad3(*[Fr(nrm((sum(V[r][0] * u[r] for r in range(3)), sum(V[r][1] * u[r] for r in range(3))))) for u in (E1, pt(E0, E1, Fr(1, 2)), E0)])
+    def cond(x):
+        u = pt(E0, E1, x); return sgn((sum(U[r][0] * u[r] for r in range(3)), sum(U[r][1] * u[r] for r in range(3)))) > 0 and sgn((sum(V[r][0] * u[r] for r in range(3)), sum(V[r][1] * u[r] for r in range(3)))) > 0
+    for i in MID:
+        if i == j: continue
+        T, L, N = segment(j, E0, E1, i)
+        if all(x == 0 for p in T for x in p): continue
+        h = window(T, L, N, [0, 1, 2], 1, (NU, NV), cond)
+        for x in h: confirm(j, pt(E0, E1, x), i, T, L, x, [0, 1, 2])
+        if h: out.append((TYPE[i], 'linear partner' if (j, i) in lin else 'other cone'))
+    return tuple(sorted(out))
+res = collections.Counter((TYPE[j], TYPE[k], 'plane %d a + %d b + %d c = 0' % n, meets(j, E0, E1, U, V)) for (j, k, E0, E1, U, V, n) in segs)
+print('    rational lines of Q across the open triangle with U, V > 0 on an open segment: %d ; by (type j, type of the axis cone, plane, cones i with a window on the segment):' % len(segs))
+for k, v in sorted(res.items()): print('       ', k, v)
+print('    segments that meet a window of a linear partner: %d' % sum(v for k, v in res.items() if any(x[1] == 'linear partner' for x in k[3])))
+ctl = collections.Counter()
+for (j, k, E0, E1, U, V, n) in segs:
+    for c in range(3):                                                                # control: the three medians of the same triangle, no condition on U, V
+        m = meets(j, UN[c], tuple(Fr(1, 2) if a != c else F0 for a in range(3)), [(Fr(1), F0)] * 3, [(Fr(1), F0)] * 3); ctl[any(x[1] == 'linear partner' for x in m)] += 1
+print('    control (the medians of the same 12 triangles in place of the segments): medians that meet a window of a linear partner: %d of %d' % (ctl[True], sum(ctl.values())))
+print('    time %.0f s' % (time.time() - T0))
+```
+
+#### r17b.py
+
+```python
+# Round 17 (b): independent check of the facts of round 14, section 1, that Theorem 14.1, Lemma B and Theorem 14.2 use, for the carrying quadratic pairs.
+# Everything is rebuilt from the definitions (n_j, theta_j, lambda_j, T_j, H_j) with r17lib; r14a.py and r14b.py are not read.   Usage: r17b.py LEVEL
+import sys, collections, itertools, time
+from r17lib import *
+LV = int(sys.argv[1]); T0 = time.time(); R5 = (Fr(-1), Fr(2))                       # sqrt5 = -1 + 2 phi
+NJ = {}; TH = {}; LI = {}
+for j in MID:
+    ns = nullspace([list(zc(j, k)) for k in range(3)], 4); assert len(ns) == 1; n = ns[0]; NJ[j] = n          # n_j: the rational form with kernel V_j
+    TH[j] = (((3 * n[0] - n[1]) / 5, (2 * n[1] - n[0]) / 5), ((3 * n[2] - n[3]) / 5, (2 * n[3] - n[2]) / 5))     # theta_j = (alpha, beta), n_j = Tr(alpha x + beta y)
+    Z = [zc(j, k) for k in range(3)]; Gm = [[sum(Z[a][c] * Z[b][c] for c in range(4)) for b in range(3)] for a in range(3)]; d = det(Gm)
+    inv = [[(-1) ** (a + b) * det([[Gm[r][c] for c in range(3) if c != a] for r in range(3) if r != b]) / d for b in range(3)] for a in range(3)]
+    LI[j] = [[sum(inv[a][b] * Z[b][c] for b in range(3)) for c in range(4)] for a in range(3)]                   # left inverse of (z(C), z(P), z(Q))
+def nj(j, v): return sum(NJ[j][a] * v[a] for a in range(4))
+def theta(j, v): return kadd(mul(TH[j][0], (v[0], v[1])), mul(TH[j][1], (v[2], v[3])))
+def lam(j, v): return (nj(j, phi4(v)), -nj(j, v))                                    # lambda_j(v) = n_j(phi v) - n_j(v) phi
+def Tj(j, v):
+    w = kmul4(lam(j, v), v); assert nj(j, w) == 0; t = [sum(LI[j][a][c] * w[c] for c in range(4)) for a in range(3)]
+    assert tuple(sum(t[k] * zc(j, k)[c] for k in range(3)) for c in range(4)) == w; return t
+def H(j, v): return sum(Tj(j, v))
+E4 = [tuple(Fr(int(a == b)) for b in range(4)) for a in range(4)]; chk = collections.Counter()
+for j in MID:
+    for v in E4 + [tuple(x + y for x, y in zip(E4[a], E4[b])) for a, b in itertools.combinations(range(4), 2)]:
+        chk['Tr theta = n'] += tr(theta(j, v)) == nj(j, v); chk['lambda = -sqrt5 theta*'] += lam(j, v) == mul((Fr(-1), F0), mul(R5, conj(theta(j, v))))
+    for t in [(1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (0, 1, 1), (1, 0, 1), (1, 2, 3)]:
+        v = zvec(j, t); th = theta(j, v); r = mul(th, kinv(R5)); chk['theta in sqrt5 Q on V_j, and T_j(z_j(t)) = 5 r_j(t) t'] += r[1] == 0 and Tj(j, v) == [5 * r[0] * x for x in t]
+print('identities on the 48 middle cones (basis vectors and their sums): %s' % dict(chk))
+rs = collections.Counter()
+for j in MID:
+    sg = sorted(sgn(mul(theta(j, zc(j, k)), kinv(R5))) for k in range(3)); rs[(TYPE[j], tuple(sg))] += 1
+print('signs of r_j = theta_j / sqrt5 on the three corners, by cone type: %s' % sorted(rs.items()))
+# ---- the carrying pairs, by class keys of the rays inside the cones to level LV ----
+bkeys = {dgeo.dkey(*ZC[k][m]) for k in AXC for m in range(3) if ZC[k][m] != (dgeo.Z0, dgeo.Z0)}; wit = {}; nray = 0
+for j in MID:
+    for s in range(3, LV + 1):
+        for a in range(1, s - 1):
+            for b in range(1, s - a):
+                t = (a, b, s - a - b)
+                if math.gcd(math.gcd(a, b), t[2]) != 1: continue
+                kj = key(j, t)
+                if kj in bkeys: continue
+                v = zvec(j, t); nray += 1
+                for i in MID:
+                    if i == j or (j, i) in wit: continue
+                    u = Tj(i, v); sl = sgn(lam(i, v))
+                    if sl != 0 and all(sl * x > 0 for x in u):
+                        ti = iprim([sl * x for x in u]); assert key(i, ti) == kj; wit[(j, i)] = (t, ti)                  # the link, confirmed by the class keys
+def kdet(j, i): return ksub(mul(TH[j][0], TH[i][1]), mul(TH[j][1], TH[i][0]))
+quadp = sorted(p for p in wit if kdet(*p) != K0)
+print('ordered pairs (j, i) of middle cones with a link inside both cones, the ray of cone j of level at most %d (%d rays off the mirror planes tried): %d ; theta independent: %d ; theta proportional: %d ; types of the cones of the independent pairs: %s' % (
+    LV, nray, len(wit), len(quadp), len(wit) - len(quadp), sorted({TYPE[j] for j, i in quadp})))
+def vof(j, i, A, B):                                                                  # the v with theta_j(v) = A, theta_i(v) = B
+    d = kinv(kdet(j, i)); x = mul(ksub(mul(TH[i][1], A), mul(TH[j][1], B)), d); y = mul(ksub(mul(TH[j][0], B), mul(TH[i][0], A)), d); return (x[0], x[1], y[0], y[1])
+ONE, PH = (Fr(1), F0), (F0, Fr(1))
+def herm(j, i, c):                                                                    # H_c(v) = e N(A) + f N(A') + Tr(mu A* A') in the coordinates of the pair (j, i)
+    f = lambda A, B: H(c, vof(j, i, A, B)); e, f2 = f(ONE, K0), f(K0, ONE); s1 = f(ONE, ONE) - e - f2; s2 = f(PH, ONE) + e - f2       # Tr(mu), Tr(mu phi*)
+    m1 = (s1 - 2 * s2) / 5; m0 = (s1 - m1) / 2; mu = (m0, m1)
+    for v in E4 + [tuple(x + y for x, y in zip(E4[a], E4[b])) for a, b in itertools.combinations(range(4), 2)]:           # a quadratic form on Q^4 is fixed by these 10 values
+        A, B = theta(j, v), theta(i, v); assert H(c, v) == e * nrm(A) + f2 * nrm(B) + tr(mul(mu, mul(conj(A), B)))
+    return e, f2, mu
+def zero_line_test(j, i, P0):
+    # classes with theta_i / theta_j in Q P0: v(r) = v(1, r P0), r rational, r != 0, and -v(r). Inside cone c for the class of s v: s lambda_c(v) T_c,k(v) > 0, k = 1, 2, 3.
+    va, vp = vof(j, i, ONE, K0), vof(j, i, K0, P0); vr = lambda r: tuple(x + r * y for x, y in zip(va, vp)); pol = []
+    for c in (j, i):
+        f = [Tj(c, vr(Fr(r))) for r in (-1, 0, 1)]; pol += [(f[1][k], (f[2][k] - f[0][k]) / 2, (f[2][k] + f[0][k]) / 2 - f[1][k]) for k in range(3)]
+    op = cl = 0; zmin = 9
+    for r in samples(pol + [(F0, Fr(1), F0)]):
+        v = vr(r); sj, si = sgn(lam(j, v)), sgn(lam(i, v)); tj, ti = Tj(j, v), Tj(i, v)
+        op += any(all(s * sj * x > 0 for x in tj) and all(s * si * x > 0 for x in ti) for s in (1, -1))
+        c = sj != 0 and si != 0 and any(all(s * sj * x >= 0 for x in tj) and all(s * si * x >= 0 for x in ti) for s in (1, -1)); cl += c
+        if c: zmin = min(zmin, sum(1 for x in tj + ti if x == 0))
+    return op, cl, zmin
+tab = collections.Counter(); zl = collections.Counter(); ctl = collections.Counter(); bad = collections.Counter()
+for (j, i) in quadp:
+    e1, f1, mu = herm(j, i, j); e2b, e2, mu2c = herm(j, i, i)             # H_i = e2 N(A') + e2b N(A) + Tr(mu2c A* A'), and Tr(mu2c A* A') = Tr(mu' A'* A) with mu' = mu2c*
+    mus = mu2c                                                            # mu'* of round 14
+    bad['H_j has an N(A\') term'] += f1 != 0; bad['H_i has an N(A) term'] += e2b != 0
+    ind = mu[0] * mus[1] - mu[1] * mus[0] != 0; bad['mu, mu\'* dependent'] += not ind; bad['e1 = e2 = 0'] += e1 == 0 and e2 == 0
+    G = lambda P: e1 * e2 * nrm(P) - tr(mul(mu, P)) * tr(mul(mus, P)); g20, g02 = G(ONE), G(PH); g11 = G((Fr(1), Fr(1))) - g20 - g02; assert (g20, g11, g02) != (0, 0, 0)
+    Z = {(r[1], Fr(1)) for r in roots(g02, g11, g20) if r[0] == 'q'} | ({(Fr(1), F0)} if g20 == 0 else set())               # G(X + Y phi) = g20 X^2 + g11 X Y + g02 Y^2
+    assert all(G(P) == 0 for P in Z)
+    tab[('e1 != 0' if e1 else 'e1 = 0', 'e2 != 0' if e2 else 'e2 = 0', 'types %d, %d' % (TYPE[j], TYPE[i]), 'rational zero lines of G: %d' % len(Z))] += 1
+    for P0 in Z:
+        op, cl, zm = zero_line_test(j, i, P0); zl[('open intervals of a zero line inside both cones', op)] += 1; zl[('intervals with closed signs', cl, 'entries that vanish there: at least %d' % zm if cl else '-')] += 1
+    v = zvec(j, wit[(j, i)][0]); P1 = mul(theta(i, v), kinv(theta(j, v))); op, cl, zm = zero_line_test(j, i, P1); ctl[op > 0] += 1; bad['G = 0 at a link'] += G(P1) == 0
+print('the %d pairs with independent theta: H_j = e1 N(A) + Tr(mu A* A\'), H_i = e2 N(A\') + Tr(mu\' A\'* A) as identities of quadratic forms on Q^4 (10 values each): proved for all' % len(quadp))
+print('failures: %s' % dict(bad))
+for k, v in sorted(tab.items()): print('   ', k, v)
+print('pairs by number of rational zero lines of G: %s' % dict(collections.Counter(k[3] for k in tab.elements())))
+print('zero lines of G against the two cones (one rational point in every interval between the roots of the six entries, both half-planes): %s' % sorted(zl.items()))
+print('control (the line Q P1 through a link of the pair, in place of a zero line): lines with an interval inside both cones: %d of %d' % (ctl[True], sum(ctl.values())))
+print('time %.0f s' % (time.time() - T0))
+```
+
+#### r17c.py
+
+```python
+# Round 17 (c): independent check of the incidence facts of round 16 (r16a.py). Here everything is done in space, with the corners of the cones as vectors over
+# Z[phi]: two vectors off the axis have one angle iff they are coplanar with the axis A and on one side of it. The projection z and the class key are not used.
+import sys, collections, itertools
+from r17lib import *
+from dgeo import vdot, Z0
+A = dgeo.A
+def cross3(X, Y): return tuple(ksub(mul(X[(a + 1) % 3], Y[(a + 2) % 3]), mul(X[(a + 2) % 3], Y[(a + 1) % 3])) for a in range(3))
+def det3(X, Y, Z): return vdot(X, cross3(Y, Z))
+def same(X, Y): return det3(A, X, Y) == Z0 and sgn(vdot(cross3(A, X), cross3(A, Y))) > 0            # one half-plane through the axis
+def on_axis(X): return cross3(A, X) == (Z0, Z0, Z0)
+NM = [cross3(A, B) for B in (dgeo.B1, dgeo.B2, dgeo.B3)]                                              # the planes through the axis and an edge at A: mirror planes
+def refl(X, n): c = mul(sc_(2, vdot(X, n)), kinv(tuple(Fr(x) for x in vdot(n, n)))); return tuple(ksub(tuple(Fr(x) for x in X[a]), mul(c, n[a])) for a in range(3))
+def sc_(k, x): return (k * x[0], k * x[1])
+VS = {tuple(tuple(Fr(x) for x in c) for c in v) for v in dgeo.V}
+print('the three planes through the axis and an edge at A are mirror planes of the solid (the reflection permutes the 20 corners): %s' % [({refl(v, n) for v in dgeo.V} == VS) for n in NM])
+# ---- axis cones ----
+ax = {k: [G for G in CONES[k] if not on_axis(G)] for k in AXC}; assert all(len(v) == 2 for v in ax.values())
+print('axis cones: %d ; the two corners off the axis independent in the plane across the axis (det(A, C, B) != 0): %d' % (len(AXC), sum(det3(A, *ax[k]) != Z0 for k in AXC)))
+bd = []
+for k in AXC:
+    for G in ax[k]:
+        if not any(same(G, H_) for H_ in bd): bd.append(G)
+print('boundary half-planes of the 12 axis cones: %d different ; each lies in a mirror plane: %s' % (len(bd), all(any(vdot(G, n) == Z0 for n in NM) for G in bd)))
+def inside(D, c1, c2): o = sgn(det3(A, c1, c2)); return sgn(det3(A, c1, D)) == o and sgn(det3(A, D, c2)) == o       # strictly inside the sector of c1, c2 (less than a half turn)
+def mult(b, a): return mul(vdot(cross3(A, b), cross3(A, a)), kinv(tuple(Fr(x) for x in vdot(cross3(A, a), cross3(A, a)))))     # b = mult * a + (multiple of A)
+rel = collections.Counter(); irr = 0; nsame = 0
+for k, l in itertools.combinations(AXC, 2):
+    m = [next((a for a in ax[k] if same(a, b)), None) for b in ax[l]]
+    if None not in m and m[0] is not m[1]:
+        rel['equal sectors'] += 1; nsame += 1; r = mul(mult(ax[l][0], m[0]), kinv(mult(ax[l][1], m[1]))); irr += r[1] != 0
+    else:
+        mid_k = dgeo.vadd(*ax[k]); mid_l = dgeo.vadd(*ax[l])
+        dis = not any(inside(D, *ax[k]) for D in ax[l] + [mid_l]) and not any(inside(D, *ax[l]) for D in ax[k] + [mid_k]); rel['disjoint' if dis else 'overlapping'] += 1
+print('pairs of axis cones by their open sectors: %s ; equal sectors with an irrational ratio of the corner multipliers: %d of %d' % (dict(rel), irr, nsame))
+print('control (an axis cone against itself): ratio irrational in %d of 12' % sum(mul(mult(ax[k][0], ax[k][0]), kinv(mult(ax[k][1], ax[k][1])))[1] != 0 for k in AXC))
+# ---- middle cones ----
+def rank3(k):
+    rows = []
+    for a in range(3):
+        for e in (0, 1): rows.append([cross3(A, G)[a][e] for G in CONES[k]])
+    return 3 - len(nullspace(rows, 3))
+print('corners independent over Q modulo the axis (rank of t -> A x (t1 C + t2 P + t3 Q)): rank 3 in %d of the 48 middle cones ; control: rank 3 in %d of the 12 axis cones' % (sum(rank3(j) == 3 for j in MID), sum(rank3(k) == 3 for k in AXC)))
+walls = {frozenset(c) for j in MID for c in itertools.combinations(CONES[j], 2)}; axw = {frozenset(c) for k in AXC for c in itertools.combinations(CONES[k], 2)}
+corners = {G for j in MID for G in CONES[j]}; axc = {G for k in AXC for G in CONES[k]}
+print('walls of the middle cones: %d, of them not walls of an axis cone: %d ; corner rays of the middle cones: %d, of them in no axis cone: %d' % (len(walls), len(walls - axw), len(corners), len(corners - axc)))
+inm = lambda X, n: vdot(X, n) == Z0
+print('walls outside the axis cones in a mirror plane: %d ; corner rays outside the axis cones in a mirror plane: %d' % (sum(any(all(inm(G, n) for G in w) for n in NM) for w in walls - axw), sum(any(inm(G, n) for n in NM) for G in corners - axc)))
+def table(normals):
+    tab = collections.Counter(); per = collections.defaultdict(lambda: [set(), 0, set()])
+    for j in MID:
+        for pi, n in enumerate(normals):
+            f = [vdot(G, n) for G in CONES[j]]; ns = nullspace([[f[r][0] for r in range(3)], [f[r][1] for r in range(3)]], 3); assert len(ns) in (1, 2)
+            if len(ns) == 2:
+                ln = nullspace(ns, 3)[0]; ln = iprim(ln); ln = ln if next(x for x in ln if x) > 0 else tuple(-x for x in ln)
+                if sum(1 for x in ln if x) == 1:
+                    what = 'a wall'; w = frozenset(CONES[j][a] for a in range(3) if ln[a] == 0)
+                    if w not in axw:
+                        per[pi][0].add(w)
+                        for a in range(3):
+                            if ln[a] == 0 and CONES[j][a] not in axc: per[pi][2].add(dgeo.ray3(j, tuple(int(b == a) for b in range(3))))
+                elif min(ln) < 0 < max(ln):
+                    what = 'the line %s = 0 through the triangle' % (ln,); per[pi][1] += 1
+                    for u in [x for x in ([0, ln[2], -ln[1]], [ln[2], 0, -ln[0]], [ln[1], -ln[0], 0]) if min(x) * max(x) >= 0 and any(x)]:      # the two ends of the segment
+                        u = iprim([abs(x) for x in u])
+                        if sum(1 for x in u if x) == 2 or CONES[j][u.index(1)] not in axc: per[pi][2].add(dgeo.ray3(j, u))
+                else: what = 'a line that meets the closed cone in at most a corner'
+            else:
+                t = iprim(ns[0]); t = t if max(t) > 0 else tuple(-x for x in t); z = sum(1 for x in t if x == 0)
+                what = 'one ray outside the closed cone' if min(t) < 0 else ['one ray inside the cone', 'one ray on a wall', 'one ray: a corner'][z]
+                if min(t) >= 0 and z == 2 and CONES[j][t.index(1)] not in axc: per[pi][2].add(dgeo.ray3(j, t))
+            tab[(TYPE[j], what)] += 1
+    return tab, per
+tab, per = table(NM)
+EXP = {(1, 'one ray outside the closed cone'): 6, (1, 'one ray: a corner'): 12, (2, 'one ray outside the closed cone'): 6, (2, 'the line (0, 1, -1) = 0 through the triangle'): 3, (3, 'a wall'): 6, (3, 'one ray outside the closed cone'): 12,
+       (4, 'one ray outside the closed cone'): 12, (4, 'one ray: a corner'): 6, (5, 'one ray outside the closed cone'): 6, (5, 'the line (0, 1, -1) = 0 through the triangle'): 3, (6, 'one ray outside the closed cone'): 6,
+       (6, 'the line (0, 1, -1) = 0 through the triangle'): 3, (7, 'one ray outside the closed cone'): 12, (7, 'one ray: a corner'): 6, (8, 'a wall'): 6, (8, 'one ray outside the closed cone'): 12, (9, 'one ray outside the closed cone'): 6,
+       (9, 'the line (0, 1, -1) = 0 through the triangle'): 3, (10, 'one ray outside the closed cone'): 6, (10, 'one ray: a corner'): 12}
+print('(middle cone, mirror plane): %d positions ; what the plane holds of the closed cone, by cone type:' % sum(tab.values()))
+for k, v in sorted(tab.items()): print('       ', k, v)
+print('    equal to the table of round 16: %s' % (dict(tab) == EXP))
+print('    per mirror plane (walls outside the axis cones, segments through a cone, single rays = corner rays outside the axis cones and ends of the segments on walls): %s' % [(len(p[0]), p[1], len(p[2])) for p in (per[0], per[1], per[2])])
+X = next(v for v in dgeo.V if not on_axis(v) and all(vdot(v, n) != Z0 for n in NM)); tab2, per2 = table([cross3(A, X)])
+print('control (a plane through the axis and a corner outside the mirror planes, 48 positions): %s' % sorted(collections.Counter(k[1] for k in tab2.elements()).items()))
+```
+
+#### r17k1.py
+
+```python
+import sys, time
+QA, QB = int(sys.argv[1]), int(sys.argv[2])
+src = open('r15b.py').read(); src = src[:src.index("if __name__ == '__main__':")]
+sys.argv = [sys.argv[0], '0', '1']
+exec(src)
+PA, PB = QA, QB
+T0 = time.time(); eps = Fr(1, 10 ** 8); bad = []; nf = 0; nonlin = 0; drop = 0
+pairs = [(j, i) for j in MID for i in MID if i != j][PA:PB]
+for j, i in pairs:
+    G, m = forms(j, i); fs = factors(curve_polys(G, m)); cf = [ycoef(f) for f in fs]; crit = []
+    for c in cf:
+        crit.append(c[-1])
+        if len(c) == 1: continue
+        if len(c) == 3: crit.append(c[1] ** 2 - 4 * c[2] * c[0])
+    for a, b in itertools.combinations([c for c in cf if len(c) > 1], 2): crit.append(res(a, b))
+    irr = set()
+    for c in crit:
+        c = sp.expand(c)
+        if c.is_number: continue
+        for f, e in sp.factor_list(c, X)[1]: irr.add(sp.Poly(f, X).primitive()[1].as_expr())
+    for f in irr:
+        nf += 1; P = sp.Poly(f, X); enc = enclosures(f, eps)
+        kept = [z for z in enc if z[0] > 0 and z[1] < 1]
+        strad = [z for z in enc if (z[1] > 0 and z[0] < 1) and not (z[0] > 0 and z[1] < 1)]
+        if P.degree() == 1:
+            r = -P.all_coeffs()[1] / P.all_coeffs()[0]; true = 1 if 0 < r < 1 else 0
+        else:
+            nonlin += 1; true = P.count_roots(0, 1)
+            if P.eval(0) == 0 or P.eval(1) == 0: bad.append((j, i, str(f), 'root at end'))
+        drop += len(strad)
+        if true != len(kept): bad.append((j, i, str(f), true, len(kept), [(float(a), float(b)) for a, b in enc]))
+print('pairs %d..%d: irreducible critical factors %d (nonlinear %d); enclosures touching 0 or 1 dropped %d; factors where roots in (0,1) != kept enclosures: %d ; time %.0f s' % (PA, PB, nf, nonlin, drop, len(bad), time.time() - T0))
+for b in bad[:10]: print('  ', b)
+```
+
+#### r17k2.py
+
+```python
+import dgeo, random, math
+from fractions import Fraction as Fr
+from dgeo import TYPE, AXIS, zof, dkey, prim
+random.seed(7)
+MID = [c for c in range(60) if not AXIS[c]]
+Ms = [((3,0,10),(0,3,-3),(0,3,-2)), ((3,10,0),(0,-3,3),(0,-2,3))]
+def ap(M, t): return tuple(sum(M[r][k]*t[k] for k in range(3)) for r in range(3))
+def key(j, t): return dkey(*zof(j, t))
+good = {}
+for j in MID:
+    for i in MID:
+        if i == j or (TYPE[j], TYPE[i]) != (2, 8): continue
+        for mi, M in enumerate(Ms):
+            ok = tot = 0
+            for _ in range(300):
+                t = prim(tuple(random.randint(1, 400) for _ in range(3))); u = ap(M, t)
+                if min(u) <= 0: continue
+                tot += 1; ok += key(j, t) == key(i, prim(u))
+            if tot and ok == tot: good[(j, i)] = (TYPE[j], TYPE[i], mi, tot)
+print('ordered pairs of types (2, 8) where t and M t have the same class key at all random t with M t > 0:', len(good))
+print(sorted(good.items())[:12])
+# the construction of Theorem 15.6 for one pair with variant 0 (window b > c)
+(j, i), (tj, ti, mi, _) = [(k, v) for k, v in sorted(good.items()) if v[2] == 0][0]
+M = Ms[0]; res = []
+for S, Sp in ((101, 403), (200, 901), (997, 4001), (1000, 5501), (503, 1763), (64, 347)):
+    assert math.gcd(S, Sp) == 1 and Sp % 3 != 0
+    R = Sp - 3 * S; cnt = 0; allc = 0
+    for c in range(1, S):
+        if (R - 2 * c) % 3: continue
+        b = (R - 2 * c) // 3; a = S - b - c
+        if not (b > c and a >= 1): continue
+        t = (a, b, c); u = ap(M, t)
+        assert math.gcd(math.gcd(a, b), c) == 1 and sum(u) == Sp and math.gcd(math.gcd(u[0], u[1]), u[2]) == 1 and min(u) > 0
+        assert key(j, t) == key(i, u); cnt += 1
+    res.append((S, Sp, cnt, str(Fr(S, 40) - 2)))
+print('pair', (j, i), 'types', (tj, ti), ': (S, S\', triples of the construction, all verified links, bound S/40 - 2):', res)
+```
+
+#### r17k3.py
+
+```python
+import sys, io, contextlib, time
+se = open('r15e.py').read(); sys.argv = [sys.argv[0], '0', '0']
+with contextlib.redirect_stdout(io.StringIO()): exec(se[:se.index("for j in MID:\n    for i in MID:\n        if i == j: continue\n        G, m = forms(j, i)\n        for w in range(3):")])
+T0 = time.time(); npos = 0; small = 0; unexplained = []; hits = 0
+def res2(a, b):   # resultant of c0 + c1 x + c2 x^2 (as polynomials of formal degree 2); zero iff common root (or both degree < 2)
+    a0, a1, a2 = a; b0, b1, b2 = b
+    return (a2 * b0 - a0 * b2) ** 2 - (a2 * b1 - a1 * b2) * (a1 * b0 - a0 * b1)
+for j in MID:
+    for i in MID:
+        if i == j: continue
+        G, m = forms(j, i)
+        for w in range(3):
+            o = [a for a in range(3) if a != w]
+            def pt(x):
+                u = [Fr(0)] * 3; u[o[0]] = x; u[o[1]] = 1 - x; return tuple(u)
+            def nm(x):
+                u = pt(x); a = sum(m[r][0] * u[r] for r in range(3)); b = sum(m[r][1] * u[r] for r in range(3)); return a * a + a * b - b * b
+            qs = [quad(lambda x: bil(G[k], pt(x), pt(x))) for k in range(3)] + [quad(nm)]
+            if all(q == (0, 0, 0) for q in qs[:3]): continue
+            npos += 1; enc = []
+            for qi, q in enumerate(qs):
+                for e in kroot_enc(*q): enc.append((e, qi))
+            enc = sorted(e for e in enc if e[0][1] > 0 and e[0][0] < 1)
+            ends = [((Fr(0), Fr(0)), 'edge0')] + enc + [((Fr(1), Fr(1)), 'edge1')]
+            for a in range(len(ends) - 1):
+                (e1, q1), (e2, q2) = ends[a], ends[a + 1]
+                lo, hi = max(e1[1], Fr(0)), min(e2[0], Fr(1))
+                if hi - lo > Fr(1, 10 ** 30): continue
+                small += 1
+                # the skipped gap must be empty: the two roots are equal (or the root is the end 0 or 1 exactly)
+                ok = False
+                if isinstance(q1, int) and isinstance(q2, int):
+                    A, B = qs[q1], qs[q2]
+                    if q1 == q2: ok = (A[1] * A[1] - 4 * A[2] * A[0] == 0) or e1 == e2
+                    else:
+                        # common root: gcd of the two polynomials has a root; test by resultant, and for degenerate degrees by direct value
+                        if A[2] != 0 and B[2] != 0: ok = res2(A, B) == 0
+                        elif A[2] == 0 and A[1] != 0: r = -A[0] / A[1]; ok = B[0] + B[1] * r + B[2] * r * r == 0
+                        elif B[2] == 0 and B[1] != 0: r = -B[0] / B[1]; ok = A[0] + A[1] * r + A[2] * r * r == 0
+                else:
+                    q = qs[q1] if isinstance(q1, int) else qs[q2]; x0 = Fr(0) if 'edge0' in (q1, q2) else Fr(1)
+                    ok = q[0] + q[1] * x0 + q[2] * x0 * x0 == 0
+                if not ok: unexplained.append((j, i, w, q1, q2, float(e1[0]), float(e2[1])))
+print('wall positions tested: %d ; gaps skipped as shorter than 1e-30: %d ; of them not explained by an exact common root (or a root exactly at an end): %d ; time %.0f s' % (npos, small, len(unexplained), time.time() - T0))
+for u in unexplained[:8]: print('  ', u)
+```
+
+#### r15b.py
+
+```python
+# Round 15 (b): exact decision of every window by a cylindrical decomposition of the triangle of cone j.
+# Chart: t = (x, y, 1 - x - y), open triangle x, y, 1-x-y > 0.  Curves: the three edges, the three conics Q_k = 0 (entries of T_i), the line pair N = M M* = 0.
+# The window is the open set  Q_k * sj * M < 0 (k = 1, 2, 3).  All signs are constant on each cell of the arrangement of the curves; over an interval of x free of
+# critical values (roots of leading coefficients, discriminants and pairwise resultants of the irreducible factors) the cells are bands between root branches.
+# One rational point per band is tested exactly.  Usage: r15b.py FIRST LAST  (pairs in the fixed order of MID x MID)
+import sys, json, math, random, collections, itertools, io, contextlib, time
+from fractions import Fraction as Fr
+PA, PB = int(sys.argv[1]), int(sys.argv[2]); sb = open('r15a.py').read(); sys.argv = [sys.argv[0], '1']
+with contextlib.redirect_stdout(io.StringIO()): exec(sb[sb.index('import sys'):sb.index('# control: the window test')].replace('DEPTH = int(sys.argv[1]); ', ''))
+import sympy as sp
+X, Y = sp.symbols('x y'); T0 = time.time(); NR = 80; random.seed(15)
+def curve_polys(G, m):
+    t = (X, Y, 1 - X - Y); out = [X, Y, 1 - X - Y]
+    for k in range(3): out.append(sp.expand(sum(sp.Rational(G[k][a][b].numerator, G[k][a][b].denominator) * t[a] * t[b] for a in range(3) for b in range(3))))
+    P = sum(sp.Rational(m[a][0].numerator, m[a][0].denominator) * t[a] for a in range(3)); Q = sum(sp.Rational(m[a][1].numerator, m[a][1].denominator) * t[a] for a in range(3))
+    out.append(sp.expand(P * P + P * Q - Q * Q)); return out
+def factors(polys):
+    S = set()
+    for p in polys:
+        if p == 0: raise ValueError('a curve vanishes identically')
+        for f, e in sp.factor_list(p, X, Y)[1]: S.add(sp.Poly(f, X, Y).primitive()[1].as_expr())
+    return sorted(S, key=str)
+def ycoef(f): 
+    p = sp.Poly(f, Y); c = p.all_coeffs()[::-1]; return [sp.expand(z) for z in c]      # c[0] + c[1] y + c[2] y^2
+def res(a, b):
+    if len(a) < len(b): a, b = b, a
+    if len(a) == 3 and len(b) == 3: return (a[2] * b[0] - a[0] * b[2]) ** 2 - (a[2] * b[1] - a[1] * b[2]) * (a[1] * b[0] - a[0] * b[1])
+    if len(a) == 3 and len(b) == 2: return a[2] * b[0] ** 2 - a[1] * b[0] * b[1] + a[0] * b[1] ** 2
+    return a[1] * b[0] - a[0] * b[1]
+ROOTS = {}; CTL = [0, 0, 0]
+def enclosures(f, eps):       # disjoint rational enclosures of the real roots of an irreducible f in x
+    key = (f, eps)
+    if key not in ROOTS: ROOTS[key] = [(Fr(int(a.p), int(a.q)), Fr(int(b.p), int(b.q))) for (a, b), mlt in sp.Poly(f, X).intervals(eps=sp.Rational(eps.numerator, eps.denominator))]
+    return ROOTS[key]
+def xsamples(crit):
+    irr = set()
+    for c in crit:
+        c = sp.expand(c)
+        if c == 0: raise ValueError('critical polynomial vanishes identically')
+        if c.is_number: continue
+        for f, e in sp.factor_list(c, X)[1]: irr.add(sp.Poly(f, X).primitive()[1].as_expr())
+    eps = Fr(1, 10 ** 8)
+    while True:
+        iv = sorted((a, b) for f in irr for a, b in enclosures(f, eps) if b > 0 and a < 1)
+        if all(iv[k][1] < iv[k + 1][0] for k in range(len(iv) - 1)): break
+        eps = eps / 10 ** 8
+        if eps < Fr(1, 10 ** 60): raise ValueError('critical values not separated')
+    for f in irr:                 # completeness control (round 17): the enclosures kept are all the roots in (0, 1), counted exactly (Sturm), and none touches 0 or 1
+        P = sp.Poly(f, X); en = enclosures(f, eps); kept = sum(1 for a, b in en if a > 0 and b < 1)
+        CTL[0] += 1; CTL[1] += sum(1 for a, b in en if b > 0 and a < 1 and not (a > 0 and b < 1)); CTL[2] += kept != P.count_roots(0, 1) - (P.eval(0) == 0) - (P.eval(1) == 0)
+    iv = [z for z in iv if z[0] > 0 and z[1] < 1] ; pts = [Fr(0)] ; ends = [(Fr(0), Fr(0))] + iv + [(Fr(1), Fr(1))]
+    return [(ends[k][1] + ends[k + 1][0]) / 2 for k in range(len(ends) - 1)], len(irr)
+def isqrt_enc(D, sc):         # rational enclosure of sqrt(D), D > 0 rational
+    n = D.numerator * D.denominator * sc * sc; r = math.isqrt(n); return Fr(r, D.denominator * sc), Fr(r + 1, D.denominator * sc)
+def ysamples(cf, x0):
+    sc = 10 ** 30
+    while True:
+        enc = []
+        for c in cf:
+            v = [Fr(int(sp.Rational(z.subs(X, sp.Rational(x0.numerator, x0.denominator))).p), int(sp.Rational(z.subs(X, sp.Rational(x0.numerator, x0.denominator))).q)) for z in c]
+            while len(v) > 1 and v[-1] == 0: v.pop()
+            if len(v) == 1:
+                if v[0] == 0: raise ValueError('curve contains the sample line')
+                continue
+            if len(v) == 2: r = -v[0] / v[1]; enc.append((r, r)); continue
+            D = v[1] * v[1] - 4 * v[2] * v[0]
+            if D < 0: continue
+            if D == 0: raise ValueError('double root on a sample line')
+            lo, hi = isqrt_enc(D, sc)
+            for sg in (1, -1):
+                e = sorted([(-v[1] + sg * lo) / (2 * v[2]), (-v[1] + sg * hi) / (2 * v[2])]); enc.append((e[0], e[1]))
+        enc.sort()
+        if all(enc[k][1] < enc[k + 1][0] for k in range(len(enc) - 1)): break
+        sc *= 10 ** 30
+        if sc > 10 ** 200: raise ValueError('roots on a sample line not separated')
+    top = 1 - x0; enc = [(Fr(0), Fr(0))] + [e for e in enc if e[0] > 0 and e[1] < top] + [(top, top)]
+    return [(enc[k][1] + enc[k + 1][0]) / 2 for k in range(len(enc) - 1)]
+def window(j, i):
+    G, m = forms(j, i); fs = factors(curve_polys(G, m)); cf = [ycoef(f) for f in fs]; crit = []
+    for c in cf:
+        crit.append(c[-1])
+        if len(c) == 1: continue
+        if len(c) == 3: crit.append(c[1] ** 2 - 4 * c[2] * c[0])
+    for a, b in itertools.combinations([c for c in cf if len(c) > 1], 2): crit.append(res(a, b))
+    xs, nirr = xsamples(crit); cells = 0; hit = None; seen = set()
+    def sv(u): return tuple([1 if bil(G[k], u, u) > 0 else -1 if bil(G[k], u, u) < 0 else 0 for k in range(3)] + [mval(m, u)])
+    for x0 in xs:
+        for y0 in ysamples(cf, x0):
+            cells += 1; u = (x0, y0, 1 - x0 - y0); assert min(u) > 0; s = sv(u); assert 0 not in s; seen.add(s)
+            if inside(G, m, SJ[j], u):
+                if hit is None: hit = u
+    miss = 0                       # control of completeness: the sign vector of every random point of the triangle must be the sign vector of a tested band
+    for _ in range(NR):
+        a, b, c = (Fr(random.randint(1, 10 ** 6)) for _ in range(3)); u = (a / (a + b + c), b / (a + b + c), c / (a + b + c)); s = sv(u)
+        miss += (0 not in s) and (s not in seen)
+        assert not (hit is None and inside(G, m, SJ[j], u))
+    return hit, cells, len(xs), len(fs), miss, len(seen)
+if __name__ == '__main__':
+    pairs = [(j, i) for j in MID for i in MID if i != j][PA:PB]; out = []
+    for j, i in pairs:
+        hit, cells, nx, nf, miss, nsv = window(j, i); kd = kindof.get((j, i), 'not carrying'); dp = 'same special class' if kdet(j, i) == K0 else 'independent'
+        out.append([j, i, TYPE[j], TYPE[i], dp, kd, None if hit is None else [str(z) for z in hit], cells, nx, nf, miss, nsv])
+    json.dump(out, open('r15b_%d_%d.json' % (PA, PB), "w"))
+    c = collections.Counter((o[4], o[5] if o[5] == 'not carrying' else 'carrying', 'nonempty' if o[6] else 'empty') for o in out)
+    print('pairs %d..%d: %s ; bands tested %d ; sign vectors of random points not met by a band: %d of %d points ; largest numbers of (x intervals, factors, bands, sign vectors) %s ; time %.0f s ; completeness control: irreducible critical factors %d, enclosures touching 0 or 1: %d, factors whose kept enclosures differ from the exact number of roots in (0, 1): %d' % (PA, PB, dict(c), sum(o[7] for o in out), sum(o[10] for o in out), NR * len(out), (max(o[8] for o in out), max(o[9] for o in out), max(o[7] for o in out), max(o[11] for o in out)), time.time() - T0, CTL[0], CTL[1], CTL[2]))
+    for o in out:
+        if (o[6] is not None) != (o[5] != 'not carrying'): print('   AGAINST THE SEARCH:', o[:7])
+```
+
+#### r15e.py
+
+```python
+# Round 15 (e): one-parameter families. (1) every wall of every middle cone against every other middle cone: exact window on the wall, degree and level form
+# of the partner map; (2) every middle cone against every axis cone: the conic Q = 0 of round 11, its rational lines inside the triangle, and whether such a
+# line meets a window of a linear pair.  Exact rationals.  Usage: r15e.py
+import sys, json, math, random, collections, itertools, io, contextlib
+from fractions import Fraction as Fr
+sd = open('r15d.py').read(); sys.argv = [sys.argv[0], '0', '0']
+with contextlib.redirect_stdout(io.StringIO()): exec(sd[:sd.index("# contents of M t")])
+P_, Q_ = sp.symbols('p q'); wl = collections.Counter(); ex = {}; part = collections.defaultdict(list); axw = collections.Counter()
+for (j, i) in same: part[j].append(i)
+AXC = [c for c in range(60) if AXIS[c]]
+def axis_wall(j, w):                # the wall of cone j with zero entry w is a wall of an axis cone (its two corners are corners of one axis cone, as points of the plane)
+    cs = [tuple(tuple(Fr(c) for c in comp) for comp in ZC[j][a]) for a in range(3) if a != w]
+    return any(all(c in [tuple(tuple(Fr(x) for x in comp) for comp in ZC[k][a]) for a in range(3)] for c in cs) for k in AXC)
+def kroot_enc(c0, c1, c2):          # rational enclosures of the real roots of c0 + c1 x + c2 x^2
+    if c2 == 0: return [] if c1 == 0 else [(-c0 / c1, -c0 / c1)]
+    D = c1 * c1 - 4 * c2 * c0
+    if D < 0: return []
+    if D == 0: return [(-c1 / (2 * c2), -c1 / (2 * c2))]
+    lo, hi = isqrt_enc(D, 10 ** 40); return [tuple(sorted([(-c1 + sg * lo) / (2 * c2), (-c1 + sg * hi) / (2 * c2)])) for sg in (1, -1)]
+def gapcontrol(qs):                # completeness control (round 17): a gap between root enclosures skipped as shorter than 1e-30 must be an exact coincidence of two
+    enc = []                       # roots (zero resultant, or a double root), or a root exactly at an end of the wall. Returns (gaps skipped, gaps not explained).
+    for qi, q in enumerate(qs):
+        for e in kroot_enc(*q): enc.append((e, qi))
+    ends = [((Fr(0), Fr(0)), 'end0')] + sorted(e for e in enc if e[0][1] > 0 and e[0][0] < 1) + [((Fr(1), Fr(1)), 'end1')]; small = bad = 0
+    for a in range(len(ends) - 1):
+        (e1, q1), (e2, q2) = ends[a], ends[a + 1]
+        if min(e2[0], Fr(1)) - max(e1[1], Fr(0)) > Fr(1, 10 ** 30): continue
+        small += 1; ok = False
+        if isinstance(q1, int) and isinstance(q2, int):
+            A, B = qs[q1], qs[q2]
+            if q1 == q2: ok = A[1] * A[1] - 4 * A[2] * A[0] == 0 or e1 == e2
+            elif A[2] != 0 and B[2] != 0: ok = (A[2] * B[0] - A[0] * B[2]) ** 2 - (A[2] * B[1] - A[1] * B[2]) * (A[1] * B[0] - A[0] * B[1]) == 0
+            elif A[2] == 0 and A[1] != 0: r = -A[0] / A[1]; ok = B[0] + B[1] * r + B[2] * r * r == 0
+            elif B[2] == 0 and B[1] != 0: r = -B[0] / B[1]; ok = A[0] + A[1] * r + A[2] * r * r == 0
+        else:
+            q = qs[q1] if isinstance(q1, int) else qs[q2]; x0 = Fr(0) if 'end0' in (q1, q2) else Fr(1); ok = q[0] + q[1] * x0 + q[2] * x0 * x0 == 0
+        bad += not ok
+    return small, bad
+GAP = [0, 0, 0]
+def quad(f):                        # coefficients of the quadratic x -> f(x) from three values
+    f0, fh, f1 = f(Fr(0)), f(Fr(1, 2)), f(Fr(1)); c2 = 2 * f0 - 4 * fh + 2 * f1; c1 = f1 - f0 - c2; return f0, c1, c2
+for j in MID:
+    for i in MID:
+        if i == j: continue
+        G, m = forms(j, i)
+        for w in range(3):
+            o = [a for a in range(3) if a != w]
+            def pt(x):
+                u = [Fr(0)] * 3; u[o[0]] = x; u[o[1]] = 1 - x; return tuple(u)
+            tp = [0, 0, 0]; tp[o[0]] = P_; tp[o[1]] = Q_
+            F = [sp.expand(sum(sp.Rational(G[k][a][b].numerator, G[k][a][b].denominator) * tp[a] * tp[b] for a in range(3) for b in range(3))) for k in range(3)]
+            if all(f == 0 for f in F): wl[('all three forms vanish on the wall', '-', '-')] += 1; continue
+            g = reduce(sp.gcd, F); red = [sp.cancel(f / g) for f in F]; deg = max(sp.Poly(r, P_, Q_).total_degree() for r in red if r != 0); lev = sp.expand(sum(red))
+            prop = sp.simplify(sp.cancel(lev / (P_ + Q_) ** deg)).is_number if deg > 0 else True
+            enc = []
+            for k in range(3): enc += kroot_enc(*quad(lambda x: bil(G[k], pt(x), pt(x))))
+            def nm(x):
+                u = pt(x); a = sum(m[r][0] * u[r] for r in range(3)); b = sum(m[r][1] * u[r] for r in range(3)); return a * a + a * b - b * b
+            enc += kroot_enc(*quad(nm)); enc = sorted(e for e in enc if e[1] > 0 and e[0] < 1); pts = [Fr(0)]
+            gs, gb = gapcontrol([quad(lambda x: bil(G[k], pt(x), pt(x))) for k in range(3)] + [quad(nm)]); GAP[0] += 1; GAP[1] += gs; GAP[2] += gb
+            for e in enc: pts += [max(e[0], Fr(0)), min(e[1], Fr(1))]
+            pts.append(Fr(1)); hit = None
+            for a in range(0, len(pts), 2):
+                if pts[a + 1] - pts[a] > Fr(1, 10 ** 30):
+                    x = (pts[a] + pts[a + 1]) / 2
+                    if inside(G, m, SJ[j], pt(x)): hit = x
+            key = ('window on the wall' if hit is not None else 'empty', 'degree %d' % deg, 'level form proportional to (p+q)^deg' if prop else 'level form not a power of p+q')
+            wl[key] += 1
+            if hit is not None: axw[('wall of an axis cone' if axis_wall(j, w) else 'other wall', key[1], key[2])] += 1
+            if hit is not None: ex.setdefault((TYPE[j], w, TYPE[i], deg, prop), (j, i, [str(r) for r in red]))
+print('(1) positions (middle cone j, wall of j, middle cone i != j): %d' % sum(wl.values()))
+for k, v in sorted(wl.items()): print('   ', k, v)
+print('    completeness control: positions decided %d ; gaps skipped as shorter than 1e-30: %d ; of them not an exact common root or a root exactly at an end: %d' % tuple(GAP))
+print('    positions with a window, by kind of wall:', sorted(axw.items()))
+print('    positions with a window, by (type j, zero entry, type i, degree, proportional): one example each (cone j, cone i, reduced forms)')
+for k, v in sorted(ex.items()): print('      ', k, v)
+# ---------- (2) axis conics ----------
+s11 = open('r11e.py').read(); ns = {}
+exec(s11[s11.index('def km'):s11.index('LMAX = int')].replace('def forms(j, k)', 'def uvforms(j, k)'), globals())
+a_, b_, c_ = sp.symbols('a b c'); axes = [c for c in range(60) if AXIS[c]]; cq = collections.Counter(); fam = []
+def kval(F, u): return (sum(F[r][0] * u[r] for r in range(3)), sum(F[r][1] * u[r] for r in range(3)))
+def kless(x, y): return kpos(ksub(y, x))
+for j in MID:
+    for k in axes:
+        U, V = uvforms(j, k); s = [a_, b_, c_]
+        u0, u1, v0, v1 = [sum(sp.Rational(F[r][e].numerator, F[r][e].denominator) * s[r] for r in range(3)) for F, e in ((U, 0), (U, 1), (V, 0), (V, 1))]
+        Q = sp.expand(u0 * v1 - u1 * v0)
+        if Q == 0: cq[(TYPE[j], 'Q vanishes identically')] += 1; continue
+        H = sp.hessian(Q, s); fl = sp.factor_list(Q, *s)[1]; lines = [f for f, e in fl if sp.Poly(f, *s).total_degree() == 1]
+        if H.det() != 0: cq[(TYPE[j], 'proper conic')] += 1; continue
+        cq[(TYPE[j], 'degenerate, %d rational line(s)' % len(lines))] += 1
+        for L in lines:
+            co = [Fr(int(sp.Rational(sp.Poly(L, *s).coeff_monomial(v)).p), int(sp.Rational(sp.Poly(L, *s).coeff_monomial(v)).q)) for v in s]
+            if sum(1 for x in co if x != 0) == 1: continue                      # the line is a wall
+            ends = []
+            for w in range(3):
+                o = [a for a in range(3) if a != w]; d = co[o[1]] - co[o[0]]
+                if d == 0: continue
+                x = co[o[1]] / d; u = [Fr(0)] * 3; u[o[0]] = x; u[o[1]] = 1 - x
+                if 0 <= x <= 1 and tuple(u) not in ends: ends.append(tuple(u))
+            if len(ends) < 2: continue
+            E0, E1 = ends[0], ends[1]; lo, hi = (Fr(0), Fr(0)), (Fr(1), Fr(0)); ok = True     # parameter tau in (0, 1) along the segment; bounds in K
+            def cut(f0, f1):                                                          # keep tau with f0 + tau (f1 - f0) > 0 ; f0, f1 in K
+                global lo, hi, ok
+                d = ksub(f1, f0)
+                if d == (0, 0): ok = ok and kpos(f0); return
+                r = km(ksub((Fr(0), Fr(0)), f0), kinv(d))
+                if kpos(d): lo = r if kless(lo, r) else lo
+                else: hi = r if kless(r, hi) else hi
+            cut(kval(U, E0), kval(U, E1)); cut(kval(V, E0), kval(V, E1)); line_ok = ok and kless(lo, hi)
+            if not line_ok: continue
+            meets = []
+            for i in part.get(j, []):
+                lo2, hi2, ok2 = lo, hi, True; M = info[(j, i)][0]
+                for row in M:
+                    f0 = (sum(row[r] * E0[r] for r in range(3)), Fr(0)); f1 = (sum(row[r] * E1[r] for r in range(3)), Fr(0)); d = ksub(f1, f0)
+                    if d == (0, 0): ok2 = ok2 and kpos(f0); continue
+                    r = km(ksub((Fr(0), Fr(0)), f0), kinv(d))
+                    if kpos(d): lo2 = r if kless(lo2, r) else lo2
+                    else: hi2 = r if kless(r, hi2) else hi2
+                if ok2 and kless(lo2, hi2): meets.append(TYPE[i])
+            fam.append((TYPE[j], TYPE[k], str(L), tuple(meets)))
+print('(2) positions (middle cone j, axis cone k): %d ; by (type j, kind of Q):' % sum(cq.values()))
+for k, v in sorted(cq.items()): print('   ', k, v)
+print('    rational lines of a degenerate Q that cross the open triangle with U, V > 0 on an open segment: %d ; by (type j, type of axis cone, line, types of linear partners whose window the segment meets):' % len(fam))
+for k, v in sorted(collections.Counter(fam).items()): print('      ', k, v)
+```
+
+#### r15f.py (the lines changed against the copy printed in round 15: - old, + new)
+
+```
+-cnt = collections.Counter(); exs = {}; shared = collections.Counter()
++cnt = collections.Counter(); exs = {}; shared = collections.Counter(); GAP = [0, 0, 0]
++            gs, gb = gapcontrol([quad(lambda x: bil(G[k], pt(x), pt(x))) for k in nzk] + [quad(nm)]); GAP[0] += 1; GAP[1] += gs; GAP[2] += gb
++print('completeness control: positions decided %d ; gaps skipped as shorter than 1e-30: %d ; of them not an exact common root or a root exactly at an end: %d' % tuple(GAP))
 ```
