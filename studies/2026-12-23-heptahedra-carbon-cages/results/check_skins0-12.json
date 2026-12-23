@@ -1,0 +1,523 @@
+{
+ "skins": [
+  {
+   "n": 0,
+   "ico": {
+    "members": 20,
+    "bonds": 30,
+    "net_vertices": 20,
+    "net_edges": 30,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 60,
+    "bonds": 90,
+    "net_vertices": 60,
+    "net_edges": 90,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "n": 1,
+   "ico": {
+    "members": 80,
+    "bonds": 120,
+    "net_vertices": 80,
+    "net_edges": 120,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 2,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 240,
+    "bonds": 360,
+    "net_vertices": 240,
+    "net_edges": 360,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 2,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 0.3
+  },
+  {
+   "n": 2,
+   "ico": {
+    "members": 180,
+    "bonds": 270,
+    "net_vertices": 180,
+    "net_edges": 270,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 3,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 540,
+    "bonds": 810,
+    "net_vertices": 540,
+    "net_edges": 810,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 3,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 0.6
+  },
+  {
+   "n": 3,
+   "ico": {
+    "members": 320,
+    "bonds": 480,
+    "net_vertices": 320,
+    "net_edges": 480,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 4,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 960,
+    "bonds": 1440,
+    "net_vertices": 960,
+    "net_edges": 1440,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 4,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 1.1
+  },
+  {
+   "n": 4,
+   "ico": {
+    "members": 500,
+    "bonds": 750,
+    "net_vertices": 500,
+    "net_edges": 750,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 5,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 1500,
+    "bonds": 2250,
+    "net_vertices": 1500,
+    "net_edges": 2250,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 5,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 1.8
+  },
+  {
+   "n": 5,
+   "ico": {
+    "members": 720,
+    "bonds": 1080,
+    "net_vertices": 720,
+    "net_edges": 1080,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 6,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 2160,
+    "bonds": 3240,
+    "net_vertices": 2160,
+    "net_edges": 3240,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 6,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 2.7
+  },
+  {
+   "n": 6,
+   "ico": {
+    "members": 980,
+    "bonds": 1470,
+    "net_vertices": 980,
+    "net_edges": 1470,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 7,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 2940,
+    "bonds": 4410,
+    "net_vertices": 2940,
+    "net_edges": 4410,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 7,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 3.6
+  },
+  {
+   "n": 7,
+   "ico": {
+    "members": 1280,
+    "bonds": 1920,
+    "net_vertices": 1280,
+    "net_edges": 1920,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 8,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 3840,
+    "bonds": 5760,
+    "net_vertices": 3840,
+    "net_edges": 5760,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 8,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 4.9
+  },
+  {
+   "n": 8,
+   "ico": {
+    "members": 1620,
+    "bonds": 2430,
+    "net_vertices": 1620,
+    "net_edges": 2430,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 9,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 4860,
+    "bonds": 7290,
+    "net_vertices": 4860,
+    "net_edges": 7290,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 9,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 6.4
+  },
+  {
+   "n": 9,
+   "ico": {
+    "members": 2000,
+    "bonds": 3000,
+    "net_vertices": 2000,
+    "net_edges": 3000,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 10,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 6000,
+    "bonds": 9000,
+    "net_vertices": 6000,
+    "net_edges": 9000,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 10,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 8.2
+  },
+  {
+   "n": 10,
+   "ico": {
+    "members": 2420,
+    "bonds": 3630,
+    "net_vertices": 2420,
+    "net_edges": 3630,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 11,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 7260,
+    "bonds": 10890,
+    "net_vertices": 7260,
+    "net_edges": 10890,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 11,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 10.1
+  },
+  {
+   "n": 11,
+   "ico": {
+    "members": 2880,
+    "bonds": 4320,
+    "net_vertices": 2880,
+    "net_edges": 4320,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 12,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 8640,
+    "bonds": 12960,
+    "net_vertices": 8640,
+    "net_edges": 12960,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 12,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 12.6
+  },
+  {
+   "n": 12,
+   "ico": {
+    "members": 3380,
+    "bonds": 5070,
+    "net_vertices": 3380,
+    "net_edges": 5070,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 13,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "dod": {
+    "members": 10140,
+    "bonds": 15210,
+    "net_vertices": 10140,
+    "net_edges": 15210,
+    "cubic": true,
+    "map": {
+     "ok": true
+    },
+    "vf2pp_isomorphic": true,
+    "wrong_map_fails": true,
+    "controls": {
+     "two_switch_invariant_differs": true,
+     "wall_reversed_wall_bonds": 13,
+     "wall_reversed_invariant_differs": true
+    }
+   },
+   "seconds": 15.0
+  }
+ ],
+ "controls": [
+  {
+   "build": "ico",
+   "skin": 6,
+   "wrong_class": [
+    5,
+    3
+   ],
+   "same_size": true,
+   "invariant_differs": true
+  },
+  {
+   "build": "dod",
+   "skin": 6,
+   "wrong_class": [
+    11,
+    2
+   ],
+   "same_size": true,
+   "invariant_differs": true
+  },
+  {
+   "build": "ico",
+   "skin": 12,
+   "wrong_class": [
+    8,
+    7
+   ],
+   "same_size": true,
+   "invariant_differs": true
+  },
+  {
+   "build": "dod",
+   "skin": 12,
+   "wrong_class": [
+    22,
+    1
+   ],
+   "same_size": true,
+   "invariant_differs": true
+  }
+ ],
+ "ALL_OK": true
+}
