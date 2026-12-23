@@ -5467,7 +5467,7 @@ Iq(n) per shell grows more slowly than n: block means of Iq(n)/n are 7.87, 5.61,
 
 - **Proved.** Theorem 11.1: 12·L(n) is a closed term of X(n) of order n. With round 3: X_lin(n) + 12·L(n) is closed.
 - **Exact on all terms, not proved.** E(n) = X(n) − X_lin(n) − 12·L(n) ≥ 0 and R(n) ≥ 0 (1..320); E(n) ≤ 2·T(n)² (1..320). The inequality E ≥ 0 is not automatic: a class of three or more rays is counted once too often by the links, and only the data show that the other kinds outweigh it.
-- **Conjecture (exact statement).** E(n) = O(n^ε) for every ε > 0; in particular a(n) = F(n) − X_lin(n) − 12·L(n) + O(n^ε). The data fit E ≈ T(n)² in size; a fixed constant is not supported (the block maxima of E/T² rise).
+- **Conjecture (exact statement; corrected in round 12: false as stated, the conic family S1 reaches order √n, and the statement the data support is Iq(n) = O(n^ε)).** E(n) = O(n^ε) for every ε > 0; in particular a(n) = F(n) − X_lin(n) − 12·L(n) + O(n^ε). The data fit E ≈ T(n)² in size; a fixed constant is not supported (the block maxima of E/T² rise).
 - **Obstacle to a proof of any bound below n^(3/2+ε) for E.** For the conic and wall kinds the content g is bounded and a bound O(n^ε) per family follows from the number of representations by a binary form, once each family is written out. For Iq it does not: the partner's level is |q(t)|/g(t) with t in a two-parameter family and g(t) unbounded (round 10: g = k·content(u(t)·π(t))), and a bound needs the number of t of level s whose two linear forms in ℤ[φ] share a divisor of norm about s²/s′, uniformly in s and s′. That counting lemma is the missing step.
 - **The impossibility step of round 9.** It needs Σ_{n ≤ N} X(n) in residue classes with error below N². The closed part X_lin + 12L has such mean values (divisor and totient sums). What is missing is exactly Σ_{n ≤ N} E(n) = o(N²). The data agree (the block means of E(n)/n fall: 11.51, 6.86, 5.16, 4.13 per block of 80 shells) and the conjecture above would give it, but it is not proved, so the impossibility theorem for the totient kind stays open with this one named lemma.
 
@@ -6021,5 +6021,484 @@ for k in ('X', 'X_lin', 'X_quad', 'Iq', 'W'):
     print('           max S/(n * tau-sum):', ['%.3f' % max(S[k][n] / (n * ts[n]) for n in range(a, a + 80)) for a in (1, 81, 161, 241)], '; min:', ['%.3f' % min(S[k][n] / (n * ts[n]) for n in range(a, a + 80)) for a in (1, 81, 161, 241)])
 print('   Iq / tau-product: max per block', ['%.3f' % max(S['Iq'][n] / tp[n] for n in range(a, a + 80)) for a in (1, 81, 161, 241)], '; Iq <= X_quad at every shell:', all(S['Iq'][n] <= S['X_quad'][n] for n in range(N + 1)))
 print('   exact on all 320 shells: X <= 66 n:', all(S['X'][n] <= 66 * n for n in range(1, N + 1)), '; for n >= 81: X <= 40 n:', all(S['X'][n] <= 40 * n for n in range(81, N + 1)), ', X >= 8 n:', all(S['X'][n] >= 8 * n for n in range(81, N + 1)), ', W >= 2 n:', all(S['W'][n] >= 2 * n for n in range(81, N + 1)), ', W <= 12 n:', all(S['W'][n] <= 12 * n for n in range(81, N + 1)))
+print('FINAL ok')
+```
+
+## Round 12: pyritohedra and Euclid's roofs (DICTO)
+
+Idea credits, all DICTO, 23 Dec 2026: (1) "any correlation between the RD and the D", the pyritohedron family (roof height h: 0 the cube, 1/φ the regular dodecahedron, 1 the rhombic dodecahedron); (2) "Euclid's roofs on the cube, could that offer a shortcut via the cube" (Euclid XIII.17; DICTO's pieces of this house are the Roofed Cube, the Hollow-Roof Cube and the Eave); (3) "the cubic gnomon sitting inside the dodecahedral gnomon: where do the numbers cross"; (4) "one cube below the dodecahedron number, one above; with enough numbers there should be a clear picture". With Claude (Anthropic).
+
+### Result
+
+- **(0) The remainder R of round 11 is written out and proved, family by family.** X(n) = X_lin(n) + 12·L(n) + 12·S(n) + 12·Q(n) + w(n) + Iq(n) − κ(n), with S = S1 + S4a + S4b (three conics against axis classes), Q = Q1 + Q2 + Q3 + Q4 (four wall families), w(n) = 12·[4 | n(n+1)]·[n ≥ 7], and κ(n) the over-count in classes of three or more rays. The families are **proved** (Theorems 12.1, 12.2); the identity is **exact on all terms** 1..320 with κ(n) = X_lin + 12L + 12S + 12Q + w + Iq − X between 0 and 66, and κ equals Σ over the classes of (pairs − (members − 1)) at every shell 1..130. Sums over 1..320: X 1,079,280 = X_lin 612,288 + 12L 193,200 + 12S 21,852 + 12Q 26,328 + w 1,896 + Iq 226,188 − κ 2,472. What is left open is Iq − κ: 18.5 % of X over shells 241..320.
+- **A correction to round 11.** The conjecture E(n) = O(n^ε) is false as stated: the conic family S1 has φ(w)/2 rays of level w², all counted at n = (w² − 3)/2 for odd w, so S1 reaches order √n on those shells (proved). Q, S4a, S4b are O(n^ε) (proved). The conjecture that the data support is now: Iq(n) = O(n^ε).
+- **(1), (2), (4) The pyritohedron family.** For every roof height h the same count is defined (60 cones, the same node triples, the corner axis (1, 1, 1)); the golden member reproduces a(n) at every shell 0..40, and the cube built the same way reproduces the study's cube terms and formula. **Proved:** a(n; h) ≤ G(n) = 12Ψ(n) + 6 + 216n² + 324n + 132 − 132·[3 | n] for every h, and a general h reaches G(n) at the shells 1..30, 32..35 and 39 (a rational member reaches it there): the general pyritohedron has no merge at all outside the axis cones. And **a(n) = G(n) − M(n) − X(n)** (M the mirror-plane count of round 1): exact on 1..40. So every merge in X, the golden maps, the planes L, the conics, the walls and Iq alike, exists only at h = 1/φ.
+- **The Fibonacci members do not bracket a(n) and do not reach it.** Each member F_k/F_{k+1} starts above a(n) and falls below it for good: the last shell with a(n; h_k) ≥ a(n) is 4, 8, 14, 32 for h = 1/2, 2/3, 3/5, 5/8; h = 1 (the rhombic dodecahedron) is below from the start; k ≥ 6 is above through shell 40. There is no alternation by the parity of k. For fixed n the members settle at G(n), not at a(n) (shell by shell from k = 2, 4, 4, 6, 7, 7, 8, 9, 9 for n = 0..8). One exact hit, a(31; 5/8) = a(31), is a crossing and not a law. So there is no formula route for a(n) through a Fibonacci pyritohedron; the reason is proved in section 3.
+- **(3) The cube inside the dodecahedron.** The angles common to the cube's whole shell and D's about the shared corner axis number 12, 18, 24, 24, 18, 24, 36, 36, 36, 36, 36, 18, 30, … (at most 72 up to shell 40): 33 % of the cube's angles at shell 0, 3.8 % at shell 5, 0.3 % at shell 40. The cube's share of D's angles is negligible; the totals do not cross and neither do the sets.
+- **(5) The roofs explain neither L(n) nor E.** Theorem 11.1's planes and all of E are merges that the general roof height does not have. The roof height enters only through the number field: a merge is a polynomial condition in h of degree at most 4, and X(n) counts the pairs of rays whose polynomial is divisible by h² + h − 1.
+
+### 1. The conics and the walls (question 0)
+
+Notation: D3(n) = divisors of n, n+1, n+2; D4(n) = divisors ≥ 2 of n, n+1, 2n+1, 2n+3; "t present" and "axis class (p : q) present" as in round 1 (the latter: p + q ≤ n + 1, or p + q odd and ≤ 2n + 3).
+
+**Theorem 12.1 (conics).** The rays inside a middle cone that share their angle with an axis class and do not lie on the planes of Theorem 11.1 lie on one conic in cones of types 1 and 10 and on two conics in cones of types 4 and 7 (12 cones for each conic). With x, y coprime positive integers:
+
+| family | conic | rays | level | axis class |
+|---|---|---|---|---|
+| S1 (type 1) | ab − 2ac + bc − 3c² = 0 | t = (y(y − x), x(x + 2y), xy), x < y | (x + y)² | (5x, y)/gcd(5, y) |
+| S4a (type 4) | 2ab − 3ac + 2b² − 3c² = 0 | t = (2x² − 3y², x(3y − 2x), y(3y − 2x))/g, √(3/2)·y < x < 3y/2, g \| 12 | xy/g | (5(3y − 2x), 4x − 3y) reduced |
+| S4b (type 4) | −ab + ac − 3b² + 2c² = 0 | t = (3x² − 2y², x(y − x), y(y − x)), x < y < √(3/2)·x | 2x² − y² | (4x − 3y, y − x) |
+
+(types 10 and 7: b and c exchanged). S1(n), S4a(n), S4b(n) = the number of these rays with t present and the axis class present; each adds 1 to X(n), and there are 12 cones for each family.
+
+Proof. The conics are the forms Q of round 11 (r11e.py). S1: the conic reads b(a + c) = c(2a + 3c); with c = x, a + c = y this gives t ∝ (y(y − x), x(x + 2y), xy), primitive for gcd(x, y) = 1 (a prime dividing xy and y(y − x) divides y, then x²), of level (x + y)²; on it (3b − 4c) : (2a + 5c) = x(3x + 2y) : y(2y + 3x), so p : q = 5x : y. S4a: 2b(a + b) = 3c(a + c) with b = x, c = y gives a = (2x² − 3y²)/(3y − 2x), positive in the stated sector; the content divides gcd(3y − 2x, 3y²) and so 12; the level is (2x² − 3y² + (x + y)(3y − 2x))/g = xy/g; before the content is taken out, 3b − 4c = (3x − 4y)(3y − 2x) and a − 5b + 5c = (3x − 4y)(4x − 3y), so p : q = 5(3y − 2x) : (4x − 3y) (for 3x = 4y the same value comes from the other pair of coordinates). S4b: a(c − b) = 3b² − 2c², content 1 (it divides gcd(x², y − x)), level 2x² − y², p : q = (4x − 3y) : (y − x). Each ray is outside the axis cones and its class holds an axis class, so it adds 1 to X (the counting rule of round 11). ∎
+
+Checked (r12v.py): the number of rays inside middle cones in classes with an axis class equals 12·(L + S1 + S4a + S4b) at every shell 1..130; without S4a the identity fails (control).
+
+Sizes. S4a: a level s has at most τ(12s) rays (x·y = gs). S4b: at most the number of solutions of 2x² − y² = s in a sector that holds no two associates, O(s^ε). S1: φ(w)/2 rays at level w². For w odd and n = (w² − 3)/2 the level w² = 2n + 3 is present (exactly one entry of t is odd) and every axis class is present (its level (4x + w)/gcd(5, y) is odd and at most 3w ≤ 2n + 3): S1(n) ≥ φ(w)/2. Computed: S1 = 5, 5, 6, 13, 11, 11 at n = 23, 59, 83, 143, 179, 263.
+
+**Theorem 12.2 (walls).** Besides the linear maps C, D, E of round 3, a ray on a wall outside the axis cones shares its angle with a ray inside a middle cone in exactly four families (and their mirror images), each in 6 + 6 positions. With (p, q) the reduced pair of the wall ray, m = p + q:
+
+| family | wall (cone type, zero entry) → cone type | t′·g | sector | contents g seen |
+|---|---|---|---|---|
+| Q1 | (1, first) → 4 | (5p(p − q), 4q(p − q), 3pq) | p > q | divisors of 60 |
+| Q2 | (1, first) → 10 | (5p·\|q − p\|, q·\|3q − p\|, 3q·\|q − p\|) | q > p or p > 3q | divisors of 30 |
+| Q3 | (3, second) → 10 | (p(p + 7q), q(p + 3q), 3q²) | all | 1, 3 |
+| Q4 | (4, first) → 1 | (5pq, q(p + 3q), 3q² − 2p²) | 3q² > 2p² | divisors of 30 |
+
+Q_k(n) = #{(p, q) : m ∈ D4(n), t′ present}; the wall links number 12·(C + D + E + Q1 + Q2 + Q3 + Q4). In divisor form: Q_k(n) = Σ_{d ∈ D4(n)} Σ_{d′} c_k(d, d′), d′ over the levels admitted for t′, where c_k(d, d′) is the number of p with (p, d − p) in the sector, gcd(p, d) = 1 and level(t′) = d′. For fixed d, d′ and g the level equation is −p² + 10dp − 4d² = g·d′ (Q1), d·(6d − 11p) = ±g·d′ (Q2, where the level is (6q − 5p)(p + q)), −p² − 4dp + 6d² = g·d′ (Q3), −2p² − 6dp + 6d² = g·d′ (Q4): at most two p each. Hence Q_k(n) ≤ 2·(number of contents)·|D4(n)|·(number of admitted d′) = O(n^ε).
+
+Proof. The forms are the Hermitian forms T_i(z_j(t)) of round 9 restricted to the wall (r12v.py computes them for all 6768 (cone, cone, wall) positions; 216 hold links). On a wall outside the axis cones each of them is one of the four maps above or one of C, D, E times a linear factor; the positions on walls of axis cones are the planes and conics already counted. The content is bounded because the three forms of a family have no common zero. Computed, not proved: that no further position holds links (a position was kept if it has a link with a wall ray of level at most 24; the check against the class count to shell 130 found nothing missing). ∎
+
+Checked (r12v.py, r12x.py): the links (wall ray, interior ray) by the forms equal the pairs (W, I) inside the classes of round 11 at every shell 1..130; the linear ones sum to 41,292 = 12·Σ(C + D + E); each Q_k by the explicit formula equals the count by the forms at every shell 1..130.
+
+**The over-count κ.** A class with k ≥ 3 members has k(k−1)/2 pairs and adds k − 1 to X. κ(n) = Σ (pairs − (members − 1)); 0 at 158 of the 320 shells, at most 66, block sums 408, 600, 780, 684. Not written as a formula: it needs the triple coincidences between the families.
+
+### 2. The pyritohedron family: construction and data (r12p.py)
+
+Vertices (±1, ±1, ±1) and the cyclic images of (0, ±(1 − h²), ±(1 + h)); twelve pentagons (ridge end, ridge end, cube corner, apex, cube corner); cones (centre; face centre C = mean of the five vertices; edge P, Q), 60 for every h < 1; for h = 1 the twelve rhombi (48 cones). Node triples of whole shell n as in round 1; axis (1, 1, 1), a corner of Euclid's cube and of every member. Exact integers (pairs x₀ + x₁φ for the golden member).
+
+Controls: the golden member gives a(n) of the study at every shell 0..40 (the study's axis is another corner); the cube (24 cones) gives the study's cube terms and its formula fC at every shell 0..40.
+
+### 3. The general pyritohedron, and why the Fibonacci members miss a(n)
+
+**Theorem 12.3.** (a) For every h in (0, 1): a(n; h) ≤ G(n) = 12Ψ(n) + 6 + 216n² + 324n + 132 − 132·[3 | n] (n ≥ 1). (b) Equality holds for all h outside a finite set at each of the shells 1..30, 32..35, 39. (c) a(n) = G(n) − M(n) − X(n).
+
+Proof. (a) Steps 3 and 5 of round 1 use only the incidences of the 60 cones and z(A) = 0: the axis cones hold at most 12Ψ(n) + 6 classes and there are 216n² + 324n + 132 − 132·[3 | n] rays outside them. (b) Two rays v, v′ have the same angle iff P(h) = det(z(v), z(v′)) = 0 and the two projections point the same way; the corners are polynomials of degree at most 2 in h, so P has degree at most 4. If P is not the zero polynomial it has at most 4 roots; at each of the shells named one rational member has no merge outside the axis cones (r12b.py: it reaches G(n)), so no P vanishes identically there, and the finitely many pairs of rays exclude finitely many h. (c) F(n) = G(n) − M(n) by round 1, and a = F − X. ∎
+
+Consequence for the convergents. A merge at h = 1/φ is a P divisible by h² + h − 1; such a P does not vanish at a rational h unless it has a further rational root. A merge at h = F_k/F_{k+1} is a P with that rational root, and for a fixed shell the coefficients of P are bounded, so the denominators of its rational roots are bounded: from some k on the member has no merge at all at that shell and sits at G(n). The golden merges and the merges of the convergents are different pairs of rays. This is why the members overshoot to G(n) instead of closing on a(n), and why no k(n) exists.
+
+Do the rational members close like the cube? For rational h every class is a half-plane through the axis (z has rational coordinates), so each member is a Farey-type count of directions, as the cube's fC with its quarter totients. None was fitted: in a basis of 1, n, n², (−1)^n, [3 | n] and totient sums at n, n+1, n+2, 2n+1, 2n+3 no member is exact (the cube itself is not, its formula needs the partial totients q4). The rhombic dodecahedron is the cube plus 12(2n + 1) plus an irregular term (÷12: 0, 0, 2, 1, 1, 3, 1, 0, 4, 1, 0, 4, 0, 0, 8, 2, −5, …). Obstacle: the partial-totient basis of each member has to be derived from its own cones, as fC was; not done.
+
+### Not settled
+
+1. Iq(n): formula or bound (the counting lemma of round 11, section 5), and κ(n) as a formula.
+2. Theorems 12.1 and 12.2 are checked against the class count on shells 1..130; on 131..320 the families are used by formula only.
+3. G(n) for a general h at the shells 31, 36, 37, 38, 40 (gap 6 or 12 for the members tried) and beyond 40: upper bound proved, equality not.
+4. Closed forms for the rational members (obstacle above), and for the common angles of cube and D.
+
+### Check output of round 12
+
+r12x.py (all pieces by explicit formulas):
+
+```
+Q1: 6 x formula = count by the forms of round 9 at every shell 1..130: True ; first 30 terms [0, 0, 0, 0, 2, 2, 1, 1, 1, 1, 0, 2, 1, 1, 0, 1, 1, 2, 4, 4, 2, 1, 2, 0, 1, 3, 2, 1, 2, 1] ; contents seen [1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60]
+Q2: 6 x formula = count by the forms of round 9 at every shell 1..130: True ; first 30 terms [0, 0, 0, 0, 0, 1, 1, 2, 3, 2, 0, 0, 0, 0, 1, 1, 1, 3, 3, 2, 2, 0, 1, 2, 0, 0, 2, 2, 1, 3] ; contents seen [1, 2, 3, 5, 6, 10, 15, 30]
+Q3: 6 x formula = count by the forms of round 9 at every shell 1..130: True ; first 30 terms [0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 2, 1, 1, 1, 0, 0, 0, 2, 1, 1, 1, 0, 2, 2, 2, 1, 2, 1, 2] ; contents seen [1, 3]
+Q4: 6 x formula = count by the forms of round 9 at every shell 1..130: True ; first 30 terms [0, 1, 1, 0, 0, 1, 1, 1, 2, 2, 0, 1, 1, 1, 1, 2, 2, 1, 1, 2, 2, 0, 1, 1, 0, 0, 2, 3, 2, 2] ; contents seen [1, 2, 3, 5, 6, 10, 15, 30]
+wall rays in classes with an axis class = 12 [4 | n(n+1)] [n >= 7] at every shell 1..130: True
+kappa(n) = X_lin + 12 L + 12 S + 12 Q + w + Iq - X, n = 1..60: [0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 12, 0, 6, 6, 6, 0, 0, 12, 0, 0, 12, 12, 18, 6, 6, 0, 0, 0, 0, 12, 12, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 12, 18, 18, 18, 0, 0, 0, 12, 12, 12, 0, 18, 18, 6]
+kappa: min 0, max 66 on 1..320 ; zero at 158 shells ; sums per block of 80: [408, 600, 780, 684] ; multiples of 6: True
+kappa(n) = sum over the classes of (pairs - (members - 1)) at every shell 1..130: True []
+sums over 1..320: X 1079280 = X_lin 612288 + 12 L 193200 + 12 S 21852 + 12 Q 26328 + w 1896 + Iq 226188 - kappa 2472
+S1 at n = (w^2 - 3)/2, w = 7, 11, 13, 17, 19, 23 (n = [23, 59, 83, 143, 179, 263]): [5, 5, 6, 13, 11, 11] ; phi(w)/2 = 3, 5, 6, 8, 9, 11
+what is left: E2 = Iq - kappa ; E2 >= 0 at every shell: True ; share of X per block of 80 shells: ['0.235', '0.233', '0.208', '0.185']
+FINAL ok
+```
+
+r12v.py 130 (conics and walls against the class count):
+
+```
+conics: rays inside middle cones in classes with an axis class = 12 (L + S1 + S4a + S4b) at every shell 1..130: True ; sums of S1, S4a, S4b: 275, 158, 142 ; first terms S1 [0, 0, 1, 1, 0, 0, 1, 1, 1, 0, 2, 3, 1, 1, 1, 2, 1, 1, 0, 0, 1, 1, 5, 5], S4a [0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 2, 2, 1, 1, 1, 1], S4b [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 2, 2, 0]
+   control (must fail): the same without S4a: False
+walls: active (cone, cone, wall) descriptions 216 of 6768 ; distinct links (wall ray of level <= 263, interior ray): 1853604
+   links (wall ray, interior ray) by the forms = pairs (W, I) inside the classes of round 11, every shell 1..130: True ; differences []
+   families (cone type of the wall, zero entry, cone type of the partner, forms in (p, q) = the two non-zero entries in order), sum over shells 1..130, first 16 terms:
+     (1, 0, 4, ((5, -5, 0), (0, 4, -4), (0, 3, 0)))  sum   1284  [0, 0, 0, 0, 12, 12, 6, 6, 6, 6, 0, 12, 6, 6, 0, 6]
+     (1, 0, 10, ((-5, 5, 0), (0, -1, 3), (0, -3, 3)))  sum   1446  [0, 0, 0, 0, 0, 6, 6, 12, 18, 12, 0, 0, 0, 0, 6, 6]
+     (1, 1, 8, ((0, 1, 0), (0, 0, 1), (0, 0, 1)))  sum  14130  [12, 24, 30, 42, 36, 60, 66, 48, 66, 72, 54, 84, 60, 60, 78, 108]
+     (2, 0, 8, ((-10, 10, 0), (3, -6, 3), (2, -5, 3)))  sum   1017  [0, 0, 0, 0, 0, 3, 6, 3, 3, 3, 3, 3, 6, 3, 9, 6]
+     (2, 0, 8, ((0, 10, -10), (3, -6, 3), (3, -5, 2)))  sum   1017  [0, 0, 0, 0, 0, 3, 6, 3, 3, 3, 3, 3, 6, 3, 9, 6]
+     (3, 1, 10, ((1, 7, 0), (0, 1, 3), (0, 0, 3)))  sum    906  [0, 0, 0, 0, 0, 6, 6, 0, 0, 0, 6, 12, 6, 6, 6, 0]
+     (4, 0, 1, ((0, 5, 0), (0, 1, 3), (-2, 0, 3)))  sum   1032  [0, 6, 6, 0, 0, 6, 6, 6, 12, 12, 0, 6, 6, 6, 6, 12]
+     (4, 0, 10, ((0, 5, 0), (3, 0, -2), (3, 1, 0)))  sum   1032  [0, 6, 6, 0, 0, 6, 6, 6, 12, 12, 0, 6, 6, 6, 6, 12]
+     (4, 1, 3, ((0, 4, 0), (0, 1, 3), (0, 0, 3)))  sum   4482  [0, 0, 6, 12, 6, 6, 24, 6, 18, 18, 12, 18, 12, 12, 30, 36]
+     (5, 0, 3, ((-10, 10, 0), (2, -5, 3), (3, -6, 3)))  sum   1017  [0, 0, 0, 0, 0, 3, 6, 3, 3, 3, 3, 3, 6, 3, 9, 6]
+     (5, 0, 3, ((0, 10, -10), (3, -5, 2), (3, -6, 3)))  sum   1017  [0, 0, 0, 0, 0, 3, 6, 3, 3, 3, 3, 3, 6, 3, 9, 6]
+     (6, 1, 8, ((0, 4, 0), (0, 0, 3), (0, 1, 3)))  sum   2241  [0, 0, 3, 6, 3, 3, 12, 3, 9, 9, 6, 9, 6, 6, 15, 18]
+     (6, 2, 8, ((0, 4, 0), (0, 0, 3), (0, 1, 3)))  sum   2241  [0, 0, 3, 6, 3, 3, 12, 3, 9, 9, 6, 9, 6, 6, 15, 18]
+     (7, 1, 1, ((1, 7, 0), (0, 0, 3), (0, 1, 3)))  sum    906  [0, 0, 0, 0, 0, 6, 6, 0, 0, 0, 6, 12, 6, 6, 6, 0]
+     (8, 0, 1, ((0, 5, -5), (3, -3, 0), (3, -1, 0)))  sum   1446  [0, 0, 0, 0, 0, 6, 6, 12, 18, 12, 0, 0, 0, 0, 6, 6]
+     (8, 0, 7, ((0, -5, 5), (0, 3, 0), (-4, 4, 0)))  sum   1284  [0, 0, 0, 0, 12, 12, 6, 6, 6, 6, 0, 12, 6, 6, 0, 6]
+     (9, 1, 3, ((0, 1, 0), (0, 0, 1), (0, 0, 1)))  sum   7065  [6, 12, 15, 21, 18, 30, 33, 24, 33, 36, 27, 42, 30, 30, 39, 54]
+     (9, 2, 3, ((0, 1, 0), (0, 0, 1), (0, 0, 1)))  sum   7065  [6, 12, 15, 21, 18, 30, 33, 24, 33, 36, 27, 42, 30, 30, 39, 54]
+FINAL ok
+```
+
+r12a.py r12p.json (the family; table):
+
+```
+members: ['1/1', '1/2', '2/3', '3/5', '5/8', '8/13', '13/21', '21/34', '34/55', '55/89', '89/144', '144/233']
+ n      a(n)   cube    h=0     1/1     1/2     2/3     3/5     5/8    8/13   13/21   21/34   34/55   55/89  89/144 144/233   common(cube, D)
+ 0       162     36    162      48     186     186     186     186     186     186     186     186     186     186     186   12
+ 1       648     96    534     132     726     756     762     762     762     762     762     762     762     762     762   18
+ 2      1596    192   1170     276    1740    1740    1806    1806    1806    1806    1806    1806    1806    1806    1806   24
+ 3      2844    300   2034     396    3006    3084    3138    3156    3174    3174    3174    3174    3174    3174    3174   24
+ 4      4788    456   3180     576    4842    5106    5106    5226    5256    5262    5262    5262    5262    5262    5262   18
+ 5      7176    636   4602     804    7038    7458    7512    7632    7662    7698    7698    7698    7698    7698    7698   24
+ 6      9624    828   5868     996    9546   10038   10212   10254   10332   10350   10362   10362   10362   10362   10362   36
+ 7     12936   1080   7692    1260   12618   13302   13578   13722   13812   13848   13860   13866   13866   13866   13866   36
+ 8     16692   1356  10122    1608   15936   16824   17226   17484   17574   17628   17604   17646   17646   17646   17646   36
+ 9     20652   1620  11904    1860   19560   20616   21186   21510   21618   21678   21660   21690   21696   21702   21702   36
+10     25284   1944  14520    2196   23946   25212   25782   26208   26412   26490   26472   26520   26520   26514   26526   36
+11     30456   2316  17232    2640   28554   30252   30714   31374   31518   31644   31602   31668   31674   31662   31674   18
+12     35580   2700  19764    3000   33282   35472   35970   36504   36900   37020   36984   37038   37044   37044   37044   30
+15     54864   3972  30018    4368   50940   53964   54660   55896   56184   56520   56514   56610   56616   56616   56616   42
+20     96096   6816  52470    7428   87678   93648   95346   97122   97632   98112   98190   98088   98298   98322   98328   48
+25    148680  10272  77316   10884  134298  144036  146940  149214  150054  150834  150972  151008  151206  151200  151242   18
+30    211728  14496 108942   15264  190236  204036  208824  211638  213216  214572  214728  214824  215076  215088  215136   60
+35    287820  19560 150720   20628  257628  277776  282792  287658  289068  290274  290622  290892  291126  291102  291216   30
+40    373680  25188 189288   26148  332820  360750  367146  371514  375264  376848  377082  377442  377844  377928  377964   72
+sign of a(n; h_k) - a(n), k = 1..12 (+ above, - below, 0 equal), n = 0..40:
+       1/1 -----------------------------------------
+       1/2 +++++------------------------------------
+       2/3 +++++++++--------------------------------
+       3/5 +++++++++++++++--------------------------
+       5/8 ++++++++++++++++++++++++++++++-0+--------
+      8/13 +++++++++++++++++++++++++++++++++++++++++
+     13/21 +++++++++++++++++++++++++++++++++++++++++
+     21/34 +++++++++++++++++++++++++++++++++++++++++
+     34/55 +++++++++++++++++++++++++++++++++++++++++
+     55/89 +++++++++++++++++++++++++++++++++++++++++
+    89/144 +++++++++++++++++++++++++++++++++++++++++
+   144/233 +++++++++++++++++++++++++++++++++++++++++
+largest member value per shell, M(n): [186, 762, 1806, 3174, 5262, 7698, 10362, 13866, 17646, 21702, 26526, 31674, 37044, 43314, 49830, 56616, 64062, 72012, 80052, 89076, 98328, 107784, 118074, 128730, 139434, 151242, 163068, 175284, 188322, 201750, 215136, 229512, 244260, 259218, 274968, 291216, 307224, 324342, 341784, 359454, 377964]
+monotone in k at every shell: False
+least k with a(n; h_k) = M(n): [2, 4, 4, 6, 7, 7, 8, 9, 9, 11, 12, 10, 10, 11, 12, 10, 12, 11, 10, 10, 12, 12, 10, 12, 10, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 10, 12]
+shells where the last two members agree: 39 ; first shell where they differ: 10
+M(n) - F(n), n = 0..9: [24, 78, 138, 198, 270, 342, 390, 474, 534, 594]
+M(n) - a(n): [24, 114, 210, 330, 474, 522, 738, 930, 954, 1050]
+second differences of M - F: [6, 0, 12, 0, -24, 36, -24, 0]
+cube terms: [36, 96, 192, 300, 456, 636, 828, 1080, 1356, 1620, 1944, 2316, 2700, 3096, 3588, 3972, 4476, 5076, 5568, 6180, 6816, 7440, 8124, 8844]
+    a/n^2 at n = 10, 20, 40: 19.44 17.04 15.74 ; common factor 12
+h=0 terms: [162, 534, 1170, 2034, 3180, 4602, 5868, 7692, 10122, 11904, 14520, 17232, 19764, 23070, 27096, 30018, 33144, 38184, 41502, 46158, 52470, 54774, 60048, 67908]
+    a/n^2 at n = 10, 20, 40: 145.20 131.18 118.31 ; common factor 6
+1/1 terms: [48, 132, 276, 396, 576, 804, 996, 1260, 1608, 1860, 2196, 2640, 3000, 3420, 4032, 4368, 4812, 5544, 6024, 6636, 7428, 7968, 8640, 9492]
+    a/n^2 at n = 10, 20, 40: 21.96 18.57 16.34 ; common factor 12
+1/2 terms: [186, 726, 1740, 3006, 4842, 7038, 9546, 12618, 15936, 19560, 23946, 28554, 33282, 38808, 44682, 50940, 57102, 63672, 71418, 79536, 87678, 95808, 105096, 114342]
+    a/n^2 at n = 10, 20, 40: 239.46 219.19 208.01 ; common factor 6
+2/3 terms: [186, 756, 1740, 3084, 5106, 7458, 10038, 13302, 16824, 20616, 25212, 30252, 35472, 41454, 47586, 53964, 60576, 68208, 76506, 84972, 93648, 102840, 112800, 122184]
+    a/n^2 at n = 10, 20, 40: 252.12 234.12 225.47 ; common factor 6
+common(cube, D): [12, 18, 24, 24, 18, 24, 36, 36, 36, 36, 36, 18, 30, 30, 42, 42, 36, 30, 24, 36, 48, 60, 60, 48, 36, 18, 42, 42, 42, 36, 60, 72, 60, 30, 24, 30, 24, 30, 36, 48, 72]
+common(h=0, D): [12, 18, 24, 24, 18, 24, 36, 36, 36, 36, 36, 18, 30, 30, 42, 42, 36, 30, 24, 36, 48, 60, 60, 48, 36, 18, 42, 42, 42, 36, 60, 72, 54, 30, 24, 30, 24, 30, 36, 48, 72]
+cube angles inside D, share of the cube: ['0.188', '0.038', '0.019', '0.007', '0.003']
+```
+
+r12b.py 40:
+
+```
+(i) G(n) = 12 Psi(n) + 6 + 216 n^2 + 324 n + 132 - 132 [3 | n]; G(1..10): [762, 1806, 3174, 5262, 7698, 10362, 13866, 17646, 21702, 26526]
+    every member computed is <= G(n) at every shell 1..40: True
+    shells 1..40 at which one of the members h = 409/701, 433/709, 317/691, 101/677, 523/619, 89/144, 144/233 reaches G(n) (so a general h does): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35, 39]
+    shells not reached, with the gap: [(31, 6), (36, 6), (37, 12), (38, 6), (40, 6)]
+    G(n) - a(n) = M(n) + X(n), M(n) = 66 n + 9 - 3 (-1)^n - 12 [3 | n], at every shell 1..40: True
+    control (must fail): the member 1/2 reaches G(n) at every shell 1..40: False
+(ii) the cube built here (24 cones) equals the study formula fC at every shell 0..40: True
+     rhombic dodecahedron (h = 1) minus cube minus 12 (2n + 1), divided by 12, n = 0..40: [0, 0, 2, 1, 1, 3, 1, 0, 4, 1, 0, 4, 0, 0, 8, 2, -5, 4, 1, -1, 10, 1, -2, 7, 0, 0, 5, -3, -2, 15, 3, -11, 8, 0, 0, 18, 1, -13, 8, 7, -1]
+FINAL ok
+```
+
+### Programs of round 12 (run in the scratch folder next to dgeo.py, r4long.py, r9lib.py, r9d.py, r11k.py and the JSON files of rounds 4, 7, 11)
+
+r12p.py:
+
+```python
+# Round 12 (DICTO): the pyritohedron family. Vertices (+-1, +-1, +-1) and the cyclic images of (0, +-(1 - h^2), +-(1 + h));
+# h = 0 cube, h = 1/phi regular dodecahedron, h = 1 rhombic dodecahedron. Heptahedra the #126 way: cones (centre; face centre C, edge P Q),
+# node triples of whole shell n as in round 1 (the same in every cone). Angle about the corner axis (1, 1, 1): direction of the projection
+# on the plane perpendicular to the axis; a(n; h) = number of distinct directions. Exact integers: numbers are pairs x0 + x1 phi.
+# Usage: r12p.py NMAX KMAX OUT
+import sys, json, itertools, math
+import numpy as np
+NMAX, KMAX, OUT = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
+src = open('r4long.py').read(); a0 = src.index('def vsgn'); a1 = src.index('def count_classes'); exec(src[a0:a1])
+def mulp(x, y): return (x[0] * y[0] + x[1] * y[1], x[0] * y[1] + x[1] * y[0] + x[1] * y[1])
+def addp(x, y): return (x[0] + y[0], x[1] + y[1])
+def scp(k, x): return (k * x[0], k * x[1])
+def solid(one, A1, A2):
+    # one, A1 = 1 + h, A2 = 1 - h^2 as pairs (a common integer factor is allowed). Returns the list of cones (C, P, Q), each a vector of three pairs.
+    neg = lambda x: (-x[0], -x[1]); Z = (0, 0); V = set()
+    for s in itertools.product((1, -1), repeat=3): V.add(tuple(one if k > 0 else neg(one) for k in s))
+    for sx, sy in itertools.product((1, -1), repeat=2):
+        b = A2 if sx > 0 else neg(A2); c = A1 if sy > 0 else neg(A1)
+        for v in ((Z, b, c), (c, Z, b), (b, c, Z)): V.add(v)
+    cones = []
+    if A2 == Z:                                   # h = 1: rhombic dodecahedron, 12 rhombi
+        nrm = [(sx, sy, 0) for sx in (1, -1) for sy in (1, -1)] + [(sx, 0, sy) for sx in (1, -1) for sy in (1, -1)] + [(0, sx, sy) for sx in (1, -1) for sy in (1, -1)]
+        hv = lambda v: tuple(c[0] // one[0] for c in v)            # integer coordinates (+-1 or 0, +-2)
+        for nv in nrm:
+            f = [v for v in sorted(V) if sum(a * b for a, b in zip(nv, hv(v))) == 2]; assert len(f) == 4, len(f)
+            C = tuple((sum(v[k][0] for v in f), sum(v[k][1] for v in f)) for k in range(3))
+            for P, Q in itertools.combinations(f, 2):
+                d = [hv(P)[k] - hv(Q)[k] for k in range(3)]
+                if sum(x * x for x in d) == 3: cones.append((C, tuple(scp(4, c) for c in P), tuple(scp(4, c) for c in Q)))
+        assert len(cones) == 48; return cones
+    # pentagonal faces: for the axis pair (i, j) and signs (si, sj), with l the third axis, the face in the plane si x_i + h sj x_j = 1 + h has, in order,
+    # the ridge ends (x_i = si (1+h), x_j = 0, x_l = -+(1-h^2)), a cube corner, the apex (x_i = si (1-h^2), x_j = sj (1+h), x_l = 0), a cube corner.
+    sg = lambda k, x: x if k > 0 else neg(x)
+    for (i, j, l) in ((2, 0, 1), (0, 1, 2), (1, 2, 0)):
+        for si, sj in itertools.product((1, -1), repeat=2):
+            def pt(vi, vj, vl):
+                v = [None] * 3; v[i], v[j], v[l] = vi, vj, vl; return tuple(v)
+            f = [pt(sg(si, A1), Z, neg(A2)), pt(sg(si, A1), Z, A2), pt(sg(si, one), sg(sj, one), one), pt(sg(si, A2), sg(sj, A1), Z), pt(sg(si, one), sg(sj, one), neg(one))]
+            assert all(v in V for v in f)
+            C = tuple((sum(v[k][0] for v in f), sum(v[k][1] for v in f)) for k in range(3))
+            for e in range(5): P, Q = f[e], f[(e + 1) % 5]; cones.append((C, tuple(scp(5, c) for c in P), tuple(scp(5, c) for c in Q)))
+    assert len(cones) == 60, len(cones); return cones
+def cube_cones():
+    V = list(itertools.product((1, -1), repeat=3)); cones = []
+    for ax in range(3):
+        for s in (1, -1):
+            f = [v for v in V if v[ax] == s]; C = tuple((sum(v[k] for v in f), 0) for k in range(3))
+            for P, Q in itertools.combinations(f, 2):
+                if sum(abs(a - b) for a, b in zip(P, Q)) == 2: cones.append((C, tuple((4 * c, 0) for c in P), tuple((4 * c, 0) for c in Q)))
+    assert len(cones) == 24; return cones
+def zflat(G):                                     # z = (X.(e1 - e2), X.(e3 - e2)) as (x0, x1, y0, y1); kills the axis (1, 1, 1)
+    x = (G[0][0] - G[1][0], G[0][1] - G[1][1]); y = (G[2][0] - G[1][0], G[2][1] - G[1][1]); return (x[0], x[1], y[0], y[1])
+def keyset(cones, ta, tb, tc):
+    K = []
+    for T in cones:
+        g1, g2, g3 = (zflat(G) for G in T)
+        x0 = ta * g1[0] + tb * g2[0] + tc * g3[0]; x1 = ta * g1[1] + tb * g2[1] + tc * g3[1]; y0 = ta * g1[2] + tb * g2[2] + tc * g3[2]; y1 = ta * g1[3] + tb * g2[3] + tc * g3[3]
+        yz = (y0 == 0) & (y1 == 0); onax = yz & (x0 == 0) & (x1 == 0)
+        c0 = y0 + y1; t0 = x0 * c0 - x1 * y1; t1 = x1 * c0 - x0 * y1 - x1 * y1; N = y0 * y0 + y0 * y1 - y1 * y1
+        sg = np.where(N < 0, -1, 1); t0, t1, N = t0 * sg, t1 * sg, N * sg
+        gg = np.gcd(np.gcd(t0, t1), N); gg = np.where(gg == 0, 1, gg)
+        k = np.stack([np.where(yz, 0, vsgn(y0, y1)), np.where(yz, vsgn(x0, x1), t0 // gg), np.where(yz, 0, t1 // gg), np.where(yz, 0, N // gg)], 1)
+        K.append(k[~onax])
+    return np.unique(np.concatenate(K), axis=0)
+def common(K1, K2):
+    S = set(map(tuple, K1.tolist())); return sum(1 for r in map(tuple, K2.tolist()) if r in S)
+fib = [1, 1]
+while len(fib) < KMAX + 2: fib.append(fib[-1] + fib[-2])
+members = [('D', solid((1, 0), (0, 1), (-1, 1))), ('cube', cube_cones()), ('h=0', solid((1, 0), (1, 0), (1, 0)))]
+for k in range(1, KMAX + 1):
+    p, q = fib[k - 1], fib[k]; members.append(('%d/%d' % (p, q), solid((q * q, 0), (q * q + p * q, 0), (q * q - p * p, 0))))
+ref = json.load(open('r4long_0_320.json')); res = {m[0]: [] for m in members}; res['common cube, D'] = []; res['common h=0, D'] = []
+for n in range(0, NMAX + 1):
+    ta, tb, tc = shell_triples(n); KS = {}
+    for name, cones in members: KS[name] = keyset(cones, ta, tb, tc); res[name].append(int(len(KS[name])))
+    res['common cube, D'].append(common(KS['cube'], KS['D'])); res['common h=0, D'].append(common(KS['h=0'], KS['D']))
+    assert res['D'][-1] == ref[n]['a'], (n, res['D'][-1], ref[n]['a'])
+    print('PROGRESS', n, {k: v[-1] for k, v in res.items()}, flush=True); json.dump(res, open(OUT, 'w'))
+json.dump(res, open(OUT, 'w')); print('the golden member (axis (1,1,1)) equals a(n) of the study at every shell 0..%d: True' % NMAX); print('FINAL ok')
+```
+
+r12a.py:
+
+```python
+# Round 12: tables of the pyritohedron family against D's a(n).
+import json, math, sys
+J = json.load(open(sys.argv[1])); L4 = json.load(open('r4long_0_320.json')); N = len(J['D']) - 1
+ks = [k for k in J if '/' in k]; a = J['D']; F = [r['F'] for r in L4]; X = [r['X'] for r in L4]
+print('members:', ks)
+print(' n      a(n)   cube    h=0 ' + ' '.join('%7s' % k for k in ks) + '   common(cube, D)')
+for n in list(range(0, 13)) + list(range(15, N + 1, 5)): print('%2d  %8d %6d %6d ' % (n, a[n], J['cube'][n], J['h=0'][n]) + ' '.join('%7d' % J[k][n] for k in ks) + '   %d' % J['common cube, D'][n])
+print('sign of a(n; h_k) - a(n), k = 1..%d (+ above, - below, 0 equal), n = 0..%d:' % (len(ks), N))
+for i, k in enumerate(ks): print('   %7s' % k, ''.join('+' if J[k][n] > a[n] else ('-' if J[k][n] < a[n] else '0') for n in range(N + 1)))
+G = [max(J[k][n] for k in ks) for n in range(N + 1)]
+print('largest member value per shell, M(n):', G); print('monotone in k at every shell:', all(J[ks[i]][n] <= J[ks[i + 1]][n] for i in range(len(ks) - 1) for n in range(N + 1)))
+kst = [next(i + 1 for i, k in enumerate(ks) if J[k][n] == G[n]) for n in range(N + 1)]; print('least k with a(n; h_k) = M(n):', kst); print('shells where the last two members agree:', [n for n in range(N + 1) if J[ks[-1]][n] == J[ks[-2]][n]][-1] if any(J[ks[-1]][n] == J[ks[-2]][n] for n in range(N + 1)) else None, '; first shell where they differ:', next((n for n in range(N + 1) if J[ks[-1]][n] != J[ks[-2]][n]), None))
+NS = next((n for n in range(N + 1) if J[ks[-1]][n] != J[ks[-2]][n]), N + 1)
+print('M(n) - F(n), n = 0..%d:' % (NS - 1), [G[n] - F[n] for n in range(NS)]); print('M(n) - a(n):', [G[n] - a[n] for n in range(NS)])
+def diffs(s, d=1):
+    for _ in range(d): s = [s[i + 1] - s[i] for i in range(len(s) - 1)]
+    return s
+print('second differences of M - F:', diffs([G[n] - F[n] for n in range(NS)], 2))
+for name in ('cube', 'h=0', ks[0], ks[1], ks[2]):
+    s = J[name]; print(name, 'terms:', s[:24]); print('    a/n^2 at n = 10, 20, 40: %.2f %.2f %.2f ; common factor %d' % (s[10] / 100, s[20] / 400, s[N] / N ** 2, math.gcd(*s)))
+print('common(cube, D):', J['common cube, D']); print('common(h=0, D):', J['common h=0, D'])
+print('cube angles inside D, share of the cube: %s' % ['%.3f' % (J['common cube, D'][n] / J['cube'][n]) for n in (1, 5, 10, 20, 40)])
+```
+
+r12b.py:
+
+```python
+# Round 12: (i) the count for a general pyritohedron, read off two members of large height, against the closed form
+#   G(n) = 12 Psi(n) + 6 + 216 n^2 + 324 n + 132 - 132 [3 | n]  (every ray outside the axis cones its own class);
+# (ii) exact fits of the rational members in a totient basis: solved on the first shells, tested on the rest.
+import sys, json, math, itertools
+import numpy as np
+from fractions import Fraction as Fr
+NMAX = int(sys.argv[1]); sys.argv = [sys.argv[0], '0', '0', '/dev/null']
+src = open('r12p.py').read(); exec(src[src.index('src = open'):src.index('fib = [1, 1]')])
+L4 = json.load(open('r4long_0_320.json')); J = json.load(open('r12p.json'))
+PH = list(range(1000))
+for p in range(2, len(PH)):
+    if PH[p] == p:
+        for k in range(p, len(PH), p): PH[k] -= PH[k] // p
+def Psi(n): return sum(PH[m] for m in range(2, n + 2)) + sum(PH[m] for m in range(n + 2, 2 * n + 4) if m % 2)
+def G(n): return 12 * Psi(n) + 6 + 216 * n * n + 324 * n + 132 - 132 * (n % 3 == 0)
+wit = ((409, 701), (433, 709), (317, 691), (101, 677), (523, 619), (89, 144), (144, 233))
+mem = [(p, q, solid((q * q, 0), (q * q + p * q, 0), (q * q - p * p, 0))) for p, q in wit]; best = []; who = []
+for n in range(1, NMAX + 1):
+    ta, tb, tc = shell_triples(n); v = [len(keyset(m[2], ta, tb, tc)) for m in mem]; best.append(max(v)); who.append(v)
+Gs = [G(n) for n in range(1, NMAX + 1)]
+print('(i) G(n) = 12 Psi(n) + 6 + 216 n^2 + 324 n + 132 - 132 [3 | n]; G(1..10): %s' % Gs[:10])
+print('    every member computed is <= G(n) at every shell 1..%d: %s' % (NMAX, all(x <= g for v, g in zip(who, Gs) for x in v) and all(J[k][n] <= G(n) for k in J if '/' in k or k in ('D', 'h=0') for n in range(1, NMAX + 1))))
+print('    shells 1..%d at which one of the members h = %s reaches G(n) (so a general h does): %s' % (NMAX, ', '.join('%d/%d' % w for w in wit), [n for n in range(1, NMAX + 1) if best[n - 1] == Gs[n - 1]]))
+print('    shells not reached, with the gap: %s' % [(n, Gs[n - 1] - best[n - 1]) for n in range(1, NMAX + 1) if best[n - 1] != Gs[n - 1]])
+print('    G(n) - a(n) = M(n) + X(n), M(n) = 66 n + 9 - 3 (-1)^n - 12 [3 | n], at every shell 1..%d: %s' % (NMAX, all(G(n) - L4[n]['a'] == 66 * n + 9 - 3 * (-1) ** n - 12 * (n % 3 == 0) + L4[n]['X'] for n in range(1, NMAX + 1))))
+print('    control (must fail): the member 1/2 reaches G(n) at every shell 1..%d: %s' % (NMAX, J['1/2'][1:NMAX + 1] == Gs))
+def q4(m): return sum(1 for r in range(1, m) if 4 * r < m and math.gcd(r, m) == 1)
+def fC(n): return 6 * (1 + sum(PH[m] for m in range(2, 2 * n + 4)) + 2 * sum(q4(m) for m in range(2 * n + 5, 4 * n + 6) if m % 2))
+NT = len(J['cube']) - 1
+print('(ii) the cube built here (24 cones) equals the study formula fC at every shell 0..%d: %s' % (NT, all(J['cube'][n] == fC(n) for n in range(NT + 1))))
+print('     rhombic dodecahedron (h = 1) minus cube minus 12 (2n + 1), divided by 12, n = 0..%d: %s' % (NT, [(J['1/1'][n] - J['cube'][n]) // 12 - (2 * n + 1) for n in range(NT + 1)]))
+print('FINAL ok')
+```
+
+r12v.py:
+
+```python
+# Round 12 (0): the conic and wall kinds of R as explicit families, checked against the class count of round 11 (r11c.json, shells 1..130).
+# Usage: r12v.py NMAX
+import sys, json, collections, math
+NMAX = int(sys.argv[1]); sys.argv = [sys.argv[0], '8', '0']
+src = open('r11k.py').read(); exec(src[:src.index("quad = [k for k in sorted(tab)")].replace("NQ = int(sys.argv[1]); OUT = sys.argv[2]; sys.argv = [sys.argv[0], '8', '0']", ""))
+L4 = json.load(open('r4long_0_320.json')); CS = json.load(open('r11c.json'))['sig']
+def pres(t, n):
+    s = sum(t); odd = sum(x % 2 for x in t); one = odd == 1 and any(x > 0 and x % 2 == 0 for x in t); pos = all(x > 0 for x in t)
+    return n % s == 0 or (n + 1) % s == 0 or (pos and (n + 2) % s == 0) or (one and ((2 * n + 1) % s == 0 or (2 * n + 3) % s == 0))
+def axpres(p, q, n): m = p + q; return m <= n + 1 or (m % 2 == 1 and m <= 2 * n + 3)
+def red(*v): g = math.gcd(*v); return tuple(x // g for x in v)
+LMAXL = 2 * NMAX + 3
+# ---- conics: rays inside a middle cone against axis classes ----
+def conic_rays():
+    out = {'S1': [], 'S4a': [], 'S4b': []}
+    for y in range(1, 3 * LMAXL):
+        for x in range(1, 3 * LMAXL):
+            if math.gcd(x, y) != 1: continue
+            if x < y and (x + y) ** 2 <= LMAXL: out['S1'].append(((y * (y - x), x * (x + 2 * y), x * y), red(5 * x, y)))
+            if 2 * x * x > 3 * y * y and 2 * x < 3 * y:
+                t = red(2 * x * x - 3 * y * y, x * (3 * y - 2 * x), y * (3 * y - 2 * x))
+                if sum(t) <= LMAXL: out['S4a'].append((t, red(5 * (3 * y - 2 * x), 4 * x - 3 * y)))
+            if x < y and 2 * y * y < 3 * x * x and 2 * x * x - y * y <= LMAXL: out['S4b'].append(((3 * x * x - 2 * y * y, x * (y - x), y * (y - x)), red(4 * x - 3 * y, y - x)))
+    return out
+CR = conic_rays()
+def Lplane(n):
+    tot = 0
+    for d in range(3, n // 2 + 2):
+        if not any(Nn % (2 * d) == 0 for Nn in (n, n + 1, n + 2)): continue
+        for b in range(1, (d + 1) // 2):
+            a = d - 2 * b
+            if a >= 1 and math.gcd(a, b) == 1 and axpres(*red(3 * a + 5 * b, b), n): tot += 1
+    return tot
+okc = True; tots = collections.Counter(); NS = min(NMAX, len(CS))
+for n in range(1, NS + 1):
+    s = CS[str(n)]; irays = sum(c * lab.count('I') for lab, c in s.items() if lab.endswith('+X')); cnt = {k: sum(1 for t, pq in v if pres(t, n) and axpres(pq[0], pq[1], n)) for k, v in CR.items()}
+    for k in cnt: tots[k] += cnt[k]
+    okc &= irays == 12 * (Lplane(n) + sum(cnt.values()))
+print('conics: rays inside middle cones in classes with an axis class = 12 (L + S1 + S4a + S4b) at every shell 1..%d: %s ; sums of S1, S4a, S4b: %d, %d, %d ; first terms S1 %s, S4a %s, S4b %s' % (NS, okc, tots['S1'], tots['S4a'], tots['S4b'], [sum(1 for t, pq in CR['S1'] if pres(t, n) and axpres(pq[0], pq[1], n)) for n in range(1, 25)], [sum(1 for t, pq in CR['S4a'] if pres(t, n) and axpres(pq[0], pq[1], n)) for n in range(1, 25)], [sum(1 for t, pq in CR['S4b'] if pres(t, n) and axpres(pq[0], pq[1], n)) for n in range(1, 25)]))
+okc2 = all(sum(c * lab.count('I') for lab, c in CS[str(n)].items() if lab.endswith('+X')) == 12 * (Lplane(n) + sum(1 for t, pq in CR['S1'] + CR['S4b'] if pres(t, n) and axpres(pq[0], pq[1], n))) for n in range(1, NS + 1))
+print('   control (must fail): the same without S4a:', okc2)
+# ---- walls ----
+def scan(MMAX, combos):
+    pq = [(p, m - p) for m in range(2, MMAX + 1) for p in range(1, m) if math.gcd(p, m) == 1]; Pp = np.array([x[0] for x in pq], dtype=np.int64); Qq = np.array([x[1] for x in pq], dtype=np.int64); links = {}; act = set(); idx = {(0, 0): 0, (0, 1): 1, (0, 2): 2, (1, 1): 3, (1, 2): 4, (2, 2): 5}
+    for (j, i) in sorted(set((j, i) for j, i, k in combos)):
+        C, U = intforms(j, i); lin = bool(linflag(j, i))
+        for k in range(3):
+            if (j, i, k) not in combos: continue
+            o = [x for x in range(3) if x != k]; F3 = [(C[r][idx[(o[0], o[0])]], C[r][idx[(o[0], o[1])]], C[r][idx[(o[1], o[1])]]) for r in range(3)]
+            P = [f[0] * Pp * Pp + f[1] * Pp * Qq + f[2] * Qq * Qq for f in F3]
+            ua = U[o[0]][0] * Pp + U[o[1]][0] * Qq; ub = U[o[0]][1] * Pp + U[o[1]][1] * Qq; p_ = 2 * ua + ub; q_ = ub
+            su = np.where((p_ >= 0) & (q_ >= 0), 1, np.where((p_ <= 0) & (q_ <= 0), -1, np.where(p_ * p_ > 5 * q_ * q_, np.sign(p_), np.sign(q_))))
+            ok = ((P[0] > 0) & (P[1] > 0) & (P[2] > 0) & (su > 0)) | ((P[0] < 0) & (P[1] < 0) & (P[2] < 0) & (su < 0))
+            if not ok.any(): continue
+            act.add((j, i, k)); a = [np.abs(x[ok]) for x in P]; g = np.gcd(np.gcd(a[0], a[1]), a[2]); a = [x // g for x in a]
+            gg = math.gcd(*[abs(v) for f in F3 for v in f]); sgn = -1 if (P[0][ok][0] < 0) else 1; Fn = tuple(tuple(sgn * v // gg for v in f) for f in F3); Gj = CONES[j]; key = (TYPE[j], k, TYPE[i], Fn)
+            for pp, qq, x, y, z in zip(Pp[ok].tolist(), Qq[ok].tolist(), a[0].tolist(), a[1].tolist(), a[2].tolist()):
+                lk = (frozenset(((Gj[o[0]], pp), (Gj[o[1]], qq))), i, (x, y, z)); old = links.get(lk)
+                if old is None or key < old[3]: links[lk] = (pp, qq, lin, key)
+    return links, act
+allc = set((j, i, k) for j in MID for i in MID if i != j for k in range(3)); _, act = scan(24, allc); links, _ = scan(LMAXL, act)
+print('walls: active (cone, cone, wall) descriptions %d of %d ; distinct links (wall ray of level <= %d, interior ray): %d' % (len(act), len(allc), LMAXL, len(links)))
+AXW = [set(CONES[c]) for c in range(60) if AXIS[c]]
+fam = collections.defaultdict(lambda: [0] * (NMAX + 1)); W = [0] * (NMAX + 1); naxw = 0
+for (wid, i, t), (pp, qq, lin, key) in links.items():
+    m = pp + qq
+    if any(set(c for c, _ in wid) <= A_ for A_ in AXW): naxw += 1; continue          # a ray on a wall of an axis cone belongs to the axis class (counted with the planes and conics)
+    for n in range(1, NMAX + 1):
+        if (n % m == 0 or (n + 1) % m == 0 or (2 * n + 1) % m == 0 or (2 * n + 3) % m == 0) and pres(t, n): W[n] += 1; fam[key][n] += 1
+def wi(n): s = CS[str(n)]; return sum(c * lab.count('I') * lab.replace('+X', '').count('W') for lab, c in s.items() if lab != 'MIRROR')
+print('   links (wall ray, interior ray) by the forms = pairs (W, I) inside the classes of round 11, every shell 1..%d: %s ; differences %s' % (NS, all(W[n] == wi(n) for n in range(1, NS + 1)), [(n, W[n] - wi(n)) for n in range(1, NS + 1) if W[n] != wi(n)][:10]))
+CDE = [0] + [12 * (L4[n]['parts']['C'] + L4[n]['parts']['D'] + L4[n]['parts']['E']) for n in range(1, NMAX + 1)]
+linsum = [sum(fam[k][n] for k in fam if all(f[0] == 0 for f in k[3]) or all(f[2] == 0 for f in k[3]) or k[3][0][1] ** 2 == 4 * k[3][0][0] * k[3][0][2]) for n in range(NMAX + 1)]
+print('   families (cone type of the wall, zero entry, cone type of the partner, forms in (p, q) = the two non-zero entries in order), sum over shells 1..%d, first 16 terms:' % NMAX)
+for key in sorted(fam): print('     %s  sum %6d  %s' % (key, sum(fam[key]), fam[key][1:17]))
+json.dump({'W': W, 'fam': {str(k): v for k, v in fam.items()}}, open('r12v.json', 'w')); print('FINAL ok')
+```
+
+r12x.py:
+
+```python
+# Round 12 (0): all pieces of R by explicit formulas, and what is left. No geometry is used here: only the families as written in the text.
+import json, math
+L4 = json.load(open('r4long_0_320.json')); Iq = json.load(open('r7.json'))['Iq']; CS = json.load(open('r11c.json'))['sig']; FV = json.load(open('r12v.json'))['fam']; N = 320; NS = len(CS)
+def pres(t, n):
+    s = sum(t); odd = sum(x % 2 for x in t); one = odd == 1 and any(x > 0 and x % 2 == 0 for x in t); pos = all(x > 0 for x in t)
+    return n % s == 0 or (n + 1) % s == 0 or (pos and (n + 2) % s == 0) or (one and ((2 * n + 1) % s == 0 or (2 * n + 3) % s == 0))
+def axpres(p, q, n): m = p + q; return m <= n + 1 or (m % 2 == 1 and m <= 2 * n + 3)
+def red(*v): g = math.gcd(*v); return tuple(x // g for x in v)
+def D4(n): return sorted(set(d for Nn in (n, n + 1, 2 * n + 1, 2 * n + 3) for d in range(2, Nn + 1) if Nn % d == 0))
+def L(n):
+    tot = 0
+    for Nn in (n, n + 1, n + 2):
+        if Nn % 2 or Nn < 6: continue
+        M = Nn // 2; tot += (M - 1 - (M % 2 == 0)) // 2
+        if M % 2 == 0: tot -= sum(1 for b in range(1, M // 2) if math.gcd(b, M) == 1 and b % 3)
+    return tot
+LM = 2 * N + 3; R1 = []; R4a = []; R4b = []
+for y in range(1, 3 * LM):
+    for x in range(1, 3 * LM):
+        if math.gcd(x, y) != 1: continue
+        if x < y and (x + y) ** 2 <= LM: R1.append(((y * (y - x), x * (x + 2 * y), x * y), red(5 * x, y)))
+        if 2 * x * x > 3 * y * y and 2 * x < 3 * y:
+            t = red(2 * x * x - 3 * y * y, x * (3 * y - 2 * x), y * (3 * y - 2 * x))
+            if sum(t) <= LM: R4a.append((t, red(5 * (3 * y - 2 * x), 4 * x - 3 * y)))
+        if x < y and 2 * y * y < 3 * x * x and 2 * x * x - y * y <= LM: R4b.append(((3 * x * x - 2 * y * y, x * (y - x), y * (y - x)), red(4 * x - 3 * y, y - x)))
+def Sc(Rr, n): return sum(1 for t, pq in Rr if pres(t, n) and axpres(pq[0], pq[1], n))
+WALL = {'Q1': (lambda p, q: p > q, lambda p, q: (5 * p * (p - q), 4 * q * (p - q), 3 * p * q)), 'Q2': (lambda p, q: q > p or p > 3 * q, lambda p, q: (5 * p * abs(q - p), q * abs(3 * q - p), 3 * q * abs(q - p))),
+        'Q3': (lambda p, q: True, lambda p, q: (p * (p + 7 * q), q * (p + 3 * q), 3 * q * q)), 'Q4': (lambda p, q: 3 * q * q > 2 * p * p, lambda p, q: (5 * p * q, q * (p + 3 * q), 3 * q * q - 2 * p * p))}
+def Qc(name, n):
+    cond, f = WALL[name]; tot = 0
+    for m in D4(n):
+        for p in range(1, m):
+            q = m - p
+            if math.gcd(p, m) == 1 and cond(p, q) and pres(red(*f(p, q)), n): tot += 1
+    return tot
+keys = {'Q1': "(1, 0, 4, ((5, -5, 0), (0, 4, -4), (0, 3, 0)))", 'Q2': "(1, 0, 10, ((-5, 5, 0), (0, -1, 3), (0, -3, 3)))", 'Q3': "(3, 1, 10, ((1, 7, 0), (0, 1, 3), (0, 0, 3)))", 'Q4': "(4, 0, 1, ((0, 5, 0), (0, 1, 3), (-2, 0, 3)))"}
+for k in keys: print('%s: 6 x formula = count by the forms of round 9 at every shell 1..130: %s ; first 30 terms %s ; contents seen %s' % (k, all(6 * Qc(k, n) == FV[keys[k]][n] for n in range(1, 131)), [Qc(k, n) for n in range(1, 31)], sorted({math.gcd(*WALL[k][1](p, m - p)) for m in range(2, 80) for p in range(1, m) if math.gcd(p, m) == 1 and WALL[k][0](p, m - p)})))
+X = [r['X'] for r in L4]; XL = [r['X_lin'] for r in L4]
+S = [0] + [Sc(R1, n) + Sc(R4a, n) + Sc(R4b, n) for n in range(1, N + 1)]; Q = [0] + [sum(Qc(k, n) for k in keys) for n in range(1, N + 1)]; LL = [0] + [L(n) for n in range(1, N + 1)]
+wx = [0] + [12 * int((n * (n + 1)) % 4 == 0 and n >= 7) for n in range(1, N + 1)]
+print('wall rays in classes with an axis class = 12 [4 | n(n+1)] [n >= 7] at every shell 1..%d: %s' % (NS, all(sum(c * lab.replace('+X', '').count('W') for lab, c in CS[str(n)].items() if lab.endswith('+X') and lab != 'MIRROR') == wx[n] for n in range(1, NS + 1))))
+T = [XL[n] + 12 * LL[n] + 12 * S[n] + 12 * Q[n] + wx[n] + Iq[n] for n in range(N + 1)]; kap = [T[n] - X[n] for n in range(N + 1)]
+print('kappa(n) = X_lin + 12 L + 12 S + 12 Q + w + Iq - X, n = 1..60:', kap[1:61]); print('kappa: min %d, max %d on 1..320 ; zero at %d shells ; sums per block of 80: %s ; multiples of 6: %s' % (min(kap[1:]), max(kap[1:]), sum(1 for x in kap[1:] if x == 0), [sum(kap[a:a + 80]) for a in (1, 81, 161, 241)], all(x % 6 == 0 for x in kap)))
+def exc3(n): return sum(c * (math.comb(len(lab.replace('+X', '')) + ('+X' in lab), 2) - (len(lab.replace('+X', '')) - 1 + ('+X' in lab))) for lab, c in CS[str(n)].items() if lab != 'MIRROR')
+print('kappa(n) = sum over the classes of (pairs - (members - 1)) at every shell 1..%d: %s' % (NS, all(kap[n] == exc3(n) for n in range(1, NS + 1))), [(n, kap[n], exc3(n)) for n in range(1, NS + 1) if kap[n] != exc3(n)][:6])
+print('sums over 1..320: X %d = X_lin %d + 12 L %d + 12 S %d + 12 Q %d + w %d + Iq %d - kappa %d' % (sum(X[1:]), sum(XL[1:]), 12 * sum(LL), 12 * sum(S), 12 * sum(Q), sum(wx), sum(Iq[1:N + 1]), sum(kap)))
+print('S1 at n = (w^2 - 3)/2, w = 7, 11, 13, 17, 19, 23 (n = %s): %s ; phi(w)/2 = 3, 5, 6, 8, 9, 11' % ([(w * w - 3) // 2 for w in (7, 11, 13, 17, 19, 23)], [Sc(R1, (w * w - 3) // 2) for w in (7, 11, 13, 17, 19, 23)]))
+E2 = [Iq[n] - kap[n] for n in range(N + 1)]; print('what is left: E2 = Iq - kappa ; E2 >= 0 at every shell:', all(x >= 0 for x in E2[1:]), '; share of X per block of 80 shells:', ['%.3f' % (sum(E2[a:a + 80]) / sum(X[a:a + 80])) for a in (1, 81, 161, 241)])
 print('FINAL ok')
 ```
