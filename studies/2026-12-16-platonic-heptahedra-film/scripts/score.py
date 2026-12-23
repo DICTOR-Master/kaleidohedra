@@ -21,9 +21,9 @@
 #   tones: the three of its tones (not in the chord, 70 c apart) most consonant with its chord, core term the lowest, shell 1 the
 #   middle, shell 2 the highest, so each solid's three terms rise; the fifteen pitches checked distinct.
 # - The ground bowl (in place of the Penta-die's symmetry heptahedron): the five pieces' lowest tones together, the lowest also an
-#   octave down; struck at 0 s and at the first landing, and time-reversed into the turn (181 s), so the mirror rings it after the turn.
+#   octave down; struck at 0 s and at the first landing, and time-reversed into the turn (the end of the forward film: 181 s, 201 s on whole shells), so the mirror rings it after the turn.
 # - The loop: the forward score, then the same sound reversed in time (the music study's choice for the Penta-die loop); the film's
-#   frame mirror (loop frame 2N-1-f) and the audio mirror (362 s - t) put every event in the same frame.
+#   frame mirror (loop frame 2N-1-f) and the audio mirror (2 T_END - t) put every event in the same frame.
 # Usage: score.py TONES.json EVENTS.json OUT_PREFIX
 import sys, json, itertools, zlib, numpy as np
 from scipy.signal import fftconvolve, butter, sosfiltfilt, welch, hilbert
@@ -300,10 +300,10 @@ thr = 0.35 * rms.max(); g = np.minimum(1, (np.maximum(rms, 1e-9) / thr) ** -(1 -
 k = np.exp(-np.abs(np.arange(-SR, SR + 1)) / (0.35 * SR)); g = fftconvolve(g, k / k.sum(), 'same'); mix *= g
 gm = sosfiltfilt(butter(2, [35, 11000], 'bandpass', fs=SR, output='sos'), reverb(gb_out), axis=1)
 def rms_(a, t0, t1): i, j = int(t0 * SR), int(t1 * SR); return np.sqrt(np.mean(a[:, i:j] ** 2))
-body = rms_(mix, 20, 170); ring = rms_(gm, t_first, t_first + 6)
+body = rms_(mix, 20, TC - 4); ring = rms_(gm, t_first, t_first + 6)   # music body: 20 s to just before the close (whole-shell film 23 Dec; was 20-170 s)
 gm *= 10 ** (-3 / 20) * body / ring; mix += gm
 log(f'ground bowl (the five pieces\' lowest tones {", ".join(f"{x:.2f}" for x in GB)} Hz, and {GB[0] / 2:.2f} Hz): struck at 0 s, '
-    f'{t_first:.2f} s and mirrored at {T_END:.0f} s; first 6 s of its ring 3 dB under the music body (20-170 s)')
+    f'{t_first:.2f} s and mirrored at {T_END:.0f} s; first 6 s of its ring 3 dB under the music body (20-{TC - 4:.0f} s)')
 mix = np.concatenate([mix, mix[:, ::-1]], 1); tt = np.arange(mix.shape[1]) / SR     # forward, then backwards
 mix *= 10 ** (-1 / 20) / np.max(np.abs(mix))
 q = np.round(mix * 32767 + rng.triangular(-1, 0, 1, mix.shape)).clip(-32768, 32767).astype(np.int16)

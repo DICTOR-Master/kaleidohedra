@@ -163,3 +163,28 @@ Everything else of the approved look unchanged. Timeline: data/events-whole.json
 whole shells 1 and 2, whole shell 1 complete with 50, 160, whole shell 2 complete with 50, 160, 380) as a contact-sheet PDF, all looked
 at before delivery. Reading folder: platonic-film-pilot-whole-shells-2212-2348.mp4, platonic-film-pilot-whole-shells-stills-2212-2348.pdf.
 Not done: full film render, grade, score and encodes (wait for DICTO's look; the score must be refitted to events-whole.json).
+
+## Step 6: the FULL film on whole shells (23 Dec; jobs platfilm-whole-stills, platfilm-whole-full, both FINAL ok)
+**Decisions (DICTO 23 Dec, after watching the pilot):** "outward points are going in after inward points; perhaps they can build
+together at same time, but outward points a lighter color and inward points darker, but overall same color"; and "it's not so much to
+show clearly as to emphasise the platonic shell shape, that the points are present but the linear aspect is more readable". The score
+stays the existing one (score.py), refitted to the whole-shell timings; the Tonnetz material is for a separate study.
+
+**Page (page-v2/film.js):** (1) each whole shell's moved (outward) and turned (inward) pieces now form ONE wave over the whole phase,
+ordered by angle from the first piece, so each turned piece lands with the moved pieces round it (landings, e.g. I whole shell 2:
+moved 65.20-75.50 s, turned 65.10-75.40 s; flights 0.6-2.2 s as before). (2) each piece's base colour is its element colour tinted by
+direction, moved pieces (the core included) 18 % toward white, turned pieces 30 % toward black; the pilot's contact-class shades are
+then taken from that base: one hue per solid. Phase lengths unchanged, so the forward film is still 201 s (6030 frames).
+
+**Stills check first (scripts/run_stills_whole.sh):** data/events-whole.json rewritten; twelve graded stills at 1920x1080 and a 690-frame
+icosahedron pilot clip (0 decode errors), all stills looked at: each shell reads as its solid (the tetrahedron's triangle and the cube
+clearly, the icosahedron and dodecahedron as rounded polyhedra with their faces), the outward pieces carry the faces, the inward
+pieces and points read as darker accents of the same colour, and in the building stills dark and light pieces arrive together.
+
+**Full render, encodes, score (scripts/run_film_whole.sh, scripts/mux_whole.sh = run_film.sh and mux.sh on page-v2 and
+events-whole.json):** 6030 frames, loop 12060 frames = 402 s, same grade and encodes; score: 1624 landings, 274 exact strikes (onsets
+within 5.2 ms), chord changes at 7, 44, 81, 118, 156 s, close at 194 s, fifteen term pitches distinct (closest 12 c), 402.00 s, peak
+-1.00 dBFS, 0 clipped (logs/score-whole.out, data/score-check-whole.png). platonic-film-full-hq.mp4 (168.9 MB), platonic-film-full.mp4
+(54.7 MB), platonic-film-full.webm (54.8 MB): each 12060 frames at 1920x1080, audio 6:42.00, 0 decode errors. Reading folder:
+platonic-film-full-2312-1230.mp4 (hq), platonic-film-full-stills-2312-1230.pdf (12 graded frames of the hq encode). Not deployed:
+the live film stays until DICTO watches this one.

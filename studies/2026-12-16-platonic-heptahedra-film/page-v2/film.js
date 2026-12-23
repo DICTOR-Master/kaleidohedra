@@ -1,7 +1,7 @@
 // REBUILT FILM (DICTO 21-22 Dec 2026, decision 2a; page-v2, a copy of page/film.js; the live film's page and data are untouched):
 // WHOLE shells as #126 defines them (studies/2026-12-21-heptahedra-whole-shells): whole shell n = every core piece moved by
 // (2/3)(a X1 + b X2 + c X3), a + b + c = n, then the TURNED window pieces (each piece's point reflection in the centre of its
-// parallelepiped) moved by a + b + c = n - 1, arriving after the shell's moved pieces and filling its windows (data/film-data-whole.json,
+// parallelepiped) moved by a + b + c = n - 1, filling its windows (full film, 23 Dec: built together with the moved pieces) (data/film-data-whole.json,
 // checked exactly against the study by scripts/check_film_whole.py). Each solid's heptahedra in its DICTO element colour, its contact
 // classes as shades of it (tints for the edge pentagon and the hexagon, darker shades for the pits, as the app's light/dark open-face
 // roles). Number row = the whole-shell terms (data/terms-whole.json, read from the study's results). Everything else as the approved look.
@@ -37,8 +37,14 @@ const ELEMENT = { D: 0x8a5cc4, I: 0x3a70cd, C: 0x488e48, T: 0xcd3e28, O: 0xe8c85
 // REBUILD: face colours are shades of the element colour (SHADE below); each face's contact class is in the data
 // REBUILD (2a): no app contact palette; each face is a shade of its solid's element colour, by its class (mix with white t > 0, black t < 0)
 const SHADE = { 0: 0, 1: 0.25, hex: 0.35, facePit: -0.45, cornerPit: -0.3 };   // tints light enough to tell the classes apart, the solid still reads in its element colour
-const shadeOf = (k, c) => { const t = SHADE[c], e = ELEMENT[k], ch = [16, 8, 0].map((b) => (e >> b) & 255), to = t > 0 ? 255 : 0, a = Math.abs(t);
+// FULL FILM (DICTO 23 Dec, after the pilot: "outward points a lighter color and inward points darker, but overall same color"; "not so
+// much to show clearly as to emphasise the platonic shell shape"): each piece's base is its element colour tinted by its direction,
+// the outward-pointing (moved) pieces a little toward white, the inward-pointing (turned window) pieces a little toward black; the
+// contact-class shades of the pilot are then taken from that base. One hue per solid.
+const POINT = { 0: 0.18, 1: -0.3 };   // 0 moved (outward points, the core included), 1 turned (inward points)
+const mixHex = (e, t) => { const ch = [16, 8, 0].map((b) => (e >> b) & 255), to = t > 0 ? 255 : 0, a = Math.abs(t);
   return ch.reduce((h, x) => (h << 8) | Math.round(x + (to - x) * a), 0); };
+const shadeOf = (k, c, tu = 0) => mixHex(mixHex(ELEMENT[k], POINT[tu]), SHADE[c]);
 
 // ---------- helpers ----------
 function rng(seed) { return () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
@@ -59,7 +65,6 @@ const [DATA, TERMS] = await Promise.all([fetch('../data/film-data-whole.json').t
 const OPEN = { ghosts: [1.0, 5.0], first: 7.0 };   // stars alone, then the five ghosts appear one by one (D first)
 // REBUILD: each whole shell 2 s longer than before (its moved pieces, then its turned window pieces)
 const PHASE = { D: [5, 9, 11], I: [5, 9, 11], C: [6, 9, 10], T: [7, 9, 10], O: [6, 9, 10] };
-const MOVED_PART = 0.6, TURNED_FROM = 0.64;   // a whole shell: moved pieces land in the first 60 % of its phase, turned pieces from 64 % to its end
 const FWD = 3.5, PAUSE = 1.5, HOLD = 3.0, BACK = 3.5, OVERLAP = 1.0, END_HOLD = 7.0;
 const PASS = {};
 {
@@ -138,7 +143,7 @@ for (const k of ORDER) { KIND_OF[k] = [[], []]; for (const tu of [0, 1]) DATA.so
   KINDS.forEach((K, ki) => {
     const P = DATA.solids[K.solid].pieces[K.i]; let v = 0;
     P.f.forEach((f, fi) => {
-      col.setHex(shadeOf(K.solid, P.c[fi]));
+      col.setHex(shadeOf(K.solid, P.c[fi], K.tu));
       const V = f.map((i) => K.V[i].map((x, j) => x - K.c[j])), m = V.reduce((s, w) => s.map((x, j) => x + w[j] / V.length), [0, 0, 0]);
       for (let i = 0; i < V.length; i++) for (const p of [m, V[i], V[(i + 1) % V.length]]) {
         buf.set([...p, 1], ((2 * ki) * NV + v) * 4); buf.set([col.r, col.g, col.b, 1], ((2 * ki + 1) * NV + v) * 4); v++;
@@ -215,18 +220,20 @@ ORDER.forEach((k, si) => {
       lists[tu].push({ ki, i, tu, c, key: n === 0 ? i : Math.acos(Math.max(-1, Math.min(1, u.dot(u0)))) + 0.08 * R() });
     }
     if (lists[0].length + lists[1].length !== N * (n + 1) ** 2 || lists[1].length !== (N * n * (n + 1)) / 2) throw new Error(`${k} whole shell ${n}: ${lists[0].length} + ${lists[1].length} pieces`);
-    // moved pieces first; the turned window pieces after them, filling the windows (each list a wave from the first piece)
-    lists.forEach((list, tu) => {
+    // FULL FILM (DICTO 23 Dec: "perhaps they can build together at same time"): the moved (outward) and turned (inward) pieces of a
+    // whole shell build together, one wave across the solid from the first piece over the whole phase, each turned piece arriving
+    // with the moved pieces round it
+    [lists[0].concat(lists[1])].forEach((list) => {
       if (!list.length) return;
       list.sort((a, b) => a.key - b.key);
-      const A = n === 0 ? T0 : tu ? lerp(T0, T1, TURNED_FROM) : T0, B = n === 0 ? T1 : tu ? T1 : lerp(T0, T1, MOVED_PART);
-      // flight: slower and longer for few pieces (between 0.6 and 2.2 s; the turned pieces at least 1.0 s, so their filling can be followed)
-      const dur = Math.min(2.2, Math.max(tu ? 1.0 : 0.6, (4 * (B - A)) / list.length)), L = list.length;
+      const A = T0, B = T1;
+      // flight: slower and longer for few pieces (between 0.6 and 2.2 s)
+      const dur = Math.min(2.2, Math.max(0.6, (4 * (B - A)) / list.length)), L = list.length;
       list.forEach((e, r) => {
         const t1 = A + dur + (B - A - dur) * (L === 1 ? 1 : Math.pow(r / (L - 1), n === 0 ? 1 : 0.9));
         const P3 = v3(e.c), u = P3.clone().normalize();
-        items.push({ ki: e.ki, p: P3, from: P3.clone().addScaledVector(u, n === 0 ? 1.4 : 1.2), q0: spinQ(n === 0 ? 0.9 : 0.5), t0: t1 - dur, t1, shell: n, turned: tu, cur: new THREE.Vector3() });
-        EVENTS.push({ t: +t1.toFixed(4), solid: k, shell: n, piece: e.i, turned: tu });
+        items.push({ ki: e.ki, p: P3, from: P3.clone().addScaledVector(u, n === 0 ? 1.4 : 1.2), q0: spinQ(n === 0 ? 0.9 : 0.5), t0: t1 - dur, t1, shell: n, turned: e.tu, cur: new THREE.Vector3() });
+        EVENTS.push({ t: +t1.toFixed(4), solid: k, shell: n, piece: e.i, turned: e.tu });
       });
     });
   }
