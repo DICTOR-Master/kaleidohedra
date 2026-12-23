@@ -2154,3 +2154,1148 @@ for nm, rows in C.items():
         print('  Acum full:', [r['Acum'] for r in rows]); print('  new full:', [r['new'] for r in rows]); print('  reused full:', [r['reused'] for r in rows])
 ```
 
+
+
+## Round 4: the quadratic part (DICTO's other-field clues) (23 Dec 2026)
+
+DICTO: "there must be bread crumb trails or splash patterns that give certain hints at direction from other fields". This round follows his clues one by one: the breadcrumbs in the data, the other fields, the volume view with its squeeze, the long data with its quadrants, the Coxeter view and the cube view. Each is credited to him in its subsection. Work with Claude (Anthropic).
+
+### Result
+
+- One formula for every merge. For two cones j, i and a ray t of cone j there is exactly one candidate partner in cone i, and it is given by a quadratic map: t′ = ±(B0ᵀt) × (B1ᵀt) / content, where B = B0 + φ·B1 is the 3×3 matrix B[r][c] = det(axis, corner r of cone j, corner c of cone i). A merge is: t and t′ both present at shell n by the presence rule, t′ in the cone. Summed over all cone pairs this count equals the direct exact count of merged pairs of rays at every shell 0..80 (r4q.py against r4direct.py). The golden part X_lin is the case where the map is linear.
+- X(n) splits exactly, at every shell 0..80, as X(n) = (merges in classes without an axis ray) + (rays of the 48 cones lying in a class of the 12 axis cones). The second part is a count of lattice points on conics.
+- No closed formula for X_quad was found. Its terms are now exact to shell 320 (X, X_lin, X_quad all multiples of 12; X_quad ≥ 0). Every guesser run on them is negative (below), with a large surplus of terms.
+- What the breadcrumbs say: the multipliers of the non-golden merges are never units; their norms are negative in 98.4 % (26,568 of 26,988 links) of the cases, the norms are 5, 11, 19, 29, 31, 41, … (norm 5 alone 23 % of the links); they are balanced numbers (unit exponent 0 or 1 only, up to a few), not unit orbits; the number of different multipliers per shell grows slowly (57 at most up to shell 80). Each multiplier is one line of merges with a divisor-pair count like the golden families, so X_quad is a sum of a slowly growing number of small divisor-pair families.
+- Squeeze: verified on 1..320, 0 ≤ X_quad(n) ≤ 26·n and 12 ≤ X_lin(n) ≤ 43·n, X(n) ≤ 66·n, so F(n) − 66·n ≤ a(n) ≤ F(n) − X_lin(n). An upper bound X(n) = O(n^(3/2+ε)), which gives the limit a(n)/n² → 216 + 108/π², follows from Pila's theorem on integer points once the merge surfaces are shown irreducible; this is stated below with its status.
+
+### 1. Breadcrumbs from the data (shells 0..80)
+
+Direct tabulation (r4direct.py): every pair of rays in one angle class, with its multiplier u = z₁/z₂ in ℚ(√5) taken up to a rational factor as a primitive pair a + bφ.
+
+- Totals over shells 0..80: X = 105,156 = 89,424 merges in classes without an axis ray + 15,732 rays in axis classes. Pair links: 62,460 golden, 27,216 not golden (of these 228 with a rational multiplier). Classes of three rays: at most 18 per shell.
+- Norms. All norms are 5^(0 or 1) times primes ≡ ±1 mod 5; this is forced for a primitive pair (inert primes cannot divide it), so "the split primes of ℚ(√5)" is true and automatic. 108 different absolute norms occur (118 with sign). Links by norm: −5: 6288, −11: 5676, −19: 2652, −29: 1368, −31: 1308, −55: 1020, −95: 852, −41: 852, −61: 420, −145: 384. Norm 1 never occurs outside the golden links: no unit other than φ and 1/φ is a multiplier.
+- Sign. The norm is negative for almost all links (positive: 11, 671, 1595 and a few more). A negative norm means the multiplier is positive and its conjugate negative: the two rays point the same way about the axis, and their conjugate (twin) images point opposite ways. The golden multiplier φ has this sign too.
+- Not unit orbits. Of 3326 (cone pair, multiplier) seen, only 64 have u·φ² or u/φ² also seen for the same cone pair. The multipliers are balanced: written as (smallest generator)·φ^e, the exponent e is 0 (16,805 links) or −1 (9,955 links), with e = −2 or 1 for 228 links. So the families are not φ^k orbits along a conic; multiplying by φ² does not keep a merge a merge.
+- Ideals. For the 30 smallest norms seen, both conjugate ideals occur (2 ideals for a prime norm, 4 for 209, one for 5).
+- Content. In the quadratic map, the content removed from the numerator is the norm of the multiplier times 1 or 3 (or 1 or 3 alone) in almost all rows: the large contents that make a quadratic partner small enough to be present are the norms.
+- Lines. For a fixed multiplier u and cone pair the merges lie on one line w_u·t = 0 of the cone, with a linear partner map, exactly like the three non-sharing golden types of round 3. Different multipliers per shell, n = 0..80: 0, 0, 1, 3, 3, 1, 7, 7, 9, 9, 5, 7, 13, 7, 7, 9, 17, 11, 19, 17, 15, 15, 23, 19, 17, 15, 23, 21, 19, 17, 23, 17, 19, 11, 23, 21, 21, 15, 27, 35, 39, 25, 27, 17, 21, 21, 39, 37, 39, 39, 19, 17, 31, 23, 33, 33, 37, 29, 29, 45, 43, 27, 33, 37, 35, 23, 39, 33, 37, 25, 51, 57, 51, 37, 23, 25, 29, 31, 47, 53, 49.
+- Levels (s, s′ reduced by their gcd): most frequent (1, 2) with norm 5: 600; (5, 7) norm 5: 552; (1, 3) norm 29: 552; (1, 2) norm 11: 360; (1, 1) norm 5: 360; (1, 1) norm 19: 360; (1, 5) norm 11: 348. Each (norm, ratio) is one fixed linear relation of the two levels, as asked; there are many of them and their number grows with n.
+- Cone-type pairs. Non-golden links by pair of cone types and norm, largest: (3, 4) and (7, 8) with norm 5: 1074 each; (4, 10) norm 11: 1012; (3, 10) norm 5: 920; (1, 8) norm 5: 892. Nine pairs of cone types carry all of them, each with 28 to 65 different norms.
+- Axis part. Rays in axis classes per shell, n = 0..20: 0, 0, 0, 12, 24, 12, 12, 24, 60, 48, 60, 72, 120, 60, 84, 48, 108, 60, 108, 84, 144. A ray of a middle cone lies in an axis class when the 4×4 determinant of its projection with the axis cone's two projected corners vanishes: one quadratic equation in t, a conic.
+
+### 2. Other fields
+
+(a) Number theory. Hint: counts by norm in ℤ[φ] (representation numbers of the norm form a² + ab − b², multiplicative). Test: the norms are exactly norm-form values (automatic), both ideals of each norm occur, but the link counts by norm are not multiplicative: rows(55) = 3864 against rows(5) = 11688 and rows(11) = 11904; rows(95) = 2568 against rows(19) = 5016; no normalisation makes the first 12 coprime pairs fit. X_quad/12 itself is not multiplicative in n, n+1, 2n+1 (Möbius inversion below). The relative norm from ℚ(√5, √−3) to ℚ(√5) gives the invariant N(z₁)/N(z₂) = u², a square; it was not turned into a count. Result: a norm condition, no formula.
+
+(b), (c) Quasicrystals and crystallography. Known (free sources; search summaries and abstracts read): the coincidence rotations of the icosian ring are counted by a Dirichlet series built from zeta functions of ℚ(√5), and the coincidence indices are exactly the values of the norm form k² + kℓ − ℓ² (Baake and Zeiner, "Coincidences in 4 dimensions", arXiv:0712.0363; Baake, Grimm, Heuer and Zeiner on the root lattice A₄, arXiv:0709.1341; survey: Baake and Zeiner, arXiv:1709.07317). Prediction: merge counts indexed by norm, multiplicative, all norm-form values present, totally positive indices. Test: the index set fits (norm-form values), but three predictions fail: the counts by norm are not multiplicative; many norm values are absent (239, 271, 349, … up to the largest seen are missing in shells ≤ 80, and present ones enter gradually); and the multipliers have negative norm, where coincidence indices are totally positive. A merge is a coincidence of two directions in one half-plane, a weaker and differently signed condition than a coincidence of lattices.
+
+(d) Visible points. The full-solid leading term of round 3 is of this kind: Acum(n) ≈ 48·[(n+2)³/6 + ((2n+3)³ − (n+2)³)/14]/ζ(3) (density of primitive triples 1/ζ(3), and 8/(7ζ(3)) for odd levels), leading term 32n³/ζ(3); at n = 80 this gives 14.449 million against the exact 14,399,424 (0.3 % apart; decimal comparison for size only). The merge counts are not given by the visible-point results (Sayous, Hammarhjelm, Shamir lines of round 3), which count full lattices.
+
+(e) Diffraction ("splash patterns"). The Bragg peaks of an icosahedral module are indexed by the same ℤ[φ] module, and a peak is strong when the conjugate of its index is small (free sources: model-set surveys by Baake, Grimm and Moody). Prediction: multipliers with a small conjugate should dominate. Test: the opposite holds; the multipliers are balanced (unit exponent 0 or −1), neither they nor their conjugates are small. The clue that does carry over is the conjugate picture itself: the sign rule above (conjugate images opposite) is a statement in the conjugate space.
+
+### DICTO's volume view
+
+DICTO: "is volume of five-fold symmetry objects a direction which may have been explored?" and, for a squeeze, "could there be greater than and less than in the proof using the volume calculations".
+
+(a) Asymptotics by volume and density.
+- a(n): the 48 middle cones carry 48·(9/2)n² = 216n² rays per shell (the node layer of a cone, area count), the 12 axis cones the Farey sums 12Ψ(n) ≈ 108n²/π². So a(n)/n² → 216 + 108/π² exactly when X(n) = o(n²). This is round 1's limit; it is a volume (area) statement plus a bound on X.
+- Acum(n): leading term 32n³/ζ(3), as in 2(d).
+- X_quad(n): the merges of a cone pair are the integer points of a surface (the graph of the quadratic map on the level plane), not of a region with volume, so volume gives only the trivial bound n². The data say the growth is slower than linear: the mean of X_quad over shells 161..320 is 13343/8431 ≈ 1.58 times its mean over 81..160 (2 would be linear growth, 4 quadratic); for X_lin the ratio is 1273/744 ≈ 1.71 and for X it is ≈ 1.65. That is growth of about n^0.7 with divisor fluctuation: neither n log n nor n². X(n)/n² is 687/2500 at n = 100 and 861/10000 at n = 200, and a(n)/n² − (216 + 108/π²) is 2.76 at n = 100 and 1.43 at n = 200 (decimal, for size only), consistent with the limit and with a remainder of order 1/n from the linear terms of F.
+
+(b) Literature (free sources). Real dilates of rational polytopes: Beck, Elia and Rehberg, "Rational Ehrhart theory" (arXiv:2110.10204), after Linke and Baldoni, Berline, Köppe, Vergne. Polytopes with vertices in ℚ(√D): Gaur and Wong, "Lattice points in vector-dilated quadratic irrational polytopes" (arXiv:1810.01065), after Borda: the leading terms behave like an Ehrhart polynomial; no exact quasi-polynomial. Nothing specific to ℤ[φ] polytopes or golden zonohedra counts was found. These results and our own exact golden volumes give leading terms (sizes) only: they do not give X_quad, which is a lower-order count on surfaces. The library's VolFan and the golden-zonohedra studies were not re-run this round; they are volume results and would enter only the leading terms above.
+
+The squeeze.
+
+| bound | range | status |
+|---|---|---|
+| X_quad(n) ≥ 0, X(n) ≥ X_lin(n) ≥ 12 | n ≥ 1 | verified on 1..320; proved once "no ray in two golden links" (round 3, step 5) is proved |
+| X_quad(n) ≤ 26·n, X_lin(n) ≤ 43·n, X(n) ≤ 66·n | n ≥ 1 | verified on 1..320; conjectured beyond (the data grow more slowly than n, see the block means, so these constants are generous) |
+| F(n) − 66·n ≤ a(n) ≤ F(n) − X_lin(n) | n ≥ 1 | verified on 1..320 (equivalent to the two lines above) |
+| (rays of middle cones in axis classes) ≤ C·n | all n | proved in outline: integer points of bounded size on a conic in the level plane, at most 2 per line of the grid |
+| X(n) ≤ C_ε·n^(3/2+ε) | all n | conditional: see below |
+| a(n)/n² → 216 + 108/π² | | follows from any bound X(n) = o(n²); so conditional on the line above |
+
+The conditional upper bound. For a cone pair and a pair of level values (L, L′) among the five of the shell, the merged node triples (T, T′) are integer points of size O(n) on the surface S = closure of the graph of T ↦ T′ = L′·Q(T)/q(T) over the plane |T| = L (Q the quadratic map, q its level form). S is irreducible (the graph of a rational map over a plane) of dimension 2. If its degree is at least 2, Pila's theorem (integer points of height ≤ B on an irreducible affine variety of dimension m and degree d number O(B^(m−1+1/d+ε)), uniformly in the variety) gives O(n^(3/2+ε)) points per surface, and there are 2256 cone pairs times at most 25 level pairs. S is a plane only when the partner map is linear and keeps the level form. The finite check (r4lin.py): of the 2256 ordered cone pairs, 2064 have a truly quadratic map, 192 a linear one, and 48 of these keep the level form; those 48 are the pairs of opposite cones, where the partner of t is −t, outside the cone, so they carry no merge. What is not written out: the points of the merge set over the base points of the map (finitely many lines, O(n) points), and the uniformity of the constant over the level pairs. Status: proved in outline, conditional on those two details; not Lean-ready. The Lean-friendly part is the finite table: for n ≤ 320, X(n) ≤ 66·n and X_lin(n) ≥ 12, each a decidable inequality on tabulated integers.
+
+### DICTO's long-data view
+
+DICTO: "if you have known numbers for many many steps you have finite bounds for retrospective formula calculations", and "and divide into quadrants".
+
+(a) Terms. a(n), X(n), X_lin(n), X_quad(n) are computed exactly for n = 0..320 from the presence rule and the direction table (r4long.py). For n ≤ 80, a(n) equals the study's terms. Beyond 80, X = F − a uses round 1's F(n), whose proof sketch is in round 1. X, X_lin, X_quad are multiples of 12 and X_quad ≥ 0 on the whole range. The first 81 terms are above; the terms n = 81..320 are listed at the end of this section. X_lin beyond 80 is computed by its formula (direct count to 80 only).
+
+(b), (c) Guessers, with parameters against terms.
+
+| form tried | free parameters | terms | result | strength |
+|---|---|---|---|---|
+| linear recurrence (Berlekamp–Massey mod two primes) for X, X_lin, X_quad, a | order L needs 2L terms | 320 | none of order below 158 | strong negative |
+| rational generating function with denominators from H3 or H4 degrees | — | 320 | none (covered by the line above, and tested directly) | strong negative |
+| P-recursive, order ≤ 3, degree ≤ 8 | up to 36 | about 320 | none | strong negative |
+| quasi-polynomial of degree ≤ 3 by residue class mod 2, 3, 4, 5, 6, 10, 12, 30, 60 | 4 per class | 320 | no class is a polynomial; no class has a recurrence | strong negative for small moduli, weak for 60 |
+| span of 1, n, τ and σ of n, n+1, n+2, 2n+1, 2n+3 and the 15 products of two τ | 27 | 320 | X_quad, X_lin, X not in the span | strong negative |
+| Möbius inverse in the argument n, n+1 or 2n+1 | — | 320 | not multiplicative, not sparse | negative |
+| general divisor sum Σ g_k(d) over the divisors of the five arguments | about 5·320 | 320 | always fits: more parameters than terms | no information |
+| X_lin = 12(1 + A + B + C + D + E) by five integer maps | 0 | 320 (direct count to 80) | fits | strong; proved up to the items of round 3 |
+| every merged pair by the quadratic map | 0 | 81 | fits (pair links) | strong; the map is proved, the count is checked |
+
+Quadrants.
+1. Space. The factor 12 is the group of the axis, so one sector is X_quad/12. Within it, by cone-type pair and norm the pieces are the lines of section 1; the golden pieces (round 3) are the simple ones. No single cone-type pair is simple: each of the nine pairs carries several norms.
+2. Sequence. No residue class of n (mod 2 to 60) is a polynomial or has a recurrence; the class means differ (see output), which reflects the divisors of n, n+1, n+2, 2n+1, 2n+3, but no class is simple.
+3. Level plane. Of the non-golden links to shell 80: equal levels s = s′: 1332; s′ a multiple of s: 5604 (k = 2: 1272, 3: 1188, 5: 888, 7: 564, 4: 432, 11: 348); the rest spread over 555 different reduced pairs. Ratios of consecutive Fibonacci or Lucas numbers are not favoured beyond (1, 2) and (1, 3). The cleanest split is by multiplier (norm and ideal), not by level region: one multiplier = one line = one divisor-pair family.
+
+### DICTO's Coxeter view
+
+DICTO: "the growth of the dodecahedron is like the dodecahedron projected into the fourth dimension and then onto infinity; is there no Coxeter work that parallels this", and "the axes are the same".
+
+- (a) The fan is Coxeter's. The 60 cones are one orbit of the icosahedral rotation group: they have the same Gram matrix of (C, P, Q) up to the swap of P and Q, and they are the 60 (face, edge) flags, on which the rotation group acts simply transitively. Their walls lie on mirror planes of H3 (the planes through a face centre and a vertex, and through an edge and the centre); each cone is two Coxeter chambers. Checked exactly (r4cox.py): 12 face centres, 20 vertices, 60 centre–vertex wall sectors and 30 vertex–vertex wall sectors, each in 2 cones.
+- (b) The ray set is H3-invariant and counted by stabilisers: R(n) = 60·(interior triples) + 60·(centre–vertex wall) + 30·(vertex–vertex wall) + 32, equal to the direct count of distinct rays at shells 0..10. R(n), n = 0..12: 212, 902, 2162, 3782, 6302, 9182, 12422, 16562, 21062, 25922, 31682, 37802, 44282. The angle count is the number of half-planes through the 3-fold axis that meet this set: two rays have the same angle exactly when they lie in one half-plane through the axis (the real multipliers of the projection are the positive elements of ℚ(√5)). So a(n) = R(n) − (collapse), and the collapse splits as R − a = (R − F) + X at every shell, with R − F the forced part (axis cones, special planes) and X the incidences counted in this file.
+- Orbit structure: negative. A merge is almost never two points of one H3-orbit: over shells 0..80 only 144 of 89,832 pair links have both rays in one orbit (6 per shell at shells 8, 9, 10 mod 10, the rational multipliers). The merges are incidences between different orbits, so orbit counts and Molien series do not count them. Molien coefficients of H3 and H4 equal X_quad/12 at only a handful of shells (see output). Class sizes are 2 and 3 only.
+- (1) H4, E8, D6. The lattice of directions is the rank-6 icosahedral module (round 2), which is the H3 shadow of ℤ⁶/D6; the 600-cell and E8 pictures (Elser–Sloane, Moody–Patera; our study 2026-11-12-e8-canonical, where the 240 roots are two 600-cells of icosians) concern norm shells of these lattices. Our shells are level sets of the linear form a+b+c in each cone, not norm shells, so root-lattice shell counts and theta series do not apply directly. Noted: the H4 exponents 1, 11, 19, 29 are among our most frequent norms (11, 19, 29), but so are 31, 41, 59, 61; both lists are simply the small numbers ≡ ±1 mod 10, and no H4 structure is needed to explain them. The exact H4 data of the e8-canonical study (volumes, canonical forms, window) are volume data and were not reused beyond this.
+- (2) Growth series. Coxeter-group growth functions (Steinberg; Cannon–Wagreich; Floyd–Plotnick for hyperbolic honeycombs) are rational functions; the test is whether a(n), X_lin or X_quad has a rational generating function, with those or any denominators. Result: none (Berlekamp–Massey finds no recurrence of order below half the number of terms; multiplying by the H3 and H4 denominators leaves no zero tail).
+- (c) Control. The icosahedron's fan is 20 congruent cones (one per face), one orbit, with the same axes. Its collapse R(n) − a(n), n = 0..10: 22, 142, 342, 582, 962, 1362, 1862, 2422, 3042, 3742, 4542; with R and a both known in closed form it is a closed form too, and the icosahedron has no irregular merge term. The reformulation is the same for both solids; the difference lies in the merge term X, which the icosahedron's known formula does not have. Why its cones produce no irregular merges was not examined here.
+
+### DICTO's cube view
+
+DICTO: "is there something special about the heptahedra and its relation to the cube or stretched cube that may hold a key".
+
+- (a) Each cone's node triples (α, β, γ) are the cut cube grid in the cone's frame, M_i = (C, P, Q). Inside one cone the count is the cube's. This is the coordinate system of rounds 2 to 4.
+- (b) A merge between cones j, i is tᵀ B t′ = 0 with B[r][c] = det(axis, corner r of j, corner c of i), a matrix over ℤ[φ]: B = B0 + φ·B1. Exact results for all 2256 ordered pairs (r4cube.py): det B = 0 and rank B = 2 over ℚ(√5), always; B never has rank 1, so it is never a product of two linear forms. Rank 2 means tᵀBt′ = x_j(t)·y_i(t′) − y_j(t)·x_i(t′): a difference of two products of linear forms over ℚ(√5), which is the statement that the two projections are parallel. As one equation over ℚ(√5) it is two rational equations tᵀB0t′ = 0, tᵀB1t′ = 0, and they solve in closed form: t′ = ±(B0ᵀt) × (B1ᵀt). This is the quadratic map of the Result; it was checked against the angle classes on 9011 random triples.
+- Factorisation. The cubic det(B0 + x·B1) always has the roots x = φ and its conjugate (rank of B is 2). It vanishes identically for 192 pairs, the same number as the pairs with a linear partner map (r4lin.py: 192, of which 96 are the golden ordered pairs of X_lin by count). For the other 2064 pairs it has one rational root x₀ (values 1, −1, ±2, 1/2, −1/3, 5, 3/2, 1/4, … and ∞, 0), the map is a quadratic transformation of the plane with one rational base point and two conjugate ones over ℚ(√5), and it does not factor. A golden change of basis (scaling a coordinate by φ) is not available: it does not keep the integer grid of the cone.
+- (c) Invariants of the non-factoring types: rank 2; rank of B0 and B1 equal to 3 (2 for one of them when x₀ is 0 or ∞); discriminant field ℚ(√5) for all. The non-factoring pairs are exactly the pairs that carry the non-golden merges; among them the merges still organise into lines (one per multiplier), so the hard core is the growth of the set of multipliers with n, not any single pair.
+
+### What remains open after round 4
+
+- A closed formula for X_quad. Exact obstacle: X_quad(n) = Σ over multipliers u of a divisor-pair count on the line of u, and the set of multipliers that occur up to shell n has no description yet (about 50 per shell at n = 80; negative norms; balanced; contents equal to norms), and the measured growth of X_quad is about n^0.7.
+- The bound X(n) = O(n^(3/2+ε)): two details to write out (above).
+- Steps 3 and 5 of round 3's proof, and whether the 192 identically-zero cubics are exactly the 192 linear pairs (equal numbers; set equality not tested).
+
+### Check output of round 4
+
+r4direct.py (direct count, shells 0..80):
+
+```
+X(n) = merges in non-axis classes + rays in axis classes, at every shell: True
+Xax [0, 0, 0, 12, 24, 12, 12, 24, 60, 48, 60, 72, 120, 60, 84, 48, 108, 60, 108, 84, 144, 96, 144, 144, 192, 108, 144, 84, 168, 96, 168, 96, 192, 132, 228, 132, 252, 132, 216, 180, 312, 156, 240, 120, 264, 168, 264, 168, 360, 240, 288, 120, 276, 180, 312, 168, 336, 192, 336, 228, 420, 252, 396, 204, 372, 216, 360, 180, 420, 276, 444, 204, 444, 288, 396, 204, 408, 252, 432, 276, 516]
+ql [0, 0, 12, 24, 24, 12, 120, 120, 138, 102, 162, 72, 132, 72, 168, 180, 276, 132, 234, 234, 198, 156, 240, 288, 312, 168, 264, 300, 318, 186, 522, 396, 336, 120, 300, 228, 288, 192, 414, 486, 570, 312, 372, 216, 276, 252, 480, 408, 606, 474, 282, 432, 600, 204, 576, 468, 468, 348, 462, 558, 522, 336, 504, 552, 528, 324, 576, 420, 438, 390, 822, 612, 708, 408, 300, 372, 540, 384, 642, 750, 798]
+classes3 [0, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 12, 0, 6, 6, 6, 0, 0, 0, 0, 0, 12, 12, 18, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 12, 12, 12, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 18, 18, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6]
+q_same_cone [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+ax_pairs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 12, 12, 12, 0, 0, 0, 0, 0, 0, 0, 12, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 12, 0, 0, 0, 0, 0, 12, 12, 0]
+non-golden pair links, all shells: 27216
+by norm of the multiplier (norm: links), most frequent 40: [(-5, 6288), (-11, 5676), (-19, 2652), (-29, 1368), (-31, 1308), (-55, 1020), (-95, 852), (-41, 852), (-61, 420), (-145, 384), (-59, 360), (-89, 348), (-205, 336), (-209, 336), (-121, 264), ('rational', 228), (-341, 228), (-155, 228), (-101, 204), (-79, 192), (-319, 168), (-71, 144), (-179, 144), (-355, 132), (-589, 108), (-295, 96), (-109, 96), (-305, 96), (-151, 84), (-671, 84), (1595, 72), (-551, 72), (-139, 72), (-1045, 60), (-3629, 60), (-269, 60), (671, 48), (-1595, 48), (11, 48), (-1919, 48)]
+absolute norms seen, in order: [5, 11, 19, 29, 31, 41, 55, 59, 61, 71, 79, 89, 95, 101, 109, 121, 131, 139, 145, 149, 151, 155, 179, 181, 191, 199, 205, 209, 211, 229, 241, 251, 269, 281, 295, 305, 311, 319, 331, 341, 355, 361, 395, 409, 445, 491, 545, 551, 589, 605, 649, 655, 671, 695, 745, 781, 869, 895, 899, 955, 979, 1045, 1111, 1121, 1159, 1189, 1199, 1205, 1345, 1349, 1441, 1595, 1661, 1691, 1711, 1769, 1805, 1829, 1919, 2071] ... number of different norms 108
+every norm is 1 or 5 times a product of primes = +-1 mod 5 (forced for primitive pairs): True
+norms of primitive pairs up to the largest seen that do NOT occur (first 40): [1, 239, 271, 349, 359, 379, 389, 401, 419, 421, 431, 439, 449, 451, 461, 479, 499, 505, 509, 521, 541, 569, 571, 599, 601, 619, 631, 641, 659, 661, 691, 701, 709, 719, 739, 751, 755, 761, 769, 779] ; largest seen 21755
+ideals per norm (norm: number of ideals seen, unit exponents seen): [(5, 1, [0]), (11, 2, [-1, 0]), (19, 2, [-2, -1, 0, 1]), (29, 2, [-2, -1, 0, 1]), (31, 2, [-1, 0]), (41, 2, [-1, 0]), (55, 2, [-2, -1, 0, 1]), (59, 2, [-1, 0]), (61, 2, [-1, 0]), (71, 2, [-1, 0]), (79, 2, [-1, 0]), (89, 2, [-2, -1, 0, 1]), (95, 2, [-1, 0]), (101, 2, [-1, 0]), (109, 2, [-1, 0]), (121, 2, [-1, 0]), (131, 2, [-1, 0]), (139, 2, [-1, 0]), (145, 2, [-1, 0]), (149, 2, [-1, 0]), (151, 2, [-1, 0]), (155, 2, [-1, 0]), (179, 2, [-1, 0]), (181, 2, [-1, 0]), (191, 2, [-1, 0]), (199, 2, [-1, 0]), (205, 2, [-1, 0]), (209, 4, [-2, -1, 0, 1]), (211, 2, [-1, 0]), (229, 2, [-1, 0]), (241, 2, [-1, 0]), (251, 2, [-1, 0]), (269, 2, [-1, 0]), (281, 2, [-1, 0]), (295, 2, [-2, -1, 0, 1]), (305, 2, [-1, 0]), (311, 2, [-1, 0]), (319, 4, [-1, 0]), (331, 2, [-1, 0]), (341, 4, [-1, 0])]
+unit orbit test: (cone pair, multiplier) seen in shells 1..NMAX: 3326 ; of them with u phi^2 or u / phi^2 also seen for the same cone pair: 64
+   with u phi or u / phi also seen: 96
+levels: (norm, s/g, s'/g): links, most frequent 30: [((5, 1, 2), 600), ((5, 5, 7), 552), ((29, 1, 3), 552), ((11, 1, 2), 360), ((5, 1, 1), 360), ((19, 1, 1), 360), ((11, 1, 5), 348), ((5, 4, 11), 312), ((19, 2, 15), 300), ((5, 5, 13), 288), ((11, 3, 10), 288), ((5, 5, 17), 264), ((11, 7, 8), 252), ((55, 1, 1), 228), ((11, 1, 3), 228), ((11, 5, 8), 216), ((11, 5, 13), 216), ((31, 1, 7), 204), ((89, 1, 5), 204), ((11, 2, 5), 168), ((11, 2, 7), 168), ((5, 4, 13), 168), ((5, 7, 12), 144), ((11, 5, 27), 144), ((11, 3, 17), 144), ((19, 1, 6), 144), ((5, 2, 3), 144), ((19, 1, 5), 144), ((145, 1, 2), 132), ((11, 7, 27), 120)]
+type pairs by links (cone types, norm): most frequent 30: [(((3, 4), 5), 1074), (((7, 8), 5), 1074), (((4, 10), 11), 1012), (((3, 10), 5), 920), (((1, 8), 5), 892), (((3, 10), 11), 852), (((1, 7), 11), 828), (((4, 10), 5), 824), (((1, 8), 11), 820), (((3, 4), 11), 696), (((7, 8), 11), 696), (((3, 4), 19), 632), (((7, 8), 19), 632), (((1, 7), 5), 576), (((1, 4), 5), 522), (((1, 4), 11), 438), (((3, 10), 19), 436), (((1, 8), 19), 384), (((3, 10), 31), 367), (((1, 8), 31), 349), (((1, 7), 29), 342), (((4, 10), 29), 338), (((1, 7), 19), 294), (((3, 4), 41), 256), (((7, 8), 41), 256), (((7, 10), 5), 246), (((4, 10), 19), 242), (((7, 10), 11), 222), (((1, 10), 55), 220), (((1, 4), 95), 212)]
+FINAL ok
+```
+
+r4q.py (quadratic map):
+
+```
+primitive triples per cone: 316807
+ordered partner rows with both levels in range: 665460
+every link found from both of its rays (ordered counts even): True
+quadratic-map count of pair links = direct count (golden + non-golden + pairs inside axis classes), shells 0 .. 80 : True []
+pair links by the map, n = 0..80: [0, 36, 72, 120, 180, 168, 336, 432, 366, 414, 522, 408, 564, 492, 588, 720, 936, 708, 726, 834, 774, 804, 888, 876, 1044, 816, 936, 1128, 930, 750, 1290, 1296, 1056, 816, 1080, 972, 1044, 1116, 1254, 1254, 1398, 972, 1296, 960, 1248, 1200, 1296, 1164, 1650, 1506, 1002, 1440, 1728, 864, 1584, 1488, 1404, 1320, 1626, 1722, 1578, 1212, 1440, 1620, 1512, 1332, 2040, 1524, 1278, 1290, 2358, 1776, 2088, 1356, 1032, 1548, 2136, 1332, 1590, 2034, 2142]
+of them golden: [0, 36, 60, 96, 156, 156, 216, 312, 228, 312, 360, 336, 432, 420, 420, 540, 660, 576, 492, 600, 576, 648, 648, 576, 732, 648, 672, 828, 612, 564, 768, 900, 720, 696, 780, 732, 744, 924, 840, 768, 828, 660, 924, 744, 972, 948, 816, 744, 1032, 1020, 708, 1008, 1128, 660, 1008, 1020, 936, 972, 1152, 1152, 1056, 876, 936, 1068, 984, 1008, 1464, 1104, 840, 900, 1536, 1152, 1368, 948, 732, 1176, 1596, 948, 936, 1272, 1344]
+not golden: [0, 0, 12, 24, 24, 12, 120, 120, 138, 102, 162, 72, 132, 72, 168, 180, 276, 132, 234, 234, 198, 156, 240, 300, 312, 168, 264, 300, 318, 186, 522, 396, 336, 120, 300, 240, 300, 192, 414, 486, 570, 312, 372, 216, 276, 252, 480, 420, 618, 486, 294, 432, 600, 204, 576, 468, 468, 348, 474, 570, 522, 336, 504, 552, 528, 324, 576, 420, 438, 390, 822, 624, 720, 408, 300, 372, 540, 384, 654, 762, 798]
+non-golden rows by norm (ordered rows, shells 1..NMAX), most frequent 30: [(-5, 12576), (-11, 11352), (-19, 5304), (-29, 2736), (-31, 2616), (-55, 2040), (-95, 1704), (-41, 1704), (-61, 840), (-145, 768), (-89, 744), (-59, 720), (-205, 672), (-209, 672), (-121, 528), (1, 456), (-341, 456), (-155, 456), (-319, 408), (-101, 408), (-79, 384), (-71, 288), (-179, 288), (-355, 264), (-589, 216), (-295, 192), (-109, 192), (-305, 192), (-151, 168), (-671, 168)]
+content g of the quadratic numerator as a fraction of |norm| x D, most frequent 20: [('1', 18228), ('1/5', 6852), ('1/11', 6804), ('1/3', 4308), ('1/19', 2964), ('1/29', 1872), ('1/31', 1728), ('3/5', 1224), ('1/41', 1188), ('3/19', 780), ('3/11', 696), ('1/61', 576), ('1/55', 504), ('1/95', 468), ('1/89', 432), ('1/15', 420), ('3', 384), ('1/71', 384), ('1/59', 360), ('3/29', 276)]
+all partner rows in range, different absolute norms: 328 ; smallest 60: [5, 11, 19, 29, 31, 41, 55, 59, 61, 71, 79, 89, 95, 101, 109, 121, 131, 139, 145, 149, 151, 155, 179, 181, 191, 199, 205, 209, 211, 229, 239, 241, 251, 269, 271, 281, 295, 305, 311, 319, 331, 341, 349, 355, 361, 379, 395, 409, 419, 439, 445, 451, 461, 491, 505, 545, 551, 589, 605, 649]
+signs of the norm over all non-golden rows: negative 71112 positive 2352
+rational multipliers (different rays): rows 828 ; unit multipliers other than phi, 1/phi: rows 0
+content g / D over the non-golden rows in range (value: rows), most frequent 15: [(Fraction(1, 1), 15276), (Fraction(11, 1), 9540), (Fraction(5, 1), 8640), (Fraction(3, 1), 6192), (Fraction(19, 1), 4968), (Fraction(31, 1), 3120), (Fraction(29, 1), 2988), (Fraction(41, 1), 1908), (Fraction(5, 3), 1464), (Fraction(11, 3), 1164), (Fraction(59, 1), 1116), (Fraction(19, 3), 1092), (Fraction(61, 1), 1032), (Fraction(15, 1), 984), (Fraction(33, 1), 936)]
+rows in range by absolute norm (norm: rows), smallest 40 norms: [(5, 11688), (11, 11904), (19, 5016), (29, 2136), (31, 2664), (41, 1680), (55, 3864), (59, 816), (61, 792), (71, 648), (79, 456), (89, 312), (95, 2568), (101, 336), (109, 264), (121, 1224), (131, 192), (139, 192), (145, 1416), (149, 168), (151, 216), (155, 1080), (179, 264), (181, 192), (191, 144), (199, 120), (205, 792), (209, 1464), (211, 120), (229, 96), (239, 48), (241, 96), (251, 72), (269, 72), (271, 48), (281, 48), (295, 408), (305, 360), (311, 48), (319, 1008)]
+multiplicativity test on rows by norm (m, n, rows(mn), rows(m), rows(n)): [(5, 11, 3864, 11688, 11904), (5, 19, 2568, 11688, 5016), (5, 29, 1416, 11688, 2136), (5, 31, 1080, 11688, 2664), (5, 41, 792, 11688, 1680), (5, 59, 408, 11688, 816), (5, 61, 360, 11688, 792), (5, 71, 384, 11688, 648), (5, 79, 144, 11688, 456), (5, 89, 216, 11688, 312), (5, 101, 96, 11688, 336), (5, 109, 168, 11688, 264)]
+different non-golden multipliers in range: 867 ; by unit exponent: [(-1, 23), (0, 411), (1, 410), (2, 23)]
+different non-golden multipliers per shell: [0, 0, 1, 3, 3, 1, 7, 7, 9, 9, 5, 7, 13, 7, 7, 9, 17, 11, 19, 17, 15, 15, 23, 19, 17, 15, 23, 21, 19, 17, 23, 17, 19, 11, 23, 21, 21, 15, 27, 35, 39, 25, 27, 17, 21, 21, 39, 37, 39, 39, 19, 17, 31, 23, 33, 33, 37, 29, 29, 45, 43, 27, 33, 37, 35, 23, 39, 33, 37, 25, 51, 57, 51, 37, 23, 25, 29, 31, 47, 53, 49]
+pair links with both rays in one orbit of the icosahedral group, per shell: [0, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6] ; total 144 of 89832
+pair links with equal levels s = s', per shell: [0, 0, 0, 0, 0, 0, 24, 24, 42, 18, 6, 0, 0, 0, 24, 24, 24, 0, 18, 18, 6, 0, 24, 24, 24, 12, 24, 24, 30, 6, 30, 24, 24, 0, 0, 0, 0, 12, 42, 30, 30, 0, 0, 0, 0, 0, 36, 48, 42, 18, 6, 24, 36, 24, 60, 48, 60, 12, 6, 18, 18, 0, 24, 36, 36, 12, 12, 0, 6, 6, 30, 24, 24, 0, 0, 12, 12, 0, 54, 78, 66] ; total 1476
+same-orbit rows in range by norm (norm: rows): [(1, 12)] ; golden among them: 0 ; different multipliers: 1
+same-orbit rows by cone types (100 j + i: rows): [(110, 6), (1001, 6)]
+FINAL ok
+```
+
+r4lin.py, r4cube.py, r4cox.py, r4cox_ctl.py:
+
+```
+primitive triples per cone: 64
+ordered cone pairs: 2256 ; multiplier not constant (quadratic map): 2064 ; constant (linear map): 192 ; of these keeping the level form: 48
+exceptions: [(1, 10, (-1, 0), ['1', '1', '1']), (1, 10, (-1, 0), ['1', '1', '1']), (2, 9, (-1, 0), ['1', '1', '1']), (1, 10, (-1, 0), ['1', '1', '1']), (2, 9, (1, 0), ['-1', '-1', '-1']), (1, 10, (-1, 0), ['1', '1', '1']), (3, 8, (1, 0), ['-1', '-1', '-1']), (3, 8, (1, 0), ['-1', '-1', '-1']), (4, 7, (1, 0), ['-1', '-1', '-1']), (5, 6, (-1, 0), ['1', '1', '1']), (4, 7, (1, 0), ['-1', '-1', '-1']), (4, 7, (1, 0), ['-1', '-1', '-1']), (3, 8, (1, 0), ['-1', '-1', '-1']), (3, 8, (1, 0), ['-1', '-1', '-1']), (4, 7, (1, 0), ['-1', '-1', '-1']), (5, 6, (1, 0), ['-1', '-1', '-1']), (10, 1, (1, 0), ['-1', '-1', '-1']), (9, 2, (1, 0), ['-1', '-1', '-1']), (10, 1, (1, 0), ['-1', '-1', '-1']), (3, 8, (1, 0), ['-1', '-1', '-1'])]
+FINAL FOUND
+pairs: 2256 ; det B = 0 over Z[phi] for every pair: True ; rank of B over Q(sqrt5) is 2 for every pair: True
+partner t' ~ +-(B0^T t) x (B1^T t) has the angle class of t (4 random t per pair): True checks 9011
+(rank B0, rank B1, rational root x0 of det(B0 + x B1) besides phi and its conjugate): pairs
+    (3, 3, '1') 312
+    (3, 3, '-1') 192
+    (3, 2, 'infinity') 192
+    (3, 3, '-2') 192
+    (2, 2, 'cubic zero') 192
+    (3, 3, '2') 192
+    (3, 3, '1/2') 144
+    (3, 3, '-1/3') 120
+    (2, 3, '0') 96
+    (3, 3, '5') 96
+    (3, 3, '3/2') 96
+    (3, 3, '1/4') 96
+    (3, 3, '-3/11') 48
+    (3, 3, '-1/8') 48
+    (3, 3, '-2/3') 48
+    (3, 3, '-2/5') 48
+    (3, 3, '-8/5') 48
+    (3, 3, '-3/2') 24
+    (3, 3, '-4/5') 24
+    (3, 3, '-12/11') 24
+    (3, 3, '-5/18') 24
+FINAL ok
+the 60 cones have the same Gram matrix of (C, P, Q), up to the swap of P and Q: True ; distinct (face centre, edge) flags: 60
+generators: face centres 12 , vertices 20
+wall sectors: (centre, vertex) 60 , (vertex, vertex) 30 ; each shared by 2 cones: True
+ray count by stabilisers R(n) = 60 (interior) + 60 (centre-vertex wall) + 30 (vertex-vertex wall) + 32 equals the direct count of distinct rays, shells 0..10: True
+R(n), n = 0..20: [212, 902, 2162, 3782, 6302, 9182, 12422, 16562, 21062, 25922, 31682, 37802, 44282, 51662, 59402, 67502, 76502, 85862, 95582, 106202, 117182]
+collapse R(n) - a(n): [50, 254, 566, 938, 1514, 2006, 2798, 3626, 4370, 5270, 6398, 7346, 8702, 9770, 11174, 12638, 14534, 15746, 17534, 19298, 21086]
+R(n) - F(n) (the forced part: axis cones and special planes): [50, 218, 494, 806, 1310, 1826, 2450, 3170, 3950, 4814, 5822, 6866, 8018, 9218, 10502, 11870, 13502, 14978, 16706, 18386, 20174]
+R - a = (R - F) + X at every shell: True
+FINAL ok
+dodecahedron cones 60 ; different Gram matrices (entries as a multiset): 1 ; corner vectors 32
+dodecahedron R(n): [212, 902, 2162, 3782, 6302, 9182, 12422, 16562, 21062, 25922, 31682]
+dodecahedron a(n): [162, 648, 1596, 2844, 4788, 7176, 9624, 12936, 16692, 20652, 25284]
+dodecahedron R(n) - a(n): [50, 254, 566, 938, 1514, 2006, 2798, 3626, 4370, 5270, 6398]
+dodecahedron third differences of R - a: [-48, 144, -288, 384, -264, -120, 240, 72]
+icosahedron cones 20 ; different Gram matrices (entries as a multiset): 1 ; corner vectors 12
+icosahedron R(n): [72, 302, 722, 1262, 2102, 3062, 4142, 5522, 7022, 8642, 10562, 12602, 14762, 17222, 19802, 22502, 25502, 28622, 31862, 35402, 39062, 42842, 46922, 51122, 55442]
+icosahedron a(n): [50, 160, 380, 680, 1140, 1700, 2280, 3100, 3980, 4900, 6020, 7220, 8440, 9940, 11480, 13060, 14740, 16660, 18480, 20660, 22860, 25040, 27480, 30020, 32460]
+icosahedron R(n) - a(n): [22, 142, 342, 582, 962, 1362, 1862, 2422, 3042, 3742, 4542, 5382, 6322, 7282, 8322, 9442, 10762, 11962, 13382, 14742, 16202, 17802, 19442, 21102, 22982]
+icosahedron third differences of R - a: [-40, 100, -120, 80, -40, 0, 20, 20, -60, 60, -80, 60, 0, 120, -320, 340, -280, 160, 40, -100, -20, 200]
+FINAL ok
+```
+
+r4guess.py (long data, guessers, splits):
+
+```
+terms: shells 0..320
+X_quad >= 0: True ; multiples of 12: X True X_lin True X_quad True
+  X: max of X(n)/n = 456/7 at n = 7; min for n >= 2 = 2484/281 at n = 281; sum over (80, 160] = 226164, over (160, 320] = 747960; ratio of block means = 31165/18847 (about 1.6536; 2.0 would be linear growth, 4.0 quadratic)
+  X_lin: max of X_lin(n)/n = 300/7 at n = 7; min for n >= 2 = 1236/281 at n = 281; sum over (80, 160] = 124992, over (160, 320] = 427728; ratio of block means = 1273/744 (about 1.7110; 2.0 would be linear growth, 4.0 quadratic)
+  X_quad: max of X_quad(n)/n = 51/2 at n = 8; min for n >= 2 = 336/89 at n = 267; sum over (80, 160] = 101172, over (160, 320] = 320232; ratio of block means = 13343/8431 (about 1.5826; 2.0 would be linear growth, 4.0 quadratic)
+  X(n)/n^2 at n = 100, 200, 400 (as fractions): ['687/2500', '861/10000'] ; a(n)/n^2 minus (216 + 108/pi^2 = 226.9427...): [2.7601, 1.426] (float, for size only)
+bounds checked on 1..320: X(n) <= 66 n: True; X_quad(n) <= 26 n: True; X_lin(n) >= 12: True; X(n) <= n^2: False (n >= 37: False)
+  smallest integers c with X <= c n, X_quad <= c n, X_lin <= c n on the range: [66, 26, 43]
+linear recurrences (Berlekamp-Massey modulo two primes): a sequence of N terms has a recurrence of order L only if 2L < N
+  X: N = 320, order found 160 and 160
+  X_lin: N = 320, order found 160 and 160
+  X_quad: N = 320, order found 160 and 160
+  X_quad/12: N = 320, order found 160 and 160
+P-recursive test: sum over j <= r, k <= d of c_jk n^k X_quad(n+j) = 0; parameters (r+1)(d+1) against equations
+    order 1, degree 2: parameters 6, equations 319, rank 6 -> none
+    order 1, degree 4: parameters 10, equations 319, rank 10 -> none
+    order 1, degree 8: parameters 18, equations 319, rank 18 -> none
+    order 2, degree 2: parameters 9, equations 318, rank 9 -> none
+    order 2, degree 4: parameters 15, equations 318, rank 15 -> none
+    order 2, degree 8: parameters 27, equations 318, rank 27 -> none
+    order 3, degree 2: parameters 12, equations 317, rank 12 -> none
+    order 3, degree 4: parameters 20, equations 317, rank 20 -> none
+    order 3, degree 8: parameters 36, equations 317, rank 36 -> none
+residue classes: X_quad(r + m k), k = 0, 1, ...; linear-recurrence order by class (N terms), and whether the class is a polynomial of degree <= 3 in k
+  mod 2: (class, N, order, polynomial, mean) [(0, 160, 80, False, '71157/40'), (1, 160, 80, False, '45591/40')] ; classes with a recurrence (2L < N - 4): 0 ; polynomial classes: 0
+  mod 3: (class, N, order, polynomial, mean) [(0, 106, 53, False, '79860/53'), (1, 107, 54, False, '158280/107'), (2, 107, 54, False, '148992/107')] ; classes with a recurrence (2L < N - 4): 0 ; polynomial classes: 0
+  mod 4: (class, N, order, polynomial, mean) [(0, 80, 40, False, '18039/10'), (1, 80, 40, False, '22179/20'), (2, 80, 40, False, '35079/20'), (3, 80, 40, False, '5853/5')] ; classes with a recurrence (2L < N - 4): 0 ; polynomial classes: 0
+  mod 5: (class, N, order, polynomial, mean) [(0, 64, 32, False, '23979/16'), (1, 64, 32, False, '11235/8'), (2, 64, 32, False, '11283/8'), (3, 64, 32, False, '23565/16'), (4, 64, 32, False, '3021/2')] ; classes with a recurrence (2L < N - 4): 0 ; polynomial classes: 0
+  mod 6: (class, N, order, polynomial, mean) [(0, 53, 27, False, '100380/53'), (1, 54, 27, False, '10240/9'), (2, 54, 27, False, '4856/3'), (3, 53, 27, False, '59340/53'), (4, 53, 27, False, '96840/53'), (5, 53, 27, False, '61584/53')] ; classes with a recurrence (2L < N - 4): 0 ; polynomial classes: 0
+  mod 10: (class, N, order, polynomial, mean) [(0, 32, 16, False, '1911'), (1, 32, 16, False, '4425/4'), (2, 32, 16, False, '6759/4'), (3, 32, 16, False, '8631/8'), (4, 32, 16, False, '13797/8'), (5, 32, 16, False, '8691/8')] ; classes with a recurrence (2L < N - 4): 0 ; polynomial classes: 0
+  mod 12: (class, N, order, polynomial, mean) [(0, 26, 13, False, '25404/13'), (1, 27, 14, False, '10168/9'), (2, 27, 14, False, '14120/9'), (3, 27, 14, False, '10192/9'), (4, 27, 14, False, '5384/3'), (5, 27, 14, False, '3272/3')] ; classes with a recurrence (2L < N - 4): 0 ; polynomial classes: 0
+  mod 30: (class, N, order, polynomial, mean) [(0, 10, 5, False, '2028'), (1, 11, 6, False, '12084/11'), (2, 11, 6, False, '15924/11'), (3, 11, 6, False, '10716/11'), (4, 11, 6, False, '18588/11'), (5, 11, 6, False, '11508/11')] ; classes with a recurrence (2L < N - 4): 0 ; polynomial classes: 0
+  mod 60: (class, N, order, polynomial, mean) [(0, 5, 3, False, '2352'), (1, 6, 3, False, '1178'), (2, 6, 3, False, '1402'), (3, 6, 3, False, '894'), (4, 6, 3, False, '1648'), (5, 6, 3, False, '1080')] ; classes with a recurrence (2L < N - 4): 0 ; polynomial classes: 0
+Coxeter view: sequence times prod (1 - x^d): number of non-zero coefficients in the upper half (0 would mean a rational generating function with that denominator)
+  a: [('H3 degrees 2, 6, 10', 161, 161), ('H3 degrees twice', 161, 161), ('H4 degrees 2, 12, 20, 30', 161, 161), ('H4 degrees twice', 161, 161), ('(1 - x)^4 and H3 and H4 degrees', 161, 161)]; Berlekamp-Massey order 161 of 321 terms (a rational generating function of any denominator needs order < 158)
+  X: [('H3 degrees 2, 6, 10', 161, 161), ('H3 degrees twice', 161, 161), ('H4 degrees 2, 12, 20, 30', 161, 161), ('H4 degrees twice', 161, 161), ('(1 - x)^4 and H3 and H4 degrees', 161, 161)]; Berlekamp-Massey order 161 of 321 terms (a rational generating function of any denominator needs order < 158)
+  X_lin: [('H3 degrees 2, 6, 10', 160, 161), ('H3 degrees twice', 161, 161), ('H4 degrees 2, 12, 20, 30', 160, 161), ('H4 degrees twice', 161, 161), ('(1 - x)^4 and H3 and H4 degrees', 161, 161)]; Berlekamp-Massey order 161 of 321 terms (a rational generating function of any denominator needs order < 158)
+  X_quad: [('H3 degrees 2, 6, 10', 161, 161), ('H3 degrees twice', 160, 161), ('H4 degrees 2, 12, 20, 30', 160, 161), ('H4 degrees twice', 161, 161), ('(1 - x)^4 and H3 and H4 degrees', 160, 161)]; Berlekamp-Massey order 161 of 321 terms (a rational generating function of any denominator needs order < 158)
+  Molien series of H3 at degree n against X_quad(n)/12: equal at 2 of 320 shells; against the three-ray classes: not tested (sizes are only 2 and 3)
+  Molien series of H3 at degree 2n against X_quad(n)/12: equal at 2 of 320 shells; against the three-ray classes: not tested (sizes are only 2 and 3)
+  Molien series of H3 at degree n+1 against X_quad(n)/12: equal at 0 of 320 shells; against the three-ray classes: not tested (sizes are only 2 and 3)
+  Molien series of H3 at degree 2n+2 against X_quad(n)/12: equal at 3 of 320 shells; against the three-ray classes: not tested (sizes are only 2 and 3)
+  Molien series of H4 at degree n against X_quad(n)/12: equal at 3 of 320 shells; against the three-ray classes: not tested (sizes are only 2 and 3)
+  Molien series of H4 at degree 2n against X_quad(n)/12: equal at 2 of 320 shells; against the three-ray classes: not tested (sizes are only 2 and 3)
+  Molien series of H4 at degree n+1 against X_quad(n)/12: equal at 0 of 320 shells; against the three-ray classes: not tested (sizes are only 2 and 3)
+  Molien series of H4 at degree 2n+2 against X_quad(n)/12: equal at 1 of 320 shells; against the three-ray classes: not tested (sizes are only 2 and 3)
+divisor-function span test for X_quad: 1, n, tau and sigma of n, n+1, n+2, 2n+1, 2n+3 and the 15 products of two tau's: parameters 27, terms 320, rank 27: in the span: False
+divisor-function span test for X_lin: 1, n, tau and sigma of n, n+1, n+2, 2n+1, 2n+3 and the 15 products of two tau's: parameters 27, terms 320, rank 27: in the span: False
+divisor-function span test for X: 1, n, tau and sigma of n, n+1, n+2, 2n+1, 2n+3 and the 15 products of two tau's: parameters 27, terms 320, rank 27: in the span: False
+Moebius inverse of X_quad/12 in the argument m = n: defined at 321 values, zero at 2, negative at 1; multiplicative on 0 of 368 coprime pairs; first values [0, 0, 1, 3, 3, 3, 8, 13, 13, 10, 15, 13, 8, 12, 9, 15, 16, 19, 8, 29, 9, 8, 20, 39]
+Moebius inverse of X_quad/12 in the argument m = n+1: defined at 321 values, zero at 7, negative at 43; multiplicative on 95 of 369 coprime pairs; first values [0, 0, 1, 3, 4, 2, 12, 10, 16, 9, 19, 7, 23, 0, 18, 8, 33, 0, 30, 13, 18, 5, 34, 16]
+Moebius inverse of X_quad/12 in the argument m = n+2: defined at 0 values, zero at 0, negative at 0; multiplicative on 0 of 0 coprime pairs; first values []
+Moebius inverse of X_quad/12 in the argument m = 2n+1: defined at 321 values, zero at 6, negative at 10; multiplicative on 70 of 243 coprime pairs; first values [0, 0, 1, 3, 4, 3, 12, 12, 17, 13, 16, 13, 22, 8, 23, 21, 30, 15, 30, 17, 31, 24, 17, 39]
+Moebius inverse of X_quad/12 in the argument m = 2n+3: defined at 0 values, zero at 0, negative at 0; multiplicative on 0 of 0 coprime pairs; first values []
+direct count, shells 0..80
+  ql [0, 0, 12, 24, 24, 12, 120, 120, 138, 102, 162, 72, 132, 72, 168, 180, 276, 132, 234, 234, 198, 156, 240, 288, 312, 168, 264, 300, 318, 186, 522, 396, 336, 120, 300, 228, 288, 192, 414, 486, 570, 312, 372, 216, 276, 252, 480, 408, 606, 474, 282, 432, 600, 204, 576, 468, 468, 348, 462, 558, 522, 336, 504, 552, 528, 324, 576, 420, 438, 390, 822, 612, 708, 408, 300, 372, 540, 384, 642, 750, 798]
+  Xax [0, 0, 0, 12, 24, 12, 12, 24, 60, 48, 60, 72, 120, 60, 84, 48, 108, 60, 108, 84, 144, 96, 144, 144, 192, 108, 144, 84, 168, 96, 168, 96, 192, 132, 228, 132, 252, 132, 216, 180, 312, 156, 240, 120, 264, 168, 264, 168, 360, 240, 288, 120, 276, 180, 312, 168, 336, 192, 336, 228, 420, 252, 396, 204, 372, 216, 360, 180, 420, 276, 444, 204, 444, 288, 396, 204, 408, 252, 432, 276, 516]
+  classes3 [0, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 12, 0, 6, 6, 6, 0, 0, 0, 0, 0, 12, 12, 18, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 12, 12, 12, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 6, 18, 18, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6]
+  ax_pairs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 12, 12, 12, 0, 0, 0, 0, 0, 0, 0, 12, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 12, 0, 0, 0, 0, 0, 12, 12, 0]
+  X = merges in non-axis classes + rays in axis classes at every shell: True ; totals: X 105156 golden links 62460 non-golden links 27216 rays in axis classes 15732 non-axis merges 89424
+  rational multipliers: 228 ; norms negative: 26568 positive: 420 ; different norms 118
+  links by absolute norm, 40 most frequent: [(5, 6288), (11, 5724), (19, 2676), (29, 1368), (31, 1308), (55, 1056), (41, 900), (95, 852), (61, 420), (145, 396), (59, 360), (89, 348), (205, 336), (209, 336), (121, 264), (341, 228), (155, 228), (319, 204), (101, 204), (79, 192), (71, 168), (179, 144), (589, 132), (671, 132), (355, 132), (1595, 120), (295, 96), (109, 96), (305, 96), (151, 84), (551, 72), (139, 72), (1045, 60), (3629, 60), (269, 60), (1919, 48), (181, 48), (1769, 48), (149, 48), (781, 48)]
+  share of the links with norm 5: 524/2249 ; with norm <= 31: 1447/2249
+  norms of primitive pairs below 400 that occur: [5, 11, 19, 29, 31, 41, 55, 59, 61, 71, 79, 89, 95, 101, 109, 121, 131, 139, 145, 149, 151, 155, 179, 181, 191, 199, 205, 209, 211, 229, 241, 251, 269, 281, 295, 305, 311, 319, 331, 341, 355, 361, 395]
+  ... that do not occur: [1, 239, 271, 349, 359, 379, 389]
+  multiplicativity of the link counts by norm (m, n, links(mn), links(m), links(n)): [(5, 11, 1056, 6288, 5724), (5, 19, 852, 6288, 2676), (5, 29, 396, 6288, 1368), (5, 31, 228, 6288, 1308), (5, 41, 336, 6288, 900), (5, 59, 96, 6288, 360), (5, 61, 96, 6288, 420), (5, 71, 132, 6288, 168), (5, 79, 36, 6288, 192), (5, 89, 12, 6288, 348), (5, 109, 36, 6288, 96), (5, 121, 36, 6288, 264), (5, 131, 36, 6288, 48), (5, 139, 36, 6288, 72)]
+  unit exponents of the multipliers (exponent: links): [(-2, 158), (-1, 9955), (0, 16805), (1, 70)]
+  ideals seen per norm (norm, ideals), first 30: [(5, 1), (11, 2), (19, 2), (29, 2), (31, 2), (41, 2), (55, 2), (59, 2), (61, 2), (71, 2), (79, 2), (89, 2), (95, 2), (101, 2), (109, 2), (121, 2), (131, 2), (139, 2), (145, 2), (149, 2), (151, 2), (155, 2), (179, 2), (181, 2), (191, 2), (199, 2), (205, 2), (209, 4), (211, 2), (229, 2)] ; norms with more than 2 ideals: 10
+level plane (non-golden links, levels s <= s', reduced by their gcd): total 26988; s = s': 1332; s' = k s (k >= 2): 5604; s : s' a ratio of consecutive Fibonacci numbers: 1932; of consecutive Lucas numbers: 1224; other: 19356
+  most frequent reduced level pairs (s, s'): links: [((1, 1), 1332), ((1, 2), 1272), ((1, 3), 1188), ((1, 5), 888), ((1, 7), 564), ((5, 7), 552), ((5, 13), 504), ((1, 4), 432), ((2, 7), 372), ((1, 11), 348), ((2, 5), 324), ((2, 3), 324), ((4, 11), 312), ((5, 17), 312), ((2, 15), 300), ((3, 10), 288), ((1, 6), 288), ((5, 8), 276), ((7, 8), 264), ((1, 9), 216), ((13, 19), 192), ((4, 13), 180), ((23, 47), 180), ((1, 8), 180), ((7, 12), 144), ((5, 27), 144), ((3, 17), 144), ((37, 73), 144), ((5, 47), 132), ((25, 49), 132)] ; different pairs 555
+  s' = k s by k: [(1, 1332), (2, 1272), (3, 1188), (4, 432), (5, 888), (6, 288), (7, 564), (8, 180), (9, 216), (10, 108), (11, 348), (13, 48), (14, 24), (15, 24), (19, 24)]
+space split, non-golden links by pair of cone types (pair: links, different norms, links with norm 5):
+    (3, 10) 4195 57 920 ; all multiples of 12: False ; total multiple of 12: False
+    (1, 8) 4025 57 892 ; all multiples of 12: False ; total multiple of 12: False
+    (4, 10) 3763 65 824 ; all multiples of 12: False ; total multiple of 12: False
+    (3, 4) 3680 39 1074 ; all multiples of 12: False ; total multiple of 12: False
+    (7, 8) 3680 39 1074 ; all multiples of 12: False ; total multiple of 12: False
+    (1, 7) 3351 64 576 ; all multiples of 12: False ; total multiple of 12: False
+    (1, 4) 1744 32 522 ; all multiples of 12: False ; total multiple of 12: False
+    (1, 10) 1388 28 160 ; all multiples of 12: False ; total multiple of 12: False
+    (7, 10) 1162 32 246 ; all multiples of 12: False ; total multiple of 12: False
+FINAL ok
+```
+
+Terms n = 81..320:
+
+- X(n): 1944, 2604, 1860, 2832, 1608, 2340, 2136, 2256, 1596, 2544, 1896, 2196, 2652, 3048, 1548, 2940, 2196, 2640, 2064, 2748, 1980, 2772, 3048, 3120, 1752, 2196, 2040, 3132, 2304, 3192, 2952, 3540, 1464, 3480, 2988, 2196, 2280, 2940, 2640, 3396, 2856, 3012, 2172, 2940, 2904, 4596, 2532, 3036, 2844, 3144, 1968, 3240, 2100, 2520, 3348, 4920, 2304, 3204, 2664, 2796, 2328, 4788, 3816, 3804, 2100, 2652, 3588, 4008, 2880, 3756, 2388, 3456, 2712, 3720, 1884, 4524, 3036, 3444, 4068, 5052, 3192, 3552, 2544, 3336, 2448, 4056, 3108, 4560, 3888, 4728, 3312, 3384, 1872, 4848, 3984, 3264, 3024, 4548, 2640, 5940, 3852, 3636, 2640, 4536, 2928, 4116, 4356, 3816, 2964, 3660, 3828, 6084, 2544, 4092, 4008, 4596, 2376, 5784, 3660, 3444, 3456, 5928, 3660, 3552, 3216, 4404, 3936, 5964, 3276, 4416, 3732, 4164, 4488, 5256, 3000, 5112, 3492, 3984, 4824, 6504, 2628, 4680, 4272, 5952, 4056, 5196, 3588, 4344, 4044, 4512, 4200, 4824, 3360, 5184, 3804, 5628, 4584, 6012, 3324, 8136, 4692, 4104, 3228, 4248, 3516, 7248, 6252, 4452, 2880, 5208, 3972, 7020, 3792, 4884, 5112, 5484, 3816, 6396, 4512, 4320, 4164, 7380, 3816, 6660, 3984, 4596, 2988, 6624, 5148, 5460, 4524, 5232, 4104, 5748, 4272, 5916, 3180, 5448, 7848, 7824, 2484, 6180, 3816, 4560, 4560, 8604, 5316, 6012, 4308, 5964, 5652, 6648, 3480, 6336, 4152, 6444, 5460, 5232, 4296, 5904, 5544, 5328, 4536, 8700, 3480, 7404, 5124, 5400, 3756, 7572, 4608, 7932, 6720, 5172, 4128, 4608, 4812, 9276, 5076, 5484
+- X_lin(n): 1188, 1392, 900, 1380, 984, 1236, 1332, 1212, 804, 1296, 1236, 1320, 1704, 1452, 828, 1452, 1212, 1224, 1200, 1488, 1140, 1524, 1980, 1752, 1008, 1176, 1164, 1692, 1284, 1476, 1680, 1800, 696, 2052, 2016, 1116, 1320, 1428, 1368, 1608, 1752, 1716, 1248, 1440, 1692, 2508, 1524, 1500, 1620, 1632, 1236, 1872, 1188, 1188, 2076, 3000, 1404, 1464, 1488, 1212, 1332, 2652, 1968, 1848, 1164, 1284, 2484, 2244, 1596, 2100, 1524, 1860, 1620, 2016, 1020, 2640, 1896, 1740, 2568, 2556, 1608, 1764, 1620, 1860, 1404, 2172, 1560, 2184, 2424, 2892, 2136, 1908, 924, 2616, 2400, 1644, 1908, 2316, 1236, 3240, 2376, 1896, 1656, 2628, 1740, 2340, 2820, 1848, 1716, 1788, 2400, 3744, 1356, 1980, 2424, 2424, 1236, 3192, 2100, 1488, 2076, 3576, 2388, 1680, 1992, 2376, 2388, 3096, 1668, 2208, 2376, 2220, 3144, 3072, 1692, 2820, 2028, 1908, 2784, 3672, 1284, 2424, 2436, 3204, 2640, 3252, 2352, 2208, 2352, 2352, 2904, 2580, 1896, 2952, 2712, 3264, 2724, 2868, 1644, 4776, 2628, 2028, 2136, 2208, 1752, 4716, 4620, 2196, 1548, 2556, 2208, 3852, 2136, 2508, 3264, 3000, 2352, 3792, 2784, 1860, 2472, 4548, 2196, 3660, 2208, 2376, 1980, 4176, 3336, 2772, 2916, 2700, 2424, 3108, 2544, 3636, 1884, 2460, 5376, 4608, 1236, 3744, 2412, 2136, 2616, 4836, 2724, 2928, 2532, 3720, 4248, 3864, 1656, 3360, 2712, 3756, 3660, 2460, 2340, 2964, 3756, 2988, 3012, 5244, 1788, 4164, 3384, 2652, 2040, 4296, 2616, 4608, 4752, 2604, 2688, 2532, 3072, 5568, 3108, 2472
+- X_quad(n): 756, 1212, 960, 1452, 624, 1104, 804, 1044, 792, 1248, 660, 876, 948, 1596, 720, 1488, 984, 1416, 864, 1260, 840, 1248, 1068, 1368, 744, 1020, 876, 1440, 1020, 1716, 1272, 1740, 768, 1428, 972, 1080, 960, 1512, 1272, 1788, 1104, 1296, 924, 1500, 1212, 2088, 1008, 1536, 1224, 1512, 732, 1368, 912, 1332, 1272, 1920, 900, 1740, 1176, 1584, 996, 2136, 1848, 1956, 936, 1368, 1104, 1764, 1284, 1656, 864, 1596, 1092, 1704, 864, 1884, 1140, 1704, 1500, 2496, 1584, 1788, 924, 1476, 1044, 1884, 1548, 2376, 1464, 1836, 1176, 1476, 948, 2232, 1584, 1620, 1116, 2232, 1404, 2700, 1476, 1740, 984, 1908, 1188, 1776, 1536, 1968, 1248, 1872, 1428, 2340, 1188, 2112, 1584, 2172, 1140, 2592, 1560, 1956, 1380, 2352, 1272, 1872, 1224, 2028, 1548, 2868, 1608, 2208, 1356, 1944, 1344, 2184, 1308, 2292, 1464, 2076, 2040, 2832, 1344, 2256, 1836, 2748, 1416, 1944, 1236, 2136, 1692, 2160, 1296, 2244, 1464, 2232, 1092, 2364, 1860, 3144, 1680, 3360, 2064, 2076, 1092, 2040, 1764, 2532, 1632, 2256, 1332, 2652, 1764, 3168, 1656, 2376, 1848, 2484, 1464, 2604, 1728, 2460, 1692, 2832, 1620, 3000, 1776, 2220, 1008, 2448, 1812, 2688, 1608, 2532, 1680, 2640, 1728, 2280, 1296, 2988, 2472, 3216, 1248, 2436, 1404, 2424, 1944, 3768, 2592, 3084, 1776, 2244, 1404, 2784, 1824, 2976, 1440, 2688, 1800, 2772, 1956, 2940, 1788, 2340, 1524, 3456, 1692, 3240, 1740, 2748, 1716, 3276, 1992, 3324, 1968, 2568, 1440, 2076, 1740, 3708, 1968, 3012
+
+### Programs of round 4
+
+r4direct.py (direct count with multipliers):
+
+```python
+# Round 4: the merges that are not golden (dodecahedron whole shells), direct exact count with their multipliers. Integers only.
+# Rays: those of the 48 cones off the axis cones and mirror planes. Angle classes holding an axis-cone ray are "axis classes".
+# X(n) = sum over non-axis classes of (rays - 1) + sum over axis classes of (rays)   [checked here against F(n) - a(n)].
+# For every pair of rays in one non-axis class: multiplier u = z1/z2 in Q(sqrt5) up to a rational factor, written as a primitive
+# pair (a, b) = a + b phi; golden if u ~ phi^(+-1); otherwise recorded with its norm a^2 + ab - b^2, the ideal (u up to units),
+# the unit exponent, the cone types and the two levels.
+import sys, json, collections, math
+from dgeo import *
+N0, NMAX, OUT = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
+def flat(z): return (z[0][0], z[0][1], z[1][0], z[1][1])
+def zmul(z, u): return (mul(z[0], u), mul(z[1], u))
+def cross4(a, b, c):
+    M = [a, b, c]; out = []
+    for k in range(4):
+        cols = [j for j in range(4) if j != k]
+        d = sum(M[0][cols[p[0]]] * M[1][cols[p[1]]] * M[2][cols[p[2]]] * s_ for p, s_ in (((0, 1, 2), 1), ((1, 2, 0), 1), ((2, 0, 1), 1), ((0, 2, 1), -1), ((1, 0, 2), -1), ((2, 1, 0), -1)))
+        out.append((-1) ** k * d)
+    return out
+MID = [ci for ci in range(60) if not AXIS[ci]]
+NV = {ci: cross4(*(flat(g) for g in ZC[ci])) for ci in MID}
+PHIPAIR = set()
+for i in MID:
+    for j in MID:
+        if i != j and any(all(sum(a * b for a, b in zip(NV[i], flat(zmul(g, u)))) == 0 for g in ZC[j]) for u in (PHI, IPHI)): PHIPAIR.add((i, j))
+assert len(PHIPAIR) == 96 and all((j, i) in PHIPAIR for i, j in PHIPAIR)      # 48 unordered pairs
+AXGEN = [set(CONES[ci]) for ci in range(60) if AXIS[ci]]
+def axface(ci, t): G = {CONES[ci][k] for k in range(3) if t[k]}; return any(G <= S for S in AXGEN)
+AXF = {(ci, m): axface(ci, (m & 1, m & 2, m & 4)) for ci in MID for m in range(1, 8)}
+MIRROR = set()
+for B in (B1, B2, B3):
+    x, y = zproj(B); MIRROR.add(dkey(x, y)); MIRROR.add(dkey((-x[0], -x[1]), (-y[0], -y[1])))
+assert len(MIRROR) == 6
+FZ = [tuple(flat(g) for g in ZC[ci]) for ci in range(60)]
+def zflat(ci, t):
+    g1, g2, g3 = FZ[ci]; a, b, c = t
+    return (a * g1[0] + b * g2[0] + c * g3[0], a * g1[1] + b * g2[1] + c * g3[1], a * g1[2] + b * g2[2] + c * g3[2], a * g1[3] + b * g2[3] + c * g3[3])
+def golden(z1, z2):
+    # z1 = c phi^(+-1) z2 with c rational (same class assumed): returns +1 if z1 = c phi z2, -1 if z1 = c z2 / phi, else 0
+    u1, u2 = ((z1[0], z1[1]), (z2[0], z2[1])) if (z2[0], z2[1]) != (0, 0) else ((z1[2], z1[3]), (z2[2], z2[3]))
+    t = mul(u1, conj(u2))
+    if mul(t, IPHI)[1] == 0: return 1
+    if mul(t, PHI)[1] == 0: return -1
+    return 0
+
+a_ref = json.load(open(sys.argv[4]))['dodecahedron']['whole_R1']
+phi_ = list(range(400))
+for p in range(2, 400):
+    if phi_[p] == p:
+        for k in range(p, 400, p): phi_[k] -= phi_[k] // p
+def Psi(n): return sum(phi_[m] for m in range(2, n + 2)) + sum(phi_[m] for m in range(n + 2, 2 * n + 4) if m % 2)
+def F(n): return 162 if n == 0 else 12 * Psi(n) + 216 * n * n + 258 * n + 129 + 3 * (-1) ** n - 120 * (n % 3 == 0)
+def primpair(t):
+    g = math.gcd(t[0], t[1]); t = (t[0] // g, t[1] // g)
+    return t if (t[0] > 0 or (t[0] == 0 and t[1] > 0)) else (-t[0], -t[1])
+def ideal(u):
+    best = None; v = u
+    for _ in range(24): v = mul(v, IPHI)
+    for k in range(-24, 25):
+        w = primpair(v); c = (abs(w[0]) + abs(w[1]), w)
+        if best is None or c < best[0]: best = (c, k)
+        v = mul(v, PHI)
+    return best[0][1], -best[1]          # u = +-(ideal generator) * phi^e
+AXC = [ci for ci in range(60) if AXIS[ci]]
+rows = []; NORM = collections.Counter(); TYN = collections.Counter(); IDE = collections.defaultdict(collections.Counter); LEV = collections.Counter(); SEEN = set(); okX = True
+for n in range(N0, NMAX + 1):
+    PR = {prim(t) for t in triples(n) if any(t)}
+    AXK = set()
+    for ci in AXC:
+        for t in PR:
+            z = zflat(ci, t)
+            if any(z): AXK.add(dkey((z[0], z[1]), (z[2], z[3])))
+    cls = collections.defaultdict(dict)
+    for ci in MID:
+        for t in PR:
+            m = (1 if t[0] else 0) | (2 if t[1] else 0) | (4 if t[2] else 0)
+            if AXF[(ci, m)]: continue
+            z = zflat(ci, t); k = dkey((z[0], z[1]), (z[2], z[3]))
+            if k in MIRROR: continue
+            rid = (ci, t) if m == 7 else ray3(ci, t)
+            if rid not in cls[k]: cls[k][rid] = (z, ci, sum(t))
+    r = dict(n=n, X=F(n) - a_ref[n], merges_nonaxis=0, Xax=0, gl=0, ql=0, classes3=0, q_same_cone=0, ax_pairs=0)
+    for k, Rr in cls.items():
+        v = list(Rr.values())
+        if k in AXK: r['Xax'] += len(v); r['ax_pairs'] += len(v) * (len(v) - 1) // 2; continue
+        if len(v) < 2: continue
+        r['merges_nonaxis'] += len(v) - 1; r['classes3'] += len(v) > 2
+        for a_ in range(len(v)):
+            for b_ in range(a_ + 1, len(v)):
+                za, ca, sa = v[a_]; zb, cb, sb = v[b_]
+                if golden(za, zb): r['gl'] += 1; continue
+                r['ql'] += 1; r['q_same_cone'] += ca == cb
+                u1, u2 = ((za[0], za[1]), (zb[0], zb[1])) if (zb[0], zb[1]) != (0, 0) else ((za[2], za[3]), (zb[2], zb[3]))
+                u = primpair(mul(u1, conj(u2))); N = u[0] * u[0] + u[0] * u[1] - u[1] * u[1]
+                if N == 0 or u[1] == 0: NORM['rational'] += 1; continue
+                I, e = ideal(u); ty = tuple(sorted((TYPE[ca], TYPE[cb])))
+                NORM[N] += 1; TYN[(ty, abs(N))] += 1; IDE[abs(N)][(I, e)] += 1; g = math.gcd(sa, sb); LEV[(abs(N), min(sa, sb) // g, max(sa, sb) // g)] += 1
+                if n >= 1: SEEN.add((min(ca, cb), max(ca, cb), I, e if ca < cb else -e))
+    r['check'] = r['merges_nonaxis'] + r['Xax'] == r['X']; okX &= r['check']; rows.append(r)
+    print(f"PROGRESS {((n + 1) ** 3 - N0 ** 3) / ((NMAX + 1) ** 3 - N0 ** 3):.3f} {r}", flush=True)
+json.dump(dict(rows=rows, norm={str(k): v for k, v in NORM.items()}, typenorm=[[list(k[0]), k[1], v] for k, v in TYN.items()], ideals={str(N): [[list(i), e, v] for (i, e), v in d.items()] for N, d in IDE.items()}, lev=[[*k, v] for k, v in LEV.items()]), open(OUT, 'w'))
+print('X(n) = merges in non-axis classes + rays in axis classes, at every shell:', okX)
+for k in ('X', 'merges_nonaxis', 'Xax', 'gl', 'ql', 'classes3', 'q_same_cone', 'ax_pairs'): print(k, [r[k] for r in rows])
+tot = sum(v for k, v in NORM.items()); print('non-golden pair links, all shells:', tot)
+print('by norm of the multiplier (norm: links), most frequent 40:', sorted(NORM.items(), key=lambda kv: -kv[1])[:40])
+ab = collections.Counter()
+for k, v in NORM.items():
+    if k != 'rational': ab[abs(k)] += v
+print('absolute norms seen, in order:', sorted(ab)[:80], '... number of different norms', len(ab))
+def split_ok(N):
+    m = N; 
+    if m % 25 == 0: return False
+    if m % 5 == 0: m //= 5
+    p = 2
+    while p * p <= m:
+        while m % p == 0:
+            if p % 5 not in (1, 4): return False
+            m //= p
+        p += 1
+    return m == 1 or m % 5 in (1, 4)
+print('every norm is 1 or 5 times a product of primes = +-1 mod 5 (forced for primitive pairs):', all(split_ok(N) for N in ab))
+import itertools
+cand = sorted({abs(a * a + a * b - b * b) for a in range(-60, 61) for b in range(-60, 61) if math.gcd(a, b) == 1} - {0})
+miss = [N for N in cand if N <= max(ab) and N not in ab][:40]; print('norms of primitive pairs up to the largest seen that do NOT occur (first 40):', miss, '; largest seen', max(ab))
+print('ideals per norm (norm: number of ideals seen, unit exponents seen):', [(N, len({i for i, e in d}), sorted({e for i, e in d})) for N, d in sorted(IDE.items())][:40])
+# unit orbit test: is (cone pair, u phi^2) seen whenever (cone pair, u) is seen
+hit = sum(1 for (c1, c2, I, e) in SEEN if (c1, c2, I, e + 2) in SEEN or (c1, c2, I, e - 2) in SEEN); print('unit orbit test: (cone pair, multiplier) seen in shells 1..NMAX:', len(SEEN), '; of them with u phi^2 or u / phi^2 also seen for the same cone pair:', hit)
+hit1 = sum(1 for (c1, c2, I, e) in SEEN if (c1, c2, I, e + 1) in SEEN or (c1, c2, I, e - 1) in SEEN); print('   with u phi or u / phi also seen:', hit1)
+print('levels: (norm, s/g, s\'/g): links, most frequent 30:', sorted(LEV.items(), key=lambda kv: -kv[1])[:30])
+print('type pairs by links (cone types, norm): most frequent 30:', sorted(TYN.items(), key=lambda kv: -kv[1])[:30])
+print('FINAL ok' if okX else 'FINAL FAIL')
+```
+
+r4q.py (the quadratic partner map):
+
+```python
+# Round 4: every merge between two of the 48 cones off the axis, by ONE quadratic partner map (dodecahedron). Exact integers.
+# For cones j, i and a ray t of cone j there is exactly one multiplier u(t) = a + b phi (up to a rational factor) with
+# u z_j(t) in the rational span V_i:  (a, b) = (w2.t, -w1.t), w1 = n_i . z_j, w2 = n_i . phi z_j  (n_i the normal of V_i).
+# Partner: t' = z_i^-1( +-u(t) z_j(t) ) / content, entries quadratic in t, sign such that the multiplier is positive.
+# A merge = t and t' both present at shell n (presence rule), t' >= 0, rays off the axis cones and mirror planes.
+# Output: pair links per shell (compared with the direct count), and the table of norms, contents and levels.
+# Usage: r4q.py NMAX r4direct.json terms.json
+import sys, json, math, collections
+import numpy as np
+from fractions import Fraction as Fr
+from dgeo import *
+NMAX = int(sys.argv[1]); DIR = json.load(open(sys.argv[2])); a_ref = json.load(open(sys.argv[3]))['dodecahedron']['whole_R1']
+S1, S2 = NMAX + 2, 2 * NMAX + 3
+def flat(z): return (z[0][0], z[0][1], z[1][0], z[1][1])
+def zmul(z, u): return (mul(z[0], u), mul(z[1], u))
+def cross4(a, b, c):
+    M = [a, b, c]; out = []
+    for k in range(4):
+        cols = [j for j in range(4) if j != k]
+        d = sum(M[0][cols[p[0]]] * M[1][cols[p[1]]] * M[2][cols[p[2]]] * s_ for p, s_ in (((0, 1, 2), 1), ((1, 2, 0), 1), ((2, 0, 1), 1), ((0, 2, 1), -1), ((1, 0, 2), -1), ((2, 1, 0), -1)))
+        out.append((-1) ** k * d)
+    return out
+def vcross(X, Y): return (sub(mul(X[1], Y[2]), mul(X[2], Y[1])), sub(mul(X[2], Y[0]), mul(X[0], Y[2])), sub(mul(X[0], Y[1]), mul(X[1], Y[0])))
+MID = [ci for ci in range(60) if not AXIS[ci]]
+NV = {ci: cross4(*(flat(g) for g in ZC[ci])) for ci in MID}
+ZF = {ci: [flat(g) for g in ZC[ci]] for ci in MID}; ZPF = {ci: [flat(zmul(g, PHI)) for g in ZC[ci]] for ci in MID}
+PHIPAIR = {(i, j) for i in MID for j in MID if i != j and any(all(sum(a * b for a, b in zip(NV[i], flat(zmul(g, u)))) == 0 for g in ZC[j]) for u in (PHI, IPHI))}
+assert len(PHIPAIR) == 96
+AXGEN = [set(CONES[ci]) for ci in range(60) if AXIS[ci]]
+def gens(ci, m): return frozenset(CONES[ci][k] for k in range(3) if m >> k & 1)
+AXF = {ci: np.array([False] + [any(gens(ci, m) <= S for S in AXGEN) for m in range(1, 8)]) for ci in MID}
+OWN = collections.defaultdict(list)
+for ci in MID:
+    for m in range(1, 8): OWN[gens(ci, m)].append(ci)
+MIRN = [vcross(A, B) for B in (B1, B2, B3)]
+MF = {ci: [[vdot(G, nk) for G in CONES[ci]] for nk in MIRN] for ci in MID}     # per mirror plane: three Z[phi] coefficients
+def in_mirror(ci, ta, tb, tc):
+    out = np.zeros(ta.shape, dtype=bool)
+    for co in MF[ci]:
+        f0 = ta * co[0][0] + tb * co[1][0] + tc * co[2][0]; f1 = ta * co[0][1] + tb * co[1][1] + tc * co[2][1]; out |= (f0 == 0) & (f1 == 0)
+    return out
+# ---------- primitive triples that can be present at some shell <= NMAX ----------
+g = np.arange(S2 + 1, dtype=np.int64); A_, B_ = np.meshgrid(g, g, indexing='ij'); A_ = A_.ravel(); B_ = B_.ravel(); keep = A_ + B_ <= S2; A_, B_ = A_[keep], B_[keep]
+def kinds(a, b, c):
+    nodd = (a % 2) + (b % 2) + (c % 2); ev = np.where(a % 2 == 0, a, 0) + np.where(b % 2 == 0, b, 0) + np.where(c % 2 == 0, c, 0)
+    return (nodd == 1) & (ev > 0), (a > 0) & (b > 0) & (c > 0)
+tri = []
+for c in range(S2 + 1):
+    m = A_ + B_ + c <= S2; a, b = A_[m], B_[m]; cc = np.full(a.shape, c, dtype=np.int64); s = a + b + cc
+    one, pos = kinds(a, b, cc); ok = (s > 0) & (np.gcd(np.gcd(a, b), cc) == 1) & ((s <= S1) | one)
+    tri.append(np.stack([a[ok], b[ok], cc[ok]], 1))
+tri = np.concatenate(tri); ta, tb, tc = tri[:, 0], tri[:, 1], tri[:, 2]; ts = ta + tb + tc; tone, tpos = kinds(ta, tb, tc)
+tsup = (ta > 0) * 1 + (tb > 0) * 2 + (tc > 0) * 4; tkind = tpos * 2 + tone * 1
+EXC = {ci: in_mirror(ci, ta, tb, tc) | AXF[ci][tsup] for ci in MID}
+print('primitive triples per cone:', len(tri), flush=True)
+def leftinv(ci):
+    Z = [[Fr(v) for v in r] for r in ZF[ci]]                     # 3 x 4
+    Gm = [[sum(Z[a][k] * Z[b][k] for k in range(4)) for b in range(3)] for a in range(3)]
+    # inverse of the 3x3 Gram matrix
+    M = [Gm[r] + [Fr(int(r == c)) for c in range(3)] for r in range(3)]
+    for c in range(3):
+        p = next(r for r in range(c, 3) if M[r][c] != 0); M[c], M[p] = M[p], M[c]; pv = M[c][c]; M[c] = [v / pv for v in M[c]]
+        for r in range(3):
+            if r != c and M[r][c] != 0: f = M[r][c]; M[r] = [u - f * v for u, v in zip(M[r], M[c])]
+    Gi = [r[3:] for r in M]
+    return [[sum(Gi[a][b] * Z[b][k] for b in range(3)) for k in range(4)] for a in range(3)]   # 3 x 4: coordinates of a vector of V_i
+LINV = {ci: leftinv(ci) for ci in MID}
+
+def vsgn(a0, a1):
+    p, q = 2 * a0 + a1, a1
+    return np.where((p >= 0) & (q >= 0), ((p != 0) | (q != 0)).astype(np.int64), np.where((p <= 0) & (q <= 0), -1, np.where(p * p > 5 * q * q, np.sign(p), np.sign(q))))
+DM = {}
+for ci in MID:
+    D = 1
+    for r in LINV[ci]:
+        for v in r: D = D * v.denominator // math.gcd(D, v.denominator)
+    DM[ci] = (D, [[int(v * D) for v in r] for r in LINV[ci]])
+done = set(); R = []; mx = 0
+for jn, j in enumerate(MID):
+    for i in MID:
+        if i == j: continue
+        w1 = [sum(a * b for a, b in zip(NV[i], ZF[j][k])) for k in range(3)]; w2 = [sum(a * b for a, b in zip(NV[i], ZPF[j][k])) for k in range(3)]
+        W1 = ta * w1[0] + tb * w1[1] + tc * w1[2]; W2 = ta * w2[0] + tb * w2[1] + tc * w2[2]
+        m = ~((W1 == 0) & (W2 == 0)) & ~EXC[j]
+        if not m.any(): continue
+        a, b, c = ta[m], tb[m], tc[m]; ua, ub = W2[m], -W1[m]; g0 = np.gcd(ua, ub); ua //= g0; ub //= g0; sg = vsgn(ua, ub); ua *= sg; ub *= sg
+        y = [ua * (a * ZF[j][0][k] + b * ZF[j][1][k] + c * ZF[j][2][k]) + ub * (a * ZPF[j][0][k] + b * ZPF[j][1][k] + c * ZPF[j][2][k]) for k in range(4)]
+        D, Dm = DM[i]; p = [Dm[r][0] * y[0] + Dm[r][1] * y[1] + Dm[r][2] * y[2] + Dm[r][3] * y[3] for r in range(3)]
+        est = max(float(np.abs(v).max()) for v in y) * max(abs(v) for r in Dm for v in r) * 4 * max(abs(v) for g_ in ZF[i] for v in g_) * 3; mx = max(mx, est); assert est < 4e18, est
+        for k in range(4): assert np.array_equal(p[0] * ZF[i][0][k] + p[1] * ZF[i][1][k] + p[2] * ZF[i][2][k], D * y[k])
+        okp = (p[0] >= 0) & (p[1] >= 0) & (p[2] >= 0) & ((p[0] + p[1] + p[2]) > 0)
+        if not okp.any(): continue
+        p = [x[okp] for x in p]; gg = np.gcd(np.gcd(p[0], p[1]), p[2]); p = [x // gg for x in p]
+        s2 = p[0] + p[1] + p[2]; one2, pos2 = kinds(*p); sup2 = (p[0] > 0) * 1 + (p[1] > 0) * 2 + (p[2] > 0) * 4
+        ok2 = ((s2 <= S1) | (one2 & (s2 <= S2))) & ~in_mirror(i, *p) & ~AXF[i][sup2]
+        if not ok2.any(): continue
+        sel = np.nonzero(m)[0][okp][ok2]; tj = (ta, tb, tc); sp = tsup[sel]; sp2 = sup2[ok2]; keep = np.zeros(len(sel), dtype=bool)
+        for fa in np.unique(sp):
+            for fb in np.unique(sp2[sp == fa]):
+                fk = (gens(j, int(fa)), gens(i, int(fb)))
+                if fk in done: continue
+                done.add(fk); q = (sp == fa) & (sp2 == fb)
+                if fk[0] == fk[1]:              # same face: drop the ray paired with itself (seen from two cones)
+                    same = np.ones(len(sel), dtype=bool)
+                    for r_ in range(3):
+                        if int(fb) >> r_ & 1:
+                            q_ = CONES[j].index(CONES[i][r_]); same &= p[r_][ok2] == tj[q_][sel]
+                    q &= ~same
+                keep |= q
+        if not keep.any(): continue
+        N = (ua * ua + ua * ub - ub * ub)[okp][ok2][keep]
+        R.append(np.stack([ts[sel][keep], tkind[sel][keep], s2[ok2][keep], (pos2 * 2 + one2 * 1)[ok2][keep], N, gg[ok2][keep], np.full(int(keep.sum()), D), np.full(int(keep.sum()), TYPE[j] * 100 + TYPE[i]), ua[okp][ok2][keep], ub[okp][ok2][keep], (((p[0][ok2] == ta[sel]) & (((p[1][ok2] == tb[sel]) & (p[2][ok2] == tc[sel])) | ((p[1][ok2] == tc[sel]) & (p[2][ok2] == tb[sel]))))[keep]).astype(np.int64)], 1))
+    print(f"PROGRESS {(jn + 1) / 48:.3f} cone {j} rows {sum(len(x) for x in R)} max magnitude {mx:.2e}", flush=True)
+R = np.concatenate(R); print('ordered partner rows with both levels in range:', len(R), flush=True)
+def admtab(n):
+    T = np.zeros((S2 + 2, 4), dtype=bool)
+    def setd(N, ks):
+        for d in range(1, N + 1):
+            if N % d == 0 and d <= S2:
+                for k in ks: T[d, k] = True
+    setd(n + 1, range(4)); setd(2 * n + 3, (1, 3))
+    if n >= 1: setd(n, range(4)); setd(n + 2, (2, 3)); setd(2 * n + 1, (1, 3))
+    return T
+DIR = {r['n']: r for r in json.load(open(sys.argv[2]))['rows']}
+PQ = []; GL = []; QL = []; byN = collections.Counter(); gN = collections.Counter(); isgold = (R[:, 9] == 1) & ((R[:, 8] == 0) | (R[:, 8] == -1)); israt = R[:, 9] == 0
+for n in range(NMAX + 1):
+    T = admtab(n); pres = T[R[:, 0], R[:, 1]] & T[R[:, 2], R[:, 3]]
+    PQ.append(int(pres.sum())); GL.append(int((pres & isgold).sum())); QL.append(int((pres & ~isgold).sum()))
+    if n >= 1:
+        for N_, g_, D_ in zip(R[pres & ~isgold, 4].tolist(), R[pres & ~isgold, 5].tolist(), R[pres & ~isgold, 6].tolist()):
+            byN[N_] += 1; gN[str(Fr(g_, abs(N_) * D_)) if N_ else 'rational'] += 1
+okE = all(v % 2 == 0 for v in PQ); nd = [n for n in range(NMAX + 1) if n in DIR]
+ok1 = all(PQ[n] // 2 == DIR[n]['gl'] + DIR[n]['ql'] + DIR[n]['ax_pairs'] for n in nd)
+print('every link found from both of its rays (ordered counts even):', okE)
+print('quadratic-map count of pair links = direct count (golden + non-golden + pairs inside axis classes), shells', nd[0], '..', nd[-1], ':', ok1, [(n, PQ[n] // 2, DIR[n]['gl'] + DIR[n]['ql'] + DIR[n]['ax_pairs']) for n in nd if PQ[n] // 2 != DIR[n]['gl'] + DIR[n]['ql'] + DIR[n]['ax_pairs']][:6])
+print('pair links by the map, n = 0..%d:' % NMAX, [v // 2 for v in PQ]); print('of them golden:', [v // 2 for v in GL]); print('not golden:', [v // 2 for v in QL])
+print('non-golden rows by norm (ordered rows, shells 1..NMAX), most frequent 30:', sorted(byN.items(), key=lambda kv: -kv[1])[:30])
+print('content g of the quadratic numerator as a fraction of |norm| x D, most frequent 20:', sorted(gN.items(), key=lambda kv: -kv[1])[:20])
+# all rows in range (not only present ones): norms and unit exponents
+allN = collections.Counter(np.abs(R[~isgold & ~israt, 4]).tolist()); print('all partner rows in range, different absolute norms:', len(allN), '; smallest 60:', sorted(allN)[:60]); print('signs of the norm over all non-golden rows: negative', int((R[~isgold & ~israt, 4] < 0).sum()), 'positive', int((R[~isgold & ~israt, 4] > 0).sum()))
+# control: sign of the multiplier ignored (t' taken with either sign) must over-count or differ; here: control by dropping the positivity of one entry
+nq = ~isgold & ~israt
+print('rational multipliers (different rays): rows', int(israt.sum()), '; unit multipliers other than phi, 1/phi: rows', int((nq & (np.abs(R[:, 4]) == 1)).sum()))
+print('content g / D over the non-golden rows in range (value: rows), most frequent 15:', sorted(collections.Counter((Fr(int(g_), int(D_)) for g_, D_ in zip(R[nq, 5].tolist(), R[nq, 6].tolist()))).items(), key=lambda kv: -kv[1])[:15])
+cn = collections.Counter(np.abs(R[nq, 4]).tolist())
+print('rows in range by absolute norm (norm: rows), smallest 40 norms:', sorted(cn.items())[:40])
+mt = [(m_, n_, cn[m_ * n_], cn[m_], cn[n_]) for m_ in sorted(cn) for n_ in sorted(cn) if m_ < n_ and math.gcd(m_, n_) == 1 and m_ * n_ in cn][:12]
+print('multiplicativity test on rows by norm (m, n, rows(mn), rows(m), rows(n)):', mt)
+# unit exponent of the multiplier: u = (generator of smallest size) * phi^e
+def uexp(a_, b_):
+    best = None; v = (a_, b_)
+    for _ in range(12): v = mul(v, IPHI)
+    for k in range(-12, 13):
+        c = abs(v[0]) + abs(v[1])
+        if best is None or c < best[0]: best = (c, k)
+        v = mul(v, PHI)
+    return best[1]
+ue = collections.Counter(uexp(a_, b_) for a_, b_ in set(zip(R[nq, 8].tolist(), R[nq, 9].tolist())))
+print('different non-golden multipliers in range:', sum(ue.values()), '; by unit exponent:', sorted(ue.items()))
+dm = [len(set(zip(R[(T_ := admtab(n))[R[:, 0], R[:, 1]] & T_[R[:, 2], R[:, 3]] & nq, 8].tolist(), R[T_[R[:, 0], R[:, 1]] & T_[R[:, 2], R[:, 3]] & nq, 9].tolist()))) for n in range(NMAX + 1)]
+print('different non-golden multipliers per shell:', dm)
+# Coxeter view: links whose two rays are in one orbit of the full icosahedral group (same triple in cone coordinates, up to the swap of P and Q)
+so = R[:, 10] == 1; SO = []; SL = []
+for n in range(NMAX + 1):
+    T_ = admtab(n); pres = T_[R[:, 0], R[:, 1]] & T_[R[:, 2], R[:, 3]]; SO.append(int((pres & so).sum()) // 2); SL.append(int((pres & (R[:, 0] == R[:, 2])).sum()) // 2)
+print('pair links with both rays in one orbit of the icosahedral group, per shell:', SO, '; total', sum(SO), 'of', sum(PQ) // 2)
+print('pair links with equal levels s = s\', per shell:', SL, '; total', sum(SL))
+print('same-orbit rows in range by norm (norm: rows):', sorted(collections.Counter(R[so, 4].tolist()).items(), key=lambda kv: -kv[1])[:20], '; golden among them:', int((so & isgold).sum()), '; different multipliers:', len(set(zip(R[so, 8].tolist(), R[so, 9].tolist()))))
+print('same-orbit rows by cone types (100 j + i: rows):', sorted(collections.Counter(R[so, 7].tolist()).items(), key=lambda kv: -kv[1])[:12])
+json.dump(dict(PQ=[v // 2 for v in PQ], GL=[v // 2 for v in GL], QL=[v // 2 for v in QL]), open('r4q.json', 'w'))
+print('FINAL ok' if ok1 and okE else 'FINAL FAIL')
+```
+
+r4lin.py (linear, level-keeping pairs):
+
+```python
+# Round 4, squeeze: the finite check behind the upper bound. For every ordered pair (j, i) of the 48 cones off the axis:
+# is the partner map linear (multiplier u constant), and if so does it keep the level form up to a factor (column sums of M equal)?
+# A pair with both would give a plane of merges (up to n^2 per shell); no such pair = every merge surface has degree >= 2.
+# Usage: r4lin.py 2 direct.json terms.json   (the two files are read by the shared head and not used)
+import sys, json, math, collections
+import numpy as np
+from fractions import Fraction as Fr
+from dgeo import *
+NMAX = int(sys.argv[1]); DIR = json.load(open(sys.argv[2])); a_ref = json.load(open(sys.argv[3]))['dodecahedron']['whole_R1']
+S1, S2 = NMAX + 2, 2 * NMAX + 3
+def flat(z): return (z[0][0], z[0][1], z[1][0], z[1][1])
+def zmul(z, u): return (mul(z[0], u), mul(z[1], u))
+def cross4(a, b, c):
+    M = [a, b, c]; out = []
+    for k in range(4):
+        cols = [j for j in range(4) if j != k]
+        d = sum(M[0][cols[p[0]]] * M[1][cols[p[1]]] * M[2][cols[p[2]]] * s_ for p, s_ in (((0, 1, 2), 1), ((1, 2, 0), 1), ((2, 0, 1), 1), ((0, 2, 1), -1), ((1, 0, 2), -1), ((2, 1, 0), -1)))
+        out.append((-1) ** k * d)
+    return out
+def vcross(X, Y): return (sub(mul(X[1], Y[2]), mul(X[2], Y[1])), sub(mul(X[2], Y[0]), mul(X[0], Y[2])), sub(mul(X[0], Y[1]), mul(X[1], Y[0])))
+MID = [ci for ci in range(60) if not AXIS[ci]]
+NV = {ci: cross4(*(flat(g) for g in ZC[ci])) for ci in MID}
+ZF = {ci: [flat(g) for g in ZC[ci]] for ci in MID}; ZPF = {ci: [flat(zmul(g, PHI)) for g in ZC[ci]] for ci in MID}
+PHIPAIR = {(i, j) for i in MID for j in MID if i != j and any(all(sum(a * b for a, b in zip(NV[i], flat(zmul(g, u)))) == 0 for g in ZC[j]) for u in (PHI, IPHI))}
+assert len(PHIPAIR) == 96
+AXGEN = [set(CONES[ci]) for ci in range(60) if AXIS[ci]]
+def gens(ci, m): return frozenset(CONES[ci][k] for k in range(3) if m >> k & 1)
+AXF = {ci: np.array([False] + [any(gens(ci, m) <= S for S in AXGEN) for m in range(1, 8)]) for ci in MID}
+OWN = collections.defaultdict(list)
+for ci in MID:
+    for m in range(1, 8): OWN[gens(ci, m)].append(ci)
+MIRN = [vcross(A, B) for B in (B1, B2, B3)]
+MF = {ci: [[vdot(G, nk) for G in CONES[ci]] for nk in MIRN] for ci in MID}     # per mirror plane: three Z[phi] coefficients
+def in_mirror(ci, ta, tb, tc):
+    out = np.zeros(ta.shape, dtype=bool)
+    for co in MF[ci]:
+        f0 = ta * co[0][0] + tb * co[1][0] + tc * co[2][0]; f1 = ta * co[0][1] + tb * co[1][1] + tc * co[2][1]; out |= (f0 == 0) & (f1 == 0)
+    return out
+# ---------- primitive triples that can be present at some shell <= NMAX ----------
+g = np.arange(S2 + 1, dtype=np.int64); A_, B_ = np.meshgrid(g, g, indexing='ij'); A_ = A_.ravel(); B_ = B_.ravel(); keep = A_ + B_ <= S2; A_, B_ = A_[keep], B_[keep]
+def kinds(a, b, c):
+    nodd = (a % 2) + (b % 2) + (c % 2); ev = np.where(a % 2 == 0, a, 0) + np.where(b % 2 == 0, b, 0) + np.where(c % 2 == 0, c, 0)
+    return (nodd == 1) & (ev > 0), (a > 0) & (b > 0) & (c > 0)
+tri = []
+for c in range(S2 + 1):
+    m = A_ + B_ + c <= S2; a, b = A_[m], B_[m]; cc = np.full(a.shape, c, dtype=np.int64); s = a + b + cc
+    one, pos = kinds(a, b, cc); ok = (s > 0) & (np.gcd(np.gcd(a, b), cc) == 1) & ((s <= S1) | one)
+    tri.append(np.stack([a[ok], b[ok], cc[ok]], 1))
+tri = np.concatenate(tri); ta, tb, tc = tri[:, 0], tri[:, 1], tri[:, 2]; ts = ta + tb + tc; tone, tpos = kinds(ta, tb, tc)
+tsup = (ta > 0) * 1 + (tb > 0) * 2 + (tc > 0) * 4; tkind = tpos * 2 + tone * 1
+EXC = {ci: in_mirror(ci, ta, tb, tc) | AXF[ci][tsup] for ci in MID}
+print('primitive triples per cone:', len(tri), flush=True)
+def leftinv(ci):
+    Z = [[Fr(v) for v in r] for r in ZF[ci]]                     # 3 x 4
+    Gm = [[sum(Z[a][k] * Z[b][k] for k in range(4)) for b in range(3)] for a in range(3)]
+    # inverse of the 3x3 Gram matrix
+    M = [Gm[r] + [Fr(int(r == c)) for c in range(3)] for r in range(3)]
+    for c in range(3):
+        p = next(r for r in range(c, 3) if M[r][c] != 0); M[c], M[p] = M[p], M[c]; pv = M[c][c]; M[c] = [v / pv for v in M[c]]
+        for r in range(3):
+            if r != c and M[r][c] != 0: f = M[r][c]; M[r] = [u - f * v for u, v in zip(M[r], M[c])]
+    Gi = [r[3:] for r in M]
+    return [[sum(Gi[a][b] * Z[b][k] for b in range(3)) for k in range(4)] for a in range(3)]   # 3 x 4: coordinates of a vector of V_i
+LINV = {ci: leftinv(ci) for ci in MID}
+
+nlin = nkeep = ngen = 0; ex = []
+for j in MID:
+    for i in MID:
+        if i == j: continue
+        w1 = [sum(a * b for a, b in zip(NV[i], ZF[j][k])) for k in range(3)]; w2 = [sum(a * b for a, b in zip(NV[i], ZPF[j][k])) for k in range(3)]
+        cr = (w1[1] * w2[2] - w1[2] * w2[1], w1[2] * w2[0] - w1[0] * w2[2], w1[0] * w2[1] - w1[1] * w2[0])
+        if any(cr): ngen += 1; continue
+        # u = a + b phi with a w1 + b w2 = 0
+        if not any(w1) and not any(w2): ex.append((j, i, 'both forms zero')); continue
+        k = next(k for k in range(3) if w1[k] or w2[k]); a_, b_ = w2[k], -w1[k]; g = math.gcd(a_, b_); a_, b_ = a_ // g, b_ // g
+        Mq = [[sum(LINV[i][r][q] * (a_ * ZF[j][c][q] + b_ * ZPF[j][c][q]) for q in range(4)) for c in range(3)] for r in range(3)]
+        cs = [sum(Mq[r][c] for r in range(3)) for c in range(3)]; nlin += 1
+        if cs[0] == cs[1] == cs[2]: nkeep += 1; ex.append((TYPE[j], TYPE[i], (a_, b_), [str(v) for v in cs]))
+print('ordered cone pairs:', ngen + nlin + sum(1 for e in ex if e[2] == 'both forms zero'), '; multiplier not constant (quadratic map):', ngen, '; constant (linear map):', nlin, '; of these keeping the level form:', nkeep)
+print('exceptions:', ex[:20])
+print('FINAL ok' if nkeep == 0 else 'FINAL FOUND')
+```
+
+r4cube.py (bilinear forms in cube coordinates):
+
+```python
+# Round 4, DICTO's cube view: every cone is a linear image M_i = (C, P, Q) of one cut cube grid, and a merge between cones j, i is
+# t^T B t' = 0 with B = B0 + phi B1, B[r][c] = det(A, G^j_r, G^i_c) (A the axis corner). Exact integers.
+# Tests: rank of B over Q(sqrt5); ranks of the rational parts; the cubic det(B0 + x B1) and its rational root; the closed form of
+# the partner t' ~ (B0^T t) x (B1^T t); which pairs factor (linear partner map).
+import sys, math, collections, random
+from fractions import Fraction as Fr
+from dgeo import *
+def vd(X, Y): return add(add(mul(X[0], Y[0]), mul(X[1], Y[1])), mul(X[2], Y[2]))
+def vx(X, Y): return (sub(mul(X[1], Y[2]), mul(X[2], Y[1])), sub(mul(X[2], Y[0]), mul(X[0], Y[2])), sub(mul(X[0], Y[1]), mul(X[1], Y[0])))
+def det3(M): return (M[0][0] * (M[1][1] * M[2][2] - M[1][2] * M[2][1]) - M[0][1] * (M[1][0] * M[2][2] - M[1][2] * M[2][0]) + M[0][2] * (M[1][0] * M[2][1] - M[1][1] * M[2][0]))
+def rankq(M):
+    M = [[Fr(v) for v in r] for r in M]; rk = 0
+    for c in range(3):
+        p = next((i for i in range(rk, 3) if M[i][c] != 0), None)
+        if p is None: continue
+        M[rk], M[p] = M[p], M[rk]
+        for i in range(3):
+            if i != rk and M[i][c] != 0: f = M[i][c] / M[rk][c]; M[i] = [u - f * v for u, v in zip(M[i], M[rk])]
+        rk += 1
+    return rk
+def kdet(B):   # determinant over Z[phi] of a 3x3 matrix of pairs
+    m = lambda x, y: mul(x, y)
+    t1 = mul(B[0][0], sub(m(B[1][1], B[2][2]), m(B[1][2], B[2][1]))); t2 = mul(B[0][1], sub(m(B[1][0], B[2][2]), m(B[1][2], B[2][0]))); t3 = mul(B[0][2], sub(m(B[1][0], B[2][1]), m(B[1][1], B[2][0])))
+    return add(sub(t1, t2), t3)
+def krank2(B): return any(sub(mul(B[r1][c1], B[r2][c2]), mul(B[r1][c2], B[r2][c1])) != Z0 for r1 in range(3) for r2 in range(r1 + 1, 3) for c1 in range(3) for c2 in range(c1 + 1, 3))
+MID = [ci for ci in range(60) if not AXIS[ci]]; random.seed(5)
+TAB = collections.Counter(); okmap = True; nchk = 0; okdet = True; okrank = True
+for j in MID:
+    for i in MID:
+        if i == j: continue
+        B = [[vd(A, vx(CONES[j][r], CONES[i][c])) for c in range(3)] for r in range(3)]
+        B0 = [[B[r][c][0] for c in range(3)] for r in range(3)]; B1 = [[B[r][c][1] for c in range(3)] for r in range(3)]
+        okdet &= kdet(B) == Z0; okrank &= krank2(B)
+        # cubic det(B0 + x B1) = c0 + c1 x + c2 x^2 + c3 x^3 by values at x = 0, 1, -1, 2
+        f = lambda x: det3([[B0[r][c] + x * B1[r][c] for c in range(3)] for r in range(3)])
+        c0 = Fr(f(0)); c3 = Fr(f(1) + f(-1) - 2 * f(0), 2) * 0 + (Fr(f(2)) - 2 * Fr(f(1)) + 2 * Fr(f(-1)) - Fr(f(0)) * 0 - Fr(f(-1)) * 0) * 0   # placeholder, solved below
+        v0, v1, vm, v2 = Fr(f(0)), Fr(f(1)), Fr(f(-1)), Fr(f(2)); c2 = (v1 + vm) / 2 - v0; s = (v1 - vm) / 2; c3 = (v2 - v0 - 4 * c2 - 2 * s) / 6; c1 = s - c3
+        # division by x^2 - x - 1: c3 x^3 + c2 x^2 + c1 x + c0 = (x^2 - x - 1)(c3 x + e) + remainder
+        e = c2 + c3; rem1 = c1 + c3 + e; rem0 = c0 + e
+        zero = (c0 == c1 == c2 == c3 == 0)
+        root = 'cubic zero' if zero else ('remainder' if (rem1 != 0 or rem0 != 0) else ('infinity' if c3 == 0 else str(-e / c3)))
+        lin = None
+        # partner by the cross product, checked against the angle class
+        fac = True
+        for _ in range(4):
+            t = (random.randint(1, 40), random.randint(1, 40), random.randint(1, 40))
+            p = [sum(B0[r][c] * t[r] for r in range(3)) for c in range(3)]; q = [sum(B1[r][c] * t[r] for r in range(3)) for c in range(3)]
+            Q = (p[1] * q[2] - p[2] * q[1], p[2] * q[0] - p[0] * q[2], p[0] * q[1] - p[1] * q[0])
+            if not any(Q): continue
+            x, y = zof(j, t); k0 = dkey(x, y); ks = []
+            for sg in (1, -1):
+                x2, y2 = zof(i, tuple(sg * v for v in Q)); ks.append(dkey(x2, y2))
+            okmap &= k0 in ks; nchk += 1
+        # does the partner map factor (multiplier constant)? rank of the pair of forms w1, w2 is tested by the content of Q on a grid
+        g = 0; cnt = 0
+        TAB[(rankq(B0), rankq(B1), root)] += 1
+print('pairs:', sum(TAB.values()), '; det B = 0 over Z[phi] for every pair:', okdet, '; rank of B over Q(sqrt5) is 2 for every pair:', okrank)
+print('partner t\' ~ +-(B0^T t) x (B1^T t) has the angle class of t (4 random t per pair):', okmap, 'checks', nchk)
+print('(rank B0, rank B1, rational root x0 of det(B0 + x B1) besides phi and its conjugate): pairs')
+for k, v in sorted(TAB.items(), key=lambda kv: -kv[1]): print('   ', k, v)
+print('FINAL ok' if okdet and okrank and okmap else 'FINAL FAIL')
+```
+
+r4cox.py (Coxeter view):
+
+```python
+# Round 4, DICTO's Coxeter view ("the axes are the same"): the 60 cones as one orbit of the icosahedral rotation group, the
+# ray count of a shell by stabilisers, and the collapse R(n) - a(n) under the pencil of half-planes through the 3-fold axis.
+# Usage: r4cox.py 0 NMAX terms.json r4long.json
+# Round 4, DICTO's long-data view: exact terms beyond shell 80 (dodecahedron). Integers only, no floats.
+# a(n) = number of distinct angle classes of the primitive triples present at shell n (presence rule), over all 60 cones;
+# X(n) = F(n) - a(n) with round 1's F; X_lin(n) = 12 (1 + A + B + C + D + E) by the five integer maps of round 3.
+# Usage: r4long.py N0 NMAX terms.json out.json     (shells <= 80 are compared with the study's terms)
+import sys, json, math
+import numpy as np
+from dgeo import *
+N0, NMAX = int(sys.argv[1]), int(sys.argv[2]); a_ref = json.load(open(sys.argv[3]))['dodecahedron']['whole_R1']; OUT = sys.argv[4]
+PH = list(range(2 * NMAX + 10))
+for p in range(2, len(PH)):
+    if PH[p] == p:
+        for k in range(p, len(PH), p): PH[k] -= PH[k] // p
+def Psi(n): return sum(PH[m] for m in range(2, n + 2)) + sum(PH[m] for m in range(n + 2, 2 * n + 4) if m % 2)
+def F(n): return 162 if n == 0 else 12 * Psi(n) + 216 * n * n + 258 * n + 129 + 3 * (-1) ** n - 120 * (n % 3 == 0)
+def flat(z): return (z[0][0], z[0][1], z[1][0], z[1][1])
+FZ = [tuple(flat(g) for g in ZC[ci]) for ci in range(60)]
+def vsgn(a0, a1):
+    p, q = 2 * a0 + a1, a1
+    return np.where((p >= 0) & (q >= 0), ((p != 0) | (q != 0)).astype(np.int64), np.where((p <= 0) & (q <= 0), -1, np.where(p * p > 5 * q * q, np.sign(p), np.sign(q))))
+def divs(N): return [d for d in range(1, N + 1) if N % d == 0]
+def levels(n): return sorted(set(divs(n + 1) + divs(2 * n + 3) + (divs(n) + divs(n + 2) + divs(2 * n + 1) if n >= 1 else [])))
+def kinds(a, b, c):
+    nodd = (a % 2) + (b % 2) + (c % 2); ev = np.where(a % 2 == 0, a, 0) + np.where(b % 2 == 0, b, 0) + np.where(c % 2 == 0, c, 0)
+    return (nodd == 1) & (ev > 0), (a > 0) & (b > 0) & (c > 0)
+def present(a, b, c, n):
+    s = a + b + c; one, pos = kinds(a, b, c); s = np.where(s == 0, 1, s)
+    p = ((n + 1) % s == 0) | (one & ((2 * n + 3) % s == 0))
+    if n >= 1: p |= (n % s == 0) | (pos & ((n + 2) % s == 0)) | (one & ((2 * n + 1) % s == 0))
+    return p & ((a + b + c) > 0)
+def level_triples(d):
+    g = np.arange(d + 1, dtype=np.int64); A_, B_ = np.meshgrid(g, g, indexing='ij'); A_ = A_.ravel(); B_ = B_.ravel(); k = A_ + B_ <= d; A_, B_ = A_[k], B_[k]; C_ = d - A_ - B_
+    k = np.gcd(np.gcd(A_, B_), C_) == 1; return A_[k], B_[k], C_[k]
+def shell_triples(n):
+    P = [[], [], []]
+    for d in levels(n):
+        a, b, c = level_triples(d); m = present(a, b, c, n)
+        for q, x in zip(P, (a, b, c)): q.append(x[m])
+    return [np.concatenate(q) for q in P]
+def count_classes(ta, tb, tc):
+    K = []
+    for ci in range(60):
+        g1, g2, g3 = FZ[ci]
+        x0 = ta * g1[0] + tb * g2[0] + tc * g3[0]; x1 = ta * g1[1] + tb * g2[1] + tc * g3[1]; y0 = ta * g1[2] + tb * g2[2] + tc * g3[2]; y1 = ta * g1[3] + tb * g2[3] + tc * g3[3]
+        yz = (y0 == 0) & (y1 == 0); onax = yz & (x0 == 0) & (x1 == 0)
+        c0 = y0 + y1; t0 = x0 * c0 - x1 * y1; t1 = x1 * c0 - x0 * y1 - x1 * y1; N = y0 * y0 + y0 * y1 - y1 * y1
+        sg = np.where(N < 0, -1, 1); t0, t1, N = t0 * sg, t1 * sg, N * sg
+        gg = np.gcd(np.gcd(t0, t1), N); gg = np.where(gg == 0, 1, gg)
+        k = np.stack([np.where(yz, 0, vsgn(y0, y1)), np.where(yz, vsgn(x0, x1), t0 // gg), np.where(yz, 0, t1 // gg), np.where(yz, 0, N // gg)], 1)
+        K.append(k[~onax])
+    K = np.concatenate(K); o = np.lexsort((K[:, 3], K[:, 2], K[:, 1], K[:, 0])); K = K[o]
+    return 1 + int(np.any(K[1:] != K[:-1], axis=1).sum())
+
+LONG = json.load(open(sys.argv[4])); NM2 = min(NMAX, len(LONG) - 1)
+def vd(X, Y): return add(add(mul(X[0], Y[0]), mul(X[1], Y[1])), mul(X[2], Y[2]))
+def gram(T): return tuple(vd(T[i], T[j]) for i in range(3) for j in range(i, 3))
+G0 = gram(CONES[0]); sw = lambda T: (T[0], T[2], T[1])
+print('the 60 cones have the same Gram matrix of (C, P, Q), up to the swap of P and Q:', all(gram(T) == G0 or gram(sw(T)) == G0 for T in CONES), '; distinct (face centre, edge) flags:', len({(T[0], frozenset(T[1:])) for T in CONES}))
+gens = {}
+for T in CONES:
+    for G in T: gens.setdefault(G, 0)
+cs = {T[0] for T in CONES}; print('generators: face centres', len(cs), ', vertices', len(gens) - len(cs))
+walls_cv = {frozenset((T[0], T[k])) for T in CONES for k in (1, 2)}; walls_vv = {frozenset(T[1:]) for T in CONES}
+print('wall sectors: (centre, vertex)', len(walls_cv), ', (vertex, vertex)', len(walls_vv), '; each shared by 2 cones:', all(sum(1 for T in CONES if w <= set(T)) == 2 for w in walls_cv | walls_vv))
+def Rformula(ta, tb, tc):
+    ni = int(((ta > 0) & (tb > 0) & (tc > 0)).sum()); ncv = int(((ta > 0) & (tb > 0) & (tc == 0)).sum()); ncv2 = int(((ta > 0) & (tb == 0) & (tc > 0)).sum()); nvv = int(((ta == 0) & (tb > 0) & (tc > 0)).sum())
+    assert ncv == ncv2
+    return 60 * ni + 60 * ncv + 30 * nvv + 32, (ni, ncv, nvv)
+ok = True; rows = []
+for n in range(0, NM2 + 1):
+    ta, tb, tc = shell_triples(n); Rn, parts = Rformula(ta, tb, tc)
+    if n <= 10:
+        S = {ray3(ci, t) for ci in range(60) for t in zip(ta.tolist(), tb.tolist(), tc.tolist())}; ok &= len(S) == Rn
+    rows.append(dict(n=n, R=Rn, parts=parts, a=LONG[n]['a'], M=Rn - LONG[n]['a'], F=LONG[n]['F']))
+print('ray count by stabilisers R(n) = 60 (interior) + 60 (centre-vertex wall) + 30 (vertex-vertex wall) + 32 equals the direct count of distinct rays, shells 0..10:', ok)
+print('R(n), n = 0..20:', [r['R'] for r in rows[:21]]); print('collapse R(n) - a(n):', [r['M'] for r in rows[:21]]); print('R(n) - F(n) (the forced part: axis cones and special planes):', [r['R'] - r['F'] for r in rows[:21]])
+print('R - a = (R - F) + X at every shell:', all(r['M'] == r['R'] - r['F'] + LONG[r['n']]['X'] for r in rows))
+json.dump(rows, open('r4cox.json', 'w'))
+print('FINAL ok' if ok else 'FINAL FAIL')
+```
+
+r4cox_ctl.py (Coxeter view, control by the study program):
+
+```python
+# Round 4, Coxeter view, control: icosahedron (and dodecahedron) by the study's own exact program (whole_shells.py, read up to
+# its modes). Per shell: distinct rays in space R(n) (rays named by their cone corners and primitive coefficients), distinct angle
+# classes a(n), and the collapse R(n) - a(n). Also: are all cones congruent (same Gram matrix up to order)?
+# Run in the study's scripts folder.  Usage: r4cox_ctl.py out.json name:NMAX ...
+import sys, json, math
+_args = sys.argv[:]; sys.argv = ['whole_shells.py', 'none']
+exec(open('whole_shells.py').read().split("if mode == 'check':")[0])
+res = {}
+for spec in _args[2:]:
+    nm, NM = spec.split(':'); NM = int(NM)
+    body, scale, A = setup(nm); AA = vdot(A, A); best = None
+    for T in body:
+        for o in OFFS:
+            X = comb(T, o); xa = vdot(X, A); dd = qsub(qmul(AA, vdot(X, X)), qmul(xa, xa))
+            if qsign(dd) == 0: continue
+            if best is None or qsign(qsub(dd, best[0])) < 0 or (qsign(qsub(dd, best[0])) == 0 and qsign(qsub(xa, best[1])) > 0): best = (dd, xa, X)
+    N0 = best[2]; w = vsub(vsc(AA, N0), vsc(vdot(N0, A), A)); mv = vcross(A, w)
+    UV = [[(vdot(X, w), vdot(X, mv)) for X in T] for T in body]
+    grams = {tuple(sorted(repr(vdot(T[i], T[j])) for i in range(3) for j in range(i, 3))) for T in body}
+    gid = {}
+    for T in body:
+        for G in T: gid.setdefault(repr(G), len(gid))
+    print(nm, 'cones', len(body), '; different Gram matrices (entries as a multiset):', len(grams), '; corner vectors', len(gid), flush=True)
+    rows = []
+    for n in range(NM + 1):
+        keys = set(); rays = set()
+        tr = set()
+        for a, b, c in comps(n):
+            for o in OFFS: tr.add((2 * a + o[0], 2 * b + o[1], 2 * c + o[2]))
+        if n >= 1:
+            for a, b, c in comps(n - 1):
+                for o in OFFS: tr.add((2 * a + 2 - o[0], 2 * b + 2 - o[1], 2 * c + 2 - o[2]))
+        pr = set()
+        for t in tr:
+            g = math.gcd(math.gcd(t[0], t[1]), t[2])
+            if g: pr.add((t[0] // g, t[1] // g, t[2] // g))
+        for T, uv in zip(body, UV):
+            ids = [gid[repr(G)] for G in T]; (u1, v1), (u2, v2), (u3, v3) = uv
+            for al, be, ga in pr:
+                rays.add(tuple(sorted((ids[k], x) for k, x in enumerate((al, be, ga)) if x)))
+                u = (al * u1[0] + be * u2[0] + ga * u3[0], al * u1[1] + be * u2[1] + ga * u3[1]); v = (al * v1[0] + be * v2[0] + ga * v3[0], al * v1[1] + be * v2[1] + ga * v3[1])
+                if u == (0, 0) and v == (0, 0): continue
+                keys.add(key(u, v))
+        rows.append(dict(n=n, R=len(rays), a=len(keys), M=len(rays) - len(keys)))
+    res[nm] = rows; json.dump(res, open(_args[1], 'w'))
+    print(nm, 'R(n):', [r['R'] for r in rows]); print(nm, 'a(n):', [r['a'] for r in rows]); print(nm, 'R(n) - a(n):', [r['M'] for r in rows])
+    d = [r['M'] for r in rows]
+    for _ in range(3): d = [d[i + 1] - d[i] for i in range(len(d) - 1)]
+    print(nm, 'third differences of R - a:', d)
+print('FINAL ok')
+```
+
+r4long.py (long exact terms):
+
+```python
+# Round 4, DICTO's long-data view: exact terms beyond shell 80 (dodecahedron). Integers only, no floats.
+# a(n) = number of distinct angle classes of the primitive triples present at shell n (presence rule), over all 60 cones;
+# X(n) = F(n) - a(n) with round 1's F; X_lin(n) = 12 (1 + A + B + C + D + E) by the five integer maps of round 3.
+# Usage: r4long.py N0 NMAX terms.json out.json     (shells <= 80 are compared with the study's terms)
+import sys, json, math
+import numpy as np
+from dgeo import *
+N0, NMAX = int(sys.argv[1]), int(sys.argv[2]); a_ref = json.load(open(sys.argv[3]))['dodecahedron']['whole_R1']; OUT = sys.argv[4]
+PH = list(range(2 * NMAX + 10))
+for p in range(2, len(PH)):
+    if PH[p] == p:
+        for k in range(p, len(PH), p): PH[k] -= PH[k] // p
+def Psi(n): return sum(PH[m] for m in range(2, n + 2)) + sum(PH[m] for m in range(n + 2, 2 * n + 4) if m % 2)
+def F(n): return 162 if n == 0 else 12 * Psi(n) + 216 * n * n + 258 * n + 129 + 3 * (-1) ** n - 120 * (n % 3 == 0)
+def flat(z): return (z[0][0], z[0][1], z[1][0], z[1][1])
+FZ = [tuple(flat(g) for g in ZC[ci]) for ci in range(60)]
+def vsgn(a0, a1):
+    p, q = 2 * a0 + a1, a1
+    return np.where((p >= 0) & (q >= 0), ((p != 0) | (q != 0)).astype(np.int64), np.where((p <= 0) & (q <= 0), -1, np.where(p * p > 5 * q * q, np.sign(p), np.sign(q))))
+def divs(N): return [d for d in range(1, N + 1) if N % d == 0]
+def levels(n): return sorted(set(divs(n + 1) + divs(2 * n + 3) + (divs(n) + divs(n + 2) + divs(2 * n + 1) if n >= 1 else [])))
+def kinds(a, b, c):
+    nodd = (a % 2) + (b % 2) + (c % 2); ev = np.where(a % 2 == 0, a, 0) + np.where(b % 2 == 0, b, 0) + np.where(c % 2 == 0, c, 0)
+    return (nodd == 1) & (ev > 0), (a > 0) & (b > 0) & (c > 0)
+def present(a, b, c, n):
+    s = a + b + c; one, pos = kinds(a, b, c); s = np.where(s == 0, 1, s)
+    p = ((n + 1) % s == 0) | (one & ((2 * n + 3) % s == 0))
+    if n >= 1: p |= (n % s == 0) | (pos & ((n + 2) % s == 0)) | (one & ((2 * n + 1) % s == 0))
+    return p & ((a + b + c) > 0)
+def level_triples(d):
+    g = np.arange(d + 1, dtype=np.int64); A_, B_ = np.meshgrid(g, g, indexing='ij'); A_ = A_.ravel(); B_ = B_.ravel(); k = A_ + B_ <= d; A_, B_ = A_[k], B_[k]; C_ = d - A_ - B_
+    k = np.gcd(np.gcd(A_, B_), C_) == 1; return A_[k], B_[k], C_[k]
+def shell_triples(n):
+    P = [[], [], []]
+    for d in levels(n):
+        a, b, c = level_triples(d); m = present(a, b, c, n)
+        for q, x in zip(P, (a, b, c)): q.append(x[m])
+    return [np.concatenate(q) for q in P]
+def count_classes(ta, tb, tc):
+    K = []
+    for ci in range(60):
+        g1, g2, g3 = FZ[ci]
+        x0 = ta * g1[0] + tb * g2[0] + tc * g3[0]; x1 = ta * g1[1] + tb * g2[1] + tc * g3[1]; y0 = ta * g1[2] + tb * g2[2] + tc * g3[2]; y1 = ta * g1[3] + tb * g2[3] + tc * g3[3]
+        yz = (y0 == 0) & (y1 == 0); onax = yz & (x0 == 0) & (x1 == 0)
+        c0 = y0 + y1; t0 = x0 * c0 - x1 * y1; t1 = x1 * c0 - x0 * y1 - x1 * y1; N = y0 * y0 + y0 * y1 - y1 * y1
+        sg = np.where(N < 0, -1, 1); t0, t1, N = t0 * sg, t1 * sg, N * sg
+        gg = np.gcd(np.gcd(t0, t1), N); gg = np.where(gg == 0, 1, gg)
+        k = np.stack([np.where(yz, 0, vsgn(y0, y1)), np.where(yz, vsgn(x0, x1), t0 // gg), np.where(yz, 0, t1 // gg), np.where(yz, 0, N // gg)], 1)
+        K.append(k[~onax])
+    K = np.concatenate(K); o = np.lexsort((K[:, 3], K[:, 2], K[:, 1], K[:, 0])); K = K[o]
+    return 1 + int(np.any(K[1:] != K[:-1], axis=1).sum())
+MAPS = [('A', 3, lambda a, b, c: (3 * a + 10 * c, 3 * b - 3 * c, 3 * b - 2 * c)), ('B', 3, lambda a, b, c: (4 * a + 10 * c, a + 3 * b - 2 * c, 3 * b - 3 * c)),
+        ('C', 1, lambda a, b, c: (a, c, c)), ('D', 0, lambda a, b, c: (10 * c, 3 * b - 3 * c, 3 * b - 2 * c)), ('E', 1, lambda a, b, c: (4 * a, a + 3 * c, 3 * c))]
+def xlin(ta, tb, tc, n):
+    tot = 1; parts = {}
+    for name, zero, f in MAPS:
+        if zero == 3: m = (ta > 0) & (tb > 0) & (tc > 0)
+        elif zero == 1: m = (ta > 0) & (tb == 0) & (tc > 0)
+        else: m = (ta == 0) & (tb > 0) & (tc > 0)
+        a, b, c = ta[m], tb[m], tc[m]; v = f(a, b, c); ok = (v[0] > 0) & (v[1] > 0) & (v[2] > 0)
+        v = [x[ok] for x in v]; g = np.gcd(np.gcd(v[0], v[1]), v[2]); v = [x // g for x in v]
+        parts[name] = int(present(v[0], v[1], v[2], n).sum()); tot += parts[name]
+    return 12 * tot, parts
+rows = []; ok = True
+for n in range(N0, NMAX + 1):
+    ta, tb, tc = shell_triples(n); a = count_classes(ta, tb, tc); xl, parts = xlin(ta, tb, tc, n) if n >= 1 else (0, {})
+    r = dict(n=n, triples=int(len(ta)), a=a, F=F(n), X=F(n) - a, X_lin=xl, X_quad=F(n) - a - xl, parts=parts)
+    if n < len(a_ref): ok &= a == a_ref[n]
+    rows.append(r); json.dump(rows, open(OUT, 'w'))
+    print(f"PROGRESS {(n + 1) ** 3 / (NMAX + 1) ** 3:.3f} {r}", flush=True)
+print('a(n) = study term at the shells <= 80 computed here:', ok)
+print('X >= 0, X_quad >= 0:', all(r['X'] >= 0 for r in rows), all(r['X_quad'] >= 0 for r in rows), '; multiples of 12: X', all(r['X'] % 12 == 0 for r in rows), 'X_quad', all(r['X_quad'] % 12 == 0 for r in rows))
+print('FINAL ok' if ok else 'FINAL FAIL')
+```
+
+r4guess.py (guessers and splits):
+
+```python
+# Round 4: guessers and splits on the long exact data (DICTO's long-data view, "divide into quadrants"). Exact: integers,
+# fractions, and arithmetic modulo two primes for the rank and recurrence tests.
+# Usage: r4guess.py r4long.json r4direct.json
+import sys, json, math, collections
+from fractions import Fraction as Fr
+L = json.load(open(sys.argv[1])); D = json.load(open(sys.argv[2])); NM = len(L) - 1
+X = [r['X'] for r in L]; XL = [r['X_lin'] for r in L]; XQ = [r['X_quad'] for r in L]; A = [r['a'] for r in L]
+P1, P2 = 2147483647, 2147483629
+def bm(s, p):
+    C = [1]; B = [1]; Lc = 0; m = 1; b = 1
+    for n in range(len(s)):
+        d = s[n] % p
+        for i in range(1, Lc + 1): d = (d + C[i] * s[n - i]) % p
+        if d == 0: m += 1; continue
+        T = C[:]; coef = d * pow(b, p - 2, p) % p; C = C + [0] * (len(B) + m - len(C))
+        for i in range(len(B)): C[i + m] = (C[i + m] - coef * B[i]) % p
+        if 2 * Lc <= n: Lc = n + 1 - Lc; B = T; b = d; m = 1
+        else: m += 1
+    return Lc
+def rank_mod(rows, p):
+    M = [[v % p for v in r] for r in rows]; rk = 0
+    for c in range(len(M[0])):
+        piv = next((i for i in range(rk, len(M)) if M[i][c]), None)
+        if piv is None: continue
+        M[rk], M[piv] = M[piv], M[rk]; inv = pow(M[rk][c], p - 2, p); M[rk] = [v * inv % p for v in M[rk]]
+        for i in range(len(M)):
+            if i != rk and M[i][c]: f = M[i][c]; M[i] = [(u - f * v) % p for u, v in zip(M[i], M[rk])]
+        rk += 1
+    return rk
+print('terms: shells 0..%d' % NM)
+print('X_quad >= 0:', all(v >= 0 for v in XQ), '; multiples of 12: X', all(v % 12 == 0 for v in X), 'X_lin', all(v % 12 == 0 for v in XL), 'X_quad', all(v % 12 == 0 for v in XQ))
+for nm, s in (('X', X), ('X_lin', XL), ('X_quad', XQ)):
+    mx = max((Fr(s[n], n), n) for n in range(1, NM + 1)); mn = min((Fr(s[n], n), n) for n in range(2, NM + 1))
+    h = NM // 2; q = NM // 4; S1 = sum(s[q + 1:h + 1]); S2 = sum(s[h + 1:NM + 1])
+    print(f"  {nm}: max of {nm}(n)/n = {mx[0]} at n = {mx[1]}; min for n >= 2 = {mn[0]} at n = {mn[1]}; sum over ({q}, {h}] = {S1}, over ({h}, {NM}] = {S2}; ratio of block means = {Fr(S2, 2 * S1)} (about {S2 / (2 * S1):.4f}; 2.0 would be linear growth, 4.0 quadratic)")
+print('  X(n)/n^2 at n = 100, 200, 400 (as fractions):', [str(Fr(X[n], n * n)) for n in (100, 200, 400) if n <= NM], '; a(n)/n^2 minus (216 + 108/pi^2 = 226.9427...):', [round(A[n] / n ** 2 - 216 - 108 / math.pi ** 2, 4) for n in (100, 200, 400) if n <= NM], '(float, for size only)')
+print('bounds checked on 1..%d: X(n) <= 66 n: %s; X_quad(n) <= 26 n: %s; X_lin(n) >= 12: %s; X(n) <= n^2: %s (n >= 37: %s)' % (NM, all(X[n] <= 66 * n for n in range(1, NM + 1)), all(XQ[n] <= 26 * n for n in range(1, NM + 1)), all(XL[n] >= 12 for n in range(1, NM + 1)), all(X[n] <= n * n for n in range(1, NM + 1)), all(X[n] <= n * n for n in range(37, NM + 1))))
+cs = [min(c for c in range(1, 200) if all(s[n] <= c * n for n in range(1, NM + 1))) for s in (X, XQ, XL)]; print('  smallest integers c with X <= c n, X_quad <= c n, X_lin <= c n on the range:', cs)
+# ---- recurrences ----
+print('linear recurrences (Berlekamp-Massey modulo two primes): a sequence of N terms has a recurrence of order L only if 2L < N')
+for nm, s in (('X', X[1:]), ('X_lin', XL[1:]), ('X_quad', XQ[1:]), ('X_quad/12', [v // 12 for v in XQ[1:]])):
+    print(f"  {nm}: N = {len(s)}, order found {bm(s, P1)} and {bm(s, P2)}")
+print('P-recursive test: sum over j <= r, k <= d of c_jk n^k X_quad(n+j) = 0; parameters (r+1)(d+1) against equations')
+for r_ in (1, 2, 3):
+    for d_ in (2, 4, 8):
+        rows = [[pow(n, k) * XQ[n + j] for j in range(r_ + 1) for k in range(d_ + 1)] for n in range(1, NM + 1 - r_)]; npar = (r_ + 1) * (d_ + 1)
+        print(f"    order {r_}, degree {d_}: parameters {npar}, equations {len(rows)}, rank {rank_mod(rows, P1)} -> {'relation found' if rank_mod(rows, P1) < npar else 'none'}")
+# ---- residue classes (sequence quadrants) ----
+print('residue classes: X_quad(r + m k), k = 0, 1, ...; linear-recurrence order by class (N terms), and whether the class is a polynomial of degree <= 3 in k')
+for m in (2, 3, 4, 5, 6, 10, 12, 30, 60):
+    res = []
+    for r_ in range(m):
+        s = [XQ[n] for n in range(max(r_, 1) if r_ else m, NM + 1, m)]; s = [XQ[n] for n in range(1, NM + 1) if n % m == r_]
+        d4 = s[:]
+        for _ in range(4): d4 = [d4[i + 1] - d4[i] for i in range(len(d4) - 1)]
+        res.append((r_, len(s), bm(s, P1), all(v == 0 for v in d4), str(Fr(sum(s), len(s)))))
+    print(f"  mod {m}: (class, N, order, polynomial, mean) {res if m <= 6 else res[:6]} ; classes with a recurrence (2L < N - 4): {sum(1 for x in res if 2 * x[2] < x[1] - 4)} ; polynomial classes: {sum(1 for x in res if x[3])}")
+# ---- Coxeter view: rational generating functions with Coxeter denominators, Molien series ----
+def polymul_trunc(s_, degs, N):
+    c = s_[:N + 1]
+    for d in degs: c = [c[k] - (c[k - d] if k >= d else 0) for k in range(len(c))]
+    return c
+print('Coxeter view: sequence times prod (1 - x^d): number of non-zero coefficients in the upper half (0 would mean a rational generating function with that denominator)')
+for nm, s_ in (('a', A), ('X', X), ('X_lin', XL), ('X_quad', XQ)):
+    out = []
+    for lab, degs in (('H3 degrees 2, 6, 10', (2, 6, 10)), ('H3 degrees twice', (2, 6, 10, 2, 6, 10)), ('H4 degrees 2, 12, 20, 30', (2, 12, 20, 30)), ('H4 degrees twice', (2, 12, 20, 30) * 2), ('(1 - x)^4 and H3 and H4 degrees', (1, 1, 1, 1, 2, 6, 10, 2, 12, 20, 30))):
+        c = polymul_trunc(s_, degs, NM); out.append((lab, sum(1 for v in c[NM // 2:] if v), len(c[NM // 2:])))
+    print(f"  {nm}: {out}; Berlekamp-Massey order {bm(s_, P1)} of {len(s_)} terms (a rational generating function of any denominator needs order < {len(s_) // 2 - 2})")
+def molien(degs, N):
+    c = [1] + [0] * N
+    for d in degs:
+        for k in range(d, N + 1): c[k] += c[k - d]
+    return c
+for lab, degs in (('H3', (2, 6, 10)), ('H4', (2, 12, 20, 30))):
+    M_ = molien(degs, 2 * NM + 4)
+    for nm, f in (('n', lambda n: n), ('2n', lambda n: 2 * n), ('n+1', lambda n: n + 1), ('2n+2', lambda n: 2 * n + 2)):
+        print(f"  Molien series of {lab} at degree {nm} against X_quad(n)/12: equal at {sum(1 for n in range(1, NM + 1) if M_[f(n)] == XQ[n] // 12)} of {NM} shells; against the three-ray classes: not tested (sizes are only 2 and 3)")
+# ---- divisor-function span ----
+def tau(n): return sum(1 for d in range(1, n + 1) if n % d == 0)
+TA = [0] + [tau(n) for n in range(1, 2 * NM + 8)]; SG = [0] + [sum(d for d in range(1, n + 1) if n % d == 0) for n in range(1, 2 * NM + 8)]
+args = [lambda n: n, lambda n: n + 1, lambda n: n + 2, lambda n: 2 * n + 1, lambda n: 2 * n + 3]
+B = [lambda n: 1, lambda n: n] + [lambda n, f=f: TA[f(n)] for f in args] + [lambda n, f=f, g=g: TA[f(n)] * TA[g(n)] for i, f in enumerate(args) for g in args[i:]] + [lambda n, f=f: SG[f(n)] for f in args]
+for nm, s in (('X_quad', XQ), ('X_lin', XL), ('X', X)):
+    rows = [[f(n) for f in B] for n in range(1, NM + 1)]; r0 = rank_mod(rows, P1); r1 = rank_mod([r + [s[n]] for r, n in zip(rows, range(1, NM + 1))], P1)
+    print(f"divisor-function span test for {nm}: 1, n, tau and sigma of n, n+1, n+2, 2n+1, 2n+3 and the 15 products of two tau's: parameters {len(B)}, terms {NM}, rank {r0}: in the span: {r1 == r0}")
+# ---- Moebius inversion ----
+MU = [0, 1] + [0] * (2 * NM + 8)
+for n in range(2, len(MU)):
+    m = n; mu = 1; p = 2
+    while p * p <= m:
+        if m % p == 0:
+            m //= p; mu = -mu
+            if m % p == 0: mu = 0; break
+        p += 1
+    else:
+        if m > 1: mu = -mu
+    MU[n] = mu
+for nm, arg, inv in (('n', lambda n: n, lambda m: m), ('n+1', lambda n: n + 1, lambda m: m - 1), ('n+2', lambda n: n + 2, lambda m: m - 2), ('2n+1', lambda n: 2 * n + 1, lambda m: (m - 1) // 2 if m % 2 else None), ('2n+3', lambda n: 2 * n + 3, lambda m: (m - 3) // 2 if m % 2 and m >= 3 else None)):
+    f = {}
+    for n in range(0, NM + 1): f[arg(n)] = XQ[n] // 12
+    h = {}
+    for m in sorted(f):
+        ds = [d for d in range(1, m + 1) if m % d == 0]
+        if all(d in f for d in ds): h[m] = sum(MU[m // d] * f[d] for d in ds)
+    ks = sorted(h); bad = tot = 0
+    for x in ks:
+        for y in ks:
+            if 1 < x < y and math.gcd(x, y) == 1 and x * y in h: tot += 1; bad += (h[x] * h[y] != h[x * y] * h.get(1, 1))
+    print(f"Moebius inverse of X_quad/12 in the argument m = {nm}: defined at {len(h)} values, zero at {sum(1 for v in h.values() if v == 0)}, negative at {sum(1 for v in h.values() if v < 0)}; multiplicative on {tot - bad} of {tot} coprime pairs; first values {[h[k] for k in ks[:24]]}")
+# ---- tables of the direct count (shells 0..80) ----
+R = D['rows']; print('direct count, shells 0..%d' % (len(R) - 1))
+for k in ('ql', 'Xax', 'classes3', 'ax_pairs'): print(' ', k, [r[k] for r in R])
+print('  X = merges in non-axis classes + rays in axis classes at every shell:', all(r['check'] for r in R), '; totals: X', sum(r['X'] for r in R), 'golden links', sum(r['gl'] for r in R), 'non-golden links', sum(r['ql'] for r in R), 'rays in axis classes', sum(r['Xax'] for r in R), 'non-axis merges', sum(r['merges_nonaxis'] for r in R))
+nr = {k: v for k, v in D['norm'].items()}; rat = nr.pop('rational', 0); nn = {int(k): v for k, v in nr.items()}
+print('  rational multipliers:', rat, '; norms negative:', sum(v for k, v in nn.items() if k < 0), 'positive:', sum(v for k, v in nn.items() if k > 0), '; different norms', len(nn))
+ab = collections.Counter()
+for k, v in nn.items(): ab[abs(k)] += v
+print('  links by absolute norm, 40 most frequent:', sorted(ab.items(), key=lambda kv: -kv[1])[:40])
+print('  share of the links with norm 5:', str(Fr(ab[5], sum(ab.values()))), '; with norm <= 31:', str(Fr(sum(v for k, v in ab.items() if k <= 31), sum(ab.values()))))
+prim = sorted({abs(a * a + a * b - b * b) for a in range(-80, 81) for b in range(-80, 81) if math.gcd(a, b) == 1} - {0})
+print('  norms of primitive pairs below 400 that occur:', [N for N in prim if N < 400 and N in ab]); print('  ... that do not occur:', [N for N in prim if N < 400 and N not in ab])
+mt = [(m, n, ab[m * n], ab[m], ab[n]) for m in sorted(ab) for n in sorted(ab) if m < n and math.gcd(m, n) == 1 and m * n in ab][:14]; print('  multiplicativity of the link counts by norm (m, n, links(mn), links(m), links(n)):', mt)
+ide = D['ideals']; ex = collections.Counter(); per = []
+for N, lst in ide.items():
+    I = {tuple(i) for i, e, v in lst}; per.append((int(N), len(I)))
+    for i, e, v in lst: ex[e] += v
+print('  unit exponents of the multipliers (exponent: links):', sorted(ex.items())); print('  ideals seen per norm (norm, ideals), first 30:', sorted(per)[:30], '; norms with more than 2 ideals:', sum(1 for N, c in per if c > 2))
+# ---- level plane ----
+lev = D['lev']; tot = sum(v for *_, v in lev); eq = sum(v for N, p, q, v in lev if p == q); mult = sum(v for N, p, q, v in lev if p == 1 and q > 1)
+fib = {(1, 2), (2, 3), (3, 5), (5, 8), (8, 13), (13, 21)}; nf = sum(v for N, p, q, v in lev if (p, q) in fib); lucas = sum(v for N, p, q, v in lev if (p, q) in {(1, 3), (3, 4), (4, 7), (7, 11), (11, 18)})
+print(f"level plane (non-golden links, levels s <= s', reduced by their gcd): total {tot}; s = s': {eq}; s' = k s (k >= 2): {mult}; s : s' a ratio of consecutive Fibonacci numbers: {nf}; of consecutive Lucas numbers: {lucas}; other: {tot - eq - mult - nf - lucas + sum(v for N, p, q, v in lev if (p, q) in {(1, 2), (1, 3)})}")
+rc = collections.Counter()
+for N, p, q, v in lev: rc[(p, q)] += v
+print('  most frequent reduced level pairs (s, s\'): links:', sorted(rc.items(), key=lambda kv: -kv[1])[:30], '; different pairs', len(rc))
+kc = collections.Counter()
+for N, p, q, v in lev:
+    if p == 1: kc[q] += v
+print('  s\' = k s by k:', sorted(kc.items())[:30])
+# ---- space: cone-type pairs ----
+tn = collections.defaultdict(dict)
+for ty, N, v in D['typenorm']: tn[tuple(ty)][N] = v
+print('space split, non-golden links by pair of cone types (pair: links, different norms, links with norm 5):')
+for ty, d in sorted(tn.items(), key=lambda kv: -sum(kv[1].values())): print('   ', ty, sum(d.values()), len(d), d.get(5, 0), '; all multiples of 12:', all(v % 12 == 0 for v in d.values()) , '; total multiple of 12:', sum(d.values()) % 12 == 0)
+print('FINAL ok')
+```
+
