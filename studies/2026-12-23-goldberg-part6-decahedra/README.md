@@ -13,3 +13,4 @@ Exact rational arithmetic throughout. With Claude (Anthropic).
 | scripts/clusters.py | clusters of four 7-XXVII / 7-XXIX / 7-XXIX-1 and their halves (10-XXIII, 10-XII, 10-XIV) |
 | scripts/gen_bee0.py | generates the Lean module P6Bee0 (12-VI-0 tiling, 10-XII, 10-XIV) from Part IV's gen_bee.py |
 | lean/ | P6Halves.lean, the entry composer make_entry6.py, statement check compare6.py, printed rows rows6.py, check script p6check.sh |
+Reruns 23 Dec (conditional FINAL lines): bee_halves, fusion, fusion_grid, fusion_grid2 all FINAL ok (results/*.out).

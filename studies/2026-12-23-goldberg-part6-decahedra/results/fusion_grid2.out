@@ -1,0 +1,29 @@
+7-XXVII: 18 members; ten-faced unions: 0
+7-XXVII-1: 12 members; ten-faced unions: 0
+7-XXIX: 12 members; ten-faced unions: 18
+    direct 18 1036-64 10-XII or 10-XIII at (Fraction(1, 16), Fraction(1, 1))
+    direct 18 1036-64 10-XII or 10-XIII at (Fraction(1, 16), Fraction(1, 2))
+    direct 18 1036-64 10-XII or 10-XIII at (Fraction(1, 16), Fraction(3, 1))
+    direct 18 1036-64 10-XII or 10-XIII at (Fraction(1, 8), Fraction(1, 1))
+    direct 18 1036-64 10-XII or 10-XIII at (Fraction(1, 8), Fraction(1, 2))
+    direct 18 1036-64 10-XII or 10-XIII at (Fraction(1, 8), Fraction(3, 1))
+    direct 18 1036-64 10-XII or 10-XIII at (Fraction(3, 8), Fraction(1, 1))
+    direct 18 1036-64 10-XII or 10-XIII at (Fraction(3, 8), Fraction(1, 2))
+    direct 18 1036-64 10-XII or 10-XIII at (Fraction(3, 8), Fraction(3, 1))
+    mirror 18 1036-64 10-XII or 10-XIII at (Fraction(1, 16), Fraction(1, 1))
+    mirror 18 1036-64 10-XII or 10-XIII at (Fraction(1, 16), Fraction(1, 2))
+    mirror 18 1036-64 10-XII or 10-XIII at (Fraction(1, 16), Fraction(3, 1))
+    mirror 18 1036-64 10-XII or 10-XIII at (Fraction(1, 8), Fraction(1, 1))
+    mirror 18 1036-64 10-XII or 10-XIII at (Fraction(1, 8), Fraction(1, 2))
+    mirror 18 1036-64 10-XII or 10-XIII at (Fraction(1, 8), Fraction(3, 1))
+    mirror 18 1036-64 10-XII or 10-XIII at (Fraction(3, 8), Fraction(1, 1))
+    mirror 18 1036-64 10-XII or 10-XIII at (Fraction(3, 8), Fraction(1, 2))
+    mirror 18 1036-64 10-XII or 10-XIII at (Fraction(3, 8), Fraction(3, 1))
+== ten-of-diamonds halves against 7-XIII: 8 corners, (10, 16, '28-404'), volume 4/3, 8 symmetries
+   mirror (linear part fixes [(-3, 0, -3)]): 1 planes; formulas of the halves: F7 E11 16-123 x1
+   half-turn (linear part fixes [(-3, -3, 0)]): 140 planes; formulas of the halves: F8 E14 125-125 x1; F9 E16 1026-216 x2; F9 E17 1044-208 x80; F10 E20 100054-20(10) x4; F10 E20 100135-20(10) x53
+   half-turn (linear part fixes [(-3, 3, 0)]): 139 planes; formulas of the halves: F8 E14 125-125 x1; F9 E16 1026-216 x2; F9 E17 1044-208 x80; F10 E20 100054-20(10) x3; F10 E20 100135-20(10) x53
+   mirror (linear part fixes [(0, -3, -3)]): 1 planes; formulas of the halves: F7 E11 16-123 x1
+   half-turn (linear part fixes [(0, 0, -3)]): 137 planes; formulas of the halves: F7 E11 16-123 x1; F9 E17 1044-208 x136
+   matches of Goldberg 13 52-26: 0
+FINAL ok

@@ -1,0 +1,88 @@
+7-XXIX at (Fraction(1, 4), 1): convex unions of two copies sharing a face:
+   direct F8 E14 125-44 (1 placements) 
+   direct F10 E18 1036-64 (1 placements) = Goldberg 10-XII or 10-XIII
+   mirror F8 E14 125-44 (1 placements) 
+   mirror F10 E18 1036-64 (1 placements) = Goldberg 10-XII or 10-XIII
+   four pieces: pair F8 E14 125-44 + direct pair -> F12 E21 66-92 (2) 66-92 = 12-VI-0
+   four pieces: pair F8 E14 125-44 + mirror pair -> F12 E21 66-92 (2) 66-92 = 12-VI-0
+   four pieces: pair F10 E18 1036-64 + direct pair -> F12 E21 66-92 (2) 66-92 = 12-VI-0
+   four pieces: pair F10 E18 1036-64 + mirror pair -> F12 E21 66-92 (2) 66-92 = 12-VI-0
+7-XXIX at (Fraction(1, 3), 2): convex unions of two copies sharing a face:
+   direct F8 E14 125-44 (1 placements) 
+   direct F8 E16 1052-28 (1 placements) 
+   direct F10 E18 1036-64 (1 placements) = Goldberg 10-XII or 10-XIII
+   mirror F8 E14 125-44 (1 placements) 
+   mirror F8 E16 1052-28 (1 placements) 
+   mirror F10 E18 1036-64 (1 placements) = Goldberg 10-XII or 10-XIII
+   four pieces: pair F8 E14 125-44 + direct pair -> F12 E21 66-92 (2) 66-92 = 12-VI-0
+   four pieces: pair F8 E14 125-44 + mirror pair -> F12 E21 66-92 (2) 66-92 = 12-VI-0
+   four pieces: pair F8 E16 1052-28 + direct pair -> F12 E24 (12)0-68 (2) (12)0-68 (four 7-XXIX-1)
+   four pieces: pair F8 E16 1052-28 + mirror pair -> F12 E24 (12)0-68 (2) (12)0-68 (four 7-XXIX-1)
+   four pieces: pair F10 E18 1036-64 + direct pair -> F12 E21 66-92 (6) 66-92 = 12-VI-0
+   four pieces: pair F10 E18 1036-64 + direct pair -> F12 E24 (12)0-68 (6) (12)0-68 (four 7-XXIX-1)
+   four pieces: pair F10 E18 1036-64 + mirror pair -> F12 E21 66-92 (6) 66-92 = 12-VI-0
+   four pieces: pair F10 E18 1036-64 + mirror pair -> F12 E24 (12)0-68 (6) (12)0-68 (four 7-XXIX-1)
+7-XXIX-1 at (Fraction(1, 4), 1, Fraction(1, 2)): convex unions of two copies sharing a face:
+   direct F8 E16 1052-28 (1 placements) 
+   direct F10 E21 1090-3(10) (1 placements) = Goldberg 10-XVI
+   mirror F8 E16 1052-28 (1 placements) 
+   mirror F10 E21 1090-3(10) (1 placements) = Goldberg 10-XVI
+   four pieces: pair F8 E16 1052-28 + direct pair -> F12 E24 (12)0-68 (2) (12)0-68 (four 7-XXIX-1)
+   four pieces: pair F8 E16 1052-28 + mirror pair -> F12 E24 (12)0-68 (2) (12)0-68 (four 7-XXIX-1)
+   four pieces: pair F10 E21 1090-3(10) + direct pair -> F12 E24 (12)0-68 (2) (12)0-68 (four 7-XXIX-1)
+   four pieces: pair F10 E21 1090-3(10) + mirror pair -> F12 E24 (12)0-68 (2) (12)0-68 (four 7-XXIX-1)
+7-XXVII at (Fraction(1, 4), 1): convex unions of two copies sharing a face:
+   direct F8 E14 125-44 (1 placements) 
+   direct F9 E16 135-54 (1 placements) 
+   mirror F8 E14 125-44 (1 placements) 
+   mirror F9 E16 135-54 (1 placements) 
+   four pieces: pair F8 E14 125-44 + direct pair -> F11 E20 74-74 (2) 74-74 (eleven faces, four 7-XXVII)
+   four pieces: pair F8 E14 125-44 + mirror pair -> F11 E20 74-74 (2) 74-74 (eleven faces, four 7-XXVII)
+   four pieces: pair F9 E16 135-54 + direct pair -> F11 E20 74-74 (2) 74-74 (eleven faces, four 7-XXVII)
+   four pieces: pair F9 E16 135-54 + mirror pair -> F11 E20 74-74 (2) 74-74 (eleven faces, four 7-XXVII)
+7-XXVII at (Fraction(1, 3), 2): convex unions of two copies sharing a face:
+   direct F8 E14 125-44 (1 placements) 
+   direct F9 E16 135-54 (1 placements) 
+   mirror F8 E14 125-44 (1 placements) 
+   mirror F9 E16 135-54 (1 placements) 
+   four pieces: pair F8 E14 125-44 + direct pair -> F11 E20 74-74 (2) 74-74 (eleven faces, four 7-XXVII)
+   four pieces: pair F8 E14 125-44 + mirror pair -> F11 E20 74-74 (2) 74-74 (eleven faces, four 7-XXVII)
+   four pieces: pair F9 E16 135-54 + direct pair -> F11 E20 74-74 (2) 74-74 (eleven faces, four 7-XXVII)
+   four pieces: pair F9 E16 135-54 + mirror pair -> F11 E20 74-74 (2) 74-74 (eleven faces, four 7-XXVII)
+7-XXVII-1 at (Fraction(1, 4), 1, Fraction(1, 2)): convex unions of two copies sharing a face:
+   direct F8 E16 1052-28 (1 placements) 
+   direct F9 E19 270-2(10) (1 placements) 
+   mirror F8 E16 1052-28 (1 placements) 
+   mirror F9 E19 270-2(10) (1 placements) 
+   four pieces: pair F8 E16 1052-28 + direct pair -> F11 E23 10(10)0-4(10) (2) 
+   four pieces: pair F8 E16 1052-28 + mirror pair -> F11 E23 10(10)0-4(10) (2) 
+   four pieces: pair F9 E19 270-2(10) + direct pair -> F11 E23 10(10)0-4(10) (2) 
+   four pieces: pair F9 E19 270-2(10) + mirror pair -> F11 E23 10(10)0-4(10) (2) 
+7-XIII at (3, 1, 2): convex unions of two copies sharing a face:
+   direct F8 E14 44-44 (2 placements) 
+   mirror F8 E14 44-44 (2 placements) 
+7-XIII at (4, 1, 3): convex unions of two copies sharing a face:
+   direct F8 E14 44-44 (2 placements) 
+   mirror F8 E14 44-44 (2 placements) 
+7-XIII-0 at (2, 1): convex unions of two copies sharing a face:
+   direct F8 E12 8-60 (2 placements) 
+   mirror F8 E12 8-60 (2 placements) 
+7-XIII-0 at (3, 1): convex unions of two copies sharing a face:
+   direct F8 E12 8-60 (2 placements) 
+   mirror F8 E12 8-60 (2 placements) 
+7-XIV at (1,): convex unions of two copies sharing a face:
+   direct F9 E19 3024-2(10) (8 placements) 
+   mirror F9 E19 3024-2(10) (8 placements) 
+7-XIV at (Fraction(1, 2),): convex unions of two copies sharing a face:
+   direct F9 E19 3024-2(10) (8 placements) 
+   mirror F9 E19 3024-2(10) (8 placements) 
+7-XIV-0 at (): convex unions of two copies sharing a face:
+   direct F9 E16 54-54 (8 placements) 
+   mirror F9 E16 54-54 (8 placements) 
+7-XVII at (3, 1): convex unions of two copies sharing a face:
+   direct F6 E12 60-8 (6 placements) 
+   mirror F6 E12 60-8 (6 placements) 
+7-XVII at (1, 2): convex unions of two copies sharing a face:
+   direct F6 E12 60-8 (6 placements) 
+   mirror F6 E12 60-8 (6 placements) 
+FINAL ok
