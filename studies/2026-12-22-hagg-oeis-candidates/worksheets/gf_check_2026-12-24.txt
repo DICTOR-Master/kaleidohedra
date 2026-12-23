@@ -1,0 +1,12 @@
+2H series = b-file to n=80: True | G.f.: (1 + 8*x + 11*x^2 + 4*x^3)/((1 - x)^3)
+   Data n=0..42, 254 chars with ", "
+hex4H series = b-file to n=80: True | G.f.: (1 + 11*x + 26*x^2 + 35*x^3 + 29*x^4 + 20*x^5 + 4*x^6)/((1 - x)^3*(1 + x)*(1 + x^2))
+   Data n=0..42, 260 chars with ", "
+cub4H series = b-file to n=80: True | G.f.: (1 + 12*x + 25*x^2 + 21*x^3 + 4*x^4)/((1 - x)^3*(1 + x))
+   Data n=0..42, 260 chars with ", "
+h6H series = b-file to n=80: True | G.f.: (1 + 11*x + 30*x^2 + 45*x^3 + 58*x^4 + 57*x^5 + 46*x^6 + 39*x^7 + 22*x^8 + 3*x^9 - x^10 + x^12 + x^13 - x^14)/((1 - x)^3*(1 + x + x^2)^2*(1 - x + x^2))
+   Data n=0..41, 255 chars with ", "
+a6H series = b-file to n=80: True | G.f.: (1 + 12*x + 32*x^2 + 44*x^3 + 55*x^4 + 55*x^5 + 47*x^6 + 41*x^7 + 21*x^8 + 4*x^9)/((1 - x)^3*(1 + x + x^2)^2*(1 - x + x^2))
+   Data n=0..41, 255 chars with ", "
+b6H series = b-file to n=80: True | G.f.: (1 + 15*x + 42*x^2 + 77*x^3 + 89*x^4 + 54*x^5 + 30*x^6 + 4*x^7)/((1 - x)^3*(1 + x + x^2)^2)
+   Data n=0..41, 255 chars with ", "
