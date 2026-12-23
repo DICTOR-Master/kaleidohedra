@@ -7,6 +7,7 @@ def sym(n):
     m = re.match(r'goldberg(\d+)([IVX]+)(s|a|0|1|2|3|sym)?(\d?)_', n)
     return n
 NOTE = {
+ 'goldberg8VIfam_image': '8-VI for every member: ridge heights e1, e2 > 0 and every invertible linear image of the cell, so every gabled parallelepiped and in particular every gabled rhombohedron. The proof follows the structure of the tiling (translates fill a grooved slab; half-turns about the middle lines of the strips stack the slabs) and lists no neighbours. The one member `goldberg8VI` of the face data is the member e1 = e2 = 1/3 in the 60-degree rhombohedron with edge vectors (0, 1, 1), (1, 0, 1), (1, 1, 0) (`gfGable_eq_image` in `GoldbergRevisited/P4GableFam.lean`).',
  'goldberg8VI0fam_image': '8-VI-0 for every member (ridge offsets 0 < p, q < 1, depth s > 0) and every invertible linear image.',
  'goldberg8VIIIfam_fillsSpace': '8-VIII for every cap ratio 0 < r < 1: half of the double bee-cell, in the triangular frame.',
  'goldberg8IXfam_image': '8-IX for every member of 12-II with unequal caps (slopes p1, q1, p2, q2 > 0), every image under x -> a x times a map of the (y, z)-plane.',
@@ -31,8 +32,6 @@ NOTE = {
  'goldberg8IV_fillsSpace': "8-IV: every half by a central plane of every right or inclined prism over a centrally symmetric hexagon with a mirror line.",
  'goldberg8V_fillsSpace': "8-V: the square bipyramid stretched by every lam > 0 along its 3-fold axis.",
  'goldberg8XXIX_fillsSpace': "8-XXIX: every central half of every 8-V.",
- 'goldberg8VI_fillsSpace': "8-VI: the gabled rhombohedron, one member.",
- 'goldberg8VI_image': "8-VI: every image under s I + k u u^T, u = (1, 1, -1) (the stretch along the 3-fold axis), s s (s + 3k) != 0.",
  'goldberg8VI0_fillsSpace': "8-VI-0: the fused prisms, one member.",
  'goldberg8VI0_image': "8-VI-0: every image under an invertible linear map (the tiling is a lattice tiling by translations).",
  'goldberg8VII1_fillsSpace': "8-VII-1: every half of the capped cube through its axis.",
@@ -70,8 +69,7 @@ def note(n):
     name = f'{m.group(1)}-{m.group(2)}' + (f'-{m.group(3)}' if m.group(3) else '')
     return f'{name}, as rebuilt (one member: the construction has no free parameter in the paper).'
 names = ', '.join(short)
-NOT = ("the inclined prisms over the three hexagon families (as in Part III); 8-VI for every pair of ridge heights (proved for one member and its images; the number of copies meeting one piece "
-       "grows without bound with the ridge heights, so no finite certificate covers every member), and the parameter families of 8-XXII, 8-XXIII and their -1 "
+NOT = ("the inclined prisms over the three hexagon families (as in Part III); the parameter families of 8-XXII, 8-XXIII and their -1 "
        "forms (one member each); 8-XXX and 8-XXXVI (not found; Section 6 of the paper); the faces of the pieces given as cuts of a parent "
        "(no lemma here for the corners of a convex hull cut by a plane); the Federico numbers (symmetry and spanning trees of the edge graph: "
        "exact Python checks, not Lean); whether Goldberg's list is complete (open); the identification of each rebuilt solid with "
@@ -176,7 +174,7 @@ automation:
         the exact study data and checked in Lean; plain Mathlib tactics
         otherwise.
       cost:
-        wall_time: "17-23 December 2026"
+        wall_time: "17-24 December 2026"
         spend_usd: "subscription-based"
         hardware: "local Linux workstation"
       prompting_notes: >-
@@ -202,7 +200,9 @@ fidelity:
     triangular frame (u, v, z) -> (u + v/2, sqrt 3/2 v, z). (4) FillsSpace
     allows any isometries, reflections included. (5) Some theorems hold on
     a larger set than the octahedral members (every cutting plane through
-    an axis); the extra members are other convex solids.
+    an axis); the extra members are other convex solids. (6) 8-VI is stated
+    for every invertible linear image of the gabled cell (every gabled
+    parallelepiped), a larger family than the paper's gabled rhombohedra.
 
 review:
   status: "self-assessed"

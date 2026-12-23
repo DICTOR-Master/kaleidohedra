@@ -554,3 +554,13 @@ block (Part V's fix, so Lean's auxiliary proof constants match Challenge by name
 0dd9cdd (lane imports, rebuild FINAL ok), 15c5b23 (definitions moved). Local three-kernel comparator (con-ron jobs=1): Lean
 kernel, NanoDa and con-ron (67,515 declarations) accept; "Your solution is okay", 47 min, peak 2.0 GB. Not pushed; the official
 gate waits for DICTO's kit fixes. The paper's pencil-cube citation now points to the 1981 dodecahedral paper [5] (12-I).
+- LEAN, 8-VI EVERY MEMBER (24 Dec): lean/P4GableFam.lean (entry commit cfe2c0b, 81 theorems). goldberg8VIfam_image:
+  A '' gableFam e1 e2 fills space for all ridge heights e1, e2 > 0 and every invertible linear map A (every gabled
+  parallelepiped; wider than the paper's rhombohedra). Structural proof, no neighbour list: gableFam_eq (hull = the eight face
+  planes, tent of period 1); gf_S_tile (translates fill the slab: floor of (u, v)); gfH1, gfH2 = half-turns about the middle
+  lines of a top and a bottom strip, (u, w) -> (1/2 - u, 2 + e1 - w) and (v, w) -> (1/2 - v, -e2 - w), isometries for every A;
+  gfRho = gfH1 gfH2 raises w by 2 + e1 + e2; gf_cover (ceiling along w, then the side of the two surfaces), gf_slab_unique
+  (disjoint interiors), gf_locfin. gfGable_eq_image: the one member gable is the member e1 = e2 = 1/3 in the 60-degree
+  rhombohedron, so the one-member theorem, its axisMap images and P4Gable.lean (262 near pairs) are removed from the entry.
+  Built in the final layout: Statement, P4GableFam (7 s), Challenge; Solution compiled against the existing library build;
+  standard axioms. Not run by this job: the full rebuild (Statement.lean changed, so every module rebuilds) and the comparator.

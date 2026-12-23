@@ -24,8 +24,9 @@ partI = stmt[stmt.index('namespace GoldbergRevisited'):_cut].rstrip() + '\n'
 
 D = []   # Octahedra definitions, in order
 def d(text): D.append(text.strip())
-d(f'''/-- Goldberg's gabled rhombohedron (one member) -/
-def gable : Set Space := convexHull ℝ {lit('gablePts', 'P4Gable.lean')}''')
+# the member e1 = e2 = 1/3 of gableFam in the 60-degree rhombohedron with edge vectors (0,1,1), (1,0,1), (1,1,0) (kept for the face data)
+d('''/-- Goldberg's gabled rhombohedron (one member) -/
+def gable : Set Space := convexHull ℝ {!₂[0, 0, 0], !₂[0, 1, 1], !₂[(1/6), (-1/3), (1/2)], !₂[(1/6), (2/3), (3/2)], !₂[1, 0, 1], !₂[1, 1, 0], !₂[1, 1, 2], !₂[1, 2, 1], !₂[(4/3), (11/6), (1/2)], !₂[2, 1, 1], !₂[2, 2, 2], !₂[(7/3), (11/6), (3/2)]}''')
 d(f'''/-- Goldberg's fused triangular prisms (one member) -/
 def fused : Set Space := convexHull ℝ {lit('fusedPts', 'P4Fused.lean')}''')
 d(f'''/-- Goldberg's double bee-cell (the trapezo-rhombic dodecahedron, one member) -/
@@ -120,9 +121,6 @@ d('''/-- `diag(a, a, c)` -/
 def diagMap (a c : ℝ) : Space → Space := fun z => !₂[a * z 0, a * z 1, c * z 2]''')
 d('''/-- `x ↦ a x` times the map `[[p, q], [r, s]]` of the `(y, z)`-plane -/
 def yzMap (a p q r s : ℝ) : Space → Space := fun z => !₂[a * z 0, p * z 1 + q * z 2, r * z 1 + s * z 2]''')
-d('''/-- `s I + k u uᵀ`, `u = (1, 1, -1)` -/
-def axisMap (s k : ℝ) : Space → Space := fun z =>
-  !₂[(s + k) * z 0 + k * z 1 - k * z 2, k * z 0 + (s + k) * z 1 - k * z 2, -k * z 0 - k * z 1 + (s + k) * z 2]''')
 d('''/-- the mirror `x ↔ y` -/
 def swapXY : Space → Space := fun z => !₂[z 1, z 0, z 2]''')
 # Part IV item 5: every member of the one-parameter constructions (pfam.py certificates); parameters as in the library modules
@@ -131,6 +129,9 @@ def famlit(name, f):
     assert m, (name, f); return ' '.join(m.group(2).split())
 d(f"""/-- 8-VI-0 for every member: the two-strip piece with ridge offsets `p`, `q` and lower depth `s` -/
 def fusedFam (p q s : ℝ) : Set Space := convexHull ℝ {famlit('fusfPts', 'P4FusedFam.lean')}""")
+# 8-VI for every member (P4GableFam.lean: structural proof, no neighbour list)
+d("""/-- 8-VI for every member, in coordinates of the lattice of the cell: the unit cube with a gable of ridge height `e1` on top (ridge along the second axis) and a gable of ridge height `e2` below (ridge along the first axis) -/
+def gableFam (e1 e2 : ℝ) : Set Space := convexHull ℝ {!₂[0, 0, 0], !₂[1, 0, 0], !₂[0, 1, 0], !₂[1, 1, 0], !₂[0, 0, 1], !₂[1, 0, 1], !₂[0, 1, 1], !₂[1, 1, 1], !₂[1 / 2, 0, 1 + e1], !₂[1 / 2, 1, 1 + e1], !₂[0, 1 / 2, -e2], !₂[1, 1 / 2, -e2]}""")
 d(f"""/-- the double bee-cell with cap ratio `r` in the triangular frame (`hexMap` places it in space) -/
 def beeFam (r : ℝ) : Set Space := convexHull ℝ {famlit('beefPts', 'P4BeeFam.lean')}""")
 d("""def beeHalf : Set Space := {z | 0 ≤ inner ℝ (!₂[0, (-1), 0] : Space) z}""")
@@ -166,7 +167,7 @@ P = [
  ('goldberg8IV', ' (w b c L dx n₀ n₁ n₂ d : ℝ)', 'hexQ w b c L dx ∩ {z | inner ℝ (!₂[n₀, n₁, n₂] : Space) z ≤ d}', "8-IV: central halves of the prism over a centrally symmetric hexagon with a mirror line"),
  ('goldberg8V', ' (lam : ℝ)', "stretch111 lam '' bipyramid", "8-V: the square bipyramid stretched along its 3-fold axis"),
  ('goldberg8XXIX', ' (lam : ℝ) (n : Space)', 'goldberg8V lam ∩ {z | inner ℝ n z ≤ 0}', "8-XXIX: central halves of 8-V"),
- ('goldberg8VI', '', 'gable', "8-VI: the gabled rhombohedron"),
+ ('goldberg8VI', '', 'gable', "8-VI: the gabled rhombohedron (one member, for the face data; every member: `gableFam`)"),
  ('goldberg8VI0', '', 'fused', "8-VI-0: the fused prisms"),
  ('goldberg8VII1', ' (a b : ℝ)', 'capPrism2 ∩ {z | inner ℝ (!₂[a, b, 0] : Space) z ≤ 0}', "8-VII-1: halves of the capped cube through its axis"),
  ('goldberg8VII2', ' (a b : ℝ)', 'capPrism4 ∩ {z | inner ℝ (!₂[a, b, 0] : Space) z ≤ 0}', "8-VII-2: halves of the capped double cube"),
@@ -225,8 +226,6 @@ T = [  # (name, binders, conclusion, proof)
  ('goldberg8IV_fillsSpace', ' {w b c L dx : ℝ} (hw : 0 < w) (hb : 0 < b) (hc : 0 < c) (hL : 0 < L) {n₀ n₁ n₂ d : ℝ} (hn : ¬ (n₀ = 0 ∧ n₁ = 0 ∧ n₂ = 0)) (hd : 2 * d = n₀ * dx + n₂ * L)', 'FillsSpace (goldberg8IV w b c L dx n₀ n₁ n₂ d)', 'exact _root_.GoldbergRevisited.goldberg8IV_fillsSpace hw hb hc hL hn hd'),
  ('goldberg8V_fillsSpace', ' (lam : ℝ) (hl : 0 < lam)', 'FillsSpace (goldberg8V lam)', "have h := _root_.GoldbergRevisited.goldberg8V_fillsSpace lam hl\n  rw [_root_.GoldbergRevisited.goldberg8V, pcMap_image] at h\n  exact h"),
  ('goldberg8XXIX_fillsSpace', ' (lam : ℝ) (hl : 0 < lam) {n : Space} (hn : n ≠ 0)', 'FillsSpace (goldberg8XXIX lam n)', "have h := _root_.GoldbergRevisited.goldberg8XXIX_fillsSpace lam hl hn\n  rw [_root_.GoldbergRevisited.goldberg8XXIX, _root_.GoldbergRevisited.goldberg8V, pcMap_image] at h\n  exact h"),
- ('goldberg8VI_fillsSpace', '', 'FillsSpace goldberg8VI', 'exact _root_.GoldbergRevisited.goldberg8VI_fillsSpace'),
- ('goldberg8VI_image', ' {s k : ℝ} (h : s * s * (s + 3 * k) ≠ 0)', "FillsSpace (axisMap s k '' goldberg8VI)", "have h' := _root_.GoldbergRevisited.goldberg8VI_image h\n  rw [show (⇑(uE h) : Space → Space) = axisMap s k from funext fun z => uE_apply h z] at h'\n  exact h'"),
  ('goldberg8VI0_fillsSpace', '', 'FillsSpace goldberg8VI0', 'exact _root_.GoldbergRevisited.goldberg8VI0_fillsSpace'),
  ('goldberg8VI0_image', ' (A : Space ≃L[ℝ] Space)', "FillsSpace (A '' goldberg8VI0)", 'exact _root_.GoldbergRevisited.goldberg8VI0_image A'),
  ('goldberg8VII1_fillsSpace', ' {a b : ℝ} (hn : ¬ (a = 0 ∧ b = 0))', 'FillsSpace (goldberg8VII1 a b)', 'exact _root_.GoldbergRevisited.goldberg8VII1_fillsSpace hn'),
@@ -268,6 +267,7 @@ T = [  # (name, binders, conclusion, proof)
  ('goldberg8XXXIV_fillsSpace', '', 'FillsSpace goldberg8XXXIV', 'exact _root_.GoldbergRevisited.goldberg8XXXIV_fillsSpace'),
  ('goldberg8XXXV_fillsSpace', '', 'FillsSpace goldberg8XXXV', 'exact _root_.GoldbergRevisited.goldberg8XXXV_fillsSpace'),
  ('goldberg7XXXVI_fillsSpace', '', 'FillsSpace goldberg7XXXVI', 'exact _root_.GoldbergRevisited.goldberg7XXXVI_fillsSpace'),
+ ('goldberg8VIfam_image', ' (e1 e2 : ℝ) (he1 : 0 < e1) (he2 : 0 < e2) (A : Space ≃L[ℝ] Space)', "FillsSpace (A '' gableFam e1 e2)", 'exact _root_.GoldbergRevisited.goldberg8VIfam_image e1 e2 he1 he2 A'),
  ('goldberg8VI0fam_image', ' (p q s : ℝ) (hp0 : 0 < p) (hp1 : p < 1) (hq0 : 0 < q) (hq1 : q < 1) (hs : 0 < s) (A : Space ≃L[ℝ] Space)', "FillsSpace (A '' fusedFam p q s)", "have h := _root_.GoldbergRevisited.fusf_image p q s hp0 hp1 hq0 hq1 hs A\n  rw [show ((LinearEquiv.refl ℝ Space : Space ≃ₗ[ℝ] Space) : Space → Space) = id from rfl, Set.image_id] at h\n  exact h"),
  ('goldberg8VIIIfam_fillsSpace', ' (r : ℝ) (hr0 : 0 < r) (hr1 : r < 1)', "FillsSpace (hexMap '' (beeFam r ∩ beeHalf))", "have h := _root_.GoldbergRevisited.beefHalf_fillsSpace r hr0 hr1\n  rw [hexF_image] at h\n  exact h"),
  ('goldberg8IXfam_image', ' (p1 q1 p2 q2 : ℝ) (h1 : 0 < p1) (h2 : 0 < q1) (h3 : 0 < p2) (h4 : 0 < q2) {a p q r s : ℝ} (h : a * (p * s - q * r) ≠ 0)', "FillsSpace (yzMap a p q r s '' (cell12aFam p1 q1 p2 q2 ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}))", "have h' := _root_.GoldbergRevisited.c12fHalf_image p1 q1 p2 q2 h1 h2 h3 h4 h\n  rw [show (⇑(gE h) : Space → Space) = yzMap a p q r s from funext fun z => gE_apply h z] at h'\n  exact h'"),
