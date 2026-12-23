@@ -20,7 +20,7 @@ now exact. What holds, for every n ≥ 1:
   cones, 216 n² + 324 n + 132 − 132 [3 | n], minus those of them in the three mirror planes through the axis,
   66 n + 9 − 3 (−1)^n − 12 [3 | n]. Each part is derived below and equals the exact count at all 81 shells.
 - X(n) = F(n) − a(n) at all 81 shells equals the merges counted directly (exact, own geometry): X(0) = 0 and X(n) > 0 for
-  1 ≤ n ≤ 80, so a(n) < F(n) there; X(n) is a multiple of 6. X(n), n = 0..80:
+  1 ≤ n ≤ 80, so a(n) < F(n) there; X(n) is a multiple of 6 (of 12: round 2). X(n), n = 0..80:
   0, 36, 72, 132, 204, 180, 348, 456, 420, 456, 576, 480, 684, 552, 672, 768, 1032, 768, 828, 912, 912, 900, 1032, 1008, 1236,
   924, 1068, 1200, 1080, 840, 1452, 1392, 1248, 948, 1308, 1092, 1284, 1248, 1464, 1428, 1704, 1128, 1536, 1080, 1512, 1368,
   1560, 1320, 1992, 1728, 1272, 1560, 2004, 1044, 1884, 1644, 1728, 1512, 1944, 1932, 1992, 1464, 1836, 1824, 1884, 1548, 2400,
@@ -792,4 +792,266 @@ print('pairs of middle cones NOT sharing the plane:', len(mid) * (len(mid) - 1) 
 # mirror planes: the three lines through the axis and a neighbour corner
 mir = {lkey(*zproj(B)) for B in (B1, B2, B3)}
 print('planes that are mirror planes:', sum(1 for k in planes if k in mir), 'cones in them', sum(len(planes[k]) for k in planes if k in mir), 'types', sorted({TYPE[c] for k in planes if k in mir for c in planes[k]}), '; other planes types', sorted({tuple(sorted(TYPE[c] for c in planes[k])) for k in planes if k not in mir}))
+```
+
+## Round 2: higher-dimensional lift (23 Dec 2026)
+
+PURPOSE: DICTO proposed "maybe there is a higher dimension algorithm applicable": lift the count to a lattice of higher
+dimension and count there. Tested here: the lift, what in it is rational and what is irrational, whether Beatty terms such as
+⌊nφ⌋ (the counting form of the Fibonacci word) describe X(n), and what exact formula the lift gives. Credit for the proposal: DICTO.
+
+### Result of round 2
+- **The lift gives an exact formula for the full count, equal to all 81 terms, but it is a count over a fixed table, not a
+  closed expression.** Let 𝒟 be the set of angle classes of all primitive coefficient triples t of the 60 cones (each class a
+  point of the projective line over Z[φ] with a sign; see the lift below). Then for every n
+
+      a(n) = #{ classes of 𝒟 that hold a triple t present at n },
+      t (primitive, level s = sum of its entries) is present at n  iff  s | n  or  s | n+1,
+          or all entries of t are positive and s | n+2,
+          or t has exactly one odd entry, its even entries are not both 0, and s | 2n+1 or s | 2n+3
+      (for n = 0: s | 1, or the one-odd-entry case with s | 3).
+
+  No shell is built: the table is made once for all shells and each term is read off by divisibility. For n ≤ 80 the table has
+  316,807 primitive triples per cone, 19,008,408 rays and 14,402,052 classes; the count equals the study's term at every shell
+  0..80 (job dod-round2-2312, FINAL ok; control: the rule without the level n + 2 fails at 12 of 12 shells). This is a third
+  independent route to the 81 terms (the study's program, round 1's per-shell split, this table), and it proves nothing new by
+  itself: it restates the definition in the lifted lattice. It does show that the presence rule of step 1 is exact for every
+  cone and every triple.
+- **X(n) is a multiple of 12** at all 81 shells (round 1 said 6).
+- **Beatty terms: ruled out on the 81 terms.** X(n), its partial sums, and each of its three parts (linear, quadratic, conic)
+  are not in the rational span of a quasi-polynomial (period 1, 2 or 6; degree 2, for the partial sums degree 3) together with
+  the 14 terms ⌊nφ⌋, n⌊nφ⌋, ⌊nφ⌋², ⌊2nφ⌋, ⌊3nφ⌋, n⌊2nφ⌋, ⌊(n+1)φ⌋, ⌊(n+2)φ⌋, ⌊(2n+1)φ⌋, ⌊(2n+3)φ⌋, ⌊n√5⌋, n⌊n√5⌋, ⌊⌊nφ⌋φ⌋,
+  ⌊nφ³⌋ (exact rank test over Q on shells 1..80, 15 tests, all negative; ⌊n/φ⌋ and ⌊nφ²⌋ are ⌊nφ⌋ ∓ n and so included).
+  A made-up sequence of that form is found by the same test (positive control).
+- **One family of merges has an exact divisor-pair formula** (equal to the direct count at shells 1..80): the wall ray
+  (p, 0, q) of one cone and the ray (p, q, q) of another have the same angle for all p, q (the relation is linear, multiplier φ or 1/φ), and both are present
+  at shell n iff the reduced pair (p, q), p, q ≥ 1, satisfies
+      (p + q) | n, n+1, 2n+1 or 2n+3,   and   (p + 2q) | n, n+1 or n+2, or (p odd, q even and (p + 2q) | 2n+1 or 2n+3).
+  Number of such pairs, n = 1..20: 2, 4, 5, 7, 6, 10, 11, 8, 11, 12, 9, 14, 10, 10, 13, 18, 11, 12, 14, 13 (not in the OEIS).
+  This is the shape every part of X(n) has: a count of divisor pairs (d, d′) of the five numbers n, n+1, n+2, 2n+1, 2n+3
+  joined by a fixed algebraic relation. It is not a totient sum, not a quasi-polynomial and not a Beatty sequence.
+
+### The lift: dimension and polytope
+- **Dimension 6 for the nodes.** All nodes lie in (1/15)·Z[φ]³, which is Z⁶ by a + bφ ↦ (a, b) (the encoding of
+  GoldenModules.lean; multiplication by φ is the integer matrix phiV there). Physical space is the real embedding, the twin
+  space the Galois twin φ ↦ −1/φ (GoldenMinpoly.lean).
+- **But each cone is only a rank-3 sublattice** Z C + Z P + Z Q of that rank-6 lattice. On a rank-3 sublattice the twin
+  coordinates are a linear function of the physical ones, so for one cone there is no window: its shell is the rational
+  polytope of step 1 in its own coordinates (α, β, γ): five layers α + β + γ = 2n, 2n+1, 2n+2, 2n+3, 2n+4 of the positive
+  octant with parity conditions. That is the Ehrhart part of the problem, and it is already closed: (9n² − 3n + 2)/2,
+  6n + 1 − 2[3 | n], ⌊(5n − 1)/2⌋ and, for rays seen in a plane lattice, the totient sums Ψ(n).
+- **Dimension 4 for the angles.** The projection z of step 2 takes a node to Z[φ]² = Z⁴ (physical plane × twin plane). An
+  angle is not a lattice point but an orbit: z up to multiplication by a positive λ in Q(√5), which scales the physical plane
+  by λ and the twin plane by its conjugate λ′. So a(n) counts the points of the projective line over Z[φ] (with a sign) met
+  by 60 × 5 triangles that lie in 48 rank-3 and 12 rank-2 sublattices of Z⁴.
+- **Dimension 6 for the merges.** A merge between cones j and i is a pair (t, t′) in Z³ × Z³, t in cone j, t′ in cone i, with
+  z_j(t) z̄_i(t′) real and positive: two bilinear equations with rational coefficients (the rational part and the √5 part of
+  the imaginary part) and one sign. The solution set is a 4-dimensional variety in R⁶ (a cone over the graph of the partner
+  map of step 8), not a polytope; X(n) counts its primitive lattice points whose two level sums obey the presence rule.
+
+### Which part is rational, which is irrational
+- Rational: the shell polytope of each cone; the two bilinear equations; the partner map (a rational 3 × 3 matrix for the 96
+  cone pairs with multiplier φ^±1, three rational quadratic forms for the other 1032 pairs); the condition that the partner
+  lies in its cone; the presence rule. φ enters only through the integer matrix of multiplication by φ.
+- Irrational: one condition only, the sign of the multiplier. For a quadratic pair the multiplier is λ(t) = x(t) + y(t)φ with
+  x, y rational linear forms in t, and λ(t) > 0 is a half-space with an irrational boundary plane (it holds no rational ray
+  outside the special plane). For the 96 linear pairs the sign is constant, so nothing irrational is left there.
+- Why no Beatty term appears: Beatty and Sturmian terms come from counting ALL lattice points of a full-rank lattice in a
+  region with an irrational boundary (the window of a cut-and-project set, as in the golden-slice study, where the heights
+  l(L) = 5Z + φZ fill the window densely). Here the lattice points counted are not all points of the region: they are the
+  thin set that also satisfies the two divisor conditions, and the irrational plane only decides on which side a partner
+  falls. The rank tests above agree: no Beatty term on the 81 terms.
+
+### Counting algorithms: what applies
+- Ehrhart theory and Barvinok's algorithm apply to the rational polytopes, that is to the per-cone counts, which are closed
+  already by hand (steps 3, 5, 6); they would reproduce those quasi-polynomials and add nothing.
+- They do not apply to X(n): the merge set is a variety of degree 2 with divisibility side conditions, not a parametric
+  polytope. For a pair of divisors (d, d′) the lattice points to count lie on {level of t = d} ∩ {level of the partner = d′}:
+  a line segment for the 96 linear pairs, a conic for the 1032 quadratic pairs and for the conic part.
+
+### Not settled, with the exact obstacle
+- A closed formula for X(n). Obstacle, part by part:
+  (i) linear part (96 cone pairs): each family is a divisor-pair count of lattice points on segments, as the wall family
+  above; a complete formula needs every family listed with its matrix, its parities and the overlaps between families
+  (classes of three rays, rays shared on walls). Finite work, not done; only the wall family is written out and checked.
+  (ii) quadratic part and conic part: for divisors d, d′ the number of integer points t on a conic, with the partner divided
+  by g(t) = gcd of three quadratic forms. That is a representation problem for binary quadratic forms over Z[φ] (the
+  multipliers found have norms −5, −11, −19, −29, −31, …, the norms of Z[φ]), with the irrational sign condition on top. No
+  formula found; this is the true obstacle to a closed form.
+- X(n) = o(n²) and X(n) > 0 for every n ≥ 1: still unproved.
+- Lean: the table formula is not a route for Lean at this size (14.4 million classes for 81 terms); the per-shell term
+  modules (terms 0..13 proved) remain the method. GoldenModules (phiV, the Z⁶ encoding) is the right carrier for a future
+  proof of step 8's linear case, V_i = φ^±1 V_j, which is a finite statement about 96 cone pairs.
+
+### Sources read for this round
+studies 2026-11-13-golden-slice-window (scripts/slice_window.py: window W = l(P), Lawrence's formula, exact Q(φ) pairs) and
+2026-11-12-og-galois-window (og_window.py: Twin Step Lemma); GoldenModules.lean (ofList, phiV, phiHom, inflation). The
+arithmetic in pairs a + bφ here follows the same convention as slice_window.py.
+
+### Check output (round2.py, all 81 terms; PROGRESS lines "n, table count, study term, ok" for n = 0..80 all ok, left out)
+```
+primitive triples per cone in the table: 316807
+table: rays (cone, triple) 19008408 ; direction classes 14402052
+A. direction table + divisibility rule = study term at every shell 0..80: True
+   control (rule without the level n+2): mismatches in shells 1..12: 12
+B. X(n): in the span of a degree-2 quasi-polynomial of period 1 and the 14 Beatty terms (rank 13 on 80 shells)? False
+B. X(n): in the span of a degree-2 quasi-polynomial of period 2 and the 14 Beatty terms (rank 16 on 80 shells)? False
+B. X(n): in the span of a degree-2 quasi-polynomial of period 6 and the 14 Beatty terms (rank 28 on 80 shells)? False
+B. partial sums of X: in the span of a degree-3 quasi-polynomial of period 1 and the 14 Beatty terms (rank 14 on 80 shells)? False
+B. partial sums of X: in the span of a degree-3 quasi-polynomial of period 2 and the 14 Beatty terms (rank 18 on 80 shells)? False
+B. partial sums of X: in the span of a degree-3 quasi-polynomial of period 6 and the 14 Beatty terms (rank 34 on 80 shells)? False
+B. linear part: in the span of a degree-2 quasi-polynomial of period 1 and the 14 Beatty terms (rank 13 on 80 shells)? False
+B. linear part: in the span of a degree-2 quasi-polynomial of period 2 and the 14 Beatty terms (rank 16 on 80 shells)? False
+B. linear part: in the span of a degree-2 quasi-polynomial of period 6 and the 14 Beatty terms (rank 28 on 80 shells)? False
+B. quadratic part: in the span of a degree-2 quasi-polynomial of period 1 and the 14 Beatty terms (rank 13 on 80 shells)? False
+B. quadratic part: in the span of a degree-2 quasi-polynomial of period 2 and the 14 Beatty terms (rank 16 on 80 shells)? False
+B. quadratic part: in the span of a degree-2 quasi-polynomial of period 6 and the 14 Beatty terms (rank 28 on 80 shells)? False
+B. conic part: in the span of a degree-2 quasi-polynomial of period 1 and the 14 Beatty terms (rank 13 on 80 shells)? False
+B. conic part: in the span of a degree-2 quasi-polynomial of period 2 and the 14 Beatty terms (rank 16 on 80 shells)? False
+B. conic part: in the span of a degree-2 quasi-polynomial of period 6 and the 14 Beatty terms (rank 28 on 80 shells)? False
+   positive control (a made-up sequence of this form) found in the span: True
+   Fibonacci word w(n) = floor((n+1)phi) - floor(n phi) - 1 against X(n)/6 mod 2: agreements 30 of 80 ; ones in w 50 ; ones in X/6 mod 2 0
+C. wall family: pairs (p, q) with wall ray (p, 0, q) and ray (p, q, q) both present, by the divisor rule, = the merged pairs of that family found directly, shells 1..80: True ; first differences []
+   count of the family per shell, n = 1..20: [2, 4, 5, 7, 6, 10, 11, 8, 11, 12, 9, 14, 10, 10, 13, 18, 11, 12, 14, 13]
+FINAL ok
+```
+(The line on the Fibonacci word is void: X(n)/6 is even at every shell.)
+
+### round2.py
+```python
+# Round 2 (23 Dec 2026): DICTO's proposal "maybe there is a higher dimension algorithm applicable". Exact integers only.
+# A. Direction table: every primitive coefficient triple t of every one of the 60 cones that can carry a node of some whole shell
+#    n <= NMAX is listed ONCE (no shell is built), with its direction class (z(t) in Z[phi]^2 = Z^4 modulo positive elements of
+#    Q(sqrt5)) and its level s. Then a(n) = number of classes holding a triple that is present at n, where "present" is the
+#    divisibility rule: s | n or s | n+1; or all entries positive and s | n+2; or exactly one odd entry, the even entries not both 0,
+#    and s | 2n+1 or s | 2n+3  (for n = 0: s | 1 or, with one odd entry, s | 3).  Compared with the study's terms.
+# B. Beatty / Sturmian test of X(n) = F(n) - a(n) and of its partial sums: exact rank test over Q.
+# C. One linear family as a divisor-pair count: wall ray (p, 0, q) against the ray (p, q, q).
+# Usage: round2.py NMAX terms.json dstruct.json
+import sys, json, math
+import numpy as np
+from fractions import Fraction as Fr
+from dgeo import *
+NMAX = int(sys.argv[1]); a_ref = json.load(open(sys.argv[2]))['dodecahedron']['whole_R1']; R = json.load(open(sys.argv[3]))
+S1, S2 = NMAX + 2, 2 * NMAX + 3
+# ---------- A ----------
+g = np.arange(S2 + 1, dtype=np.int64)
+A_, B_ = np.meshgrid(g, g, indexing='ij'); A_ = A_.ravel(); B_ = B_.ravel(); keep = A_ + B_ <= S2; A_, B_ = A_[keep], B_[keep]
+tri = []
+for c in range(S2 + 1):
+    m = A_ + B_ + c <= S2; a, b = A_[m], B_[m]; cc = np.full(a.shape, c, dtype=np.int64); s = a + b + cc
+    ok = (s > 0) & (np.gcd(np.gcd(a, b), cc) == 1)
+    nodd = (a % 2) + (b % 2) + (cc % 2); evsum = np.where(a % 2 == 0, a, 0) + np.where(b % 2 == 0, b, 0) + np.where(cc % 2 == 0, cc, 0)
+    oneodd = (nodd == 1) & (evsum > 0)
+    ok &= (s <= S1) | oneodd
+    tri.append(np.stack([a[ok], b[ok], cc[ok], oneodd[ok].astype(np.int64)], 1))
+tri = np.concatenate(tri); ta, tb, tc = tri[:, 0], tri[:, 1], tri[:, 2]; ts = ta + tb + tc; tone = tri[:, 3] == 1; tpos = (ta > 0) & (tb > 0) & (tc > 0)
+print('primitive triples per cone in the table:', len(tri), flush=True)
+def flat(z): return (z[0][0], z[0][1], z[1][0], z[1][1])
+def vsgn(a0, a1):
+    p, q = 2 * a0 + a1, a1
+    return np.where((p >= 0) & (q >= 0), ((p != 0) | (q != 0)).astype(np.int64), np.where((p <= 0) & (q <= 0), -1, np.where(p * p > 5 * q * q, np.sign(p), np.sign(q))))
+keys = []; lev = []; one = []; pos = []
+for ci in range(60):
+    g1, g2, g3 = (flat(gz) for gz in ZC[ci])
+    x0 = ta * g1[0] + tb * g2[0] + tc * g3[0]; x1 = ta * g1[1] + tb * g2[1] + tc * g3[1]; y0 = ta * g1[2] + tb * g2[2] + tc * g3[2]; y1 = ta * g1[3] + tb * g2[3] + tc * g3[3]
+    yz = (y0 == 0) & (y1 == 0); onax = yz & (x0 == 0) & (x1 == 0)
+    c0 = y0 + y1; t0 = x0 * c0 - x1 * y1; t1 = x1 * c0 - x0 * y1 - x1 * y1; N = y0 * y0 + y0 * y1 - y1 * y1
+    assert max(abs(t0).max(), abs(t1).max(), abs(N).max()) < 2 ** 62
+    sg = np.where(N < 0, -1, 1); t0, t1, N = t0 * sg, t1 * sg, N * sg
+    gg = np.gcd(np.gcd(t0, t1), N); gg = np.where(gg == 0, 1, gg)
+    k = np.stack([np.where(yz, 0, vsgn(y0, y1)), np.where(yz, vsgn(x0, x1), t0 // gg), np.where(yz, 0, t1 // gg), np.where(yz, 0, N // gg)], 1)
+    m = ~onax; keys.append(k[m]); lev.append(ts[m]); one.append(tone[m]); pos.append(tpos[m])
+    if ci in (0, 7, 33):      # control of the vector key against the plain exact key of dgeo
+        for j in range(0, len(tri), max(1, len(tri) // 200)):
+            x, y = zof(ci, (int(ta[j]), int(tb[j]), int(tc[j])))
+            if x == Z0 and y == Z0: assert onax[j]
+            else: assert tuple(int(v) for v in k[j]) == (dkey(x, y) + (0, 0))[:4], (ci, j)
+keys = np.concatenate(keys); lev = np.concatenate(lev); one = np.concatenate(one); pos = np.concatenate(pos)
+order = np.lexsort((keys[:, 3], keys[:, 2], keys[:, 1], keys[:, 0])); ks = keys[order]
+new = np.ones(len(ks), dtype=bool); new[1:] = np.any(ks[1:] != ks[:-1], axis=1); cid = np.empty(len(ks), dtype=np.int64); cid[order] = np.cumsum(new) - 1
+ncls = int(new.sum()); del keys, ks, order
+print('table: rays (cone, triple)', len(lev), '; direction classes', ncls, flush=True)
+a_tab = []
+for n in range(NMAX + 1):
+    pr = (lev > 0) & ((n + 1) % lev == 0)
+    pr |= one & ((2 * n + 3) % lev == 0)
+    if n >= 1: pr |= (n % lev == 0) | (pos & ((n + 2) % lev == 0)) | (one & ((2 * n + 1) % lev == 0))
+    seen = np.zeros(ncls, dtype=bool); seen[cid[pr]] = True; a_tab.append(int(seen.sum()))
+    print(f"PROGRESS {(n + 1) / (NMAX + 1):.3f} n {n} table count {a_tab[-1]} study term {a_ref[n]} {'ok' if a_tab[-1] == a_ref[n] else 'MISMATCH'}", flush=True)
+okA = a_tab == a_ref[:NMAX + 1]
+print('A. direction table + divisibility rule = study term at every shell 0..%d:' % NMAX, okA)
+# control: the rule without the level n+2 (the window fillers' top layer) must fail
+bad = 0
+for n in range(1, min(NMAX, 12) + 1):
+    pr = ((n + 1) % lev == 0) | (one & ((2 * n + 3) % lev == 0)) | (n % lev == 0) | (one & ((2 * n + 1) % lev == 0))
+    seen = np.zeros(ncls, dtype=bool); seen[cid[pr]] = True; bad += int(seen.sum()) != a_ref[n]
+print('   control (rule without the level n+2): mismatches in shells 1..%d:' % min(NMAX, 12), bad)
+# ---------- B ----------
+phi_ = list(range(400))
+for p in range(2, 400):
+    if phi_[p] == p:
+        for k in range(p, 400, p): phi_[k] -= phi_[k] // p
+def Psi(n): return sum(phi_[m] for m in range(2, n + 2)) + sum(phi_[m] for m in range(n + 2, 2 * n + 4) if m % 2)
+def F(n): return 162 if n == 0 else 12 * Psi(n) + 216 * n * n + 258 * n + 129 + 3 * (-1) ** n - 120 * (n % 3 == 0)
+NN = list(range(1, NMAX + 1)); X = {n: F(n) - a_ref[n] for n in range(NMAX + 1)}
+def fphi(m): return (m + math.isqrt(5 * m * m)) // 2          # floor(m phi), exact
+def fr5(m): return math.isqrt(5 * m * m)                       # floor(m sqrt5), exact
+def rank(rows):
+    M = [list(map(Fr, r)) for r in rows]; rk = 0; ncol = len(M[0])
+    for c in range(ncol):
+        piv = next((i for i in range(rk, len(M)) if M[i][c] != 0), None)
+        if piv is None: continue
+        M[rk], M[piv] = M[piv], M[rk]; pv = M[rk][c]; M[rk] = [v / pv for v in M[rk]]
+        for i in range(len(M)):
+            if i != rk and M[i][c] != 0:
+                f = M[i][c]; M[i] = [u - f * v for u, v in zip(M[i], M[rk])]
+        rk += 1
+    return rk
+def inspan(basis, target):      # columns = basis functions on NN; is target in their rational span?
+    rows = [[f(n) for f in basis] for n in NN]; r0 = rank(rows); r1 = rank([r + [target[n]] for r, n in zip(rows, NN)])
+    return r0, r1 == r0
+def qp(P, deg): return [(lambda n, r=r, k=k: (n ** k) if n % P == r else 0) for r in range(P) for k in range(deg + 1)]
+BEATTY = {'floor(n phi)': lambda n: fphi(n), 'n floor(n phi)': lambda n: n * fphi(n), 'floor(n phi)^2': lambda n: fphi(n) ** 2, 'floor(2n phi)': lambda n: fphi(2 * n),
+          'floor((n+1) phi)': lambda n: fphi(n + 1), 'floor((n+2) phi)': lambda n: fphi(n + 2), 'floor((2n+1) phi)': lambda n: fphi(2 * n + 1), 'floor((2n+3) phi)': lambda n: fphi(2 * n + 3),
+          'floor(n sqrt5)': lambda n: fr5(n), 'n floor(n sqrt5)': lambda n: n * fr5(n), 'floor(floor(n phi) phi)': lambda n: fphi(fphi(n)), 'floor(n phi^3)': lambda n: 2 * n + fr5(n),
+          'floor(3n phi)': lambda n: fphi(3 * n), 'n floor(2n phi)': lambda n: n * fphi(2 * n)}
+S = {}; acc = 0
+for n in range(NMAX + 1): acc += X[n]; S[n] = acc
+parts = {'X(n)': X, 'partial sums of X': S}
+if len(R) > NMAX:
+    Mf = lambda n: 18 if n == 0 else 66 * n + 6 + 6 * (n % 2) - 12 * (n % 3 == 0)
+    parts['linear part'] = {r['n']: r['Xlin'] for r in R}; parts['quadratic part'] = {r['n']: r['Xspor'] + r['Xmulti'] for r in R}; parts['conic part'] = {r['n']: r['Xabs'] - Mf(r['n']) for r in R}
+okB = True
+if NMAX >= 80:
+    for nm, tg in parts.items():
+        for P in (1, 2, 6):
+            deg = 3 if nm.startswith('partial') else 2
+            basis = qp(P, deg) + list(BEATTY.values()); r0, ins = inspan(basis, tg)
+            print(f"B. {nm}: in the span of a degree-{deg} quasi-polynomial of period {P} and the {len(BEATTY)} Beatty terms (rank {r0} on {len(NN)} shells)? {ins}")
+            okB &= not ins
+    # positive control: a sequence that is of this form must be found
+    ctl = {n: 5 * n * n - 3 * n + 7 * (n % 6 == 2) + 3 * fphi(n) - 2 * n * fphi(2 * n) + fr5(n) for n in range(NMAX + 1)}
+    r0, ins = inspan(qp(6, 2) + list(BEATTY.values()), ctl); print('   positive control (a made-up sequence of this form) found in the span:', ins); okB &= ins
+    # first differences of the Sturmian (Fibonacci) word against X(n) mod small numbers: X(n)/6 mod 2 and the word
+    w = [fphi(n + 1) - fphi(n) - 1 for n in NN]; x2 = [(X[n] // 6) % 2 for n in NN]
+    print('   Fibonacci word w(n) = floor((n+1)phi) - floor(n phi) - 1 against X(n)/6 mod 2: agreements', sum(1 for u, v in zip(w, x2) if u == v), 'of', len(NN), '; ones in w', sum(w), '; ones in X/6 mod 2', sum(x2))
+# ---------- C ----------
+def divs(*Ns): return {m for N in Ns for m in range(2, N + 1) if N % m == 0}
+okC = None
+if len(R) > NMAX:
+    miss = []
+    for n in range(1, NMAX + 1):
+        Wd = divs(n, n + 1, 2 * n + 1, 2 * n + 3); Bd = divs(n, n + 1, n + 2); Bo = divs(2 * n + 1, 2 * n + 3)
+        pred = set()
+        for m in Wd:
+            for p in range(1, m):
+                q = m - p
+                if math.gcd(p, q) == 1 and ((p + 2 * q) in Bd or (p % 2 == 1 and q % 2 == 0 and (p + 2 * q) in Bo)): pred.add((p, q))
+        got = {(s0[1][0], s0[1][2]) for s0, s1 in R[n]['ex_lin'] if s0[0] == 3 and s1[0] == 9 and s1[1][1] == 0 and s0[1][1] == s0[1][2] and s1[1][0] == s0[1][0] and s1[1][2] == s0[1][2]}
+        if pred != got: miss.append((n, sorted(pred - got)[:3], sorted(got - pred)[:3]))
+    okC = not miss
+    print('C. wall family: pairs (p, q) with wall ray (p, 0, q) and ray (p, q, q) both present, by the divisor rule, = the merged pairs of that family found directly, shells 1..%d:' % NMAX, okC, '; first differences', miss[:5])
+    print('   count of the family per shell, n = 1..20:', [sum(1 for s0, s1 in R[n]['ex_lin'] if s0[0] == 3 and s1[0] == 9 and s1[1][1] == 0 and s0[1][1] == s0[1][2]) for n in range(1, min(NMAX, 20) + 1)])
+print('FINAL ok' if okA and bad > 0 and okB else 'FINAL FAIL')
 ```
