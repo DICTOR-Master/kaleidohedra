@@ -143,7 +143,7 @@ Order decided 23 Dec (1a 2a). Each avenue ends in a result or a named obstacle.
 - 1. Lean: the proved results made permanent: icosahedron formula, half-shell law, dodecahedron bounds and golden pairs (angle-shells version 2, in progress); then L(n) (Theorem 11.1), the pyritohedron bound G(n) (Theorem 12.3), the conic and wall families (Theorems 12.1, 12.2).
 - 2. Other counts of the same growth: distinct distances from the centre per shell; distinct corner positions; faces and surface per shell.
 - 3. Other bodies: the cuboctahedron and rhombic dodecahedron builds of #126; Archimedean and Catalan solids; the tetrahedra of the tetrahedra paper.
-- 4. The carbon-cage link: compare the shells with fullerene growth series (Goldberg–Coxeter construction).
+- 4. The carbon-cage link (DICTO 1a, 23 Dec: after the Lean step): FIRST prove the dodecahedron build network = the Goldberg–Coxeter series of C60 (C60, C240, C540, C960, 60(n+1)^2) for EVERY skin n, in Lean as far as it goes (#126 checks skins 0–3); the icosahedron build likewise with C20 (C20, C80, C180, C320); then compare with fullerene growth series.
 - 5. 4D: the same growth on the 120-cell and 600-cell (DICTO's Alice and Red Queen slices).
 - 6. DICTO's subdivision view: shrinking pieces inside a fixed dodecahedron; volume and contact counts as new sequences.
 - 7. A paper gathering the angle sequences (reference for the OEIS entries).
