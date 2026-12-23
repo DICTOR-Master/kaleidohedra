@@ -6788,3 +6788,794 @@ print('   X(m)/X(n): mean %.3f, spread %.3f ; phi^3 = %.3f ; control X(4n)/X(n):
 print('   exact: shells n <= 75 with X(m) = 4 X(n): %d ; with a(m) - 18 a(n) of constant sign: %s' % (sum(1 for n, m in zip(range(1, 76), ms) if X[m] == 4 * X[n]), len({(A_[m] - 18 * A_[n]) > 0 for n, m in zip(range(1, 76), ms)}) == 1))
 print('FINAL ok')
 ```
+
+## Round 14: Ford's interval-divisor method (DICTO)
+
+DICTO decided "1a round 14 with Ford's method" (23 Dec 2026): treat Iq(n) as a count of the type H(x, y, z) (numbers with a divisor in a window) and try for the missing lemma Σ_{n ≤ N} (Iq − κ)(n) = o(N²). The gap test is his as well, from two questions: "is the lack of a readable pattern evidence of aperiodic growth" and "anything a permutahedron could help us with"; so is the dial reading: "the pieces read like degrees of a circle". All checks exact (integers and fractions) on shells 1..320 and levels up to 643, except the positions of the gap test, which are 80-bit floats on exactly distinct classes. With Claude (Anthropic).
+
+Sources. K. Ford, "The distribution of integers with a divisor in a given interval", Annals of Mathematics 168 (2008) 367–433: H(x, y, 2y) has the order x / ((log y)^δ (log log y)^(3/2)) for 3 ≤ y ≤ √x, δ = 1 − (1 + ln ln 2)/ln 2 = 0.08607…; G. Tenenbaum, "Sur la probabilité qu'un entier possède un diviseur dans un intervalle donné", Compositio Mathematica 51 (1984) 243–263; R. R. Hall and G. Tenenbaum, Divisors, Cambridge Tracts in Mathematics 90 (1988), chapter 2; P. Erdős's multiplication table problem (1955, 1960) is the case y = √x. For the gap test: R. R. Hall, "A note on Farey series", J. London Math. Soc. (2) 2 (1970) 139–148; J. Marklof and A. Strömbergsson, "Visibility and directions in quasicrystals", Int. Math. Res. Notices 2015, 6588–6617; M. Baake, F. Götze, C. Huck, T. Jakobi, "Radial spacing distributions from planar point sets", Acta Cryst. A70 (2014) 472–482. The papers were not re-read for this round; the statements quoted are the ones named in the task and the standard forms.
+
+### Result
+
+- **Independent count.** The job that recounts a(n) to shell 320 has reached shell 226; terms 0..226 equal round 4's (201..226 are new agreement). No disagreement. It is still running; 227..320 are not yet compared.
+- **The lemma for Iq is proved, by a route that is not Ford's (Theorem 14.2).** Σ_{n ≤ N} Iq(n) = O(N^(11/6 + ε)), so it is o(N²). Pointwise, Iq(n) = O(n^(1+ε)) (Theorem 14.1; round 5 had exponent 3/2 for all of X). The proof uses new coordinates in which every level is a norm divided by a content (section 1), the divisor bound in ℤ[φ] and counts of lattice points on lines and conics. It covers the three kinds at once.
+- **The conjecture Iq(n) = O(n^ε) of round 12 is false (Theorem 14.3, proved).** In the 12 cone pairs of types (1, 7) and (10, 4) the rays t = (a, b, b) with gcd(a, b) = 1 merge with t′ = (a(a+b), ab, 2b(a+2b))/g, whose level is (a+2b)²/g, g = 1, 2, 4 for a odd, a ≡ 2, a ≡ 0 (mod 4). So Iq(n) ≥ 6·φ(s) whenever s is odd and s² divides n, n+1 or n+2; at n = s² − 1 with s prime this is 6(√(n+1) − 1). The true size of Iq(n) lies between √n (infinitely often) and n^(1+ε). This is the one exact closed family that came out of the round.
+- **What Ford's method gives, and where it stops (section 3).** Each kind is written as an H-type count with an exact window (section 2). Ford's and Tenenbaum's theorems bound how many numbers have at least one divisor in the window; Iq needs the number of such divisors, on a thin set of Ω (a sublattice of index about √x for each level pair), with a congruence condition on each divisor. On each of the three points the method gives nothing: the mean number of divisors in a window with fixed end ratio is a constant, no result of Ford type is uniform in sublattices that thin, and the condition is not multiplicative. So no bound for Iq follows from it; the bounds above come from the lattice side.
+- **The impossibility step of round 9 is not complete.** The lemma it named for Iq is now proved. Writing the theorem out showed three further steps, each finite or standard, none done here (section 5): the windows of the 2112 pairs of cones that carried no merge up to level 12 must be shown empty (or the two lemmas extended to them); the split X = X_lin + 12L + 12S + 12Q + w + Iq − κ is exact on 1..320 but not proved for all n, and κ has no proved bound; the mean values of X_lin in residue classes are sketched, not written out. No impossibility theorem is claimed.
+- **Gap test (DICTO).** The dodecahedron's angles have no small-gap repulsion: at shell 200, 9.1 % of the gaps are below a tenth of the mean (a random set: 9.5 %), and the smallest gap is 5·10⁻⁶ of the mean. The cube has a hard core (no gap below 0.137 of the mean), as Farey fractions do (Hall: 0.304), and so has a golden cut-and-project set with a fixed window (0.133). The icosahedron, whose count is closed, behaves as the dodecahedron (8.2 %). Verdict: random-like at small gaps, for both golden solids; so the gap law reflects the golden geometry and says nothing about the open part Iq.
+- **Dial (DICTO).** Positions of shells 0 and 1 in degrees within one sector, exact and decimal, for the three solids, and the merged marks of shells 1 to 3, in section 6. The only marks at rational multiples of 360° are 0°, 30°, 60° (dodecahedron, cube) and 0°, 18°, 36° (icosahedron); this is proved.
+
+### 1. Cusp coordinates: every level is a norm over a content
+
+Setting of round 9: a class is a point [v] of P¹(K), K = ℚ(√5), v in ℤ[φ]² with coprime entries; n_j is the rational linear form whose kernel is the span V_j of middle cone j; λ_j(v) = n_j(φv) − n_j(v)·φ; T_j(v) = the triple of λ_j(v)·v, H_j(v) its sum.
+
+- **θ_j.** Write n_j(w) = Tr(θ_j(w)) with θ_j a K-linear form on K². Then λ_j(v) = −√5·θ_j(v)* (one line: Tr(φθ) − Tr(θ)·φ = (φ* − φ)·θ*). Put A = θ_j(v). Checked exactly for the 48 middle cones.
+- **Content law, now derived.** The content c_T of T_j(v) is k·cont(A), where cont(A) is the largest rational integer dividing A in ℤ[φ] and k lies in a finite set. Proof: T_j(v) is a fixed rational matrix applied to √5·A*·v; if m divides A then m divides T_j(v) up to a fixed denominator; if m divides T_j(v) then m divides a fixed multiple of A*x and A*y, and x, y are coprime. On all 3636 interior rays of level ≤ 9, k takes the values 1/2, 1/4, 1/6. This replaces the "computed, not derived" content equality of round 10.
+- **The form r_j.** On V_j the form θ_j takes values in √5·ℚ; r_j = θ_j/√5 is a rational linear form on triples, and N(A) = −c_T·r_j(t) for the ray t of the class (proof: apply θ_j to λ_j(v)·v = Σ T_k·corner_k). So with A = c·A₀ (c = cont(A), A₀ primitive):
+
+      level of the ray = ℓ(t) = |H_j(v)| / (k·c),     c·|N(A₀)| = k·|r_j(t)| ≤ C·ℓ(t).
+
+  The zero set of θ_j in V_j is the special plane of the cone, a single class. Signs of r_j on the three corners, by cone type: types 1, 4, 7, 10 one strict sign (24 cones; the cone is a bounded triangle in the chart B/A); types 3, 8 two corners on the special plane; types 2, 5, 6, 9 the special plane cuts the cone (its rays are one class, a mirror-plane class).
+- **Linear pairs are the pairs with the same special class.** θ_i is proportional to θ_j for 192 ordered pairs, and these are exactly the 192 pairs with a linear partner map (round 9's flag); the 36 carrying golden pairs are among them. The cones fall into groups with one special class: 24 cones in groups of 2, 24 cones in groups of 8.
+- **Two cones.** For a pair with independent θ put A = θ_j(v), A′ = θ_i(v). Then (exact identities, all 2220 such pairs)
+
+      H_j(v) = e₁·N(A) + Tr(μ·A*·A′),     H_i(v) = e₂·N(A′) + Tr(μ′·A′*·A),      e₁, e₂ rational, μ, μ′ in K.
+
+  For the 108 carrying quadratic pairs: μ and μ′* are independent over ℚ (all 108); e₁ and e₂ are both non-zero for 84 pairs and exactly one of them is zero for 24 split pairs (types (1, 8), (10, 3) and their reverses); never both. The form G(P) = e₁e₂·N(P) − Tr(μP)·Tr(μ′*P) has two rational zero lines for the 60 split pairs, one for the 24 norm-form pairs, none for the 24 pairs over ℚ(√173); the cusps on these lines (A′/A in ℚ·P₀) lie outside both cones for all 84 pairs (exact: sign patterns of the six quadratics on every interval between their roots).
+
+With A = c·A₀, A′ = c′·A₀′, m = N(A₀), m′ = N(A₀′), P = A₀*·A₀′, p₁ = Tr(μP), p₂ = Tr(μ′*P), a link with levels s, s′ satisfies, for signs σ, σ′ and constants k, k′ from the finite set:
+
+      (1)  σ·k·s = e₁·c·m + c′·p₁        (2)  σ′·k′·s′ = e₂·c′·m′ + c·p₂        (3)  m·m′ = N(P),
+
+and c|m| ≤ C·s, c′|m′| ≤ C·s′, c′|p₁| ≤ C·s, c|p₂| ≤ C·s′, gcd(c, c′) bounded (c | A, c′ | A′, and A, A′ generate an ideal that divides a fixed one). P is fixed by (p₁, p₂), and the class by (c, c′, A₀, A₀′) up to a common unit; given (c, c′, P, m) there are at most 2·τ(P) classes (τ = number of divisors in ℤ[φ] up to units).
+
+### 2. The three kinds as counts of H-type, with exact windows (task 1)
+
+- **Split (60 pairs).** x₁·H_j + H_i = Ξ₁·Ξ₂* (round 9). With (Ξ₁, Ξ₂) scaled coprime, δ = Ξ₁(v), Ω = Ξ₁Ξ₂* = ±x₁·k·c·s ± k′·c′·s′, ν = N(δ) (signed), sign ς of Ξ₂ = ς·(Ω/δ)*. Every entry of T_j and T_i is a Hermitian form in (Ξ₁, Ξ₂), so it equals a·ν + b·N(Ω)/ν + ς·Tr(γΩ) with fixed a, b, γ (six triples per pair), and the two cones are on one side when (u_j* + w_j*·ςΩ/ν)(u_i* + w_i*·ςΩ/ν) has the sign of the product of the two triple signs (θ = u·Ξ₁ + w·Ξ₂). So
+
+      R(s, s′) = Σ over (c, c′, k, k′, signs) of #{ δ | Ω in ℤ[φ] up to units, δ coprime to Ω/δ, ς = ±1 :
+                   the six numbers a_r·ν² + ς·Tr(γ_r Ω)·ν + b_r·N(Ω) have the signs of ν·(one sign per cone), the side condition holds,
+                   and the class of (δ, ς(Ω/δ)*) has contents exactly (c, c′) }.
+
+  The window is a union of at most a few intervals of ν whose ends are roots of quadratics with coefficients linear in Ω and Ω*: ν = (−ς·Tr(γ_rΩ) ± √(Tr(γ_rΩ)² − 4a_rb_rN(Ω)))/(2a_r). As a function of n: for s = N₁/e, s′ = N₂/e′ (N₁, N₂ among n, n+1, n+2, 2n+1, 2n+3), Ω is linear in n and the ends of the window are |N(Ω)|^(1/2) times functions of the direction Ω/Ω*; for fixed (e, e′, c, c′) they are asymptotically proportional to n. It is the case y of order √x of H(x, y, z): the multiplication-table range. Check: the test by (ν, ς, Ω) equals the cone test on all 15,704 coprime divisor tests of the merges of level ≤ 12 for five pairs (one per pair type); control: with ν replaced by 2ν, ν/2, 3ν or −ν it differs in 50 to 242 cases per pair. The ratio ν²/|N(Ω)| of the merges spans factors 6.3 to 78 by pair type (round 10 had 7.4 to 10.2 on three types).
+- **Norm form (24 pairs).** H_i − H_j = c₀·N(ξ), ξ = Ξ(v). New here: in coordinates (ξ, η), H_j = b·N(ξ) + Tr(g·ξ*·η) has no N(η) term, so the translations η ↦ η + r·κ·ξ (κ = √5/g, r rational) keep H_j and H_i. The classes with given unnormalised heights are therefore: ξ of norm M = (σ′k′c′s′ − σkcs)/c₀ (up to units: Σ over d | M of the character χ₅(d) of them when M is a rational integer), and for each ξ one coset of a rank-one lattice of η. Window: η/ξ in a bounded region; on the merges of level ≤ 12 none of the translates by 1 to 30 lattice steps is inside both cones, so the window is shorter than one step and holds at most one class per ξ on the sample. This kind is "elements of given norm with a congruence", not divisors in an interval: R(s, s′) ≤ Σ over (c, c′) of the number of ξ of norm M that satisfy the content conditions.
+- **ℚ(√173) (24 pairs).** As in rounds 9 and 10: orbits of the automorphism g, step 2·log η = 40.72 in the orbit coordinate, window 0.63 to 0.84 (1.5 % to 2.1 % of a step): at most one class per orbit on the sample, so R(s, s′) ≤ Σ over (c, c′) of the number of orbits with heights (kcs, k′c′s′).
+
+In all three kinds the sum over the contents (c, c′) is the hard part: for one level pair, c runs to order s and c′ to order s′.
+
+### 3. Ford's and Tenenbaum's bounds in ℤ[φ], and what they give (task 2)
+
+- **Carry-over (stated, not used below).** ℤ[φ] has class number one, so elements up to units are ideals; the prime ideal theorem gives Σ 1/N(𝔭) = log log x + O(1) over N(𝔭) ≤ x, and with it the Hardy–Ramanujan bound for the number of elements of norm ≤ x with k prime factors. Erdős's argument then runs unchanged (an element with a divisor of norm in (y, 2y], y ≤ √x, has about log log y prime factors below y from the divisor and as many from the cofactor, more than normal): the number of Ω up to units with |N(Ω)| ≤ x that have a divisor of norm in (y, 2y] is O(x·(log y)^(−δ)) for 3 ≤ y ≤ √x with the same δ = 0.086…, up to a power of log log y. Status: the standard proof transfers; it was not written out line by line and not checked by machine; the sharp (log log y)^(−3/2) of Ford and a lower bound were not attempted for ℤ[φ]. Not checked numerically (an asymptotic statement with an unspecified constant, and nothing below depends on it).
+- **Why it gives no bound for Iq.** (i) Iq counts the divisors in the window, not the Ω that have one. The mean number of divisors of Ω with norm in (y, uy] is a constant times log u, so Ford's saving (log y)^(−δ) on the number of Ω is paid back by the average multiplicity; H-type theorems bound Σ 1[Ω has a divisor], Iq is Σ #divisors. (ii) For one level pair the Ω = ±x₁kcs ± k′c′s′ run over a sublattice of index about s·s′ in ℤ[φ], up to norm about (s·s′)², that is index about √x. Ford-type results are for all integers, or progressions of small modulus; nothing is known uniformly at that index. (iii) The contents must be exactly (c, c′): the class of δ lies in a sublattice of index (c·c′)², a congruence on δ and Ω/δ together, which is not a multiplicative condition. Heuristically (i) to (iii) predict R(s, s′) of order log on average, each dyadic range of contents giving O(1), and Σ_{n ≤ N} Iq(n) of order N·(log N)³; the data agree in size (mean of R over the level pairs that occur: 17.4, 17.5, 18.2, 18.9, 19.5 for max level in (20, 40], …, (321, 643]; Σ_{n ≤ N} Iq(n) / (N·(ln N)³) = 3.74, 3.76, 3.73, 3.68 at N = 80, 160, 240, 320, from the sums 25152, 78552, 147576, 226188 in the output). That is a heuristic, not a bound.
+- **What is proved instead.**
+
+**Theorem 14.1 (pointwise).** For each of the 108 carrying quadratic pairs, the number R(s, s′) of links with levels (s, s′) is O(min(s, s′)^(1+ε)·max(s, s′)^ε). Hence Iq(n) = O(n^(1+ε)).
+Proof. Count the rays of level s in cone j with a partner of level s′. Those with p₁ = 0 have σks = e₁cm and c|m| = k|r_j(t)|, so they lie on a plane ℓ(t) = ±e₁·r_j(t) (a proper plane, since μ ≠ 0): at most s + 1 rays of level s. Otherwise solve (1): if e₁ ≠ 0 choose (c′, p₁) with 1 ≤ c′|p₁| ≤ C·s (O(s log s) ways), then c·m is a non-zero number of size O(s) and (c, m) is one of its O(s^ε) factorisations; if e₁ = 0 then c′p₁ = ±k·s (O(s^ε) ways) and (c, m) with c|m| ≤ C·s (O(s log s) ways). Multiply (2) by m and use (3): e₂c′·N(P) + c·m·p₂ = σ′k′s′·m is, for known (c, c′, m, p₁), a quadratic equation in p₂ with leading coefficient e₂c′·N(P₂) ≠ 0 (P₂ the element with p₁ = 0, p₂ = 1; the norm form has no rational zero), or a linear one with coefficient c·m ≠ 0 when e₂ = 0. So p₂ has at most two values, P is known, and there are at most 2·τ(P) classes. The same from cone i gives the bound with s′. For Iq(n): at most 25·τ² level pairs per shell (τ of the five numbers). ∎
+The bound for R is sharp up to n^ε: R(s, s²) = 6·φ(s) (Theorem 14.3).
+
+**Lemma B (links on a relation).** For non-zero integers e, e′, an integer d and S ≥ 1, the number of links of one carrying quadratic pair with e·s − e′·s′ = d and s, s′ ≤ S is O((|d| + 1)·S^(3/2+ε)), uniformly in e, e′ ≤ S.
+Proof. Fix the signs, k, k′ and dyadic ranges c in (C₀, 2C₀], c′ in (C₀′, 2C₀′]; put a = min, b = max of C₀, C₀′.
+(B1) If e₂ ≠ 0: for given (c, c′, A₀) the relation is α·N(ξ) + Tr(νξ) + c₀ = 0 in ξ = A₀′, with α = −(e′σ′/k′)e₂c′ ≠ 0 and ν = A₀*·((eσc′/k)μ − (e′σ′c/k′)μ′*) ≠ 0 (independence of μ, μ′*). Completing the norm: N(αξ + ν*) = N(ν) − α·c₀, a norm equation, with O(S^ε) solutions up to units and O(log S) unit multiples of each inside the size bounds (Tr(ε·ξ₀ν) is bounded and ξ₀ν ≠ 0), or one solution if the right side is 0. The A₀ up to units number O(S/c). So O(S^(1+ε)·C₀′) links in the box. If e₁ ≠ 0, the same from the other side: O(S^(1+ε)·C₀).
+(B2) Write the relation with (1), (2) as c′·U − c·W = d, U = (eσ/k)p₁ − (e′σ′e₂/k′)m′, W = (e′σ′/k′)p₂ − (eσe₁/k)m. Choose P (|p₁| ≤ CS/C₀′, |p₂| ≤ CS/C₀) and m | N(P): O(S^ε·(S/C₀′ + 1)(S/C₀ + 1)) choices. If U = W = 0 then p₁p₂ = e₁e₂·m·m′, that is G(P) = 0, and the class lies on a zero line of G: excluded by section 1. If exactly one is zero, say W = 0: then d ≠ 0, c′ = d/U is one of O(1) values, p₂ is fixed by m, p₁ by a quadratic or linear equation, so O(S/C₀) triples (P, m, c′), each with at most 2C₀ values of c: O(S). If both are non-zero and d = 0: (c, c′) is proportional to (U, W) with gcd(c, c′) bounded: O(1) per (P, m). If both are non-zero and d ≠ 0: the solutions in the box number at most 1 + D|d|·min(C₀/|DU|, C₀′/|DW|) (D a fixed denominator; gcd(DU, DW) divides D·d); and the number of (P, m) with DU = u is at most the number of (m′, p₂), O((S/C₀′ + 1)(S/C₀ + 1)), since u and m′ fix p₁; likewise for W with (m, p₁). Summing 1/|u|: O(|d|·log S·min(C₀(S/C₀′ + 1)(S/C₀ + 1), C₀′(S/C₀ + 1)(S/C₀′ + 1))) = O(|d|·log S·(S²/b + S)). Together (B2) gives O((|d| + 1)·S^ε·(S²/b + S)).
+The minimum of (B1) and (B2): if e₁e₂ ≠ 0, min(S·a, S²/b + S) ≤ 2·S^(3/2); if e₂ = 0 (then e₁ ≠ 0), min(S·C₀, S²/b + S) ≤ min(S·C₀, S²/C₀ + S) ≤ 2·S^(3/2); likewise if e₁ = 0. There are O(log² S) boxes. ∎
+
+**Theorem 14.2 (the lemma for Iq).** Σ_{n ≤ N} Iq(n) = O(N^(11/6+ε)). In particular Σ_{n ≤ N} Iq(n) = o(N²).
+Proof. A link counted at shell n has s·e = N₁, s′·e′ = N₂ with N₁, N₂ among n, n+1, n+2, 2n+1, 2n+3. (i) max(e, e′) > E: then min(s, s′) < (2N + 3)/E and by Theorem 14.1 each of the O(N^ε) level pairs of a shell gives O((N/E)^(1+ε)); total O(N^(2+ε)/E). (ii) e, e′ ≤ E: eliminating n gives a relation e₀·s − e₀′·s′ = d with e₀ in {e, 2e}, e₀′ in {e′, 2e′}, |d| ≤ 6, and each link on it comes from at most one n; Lemma B gives O(N^(3/2+ε)) for each of the 25·E² relations. With E = N^(1/6) both parts are O(N^(11/6+ε)). ∎
+Scope: Iq as defined in rounds 7 to 12 (links inside both cones of the 108 carrying quadratic pairs; interior rays of these cones are never in the special class, types 1, 3, 4, 7, 8, 10). The exponent 11/6 is what this proof gives; with the bounded windows of the 24 cones of types 1, 4, 7, 10 (c′/c of the order of s/s′) the lemma improves to S^(4/3+ε) for the pairs among them, not carried through.
+
+**Theorem 14.3 (family T; the O(n^ε) conjecture is false).** In the 6 ordered cone pairs of types (1, 7) and the 6 of types (10, 4), for all coprime positive a, b the ray t with entries (a, b, b) has the partner t′ = (a(a+b), ab, 2b(a+2b))/g inside the other cone (for types (10, 4) with the last two entries exchanged), g = 1 for a odd, 2 for a ≡ 2 (mod 4), 4 for 4 | a. Levels: s = a + 2b and s′ = s²/g. Hence for odd s ≥ 3 the kernel has R(s, s²) ≥ 6·φ(s) (ordered rows of the 12 pairs), and
+
+      Iq(n) ≥ 6·φ(s)   whenever s ≥ 3 is odd and s² divides n, n+1 or n+2.
+
+Proof. The partner map is quadratic in t, so "T_i(z_j(a, b, b)) is proportional to (a(a+b), ab, 2b(a+2b))" is the vanishing of three binary quartics in (a, b); it holds at the 91 coprime pairs a, b ≤ 12 (exact), so identically. All entries are positive, so the rays are inside both cones. Content: gcd(a(a+b), ab, 2b(a+2b)) = gcd(a, 4) for gcd(a, b) = 1. Presence: both rays have all entries positive, so s | N and s² | N for N in {n, n+1, n+2} makes both present; there are φ(s)/2 pairs (a, b) with a + 2b = s, gcd(a, s) = 1. ∎
+Check: R(s, s²) = 6φ(s) in the kernel for every odd s from 3 to 25 except 21 (84 against 72, other links); the lower bound for Iq holds at all shells ≤ 320 that have such an s. It is small there (Iq/√n reaches 95 to 126 by block of 80 shells; 6φ(s)/√n at most 8.7), so the data did not show it; it is what rules out O(n^ε): Iq(s² − 1) ≥ 6(s − 1) for primes s. Even a (16, 128), (32, 512), (14, 49) are the same family with g = 2, 4.
+
+### 4. The pairs over ℚ(√173) (task 3)
+
+Round 10's window (0.63 to 0.84 of a step of 40.72, about one fiftieth) gives "at most one class per orbit" on the sample, and with it R(s, s′) ≤ Σ over (c, c′) of the number of orbits of given heights. That number of orbits is a count of ideals of given relative norm in the order ℤ[φ][W] (W² = 865), O(n^ε) for each (c, c′); the sum over the contents is again the obstacle, and Theorems 14.1 and 14.2 bound it without the orbit structure (the pairs of this kind have e₁e₂ ≠ 0, independent μ, μ′* and a form G without rational zero). So the kind over ℚ(√173) has the same proved bounds; the orbit picture adds only that the count is "orbits whose point falls in a fixed fiftieth of the step", for which equidistribution of the orbit coordinate would give 1/50 of the orbit count on average. That equidistribution is not proved; nothing here depends on it. Status of "at most one per orbit": measured to level 30 (round 10), the window being a fixed bounded region; exact ends not computed.
+
+### 5. The impossibility step of round 9: what is still missing
+
+The step: if a(n + P) − a(n) were a quasi-polynomial plus a finite sum Σ e_k·φ(a_k·n + b_k), then for large primes p, p′ the mixed difference of the mean values of X over the residue classes {0, c} × {−1, c′} (n mod p, n mod p′) would equal the one over a shifted, generic quadruple, where it vanishes, since every term of such a formula sees one linear form of n; for X the links with p | e, p′ | e′ (s = n/e, s′ = (n+1)/e′) make it positive. With X = X_lin + 12L + 12S + 12Q + w + Iq − κ this needs:
+
+1. Σ Iq = o(N²): **proved** (Theorem 14.2). Σ 12S, 12Q, w = o(N²): proved in round 12 (S = O(√n), Q = O(n^ε), w bounded).
+2. **Not done: the split of X for all n.** The identity is exact on shells 1..320. The list of 108 carrying quadratic pairs was found by search to level 12; for the other 2112 pairs with independent θ the windows must be shown empty (a finite exact computation with the six Hermitian forms of each pair, not done), or Theorems 14.1 and 14.2 extended to them; for 168 of them μ and μ′* are dependent and for 876 the form G has rational zero lines not yet tested against the windows, so the extension is not automatic.
+3. **Not done: κ.** κ(n) is at most a constant times the number of classes with three or more rays. Those that hold two rays of a carrying quadratic pair are bounded by Theorem 14.2. The others (three rays in cones of one group of 8 with a common special class; classes with an axis ray and a linear pair) have no proved bound; on 1..320 κ ≤ 66.
+4. **Not done: the mean values of X_lin and 12L in residue classes.** 12L depends on one number at a time (Theorem 11.1), so its mixed difference vanishes. For the families A and B of X_lin (order n) one needs Σ_{n ≤ N, n ≡ r} A(n) = c_A(r)·N² + o(N²); the count is one of lattice points on segments with a primitivity condition, the large-divisor tail is bounded as in part (i) of Theorem 14.2, and the mixed difference comes out as the sum of the main terms with p | e, p′ | e′, positive. This is standard but is a proof to be written, with the exact definitions of A and B from round 3; it was not written.
+
+So the round 9 step stands as: lemma proved, three steps named, no impossibility theorem.
+
+### 6. Gap test and dial (DICTO)
+
+Method. The marks are the classes counted in a(n): directions, about the corner axis, of the nodes of whole shell n. Distinctness is exact (integer keys of the class in ℚ(√5), as in round 4). The position of a mark is an angle in the plane across the axis, computed in 80-bit floats from the exact coordinates; the smallest gap met (2·10⁻¹⁰ degrees) is more than 10⁷ rounding steps. The dial puts 0° on a mirror line; one sector runs between neighbouring mirror lines: 60° for the dodecahedron and the cube (3-fold axis, 6 sectors), 36° for the icosahedron (5-fold axis, 10 sectors). The same triples and presence rule serve all three solids (cones: 60 for the dodecahedron, 24 for the cube, the 20 faces for the icosahedron). Checks: the full-circle count equals the study's term and the formula at shells 0..6 for each solid; at shells 50, 100, 200 the marks in the closed sector satisfy 6·(marks − 1) = a(n) (dodecahedron, against round 4's exact terms), 6·(marks − 1) = fC(n) (cube) and 10·(marks − 1) = the icosahedron formula. For n ≥ 1 a closed sector holds a(n)/6 + 1 marks (both ends are marks): 109, 267, 475 at n = 1, 2, 3; at n = 0 the ends are not marks and there are 27.
+
+**Gap distribution.** Gaps between neighbouring marks in the sector, divided by the mean gap. Columns: D, C, I at shells 50, 100, 200; (ii) the quasicrystal direction law in one computed instance: the directions of the points of the square Fibonacci model set {(x, y): x, y in ℤ[φ], |x*|, |y*| ≤ 1} within radius 700 in the first octant (82,027 directions), a regular cut-and-project set of the kind covered by Marklof and Strömbergsson's theorem (their limit law has no closed form; Baake, Götze, Huck and Jakobi report the same shape numerically for planar tilings); (i) Hall's density for Farey fractions, integrated per bin; (iii) the exponential law.
+
+Share of the gaps per bin of gap / mean gap:
+
+| bin | D 50 | C 50 | I 50 | D 100 | C 100 | I 100 | D 200 | C 200 | I 200 | model set | Hall (Farey) | exponential |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 to 0.01 | 0.0072 | 0.0000 | 0.0056 | 0.0085 | 0.0000 | 0.0074 | 0.0093 | 0.0000 | 0.0082 | 0.0000 | 0.0000 | 0.0100 |
+| 0.01 to 0.05 | 0.0347 | 0.0000 | 0.0286 | 0.0367 | 0.0000 | 0.0287 | 0.0378 | 0.0000 | 0.0313 | 0.0000 | 0.0000 | 0.0388 |
+| 0.05 to 0.1 | 0.0437 | 0.0000 | 0.0310 | 0.0441 | 0.0000 | 0.0399 | 0.0442 | 0.0000 | 0.0428 | 0.0000 | 0.0000 | 0.0464 |
+| 0.1 to 0.2 | 0.0811 | 0.0102 | 0.0859 | 0.0827 | 0.0117 | 0.0864 | 0.0827 | 0.0114 | 0.0793 | 0.0013 | 0.0000 | 0.0861 |
+| 0.2 to 0.3 | 0.0794 | 0.0386 | 0.0809 | 0.0754 | 0.0404 | 0.0695 | 0.0767 | 0.0403 | 0.0708 | 0.0258 | 0.0000 | 0.0779 |
+| 0.3 to 0.5 | 0.1342 | 0.1528 | 0.1311 | 0.1371 | 0.1496 | 0.1378 | 0.1350 | 0.1540 | 0.1371 | 0.1571 | 0.1790 | 0.1343 |
+| 0.5 to 0.75 | 0.1356 | 0.2157 | 0.1405 | 0.1362 | 0.2138 | 0.1379 | 0.1354 | 0.2125 | 0.1426 | 0.2651 | 0.2783 | 0.1342 |
+| 0.75 to 1 | 0.1107 | 0.1895 | 0.1196 | 0.1057 | 0.1886 | 0.1152 | 0.1062 | 0.1890 | 0.1089 | 0.2061 | 0.2108 | 0.1045 |
+| 1 to 1.5 | 0.1536 | 0.2435 | 0.1677 | 0.1508 | 0.2503 | 0.1586 | 0.1489 | 0.2446 | 0.1560 | 0.2141 | 0.2224 | 0.1447 |
+| 1.5 to 2 | 0.0924 | 0.0951 | 0.0881 | 0.0914 | 0.0930 | 0.0914 | 0.0900 | 0.0952 | 0.0954 | 0.0688 | 0.0536 | 0.0878 |
+| 2 to 3 | 0.0845 | 0.0420 | 0.0848 | 0.0865 | 0.0389 | 0.0863 | 0.0874 | 0.0397 | 0.0876 | 0.0419 | 0.0329 | 0.0855 |
+| 3 to 5 | 0.0379 | 0.0080 | 0.0320 | 0.0397 | 0.0094 | 0.0368 | 0.0409 | 0.0090 | 0.0357 | 0.0138 | 0.0152 | 0.0430 |
+| 5 to inf | 0.0051 | 0.0046 | 0.0042 | 0.0052 | 0.0041 | 0.0039 | 0.0054 | 0.0043 | 0.0042 | 0.0060 | 0.0079 | 0.0067 |
+
+Small gaps:
+
+| set | gaps | smallest gap / mean | share < 0.001 | share < 0.01 | share < 0.1 | share < 0.3 | mean of (gap/mean)^2 |
+|---|---|---|---|---|---|---|---|
+| D 50 | 96902 | 0.000308 | 0.00043 | 0.00724 | 0.0856 | 0.2460 | 4.678 |
+| C 50 | 6480 | 0.147 | 0.00000 | 0.00000 | 0.0000 | 0.0488 | 1.779 |
+| I 50 | 13824 | 0.00137 | 0.00000 | 0.00564 | 0.0652 | 0.2321 | 4.060 |
+| D 100 | 382838 | 5.53e-05 | 0.00067 | 0.00850 | 0.0893 | 0.2473 | 4.754 |
+| C 100 | 25072 | 0.14 | 0.00000 | 0.00000 | 0.0000 | 0.0522 | 1.898 |
+| I 100 | 54690 | 0.000318 | 0.00048 | 0.00742 | 0.0761 | 0.2320 | 4.159 |
+| D 200 | 1522458 | 5.06e-06 | 0.00075 | 0.00933 | 0.0913 | 0.2507 | 4.794 |
+| C 200 | 98780 | 0.137 | 0.00000 | 0.00000 | 0.0000 | 0.0517 | 2.029 |
+| I 200 | 217608 | 6e-05 | 0.00085 | 0.00821 | 0.0823 | 0.2325 | 4.206 |
+| model set | 82026 | 0.133 | 0.00000 | 0.00000 | 0.0000 | 0.0270 | 2.096 |
+| Hall (Farey) | - | 0.304 | 0.00000 | 0.00000 | 0.0000 | 0.0000 | inf |
+| exponential | - | 0 | 0.00100 | 0.00995 | 0.0952 | 0.2592 | 2.000 |
+
+Reading.
+- Small gaps separate the laws. Farey: none below 3/π² = 0.304. Cube: none below 0.137 at all three shells (a union of several Farey-type families, so the hard core is smaller than Hall's, but it is there and does not move). Model set: none below 0.133 (two points of a fixed window have a cross product that is a non-zero golden integer with bounded conjugate, so the angle between them is bounded below on the scale of the mean). Dodecahedron: 0.9 % of the gaps below 0.01 and 9.1 % below 0.1 at shell 200, against 1.0 % and 9.5 % for a random set, and rising toward these with n (8.6 %, 8.9 %, 9.1 %); the smallest gap is 5·10⁻⁶ of the mean. Icosahedron: 6.5 %, 7.6 %, 8.2 % below 0.1, same direction.
+- The body of the distribution follows the exponential column bin by bin, within 0.005 for D and 0.012 for I at shell 200. The second moment is larger (4.8 and 4.2 against 2) although gaps above 5 are rarer than exponential (0.54 % against 0.67 %): a few gaps are very wide; their positions were not listed.
+- Why the golden solids lose the hard core: a node of shell n has both its coordinates and their conjugates of size n, so the cross product of two nodes is a golden integer whose conjugate can be of size n²; it can then be of size n⁻² itself, and the gap can be far below the mean. The window grows with the shell; a quasicrystal has a fixed one.
+- **Verdict.** Dodecahedron: random-like at small gaps; not periodic-like (cube, Farey), not quasicrystal-like (fixed window). The icosahedron looks the same and has a closed count. So, to DICTO's question: the absence of repulsion is a property of the golden geometry of the nodes, not evidence about the open part Iq, and the lack of a readable pattern in Iq is not explained by the gap law.
+
+**The dial: shells 0 and 1.** Exact form: for the dodecahedron and the cube tan(position) = q/√3, for the icosahedron tan(position) = q/√(φ+2), with q in ℚ(√5) as printed in brackets (r5 = √5). The marks are symmetric about the middle of the sector.
+
+```
+DIAL dodecahedron shell 0: 27 marks in the closed sector of 60 degrees (term 162); tan(position) = q/sqrt3 with q below (r5 = sqrt 5); marks at multiples of 30 degrees: [30.0]
+   1.8428 [9 - 4 r5] | 2.6012 [-2/3 + 1/3 r5] | 3.0514 [61/31 - 26/31 r5] | 6.0228 [-1/19 + 2/19 r5] | 7.7612 [-2 + r5] | 12.2376 [-51/19 + 26/19 r5] | 14.2234 [-49/31 + 28/31 r5] | 14.4775 [1/5 r5] | 15.1400 [19/31 - 2/31 r5] | 15.9465 [34/19 - 11/19 r5] | 19.0105 [-24 + 11 r5] | 21.6591 [-16/19 + 13/19 r5] | 22.2388 [-6 + 3 r5] | 30.0000 [1] | 37.7612 [3/5 r5] | 38.3409 [-14/11 + 13/11 r5] | 40.9895 [4/19 + 11/19 r5] | 44.0535 [24/29 + 11/29 r5] | 44.8600 [3/2 + 1/10 r5] | 45.5225 [4 - r5] | 45.7766 [-11/29 + 28/29 r5] | 47.7624 [1/31 + 26/31 r5] | 52.2388 [r5] | 53.9772 [7/2 - 1/2 r5] | 56.9486 [51/41 + 26/41 r5] | 57.3988 [-4 + 3 r5] | 58.1572 [1 + 4/5 r5]
+DIAL dodecahedron shell 1: 109 marks in the closed sector of 60 degrees (term 648); tan(position) = q/sqrt3 with q below (r5 = sqrt 5); marks at multiples of 30 degrees: [0.0, 30.0, 60.0]
+   0.0000 [0] | 1.0450 [16/11 - 7/11 r5] | 1.1154 [-2/7 + 1/7 r5] | 1.3546 [-11/59 + 6/59 r5] | 1.5450 [-201/101 + 92/101 r5] | 1.5614 [-2/5 + 1/5 r5] | 1.8428 [9 - 4 r5] | 2.3356 [-35/11 + 16/11 r5] | 2.6012 [-2/3 + 1/3 r5] | 2.8421 [-51/31 + 24/31 r5] | 3.0514 [61/31 - 26/31 r5] | 4.1150 [-20 + 9 r5] | 4.6750 [-6/5 + 3/5 r5] | 5.0543 [11/101 + 2/101 r5] | 5.2895 [4/11 - 1/11 r5] | 5.4802 [154/79 - 63/79 r5] | 6.0228 [-1/19 + 2/19 r5] | 7.0143 [23/3 - 10/3 r5] | 7.7612 [-2 + r5] | 8.7206 [6/31 + 1/31 r5] | 8.9357 [64/79 - 19/79 r5] | 9.2750 [21/11 - 8/11 r5] | 10.2399 [-181/79 + 92/79 r5] | 11.3974 [41/79 - 6/79 r5] | 11.5224 [-179/101 + 96/101 r5] | 11.6962 [-5/11 + 4/11 r5] | 12.2376 [-51/19 + 26/19 r5] | 12.3270 [-26/79 + 25/79 r5] | 12.7488 [79/19 - 32/19 r5] | 13.2323 [109/59 - 38/59 r5] | 13.3651 [-124/41 + 63/41 r5] | 14.2234 [-49/31 + 28/31 r5] | 14.4775 [1/5 r5] | 15.1400 [19/31 - 2/31 r5] | 15.2477 [-4 + 2 r5] | 15.6328 [-116/79 + 69/79 r5] | 15.6874 [11/41 + 4/41 r5] | 15.9465 [34/19 - 11/19 r5] | 16.2159 [-28/11 + 15/11 r5] | 17.3997 [-79/11 + 38/11 r5] | 17.8205 [-14/11 + 9/11 r5] | 19.0105 [-24 + 11 r5] | 20.0953 [-61/59 + 44/59 r5] | 20.3959 [10/19 + 1/19 r5] | 20.9867 [-4/31 + 11/31 r5] | 21.5095 [66/41 - 17/41 r5] | 21.6591 [-16/19 + 13/19 r5] | 21.8242 [79/101 - 4/101 r5] | 22.2388 [-6 + 3 r5] | 22.7435 [46/11 - 17/11 r5] | 24.3126 [6 - 7/3 r5] | 24.8959 [-14/41 + 21/41 r5] | 25.1198 [-36/19 + 23/19 r5] | 25.3250 [12 - 5 r5] | 30.0000 [1] | 34.6750 [2/11 + 5/11 r5] | 34.8802 [-14/31 + 23/31 r5] | 35.1041 [-4 + 7/3 r5] | 35.6874 [2/7 + 3/7 r5] | 37.2565 [16/41 + 17/41 r5] | 37.7612 [3/5 r5] | 38.1758 [5/4 + 1/20 r5] | 38.3409 [-14/11 + 13/11 r5] | 38.4905 [46/61 + 17/61 r5] | 39.0133 [26 - 11 r5] | 39.6041 [18/11 - 1/11 r5] | 39.9047 [-39/41 + 44/41 r5] | 40.9895 [4/19 + 11/19 r5] | 42.1795 [-2/3 + r5] | 42.6003 [9/59 + 38/59 r5] | 43.7841 [-2/19 + 15/19 r5] | 44.0535 [24/29 + 11/29 r5] | 44.3126 [9/4 - 1/4 r5] | 44.3672 [-34/71 + 69/71 r5] | 44.7523 [1/11 + 8/11 r5] | 44.8600 [3/2 + 1/10 r5] | 45.5225 [4 - r5] | 45.7766 [-11/29 + 28/29 r5] | 46.6349 [4/79 + 63/79 r5] | 46.7677 [79/89 + 38/89 r5] | 47.2512 [39/59 + 32/59 r5] | 47.6730 [-54 + 25 r5] | 47.7624 [1/31 + 26/31 r5] | 48.3038 [-7 + 4 r5] | 48.4776 [-7/33 + 32/33 r5] | 48.6026 [5/3 + 2/15 r5] | 49.7601 [1/101 + 92/101 r5] | 50.7250 [1 + 1/2 r5] | 51.0643 [84/59 + 19/59 r5] | 51.2794 [26/11 - 1/11 r5] | 52.2388 [r5] | 52.9857 [17/22 + 15/22 r5] | 53.9772 [7/2 - 1/2 r5] | 54.5198 [124/109 + 63/109 r5] | 54.7105 [2 + 1/5 r5] | 54.9457 [81/31 - 2/31 r5] | 55.3250 [-6/11 + 15/11 r5] | 55.8850 [8/11 + 9/11 r5] | 56.9486 [51/41 + 26/41 r5] | 57.1579 [6/5 r5] | 57.3988 [-4 + 3 r5] | 57.6644 [1/2 + r5] | 58.1572 [1 + 4/5 r5] | 58.4386 [14 - 5 r5] | 58.4550 [1/4 + 23/20 r5] | 58.6454 [13/3 - 2/3 r5] | 58.8846 [6 - 7/5 r5] | 58.9550 [16/11 + 7/11 r5] | 60.0000 [3]
+DIAL cube shell 0: 7 marks in the closed sector of 60 degrees (term 36); tan(position) = q/sqrt3 with q below (r5 = sqrt 5); marks at multiples of 30 degrees: [0.0, 30.0, 60.0]
+   0.0000 [0] | 10.8934 [1/3] | 19.1066 [3/5] | 30.0000 [1] | 40.8934 [3/2] | 49.1066 [2] | 60.0000 [3]
+DIAL cube shell 1: 17 marks in the closed sector of 60 degrees (term 96); tan(position) = q/sqrt3 with q below (r5 = sqrt 5); marks at multiples of 30 degrees: [0.0, 30.0, 60.0]
+   0.0000 [0] | 3.6705 [1/9] | 4.7150 [1/7] | 6.5868 [1/5] | 10.8934 [1/3] | 16.1021 [1/2] | 19.1066 [3/5] | 24.1825 [7/9] | 30.0000 [1] | 35.8175 [5/4] | 40.8934 [3/2] | 43.8979 [5/3] | 49.1066 [2] | 53.4132 [7/3] | 55.2850 [5/2] | 56.3295 [13/5] | 60.0000 [3]
+DIAL icosahedron shell 0: 5 marks in the closed sector of 36 degrees (term 50); tan(position) = q/sqrt(phi+2) with q below (r5 = sqrt 5); marks at multiples of 18 degrees: [18.0]
+   4.3862 [7/2 - 3/2 r5] | 6.1814 [-1/6 + 1/6 r5] | 18.0000 [-1/2 + 1/2 r5] | 29.8186 [-9/2 + 5/2 r5] | 31.6138 [1/2 + 3/10 r5]
+DIAL icosahedron shell 1: 17 marks in the closed sector of 36 degrees (term 160); tan(position) = q/sqrt(phi+2) with q below (r5 = sqrt 5); marks at multiples of 18 degrees: [0.0, 18.0, 36.0]
+   0.0000 [0] | 3.7181 [-1/10 + 1/10 r5] | 4.3862 [7/2 - 3/2 r5] | 5.5536 [-25/22 + 13/22 r5] | 6.1814 [-1/6 + 1/6 r5] | 9.7323 [-15/2 + 7/2 r5] | 10.4370 [1/22 + 3/22 r5] | 11.0315 [-3/10 + 3/10 r5] | 18.0000 [-1/2 + 1/2 r5] | 24.9685 [-23/22 + 19/22 r5] | 25.5630 [13/2 - 5/2 r5] | 26.2677 [5/22 + 7/22 r5] | 29.8186 [-9/2 + 5/2 r5] | 30.4464 [1/2 r5] | 31.6138 [1/2 + 3/10 r5] | 32.2819 [27/2 - 11/2 r5] | 36.0000 [5/2 - 1/2 r5]
+```
+
+- **Rational multiples of 360°.** For the dodecahedron and the cube a mark is the direction of x + y·ω (ω a cube root of unity, x, y in ℚ(√5)); it is a rational multiple of 360° only if z/z̄ is a root of unity of the field ℚ(√5, √−3), whose roots of unity are the sixth roots, so only at multiples of 30°. For the icosahedron the field is ℚ(ζ₅) (2·sin 72° = √(φ+2)), its roots of unity are the tenth roots, so only at multiples of 18°. On the dial: 30° at shell 0 and 0°, 30°, 60° from shell 1 on (dodecahedron); 0°, 30°, 60° (cube); 18° at shell 0 and 0°, 18°, 36° from shell 1 on (icosahedron). Every other mark is an irrational number of degrees. For the cube q is rational: the marks are arctan(q/√3), q = 0, 1/9, 1/7, 1/5, 1/3, 1/2, 3/5, 7/9, 1, … at shell 1.
+- **Where the merges of shells 1 to 3 fall (dodecahedron).** A merged mark is a class off the mirror lines that holds rays of different cones (the counting rule of round 11; the total excess on the full circle equals X(n) = 36, 72, 132: checked). In one sector there are 6, 12, 22 merged marks:
+
+```
+MERGES dodecahedron shell 1: classes 648 = a(n): True; merged marks off the mirror lines by the counting rule of round 11: 36 on the full circle, total excess 36 = X(n) = 36: True; in the sector 0..60: 6 marks, excess 6
+   positions in degrees (excess if above 1): 7.761 12.238 15.248 44.752 47.762 52.239
+MERGES dodecahedron shell 2: classes 1596 = a(n): True; merged marks off the mirror lines by the counting rule of round 11: 72 on the full circle, total excess 72 = X(n) = 72: True; in the sector 0..60: 12 marks, excess 12
+   positions in degrees (excess if above 1): 1.115 7.761 12.238 15.248 17.400 19.010 40.990 42.600 44.752 47.762 52.239 58.885
+MERGES dodecahedron shell 3: classes 2844 = a(n): True; merged marks off the mirror lines by the counting rule of round 11: 132 on the full circle, total excess 132 = X(n) = 132: True; in the sector 0..60: 22 marks, excess 22
+   positions in degrees (excess if above 1): 1.045 1.115 7.761 9.441 12.238 15.248 19.010 20.260 21.256 23.666 25.120 34.880 36.334 38.744 39.740 40.990 44.752 47.762 50.559 52.239 58.885 58.955
+```
+
+  They come in mirror pairs about 30° and none is at 0°, 30° or 60°. Shell 1's six (7.761°, 12.238°, 15.248° and their mirror images 52.239°, 47.762°, 44.752°; q = −2 + √5, (−51 + 26√5)/19, −4 + 2√5 for the first three) stay merged in shells 2 and 3. Shell 2 adds 1.115°, 17.400°, 19.010° and their images; of these 17.400° and 42.600° are no longer merged at shell 3 (a merge needs both rays present, and presence changes with the shell). Shell 3 adds 1.045°, 9.441°, 20.260°, 21.256°, 23.666°, 25.120° and their images. The widest arcs without a merged mark at shell 3 are 25.120° to 34.880°, across the mirror line at 30°, and 1.115° to 7.761° with its image.
+
+### 7. The permutahedron as a frame (DICTO)
+
+The 15 mirror planes of the dodecahedron cut the sphere into 120 chambers; the H3 permutahedron (great rhombicosidodecahedron) has one vertex in each, and its three kinds of edge join chambers across the three kinds of wall. A chamber is a flag (corner, edge, face); a cone (C, P, Q) of this study is a face with one of its edges, that is two chambers that share the edge-and-face wall, so the 60 cones are the 60 permutahedron edges of one kind. The corner axis is fixed by a group of order 6 (three of the mirrors pass through it), which acts on the 120 vertices in 20 orbits of 6 and on the 60 cones in the 12 types: the types of 6 cones (0, 1, 3, 4, 7, 8, 10, 11) and the types of 3 cones (2, 5, 6, 9), the latter being the cones cut by a mirror through the axis; section 1 found the same split from the special planes (types 2, 5, 6, 9 are the cones whose special class is a mirror-plane class). The pairing of types k and 11 − k of the earlier rounds ((1, 10), (3, 8), (4, 7), also (2, 9), (5, 6), (0, 11)) is the central inversion, which exchanges the two ends of the axis (the types are ordered by the heights of the cone's corners along the axis); a pair of cones is a pair of edges, and its kind (linear, split, norm-form, ℚ(√173), not carrying) depends only on the pair up to the group of order 6, which is why the 108 quadratic pairs are 18 orbits of 6. As bookkeeping this is a gain: one word in the three generators names a cone, the mirror classes belong to the three walls through the axis, and the axis classes are the two orbits of cones at the axis. It does not shorten the closed families: X_lin, L, S, Q and the family T are statements about levels of triples inside one or two cones, and the permutahedron carries no arithmetic of levels. No computation was made for this paragraph beyond the type sizes of section 1.
+
+### Status
+
+- **Proved:** λ_j = −√5·θ_j* and the content law c_T = k·cont(θ_j(v)) with k in a finite set (values 1/2, 1/4, 1/6 seen); N(A) = −c_T·r_j(t); the forms (1) to (3); Theorem 14.1; Lemma B; Theorem 14.2 (given the exact facts of section 1 for the 108 pairs, which are computed: independence of μ, μ′*, e₁ or e₂ non-zero, zero lines of G outside the cones); Theorem 14.3; the rational positions on the dial.
+- **Exact on the data, not proved in general:** the window by (ν, ς, Ω) equals the cone test (15,704 tests; it is an algebraic identity, the test confirms the constants); at most one class per translation orbit (norm form) and per g-orbit (ℚ(√173)) on the samples; R(s, s²) = 6φ(s) exactly for odd s ≤ 25, s ≠ 21 (the theorem gives ≥).
+- **Statistical tendency:** Σ Iq of the size N·(ln N)³ (ratio 3.74, 3.76, 3.73, 3.68); the gap shares of section 6.
+- **Not proved, with the obstacle:** a closed formula for Iq (the count of divisors of Ω in the window with the content congruence, summed over the contents: section 3, points (i) to (iii)); the true order of Iq(n) between √n and n^(1+ε) (to go below exponent 1 one must count the triples (c′, p₁, c·m) for which the quadratic in p₂ has an integer root, that is integer points on a quadric surface in a box, uniformly in s′); the Ford-type bound in ℤ[φ] in sharp form; the impossibility step (section 5, steps 2 to 4).
+- The independent count stands at shell 226 with full agreement.
+
+### Check output of round 14 (r14a.py 9; exact)
+
+```
+(1) lambda_j(v) = -sqrt5 conj(theta_j(v)), n_j(w) = Tr theta_j(w): exact on 5 random vectors for each of the 48 middle cones: True
+(2) signs of r_j = theta_j / sqrt5 on the three corners, by cone type -> number of cones: [((1, (-1, -1, -1)), 6), ((2, (0, -1, 1)), 3), ((3, (0, 0, 1)), 6), ((4, (1, 1, 1)), 6), ((5, (0, 1, -1)), 3), ((6, (0, 1, -1)), 3), ((7, (-1, -1, -1)), 6), ((8, (0, -1, 0)), 6), ((9, (0, -1, 1)), 3), ((10, (1, 1, 1)), 6)]
+    cones whose closed triangle misses the special plane (one strict sign): 24 of 48
+(3) content law on all primitive interior triples of level <= 9 in the 48 cones (3636 rays): c_T / cont(theta_j(v)) takes the values {'1/2': 3492, '1/6': 60, '1/4': 84} ; failures of T_j(v) = c_T t or |N(A)| = c_T |r_j(t)|: 0 ; interior rays in the special class (theta_j = 0, left out), by cone type: {2: 39, 5: 39, 9: 39, 6: 39}
+(4) ordered pairs of middle cones with proportional theta (same special class): 192 ; all of them linear by the round 9 flag: True ; linear pairs in all: 192 ; carrying linear pairs among them: 36 of 36
+    sizes of the groups of cones with one special class -> number of cones: {2: 24, 8: 24}
+(5) the 2220 ordered pairs with independent theta, by (kind of pair, e1 e2 != 0, mu and conj(mu') independent over Q, zeros of G(P) = e1 e2 N(P) - Tr(mu P) Tr(mu'* P)):
+     ('norm', 'e1 e2 != 0: True', "mu, mu'* independent: True", 'G: rational line') 24
+     ('not carrying', 'e1 e2 != 0: True', "mu, mu'* independent: True", 'G: irrational lines') 960
+     ('not carrying', 'e1 e2 != 0: True', "mu, mu'* independent: True", 'G: rational line') 540
+     ('not carrying', 'e1 e2 != 0: False', "mu, mu'* independent: True", 'G: rational line') 240
+     ('not carrying', 'e1 e2 != 0: False', "mu, mu'* independent: False", 'G: rational line') 96
+     ('not carrying', 'e1 e2 != 0: True', "mu, mu'* independent: False", 'G: irrational lines') 48
+     ('not carrying', 'e1 e2 != 0: True', "mu, mu'* independent: True", 'G: no real zero') 48
+     ('not carrying', 'e1 e2 != 0: True', "mu, mu'* independent: False", 'G: no real zero') 24
+     ('q173', 'e1 e2 != 0: True', "mu, mu'* independent: True", 'G: irrational lines') 24
+     ('split', 'e1 e2 != 0: True', "mu, mu'* independent: True", 'G: rational line') 36
+     ('split', 'e1 e2 != 0: False', "mu, mu'* independent: True", 'G: rational line') 24
+    carrying pairs whose G has a rational zero line: cusps (1, r P0), r = +-p/q, p, q <= 40, inside both cones: Counter({('split', 'no hit'): 60, ('norm', 'no hit'): 24}) ; examples: []
+(6) kernel split: level pairs 127715, links  1876956; largest R / min(s, s'): [((23, 529), 132, 5.74), ((529, 23), 132, 5.74), ((19, 361), 108, 5.68)]; largest R: ((23, 529), 132); largest R / (tau(s) tau(s')): 22.0
+(6) kernel norm : level pairs  42065, links  1074912; largest R / min(s, s'): [((4, 8), 24, 6.0), ((5, 56), 24, 4.8), ((5, 13), 24, 4.8)]; largest R: ((289, 578), 120); largest R / (tau(s) tau(s')): 30.0
+(6) kernel q173 : level pairs  28855, links   360984; largest R / min(s, s'): [((3, 33), 12, 4.0), ((6, 126), 24, 4.0), ((126, 6), 24, 4.0)]; largest R: ((83, 569), 48); largest R / (tau(s) tau(s')): 12.0
+(6) kernel all  : level pairs 171496, links  3312852; largest R / min(s, s'): [((4, 8), 36, 9.0), ((6, 21), 48, 8.0), ((28, 4), 24, 6.0)]; largest R: ((50, 625), 144); largest R / (tau(s) tau(s')): 30.0
+    levels with  20 < max(s, s') <=  40: largest R / min: 8.00 ; mean R over the pairs that occur: 17.4 ; pairs: 264 ; links: 4584
+    levels with  40 < max(s, s') <=  80: largest R / min: 5.14 ; mean R over the pairs that occur: 17.5 ; pairs: 1464 ; links: 25584
+    levels with  80 < max(s, s') <= 160: largest R / min: 5.45 ; mean R over the pairs that occur: 18.2 ; pairs: 6612 ; links: 120576
+    levels with 160 < max(s, s') <= 320: largest R / min: 5.65 ; mean R over the pairs that occur: 18.9 ; pairs: 30070 ; links: 566952
+    levels with 321 < max(s, s') <= 643: largest R / min: 5.76 ; mean R over the pairs that occur: 19.5 ; pairs: 132779 ; links: 2589648
+(7) links on a relation, levels s <= S (sum of R over the pairs on the relation), S = 80, 160, 320:
+    s' = s       [204, 468, 1260] ; S^(4/3) = 345, 869, 2189 ; S^(3/2) = 716, 2024, 5724
+    s' = s + 1   [576, 1584, 4224] ; S^(4/3) = 345, 869, 2189 ; S^(3/2) = 716, 2024, 5724
+    s' = s + 2   [816, 1968, 4752] ; S^(4/3) = 345, 869, 2189 ; S^(3/2) = 716, 2024, 5724
+    s' = 2s + 1  [2184, 4848, 10896] ; S^(4/3) = 345, 869, 2189 ; S^(3/2) = 716, 2024, 5724
+    s' = 2s + 3  [1776, 4728, 10680] ; S^(4/3) = 345, 869, 2189 ; S^(3/2) = 716, 2024, 5724
+    2s' = s + 1  [408, 1056, 2592] ; S^(4/3) = 345, 869, 2189 ; S^(3/2) = 716, 2024, 5724
+(8) sum of Iq(n), n <= N, and its ratio to N^2, N = 40, 80, 160, 240, 320: [(40, 7404, 4.628), (80, 25152, 3.93), (160, 78552, 3.068), (240, 147576, 2.562), (320, 226188, 2.209)] ; largest Iq(n)/n over 161..320: 7.59
+```
+
+### Check output (r14b.py 12; exact; part (5) prints None because H_j has no N(η) term in these coordinates, which is the finding of section 2; r14c.py part (3) is the test that replaces it)
+
+```
+(1) the 108 carrying quadratic pairs by (kind, e1, e2, cone types):
+     ('norm', 'e1 != 0', 'e2 != 0', 'types 3, 4') 6
+     ('norm', 'e1 != 0', 'e2 != 0', 'types 4, 3') 6
+     ('norm', 'e1 != 0', 'e2 != 0', 'types 7, 8') 6
+     ('norm', 'e1 != 0', 'e2 != 0', 'types 8, 7') 6
+     ('q173', 'e1 != 0', 'e2 != 0', 'types 1, 4') 6
+     ('q173', 'e1 != 0', 'e2 != 0', 'types 10, 7') 6
+     ('q173', 'e1 != 0', 'e2 != 0', 'types 4, 1') 6
+     ('q173', 'e1 != 0', 'e2 != 0', 'types 7, 10') 6
+     ('split', 'e1 != 0', 'e2 != 0', 'types 1, 10') 6
+     ('split', 'e1 != 0', 'e2 != 0', 'types 1, 7') 6
+     ('split', 'e1 != 0', 'e2 != 0', 'types 10, 1') 6
+     ('split', 'e1 != 0', 'e2 != 0', 'types 10, 4') 6
+     ('split', 'e1 != 0', 'e2 != 0', 'types 4, 10') 6
+     ('split', 'e1 != 0', 'e2 != 0', 'types 7, 1') 6
+     ('split', 'e1 != 0', 'e2 = 0', 'types 1, 8') 6
+     ('split', 'e1 != 0', 'e2 = 0', 'types 10, 3') 6
+     ('split', 'e1 = 0', 'e2 != 0', 'types 3, 10') 6
+     ('split', 'e1 = 0', 'e2 != 0', 'types 8, 1') 6
+(2) zero lines of G against the windows (sign pattern of the six quadratics on every interval between their roots): {('q173', 'no rational zero'): 24, ('split', 'zero lines: 2', 'intervals of the line inside both closed-sign cones: 0'): 60, ('norm', 'zero lines: 1', 'intervals of the line inside both closed-sign cones: 0'): 24}
+(3) links with s' = s^2, per ordered pair, s <= 9 (cone types; t -> t'):
+    pairs that carry it, by (kind, type j, type i): {('split', 1, 7): 6, ('split', 10, 4): 6}
+    pair (0, 30) types 1 7 : [((1, 1, 1), (2, 1, 6)), ((1, 2, 2), (3, 2, 20)), ((3, 1, 1), (12, 3, 10)), ((1, 3, 3), (4, 3, 42)), ((3, 2, 2), (15, 6, 28)), ((5, 1, 1), (30, 5, 14)), ((1, 4, 4), (5, 4, 72)), ((5, 2, 2), (35, 10, 36)), ((7, 1, 1), (56, 7, 18))]
+    links per level s for this pair: {3: 1, 5: 2, 7: 3, 9: 3} ; phi(s)/2: {2: 0.5, 3: 1.0, 4: 1.0, 5: 2.0, 6: 1.0, 7: 3.0, 8: 2.0, 9: 3.0}
+    kernel R(s, s^2) and 6 phi(s), s = 2..25: [(2, 0, 6), (3, 12, 12), (4, 0, 12), (5, 24, 24), (6, 0, 12), (7, 36, 36), (8, 0, 24), (9, 36, 36), (10, 0, 24), (11, 60, 60), (12, 0, 24), (13, 72, 72), (14, 0, 36), (15, 48, 48), (16, 12, 48), (17, 96, 96), (18, 0, 36), (19, 108, 108), (20, 0, 48), (21, 84, 72), (22, 0, 60), (23, 132, 132), (24, 12, 48), (25, 120, 120)]
+    without the pairs (s, s^2): levels with  40 < max <=  80: largest R / min(s, s') = 5.14 at (7, 55) (R = 36)
+    without the pairs (s, s^2): levels with  80 < max <= 160: largest R / min(s, s') = 5.25 at (16, 128) (R = 84)
+    without the pairs (s, s^2): levels with 160 < max <= 320: largest R / min(s, s') = 5.45 at (11, 173) (R = 60)
+    without the pairs (s, s^2): levels with 321 < max <= 643: largest R / min(s, s') = 3.75 at (32, 512) (R = 120)
+    the ten largest R / min with min >= 12, without (s, s^2): [((16, 128), 84), ((32, 512), 120), ((128, 16), 60), ((512, 32), 120), ((16, 431), 60), ((16, 176), 60), ((13, 263), 48), ((371, 17), 60), ((14, 49), 48), ((49, 14), 48)]
+(4) split pair (0, 20), types (1, 10), x1 = (5, 8): merge classes of level <= 12: 75; divisor tests (delta, sign): 3424; window test by (nu, sign, Omega) equals the cone test: 3424, differs: 0; control, nu replaced by f nu -> differs: {'2': 106, '1/2': 119, '3': 112, '-1': 194}; nu^2/|N(Omega)| of the merges from 0.000018 to 0.000117
+(4) split pair (0, 30), types (1, 7), x1 = (0, 1): merge classes of level <= 12: 46; divisor tests (delta, sign): 1320; window test by (nu, sign, Omega) equals the cone test: 1320, differs: 0; control, nu replaced by f nu -> differs: {'2': 51, '1/2': 50, '3': 53, '-1': 92}; nu^2/|N(Omega)| of the merges from 0.000973 to 0.006144
+(4) split pair (0, 31), types (1, 8), x1 = (-3, 2): merge classes of level <= 12: 57; divisor tests (delta, sign): 1624; window test by (nu, sign, Omega) equals the cone test: 1624, differs: 0; control, nu replaced by f nu -> differs: {'2': 65, '1/2': 61, '3': 64, '-1': 118}; nu^2/|N(Omega)| of the merges from 0.000656 to 0.007656
+(4) split pair (10, 20), types (3, 10), x1 = (1, 2): merge classes of level <= 12: 101; divisor tests (delta, sign): 5312; window test by (nu, sign, Omega) equals the cone test: 5312, differs: 0; control, nu replaced by f nu -> differs: {'2': 136, '1/2': 144, '3': 125, '-1': 242}; nu^2/|N(Omega)| of the merges from 0.000035 to 0.000231
+(4) split pair (12, 20), types (4, 10), x1 = (-1, 1): merge classes of level <= 12: 110; divisor tests (delta, sign): 4024; window test by (nu, sign, Omega) equals the cone test: 4024, differs: 0; control, nu replaced by f nu -> differs: {'2': 126, '1/2': 124, '3': 121, '-1': 234}; nu^2/|N(Omega)| of the merges from 0.000042 to 0.003264
+(5) norm-form pair (10, 12), types (3, 4): U = (xi, eta') -> (xi, phi^2 eta') keeps H_j and H_i (6 random vectors) and has an inverse: None; merge classes of level <= 12: None; number of the six neighbours U^k, k = +-1, +-2, +-3, inside both cones -> classes: None
+(5) norm-form pair (12, 10), types (4, 3): U = (xi, eta') -> (xi, phi^2 eta') keeps H_j and H_i (6 random vectors) and has an inverse: None; merge classes of level <= 12: None; number of the six neighbours U^k, k = +-1, +-2, +-3, inside both cones -> classes: None
+(5) norm-form pair (30, 31), types (7, 8): U = (xi, eta') -> (xi, phi^2 eta') keeps H_j and H_i (6 random vectors) and has an inverse: None; merge classes of level <= 12: None; number of the six neighbours U^k, k = +-1, +-2, +-3, inside both cones -> classes: None
+(5) norm-form pair (31, 30), types (8, 7): U = (xi, eta') -> (xi, phi^2 eta') keeps H_j and H_i (6 random vectors) and has an inverse: None; merge classes of level <= 12: None; number of the six neighbours U^k, k = +-1, +-2, +-3, inside both cones -> classes: None
+```
+
+### Check output (r14c.py 12; exact)
+
+```
+(1) family T: t with entries (a; b, b), gcd(a, b) = 1, has the partner t' = (a(a+b), ab, 2b(a+2b)) / g inside both cones, for all 91 coprime (a, b) <= 12: holds for 12 of the 12 ordered pairs of types (1, 7), (10, 4): {(1, 7, 'a at entry 1 of t', "entries of t' in the order (1, 2, 3)"): 6, (10, 4, 'a at entry 1 of t', "entries of t' in the order (1, 3, 2)"): 6}
+    content g by a mod 4 (a, b <= 12): {(1, 1): 30, (2, 2): 15, (3, 1): 30, (0, 4): 16} ; level of t' = (a + 2b)^2 / g
+(2) shells n <= 320 with an odd s >= 3, s^2 | n, n+1 or n+2: (n, 6 phi(s) summed, Iq of the split kind, Iq): [(7, 12, 60, 84), (8, 12, 66, 102), (9, 12, 30, 42), (16, 12, 144, 252), (17, 12, 60, 120), (18, 12, 102, 186), (23, 24, 156, 288), (24, 24, 168, 288), (25, 36, 72, 168), (26, 12, 132, 240), (27, 12, 180, 264), (34, 12, 192, 300), (35, 12, 144, 240), (36, 12, 144, 300), (43, 12, 144, 240), (44, 12, 156, 264), (45, 12, 96, 240), (47, 36, 228, 408), (48, 60, 426, 618), (49, 60, 270, 462), (50, 24, 162, 282), (52, 12, 264, 504), (53, 12, 96, 240), (54, 12, 312, 564), (61, 12, 192, 336), (62, 12, 264, 504), (63, 12, 264, 504), (70, 12, 450, 798), (71, 12, 324, 588), (72, 12, 360, 672), (73, 24, 204, 396), (74, 24, 180, 324), (75, 24, 216, 384), (79, 48, 462, 702), (80, 48, 462, 702), (81, 48, 132, 360), (88, 12, 318, 498), (89, 12, 162, 414), (90, 12, 306, 642), (96, 36, 456, 804), (97, 48, 252, 504), (98, 72, 486, 738), (99, 36, 378, 546), (100, 24, 402, 606), (106, 12, 216, 432), (107, 12, 228, 480), (108, 12, 462, 762), (115, 12, 324, 636), (116, 12, 180, 396), (117, 12, 228, 468), (119, 60, 462, 774), (120, 60, 534, 906), (121, 60, 336, 492), (123, 24, 360, 576), (124, 36, 456, 780), (125, 36, 372, 672), (126, 12, 744, 1260), (133, 12, 240, 432), (134, 12, 336, 564), (135, 12, 480, 804), (142, 12, 624, 1212), (143, 12, 696, 1260), (144, 12, 624, 1044), (145, 36, 180, 408), (146, 36, 288, 528), (147, 36, 384, 660), (148, 24, 486, 870), (149, 24, 354, 654), (150, 24, 498, 762), (151, 12, 264, 480), (152, 12, 384, 720), (153, 12, 264, 540), (160, 48, 906, 1422), (161, 48, 540, 852), (162, 48, 408, 792), (167, 72, 540, 948), (168, 72, 762, 1194), (169, 84, 330, 738), (170, 12, 366, 714), (171, 12, 396, 660), (173, 24, 156, 384), (174, 24, 720, 1212), (175, 24, 624, 1008), (178, 12, 642, 1158), (179, 12, 474, 762), (180, 12, 834, 1314), (187, 12, 480, 996), (188, 12, 450, 882), (189, 12, 294, 546), (194, 36, 480, 912), (195, 36, 540, 888), (196, 48, 624, 984), (197, 12, 288, 504), (198, 36, 930, 1422), (199, 24, 594, 942), (200, 24, 486, 786), (205, 12, 288, 492), (206, 12, 516, 876), (207, 12, 564, 972), (214, 12, 468, 1044), (215, 12, 360, 708), (216, 12, 564, 1008), (223, 84, 672, 1152), (224, 84, 864, 1296), (225, 84, 360, 588), (232, 12, 468, 936), (233, 12, 288, 600), (234, 12, 444, 900), (240, 60, 1206, 1794), (241, 108, 672, 1032), (242, 108, 408, 660), (243, 84, 300, 504), (244, 36, 384, 696), (245, 36, 516, 900), (248, 24, 558, 882), (249, 24, 294, 510), (250, 36, 774, 1254), (251, 12, 600, 1056), (252, 12, 900, 1560), (259, 12, 546, 942), (260, 12, 546, 918), (261, 12, 336, 804), (268, 12, 558, 966), (269, 12, 390, 798), (270, 12, 630, 1146), (273, 24, 384, 708), (274, 24, 696, 1152), (275, 24, 636, 984), (277, 12, 156, 432), (278, 12, 810, 1398), (279, 12, 954, 1506), (286, 12, 1188, 2124), (287, 108, 948, 1644), (288, 108, 870, 1374), (289, 96, 426, 702), (292, 36, 552, 1140), (293, 36, 348, 840), (294, 36, 756, 1368), (295, 12, 324, 732), (296, 12, 540, 996), (297, 12, 384, 816), (298, 24, 738, 1086), (299, 24, 630, 1062), (300, 24, 750, 1134), (304, 12, 936, 1704), (305, 12, 324, 672), (306, 12, 840, 1476), (313, 12, 480, 960), (314, 12, 432, 852), (315, 12, 360, 672)]
+    lower bound holds at all of them: True ; control with 12 phi(s) in place of 6 phi(s) fails at: []
+    largest Iq(n) / sqrt(n) by block of 80 shells: [95.4, 112.4, 115.8, 125.6] ; largest 6 phi(s) / sqrt(n) on the shells above: 8.66
+(3) norm-form pair (10, 12), types (3, 4): H_j = b N(xi) + Tr(g xi* eta) has no N(eta) term; the translations eta -> eta + r kappa xi keep H_j and H_i for rational r (6 random tests): True; smallest r that keeps the lattice Z[phi]^2: 100; merge classes of level <= 12: 74; number of the translates k r0, 0 < |k| <= 30, inside both cones -> classes: {0: 74}; of these with the same level pair -> classes: {0: 74}
+(3) norm-form pair (12, 10), types (4, 3): H_j = b N(xi) + Tr(g xi* eta) has no N(eta) term; the translations eta -> eta + r kappa xi keep H_j and H_i for rational r (6 random tests): True; smallest r that keeps the lattice Z[phi]^2: 100; merge classes of level <= 12: 45; number of the translates k r0, 0 < |k| <= 30, inside both cones -> classes: {0: 45}; of these with the same level pair -> classes: {0: 45}
+(3) norm-form pair (30, 31), types (7, 8): H_j = b N(xi) + Tr(g xi* eta) has no N(eta) term; the translations eta -> eta + r kappa xi keep H_j and H_i for rational r (6 random tests): True; smallest r that keeps the lattice Z[phi]^2: 80; merge classes of level <= 12: 45; number of the translates k r0, 0 < |k| <= 30, inside both cones -> classes: {0: 45}; of these with the same level pair -> classes: {0: 45}
+(3) norm-form pair (31, 30), types (8, 7): H_j = b N(xi) + Tr(g xi* eta) has no N(eta) term; the translations eta -> eta + r kappa xi keep H_j and H_i for rational r (6 random tests): True; smallest r that keeps the lattice Z[phi]^2: 80; merge classes of level <= 12: 74; number of the translates k r0, 0 < |k| <= 30, inside both cones -> classes: {0: 74}; of these with the same level pair -> classes: {0: 74}
+```
+
+### Check output (r14g.py 50 100 200; counts exact, positions 80-bit floats; the dial, merge and table lines are in section 6)
+
+```
+dodecahedron: full-circle count = study term = formula at shells 0..6: True ; mirror lines of the angle set at (degrees, of 0, 3, .., 177): [0, 30, 60, 90, 120, 150] ; sector width 60
+cube: full-circle count = study term = formula at shells 0..6: True ; mirror lines of the angle set at (degrees, of 0, 3, .., 177): [0, 30, 60, 90, 120, 150] ; sector width 60
+icosahedron: full-circle count = study term = formula at shells 0..6: True ; mirror lines of the angle set at (degrees, of 0, 3, .., 177): [0, 18, 36, 54, 72, 90, 108, 126, 144, 162] ; sector width 36
+GAPS dodecahedron shell 50: marks in the closed sector 96903; 6 * (marks - 1) = 581412, term = 581412: True; smallest gap 1.909e-07 degrees, mean gap 6.192e-04 degrees
+GAPS cube shell 50: marks in the closed sector 6481; 6 * (marks - 1) = 38880, term = 38880: True; smallest gap 1.357e-03 degrees, mean gap 9.259e-03 degrees
+GAPS icosahedron shell 50: marks in the closed sector 13825; 10 * (marks - 1) = 138240, term = 138240: True; smallest gap 3.576e-06 degrees, mean gap 2.604e-03 degrees
+GAPS dodecahedron shell 100: marks in the closed sector 382839; 6 * (marks - 1) = 2297028, term = 2297028: True; smallest gap 8.670e-09 degrees, mean gap 1.567e-04 degrees
+GAPS cube shell 100: marks in the closed sector 25073; 6 * (marks - 1) = 150432, term = 150432: True; smallest gap 3.357e-04 degrees, mean gap 2.393e-03 degrees
+GAPS icosahedron shell 100: marks in the closed sector 54691; 10 * (marks - 1) = 546900, term = 546900: True; smallest gap 2.092e-07 degrees, mean gap 6.583e-04 degrees
+GAPS dodecahedron shell 200: marks in the closed sector 1522459; 6 * (marks - 1) = 9134748, term = 9134748: True; smallest gap 1.996e-10 degrees, mean gap 3.941e-05 degrees
+GAPS cube shell 200: marks in the closed sector 98781; 6 * (marks - 1) = 592680, term = 592680: True; smallest gap 8.307e-05 degrees, mean gap 6.074e-04 degrees
+GAPS icosahedron shell 200: marks in the closed sector 217609; 10 * (marks - 1) = 2176080, term = 2176080: True; smallest gap 9.925e-09 degrees, mean gap 1.654e-04 degrees
+MODEL SET: points of Z[phi] with 0 < x <= 700, |x*| <= 1: 626; points in the octant within the radius: 154173; distinct directions: 82027
+```
+
+### Program r14a.py (cusp coordinates, contents, pair invariants, kernel checks)
+
+```python
+# Round 14 (a): cusp coordinates of the middle cones, contents, pair invariants, kernel checks. Exact rationals; K = Q(phi), pairs (a, b) = a + b phi.
+# Usage: r14a.py LV      (LV = level bound of the content check). Run in the folder that holds dgeo.py, r9lib.py, r9d.py, r11k.json, r7.json.
+import sys, json, math, random, collections, itertools, io, contextlib
+from fractions import Fraction as Fr
+LV = int(sys.argv[1]); sys.argv = [sys.argv[0], '8', '0']
+src = open('r9d.py').read()
+with contextlib.redirect_stdout(io.StringIO()): exec(src.split("# ---------- (c) non-split pair: automorphism ----------")[0])
+exec(src[src.index('def kint'):src.index('for key in [k for k in tab')])
+S5 = (Fr(-1), Fr(2))                                   # sqrt 5 = 2 phi - 1
+def ktr(x): return 2 * x[0] + x[1]
+def cont2(x):                                          # largest positive rational c with x / c in Z[phi]
+    d = Fr(x[0]).denominator * Fr(x[1]).denominator // math.gcd(Fr(x[0]).denominator, Fr(x[1]).denominator)
+    return Fr(math.gcd(int(x[0] * d), int(x[1] * d)), d)
+# theta_j: the K-linear form with n_j(w) = Tr(theta_j(w)); then lambda_j(v) = -sqrt5 * conj(theta_j(v)).
+TH = {}
+for j in MID:
+    n = NV[j]; TH[j] = (((3 * n[0] - n[1]) / 5, (2 * n[1] - n[0]) / 5), ((3 * n[2] - n[3]) / 5, (2 * n[3] - n[2]) / 5))
+def theta(j, v): return kadd(kmul(TH[j][0], (v[0], v[1])), kmul(TH[j][1], (v[2], v[3])))
+random.seed(14)
+for j in MID:
+    for _ in range(5):
+        v = [Fr(random.randint(-7, 7)) for _ in range(4)]
+        assert lam(j, v) == ksc(-1, kmul(S5, kconj(theta(j, v)))) and dot(NV[j], v) == ktr(theta(j, v))
+print('(1) lambda_j(v) = -sqrt5 conj(theta_j(v)), n_j(w) = Tr theta_j(w): exact on 5 random vectors for each of the 48 middle cones: True')
+# r_j: theta_j on the three corners of cone j (a rational multiple of sqrt5 on V_j); cone compact in the chart beta <=> one strict sign
+RJ = {}; sig = collections.Counter()
+for j in MID:
+    r = []
+    for k in range(3):
+        th = theta(j, FL[j][k]); assert th[1] == -2 * th[0]; r.append(th[1] / 2)
+    RJ[j] = r; sig[(TYPE[j], tuple((x > 0) - (x < 0) for x in r))] += 1
+print('(2) signs of r_j = theta_j / sqrt5 on the three corners, by cone type -> number of cones:', sorted(sig.items()))
+print('    cones whose closed triangle misses the special plane (one strict sign):', sum(1 for j in MID if all(x > 0 for x in RJ[j]) or all(x < 0 for x in RJ[j])), 'of 48')
+# content law: for primitive t, v = z_j(t) / gcd; A = theta_j(v); c_T = content of T_j(v); claim c_T = k cont(A), k in a finite set; |N(A)| = c_T |r_j(t)|
+kset = collections.Counter(); bad = 0; nray = 0; nspec = collections.Counter()
+def cusp(j, t):
+    z = zvec(j, t); den = 1
+    for x in z: den = den * Fr(x).denominator // math.gcd(den, Fr(x).denominator)
+    x, y = (z[0] * den, z[1] * den), (z[2] * den, z[3] * den); g = kgcd(x, y); gi = kinv(g); x, y = kmul(x, gi), kmul(y, gi); return [x[0], x[1], y[0], y[1]]
+for j in MID:
+    for L in range(1, LV + 1):
+        for t in tris(L):
+            v = cusp(j, t); A = theta(j, v)
+            if A == K0: nspec[TYPE[j]] += 1; continue
+            T = Tj(j, v); tp, cT = prim3(T); nray += 1
+            if tp != tuple(t) or abs(knrm(A)) != cT * abs(sum(a * b for a, b in zip(RJ[j], t))): bad += 1
+            kset[str(cT / cont2(A))] += 1
+print('(3) content law on all primitive interior triples of level <= %d in the 48 cones (%d rays): c_T / cont(theta_j(v)) takes the values' % (LV, nray), dict(kset), '; failures of T_j(v) = c_T t or |N(A)| = c_T |r_j(t)|:', bad, '; interior rays in the special class (theta_j = 0, left out), by cone type:', dict(nspec))
+# pair invariants in the coordinates (A, A') = (theta_j(v), theta_i(v))
+def kdet(j, i): return ksub(kmul(TH[j][0], TH[i][1]), kmul(TH[j][1], TH[i][0]))
+def coords(j, i):
+    Mi = inv2((TH[j], TH[i]))
+    def vof(A, Ap):
+        x = kadd(kmul(Mi[0][0], A), kmul(Mi[0][1], Ap)); y = kadd(kmul(Mi[1][0], A), kmul(Mi[1][1], Ap)); return [x[0], x[1], y[0], y[1]]
+    return vof
+PHIK = (Fr(0), Fr(1))
+def mu_of(tr1, trphi): m1 = (2 * trphi - tr1) / 5; return ((tr1 - m1) / 2, m1)
+def invariants(j, i):
+    vof = coords(j, i); e1 = Hval(j, vof(K1, K0)); e2 = Hval(i, vof(K0, K1)); z1 = Hval(j, vof(K0, K1)); z2 = Hval(i, vof(K1, K0))
+    mu = mu_of(Hval(j, vof(K1, K1)) - e1, Hval(j, vof(K1, PHIK)) - e1); mup = mu_of(Hval(i, vof(K1, K1)) - e2, Hval(i, vof(PHIK, K1)) - e2)
+    for _ in range(3):
+        A = (Fr(random.randint(-5, 5)), Fr(random.randint(-5, 5))); Ap = (Fr(random.randint(-5, 5)), Fr(random.randint(-5, 5))); v = vof(A, Ap)
+        assert Hval(j, v) == e1 * knrm(A) + ktr(kmul(mu, kmul(kconj(A), Ap))) and Hval(i, v) == e2 * knrm(Ap) + ktr(kmul(mup, kmul(kconj(Ap), A)))
+    return e1, e2, mu, mup, z1, z2, vof
+def Gform(e1, e2, mu, mup):
+    mc = kconj(mup)
+    def G(P): return e1 * e2 * knrm(P) - ktr(kmul(mu, P)) * ktr(kmul(mc, P))
+    a = G(K1); c = G(PHIK); b = G((Fr(1), Fr(1))) - a - c; return a, b, c
+quadset = set(p for k, v in tab.items() if k[3] == 'quadratic' for p in v); linset = set(p for k, v in tab.items() if k[3] == 'linear' for p in v)
+kindof = {}
+for k, v in tab.items():
+    for p in v: kindof[p] = ('linear' if k[3] == 'linear' else {'0': 'norm', '173': 'q173'}.get(k[2], 'split'))
+dep = [(j, i) for j in MID for i in MID if i != j and kdet(j, i) == K0]
+print('(4) ordered pairs of middle cones with proportional theta (same special class):', len(dep), '; all of them linear by the round 9 flag:', all(linflag(j, i) for j, i in dep), '; linear pairs in all:', sum(1 for j in MID for i in MID if i != j and linflag(j, i)), '; carrying linear pairs among them:', len(linset & set(dep)), 'of', len(linset))
+grp = collections.Counter()
+for j in MID: grp[1 + sum(1 for (a, b) in dep if a == j)] += 1
+print('    sizes of the groups of cones with one special class -> number of cones:', dict(grp))
+stat = collections.Counter(); special = []
+for j in MID:
+    for i in MID:
+        if i == j or kdet(j, i) == K0: continue
+        e1, e2, mu, mup, z1, z2, vof = invariants(j, i); assert z1 == 0 and z2 == 0
+        mc = kconj(mup); indep = (mu[0] * mc[1] - mu[1] * mc[0]) != 0
+        a, b, c = Gform(e1, e2, mu, mup); d = b * b - 4 * a * c
+        cls = 'zero form' if (a == 0 and b == 0 and c == 0) else ('rational line' if (d == 0 or issq(d)) else ('no real zero' if d < 0 else 'irrational lines'))
+        kd = kindof.get((j, i), 'not carrying')
+        stat[(kd, 'e1 e2 != 0: %s' % (e1 != 0 and e2 != 0), 'mu, mu\'* independent: %s' % indep, 'G: ' + cls)] += 1
+        if cls == 'rational line' and kd != 'not carrying':
+            rts = [(Fr(1), Fr(0))] if a == 0 else []
+            if a != 0:
+                sq = Fr(math.isqrt(d.numerator), math.isqrt(d.denominator))
+                rts = [((-b + sq) / (2 * a), Fr(1)), ((-b - sq) / (2 * a), Fr(1))]
+            elif c != 0 or b != 0: rts.append((-c, b) if b != 0 else (Fr(1), Fr(0)))
+            hits = 0; ex = None
+            for P0 in set(rts):
+                for p in range(1, 41):
+                    for q in range(1, 41):
+                        if math.gcd(p, q) != 1: continue
+                        for sg in (1, -1):
+                            lv = levels(j, i, vof(K1, ksc(Fr(sg * p, q), P0)))
+                            if lv is not None: hits += 1; ex = ex or (str(P0[0]), str(P0[1]), sg * p, q, lv)
+            special.append((kd, j, i, hits, ex))
+print('(5) the 2220 ordered pairs with independent theta, by (kind of pair, e1 e2 != 0, mu and conj(mu\') independent over Q, zeros of G(P) = e1 e2 N(P) - Tr(mu P) Tr(mu\'* P)):')
+for k, v in sorted(stat.items(), key=lambda kv: (kv[0][0], -kv[1])): print('    ', k, v)
+print('    carrying pairs whose G has a rational zero line: cusps (1, r P0), r = +-p/q, p, q <= 40, inside both cones:', collections.Counter((s[0], 'hits' if s[3] else 'no hit') for s in special), '; examples:', [s for s in special if s[3]][:4])
+# kernel checks
+d = json.load(open('r11k.json'))['kernel']; R = collections.Counter(); Rk = {}
+for kind, rows in d.items():
+    Rk[kind] = collections.Counter()
+    for s, o, s2, o2, c in rows: R[(s, s2)] += c; Rk[kind][(s, s2)] += c
+def tau(n): return sum(1 for q in range(1, n + 1) if n % q == 0)
+for kind in list(Rk) + ['all']:
+    C = R if kind == 'all' else Rk[kind]; top = sorted(C.items(), key=lambda kv: -Fr(kv[1], min(kv[0])))[:3]
+    print('(6) kernel %-5s: level pairs %6d, links %8d; largest R / min(s, s\'): %s; largest R: %s; largest R / (tau(s) tau(s\')): %.1f' % (kind, len(C), sum(C.values()), [(k, v, round(v / min(k), 2)) for k, v in top], max(C.items(), key=lambda kv: kv[1]), max(v / (tau(k[0]) * tau(k[1])) for k, v in C.items())))
+for S in (40, 80, 160, 320, 643):
+    blk = [k for k in R if S // 2 < max(k) <= S]
+    print('    levels with %3d < max(s, s\') <= %3d: largest R / min: %.2f ; mean R over the pairs that occur: %.1f ; pairs: %d ; links: %d' % (S // 2, S, max(R[k] / min(k) for k in blk), sum(R[k] for k in blk) / len(blk), len(blk), sum(R[k] for k in blk)))
+print('(7) links on a relation, levels s <= S (sum of R over the pairs on the relation), S = 80, 160, 320:')
+for name, f in (("s' = s", lambda s: s), ("s' = s + 1", lambda s: s + 1), ("s' = s + 2", lambda s: s + 2), ("s' = 2s + 1", lambda s: 2 * s + 1), ("s' = 2s + 3", lambda s: 2 * s + 3), ("2s' = s + 1", lambda s: (s + 1) // 2 if s % 2 else -1)):
+    vals = [sum(R[(s, f(s))] + (R[(f(s), s)] if f(s) != s else 0) for s in range(1, S + 1)) for S in (80, 160, 320)]
+    print('    %-12s %s ; S^(4/3) = 345, 869, 2189 ; S^(3/2) = 716, 2024, 5724' % (name, vals))
+Iq = json.load(open('r7.json'))['Iq']
+print('(8) sum of Iq(n), n <= N, and its ratio to N^2, N = 40, 80, 160, 240, 320:', [(N, sum(Iq[1:N + 1]), round(sum(Iq[1:N + 1]) / N ** 2, 3)) for N in (40, 80, 160, 240, 320)], '; largest Iq(n)/n over 161..320:', max(round(Iq[n] / n, 2) for n in range(161, 321)))
+```
+
+### Program r14b.py (zero lines of G, family s′ = s², window test, first automorphism test)
+
+```python
+# Round 14 (b): which of e1, e2 vanish; exact test of the zero lines of G against the windows; the family s' = s^2; the window of a split pair
+# as a condition on nu = N(delta) with a must-fail control; the unit automorphism of the norm-form pairs. Exact rationals.
+# Usage: r14b.py LM      (LM = level bound for the window and automorphism tests)
+import sys, json, math, random, collections, itertools, io, contextlib
+from fractions import Fraction as Fr
+LM = int(sys.argv[1]); sa = open('r14a.py').read(); sys.argv = [sys.argv[0], '1']
+exec(sa[:sa.index('random.seed(14)')]); exec(sa[sa.index('def kdet'):sa.index('dep = [(j, i)')])
+random.seed(15)
+quad = sorted(p for p in kindof if kindof[p] != 'linear')
+# (1) e1, e2
+z = collections.Counter(); INV = {}
+for (j, i) in quad:
+    INV[(j, i)] = invariants(j, i); e1, e2 = INV[(j, i)][:2]; z[(kindof[(j, i)], 'e1 = 0' if e1 == 0 else 'e1 != 0', 'e2 = 0' if e2 == 0 else 'e2 != 0', 'types %d, %d' % (TYPE[j], TYPE[i]))] += 1
+print('(1) the 108 carrying quadratic pairs by (kind, e1, e2, cone types):'); [print('    ', k, v) for k, v in sorted(z.items())]
+# (2) zero lines of G: v(r) = vof(1, r P0); the six entries T_j,k, T_i,k are rational quadratics in r; sign pattern at one rational point between consecutive roots
+def fsqrt(q):      # rational approximation of sqrt(q), error < 1e-30
+    q = Fr(q); S = 10 ** 40; return Fr(math.isqrt(q.numerator * S * S // q.denominator), S)
+def line_inside(j, i, vof, P0):
+    v0 = vof(K1, K0); v1 = vof(K0, P0); pts = []; polys = []
+    for c in (j, i):
+        f0 = Tj(c, v0); f2 = Tj(c, v1); f1 = [a - b - d for a, b, d in zip(Tj(c, [x + y for x, y in zip(v0, v1)]), f0, f2)]
+        for k in range(3): polys.append((f2[k], f1[k], f0[k]))
+    for a, b, c in polys:
+        if a == 0:
+            if b != 0: pts.append(-c / b)
+        else:
+            d = b * b - 4 * a * c
+            if d >= 0: s = fsqrt(d); pts += [(-b + s) / (2 * a), (-b - s) / (2 * a)]
+    pts = sorted(set(pts)); tests = [pts[0] - 1, pts[-1] + 1] + [(x + y) / 2 for x, y in zip(pts, pts[1:]) if y - x > Fr(1, 10 ** 20)]
+    ins = 0
+    for r in tests:
+        val = [a * r * r + b * r + c for a, b, c in polys]
+        if (all(x > 0 for x in val[:3]) or all(x < 0 for x in val[:3])) and (all(x > 0 for x in val[3:]) or all(x < 0 for x in val[3:])): ins += 1
+    return ins, len(tests)
+res = collections.Counter()
+for (j, i) in quad:
+    e1, e2, mu, mup, z1, z2, vof = INV[(j, i)]; a, b, c = Gform(e1, e2, mu, mup); d = b * b - 4 * a * c
+    if not (d == 0 or issq(d)): res[(kindof[(j, i)], 'no rational zero')] += 1; continue
+    if a != 0: sq = Fr(math.isqrt(d.numerator), math.isqrt(d.denominator)); rts = {((-b + sq) / (2 * a), Fr(1)), ((-b - sq) / (2 * a), Fr(1))}
+    else: rts = {(Fr(1), Fr(0)), ((-c, b) if b != 0 else (Fr(1), Fr(0)))}
+    tot = 0
+    for P0 in rts:
+        ins, nt = line_inside(j, i, vof, P0); tot += ins
+    res[(kindof[(j, i)], 'zero lines: %d' % len(rts), 'intervals of the line inside both closed-sign cones: %d' % tot)] += 1
+print('(2) zero lines of G against the windows (sign pattern of the six quadratics on every interval between their roots):', dict(res))
+# (3) the family s' = s^2
+print('(3) links with s\' = s^2, per ordered pair, s <= 9 (cone types; t -> t\'):')
+fam = collections.defaultdict(list)
+for (j, i) in quad:
+    for s in range(2, 10):
+        for t in tris(s):
+            lv = levels(j, i, zvec(j, t))
+            if lv is not None and lv[1] == s * s: fam[(j, i)].append((t, prim3(Tj(i, zvec(j, t)))[0]))
+byk = collections.Counter((kindof[p], TYPE[p[0]], TYPE[p[1]]) for p in fam)
+print('    pairs that carry it, by (kind, type j, type i):', dict(byk))
+p0 = sorted(fam)[0]; print('    pair', p0, 'types', TYPE[p0[0]], TYPE[p0[1]], ':', fam[p0])
+cnt = collections.Counter(sum(t) for t, _ in fam[p0]); print('    links per level s for this pair:', dict(sorted(cnt.items())), '; phi(s)/2:', {s: sum(1 for a in range(1, s) if math.gcd(a, s) == 1) / 2 for s in range(2, 10)})
+d = json.load(open('r11k.json'))['kernel']; R = collections.Counter()
+for kind, rows in d.items():
+    for s, o, s2, o2, c in rows: R[(s, s2)] += c
+def phi(n): return sum(1 for a in range(1, n + 1) if math.gcd(a, n) == 1)
+print('    kernel R(s, s^2) and 6 phi(s), s = 2..25:', [(s, R[(s, s * s)], 6 * phi(s)) for s in range(2, 26)])
+rest = {k: v for k, v in R.items() if max(k) != min(k) ** 2}
+for S in (80, 160, 320, 643):
+    blk = [k for k in rest if S // 2 < max(k) <= S]; m = max(blk, key=lambda k: rest[k] / min(k))
+    print('    without the pairs (s, s^2): levels with %3d < max <= %3d: largest R / min(s, s\') = %.2f at %s (R = %d)' % (S // 2, S, rest[m] / min(m), m, rest[m]))
+top = sorted(rest.items(), key=lambda kv: -kv[1] / min(kv[0]) if min(kv[0]) >= 12 else 0)[:10]; print('    the ten largest R / min with min >= 12, without (s, s^2):', [(k, v) for k, v in top])
+# (4) window of a split pair as a condition on nu = N(delta), sign and Omega
+def window_test(j, i, LMx):
+    x1, Xi1, Xi2, (P, Qc) = split(j, i); Mi = inv2((P, Qc))
+    def vof(xi1, xi2):
+        x = kadd(kmul(Mi[0][0], xi1), kmul(Mi[0][1], xi2)); y = kadd(kmul(Mi[1][0], xi1), kmul(Mi[1][1], xi2)); return [x[0], x[1], y[0], y[1]]
+    co = []
+    for c in (j, i):
+        a = Tj(c, vof(K1, K0)); b = Tj(c, vof(K0, K1)); t1 = Tj(c, vof(K1, K1)); t2 = Tj(c, vof(PHIK, K1))
+        for k in range(3): co.append((a[k], b[k], mu_of(t1[k] - a[k] - b[k], t2[k] + a[k] - b[k])))
+    uw = [(theta(c, vof(K1, K0)), theta(c, vof(K0, K1))) for c in (j, i)]
+    def wtest(nu, Om, sg):
+        NO = knrm(Om); val = [a * nu + b * NO / nu + sg * ktr(kmul(g, Om)) for a, b, g in co]
+        sj = 1 if all(x > 0 for x in val[:3]) else (-1 if all(x < 0 for x in val[:3]) else 0); si = 1 if all(x > 0 for x in val[3:]) else (-1 if all(x < 0 for x in val[3:]) else 0)
+        if sj == 0 or si == 0: return False
+        q = ksc(Fr(sg) / nu, Om); f = kmul(kadd(kconj(uw[0][0]), kmul(kconj(uw[0][1]), q)), kadd(kconj(uw[1][0]), kmul(kconj(uw[1][1]), q)))
+        return sj * si * sgnK(f) > 0
+    agree = 0; dis = 0; ctl = collections.Counter(); nm = 0; nd = 0; band = []
+    for L in range(3, LMx + 1):
+        for t in tris(L):
+            v = zvec(j, t)
+            if levels(j, i, v) is None: continue
+            nm += 1; xi1, xi2 = Xi1(v), Xi2(v); den = 1
+            for x in xi1 + xi2: den = den * Fr(x).denominator // math.gcd(den, Fr(x).denominator)
+            xi1, xi2 = ksc(den, xi1), ksc(den, xi2); gg = kgcd(xi1, xi2); xi1, xi2 = kmul(xi1, kinv(gg)), kmul(xi2, kinv(gg)); Om = kmul(xi1, kconj(xi2))
+            for dl in divisors(Om):
+                cof = kconj(kmul(Om, kinv(dl)))
+                if abs(knrm(kgcd(dl, cof))) != 1: continue
+                for sg in (1, -1):
+                    nd += 1; truth = levels(j, i, vof(dl, ksc(sg, cof))) is not None; nu = knrm(dl); w = wtest(nu, Om, sg)
+                    agree += (w == truth); dis += (w != truth)
+                    if truth: band.append(Fr(nu * nu, abs(knrm(Om))))
+                    for f in (2, Fr(1, 2), 3, -1): ctl[str(f)] += (wtest(nu * f, Om, sg) != truth)
+    return x1, nm, nd, agree, dis, dict(ctl), (float(min(band)), float(max(band)))
+seen = set()
+for (j, i) in quad:
+    if kindof[(j, i)] != 'split': continue
+    key = (TYPE[j], TYPE[i])
+    if key in seen: continue
+    seen.add(key)
+    if len(seen) > 5: break
+    x1, nm, nd, agree, dis, ctl, band = window_test(j, i, LM)
+    print('(4) split pair %s, types %s, x1 = (%s, %s): merge classes of level <= %d: %d; divisor tests (delta, sign): %d; window test by (nu, sign, Omega) equals the cone test: %d, differs: %d; control, nu replaced by f nu -> differs: %s; nu^2/|N(Omega)| of the merges from %.6f to %.6f' % ((j, i), key, x1[0], x1[1], LM, nm, nd, agree, dis, ctl, band[0], band[1]))
+# (5) norm-form pairs: unit automorphism
+def norm_auto(j, i, LMx):
+    x1, Xi1, Xi2, (P, Qc) = split(j, i)
+    # second coordinate eta = x or y (whichever is independent of Xi1)
+    for pick in (0, 1):
+        E = (K1, K0) if pick == 0 else (K0, K1); dt = ksub(kmul(P[0], E[1]), kmul(P[1], E[0]))
+        if dt != K0: break
+    Mi = inv2((P, E))
+    def vof(xi, eta):
+        x = kadd(kmul(Mi[0][0], xi), kmul(Mi[0][1], eta)); y = kadd(kmul(Mi[1][0], xi), kmul(Mi[1][1], eta)); return [x[0], x[1], y[0], y[1]]
+    a = Hval(j, vof(K0, K1)); b = Hval(j, vof(K1, K0)); g = mu_of(Hval(j, vof(K1, K1)) - a - b, Hval(j, vof(K1, PHIK)) - b + a)   # H_j = a N(eta) + b N(xi) + Tr(g xi^* eta)
+    if a == 0: return None
+    kap = ksc(1 / a, kconj(g)); P2 = (Fr(1), Fr(1))          # phi^2 = 1 + phi
+    def U(v, k=1):
+        xi = kadd(kmul(P[0], (v[0], v[1])), kmul(P[1], (v[2], v[3]))); eta = kadd(kmul(E[0], (v[0], v[1])), kmul(E[1], (v[2], v[3])))
+        e = K1
+        for _ in range(abs(k)): e = kmul(e, P2 if k > 0 else kinv(P2))
+        ep = kadd(eta, kmul(kap, xi)); return vof(xi, ksub(kmul(e, ep), kmul(kap, xi)))
+    ok = True
+    for _ in range(6):
+        v = [Fr(random.randint(-6, 6)) for _ in range(4)]; w = U(v)
+        ok &= Hval(j, w) == Hval(j, v) and Hval(i, w) == Hval(i, v) and U(w, -1) == v
+    st = collections.Counter(); nm = 0
+    for L in range(3, LMx + 1):
+        for t in tris(L):
+            v = zvec(j, t); lv = levels(j, i, v)
+            if lv is None: continue
+            nm += 1; st[sum(1 for k in (-3, -2, -1, 1, 2, 3) if levels(j, i, U(v, k)) is not None)] += 1
+    return ok, nm, dict(st)
+seen = set()
+for (j, i) in quad:
+    if kindof[(j, i)] != 'norm' or (TYPE[j], TYPE[i]) in seen: continue
+    seen.add((TYPE[j], TYPE[i])); r = norm_auto(j, i, LM)
+    print('(5) norm-form pair %s, types %s: U = (xi, eta\') -> (xi, phi^2 eta\') keeps H_j and H_i (6 random vectors) and has an inverse: %s; merge classes of level <= %d: %s; number of the six neighbours U^k, k = +-1, +-2, +-3, inside both cones -> classes: %s' % ((j, i), (TYPE[j], TYPE[i]), r and r[0], LM, r and r[1], r and r[2]))
+```
+
+### Program r14c.py (family T, its lower bound, translations of the norm-form pairs)
+
+```python
+# Round 14 (c): the family s' = s^2 as an identity; its place in Iq(n); the translation group of the norm-form pairs. Exact rationals.
+import sys, json, math, random, collections, itertools, io, contextlib
+from fractions import Fraction as Fr
+LM = int(sys.argv[1]); sa = open('r14a.py').read(); sys.argv = [sys.argv[0], '1']
+exec(sa[:sa.index('random.seed(14)')]); exec(sa[sa.index('def kdet'):sa.index('dep = [(j, i)')])
+random.seed(16); quad = sorted(p for p in kindof if kindof[p] != 'linear')
+def target(a, b):
+    v = (a * (a + b), a * b, 2 * b * (a + 2 * b)); g = math.gcd(math.gcd(v[0], v[1]), v[2]); return tuple(x // g for x in v), g
+AB = [(a, b) for a in range(1, 13) for b in range(1, 13) if math.gcd(a, b) == 1]; found = collections.Counter(); npair = 0
+for (j, i) in quad:
+    if (TYPE[j], TYPE[i]) not in ((1, 7), (10, 4)): continue
+    for sp in range(3):
+        for tp in itertools.permutations(range(3)):
+            ok = True
+            for a, b in AB:
+                t = [b, b, b]; t[sp] = a; v = zvec(j, t)
+                if levels(j, i, v) is None: ok = False; break
+                p = prim3(Tj(i, v))[0]; w = target(a, b)[0]
+                if tuple(p[tp[k]] for k in range(3)) != w: ok = False; break
+            if ok: found[(TYPE[j], TYPE[i], 'a at entry %d of t' % (sp + 1), 'entries of t\' in the order %s' % (tuple(x + 1 for x in tp),))] += 1; npair += 1
+print('(1) family T: t with entries (a; b, b), gcd(a, b) = 1, has the partner t\' = (a(a+b), ab, 2b(a+2b)) / g inside both cones, for all %d coprime (a, b) <= 12: holds for %d of the 12 ordered pairs of types (1, 7), (10, 4):' % (len(AB), npair), dict(found))
+print('    content g by a mod 4 (a, b <= 12):', dict(collections.Counter((a % 4, target(a, b)[1]) for a, b in AB)), '; level of t\' = (a + 2b)^2 / g')
+def phi(n): return sum(1 for a in range(1, n + 1) if math.gcd(a, n) == 1)
+Iq = json.load(open('r7.json'))['Iq']; Ik = json.load(open('r11k.json'))['Iq_kind']; rows = []
+for n in range(1, 321):
+    low = sum(6 * phi(s) for s in range(3, 30, 2) for N in (n, n + 1, n + 2) if N % (s * s) == 0)
+    if low: rows.append((n, low, Ik['split'][n], Iq[n]))
+print('(2) shells n <= 320 with an odd s >= 3, s^2 | n, n+1 or n+2: (n, 6 phi(s) summed, Iq of the split kind, Iq):', rows)
+print('    lower bound holds at all of them:', all(r[1] <= r[2] for r in rows), '; control with 12 phi(s) in place of 6 phi(s) fails at:', [r[0] for r in rows if 2 * r[1] > r[2]][:12])
+print('    largest Iq(n) / sqrt(n) by block of 80 shells:', [round(max(Iq[n] / math.sqrt(n) for n in range(lo, lo + 80)), 1) for lo in (1, 81, 161, 241)], '; largest 6 phi(s) / sqrt(n) on the shells above:', round(max(r[1] / math.sqrt(r[0]) for r in rows), 2))
+# norm-form pairs: translations
+def norm_trans(j, i, LMx):
+    x1, Xi1, Xi2, (P, Qc) = split(j, i); assert x1 == (Fr(-1), Fr(0))
+    for pick in (0, 1):
+        E = (K1, K0) if pick == 0 else (K0, K1); dt = ksub(kmul(P[0], E[1]), kmul(P[1], E[0]))
+        if dt != K0: break
+    Mi = inv2((P, E))
+    def vof(xi, eta):
+        x = kadd(kmul(Mi[0][0], xi), kmul(Mi[0][1], eta)); y = kadd(kmul(Mi[1][0], xi), kmul(Mi[1][1], eta)); return [x[0], x[1], y[0], y[1]]
+    a = Hval(j, vof(K0, K1)); b = Hval(j, vof(K1, K0)); g = mu_of(Hval(j, vof(K1, K1)) - a - b, Hval(j, vof(K1, PHIK)) - b + a)
+    assert a == 0 and Hval(i, vof(K0, K1)) == 0
+    kap = kmul(S5, kinv(g))
+    def comp(v): return kadd(kmul(P[0], (v[0], v[1])), kmul(P[1], (v[2], v[3]))), kadd(kmul(E[0], (v[0], v[1])), kmul(E[1], (v[2], v[3])))
+    def U(v, r): xi, eta = comp(v); return vof(xi, kadd(eta, ksc(r, kmul(kap, xi))))
+    ok = True
+    for _ in range(6):
+        v = [Fr(random.randint(-6, 6)) for _ in range(4)]; r = Fr(random.randint(1, 9), random.randint(1, 9)); w = U(v, r); ok &= Hval(j, w) == Hval(j, v) and Hval(i, w) == Hval(i, v)
+    ent = [x for e in ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) for x in [p - q for p, q in zip(U([Fr(t) for t in e], Fr(1)), e)]]
+    den = 1
+    for x in ent: den = den * Fr(x).denominator // math.gcd(den, Fr(x).denominator)
+    gnum = 0
+    for x in ent: gnum = math.gcd(gnum, int(x * den))
+    r0 = Fr(den, gnum); st = collections.Counter(); nm = 0; same = collections.Counter()
+    for L in range(3, LMx + 1):
+        for t in tris(L):
+            v = zvec(j, t); lv = levels(j, i, v)
+            if lv is None: continue
+            nm += 1; hits = [k for k in range(-30, 31) if k and levels(j, i, U(v, k * r0)) is not None]; st[len(hits)] += 1
+            same[sum(1 for k in hits if levels(j, i, U(v, k * r0)) == lv)] += 1
+    return ok, str(r0), nm, dict(sorted(st.items())), dict(sorted(same.items()))
+seen = set()
+for (j, i) in quad:
+    if kindof[(j, i)] != 'norm' or (TYPE[j], TYPE[i]) in seen: continue
+    seen.add((TYPE[j], TYPE[i])); ok, r0, nm, st, same = norm_trans(j, i, LM)
+    print('(3) norm-form pair %s, types %s: H_j = b N(xi) + Tr(g xi* eta) has no N(eta) term; the translations eta -> eta + r kappa xi keep H_j and H_i for rational r (6 random tests): %s; smallest r that keeps the lattice Z[phi]^2: %s; merge classes of level <= %d: %d; number of the translates k r0, 0 < |k| <= 30, inside both cones -> classes: %s; of these with the same level pair -> classes: %s' % ((j, i), (TYPE[j], TYPE[i]), ok, r0, LM, nm, st, same))
+```
+
+### Program r14g.py (gap test and dial)
+
+```python
+# Round 14 (G): gap test and dial. Angles of whole shell n about the corner axis for the dodecahedron, the cube and the icosahedron.
+# Distinctness is exact (integer keys of the class of the direction in Q(sqrt5)); positions are 80-bit floats; shells 0, 1 also in exact form.
+# Usage: r14g.py N1 N2 ...   (shells for the gap table).  Needs dgeo.py, r4long.py, r12p.py, ws_R1.json (the study's terms), r4long_0_320.json.
+import sys, json, math, itertools, collections
+from fractions import Fraction as Fr
+import numpy as np
+from dgeo import *
+SH = [int(x) for x in sys.argv[1:]]
+s4 = open('r4long.py').read(); exec(s4[s4.index('PH = list'):s4.index('def flat')].replace('NMAX', '4000')); exec(s4[s4.index('def vsgn'):s4.index('def count_classes')])
+sp = open('r12p.py').read(); exec(sp[sp.index('def cube_cones'):sp.index('def zflat')])
+LD = np.longdouble; PHI_F = (1 + np.sqrt(LD(5))) / 2
+def kf(x): return LD(int(x[0])) + LD(int(x[1])) * PHI_F
+def K(a): return (a, 0)
+ICV = [w for x, y in itertools.product((1, -1), repeat=2) for w in ((Z0, s(x, ONE), s(y, PHI)), (s(x, ONE), s(y, PHI), Z0), (s(y, PHI), Z0, s(x, ONE)))]
+ICF = [(P, Q, R_) for P, Q, R_ in itertools.combinations(ICV, 3) if d2(P, Q) == d2(P, R_) == d2(Q, R_) == (4, 0)]; assert len(ICF) == 20
+SOL = {'dodecahedron': (CONES, W1, W2, 6, 'q/sqrt3'), 'cube': (cube_cones(), (ONE, (-1, 0), Z0), (Z0, (-1, 0), ONE), 6, 'q/sqrt3'),
+       'icosahedron': (ICF, (ONE, Z0, Z0), (Z0, PHI, (-1, 0)), 10, 'q/sqrt(phi+2)')}
+ref = json.load(open('ws_R1.json')); L4 = json.load(open('r4long_0_320.json'))
+def S_(lo, hi, cond=lambda m: True): return sum(PH[m] for m in range(max(lo, 1), hi + 1) if cond(m))
+def q4(m): return sum(1 for rr in range(1, m) if 4 * rr < m and math.gcd(rr, m) == 1)
+def term(nm, n):
+    if nm == 'dodecahedron': return L4[n]['a']
+    if nm == 'cube': return 6 * (1 + S_(2, 2 * n + 3) + 2 * sum(q4(m) for m in range(2 * n + 5, 4 * n + 6) if m % 2))
+    return 50 if n == 0 else 10 * (9 * n * n // 2 + 2 * n + 4 - 2 * (n % 3 == 0) + S_(3, n + 1) + S_(n + 2, 2 * n + 3, lambda m: m % 2))
+def rays(nm, n):       # exact keys and float angles (degrees, 0..360) of all rays of whole shell n
+    cones, w1, w2, nsec, form = SOL[nm]; ta, tb, tc = shell_triples(n)
+    g11, g12, g22 = kf(vdot(w1, w1)), kf(vdot(w1, w2)), kf(vdot(w2, w2)); Ks = []; Th = []
+    for T in cones:
+        g = [vdot(G, w1) + vdot(G, w2) for G in T]
+        x0 = ta * g[0][0] + tb * g[1][0] + tc * g[2][0]; x1 = ta * g[0][1] + tb * g[1][1] + tc * g[2][1]; y0 = ta * g[0][2] + tb * g[1][2] + tc * g[2][2]; y1 = ta * g[0][3] + tb * g[1][3] + tc * g[2][3]
+        yz = (y0 == 0) & (y1 == 0); onax = yz & (x0 == 0) & (x1 == 0)
+        c0 = y0 + y1; t0 = x0 * c0 - x1 * y1; t1 = x1 * c0 - x0 * y1 - x1 * y1; N = y0 * y0 + y0 * y1 - y1 * y1
+        sg = np.where(N < 0, -1, 1); t0, t1, N = t0 * sg, t1 * sg, N * sg; gg = np.gcd(np.gcd(t0, t1), N); gg = np.where(gg == 0, 1, gg)
+        k = np.stack([np.where(yz, 0, vsgn(y0, y1)), np.where(yz, vsgn(x0, x1), t0 // gg), np.where(yz, 0, t1 // gg), np.where(yz, 0, N // gg)], 1)
+        xr = x0.astype(LD) + x1.astype(LD) * PHI_F; yr = y0.astype(LD) + y1.astype(LD) * PHI_F
+        th = np.degrees(np.arctan2((yr - g12 / g11 * xr) / np.sqrt(g22 - g12 * g12 / g11), xr / np.sqrt(g11))) % 360
+        Ks.append(k[~onax]); Th.append(th[~onax])
+    return np.concatenate(Ks), np.concatenate(Th)
+def uniq(Kk, th):
+    v = np.ascontiguousarray(Kk).view([('a', Kk.dtype), ('b', Kk.dtype), ('c', Kk.dtype), ('d', Kk.dtype)]).ravel(); _, ix = np.unique(v, return_index=True); return np.sort(th[ix]), ix
+MIR = {}
+for nm in SOL:          # mirror line of the dial and check of the counts on the full circle
+    w = 360 / SOL[nm][3]; ok = []
+    for n in range(0, 7):
+        Kk, th = rays(nm, n); u, _ = uniq(Kk, th); ok.append(len(u) == ref[nm]['whole_R1'][n] == term(nm, n))
+    Kk, th = rays(nm, 2); u, _ = uniq(Kk, th); cand = [m for m in range(0, 180, 3) if np.allclose(np.sort((2 * m - u) % 360), u, atol=1e-9)]
+    MIR[nm] = cand[0]; print('%s: full-circle count = study term = formula at shells 0..6: %s ; mirror lines of the angle set at (degrees, of 0, 3, .., 177): %s ; sector width %g' % (nm, all(ok), cand, w))
+def sector(nm, n):
+    w = 360 / SOL[nm][3]; Kk, th = rays(nm, n); th = (th - MIR[nm]) % 360; th = np.where(th > 360 - 1e-9, 0, th); m = th <= w + 1e-9; u, ix = uniq(Kk[m], th[m]); return u, w
+# ---------- dial: shells 0 and 1 in exact form ----------
+def kmulF(x, y): return (x[0] * y[0] + x[1] * y[1], x[0] * y[1] + x[1] * y[0] + x[1] * y[1])
+def kdivF(x, y): n_ = y[0] * y[0] + y[0] * y[1] - y[1] * y[1]; c = (y[0] + y[1], -y[1]); z = kmulF(x, c); return (Fr(z[0], 1) / n_, Fr(z[1], 1) / n_)
+def s5form(x):
+    a, b = Fr(x[0]) + Fr(x[1]) / 2, Fr(x[1]) / 2
+    if b == 0: return '%s' % a
+    bs = ('%s r5' % abs(b)) if abs(b) != 1 else 'r5'
+    return ('-' if b < 0 else '') + bs if a == 0 else '%s %s %s' % (a, '-' if b < 0 else '+', bs)
+def dial(nm, n):
+    cones, w1, w2, nsec, form = SOL[nm]; w = 360 / nsec; ta, tb, tc = shell_triples(n); out = {}
+    for T in cones:
+        g = [(vdot(G, w1), vdot(G, w2)) for G in T]
+        for a, b, c in zip(ta.tolist(), tb.tolist(), tc.tolist()):
+            x = tuple(a * g[0][0][k] + b * g[1][0][k] + c * g[2][0][k] for k in (0, 1)); y = tuple(a * g[0][1][k] + b * g[1][1][k] + c * g[2][1][k] for k in (0, 1))
+            if x == (0, 0) and y == (0, 0): continue
+            key = dkey(x, y)
+            if key in out: continue
+            if nm == 'icosahedron': num, den = (Fr(y[0]), Fr(y[1])), (Fr(x[0]), Fr(x[1])); th = math.degrees(math.atan2(float(kf(y)) / math.sqrt(float(PHI_F) + 2), float(kf(x))))
+            else: num, den = (Fr(2 * y[0] - x[0]), Fr(2 * y[1] - x[1])), (Fr(x[0]), Fr(x[1])); th = math.degrees(math.atan2(float(kf(num)) / math.sqrt(3), float(kf(den))))
+            step = 18 if nm == 'icosahedron' else 30
+            for _ in range(MIR[nm] // step):
+                if nm == 'icosahedron': cc = (Fr(-1), Fr(1)); num, den = (num[0] - kmulF(cc, den)[0], num[1] - kmulF(cc, den)[1]), tuple(d_ + e_ for d_, e_ in zip(den, kdivF(kmulF(num, cc), (2, 1))))
+                else: num, den = (3 * (num[0] - den[0]), 3 * (num[1] - den[1])), (3 * den[0] + num[0], 3 * den[1] + num[1])
+            th = (th - MIR[nm]) % 360
+            if th > 360 - 1e-9: th = 0.0
+            if th <= w + 1e-9: out[key] = (th, 'inf' if den == (0, 0) else s5form(kdivF(num, den)))
+    return sorted(out.values())
+for nm in SOL:
+    step = 18 if nm == 'icosahedron' else 30; assert MIR[nm] % step == 0
+    for n in (0, 1):
+        dl = dial(nm, n); rat = [round(t, 6) for t, q in dl if abs(t / step - round(t / step)) < 1e-9]
+        print('DIAL %s shell %d: %d marks in the closed sector of %g degrees (term %d); tan(position) = %s with q below (r5 = sqrt 5); marks at multiples of %d degrees: %s' % (nm, n, len(dl), 360 / SOL[nm][3], term(nm, n), SOL[nm][4], step, rat))
+        print('   ' + ' | '.join('%.4f [%s]' % (t, q) for t, q in dl))
+# ---------- merges of shells 1..3 on the dodecahedron's dial ----------
+def ray_dir(T, t):
+    v = [tuple(t[0] * T[0][k][m] + t[1] * T[1][k][m] + t[2] * T[2][k][m] for m in (0, 1)) for k in range(3)]; c = next(x for x in v if x != (0, 0)); cc = conj(c)
+    if sgn(cc) < 0: cc = (-cc[0], -cc[1])
+    v = [mul(x, cc) for x in v]; g = 0
+    for x in v: g = math.gcd(math.gcd(g, x[0]), x[1])
+    return tuple((x[0] // g, x[1] // g) for x in v)
+for n in (1, 2, 3):
+    ta, tb, tc = shell_triples(n); cl = collections.defaultdict(set); ax = collections.defaultdict(set); ang = {}
+    for ci, T in enumerate(CONES):
+        for t in zip(ta.tolist(), tb.tolist(), tc.tolist()):
+            x, y = zof(ci, t)
+            if x == (0, 0) and y == (0, 0): continue
+            key = dkey(x, y); (ax if AXIS[ci] else cl)[key].add(ray_dir(T, t))
+            if key not in ang: ang[key] = (math.degrees(math.atan2(float(kf((2 * y[0] - x[0], 2 * y[1] - x[1]))) / math.sqrt(3), float(kf(x)))) - MIR['dodecahedron']) % 360
+    exc = {}
+    for k in ang:
+        if min(abs(ang[k] % 30), 30 - ang[k] % 30) < 1e-7: continue          # the six mirror-plane classes (and their opposite rays)
+        e = len(cl[k] - ax[k]) - 1 + (1 if ax[k] else 0)
+        if e > 0: exc[k] = e
+    mg = sorted((round(ang[k], 3), e) for k, e in exc.items() if ang[k] <= 60)
+    print('MERGES dodecahedron shell %d: classes %d = a(n): %s; merged marks off the mirror lines by the counting rule of round 11: %d on the full circle, total excess %d = X(n) = %d: %s; in the sector 0..60: %d marks, excess %d' % (n, len(ang), len(ang) == L4[n]['a'], len(exc), sum(exc.values()), L4[n]['X'], sum(exc.values()) == L4[n]['X'], len(mg), sum(e for _, e in mg)))
+    print('   positions in degrees (excess if above 1): ' + ' '.join(('%.3f' % x) + ('(%d)' % e if e > 1 else '') for x, e in mg))
+# ---------- gap table ----------
+EDG = [0, .01, .05, .1, .2, .3, .5, .75, 1, 1.5, 2, 3, 5, 1e9]
+def hist(g): return [float(np.mean((g >= lo) & (g < hi))) for lo, hi in zip(EDG, EDG[1:])]
+def hall_pdf(t):
+    c = 3 / math.pi ** 2
+    if t < c: return 0.0
+    if t < 4 * c: return (6 / (math.pi ** 2 * t * t)) * math.log(t / c)
+    return (12 / (math.pi ** 2 * t * t)) * math.log(2 / (1 + math.sqrt(1 - 4 * c / t)))
+def hall_bin(lo, hi):
+    hi = min(hi, 4000.0); m = 20000; xs = np.exp(np.linspace(math.log(max(lo, 1e-6)), math.log(hi), m)); ys = np.array([hall_pdf(x) for x in xs]); return float(np.sum((ys[1:] + ys[:-1]) / 2 * np.diff(xs)))
+cols = collections.OrderedDict(); small = collections.OrderedDict()
+def add(name, g):
+    g = np.asarray(g, dtype=np.float64); cols[name] = hist(g); small[name] = (len(g), float(g.min()), float(np.mean(g < .001)), float(np.mean(g < .01)), float(np.mean(g < .1)), float(np.mean(g < .3)), float(np.mean(g * g)))
+for n in SH:
+    for nm in SOL:
+        u, w = sector(nm, n); gaps = np.diff(u); nsec = SOL[nm][3]
+        print('GAPS %s shell %d: marks in the closed sector %d; %d * (marks - 1) = %d, term = %d: %s; smallest gap %.3e degrees, mean gap %.3e degrees' % (nm, n, len(u), nsec, nsec * (len(u) - 1), term(nm, n), nsec * (len(u) - 1) == term(nm, n), float(gaps.min()), float(w / (len(u) - 1))), flush=True)
+        add('%s %d' % (nm[0].upper(), n), gaps / (w / (len(u) - 1)))
+# reference (ii): directions of the visible points of the square Fibonacci model set {(x, y): x, y in Z[phi], |x*|, |y*| <= 1}, radius R, first octant
+RR = 700; el = [(a, b) for b in range(-RR, RR) for a in range(-2 * RR, 2 * RR) if 0 < a + b * 1.6180339887498949 <= RR and abs(a + b * (1 - 1.6180339887498949)) <= 1]
+E = np.array(el, dtype=np.int64); xi, yi = np.meshgrid(np.arange(len(E)), np.arange(len(E)), indexing='ij'); xi = xi.ravel(); yi = yi.ravel()
+x0, x1, y0, y1 = E[xi, 0], E[xi, 1], E[yi, 0], E[yi, 1]; xr = x0 + x1 * 1.6180339887498949; yr = y0 + y1 * 1.6180339887498949; m = (yr <= xr) & (xr * xr + yr * yr <= RR * RR)
+x0, x1, y0, y1 = x0[m], x1[m], y0[m], y1[m]; c0 = y0 + y1; t0 = x0 * c0 - x1 * y1; t1 = x1 * c0 - x0 * y1 - x1 * y1; N = y0 * y0 + y0 * y1 - y1 * y1; sg = np.where(N < 0, -1, 1); t0, t1, N = t0 * sg, t1 * sg, N * sg; gg = np.gcd(np.gcd(t0, t1), N)
+Kk = np.stack([vsgn(y0, y1), t0 // gg, t1 // gg, N // gg], 1); th = np.degrees(np.arctan2((y0.astype(LD) + y1.astype(LD) * PHI_F), (x0.astype(LD) + x1.astype(LD) * PHI_F))); u, _ = uniq(Kk, th); g = np.diff(u)
+print('MODEL SET: points of Z[phi] with 0 < x <= %d, |x*| <= 1: %d; points in the octant within the radius: %d; distinct directions: %d' % (RR, len(E), int(m.sum()), len(u)))
+add('model set', g / (45.0 / (len(u) - 1)))
+cols['Hall (Farey)'] = [hall_bin(lo, hi) for lo, hi in zip(EDG, EDG[1:])]; cols['exponential'] = [math.exp(-lo) - math.exp(-hi) for lo, hi in zip(EDG, EDG[1:])]
+hc = [3 / math.pi ** 2]; small['Hall (Farey)'] = ('-', hc[0], 0.0, 0.0, 0.0, 0.0, float('inf')); small['exponential'] = ('-', 0.0, 1 - math.exp(-.001), 1 - math.exp(-.01), 1 - math.exp(-.1), 1 - math.exp(-.3), 2.0)
+names = list(cols); print('TABLE share of the gaps (gap / mean gap) per bin'); print('| bin | ' + ' | '.join(names) + ' |'); print('|---|' + '---|' * len(names))
+for b in range(len(EDG) - 1): print('| %s to %s | ' % (EDG[b], EDG[b + 1] if EDG[b + 1] < 1e8 else 'inf') + ' | '.join('%.4f' % cols[k][b] for k in names) + ' |')
+print('TABLE small gaps'); print('| set | gaps | smallest gap / mean | share < 0.001 | share < 0.01 | share < 0.1 | share < 0.3 | mean of (gap/mean)^2 |'); print('|---|---|---|---|---|---|---|---|')
+for k in names: v = small[k]; print('| %s | %s | %.3g | %.5f | %.5f | %.4f | %.4f | %.3f |' % ((k,) + tuple(v)))
+```
