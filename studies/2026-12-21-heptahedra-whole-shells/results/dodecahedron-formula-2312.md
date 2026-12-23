@@ -5209,3 +5209,194 @@ print('(5) gnomon test: third differences equal to 0: of X_quad', sum(x == 0 for
 print('FINAL ok')
 ```
 
+
+## Round 10 (synthesis, DICTO)
+
+DICTO: "it seems like the previous Fable rounds may have had some information applicable to where round nine was able to get to." This round re-reads rounds 3 to 8 for tools that fit the three kinds of pair of round 9 and applies them: how family C was closed (round 3), class number one and the content law (round 7), the sign property, the letters and the windows (rounds 5, 6, 8). Credit for the synthesis: DICTO. All counts exact; decimals appear only where marked, for size. With Claude (Anthropic).
+
+### Result
+
+No closed formula follows. Each kind now has a precise obstacle, and two earlier statements are sharpened to equalities:
+
+- **Content law, now an equality (all 9 pair types).** Round 7 had g(t) | Δ·c·N₁. Exactly: g(t) = k·content(u(t)·π(t)), where π(t) is the greatest common divisor in ℤ[φ] of the two coordinates of z_j(t), u(t) the multiplier, "content" the largest rational factor, and k takes two values in ratio 5 (four values, ratios 1, 3, 5, 15, for the orbit of pair (0, 31)). Checked on every merge inside both cones with level ≤ 25 (462 to 1163 per pair type). Status: computed, not derived.
+- **Iq(n) rebuilt from the Hermitian forms of round 9** by a program independent of round 7's equals round 7's Iq(n) at shells 1..20; the control without the level n + 2 fails at 16 of 20.
+- **(A) Split pairs: the window is not of the ratio shape of family C.** Details in section A.
+- **(B) Norm-form pairs: the divisor-character formula has nothing to count.** Details in section B.
+- **(C) ℚ(√173) pairs: at most one class per orbit, but the window is 1.5 % to 2.1 % of one orbit step.** Details in section C.
+- **(D) Reassembly:** no new formula exists to test on 201..320; see section D for why such a test would be circular.
+
+### A. How family C was closed over ℤ, and what lifts
+
+Round 3, type C: wall ray (p, 0, q) ↦ (p, q, q), levels d = p + q, d′ = p + 2q. No identity for divisors in an interval was used. The source lattice has rank 2, the two level equations are linear, so each pair (d, d′) has one candidate, q = d′ − d, p = 2d − d′; the window d < d′ < 2d is the positivity of p and q, read off the pair itself; gcd(d, d′) = 1 is primitivity. The same holds for D and E. The interior families A and B have a source lattice of rank 3: there c(d, d′) is a count of primitive triples on a segment, and round 3 left it as a count ("not reduced to totient-type terms").
+
+Lift to ℤ[φ]. A split pair is the rank-3 case, not the rank-2 case: the classes are pairs (Ξ₁, Ξ₂) of ℤ[φ]² up to units, of rank 4 over ℤ, and the two heights are the two rational coordinates of Ξ₁Ξ₂*. Given the heights, the candidates are the divisors δ of Ω (up to 2·τ(Ω)), not one. The window is a region W of the torus in the two coordinates N(δ)/Ω and N(δ)/Ω*, so it is a condition on the divisor, not on the level pair.
+
+Test of the ratio shape (r10.py; κ = N(δ)²/N(Ω), which is invariant under units; all coprime factorisations of the Ω of every merge class of level ≤ 14):
+
+| pair | merges | κ of the merges (decimal, for size) | largest / smallest | factorisations that are not merges | of these with κ in the merge range |
+|---|---|---|---|---|---|
+| (0, 30), x₁ = φ | 80 | 0.00096 to 0.0084 | 8.7 | 1188 | 83 |
+| (0, 20), x₁ = φ⁶ | 170 | 0.0000167 to 0.000123 | 7.4 | 2846 | 99 |
+| (10, 20), x₁ = φ³ | 200 | 0.0000325 to 0.000331 | 10.2 | 4732 | 316 |
+
+(The scale of κ is that of the unscaled forms.) So the merges sit in a band of κ whose ends are in a ratio between 7 and 10, not 2 and not a power of φ, and the band does not decide: non-merging divisors lie inside it for every pair. The window depends on the second coordinate (the ratio Ω/Ω*) and on the sign of Ξ₂.
+
+Precise obstacle (A): for each Ω = ±x₁·c_j·s ± c_i·s′, the number of divisors δ of Ω in ℤ[φ] with (N(δ)/Ω, N(δ)/Ω*) in the fixed two-dimensional region W; then the sum over the contents c_j, c_i. A closed form would need W to hold all divisors or exactly one of each pair δ, (Ω/δ)*; the table shows it holds neither.
+
+### B. Norm-form pairs with class number one and the content law
+
+Round 9: H_i − H_j = c·N(Ξ(v)). In triple coordinates of the example (10, 12): Ξ = (1 + 3φ)·a + 5β with a = α + γ, r(t) = 3γ, level s = a + β, and
+
+    g(t)·s′ = q(t) = c·N((1 + 3φ)·a + 5β) + 3γ·s.
+
+Class number one gives ρ(m) = Σ χ₅(d), d | m, for the number of elements of norm m up to units. It does not apply: at level s the element Ξ is not free, it runs over the s − 1 values with a + β = s, one for each a, and its unit multiples are other points of the plane, at other levels. For each of them γ runs over 0 < γ < a, and q is linear in γ. So
+
+    R(s, s′) = #{ (a, γ) : 0 < γ < a < s, t = (a − γ, s − a, γ) primitive, partner inside its cone, g(t)·s′ = c·N((1 + 3φ)·a + 5(s − a)) + 3γ·s }.
+
+With the content equality above, g(t) = k·content(u(t)·π(t)).
+
+Precise obstacle (B): for each a, the γ in an interval with content(u·π)(a, γ) equal to a prescribed linear function of γ divided by s′. π(t) is divisible by a prime of ℤ[φ] over a split prime p only when t lies in one fixed class modulo p (the map t ↦ z_j(t) modulo the prime has rank 2 on three coordinates; argued, not machine-checked; compare the round 7 remark that the sublattice is as coarse as the region), so this is a count of solutions of congruences whose moduli grow with s. The representation numbers of the norm form do not enter the count.
+
+### C. The pairs over ℚ(√173): one orbit step against the window
+
+Orbit coordinate: ρ(v) = x(W·v + √865·v)/x(W·v − √865·v), x the first K-coordinate of a vector; it depends on the class only, and g multiplies it by −η², η = (696690216 + 23688178·√865)/2 (control: log|ρ(g·v)/ρ(v)| = 40.7237 = 2·log η). Merge classes of level ≤ 30 (decimals, for size):
+
+| pair | merge classes | log|ρ| | span | one orbit step | span / step |
+|---|---|---|---|---|---|
+| (12, 0) | 1109 | 0.807 to 1.434 | 0.626 | 40.724 | 0.0154 |
+| (0, 12) | 1126 | 0.799 to 1.640 | 0.842 | 40.724 | 0.0207 |
+
+So DICTO's question has the answer yes: the window is shorter than one orbit step, and each orbit gives at most one class (round 9 found no merge class with a neighbour in the window). But the window is about one fiftieth of a step. Reduction theory counts the orbits, each by its reduced representative, and that count is a divisor-character sum for the field ℚ(√5, √173) when the class number allows. Here only the orbits whose point falls in a fixed fiftieth of the step are counted. The sign property (round 5) and the letters (round 6) decide that these 24 pairs carry merges at all; the window of round 8 is this fiftieth.
+
+Precise obstacle (C): the number of solutions of the relative norm equation N(Ξ) = x₁·c_j·s ± c_i·s′ whose orbit coordinate lies in an interval of length 0.6 to 0.85 out of 40.72. Status: the span is measured on classes of level ≤ 30, not proved as a bound for all levels; the window is a fixed region of the torus (round 8), so the span is bounded, but its exact ends were not computed.
+
+### D. Reassembly and the test
+
+- Interior part. Iq(n) = half the number of ordered links (t, t′) over the 108 pairs, t′ = ±T_i(z_j(t))/content, both present. Rebuilt from the Hermitian forms (r10.py, nine pair types with multiplicity): equal to round 7's Iq(n) at shells 1..20: 0, 0, 12, 24, 0, 72, 84, 102, 42, 114, 72, 96, 48, 156, 168, 252, 120, 186, 150, 126. Control (presence rule without n + 2): 16 mismatches of 20.
+- Walls and axis classes: not rebuilt in this form.
+- The test "derive on 1..200, predict 201..320" was not run, for a stated reason. The terms a(n) for n > 80 were computed in round 4 by the exact rule (direction table and presence rule); the independent geometric count stops at shell 80. Any exact rule for X_quad agrees with them by construction, and no closed formula was obtained that could fail. An independent count beyond shell 80 would be needed for a real test; that is a long job and was not started.
+
+### Not settled
+
+- A closed form for X_quad: three obstacles as stated in A, B, C.
+- The content equality: computed to level 25, not derived; the two values of k per orbit not characterised.
+- The exact ends of the window in the orbit coordinate (C) and of the region W in the divisor coordinates (A).
+- Walls and axis classes in the Hermitian form; an independent count of a(n) beyond shell 80.
+
+### Check output of round 10 (r10.py 20 14; exact, except the lines marked decimal)
+
+```
+(B) content g(t) of the partner numerator against the rational content of u(t) pi(t), pi(t) = gcd in Z[phi] of the two coordinates of z_j(t):
+   disc 5 pair (0, 30): values of g / content(u pi) with counts: [('1/10', 130), ('1/2', 332)]
+   disc 173 pair (12, 0): values of g / content(u pi) with counts: [('1/10', 644), ('1/2', 7)]
+   disc 320 pair (0, 20): values of g / content(u pi) with counts: [('1/10', 849), ('1/2', 3)]
+   disc 20 pair (10, 20): values of g / content(u pi) with counts: [('1/10', 318), ('1/2', 845)]
+   disc 5 pair (12, 20): values of g / content(u pi) with counts: [('1/10', 296), ('1/2', 806)]
+   disc 173 pair (0, 12): values of g / content(u pi) with counts: [('1/10', 646), ('1/2', 5)]
+   disc 0 pair (10, 12): values of g / content(u pi) with counts: [('1/10', 234), ('1/2', 553)]
+   disc 20 pair (0, 31): values of g / content(u pi) with counts: [('1/10', 73), ('1/2', 171), ('1/30', 115), ('1/6', 222)]
+(A) split pairs: kappa = N(delta)^2 / N(Omega) for the coprime factorisations Omega = delta * eps^*, merges against the rest:
+   pair (0, 30) x1 = ('0', '1'): merges 80 with kappa from 169/175600 to 41/4880 (decimal 0.0010 to 0.01); factorisations that are not merges: 1188, of these with kappa in that range: 83
+   pair (0, 20) x1 = ('5', '8'): merges 170 with kappa from 389/23321600 to 179/1457600 (decimal 0.0000 to 0.00); factorisations that are not merges: 2846, of these with kappa in that range: 99
+   pair (10, 20) x1 = ('1', '2'): merges 200 with kappa from 59/1818000 to 59/178000 (decimal 0.0000 to 0.00); factorisations that are not merges: 4732, of these with kappa in that range: 316
+(C) pairs over Q(sqrt 173): orbit coordinate rho(v) = x(W v + sqrt865 v) / x(W v - sqrt865 v), x the first K-coordinate; g multiplies rho by -eta^2 (decimals, for size only):
+      control log|rho(g v) / rho(v)| = 40.7237 against 2 log eta = 40.7237
+   pair (12, 0): merge classes level <= 30: 1109 ; log|rho| from 0.807 to 1.434, span 0.626 ; one orbit step 2 log eta = 40.724 ; span / step = 0.0154
+      control log|rho(g v) / rho(v)| = 40.7237 against 2 log eta = 40.7237
+   pair (0, 12): merge classes level <= 30: 1126 ; log|rho| from 0.799 to 1.640, span 0.842 ; one orbit step 2 log eta = 40.724 ; span / step = 0.0207
+(D) Iq(n), n = 1..20, from the Hermitian forms (ordered links over the 108 pairs, halved): [0, 0, 12, 24, 0, 72, 84, 102, 42, 114, 72, 96, 48, 156, 168, 252, 120, 186, 150, 126]
+    round 7: [0, 0, 12, 24, 0, 72, 84, 102, 42, 114, 72, 96, 48, 156, 168, 252, 120, 186, 150, 126]
+    equal: True ; as ordered count equal: False ; control without the level n+2: mismatches 16 of 20
+FINAL ok
+```
+
+### Program of round 10 (uses r9lib.py and r9d.py of round 9; usage: r10.py SHELLS LEVEL)
+
+```python
+# Round 10: (A) the window of the split pairs in the divisor coordinate; (B) the content as an exact arithmetic function;
+# (C) the window against one orbit step for the pairs over Q(sqrt 173); (D) Iq(n) rebuilt from the Hermitian forms, against round 7.
+import sys, json, collections, math
+NQ = int(sys.argv[1]); LA = int(sys.argv[2]); sys.argv = [sys.argv[0], '8', '0']
+src = open('r9d.py').read(); exec(src.split("# ---------- (c) non-split pair: automorphism ----------")[0])
+exec("def mat(f)" + src.split("def mat(f)")[1].split("LM = int(sys.argv[1])")[0])
+exec("def kint(x)" + src.split("def kint(x)")[1].split("for key in [k for k in tab if k[3] == 'quadratic' and (issq(Fr(k[2]) / 5))]")[0])
+E3 = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]
+def cont2(x):      # rational content of an element of K
+    a, b = Fr(x[0]), Fr(x[1]); den = a.denominator * b.denominator // math.gcd(a.denominator, b.denominator); return Fr(math.gcd(int(a * den), int(b * den)), den)
+quad = [k for k in sorted(tab) if k[3] == 'quadratic']
+# ---------- (B) content law as an equality ----------
+print('(B) content g(t) of the partner numerator against the rational content of u(t) pi(t), pi(t) = gcd in Z[phi] of the two coordinates of z_j(t):')
+for key in quad:
+    j, i = tab[key][0]; ul = [lam(i, zvec(j, e)) for e in E3]; ratios = collections.Counter()
+    for L in range(3, 26):
+        for t in tris(L):
+            z = zvec(j, t)
+            if levels(j, i, z) is None: continue
+            g = prim3(Tj(i, z))[1]; u = (sum(t[k] * ul[k][0] for k in range(3)), sum(t[k] * ul[k][1] for k in range(3)))
+            den = 1
+            for x in z: den = den * Fr(x).denominator // math.gcd(den, Fr(x).denominator)
+            pi = kgcd((z[0] * den, z[1] * den), (z[2] * den, z[3] * den)); ratios[g / cont2(kmul(u, pi)) * den] += 1
+    print('   disc %s pair %s: values of g / content(u pi) with counts: %s' % (key[2], (j, i), sorted((str(k), v) for k, v in ratios.items())))
+# ---------- (A) window in the divisor coordinate ----------
+print('(A) split pairs: kappa = N(delta)^2 / N(Omega) for the coprime factorisations Omega = delta * eps^*, merges against the rest:')
+for key in [k for k in quad if issq(Fr(k[2]) / 5)][:3]:
+    j, i = tab[key][0]; x1, Xi1, Xi2, (P, Qc) = split(j, i); Mi = inv2((P, Qc))
+    def vof(xi1, xi2):
+        x = kadd(kmul(Mi[0][0], xi1), kmul(Mi[0][1], xi2)); y = kadd(kmul(Mi[1][0], xi1), kmul(Mi[1][1], xi2)); return [x[0], x[1], y[0], y[1]]
+    km = []; kn = []
+    for L in range(3, LA + 1):
+        for t in tris(L):
+            v = zvec(j, t)
+            if levels(j, i, v) is None: continue
+            xi1, xi2 = Xi1(v), Xi2(v); den = 1
+            for x in xi1 + xi2: den = den * Fr(x).denominator // math.gcd(den, Fr(x).denominator)
+            xi1, xi2 = ksc(den, xi1), ksc(den, xi2); gg = kgcd(xi1, xi2); xi1, xi2 = kmul(xi1, kinv(gg)), kmul(xi2, kinv(gg)); Om = kmul(xi1, kconj(xi2)); NO = knrm(Om)
+            for d in divisors(Om):
+                co = kconj(kmul(Om, kinv(d)))
+                if abs(knrm(kgcd(d, co))) != 1: continue
+                kap = abs(knrm(d) ** 2 / NO)
+                hit = any(levels(j, i, vof(d, ksc(sg, co))) is not None for sg in (1, -1)); (km if hit else kn).append(kap)
+    lo, hi = min(km), max(km); inside = sum(1 for x in kn if lo <= x <= hi)
+    print('   pair %s x1 = %s: merges %d with kappa from %s to %s (decimal %.4f to %.2f); factorisations that are not merges: %d, of these with kappa in that range: %d' % ((j, i), (str(x1[0]), str(x1[1])), len(km), lo, hi, float(lo), float(hi), len(kn), inside))
+# ---------- (C) window against one orbit step ----------
+s865 = Fr(math.isqrt(865 * 10 ** 120), 10 ** 60); s5 = Fr(math.isqrt(5 * 10 ** 120), 10 ** 60)      # 60 decimals, for sizes only
+def kf(x): return Fr(x[0]) + Fr(x[1]) * (1 + s5) / 2
+def flog(x): x = abs(Fr(x)); return math.log(x.numerator) - math.log(x.denominator)
+print('(C) pairs over Q(sqrt 173): orbit coordinate rho(v) = x(W v + sqrt865 v) / x(W v - sqrt865 v), x the first K-coordinate; g multiplies rho by -eta^2 (decimals, for size only):')
+for key in [k for k in quad if not (issq(Fr(k[2])) or issq(Fr(k[2]) / 5))]:
+    j, i = tab[key][0]; g, Gj, Gi, (p, q, sg, DD) = autom(j, i); W = [[(2 * g[a][c] - p * I4[a][c]) / q for c in range(4)] for a in range(4)]
+    eta = (p + q * s865) / 2; vals = []
+    for L in range(3, 31):
+        for t in tris(L):
+            v = zvec(j, t)
+            if levels(j, i, v) is None: continue
+            w = apply(W, v); a_ = kf((w[0], w[1])); b_ = kf((v[0], v[1])); num, den_ = a_ + s865 * b_, a_ - s865 * b_
+            if num != 0 and den_ != 0: vals.append(flog(num / den_))
+            # control: rho(g v) / rho(v) = -eta^2
+            if len(vals) == 1:
+                v2 = apply(g, v); w2 = apply(W, v2); a2 = kf((w2[0], w2[1])); b2 = kf((v2[0], v2[1])); print('      control log|rho(g v) / rho(v)| = %.4f against 2 log eta = %.4f' % (flog((a2 + s865 * b2) / (a2 - s865 * b2)) - vals[0], 2 * flog(eta)))
+    print('   pair %s: merge classes level <= 30: %d ; log|rho| from %.3f to %.3f, span %.3f ; one orbit step 2 log eta = %.3f ; span / step = %.4f' % ((j, i), len(vals), min(vals), max(vals), max(vals) - min(vals), 2 * flog(eta), (max(vals) - min(vals)) / (2 * flog(eta))))
+# ---------- (D) Iq(n) from the Hermitian forms ----------
+def present(t, n, drop=False):
+    s = sum(t); odd = [x % 2 for x in t]
+    if n % s == 0 or (n + 1) % s == 0: return True
+    if not drop and min(t) > 0 and (n + 2) % s == 0: return True
+    if sum(odd) == 1 and any(x > 0 and x % 2 == 0 for x in t) and ((2 * n + 1) % s == 0 or (2 * n + 3) % s == 0): return True
+    return False
+links = []
+for key in quad:
+    j, i = tab[key][0]; mult = len(tab[key])
+    for L in range(3, 2 * NQ + 4):
+        for t in tris(L):
+            z = zvec(j, t)
+            if side(i, z) != 1: continue
+            tp = prim3(Tj(i, z))[0]
+            if sum(tp) <= 2 * NQ + 3: links.append((t, tp, mult))
+ref = json.load(open('r7.json'))['Iq']; mine = []; ctl = []
+for n in range(1, NQ + 1):
+    mine.append(sum(m for t, tp, m in links if present(t, n) and present(tp, n))); ctl.append(sum(m for t, tp, m in links if present(t, n, True) and present(tp, n, True)))
+half = [x // 2 for x in mine]
+print('(D) Iq(n), n = 1..%d, from the Hermitian forms (ordered links over the 108 pairs, halved):' % NQ, half)
+print('    round 7:', ref[1:NQ + 1]); print('    equal:', half == ref[1:NQ + 1], '; as ordered count equal:', mine == ref[1:NQ + 1], '; control without the level n+2: mismatches', sum(1 for a, b in zip(ctl, mine) if a != b), 'of', NQ)
+print('FINAL ok')
+```
