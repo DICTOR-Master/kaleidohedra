@@ -537,3 +537,13 @@ turned over), checked exactly in exact_ix.py. Eighteen Part IV symbols in Lean.
     corners, planes, every incidence, edges = pairs of faces sharing two corners, Euler, Goldberg's formula. Obstacles: cut pieces
     (no lemma for the corners of hull(S) cut by a plane); Federico numbers (no matrix-tree theorem in Mathlib; 12! orders).
   - ENTRY: 74 theorems, Challenge 921 lines / 53 KB, compare FINAL ok, 74 x [propext, Classical.choice, Quot.sound].
+- MISPRINT HYPOTHESES (proposed by DICTO, 23 Dec): scripts/exact_xxx_xxxvi_hypotheses.py, results/exact_xxx_xxxvi_hypotheses_2026-12-23.txt
+  (FINAL ok, cube control). Step 1: both rows consistent as printed (8 faces, 2E, Euler, Federico row = formula: F50 3113-(12) sym 2
+  6320 trees; F105 2024-28 sym 2 2562); no one-digit change or digit swap of either formula is consistent (3113 is a palindrome).
+  Hypotheses (exact; one/two central planes N = 4, Dirichlet cells of subgroups of order 2, 3, 4, 6, 8, M = 3; found = congruent copies
+  fill the parent): X1 8-XXX = 1/2 hex prism: none; X2 1/3, 1/6, 1/8: none; X3 quarter of TO, RD, elongated dodecahedron (L = 1, 2),
+  16-I: none; X4 1331-(12) (two digits + F56): FOUND, congruent quarters of the regular hexagonal prism, h = 1/2, 3/4, 1, 3/2, sym 2,
+  7797 trees = F56; X5 neighbour row copied (8-XXIX 1034-36, 8-XXXI 161-28/1214-28, 8-XXXV 26-52; no 8-XXXVII): none (a quarter with
+  323-28, no table row, met at h = 3/4); Y1 8-XXXVI = 1/2 of 16-I (and stretches 1/2, 2): none; Y2 1/3, 1/6, 1/8: none; Y3 quarter of
+  hex prism, TO, RD, ED: none; parents exchanged between the two rows: none. OUTCOME: no single-error reading within these spaces;
+  nearest (double) reading of 8-XXX: 1331-(12), F56, quarter of the regular hexagonal prism.
