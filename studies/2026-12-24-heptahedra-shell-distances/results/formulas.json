@@ -1,0 +1,347 @@
+{
+ "dodecahedron": {
+  "body_pieces": 60,
+  "rays": 32,
+  "terms": 81,
+  "corners_formula_all_terms": true,
+  "faces_formula_all_terms": true,
+  "exposed_formula_all_terms": true,
+  "area_exact": "sqrt(50 - 10*sqrt(5))*(3*sqrt(5) + 9)*(n + 1)**2/6 + (13*sqrt(5) + 35)*(2*n**2 + 2*n + 1)/6",
+  "area_wall_coef": "13*sqrt(5)/6 + 35/6",
+  "area_face_coef": "sqrt(50 - 10*sqrt(5))*(sqrt(5)/2 + 3/2)",
+  "area_float_check_n7": true,
+  "controls_fail": {
+   "corners_shifted": true,
+   "free_faces_shifted": true,
+   "exposed_shifted": true
+  },
+  "dist_quasipoly_deg2_from0": {
+   "period": 10,
+   "in_sample_misses": 10,
+   "out_of_sample_misses": 34,
+   "out_of_sample_terms": 40
+  },
+  "dist_quasipoly_deg2_from5": {
+   "period": 9,
+   "in_sample_misses": 9,
+   "out_of_sample_misses": 40,
+   "out_of_sample_terms": 40
+  },
+  "dist_quasipoly_deg3": {
+   "period": 8,
+   "in_sample_misses": 9,
+   "out_of_sample_misses": 37,
+   "out_of_sample_terms": 40
+  },
+  "dist_growth": [
+   [
+    10,
+    3.26,
+    4.9468
+   ],
+   [
+    20,
+    2.735,
+    4.7338
+   ],
+   [
+    40,
+    2.4912,
+    4.7848
+   ],
+   [
+    60,
+    2.41,
+    4.8765
+   ],
+   [
+    80,
+    2.3689,
+    4.9589
+   ]
+  ],
+  "test_control_corners_found": {
+   "period": 1,
+   "in_sample_misses": 0,
+   "out_of_sample_misses": 0,
+   "out_of_sample_terms": 40
+  },
+  "ok": true
+ },
+ "icosahedron": {
+  "body_pieces": 20,
+  "rays": 12,
+  "terms": 101,
+  "corners_formula_all_terms": true,
+  "faces_formula_all_terms": true,
+  "exposed_formula_all_terms": true,
+  "area_exact": "10*sqrt(3)*(n + 1)**2/3 + 5*(1 + sqrt(5))*(2*n**2 + 2*n + 1)/6",
+  "area_wall_coef": "5/6 + 5*sqrt(5)/6",
+  "area_face_coef": "10*sqrt(3)/3",
+  "area_float_check_n7": true,
+  "controls_fail": {
+   "corners_shifted": true,
+   "free_faces_shifted": true,
+   "exposed_shifted": true
+  },
+  "dist_quasipoly_deg2_from0": {
+   "period": 10,
+   "in_sample_misses": 11,
+   "out_of_sample_misses": 60,
+   "out_of_sample_terms": 60
+  },
+  "dist_quasipoly_deg2_from5": {
+   "period": 9,
+   "in_sample_misses": 9,
+   "out_of_sample_misses": 60,
+   "out_of_sample_terms": 60
+  },
+  "dist_quasipoly_deg3": {
+   "period": 8,
+   "in_sample_misses": 9,
+   "out_of_sample_misses": 60,
+   "out_of_sample_terms": 60
+  },
+  "dist_growth": [
+   [
+    10,
+    1.02,
+    1.5478
+   ],
+   [
+    20,
+    0.8325,
+    1.4409
+   ],
+   [
+    40,
+    0.6394,
+    1.228
+   ],
+   [
+    60,
+    0.5861,
+    1.186
+   ],
+   [
+    100,
+    0.5431,
+    1.1655
+   ]
+  ],
+  "test_control_corners_found": {
+   "period": 1,
+   "in_sample_misses": 0,
+   "out_of_sample_misses": 0,
+   "out_of_sample_terms": 60
+  },
+  "ok": true
+ },
+ "cube": {
+  "body_pieces": 24,
+  "rays": 14,
+  "terms": 121,
+  "corners_formula_all_terms": true,
+  "faces_formula_all_terms": true,
+  "exposed_formula_all_terms": true,
+  "area_exact": "4*(n + 1)**2 + 4*sqrt(2)*(2*n**2 + 2*n + 1)/3",
+  "area_wall_coef": "4*sqrt(2)/3",
+  "area_face_coef": "4",
+  "area_float_check_n7": true,
+  "controls_fail": {
+   "corners_shifted": true,
+   "free_faces_shifted": true,
+   "exposed_shifted": true
+  },
+  "dist_quasipoly_deg2_from0": {
+   "period": 10,
+   "in_sample_misses": 11,
+   "out_of_sample_misses": 80,
+   "out_of_sample_terms": 80
+  },
+  "dist_quasipoly_deg2_from5": {
+   "period": 9,
+   "in_sample_misses": 9,
+   "out_of_sample_misses": 80,
+   "out_of_sample_terms": 80
+  },
+  "dist_quasipoly_deg3": {
+   "period": 8,
+   "in_sample_misses": 9,
+   "out_of_sample_misses": 80,
+   "out_of_sample_terms": 80
+  },
+  "dist_growth": [
+   [
+    10,
+    2.51,
+    3.8087
+   ],
+   [
+    20,
+    1.895,
+    3.2799
+   ],
+   [
+    40,
+    1.7063,
+    3.2771
+   ],
+   [
+    60,
+    1.5931,
+    3.2235
+   ],
+   [
+    120,
+    1.4349,
+    3.1397
+   ]
+  ],
+  "test_control_corners_found": {
+   "period": 1,
+   "in_sample_misses": 0,
+   "out_of_sample_misses": 0,
+   "out_of_sample_terms": 80
+  },
+  "ok": true
+ },
+ "tetrahedron": {
+  "body_pieces": 4,
+  "rays": 4,
+  "terms": 201,
+  "corners_formula_all_terms": true,
+  "faces_formula_all_terms": true,
+  "exposed_formula_all_terms": true,
+  "area_exact": "2*sqrt(3)*(n + 1)**2/3 + sqrt(2)*(2*n**2 + 2*n + 1)/6",
+  "area_wall_coef": "sqrt(2)/6",
+  "area_face_coef": "2*sqrt(3)/3",
+  "area_float_check_n7": true,
+  "controls_fail": {
+   "corners_shifted": true,
+   "free_faces_shifted": true,
+   "exposed_shifted": true
+  },
+  "dist_quasipoly_deg2_from0": {
+   "period": 10,
+   "in_sample_misses": 11,
+   "out_of_sample_misses": 159,
+   "out_of_sample_terms": 160
+  },
+  "dist_quasipoly_deg2_from5": {
+   "period": 9,
+   "in_sample_misses": 9,
+   "out_of_sample_misses": 160,
+   "out_of_sample_terms": 160
+  },
+  "dist_quasipoly_deg3": {
+   "period": 8,
+   "in_sample_misses": 9,
+   "out_of_sample_misses": 160,
+   "out_of_sample_terms": 160
+  },
+  "dist_growth": [
+   [
+    10,
+    1.02,
+    1.5478
+   ],
+   [
+    20,
+    0.8325,
+    1.4409
+   ],
+   [
+    40,
+    0.6394,
+    1.228
+   ],
+   [
+    60,
+    0.5861,
+    1.186
+   ],
+   [
+    200,
+    0.5568,
+    1.2816
+   ]
+  ],
+  "test_control_corners_found": {
+   "period": 1,
+   "in_sample_misses": 0,
+   "out_of_sample_misses": 0,
+   "out_of_sample_terms": 160
+  },
+  "ok": true
+ },
+ "octahedron": {
+  "body_pieces": 8,
+  "rays": 6,
+  "terms": 201,
+  "corners_formula_all_terms": true,
+  "faces_formula_all_terms": true,
+  "exposed_formula_all_terms": true,
+  "area_exact": "4*n**2/3 + 4*n/3 + 4*sqrt(3)*(n + 1)**2/3 + 2/3",
+  "area_wall_coef": "2/3",
+  "area_face_coef": "4*sqrt(3)/3",
+  "area_float_check_n7": true,
+  "controls_fail": {
+   "corners_shifted": true,
+   "free_faces_shifted": true,
+   "exposed_shifted": true
+  },
+  "dist_quasipoly_deg2_from0": {
+   "period": 10,
+   "in_sample_misses": 11,
+   "out_of_sample_misses": 159,
+   "out_of_sample_terms": 160
+  },
+  "dist_quasipoly_deg2_from5": {
+   "period": 9,
+   "in_sample_misses": 9,
+   "out_of_sample_misses": 160,
+   "out_of_sample_terms": 160
+  },
+  "dist_quasipoly_deg3": {
+   "period": 8,
+   "in_sample_misses": 9,
+   "out_of_sample_misses": 160,
+   "out_of_sample_terms": 160
+  },
+  "dist_growth": [
+   [
+    10,
+    0.87,
+    1.3202
+   ],
+   [
+    20,
+    0.6775,
+    1.1726
+   ],
+   [
+    40,
+    0.5513,
+    1.0588
+   ],
+   [
+    60,
+    0.5056,
+    1.023
+   ],
+   [
+    200,
+    0.4576,
+    1.0532
+   ]
+  ],
+  "test_control_corners_found": {
+   "period": 1,
+   "in_sample_misses": 0,
+   "out_of_sample_misses": 0,
+   "out_of_sample_terms": 160
+  },
+  "ok": true
+ }
+}

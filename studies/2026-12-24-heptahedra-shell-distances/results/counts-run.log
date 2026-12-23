@@ -1,0 +1,727 @@
+PROGRESS 0.002 dodecahedron n 0: pieces 60 corners 213 dist 6 angles 162 faces free/part/whole 240/0/180 exposed [np.int64(120), np.int64(360), np.int64(60)] t 0s
+PROGRESS 0.005 dodecahedron n 1: pieces 240 corners 934 dist 18 angles 648 faces free/part/whole 780/360/540 exposed [np.int64(600), np.int64(1440), np.int64(300)] t 0s
+PROGRESS 0.007 dodecahedron n 2: pieces 540 corners 2194 dist 34 angles 1596 faces free/part/whole 1800/1080/900 exposed [np.int64(1560), np.int64(3240), np.int64(780)] t 0s
+PROGRESS 0.010 dodecahedron n 3: pieces 960 corners 3994 dist 55 angles 2844 faces free/part/whole 3300/2160/1260 exposed [np.int64(3000), np.int64(5760), np.int64(1500)] t 0s
+PROGRESS 0.012 dodecahedron n 4: pieces 1500 corners 6334 dist 80 angles 4788 faces free/part/whole 5280/3600/1620 exposed [np.int64(4920), np.int64(9000), np.int64(2460)] t 0s
+PROGRESS 0.015 dodecahedron n 5: pieces 2160 corners 9214 dist 110 angles 7176 faces free/part/whole 7740/5400/1980 exposed [np.int64(7320), np.int64(12960), np.int64(3660)] t 0s
+PROGRESS 0.017 dodecahedron n 6: pieces 2940 corners 12634 dist 144 angles 9624 faces free/part/whole 10680/7560/2340 exposed [np.int64(10200), np.int64(17640), np.int64(5100)] t 0s
+PROGRESS 0.020 dodecahedron n 7: pieces 3840 corners 16594 dist 182 angles 12936 faces free/part/whole 14100/10080/2700 exposed [np.int64(13560), np.int64(23040), np.int64(6780)] t 0s
+PROGRESS 0.022 dodecahedron n 8: pieces 4860 corners 21094 dist 226 angles 16692 faces free/part/whole 18000/12960/3060 exposed [np.int64(17400), np.int64(29160), np.int64(8700)] t 0s
+PROGRESS 0.025 dodecahedron n 9: pieces 6000 corners 26134 dist 273 angles 20652 faces free/part/whole 22380/16200/3420 exposed [np.int64(21720), np.int64(36000), np.int64(10860)] t 1s
+PROGRESS 0.027 dodecahedron n 10: pieces 7260 corners 31714 dist 326 angles 25284 faces free/part/whole 27240/19800/3780 exposed [np.int64(26520), np.int64(43560), np.int64(13260)] t 1s
+PROGRESS 0.030 dodecahedron n 11: pieces 8640 corners 37834 dist 382 angles 30456 faces free/part/whole 32580/23760/4140 exposed [np.int64(31800), np.int64(51840), np.int64(15900)] t 1s
+PROGRESS 0.032 dodecahedron n 12: pieces 10140 corners 44494 dist 444 angles 35580 faces free/part/whole 38400/28080/4500 exposed [np.int64(37560), np.int64(60840), np.int64(18780)] t 1s
+PROGRESS 0.035 dodecahedron n 13: pieces 11760 corners 51694 dist 510 angles 41892 faces free/part/whole 44700/32760/4860 exposed [np.int64(43800), np.int64(70560), np.int64(21900)] t 2s
+PROGRESS 0.037 dodecahedron n 14: pieces 13500 corners 59434 dist 580 angles 48228 faces free/part/whole 51480/37800/5220 exposed [np.int64(50520), np.int64(81000), np.int64(25260)] t 2s
+PROGRESS 0.040 dodecahedron n 15: pieces 15360 corners 67714 dist 653 angles 54864 faces free/part/whole 58740/43200/5580 exposed [np.int64(57720), np.int64(92160), np.int64(28860)] t 2s
+PROGRESS 0.042 dodecahedron n 16: pieces 17340 corners 76534 dist 734 angles 61968 faces free/part/whole 66480/48960/5940 exposed [np.int64(65400), np.int64(104040), np.int64(32700)] t 3s
+PROGRESS 0.044 dodecahedron n 17: pieces 19440 corners 85894 dist 818 angles 70116 faces free/part/whole 74700/55080/6300 exposed [np.int64(73560), np.int64(116640), np.int64(36780)] t 3s
+PROGRESS 0.047 dodecahedron n 18: pieces 21660 corners 95794 dist 906 angles 78048 faces free/part/whole 83400/61560/6660 exposed [np.int64(82200), np.int64(129960), np.int64(41100)] t 4s
+PROGRESS 0.049 dodecahedron n 19: pieces 24000 corners 106234 dist 997 angles 86904 faces free/part/whole 92580/68400/7020 exposed [np.int64(91320), np.int64(144000), np.int64(45660)] t 4s
+PROGRESS 0.052 dodecahedron n 20: pieces 26460 corners 117214 dist 1094 angles 96096 faces free/part/whole 102240/75600/7380 exposed [np.int64(100920), np.int64(158760), np.int64(50460)] t 5s
+PROGRESS 0.054 dodecahedron n 21: pieces 29040 corners 128734 dist 1198 angles 105504 faces free/part/whole 112380/83160/7740 exposed [np.int64(111000), np.int64(174240), np.int64(55500)] t 6s
+PROGRESS 0.057 dodecahedron n 22: pieces 31740 corners 140794 dist 1304 angles 115596 faces free/part/whole 123000/91080/8100 exposed [np.int64(121560), np.int64(190440), np.int64(60780)] t 7s
+PROGRESS 0.059 dodecahedron n 23: pieces 34560 corners 153394 dist 1410 angles 126192 faces free/part/whole 134100/99360/8460 exposed [np.int64(132600), np.int64(207360), np.int64(66300)] t 8s
+PROGRESS 0.062 dodecahedron n 24: pieces 37500 corners 166534 dist 1529 angles 136644 faces free/part/whole 145680/108000/8820 exposed [np.int64(144120), np.int64(225000), np.int64(72060)] t 9s
+PROGRESS 0.064 dodecahedron n 25: pieces 40560 corners 180214 dist 1650 angles 148680 faces free/part/whole 157740/117000/9180 exposed [np.int64(156120), np.int64(243360), np.int64(78060)] t 11s
+PROGRESS 0.067 dodecahedron n 26: pieces 43740 corners 194434 dist 1772 angles 160296 faces free/part/whole 170280/126360/9540 exposed [np.int64(168600), np.int64(262440), np.int64(84300)] t 12s
+PROGRESS 0.069 dodecahedron n 27: pieces 47040 corners 209194 dist 1901 angles 172320 faces free/part/whole 183300/136080/9900 exposed [np.int64(181560), np.int64(282240), np.int64(90780)] t 13s
+PROGRESS 0.072 dodecahedron n 28: pieces 50460 corners 224494 dist 2036 angles 185400 faces free/part/whole 196800/146160/10260 exposed [np.int64(195000), np.int64(302760), np.int64(97500)] t 15s
+PROGRESS 0.074 dodecahedron n 29: pieces 54000 corners 240334 dist 2170 angles 199020 faces free/part/whole 210780/156600/10620 exposed [np.int64(208920), np.int64(324000), np.int64(104460)] t 16s
+PROGRESS 0.077 dodecahedron n 30: pieces 57660 corners 256714 dist 2316 angles 211728 faces free/part/whole 225240/167400/10980 exposed [np.int64(223320), np.int64(345960), np.int64(111660)] t 18s
+PROGRESS 0.079 dodecahedron n 31: pieces 61440 corners 273634 dist 2460 angles 226104 faces free/part/whole 240180/178560/11340 exposed [np.int64(238200), np.int64(368640), np.int64(119100)] t 20s
+PROGRESS 0.081 dodecahedron n 32: pieces 65340 corners 291094 dist 2613 angles 240912 faces free/part/whole 255600/190080/11700 exposed [np.int64(253560), np.int64(392040), np.int64(126780)] t 22s
+PROGRESS 0.084 dodecahedron n 33: pieces 69360 corners 309094 dist 2770 angles 256104 faces free/part/whole 271500/201960/12060 exposed [np.int64(269400), np.int64(416160), np.int64(134700)] t 25s
+PROGRESS 0.086 dodecahedron n 34: pieces 73500 corners 327634 dist 2927 angles 271440 faces free/part/whole 287880/214200/12420 exposed [np.int64(285720), np.int64(441000), np.int64(142860)] t 28s
+PROGRESS 0.089 dodecahedron n 35: pieces 77760 corners 346714 dist 3087 angles 287820 faces free/part/whole 304740/226800/12780 exposed [np.int64(302520), np.int64(466560), np.int64(151260)] t 30s
+PROGRESS 0.091 dodecahedron n 36: pieces 82140 corners 366334 dist 3264 angles 303588 faces free/part/whole 322080/239760/13140 exposed [np.int64(319800), np.int64(492840), np.int64(159900)] t 33s
+PROGRESS 0.094 dodecahedron n 37: pieces 86640 corners 386494 dist 3438 angles 320700 faces free/part/whole 339900/253080/13500 exposed [np.int64(337560), np.int64(519840), np.int64(168780)] t 36s
+PROGRESS 0.096 dodecahedron n 38: pieces 91260 corners 407194 dist 3614 angles 337884 faces free/part/whole 358200/266760/13860 exposed [np.int64(355800), np.int64(547560), np.int64(177900)] t 39s
+PROGRESS 0.099 dodecahedron n 39: pieces 96000 corners 428434 dist 3791 angles 355524 faces free/part/whole 376980/280800/14220 exposed [np.int64(374520), np.int64(576000), np.int64(187260)] t 42s
+PROGRESS 0.101 dodecahedron n 40: pieces 100860 corners 450214 dist 3986 angles 373680 faces free/part/whole 396240/295200/14580 exposed [np.int64(393720), np.int64(605160), np.int64(196860)] t 44s
+PROGRESS 0.104 dodecahedron n 41: pieces 105840 corners 472534 dist 4173 angles 392916 faces free/part/whole 415980/309960/14940 exposed [np.int64(413400), np.int64(635040), np.int64(206700)] t 46s
+PROGRESS 0.106 dodecahedron n 42: pieces 110940 corners 495394 dist 4374 angles 411252 faces free/part/whole 436200/325080/15300 exposed [np.int64(433560), np.int64(665640), np.int64(216780)] t 48s
+PROGRESS 0.109 dodecahedron n 43: pieces 116160 corners 518794 dist 4575 angles 431736 faces free/part/whole 456900/340560/15660 exposed [np.int64(454200), np.int64(696960), np.int64(227100)] t 50s
+PROGRESS 0.111 dodecahedron n 44: pieces 121500 corners 542734 dist 4775 angles 451224 faces free/part/whole 478080/356400/16020 exposed [np.int64(475320), np.int64(729000), np.int64(237660)] t 52s
+PROGRESS 0.114 dodecahedron n 45: pieces 126960 corners 567214 dist 4990 angles 471708 faces free/part/whole 499740/372600/16380 exposed [np.int64(496920), np.int64(761760), np.int64(248460)] t 55s
+PROGRESS 0.116 dodecahedron n 46: pieces 132540 corners 592234 dist 5204 angles 492420 faces free/part/whole 521880/389160/16740 exposed [np.int64(519000), np.int64(795240), np.int64(259500)] t 57s
+PROGRESS 0.119 dodecahedron n 47: pieces 138240 corners 617794 dist 5408 angles 514344 faces free/part/whole 544500/406080/17100 exposed [np.int64(541560), np.int64(829440), np.int64(270780)] t 60s
+PROGRESS 0.121 dodecahedron n 48: pieces 144060 corners 643894 dist 5643 angles 535056 faces free/part/whole 567600/423360/17460 exposed [np.int64(564600), np.int64(864360), np.int64(282300)] t 63s
+PROGRESS 0.123 dodecahedron n 49: pieces 150000 corners 670534 dist 5871 angles 558084 faces free/part/whole 591180/441000/17820 exposed [np.int64(588120), np.int64(900000), np.int64(294060)] t 66s
+PROGRESS 0.126 dodecahedron n 50: pieces 156060 corners 697714 dist 6105 angles 581412 faces free/part/whole 615240/459000/18180 exposed [np.int64(612120), np.int64(936360), np.int64(306060)] t 69s
+PROGRESS 0.128 dodecahedron n 51: pieces 162240 corners 725434 dist 6342 angles 603936 faces free/part/whole 639780/477360/18540 exposed [np.int64(636600), np.int64(973440), np.int64(318300)] t 71s
+PROGRESS 0.131 dodecahedron n 52: pieces 168540 corners 753694 dist 6584 angles 627396 faces free/part/whole 664800/496080/18900 exposed [np.int64(661560), np.int64(1011240), np.int64(330780)] t 75s
+PROGRESS 0.133 dodecahedron n 53: pieces 174960 corners 782494 dist 6826 angles 652800 faces free/part/whole 690300/515160/19260 exposed [np.int64(687000), np.int64(1049760), np.int64(343500)] t 78s
+PROGRESS 0.136 dodecahedron n 54: pieces 181500 corners 811834 dist 7079 angles 676080 faces free/part/whole 716280/534600/19620 exposed [np.int64(712920), np.int64(1089000), np.int64(356460)] t 85s
+PROGRESS 0.138 dodecahedron n 55: pieces 188160 corners 841714 dist 7329 angles 701868 faces free/part/whole 742740/554400/19980 exposed [np.int64(739320), np.int64(1128960), np.int64(369660)] t 92s
+PROGRESS 0.141 dodecahedron n 56: pieces 194940 corners 872134 dist 7593 angles 727080 faces free/part/whole 769680/574560/20340 exposed [np.int64(766200), np.int64(1169640), np.int64(383100)] t 100s
+PROGRESS 0.143 dodecahedron n 57: pieces 201840 corners 903094 dist 7858 angles 753036 faces free/part/whole 797100/595080/20700 exposed [np.int64(793560), np.int64(1211040), np.int64(396780)] t 108s
+PROGRESS 0.146 dodecahedron n 58: pieces 208860 corners 934594 dist 8126 angles 778980 faces free/part/whole 825000/615960/21060 exposed [np.int64(821400), np.int64(1253160), np.int64(410700)] t 116s
+PROGRESS 0.148 dodecahedron n 59: pieces 216000 corners 966634 dist 8377 angles 806028 faces free/part/whole 853380/637200/21420 exposed [np.int64(849720), np.int64(1296000), np.int64(424860)] t 124s
+PROGRESS 0.151 dodecahedron n 60: pieces 223260 corners 999214 dist 8676 angles 832776 faces free/part/whole 882240/658800/21780 exposed [np.int64(878520), np.int64(1339560), np.int64(439260)] t 132s
+PROGRESS 0.153 dodecahedron n 61: pieces 230640 corners 1032334 dist 8958 angles 861372 faces free/part/whole 911580/680760/22140 exposed [np.int64(907800), np.int64(1383840), np.int64(453900)] t 138s
+PROGRESS 0.156 dodecahedron n 62: pieces 238140 corners 1065994 dist 9236 angles 889344 faces free/part/whole 941400/703080/22500 exposed [np.int64(937560), np.int64(1428840), np.int64(468780)] t 143s
+PROGRESS 0.158 dodecahedron n 63: pieces 245760 corners 1100194 dist 9529 angles 917880 faces free/part/whole 971700/725760/22860 exposed [np.int64(967800), np.int64(1474560), np.int64(483900)] t 148s
+PROGRESS 0.160 dodecahedron n 64: pieces 253500 corners 1134934 dist 9828 angles 947196 faces free/part/whole 1002480/748800/23220 exposed [np.int64(998520), np.int64(1521000), np.int64(499260)] t 153s
+PROGRESS 0.163 dodecahedron n 65: pieces 261360 corners 1170214 dist 10127 angles 977184 faces free/part/whole 1033740/772200/23580 exposed [np.int64(1029720), np.int64(1568160), np.int64(514860)] t 158s
+PROGRESS 0.165 dodecahedron n 66: pieces 269340 corners 1206034 dist 10434 angles 1005636 faces free/part/whole 1065480/795960/23940 exposed [np.int64(1061400), np.int64(1616040), np.int64(530700)] t 163s
+PROGRESS 0.168 dodecahedron n 67: pieces 277440 corners 1242394 dist 10742 angles 1037448 faces free/part/whole 1097700/820080/24300 exposed [np.int64(1093560), np.int64(1664640), np.int64(546780)] t 169s
+PROGRESS 0.170 dodecahedron n 68: pieces 285660 corners 1279294 dist 11055 angles 1068540 faces free/part/whole 1130400/844560/24660 exposed [np.int64(1126200), np.int64(1713960), np.int64(563100)] t 175s
+PROGRESS 0.173 dodecahedron n 69: pieces 294000 corners 1316734 dist 11369 angles 1099800 faces free/part/whole 1163580/869400/25020 exposed [np.int64(1159320), np.int64(1764000), np.int64(579660)] t 182s
+PROGRESS 0.175 dodecahedron n 70: pieces 302460 corners 1354714 dist 11696 angles 1130412 faces free/part/whole 1197240/894600/25380 exposed [np.int64(1192920), np.int64(1814760), np.int64(596460)] t 195s
+PROGRESS 0.178 dodecahedron n 71: pieces 311040 corners 1393234 dist 12001 angles 1163568 faces free/part/whole 1231380/920160/25740 exposed [np.int64(1227000), np.int64(1866240), np.int64(613500)] t 209s
+PROGRESS 0.180 dodecahedron n 72: pieces 319740 corners 1432294 dist 12354 angles 1195056 faces free/part/whole 1266000/946080/26100 exposed [np.int64(1261560), np.int64(1918440), np.int64(630780)] t 222s
+PROGRESS 0.183 dodecahedron n 73: pieces 328560 corners 1471894 dist 12690 angles 1229832 faces free/part/whole 1301100/972360/26460 exposed [np.int64(1296600), np.int64(1971360), np.int64(648300)] t 237s
+PROGRESS 0.185 dodecahedron n 74: pieces 337500 corners 1512034 dist 13026 angles 1263864 faces free/part/whole 1336680/999000/26820 exposed [np.int64(1332120), np.int64(2025000), np.int64(666060)] t 252s
+PROGRESS 0.188 dodecahedron n 75: pieces 346560 corners 1552714 dist 13374 angles 1297440 faces free/part/whole 1372740/1026000/27180 exposed [np.int64(1368120), np.int64(2079360), np.int64(684060)] t 262s
+PROGRESS 0.190 dodecahedron n 76: pieces 355740 corners 1593934 dist 13721 angles 1331088 faces free/part/whole 1409280/1053360/27540 exposed [np.int64(1404600), np.int64(2134440), np.int64(702300)] t 270s
+PROGRESS 0.193 dodecahedron n 77: pieces 365040 corners 1635694 dist 14074 angles 1367508 faces free/part/whole 1446300/1081080/27900 exposed [np.int64(1441560), np.int64(2190240), np.int64(720780)] t 278s
+PROGRESS 0.195 dodecahedron n 78: pieces 374460 corners 1677994 dist 14436 angles 1401960 faces free/part/whole 1483800/1109160/28260 exposed [np.int64(1479000), np.int64(2246760), np.int64(739500)] t 294s
+PROGRESS 0.198 dodecahedron n 79: pieces 384000 corners 1720834 dist 14786 angles 1437924 faces free/part/whole 1521780/1137600/28620 exposed [np.int64(1516920), np.int64(2304000), np.int64(758460)] t 305s
+PROGRESS 0.200 dodecahedron n 80: pieces 393660 corners 1764214 dist 15161 angles 1474116 faces free/part/whole 1560240/1166400/28980 exposed [np.int64(1555320), np.int64(2361960), np.int64(777660)] t 315s
+dodecahedron {'angles_equal_21dec': True, 'unit_triangle_multiplicity_le_2': True, 'python_recount_equal': True, 'nbf': 5, 'control_build_only_differs': True, 'control_removed_window_changes_surface': True, 'ok': True}
+ corners [213, 934, 2194, 3994, 6334, 9214, 12634, 16594, 21094, 26134, 31714, 37834, 44494]
+ dist [6, 18, 34, 55, 80, 110, 144, 182, 226, 273, 326, 382, 444]
+ free/part/whole [(240, 0, 180), (780, 360, 540), (1800, 1080, 900), (3300, 2160, 1260), (5280, 3600, 1620), (7740, 5400, 1980)]
+PROGRESS 0.202 icosahedron n 0: pieces 20 corners 73 dist 3 angles 50 faces free/part/whole 80/0/60 exposed [np.int64(60), np.int64(120)] t 315s
+PROGRESS 0.204 icosahedron n 1: pieces 80 corners 314 dist 8 angles 160 faces free/part/whole 260/120/180 exposed [np.int64(300), np.int64(480)] t 315s
+PROGRESS 0.206 icosahedron n 2: pieces 180 corners 734 dist 14 angles 380 faces free/part/whole 600/360/300 exposed [np.int64(780), np.int64(1080)] t 315s
+PROGRESS 0.208 icosahedron n 3: pieces 320 corners 1334 dist 20 angles 680 faces free/part/whole 1100/720/420 exposed [np.int64(1500), np.int64(1920)] t 315s
+PROGRESS 0.210 icosahedron n 4: pieces 500 corners 2114 dist 29 angles 1140 faces free/part/whole 1760/1200/540 exposed [np.int64(2460), np.int64(3000)] t 315s
+PROGRESS 0.212 icosahedron n 5: pieces 720 corners 3074 dist 40 angles 1700 faces free/part/whole 2580/1800/660 exposed [np.int64(3660), np.int64(4320)] t 315s
+PROGRESS 0.214 icosahedron n 6: pieces 980 corners 4214 dist 47 angles 2280 faces free/part/whole 3560/2520/780 exposed [np.int64(5100), np.int64(5880)] t 315s
+PROGRESS 0.216 icosahedron n 7: pieces 1280 corners 5534 dist 60 angles 3100 faces free/part/whole 4700/3360/900 exposed [np.int64(6780), np.int64(7680)] t 315s
+PROGRESS 0.218 icosahedron n 8: pieces 1620 corners 7034 dist 77 angles 3980 faces free/part/whole 6000/4320/1020 exposed [np.int64(8700), np.int64(9720)] t 315s
+PROGRESS 0.220 icosahedron n 9: pieces 2000 corners 8714 dist 85 angles 4900 faces free/part/whole 7460/5400/1140 exposed [np.int64(10860), np.int64(12000)] t 315s
+PROGRESS 0.222 icosahedron n 10: pieces 2420 corners 10574 dist 102 angles 6020 faces free/part/whole 9080/6600/1260 exposed [np.int64(13260), np.int64(14520)] t 315s
+PROGRESS 0.224 icosahedron n 11: pieces 2880 corners 12614 dist 126 angles 7220 faces free/part/whole 10860/7920/1380 exposed [np.int64(15900), np.int64(17280)] t 315s
+PROGRESS 0.226 icosahedron n 12: pieces 3380 corners 14834 dist 131 angles 8440 faces free/part/whole 12800/9360/1500 exposed [np.int64(18780), np.int64(20280)] t 315s
+PROGRESS 0.228 icosahedron n 13: pieces 3920 corners 17234 dist 151 angles 9940 faces free/part/whole 14900/10920/1620 exposed [np.int64(21900), np.int64(23520)] t 315s
+PROGRESS 0.230 icosahedron n 14: pieces 4500 corners 19814 dist 184 angles 11480 faces free/part/whole 17160/12600/1740 exposed [np.int64(25260), np.int64(27000)] t 315s
+PROGRESS 0.232 icosahedron n 15: pieces 5120 corners 22574 dist 189 angles 13060 faces free/part/whole 19580/14400/1860 exposed [np.int64(28860), np.int64(30720)] t 315s
+PROGRESS 0.234 icosahedron n 16: pieces 5780 corners 25514 dist 212 angles 14740 faces free/part/whole 22160/16320/1980 exposed [np.int64(32700), np.int64(34680)] t 315s
+PROGRESS 0.236 icosahedron n 17: pieces 6480 corners 28634 dist 254 angles 16660 faces free/part/whole 24900/18360/2100 exposed [np.int64(36780), np.int64(38880)] t 316s
+PROGRESS 0.238 icosahedron n 18: pieces 7220 corners 31934 dist 254 angles 18480 faces free/part/whole 27800/20520/2220 exposed [np.int64(41100), np.int64(43320)] t 316s
+PROGRESS 0.240 icosahedron n 19: pieces 8000 corners 35414 dist 283 angles 20660 faces free/part/whole 30860/22800/2340 exposed [np.int64(45660), np.int64(48000)] t 316s
+PROGRESS 0.242 icosahedron n 20: pieces 8820 corners 39074 dist 333 angles 22860 faces free/part/whole 34080/25200/2460 exposed [np.int64(50460), np.int64(52920)] t 316s
+PROGRESS 0.244 icosahedron n 21: pieces 9680 corners 42914 dist 328 angles 25040 faces free/part/whole 37460/27720/2580 exposed [np.int64(55500), np.int64(58080)] t 316s
+PROGRESS 0.246 icosahedron n 22: pieces 10580 corners 46934 dist 360 angles 27480 faces free/part/whole 41000/30360/2700 exposed [np.int64(60780), np.int64(63480)] t 316s
+PROGRESS 0.248 icosahedron n 23: pieces 11520 corners 51134 dist 423 angles 30020 faces free/part/whole 44700/33120/2820 exposed [np.int64(66300), np.int64(69120)] t 316s
+PROGRESS 0.250 icosahedron n 24: pieces 12500 corners 55514 dist 415 angles 32460 faces free/part/whole 48560/36000/2940 exposed [np.int64(72060), np.int64(75000)] t 316s
+PROGRESS 0.251 icosahedron n 25: pieces 13520 corners 60074 dist 449 angles 35340 faces free/part/whole 52580/39000/3060 exposed [np.int64(78060), np.int64(81120)] t 317s
+PROGRESS 0.253 icosahedron n 26: pieces 14580 corners 64814 dist 522 angles 38060 faces free/part/whole 56760/42120/3180 exposed [np.int64(84300), np.int64(87480)] t 317s
+PROGRESS 0.255 icosahedron n 27: pieces 15680 corners 69734 dist 507 angles 40920 faces free/part/whole 61100/45360/3300 exposed [np.int64(90780), np.int64(94080)] t 317s
+PROGRESS 0.257 icosahedron n 28: pieces 16820 corners 74834 dist 544 angles 44020 faces free/part/whole 65600/48720/3420 exposed [np.int64(97500), np.int64(100920)] t 317s
+PROGRESS 0.259 icosahedron n 29: pieces 18000 corners 80114 dist 634 angles 47280 faces free/part/whole 70260/52200/3540 exposed [np.int64(104460), np.int64(108000)] t 318s
+PROGRESS 0.261 icosahedron n 30: pieces 19220 corners 85574 dist 610 angles 50300 faces free/part/whole 75080/55800/3660 exposed [np.int64(111660), np.int64(115320)] t 318s
+PROGRESS 0.263 icosahedron n 31: pieces 20480 corners 91214 dist 651 angles 53720 faces free/part/whole 80060/59520/3780 exposed [np.int64(119100), np.int64(122880)] t 318s
+PROGRESS 0.265 icosahedron n 32: pieces 21780 corners 97034 dist 752 angles 57240 faces free/part/whole 85200/63360/3900 exposed [np.int64(126780), np.int64(130680)] t 318s
+PROGRESS 0.267 icosahedron n 33: pieces 23120 corners 103034 dist 720 angles 60760 faces free/part/whole 90500/67320/4020 exposed [np.int64(134700), np.int64(138720)] t 319s
+PROGRESS 0.269 icosahedron n 34: pieces 24500 corners 109214 dist 765 angles 64520 faces free/part/whole 95960/71400/4140 exposed [np.int64(142860), np.int64(147000)] t 319s
+PROGRESS 0.271 icosahedron n 35: pieces 25920 corners 115574 dist 882 angles 68480 faces free/part/whole 101580/75600/4260 exposed [np.int64(151260), np.int64(155520)] t 320s
+PROGRESS 0.273 icosahedron n 36: pieces 27380 corners 122114 dist 839 angles 72080 faces free/part/whole 107360/79920/4380 exposed [np.int64(159900), np.int64(164280)] t 320s
+PROGRESS 0.275 icosahedron n 37: pieces 28880 corners 128834 dist 888 angles 76180 faces free/part/whole 113300/84360/4500 exposed [np.int64(168780), np.int64(173280)] t 320s
+PROGRESS 0.277 icosahedron n 38: pieces 30420 corners 135734 dist 1019 angles 80360 faces free/part/whole 119400/88920/4620 exposed [np.int64(177900), np.int64(182520)] t 321s
+PROGRESS 0.279 icosahedron n 39: pieces 32000 corners 142814 dist 968 angles 84520 faces free/part/whole 125660/93600/4740 exposed [np.int64(187260), np.int64(192000)] t 321s
+PROGRESS 0.281 icosahedron n 40: pieces 33620 corners 150074 dist 1023 angles 88940 faces free/part/whole 132080/98400/4860 exposed [np.int64(196860), np.int64(201720)] t 322s
+PROGRESS 0.283 icosahedron n 41: pieces 35280 corners 157514 dist 1171 angles 93360 faces free/part/whole 138660/103320/4980 exposed [np.int64(206700), np.int64(211680)] t 322s
+PROGRESS 0.285 icosahedron n 42: pieces 36980 corners 165134 dist 1103 angles 97660 faces free/part/whole 145400/108360/5100 exposed [np.int64(216780), np.int64(221880)] t 323s
+PROGRESS 0.287 icosahedron n 43: pieces 38720 corners 172934 dist 1163 angles 102600 faces free/part/whole 152300/113520/5220 exposed [np.int64(227100), np.int64(232320)] t 324s
+PROGRESS 0.289 icosahedron n 44: pieces 40500 corners 180914 dist 1332 angles 107260 faces free/part/whole 159360/118800/5340 exposed [np.int64(237660), np.int64(243000)] t 324s
+PROGRESS 0.291 icosahedron n 45: pieces 42320 corners 189074 dist 1252 angles 112080 faces free/part/whole 166580/124200/5460 exposed [np.int64(248460), np.int64(253920)] t 325s
+PROGRESS 0.293 icosahedron n 46: pieces 44180 corners 197414 dist 1309 angles 116940 faces free/part/whole 173960/129720/5580 exposed [np.int64(259500), np.int64(265080)] t 325s
+PROGRESS 0.295 icosahedron n 47: pieces 46080 corners 205934 dist 1495 angles 122260 faces free/part/whole 181500/135360/5700 exposed [np.int64(270780), np.int64(276480)] t 326s
+PROGRESS 0.297 icosahedron n 48: pieces 48020 corners 214634 dist 1403 angles 127140 faces free/part/whole 189200/141120/5820 exposed [np.int64(282300), np.int64(288120)] t 327s
+PROGRESS 0.299 icosahedron n 49: pieces 50000 corners 223514 dist 1468 angles 132740 faces free/part/whole 197060/147000/5940 exposed [np.int64(294060), np.int64(300000)] t 328s
+PROGRESS 0.301 icosahedron n 50: pieces 52020 corners 232574 dist 1677 angles 138240 faces free/part/whole 205080/153000/6060 exposed [np.int64(306060), np.int64(312120)] t 330s
+PROGRESS 0.303 icosahedron n 51: pieces 54080 corners 241814 dist 1569 angles 143500 faces free/part/whole 213260/159120/6180 exposed [np.int64(318300), np.int64(324480)] t 332s
+PROGRESS 0.305 icosahedron n 52: pieces 56180 corners 251234 dist 1630 angles 149240 faces free/part/whole 221600/165360/6300 exposed [np.int64(330780), np.int64(337080)] t 334s
+PROGRESS 0.307 icosahedron n 53: pieces 58320 corners 260834 dist 1860 angles 155240 faces free/part/whole 230100/171720/6420 exposed [np.int64(343500), np.int64(349920)] t 336s
+PROGRESS 0.309 icosahedron n 54: pieces 60500 corners 270614 dist 1740 angles 160780 faces free/part/whole 238760/178200/6540 exposed [np.int64(356460), np.int64(363000)] t 339s
+PROGRESS 0.311 icosahedron n 55: pieces 62720 corners 280574 dist 1808 angles 167080 faces free/part/whole 247580/184800/6660 exposed [np.int64(369660), np.int64(376320)] t 341s
+PROGRESS 0.313 icosahedron n 56: pieces 64980 corners 290714 dist 2059 angles 172980 faces free/part/whole 256560/191520/6780 exposed [np.int64(383100), np.int64(389880)] t 343s
+PROGRESS 0.315 icosahedron n 57: pieces 67280 corners 301034 dist 1922 angles 179060 faces free/part/whole 265700/198360/6900 exposed [np.int64(396780), np.int64(403680)] t 346s
+PROGRESS 0.317 icosahedron n 58: pieces 69620 corners 311534 dist 1991 angles 185240 faces free/part/whole 275000/205320/7020 exposed [np.int64(410700), np.int64(417720)] t 349s
+PROGRESS 0.319 icosahedron n 59: pieces 72000 corners 322214 dist 2269 angles 191780 faces free/part/whole 284460/212400/7140 exposed [np.int64(424860), np.int64(432000)] t 352s
+PROGRESS 0.321 icosahedron n 60: pieces 74420 corners 333074 dist 2110 angles 197940 faces free/part/whole 294080/219600/7260 exposed [np.int64(439260), np.int64(446520)] t 355s
+PROGRESS 0.323 icosahedron n 61: pieces 76880 corners 344114 dist 2185 angles 204720 faces free/part/whole 303860/226920/7380 exposed [np.int64(453900), np.int64(461280)] t 358s
+PROGRESS 0.325 icosahedron n 62: pieces 79380 corners 355334 dist 2481 angles 211540 faces free/part/whole 313800/234360/7500 exposed [np.int64(468780), np.int64(476280)] t 360s
+PROGRESS 0.327 icosahedron n 63: pieces 81920 corners 366734 dist 2302 angles 218320 faces free/part/whole 323900/241920/7620 exposed [np.int64(483900), np.int64(491520)] t 363s
+PROGRESS 0.329 icosahedron n 64: pieces 84500 corners 378314 dist 2386 angles 225380 faces free/part/whole 334160/249600/7740 exposed [np.int64(499260), np.int64(507000)] t 366s
+PROGRESS 0.331 icosahedron n 65: pieces 87120 corners 390074 dist 2710 angles 232480 faces free/part/whole 344580/257400/7860 exposed [np.int64(514860), np.int64(522720)] t 370s
+PROGRESS 0.333 icosahedron n 66: pieces 89780 corners 402014 dist 2512 angles 239100 faces free/part/whole 355160/265320/7980 exposed [np.int64(530700), np.int64(538680)] t 373s
+PROGRESS 0.335 icosahedron n 67: pieces 92480 corners 414134 dist 2594 angles 246800 faces free/part/whole 365900/273360/8100 exposed [np.int64(546780), np.int64(554880)] t 376s
+PROGRESS 0.337 icosahedron n 68: pieces 95220 corners 426434 dist 2943 angles 254280 faces free/part/whole 376800/281520/8220 exposed [np.int64(563100), np.int64(571320)] t 379s
+PROGRESS 0.339 icosahedron n 69: pieces 98000 corners 438914 dist 2726 angles 261600 faces free/part/whole 387860/289800/8340 exposed [np.int64(579660), np.int64(588000)] t 382s
+PROGRESS 0.341 icosahedron n 70: pieces 100820 corners 451574 dist 2808 angles 269100 faces free/part/whole 399080/298200/8460 exposed [np.int64(596460), np.int64(604920)] t 385s
+PROGRESS 0.343 icosahedron n 71: pieces 103680 corners 464414 dist 3188 angles 276820 faces free/part/whole 410460/306720/8580 exposed [np.int64(613500), np.int64(622080)] t 389s
+PROGRESS 0.345 icosahedron n 72: pieces 106580 corners 477434 dist 2942 angles 284100 faces free/part/whole 422000/315360/8700 exposed [np.int64(630780), np.int64(639480)] t 393s
+PROGRESS 0.347 icosahedron n 73: pieces 109520 corners 490634 dist 3029 angles 292500 faces free/part/whole 433700/324120/8820 exposed [np.int64(648300), np.int64(657120)] t 397s
+PROGRESS 0.349 icosahedron n 74: pieces 112500 corners 504014 dist 3438 angles 300640 faces free/part/whole 445560/333000/8940 exposed [np.int64(666060), np.int64(675000)] t 402s
+PROGRESS 0.350 icosahedron n 75: pieces 115520 corners 517574 dist 3174 angles 308660 faces free/part/whole 457580/342000/9060 exposed [np.int64(684060), np.int64(693120)] t 407s
+PROGRESS 0.352 icosahedron n 76: pieces 118580 corners 531314 dist 3269 angles 316700 faces free/part/whole 469760/351120/9180 exposed [np.int64(702300), np.int64(711480)] t 412s
+PROGRESS 0.354 icosahedron n 77: pieces 121680 corners 545234 dist 3704 angles 325400 faces free/part/whole 482100/360360/9300 exposed [np.int64(720780), np.int64(730080)] t 417s
+PROGRESS 0.356 icosahedron n 78: pieces 124820 corners 559334 dist 3409 angles 333420 faces free/part/whole 494600/369720/9420 exposed [np.int64(739500), np.int64(748920)] t 422s
+PROGRESS 0.358 icosahedron n 79: pieces 128000 corners 573614 dist 3510 angles 342160 faces free/part/whole 507260/379200/9540 exposed [np.int64(758460), np.int64(768000)] t 428s
+PROGRESS 0.360 icosahedron n 80: pieces 131220 corners 588074 dist 3977 angles 350960 faces free/part/whole 520080/388800/9660 exposed [np.int64(777660), np.int64(787320)] t 433s
+PROGRESS 0.362 icosahedron n 81: pieces 134480 corners 602714 dist 3657 angles 359400 faces free/part/whole 533060/398520/9780 exposed [np.int64(797100), np.int64(806880)] t 436s
+PROGRESS 0.364 icosahedron n 82: pieces 137780 corners 617534 dist 3757 angles 368440 faces free/part/whole 546200/408360/9900 exposed [np.int64(816780), np.int64(826680)] t 439s
+PROGRESS 0.366 icosahedron n 83: pieces 141120 corners 632534 dist 4255 angles 377680 faces free/part/whole 559500/418320/10020 exposed [np.int64(836700), np.int64(846720)] t 443s
+PROGRESS 0.368 icosahedron n 84: pieces 144500 corners 647714 dist 3916 angles 386280 faces free/part/whole 572960/428400/10140 exposed [np.int64(856860), np.int64(867000)] t 446s
+PROGRESS 0.370 icosahedron n 85: pieces 147920 corners 663074 dist 4020 angles 396060 faces free/part/whole 586580/438600/10260 exposed [np.int64(877260), np.int64(887520)] t 449s
+PROGRESS 0.372 icosahedron n 86: pieces 151380 corners 678614 dist 4543 angles 404980 faces free/part/whole 600360/448920/10380 exposed [np.int64(897900), np.int64(908280)] t 453s
+PROGRESS 0.374 icosahedron n 87: pieces 154880 corners 694334 dist 4178 angles 414320 faces free/part/whole 614300/459360/10500 exposed [np.int64(918780), np.int64(929280)] t 457s
+PROGRESS 0.376 icosahedron n 88: pieces 158420 corners 710234 dist 4281 angles 424020 faces free/part/whole 628400/469920/10620 exposed [np.int64(939900), np.int64(950520)] t 460s
+PROGRESS 0.378 icosahedron n 89: pieces 162000 corners 726314 dist 4840 angles 434040 faces free/part/whole 642660/480600/10740 exposed [np.int64(961260), np.int64(972000)] t 464s
+PROGRESS 0.380 icosahedron n 90: pieces 165620 corners 742574 dist 4448 angles 443300 faces free/part/whole 657080/491400/10860 exposed [np.int64(982860), np.int64(993720)] t 468s
+PROGRESS 0.382 icosahedron n 91: pieces 169280 corners 759014 dist 4559 angles 453360 faces free/part/whole 671660/502320/10980 exposed [np.int64(1004700), np.int64(1015680)] t 471s
+PROGRESS 0.384 icosahedron n 92: pieces 172980 corners 775634 dist 5156 angles 463220 faces free/part/whole 686400/513360/11100 exposed [np.int64(1026780), np.int64(1037880)] t 475s
+PROGRESS 0.386 icosahedron n 93: pieces 176720 corners 792434 dist 4732 angles 473080 faces free/part/whole 701300/524520/11220 exposed [np.int64(1049100), np.int64(1060320)] t 479s
+PROGRESS 0.388 icosahedron n 94: pieces 180500 corners 809414 dist 4847 angles 483440 faces free/part/whole 716360/535800/11340 exposed [np.int64(1071660), np.int64(1083000)] t 483s
+PROGRESS 0.390 icosahedron n 95: pieces 184320 corners 826574 dist 5480 angles 494200 faces free/part/whole 731580/547200/11460 exposed [np.int64(1094460), np.int64(1105920)] t 486s
+PROGRESS 0.392 icosahedron n 96: pieces 188180 corners 843914 dist 5018 angles 503760 faces free/part/whole 746960/558720/11580 exposed [np.int64(1117500), np.int64(1129080)] t 490s
+PROGRESS 0.394 icosahedron n 97: pieces 192080 corners 861434 dist 5131 angles 514860 faces free/part/whole 762500/570360/11700 exposed [np.int64(1140780), np.int64(1152480)] t 494s
+PROGRESS 0.396 icosahedron n 98: pieces 196020 corners 879134 dist 5799 angles 525640 faces free/part/whole 778200/582120/11820 exposed [np.int64(1164300), np.int64(1176120)] t 499s
+PROGRESS 0.398 icosahedron n 99: pieces 200000 corners 897014 dist 5314 angles 536220 faces free/part/whole 794060/594000/11940 exposed [np.int64(1188060), np.int64(1200000)] t 503s
+PROGRESS 0.400 icosahedron n 100: pieces 204020 corners 915074 dist 5431 angles 546900 faces free/part/whole 810080/606000/12060 exposed [np.int64(1212060), np.int64(1224120)] t 507s
+icosahedron {'angles_equal_21dec': True, 'unit_triangle_multiplicity_le_2': True, 'python_recount_equal': True, 'nbf': 5, 'control_build_only_differs': True, 'control_removed_window_changes_surface': True, 'ok': True}
+ corners [73, 314, 734, 1334, 2114, 3074, 4214, 5534, 7034, 8714, 10574, 12614, 14834]
+ dist [3, 8, 14, 20, 29, 40, 47, 60, 77, 85, 102, 126, 131]
+ free/part/whole [(80, 0, 60), (260, 120, 180), (600, 360, 300), (1100, 720, 420), (1760, 1200, 540), (2580, 1800, 660)]
+PROGRESS 0.402 cube n 0: pieces 24 corners 87 dist 6 angles 36 faces free/part/whole 96/0/72 exposed [np.int64(48), np.int64(144), np.int64(24)] t 507s
+PROGRESS 0.403 cube n 1: pieces 96 corners 376 dist 18 angles 96 faces free/part/whole 312/144/216 exposed [np.int64(240), np.int64(576), np.int64(120)] t 507s
+PROGRESS 0.405 cube n 2: pieces 216 corners 880 dist 30 angles 192 faces free/part/whole 720/432/360 exposed [np.int64(624), np.int64(1296), np.int64(312)] t 507s
+PROGRESS 0.407 cube n 3: pieces 384 corners 1600 dist 48 angles 300 faces free/part/whole 1320/864/504 exposed [np.int64(1200), np.int64(2304), np.int64(600)] t 507s
+PROGRESS 0.408 cube n 4: pieces 600 corners 2536 dist 69 angles 456 faces free/part/whole 2112/1440/648 exposed [np.int64(1968), np.int64(3600), np.int64(984)] t 507s
+PROGRESS 0.410 cube n 5: pieces 864 corners 3688 dist 90 angles 636 faces free/part/whole 3096/2160/792 exposed [np.int64(2928), np.int64(5184), np.int64(1464)] t 507s
+PROGRESS 0.412 cube n 6: pieces 1176 corners 5056 dist 114 angles 828 faces free/part/whole 4272/3024/936 exposed [np.int64(4080), np.int64(7056), np.int64(2040)] t 507s
+PROGRESS 0.413 cube n 7: pieces 1536 corners 6640 dist 141 angles 1080 faces free/part/whole 5640/4032/1080 exposed [np.int64(5424), np.int64(9216), np.int64(2712)] t 507s
+PROGRESS 0.415 cube n 8: pieces 1944 corners 8440 dist 167 angles 1356 faces free/part/whole 7200/5184/1224 exposed [np.int64(6960), np.int64(11664), np.int64(3480)] t 507s
+PROGRESS 0.417 cube n 9: pieces 2400 corners 10456 dist 216 angles 1620 faces free/part/whole 8952/6480/1368 exposed [np.int64(8688), np.int64(14400), np.int64(4344)] t 507s
+PROGRESS 0.418 cube n 10: pieces 2904 corners 12688 dist 251 angles 1944 faces free/part/whole 10896/7920/1512 exposed [np.int64(10608), np.int64(17424), np.int64(5304)] t 507s
+PROGRESS 0.420 cube n 11: pieces 3456 corners 15136 dist 269 angles 2316 faces free/part/whole 13032/9504/1656 exposed [np.int64(12720), np.int64(20736), np.int64(6360)] t 507s
+PROGRESS 0.421 cube n 12: pieces 4056 corners 17800 dist 339 angles 2700 faces free/part/whole 15360/11232/1800 exposed [np.int64(15024), np.int64(24336), np.int64(7512)] t 507s
+PROGRESS 0.423 cube n 13: pieces 4704 corners 20680 dist 381 angles 3096 faces free/part/whole 17880/13104/1944 exposed [np.int64(17520), np.int64(28224), np.int64(8760)] t 507s
+PROGRESS 0.425 cube n 14: pieces 5400 corners 23776 dist 420 angles 3588 faces free/part/whole 20592/15120/2088 exposed [np.int64(20208), np.int64(32400), np.int64(10104)] t 508s
+PROGRESS 0.426 cube n 15: pieces 6144 corners 27088 dist 458 angles 3972 faces free/part/whole 23496/17280/2232 exposed [np.int64(23088), np.int64(36864), np.int64(11544)] t 508s
+PROGRESS 0.428 cube n 16: pieces 6936 corners 30616 dist 549 angles 4476 faces free/part/whole 26592/19584/2376 exposed [np.int64(26160), np.int64(41616), np.int64(13080)] t 508s
+PROGRESS 0.430 cube n 17: pieces 7776 corners 34360 dist 570 angles 5076 faces free/part/whole 29880/22032/2520 exposed [np.int64(29424), np.int64(46656), np.int64(14712)] t 508s
+PROGRESS 0.431 cube n 18: pieces 8664 corners 38320 dist 663 angles 5568 faces free/part/whole 33360/24624/2664 exposed [np.int64(32880), np.int64(51984), np.int64(16440)] t 508s
+PROGRESS 0.433 cube n 19: pieces 9600 corners 42496 dist 707 angles 6180 faces free/part/whole 37032/27360/2808 exposed [np.int64(36528), np.int64(57600), np.int64(18264)] t 508s
+PROGRESS 0.435 cube n 20: pieces 10584 corners 46888 dist 758 angles 6816 faces free/part/whole 40896/30240/2952 exposed [np.int64(40368), np.int64(63504), np.int64(20184)] t 508s
+PROGRESS 0.436 cube n 21: pieces 11616 corners 51496 dist 861 angles 7440 faces free/part/whole 44952/33264/3096 exposed [np.int64(44400), np.int64(69696), np.int64(22200)] t 508s
+PROGRESS 0.438 cube n 22: pieces 12696 corners 56320 dist 935 angles 8124 faces free/part/whole 49200/36432/3240 exposed [np.int64(48624), np.int64(76176), np.int64(24312)] t 509s
+PROGRESS 0.440 cube n 23: pieces 13824 corners 61360 dist 910 angles 8844 faces free/part/whole 53640/39744/3384 exposed [np.int64(53040), np.int64(82944), np.int64(26520)] t 509s
+PROGRESS 0.441 cube n 24: pieces 15000 corners 66616 dist 1091 angles 9528 faces free/part/whole 58272/43200/3528 exposed [np.int64(57648), np.int64(90000), np.int64(28824)] t 509s
+PROGRESS 0.443 cube n 25: pieces 16224 corners 72088 dist 1178 angles 10272 faces free/part/whole 63096/46800/3672 exposed [np.int64(62448), np.int64(97344), np.int64(31224)] t 509s
+PROGRESS 0.445 cube n 26: pieces 17496 corners 77776 dist 1184 angles 11136 faces free/part/whole 68112/50544/3816 exposed [np.int64(67440), np.int64(104976), np.int64(33720)] t 510s
+PROGRESS 0.446 cube n 27: pieces 18816 corners 83680 dist 1273 angles 11928 faces free/part/whole 73320/54432/3960 exposed [np.int64(72624), np.int64(112896), np.int64(36312)] t 510s
+PROGRESS 0.448 cube n 28: pieces 20184 corners 89800 dist 1446 angles 12756 faces free/part/whole 78720/58464/4104 exposed [np.int64(78000), np.int64(121104), np.int64(39000)] t 510s
+PROGRESS 0.450 cube n 29: pieces 21600 corners 96136 dist 1470 angles 13656 faces free/part/whole 84312/62640/4248 exposed [np.int64(83568), np.int64(129600), np.int64(41784)] t 510s
+PROGRESS 0.451 cube n 30: pieces 23064 corners 102688 dist 1622 angles 14496 faces free/part/whole 90096/66960/4392 exposed [np.int64(89328), np.int64(138384), np.int64(44664)] t 511s
+PROGRESS 0.453 cube n 31: pieces 24576 corners 109456 dist 1604 angles 15468 faces free/part/whole 96072/71424/4536 exposed [np.int64(95280), np.int64(147456), np.int64(47640)] t 511s
+PROGRESS 0.455 cube n 32: pieces 26136 corners 116440 dist 1733 angles 16512 faces free/part/whole 102240/76032/4680 exposed [np.int64(101424), np.int64(156816), np.int64(50712)] t 512s
+PROGRESS 0.456 cube n 33: pieces 27744 corners 123640 dist 1927 angles 17448 faces free/part/whole 108600/80784/4824 exposed [np.int64(107760), np.int64(166464), np.int64(53880)] t 512s
+PROGRESS 0.458 cube n 34: pieces 29400 corners 131056 dist 2000 angles 18504 faces free/part/whole 115152/85680/4968 exposed [np.int64(114288), np.int64(176400), np.int64(57144)] t 512s
+PROGRESS 0.460 cube n 35: pieces 31104 corners 138688 dist 1900 angles 19560 faces free/part/whole 121896/90720/5112 exposed [np.int64(121008), np.int64(186624), np.int64(60504)] t 513s
+PROGRESS 0.461 cube n 36: pieces 32856 corners 146536 dist 2259 angles 20580 faces free/part/whole 128832/95904/5256 exposed [np.int64(127920), np.int64(197136), np.int64(63960)] t 513s
+PROGRESS 0.463 cube n 37: pieces 34656 corners 154600 dist 2352 angles 21696 faces free/part/whole 135960/101232/5400 exposed [np.int64(135024), np.int64(207936), np.int64(67512)] t 514s
+PROGRESS 0.464 cube n 38: pieces 36504 corners 162880 dist 2400 angles 22908 faces free/part/whole 143280/106704/5544 exposed [np.int64(142320), np.int64(219024), np.int64(71160)] t 515s
+PROGRESS 0.466 cube n 39: pieces 38400 corners 171376 dist 2456 angles 23976 faces free/part/whole 150792/112320/5688 exposed [np.int64(149808), np.int64(230400), np.int64(74904)] t 515s
+PROGRESS 0.468 cube n 40: pieces 40344 corners 180088 dist 2730 angles 25188 faces free/part/whole 158496/118080/5832 exposed [np.int64(157488), np.int64(242064), np.int64(78744)] t 516s
+PROGRESS 0.469 cube n 41: pieces 42336 corners 189016 dist 2680 angles 26484 faces free/part/whole 166392/123984/5976 exposed [np.int64(165360), np.int64(254016), np.int64(82680)] t 517s
+PROGRESS 0.471 cube n 42: pieces 44376 corners 198160 dist 2982 angles 27732 faces free/part/whole 174480/130032/6120 exposed [np.int64(173424), np.int64(266256), np.int64(86712)] t 517s
+PROGRESS 0.473 cube n 43: pieces 46464 corners 207520 dist 2973 angles 28956 faces free/part/whole 182760/136224/6264 exposed [np.int64(181680), np.int64(278784), np.int64(90840)] t 518s
+PROGRESS 0.474 cube n 44: pieces 48600 corners 217096 dist 3057 angles 30384 faces free/part/whole 191232/142560/6408 exposed [np.int64(190128), np.int64(291600), np.int64(95064)] t 519s
+PROGRESS 0.476 cube n 45: pieces 50784 corners 226888 dist 3356 angles 31608 faces free/part/whole 199896/149040/6552 exposed [np.int64(198768), np.int64(304704), np.int64(99384)] t 520s
+PROGRESS 0.478 cube n 46: pieces 53016 corners 236896 dist 3514 angles 32916 faces free/part/whole 208752/155664/6696 exposed [np.int64(207600), np.int64(318096), np.int64(103800)] t 520s
+PROGRESS 0.479 cube n 47: pieces 55296 corners 247120 dist 3235 angles 34536 faces free/part/whole 217800/162432/6840 exposed [np.int64(216624), np.int64(331776), np.int64(108312)] t 521s
+PROGRESS 0.481 cube n 48: pieces 57624 corners 257560 dist 3716 angles 35856 faces free/part/whole 227040/169344/6984 exposed [np.int64(225840), np.int64(345744), np.int64(112920)] t 522s
+PROGRESS 0.483 cube n 49: pieces 60000 corners 268216 dist 3939 angles 37392 faces free/part/whole 236472/176400/7128 exposed [np.int64(235248), np.int64(360000), np.int64(117624)] t 523s
+PROGRESS 0.484 cube n 50: pieces 62424 corners 279088 dist 3952 angles 38880 faces free/part/whole 246096/183600/7272 exposed [np.int64(244848), np.int64(374544), np.int64(122424)] t 524s
+PROGRESS 0.486 cube n 51: pieces 64896 corners 290176 dist 4104 angles 40248 faces free/part/whole 255912/190944/7416 exposed [np.int64(254640), np.int64(389376), np.int64(127320)] t 525s
+PROGRESS 0.488 cube n 52: pieces 67416 corners 301480 dist 4413 angles 41940 faces free/part/whole 265920/198432/7560 exposed [np.int64(264624), np.int64(404496), np.int64(132312)] t 526s
+PROGRESS 0.489 cube n 53: pieces 69984 corners 313000 dist 4257 angles 43536 faces free/part/whole 276120/206064/7704 exposed [np.int64(274800), np.int64(419904), np.int64(137400)] t 526s
+PROGRESS 0.491 cube n 54: pieces 72600 corners 324736 dist 4653 angles 45000 faces free/part/whole 286512/213840/7848 exposed [np.int64(285168), np.int64(435600), np.int64(142584)] t 528s
+PROGRESS 0.493 cube n 55: pieces 75264 corners 336688 dist 4515 angles 46644 faces free/part/whole 297096/221760/7992 exposed [np.int64(295728), np.int64(451584), np.int64(147864)] t 529s
+PROGRESS 0.494 cube n 56: pieces 77976 corners 348856 dist 4838 angles 48480 faces free/part/whole 307872/229824/8136 exposed [np.int64(306480), np.int64(467856), np.int64(153240)] t 530s
+PROGRESS 0.496 cube n 57: pieces 80736 corners 361240 dist 5204 angles 50064 faces free/part/whole 318840/238032/8280 exposed [np.int64(317424), np.int64(484416), np.int64(158712)] t 531s
+PROGRESS 0.498 cube n 58: pieces 83544 corners 373840 dist 5381 angles 51732 faces free/part/whole 330000/246384/8424 exposed [np.int64(328560), np.int64(501264), np.int64(164280)] t 532s
+PROGRESS 0.499 cube n 59: pieces 86400 corners 386656 dist 5093 angles 53676 faces free/part/whole 341352/254880/8568 exposed [np.int64(339888), np.int64(518400), np.int64(169944)] t 533s
+PROGRESS 0.501 cube n 60: pieces 89304 corners 399688 dist 5735 angles 55260 faces free/part/whole 352896/263520/8712 exposed [np.int64(351408), np.int64(535824), np.int64(175704)] t 535s
+PROGRESS 0.502 cube n 61: pieces 92256 corners 412936 dist 5866 angles 57072 faces free/part/whole 364632/272304/8856 exposed [np.int64(363120), np.int64(553536), np.int64(181560)] t 536s
+PROGRESS 0.504 cube n 62: pieces 95256 corners 426400 dist 5598 angles 59088 faces free/part/whole 376560/281232/9000 exposed [np.int64(375024), np.int64(571536), np.int64(187512)] t 537s
+PROGRESS 0.506 cube n 63: pieces 98304 corners 440080 dist 5822 angles 60864 faces free/part/whole 388680/290304/9144 exposed [np.int64(387120), np.int64(589824), np.int64(193560)] t 539s
+PROGRESS 0.507 cube n 64: pieces 101400 corners 453976 dist 6452 angles 62700 faces free/part/whole 400992/299520/9288 exposed [np.int64(399408), np.int64(608400), np.int64(199704)] t 541s
+PROGRESS 0.509 cube n 65: pieces 104544 corners 468088 dist 6302 angles 64656 faces free/part/whole 413496/308880/9432 exposed [np.int64(411888), np.int64(627264), np.int64(205944)] t 543s
+PROGRESS 0.511 cube n 66: pieces 107736 corners 482416 dist 6849 angles 66600 faces free/part/whole 426192/318384/9576 exposed [np.int64(424560), np.int64(646416), np.int64(212280)] t 544s
+PROGRESS 0.512 cube n 67: pieces 110976 corners 496960 dist 6794 angles 68628 faces free/part/whole 439080/328032/9720 exposed [np.int64(437424), np.int64(665856), np.int64(218712)] t 546s
+PROGRESS 0.514 cube n 68: pieces 114264 corners 511720 dist 6942 angles 70740 faces free/part/whole 452160/337824/9864 exposed [np.int64(450480), np.int64(685584), np.int64(225240)] t 548s
+PROGRESS 0.516 cube n 69: pieces 117600 corners 526696 dist 7255 angles 72660 faces free/part/whole 465432/347760/10008 exposed [np.int64(463728), np.int64(705600), np.int64(231864)] t 550s
+PROGRESS 0.517 cube n 70: pieces 120984 corners 541888 dist 7612 angles 74712 faces free/part/whole 478896/357840/10152 exposed [np.int64(477168), np.int64(725904), np.int64(238584)] t 552s
+PROGRESS 0.519 cube n 71: pieces 124416 corners 557296 dist 6838 angles 76872 faces free/part/whole 492552/368064/10296 exposed [np.int64(490800), np.int64(746496), np.int64(245400)] t 554s
+PROGRESS 0.521 cube n 72: pieces 127896 corners 572920 dist 8045 angles 79020 faces free/part/whole 506400/378432/10440 exposed [np.int64(504624), np.int64(767376), np.int64(252312)] t 556s
+PROGRESS 0.522 cube n 73: pieces 131424 corners 588760 dist 8234 angles 81144 faces free/part/whole 520440/388944/10584 exposed [np.int64(518640), np.int64(788544), np.int64(259320)] t 558s
+PROGRESS 0.524 cube n 74: pieces 135000 corners 604816 dist 8152 angles 83400 faces free/part/whole 534672/399600/10728 exposed [np.int64(532848), np.int64(810000), np.int64(266424)] t 563s
+PROGRESS 0.526 cube n 75: pieces 138624 corners 621088 dist 8313 angles 85440 faces free/part/whole 549096/410400/10872 exposed [np.int64(547248), np.int64(831744), np.int64(273624)] t 568s
+PROGRESS 0.527 cube n 76: pieces 142296 corners 637576 dist 8646 angles 87696 faces free/part/whole 563712/421344/11016 exposed [np.int64(561840), np.int64(853776), np.int64(280920)] t 573s
+PROGRESS 0.529 cube n 77: pieces 146016 corners 654280 dist 8734 angles 90312 faces free/part/whole 578520/432432/11160 exposed [np.int64(576624), np.int64(876096), np.int64(288312)] t 576s
+PROGRESS 0.531 cube n 78: pieces 149784 corners 671200 dist 9321 angles 92472 faces free/part/whole 593520/443664/11304 exposed [np.int64(591600), np.int64(898704), np.int64(295800)] t 579s
+PROGRESS 0.532 cube n 79: pieces 153600 corners 688336 dist 8933 angles 94728 faces free/part/whole 608712/455040/11448 exposed [np.int64(606768), np.int64(921600), np.int64(303384)] t 582s
+PROGRESS 0.534 cube n 80: pieces 157464 corners 705688 dist 9152 angles 97128 faces free/part/whole 624096/466560/11592 exposed [np.int64(622128), np.int64(944784), np.int64(311064)] t 585s
+PROGRESS 0.536 cube n 81: pieces 161376 corners 723256 dist 9963 angles 99336 faces free/part/whole 639672/478224/11736 exposed [np.int64(637680), np.int64(968256), np.int64(318840)] t 587s
+PROGRESS 0.537 cube n 82: pieces 165336 corners 741040 dist 10235 angles 101964 faces free/part/whole 655440/490032/11880 exposed [np.int64(653424), np.int64(992016), np.int64(326712)] t 590s
+PROGRESS 0.539 cube n 83: pieces 169344 corners 759040 dist 9369 angles 104520 faces free/part/whole 671400/501984/12024 exposed [np.int64(669360), np.int64(1016064), np.int64(334680)] t 596s
+PROGRESS 0.540 cube n 84: pieces 173400 corners 777256 dist 10697 angles 106824 faces free/part/whole 687552/514080/12168 exposed [np.int64(685488), np.int64(1040400), np.int64(342744)] t 599s
+PROGRESS 0.542 cube n 85: pieces 177504 corners 795688 dist 10879 angles 109248 faces free/part/whole 703896/526320/12312 exposed [np.int64(701808), np.int64(1065024), np.int64(350904)] t 603s
+PROGRESS 0.544 cube n 86: pieces 181656 corners 814336 dist 10814 angles 112020 faces free/part/whole 720432/538704/12456 exposed [np.int64(718320), np.int64(1089936), np.int64(359160)] t 606s
+PROGRESS 0.545 cube n 87: pieces 185856 corners 833200 dist 10701 angles 114540 faces free/part/whole 737160/551232/12600 exposed [np.int64(735024), np.int64(1115136), np.int64(367512)] t 610s
+PROGRESS 0.547 cube n 88: pieces 190104 corners 852280 dist 11701 angles 117024 faces free/part/whole 754080/563904/12744 exposed [np.int64(751920), np.int64(1140624), np.int64(375960)] t 614s
+PROGRESS 0.549 cube n 89: pieces 194400 corners 871576 dist 11178 angles 119952 faces free/part/whole 771192/576720/12888 exposed [np.int64(769008), np.int64(1166400), np.int64(384504)] t 622s
+PROGRESS 0.550 cube n 90: pieces 198744 corners 891088 dist 11980 angles 122256 faces free/part/whole 788496/589680/13032 exposed [np.int64(786288), np.int64(1192464), np.int64(393144)] t 628s
+PROGRESS 0.552 cube n 91: pieces 203136 corners 910816 dist 11953 angles 125028 faces free/part/whole 805992/602784/13176 exposed [np.int64(803760), np.int64(1218816), np.int64(401880)] t 637s
+PROGRESS 0.554 cube n 92: pieces 207576 corners 930760 dist 12211 angles 127920 faces free/part/whole 823680/616032/13320 exposed [np.int64(821424), np.int64(1245456), np.int64(410712)] t 644s
+PROGRESS 0.555 cube n 93: pieces 212064 corners 950920 dist 12877 angles 130392 faces free/part/whole 841560/629424/13464 exposed [np.int64(839280), np.int64(1272384), np.int64(419640)] t 652s
+PROGRESS 0.557 cube n 94: pieces 216600 corners 971296 dist 13128 angles 133296 faces free/part/whole 859632/642960/13608 exposed [np.int64(857328), np.int64(1299600), np.int64(428664)] t 661s
+PROGRESS 0.559 cube n 95: pieces 221184 corners 991888 dist 11938 angles 136116 faces free/part/whole 877896/656640/13752 exposed [np.int64(875568), np.int64(1327104), np.int64(437784)] t 668s
+PROGRESS 0.560 cube n 96: pieces 225816 corners 1012696 dist 13754 angles 138888 faces free/part/whole 896352/670464/13896 exposed [np.int64(894000), np.int64(1354896), np.int64(447000)] t 677s
+PROGRESS 0.562 cube n 97: pieces 230496 corners 1033720 dist 13681 angles 141828 faces free/part/whole 915000/684432/14040 exposed [np.int64(912624), np.int64(1382976), np.int64(456312)] t 685s
+PROGRESS 0.564 cube n 98: pieces 235224 corners 1054960 dist 13330 angles 144912 faces free/part/whole 933840/698544/14184 exposed [np.int64(931440), np.int64(1411344), np.int64(465720)] t 693s
+PROGRESS 0.565 cube n 99: pieces 240000 corners 1076416 dist 14024 angles 147600 faces free/part/whole 952872/712800/14328 exposed [np.int64(950448), np.int64(1440000), np.int64(475224)] t 702s
+PROGRESS 0.567 cube n 100: pieces 244824 corners 1098088 dist 14860 angles 150432 faces free/part/whole 972096/727200/14472 exposed [np.int64(969648), np.int64(1468944), np.int64(484824)] t 710s
+PROGRESS 0.569 cube n 101: pieces 249696 corners 1119976 dist 14501 angles 153600 faces free/part/whole 991512/741744/14616 exposed [np.int64(989040), np.int64(1498176), np.int64(494520)] t 718s
+PROGRESS 0.570 cube n 102: pieces 254616 corners 1142080 dist 15396 angles 156492 faces free/part/whole 1011120/756432/14760 exposed [np.int64(1008624), np.int64(1527696), np.int64(504312)] t 727s
+PROGRESS 0.572 cube n 103: pieces 259584 corners 1164400 dist 14904 angles 159420 faces free/part/whole 1030920/771264/14904 exposed [np.int64(1028400), np.int64(1557504), np.int64(514200)] t 735s
+PROGRESS 0.574 cube n 104: pieces 264600 corners 1186936 dist 15068 angles 162852 faces free/part/whole 1050912/786240/15048 exposed [np.int64(1048368), np.int64(1587600), np.int64(524184)] t 745s
+PROGRESS 0.575 cube n 105: pieces 269664 corners 1209688 dist 16220 angles 165660 faces free/part/whole 1071096/801360/15192 exposed [np.int64(1068528), np.int64(1617984), np.int64(534264)] t 754s
+PROGRESS 0.577 cube n 106: pieces 274776 corners 1232656 dist 16558 angles 168600 faces free/part/whole 1091472/816624/15336 exposed [np.int64(1088880), np.int64(1648656), np.int64(544440)] t 762s
+PROGRESS 0.579 cube n 107: pieces 279936 corners 1255840 dist 15071 angles 172140 faces free/part/whole 1112040/832032/15480 exposed [np.int64(1109424), np.int64(1679616), np.int64(554712)] t 767s
+PROGRESS 0.580 cube n 108: pieces 285144 corners 1279240 dist 17156 angles 175092 faces free/part/whole 1132800/847584/15624 exposed [np.int64(1130160), np.int64(1710864), np.int64(565080)] t 772s
+PROGRESS 0.582 cube n 109: pieces 290400 corners 1302856 dist 17119 angles 178224 faces free/part/whole 1153752/863280/15768 exposed [np.int64(1151088), np.int64(1742400), np.int64(575544)] t 778s
+PROGRESS 0.583 cube n 110: pieces 295704 corners 1326688 dist 17134 angles 181704 faces free/part/whole 1174896/879120/15912 exposed [np.int64(1172208), np.int64(1774224), np.int64(586104)] t 783s
+PROGRESS 0.585 cube n 111: pieces 301056 corners 1350736 dist 16601 angles 184872 faces free/part/whole 1196232/895104/16056 exposed [np.int64(1193520), np.int64(1806336), np.int64(596760)] t 792s
+PROGRESS 0.587 cube n 112: pieces 306456 corners 1375000 dist 18392 angles 188340 faces free/part/whole 1217760/911232/16200 exposed [np.int64(1215024), np.int64(1838736), np.int64(607512)] t 803s
+PROGRESS 0.588 cube n 113: pieces 311904 corners 1399480 dist 17776 angles 191688 faces free/part/whole 1239480/927504/16344 exposed [np.int64(1236720), np.int64(1871424), np.int64(618360)] t 813s
+PROGRESS 0.590 cube n 114: pieces 317400 corners 1424176 dist 18855 angles 194844 faces free/part/whole 1261392/943920/16488 exposed [np.int64(1258608), np.int64(1904400), np.int64(629304)] t 825s
+PROGRESS 0.592 cube n 115: pieces 322944 corners 1449088 dist 18705 angles 198312 faces free/part/whole 1283496/960480/16632 exposed [np.int64(1280688), np.int64(1937664), np.int64(640344)] t 839s
+PROGRESS 0.593 cube n 116: pieces 328536 corners 1474216 dist 18578 angles 201888 faces free/part/whole 1305792/977184/16776 exposed [np.int64(1302960), np.int64(1971216), np.int64(651480)] t 850s
+PROGRESS 0.595 cube n 117: pieces 334176 corners 1499560 dist 19829 angles 205248 faces free/part/whole 1328280/994032/16920 exposed [np.int64(1325424), np.int64(2005056), np.int64(662712)] t 863s
+PROGRESS 0.597 cube n 118: pieces 339864 corners 1525120 dist 19941 angles 208560 faces free/part/whole 1350960/1011024/17064 exposed [np.int64(1348080), np.int64(2039184), np.int64(674040)] t 875s
+PROGRESS 0.598 cube n 119: pieces 345600 corners 1550896 dist 18530 angles 212388 faces free/part/whole 1373832/1028160/17208 exposed [np.int64(1370928), np.int64(2073600), np.int64(685464)] t 886s
+PROGRESS 0.600 cube n 120: pieces 351384 corners 1576888 dist 20663 angles 215460 faces free/part/whole 1396896/1045440/17352 exposed [np.int64(1393968), np.int64(2108304), np.int64(696984)] t 899s
+cube {'angles_equal_21dec': True, 'unit_triangle_multiplicity_le_2': True, 'python_recount_equal': True, 'nbf': 5, 'control_build_only_differs': True, 'control_removed_window_changes_surface': True, 'ok': True}
+ corners [87, 376, 880, 1600, 2536, 3688, 5056, 6640, 8440, 10456, 12688, 15136, 17800]
+ dist [6, 18, 30, 48, 69, 90, 114, 141, 167, 216, 251, 269, 339]
+ free/part/whole [(96, 0, 72), (312, 144, 216), (720, 432, 360), (1320, 864, 504), (2112, 1440, 648), (3096, 2160, 792)]
+PROGRESS 0.601 tetrahedron n 0: pieces 4 corners 17 dist 3 angles 9 faces free/part/whole 16/0/12 exposed [np.int64(12), np.int64(24)] t 899s
+PROGRESS 0.602 tetrahedron n 1: pieces 16 corners 66 dist 6 angles 24 faces free/part/whole 52/24/36 exposed [np.int64(60), np.int64(96)] t 899s
+PROGRESS 0.603 tetrahedron n 2: pieces 36 corners 150 dist 14 angles 48 faces free/part/whole 120/72/60 exposed [np.int64(156), np.int64(216)] t 899s
+PROGRESS 0.604 tetrahedron n 3: pieces 64 corners 270 dist 16 angles 72 faces free/part/whole 220/144/84 exposed [np.int64(300), np.int64(384)] t 899s
+PROGRESS 0.605 tetrahedron n 4: pieces 100 corners 426 dist 29 angles 114 faces free/part/whole 352/240/108 exposed [np.int64(492), np.int64(600)] t 899s
+PROGRESS 0.606 tetrahedron n 5: pieces 144 corners 618 dist 29 angles 162 faces free/part/whole 516/360/132 exposed [np.int64(732), np.int64(864)] t 899s
+PROGRESS 0.607 tetrahedron n 6: pieces 196 corners 846 dist 47 angles 186 faces free/part/whole 712/504/156 exposed [np.int64(1020), np.int64(1176)] t 899s
+PROGRESS 0.608 tetrahedron n 7: pieces 256 corners 1110 dist 48 angles 252 faces free/part/whole 940/672/180 exposed [np.int64(1356), np.int64(1536)] t 899s
+PROGRESS 0.609 tetrahedron n 8: pieces 324 corners 1410 dist 77 angles 330 faces free/part/whole 1200/864/204 exposed [np.int64(1740), np.int64(1944)] t 899s
+PROGRESS 0.610 tetrahedron n 9: pieces 400 corners 1746 dist 69 angles 378 faces free/part/whole 1492/1080/228 exposed [np.int64(2172), np.int64(2400)] t 899s
+PROGRESS 0.611 tetrahedron n 10: pieces 484 corners 2118 dist 102 angles 462 faces free/part/whole 1816/1320/252 exposed [np.int64(2652), np.int64(2904)] t 899s
+PROGRESS 0.612 tetrahedron n 11: pieces 576 corners 2526 dist 95 angles 558 faces free/part/whole 2172/1584/276 exposed [np.int64(3180), np.int64(3456)] t 899s
+PROGRESS 0.613 tetrahedron n 12: pieces 676 corners 2970 dist 131 angles 612 faces free/part/whole 2560/1872/300 exposed [np.int64(3756), np.int64(4056)] t 899s
+PROGRESS 0.614 tetrahedron n 13: pieces 784 corners 3450 dist 125 angles 720 faces free/part/whole 2980/2184/324 exposed [np.int64(4380), np.int64(4704)] t 899s
+PROGRESS 0.615 tetrahedron n 14: pieces 900 corners 3966 dist 184 angles 858 faces free/part/whole 3432/2520/348 exposed [np.int64(5052), np.int64(5400)] t 899s
+PROGRESS 0.616 tetrahedron n 15: pieces 1024 corners 4518 dist 158 angles 924 faces free/part/whole 3916/2880/372 exposed [np.int64(5772), np.int64(6144)] t 899s
+PROGRESS 0.617 tetrahedron n 16: pieces 1156 corners 5106 dist 212 angles 1038 faces free/part/whole 4432/3264/396 exposed [np.int64(6540), np.int64(6936)] t 899s
+PROGRESS 0.618 tetrahedron n 17: pieces 1296 corners 5730 dist 196 angles 1212 faces free/part/whole 4980/3672/420 exposed [np.int64(7356), np.int64(7776)] t 899s
+PROGRESS 0.619 tetrahedron n 18: pieces 1444 corners 6390 dist 254 angles 1260 faces free/part/whole 5560/4104/444 exposed [np.int64(8220), np.int64(8664)] t 900s
+PROGRESS 0.620 tetrahedron n 19: pieces 1600 corners 7086 dist 232 angles 1428 faces free/part/whole 6172/4560/468 exposed [np.int64(9132), np.int64(9600)] t 900s
+PROGRESS 0.621 tetrahedron n 20: pieces 1764 corners 7818 dist 333 angles 1632 faces free/part/whole 6816/5040/492 exposed [np.int64(10092), np.int64(10584)] t 900s
+PROGRESS 0.622 tetrahedron n 21: pieces 1936 corners 8586 dist 274 angles 1686 faces free/part/whole 7492/5544/516 exposed [np.int64(11100), np.int64(11616)] t 900s
+PROGRESS 0.623 tetrahedron n 22: pieces 2116 corners 9390 dist 360 angles 1890 faces free/part/whole 8200/6072/540 exposed [np.int64(12156), np.int64(12696)] t 900s
+PROGRESS 0.624 tetrahedron n 23: pieces 2304 corners 10230 dist 321 angles 2118 faces free/part/whole 8940/6624/564 exposed [np.int64(13260), np.int64(13824)] t 900s
+PROGRESS 0.625 tetrahedron n 24: pieces 2500 corners 11106 dist 415 angles 2160 faces free/part/whole 9712/7200/588 exposed [np.int64(14412), np.int64(15000)] t 900s
+PROGRESS 0.626 tetrahedron n 25: pieces 2704 corners 12018 dist 380 angles 2376 faces free/part/whole 10516/7800/612 exposed [np.int64(15612), np.int64(16224)] t 900s
+PROGRESS 0.627 tetrahedron n 26: pieces 2916 corners 12966 dist 522 angles 2622 faces free/part/whole 11352/8424/636 exposed [np.int64(16860), np.int64(17496)] t 900s
+PROGRESS 0.628 tetrahedron n 27: pieces 3136 corners 13950 dist 430 angles 2706 faces free/part/whole 12220/9072/660 exposed [np.int64(18156), np.int64(18816)] t 900s
+PROGRESS 0.629 tetrahedron n 28: pieces 3364 corners 14970 dist 544 angles 2940 faces free/part/whole 13120/9744/684 exposed [np.int64(19500), np.int64(20184)] t 900s
+PROGRESS 0.630 tetrahedron n 29: pieces 3600 corners 16026 dist 480 angles 3264 faces free/part/whole 14052/10440/708 exposed [np.int64(20892), np.int64(21600)] t 900s
+PROGRESS 0.631 tetrahedron n 30: pieces 3844 corners 17118 dist 610 angles 3300 faces free/part/whole 15016/11160/732 exposed [np.int64(22332), np.int64(23064)] t 900s
+PROGRESS 0.632 tetrahedron n 31: pieces 4096 corners 18246 dist 546 angles 3510 faces free/part/whole 16012/11904/756 exposed [np.int64(23820), np.int64(24576)] t 900s
+PROGRESS 0.633 tetrahedron n 32: pieces 4356 corners 19410 dist 752 angles 3900 faces free/part/whole 17040/12672/780 exposed [np.int64(25356), np.int64(26136)] t 900s
+PROGRESS 0.634 tetrahedron n 33: pieces 4624 corners 20610 dist 610 angles 3978 faces free/part/whole 18100/13464/804 exposed [np.int64(26940), np.int64(27744)] t 900s
+PROGRESS 0.635 tetrahedron n 34: pieces 4900 corners 21846 dist 765 angles 4254 faces free/part/whole 19192/14280/828 exposed [np.int64(28572), np.int64(29400)] t 900s
+PROGRESS 0.636 tetrahedron n 35: pieces 5184 corners 23118 dist 694 angles 4662 faces free/part/whole 20316/15120/852 exposed [np.int64(30252), np.int64(31104)] t 900s
+PROGRESS 0.637 tetrahedron n 36: pieces 5476 corners 24426 dist 839 angles 4668 faces free/part/whole 21472/15984/876 exposed [np.int64(31980), np.int64(32856)] t 900s
+PROGRESS 0.638 tetrahedron n 37: pieces 5776 corners 25770 dist 758 angles 4950 faces free/part/whole 22660/16872/900 exposed [np.int64(33756), np.int64(34656)] t 901s
+PROGRESS 0.639 tetrahedron n 38: pieces 6084 corners 27150 dist 1019 angles 5412 faces free/part/whole 23880/17784/924 exposed [np.int64(35580), np.int64(36504)] t 901s
+PROGRESS 0.640 tetrahedron n 39: pieces 6400 corners 28566 dist 791 angles 5478 faces free/part/whole 25132/18720/948 exposed [np.int64(37452), np.int64(38400)] t 901s
+PROGRESS 0.641 tetrahedron n 40: pieces 6724 corners 30018 dist 1023 angles 5808 faces free/part/whole 26416/19680/972 exposed [np.int64(39372), np.int64(40344)] t 901s
+PROGRESS 0.642 tetrahedron n 41: pieces 7056 corners 31506 dist 928 angles 6264 faces free/part/whole 27732/20664/996 exposed [np.int64(41340), np.int64(42336)] t 901s
+PROGRESS 0.643 tetrahedron n 42: pieces 7396 corners 33030 dist 1103 angles 6276 faces free/part/whole 29080/21672/1020 exposed [np.int64(43356), np.int64(44376)] t 901s
+PROGRESS 0.644 tetrahedron n 43: pieces 7744 corners 34590 dist 983 angles 6630 faces free/part/whole 30460/22704/1044 exposed [np.int64(45420), np.int64(46464)] t 901s
+PROGRESS 0.645 tetrahedron n 44: pieces 8100 corners 36186 dist 1332 angles 7158 faces free/part/whole 31872/23760/1068 exposed [np.int64(47532), np.int64(48600)] t 901s
+PROGRESS 0.646 tetrahedron n 45: pieces 8464 corners 37818 dist 1074 angles 7188 faces free/part/whole 33316/24840/1092 exposed [np.int64(49692), np.int64(50784)] t 902s
+PROGRESS 0.647 tetrahedron n 46: pieces 8836 corners 39486 dist 1309 angles 7512 faces free/part/whole 34792/25944/1116 exposed [np.int64(51900), np.int64(53016)] t 902s
+PROGRESS 0.648 tetrahedron n 47: pieces 9216 corners 41190 dist 1164 angles 8160 faces free/part/whole 36300/27072/1140 exposed [np.int64(54156), np.int64(55296)] t 902s
+PROGRESS 0.649 tetrahedron n 48: pieces 9604 corners 42930 dist 1403 angles 8106 faces free/part/whole 37840/28224/1164 exposed [np.int64(56460), np.int64(57624)] t 902s
+PROGRESS 0.650 tetrahedron n 49: pieces 10000 corners 44706 dist 1220 angles 8502 faces free/part/whole 39412/29400/1188 exposed [np.int64(58812), np.int64(60000)] t 902s
+PROGRESS 0.651 tetrahedron n 50: pieces 10404 corners 46518 dist 1677 angles 9192 faces free/part/whole 41016/30600/1212 exposed [np.int64(61212), np.int64(62424)] t 902s
+PROGRESS 0.652 tetrahedron n 51: pieces 10816 corners 48366 dist 1345 angles 9132 faces free/part/whole 42652/31824/1236 exposed [np.int64(63660), np.int64(64896)] t 903s
+PROGRESS 0.653 tetrahedron n 52: pieces 11236 corners 50250 dist 1630 angles 9582 faces free/part/whole 44320/33072/1260 exposed [np.int64(66156), np.int64(67416)] t 903s
+PROGRESS 0.654 tetrahedron n 53: pieces 11664 corners 52170 dist 1494 angles 10332 faces free/part/whole 46020/34344/1284 exposed [np.int64(68700), np.int64(69984)] t 903s
+PROGRESS 0.655 tetrahedron n 54: pieces 12100 corners 54126 dist 1740 angles 10254 faces free/part/whole 47752/35640/1308 exposed [np.int64(71292), np.int64(72600)] t 903s
+PROGRESS 0.656 tetrahedron n 55: pieces 12544 corners 56118 dist 1535 angles 10686 faces free/part/whole 49516/36960/1332 exposed [np.int64(73932), np.int64(75264)] t 904s
+PROGRESS 0.657 tetrahedron n 56: pieces 12996 corners 58146 dist 2059 angles 11412 faces free/part/whole 51312/38304/1356 exposed [np.int64(76620), np.int64(77976)] t 904s
+PROGRESS 0.658 tetrahedron n 57: pieces 13456 corners 60210 dist 1653 angles 11394 faces free/part/whole 53140/39672/1380 exposed [np.int64(79356), np.int64(80736)] t 905s
+PROGRESS 0.659 tetrahedron n 58: pieces 13924 corners 62310 dist 1991 angles 11814 faces free/part/whole 55000/41064/1404 exposed [np.int64(82140), np.int64(83544)] t 905s
+PROGRESS 0.660 tetrahedron n 59: pieces 14400 corners 64446 dist 1734 angles 12636 faces free/part/whole 56892/42480/1428 exposed [np.int64(84972), np.int64(86400)] t 906s
+PROGRESS 0.661 tetrahedron n 60: pieces 14884 corners 66618 dist 2110 angles 12522 faces free/part/whole 58816/43920/1452 exposed [np.int64(87852), np.int64(89304)] t 906s
+PROGRESS 0.662 tetrahedron n 61: pieces 15376 corners 68826 dist 1887 angles 12960 faces free/part/whole 60772/45384/1476 exposed [np.int64(90780), np.int64(92256)] t 907s
+PROGRESS 0.663 tetrahedron n 62: pieces 15876 corners 71070 dist 2481 angles 13914 faces free/part/whole 62760/46872/1500 exposed [np.int64(93756), np.int64(95256)] t 907s
+PROGRESS 0.664 tetrahedron n 63: pieces 16384 corners 73350 dist 1944 angles 13830 faces free/part/whole 64780/48384/1524 exposed [np.int64(96780), np.int64(98304)] t 908s
+PROGRESS 0.665 tetrahedron n 64: pieces 16900 corners 75666 dist 2386 angles 14376 faces free/part/whole 66832/49920/1548 exposed [np.int64(99852), np.int64(101400)] t 908s
+PROGRESS 0.666 tetrahedron n 65: pieces 17424 corners 78018 dist 2145 angles 15276 faces free/part/whole 68916/51480/1572 exposed [np.int64(102972), np.int64(104544)] t 909s
+PROGRESS 0.667 tetrahedron n 66: pieces 17956 corners 80406 dist 2512 angles 15024 faces free/part/whole 71032/53064/1596 exposed [np.int64(106140), np.int64(107736)] t 909s
+PROGRESS 0.668 tetrahedron n 67: pieces 18496 corners 82830 dist 2215 angles 15642 faces free/part/whole 73180/54672/1620 exposed [np.int64(109356), np.int64(110976)] t 910s
+PROGRESS 0.669 tetrahedron n 68: pieces 19044 corners 85290 dist 2943 angles 16704 faces free/part/whole 75360/56304/1644 exposed [np.int64(112620), np.int64(114264)] t 910s
+PROGRESS 0.670 tetrahedron n 69: pieces 19600 corners 87786 dist 2294 angles 16542 faces free/part/whole 77572/57960/1668 exposed [np.int64(115932), np.int64(117600)] t 911s
+PROGRESS 0.671 tetrahedron n 70: pieces 20164 corners 90318 dist 2808 angles 17040 faces free/part/whole 79816/59640/1692 exposed [np.int64(119292), np.int64(120984)] t 911s
+PROGRESS 0.672 tetrahedron n 71: pieces 20736 corners 92886 dist 2510 angles 18102 faces free/part/whole 82092/61344/1716 exposed [np.int64(122700), np.int64(124416)] t 912s
+PROGRESS 0.673 tetrahedron n 72: pieces 21316 corners 95490 dist 2942 angles 17844 faces free/part/whole 84400/63072/1740 exposed [np.int64(126156), np.int64(127896)] t 912s
+PROGRESS 0.674 tetrahedron n 73: pieces 21904 corners 98130 dist 2630 angles 18432 faces free/part/whole 86740/64824/1764 exposed [np.int64(129660), np.int64(131424)] t 913s
+PROGRESS 0.675 tetrahedron n 74: pieces 22500 corners 100806 dist 3438 angles 19680 faces free/part/whole 89112/66600/1788 exposed [np.int64(133212), np.int64(135000)] t 914s
+PROGRESS 0.676 tetrahedron n 75: pieces 23104 corners 103518 dist 2736 angles 19470 faces free/part/whole 91516/68400/1812 exposed [np.int64(136812), np.int64(138624)] t 914s
+PROGRESS 0.677 tetrahedron n 76: pieces 23716 corners 106266 dist 3269 angles 19974 faces free/part/whole 93952/70224/1836 exposed [np.int64(140460), np.int64(142296)] t 915s
+PROGRESS 0.678 tetrahedron n 77: pieces 24336 corners 109050 dist 3005 angles 21264 faces free/part/whole 96420/72072/1860 exposed [np.int64(144156), np.int64(146016)] t 915s
+PROGRESS 0.679 tetrahedron n 78: pieces 24964 corners 111870 dist 3409 angles 20934 faces free/part/whole 98920/73944/1884 exposed [np.int64(147900), np.int64(149784)] t 916s
+PROGRESS 0.680 tetrahedron n 79: pieces 25600 corners 114726 dist 2925 angles 21528 faces free/part/whole 101452/75840/1908 exposed [np.int64(151692), np.int64(153600)] t 916s
+PROGRESS 0.681 tetrahedron n 80: pieces 26244 corners 117618 dist 3977 angles 22884 faces free/part/whole 104016/77760/1932 exposed [np.int64(155532), np.int64(157464)] t 917s
+PROGRESS 0.682 tetrahedron n 81: pieces 26896 corners 120546 dist 3167 angles 22506 faces free/part/whole 106612/79704/1956 exposed [np.int64(159420), np.int64(161376)] t 917s
+PROGRESS 0.683 tetrahedron n 82: pieces 27556 corners 123510 dist 3757 angles 23274 faces free/part/whole 109240/81672/1980 exposed [np.int64(163356), np.int64(165336)] t 918s
+PROGRESS 0.684 tetrahedron n 83: pieces 28224 corners 126510 dist 3405 angles 24648 faces free/part/whole 111900/83664/2004 exposed [np.int64(167340), np.int64(169344)] t 919s
+PROGRESS 0.685 tetrahedron n 84: pieces 28900 corners 129546 dist 3916 angles 24186 faces free/part/whole 114592/85680/2028 exposed [np.int64(171372), np.int64(173400)] t 919s
+PROGRESS 0.686 tetrahedron n 85: pieces 29584 corners 132618 dist 3504 angles 24918 faces free/part/whole 117316/87720/2052 exposed [np.int64(175452), np.int64(177504)] t 920s
+PROGRESS 0.687 tetrahedron n 86: pieces 30276 corners 135726 dist 4543 angles 26292 faces free/part/whole 120072/89784/2076 exposed [np.int64(179580), np.int64(181656)] t 921s
+PROGRESS 0.688 tetrahedron n 87: pieces 30976 corners 138870 dist 3535 angles 25956 faces free/part/whole 122860/91872/2100 exposed [np.int64(183756), np.int64(185856)] t 921s
+PROGRESS 0.689 tetrahedron n 88: pieces 31684 corners 142050 dist 4281 angles 26688 faces free/part/whole 125680/93984/2124 exposed [np.int64(187980), np.int64(190104)] t 922s
+PROGRESS 0.690 tetrahedron n 89: pieces 32400 corners 145266 dist 3790 angles 28290 faces free/part/whole 128532/96120/2148 exposed [np.int64(192252), np.int64(194400)] t 923s
+PROGRESS 0.691 tetrahedron n 90: pieces 33124 corners 148518 dist 4448 angles 27798 faces free/part/whole 131416/98280/2172 exposed [np.int64(196572), np.int64(198744)] t 923s
+PROGRESS 0.692 tetrahedron n 91: pieces 33856 corners 151806 dist 3915 angles 28380 faces free/part/whole 134332/100464/2196 exposed [np.int64(200940), np.int64(203136)] t 924s
+PROGRESS 0.693 tetrahedron n 92: pieces 34596 corners 155130 dist 5156 angles 30042 faces free/part/whole 137280/102672/2220 exposed [np.int64(205356), np.int64(207576)] t 925s
+PROGRESS 0.694 tetrahedron n 93: pieces 35344 corners 158490 dist 4109 angles 29610 faces free/part/whole 140260/104904/2244 exposed [np.int64(209820), np.int64(212064)] t 926s
+PROGRESS 0.695 tetrahedron n 94: pieces 36100 corners 161886 dist 4847 angles 30348 faces free/part/whole 143272/107160/2268 exposed [np.int64(214332), np.int64(216600)] t 926s
+PROGRESS 0.696 tetrahedron n 95: pieces 36864 corners 165318 dist 4336 angles 32100 faces free/part/whole 146316/109440/2292 exposed [np.int64(218892), np.int64(221184)] t 927s
+PROGRESS 0.697 tetrahedron n 96: pieces 37636 corners 168786 dist 5018 angles 31452 faces free/part/whole 149392/111744/2316 exposed [np.int64(223500), np.int64(225816)] t 928s
+PROGRESS 0.698 tetrahedron n 97: pieces 38416 corners 172290 dist 4467 angles 32280 faces free/part/whole 152500/114072/2340 exposed [np.int64(228156), np.int64(230496)] t 929s
+PROGRESS 0.699 tetrahedron n 98: pieces 39204 corners 175830 dist 5799 angles 34110 faces free/part/whole 155640/116424/2364 exposed [np.int64(232860), np.int64(235224)] t 930s
+PROGRESS 0.700 tetrahedron n 99: pieces 40000 corners 179406 dist 4435 angles 33588 faces free/part/whole 158812/118800/2388 exposed [np.int64(237612), np.int64(240000)] t 931s
+PROGRESS 0.700 tetrahedron n 100: pieces 40804 corners 183018 dist 5431 angles 34314 faces free/part/whole 162016/121200/2412 exposed [np.int64(242412), np.int64(244824)] t 932s
+PROGRESS 0.701 tetrahedron n 101: pieces 41616 corners 186666 dist 4959 angles 36126 faces free/part/whole 165252/123624/2436 exposed [np.int64(247260), np.int64(249696)] t 933s
+PROGRESS 0.702 tetrahedron n 102: pieces 42436 corners 190350 dist 5616 angles 35460 faces free/part/whole 168520/126072/2460 exposed [np.int64(252156), np.int64(254616)] t 934s
+PROGRESS 0.703 tetrahedron n 103: pieces 43264 corners 194070 dist 4930 angles 36228 faces free/part/whole 171820/128544/2484 exposed [np.int64(257100), np.int64(259584)] t 935s
+PROGRESS 0.704 tetrahedron n 104: pieces 44100 corners 197826 dist 6481 angles 38286 faces free/part/whole 175152/131040/2508 exposed [np.int64(262092), np.int64(264600)] t 937s
+PROGRESS 0.705 tetrahedron n 105: pieces 44944 corners 201618 dist 5171 angles 37626 faces free/part/whole 178516/133560/2532 exposed [np.int64(267132), np.int64(269664)] t 938s
+PROGRESS 0.706 tetrahedron n 106: pieces 45796 corners 205446 dist 6047 angles 38394 faces free/part/whole 181912/136104/2556 exposed [np.int64(272220), np.int64(274776)] t 940s
+PROGRESS 0.707 tetrahedron n 107: pieces 46656 corners 209310 dist 5518 angles 40488 faces free/part/whole 185340/138672/2580 exposed [np.int64(277356), np.int64(279936)] t 941s
+PROGRESS 0.708 tetrahedron n 108: pieces 47524 corners 213210 dist 6245 angles 39636 faces free/part/whole 188800/141264/2604 exposed [np.int64(282540), np.int64(285144)] t 943s
+PROGRESS 0.709 tetrahedron n 109: pieces 48400 corners 217146 dist 5359 angles 40482 faces free/part/whole 192292/143880/2628 exposed [np.int64(287772), np.int64(290400)] t 944s
+PROGRESS 0.710 tetrahedron n 110: pieces 49284 corners 221118 dist 7196 angles 42726 faces free/part/whole 195816/146520/2652 exposed [np.int64(293052), np.int64(295704)] t 945s
+PROGRESS 0.711 tetrahedron n 111: pieces 50176 corners 225126 dist 5631 angles 41814 faces free/part/whole 199372/149184/2676 exposed [np.int64(298380), np.int64(301056)] t 946s
+PROGRESS 0.712 tetrahedron n 112: pieces 51076 corners 229170 dist 6705 angles 42834 faces free/part/whole 202960/151872/2700 exposed [np.int64(303756), np.int64(306456)] t 947s
+PROGRESS 0.713 tetrahedron n 113: pieces 51984 corners 233250 dist 6198 angles 45180 faces free/part/whole 206580/154584/2724 exposed [np.int64(309180), np.int64(311904)] t 949s
+PROGRESS 0.714 tetrahedron n 114: pieces 52900 corners 237366 dist 6917 angles 44088 faces free/part/whole 210232/157320/2748 exposed [np.int64(314652), np.int64(317400)] t 951s
+PROGRESS 0.715 tetrahedron n 115: pieces 53824 corners 241518 dist 6105 angles 45054 faces free/part/whole 213916/160080/2772 exposed [np.int64(320172), np.int64(322944)] t 953s
+PROGRESS 0.716 tetrahedron n 116: pieces 54756 corners 245706 dist 7956 angles 47388 faces free/part/whole 217632/162864/2796 exposed [np.int64(325740), np.int64(328536)] t 955s
+PROGRESS 0.717 tetrahedron n 117: pieces 55696 corners 249930 dist 6348 angles 46524 faces free/part/whole 221380/165672/2820 exposed [np.int64(331356), np.int64(334176)] t 956s
+PROGRESS 0.718 tetrahedron n 118: pieces 56644 corners 254190 dist 7395 angles 47526 faces free/part/whole 225160/168504/2844 exposed [np.int64(337020), np.int64(339864)] t 958s
+PROGRESS 0.719 tetrahedron n 119: pieces 57600 corners 258486 dist 6393 angles 50022 faces free/part/whole 228972/171360/2868 exposed [np.int64(342732), np.int64(345600)] t 960s
+PROGRESS 0.720 tetrahedron n 120: pieces 58564 corners 262818 dist 7613 angles 48924 faces free/part/whole 232816/174240/2892 exposed [np.int64(348492), np.int64(351384)] t 961s
+PROGRESS 0.721 tetrahedron n 121: pieces 59536 corners 267186 dist 6790 angles 49758 faces free/part/whole 236692/177144/2916 exposed [np.int64(354300), np.int64(357216)] t 963s
+PROGRESS 0.722 tetrahedron n 122: pieces 60516 corners 271590 dist 8747 angles 52350 faces free/part/whole 240600/180072/2940 exposed [np.int64(360156), np.int64(363096)] t 964s
+PROGRESS 0.723 tetrahedron n 123: pieces 61504 corners 276030 dist 6924 angles 51348 faces free/part/whole 244540/183024/2964 exposed [np.int64(366060), np.int64(369024)] t 966s
+PROGRESS 0.724 tetrahedron n 124: pieces 62500 corners 280506 dist 8112 angles 52428 faces free/part/whole 248512/186000/2988 exposed [np.int64(372012), np.int64(375000)] t 968s
+PROGRESS 0.725 tetrahedron n 125: pieces 63504 corners 285018 dist 7486 angles 55020 faces free/part/whole 252516/189000/3012 exposed [np.int64(378012), np.int64(381024)] t 970s
+PROGRESS 0.726 tetrahedron n 126: pieces 64516 corners 289566 dist 8336 angles 53658 faces free/part/whole 256552/192024/3036 exposed [np.int64(384060), np.int64(387096)] t 972s
+PROGRESS 0.727 tetrahedron n 127: pieces 65536 corners 294150 dist 7265 angles 54834 faces free/part/whole 260620/195072/3060 exposed [np.int64(390156), np.int64(393216)] t 974s
+PROGRESS 0.728 tetrahedron n 128: pieces 66564 corners 298770 dist 9571 angles 57582 faces free/part/whole 264720/198144/3084 exposed [np.int64(396300), np.int64(399384)] t 977s
+PROGRESS 0.729 tetrahedron n 129: pieces 67600 corners 303426 dist 7453 angles 56406 faces free/part/whole 268852/201240/3108 exposed [np.int64(402492), np.int64(405600)] t 978s
+PROGRESS 0.730 tetrahedron n 130: pieces 68644 corners 308118 dist 8854 angles 57456 faces free/part/whole 273016/204360/3132 exposed [np.int64(408732), np.int64(411864)] t 980s
+PROGRESS 0.731 tetrahedron n 131: pieces 69696 corners 312846 dist 7952 angles 60294 faces free/part/whole 277212/207504/3156 exposed [np.int64(415020), np.int64(418176)] t 982s
+PROGRESS 0.732 tetrahedron n 132: pieces 70756 corners 317610 dist 9108 angles 58974 faces free/part/whole 281440/210672/3180 exposed [np.int64(421356), np.int64(424536)] t 984s
+PROGRESS 0.733 tetrahedron n 133: pieces 71824 corners 322410 dist 8103 angles 59976 faces free/part/whole 285700/213864/3204 exposed [np.int64(427740), np.int64(430944)] t 986s
+PROGRESS 0.734 tetrahedron n 134: pieces 72900 corners 327246 dist 10442 angles 63156 faces free/part/whole 289992/217080/3228 exposed [np.int64(434172), np.int64(437400)] t 988s
+PROGRESS 0.735 tetrahedron n 135: pieces 73984 corners 332118 dist 8142 angles 61830 faces free/part/whole 294316/220320/3252 exposed [np.int64(440652), np.int64(443904)] t 990s
+PROGRESS 0.736 tetrahedron n 136: pieces 75076 corners 337026 dist 9652 angles 62610 faces free/part/whole 298672/223584/3276 exposed [np.int64(447180), np.int64(450456)] t 992s
+PROGRESS 0.737 tetrahedron n 137: pieces 76176 corners 341970 dist 8869 angles 65940 faces free/part/whole 303060/226872/3300 exposed [np.int64(453756), np.int64(457056)] t 994s
+PROGRESS 0.738 tetrahedron n 138: pieces 77284 corners 346950 dist 9894 angles 64470 faces free/part/whole 307480/230184/3324 exposed [np.int64(460380), np.int64(463704)] t 997s
+PROGRESS 0.739 tetrahedron n 139: pieces 78400 corners 351966 dist 8517 angles 65496 faces free/part/whole 311932/233520/3348 exposed [np.int64(467052), np.int64(470400)] t 999s
+PROGRESS 0.740 tetrahedron n 140: pieces 79524 corners 357018 dist 11334 angles 68868 faces free/part/whole 316416/236880/3372 exposed [np.int64(473772), np.int64(477144)] t 1002s
+PROGRESS 0.741 tetrahedron n 141: pieces 80656 corners 362106 dist 9018 angles 67296 faces free/part/whole 320932/240264/3396 exposed [np.int64(480540), np.int64(483936)] t 1004s
+PROGRESS 0.742 tetrahedron n 142: pieces 81796 corners 367230 dist 10467 angles 68400 faces free/part/whole 325480/243672/3420 exposed [np.int64(487356), np.int64(490776)] t 1006s
+PROGRESS 0.743 tetrahedron n 143: pieces 82944 corners 372390 dist 9448 angles 71760 faces free/part/whole 330060/247104/3444 exposed [np.int64(494220), np.int64(497664)] t 1009s
+PROGRESS 0.744 tetrahedron n 144: pieces 84100 corners 377586 dist 10708 angles 70056 faces free/part/whole 334672/250560/3468 exposed [np.int64(501132), np.int64(504600)] t 1012s
+PROGRESS 0.745 tetrahedron n 145: pieces 85264 corners 382818 dist 9544 angles 71292 faces free/part/whole 339316/254040/3492 exposed [np.int64(508092), np.int64(511584)] t 1014s
+PROGRESS 0.746 tetrahedron n 146: pieces 86436 corners 388086 dist 12268 angles 74676 faces free/part/whole 343992/257544/3516 exposed [np.int64(515100), np.int64(518616)] t 1017s
+PROGRESS 0.747 tetrahedron n 147: pieces 87616 corners 393390 dist 9708 angles 73068 faces free/part/whole 348700/261072/3540 exposed [np.int64(522156), np.int64(525696)] t 1019s
+PROGRESS 0.748 tetrahedron n 148: pieces 88804 corners 398730 dist 11313 angles 74220 faces free/part/whole 353440/264624/3564 exposed [np.int64(529260), np.int64(532824)] t 1022s
+PROGRESS 0.749 tetrahedron n 149: pieces 90000 corners 404106 dist 9994 angles 77760 faces free/part/whole 358212/268200/3588 exposed [np.int64(536412), np.int64(540000)] t 1025s
+PROGRESS 0.750 tetrahedron n 150: pieces 91204 corners 409518 dist 11575 angles 75900 faces free/part/whole 363016/271800/3612 exposed [np.int64(543612), np.int64(547224)] t 1027s
+PROGRESS 0.751 tetrahedron n 151: pieces 92416 corners 414966 dist 10159 angles 76986 faces free/part/whole 367852/275424/3636 exposed [np.int64(550860), np.int64(554496)] t 1029s
+PROGRESS 0.752 tetrahedron n 152: pieces 93636 corners 420450 dist 13236 angles 80880 faces free/part/whole 372720/279072/3660 exposed [np.int64(558156), np.int64(561816)] t 1031s
+PROGRESS 0.753 tetrahedron n 153: pieces 94864 corners 425970 dist 10426 angles 79086 faces free/part/whole 377620/282744/3684 exposed [np.int64(565500), np.int64(569184)] t 1033s
+PROGRESS 0.754 tetrahedron n 154: pieces 96100 corners 431526 dist 12196 angles 80274 faces free/part/whole 382552/286440/3708 exposed [np.int64(572892), np.int64(576600)] t 1034s
+PROGRESS 0.755 tetrahedron n 155: pieces 97344 corners 437118 dist 11177 angles 84222 faces free/part/whole 387516/290160/3732 exposed [np.int64(580332), np.int64(584064)] t 1036s
+PROGRESS 0.756 tetrahedron n 156: pieces 98596 corners 442746 dist 12459 angles 82032 faces free/part/whole 392512/293904/3756 exposed [np.int64(587820), np.int64(591576)] t 1038s
+PROGRESS 0.757 tetrahedron n 157: pieces 99856 corners 448410 dist 11099 angles 83346 faces free/part/whole 397540/297672/3780 exposed [np.int64(595356), np.int64(599136)] t 1039s
+PROGRESS 0.758 tetrahedron n 158: pieces 101124 corners 454110 dist 14226 angles 87378 faces free/part/whole 402600/301464/3804 exposed [np.int64(602940), np.int64(606744)] t 1041s
+PROGRESS 0.759 tetrahedron n 159: pieces 102400 corners 459846 dist 10842 angles 85470 faces free/part/whole 407692/305280/3828 exposed [np.int64(610572), np.int64(614400)] t 1042s
+PROGRESS 0.760 tetrahedron n 160: pieces 103684 corners 465618 dist 13101 angles 86574 faces free/part/whole 412816/309120/3852 exposed [np.int64(618252), np.int64(622104)] t 1044s
+PROGRESS 0.761 tetrahedron n 161: pieces 104976 corners 471426 dist 12190 angles 90540 faces free/part/whole 417972/312984/3876 exposed [np.int64(625980), np.int64(629856)] t 1046s
+PROGRESS 0.762 tetrahedron n 162: pieces 106276 corners 477270 dist 13377 angles 88422 faces free/part/whole 423160/316872/3900 exposed [np.int64(633756), np.int64(637656)] t 1048s
+PROGRESS 0.763 tetrahedron n 163: pieces 107584 corners 483150 dist 11806 angles 89580 faces free/part/whole 428380/320784/3924 exposed [np.int64(641580), np.int64(645504)] t 1050s
+PROGRESS 0.764 tetrahedron n 164: pieces 108900 corners 489066 dist 15288 angles 93972 faces free/part/whole 433632/324720/3948 exposed [np.int64(649452), np.int64(653400)] t 1052s
+PROGRESS 0.765 tetrahedron n 165: pieces 110224 corners 495018 dist 12172 angles 91848 faces free/part/whole 438916/328680/3972 exposed [np.int64(657372), np.int64(661344)] t 1054s
+PROGRESS 0.766 tetrahedron n 166: pieces 111556 corners 501006 dist 14038 angles 92988 faces free/part/whole 444232/332664/3996 exposed [np.int64(665340), np.int64(669336)] t 1056s
+PROGRESS 0.767 tetrahedron n 167: pieces 112896 corners 507030 dist 12705 angles 97554 faces free/part/whole 449580/336672/4020 exposed [np.int64(673356), np.int64(677376)] t 1059s
+PROGRESS 0.768 tetrahedron n 168: pieces 114244 corners 513090 dist 14322 angles 95106 faces free/part/whole 454960/340704/4044 exposed [np.int64(681420), np.int64(685464)] t 1063s
+PROGRESS 0.769 tetrahedron n 169: pieces 115600 corners 519186 dist 12362 angles 96324 faces free/part/whole 460372/344760/4068 exposed [np.int64(689532), np.int64(693600)] t 1067s
+PROGRESS 0.770 tetrahedron n 170: pieces 116964 corners 525318 dist 16366 angles 100860 faces free/part/whole 465816/348840/4092 exposed [np.int64(697692), np.int64(701784)] t 1071s
+PROGRESS 0.771 tetrahedron n 171: pieces 118336 corners 531486 dist 12935 angles 98316 faces free/part/whole 471292/352944/4116 exposed [np.int64(705900), np.int64(710016)] t 1075s
+PROGRESS 0.772 tetrahedron n 172: pieces 119716 corners 537690 dist 15013 angles 99852 faces free/part/whole 476800/357072/4140 exposed [np.int64(714156), np.int64(718296)] t 1079s
+PROGRESS 0.773 tetrahedron n 173: pieces 121104 corners 543930 dist 13902 angles 104658 faces free/part/whole 482340/361224/4164 exposed [np.int64(722460), np.int64(726624)] t 1083s
+PROGRESS 0.774 tetrahedron n 174: pieces 122500 corners 550206 dist 15306 angles 101898 faces free/part/whole 487912/365400/4188 exposed [np.int64(730812), np.int64(735000)] t 1087s
+PROGRESS 0.775 tetrahedron n 175: pieces 123904 corners 556518 dist 13263 angles 103296 faces free/part/whole 493516/369600/4212 exposed [np.int64(739212), np.int64(743424)] t 1091s
+PROGRESS 0.776 tetrahedron n 176: pieces 125316 corners 562866 dist 17481 angles 108042 faces free/part/whole 499152/373824/4236 exposed [np.int64(747660), np.int64(751896)] t 1095s
+PROGRESS 0.777 tetrahedron n 177: pieces 126736 corners 569250 dist 13923 angles 105438 faces free/part/whole 504820/378072/4260 exposed [np.int64(756156), np.int64(760416)] t 1100s
+PROGRESS 0.778 tetrahedron n 178: pieces 128164 corners 575670 dist 16008 angles 106926 faces free/part/whole 510520/382344/4284 exposed [np.int64(764700), np.int64(768984)] t 1104s
+PROGRESS 0.779 tetrahedron n 179: pieces 129600 corners 582126 dist 14171 angles 111924 faces free/part/whole 516252/386640/4308 exposed [np.int64(773292), np.int64(777600)] t 1109s
+PROGRESS 0.780 tetrahedron n 180: pieces 131044 corners 588618 dist 16336 angles 109020 faces free/part/whole 522016/390960/4332 exposed [np.int64(781932), np.int64(786264)] t 1113s
+PROGRESS 0.781 tetrahedron n 181: pieces 132496 corners 595146 dist 14514 angles 110304 faces free/part/whole 527812/395304/4356 exposed [np.int64(790620), np.int64(794976)] t 1118s
+PROGRESS 0.782 tetrahedron n 182: pieces 133956 corners 601710 dist 18614 angles 115518 faces free/part/whole 533640/399672/4380 exposed [np.int64(799356), np.int64(803736)] t 1123s
+PROGRESS 0.783 tetrahedron n 183: pieces 135424 corners 608310 dist 14525 angles 112710 faces free/part/whole 539500/404064/4404 exposed [np.int64(808140), np.int64(812544)] t 1129s
+PROGRESS 0.784 tetrahedron n 184: pieces 136900 corners 614946 dist 17049 angles 114210 faces free/part/whole 545392/408480/4428 exposed [np.int64(816972), np.int64(821400)] t 1134s
+PROGRESS 0.785 tetrahedron n 185: pieces 138384 corners 621618 dist 15884 angles 119430 faces free/part/whole 551316/412920/4452 exposed [np.int64(825852), np.int64(830304)] t 1140s
+PROGRESS 0.786 tetrahedron n 186: pieces 139876 corners 628326 dist 17379 angles 116154 faces free/part/whole 557272/417384/4476 exposed [np.int64(834780), np.int64(839256)] t 1145s
+PROGRESS 0.787 tetrahedron n 187: pieces 141376 corners 635070 dist 15317 angles 117774 faces free/part/whole 563260/421872/4500 exposed [np.int64(843756), np.int64(848256)] t 1150s
+PROGRESS 0.788 tetrahedron n 188: pieces 142884 corners 641850 dist 19805 angles 123204 faces free/part/whole 569280/426384/4524 exposed [np.int64(852780), np.int64(857304)] t 1155s
+PROGRESS 0.789 tetrahedron n 189: pieces 144400 corners 648666 dist 15404 angles 120204 faces free/part/whole 575332/430920/4548 exposed [np.int64(861852), np.int64(866400)] t 1162s
+PROGRESS 0.790 tetrahedron n 190: pieces 145924 corners 655518 dist 18137 angles 121782 faces free/part/whole 581416/435480/4572 exposed [np.int64(870972), np.int64(875544)] t 1168s
+PROGRESS 0.791 tetrahedron n 191: pieces 147456 corners 662406 dist 16406 angles 127020 faces free/part/whole 587532/440064/4596 exposed [np.int64(880140), np.int64(884736)] t 1175s
+PROGRESS 0.792 tetrahedron n 192: pieces 148996 corners 669330 dist 18457 angles 123780 faces free/part/whole 593680/444672/4620 exposed [np.int64(889356), np.int64(893976)] t 1182s
+PROGRESS 0.793 tetrahedron n 193: pieces 150544 corners 676290 dist 16446 angles 125382 faces free/part/whole 599860/449304/4644 exposed [np.int64(898620), np.int64(903264)] t 1187s
+PROGRESS 0.794 tetrahedron n 194: pieces 152100 corners 683286 dist 21028 angles 131148 faces free/part/whole 606072/453960/4668 exposed [np.int64(907932), np.int64(912600)] t 1193s
+PROGRESS 0.795 tetrahedron n 195: pieces 153664 corners 690318 dist 16612 angles 127932 faces free/part/whole 612316/458640/4692 exposed [np.int64(917292), np.int64(921984)] t 1198s
+PROGRESS 0.796 tetrahedron n 196: pieces 155236 corners 697386 dist 19220 angles 129198 faces free/part/whole 618592/463344/4716 exposed [np.int64(926700), np.int64(931416)] t 1203s
+PROGRESS 0.797 tetrahedron n 197: pieces 156816 corners 704490 dist 17626 angles 135324 faces free/part/whole 624900/468072/4740 exposed [np.int64(936156), np.int64(940896)] t 1209s
+PROGRESS 0.798 tetrahedron n 198: pieces 158404 corners 711630 dist 19558 angles 131652 faces free/part/whole 631240/472824/4764 exposed [np.int64(945660), np.int64(950424)] t 1214s
+PROGRESS 0.799 tetrahedron n 199: pieces 160000 corners 718806 dist 16563 angles 133188 faces free/part/whole 637612/477600/4788 exposed [np.int64(955212), np.int64(960000)] t 1220s
+PROGRESS 0.800 tetrahedron n 200: pieces 161604 corners 726018 dist 22272 angles 139326 faces free/part/whole 644016/482400/4812 exposed [np.int64(964812), np.int64(969624)] t 1225s
+tetrahedron {'angles_equal_21dec': True, 'unit_triangle_multiplicity_le_2': True, 'python_recount_equal': True, 'nbf': 5, 'control_build_only_differs': True, 'control_removed_window_changes_surface': True, 'ok': True}
+ corners [17, 66, 150, 270, 426, 618, 846, 1110, 1410, 1746, 2118, 2526, 2970]
+ dist [3, 6, 14, 16, 29, 29, 47, 48, 77, 69, 102, 95, 131]
+ free/part/whole [(16, 0, 12), (52, 24, 36), (120, 72, 60), (220, 144, 84), (352, 240, 108), (516, 360, 132)]
+PROGRESS 0.801 octahedron n 0: pieces 8 corners 31 dist 3 angles 12 faces free/part/whole 32/0/24 exposed [np.int64(24), np.int64(48)] t 1225s
+PROGRESS 0.802 octahedron n 1: pieces 32 corners 128 dist 8 angles 32 faces free/part/whole 104/48/72 exposed [np.int64(120), np.int64(192)] t 1225s
+PROGRESS 0.803 octahedron n 2: pieces 72 corners 296 dist 13 angles 56 faces free/part/whole 240/144/120 exposed [np.int64(312), np.int64(432)] t 1225s
+PROGRESS 0.804 octahedron n 3: pieces 128 corners 536 dist 18 angles 88 faces free/part/whole 440/288/168 exposed [np.int64(600), np.int64(768)] t 1225s
+PROGRESS 0.805 octahedron n 4: pieces 200 corners 848 dist 25 angles 128 faces free/part/whole 704/480/216 exposed [np.int64(984), np.int64(1200)] t 1225s
+PROGRESS 0.806 octahedron n 5: pieces 288 corners 1232 dist 33 angles 184 faces free/part/whole 1032/720/264 exposed [np.int64(1464), np.int64(1728)] t 1225s
+PROGRESS 0.807 octahedron n 6: pieces 392 corners 1688 dist 42 angles 216 faces free/part/whole 1424/1008/312 exposed [np.int64(2040), np.int64(2352)] t 1225s
+PROGRESS 0.808 octahedron n 7: pieces 512 corners 2216 dist 51 angles 296 faces free/part/whole 1880/1344/360 exposed [np.int64(2712), np.int64(3072)] t 1225s
+PROGRESS 0.809 octahedron n 8: pieces 648 corners 2816 dist 64 angles 368 faces free/part/whole 2400/1728/408 exposed [np.int64(3480), np.int64(3888)] t 1225s
+PROGRESS 0.810 octahedron n 9: pieces 800 corners 3488 dist 70 angles 432 faces free/part/whole 2984/2160/456 exposed [np.int64(4344), np.int64(4800)] t 1225s
+PROGRESS 0.811 octahedron n 10: pieces 968 corners 4232 dist 87 angles 520 faces free/part/whole 3632/2640/504 exposed [np.int64(5304), np.int64(5808)] t 1225s
+PROGRESS 0.812 octahedron n 11: pieces 1152 corners 5048 dist 101 angles 616 faces free/part/whole 4344/3168/552 exposed [np.int64(6360), np.int64(6912)] t 1225s
+PROGRESS 0.813 octahedron n 12: pieces 1352 corners 5936 dist 115 angles 688 faces free/part/whole 5120/3744/600 exposed [np.int64(7512), np.int64(8112)] t 1225s
+PROGRESS 0.814 octahedron n 13: pieces 1568 corners 6896 dist 130 angles 824 faces free/part/whole 5960/4368/648 exposed [np.int64(8760), np.int64(9408)] t 1225s
+PROGRESS 0.815 octahedron n 14: pieces 1800 corners 7928 dist 141 angles 944 faces free/part/whole 6864/5040/696 exposed [np.int64(10104), np.int64(10800)] t 1226s
+PROGRESS 0.816 octahedron n 15: pieces 2048 corners 9032 dist 159 angles 1056 faces free/part/whole 7832/5760/744 exposed [np.int64(11544), np.int64(12288)] t 1226s
+PROGRESS 0.817 octahedron n 16: pieces 2312 corners 10208 dist 183 angles 1152 faces free/part/whole 8864/6528/792 exposed [np.int64(13080), np.int64(13872)] t 1226s
+PROGRESS 0.818 octahedron n 17: pieces 2592 corners 11456 dist 202 angles 1320 faces free/part/whole 9960/7344/840 exposed [np.int64(14712), np.int64(15552)] t 1226s
+PROGRESS 0.819 octahedron n 18: pieces 2888 corners 12776 dist 218 angles 1416 faces free/part/whole 11120/8208/888 exposed [np.int64(16440), np.int64(17328)] t 1226s
+PROGRESS 0.820 octahedron n 19: pieces 3200 corners 14168 dist 233 angles 1608 faces free/part/whole 12344/9120/936 exposed [np.int64(18264), np.int64(19200)] t 1226s
+PROGRESS 0.821 octahedron n 20: pieces 3528 corners 15632 dist 271 angles 1776 faces free/part/whole 13632/10080/984 exposed [np.int64(20184), np.int64(21168)] t 1226s
+PROGRESS 0.822 octahedron n 21: pieces 3872 corners 17168 dist 275 angles 1912 faces free/part/whole 14984/11088/1032 exposed [np.int64(22200), np.int64(23232)] t 1226s
+PROGRESS 0.823 octahedron n 22: pieces 4232 corners 18776 dist 307 angles 2096 faces free/part/whole 16400/12144/1080 exposed [np.int64(24312), np.int64(25392)] t 1226s
+PROGRESS 0.824 octahedron n 23: pieces 4608 corners 20456 dist 333 angles 2296 faces free/part/whole 17880/13248/1128 exposed [np.int64(26520), np.int64(27648)] t 1226s
+PROGRESS 0.825 octahedron n 24: pieces 5000 corners 22208 dist 343 angles 2424 faces free/part/whole 19424/14400/1176 exposed [np.int64(28824), np.int64(30000)] t 1226s
+PROGRESS 0.826 octahedron n 25: pieces 5408 corners 24032 dist 381 angles 2680 faces free/part/whole 21032/15600/1224 exposed [np.int64(31224), np.int64(32448)] t 1226s
+PROGRESS 0.827 octahedron n 26: pieces 5832 corners 25928 dist 419 angles 2840 faces free/part/whole 22704/16848/1272 exposed [np.int64(33720), np.int64(34992)] t 1226s
+PROGRESS 0.828 octahedron n 27: pieces 6272 corners 27896 dist 432 angles 3032 faces free/part/whole 24440/18144/1320 exposed [np.int64(36312), np.int64(37632)] t 1227s
+PROGRESS 0.829 octahedron n 28: pieces 6728 corners 29936 dist 466 angles 3264 faces free/part/whole 26240/19488/1368 exposed [np.int64(39000), np.int64(40368)] t 1227s
+PROGRESS 0.830 octahedron n 29: pieces 7200 corners 32048 dist 475 angles 3536 faces free/part/whole 28104/20880/1416 exposed [np.int64(41784), np.int64(43200)] t 1227s
+PROGRESS 0.831 octahedron n 30: pieces 7688 corners 34232 dist 523 angles 3680 faces free/part/whole 30032/22320/1464 exposed [np.int64(44664), np.int64(46128)] t 1227s
+PROGRESS 0.832 octahedron n 31: pieces 8192 corners 36488 dist 548 angles 3936 faces free/part/whole 32024/23808/1512 exposed [np.int64(47640), np.int64(49152)] t 1227s
+PROGRESS 0.833 octahedron n 32: pieces 8712 corners 38816 dist 594 angles 4200 faces free/part/whole 34080/25344/1560 exposed [np.int64(50712), np.int64(52272)] t 1227s
+PROGRESS 0.834 octahedron n 33: pieces 9248 corners 41216 dist 610 angles 4440 faces free/part/whole 36200/26928/1608 exposed [np.int64(53880), np.int64(55488)] t 1228s
+PROGRESS 0.835 octahedron n 34: pieces 9800 corners 43688 dist 639 angles 4720 faces free/part/whole 38384/28560/1656 exposed [np.int64(57144), np.int64(58800)] t 1228s
+PROGRESS 0.836 octahedron n 35: pieces 10368 corners 46232 dist 694 angles 5056 faces free/part/whole 40632/30240/1704 exposed [np.int64(60504), np.int64(62208)] t 1228s
+PROGRESS 0.837 octahedron n 36: pieces 10952 corners 48848 dist 720 angles 5216 faces free/part/whole 42944/31968/1752 exposed [np.int64(63960), np.int64(65712)] t 1228s
+PROGRESS 0.838 octahedron n 37: pieces 11552 corners 51536 dist 757 angles 5528 faces free/part/whole 45320/33744/1800 exposed [np.int64(67512), np.int64(69312)] t 1229s
+PROGRESS 0.839 octahedron n 38: pieces 12168 corners 54296 dist 824 angles 5840 faces free/part/whole 47760/35568/1848 exposed [np.int64(71160), np.int64(73008)] t 1229s
+PROGRESS 0.840 octahedron n 39: pieces 12800 corners 57128 dist 790 angles 6120 faces free/part/whole 50264/37440/1896 exposed [np.int64(74904), np.int64(76800)] t 1229s
+PROGRESS 0.841 octahedron n 40: pieces 13448 corners 60032 dist 882 angles 6448 faces free/part/whole 52832/39360/1944 exposed [np.int64(78744), np.int64(80688)] t 1230s
+PROGRESS 0.842 octahedron n 41: pieces 14112 corners 63008 dist 929 angles 6752 faces free/part/whole 55464/41328/1992 exposed [np.int64(82680), np.int64(84672)] t 1230s
+PROGRESS 0.843 octahedron n 42: pieces 14792 corners 66056 dist 949 angles 6976 faces free/part/whole 58160/43344/2040 exposed [np.int64(86712), np.int64(88752)] t 1230s
+PROGRESS 0.844 octahedron n 43: pieces 15488 corners 69176 dist 982 angles 7408 faces free/part/whole 60920/45408/2088 exposed [np.int64(90840), np.int64(92928)] t 1231s
+PROGRESS 0.845 octahedron n 44: pieces 16200 corners 72368 dist 1020 angles 7696 faces free/part/whole 63744/47520/2136 exposed [np.int64(95064), np.int64(97200)] t 1231s
+PROGRESS 0.846 octahedron n 45: pieces 16928 corners 75632 dist 1062 angles 8024 faces free/part/whole 66632/49680/2184 exposed [np.int64(99384), np.int64(101568)] t 1231s
+PROGRESS 0.847 octahedron n 46: pieces 17672 corners 78968 dist 1126 angles 8312 faces free/part/whole 69584/51888/2232 exposed [np.int64(103800), np.int64(106032)] t 1232s
+PROGRESS 0.848 octahedron n 47: pieces 18432 corners 82376 dist 1178 angles 8760 faces free/part/whole 72600/54144/2280 exposed [np.int64(108312), np.int64(110592)] t 1232s
+PROGRESS 0.849 octahedron n 48: pieces 19208 corners 85856 dist 1211 angles 9000 faces free/part/whole 75680/56448/2328 exposed [np.int64(112920), np.int64(115248)] t 1233s
+PROGRESS 0.850 octahedron n 49: pieces 20000 corners 89408 dist 1195 angles 9480 faces free/part/whole 78824/58800/2376 exposed [np.int64(117624), np.int64(120000)] t 1233s
+PROGRESS 0.851 octahedron n 50: pieces 20808 corners 93032 dist 1331 angles 9888 faces free/part/whole 82032/61200/2424 exposed [np.int64(122424), np.int64(124848)] t 1234s
+PROGRESS 0.852 octahedron n 51: pieces 21632 corners 96728 dist 1341 angles 10176 faces free/part/whole 85304/63648/2472 exposed [np.int64(127320), np.int64(129792)] t 1234s
+PROGRESS 0.853 octahedron n 52: pieces 22472 corners 100496 dist 1409 angles 10600 faces free/part/whole 88640/66144/2520 exposed [np.int64(132312), np.int64(134832)] t 1235s
+PROGRESS 0.854 octahedron n 53: pieces 23328 corners 104336 dist 1480 angles 11104 faces free/part/whole 92040/68688/2568 exposed [np.int64(137400), np.int64(139968)] t 1235s
+PROGRESS 0.855 octahedron n 54: pieces 24200 corners 108248 dist 1437 angles 11392 faces free/part/whole 95504/71280/2616 exposed [np.int64(142584), np.int64(145200)] t 1236s
+PROGRESS 0.856 octahedron n 55: pieces 25088 corners 112232 dist 1540 angles 11936 faces free/part/whole 99032/73920/2664 exposed [np.int64(147864), np.int64(150528)] t 1236s
+PROGRESS 0.857 octahedron n 56: pieces 25992 corners 116288 dist 1656 angles 12288 faces free/part/whole 102624/76608/2712 exposed [np.int64(153240), np.int64(155952)] t 1237s
+PROGRESS 0.858 octahedron n 57: pieces 26912 corners 120416 dist 1635 angles 12688 faces free/part/whole 106280/79344/2760 exposed [np.int64(158712), np.int64(161472)] t 1238s
+PROGRESS 0.859 octahedron n 58: pieces 27848 corners 124616 dist 1718 angles 13072 faces free/part/whole 110000/82128/2808 exposed [np.int64(164280), np.int64(167088)] t 1238s
+PROGRESS 0.860 octahedron n 59: pieces 28800 corners 128888 dist 1717 angles 13576 faces free/part/whole 113784/84960/2856 exposed [np.int64(169944), np.int64(172800)] t 1239s
+PROGRESS 0.861 octahedron n 60: pieces 29768 corners 133232 dist 1820 angles 13896 faces free/part/whole 117632/87840/2904 exposed [np.int64(175704), np.int64(178608)] t 1240s
+PROGRESS 0.862 octahedron n 61: pieces 30752 corners 137648 dist 1872 angles 14416 faces free/part/whole 121544/90768/2952 exposed [np.int64(181560), np.int64(184512)] t 1241s
+PROGRESS 0.863 octahedron n 62: pieces 31752 corners 142136 dist 2001 angles 14920 faces free/part/whole 125520/93744/3000 exposed [np.int64(187512), np.int64(190512)] t 1241s
+PROGRESS 0.864 octahedron n 63: pieces 32768 corners 146696 dist 1951 angles 15384 faces free/part/whole 129560/96768/3048 exposed [np.int64(193560), np.int64(196608)] t 1242s
+PROGRESS 0.865 octahedron n 64: pieces 33800 corners 151328 dist 2008 angles 15904 faces free/part/whole 133664/99840/3096 exposed [np.int64(199704), np.int64(202800)] t 1243s
+PROGRESS 0.866 octahedron n 65: pieces 34848 corners 156032 dist 2113 angles 16416 faces free/part/whole 137832/102960/3144 exposed [np.int64(205944), np.int64(209088)] t 1244s
+PROGRESS 0.867 octahedron n 66: pieces 35912 corners 160808 dist 2179 angles 16704 faces free/part/whole 142064/106128/3192 exposed [np.int64(212280), np.int64(215472)] t 1245s
+PROGRESS 0.868 octahedron n 67: pieces 36992 corners 165656 dist 2208 angles 17376 faces free/part/whole 146360/109344/3240 exposed [np.int64(218712), np.int64(221952)] t 1246s
+PROGRESS 0.869 octahedron n 68: pieces 38088 corners 170576 dist 2357 angles 17928 faces free/part/whole 150720/112608/3288 exposed [np.int64(225240), np.int64(228528)] t 1247s
+PROGRESS 0.870 octahedron n 69: pieces 39200 corners 175568 dist 2267 angles 18392 faces free/part/whole 155144/115920/3336 exposed [np.int64(231864), np.int64(235200)] t 1248s
+PROGRESS 0.871 octahedron n 70: pieces 40328 corners 180632 dist 2424 angles 18872 faces free/part/whole 159632/119280/3384 exposed [np.int64(238584), np.int64(241968)] t 1249s
+PROGRESS 0.872 octahedron n 71: pieces 41472 corners 185768 dist 2525 angles 19416 faces free/part/whole 164184/122688/3432 exposed [np.int64(245400), np.int64(248832)] t 1250s
+PROGRESS 0.873 octahedron n 72: pieces 42632 corners 190976 dist 2549 angles 19752 faces free/part/whole 168800/126144/3480 exposed [np.int64(252312), np.int64(255792)] t 1251s
+PROGRESS 0.874 octahedron n 73: pieces 43808 corners 196256 dist 2603 angles 20488 faces free/part/whole 173480/129648/3528 exposed [np.int64(259320), np.int64(262848)] t 1252s
+PROGRESS 0.875 octahedron n 74: pieces 45000 corners 201608 dist 2629 angles 21088 faces free/part/whole 178224/133200/3576 exposed [np.int64(266424), np.int64(270000)] t 1253s
+PROGRESS 0.876 octahedron n 75: pieces 46208 corners 207032 dist 2723 angles 21616 faces free/part/whole 183032/136800/3624 exposed [np.int64(273624), np.int64(277248)] t 1254s
+PROGRESS 0.877 octahedron n 76: pieces 47432 corners 212528 dist 2797 angles 22096 faces free/part/whole 187904/140448/3672 exposed [np.int64(280920), np.int64(284592)] t 1256s
+PROGRESS 0.878 octahedron n 77: pieces 48672 corners 218096 dist 2959 angles 22816 faces free/part/whole 192840/144144/3720 exposed [np.int64(288312), np.int64(292032)] t 1257s
+PROGRESS 0.879 octahedron n 78: pieces 49928 corners 223736 dist 2952 angles 23232 faces free/part/whole 197840/147888/3768 exposed [np.int64(295800), np.int64(299568)] t 1258s
+PROGRESS 0.880 octahedron n 79: pieces 51200 corners 229448 dist 2905 angles 23888 faces free/part/whole 202904/151680/3816 exposed [np.int64(303384), np.int64(307200)] t 1260s
+PROGRESS 0.881 octahedron n 80: pieces 52488 corners 235232 dist 3224 angles 24536 faces free/part/whole 208032/155520/3864 exposed [np.int64(311064), np.int64(314928)] t 1261s
+PROGRESS 0.882 octahedron n 81: pieces 53792 corners 241088 dist 3144 angles 25016 faces free/part/whole 213224/159408/3912 exposed [np.int64(318840), np.int64(322752)] t 1263s
+PROGRESS 0.883 octahedron n 82: pieces 55112 corners 247016 dist 3254 angles 25680 faces free/part/whole 218480/163344/3960 exposed [np.int64(326712), np.int64(330672)] t 1265s
+PROGRESS 0.884 octahedron n 83: pieces 56448 corners 253016 dist 3392 angles 26400 faces free/part/whole 223800/167328/4008 exposed [np.int64(334680), np.int64(338688)] t 1266s
+PROGRESS 0.885 octahedron n 84: pieces 57800 corners 259088 dist 3266 angles 26832 faces free/part/whole 229184/171360/4056 exposed [np.int64(342744), np.int64(346800)] t 1268s
+PROGRESS 0.886 octahedron n 85: pieces 59168 corners 265232 dist 3442 angles 27688 faces free/part/whole 234632/175440/4104 exposed [np.int64(350904), np.int64(355008)] t 1269s
+PROGRESS 0.887 octahedron n 86: pieces 60552 corners 271448 dist 3663 angles 28168 faces free/part/whole 240144/179568/4152 exposed [np.int64(359160), np.int64(363312)] t 1270s
+PROGRESS 0.888 octahedron n 87: pieces 61952 corners 277736 dist 3541 angles 28792 faces free/part/whole 245720/183744/4200 exposed [np.int64(367512), np.int64(371712)] t 1272s
+PROGRESS 0.889 octahedron n 88: pieces 63368 corners 284096 dist 3717 angles 29504 faces free/part/whole 251360/187968/4248 exposed [np.int64(375960), np.int64(380208)] t 1274s
+PROGRESS 0.890 octahedron n 89: pieces 64800 corners 290528 dist 3707 angles 30320 faces free/part/whole 257064/192240/4296 exposed [np.int64(384504), np.int64(388800)] t 1276s
+PROGRESS 0.891 octahedron n 90: pieces 66248 corners 297032 dist 3853 angles 30800 faces free/part/whole 262832/196560/4344 exposed [np.int64(393144), np.int64(397488)] t 1278s
+PROGRESS 0.892 octahedron n 91: pieces 67712 corners 303608 dist 3891 angles 31552 faces free/part/whole 268664/200928/4392 exposed [np.int64(401880), np.int64(406272)] t 1280s
+PROGRESS 0.893 octahedron n 92: pieces 69192 corners 310256 dist 4182 angles 32192 faces free/part/whole 274560/205344/4440 exposed [np.int64(410712), np.int64(415152)] t 1282s
+PROGRESS 0.894 octahedron n 93: pieces 70688 corners 316976 dist 4058 angles 32808 faces free/part/whole 280520/209808/4488 exposed [np.int64(419640), np.int64(424128)] t 1284s
+PROGRESS 0.895 octahedron n 94: pieces 72200 corners 323768 dist 4095 angles 33568 faces free/part/whole 286544/214320/4536 exposed [np.int64(428664), np.int64(433200)] t 1286s
+PROGRESS 0.896 octahedron n 95: pieces 73728 corners 330632 dist 4345 angles 34464 faces free/part/whole 292632/218880/4584 exposed [np.int64(437784), np.int64(442368)] t 1288s
+PROGRESS 0.897 octahedron n 96: pieces 75272 corners 337568 dist 4362 angles 34848 faces free/part/whole 298784/223488/4632 exposed [np.int64(447000), np.int64(451632)] t 1290s
+PROGRESS 0.898 octahedron n 97: pieces 76832 corners 344576 dist 4418 angles 35800 faces free/part/whole 305000/228144/4680 exposed [np.int64(456312), np.int64(460992)] t 1293s
+PROGRESS 0.899 octahedron n 98: pieces 78408 corners 351656 dist 4606 angles 36592 faces free/part/whole 311280/232848/4728 exposed [np.int64(465720), np.int64(470448)] t 1295s
+PROGRESS 0.900 octahedron n 99: pieces 80000 corners 358808 dist 4381 angles 37280 faces free/part/whole 317624/237600/4776 exposed [np.int64(475224), np.int64(480000)] t 1298s
+PROGRESS 0.900 octahedron n 100: pieces 81608 corners 366032 dist 4706 angles 37952 faces free/part/whole 324032/242400/4824 exposed [np.int64(484824), np.int64(489648)] t 1300s
+PROGRESS 0.901 octahedron n 101: pieces 83232 corners 373328 dist 4870 angles 38720 faces free/part/whole 330504/247248/4872 exposed [np.int64(494520), np.int64(499392)] t 1303s
+PROGRESS 0.902 octahedron n 102: pieces 84872 corners 380696 dist 4888 angles 39248 faces free/part/whole 337040/252144/4920 exposed [np.int64(504312), np.int64(509232)] t 1305s
+PROGRESS 0.903 octahedron n 103: pieces 86528 corners 388136 dist 4921 angles 40160 faces free/part/whole 343640/257088/4968 exposed [np.int64(514200), np.int64(519168)] t 1308s
+PROGRESS 0.904 octahedron n 104: pieces 88200 corners 395648 dist 5031 angles 41000 faces free/part/whole 350304/262080/5016 exposed [np.int64(524184), np.int64(529200)] t 1310s
+PROGRESS 0.905 octahedron n 105: pieces 89888 corners 403232 dist 5093 angles 41768 faces free/part/whole 357032/267120/5064 exposed [np.int64(534264), np.int64(539328)] t 1313s
+PROGRESS 0.906 octahedron n 106: pieces 91592 corners 410888 dist 5263 angles 42440 faces free/part/whole 363824/272208/5112 exposed [np.int64(544440), np.int64(549552)] t 1316s
+PROGRESS 0.907 octahedron n 107: pieces 93312 corners 418616 dist 5486 angles 43304 faces free/part/whole 370680/277344/5160 exposed [np.int64(554712), np.int64(559872)] t 1318s
+PROGRESS 0.908 octahedron n 108: pieces 95048 corners 426416 dist 5437 angles 43880 faces free/part/whole 377600/282528/5208 exposed [np.int64(565080), np.int64(570288)] t 1321s
+PROGRESS 0.909 octahedron n 109: pieces 96800 corners 434288 dist 5256 angles 44808 faces free/part/whole 384584/287760/5256 exposed [np.int64(575544), np.int64(580800)] t 1324s
+PROGRESS 0.910 octahedron n 110: pieces 98568 corners 442232 dist 5848 angles 45696 faces free/part/whole 391632/293040/5304 exposed [np.int64(586104), np.int64(591408)] t 1327s
+PROGRESS 0.911 octahedron n 111: pieces 100352 corners 450248 dist 5648 angles 46368 faces free/part/whole 398744/298368/5352 exposed [np.int64(596760), np.int64(602112)] t 1330s
+PROGRESS 0.912 octahedron n 112: pieces 102152 corners 458336 dist 5816 angles 47272 faces free/part/whole 405920/303744/5400 exposed [np.int64(607512), np.int64(612912)] t 1333s
+PROGRESS 0.913 octahedron n 113: pieces 103968 corners 466496 dist 6091 angles 48328 faces free/part/whole 413160/309168/5448 exposed [np.int64(618360), np.int64(623808)] t 1336s
+PROGRESS 0.914 octahedron n 114: pieces 105800 corners 474728 dist 5817 angles 48808 faces free/part/whole 420464/314640/5496 exposed [np.int64(629304), np.int64(634800)] t 1340s
+PROGRESS 0.915 octahedron n 115: pieces 107648 corners 483032 dist 6044 angles 49960 faces free/part/whole 427832/320160/5544 exposed [np.int64(640344), np.int64(645888)] t 1343s
+PROGRESS 0.916 octahedron n 116: pieces 109512 corners 491408 dist 6500 angles 50696 faces free/part/whole 435264/325728/5592 exposed [np.int64(651480), np.int64(657072)] t 1346s
+PROGRESS 0.917 octahedron n 117: pieces 111392 corners 499856 dist 6254 angles 51552 faces free/part/whole 442760/331344/5640 exposed [np.int64(662712), np.int64(668352)] t 1349s
+PROGRESS 0.918 octahedron n 118: pieces 113288 corners 508376 dist 6382 angles 52504 faces free/part/whole 450320/337008/5688 exposed [np.int64(674040), np.int64(679728)] t 1352s
+PROGRESS 0.919 octahedron n 119: pieces 115200 corners 516968 dist 6381 angles 53592 faces free/part/whole 457944/342720/5736 exposed [np.int64(685464), np.int64(691200)] t 1355s
+PROGRESS 0.920 octahedron n 120: pieces 117128 corners 525632 dist 6523 angles 54240 faces free/part/whole 465632/348480/5784 exposed [np.int64(696984), np.int64(702768)] t 1359s
+PROGRESS 0.921 octahedron n 121: pieces 119072 corners 534368 dist 6707 angles 55152 faces free/part/whole 473384/354288/5832 exposed [np.int64(708600), np.int64(714432)] t 1364s
+PROGRESS 0.922 octahedron n 122: pieces 121032 corners 543176 dist 7094 angles 56016 faces free/part/whole 481200/360144/5880 exposed [np.int64(720312), np.int64(726192)] t 1370s
+PROGRESS 0.923 octahedron n 123: pieces 123008 corners 552056 dist 6871 angles 56912 faces free/part/whole 489080/366048/5928 exposed [np.int64(732120), np.int64(738048)] t 1374s
+PROGRESS 0.924 octahedron n 124: pieces 125000 corners 561008 dist 6812 angles 57912 faces free/part/whole 497024/372000/5976 exposed [np.int64(744024), np.int64(750000)] t 1378s
+PROGRESS 0.925 octahedron n 125: pieces 127008 corners 570032 dist 7337 angles 58936 faces free/part/whole 505032/378000/6024 exposed [np.int64(756024), np.int64(762048)] t 1382s
+PROGRESS 0.926 octahedron n 126: pieces 129032 corners 579128 dist 7255 angles 59448 faces free/part/whole 513104/384048/6072 exposed [np.int64(768120), np.int64(774192)] t 1386s
+PROGRESS 0.927 octahedron n 127: pieces 131072 corners 588296 dist 7284 angles 60728 faces free/part/whole 521240/390144/6120 exposed [np.int64(780312), np.int64(786432)] t 1390s
+PROGRESS 0.928 octahedron n 128: pieces 133128 corners 597536 dist 7824 angles 61592 faces free/part/whole 529440/396288/6168 exposed [np.int64(792600), np.int64(798768)] t 1394s
+PROGRESS 0.929 octahedron n 129: pieces 135200 corners 606848 dist 7336 angles 62456 faces free/part/whole 537704/402480/6216 exposed [np.int64(804984), np.int64(811200)] t 1399s
+PROGRESS 0.930 octahedron n 130: pieces 137288 corners 616232 dist 7710 angles 63504 faces free/part/whole 546032/408720/6264 exposed [np.int64(817464), np.int64(823728)] t 1403s
+PROGRESS 0.931 octahedron n 131: pieces 139392 corners 625688 dist 7890 angles 64496 faces free/part/whole 554424/415008/6312 exposed [np.int64(830040), np.int64(836352)] t 1407s
+PROGRESS 0.932 octahedron n 132: pieces 141512 corners 635216 dist 7927 angles 65200 faces free/part/whole 562880/421344/6360 exposed [np.int64(842712), np.int64(849072)] t 1412s
+PROGRESS 0.933 octahedron n 133: pieces 143648 corners 644816 dist 7997 angles 66536 faces free/part/whole 571400/427728/6408 exposed [np.int64(855480), np.int64(861888)] t 1416s
+PROGRESS 0.934 octahedron n 134: pieces 145800 corners 654488 dist 8152 angles 67616 faces free/part/whole 579984/434160/6456 exposed [np.int64(868344), np.int64(874800)] t 1419s
+PROGRESS 0.935 octahedron n 135: pieces 147968 corners 664232 dist 8108 angles 68448 faces free/part/whole 588632/440640/6504 exposed [np.int64(881304), np.int64(887808)] t 1424s
+PROGRESS 0.936 octahedron n 136: pieces 150152 corners 674048 dist 8410 angles 69248 faces free/part/whole 597344/447168/6552 exposed [np.int64(894360), np.int64(900912)] t 1429s
+PROGRESS 0.937 octahedron n 137: pieces 152352 corners 683936 dist 8685 angles 70528 faces free/part/whole 606120/453744/6600 exposed [np.int64(907512), np.int64(914112)] t 1434s
+PROGRESS 0.938 octahedron n 138: pieces 154568 corners 693896 dist 8625 angles 71248 faces free/part/whole 614960/460368/6648 exposed [np.int64(920760), np.int64(927408)] t 1439s
+PROGRESS 0.939 octahedron n 139: pieces 156800 corners 703928 dist 8437 angles 72560 faces free/part/whole 623864/467040/6696 exposed [np.int64(934104), np.int64(940800)] t 1443s
+PROGRESS 0.940 octahedron n 140: pieces 159048 corners 714032 dist 9232 angles 73688 faces free/part/whole 632832/473760/6744 exposed [np.int64(947544), np.int64(954288)] t 1448s
+PROGRESS 0.941 octahedron n 141: pieces 161312 corners 724208 dist 8897 angles 74544 faces free/part/whole 641864/480528/6792 exposed [np.int64(961080), np.int64(967872)] t 1453s
+PROGRESS 0.942 octahedron n 142: pieces 163592 corners 734456 dist 9025 angles 75504 faces free/part/whole 650960/487344/6840 exposed [np.int64(974712), np.int64(981552)] t 1458s
+PROGRESS 0.943 octahedron n 143: pieces 165888 corners 744776 dist 9465 angles 76784 faces free/part/whole 660120/494208/6888 exposed [np.int64(988440), np.int64(995328)] t 1463s
+PROGRESS 0.944 octahedron n 144: pieces 168200 corners 755168 dist 9063 angles 77552 faces free/part/whole 669344/501120/6936 exposed [np.int64(1002264), np.int64(1009200)] t 1468s
+PROGRESS 0.945 octahedron n 145: pieces 170528 corners 765632 dist 9431 angles 79008 faces free/part/whole 678632/508080/6984 exposed [np.int64(1016184), np.int64(1023168)] t 1474s
+PROGRESS 0.946 octahedron n 146: pieces 172872 corners 776168 dist 9987 angles 79936 faces free/part/whole 687984/515088/7032 exposed [np.int64(1030200), np.int64(1037232)] t 1479s
+PROGRESS 0.947 octahedron n 147: pieces 175232 corners 786776 dist 9619 angles 80944 faces free/part/whole 697400/522144/7080 exposed [np.int64(1044312), np.int64(1051392)] t 1485s
+PROGRESS 0.948 octahedron n 148: pieces 177608 corners 797456 dist 9877 angles 82000 faces free/part/whole 706880/529248/7128 exposed [np.int64(1058520), np.int64(1065648)] t 1491s
+PROGRESS 0.949 octahedron n 149: pieces 180000 corners 808208 dist 9745 angles 83168 faces free/part/whole 716424/536400/7176 exposed [np.int64(1072824), np.int64(1080000)] t 1497s
+PROGRESS 0.950 octahedron n 150: pieces 182408 corners 819032 dist 10100 angles 83968 faces free/part/whole 726032/543600/7224 exposed [np.int64(1087224), np.int64(1094448)] t 1504s
+PROGRESS 0.951 octahedron n 151: pieces 184832 corners 829928 dist 10128 angles 85216 faces free/part/whole 735704/550848/7272 exposed [np.int64(1101720), np.int64(1108992)] t 1509s
+PROGRESS 0.952 octahedron n 152: pieces 187272 corners 840896 dist 10698 angles 86440 faces free/part/whole 745440/558144/7320 exposed [np.int64(1116312), np.int64(1123632)] t 1517s
+PROGRESS 0.953 octahedron n 153: pieces 189728 corners 851936 dist 10267 angles 87496 faces free/part/whole 755240/565488/7368 exposed [np.int64(1131000), np.int64(1138368)] t 1524s
+PROGRESS 0.954 octahedron n 154: pieces 192200 corners 863048 dist 10369 angles 88736 faces free/part/whole 765104/572880/7416 exposed [np.int64(1145784), np.int64(1153200)] t 1534s
+PROGRESS 0.955 octahedron n 155: pieces 194688 corners 874232 dist 11068 angles 90176 faces free/part/whole 775032/580320/7464 exposed [np.int64(1160664), np.int64(1168128)] t 1542s
+PROGRESS 0.956 octahedron n 156: pieces 197192 corners 885488 dist 10873 angles 90752 faces free/part/whole 785024/587808/7512 exposed [np.int64(1175640), np.int64(1183152)] t 1553s
+PROGRESS 0.957 octahedron n 157: pieces 199712 corners 896816 dist 10962 angles 92328 faces free/part/whole 795080/595344/7560 exposed [np.int64(1190712), np.int64(1198272)] t 1561s
+PROGRESS 0.958 octahedron n 158: pieces 202248 corners 908216 dist 11607 angles 93448 faces free/part/whole 805200/602928/7608 exposed [np.int64(1205880), np.int64(1213488)] t 1573s
+PROGRESS 0.959 octahedron n 159: pieces 204800 corners 919688 dist 10824 angles 94552 faces free/part/whole 815384/610560/7656 exposed [np.int64(1221144), np.int64(1228800)] t 1588s
+PROGRESS 0.960 octahedron n 160: pieces 207368 corners 931232 dist 11373 angles 95704 faces free/part/whole 825632/618240/7704 exposed [np.int64(1236504), np.int64(1244208)] t 1599s
+PROGRESS 0.961 octahedron n 161: pieces 209952 corners 942848 dist 11945 angles 96880 faces free/part/whole 835944/625968/7752 exposed [np.int64(1251960), np.int64(1259712)] t 1606s
+PROGRESS 0.962 octahedron n 162: pieces 212552 corners 954536 dist 11692 angles 97744 faces free/part/whole 846320/633744/7800 exposed [np.int64(1267512), np.int64(1275312)] t 1615s
+PROGRESS 0.963 octahedron n 163: pieces 215168 corners 966296 dist 11698 angles 99168 faces free/part/whole 856760/641568/7848 exposed [np.int64(1283160), np.int64(1291008)] t 1626s
+PROGRESS 0.964 octahedron n 164: pieces 217800 corners 978128 dist 11740 angles 100488 faces free/part/whole 867264/649440/7896 exposed [np.int64(1298904), np.int64(1306800)] t 1641s
+PROGRESS 0.965 octahedron n 165: pieces 220448 corners 990032 dist 11977 angles 101680 faces free/part/whole 877832/657360/7944 exposed [np.int64(1314744), np.int64(1322688)] t 1651s
+PROGRESS 0.966 octahedron n 166: pieces 223112 corners 1002008 dist 12279 angles 102736 faces free/part/whole 888464/665328/7992 exposed [np.int64(1330680), np.int64(1338672)] t 1663s
+PROGRESS 0.967 octahedron n 167: pieces 225792 corners 1014056 dist 12673 angles 104272 faces free/part/whole 899160/673344/8040 exposed [np.int64(1346712), np.int64(1354752)] t 1673s
+PROGRESS 0.968 octahedron n 168: pieces 228488 corners 1026176 dist 12511 angles 105168 faces free/part/whole 909920/681408/8088 exposed [np.int64(1362840), np.int64(1370928)] t 1685s
+PROGRESS 0.969 octahedron n 169: pieces 231200 corners 1038368 dist 12137 angles 106624 faces free/part/whole 920744/689520/8136 exposed [np.int64(1379064), np.int64(1387200)] t 1698s
+PROGRESS 0.970 octahedron n 170: pieces 233928 corners 1050632 dist 13368 angles 107800 faces free/part/whole 931632/697680/8184 exposed [np.int64(1395384), np.int64(1403568)] t 1712s
+PROGRESS 0.971 octahedron n 171: pieces 236672 corners 1062968 dist 12827 angles 108840 faces free/part/whole 942584/705888/8232 exposed [np.int64(1411800), np.int64(1420032)] t 1723s
+PROGRESS 0.972 octahedron n 172: pieces 239432 corners 1075376 dist 13114 angles 110224 faces free/part/whole 953600/714144/8280 exposed [np.int64(1428312), np.int64(1436592)] t 1735s
+PROGRESS 0.973 octahedron n 173: pieces 242208 corners 1087856 dist 13637 angles 111840 faces free/part/whole 964680/722448/8328 exposed [np.int64(1444920), np.int64(1453248)] t 1746s
+PROGRESS 0.974 octahedron n 174: pieces 245000 corners 1100408 dist 12935 angles 112704 faces free/part/whole 975824/730800/8376 exposed [np.int64(1461624), np.int64(1470000)] t 1761s
+PROGRESS 0.975 octahedron n 175: pieces 247808 corners 1113032 dist 13235 angles 114432 faces free/part/whole 987032/739200/8424 exposed [np.int64(1478424), np.int64(1486848)] t 1775s
+PROGRESS 0.976 octahedron n 176: pieces 250632 corners 1125728 dist 14272 angles 115552 faces free/part/whole 998304/747648/8472 exposed [np.int64(1495320), np.int64(1503792)] t 1792s
+PROGRESS 0.977 octahedron n 177: pieces 253472 corners 1138496 dist 13726 angles 116672 faces free/part/whole 1009640/756144/8520 exposed [np.int64(1512312), np.int64(1520832)] t 1806s
+PROGRESS 0.978 octahedron n 178: pieces 256328 corners 1151336 dist 14007 angles 118104 faces free/part/whole 1021040/764688/8568 exposed [np.int64(1529400), np.int64(1537968)] t 1824s
+PROGRESS 0.979 octahedron n 179: pieces 259200 corners 1164248 dist 13951 angles 119664 faces free/part/whole 1032504/773280/8616 exposed [np.int64(1546584), np.int64(1555200)] t 1836s
+PROGRESS 0.980 octahedron n 180: pieces 262088 corners 1177232 dist 14272 angles 120544 faces free/part/whole 1044032/781920/8664 exposed [np.int64(1563864), np.int64(1572528)] t 1845s
+PROGRESS 0.981 octahedron n 181: pieces 264992 corners 1190288 dist 14316 angles 121984 faces free/part/whole 1055624/790608/8712 exposed [np.int64(1581240), np.int64(1589952)] t 1854s
+PROGRESS 0.982 octahedron n 182: pieces 267912 corners 1203416 dist 15264 angles 123448 faces free/part/whole 1067280/799344/8760 exposed [np.int64(1598712), np.int64(1607472)] t 1863s
+PROGRESS 0.983 octahedron n 183: pieces 270848 corners 1216616 dist 14493 angles 124760 faces free/part/whole 1079000/808128/8808 exposed [np.int64(1616280), np.int64(1625088)] t 1872s
+PROGRESS 0.984 octahedron n 184: pieces 273800 corners 1229888 dist 14531 angles 126008 faces free/part/whole 1090784/816960/8856 exposed [np.int64(1633944), np.int64(1642800)] t 1881s
+PROGRESS 0.985 octahedron n 185: pieces 276768 corners 1243232 dist 15580 angles 127736 faces free/part/whole 1102632/825840/8904 exposed [np.int64(1651704), np.int64(1660608)] t 1890s
+PROGRESS 0.986 octahedron n 186: pieces 279752 corners 1256648 dist 14924 angles 128536 faces free/part/whole 1114544/834768/8952 exposed [np.int64(1669560), np.int64(1678512)] t 1900s
+PROGRESS 0.987 octahedron n 187: pieces 282752 corners 1270136 dist 15222 angles 130248 faces free/part/whole 1126520/843744/9000 exposed [np.int64(1687512), np.int64(1696512)] t 1910s
+PROGRESS 0.988 octahedron n 188: pieces 285768 corners 1283696 dist 16208 angles 131760 faces free/part/whole 1138560/852768/9048 exposed [np.int64(1705560), np.int64(1714608)] t 1920s
+PROGRESS 0.989 octahedron n 189: pieces 288800 corners 1297328 dist 15133 angles 133056 faces free/part/whole 1150664/861840/9096 exposed [np.int64(1723704), np.int64(1732800)] t 1930s
+PROGRESS 0.990 octahedron n 190: pieces 291848 corners 1311032 dist 15868 angles 134584 faces free/part/whole 1162832/870960/9144 exposed [np.int64(1741944), np.int64(1751088)] t 1940s
+PROGRESS 0.991 octahedron n 191: pieces 294912 corners 1324808 dist 16440 angles 135800 faces free/part/whole 1175064/880128/9192 exposed [np.int64(1760280), np.int64(1769472)] t 1950s
+PROGRESS 0.992 octahedron n 192: pieces 297992 corners 1338656 dist 16154 angles 136808 faces free/part/whole 1187360/889344/9240 exposed [np.int64(1778712), np.int64(1787952)] t 1960s
+PROGRESS 0.993 octahedron n 193: pieces 301088 corners 1352576 dist 16210 angles 138744 faces free/part/whole 1199720/898608/9288 exposed [np.int64(1797240), np.int64(1806528)] t 1970s
+PROGRESS 0.994 octahedron n 194: pieces 304200 corners 1366568 dist 16576 angles 140152 faces free/part/whole 1212144/907920/9336 exposed [np.int64(1815864), np.int64(1825200)] t 1981s
+PROGRESS 0.995 octahedron n 195: pieces 307328 corners 1380632 dist 16444 angles 141528 faces free/part/whole 1224632/917280/9384 exposed [np.int64(1834584), np.int64(1843968)] t 1991s
+PROGRESS 0.996 octahedron n 196: pieces 310472 corners 1394768 dist 16849 angles 142776 faces free/part/whole 1237184/926688/9432 exposed [np.int64(1853400), np.int64(1862832)] t 2003s
+PROGRESS 0.997 octahedron n 197: pieces 313632 corners 1408976 dist 17231 angles 144600 faces free/part/whole 1249800/936144/9480 exposed [np.int64(1872312), np.int64(1881792)] t 2018s
+PROGRESS 0.998 octahedron n 198: pieces 316808 corners 1423256 dist 17133 angles 145464 faces free/part/whole 1262480/945648/9528 exposed [np.int64(1891320), np.int64(1900848)] t 2038s
+PROGRESS 0.999 octahedron n 199: pieces 320000 corners 1437608 dist 16523 angles 147384 faces free/part/whole 1275224/955200/9576 exposed [np.int64(1910424), np.int64(1920000)] t 2057s
+PROGRESS 1.000 octahedron n 200: pieces 323208 corners 1452032 dist 18302 angles 148824 faces free/part/whole 1288032/964800/9624 exposed [np.int64(1929624), np.int64(1939248)] t 2077s
+octahedron {'angles_equal_21dec': True, 'unit_triangle_multiplicity_le_2': True, 'python_recount_equal': True, 'nbf': 5, 'control_build_only_differs': True, 'control_removed_window_changes_surface': True, 'ok': True}
+ corners [31, 128, 296, 536, 848, 1232, 1688, 2216, 2816, 3488, 4232, 5048, 5936]
+ dist [3, 8, 13, 18, 25, 33, 42, 51, 64, 70, 87, 101, 115]
+ free/part/whole [(32, 0, 24), (104, 48, 72), (240, 144, 120), (440, 288, 168), (704, 480, 216), (1032, 720, 264)]
+FINAL ok
+[exit 0]
