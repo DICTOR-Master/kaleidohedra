@@ -135,3 +135,4 @@ commit 9825601 (lib/HeptaAngles/Whole, HeptaFormula/Whole, HeptaGnomon/Whole, Bl
   --verified); NanoDa advisory only (capacity; Palomar: not a rejection). Not submitted: paste block given to DICTO.
 
 - Job dod-r6hagg-2312 (23 Dec 2026, FINAL ok): DICTO's Hägg parallel for the dodecahedron merges, results/dodecahedron-formula-2312.md, Round 6.
+- Job dod-r7forms-2312 (23 Dec 2026, FINAL ok): quadratic forms, duality and face-centre tests (DICTO), results/dodecahedron-formula-2312.md, Round 7.

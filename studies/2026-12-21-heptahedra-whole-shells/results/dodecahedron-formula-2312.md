@@ -4461,3 +4461,130 @@ The head (the study's geometry, the partner, the sectors, property (S)) is that 
     insc, _, _, _ = lsq(BASES['1, Hq (candidates on h pairs)'], [3 * x + 7 for x in Hq]); print('control (3 Hq + 7 must be in the span of 1, Hq):', insc)
     print('FINAL ok' if okf and insc else 'FINAL CHECK')
 ```
+
+## Round 7: quadratic forms (DICTO)
+
+DICTO's challenge: "I don't believe you can get a closed formula for the icosahedron but not for the dodecahedron." Three further ideas of his are tested here: the duals "should have the same sort of inverse relationship as cube and octahedron" (part 5), the extra face-centre step of the construction as "the same genesis of difference" (part 6), and the ratio of about four between each face-centre solid and its dual (part 7). All checks are exact (integers and fractions), run on shells 1..320. With Claude (Anthropic).
+
+### Result
+
+No closed formula for a(n) was found. The representation numbers of the quadratic forms behind the merges do not give one: fitted exactly on shells 1..200, no basis predicts a single shell of 201..320. What is settled:
+
+1. The forms are identified, and they all have class number one. So the obstacle is not the one of class number > 1 in a genus. A divisor-character formula for r_Q(m) exists and was put in the basis; it still does not fit.
+2. The exact obstacle is named: the link count of a level pair is a count of coprime lattice points of a triangle inside a region whose boundary is a true conic in 40 of 54 cases and a pair of lines over ℚ(√5) in 4, with a divisibility condition whose modulus grows with the level. It is not a value r_Q(m) at an argument fixed by n.
+3. The duality does not carry a formula across. The free part does transfer exactly (F(n) of the dodecahedron is the icosahedron's formula with cone numbers changed), and the exact difference is X(n), all of it, at all 320 shells.
+4. The face-centre step is not the source. The cube has it and is closed; the icosahedron with a face-centre step added shows no hard pair; the dodecahedron cut without face centres still shows them.
+5. The growth constants are explained exactly by cone numbers; the cube to octahedron ratio is exactly 4 and does not predict the dodecahedron to icosahedron ratio, and no part of the mismatch sits in X(n).
+
+### 1. The forms
+
+For an ordered pair of cones (j, i) and a node ray t of cone j, the partner is t′ ∝ Q(t) (three integer quadratic forms Cn_r(t)), its level is s′ = q(t)/g(t) with q = Cn_0 + Cn_1 + Cn_2 and g(t) the content (gcd) of Q(t), and the multiplier is u(t) = X(t) + Y(t)√5 with X, Y integer linear forms.
+
+- Norm form. For every one of the 18 orbits (108 quadratic h pairs) the form that governs the content is N(t) = X(t)² − 5Y(t)²: the binary form x² − 5y² of discriminant 20 (the order ℤ[√5] of ℤ[φ]) in two integer linear forms; as a ternary form it has rank 2. On a wall (one entry of t zero) it restricts to a binary form of discriminant 20m², m a 2×2 minor of (X; Y): the values found are 0, 80, 320, 720, 2880, 11520, 50000, 72000, 162000, 288000, 1800000, 2592000, 7200000, all 20 times a square. So the wall part of X_quad − Iq has the same family of forms (orders of ℚ(√5)); the axis-class part is governed by the conics D_ji of round 5.
+- Content law (checked on all primitive t of level ≤ 60 with partner inside the cone, all 18 orbits): g(t) divides Δ·c(t)·N₁(t), with c = gcd(X, Y), N₁ = |X² − 5Y²|/c² and Δ = 1 for ten orbits, Δ ∈ {1, 3} for eight. Proved: nothing beyond the check; the divisibility is observed, not derived.
+- Classes. Over ℤ: discriminant 20 has one class (x² − 5y², equivalent to its negative because the unit 2 + √5 = φ³ has norm −1); the class number of the order of conductor 2 is h = 1·2·(1 + 1/2)/3 = 1 by the class-number formula for orders (index of units 3). Over ℤ[φ]: discriminant 5, x² + xy − y², class number 1. One class per genus in both cases. This is computed by hand from the standard formula, not machine-checked.
+- Consequence. With one class per genus the number of representations (up to units) is a divisor sum of the character: ρ(m) = Σ_{d|m} χ₅(d) is the number of ideals of ℤ[φ] of norm m (Dirichlet; see D. A. Cox, Primes of the Form x² + ny², the chapters on genus theory and on orders; theorem numbers not checked against the book). So the case "class number > 1 within a genus, no multiplicative formula" does not occur here. All 7871 different norms N₁ of the links are norms of ℤ[φ] (inert primes to even powers): True.
+- The level forms q of the partner are ternary with Gram determinants 2, 0, −800, 600, −18, −20, −300, 18 over the orbits (each value twice, by the reverse pair).
+
+Forms of the orbits (pair; X; Y; q as upper triangle; determinant):
+
+    (0,10)  X [-1,-2,6]    Y [-1,-4,0]   q [-1,-4,0,-2,-5,3]     2
+    (0,11)  X [0,-2,1]     Y [0,0,1]     q [0,-2,3,-2,-1,6]      0
+    (0,25)  X [5,25,-15]   Y [-1,5,-15]  q [1,10,-5,25,-5,-30]   -800
+    (0,42)  X [-5,25,-40]  Y [9,15,0]    q [2,15,0,25,10,-20]    600
+    (5,6)   X [0,-2,1]     Y [0,0,1]     q [0,-3,5,-3,2,6]       -18
+    (5,15)  X [-1,3,-4]    Y [1,3,0]     q [1,8,-1,6,6,-2]       -20
+    (5,23)  X [5,20,-15]   Y [-3,0,-15]  q [-1,0,-15,10,-30,-30] -300
+    (6,5)   X [2,8,-5]     Y [0,0,-3]    q [1,5,-5,4,-2,-5]      -18
+    (6,15)  X [-1,3,-5]    Y [1,3,-1]    q [1,8,-5,6,1,-5]       18
+
+The other nine orbits, (10,0), (10,11), (10,25), (11,0), (11,10), (15,5), (15,6), (15,23), (15,51), repeat these forms.
+
+### 2. The arithmetic functions and the link kernel
+
+- Kernel. R(s, o; s′, o′) = number of ordered links between a ray of level s and a ray of level s′ (o, o′ mark one odd entry). With both levels ≤ 643: 2,546,832 links in 171,651 classes, on 146,390 of 413,449 level pairs; largest R 132; links with coprime levels 1,907,016, with a common factor 639,816. Iq(n) rebuilt from the kernel and the presence rule equals round 6: first terms 0, 0, 12, 24, 0, 72, 84, 102, 42, 114, 72, 96, …; total over 1..320: 226,188 (equal).
+- The ratio c·N₁/g is small for many links (4: 290,556; 2: 176,712; 44: 158,460; 4/3: 132,828; 10: 111,756; …), but takes 1000 different values up to 41,620; 1,680,156 of the links have an inert prime in the norm.
+- Row sums of the kernel show no relation to ρ(s): links with s′ ≤ 4s, s = 3..14: 12, 36, 36, 72, 48, 156, 144, 156, 216, 192, 240, 312, against ρ(s) = 0, 1, 1, 0, 0, 0, 1, 0, 2, 0, 0, 0.
+- Functions built, at the five arguments m ∈ {n, n+1, n+2, 2n+1, 2n+3} of Ψ: d(m), ρ(m), Σ_{d|m} ρ(d) (the partial sums over the levels dividing m), the number of divisors divisible by 5, all products ρρ, dρ, dd, the products of the sums, and 1, n, n².
+
+### 3. Exact least squares, fitted on 1..200, predicted on 201..320
+
+| target | basis (number of functions) | fit 1..200 exact | unexplained on 1..200 | shells of 201..320 predicted exactly | largest error |
+|---|---|---|---|---|---|
+| Iq | divisor words of round 6 (21) | no | 7.90 % | 0 of 120 | 436.7 |
+| Iq | + χ₅ functions (76) | no | 5.19 % | 0 of 120 | 525.3 |
+| Iq | + n, n², products of sums (93) | no | 3.44 % | 0 of 120 | 772.4 |
+| X_quad − Iq | 21 | no | 27.60 % | 0 of 120 | 1217.5 |
+| X_quad − Iq | 76 | no | 20.19 % | 0 of 120 | 1165.8 |
+| X_quad − Iq | 93 | no | 4.45 % | 0 of 120 | 721.0 |
+| X_quad | 21 | no | 13.19 % | 0 of 120 | 1263.8 |
+| X_quad | 76 | no | 9.47 % | 0 of 120 | 1264.2 |
+| X_quad | 93 | no | 2.60 % | 0 of 120 | 836.6 |
+
+Controls: the must-pass series 2d(n)ρ(n+1) + 3Σ_{d|2n+3}ρ(d) + 7 is fitted exactly and predicted exactly at 120 of 120 shells; the must-fail series Iq(n) + ρ(n)ρ(n+1)ρ(n+2) is not (0 of 120). More functions lower the error inside 1..200 and raise it outside (for Iq the prediction error grows from 20 % to 49 % of the variance): the sign of fitting noise, not of a formula.
+
+### 4. The exact obstacle
+
+Not found, with the reason. A formula of divisor-character type needs the link count of a level to be a function of the divisors of a number fixed by n. Here it is not:
+
+1. For a ray t of level s the partner exists inside cone i when the three forms Cn_r(t) have one sign. Among the 54 boundary curves Cn_r = 0 of the 18 orbits, 40 are true conics (determinants ±2, ±4, ±6, ±60, ±120, ±250, …, ±15000), 4 are pairs of lines over ℚ(√5), 10 are pairs of rational lines. So the region of the level triangle is curved or has golden sides.
+2. Inside the region the partner level is s′ = q(t)/g(t), and a link in shell n needs s′ within the level ranges of n, so g(t) ≥ q(t)/(2n+3): t must lie in a sublattice fixed by an ideal of ℤ[φ] of norm comparable to s² at least divided by a bounded factor, that is, of index comparable to the number of points of the triangle.
+3. So each kernel value is a count of coprime lattice points in a curved or golden-sided region lying on a sublattice as coarse as the region. For the golden links (round 3) the same count has rational straight sides and a fixed modulus 36, and that is exactly why the maps A–E give totient sums. For the cube the count is q4(m) = #{r < m/4 coprime to m}: a rational interval.
+4. What can exist: the limit (proved, round 5), the bound X(n) = O(n^{3/2+ε}), the kernel R as an exact finite rule, and class-number-one formulas for the norms. What is not shown impossible: a formula of another type. The statement proved here is narrow: X_quad, Iq and X_quad − Iq are not in the span of the 93 functions above on 1..320, and the class-number explanation is ruled out.
+
+Obstacle to a proof of impossibility: no theorem known to us says that such lattice-point counts in conic regions have no finite expression; this stays open.
+
+### 5. DICTO's duality (cube and octahedron as the model)
+
+(a) Cube and octahedron. The formulas (checked against the study's terms at 121 and 201 shells): fO(n) = 4(Σφ[even m ≤ n+1] + Σφ[odd m ≤ 2n+3]), fC(n) = 6(Σφ[2..2n+3] + 1 + 2Σ q4[odd m, 2n+5..4n+5]). Tested as an exact transform: is one a combination of the other at arguments n+k (k = 0..3), 2n+k (0..5), 4n+k (0..7), ⌊(n+k)/2⌋ (0..3), plus a quasi-polynomial (period 2 and 3, degree 2)? 31 functions, fitted on 1..200. Cube from octahedron: not exact, 0 of 120 shells predicted, largest error 124.9. Octahedron from cube: not exact, 0 of 120, largest error 412.8. Control that must be exact (3fO(2n+1) − fO(n) + 5n): exact, 120 of 120. So there is no shift, rescaling or inclusion-exclusion in this family; what the two share is the type (totient sums over level ranges) and the leading term: fC(n) − fO(2n) = 40, 64, 84, 88, 116, 140, …; fC(n) − fO(2n+1) = 8, 8, 4, 24, 20, 4, 24, 36, 12, 32, …, small and irregular. Tetrahedron (self-dual): not obtained from the octahedron family (0 of 120, largest error 3373.3); from its own family it is exact, a trivial control because that family contains the formula itself.
+
+(b) Icosahedron to dodecahedron. The free count transfers exactly: F(n) of the dodecahedron lies in the icosahedron family (exact on 1..200, 120 of 120 predicted), and in closed terms G(n) = (12/10)·(axis part of the icosahedron formula, 10Ψ(n)) + 216n² + 258n + 129 + 3(−1)ⁿ − 120[3|n] equals F(n) at all 320 shells. The exact difference series is G(n) − a(n) = 36, 72, 132, 204, 180, 348, 456, 420, 456, 576, 480, 684, …: it equals X(n) at all 320 shells; it equals X_quad at 0 shells and is zero at 0 shells. a(n) itself is not in the icosahedron family (0 of 120, largest error 3147.7). So the duality gives the free part exactly and nothing of the merges.
+
+(c) Polarity of the cone frames. With the two solids in dual position (icosahedron face centres parallel to dodecahedron corners: 20 of 20; dodecahedron face centres parallel to icosahedron corners: 60 of 180 cone corners), the polar of an icosahedron cone is spanned by three two-fold axes (edge-midpoint directions: 60 of 60 generators) and is a dodecahedron cone in 0 of 20 cases. Polarity does not map cone pairs to cone pairs, so property (S) has nothing to map across. This is the exact point where the duality breaks: the dodecahedron's cones are not the polars of the icosahedron's, they are a cut of each pentagon's cone into pieces; and the axis changes its kind, since a corner of one solid is a face centre of the other. The axis decides: the icosahedron about its corner (five-fold) has 80 quadratic pairs, all with (S), and no merge inside both cones; the same icosahedron about a face centre (three-fold, the position dual to the dodecahedron's corner axis) has 216 quadratic pairs, of which 24 fail (S) and 12 carry merges inside both cones (sample at level 10). The dodecahedron about a face centre (five-fold) still has 200 quadratic pairs failing (S), 100 with inside merges (level 10). So the 312 against none is not a failure of polarity to preserve (S); it compares two different positions of the axis and two different cuts.
+
+### 6. DICTO's extra step (face centres)
+
+(a) The dodecahedron's ordered pairs by the relation of their two faces (level 18; relation 0 = same pentagon, 1 = adjacent pentagons, 2 = pentagons at the second distance, 3 = opposite):
+
+| relation | quadratic, (S) fails, merges inside | quadratic, (S) fails, none | quadratic, (S) holds | linear, merges inside | linear, (S) fails, none | linear, (S) holds |
+|---|---|---|---|---|---|---|
+| same face | 24 | 24 | 72 | 24 | 0 | 12 |
+| adjacent | 72 | 36 | 804 | 24 | 12 | 0 |
+| second | 12 | 96 | 804 | 0 | 36 | 0 |
+| opposite | 0 | 48 | 72 | 0 | 72 | 12 |
+
+The 108 are 24 + 72 + 12: two thirds lie across adjacent pentagons, not inside one pentagon; the 312 quadratic (S)-failing pairs are spread 48, 108, 108, 48 over all four relations. Neither set is the set of pairs sharing a face-centre wall.
+
+(b) Cube (cones: centre, face centre, two ends of an edge; rational coordinates): 132 ordered pairs off the axis; (S) fails for 36 (12 across adjacent faces with sectors apart, 12 across adjacent faces with sectors meeting, 12 across opposite faces); in the same face (S) holds for all 12. So the cube has (S)-failing pairs and is closed. What saves it is the rational coordinates: every cone projects onto a lattice of rank 2 in the rational plane across the axis, the angle classes are points of the rational projective line, and they are counted directly by coprime pairs (totients and q4), whatever the cones overlap. In the dodecahedron a cone projects onto a rank-3 lattice in ℚ(√5)², no ray of a cone merges with another of the same cone, and every merge between cones is a separate coincidence. The face-centre step alone does not break closure.
+
+(c) Controls with the step moved (samples of integer rays, level 8; property (S) and partners only, no shell count was built for these):
+
+- Icosahedron with a face-centre step added (60 cones: face centre and two ends of an edge), corner axis: 870 pairs; 720 quadratic, all with (S); merges inside both cones: 0. 10 cones with a degenerate projection were left out. The hard part does not appear.
+- Dodecahedron without face centres (each pentagon cut by diagonals from one corner, 36 cones, corners only), corner axis: 756 pairs; quadratic with (S) failing 250, of which 116 carry merges inside both cones. The hard part stays.
+
+So the hard part does not move with the face-centre step. It goes with the dodecahedron's own directions about a three-fold axis (and, by part 5(c), also appears for the icosahedron once its axis is three-fold). Gap: these are samples at one level; a whole-shell count for the variant cuts was not built.
+
+### 7. DICTO's ratio of about four
+
+Exact constants from the proved formulas, with Σφ[m ≤ x] ≈ 3x²/π², odd m: 2x²/π², even m: x²/π², and q4(m) ≈ φ(m)/4:
+
+- Octahedron: 4(1 + 8)n²/π² = 36n²/π² (≈ 3.648 n²).
+- Cube: 6(12 + 2·(32 − 8)/4)n²/π² = 144n²/π² (≈ 14.590 n²).
+- Ratio cube : octahedron = 4 exactly. At n = 320 the terms are 1,509,288 and 378,352 (ratio 3.989); the quoted 14.96 and 3.72 are finite-n values.
+- Where the 4 comes from: 6 sectors against 4 (factor 3/2), and per sector 24n²/π² against 9n²/π² (factor 8/3): the cube's levels run to 2n+3 in full and to 4n+5 by quarters, the octahedron's to n+1 (even) and 2n+3 (odd).
+- Icosahedron: 45 + 90/π² = 10·(9/2) + 10·(9/π²): 10 cones off the axis, each giving (9n² − 3n + 2)/2 classes, and 10 axis cones giving Ψ(n) ≈ 9n²/π² each.
+- Dodecahedron: 216 + 108/π² = 48·(9/2) + 12·(9/π²): 48 cones off the axis and 12 axis cones, the same two per-cone constants.
+- Ratio dodecahedron : icosahedron = (216 + 108/π²)/(45 + 90/π²) ≈ 4.193; by parts 48/10 = 4.8 in the rational part and 12/10 = 1.2 in the 1/π² part.
+
+The cube to octahedron relation does not predict it: 4·(45 + 90/π²) = 180 + 360/π². The mismatch is +36 in the rational part and −252/π² in the 1/π² part, and both are cone numbers (48 = 60 − 12 against 10 = 20 − 10), with identical per-cone constants 9/2 and 9/π². The two pairs of duals are of different kinds: cube and octahedron have only totient terms (every cone rational, rank 2), the golden pair has a polynomial term because cones off the axis have rank 3. Nothing of the mismatch lies in the merges: X(n) = O(n^{3/2+ε}) contributes zero to both constants (round 5). So the ratio does not locate the extra part of the dodecahedron; the extra part is below the n² scale.
+
+### Not settled
+
+- A closed form for X_quad, Iq or X_quad − Iq: not found; obstacle in section 4.
+- The content law g | Δ·c·N₁: checked to level 60, not derived.
+- The variant cuts of part 6(c) and the face-axis positions of part 5(c): samples at levels 8 and 10 only.
+- The class numbers and the character formula are quoted from the standard theory; theorem numbers not checked.
+
+### Programs (scratch, not in the study folder)
+
+r7.py (forms, content law, kernel, least squares; job dod-r7forms-2312, FINAL ok), r7reg.py (boundary curves and wall discriminants), r7dual.py (transform tests, FINAL ok), r7pol.py (polar frames and face-axis positions), r7gen.py (face relations and variant cuts), r7cube.py (cube pairs).
