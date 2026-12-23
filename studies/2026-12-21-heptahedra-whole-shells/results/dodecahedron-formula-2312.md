@@ -6502,3 +6502,289 @@ print('S1 at n = (w^2 - 3)/2, w = 7, 11, 13, 17, 19, 23 (n = %s): %s ; phi(w)/2 
 E2 = [Iq[n] - kap[n] for n in range(N + 1)]; print('what is left: E2 = Iq - kappa ; E2 >= 0 at every shell:', all(x >= 0 for x in E2[1:]), '; share of X per block of 80 shells:', ['%.3f' % (sum(E2[a:a + 80]) / sum(X[a:a + 80])) for a in (1, 81, 161, 241)])
 print('FINAL ok')
 ```
+
+## Round 13: golden splits, Aequi and Hägg words (DICTO)
+
+Idea credits, all DICTO, 23 Dec 2026: the icosahedron with 20 Kions; the Cleo star; Kepler's five cubes as a split of the count; the dodecahedral fair dice (Aequus RDD-24 first, then CD-18, DI-32, OD-20, DRT-42), each one solid carrying both parents' planes; the Hägg parallel revisited as a "word" of the five level numbers; the φ³ nesting and the swept dodecahedra family. With Claude (Anthropic).
+
+### Result
+
+- **No split explains Iq − κ.** For every solid placed on the dodecahedron as in DICTO's studies, the heptahedra were built the #126 way and the angles about D's corner axis compared with D's, shells 1..40, with D's classes marked by kind (IIq = the classes of Iq). The best split shares 5.4 % of D's angles and 24 % of the Iq classes; the leftover is never close to Iq − κ. Exact counts, shells 1..40 (D: 5,241,528 angles; 7,308 classes of kind IIq):
+
+| split | its own angles | common with D | leftover of D | Iq classes it holds |
+|---|---|---|---|---|
+| (a) core icosahedron (D = icosahedron + 20 Kions) | 5,649,660 | 104,316 (2.0 %) | 5,137,212 | 1,380 (18.9 %) |
+| (b) Cleo star (same cones, tips at D's corners) | 5,638,896 | 100,596 (1.9 %) | 5,140,932 | 1,572 (21.5 %) |
+| (c) a cube through the axis corner (two of Kepler's five) | 362,316 | 1,494 (0.03 %) | 5,240,034 | 72 (1.0 %) |
+| (c) a cube not through it (three of the five) | 2,524,344 | 45,456 (0.9 %) | 5,196,072 | 896 (12.3 %) |
+| (d) rhombic dodecahedron of RDD-24 | 383,400 | 1,494 | 5,240,034 | 72 |
+| (d) cube of CD-18 | 362,316 | 1,494 | 5,240,034 | 72 |
+| (d) icosahedron of DI-32 | as (a) | | | |
+| (d) octahedron of OD-20 | 574,908 | 1,494 | 5,240,034 | 72 |
+| (d) triacontahedron of DRT-42 | 10,246,320 | 285,216 (5.4 %) | 4,956,312 | 1,764 (24.1 %) |
+
+- **The smallest leftover** is the triacontahedron's (DRT-42), then the icosahedron's and the Cleo star's. All three are golden solids; the three solids in pyritohedral position (cube, rhombic dodecahedron, octahedron) share with D exactly the same 1,494 angles, shell by shell, the angles that do not depend on the roof height (round 12).
+- **One real effect, a statistical tendency.** D's merge classes are far more often icosahedron angles than D's single rays are: 18.9 % of the Iq classes, 7.7 % of the golden classes (maps A, B), 30.3 % of the classes with an axis class, 30.6 % of the wall classes, against 1.9 % of the single rays. Merges sit on simple directions, and simple directions are shared. It does not give a formula: four fifths of the Iq classes are in none of these solids.
+- **(e) Hägg words.** 12·L(n) is linear in the word: exactly 3n − 3 on the class n ≡ 1 mod 4 (proved in round 11, checked on 1..320), exactly affine on 3 of 12 classes mod 12 and 21 of 60 mod 60, and within 0.3 % of the variance overall; the rest is its totient term c′. No other family is: S1, S4a, S4b, Q1..Q4 and Iq − κ are affine on no class, and a word of the letters [k | one of the five numbers] predicts none of them out of sample (unexplained share 0.90 to 1.25; Iq − κ 1.19, with the finer word 1.04; shuffled words give 1.3 to 4.1). X_lin is partly linear in the finer word (0.137 left). The Hägg parallel holds for L and stops there.
+- **(f)** a(⌊φ³n⌋)/a(n) = 17.52 ± 0.13 for n = 26..75 (φ⁶ = 17.94; the quotient of two quadratics); X(⌊φ³n⌋)/X(n) = 2.86 ± 0.83, no better than X(4n)/X(n) = 3.04 ± 0.59, and never exactly 4. No φ³ law. The swept dodecahedra family was not built: its corners are not in this study's data. If they are polynomial in μ, the argument of Theorem 12.3 applies to it word for word (a general member has no golden merge), so it cannot do more than the pyritohedron family did; this is a remark, not a result.
+
+### 1. The constructions (r13a.py)
+
+All solids in D's coordinates, all counts about D's corner axis A, node triples of round 1, exact arithmetic in ℤ[φ].
+- (a) Core icosahedron: corners at the directions of D's face centres, (±1, 0, ±φ) and cyclic images; its face centres point at D's corners, so A is a face axis of it. 60 cones (centre; face centre; edge). A Kion is the part of D beyond one of its faces, inside that face's cone; the Kions add no cone of their own, so the split is the icosahedron's count against D's.
+- (b) Cleo star: the same 20 face cones with the tip at twice the face centre (the centre pyramid turned outward; the tips are D's corners when the icosahedron's inradius is half D's circumradius). 60 cones (centre; tip; edge).
+- (c) Kepler's five cubes: the five sets of 8 corners of D. Two hold A and give the same row; the other three give the same row.
+- (d) The dice by their planes only, as DICTO set: each die's planes are the union of its two parents' face planes; no plane is shared between D and the other parent in any of the five (the normals are different orbits: D's 12 against the rhombic dodecahedron's 12, the cube's 6, the icosahedron's 20, the octahedron's 8, the triacontahedron's 30). So the comparison is parent against parent: the other parent's whole-shell count about the axis, and the angles common with D. The pyritohedral dice (RDD-24, CD-18, OD-20) have the parent in the position of Euclid's cube, turned so that the cube corner is A.
+- The die's own count is not given. Obstacle: its corners depend on the depth of the planes, the fairness slide, which is a solid-angle condition and not a number of ℚ(√5); no exact cone lattice exists for the die itself.
+
+Controls: D's count in this run equals a(n) at every shell 1..40; the cube through A reproduces the cube terms of the study (96, 192, 300, …) and the common count of round 12 (18, 24, 24, 18, …); the kinds reproduce round 11 at shell 3 (12 Iq classes, 12 golden, 12 with an axis class).
+
+### 2. Reading the table
+
+- (a), (b): the icosahedron's own count is about the size of D's (it has 60 cones too), but the two sets of angles are nearly disjoint: 2 % common, falling with n (4.5 % at shell 10, 2.5 % at 20, 1.5 % at 40). The icosahedron's cones aimed at D's corners do not carry Iq: 18.9 % (Cleo star 21.5 %) of the Iq classes are among their angles.
+- (c): the count does not split over the five cubes. The five together hold at most 1,494·2 + 45,456·3 = 139,356 of D's 5,241,528 angles (2.7 %).
+- (d): RDD-24, "the all-dodecahedral one", shares with D only the 1,494 angles that every member of the pyritohedron family has.
+- Whether a leftover explains Iq − κ: Iq − κ over shells 1..40 is of the order of the 7,308 Iq classes; every leftover is above 4.9 million. Inside the Iq classes the best cover is 24 %.
+
+### Not settled
+
+1. Iq(n) and κ(n): unchanged from round 12 (the counting lemma; the triple coincidences).
+2. The dice's own counts (obstacle: the depths are not in ℚ(√5)).
+3. The swept dodecahedra family (not built; corners not at hand).
+4. The enrichment of merge classes among the icosahedron's angles is a tendency without a law.
+
+### Check output of round 13
+
+r13b.py (table from r13a.py 40; shells 38..40 were run separately with the same program):
+
+```
+shells 1..40. D: angles 5241528 ; classes by kind: IIq 7308, IIlin 11340, IX 4116, IW 10848, single 5207100
+solid                               angles    common  leftover | common with D by kind of D class:    IIq  IIlin     IX     IW   single | share of D         | share of IIq
+icosahedron (core)                 5649660    104316   5137212 |                                           1380    876   1248   3324    96684 |         0.0199 | 0.1888
+Cleo star                          5638896    100596   5140932 |                                           1572    456   1032   2460    94308 |         0.0192 | 0.2151
+cube 1 (holds A)                    362316      1494   5240034 |                                             72     12      0     96     1074 |         0.0003 | 0.0099
+cube 2 (holds A)                    362316      1494   5240034 |                                             72     12      0     96     1074 |         0.0003 | 0.0099
+cube 3                             2524344     45456   5196072 |                                            896    260    676   1384    41508 |         0.0087 | 0.1226
+cube 4                             2524344     45456   5196072 |                                            896    260    676   1384    41508 |         0.0087 | 0.1226
+cube 5                             2524344     45456   5196072 |                                            896    260    676   1384    41508 |         0.0087 | 0.1226
+cube of CD-18                       362316      1494   5240034 |                                             72     12      0     96     1074 |         0.0003 | 0.0099
+rhombic dodecahedron of RDD-24      383400      1494   5240034 |                                             72     12      0     96     1074 |         0.0003 | 0.0099
+octahedron of OD-20                 574908      1494   5240034 |                                             72     12      0     96     1074 |         0.0003 | 0.0099
+triacontahedron of DRT-42         10246320    285216   4956312 |                                           1764   1428   1116   4704   275388 |         0.0544 | 0.2414
+icosahedron (core): common(n), n = 1..20: [48, 84, 120, 276, 432, 624, 744, 756, 972, 1128, 1224, 1344, 1428, 1656, 1740, 2304, 2028, 2196, 2448, 2352] ; own count: [660, 1668, 3024, 5052, 7560, 10248, 13764, 17904, 22092, 27012, 32604, 38148]
+Cleo star: common(n), n = 1..20: [60, 120, 192, 276, 384, 564, 672, 876, 1116, 1188, 1212, 1224, 1428, 1488, 1752, 2136, 2076, 2220, 2352, 2304] ; own count: [636, 1632, 3000, 5052, 7464, 10176, 13776, 17844, 21996, 26928, 32388, 38064]
+cube 1 (holds A): common(n), n = 1..20: [18, 24, 24, 18, 24, 36, 36, 36, 36, 36, 18, 30, 30, 42, 42, 36, 30, 24, 36, 48] ; own count: [96, 192, 300, 456, 636, 828, 1080, 1356, 1620, 1944, 2316, 2700]
+cube 3: common(n), n = 1..20: [52, 88, 144, 232, 308, 368, 416, 440, 580, 664, 644, 716, 748, 772, 900, 1068, 932, 1080, 1060, 1104] ; own count: [340, 828, 1452, 2444, 3572, 4852, 6484, 8268, 10188, 12476, 14900, 17476]
+rhombic dodecahedron of RDD-24: common(n), n = 1..20: [18, 24, 24, 18, 24, 36, 36, 36, 36, 36, 18, 30, 30, 42, 42, 36, 30, 24, 36, 48] ; own count: [132, 276, 396, 576, 804, 996, 1260, 1608, 1860, 2196, 2640, 3000]
+octahedron of OD-20: common(n), n = 1..20: [18, 24, 24, 18, 24, 36, 36, 36, 36, 36, 18, 30, 30, 42, 42, 36, 30, 24, 36, 48] ; own count: [156, 324, 576, 828, 1128, 1536, 1908, 2304, 2880, 3324, 3960, 4560]
+triacontahedron of DRT-42: common(n), n = 1..20: [180, 372, 588, 912, 1332, 1584, 1932, 2304, 2664, 3120, 3264, 3708, 4296, 4668, 4848, 5484, 5700, 6096, 6588, 6708] ; own count: [1176, 2988, 5460, 9108, 13680, 18732, 25152, 32616, 39900, 49068, 59280, 69456]
+share of D's angles common, at shells 10, 20, 40: {'icosahedron (core)': ['0.0446', '0.0245', '0.0146'], 'Cleo star': ['0.0470', '0.0240', '0.0137'], 'cube 1 (holds A)': ['0.0014', '0.0005', '0.0002'], 'cube 2 (holds A)': ['0.0014', '0.0005', '0.0002'], 'cube 3': ['0.0263', '0.0115', '0.0057'], 'cube 4': ['0.0263', '0.0115', '0.0057'], 'cube 5': ['0.0263', '0.0115', '0.0057'], 'cube of CD-18': ['0.0014', '0.0005', '0.0002'], 'rhombic dodecahedron of RDD-24': ['0.0014', '0.0005', '0.0002'], 'octahedron of OD-20': ['0.0014', '0.0005', '0.0002'], 'triacontahedron of DRT-42': ['0.1234', '0.0698', '0.0395']}
+D classes of kind IIq per shell (the classes of Iq), n = 1..40: [0, 0, 12, 24, 0, 72, 84, 102, 42, 114, 72, 96, 48, 156, 168, 228, 120, 186, 150, 126, 108, 240, 288, 288, 168, 216, 240, 234, 162, 462, 360, 324, 144, 300, 240, 300, 192, 366, 390, 486]
+of them common with the icosahedron: [0, 0, 0, 0, 0, 12, 24, 18, 6, 6, 12, 12, 12, 48, 48, 84, 12, 54, 6, 6, 0, 72, 72, 48, 12, 36, 24, 78, 18, 78, 84, 60, 36, 36, 24, 60, 60, 90, 54, 78]
+with the Cleo star: [0, 0, 0, 0, 0, 12, 0, 18, 6, 42, 0, 0, 12, 24, 24, 60, 12, 54, 30, 42, 24, 48, 72, 84, 12, 48, 60, 66, 42, 138, 60, 60, 24, 48, 48, 84, 48, 90, 102, 78]
+with the triacontahedron: [0, 0, 0, 12, 0, 36, 12, 54, 18, 18, 12, 0, 0, 36, 48, 96, 12, 42, 54, 30, 36, 72, 72, 84, 24, 60, 72, 78, 54, 126, 120, 72, 36, 48, 12, 24, 24, 126, 78, 66]
+cubes 1 and 2 give equal rows: True ; cubes 3, 4, 5 equal: True ; cube 1 = cube of CD-18: True
+FINAL ok
+```
+
+r13e.py (words and the φ³ step):
+
+```
+(e1) residue classes of n on which a family is exactly a + b n (classes with at least 4 shells in 1..320); control: the same after shuffling n
+   12 L        mod 2: 0 of 2 (shuffled 0) mod 4: 1 of 4 (shuffled 0) mod 12: 3 of 12 (shuffled 0) mod 60: 21 of 60 (shuffled 0)
+   S1          mod 2: 0 of 2 (shuffled 0) mod 4: 0 of 4 (shuffled 0) mod 12: 0 of 12 (shuffled 0) mod 60: 0 of 60 (shuffled 0)
+   S4a         mod 2: 0 of 2 (shuffled 0) mod 4: 0 of 4 (shuffled 0) mod 12: 0 of 12 (shuffled 0) mod 60: 0 of 60 (shuffled 0)
+   S4b         mod 2: 0 of 2 (shuffled 0) mod 4: 0 of 4 (shuffled 0) mod 12: 0 of 12 (shuffled 0) mod 60: 1 of 60 (shuffled 0)
+   Q1          mod 2: 0 of 2 (shuffled 0) mod 4: 0 of 4 (shuffled 0) mod 12: 0 of 12 (shuffled 0) mod 60: 0 of 60 (shuffled 0)
+   Q2          mod 2: 0 of 2 (shuffled 0) mod 4: 0 of 4 (shuffled 0) mod 12: 0 of 12 (shuffled 0) mod 60: 0 of 60 (shuffled 0)
+   Q3          mod 2: 0 of 2 (shuffled 0) mod 4: 0 of 4 (shuffled 0) mod 12: 0 of 12 (shuffled 0) mod 60: 1 of 60 (shuffled 1)
+   Q4          mod 2: 0 of 2 (shuffled 0) mod 4: 0 of 4 (shuffled 0) mod 12: 0 of 12 (shuffled 0) mod 60: 1 of 60 (shuffled 1)
+   Iq - kappa  mod 2: 0 of 2 (shuffled 0) mod 4: 0 of 4 (shuffled 0) mod 12: 0 of 12 (shuffled 0) mod 60: 0 of 60 (shuffled 0)
+   X_lin       mod 2: 0 of 2 (shuffled 0) mod 4: 0 of 4 (shuffled 0) mod 12: 0 of 12 (shuffled 0) mod 60: 0 of 60 (shuffled 0)
+   12 L(n) = 3n - 3 at every n = 1 mod 4, n >= 5: True
+(e2) linear in the word (decimal, sizes only): f(n) ~ sum over the letters [k | one of the five numbers] of (c + d n); fitted on 1..200, share of the variance on 201..320 left unexplained; in brackets the same with the word of a shuffled n
+   letters 2, 3, 4, 5: 12 L 0.003 (0.926) ; S1 1.208 (1.551) ; S4a 0.901 (1.297) ; S4b 1.251 (1.663) ; Q1 1.008 (1.431) ; Q2 1.210 (1.336) ; Q3 1.171 (1.668) ; Q4 1.048 (2.110) ; Iq - kappa 1.186 (1.439) ; X_lin 0.603 (1.043)
+   finer: 2, 3, 4, 5, 7, 8, 9, 11, 13: 12 L 0.004 (1.333) ; S1 1.722 (3.618) ; S4a 1.275 (3.386) ; S4b 2.181 (3.726) ; Q1 1.352 (2.802) ; Q2 1.854 (2.645) ; Q3 1.762 (2.743) ; Q4 1.606 (4.076) ; Iq - kappa 1.039 (3.498) ; X_lin 0.137 (1.860)
+(f) the phi^3 step: m = floor(phi^3 n) = 2n + floor(sqrt(5) n), n = 1..75 (decimal):
+   a(m)/a(n): mean over n = 26..75 17.5161, spread 0.1325 ; phi^6 = 17.9443
+   X(m)/X(n): mean 2.859, spread 0.832 ; phi^3 = 4.236 ; control X(4n)/X(n): mean 3.042, spread 0.587
+   exact: shells n <= 75 with X(m) = 4 X(n): 0 ; with a(m) - 18 a(n) of constant sign: True
+FINAL ok
+```
+
+### Programs of round 13 (run in the scratch folder next to dgeo.py, r4long.py, r9d.py, r9lib.py, r12x.py and the JSON files of earlier rounds)
+
+r13a.py:
+
+```python
+# Round 13 (DICTO): golden splits of the dodecahedron. For each solid S placed on D as in DICTO's studies, the heptahedra are built the #126 way
+# (centre; face centre; edge) with the node triples of round 1, and the angles about D's corner axis A are compared with D's own, shell by shell.
+# D's classes are marked by kind as in round 11: IIq (two rays inside middle cones on a quadratic pair: the classes of Iq), IIlin (maps A, B),
+# IX (ray inside a middle cone with an axis class: planes L and conics S), IW (wall ray with interior ray), single (one ray).
+# Usage: r13a.py NMAX OUT [FIRST]
+import sys, json, itertools, math, collections
+from fractions import Fraction as Fr
+NMAX = int(sys.argv[1]); OUT = sys.argv[2]; N0 = int(sys.argv[3]) if len(sys.argv) > 3 else 1; sys.argv = [sys.argv[0], '8', '0']
+src = open('r9d.py').read(); exec(src.split("# ---------- (a) ----------")[0])
+import numpy as np
+s4 = open('r4long.py').read(); exec(s4[s4.index('def vsgn'):s4.index('def count_classes')])
+def kmulF(x, y): return (x[0] * y[0] + x[1] * y[1], x[0] * y[1] + x[1] * y[0] + x[1] * y[1])
+def kaddF(x, y): return (x[0] + y[0], x[1] + y[1])
+def ksubF(x, y): return (x[0] - y[0], x[1] - y[1])
+def kinvF(x): n = x[0] * x[0] + x[0] * x[1] - x[1] * x[1]; return (Fr(x[0] + x[1], n), Fr(-x[1], n))
+def vdotF(X, Y): return kaddF(kaddF(kmulF(X[0], Y[0]), kmulF(X[1], Y[1])), kmulF(X[2], Y[2]))
+def vsubF(X, Y): return tuple(ksubF(a, b) for a, b in zip(X, Y))
+def crossF(X, Y): return (ksubF(kmulF(X[1], Y[2]), kmulF(X[2], Y[1])), ksubF(kmulF(X[2], Y[0]), kmulF(X[0], Y[2])), ksubF(kmulF(X[0], Y[1]), kmulF(X[1], Y[0])))
+# ---- the rotation of D that takes the cube corner (1, 1, 1) to the axis corner A ----
+b = [((1, 0), (1, 0), (1, 0)), ((1, 0), (1, 0), (-1, 0)), ((1, 0), (-1, 0), (1, 0))]; Binv = [[Fr(0), Fr(1, 2), Fr(1, 2)], [Fr(1, 2), Fr(0), Fr(-1, 2)], [Fr(1, 2), Fr(-1, 2), Fr(0)]]   # rows: coordinates of e_k in b0, b1, b2
+assert all(sum(Binv[k][m] * b[m][c][0] for m in range(3)) == (1 if c == k else 0) for k in range(3) for c in range(3))
+M2 = None
+for t1 in V:
+    for t2 in V:
+        if vdotF(A, t1) == (1, 0) and vdotF(A, t2) == (1, 0) and vdotF(t1, t2) == (-1, 0):
+            T = [A, t1, t2]; M = [[(sum(Binv[k][m] * T[m][r][0] for m in range(3)), sum(Binv[k][m] * T[m][r][1] for m in range(3))) for k in range(3)] for r in range(3)]   # M[r][k] = (M e_k)_r
+            Mi = [[(int(2 * x[0]), int(2 * x[1])) for x in row] for row in M]; ap = lambda v: tuple(tuple(sum(kmulF(Mi[r][k], v[k])[c] for k in range(3)) for c in range(2)) for r in range(3))
+            if all(tuple((x[0] // 2, x[1] // 2) for x in ap(v)) in V and all(x[0] % 2 == 0 and x[1] % 2 == 0 for x in ap(v)) for v in V):
+                M2 = ap; break                                     # a rotation or a mirror image: D has both symmetries, the counts are the same
+    if M2: break
+assert M2 is not None and tuple((x[0] // 2, x[1] // 2) for x in M2(b[0])) == A
+def rot(vs): return [M2(v) for v in vs]                                  # twice the rotated vectors
+def dbl(vs): return [tuple((2 * x[0], 2 * x[1]) for x in v) for v in vs]
+# ---- convex polyhedron -> cones (C, P, Q), all scaled by one factor ----
+def hull_cones(vs, cscale=1):
+    vs = list(dict.fromkeys(vs)); faces = set()
+    for a_, b_, c_ in itertools.combinations(range(len(vs)), 3):
+        nv = crossF(vsubF(vs[b_], vs[a_]), vsubF(vs[c_], vs[a_]))
+        if nv == ((0, 0),) * 3: continue
+        sg = [sgn(vdotF(nv, vsubF(v, vs[a_]))) for v in vs]
+        if all(x <= 0 for x in sg) or all(x >= 0 for x in sg): faces.add(frozenset(i for i, x in enumerate(sg) if x == 0))
+    faces = sorted(faces, key=sorted); K = math.lcm(*[len(f) for f in faces]); cones = []
+    for f in faces:
+        C = tuple((cscale * (K // len(f)) * sum(vs[i][k][0] for i in f), cscale * (K // len(f)) * sum(vs[i][k][1] for i in f)) for k in range(3))
+        for i, j in itertools.combinations(sorted(f), 2):
+            if sum(1 for g in faces if i in g and j in g) == 2: cones.append((C, tuple((K * x[0], K * x[1]) for x in vs[i]), tuple((K * x[0], K * x[1]) for x in vs[j])))
+    return cones, len(faces)
+def sg3(k, x): return x if k > 0 else (-x[0], -x[1])
+def cyc3(a, b_, c_): return [(a, b_, c_), (c_, a, b_), (b_, c_, a)]
+Z = (0, 0); ICOV = [w for x, y in itertools.product((1, -1), repeat=2) for w in cyc3(sg3(x, ONE), Z, sg3(y, PHI))]            # (+-1, 0, +-phi) and cyclic images: the directions of D's face centres
+CUBE0 = [tuple(sg3(k, ONE) for k in s) for s in itertools.product((1, -1), repeat=3)]
+RDV = CUBE0 + [w for x in (1, -1) for w in cyc3(sg3(x, (2, 0)), Z, Z)]; OCT = [w for x in (1, -1) for w in cyc3(sg3(x, ONE), Z, Z)]; RTV = list(V) + ICOV
+def d2F(X, Y): D_ = vsubF(X, Y); return vdotF(D_, D_)
+cubes = set()
+for v in V:
+    nb = [u for u in V if d2F(u, v) == (4, 0)]
+    for x, y, z in itertools.combinations(nb, 3):
+        if d2F(x, y) == (8, 0) and d2F(x, z) == (8, 0) and d2F(y, z) == (8, 0):
+            ad = lambda *ws: tuple((sum(w[k][0] for w in ws) - (len(ws) - 1) * v[k][0], sum(w[k][1] for w in ws) - (len(ws) - 1) * v[k][1]) for k in range(3))
+            cubes.add(frozenset([v, x, y, z, ad(x, y), ad(x, z), ad(y, z), ad(x, y, z)]))
+cubes = sorted(cubes, key=lambda c: (A not in c, sorted(c))); assert len(cubes) == 5 and all(c <= set(V) for c in cubes)
+SOL = collections.OrderedDict()
+SOL['icosahedron (core)'] = hull_cones(dbl(ICOV))[0]; SOL['Cleo star'] = hull_cones(dbl(ICOV), cscale=2)[0]
+for i, c in enumerate(cubes): SOL['cube %d%s' % (i + 1, ' (holds A)' if A in c else '')] = hull_cones(dbl(sorted(c)))[0]
+SOL['cube of CD-18'] = hull_cones(rot(CUBE0))[0]; SOL['rhombic dodecahedron of RDD-24'] = hull_cones(rot(RDV))[0]; SOL['octahedron of OD-20'] = hull_cones(rot(OCT))[0]; SOL['triacontahedron of DRT-42'] = hull_cones(dbl(RTV))[0]
+print('cones per solid:', {k: len(v) for k, v in SOL.items()})
+def flatz(G): z = zproj(G); return (z[0][0], z[0][1], z[1][0], z[1][1])
+def keyrows(cones, ta, tb, tc):
+    out = []
+    for T in cones:
+        g1, g2, g3 = (flatz(G) for G in T)
+        x0 = ta * g1[0] + tb * g2[0] + tc * g3[0]; x1 = ta * g1[1] + tb * g2[1] + tc * g3[1]; y0 = ta * g1[2] + tb * g2[2] + tc * g3[2]; y1 = ta * g1[3] + tb * g2[3] + tc * g3[3]
+        yz = (y0 == 0) & (y1 == 0); onax = yz & (x0 == 0) & (x1 == 0)
+        c0 = y0 + y1; t0 = x0 * c0 - x1 * y1; t1 = x1 * c0 - x0 * y1 - x1 * y1; N = y0 * y0 + y0 * y1 - y1 * y1
+        sg = np.where(N < 0, -1, 1); t0, t1, N = t0 * sg, t1 * sg, N * sg
+        gg = np.gcd(np.gcd(t0, t1), N); gg = np.where(gg == 0, 1, gg)
+        k = np.stack([np.where(yz, 0, vsgn(y0, y1)), np.where(yz, vsgn(x0, x1), t0 // gg), np.where(yz, 0, t1 // gg), np.where(yz, 0, N // gg)], 1); out.append((k, ~onax))
+    return out
+def pack(K): return np.unique(np.ascontiguousarray(K).view([('a', K.dtype), ('b', K.dtype), ('c', K.dtype), ('d', K.dtype)]).ravel())
+L4 = json.load(open('r4long_0_320.json')); res = {k: [] for k in SOL}; dk = []; KINDS = ('IIq', 'IIlin', 'IX', 'IW', 'single')
+for n in range(N0, NMAX + 1):
+    ta, tb, tc = shell_triples(n); rows = keyrows(CONES, ta, tb, tc); KK = np.concatenate([k[m] for k, m in rows]); MM = np.concatenate([np.stack([np.full(int(m.sum()), ci), ta[m], tb[m], tc[m]], 1) for ci, (k, m) in enumerate(rows)])
+    o = np.lexsort((KK[:, 3], KK[:, 2], KK[:, 1], KK[:, 0])); KK = KK[o]; MM = MM[o]; brk = np.concatenate([[True], np.any(KK[1:] != KK[:-1], axis=1)]); st = np.flatnonzero(brk); en = np.concatenate([st[1:], [len(KK)]]); assert len(st) == L4[n]['a']
+    lab = {k: [] for k in KINDS}
+    for s, e in zip(st.tolist(), en.tolist()):
+        if e - s == 1: lab['single'].append(s); continue
+        rays = set(); axr = set(); ax = False
+        for ci, x, y, z in MM[s:e].tolist():
+            t = (x, y, z); nz = [(CONES[ci][k], t[k]) for k in range(3) if t[k]]; rid = (ci, t) if len(nz) == 3 else frozenset(nz)
+            if AXIS[ci]: ax = True; axr.add(rid)
+            else: rays.add(rid)
+        rays -= axr; I = [r for r in rays if isinstance(r, tuple)]; W = [r for r in rays if not isinstance(r, tuple)]
+        if len(rays) > 6: continue                                           # the six mirror-plane classes
+        if len(rays) + ax <= 1: lab['single'].append(s); continue
+        if len(I) >= 2: lab['IIq' if any(not linflag(x[0], y[0]) for x, y in itertools.combinations(I, 2)) else 'IIlin'].append(s)
+        if I and ax: lab['IX'].append(s)
+        if I and W: lab['IW'].append(s)
+    PD = pack(KK[st]); PL = {k: pack(KK[np.array(v, dtype=np.int64)]) if v else np.array([], dtype=PD.dtype) for k, v in lab.items()}; dk.append([int(len(PD))] + [int(len(PL[k])) for k in KINDS])
+    for name, cones in SOL.items():
+        rs = keyrows(cones, ta, tb, tc); PS = pack(np.concatenate([k[m] for k, m in rs])); res[name].append([int(len(PS)), int(len(np.intersect1d(PS, PD)))] + [int(len(np.intersect1d(PS, PL[k]))) for k in KINDS])
+    print('PROGRESS', n, dk[-1], {k: v[-1] for k, v in res.items()}, flush=True); json.dump({'D': dk, 'solids': res, 'kinds': KINDS}, open(OUT, 'w'))
+print('FINAL ok')
+```
+
+r13b.py:
+
+```python
+# Round 13: table of the golden splits (from r13a.json, shells 1..37, and r13a_38.json, shells 38..40).
+import json
+J = json.load(open('r13a.json')); J2 = json.load(open('r13a_38.json')); D = J['D'][:37] + J2['D']; S = {k: J['solids'][k][:37] + J2['solids'][k] for k in J['solids']}; N = len(D); KINDS = J['kinds']
+tot = [sum(r[i] for r in D) for i in range(6)]
+print('shells 1..%d. D: angles %d ; classes by kind: IIq %d, IIlin %d, IX %d, IW %d, single %d' % (N, tot[0], tot[1], tot[2], tot[3], tot[4], tot[5]))
+print('%-32s %9s %9s %9s | common with D by kind of D class: %6s %6s %6s %6s %8s | share of D %7s | share of IIq' % ('solid', 'angles', 'common', 'leftover', 'IIq', 'IIlin', 'IX', 'IW', 'single', ''))
+for k, v in S.items():
+    t = [sum(r[i] for r in v) for i in range(7)]
+    print('%-32s %9d %9d %9d | %39s %6d %6d %6d %6d %8d | %14.4f | %.4f' % (k, t[0], t[1], tot[0] - t[1], '', t[2], t[3], t[4], t[5], t[6], t[1] / tot[0], t[2] / tot[1]))
+for k in ('icosahedron (core)', 'Cleo star', 'cube 1 (holds A)', 'cube 3', 'rhombic dodecahedron of RDD-24', 'octahedron of OD-20', 'triacontahedron of DRT-42'):
+    v = S[k]; print('%s: common(n), n = 1..20: %s ; own count: %s' % (k, [r[1] for r in v[:20]], [r[0] for r in v[:12]]))
+print('share of D\'s angles common, at shells 10, 20, 40:', {k: ['%.4f' % (v[n - 1][1] / D[n - 1][0]) for n in (10, 20, 40)] for k, v in S.items()})
+print('D classes of kind IIq per shell (the classes of Iq), n = 1..40:', [r[1] for r in D]); print('of them common with the icosahedron:', [r[2] for r in S['icosahedron (core)']]); print('with the Cleo star:', [r[2] for r in S['Cleo star']]); print('with the triacontahedron:', [r[2] for r in S['triacontahedron of DRT-42']])
+print('cubes 1 and 2 give equal rows:', S['cube 1 (holds A)'] == S['cube 2 (holds A)'], '; cubes 3, 4, 5 equal:', S['cube 3'] == S['cube 4'] == S['cube 5'], '; cube 1 = cube of CD-18:', S['cube 1 (holds A)'] == S['cube of CD-18'])
+print('FINAL ok')
+```
+
+r13e.py:
+
+```python
+# Round 13 (e), (f): Haegg words and the phi^3 step. Uses the families of round 12 (r12x.py is run first and prints its own lines).
+import io, contextlib, random, math
+_b = io.StringIO()
+with contextlib.redirect_stdout(_b): exec(open('r12x.py').read())
+import numpy as np
+A_ = [r['a'] for r in L4]; NN = 320
+fam = {'12 L': [12 * x for x in LL], 'S1': [0] + [Sc(R1, n) for n in range(1, NN + 1)], 'S4a': [0] + [Sc(R4a, n) for n in range(1, NN + 1)], 'S4b': [0] + [Sc(R4b, n) for n in range(1, NN + 1)]}
+for k in keys: fam[k] = [0] + [Qc(k, n) for n in range(1, NN + 1)]
+fam['Iq - kappa'] = [Iq[n] - kap[n] for n in range(NN + 1)]; fam['X_lin'] = XL[:NN + 1]
+print('(e1) residue classes of n on which a family is exactly a + b n (classes with at least 4 shells in 1..320); control: the same after shuffling n')
+random.seed(13)
+def affine_classes(f, m):
+    cnt = 0; tot = 0
+    for c in range(m):
+        ns = [n for n in range(1, NN + 1) if n % m == c]
+        if len(ns) < 4: continue
+        tot += 1; (n0, n1) = ns[:2]; cnt += all((f[n] - f[n0]) * (n1 - n0) == (f[n1] - f[n0]) * (n - n0) for n in ns)
+    return cnt, tot
+for name, f in fam.items():
+    g = [0] + random.sample(f[1:], NN); print('   %-11s' % name, ' '.join('mod %d: %d of %d (shuffled %d)' % ((m,) + affine_classes(f, m) + (affine_classes(g, m)[0],)) for m in (2, 4, 12, 60)))
+print('   12 L(n) = 3n - 3 at every n = 1 mod 4, n >= 5:', all(12 * LL[n] == 3 * n - 3 for n in range(5, NN + 1, 4)))
+forms = [lambda n: n, lambda n: n + 1, lambda n: n + 2, lambda n: 2 * n + 1, lambda n: 2 * n + 3]
+def design(ns, ks, perm=None):
+    rows = []
+    for n in ns:
+        m = n if perm is None else perm[n]; w = [float(F(m) % k == 0) for F in forms for k in ks]; rows.append([1.0, n] + w + [n * x for x in w])
+    return np.array(rows)
+perm = list(range(NN + 1)); p2 = perm[1:]; random.shuffle(p2); perm = [0] + p2; fit = list(range(1, 201)); tst = list(range(201, NN + 1))
+print('(e2) linear in the word (decimal, sizes only): f(n) ~ sum over the letters [k | one of the five numbers] of (c + d n); fitted on 1..200, share of the variance on 201..320 left unexplained; in brackets the same with the word of a shuffled n')
+for wname, ks in (('letters 2, 3, 4, 5', (2, 3, 4, 5)), ('finer: 2, 3, 4, 5, 7, 8, 9, 11, 13', (2, 3, 4, 5, 7, 8, 9, 11, 13))):
+    out = []
+    for name, f in fam.items():
+        y = np.array(f, float); r = []
+        for pm in (None, perm):
+            co = np.linalg.lstsq(design(fit, ks, pm), y[fit], rcond=None)[0]; e = y[tst] - design(tst, ks, pm) @ co; r.append((e ** 2).sum() / max(1e-9, ((y[tst] - y[tst].mean()) ** 2).sum()))
+        out.append('%s %.3f (%.3f)' % (name, r[0], r[1]))
+    print('   %s: %s' % (wname, ' ; '.join(out)))
+print('(f) the phi^3 step: m = floor(phi^3 n) = 2n + floor(sqrt(5) n), n = 1..75 (decimal):')
+ms = [2 * n + math.isqrt(5 * n * n) for n in range(1, 76)]; ra = [A_[m] / A_[n] for n, m in zip(range(1, 76), ms)]; rx = [X[m] / X[n] for n, m in zip(range(1, 76), ms)]; r4 = [X[4 * n] / X[n] for n in range(1, 76)]; r5 = [X[5 * n] / X[n] if 5 * n <= NN else None for n in range(1, 65)]
+print('   a(m)/a(n): mean over n = 26..75 %.4f, spread %.4f ; phi^6 = %.4f' % (np.mean(ra[25:]), np.std(ra[25:]), ((1 + 5 ** 0.5) / 2) ** 6))
+print('   X(m)/X(n): mean %.3f, spread %.3f ; phi^3 = %.3f ; control X(4n)/X(n): mean %.3f, spread %.3f' % (np.mean(rx[25:]), np.std(rx[25:]), ((1 + 5 ** 0.5) / 2) ** 3, np.mean(r4[25:]), np.std(r4[25:])))
+print('   exact: shells n <= 75 with X(m) = 4 X(n): %d ; with a(m) - 18 a(n) of constant sign: %s' % (sum(1 for n, m in zip(range(1, 76), ms) if X[m] == 4 * X[n]), len({(A_[m] - 18 * A_[n]) > 0 for n, m in zip(range(1, 76), ms)}) == 1))
+print('FINAL ok')
+```
