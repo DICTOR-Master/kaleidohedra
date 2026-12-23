@@ -1,0 +1,20 @@
+module
+public import Mathlib
+@[expose] public section
+/-!
+# Goldberg Revisited, Part VI: Goldberg's space-filling decahedra (statements)
+
+**What "fills space" means here** (as in Parts I to IV). `IsTiling P g` (for a family `g : ι → Space ≃ᵃⁱ[ℝ] Space` of
+isometries of Euclidean 3-space) says: `P` is a convex body (compact, convex, with non-empty interior); the index type
+is countable; the copies `g i '' P` cover space; they have pairwise disjoint interiors; and they are locally finite.
+`FillsSpace P` says that some such family exists.
+
+**The pieces.** M. Goldberg, "On the space-filling decahedra", Structural Topology 7 (1982) 39-44, the table of the known
+convex space-filling decahedra, 10-I to 10-XXVI. Each piece is the convex hull of its corners, or the part of a parent solid
+cut off by planes through its centre, rebuilt from Goldberg's constructions and from the parents he defines in his other papers
+(definitions in the namespace `GoldbergRevisited.Decahedra` below). Halves are stated for every plane of the family (the
+family contains Goldberg's decahedron; which planes give it is checked exactly, outside Lean). `RowCounts` states the counts
+every convex polyhedron obeys; two printed rows fail them for every number of edges, and the other rows pass. The definitions
+block begins with the Part I and Part II definitions, unchanged, because the statements use `Space`, `FillsSpace` and helpers
+from them.
+-/

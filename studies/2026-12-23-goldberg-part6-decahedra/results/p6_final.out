@@ -1,0 +1,46 @@
+10-I 28-161 16 passes
+10-II 28-404 16 passes
+10-III 46-72 17 passes
+10-IV 64-145 18 passes
+10-V 64-226 18 passes
+10-VI 244-56 19 passes
+10-VII 244-137 19 passes
+10-VIII 244-137 19 passes
+10-IX (10)0-48 20 passes
+10-X 541-3(10) 21 FAILS
+10-XI 640-1(14) 23 passes
+10-XII 1036-64 18 passes
+10-XIII 1036-64 18 passes
+10-XIV 1054-56 19 passes
+10-XV 1072-48 20 passes
+10-XVI 1090-3(10) 21 passes
+10-XVII 1153-48 20 passes
+10-XVIII 1630-(16) 24 passes
+10-XIX 1630-(16) 24 passes
+10-XX 2260-1(14) 23 passes
+10-XXI 3052-2(12) 22 passes
+10-XXII 3250-(16) 24 passes
+10-XXIII 10144-48 20 passes
+10-XXIV 11251-(15) 23 FAILS
+10-XXV 100054-20(10) 20 passes
+10-XXVI 104014-(16) 24 passes
+24 rows pass, 2 fail (10-X, 10-XXIV)
+FINAL ok
+10-II: ten-of-diamonds, the ten-of-diamonds (Part IV): F10 E16 28-404, share 1; printed E16 28-404, share 1; Lean goldberg10II_fillsSpace  ok
+10-XII: 12-VI-0, mirror plane x + y + z = 0: F10 E18 1036-64, share 1/2; printed E18 1036-64, share 1/2; hexagon border [[3, 3, 3, 3, 3, 3]]; Lean goldberg10XII_fillsSpace  ok
+10-XIII: pencil cube 12-I, plane x = 0 through the axis: F10 E18 1036-64, share 1/2; printed E18 1036-64, share 1/2; hexagon border [[3, 3, 4, 3, 3, 4]]; Lean goldberg10XIII_fillsSpace  ok
+10-XIV: 12-VI-0, normal (1, 0, 2) through the 2-fold axis (-2, 1, 1): F10 E19 1054-56, share 1/2; printed E19 1054-56, share 1/2; Lean goldberg10XIV_fillsSpace  ok
+10-XV: double bee-cell 12-VI, normal (2, 1, 3) through the 2-fold axis: F10 E20 1072-48, share 1/2; printed E20 1072-48, share 1/2; Lean goldberg10XV_fillsSpace  ok
+10-XVI: double bee-cell 12-VI, mirror plane x + y + z = 0: F10 E21 1090-3(10), share 1/2; printed E21 1090-3(10), share 1/2; Lean goldberg10XVI_fillsSpace  ok
+10-XVII: double bee-cell 12-VI, normal (1, 0, 2) through the 2-fold axis: F10 E20 1153-48, share 1/2; printed E20 1153-48, share 1/2; Lean goldberg10XV_fillsSpace  ok
+10-XVIII: truncated octahedron, cone x + y, y + z, x + z >= 0: F10 E24 1630-(16), share 1/4; printed E24 1630-(16), share 1/4; Lean goldberg10XVIII_fillsSpace  ok
+10-XIX: truncated octahedron, wedge t = 1/3: F10 E24 1630-(16), share 1/3; printed E24 1630-(16), share 1/3; Lean goldberg10XIX_fillsSpace  ok
+10-XX: 12-V, normal (8, 0, 1) through the y-axis: F10 E23 2260-1(14), share 1/2; printed E23 2260-1(14), share 1/2; Lean goldberg10XX_fillsSpace  ok
+10-XXI: 12-II, cell12(1, 2, 1/2, 1/2, 1), normal (3, 1, 0) through the axis: F10 E22 3052-2(12), share 1/2; printed E22 3052-2(12), share 1/2; Lean goldberg10XXI_fillsSpace  ok
+10-XXII: truncated octahedron, normal (2, 2, -1) through two opposite edges: F10 E24 3250-(16), share 1/2; printed E24 3250-(16), share 1/2; Lean goldberg10XXII_fillsSpace  ok
+10-XXIII: 74-74 (four 7-XXVII), normal (51, 0, 52) through the 2-fold axis: F10 E20 10144-48, share 1/2; printed E20 10144-48, share 1/2; Lean not in Lean (the tiling of 74-74 is not proved)  ok
+10-XXV: ten-of-diamonds, plane z = 1/2: F10 E20 100054-20(10), share 1/2; printed E20 100054-20(10), share 1/2; Lean goldberg10XXV_fillsSpace  ok
+10-XXVI: truncated octahedron, plane z = 0 through four squares: F10 E24 104014-(16), share 1/2; printed E24 104014-(16), share 1/2; Lean goldberg10XXII_fillsSpace  ok
+15 symbols rebuilt; every printed edge count and formula found: True
+drawn 15 to /tmp/p6_gallery.png
+FINAL ok

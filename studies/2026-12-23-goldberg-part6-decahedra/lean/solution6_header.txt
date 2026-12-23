@@ -1,0 +1,15 @@
+module
+
+public import Mathlib
+public import GoldbergRevisited.Statement
+public import GoldbergRevisited.P6Halves
+
+@[expose] public section
+
+/-!
+# Goldberg Revisited, Part VI: Goldberg's space-filling decahedra fill space (proofs)
+
+Each theorem of `Challenge.lean`, stated word for word, proved from the library (`GoldbergRevisited/P6Bee0.lean`,
+`GoldbergRevisited/P6Halves.lean` and the Part IV modules they import). The pieces of `Challenge.lean` are the library's
+pieces, unfolded.
+-/
