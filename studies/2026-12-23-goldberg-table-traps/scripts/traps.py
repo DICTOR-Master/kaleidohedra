@@ -442,6 +442,22 @@ for name, rows in tables.items():
             n_sub += 1; n_expl += t in allrev
     P(f'- {name}: single-digit substitutions of correct face formulas that some reversible rule would also produce: {n_expl} of {n_sub} ({Fr(n_expl, n_sub)})')
 P('- the seed rule V (value swap) on the other formula discrepancies: ' + '; '.join(f"{i}: {'yes' if any(x.startswith('V') for x in mech[i]) else 'no'}" for i in ('O1', 'O3', 'D1', 'D2', 'D3', 'S2')))
+P('\n## 4. Addition (23 Dec 2026): DICTO\'s note and the inside-out picture\n')
+P('DICTO notes, in his words: "I made exactly that order of error recently, 3113-1331; it may hint at his ability to mentally turn '
+  'things inside out." Checked exactly here, for what the slip does to a formula:')
+def side_map(s, m):
+    c = {k + 3: n for k, n in enumerate(reversed(toks(s)))}; d = Counter()
+    for k, n in c.items(): d[m(k)] += n
+    return fmt(tuple(d.get(k, 0) for k in range(max(d), 2, -1)))
+a = side_map('3113', lambda k: 9 - k); b = side_map('3113', lambda k: {3: 4, 4: 3, 5: 6, 6: 5}[k])
+P(f'- k <-> 9 - k on side counts (triangles with hexagons, quadrilaterals with pentagons) turns 3113 into {a}: unchanged.')
+P(f'- triangles with quadrilaterals and pentagons with hexagons turns 3113 into {b}; with (12) it passes the counts: {row_ok(b, "(12)", 8, 18)}; '
+  f'it is the same as the value swap 3 <-> 1 and the halves exchanged (rules V, H above).')
+P('- So the slip keeps the row balanced and passes every count; it is evidence that the slip is a natural one for a visualiser, '
+  'not proof of how the row of 8-XXX arose.')
+P('- 8-XXXVI through the same picture (complement readings, parts of the parents\' duals, the other side of every cut): '
+  'results/inside_out_xxxvi.md.')
+
 P('\nFINAL ok')
 open(sys.argv[2] if len(sys.argv) > 2 else 'traps.md', 'w').write('\n'.join(out) + '\n')
 print('\n'.join(out))

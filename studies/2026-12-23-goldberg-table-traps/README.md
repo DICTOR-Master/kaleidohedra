@@ -22,7 +22,7 @@ rows as transcribed in those studies (all 34 heptahedra; the 14 simple octahedra
 
 ## Method
 
-`scripts/traps.py` (exact: integers, fractions, sympy; result `results/traps.md`, last line FINAL ok).
+`scripts/traps.py` (exact: integers, fractions, sympy; result `results/traps.md`, last line FINAL ok) and `scripts/inside_out_xxxvi.py` (the addition below).
 
 1. Inventory: every discrepancy of a printed table cell or row (20 independent, 3 more inherited by a "-0" row from its parent
    row, 2 rows unresolved: 8-XXX and 8-XXXVI), and the 20 statements of the texts, each with printed value, correct or nearest
@@ -94,6 +94,32 @@ formula; the smallest repairs keeping three digits change two (361, 442, 523). P
   errors carried from parent rows into "-0" rows, and clusters (7 of 13 rows in one table), which a fixed set of recoverable
   traps would not need.
 
+## Addition (23 Dec 2026): DICTO's note, and 8-XXXVI through the inside-out picture
+
+DICTO notes, in his words: "I made exactly that order of error recently, 3113-1331; it may hint at his ability to mentally turn
+things inside out." What the slip does, exactly (results/traps.md, section 4): exchanging triangles with quadrilaterals and
+pentagons with hexagons turns 3113 into 1331 (the same as the value swap 3 <-> 1 and the halves exchanged), and the row stays
+balanced (eight faces, 36 sides, 18 edges), so it passes every count. The map k <-> 9 - k on side counts (triangles with
+hexagons, quadrilaterals with pentagons) leaves 3113 unchanged, so it is not this slip. The note is evidence that the slip is a
+natural one for a visualiser, not proof of how the row of 8-XXX arose.
+
+8-XXXVI (printed F105, 16 edges, 2024-28) through the same picture: `scripts/inside_out_xxxvi.py`, run on the compute host with the
+Part IV search scripts unchanged (exact_xxx_xxxvi_search.py, exact_xxx_xxxvi_hypotheses.py, p4fed.py, exact_parts.py; checksums
+matched), result `results/inside_out_xxxvi.md`, FINAL ok.
+- A. Readings of the formula: k <-> 9 - k on side counts gives 4202-28, the degree complement 2024-82, both 4202-82, the dual
+  28-2024 (ten faces): none passes the counts of an octahedron.
+- B. The parents' duals (polar about the centre): hexagonal bipyramids (duals of the prisms, four heights), tetrakis hexahedron,
+  cuboctahedron, the duals of the elongated dodecahedron (L = 1, 2) and of 16-I (stretched 1, 1/2, 2). Same space as Part IV:
+  one and two central planes with primitive integer normals of entries at most 4 (166,753 cells per dual), and the Dirichlet
+  cells of every subgroup of order 2, 3, 4, 6, 8 (points of entries at most 3). Cells with 2024-28 occur in seven of the eleven
+  duals, but none is a part whose congruent copies fill its dual: 0 parts, so no Federico row to match. Control: the dual of the
+  cube gives its tetrahedral eighth.
+- C. The cut taken from the other side: both sides of each of the 289 central planes of all eleven Part IV parents: 0 pieces with
+  2024-28. (Part IV already took all four cells of every pair of planes and every Dirichlet cell.) The eleven-faced half of 16-I
+  cut by each of the 7,138 planes through three of its 44 corners, edge midpoints and face centres, both sides, of any volume:
+  0 pieces with 2024-28 (control: 224-36 and 125-44, Goldberg's 8-XXXIII and 8-XXXIV, are among the pieces).
+- Outcome: no inside-out reading of 8-XXXVI is a space-filling part in these search spaces; it stays unresolved.
+
 ## Paragraph for the Goldberg papers (pattern only; no claim of intent)
 
 Patterns in the discrepancies. DICTO proposed testing whether the discrepancies follow a common reversible rule, as the set
@@ -104,5 +130,10 @@ angles of 1972 and 1974 (pentahedra 5-II-1 twice, 5-III, 5-VIII, 5-XII; tetrahed
 table cannot reveal one; each of the five pentahedron exchanges is what a labelling slip, or a symmetry taken about the wrong axis,
 produces. Seven others repeat a value from a
 neighbouring cell or row, and three are a parent row's errors carried into its "-0" row. The value swap that would turn 8-XXX
-(3113-(12)) into a quarter of the hexagonal prism (1331-(12)) occurs in no other discrepancy. We find no pattern that tells
-deliberate entries from errors (study 2026-12-23-goldberg-table-traps).
+(3113-(12)) into a quarter of the hexagonal prism (1331-(12)) occurs in no other discrepancy. DICTO notes, in his words: "I made
+exactly that order of error recently, 3113-1331; it may hint at his ability to mentally turn things inside out." The slip
+exchanges triangles with quadrilaterals and pentagons with hexagons; the row stays balanced and passes every count, so a table
+cannot catch it. This shows the slip is a natural one for someone picturing the solid; it does not show how the row of 8-XXX
+arose. Read the same way, 8-XXXVI (2024-28) gives nothing: no complement reading passes the counts, and no part of the parents'
+duals, and no piece on the other side of any cut tried in Part IV, has its formula as a space-filling part. We find no pattern
+that tells deliberate entries from errors (study 2026-12-23-goldberg-table-traps).

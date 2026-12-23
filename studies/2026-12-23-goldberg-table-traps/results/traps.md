@@ -244,4 +244,12 @@ The angle-sum check (the one arithmetic check printed in the table) is a sum ove
 - decahedra (10 faces): single-digit substitutions of correct face formulas that some reversible rule would also produce: 0 of 667 (0)
 - the seed rule V (value swap) on the other formula discrepancies: O1: no; O3: no; D1: no; D2: no; D3: no; S2: no
 
+## 4. Addition (23 Dec 2026): DICTO's note and the inside-out picture
+
+DICTO notes, in his words: "I made exactly that order of error recently, 3113-1331; it may hint at his ability to mentally turn things inside out." Checked exactly here, for what the slip does to a formula:
+- k <-> 9 - k on side counts (triangles with hexagons, quadrilaterals with pentagons) turns 3113 into 3113: unchanged.
+- triangles with quadrilaterals and pentagons with hexagons turns 3113 into 1331; with (12) it passes the counts: True; it is the same as the value swap 3 <-> 1 and the halves exchanged (rules V, H above).
+- So the slip keeps the row balanced and passes every count; it is evidence that the slip is a natural one for a visualiser, not proof of how the row of 8-XXX arose.
+- 8-XXXVI through the same picture (complement readings, parts of the parents' duals, the other side of every cut): results/inside_out_xxxvi.md.
+
 FINAL ok
