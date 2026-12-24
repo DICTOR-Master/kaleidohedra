@@ -96,3 +96,10 @@ one centrally (the inner pentagon of the drawing would be the top face over it).
 the mirror line, the overlay; solve for a surface affine on each overlay region, ridged/valleyed as above, invariant
 under the tiling's symmetries shifted; then the cells and the exact fill. (Step 3b's single-plane condition is a special
 case to recheck against this.)
+
+DICTO (25 Dec): "a bit like our HexOct cells". Yes: the same layer principle. A hexagonal prism layer shifted by a third
+under the next overlaps three cells of it, so its top is three faces (ridges along the upper layer's edges): the rhombic
+dodecahedron's three-rhomb cap, and our HexOct c and h tiles stack layer on layer the same way (cf. Goldberg's own 14-IV,
+"two layers of hexagonal prisms"). 13-I is the pentagon version: p4g pentagon layers, each cell overlapping five of the
+next. CONTROL for the overlay solver: run it first on the hexagon tiling with the third shift; it must return the
+rhombic dodecahedron (3 + 3 cap rhombs, 6 side faces), then the trapezo-rhombic case; only then the pentagon tiling.
