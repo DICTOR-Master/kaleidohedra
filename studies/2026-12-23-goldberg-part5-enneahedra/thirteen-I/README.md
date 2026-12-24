@@ -65,3 +65,13 @@ in 13-I the boundary between layers is not a function over either tiling: the ro
 lateral faces of the next (which is where the rhombs come from), and the cell has to be found together with its
 neighbours: the cell bounded by its own lateral and roof planes AND by the roof planes of the overlapping cells of the
 next layer (shifted along the mirror line). That joint search is the next step.
+
+Step 3b (25 Dec, `shift13.py`): the p4g tiling of P built by reflection in the base and quarter turns about B and D.
+Layer-shift condition: each of the four cut edges e_i of P and an edge of the shifted upper tiling, parallel and on the
+opposite side, at the same inward distance w (so one roof plane carries both). Solved for (shift, w) over all edge choices,
+apex angle 128..140 deg. Solutions with the shift on the mirror line exist at every angle (e.g. 135 deg: w = 1 - 1/sqrt2
+and sqrt2 - 1). Comparison with the drawing: the offset fitted from the inner pentagon, delta(alpha) (0.311 at 133,
+0.3165 at 134, error 0.7 px), crosses one shift branch w(alpha) (0.357 at 133, 0.325 at 134) near alpha = 134.2 deg,
+where the drawing fit is still within about 1.3 px. HYPOTHESIS ONLY, not shown: the inner pentagon is where the next
+layer's cell edges meet the roof (delta = w). Test next: build the two-layer cell at alpha = 134.2 and check Goldberg's
+face formula and the fill exactly.
