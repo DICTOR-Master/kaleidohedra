@@ -113,3 +113,11 @@ those of the rhombic dodecahedron seen down a 3-fold axis. Other d give its axia
 script had the two vertex classes swapped and gave 13 faces; the face count caught it.) The trapezo-rhombic case is not
 a translation stack (alternate layers mirrored) and needs the mirror version of the solver; not run.
 NEXT: the same solver on the p4g pentagon tiling with the shift along the mirror line.
+
+Step 4a (25 Dec, `pent_overlay.py`, apex 134 deg): p4g pentagon tiling, square translation lattice (side 2.604 s,
+cell area 6.779 s^2 = 4 pentagons), next layer shifted along the mirror line by vy in {-1.45 .. +1.1}. At every shift
+tried a convex/concave interface exists (strict margin) with a 2-parameter family of heights. So existence alone does
+not pick the shift. Missing condition: congruence. The solver imposes only the translations, so the four orientations
+of cell in a layer may come out different. Next: impose that the p4g symmetries (with the layer shift) carry the
+interface to itself, so all cells are congruent; then build the cells, count faces against 13 = 3 + 5 + 5 and compare
+with the drawing; the Penta-die pentagon comparison is noted in followups.
