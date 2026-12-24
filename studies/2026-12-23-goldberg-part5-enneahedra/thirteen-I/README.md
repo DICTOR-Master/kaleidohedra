@@ -83,3 +83,16 @@ translations: the square lattice of the p4g pentagon tiling plus one layer vecto
 the layer height). Within a layer the cells come in four orientations (quarter turns, and the mirror in the base), so
 the repeating block is a group of cells, not one cell. The fill test is therefore: the cell, its p4g images, and their
 translates by that 3D lattice; cover and disjoint interiors, exactly. Shaded-region boundaries in Fig 6 = second target.
+
+DICTO (25 Dec): "convex and concave". This CORRECTS the step-3a argument. The interface between layers is one surface z = f(x,y).
+Over a lower cell's pentagon P, f is that cell's top, a concave function (the cell is convex); over an upper cell's
+pentagon P', f is that cell's bottom, a convex function. On each overlap P ∩ P' f is both, so affine: the interface is
+planar on every region of the overlay of the two tilings, with RIDGES (concave creases) along the upper tiling's edges
+(they cross lower cells) and VALLEYS (convex creases) along the lower tiling's edges (they cross upper cells). Step 3a
+wrongly allowed only roof planes through the cell's own edges; the column model is possible, and the cell's top has one
+face per upper cell it overlaps. Goldberg's count fits: 13 = 3 lateral faces (2 rhombs + 1 hexagon; two lateral faces
+vanish) + 5 top + 5 bottom (1 isosceles pentagon + 4 skew pentagons each), so each cell overlaps 5 cells of the next layer,
+one centrally (the inner pentagon of the drawing would be the top face over it). Next: for the p4g tiling and a shift on
+the mirror line, the overlay; solve for a surface affine on each overlay region, ridged/valleyed as above, invariant
+under the tiling's symmetries shifted; then the cells and the exact fill. (Step 3b's single-plane condition is a special
+case to recheck against this.)
