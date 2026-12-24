@@ -75,3 +75,11 @@ and sqrt2 - 1). Comparison with the drawing: the offset fitted from the inner pe
 where the drawing fit is still within about 1.3 px. HYPOTHESIS ONLY, not shown: the inner pentagon is where the next
 layer's cell edges meet the roof (delta = w). Test next: build the two-layer cell at alpha = 134.2 and check Goldberg's
 face formula and the fill exactly.
+
+DICTO (25 Dec), reading Figs 6/7: the shaded parts are the second layer showing through (captions: "Two layers of 13-I");
+"I would think they interlock like a lattice". Applied to the test: the two layers interlock roof into hollow (each
+roof face of one layer lies in a roof plane of the other, the step-3b condition), and the whole stack repeats by
+translations: the square lattice of the p4g pentagon tiling plus one layer vector (the shift along the mirror line and
+the layer height). Within a layer the cells come in four orientations (quarter turns, and the mirror in the base), so
+the repeating block is a group of cells, not one cell. The fill test is therefore: the cell, its p4g images, and their
+translates by that 3D lattice; cover and disjoint interiors, exactly. Shaded-region boundaries in Fig 6 = second target.
