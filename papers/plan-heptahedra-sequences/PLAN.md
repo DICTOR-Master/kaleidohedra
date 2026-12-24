@@ -38,3 +38,6 @@ Use the built Euler proof (Michal Wallace's eulers-gem, main proof; Kim Morrison
 studies/2026-12-21-euler-build: standard axioms) for the face, edge and corner counts of the Platonic, Catalan and
 (later) Archimedean bodies in this paper, credited in full. Shares the bridge built for #126's PlatonicTypes
 (faces with p edges, corners meeting q faces, each edge on two faces, from the convex-hull face sets).
+
+## DECISION CHANGED (DICTO, 24 Dec 2026, "1a two papers, citation table first")
+Two papers instead of one: (a) this COUNTS paper = the home of every Platonic heptahedra sequence (T, C, O, I angle formulas, gnomon counts, Catalan solids, distances/corners/faces, Penta-die family) except the dodecahedron's angles; drafted first and released first; (b) a separate DODECAHEDRON paper led by the impossibility theorem (Theorem 15.6), the limit 216 + 108/pi^2 and Theorem 14.2, drafted after round 16; the counts paper cites it. The carbon-cage (Goldberg GP) theorem goes with #126, not in either. First step: exact table of the papers and DOIs cited by every existing DICTO OEIS entry.
