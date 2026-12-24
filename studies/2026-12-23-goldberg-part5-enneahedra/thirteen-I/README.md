@@ -1,0 +1,9 @@
+# 13-I from Goldberg's top views (DICTO's idea, 24 Dec 2026)
+
+DICTO: the top views look like the 4D projections in Kaleidohedra; build the first cell(s) and shear the lattice until all sides fit the image.
+
+Source: M. Goldberg, Geometriae Dedicata 8 (1979), pp. 496-497, Figs. 5 (14-VIII), 6 (13-I), 7 (13-I-0); 300 ppi page scans.
+
+Step 1 (done): line junctions of the upper (unhatched) layer, in scan pixels of the figure crops: `junctions.json` (Fig 6: 35, Fig 7: 29). Hatched lower-layer cells are masked (`junc.py`); `junc_fig6.png` shows the result.
+Rethink: the earlier attempt (attempt13.py) searched Dirichlet cells and finds 14-VIII but never 13-I; Goldberg builds 13-I as a prism over the type-4 pentagon cut by equally inclined planes through four of the five edges of each pentagonal face, which need not be a Dirichlet cell.
+Next: step 2, the cut-prism family (pentagon shape, uncut edge, tilt, height); step 3, the lattice with shear (layer offset); step 4, fit the projected top view to the junctions; then exact values, fill test, Lean.

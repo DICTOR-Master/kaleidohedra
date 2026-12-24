@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goldberg's 13-I: the top views and what we need from them</title>
+<style>
+body{font-family:Georgia,serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#222;background:#fff;line-height:1.55}
+h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2rem}
+figure{margin:1.2rem 0;text-align:center}figure img{max-width:100%;border:1px solid #ccc;background:#fff}
+figcaption{font-size:.9rem;color:#555;margin-top:.3rem}
+.box{border-left:4px solid #6a4c93;padding:.4rem 1rem;background:#f6f3fa}
+@media(prefers-color-scheme:dark){body{background:#1b1b1b;color:#eee}.box{background:#2a2433}figcaption{color:#aaa}}
+</style></head><body>
+<h1>Goldberg's 13-I: the top views, and what we need from them</h1>
+<p>From M. Goldberg, <i>Convex polyhedral space-fillers of more than twelve faces</i>, Geometriae Dedicata 8 (1979), pp. 496–497. These two drawings and one paragraph are all he gives for 13-I. Its halves are our missing rows 9-XIII to 9-XVI in Part V.</p>
+
+<h2>What Goldberg says</h2>
+<p class="box">Start from a prism whose top and bottom are the symmetric plane-filling pentagon of type 4. Pass equally inclined planes through four of the five edges of each pentagonal face, and truncate the pyramids they make. For 14-VIII, four rhombic parts of the side faces survive. For 13-I the planes are tilted more steeply, so one rhombic face disappears. That leaves 13 faces: 2 rhombs, 2 isosceles pentagons, 8 skew pentagons and 1 hexagon. 13-I-0 is the tilt at which the top and bottom pentagons and the vertical hexagon become quadrilaterals.</p>
+
+<figure><img src="fig5.png" alt="Goldberg Figure 5"><figcaption>Fig. 5: two layers of 14-VIII, the starting solid. We can already rebuild this one exactly.</figcaption></figure>
+<figure><img src="fig6.png" alt="Goldberg Figure 6"><figcaption>Fig. 6: two layers of 13-I. This is the one we cannot yet rebuild.</figcaption></figure>
+<figure><img src="fig7.png" alt="Goldberg Figure 7"><figcaption>Fig. 7: two layers of 13-I-0.</figcaption></figure>
+
+<h2>What we need to read from the drawings</h2>
+<ol>
+<li><b>The pentagon.</b> Its angles and side ratios, from the outlines. Type 4 has two right angles and two pairs of equal sides, but one shape parameter is still free.</li>
+<li><b>The uncut edge.</b> Which of the five edges of each pentagon has no inclined plane through it. Goldberg doesn't say which.</li>
+<li><b>The second layer.</b> How the hatched cells of the lower layer sit under the plain ones: how far they are shifted, and whether turned or mirrored.</li>
+<li><b>The tilt.</b> A top view can't show height directly. But the inner lines, where the inclined planes meet, sit at positions that depend on the tilt divided by the height. Measuring them gives that ratio.</li>
+<li><b>What changes from Fig. 5 to Fig. 6.</b> Compare the small "Y" junctions inside each pentagon. In 14-VIII the planes meet in a short ridge; in 13-I one rhombic face has gone. Seeing exactly which lines merge tells us which face it was.</li>
+</ol>
+
+<h2>Why our attempt failed, and the rethink</h2>
+<p>We assumed each cell is the set of points nearest to one point of the two layers (a Voronoi cell), and searched over the pentagon's shape, the layer shift and the height. That gives 14-VIII exactly, but never 13-I. Every 13-faced cell it finds has the wrong face and edge counts.</p>
+<p class="box"><b>The likely reason:</b> Goldberg builds 13-I by cutting a prism with planes, not as a nearest-point cell. A space-filler made that way need not be a Voronoi cell at all. So the search was looking in the wrong family.<br><b>The rethink:</b> build it as he describes. Take the prism, cut it by planes through four edges at a common tilt, and choose the pentagon, the uncut edge and the tilt. Then test whether the copies fill space, as in Fig. 6. Your reading of points 1 to 5 would narrow the choices from the start.</p>
+</body></html>
