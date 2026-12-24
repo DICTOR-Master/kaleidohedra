@@ -103,3 +103,13 @@ dodecahedron's three-rhomb cap, and our HexOct c and h tiles stack layer on laye
 "two layers of hexagonal prisms"). 13-I is the pentagon version: p4g pentagon layers, each cell overlapping five of the
 next. CONTROL for the overlay solver: run it first on the hexagon tiling with the third shift; it must return the
 rhombic dodecahedron (3 + 3 cap rhombs, 6 side faces), then the trapezo-rhombic case; only then the pentagon tiling.
+
+CONTROL PASSED (25 Dec, `overlay.py`, `rdcheck.py`): hexagon tiling, next layer shifted to a vertex. The solver finds 3
+vertex classes and a ONE-parameter family (equality-solution dimension 1), strict ridges and valleys (margin > 0):
+heights 0 at the lower cell's centre, -d at the vertices that are not upper-cell centres, -2d at the upper-cell
+centres (equal drops). Built as a column with the layer below at (-v, -H), d = 1/sqrt8, H = sqrt2 (hexagon circumradius 1):
+12 faces, all four-sided, 14 vertices, volume 3.674235 = the rhombic dodecahedron's volume at this scale, face normals
+those of the rhombic dodecahedron seen down a 3-fold axis. Other d give its axial stretches. (A first run of the check
+script had the two vertex classes swapped and gave 13 faces; the face count caught it.) The trapezo-rhombic case is not
+a translation stack (alternate layers mirrored) and needs the mirror version of the solver; not run.
+NEXT: the same solver on the p4g pentagon tiling with the shift along the mirror line.
