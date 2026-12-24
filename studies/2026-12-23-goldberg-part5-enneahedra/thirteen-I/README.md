@@ -18,3 +18,20 @@ delta = t / tan(tilt): same angles, other sides. Fit to the measured inner penta
 56.3 px (error 0.7 px). So the inner pentagon is the truncation face, the uncut edge is the base, and Goldberg's pentagon is
 not the Cairo pentagon. Not a nice value found yet (base = s would be alpha = 131.41). Next: the outer pentagon (spoke ends)
 gives s and the tilt; then the second layer's offset (the shear) from the hatched cells; then exact values and the fill test.
+
+Step 2c (25 Dec): from the two outer corners 22 and 23 alone (as B and D of P), with alpha = 133.5 deg and delta = 0.312 s
+from step 2b, the predicted top face lands on the five measured inner corners within 1.1 to 5.0 px (s = 151.2 px; the
+drawing is mirrored relative to the model frame). The outer base corners fall on the line of the inner base edge
+(y = 548 px), as an uncut base requires. So the prism pentagon of 13-I is fixed in the drawing up to the exact apex angle.
+
+Face count check (25 Dec): the model gives Goldberg's 13 faces: two truncation faces (his two isosceles pentagons; the
+measured inner pentagons are symmetric), eight roof faces over the four cut edges at top and bottom (his eight skew
+pentagons), the vertical face over the uncut base edge, which runs through both roofs (his one hexagon; it is the face
+that becomes a quadrilateral in 13-I-0), and two rhombic strips of the lateral faces (his two rhombs; for 14-VIII four
+survive, and the steeper tilt of 13-I removes two). The outer pentagon has the four equal sides of type 4, the inner one
+does not (84 : 126), so the roofs slope inward from the prism's edges, as modelled.
+The hatched lower-layer outlines (`hatched.json`) are unions of partly hidden cells and do not give single cells; the
+centre of the upper hatched pair lies on the mirror line of the central upper cell (x = 580 px against 582), so the
+layer shift is along the mirror line. Next (the shear): the roof faces of a lower cell must lie in the planes of the
+bottom roof faces of the upper cells, which ties the shift along the mirror line to the gap between layers times
+cot(tilt); then the 13-face condition fixes the tilt range, Fig. 7 fixes the tilt of 13-I-0, and the cell is made exact.
