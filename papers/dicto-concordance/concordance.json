@@ -6159,7 +6159,7 @@
    {
     "src": "#126",
     "what": "Theorem 8 and Propositions 4–6 not in Lean (queued as milestones M1–M4)",
-    "status": "open in part: Theorem 8 machine-checked in part (four builds at every depth, skins 0 to 3 by kernel-checked isomorphism), published in #126 Version 3 (4 Dec 2026, 10.5281/zenodo.24822634); Propositions 4–6 not in Lean",
+    "status": "CLOSED 24 Dec 2026 in Lean (entry heptahedra-carbon-cages-lean 5ce413a, 120 compared theorems): Theorem 8 for every class (gc_GP_class, class_net_exists), Proposition 4 (dehn_cut, Debrunner cited for 'only if'), Proposition 5 (fractal_dissection, fractal_dust: totally disconnected, dimH = 1), Proposition 6 (pit_covered); not formalised: Theorem 8 (b) existence (Steinitz, cited), Proposition 10 (b) general, (d), (e) (no honeycomb structure). Was: open in part: Theorem 8 machine-checked in part (four builds at every depth, skins 0 to 3 by kernel-checked isomorphism), published in #126 Version 3 (4 Dec 2026, 10.5281/zenodo.24822634); Propositions 4–6 not in Lean",
     "map": "Space-fillers and lattice moves; Pyramids, Stars and Vacuus; #126",
     "source": "papers/Goldberg-1937-A-class-of-multi-symmetric-polyhedra.pdf",
     "engine": "https://polyhedraverse.dictospheres.com/?open=kit:hepta.D_body"
@@ -6716,7 +6716,7 @@
     "goes_to": "Space-Fillers volume"
    },
    {
-    "result": "Interlocking (slides and twists, exact contact polygons): every Admiral Cap and icosahedron in the #47 slab is locked — the slab holds itself by shape alone (Dyskin's topological interlocking) apart from 4 surface tetrahedron pyramids; calibration Dyskin tetrahedra locked",
+    "result": "Interlocking (slides and twists, exact contact polygons): every Admiral Cap and icosahedron in the #47 slab is locked — the slab holds itself by shape alone (Dyskin's topological interlocking) apart from 4 surface tetrahedron pyramids; calibration Dyskin tetrahedra locked · UPDATE 24 Dec 2026 (entry held-by-shape-lean 8d79c8e, gate pass): all 8 icosahedra and the 25 surrounded caps locked and held, in Lean; whole layer exact at first order (joint_tight; the six trio slides blocked by icosahedra on edges, exact for all 18 pyramids); joint finite motion not formalised.",
     "study": "2026-11-04-hopf-interlock",
     "goes_to": "Space-Fillers volume (#47 chapter) / builds"
    },
