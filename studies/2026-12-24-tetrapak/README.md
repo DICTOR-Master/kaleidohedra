@@ -1,7 +1,8 @@
 # The tetrapak study (24 December 2026)
 
 Study decided by DICTO on 23 December 2026. Exact computation in Python (integers and
-fractions only); no Lean yet. Everything here is reproduced by `run_all.sh`.
+fractions only). Everything here is reproduced by `run_all.sh`. The five-piece result is also proved in
+Lean (see "What would go into Lean").
 
 ## The question
 
@@ -131,7 +132,7 @@ match the published polyform count at n = 7.
 
 Scope of "exact". All verdicts are exact finite computations. The "does not tile" verdicts
 rest on (i) an edge with no cycle, or (ii) the alignment check plus an exhaustive corona
-search, or (iii) the exhaustive generic gluing search. None is yet a Lean proof.
+search, or (iii) the exhaustive generic gluing search. Only the five-piece verdict is also a Lean proof.
 
 ## What would go into Lean
 
@@ -143,6 +144,14 @@ search, or (iii) the exhaustive generic gluing search. None is yet a Lean proof.
 3. Question 1: 27 pieces of the thrice-enlarged tetrapak; H = 24 pieces; H has no
    face-to-face tiling (edge obstruction), beside #126's Corollary 2 (it does tile).
 4. The positive case: the S2 heptahedron (24 copies) with its periodic face-to-face tiling.
+
+**In Lean since 24 December 2026** (local repository `tetrapak-five-lean`, standard axioms, 15
+compared theorems): item 1 in full, for every family of isometric copies (mirror images
+included): the solid, its five tetrapaks, and no face-to-face tiling, by a kernel-checked
+case tree at the corner (0, 0, 0) (141 nodes; larger than the 20 nodes above because every
+isometry that matches three corners is refuted, not only the aligned copies). Item 2: the
+five solids tile face to face and are complexes of tetrapaks. Not in Lean: that these five
+are all convex complexes of at most four tetrapaks (the enumeration), and items 3 and 4.
 
 ## Sources checked
 
