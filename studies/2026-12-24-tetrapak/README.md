@@ -5,12 +5,13 @@ fractions only); no Lean yet. Everything here is reproduced by `run_all.sh`.
 
 ## The question
 
-Akiyama and Seong (2015) call a convex polyhedron a *space-filler* if congruent copies tile
-space face to face, a *P-complex* a convex polyhedron glued face to face from copies of P
-(mirror images allowed), and P a *seed* if every P-complex is a space-filler. Their
-Conjecture 1 reads "A tetrapak is a seed." The tetrapak is Sommerville's No. 1: two opposite
-edges 2, four edges √3. (Statement taken from Seamons' quotation, pp. 247 and 251 of the
-paper; the paper itself was not read here.)
+Akiyama and Seong (2015, Section 3): "A convex polyhedron is called a space-filler if its
+copies fills the space in a face-to-face gluing manner. For a given polyhedron P, a P-complex
+is a convex polyhedron which is constructed by copies of P (including mirror images of P) in a
+face-to-face gluing manner. We say a polyhedron P is a seed of a space-filler (briefly seed) if
+any P-complex is a space-filler." Their Conjecture 1 (p. 251): "A tetrapak is a seed." The
+tetrapak is Sommerville's No. 1: two opposite edges 2, four edges √3. (Read in the original;
+quotations in `akiyama-seong-2015/SOURCE.md`.)
 
 Seamons (21 December 2026) disproves it with seven pieces: the tetrapak enlarged twice (eight
 tetrapaks) with one corner removed. At a short edge of the cut triangle every copy brings a
@@ -149,15 +150,35 @@ search, or (iii) the exhaustive generic gluing search. None is yet a Lean proof.
   Zenodo, doi:10.5281/zenodo.25468198 (CC BY 4.0), PDF and verification archive in
   `seamons-record/`; read in full; his verifier was read, not run.
 - Akiyama and Seong, *Pentadral Complices*, J. Inf. Process. 23 (2015) 246–251,
-  doi:10.2197/ipsjjip.23.246: through Seamons' quotations only.
+  doi:10.2197/ipsjjip.23.246: read in the original (J-STAGE PDF); exact statements in
+  `akiyama-seong-2015/SOURCE.md`.
 - DICTO, *Goldberg Revisited: the tetrahedra* (Lean entry
   `goldberg-revisited-tetrahedra-lean`): corners of Sommerville's Nos. 1–4 and of T2.
 - DICTO, #126 *the DICTO Heptahedra* (Version 4, DICTO DOI 10.5281/zenodo.24830778; Lean
   entry `heptahedra-carbon-cages-lean`): the cut at three corners by a third, Corollary 2,
   Proposition 10.
-- Not searched: any work later than Seamons' record on smaller counterexamples. His prior-art
-  search ends 20 December 2026; a search for a five-piece witness published since then is
-  still to do before any claim of novelty.
+
+## Prior-art search for a counterexample with fewer than seven pieces (24 December 2026)
+
+Verdict: **no five-piece or smaller example found; no work on the conjecture other than
+Seamons' record found.**
+
+| Source | Query | Verdict |
+|---|---|---|
+| J-STAGE, https://www.jstage.jst.go.jp/article/ipsjjip/23/3/23_246/_pdf | the paper itself | read; conjecture as quoted; its negative results concern pentadral complexes, none a complex of whole tetrapaks |
+| OpenAlex, https://api.openalex.org/works?filter=cites:W4249681394 | works citing the paper | 2: *The Pentadron* (Akiyama–Matsunaga 2015, doi:10.1007/978-4-431-55843-9_16) and Seamons; neither has fewer pieces |
+| OpenAlex search, https://api.openalex.org/works?search=tetrapak%20Sommerville%20tetrahedron | tetrapak, Sommerville tetrahedron; title "tetrapak conjecture" | Seamons; *Double Duty Solids* (Akiyama–Matsunaga 2024, doi:10.1007/978-981-99-8608-8_10; title and index only, text not open); the paper itself |
+| OpenCitations, https://api.opencitations.net/index/v2/citations/doi:10.2197/ipsjjip.23.246 | citations | 1: *The Pentadron* (2015) |
+| Crossref, https://api.crossref.org/works/10.2197/ipsjjip.23.246 | is-referenced-by | 1 |
+| Semantic Scholar, https://api.semanticscholar.org/graph/v1/paper/DOI:10.2197/ipsjjip.23.246/citations | citations | none listed; the keyword search was refused (rate limit) |
+| arXiv API, https://export.arxiv.org/api/query | tetrapak; "Sommerville tetrahedron"; Pentadral; pentadron; space-filler + seed + tetrahedron; Akiyama + tetrahedron | 0 hits, except arXiv:2512.07315 (longest-edge bisection of tetrahedra; unrelated) |
+| Zenodo API, https://zenodo.org/api/records | "25468198"; "Pentadral Complices"; title:tetrapak; title:tetrapaks; "tetrapak" AND "face to face"; "Sommerville" AND "tetrahedra" AND "seed" | only Seamons' record (25468198); no record cites it yet |
+| Google Scholar, https://scholar.google.com/scholar | "tetrapak" "seed" Akiyama Seong "Pentadral Complices"; "a tetrapak is a seed" OR "tetrapak conjecture" | pages returned without any result entry (automated access; not confirmed by eye) |
+| Web search (three queries) | tetrapak seed space-filler Akiyama Seong counterexample; "Pentadral Complices" "a tetrapak is a seed"; Seamons tetrapak five pieces / fewer than seven; Akiyama seed space-filler later paper | nothing on the conjecture beyond general pages (MathWorld Space-Filling Tetrahedron, an EPFL pentadron poster) |
+| Seamons' own search (his p. 2, to 20 December 2026) | citations of the paper, arXiv, GitHub, Zenodo, DataCite, MathOverflow, AI registers | "no earlier witness resolving the conjecture"; he makes "no claim that seven is the smallest" |
+
+Not reachable: the text of Akiyama and Matsunaga's 2024 chapters (Springer, not open) and
+Google Scholar's "cited by" list by eye.
 
 ## Credits
 
