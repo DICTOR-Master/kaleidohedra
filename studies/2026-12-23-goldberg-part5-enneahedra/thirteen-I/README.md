@@ -121,3 +121,11 @@ not pick the shift. Missing condition: congruence. The solver imposes only the t
 of cell in a layer may come out different. Next: impose that the p4g symmetries (with the layer shift) carry the
 interface to itself, so all cells are congruent; then build the cells, count faces against 13 = 3 + 5 + 5 and compare
 with the drawing; the Penta-die pentagon comparison is noted in followups.
+
+Step 4b (25 Dec, `congruent.py`): the p4g tiling (apex 134 deg) has all eight orientations among its symmetries (30
+found near the origin). A stack symmetry (g, z -> z) needs Rv - v in the lattice; (g, z -> K - z) needs Rv + v in it.
+With the shift v = (0, y) along the mirror line: y = +-1.841 s (half the lattice diagonal, i.e. the shift by half a
+lattice step) gives 60 stack symmetries reaching all eight orientations, so every cell is congruent (isohedral stack);
+y = 0.92 s reaches only four. So congruence picks the shift: half a lattice step along the mirror line. (The base
+mirror with the z-flip works at every shift; the quarter turns need the half step.) Next: impose the symmetry
+equalities in the overlay LP at y = 1.841, build the cell, count faces against 13 = 3 + 5 + 5, compare with Fig. 6.
