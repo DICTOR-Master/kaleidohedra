@@ -169,3 +169,8 @@ Own-planes check (25 Dec, `ownplanes.py`): a cell bounded only by its prism's la
 the cells must be cut by planes of the neighbouring layer: the general overlay model (the 14-VIII control running) is
 the right frame, and Goldberg's "rhombic parts of the lateral faces" are the parts of the vertical faces left between
 the two interfaces.
+
+14-VIII control, partial (25 Dec, `ctl14.py`, apex 120 = Cairo; congruent cells, diagonal shifts v = (u, u)): for
+u in [-0.71, -0.61] the generic cell has 13 faces, 32 edges, 21 vertices (Goldberg's counts for 13-I) but with 4
+quadrilaterals, 6 pentagons, 3 hexagons (13-I: 2, 10, 1): a different 13-faced cell. Also 14-faced cells (14F/35E/23V
+and 14F/33E/21V), not yet 14-VIII's 14F/36E/24V (6 quadrilaterals, 8 hexagons). Run continuing.
