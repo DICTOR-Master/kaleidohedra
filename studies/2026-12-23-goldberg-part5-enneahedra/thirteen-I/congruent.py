@@ -9,7 +9,7 @@ from scipy.spatial import ConvexHull
 from shapely.geometry import Polygon, Point
 import shift13
 from overlay import solve
-al=float(sys.argv[1]) if len(sys.argv)>1 else 134.0
+al=float(sys.argv[1]) if (len(sys.argv)>1 and __name__=='__main__') else 134.0
 P,tiles=shift13.tiling(al,R=9.0)
 tr=[T[0]-P[0] for T in tiles if np.allclose(T-P,(T-P)[0],atol=1e-6) and np.linalg.norm((T-P)[0])>1e-6]
 tr=sorted(tr,key=np.linalg.norm); a=tr[0]; b=[t for t in tr if abs(a[0]*t[1]-a[1]*t[0])>1e-6][0]
@@ -38,7 +38,7 @@ def run(vy,show=False):
     v=np.array([0.0,vy])
     keep=[(R,t,s) for R,t in G for s in (+1,-1) if inlat(R@v - s*v)]
     orients={orient(R) for R,t,s in keep}
-    out,(regions,RV,classes,cid,res)=solve(tiles,L,v,R=4.0,label='')
+    out,(regions,RV,classes,cid,res,*_)=solve(tiles,L,v,R=4.0,label='')
     n=len(classes)
     def cls(p):
         c=Linv@np.asarray(p); c=c-np.floor(c+1e-9); return tuple(np.round(np.round(c,6)%1.0,6))
@@ -58,6 +58,7 @@ def run(vy,show=False):
             else: row[cid[ci]]+=1; row[cid[cj]]+=1; row[n]=-1
             rows.append(row); rhs.append(0)
     return keep,orients,rows,n,cid,out
-for vy in [float(x) for x in sys.argv[2:]] or [abs(a[0]),-abs(a[0]),0.5*abs(a[0])]:
+if __name__=='__main__':
+  for vy in [float(x) for x in sys.argv[2:]] or [abs(a[0]),-abs(a[0]),0.5*abs(a[0])]:
     keep,orients,rows,n,cid,out=run(vy)
     print('shift',round(vy,4),'stack symmetries',len(keep),'orientations reached',sorted(orients))

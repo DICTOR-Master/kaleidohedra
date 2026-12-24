@@ -6,7 +6,7 @@ import numpy as np, math, itertools, sys, json
 from shapely.geometry import Polygon, Point, LineString
 from scipy.optimize import linprog
 from scipy.linalg import null_space
-def solve(tiles, L, v, R=3.5, tol=1e-7, label=''):
+def solve(tiles, L, v, R=3.5, tol=1e-7, label='', extra=None):
     Linv=np.linalg.inv(L)
     def cls(p):
         c=Linv@np.asarray(p); c=c-np.floor(c+1e-9); c=np.round(c,6)%1.0; return tuple(np.round(c,6))
@@ -36,10 +36,12 @@ def solve(tiles, L, v, R=3.5, tol=1e-7, label=''):
         base.append((p,q,s))
         for r in vs:
             if r in (p,q,s): continue
-            w=bary(p,q,s,r); row=np.zeros(n+1); row[var(r)]+=1
+            w=bary(p,q,s,r); row=np.zeros(n+2); row[var(r)]+=1
             for c,x in zip(w,(p,q,s)): row[var(x)]-=c
             Aeq.append(row); beq.append(0)
-    row=np.zeros(n+1); row[0]=1; Aeq.append(row); beq.append(0)     # gauge
+    row=np.zeros(n+2); row[0]=1; Aeq.append(row); beq.append(0)     # gauge
+    if extra is not None:
+        for row in extra(cls,cid,pts,n): Aeq.append(row); beq.append(0)
     Aub=[];bub=[];kinds=[]
     for a,b in itertools.combinations(range(len(regions)),2):
         sh=[p for p in RV[a] if p in RV[b]]
@@ -49,18 +51,18 @@ def solve(tiles, L, v, R=3.5, tol=1e-7, label=''):
         elif ja==jb and ia!=ib: kind=+1    # same upper cell -> valley (convex)
         else: continue
         p,q,s=base[a]; r=[x for x in RV[b] if x not in RV[a]][0]
-        w=bary(p,q,s,r); row=np.zeros(n+1); row[var(r)]+=1
+        w=bary(p,q,s,r); row=np.zeros(n+2); row[var(r)]+=1
         for c,x in zip(w,(p,q,s)): row[var(x)]-=c
         # ridge: f(r)-ext <= -t ; valley: f(r)-ext >= t  ->  -(f(r)-ext) + t <= 0
-        row2=row.copy() if kind==-1 else -row; row2[n]=1; Aub.append(row2); bub.append(0); kinds.append(kind)
+        row2=row.copy() if kind==-1 else -row; row2[n+1]=1; Aub.append(row2); bub.append(0); kinds.append(kind)
     Aeq=np.array(Aeq); Aub=np.array(Aub)
-    c=np.zeros(n+1); c[n]=-1
-    res=linprog(c,A_ub=Aub,b_ub=bub,A_eq=Aeq,b_eq=beq,bounds=[(-1,1)]*n+[(0,1)],method='highs')
-    ns=null_space(Aeq[:, :n])
+    c=np.zeros(n+2); c[n+1]=-1
+    res=linprog(c,A_ub=Aub,b_ub=bub,A_eq=Aeq,b_eq=beq,bounds=[(-1,1)]*n+[(-5,5),(0,1)],method='highs')
+    ns=null_space(Aeq[:, :n+1])
     out=dict(label=label,regions=len(regions),vertex_classes=n,ridges=kinds.count(-1),valleys=kinds.count(1),
              equality_solution_dim=int(ns.shape[1]),margin=float(-res.fun) if res.success else None,
              f={str(k):round(float(res.x[cid[k]]),6) for k in classes} if res.success else None)
-    return out, (regions,RV,classes,cid,res)
+    return out, (regions,RV,classes,cid,res,Aeq,Aub,pts)
 def hex_tiles(R=6):
     L=np.array([[math.sqrt(3),math.sqrt(3)/2],[0,1.5]]); T=[]
     H=[(math.cos(math.radians(30+60*k)),math.sin(math.radians(30+60*k))) for k in range(6)]

@@ -129,3 +129,26 @@ lattice step) gives 60 stack symmetries reaching all eight orientations, so ever
 y = 0.92 s reaches only four. So congruence picks the shift: half a lattice step along the mirror line. (The base
 mirror with the z-flip works at every shift; the quarter turns need the half step.) Next: impose the symmetry
 equalities in the overlay LP at y = 1.841, build the cell, count faces against 13 = 3 + 5 + 5, compare with Fig. 6.
+
+Steps 4c-4f (25 Dec; apex 134 deg throughout; column model: vertical lateral faces over P, top and bottom from the
+interface surface):
+- 4c (`step4c.py`): with the whole-stack symmetries at the half step on the mirror line, the heights are fixed up to
+  scale, but P meets only two or three cells of the next layer (7 break points); faces 11 to 17 for any layer height.
+  Not 13-I.
+- 4d (`step4d.py`): weaker condition, each cell congruent to P's cell (directly, or with a z-flip), whole-stack symmetry
+  not required. The break points must match, which forces (R - I)v or (R + I)v into the lattice for each tile's
+  symmetry R. On the mirror line that leaves only 0 and +-h; with the diagonal mirrors of the p4g tiling it allows whole
+  lines v = (u, +-u + kh) (h = half lattice diagonal = 1.841 s). The shift is diagonal, not along P's mirror line
+  (the earlier reading from the hatched centres was too coarse). Five cells of the next layer over P: on the segment
+  u in [1.22, 1.31] (translation stack only; the ABAB stack gives none).
+- 4e (`step4e.py`): on that segment congruent cells exist (2-parameter family, strict ridges and valleys), but the cells
+  are 15 to 19 faces with 25 vertices: the lateral faces keep vertical edges and come out as heptagons and octagons.
+- 4f (`step4f.py`): Goldberg's lateral faces (2 rhombs, the hexagon over the base, two faces gone) need top = bottom at
+  every corner of P (no vertical edges). With that condition the system is INFEASIBLE along the whole segment at 134 deg,
+  with or without the two vanishing faces.
+Reading: at the drawing's apex angle the column model with these congruences does not give 13-I. Open: (i) the apex
+angle is only from the drawing (+-1 deg); the no-vertical-edge condition may fix it; (ii) Goldberg's cells may not be
+columns (lateral faces not vertical); (iii) the model has not been tested on 14-VIII, from which Goldberg derives 13-I.
+NEXT (control before more search): run the same model on 14-VIII (Cairo prisms, Fig. 5; Goldberg's count 14 faces) and
+on Goldberg's own 14-IV (hexagonal prisms, Fig. 1). If they come out, scan the apex angle for 13-I; if not, the model
+is wrong and (ii) is the way.

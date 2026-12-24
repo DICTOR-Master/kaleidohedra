@@ -45,27 +45,28 @@ def solve(al):
         r=np.linalg.norm(A@x-b)
         if x[2]>1e-6 and r<1e-6: best.append((round(x[2],4),round(x[0],4),round(x[1],4)))
     return sorted(set(best))[:12]
-for al in (120.0,133.5):
-    print(al, solve(al))
+if __name__=='__main__':
+    for al in (120.0,133.5):
+        print(al, solve(al))
 
-# scan alpha: drawing offset delta(alpha) (fit of the inner pentagon's sides) against the layer-shift width w(alpha)
-def offs(P,ds):
-    L=[]
-    for i in range(5):
-        n,d=outward(P,i); L.append((n,d-ds[i]))
-    Q=[]
-    for i in range(5):
-        (n1,c1),(n2,c2)=L[i-1],L[i]; M=np.array([n1,n2]); Q.append(np.linalg.solve(M,[c1,c2]))
-    return np.array(Q)
-obs=np.array([84.5,125.8,56.6])
-def delta_fit(al):
-    best=None
-    for d in np.arange(0.2,0.45,0.0005):
-        Q=offs(pent(al),[d,d,0,d,d]); S=[np.linalg.norm(Q[(i+1)%5]-Q[i]) for i in range(5)]
-        k=obs[0]/S[0]; e=abs(S[1]*k-obs[1])+abs(S[2]*k-obs[2])
-        if best is None or e<best[0]: best=(e,d)
-    return best
-print('alpha  delta_fit(err px)  w-solutions with vx=0 (w, vy)')
-for al in np.arange(128,140.1,1.0):
-    e,d=delta_fit(al); sols=[s for s in solve(al) if abs(s[1])<1e-6]
-    print(round(al,1), round(d,4), round(e,2), [(s[0],s[2]) for s in sols if 0.15<s[0]<0.5])
+    # scan alpha: drawing offset delta(alpha) (fit of the inner pentagon's sides) against the layer-shift width w(alpha)
+    def offs(P,ds):
+        L=[]
+        for i in range(5):
+            n,d=outward(P,i); L.append((n,d-ds[i]))
+        Q=[]
+        for i in range(5):
+            (n1,c1),(n2,c2)=L[i-1],L[i]; M=np.array([n1,n2]); Q.append(np.linalg.solve(M,[c1,c2]))
+        return np.array(Q)
+    obs=np.array([84.5,125.8,56.6])
+    def delta_fit(al):
+        best=None
+        for d in np.arange(0.2,0.45,0.0005):
+            Q=offs(pent(al),[d,d,0,d,d]); S=[np.linalg.norm(Q[(i+1)%5]-Q[i]) for i in range(5)]
+            k=obs[0]/S[0]; e=abs(S[1]*k-obs[1])+abs(S[2]*k-obs[2])
+            if best is None or e<best[0]: best=(e,d)
+        return best
+    print('alpha  delta_fit(err px)  w-solutions with vx=0 (w, vy)')
+    for al in np.arange(128,140.1,1.0):
+        e,d=delta_fit(al); sols=[s for s in solve(al) if abs(s[1])<1e-6]
+        print(round(al,1), round(d,4), round(e,2), [(s[0],s[2]) for s in sols if 0.15<s[0]<0.5])
