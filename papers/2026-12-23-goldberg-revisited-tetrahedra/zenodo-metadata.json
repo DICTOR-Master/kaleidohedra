@@ -1,0 +1,91 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "version": "1",
+ "publication_date": "2026-12-24",
+ "title": "Goldberg Revisited (including Hill); the Tetrahedra. Goldberg's Three Families Are Hill's Three Types of 1895; Every Member and All Five Tetrahedra of His Table I Fill Space, Machine-Checked; Four Printed Values Corrected",
+ "description": "<p>Michael Goldberg's paper of 1974 lists the five space-filling tetrahedra known to him (Sommerville's four and Baumgartner's T2) and derives three infinite families from an inclined prism over an equilateral triangle. We show that the three families are the three types of tetrahedra that M. J. M. Hill described in 1895, and prove in Lean 4 with Mathlib, under a strict definition of filling space, that every member of the three families and all five tetrahedra of Table I fill space. Palomar's comparator, run by us with three independent kernels, accepts the statements and proofs. Every printed length, angle and angle sum of Goldberg's tables was checked in exact arithmetic, and the printed values of Hill, Sommerville and Edmonds (Proposition 5.1) are compared Lean theorems; four printed values are corrected.</p><p>The tetrahedra and constructions are Hill's (1895), Sommerville's (1923), Baumgartner's (1968, 1971) and Goldberg's (1974); the formulas compared with them are Edmonds's (2007).</p><p>Lean 4 / Mathlib entry (91 compared theorems): https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean, commit 0e10cc1 (fixed).</p><p>Companion to Goldberg's Space-Fillers Revisited (Part I: DICTO DOI 10.5281/zenodo.24885696; Part II: 10.5281/zenodo.24992921; Part III: 10.5281/zenodo.25150971). Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
+ "keywords": [
+  "DICTO",
+  "space-filling polyhedra",
+  "tetrahedra",
+  "Goldberg",
+  "Hill tetrahedra",
+  "Sommerville",
+  "Dehn invariant",
+  "tilings",
+  "Lean 4",
+  "Mathlib",
+  "formal verification",
+  "Palomar"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C22: Tilings in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 68V20: Formalization of mathematics in connection with theorem provers",
+   "identifier": "https://zbmath.org/classification/?q=cc:68V20",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean/tree/0e10cc12d4e475975ea187e130ec858104192ec2",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.24885696",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24992921",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25150971",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/0097-3165(74)90058-2",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1017/S001309150007783X",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/s00454-006-1293-4",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ]
+}
