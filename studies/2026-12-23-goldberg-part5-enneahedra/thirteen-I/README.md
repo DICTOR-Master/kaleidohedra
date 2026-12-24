@@ -52,3 +52,16 @@ planes), the cell as an intersection of half-spaces (5 lateral, 4 + 4 roof, 2 tr
 group of the type-4 tiling and the layer translation, tested exactly for a tiling (cover and disjoint interiors) and
 for Goldberg's face count (2 rhombs, 2 isosceles pentagons, 8 skew pentagons, 1 hexagon, 32 edges); Fig. 7 then picks
 13-I-0. Run on the host from my queue.
+
+Step 3a result (25 Dec, `search13.py`): a single cell built from its own planes only (5 lateral planes, optionally moved
+out by c; 4 + 4 roof planes through its own top and bottom edges, either slope; two truncations), over a grid of
+tilt, height, c, truncation and slope side (1,120 cells), never has Goldberg's formula (13 faces, 32 edges, 21 vertices;
+1 hexagon, 10 pentagons, 2 quadrilaterals). The commonest 13-faced results are 13 F 25 E (4 triangles, 8 quadrilaterals,
+1 hexagon) and 13 F 29 E.
+Why a column model cannot work: if each cell were a vertical column over its pentagon, bounded above and below by roofs,
+the interface between layers would have to equal the lower cell's roof over P and the upper cell's inverted roof over the
+shifted P' at the same points; two piecewise-linear roofs with different crease lines cannot agree on an open set. So
+in 13-I the boundary between layers is not a function over either tiling: the roof planes of one layer must cut the
+lateral faces of the next (which is where the rhombs come from), and the cell has to be found together with its
+neighbours: the cell bounded by its own lateral and roof planes AND by the roof planes of the overlapping cells of the
+next layer (shifted along the mirror line). That joint search is the next step.
