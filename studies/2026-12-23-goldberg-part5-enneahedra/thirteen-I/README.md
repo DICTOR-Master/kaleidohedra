@@ -35,3 +35,20 @@ centre of the upper hatched pair lies on the mirror line of the central upper ce
 layer shift is along the mirror line. Next (the shear): the roof faces of a lower cell must lie in the planes of the
 bottom roof faces of the upper cells, which ties the shift along the mirror line to the gap between layers times
 cot(tilt); then the 13-face condition fixes the tilt range, Fig. 7 fixes the tilt of 13-I-0, and the cell is made exact.
+
+Step 3, reasoning so far (25 Dec, before any search):
+- With vertical lateral faces over the five edges of P and roofs that slope inward from the top and bottom edges, every
+  lateral face stays a full rectangle: no rhombs. So Goldberg's "rhombic parts of four of the lateral faces are retained"
+  rules out a plain prism-plus-roofs cell.
+- The rhombs appear when the roof plane through one edge also cuts the neighbouring lateral faces: a plane through the
+  top edge of e_j that falls on the far side of e_j crosses the lateral face of the neighbouring edge e_i along a slanted
+  line from their shared corner; top and bottom planes from both ends then cut the rectangle of e_i to a rhomb-like
+  quadrilateral, and with a steeper tilt two such faces vanish (13-I, against four kept in 14-VIII). The face over the
+  uncut base keeps its full height in the middle and loses its four corners: a hexagon, as Goldberg says.
+- Two layers then fit together only if the roof planes of a lower cell are the bottom roof planes of upper cells, which
+  ties the layer shift along the mirror line to the gap between layers times cot(tilt).
+Next: a direct search over (tilt, height, truncation height, shift along the mirror line, slope side of the roof
+planes), the cell as an intersection of half-spaces (5 lateral, 4 + 4 roof, 2 truncation), its copies under the p4g
+group of the type-4 tiling and the layer translation, tested exactly for a tiling (cover and disjoint interiors) and
+for Goldberg's face count (2 rhombs, 2 isosceles pentagons, 8 skew pentagons, 1 hexagon, 32 edges); Fig. 7 then picks
+13-I-0. Run on the host from my queue.
