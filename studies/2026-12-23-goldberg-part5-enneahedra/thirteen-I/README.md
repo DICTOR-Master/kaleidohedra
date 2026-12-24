@@ -162,3 +162,10 @@ the truncation). With DICTO's convex/concave reading this means: each own roof p
 of the upper cell over P ∩ Q_i, i.e. one plane carries an edge of each layer (the step-3b condition), and the
 truncation face is shared with the central upper cell's bottom truncation. 13-I: 3 lateral (2 rhombs + the vertical
 hexagon) + 2 x 5. The 14-VIII control (`ctl14.py`, apex 120 = Cairo) is running.
+
+Own-planes check (25 Dec, `ownplanes.py`): a cell bounded only by its prism's lateral planes, its own roof planes
+(top uncut edge and bottom uncut edge each any of the five) and two truncations never has 14 faces at apex 120 (no
+14-VIII) and at 134 gives 13 faces only as 13F/26-27E/15-16V, never Goldberg's 13-I (32 E, 21 V). So in both shapes
+the cells must be cut by planes of the neighbouring layer: the general overlay model (the 14-VIII control running) is
+the right frame, and Goldberg's "rhombic parts of the lateral faces" are the parts of the vertical faces left between
+the two interfaces.
