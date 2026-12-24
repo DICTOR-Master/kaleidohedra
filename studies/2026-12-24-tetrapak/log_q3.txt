@@ -1,0 +1,23 @@
+n=1: 1 shapes up to symmetry, 1 convex  (t=0 s)
+   V=4 E=6 F=4 facets [3, 3, 3, 3] -> True: periodic face-to-face tiling, 6 copies per period, verified
+n=2: 1 shapes up to symmetry, 1 convex  (t=1 s)
+   V=5 E=8 F=5 facets [3, 3, 3, 3, 4] -> True: periodic face-to-face tiling, 6 copies per period, verified
+n=3: 2 shapes up to symmetry, 1 convex  (t=2 s)
+   V=6 E=9 F=5 facets [3, 3, 4, 4, 4] -> True: periodic face-to-face tiling, 2 copies per period, verified
+n=4: 5 shapes up to symmetry, 2 convex  (t=2 s)
+   V=6 E=9 F=5 facets [3, 3, 4, 4, 4] -> True: periodic face-to-face tiling, 6 copies per period, verified
+   V=6 E=12 F=8 facets [3, 3, 3, 3, 3, 3, 3, 3] -> True: periodic face-to-face tiling, 3 copies per period, verified
+n=5: 14 shapes up to symmetry, 2 convex  (t=4 s)
+   V=7 E=12 F=7 facets [3, 3, 3, 3, 4, 4, 4] -> False: no face-to-face first corona (exhaustive, 362 nodes)
+   V=6 E=9 F=5 facets [3, 3, 4, 4, 4] -> True: periodic face-to-face tiling, 6 copies per period, verified
+n=6: 47 shapes up to symmetry, 5 convex  (t=5 s)
+   V=7 E=11 F=6 facets [3, 3, 4, 4, 4, 4] -> False: an edge cannot be surrounded (edge-cycle test)
+   V=8 E=12 F=6 facets [4, 4, 4, 4, 4, 4] -> True: periodic face-to-face tiling, 1 copies per period, verified
+   V=7 E=11 F=6 facets [3, 3, 4, 4, 4, 4] -> True: periodic face-to-face tiling, 4 copies per period, verified
+   V=6 E=9 F=5 facets [3, 3, 4, 4, 4] -> True: periodic face-to-face tiling, 2 copies per period, verified
+   V=8 E=12 F=6 facets [4, 4, 4, 4, 4, 4] -> True: periodic face-to-face tiling, 1 copies per period, verified
+n=7: 172 shapes up to symmetry, 3 convex  (t=7 s)
+   V=8 E=14 F=8 facets [3, 3, 3, 3, 4, 4, 4, 4] -> False: an edge cannot be surrounded (edge-cycle test)
+   V=6 E=9 F=5 facets [3, 3, 4, 4, 4] -> False: an edge cannot be surrounded (edge-cycle test)
+   V=6 E=9 F=5 facets [3, 3, 4, 4, 4] -> True: periodic face-to-face tiling, 6 copies per period, verified
+done t=10

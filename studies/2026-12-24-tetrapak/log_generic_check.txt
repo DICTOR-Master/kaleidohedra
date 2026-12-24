@@ -1,0 +1,9 @@
+S1 V=4 E=6 F=4 facets [3, 3, 3, 3] irrational gluings skipped: False | corona: True nodes 71 tiles 71 t=1.2
+    periodic: {'scale': 1, 'lattice': ((0, 0, 2), (0, 2, -2), (1, -3, -1)), 'copies': 6, 'contacts': {'corner': 312, 'edge': 84, 'facet': 24}, 'patch': 359} t=11.1
+Seamons Q V=6 E=9 F=5 facets [3, 3, 4, 4, 4] irrational gluings skipped: False | corona: False nodes 2 tiles 1 t=0.0
+five (2T, three corners cut) V=7 E=12 F=7 facets [3, 3, 3, 3, 4, 4, 4] irrational gluings skipped: False | corona: False nodes 782 tiles 1 t=84.1
+H3 V=10 E=15 F=7 facets [3, 3, 3, 5, 5, 5, 6] irrational gluings skipped: False | corona: False nodes 2 tiles 1 t=0.0
+S1 k2 0011 V=7 E=11 F=6 facets [3, 3, 4, 4, 4, 4] irrational gluings skipped: False | corona: True nodes 46 tiles 35 t=1.7
+    periodic: {'scale': 1, 'lattice': ((0, 0, 4), (2, -4, -2), (2, -2, -4)), 'copies': 4, 'contacts': {'corner': 68, 'edge': 44, 'facet': 24}, 'patch': 165} t=10.4
+S2 k3 1011 V=10 E=15 F=7 facets [3, 3, 3, 5, 5, 5, 6] irrational gluings skipped: False | corona: True nodes 33 tiles 33 t=1.5
+    periodic: {'scale': 1, 'lattice': ((0, 0, 4), (0, 4, -6), (4, 0, -6)), 'copies': 8, 'contacts': {'corner': 80, 'edge': 120, 'facet': 56}, 'patch': 185} t=14.1

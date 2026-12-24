@@ -1,0 +1,21 @@
+tile corners [(0, 0, 0), (0, 0, 2), (1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1), (2, 0, 0)]
+whole first corona (104 cells to cover): exists = False, nodes 459, t=0 s
+  around corner (0, 0, 0) (19 cells): False, nodes 20
+  around corner (0, 0, 2) (23 cells): True, nodes 36
+  around corner (1, -1, -1) (22 cells): True, nodes 30
+  around corner (1, -1, 1) (21 cells): True, nodes 9
+  around corner (1, 1, -1) (22 cells): True, nodes 30
+  around corner (1, 1, 1) (21 cells): True, nodes 9
+  around corner (2, 0, 0) (20 cells): True, nodes 43
+  around edge (0, 0, 0) (1, -1, -1) (37 cells): False, nodes 137
+  around edge (0, 0, 0) (0, 0, 2) (39 cells): False, nodes 41
+  around edge (1, -1, -1) (1, -1, 1) (40 cells): True, nodes 31
+  around edge (0, 0, 2) (1, -1, 1) (39 cells): False, nodes 142
+  around edge (0, 0, 0) (1, 1, -1) (37 cells): False, nodes 137
+  around edge (1, -1, -1) (1, 1, -1) (41 cells): True, nodes 534
+  around edge (0, 0, 2) (1, 1, 1) (39 cells): False, nodes 149
+  around edge (1, 1, -1) (1, 1, 1) (40 cells): True, nodes 31
+  around edge (1, -1, -1) (2, 0, 0) (38 cells): True, nodes 286
+  around edge (1, -1, 1) (2, 0, 0) (37 cells): False, nodes 123
+  around edge (1, 1, -1) (2, 0, 0) (38 cells): True, nodes 275
+  around edge (1, 1, 1) (2, 0, 0) (37 cells): False, nodes 123
