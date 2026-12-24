@@ -152,3 +152,13 @@ columns (lateral faces not vertical); (iii) the model has not been tested on 14-
 NEXT (control before more search): run the same model on 14-VIII (Cairo prisms, Fig. 5; Goldberg's count 14 faces) and
 on Goldberg's own 14-IV (hexagonal prisms, Fig. 1). If they come out, scan the apex angle for 13-I; if not, the model
 is wrong and (ii) is the way.
+
+Goldberg's own words for 14-VIII (1979 p. 495), re-read 25 Dec: "Equally inclined planes are passed through four of
+the five edges of each of the pentagonal faces of the prism. The produced pyramids are truncated. Rhombic parts of four
+of the lateral faces of the prism are retained. The remaining faces consist of two quadrilateral kites and eight
+hexagons." So 14 = 4 rhombs (lateral) + 2 x (4 hexagons + 1 kite) (top and bottom): the lateral face over the uncut
+edge is absent in 14-VIII, and every top face lies in one of the cell's OWN planes (four through its top edges, plus
+the truncation). With DICTO's convex/concave reading this means: each own roof plane through e_i is also a bottom face
+of the upper cell over P ∩ Q_i, i.e. one plane carries an edge of each layer (the step-3b condition), and the
+truncation face is shared with the central upper cell's bottom truncation. 13-I: 3 lateral (2 rhombs + the vertical
+hexagon) + 2 x 5. The 14-VIII control (`ctl14.py`, apex 120 = Cairo) is running.
