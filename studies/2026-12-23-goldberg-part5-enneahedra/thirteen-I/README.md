@@ -174,3 +174,10 @@ the two interfaces.
 u in [-0.71, -0.61] the generic cell has 13 faces, 32 edges, 21 vertices (Goldberg's counts for 13-I) but with 4
 quadrilaterals, 6 pentagons, 3 hexagons (13-I: 2, 10, 1): a different 13-faced cell. Also 14-faced cells (14F/35E/23V
 and 14F/33E/21V), not yet 14-VIII's 14F/36E/24V (6 quadrilaterals, 8 hexagons). Run continuing.
+
+## 14-VIII control (ctl14.py, alpha 120°) — result, 25 Dec 2026
+
+Finished 06:07. The full shift scan found no 14F/36E/24V cell and no cell with faces {4:6, 6:8}.
+Most frequent cells: 13F/32E/21V {4:4, 5:6, 6:3} (32,127 samples); 14F/35E/23V {3:2, 4:3, 5:2, 6:7} (31,475); several 15F/38E/25V types with triangles, heptagons and octagons.
+Conclusion: the column (two-layer overlay) model does not reproduce Goldberg's 14-VIII, so it cannot be trusted for 13-I. The model itself has to change before an apex-angle scan is meaningful.
+(The waiter looped after the run ended because `pgrep -f ctl14.py` matched its own command line; stopped.)
