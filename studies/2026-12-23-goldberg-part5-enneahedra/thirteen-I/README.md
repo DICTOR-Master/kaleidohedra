@@ -181,3 +181,22 @@ Finished 06:07. The full shift scan found no 14F/36E/24V cell and no cell with f
 Most frequent cells: 13F/32E/21V {4:4, 5:6, 6:3} (32,127 samples); 14F/35E/23V {3:2, 4:3, 5:2, 6:7} (31,475); several 15F/38E/25V types with triangles, heptagons and octagons.
 Conclusion: the column (two-layer overlay) model does not reproduce Goldberg's 14-VIII, so it cannot be trusted for 13-I. The model itself has to change before an apex-angle scan is meaningful.
 (The waiter looped after the run ended because `pgrep -f ctl14.py` matched its own command line; stopped.)
+
+## DICTO's shear, step 1 (25 Dec 2026): the open-sided cell
+
+DICTO: "my idea was shearing the others till the face matched the top view". Figs 5 (14-VIII) and 6 (13-I) show the
+same layout of cells with the hatched patches in the same places: 13-I is drawn as a deformed 14-VIII (the small inner
+kite grows into the large inner pentagon), and the outlines in Fig. 5 reach beyond the prism pentagon, which no
+column model allows.
+`open14.py`: one cell from its own planes, with the lateral planes now OPTIONAL. Result: Goldberg's exact 13-I face list
+(13 F, 32 E, 21 V; 2 quadrilaterals, 10 pentagons, 1 hexagon) for lateral planes over the uncut edge and its two
+neighbours only (none over the two edges meeting it from the other side), roofs rising inward through the four cut
+edges, two truncations; generic over wide ranges of prism height, slope and truncation, at apex 120 and 133.5.
+For the symmetric pentagon: uncut base AE, lateral planes AE (the hexagon), BA and ED (the two rhombs); no planes over
+the apex edges CB and DC, so the cell runs out past them. 14-VIII's list (6 quadrilaterals, 8 hexagons) never comes out
+of own planes alone (with four lateral planes the roof faces are quadrilaterals): 14-VIII needs its neighbours' planes.
+Step 2, `fill13.py`, running: does that cell fill space? Copies = the four p4g tile classes, each at its own height,
+plus the sheared lattice (a1, z1), (a2, z2), (v, H), H from the volume (vol = area(P) H). Objective = sum of LP overlap
+depths of neighbouring copies; zero = tiling. Controls: prism columns with sheared lattice and offsets give 0; the
+13-I cell with no shear overlaps (depth 0.124); sideways-shifted layers with offsets overlap. Differential evolution,
+10 variables, apex 133.5 then 120.
