@@ -218,3 +218,21 @@ DICTO: "build the real piece, put it into the position of the top view and then 
 and the body should follow". `fit_tv.py`, running: chamfer fit of the cell's top view (edges of the upward faces,
 all upright copies) to the unhatched ink of Fig. 6, over apex angle, hp/t, tau/t and a full affine map of the plane
 (shear and stretch); a similarity-only fit for comparison. Start (133.5, 0.26, 0.312, scale 151.2 px): 9.2 px mean.
+
+## 25 Dec 2026: 13-I rebuilt; 9-XIII to 9-XVI found
+
+DICTO's reading of the top views (Goldberg 1979, Figs 6 and 7): each drawn layer holds one orientation class of the pentagons,
+so the layers interlock. Model (`scripts/attempt13b.py`): the p4g orbit of (a, 1/2 - a); rotation classes 0, 2 at heights 2kh,
+classes 1, 3 at heights (2k+1)h (a quarter turn about a 4-fold centre raises by h, a 4_2 screw); cells = Dirichlet cells, exact.
+All cells are images of one under the screw, so they are congruent and fill space.
+
+- 13-I, Goldberg's row F13 E32 1(10)20-1(20), at a = 1/6, h^2 = 1/20 (and for every a tried at small h): `scripts/check13b.py`,
+  FINAL ok: screw images exact, volume h/2, faces 2 rhombs + 2 isosceles pentagons + 8 skew pentagons + 1 hexagon (his words).
+- 13-I-0, row F13 E30 850-3(16), at a = 1/8, h^2 = 1/4 and a = 1/5, h^2 = 1/10 (a transition, as he says); 14-VIII (F14 E36 8060-(24))
+  lies in the same family at larger h.
+- Halves (`scripts/halves13b.py`, `results/halves13b.out`), each pair congruent, volume 1/4:
+  13-I by the vertical mirror -> 630-(14), 21 edges = **9-XVI**; by the horizontal mirror -> 10512-(14), 21 edges = **9-XV**;
+  13-I-0 by the vertical mirror -> 513-2(10), 19 edges = **9-XIV**; by the horizontal mirror -> 10413-1(12), 20 edges = **9-XIII**.
+  Goldberg 1982: each is divided "into two congruent parts in two ways". All four printed rows match.
+- Still to do for Part V: Brueckner check (9-XVI against 9-IV, both No. 33), exact fill of the halves (each half + its mirror
+  image is the cell), Lean statements, figures. The column/screw-fill tests (fill13.py) are superseded.

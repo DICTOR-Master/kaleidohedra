@@ -1,0 +1,8 @@
+== a, h^2 = 1 6 1 20
+cell F13 E32 1(10)20-1(20) volume 1/2
+vertical mirror x+y=1/2: F9 E21 630-(14) vol 1/4 | other half F9 E21 630-(14) vol 1/4 (congruent pair)
+horizontal mirror z=0: F9 E21 10512-(14) vol 1/4 | other half F9 E21 10512-(14) vol 1/4 (congruent pair)
+== a, h^2 = 1 8 1 4
+cell F13 E30 850-3(16) volume 1/2
+vertical mirror x+y=1/2: F9 E19 513-2(10) vol 1/4 | other half F9 E19 513-2(10) vol 1/4 (congruent pair)
+horizontal mirror z=0: F9 E20 10413-1(12) vol 1/4 | other half F9 E20 10413-1(12) vol 1/4 (congruent pair)
