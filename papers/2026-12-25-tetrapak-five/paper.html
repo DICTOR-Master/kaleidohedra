@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>The Five-Tetrapak Solid</title>
+<link rel="stylesheet" href="../paper.css">
+<style>table { font-size: 8.2pt; max-width: 100%; border-collapse: collapse; margin: 2mm 0 } td,th{padding:1px 4px; vertical-align: top; border-bottom: 0.3pt solid #ccc} th{text-align:left}
+p.hook{font-style:italic;color:#4a3f2a;border-left:2px solid #c9a24a;padding-left:3mm} .thm{border-left:3px solid #b8962e;padding-left:3mm;margin:3mm 0}
+.rem{border-left:3px solid #bbbbbb;padding-left:3mm;margin:3mm 0}
+code{font-size:8.4pt} pre.lean{font-size:7.6pt;white-space:pre-wrap;background:#f2efe8;padding:5px 7px;border-radius:3px;overflow-wrap:anywhere}
+.status{border:2px solid #a00;border-radius:2mm;padding:2mm 3mm;margin:3mm 0;font-size:9pt;color:#300;background:#fff6f6}
+.tabcap{font-size:8.6pt;color:#333;margin-top:1mm}
+figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#333}</style>
+</head><body>
+<img class="watermark" src="../dicto-logo.png" alt="">
+<img class="logo" src="../dicto-logo.png" alt="DICTO">
+<h1>The Five-Tetrapak Solid<br><span style="font-size:0.72em;font-weight:normal">A Convex Complex of Five Tetrapaks with No Face-to-Face Tiling, Machine-Checked; No Convex Complex of Four or Fewer Is a Counterexample to the Akiyama–Seong Conjecture</span></h1>
+<div class="meta">
+<b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
+Version 1, 25 December 2026 · DICTO DOI: to be assigned · Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry (statements, proofs, comparator): github.com/DICTOR-Master/tetrapak-five-lean (commit c2154f7; fixed at release) · Exact computations: study 2026-12-24-tetrapak (scripts <code>q1_k3.py</code>, <code>q2_cuts.py</code>, <code>q3_minimal.py</code>, <code>crosscheck.py</code>; integers and fractions only) · Part of DICTO: Collected Geometric Works (DICTO DOI: 10.5281/zenodo.23345699)<br>
+DICTO: the three questions of the study (the three-corner cut of #126 tested on the enlarged tetrapak; corner cuts of the enlarged Sommerville tetrahedra; a counterexample with fewer than seven pieces), the instruction to formalise the result in Lean, and the request for a section on background and history. Computation, proofs, verification and drafting with Claude (Anthropic).
+</div>
+<div class="status">DRAFT, 25 December 2026: not published. (1) DICTO DOI to be assigned; title and subtitle to be confirmed by DICTO. (2) Lean entry: commit c2154f7 passed Palomar's gate on 25 December 2026 (status pass, no errors); the release commit will add only the Paper line of the README and is gated again. (3) Figures 1–3 drawn from the exact cells of the study (scripts <code>tp_scenes.py</code>, <code>tp_compose.py</code>; every check passed).</div>
+
+<h2>Abstract</h2>
+<p>J. Akiyama and H. Seong (2015) call a polyhedron a <i>seed</i> if every convex polyhedron glued face to face from its copies fills space face to face, and conjecture that the tetrapak, Sommerville's space-filling tetrahedron No. 1, is a seed. J. W. G. Seamons (21 December 2026) disproved the conjecture with a convex complex of seven tetrapaks. We give a convex complex of five tetrapaks with no face-to-face tiling: the tetrapak enlarged twice with three of its corner pieces removed (7 corners, 4 triangles and 3 quadrilaterals, volume 10/3 when the tetrapak has volume 2/3). We prove in Lean 4, with standard axioms only, that this solid is a complex of five tetrapaks and that no family of isometric copies of it, mirror images included, tiles space face to face (15 compared theorems); the proof reduces any tiling to finitely many rational placements around one corner and refutes them by a case tree of 141 nodes and 5,884 leaves checked in the kernel. We also prove in Lean that the tetrapak and the four convex complexes of two, three and four tetrapaks tile space face to face. An exact enumeration (not in Lean) shows that these are all the convex complexes of at most four tetrapaks, so no counterexample has fewer than five pieces; it lists all face-to-face complexes up to seven pieces (1, 1, 2, 5, 14, 47, 172 shapes; the last agrees with the published polyform count) and decides each convex one. Two further questions are settled by exact computation: the three-corner cut of the DICTO Heptahedra (#126) at scale 3 is a complex of 24 tetrapaks without a face-to-face tiling, and of 795 corner cuts of enlarged Sommerville tetrahedra and Baumgartner's <i>T</i><sub>2</sub>, 41 tile face to face.</p>
+
+<h2>1. Introduction</h2>
+<p class="hook">Glue a few identical bricks into a convex block. If the brick packs space, does the block? For cubes the answer is always yes. For the tetrapak it was conjectured to be yes; it is no, and five tetrapaks are enough to show it.</p>
+<p><b>What is known, what is new, what is answered.</b> Akiyama and Seong defined seeds and conjectured that the tetrapak is one [1, §3.3]. Seamons disproved the conjecture with seven pieces and wrote: "We make no claim that seven is the smallest possible number of pieces" [2]. <b>New here:</b> (i) a convex complex of five tetrapaks with no face-to-face tiling (Theorem 1), proved in Lean for every family of isometries of space; the obstruction is at a corner, not at an edge: every edge of the solid passes Seamons' edge test; (ii) the tetrapak and the four convex complexes of two, three and four tetrapaks tile space face to face, proved in Lean (Theorem 2); (iii) an exact enumeration showing that these five are all the convex complexes of at most four tetrapaks (Proposition 3), so five is the least number of pieces of a counterexample (Corollary 4; the enumeration is not in Lean); (iv) the answers to DICTO's two further questions on enlarged tetrahedra cut at their corners (Section 7). <b>Answered:</b> Seamons' open question, how few pieces a counterexample needs: five.</p>
+<p>The idea of the paper in one line: <b>cut three corners off the doubled tetrapak and the rest cannot be surrounded at its fourth.</b></p>
+<p><b>The fence.</b> The question here is face-to-face tiling, as in Akiyama and Seong's definition. Whether the five-tetrapak solid tiles space when the face-to-face condition is dropped is not decided here. Other candidate seeds (Akiyama and Seong's Problem 3) are not treated.</p>
+
+<h2>2. Background and history</h2>
+<p class="hook">The tetrapak is one of the oldest known space-filling tetrahedra, and the question of what can be built from it is recent: it was asked in 2015 and answered in December 2026.</p>
+<p><b>The tetrapak.</b> Sommerville listed four tetrahedra that fill space in 1923 [3]; his No. 1 has two opposite edges of length 2 and four edges of length √3, for example with corners (0, 0, 0), (0, 0, 2), (1, −1, 1), (1, 1, 1). Its copies fill space face to face: its corners are points of the body-centred cubic lattice (all three coordinates of the same parity), and the tetrahedra of this kind fill space as the cells of one tiling, the tiling that Dobbelaere, Kagey, Thomas and Vindas-Meléndez call the disphenoid tetrahedral tiling [9]. Edmonds proved that Sommerville's four are the only tetrahedra that tile face to face by proper congruent copies [5]; Goldberg's three families of space-filling tetrahedra of 1974 [4] contain No. 1 as a member of the first. Eight half-size copies of the tetrapak make the tetrapak (Liu and Du [7]; Figure 1). The name "tetrapak" is Akiyama and Seong's; it recalls the tetrahedral milk carton [2].</p>
+<p><b>Seeds.</b> Akiyama and Seong studied the <i>pentadron</i>, a five-faced solid of which eight make a tetrapak, and asked which solids are seeds [1, §3]: "A convex polyhedron is called a space-filler if its copies fills the space in a face-to-face gluing manner. For a given polyhedron P, a P-complex is a convex polyhedron which is constructed by copies of P (including mirror images of P) in a face-to-face gluing manner. We say a polyhedron P is a seed of a space-filler (briefly seed) if any P-complex is a space-filler." Every cuboid is a seed, since a convex complex of cuboids is a cuboid (their Problem 3: are there other seeds?). Their Conjecture 1 [1, §3.3, p. 251]: "A tetrapak is a seed." Their negative results concern complexes of pentadra, not of whole tetrapaks. The pentadron and the tetrapak appear again in Akiyama and Matsunaga's book chapters (2015 [6], and a second edition of 2024, as cited by Seamons [2]); we could read only the indexes of the 2024 chapters.</p>
+<p><b>Seamons' counterexample.</b> Seamons [2] took the tetrapak enlarged twice (eight tetrapaks) and removed one corner piece. The seven remaining pieces form a convex solid with two triangles and three trapezoids. At a short edge of the smaller triangle every copy that could meet the solid there brings a sector of 120°, with the triangle on one side and a trapezoid on the other; three sectors close the full turn, but in a cycle of three the triangles and trapezoids cannot alternate. So the solid has no face-to-face tiling, and the tetrapak is not a seed. Seamons checked the argument by exact arithmetic and gave a certificate; he made no claim that seven pieces are the fewest.</p>
+<p><b>The question here.</b> On 23 December 2026 DICTO put the question whether a counterexample with fewer than seven pieces exists, and whether the solids that the DICTO Heptahedra (#126 [8]) cut from enlarged tetrahedra behave like Seamons' solid. The five-piece solid of this paper is the cut of #126 at scale 2: the tetrapak enlarged twice with three corner pieces removed, which leaves the four middle pieces (an octahedron) and the fourth corner piece (Figure 1).</p>
+<figure><img src="figures/FIG-tp-history.jpg" alt="Four solids in a row: the tetrapak, eight tetrapaks pulled apart, Seamons' seven with one corner piece lifted off, and the five with three corner pieces lifted off"><figcaption>Figure 1. From the tetrapak to the five. The tetrapak (Sommerville's No. 1); eight tetrapaks make the tetrapak enlarged twice (pulled apart); Seamons' seven: one corner piece lifted off; the five of this paper: three corner pieces lifted off, leaving the middle octahedron (four pieces) and one corner piece. All cells exact; checked before drawing (every cell a tetrapak, volumes adding up).</figcaption></figure>
+
+<h2>3. Definitions</h2>
+<p class="hook">"Fills space face to face" is made precise: copies cover everything, overlap nowhere, and any two that touch share a whole face of each.</p>
+<p>The definitions of the Lean statement file (<code>Challenge.lean</code>), word for word (<code>IsConvexBody</code> and <code>IsTiling</code> as in DICTO's Goldberg entries, for example [10]):</p>
+<pre class="lean">def IsConvexBody (P : Set Space) : Prop :=
+  IsCompact P ∧ Convex ℝ P ∧ (interior P).Nonempty
+
+def IsTiling {ι : Type} (P : Set Space) (g : ι → Space ≃ᵃⁱ[ℝ] Space) : Prop :=
+  IsConvexBody P ∧ Countable ι ∧ (⋃ i, g i '' P) = univ ∧
+    (Pairwise fun i j => Disjoint (interior (g i '' P)) (interior (g j '' P))) ∧
+    ∀ B : Set Space, Bornology.IsBounded B → {i | (g i '' P ∩ B).Nonempty}.Finite
+
+def IsFaceToFace {ι : Type} (P : Set Space) (g : ι → Space ≃ᵃⁱ[ℝ] Space) : Prop :=
+  IsTiling P g ∧ ∀ i j, i ≠ j → IsExtreme ℝ (g i '' P) (g i '' P ∩ g j '' P)
+
+def TilesFaceToFace (P : Set Space) : Prop :=
+  ∃ (ι : Type) (g : ι → Space ≃ᵃⁱ[ℝ] Space), IsFaceToFace P g</pre>
+<p>The isometries are all affine isometries of space, so mirror images are allowed, as in Akiyama and Seong's definition. The common part of two copies must be an extreme subset of each (the empty set is one). The convex extreme subsets of a convex polyhedron are exactly its faces (corners, edges, facets, the empty set, the whole), so the condition says that two copies are disjoint or meet in a whole common face of both; this classical fact is not proved in Lean and is not used by the proofs. <code>IsTetrapakComplex n X</code> asks for <i>n</i> isometric copies of the tetrapak with union <i>X</i>, pairwise disjoint interiors and pairwise common faces. Countability and local finiteness are conditions of <code>IsTiling</code>; every family of congruent copies of a convex body with disjoint interiors has both (not proved in Lean).</p>
+
+<h2>4. The five-tetrapak solid</h2>
+<p class="hook">The solid has seven corners and seven faces; four of its corners are where the octahedron meets the corner piece.</p>
+<p>Let <i>five</i> be the convex hull of (0, 0, 0), (0, 0, 2), (1, ±1, ±1) and (2, 0, 0). It has 7 corners, 12 edges and 7 faces (4 triangles and 3 quadrilaterals), and volume 10/3. Its five pieces are the tetrapaks</p>
+<table>
+<tr><th>piece</th><th>corners</th><th>role</th></tr>
+<tr><td>1</td><td>(0,0,0), (0,0,2), (1,−1,1), (1,1,1)</td><td>the corner piece (the tetrapak itself)</td></tr>
+<tr><td>2</td><td>(0,0,0), (1,−1,−1), (1,−1,1), (2,0,0)</td><td rowspan="4">the octahedron with corners (0,0,0), (2,0,0), (1,±1,±1)</td></tr>
+<tr><td>3</td><td>(0,0,0), (1,−1,−1), (1,1,−1), (2,0,0)</td></tr>
+<tr><td>4</td><td>(0,0,0), (1,−1,1), (1,1,1), (2,0,0)</td></tr>
+<tr><td>5</td><td>(0,0,0), (1,1,−1), (1,1,1), (2,0,0)</td></tr>
+</table>
+<p class="tabcap">Table 1. The five tetrapaks of <i>five</i> (Lean: <code>pieceL</code>, <code>pieceMot</code> in <code>Solid.lean</code>). Each is the image of the tetrapak under a rational isometry. In the twice-enlarged tetrapak with corners (0,0,0), (0,0,4), (2,±2,2) the same solid is the middle octahedron with one corner piece; the two descriptions are congruent (checked exactly).</p>
+<div class="thm"><p><b>Theorem 1</b> (Lean: <code>five_convexBody</code>, <code>five_union</code>, <code>pieces_tetrapak</code>, <code>pieces_faceToFace</code>, <code>five_complex</code>, <code>five_not_tilesFaceToFace</code>). <i>five</i> is a convex body and a complex of five tetrapaks, and <code>¬ TilesFaceToFace five</code>: no family of isometric copies of <i>five</i>, mirror images included, tiles space face to face.</p></div>
+<figure><img src="figures/FIG-tp-five.jpg" alt="The five-tetrapak solid assembled and pulled apart, and the other convex complex of five tetrapaks with a patch of its tiling"><figcaption>Figure 2. Left: <i>five</i>, assembled and pulled apart into its five tetrapaks. Right: the only other convex complex of five tetrapaks, a pentahedron, and from its periodic face-to-face tiling one copy (gold) with the five copies that share a face with it, pulled apart. Exact cells; the tiling patch checked for overlaps by linear programming before drawing.</figcaption></figure>
+
+<h2>5. The proof that <i>five</i> has no face-to-face tiling</h2>
+<p class="hook">If the solid could be surrounded, the copies around one of its corners would have to fit. There are only finitely many ways to place them, and every one of them fails.</p>
+<p>Suppose a face-to-face tiling, moved so that one tile is <i>five</i> itself.</p>
+<p><b>Step 1, a neighbour shares three corners</b> (<code>Neighbour.lean</code>). Take three corners of a tile on one supporting plane. Their centroid lies in the closure of the complement of the tile, so another tile contains it (<code>exists_neighbour</code>: covering, local finiteness, closed tiles). The common part is an extreme subset of the first tile and contains a point of the triangle, so it contains the three corners (<code>extreme_centroid</code>); they are corners of the first tile (<code>corner_extreme</code>) and hence corners of the neighbour (<code>corner_of_neighbour</code>, <code>extremePoints_five_image</code>).</p>
+<p><b>Step 2, two motions</b> (<code>Rigid.lean</code>). An isometry of space with given values at three points not on a line is one of two maps, mirror images of each other in the plane of the three points (<code>fix3</code>, <code>rigid2</code>). So for each triple of corners of <i>five</i> at the right distances the neighbour is one of two copies given by rational motions.</p>
+<p><b>Step 3, the case tree</b> (<code>Tree.lean</code>). A <code>grow</code> node names a placed copy and three corners of it on one supporting plane, lists every triple of corners of <i>five</i> at the same distances (all 7 × 7 × 7 triples are examined) and the two motions for each. Every motion is refuted by a <code>twin</code> leaf (the copy coincides with one already placed but under a different motion; two different tiles are different sets, and one tile has one motion), by a <code>clash</code> leaf (two rational points of one copy and a point of the open segment between them in both copies, with one end outside the other copy, so the common part is not an extreme subset), or by a further <code>grow</code> node. <code>chk_sound</code> and <code>not_tiles_of_chk</code> prove that a checked tree refutes every face-to-face tiling.</p>
+<p><b>Step 4, the tree</b> (<code>FiveTree1.lean</code> to <code>FiveTree12.lean</code>). The tree has 141 <code>grow</code> nodes and 5,884 leaves; it was found by <code>scripts/gen_tree.py</code> in exact rational arithmetic, and each node is checked in the kernel (<code>decide +kernel</code>). It grows only at facets through the corner (0, 0, 0): the copies around that corner cannot be completed. (The exact search of the study, which places only copies aligned with the tetrapak tiling, needs 20 nodes at the same corner, with 19 neighbouring cells; the Lean tree is larger because it refutes every isometry that matches three corners, not only the aligned ones.)</p>
+<div class="rem"><p><b>Remark</b> (exact computation). Every edge of <i>five</i> passes Seamons' edge test: around each edge the dihedral angles of copies glued face to face can close the full turn. The obstruction is at the corner (0, 0, 0), the pole of the octahedron that lies in the corner piece. Seamons' argument (an edge) and ours (a corner) are different kinds of local obstruction.</p></div>
+
+<h2>6. Fewer than five pieces: every convex complex tiles</h2>
+<p class="hook">One, two, three or four tetrapaks glued into a convex block always pack, and there are only five such blocks.</p>
+<div class="thm"><p><b>Theorem 2</b> (Lean: <code>tetrapak_tilesFaceToFace</code>, <code>two_tilesFaceToFace</code>, <code>three_tilesFaceToFace</code>, <code>fourA_tilesFaceToFace</code>, <code>fourB_tilesFaceToFace</code>, <code>two_complex</code>, <code>three_complex</code>, <code>fourA_complex</code>, <code>fourB_complex</code>). The tetrapak and the solids <i>two</i>, <i>three</i>, <i>fourA</i>, <i>fourB</i> (Table 2) tile space face to face, and the last four are complexes of two, three, four and four tetrapaks.</p></div>
+<table>
+<tr><th>solid</th><th>corners</th><th>faces</th><th>volume</th><th>copies per period</th></tr>
+<tr><td>tetrapak</td><td>(0,0,0), (0,0,2), (1,±1,1)</td><td>4 triangles</td><td>2/3</td><td>6</td></tr>
+<tr><td><i>two</i></td><td>(0,0,0), (0,0,2), (1,±1,1), (2,0,0)</td><td>4 triangles, 1 quadrilateral</td><td>4/3</td><td>6</td></tr>
+<tr><td><i>three</i></td><td>(0,0,0), (0,0,2), (1,−1,−1), (1,±1,1), (2,0,0)</td><td>2 triangles, 3 quadrilaterals</td><td>2</td><td>2</td></tr>
+<tr><td><i>fourA</i></td><td>(0,0,0), (0,0,2), (1,−1,−1), (1,1,1), (2,−2,0), (2,0,0)</td><td>2 triangles, 3 quadrilaterals</td><td>8/3</td><td>6</td></tr>
+<tr><td><i>fourB</i></td><td>(0,0,0), (0,0,2), (1,±1,1), (2,0,0), (2,0,2)</td><td>8 triangles (an octahedron)</td><td>8/3</td><td>3</td></tr>
+</table>
+<p class="tabcap">Table 2. The convex complexes of at most four tetrapaks and their periodic face-to-face tilings (Lean: <code>SmallOne.lean</code> to <code>SmallFourB.lean</code>; certificates written by <code>scripts/gen_small.py</code> from the exact search).</p>
+<p><b>The certificates.</b> Each tiling is given by rational motions, a period lattice, separating planes and a volume count (the certificate <code>Cert</code> of DICTO's Goldberg entries, from PALOMAR-2026-12-06-000062), extended by a face-to-face check: for every two copies within reach, a plane that separates them strictly or carries the same corners of both (<code>Cert.ftfOK</code>, <code>touchAny_sound</code>; <code>Cert.faceToFace</code>: a checked certificate is a face-to-face tiling).</p>
+<div class="thm"><p><b>Proposition 3</b> (exact enumeration; not in Lean). Up to isometry, the face-to-face complexes of <i>n</i> tetrapaks taken from the tetrapak tiling number 1, 1, 2, 5, 14, 47, 172 for <i>n</i> = 1, …, 7, and the convex ones are as in Table 3. In particular the tetrapak, <i>two</i>, <i>three</i>, <i>fourA</i> and <i>fourB</i> are all the convex complexes of at most four tetrapaks.</p></div>
+<table>
+<tr><th><i>n</i></th><th>shapes</th><th>convex</th><th>tile face to face</th><th>do not</th></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>2</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>3</td><td>2</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>5</td><td>2</td><td>2</td><td>0</td></tr>
+<tr><td>5</td><td>14</td><td>2</td><td>1</td><td><b>1</b> (<i>five</i>)</td></tr>
+<tr><td>6</td><td>47</td><td>5</td><td>4</td><td>1</td></tr>
+<tr><td>7</td><td>172</td><td>3</td><td>1</td><td>2 (one is Seamons')</td></tr>
+</table>
+<p class="tabcap">Table 3. Complexes of <i>n</i> tetrapaks (study <code>q3_minimal.py</code>, <code>results_q3.json</code>). The count 172 at <i>n</i> = 7 agrees with Dobbelaere, Kagey, Thomas and Vindas-Meléndez [9] (OEIS A385024, as cited by Seamons [2]). The six-piece counterexample is the twice-enlarged tetrapak with the two corner pieces at the ends of a short edge removed.</p>
+<div class="thm"><p><b>Corollary 4</b> (Theorem 1, Theorem 2 and Proposition 3). The least number of tetrapaks in a convex complex with no face-to-face tiling is five.</p></div>
+<p>The Lean entry proves that <i>five</i> has no face-to-face tiling and that the five named smaller solids have one; that they are all the convex complexes of at most four tetrapaks rests on the enumeration. Why the enumeration is complete: a complex of tetrapaks glued face to face lies in one copy of the tetrapak tiling. A tetrapak glued to another across a whole face is unique as a set (its fourth corner is at distance √3 from both ends of the edge of length 2 and at distance 2 from the third corner, which leaves one point on the far side), and it is the cell of the tiling across that face; so the complexes are the connected sets of cells of that tiling; they were listed by adding one cell at a time and reducing by the 48 symmetries of the tiling's point group with its translations. Each convex one was decided by three exact engines (Section 8).</p>
+<figure><img src="figures/FIG-tp-small.jpg" alt="The five convex complexes of at most four tetrapaks, each with a patch of its face-to-face tiling"><figcaption>Figure 3. The convex complexes of at most four tetrapaks; below each, from its periodic face-to-face tiling, one copy (gold) with the copies that share a face with it, pulled apart. Copies per period as in Table 2; every patch checked for overlaps, and copies per period × volume = covolume, before drawing.</figcaption></figure>
+
+<h2>7. DICTO's further questions (exact computation)</h2>
+<p class="hook">Two questions about cutting corners off larger tetrahedra, answered by exact search.</p>
+<p><b>The three-corner cut of #126 at scale 3.</b> The tetrapak enlarged three times is the union of 27 tetrapaks glued face to face (of the 351 pairs, 123 are disjoint, 120 share a corner, 72 an edge and 36 a whole face). The cut of the DICTO Heptahedra (#126: three corners cut by a third, the corner at the origin kept) removes the three corner pieces; the 24 others form a heptahedron (10 corners, 15 edges, 3 triangles, 3 pentagons and 1 hexagon, volume 16). It tiles space (#126, Corollary 2), but not face to face: the four short edges where a cut triangle meets a pentagon cannot be surrounded by copies (Seamons' obstruction again). So it is a second, 24-piece counterexample. For Sommerville's No. 2 (half a tetrapak) the same cut gives a face-to-face complex of 24 copies of No. 2 that does tile face to face (periodic, 8 copies per period).</p>
+<p><b>Corner cuts in general.</b> For Sommerville's four tetrahedra and Baumgartner's <i>T</i><sub>2</sub> at scales <i>k</i> = 2, 3, 4, with a homothetic corner of depth <i>d</i>/<i>k</i> cut at each corner (0 ≤ <i>d</i> ≤ <i>k</i> − 1, at most <i>k</i> along each edge, cases that are a smaller <i>k</i> scaled up skipped), all 795 cuts are decided: 41 tile face to face and 754 do not.</p>
+<table>
+<tr><th>tetrahedron</th><th><i>k</i> = 2</th><th><i>k</i> = 3</th><th><i>k</i> = 4</th><th>which cuts tile</th></tr>
+<tr><td>No. 1 (tetrapak)</td><td>3 of 15</td><td>4 of 47</td><td>4 of 97</td><td>both ends of a long edge cut, depths adding to <i>k</i>; at <i>k</i> = 2 all four corners (the octahedron)</td></tr>
+<tr><td>No. 2</td><td>3 of 15</td><td>7 of 47</td><td>9 of 97</td><td>two-corner cuts with depths adding to <i>k</i>; the heptahedra at the right-angled corner</td></tr>
+<tr><td>No. 3</td><td>2 of 15</td><td>2 of 47</td><td>2 of 97</td><td>two-corner cuts with depths adding to <i>k</i></td></tr>
+<tr><td>No. 4</td><td>0 of 15</td><td>0 of 47</td><td>0 of 97</td><td>none</td></tr>
+<tr><td><i>T</i><sub>2</sub></td><td>1 of 15</td><td>2 of 47</td><td>2 of 97</td><td>two-corner cut on one edge, depths adding to <i>k</i></td></tr>
+</table>
+<p class="tabcap">Table 4. Corner cuts that tile face to face (study <code>q2_cuts.py</code>, <code>RESULTS.txt</code>). For the tetrapak no single-corner and no three-corner cut tiles at any <i>k</i> ≤ 4.</p>
+
+<h2>8. Method and checks</h2>
+<p>All computations use integers and fractions only. Three engines: <b>A</b>, the edge-cycle test (Seamons' argument automated: facet congruences, exact dihedral angles, cycles of copies around an edge); <b>B</b>, the background complex (Sommerville's Nos. 1–3 as unions of small simplices; every facet congruence realised by a symmetry of the complex, so every copy is aligned and the search is finite: either no first corona, or a periodic tiling over lattices of increasing index); <b>G</b>, generic gluing across whole facets by exact rational isometries (used for No. 4 and <i>T</i><sub>2</sub>, and as a third check). Every periodic tiling is re-verified from half-spaces alone. Seamons' solid is reproduced (its edges fail the edge test). The five-piece verdict is confirmed by a second implementation on whole tetrapaks and by engine G (782 nodes), and is proved in Lean (Theorem 1).</p>
+
+<h2>9. What is proved where</h2>
+<table>
+<tr><th>claim</th><th>status</th></tr>
+<tr><td><i>five</i> is a convex complex of five tetrapaks</td><td>Lean (Theorem 1)</td></tr>
+<tr><td><i>five</i> has no face-to-face tiling (any isometries, mirror images included)</td><td>Lean (Theorem 1)</td></tr>
+<tr><td>the tetrapak, <i>two</i>, <i>three</i>, <i>fourA</i>, <i>fourB</i> tile face to face; the last four are complexes</td><td>Lean (Theorem 2)</td></tr>
+<tr><td>these are all convex complexes of at most four tetrapaks; five is the least size of a counterexample</td><td>exact enumeration (Proposition 3, Corollary 4); not in Lean</td></tr>
+<tr><td>the convex extreme subsets of a convex polyhedron are its faces</td><td>classical; not in Lean, not used by the proofs</td></tr>
+<tr><td>Section 7 (the cut of #126 at scale 3; 795 corner cuts)</td><td>exact computation; not in Lean</td></tr>
+<tr><td>whether <i>five</i> tiles space without the face-to-face condition</td><td>open here</td></tr>
+</table>
+<p class="tabcap">Table 5. Claimed here and how. Known and used: the tetrapak and its tiling [3]; the definitions and the conjecture [1]; Seamons' counterexample and edge argument [2]; the polyform count [9] as a check; the tiling certificate of DICTO's Goldberg entries.</p>
+
+<h2>10. Sources checked</h2>
+<p>For a counterexample of five or fewer pieces (24 December 2026): the Akiyama–Seong paper (J-STAGE, read in the original); OpenAlex (works citing it: Akiyama and Matsunaga's <i>The Pentadron</i>, 2015, and Seamons); OpenAlex search for tetrapak and Sommerville tetrahedron; OpenCitations and Crossref (one citation each); Semantic Scholar (no citations listed; keyword search refused by rate limit); arXiv (tetrapak, Sommerville tetrahedron, pentadral, pentadron, seed with space-filler; no relevant hit); Zenodo (only Seamons' record); Google Scholar (no result entries returned to automated access; not confirmed by eye); three web searches; and Seamons' own search to 20 December 2026. None found. Not reachable: the text of Akiyama and Matsunaga's 2024 chapters.</p>
+
+<h2>Contributions</h2>
+<p>The tetrapak conjecture fails already for five pieces, and not for fewer. What the paper gives:</p>
+<ol>
+<li>a convex complex of five tetrapaks with no face-to-face tiling, proved in Lean for every family of isometries of space, mirror images included (Theorem 1); its obstruction is at a corner, where Seamons' is at an edge;</li>
+<li>face-to-face tilings of the tetrapak and of the four convex complexes of two, three and four tetrapaks, proved in Lean (Theorem 2);</li>
+<li>the list of all face-to-face complexes of up to seven tetrapaks, with every convex one decided, so that five is the least number of pieces of a counterexample (Proposition 3, Corollary 4; exact computation);</li>
+<li>a second counterexample of 24 pieces from the DICTO Heptahedra, a positive case for Sommerville's No. 2, and all 795 corner cuts of enlarged Sommerville tetrahedra and Baumgartner's <i>T</i><sub>2</sub> at scales 2 to 4 decided (Section 7; exact computation).</li>
+</ol>
+<p>Open here: whether the five-tetrapak solid fills space when the face-to-face condition is dropped; a Lean proof of the enumeration.</p>
+
+<h2>References</h2>
+<p>[1] J. Akiyama, H. Seong, Pentadral Complices, J. Inf. Process. 23 (3) (2015) 246–251, doi:10.2197/ipsjjip.23.246.<br>
+[2] J. W. G. Seamons, A Seven-Piece Counterexample to the Akiyama–Seong Tetrapak Conjecture, Zenodo, 21 December 2026, doi:10.5281/zenodo.25468198.<br>
+[3] D. M. Y. Sommerville, Space-filling tetrahedra in Euclidean space, Proc. Edinburgh Math. Soc. 41 (1923) 49–57, doi:10.1017/S001309150007783X.<br>
+[4] M. Goldberg, Three infinite families of tetrahedral space-fillers, J. Combin. Theory A 16 (1974) 348–354, doi:10.1016/0097-3165(74)90058-2.<br>
+[5] A. L. Edmonds, Sommerville's missing tetrahedra, Discrete Comput. Geom. 37 (2007) 287–296, doi:10.1007/s00454-006-1293-4.<br>
+[6] J. Akiyama, K. Matsunaga, Treks into Intuitive Geometry, Springer Japan, 2015, doi:10.1007/978-4-431-55843-9 (chapters 8 and 16, as cited by [2]).<br>
+[7] D. J. T. Liu, Q. Du, Optimization of subdivision invariant tetrahedra, Int. J. Comput. Geom. Appl. 25 (1) (2015) 37–56, doi:10.1142/S0218195915500041 (as cited by [2]).<br>
+[8] DICTO, the DICTO Heptahedra (#126), Version 4, Zenodo, DICTO DOI: 10.5281/zenodo.24830778.<br>
+[9] B. Dobbelaere, P. Kagey, D. Thomas, A. R. Vindas-Meléndez, Building with Blocks: Enumerating Polyforms on Tilings, arXiv:2602.23301 (entry A385024; as cited by [2]).<br>
+[10] DICTO, Goldberg Revisited (including Hill); the Tetrahedra, Zenodo, 2026, DICTO DOI: 10.5281/zenodo.25602216.</p>
+<p>With Claude (Anthropic).</p>
+</body></html>
