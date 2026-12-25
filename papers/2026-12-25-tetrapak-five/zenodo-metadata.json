@@ -1,0 +1,106 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "version": "1",
+ "publication_date": "2026-12-26",
+ "title": "The Five-Tetrapak Solid. A Convex Complex of Five Tetrapaks with No Face-to-Face Tiling, Machine-Checked; No Convex Complex of Four or Fewer Is a Counterexample to the Akiyama–Seong Conjecture",
+ "description": "<p>J. Akiyama and H. Seong (2015) conjecture that the tetrapak, Sommerville's space-filling tetrahedron No. 1, is a seed: every convex polyhedron glued face to face from its copies fills space face to face. J. W. G. Seamons (2026) disproved this with seven tetrapaks. We give a convex complex of five tetrapaks with no face-to-face tiling: the tetrapak enlarged twice with three corner pieces removed.</p><p>We prove in Lean 4 with Mathlib (standard axioms only; 17 compared theorems) that the solid is a complex of five tetrapaks and that no family of its isometric copies, mirror images included, tiles space face to face; that the tetrapak and the four convex complexes of two, three and four tetrapaks tile face to face; that without the face-to-face condition the solid does tile space; and the finite part of the enumeration showing that no counterexample has fewer than five pieces.</p><p>Exact computation lists all face-to-face complexes up to seven pieces, settles the three-corner cut of the DICTO Heptahedra (#126) at scale 3 (24 tetrapaks, no face-to-face tiling) and finds 41 of 795 corner cuts of enlarged Sommerville tetrahedra and Baumgartner's T2 that tile face to face.</p>",
+ "keywords": [
+  "DICTO",
+  "tetrapak",
+  "space-filling polyhedra",
+  "Sommerville tetrahedra",
+  "Akiyama–Seong conjecture",
+  "seeds",
+  "face-to-face tilings",
+  "polyhedral complexes",
+  "Lean 4",
+  "Mathlib",
+  "formal verification",
+  "Palomar"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C22: Tilings in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 68V20: Formalization of mathematics in connection with theorem provers",
+   "identifier": "https://zbmath.org/classification/?q=cc:68V20",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/tetrapak-five-lean/tree/16987d24307abef1b4bc6d17a240e477a1419fd5",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.2197/ipsjjip.23.246",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25468198",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24830778",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25602216",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1142/S0218195915500041",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/s00454-006-1293-4",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/0097-3165(74)90058-2",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1017/S001309150007783X",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/978-4-431-55843-9",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ]
+}
