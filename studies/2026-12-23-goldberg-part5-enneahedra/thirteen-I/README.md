@@ -200,3 +200,21 @@ plus the sheared lattice (a1, z1), (a2, z2), (v, H), H from the volume (vol = ar
 depths of neighbouring copies; zero = tiling. Controls: prism columns with sheared lattice and offsets give 0; the
 13-I cell with no shear overlaps (depth 0.124); sideways-shifted layers with offsets overlap. Differential evolution,
 10 variables, apex 133.5 then 120.
+
+## DICTO's shear, step 2 (25 Dec 2026): what the top views say
+
+Fill test, free parameters (`fill13.py run`): no tiling. Two runs at 133.5 ended at relative overlap 0.79 and 0.88, with
+the slope and truncation at their upper bounds; the first, unscaled runs had slid to a flat slab. Two of the four tile
+classes settled near half a layer.
+Reading Fig. 6 again (`fig6`, junctions): every unhatched (upper) pentagon has its apex up or down; the five measured
+inner pentagons give apex angles 131.3 to 136.6 (sums 540 within 0.1). The upper layer consists of the upright pentagons
+only, paired across their bases (horizontal hexagons); the hatched lower layer shows the sideways pairs. So each layer
+holds half of the p4g tiling and the cells of the other layer fill its gaps (DICTO's "interlock like a lattice",
+"convex and concave"): in 3D a quarter turn with a rise of half a layer. The central cell's outline reaches beyond the
+apex of its pentagon and runs on along the neighbouring edge: the open-sided cell, not a column.
+`fill13.py screw`, running: upright tiles at height 0, sideways tiles at height g H (one free g), sheared lattice,
+cell free over wider ranges.
+DICTO: "build the real piece, put it into the position of the top view and then shear it to match the other top views
+and the body should follow". `fit_tv.py`, running: chamfer fit of the cell's top view (edges of the upward faces,
+all upright copies) to the unhatched ink of Fig. 6, over apex angle, hp/t, tau/t and a full affine map of the plane
+(shear and stretch); a similarity-only fit for comparison. Start (133.5, 0.26, 0.312, scale 151.2 px): 9.2 px mean.

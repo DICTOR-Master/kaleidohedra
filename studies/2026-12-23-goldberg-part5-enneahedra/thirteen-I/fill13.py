@@ -64,7 +64,16 @@ def depth(H1,H2):
     A=np.r_[H1[:,:3],H2[:,:3]]; b=-np.r_[H1[:,3],H2[:,3]]
     res=linprog([0,0,0,-1],A_ub=np.c_[A,np.ones(len(A))],b_ub=b,bounds=[(None,None)]*3+[(None,1.0)],method='highs')
     return -res.fun if res.status==0 else 0.0
+UPRIGHT=[abs((M@np.array([0,1.0]))[1])>0.5 for M,c in reps]
+SCREW = (MODE=='screw')
+def expand(x):
+    if not SCREW: return x
+    hp,t,tau,f1,f2,g,v1,v2=x
+    gs=[0 if UPRIGHT[i] else g for i in range(4)]
+    base=gs[0]; gs=[(q-base) for q in gs]
+    return [hp,t,tau,f1,f2,gs[1],gs[2],gs[3],v1,v2]
 def copies(x):
+    x=expand(x)
     hp,t,tau,f1,f2,g1,g2,g3,v1,v2=x
     H,V,vol=cell_H(hp,t,tau); Hz=vol/AREA
     z1,z2=f1*Hz,f2*Hz; Z=[0,g1*Hz,g2*Hz,g3*Hz]; v=LAT@[v1,v2]
@@ -88,6 +97,16 @@ def objective(x, detail=False):
             if np.linalg.norm(o[5]-b[5])>2*rad+1e-9: continue
             d=depth(Hb,move(H,o[2],o[3],o[4]))
             if d>1e-9: tot+=d; worst.append((round(d,5),b[0],o[0],o[1]))
+    # scale-free: depth relative to the cell's height; only cells with Goldberg's 13-I face list count
+    hp,t,tau=expand(x)[:3]; tot=tot/(hp+tau)
+    try:
+        from collections import Counter
+        hull=ConvexHull(HalfspaceIntersection(H,np.array([P.mean(0)[0],P.mean(0)[1],0.0])).intersections)
+        planes={}
+        for k,e in enumerate(np.round(hull.equations,6)): planes.setdefault(tuple(e),set()).update(hull.simplices[k])
+        hv=set(hull.vertices); fl=tuple(sorted(Counter(len(q&hv) for q in planes.values()).items()))
+        if (len(planes),fl)!=(13,((4,2),(5,10),(6,1))): tot+=1.0
+    except Exception: tot+=1.0
     if detail: return tot, sorted(worst,reverse=True)[:10], Hz
     return tot
 if MODE=='control':
@@ -108,10 +127,12 @@ if MODE=='control':
         r=objective([hp,1e-9,0.0001,0,0,0,0,0,0.3,0.1],detail=True); cell_H=old; return r
     print('prism, layer vector shifted sideways (expect >0):',prism_shift(0.5)[0])
     sys.exit()
-bounds=[(0.02,1.0),(0.1,4.0),(0.02,1.5)]+[(0,1)]*7
-t0=time.time()
-best=None
-for seed in range(int(sys.argv[3]) if len(sys.argv)>3 else 4):
-    r=differential_evolution(objective,bounds,seed=seed,maxiter=150,popsize=20,tol=1e-12,workers=-1,updating='deferred',polish=False)
-    tot,worst,Hz=objective(r.x,detail=True)
-    print(json.dumps(dict(alpha=AL,seed=seed,obj=round(tot,6),x=[round(v,4) for v in r.x],Hz=round(Hz,4),worst=worst[:5],secs=round(time.time()-t0))),flush=True)
+if __name__=='__main__':
+    print('upright reps',UPRIGHT,flush=True)
+    bounds=([(0.02,1.0),(0.1,10.0),(0.02,3.0)]+[(0,1)]*5) if SCREW else ([(0.05,1.0),(0.1,3.0),(0.05,1.5)]+[(0,1)]*7)
+    t0=time.time()
+    best=None
+    for seed in range(int(sys.argv[3]) if len(sys.argv)>3 else 4):
+        r=differential_evolution(objective,bounds,seed=seed,maxiter=150,popsize=20,tol=1e-12,workers=-1,updating='deferred',polish=False)
+        tot,worst,Hz=objective(r.x,detail=True)
+        print(json.dumps(dict(alpha=AL,seed=seed,obj=round(tot,6),x=[round(v,4) for v in r.x],Hz=round(Hz,4),worst=worst[:5],secs=round(time.time()-t0))),flush=True)
