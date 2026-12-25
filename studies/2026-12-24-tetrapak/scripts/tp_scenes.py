@@ -146,6 +146,72 @@ for n, tag, sub in [(1, 'tetrapak', '1 tetrapak'), (2, 'two', '2 tetrapaks'), (3
     c0, nb = corona(cop, r['corners']); check(f'{tag}: {len(nb)} face neighbours', len(nb) >= 4)
     ex = explode([c0] + nb, 0.9)
     SC.append(scene([part(Q, PAL[0] if i == 0 else NB[i % 5]) for i, Q in enumerate(ex)], dd, pad=1.04, title=f'{tag}: face-to-face tiling', sub=f'one copy (gold), its {len(nb)} face neighbours; {nper} copies per period'))
+# --- five tiles space, not face to face (26 Dec 2026): the periodic tiling of the Lean entry (FiveTiles.lean)
+FT = json.load(open(os.path.join(HERE, 'five_sol.json')))
+def _near(pp, sg, t):
+    """the same copy moved by a lattice vector so that its centroid is nearest the centroid of five (as gen_small does)"""
+    c = np.array([[sg[k] * v[pp[k]] for k in range(3)] for v in FL], float).mean(0) + t; best = None
+    for n in itertools.product(range(-6, 7), repeat=3):
+        sh = np.array(n) @ np.array(FT['period']); d = np.linalg.norm(c + sh - np.mean(FL, 0))
+        if best is None or d < best[0]: best = (d, sh)
+    return [int(x) for x in np.array(t) + best[1]]
+rft = {'corners': [list(p) for p in FL], 'placements': [[[pp, sg], _near(pp, sg, t)] for pp, sg, t in FT['placements']], 'lattice': FT['period']}
+check('five tiling: 6 copies per period x volume = covolume', len(rft['placements']) * hull6(FL) == 6 * abs(round(np.linalg.det(np.array(FT['period'], float)))))
+bad, conv, cop = patch(rft, 3.6); check(f'five tiling: patch of {len(cop)} copies, no overlaps', bad == 0)
+from fractions import Fraction as Fq
+def _facets(P):
+    """the facets of a convex polytope with integer corners, as sets of corners (exact)"""
+    P = [tuple(int(round(x)) for x in p) for p in P]; F = set()
+    for a, b, c in itertools.combinations(P, 3):
+        n = np.cross(np.subtract(b, a), np.subtract(c, a)).astype(int)
+        if not n.any(): continue
+        sd = [int(n @ np.subtract(p, a)) for p in P]
+        if min(sd) >= 0 or max(sd) <= 0: F.add(frozenset(p for p, x in zip(P, sd) if x == 0))
+    return F
+def _hull2(pts):
+    pts = sorted(set(pts)); cr = lambda o, a, b: (a[0]-o[0])*(b[1]-o[1]) - (a[1]-o[1])*(b[0]-o[0]); lo, up = [], []
+    for q in pts:
+        while len(lo) >= 2 and cr(lo[-2], lo[-1], q) <= 0: lo.pop()
+        lo.append(q)
+    for q in reversed(pts):
+        while len(up) >= 2 and cr(up[-2], up[-1], q) <= 0: up.pop()
+        up.append(q)
+    return lo[:-1] + up[:-1]
+def _clip_area(sub_, clp):
+    cr = lambda o, a, b: (a[0]-o[0])*(b[1]-o[1]) - (a[1]-o[1])*(b[0]-o[0]); out = sub_
+    for i in range(len(clp)):
+        a, b = clp[i], clp[(i+1) % len(clp)]; inp, out = out, []
+        for j in range(len(inp)):
+            p, q = inp[j], inp[(j+1) % len(inp)]; dp, dq = cr(a, b, p), cr(a, b, q)
+            if dp >= 0: out.append(p)
+            if (dp >= 0) != (dq >= 0): t = Fq(dp) / (dp - dq); out.append((p[0] + t*(q[0]-p[0]), p[1] + t*(q[1]-p[1])))
+        if not out: return 0
+    return abs(sum(out[i][0]*out[(i+1) % len(out)][1] - out[(i+1) % len(out)][0]*out[i][1] for i in range(len(out)))) / 2
+def contact(A, B):
+    """exact: 0 = no contact of positive area; 2 = a whole common face; 1 = a polygon of positive area, not a whole face"""
+    FA, FB = _facets(A), _facets(B)
+    if FA & FB: return 2
+    Bi = [tuple(int(round(x)) for x in p) for p in B]
+    for f in FA:
+        fl = list(f); a, b, c = fl[:3]; n = np.cross(np.subtract(b, a), np.subtract(c, a)).astype(int)
+        sA = [int(n @ np.subtract(p, a)) for p in [tuple(int(round(x)) for x in q) for q in A]]
+        sB = [int(n @ np.subtract(p, a)) for p in Bi]
+        if not ((max(sA) > 0 and max(sB) <= 0) or (min(sA) < 0 and min(sB) >= 0)): continue
+        on = [p for p, x in zip(Bi, sB) if x == 0]
+        if len(on) < 3: continue
+        k = int(np.argmax(np.abs(n))); pr = lambda p: tuple(p[i] for i in range(3) if i != k)
+        if _clip_area(_hull2([pr(p) for p in fl]), _hull2([pr(p) for p in on])) > 0: return 1
+    return 0
+_, _, cop5 = patch(rft, 5.5)
+c0 = min(cop5, key=lambda Q: np.linalg.norm(np.mean(Q, 0) - np.mean(FL, 0)))
+kinds = [(Q, contact(c0, Q)) for Q in cop5 if Q is not c0]
+whole = [Q for Q, t in kinds if t == 2]; partial = [Q for Q, t in kinds if t == 1]
+check(f'five tiling: the central copy meets {len(whole)} copies in a whole common face and {len(partial)} in part of a face (8 or 10 in all, faces_check.py)', len(partial) >= 1 and len(whole) + len(partial) in (8, 10))
+dft = bestdir(FL)
+SC.append(scene([part(Q, PAL[0] if i == 0 else ('#6b3fa0' if i <= len(whole) else '#4f8a8b')) for i, Q in enumerate(explode([c0] + whole + partial, 0.9))], dft, pad=1.04,
+                title='five tiles space', sub=f'gold: one copy · violet: {len(whole)} whole common faces · teal: {len(partial)} part faces'))
+per = [Q for Q in cop5 if np.linalg.norm(np.mean(Q, 0) - np.mean(c0, 0)) <= 3.0]
+SC.append(scene([part(Q, PAL[0] if Q is c0 else NB[i % 5]) for i, Q in enumerate(per)], dft, title='a patch of the tiling', sub=f'{len(per)} copies; period (2,0,0), (0,2,0), (1,1,5)'))
 tpl = open(os.path.join(ST, 'renders', 'html', 'template.html')).read()
 i0 = tpl.index('const SC = '); i1 = tpl.index(';\n', i0)
 html = tpl[:i0] + 'const SC = ' + json.dumps([{k: s[k] for k in ('E', 'dir', 'parts')} for s in SC], separators=(',', ':')) + '; const PX = 1600' + tpl[i1:]
