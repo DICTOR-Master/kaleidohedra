@@ -13,4 +13,9 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   edge; the triangles slope at 45 degrees, so no face merges). His compressed and stretched members are affine images, same
   counts. Correct row: vertices 10, 0.
 - 12-VII-0 prints vertices "2, 12": degree sum 44, but 24 edges need 48 (14 corners by Euler). The only split of 14 corners
-  with sum 48 is 6, 8, the row of every other twelve-quadrilateral cell in the table. To be confirmed by the rebuild.
+  with sum 48 is 6, 8, the row of every other twelve-quadrilateral cell in the table.
+  Built exactly (p7_vii0.py, FINAL ok) with the structure read from Fig. 7 (top view: parallelogram divided by the lines
+  joining midpoints of opposite sides; lateral edges zero): cap faces planar exactly when the centre height is twice the
+  midpoint height; four parallelograms tested, each 12 quadrilaterals, 24 edges, vertices 6, 8. Every member is an affine
+  image of the rhombic dodecahedron (parallelogram = affine image of a square). Correct row: vertices 6, 8.
+  Metric fit of the build to the Fig. 7 drawing: still to do (structure only so far).

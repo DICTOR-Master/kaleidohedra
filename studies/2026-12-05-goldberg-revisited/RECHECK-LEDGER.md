@@ -373,4 +373,4 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 ## Part VII (dodecahedra, 1981 table p. 88) — step 1, 27 Dec 2026
 - Table rows checked by arithmetic (studies/2026-12-27-goldberg-part7-dodecahedra/scripts/p7_rowcheck.py): 14 of 16 consistent.
 - 12-I · printed vertices 2, 8 · GOLDBERG (row) · degree sum 32 vs 40; pencil cube built exactly: all ten corners degree 4 → 10, 0 · RESOLVED (built).
-- 12-VII-0 · printed vertices 2, 12 · GOLDBERG (row) · degree sum 44 vs 48; only split 6, 8 fits · OPEN until the rebuild confirms.
+- 12-VII-0 · printed vertices 2, 12 · GOLDBERG (row) · degree sum 44 vs 48; built exactly from Fig. 7's structure (p7_vii0.py): 6, 8, an affine image of the rhombic dodecahedron · RESOLVED (built); metric fit to the drawing still to do.
