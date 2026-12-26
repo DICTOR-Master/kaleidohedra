@@ -6,8 +6,9 @@ CHECKS (exact, before drawing): for every drawn piece, every corner returned is 
 edges and its face-vertex formula equal Goldberg's printed ones, read from the symbol table of the study's README.md; the one text
 point followed instead is 8-I-1-0 (named in Goldberg's Section 2, no table row; the README records 17 edges, 2042-1(10)). Also: the
 hexagons of 8-I, 8-II, 8-III are convex and meet the conditions of their family (type 1; type 2 and not 1; type 3 and not 1).
-One line per symbol; "FINAL ok" only if every check passes. Not drawn: 8-XXX and 8-XXXVI (not rebuilt), 8-I-2-0 (a heptahedron).
-23 Dec: 8-I, 8-II, 8-III and the halves 8-II-s, 8-III-s, 8-II-s-0, 8-III-s-0 (exact_hexprisms.py) added: forty-nine. Usage: fig_p4_gallery.py OUT.png [README.md]. With Claude (Anthropic)."""
+One line per symbol; "FINAL ok" only if every check passes. Not drawn: 8-XXXVI (not found), 8-I-2-0 (a heptahedron).
+23 Dec: 8-I, 8-II, 8-III and the halves 8-II-s, 8-III-s, 8-II-s-0, 8-III-s-0 (exact_hexprisms.py) added: forty-nine. 26 Dec: 8-XXX, rebuilt from Goldberg's drawing (x30_build.py; z9 = -3/4), added: fifty; it is checked
+in the rational frame (x/L, y/sqrt3, z), an affine image with the same faces and incidences, and drawn at L = 3 in true shape. Usage: fig_p4_gallery.py OUT.png [README.md]. With Claude (Anthropic)."""
 import sys, os, itertools, re
 from fractions import Fraction as Fr
 from collections import Counter
@@ -59,8 +60,8 @@ NAME = {'8-I': 'right prism, hexagon type 1', '8-II': 'right prism, hexagon type
         '8-XXI-1': 'join of two 7-XXVII + prism', '8-XXII-1': 'join of two 7-XXVIII + prism', '8-XXIII-1': 'join of two 7-XXIX + prism',
         '8-XXIV': '1/8 square prism (sliced 7-XXVII)', '8-XXV': '1/12 hexagonal prism (sliced 7-XXVIII)', '8-XXVI': '1/6 triangular prism (sliced 7-XXIX)',
         '8-XXVII': '1/6 truncated octahedron', '8-XXVII-0': '8-XXVII, bottom prism removed', '8-XXVIII': '1/2 symmetric pentagonal prism',
-        '8-XXIX': '1/2 of 8-V', '8-XXXII': '1/12 of 16-I', '8-XXXIII': '1/4 of 16-I', '8-XXXIV': '1/4 of 16-I', '8-XXXV': '1/2 pencil cube'}
-NOTE = {'8-I-1-0': 'named in the text; no table row', '8-XI': 'Goldberg\'s text says 1/2', '8-VI-0': 'by his Section 6 (fusion)'}
+        '8-XXIX': '1/2 of 8-V', '8-XXXII': '1/12 of 16-I', '8-XXXIII': '1/4 of 16-I', '8-XXXIV': '1/4 of 16-I', '8-XXXV': '1/2 pencil cube', '8-XXX': '1/4 hexagonal prism (column)'}
+NOTE = {'8-XXX': 'from his drawing', '8-I-1-0': 'named in the text; no table row', '8-XI': 'Goldberg\'s text says 1/2', '8-VI-0': 'by his Section 6 (fusion)'}
 
 allok = True
 for name, P, want in (('8-I', C.HEX1, lambda t: 1 in t), ('8-II', C.HEX2, lambda t: 2 in t and 1 not in t), ('8-III', C.HEX3, lambda t: 3 in t and 1 not in t)):
@@ -86,7 +87,14 @@ HALVES = [('8-II-s', lambda: _half(_H2s, False)), ('8-II-s-0', lambda: _half(_H2
 CAT = [(s_, f_) for s_, f_ in C.CAT if s_ not in DROP]
 _i = [s_ for s_, _ in CAT].index('8-I-s-0') + 1
 CAT = CAT[:_i] + HALVES + CAT[_i:]
-C.MEMBER.update({'8-II-s': 'symmetric 8-II, cos t = 3/5, half slope', '8-II-s-0': 'critical slope', '8-III-s': 'symmetric 8-III, half slope', '8-III-s-0': 'critical slope'})
+X30 = [(0,0,-1), (1,0,-1), (0,0,Fr(-3,4)), (1,0,Fr(-3,4)), (0,Fr(1,4),Fr(-3,4)), (1,Fr(1,4),Fr(-3,4)),
+       (Fr(1,12),Fr(1,2),Fr(-1,2)), (Fr(11,12),Fr(1,2),Fr(-1,2)), (Fr(5,12),Fr(1,2),Fr(1,2)), (Fr(7,12),Fr(1,2),Fr(1,2)),
+       (Fr(1,2),0,Fr(3,4)), (Fr(1,2),Fr(1,4),Fr(3,4))]
+X30 = [tuple(Fr(v) for v in p) for p in X30]
+_j = [s_ for s_, _ in CAT].index('8-XXIX') + 1
+CAT = CAT[:_j] + [('8-XXX', lambda: X30)] + CAT[_j:]
+DRAWMAP = {'8-XXX': np.diag([3.0, np.sqrt(3), 1.0])}   # frame (x/L, y/sqrt3, z) -> true shape at L = 3
+C.MEMBER.update({'8-XXX': 'z9 = -3/4 (drawing), frame x/L, y/sqrt3', '8-II-s': 'symmetric 8-II, cos t = 3/5, half slope', '8-II-s-0': 'critical slope', '8-III-s': 'symmetric 8-III, half slope', '8-III-s-0': 'critical slope'})
 for sym, fn in CAT:
     P = fn(); nf, ne, fv, allv = combin(P)
     E0, fv0 = TEXT.get(sym) or GOLD.get(sym, (None, None))
@@ -95,6 +103,7 @@ for sym, fn in CAT:
           f'{" (text point)" if sym in TEXT else ""}  {"ok" if ok else "FAIL"}', flush=True)
     if not ok: continue
     V = np.array([[float(x) for x in p] for p in P])
+    if sym in DRAWMAP: V = V @ DRAWMAP[sym]
     Rv = best_view(V); im = panel([(V, PAL[0])], Rv, size=700, pad=1.08)
     l1 = f'{NAME[sym]} · {fv0}'
     lines = [l1] if meas.textlength(l1, font=font(15)) <= CELL - 14 else [NAME[sym], fv0]
@@ -102,7 +111,7 @@ for sym, fn in CAT:
     for ln in lines:
         if meas.textlength(ln, font=font(15)) > CELL - 10: print('  label too wide:', ln)
     cells.append((im, sym, '\n'.join(lines)))
-note = ('One member of each exact construction. Not drawn: 8-XXX and 8-XXXVI (open); 8-I-1-0 and 8-I-2-0 (no table rows; Figure 6).')
+note = ('One member of each exact construction; 8-XXX from his drawing. Not drawn: 8-XXXVI (not found); 8-I-1-0 and 8-I-2-0 (no table rows; Figure 7).')
 sheet(cells, 8, f"Goldberg's space-filling octahedra (1981), rebuilt exactly: {len(cells)} symbols", cell=CELL, lab=62, out=OUT, note=note)
 print(f'drawn {len(cells)} of {len(CAT)}')
-print('FINAL ok' if allok and len(cells) == len(CAT) == 49 else 'FINAL FAIL')
+print('FINAL ok' if allok and len(cells) == len(CAT) == 50 else 'FINAL FAIL')

@@ -521,7 +521,7 @@ turned over), checked exactly in exact_ix.py. Eighteen Part IV symbols in Lean.
   scripts/make_entry.py and scripts/make_entry_meta.py: Challenge.lean (Parts I-II block verbatim + namespace Octahedra,
   51 theorems), GoldbergRevisited/Statement4.lean, P4Entry.lean, Solution.lean, compare_statements.py adapted.
 - ROUND 2, 23 Dec (all FINAL ok, standard axioms):
-  - FIGURE 1: scripts/fig_p4_gallery.py draws all 49 (figures/RENDER-goldberg-octahedra-gallery-49.png in the paper dir);
+  - FIGURE 1: scripts/fig_p4_gallery.py draws all 49 (figures/RENDER-goldberg-octahedra-gallery-49.png in the paper dir); 26 Dec: all 50 with 8-XXX (figures/RENDER-goldberg-octahedra-gallery-50.png; the 49 file removed);
     results/fig_p4_gallery_2026-12-23.txt.
   - COLUMNS AND JOINS: scripts/gen_coljoins_lean.py (motion search: D6 frame matrices x z-sign x vertical shift, and for the
     triangle joins the vertical half-turn about an edge midpoint) -> P4ColJoins.lean, split one module per piece
