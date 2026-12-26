@@ -1,0 +1,20 @@
+9-I-1    F9 E16 54-54           Goldberg E16 54-54        agrees; box [-1,1]^2 x [0,2] with the apex (0,0,3) (the centre of the central cube)
+9-I-2    F9 E16 54-54           Goldberg E16 54-54        agrees; box [-1,1]^2 x [0,4] with the apex (0,0,5) (the centre of the central cube)
+9-I-3    F9 E16 54-54           Goldberg E16 54-54        agrees; box [-1,1]^2 x [0,1] with the apex (0,0,2) (the centre of the central cube)
+9-II     F9 E16 54-54           Goldberg E16 54-54        agrees; pencil cube (cube [-1,1]^3, apexes (0,0,+-2)), half n.x <= 0, n = (0, 0, -1); stretched images cut by the same plane: lam 1/2: F9 E16 54-54, lam 2: F9 E16 54-54; point reflection maps the half onto the other half ok
+9-II-0   F9 E15 36-143          Goldberg E15 36-143       agrees; pencil cube (cube [-1,1]^3, apexes (0,0,+-2)), half n.x <= 0, n = (1, 1, -2); stretched images cut by the same plane: lam 1/2: F9 E15 36-143, lam 2: F9 E15 36-143; point reflection maps the half onto the other half ok
+9-III    F9 E21 110223-(14)     Goldberg E21 110223-(14)  agrees; hexQ w = 1, b = c = 1/2, L = 2, dx = 0; plane 3y - 2z <= -2 through the centre (0, 0, 1); reflection in the centre maps the half onto the other half ok
+9-IV     F9 E21 630-(14)        Goldberg E21 630-(14)     agrees; truncated octahedron, y <= z and y + z <= 0; (x,-y,-z) halves 14-I by y = z ok; (x,-z,-y) halves that half by y = -z ok
+9-V      F9 E21 4032-(14)       Goldberg E21 4032-(14)    agrees; truncated octahedron, z >= 0 and x <= 3y; point reflection halves 14-I by z = 0 ok; (-x,-y,z) halves that half by x = 3y ok
+9-VI     F9 E18 333-38          Goldberg E18 333-38       agrees; 16-I (hull of the thirds of the edges of the tetrahedron (3,3,3), ... and (2,2,2), ...) in the cone y+z, x+z, x+y >= 0; the half-turns about the axes carry it onto the other three parts, volumes add up ok
+9-VII    F9 E17 1044-208        Goldberg E17 1044-208     agrees; ten-of-diamonds (rhombs (+-1,0,0),(0,+-1/2,0) at z = 0 and (0,+-1,1),(+-1/2,0,1)), plane x = 3y through the axis; (-x,-y,z) maps the half onto the other half ok
+9-X      F9 E20 450-1(12)       Goldberg E20 450-1(12)    agrees; 12-II (cell12 a = 1, b = 3/2, u = 1/2, w = 1/3, L = 1), half n.x <= 0, n = (0, 0, -1); point reflection maps the half onto the other half ok
+9-X-1    F9 E18 171-38          Goldberg E18 171-38       agrees; 12-II (cell12 a = 1, b = 3/2, u = 1/2, w = 1/3, L = 1), half n.x <= 0, n = (0, 2, -3); (x,-y,-z) maps the half onto the other half ok
+9-X-2    F9 E16 54-54           Goldberg E16 54-54        agrees; 12-II (cell12 a = 1, b = 3/2, u = 1/2, w = 1/3, L = 0), half n.x <= 0, n = (0, 0, -1); point reflection maps the half onto the other half ok
+   12-V: corners as in the Lean trapPts: True
+9-XI-1   F9 E20 450-1(12)       Goldberg E20 450-1(12)    agrees; 12-V (Part IV member), half n.x <= 0, n = (0, 0, 1) (through the 2-fold axis y); (-x,y,-z) maps the half onto the other half ok
+9-XI-2   F9 E19 270-2(10)       Goldberg E19 270-2(10)    agrees; 12-V (Part IV member), half n.x <= 0, n = (4, 0, -3) (through the 2-fold axis y); (-x,y,-z) maps the half onto the other half ok
+9-XII    F9 E19 3024-2(10)      Goldberg E19 3024-2(10)   agrees; rhombic cell 12-III: (x, y) -> (x - y, 2(x + y)) of cell12 1, 1, 1/2, 1/2, 1 (plan: rhombus (+-2,0), (0,+-4)), plane y = 0 through the axis and two corners of the rhombus; (-x,-y,z) maps the half onto the other half ok
+9-XII-0  F9 E16 54-54           Goldberg E16 54-54        agrees; rhombic cell 12-III-0: (x, y) -> (x - y, 2(x + y)) of cell12 1, 1, 1/2, 1/2, 0 (plan: rhombus (+-2,0), (0,+-4)), plane y = 0 through the axis and two corners of the rhombus; (-x,-y,z) maps the half onto the other half ok
+9-XX     F9 E17 1125-127        Goldberg E17 1125-127     agrees; 16-I half x <= 0 (11 faces), plane y = -3z through its 2-fold axis x; (x,-y,-z) maps the half onto the other half ok
+FINAL ok
