@@ -352,3 +352,16 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   - Without L-A and R-D the drawing is the diagonal half 2032-(10). That is Goldberg's 7-XI (1978 p. 177, "Truncated hexagonal prism, F11, 15 edges, 1/2 of hexagonal prism"; Part II data heptahedra.json: a centrally symmetric hexagonal prism halved through a top edge and the opposite bottom edge).
   - So under the tilt reading 8-XXXVI would be 7-XI again, listed in 1981 as an octahedron with 16 edges. The two lines are what separate 8-XXXVI from 7-XI, so they are read as edges.
   - With them, L and R have degree 4, as his "-28" requires. His 2024-28 is 7-XI with one more edge, i.e. 7-XI bent at L and R rather than a plane half.
+- Built from the drawing by lifting (Sugihara's method; x36z_lift.py, x36z_sugihara.py, x36z_quarter_family.py):
+  - The grid lift (x36z_lift.py) found nothing. Grid depths cannot make quadrilaterals planar, so a fixed face structure is needed.
+  - LITERAL structure, the drawing read as drawn with hidden corners H1, H2 at the ends of the dashed lines: top hexagon; the edge-on cut ML A M1 M2 D MR H2 H1 (octagon); triangles L A M1, L ML A, R M2 D, R D MR; quadrilaterals L T1 H1 ML, T1 T2 H2 H1, T2 R MR H2.
+    - 6 planarity equations of rank 6. The solution space has dimension 6 (3 shape parameters beyond the affine gauge).
+    - 248 of 20000 random lifts are convex with exactly this structure, and visibility agrees.
+    - So the drawing is a real solid: 9 faces, 12 corners, 19 edges, code 101034-2(10). Without A, D the same method gives the 7-XI half (dimension 1 beyond the gauge).
+  - The quarter Q = 16-I with z >= 0, x >= y has exactly this structure (x36y; the ledger above already named its code). It labels onto the drawing corner for corner: L = (-1,-3,1), R = (3,1,1) (the degree-4 corners), A = (-2,-2,2), ML = (-2,-2,1), H1 = (-3/2,-3/2,0), mirror on the right.
+    - Q is 1/4 of 16-I and 1/2 of X (the 11-faced half), exactly Goldberg's caption.
+    - Metric: best parallel view of any affine image, 14.4 px rms at Part IV's member (t = 1/3, c = 1/4). Over 16-I's truncation t and cap c (grid 1/24 x 1/16), the best is 8.6 px at t = 1/4 (a member not known to fill space). Not line for line.
+- Summary for 8-XXXVI:
+  - Drawn structure = Q exactly, which is his caption's piece (1/4 of 16-I, 1/2 of the 11-faced X). His drawn proportions are nearer a sloping prism halved through a top edge and the opposite bottom edge (DICTO's reading; that half alone is 7-XI at 1.1 px).
+  - Q has 9 faces and 19 edges, not his printed 8 faces, 16 edges, 2024-28. His row matches neither his drawing nor his caption's piece.
+  - OBSTACLE: no space-filling octahedron with his row and his drawing is found. The drawing and caption agree with Q, a nonahedron.
