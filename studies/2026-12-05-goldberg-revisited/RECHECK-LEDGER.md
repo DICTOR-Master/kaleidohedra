@@ -348,3 +348,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   - Without L-A and R-D the figure is exactly the diagonal half (1.1 px).
   - His row's "-28" (two corners of degree 4) agrees with L and R being of degree 4 in the drawing. His 2024-28 is the diagonal half's 2032-(10) with one quadrilateral folded (3 quadrilaterals -> 2, 2 triangles -> 4, +1 edge), but the drawing shows two extra lines, one at L and one at R.
 - Result: 8-XXXVI's drawing is a sloping hexagonal prism halved through a top edge and the opposite bottom edge (DICTO's reading), plus two lines L-A, R-D that no plane slice gives. The space-filling piece that would explain both those lines and the row is not found. OBSTACLE named: the lines L-A and R-D (the degree-4 corners L and R).
+- DICTO: "the two diagonal lines could represent the angle of tilt". Checked against Goldberg's own list:
+  - Without L-A and R-D the drawing is the diagonal half 2032-(10). That is Goldberg's 7-XI (1978 p. 177, "Truncated hexagonal prism, F11, 15 edges, 1/2 of hexagonal prism"; Part II data heptahedra.json: a centrally symmetric hexagonal prism halved through a top edge and the opposite bottom edge).
+  - So under the tilt reading 8-XXXVI would be 7-XI again, listed in 1981 as an octahedron with 16 edges. The two lines are what separate 8-XXXVI from 7-XI, so they are read as edges.
+  - With them, L and R have degree 4, as his "-28" requires. His 2024-28 is 7-XI with one more edge, i.e. 7-XI bent at L and R rather than a plane half.
