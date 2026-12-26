@@ -1,0 +1,298 @@
+{
+ "units": "blue strut = 1, node centre to node centre",
+ "frame": "hexagon in z=0, centred at origin; x along front/back blue edges; y front to back; z = hexagon normal",
+ "yellow_direction": [
+  0,
+  0.6666666666666666,
+  0.7453559924999299
+ ],
+ "models": [
+  {
+   "name": "left",
+   "photos": [
+    "IMG_2844.jpeg",
+    "IMG_2845.jpeg"
+   ],
+   "nodes": {
+    "FL": [
+     -0.5,
+     -0.866025404,
+     0.0
+    ],
+    "FR": [
+     0.5,
+     -0.866025404,
+     0.0
+    ],
+    "MR": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "BR": [
+     0.5,
+     0.866025404,
+     0.0
+    ],
+    "BL": [
+     -0.5,
+     0.866025404,
+     0.0
+    ],
+    "ML": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "BR_foot": [
+     0.5,
+     0.288675135,
+     -0.645497224
+    ],
+    "BL_foot": [
+     -0.5,
+     0.288675135,
+     -0.645497224
+    ],
+    "MR_open": [
+     1.0,
+     -0.35682209,
+     -0.398939224
+    ],
+    "ML_open": [
+     -1.0,
+     -0.35682209,
+     -0.398939224
+    ]
+   },
+   "struts": [
+    {
+     "ends": [
+      "FL",
+      "FR"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "FR",
+      "MR"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "MR",
+      "BR"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "BR",
+      "BL"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "BL",
+      "ML"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "ML",
+      "FL"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "BR_foot",
+      "BL_foot"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "BR",
+      "BR_foot"
+     ],
+     "colour": "yellow",
+     "size": "y2",
+     "length": 0.866025404
+    },
+    {
+     "ends": [
+      "BL",
+      "BL_foot"
+     ],
+     "colour": "yellow",
+     "size": "y2",
+     "length": 0.866025404
+    },
+    {
+     "ends": [
+      "MR",
+      "MR_open"
+     ],
+     "colour": "yellow",
+     "size": "y1",
+     "length": 0.535233135
+    },
+    {
+     "ends": [
+      "ML",
+      "ML_open"
+     ],
+     "colour": "yellow",
+     "size": "y1",
+     "length": 0.535233135
+    }
+   ],
+   "open_ends": [
+    "MR_open",
+    "ML_open"
+   ]
+  },
+  {
+   "name": "right",
+   "photos": [
+    "IMG_2845.jpeg"
+   ],
+   "nodes": {
+    "FL": [
+     -0.5,
+     -0.866025404,
+     0.0
+    ],
+    "FR": [
+     0.5,
+     -0.866025404,
+     0.0
+    ],
+    "MR": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "BR": [
+     0.5,
+     0.866025404,
+     0.0
+    ],
+    "BL": [
+     -0.5,
+     0.866025404,
+     0.0
+    ],
+    "ML": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "MR_top": [
+     1.0,
+     0.35682209,
+     0.398939224
+    ],
+    "ML_top": [
+     -1.0,
+     0.35682209,
+     0.398939224
+    ]
+   },
+   "struts": [
+    {
+     "ends": [
+      "FL",
+      "FR"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "FR",
+      "MR"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "MR",
+      "BR"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "BR",
+      "BL"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "BL",
+      "ML"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "ML",
+      "FL"
+     ],
+     "colour": "blue",
+     "size": "b2",
+     "length": 1.0
+    },
+    {
+     "ends": [
+      "MR",
+      "MR_top"
+     ],
+     "colour": "yellow",
+     "size": "y1",
+     "length": 0.535233135
+    },
+    {
+     "ends": [
+      "ML",
+      "ML_top"
+     ],
+     "colour": "yellow",
+     "size": "y1",
+     "length": 0.535233135
+    }
+   ],
+   "open_ends": []
+  }
+ ]
+}
