@@ -333,3 +333,18 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   - Part V's parent hook line had to be removed for Part VI pieces;
   - the all-edges fit cannot match opaque drawings: VISIBLE added before reading 10-XII and 10-XVI.
 - **Paper:** one sentence in Figure 1's caption. Theorem 1 is unchanged; it proves our members.
+- Follow-up the same day, DICTO: "mine has a top and bottom hexagon, read in space".
+  - Counting fact: 2024-28 has 32 sides, so 16 edges and 10 corners. Two hexagons with only 10 corners must share an edge, so they cannot be parallel, and a top and a bottom hexagon alone need 12 corners. A sliced prism that keeps both therefore implies a misprinted row; tested from the drawing.
+- Drawing fit of prism slices (x36z_prism_fit.py; 124 distinct 8-faced slices with two hexagons on the four bases, 600 directions, best 10 refined; FINAL ok):
+  - Best: whole-prism-shaped pieces 2060-(12), refined 1.63 to 2.15; 2222-(12) 1.78; 2123-1(10) 2.13 to 2.17.
+  - Overlays read: the whole drawing, solid and dashed together, is the outline of a sloping hexagonal prism, with its side edges line for line. The fan lines L-A, R-D (and A-LL, D-RR below) are matched by no candidate. No overlay is line for line in the piece.
+- The drawing read as DICTO's diagonal slice (built exactly):
+  - Construction: a hexagonal prism cut by the plane through its top front edge M1M2 and its bottom back edge, which passes through the centre, so the halves are congruent and fill space. The upper half is 2032-(10): 7 faces, 15 edges, 10 corners.
+  - Its 10 corners project onto the drawn L, T1, T2, R, M2, M1, the hidden pair under M1 and M2, and ML, MR at 1.1 px rms (drawing 214 px).
+  - All 15 of its edges are drawn: the top hexagon, the edge-on cut as the middle line, L-ML, R-MR, and the dashed T1-H1, T2-H2. The dashed lower part is the other half.
+  - DICTO: "maybe not a perfect diagonal slice, leaving a small face". Tilting the plane about either edge leaves a small face and gives 8 faces but 18 edges and 12 corners (2060-(12) or 2222-(12)), and no longer halves (shares 11/21, 5/9, ...).
+- Worked from the drawing (x36z_prism_read.py): his points and lines checked against every 8-faced slice with 10 to 12 corners (2976 pencil classes, 3 planes sampled in each, four bases). No labelling has all 16 drawn lines as edges, nor all but one; none with the five middle-line segments dropped (the edge-on cut hides them).
+  - Named reason: L and R each meet four drawn lines (L-T1, L-M1, L-ML, L-A). In a plane slice of a prism a corner off the cut has degree 3, and L, R are drawn off the edge-on cut. So no single plane slice of a prism draws as his figure.
+  - Without L-A and R-D the figure is exactly the diagonal half (1.1 px).
+  - His row's "-28" (two corners of degree 4) agrees with L and R being of degree 4 in the drawing. His 2024-28 is the diagonal half's 2032-(10) with one quadrilateral folded (3 quadrilaterals -> 2, 2 triangles -> 4, +1 edge), but the drawing shows two extra lines, one at L and one at R.
+- Result: 8-XXXVI's drawing is a sloping hexagonal prism halved through a top edge and the opposite bottom edge (DICTO's reading), plus two lines L-A, R-D that no plane slice gives. The space-filling piece that would explain both those lines and the row is not found. OBSTACLE named: the lines L-A and R-D (the degree-4 corners L and R).
