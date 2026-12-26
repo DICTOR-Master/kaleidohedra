@@ -369,3 +369,8 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   - Only the mirror cut a = b has the drawn structure (12 corners, 9 faces, fitting at 14.4 px).
   - Every other cut changes the structure (10, 11 or 15 corners), and then no labelling exists.
   - So the drawing's structure singles out the mirror quarter Q.
+
+## Part VII (dodecahedra, 1981 table p. 88) — step 1, 27 Dec 2026
+- Table rows checked by arithmetic (studies/2026-12-27-goldberg-part7-dodecahedra/scripts/p7_rowcheck.py): 14 of 16 consistent.
+- 12-I · printed vertices 2, 8 · GOLDBERG (row) · degree sum 32 vs 40; pencil cube built exactly: all ten corners degree 4 → 10, 0 · RESOLVED (built).
+- 12-VII-0 · printed vertices 2, 12 · GOLDBERG (row) · degree sum 44 vs 48; only split 6, 8 fits · OPEN until the rebuild confirms.

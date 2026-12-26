@@ -1,0 +1,16 @@
+# Goldberg's Space-Fillers Revisited, Part VII: the dodecahedra (study, started 27 Dec 2026)
+
+Source: M. Goldberg, On the dodecahedral space-fillers, Geom. Dedicata 10 (1981) 79-89 (table p. 88, drawings Figs. 1-11).
+Plan: rebuild each of the sixteen symbols 12-I to 12-X-0 exactly, match each to its drawing (Figs. 6-11) before any claim,
+prove the space filling, then Lean. DICTO's brief of 23 Dec also asks (a) for five-fold or golden members, (b) our shell-angle
+count on the rational dodecahedra (RD, TRD, elongated) as controls.
+
+## Step 1: the table rows (p7_rowcheck.py, FINAL ok)
+- 14 of 16 rows pass every check (12 faces; face sides = vertex degrees = 2 x edges; Euler).
+- 12-I (pencil cube) prints vertices "2, 8" (two of degree 4, eight of degree 3): degree sum 32, but 20 edges need 40.
+  Built exactly by Goldberg's construction (cube with square pyramids of height half the side on two opposite faces): 12 faces
+  (4 squares, 8 triangles), 20 edges, and all ten corners of degree 4 (each cube corner meets three cube edges and one pyramid
+  edge; the triangles slope at 45 degrees, so no face merges). His compressed and stretched members are affine images, same
+  counts. Correct row: vertices 10, 0.
+- 12-VII-0 prints vertices "2, 12": degree sum 44, but 24 edges need 48 (14 corners by Euler). The only split of 14 corners
+  with sum 48 is 6, 8, the row of every other twelve-quadrilateral cell in the table. To be confirmed by the rebuild.
