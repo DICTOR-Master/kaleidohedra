@@ -308,3 +308,28 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Reduction: in a plane slice of a prism, every corner off the cut keeps degree 3 and every new corner on an edge has degree 3, so 2024-28's two degree-4 corners are prism corners on the cut plane.
 - Test, exhaustive for each base (scripts/x36/x36z_prism_slices.py in the Part IV study, exact Fractions with Part VI's exact_cuts): for every pair of the 12 corners, every plane of the pencil through a third corner and one plane strictly between consecutive ones, both sides. Bases: the affine-regular hexagon (so every sloping prism on a regular hexagon), two other centrally symmetric hexagons, one non-symmetric type-1 tiling hexagon. About 2000 planes each: no 2024-28. The only codes with two degree-4 corners are 1052-28 (all four bases) and 1133-28 (the non-symmetric base). A pilot through bottom corner + top corner pencils (x36prism.py, 1/8 grid) agreed.
 - 1052-28 is the code of DICTO's left Zome model as built: his model is the nearest a prism slice comes. Result: no plane slice of a hexagonal prism on these bases is 8-XXXVI; not proved for every hexagon shape. Obstacle stands.
+
+## Part VI: every rebuilt decahedron compared with Goldberg's drawing (27 Dec 2026)
+- Source: Goldberg 1982 (Structural Topology 7), pp. 42-44 = PDF pages 4-6, 200 dpi. Crops: p6_drawcrops.py, found as ink blobs; 10-XXI and 10-XXV trimmed to the main view.
+- Tool: p6_drawfit.py, which takes its pieces from p6_final.py (whose FINAL gates each run) and the search, score and affine refinement from Part V's p5_drawfit.py. Additions:
+  - PARENT: the parent's edges, for the drawings that show the parent dashed;
+  - DIRPLANE / DIRSET: targeted views;
+  - VISIBLE: drawings of opaque solids with no dashes, where only edges with a face toward the viewer count;
+  - MEMBER: other members of a family, with p6_final's row check still applied.
+- **Matched (overlays read one by one):**
+  - line for line: 10-XXVI, 10-XXII (with parent), 10-XIII, 10-XXV (with parent);
+  - good: 10-II, 10-XVIII, 10-XXI and 10-XXIII (with parent);
+  - 10-XIX (with parent): also fitted at other members. Wedges t = 1/6 and 1/4 are not 10-XIX (codes 13322-(18) and 1531-1(14); the row check rejects them). Valid members t = 1/3 (ours), 1/2, 2/3, 3/4 score 1.81, 1.70, 1.65, 1.63, so his member lies toward t = 3/4; outline and inner square agree.
+- **10-XII: same type, other proportions.** His drawing read by hand: 10 corners and all 18 edges. The hexagon is the back outline and is bordered by six triangles; three quadrilaterals; degrees 6 x 4 and 4 x 3. That is exactly our 1036-64. corr search: 6 labellings of our edge graph agree with all 18 of his edges, but the best parallel projection leaves 14.7% rms. Reason: in our member (half of 12-VI-0) three corners lie exactly over hexagon corners along the normal (1,1,1), so the triangles stand perpendicular to the hexagon, while his four inner corners are strictly inside the outline.
+- **10-XVI: same type, other proportions.**
+  - His drawing as first read admits no labelling.
+  - Allowing one misread edge (b-c, an overlap on the edge-on hexagon line), 36 labellings fit, with best rms 8.5%. All of them put his top line on our hexagon.
+  - Invariant: his top line's four corners divide it 1 : 4 : 1. A hexagon that is an affine image of a regular one, seen edge on with four distinct corners, always divides it 1 : 2 : 1. So no view of any affine image of our member draws as his.
+- **Not matched:**
+  - 10-XIV, 10-XV, 10-XVII (with parents 12-VI-0 and 12-VI): the parent outlines fit, the inner lines do not, also with the cut seen edge on (DIRPLANE). Same parents as 10-XII and 10-XVI, whose drawn proportions differ from Part IV's cells; this is consistent, not proved.
+  - 10-XX (opaque, VISIBLE): valid members (normal (k,0,1), k >= about 5; k = 5, 6, 8, 16) score 2.0 to 2.3. The closest overlay, 1.42, is k = 2, which is a different solid (2341-1(14), not his 2260-1(14)). The drawing is small and the 12-V parent may differ too; recorded, not claimed.
+- **Mistakes (tool):**
+  - first crop boxes scaled from 60 dpi were wrong; redone from ink blobs and checked in a montage;
+  - Part V's parent hook line had to be removed for Part VI pieces;
+  - the all-edges fit cannot match opaque drawings: VISIBLE added before reading 10-XII and 10-XVI.
+- **Paper:** one sentence in Figure 1's caption. Theorem 1 is unchanged; it proves our members.
