@@ -19,3 +19,5 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   midpoint height; four parallelograms tested, each 12 quadrilaterals, 24 edges, vertices 6, 8. Every member is an affine
   image of the rhombic dodecahedron (parallelogram = affine image of a square). Correct row: vertices 6, 8.
   Metric fit of the build to the Fig. 7 drawing: still to do (structure only so far).
+- 12-VI (trapezo-rhombic dodecahedron) and 12-VI-0 (reduced) built exactly from the text (p7_vi.py, FINAL ok; RD control):
+  rows as printed (24 edges, 6, 8; 21 edges, 9, 2). Drawing fit still to do.
