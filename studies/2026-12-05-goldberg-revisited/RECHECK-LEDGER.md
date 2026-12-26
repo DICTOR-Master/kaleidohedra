@@ -365,3 +365,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   - Drawn structure = Q exactly, which is his caption's piece (1/4 of 16-I, 1/2 of the 11-faced X). His drawn proportions are nearer a sloping prism halved through a top edge and the opposite bottom edge (DICTO's reading; that half alone is 7-XI at 1.1 px).
   - Q has 9 faces and 19 edges, not his printed 8 faces, 16 edges, 2024-28. His row matches neither his drawing nor his caption's piece.
   - OBSTACLE: no space-filling octahedron with his row and his drawing is found. The drawing and caption agree with Q, a nonahedron.
+- Quarters by other planes through X's 2-fold axis (x36z_quarter_family.py ROT=1; Part IV's 16-I; cut a x - b y >= 0, a/b from 1/8 to 6). Every such half of X is a space-filling quarter of 16-I.
+  - Only the mirror cut a = b has the drawn structure (12 corners, 9 faces, fitting at 14.4 px).
+  - Every other cut changes the structure (10, 11 or 15 corners), and then no labelling exists.
+  - So the drawing's structure singles out the mirror quarter Q.
