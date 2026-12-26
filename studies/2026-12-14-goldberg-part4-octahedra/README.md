@@ -25,7 +25,7 @@ F54 (hexagonal prism) is the most common.
 | 8-VIII | 1/2 of the double bee-cell | 137 | 16 | 1052-28 |
 | 8-IX | 1/2 of the 12-faced rectangular honeycomb cell | 54 | 18 | 2060-(12) |
 | 8-X | 1/4 of the ten-of-diamonds | 133 | 16 | 1052-109 |
-| 8-XI | 1/2 of the ten-of-diamonds | 222 | 15 | 143-117 |
+| 8-XI | 1/4 of the ten-of-diamonds (caption; the text says 1/2; exact: a quarter, Section 4.8) | 222 | 15 | 143-117 |
 | 8-XII | 1/4 of the 12-faced pencil cube | 282 | 14 | 44-44 |
 | 8-XIII | 1/4 of the rhombic dodecahedron | 233 | 15 | 143-36 |
 | 8-XIV | 1/3 of the 13-faced triangular prism honeycomb | 136 | 16 | 1052-28 |
@@ -87,7 +87,7 @@ crystal", Section 5) is the triakis truncated tetrahedron = the four DICTO T-hep
 "when we struggle with goldberg maybe potential answers are in his other earlier or subsequent papers ... what he had figured out
 before writing other papers in a different order to our assumption." Applied here: the octahedra's parent cells are described in other
 papers, and the enneahedra paper (1982) cuts the SAME parents in halves where the octahedra paper cuts quarters:
-- ten-of-diamonds (8-X = 1/4, 8-XI = 1/2): defined in "Several new space-filling polyhedra" (sources/goldberg-1976-several-new (Geom. Dedicata 5 (1976) 517-523); its
+- ten-of-diamonds (8-X = 1/4, 8-XI = 1/4 by the caption and the exact piece; the text says 1/2): defined in "Several new space-filling polyhedra" (sources/goldberg-1976-several-new (Geom. Dedicata 5 (1976) 517-523); its
   Fig. 6 shows the ten-of-diamonds and its derivatives); 9-VII = 1/2 in the enneahedra paper.
 - pencil cube (8-XII = 1/4, 8-XXXV = 1/2): built in the enneahedra paper (cube + two of its six centre pyramids; 9-II, 9-II-0 = halves).
 - 12-V trapezoidal honeycomb cell (8-XX = 1/2): the dodecahedral paper (Fig. 4, sources/goldberg-1981-dodecahedral); 9-XI-1/2 halves.
