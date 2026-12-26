@@ -1,7 +1,7 @@
 # Part III figures: the heptahedra families with parameters as small multiples, four members each, as Part II Figures 3-4.
 # The 5 Dec study's exact constructions (heptahedra.py ENTRIES: two representatives each; the members between them on the
 # segment of parameters, t = 0, 1/3, 2/3, 1); for the pieces built in this Part (prisms on types 6-9, 7-II-s, 7-IX-s, 7-XVIII,
-# 7-XVIII-0) the constructions of gallery_supplement.py at four parameter values. Checks per member: seven faces, Goldberg's
+# 7-XVIII-0, and 7-X, 7-X-0 as drawn) the constructions of gallery_supplement.py at four parameter values. Checks per member: seven faces, Goldberg's
 # number of edges, and for the exact pieces his Federico number (heptahedra.py federico). Members failing a check are not drawn
 # and the family is reported. Cards of at most 12 families. With Claude (Anthropic).
 # Usage: figs_part3_families.py OUTPREFIX   (writes OUTPREFIX-A.png, -B.png, ...)
@@ -48,7 +48,7 @@ for e in H7.ENTRIES:
     fam[k] = (', '.join(str(s) for s in e['syms']).replace('lam', 'λ'), mems)
 # this Part's pieces
 gsrc = open('gallery_supplement.py').read(); exec(gsrc[:gsrc.index('out = {}; ok = True')])
-exec(gsrc[gsrc.index('def x0'):gsrc.index("out['7-X-0']")])
+exec(gsrc[gsrc.index('def t3half'):gsrc.index("out['7-X'] =")])
 def addfam(k, pn, items, want):
     mems = []
     for lab, V in items:
@@ -78,8 +78,9 @@ def cell(H, a=1.0, u=0.3, v=0.7, p=1.0, q=1.0):                              # a
 def q4(C): C = C[ConvexHull(C).vertices]; return clip(clip(C, np.array([-1.0, 0, 0]), 0), np.array([0, -1.0, 0]), 0)
 addfam('7-XVIII', 'a, u, v', [('%g, %g, %g' % p, q4(cell(1.0, *p))) for p in ((1.0, 0.3, 0.7), (1.0, 0.2, 0.5), (1.2, 0.3, 0.8), (1.4, 0.4, 0.9))], (8, 7, 13))
 addfam('7-XVIII-0', 'a, u, v', [('%g, %g, %g' % p, q4(cell(0.0, *p))) for p in ((1.0, 0.3, 0.7), (1.0, 0.2, 0.5), (1.2, 0.3, 0.8), (1.4, 0.4, 0.9))], (6, 7, 11))
-fam.pop('7-X-0', None)
-addfam('7-X-0', 's, t, u (Lean)', [('%g, %g, %g' % p, x0(*p)) for p in ((1, 1, 1), (1, 0.6, 1), (1, 1.5, 0.8), (0.8, 1, 1.6))], (9, 7, 14))
+fam.pop('7-X', None); fam.pop('7-X-0', None)                                # as drawn: type-3 halves (gallery_supplement.py t3half)
+addfam('7-X', 'h, m', [('%g, %g' % p, t3half(*p)) for p in ((0.6, 0.9), (0.6, 1.2), (0.6, 2.0), (1.0, 1.5))], (10, 7, 15))
+addfam('7-X-0', 'h', [('%g' % h, t3half(h, h)) for h in (0.4, 0.6, 0.9, 1.3)], (9, 7, 14))
 ok = True; blocks = []
 for k in ORDER:
     if k not in fam: continue

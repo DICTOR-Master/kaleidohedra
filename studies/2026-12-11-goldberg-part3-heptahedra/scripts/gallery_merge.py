@@ -1,5 +1,7 @@
-# Merge (this Part's pieces take precedence: 7-X-0 is drawn from the Lean definition) the 5 Dec study's exact heptahedra with data/gallery_supplement.json into data/gallery56.json, in the order of
-# Goldberg's table (data/table.json), names from the table. Input to render_pentahedra.py (PREFIX=7-). With Claude (Anthropic).
+# Merge (this Part's pieces take precedence: 7-X and 7-X-0 are the type-3 halves of Goldberg's drawings) the 5 Dec study's exact heptahedra with data/gallery_supplement.json into data/gallery56.json, in the order of
+# Goldberg's table (data/table.json), names from the table. Input to render_pentahedra.py: TITLE="Goldberg's 56 space-filling heptahedra
+# (1978), rebuilt exactly" EXPECT=56 PREFIX=7- COLS=8 render_pentahedra.py data/gallery56.json RENDER-goldberg-56-heptahedra-8col.png LOGO RENDER_CLEO.
+# With Claude (Anthropic).
 import json, os
 H = os.path.expanduser('~/k-research/studies')
 rows = json.load(open(f'{H}/2026-12-11-goldberg-part3-heptahedra/data/table.json'))['rows']
