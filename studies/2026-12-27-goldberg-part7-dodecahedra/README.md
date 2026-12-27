@@ -37,3 +37,13 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
 - Rows as printed: 12-II and 12-II-0 (rectangle), 12-III and 12-III-0 (rhomb, eccentric), 12-VII and 12-VII-0 (parallelogram):
   four hexagons and eight quadrilaterals, 28 edges, vertices 2, 16; or twelve quadrilaterals, 24 edges, 6, 8. Control 12-IV (RD).
 - Drawing fits (Figs. 2, 6, 7) still to do for 12-II to 12-IV and 12-VII; 12-VII-0 done (step 1).
+
+## Step 3: 12-VIII, one half of the truncated octahedron (p7_viii.py, p7_viii_member.py, FINAL ok)
+- His text names no axis. Every plane through the centre containing a 4-fold, 3-fold or 2-fold axis, swept over rational
+  directions about it, cut exactly: his row (one octagon, four hexagons, a pentagon, five quadrilaterals, a triangle; 30 edges;
+  vertices 0, 20) arises only for planes through a 4-fold axis, for every plane strictly between the square face (t = 0: 10 faces)
+  and the plane through the corners (2, 1, z) (t = 1/2: 11 faces). Planes through a 3-fold axis give 12 faces and 30 edges with a
+  heptagon (another row); through a 2-fold axis never 12 faces. The half-turn about the 4-fold axis is a symmetry of the solid
+  that exchanges the halves, so each member fills space (the argument of Parts III to VI).
+- Drawing (Fig. 8, top view): the cut is a straight line through the octagon's centre at 30.8 deg to the long (hexagon-edge)
+  sides, so 14.2 deg to a square face, t = 0.254: inside the range. Front and side views still to be fitted.
