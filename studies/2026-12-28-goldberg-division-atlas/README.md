@@ -23,3 +23,26 @@ his constructions and proofs across all his papers, built from a concordance of 
   midpoints of two opposite long edges (atlas: 16-I halves); 13-IV = half of 14-IV (double Fejes Toth cell); 13-II = bee-cell joined
   with a Fejes Toth cell (one end of 12-VI's caps, one end of 14-IV's); 14-II asymmetric truncated octahedron; 14-III trigonal
   orthotetrakaidecahedron (modified triangular prism); 14-V = 14-IV with crossed ridges.
+- 13-V BUILT (scripts/build13v.py, results/build13v.out, FINAL ok): 16-I cut by the plane through the x-axis (the midpoints
+  (+-3,0,0) of two opposite hexagon-hexagon edges) with normal (0, 1, -2): halves congruent by a symmetry of 16-I, part
+  F13 E27 110227-6(10) = Goldberg's row (an octagon, a heptagon, two pentagons, two quadrilaterals, seven triangles; 6, 10; 27).
+  Other planes through that axis give 11-faced halves (1127-155, 2036-66, 11207-58). Proof by connection: the Part III/V lemma
+  fillsSpace_half with cell16_fillsSpace (Part IV) and the half-turn (x, -y, -z), exactly as cell16HalfHalf_fillsSpace (Part V).
+
+## Areas for Fable studies (DICTO 28 Dec: "locate areas for Fable studies in the concordance"). Fable is held until the 29 Dec
+## reset; each is a discrete, completable task with a checkable end, ranked by what it unlocks.
+1. Completeness of the divisions of the richest parents (truncated octahedron: 12 Goldberg pieces; 16-I: 8 with 12-IX and 13-V):
+   a proof that the atlas list of divisions by the parent's own symmetries (halves, thirds, quarters, sixths, twelfths) is
+   complete, so every printed row of those parents is either found or provably not a division. Settles 8-XXXVI (2024-28, not a
+   part of 16-I by any such cut?) as a theorem, not a search.
+2. The 1979 printing faults: build 14-V, 14-V-0, 13-II, 13-II-0, 13-IV from Goldberg's text (14-IV with crossed ridges; bee-cell
+   joined with a Fejes Toth cell; half of 14-IV) and decide the true rows of 14-V (edges 32 vs 36), 13-II (vertices 0,0,0,10) and
+   13-IV (eight face entries). Kernel-checkable counts, like Part VI's 10-X and 10-XXIV.
+3. One Lean entry for the connections: every "part of" and "union of" in the concordance as an instance of the existing lemmas
+   (fillsSpace_half, fillsSpace_inter_of_cover, the affine-image lemmas, the pinwheel unions), giving 12-VIII, 12-IX, 12-X, 12-X-0,
+   13-V, 13-IV and the 1979 halves at little cost; a graph of the proof dependencies is itself the final paper's backbone.
+4. 12-X for P off the medians: not a union of 7-XXIX; the layer argument (p7_x_tiling.py) as a Lean proof for every P.
+5. The eleven open Part VI symbols (three Koch regions, five joins of two heptahedra, two parents not defined in the sources):
+   which of them are divisions or joins of parents now in the concordance.
+6. The chipless 10-faced union (Part III Fig. 11, DICTO 27 Dec): does it fill space?
+Not for Fable: drawing fits (12-IX, Fig. 6 panels) stay with the host searches.
