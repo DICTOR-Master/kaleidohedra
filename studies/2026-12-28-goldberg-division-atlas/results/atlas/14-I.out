@@ -1,0 +1,42 @@
+== 14-I: parent F14 E36 8060-(24), 48 symmetries
+   halves done
+   quarters done
+   sixths done
+   thirds done
+   1/2  F10 E24 104014-(16)        = 10-XXVI                                e.g. plane normal (0, 0, 1) through the centre
+   1/2  F10 E24 3250-(16)          = 10-XXII                                e.g. plane normal (1, -2, -2) through the centre
+   1/2  F11 E25 4052-2(14)         (no printed row)                         e.g. plane normal (1, -2, -1) through the centre
+   1/2  F11 E26 3260-1(16)         (no printed row)                         e.g. plane normal (0, 1, -2) through the centre
+   1/2  F11 E26 3341-1(16)         (no printed row)                         e.g. plane normal (1, -3, -2) through the centre
+   1/2  F11 E27 3440-(18)          (no printed row)                         e.g. plane normal (0, 1, -1) through the centre
+   1/2  F11 E27 5060-(18)          (no printed row)                         e.g. plane normal (1, -1, -1) through the centre
+   1/2  F12 E30 104151-(20)        = 12-VIII                                e.g. plane normal (0, 1, -3) through the centre
+   1/2  F13 E33 10022224-(22)      (no printed row)                         e.g. plane normal (1, -3, -1) through the centre
+   1/3  F10 E22 2242-2(12)         (no printed row)                         e.g. half-planes from (1,1,1) towards (Fraction(0, 1), Fraction(-2, 1), Fraction(2, 1)) and its turns
+   1/3  F10 E23 1531-1(14)         (no printed row)                         e.g. half-planes from (1,1,1) towards (Fraction(-2, 3), Fraction(-8, 3), Fraction(10, 3)) and its turns
+   1/3  F10 E24 1630-(16)          = 10-XVIII, 10-XIX                       e.g. half-planes from (1,1,1) towards (Fraction(1, 1), Fraction(1, 1), Fraction(-2, 1)) and its turns
+   1/3  F11 E27 13322-(18)         (no printed row)                         e.g. half-planes from (1,1,1) towards (Fraction(-7, 11), Fraction(-29, 11), Fraction(36, 11)) and its turns
+   1/4  F10 E24 20422-(16)         (no printed row)                         e.g. planes (0, 1, -1), (3, -1, -1)
+   1/4  F10 E24 4141-(16)          (no printed row)                         e.g. planes (0, 1, -3), (0, 3, 1)
+   1/4  F8 E17 1232-1(10)          = 8-XV                                   e.g. planes (0, 0, 1), (1, -2, 0)
+   1/4  F8 E18 2222-(12)           = 8-IV                                   e.g. planes (0, 0, 1), (1, -1, 0)
+   1/4  F8 E18 4004-(12)           (no printed row)                         e.g. planes (0, 0, 1), (0, 1, 0)
+   1/4  F8 E18 440-(12)            = 8-VI, 8-XIX                            e.g. planes (0, 1, -1), (1, -2, -2)
+   1/4  F9 E20 1341-1(12)          (no printed row)                         e.g. planes (0, 1, -1), (2, -1, -1)
+   1/4  F9 E20 450-1(12)           = 9-X, 9-XI-1                            e.g. planes (0, 1, -2), (0, 2, 1)
+   1/4  F9 E21 1440-(14)           (no printed row)                         e.g. planes (0, 1, -1), (1, -1, -1)
+   1/4  F9 E21 4032-(14)           = 9-V                                    e.g. planes (0, 0, 1), (1, -3, 0)
+   1/4  F9 E21 630-(14)            = 9-IV                                   e.g. planes (0, 1, -1), (0, 1, 1)
+   1/6  F10 E23 110233-1(14)       (no printed row)                         e.g. third towards (Fraction(0, 1), Fraction(-2, 1), Fraction(2, 1)), halved by the plane normal (1, 1, 3)
+   1/6  F10 E23 111205-1(14)       (no printed row)                         e.g. third towards (Fraction(0, 1), Fraction(-2, 1), Fraction(2, 1)), halved by the plane normal (1, 1, -3)
+   1/6  F8 E16 1214-28             = 8-XVI, 8-XVIII                         e.g. planes (-4, -4, 8), (8, -4, -4), (-4, 8, -4) through (1,1,1)
+   1/6  F8 E16 161-28              = 8-XXXI                                 e.g. third towards (Fraction(0, 1), Fraction(-2, 1), Fraction(2, 1)), halved by the plane normal (1, 1, 1)
+   1/6  F8 E16 242-28              (no printed row)                         e.g. third towards (Fraction(0, 1), Fraction(-2, 1), Fraction(2, 1)), halved by the plane normal (2, 2, -1)
+   1/6  F8 E17 341-1(10)           = 8-XXVII                                e.g. planes (-4, -2, 6), (6, -4, -2), (-2, 6, -4) through (1,1,1)
+   1/6  F8 E18 440-(12)            = 8-VI, 8-XIX                            e.g. planes (-4, -1, 5), (5, -4, -1), (-1, 5, -4) through (1,1,1)
+   1/6  F9 E19 2133-2(10)          (no printed row)                         e.g. third towards (Fraction(0, 1), Fraction(-2, 1), Fraction(2, 1)), halved by the plane normal (1, 1, 2)
+   1/6  F9 E20 2151-1(12)          (no printed row)                         e.g. third towards (Fraction(0, 1), Fraction(-2, 1), Fraction(2, 1)), halved by the plane normal (2, 2, 3)
+   1/6  F9 E20 3123-1(12)          = 9-XIX                                  e.g. third towards (Fraction(0, 1), Fraction(-2, 1), Fraction(2, 1)), halved by the plane normal (1, 1, -1)
+   1/6  F9 E21 12132-(14)          (no printed row)                         e.g. planes (-4, -3, 7), (7, -4, -3), (-3, 7, -4) through (1,1,1)
+== printed rows matched by no division of these parents:
+   8-I, 8-II, 8-III, 8-I-s, 8-I-s-0, 8-II-s, 8-II-s-0, 8-III-s, 8-III-s-0, 8-I-1, 8-I-2, 8-V, 8-VI-0, 8-VII-1, 8-VII-2, 8-VII-3, 8-VIII, 8-IX, 8-X, 8-XI, 8-XII, 8-XIII, 8-XIV, 8-XVII, 8-XX, 8-XXI, 8-XXII, 8-XXIII, 8-XXI-1, 8-XXII-1, 8-XXIII-1, 8-XXIV, 8-XXV, 8-XXVI, 8-XXVII-0, 8-XXVIII, 8-XXIX, 8-XXXII, 8-XXXIII, 8-XXXIV, 8-XXXV, 8-XXXVI, 9-I-1, 9-I-2, 9-I-3, 9-II, 9-II-0, 9-III, 9-VI, 9-VII, 9-VIII, 9-IX, 9-IX-0, 9-X-1, 9-X-2, 9-XI-0, 9-XI-2, 9-XII, 9-XII-0, 9-XVII, 9-XVIII, 9-XX, 9-XXI, 9-XXI-1, 9-XXII, 9-XXII-1, 9-XXX, 10-I, 10-II, 10-III, 10-IV, 10-V, 10-VI, 10-VII, 10-VIII, 10-IX, 10-X, 10-XI, 10-XII, 10-XIII, 10-XIV, 10-XV, 10-XVI, 10-XVII, 10-XX, 10-XXI, 10-XXIII, 10-XXIV, 10-XXV, 12-I, 12-II, 12-II-0, 12-III, 12-III-0, 12-IV, 12-V, 12-V-0, 12-VI, 12-VI-0, 12-VII, 12-VII-0, 12-IX, 12-X, 12-X-0

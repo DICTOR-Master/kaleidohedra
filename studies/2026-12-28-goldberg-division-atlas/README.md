@@ -105,3 +105,18 @@ make a convex centrally symmetric hexagon or parallelogram.
   each) or of two cells (types 3, 4), in their isohedral tilings. So these prisms are not (so far) parts of a Fedorov solid:
   their own parent is the prism over a plane tiling, which fills space by a crystallographic group, not by translations.
   Open: a proof for all unions and all tilings (Fable area 7a), or a special member that groups (e.g. the symmetric ones).
+
+## Division atlas, first full run (dbb job atlas001, FINAL ok; results/atlas/*.out)
+Ten parents (truncated octahedron 14-I, 16-I, its 11-faced half, pencil cube, symmetric hexagonal prism, ten-of-diamonds,
+12-II, 12-II-0, 12-V, 12-V-0), every central half, quarter, third and sixth found by the Part V engine (exact, congruent parts,
+so every part fills space). Matched to printed rows: 48 symbols. Printed rows reached by NO division of these parents: 8-V,
+8-X, 8-XVII, 8-XXIV to 8-XXVI, 8-XXVIII, 8-XXIX, 8-XXXVI, 9-VI, 9-IX, 9-IX-0, 9-XI-2, 9-XVII, 9-XVIII, 9-XXI, 9-XXI-1, 9-XXII,
+9-XXII-1, 9-XXX, 10-I to 10-XI, 10-XXIII, 10-XXIV, and the 12-faced cells (which are parents, not parts). Most of these are
+joins, prisms or slices (their own construction, not a division), as the Concordance says; the ones whose Goldberg parent IS
+among the ten and still are not reached (8-XXXVI, 9-VI) point at divisions beyond the engine's planes (Fable area 1).
+NEW (no printed row) with a face number Goldberg tabulated: 29 combinatorial types (7 octahedra, 8 enneahedra, 13 decahedra,
+1 dodecahedron), e.g. 1/4 of the truncated octahedron by the planes y = 0, z = 0 (F8 E18 4004-(12)) and 1/2 of 16-I by the
+plane z = 0 (F11). Status: CANDIDATES. Before any claim: (1) check each against the Parts IV-VI galleries and their
+"not in Goldberg" notes (a type there may be printed under a member with different edge counts); (2) exact rebuild and
+congruence of the parts re-verified in Lean-ready form; (3) drawing-first: none has a Goldberg drawing, so they are ours.
+F11 types (21) have no Goldberg table to compare with.
