@@ -47,3 +47,10 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   that exchanges the halves, so each member fills space (the argument of Parts III to VI).
 - Drawing (Fig. 8, top view): the cut is a straight line through the octagon's centre at 30.8 deg to the long (hexagon-edge)
   sides, so 14.2 deg to a square face, t = 0.254: inside the range. Front and side views still to be fitted.
+
+## Step 4: 12-IX, one third of 16-I (p7_ix.py, FINAL ok)
+- 16-I exactly as in Part IV (exact_16i.py; four hexagons, twelve triangles). Three half-planes at 120 deg from the 3-fold axis
+  (1,1,1) (through a cap apex and the opposite hexagon), at every breakpoint and between, each part a third by exact volume:
+  his row (three hexagons, a pentagon, three quadrilaterals, five triangles; 25 edges; vertices 5, 10) for the open ranges of
+  wedge positions around t = 1/6 and t = 2/3 (and t < -1); at the breakpoint t = 1/3 a 9-faced part, elsewhere 10-faced parts.
+  The 3-fold rotation of 16-I carries the parts onto each other, so each fills space. Drawing fit (Fig. 9) still to do.
