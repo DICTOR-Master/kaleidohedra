@@ -90,10 +90,12 @@ SYM = {  # symbols whose construction is not 'a part of X': their own first step
  '12-II': 'rectangular cell 12-ii', '12-II-0': '12-ii-0', '12-III': 'rhombic cell 12-iii', '12-III-0': '12-iii-0', '12-V': 'trapezoidal cell 12-v',
  '12-V-0': '12-v-0', '12-VI': 'double bee-cell', '12-VI-0': '12-vi-0', '12-VII': 'parallelogram cell 12-vii', '12-VII-0': 'parallelogram cell 12-vii',
  '12-IV': 'to check', '12-I': 'to check',
+ '7-XVIII': 'unsymmetric dodecahedron', '7-XVIII-0': 'unsymmetric dodecahedron',
  '13-I': 'pentagon prism', '13-I-0': 'pentagon prism', '14-VIII': 'pentagon prism', '13-III': 'triangular-prism cell 13-iii', '13-III-0': '13-iii-0',
  '14-IV': 'Fedorov: hexagonal prism', '14-V': 'Fedorov: hexagonal prism', '13-II': 'double bee-cell', '13-IV': 'Fedorov: hexagonal prism',
  '13-V': '16-i', '14-VI': 'triangular prism', '14-VII': 'triangular prism', '14-II': 'truncated octahedron', '14-III': 'triangular prism', '16-I': '16-i', '14-I': 'truncated octahedron',
 }
+STEP['unsymmetric dodecahedron'] = ('to check', 'to check: Goldberg\'s unsymmetric rhombic dodecahedral space-filler is not specified in the 1978 text (Part III); data note on file', '')
 STEP['hexagon prism type 1'] = ('to check', 'to check: type-1 hexagons (opposite sides parallel and equal when centrally symmetric) pair into a parallelogon?', '')
 STEP['parallelogram cell 12-vii'] = ('Fedorov: parallelepiped', 'two layers of parallelogram prisms, corrugated', 'Goldberg 1981d')
 for k in ('9-XXIII', '9-XXIV', '9-XXV', '9-XXVI', '9-XXVII', '9-XXVIII', '9-XXIX'): SYM[k] = 'Voronoi: orbits of cubic space groups (Koch)'

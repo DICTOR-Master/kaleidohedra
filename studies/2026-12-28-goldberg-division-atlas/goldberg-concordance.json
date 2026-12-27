@@ -2952,21 +2952,29 @@
   "symbol": "7-XVIII",
   "part": "III",
   "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "fraction": "built from",
+  "parent": "unsymmetric dodecahedron",
   "printed": null,
   "lean": "goldberg7XVIII_fillsSpace (Hepta7XVIIIQ.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "unsymmetric dodecahedron",
+   "TO CHECK"
+  ]
  },
  "7-XVIII-0": {
   "symbol": "7-XVIII-0",
   "part": "III",
   "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "fraction": "built from",
+  "parent": "unsymmetric dodecahedron",
   "printed": null,
   "lean": "goldberg7XVIII0_fillsSpace (Hepta7XVIIIQ.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "unsymmetric dodecahedron",
+   "TO CHECK"
+  ]
  },
  "7-XIX": {
   "symbol": "7-XIX",
