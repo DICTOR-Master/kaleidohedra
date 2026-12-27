@@ -1,0 +1,109 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "version": "1",
+ "publication_date": "2026-12-27",
+ "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part VI: The Decahedra (10-I to 10-XXVI). Fifteen Shapes Rebuilt Exactly, Fourteen as Parts of Solids That Fill Space; Where the Text and the Table Disagree",
+ "description": "<p>Michael Goldberg's table of the known convex space-filling decahedra (1982) lists twenty-six symbols. We rebuilt fifteen exactly in rational arithmetic and found his printed number of edges and face-vertex formula in every one. Fourteen are the ten-of-diamonds or a half, third or quarter of a solid that fills space, and are proved to fill space in Lean 4 with Mathlib for every plane of their families (35 compared theorems, standard axioms), with the tiling of the reduced trapezo-rhombic dodecahedron 12-VI-0.</p><p>Eleven symbols remain open: three Dirichlet regions of Koch, five joins of two heptahedra, and parts of two parents not defined in the sources. Two printed rows cannot belong to any polyhedron (10-X, 10-XXIV), nor can the printed vertex formula of the eighteen-faced parent of 10-XXIV; all three are kernel-checked against the twenty-four rows that pass. Goldberg's second derivation of 10-II, as two 7-XIII, is impossible by his own numbers. Pieces not matched to his drawings, or drawn by him in other proportions, are shown in their own colours and labelled.</p><p>Part of DICTO: Collected Geometric Works. Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
+ "keywords": [
+  "DICTO",
+  "space-filling polyhedra",
+  "decahedra",
+  "Goldberg",
+  "tilings",
+  "Lean 4",
+  "Mathlib",
+  "formal verification",
+  "Palomar"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C22: Tilings in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 68V20: Formalization of mathematics in connection with theorem provers",
+   "identifier": "https://zbmath.org/classification/?q=cc:68V20",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/goldberg-revisited-part6-lean/tree/4bf42170e3ada70735a5302d9247d063eaede215",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/5ea673485/studies/2026-12-23-goldberg-part6-decahedra",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.24885696",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24992921",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25150971",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25677902",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25677904",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF01447413",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF00150781",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF00183263",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF00181180",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ],
+ "notes": "Version 1 (27 December 2026). Lean entry commit 4bf4217 (35 compared theorems)."
+}

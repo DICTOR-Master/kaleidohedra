@@ -1,0 +1,109 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "version": "1",
+ "publication_date": "2026-12-27",
+ "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part V: The Enneahedra (9-I to 9-XXX). All Forty-One Shapes Rebuilt Exactly, as Parts and Joins of Solids That Fill Space and as Koch's Dirichlet Regions; Where the Text and the Table Disagree",
+ "description": "<p>Michael Goldberg's table of the known convex space-filling enneahedra (1982) lists forty-one symbols. We rebuilt all forty-one exactly, in rational arithmetic, and found his printed number of edges and face-vertex formula in every one. Thirty are parts of solids that fill space, cut by planes a symmetry permutes, or joins of pieces of a tiling; seven are E. Koch's Dirichlet regions and halves of them, rebuilt from the definition; four, 9-XIII to 9-XVI, are halves of his 13-I and 13-I-0, which he gives only by two top views: read as interlocking layers, the drawings give his rows exactly.</p><p>All forty-one are proved to fill space in Lean 4 with Mathlib (48 compared theorems, standard axioms), with the parents 13-I and 13-I-0 and the arithmetic of every printed row. 9-XIX, the sixth of the truncated octahedron, is a half of the ten-faced third; the table has 31 face-vertex formulas, not 30. Pieces built from his drawings are shown in their own colour and labelled.</p><p>Part of DICTO: Collected Geometric Works. Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
+ "keywords": [
+  "DICTO",
+  "space-filling polyhedra",
+  "enneahedra",
+  "Goldberg",
+  "tilings",
+  "Lean 4",
+  "Mathlib",
+  "formal verification",
+  "Palomar"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52C22: Tilings in n dimensions",
+   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 68V20: Formalization of mathematics in connection with theorem provers",
+   "identifier": "https://zbmath.org/classification/?q=cc:68V20",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/goldberg-revisited-part5-lean/tree/d9d38fa4d090360dd3c91a83d292074f31beec9a",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/5ea673485/studies/2026-12-23-goldberg-part5-enneahedra",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.24885696",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24992921",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25150971",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25677902",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF01447413",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF00150781",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF00183263",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF00147314",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF01447431",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ],
+ "notes": "Version 1 (27 December 2026). Lean entry commit d9d38fa (48 compared theorems), Palomar gate passed."
+}
