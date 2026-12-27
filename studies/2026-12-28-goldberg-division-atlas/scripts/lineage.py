@@ -89,7 +89,7 @@ SYM = {  # symbols whose construction is not 'a part of X': their own first step
  '8-V': '8-v', '8-VI': 'Fedorov: parallelepiped', '8-VI-0': 'triangular prism', '8-XXVII-0': '8-xxvii', '9-XVII': '8-xxvii', '9-XVIII': '8-xxvii-0',
  '12-II': 'rectangular cell 12-ii', '12-II-0': '12-ii-0', '12-III': 'rhombic cell 12-iii', '12-III-0': '12-iii-0', '12-V': 'trapezoidal cell 12-v',
  '12-V-0': '12-v-0', '12-VI': 'double bee-cell', '12-VI-0': '12-vi-0', '12-VII': 'parallelogram cell 12-vii', '12-VII-0': 'parallelogram cell 12-vii',
- '12-IV': 'to check', '12-I': 'to check',
+ '12-IV': 'rhombic dodecahedron', '12-I': 'pencil cube',   # Goldberg 1981d table: 12-I Pencil cube, 12-IV Rhombic dodecahedron
  '7-XVIII': 'unsymmetric dodecahedron', '7-XVIII-0': 'unsymmetric dodecahedron',
  '13-I': 'pentagon prism', '13-I-0': 'pentagon prism', '14-VIII': 'pentagon prism', '13-III': 'triangular-prism cell 13-iii', '13-III-0': '13-iii-0',
  '14-IV': 'Fedorov: hexagonal prism', '14-V': 'Fedorov: hexagonal prism', '13-II': 'double bee-cell', '13-IV': 'Fedorov: hexagonal prism',
@@ -102,7 +102,7 @@ STEP['hexagon prism type 1'] = ('to check', 'to check: type-1 hexagons (opposite
 STEP['parallelogram cell 12-vii'] = ('Fedorov: parallelepiped', 'two layers of parallelogram prisms, corrugated', 'Goldberg 1981d')
 for k in ('9-XXIII', '9-XXIV', '9-XXV', '9-XXVI', '9-XXVII', '9-XXVIII', '9-XXIX'): SYM[k] = 'Voronoi: orbits of cubic space groups (Koch)'
 C = json.load(open(os.path.join(HERE, '..', 'goldberg-concordance.json')))
-C['7-I']['parent'] = 'pentagon prism type 1'
+C['7-I']['parent'] = 'pentagon prism type 1'; C['12-I']['parent'] = 'pencil cube'; C['12-IV']['parent'] = 'rhombic dodecahedron'
 for k, first in SYM.items():
     if k in C and not C[k]['parent']: C[k]['parent'] = first; C[k]['fraction'] = 'built from'
     elif k not in C: C[k] = dict(symbol=k, part='1979' if k[:2] in ('13', '14', '16') else '?', construction=first, fraction='built from', parent=first, printed=None, lean=None, siblings=[])

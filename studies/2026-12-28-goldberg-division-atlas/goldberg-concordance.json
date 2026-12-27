@@ -3406,7 +3406,7 @@
   "part": "VII",
   "construction": "right prism? (row 10,0 corrected; construction from Goldberg 1982 Fig. 6)",
   "fraction": "built from",
-  "parent": "to check",
+  "parent": "pencil cube",
   "printed": [
    20,
    "48-28"
@@ -3414,8 +3414,8 @@
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "to check",
-   "NOT TRACED"
+   "pencil cube",
+   "fedorov: parallelepiped"
   ]
  },
  "12-II": {
@@ -3493,7 +3493,7 @@
   "part": "VII",
   "construction": "honeycomb cell (Fig. 6)",
   "fraction": "built from",
-  "parent": "to check",
+  "parent": "rhombic dodecahedron",
   "printed": [
    24,
    "(12)0-68"
@@ -3501,8 +3501,8 @@
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "to check",
-   "NOT TRACED"
+   "rhombic dodecahedron",
+   "fedorov: rhombic dodecahedron"
   ]
  },
  "12-V": {
