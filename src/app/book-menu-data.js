@@ -53,6 +53,7 @@ export const OTHERS_SHELF = [
 // for now, 4 Dec 2026: DICTO decides their book);
 // `href` a page of its own beside the app (in every door; DICTO 2026-11-21: Amber cells and Aequi first, new work at the top; Scutoid-Frusta bridging solids added 28 Nov, a dropdown whose first transformation is Hollow-straw; DICTO: "further to follow").
 export const TOOLS_SHELF = [
+  { id: 'vacuus', href: '/vacuus-resonus/', label: 'wiz.books.vacuus', sub: 'wiz.books.vacuusSub', glyph: '◌' },   // Vacuus and Resonus, DICTO's original work (2026-11-25), newest at the top (live 28 Dec)
   { id: 'bridging', label: 'wiz.books.bridging', sub: 'wiz.books.bridgingSub', glyph: '◎', thumb: 'bridging', pieces: [   // thumbnail: C60 into Kuo #90 (DICTO 28 Nov)
     { label: 'wiz.books.hollowStraw', href: '/hollow-straw/' },
     { label: 'wiz.books.hsC60', href: '/hollow-straw/?d=c60-kuo90' },
@@ -66,14 +67,12 @@ export const TOOLS_SHELF = [
     { label: 'wiz.books.hsPentaGp', href: '/hollow-straw/?d=pentadie-gp21' },
     { label: 'wiz.books.hsPentaGpR', href: '/hollow-straw/?d=gp21-pentadie' },
   ] },
-  { id: 'vacuus', href: '/vacuus-resonus/', label: 'wiz.books.vacuus', sub: 'wiz.books.vacuusSub', glyph: '◌' },   // Vacuus and Resonus, DICTO's original work (2026-11-25)
   { id: 'amber', href: '/amber/', label: 'wiz.books.amber', sub: 'wiz.books.amberSub', glyph: '⬢', thumb: 'amber' },
   { id: 'aequi', href: '/aequi/', label: 'wiz.books.aequi', sub: 'wiz.books.aequiSub', glyph: '⚀', thumb: 'aequi' },
   { id: 'heptaSlider', action: 'tool:heptaSliderWorld', app: 'polyhedraverse', label: 'heptaSlider.title', sub: 'heptaSlider.desc' },
   { id: 'heptaStars', action: 'tool:heptaStarsWorld', app: 'polyhedraverse', label: 'heptaStars.title', sub: 'heptaStars.desc' },
   { id: 'heptaCones', action: 'tool:heptaConesWorld', app: 'polyhedraverse', label: 'heptaCones.title', sub: 'heptaCones.desc' },
   { id: 'heptaNetworks', action: 'tool:heptaNetworksWorld', app: 'polyhedraverse', label: 'heptaNetworks.title', sub: 'heptaNetworks.desc' },
-  { id: 'dualCycles', action: 'tool:dualCycles', app: 'polyhedraverse', label: 'poly.gcut.dpc', sub: 'poly.gcut.dpc.title' },   // Dual-Pair Cycles (paper #91), placed here for now with the other new worlds; DICTO decides its book
   { id: 'studies', world: 'studies' },
   { id: 'targets', world: 'targets' },
   { id: 'shells', world: 'shells' },
