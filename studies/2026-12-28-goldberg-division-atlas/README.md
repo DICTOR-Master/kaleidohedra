@@ -130,3 +130,13 @@ solids was his general disinterest in them. Evidence beside it: within the space
 census of convex space-fillers by face count, and he admits one only after turning it into a filler (the equilateral octahedron
 regrouped from cubes; the tetrahedron rebuilt into 16-I). Outside the series he worked on the icosahedron's family (Goldberg 1937,
 the Goldberg polyhedra). Wording for any paper (DICTO decided 28 Dec): present it as evidence, "the non-fillers had no place in his census", not a claim about his motives.
+
+## The eight first-seen types: independent exact check (28 Dec; scripts/newtypes_check.py -> results/newtypes_check.out, FINAL ok)
+Fresh code (only the parents' face planes taken from the engine): each part rebuilt from the parent's half-spaces and the cut,
+corners by exact triple-plane intersection, faces, edges, V - E + F = 2; every part of each division rebuilt: equal volumes summing to
+the parent's, equal sorted squared-distance lists (congruent up to isometry, mirror images included). All eight agree with the engine:
+10020315-1(18) (F12, half of 12-II by (3,-3,-2): faces 10, 7, 7, 5, 5, 5, 4, 3, 3, 3, 3, 3), 2161-2(12) and 3151-1(14) (F10, halves of
+12-II), 2341-1(14) (F10, half of 12-V), 1531-1(14) (F10, third of 14-I), 145-145, 325-56 (F10, thirds of 16-I), 424-48 (F10, quarter
+of 16-I). Being congruent parts of a space-filler, each fills space. The twelve-faced one is a CANDIDATE dodecahedral space-filler not
+among Goldberg's 1981 rows 12-I to 12-X (formula differs from every printed 12- row); prior-art check (later literature) before any
+claim; it belongs to Part VII. The 12-II and 12-V parents are one exact member of each family (12-II: cell12H(1, 3/2, 1/2, 1/3, 1)).
