@@ -1215,7 +1215,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
       return itemHtml({ key: s.id, label: s.name, pieces, pic: previewSlot(pieces[0].preview) });
     }
     if (s.action) {   // a world of its own app (the Heptahedron Slider, the Stars), its card's preview
-      const label = t(s.label, L), preview = { heptaSlider: heptaSliderPreviewEdges, heptaStars: heptaStarsPreviewEdges, heptaCones: heptaConesPreviewEdges, heptaNetworks: heptaNetworksPreviewEdges }[s.id] ?? null;
+      const label = t(s.label, L), preview = { heptaSlider: heptaSliderPreviewEdges, heptaStars: heptaStarsPreviewEdges, heptaCones: heptaConesPreviewEdges, heptaNetworks: heptaNetworksPreviewEdges, dualCycles: dualCyclesPreviewEdges }[s.id] ?? null;
       const piece = { label, action: s.action, app: s.app, preview };
       return itemHtml({ key: s.id, label, sub: t(s.sub, L), pieces: [piece], pic: pictureOf(s.id, piece) });
     }

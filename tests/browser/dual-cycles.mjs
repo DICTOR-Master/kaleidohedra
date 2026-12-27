@@ -33,12 +33,14 @@ for (const [dev, opts] of Object.entries(DEVICES)) {
     await page.waitForSelector('#welcome-overlay', { state: 'visible', timeout: 10000 }).then(() => page.keyboard.press('Enter')).catch(() => {});
   };
 
-  // ---- the 3D+ wizard: the world's row in Polyhedraverse's block opens it ----
+  // ---- the wizard's Studies and tools shelf (28 Dec: the books menu replaced the 3D+ list): the world's row opens it ----
   await enter('');
   await page.waitForSelector('.dim-wizard-overlay.open', { timeout: 30000 });
-  const row = page.locator('.dim-wizard-card-btn[data-action="tool:dualCycles"]');
+  const row = page.locator('[data-action="tool:dualCycles"]');
   ok(await row.count() === 1, `${dev}: the wizard lists Dual-Pair Cycles once`);
-  ok(await row.getAttribute('data-app') === 'polyhedraverse', `${dev}: in Polyhedraverse's block`);
+  ok(await row.getAttribute('data-app') === 'polyhedraverse', `${dev}: opens in Polyhedraverse`);
+  await press('.bm-book[data-book="tools"] > .bm-head'); await page.waitForTimeout(500);
+  if (!(await row.isVisible())) { await press('.bm-item[data-item="dualCycles"]'); await page.waitForTimeout(500); }
   await row.scrollIntoViewIfNeeded();
   await (touch ? row.tap() : row.click());
   await page.waitForSelector(`${P}.visible`, { timeout: 20000 }); await page.waitForTimeout(1200);
