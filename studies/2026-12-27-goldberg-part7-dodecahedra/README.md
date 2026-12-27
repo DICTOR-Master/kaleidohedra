@@ -101,3 +101,8 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   3-fold axis of the convex 16-I passes through its centre, so all placements were covered. Fig. 9's front view shows a small
   triangular face at the top of the third (apex on the axis); ours has none in the fitted view. Next: compare face lists of the
   drawn third (top + front views together) with ours, member by member.
+- 12-IX joint top + front fit (p7ix_joint.py): with the view fixed by the 16-I outline (which fits 1-2 px), NO placement or t
+  makes the front view fit (best 25.7 px). The drawn third is tall in the front view (590 px, nearly the whole 16-I) with a small
+  triangle on top; Fig. 9 also has a third view to the right (cut off in our crop). So either the top view's orientation is not
+  the one the outline fit chose, or the drawn solid is not our third. Open, nothing claimed; next: crop the whole figure (three
+  views) and fit all three with the view free, before any statement about 12-IX's drawing.
