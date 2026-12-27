@@ -1,0 +1,2586 @@
+{
+ "8-I": {
+  "symbol": "8-I",
+  "part": "IV",
+  "construction": "right prism, hexagon type 1",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   18,
+   "2060-(12)"
+  ],
+  "lean": "goldberg8I_fillsSpace (P4HexPrisms.lean)",
+  "siblings": []
+ },
+ "8-II": {
+  "symbol": "8-II",
+  "part": "IV",
+  "construction": "right prism, hexagon type 2",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   18,
+   "2060-(12)"
+  ],
+  "lean": "goldberg8II_fillsSpace (P4HexPrisms.lean)",
+  "siblings": []
+ },
+ "8-III": {
+  "symbol": "8-III",
+  "part": "IV",
+  "construction": "right prism, hexagon type 3",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   18,
+   "2060-(12)"
+  ],
+  "lean": "goldberg8III_fillsSpace (P4HexPrisms.lean)",
+  "siblings": []
+ },
+ "8-I-s": {
+  "symbol": "8-I-s",
+  "part": "IV",
+  "construction": "truncated hexagonal prism",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   18,
+   "2060-(12)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "8-I-s-0": {
+  "symbol": "8-I-s-0",
+  "part": "IV",
+  "construction": "8-I-s, shortest edge zero",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   17,
+   "2042-1(10)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "8-II-s": {
+  "symbol": "8-II-s",
+  "part": "IV",
+  "construction": "1/2 symmetric 8-II",
+  "fraction": "1/2",
+  "parent": "symmetric 8-II",
+  "printed": [
+   18,
+   "2060-(12)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "8-II-s-0": {
+  "symbol": "8-II-s-0",
+  "part": "IV",
+  "construction": "8-II-s, shortest edge zero",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   17,
+   "2042-1(10)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "8-III-s": {
+  "symbol": "8-III-s",
+  "part": "IV",
+  "construction": "1/2 symmetric 8-III",
+  "fraction": "1/2",
+  "parent": "symmetric 8-III",
+  "printed": [
+   18,
+   "2060-(12)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "8-III-s-0": {
+  "symbol": "8-III-s-0",
+  "part": "IV",
+  "construction": "8-III-s, shortest edge zero",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   17,
+   "2042-1(10)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "8-I-1": {
+  "symbol": "8-I-1",
+  "part": "IV",
+  "construction": "1/6 of the sliced column",
+  "fraction": "1/6",
+  "parent": "sliced column",
+  "printed": [
+   18,
+   "2060-(12)"
+  ],
+  "lean": "goldberg8I1_fillsSpace (P4ColJoins.lean)",
+  "siblings": [
+   "8-I-2"
+  ]
+ },
+ "8-I-2": {
+  "symbol": "8-I-2",
+  "part": "IV",
+  "construction": "1/3 of the sliced column",
+  "fraction": "1/3",
+  "parent": "sliced column",
+  "printed": [
+   18,
+   "2060-(12)"
+  ],
+  "lean": "goldberg8I2_fillsSpace (P4ColJoins.lean)",
+  "siblings": [
+   "8-I-1"
+  ]
+ },
+ "8-I-1-0": {
+  "symbol": "8-I-1-0",
+  "part": "IV",
+  "construction": "8-I-1, shortest edge zero",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "8-IV": {
+  "symbol": "8-IV",
+  "part": "IV",
+  "construction": "1/2 symmetric hexagonal prism",
+  "fraction": "1/2",
+  "parent": "symmetric hexagonal prism",
+  "printed": [
+   18,
+   "2222-(12)"
+  ],
+  "lean": "goldberg8IV_fillsSpace (P4HexHalves.lean)",
+  "siblings": []
+ },
+ "8-V": {
+  "symbol": "8-V",
+  "part": "IV",
+  "construction": "stretched square bipyramid",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   12,
+   "8-60"
+  ],
+  "lean": "goldberg8V_fillsSpace (P4Bipyramid.lean)",
+  "siblings": []
+ },
+ "8-VI": {
+  "symbol": "8-VI",
+  "part": "IV",
+  "construction": "gabled rhombohedron",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   18,
+   "440-(12)"
+  ],
+  "lean": "goldberg8VI_fillsSpace (P4Gable.lean)",
+  "siblings": []
+ },
+ "8-VI-0": {
+  "symbol": "8-VI-0",
+  "part": "IV",
+  "construction": "fused triangular prisms",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   14,
+   "44-44"
+  ],
+  "lean": "goldberg8VI0_fillsSpace (P4Fused.lean)",
+  "siblings": []
+ },
+ "8-VII-1": {
+  "symbol": "8-VII-1",
+  "part": "IV",
+  "construction": "1/2 capped cube (7-cube star)",
+  "fraction": "1/2",
+  "parent": "capped cube (7-cube star)",
+  "printed": [
+   15,
+   "143-36"
+  ],
+  "lean": "goldberg8VII1_fillsSpace (P4CapHalves.lean)",
+  "siblings": [
+   "8-VII-2",
+   "8-VII-3"
+  ]
+ },
+ "8-VII-2": {
+  "symbol": "8-VII-2",
+  "part": "IV",
+  "construction": "1/2 capped cube (13-cube star)",
+  "fraction": "1/2",
+  "parent": "capped cube (13-cube star)",
+  "printed": [
+   15,
+   "143-36"
+  ],
+  "lean": "goldberg8VII2_fillsSpace (P4CapHalves.lean)",
+  "siblings": [
+   "8-VII-1",
+   "8-VII-3"
+  ]
+ },
+ "8-VII-3": {
+  "symbol": "8-VII-3",
+  "part": "IV",
+  "construction": "1/2 capped cube (half-cube star)",
+  "fraction": "1/2",
+  "parent": "capped cube (half-cube star)",
+  "printed": [
+   15,
+   "143-36"
+  ],
+  "lean": "goldberg8VII3_fillsSpace (P4CapHalves.lean)",
+  "siblings": [
+   "8-VII-1",
+   "8-VII-2"
+  ]
+ },
+ "8-VIII": {
+  "symbol": "8-VIII",
+  "part": "IV",
+  "construction": "1/2 double bee-cell",
+  "fraction": "1/2",
+  "parent": "double bee-cell",
+  "printed": [
+   16,
+   "1052-28"
+  ],
+  "lean": "goldberg8VIII_fillsSpace (P4Bee.lean)",
+  "siblings": [
+   "10-XV",
+   "10-XVI",
+   "10-XVII"
+  ]
+ },
+ "8-IX": {
+  "symbol": "8-IX",
+  "part": "IV",
+  "construction": "1/2 rectangular cell 12-II",
+  "fraction": "1/2",
+  "parent": "rectangular cell 12-II",
+  "printed": [
+   18,
+   "2060-(12)"
+  ],
+  "lean": "goldberg8IX_fillsSpace (P4Cell12.lean)",
+  "siblings": [
+   "9-X",
+   "9-X-1",
+   "10-XXI"
+  ]
+ },
+ "8-X": {
+  "symbol": "8-X",
+  "part": "IV",
+  "construction": "1/4 ten-of-diamonds",
+  "fraction": "1/4",
+  "parent": "ten-of-diamonds",
+  "printed": [
+   16,
+   "1052-109"
+  ],
+  "lean": "goldberg8X_fillsSpace (P4Tod.lean)",
+  "siblings": [
+   "8-XI",
+   "9-VII"
+  ]
+ },
+ "8-XI": {
+  "symbol": "8-XI",
+  "part": "IV",
+  "construction": "1/4 ten-of-diamonds",
+  "fraction": "1/4",
+  "parent": "ten-of-diamonds",
+  "printed": [
+   15,
+   "143-117"
+  ],
+  "lean": "goldberg8XI_fillsSpace (P4Tod.lean)",
+  "siblings": [
+   "8-X",
+   "9-VII"
+  ]
+ },
+ "8-XII": {
+  "symbol": "8-XII",
+  "part": "IV",
+  "construction": "1/4 pencil cube",
+  "fraction": "1/4",
+  "parent": "pencil cube",
+  "printed": [
+   14,
+   "44-44"
+  ],
+  "lean": "goldberg8XII_fillsSpace (P4Pencil.lean)",
+  "siblings": [
+   "8-XXXV",
+   "9-II",
+   "9-II-0",
+   "10-XIII"
+  ]
+ },
+ "8-XIII": {
+  "symbol": "8-XIII",
+  "part": "IV",
+  "construction": "1/4 rhombic dodecahedron",
+  "fraction": "1/4",
+  "parent": "rhombic dodecahedron",
+  "printed": [
+   15,
+   "143-36"
+  ],
+  "lean": "goldberg8XIII_fillsSpace (P4RD.lean)",
+  "siblings": []
+ },
+ "8-XIV": {
+  "symbol": "8-XIV",
+  "part": "IV",
+  "construction": "1/3 triangular-prism cell 13-III",
+  "fraction": "1/3",
+  "parent": "triangular-prism cell 13-III",
+  "printed": [
+   16,
+   "1052-28"
+  ],
+  "lean": "goldberg8XIV_fillsSpace (P4Cell13Third.lean)",
+  "siblings": []
+ },
+ "8-XV": {
+  "symbol": "8-XV",
+  "part": "IV",
+  "construction": "1/4 square honeycomb cell",
+  "fraction": "1/4",
+  "parent": "square honeycomb cell",
+  "printed": [
+   17,
+   "1232-1(10)"
+  ],
+  "lean": "goldberg8XV_fillsSpace (P4SqHoneycomb.lean)",
+  "siblings": [
+   "8-XVI",
+   "8-XVII"
+  ]
+ },
+ "8-XVI": {
+  "symbol": "8-XVI",
+  "part": "IV",
+  "construction": "1/4 square honeycomb cell",
+  "fraction": "1/4",
+  "parent": "square honeycomb cell",
+  "printed": [
+   16,
+   "1214-28"
+  ],
+  "lean": "goldberg8XVI_fillsSpace (P4SqHoneycomb.lean)",
+  "siblings": [
+   "8-XV",
+   "8-XVII"
+  ]
+ },
+ "8-XVII": {
+  "symbol": "8-XVII",
+  "part": "IV",
+  "construction": "1/4 square honeycomb cell",
+  "fraction": "1/4",
+  "parent": "square honeycomb cell",
+  "printed": [
+   18,
+   "1412-(12)"
+  ],
+  "lean": "goldberg8XVII_fillsSpace (P4SqHoneycomb.lean)",
+  "siblings": [
+   "8-XV",
+   "8-XVI"
+  ]
+ },
+ "8-XVIII": {
+  "symbol": "8-XVIII",
+  "part": "IV",
+  "construction": "1/6 truncated octahedron",
+  "fraction": "1/6",
+  "parent": "truncated octahedron",
+  "printed": [
+   16,
+   "1214-28"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI",
+   "12-VIII"
+  ]
+ },
+ "8-XIX": {
+  "symbol": "8-XIX",
+  "part": "IV",
+  "construction": "1/6 truncated octahedron",
+  "fraction": "1/6",
+  "parent": "truncated octahedron",
+  "printed": [
+   18,
+   "440-(12)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XVIII",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI",
+   "12-VIII"
+  ]
+ },
+ "8-XXXI": {
+  "symbol": "8-XXXI",
+  "part": "IV",
+  "construction": "1/6 truncated octahedron",
+  "fraction": "1/6",
+  "parent": "truncated octahedron",
+  "printed": [
+   16,
+   "161-28"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI",
+   "12-VIII"
+  ]
+ },
+ "8-XX": {
+  "symbol": "8-XX",
+  "part": "IV",
+  "construction": "1/2 trapezoidal cell 12-V",
+  "fraction": "1/2",
+  "parent": "trapezoidal cell 12-V",
+  "printed": [
+   18,
+   "2060-(12)"
+  ],
+  "lean": "goldberg8XX_fillsSpace (P4Trap12V.lean)",
+  "siblings": [
+   "9-XI-1",
+   "9-XI-2",
+   "10-XX"
+  ]
+ },
+ "8-XXI": {
+  "symbol": "8-XXI",
+  "part": "IV",
+  "construction": "join of two 7-XXVII",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   14,
+   "125-44"
+  ],
+  "lean": "goldberg8XXI_fillsSpace (P4Join21.lean)",
+  "siblings": []
+ },
+ "8-XXII": {
+  "symbol": "8-XXII",
+  "part": "IV",
+  "construction": "join of two 7-XXVIII",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   14,
+   "125-44"
+  ],
+  "lean": "goldberg8XXII_fillsSpace (P4ColJoins.lean)",
+  "siblings": []
+ },
+ "8-XXIII": {
+  "symbol": "8-XXIII",
+  "part": "IV",
+  "construction": "join of two 7-XXIX",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   14,
+   "125-44"
+  ],
+  "lean": "goldberg8XXIII_fillsSpace (P4ColJoins.lean)",
+  "siblings": []
+ },
+ "8-XXI-1": {
+  "symbol": "8-XXI-1",
+  "part": "IV",
+  "construction": "join of two 7-XXVII + prism",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   16,
+   "1052-28"
+  ],
+  "lean": "goldberg8XXI1_fillsSpace (P4Join21i.lean)",
+  "siblings": []
+ },
+ "8-XXII-1": {
+  "symbol": "8-XXII-1",
+  "part": "IV",
+  "construction": "join of two 7-XXVIII + prism",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   16,
+   "1052-28"
+  ],
+  "lean": "goldberg8XXII1_fillsSpace (P4ColJoins.lean)",
+  "siblings": []
+ },
+ "8-XXIII-1": {
+  "symbol": "8-XXIII-1",
+  "part": "IV",
+  "construction": "join of two 7-XXIX + prism",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   16,
+   "1052-28"
+  ],
+  "lean": "goldberg8XXIII1_fillsSpace (P4ColJoins.lean)",
+  "siblings": []
+ },
+ "8-XXIV": {
+  "symbol": "8-XXIV",
+  "part": "IV",
+  "construction": "1/8 square prism (sliced 7-XXVII)",
+  "fraction": "1/8",
+  "parent": "square prism (sliced 7-XXVII)",
+  "printed": [
+   17,
+   "2204-1(10)"
+  ],
+  "lean": "goldberg8XXIV_fillsSpace (P4Slice.lean)",
+  "siblings": []
+ },
+ "8-XXV": {
+  "symbol": "8-XXV",
+  "part": "IV",
+  "construction": "1/12 hexagonal prism (sliced 7-XXVIII)",
+  "fraction": "1/12",
+  "parent": "hexagonal prism (sliced 7-XXVIII)",
+  "printed": [
+   17,
+   "2204-1(10)"
+  ],
+  "lean": "goldberg8XXV_fillsSpace (P4Slice6.lean)",
+  "siblings": [
+   "8-XXX",
+   "9-III"
+  ]
+ },
+ "8-XXVI": {
+  "symbol": "8-XXVI",
+  "part": "IV",
+  "construction": "1/6 triangular prism (sliced 7-XXIX)",
+  "fraction": "1/6",
+  "parent": "triangular prism (sliced 7-XXIX)",
+  "printed": [
+   17,
+   "2204-1(10)"
+  ],
+  "lean": "goldberg8XXVI_fillsSpace (P4Slice3.lean)",
+  "siblings": []
+ },
+ "8-XXVII": {
+  "symbol": "8-XXVII",
+  "part": "IV",
+  "construction": "1/6 truncated octahedron",
+  "fraction": "1/6",
+  "parent": "truncated octahedron",
+  "printed": [
+   17,
+   "341-1(10)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI",
+   "12-VIII"
+  ]
+ },
+ "8-XXVII-0": {
+  "symbol": "8-XXVII-0",
+  "part": "IV",
+  "construction": "8-XXVII, bottom prism removed",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   15,
+   "224-36"
+  ],
+  "lean": "goldberg8XXVII0_fillsSpace (P4Slice27.lean)",
+  "siblings": []
+ },
+ "8-XXVIII": {
+  "symbol": "8-XXVIII",
+  "part": "IV",
+  "construction": "1/2 symmetric pentagonal prism",
+  "fraction": "1/2",
+  "parent": "symmetric pentagonal prism",
+  "printed": [
+   18,
+   "11213-(12)"
+  ],
+  "lean": "goldberg8XXVIII_fillsSpace (P4PentaHalf.lean)",
+  "siblings": []
+ },
+ "8-XXIX": {
+  "symbol": "8-XXIX",
+  "part": "IV",
+  "construction": "1/2 of 8-V",
+  "fraction": "1/2",
+  "parent": "8-V",
+  "printed": [
+   15,
+   "1034-36"
+  ],
+  "lean": "goldberg8XXIX_fillsSpace (P4Bipyramid.lean)",
+  "siblings": []
+ },
+ "8-XXXII": {
+  "symbol": "8-XXXII",
+  "part": "IV",
+  "construction": "1/12 of 16-I",
+  "fraction": "1/12",
+  "parent": "16-I",
+  "printed": [
+   15,
+   "143-36"
+  ],
+  "lean": "goldberg8XXXII_fillsSpace (P4Cell16Twelfths.lean)",
+  "siblings": [
+   "8-XXXIII",
+   "8-XXXIV",
+   "9-VI",
+   "9-VIII",
+   "9-XX",
+   "12-IX"
+  ]
+ },
+ "8-XXXIII": {
+  "symbol": "8-XXXIII",
+  "part": "IV",
+  "construction": "1/4 of 16-I",
+  "fraction": "1/4",
+  "parent": "16-I",
+  "printed": [
+   15,
+   "224-36"
+  ],
+  "lean": "goldberg8XXXIII_fillsSpace (P4Cell16.lean)",
+  "siblings": [
+   "8-XXXII",
+   "8-XXXIV",
+   "9-VI",
+   "9-VIII",
+   "9-XX",
+   "12-IX"
+  ]
+ },
+ "8-XXXIV": {
+  "symbol": "8-XXXIV",
+  "part": "IV",
+  "construction": "1/4 of 16-I",
+  "fraction": "1/4",
+  "parent": "16-I",
+  "printed": [
+   14,
+   "125-44"
+  ],
+  "lean": "goldberg8XXXIV_fillsSpace (P4Cell16.lean)",
+  "siblings": [
+   "8-XXXII",
+   "8-XXXIII",
+   "9-VI",
+   "9-VIII",
+   "9-XX",
+   "12-IX"
+  ]
+ },
+ "8-XXXV": {
+  "symbol": "8-XXXV",
+  "part": "IV",
+  "construction": "1/2 pencil cube",
+  "fraction": "1/2",
+  "parent": "pencil cube",
+  "printed": [
+   13,
+   "26-52"
+  ],
+  "lean": "goldberg8XXXV_fillsSpace (P4Pencil.lean)",
+  "siblings": [
+   "8-XII",
+   "9-II",
+   "9-II-0",
+   "10-XIII"
+  ]
+ },
+ "8-XXX": {
+  "symbol": "8-XXX",
+  "part": "IV",
+  "construction": "1/4 hexagonal prism (column)",
+  "fraction": "1/4",
+  "parent": "hexagonal prism (column)",
+  "printed": null,
+  "lean": null,
+  "siblings": [
+   "8-XXV",
+   "9-III"
+  ]
+ },
+ "9-I-1": {
+  "symbol": "9-I-1",
+  "part": "V",
+  "construction": "1/6 seven-cube star",
+  "fraction": "1/6",
+  "parent": "seven-cube star",
+  "printed": [
+   16,
+   "54-54"
+  ],
+  "lean": "goldberg9I1_fillsSpace (P5Ennea.lean)",
+  "siblings": []
+ },
+ "9-I-2": {
+  "symbol": "9-I-2",
+  "part": "V",
+  "construction": "1/6 thirteen-cube star",
+  "fraction": "1/6",
+  "parent": "thirteen-cube star",
+  "printed": [
+   16,
+   "54-54"
+  ],
+  "lean": "goldberg9I2_fillsSpace (P5Ennea.lean)",
+  "siblings": []
+ },
+ "9-I-3": {
+  "symbol": "9-I-3",
+  "part": "V",
+  "construction": "1/6 four-cube star",
+  "fraction": "1/6",
+  "parent": "four-cube star",
+  "printed": [
+   16,
+   "54-54"
+  ],
+  "lean": "goldberg9I3_fillsSpace (P5Ennea.lean)",
+  "siblings": []
+ },
+ "9-II": {
+  "symbol": "9-II",
+  "part": "V",
+  "construction": "1/2 pencil cube",
+  "fraction": "1/2",
+  "parent": "pencil cube",
+  "printed": [
+   16,
+   "54-54"
+  ],
+  "lean": "goldberg9II_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-XII",
+   "8-XXXV",
+   "9-II-0",
+   "10-XIII"
+  ]
+ },
+ "9-II-0": {
+  "symbol": "9-II-0",
+  "part": "V",
+  "construction": "1/2 pencil cube",
+  "fraction": "1/2",
+  "parent": "pencil cube",
+  "printed": [
+   15,
+   "36-143"
+  ],
+  "lean": "goldberg9II0_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-XII",
+   "8-XXXV",
+   "9-II",
+   "10-XIII"
+  ]
+ },
+ "9-III": {
+  "symbol": "9-III",
+  "part": "V",
+  "construction": "1/2 hexagonal prism",
+  "fraction": "1/2",
+  "parent": "hexagonal prism",
+  "printed": [
+   21,
+   "110223-(14)"
+  ],
+  "lean": "goldberg9III_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-XXV",
+   "8-XXX"
+  ]
+ },
+ "9-IV": {
+  "symbol": "9-IV",
+  "part": "V",
+  "construction": "1/4 truncated octahedron",
+  "fraction": "1/4",
+  "parent": "truncated octahedron",
+  "printed": [
+   21,
+   "630-(14)"
+  ],
+  "lean": "goldberg9IV_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI",
+   "12-VIII"
+  ]
+ },
+ "9-V": {
+  "symbol": "9-V",
+  "part": "V",
+  "construction": "1/4 truncated octahedron",
+  "fraction": "1/4",
+  "parent": "truncated octahedron",
+  "printed": [
+   21,
+   "4032-(14)"
+  ],
+  "lean": "goldberg9V_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI",
+   "12-VIII"
+  ]
+ },
+ "9-VI": {
+  "symbol": "9-VI",
+  "part": "V",
+  "construction": "1/4 of 16-I",
+  "fraction": "1/4",
+  "parent": "16-I",
+  "printed": [
+   18,
+   "333-38"
+  ],
+  "lean": "goldberg9VI_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-XXXII",
+   "8-XXXIII",
+   "8-XXXIV",
+   "9-VIII",
+   "9-XX",
+   "12-IX"
+  ]
+ },
+ "9-VII": {
+  "symbol": "9-VII",
+  "part": "V",
+  "construction": "1/2 ten-of-diamonds",
+  "fraction": "1/2",
+  "parent": "ten-of-diamonds",
+  "printed": [
+   17,
+   "1044-208"
+  ],
+  "lean": "goldberg9VII_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-X",
+   "8-XI"
+  ]
+ },
+ "9-VIII": {
+  "symbol": "9-VIII",
+  "part": "V",
+  "construction": "1/3 of 16-I",
+  "fraction": "1/3",
+  "parent": "16-I",
+  "printed": [
+   19,
+   "3105-2(10)"
+  ],
+  "lean": "goldberg9VIII_fillsSpace (P5VIII.lean)",
+  "siblings": [
+   "8-XXXII",
+   "8-XXXIII",
+   "8-XXXIV",
+   "9-VI",
+   "9-XX",
+   "12-IX"
+  ]
+ },
+ "9-IX": {
+  "symbol": "9-IX",
+  "part": "V",
+  "construction": "1/3 of 13-III",
+  "fraction": "1/3",
+  "parent": "13-III",
+  "printed": [
+   19,
+   "2133-10(11)"
+  ],
+  "lean": "goldberg9IX_fillsSpace (P5IX.lean)",
+  "siblings": []
+ },
+ "9-IX-0": {
+  "symbol": "9-IX-0",
+  "part": "V",
+  "construction": "1/3 of 13-III-0",
+  "fraction": "1/3",
+  "parent": "13-III-0",
+  "printed": [
+   18,
+   "333-119"
+  ],
+  "lean": "goldberg9IX0_fillsSpace (P5IXz.lean)",
+  "siblings": []
+ },
+ "9-X": {
+  "symbol": "9-X",
+  "part": "V",
+  "construction": "1/2 rectangular cell 12-II",
+  "fraction": "1/2",
+  "parent": "rectangular cell 12-II",
+  "printed": [
+   20,
+   "450-1(12)"
+  ],
+  "lean": "goldberg9X_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-IX",
+   "9-X-1",
+   "10-XXI"
+  ]
+ },
+ "9-X-1": {
+  "symbol": "9-X-1",
+  "part": "V",
+  "construction": "1/2 rectangular cell 12-II",
+  "fraction": "1/2",
+  "parent": "rectangular cell 12-II",
+  "printed": [
+   18,
+   "171-38"
+  ],
+  "lean": "goldberg9X1_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-IX",
+   "9-X",
+   "10-XXI"
+  ]
+ },
+ "9-X-2": {
+  "symbol": "9-X-2",
+  "part": "V",
+  "construction": "1/2 of 12-II-0",
+  "fraction": "1/2",
+  "parent": "12-II-0",
+  "printed": [
+   16,
+   "54-54"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "9-XI-0": {
+  "symbol": "9-XI-0",
+  "part": "V",
+  "construction": "1/2 of 12-V-0",
+  "fraction": "1/2",
+  "parent": "12-V-0",
+  "printed": [
+   16,
+   "54-54"
+  ],
+  "lean": "goldberg9XI0_fillsSpace (P5Trap12z.lean)",
+  "siblings": []
+ },
+ "9-XI-1": {
+  "symbol": "9-XI-1",
+  "part": "V",
+  "construction": "1/2 trapezoidal cell 12-V",
+  "fraction": "1/2",
+  "parent": "trapezoidal cell 12-V",
+  "printed": [
+   20,
+   "450-1(12)"
+  ],
+  "lean": "goldberg9XI1_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-XX",
+   "9-XI-2",
+   "10-XX"
+  ]
+ },
+ "9-XI-2": {
+  "symbol": "9-XI-2",
+  "part": "V",
+  "construction": "1/2 trapezoidal cell 12-V",
+  "fraction": "1/2",
+  "parent": "trapezoidal cell 12-V",
+  "printed": [
+   19,
+   "270-2(10)"
+  ],
+  "lean": "goldberg9XI2_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-XX",
+   "9-XI-1",
+   "10-XX"
+  ]
+ },
+ "9-XII": {
+  "symbol": "9-XII",
+  "part": "V",
+  "construction": "1/2 rhombic cell 12-III",
+  "fraction": "1/2",
+  "parent": "rhombic cell 12-III",
+  "printed": [
+   19,
+   "3024-2(10)"
+  ],
+  "lean": "goldberg9XII_fillsSpace (P5Ennea.lean)",
+  "siblings": []
+ },
+ "9-XII-0": {
+  "symbol": "9-XII-0",
+  "part": "V",
+  "construction": "1/2 of 12-III-0",
+  "fraction": "1/2",
+  "parent": "12-III-0",
+  "printed": [
+   16,
+   "54-54"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "9-XIX": {
+  "symbol": "9-XIX",
+  "part": "V",
+  "construction": "1/6 truncated octahedron",
+  "fraction": "1/6",
+  "parent": "truncated octahedron",
+  "printed": [
+   20,
+   "3123-1(12)"
+  ],
+  "lean": "goldberg9XIX_fillsSpace (P5XIX.lean)",
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI",
+   "12-VIII"
+  ]
+ },
+ "9-XX": {
+  "symbol": "9-XX",
+  "part": "V",
+  "construction": "1/4 of 16-I",
+  "fraction": "1/4",
+  "parent": "16-I",
+  "printed": [
+   17,
+   "1125-127"
+  ],
+  "lean": "goldberg9XX_fillsSpace (P5Ennea.lean)",
+  "siblings": [
+   "8-XXXII",
+   "8-XXXIII",
+   "8-XXXIV",
+   "9-VI",
+   "9-VIII",
+   "12-IX"
+  ]
+ },
+ "9-XXI": {
+  "symbol": "9-XXI",
+  "part": "V",
+  "construction": "join of two 7-XXVII",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   16,
+   "135-54"
+  ],
+  "lean": "goldberg9XXI_fillsSpace (P5Join.lean)",
+  "siblings": []
+ },
+ "9-XXI-1": {
+  "symbol": "9-XXI-1",
+  "part": "V",
+  "construction": "join of two 7-XXVII-1",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   19,
+   "270-2(10)"
+  ],
+  "lean": "goldberg9XXI1_fillsSpace (P5Join.lean)",
+  "siblings": []
+ },
+ "9-XXII": {
+  "symbol": "9-XXII",
+  "part": "V",
+  "construction": "1/2 of four 7-XXVII",
+  "fraction": "1/2",
+  "parent": "four 7-XXVII",
+  "printed": [
+   17,
+   "153-46"
+  ],
+  "lean": "goldberg9XXII_fillsSpace (P5Join.lean)",
+  "siblings": [
+   "10-XXIII"
+  ]
+ },
+ "9-XXII-1": {
+  "symbol": "9-XXII-1",
+  "part": "V",
+  "construction": "1/2 of four 7-XXVII-1",
+  "fraction": "1/2",
+  "parent": "four 7-XXVII-1",
+  "printed": [
+   19,
+   "270-2(10)"
+  ],
+  "lean": "goldberg9XXII1_fillsSpace (P5Join.lean)",
+  "siblings": []
+ },
+ "9-XXX": {
+  "symbol": "9-XXX",
+  "part": "V",
+  "construction": "1/2 of four 7-XXIX",
+  "fraction": "1/2",
+  "parent": "four 7-XXIX",
+  "printed": [
+   17,
+   "1044-46"
+  ],
+  "lean": "goldberg9XXX_fillsSpace (P5Tri30.lean)",
+  "siblings": []
+ },
+ "9-XVII": {
+  "symbol": "9-XVII",
+  "part": "V",
+  "construction": "join of two 8-XXVII",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   19,
+   "1242-2(10)"
+  ],
+  "lean": "goldberg9XVII_fillsSpace (P5Tri17.lean)",
+  "siblings": []
+ },
+ "9-XVIII": {
+  "symbol": "9-XVIII",
+  "part": "V",
+  "construction": "join of two 8-XXVII-0",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   17,
+   "315-46"
+  ],
+  "lean": "goldberg9XVIII_fillsSpace (P5Tri18.lean)",
+  "siblings": []
+ },
+ "10-II": {
+  "symbol": "10-II",
+  "part": "VI",
+  "construction": "ten-of-diamonds",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   16,
+   "28-404"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "10-XII": {
+  "symbol": "10-XII",
+  "part": "VI",
+  "construction": "1/2 of 12-VI-0 (mirror)",
+  "fraction": "1/2",
+  "parent": "12-VI-0 (mirror)",
+  "printed": [
+   18,
+   "1036-64"
+  ],
+  "lean": null,
+  "siblings": [
+   "10-XIV"
+  ]
+ },
+ "10-XIII": {
+  "symbol": "10-XIII",
+  "part": "VI",
+  "construction": "1/2 pencil cube",
+  "fraction": "1/2",
+  "parent": "pencil cube",
+  "printed": [
+   18,
+   "1036-64"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XII",
+   "8-XXXV",
+   "9-II",
+   "9-II-0"
+  ]
+ },
+ "10-XIV": {
+  "symbol": "10-XIV",
+  "part": "VI",
+  "construction": "1/2 of 12-VI-0",
+  "fraction": "1/2",
+  "parent": "12-VI-0",
+  "printed": [
+   19,
+   "1054-56"
+  ],
+  "lean": null,
+  "siblings": [
+   "10-XII"
+  ]
+ },
+ "10-XV": {
+  "symbol": "10-XV",
+  "part": "VI",
+  "construction": "1/2 double bee-cell",
+  "fraction": "1/2",
+  "parent": "double bee-cell",
+  "printed": [
+   20,
+   "1072-48"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-VIII",
+   "10-XVI",
+   "10-XVII"
+  ]
+ },
+ "10-XVI": {
+  "symbol": "10-XVI",
+  "part": "VI",
+  "construction": "1/2 double bee-cell (mirror)",
+  "fraction": "1/2",
+  "parent": "double bee-cell (mirror)",
+  "printed": [
+   21,
+   "1090-3(10)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-VIII",
+   "10-XV",
+   "10-XVII"
+  ]
+ },
+ "10-XVII": {
+  "symbol": "10-XVII",
+  "part": "VI",
+  "construction": "1/2 double bee-cell",
+  "fraction": "1/2",
+  "parent": "double bee-cell",
+  "printed": [
+   20,
+   "1153-48"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-VIII",
+   "10-XV",
+   "10-XVI"
+  ]
+ },
+ "10-XVIII": {
+  "symbol": "10-XVIII",
+  "part": "VI",
+  "construction": "1/4 truncated octahedron",
+  "fraction": "1/4",
+  "parent": "truncated octahedron",
+  "printed": [
+   24,
+   "1630-(16)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI",
+   "12-VIII"
+  ]
+ },
+ "10-XIX": {
+  "symbol": "10-XIX",
+  "part": "VI",
+  "construction": "1/3 truncated octahedron",
+  "fraction": "1/3",
+  "parent": "truncated octahedron",
+  "printed": [
+   24,
+   "1630-(16)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XXII",
+   "10-XXVI",
+   "12-VIII"
+  ]
+ },
+ "10-XX": {
+  "symbol": "10-XX",
+  "part": "VI",
+  "construction": "1/2 trapezoidal cell 12-V",
+  "fraction": "1/2",
+  "parent": "trapezoidal cell 12-V",
+  "printed": [
+   23,
+   "2260-1(14)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XX",
+   "9-XI-1",
+   "9-XI-2"
+  ]
+ },
+ "10-XXI": {
+  "symbol": "10-XXI",
+  "part": "VI",
+  "construction": "1/2 rectangular cell 12-II",
+  "fraction": "1/2",
+  "parent": "rectangular cell 12-II",
+  "printed": [
+   22,
+   "3052-2(12)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-IX",
+   "9-X",
+   "9-X-1"
+  ]
+ },
+ "10-XXII": {
+  "symbol": "10-XXII",
+  "part": "VI",
+  "construction": "1/2 truncated octahedron",
+  "fraction": "1/2",
+  "parent": "truncated octahedron",
+  "printed": [
+   24,
+   "3250-(16)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXVI",
+   "12-VIII"
+  ]
+ },
+ "10-XXIII": {
+  "symbol": "10-XXIII",
+  "part": "VI",
+  "construction": "1/2 of four 7-XXVII",
+  "fraction": "1/2",
+  "parent": "four 7-XXVII",
+  "printed": [
+   20,
+   "10144-48"
+  ],
+  "lean": null,
+  "siblings": [
+   "9-XXII"
+  ]
+ },
+ "10-XXV": {
+  "symbol": "10-XXV",
+  "part": "VI",
+  "construction": "octagon-ten, 1/2 ten-of-diamonds",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   20,
+   "100054-20(10)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "10-XXVI": {
+  "symbol": "10-XXVI",
+  "part": "VI",
+  "construction": "1/2 truncated octahedron",
+  "fraction": "1/2",
+  "parent": "truncated octahedron",
+  "printed": [
+   24,
+   "104014-(16)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "12-VIII"
+  ]
+ },
+ "6-I": {
+  "symbol": "6-I",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-II-1": {
+  "symbol": "6-II-1",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-II-0": {
+  "symbol": "6-II-0",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-III-1": {
+  "symbol": "6-III-1",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-III-0": {
+  "symbol": "6-III-0",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-IV-1": {
+  "symbol": "6-IV-1",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-IV-0": {
+  "symbol": "6-IV-0",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-V-1": {
+  "symbol": "6-V-1",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-V-0": {
+  "symbol": "6-V-0",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-VI": {
+  "symbol": "6-VI",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-VII": {
+  "symbol": "6-VII",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-VIII": {
+  "symbol": "6-VIII",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-IX": {
+  "symbol": "6-IX",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-X": {
+  "symbol": "6-X",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XI": {
+  "symbol": "6-XI",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XII": {
+  "symbol": "6-XII",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XIII": {
+  "symbol": "6-XIII",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XIV": {
+  "symbol": "6-XIV",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XV": {
+  "symbol": "6-XV",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XVI": {
+  "symbol": "6-XVI",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XVII": {
+  "symbol": "6-XVII",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XVIII": {
+  "symbol": "6-XVIII",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XIX": {
+  "symbol": "6-XIX",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XX": {
+  "symbol": "6-XX",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XX-0": {
+  "symbol": "6-XX-0",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "6-XXI": {
+  "symbol": "6-XXI",
+  "part": "II",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-I": {
+  "symbol": "7-I",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7I_fillsSpace (Hepta7I.lean)",
+  "siblings": []
+ },
+ "7-II": {
+  "symbol": "7-II",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7II_fillsSpace (Hepta7II.lean)",
+  "siblings": []
+ },
+ "7-III": {
+  "symbol": "7-III",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7III_fillsSpace (Hepta7III.lean)",
+  "siblings": []
+ },
+ "7-IV": {
+  "symbol": "7-IV",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7IV_fillsSpace (Hepta7IV.lean)",
+  "siblings": []
+ },
+ "7-V": {
+  "symbol": "7-V",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-VI": {
+  "symbol": "7-VI",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7VI_fillsSpace (Hepta7VI.lean)",
+  "siblings": []
+ },
+ "7-VII": {
+  "symbol": "7-VII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7VII_fillsSpace (Hepta7VII.lean)",
+  "siblings": []
+ },
+ "7-VIII": {
+  "symbol": "7-VIII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7VIII_fillsSpace (Hepta7VIII.lean)",
+  "siblings": []
+ },
+ "7-IX": {
+  "symbol": "7-IX",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7IX_fillsSpace (Hepta7IX.lean)",
+  "siblings": []
+ },
+ "7-I-s": {
+  "symbol": "7-I-s",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-II-s": {
+  "symbol": "7-II-s",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-III-s": {
+  "symbol": "7-III-s",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-IV-s": {
+  "symbol": "7-IV-s",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-IX-s": {
+  "symbol": "7-IX-s",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-II-s-0": {
+  "symbol": "7-II-s-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-III-s-0": {
+  "symbol": "7-III-s-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-IX-s-0": {
+  "symbol": "7-IX-s-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-X": {
+  "symbol": "7-X",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7X_fillsSpace (HeptaHex.lean)",
+  "siblings": []
+ },
+ "7-X-0": {
+  "symbol": "7-X-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7X0_fillsSpace (Hepta7X0.lean)",
+  "siblings": []
+ },
+ "7-XI": {
+  "symbol": "7-XI",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XI_fillsSpace (HeptaHex.lean)",
+  "siblings": []
+ },
+ "7-XII": {
+  "symbol": "7-XII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XII_fillsSpace (HeptaHex.lean)",
+  "siblings": []
+ },
+ "7-XII-0": {
+  "symbol": "7-XII-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-XIII": {
+  "symbol": "7-XIII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-XIII-0": {
+  "symbol": "7-XIII-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-XIV": {
+  "symbol": "7-XIV",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XIV_fillsSpace (Hepta7XIV.lean)",
+  "siblings": []
+ },
+ "7-XIV-0": {
+  "symbol": "7-XIV-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XIV0_fillsSpace (Hepta7XIV0.lean)",
+  "siblings": []
+ },
+ "7-XV": {
+  "symbol": "7-XV",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XV_fillsSpace (Hepta7XV.lean)",
+  "siblings": []
+ },
+ "7-XV-0": {
+  "symbol": "7-XV-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-XVI": {
+  "symbol": "7-XVI",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XVI_fillsSpace (Hepta7XVI.lean)",
+  "siblings": []
+ },
+ "7-XVII": {
+  "symbol": "7-XVII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XVII_fillsSpace (Hepta7XVI.lean)",
+  "siblings": []
+ },
+ "7-XVIII": {
+  "symbol": "7-XVIII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XVIII_fillsSpace (Hepta7XVIIIQ.lean)",
+  "siblings": []
+ },
+ "7-XVIII-0": {
+  "symbol": "7-XVIII-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XVIII0_fillsSpace (Hepta7XVIIIQ.lean)",
+  "siblings": []
+ },
+ "7-XIX": {
+  "symbol": "7-XIX",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XIX_fillsSpace (Hepta7XIX.lean)",
+  "siblings": []
+ },
+ "7-XX": {
+  "symbol": "7-XX",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XX_fillsSpace (HeptaCell.lean)",
+  "siblings": []
+ },
+ "7-XX-0": {
+  "symbol": "7-XX-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": null,
+  "siblings": []
+ },
+ "7-XXI": {
+  "symbol": "7-XXI",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXI_fillsSpace (Hepta7XXI.lean)",
+  "siblings": []
+ },
+ "7-XXII": {
+  "symbol": "7-XXII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXII_fillsSpace (Hepta7XXII.lean)",
+  "siblings": []
+ },
+ "7-XXII-0": {
+  "symbol": "7-XXII-0",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXII0_fillsSpace (Hepta7XXI.lean)",
+  "siblings": []
+ },
+ "7-XXIII": {
+  "symbol": "7-XXIII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXIII_fillsSpace (Hepta7XXIII.lean)",
+  "siblings": []
+ },
+ "7-XXIV": {
+  "symbol": "7-XXIV",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXIV_fillsSpace (Hepta7XXIII.lean)",
+  "siblings": []
+ },
+ "7-XXV": {
+  "symbol": "7-XXV",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXV_fillsSpace (Hepta7XIV0.lean)",
+  "siblings": []
+ },
+ "7-XXVI": {
+  "symbol": "7-XXVI",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXVI_fillsSpace (Hepta7XIV.lean)",
+  "siblings": []
+ },
+ "7-XXVII": {
+  "symbol": "7-XXVII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXVII_fillsSpace (Hepta7XXVII.lean)",
+  "siblings": []
+ },
+ "7-XXVII-1": {
+  "symbol": "7-XXVII-1",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXVII1_fillsSpace (Hepta7XXVII.lean)",
+  "siblings": []
+ },
+ "7-XXVIII": {
+  "symbol": "7-XXVIII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXVIII_fillsSpace (Hepta7XXVIII.lean)",
+  "siblings": []
+ },
+ "7-XXVIII-1": {
+  "symbol": "7-XXVIII-1",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXVIII1_fillsSpace (Hepta7XXVIII.lean)",
+  "siblings": []
+ },
+ "7-XXIX": {
+  "symbol": "7-XXIX",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXIX_fillsSpace (Hepta7XXIX.lean)",
+  "siblings": []
+ },
+ "7-XXIX-1": {
+  "symbol": "7-XXIX-1",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXIX1_fillsSpace (Hepta7XXIX.lean)",
+  "siblings": []
+ },
+ "7-XXX": {
+  "symbol": "7-XXX",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXX_fillsSpace (Hepta7XXX.lean)",
+  "siblings": []
+ },
+ "7-XXXI": {
+  "symbol": "7-XXXI",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXXI_fillsSpace (Hepta7XXX.lean)",
+  "siblings": []
+ },
+ "7-XXXII": {
+  "symbol": "7-XXXII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXXII_fillsSpace (Hepta7XXXII.lean)",
+  "siblings": []
+ },
+ "7-XXXIII": {
+  "symbol": "7-XXXIII",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXXIII_fillsSpace (Hepta7XXXII.lean)",
+  "siblings": []
+ },
+ "7-XXXIV": {
+  "symbol": "7-XXXIV",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXXIV_fillsSpace (Hepta7XXXIV.lean)",
+  "siblings": []
+ },
+ "7-XXXIV-1": {
+  "symbol": "7-XXXIV-1",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXXIV1_fillsSpace (Hepta7XXXIV.lean)",
+  "siblings": []
+ },
+ "7-XXXIV-2": {
+  "symbol": "7-XXXIV-2",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXXIV2_fillsSpace (Hepta7XXXIV.lean)",
+  "siblings": []
+ },
+ "7-XXXV": {
+  "symbol": "7-XXXV",
+  "part": "III",
+  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "fraction": null,
+  "parent": null,
+  "printed": null,
+  "lean": "goldberg7XXXV_fillsSpace (Hepta7XXXII.lean)",
+  "siblings": []
+ },
+ "12-I": {
+  "symbol": "12-I",
+  "part": "VII",
+  "construction": "right prism? (row 10,0 corrected; construction from Goldberg 1982 Fig. 6)",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   20,
+   "48-28"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-II": {
+  "symbol": "12-II",
+  "part": "VII",
+  "construction": "rectangular honeycomb cell",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   28,
+   "4080-2(16)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-II-0": {
+  "symbol": "12-II-0",
+  "part": "VII",
+  "construction": "rectangular honeycomb cell, reduced",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   24,
+   "(12)0-68"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-III": {
+  "symbol": "12-III",
+  "part": "VII",
+  "construction": "rhombic honeycomb cell",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   28,
+   "4080-2(16)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-III-0": {
+  "symbol": "12-III-0",
+  "part": "VII",
+  "construction": "rhombic honeycomb cell, reduced",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   24,
+   "(12)0-68"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-IV": {
+  "symbol": "12-IV",
+  "part": "VII",
+  "construction": "honeycomb cell (Fig. 6)",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   24,
+   "(12)0-68"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-V": {
+  "symbol": "12-V",
+  "part": "VII",
+  "construction": "trapezoidal honeycomb cell",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   28,
+   "4080-2(16)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-V-0": {
+  "symbol": "12-V-0",
+  "part": "VII",
+  "construction": "trapezoidal honeycomb cell, reduced",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   24,
+   "(12)0-68"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-VI": {
+  "symbol": "12-VI",
+  "part": "VII",
+  "construction": "double bee-cell (bee-cell hexagonal prism capped both ends)",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   24,
+   "(12)0-68"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-VI-0": {
+  "symbol": "12-VI-0",
+  "part": "VII",
+  "construction": "reduced double bee-cell (trapezo-rhombic dodecahedron)",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   21,
+   "66-92"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-VII": {
+  "symbol": "12-VII",
+  "part": "VII",
+  "construction": "symmetrical parallelogram honeycomb cell",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   28,
+   "4080-2(16)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-VII-0": {
+  "symbol": "12-VII-0",
+  "part": "VII",
+  "construction": "reduced symmetrical parallelogram honeycomb cell",
+  "fraction": null,
+  "parent": null,
+  "printed": [
+   24,
+   "(12)0-2(12)"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-VIII": {
+  "symbol": "12-VIII",
+  "part": "VII",
+  "construction": "1/2 truncated octahedron",
+  "fraction": "1/2",
+  "parent": "truncated octahedron",
+  "printed": [
+   30,
+   "104151-(20)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI"
+  ]
+ },
+ "12-IX": {
+  "symbol": "12-IX",
+  "part": "VII",
+  "construction": "1/3 16-I",
+  "fraction": "1/3",
+  "parent": "16-I",
+  "printed": [
+   25,
+   "3135-5(10)"
+  ],
+  "lean": null,
+  "siblings": [
+   "8-XXXII",
+   "8-XXXIII",
+   "8-XXXIV",
+   "9-VI",
+   "9-VIII",
+   "9-XX"
+  ]
+ },
+ "12-X": {
+  "symbol": "12-X",
+  "part": "VII",
+  "construction": "four 7-XXIX-1 (modified Type 3 hexagonal prism)",
+  "fraction": "4x",
+  "parent": "7-XXIX-1 (modified Type 3 hexagonal prism)",
+  "printed": [
+   24,
+   "(12)0-68"
+  ],
+  "lean": null,
+  "siblings": []
+ },
+ "12-X-0": {
+  "symbol": "12-X-0",
+  "part": "VII",
+  "construction": "four 7-XXIX (reduced modified Type 3 hexagonal prism)",
+  "fraction": "4x",
+  "parent": "7-XXIX (reduced modified Type 3 hexagonal prism)",
+  "printed": [
+   21,
+   "66-92"
+  ],
+  "lean": null,
+  "siblings": []
+ }
+}

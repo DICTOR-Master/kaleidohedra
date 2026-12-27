@@ -1,0 +1,714 @@
+{
+"8-I": [
+"IV",
+"right prism, hexagon type 1"
+],
+"8-II": [
+"IV",
+"right prism, hexagon type 2"
+],
+"8-III": [
+"IV",
+"right prism, hexagon type 3"
+],
+"8-I-s": [
+"IV",
+"truncated hexagonal prism"
+],
+"8-I-s-0": [
+"IV",
+"8-I-s, shortest edge zero"
+],
+"8-II-s": [
+"IV",
+"1/2 symmetric 8-II"
+],
+"8-II-s-0": [
+"IV",
+"8-II-s, shortest edge zero"
+],
+"8-III-s": [
+"IV",
+"1/2 symmetric 8-III"
+],
+"8-III-s-0": [
+"IV",
+"8-III-s, shortest edge zero"
+],
+"8-I-1": [
+"IV",
+"1/6 of the sliced column"
+],
+"8-I-2": [
+"IV",
+"1/3 of the sliced column"
+],
+"8-I-1-0": [
+"IV",
+"8-I-1, shortest edge zero"
+],
+"8-IV": [
+"IV",
+"1/2 symmetric hexagonal prism"
+],
+"8-V": [
+"IV",
+"stretched square bipyramid"
+],
+"8-VI": [
+"IV",
+"gabled rhombohedron"
+],
+"8-VI-0": [
+"IV",
+"fused triangular prisms"
+],
+"8-VII-1": [
+"IV",
+"1/2 capped cube (7-cube star)"
+],
+"8-VII-2": [
+"IV",
+"1/2 capped cube (13-cube star)"
+],
+"8-VII-3": [
+"IV",
+"1/2 capped cube (half-cube star)"
+],
+"8-VIII": [
+"IV",
+"1/2 double bee-cell"
+],
+"8-IX": [
+"IV",
+"1/2 rectangular cell 12-II"
+],
+"8-X": [
+"IV",
+"1/4 ten-of-diamonds"
+],
+"8-XI": [
+"IV",
+"1/4 ten-of-diamonds"
+],
+"8-XII": [
+"IV",
+"1/4 pencil cube"
+],
+"8-XIII": [
+"IV",
+"1/4 rhombic dodecahedron"
+],
+"8-XIV": [
+"IV",
+"1/3 triangular-prism cell 13-III"
+],
+"8-XV": [
+"IV",
+"1/4 square honeycomb cell"
+],
+"8-XVI": [
+"IV",
+"1/4 square honeycomb cell"
+],
+"8-XVII": [
+"IV",
+"1/4 square honeycomb cell"
+],
+"8-XVIII": [
+"IV",
+"1/6 truncated octahedron"
+],
+"8-XIX": [
+"IV",
+"1/6 truncated octahedron"
+],
+"8-XXXI": [
+"IV",
+"1/6 truncated octahedron"
+],
+"8-XX": [
+"IV",
+"1/2 trapezoidal cell 12-V"
+],
+"8-XXI": [
+"IV",
+"join of two 7-XXVII"
+],
+"8-XXII": [
+"IV",
+"join of two 7-XXVIII"
+],
+"8-XXIII": [
+"IV",
+"join of two 7-XXIX"
+],
+"8-XXI-1": [
+"IV",
+"join of two 7-XXVII + prism"
+],
+"8-XXII-1": [
+"IV",
+"join of two 7-XXVIII + prism"
+],
+"8-XXIII-1": [
+"IV",
+"join of two 7-XXIX + prism"
+],
+"8-XXIV": [
+"IV",
+"1/8 square prism (sliced 7-XXVII)"
+],
+"8-XXV": [
+"IV",
+"1/12 hexagonal prism (sliced 7-XXVIII)"
+],
+"8-XXVI": [
+"IV",
+"1/6 triangular prism (sliced 7-XXIX)"
+],
+"8-XXVII": [
+"IV",
+"1/6 truncated octahedron"
+],
+"8-XXVII-0": [
+"IV",
+"8-XXVII, bottom prism removed"
+],
+"8-XXVIII": [
+"IV",
+"1/2 symmetric pentagonal prism"
+],
+"8-XXIX": [
+"IV",
+"1/2 of 8-V"
+],
+"8-XXXII": [
+"IV",
+"1/12 of 16-I"
+],
+"8-XXXIII": [
+"IV",
+"1/4 of 16-I"
+],
+"8-XXXIV": [
+"IV",
+"1/4 of 16-I"
+],
+"8-XXXV": [
+"IV",
+"1/2 pencil cube"
+],
+"8-XXX": [
+"IV",
+"1/4 hexagonal prism (column)"
+],
+"9-I-1": [
+"V",
+"1/6 seven-cube star"
+],
+"9-I-2": [
+"V",
+"1/6 thirteen-cube star"
+],
+"9-I-3": [
+"V",
+"1/6 four-cube star"
+],
+"9-II": [
+"V",
+"1/2 pencil cube"
+],
+"9-II-0": [
+"V",
+"1/2 pencil cube"
+],
+"9-III": [
+"V",
+"1/2 hexagonal prism"
+],
+"9-IV": [
+"V",
+"1/4 truncated octahedron"
+],
+"9-V": [
+"V",
+"1/4 truncated octahedron"
+],
+"9-VI": [
+"V",
+"1/4 of 16-I"
+],
+"9-VII": [
+"V",
+"1/2 ten-of-diamonds"
+],
+"9-VIII": [
+"V",
+"1/3 of 16-I"
+],
+"9-IX": [
+"V",
+"1/3 of 13-III"
+],
+"9-IX-0": [
+"V",
+"1/3 of 13-III-0"
+],
+"9-X": [
+"V",
+"1/2 rectangular cell 12-II"
+],
+"9-X-1": [
+"V",
+"1/2 rectangular cell 12-II"
+],
+"9-X-2": [
+"V",
+"1/2 of 12-II-0"
+],
+"9-XI-0": [
+"V",
+"1/2 of 12-V-0"
+],
+"9-XI-1": [
+"V",
+"1/2 trapezoidal cell 12-V"
+],
+"9-XI-2": [
+"V",
+"1/2 trapezoidal cell 12-V"
+],
+"9-XII": [
+"V",
+"1/2 rhombic cell 12-III"
+],
+"9-XII-0": [
+"V",
+"1/2 of 12-III-0"
+],
+"9-XIX": [
+"V",
+"1/6 truncated octahedron"
+],
+"9-XX": [
+"V",
+"1/4 of 16-I"
+],
+"9-XXI": [
+"V",
+"join of two 7-XXVII"
+],
+"9-XXI-1": [
+"V",
+"join of two 7-XXVII-1"
+],
+"9-XXII": [
+"V",
+"1/2 of four 7-XXVII"
+],
+"9-XXII-1": [
+"V",
+"1/2 of four 7-XXVII-1"
+],
+"9-XXX": [
+"V",
+"1/2 of four 7-XXIX"
+],
+"9-XVII": [
+"V",
+"join of two 8-XXVII"
+],
+"9-XVIII": [
+"V",
+"join of two 8-XXVII-0"
+],
+"10-II": [
+"VI",
+"ten-of-diamonds"
+],
+"10-XII": [
+"VI",
+"1/2 of 12-VI-0 (mirror)"
+],
+"10-XIII": [
+"VI",
+"1/2 pencil cube"
+],
+"10-XIV": [
+"VI",
+"1/2 of 12-VI-0"
+],
+"10-XV": [
+"VI",
+"1/2 double bee-cell"
+],
+"10-XVI": [
+"VI",
+"1/2 double bee-cell (mirror)"
+],
+"10-XVII": [
+"VI",
+"1/2 double bee-cell"
+],
+"10-XVIII": [
+"VI",
+"1/4 truncated octahedron"
+],
+"10-XIX": [
+"VI",
+"1/3 truncated octahedron"
+],
+"10-XX": [
+"VI",
+"1/2 trapezoidal cell 12-V"
+],
+"10-XXI": [
+"VI",
+"1/2 rectangular cell 12-II"
+],
+"10-XXII": [
+"VI",
+"1/2 truncated octahedron"
+],
+"10-XXIII": [
+"VI",
+"1/2 of four 7-XXVII"
+],
+"10-XXV": [
+"VI",
+"octagon-ten, 1/2 ten-of-diamonds"
+],
+"10-XXVI": [
+"VI",
+"1/2 truncated octahedron"
+],
+"6-I": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-II-1": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-II-0": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-III-1": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-III-0": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-IV-1": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-IV-0": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-V-1": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-V-0": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-VI": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-VII": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-VIII": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-IX": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-X": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XI": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XII": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XIII": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XIV": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XV": [
+"II",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"6-XVI": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XVII": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XVIII": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XIX": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XX": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XX-0": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"6-XXI": [
+"II",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-I": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-II": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-III": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-IV": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-V": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-VI": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-VII": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-VIII": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-IX": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-I-s": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-II-s": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-III-s": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-IV-s": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-IX-s": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-II-s-0": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-III-s-0": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-IX-s-0": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-X": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-X-0": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XI": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XII": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XII-0": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XIII": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-XIII-0": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-XIV": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XIV-0": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XV": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XV-0": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XVI": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XVII": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XVIII": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XVIII-0": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XIX": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XX": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XX-0": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXI": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXII": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXII-0": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXIII": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXIV": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXV": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXVI": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXVII": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXVII-1": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXVIII": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-XXVIII-1": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-XXIX": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-XXIX-1": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-XXX": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-XXXI": [
+"III",
+"{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica"
+],
+"7-XXXII": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXXIII": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXXIV": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXXIV-1": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXXIV-2": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+],
+"7-XXXV": [
+"III",
+"{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d"
+]
+}
