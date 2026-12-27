@@ -124,3 +124,9 @@ Check (1), first pass (28 Dec, string search of the 29 formulas in the Parts III
 met in those studies' own searches; 8 appear nowhere before: 10020315-1(18) (12-faced, half of 12-II by (3,-3,-2)),
 2161-2(12), 3151-1(14) (halves of 12-II), 2341-1(14) (half of 12-V), 1531-1(14) (third of the truncated octahedron),
 145-145, 325-56 (thirds of 16-I), 424-48 (quarter of 16-I). These eight go first to exact rebuild and drawing.
+
+DICTO's observation (28 Dec 2026): one reason Goldberg did not apply heptahedra (divisions) to the non-space-filling Platonic
+solids was his general disinterest in them. Evidence beside it: within the space-filler series a non-filler has no place in a
+census of convex space-fillers by face count, and he admits one only after turning it into a filler (the equilateral octahedron
+regrouped from cubes; the tetrahedron rebuilt into 16-I). Outside the series he worked on the icosahedron's family (Goldberg 1937,
+the Goldberg polyhedra). Wording for any paper: "the non-fillers had no place in his census", not a claim about his motives.
