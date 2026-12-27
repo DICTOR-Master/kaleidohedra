@@ -67,6 +67,7 @@ import { FAM_HEPTA_ADDITION_IDS } from '../krp-core/src/polyhedra/family-hepta.j
 import { heptaSliderPreviewEdges } from './hepta-slider-geometry.js';
 import { heptaStarsPreviewEdges } from './hepta-stars-geometry.js';
 import { heptaConesPreviewEdges } from './hepta-cones-geometry.js';
+import { heptaNetworksPreviewEdges } from './hepta-networks-geometry.js';
 import { pentaGpPreviewEdges } from './penta-gp-geometry.js';
 // + the DICTO Heptahedra recipes (DICTO 2026-12-02) and the Penta-die's programmed builds (DICTO 2026-12-05), each listed in its own family
 const KITS13 = { ...KITS13_BASE, ...HEPTA_KITS, ...PENTA_DIE_KITS, ...ARCH_TI_KITS, ...CAT_PH_KITS, ...FULL_HEPTA_KITS };
@@ -995,7 +996,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
   // in the app the action belongs to (Polyhedraverse's shapes; DICTO's lattices by the door; worlds Kaleidohedra's).
   const go = (action, app = null, label = null) => {
     lastLabel = label; // the title when the lists don't name it
-    choose('3D', action, app ?? (/^tool:(poly(Shape|Kit):|hexoctKit|heptaSliderWorld|heptaStarsWorld|heptaConesWorld|pentaGpWorld)/.test(action) ? 'polyhedraverse' : action.startsWith('tool:pieceType:') ? dictoOpen(action) : 'kaleidohedra'));
+    choose('3D', action, app ?? (/^tool:(poly(Shape|Kit):|hexoctKit|heptaSliderWorld|heptaStarsWorld|heptaConesWorld|heptaNetworksWorld|pentaGpWorld)/.test(action) ? 'polyhedraverse' : action.startsWith('tool:pieceType:') ? dictoOpen(action) : 'kaleidohedra'));
   };
 
   // ---- DICTO: the dimensions, one open in place ----
@@ -1208,7 +1209,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
       return itemHtml({ key: s.id, label: s.name, pieces, pic: previewSlot(pieces[0].preview) });
     }
     if (s.action) {   // a world of its own app (the Heptahedron Slider, the Stars), its card's preview
-      const label = t(s.label, L), preview = { heptaSlider: heptaSliderPreviewEdges, heptaStars: heptaStarsPreviewEdges, heptaCones: heptaConesPreviewEdges }[s.id] ?? null;
+      const label = t(s.label, L), preview = { heptaSlider: heptaSliderPreviewEdges, heptaStars: heptaStarsPreviewEdges, heptaCones: heptaConesPreviewEdges, heptaNetworks: heptaNetworksPreviewEdges }[s.id] ?? null;
       const piece = { label, action: s.action, app: s.app, preview };
       return itemHtml({ key: s.id, label, sub: t(s.sub, L), pieces: [piece], pic: pictureOf(s.id, piece) });
     }
@@ -1486,6 +1487,12 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
           ${previewSlot(heptaConesPreviewEdges)}
           <span class="dim-wizard-row-text"><span class="dim-wizard-label">${t('heptaCones.title', L)}</span><span class="dim-wizard-desc">${t('heptaCones.desc', L)}</span></span>
         </button>`;
+    // Heptahedra Networks (DICTO 2026-12-15): paper #136 theorem by theorem, first Theorem 5 "Six dimensions"; fourth, after the Cones (world-hepta-networks.js).
+    const heptaNetworksCard = () => `
+        <button type="button" class="dim-wizard-card-btn dim-wizard-piece dicto-gold" data-hepta-networks>
+          ${previewSlot(heptaNetworksPreviewEdges)}
+          <span class="dim-wizard-row-text"><span class="dim-wizard-label">${t('heptaNetworks.title', L)}</span><span class="dim-wizard-desc">${t('heptaNetworks.desc', L)}</span></span>
+        </button>`;
     // Penta-die ↔ Goldberg GP(2,1) (DICTO 2026-12-05, study; title a placeholder): first in the Penta-die family's section, beside the recipes (world-penta-gp.js).
     const pentaGpCard = () => `
         <button type="button" class="dim-wizard-card-btn dim-wizard-piece dicto-gold" data-penta-gp>
@@ -1495,7 +1502,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     const kits = key === DICTO_POLY.key && !picker ? [['cleo', 'wiz.poly.kitsCleo'], ['sets', 'wiz.poly.kitsSets'], ['stars', 'wiz.poly.kitsStars'], ['13', 'wiz.poly.kits'], ['octet', 'wiz.poly.kitsOctet']].map(([g, title]) => `<div class="poly-section" data-section="kits-${g}"><div class="poly-section-title">${t(title, L)}</div>
           <div class="dim-wizard-grid dicto-block" style="${style}">${kitCards(g)}</div></div>`).join('')
       : key === 'DICTO_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-hepta"><div class="poly-section-title">${t('wiz.poly.kitsHepta', L)}</div>
-          <div class="dim-wizard-grid dicto-block" style="${style}">${heptaSliderCard()}${heptaStarsCard()}${heptaConesCard()}${kitCards('hepta')}</div></div>`
+          <div class="dim-wizard-grid dicto-block" style="${style}">${heptaSliderCard()}${heptaStarsCard()}${heptaConesCard()}${heptaNetworksCard()}${kitCards('hepta')}</div></div>`
       : key === 'PENTA_DIE_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-penta-die"><div class="poly-section-title">${t('wiz.poly.kitsPentaDie', L)}</div>
           <div class="dim-wizard-grid dicto-block" style="${style}">${pentaGpCard()}${kitCards('pentaDie')}</div></div>`
       : key === 'ARCHIMEDEAN_HEPTAHEDRA' && !picker ? `<div class="poly-section" data-section="kits-arch-hepta"><div class="poly-section-title">${t('wiz.poly.kitsArchHepta', L)}</div>
@@ -1513,6 +1520,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
     bodyEl.querySelector('[data-hepta-stars]')?.addEventListener('click', () => { lastLabel = t('heptaStars.title', L); choose('3D', 'tool:heptaStarsWorld', 'polyhedraverse'); });
     bodyEl.querySelector('[data-penta-gp]')?.addEventListener('click', () => { lastLabel = t('pentaGp.title', L); choose('3D', 'tool:pentaGpWorld', 'polyhedraverse'); });
     bodyEl.querySelector('[data-hepta-cones]')?.addEventListener('click', () => { lastLabel = t('heptaCones.title', L); choose('3D', 'tool:heptaConesWorld', 'polyhedraverse'); });
+    bodyEl.querySelector('[data-hepta-networks]')?.addEventListener('click', () => { lastLabel = t('heptaNetworks.title', L); choose('3D', 'tool:heptaNetworksWorld', 'polyhedraverse'); });
     mountPreviews();
     bodyEl.querySelector('.dim-wizard-back').addEventListener('click', () => { if (picker) { showShapePicker(); return; } openDim = '3D'; showDimensions(`[data-family="${key}"]`); });
     bodyEl.querySelectorAll('[data-action]').forEach((el) => el.addEventListener('click', () => {

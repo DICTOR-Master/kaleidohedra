@@ -71,6 +71,7 @@ export const TOOLS_SHELF = [
   { id: 'heptaSlider', action: 'tool:heptaSliderWorld', app: 'polyhedraverse', label: 'heptaSlider.title', sub: 'heptaSlider.desc' },
   { id: 'heptaStars', action: 'tool:heptaStarsWorld', app: 'polyhedraverse', label: 'heptaStars.title', sub: 'heptaStars.desc' },
   { id: 'heptaCones', action: 'tool:heptaConesWorld', app: 'polyhedraverse', label: 'heptaCones.title', sub: 'heptaCones.desc' },
+  { id: 'heptaNetworks', action: 'tool:heptaNetworksWorld', app: 'polyhedraverse', label: 'heptaNetworks.title', sub: 'heptaNetworks.desc' },
   { id: 'studies', world: 'studies' },
   { id: 'targets', world: 'targets' },
   { id: 'shells', world: 'shells' },
