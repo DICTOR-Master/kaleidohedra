@@ -66,6 +66,7 @@ export const TOOLS_SHELF = [
     { label: 'wiz.books.hsPentaGp', href: '/hollow-straw/?d=pentadie-gp21' },
     { label: 'wiz.books.hsPentaGpR', href: '/hollow-straw/?d=gp21-pentadie' },
   ] },
+  { id: 'vacuus', href: '/vacuus-resonus/', label: 'wiz.books.vacuus', sub: 'wiz.books.vacuusSub', glyph: '◌' },   // Vacuus and Resonus, DICTO's original work (2026-11-25)
   { id: 'amber', href: '/amber/', label: 'wiz.books.amber', sub: 'wiz.books.amberSub', glyph: '⬢', thumb: 'amber' },
   { id: 'aequi', href: '/aequi/', label: 'wiz.books.aequi', sub: 'wiz.books.aequiSub', glyph: '⚀', thumb: 'aequi' },
   { id: 'heptaSlider', action: 'tool:heptaSliderWorld', app: 'polyhedraverse', label: 'heptaSlider.title', sub: 'heptaSlider.desc' },
