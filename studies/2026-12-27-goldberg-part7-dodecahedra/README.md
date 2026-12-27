@@ -163,3 +163,12 @@ height 0.22-0.40, also with a free vertical scale; rms 10.6 px at c = 1/4, 12.1 
 is our third (same corners, same top view), but his front view's heights do not fit an exact 16-I third to drawing accuracy.
 FINAL FAIL kept for the drawing match; the identification of the drawn corners with ours is recorded as an observation.
 Next: re-read the front corners at 600 dpi from the source scan before any further statement.
+
+Step 11 (28 Dec; scripts/p7_fig6_fit.py, job p7fig6, FINAL FAIL kept): Fig. 6 (page 84 at 300 dpi), shared three-view fitter,
+exact cells of p7_honeycomb.py, control = rhombic dodecahedron (12-IV panel: pencil cube). MATCH: 12-II 1.90 px (control 7.40;
+rectangle 1 : 0.526, half-height 0.247, rises 0.387 and 0.477: unequal caps, as Goldberg allows), 12-II-0 1.60 px (control 6.63;
+1 : 0.521, rises 0.454 and 0.304). Overlays figures/p7-fig6-12II-fit.png, p7-fig6-12II0-fit.png. No match: 12-I 5.76 px (the model
+let the pyramid height run free; Goldberg's text fixes it at half the cube side, his family being compression along x = y = z),
+12-III 6.28, 12-III-0 6.65 (top views fit; the front views are also turned about their vertical axis), 12-IV 7.16 (drawn down a
+3-fold axis and stretched along it, Goldberg's own family; the model stretched along a 4-fold axis). Fit 2 (job p7fig6b) corrects
+the three models/views.
