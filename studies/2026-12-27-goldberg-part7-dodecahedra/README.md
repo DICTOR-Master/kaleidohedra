@@ -106,3 +106,12 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   triangle on top; Fig. 9 also has a third view to the right (cut off in our crop). So either the top view's orientation is not
   the one the outline fit chose, or the drawn solid is not our third. Open, nothing claimed; next: crop the whole figure (three
   views) and fit all three with the view free, before any statement about 12-IX's drawing.
+- 12-IX, the whole of Fig. 9 (figures/goldberg-fig9-12IX-full.png: top, front and side views; the side view shows the third and,
+  dashed, the rest of 16-I's outline). Observations (corners read by eye, +-5 px, to be measured properly): the top outline is
+  close to 3-fold symmetric about the third's apex A (a 120-degree turn about A moves the corners 5-15 px), so the top view looks
+  roughly along a 3-fold axis, as our outline fit found; the axis is vertical in the front and side views (front apex straight
+  below A; the side view has a full-height vertical edge). But the drawn third's sector at A spans 30.4 to 128.5 degrees (98
+  degrees), not 120: under a projection along the cutting axis the third must fill a full 120-degree sector of the outline (to
+  149.9 degrees, an outline corner). So the drawing does not show a third cut about the viewing axis, and our wedges about other
+  3-fold axes do not fit either. 12-IX's drawing stays UNMATCHED; candidates to test next: a third cut about the viewing axis
+  with Goldberg's lines read as faces, and a drafting slip in the left boundary.
