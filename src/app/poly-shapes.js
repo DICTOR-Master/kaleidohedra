@@ -22,4 +22,5 @@ export const polyShapeName = (id, L = getSettings().language) => (polytope4D(id)
   : getAnySpec(id)?.pentaHepta ? t(`pentaHepta.name.${getAnySpec(id).pentaHepta.key}`, L)
   : getAnySpec(id)?.archHepta ? t(`archHepta.name.${getAnySpec(id).archHepta.key}`, L)
   : getAnySpec(id)?.catHepta ? t(`catHepta.name.${getAnySpec(id).catHepta.key}`, L)
+  : getAnySpec(id)?.famHepta && t(`famHepta.name.${id}`, L) !== `famHepta.name.${id}` ? t(`famHepta.name.${id}`, L)   // a family piece with a name of its own (DICTO 28 Dec: "RT heptahedron")
   : getAnySpec(id)?.fullHepta ? t(`fullHepta.name.${getAnySpec(id).fullHepta.cage}.${getAnySpec(id).fullHepta.key}`, L) : getAnySpec(id)?.name ?? id);
