@@ -18,6 +18,11 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   joining midpoints of opposite sides; lateral edges zero): cap faces planar exactly when the centre height is twice the
   midpoint height; four parallelograms tested, each 12 quadrilaterals, 24 edges, vertices 6, 8. Every member is an affine
   image of the rhombic dodecahedron (parallelogram = affine image of a square). Correct row: vertices 6, 8.
-  Metric fit of the build to the Fig. 7 drawing: still to do (structure only so far).
+  Metric fit to Fig. 7 (p7_vii0_fit.py, FINAL ok, 27 Dec): the top view is orthographic (parallelogram sides 232 and 143 px,
+  depth 127, shear 66, so about 62 degrees); the side view is orthographic along the horizontal sides and shows exactly the
+  predicted hexagon with vertical sides 2h (drawn 71 px) and height 4h (140 px), so h = 35 px; its width 121 px against the
+  top view's depth 127 (5%). The pictorial view is a parallel projection of that same member with hidden lines removed: mean
+  edge distance 2.7 px over a 320 px drawing (control, the top view: 0.64 px); freeing shear and height leaves them at 66, 35.
+  Overlay figures/p7-12VII0-pictorial-fit.png. 12-VII-0 as drawn: a : d : s : h = 232 : 127 : 66 : 35.
 - 12-VI (trapezo-rhombic dodecahedron) and 12-VI-0 (reduced) built exactly from the text (p7_vi.py, FINAL ok; RD control):
   rows as printed (24 edges, 6, 8; 21 edges, 9, 2). Drawing fit still to do.
