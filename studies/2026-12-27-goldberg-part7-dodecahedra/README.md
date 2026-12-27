@@ -155,3 +155,15 @@ match closely; the misfit is inside: our third has edges the drawing does not (a
 view, two diagonals in the top view) and lacks some it has. So the outline of Goldberg's 12-IX is our third of 16-I with cap
 1/4, but the dividing planes are placed differently from ours. Next: fit the dividing-plane angle with the inner edges
 weighted, and test the other position of the 120-degree planes (through the nine-faced part's edges vs. between them).
+
+Step 10 (28 Dec; scripts/p7_ix_fit4.py, p7ix_corners.py, p7ix_cornerfit2.py, p7ix_cornerfit3.py): corner by corner.
+Goldberg's corners were read from all three views of Fig. 9 (+-5 px) and matched across views (top x = front x, side position
+= top y, front height = side height): 13 corners, consistent in all three views. They are the corners of our third, one for
+one: the top view fits within 7 px at every corner. Findings: (a) the side view draws the vertical edge along the cutting axis
+(apex to the hexagon's centre), the front view omits it (a drafting omission: an edge of the solid, neither drawn nor dashed);
+(b) drawing only visible edges in the top view changes the area fit by 0.02 px (hidden edges were not the misfit); (c) in the
+front view the heights miss by up to 20-25 px at one corner (the lower end of the vertical edge on the right) for every cap
+height 0.22-0.40, also with a free vertical scale; rms 10.6 px at c = 1/4, 12.1 px at c = 1/3. So: the solid Goldberg drew
+is our third (same corners, same top view), but his front view's heights do not fit an exact 16-I third to drawing accuracy.
+FINAL FAIL kept for the drawing match; the identification of the drawn corners with ours is recorded as an observation.
+Next: re-read the front corners at 600 dpi from the source scan before any further statement.
