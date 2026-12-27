@@ -84,3 +84,12 @@ prism, 21 truncated octahedron, 12 diamond cell 16-I, 7 Koch's cubic-orbit Voron
 50, of which 24 are pentagon prisms (one question: which plane-filling pentagons group into a centrally symmetric hexagon), 7 the
 ten-of-diamonds family, 6 the type-1 and type-2 hexagon prisms, 3 the double rhombic dodecahedron, then single items. Not traced:
 12-I, 12-IV (constructions to read from Fig. 6). Still no chain ends at the elongated dodecahedron.
+
+## Does Goldberg ever divide a solid that does not fill space? (DICTO 28 Dec)
+Searched: the five source texts on file (1976, 1979, 1981 dodecahedra, 1981 octahedra, 1982 enneahedra) and every caption of
+Parts I-III. No division of a non-filling Platonic, Archimedean or Catalan solid. Non-fillers appear twice, and both times he goes
+back to a filler instead: (1) 1981 octahedra s.3: "The regular octahedron is not a space-filler" (Minkowski's 18/19); his
+equilateral octahedron is two pyramids of the exploded cube tiling, i.e. a regrouping of the cube (root: parallelepiped), then
+stretched along x = y = z. (2) The regular tetrahedron is not cut but REBUILT: corners of 1/3 edge removed and replaced by caps of
+1/4 height give 16-I (diamond cell), which he then divides. The only Catalan solid he cuts is the rhombic dodecahedron, a filler.
+Consistent with DICTO's principle that every parent is a perfect space-filler.
