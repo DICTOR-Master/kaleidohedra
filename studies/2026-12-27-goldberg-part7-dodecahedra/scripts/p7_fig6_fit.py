@@ -47,19 +47,36 @@ MODELS = {'12-I': (pencil, [(0.7,), (1.0,), (1.4,)], [(0.2, 3)]),
 def xstarts(W, H):
     s0 = W / 5.0; out = []
     for a in (0, np.pi / 4, np.pi / 2, 3 * np.pi / 4):
-        for b in (0, np.pi):
+        for b in ((0, np.pi / 2, np.arccos(1 / np.sqrt(3)), np.pi - np.arccos(1 / np.sqrt(3)), np.pi) if AXIS else (0, np.pi)):   # fit 3: the main axis may lie down (12-I) or sit 54.7 deg off (12-IV, a 3-fold axis up)
             for e in (0.0, 0.5, 0.8, 1.1):
                 for psi in (np.pi / 2, -np.pi / 2):
                     for phi in ((0.0, 0.5, -0.5) if PHI else (0.0,)): out.append((a, b, 0.0, e, psi, s0, W * 0.3, H * 0.2, H * 0.68, W * 0.78, phi))
     return out
+from scipy.spatial.transform import Rotation as Rot
+def hand_starts(name, W, H):   # fit 4: poses built from Goldberg's text and drawing, only the spin about the named axis searched
+    out = []; s0 = W / 5.0
+    for sp in np.arange(0, 2 * np.pi, np.pi / 12):
+        if name == '12-I':      # pencil axis (model z) along the image x axis; spin about it
+            c_, s_ = np.cos(sp), np.sin(sp); M = np.array([[0, 0, 1], [c_, s_, 0], [-s_, c_, 0]], float)
+        else:                   # 12-IV: the stretched 3-fold axis (1,1,1) along the viewing direction R[2]; spin about it
+            z = np.ones(3) / np.sqrt(3); x0 = np.array([1, -1, 0]) / np.sqrt(2); y0 = np.cross(z, x0)
+            x = np.cos(sp) * x0 + np.sin(sp) * y0; M = np.array([x, np.cross(z, x), z])
+        g_, b_, a_ = Rot.from_matrix(M).as_euler('ZYZ')
+        assert np.allclose(rotm(a_, b_, g_), M, atol=1e-9)
+        for e in (0.0, 0.2, 0.4, -0.2):
+            for psi in (np.pi / 2, -np.pi / 2):
+                for sc in (W / 5.0, W / 8.0):
+                    out.append((a_, b_, g_, e, psi, sc, W * 0.3, H * 0.2, H * 0.68, W * 0.78, 0.0))
+    return out
 res = {}; ok = True
 which = sys.argv[2].split(',') if len(sys.argv) > 2 else list(BOX)
-PHI = len(sys.argv) > 3 and sys.argv[3] == 'phi'
+PHI = len(sys.argv) > 3 and 'phi' in sys.argv[3]; AXIS = len(sys.argv) > 3 and 'axis' in sys.argv[3]; HAND = len(sys.argv) > 3 and 'hand' in sys.argv[3]
 for name in which:
     x0, y0, x1, y1 = (int(v * K) for v in BOX[name]); D = PAGE[y0:y1, x0:x1]; D = D[:D.shape[0] // 2 * 2, :D.shape[1] // 2 * 2]   # even size for the half-size raster
     pan = Panel6(D, hidden=False); H_, W_ = D.shape
     mk, ps, pb = MODELS[name]
-    best, npar = fit(pan, mk, ps, xstarts(W_, H_), pb, keep=5, log=lambda m: print(f'  {name}: {m}', flush=True))
+    XS = hand_starts(name, W_, H_) if (HAND and name in ('12-I', '12-IV')) else xstarts(W_, H_)
+    best, npar = fit(pan, mk, ps, XS, pb, keep=5, log=lambda m: print(f'  {name}: {m}', flush=True))
     mkc, psc, pbc = MODELS['12-IV'] if name != '12-IV' else MODELS['12-I']
     ctl, nc = fit(pan, mkc, psc, xstarts(W_, H_), pbc, keep=3, log=lambda m: None)
     good = best.fun < 4 and best.fun < ctl.fun; ok &= good

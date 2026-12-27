@@ -172,3 +172,10 @@ let the pyramid height run free; Goldberg's text fixes it at half the cube side,
 12-III 6.28, 12-III-0 6.65 (top views fit; the front views are also turned about their vertical axis), 12-IV 7.16 (drawn down a
 3-fold axis and stretched along it, Goldberg's own family; the model stretched along a 4-fold axis). Fit 2 (job p7fig6b) corrects
 the three models/views.
+Fit 2 (job p7fig6b; models corrected: exact pencil-cube family, RD stretched along x = y = z; the front view may also turn about its
+vertical axis): 12-III MATCH 3.13 px (control 9.74; rhomb diagonals 1 : 0.536, half-height 0.225, rises 0.355 and 0.507, ridge point
+offset (0.120, 0.100): a little eccentric, as Goldberg allows). Overlay figures/p7-fig6-12III-fit.png. Fit 3 (job p7fig6c; also starts
+with the main axis turned 90 and 54.7 degrees): 12-III-0 MATCH 3.78 px (control 7.98) but weak: the overlay sits 10-15 px off in the
+top view (figures/p7-fig6-12III0-fit.png); 12-I and 12-IV still at wrong poses (the half-size ranking never kept the right
+orientations). Fit 4 (job p7fig6d): poses built directly (pencil axis along the image x axis; RD's stretched 3-fold axis toward the
+viewer), only the spin searched.
