@@ -19,7 +19,11 @@ if cmd == 'reserve':
 elif cmd == 'publish':
     s = json.load(open(state)); pdf, meta = sys.argv[3], json.load(open(sys.argv[4]))
     name = os.path.basename(pdf)
-    req(f"{s['bucket']}/{name}", 'PUT', raw=open(pdf, 'rb').read(), ctype='application/octet-stream')
+    raw = open(pdf, 'rb').read(); md5 = 'md5:' + __import__('hashlib').md5(raw).hexdigest()
+    # 27 Dec 2026: Zenodo answered 504 after storing the file (#141); skip the upload when the same bytes are already there
+    have = [c for c in req(s['bucket']).get('contents', []) if c.get('key') == name and c.get('checksum') == md5]
+    if have: print('file already in the draft with the same checksum: upload skipped')
+    else: req(f"{s['bucket']}/{name}", 'PUT', raw=raw, ctype='application/octet-stream')
     req(f"{API}/{s['id']}", 'PUT', {'metadata': meta})
     p = req(f"{API}/{s['id']}/actions/publish", 'POST')
     s.update(published=True, doi=p['doi']); json.dump(s, open(state, 'w')); print('published', p['doi'], 'concept', p['conceptdoi'], p['links']['html'])
