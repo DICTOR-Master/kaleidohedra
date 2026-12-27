@@ -115,3 +115,16 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   149.9 degrees, an outline corner). So the drawing does not show a third cut about the viewing axis, and our wedges about other
   3-fold axes do not fit either. 12-IX's drawing stays UNMATCHED; candidates to test next: a third cut about the viewing axis
   with Goldberg's lines read as faces, and a drafting slip in the left boundary.
+
+## Step 8: 12-X-0 = four 7-XXIX, settled from Part V (p7_x_union.py, FINAL ok; data/p7_x_union.out)
+- One connected study (DICTO 28 Dec): Goldberg's enneahedra paper (1982, 9-XXX) names the same solid "the 12-faced space-filler
+  (66-92) made of four 7-XXIX (two opposite-hand)", and Part V (pinunions9.py) had found that union exactly: Part III's pinwheel
+  7-XXIX in mirrored layers, pieces (0, 6, 54, 60), convex F12 E21 66-92.
+- Here: its vertex-edge graph is that of our 12-X-0, and for every f tested (1/4, 1/3, 1/5, 2/5) the affine map fixed by the
+  triangle corners sends it onto our 12-X-0 with P = (1 - 2f, f, f) (barycentric; the three answers are the three labellings of a
+  median point); in the union's own metric the triangle is equilateral and the outer corners are the true reflections of P. So the
+  union of four 7-XXIX with pinwheel parameter f IS 12-X-0 with P on a median at f; f = 1/3 puts P at the centre (an affine 12-VI-0),
+  and f = 1/4 gives P = (1/4, 1/2, 1/4), exactly the point measured on Goldberg's Fig. 11. His drawing is of the model made from four
+  7-XXIX with f = 1/4 (Part V used f = 1/4 too).
+- This replaces Step 6's open point: the mirror-plane quarters (Step 6) are a different split and are not 7-XXIX; Goldberg's four
+  pieces are the pinwheel pieces. Not yet: 12-X (with lateral edges) from four 7-XXIX-1, and P off the medians (not a union of 7-XXIX).
