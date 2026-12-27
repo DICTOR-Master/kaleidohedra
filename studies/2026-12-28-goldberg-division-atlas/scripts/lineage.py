@@ -50,13 +50,33 @@ STEP = {  # parent (as the concordance names it, lower case) -> (next, operation
  'symmetric 8-ii': ('hexagon prism type 2', 'is', ''), 'symmetric 8-iii': ('hexagon prism type 3', 'is', ''),
  'hexagon prism type 2': ('to check', 'to check: type-2 hexagons pair into a centrally symmetric hexagon?', ''),
  'hexagon prism type 3': ('triangular prism', 'type-3 hexagon = equilateral triangle + three reflected triangles (Part VII step 6): 7-XXIX unions', 'Part VII'),
+ 'square prism': ('Fedorov: parallelepiped', 'is', ''), 'prism of square section': ('Fedorov: parallelepiped', 'is', ''), 'cube': ('Fedorov: parallelepiped', 'is', ''),
+ 'rhombohedron': ('Fedorov: parallelepiped', 'is', ''), 'rhombic prism': ('Fedorov: parallelepiped', 'is', ''),
+ 'isosceles trapezoidal prism': ('trapezoid prism', 'is', ''), 'symmetric quadrilateral prism': ('quadrilateral prism', 'is', ''),
+ 'quadrilateral prism': ('Fedorov: hexagonal prism', 'two copies (one turned a half-turn) make a centrally symmetric hexagon prism', 'elementary'),
+ '7-xxviii': ('Fedorov: hexagonal prism', 'pinwheel twelfth of the regular hexagonal prism', 'Goldberg 1978'), '7-xxvii-1': ('7-xxvii', 'prism added', 'Goldberg 1978'),
+ '8-xxvii': ('truncated octahedron', '1/6', 'Goldberg 1981o'), '8-xxvii-0': ('8-xxvii', 'bottom prism removed', 'Goldberg 1981o'),
+ '16-faced space-filler': ('16-i', 'is', ''), '14-faced truncated octahedron': ('truncated octahedron', 'is', ''),
+ 'nine-faced quarter of the 16-faced filler': ('16-i', '1/4', 'Goldberg 1981o'),
+ 'skewed double bee-cell': ('double bee-cell', 'skew (affine)', 'Goldberg 1978'), 'rhombic honeycomb': ('rhombic cell 12-iii', 'is', ''),
+ 'rectangular honeycomb': ('rectangular cell 12-ii', 'is', ''), 'double rhombic honeycomb': ('rhombic cell 12-iii', 'to check: doubled', ''),
+ 'skewed square honeycomb': ('square honeycomb cell', 'skew (affine)', ''),
+ 'regular hexagonal prism': ('Fedorov: hexagonal prism', 'is', ''), 'inclined prism of regular hexagonal section': ('Fedorov: hexagonal prism', 'is (affine)', ''),
+ 'equilateral triangular prism': ('triangular prism', 'is', ''), 'prism of isosceles triangular section': ('triangular prism', 'is', ''),
+ 'prism of rectangular isosceles pentagon section': ('pentagon prism', 'is', ''), 'pentagonal prism': ('pentagon prism', 'is', ''),
+ '7-xxx': ('triangular prism', 'trimmed inclined equilateral triangular prism', 'Goldberg 1978'),
+ 'double rhombic dodecahedron': ('Fedorov: rhombic dodecahedron', 'two joined (to check: which join)', 'Goldberg 1976'),
+ 'diamond-seven': ('double rhombic dodecahedron', '1/2 (to check)', 'Goldberg 1976'), '7-xiv': ('double rhombic dodecahedron', '1/4', 'Goldberg 1978'),
+ '7-xiv-0': ('7-xiv', 'edge reduced', ''),
+ 'capped quadrilateral prism': ('to check', 'to check', ''), 'space-filling octahedron': ('to check', 'to check (1977: which octahedron?)', ''),
+ 'five-faced space-filler 5-xii': ('to check', 'to check (Part I)', ''), 'double triangular pyramid': ('to check', 'to check (Sommerville tetrahedra)', ''),
 }
 def chain(p, seen=()):
     p = (p or '').lower().strip()
     if p in ROOTS or p.startswith('fedorov:') or p.startswith('voronoi:'): return [p]
     if p in seen or p not in STEP: return [p, 'NOT TRACED']
     nxt, op, src = STEP[p]
-    if nxt == 'to check': return [p, 'TO CHECK']
+    if nxt == 'to check' or 'to check' in op: return [p, 'TO CHECK']
     return [p] + chain(nxt, seen + (p,))
 C = json.load(open(os.path.join(HERE, '..', 'goldberg-concordance.json')))
 out = {}

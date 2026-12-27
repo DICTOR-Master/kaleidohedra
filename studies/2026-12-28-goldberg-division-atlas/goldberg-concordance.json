@@ -346,7 +346,9 @@
   "lean": "goldberg8X_fillsSpace (P4Tod.lean)",
   "siblings": [
    "8-XI",
-   "9-VII"
+   "9-VII",
+   "7-XXIII",
+   "7-XXIV"
   ],
   "root_chain": [
    "ten-of-diamonds",
@@ -366,7 +368,9 @@
   "lean": "goldberg8XI_fillsSpace (P4Tod.lean)",
   "siblings": [
    "8-X",
-   "9-VII"
+   "9-VII",
+   "7-XXIII",
+   "7-XXIV"
   ],
   "root_chain": [
    "ten-of-diamonds",
@@ -388,7 +392,11 @@
    "8-XXXV",
    "9-II",
    "9-II-0",
-   "10-XIII"
+   "10-XIII",
+   "7-XXXII",
+   "7-XXXIII",
+   "7-XXXIV",
+   "7-XXXV"
   ],
   "root_chain": [
    "pencil cube",
@@ -512,6 +520,8 @@
    "10-XIX",
    "10-XXII",
    "10-XXVI",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -541,6 +551,8 @@
    "10-XIX",
    "10-XXII",
    "10-XXVI",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -570,6 +582,8 @@
    "10-XIX",
    "10-XXII",
    "10-XXVI",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -603,79 +617,121 @@
   "symbol": "8-XXI",
   "part": "IV",
   "construction": "join of two 7-XXVII",
-  "fraction": null,
-  "parent": null,
+  "fraction": "2x",
+  "parent": "7-XXVII",
   "printed": [
    14,
    "125-44"
   ],
   "lean": "goldberg8XXI_fillsSpace (P4Join21.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XXI-1",
+   "9-XXI"
+  ],
+  "root_chain": [
+   "7-xxvii",
+   "fedorov: parallelepiped"
+  ]
  },
  "8-XXII": {
   "symbol": "8-XXII",
   "part": "IV",
   "construction": "join of two 7-XXVIII",
-  "fraction": null,
-  "parent": null,
+  "fraction": "2x",
+  "parent": "7-XXVIII",
   "printed": [
    14,
    "125-44"
   ],
   "lean": "goldberg8XXII_fillsSpace (P4ColJoins.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XXII-1"
+  ],
+  "root_chain": [
+   "7-xxviii",
+   "fedorov: hexagonal prism"
+  ]
  },
  "8-XXIII": {
   "symbol": "8-XXIII",
   "part": "IV",
   "construction": "join of two 7-XXIX",
-  "fraction": null,
-  "parent": null,
+  "fraction": "2x",
+  "parent": "7-XXIX",
   "printed": [
    14,
    "125-44"
   ],
   "lean": "goldberg8XXIII_fillsSpace (P4ColJoins.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XXIII-1",
+   "12-X-0"
+  ],
+  "root_chain": [
+   "7-xxix",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "8-XXI-1": {
   "symbol": "8-XXI-1",
   "part": "IV",
   "construction": "join of two 7-XXVII + prism",
-  "fraction": null,
-  "parent": null,
+  "fraction": "2x",
+  "parent": "7-XXVII",
   "printed": [
    16,
    "1052-28"
   ],
   "lean": "goldberg8XXI1_fillsSpace (P4Join21i.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XXI",
+   "9-XXI"
+  ],
+  "root_chain": [
+   "7-xxvii",
+   "fedorov: parallelepiped"
+  ]
  },
  "8-XXII-1": {
   "symbol": "8-XXII-1",
   "part": "IV",
   "construction": "join of two 7-XXVIII + prism",
-  "fraction": null,
-  "parent": null,
+  "fraction": "2x",
+  "parent": "7-XXVIII",
   "printed": [
    16,
    "1052-28"
   ],
   "lean": "goldberg8XXII1_fillsSpace (P4ColJoins.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XXII"
+  ],
+  "root_chain": [
+   "7-xxviii",
+   "fedorov: hexagonal prism"
+  ]
  },
  "8-XXIII-1": {
   "symbol": "8-XXIII-1",
   "part": "IV",
   "construction": "join of two 7-XXIX + prism",
-  "fraction": null,
-  "parent": null,
+  "fraction": "2x",
+  "parent": "7-XXIX",
   "printed": [
    16,
    "1052-28"
   ],
   "lean": "goldberg8XXIII1_fillsSpace (P4ColJoins.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XXIII",
+   "12-X-0"
+  ],
+  "root_chain": [
+   "7-xxix",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "8-XXIV": {
   "symbol": "8-XXIV",
@@ -688,7 +744,11 @@
    "2204-1(10)"
   ],
   "lean": "goldberg8XXIV_fillsSpace (P4Slice.lean)",
-  "siblings": [],
+  "siblings": [
+   "6-IV-1",
+   "6-XX-0",
+   "7-XXVII"
+  ],
   "root_chain": [
    "square prism (sliced 7-xxvii)",
    "fedorov: parallelepiped"
@@ -707,7 +767,10 @@
   "lean": "goldberg8XXV_fillsSpace (P4Slice6.lean)",
   "siblings": [
    "8-XXX",
-   "9-III"
+   "9-III",
+   "7-XI",
+   "7-XII",
+   "7-XII-0"
   ],
   "root_chain": [
    "hexagonal prism (sliced 7-xxviii)",
@@ -754,6 +817,8 @@
    "10-XIX",
    "10-XXII",
    "10-XXVI",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -789,7 +854,7 @@
   "root_chain": [
    "symmetric pentagonal prism",
    "pentagon prism",
-   "fedorov: hexagonal prism"
+   "TO CHECK"
   ]
  },
  "8-XXIX": {
@@ -896,7 +961,11 @@
    "8-XII",
    "9-II",
    "9-II-0",
-   "10-XIII"
+   "10-XIII",
+   "7-XXXII",
+   "7-XXXIII",
+   "7-XXXIV",
+   "7-XXXV"
   ],
   "root_chain": [
    "pencil cube",
@@ -913,7 +982,10 @@
   "lean": null,
   "siblings": [
    "8-XXV",
-   "9-III"
+   "9-III",
+   "7-XI",
+   "7-XII",
+   "7-XII-0"
   ],
   "root_chain": [
    "hexagonal prism (column)",
@@ -986,7 +1058,11 @@
    "8-XII",
    "8-XXXV",
    "9-II-0",
-   "10-XIII"
+   "10-XIII",
+   "7-XXXII",
+   "7-XXXIII",
+   "7-XXXIV",
+   "7-XXXV"
   ],
   "root_chain": [
    "pencil cube",
@@ -1008,7 +1084,11 @@
    "8-XII",
    "8-XXXV",
    "9-II",
-   "10-XIII"
+   "10-XIII",
+   "7-XXXII",
+   "7-XXXIII",
+   "7-XXXIV",
+   "7-XXXV"
   ],
   "root_chain": [
    "pencil cube",
@@ -1028,7 +1108,10 @@
   "lean": "goldberg9III_fillsSpace (P5Ennea.lean)",
   "siblings": [
    "8-XXV",
-   "8-XXX"
+   "8-XXX",
+   "7-XI",
+   "7-XII",
+   "7-XII-0"
   ],
   "root_chain": [
    "hexagonal prism",
@@ -1057,6 +1140,8 @@
    "10-XIX",
    "10-XXII",
    "10-XXVI",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -1086,6 +1171,8 @@
    "10-XIX",
    "10-XXII",
    "10-XXVI",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -1130,7 +1217,9 @@
   "lean": "goldberg9VII_fillsSpace (P5Ennea.lean)",
   "siblings": [
    "8-X",
-   "8-XI"
+   "8-XI",
+   "7-XXIII",
+   "7-XXIV"
   ],
   "root_chain": [
    "ten-of-diamonds",
@@ -1380,6 +1469,8 @@
    "10-XIX",
    "10-XXII",
    "10-XXVI",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -1415,27 +1506,39 @@
   "symbol": "9-XXI",
   "part": "V",
   "construction": "join of two 7-XXVII",
-  "fraction": null,
-  "parent": null,
+  "fraction": "2x",
+  "parent": "7-XXVII",
   "printed": [
    16,
    "135-54"
   ],
   "lean": "goldberg9XXI_fillsSpace (P5Join.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XXI",
+   "8-XXI-1"
+  ],
+  "root_chain": [
+   "7-xxvii",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-XXI-1": {
   "symbol": "9-XXI-1",
   "part": "V",
   "construction": "join of two 7-XXVII-1",
-  "fraction": null,
-  "parent": null,
+  "fraction": "2x",
+  "parent": "7-XXVII-1",
   "printed": [
    19,
    "270-2(10)"
   ],
   "lean": "goldberg9XXI1_fillsSpace (P5Join.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "7-xxvii-1",
+   "7-xxvii",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-XXII": {
   "symbol": "9-XXII",
@@ -1498,27 +1601,38 @@
   "symbol": "9-XVII",
   "part": "V",
   "construction": "join of two 8-XXVII",
-  "fraction": null,
-  "parent": null,
+  "fraction": "2x",
+  "parent": "8-XXVII",
   "printed": [
    19,
    "1242-2(10)"
   ],
   "lean": "goldberg9XVII_fillsSpace (P5Tri17.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "8-xxvii",
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
+  ]
  },
  "9-XVIII": {
   "symbol": "9-XVIII",
   "part": "V",
   "construction": "join of two 8-XXVII-0",
-  "fraction": null,
-  "parent": null,
+  "fraction": "2x",
+  "parent": "8-XXVII-0",
   "printed": [
    17,
    "315-46"
   ],
   "lean": "goldberg9XVIII_fillsSpace (P5Tri18.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "8-xxvii-0",
+   "8-xxvii",
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
+  ]
  },
  "10-II": {
   "symbol": "10-II",
@@ -1569,7 +1683,11 @@
    "8-XII",
    "8-XXXV",
    "9-II",
-   "9-II-0"
+   "9-II-0",
+   "7-XXXII",
+   "7-XXXIII",
+   "7-XXXIV",
+   "7-XXXV"
   ],
   "root_chain": [
    "pencil cube",
@@ -1682,6 +1800,8 @@
    "10-XIX",
    "10-XXII",
    "10-XXVI",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -1711,6 +1831,8 @@
    "10-XVIII",
    "10-XXII",
    "10-XXVI",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -1783,6 +1905,8 @@
    "10-XVIII",
    "10-XIX",
    "10-XXVI",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -1845,6 +1969,8 @@
    "10-XVIII",
    "10-XIX",
    "10-XXII",
+   "6-XII",
+   "7-XXI",
    "12-VIII"
   ],
   "root_chain": [
@@ -1855,7 +1981,7 @@
  "6-I": {
   "symbol": "6-I",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "Quadrilateral prism, 12 edges, every quadrilateral prism (right or inclined) is a space-filler",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -1865,187 +1991,317 @@
  "6-II-1": {
   "symbol": "6-II-1",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated rhombic prism, 12 edges, 1/2 of rhombic prism",
+  "fraction": "1/2",
+  "parent": "rhombic prism",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-II-0"
+  ],
+  "root_chain": [
+   "rhombic prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-II-0": {
   "symbol": "6-II-0",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated rhombic prism, 11 edges, 1/2 of rhombic prism",
+  "fraction": "1/2",
+  "parent": "rhombic prism",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-II-1"
+  ],
+  "root_chain": [
+   "rhombic prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-III-1": {
   "symbol": "6-III-1",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated prism, 12 edges, 1/2 of isosceles trapezoidal prism",
+  "fraction": "1/2",
+  "parent": "isosceles trapezoidal prism",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-III-0"
+  ],
+  "root_chain": [
+   "isosceles trapezoidal prism",
+   "trapezoid prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-III-0": {
   "symbol": "6-III-0",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated prism, 11 edges, 1/2 of isosceles trapezoidal prism",
+  "fraction": "1/2",
+  "parent": "isosceles trapezoidal prism",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-III-1"
+  ],
+  "root_chain": [
+   "isosceles trapezoidal prism",
+   "trapezoid prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-IV-1": {
   "symbol": "6-IV-1",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated square prism, 12 edges, 1/4 of square prism",
+  "fraction": "1/4",
+  "parent": "square prism",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "8-XXIV",
+   "6-XX-0",
+   "7-XXVII"
+  ],
+  "root_chain": [
+   "square prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-IV-0": {
   "symbol": "6-IV-0",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated square prism, 11 edges, 1/4 of prism of square section",
+  "fraction": "1/4",
+  "parent": "prism of square section",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-V-1",
+   "6-V-0"
+  ],
+  "root_chain": [
+   "prism of square section",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-V-1": {
   "symbol": "6-V-1",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated square prism, 12 edges, 1/2 of prism of square section",
+  "fraction": "1/2",
+  "parent": "prism of square section",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-IV-0",
+   "6-V-0"
+  ],
+  "root_chain": [
+   "prism of square section",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-V-0": {
   "symbol": "6-V-0",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated square prism, 11 edges, 1/2 of prism of square section",
+  "fraction": "1/2",
+  "parent": "prism of square section",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-IV-0",
+   "6-V-1"
+  ],
+  "root_chain": [
+   "prism of square section",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-VI": {
   "symbol": "6-VI",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Double triangular pyramid, 9 edges, 1/4 of cube",
+  "fraction": "1/4",
+  "parent": "cube",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-IX",
+   "6-X"
+  ],
+  "root_chain": [
+   "cube",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-VII": {
   "symbol": "6-VII",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated quadrilateral prism, 12 edges, 1/6 of rhombohedron",
+  "fraction": "1/6",
+  "parent": "rhombohedron",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-VIII",
+   "7-XVII"
+  ],
+  "root_chain": [
+   "rhombohedron",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-VIII": {
   "symbol": "6-VIII",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated quadrilateral pyramid, 11 edges, 1/6 of rhombohedron",
+  "fraction": "1/6",
+  "parent": "rhombohedron",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-VII",
+   "7-XVII"
+  ],
+  "root_chain": [
+   "rhombohedron",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-IX": {
   "symbol": "6-IX",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Double triangular pyramid, 9 edges, 1/12 of cube",
+  "fraction": "1/12",
+  "parent": "cube",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-VI",
+   "6-X"
+  ],
+  "root_chain": [
+   "cube",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-X": {
   "symbol": "6-X",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated quadrilateral pyramid, 10 edges, 1/3 of cube",
+  "fraction": "1/3",
+  "parent": "cube",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-VI",
+   "6-IX"
+  ],
+  "root_chain": [
+   "cube",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-XI": {
   "symbol": "6-XI",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Double triangular pyramid, 9 edges, 1/4 of space-filling octahedron. Same as 6-IX, in special case",
+  "fraction": "1/4",
+  "parent": "space-filling octahedron",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "space-filling octahedron",
+   "TO CHECK"
+  ]
  },
  "6-XII": {
   "symbol": "6-XII",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated quadrilateral pyramid, 12 edges, 1/24 of truncated octahedron",
+  "fraction": "1/24",
+  "parent": "truncated octahedron",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI",
+   "7-XXI",
+   "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
+  ]
  },
  "6-XIII": {
   "symbol": "6-XIII",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated quadrilateral pyramid, 12 edges, 1/12 of 16-faced space-filler",
+  "fraction": "1/12",
+  "parent": "16-faced space-filler",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-XIV"
+  ],
+  "root_chain": [
+   "16-faced space-filler",
+   "16-i",
+   "voronoi: diamond (16-i)"
+  ]
  },
  "6-XIV": {
   "symbol": "6-XIV",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated quadrilateral pyramid, 12 edges, 1/12 of 16-faced space-filler",
+  "fraction": "1/12",
+  "parent": "16-faced space-filler",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "6-XIII"
+  ],
+  "root_chain": [
+   "16-faced space-filler",
+   "16-i",
+   "voronoi: diamond (16-i)"
+  ]
  },
  "6-XV": {
   "symbol": "6-XV",
   "part": "II",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated prism, 12 edges, 1/2 of five-faced space-filler 5-XII",
+  "fraction": "1/2",
+  "parent": "five-faced space-filler 5-XII",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "five-faced space-filler 5-xii",
+   "TO CHECK"
+  ]
  },
  "6-XVI": {
   "symbol": "6-XVI",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "Double triangular pyramid, 9 edges, join of two Sommerville tetrahedra No. 4",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2055,57 +2311,83 @@
  "6-XVII": {
   "symbol": "6-XVII",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated quadrilateral pyramid 10 edges, 1/2 of double triangular pyramid",
+  "fraction": "1/2",
+  "parent": "double triangular pyramid",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "double triangular pyramid",
+   "TO CHECK"
+  ]
  },
  "6-XVIII": {
   "symbol": "6-XVIII",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated pentagonal prism, 12 edges, 1/2 of prism of rectangular isosceles pentagon section",
+  "fraction": "1/2",
+  "parent": "prism of rectangular isosceles pentagon section",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "prism of rectangular isosceles pentagon section",
+   "pentagon prism",
+   "TO CHECK"
+  ]
  },
  "6-XIX": {
   "symbol": "6-XIX",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated triangular prism, 12 edges, 1/2 of prism of isosceles triangular section",
+  "fraction": "1/2",
+  "parent": "prism of isosceles triangular section",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "prism of isosceles triangular section",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-XX": {
   "symbol": "6-XX",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Double triangular pyramid, 9 edges, combination of Sommerville No. 2 and Sommerville No. 4, 1/2 of diamond-seven",
+  "fraction": "1/2",
+  "parent": "diamond-seven",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "diamond-seven",
+   "TO CHECK"
+  ]
  },
  "6-XX-0": {
   "symbol": "6-XX-0",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Double triangular pyramid, 9 edges, 1/4 of square prism",
+  "fraction": "1/4",
+  "parent": "square prism",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "8-XXIV",
+   "6-IV-1",
+   "7-XXVII"
+  ],
+  "root_chain": [
+   "square prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "6-XXI": {
   "symbol": "6-XXI",
   "part": "II",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "(1980 p. 377) six-faced fragments of the seven-cube cluster, \"frustums of rhombic pyramids\"",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2115,7 +2397,7 @@
  "7-I": {
   "symbol": "7-I",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "Pentagonal prism (right or inclined), F23, 15 edges, based on pentagon of Type 1; A + B + C = 2 pi",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2125,7 +2407,7 @@
  "7-II": {
   "symbol": "7-II",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "Pentagonal prism (right or inclined), F23, 15 edges, Type 2; A + B + D = 2 pi, a = d",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2135,7 +2417,7 @@
  "7-III": {
   "symbol": "7-III",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "construction": "Pentagonal prism (right or inclined), F23, 15 edges, Type 3; A = C = D = 2 pi/3, a = b, d = c + e",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2145,7 +2427,7 @@
  "7-IV": {
   "symbol": "7-IV",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "Pentagonal prism (right or inclined), F23, 15 edges, Type 4; A = C = pi/2, a = b, c = d",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2155,7 +2437,7 @@
  "7-V": {
   "symbol": "7-V",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "construction": "Pentagonal prism (right or inclined), F23, 15 edges, Type 5; A = pi/3, C = 2 pi/3, a = b, c = d",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2205,12 +2487,22 @@
  "7-I-s": {
   "symbol": "7-I-s",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated pentagonal prism, F23, 15 edges, symmetric Type 1, 1/2 of pentagonal prism",
+  "fraction": "1/2",
+  "parent": "pentagonal prism",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "7-III-s",
+   "7-IV-s",
+   "7-X",
+   "7-X-0"
+  ],
+  "root_chain": [
+   "pentagonal prism",
+   "pentagon prism",
+   "TO CHECK"
+  ]
  },
  "7-II-s": {
   "symbol": "7-II-s",
@@ -2225,22 +2517,42 @@
  "7-III-s": {
   "symbol": "7-III-s",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated pentagonal prism, F23, 15 edges, symmetric Type 3, 1/2 of pentagonal prism",
+  "fraction": "1/2",
+  "parent": "pentagonal prism",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "7-I-s",
+   "7-IV-s",
+   "7-X",
+   "7-X-0"
+  ],
+  "root_chain": [
+   "pentagonal prism",
+   "pentagon prism",
+   "TO CHECK"
+  ]
  },
  "7-IV-s": {
   "symbol": "7-IV-s",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated pentagonal prism, F23, 15 edges, symmetric Type 4, 1/2 of pentagonal prism",
+  "fraction": "1/2",
+  "parent": "pentagonal prism",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "7-I-s",
+   "7-III-s",
+   "7-X",
+   "7-X-0"
+  ],
+  "root_chain": [
+   "pentagonal prism",
+   "pentagon prism",
+   "TO CHECK"
+  ]
  },
  "7-IX-s": {
   "symbol": "7-IX-s",
@@ -2265,7 +2577,7 @@
  "7-III-s-0": {
   "symbol": "7-III-s-0",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "construction": "Truncated pentagonal prism, F24, 14 edges, symmetric Type 3, 1/2, eliminate one edge",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2285,132 +2597,230 @@
  "7-X": {
   "symbol": "7-X",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated pentagonal prism, F20, 15 edges, 1/2 of pentagonal prism",
+  "fraction": "1/2",
+  "parent": "pentagonal prism",
   "printed": null,
   "lean": "goldberg7X_fillsSpace (HeptaHex.lean)",
-  "siblings": []
+  "siblings": [
+   "7-I-s",
+   "7-III-s",
+   "7-IV-s",
+   "7-X-0"
+  ],
+  "root_chain": [
+   "pentagonal prism",
+   "pentagon prism",
+   "TO CHECK"
+  ]
  },
  "7-X-0": {
   "symbol": "7-X-0",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated pentagonal prism, F22, 14 edges, 1/2 of pentagonal prism",
+  "fraction": "1/2",
+  "parent": "pentagonal prism",
   "printed": null,
   "lean": "goldberg7X0_fillsSpace (Hepta7X0.lean)",
-  "siblings": []
+  "siblings": [
+   "7-I-s",
+   "7-III-s",
+   "7-IV-s",
+   "7-X"
+  ],
+  "root_chain": [
+   "pentagonal prism",
+   "pentagon prism",
+   "TO CHECK"
+  ]
  },
  "7-XI": {
   "symbol": "7-XI",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated hexagonal prism, F11, 15 edges, 1/2 of hexagonal prism",
+  "fraction": "1/2",
+  "parent": "hexagonal prism",
   "printed": null,
   "lean": "goldberg7XI_fillsSpace (HeptaHex.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XXV",
+   "8-XXX",
+   "9-III",
+   "7-XII",
+   "7-XII-0"
+  ],
+  "root_chain": [
+   "hexagonal prism",
+   "fedorov: hexagonal prism"
+  ]
  },
  "7-XII": {
   "symbol": "7-XII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungula of hexagonal prism, F23, 15 edges, 1/2 of hexagonal prism",
+  "fraction": "1/2",
+  "parent": "hexagonal prism",
   "printed": null,
   "lean": "goldberg7XII_fillsSpace (HeptaHex.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XXV",
+   "8-XXX",
+   "9-III",
+   "7-XI",
+   "7-XII-0"
+  ],
+  "root_chain": [
+   "hexagonal prism",
+   "fedorov: hexagonal prism"
+  ]
  },
  "7-XII-0": {
   "symbol": "7-XII-0",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungula of hexagonal prism, F30, 13 edges, 1/2 of hexagonal prism",
+  "fraction": "1/2",
+  "parent": "hexagonal prism",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "8-XXV",
+   "8-XXX",
+   "9-III",
+   "7-XI",
+   "7-XII"
+  ],
+  "root_chain": [
+   "hexagonal prism",
+   "fedorov: hexagonal prism"
+  ]
  },
  "7-XIII": {
   "symbol": "7-XIII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated quadrilateral prism, F36, 13 edges, 1/3 of skewed double bee-cell",
+  "fraction": "1/3",
+  "parent": "skewed double bee-cell",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "7-XIII-0"
+  ],
+  "root_chain": [
+   "skewed double bee-cell",
+   "double bee-cell",
+   "fedorov: hexagonal prism"
+  ]
  },
  "7-XIII-0": {
   "symbol": "7-XIII-0",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated quadrilateral prism, F44, 11 edges, 1/3 of skewed double bee-cell, 1/2 of space-filling octahedron",
+  "fraction": "1/3",
+  "parent": "skewed double bee-cell",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "7-XIII"
+  ],
+  "root_chain": [
+   "skewed double bee-cell",
+   "double bee-cell",
+   "fedorov: hexagonal prism"
+  ]
  },
  "7-XIV": {
   "symbol": "7-XIV",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Three-fold truncation of triangular prism, F18, 13 edges, 1/4 of double rhombic dodecahedron (augmented diamond-seven)",
+  "fraction": "1/4",
+  "parent": "double rhombic dodecahedron",
   "printed": null,
   "lean": "goldberg7XIV_fillsSpace (Hepta7XIV.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "double rhombic dodecahedron",
+   "TO CHECK"
+  ]
  },
  "7-XIV-0": {
   "symbol": "7-XIV-0",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Three-fold truncation of triangular prism, F44, 11 edges, 1/4 of double rhombic honeycomb (diamond-seven)",
+  "fraction": "1/4",
+  "parent": "double rhombic honeycomb",
   "printed": null,
   "lean": "goldberg7XIV0_fillsSpace (Hepta7XIV0.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "double rhombic honeycomb",
+   "TO CHECK"
+  ]
  },
  "7-XV": {
   "symbol": "7-XV",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Three-fold truncation of triangular prism, F22, 14 edges, 1/2 of rhombic honeycomb",
+  "fraction": "1/2",
+  "parent": "rhombic honeycomb",
   "printed": null,
   "lean": "goldberg7XV_fillsSpace (Hepta7XV.lean)",
-  "siblings": []
+  "siblings": [
+   "7-XV-0"
+  ],
+  "root_chain": [
+   "rhombic honeycomb",
+   "rhombic cell 12-iii",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XV-0": {
   "symbol": "7-XV-0",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Three-fold truncation of triangular prism, F44, 11 edges, 1/2 of rhombic honeycomb",
+  "fraction": "1/2",
+  "parent": "rhombic honeycomb",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "7-XV"
+  ],
+  "root_chain": [
+   "rhombic honeycomb",
+   "rhombic cell 12-iii",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XVI": {
   "symbol": "7-XVI",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated symmetric quadrilateral prism, F12, 15 edges, 1/2 of symmetric quadrilateral prism",
+  "fraction": "1/2",
+  "parent": "symmetric quadrilateral prism",
   "printed": null,
   "lean": "goldberg7XVI_fillsSpace (Hepta7XVI.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "symmetric quadrilateral prism",
+   "quadrilateral prism",
+   "fedorov: hexagonal prism"
+  ]
  },
  "7-XVII": {
   "symbol": "7-XVII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungulated triangular pyramid, F12, 15 edges, 1/2 of rhombohedron",
+  "fraction": "1/2",
+  "parent": "rhombohedron",
   "printed": null,
   "lean": "goldberg7XVII_fillsSpace (Hepta7XVI.lean)",
-  "siblings": []
+  "siblings": [
+   "6-VII",
+   "6-VIII"
+  ],
+  "root_chain": [
+   "rhombohedron",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XVIII": {
   "symbol": "7-XVIII",
@@ -2435,117 +2845,205 @@
  "7-XIX": {
   "symbol": "7-XIX",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Three-fold truncation of triangular prism, F13, 15 edges, 1/2 of skewed square honeycomb",
+  "fraction": "1/2",
+  "parent": "skewed square honeycomb",
   "printed": null,
   "lean": "goldberg7XIX_fillsSpace (Hepta7XIX.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "skewed square honeycomb",
+   "square honeycomb cell",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XX": {
   "symbol": "7-XX",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated rectangular prism, F23, 15 edges, 1/2 of rectangular honeycomb",
+  "fraction": "1/2",
+  "parent": "rectangular honeycomb",
   "printed": null,
   "lean": "goldberg7XX_fillsSpace (HeptaCell.lean)",
-  "siblings": []
+  "siblings": [
+   "7-XX-0"
+  ],
+  "root_chain": [
+   "rectangular honeycomb",
+   "rectangular cell 12-ii",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XX-0": {
   "symbol": "7-XX-0",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated rectangular prism, F30, 13 edges, 1/2 of rectangular honeycomb",
+  "fraction": "1/2",
+  "parent": "rectangular honeycomb",
   "printed": null,
   "lean": null,
-  "siblings": []
+  "siblings": [
+   "7-XX"
+  ],
+  "root_chain": [
+   "rectangular honeycomb",
+   "rectangular cell 12-ii",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XXI": {
   "symbol": "7-XXI",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated pentagonal pyramid, F23, 15 edges, 1/12 of truncated octahedron",
+  "fraction": "1/12",
+  "parent": "truncated octahedron",
   "printed": null,
   "lean": "goldberg7XXI_fillsSpace (Hepta7XXI.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XVIII",
+   "8-XIX",
+   "8-XXXI",
+   "8-XXVII",
+   "9-IV",
+   "9-V",
+   "9-XIX",
+   "10-XVIII",
+   "10-XIX",
+   "10-XXII",
+   "10-XXVI",
+   "6-XII",
+   "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
+  ]
  },
  "7-XXII": {
   "symbol": "7-XXII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated quadrilateral pyramid, F20, 15 edges, 1/8 of 14-faced truncated octahedron",
+  "fraction": "1/8",
+  "parent": "14-faced truncated octahedron",
   "printed": null,
   "lean": "goldberg7XXII_fillsSpace (Hepta7XXII.lean)",
-  "siblings": []
+  "siblings": [
+   "7-XXII-0"
+  ],
+  "root_chain": [
+   "14-faced truncated octahedron",
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
+  ]
  },
  "7-XXII-0": {
   "symbol": "7-XXII-0",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated quadrilateral pyramid, F28, 14 edges, 1/8 of 14-faced truncated octahedron",
+  "fraction": "1/8",
+  "parent": "14-faced truncated octahedron",
   "printed": null,
   "lean": "goldberg7XXII0_fillsSpace (Hepta7XXI.lean)",
-  "siblings": []
+  "siblings": [
+   "7-XXII"
+  ],
+  "root_chain": [
+   "14-faced truncated octahedron",
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
+  ]
  },
  "7-XXIII": {
   "symbol": "7-XXIII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Triply truncated triangular pyramid, F29, 13 edges, singular, 1/4 of ten-of-diamonds",
+  "fraction": "1/4",
+  "parent": "ten-of-diamonds",
   "printed": null,
   "lean": "goldberg7XXIII_fillsSpace (Hepta7XXIII.lean)",
-  "siblings": []
+  "siblings": [
+   "8-X",
+   "8-XI",
+   "9-VII",
+   "7-XXIV"
+  ],
+  "root_chain": [
+   "ten-of-diamonds",
+   "TO CHECK"
+  ]
  },
  "7-XXIV": {
   "symbol": "7-XXIV",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Triply truncated quadrilateral prism, F43, 11 edges, singular, 1/2 of ten-of-diamonds",
+  "fraction": "1/2",
+  "parent": "ten-of-diamonds",
   "printed": null,
   "lean": "goldberg7XXIV_fillsSpace (Hepta7XXIII.lean)",
-  "siblings": []
+  "siblings": [
+   "8-X",
+   "8-XI",
+   "9-VII",
+   "7-XXIII"
+  ],
+  "root_chain": [
+   "ten-of-diamonds",
+   "TO CHECK"
+  ]
  },
  "7-XXV": {
   "symbol": "7-XXV",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Triply truncated triangular prism, F30, 14 edges, infinite family, 1/2 of 7-XIV-0",
+  "fraction": "1/2",
+  "parent": "7-XIV-0",
   "printed": null,
   "lean": "goldberg7XXV_fillsSpace (Hepta7XIV0.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "7-xiv-0",
+   "7-xiv",
+   "double rhombic dodecahedron",
+   "TO CHECK"
+  ]
  },
  "7-XXVI": {
   "symbol": "7-XXVI",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Triply truncated triangular prism, F25, 15 edges, infinite family, 1/2 of 7-XIV",
+  "fraction": "1/2",
+  "parent": "7-XIV",
   "printed": null,
   "lean": "goldberg7XXVI_fillsSpace (Hepta7XIV.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "7-xiv",
+   "double rhombic dodecahedron",
+   "TO CHECK"
+  ]
  },
  "7-XXVII": {
   "symbol": "7-XXVII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated quadrilateral prism, F42, 12 edges, 1/8 of square prism",
+  "fraction": "1/8",
+  "parent": "square prism",
   "printed": null,
   "lean": "goldberg7XXVII_fillsSpace (Hepta7XXVII.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XXIV",
+   "6-IV-1",
+   "6-XX-0"
+  ],
+  "root_chain": [
+   "square prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XXVII-1": {
   "symbol": "7-XXVII-1",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "Doubly truncated quadrilateral prism, 14 edges, F28, add quadrilateral prism to base of 7-XXVII",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2555,17 +3053,21 @@
  "7-XXVIII": {
   "symbol": "7-XXVIII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated quadrilateral prism, F42, 12 edges, 1/12 of regular hexagonal prism",
+  "fraction": "1/12",
+  "parent": "regular hexagonal prism",
   "printed": null,
   "lean": "goldberg7XXVIII_fillsSpace (Hepta7XXVIII.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "regular hexagonal prism",
+   "fedorov: hexagonal prism"
+  ]
  },
  "7-XXVIII-1": {
   "symbol": "7-XXVIII-1",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "construction": "Doubly truncated quadrilateral prism, 14 edges, F28, add quadrilateral prism to base of 7-XXVIII",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2575,17 +3077,22 @@
  "7-XXIX": {
   "symbol": "7-XXIX",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated quadrilateral prism, F42, 12 edges, 1/6 of equilateral triangular prism",
+  "fraction": "1/6",
+  "parent": "equilateral triangular prism",
   "printed": null,
   "lean": "goldberg7XXIX_fillsSpace (Hepta7XXIX.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "equilateral triangular prism",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XXIX-1": {
   "symbol": "7-XXIX-1",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
+  "construction": "Doubly truncated quadrilateral prism, F28, 14 edges, add quadrilateral prism to base of 7-XXIX",
   "fraction": null,
   "parent": null,
   "printed": null,
@@ -2595,82 +3102,155 @@
  "7-XXX": {
   "symbol": "7-XXX",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated hexagonal prism, F11, 15 edges, 1/3 of inclined prism of regular hexagonal section",
+  "fraction": "1/3",
+  "parent": "inclined prism of regular hexagonal section",
   "printed": null,
   "lean": "goldberg7XXX_fillsSpace (Hepta7XXX.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "inclined prism of regular hexagonal section",
+   "fedorov: hexagonal prism"
+  ]
  },
  "7-XXXI": {
   "symbol": "7-XXXI",
   "part": "III",
-  "construction": "{'metric_G': [['1', '1/2', '0'], ['1/2', '1', '0'], ['0', '0', '1']], 'certifica",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated hexagonal prism, F11, 15 edges, 1/2 of 7-XXX",
+  "fraction": "1/2",
+  "parent": "7-XXX",
   "printed": null,
   "lean": "goldberg7XXXI_fillsSpace (Hepta7XXX.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "7-xxx",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XXXII": {
   "symbol": "7-XXXII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Hexagonal prismatoid, F18, 13 edges, 1/2 of pencil cube (1980: infinite family, half of deformed pencil cube)",
+  "fraction": "1/2",
+  "parent": "pencil cube",
   "printed": null,
   "lean": "goldberg7XXXII_fillsSpace (Hepta7XXXII.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XII",
+   "8-XXXV",
+   "9-II",
+   "9-II-0",
+   "10-XIII",
+   "7-XXXIII",
+   "7-XXXIV",
+   "7-XXXV"
+  ],
+  "root_chain": [
+   "pencil cube",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XXXIII": {
   "symbol": "7-XXXIII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Ungula of hexagonal prismatoid, F22, 14 edges, 1/4 of pencil cube",
+  "fraction": "1/4",
+  "parent": "pencil cube",
   "printed": null,
   "lean": "goldberg7XXXIII_fillsSpace (Hepta7XXXII.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XII",
+   "8-XXXV",
+   "9-II",
+   "9-II-0",
+   "10-XIII",
+   "7-XXXII",
+   "7-XXXIV",
+   "7-XXXV"
+  ],
+  "root_chain": [
+   "pencil cube",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XXXIV": {
   "symbol": "7-XXXIV",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated quadrilateral prism, F36, 13 edges, 1/8 of pencil cube",
+  "fraction": "1/8",
+  "parent": "pencil cube",
   "printed": null,
   "lean": "goldberg7XXXIV_fillsSpace (Hepta7XXXIV.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XII",
+   "8-XXXV",
+   "9-II",
+   "9-II-0",
+   "10-XIII",
+   "7-XXXII",
+   "7-XXXIII",
+   "7-XXXV"
+  ],
+  "root_chain": [
+   "pencil cube",
+   "fedorov: parallelepiped"
+  ]
  },
  "7-XXXIV-1": {
   "symbol": "7-XXXIV-1",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated quadrilateral prism, F36, 13 edges, 1/4 of capped quadrilateral prism",
+  "fraction": "1/4",
+  "parent": "capped quadrilateral prism",
   "printed": null,
   "lean": "goldberg7XXXIV1_fillsSpace (Hepta7XXXIV.lean)",
-  "siblings": []
+  "siblings": [
+   "7-XXXIV-2"
+  ],
+  "root_chain": [
+   "capped quadrilateral prism",
+   "TO CHECK"
+  ]
  },
  "7-XXXIV-2": {
   "symbol": "7-XXXIV-2",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Doubly truncated quadrilateral prism, F36, 13 edges, 1/4 of capped quadrilateral prism",
+  "fraction": "1/4",
+  "parent": "capped quadrilateral prism",
   "printed": null,
   "lean": "goldberg7XXXIV2_fillsSpace (Hepta7XXXIV.lean)",
-  "siblings": []
+  "siblings": [
+   "7-XXXIV-1"
+  ],
+  "root_chain": [
+   "capped quadrilateral prism",
+   "TO CHECK"
+  ]
  },
  "7-XXXV": {
   "symbol": "7-XXXV",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
-  "fraction": null,
-  "parent": null,
+  "construction": "Truncated quadrilateral prism, F40, 12 edges, 1/4 of pencil cube",
+  "fraction": "1/4",
+  "parent": "pencil cube",
   "printed": null,
   "lean": "goldberg7XXXV_fillsSpace (Hepta7XXXII.lean)",
-  "siblings": []
+  "siblings": [
+   "8-XII",
+   "8-XXXV",
+   "9-II",
+   "9-II-0",
+   "10-XIII",
+   "7-XXXII",
+   "7-XXXIII",
+   "7-XXXIV"
+  ],
+  "root_chain": [
+   "pencil cube",
+   "fedorov: parallelepiped"
+  ]
  },
  "12-I": {
   "symbol": "12-I",
@@ -2850,7 +3430,9 @@
    "10-XVIII",
    "10-XIX",
    "10-XXII",
-   "10-XXVI"
+   "10-XXVI",
+   "6-XII",
+   "7-XXI"
   ],
   "root_chain": [
    "truncated octahedron",
@@ -2911,12 +3493,30 @@
    "66-92"
   ],
   "lean": null,
-  "siblings": [],
+  "siblings": [
+   "8-XXIII",
+   "8-XXIII-1"
+  ],
   "root_chain": [
    "7-xxix (reduced modified type 3 hexagonal prism)",
    "7-xxix",
    "triangular prism",
    "fedorov: parallelepiped"
+  ]
+ },
+ "7-XXXVI": {
+  "symbol": "7-XXXVI",
+  "part": "III",
+  "construction": "(1981) seven-faced space-fillers, F36, 13 edges, 52-36; 1/3 of the nine-faced quarter of the 16-faced filler",
+  "fraction": "1/3",
+  "parent": "nine-faced quarter of the 16-faced filler",
+  "printed": null,
+  "lean": "goldberg7XXXVI_fillsSpace (P4Cell16Twelfths.lean)",
+  "siblings": [],
+  "root_chain": [
+   "nine-faced quarter of the 16-faced filler",
+   "16-i",
+   "voronoi: diamond (16-i)"
   ]
  }
 }

@@ -71,5 +71,10 @@ root, with its operation and source. First pass over the 76 symbols with a parse
 prism layers, pinwheels, crosses), 13 at the hexagonal prism, 12 at the truncated octahedron, 7 at the diamond Voronoi cell 16-I,
 1 at the rhombic dodecahedron; 5 not yet traced: the ten-of-diamonds (8-X, 8-XI, 9-VII; no convex pair of it by a point reflection
 or mirror in a face), 8-V (stretched bipyramid; 8-XXIX) and the type-2 hexagon prism (8-II-s). No chain yet ends at the elongated
-dodecahedron. Next: the 118 symbols whose construction is not "a fraction of a parent" (prisms, joins, slices, Koch regions, Parts
-II-III), each given its own step.
+dodecahedron. Second pass (Goldberg's own captions for 6- and 7-, joins parsed): 147 symbols with a parent; 123 traced to a root (72
+parallelepiped, 22 hexagonal prism, 18 truncated octahedron, 10 diamond cell 16-I, 1 rhombic dodecahedron), 24 to check, 48 still
+without a parsed parent (the prisms themselves, Koch regions, honeycomb cells, two-layer cells, slices). Steps marked "to check":
+the PENTAGON PRISMS (which pentagons group into a centrally symmetric hexagon, i.e. a prism that is a Fedorov hexagonal prism), the
+ten-of-diamonds, 8-V, the type-2 hexagon, Goldberg's space-filling octahedron (1977), 5-XII (Part I), the double triangular pyramid
+(Sommerville tetrahedra), the capped quadrilateral prism, the double rhombic dodecahedron and diamond-seven (which join).
+Fable area 7 (added): every to-check step above as one lemma each (a grouping into a parallelohedron, or a proof that none exists).

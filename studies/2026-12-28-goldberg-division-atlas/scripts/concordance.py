@@ -14,6 +14,9 @@ P7 = {'12-I': 'right prism? (row 10,0 corrected; construction from Goldberg 1982
       '12-VIII': '1/2 truncated octahedron', '12-IX': '1/3 16-I', '12-X': 'four 7-XXIX-1 (modified Type 3 hexagonal prism)',
       '12-X-0': 'four 7-XXIX (reduced modified Type 3 hexagonal prism)'}
 for k, v in P7.items(): C.setdefault(k, ['VII', v])
+D67 = json.load(open(os.path.join(HERE, '..', 'results', 'descriptions_5to7.json')))   # Goldberg's captions, Parts I-III scripts
+for k, v in D67.items():
+    if k in C and not isinstance(C[k][1], str) or k not in C or str(C[k][1]).startswith('{'): C[k] = [C.get(k, ['II' if k.startswith('6') else 'III'])[0], v]
 T = targets.load()
 lean = {}
 for f in glob.glob(os.path.join(S, '2026-12-*goldberg*', 'lean', '*.lean')):
@@ -24,6 +27,10 @@ for f in glob.glob(os.path.join(S, '2026-12-*goldberg*', 'lean', '*.lean')):
 def parent(desc):
     m = re.match(r'\s*(1/\d+|\d+/\d+)\s+(?:of\s+)?(?:the\s+)?(.*)', desc)
     if m: return m.group(1), m.group(2).strip()
+    m = re.search(r'(1/\d+|\d+/\d+) of (?:an? |the )?([^,;.(]+)', desc)
+    if m: return m.group(1), m.group(2).strip()
+    m = re.search(r'join of two ([0-9]+-[IVXL]+(?:-[0-9])?)', desc)
+    if m: return '2x', m.group(1)
     m = re.match(r'\s*(two|four|six)\s+(.*)', desc)
     if m: return {'two': '2x', 'four': '4x', 'six': '6x'}[m.group(1)], m.group(2).strip()
     return None, None
