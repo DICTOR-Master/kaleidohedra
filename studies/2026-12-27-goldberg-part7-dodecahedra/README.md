@@ -28,3 +28,12 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   Overlay figures/p7-12VII0-pictorial-fit.png. 12-VII-0 as drawn: a : d : s : h = 232 : 127 : 66 : 35.
 - 12-VI (trapezo-rhombic dodecahedron) and 12-VI-0 (reduced) built exactly from the text (p7_vi.py, FINAL ok; RD control):
   rows as printed (24 edges, 6, 8; 21 edges, 9, 2). Drawing fit still to do.
+
+## Step 2: the honeycomb cells (p7_honeycomb.py, FINAL ok)
+- One exact construction from his text (pp. 80-82): prism over a parallelogram +-u +-v, caps of four quadrilaterals meeting over
+  the point e = b u + a v where the upper layer's edges cross (centre, or eccentric for 12-III); ridge points at u + a v, -u + a v,
+  b u + v, b u - v; each cap face planar exactly when z_apex + z_corner = 2 z_ridge; rises may differ at the two ends; H = 0 gives
+  the -0 forms.
+- Rows as printed: 12-II and 12-II-0 (rectangle), 12-III and 12-III-0 (rhomb, eccentric), 12-VII and 12-VII-0 (parallelogram):
+  four hexagons and eight quadrilaterals, 28 edges, vertices 2, 16; or twelve quadrilaterals, 24 edges, 6, 8. Control 12-IV (RD).
+- Drawing fits (Figs. 2, 6, 7) still to do for 12-II to 12-IV and 12-VII; 12-VII-0 done (step 1).
