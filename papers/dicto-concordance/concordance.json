@@ -1419,6 +1419,36 @@
     "compared_theorems": 68,
     "palomar": "ready, not submitted"
    }
+  },
+  "139": {
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part IV: The Octahedra (8-I to 8-XXXVI). Fifty Shapes Rebuilt Exactly as Parts of Solids That Fill Space; Where the Text and the Table Disagree",
+   "doi": "25677901",
+   "doi_v1": "25677902",
+   "date": "2026-12-27",
+   "version": 1,
+   "notes": [
+    "Published 27 Dec 2026 (Version 1, 10.5281/zenodo.25677902; concept 10.5281/zenodo.25677901; folder papers/2026-12-17-goldberg-revisited-part4). DICTO 27 Dec: read ok subject to pending, then 'all finals for goldberg read ok'. Reconstructions and pieces from drawings marked by colour."
+   ]
+  },
+  "140": {
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part V: The Enneahedra (9-I to 9-XXX). All Forty-One Shapes Rebuilt Exactly, as Parts and Joins of Solids That Fill Space and as Koch's Dirichlet Regions; Where the Text and the Table Disagree",
+   "doi": "25677903",
+   "doi_v1": "25677904",
+   "date": "2026-12-27",
+   "version": 1,
+   "notes": [
+    "Published 27 Dec 2026 (Version 1, 10.5281/zenodo.25677904; concept 10.5281/zenodo.25677903; folder papers/2026-12-23-goldberg-revisited-part5). DICTO 27 Dec: read ok subject to pending, then 'all finals for goldberg read ok'. Reconstructions and pieces from drawings marked by colour."
+   ]
+  },
+  "141": {
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part VI: The Decahedra (10-I to 10-XXVI). Fifteen Shapes Rebuilt Exactly, Fourteen as Parts of Solids That Fill Space; Where the Text and the Table Disagree",
+   "doi": "25677905",
+   "doi_v1": "25677906",
+   "date": "2026-12-27",
+   "version": 1,
+   "notes": [
+    "Published 27 Dec 2026 (Version 1, 10.5281/zenodo.25677906; concept 10.5281/zenodo.25677905; folder papers/2026-12-23-goldberg-revisited-part6). DICTO 27 Dec: read ok subject to pending, then 'all finals for goldberg read ok'. Reconstructions and pieces from drawings marked by colour."
+   ]
   }
  },
  "strands": [
@@ -14480,6 +14510,30 @@
    "doi": "10.5281/zenodo.25677416",
    "concept": "10.5281/zenodo.24992920",
    "adds": "6-XX-1 and 6-XX-2 from Goldberg's drawings, every member in Lean; 6-XIII/6-XIV and six misstatements read against his drawings; 104 compared statements; pieces from drawings and swapped names marked by colour"
+  },
+  {
+   "date": "2026-12-27",
+   "paper": "#139 Goldberg's Space-Fillers Revisited, Part IV: The Octahedra",
+   "version": 1,
+   "doi": "10.5281/zenodo.25677902",
+   "concept": "10.5281/zenodo.25677901",
+   "adds": "50 of 51 symbols rebuilt exactly (8-XXX from his drawing), all 50 fill space in Lean (97 compared theorems, entry 0c69643, Palomar gate passed); 8-XXXVI open with the obstacle named; four self-contradictions of the 1981 paper settled"
+  },
+  {
+   "date": "2026-12-27",
+   "paper": "#140 Goldberg's Space-Fillers Revisited, Part V: The Enneahedra",
+   "version": 1,
+   "doi": "10.5281/zenodo.25677904",
+   "concept": "10.5281/zenodo.25677903",
+   "adds": "all 41 symbols rebuilt exactly (Koch regions from the definition; 9-XIII to 9-XVI from his top views, DICTO's reading), all fill space in Lean (48 compared theorems, entry d9d38fa, Palomar gate passed); 31 formulas, not 30"
+  },
+  {
+   "date": "2026-12-27",
+   "paper": "#141 Goldberg's Space-Fillers Revisited, Part VI: The Decahedra",
+   "version": 1,
+   "doi": "10.5281/zenodo.25677906",
+   "concept": "10.5281/zenodo.25677905",
+   "adds": "15 of 26 symbols rebuilt exactly, 14 fill space in Lean (35 compared theorems, entry 4bf4217, Palomar gate passed); rows of 10-X, 10-XXIV and the 18-hedron impossible, kernel-checked; 11 symbols open"
   }
  ],
  "methods": {
