@@ -93,3 +93,15 @@ equilateral octahedron is two pyramids of the exploded cube tiling, i.e. a regro
 stretched along x = y = z. (2) The regular tetrahedron is not cut but REBUILT: corners of 1/3 edge removed and replaced by caps of
 1/4 height give 16-I (diamond cell), which he then divides. The only Catalan solid he cuts is the rhombic dodecahedron, a filler.
 Consistent with DICTO's principle that every parent is a perfect space-filler.
+
+## Pentagon prisms: which are parts of a Fedorov prism? (scripts/pentaroot.py, results/pentaroot.out; float, a lead)
+A right prism over a tiling pentagon is a part of a Fedorov prism when copies of the pentagon, one per translation class,
+make a convex centrally symmetric hexagon or parallelogram.
+- Type 1 (A + B + C = 2 pi): YES, exactly, for every member. A + B + C = 2 pi makes EA parallel to CD, so D + E = pi; the
+  half-turn about the midpoint of DE gives a copy whose union with the pentagon is the hexagon A B C A' B' C' (the corners at
+  D and E become straight, angle D + E = pi), centrally symmetric by construction and convex because its angles are the
+  pentagon's own. Root: hexagonal prism. (Search control: found in 6 of 6 random members.)
+- Types 2, 3, 4, 5 (4, 3, 4, 6 copies per cell): NO such union among all connected unions of one cell (6 random members
+  each) or of two cells (types 3, 4), in their isohedral tilings. So these prisms are not (so far) parts of a Fedorov solid:
+  their own parent is the prism over a plane tiling, which fills space by a crystallographic group, not by translations.
+  Open: a proof for all unions and all tilings (Fable area 7a), or a special member that groups (e.g. the symmetric ones).
