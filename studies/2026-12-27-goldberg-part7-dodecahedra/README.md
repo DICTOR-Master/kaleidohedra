@@ -82,3 +82,17 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   quarter is NOT affinely Part III's pinwheel 7-XXIX for any median P (all 5040 bijections; only degenerate a = 0 or H = 0
   solutions). Open: either Goldberg splits 12-X another way, or his 7-XXIX family is wider than the pinwheel sixth we built in
   Part III. To check against his 1978 heptahedra text before anything is written. FINAL of p7_x_quarters stays FAIL (honest).
+
+## Step 7: drawing fits for 12-VI, 12-VI-0 (Fig. 7) and 12-IX (Fig. 9)
+- 12-VI / 12-VI-0 (p7_vi_fit.py, job p7vifit002, FINAL ok): Goldberg's front views are seen from slightly above (top cap drawn
+  taller than bottom), so the front view is fitted as the top view tilted about its horizontal axis, same x and same scale.
+  12-VI: top 1.22 px, front 2.39 px (L = 0.673, d = 0.506, hexagon radius 1); rhombic-dodecahedron control front 4.55 px.
+  12-VI-0: top 1.44 px, front 2.73 px (L = d = 0.517); control 5.29 px. Overlay figures/p7-12VI-fit-overlay.png: top and front
+  match line for line. The third (pictorial) view is NOT yet fitted: 5.9-7.9 px for the solids AND the controls, i.e. the
+  free-projection search is failing there; no claim from that view.
+- 12-IX (p7_ix_fit.py job p7ixfit001, then p7ix_sym.py): the 16-I outline fits the top view of Fig. 9 closely, but the third
+  does not yet: best 6.61 px at t = 0.159 after trying all 24 placements of the third under the symmetries of 16-I (control
+  quarter of the rhombic dodecahedron 18.4 px with the free search). Overlay figures/p7-12IX-fit-overlay.png: the outer
+  boundary of the third matches, but Goldberg's interior lines (a horizontal edge at mid-height, a crease from the apex) are
+  not ours. So 12-IX as built (a third of 16-I by 120-degree wedges) is NOT yet matched to Fig. 9: the drawn solid may be cut
+  by different half-planes. Open; nothing claimed.
