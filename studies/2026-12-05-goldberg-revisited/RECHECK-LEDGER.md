@@ -397,3 +397,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   P = (1 - 2f, f, f), exact with the true metric; f = 1/4 is the point measured on Fig. 11. Naming to settle in the paper: Goldberg
   writes "7-XXIX or 7-XXIX-0" (1982 dodecahedra); his heptahedra table (1978) names the prism-extended piece 7-XXIX-1.
 - 12-IX: not yet matched to Fig. 9 (single-view 6.6 px, joint 25.7 px); three-view fit with the cap height free running. Open.
+- 28 Dec, 12-IX (Fig. 9): earlier note "the drawn sector at the apex is 98 degrees" was a misreading: the third's right boundary
+  is the single edge from the apex to (647,465), and the sector is 120.2 degrees, as a third about the viewing axis must be.
+  Resolved by reading all 13 corners across the three views: they are our third's corners; Goldberg's front view omits the
+  axis edge his side view draws. Front-view heights still miss by up to 25 px (open; re-read at 600 dpi).
