@@ -387,3 +387,13 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Result: Fig. 11 stands (the grey solids have eight faces); the chipless heptahedra are new solids with the -s counts whose
   space filling is not shown. Not a full proof over every slope (nine members per type tested). Lead: whether the 10-faced
   union fills space.
+
+## 27-28 Dec 2026: Part VII, mismatches and how they were resolved
+- 12-I row: printed vertices corrected to 10, 0 (study step 1); 12-VII-0 corrected to 6, 8 (step 1); rechecked against the solids.
+- 12-VI front view first fitted at 5.9 px (wrong drawing model: horizontal front view). Resolved: Goldberg's front views are seen
+  from above; fitted as the top view tilted, 2.4 px (12-VI) and 2.7 px (12-VI-0), RD control 4.6 / 5.3 px.
+- 12-X second construction: a first test split 12-X by its mirror plane and found pieces of the right types that are NOT 7-XXIX.
+  Resolved through Part V (one study): Goldberg's four pieces are the pinwheel pieces; 12-X-0 = four 7-XXIX, 12-X = four 7-XXIX-1,
+  P = (1 - 2f, f, f), exact with the true metric; f = 1/4 is the point measured on Fig. 11. Naming to settle in the paper: Goldberg
+  writes "7-XXIX or 7-XXIX-0" (1982 dodecahedra); his heptahedra table (1978) names the prism-extended piece 7-XXIX-1.
+- 12-IX: not yet matched to Fig. 9 (single-view 6.6 px, joint 25.7 px); three-view fit with the cap height free running. Open.
