@@ -128,3 +128,16 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   7-XXIX with f = 1/4 (Part V used f = 1/4 too).
 - This replaces Step 6's open point: the mirror-plane quarters (Step 6) are a different split and are not 7-XXIX; Goldberg's four
   pieces are the pinwheel pieces. Not yet: 12-X (with lateral edges) from four 7-XXIX-1, and P off the medians (not a union of 7-XXIX).
+
+## Connection map: every Part VII shape and the earlier model it comes from (DICTO 28 Dec: one study; he only cut, joined
+## and trimmed paper models he already had; connections make the proofs)
+| Part VII | source model / sibling already built | space filling already proved in Lean (lemma, module) | status here |
+|---|---|---|---|
+| 12-II, 12-II-0, 12-III, 12-III-0, 12-VII, 12-VII-0 | honeycomb prisms; 12-II is the parent of Part IV 8-IX and Part V 9-X ("1/2 rectangular cell 12-II") | cell12* family (Part III HeptaCell, Part IV P4Cell12: cell12Image_fillsSpace for every affine image) | rows exact; 12-VII-0 matched to Fig. 7 |
+| 12-V, 12-V-0 | trapezoidal cell; parent of Part IV 8-XX and Part VI 10-XX | Part IV P4Trap12V / P4Trap12VFam; Part V P5Trap12z | rows as printed |
+| 12-VI, 12-VI-0 | double bee-cell / reduced trapezo-rhombic dodecahedron; parent of Part IV 8-VIII, Part VI 10-XII, 10-XIV, 10-XV, 10-XVI, 10-XVII | Part IV P4Bee (bee_fillsSpace, P4BeeFam); 12-VI-0 tiling in the Part VI entry | top and front matched (2.4, 2.7 px) |
+| 12-VIII | half of the truncated octahedron by a central plane; siblings Part IV 8-XVIII, 8-XIX, 8-XXXI (sixths), Part VI 10-XVIII, 10-XIX | Part VI P6Halves p6_toHalf: EVERY central half of the truncated octahedron fills space | row needs 0 < t < 1/2 (exact); drawing t ~ 0.254 |
+| 12-IX | third of 16-I by half-planes about a 3-fold axis; siblings Part V 9-VIII (the breakpoint third), Part IV 7-XXXVI, 8-XXXII (thirds of the quarter) | 16-I: cell16_fillsSpace (P4Cell16); thirds as for 9-VIII (P5VIII, fillsSpace_inter_of_cover) | rows exact; drawing not matched yet (three-view fit running) |
+| 12-X-0 | union of four Part III pinwheel 7-XXIX (Part V's 66-92 union) | Part III Hepta7XXIX (pin3) + the grouping of the pinwheel layer | settled: P = (1-2f, f, f), f = 1/4 drawn |
+| 12-X | union of four 7-XXIX-1? (test running) / general P: own layer argument (p7_x_tiling.py) | Hepta7XXIX pin3 f g if the union holds | rows exact |
+Lean plan for Part VII: reuse these lemmas (fillsSpace_half, fillsSpace_inter_of_cover, the affine-image lemmas) rather than new tilings.
