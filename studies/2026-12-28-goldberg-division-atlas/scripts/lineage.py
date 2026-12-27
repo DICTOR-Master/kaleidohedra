@@ -78,7 +78,29 @@ def chain(p, seen=()):
     nxt, op, src = STEP[p]
     if nxt == 'to check' or 'to check' in op: return [p, 'TO CHECK']
     return [p] + chain(nxt, seen + (p,))
+SYM = {  # symbols whose construction is not 'a part of X': their own first step (Goldberg's captions / our builds)
+ '6-I': 'quadrilateral prism', '7-I': 'pentagon prism', '7-II': 'pentagon prism', '7-III': 'pentagon prism', '7-IV': 'pentagon prism',
+ '7-V': 'pentagon prism', '7-VI': 'pentagon prism', '7-VII': 'pentagon prism', '7-VIII': 'pentagon prism', '7-IX': 'pentagon prism',
+ '7-II-s': 'pentagon prism', '7-IX-s': 'pentagon prism', '7-II-s-0': 'pentagon prism', '7-III-s-0': 'pentagon prism', '7-IX-s-0': 'pentagon prism',
+ '7-XXVII-1': '7-xxvii', '7-XXVIII-1': '7-xxviii', '7-XXIX-1': '7-xxix', '6-XVI': 'double triangular pyramid',
+ '10-II': 'ten-of-diamonds', '10-XXV': 'ten-of-diamonds', '6-XXI': 'seven-cube star',
+ '8-I': 'hexagon prism type 1', '8-II': 'hexagon prism type 2', '8-III': 'hexagon prism type 3', '8-I-s': 'hexagon prism type 1',
+ '8-I-s-0': 'hexagon prism type 1', '8-II-s-0': 'hexagon prism type 2', '8-III-s-0': 'hexagon prism type 3', '8-I-1-0': 'sliced column',
+ '8-V': '8-v', '8-VI': 'Fedorov: parallelepiped', '8-VI-0': 'triangular prism', '8-XXVII-0': '8-xxvii', '9-XVII': '8-xxvii', '9-XVIII': '8-xxvii-0',
+ '12-II': 'rectangular cell 12-ii', '12-II-0': '12-ii-0', '12-III': 'rhombic cell 12-iii', '12-III-0': '12-iii-0', '12-V': 'trapezoidal cell 12-v',
+ '12-V-0': '12-v-0', '12-VI': 'double bee-cell', '12-VI-0': '12-vi-0', '12-VII': 'parallelogram cell 12-vii', '12-VII-0': 'parallelogram cell 12-vii',
+ '12-IV': 'to check', '12-I': 'to check',
+ '13-I': 'pentagon prism', '13-I-0': 'pentagon prism', '14-VIII': 'pentagon prism', '13-III': 'triangular-prism cell 13-iii', '13-III-0': '13-iii-0',
+ '14-IV': 'Fedorov: hexagonal prism', '14-V': 'Fedorov: hexagonal prism', '13-II': 'double bee-cell', '13-IV': 'Fedorov: hexagonal prism',
+ '13-V': '16-i', '14-VI': 'triangular prism', '14-VII': 'triangular prism', '14-II': 'truncated octahedron', '14-III': 'triangular prism', '16-I': '16-i', '14-I': 'truncated octahedron',
+}
+STEP['hexagon prism type 1'] = ('to check', 'to check: type-1 hexagons (opposite sides parallel and equal when centrally symmetric) pair into a parallelogon?', '')
+STEP['parallelogram cell 12-vii'] = ('Fedorov: parallelepiped', 'two layers of parallelogram prisms, corrugated', 'Goldberg 1981d')
+for k in ('9-XXIII', '9-XXIV', '9-XXV', '9-XXVI', '9-XXVII', '9-XXVIII', '9-XXIX'): SYM[k] = 'Voronoi: orbits of cubic space groups (Koch)'
 C = json.load(open(os.path.join(HERE, '..', 'goldberg-concordance.json')))
+for k, first in SYM.items():
+    if k in C and not C[k]['parent']: C[k]['parent'] = first; C[k]['fraction'] = 'built from'
+    elif k not in C: C[k] = dict(symbol=k, part='1979' if k[:2] in ('13', '14', '16') else '?', construction=first, fraction='built from', parent=first, printed=None, lean=None, siblings=[])
 out = {}
 for sym, r in C.items():
     if not r['parent']: continue

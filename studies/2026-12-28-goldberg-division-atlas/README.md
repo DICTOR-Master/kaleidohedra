@@ -78,3 +78,9 @@ the PENTAGON PRISMS (which pentagons group into a centrally symmetric hexagon, i
 ten-of-diamonds, 8-V, the type-2 hexagon, Goldberg's space-filling octahedron (1977), 5-XII (Part I), the double triangular pyramid
 (Sommerville tetrahedra), the capped quadrilateral prism, the double rhombic dodecahedron and diamond-seven (which join).
 Fable area 7 (added): every to-check step above as one lemma each (a grouping into a parallelohedron, or a proof that none exists).
+
+Third pass (every symbol given a first step; 1979 symbols added): 218 symbols. Traced to a root: 92 parallelepiped, 31 hexagonal
+prism, 21 truncated octahedron, 12 diamond cell 16-I, 7 Koch's cubic-orbit Voronoi regions, 1 rhombic dodecahedron (164). To check:
+50, of which 24 are pentagon prisms (one question: which plane-filling pentagons group into a centrally symmetric hexagon), 7 the
+ten-of-diamonds family, 6 the type-1 and type-2 hexagon prisms, 3 the double rhombic dodecahedron, then single items. Not traced:
+12-I, 12-IV (constructions to read from Fig. 6). Still no chain ends at the elongated dodecahedron.
