@@ -79,7 +79,7 @@ def chain(p, seen=()):
     if nxt == 'to check' or 'to check' in op: return [p, 'TO CHECK']
     return [p] + chain(nxt, seen + (p,))
 SYM = {  # symbols whose construction is not 'a part of X': their own first step (Goldberg's captions / our builds)
- '6-I': 'quadrilateral prism', '7-I': 'pentagon prism', '7-II': 'pentagon prism', '7-III': 'pentagon prism', '7-IV': 'pentagon prism',
+ '6-I': 'quadrilateral prism', '7-I': 'pentagon prism type 1', '7-II': 'pentagon prism', '7-III': 'pentagon prism', '7-IV': 'pentagon prism',
  '7-V': 'pentagon prism', '7-VI': 'pentagon prism', '7-VII': 'pentagon prism', '7-VIII': 'pentagon prism', '7-IX': 'pentagon prism',
  '7-II-s': 'pentagon prism', '7-IX-s': 'pentagon prism', '7-II-s-0': 'pentagon prism', '7-III-s-0': 'pentagon prism', '7-IX-s-0': 'pentagon prism',
  '7-XXVII-1': '7-xxvii', '7-XXVIII-1': '7-xxviii', '7-XXIX-1': '7-xxix', '6-XVI': 'double triangular pyramid',
@@ -96,6 +96,8 @@ SYM = {  # symbols whose construction is not 'a part of X': their own first step
  '13-V': '16-i', '14-VI': 'triangular prism', '14-VII': 'triangular prism', '14-II': 'truncated octahedron', '14-III': 'triangular prism', '16-I': '16-i', '14-I': 'truncated octahedron',
 }
 STEP['unsymmetric dodecahedron'] = ('rhombic cell 12-iii', 'Goldberg 1981d rhombic honeycomb cell with corrugated ends, no mirror (Part III 12 Dec reading, t18_pilot.py, Lean t18_isTiling); quartered by x = 0, y = 0', 'Part III; Goldberg 1978 p. 181, 1981d')
+STEP['pentagon prism type 1'] = ('Fedorov: hexagonal prism', 'two copies (half-turn about the midpoint of DE) make a convex centrally symmetric hexagon, exact (pentaroot.py note)', 'this study')
+STEP['pentagon prism'] = ('to check', 'types 2-5: no convex centrally symmetric union of one or two translation cells (pentaroot.py, float); parent = prism over a plane tiling', '')
 STEP['hexagon prism type 1'] = ('to check', 'to check: type-1 hexagons (opposite sides parallel and equal when centrally symmetric) pair into a parallelogon?', '')
 STEP['parallelogram cell 12-vii'] = ('Fedorov: parallelepiped', 'two layers of parallelogram prisms, corrugated', 'Goldberg 1981d')
 for k in ('9-XXIII', '9-XXIV', '9-XXV', '9-XXVI', '9-XXVII', '9-XXVIII', '9-XXIX'): SYM[k] = 'Voronoi: orbits of cubic space groups (Koch)'
