@@ -8604,6 +8604,16 @@
    "lib": false,
    "conf": "record only",
    "status": "to read"
+  },
+  {
+   "field": "Polyhedra (enumeration)",
+   "cite": "C. Hill, The complete set of noble polyhedra, arXiv:2607.28711v1 (3 Aug 2026); builds on Hess, Brückner, Grünbaum (the name 'noble'), R. Webb (Stella), Mikloweit and the Stella forum, B. Klein",
+   "says": "complete list of noble polyhedra (vertex- and face-transitive, finite, planar faces): exactly 146 besides the stephanoids and disphenoids; computer-assisted proof via coplanarity polynomials of point-group orbits, 'critical' orbits and an equivalence of orbits with the same noble facetings; data with exact orbit locations (minimal polynomials)",
+   "touches": "(1) Vacuus/Resonus paper (DICTO 28 Dec): all but the Platonic solids and disphenoids are self-intersecting, so they are the complete test set for its boundary section on star polyhedra; one face orbit = Resonus of one plane orbit. (2) fair-dice lead 'equal-curvature fair dice besides the noble polyhedra' (study 2026-11-25-inversions LEAD 3): the noble side is now a closed list. (3) method: faceting an orbit through its planes of vertices and their adjacency graphs; 'critical' orbit parameters (extra coplanar sets) are the same kind of event as our special sizes and slider stations (#123, Hybrid-Vacuus table). Not applicable to Goldberg (no space-fillers).",
+   "kind": "lead",
+   "lib": "kaleidohedra-references/hill-2026-noble-polyhedra (pdf + data)",
+   "conf": "read 28 Dec (sections 1-3.1, 5.3, README); data conversion lists 6 suspected misprints, the pdf is the authority",
+   "status": "read"
   }
  ],
  "doi": "10.5281/zenodo.23934363",
