@@ -54,3 +54,8 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   his row (three hexagons, a pentagon, three quadrilaterals, five triangles; 25 edges; vertices 5, 10) for the open ranges of
   wedge positions around t = 1/6 and t = 2/3 (and t < -1); at the breakpoint t = 1/3 a 9-faced part, elsewhere 10-faced parts.
   The 3-fold rotation of 16-I carries the parts onto each other, so each fills space. Drawing fit (Fig. 9) still to do.
+
+## Step 5: 12-V and 12-V-0 (p7_v.py, FINAL ok)
+- 12-V from Part IV's exact rebuild of his Fig. 4 (exact_xx.py; its layer tiling proved exactly in exact_12v_tiling.py). 12-V-0:
+  corners at z = 0 above and below (no lateral edges): twelve quadrilaterals, 24 edges, vertices 6, 8, as printed, at three
+  members with c + g = 2 (equal and unequal caps). 12-V again 28 edges, 2, 16.
