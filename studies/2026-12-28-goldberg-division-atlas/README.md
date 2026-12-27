@@ -129,4 +129,4 @@ DICTO's observation (28 Dec 2026): one reason Goldberg did not apply heptahedra 
 solids was his general disinterest in them. Evidence beside it: within the space-filler series a non-filler has no place in a
 census of convex space-fillers by face count, and he admits one only after turning it into a filler (the equilateral octahedron
 regrouped from cubes; the tetrahedron rebuilt into 16-I). Outside the series he worked on the icosahedron's family (Goldberg 1937,
-the Goldberg polyhedra). Wording for any paper: "the non-fillers had no place in his census", not a claim about his motives.
+the Goldberg polyhedra). Wording for any paper (DICTO decided 28 Dec): present it as evidence, "the non-fillers had no place in his census", not a claim about his motives.
