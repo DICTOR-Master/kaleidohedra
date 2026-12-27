@@ -46,3 +46,20 @@ his constructions and proofs across all his papers, built from a concordance of 
    which of them are divisions or joins of parents now in the concordance.
 6. The chipless 10-faced union (Part III Fig. 11, DICTO 27 Dec): does it fill space?
 Not for Fable: drawing fits (12-IX, Fig. 6 panels) stay with the host searches.
+
+## One construction for 12-VI, 13-II, 14-IV, 14-V, 13-IV (scripts/twolayer.py, half14iv.py; results/twolayer_half14iv.out)
+Goldberg's "two layers of hexagonal prisms" (1979 Figs. 1, 4; 1981 12-VI): the next layer is shifted by s; the interface is an
+L-periodic surface, planar on each region of the overlay of the two hexagon tilings, concave over the lower hexagons and convex over
+the upper ones; found by a linear programme (FLOATS, one generic member each: not yet exact, not yet matched to his plates).
+- control, s at a hexagon corner: three-rhomb bee-cell caps; double cell 12 quadrilaterals, 24 edges, vertices 6, 8 = 12-VI's row.
+- s = half a lattice step: four-region Fejes Toth caps; double cell (mirror ends) 8 hexagons, 6 quadrilaterals, 36 edges, 24 corners
+  of degree 3 = Goldberg's 14-IV row.
+- crossed ridges (bottom cap turned 60 deg): 6 hexagons, 4 pentagons, 4 quadrilaterals = his 14-V faces and text, with 36 edges and
+  24 corners of degree 3: the printed 32 edges and 20 corners do not belong to these faces (they fit 14-V-0's faces).
+- bee-cell top, Fejes Toth bottom (13-II): 2 hexagons, 4 pentagons, 7 quadrilaterals = his TEXT ("seven quadrilaterals, four
+  pentagons and two hexagons"), 30 edges, 19 corners (16 of degree 3, 3 of degree 4); the table row (faces 2, 6, 5; 31 edges;
+  vertices 0,0,0,10) agrees neither with his text nor with itself.
+- 13-IV: among the congruent central halves of 14-IV, exactly one type has 13 faces and 33 edges: a decagon, two heptagons, two
+  hexagons, two pentagons, two quadrilaterals, four triangles; 22 corners of degree 3. So the eight-entry row 1,0,0,2,2,2,2,4 is
+  RIGHT: it counts decagons, nonagons, octagons, ... triangles (the column heading 8,7,6,5,4,3 is too short for this row).
+To do before any claim in a paper: exact rational members, his plates (Figs. 1, 8; Plates 1-2) matched, 14-V-0 and 13-II-0.
