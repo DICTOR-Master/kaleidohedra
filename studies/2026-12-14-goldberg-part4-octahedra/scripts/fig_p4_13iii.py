@@ -35,6 +35,9 @@ print(f'13-III counts and volumes (up, down): {ok1}; half-turn up -> down: {ok2}
 fl = lambda V: np.array([[float(x) for x in p] for p in V])
 U, D = fl(Vu), fl(Vd)
 E1 = np.array([1.5, np.sqrt(3) / 2, 0]); E2 = np.array([0, np.sqrt(3), 0])
+# 27 Dec 2026 (DICTO: reconstructions in their own colour, labelled): 13-III is our construction (Proposition 4), so the whole figure is in blues
+import numpy as _np
+PAL = [_np.array(c) / 255 for c in [(150, 176, 212), (112, 138, 180), (186, 204, 230), (92, 116, 156), (170, 190, 222), (128, 154, 196)]]
 layer = []
 for i in range(-3, 4):
     for j in range(-3, 4):
@@ -51,7 +54,7 @@ pa = pan([(U, PAL[0])]); pb = pan([(U, PAL[0]), (D, PAL[1])]); pc = pan(layer); 
 thv = [fl(V) for V, F in th]; pe = pan(list(zip(explode(thv, 0.9, U.mean(0)), [PAL[0], PAL[4], PAL[5]])))
 labs = ['(a) 13-III over an up triangle', '(b) with its down neighbour', '(c) one layer', '(d) two layers', '(e) 8-XIV: three thirds']
 Tt = 380; cv = Image.new('RGB', (5 * Tt + 40, Tt + 150), 'white'); dr = ImageDraw.Draw(cv)
-dr.text((20, 14), "Goldberg's 13-III rebuilt (Proposition 4) and its thirds 8-XIV", fill=(30, 30, 30), font=font(28, True))
+dr.text((20, 14), "Goldberg's 13-III rebuilt (Proposition 4) and its thirds 8-XIV", fill=(30, 30, 30), font=font(28, True)); dr.text((26 + dr.textlength("Goldberg's 13-III rebuilt (Proposition 4) and its thirds 8-XIV", font=font(28, True)), 20), 'OUR RECONSTRUCTION', fill=(40, 70, 130), font=font(22, True))
 for i, (im, lb) in enumerate(zip([pa, pb, pc, pd, pe], labs)):
     cv.paste(im.resize((Tt, Tt), Image.LANCZOS), (20 + i * Tt, 60)); dr.text((26 + i * Tt, 66 + Tt), lb, fill=(40, 40, 40), font=font(18, True))
 lg = Image.open(LOGO).convert('RGBA'); lg.thumbnail((60, 60)); cv.paste(lg, (cv.width - lg.width - 14, cv.height - lg.height - 8), lg)

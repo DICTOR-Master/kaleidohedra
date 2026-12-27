@@ -69,7 +69,7 @@ print("grid points of the period in no copy:", miss); ok &= miss == 0
 L = 3.0; S = np.diag([L, np.sqrt(3), 1.0])
 tr = lambda P: np.array([[float(x) for x in p] for p in P]) @ S
 hexp = tr([(x, y, z) for x in (0, 1) for (y, z) in [(0, 1), (F(1, 2), F(1, 2)), (F(1, 2), F(-1, 2)), (0, -1), (F(-1, 2), F(-1, 2)), (F(-1, 2), F(1, 2))]])
-pieces = [tr(c) for c in cop]; cols = [PAL[0], PAL[1], PAL[2], PAL[3]]
+pieces = [tr(c) for c in cop]; cols = [np.array(c) / 255 for c in [(162, 198, 152), (190, 190, 186), (165, 165, 160), (140, 140, 136)]]   # 27 Dec 2026: the piece green (built from his drawing), its copies grey
 R1 = view(np.array([-0.55, 0.7, 0.45]) / np.linalg.norm([-0.55, 0.7, 0.45]))
 def fit(Vs, c, pad=1.08): return max(np.abs(((V - c) @ R1.T)[:, :2]).max() for V in Vs) * pad
 c0 = hexp.mean(0)
@@ -84,5 +84,5 @@ sheet([(A, '(a) 8-XXX in the hexagonal prism', 'z9 = -3/4, L = 3; 3113-(12), 18 
        (B, '(b) one period: four copies', 'the piece, its mirror, and both turned\nover and moved by L/2'),
        (Cc, '(c) the four copies pulled apart', 'the half-column y >= 0 holds the piece\nand its turned-over copy'),
        (D, '(d) two periods of the column', 'the columns stack in the hexagonal\nhoneycomb (lattice (L,0,0), (0,sqrt3,0), (0,sqrt3/2,3/2))')],
-      2, "8-XXX from Goldberg's drawing and its column", out=OUT)
+      2, "8-XXX from Goldberg's drawing and its column", out=OUT, key=[((162, 198, 152), (45, 105, 45), 'the piece, built from his drawing'), ((180, 180, 176), (80, 80, 80), 'its copies')])
 print('FINAL ok' if ok else 'FINAL FAIL')

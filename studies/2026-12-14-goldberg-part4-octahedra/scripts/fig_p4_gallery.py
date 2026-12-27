@@ -61,7 +61,7 @@ NAME = {'8-I': 'right prism, hexagon type 1', '8-II': 'right prism, hexagon type
         '8-XXIV': '1/8 square prism (sliced 7-XXVII)', '8-XXV': '1/12 hexagonal prism (sliced 7-XXVIII)', '8-XXVI': '1/6 triangular prism (sliced 7-XXIX)',
         '8-XXVII': '1/6 truncated octahedron', '8-XXVII-0': '8-XXVII, bottom prism removed', '8-XXVIII': '1/2 symmetric pentagonal prism',
         '8-XXIX': '1/2 of 8-V', '8-XXXII': '1/12 of 16-I', '8-XXXIII': '1/4 of 16-I', '8-XXXIV': '1/4 of 16-I', '8-XXXV': '1/2 pencil cube', '8-XXX': '1/4 hexagonal prism (column)'}
-NOTE = {'8-XXX': 'from his drawing', '8-I-1-0': 'named in the text; no table row', '8-XI': 'Goldberg\'s text says 1/2', '8-VI-0': 'by his Section 6 (fusion)'}
+NOTE = {'8-I-1-0': 'named in the text; no table row', '8-XI': 'Goldberg\'s text says 1/2', '8-VI-0': 'by his Section 6 (fusion)'}
 
 allok = True
 for name, P, want in (('8-I', C.HEX1, lambda t: 1 in t), ('8-II', C.HEX2, lambda t: 2 in t and 1 not in t), ('8-III', C.HEX3, lambda t: 3 in t and 1 not in t)):
@@ -95,6 +95,9 @@ _j = [s_ for s_, _ in CAT].index('8-XXIX') + 1
 CAT = CAT[:_j] + [('8-XXX', lambda: X30)] + CAT[_j:]
 DRAWMAP = {'8-XXX': np.diag([3.0, np.sqrt(3), 1.0])}   # frame (x/L, y/sqrt3, z) -> true shape at L = 3
 C.MEMBER.update({'8-XXX': 'z9 = -3/4 (drawing), frame x/L, y/sqrt3', '8-II-s': 'symmetric 8-II, cos t = 3/5, half slope', '8-II-s-0': 'critical slope', '8-III-s': 'symmetric 8-III, half slope', '8-III-s-0': 'critical slope'})
+# 27 Dec 2026 (DICTO: reconstructions and doubtful constructions in different colours, clearly labelled)
+KINDS = {'recon': ((150, 176, 212), (40, 70, 130), 'our reconstruction'), 'drawing': ((162, 198, 152), (45, 105, 45), 'built from his drawing')}
+MARK = {'8-XXX': 'drawing', '8-XIV': 'recon'}   # 8-XIV: a third of 13-III, whose construction is ours (Proposition 4)
 for sym, fn in CAT:
     P = fn(); nf, ne, fv, allv = combin(P)
     E0, fv0 = TEXT.get(sym) or GOLD.get(sym, (None, None))
@@ -104,14 +107,15 @@ for sym, fn in CAT:
     if not ok: continue
     V = np.array([[float(x) for x in p] for p in P])
     if sym in DRAWMAP: V = V @ DRAWMAP[sym]
-    Rv = best_view(V); im = panel([(V, PAL[0])], Rv, size=700, pad=1.08)
+    Rv = best_view(V); im = panel([(V, np.array(KINDS[MARK[sym]][0]) / 255 if sym in MARK else PAL[0])], Rv, size=700, pad=1.08)
     l1 = f'{NAME[sym]} · {fv0}'
     lines = [l1] if meas.textlength(l1, font=font(15)) <= CELL - 14 else [NAME[sym], fv0]
     if sym in NOTE: lines = [l1, NOTE[sym]] if len(lines) == 1 else [NAME[sym], fv0 + ' · ' + NOTE[sym]]
     for ln in lines:
         if meas.textlength(ln, font=font(15)) > CELL - 10: print('  label too wide:', ln)
-    cells.append((im, sym, '\n'.join(lines)))
-note = ('One member of each exact construction; 8-XXX from his drawing. Not drawn: 8-XXXVI (not found); 8-I-1-0 and 8-I-2-0 (no table rows; Figure 7).')
-sheet(cells, 8, f"Goldberg's space-filling octahedra (1981), rebuilt exactly: {len(cells)} symbols", cell=CELL, lab=62, out=OUT, note=note)
+    cells.append((im, sym, '\n'.join(lines)) + (((KINDS[MARK[sym]][2], KINDS[MARK[sym]][1]),) if sym in MARK else ()))
+note = ('One member of each exact construction. Not drawn: 8-XXXVI (not found); 8-I-1-0 and 8-I-2-0 (no table rows; Figure 7).')
+KEY = [((201, 180, 138), (80, 80, 80), "Goldberg's construction")] + [KINDS[k] for k in ('drawing', 'recon')]
+sheet(cells, 8, f"Goldberg's space-filling octahedra (1981), rebuilt exactly: {len(cells)} symbols", cell=CELL, lab=80, out=OUT, note=note, key=KEY)
 print(f'drawn {len(cells)} of {len(CAT)}')
 print('FINAL ok' if allok and len(cells) == len(CAT) == 50 else 'FINAL FAIL')

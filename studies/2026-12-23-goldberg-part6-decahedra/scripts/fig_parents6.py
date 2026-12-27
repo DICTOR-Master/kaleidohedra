@@ -24,7 +24,7 @@ cells = []; M74 = FC.Mof(G74)
 for nm, V, lab, inframe in rows:
     Vf = np.array([[float(x) for x in p] for p in V])
     if inframe: Vf = Vf @ M74.T
-    im = FC.panel([(Vf, FC.PAL[1])], FC.best_view(Vf), size=700, pad=1.08)
+    im = FC.panel([(Vf, np.array([176, 176, 170]) / 255)], FC.best_view(Vf), size=700, pad=1.08)
     cells.append((im, nm, lab))
 FC.sheet(cells, 4, "The parents of Goldberg's decahedra, rebuilt exactly", cell=340, lab=62, out=OUTPNG,
          note='One member of each parent family, as in Section 4.')

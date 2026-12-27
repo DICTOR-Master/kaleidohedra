@@ -102,14 +102,17 @@ if OUT:
     cells = []; CELL = 340
     meas = FC.ImageDraw.Draw(FC.Image.new('RGB', (10, 10)))
     M74 = FC.Mof(G74) if G74 is not None else None
+    # 27 Dec 2026 (DICTO: reconstructions and doubtful constructions in different colours, clearly labelled), from the drawing check (p6_drawfit.py)
+    KINDS = {'mismatch': ((224, 158, 152), (150, 40, 35), 'not matched to his drawing'), 'proportion': ((132, 196, 192), (20, 105, 100), 'his drawing: other proportions')}
+    MARK = {'10-XIV': 'mismatch', '10-XV': 'mismatch', '10-XVII': 'mismatch', '10-XX': 'mismatch', '10-XII': 'proportion', '10-XVI': 'proportion'}
     for sym, V, fp, inframe in drawn:
         Vf = np.array([[float(x) for x in p] for p in V])
         if inframe: Vf = Vf @ M74.T
-        Rv = FC.best_view(Vf); im = FC.panel([(Vf, FC.PAL[0])], Rv, size=700, pad=1.08)
+        Rv = FC.best_view(Vf); im = FC.panel([(Vf, np.array(KINDS[MARK[sym]][0]) / 255 if sym in MARK else FC.PAL[0])], Rv, size=700, pad=1.08)
         l1 = f'{NAME[sym]} · {fp}'
         lines = [l1] if meas.textlength(l1, font=FC.font(15)) <= CELL - 14 else [NAME[sym], fp]
-        cells.append((im, sym, '\n'.join(lines)))
+        cells.append((im, sym, '\n'.join(lines)) + (((KINDS[MARK[sym]][2], KINDS[MARK[sym]][1]),) if sym in MARK else ()))
     note = ('One member of each construction. Not drawn: 10-I, 10-III to 10-XI, 10-XXIV (not rebuilt; Section 6).')
-    FC.sheet(cells, 5, f"Goldberg's space-filling decahedra (1982), rebuilt exactly: {len(cells)} symbols", cell=CELL, lab=62, out=OUT, note=note)
+    FC.sheet(cells, 5, f"Goldberg's space-filling decahedra (1982), rebuilt exactly: {len(cells)} symbols", cell=CELL, lab=80, out=OUT, note=note, key=[((201, 180, 138), (80, 80, 80), "Goldberg's construction, agrees with his drawing"), KINDS['proportion'], KINDS['mismatch']])
     print('drawn', len(cells), 'to', OUT)
 print('FINAL ok' if allok else 'FINAL FAIL')

@@ -75,19 +75,26 @@ def panel(items, R, glass=None, size=700, pad=1.10, center=None, lim=None):
     if lim is None: lim = np.abs(proj[:, :2]).max() * pad
     return render(items, R, lim, c, glass, size)
 
-def sheet(cells, cols, title, cell=420, lab=58, out='out.png', note=None, logo=True, titlesz=24):
+def sheet(cells, cols, title, cell=420, lab=58, out='out.png', note=None, logo=True, titlesz=24, key=None):
     """cells: list of (PIL image or None, label (bold), sublabel lines). Writes the card with the DICTO mark."""
     rows = (len(cells) + cols - 1) // cols
-    top = 52 + (26 if note else 0)
+    top = 52 + (26 if note else 0) + (26 if key else 0)
     W = cols * cell + 40; Hh = top + rows * (cell + lab) + 16 + (50 if logo else 0)
     cv = Image.new('RGB', (W, Hh), 'white'); dr = ImageDraw.Draw(cv)
     dr.text((20, 12), title, fill=(30, 30, 30), font=font(titlesz, True))
     if note: dr.text((20, 44), note, fill=(90, 90, 90), font=font(17, it=True))
-    for i, (im, t1, t2) in enumerate(cells):
+    if key:   # 27 Dec 2026: colour key, list of (tone, ink, label)
+        kx, ky = 20, 44 + (26 if note else 0); dr.text((kx, ky), 'Colour key:', fill=(30, 30, 30), font=font(16)); kx += 100
+        for tone, ink, lb in key:
+            dr.rectangle((kx, ky + 2, kx + 16, ky + 18), fill=tone, outline=(60, 60, 60)); dr.text((kx + 22, ky), lb, fill=ink, font=font(16)); kx += 44 + int(dr.textlength(lb, font=font(16)))
+    for i, cl in enumerate(cells):
+        im, t1, t2 = cl[:3]; mk = cl[3] if len(cl) > 3 else None
         r, c = divmod(i, cols); x = 20 + c * cell; y = top + r * (cell + lab)
         if im is not None: cv.paste(im.resize((cell, cell), Image.LANCZOS), (x, y))
         if t1: dr.text((x + 8, y + cell + 2), t1, fill=(30, 30, 30), font=font(18, True))
-        for li, t in enumerate((t2 or '').split('\n')[:2]): dr.text((x + 8, y + cell + 24 + 17 * li), t, fill=(80, 80, 80), font=font(15))
+        tl = (t2 or '').split('\n')[:2]
+        for li, t in enumerate(tl): dr.text((x + 8, y + cell + 24 + 17 * li), t, fill=(80, 80, 80), font=font(15))
+        if mk: dr.text((x + 8, y + cell + 24 + 17 * len(tl)), mk[0].upper(), fill=mk[1], font=font(15))
     if logo:
         lg = Image.open(LOGO).convert('RGBA'); lg.thumbnail((56, 56)); cv.paste(lg, (W - lg.width - 14, Hh - lg.height - 8), lg)
         dr.text((W - lg.width - 210, Hh - 34), 'DICTO · dictospheres.com', fill=(120, 110, 95), font=font(14))
