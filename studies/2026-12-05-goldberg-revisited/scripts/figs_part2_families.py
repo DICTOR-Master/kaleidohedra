@@ -1,11 +1,13 @@
 # Part II figures: the parametric families as small multiples. For each of the twenty families with free parameters, four members
 # across the range of Theorem 1 (Table 2), each built exactly from Goldberg's construction (6-VII from the corners of goldberg6VII
-# in the Lean statement file, which hold for every trigonal rhombohedron; 6-XX-0 ours), drawn in one view per family at one scale.
+# in the Lean statement file, which hold for every trigonal rhombohedron; 6-XX-0 from his drawing), drawn in one view per family at one scale.
 # Exact checks per member: inside the Lean range; six faces; the numbers of corners and edges of the family; positive volume.
 # Two cards: the prisms (6-I to 6-V-0) and the cut pieces (6-VII to 6-XXI). With Claude (Anthropic).
 # Usage: figs_part2_families.py OUT_A.png OUT_B.png
 import sys
 from figs_part2_common import *
+MARK = {'6-XX-0': 'drawing', '6-XIII': 'naming', '6-XIV': 'naming'}
+MARKK = {'drawing': ((162, 198, 152), (45, 105, 45), 'built from his drawing'), 'naming': ((236, 140, 96), (165, 60, 20), 'his drawings swap the names')}
 OUTA, OUTB = sys.argv[1], sys.argv[2]
 h = Fr(1, 2); q = Fr(1, 4)
 def lean7(r, s):
@@ -35,7 +37,7 @@ FAM = [  # key, name, parameter names, members, Lean range
  ('6-XVII', 'ungulated quadrilateral pyramid', 't', [(q,), (h,), (1,), (3,)], lambda m: m[0] > 0),
  ('6-XVIII', 'truncated pentagonal prism', 'w, b, c, L, dx', [(1, 1, 1, 3, 0), (2, 1, 3, 2, 1), (1, 2, h, 2, 0), (1, h, 2, 3, -1)], lambda m: min(m[:4]) > 0),
  ('6-XIX', 'ungulated triangular prism', 'w, c, L, dx, e', [(1, 2, 2, 0, h), (2, 1, 3, 1, 1), (1, 2, 2, 0, q), (1, 1, 3, 1, Fr(3, 4))], lambda m: min(m[:3]) > 0 and 0 < m[4] < m[0]),
- ('6-XX-0', 'double triangular pyramid (ours)', 'λ', [(h,), (1,), (2,), (3,)], lambda m: m[0] > 0),
+ ('6-XX-0', 'double triangular pyramid', 'λ', [(h,), (1,), (2,), (3,)], lambda m: m[0] > 0),
  ('6-XXI', 'frustum of a rhombic pyramid', 'λ', [(h,), (1,), (Fr(3, 2),), (2,)], lambda m: m[0] > 0)]
 ok = True; blocks = []
 for key, name, pn, mems, rng in FAM:
@@ -49,7 +51,9 @@ for key, name, pn, mems, rng in FAM:
     good &= key != '6-XIV' or ref == (7, 11); ok &= good
     G = Gof(key); Vs = [npts(P, G) for P in Ps]; R = best_view(Vs[0])
     lim = max(np.abs(((V - V.mean(0)) @ R.T)[:, :2]).max() for V in Vs) * 1.12
-    ims = [render([(V, PAL[0] if key != '6-XX-0' else PAL[2])], R, lim, V.mean(0), size=360) for V in Vs]
+    # 27 Dec 2026 (DICTO): marked pieces in their own colours, labelled: 6-XX-0 built from his drawing (green); 6-XIII, 6-XIV named as in his text, his drawings swap the names (orange)
+    tone = np.array(MARKK[MARK[key]][0]) / 255 if key in MARK else PAL[0]
+    ims = [render([(V, tone)], R, lim, V.mean(0), size=360) for V in Vs]
     blocks.append((key, name, pn, mems, ims, ref))
 def label(m): return ', '.join(fr(x) for x in m) if len(m) < 6 else 'B (%s, 0), C (%s, %s), D (%s, %s)\nlateral (%s, %s, %s)' % tuple(fr(x) for x in m)
 def card(blks, title, out):
@@ -61,7 +65,8 @@ def card(blks, title, out):
         r, c = divmod(i, 2); x0 = 20 + c * (bw + 10); y0 = 80 + r * (HD + T + LB + 18)
         dr.text((x0 + 4, y0 + 4), key, fill=(30, 30, 30), font=font(30, True))
         kw = dr.textlength(key, font=font(30, True))
-        dr.text((x0 + 16 + kw, y0 + 10), '%s · %d edges · %s' % (name, ref[1], pn), fill=(80, 80, 80), font=font(24))
+        hdr = '%s · %d edges · %s' % (name, ref[1], pn); dr.text((x0 + 16 + kw, y0 + 10), hdr, fill=(80, 80, 80), font=font(24))
+        if key in MARK: dr.text((x0 + 30 + kw + dr.textlength(hdr, font=font(24)), y0 + 10), MARKK[MARK[key]][2].upper(), fill=MARKK[MARK[key]][1], font=font(22, True))
         for j, (im, m) in enumerate(zip(ims, mems)):
             xx = x0 + j * T; cv.paste(im.resize((T, T), Image.LANCZOS), (xx, y0 + HD))
             for li, lt in enumerate(label(m).split('\n')):

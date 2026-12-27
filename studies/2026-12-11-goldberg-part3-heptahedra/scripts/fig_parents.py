@@ -37,6 +37,9 @@ C18 = cell(1.0, 1.0, 0.3, 0.7); C18 = C18[ConvexHull(C18).vertices]
 Q18 = clip(clip(C18, np.array([-1.0, 0, 0]), 0), np.array([0, -1.0, 0]), 0)
 S4 = np.array([[0, -1, 0], [1, 0, 0], [0, 0, -1.0]])
 CASES.append(('7-XVIII: a quarter of the 1981 cell', C18, [Q18 @ np.linalg.matrix_power(S4, j).T for j in range(4)]))
+# 27 Dec 2026 (DICTO: reconstructions and doubtful constructions in different colours, clearly labelled): marked pieces
+MARK = {'7-XV': 'recon', '7-XV-0': 'recon', '7-XVIII': 'reading', '7-XVIII-0': 'reading'}
+KIND = {'recon': ((150, 176, 212), (40, 70, 130), 'our reconstruction'), 'reading': ((190, 168, 212), (90, 55, 130), 'our reading of his text')}
 ok = True; rows = []
 for name, parent, copies in CASES:
     if parent is None: parent = np.vstack(copies)
@@ -53,7 +56,9 @@ dr.text((20, 16), 'Pieces in their parents: assembled and pulled apart', fill=(3
 for i, (name, parent, copies) in enumerate(rows):
     x0 = 20 + (i % 2) * W; y0 = 80 + (i // 2) * (HD + T)
     dr.text((x0 + 4, y0 + 4), name, fill=(30, 30, 30), font=font(24, True))
-    R = view(np.array([0.5, -0.6, 0.62]) / np.linalg.norm([0.5, -0.6, 0.62])) if '7-XIII' in name else best_view(parent); cols = [PAL[0]] + PAL[1:len(copies)]
+    mk = MARK.get(name.split(':')[0])
+    if mk: dr.text((x0 + 14 + dr.textlength(name, font=font(24, True)), y0 + 6), KIND[mk][2].upper(), fill=KIND[mk][1], font=font(20, True))
+    R = view(np.array([0.5, -0.6, 0.62]) / np.linalg.norm([0.5, -0.6, 0.62])) if '7-XIII' in name else best_view(parent); cols = [np.array(KIND[mk][0]) / 255 if mk else PAL[0]] + [np.array(g) / 255 for g in ((190, 190, 186), (165, 165, 160), (140, 140, 136))][:len(copies) - 1]   # copies grey: colour marks only the piece
     ex = explode(copies, 1.0 if ('7-XIII' in name or '7-XVIII' in name) else 0.55)
     lim = max(np.abs(((V - parent.mean(0)) @ R.T)[:, :2]).max() for V in ex) * 1.08
     a = render([(V, c) for V, c in zip(copies, cols)], R, lim, parent.mean(0), size=520)

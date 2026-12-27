@@ -58,7 +58,7 @@ def draw(ax, V, P, X, p, npar, names, title):
             # order the face corners around their centre for a fill
             u = V[idx] - c; e1 = u[0] / np.linalg.norm(u[0]); e2 = np.cross(n, e1)
             order = np.argsort(np.arctan2(u @ e2, u @ e1))
-            ax.fill(*P[np.array(idx)[order]].T, color='#c9b77a', alpha=0.25, lw=0)
+            ax.fill(*P[np.array(idx)[order]].T, color='#a2c698', alpha=0.45, lw=0)
     for k, nm in enumerate(names):
         ax.annotate(nm, P[k], xytext=(7, -7), textcoords='offset points', fontsize=11, color='#7a1f1f')
     ax.set_title(title, fontsize=11)

@@ -11,6 +11,12 @@ from PIL import Image, ImageDraw, ImageFont
 d = json.load(open(PJ)); PREFIX = os.environ.get('PREFIX', '5-'); keys = [k for k in d if k.startswith(PREFIX) and isinstance(d[k], dict) and 'certificate_data' in d[k]]
 panels = []
 TONE = np.array([201, 180, 138]) / 255
+# 27 Dec 2026 (DICTO: reconstructions and doubtful constructions in different colours, clearly labelled): MARKS=file.json maps a symbol
+# to one kind; the piece takes that kind's colour, its label line says the kind, and a key is printed under the title. Unset: unchanged.
+KINDS = {'recon': ((150, 176, 212), (40, 70, 130), 'our reconstruction'), 'reading': ((190, 168, 212), (90, 55, 130), 'our reading of his text'),
+         'drawing': ((162, 198, 152), (45, 105, 45), 'built from his drawing'), 'mismatch': ((224, 158, 152), (150, 40, 35), 'not as he drew it'),
+         'naming': ((236, 140, 96), (165, 60, 20), 'his drawings swap the names')}
+MARKS = json.load(open(os.environ['MARKS'])) if os.environ.get('MARKS') else {}
 for k in keys:
     e = d[k]; G = np.array([[float(sp.sympify(x)) for x in row] for row in e['metric_G']])
     M = np.linalg.cholesky(G).T
@@ -28,19 +34,27 @@ for k in keys:
         key = (cnt, score)
         if best is None or key > best[0]: best = (key, dvec)
     Rv = view(best[1]); proj = (P - c) @ Rv.T; lim = np.abs(proj[:, :2]).max() * 1.18
-    im = render([(P, TONE)], Rv, lim, c)
+    im = render([(P, np.array(KINDS[MARKS[k]][0]) / 255 if k in MARKS else TONE)], Rv, lim, c)
     panels.append((im, k, e.get('goldberg_name') or e.get('caption') or e.get('goldberg_caption') or e.get('name') or ''))
 cols = int(os.environ.get("COLS", 5)); rows = (len(panels) + cols - 1) // cols; s = W1 // 3
-cv = Image.new('RGB', (cols * s + 40, rows * (s + 62) + 70), 'white'); dr = ImageDraw.Draw(cv)
+TOP = 28 if MARKS else 0; RH = s + (78 if MARKS else 62)
+cv = Image.new('RGB', (cols * s + 40, rows * RH + 70 + TOP), 'white'); dr = ImageDraw.Draw(cv)
 fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 20); fr = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 14)
 dr.text((20, 10), os.environ.get('TITLE', "Goldberg's 19 space-filling pentahedra (1972, 1974), rebuilt exactly from his constructions"), fill=(30, 30, 30), font=fb)
+if MARKS:
+    kx = 20; dr.text((kx, 40), 'Colour key:', fill=(30, 30, 30), font=fr); kx += 95
+    for kind in [('goldberg', None)] + [(m, None) for m in KINDS if m in MARKS.values()]:
+        tone, ink, lab = ((201, 180, 138), (80, 80, 80), "Goldberg's construction") if kind[0] == 'goldberg' else KINDS[kind[0]]
+        dr.rectangle((kx, 41, kx + 16, 57), fill=tone, outline=(60, 60, 60)); dr.text((kx + 22, 40), lab, fill=ink, font=fr); kx += 34 + int(dr.textlength(lab, font=fr)) + 18
 for i, (im, k, name) in enumerate(panels):
-    r, c = divmod(i, cols); x = 20 + c * s; y = 45 + r * (s + 62)
+    r, c = divmod(i, cols); x = 20 + c * s; y = 45 + TOP + r * RH
     cv.paste(im.resize((s, s), Image.LANCZOS), (x, y)); dr.text((x + 6, y + s + 2), k, fill=(30, 30, 30), font=fb)
     words = name.split(); lines = ['']
     for w in words:
         if len(lines[-1]) + len(w) > 36: lines.append('')
         lines[-1] += (' ' if lines[-1] else '') + w
-    for li, t in enumerate(lines[:2]): dr.text((x + 6, y + s + 24 + 15 * li), t, fill=(80, 80, 80), font=fr)
+    lines = lines[:2]; nl = len(lines)
+    if k in MARKS: lines = lines + [KINDS[MARKS[k]][2].upper()]
+    for li, t in enumerate(lines): dr.text((x + 6, y + s + 24 + 15 * li), t, fill=(KINDS[MARKS[k]][1] if (k in MARKS and li == nl) else (80, 80, 80)), font=fr)
 lg = Image.open(LOGO).convert('RGBA'); lg.thumbnail((60, 60)); cv.paste(lg, (cv.width - lg.width - 10, 6), lg)
 cv.save(OUT); print(len(panels), 'pentahedra'); print('FINAL ok' if len(panels) == int(os.environ.get('EXPECT', 19)) and os.path.getsize(OUT) > 10000 else 'FINAL FAIL')

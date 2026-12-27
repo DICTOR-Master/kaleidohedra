@@ -81,6 +81,9 @@ addfam('7-XVIII-0', 'a, u, v', [('%g, %g, %g' % p, q4(cell(0.0, *p))) for p in (
 fam.pop('7-X', None); fam.pop('7-X-0', None)                                # as drawn: type-3 halves (gallery_supplement.py t3half)
 addfam('7-X', 'h, m', [('%g, %g' % p, t3half(*p)) for p in ((0.6, 0.9), (0.6, 1.2), (0.6, 2.0), (1.0, 1.5))], (10, 7, 15))
 addfam('7-X-0', 'h', [('%g' % h, t3half(h, h)) for h in (0.4, 0.6, 0.9, 1.3)], (9, 7, 14))
+# 27 Dec 2026 (DICTO: reconstructions and doubtful constructions in different colours, clearly labelled): marked pieces
+MARK = {'7-XV': 'recon', '7-XV-0': 'recon', '7-XVIII': 'reading', '7-XVIII-0': 'reading'}
+KIND = {'recon': ((150, 176, 212), (40, 70, 130), 'our reconstruction'), 'reading': ((190, 168, 212), (90, 55, 130), 'our reading of his text')}
 ok = True; blocks = []
 for k in ORDER:
     if k not in fam: continue
@@ -89,7 +92,8 @@ for k in ORDER:
     if not mems: continue
     Vs = [V for _, V in mems]; R = best_view(Vs[0])
     lim = max(np.abs(((V - V.mean(0)) @ R.T)[:, :2]).max() for V in Vs) * 1.12
-    ims = [render([(V, PAL[0])], R, lim, V.mean(0), size=360) for V in Vs]
+    tone = np.array(KIND[MARK[k]][0]) / 255 if k in MARK else PAL[0]
+    ims = [render([(V, tone)], R, lim, V.mean(0), size=360) for V in Vs]
     ne = '%d edges (printed %d)' % (EXACT[k][0], TAB[k]['edges']) if k in EXACT else '%s edges' % TAB[k]['edges']
     blocks.append((k, TAB[k]['name'], pn, [l for l, _ in mems], ims, ne))
 def card(blks, title, out):
@@ -100,7 +104,9 @@ def card(blks, title, out):
     for i, (key, name, pn, labs, ims, ne) in enumerate(blks):
         r, c = divmod(i, 2); x0 = 20 + c * (bw + 10); y0 = 80 + r * (HD + T + LB + 18)
         dr.text((x0 + 4, y0 + 4), key, fill=(30, 30, 30), font=font(30, True)); kw = dr.textlength(key, font=font(30, True))
-        dr.text((x0 + 16 + kw, y0 + 10), '%s · %s · %s' % (name[0].lower() + name[1:] if name[0].isupper() and not name.startswith('(') else name, ne, pn), fill=(80, 80, 80), font=font(22))
+        hdr = '%s · %s · %s' % (name[0].lower() + name[1:] if name[0].isupper() and not name.startswith('(') else name, ne, pn)
+        dr.text((x0 + 16 + kw, y0 + 10), hdr, fill=(80, 80, 80), font=font(22))
+        if key in MARK: dr.text((x0 + 30 + kw + dr.textlength(hdr, font=font(22)), y0 + 10), KIND[MARK[key]][2].upper(), fill=KIND[MARK[key]][1], font=font(22, True))
         for j, (im, lt) in enumerate(zip(ims, labs)):
             xx = x0 + j * T; cv.paste(im.resize((T, T), Image.LANCZOS), (xx, y0 + HD))
             parts = [lt] if len(lt) < 26 else [', '.join(lt.split(', ')[:len(lt.split(', ')) // 2]) + ',', ', '.join(lt.split(', ')[len(lt.split(', ')) // 2:])]
