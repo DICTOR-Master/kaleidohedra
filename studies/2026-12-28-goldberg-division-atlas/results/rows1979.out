@@ -1,0 +1,16 @@
+16-I      F 16 sides 60 2E 60 degrees 60 V 16 (Euler wants 16)  ok
+14-I      F 14 sides 72 2E 72 degrees 72 V 24 (Euler wants 24)  ok
+14-II     F 14 sides 72 2E 72 degrees 72 V 24 (Euler wants 24)  ok
+14-III    F 14 sides 60 2E 60 degrees 60 V 18 (Euler wants 18)  ok
+14-IV     F 14 sides 72 2E 72 degrees 72 V 24 (Euler wants 24)  ok
+14-V      F 14 sides 72 2E 64 degrees 60 V 20 (Euler wants 20)  FAILS sides=2E, degrees=2E
+14-VI     F 14 sides 72 2E 72 degrees 72 V 24 (Euler wants 24)  ok
+14-VII    F 14 sides 66 2E 66 degrees 66 V 21 (Euler wants 21)  ok
+14-VIII   F 14 sides 72 2E 72 degrees 72 V 24 (Euler wants 24)  ok
+13-I      F 13 sides 64 2E 64 degrees 64 V 21 (Euler wants 21)  ok
+13-I-0    F 13 sides 60 2E 60 degrees 60 V 19 (Euler wants 19)  ok
+13-II     F 13 sides 62 2E 62 degrees 30 V 10 (Euler wants 20)  FAILS degrees=2E, Euler
+13-III    F 13 sides 60 2E 60 degrees 60 V 19 (Euler wants 19)  ok
+13-III-0  F 13 sides 54 2E 54 degrees 54 V 16 (Euler wants 16)  ok
+13-V      F 13 sides 54 2E 54 degrees 54 V 16 (Euler wants 16)  ok
+13-IV: eight face entries printed (1,0,0,2,2,2,2,4), sum 13 ; vertices 22 of degree 3, edges 33: degrees 66 2E 66 Euler 2
