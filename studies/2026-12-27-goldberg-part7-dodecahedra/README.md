@@ -96,3 +96,8 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   boundary of the third matches, but Goldberg's interior lines (a horizontal edge at mid-height, a crease from the apex) are
   not ours. So 12-IX as built (a third of 16-I by 120-degree wedges) is NOT yet matched to Fig. 9: the drawn solid may be cut
   by different half-planes. Open; nothing claimed.
+- 12-IX, third range t < -1 (p7ix_sym3.py): best 6.60 px at t = -2.25; no better. Goldberg's text (p. 83): "16-I is divided into
+  three congruent parts by three half-planes through an axis making angles of 120 deg with each other" - our model exactly; any
+  3-fold axis of the convex 16-I passes through its centre, so all placements were covered. Fig. 9's front view shows a small
+  triangular face at the top of the third (apex on the axis); ours has none in the fitted view. Next: compare face lists of the
+  drawn third (top + front views together) with ours, member by member.
