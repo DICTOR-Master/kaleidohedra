@@ -2468,7 +2468,7 @@
   "symbol": "7-I",
   "part": "III",
   "construction": "Pentagonal prism (right or inclined), F23, 15 edges, based on pentagon of Type 1; A + B + C = 2 pi",
-  "fraction": "built from",
+  "fraction": null,
   "parent": "pentagon prism type 1",
   "printed": null,
   "lean": "goldberg7I_fillsSpace (Hepta7I.lean)",
@@ -2537,7 +2537,7 @@
  "7-VI": {
   "symbol": "7-VI",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "Pentagonal prism (right or inclined), 15 edges, based on pentagon of Type 6 (R. B. Kershner) [Goldberg 1978]",
   "fraction": "built from",
   "parent": "pentagon prism",
   "printed": null,
@@ -2551,7 +2551,7 @@
  "7-VII": {
   "symbol": "7-VII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "Pentagonal prism (right or inclined), 15 edges, based on pentagon of Type 7 (R. B. Kershner) [Goldberg 1978]",
   "fraction": "built from",
   "parent": "pentagon prism",
   "printed": null,
@@ -2565,7 +2565,7 @@
  "7-VIII": {
   "symbol": "7-VIII",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "Pentagonal prism (right or inclined), 15 edges, based on pentagon of Type 8 (R. B. Kershner) [Goldberg 1978]",
   "fraction": "built from",
   "parent": "pentagon prism",
   "printed": null,
@@ -2579,7 +2579,7 @@
  "7-IX": {
   "symbol": "7-IX",
   "part": "III",
-  "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
+  "construction": "Pentagonal prism (right or inclined), 15 edges, based on pentagon of Type 9 (Richard E. James, III) [Goldberg 1978]",
   "fraction": "built from",
   "parent": "pentagon prism",
   "printed": null,
@@ -3404,8 +3404,8 @@
  "12-I": {
   "symbol": "12-I",
   "part": "VII",
-  "construction": "right prism? (row 10,0 corrected; construction from Goldberg 1982 Fig. 6)",
-  "fraction": "built from",
+  "construction": "pencil cube (Goldberg 1981d; row corrected to 10, 0; Fig. 6 matched 28 Dec at 1.92 px)",
+  "fraction": null,
   "parent": "pencil cube",
   "printed": [
    20,
@@ -3492,7 +3492,7 @@
   "symbol": "12-IV",
   "part": "VII",
   "construction": "honeycomb cell (Fig. 6)",
-  "fraction": "built from",
+  "fraction": null,
   "parent": "rhombic dodecahedron",
   "printed": [
    24,

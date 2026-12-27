@@ -6,7 +6,7 @@ short summary. Fields left empty are open work, listed at the end. With Claude (
 import json, re, os, glob, collections, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); S = os.path.join(HERE, '..', '..'); sys.path.insert(0, HERE); import targets
 C = json.load(open(os.path.join(HERE, '..', 'results', 'constructions_seed.json')))
-P7 = {'12-I': 'right prism? (row 10,0 corrected; construction from Goldberg 1982 Fig. 6)', '12-II': 'rectangular honeycomb cell',
+P7 = {'12-I': 'pencil cube (Goldberg 1981d; row corrected to 10, 0; Fig. 6 matched 28 Dec at 1.92 px)', '12-II': 'rectangular honeycomb cell',
       '12-II-0': 'rectangular honeycomb cell, reduced', '12-III': 'rhombic honeycomb cell', '12-III-0': 'rhombic honeycomb cell, reduced',
       '12-IV': 'honeycomb cell (Fig. 6)', '12-V': 'trapezoidal honeycomb cell', '12-V-0': 'trapezoidal honeycomb cell, reduced',
       '12-VI': 'double bee-cell (bee-cell hexagonal prism capped both ends)', '12-VI-0': 'reduced double bee-cell (trapezo-rhombic dodecahedron)',
@@ -34,8 +34,12 @@ def parent(desc):
     m = re.match(r'\s*(two|four|six)\s+(.*)', desc)
     if m: return {'two': '2x', 'four': '4x', 'six': '6x'}[m.group(1)], m.group(2).strip()
     return None, None
+# 28 Dec caption scan: 7-VI to 7-IX carried certificate data in place of a caption; Goldberg 1978 (heptahedra, p. 3) gives them:
+FIX = {f'7-{r}': f'Pentagonal prism (right or inclined), 15 edges, based on pentagon of Type {t} ({who}) [Goldberg 1978]'
+       for r, t, who in (('VI', 6, 'R. B. Kershner'), ('VII', 7, 'R. B. Kershner'), ('VIII', 8, 'R. B. Kershner'), ('IX', 9, 'Richard E. James, III'))}
 rec = {}
 for sym, (part, desc) in C.items():
+    if sym in FIX or not isinstance(desc, str) or desc.lstrip().startswith('{'): desc = FIX.get(sym, desc if isinstance(desc, str) else '')
     fr, par = parent(desc)
     rec[sym] = dict(symbol=sym, part=part, construction=desc, fraction=fr, parent=par, printed=T.get(sym), lean=lean.get(sym))
 sib = collections.defaultdict(list)

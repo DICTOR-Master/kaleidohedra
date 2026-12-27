@@ -148,3 +148,12 @@ complete"; pre-1980 papers sixteen dodecahedra) and neighbours (stereohedra, sur
 Prior-art search 2 (28 Dec, standard: "space-filling dodecahedron with a decagonal face convex tile twelve faces"): nothing; results
 were the Bilinski dodecahedron, the truncated dodecahedron (hyperbolic honeycomb), the ten-of-diamonds and Deza-Dutour Sikirić's
 Combinatorial Space Tiling (arXiv 1005.3836: to read for 12-faced tiles). Candidate status unchanged.
+
+## Caption scan (28 Dec; DICTO's retrospective question)
+Neighbouring symbols with identical caption wording (the 6-XX-2 pattern, a caption carried from the line above): 19 pairs, none a
+carry-over. Each Part IV/V pair is a different division of one parent, built and proved (8-X/8-XI, 8-XV to 8-XVII, 8-XVIII/8-XIX,
+8-XXXIII/8-XXXIV, 9-IV/9-V); 6-XIII/6-XIV is the known text/drawing swap (ledger lines 19-21); the rest are generic group labels.
+Two data faults in this concordance fixed: 7-VI to 7-IX held certificate data in place of a caption (now Goldberg 1978's: pentagonal
+prisms over tiling pentagons of types 6-8, R. B. Kershner, and type 9, Richard E. James III), and 12-I's stale "right prism?" (now
+the pencil cube, matched to Fig. 6). Lineage unchanged (pentagon prisms over types 6-9 stay TO CHECK with types 2-5: parent = prism
+over a plane tiling).
