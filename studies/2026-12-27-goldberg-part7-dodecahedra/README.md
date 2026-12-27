@@ -147,3 +147,11 @@ Lean plan for Part VII: reuse these lemmas (fillsSpace_half, fillsSpace_inter_of
   with P = (1 - 2f, f, f) and the outer corners at height h = 1/3 (E at 1), for f = 1/4, 1/3, 1/5, 2/5; true metric: triangle
   equilateral, true reflections. So Goldberg's "four 7-XXIX or 7-XXIX-0" is exact both ways: 12-X-0 from 7-XXIX, 12-X from the
   prism-extended 7-XXIX-1 (his "7-XXIX-0" in the 1981 text is our Part III 7-XXIX-1 naming question: to record in the ledger).
+
+Step 9 (28 Dec, dbb job p7ixfit3b, FINAL FAIL kept): 12-IX fitted in all three views of Fig. 9 at once (front and side seen
+from above, starts read from the drawing). Best 9.54 px, cap height c = 0.239 (Goldberg's 1/4 within the fit), view tilt
+e = 0; 9-VIII control 16.9 px. Looking at the overlay (figures/p7-12IX-fit3-overlay.png): the OUTLINES of all three views
+match closely; the misfit is inside: our third has edges the drawing does not (a vertical edge through the apex in the front
+view, two diagonals in the top view) and lacks some it has. So the outline of Goldberg's 12-IX is our third of 16-I with cap
+1/4, but the dividing planes are placed differently from ours. Next: fit the dividing-plane angle with the inner edges
+weighted, and test the other position of the 120-degree planes (through the nine-faced part's edges vs. between them).
