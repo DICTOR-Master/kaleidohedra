@@ -2469,13 +2469,13 @@
   "part": "III",
   "construction": "Pentagonal prism (right or inclined), F23, 15 edges, based on pentagon of Type 1; A + B + C = 2 pi",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism type 1",
   "printed": null,
   "lean": "goldberg7I_fillsSpace (Hepta7I.lean)",
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 1",
+   "fedorov: hexagonal prism"
   ]
  },
  "7-II": {

@@ -102,6 +102,7 @@ STEP['hexagon prism type 1'] = ('to check', 'to check: type-1 hexagons (opposite
 STEP['parallelogram cell 12-vii'] = ('Fedorov: parallelepiped', 'two layers of parallelogram prisms, corrugated', 'Goldberg 1981d')
 for k in ('9-XXIII', '9-XXIV', '9-XXV', '9-XXVI', '9-XXVII', '9-XXVIII', '9-XXIX'): SYM[k] = 'Voronoi: orbits of cubic space groups (Koch)'
 C = json.load(open(os.path.join(HERE, '..', 'goldberg-concordance.json')))
+C['7-I']['parent'] = 'pentagon prism type 1'
 for k, first in SYM.items():
     if k in C and not C[k]['parent']: C[k]['parent'] = first; C[k]['fraction'] = 'built from'
     elif k not in C: C[k] = dict(symbol=k, part='1979' if k[:2] in ('13', '14', '16') else '?', construction=first, fraction='built from', parent=first, printed=None, lean=None, siblings=[])
