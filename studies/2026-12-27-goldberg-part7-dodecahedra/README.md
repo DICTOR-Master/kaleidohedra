@@ -110,11 +110,7 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   dashed, the rest of 16-I's outline). Observations (corners read by eye, +-5 px, to be measured properly): the top outline is
   close to 3-fold symmetric about the third's apex A (a 120-degree turn about A moves the corners 5-15 px), so the top view looks
   roughly along a 3-fold axis, as our outline fit found; the axis is vertical in the front and side views (front apex straight
-  below A; the side view has a full-height vertical edge). But the drawn third's sector at A spans 30.4 to 128.5 degrees (98
-  degrees), not 120: under a projection along the cutting axis the third must fill a full 120-degree sector of the outline (to
-  149.9 degrees, an outline corner). So the drawing does not show a third cut about the viewing axis, and our wedges about other
-  3-fold axes do not fit either. 12-IX's drawing stays UNMATCHED; candidates to test next: a third cut about the viewing axis
-  with Goldberg's lines read as faces, and a drafting slip in the left boundary.
+  below A; the side view has a full-height vertical edge). [Corrected 28 Dec, see Step 10 and the recheck ledger: an earlier reading here gave the drawn sector at A as 98 degrees and concluded the drawing was not a third about the viewing axis. That was a misreading: the right boundary is the single edge from A to (647,465); the sector from A->B (135 deg) to A->F (14.8 deg) is 120.2 degrees, as a third about the viewing axis must be.]
 
 ## Step 8: 12-X-0 = four 7-XXIX, settled from Part V (p7_x_union.py, FINAL ok; data/p7_x_union.out)
 - One connected study (DICTO 28 Dec): Goldberg's enneahedra paper (1982, 9-XXX) names the same solid "the 12-faced space-filler
