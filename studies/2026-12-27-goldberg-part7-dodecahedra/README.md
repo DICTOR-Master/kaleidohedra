@@ -59,3 +59,13 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
 - 12-V from Part IV's exact rebuild of his Fig. 4 (exact_xx.py; its layer tiling proved exactly in exact_12v_tiling.py). 12-V-0:
   corners at z = 0 above and below (no lateral edges): twelve quadrilaterals, 24 edges, vertices 6, 8, as printed, at three
   members with c + g = 2 (equal and unequal caps). 12-V again 28 edges, 2, 16.
+
+## Step 6: 12-X and 12-X-0 (p7_x.py, FINAL ok)
+- From Fig. 11's top view (400 dpi): the corners joined to the inner point P form an equilateral triangle (sides 314, 309, 315 px;
+  hexagon angles 118.5, 120.3, 120.3 deg there), and the other three corners are the reflections of P in its sides (within 3 px):
+  Kershner's type-3 hexagon, P free; drawn P = barycentric (0.242, 0.502, 0.256), i.e. (1/4, 1/2, 1/4). Caps of three kites,
+  planar exactly when z_O = 2 z_E - z_P; bottom the mirror image (as 12-VI). Exact in an affine frame (reflection in barycentric
+  coordinates: (a, b, c) -> (a + c, b + c, -c)). Rows as printed: 12-X 24 edges, 6, 8; 12-X-0 (d = L) six quadrilaterals and six
+  triangles, 21 edges, 9, 2; control P at the centre = affine 12-VI.
+- Still to do: the layer tiling (the next layer's vertices at the points P and the triangle corners), the front/side fits, and
+  Goldberg's second construction from four 7-XXIX.
