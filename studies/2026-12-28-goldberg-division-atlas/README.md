@@ -140,3 +140,8 @@ the parent's, equal sorted squared-distance lists (congruent up to isometry, mir
 of 16-I). Being congruent parts of a space-filler, each fills space. The twelve-faced one is a CANDIDATE dodecahedral space-filler not
 among Goldberg's 1981 rows 12-I to 12-X (formula differs from every printed 12- row); prior-art check (later literature) before any
 claim; it belongs to Part VII. The 12-II and 12-V parents are one exact member of each family (12-II: cell12H(1, 3/2, 1/2, 1/3, 1)).
+Prior-art search 1 (28 Dec, one standard web search, "convex space-filling dodecahedra enumeration ... after Goldberg 1981"):
+found only Goldberg 1981 itself (MaRDI record), MathWorld's Space-Filling Polyhedron page (Goldberg's lists "not claimed to be
+complete"; pre-1980 papers sixteen dodecahedra) and neighbours (stereohedra, surface-area-minimizing n-hedral tiles, arXiv
+1305.1590). No later enumeration of dodecahedral space-fillers found. Still to check: Engel's stereohedra catalogues, arXiv
+1305.1590's lists. The 12-faced half of 12-II stays a CANDIDATE.
