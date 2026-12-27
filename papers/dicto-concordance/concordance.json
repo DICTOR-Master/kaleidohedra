@@ -1364,14 +1364,16 @@
     "Results: Theorem 1: every member of all twenty-six rebuilt hexahedra families (Goldberg 1977 6-I to 6-XX, 1980 6-XXI, and our reconstruction 6-XX-0) fills space under the strict FillsSpace definition of Part I, Lean 4 + Palomar comparator with three kernels; 6-XX-1, 6-XX-2 not reconstructable from the text. Theorem 2 / Table 3: 108 checks of the table against the constructions, 106 agree, 2 differ (6-XIV has 11 edges not 12, and its V = E - 4); text: six misstatements and two narrower scopes; 6-X caption '1/3 of cube' is right (600 dpi). Proposition 3: the seven-faced parts of the 16-faced space-filler are halves of the rhombohedron (-1,1,1),(1,-1,1),(1,1,-1); 6-XIII, 6-XIV are 6-VII, 6-VIII of it; (6-XIII)+(6-XIV) = a 5-IV. Proposition 4: the 16-faced solid with cap height 1/3 as printed has nonzero Dehn invariant (volume 73/9), so does not fill space; with height 1/4 it is the Voronoi cell of diamond (triakis truncated tetrahedron). Corollary 5: the TRD hexahedron is Goldberg's 6-II-0 (p, q, s = sqrt3/6, 1/2, sqrt2/2). Proposition 6: exact certificates with directly congruent copies and Dehn invariant zero for one member of each family; 10 chiral, 16 achiral.",
     "Lean entry: https://github.com/DICTOR-Master/goldberg-revisited-part2-lean, commit 87d87461ff387d9725ed40fbe641178468d9cb0d (87d8746), 26 compared theorems (GoldbergRevisited.Hexahedra.goldberg6I ... goldberg6XXI _fillsSpace); release gate hexa-release-gate 9 Dec (fresh clone: metadata parser ok, Palomar source rules ok, build 266 s, peak 12.8 GB process / 20.9 GB cgroup, 26/26 standard axioms, comparator three kernels, controls rejected). Not in Lean: direct copies, mirror-only members, 6-III k >= X/m, fractions/edge counts, Theorem 2, Props 3 (except goldberg6XIII_eq), 4, Cor 5, Dehn invariants.",
     "Palomar: submitted by DICTO 10 Dec 2026 (commit 87d8746, CI green), verified; awaiting report.",
-    "Palomar id PALOMAR-2026-12-12-000015 v1 (DICTO 14 Dec 2026)."
+    "Palomar id PALOMAR-2026-12-12-000015 v1 (DICTO 14 Dec 2026).",
+    "Version 2 published 27 Dec 2026 (10.5281/zenodo.25677416; DICTO 27 Dec 'read ok pt 2 and 3', figures marked by colour before release): 6-XX-1 and 6-XX-2 rebuilt from his drawings and proved for every member; 6-XIII/6-XIV and the six misstatements read against his drawings; Lean entry 62c1eb1 (104 compared statements, Palomar gate passed)."
    ],
    "lean": {
     "repository": "https://github.com/DICTOR-Master/goldberg-revisited-part2-lean",
     "commit": "87d87461ff387d9725ed40fbe641178468d9cb0d",
     "compared_theorems": 26,
     "palomar": "PALOMAR-2026-12-12-000015 v1 (submitted by DICTO 11 Dec; id given 14 Dec)"
-   }
+   },
+   "doi_v2": "25677416"
   },
   "135": {
    "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part III: The Heptahedra. All Fifty-Six Shapes Fill Space, Machine-Checked, the Pentagonal Prisms as Right Prisms; James's Pentagon Tiling Found Again by Search, Made Exact and Proved",
@@ -1387,7 +1389,8 @@
     "Submission commit 5356964 (14 Dec): README/yaml corrected after an independent Fable review (convexity members t2_member, t2s_convex, t6-t9_member; scope up to similarity; larger-set statements; 7-V, 7-X rows; Part II id); Lean files as 89ffaa2, which the paper meta line cites.",
     "next version: meta line Lean commit 89ffaa2 -> 770969e (the Palomar submission commit; same Lean files). Not a separate upload (DICTO 14 Dec).",
     "Submission commit 770969e (14 Dec): CI memory fixes (one module at a time, swap 40G/24G, con-ron one job; the 5356964 run lost its runner after 49 min). Lean files unchanged.",
-    "Version 2 published 17 Dec 2026 (10.5281/zenodo.25306905; DICTO 17 Dec 'read ok ... 1 yes part III'): Section 4.8 exact computer-algebra search for inclined pentagonal prisms (Propositions 5, 6, Table 4; 7-II off its glide axes with the type-2 Lemma; eight new inclined prisms to types 10-13, none to 14, 15; independent second check by corner-triangle areas, studies/2026-12-11-goldberg-part3-heptahedra results/INCL-EXACT.md, scripts at kaleidohedra 158b875); Table 1 7-VIII 2D+C; Schattschneider 1978 [16]; [10] journal 2018; shapes classified by Roman numerals (not 'symbols'). Lean entry unchanged (89ffaa2)."
+    "Version 2 published 17 Dec 2026 (10.5281/zenodo.25306905; DICTO 17 Dec 'read ok ... 1 yes part III'): Section 4.8 exact computer-algebra search for inclined pentagonal prisms (Propositions 5, 6, Table 4; 7-II off its glide axes with the type-2 Lemma; eight new inclined prisms to types 10-13, none to 14, 15; independent second check by corner-triangle areas, studies/2026-12-11-goldberg-part3-heptahedra results/INCL-EXACT.md, scripts at kaleidohedra 158b875); Table 1 7-VIII 2D+C; Schattschneider 1978 [16]; [10] journal 2018; shapes classified by Roman numerals (not 'symbols'). Lean entry unchanged (89ffaa2).",
+    "Version 3 published 27 Dec 2026 (10.5281/zenodo.25677364; DICTO 27 Dec 'read ok pt 2 and 3', figures marked by colour before release): 7-X and 7-X-0 read from Goldberg's drawings and proved in Lean in that form (entry 6ff5a80, 69 compared theorems, Palomar gate passed)."
    ],
    "lean": {
     "repository": "https://github.com/DICTOR-Master/goldberg-revisited-part3-lean",
@@ -1395,7 +1398,8 @@
     "compared_theorems": 54,
     "palomar": "ready, not submitted"
    },
-   "doi_v2": "25306905"
+   "doi_v2": "25306905",
+   "doi_v3": "25677364"
   },
   "136": {
    "title": "The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions. Cuboctahedral and Icosahedral: Seams, Shells and Families",
@@ -14460,6 +14464,22 @@
    "doi": "10.5281/zenodo.25179193",
    "concept": "10.5281/zenodo.25179192",
    "adds": "new paper: every sector is one cut cube grid; exact seams of the Platonic parents; two twin pairs (jitterbug cuboctahedron-icosahedron; cube-rhombic dodecahedron); families; tied parents = smooth Fano polytopes; six-dimensional shadow; 68 Lean theorems"
+  },
+  {
+   "date": "2026-12-27",
+   "paper": "#135 Goldberg's Space-Fillers Revisited, Part III: The Heptahedra",
+   "version": 3,
+   "doi": "10.5281/zenodo.25677364",
+   "concept": "10.5281/zenodo.25150971",
+   "adds": "7-X and 7-X-0 read from Goldberg's drawings, proved in Lean in that form (69 theorems); reconstructions and readings marked by colour in the figures"
+  },
+  {
+   "date": "2026-12-27",
+   "paper": "#134 Goldberg's Space-Fillers Revisited, Part II: The Hexahedra",
+   "version": 2,
+   "doi": "10.5281/zenodo.25677416",
+   "concept": "10.5281/zenodo.24992920",
+   "adds": "6-XX-1 and 6-XX-2 from Goldberg's drawings, every member in Lean; 6-XIII/6-XIV and six misstatements read against his drawings; 104 compared statements; pieces from drawings and swapped names marked by colour"
   }
  ],
  "methods": {
