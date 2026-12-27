@@ -78,6 +78,7 @@ import { bitruncPreviewEdges } from './world-bitrunc.js';
 import { perm4PreviewEdges } from './world-perm4.js';
 import { queensWallsPreviewEdges } from './world-queens-walls.js';
 import { gpermPreviewEdges } from './world-gperm.js';
+import { dualCyclesPreviewEdges } from './dual-cycles-geometry.js';
 import { isConvex } from '../krp-core/src/assembly/faceRegistration.js';
 import { favourites, recent, isFavourite, toggleFavourite } from './poly-prefs.js';
 import { netEligible, mountNetViewer } from './net-viewer.js';
@@ -867,6 +868,9 @@ function dimensionEntries(dim) {
     // their own silver DICTO block, first, opening in the door's app (dictoOpen).
     .map((e) => (e.dicto ? { ...e, app: 'dicto', dicto: false, lattice3d: true } : e)).concat(
     { app: P, kind: 'search' },
+    // Dual-Pair Cycles (DICTO 2026-11-03, paper #91): Polyhedraverse's world beside ✂ Golden Cut, each Platonic solid with its dual;
+    // first among its worlds as the newest work (world-dual-cycles.js).
+    { app: P, kind: 'world', lat: { key: 'dualCycles', label: 'Dual-Pair Cycles', pieces: [{ label: 'Dual-Pair Cycles', action: 'tool:dualCycles', preview: dualCyclesPreviewEdges }] } },
     { app: P, kind: 'shapes', key: 'FAVOURITES' },
     { app: P, kind: 'shapes', key: 'RECENT' },
     // DICTO's pieces sit at the top of the DICTO block (DICTO 2026-10-11: they were six screens down)
@@ -882,6 +886,7 @@ function dimensionEntries(dim) {
 export function worldTitle(dim, action) {
   const kit = action?.match(/^tool:polyKit:([\w.]+)$/)?.[1];
   if (kit && KITS13[kit]) return kitLabel(KITS13[kit]);
+  if (action?.startsWith('tool:dualCycles')) return 'Dual-Pair Cycles';   // with or without its pair and view (tool:dualCycles:CO:cycle)
   const shape = action?.match(/^tool:polyShape:(\w+)$/)?.[1];
   if (shape && POLYHEDRA[shape]) return polyShapeName(shape).replaceAll('_', ' ');   // a few shapes have no display name yet: show the id readably
   for (const e of dimensionEntries(dim)) {
@@ -997,7 +1002,7 @@ export function createDimensionWizard({ onSelectFamily, pieceEdges, onClose = ()
   // in the app the action belongs to (Polyhedraverse's shapes; DICTO's lattices by the door; worlds Kaleidohedra's).
   const go = (action, app = null, label = null) => {
     lastLabel = label; // the title when the lists don't name it
-    choose('3D', action, app ?? (/^tool:(poly(Shape|Kit):|hexoctKit|heptaSliderWorld|heptaStarsWorld|heptaConesWorld|heptaNetworksWorld|pentaGpWorld)/.test(action) ? 'polyhedraverse' : action.startsWith('tool:pieceType:') ? dictoOpen(action) : 'kaleidohedra'));
+    choose('3D', action, app ?? (/^tool:(poly(Shape|Kit):|hexoctKit|heptaSliderWorld|heptaStarsWorld|heptaConesWorld|heptaNetworksWorld|pentaGpWorld|dualCycles)/.test(action) ? 'polyhedraverse' : action.startsWith('tool:pieceType:') ? dictoOpen(action) : 'kaleidohedra'));
   };
 
   // ---- DICTO: the dimensions, one open in place ----

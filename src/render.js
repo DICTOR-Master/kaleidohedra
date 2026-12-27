@@ -126,6 +126,7 @@ import { createHeptaNetworksWorld } from './app/world-hepta-networks.js';
 import { createHeptaConesWorld } from './app/world-hepta-cones.js';
 import { createPentaGpWorld } from './app/world-penta-gp.js';
 import { createHexoctKitWorld } from './app/world-hexoct-kit.js';
+import { createDualCyclesWorld } from './app/world-dual-cycles.js';
 import { createPlatonicMixWorld, platonicMixPreviewPoints } from './app/world-platonic-mix.js';
 import { createCyclesWorld, cyclesPreviewPoints } from './app/world-cycles.js';
 import { ICOSA_SOLIDS } from './krp-core/src/geometry-extensions/icosa.js';
@@ -252,6 +253,7 @@ let heptaStarsWorld = null; // The Stars: the corners cut by the DICTO Heptahedr
 let heptaSliderWorld = null; // The Heptahedron Slider: choose one of the five DICTO Heptahedra (D I C T O), then expand its build (DICTO 2026-12-03)
 let mandalaWorld = null; // Golamandalas: the DICTO Yantra as spinning tetrahedra in nested cones, the Cleo sphere and the 81 sphere (DICTO 2026-11-08)
 let starCoresWorld = null; // the Star Cores world: a convex solid's star, halo and core, turn after turn, on one slider (DICTO 2026-11-02, #79–#81)
+let dualCyclesWorld = null; // Dual-Pair Cycles: each Platonic solid with its dual, sweep, nested cycle and 4D slice, in Polyhedraverse (DICTO 2026-11-03, #91)
 let hexoctKitWorld = null; // the HexOct kit: the same two tiles placed one at a time, with fill helpers, in Polyhedraverse (DICTO 2026-11-01)
 let whiteQueenWorld = null; // The White Queen 600-cell: the 600-cell's true shadows, the 4D view direction on one slider (DICTO 2026-10-27, #63)
 let bitruncWorld = null; // The Bitruncated 600-cell: its sweep with the scutoid swaps, shadows and shells (DICTO 2026-11-10)
@@ -267,8 +269,8 @@ let netsWorld = null;
 let signalWorld = null;
 let constructWorld = null;
 let own3D = null;
-const OWN_WORLD_DIMENSION = { poly: '3D', shells: '3D', golden: '3D', roofFold: '3D', sunstar: '3D', stellaJewel: '3D', studies: '3D', icosa: '3D', chains: '3D', dodeca: '3D', theaetetus: '3D', up: '3D', upFilm: '3D', kpFilm: '3D', thirteens: '3D', octet: '3D', octetBuild: '3D', breathing: '3D', starPyro: '3D', bodhiPyro: '3D', cycles: '3D', targets: '3D', kaleido: '2D', nets: '2D', signal: '1D', construct: '1D' , doubleVision: '3D', vajrayana: '3D', ocdStella: '3D', octetTruss: '3D', reuleaux: '3D', aristotle: '3D', platonicMix: '3D', dictonic: '3D', globalWeb: '3D', stackings: '3D', bloom: '3D', whiteQueen: '3D', queensWalls: '3D', bitrunc: '3D', perm4: '3D', gperm: '3D', hexoct: '3D', hexoctKit: '3D', starCores: '3D', mandala: '3D', heptaSlider: '3D', heptaStars: '3D', heptaCones: '3D', heptaNetworks: '3D', pentaGp: '3D' };
-const own3DWorld = () => ({ poly: polyWorld, shells: shellsWorld, golden: goldenWorld, roofFold: roofFoldWorld, sunstar: sunstarWorld, stellaJewel: stellaJewelWorld, studies: studiesWorld, icosa: icosaWorld, chains: chainsWorld, dodeca: dodecaWorld, theaetetus: theaetetusWorld, up: upWorld, upFilm: upFilmWorld, kpFilm: kpFilmWorld, thirteens: thirteensWorld, octet: octetWorld, octetBuild: octetBuildWorld, breathing: breathingWorld, starPyro: starPyroWorld, bodhiPyro: bodhiPyroWorld, cycles: cyclesWorld, targets: targetsWorld, kaleido: kaleidoWorld, nets: netsWorld, signal: signalWorld, construct: constructWorld , doubleVision: doubleVisionWorld, vajrayana: vajrayanaWorld, ocdStella: ocdStellaWorld, octetTruss: octetTrussWorld, reuleaux: reuleauxWorld, aristotle: aristotleWorld, platonicMix: platonicMixWorld, dictonic: dictonicWorld, globalWeb: globalWebWorld, stackings: stackingsWorld, bloom: bloomWorld, whiteQueen: whiteQueenWorld, queensWalls: queensWallsWorld, bitrunc: bitruncWorld, perm4: perm4World, gperm: gpermWorld, hexoct: hexoctWorld, hexoctKit: hexoctKitWorld, starCores: starCoresWorld, mandala: mandalaWorld, heptaSlider: heptaSliderWorld, heptaStars: heptaStarsWorld, heptaCones: heptaConesWorld, heptaNetworks: heptaNetworksWorld, pentaGp: pentaGpWorld })[own3D] ?? null;
+const OWN_WORLD_DIMENSION = { poly: '3D', shells: '3D', golden: '3D', roofFold: '3D', sunstar: '3D', stellaJewel: '3D', studies: '3D', icosa: '3D', chains: '3D', dodeca: '3D', theaetetus: '3D', up: '3D', upFilm: '3D', kpFilm: '3D', thirteens: '3D', octet: '3D', octetBuild: '3D', breathing: '3D', starPyro: '3D', bodhiPyro: '3D', cycles: '3D', targets: '3D', kaleido: '2D', nets: '2D', signal: '1D', construct: '1D' , doubleVision: '3D', vajrayana: '3D', ocdStella: '3D', octetTruss: '3D', reuleaux: '3D', aristotle: '3D', platonicMix: '3D', dictonic: '3D', globalWeb: '3D', stackings: '3D', bloom: '3D', whiteQueen: '3D', queensWalls: '3D', bitrunc: '3D', perm4: '3D', gperm: '3D', hexoct: '3D', hexoctKit: '3D', dualCycles: '3D', starCores: '3D', mandala: '3D', heptaSlider: '3D', heptaStars: '3D', heptaCones: '3D', heptaNetworks: '3D', pentaGp: '3D' };
+const own3DWorld = () => ({ poly: polyWorld, shells: shellsWorld, golden: goldenWorld, roofFold: roofFoldWorld, sunstar: sunstarWorld, stellaJewel: stellaJewelWorld, studies: studiesWorld, icosa: icosaWorld, chains: chainsWorld, dodeca: dodecaWorld, theaetetus: theaetetusWorld, up: upWorld, upFilm: upFilmWorld, kpFilm: kpFilmWorld, thirteens: thirteensWorld, octet: octetWorld, octetBuild: octetBuildWorld, breathing: breathingWorld, starPyro: starPyroWorld, bodhiPyro: bodhiPyroWorld, cycles: cyclesWorld, targets: targetsWorld, kaleido: kaleidoWorld, nets: netsWorld, signal: signalWorld, construct: constructWorld , doubleVision: doubleVisionWorld, vajrayana: vajrayanaWorld, ocdStella: ocdStellaWorld, octetTruss: octetTrussWorld, reuleaux: reuleauxWorld, aristotle: aristotleWorld, platonicMix: platonicMixWorld, dictonic: dictonicWorld, globalWeb: globalWebWorld, stackings: stackingsWorld, bloom: bloomWorld, whiteQueen: whiteQueenWorld, queensWalls: queensWallsWorld, bitrunc: bitruncWorld, perm4: perm4World, gperm: gpermWorld, hexoct: hexoctWorld, hexoctKit: hexoctKitWorld, dualCycles: dualCyclesWorld, starCores: starCoresWorld, mandala: mandalaWorld, heptaSlider: heptaSliderWorld, heptaStars: heptaStarsWorld, heptaCones: heptaConesWorld, heptaNetworks: heptaNetworksWorld, pentaGp: pentaGpWorld })[own3D] ?? null;
 const own3DActive = () => !!own3DWorld() && activeDimension === OWN_WORLD_DIMENSION[own3D];
 // 4D, 5D, 6D and the own 3D worlds each own their scene, taps, Lattice View and Skeleton.
 const isOwnWorldDimension = () => activeDimension === '4D' || qcWorlds.has(activeDimension) || own3DActive();
@@ -2419,7 +2421,7 @@ async function init() {
   // this bottom-row slot whenever no attach toggle needs it.
   let paintOn = false;
   // 1D has no colours to paint (Signal is cyan, Construct shows each axis).
-  const paintAvailable = () => !!activeDimension && activeDimension !== '1D' && !(own3DActive() && ['shells', 'golden', 'roofFold', 'sunstar', 'stellaJewel', 'studies', 'icosa', 'chains', 'dodeca', 'theaetetus', 'up', 'upFilm', 'kpFilm', 'thirteens', 'octet', 'octetBuild', 'breathing', 'starPyro', 'bodhiPyro', 'doubleVision', 'vajrayana', 'ocdStella', 'octetTruss', 'reuleaux', 'aristotle', 'platonicMix', 'dictonic', 'globalWeb', 'stackings', 'bloom', 'whiteQueen', 'queensWalls', 'bitrunc', 'perm4', 'gperm', 'hexoct', 'hexoctKit', 'starCores', 'mandala', 'heptaSlider', 'heptaStars', 'heptaCones', 'heptaNetworks', 'pentaGp', 'cycles', 'targets', 'nets'].includes(own3D));
+  const paintAvailable = () => !!activeDimension && activeDimension !== '1D' && !(own3DActive() && ['shells', 'golden', 'roofFold', 'sunstar', 'stellaJewel', 'studies', 'icosa', 'chains', 'dodeca', 'theaetetus', 'up', 'upFilm', 'kpFilm', 'thirteens', 'octet', 'octetBuild', 'breathing', 'starPyro', 'bodhiPyro', 'doubleVision', 'vajrayana', 'ocdStella', 'octetTruss', 'reuleaux', 'aristotle', 'platonicMix', 'dictonic', 'globalWeb', 'stackings', 'bloom', 'whiteQueen', 'queensWalls', 'bitrunc', 'perm4', 'gperm', 'hexoct', 'hexoctKit', 'dualCycles', 'starCores', 'mandala', 'heptaSlider', 'heptaStars', 'heptaCones', 'heptaNetworks', 'pentaGp', 'cycles', 'targets', 'nets'].includes(own3D));
   const attachNeeded = () => (activeDimension === '4D' ? ['cell24', 'cell16', ...A4_CYCLE] : activeDimension !== '2D' && !isOwnWorldDimension() ? ['rhombohedra', 'pyrochlore'] : []).includes(attachPiece());
   const paintInSlot = () => paintAvailable() && !attachNeeded();
   function setPaint(on) {
@@ -3461,12 +3463,13 @@ async function init() {
     heptaNetworksWorld?.setActive(own3DActive() && own3D === 'heptaNetworks');
     pentaGpWorld?.setActive(own3DActive() && own3D === 'pentaGp');
     hexoctKitWorld?.setActive(own3DActive() && own3D === 'hexoctKit');
+    dualCyclesWorld?.setActive(own3DActive() && own3D === 'dualCycles');
     platonicMixWorld?.setActive(own3DActive() && own3D === 'platonicMix');
     cyclesWorld?.setActive(own3DActive() && own3D === 'cycles');
     targetsWorld?.setActive(own3DActive() && own3D === 'targets');
     // Targets stay exact: no shear there (it would change the targets' angles). Elsewhere in a space
     // with a shear, the panel shows; the EKP-family worlds follow it with their cell centres.
-    shear?.setEnabled(!!SITES[activeSite()].shear && !(own3DActive() && ['targets', 'icosa', 'chains', 'dodeca', 'theaetetus', 'up', 'upFilm', 'kpFilm', 'thirteens', 'octet', 'octetBuild', 'breathing', 'starPyro', 'bodhiPyro', 'doubleVision', 'vajrayana', 'ocdStella', 'octetTruss', 'reuleaux', 'aristotle', 'platonicMix', 'dictonic', 'globalWeb', 'stackings', 'bloom', 'whiteQueen', 'queensWalls', 'bitrunc', 'perm4', 'gperm', 'hexoct', 'hexoctKit', 'starCores', 'mandala', 'heptaSlider', 'heptaStars', 'heptaCones', 'heptaNetworks', 'pentaGp', 'cycles'].includes(own3D)));
+    shear?.setEnabled(!!SITES[activeSite()].shear && !(own3DActive() && ['targets', 'icosa', 'chains', 'dodeca', 'theaetetus', 'up', 'upFilm', 'kpFilm', 'thirteens', 'octet', 'octetBuild', 'breathing', 'starPyro', 'bodhiPyro', 'doubleVision', 'vajrayana', 'ocdStella', 'octetTruss', 'reuleaux', 'aristotle', 'platonicMix', 'dictonic', 'globalWeb', 'stackings', 'bloom', 'whiteQueen', 'queensWalls', 'bitrunc', 'perm4', 'gperm', 'hexoct', 'hexoctKit', 'dualCycles', 'starCores', 'mandala', 'heptaSlider', 'heptaStars', 'heptaCones', 'heptaNetworks', 'pentaGp', 'cycles'].includes(own3D)));
     sunstarWorld?.setActive(own3DActive() && own3D === 'sunstar');
     stellaJewelWorld?.setActive(own3DActive() && own3D === 'stellaJewel');
     kaleidoWorld?.setActive(own3DActive() && own3D === 'kaleido');
@@ -3534,8 +3537,8 @@ async function init() {
     for (const id of ['hud-quick-color', 'hud-quick-lattice-view']) document.getElementById(id).style.display = activeDimension === '1D' || netsOn ? 'none' : '';
     // Polyhedraverse's space has no lattice to view (its shapes are placed freely).
     // No lattice to show in Polyhedraverse, Studies or Targets: no button (nothing unnecessary shown).
-    if (own3DActive() && ['poly', 'studies', 'icosa', 'chains', 'dodeca', 'theaetetus', 'up', 'upFilm', 'kpFilm', 'thirteens', 'octet', 'octetBuild', 'breathing', 'starPyro', 'bodhiPyro', 'doubleVision', 'vajrayana', 'ocdStella', 'octetTruss', 'reuleaux', 'aristotle', 'platonicMix', 'dictonic', 'globalWeb', 'stackings', 'bloom', 'whiteQueen', 'queensWalls', 'bitrunc', 'perm4', 'gperm', 'hexoct', 'hexoctKit', 'starCores', 'mandala', 'heptaSlider', 'heptaStars', 'heptaCones', 'pentaGp', 'cycles', 'targets'].includes(own3D)) document.getElementById('hud-quick-lattice-view').style.display = 'none';
-    if (own3DActive() && ['poly', 'studies', 'icosa', 'chains', 'dodeca', 'theaetetus', 'up', 'upFilm', 'kpFilm', 'thirteens', 'octet', 'octetBuild', 'breathing', 'bodhiPyro', 'doubleVision', 'vajrayana', 'ocdStella', 'octetTruss', 'reuleaux', 'aristotle', 'platonicMix', 'dictonic', 'globalWeb', 'stackings', 'bloom', 'whiteQueen', 'queensWalls', 'bitrunc', 'perm4', 'gperm', 'hexoct', 'hexoctKit', 'starCores', 'mandala', 'heptaSlider', 'heptaStars', 'heptaCones', 'heptaNetworks', 'pentaGp', 'cycles', 'targets'].includes(own3D)) document.getElementById('hud-quick-lattice-view').style.display = 'none';
+    if (own3DActive() && ['poly', 'studies', 'icosa', 'chains', 'dodeca', 'theaetetus', 'up', 'upFilm', 'kpFilm', 'thirteens', 'octet', 'octetBuild', 'breathing', 'starPyro', 'bodhiPyro', 'doubleVision', 'vajrayana', 'ocdStella', 'octetTruss', 'reuleaux', 'aristotle', 'platonicMix', 'dictonic', 'globalWeb', 'stackings', 'bloom', 'whiteQueen', 'queensWalls', 'bitrunc', 'perm4', 'gperm', 'hexoct', 'hexoctKit', 'dualCycles', 'starCores', 'mandala', 'heptaSlider', 'heptaStars', 'heptaCones', 'pentaGp', 'cycles', 'targets'].includes(own3D)) document.getElementById('hud-quick-lattice-view').style.display = 'none';
+    if (own3DActive() && ['poly', 'studies', 'icosa', 'chains', 'dodeca', 'theaetetus', 'up', 'upFilm', 'kpFilm', 'thirteens', 'octet', 'octetBuild', 'breathing', 'bodhiPyro', 'doubleVision', 'vajrayana', 'ocdStella', 'octetTruss', 'reuleaux', 'aristotle', 'platonicMix', 'dictonic', 'globalWeb', 'stackings', 'bloom', 'whiteQueen', 'queensWalls', 'bitrunc', 'perm4', 'gperm', 'hexoct', 'hexoctKit', 'dualCycles', 'starCores', 'mandala', 'heptaSlider', 'heptaStars', 'heptaCones', 'heptaNetworks', 'pentaGp', 'cycles', 'targets'].includes(own3D)) document.getElementById('hud-quick-lattice-view').style.display = 'none';
     // 2D's plain lattices have no ring of their own yet; the 3D cycle drew 3D ghosts into the flat scene
     // (lattice-view audit, 2026-10-09). Own 2D worlds (the Kaleidoscope) keep their own view.
     if (activeDimension === '2D' && !own3DActive()) document.getElementById('hud-quick-lattice-view').style.display = 'none';
@@ -3760,6 +3763,7 @@ async function init() {
     heptaNetworksWorld?.setSkeleton(worldViewMode === 'skeleton');
     pentaGpWorld?.setSkeleton(worldViewMode === 'skeleton');
     hexoctKitWorld?.setSkeleton(worldViewMode === 'skeleton');
+    dualCyclesWorld?.setSkeleton(worldViewMode === 'skeleton');
     platonicMixWorld?.setSkeleton(worldViewMode === 'skeleton');
     cyclesWorld?.setSkeleton(worldViewMode === 'skeleton');
     chainsWorld?.setSkeleton(worldViewMode === 'skeleton');
@@ -3809,6 +3813,7 @@ async function init() {
     heptaNetworksWorld?.setTranslucent(worldViewMode === 'translucent' ? TRANSLUCENT_OPACITY : 1);
     pentaGpWorld?.setTranslucent(worldViewMode === 'translucent' ? TRANSLUCENT_OPACITY : 1);
     hexoctKitWorld?.setTranslucent(worldViewMode === 'translucent' ? TRANSLUCENT_OPACITY : 1);
+    dualCyclesWorld?.setTranslucent(worldViewMode === 'translucent' ? TRANSLUCENT_OPACITY : 1);
     platonicMixWorld?.setTranslucent(worldViewMode === 'translucent' ? TRANSLUCENT_OPACITY : 1);
     cyclesWorld?.setTranslucent(worldViewMode === 'translucent' ? TRANSLUCENT_OPACITY : 1);
     chainsWorld?.setTranslucent(worldViewMode === 'translucent' ? TRANSLUCENT_OPACITY : 1);
@@ -4401,7 +4406,7 @@ async function init() {
         // 2026-08-29 -- X-Ray stays reachable via the corner HUD wheel's
         // own #xray-toggle face and the Lab panel, so no wheel face
         // routes to it here any more.)
-        const OWN_WORLD_ACTIONS = { 'tool:shellsWorld': 'shells', 'tool:goldenWorld': 'golden', 'tool:roofFoldWorld': 'roofFold', 'tool:sunstarWorld': 'sunstar', 'tool:stellaJewelWorld': 'stellaJewel', 'tool:studiesWorld': 'studies', 'tool:icosaWorld': 'icosa', 'tool:chainsWorld': 'chains', 'tool:dodecaWorld': 'dodeca', 'tool:theaetetusWorld': 'theaetetus', 'tool:upWorld': 'up', 'tool:upFilmWorld': 'upFilm', 'tool:kpFilmWorld': 'kpFilm', 'tool:thirteensWorld': 'thirteens', 'tool:octetWorld': 'octet', 'tool:octetBuildWorld': 'octetBuild', 'tool:breathingWorld': 'breathing', 'tool:starPyroWorld': 'starPyro', 'tool:bodhiPyroWorld': 'bodhiPyro', 'tool:doubleVisionWorld': 'doubleVision', 'tool:vajrayanaWorld': 'vajrayana', 'tool:ocdStellaWorld': 'ocdStella', 'tool:octetTrussWorld': 'octetTruss', 'tool:reuleauxWorld': 'reuleaux', 'tool:aristotleWorld': 'aristotle', 'tool:dictonicWorld': 'dictonic', 'tool:globalWebWorld': 'globalWeb', 'tool:stackingsWorld': 'stackings', 'tool:bloomWorld': 'bloom', 'tool:whiteQueenWorld': 'whiteQueen', 'tool:queensWallsWorld': 'queensWalls', 'tool:bitruncWorld': 'bitrunc', 'tool:perm4World': 'perm4', 'tool:gpermWorld': 'gperm', 'tool:hexoctWorld': 'hexoct', 'tool:starCoresWorld': 'starCores', 'tool:mandalaWorld': 'mandala', 'tool:heptaSliderWorld': 'heptaSlider', 'tool:heptaStarsWorld': 'heptaStars', 'tool:heptaConesWorld': 'heptaCones', 'tool:heptaNetworksWorld': 'heptaNetworks', 'tool:pentaGpWorld': 'pentaGp', 'tool:hexoctKit': 'hexoctKit', 'tool:platonicMixWorld': 'platonicMix', 'tool:cyclesWorld': 'cycles', 'tool:targetsWorld': 'targets', 'tool:kaleidoWorld': 'kaleido', 'tool:netsWorld': 'nets', 'tool:signalWorld': 'signal', 'tool:constructWorld': 'construct' };
+        const OWN_WORLD_ACTIONS = { 'tool:shellsWorld': 'shells', 'tool:goldenWorld': 'golden', 'tool:roofFoldWorld': 'roofFold', 'tool:sunstarWorld': 'sunstar', 'tool:stellaJewelWorld': 'stellaJewel', 'tool:studiesWorld': 'studies', 'tool:icosaWorld': 'icosa', 'tool:chainsWorld': 'chains', 'tool:dodecaWorld': 'dodeca', 'tool:theaetetusWorld': 'theaetetus', 'tool:upWorld': 'up', 'tool:upFilmWorld': 'upFilm', 'tool:kpFilmWorld': 'kpFilm', 'tool:thirteensWorld': 'thirteens', 'tool:octetWorld': 'octet', 'tool:octetBuildWorld': 'octetBuild', 'tool:breathingWorld': 'breathing', 'tool:starPyroWorld': 'starPyro', 'tool:bodhiPyroWorld': 'bodhiPyro', 'tool:doubleVisionWorld': 'doubleVision', 'tool:vajrayanaWorld': 'vajrayana', 'tool:ocdStellaWorld': 'ocdStella', 'tool:octetTrussWorld': 'octetTruss', 'tool:reuleauxWorld': 'reuleaux', 'tool:aristotleWorld': 'aristotle', 'tool:dictonicWorld': 'dictonic', 'tool:globalWebWorld': 'globalWeb', 'tool:stackingsWorld': 'stackings', 'tool:bloomWorld': 'bloom', 'tool:whiteQueenWorld': 'whiteQueen', 'tool:queensWallsWorld': 'queensWalls', 'tool:bitruncWorld': 'bitrunc', 'tool:perm4World': 'perm4', 'tool:gpermWorld': 'gperm', 'tool:hexoctWorld': 'hexoct', 'tool:starCoresWorld': 'starCores', 'tool:mandalaWorld': 'mandala', 'tool:heptaSliderWorld': 'heptaSlider', 'tool:heptaStarsWorld': 'heptaStars', 'tool:heptaConesWorld': 'heptaCones', 'tool:heptaNetworksWorld': 'heptaNetworks', 'tool:pentaGpWorld': 'pentaGp', 'tool:hexoctKit': 'hexoctKit', 'tool:dualCycles': 'dualCycles', 'tool:platonicMixWorld': 'platonicMix', 'tool:cyclesWorld': 'cycles', 'tool:targetsWorld': 'targets', 'tool:kaleidoWorld': 'kaleido', 'tool:netsWorld': 'nets', 'tool:signalWorld': 'signal', 'tool:constructWorld': 'construct' };
         // Polyhedraverse's shapes from DICTO (step D2): tool:polyShape:<ID> builds with that shape.
         // A 4D polytope's Build (D5): tool:polytope:<seed>|<target>.
         if (action?.startsWith('tool:polytope:')) {
@@ -4543,6 +4548,11 @@ async function init() {
         if (action?.startsWith('tool:hexoctKit:')) {
           hexoctKitWorld?.setChain(action.slice('tool:hexoctKit:'.length));
           action = 'tool:hexoctKit';
+        }
+        // Dual-Pair Cycles: tool:dualCycles:<DI|CO|TT>[:<sweep|cycle|slice>] picks the pair and the view (DICTO 2026-11-03).
+        if (action?.startsWith('tool:dualCycles:')) {
+          dualCyclesWorld?.setChain(action.slice('tool:dualCycles:'.length));
+          action = 'tool:dualCycles';
         }
         if (action?.startsWith('tool:bloomWorld:')) {
           bloomWorld?.setChain(action.slice('tool:bloomWorld:'.length));
@@ -5136,6 +5146,7 @@ async function init() {
     const openBitrunc = new URLSearchParams(location.search).get('open')?.match(/^bitrunc(?::(sweep|shadow|shells|whole|sectors|swap|vertex|edge|face|cell|generic))?$/i);
     const openGperm = new URLSearchParams(location.search).get('open')?.match(/^gperm(?::(simplex|cube|hypersimplex|cyclohedron|associahedron|permutohedron))?$/i);
     const openPerm4 = new URLSearchParams(location.search).get('open')?.match(/^perm4(?::(build|sweep|swap|to|hp|sectors))?$/i);
+    const openDualCycles = new URLSearchParams(location.search).get('open')?.match(/^dualcycles(?::(DI|CO|TT)(?::(sweep|cycle|slice))?)?$/i);
     const openStarCores = new URLSearchParams(location.search).get('open')?.match(/^starcores(?::([\w-]+(?::(?:2|phi)(?::\d+)?)?))?$/i);
     const OPENABLE = ['octet', 'thirteens', 'chains', 'dodeca', 'theaetetus', 'up', 'upFilm', 'kpFilm', 'thirteens', 'octet', 'icosa', 'roofFold', 'stellaJewel', 'sunstar', 'octetBuild', 'breathing', 'starPyro', 'bodhiPyro', 'doubleVision', 'vajrayana', 'ocdStella', 'octetTruss', 'reuleaux', 'aristotle', 'platonicMix', 'dictonic', 'globalWeb', 'stackings', 'bloom', 'bloom', 'whiteQueen', 'queensWalls', 'cycles', 'shells', 'golden', 'studies', 'targets'];
     if (openWorld?.[1] === 'whitequeen') openWorld[1] = 'whiteQueen';   // ?open=whitequeen (the paper's link, lower case)
@@ -5209,6 +5220,11 @@ async function init() {
       // ?open=starcores[:<D-number or key>[:<2|phi>[:<step>]]] (DICTO 2026-11-02, the Star Cores book's "View in app"): the Star
       // Cores world in Kaleidohedra on that shape (e.g. starcores:D106, starcores:cube-pearl:phi:3).
       setTimeout(() => dimensionWizard.go(`tool:starCoresWorld${openStarCores[1] ? `:${openStarCores[1]}` : ''}`, 'kaleidohedra', 'Star Cores'), 0);
+    } else if (openDualCycles) {
+      // ?open=dualcycles[:<DI|CO|TT>[:<sweep|cycle|slice>]] (DICTO 2026-11-03, paper #91's "View in app"): the Dual-Pair Cycles world in
+      // Polyhedraverse on that pair and view (e.g. dualcycles:DI:cycle).
+      const chain = openDualCycles[1] ? `:${openDualCycles[1].toUpperCase()}${openDualCycles[2] ? `:${openDualCycles[2].toLowerCase()}` : ''}` : '';
+      setTimeout(() => dimensionWizard.go(`tool:dualCycles${chain}`, 'polyhedraverse', 'Dual-Pair Cycles'), 0);
     } else if (openHexoctKit) {
       // ?open=hexoctkit[:<free|3C|2H|4H|6H|fib|c/h sequence>[:<75|A|B|C|D|E>]] (DICTO 2026-11-03, paper #86): the HexOct kit in
       // Polyhedraverse on that helper and tile set (#75's tiles or a #86 HexOct family pair, e.g. hexoctkit:3C:A).
@@ -6489,6 +6505,7 @@ async function init() {
     window.__pentaGpProbe = () => pentaGpWorld?.probe?.() ?? null;
     window.__roofFoldProbe = () => roofFoldWorld?.probe?.() ?? null;
     window.__hexoctKitProbe = () => hexoctKitWorld?.probe?.() ?? null;
+    window.__dualCyclesProbe = () => dualCyclesWorld?.probe?.() ?? null;
     window.__starStepProbe = () => polyWorld?.starProbe?.() ?? null;
     window.__vacuusProbe = () => polyWorld?.vacuusProbe?.() ?? null;
     window.__goldenCutProbe = () => polyWorld?.goldenCutProbe?.() ?? null;
@@ -6670,6 +6687,7 @@ async function init() {
   pentaGpWorld = createPentaGpWorld({ scene: realScene, fitView: fitCameraTo });
   heptaNetworksWorld = createHeptaNetworksWorld({ scene: realScene, fitView: fitCameraTo, camera, canvas: renderer.domElement });
   heptaConesWorld = createHeptaConesWorld({ scene: realScene, fitView: fitCameraTo, openAction: (action) => openFromAlmanac?.({ action, app: 'kaleidohedra' }, null) });
+  dualCyclesWorld = createDualCyclesWorld({ scene: realScene, showHudPrompt, fitView: fitCameraTo });
   hexoctKitWorld = createHexoctKitWorld({
     scene: realScene,
     showHudPrompt,
