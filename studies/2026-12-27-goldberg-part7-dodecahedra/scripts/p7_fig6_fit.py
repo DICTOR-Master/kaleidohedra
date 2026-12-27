@@ -15,6 +15,23 @@ PAGE = np.array(Image.open(sys.argv[1] if len(sys.argv) > 1 else 'p6-06.png').co
 K = 2.036
 BOX = {'12-I': (130, 255, 375, 435), '12-II': (510, 235, 745, 440), '12-II-0': (145, 590, 375, 775),
        '12-III': (535, 570, 765, 770), '12-III-0': (135, 940, 365, 1120), '12-IV': (530, 860, 790, 1150)}
+# Fig. 7 (page 85, p7-07.png; 28 Dec): 12-V, 12-V-0 (Part IV exact_xx.cell, trapezoid with c + g = 2, the cells that tile) and 12-VII
+# (parallelogram honeycomb cell); 12-VI, 12-VI-0, 12-VII-0 were fitted on 27 Dec (steps 1 and 7)
+if 'p7-07' in (sys.argv[1] if len(sys.argv) > 1 else ''):
+    K = 2.083; BOX = {'12-V': (148, 262, 362, 447), '12-V-0': (528, 268, 742, 432), '12-VII': (178, 878, 372, 1032)}
+from scipy.spatial import HalfspaceIntersection
+from scipy.optimize import linprog
+sys.path.insert(0, 'p4')
+def hpoly(H):                # float corners of {x : n.x <= d}
+    A = np.array([[float(v) for v in n] for n, d in H]); b = np.array([float(d) for n, d in H])
+    nr = np.linalg.norm(A, axis=1); lp = linprog(np.r_[0, 0, 0, -1], A_ub=np.c_[A, nr], b_ub=b, bounds=[(None, None)] * 3 + [(0, None)])
+    if not lp.success or lp.x[3] < 1e-6: raise ValueError('empty')
+    return HalfspaceIntersection(np.c_[A, -b], lp.x[:3]).intersections
+def trap(p):                 # 12-V: c (g = 2 - c), T, B, k, k'
+    import exact_xx as X
+    c, T, B, k, kk = p; H, A_, K_ = X.cell(Fr(c), 2 - Fr(c), Fr(T), Fr(B), Fr(k), Fr(kk)); return hpoly(H)
+def para(p):                 # 12-VII: parallelogram u = (1,0), v = (a, B); half-height H; rises rt, rb; centred
+    a, B, H, rt, rb = p; return np.array(cell((1, 0), (Fr(a), Fr(B)), Fr(H), Fr(rt), Fr(rb)), float)
 def pencil(p):          # Goldberg's pencil cube: cube [-1,1]^3 + pyramids of height 1 (cube exploded from its centre), apexes (0,0,+-2);
     # his family: compressed or expanded by factor p[0] along x = y = z (Fig. 1 compressed; p[0] = 1 the plain pencil cube)
     V = np.array([(sx, sy, sz) for sx in (-1, 1) for sy in (-1, 1) for sz in (-1, 1)] + [(0, 0, 2), (0, 0, -2)], float)
@@ -43,7 +60,10 @@ MODELS = {'12-I': (pencil, [(0.7,), (1.0,), (1.4,)], [(0.2, 3)]),
           '12-II-0': (lambda p: rect((p[0], 0, p[1], p[2])), [(0.5, 0.4, 0.4), (0.7, 0.5, 0.5)], [(0.1, 2), (0.05, 2), (0.05, 2)]),
           '12-III': (rhomb, [(0.6, 0.3, 0.4, 0.4, 0, 0), (0.6, 0.3, 0.4, 0.4, 0.2, 0.1)], [(0.1, 3), (0.01, 2), (0.05, 2), (0.05, 2), (-0.6, 0.6), (-0.6, 0.6)]),
           '12-III-0': (lambda p: rhomb((p[0], 0, p[1], p[2], p[3], p[4])), [(0.6, 0.4, 0.4, 0, 0), (0.6, 0.4, 0.4, 0.2, 0.1)], [(0.1, 3), (0.05, 2), (0.05, 2), (-0.6, 0.6), (-0.6, 0.6)]),
-          '12-IV': (rd, [(1.0,), (0.7,)], [(0.2, 3)])}
+          '12-IV': (rd, [(1.0,), (0.7,)], [(0.2, 3)]),
+          '12-V': (trap, [(1.5, 1.0, 1.0, 0.33, 0.33), (1.3, 0.6, 0.6, 0.4, 0.4)], [(1.01, 1.99), (0.01, 3), (0.01, 3), (0.05, 2), (0.05, 2)]),
+          '12-V-0': (lambda p: trap((p[0], 0, 0, p[1], p[2])), [(1.5, 0.33, 0.33), (1.3, 0.4, 0.4)], [(1.01, 1.99), (0.05, 2), (0.05, 2)]),
+          '12-VII': (para, [(0.5, 0.6, 0.3, 0.4, 0.4), (0.3, 0.5, 0.2, 0.3, 0.3)], [(-1, 1), (0.1, 2), (0.01, 2), (0.05, 2), (0.05, 2)])}
 def xstarts(W, H):
     s0 = W / 5.0; out = []
     for a in (0, np.pi / 4, np.pi / 2, 3 * np.pi / 4):

@@ -179,3 +179,8 @@ with the main axis turned 90 and 54.7 degrees): 12-III-0 MATCH 3.78 px (control 
 top view (figures/p7-fig6-12III0-fit.png); 12-I and 12-IV still at wrong poses (the half-size ranking never kept the right
 orientations). Fit 4 (job p7fig6d): poses built directly (pencil axis along the image x axis; RD's stretched 3-fold axis toward the
 viewer), only the spin searched.
+Fit 5 (job p7fig6e; scripts/p7_fig6_fixed.py, top-view pose fixed as drawn): 12-I MATCH 1.92 px (control 5.22): Goldberg's pencil
+cube compressed by 0.929 along x = y = z (his family; 1 = the plain pencil cube), front tilt 1.544 rad: in this view model an
+elevation is a tilt near pi/2, so every earlier start (tilt 0-1.1) missed the plain orthographic panels. Overlay figures/p7-fig6-12I-fit.png
+(all three views on the lines). 12-IV rerun with tilt starts near pi/2 (fit 6, job p7fig6f); Fig. 7 12-V, 12-V-0, 12-VII likewise
+with poses fixed to the cell axes (scripts/p7_fixedpose.py, job p7fig7b; the searched-pose run p7fig7 stopped: 12-V 8.41 px, wrong pose).
