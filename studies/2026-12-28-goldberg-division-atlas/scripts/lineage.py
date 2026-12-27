@@ -95,7 +95,7 @@ SYM = {  # symbols whose construction is not 'a part of X': their own first step
  '14-IV': 'Fedorov: hexagonal prism', '14-V': 'Fedorov: hexagonal prism', '13-II': 'double bee-cell', '13-IV': 'Fedorov: hexagonal prism',
  '13-V': '16-i', '14-VI': 'triangular prism', '14-VII': 'triangular prism', '14-II': 'truncated octahedron', '14-III': 'triangular prism', '16-I': '16-i', '14-I': 'truncated octahedron',
 }
-STEP['unsymmetric dodecahedron'] = ('to check', 'to check: Goldberg\'s unsymmetric rhombic dodecahedral space-filler is not specified in the 1978 text (Part III); data note on file', '')
+STEP['unsymmetric dodecahedron'] = ('rhombic cell 12-iii', 'Goldberg 1981d rhombic honeycomb cell with corrugated ends, no mirror (Part III 12 Dec reading, t18_pilot.py, Lean t18_isTiling); quartered by x = 0, y = 0', 'Part III; Goldberg 1978 p. 181, 1981d')
 STEP['hexagon prism type 1'] = ('to check', 'to check: type-1 hexagons (opposite sides parallel and equal when centrally symmetric) pair into a parallelogon?', '')
 STEP['parallelogram cell 12-vii'] = ('Fedorov: parallelepiped', 'two layers of parallelogram prisms, corrugated', 'Goldberg 1981d')
 for k in ('9-XXIII', '9-XXIV', '9-XXV', '9-XXVI', '9-XXVII', '9-XXVIII', '9-XXIX'): SYM[k] = 'Voronoi: orbits of cubic space groups (Koch)'
