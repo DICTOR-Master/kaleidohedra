@@ -141,3 +141,9 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
 | 12-X-0 | union of four Part III pinwheel 7-XXIX (Part V's 66-92 union) | Part III Hepta7XXIX (pin3) + the grouping of the pinwheel layer | settled: P = (1-2f, f, f), f = 1/4 drawn |
 | 12-X | union of four 7-XXIX-1? (test running) / general P: own layer argument (p7_x_tiling.py) | Hepta7XXIX pin3 f g if the union holds | rows exact |
 Lean plan for Part VII: reuse these lemmas (fillsSpace_half, fillsSpace_inter_of_cover, the affine-image lemmas) rather than new tilings.
+- 12-X (with lateral edges) = four 7-XXIX-1 (p7_x_union1.py, FINAL ok; data/p7_x_union1.out; the printout's label says "12-X-0
+  members", a leftover of the copied script, since corrected: they are 12-X members): Part III's pinwheel 7-XXIX-1 (prism g = 1/2
+  under the base) in mirrored layers, pieces (0, 6, 54, 60): convex, 14 corners, vertex-edge graph of our 12-X; affine map onto 12-X
+  with P = (1 - 2f, f, f) and the outer corners at height h = 1/3 (E at 1), for f = 1/4, 1/3, 1/5, 2/5; true metric: triangle
+  equilateral, true reflections. So Goldberg's "four 7-XXIX or 7-XXIX-0" is exact both ways: 12-X-0 from 7-XXIX, 12-X from the
+  prism-extended 7-XXIX-1 (his "7-XXIX-0" in the 1981 text is our Part III 7-XXIX-1 naming question: to record in the ledger).

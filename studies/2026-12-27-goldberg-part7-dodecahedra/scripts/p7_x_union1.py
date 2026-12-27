@@ -60,7 +60,7 @@ for f in (Fr(1, 4), Fr(1, 3), Fr(1, 5), Fr(2, 5)):
                 eq = D('E1t', 'E2t') == D('E2t', 'E3t') == D('E3t', 'E1t')
                 refl = all(G['d2'](inv[f'E{i}t'][:2] + (0,), inv[o][:2] + (0,), gram) == G['d2'](inv[f'E{i}t'][:2] + (0,), inv['Pt'][:2] + (0,), gram) and G['d2'](inv[f'E{j}t'][:2] + (0,), inv[o][:2] + (0,), gram) == G['d2'](inv[f'E{j}t'][:2] + (0,), inv['Pt'][:2] + (0,), gram) for i, j, o in ((1, 2, 'O12t'), (2, 3, 'O23t'), (3, 1, 'O31t')))
                 metric.add((eq, refl))
-    print(f'f = {f}: union of pieces {S}, {len(VJ)} corners; affine 12-X-0 members (P barycentric weights on E2, E3):', sorted(map(lambda t: tuple(map(str, t)), sols)) or 'NONE', '; metric (equilateral, true reflections):', metric)
+    print(f'f = {f}: union of pieces {S}, {len(VJ)} corners; affine 12-X members (P weights on E2, E3; h = height of the outer corners, E at 1):', sorted(map(lambda t: tuple(map(str, t)), sols)) or 'NONE', '; metric (equilateral, true reflections):', metric)
     ok &= metric == {(True, True)}
     ok &= bool(sols)
 print('FINAL ok' if ok else 'FINAL FAIL')
