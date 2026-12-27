@@ -374,3 +374,16 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Table rows checked by arithmetic (studies/2026-12-27-goldberg-part7-dodecahedra/scripts/p7_rowcheck.py): 14 of 16 consistent.
 - 12-I · printed vertices 2, 8 · GOLDBERG (row) · degree sum 32 vs 40; pencil cube built exactly: all ten corners degree 4 → 10, 0 · RESOLVED (built).
 - 12-VII-0 · printed vertices 2, 12 · GOLDBERG (row) · degree sum 44 vs 48; built exactly from Fig. 7's structure (p7_vii0.py): 6, 8, an affine image of the rhombic dodecahedron · RESOLVED (built); metric fit to the drawing still to do.
+
+## 27 Dec 2026: DICTO's chipped corners (Part III Fig. 11, the grey 8-faced halves)
+- DICTO: the grey solids at k = 2.5 (type 2) and k = 0.417 (type 3) each have a tiny face at a corner; left off, they would have
+  seven faces. Checked (chipless_faces.py, chipless_half_test.py; FINAL ok): each grey half has two small faces, one shrinking to
+  nothing at each end of the 8-face range (0.2 to 0.4% of the surface at the slopes drawn). Leaving either off gives a convex
+  heptahedron with 10 corners, 15 edges (the -s counts), 0.01 to 0.65% larger than the half.
+- Is it an affine half of another prism? For every face as the cut, every affine mirror of that face, and every affine half-turn
+  (one free number once the mirror is fixed; exact roots from face pairs plus a scan), at three slopes per type and both chips:
+  no union is a prism. Controls: the -s halves and the grey halves themselves each find their own prism (6 of 6). With the
+  second chip left off, the solid is a half of a convex 10-faced solid (16 corners, 24 edges), not a prism.
+- Result: Fig. 11 stands (the grey solids have eight faces); the chipless heptahedra are new solids with the -s counts whose
+  space filling is not shown. Not a full proof over every slope (nine members per type tested). Lead: whether the 10-faced
+  union fills space.

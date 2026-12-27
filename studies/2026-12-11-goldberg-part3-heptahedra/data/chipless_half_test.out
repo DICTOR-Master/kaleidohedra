@@ -1,0 +1,30 @@
+7-II-s (type 2)
+  control -s   k=0.5000 drop=None (10, 7, 15): 2 convex doubled unions, PRISM HALF (alpha, union counts) [(np.float64(0.0), (10, 7, 15), True), (np.float64(0.0), (10, 7, 15), True)]
+  control grey k=2.5000 drop=None (12, 8, 18): 1 convex doubled unions, PRISM HALF (alpha, union counts) [(np.float64(-0.0), (10, 7, 15), True)]
+  chipless     k=1.7500 drop=0 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=1.7500 drop=1 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=2.5000 drop=0 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=2.5000 drop=1 (10, 7, 15): 1 convex doubled unions, no prism [(16, 10, 24)]
+  chipless     k=3.2500 drop=0 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=3.2500 drop=1 (10, 7, 15): 1 convex doubled unions, no prism [(16, 10, 24)]
+7-III-s (type 3)
+  control -s   k=0.1667 drop=None (10, 7, 15): 2 convex doubled unions, PRISM HALF (alpha, union counts) [(np.float64(-0.0), (10, 7, 15), True), (np.float64(-0.0), (10, 7, 15), True)]
+  control grey k=0.4167 drop=None (12, 8, 18): 1 convex doubled unions, PRISM HALF (alpha, union counts) [(np.float64(-0.0), (10, 7, 15), True)]
+  chipless     k=0.3750 drop=0 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=0.3750 drop=1 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=0.4167 drop=0 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=0.4167 drop=1 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=0.4583 drop=0 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=0.4583 drop=1 (10, 7, 15): 0 convex doubled unions, no prism []
+7-IX-s (type 9)
+  control -s   k=0.2500 drop=None (10, 7, 15): 3 convex doubled unions, PRISM HALF (alpha, union counts) [(np.float64(-0.0), (10, 7, 15), True), (np.float64(0.0), (10, 7, 15), True)]
+  control grey k=0.7500 drop=None (12, 8, 18): 1 convex doubled unions, PRISM HALF (alpha, union counts) [(np.float64(-0.0), (10, 7, 15), True)]
+  chipless     k=0.6250 drop=0 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=0.6250 drop=1 (10, 7, 15): 1 convex doubled unions, no prism [(16, 10, 24)]
+  chipless     k=0.7500 drop=0 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=0.7500 drop=1 (10, 7, 15): 1 convex doubled unions, no prism [(16, 10, 24)]
+  chipless     k=0.8750 drop=0 (10, 7, 15): 0 convex doubled unions, no prism []
+  chipless     k=0.8750 drop=1 (10, 7, 15): 1 convex doubled unions, no prism [(16, 10, 24)]
+FINAL ok
+
+[exited with code 0]
