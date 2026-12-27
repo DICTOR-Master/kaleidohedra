@@ -73,6 +73,7 @@ export const TOOLS_SHELF = [
   { id: 'heptaStars', action: 'tool:heptaStarsWorld', app: 'polyhedraverse', label: 'heptaStars.title', sub: 'heptaStars.desc' },
   { id: 'heptaCones', action: 'tool:heptaConesWorld', app: 'polyhedraverse', label: 'heptaCones.title', sub: 'heptaCones.desc' },
   { id: 'heptaNetworks', action: 'tool:heptaNetworksWorld', app: 'polyhedraverse', label: 'heptaNetworks.title', sub: 'heptaNetworks.desc' },
+  { id: 'dualCycles', action: 'tool:dualCycles', app: 'polyhedraverse', label: 'poly.gcut.dpc', sub: 'poly.gcut.dpc.title' },   // Dual-Pair Cycles (paper #91), placed here for now with the other new worlds; DICTO decides its book
   { id: 'studies', world: 'studies' },
   { id: 'targets', world: 'targets' },
   { id: 'shells', world: 'shells' },
