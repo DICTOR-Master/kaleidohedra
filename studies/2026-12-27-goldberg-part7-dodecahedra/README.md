@@ -75,3 +75,10 @@ count on the rational dodecahedra (RD, TRD, elongated) as controls.
   O_ij (heights L + d, L - d), maps the kite (P, E_i, O_ij, E_j) onto itself and the cell to the far side of that kite's plane.
   (iii) every kite gives the same next layer: sigma_23 o sigma_12 is the 120-degree turn about E2, a symmetry of the layer. So
   the layers stack face to face for every P (Goldberg's claim, here with its reason). Lean: to do.
+- Goldberg's second construction ("four 7-XXIX or 7-XXIX-0, two pairs of opposite hand"), first test (p7_x_quarters.py,
+  p7_x_quarter_affine.py): with P on a median, cutting by the mid-plane and the vertical mirror plane through E2, P, O31 gives
+  quarters (two of each hand) of the right TYPES: 12-X quarter = 7 faces (5,4,4,4,4,4,3), 14 edges, 9 corners, the type of
+  Part III's 7-XXIX-1; 12-X-0 quarter = (4,4,4,3,3,3,3), 12 edges, 7 corners, the type of Part III's 7-XXIX. But the 12-X-0
+  quarter is NOT affinely Part III's pinwheel 7-XXIX for any median P (all 5040 bijections; only degenerate a = 0 or H = 0
+  solutions). Open: either Goldberg splits 12-X another way, or his 7-XXIX family is wider than the pinwheel sixth we built in
+  Part III. To check against his 1978 heptahedra text before anything is written. FINAL of p7_x_quarters stays FAIL (honest).
