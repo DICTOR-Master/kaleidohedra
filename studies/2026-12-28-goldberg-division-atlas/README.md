@@ -145,3 +145,6 @@ found only Goldberg 1981 itself (MaRDI record), MathWorld's Space-Filling Polyhe
 complete"; pre-1980 papers sixteen dodecahedra) and neighbours (stereohedra, surface-area-minimizing n-hedral tiles, arXiv
 1305.1590). No later enumeration of dodecahedral space-fillers found. Still to check: Engel's stereohedra catalogues, arXiv
 1305.1590's lists. The 12-faced half of 12-II stays a CANDIDATE.
+Prior-art search 2 (28 Dec, standard: "space-filling dodecahedron with a decagonal face convex tile twelve faces"): nothing; results
+were the Bilinski dodecahedron, the truncated dodecahedron (hyperbolic honeycomb), the ten-of-diamonds and Deza-Dutour Sikirić's
+Combinatorial Space Tiling (arXiv 1005.3836: to read for 12-faced tiles). Candidate status unchanged.
