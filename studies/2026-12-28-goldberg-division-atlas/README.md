@@ -120,3 +120,7 @@ plane z = 0 (F11). Status: CANDIDATES. Before any claim: (1) check each against 
 "not in Goldberg" notes (a type there may be printed under a member with different edge counts); (2) exact rebuild and
 congruence of the parts re-verified in Lean-ready form; (3) drawing-first: none has a Goldberg drawing, so they are ours.
 F11 types (21) have no Goldberg table to compare with.
+Check (1), first pass (28 Dec, string search of the 29 formulas in the Parts III-VI and table-traps studies): 21 were already
+met in those studies' own searches; 8 appear nowhere before: 10020315-1(18) (12-faced, half of 12-II by (3,-3,-2)),
+2161-2(12), 3151-1(14) (halves of 12-II), 2341-1(14) (half of 12-V), 1531-1(14) (third of the truncated octahedron),
+145-145, 325-56 (thirds of 16-I), 424-48 (quarter of 16-I). These eight go first to exact rebuild and drawing.
