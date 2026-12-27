@@ -75,7 +75,12 @@
    "2060-(12)"
   ],
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "symmetric 8-ii",
+   "hexagon prism type 2",
+   "TO CHECK"
+  ]
  },
  "8-II-s-0": {
   "symbol": "8-II-s-0",
@@ -101,7 +106,13 @@
    "2060-(12)"
   ],
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "symmetric 8-iii",
+   "hexagon prism type 3",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "8-III-s-0": {
   "symbol": "8-III-s-0",
@@ -129,6 +140,10 @@
   "lean": "goldberg8I1_fillsSpace (P4ColJoins.lean)",
   "siblings": [
    "8-I-2"
+  ],
+  "root_chain": [
+   "sliced column",
+   "fedorov: hexagonal prism"
   ]
  },
  "8-I-2": {
@@ -144,6 +159,10 @@
   "lean": "goldberg8I2_fillsSpace (P4ColJoins.lean)",
   "siblings": [
    "8-I-1"
+  ],
+  "root_chain": [
+   "sliced column",
+   "fedorov: hexagonal prism"
   ]
  },
  "8-I-1-0": {
@@ -167,7 +186,11 @@
    "2222-(12)"
   ],
   "lean": "goldberg8IV_fillsSpace (P4HexHalves.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "symmetric hexagonal prism",
+   "fedorov: hexagonal prism"
+  ]
  },
  "8-V": {
   "symbol": "8-V",
@@ -222,6 +245,10 @@
   "siblings": [
    "8-VII-2",
    "8-VII-3"
+  ],
+  "root_chain": [
+   "capped cube (7-cube star)",
+   "fedorov: parallelepiped"
   ]
  },
  "8-VII-2": {
@@ -238,6 +265,10 @@
   "siblings": [
    "8-VII-1",
    "8-VII-3"
+  ],
+  "root_chain": [
+   "capped cube (13-cube star)",
+   "fedorov: parallelepiped"
   ]
  },
  "8-VII-3": {
@@ -254,6 +285,10 @@
   "siblings": [
    "8-VII-1",
    "8-VII-2"
+  ],
+  "root_chain": [
+   "capped cube (half-cube star)",
+   "fedorov: parallelepiped"
   ]
  },
  "8-VIII": {
@@ -271,6 +306,10 @@
    "10-XV",
    "10-XVI",
    "10-XVII"
+  ],
+  "root_chain": [
+   "double bee-cell",
+   "fedorov: hexagonal prism"
   ]
  },
  "8-IX": {
@@ -288,6 +327,10 @@
    "9-X",
    "9-X-1",
    "10-XXI"
+  ],
+  "root_chain": [
+   "rectangular cell 12-ii",
+   "fedorov: parallelepiped"
   ]
  },
  "8-X": {
@@ -304,6 +347,10 @@
   "siblings": [
    "8-XI",
    "9-VII"
+  ],
+  "root_chain": [
+   "ten-of-diamonds",
+   "TO CHECK"
   ]
  },
  "8-XI": {
@@ -320,6 +367,10 @@
   "siblings": [
    "8-X",
    "9-VII"
+  ],
+  "root_chain": [
+   "ten-of-diamonds",
+   "TO CHECK"
   ]
  },
  "8-XII": {
@@ -338,6 +389,10 @@
    "9-II",
    "9-II-0",
    "10-XIII"
+  ],
+  "root_chain": [
+   "pencil cube",
+   "fedorov: parallelepiped"
   ]
  },
  "8-XIII": {
@@ -351,7 +406,11 @@
    "143-36"
   ],
   "lean": "goldberg8XIII_fillsSpace (P4RD.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "rhombic dodecahedron",
+   "fedorov: rhombic dodecahedron"
+  ]
  },
  "8-XIV": {
   "symbol": "8-XIV",
@@ -364,7 +423,12 @@
    "1052-28"
   ],
   "lean": "goldberg8XIV_fillsSpace (P4Cell13Third.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "triangular-prism cell 13-iii",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "8-XV": {
   "symbol": "8-XV",
@@ -380,6 +444,10 @@
   "siblings": [
    "8-XVI",
    "8-XVII"
+  ],
+  "root_chain": [
+   "square honeycomb cell",
+   "fedorov: parallelepiped"
   ]
  },
  "8-XVI": {
@@ -396,6 +464,10 @@
   "siblings": [
    "8-XV",
    "8-XVII"
+  ],
+  "root_chain": [
+   "square honeycomb cell",
+   "fedorov: parallelepiped"
   ]
  },
  "8-XVII": {
@@ -412,6 +484,10 @@
   "siblings": [
    "8-XV",
    "8-XVI"
+  ],
+  "root_chain": [
+   "square honeycomb cell",
+   "fedorov: parallelepiped"
   ]
  },
  "8-XVIII": {
@@ -437,6 +513,10 @@
    "10-XXII",
    "10-XXVI",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "8-XIX": {
@@ -462,6 +542,10 @@
    "10-XXII",
    "10-XXVI",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "8-XXXI": {
@@ -487,6 +571,10 @@
    "10-XXII",
    "10-XXVI",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "8-XX": {
@@ -504,6 +592,11 @@
    "9-XI-1",
    "9-XI-2",
    "10-XX"
+  ],
+  "root_chain": [
+   "trapezoidal cell 12-v",
+   "trapezoid prism",
+   "fedorov: parallelepiped"
   ]
  },
  "8-XXI": {
@@ -595,7 +688,11 @@
    "2204-1(10)"
   ],
   "lean": "goldberg8XXIV_fillsSpace (P4Slice.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "square prism (sliced 7-xxvii)",
+   "fedorov: parallelepiped"
+  ]
  },
  "8-XXV": {
   "symbol": "8-XXV",
@@ -611,6 +708,10 @@
   "siblings": [
    "8-XXX",
    "9-III"
+  ],
+  "root_chain": [
+   "hexagonal prism (sliced 7-xxviii)",
+   "fedorov: hexagonal prism"
   ]
  },
  "8-XXVI": {
@@ -624,7 +725,12 @@
    "2204-1(10)"
   ],
   "lean": "goldberg8XXVI_fillsSpace (P4Slice3.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "triangular prism (sliced 7-xxix)",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "8-XXVII": {
   "symbol": "8-XXVII",
@@ -649,6 +755,10 @@
    "10-XXII",
    "10-XXVI",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "8-XXVII-0": {
@@ -675,7 +785,12 @@
    "11213-(12)"
   ],
   "lean": "goldberg8XXVIII_fillsSpace (P4PentaHalf.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "symmetric pentagonal prism",
+   "pentagon prism",
+   "fedorov: hexagonal prism"
+  ]
  },
  "8-XXIX": {
   "symbol": "8-XXIX",
@@ -688,7 +803,11 @@
    "1034-36"
   ],
   "lean": "goldberg8XXIX_fillsSpace (P4Bipyramid.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "8-v",
+   "TO CHECK"
+  ]
  },
  "8-XXXII": {
   "symbol": "8-XXXII",
@@ -708,6 +827,10 @@
    "9-VIII",
    "9-XX",
    "12-IX"
+  ],
+  "root_chain": [
+   "16-i",
+   "voronoi: diamond (16-i)"
   ]
  },
  "8-XXXIII": {
@@ -728,6 +851,10 @@
    "9-VIII",
    "9-XX",
    "12-IX"
+  ],
+  "root_chain": [
+   "16-i",
+   "voronoi: diamond (16-i)"
   ]
  },
  "8-XXXIV": {
@@ -748,6 +875,10 @@
    "9-VIII",
    "9-XX",
    "12-IX"
+  ],
+  "root_chain": [
+   "16-i",
+   "voronoi: diamond (16-i)"
   ]
  },
  "8-XXXV": {
@@ -766,6 +897,10 @@
    "9-II",
    "9-II-0",
    "10-XIII"
+  ],
+  "root_chain": [
+   "pencil cube",
+   "fedorov: parallelepiped"
   ]
  },
  "8-XXX": {
@@ -779,6 +914,10 @@
   "siblings": [
    "8-XXV",
    "9-III"
+  ],
+  "root_chain": [
+   "hexagonal prism (column)",
+   "fedorov: hexagonal prism"
   ]
  },
  "9-I-1": {
@@ -792,7 +931,11 @@
    "54-54"
   ],
   "lean": "goldberg9I1_fillsSpace (P5Ennea.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "seven-cube star",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-I-2": {
   "symbol": "9-I-2",
@@ -805,7 +948,11 @@
    "54-54"
   ],
   "lean": "goldberg9I2_fillsSpace (P5Ennea.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "thirteen-cube star",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-I-3": {
   "symbol": "9-I-3",
@@ -818,7 +965,11 @@
    "54-54"
   ],
   "lean": "goldberg9I3_fillsSpace (P5Ennea.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "four-cube star",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-II": {
   "symbol": "9-II",
@@ -836,6 +987,10 @@
    "8-XXXV",
    "9-II-0",
    "10-XIII"
+  ],
+  "root_chain": [
+   "pencil cube",
+   "fedorov: parallelepiped"
   ]
  },
  "9-II-0": {
@@ -854,6 +1009,10 @@
    "8-XXXV",
    "9-II",
    "10-XIII"
+  ],
+  "root_chain": [
+   "pencil cube",
+   "fedorov: parallelepiped"
   ]
  },
  "9-III": {
@@ -870,6 +1029,10 @@
   "siblings": [
    "8-XXV",
    "8-XXX"
+  ],
+  "root_chain": [
+   "hexagonal prism",
+   "fedorov: hexagonal prism"
   ]
  },
  "9-IV": {
@@ -895,6 +1058,10 @@
    "10-XXII",
    "10-XXVI",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "9-V": {
@@ -920,6 +1087,10 @@
    "10-XXII",
    "10-XXVI",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "9-VI": {
@@ -940,6 +1111,10 @@
    "9-VIII",
    "9-XX",
    "12-IX"
+  ],
+  "root_chain": [
+   "16-i",
+   "voronoi: diamond (16-i)"
   ]
  },
  "9-VII": {
@@ -956,6 +1131,10 @@
   "siblings": [
    "8-X",
    "8-XI"
+  ],
+  "root_chain": [
+   "ten-of-diamonds",
+   "TO CHECK"
   ]
  },
  "9-VIII": {
@@ -976,6 +1155,10 @@
    "9-VI",
    "9-XX",
    "12-IX"
+  ],
+  "root_chain": [
+   "16-i",
+   "voronoi: diamond (16-i)"
   ]
  },
  "9-IX": {
@@ -989,7 +1172,13 @@
    "2133-10(11)"
   ],
   "lean": "goldberg9IX_fillsSpace (P5IX.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "13-iii",
+   "triangular-prism cell 13-iii",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-IX-0": {
   "symbol": "9-IX-0",
@@ -1002,7 +1191,14 @@
    "333-119"
   ],
   "lean": "goldberg9IX0_fillsSpace (P5IXz.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "13-iii-0",
+   "13-iii",
+   "triangular-prism cell 13-iii",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-X": {
   "symbol": "9-X",
@@ -1019,6 +1215,10 @@
    "8-IX",
    "9-X-1",
    "10-XXI"
+  ],
+  "root_chain": [
+   "rectangular cell 12-ii",
+   "fedorov: parallelepiped"
   ]
  },
  "9-X-1": {
@@ -1036,6 +1236,10 @@
    "8-IX",
    "9-X",
    "10-XXI"
+  ],
+  "root_chain": [
+   "rectangular cell 12-ii",
+   "fedorov: parallelepiped"
   ]
  },
  "9-X-2": {
@@ -1049,7 +1253,12 @@
    "54-54"
   ],
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "12-ii-0",
+   "rectangular cell 12-ii",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-XI-0": {
   "symbol": "9-XI-0",
@@ -1062,7 +1271,13 @@
    "54-54"
   ],
   "lean": "goldberg9XI0_fillsSpace (P5Trap12z.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "12-v-0",
+   "trapezoidal cell 12-v",
+   "trapezoid prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-XI-1": {
   "symbol": "9-XI-1",
@@ -1079,6 +1294,11 @@
    "8-XX",
    "9-XI-2",
    "10-XX"
+  ],
+  "root_chain": [
+   "trapezoidal cell 12-v",
+   "trapezoid prism",
+   "fedorov: parallelepiped"
   ]
  },
  "9-XI-2": {
@@ -1096,6 +1316,11 @@
    "8-XX",
    "9-XI-1",
    "10-XX"
+  ],
+  "root_chain": [
+   "trapezoidal cell 12-v",
+   "trapezoid prism",
+   "fedorov: parallelepiped"
   ]
  },
  "9-XII": {
@@ -1109,7 +1334,11 @@
    "3024-2(10)"
   ],
   "lean": "goldberg9XII_fillsSpace (P5Ennea.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "rhombic cell 12-iii",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-XII-0": {
   "symbol": "9-XII-0",
@@ -1122,7 +1351,12 @@
    "54-54"
   ],
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "12-iii-0",
+   "rhombic cell 12-iii",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-XIX": {
   "symbol": "9-XIX",
@@ -1147,6 +1381,10 @@
    "10-XXII",
    "10-XXVI",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "9-XX": {
@@ -1167,6 +1405,10 @@
    "9-VI",
    "9-VIII",
    "12-IX"
+  ],
+  "root_chain": [
+   "16-i",
+   "voronoi: diamond (16-i)"
   ]
  },
  "9-XXI": {
@@ -1208,6 +1450,11 @@
   "lean": "goldberg9XXII_fillsSpace (P5Join.lean)",
   "siblings": [
    "10-XXIII"
+  ],
+  "root_chain": [
+   "four 7-xxvii",
+   "7-xxvii",
+   "fedorov: parallelepiped"
   ]
  },
  "9-XXII-1": {
@@ -1221,7 +1468,12 @@
    "270-2(10)"
   ],
   "lean": "goldberg9XXII1_fillsSpace (P5Join.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "four 7-xxvii-1",
+   "7-xxvii",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-XXX": {
   "symbol": "9-XXX",
@@ -1234,7 +1486,13 @@
    "1044-46"
   ],
   "lean": "goldberg9XXX_fillsSpace (P5Tri30.lean)",
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "four 7-xxix",
+   "7-xxix",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "9-XVII": {
   "symbol": "9-XVII",
@@ -1288,6 +1546,12 @@
   "lean": null,
   "siblings": [
    "10-XIV"
+  ],
+  "root_chain": [
+   "12-vi-0 (mirror)",
+   "12-vi-0",
+   "double bee-cell",
+   "fedorov: hexagonal prism"
   ]
  },
  "10-XIII": {
@@ -1306,6 +1570,10 @@
    "8-XXXV",
    "9-II",
    "9-II-0"
+  ],
+  "root_chain": [
+   "pencil cube",
+   "fedorov: parallelepiped"
   ]
  },
  "10-XIV": {
@@ -1321,6 +1589,11 @@
   "lean": null,
   "siblings": [
    "10-XII"
+  ],
+  "root_chain": [
+   "12-vi-0",
+   "double bee-cell",
+   "fedorov: hexagonal prism"
   ]
  },
  "10-XV": {
@@ -1338,6 +1611,10 @@
    "8-VIII",
    "10-XVI",
    "10-XVII"
+  ],
+  "root_chain": [
+   "double bee-cell",
+   "fedorov: hexagonal prism"
   ]
  },
  "10-XVI": {
@@ -1355,6 +1632,11 @@
    "8-VIII",
    "10-XV",
    "10-XVII"
+  ],
+  "root_chain": [
+   "double bee-cell (mirror)",
+   "double bee-cell",
+   "fedorov: hexagonal prism"
   ]
  },
  "10-XVII": {
@@ -1372,6 +1654,10 @@
    "8-VIII",
    "10-XV",
    "10-XVI"
+  ],
+  "root_chain": [
+   "double bee-cell",
+   "fedorov: hexagonal prism"
   ]
  },
  "10-XVIII": {
@@ -1397,6 +1683,10 @@
    "10-XXII",
    "10-XXVI",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "10-XIX": {
@@ -1422,6 +1712,10 @@
    "10-XXII",
    "10-XXVI",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "10-XX": {
@@ -1439,6 +1733,11 @@
    "8-XX",
    "9-XI-1",
    "9-XI-2"
+  ],
+  "root_chain": [
+   "trapezoidal cell 12-v",
+   "trapezoid prism",
+   "fedorov: parallelepiped"
   ]
  },
  "10-XXI": {
@@ -1456,6 +1755,10 @@
    "8-IX",
    "9-X",
    "9-X-1"
+  ],
+  "root_chain": [
+   "rectangular cell 12-ii",
+   "fedorov: parallelepiped"
   ]
  },
  "10-XXII": {
@@ -1481,6 +1784,10 @@
    "10-XIX",
    "10-XXVI",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "10-XXIII": {
@@ -1496,6 +1803,11 @@
   "lean": null,
   "siblings": [
    "9-XXII"
+  ],
+  "root_chain": [
+   "four 7-xxvii",
+   "7-xxvii",
+   "fedorov: parallelepiped"
   ]
  },
  "10-XXV": {
@@ -1534,6 +1846,10 @@
    "10-XIX",
    "10-XXII",
    "12-VIII"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "6-I": {
@@ -2535,6 +2851,10 @@
    "10-XIX",
    "10-XXII",
    "10-XXVI"
+  ],
+  "root_chain": [
+   "truncated octahedron",
+   "fedorov: truncated octahedron"
   ]
  },
  "12-IX": {
@@ -2555,6 +2875,10 @@
    "9-VI",
    "9-VIII",
    "9-XX"
+  ],
+  "root_chain": [
+   "16-i",
+   "voronoi: diamond (16-i)"
   ]
  },
  "12-X": {
@@ -2568,7 +2892,13 @@
    "(12)0-68"
   ],
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "7-xxix-1 (modified type 3 hexagonal prism)",
+   "7-xxix",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  },
  "12-X-0": {
   "symbol": "12-X-0",
@@ -2581,6 +2911,12 @@
    "66-92"
   ],
   "lean": null,
-  "siblings": []
+  "siblings": [],
+  "root_chain": [
+   "7-xxix (reduced modified type 3 hexagonal prism)",
+   "7-xxix",
+   "triangular prism",
+   "fedorov: parallelepiped"
+  ]
  }
 }

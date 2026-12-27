@@ -63,3 +63,13 @@ the upper ones; found by a linear programme (FLOATS, one generic member each: no
   hexagons, two pentagons, two quadrilaterals, four triangles; 22 corners of degree 3. So the eight-entry row 1,0,0,2,2,2,2,4 is
   RIGHT: it counts decagons, nonagons, octagons, ... triangles (the column heading 8,7,6,5,4,3 is too short for this row).
 To do before any claim in a paper: exact rational members, his plates (Figs. 1, 8; Plates 1-2) matched, 14-V-0 and 13-II-0.
+
+## Roots: every chain ends at a perfect space-filler (DICTO 28 Dec; scripts/lineage.py, results/lineage.out)
+DICTO: "Goldberg space-fillers can only have all the perfect space-fillers as parents"; perfect = "any and all": Fedorov's five
+parallelohedra first, also regular-faced fillers and Voronoi cells of regular point sets. Each parent solid gets one step towards a
+root, with its operation and source. First pass over the 76 symbols with a parsed parent: 38 end at the parallelepiped (cube tiling,
+prism layers, pinwheels, crosses), 13 at the hexagonal prism, 12 at the truncated octahedron, 7 at the diamond Voronoi cell 16-I,
+1 at the rhombic dodecahedron; 5 not yet traced: the ten-of-diamonds (8-X, 8-XI, 9-VII; no convex pair of it by a point reflection
+or mirror in a face), 8-V (stretched bipyramid; 8-XXIX) and the type-2 hexagon prism (8-II-s). No chain yet ends at the elongated
+dodecahedron. Next: the 118 symbols whose construction is not "a fraction of a parent" (prisms, joins, slices, Koch regions, Parts
+II-III), each given its own step.

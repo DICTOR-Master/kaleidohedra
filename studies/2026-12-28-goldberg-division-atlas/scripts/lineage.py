@@ -1,0 +1,70 @@
+"""Roots of The Goldberg Concordance (DICTO 28 Dec 2026: "Goldberg space-fillers can only have all the perfect space-fillers as
+parents"; perfect = "any and all": Fedorov's five parallelohedra first, also regular-faced fillers and Voronoi cells of regular point
+sets). Each parent solid named in the concordance gets ONE step towards a root, with the operation and its source (Goldberg's text or
+our build); the chain of every symbol is then followed to its root. 'to check' marks a step not yet established. With Claude (Anthropic)."""
+import json, os
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOTS = {'Fedorov: truncated octahedron', 'Fedorov: rhombic dodecahedron', 'Fedorov: hexagonal prism', 'Fedorov: parallelepiped',
+         'Fedorov: elongated dodecahedron', 'Voronoi: diamond (16-I)', 'Voronoi: orbits of cubic space groups (Koch)'}
+STEP = {  # parent (as the concordance names it, lower case) -> (next, operation, source)
+ 'truncated octahedron': ('Fedorov: truncated octahedron', 'is', 'Fedorov'),
+ 'rhombic dodecahedron': ('Fedorov: rhombic dodecahedron', 'is', 'Fedorov'),
+ 'hexagonal prism': ('Fedorov: hexagonal prism', 'is (centrally symmetric base)', 'Fedorov'),
+ 'symmetric hexagonal prism': ('Fedorov: hexagonal prism', 'is', 'Fedorov'),
+ 'hexagonal prism (column)': ('Fedorov: hexagonal prism', 'is', 'Part IV 8-XXX'),
+ 'hexagonal prism (sliced 7-xxviii)': ('Fedorov: hexagonal prism', 'is', 'Goldberg 1981 s.7'),
+ 'square prism (sliced 7-xxvii)': ('Fedorov: parallelepiped', 'is', 'Goldberg 1981 s.7'),
+ 'triangular prism (sliced 7-xxix)': ('triangular prism', 'is', 'Goldberg 1981 s.7'),
+ 'triangular prism': ('Fedorov: parallelepiped', 'half (diagonal plane of a rhombic prism)', 'elementary'),
+ '16-i': ('Voronoi: diamond (16-I)', 'is (cap height 1/4)', 'Part II'),
+ 'pencil cube': ('Fedorov: parallelepiped', 'cube with the pyramids of alternate exploded cubes (regrouping of the cube tiling)', 'Goldberg 1981d p.79'),
+ 'square honeycomb cell': ('Fedorov: parallelepiped', 'two layers of square prisms, corrugated interface', 'Goldberg 1981d'),
+ 'rectangular cell 12-ii': ('Fedorov: parallelepiped', 'two layers of rectangular prisms, corrugated interface', 'Goldberg 1981d'),
+ '12-ii-0': ('rectangular cell 12-ii', 'lateral edges reduced to zero', 'Goldberg 1981d'),
+ 'rhombic cell 12-iii': ('Fedorov: parallelepiped', 'two layers of rhombic prisms, corrugated', 'Goldberg 1981d'),
+ '12-iii-0': ('rhombic cell 12-iii', 'lateral edges reduced to zero', 'Goldberg 1981d'),
+ 'trapezoidal cell 12-v': ('trapezoid prism', 'two layers of trapezoid prisms, corrugated', 'Goldberg 1981d'),
+ '12-v-0': ('trapezoidal cell 12-v', 'lateral edges reduced to zero', 'Goldberg 1981d'),
+ 'trapezoid prism': ('Fedorov: parallelepiped', 'half (two trapezoids make a parallelogram)', 'elementary'),
+ 'double bee-cell': ('Fedorov: hexagonal prism', 'two layers of hexagonal prisms, interface shifted to a corner (twolayer.py control)', 'Goldberg 1981d; this study'),
+ 'double bee-cell (mirror)': ('double bee-cell', 'mirror', ''),
+ '12-vi-0': ('double bee-cell', 'lateral edges reduced to zero', 'Goldberg 1981d'),
+ '12-vi-0 (mirror)': ('12-vi-0', 'mirror', ''),
+ 'triangular-prism cell 13-iii': ('triangular prism', 'two layers of triangular prisms, corrugated', 'Goldberg 1979; Part IV'),
+ '13-iii': ('triangular-prism cell 13-iii', 'is', ''), '13-iii-0': ('13-iii', 'prismatic edges reduced to zero', 'Goldberg 1979'),
+ 'sliced column': ('Fedorov: hexagonal prism', '60-degree screw of the regular hexagonal prism', 'Goldberg 1981o'),
+ 'four 7-xxvii': ('7-xxvii', 'union of four (two of each hand)', 'Part V'), 'four 7-xxvii-1': ('7-xxvii', 'union of four, prisms added', 'Part V'),
+ '7-xxvii': ('Fedorov: parallelepiped', 'pinwheel eighth of the square prism', 'Goldberg 1978'),
+ 'four 7-xxix': ('7-xxix', 'union of four (two of each hand)', 'Part V; Part VII'),
+ '7-xxix (reduced modified type 3 hexagonal prism)': ('7-xxix', 'union of four', 'Part VII step 8'),
+ '7-xxix-1 (modified type 3 hexagonal prism)': ('7-xxix', 'union of four 7-XXIX-1 (prism added)', 'Part VII step 8'),
+ '7-xxix': ('triangular prism', 'pinwheel sixth', 'Goldberg 1978'),
+ 'capped cube (7-cube star)': ('Fedorov: parallelepiped', "Stein's seven-cube cross of the cube tiling, capped", 'Goldberg 1978/1981o'),
+ 'capped cube (13-cube star)': ('Fedorov: parallelepiped', "Stein's thirteen-cube cross, capped", 'Goldberg 1981o'),
+ 'capped cube (half-cube star)': ('Fedorov: parallelepiped', 'half-cube cross, capped', 'Goldberg 1981o'),
+ 'seven-cube star': ('Fedorov: parallelepiped', "Stein's cross of the cube tiling", 'Goldberg'), 'thirteen-cube star': ('Fedorov: parallelepiped', "Stein's cross", 'Goldberg'),
+ 'four-cube star': ('Fedorov: parallelepiped', 'cross of the cube tiling', 'Goldberg'),
+ 'symmetric pentagonal prism': ('pentagon prism', 'is', ''), 'pentagon prism': ('Fedorov: hexagonal prism', 'to check: which pentagon pairs make a centrally symmetric hexagon', ''),
+ 'ten-of-diamonds': ('to check', 'to check (source of the ten-of-diamonds in Goldberg 1976?)', ''),
+ '8-v': ('to check', 'stretched square bipyramid: to check', ''),
+ 'symmetric 8-ii': ('hexagon prism type 2', 'is', ''), 'symmetric 8-iii': ('hexagon prism type 3', 'is', ''),
+ 'hexagon prism type 2': ('to check', 'to check: type-2 hexagons pair into a centrally symmetric hexagon?', ''),
+ 'hexagon prism type 3': ('triangular prism', 'type-3 hexagon = equilateral triangle + three reflected triangles (Part VII step 6): 7-XXIX unions', 'Part VII'),
+}
+def chain(p, seen=()):
+    p = (p or '').lower().strip()
+    if p in ROOTS or p.startswith('fedorov:') or p.startswith('voronoi:'): return [p]
+    if p in seen or p not in STEP: return [p, 'NOT TRACED']
+    nxt, op, src = STEP[p]
+    if nxt == 'to check': return [p, 'TO CHECK']
+    return [p] + chain(nxt, seen + (p,))
+C = json.load(open(os.path.join(HERE, '..', 'goldberg-concordance.json')))
+out = {}
+for sym, r in C.items():
+    if not r['parent']: continue
+    ch = chain(r['parent']); r['root_chain'] = ch; out[sym] = ch
+json.dump(C, open(os.path.join(HERE, '..', 'goldberg-concordance.json'), 'w'), indent=1, ensure_ascii=False)
+roots = {}
+for sym, ch in out.items(): roots.setdefault(ch[-1], []).append(sym)
+for k, v in sorted(roots.items(), key=lambda x: -len(x[1])): print(f'{len(v):3d}  {k}: {", ".join(v[:14])}{" ..." if len(v) > 14 else ""}')
+print('symbols without a parsed parent (chains to add from their own constructions):', sum(1 for r in C.values() if not r['parent']))
