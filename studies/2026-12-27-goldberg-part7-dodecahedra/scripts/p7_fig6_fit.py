@@ -32,6 +32,13 @@ def trap(p):                 # 12-V: c (g = 2 - c), T, B, k, k'
     c, T, B, k, kk = p; H, A_, K_ = X.cell(Fr(c), 2 - Fr(c), Fr(T), Fr(B), Fr(k), Fr(kk)); return hpoly(H)
 def para(p):                 # 12-VII: parallelogram u = (1,0), v = (a, B); half-height H; rises rt, rb; centred
     a, B, H, rt, rb = p; return np.array(cell((1, 0), (Fr(a), Fr(B)), Fr(H), Fr(rt), Fr(rb)), float)
+def sweep(axis):         # DICTO's Polyhedral Stretching Theorem (#49): the solid swept along a segment (Minkowski sum), length p[0]
+    a = np.array(axis, float) / np.linalg.norm(axis)
+    def mk(p):
+        V = np.array(cell((1, 0), (0, 1), 0, 1, 1), float); W = np.r_[V, V + p[0] * a]
+        from scipy.spatial import ConvexHull as CH
+        return W[np.unique(CH(W).vertices)]
+    return mk
 def pencil(p):          # Goldberg's pencil cube: cube [-1,1]^3 + pyramids of height 1 (cube exploded from its centre), apexes (0,0,+-2);
     # his family: compressed or expanded by factor p[0] along x = y = z (Fig. 1 compressed; p[0] = 1 the plain pencil cube)
     V = np.array([(sx, sy, sz) for sx in (-1, 1) for sy in (-1, 1) for sz in (-1, 1)] + [(0, 0, 2), (0, 0, -2)], float)
@@ -61,6 +68,8 @@ MODELS = {'12-I': (pencil, [(0.7,), (1.0,), (1.4,)], [(0.2, 3)]),
           '12-III': (rhomb, [(0.6, 0.3, 0.4, 0.4, 0, 0), (0.6, 0.3, 0.4, 0.4, 0.2, 0.1)], [(0.1, 3), (0.01, 2), (0.05, 2), (0.05, 2), (-0.6, 0.6), (-0.6, 0.6)]),
           '12-III-0': (lambda p: rhomb((p[0], 0, p[1], p[2], p[3], p[4])), [(0.6, 0.4, 0.4, 0, 0), (0.6, 0.4, 0.4, 0.2, 0.1)], [(0.1, 3), (0.05, 2), (0.05, 2), (-0.6, 0.6), (-0.6, 0.6)]),
           '12-IV': (rd, [(1.0,), (0.7,)], [(0.2, 3)]),
+          'RDsweep3': (sweep((1, 1, 1)), [(0.8,), (1.6,)], [(0.01, 4)]),
+          'RDsweep4': (sweep((0, 0, 1)), [(0.8,), (1.6,)], [(0.01, 4)]),
           '12-V': (trap, [(1.5, 1.0, 1.0, 0.33, 0.33), (1.3, 0.6, 0.6, 0.4, 0.4)], [(1.01, 1.99), (0.01, 3), (0.01, 3), (0.05, 2), (0.05, 2)]),
           '12-V-0': (lambda p: trap((p[0], 0, 0, p[1], p[2])), [(1.5, 0.33, 0.33), (1.3, 0.4, 0.4)], [(1.01, 1.99), (0.05, 2), (0.05, 2)]),
           '12-VII': (para, [(0.5, 0.6, 0.3, 0.4, 0.4), (0.3, 0.5, 0.2, 0.3, 0.3)], [(-1, 1), (0.1, 2), (0.01, 2), (0.05, 2), (0.05, 2)])}
@@ -104,9 +113,10 @@ res = {}; ok = True
 which = sys.argv[2].split(',') if len(sys.argv) > 2 else list(BOX)
 PHI = len(sys.argv) > 3 and 'phi' in sys.argv[3]; AXIS = len(sys.argv) > 3 and 'axis' in sys.argv[3]; HAND = len(sys.argv) > 3 and 'hand' in sys.argv[3]; SPHERE = len(sys.argv) > 3 and 'sphere' in sys.argv[3]
 for name in which:
+    MODEL = MODELS[name.split(':')[1]] if ':' in name else None; name = name.split(':')[0]
     x0, y0, x1, y1 = (int(v * K) for v in BOX[name]); D = PAGE[y0:y1, x0:x1]; D = D[:D.shape[0] // 2 * 2, :D.shape[1] // 2 * 2]   # even size for the half-size raster
     pan = Panel6(D, hidden=False); H_, W_ = D.shape
-    mk, ps, pb = MODELS[name]
+    mk, ps, pb = MODEL if MODEL else MODELS[name]
     XS = sphere_starts(W_, H_) if SPHERE else (hand_starts(name, W_, H_) if (HAND and name in ('12-I', '12-IV')) else xstarts(W_, H_))
     best, npar = fit(pan, mk, ps, XS, pb, keep=(12 if SPHERE else 5), log=lambda m: print(f'  {name}: {m}', flush=True))
     mkc, psc, pbc = MODELS['12-IV'] if name != '12-IV' else MODELS['12-I']

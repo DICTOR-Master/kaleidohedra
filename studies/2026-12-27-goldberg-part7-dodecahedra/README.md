@@ -213,3 +213,11 @@ partial 3.08 stands. 12-IV running.
 and side not: his front draws straight vertical edges and a straight band where an RD stretched along the 3-fold axis shows a zigzag
 middle zone. Either his front view is turned (the scan holds phi = 0; fixed-pose fit 6 frees it, running) or the drawn 12-IV is
 not that member. Open.
+
+## Lean plan for the twelve-faced candidate (28 Dec; goes into the Part VII Lean entry)
+Every central half of 12-II fills space, for every member and every plane through the centre (the atlas candidate 10020315-1(18),
+the half by (3, -3, -2), is one case). Proof from the library (sources/goldberg-revisited-part5-lean): cell12_fillsSpace and
+isCompact/convex_cell12 (P4Cell12), the point reflection isoR negI negI_ortho 0 (HexaPrisms), which keeps cell12 (its 18 corners
+are closed under negation, as sigZ_cell12's case split) and is an involution; fillsSpace_half (HeptaHalf) with d = 0 and
+hswap: inner n (-z) = -inner n z. New module name to check free first (ls on mirror and build host), then full lake build in the
+entry's gate. The face structure (10, 7, 7, 5, 5, 5, 4, 3, 3, 3, 3, 3) stays an exact Python fact (newtypes_check.py).
