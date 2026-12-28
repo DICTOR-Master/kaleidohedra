@@ -184,3 +184,8 @@ cube compressed by 0.929 along x = y = z (his family; 1 = the plain pencil cube)
 elevation is a tilt near pi/2, so every earlier start (tilt 0-1.1) missed the plain orthographic panels. Overlay figures/p7-fig6-12I-fit.png
 (all three views on the lines). 12-IV rerun with tilt starts near pi/2 (fit 6, job p7fig6f); Fig. 7 12-V, 12-V-0, 12-VII likewise
 with poses fixed to the cell axes (scripts/p7_fixedpose.py, job p7fig7b; the searched-pose run p7fig7 stopped: 12-V 8.41 px, wrong pose).
+Fig. 7 fixed-pose fits (scripts/p7_fixedpose.py): 12-V 4.41 px (control 7.40; over the 4 px bar: no match). Overlay
+figures/p7-fig7-12V-fit.png: outline on the lines in all three views; the inner apex (where the four cap faces meet) is drawn nearer
+the long parallel side than ours. Our 12-V is Part IV's rebuild with the apex at the trapezoid's circumcentre (equal cap slopes);
+Goldberg's honeycomb text says the crossing point "need not be the center". LEAD: 12-V with the apex off the circumcentre; first
+prove such cells tile (Part IV's exact_12v_tiling.py covers the circumcentre only), then refit. 12-V-0, 12-VII running.
