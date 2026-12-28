@@ -393,3 +393,43 @@ from a fixed Halton design (best start 14 px) close the gap. Obstacle named: the
 the views (top x = front x, front height = side height, as read by hand for 12-IX) and fit the shape to the 3D corners.
 Also found: the synthetic panels of p7_recover.py (scale W/6, model up to 5.6 units across) overlap and run off the 800 x 900
 panel, unlike Goldberg's separated views; kept as they are so that the strategies stay comparable.
+
+## 3D corner method (28 Dec): the drawn solid read in 3D first (scripts/p7_corner3d.py, strategy `c3d`)
+
+The corner pose solver failed on 12-V and 12-VII because it pairs drawn corners with a START shape. This method does what was done by
+hand for 12-IX and lets the shape in only through an affine relaxation. (1) Corners and links as in p7_cornerpose. (2) For a corner
+drawn in all three views the views' relation gives one exact linear equation, cos e cos psi xt - sin psi yt + sin e sin psi yf -
+cos e xs + K = 0; voting over all candidate triples (top x = front x, front y = side y, within 4 px) on a 1-degree grid finds e, psi
+and K; the triples it accepts (one-to-one, each corner in one view only) are 3D corners. Hidden, merged or line-end corners are not
+forced into triples; every other drawn corner stays a single-view corner of its view. (3) Correspondence: four 3D corners spanning a
+tetrahedron are paired with every ordered 4-tuple of model corners; each pairing fixes an affine map of a shape start, which predicts
+every model corner in every view and is scored by the drawn corners it explains (tetrahedra drawn at random, fixed seed: one false
+triple spoils every tetrahedron containing it). (4) The best maps are ranked by a linear least-squares fit (affine shape, exact views'
+relation) and then fitted with the model itself (shape, rotation, scale, offsets, e, psi) on the paired corners; (5) the starts go
+to the same p7_views.fit refinement. No model parameter added; recovery threshold 1.5 px as before.
+
+Test drawings: the old synthetic layout (scale W/6, views overlapping and running off the panel; Step "Corner pose solver") leaves
+most corners off the page (12-V seed 31: 6 of 18 corners in all three views), so no 3D reading is possible there and Goldberg's
+panels never look like that. `LAYOUT=sep` in p7_recover.py draws the three views apart and wholly inside the 800 x 900 panel, as in
+Goldberg's figures (scale from the views' extents, random gaps); default unchanged, so earlier rows stay comparable.
+
+Pilots on the host, 28 Dec, LAYOUT=sep, 5-minute cap each (KEEP=2 unless noted; each line one trial):
+
+| row | result |
+|---|---|
+| 12-V seed 31 | recovered 0.20 px (3D start 0.52 px at half size) |
+| 12-V seed 32 | recovered 1.22 px (3D start 1.12 px; refinement stopped 5 degrees off in tilt: a narrow pass) |
+| 12-VII seed 31 | recovered 0.20 px (shape found equal to the truth) |
+| 12-VII seed 32 (KEEP=1) | MISS 2.17 px: right view and corners (3D start 1.37 px), but the one refined start traded height against top rise; the second start (1.69 px) brackets the truth from the other side and is refined only in a full run (KEEP=4) |
+| control 12-V (KEEP=1) | 0.00 px OK; the 3D method alone 17.8 px, because control drawings use the old overlapping layout |
+| wrong model 12-V drawing, 12-VII fitted (KEEP=1) | 8.08 px REJECTED |
+| wrong model 12-VII drawing, 12-V fitted (KEEP=1) | 9.91 px REJECTED |
+
+Before two fixes the 12-V seed 32 and 12-VII seed 32 trials missed (13.5 and 7.0 px): false triples in the chosen tetrahedron (fix:
+random tetrahedra, triple corners scored as single corners) and the true views' hypothesis ranked second by one triple (fix: the best
+two hypotheses kept, C3_NH=2). Recovered shapes may be another description of the same solid (cell turned over: T and B, k and k'
+exchanged; 12-VII: the parallelogram's other side taken as u): for the seed-31 recoveries the sorted corner distances agree with the
+truth's after scaling to 0.5 % (12-V) and 1.2 % (12-VII) of the largest. Reading: the obstacle named in the previous section (shape
+search for five-parameter models) is removed in these pilots: 4 of 5 random drawings recovered, both wrong models rejected, control
+passes. No claim until the full runs; trials with e near pi/2 (front view almost the top view) carry little depth in the triples and
+are expected to be the hard cases.

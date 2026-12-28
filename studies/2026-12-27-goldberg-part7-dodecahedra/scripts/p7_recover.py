@@ -10,6 +10,9 @@ Strategies: fixed (p7_fixedpose: the cell's z-axis upright or upside down, four 
 p7_fig6_fit), sphere (300 directions x 24 turns x 4 tilts), corners (p7_cornerpose: the pose solved from the drawn corners paired with
 the model's across the three views, then the same p7_views.fit refinement). Control: a trial whose truth IS one of the starts must be
 recovered (corners: the true shape and pose are added to the corner starts; the line also says whether the corner solver alone got it).
+c3d (p7_corner3d: the drawn corners reconstructed in 3D from the three views, paired with the model's corners through an affine
+relaxation of the shape, shape and pose fitted to the paired corners, then the same p7_views.fit refinement; control as for corners). LAYOUT=sep draws the three views apart and wholly
+inside the panel, as in Goldberg's figures (scale from the views' extents); default: the old fixed layout (views may overlap or run off).
 Wrong-model control: MODEL written DRAWN:FITTED (e.g. RDhex:12-VIII) draws with one model and fits with another; every such trial must
 stay at or above 1.5 px (REJECTED), else FINAL FAIL.
 Use: p7_recover.py MODEL[,MODEL] STRATEGY[,STRATEGY] NTRIALS SEED. Honours JOB_DEADLINE (stops, prints PARTIAL). With Claude (Anthropic)."""
@@ -28,8 +31,9 @@ def fixed_starts(W, H):
             for psi0 in (np.pi / 2, -np.pi / 2):
                 for sc in (W / 5.0, W / 8.0): out.append((sp, b, 0.0, np.pi / 2, psi0, sc, W * 0.3, H * 0.2, H * 0.68, W * 0.78, 0.0))
     return out
-STRAT = {'fixed': fixed_starts, 'xstarts': xstarts, 'sphere': sphere_starts, 'corners': None}
-if 'corners' in strategies: exec(open('p7_cornerpose.py').read())
+STRAT = {'fixed': fixed_starts, 'xstarts': xstarts, 'sphere': sphere_starts, 'corners': None, 'c3d': None}
+if 'corners' in strategies or 'c3d' in strategies: exec(open('p7_cornerpose.py').read())
+if 'c3d' in strategies: exec(open('p7_corner3d.py').read())
 globals()['AXIS'] = os.environ.get('AXIS') == '1'; globals()['PHI'] = False
 rng = np.random.default_rng(seed); res = []; partial = False; SLOW = {}
 def truth(mk, ps, pb, control_x=None):
@@ -42,6 +46,14 @@ def truth(mk, ps, pb, control_x=None):
     g, b, a = Rot.random(random_state=int(rng.integers(1 << 30))).as_euler('ZYZ')
     x = np.array([a, b, g, rng.uniform(0.2, np.pi - 0.2), rng.choice([np.pi / 2, -np.pi / 2]), W_ / 6.0 * rng.uniform(0.85, 1.15),
                   W_ * 0.3 + rng.uniform(-10, 10), H_ * 0.2 + rng.uniform(-10, 10), H_ * 0.68 + rng.uniform(-10, 10), W_ * 0.78 + rng.uniform(-10, 10), 0.0])
+    if os.environ.get('LAYOUT') == 'sep':   # Goldberg's layout: three separate views, all inside the panel (scale from the extents)
+        R = rotm(*x[:3]); F, S = views(R, x[3], x[4])
+        xt, yt, yf, xs = P @ R[0], P @ R[1], P @ F[1], P @ S[0]; m = 30.0
+        wt, ws, ht, hf = np.ptp(xt), np.ptp(xs), np.ptp(yt), np.ptp(yf)
+        s = rng.uniform(0.8, 1.0) * min((W_ - 3 * m) / (wt + ws), (H_ - 3 * m) / (ht + hf))
+        gx = W_ - 2 * m - s * (wt + ws); gy = H_ - 2 * m - s * (ht + hf); ux, uy = rng.uniform(0.3, 0.7, 2)
+        x[5] = s; x[6] = m + gx * (1 - ux) / 2 - s * xt.min(); x[7] = m + gy * (1 - uy) / 2 - s * yt.min()
+        x[8] = m + gy * (1 - uy) / 2 + uy * gy + s * ht - s * yf.min(); x[9] = m + gx * (1 - ux) / 2 + ux * gx + s * wt - s * xs.min()
     return p, P, x
 for name in models:
     dname, fname = (name.split(':') + [name])[:2]; wrong = dname != fname
@@ -55,7 +67,14 @@ for name in models:
             p, P, x = truth(mk, ps, pb, control_x=XS[int(rng.integers(len(XS)))] if ctl else None)
             pan = Panel6(Panel6(np.zeros((H_, W_), bool)).raster(P, x), hidden=False)
             t0 = time.time(); note = ''
-            if strat == 'corners':
+            if strat == 'c3d':
+                if ctl:
+                    st = c3_starts(pan, fmk, fps, fpb); alone = st[0][0] if st else 1e3
+                    best, npar = fit(pan, fmk, [p], [tuple(z) for _, _, z in st[:KEEP - 1]] + [tuple(x)], fpb, keep=KEEP, log=lambda m: None)
+                    note = f' [3D corner method alone: best start {alone:.2f} px at half size]'
+                else:
+                    best, npar = c3_fit(pan, fmk, fps, fpb, keep=KEEP, log=lambda m: print('PROGRESS ' + m.strip(), flush=True))
+            elif strat == 'corners':
                 if ctl:
                     st = corner_starts(pan, P); alone = st[0][0] if st else 1e3
                     best, npar = fit(pan, fmk, [p], [tuple(z) for _, z in st[:KEEP - 1]] + [tuple(x)], fpb, keep=KEEP, log=lambda m: None)
