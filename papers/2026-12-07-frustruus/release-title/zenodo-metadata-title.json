@@ -1,0 +1,65 @@
+{
+ "title": "Frustruus: The Space Where Two Orders Meet",
+ "publication_date": "2026-12-28",
+ "description": "<p>DICTO names the space between two incompatible orders the Frustruus: cellular between nested solids, network at crystal interfaces. We compute it exactly for every neighbouring pair of the fourteen-station golden cycle of Vajrayana (#35) and of the stellation cycle (in ℚ(√5); the two Dancing Sun pairs in ℚ(√2, √3, √5)), and prove what decides its form: it falls into separate parts exactly when the contact directions of the two boundaries separate the sphere, the parts counted by Euler's formula (Theorem 2). For crystal interfaces we count its rooms (symmetry-distinct atoms) exactly: for twisted bilayer graphene the number of room kinds is (N + 8)/6, or (N + 8)/12 when the two layers share a hexagon centre (Theorem 4); for meteorite iron at the Nishiyama–Wassermann and Kurdjumov–Sachs orientations, per approximant. No space-filler fills a room: every Frustruus and room except the two of the Dancing Sun steps (open) has nonzero Dehn invariant, so none is a union of polyhedra that tile space alone, DICTO heptahedra among them (Theorem 5); for seven of the thirteen golden pairs not even mixtures of solids with faces in the 31 icosahedral planes fill them (Theorem 6).</p><p>Version 2: Theorem 5 first; the Keystone and Dancing Sun rows split the loose steps D′ ⊂ ID and O ⊂ rTI.</p><p>The idea and the names are DICTO's. Computation, proofs, verification and drafting with Claude (Anthropic). Scripts, exact checks and data are attached.</p>",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "keywords": [
+  "DICTO",
+  "Frustruus",
+  "nested polyhedra",
+  "golden ratio",
+  "Dehn invariant",
+  "twisted bilayer graphene",
+  "moire",
+  "coincidence site lattice",
+  "meteorite iron",
+  "Widmanstatten"
+ ],
+ "subjects": [
+  {
+   "term": "MSC2020 52B10: Three-dimensional polytopes",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 52B45: Dissections and valuations (Hilbert's third problem, etc.)",
+   "identifier": "https://zbmath.org/classification/?q=cc:52B45",
+   "scheme": "url"
+  },
+  {
+   "term": "MSC2020 82D25: Crystals",
+   "identifier": "https://zbmath.org/classification/?q=cc:82D25",
+   "scheme": "url"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23345699",
+   "relation": "isPartOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23429911",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24698637",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ],
+ "version": "3",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "notes": "Version 3 (28 December 2026): title shortened; no other change. Version 2 (20 December 2026): leads with Theorem 5 (no space-filler fills a room); the Frustrua of the fourteen-station golden cycle of Vajrayana Version 5 (Keystone and Dancing Sun rows); Theorem 6 for seven of thirteen golden pairs. Data of Version 2: dicto-132-v2-fourteen-stations.zip.",
+ "upload_type": "publication",
+ "publication_type": "preprint"
+}
