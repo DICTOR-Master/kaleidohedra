@@ -13,7 +13,7 @@
  "access_right": "open",
  "version": "1",
  "publication_date": "2026-12-27",
- "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part V: The Enneahedra (9-I to 9-XXX). All Forty-One Shapes Rebuilt Exactly, as Parts and Joins of Solids That Fill Space and as Koch's Dirichlet Regions; Where the Text and the Table Disagree",
+ "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part V: The Enneahedra",
  "description": "<p>Michael Goldberg's table of the known convex space-filling enneahedra (1982) lists forty-one symbols. We rebuilt all forty-one exactly, in rational arithmetic, and found his printed number of edges and face-vertex formula in every one. Thirty are parts of solids that fill space, cut by planes a symmetry permutes, or joins of pieces of a tiling; seven are E. Koch's Dirichlet regions and halves of them, rebuilt from the definition; four, 9-XIII to 9-XVI, are halves of his 13-I and 13-I-0, which he gives only by two top views: read as interlocking layers, the drawings give his rows exactly.</p><p>All forty-one are proved to fill space in Lean 4 with Mathlib (48 compared theorems, standard axioms), with the parents 13-I and 13-I-0 and the arithmetic of every printed row. 9-XIX, the sixth of the truncated octahedron, is a half of the ten-faced third; the table has 31 face-vertex formulas, not 30. Pieces built from his drawings are shown in their own colour and labelled.</p><p>Part of DICTO: Collected Geometric Works. Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
  "keywords": [
   "DICTO",

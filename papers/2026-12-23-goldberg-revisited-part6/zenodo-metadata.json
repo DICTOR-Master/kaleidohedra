@@ -13,7 +13,7 @@
  "access_right": "open",
  "version": "1",
  "publication_date": "2026-12-27",
- "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part VI: The Decahedra (10-I to 10-XXVI). Fifteen Shapes Rebuilt Exactly, Fourteen as Parts of Solids That Fill Space; Where the Text and the Table Disagree",
+ "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part VI: The Decahedra",
  "description": "<p>Michael Goldberg's table of the known convex space-filling decahedra (1982) lists twenty-six symbols. We rebuilt fifteen exactly in rational arithmetic and found his printed number of edges and face-vertex formula in every one. Fourteen are the ten-of-diamonds or a half, third or quarter of a solid that fills space, and are proved to fill space in Lean 4 with Mathlib for every plane of their families (35 compared theorems, standard axioms), with the tiling of the reduced trapezo-rhombic dodecahedron 12-VI-0.</p><p>Eleven symbols remain open: three Dirichlet regions of Koch, five joins of two heptahedra, and parts of two parents not defined in the sources. Two printed rows cannot belong to any polyhedron (10-X, 10-XXIV), nor can the printed vertex formula of the eighteen-faced parent of 10-XXIV; all three are kernel-checked against the twenty-four rows that pass. Goldberg's second derivation of 10-II, as two 7-XIII, is impossible by his own numbers. Pieces not matched to his drawings, or drawn by him in other proportions, are shown in their own colours and labelled.</p><p>Part of DICTO: Collected Geometric Works. Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
  "keywords": [
   "DICTO",

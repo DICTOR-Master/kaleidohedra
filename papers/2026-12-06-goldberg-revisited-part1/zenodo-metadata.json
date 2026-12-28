@@ -13,7 +13,7 @@
  "access_right": "open",
  "version": "1",
  "publication_date": "2026-12-06",
- "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part I: The Pentahedra. All Nineteen Fill Space for Every Value of Their Parameters, Machine-Checked; Twenty-Two Misprints in the Table",
+ "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part I: The Pentahedra",
  "description": "<p>Michael Goldberg's table of the known convex space-filling pentahedra (1972, 1974) lists nineteen entries, most of them families with free parameters. We prove in Lean 4 with Mathlib, under a strict definition of filling space, that every member of every one of the nineteen families fills space; Palomar's comparator, run with three independent kernels, accepts the statements and proofs. Rebuilding each entry exactly from Goldberg's own construction and comparing his table cell by cell: every piece fills space as he says, but 25 of the 334 printed cells disagree with his construction; 22 are misprints, and for 3 the character is not certain in the copy used. The trapezoid pyramid of the trapezo-rhombic dodecahedron is Goldberg's 5-II-0 with rhombus angle 120 degrees.</p><p>Every construction is Goldberg's. We found no earlier machine-checked proof that his pentahedra fill space, and no published correction of his table, in the sources checked.</p><p>Lean 4 / Mathlib entry (28 compared theorems): https://github.com/DICTOR-Master/goldberg-revisited-lean, commit 9a7ff71 (fixed).</p><p>Paper #129 of DICTO's series, Part I of Goldberg's Space-Fillers Revisited. Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
  "keywords": [
   "DICTO",
