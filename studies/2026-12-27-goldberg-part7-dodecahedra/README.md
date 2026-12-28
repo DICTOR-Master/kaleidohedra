@@ -246,3 +246,10 @@ overlays do not overwrite): p7rdtrue, p7rdhex, p7rdsw4, and p7trd_12IV (twisted 
 Camera fit 12-V-0 (job p7cam_12V0; oblique shear per view + perspective, 7 extra terms): 3.60 px against 3.64 px orthographic at the same poses (gain 0.04 px). No gain: the drawing is a plain orthographic projection, and the camera does not explain the apex offset (margin rule: not adopted).
 12-IV twisted RD (job p7trd_12IV, hcp Voronoi cell exact, stretch 1.38): 5.15 px (control 9.73), no match: front and side come near, but the fitted top view runs far below the drawn hexagon (overlay ov_trd_12-IV.png). Waiting: true RD, RDhex (DICTO's perfect hexagon version), true elongated dodecahedron.
 Camera fit 12-V (job p7cam_12V): 3.29 px against 3.82 px orthographic. Margin rule: NOT adopted. The two drawings of one figure need one camera, but the fitted shears disagree (12-V: 0.03, -0.07, 0.10, -0.01, 0.18, -0.06; 12-V-0: 0.00, 0.02, -0.07, -0.18, 0.11, -0.38), and 12-V-0 gains nothing (0.04 px); the gain is 7 free terms absorbing local misfit, not a projection. Fig. 7 is orthographic; the apex offset stays (layer-arrangement check next, followups 28 Dec).
+12-IV corrected fits (28 Dec, sphere scan, control 9.73 px), none a match: true RD stretched along its 3-fold axis 5.05 px (factor
+0.78, a compression: DICTO's question answered on the true solid); RDhex (DICTO's perfect hexagon version, sweep 1.61) 7.51 px; true
+elongated dodecahedron 7.51 px (sweep 0.23); twisted RD 5.15 px. Overlays: the run folders linked the old overlay file, so all three
+wrote through one link; scores stand, pictures lost (rerender when a candidate is worth seeing; link only the page image next time).
+12-IV verdict now: none of RD (true), its 3-fold stretch or compression, the 3-fold and 4-fold sweeps or the twisted RD fits all three
+views; the top view (three rhombi about a 3-fold axis) fits the true RD; the front view does not. Open: a drawing inaccuracy in the
+front/side views, or a member we have not built. No further freedom added (margin rule).
