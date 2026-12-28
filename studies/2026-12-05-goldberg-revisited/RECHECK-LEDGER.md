@@ -404,3 +404,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - 28 Dec, 12-V (Fig. 7): fit 4.41 px (control 7.40); his inner apex is about 14 px off the trapezoid's circumcentre, the only tiling
   position in his arrangement (Part IV derivation); outline matches (c + g = 2.03 measured). First read as "another member" (lead);
   resolved the same day as drawing accuracy. OPEN only as a drawing tolerance, not a solid.
+- 28 Dec, 12-IX: retrospective idea "Goldberg drew a different 16-I" tested on 12-IX: compression normal to each hexagon (his own
+  family, 1979 p. 491) gives lam = 0.975 to 1.024 and no better fit (rms 10.4-10.8 px). Resolved as drawing accuracy (about 3%).
+  The joint 16-I fit across the other children loses its motive for 12-IX; 8-XXXVI's obstacle is structural (row vs drawing), not
+  proportion.

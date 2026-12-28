@@ -196,3 +196,7 @@ not (drawing accuracy, like 12-IX's front heights). Not a different member. 12-V
 12-VII (job p7fig7_12VII): 3.08 px (control 6.60), MATCH by the rule but PARTIAL by eye (figures/p7-fig7-12VII-fit.png): top and
 front on the lines (parallelogram u = (1, 0), v = (0.305, 0.491), half-height 0.187, rises 0.366 and 0.262); the side view is not
 (red sits partly left of his, extra lines): his side view may look along another axis than the model's. Recorded as partial.
+12-IX corner fit with Goldberg's 16-I family (scripts/p7ix_cornerfit4.py; 16-I compressed normal to a hexagonal face fills space,
+Goldberg 1979 p. 491): compression by lam along each of the four hexagon normals, all else free: lam 1.016, 1.024, 1.001, 0.975,
+rms 10.64, 10.76, 10.84, 10.41 px, worst 19-20 px. No member of his family draws as Fig. 9 better than the exact third. The
+remainder (about 3% of the drawing, one corner) is drawing accuracy. 12-IX: same corners, same top view, front heights within 3%.
