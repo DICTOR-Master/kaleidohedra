@@ -188,3 +188,6 @@ within 5.2 ms), chord changes at 7, 44, 81, 118, 156 s, close at 194 s, fifteen 
 (54.7 MB), platonic-film-full.webm (54.8 MB): each 12060 frames at 1920x1080, audio 6:42.00, 0 decode errors. Reading folder:
 platonic-film-full-2312-1230.mp4 (hq), platonic-film-full-stills-2312-1230.pdf (12 graded frames of the hq encode). Not deployed:
 the live film stays until DICTO watches this one.
+
+## Lighter tetrahedron and octahedron passages (platfilm-to-light1, 28 Dec 2026)
+DICTO 28 Dec could not see the T and O gaps fill as clearly as the other three (the fill itself is exact: 0 overlaps, 0 of 1500 points uncovered). page-v2/film.js POINT_BY lightens the inward shade for T and O only (0.18 / -0.06); run_pilot_whole.sh takes SOLID from the environment. Clip: T 1215 frames, O 1185 frames, 0 decode errors; joined 2400 frames, 0 errors; reading folder platonic-film-TO-lighter-clip-2812-2052.mp4. Completed shells read as solid in the stills. Full re-render waits for DICTO's word.
