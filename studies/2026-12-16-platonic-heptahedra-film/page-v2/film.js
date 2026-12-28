@@ -33,20 +33,27 @@ const RENDER = window.FILM_RENDER === true || Q.get('render') === '1';
 const W = +(Q.get('w') ?? 1920), H = +(Q.get('h') ?? 1080), SC = H / 1080;   // SC: overlay sizes are given for 1080 lines
 const FPS = 30;
 const ORDER = ['D', 'I', 'C', 'T', 'O'];
-const ELEMENT = { D: 0x8a5cc4, I: 0x3a70cd, C: 0x488e48, T: 0xcd3e28, O: 0xe8c852 };
+// JEWELS (DICTO 29 Dec: "deeper richer colours ... translucent but deep colours like jewels: amethyst, blue sapphire, emerald, ruby,
+// citrine"; the tetrahedron's pallid brick outside was the worst): the element hues, deep and saturated; the ghost lines and number
+// rows keep the element colours (ELEMENT_LINE)
+const ELEMENT_LINE = { D: 0x8a5cc4, I: 0x3a70cd, C: 0x488e48, T: 0xcd3e28, O: 0xe8c852 };
+const ELEMENT = { D: 0x6a1fb8, I: 0x0d3fc4, C: 0x078a4c, T: 0xb30a2c, O: 0xe39c0c };
 // REBUILD: face colours are shades of the element colour (SHADE below); each face's contact class is in the data
 // REBUILD (2a): no app contact palette; each face is a shade of its solid's element colour, by its class (mix with white t > 0, black t < 0)
-const SHADE = { 0: 0, 1: 0.25, hex: 0.35, facePit: -0.45, cornerPit: -0.3 };   // tints light enough to tell the classes apart, the solid still reads in its element colour
+const SHADE = { 0: 0, 1: -0.14, hex: 0.1, facePit: -0.4, cornerPit: -0.26 };   // JEWELS: classes as depths of one jewel, hardly any white (white made them pallid)   // tints light enough to tell the classes apart, the solid still reads in its element colour
 // FULL FILM (DICTO 23 Dec, after the pilot: "outward points a lighter color and inward points darker, but overall same color"; "not so
 // much to show clearly as to emphasise the platonic shell shape"): each piece's base is its element colour tinted by its direction,
 // the outward-pointing (moved) pieces a little toward white, the inward-pointing (turned window) pieces a little toward black; the
 // contact-class shades of the pilot are then taken from that base. One hue per solid.
-const POINT = { 0: 0.18, 1: -0.3 };   // 0 moved (outward points, the core included), 1 turned (inward points)
+const POINT = { 0: 0, 1: -0.08 };   // JEWELS: no whitening of the outward points; inward a touch deeper   // 0 moved (outward points, the core included), 1 turned (inward points)
 const mixHex = (e, t) => { const ch = [16, 8, 0].map((b) => (e >> b) & 255), to = t > 0 ? 255 : 0, a = Math.abs(t);
   return ch.reduce((h, x) => (h << 8) | Math.round(x + (to - x) * a), 0); };
 // DICTO 28 Dec: in the tetrahedron and octahedron the darker inward pieces read as gaps on the black ground (the fill is exact,
 // whole-shells study: 0 overlaps, 0 uncovered points), so their inward shade is only slightly darker than the colour itself
-const POINT_BY = { T: { 0: 0.18, 1: -0.06 }, O: { 0: 0.18, 1: -0.06 } };
+const POINT_BY = {};   // JEWELS: one rule for all five
+// TIPS (DICTO 29 Dec: "tips only, I don't want them too visible, so facets are the focus rather than small tips protruding"): the
+// outward-pointing (moved) pieces are drawn fainter (alpha factor TIP_A), so the filled facets of the Platonic shell read first
+const TIP_A = 0.45;
 const shadeOf = (k, c, tu = 0) => mixHex(mixHex(ELEMENT[k], (POINT_BY[k] || POINT)[tu]), SHADE[c]);
 
 // ---------- helpers ----------
@@ -101,10 +108,10 @@ const SLOT = ORDER.map((_, i) => new THREE.Vector3((i - 2) * 3.5, 4.75, -12)), G
 // pieces: one instanced mesh per solid; every core piece is a "kind" (its 30 fan triangles about its own centre, in a float texture),
 // a shell copy is the same kind moved; all solids share one 90-vertex template (each heptahedron: 3 triangles, 3 pentagons, 1 hexagon)
 const KIND_TEX = { value: null };
-const VERT = `uniform sampler2D kindTex; attribute float vid; attribute float edgeD; attribute float kindI; varying vec3 vC; varying float vE; varying vec3 vW;
+const VERT = `uniform sampler2D kindTex; attribute float vid; attribute float edgeD; attribute float kindI; varying vec3 vC; varying float vE; varying vec3 vW; varying float vA;
   void main() {
     int k = int(kindI + 0.5), v = int(vid + 0.5);
-    vec3 p = texelFetch(kindTex, ivec2(v, 2 * k), 0).xyz; vC = texelFetch(kindTex, ivec2(v, 2 * k + 1), 0).rgb; vE = edgeD;
+    vec3 p = texelFetch(kindTex, ivec2(v, 2 * k), 0).xyz; vec4 cA = texelFetch(kindTex, ivec2(v, 2 * k + 1), 0); vC = cA.rgb; vA = cA.a; vE = edgeD;
     vec4 wp = modelMatrix * instanceMatrix * vec4(p, 1.0); vW = wp.xyz;
     gl_Position = projectionMatrix * viewMatrix * wp;
   }`;
@@ -115,7 +122,7 @@ function glassMaterial(own) {
     uniforms: { uAlpha: GLOW.alpha, uEmis: GLOW.emis, uRim: GLOW.rim, uEdgeA: GLOW.edgeA, uLight: GLOW.light, uEdgeK: own.edgeK, uFade: own.fade, kindTex: KIND_TEX },
     transparent: true, depthWrite: false, depthTest: false, side: THREE.DoubleSide, vertexShader: VERT,
     fragmentShader: `uniform vec3 uLight; uniform float uAlpha; uniform float uEmis; uniform float uRim; uniform float uEdgeA; uniform float uEdgeK; uniform float uFade;
-      varying vec3 vC; varying float vE; varying vec3 vW;
+      varying vec3 vC; varying float vE; varying vec3 vW; varying float vA;
       void main() {
         vec3 n = normalize(cross(dFdx(vW), dFdy(vW)));
         vec3 vv = normalize(cameraPosition - vW); if (dot(n, vv) < 0.0) n = -n;
@@ -123,7 +130,7 @@ function glassMaterial(own) {
         float lam = (0.5 + 1.2 * max(dot(n, uLight), 0.0)) / 3.14159;
         float px = vE / max(fwidth(vE), 1e-6); float line = (1.0 - smoothstep(0.6, 1.7, px)) * uEdgeK;
         vec3 face = vC * uEmis * (lam + uRim * fr), edge = vec3(0.0036, 0.0060, 0.0144);
-        gl_FragColor = vec4(mix(face, edge, line), mix(uAlpha, uEdgeA, line) * uFade);
+        gl_FragColor = vec4(mix(face, edge, line), mix(uAlpha, uEdgeA, line) * uFade * vA);
       }`,
   });
 }
@@ -149,7 +156,7 @@ for (const k of ORDER) { KIND_OF[k] = [[], []]; for (const tu of [0, 1]) DATA.so
       col.setHex(shadeOf(K.solid, P.c[fi], K.tu));
       const V = f.map((i) => K.V[i].map((x, j) => x - K.c[j])), m = V.reduce((s, w) => s.map((x, j) => x + w[j] / V.length), [0, 0, 0]);
       for (let i = 0; i < V.length; i++) for (const p of [m, V[i], V[(i + 1) % V.length]]) {
-        buf.set([...p, 1], ((2 * ki) * NV + v) * 4); buf.set([col.r, col.g, col.b, 1], ((2 * ki + 1) * NV + v) * 4); v++;
+        buf.set([...p, 1], ((2 * ki) * NV + v) * 4); buf.set([col.r, col.g, col.b, K.tu ? 1 : TIP_A], ((2 * ki + 1) * NV + v) * 4); v++;
       }
     });
     if (v !== NV) throw new Error(`${K.solid} piece ${K.i}: ${v} fan vertices, expected ${NV}`);
@@ -254,7 +261,7 @@ ORDER.forEach((k, si) => {
   const segs = []; S.edges.forEach(([a, b]) => segs.push(...S.corners[a], ...S.corners[b]));
   const ghost = new THREE.Group(); scene.add(ghost);
   const lineMats = [[6, 0.16], [2, 0.8]].map(([w, a]) => {
-    const m = new LineMaterial({ color: ELEMENT[k], linewidth: w * SC, transparent: true, opacity: a, depthTest: false, depthWrite: false });
+    const m = new LineMaterial({ color: ELEMENT_LINE[k], linewidth: w * SC, transparent: true, opacity: a, depthTest: false, depthWrite: false });
     m.resolution.set(W, H); m.userData.a = a;
     const g = new LineSegmentsGeometry(); g.setPositions(segs);
     const l = new LineSegments2(g, m); l.frustumCulled = false; ghost.add(l); return m;
@@ -329,7 +336,7 @@ function drawRow(t) {
     let x = W / 2 - total / 2; const y = H - 52 * SC;
     parts.forEach((s, i) => {
       const a = smooth(p.terms[i], p.terms[i] + 0.8, t);
-      if (a > 0.002) { ctx.globalAlpha = a * on; ctx.fillStyle = hex(ELEMENT[k]); ctx.fillText(s, x, y + (1 - a) * 8 * SC); }
+      if (a > 0.002) { ctx.globalAlpha = a * on; ctx.fillStyle = hex(ELEMENT_LINE[k]); ctx.fillText(s, x, y + (1 - a) * 8 * SC); }
       x += wd[i];
     });
     if (TERMS.provisional) {   // only while terms.json marks the values provisional (false since the exact recount)
