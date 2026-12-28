@@ -285,3 +285,13 @@ Earlier 12-IV verdicts (all "no match") superseded: wrong solid (squashed RD), m
 pose. The README's "Control 12-IV (RD)" for other panels means the squashed RD.
 Fig. 8 after the frame fix (p7v8): 18.50 px (control 21.36), unchanged: front and side on the lines, top flipped top-to-bottom, both mirror forms allowed. Hypothesis: Goldberg's upper view is the view from BELOW (first-angle layout), which symmetric solids cannot reveal. Test running: BELOW=1 (top frame turned 180 deg about its horizontal axis), job p7v8below. If it matches, every lopsided panel (12-V, 12-V-0, 12-VII, 12-IX) is refitted the same way.
 Fig. 7 after the frame fix (p7v7): 12-V 3.50 px (was 4.41; control 7.38), 12-V-0 3.61 px (control 7.78), 12-VII 3.11 px (control 7.65). By eye unchanged in substance: 12-V still draws the apex nearer the long side than the model (top view), 12-VII's side view still off (top and front on the lines). Verdicts stay partial; the view-from-below test (Fig. 8) is next for these lopsided panels.
+
+First- or third-angle: which fits can it touch? (28 Dec, DICTO: "did any other past jobs fail due to first angle view mismatch";
+scripts/p7_centre.py, dbb job p7centre, FINAL ok, controls cube yes / tetrahedron no). For a solid with a centre of symmetry the
+view from below is the view from above turned a half turn, which every fitter already tries, so the drawing convention cannot change
+its fit. Centrally symmetric at every start: 12-I, 12-II, 12-II-0, 12-IV (and RDhex, the matched member), 12-VII. Not centrally
+symmetric: 12-V, 12-V-0, 12-VIII, TRD; 12-III and 12-III-0 only when their offset parameters are non-zero (they are symmetric at
+offset 0). 12-IX (a third of 16-I) has no centre. So: the 12-IV and 12-I matches stand under either convention; 12-VII's side-view
+misfit is NOT explained by the convention; the candidates are 12-V, 12-V-0, 12-VIII, 12-IX (whose cross-view corner pairing assumed
+the side view seen from the right) and 12-III/12-III-0 if their fitted offsets are non-zero. Earlier Parts: almost all single views;
+13-I (Part V) was settled by exact face rows, not views. Refits with BELOW=1 follow the 12-VIII test (p7v8below3).
