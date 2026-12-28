@@ -1449,6 +1449,38 @@
    "notes": [
     "Published 27 Dec 2026 (Version 1, 10.5281/zenodo.25677906; concept 10.5281/zenodo.25677905; folder papers/2026-12-23-goldberg-revisited-part6). DICTO 27 Dec: read ok subject to pending, then 'all finals for goldberg read ok'. Reconstructions and pieces from drawings marked by colour."
    ]
+  },
+  "142": {
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. The Tetrahedra (including Hill). Goldberg's Three Families Are Hill's Three Types of 1895; Every Member and All Five Tetrahedra of His Table I Fill Space, Machine-Checked; Four Printed Values Corrected",
+   "doi": "25602215",
+   "doi_v1": "25602216",
+   "date": "2026-12-24",
+   "version": 1,
+   "notes": [
+    "Published 24 Dec 2026 (Version 1, 10.5281/zenodo.25602216; concept 10.5281/zenodo.25602215; folder papers/2026-12-23-goldberg-revisited-tetrahedra). DICTO: no Part number (outside the series, placed at either end); catalogue number #142 given 28 Dec, when the missing site card was found. Lean entry goldberg-revisited-tetrahedra-lean, submitted to Palomar 25 Dec (67f4bbc).",
+    "DICTO 28 Dec: series title 'Knowns and Unknowns' to match Parts I-VI (site card and here now; the published Version 1 keeps 'Goldberg Revisited (including Hill); the Tetrahedra' until the next version, whose PDF, Zenodo title and Palomar entry carry the new one)."
+   ]
+  },
+  "143": {
+   "title": "The Five-Tetrapak Solid. A Convex Complex of Five Tetrapaks with No Face-to-Face Tiling, Machine-Checked; No Convex Complex of Four or Fewer Is a Counterexample to the Akiyama–Seong Conjecture",
+   "doi": "25641965",
+   "doi_v1": "25641966",
+   "date": "2026-12-26",
+   "version": 1,
+   "notes": [
+    "Published 26 Dec 2026 (Version 1, 10.5281/zenodo.25641966; concept 10.5281/zenodo.25641965; folder papers/2026-12-25-tetrapak-five). Catalogue number #143 given 28 Dec, when DICTO found the missing site card. Lean entry tetrapak-five-lean, submitted to Palomar 26 Dec (99e18a7); review pending (Palomar-wide stall since 25 Dec 20:15 UTC)."
+   ]
+  },
+  "138": {
+   "title": "The Hägg Sum: A Counting Rule for the Coordination Sequences of the Atoms and Their Cells in Every Stacking of Diamond",
+   "doi": "25442870",
+   "doi_v1": "25442871",
+   "doi_v2": "25643555",
+   "date": "2026-12-20",
+   "version": 2,
+   "notes": [
+    "Published 20 Dec 2026 (Version 1, 10.5281/zenodo.25442871); Version 2 26 Dec 2026 (10.5281/zenodo.25643555: Corollary 4 closed forms proved, cites PALOMAR-2026-12-20-000140 v3 @3580043); concept 10.5281/zenodo.25442870; folder papers/plan-rule-paper. Row added 28 Dec: the release audit found it missing (site card was live). OEIS worksheets A404062-A404067 cite the concept DOI."
+   ]
   }
  },
  "strands": [
