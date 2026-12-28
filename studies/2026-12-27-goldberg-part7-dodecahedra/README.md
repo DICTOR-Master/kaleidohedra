@@ -243,3 +243,4 @@ regular hexagonal prism with three-rhomb caps, 14 corners, 12 quadrilaterals (th
 axis), his row exactly; RDsweep4 = Fedorov's elongated dodecahedron (4 hexagons, 8 rhombi). Running (sphere scan, own folders so the
 overlays do not overwrite): p7rdtrue, p7rdhex, p7rdsw4, and p7trd_12IV (twisted RD = hcp Voronoi cell, built exactly; DICTO's
 "rotated or twisted" question). Fit 7 stopped (squashed model).
+Camera fit 12-V-0 (job p7cam_12V0; oblique shear per view + perspective, 7 extra terms): 3.60 px against 3.64 px orthographic at the same poses (gain 0.04 px). No gain: the drawing is a plain orthographic projection, and the camera does not explain the apex offset (margin rule: not adopted).
