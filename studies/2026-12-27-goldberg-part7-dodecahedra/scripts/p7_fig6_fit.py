@@ -88,15 +88,27 @@ def hand_starts(name, W, H):   # fit 4: poses built from Goldberg's text and dra
                 for sc in (W / 5.0, W / 8.0):
                     out.append((a_, b_, g_, e, psi, sc, W * 0.3, H * 0.2, H * 0.68, W * 0.78, 0.0))
     return out
+def sphere_starts(W, H, ndir=300, nspin=24):   # DICTO 28 Dec "spheres to rotate": every orientation on a coarse grid
+    out = []; gold = np.pi * (3 - np.sqrt(5))
+    for i in range(ndir):                    # Fibonacci sphere of top-view directions (both hemispheres)
+        zc = 1 - 2 * (i + 0.5) / ndir; r = np.sqrt(1 - zc * zc); z = np.array([r * np.cos(gold * i), r * np.sin(gold * i), zc])
+        x0 = np.cross(z, [0, 0, 1] if abs(z[2]) < 0.9 else [1, 0, 0]); x0 /= np.linalg.norm(x0); y0 = np.cross(z, x0)
+        for j in range(nspin):
+            sp = 2 * np.pi * j / nspin; x = np.cos(sp) * x0 + np.sin(sp) * y0; M = np.array([x, np.cross(z, x), z])
+            g_, b_, a_ = Rot.from_matrix(M).as_euler('ZYZ')
+            for e in (np.pi / 2, 1.25, 2.0, 2.9):     # tilts found so far: 1.544 (12-I), 2.905, 3.029, 3.066 (Fig. 7)
+                for psi in (np.pi / 2, -np.pi / 2):
+                    out.append((a_, b_, g_, e, psi, W / 6.0, W * 0.3, H * 0.2, H * 0.68, W * 0.78, 0.0))
+    return out
 res = {}; ok = True
 which = sys.argv[2].split(',') if len(sys.argv) > 2 else list(BOX)
-PHI = len(sys.argv) > 3 and 'phi' in sys.argv[3]; AXIS = len(sys.argv) > 3 and 'axis' in sys.argv[3]; HAND = len(sys.argv) > 3 and 'hand' in sys.argv[3]
+PHI = len(sys.argv) > 3 and 'phi' in sys.argv[3]; AXIS = len(sys.argv) > 3 and 'axis' in sys.argv[3]; HAND = len(sys.argv) > 3 and 'hand' in sys.argv[3]; SPHERE = len(sys.argv) > 3 and 'sphere' in sys.argv[3]
 for name in which:
     x0, y0, x1, y1 = (int(v * K) for v in BOX[name]); D = PAGE[y0:y1, x0:x1]; D = D[:D.shape[0] // 2 * 2, :D.shape[1] // 2 * 2]   # even size for the half-size raster
     pan = Panel6(D, hidden=False); H_, W_ = D.shape
     mk, ps, pb = MODELS[name]
-    XS = hand_starts(name, W_, H_) if (HAND and name in ('12-I', '12-IV')) else xstarts(W_, H_)
-    best, npar = fit(pan, mk, ps, XS, pb, keep=5, log=lambda m: print(f'  {name}: {m}', flush=True))
+    XS = sphere_starts(W_, H_) if SPHERE else (hand_starts(name, W_, H_) if (HAND and name in ('12-I', '12-IV')) else xstarts(W_, H_))
+    best, npar = fit(pan, mk, ps, XS, pb, keep=(12 if SPHERE else 5), log=lambda m: print(f'  {name}: {m}', flush=True))
     mkc, psc, pbc = MODELS['12-IV'] if name != '12-IV' else MODELS['12-I']
     ctl, nc = fit(pan, mkc, psc, xstarts(W_, H_), pbc, keep=3, log=lambda m: None)
     good = best.fun < 4 and best.fun < ctl.fun; ok &= good

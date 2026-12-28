@@ -205,3 +205,7 @@ the lines, front and side close but not line for line; and the inner apex is dra
 as in 12-V. The same offset in two separate drawings argues against a slip: 12-V REOPENED (his apex position may belong to another
 layer arrangement than Part IV's, which forces the circumcentre). Measure: apex 32 px below the long side in 148 px (0.22 h);
 circumcentre 0.31 h, centroid 0.44 h, diagonal crossing 0.68 h: none of these.
+Sphere scan (DICTO 28 Dec "cylinders or spheres to rotate"; p7_fig6_fit.py option sphere: 300 Fibonacci directions x 24 spins x 4
+tilts x 2 side turns, 12 best refined). Method control 12-II: found with no pose hint at 1.82 px (control 7.81; fit 1 1.90): the scan
+finds a true match. 12-VII: 5.95 px (control 10.41), worse than the fixed-pose 3.08 (the scan holds the front-view turn at 0); the
+partial 3.08 stands. 12-IV running.
