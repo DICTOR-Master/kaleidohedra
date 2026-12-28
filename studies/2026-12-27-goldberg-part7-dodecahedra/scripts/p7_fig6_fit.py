@@ -128,6 +128,18 @@ def sphere_starts(W, H, ndir=300, nspin=24):   # DICTO 28 Dec "spheres to rotate
                 for psi in (np.pi / 2, -np.pi / 2):
                     out.append((a_, b_, g_, e, psi, W / 6.0, W * 0.3, H * 0.2, H * 0.68, W * 0.78, 0.0))
     return out
+def axis_starts(W, H, axis, nspin=24):     # top view locked down one axis (both senses); tilt and side turn on fine grids (28 Dec)
+    out = []
+    for sg in (1, -1):
+        z = sg * np.array(axis, float) / np.linalg.norm(axis)
+        x0 = np.cross(z, [0, 0, 1] if abs(z[2]) < 0.9 else [1, 0, 0]); x0 /= np.linalg.norm(x0); y0 = np.cross(z, x0)
+        for j in range(nspin):
+            sp = 2 * np.pi * j / nspin; x = np.cos(sp) * x0 + np.sin(sp) * y0; M = np.array([x, np.cross(z, x), z])
+            g_, b_, a_ = Rot.from_matrix(M).as_euler('ZYZ')
+            for e in np.linspace(0, np.pi, 13):
+                for psi in np.linspace(-np.pi, np.pi, 16, endpoint=False):
+                    out.append((a_, b_, g_, e, psi, W / 6.0, W * 0.3, H * 0.2, H * 0.68, W * 0.78, 0.0))
+    return out
 res = {}; ok = True
 which = sys.argv[2].split(',') if len(sys.argv) > 2 else list(BOX)
 PHI = len(sys.argv) > 3 and 'phi' in sys.argv[3]; AXIS = len(sys.argv) > 3 and 'axis' in sys.argv[3]; HAND = len(sys.argv) > 3 and 'hand' in sys.argv[3]; SPHERE = len(sys.argv) > 3 and 'sphere' in sys.argv[3]
@@ -136,7 +148,8 @@ for name in which:
     x0, y0, x1, y1 = (int(v * K) for v in BOX[name]); D = PAGE[y0:y1, x0:x1]; D = D[:D.shape[0] // 2 * 2, :D.shape[1] // 2 * 2]   # even size for the half-size raster
     pan = Panel6(D, hidden=False); H_, W_ = D.shape
     mk, ps, pb = MODEL if MODEL else MODELS[name]
-    XS = sphere_starts(W_, H_) if SPHERE else (hand_starts(name, W_, H_) if (HAND and name in ('12-I', '12-IV')) else xstarts(W_, H_))
+    AX3 = len(sys.argv) > 3 and 'ax111' in sys.argv[3]; AXZ = len(sys.argv) > 3 and 'ax001' in sys.argv[3]
+    XS = axis_starts(W_, H_, (1, 1, 1)) if AX3 else axis_starts(W_, H_, (0, 0, 1)) if AXZ else sphere_starts(W_, H_) if SPHERE else (hand_starts(name, W_, H_) if (HAND and name in ('12-I', '12-IV')) else xstarts(W_, H_))
     best, npar = fit(pan, mk, ps, XS, pb, keep=(12 if SPHERE else 5), log=lambda m: print(f'  {name}: {m}', flush=True))
     mkc, psc, pbc = MODELS['12-IV'] if name != '12-IV' else MODELS['12-I']
     ctl, nc = fit(pan, mkc, psc, xstarts(W_, H_), pbc, keep=3, log=lambda m: None)

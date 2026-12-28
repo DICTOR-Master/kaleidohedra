@@ -265,3 +265,8 @@ is reopened until rerun: 12-IV (all), 12-V and 12-V-0 apex offset, 12-VII side, 
 matches). Reruns running: p7v8 (12-VIII), p7v7 (12-V, 12-V-0, 12-VII), p7v4rd / p7v4hex / p7v4trd (12-IV). The corner fits of 12-IX
 (cornerfit) use projected positions only and are not affected. Parts V and VI fit each view separately (p5/p6_drawfit): no
 cross-view mismatch possible; their single-view frame checked from the code: screen right x screen up = d (toward the viewer), visible n.d > 0: proper, not mirrored; Parts V and VI stand.
+12-IV after the frame fix (sphere scan, control 9.79 px): true RD 5.58 px (stretch 0.90; top on the lines, front too short for
+the bottom band); RDhex (DICTO's perfect hexagon version) 6.85 px (sweep 2.60; top almost exactly on the lines, front outline on
+the lines, side view left in a wrong minimum); twisted RD 7.24 px. The sphere scan never starts the tilt near 0 or pi, where a
+front seen square to the 3-fold axis lies: refits with the top view locked down the 3-fold axis and fine tilt/turn grids running
+(p7ax_hex, p7ax_rd; fewer freedoms, not more).
