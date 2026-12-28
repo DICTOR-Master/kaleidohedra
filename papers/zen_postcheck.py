@@ -17,7 +17,7 @@ for rid in sys.argv[1:]:
     # 28 Dec GUARD (Tetrahedra 24 Dec and Tetrapak 26 Dec were released with no catalogue number, Concordance row or site card; DICTO
     # found the missing card): a paper (not Collected Works, not a dataset) needs its concept DOI in a Concordance paper row and a site card.
     md = r['metadata']; concept = str(r.get('conceptrecid') or (r.get('parent') or {}).get('id') or rid); rtype = (md.get('resource_type') or {}).get('id', '')
-    if not rtype.startswith(('dataset', 'software', 'publication-book')) and not re.search(r'collected works|dataset', md.get('title', ''), re.I):
+    if not rtype.startswith(('dataset', 'software', 'publication-book')) and not re.search(r'collected (geometric )?works|dataset', md.get('title', ''), re.I):
         conc = json.load(open(f'{P}/dicto-concordance/concordance.json')).get('papers', {})
         if not any(concept in json.dumps(v) for v in conc.values() if isinstance(v, dict)): probs.append(f'no Concordance paper row with concept {concept} (give the paper its number there)')
         site = os.path.expanduser('~/dictospheres/index.html')
