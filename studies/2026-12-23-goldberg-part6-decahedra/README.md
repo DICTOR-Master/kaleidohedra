@@ -118,3 +118,15 @@ until refitted with the corners (the full recovery run first, then the refits).
 | 10-XVII + parent | 1 of 6 | 6 of 6 | 10-XIV drawing fitted with 10-XVII: rejected 6 of 6 by both |
 Controls exact for both methods. With p6rec1o (10-XX, corners 6 of 6, search 0 of 6): the corner solver is cleared for the four real
 drawings; the old search's "not matched" stays no evidence either way until the refit.
+
+### Real drawings refitted with the corner solver (job p6refit1 + control pilot, 28 Dec): FINAL ok
+Page g10m-5-5, overlays in results/refit/ (red = our exact piece at the fitted view, grey = Goldberg's drawing), each read by eye.
+| drawing | corner fit | overlay |
+|---|---|---|
+| 10-XIX (CONTROL, already agrees) | 3.28 px = 1.76 % | red follows every grey edge, dashed parent included |
+| 10-XIV (PARENT) | 5.57 px = 2.26 % | red covers only the lower block; the upper grey edges and diagonals have no red partner |
+| 10-XV (PARENT) | 7.04 px = 2.35 % | outline and inner edges disagree |
+| 10-XVII (PARENT) | 8.04 px = 2.65 % | outline and inner edges disagree |
+| 10-XX (VISIBLE) | 4.17 px = 2.98 % | the grey inner edges have no red partner |
+Verdict: the four stay NOT MATCHED, now by a method that recovers known answers (single-view tests 24 of 24) and matches the
+real control on the same page. No new freedom added (no-margin-stacking rule).
