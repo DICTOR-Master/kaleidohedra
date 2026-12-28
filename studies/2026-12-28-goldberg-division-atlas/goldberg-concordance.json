@@ -1,4 +1,304 @@
 {
+ "5-I": {
+  "symbol": "5-I",
+  "part": "I",
+  "construction": "Triangular prism",
+  "fraction": "1/2",
+  "parent": "parallelepiped",
+  "printed": null,
+  "lean": "goldberg5I_fillsSpace (Challenge.lean)",
+  "siblings": [],
+  "root_chain": [
+   "parallelepiped",
+   "TO CHECK"
+  ]
+ },
+ "5-II-1": {
+  "symbol": "5-II-1",
+  "part": "I",
+  "construction": "Truncated prism (1/2 of doubly truncated rhombic prism)",
+  "fraction": "1/2",
+  "parent": "doubly truncated rhombic prism",
+  "printed": null,
+  "lean": "goldberg5II1_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-II-0"
+  ],
+  "root_chain": [
+   "doubly truncated rhombic prism",
+   "TO CHECK"
+  ]
+ },
+ "5-II-0": {
+  "symbol": "5-II-0",
+  "part": "I",
+  "construction": "Trapezoidal pyramid",
+  "fraction": "1/2",
+  "parent": "doubly truncated rhombic prism",
+  "printed": null,
+  "lean": "goldberg5II0_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-II-1"
+  ],
+  "root_chain": [
+   "doubly truncated rhombic prism",
+   "TO CHECK"
+  ]
+ },
+ "5-III": {
+  "symbol": "5-III",
+  "part": "I",
+  "construction": "Rhombic pyramid",
+  "fraction": "1/6",
+  "parent": "rhombohedron",
+  "printed": null,
+  "lean": "goldberg5III_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-IV"
+  ],
+  "root_chain": [
+   "rhombohedron",
+   "TO CHECK"
+  ]
+ },
+ "5-IV": {
+  "symbol": "5-IV",
+  "part": "I",
+  "construction": "Rhombic pyramid (1/3 of rhombohedron)",
+  "fraction": "1/3",
+  "parent": "rhombohedron",
+  "printed": null,
+  "lean": "goldberg5IV_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-III"
+  ],
+  "root_chain": [
+   "rhombohedron",
+   "TO CHECK"
+  ]
+ },
+ "5-V": {
+  "symbol": "5-V",
+  "part": "I",
+  "construction": "Truncated prism (1/2 of regular sphenoid)",
+  "fraction": "1/2",
+  "parent": "Sommerville’s tetrahedron No. 1",
+  "printed": null,
+  "lean": "goldberg5V_fillsSpace (Challenge.lean)",
+  "siblings": [],
+  "root_chain": [
+   "Sommerville’s tetrahedron No. 1",
+   "TO CHECK"
+  ]
+ },
+ "5-VI-1": {
+  "symbol": "5-VI-1",
+  "part": "I",
+  "construction": "Truncated prism (1/2 of 5-V)",
+  "fraction": "1/2",
+  "parent": "5-V",
+  "printed": null,
+  "lean": "goldberg5VI1_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-VI-0",
+   "5-VII"
+  ],
+  "root_chain": [
+   "5-V",
+   "TO CHECK"
+  ]
+ },
+ "5-VI-0": {
+  "symbol": "5-VI-0",
+  "part": "I",
+  "construction": "Rhombic pyramid (1/2 of 5-V)",
+  "fraction": "1/2",
+  "parent": "5-V",
+  "printed": null,
+  "lean": "goldberg5VI0_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-VI-1",
+   "5-VII"
+  ],
+  "root_chain": [
+   "5-V",
+   "TO CHECK"
+  ]
+ },
+ "5-VII": {
+  "symbol": "5-VII",
+  "part": "I",
+  "construction": "Truncated prism (1/2 of 5-V)",
+  "fraction": "1/2",
+  "parent": "5-V",
+  "printed": null,
+  "lean": "goldberg5VII_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-VI-1",
+   "5-VI-0"
+  ],
+  "root_chain": [
+   "5-V",
+   "TO CHECK"
+  ]
+ },
+ "5-VIII-1": {
+  "symbol": "5-VIII-1",
+  "part": "I",
+  "construction": "Truncated prism (1/4 of trapezoidal prism)",
+  "fraction": "1/4",
+  "parent": "trapezoidal prism",
+  "printed": null,
+  "lean": "goldberg5VIII1_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-VIII-0"
+  ],
+  "root_chain": [
+   "trapezoidal prism",
+   "TO CHECK"
+  ]
+ },
+ "5-VIII-0": {
+  "symbol": "5-VIII-0",
+  "part": "I",
+  "construction": "Trapezoidal pyramid (1/4 of trapezoidal prism)",
+  "fraction": "1/4",
+  "parent": "trapezoidal prism",
+  "printed": null,
+  "lean": "goldberg5VIII0_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-VIII-1"
+  ],
+  "root_chain": [
+   "trapezoidal prism",
+   "TO CHECK"
+  ]
+ },
+ "5-IX": {
+  "symbol": "5-IX",
+  "part": "I",
+  "construction": "Trapezoidal pyramid (1/2 of special 5-III)",
+  "fraction": "1/2",
+  "parent": "cube’s centre pyramid (a special 5-III)",
+  "printed": null,
+  "lean": "goldberg5IX_fillsSpace (Challenge.lean)",
+  "siblings": [],
+  "root_chain": [
+   "cube’s centre pyramid (a special 5-III)",
+   "TO CHECK"
+  ]
+ },
+ "5-X": {
+  "symbol": "5-X",
+  "part": "I",
+  "construction": "Trapezoidal pyramid (1/2 of special 5-IV)",
+  "fraction": "1/2",
+  "parent": "special 5-IV (two of Sommerville’s tetrahedra No. 1)",
+  "printed": null,
+  "lean": "goldberg5X_fillsSpace (Challenge.lean)",
+  "siblings": [],
+  "root_chain": [
+   "special 5-IV (two of Sommerville’s tetrahedra No. 1)",
+   "TO CHECK"
+  ]
+ },
+ "5-XI": {
+  "symbol": "5-XI",
+  "part": "I",
+  "construction": "Truncated pyramid (1/2 of symmetric tetrahedron)",
+  "fraction": "1/2",
+  "parent": "symmetric tetrahedron of Goldberg’s first family",
+  "printed": null,
+  "lean": "goldberg5XI_fillsSpace (Challenge.lean)",
+  "siblings": [],
+  "root_chain": [
+   "symmetric tetrahedron of Goldberg’s first family",
+   "TO CHECK"
+  ]
+ },
+ "5-XII": {
+  "symbol": "5-XII",
+  "part": "I",
+  "construction": "Truncated prism (augmented sym. tetrahedron)",
+  "fraction": "1/3",
+  "parent": "triangular prism (one 120° screw period of the column)",
+  "printed": null,
+  "lean": "goldberg5XII_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-XIV-1",
+   "5-XIV-0"
+  ],
+  "root_chain": [
+   "triangular prism (one 120° screw period of the column)",
+   "TO CHECK"
+  ]
+ },
+ "5-XIII-1": {
+  "symbol": "5-XIII-1",
+  "part": "I",
+  "construction": "Truncated prism (1/2 of 5-XII)",
+  "fraction": "1/2",
+  "parent": "5-XII",
+  "printed": null,
+  "lean": "goldberg5XIII1_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-XIII-0"
+  ],
+  "root_chain": [
+   "5-XII",
+   "TO CHECK"
+  ]
+ },
+ "5-XIII-0": {
+  "symbol": "5-XIII-0",
+  "part": "I",
+  "construction": "Trapezoidal pyramid",
+  "fraction": "1/2",
+  "parent": "5-XII",
+  "printed": null,
+  "lean": "goldberg5XIII0_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-XIII-1"
+  ],
+  "root_chain": [
+   "5-XII",
+   "TO CHECK"
+  ]
+ },
+ "5-XIV-1": {
+  "symbol": "5-XIV-1",
+  "part": "I",
+  "construction": "Truncated prism",
+  "fraction": "1/3",
+  "parent": "triangular prism (one 120° screw period of the column)",
+  "printed": null,
+  "lean": "goldberg5XIV1_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-XII",
+   "5-XIV-0"
+  ],
+  "root_chain": [
+   "triangular prism (one 120° screw period of the column)",
+   "TO CHECK"
+  ]
+ },
+ "5-XIV-0": {
+  "symbol": "5-XIV-0",
+  "part": "I",
+  "construction": "Trapezoidal pyramid",
+  "fraction": "1/3",
+  "parent": "triangular prism (one 120° screw period of the column)",
+  "printed": null,
+  "lean": "goldberg5XIV0_fillsSpace (Challenge.lean)",
+  "siblings": [
+   "5-XII",
+   "5-XIV-1"
+  ],
+  "root_chain": [
+   "triangular prism (one 120° screw period of the column)",
+   "TO CHECK"
+  ]
+ },
  "8-I": {
   "symbol": "8-I",
   "part": "IV",
