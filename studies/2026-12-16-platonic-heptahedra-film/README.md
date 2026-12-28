@@ -191,3 +191,7 @@ the live film stays until DICTO watches this one.
 
 ## Lighter tetrahedron and octahedron passages (platfilm-to-light1, 28 Dec 2026)
 DICTO 28 Dec could not see the T and O gaps fill as clearly as the other three (the fill itself is exact: 0 overlaps, 0 of 1500 points uncovered). page-v2/film.js POINT_BY lightens the inward shade for T and O only (0.18 / -0.06); run_pilot_whole.sh takes SOLID from the environment. Clip: T 1215 frames, O 1185 frames, 0 decode errors; joined 2400 frames, 0 errors; reading folder platonic-film-TO-lighter-clip-2812-2052.mp4. Completed shells read as solid in the stills. Full re-render waits for DICTO's word.
+
+## Jewel colours (DICTO 29 Dec)
+
+DICTO: "deeper richer colours ... translucent but deep colours like jewels: amethyst, blue sapphire, emerald, ruby, citrine ... tips only, not too visible, so facets are the focus". film.js: deep element hues (D 6a1fb8, I 0d3fc4, C 078a4c, T b30a2c, O e39c0c), classes as depths of one jewel (no white tints), outward tips at alpha factor 0.45; ghost lines and number rows keep the element colours. Trial platfilm-jewels1 FINAL ok (stills of all five, T clip) looked at and shown to DICTO; he asked for the full re-render and the site swap (platfilm-jewels-full).
