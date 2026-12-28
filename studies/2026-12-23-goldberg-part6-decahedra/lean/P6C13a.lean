@@ -9,7 +9,7 @@ public import GoldbergRevisited.P6C13Cut
 # Goldberg's 13-I fills space: the tiling certificate (part 1)
 
 The certificate `p5c13Cert` of Goldberg's 13-I and the first half of its separation check, copied unchanged from the Part V
-entry (DICTOR-Master/goldberg-revisited-part5-lean at daea0f8, module `P5C13`), so that the Part VI halves of 13-I
+entry (module `P5C13`), so that the Part VI halves of 13-I
 (10-X, 10-XI; module `P6C13Cut`) rest on a tiling proved in this library. Only the imports differ.
 
 * the tiling: the four quarter turns about the `z` axis, the odd ones with a rise of one layer, and the lattice `(1,0,0)`,
