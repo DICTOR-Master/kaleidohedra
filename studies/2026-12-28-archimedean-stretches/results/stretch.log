@@ -1,0 +1,149 @@
+PASS tetrahedron: exact solid (4 corners, 4 regular faces, one edge length), |Sym| = 24
+PASS tetrahedron: rotation axes [(3, 4), (2, 3)] (order, number of axes)
+tetrahedron                  3-fold (4 axes): corner / triangle centre            V=  7 E= 12 F=  7 C3v   eq-edged=True reg=True {'triangle': 4, 'square': 3} known=['J7_ELONGATED_TRIANGULAR_PYRAMID'] prism=None
+PASS tetrahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 6 = stabiliser 6
+tetrahedron                  2-fold (3 axes): edge midpoint / edge midpoint       V=  8 E= 14 F=  8 D2d   eq-edged=True reg=False {'triangle': 4, 'rhombus 45.00/135.00': 4} known=[] prism=None
+PASS tetrahedron 2-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 8 = stabiliser 8
+PASS cube: exact solid (8 corners, 6 regular faces, one edge length), |Sym| = 48
+PASS cube: rotation axes [(4, 3), (3, 4), (2, 6)] (order, number of axes)
+cube                         4-fold (3 axes): square centre / square centre       V=  8 E= 12 F=  6 D4h   eq-edged=False reg=False {'square': 2, '4-gon from a square (2 sides 2e)': 4} known=[] prism=parallelepiped
+PASS cube 4-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 16 = stabiliser 16
+cube                         3-fold (4 axes): corner / corner                     V= 14 E= 24 F= 12 D3d   eq-edged=True reg=False {'square': 6, 'rhombus 54.74/125.26': 6} known=[] prism=None
+PASS cube 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+cube                         2-fold (6 axes): edge midpoint / edge midpoint       V= 12 E= 18 F=  8 D2h   eq-edged=True reg=False {'square': 6, '6-gon from a square': 2} known=[] prism=prism over a 6-gon
+PASS cube 2-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 8 = stabiliser 8
+PASS octahedron: exact solid (6 corners, 8 regular faces, one edge length), |Sym| = 48
+PASS octahedron: rotation axes [(4, 3), (3, 4), (2, 6)] (order, number of axes)
+octahedron                   4-fold (3 axes): corner / corner                     V= 10 E= 20 F= 12 D4h   eq-edged=True reg=True {'triangle': 8, 'square': 4} known=['J15_ELONGATED_SQUARE_BIPYRAMID'] prism=None
+PASS octahedron 4-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 16 = stabiliser 16
+octahedron                   3-fold (4 axes): triangle centre / triangle centre   V= 12 E= 24 F= 14 D3d   eq-edged=True reg=False {'triangle': 8, 'rhombus 35.26/144.74': 6} known=[] prism=None
+PASS octahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+octahedron                   2-fold (6 axes): edge midpoint / edge midpoint       V=  8 E= 14 F=  8 D2h   eq-edged=False reg=False {'triangle': 4, '4-gon from a triangle (1 side 2e)': 4} known=[] prism=None
+PASS octahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS dodecahedron: exact solid (20 corners, 12 regular faces, one edge length), |Sym| = 120
+PASS dodecahedron: rotation axes [(5, 6), (3, 10), (2, 15)] (order, number of axes)
+dodecahedron                 5-fold (6 axes): pentagon centre / pentagon centre   V= 30 E= 50 F= 22 D5d   eq-edged=True reg=False {'pentagon': 12, 'rhombus 58.28/121.72': 10} known=[] prism=None
+PASS dodecahedron 5-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 20 = stabiliser 20
+dodecahedron                 3-fold (10 axes): corner / corner                    V= 32 E= 54 F= 24 D3d   eq-edged=True reg=False {'pentagon': 12, 'rhombus 20.91/159.09': 6, 'square': 6} known=[] prism=None
+PASS dodecahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+dodecahedron                 2-fold (15 axes): edge midpoint / edge midpoint      V= 24 E= 36 F= 14 D2h   eq-edged=False reg=False {'pentagon': 8, 'square': 2, '6-gon from a pentagon (1 side 2e)': 4} known=[] prism=None
+PASS dodecahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS icosahedron: exact solid (12 corners, 20 regular faces, one edge length), |Sym| = 120
+PASS icosahedron: rotation axes [(5, 6), (3, 10), (2, 15)] (order, number of axes)
+icosahedron                  5-fold (6 axes): corner / corner                     V= 22 E= 50 F= 30 D5d   eq-edged=True reg=False {'triangle': 20, 'rhombus 31.72/148.28': 10} known=[] prism=None
+PASS icosahedron 5-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 20 = stabiliser 20
+icosahedron                  3-fold (10 axes): triangle centre / triangle centre  V= 18 E= 42 F= 26 D3d   eq-edged=True reg=False {'triangle': 20, 'rhombus 69.09/110.91': 6} known=[] prism=None
+PASS icosahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+icosahedron                  2-fold (15 axes): edge midpoint / edge midpoint      V= 16 E= 36 F= 22 D2h   eq-edged=False reg=False {'triangle': 16, '4-gon from a triangle (1 side 2e)': 4, 'square': 2} known=[] prism=None
+PASS icosahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS truncated tetrahedron: exact solid (12 corners, 8 regular faces, one edge length), |Sym| = 24
+PASS truncated tetrahedron: rotation axes [(3, 4), (2, 3)] (order, number of axes)
+truncated tetrahedron        3-fold (4 axes): triangle centre / hexagon centre    V= 21 E= 36 F= 17 C3v   eq-edged=True reg=False {'triangle': 4, 'hexagon': 4, 'rhombus 35.26/144.74': 6, 'square': 3} known=[] prism=None
+PASS truncated tetrahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 6 = stabiliser 6
+truncated tetrahedron        2-fold (3 axes): edge midpoint / edge midpoint       V= 20 E= 34 F= 16 D2d   eq-edged=True reg=False {'triangle': 4, 'square': 4, 'rhombus 45.00/135.00': 4, 'hexagon': 4} known=[] prism=None
+PASS truncated tetrahedron 2-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 8 = stabiliser 8
+PASS cuboctahedron: exact solid (12 corners, 14 regular faces, one edge length), |Sym| = 48
+PASS cuboctahedron: rotation axes [(4, 3), (3, 4), (2, 6)] (order, number of axes)
+cuboctahedron                4-fold (3 axes): square centre / square centre       V= 16 E= 28 F= 14 D4h   eq-edged=True reg=False {'triangle': 8, 'square': 2, '6-gon from a square': 4} known=[] prism=None
+PASS cuboctahedron 4-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 16 = stabiliser 16
+cuboctahedron                3-fold (4 axes): triangle centre / triangle centre   V= 18 E= 36 F= 20 D3d   eq-edged=True reg=True {'triangle': 8, 'square': 12} known=['J35_ELONGATED_TRIANGULAR_ORTHOBICUPOLA (counts only, NOT congruent)', 'J36_ELONGATED_TRIANGULAR_GYROBICUPOLA'] prism=None
+PASS cuboctahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+cuboctahedron                2-fold (6 axes): corner / corner                     V= 14 E= 26 F= 14 D2h   eq-edged=False reg=False {'triangle': 4, '4-gon from a square (2 sides 2e)': 2, 'square': 4, '4-gon from a triangle (1 side 2e)': 4} known=[] prism=None
+PASS cuboctahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS truncated cube: exact solid (24 corners, 14 regular faces, one edge length), |Sym| = 48
+PASS truncated cube: rotation axes [(4, 3), (3, 4), (2, 6)] (order, number of axes)
+truncated cube               4-fold (3 axes): octagon centre / octagon centre     V= 24 E= 36 F= 14 D4h   eq-edged=False reg=False {'triangle': 8, 'octagon': 2, '8-gon from an octagon (2 sides 2e)': 4} known=[] prism=None
+PASS truncated cube 4-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 16 = stabiliser 16
+truncated cube               3-fold (4 axes): triangle centre / triangle centre   V= 36 E= 60 F= 26 D3d   eq-edged=True reg=False {'triangle': 8, 'rhombus 54.74/125.26': 6, 'square': 6, 'octagon': 6} known=[] prism=None
+PASS truncated cube 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+truncated cube               2-fold (6 axes): edge midpoint / edge midpoint       V= 28 E= 42 F= 16 D2h   eq-edged=False reg=False {'triangle': 4, 'octagon': 4, '8-gon from an octagon (2 sides 2e)': 2, '4-gon from a triangle (1 side 2e)': 4, 'square': 2} known=[] prism=None
+PASS truncated cube 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS truncated octahedron: exact solid (24 corners, 14 regular faces, one edge length), |Sym| = 48
+PASS truncated octahedron: rotation axes [(4, 3), (3, 4), (2, 6)] (order, number of axes)
+truncated octahedron         4-fold (3 axes): square centre / square centre       V= 32 E= 48 F= 18 D4h   eq-edged=True reg=False {'hexagon': 8, '6-gon from a square': 4, 'square': 6} known=[] prism=None
+PASS truncated octahedron 4-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 16 = stabiliser 16
+truncated octahedron         3-fold (4 axes): hexagon centre / hexagon centre     V= 36 E= 60 F= 26 D3d   eq-edged=True reg=False {'rhombus 35.26/144.74': 6, 'square': 12, 'hexagon': 8} known=[] prism=None
+PASS truncated octahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+truncated octahedron         2-fold (6 axes): edge midpoint / edge midpoint       V= 24 E= 36 F= 14 D2h   eq-edged=False reg=False {'6-gon from a hexagon (2 sides 2e)': 4, 'square': 4, '4-gon from a square (2 sides 2e)': 2, 'hexagon': 4} known=[] prism=None
+PASS truncated octahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS rhombicuboctahedron: exact solid (24 corners, 26 regular faces, one edge length), |Sym| = 48
+PASS rhombicuboctahedron: rotation axes [(4, 3), (3, 4), (2, 6)] (order, number of axes)
+rhombicuboctahedron          4-fold (3 axes): square centre / square centre       V= 24 E= 48 F= 26 D4h   eq-edged=False reg=False {'triangle': 8, '4-gon from a square (2 sides 2e)': 8, 'square': 10} known=[] prism=None
+PASS rhombicuboctahedron 4-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 16 = stabiliser 16
+rhombicuboctahedron          3-fold (4 axes): triangle centre / triangle centre   V= 30 E= 54 F= 26 D3d   eq-edged=True reg=False {'triangle': 8, 'square': 12, '6-gon from a square': 6} known=[] prism=None
+PASS rhombicuboctahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+rhombicuboctahedron          2-fold (6 axes): square centre / square centre       V= 28 E= 52 F= 26 D2h   eq-edged=False reg=False {'triangle': 4, 'square': 14, '4-gon from a triangle (1 side 2e)': 4, '4-gon from a square (2 sides 2e)': 2, '6-gon from a square': 2} known=[] prism=None
+PASS rhombicuboctahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS truncated cuboctahedron: exact solid (48 corners, 26 regular faces, one edge length), |Sym| = 48
+PASS truncated cuboctahedron: rotation axes [(4, 3), (3, 4), (2, 6)] (order, number of axes)
+truncated cuboctahedron      4-fold (3 axes): octagon centre / octagon centre     V= 48 E= 72 F= 26 D4h   eq-edged=False reg=False {'square': 8, 'hexagon': 8, '4-gon from a square (2 sides 2e)': 4, 'octagon': 2, '8-gon from an octagon (2 sides 2e)': 4} known=[] prism=None
+PASS truncated cuboctahedron 4-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 16 = stabiliser 16
+truncated cuboctahedron      3-fold (4 axes): hexagon centre / hexagon centre     V= 60 E= 90 F= 32 D3d   eq-edged=True reg=False {'square': 12, '6-gon from a square': 6, 'hexagon': 8, 'octagon': 6} known=[] prism=None
+PASS truncated cuboctahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+truncated cuboctahedron      2-fold (6 axes): square centre / square centre       V= 48 E= 72 F= 26 D2h   eq-edged=False reg=False {'square': 10, '4-gon from a square (2 sides 2e)': 2, '6-gon from a hexagon (2 sides 2e)': 4, 'octagon': 4, 'hexagon': 4, '8-gon from an octagon (2 sides 2e)': 2} known=[] prism=None
+PASS truncated cuboctahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS snub cube: exact solid (24 corners, 38 regular faces, one edge length), |Sym| = 24
+PASS snub cube: rotation axes [(4, 3), (3, 4), (2, 6)] (order, number of axes)
+snub cube                    4-fold (3 axes): square centre / square centre       V= 32 E= 72 F= 42 D4    eq-edged=True reg=False {'triangle': 32, 'rhombus 47.51/132.49': 4, '6-gon from a square': 4, 'square': 2} known=[] prism=None
+PASS snub cube 4-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 8 = stabiliser 8
+snub cube                    3-fold (4 axes): triangle centre / triangle centre   V= 36 E= 84 F= 50 D3    eq-edged=True reg=False {'triangle': 32, 'rhombus 77.76/102.24': 3, 'square': 6, 'rhombus 52.98/127.02': 6, 'rhombus 7.23/172.77': 3} known=[] prism=None
+PASS snub cube 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 6 = stabiliser 6
+snub cube                    2-fold (6 axes): edge midpoint / edge midpoint       V= 32 E= 70 F= 40 D2    eq-edged=True reg=False {'triangle': 28, 'rhombus 42.49/137.51': 2, 'square': 4, '5-gon from a triangle': 4, '6-gon from a square': 2} known=[] prism=None
+PASS snub cube 2-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 4 = stabiliser 4
+PASS icosidodecahedron: exact solid (30 corners, 32 regular faces, one edge length), |Sym| = 120
+PASS icosidodecahedron: rotation axes [(5, 6), (3, 10), (2, 15)] (order, number of axes)
+icosidodecahedron            5-fold (6 axes): pentagon centre / pentagon centre   V= 40 E= 80 F= 42 D5d   eq-edged=True reg=True {'triangle': 20, 'pentagon': 12, 'square': 10} known=['J42_ELONGATED_PENTAGONAL_ORTHOBIROTUNDA (counts only, NOT congruent)', 'J43_ELONGATED_PENTAGONAL_GYROBIROTUNDA'] prism=None
+PASS icosidodecahedron 5-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 20 = stabiliser 20
+icosidodecahedron            3-fold (10 axes): triangle centre / triangle centre  V= 42 E= 84 F= 44 D3d   eq-edged=True reg=False {'triangle': 20, 'rhombus 54.74/125.26': 12, 'pentagon': 12} known=[] prism=None
+PASS icosidodecahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+icosidodecahedron            2-fold (15 axes): corner / corner                    V= 34 E= 64 F= 32 D2h   eq-edged=False reg=False {'triangle': 16, 'pentagon': 8, '4-gon from a triangle (1 side 2e)': 4, '6-gon from a pentagon (1 side 2e)': 4} known=[] prism=None
+PASS icosidodecahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS truncated dodecahedron: exact solid (60 corners, 32 regular faces, one edge length), |Sym| = 120
+PASS truncated dodecahedron: rotation axes [(5, 6), (3, 10), (2, 15)] (order, number of axes)
+truncated dodecahedron       5-fold (6 axes): decagon centre / decagon centre     V= 80 E=130 F= 52 D5d   eq-edged=True reg=False {'triangle': 20, 'rhombus 58.28/121.72': 10, 'square': 10, 'decagon': 12} known=[] prism=None
+PASS truncated dodecahedron 5-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 20 = stabiliser 20
+truncated dodecahedron       3-fold (10 axes): triangle centre / triangle centre  V= 84 E=138 F= 56 D3d   eq-edged=True reg=False {'triangle': 20, 'square': 6, 'rhombus 54.74/125.26': 12, 'decagon': 12, 'rhombus 20.91/159.09': 6} known=[] prism=None
+PASS truncated dodecahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+truncated dodecahedron       2-fold (15 axes): edge midpoint / edge midpoint      V= 64 E= 96 F= 34 D2h   eq-edged=False reg=False {'triangle': 16, 'square': 2, '4-gon from a triangle (1 side 2e)': 4, 'decagon': 8, '10-gon from a decagon (2 sides 2e)': 4} known=[] prism=None
+PASS truncated dodecahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS truncated icosahedron: exact solid (60 corners, 32 regular faces, one edge length), |Sym| = 120
+PASS truncated icosahedron: rotation axes [(5, 6), (3, 10), (2, 15)] (order, number of axes)
+truncated icosahedron        5-fold (6 axes): pentagon centre / pentagon centre   V= 80 E=130 F= 52 D5d   eq-edged=True reg=False {'rhombus 31.72/148.28': 10, 'square': 10, 'hexagon': 20, 'pentagon': 12} known=[] prism=None
+PASS truncated icosahedron 5-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 20 = stabiliser 20
+truncated icosahedron        3-fold (10 axes): hexagon centre / hexagon centre    V= 78 E=126 F= 50 D3d   eq-edged=True reg=False {'rhombus 54.74/125.26': 12, 'hexagon': 20, 'pentagon': 12, 'rhombus 69.09/110.91': 6} known=[] prism=None
+PASS truncated icosahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+truncated icosahedron        2-fold (15 axes): edge midpoint / edge midpoint      V= 64 E= 96 F= 34 D2h   eq-edged=False reg=False {'6-gon from a pentagon (1 side 2e)': 4, 'hexagon': 16, 'pentagon': 8, 'square': 2, '6-gon from a hexagon (2 sides 2e)': 4} known=[] prism=None
+PASS truncated icosahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS rhombicosidodecahedron: exact solid (60 corners, 62 regular faces, one edge length), |Sym| = 120
+PASS rhombicosidodecahedron: rotation axes [(5, 6), (3, 10), (2, 15)] (order, number of axes)
+rhombicosidodecahedron       5-fold (6 axes): pentagon centre / pentagon centre   V= 70 E=130 F= 62 D5d   eq-edged=True reg=False {'triangle': 20, 'pentagon': 12, 'square': 20, '6-gon from a square': 10} known=[] prism=None
+PASS rhombicosidodecahedron 5-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 20 = stabiliser 20
+rhombicosidodecahedron       3-fold (10 axes): triangle centre / triangle centre  V= 72 E=138 F= 68 D3d   eq-edged=True reg=False {'triangle': 20, 'square': 30, 'pentagon': 12, '6-gon from a square': 6} known=[] prism=None
+PASS rhombicosidodecahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+rhombicosidodecahedron       2-fold (15 axes): square centre / square centre      V= 64 E=124 F= 62 D2h   eq-edged=False reg=False {'triangle': 16, 'square': 26, '4-gon from a square (2 sides 2e)': 4, '6-gon from a pentagon (1 side 2e)': 4, 'pentagon': 8, '4-gon from a triangle (1 side 2e)': 4} known=[] prism=None
+PASS rhombicosidodecahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS truncated icosidodecahedron: exact solid (120 corners, 62 regular faces, one edge length), |Sym| = 120
+PASS truncated icosidodecahedron: rotation axes [(5, 6), (3, 10), (2, 15)] (order, number of axes)
+truncated icosidodecahedron  5-fold (6 axes): decagon centre / decagon centre     V=140 E=210 F= 72 D5d   eq-edged=True reg=False {'square': 30, '6-gon from a square': 10, 'hexagon': 20, 'decagon': 12} known=[] prism=None
+PASS truncated icosidodecahedron 5-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 20 = stabiliser 20
+truncated icosidodecahedron  3-fold (10 axes): hexagon centre / hexagon centre    V=144 E=222 F= 80 D3d   eq-edged=True reg=False {'square': 30, 'hexagon': 20, 'rhombus 54.74/125.26': 12, 'decagon': 12, '6-gon from a square': 6} known=[] prism=None
+PASS truncated icosidodecahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 12 = stabiliser 12
+truncated icosidodecahedron  2-fold (15 axes): square centre / square centre      V=120 E=180 F= 62 D2h   eq-edged=False reg=False {'square': 26, '4-gon from a square (2 sides 2e)': 4, 'decagon': 8, '6-gon from a hexagon (2 sides 2e)': 4, 'hexagon': 16, '10-gon from a decagon (2 sides 2e)': 4} known=[] prism=None
+PASS truncated icosidodecahedron 2-fold: Euler, float cross-check, edge lengths [1.0, 2.0], full symmetry order 8 = stabiliser 8
+PASS snub dodecahedron: exact solid (60 corners, 92 regular faces, one edge length), |Sym| = 60
+PASS snub dodecahedron: rotation axes [(5, 6), (3, 10), (2, 15)] (order, number of axes)
+snub dodecahedron            5-fold (6 axes): pentagon centre / pentagon centre   V= 80 E=190 F=112 D5    eq-edged=True reg=False {'triangle': 80, 'rhombus 9.72/170.28': 5, 'rhombus 50.38/129.62': 10, 'pentagon': 12, 'rhombus 73.16/106.84': 5} known=[] prism=None
+PASS snub dodecahedron 5-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 10 = stabiliser 10
+snub dodecahedron            3-fold (10 axes): triangle centre / triangle centre  V= 78 E=186 F=110 D3    eq-edged=True reg=False {'triangle': 80, 'pentagon': 12, 'rhombus 77.13/102.87': 6, 'rhombus 32.75/147.25': 6, 'rhombus 27.65/152.35': 3, 'rhombus 69.46/110.54': 3} known=[] prism=None
+PASS snub dodecahedron 3-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 6 = stabiliser 6
+snub dodecahedron            2-fold (15 axes): edge midpoint / edge midpoint      V= 72 E=166 F= 96 D2    eq-edged=True reg=False {'triangle': 76, 'rhombus 48.56/131.44': 2, 'pentagon': 8, '5-gon from a triangle': 4, '7-gon from a pentagon': 4, 'rhombus 41.44/138.56': 2} known=[] prism=None
+PASS snub dodecahedron 2-fold: Euler, float cross-check, edge lengths [1.0], full symmetry order 4 = stabiliser 4
+PASS CONTROL cube along a 4-fold axis = 1 x 1 x 2 square prism: 2 squares kept, 4 side squares become 1 x 2 rectangles, 4 edges of length 2e
+PASS CONTROL octahedron along a 4-fold axis = J15 elongated square bipyramid
+PASS CONTROL dodecahedron along a 2-fold axis = DICTO stretched dodecahedron F11: 8 pentagons, 4 hexagons, 2 rectangles (squares at slide e), 2 edges of length 2e
+PASS CONTROL (#49 table) dodecahedron along a 5-fold axis: 12 pentagons + 10 congruent rhombi
+PASS CONTROL (#49 table) dodecahedron along a 3-fold axis: 12 pentagons + 12 rhombi, six of them squares
+PASS CONTROL (#49 table) icosahedron along a 5-fold axis: 20 triangles + 10 rhombi; 3-fold: 20 triangles + 6 rhombi
+PASS CONTROL tetrahedron along a 3-fold axis = J7 elongated triangular pyramid
+52 stretches; checks 95/95; 21 s
+FINAL ok

@@ -1,0 +1,90 @@
+[
+ {
+  "case": "tetrahedron, 3-fold, equal-edged (J7)",
+  "DP": {
+   "T": "12*sqrt(2)"
+  },
+  "DS": {
+   "T": "12*sqrt(2)"
+  },
+  "equal": true
+ },
+ {
+  "case": "tetrahedron, 2-fold, equal-edged",
+  "DP": {
+   "T": "12*sqrt(2)"
+  },
+  "DS": {
+   "T": "12*sqrt(2)"
+  },
+  "equal": true
+ },
+ {
+  "case": "octahedron, 3-fold, telescoped",
+  "DP": {
+   "T": "-12*sqrt(2)"
+  },
+  "DS": {
+   "T": "-12*sqrt(2)"
+  },
+  "equal": true
+ },
+ {
+  "case": "cube, 3-fold, equal-edged",
+  "DP": {},
+  "DS": {},
+  "equal": true
+ },
+ {
+  "case": "cuboctahedron, 3-fold, equal-edged (J36)",
+  "DP": {
+   "T": "12*sqrt(2)"
+  },
+  "DS": {
+   "T": "12*sqrt(2)"
+  },
+  "equal": true
+ },
+ {
+  "case": "truncated tetrahedron, 3-fold, telescoped",
+  "DP": {
+   "T": "-12*sqrt(2)"
+  },
+  "DS": {
+   "T": "-12*sqrt(2)"
+  },
+  "equal": true
+ },
+ {
+  "case": "truncated octahedron, 4-fold, telescoped",
+  "DP": {
+   "T": "0"
+  },
+  "DS": {
+   "T": "0"
+  },
+  "equal": true
+ },
+ {
+  "case": "icosahedron, 5-fold, telescoped",
+  "DP": {
+   "A": "-60",
+   "B": "-120"
+  },
+  "DS": {
+   "A": "-60",
+   "B": "-120"
+  },
+  "equal": true
+ },
+ {
+  "case": "dodecahedron, 5-fold (dual frame axis), telescoped",
+  "DP": {
+   "A": "30 - 30*sqrt(5)"
+  },
+  "DS": {
+   "A": "30 - 30*sqrt(5)"
+  },
+  "equal": true
+ }
+]

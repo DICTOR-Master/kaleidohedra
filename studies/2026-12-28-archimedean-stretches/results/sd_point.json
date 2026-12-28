@@ -1,0 +1,29 @@
+{
+ "note": "corner of the snub dodecahedron in Q(xi), basis 1..xi^5, xi^3 - 2 xi = phi; verified exactly in geom.check_solid",
+ "point": [
+  [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "-1",
+   "0",
+   "1",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "1",
+   "-2",
+   "-6",
+   "-2",
+   "2",
+   "1"
+  ]
+ ]
+}

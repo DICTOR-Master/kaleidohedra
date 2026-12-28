@@ -1,0 +1,11 @@
+PASS tetrahedron, 3-fold, equal-edged (J7): D(P) = {'T': 12*sqrt(2)}   D(S) = {'T': 12*sqrt(2)}
+PASS tetrahedron, 2-fold, equal-edged: D(P) = {'T': 12*sqrt(2)}   D(S) = {'T': 12*sqrt(2)}
+PASS octahedron, 3-fold, telescoped: D(P) = {'T': -12*sqrt(2)}   D(S) = {'T': -12*sqrt(2)}
+PASS cube, 3-fold, equal-edged: D(P) = {}   D(S) = {}
+PASS cuboctahedron, 3-fold, equal-edged (J36): D(P) = {'T': 12*sqrt(2)}   D(S) = {'T': 12*sqrt(2)}
+PASS truncated tetrahedron, 3-fold, telescoped: D(P) = {'T': -12*sqrt(2)}   D(S) = {'T': -12*sqrt(2)}
+PASS truncated octahedron, 4-fold, telescoped: D(P) = {'T': 0}   D(S) = {'T': 0}
+PASS icosahedron, 5-fold, telescoped: D(P) = {'A': -60, 'B': -120}   D(S) = {'A': -60, 'B': -120}
+PASS dodecahedron, 5-fold (dual frame axis), telescoped: D(P) = {'A': 30 - 30*sqrt(5)}   D(S) = {'A': 30 - 30*sqrt(5)}
+new basis angles met: []
+FINAL ok
