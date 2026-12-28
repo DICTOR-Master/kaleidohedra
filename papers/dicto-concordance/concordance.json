@@ -1224,14 +1224,15 @@
    "doi_v1": "24698638",
    "doi_v2": "24769694",
    "date": "2026-12-04",
-   "version": 4,
+   "version": 5,
    "notes": [
     "Published 1 Dec 2026 (Version 1, 10.5281/zenodo.24698638; folder papers/2026-11-30-dicto-heptahedra; study 2026-11-30-heptahedron-spacefiller, Lean modules Regular, Halves, Corollary, Shells). App: polyhedraverse.dictospheres.com/?open=kit:hepta.D_body.",
     "Results: any tetrahedron cut at three corners a third of the way along its edges, the fourth kept, fills space (Corollary 2; the regular case is Conway and Torquato 2006, credited); the DICTO Heptahedra of the Platonic, seven triangle-faced Catalan and eleven non-snub Archimedean solids build a body round each centre and grow in shells whose windows the same pieces fill, each filled shell a square number of bodies (Theorem 7); Lean for Theorem 1, Proposition 3, Corollary 2 and Theorem 7's tiling and cone parts; Propositions 4–6 and 9; the Cleo-Icos heptahedron as half the prolate golden rhombohedron, so every 3D Penrose tiling is a non-periodic tiling by two heptahedra; 39 distinct pieces.",
     "Version 2, 3 Dec 2026 (10.5281/zenodo.24769694; study 2026-12-03-heptahedra-goldberg): Theorem 8, the skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one heptahedron for each atom of a Goldberg polyhedron (C60, C240, C540, …; C20, C80, …) and one pentagon contact for each bond, and for every class (h, k), chiral classes included, a set of heptahedra does the same.",
     "Version 3, 4 Dec 2026 (10.5281/zenodo.24822634; studies 2026-12-04-star-law, 2026-12-03-heptahedra-goldberg, 2026-12-02-og-heptahedra at fixed commit a3e49fb8f): Proposition 10, the star law and the 1/9 law (in a honeycomb cut this way the corners cut at each vertex and at the centre of each face that is not a triangle form one solid star, the one-third copy of the tetrahedra round that point; heptahedra 8/9, stars 1/9; star surface one-third Vacuus fins (d), Voronoi vertices (e)), Lean module Stars (one-tetrahedron statements and the vertex star of the tetrahedral-octahedral honeycomb); Theorem 8 machine-checked in part (networks of the four builds at every depth, C20–C320 and C60–C960 by kernel-checked isomorphism, Goldberg–Coxeter operations cited); Figure 14 Ogdoecontahedron, Figure 16 stars; the pieces named by their solids; DICTO's route (#44, #8).",
     "Version 4, 4 Dec 2026 (10.5281/zenodo.24830778; studies 2026-12-03-heptahedra-goldberg and 2026-12-04-star-law at fixed commit cb2dbdb34): Section 8 credits the vertex star of the tetrahedral-octahedral honeycomb to #92 (the straight star; Main theorem, Lemma 4), reference [32] (cross-check of 4 Dec, C3). No result changes.",
-    "Registered on Palomar as PALOMAR-2026-12-04-000069 v1 (heptahedra-carbon-cages-lean @ 8ea5c38); id pasted by DICTO 5 Dec 2026. Cite at the next version."
+    "Registered on Palomar as PALOMAR-2026-12-04-000069 v1 (heptahedra-carbon-cages-lean @ 8ea5c38); id pasted by DICTO 5 Dec 2026. Cite at the next version.",
+    "Version 5, 28 Dec 2026 (10.5281/zenodo.25718516): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space"
    ],
    "doi_v3": "24822634",
    "doi_v4": "24830778",
@@ -1242,19 +1243,21 @@
     "repository": "https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean",
     "repository_commit": "8ea5c38",
     "record": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000069-v1.json"
-   }
+   },
+   "doi_v5": "25718516"
   },
   "127": {
-   "title": "One Piece in Every Diamond Stacking: One Piece Builds Every Cubic and Hexagonal Stacking of Diamond, Hexagon to Hexagon, and Each Piece Can Tell Its Own Layer",
+   "title": "One Piece in Every Diamond Stacking",
    "doi": "24816785",
    "doi_v1": "24816786",
    "date": "2026-12-04",
-   "version": 1,
+   "version": 2,
    "notes": [
     "Published 4 Dec 2026 (Version 1, 10.5281/zenodo.24816786; concept 10.5281/zenodo.24816785; folder papers/2026-12-02-hepta-diamond-stacking; study 2026-12-02-hepta-diamond-stacking at fixed commit d5accbc08, with Lean modules DictoStacking; studies 2026-12-02-hepta-axis-rule, 2026-12-03-three-piece-solid).",
     "Results: the regular (Conway-Torquato) heptahedron's tiling has three sets of free layer planes (Proposition 1); turning layers by 60 degrees about a diamond bond builds every stacking of diamond, any word in c and h, one- or two-sided, every bond a whole shared hexagon (Theorem 2); at h planes the cut triangles meet whole, at c planes a triangle lies on part of a pentagon (Proposition 3); every piece touches 10 pieces and its counts (distance 2; closed walks 3, 4) take six sets of values decided by the four nearest planes (Proposition 4); four new sequences (Section 6); three heptahedra of the triangular bipyramid make a convex 11-faced space-filler (Theorem 5).",
     "Lean (Palomar entry of 42 theorems, three kernels accept; submitted to Palomar 4 Dec 2026, repo heptahedron-diamond-stackings-lean, commit 27c0abb608360f2457bdd2a5c6d46fe067a4a7c4): Proposition 1, Theorem 2 (a)-(c) one- and two-sided, Proposition 3 set statements (shares 1/7, 6/7 as shoelace areas in the library only), Proposition 4 (a)-(c). Not in Lean: Section 6 beyond Proposition 4, Theorem 5.",
-    "Registered on Palomar as PALOMAR-2026-12-04-000047 v1 (heptahedron-diamond-stackings-lean @ 27c0abb); id pasted by DICTO 5 Dec 2026. Cite at the next version."
+    "Registered on Palomar as PALOMAR-2026-12-04-000047 v1 (heptahedron-diamond-stackings-lean @ 27c0abb); id pasted by DICTO 5 Dec 2026. Cite at the next version.",
+    "Version 2, 28 Dec 2026 (10.5281/zenodo.25718586): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: One Piece in Every Diamond Stacking: One Piece Builds Every Cubic and Hexagonal Stacking of Diamond, Hexagon to Hexagon, and Each Piece Can Tell Its Own Layer"
    ],
    "palomar": {
     "id": "PALOMAR-2026-12-04-000047",
@@ -1263,19 +1266,21 @@
     "repository": "https://github.com/DICTOR-Master/heptahedron-diamond-stackings-lean",
     "repository_commit": "27c0abb",
     "record": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000047-v1.json"
-   }
+   },
+   "doi_v2": "25718586"
   },
   "129": {
-   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part I: The Pentahedra. All Nineteen Fill Space for Every Value of Their Parameters, Machine-Checked; Twenty-Two Misprints in the Table",
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part I: The Pentahedra",
    "doi": "24885695",
    "doi_v1": "24885696",
    "date": "2026-12-06",
-   "version": 1,
+   "version": 2,
    "notes": [
     "Published 6 Dec 2026 (Version 1, 10.5281/zenodo.24885696; concept 10.5281/zenodo.24885695; folder papers/2026-12-06-goldberg-revisited-part1; study 2026-12-05-goldberg-revisited (README pentahedra section, LEAN.md, data/pentahedra.json, lean-checks/ expected-fail controls), step-1 map 2026-12-05-residual-goldberg). DICTO 'read ok' after the #115 credit correction (k-research ce1a29292).",
     "Results: Theorem 1: every member of all nineteen families of Goldberg's Table II (1972, 1974) fills space under the strict FillsSpace definition (compact convex body, countable isometric copies, cover, disjoint interiors, locally finite), Lean 4 + Palomar comparator with three kernels; Theorem 2 / Table 3: 334 printed cells checked exactly, 309 agree, 25 differ: 22 misprints (class A 5, B 17), 3 uncertain (class C, 5-VI-0 radicals), 5-VIII-0 angle sum wrong, three text statements do not hold, 5-XI p = 6; Corollary 3: the TRD trapezoid pyramid = Goldberg 5-II-0 at rhombus angle 120 deg; Proposition 4: exact certificates with direct copies and Dehn invariant zero for one member of each family; Section 6 unknowns: completeness (Goldberg 1974 p. 378), direct copies for every member, n for 5-V/5-VI/5-VII, 5-XI p in a second copy, later pentahedra (5-XV etc., later version).",
     "Lean entry: github.com/DICTOR-Master/goldberg-revisited-lean, commit 9a7ff7185324a8b98376870a27bed81202ebfbe2 (9a7ff71), 28 compared theorems (goldberg5I ... goldberg5XIV0 _fillsSpace, _tiles_lattice for 5-II-0/5-III/5-IV, cubePyramid_fillsSpace/_tiles_Z3, goldberg5III_one_zero, goldberg5II0_rhombus120_fillsSpace, trdTrapezoidPyramid_congruent/_fillsSpace); preflight palomar-goldberg-preflight 6 Dec (fresh clone at the commit: build 2:56, peak 12.8 GB; 28 standard axioms; comparator three kernels ok 8:36; negative 5-IX a < 3 rejected). Not in Lean: direct copies, n/p counts, Dehn invariants, the corrections.",
-    "Palomar plan: submission is DICTO's word (not submitted). Form data prepared 6 Dec; on registration add the 'Lean on Palomar' button to the site card and the Palomar id at #129's next real version only (no crossover version)."
+    "Palomar plan: submission is DICTO's word (not submitted). Form data prepared 6 Dec; on registration add the 'Lean on Palomar' button to the site card and the Palomar id at #129's next real version only (no crossover version).",
+    "Version 2, 28 Dec 2026 (10.5281/zenodo.25718614): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part I: The Pentahedra. All Nineteen Fill Space for Every Value of Their Parameters, Machine-Checked; Twenty-Two Misprints in the Table"
    ],
    "lean": {
     "repository": "https://github.com/DICTOR-Master/goldberg-revisited-lean",
@@ -1289,7 +1294,8 @@
     "registered": "2026-12-07",
     "repository": "https://github.com/DICTOR-Master/goldberg-revisited-lean",
     "repository_commit": "e382312"
-   }
+   },
+   "doi_v2": "25718614"
   },
   "130": {
    "title": "DICTO Heptahedra in Every Lattice Cell",
@@ -1327,15 +1333,17 @@
    "doi_v2": "24989400"
   },
   "132": {
-   "title": "Frustruus",
+   "title": "Frustruus: The Space Where Two Orders Meet",
    "doi": "24972604",
    "date": "2026-12-08",
    "date_first": true,
-   "version": 1,
+   "version": 3,
    "doi_v1": "24972605",
    "notes": [
-    "Thm 1 Frustruus (D0, Sunstar) 314/3 - 2 sqrt5; Thm 2 parts law (contact directions separate the sphere; Euler); golden + stellation cycle tables (120 rooms/pair, sum (phi^9-1) vol I); Thm 4 twisted graphene room kinds (N+8)/6, (N+8)/12 when 3|r; NW/KS approximant counts; Thm 5 nonzero Dehn invariant: no room is a union of DICTO heptahedra or self-tiling polyhedra; Thm 6 eight golden pairs: no 31-plane mixtures. Open: mixtures for the other pairs."
-   ]
+    "Thm 1 Frustruus (D0, Sunstar) 314/3 - 2 sqrt5; Thm 2 parts law (contact directions separate the sphere; Euler); golden + stellation cycle tables (120 rooms/pair, sum (phi^9-1) vol I); Thm 4 twisted graphene room kinds (N+8)/6, (N+8)/12 when 3|r; NW/KS approximant counts; Thm 5 nonzero Dehn invariant: no room is a union of DICTO heptahedra or self-tiling polyhedra; Thm 6 eight golden pairs: no 31-plane mixtures. Open: mixtures for the other pairs.",
+    "Version 3, 28 Dec 2026 (10.5281/zenodo.25719406): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: Frustruus"
+   ],
+   "doi_v3": "25719406"
   },
   "133": {
    "title": "A Key for the Close-Packed Stackings",
@@ -1354,18 +1362,19 @@
    ]
   },
   "134": {
-   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part II: The Hexahedra. All Twenty-Six Rebuilt Families Fill Space for Every Value of Their Parameters, Machine-Checked; One Wrong Edge Count, and the Sixteen-Faced Space-Filler as Described Does Not Fill Space",
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part II: The Hexahedra",
    "doi": "24992920",
    "doi_v1": "24992921",
    "date": "2026-12-09",
-   "version": 1,
+   "version": 3,
    "notes": [
     "Published 9 Dec 2026 (Version 1, 10.5281/zenodo.24992921; concept 10.5281/zenodo.24992920; folder papers/2026-12-09-goldberg-revisited-part2; study 2026-12-05-goldberg-revisited (README Hexahedra section, LEAN.md Part II sections, data/hexahedra.json, hexahedra-run.log, figs_part2_*.py)). DICTO 9 Dec 'goldberg read ok great figures'; status-box decisions (a)-(d) as proposed (6-XX-0 marked inside Theorem 1; Prop 4 in this Part; Corollary 5 kept; subtitle).",
     "Results: Theorem 1: every member of all twenty-six rebuilt hexahedra families (Goldberg 1977 6-I to 6-XX, 1980 6-XXI, and our reconstruction 6-XX-0) fills space under the strict FillsSpace definition of Part I, Lean 4 + Palomar comparator with three kernels; 6-XX-1, 6-XX-2 not reconstructable from the text. Theorem 2 / Table 3: 108 checks of the table against the constructions, 106 agree, 2 differ (6-XIV has 11 edges not 12, and its V = E - 4); text: six misstatements and two narrower scopes; 6-X caption '1/3 of cube' is right (600 dpi). Proposition 3: the seven-faced parts of the 16-faced space-filler are halves of the rhombohedron (-1,1,1),(1,-1,1),(1,1,-1); 6-XIII, 6-XIV are 6-VII, 6-VIII of it; (6-XIII)+(6-XIV) = a 5-IV. Proposition 4: the 16-faced solid with cap height 1/3 as printed has nonzero Dehn invariant (volume 73/9), so does not fill space; with height 1/4 it is the Voronoi cell of diamond (triakis truncated tetrahedron). Corollary 5: the TRD hexahedron is Goldberg's 6-II-0 (p, q, s = sqrt3/6, 1/2, sqrt2/2). Proposition 6: exact certificates with directly congruent copies and Dehn invariant zero for one member of each family; 10 chiral, 16 achiral.",
     "Lean entry: https://github.com/DICTOR-Master/goldberg-revisited-part2-lean, commit 87d87461ff387d9725ed40fbe641178468d9cb0d (87d8746), 26 compared theorems (GoldbergRevisited.Hexahedra.goldberg6I ... goldberg6XXI _fillsSpace); release gate hexa-release-gate 9 Dec (fresh clone: metadata parser ok, Palomar source rules ok, build 266 s, peak 12.8 GB process / 20.9 GB cgroup, 26/26 standard axioms, comparator three kernels, controls rejected). Not in Lean: direct copies, mirror-only members, 6-III k >= X/m, fractions/edge counts, Theorem 2, Props 3 (except goldberg6XIII_eq), 4, Cor 5, Dehn invariants.",
     "Palomar: submitted by DICTO 10 Dec 2026 (commit 87d8746, CI green), verified; awaiting report.",
     "Palomar id PALOMAR-2026-12-12-000015 v1 (DICTO 14 Dec 2026).",
-    "Version 2 published 27 Dec 2026 (10.5281/zenodo.25677416; DICTO 27 Dec 'read ok pt 2 and 3', figures marked by colour before release): 6-XX-1 and 6-XX-2 rebuilt from his drawings and proved for every member; 6-XIII/6-XIV and the six misstatements read against his drawings; Lean entry 62c1eb1 (104 compared statements, Palomar gate passed)."
+    "Version 2 published 27 Dec 2026 (10.5281/zenodo.25677416; DICTO 27 Dec 'read ok pt 2 and 3', figures marked by colour before release): 6-XX-1 and 6-XX-2 rebuilt from his drawings and proved for every member; 6-XIII/6-XIV and the six misstatements read against his drawings; Lean entry 62c1eb1 (104 compared statements, Palomar gate passed).",
+    "Version 3, 28 Dec 2026 (10.5281/zenodo.25718678): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part II: The Hexahedra. All Twenty-Six Rebuilt Families Fill Space for Every Value of Their Parameters, Machine-Checked; One Wrong Edge Count, and the Sixteen-Faced Space-Filler as Described Does Not Fill Space"
    ],
    "lean": {
     "repository": "https://github.com/DICTOR-Master/goldberg-revisited-part2-lean",
@@ -1373,14 +1382,15 @@
     "compared_theorems": 26,
     "palomar": "PALOMAR-2026-12-12-000015 v1 (submitted by DICTO 11 Dec; id given 14 Dec)"
    },
-   "doi_v2": "25677416"
+   "doi_v2": "25677416",
+   "doi_v3": "25718678"
   },
   "135": {
-   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part III: The Heptahedra. All Fifty-Six Shapes Fill Space, Machine-Checked, the Pentagonal Prisms as Right Prisms; James's Pentagon Tiling Found Again by Search, Made Exact and Proved",
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part III: The Heptahedra",
    "doi": "25150971",
    "doi_v1": "25150972",
    "date": "2026-12-14",
-   "version": 2,
+   "version": 4,
    "notes": [
     "Published 14 Dec 2026 (Version 1, 10.5281/zenodo.25150972; concept 10.5281/zenodo.25150971; folder papers/2026-12-13-goldberg-revisited-part3; study 2026-12-11-goldberg-part3-heptahedra (scripts, data/table.json, fig_*.py, figs_part3_families.py)). DICTO 13 Dec 'Goldberg part three read ok', then 'needs more figures' (Figures 2-13 added); 14 Dec 'Goldberg part 3 read okay'.",
     "Results: Theorem 1: every member of every one of the 56 symbols of Goldberg's 1978 heptahedra table fills space (strict FillsSpace of Parts I-II), Lean 4 + Palomar comparator with three kernels; 7-II to 7-IX as right prisms, 7-I right or inclined, inclined 7-II along/across the glide axis (Proposition 4); Proposition 3 (columns: P' tiles => inclined prism fills space). Local-chart covering method for tilings of types 2, 6-9 (incl. non-edge-to-edge: strip_chart, side_split). Proposition 2: James's type-9 tiling found again by search, exact in w = tan(D/4) over sqrt5-2 < w < (sqrt5-1)/2. Halves 7-II-s/-III-s/-IV-s/-IX-s and -0 forms at every slope (10/7/15, 9/7/14, 12/8/18 between). Section 5: table vs text; two caption misprints (7-XXVI is F22 with 14 edges, not F25/15; 7-XXV has 13 edges, not 14); reconstructions ours: 7-X-0, 7-XV, 7-XV-0. James pentagon: three side lengths only at D = 90 deg and the mirror pair D = 76.764199/103.235801 deg (candidates for PET-bottle dodecahedra).",
@@ -1390,7 +1400,8 @@
     "next version: meta line Lean commit 89ffaa2 -> 770969e (the Palomar submission commit; same Lean files). Not a separate upload (DICTO 14 Dec).",
     "Submission commit 770969e (14 Dec): CI memory fixes (one module at a time, swap 40G/24G, con-ron one job; the 5356964 run lost its runner after 49 min). Lean files unchanged.",
     "Version 2 published 17 Dec 2026 (10.5281/zenodo.25306905; DICTO 17 Dec 'read ok ... 1 yes part III'): Section 4.8 exact computer-algebra search for inclined pentagonal prisms (Propositions 5, 6, Table 4; 7-II off its glide axes with the type-2 Lemma; eight new inclined prisms to types 10-13, none to 14, 15; independent second check by corner-triangle areas, studies/2026-12-11-goldberg-part3-heptahedra results/INCL-EXACT.md, scripts at kaleidohedra 158b875); Table 1 7-VIII 2D+C; Schattschneider 1978 [16]; [10] journal 2018; shapes classified by Roman numerals (not 'symbols'). Lean entry unchanged (89ffaa2).",
-    "Version 3 published 27 Dec 2026 (10.5281/zenodo.25677364; DICTO 27 Dec 'read ok pt 2 and 3', figures marked by colour before release): 7-X and 7-X-0 read from Goldberg's drawings and proved in Lean in that form (entry 6ff5a80, 69 compared theorems, Palomar gate passed)."
+    "Version 3 published 27 Dec 2026 (10.5281/zenodo.25677364; DICTO 27 Dec 'read ok pt 2 and 3', figures marked by colour before release): 7-X and 7-X-0 read from Goldberg's drawings and proved in Lean in that form (entry 6ff5a80, 69 compared theorems, Palomar gate passed).",
+    "Version 4, 28 Dec 2026 (10.5281/zenodo.25718750): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part III: The Heptahedra. All Fifty-Six Shapes Fill Space, Machine-Checked, the Pentagonal Prisms as Right Prisms; James's Pentagon Tiling Found Again by Search, Made Exact and Proved"
    ],
    "lean": {
     "repository": "https://github.com/DICTOR-Master/goldberg-revisited-part3-lean",
@@ -1399,77 +1410,90 @@
     "palomar": "ready, not submitted"
    },
    "doi_v2": "25306905",
-   "doi_v3": "25677364"
+   "doi_v3": "25677364",
+   "doi_v4": "25718750"
   },
   "136": {
-   "title": "The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions. Cuboctahedral and Icosahedral: Seams, Shells and Families",
+   "title": "The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions",
    "doi": "25179192",
    "doi_v1": "25179193",
    "date": "2026-12-15",
-   "version": 3,
+   "version": 4,
    "notes": [
     "Published 14 Dec 2026 (Version 1, 10.5281/zenodo.25179193; concept 10.5281/zenodo.25179192; folder papers/2026-12-14-heptahedra-networks; study 2026-12-14-heptahedra-networks). DICTO 14 Dec 'heptahedra networks read ok' (after the Fable review fixes and the cube to rhombic dodecahedron result); then 'yes' to one correction (the non-Platonic deltahedra wall counts are computer algebra, not Lean).",
     "Results: Proposition 1 (each sector = the cut cube grid of #126 in the cone's frame), Proposition 2 (same fan, same network), Theorem 1 (exact seams of the five Platonic parents: tetrahedron, octahedron none; cube 12 edges; icosahedron 30; dodecahedron 90), Theorem 2 (Fuller's jitterbug: cuboctahedron one fcc lattice, every t > 1 all 30 walls seams: one twin lattice; DICTO's conjecture), Theorem 2b (second twin pair, found in the Fable review: cube face centres to (s,0,0): 1<s<2 all 36 walls seams, s = 2 rhombic dodecahedron one bcc lattice; DICTO 'highly important finding'), Proposition 3 (shells: T(s+1) hexagons per cone, sphere surfaces; Goldberg counts, not Goldberg polyhedra), Theorem 3 (families inside a sector: piece or box), Proposition 4 (no flat seam: no anti-Mackay counterpart), Theorem 4 (tied all-triangle parents = smooth Fano polytopes; pentagonal bipyramid reshaped ties; icosahedron never), Theorem 5 (icosahedral network = shadow of Z^6).",
     "Lean entry: https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean, commit 06ada867c4c88e435ae573af077e211d976391f4 (06ada86; Lean files as e369a1d, comparator 'Your solution is okay!' with three kernels, negative controls rejected), 68 compared theorems (namespace DictoHeptahedra.Networks). Not in Lean: Euler characteristic of the shells and the smooth Fano classification (Lean roadmap; DICTO plans a new version when done), wall counts of the non-Platonic deltahedra (exact computer algebra).",
-    "Palomar: ready, not submitted (DICTO submits after the repo CI is green; PALOMAR-BLOCK.md in the paper folder)."
+    "Palomar: ready, not submitted (DICTO submits after the repo CI is green; PALOMAR-BLOCK.md in the paper folder).",
+    "Version 4, 28 Dec 2026 (10.5281/zenodo.25719444): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions. Cuboctahedral and Icosahedral: Seams, Shells and Families"
    ],
    "lean": {
     "repository": "https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean",
     "commit": "06ada867c4c88e435ae573af077e211d976391f4",
     "compared_theorems": 68,
     "palomar": "ready, not submitted"
-   }
+   },
+   "doi_v4": "25719444"
   },
   "139": {
-   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part IV: The Octahedra (8-I to 8-XXXVI). Fifty Shapes Rebuilt Exactly as Parts of Solids That Fill Space; Where the Text and the Table Disagree",
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part IV: The Octahedra",
    "doi": "25677901",
    "doi_v1": "25677902",
    "date": "2026-12-27",
-   "version": 1,
+   "version": 2,
    "notes": [
-    "Published 27 Dec 2026 (Version 1, 10.5281/zenodo.25677902; concept 10.5281/zenodo.25677901; folder papers/2026-12-17-goldberg-revisited-part4). DICTO 27 Dec: read ok subject to pending, then 'all finals for goldberg read ok'. Reconstructions and pieces from drawings marked by colour."
-   ]
+    "Published 27 Dec 2026 (Version 1, 10.5281/zenodo.25677902; concept 10.5281/zenodo.25677901; folder papers/2026-12-17-goldberg-revisited-part4). DICTO 27 Dec: read ok subject to pending, then 'all finals for goldberg read ok'. Reconstructions and pieces from drawings marked by colour.",
+    "Version 2, 28 Dec 2026 (10.5281/zenodo.25718998): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part IV: The Octahedra (8-I to 8-XXXVI). Fifty Shapes Rebuilt Exactly as Parts of Solids That Fill Space; Where the Text and the Table Disagree"
+   ],
+   "doi_v2": "25718998"
   },
   "140": {
-   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part V: The Enneahedra (9-I to 9-XXX). All Forty-One Shapes Rebuilt Exactly, as Parts and Joins of Solids That Fill Space and as Koch's Dirichlet Regions; Where the Text and the Table Disagree",
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part V: The Enneahedra",
    "doi": "25677903",
    "doi_v1": "25677904",
    "date": "2026-12-27",
-   "version": 1,
+   "version": 2,
    "notes": [
-    "Published 27 Dec 2026 (Version 1, 10.5281/zenodo.25677904; concept 10.5281/zenodo.25677903; folder papers/2026-12-23-goldberg-revisited-part5). DICTO 27 Dec: read ok subject to pending, then 'all finals for goldberg read ok'. Reconstructions and pieces from drawings marked by colour."
-   ]
+    "Published 27 Dec 2026 (Version 1, 10.5281/zenodo.25677904; concept 10.5281/zenodo.25677903; folder papers/2026-12-23-goldberg-revisited-part5). DICTO 27 Dec: read ok subject to pending, then 'all finals for goldberg read ok'. Reconstructions and pieces from drawings marked by colour.",
+    "Version 2, 28 Dec 2026 (10.5281/zenodo.25718870): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part V: The Enneahedra (9-I to 9-XXX). All Forty-One Shapes Rebuilt Exactly, as Parts and Joins of Solids That Fill Space and as Koch's Dirichlet Regions; Where the Text and the Table Disagree"
+   ],
+   "doi_v2": "25718870"
   },
   "141": {
-   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part VI: The Decahedra (10-I to 10-XXVI). Fifteen Shapes Rebuilt Exactly, Fourteen as Parts of Solids That Fill Space; Where the Text and the Table Disagree",
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part VI: The Decahedra",
    "doi": "25677905",
    "doi_v1": "25677906",
    "date": "2026-12-27",
-   "version": 1,
+   "version": 2,
    "notes": [
-    "Published 27 Dec 2026 (Version 1, 10.5281/zenodo.25677906; concept 10.5281/zenodo.25677905; folder papers/2026-12-23-goldberg-revisited-part6). DICTO 27 Dec: read ok subject to pending, then 'all finals for goldberg read ok'. Reconstructions and pieces from drawings marked by colour."
-   ]
+    "Published 27 Dec 2026 (Version 1, 10.5281/zenodo.25677906; concept 10.5281/zenodo.25677905; folder papers/2026-12-23-goldberg-revisited-part6). DICTO 27 Dec: read ok subject to pending, then 'all finals for goldberg read ok'. Reconstructions and pieces from drawings marked by colour.",
+    "Version 2, 28 Dec 2026 (10.5281/zenodo.25718916): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part VI: The Decahedra (10-I to 10-XXVI). Fifteen Shapes Rebuilt Exactly, Fourteen as Parts of Solids That Fill Space; Where the Text and the Table Disagree"
+   ],
+   "doi_v2": "25718916"
   },
   "142": {
-   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. The Tetrahedra (including Hill). Goldberg's Three Families Are Hill's Three Types of 1895; Every Member and All Five Tetrahedra of His Table I Fill Space, Machine-Checked; Four Printed Values Corrected",
+   "title": "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. The Tetrahedra (including Hill)",
    "doi": "25602215",
    "doi_v1": "25602216",
    "date": "2026-12-24",
-   "version": 1,
+   "version": 2,
    "notes": [
     "Published 24 Dec 2026 (Version 1, 10.5281/zenodo.25602216; concept 10.5281/zenodo.25602215; folder papers/2026-12-23-goldberg-revisited-tetrahedra). DICTO: no Part number (outside the series, placed at either end); catalogue number #142 given 28 Dec, when the missing site card was found. Lean entry goldberg-revisited-tetrahedra-lean, submitted to Palomar 25 Dec (67f4bbc).",
-    "DICTO 28 Dec: series title 'Knowns and Unknowns' to match Parts I-VI (site card and here now; the published Version 1 keeps 'Goldberg Revisited (including Hill); the Tetrahedra' until the next version, whose PDF, Zenodo title and Palomar entry carry the new one)."
-   ]
+    "DICTO 28 Dec: series title 'Knowns and Unknowns' to match Parts I-VI (site card and here now; the published Version 1 keeps 'Goldberg Revisited (including Hill); the Tetrahedra' until the next version, whose PDF, Zenodo title and Palomar entry carry the new one).",
+    "Version 2, 28 Dec 2026 (10.5281/zenodo.25718938): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: Goldberg's Space-Fillers Revisited: Knowns and Unknowns. The Tetrahedra (including Hill). Goldberg's Three Families Are Hill's Three Types of 1895; Every Member and All Five Tetrahedra of His Table I Fill Space, Machine-Checked; Four Printed Values Corrected"
+   ],
+   "doi_v2": "25718938"
   },
   "143": {
-   "title": "The Five-Tetrapak Solid. A Convex Complex of Five Tetrapaks with No Face-to-Face Tiling, Machine-Checked; No Convex Complex of Four or Fewer Is a Counterexample to the Akiyama–Seong Conjecture",
+   "title": "The Five-Tetrapak Solid: A Convex Complex of Five Tetrapaks with No Face-to-Face Tiling",
    "doi": "25641965",
    "doi_v1": "25641966",
    "date": "2026-12-26",
-   "version": 1,
+   "version": 2,
    "notes": [
-    "Published 26 Dec 2026 (Version 1, 10.5281/zenodo.25641966; concept 10.5281/zenodo.25641965; folder papers/2026-12-25-tetrapak-five). Catalogue number #143 given 28 Dec, when DICTO found the missing site card. Lean entry tetrapak-five-lean, submitted to Palomar 26 Dec (99e18a7); review pending (Palomar-wide stall since 25 Dec 20:15 UTC)."
-   ]
+    "Published 26 Dec 2026 (Version 1, 10.5281/zenodo.25641966; concept 10.5281/zenodo.25641965; folder papers/2026-12-25-tetrapak-five). Catalogue number #143 given 28 Dec, when DICTO found the missing site card. Lean entry tetrapak-five-lean, submitted to Palomar 26 Dec (99e18a7); review pending (Palomar-wide stall since 25 Dec 20:15 UTC).",
+    "Version 2, 28 Dec 2026 (10.5281/zenodo.25719526): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: The Five-Tetrapak Solid. A Convex Complex of Five Tetrapaks with No Face-to-Face Tiling, Machine-Checked; No Convex Complex of Four or Fewer Is a Counterexample to the Akiyama–Seong Conjecture"
+   ],
+   "doi_v2": "25719526"
   },
   "138": {
    "title": "The Hägg Sum: A Counting Rule for the Coordination Sequences of the Atoms and Their Cells in Every Stacking of Diamond",
@@ -14576,6 +14600,102 @@
    "doi": "10.5281/zenodo.25677906",
    "concept": "10.5281/zenodo.25677905",
    "adds": "15 of 26 symbols rebuilt exactly, 14 fill space in Lean (35 compared theorems, entry 4bf4217, Palomar gate passed); rows of 10-X, 10-XXIV and the 18-hedron impossible, kernel-checked; 11 symbols open"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#126 The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space",
+   "version": 5,
+   "doi": "10.5281/zenodo.25718516",
+   "concept": "10.5281/zenodo.24698637",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#127 One Piece in Every Diamond Stacking",
+   "version": 2,
+   "doi": "10.5281/zenodo.25718586",
+   "concept": "10.5281/zenodo.24816785",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#129 Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part I: The Pentahedra",
+   "version": 2,
+   "doi": "10.5281/zenodo.25718614",
+   "concept": "10.5281/zenodo.24885695",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#134 Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part II: The Hexahedra",
+   "version": 3,
+   "doi": "10.5281/zenodo.25718678",
+   "concept": "10.5281/zenodo.24992920",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#135 Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part III: The Heptahedra",
+   "version": 4,
+   "doi": "10.5281/zenodo.25718750",
+   "concept": "10.5281/zenodo.25150971",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#139 Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part IV: The Octahedra",
+   "version": 2,
+   "doi": "10.5281/zenodo.25718998",
+   "concept": "10.5281/zenodo.25677901",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#140 Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part V: The Enneahedra",
+   "version": 2,
+   "doi": "10.5281/zenodo.25718870",
+   "concept": "10.5281/zenodo.25677903",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#141 Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part VI: The Decahedra",
+   "version": 2,
+   "doi": "10.5281/zenodo.25718916",
+   "concept": "10.5281/zenodo.25677905",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#142 Goldberg's Space-Fillers Revisited: Knowns and Unknowns. The Tetrahedra (including Hill)",
+   "version": 2,
+   "doi": "10.5281/zenodo.25718938",
+   "concept": "10.5281/zenodo.25602215",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#132 Frustruus: The Space Where Two Orders Meet",
+   "version": 3,
+   "doi": "10.5281/zenodo.25719406",
+   "concept": "10.5281/zenodo.24972604",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#136 The DICTO Heptahedra Networks: One Twin Lattice, the Shadow of a Lattice in Six Dimensions",
+   "version": 4,
+   "doi": "10.5281/zenodo.25719444",
+   "concept": "10.5281/zenodo.25179192",
+   "adds": "title only (no other change)"
+  },
+  {
+   "date": "2026-12-28",
+   "paper": "#143 The Five-Tetrapak Solid: A Convex Complex of Five Tetrapaks with No Face-to-Face Tiling",
+   "version": 2,
+   "doi": "10.5281/zenodo.25719526",
+   "concept": "10.5281/zenodo.25641965",
+   "adds": "title only (no other change)"
   }
  ],
  "methods": {
