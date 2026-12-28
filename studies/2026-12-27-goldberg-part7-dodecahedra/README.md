@@ -442,3 +442,21 @@ are expected to be the hard cases.
 | RDhex drawn, 12-VIII fitted | rejected 6 of 6 (15.1-19.7 px) |
 | 12-VIII drawn, RDhex fitted | rejected 6 of 6 (17.0-29.5 px) |
 The corner method is cleared for the one-parameter cells; real refit of 12-VIII (VIII_UP=x) and 12-IV next (script being written).
+
+### Real panels with the corner method: pilots (28 Dec; scripts/p7_realcorner.py)
+Panels cut as in p7_fig6_fit.py; the Fig. 8 panel reduced to 300 dpi (538 x 616 px, any-ink pooling) like the Fig. 6 panels
+(at 600 dpi the corner stage alone ran past the 5-min pilot cap). Score = fitter's chamfer (px) and % of the drawing's ink extent.
+Pilots, 5-min cap each, overlays results/realcorner/pilot-*.png (drawing grey, model red). Pilot settings: KEEP=1; the 12-VIII and
+wrong-model rows also CP_NREF=2, CP_ROUNDS=1 (the full run uses the recovery test's settings: KEEP=4, CP defaults).
+
+| panel : model | pilot settings | score |
+|---|---|---|
+| 12-I : 12-I (positive control; earlier fixed-pose fit 1.92 px) | KEEP=1 | 1.82 px (0.44 %) |
+| 12-IV : RDhex | KEEP=1 | 2.02 px (0.36 %), sweep 0.497 |
+| 12-VIII : 12-VIII, VIII_UP=x | reduced | 5.97 px (1.15 %) |
+| 12-VIII : 12-VIII, default axis | reduced | 5.95 px (1.14 %), same pose and shape as VIII_UP=x |
+| 12-VIII : RDhex (wrong model) | reduced | 10.18 px (1.95 %) |
+| 12-IV : 12-VIII, VIII_UP=x (wrong model) | reduced | 12.47 px (2.24 %) |
+
+Pilot numbers only; full run pending (no verdict). With free orientation the two 12-VIII axis options are the same solid turned, so
+they can differ only through the search.
