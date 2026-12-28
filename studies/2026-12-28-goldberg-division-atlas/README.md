@@ -172,3 +172,8 @@ Read from his own texts across Parts I-VII; each move carries its own guarantee 
 6. Joins of neighbouring cells or pieces across a face when the union is convex.
 What he lacked is a completeness test (type numbers name methods; lists not claimed complete). The Concordance adds it: the atlas
 (move 1 exhaustive), the lineage (moves 2-6 traced to a root), the recheck. Proposed opening for the final connecting paper.
+Prior-art search 3 (28 Dec): Ghang, Martin, Waruhiu, Surface-area-minimizing n-hedral tiles (arXiv 1305.1590, 2013) read: its
+12-faced tiles are Goldberg's 12-VIII (half truncated octahedron, their conjectured minimizer), the rhombic dodecahedron and the
+elongated dodecahedron; no decagonal face. It reports (Sec. 2, citing Wells pp. 234-235) that Engel's 1980 tiles have 17 to 38
+faces, so Engel's catalogue holds no 12-faced tile. Remaining: Grünbaum-Shephard and Wells (pre-1980 lists), later finds
+("more polyhedral tiles have been found subsequently", unnamed there). Candidate status unchanged.
