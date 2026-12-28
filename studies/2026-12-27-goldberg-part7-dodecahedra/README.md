@@ -358,3 +358,38 @@ All-orientation search (sphere strategy, job p7rec_sph, seed 13, p7_recover_v2.p
 No random drawing is recovered, but every miss is 1.7 to 5.8 px against 4 to 23 px for the other two
 strategies: the sphere search reaches the right neighbourhood and its final refinement stops short. So no
 strategy we have recovers an unknown orientation (1 of 31 in all); the verdicts above stay UNDECIDED.
+
+## Corner pose solver (28 Dec): the pose read from the drawing, not from lucky starts (scripts/p7_cornerpose.py)
+
+The 12-IX method made general. (1) Corners: skeleton of the ink, traced between junctions, each stretch simplified to a polyline,
+so every drawn corner (junction or bend) is a point and every drawn edge a link (near corners merged; at a crossing of two views'
+lines the line is followed straight through). On synthetic panels every seen model corner lies within 6 px of a found corner
+(median 1.5 px). (2) A drawn corner with two linked corners, paired with a model corner and two of its edge neighbours, fixes a
+scaled orthographic view in closed form (two answers, the mirror pair), tried as the top, the front and the side view. (3) The
+views' known relation (front = top tilted by e with the same x; side = front turned by psi with the same y) leaves one angle per
+further view: grid search, the offset by voting over corners that share the known coordinate; each drawn corner may be claimed by
+one view only (without this rule the best "pose" laid two views on one drawing). (4) Starts ranked by corners matched, then by the
+fitter's half-size chamfer; least squares on corner distances moves shape and pose together; the best shapes go round again; then
+p7_views.fit (Powell on the full-size chamfer) as before. Recovery threshold unchanged (1.5 px); no parameter added to the model. Corner stage about 7 s per shape on the host.
+
+Recovery test: p7_recover.py strategy `corners` (same trials, controls, SUMMARY/FINAL; DRAWN:FITTED pairs are wrong-model trials
+that must stay at or above 1.5 px). Pilots on the host, 28 Dec (each line one trial; pilots used KEEP=2):
+
+| model | shape parameters | control | random drawings |
+|---|---|---|---|
+| 12-VIII | 1 | 0.00 px | 2 of 2 reached 0.46 and 0.57 px (refinement cut by the 5-min pilot cap before the TRIAL line) |
+| RDhex (12-IV) | 1 | 0.00 px | 3 of 4 (0.53, 0.81, 0.12; one miss 8.5 px in the first version, recovered 0.81 after the least squares step) |
+| 12-V | 5 | 0.00 px (corner solver alone 0.36 px) | 0 of 4 (21-28 px) |
+| 12-VII | 5 | not run | 0 of 4 (9.4-22 px) |
+| wrong model: 12-VIII drawing, RDhex fitted | | | best start 11.9 px, first refinement 17.2 px (pilot cap reached before the TRIAL line) |
+| wrong model: RDhex drawing, 12-VIII fitted | | | best start 12.9 px at half size (pilot cap reached during refinement) |
+
+Reading: with the true shape the corner solver finds the pose of every drawing tried (12-V: 0.67 px at half size, before any
+refinement); for one-parameter models it recovers random drawings that the blind strategies missed (they recovered 1 of 31). For
+the five-parameter models 12-V and 12-VII it does NOT: when the shape starts are far from the drawn shape, no pose hypothesis
+matches more than about half the corners, and neither the corner least squares, three shape rounds, nor 24 extra shape starts
+from a fixed Halton design (best start 14 px) close the gap. Obstacle named: the shape search for five-parameter models. A
+"no match" for 12-V, 12-V-0 or 12-VII therefore stays UNDECIDED. Next step for them: reconstruct the drawn corners in 3D from
+the views (top x = front x, front height = side height, as read by hand for 12-IX) and fit the shape to the 3D corners.
+Also found: the synthetic panels of p7_recover.py (scale W/6, model up to 5.6 units across) overlap and run off the 800 x 900
+panel, unlike Goldberg's separated views; kept as they are so that the strategies stay comparable.

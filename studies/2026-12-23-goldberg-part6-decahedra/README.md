@@ -82,3 +82,25 @@ so every 10-XI slope at that member and the 10-X reading. Not covered in Lean: o
 the face data of the halves (formulas from the exact scripts only), the scaling to the real metric (stated in the docstring: all
 motions act on z by z -> ±z + c, so they stay isometries after z -> h z). Not yet in the root import GoldbergRevisited.lean, the
 statement files or the entry.
+
+## Single-view recovery test (28 Dec; scripts/p6_recover1.py): was p6_drawfit's search reliable?
+
+Four drawings were left "not matched" by p6_drawfit.py (10-XIV, 10-XV, 10-XVII with parents dashed; 10-XX opaque). p6_recover1.py
+draws a p6_final piece ourselves the way p6_drawfit draws it (parallel view, turn, PARENT / VISIBLE edges, 2 px lines, cropped to
+the ink, 200-320 px) at a random direction and turn, then recovers it on the same drawing with (a) p6_drawfit's own search, code
+unchanged, and (b) the corner pose solver of Part VII (scripts/p7_cornerpose.py, single_view_fit: pose from three corner pairs in
+closed form, then Powell on the chamfer). Both answers scored alike (px); recovered = below 1.5 px. Pilots on the host, 28 Dec:
+
+| drawing | control (search / corners) | random views: search | random views: corners |
+|---|---|---|---|
+| 10-XIV + parent | 0.25 / 0.00 px | 1.59, 2.55 px (0 of 2) | 0.02, 0.06 px (2 of 2) |
+| 10-XV + parent | 0.18 / 0.03 px | 0.92 px (1 of 1) | 0.15 px (1 of 1) |
+| 10-XVII + parent | 0.34 / 0.04 px | 1.51 px (0 of 1) | 0.11 px (1 of 1) |
+| 10-XX opaque | 0.17 / 0.09 px | 2.28, 2.19 px (0 of 2) | 0.10, 0.12 px (2 of 2) |
+| wrong model 10-XVII drawn, 10-XIV fitted | | 3.02 px REJECTED | 2.59 px REJECTED |
+| wrong model 10-XIV drawn, 10-XVII fitted | | 6.78 px REJECTED | 6.79 px REJECTED |
+
+Reading: the corner solver recovered every random view (6 of 6, at most 0.15 px) and both wrong models stay above 1.5 px. The
+search lands 0.9-2.6 px from an exact answer (its own score 0.8-1.6 %): its direction grid is too coarse to tell a right solid at a
+slightly wrong view from a wrong solid. So its "not matched" for the four drawings is not reliable evidence; they are UNDECIDED
+until refitted with the corners (the full recovery run first, then the refits).
