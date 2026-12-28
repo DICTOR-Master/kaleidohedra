@@ -224,6 +224,13 @@ let starMat;
   const pts = new THREE.Points(g, starMat); pts.frustumCulled = false; pts.renderOrder = -1e9; scene.add(pts);
 }
 
+// BLOCK SIZE BY VOLUME (DICTO 29 Dec "do by volume"): each building-block heptahedron is scaled to the same volume, that of the
+// tetrahedron's block at its former size (reach 0.85 of the slot), so a long thin piece (the dodecahedron's) no longer looks small
+const volOf = (ki) => { const K = KINDS[ki], P = DATA.solids[K.solid].pieces[K.i]; let v = 0;
+  P.f.forEach((f) => { const Q = f.map((i) => v3(K.V[i]).sub(v3(K.c))); for (let j = 1; j + 1 < Q.length; j++) v += Math.abs(Q[0].dot(new THREE.Vector3().crossVectors(Q[j], Q[j + 1]))) / 6; });
+  return v; };
+const reachOf0 = (ki) => Math.max(...KINDS[ki].V.map((w) => v3(w).sub(v3(KINDS[ki].c)).length()));
+const BLOCK_V = volOf(KIND_OF.T[0][0]) * Math.pow(0.85 / reachOf0(KIND_OF.T[0][0]), 3);
 // ---------- each solid: its pieces and their schedule, its group, its ghost ----------
 const SOL = {}, EVENTS = [];
 ORDER.forEach((k, si) => {
@@ -298,7 +305,7 @@ ORDER.forEach((k, si) => {
   const hAttr = new THREE.InstancedBufferAttribute(new Float32Array([K0]), 1), hGeo = TEMPLATE.clone(); hGeo.setAttribute('kindI', hAttr);
   const hR = Math.max(...KINDS[K0].V.map((w) => v3(w).sub(v3(KINDS[K0].c)).length()));
   const hGlass = new THREE.InstancedMesh(hGeo, glassMaterial(hOwn), 1), hLight = new THREE.InstancedMesh(hGeo, lightMaterial(hOwn), 1);
-  hLight.instanceMatrix = hGlass.instanceMatrix; hGlass.setMatrixAt(0, new THREE.Matrix4().makeScale(0.85 / hR, 0.85 / hR, 0.85 / hR));
+  hLight.instanceMatrix = hGlass.instanceMatrix; const bS = Math.cbrt(BLOCK_V / volOf(K0)); hGlass.setMatrixAt(0, new THREE.Matrix4().makeScale(bS, bS, bS));
   hGlass.frustumCulled = hLight.frustumCulled = false; block.add(hGlass, hLight);
   // the solid's own tilt (a three-quarter view), the same for its ghost, so the outline becomes the core it stands for
   const tilt = new THREE.Quaternion().setFromEuler(new THREE.Euler(0.42, 0.3 + 0.37 * si, 0.12));
