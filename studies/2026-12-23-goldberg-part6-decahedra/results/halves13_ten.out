@@ -1,0 +1,151 @@
+
+== 13-I member a = 1/6, h^2 = 1/20
+ok   cell formula F13 E32 1(10)20-1(20) = Goldberg row F13 E32 1(10)20-1(20)
+   corner centroid ('537/2800', '863/2800', '0')
+   symmetries found: ['identity', 'horizontal mirror z -> -z', 'vertical mirror (u -> -u)', 'half-turn about the axis (w)']
+ok   symmetry group (of the 16 tested) = {identity, both mirrors, half-turn about their common axis}
+ok   centroid lies on the axis x + y = 1/2, z = 0
+ok   control: vertical mirror halves F9 E21 630-(14) = recorded F9 E21 630-(14), congruent (by the mirror), volume 1/4
+ok   control: horizontal mirror halves F9 E21 10512-(14) = recorded F9 E21 10512-(14), congruent, volume 1/4
+   control cut (central plane perpendicular to the axis): F8 E18 2060-(12) vol 1040169/3920000 | F13 E32 1(10)20-1(20) vol 919831/3920000
+ok   control: that cut is NOT a halving by a symmetry of the cell (must fail)
+   critical slopes q/p (7): ['-1', '-41/100', '-7/40', '0', '7/40', '41/100', '1']
+   every plane through the axis: half-turn carries one half onto the other, both volume 1/4: ok (asserted at every test slope)
+     slope           -2 (between  ): F11 E26 10712-1(16)
+     slope           -1 (at corner): F10 E22 541-2(12)
+     slope     -141/200 (between  ): F10 E23 640-1(14)   <-- 10-XI as printed
+     slope      -41/100 (at corner): F10 E22 622-2(12)
+     slope     -117/400 (between  ): F11 E26 12413-1(16)
+     slope        -7/40 (at corner): F10 E22 622-2(12)
+     slope        -7/80 (between  ): F10 E23 721-1(14)
+     slope            0 (at corner): F9 E21 630-(14)
+     slope         7/80 (between  ): F10 E23 721-1(14)
+     slope         7/40 (at corner): F10 E22 622-2(12)
+     slope      117/400 (between  ): F11 E26 12413-1(16)
+     slope       41/100 (at corner): F10 E22 622-2(12)
+     slope      141/200 (between  ): F10 E23 640-1(14)   <-- 10-XI as printed
+     slope            1 (at corner): F10 E22 541-2(12)
+     slope            2 (between  ): F11 E26 10712-1(16)
+
+== 13-I member a = 1/8, h^2 = 1/40
+ok   cell formula F13 E32 1(10)20-1(20) = Goldberg row F13 E32 1(10)20-1(20)
+   corner centroid ('169/900', '281/900', '0')
+   symmetries found: ['identity', 'horizontal mirror z -> -z', 'vertical mirror (u -> -u)', 'half-turn about the axis (w)']
+ok   symmetry group (of the 16 tested) = {identity, both mirrors, half-turn about their common axis}
+ok   centroid lies on the axis x + y = 1/2, z = 0
+ok   control: vertical mirror halves F9 E21 630-(14) = recorded F9 E21 630-(14), congruent (by the mirror), volume 1/4
+ok   control: horizontal mirror halves F9 E21 10512-(14) = recorded F9 E21 10512-(14), congruent, volume 1/4
+   control cut (central plane perpendicular to the axis): F8 E18 2060-(12) vol 180661/607500 | F13 E32 1(10)20-1(20) vol 123089/607500
+ok   control: that cut is NOT a halving by a symmetry of the cell (must fail)
+   critical slopes q/p (7): ['-1', '-23/50', '-3/10', '0', '3/10', '23/50', '1']
+   every plane through the axis: half-turn carries one half onto the other, both volume 1/4: ok (asserted at every test slope)
+     slope           -2 (between  ): F11 E26 10712-1(16)
+     slope           -1 (at corner): F10 E22 541-2(12)
+     slope      -73/100 (between  ): F10 E23 640-1(14)   <-- 10-XI as printed
+     slope       -23/50 (at corner): F10 E22 622-2(12)
+     slope       -19/50 (between  ): F11 E26 12413-1(16)
+     slope        -3/10 (at corner): F10 E22 622-2(12)
+     slope        -3/20 (between  ): F10 E23 721-1(14)
+     slope            0 (at corner): F9 E21 630-(14)
+     slope         3/20 (between  ): F10 E23 721-1(14)
+     slope         3/10 (at corner): F10 E22 622-2(12)
+     slope        19/50 (between  ): F11 E26 12413-1(16)
+     slope        23/50 (at corner): F10 E22 622-2(12)
+     slope       73/100 (between  ): F10 E23 640-1(14)   <-- 10-XI as printed
+     slope            1 (at corner): F10 E22 541-2(12)
+     slope            2 (between  ): F11 E26 10712-1(16)
+
+== 13-I member a = 1/5, h^2 = 1/40
+ok   cell formula F13 E32 1(10)20-1(20) = Goldberg row F13 E32 1(10)20-1(20)
+   corner centroid ('2627/13104', '3925/13104', '0')
+   symmetries found: ['identity', 'horizontal mirror z -> -z', 'vertical mirror (u -> -u)', 'half-turn about the axis (w)']
+ok   symmetry group (of the 16 tested) = {identity, both mirrors, half-turn about their common axis}
+ok   centroid lies on the axis x + y = 1/2, z = 0
+ok   control: vertical mirror halves F9 E21 630-(14) = recorded F9 E21 630-(14), congruent (by the mirror), volume 1/4
+ok   control: horizontal mirror halves F9 E21 10512-(14) = recorded F9 E21 10512-(14), congruent, volume 1/4
+   control cut (central plane perpendicular to the axis): F8 E18 2060-(12) vol 15507181/64393056 | F13 E32 1(10)20-1(20) vol 16689347/64393056
+ok   control: that cut is NOT a halving by a symmetry of the cell (must fail)
+   critical slopes q/p (7): ['-1', '-47/104', '-1/8', '0', '1/8', '47/104', '1']
+   every plane through the axis: half-turn carries one half onto the other, both volume 1/4: ok (asserted at every test slope)
+     slope           -2 (between  ): F11 E26 10712-1(16)
+     slope           -1 (at corner): F10 E22 541-2(12)
+     slope     -151/208 (between  ): F10 E23 640-1(14)   <-- 10-XI as printed
+     slope      -47/104 (at corner): F10 E22 622-2(12)
+     slope       -15/52 (between  ): F11 E26 12413-1(16)
+     slope         -1/8 (at corner): F10 E22 622-2(12)
+     slope        -1/16 (between  ): F10 E23 721-1(14)
+     slope            0 (at corner): F9 E21 630-(14)
+     slope         1/16 (between  ): F10 E23 721-1(14)
+     slope          1/8 (at corner): F10 E22 622-2(12)
+     slope        15/52 (between  ): F11 E26 12413-1(16)
+     slope       47/104 (at corner): F10 E22 622-2(12)
+     slope      151/208 (between  ): F10 E23 640-1(14)   <-- 10-XI as printed
+     slope            1 (at corner): F10 E22 541-2(12)
+     slope            2 (between  ): F11 E26 10712-1(16)
+
+== 13-I-0 member a = 1/8, h^2 = 1/4
+ok   cell formula F13 E30 850-3(16) = Goldberg row F13 E30 850-3(16)
+   corner centroid ('103/570', '91/285', '0')
+   symmetries found: ['identity', 'horizontal mirror z -> -z', 'vertical mirror (u -> -u)', 'half-turn about the axis (w)']
+ok   symmetry group (of the 16 tested) = {identity, both mirrors, half-turn about their common axis}
+ok   centroid lies on the axis x + y = 1/2, z = 0
+ok   control: vertical mirror halves F9 E19 513-2(10) = recorded F9 E19 513-2(10), congruent (by the mirror), volume 1/4
+ok   control: horizontal mirror halves F9 E20 10413-1(12) = recorded F9 E20 10413-1(12), congruent, volume 1/4
+   control cut (central plane perpendicular to the axis): F14 E34 10004072-2(20) vol 411367147/1481544000 | F11 E26 10000604-1(16) vol 329404853/1481544000
+ok   control: that cut is NOT a halving by a symmetry of the cell (must fail)
+   critical slopes q/p (5): ['-1', '-1/10', '0', '1/10', '1']
+   every plane through the axis: half-turn carries one half onto the other, both volume 1/4: ok (asserted at every test slope)
+     slope           -2 (between  ): F11 E25 10532-2(14)
+     slope           -1 (at corner): F10 E21 361-3(10)
+     slope       -11/20 (between  ): F10 E22 460-2(12)
+     slope        -1/10 (at corner): F10 E21 442-3(10)
+     slope        -1/20 (between  ): F11 E25 11423-2(14)
+     slope            0 (at corner): F9 E19 513-2(10)
+     slope         1/20 (between  ): F11 E25 11423-2(14)
+     slope         1/10 (at corner): F10 E21 442-3(10)
+     slope        11/20 (between  ): F10 E22 460-2(12)
+     slope            1 (at corner): F10 E21 361-3(10)
+     slope            2 (between  ): F11 E25 10532-2(14)
+
+== 13-I-0 member a = 1/5, h^2 = 1/10
+ok   cell formula F13 E30 850-3(16) = Goldberg row F13 E30 850-3(16)
+   corner centroid ('319/1482', '211/741', '0')
+   symmetries found: ['identity', 'horizontal mirror z -> -z', 'vertical mirror (u -> -u)', 'half-turn about the axis (w)']
+ok   symmetry group (of the 16 tested) = {identity, both mirrors, half-turn about their common axis}
+ok   centroid lies on the axis x + y = 1/2, z = 0
+ok   control: vertical mirror halves F9 E19 513-2(10) = recorded F9 E19 513-2(10), congruent (by the mirror), volume 1/4
+ok   control: horizontal mirror halves F9 E20 10413-1(12) = recorded F9 E20 10413-1(12), congruent, volume 1/4
+   control cut (central plane perpendicular to the axis): F10 E22 100414-2(12) vol 1870780352/7041963825 | F13 E32 100840-1(20) vol 3300403121/14083927650
+ok   control: that cut is NOT a halving by a symmetry of the cell (must fail)
+   critical slopes q/p (5): ['-1', '-4/13', '0', '4/13', '1']
+   every plane through the axis: half-turn carries one half onto the other, both volume 1/4: ok (asserted at every test slope)
+     slope           -2 (between  ): F11 E25 10532-2(14)
+     slope           -1 (at corner): F10 E21 361-3(10)
+     slope       -17/26 (between  ): F10 E22 460-2(12)
+     slope        -4/13 (at corner): F10 E21 442-3(10)
+     slope        -2/13 (between  ): F11 E25 11423-2(14)
+     slope            0 (at corner): F9 E19 513-2(10)
+     slope         2/13 (between  ): F11 E25 11423-2(14)
+     slope         4/13 (at corner): F10 E21 442-3(10)
+     slope        17/26 (between  ): F10 E22 460-2(12)
+     slope            1 (at corner): F10 E21 361-3(10)
+     slope            2 (between  ): F11 E25 10532-2(14)
+
+Distinct half types over all members:
+  F10 E21 361-3(10): 4 test slopes, e.g. ('13-I-0', '1/8', '1/4', '-1', 'at corner')
+  F10 E21 442-3(10): 4 test slopes, e.g. ('13-I-0', '1/8', '1/4', '-1/10', 'at corner')
+  F10 E22 460-2(12): 4 test slopes, e.g. ('13-I-0', '1/8', '1/4', '-11/20', 'between')
+  F10 E22 541-2(12): 6 test slopes, e.g. ('13-I', '1/6', '1/20', '-1', 'at corner')
+  F10 E22 622-2(12): 12 test slopes, e.g. ('13-I', '1/6', '1/20', '-41/100', 'at corner')
+  F10 E23 640-1(14): 6 test slopes, e.g. ('13-I', '1/6', '1/20', '-141/200', 'between')   <-- 10-XI as printed
+  F10 E23 721-1(14): 6 test slopes, e.g. ('13-I', '1/6', '1/20', '-7/80', 'between')
+  F11 E25 10532-2(14): 4 test slopes, e.g. ('13-I-0', '1/8', '1/4', '-2', 'between')
+  F11 E25 11423-2(14): 4 test slopes, e.g. ('13-I-0', '1/8', '1/4', '-1/20', 'between')
+  F11 E26 10712-1(16): 6 test slopes, e.g. ('13-I', '1/6', '1/20', '-2', 'between')
+  F11 E26 12413-1(16): 6 test slopes, e.g. ('13-I', '1/6', '1/20', '-117/400', 'between')
+  F9 E19 513-2(10): 2 test slopes, e.g. ('13-I-0', '1/8', '1/4', '0', 'at corner')
+  F9 E21 630-(14): 3 test slopes, e.g. ('13-I', '1/6', '1/20', '0', 'at corner')
+
+10-XI row F10 E23 640-1(14) found: True
+10-X row as printed found: False
+FINAL ok (controls and symmetry checks)

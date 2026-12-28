@@ -27,3 +27,58 @@ Round 3 (23 Dec):
 |---|---|
 | scripts/cluster_search2.py | tilings of 74-74: none by translates (four triangular faces); no 74-74 among edge-connected 4-tile sets of the pinwheel tiling T1; T2 (point reflection) is not a tiling |
 | lean/P6Cut.lean, lean/gen_cuts6.py, lean/FilledByDef.lean | hull_cut lemma; PCerts (#134 v3 HexaFill) of 7 parents and 16 cut pieces; face data of 13 cut pieces and 12-VI-0 (all equal to Goldberg's printed rows) |
+
+## 28 Dec 2026: 10-X and 10-XI from the rebuilt 13-I
+
+Parent: 13-I and 13-I-0 as rebuilt exactly in Part V on 25 Dec (Part V study, thirteen-I/README.md; attempt13b.py, check13b.py).
+Goldberg 1982, p. 40: "If a space-filler has an axis of symmetry, then a plane cut containing this axis will divide the polyhedron
+into two congruent parts. Sometimes this can be done in several ways ... Examples ... 10-X, 10-XI"; table p. 43: both "1/2 of 13-I".
+His two drawings show the whole 13-I seen along an axis, the kept half solid, the other half dashed, the cut as a line through the centre.
+
+| script | purpose and outcome |
+|---|---|
+| scripts/halves13_ten.py | (results/halves13_ten.out, FINAL ok) at 13-I a = 1/6, h^2 = 1/20; a = 1/8, h^2 = 1/40; a = 1/5, h^2 = 1/40 and 13-I-0 a = 1/8, h^2 = 1/4; a = 1/5, h^2 = 1/10: the cell's symmetries among the 16 signed permutations of (x+y, x-y, z) about the centroid are exactly the two mirrors and the half-turn about their common axis (x + y = 1/2, z = 0); no inversion, so only planes through that axis (and the two mirrors) halve the cell by a symmetry. Every plane x + y + s z = 1/2 (z in units of h): halves computed at every critical slope (a corner on the plane) and between each two, so the list of types is complete; at every test slope the half-turn carries one half exactly onto the other, volume 1/4 each. Controls: the mirrors give Part V's recorded 9-XVI 630-(14), 9-XV 10512-(14) (13-I) and 9-XIV 513-2(10), 9-XIII 10413-1(12) (13-I-0); the central plane perpendicular to the axis is not a halving (must fail; fails). |
+| scripts/halves13_ten.py grid a | (results/halves13_grid.out) 13 members with the 13-I row (a = 1/10, 1/7, 1/6, 1/5, 2/9; h^2 = 1/100, 1/20, 1/10): the same sequence of types at every member |
+| scripts/draw13_ten.py | renders along the axis (results/draw13_ten-15-*.png): 13-I halves at s = -1, -73/100, -3/2 (a = 1/6, h^2 = 1/20 and 1/10) and 13-I-0 (a = 1/8, h^2 = 1/4) |
+| scripts/drawratio13_ten.py | (results/drawratio13_ten.out, FINAL ok) the drawn cut located on the solid by an invariant of parallel projection |
+| lean/P6C13Cut.lean, P6C13a.lean, P6C13b.lean, P5TetRow.lean | Lean (copies of the modules in the host folder ~/lean/gp6-tenX, see below) |
+
+**The halves of 13-I through its 2-fold axis** (s >= 0; s < 0 gives the mirror images; c = the critical slope of the plane
+through the corners at height h next to the rhomb, 41/100 at a = 1/6, h^2 = 1/20):
+s = 0 vertical mirror 9-XVI 630-(14) E21; 0 < s < 7/40: 721-1(14) E23; 7/40 and c: 622-2(12) E22; between: 12413-1(16) E26 (11 faces);
+**c < s < 1: 640-1(14) E23**; **s = 1 (plane through two opposite rhomb corners): 541-2(12) E22**; s > 1: 10712-1(16) E26 (11 faces);
+s = infinity, horizontal mirror: 9-XV 10512-(14). 13-I-0: 361-3(10) E21 (s = 1), 442-3(10) E21, 460-2(12) E22 (ten faces),
+11423-2(14), 10532-2(14) (eleven).
+
+**10-XI: found.** Goldberg's row 640-1(14), 23 edges, is the half of 13-I by every plane through the 2-fold axis strictly between
+the plane through two opposite rhomb corners (s = 1) and the next critical plane (s = c); at every member tested. Drawing: in his
+10-XI drawing the cut meets the outline edge from the rhomb corner C to the next outline corner N at P with CP/CN = 0.40
+(300 dpi page: C (2192, 27), P (2227, 63), N (2279, 117); P on the line CN to 0.1 px). Parallel projection keeps that ratio
+whatever the view and the height h; on the solid, C-N is an edge and t = 0.40 gives s = -116/175 at a = 1/6, h^2 = 1/20
+(-0.61 to -0.71 over nine members), inside the 640-1(14) interval. The renders agree line for line in structure (the vertical
+line from the rhomb corner to the centre, the horizontal line from the side to the centre, the whole top rhomb kept). A chamfer
+fit with a free affine map did not tell the slopes apart (1.2 to 1.6 % for every slope) and was dropped; the ratio test replaces it.
+
+**10-X: a stated reading, not a claim.** The printed row 541-3(10), 21 edges, is not a polyhedron (Section 5.1). His 10-X
+drawing shows the same 13-I with the cut ending exactly at the rhomb corner C (t = 0): the plane through two opposite rhomb
+corners, s = -1 (equivalently +1), at every member. That half is **541-2(12), 22 edges**: his face formula 541 exactly, with
+22 edges, the number his face formula counts, and 14 corners (two of degree four); the printed edge count 21 and vertex formula
+3(10) agree with each other (13 corners) but not with his face formula. Our reading: 10-X is this half, and the edge count and vertex formula are
+misprinted. The repairs listed in Section 5.1 (face formulas 361, 442, 523 with 3(10), 21 edges) do not occur among the halves of
+13-I; 361-3(10) and 442-3(10) are halves of 13-I-0 through its axis, but 13-I-0 seen along the axis has a different outline from
+his drawing (render draw13_ten-15-1-8-1-4.png: a large quadrilateral on top instead of the small rhomb), and his table says 13-I.
+
+**Lean (host folder ~/lean/gp6-tenX, a copy of the Part VI repo at 4bf4217 = GitHub; not committed, not pushed).**
+Each file compiled with `lake env lean -o ... -i ...` in that folder, in order, exit 0: P5TetRow (8 s), P6C13Cut (50 s; one
+unused-tactic warning), P6C13a (2 min 13 s), P6C13b (1 min 57 s). `#print axioms`: propext, Classical.choice, Quot.sound only.
+* `P5TetRow`: unchanged copy of Part V's module (the split checks of a certificate); only a lane import dropped.
+* `P6C13Cut`: `goldberg13I` (Part V's corners, a = 1/6, h^2 = 1/20), the half-turn `p6c13Ht`, `p6c13Half s`,
+  `p6c13_halfAxis_of : FillsSpace goldberg13I → ∀ s, FillsSpace (p6c13Half s)` (fillsSpace_half), `goldberg10XI := p6c13Half (-73/100)`,
+  `goldberg10XRead := p6c13Half (-1)`.
+* `P6C13a`, `P6C13b`: Part V's certificate `p5c13Cert` and its split check, unchanged, giving `goldberg13I_fillsSpace`; then
+  `p6c13_halfAxis : ∀ s : ℝ, FillsSpace (p6c13Half s)`, `goldberg10XI_fillsSpace`, `goldberg10XRead_fillsSpace`.
+Members covered: the one member a = 1/6, h^2 = 1/20 (where the Part V certificate fixes the cell), every plane through the axis,
+so every 10-XI slope at that member and the 10-X reading. Not covered in Lean: other members (they need their own certificates),
+the face data of the halves (formulas from the exact scripts only), the scaling to the real metric (stated in the docstring: all
+motions act on z by z -> ±z + c, so they stay isometries after z -> h z). Not yet in the root import GoldbergRevisited.lean, the
+statement files or the entry.

@@ -426,3 +426,11 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   On 12-VIII it fits worse (20.31 px vs 18.50 px from above). Real cause of the misfit: OURS, the pose set: the fixed-pose fitter
   only stood the cell's z-axis upright, and the cut plane of the model contained z, so the drawn full-octagon top view was out of
   reach. Goldberg's axis confirmed from his face row: only the 4-fold axis gives 1,0,4,1,5,1 (p7_viii_axes.py). Refit running.
+- 28 Dec, Part VI 10-X / 10-XI: GAP IN OUR TEXT, RESOLVED. Section 5.1 listed only face-formula repairs of the impossible 10-X row
+  (361, 442, 523 with 3(10), 21 edges) and Table 1 / Section 6 left 10-X, 10-XI open (13-I not then rebuilt). From the exact 13-I
+  (Part V, 25 Dec): every half by a plane through its 2-fold axis computed (halves13_ten.py, controls 9-XIII..9-XVI ok, a non-symmetric
+  cut fails). 10-XI = 640-1(14), 23 edges, planes strictly between the rhomb-corner plane and the next critical plane; his drawing's cut
+  meets the edge at CP/CN = 0.40, inside that interval (drawratio13_ten.py). 10-X: his cut ends at the rhomb corner; that half is
+  541-2(12), 22 edges: the face formula is his, the edge count and vertex formula are the misprint (our reading). None of 361/442/523
+  occurs among 13-I halves (361-3(10), 442-3(10) are 13-I-0 halves, outline unlike his drawing). Lean: ~/lean/gp6-tenX P6C13b
+  (all planes through the axis at a = 1/6, h^2 = 1/20). Paper text to change in the next Part VI version.
