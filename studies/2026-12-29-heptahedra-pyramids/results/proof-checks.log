@@ -1,0 +1,16 @@
+Lemma 1 (single solid) ok
+1 tri (1, 10, 13) sq (2, 14, 20) oct (2, 14, 20) | three-fold fixed: oct corners 2 tri(2n+1) solids 2
+2 tri (5, 32, 38) sq (10, 49, 66) oct (12, 55, 73) | three-fold fixed: oct corners 1 tri(2n+1) solids 4
+3 tri (14, 71, 80) sq (28, 114, 147) oct (38, 140, 176) | three-fold fixed: oct corners 2 tri(2n+1) solids 5
+4 tri (30, 131, 143) sq (60, 217, 271) oct (88, 285, 345) | three-fold fixed: oct corners 3 tri(2n+1) solids 6
+5 tri (55, 216, 231) sq (110, 366, 446) oct (170, 506, 596) | three-fold fixed: oct corners 2 tri(2n+1) solids 8
+6 tri (91, 330, 348) sq (182, 569, 680) oct (292, 819, 945) | three-fold fixed: oct corners 3 tri(2n+1) solids 9
+7 tri (140, 477, 498) sq (280, 834, 981) oct (462, 1240, 1408) | three-fold fixed: oct corners 4 tri(2n+1) solids 10
+8 tri (204, 661, 685) sq (408, 1169, 1357) oct (688, 1785, 2001) | three-fold fixed: oct corners 3 tri(2n+1) solids 12
+9 tri (285, 886, 913) sq (570, 1582, 1816) oct (978, 2470, 2740) | three-fold fixed: oct corners 4 tri(2n+1) solids 13
+10 tri (385, 1156, 1186) sq (770, 2081, 2366) oct (1340, 3311, 3641) | three-fold fixed: oct corners 5 tri(2n+1) solids 14
+11 tri (506, 1475, 1508) sq (1012, 2674, 3015) oct (1782, 4324, 4720) | three-fold fixed: oct corners 4 tri(2n+1) solids 16
+12 tri (650, 1847, 1883) sq (1300, 3369, 3771) oct (2312, 5525, 5993) | three-fold fixed: oct corners 5 tri(2n+1) solids 17
+13 tri (819, 2276, 2315) sq (1638, 4174, 4642) oct (2938, 6930, 7476) | three-fold fixed: oct corners 6 tri(2n+1) solids 18
+14 tri (1015, 2766, 2808) sq (2030, 5097, 5636) oct (3668, 8555, 9185) | three-fold fixed: oct corners 5 tri(2n+1) solids 20
+FINAL ok

@@ -1,0 +1,23 @@
+TriPyramid: ok
+'HeptaPyr.solids_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaPyr.corners_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaPyr.sites_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquarePyramid: ok
+'HeptaSq.solids_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaSq.corners_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaSq.sites_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Octahedron: ok
+'HeptaOct.solids_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaOct.corners_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaOct.corners_eq_pyramidal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptaOct.sites_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+terms tri: [(10, 13), (32, 38), (71, 80), (131, 143)]
+terms sq:  [(14, 20), (49, 66), (114, 147), (217, 271)]
+terms oct: [(14, 20), (55, 73), (140, 176), (285, 345)]
+control TriPyramid 's/27 \* (m + 1) ^ 2 + 23 \* (m + 1) + 6/27 * (m + 1) ^ 2 + 24 * (m + 1) + 6/': rejected, as expected
+control TriPyramid 's/27 \* (m + 1) ^ 2 + 41 \* (m + 1) + 6/27 * (m + 1) ^ 2 + 41 * (m + 1) + 7/': rejected, as expected
+control SquarePyramid 's/21 \* (m + 1) ^ 2 + 14 \* (m + 1) + 3/21 * (m + 1) ^ 2 + 15 * (m + 1) + 3/': rejected, as expected
+control SquarePyramid 's/57 \* (m + 1) ^ 2 + 49 \* (m + 1) + 6/58 * (m + 1) ^ 2 + 49 * (m + 1) + 6/': rejected, as expected
+control Octahedron 's/(m + 2) \* (2 \* (m + 1) + 1) \* (4 \* (m + 1) + 3)/(m + 2) * (2 * (m + 1) + 1) * (4 * (m + 1) + 4)/': rejected, as expected
+control Octahedron 's/8 \* (m + 1) ^ 2 + 19 \* (m + 1) + 3)/8 * (m + 1) ^ 2 + 18 * (m + 1) + 3)/': rejected, as expected
+FINAL ok
