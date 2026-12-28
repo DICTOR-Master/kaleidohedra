@@ -193,3 +193,6 @@ the apex must be the circumcentre. His top view measured by hand: parallel sides
 g = 0.642, c + g = 2.03 (the tiling condition, to drawing accuracy), circumcentre 46 px below the long side; he draws the apex at
 about 32 px. So the drawing's apex is about 14 px off the only tiling position in his arrangement: outline exact, one inner point
 not (drawing accuracy, like 12-IX's front heights). Not a different member. 12-V-0, 12-VII running.
+12-VII (job p7fig7_12VII): 3.08 px (control 6.60), MATCH by the rule but PARTIAL by eye (figures/p7-fig7-12VII-fit.png): top and
+front on the lines (parallelogram u = (1, 0), v = (0.305, 0.491), half-height 0.187, rises 0.366 and 0.262); the side view is not
+(red sits partly left of his, extra lines): his side view may look along another axis than the model's. Recorded as partial.
