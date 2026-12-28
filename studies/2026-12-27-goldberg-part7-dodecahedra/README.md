@@ -209,3 +209,7 @@ Sphere scan (DICTO 28 Dec "cylinders or spheres to rotate"; p7_fig6_fit.py optio
 tilts x 2 side turns, 12 best refined). Method control 12-II: found with no pose hint at 1.82 px (control 7.81; fit 1 1.90): the scan
 finds a true match. 12-VII: 5.95 px (control 10.41), worse than the fixed-pose 3.08 (the scan holds the front-view turn at 0); the
 partial 3.08 stands. 12-IV running.
+12-IV sphere scan: 5.59 px (control 9.73), no match: top view on the lines (Y-hexagon, RD down a 3-fold axis, stretch 1.27); front
+and side not: his front draws straight vertical edges and a straight band where an RD stretched along the 3-fold axis shows a zigzag
+middle zone. Either his front view is turned (the scan holds phi = 0; fixed-pose fit 6 frees it, running) or the drawn 12-IV is
+not that member. Open.
