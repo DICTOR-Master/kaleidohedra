@@ -253,3 +253,4 @@ wrote through one link; scores stand, pictures lost (rerender when a candidate i
 12-IV verdict now: none of RD (true), its 3-fold stretch or compression, the 3-fold and 4-fold sweeps or the twisted RD fits all three
 views; the top view (three rhombi about a 3-fold axis) fits the true RD; the front view does not. Open: a drawing inaccuracy in the
 front/side views, or a member we have not built. No further freedom added (margin rule).
+Fig. 8 fit 1 (job p7fig8): 18.48 px (control 22.97): front and side views on the lines, top view mirror-reversed (figures/p7-fig8-12VIII-fit1-mirror.png). Cause: the half of the truncated octahedron at a general angle is chiral and the fit allowed one sign of the angle only. Refit with both mirror forms running (p7fig8b).
