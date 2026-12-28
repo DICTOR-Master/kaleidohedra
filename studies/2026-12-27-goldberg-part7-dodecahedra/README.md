@@ -244,3 +244,4 @@ axis), his row exactly; RDsweep4 = Fedorov's elongated dodecahedron (4 hexagons,
 overlays do not overwrite): p7rdtrue, p7rdhex, p7rdsw4, and p7trd_12IV (twisted RD = hcp Voronoi cell, built exactly; DICTO's
 "rotated or twisted" question). Fit 7 stopped (squashed model).
 Camera fit 12-V-0 (job p7cam_12V0; oblique shear per view + perspective, 7 extra terms): 3.60 px against 3.64 px orthographic at the same poses (gain 0.04 px). No gain: the drawing is a plain orthographic projection, and the camera does not explain the apex offset (margin rule: not adopted).
+12-IV twisted RD (job p7trd_12IV, hcp Voronoi cell exact, stretch 1.38): 5.15 px (control 9.73), no match: front and side come near, but the fitted top view runs far below the drawn hexagon (overlay ov_trd_12-IV.png). Waiting: true RD, RDhex (DICTO's perfect hexagon version), true elongated dodecahedron.
