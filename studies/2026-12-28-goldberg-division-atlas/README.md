@@ -177,3 +177,154 @@ Prior-art search 3 (28 Dec): Ghang, Martin, Waruhiu, Surface-area-minimizing n-h
 elongated dodecahedron; no decagonal face. It reports (Sec. 2, citing Wells pp. 234-235) that Engel's 1980 tiles have 17 to 38
 faces, so Engel's catalogue holds no 12-faced tile. Remaining: Grünbaum-Shephard and Wells (pre-1980 lists), later finds
 ("more polyhedral tiles have been found subsequently", unnamed there). Candidate status unchanged.
+
+## Division completeness (Fable, 29 Dec)
+Fable area 1. Purpose: replace the atlas search for the two richest parents (truncated octahedron 14-I; 16-I) by a complete,
+proved list, and settle 8-XXXVI. Scripts scripts/dc_*.py, outputs results/division-completeness/. Result in one line: the
+atlas list is NOT complete (it holds 35 of 163 pairs for the truncated octahedron and 13 of 73 for 16-I); the complete list is
+given here, every printed row with a formula is found in it except 8-XXXVI, whose formula 2024-28 occurs at no fraction.
+
+**The definition (runner).** fractions9.py (the engine atlas.py runs): "Each candidate division is by planes (or half-planes)
+through the centre, so the parts are the sign regions ... A division counts only if every part is carried onto the first by an
+exact symmetry of the parent (signed permutation matrices about the corner centroid, or the named rotation)." The README phrase
+is "divisions by the parent's own symmetries". Two exact readings, used below:
+- STRICT: the parent P is cut into k convex parts with disjoint interiors, and a subgroup K of the symmetry group G of P permutes
+  the parts transitively. (G = Oh, order 48, for the truncated octahedron; G = Td, order 24, for 16-I.)
+- RUNNER (weaker): k convex parts, each the image of the first under some element of G (the images need not form a group orbit).
+The runner additionally assumes central planes; that is proved here, not assumed (Lemma 1). The two readings differ as divisions
+(example: the four quarter-wedges about a 4-bar axis, each halved through its 2-fold axis with the choices (+,+,-,+): every
+eighth is an image of the first, no subgroup permutes them). The theorem is proved for STRICT at every k and for RUNNER at
+k = 2, 3, 4 (which covers every printed row of these parents except the twelfths 8-XXXII, 6-XIII, 6-XIV, 7-XXXVI, sixths and
+eighths of the truncated octahedron; those rows are FOUND, so only the negative verdict needs the reading, and 8-XXXVI is a
+quarter). Restriction in both: CONVEX parts (every Goldberg piece is convex).
+
+**Theorem.** Let P be the truncated octahedron or 16-I and G its symmetry group. Every STRICT division of P into k >= 2 convex
+parts has as part P ∩ C, where C is, up to G, a cone of one of the classes H, L-A, L-B, L-C, F1, F2, F3, D below; the
+combinatorial types (Goldberg formulas) of all parts are the 163 (fraction, formula) pairs of results/division-completeness/
+dc_formulas_TO.out (k = 2, 3, 4, 6, 8, 12, 16, 24, 48: 14, 4, 43, 56, 14, 19, 1, 11, 1 pairs) and the 73 pairs of
+dc_formulas_P16.out (k = 2, 3, 4, 6, 8, 12, 24: 4, 4, 46, 2, 5, 11, 1 pairs). For k = 2, 3, 4 the same holds under RUNNER.
+
+**Proof outline.**
+- Lemma 1 (cuts are central planes). Every element of G fixes the centre c, and c lies in some part, so (parts being images of
+  one another under G) c lies in every part. A convex part A containing c has, with every point x, the segment cx; two parts
+  with disjoint interiors that both contain c are therefore separated by a plane through c, and A = P ∩ C with C the convex
+  polyhedral cone at c spanned by A. The cones tile space, and a symmetry that carries part to part carries cone to cone. So a
+  STRICT division is the same thing as a tiling of the sphere by convex spherical polygons, permuted transitively by K <= G
+  (a K-isohedral tiling), where hemispheres and lunes count as polygons.
+- Lemma 2 (Euler count). For a K-isohedral tiling with tile stabiliser S, counting vertices (degree d_i >= 3, stabiliser order
+  s_i, one term per K-orbit), edges and tiles in V - E + F = 2 gives  sum_i (d_i/2 - 1)/s_i = 1/|S| - 2/|K|.  Each orbit of
+  vertices with trivial stabiliser contributes at least 1/2, so there is at most ONE vertex orbit that is not pinned to a
+  rotation axis of K, and it is of one of three kinds: F1 a generic point (degree 3, S trivial), F2 a point on a mirror (degree
+  4, S trivial), F3 a point on a mirror (degree 3, S a reflection). All other vertices are rotation-axis points of K: finitely
+  many positions.
+- Lemma 3 (two-corner tiles). A tiling by congruent lunes either has all lunes at one pair of poles, or is two hemispheres each
+  cut into two lunes with the poles turned (k = 4). No vertices: hemispheres.
+- The classes. H: half-space whose normal n is reversed by a symmetry (Oh: every n, two parameters; Td: n perpendicular to a
+  coordinate axis, one parameter). L-A: k equal wedges about an axis a on which some symmetry acts as a rotation of order k >= 3
+  of the plane a-perp, turned by any angle (Oh: k = 4, and k = 3, 6 about a 3-fold axis; Td: k = 4 about a coordinate axis by
+  the 4-bar operation, k = 3). L-B: wedges whose two walls are each a mirror or hold a 2-fold axis perpendicular to the wedge
+  axis (finitely many; machine list; the one continuous case, perpendicular walls where the 2-fold axis in one wall is the
+  normal of the other, is L-C). L-C: quarter {n.x >= 0, m.x >= 0}, n along a 2-fold rotation axis that a symmetry
+  reverses, m any direction perpendicular to n (the "twisted" quarters, e.g. 8-XXXIII). F1: for the rotation groups with three
+  classes of axes (D2, D3, D4, T, O, and their conjugates in G) the tile is the hexagon (a, s_ab p, b, s_bc p, c, s_ca p) on a
+  Coxeter triangle abc of the group and a free point p of the closed triangle (both mirror-image triangles; they are not
+  equivalent when the group is D3 in Oh or D2 in Td); for the 4-bar group S4 the quarters with tile the triangle (p, s p, s^2 p)
+  about the axis, p any point; for S6 the sixths with tile the kite (N, p, -R^2 p, R p). F2: eighths under C4h and D2d, twelfths
+  under D3d, twenty-fourths under Th, p on a mirror (one parameter). F3: sixths under D3d (kites, two kinds of half-meridian),
+  twelfths under Th (the pyritohedral pentagons), quarters under D2d (inside the S4 family). D: every corner on a rotation axis
+  of K (finite; exhaustive machine search over all subgroups).
+- From cones to formulas. For a family with parameter p the combinatorial type of P ∩ C(p) is determined by the signs of
+  n_j(p).v (wall normals against the vertices v of P) and of det(q_i(p), v, w) (cone edges against the edges vw of P). For the
+  H, L, F2, F3 and tripod families these are linear forms in p, so the types are the cells of an arrangement of lines (great
+  circles); for S4 and S6 they are lines and conics. The script takes one exact sample point in every cell of every dimension
+  (vertices, edge pieces, faces), rational or in one quadratic field, and reads the formula there.
+- RUNNER at k = 2, 3, 4. k = 2: two convex cones tiling space are complementary half-spaces. k = 3: Euler's count leaves only
+  three lunes at common poles, congruent, hence equal wedges; the carrying symmetry fixes the axis and acts on it as a rotation
+  of order 3: class L-A or L-B. k = 4: with V <= 4 vertices of degree >= 3 the tilings by 4 congruent convex tiles are four
+  wedges at common poles, the twisted hemispheres of Lemma 3, or four congruent triangles (a disphenoid fan). Wedges: a
+  symmetry carrying a wedge to its neighbour acts on the plane across the axis as a quarter turn (L-A) or as the reflection in
+  the shared wall (both walls reflective: L-B or L-C). Twisted hemispheres: the symmetry carrying a quarter to the other
+  quarter of its hemisphere is the 2-fold rotation about n (L-C) or a mirror with normal m; in Oh every mirror normal is a
+  2-fold axis (L-C with the roles of n and m exchanged), in Td n is then a coordinate axis (L-C) or a mirror normal (L-B).
+  Disphenoid fan: each side length occurs on two edges that share no triangle, so opposite edges are equal and the four
+  corners form a disphenoid; its own symmetry group H (D2 for scalene tiles, D2d for isosceles, Td for equilateral) permutes
+  the tiles transitively and contains every isometry of one tile, so each carrying symmetry lies in H, and together they
+  generate a subgroup of G that permutes the four tiles: the division is STRICT (class D or F1). In every case the first cone
+  is a cone of the STRICT list.
+
+**Certificate (exact; integers, rationals, one quadratic field per sample; floats only as a prefilter for polygon areas, every
+kept candidate retested exactly).** Run on the compute host from scripts/, each well under 5 minutes, under 200 MB:
+- `python3 dc_classify.py Td dc_discrete_Td.json` (2 s) and `... Oh dc_discrete_Oh.json` (40 s): subgroups (Td: 30 in 11
+  classes; Oh: 98 in 33), class D by exhaustive search (Td: 7 cones; Oh: 12), L-B wedges (Td: 6; Oh: 9), and every family
+  tested at interior, edge and end members by the exact tiling test (one test point in every sector at every vertex of the
+  arrangement of all walls of all images; each must lie in exactly one image). FINAL ok both.
+- `python3 dc_formulas.py P16 dc_discrete_Td.json dc_targets.json ../results/atlas/16-I.out dc_list_P16.json` (12 s) and the
+  same for `TO ... 14-I.out` (18 s): all cells of all families, formulas, exact volume check (every listed part has exactly
+  1/k of the parent's volume: 73 of 73, 163 of 163), comparison with atlas run 1 and with the printed rows. FINAL ok both.
+- `python3 dc_crosscheck.py TO|P16 list.json <Part V fractions9.py>`: every listed part with rational walls rebuilt by the
+  Part IV/V engine (its own vertex enumeration and formula code): 158 of 158 and 68 of 68 agree in formula and volume; 5 + 5
+  parts with walls in a quadratic field are not rebuilt (the engine is rational only).
+- Control, not part of the proof: `DC_EXTRA=40 python3 dc_random.py Oh dc_list_TO.json` and `DC_EXTRA=60 ... Td
+  dc_list_P16.json`: brute force over all convex polygons with 3 to 5 corners among K.p and the axis points of K, for every
+  subgroup class and 9172 + 2256 sample points p (270 s and 35 s); 8590 + 2668 tilings found, every one with its pair already
+  in the list. The control can fail:
+  with four known pairs removed from the list it reports them (with 40 extra points; with the 8 base points alone it does not,
+  so this is a sampling control only).
+- History of one fault, caught by the certificate: the first family list took the Coxeter triangles in one orientation only;
+  the comparison with atlas run 1 showed 4 atlas sixths missing (110233-1(14), 111205-1(14), 2133-2(10), 2151-1(12)). Both
+  orientations, the full half-meridians of the F2 families and the second F3 D3d family were added; after that all 35 and all
+  13 atlas pairs are in the list.
+
+**Atlas run 1 against the complete list.** All atlas pairs are in the list (35 and 13). Not in the atlas: 128 pairs for the
+truncated octahedron and 60 for 16-I, because atlas.py tries only halves (normals with entries -3..3), two-plane quarters,
+three-plane sixths, halved thirds and thirds on a grid: it has no eighths, twelfths, 16ths, 24ths, 48ths, no four-cone fans
+(class D), no twisted quarters with a general turn, and none of the two-parameter families S4, S6 and the tripods. Divisions of
+16-I that Goldberg prints and the atlas misses: 9-VI (333-38, the four-cone fan on three cube diagonals), 8-XXXIII (224-36,
+twisted quarter), 8-XXXII (143-36, twelfth).
+
+**Printed rows.** Truncated octahedron: 8-XVIII, 8-XIX, 8-XXXI, 8-XXVII, 9-IV, 9-V, 9-XIX, 10-XVIII, 10-XIX, 10-XXII, 10-XXVI,
+12-VIII all found at their fraction; 6-XII, 7-XXI, 7-XXII, 7-XXII-0 have no printed formula in our files (candidates by face
+and edge count are listed in the output). 16-I: 8-XXXII, 8-XXXIII, 8-XXXIV, 9-VI, 9-VIII, 9-XX, 12-IX found at their fraction;
+6-XIII, 6-XIV, 7-XXXVI no printed formula held (the concordance text gives 7-XXXVI as "13 edges, 52-36", which is not a
+possible pair: 13 edges and 7 faces need 8 vertices; the list has 52-26 with 13 edges at 1/12). "Found" means the formula
+(combinatorial type) occurs at that fraction; metric identity with Goldberg's member is the drawing-first check of each paper,
+not claimed here. Further printed symbols whose formula occurs in the lists are marked in the outputs (e.g. 9-IX, 9-X, 8-XV
+at 1/4 of the truncated octahedron; 9-XXI, 9-XXX, 10-VI for 16-I); these are formula coincidences to be checked, not claims.
+
+**8-XXXVI (2024-28; "1/4 of the 16-faced space-filler; 1/2 of the 11-faced space-filler").**
+- Theorem A. No division of 16-I into congruent convex parts permuted by a subgroup of its symmetry group, at any fraction, has
+  a part of type 2024-28. No division of 16-I into 2, 3 or 4 convex parts that are images of one another under symmetries of
+  16-I (the runner's test) has a part of type 2024-28. (The eight-faced quarters are exactly 26-133, 125-44, 224-36, 404-28.)
+- Theorem B (second reading). Every half of 16-I by its symmetries is the half by a plane with normal (0, 1, t), 0 <= t <= 1,
+  up to symmetry; its types are 2036-66 (0 <= t < 1/3), 1127-155 (t = 1/3), 110227-6(10) (1/3 < t < 1), 11207-58 (t = 1).
+  Every isometry of every such half is a symmetry of 16-I fixing the normal (scripts/dc_halves11.py: exact at the special
+  values; on the open intervals the vertices are rational functions of t and the script counts, by Sturm sequences, the values
+  of t at which a combinatorial automorphism not coming from 16-I preserves all distances: none). A halving of such a half by
+  one of its own symmetries g is therefore by a plane through the centre of 16-I (g is a mirror of 16-I, or the 2-fold rotation
+  about the normal), and the part is a quarter of class L-B or L-C, already in the list. So 8-XXXVI is not a half, by its own
+  symmetries, of any 11-faced half of 16-I by its symmetries.
+- Verdict: 8-XXXVI is provably not a part of 16-I by any such cut. If the printed row is right, the piece is cut by a plane
+  that is not a symmetry cut of 16-I or of its half (or the parts are not all congruent by symmetries of the parent), or the
+  printed formula is at fault; that is a drawing question for Part IV, outside this proof.
+
+**Not proved, with the obstacle.**
+1. RUNNER reading for k >= 5 (parts that are images of the first but not one orbit of a subgroup). Obstacle: it needs the
+   classification of ALL tilings of the sphere by k congruent convex tiles, not only the isohedral ones, and that is not known in
+   general (known: triangles, Davies 1967 and Ueno-Agaoka 2002; partial results for quadrangles and pentagons).
+2. Non-convex parts: outside Lemma 1.
+3. The enumeration of the families with a free vertex orbit (which F1, F2, F3 types exist for each subgroup) is a hand
+   derivation from Lemma 2; the machine checks that every family tiles and the brute-force control finds nothing outside the
+   list at the sampled points, but an exhaustive machine enumeration for a symbolic point p is not done. Obstacle: it is a
+   search over K-invariant geodesic graphs with a parameter; it needs a cell decomposition of the position of p first. One
+   orientation fault of exactly this kind was caught above.
+4. Not in Lean. The proof is on paper with an exact computer certificate. A Lean version would need spherical tilings and the
+   Euler count; no such library exists in ours yet.
+
+**Credits.** Isohedral tilings of the sphere and their enumeration by symmetry group: B. Grünbaum and G. C. Shephard, Spherical
+tilings with transitivity properties (in The Geometric Vein, Springer 1981). Counting orbits against the Euler characteristic
+of the quotient: the orbifold method of W. Thurston and J. H. Conway. Fundamental domains of the reflection and rotation groups
+(Möbius, Coxeter triangles): H. S. M. Coxeter, Regular Polytopes. Monohedral triangle tilings of the sphere: H. L. Davies
+(1967); Y. Ueno and Y. Agaoka (2002). The families met here are known isohedral types (trapezohedra, disphenoid, pyritohedral
+pentagons, tetartoid and pentagonal icositetrahedron types of the tripod family); nothing about them is claimed as new. What
+is new here is their intersection with the two Goldberg parents and the resulting complete lists. Engine and formula
+conventions: Parts IV and V (fractions9.py). With Claude (Anthropic).

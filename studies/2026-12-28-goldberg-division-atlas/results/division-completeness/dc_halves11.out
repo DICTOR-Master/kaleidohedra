@@ -1,0 +1,7 @@
+special values of t: ['0', '1/3', '1']
+t = 0: F11 E21 2036-66; combinatorial automorphisms 4, isometries 4, all of them symmetries of 16-I: True
+t = 1/3: F11 E20 1127-155; combinatorial automorphisms 1, isometries 1, all of them symmetries of 16-I: True
+t = 1: F11 E22 11207-58; combinatorial automorphisms 2, isometries 2, all of them symmetries of 16-I: True
+0 < t < 1/3: F11 E21 2036-66; combinatorial automorphisms 4, not induced by 16-I: 3; values of t in the interval where one of these is an isometry: 0
+1/3 < t < 1: F13 E27 110227-6(10); combinatorial automorphisms 1, not induced by 16-I: 0; values of t in the interval where one of these is an isometry: 0
+FINAL ok: every isometry of every such half of 16-I is a symmetry of 16-I

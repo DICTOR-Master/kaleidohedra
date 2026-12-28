@@ -1,0 +1,232 @@
+== parent P16: F16 E30 400(12)-(12)4, group of order 24
+class D (7 cones): 1/4 F7 E15 1303-(10), 1/4 F9 E18 333-38, 1/6 F10 E19 244-56, 1/12 F6 E11 123-16, 1/12 F6 E12 222-8, 1/12 F7 E13 52-26, 1/24 F5 E9 32-6
+reflective wedges (6 cones): 1/3 F10 E19 325-56, 1/3 F9 E19 3105-2(10), 1/4 F8 E14 125-44, 1/4 F8 E16 404-28, 1/6 F7 E14 1123-18, 1/8 F6 E11 123-16
+1/2 H half-space, plane through the 2-fold axis (-1, 0, 0): 16 forms/curves, 9 strata samples, 0 degenerate (boundary) members, 4 formulas [0s]
+      F11 E20 1127-155             e.g. p = (0, 3/4, -1/4)
+      F11 E21 2036-66              e.g. p = (0, 1, 0)
+      F11 E22 11207-58             e.g. p = (0, 1/2, -1/2)
+      F13 E27 110227-6(10)         e.g. p = (0, 5/8, -3/8)
+1/2 H half-space, plane through the 2-fold axis (-1, 0, 0): 16 forms/curves, 9 strata samples, 0 degenerate (boundary) members, 4 formulas [0s]
+      F11 E20 1127-155             e.g. p = (0, -1/4, -3/4)
+      F11 E21 2036-66              e.g. p = (0, 0, -1)
+      F11 E22 11207-58             e.g. p = (0, -1/2, -1/2)
+      F13 E27 110227-6(10)         e.g. p = (0, -3/8, -5/8)
+1/2 H half-space, normal (1, 0, 0) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E21 2036-66              e.g. p = (1, 0, 0)
+1/2 H half-space, normal (1, 0, 0) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E21 2036-66              e.g. p = (1, 0, 0)
+1/2 H half-space, normal (0, 1, 1) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E22 11207-58             e.g. p = (0, 1, 1)
+1/2 H half-space, normal (0, 1, -1) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E22 11207-58             e.g. p = (0, 1, -1)
+1/2 H half-space, normal (1, 1, 0) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E22 11207-58             e.g. p = (1, 1, 0)
+1/2 H half-space, normal (0, 0, 1) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E21 2036-66              e.g. p = (0, 0, 1)
+1/2 H half-space, normal (0, 0, 1) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E21 2036-66              e.g. p = (0, 0, 1)
+1/2 H half-space, normal (1, -1, 0) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E22 11207-58             e.g. p = (1, -1, 0)
+1/2 H half-space, normal (0, 1, 0) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E21 2036-66              e.g. p = (0, 1, 0)
+1/2 H half-space, normal (1, 0, 1) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E22 11207-58             e.g. p = (1, 0, 1)
+1/2 H half-space, normal (0, 1, 0) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E21 2036-66              e.g. p = (0, 1, 0)
+1/2 H half-space, normal (1, 0, -1) reversed by a symmetry: 0 forms/curves, 1 strata samples, 0 degenerate (boundary) members, 1 formulas [0s]
+      F11 E22 11207-58             e.g. p = (1, 0, -1)
+1/4 L-A 4 wedges about (1, 0, 0), any turn: 6 forms/curves, 9 strata samples, 0 degenerate (boundary) members, 4 formulas [0s]
+      F10 E20 424-48               e.g. p = (0, -5/8, -3/8)
+      F8 E13 26-133                e.g. p = (0, -3/4, -1/4)
+      F8 E14 125-44                e.g. p = (0, -1, 0)
+      F8 E16 404-28                e.g. p = (0, -1/2, -1/2)
+1/3 L-A 3 wedges about (1, -1, 1), any turn: 6 forms/curves, 9 strata samples, 0 degenerate (boundary) members, 4 formulas [0s]
+      F10 E18 145-145              e.g. p = (-1, -1, 0)
+      F10 E19 325-56               e.g. p = (-2/3, -5/6, -1/6)
+      F12 E25 3135-5(10)           e.g. p = (1/6, -5/12, -7/12)
+      F9 E19 3105-2(10)            e.g. p = (1/3, -1/3, -2/3)
+1/3 L-A 3 wedges about (1, -1, -1), any turn: 6 forms/curves, 9 strata samples, 0 degenerate (boundary) members, 4 formulas [0s]
+      F10 E18 145-145              e.g. p = (-1, -1, 0)
+      F10 E19 325-56               e.g. p = (1/6, -5/12, 7/12)
+      F12 E25 3135-5(10)           e.g. p = (-2/3, -5/6, 1/6)
+      F9 E19 3105-2(10)            e.g. p = (-1/3, -2/3, 1/3)
+1/4 L-C quarter: half n = (-1, 0, 0) (2-fold axis), halved by any plane through the axis: 24 forms/curves, 13 strata samples, 0 degenerate (boundary) members, 2 formulas [0s]
+      F8 E14 125-44                e.g. p = (0, 1, 0)
+      F8 E15 224-36                e.g. p = (0, 9/10, -1/10)
+1/4 L-C quarter: half n = (-1, 0, 0) (2-fold axis), halved by any plane through the axis: 24 forms/curves, 13 strata samples, 0 degenerate (boundary) members, 5 formulas [0s]
+      F11 E24 1010054-3(12)        e.g. p = (0, -3/8, -5/8)
+      F8 E14 125-44                e.g. p = (0, 0, -1)
+      F9 E17 1125-127              e.g. p = (0, -1/4, -3/4)
+      F9 E18 1224-38               e.g. p = (0, -1/10, -9/10)
+      F9 E19 101034-2(10)          e.g. p = (0, -1/2, -1/2)
+1/4 F1 tripod, rotation group of order 4 (axis orders 2,2,2), triangle (-1, 0, 0) (0, -1, 0) (0, 0, -1): 30 forms/curves, 301 strata samples, 36 degenerate (boundary) members, 12 formulas [1s]
+      F10 E20 11035-129            e.g. p = (-15, -5, -2)
+      F10 E20 20026-48             e.g. p = (-2, -2, -1)
+      F10 E21 11134-3(10)          e.g. p = (-43, -13, -6)
+      F10 E22 1010044-2(12)        e.g. p = (-5, -5, -2)
+      F11 E24 102125-3(12)         e.g. p = (-2, -1, -1)
+      F11 E25 112025-2(14)         e.g. p = (-3, -3, -2)
+      F12 E25 200046-5(10)         e.g. p = (-5, -3, -2)
+      F12 E27 10100064-3(14)       e.g. p = (-22, -8, -3)
+      F13 E30 1102126-3(16)        e.g. p = (-6, -4, -3)
+      F7 E15 1303-(10)             e.g. p = (-1, -1, -1)
+      F9 E16 1026-1026             e.g. p = (-3, -1, -1)
+      F9 E17 1044-46               e.g. p = (-6, -1, -1)
+1/4 F1 tripod, rotation group of order 4 (axis orders 2,2,2), triangle (-1, 0, 0) (0, -1, 0) (0, 0, 1): 30 forms/curves, 301 strata samples, 36 degenerate (boundary) members, 1 formulas [1s]
+      F9 E18 333-38                e.g. p = (-43, -13, 6)
+1/12 F1 tripod, rotation group of order 12 (axis orders 3,3,2), triangle (-1, -1, -1) (-1, -1, 1) (-1, 0, 0): 28 forms/curves, 113 strata samples, 0 degenerate (boundary) members, 11 formulas [1s]
+      F10 E20 2044-129             e.g. p = (-11, -7, 5)
+      F6 E10 24-24                 e.g. p = (-3, -1, 1)
+      F6 E11 123-16                e.g. p = (-6, -1, 1)
+      F6 E12 222-8                 e.g. p = (-1, -1, 1)
+      F7 E13 52-26                 e.g. p = (-1, -1, -1)
+      F7 E14 232-18                e.g. p = (-2, -1, 1)
+      F8 E14 125-44                e.g. p = (-2, -2, 1)
+      F8 E15 143-36                e.g. p = (-6, -1, -1)
+      F9 E15 117-143               e.g. p = (-9, -7, 4)
+      F9 E17 1044-127              e.g. p = (-35, -11, -5)
+      F9 E18 2034-38               e.g. p = (-3, -3, 2)
+1/8 F2 D2d (mirrors x = +-y): eighths (N, p, C2x p), p on the mirror x = y [arc 1]: 26 forms/curves, 12 strata samples, 0 degenerate (boundary) members, 4 formulas [1s]
+      F6 E12 222-8                 e.g. p = (1/2, 1/2, 1/2)
+      F7 E13 214-26                e.g. p = (2/3, 2/3, 1/3)
+      F7 E14 1123-18               e.g. p = (1, 1, 0)
+      F8 E17 2123-1(10)            e.g. p = (7/12, 7/12, 5/12)
+1/8 F2 D2d (mirrors x = +-y): eighths (N, p, C2x p), p on the mirror x = y [arc 2]: 26 forms/curves, 12 strata samples, 0 degenerate (boundary) members, 1 formulas [1s]
+      F7 E14 1123-18               e.g. p = (1, 1, 0)
+1/4 F3 D2d (mirrors x = +-y): quarters (p, C2x p, C2y p), p on the mirror x = y (inside F1 S4): 30 forms/curves, 12 strata samples, 1 degenerate (boundary) members, 7 formulas [1s]
+      F10 E20 20026-48             e.g. p = (2/3, 2/3, 1/3)
+      F10 E22 1010044-2(12)        e.g. p = (7/8, 7/8, 1/8)
+      F11 E24 102125-3(12)         e.g. p = (3/8, 3/8, 5/8)
+      F11 E25 112025-2(14)         e.g. p = (7/12, 7/12, 5/12)
+      F7 E15 1303-(10)             e.g. p = (1/2, 1/2, 1/2)
+      F9 E16 1026-1026             e.g. p = (1/4, 1/4, 3/4)
+      F9 E17 1044-46               e.g. p = (5/24, 5/24, 19/24)
+1/4 F1 S4: quarters, triangles (p, s p, s^2 p), s the rotary reflection of 90 deg about z, p = (x, y, 1): (38, 22, 333) forms/curves, 1672 strata samples, 0 degenerate (boundary) members, 38 formulas [12s]
+      F10 E20 10225-129            e.g. p = (8/25, 6/25, 1)
+      F10 E20 11035-129            e.g. p = (21/5, 7/5, 1)
+      F10 E20 1315-129             e.g. p = ((5/17-1/34*sqrt(304)), (-37/17+2/17*sqrt(304)), 1)
+      F10 E20 20026-48             e.g. p = (2, 2, 1)
+      F10 E21 10324-3(10)          e.g. p = (5/16, 31/128, 1)
+      F10 E21 11134-3(10)          e.g. p = ((13/17+1/34*sqrt(336)), (35/17+2/17*sqrt(336)), 1)
+      F10 E22 1010044-2(12)        e.g. p = (3, 3, 1)
+      F11 E21 1226-66              e.g. p = ((3/17+2/17*sqrt(32)), (5/17+1/34*sqrt(32)), 1)
+      F11 E22 1244-58              e.g. p = ((8/17+1/34*sqrt(52)), (15/17+2/17*sqrt(52)), 1)
+      F11 E23 3044-4(10)           e.g. p = (4/13, 6/13, 1)
+      F11 E23 3125-4(10)           e.g. p = (1/5, 1/15, 1)
+      F11 E24 102125-3(12)         e.g. p = (-2/3, -2/3, 1)
+      F11 E24 3143-3(12)           e.g. p = (-1/5, 1/15, 1)
+      F11 E25 112025-2(14)         e.g. p = (-3/2, -3/2, 1)
+      F12 E25 102036-5(10)         e.g. p = (49/136, 15/34, 1)
+      F12 E25 11235-5(10)          e.g. p = (1, 2, 1)
+      F12 E25 200046-5(10)         e.g. p = (3/2, 5/2, 1)
+      F12 E25 3054-5(10)           e.g. p = (37/85, 63/85, 1)
+      F12 E26 110316-4(12)         e.g. p = (-6/5, -8/5, 1)
+      F12 E26 13035-4(12)          e.g. p = (35/37, 25/37, 1)
+      F12 E26 13116-4(12)          e.g. p = (-430/601, -340/601, 1)
+      F12 E27 10100064-3(14)       e.g. p = (-35/4, -15/4, 1)
+      F12 E27 120054-3(14)         e.g. p = (7/20, 37/160, 1)
+      F12 E27 13134-3(14)          e.g. p = (1155/1184, 197/296, 1)
+      F12 E27 21153-3(14)          e.g. p = (3/13, 1/13, 1)
+      F12 E27 31035-3(14)          e.g. p = ((13/17-1/34*sqrt(336)), (-35/17+2/17*sqrt(336)), 1)
+      F13 E30 1021126-3(16)        e.g. p = (-29/48, -35/48, 1)
+      F13 E30 1102126-3(16)        e.g. p = (-5/4, -7/4, 1)
+      F13 E30 112144-3(16)         e.g. p = (-181/160, -129/80, 1)
+      F13 E30 31144-3(16)          e.g. p = (1085/1184, 203/296, 1)
+      F7 E15 1303-(10)             e.g. p = (1, 1, 1)
+      F9 E15 117-1034              e.g. p = (3, 1, 1)
+      F9 E16 1026-1026             e.g. p = (1/3, 1/3, 1)
+      F9 E16 135-54                e.g. p = (1, (2+1/2*sqrt(20)), 1)
+      F9 E17 1044-46               e.g. p = (1/5, 1/5, 1)
+      F9 E17 153-127               e.g. p = (-1/5, 3/5, 1)
+      F9 E18 1224-38               e.g. p = (5/17, 3/17, 1)
+      F9 E18 333-38                e.g. p = (-1/3, 1/3, 1)
+== COMPLETE LIST for P16: 73 (fraction, formula) pairs
+   1/2   F11 E20 1127-155                                                  [H half-space] p = (0, 3/4, -1/4)
+   1/2   F11 E21 2036-66                                                   [H half-space] p = (0, 1, 0)
+   1/2   F11 E22 11207-58                                                  [H half-space] p = (0, 1/2, -1/2)
+   1/2   F13 E27 110227-6(10)                                              [H half-space] p = (0, 5/8, -3/8)
+   1/3   F10 E18 145-145                                                   [L-A 3 wedges about (1] p = (-1, -1, 0)
+   1/3   F10 E19 325-56                                                    [L-B] walls normal to [(0, 1, -1), (-1, 1, 0)]
+   1/3   F12 E25 3135-5(10)           = 12-IX                              [L-A 3 wedges about (1] p = (1/6, -5/12, -7/12)
+   1/3   F9 E19 3105-2(10)            = 9-VIII                             [L-B] walls normal to [(0, -1, 1), (1, -1, 0)]
+   1/4   F10 E20 10225-129                                                 [F1 S4] p = (8/25, 6/25, 1)
+   1/4   F10 E20 11035-129                                                 [F1 tripod] p = (-15, -5, -2)
+   1/4   F10 E20 1315-129                                                  [F1 S4] p = ((5/17-1/34*sqrt(304)), (-37/17+2/17*sqrt(304)), 1)
+   1/4   F10 E20 20026-48                                                  [F1 tripod] p = (-2, -2, -1)
+   1/4   F10 E20 424-48                                                    [L-A 4 wedges about (1] p = (0, -5/8, -3/8)
+   1/4   F10 E21 10324-3(10)                                               [F1 S4] p = (5/16, 31/128, 1)
+   1/4   F10 E21 11134-3(10)                                               [F1 tripod] p = (-43, -13, -6)
+   1/4   F10 E22 1010044-2(12)                                             [F1 tripod] p = (-5, -5, -2)
+   1/4   F11 E21 1226-66                                                   [F1 S4] p = ((3/17+2/17*sqrt(32)), (5/17+1/34*sqrt(32)), 1)
+   1/4   F11 E22 1244-58                                                   [F1 S4] p = ((8/17+1/34*sqrt(52)), (15/17+2/17*sqrt(52)), 1)
+   1/4   F11 E23 3044-4(10)                                                [F1 S4] p = (4/13, 6/13, 1)
+   1/4   F11 E23 3125-4(10)                                                [F1 S4] p = (1/5, 1/15, 1)
+   1/4   F11 E24 1010054-3(12)                                             [L-C quarter] p = (0, -3/8, -5/8)
+   1/4   F11 E24 102125-3(12)                                              [F1 tripod] p = (-2, -1, -1)
+   1/4   F11 E24 3143-3(12)                                                [F1 S4] p = (-1/5, 1/15, 1)
+   1/4   F11 E25 112025-2(14)                                              [F1 tripod] p = (-3, -3, -2)
+   1/4   F12 E25 102036-5(10)                                              [F1 S4] p = (49/136, 15/34, 1)
+   1/4   F12 E25 11235-5(10)                                               [F1 S4] p = (1, 2, 1)
+   1/4   F12 E25 200046-5(10)                                              [F1 tripod] p = (-5, -3, -2)
+   1/4   F12 E25 3054-5(10)                                                [F1 S4] p = (37/85, 63/85, 1)
+   1/4   F12 E26 110316-4(12)                                              [F1 S4] p = (-6/5, -8/5, 1)
+   1/4   F12 E26 13035-4(12)                                               [F1 S4] p = (35/37, 25/37, 1)
+   1/4   F12 E26 13116-4(12)                                               [F1 S4] p = (-430/601, -340/601, 1)
+   1/4   F12 E27 10100064-3(14)                                            [F1 tripod] p = (-22, -8, -3)
+   1/4   F12 E27 120054-3(14)                                              [F1 S4] p = (7/20, 37/160, 1)
+   1/4   F12 E27 13134-3(14)                                               [F1 S4] p = (1155/1184, 197/296, 1)
+   1/4   F12 E27 21153-3(14)                                               [F1 S4] p = (3/13, 1/13, 1)
+   1/4   F12 E27 31035-3(14)                                               [F1 S4] p = ((13/17-1/34*sqrt(336)), (-35/17+2/17*sqrt(336)), 1)
+   1/4   F13 E30 1021126-3(16)                                             [F1 S4] p = (-29/48, -35/48, 1)
+   1/4   F13 E30 1102126-3(16)                                             [F1 tripod] p = (-6, -4, -3)
+   1/4   F13 E30 112144-3(16)                                              [F1 S4] p = (-181/160, -129/80, 1)
+   1/4   F13 E30 31144-3(16)                                               [F1 S4] p = (1085/1184, 203/296, 1)
+   1/4   F7 E15 1303-(10)                                                  [D] corner rays [(-1, -1, 1), (-1, 1, -1), (1, -1, -1)]
+   1/4   F8 E13 26-133                                                     [L-A 4 wedges about (1] p = (0, -3/4, -1/4)
+   1/4   F8 E14 125-44                = 8-XXI, 8-XXII, 8-XXIII, 8-XXXIV    [L-B] walls normal to [(0, 1, 0), (0, 0, 1)]
+   1/4   F8 E15 224-36                = 8-XXVII-0, 8-XXXIII                [L-C quarter] p = (0, 9/10, -1/10)
+   1/4   F8 E16 404-28                                                     [L-B] walls normal to [(0, 1, -1), (0, 1, 1)]
+   1/4   F9 E15 117-1034                                                   [F1 S4] p = (3, 1, 1)
+   1/4   F9 E16 1026-1026                                                  [F1 tripod] p = (-3, -1, -1)
+   1/4   F9 E16 135-54                = 9-XXI                              [F1 S4] p = (1, (2+1/2*sqrt(20)), 1)
+   1/4   F9 E17 1044-46               = 9-XXX                              [F1 tripod] p = (-6, -1, -1)
+   1/4   F9 E17 1125-127              = 9-XX                               [L-C quarter] p = (0, -1/4, -3/4)
+   1/4   F9 E17 153-127                                                    [F1 S4] p = (-1/5, 3/5, 1)
+   1/4   F9 E18 1224-38                                                    [L-C quarter] p = (0, -1/10, -9/10)
+   1/4   F9 E18 333-38                = 9-VI                               [D] corner rays [(-1, -1, -1), (-1, 1, 1), (1, -1, 1)]
+   1/4   F9 E19 101034-2(10)                                               [L-C quarter] p = (0, -1/2, -1/2)
+   1/6   F10 E19 244-56               = 10-VI                              [D] corner rays [(-1, -1, -1), (-1, -1, 1), (-1, 1, 1), (-1, 1, -1)]
+   1/6   F7 E14 1123-18                                                    [L-B] walls normal to [(0, 1, -1), (1, -1, 0)]
+   1/8   F6 E11 123-16                                                     [L-B] walls normal to [(0, 1, -1), (0, 0, 1)]
+   1/8   F6 E12 222-8                                                      [F2 D2d (mirrors x = +-y)] p = (1/2, 1/2, 1/2)
+   1/8   F7 E13 214-26                                                     [F2 D2d (mirrors x = +-y)] p = (2/3, 2/3, 1/3)
+   1/8   F7 E14 1123-18                                                    [F2 D2d (mirrors x = +-y)] p = (1, 1, 0)
+   1/8   F8 E17 2123-1(10)                                                 [F2 D2d (mirrors x = +-y)] p = (7/12, 7/12, 5/12)
+   1/12  F10 E20 2044-129                                                  [F1 tripod] p = (-11, -7, 5)
+   1/12  F6 E10 24-24                                                      [F1 tripod] p = (-3, -1, 1)
+   1/12  F6 E11 123-16                                                     [D] corner rays [(-1, -1, -1), (-1, 0, 0), (-1, -1, 1), (0, -1, 0)]
+   1/12  F6 E12 222-8                                                      [D] corner rays [(-1, -1, -1), (-1, -1, 1), (-1, 1, -1)]
+   1/12  F7 E13 52-26                                                      [D] corner rays [(-1, -1, -1), (-1, -1, 1), (-1, 1, 1)]
+   1/12  F7 E14 232-18                                                     [F1 tripod] p = (-2, -1, 1)
+   1/12  F8 E14 125-44                = 8-XXI, 8-XXII, 8-XXIII, 8-XXXIV    [F1 tripod] p = (-2, -2, 1)
+   1/12  F8 E15 143-36                = 8-VII-1, 8-VII-2, 8-VII-3, 8-XIII, 8-XXXII [F1 tripod] p = (-6, -1, -1)
+   1/12  F9 E15 117-143                                                    [F1 tripod] p = (-9, -7, 4)
+   1/12  F9 E17 1044-127                                                   [F1 tripod] p = (-35, -11, -5)
+   1/12  F9 E18 2034-38                                                    [F1 tripod] p = (-3, -3, 2)
+   1/24  F5 E9 32-6                                                        [D] corner rays [(-1, -1, -1), (-1, -1, 1), (-1, 0, 0)]
+== atlas run 1: 13 pairs; in the complete list: 13; atlas pairs NOT in the complete list: []
+== in the complete list but not in the atlas run: 60
+== Goldberg rows with this parent (concordance):
+   8-XXXII: 1/12, 143-36: FOUND at its fraction
+   8-XXXIII: 1/4, 224-36: FOUND at its fraction
+   8-XXXIV: 1/4, 125-44: FOUND at its fraction
+   9-VI: 1/4, 333-38: FOUND at its fraction
+   9-VIII: 1/3, 3105-2(10): FOUND at its fraction
+   9-XX: 1/4, 1125-127: FOUND at its fraction
+   6-XIII: 1/12, Ungulated quadrilateral pyramid, 12 edges, 1/12 of 16-faced space-filler: no printed formula held; parts at 1/12 with 6 faces and 12 edges: ['F6 E12 222-8']
+   6-XIV: 1/12, Ungulated quadrilateral pyramid, 12 edges, 1/12 of 16-faced space-filler: no printed formula held; parts at 1/12 with 6 faces and 12 edges: ['F6 E12 222-8']
+   12-IX: 1/3, 3135-5(10): FOUND at its fraction
+   7-XXXVI: 1/12, (1981) seven-faced space-fillers, F36, 13 edges, 52-36; 1/3 of the nine-faced quarter of the 16-faced filler: no printed formula held; parts at 1/12 with 7 faces and 13 edges: ['F7 E13 52-26']
+   8-XXXVI: 1/4, 2024-28: NOT a division of this parent by its symmetries into convex parts (formula absent at every fraction)
+== every listed part has exactly 1/k of the volume of the parent (exact): 73 of 73
+FINAL ok (12s)
