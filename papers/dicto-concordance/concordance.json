@@ -15369,6 +15369,27 @@
     "why": "prior-art check first",
     "unpark_when": "Goldberg complete or DICTO's word",
     "gap": "Scutoid-Frusta"
+   },
+   {
+    "what": "Division completeness, RUNNER reading for k >= 5 (each part an image of the first under some parent symmetry, no permuting subgroup)",
+    "where": "studies/2026-12-28-goldberg-division-atlas (README \"Division completeness (Fable, 29 Dec)\", scripts/dc_*.py)",
+    "since": "2026-12-29 (Claude, Fable study)",
+    "why": "needs the classification of all tilings of the sphere by k congruent convex tiles, not only isohedral ones; not known in general",
+    "unpark_when": "a classification of monohedral convex sphere tilings for the needed k, or a printed row only a non-isohedral division could give"
+   },
+   {
+    "what": "Division completeness: machine enumeration of the one-free-orbit families per subgroup (now a hand derivation from the Euler count)",
+    "where": "studies/2026-12-28-goldberg-division-atlas (README \"Division completeness (Fable, 29 Dec)\", scripts/dc_*.py)",
+    "since": "2026-12-29 (Claude, Fable study)",
+    "why": "needs a cell decomposition of the free point's position first; the weakest link of the proof (the orientation fault was of this kind)",
+    "unpark_when": "a cell-decomposition routine for a symbolic point on the sphere under a point group"
+   },
+   {
+    "what": "Division completeness in Lean (central planar cuts, Euler count, family list, Theorems A and B on 8-XXXVI)",
+    "where": "studies/2026-12-28-goldberg-division-atlas (README \"Division completeness (Fable, 29 Dec)\", scripts/dc_*.py)",
+    "since": "2026-12-29 (Claude, Fable study)",
+    "why": "spherical tilings and the orbifold Euler count are not in the Lean library: a new formalisation",
+    "unpark_when": "spherical polygon tilings in the library, or a decision to formalise them for the Goldberg book"
    }
   ]
  }
