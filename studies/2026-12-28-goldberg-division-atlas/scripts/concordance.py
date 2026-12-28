@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); S = os.path.join(HERE, '..', 
 C = json.load(open(os.path.join(HERE, '..', 'results', 'constructions_seed.json')))
 P7 = {'12-I': 'pencil cube (Goldberg 1981d; row corrected to 10, 0; Fig. 6 matched 28 Dec at 1.92 px)', '12-II': 'rectangular honeycomb cell',
       '12-II-0': 'rectangular honeycomb cell, reduced', '12-III': 'rhombic honeycomb cell', '12-III-0': 'rhombic honeycomb cell, reduced',
-      '12-IV': 'honeycomb cell (Fig. 6)', '12-V': 'trapezoidal honeycomb cell', '12-V-0': 'trapezoidal honeycomb cell, reduced',
+      '12-IV': 'rhombic dodecahedron type = four-zone dodecahedron (Goldberg 1981d: the regular RD is a special case of 12-IV); Fig. 6 member: one zone lengthened, hexagonal prism with rhombic caps, matched 28 Dec at 1.97 px (DICTO: perfect hexagon version)', '12-V': 'trapezoidal honeycomb cell', '12-V-0': 'trapezoidal honeycomb cell, reduced',
       '12-VI': 'double bee-cell (bee-cell hexagonal prism capped both ends)', '12-VI-0': 'reduced double bee-cell (trapezo-rhombic dodecahedron)',
       '12-VII': 'symmetrical parallelogram honeycomb cell', '12-VII-0': 'reduced symmetrical parallelogram honeycomb cell',
       '12-VIII': '1/2 truncated octahedron', '12-IX': '1/3 16-I', '12-X': 'four 7-XXIX-1 (modified Type 3 hexagonal prism)',

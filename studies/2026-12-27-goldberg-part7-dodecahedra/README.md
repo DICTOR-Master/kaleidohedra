@@ -270,3 +270,16 @@ the bottom band); RDhex (DICTO's perfect hexagon version) 6.85 px (sweep 2.60; t
 the lines, side view left in a wrong minimum); twisted RD 7.24 px. The sphere scan never starts the tilt near 0 or pi, where a
 front seen square to the 3-fold axis lies: refits with the top view locked down the 3-fold axis and fine tilt/turn grids running
 (p7ax_hex, p7ax_rd; fewer freedoms, not more).
+
+### 12-IV MATCHED (28 Dec): DICTO's "perfect hexagon version"
+Axis-locked fit (p7ax_hex, fixed frame): the true rhombic dodecahedron swept along a 3-fold axis by 0.50 (its zone vectors have
+length sqrt 3 = 1.73; one zone lengthened to about 2.24): 1.97 px against the control's 9.79 px, all three views line for line
+(figures/p7-fig6-12IV-fit.png). Same search, true RD unswept-but-stretched: 7.71 px. Goldberg's own text agrees: "the regular rhombic
+dodecahedron is a special case of 12-IV", and "the Bilinski rhombic dodecahedron ... is a special case of 12-II-0 and of 12-IV": his
+12-IV is the type, the four-zone dodecahedron (twelve parallelograms, 24 edges, 6 four-valent and 8 three-valent corners), and he drew
+a member with one zone longer: a hexagonal prism capped by three rhombi at each end, edges parallel to the long zone vertical in the
+front view (the "straight vertical edges and band" that no stretch of the RD could give). Space-filling: a Minkowski sum of four
+segments, no three coplanar, is a parallelohedron (Fedorov); it is the Kaleidohedra engine's four-zone cell (kaleido-lattice.js,
+cellFillsSpace). The value 2.24 is a drawing measurement only (close to sqrt 5; no claim). Credit: the model is DICTO's suggestion.
+Earlier 12-IV verdicts (all "no match") superseded: wrong solid (squashed RD), mirror view frame, and starts that never reached the
+pose. The README's "Control 12-IV (RD)" for other panels means the squashed RD.

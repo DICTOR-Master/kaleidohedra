@@ -418,3 +418,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   drawing verdicts from views() reopened and rerun. Guard: determinant test of every view frame before a fitter is used. Part V/VI
   single-view fitters: handedness test on a chiral control pending.
   Part V/VI single-view fitters checked from the code 28 Dec: proper frame (right x up = toward viewer, visible n.d > 0); they stand.
+- 28 Dec, Part VII 12-IV: RESOLVED. Drawing = four-zone dodecahedron with one zone lengthened (RD swept along a 3-fold axis; DICTO's
+  "perfect hexagon version"), 1.97 px vs control 9.79, line for line; Goldberg's text: the regular RD is "a special case of 12-IV".
+  Our misreading (12-IV = the regular RD) corrected in the Concordance. Three of our errors stood in the way: squashed RD model,
+  mirror front/side frame, tilt starts that never reached 0 or pi.
