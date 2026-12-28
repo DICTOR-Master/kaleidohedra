@@ -289,19 +289,20 @@ ORDER.forEach((k, si) => {
     const g = new LineSegmentsGeometry(); g.setPositions(segs);
     const l = new LineSegments2(g, m); l.frustumCulled = false; ghost.add(l); return m;
   });
-  // PLACE-HOLDER (DICTO 29 Dec: "could a single heptahedron from each structure hold the place among the solids as they build"): the
-  // waiting solid is shown by one of its own heptahedra (its first core piece) in its jewel colour, sized to the slot, in place of
-  // the outline; it comes forward with its solid and fades as the core builds
-  lineMats.forEach((m) => { m.userData.a = 0; });
+  // BUILDING BLOCK (DICTO 29 Dec: "heptahedra should only be in one position as a placeholder, the rest should be wire frames, only
+  // the building one shows, to show what is the building block"): the waiting solids keep their wire outlines; while a solid is out
+  // at the front building, one of its own heptahedra (its first core piece) holds its empty place in the row, in its jewel colour,
+  // and fades as the built solid comes back
+  const block = new THREE.Group(); scene.add(block);
   const hOwn = { edgeK: { value: 1 }, fade: { value: 0 }, face: { value: 0.0008 }, edge: { value: 0.01 }, N: own.N, NN: { value: 0 }, H: { value: 1e9 } };
   const hAttr = new THREE.InstancedBufferAttribute(new Float32Array([K0]), 1), hGeo = TEMPLATE.clone(); hGeo.setAttribute('kindI', hAttr);
   const hR = Math.max(...KINDS[K0].V.map((w) => v3(w).sub(v3(KINDS[K0].c)).length()));
   const hGlass = new THREE.InstancedMesh(hGeo, glassMaterial(hOwn), 1), hLight = new THREE.InstancedMesh(hGeo, lightMaterial(hOwn), 1);
   hLight.instanceMatrix = hGlass.instanceMatrix; hGlass.setMatrixAt(0, new THREE.Matrix4().makeScale(0.85 / hR, 0.85 / hR, 0.85 / hR));
-  hGlass.frustumCulled = hLight.frustumCulled = false; ghost.add(hGlass, hLight);
+  hGlass.frustumCulled = hLight.frustumCulled = false; block.add(hGlass, hLight);
   // the solid's own tilt (a three-quarter view), the same for its ghost, so the outline becomes the core it stands for
   const tilt = new THREE.Quaternion().setFromEuler(new THREE.Euler(0.42, 0.3 + 0.37 * si, 0.12));
-  SOL[k] = { si, items, reach, own, group, glass, light, kindAttr, ghost, lineMats, hOwn, tilt, pass: p, built: 0 };
+  SOL[k] = { si, items, reach, own, group, glass, light, kindAttr, ghost, lineMats, hOwn, block, tilt, pass: p, built: 0 };
 });
 EVENTS.sort((a, b) => a.t - b.t);
 
@@ -328,7 +329,10 @@ function placeSolid(S, t) {
   const u = clamp01((t - p.fwd[0]) / FWD), e = easeInOut(u);
   S.ghost.position.lerpVectors(slot, FRONT, e); S.ghost.scale.setScalar(lerp(GHOST_R, frontScale(S, p.fwd[1]), e));
   const a = appear * (1 - smooth(0.35, 1.0, u));
-  S.ghost.visible = a > 0.002; S.lineMats.forEach((m) => { m.opacity = m.userData.a * a; }); S.hOwn.fade.value = a;
+  S.ghost.visible = a > 0.002; S.lineMats.forEach((m) => { m.opacity = m.userData.a * a; });
+  S.block.position.copy(slot); S.block.scale.setScalar(GHOST_R); S.block.quaternion.copy(q);
+  const b = smooth(p.fwd[0] + 0.6, p.fwd[0] + 2.0, t) * (1 - smooth(p.back[0], p.back[0] + 0.7 * BACK, t));
+  S.block.visible = b > 0.002; S.hOwn.fade.value = b;
   // the facet planes of the shell now building (the core's until shell 1 starts, and so on)
   S.own.H.value = S.own.Hs[t >= p.shell2[0] ? 2 : t >= p.shell1[0] ? 1 : 0];
 }
@@ -392,13 +396,13 @@ composer.addPass(new OutputPass());
 function draw(t) {
   const order = [];
   for (const k of ORDER) {
-    const S = SOL[k]; placeSolid(S, t); S.group.updateMatrixWorld(); S.ghost.updateMatrixWorld();
+    const S = SOL[k]; placeSolid(S, t); S.group.updateMatrixWorld(); S.ghost.updateMatrixWorld(); S.block.updateMatrixWorld();
     updatePieces(S, t, S.group.worldToLocal(camera.position.clone()));
     S.own.edge.value = Math.min(0.01, 0.25 / Math.pow(Math.max(1, S.built), 0.7)); S.own.face.value = S.own.edge.value * 0.08;
     // edges thin out as the pieces get small on screen (shell 2, and the built solids at the back)
     const sz = S.group.scale.x / S.group.position.distanceTo(camera.position) / (1 / 8);
     S.own.edgeK.value = Math.min(1, Math.max(0.3, Math.pow(sz, 0.8)));
-    order.push([S.group.position.distanceTo(camera.position), S.group], [S.ghost.position.distanceTo(camera.position) + 1e-3, S.ghost]);
+    order.push([S.group.position.distanceTo(camera.position), S.group], [S.ghost.position.distanceTo(camera.position) + 1e-3, S.ghost], [S.block.position.distanceTo(camera.position) + 2e-3, S.block]);
   }
   // far to near between the solids and ghosts too (all drawn without depth test)
   order.sort((a, b) => b[0] - a[0]);
