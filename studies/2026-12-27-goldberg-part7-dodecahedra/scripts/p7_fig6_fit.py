@@ -5,7 +5,7 @@ pyramid of height h on two opposite faces), 12-II / 12-II-0 rectangle cells, 12-
 dodecahedron (cell with rise = half-side, H = 0). Free shape parameters per model; view, tilt, turn, scale, offsets free.
 Control: each panel is also fitted with the 12-IV model (a different shape must fit worse). FINAL ok when every panel's own
 model fits under 4 px and beats the control. With Claude (Anthropic)."""
-import sys, numpy as np
+import sys, os, numpy as np
 from PIL import Image
 from fractions import Fraction as Fr
 exec(open('p7_views.py').read())
@@ -75,7 +75,10 @@ class Panel6(Panel):
         F2 = np.array([np.cos(phi) * F[0] + np.sin(phi) * F[2], F[1], -np.sin(phi) * F[0] + np.cos(phi) * F[2]])
         S = np.array([np.cos(psi) * F2[0] + np.sin(psi) * F2[2], F2[1], -np.sin(psi) * F2[0] + np.cos(psi) * F2[2]])
         FL = facelist(P); im = Image.new('L', (D.shape[1], D.shape[0]), 0); dr = ImageDraw.Draw(im); w = 1 if half else 2
-        draw(dr, P, FL, R, s_ * k, np.array([tx, ty]) * k, self.hidden, w)
+        # BELOW=1 (28 Dec): the upper view is the view from BELOW (first-angle layout: the view placed above the front is seen from
+        # beneath), i.e. the top frame turned 180 deg about its horizontal image axis; symmetric solids cannot tell the two apart
+        Rt = np.array([R[0], -R[1], -R[2]]) if os.environ.get('BELOW') else R
+        draw(dr, P, FL, Rt, s_ * k, np.array([tx, ty]) * k, self.hidden, w)
         draw(dr, P, FL, F2, s_ * k, np.array([tx, fy]) * k, self.hidden, w)
         draw(dr, P, FL, S, s_ * k, np.array([sx, fy]) * k, self.hidden, w)
         return np.array(im) > 0

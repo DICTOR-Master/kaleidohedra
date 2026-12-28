@@ -283,3 +283,4 @@ segments, no three coplanar, is a parallelohedron (Fedorov); it is the Kaleidohe
 cellFillsSpace). The value 2.24 is a drawing measurement only (close to sqrt 5; no claim). Credit: the model is DICTO's suggestion.
 Earlier 12-IV verdicts (all "no match") superseded: wrong solid (squashed RD), mirror view frame, and starts that never reached the
 pose. The README's "Control 12-IV (RD)" for other panels means the squashed RD.
+Fig. 8 after the frame fix (p7v8): 18.50 px (control 21.36), unchanged: front and side on the lines, top flipped top-to-bottom, both mirror forms allowed. Hypothesis: Goldberg's upper view is the view from BELOW (first-angle layout), which symmetric solids cannot reveal. Test running: BELOW=1 (top frame turned 180 deg about its horizontal axis), job p7v8below. If it matches, every lopsided panel (12-V, 12-V-0, 12-VII, 12-IX) is refitted the same way.
