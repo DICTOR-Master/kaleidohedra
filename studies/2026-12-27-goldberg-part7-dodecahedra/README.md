@@ -508,3 +508,20 @@ results/realc3d/pilot-rc3_PANEL_MODEL_sN.png (drawing grey, model red).
 
 Views' vote on the real panels (all starts): 12-V 57 corners, 437 candidate triples, best hypotheses 11, 10, 10, 9 ... accepted
 triples; 12-VII 53 corners, 300 triples, 10, 10, 9, 9 .... Numbers only; full run pending.
+
+## Real-panel 3D corner fit, full run (p7realc3d1, 29 Dec 2026)
+
+Six fresh starts per row (hypothesis ranks cycled, same for wrong models), KEEP=4. FINAL FAIL: the 12-VII wrong-model control was not worse than its own model.
+
+| Panel : model | Best of 6 | Spread (median) | By eye |
+|---|---|---|---|
+| 12-V : 12-V | 3.49 px (0.83 %) | 10.51 px | outline on the lines in all three views; inner edges a few px off (top-view kink, side-view upper edges) |
+| 12-V : 12-VII (wrong) | 6.71 px (1.59 %) | 9.66 px | |
+| 12-VII : 12-VII | 8.81 px (2.31 %) | 9.66 px | pose not found: model nowhere near the drawing |
+| 12-VII : 12-V (wrong) | 8.00 px (2.10 %) | 9.09 px | |
+| 12-I : 12-I (positive control) | 1.82 px (0.44 %) | | line for line |
+
+Verdicts:
+- 12-V: CLOSE, not matched. The own model beats the wrong one by 3.2 px and the outline follows Goldberg's drawing, but at 3.49 px against the control's 1.82 px the inner edges do not sit on his lines. UNDECIDED between a drawing inaccuracy and a fit stuck near the answer.
+- 12-VII: no fit found (pose search failed on the real panel; own and wrong models both 8-9 px). UNDECIDED; method obstacle, no evidence about the drawing.
+Obstacle on real panels: the vote for the view tilt and turn is weak (11 vs 10 triples), and projection and base lines add ink.
