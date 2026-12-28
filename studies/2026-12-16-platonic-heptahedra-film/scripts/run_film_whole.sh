@@ -9,7 +9,10 @@ set -u
 THREE=$1; FF=$2; export PW_MODULES=$3; WORK=$4; K=${5:-8}
 HERE=$(cd "$(dirname "$0")/.." && pwd)
 W=1920; H=1080; N=$(python3 -c "import json; print(json.load(open('$HERE/data/events-whole.json'))['frames'])"); NP=$((2 * N))
-GRADE="eq=saturation=0.62:contrast=1.10:gamma=0.714286,unsharp=5:5:0.5:5:5:0.0,format=yuv420p"
+# JEWELS (DICTO 29 Dec): the old grade (saturation 0.62, gamma 0.714) was tuned to the pale colours and turned the jewels dark and muddy;
+# the jewel film keeps the look of the approved trial stills (ungraded), sharpening only. OLD_GRADE=1 gives the 23 Dec grade.
+GRADE="unsharp=5:5:0.5:5:5:0.0,format=yuv420p"
+[ "${OLD_GRADE:-}" = 1 ] && GRADE="eq=saturation=0.62:contrast=1.10:gamma=0.714286,unsharp=5:5:0.5:5:5:0.0,format=yuv420p"
 mkdir -p "$WORK/frames"
 pids=()
 [ "$(ls "$WORK/frames" | wc -l)" = "$N" ] && K=0 && echo "frames already rendered: encode only"
@@ -57,7 +60,7 @@ t += [2 * T['tEnd'] - 100]; print(' '.join(f'{x:.1f}' for x in t))")
 echo "sheet times (loop s): $SHEET_T"
 mkdir -p "$WORK/sheet"; rm -f "$WORK"/sheet/*.png
 for t in $SHEET_T; do "$FF/ffmpeg" -v error -y -ss $t -i "$OUT-hq-video.mp4" -frames:v 1 "$WORK/sheet/s$(printf %06.1f $t).png"; done
-echo "grade check (frames of the graded encode; targets from DICTO's screenshots: saturation 0.25-0.29, brightness 0.29-0.33):"
+echo "grade check (frames of the encode; the 0.25-0.29 saturation targets were for the 23 Dec pale colours, not the jewels):"
 "$HOME/venvs/plates/bin/python" "$HERE/scripts/grade_check.py" "$WORK"/sheet/*.png
 "$HOME/venvs/plates/bin/python" - "$WORK/sheet" "$OUT-sheet.pdf" "$SHEET_T" "$N" <<'EOF'
 import sys, glob
