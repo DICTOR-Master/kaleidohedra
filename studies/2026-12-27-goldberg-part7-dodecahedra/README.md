@@ -200,3 +200,8 @@ front on the lines (parallelogram u = (1, 0), v = (0.305, 0.491), half-height 0.
 Goldberg 1979 p. 491): compression by lam along each of the four hexagon normals, all else free: lam 1.016, 1.024, 1.001, 0.975,
 rms 10.64, 10.76, 10.84, 10.41 px, worst 19-20 px. No member of his family draws as Fig. 9 better than the exact third. The
 remainder (about 3% of the drawing, one corner) is drawing accuracy. 12-IX: same corners, same top view, front heights within 3%.
+12-V-0 (job p7fig7_12V0): 3.58 px (control 7.34), MATCH by the rule, PARTIAL by eye (figures/p7-fig7-12V0-fit.png): top outline on
+the lines, front and side close but not line for line; and the inner apex is drawn about a fifth of the height below the long side,
+as in 12-V. The same offset in two separate drawings argues against a slip: 12-V REOPENED (his apex position may belong to another
+layer arrangement than Part IV's, which forces the circumcentre). Measure: apex 32 px below the long side in 148 px (0.22 h);
+circumcentre 0.31 h, centroid 0.44 h, diagonal crossing 0.68 h: none of these.
