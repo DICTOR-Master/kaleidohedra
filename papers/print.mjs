@@ -87,6 +87,17 @@ await page.pdf({ path: path.join(here, dir, pdf), ...(process.env.PAGE_W ? { wid
   footerTemplate: `<div style="font:8px sans-serif;width:100%;padding:0 15mm;display:flex;justify-content:space-between;color:#666"><span>${title} · DICTO · dictospheres.com${doi && doi !== 'draft' ? ' · DICTO DOI: ' + doi : ''}${ver ? ' · v' + ver : ''}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
   margin: { top: '16mm', bottom: '18mm', left: '15mm', right: '15mm' } });
 await b.close();
+{ // AUTHOR FIELD (28 Dec 2026, DICTO: "prepare me to be searched through google scholar"): Chromium writes only the title;
+  // Scholar and readers also read the PDF's Author. Set it to DICTO with pypdf on the print host; the PDF is unchanged otherwise.
+  const out = path.join(here, dir, pdf);
+  try { const { execFileSync } = await import('node:child_process');
+    execFileSync('python3', ['-c', `import sys, os
+from pypdf import PdfReader, PdfWriter
+p = sys.argv[1]; w = PdfWriter(clone_from=PdfReader(p))
+w.add_metadata({'/Author': 'DICTO', '/Creator': 'DICTOspheres (dictospheres.com)'})
+w.write(p + '.tmp'); os.replace(p + '.tmp', p)`, out]);
+  } catch (e) { console.warn('AUTHOR: PDF author field not set (' + String(e.message || e).split('\n')[0] + ')'); }
+}
 { // SIZE GUARD (24 Nov 2026): over 4 MB or a figure over 4 Mpx = warning; a figure over 16.7 Mpx (iPad canvas cap) = error, PDF removed
   const out = path.join(here, dir, pdf), bytes = fs.statSync(out).size;
   if (bytes > 4e6) console.warn(`SIZE: ${(bytes / 1e6).toFixed(2)} MB (above 4 MB): check figures (study 2026-11-24-palomar-pdf-display)`);
