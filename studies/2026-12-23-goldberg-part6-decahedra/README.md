@@ -109,3 +109,12 @@ until refitted with the corners (the full recovery run first, then the refits).
 | drawing | control | random views: old search | random views: corners | wrong model 10-XXVI |
 |---|---|---|---|---|
 | 10-XX | search 0.10 px, corners 0.17 px | 0 of 6 (1.7-5.4 px) | 6 of 6 (0.00-0.18 px) | rejected 6 of 6 by both (6.8-15.8 px) |
+
+### Single-view recovery, dashed parents (job p6rec1v, 28 Dec, seed 61, PARENT=1): FINAL ok
+| drawing | random views: old search | random views: corners | wrong model |
+|---|---|---|---|
+| 10-XIV + parent | 1 of 6 | 6 of 6 | 10-XVII drawing fitted with 10-XIV: rejected 6 of 6 by both |
+| 10-XV + parent | 3 of 6 | 6 of 6 | |
+| 10-XVII + parent | 1 of 6 | 6 of 6 | 10-XIV drawing fitted with 10-XVII: rejected 6 of 6 by both |
+Controls exact for both methods. With p6rec1o (10-XX, corners 6 of 6, search 0 of 6): the corner solver is cleared for the four real
+drawings; the old search's "not matched" stays no evidence either way until the refit.
