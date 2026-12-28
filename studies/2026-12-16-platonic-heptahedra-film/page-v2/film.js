@@ -108,21 +108,32 @@ const SLOT = ORDER.map((_, i) => new THREE.Vector3((i - 2) * 3.5, 4.75, -12)), G
 // pieces: one instanced mesh per solid; every core piece is a "kind" (its 30 fan triangles about its own centre, in a float texture),
 // a shell copy is the same kind moved; all solids share one 90-vertex template (each heptahedron: 3 triangles, 3 pentagons, 1 hexagon)
 const KIND_TEX = { value: null };
-const VERT = `uniform sampler2D kindTex; attribute float vid; attribute float edgeD; attribute float kindI; varying vec3 vC; varying float vE; varying vec3 vW; varying float vA;
+const VERT = `uniform sampler2D kindTex; attribute float vid; attribute float edgeD; attribute float kindI; varying vec3 vC; varying float vE; varying vec3 vW; varying float vA; varying vec3 vL; varying float vR;
   void main() {
     int k = int(kindI + 0.5), v = int(vid + 0.5);
-    vec3 p = texelFetch(kindTex, ivec2(v, 2 * k), 0).xyz; vec4 cA = texelFetch(kindTex, ivec2(v, 2 * k + 1), 0); vC = cA.rgb; vA = cA.a; vE = edgeD;
-    vec4 wp = modelMatrix * instanceMatrix * vec4(p, 1.0); vW = wp.xyz;
+    vec4 pR = texelFetch(kindTex, ivec2(v, 2 * k), 0); vec3 p = pR.xyz; vR = length(p) * pR.w; vec4 cA = texelFetch(kindTex, ivec2(v, 2 * k + 1), 0); vC = cA.rgb; vA = cA.a; vE = edgeD;
+    vec4 lp = instanceMatrix * vec4(p, 1.0); vL = lp.xyz; vec4 wp = modelMatrix * lp; vW = wp.xyz;
     gl_Position = projectionMatrix * viewMatrix * wp;
   }`;
+// TIPS FAINTER (DICTO 29 Dec, after the jewel trial: "the spikes need to be fainter"): the parts of the pieces beyond the current
+// shell's facet planes (the hexagons on the solid's faces: the Platonic shell's own facets) are faded to TIP_F of their alpha over a
+// short depth TIP_D (solid units, circumradius 1); the facets themselves and everything inside them are untouched
+const TIP_F = 0.22, TIP_D = 0.04;
+// JEWEL DEPTH (DICTO 29 Dec: "make the heptahedra go more transparent towards the tips, they are a bit too solid looking rather than
+// jewels, but only by a fine degree"): within each heptahedron the alpha eases from 1 at its centre to PIECE_TIP_A at its farthest
+// corner (distance from the piece's own centre over its reach)
+const PIECE_TIP_A = 0.72;
+const TIP_GLSL = `uniform vec3 uN[20]; uniform int uNN; uniform float uH;
+  float tipFade(vec3 q) { float d = -1e9; for (int i = 0; i < 20; i++) { if (i >= uNN) break; d = max(d, dot(q, uN[i])); }
+    return mix(1.0, ${TIP_F.toFixed(3)}, smoothstep(uH + 0.002, uH + 0.002 + ${TIP_D.toFixed(3)}, d)); }`;
 // the v4 look, unchanged: opacity 0.4, lift 1.1, rim 0.35, dark app edges 0x0b1220 at 0.7, the app's lights (ambient 0.5 + camera 1.2)
 const GLOW = { alpha: { value: 0.4 }, emis: { value: 1.1 }, rim: { value: 0.35 }, edgeA: { value: 0.7 }, light: { value: new THREE.Vector3(0, 1, 0) } };
 function glassMaterial(own) {
   return new THREE.ShaderMaterial({
-    uniforms: { uAlpha: GLOW.alpha, uEmis: GLOW.emis, uRim: GLOW.rim, uEdgeA: GLOW.edgeA, uLight: GLOW.light, uEdgeK: own.edgeK, uFade: own.fade, kindTex: KIND_TEX },
+    uniforms: { uAlpha: GLOW.alpha, uEmis: GLOW.emis, uRim: GLOW.rim, uEdgeA: GLOW.edgeA, uLight: GLOW.light, uEdgeK: own.edgeK, uFade: own.fade, uN: own.N, uNN: own.NN, uH: own.H, kindTex: KIND_TEX },
     transparent: true, depthWrite: false, depthTest: false, side: THREE.DoubleSide, vertexShader: VERT,
     fragmentShader: `uniform vec3 uLight; uniform float uAlpha; uniform float uEmis; uniform float uRim; uniform float uEdgeA; uniform float uEdgeK; uniform float uFade;
-      varying vec3 vC; varying float vE; varying vec3 vW; varying float vA;
+      varying vec3 vC; varying float vE; varying vec3 vW; varying float vA; varying vec3 vL; varying float vR; ${TIP_GLSL}
       void main() {
         vec3 n = normalize(cross(dFdx(vW), dFdy(vW)));
         vec3 vv = normalize(cameraPosition - vW); if (dot(n, vv) < 0.0) n = -n;
@@ -130,18 +141,18 @@ function glassMaterial(own) {
         float lam = (0.5 + 1.2 * max(dot(n, uLight), 0.0)) / 3.14159;
         float px = vE / max(fwidth(vE), 1e-6); float line = (1.0 - smoothstep(0.6, 1.7, px)) * uEdgeK;
         vec3 face = vC * uEmis * (lam + uRim * fr), edge = vec3(0.0036, 0.0060, 0.0144);
-        gl_FragColor = vec4(mix(face, edge, line), mix(uAlpha, uEdgeA, line) * uFade * vA);
+        gl_FragColor = vec4(mix(face, edge, line), mix(uAlpha, uEdgeA, line) * uFade * vA * tipFade(vL) * mix(1.0, ${PIECE_TIP_A.toFixed(3)}, smoothstep(0.35, 1.0, vR)));
       }`,
   });
 }
 function lightMaterial(own) {
   return new THREE.ShaderMaterial({
-    uniforms: { uFace: own.face, uEdge: own.edge, uEdgeK: own.edgeK, kindTex: KIND_TEX },
+    uniforms: { uFace: own.face, uEdge: own.edge, uEdgeK: own.edgeK, uFade: own.fade, uN: own.N, uNN: own.NN, uH: own.H, kindTex: KIND_TEX },
     transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, depthTest: false, side: THREE.DoubleSide, vertexShader: VERT,
-    fragmentShader: `uniform float uFace; uniform float uEdge; uniform float uEdgeK; varying vec3 vC; varying float vE; varying vec3 vW;
+    fragmentShader: `uniform float uFace; uniform float uEdge; uniform float uEdgeK; uniform float uFade; varying vec3 vC; varying float vE; varying vec3 vW; varying vec3 vL; ${TIP_GLSL}
       void main() {
         float px = vE / max(fwidth(vE), 1e-6); float line = 1.0 - smoothstep(0.6, 1.7, px);
-        gl_FragColor = vec4(vC * (uFace + uEdge * line * max(uEdgeK, 0.5)), 1.0);
+        gl_FragColor = vec4(vC * (uFace + uEdge * line * max(uEdgeK, 0.5)) * tipFade(vL) * uFade, 1.0);
       }`,
   });
 }
@@ -151,12 +162,12 @@ for (const k of ORDER) { KIND_OF[k] = [[], []]; for (const tu of [0, 1]) DATA.so
 {
   const buf = new Float32Array(NV * 2 * KINDS.length * 4), col = new THREE.Color();
   KINDS.forEach((K, ki) => {
-    const P = DATA.solids[K.solid].pieces[K.i]; let v = 0;
+    const P = DATA.solids[K.solid].pieces[K.i]; let v = 0; const rInv = 1 / Math.max(...K.V.map((w) => Math.hypot(...w.map((x, j) => x - K.c[j]))));
     P.f.forEach((f, fi) => {
       col.setHex(shadeOf(K.solid, P.c[fi], K.tu));
       const V = f.map((i) => K.V[i].map((x, j) => x - K.c[j])), m = V.reduce((s, w) => s.map((x, j) => x + w[j] / V.length), [0, 0, 0]);
       for (let i = 0; i < V.length; i++) for (const p of [m, V[i], V[(i + 1) % V.length]]) {
-        buf.set([...p, 1], ((2 * ki) * NV + v) * 4); buf.set([col.r, col.g, col.b, K.tu ? 1 : TIP_A], ((2 * ki + 1) * NV + v) * 4); v++;
+        buf.set([...p, rInv], ((2 * ki) * NV + v) * 4); buf.set([col.r, col.g, col.b, K.tu ? 1 : TIP_A], ((2 * ki + 1) * NV + v) * 4); v++;
       }
     });
     if (v !== NV) throw new Error(`${K.solid} piece ${K.i}: ${v} fan vertices, expected ${NV}`);
@@ -250,7 +261,19 @@ ORDER.forEach((k, si) => {
   // reach of the structure after each phase (farthest corner from the centre), in the solid's own units (circumradius 1)
   const reachOf = (it) => Math.max(...KINDS[it.ki].V.map((w) => v3(w).sub(v3(KINDS[it.ki].c)).add(it.p).length()));
   const reach = [0, 1, 2].map((n) => Math.max(...items.filter((it) => it.shell <= n).map(reachOf)));
-  const own = { edgeK: { value: 1 }, fade: { value: 1 }, face: { value: 0 }, edge: { value: 0 } };
+  // the Platonic shell's facet planes: the normals of the pieces' hexagons (on the solid's faces) and, per whole shell, the outermost
+  // hexagon plane offset (all equal by symmetry; the largest is taken)
+  const NRM = [], H = [-1, -1, -1];
+  for (const it of items) {
+    const K = KINDS[it.ki], P = S.pieces[K.i];
+    P.f.forEach((f, fi) => { if (P.c[fi] !== 'hex') return;
+      const Q = f.map((i) => v3(K.V[i]).sub(v3(K.c)).add(it.p)), m = Q.reduce((a, b) => a.add(b), new THREE.Vector3()).divideScalar(Q.length);
+      const nv = new THREE.Vector3().subVectors(Q[1], Q[0]).cross(new THREE.Vector3().subVectors(Q[2], Q[0])).normalize(); if (nv.dot(m) < 0) nv.negate();
+      if (!NRM.some((w) => w.dot(nv) > 0.9999)) NRM.push(nv);
+      H[it.shell] = Math.max(H[it.shell], nv.dot(m)); });
+  }
+  if (NRM.length > 20 || H.some((h) => h <= 0)) throw new Error(`${k}: facet planes ${NRM.length}, offsets ${H}`);
+  const own = { edgeK: { value: 1 }, fade: { value: 1 }, face: { value: 0 }, edge: { value: 0 }, N: { value: NRM.concat(Array(20 - NRM.length).fill(new THREE.Vector3())) }, NN: { value: NRM.length }, H: { value: H[0] }, Hs: H };
   const group = new THREE.Group(); scene.add(group);
   const kindAttr = new THREE.InstancedBufferAttribute(new Float32Array(items.length), 1); kindAttr.setUsage(THREE.DynamicDrawUsage);
   const geo = TEMPLATE.clone(); geo.setAttribute('kindI', kindAttr);
@@ -266,9 +289,19 @@ ORDER.forEach((k, si) => {
     const g = new LineSegmentsGeometry(); g.setPositions(segs);
     const l = new LineSegments2(g, m); l.frustumCulled = false; ghost.add(l); return m;
   });
+  // PLACE-HOLDER (DICTO 29 Dec: "could a single heptahedron from each structure hold the place among the solids as they build"): the
+  // waiting solid is shown by one of its own heptahedra (its first core piece) in its jewel colour, sized to the slot, in place of
+  // the outline; it comes forward with its solid and fades as the core builds
+  lineMats.forEach((m) => { m.userData.a = 0; });
+  const hOwn = { edgeK: { value: 1 }, fade: { value: 0 }, face: { value: 0.0008 }, edge: { value: 0.01 }, N: own.N, NN: { value: 0 }, H: { value: 1e9 } };
+  const hAttr = new THREE.InstancedBufferAttribute(new Float32Array([K0]), 1), hGeo = TEMPLATE.clone(); hGeo.setAttribute('kindI', hAttr);
+  const hR = Math.max(...KINDS[K0].V.map((w) => v3(w).sub(v3(KINDS[K0].c)).length()));
+  const hGlass = new THREE.InstancedMesh(hGeo, glassMaterial(hOwn), 1), hLight = new THREE.InstancedMesh(hGeo, lightMaterial(hOwn), 1);
+  hLight.instanceMatrix = hGlass.instanceMatrix; hGlass.setMatrixAt(0, new THREE.Matrix4().makeScale(0.85 / hR, 0.85 / hR, 0.85 / hR));
+  hGlass.frustumCulled = hLight.frustumCulled = false; ghost.add(hGlass, hLight);
   // the solid's own tilt (a three-quarter view), the same for its ghost, so the outline becomes the core it stands for
   const tilt = new THREE.Quaternion().setFromEuler(new THREE.Euler(0.42, 0.3 + 0.37 * si, 0.12));
-  SOL[k] = { si, items, reach, own, group, glass, light, kindAttr, ghost, lineMats, tilt, pass: p, built: 0 };
+  SOL[k] = { si, items, reach, own, group, glass, light, kindAttr, ghost, lineMats, hOwn, tilt, pass: p, built: 0 };
 });
 EVENTS.sort((a, b) => a.t - b.t);
 
@@ -295,7 +328,9 @@ function placeSolid(S, t) {
   const u = clamp01((t - p.fwd[0]) / FWD), e = easeInOut(u);
   S.ghost.position.lerpVectors(slot, FRONT, e); S.ghost.scale.setScalar(lerp(GHOST_R, frontScale(S, p.fwd[1]), e));
   const a = appear * (1 - smooth(0.35, 1.0, u));
-  S.ghost.visible = a > 0.002; S.lineMats.forEach((m) => { m.opacity = m.userData.a * a; });
+  S.ghost.visible = a > 0.002; S.lineMats.forEach((m) => { m.opacity = m.userData.a * a; }); S.hOwn.fade.value = a;
+  // the facet planes of the shell now building (the core's until shell 1 starts, and so on)
+  S.own.H.value = S.own.Hs[t >= p.shell2[0] ? 2 : t >= p.shell1[0] ? 1 : 0];
 }
 function updatePieces(S, t, camLocal) {
   const vis = []; let built = 0;
@@ -367,7 +402,7 @@ function draw(t) {
   }
   // far to near between the solids and ghosts too (all drawn without depth test)
   order.sort((a, b) => b[0] - a[0]);
-  order.forEach(([, o], i) => { if (o.isGroup && o.children[0]?.isInstancedMesh) { o.children[0].renderOrder = 2 * i; o.children[1].renderOrder = 2 * i + 1; } else o.children.forEach((c) => { c.renderOrder = 2 * i; }); });
+  order.forEach(([, o], i) => { if (o.isGroup && o.children[0]?.isInstancedMesh && o.children.length === 2) { o.children[0].renderOrder = 2 * i; o.children[1].renderOrder = 2 * i + 1; } else o.children.forEach((c) => { c.renderOrder = 2 * i; }); });
   GLOW.light.value.set(0.25, 0.75, 0.6).normalize().applyQuaternion(camera.quaternion);
   starMat.uniforms.time.value = t;
   composer.render();
