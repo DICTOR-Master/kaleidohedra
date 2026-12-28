@@ -408,3 +408,8 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   family, 1979 p. 491) gives lam = 0.975 to 1.024 and no better fit (rms 10.4-10.8 px). Resolved as drawing accuracy (about 3%).
   The joint 16-I fit across the other children loses its motive for 12-IX; 8-XXXVI's obstacle is structural (row vs drawing), not
   proportion.
+- 28 Dec, Part VII 12-IV: MISTAKE: the fitter's "rhombic dodecahedron" was the equal honeycomb cell, i.e. the RD squashed by 1/sqrt 2
+  across its 4-fold axis; all 12-IV fits (and the 3-fold stretch/sweep) were of the wrong solid. Found by checking the model's axis
+  heights after DICTO asked about the "perfect hexagon version". Resolved: true RD coordinates; 12-IV refitted with the true RD, the
+  hexagonal-prism sweep (DICTO), the elongated dodecahedron and the twisted RD. Guard: every model's face counts AND symmetry axis
+  checked on the host before a fit.

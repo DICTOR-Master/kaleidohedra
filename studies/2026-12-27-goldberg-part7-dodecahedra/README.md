@@ -230,3 +230,16 @@ corners, his row).
 than the affine stretch (5.59 px); RD swept along a 4-fold axis (Fedorov's elongated dodecahedron) 10.14 px, worse than the
 control. Neither is a match (FINAL FAIL both). The sweep's straight belt does not explain the front view; 12-IV stays "no match",
 cause open (drawing or a different member). Note: both runs wrote the same overlay file, so only the later overlay survives.
+
+### 12-IV model error found and fixed (28 Dec, from DICTO's "perfect hexagon version" question)
+The "RD" of every 12-IV fit and of the controls in p7_fig6_fit.py was cell((1, 0), (0, 1), 0, 1, 1): the equal honeycomb cell, corners
+(+-1, +-1, 0) and (0, 0, +-2), which is the rhombic dodecahedron squashed across its 4-fold axis by 1/sqrt 2 (true corners (+-sqrt 2,
++-sqrt 2, 0) in that frame). On it (1, 1, 1) is not a 3-fold axis (heights 4/6/4 corners), so the "stretch along a 3-fold axis" and
+the "3-fold sweep" (20 faces) were not what they said. Superseded, not evidence: 12-IV fits 1 to 7, the 5.59 px sphere scan, both
+sweep fits. The MATCH verdicts of other panels stand (the RD was only their comparator; read those control scores as "squashed RD").
+Fixed: RDV = corners (+-1, +-1, +-1) and permutations of (+-2, 0, 0) (heights on (1, 1, 1): +-0.577, 1.155, 1.732). Checked on the
+host: true RD 14 corners, 12 quadrilaterals; RDhex = true RD swept along its 3-fold axis = DICTO's "perfect hexagon version": a
+regular hexagonal prism with three-rhomb caps, 14 corners, 12 quadrilaterals (the sweep only lengthens the six edges parallel to the
+axis), his row exactly; RDsweep4 = Fedorov's elongated dodecahedron (4 hexagons, 8 rhombi). Running (sphere scan, own folders so the
+overlays do not overwrite): p7rdtrue, p7rdhex, p7rdsw4, and p7trd_12IV (twisted RD = hcp Voronoi cell, built exactly; DICTO's
+"rotated or twisted" question). Fit 7 stopped (squashed model).

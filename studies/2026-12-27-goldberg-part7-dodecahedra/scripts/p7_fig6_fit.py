@@ -34,10 +34,14 @@ def trap(p):                 # 12-V: c (g = 2 - c), T, B, k, k'
     c, T, B, k, kk = p; H, A_, K_ = X.cell(Fr(c), 2 - Fr(c), Fr(T), Fr(B), Fr(k), Fr(kk)); return hpoly(H)
 def para(p):                 # 12-VII: parallelogram u = (1,0), v = (a, B); half-height H; rises rt, rb; centred
     a, B, H, rt, rb = p; return np.array(cell((1, 0), (Fr(a), Fr(B)), Fr(H), Fr(rt), Fr(rb)), float)
+# FIX 28 Dec: the true rhombic dodecahedron (corners (+-1, +-1, +-1) and the permutations of (+-2, 0, 0)); the earlier 'RD' was
+# cell((1, 0), (0, 1), 0, 1, 1), the equal honeycomb cell = the RD squashed across its 4-fold axis by 1/sqrt 2, on which (1, 1, 1)
+# is not a 3-fold axis
+RDV = np.array([(a, b, c) for a in (1, -1) for b in (1, -1) for c in (1, -1)] + [tuple(s * (i == j) * 2 for j in range(3)) for i in range(3) for s in (1, -1)], float)
 def sweep(axis):         # DICTO's Polyhedral Stretching Theorem (#49): the solid swept along a segment (Minkowski sum), length p[0]
     a = np.array(axis, float) / np.linalg.norm(axis)
     def mk(p):
-        V = np.array(cell((1, 0), (0, 1), 0, 1, 1), float); W = np.r_[V, V + p[0] * a]
+        V = RDV; W = np.r_[V, V + p[0] * a]
         from scipy.spatial import ConvexHull as CH
         return W[np.unique(CH(W).vertices)]
     return mk
@@ -46,6 +50,12 @@ def halfto(p):            # 12-VIII: truncated octahedron (perms of (0, +-1, +-2
     H += [((a, b, c), 3) for a in (1, -1) for b in (1, -1) for c in (1, -1)]
     H += [((np.cos(p[0]), np.sin(p[0]), 0.0), 0.0)]
     return hpoly(H)
+def trd(p):             # 12-IV twisted: trapezo-rhombic dodecahedron = Voronoi cell of hcp (RD with one half turned 60 deg about the
+    # 3-fold axis z), stretched by p[0] along z; neighbours: 6 in the plane, 3 above and 3 below at the SAME xy (hcp; fcc would turn them)
+    h = np.sqrt(2 / 3) * p[0]; N = [(np.cos(k * np.pi / 3), np.sin(k * np.pi / 3), 0.0) for k in range(6)]
+    for k in range(3):
+        a = np.pi / 6 + 2 * np.pi * k / 3; r = 1 / np.sqrt(3); N += [(r * np.cos(a), r * np.sin(a), h), (r * np.cos(a), r * np.sin(a), -h)]
+    return hpoly([(n, float(np.dot(n, n)) / 2) for n in N])
 def pencil(p):          # Goldberg's pencil cube: cube [-1,1]^3 + pyramids of height 1 (cube exploded from its centre), apexes (0,0,+-2);
     # his family: compressed or expanded by factor p[0] along x = y = z (Fig. 1 compressed; p[0] = 1 the plain pencil cube)
     V = np.array([(sx, sy, sz) for sx in (-1, 1) for sy in (-1, 1) for sz in (-1, 1)] + [(0, 0, 2), (0, 0, -2)], float)
@@ -55,7 +65,7 @@ def rect(p):            # rectangle cell: sides 2, 2B; half-height H; rises rt, 
 def rhomb(p):           # rhomb cell, diagonals 2, 2B; ridge point offset (b, a) on top and bottom
     B, H, rt, rb, b, a = p; return np.array(cell((Fr(1, 2), Fr(B) / 2), (Fr(1, 2), -Fr(B) / 2), H, rt, rb, (b, a), (b, a)), float)
 def rd(p):              # rhombic dodecahedron in Goldberg's family: stretched by p[0] along x = y = z (a 3-fold axis)
-    V = np.array(cell((1, 0), (0, 1), 0, 1, 1), float); n = np.ones(3) / np.sqrt(3); return V + (p[0] - 1) * np.outer(V @ n, n)
+    V = RDV; n = np.ones(3) / np.sqrt(3); return V + (p[0] - 1) * np.outer(V @ n, n)
 # fit 2 (28 Dec): the front view may also turn about its vertical image axis by phi (x[10]); Goldberg turns the rhomb cells
 class Panel6(Panel):
     def raster(self, P, x, half=False):
@@ -75,9 +85,10 @@ MODELS = {'12-I': (pencil, [(0.7,), (1.0,), (1.4,)], [(0.2, 3)]),
           '12-III': (rhomb, [(0.6, 0.3, 0.4, 0.4, 0, 0), (0.6, 0.3, 0.4, 0.4, 0.2, 0.1)], [(0.1, 3), (0.01, 2), (0.05, 2), (0.05, 2), (-0.6, 0.6), (-0.6, 0.6)]),
           '12-III-0': (lambda p: rhomb((p[0], 0, p[1], p[2], p[3], p[4])), [(0.6, 0.4, 0.4, 0, 0), (0.6, 0.4, 0.4, 0.2, 0.1)], [(0.1, 3), (0.05, 2), (0.05, 2), (-0.6, 0.6), (-0.6, 0.6)]),
           '12-IV': (rd, [(1.0,), (0.7,)], [(0.2, 3)]),
-          'RDsweep3': (sweep((1, 1, 1)), [(0.8,), (1.6,)], [(0.01, 4)]),
+          'RDhex': (sweep((1, 1, 1)), [(0.8,), (1.6,)], [(0.01, 4)]),
           'RDsweep4': (sweep((0, 0, 1)), [(0.8,), (1.6,)], [(0.01, 4)]),
           '12-VIII': (halfto, [(0.25,), (0.4,)], [(0.01, np.pi / 4 - 0.01)]),
+          'TRD': (trd, [(1.0,), (0.8,), (1.25,)], [(0.2, 3)]),
           '12-V': (trap, [(1.5, 1.0, 1.0, 0.33, 0.33), (1.3, 0.6, 0.6, 0.4, 0.4)], [(1.01, 1.99), (0.01, 3), (0.01, 3), (0.05, 2), (0.05, 2)]),
           '12-V-0': (lambda p: trap((p[0], 0, 0, p[1], p[2])), [(1.5, 0.33, 0.33), (1.3, 0.4, 0.4)], [(1.01, 1.99), (0.05, 2), (0.05, 2)]),
           '12-VII': (para, [(0.5, 0.6, 0.3, 0.4, 0.4), (0.3, 0.5, 0.2, 0.3, 0.3)], [(-1, 1), (0.1, 2), (0.01, 2), (0.05, 2), (0.05, 2)])}
