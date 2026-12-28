@@ -491,3 +491,20 @@ LAYOUT=sep, KEEP=4, six random poses per row. FINAL ok.
 | 12-VII drawing, 12-V model (wrong) | rejected 6 of 6 (4.82-10.84 px) |
 
 Reading: no wrong model ever passed, so a match on a real panel is evidence; misses happen (3 of 12), so a failed fit alone is not evidence of mismatch (stays UNDECIDED unless repeated from fresh starts). Before the real refit: confirm Goldberg's 12-V and 12-VII panels show the three views apart (LAYOUT=sep).
+
+## Real-panel 3D corner refit of 12-V and 12-VII: pilots (29 Dec; scripts/p7_realc3d.py), full run pending
+Panels cut as in p7_fig6_fit.py (Fig. 7, p7-07.png, K = 2.083; identical to box7_12-V.png and box7_12-VII.png; no ink on the cut
+edges). Fresh start i: views' hypotheses of ranks 2i+1, 2i+2 (and mirrors), tetrahedra seed i, Halton shape starts scrambled with seed
+i; start 0 = the recovery test's c3d. Pilot settings: KEEP=1, one start per pilot, 5-min cap (the full run uses KEEP=4). Overlays
+results/realc3d/pilot-rc3_PANEL_MODEL_sN.png (drawing grey, model red).
+
+| panel : model | start | score | time |
+|---|---|---|---|
+| 12-V : 12-V | 0 / 1 / 2 / 3 | 10.68 / 10.67 / 8.55 / 3.49 px (2.54 / 2.53 / 2.03 / 0.83 %) | 265 / 194 / 197 / 167 s |
+| 12-VII : 12-VII | 0 / 1 / 2 / 3 | 9.44 / 10.16 / 11.48 / 8.81 px (2.48 / 2.67 / 3.01 / 2.31 %) | 107 / 113 / 105 / 124 s |
+| 12-V : 12-VII (wrong model) | 1 | 12.02 px (2.86 %) | 115 s |
+| 12-VII : 12-V (wrong model) | 1 | 11.49 px (3.02 %) | 203 s |
+| 12-I : 12-I (positive control, corner path) | - | 1.82 px (0.44 %) | 83 s |
+
+Views' vote on the real panels (all starts): 12-V 57 corners, 437 candidate triples, best hypotheses 11, 10, 10, 9 ... accepted
+triples; 12-VII 53 corners, 300 triples, 10, 10, 9, 9 .... Numbers only; full run pending.
