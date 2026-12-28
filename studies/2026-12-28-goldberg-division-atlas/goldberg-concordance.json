@@ -4010,7 +4010,7 @@
  "7-XXXVI": {
   "symbol": "7-XXXVI",
   "part": "III",
-  "construction": "(1981) seven-faced space-fillers, F36, 13 edges, 52-36; 1/3 of the nine-faced quarter of the 16-faced filler",
+  "construction": "(1981) seven-faced space-fillers, F36, 13 edges, 52-36 (as printed; misprint for 52-26); 1/3 of the nine-faced quarter of the 16-faced filler",
   "fraction": "1/3",
   "parent": "nine-faced quarter of the 16-faced filler",
   "printed": null,
@@ -4020,7 +4020,8 @@
    "nine-faced quarter of the 16-faced filler",
    "16-i",
    "voronoi: diamond (16-i)"
-  ]
+  ],
+  "note": "Goldberg 1981 p. 326 prints 52-36; 7 faces and 13 edges force 52-26 (Federico F36), confirmed by the division atlas (29 Dec) and the Goldberg revisited README item 4"
  },
  "13-I": {
   "symbol": "13-I",
