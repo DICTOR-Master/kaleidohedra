@@ -32,11 +32,12 @@ def fitpose(pan, mk, ps, pb, W_, H_, until=None):
                     starts.append((v0, ang, f, y0))
     # TOPK (28 Dec): refine only the K lowest-scoring starts (the from-below run had every start above 50 and 128 refinements overran 2 h)
     starts.sort(key=lambda t: t[0]); K_ = int(os.environ.get('TOPK', 0)) or len(starts)
-    done = 0
+    done = 0; slow = 0.0
     for v0, ang, f, y0 in starts[:K_]:
-        if until and time.time() > until and best is not None:
+        # stop if the slowest refinement so far would not finish before the deadline (pilot 28 Dec: one began 54 s before the cap, took ~90 s)
+        if until and time.time() + slow > until and best is not None:
             PARTIAL.append(f'{done} of {min(K_, len(starts))} starts refined'); print(f'PARTIAL deadline reached: {PARTIAL[-1]}', flush=True); break
-        o = minimize(f, y0, method='Powell', options=dict(maxiter=6000, xtol=1e-3, ftol=1e-4))
+        t0 = time.time(); o = minimize(f, y0, method='Powell', options=dict(maxiter=6000, xtol=1e-3, ftol=1e-4)); slow = max(slow, time.time() - t0)
         print(f'PROGRESS start {v0:.1f} -> {o.fun:.2f}', flush=True)
         done += 1
         if best is None or o.fun < best[0]: best = (o.fun, ang, o.x); print(f'BEST so far {o.fun:.2f} px (pose {np.round(ang, 3)})', flush=True)
