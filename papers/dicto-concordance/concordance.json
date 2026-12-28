@@ -14090,7 +14090,8 @@
    "Main Theorem (a) and Lemma 6 for the 600-cell × 120-cell family machine-checked (11 Dec 2026, dicto-geometry-lean Sweep.lean, Cells600/): every corner cut is P ∩ μP* at μ = R² − x e²/2; on its facet, a tetrahedral cell (15 corners over μ ∈ [r², 1]) and a dodecahedral cell (63) of S(μ) are cut by their own constraints alone (exact Farkas certificates for all 711 and 687 other constraints). One cell of each kind (symmetry not formalised)."
   ],
   "49": [
-   "Credit George W. Hart, 'Zonish Polyhedra' (1998), for stretching Platonic/Archimedean seeds along edge directions; add the stretch census (52 classes on rotation axes, exact face structures, 95/95 checks; regular-faced only J7, J15, J36, J43; Dehn zero only for cube, TO, tCO, tID stretches): studies/2026-12-28-archimedean-stretches. Open question 2 (five-fold stretch prior art) stays: not found in the sources checked. (29 Dec 2026)"
+   "Credit George W. Hart, 'Zonish Polyhedra' (1998), for stretching Platonic/Archimedean seeds along edge directions; add the stretch census (52 classes on rotation axes, exact face structures, 95/95 checks; regular-faced only J7, J15, J36, J43; Dehn zero only for cube, TO, tCO, tID stretches): studies/2026-12-28-archimedean-stretches. Open question 2 (five-fold stretch prior art) stays: not found in the sources checked. (29 Dec 2026)",
+   "Answer open question 1 for the caps: 114 cap solids of the 13 Archimedean solids in symmetric positions (66 three caps, 48 four caps; 39 equal-edged; regular-faced only one, truncated tetrahedron + four caps turned the other way = truncated octahedron; Dehn zero 21: all three-caps of TO, tCO, tID and all four-caps of the truncated tetrahedron), with the 46 Platonic ones (J3, cuboctahedron, truncated tetrahedron as #49 states; cube + four caps = equilateral chamfered tetrahedron). Credit MathWorld for tetrahedron + reflected tetrahedron = cuboctahedron. Tiling of the Dehn-zero stretches settled: cube 4-, 3-, 2-fold and TO 2-fold tile by a lattice (exact lattices); TO 3- and 4-fold, all tCO and tID stretches fill space in no arrangement (edge-angle test; translations by Venkov-McMullen). studies/2026-12-28-archimedean-stretches, README sections 'Caps (29 Dec)' and 'Tiling tests of the Dehn-zero stretches (29 Dec)'; caps 17/17, Dehn controls 16/16, tiling 20/20 checks. (29 Dec 2026)"
   ]
  },
  "waiting": [
@@ -15403,25 +15404,25 @@
     "unpark_when": "spherical polygon tilings in the library, or a decision to formalise them for the Goldberg book"
    },
    {
-    "what": "Archimedean stretches: caps (three and four caps on the Archimedean solids)",
-    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done in this step\")",
-    "since": "2026-12-29 (Claude, from the stretches study of 28 Dec)",
-    "why": "the first step was the stretches only",
-    "unpark_when": "the stretch results (52 classes, 95/95 checks) are written into #49's next version"
-   },
-   {
     "what": "Archimedean stretches in general directions (mirror-plane and other non-axis directions; #49's direction sphere)",
-    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done in this step\")",
+    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done\")",
     "since": "2026-12-29 (Claude, from the stretches study of 28 Dec)",
     "why": "general directions give a continuum; needs the finitely many face-structure types of the direction sphere per solid first",
     "unpark_when": "a routine for the face-structure cells of the direction sphere of a polytope"
    },
    {
-    "what": "Archimedean stretches: space-filling tests of the Dehn-zero leads (cube, truncated octahedron, tCO, tID stretches)",
-    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done in this step\")",
-    "since": "2026-12-29 (Claude, from the stretches study of 28 Dec)",
-    "why": "Dehn zero is necessary only; tiling search not started",
-    "unpark_when": "the next Dehn-zero study slot, or DICTO asks for the tiling tests"
+    "what": "Archimedean caps in positions not fixed by symmetry (only #49's cube position is listed among them; the others are continuous families)",
+    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done\")",
+    "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
+    "why": "three turning angles of the triangle or tetrahedron give a continuum; needs the finitely many face-structure types first",
+    "unpark_when": "the routine for the face-structure cells of the direction sphere (row above) exists; extend it to the rotation space"
+   },
+   {
+    "what": "Archimedean caps: space-filling tests of the nine Dehn-zero cap solids that pass the edge-angle test (six three-caps of the cube, one three-cap of the truncated octahedron, two four-caps of the truncated tetrahedron)",
+    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done\")",
+    "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
+    "why": "none is centrally symmetric, so no translation tiling; a tiling needs turned copies and no search over crystallographic arrangements is written",
+    "unpark_when": "a crystallographic tiling search for a single convex solid exists, or DICTO asks for these nine"
    }
   ]
  }

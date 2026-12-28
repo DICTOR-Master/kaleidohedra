@@ -1,0 +1,1188 @@
+[
+ {
+  "solid": "cube",
+  "axis": 0,
+  "label": "cube (the solid itself, control)",
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 3,
+   "belts": [
+    4,
+    4,
+    4
+   ],
+   "parallelohedron": true
+  },
+  "angles": [
+   {
+    "deg": 90.0,
+    "cos2": "0",
+    "sign": 0,
+    "edges": 12,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      90.0,
+      90.0,
+      90.0
+     ]
+    }
+   }
+  ],
+  "angle_test_pass": true,
+  "lattice": null
+ },
+ {
+  "solid": "cube",
+  "axis": 4,
+  "label": "cube 4-fold",
+  "V": 8,
+  "E": 12,
+  "F": 6,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 3,
+   "belts": [
+    4,
+    4,
+    4
+   ],
+   "parallelohedron": true
+  },
+  "angles": [
+   {
+    "deg": 90.0,
+    "cos2": "0",
+    "sign": 0,
+    "edges": 12,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      90.0,
+      90.0,
+      90.0
+     ]
+    }
+   }
+  ],
+  "angle_test_pass": true,
+  "angles_without_completion": [],
+  "search_nodes": 4,
+  "lattice": {
+   "field": "Q",
+   "slide": [
+    "2",
+    "0",
+    "0"
+   ],
+   "basis": [
+    [
+     "-4",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "-2"
+    ]
+   ],
+   "basis_float": [
+    [
+     -4.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     2.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -2.0
+    ]
+   ],
+   "volume": "16",
+   "volume_float": 16.0,
+   "faces": 6,
+   "face_to_face": true,
+   "no_overlap": true,
+   "coverage_points": 1331,
+   "coverage": true
+  },
+  "verdict": "tiles space by translations (lattice, face to face): proved"
+ },
+ {
+  "solid": "cube",
+  "axis": 3,
+  "label": "cube 3-fold",
+  "V": 14,
+  "E": 24,
+  "F": 12,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 4,
+   "belts": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "parallelohedron": true
+  },
+  "angles": [
+   {
+    "deg": 90.0,
+    "cos2": "0",
+    "sign": 0,
+    "edges": 6,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      135.0,
+      135.0
+     ]
+    }
+   },
+   {
+    "deg": 120.0,
+    "cos2": "1/4",
+    "sign": -1,
+    "edges": 6,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      120.0,
+      120.0
+     ]
+    }
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "sign": -1,
+    "edges": 12,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      135.0,
+      90.0
+     ]
+    }
+   }
+  ],
+  "angle_test_pass": true,
+  "angles_without_completion": [],
+  "search_nodes": 11,
+  "lattice": {
+   "field": "Q(sqrt3)",
+   "slide": [
+    "2/3*g",
+    "2/3*g",
+    "2/3*g"
+   ],
+   "basis": [
+    [
+     "2/3*g",
+     "2/3*g",
+     "2 + 2/3*g"
+    ],
+    [
+     "-2",
+     "0",
+     "2"
+    ],
+    [
+     "0",
+     "-2",
+     "2"
+    ]
+   ],
+   "basis_float": [
+    [
+     1.1547005383792515,
+     1.1547005383792515,
+     3.1547005383792515
+    ],
+    [
+     -2.0,
+     0.0,
+     2.0
+    ],
+    [
+     0.0,
+     -2.0,
+     2.0
+    ]
+   ],
+   "volume": "8 + 8*g",
+   "volume_float": 21.856406460551018,
+   "faces": 12,
+   "face_to_face": true,
+   "no_overlap": true,
+   "coverage_points": 1331,
+   "coverage": true
+  },
+  "verdict": "tiles space by translations (lattice, face to face): proved"
+ },
+ {
+  "solid": "cube",
+  "axis": 2,
+  "label": "cube 2-fold",
+  "V": 12,
+  "E": 18,
+  "F": 8,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 4,
+   "belts": [
+    4,
+    4,
+    4,
+    6
+   ],
+   "parallelohedron": true
+  },
+  "angles": [
+   {
+    "deg": 90.0,
+    "cos2": "0",
+    "sign": 0,
+    "edges": 14,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      135.0,
+      135.0
+     ]
+    }
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "sign": -1,
+    "edges": 4,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      135.0,
+      90.0
+     ]
+    }
+   }
+  ],
+  "angle_test_pass": true,
+  "angles_without_completion": [],
+  "search_nodes": 6,
+  "lattice": {
+   "field": "Q(sqrt2)",
+   "slide": [
+    "0",
+    "1*s",
+    "1*s"
+   ],
+   "basis": [
+    [
+     "0",
+     "-2 + -1*s",
+     "-1*s"
+    ],
+    [
+     "0",
+     "-1*s",
+     "-2 + -1*s"
+    ],
+    [
+     "2",
+     "0",
+     "0"
+    ]
+   ],
+   "basis_float": [
+    [
+     0.0,
+     -3.414213562373095,
+     -1.4142135623730951
+    ],
+    [
+     0.0,
+     -1.4142135623730951,
+     -3.414213562373095
+    ],
+    [
+     2.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "volume": "8 + 8*s",
+   "volume_float": 19.31370849898476,
+   "faces": 8,
+   "face_to_face": true,
+   "no_overlap": true,
+   "coverage_points": 1331,
+   "coverage": true
+  },
+  "verdict": "tiles space by translations (lattice, face to face): proved"
+ },
+ {
+  "solid": "truncated octahedron",
+  "axis": 0,
+  "label": "truncated octahedron (the solid itself, control)",
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 6,
+   "belts": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "parallelohedron": true
+  },
+  "angles": [
+   {
+    "deg": 109.471221,
+    "cos2": "1/9",
+    "sign": -1,
+    "edges": 12,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      125.2644,
+      125.2644
+     ]
+    }
+   },
+   {
+    "deg": 125.26439,
+    "cos2": "1/3",
+    "sign": -1,
+    "edges": 24,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      125.2644,
+      109.4712
+     ]
+    }
+   }
+  ],
+  "angle_test_pass": true,
+  "lattice": null
+ },
+ {
+  "solid": "truncated octahedron",
+  "axis": 4,
+  "label": "truncated octahedron 4-fold",
+  "V": 32,
+  "E": 48,
+  "F": 18,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 7,
+   "belts": [
+    6,
+    6,
+    6,
+    6,
+    8,
+    8,
+    8
+   ],
+   "parallelohedron": false
+  },
+  "angles": [
+   {
+    "deg": 109.471221,
+    "cos2": "1/9",
+    "sign": -1,
+    "edges": 8,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      125.2644,
+      125.2644
+     ]
+    }
+   },
+   {
+    "deg": 125.26439,
+    "cos2": "1/3",
+    "sign": -1,
+    "edges": 24,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      125.2644,
+      109.4712
+     ]
+    }
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "sign": -1,
+    "edges": 8,
+    "completion": null
+   },
+   {
+    "deg": 144.73561,
+    "cos2": "2/3",
+    "sign": -1,
+    "edges": 8,
+    "completion": null
+   }
+  ],
+  "angle_test_pass": false,
+  "angles_without_completion": [
+   135.0,
+   144.7356
+  ],
+  "search_nodes": 24,
+  "lattice": null,
+  "verdict": "no tiling by congruent copies in any arrangement: proved (edge-angle test)"
+ },
+ {
+  "solid": "truncated octahedron",
+  "axis": 3,
+  "label": "truncated octahedron 3-fold",
+  "V": 36,
+  "E": 60,
+  "F": 26,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 7,
+   "belts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    12
+   ],
+   "parallelohedron": false
+  },
+  "angles": [
+   {
+    "deg": 109.471221,
+    "cos2": "1/9",
+    "sign": -1,
+    "edges": 6,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      125.2644,
+      125.2644
+     ]
+    }
+   },
+   {
+    "deg": 125.26439,
+    "cos2": "1/3",
+    "sign": -1,
+    "edges": 18,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      125.2644,
+      109.4712
+     ]
+    }
+   },
+   {
+    "deg": 144.73561,
+    "cos2": "2/3",
+    "sign": -1,
+    "edges": 18,
+    "completion": null
+   },
+   {
+    "deg": 150.0,
+    "cos2": "3/4",
+    "sign": -1,
+    "edges": 12,
+    "completion": null
+   },
+   {
+    "deg": 160.528779,
+    "cos2": "8/9",
+    "sign": -1,
+    "edges": 6,
+    "completion": null
+   }
+  ],
+  "angle_test_pass": false,
+  "angles_without_completion": [
+   144.7356,
+   150.0,
+   160.5288
+  ],
+  "search_nodes": 33,
+  "lattice": null,
+  "verdict": "no tiling by congruent copies in any arrangement: proved (edge-angle test)"
+ },
+ {
+  "solid": "truncated octahedron",
+  "axis": 2,
+  "label": "truncated octahedron 2-fold",
+  "V": 24,
+  "E": 36,
+  "F": 14,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 6,
+   "belts": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "parallelohedron": true
+  },
+  "angles": [
+   {
+    "deg": 109.471221,
+    "cos2": "1/9",
+    "sign": -1,
+    "edges": 12,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      125.2644,
+      125.2644
+     ]
+    }
+   },
+   {
+    "deg": 125.26439,
+    "cos2": "1/3",
+    "sign": -1,
+    "edges": 24,
+    "completion": {
+     "target": "2pi",
+     "with_": [
+      125.2644,
+      109.4712
+     ]
+    }
+   }
+  ],
+  "angle_test_pass": true,
+  "angles_without_completion": [],
+  "search_nodes": 6,
+  "lattice": {
+   "field": "Q",
+   "slide": [
+    "0",
+    "1",
+    "1"
+   ],
+   "basis": [
+    [
+     "-2",
+     "2",
+     "-2"
+    ],
+    [
+     "0",
+     "5",
+     "1"
+    ],
+    [
+     "-4",
+     "0",
+     "0"
+    ]
+   ],
+   "basis_float": [
+    [
+     -2.0,
+     2.0,
+     -2.0
+    ],
+    [
+     0.0,
+     5.0,
+     1.0
+    ],
+    [
+     -4.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "volume": "48",
+   "volume_float": 48.0,
+   "faces": 14,
+   "face_to_face": true,
+   "no_overlap": true,
+   "coverage_points": 1331,
+   "coverage": true
+  },
+  "verdict": "tiles space by translations (lattice, face to face): proved"
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "axis": 0,
+  "label": "truncated cuboctahedron (the solid itself, control)",
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 9,
+   "belts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parallelohedron": false
+  },
+  "angles": [
+   {
+    "deg": 125.26439,
+    "cos2": "1/3",
+    "sign": -1,
+    "edges": 24,
+    "completion": null
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "sign": -1,
+    "edges": 24,
+    "completion": null
+   },
+   {
+    "deg": 144.73561,
+    "cos2": "2/3",
+    "sign": -1,
+    "edges": 24,
+    "completion": null
+   }
+  ],
+  "angle_test_pass": false,
+  "lattice": null
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "axis": 4,
+  "label": "truncated cuboctahedron 4-fold",
+  "V": 48,
+  "E": 72,
+  "F": 26,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 9,
+   "belts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parallelohedron": false
+  },
+  "angles": [
+   {
+    "deg": 125.26439,
+    "cos2": "1/3",
+    "sign": -1,
+    "edges": 24,
+    "completion": null
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "sign": -1,
+    "edges": 24,
+    "completion": null
+   },
+   {
+    "deg": 144.73561,
+    "cos2": "2/3",
+    "sign": -1,
+    "edges": 24,
+    "completion": null
+   }
+  ],
+  "angle_test_pass": false,
+  "angles_without_completion": [
+   125.2644,
+   135.0,
+   144.7356
+  ],
+  "search_nodes": 15,
+  "lattice": null,
+  "verdict": "no tiling by congruent copies in any arrangement: proved (edge-angle test)"
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "axis": 3,
+  "label": "truncated cuboctahedron 3-fold",
+  "V": 60,
+  "E": 90,
+  "F": 32,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 10,
+   "belts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    10,
+    10,
+    10,
+    12
+   ],
+   "parallelohedron": false
+  },
+  "angles": [
+   {
+    "deg": 125.26439,
+    "cos2": "1/3",
+    "sign": -1,
+    "edges": 18,
+    "completion": null
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "sign": -1,
+    "edges": 24,
+    "completion": null
+   },
+   {
+    "deg": 144.73561,
+    "cos2": "2/3",
+    "sign": -1,
+    "edges": 30,
+    "completion": null
+   },
+   {
+    "deg": 150.0,
+    "cos2": "3/4",
+    "sign": -1,
+    "edges": 12,
+    "completion": null
+   },
+   {
+    "deg": 160.528779,
+    "cos2": "8/9",
+    "sign": -1,
+    "edges": 6,
+    "completion": null
+   }
+  ],
+  "angle_test_pass": false,
+  "angles_without_completion": [
+   125.2644,
+   135.0,
+   144.7356,
+   150.0,
+   160.5288
+  ],
+  "search_nodes": 35,
+  "lattice": null,
+  "verdict": "no tiling by congruent copies in any arrangement: proved (edge-angle test)"
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "axis": 2,
+  "label": "truncated cuboctahedron 2-fold",
+  "V": 48,
+  "E": 72,
+  "F": 26,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 9,
+   "belts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parallelohedron": false
+  },
+  "angles": [
+   {
+    "deg": 125.26439,
+    "cos2": "1/3",
+    "sign": -1,
+    "edges": 24,
+    "completion": null
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "sign": -1,
+    "edges": 24,
+    "completion": null
+   },
+   {
+    "deg": 144.73561,
+    "cos2": "2/3",
+    "sign": -1,
+    "edges": 24,
+    "completion": null
+   }
+  ],
+  "angle_test_pass": false,
+  "angles_without_completion": [
+   125.2644,
+   135.0,
+   144.7356
+  ],
+  "search_nodes": 15,
+  "lattice": null,
+  "verdict": "no tiling by congruent copies in any arrangement: proved (edge-angle test)"
+ },
+ {
+  "solid": "truncated icosidodecahedron",
+  "axis": 0,
+  "label": "truncated icosidodecahedron (the solid itself, control)",
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 15,
+   "belts": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "parallelohedron": false
+  },
+  "angles": [
+   {
+    "deg": 142.622632,
+    "cos2": "1/5 + 4/15*p",
+    "sign": -1,
+    "edges": 60,
+    "completion": null
+   },
+   {
+    "deg": 148.282526,
+    "cos2": "2/5 + 1/5*p",
+    "sign": -1,
+    "edges": 60,
+    "completion": null
+   },
+   {
+    "deg": 159.094843,
+    "cos2": "1/3 + 1/3*p",
+    "sign": -1,
+    "edges": 60,
+    "completion": null
+   }
+  ],
+  "angle_test_pass": false,
+  "lattice": null
+ },
+ {
+  "solid": "truncated icosidodecahedron",
+  "axis": 5,
+  "label": "truncated icosidodecahedron 5-fold",
+  "V": 140,
+  "E": 210,
+  "F": 72,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 16,
+   "belts": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    14,
+    14,
+    14,
+    14,
+    14,
+    20
+   ],
+   "parallelohedron": false
+  },
+  "angles": [
+   {
+    "deg": 142.622632,
+    "cos2": "1/5 + 4/15*p",
+    "sign": -1,
+    "edges": 50,
+    "completion": null
+   },
+   {
+    "deg": 148.282526,
+    "cos2": "2/5 + 1/5*p",
+    "sign": -1,
+    "edges": 60,
+    "completion": null
+   },
+   {
+    "deg": 153.434949,
+    "cos2": "4/5",
+    "sign": -1,
+    "edges": 10,
+    "completion": null
+   },
+   {
+    "deg": 159.094843,
+    "cos2": "1/3 + 1/3*p",
+    "sign": -1,
+    "edges": 60,
+    "completion": null
+   },
+   {
+    "deg": 162.0,
+    "cos2": "1/2 + 1/4*p",
+    "sign": -1,
+    "edges": 20,
+    "completion": null
+   },
+   {
+    "deg": 169.187683,
+    "cos2": "8/15 + 4/15*p",
+    "sign": -1,
+    "edges": 10,
+    "completion": null
+   }
+  ],
+  "angle_test_pass": false,
+  "angles_without_completion": [
+   142.6226,
+   148.2825,
+   153.4349,
+   159.0948,
+   162.0,
+   169.1877
+  ],
+  "search_nodes": 48,
+  "lattice": null,
+  "verdict": "no tiling by congruent copies in any arrangement: proved (edge-angle test)"
+ },
+ {
+  "solid": "truncated icosidodecahedron",
+  "axis": 3,
+  "label": "truncated icosidodecahedron 3-fold",
+  "V": 144,
+  "E": 222,
+  "F": 80,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 16,
+   "belts": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    24
+   ],
+   "parallelohedron": false
+  },
+  "angles": [
+   {
+    "deg": 142.622632,
+    "cos2": "1/5 + 4/15*p",
+    "sign": -1,
+    "edges": 48,
+    "completion": null
+   },
+   {
+    "deg": 148.282526,
+    "cos2": "2/5 + 1/5*p",
+    "sign": -1,
+    "edges": 54,
+    "completion": null
+   },
+   {
+    "deg": 155.905157,
+    "cos2": "5/6",
+    "sign": -1,
+    "edges": 12,
+    "completion": null
+   },
+   {
+    "deg": 157.761244,
+    "cos2": "1/4 + 3/8*p",
+    "sign": -1,
+    "edges": 12,
+    "completion": null
+   },
+   {
+    "deg": 159.094843,
+    "cos2": "1/3 + 1/3*p",
+    "sign": -1,
+    "edges": 66,
+    "completion": null
+   },
+   {
+    "deg": 166.717474,
+    "cos2": "3/10 + 2/5*p",
+    "sign": -1,
+    "edges": 12,
+    "completion": null
+   },
+   {
+    "deg": 169.187683,
+    "cos2": "8/15 + 4/15*p",
+    "sign": -1,
+    "edges": 6,
+    "completion": null
+   },
+   {
+    "deg": 172.238756,
+    "cos2": "3/8 + 3/8*p",
+    "sign": -1,
+    "edges": 12,
+    "completion": null
+   }
+  ],
+  "angle_test_pass": false,
+  "angles_without_completion": [
+   142.6226,
+   148.2825,
+   155.9052,
+   157.7612,
+   159.0948,
+   166.7175,
+   169.1877,
+   172.2388
+  ],
+  "search_nodes": 80,
+  "lattice": null,
+  "verdict": "no tiling by congruent copies in any arrangement: proved (edge-angle test)"
+ },
+ {
+  "solid": "truncated icosidodecahedron",
+  "axis": 2,
+  "label": "truncated icosidodecahedron 2-fold",
+  "V": 120,
+  "E": 180,
+  "F": 62,
+  "venkov": {
+   "centrally_symmetric": true,
+   "faces_centrally_symmetric": true,
+   "zones": 15,
+   "belts": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "parallelohedron": false
+  },
+  "angles": [
+   {
+    "deg": 142.622632,
+    "cos2": "1/5 + 4/15*p",
+    "sign": -1,
+    "edges": 60,
+    "completion": null
+   },
+   {
+    "deg": 148.282526,
+    "cos2": "2/5 + 1/5*p",
+    "sign": -1,
+    "edges": 60,
+    "completion": null
+   },
+   {
+    "deg": 159.094843,
+    "cos2": "1/3 + 1/3*p",
+    "sign": -1,
+    "edges": 60,
+    "completion": null
+   }
+  ],
+  "angle_test_pass": false,
+  "angles_without_completion": [
+   142.6226,
+   148.2825,
+   159.0948
+  ],
+  "search_nodes": 15,
+  "lattice": null,
+  "verdict": "no tiling by congruent copies in any arrangement: proved (edge-angle test)"
+ }
+]

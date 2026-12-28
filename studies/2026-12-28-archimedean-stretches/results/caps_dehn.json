@@ -1,0 +1,273 @@
+[
+ {
+  "case": "rhombicosidodecahedron, edge 2",
+  "D": {
+   "A": "-120",
+   "B": "-120"
+  },
+  "nonzero": true,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "tetrahedron + 4 caps, K turned the other way (= cuboctahedron, #49)",
+  "corners": 12,
+  "DP": {
+   "T": "12*sqrt(2)"
+  },
+  "DK": {
+   "T": "12*sqrt(2)"
+  },
+  "DS": {
+   "T": "24*sqrt(2)"
+  },
+  "additive": true,
+  "zero": false,
+  "expected_zero": false,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "octahedron + 4 caps (= truncated tetrahedron, #49)",
+  "corners": 12,
+  "DP": {
+   "T": "-12*sqrt(2)"
+  },
+  "DK": {
+   "T": "6*sqrt(2)"
+  },
+  "DS": {
+   "T": "-6*sqrt(2)"
+  },
+  "additive": true,
+  "zero": false,
+  "expected_zero": false,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "truncated tetrahedron + 4 caps, K turned like the tetrahedron it was cut from (corners towards the triangles)",
+  "corners": 12,
+  "DP": {
+   "T": "-12*sqrt(2)"
+  },
+  "DK": {
+   "T": "12*sqrt(2)"
+  },
+  "DS": {
+   "T": "0"
+  },
+  "additive": true,
+  "zero": true,
+  "expected_zero": true,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "truncated tetrahedron + 4 caps, K turned the other way (corners towards the hexagons; = truncated octahedron)",
+  "corners": 24,
+  "DP": {
+   "T": "-12*sqrt(2)"
+  },
+  "DK": {
+   "T": "12*sqrt(2)"
+  },
+  "DS": {
+   "T": "0"
+  },
+  "additive": true,
+  "zero": true,
+  "expected_zero": true,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "truncated tetrahedron + 4 caps, K in twin position (C3v), corner up",
+  "corners": 18,
+  "DP": {
+   "T": "-12*sqrt(2)"
+  },
+  "DK": {
+   "T": "12*sqrt(2)"
+  },
+  "DS": {
+   "T": "0"
+  },
+  "additive": true,
+  "zero": true,
+  "expected_zero": true,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "truncated tetrahedron + 4 caps, K in twin position (C3v), corner down",
+  "corners": 24,
+  "DP": {
+   "T": "-12*sqrt(2)"
+  },
+  "DK": {
+   "T": "12*sqrt(2)"
+  },
+  "DS": {
+   "T": "0",
+   "N1": "0"
+  },
+  "additive": true,
+  "zero": true,
+  "expected_zero": true,
+  "status": [
+   "certified",
+   "new-basis-angle"
+  ]
+ },
+ {
+  "case": "CONTROL must be nonzero: truncated tetrahedron + tetrahedron of side 3e/2 (not a cap)",
+  "corners": 12,
+  "DP": {
+   "T": "-12*sqrt(2)"
+  },
+  "DK": {
+   "T": "18*sqrt(2)"
+  },
+  "DS": {
+   "T": "6*sqrt(2)"
+  },
+  "additive": true,
+  "zero": false,
+  "expected_zero": false,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "cube + 3 caps, triangle perpendicular to a 3-fold axis (C3v)",
+  "corners": 15,
+  "DP": {},
+  "DK": {},
+  "DS": {
+   "T": "0"
+  },
+  "additive": true,
+  "zero": true,
+  "expected_zero": true,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "cube + 4 caps, K inscribed (Td)",
+  "corners": 16,
+  "DP": {},
+  "DK": {
+   "T": "12"
+  },
+  "DS": {
+   "T": "12"
+  },
+  "additive": true,
+  "zero": false,
+  "expected_zero": false,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "truncated octahedron + 3 caps, triangle perpendicular to a 3-fold axis (C3v)",
+  "corners": 24,
+  "DP": {
+   "T": "0"
+  },
+  "DK": {},
+  "DS": {
+   "T": "0"
+  },
+  "additive": true,
+  "zero": true,
+  "expected_zero": true,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "truncated octahedron + 4 caps, K inscribed (Td)",
+  "corners": 24,
+  "DP": {
+   "T": "0"
+  },
+  "DK": {
+   "T": "6*sqrt(2)"
+  },
+  "DS": {
+   "T": "6*sqrt(2)"
+  },
+  "additive": true,
+  "zero": false,
+  "expected_zero": false,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "dodecahedron + 3 caps, #49 position",
+  "corners": 36,
+  "DP": {
+   "A": "30 - 30*sqrt(5)"
+  },
+  "DK": {},
+  "DS": {
+   "N2": "0",
+   "N3": "0",
+   "N4": "0",
+   "A": "30 - 30*sqrt(5)",
+   "T": "0",
+   "N5": "0"
+  },
+  "additive": true,
+  "zero": false,
+  "expected_zero": false,
+  "status": [
+   "certified",
+   "new-basis-angle"
+  ]
+ },
+ {
+  "case": "icosahedron + 4 caps, K inscribed (#49 position)",
+  "corners": 24,
+  "DP": {
+   "A": "-60",
+   "B": "-120"
+  },
+  "DK": {
+   "T": "12"
+  },
+  "DS": {
+   "A": "-60",
+   "B": "-120",
+   "T": "12"
+  },
+  "additive": true,
+  "zero": false,
+  "expected_zero": false,
+  "status": [
+   "certified"
+  ]
+ },
+ {
+  "case": "snub cube (numerical)",
+  "angle_sum": "156.1728901411338349721602907151835865343",
+  "relation_three_caps": null,
+  "relation_four_caps": null
+ },
+ {
+  "case": "snub dodecahedron (numerical)",
+  "angle_sum": "418.0338999685709411468911168991216161018",
+  "relation_three_caps": null,
+  "relation_four_caps": null
+ }
+]

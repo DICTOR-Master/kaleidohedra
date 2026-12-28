@@ -1,0 +1,18 @@
+[
+ [
+  "MUST PASS: the tetrahedron with three caps on a triangle turned against its base is J3 (triangular cupola), #49",
+  true
+ ],
+ [
+  "MUST FAIL as a cap: the same triangle at side 3e/2 has edge lengths [1.0, 1.5] (not all e)",
+  true
+ ],
+ [
+  "MUST FAIL as a symmetric position: turned triangle keeps C1 (order 1), fixed by symmetry = False; the solid is still equal-edged (True) but not J3 ([], regular-faced False)",
+  true
+ ],
+ [
+  "MUST FAIL: a triangle that is not equilateral is refused (is_regular_simplex)",
+  true
+ ]
+]

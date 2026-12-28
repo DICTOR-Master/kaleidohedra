@@ -1,0 +1,8 @@
+snub cube: |Sym| = 24; 18 positions built, 5 classes (3 triangle, 2 tetrahedron)
+PASS snub cube                    3 caps D3  ( 6; full   6) V= 42 E= 93 F= 53 eq=True reg=False {'triangle': 30, 'square': 6, 'rhombus 12.24/167.76': 3, 'rhombus 48.14/131.86': 6, 'rhombus 51.47/128.53': 6, '6-gon from a triangle and a cap triangle': 2} known=[] sqrt1 ['D3: corners on 2-fold axes']
+PASS snub cube                    3 caps D3  ( 6; full   6) V= 36 E= 81 F= 47 eq=True reg=False {'triangle': 30, 'rhombus 80.79/99.21': 6, 'square': 6, 'rhombus 82.77/97.23': 3, '6-gon from a triangle and a cap triangle': 2} known=[] sqrt1 ['D3: corners on 2-fold axes']
+PASS snub cube                    4 caps T   (12; full  12) V= 36 E= 72 F= 38 eq=True reg=False {'triangle': 28, '6-gon from a square': 6, '6-gon from a triangle and a cap triangle': 4} known=[] sqrt1 ['#49: tetrahedron inscribed in the coordinate cube', 'D2: 2-fold axes of K on three perpendicular 2-fold axes']
+PASS snub cube                    3 caps C3  ( 3; full   3) V= 36 E= 75 F= 41 eq=True reg=False {'triangle': 27, 'square': 3, '5-gon from a triangle': 3, 'rhombus 42.49/137.51': 3, '6-gon from a square': 3, '6-gon from a triangle and a cap triangle': 2} known=[] sqrt1 ['#49: a face of the tetrahedron inscribed in the coordinate cube']
+PASS snub cube                    4 caps D2  ( 4; full   4) V= 44 E=100 F= 58 eq=True reg=False {'triangle': 36, '6-gon from a square': 2, 'rhombus 47.51/132.49': 4, 'rhombus 57.56/122.44': 4, 'rhombus 73.80/106.20': 4, 'rhombus 2.51/177.49': 2, 'rhombus 87.49/92.51': 2, 'square': 4} known=[] sqrt2 ['D2: 2-fold axes of K on three perpendicular 2-fold axes']
+snub cube: 5 cap solids, 5 pass; 4 s
+FINAL ok

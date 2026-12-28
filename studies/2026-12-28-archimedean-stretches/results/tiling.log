@@ -1,0 +1,50 @@
+cube: itself: parallelohedron True belts [4, 4, 4]; edge-angle test passes: [(90.0, {'target': '2pi', 'with_': [90.0, 90.0, 90.0]})]
+PASS cube 4-fold: three face vectors form a lattice basis with |det| = volume (exact), every face vector an integer combination
+PASS cube 4-fold: every face is the opposite face moved by its face vector (face to face, exact)
+PASS cube 4-fold: no overlap: a face plane of S separates S from S + t for all 728 lattice vectors t != 0 with |n_i| <= 4 (exact); longer vectors cannot overlap (norm bound 2.45 < 4)
+PASS cube 4-fold: coverage: each of 1331 rational points of a box lies in a lattice translate of S (exact point tests)
+cube 4-fold: F=6 central=True faces central=True belts=[4, 4, 4] -> parallelohedron True; 1 dihedral angles [90.0]; without completion: []; nodes 4
+   VERDICT cube 4-fold: tiles space by translations (lattice, face to face): proved
+PASS cube 3-fold: three face vectors form a lattice basis with |det| = volume (exact), every face vector an integer combination
+PASS cube 3-fold: every face is the opposite face moved by its face vector (face to face, exact)
+PASS cube 3-fold: no overlap: a face plane of S separates S from S + t for all 728 lattice vectors t != 0 with |n_i| <= 4 (exact); longer vectors cannot overlap (norm bound 3.31 < 4)
+PASS cube 3-fold: coverage: each of 1331 rational points of a box lies in a lattice translate of S (exact point tests)
+cube 3-fold: F=12 central=True faces central=True belts=[6, 6, 6, 6] -> parallelohedron True; 3 dihedral angles [90.0, 120.0, 135.0]; without completion: []; nodes 11
+   VERDICT cube 3-fold: tiles space by translations (lattice, face to face): proved
+PASS cube 2-fold: three face vectors form a lattice basis with |det| = volume (exact), every face vector an integer combination
+PASS cube 2-fold: every face is the opposite face moved by its face vector (face to face, exact)
+PASS cube 2-fold: no overlap: a face plane of S separates S from S + t for all 728 lattice vectors t != 0 with |n_i| <= 4 (exact); longer vectors cannot overlap (norm bound 2.61 < 4)
+PASS cube 2-fold: coverage: each of 1331 rational points of a box lies in a lattice translate of S (exact point tests)
+cube 2-fold: F=8 central=True faces central=True belts=[4, 4, 4, 6] -> parallelohedron True; 2 dihedral angles [90.0, 135.0]; without completion: []; nodes 6
+   VERDICT cube 2-fold: tiles space by translations (lattice, face to face): proved
+truncated octahedron: itself: parallelohedron True belts [6, 6, 6, 6, 6, 6]; edge-angle test passes: [(109.471, {'target': '2pi', 'with_': [125.2644, 125.2644]}), (125.264, {'target': '2pi', 'with_': [125.2644, 109.4712]})]
+truncated octahedron 4-fold: F=18 central=True faces central=True belts=[6, 6, 6, 6, 8, 8, 8] -> parallelohedron False; 4 dihedral angles [109.47, 125.26, 135.0, 144.74]; without completion: [135.0, 144.7356]; nodes 24
+   VERDICT truncated octahedron 4-fold: no tiling by congruent copies in any arrangement: proved (edge-angle test)
+truncated octahedron 3-fold: F=26 central=True faces central=True belts=[8, 8, 8, 8, 8, 8, 12] -> parallelohedron False; 5 dihedral angles [109.47, 125.26, 144.74, 150.0, 160.53]; without completion: [144.7356, 150.0, 160.5288]; nodes 33
+   VERDICT truncated octahedron 3-fold: no tiling by congruent copies in any arrangement: proved (edge-angle test)
+PASS truncated octahedron 2-fold: three face vectors form a lattice basis with |det| = volume (exact), every face vector an integer combination
+PASS truncated octahedron 2-fold: every face is the opposite face moved by its face vector (face to face, exact)
+PASS truncated octahedron 2-fold: no overlap: a face plane of S separates S from S + t for all 728 lattice vectors t != 0 with |n_i| <= 4 (exact); longer vectors cannot overlap (norm bound 2.92 < 4)
+PASS truncated octahedron 2-fold: coverage: each of 1331 rational points of a box lies in a lattice translate of S (exact point tests)
+truncated octahedron 2-fold: F=14 central=True faces central=True belts=[6, 6, 6, 6, 6, 6] -> parallelohedron True; 2 dihedral angles [109.47, 125.26]; without completion: []; nodes 6
+   VERDICT truncated octahedron 2-fold: tiles space by translations (lattice, face to face): proved
+truncated cuboctahedron: itself: parallelohedron False belts [8, 8, 8, 8, 8, 8, 8, 8, 8]; edge-angle test FAILS: [(125.264, None), (135.0, None), (144.736, None)]
+truncated cuboctahedron 4-fold: F=26 central=True faces central=True belts=[8, 8, 8, 8, 8, 8, 8, 8, 8] -> parallelohedron False; 3 dihedral angles [125.26, 135.0, 144.74]; without completion: [125.2644, 135.0, 144.7356]; nodes 15
+   VERDICT truncated cuboctahedron 4-fold: no tiling by congruent copies in any arrangement: proved (edge-angle test)
+truncated cuboctahedron 3-fold: F=32 central=True faces central=True belts=[8, 8, 8, 8, 8, 8, 10, 10, 10, 12] -> parallelohedron False; 5 dihedral angles [125.26, 135.0, 144.74, 150.0, 160.53]; without completion: [125.2644, 135.0, 144.7356, 150.0, 160.5288]; nodes 35
+   VERDICT truncated cuboctahedron 3-fold: no tiling by congruent copies in any arrangement: proved (edge-angle test)
+truncated cuboctahedron 2-fold: F=26 central=True faces central=True belts=[8, 8, 8, 8, 8, 8, 8, 8, 8] -> parallelohedron False; 3 dihedral angles [125.26, 135.0, 144.74]; without completion: [125.2644, 135.0, 144.7356]; nodes 15
+   VERDICT truncated cuboctahedron 2-fold: no tiling by congruent copies in any arrangement: proved (edge-angle test)
+truncated icosidodecahedron: itself: parallelohedron False belts [12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]; edge-angle test FAILS: [(142.623, None), (148.283, None), (159.095, None)]
+truncated icosidodecahedron 5-fold: F=72 central=True faces central=True belts=[12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 14, 14, 14, 14, 14, 20] -> parallelohedron False; 6 dihedral angles [142.62, 148.28, 153.43, 159.09, 162.0, 169.19]; without completion: [142.6226, 148.2825, 153.4349, 159.0948, 162.0, 169.1877]; nodes 48
+   VERDICT truncated icosidodecahedron 5-fold: no tiling by congruent copies in any arrangement: proved (edge-angle test)
+truncated icosidodecahedron 3-fold: F=80 central=True faces central=True belts=[12, 12, 12, 12, 12, 12, 14, 14, 14, 14, 14, 14, 14, 14, 14, 24] -> parallelohedron False; 8 dihedral angles [142.62, 148.28, 155.91, 157.76, 159.09, 166.72, 169.19, 172.24]; without completion: [142.6226, 148.2825, 155.9052, 157.7612, 159.0948, 166.7175, 169.1877, 172.2388]; nodes 80
+   VERDICT truncated icosidodecahedron 3-fold: no tiling by congruent copies in any arrangement: proved (edge-angle test)
+truncated icosidodecahedron 2-fold: F=62 central=True faces central=True belts=[12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12] -> parallelohedron False; 3 dihedral angles [142.62, 148.28, 159.09]; without completion: [142.6226, 148.2825, 159.0948]; nodes 15
+   VERDICT truncated icosidodecahedron 2-fold: no tiling by congruent copies in any arrangement: proved (edge-angle test)
+PASS CONTROL must pass: the cube and the truncated octahedron themselves are parallelohedra (belts 4; 6) and pass the edge-angle test
+PASS CONTROL must fail: the truncated cuboctahedron and truncated icosidodecahedron themselves are not parallelohedra (belts of 8; belts of 12) and fail the edge-angle test (they do not tile alone)
+PASS CONTROL must pass: every stretch that is a parallelohedron passes the edge-angle test (a tiler must)
+PASS CONTROL known tilers: cube 4-fold (box), cube 3-fold (rhombic-dodecahedron type), cube 2-fold (hexagonal prism), truncated octahedron 2-fold (lengthened zone) are parallelohedra with an exact lattice
+12 stretches; checks 20/20; 11 s
+FINAL ok

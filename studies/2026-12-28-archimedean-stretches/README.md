@@ -1,7 +1,7 @@
 # Archimedean stretches, first step: every Platonic and Archimedean solid stretched along every rotation axis (28 Dec 2026)
 
 Concordance gap #49, "Archimedean stretches and caps; prior art for the five-fold stretch" (open). DICTO, 28 Dec 2026: "yes ... try the stretches".
-With Claude (Anthropic). Status: first step done (stretches along symmetry axes, exact); caps not started; tiling leads only.
+With Claude (Anthropic). Status: stretches along symmetry axes done (28 Dec, exact); caps in symmetric positions done and the Dehn-zero stretches tested for space-filling (29 Dec, exact; two sections near the end).
 
 **Known / new.** Known: the construction (P plus a segment, the Minkowski sum) is classical, and its use as a design tool on Platonic and
 Archimedean seeds is George Hart's *zonish polyhedra* (1998). Hart shows exactly one single-segment case: the icosidodecahedron plus one
@@ -147,10 +147,10 @@ dodecahedron 5-fold telescoped): D(S) = D(P) exactly in all 9.
 
 So a stretch has Dehn invariant zero exactly when its solid does. Among the 18, these are the cube, truncated octahedron, truncated cuboctahedron and truncated icosidodecahedron (exact,
 studies/2026-12-09-dehn-zero-census). Exact nonzero: T, O, CO, TT, D, I, TI, TD, ID (studies/2026-12-22-dehn-table, Table A), and TC = 12 ⊗ T, RCO = −12 ⊗ T
-(edge 1; from cos 2θ = −1/3 resp. 1/3). Nonzero only numerically: RID, SC, SD (census, PSLQ). Dehn zero is necessary for a tiling by copies; it is not sufficient.
+(edge 1; from cos 2θ = −1/3 resp. 1/3). Nonzero only numerically: SC, SD (census, PSLQ); RID is exact since 29 Dec (−60 ⊗ A − 60 ⊗ B, `caps_dehn.py`). Dehn zero is necessary for a tiling by copies; it is not sufficient.
 - Known tilers: cube 4-fold (box), cube 2-fold (right hexagonal prism), cube 3-fold (4-zone zonohedron, rhombic-dodecahedron type), truncated octahedron 2-fold (one zone of the
   truncated octahedron lengthened: still a parallelohedron, Fedorov). All tile by translations (classical).
-- **LEADS (unresolved):** truncated octahedron 3-fold and 4-fold (Dehn zero; 26 and 18 faces, more than the 14 a parallelohedron can have, so no
+- **LEADS (settled 29 Dec, see "Tiling tests of the Dehn-zero stretches": none of the eight fills space in any arrangement):** truncated octahedron 3-fold and 4-fold (Dehn zero; 26 and 18 faces, more than the 14 a parallelohedron can have, so no
   tiling by translations alone; tilings with turned copies untested). Truncated cuboctahedron 3-fold/4-fold/2-fold and truncated icosidodecahedron 3-fold/5-fold/2-fold (Dehn zero;
   the solids themselves fail the local edge-angle test, so the stretches' new angles should be tested next).
 
@@ -171,16 +171,225 @@ studies/2026-12-09-dehn-zero-census). Exact nonzero: T, O, CO, TT, D, I, TI, TD,
   icosidodecahedron five-fold stretch = J43. Hart's figures do not include the single five-fold stretch of the dodecahedron (only D + 6 and D + 10 zones),
   so #49's open question 2 stays as #49 states it: not found in the sources checked.
 
-## Not done in this step (named obstacles)
-- Caps (three and four caps on Archimedean solids): not started. The first step was the stretches.
-- Directions other than rotation axes (e.g. mirror-plane directions, face diagonals of the cube for the icosahedral solids as in #49): not listed. Here the axis classes are
-  finite; general directions give a continuum. Next: the finitely many face-structure types of #49's direction sphere per solid.
-- Exact coordinates of the equal-edged stretch itself (λ = e/|a|) are not stored in the field. They need √3 or √(φ + 2). Proposition 1 makes the face structure exact
-  without them; only the drawings and the numeric cross-checks use λ.
-- Tiling of the Dehn-zero leads: not tested.
+## Caps (29 Dec)
+
+DICTO, 29 Dec 2026: caps unparked. #49's open question 1 asks which caps of the Archimedean solids are known and which are new.
+
+**Known / new.** Known: the construction is the Minkowski sum P ⊕ K with K a regular triangle or tetrahedron (classical); #49 §5 gives the dodecahedron
+(29 and 34 faces) and names the Platonic cases J3, cuboctahedron and truncated tetrahedron. "Tetrahedron + its reflected copy = cuboctahedron" is on MathWorld
+(Cuboctahedron). The cube with four caps is the equilateral chamfered tetrahedron (MathWorld, Chamfered Tetrahedron: 4 triangles, 6 equilateral hexagons).
+Sums of Wythoff solids of one reflection group are classical (weight polytopes: P(λ + μ) = P(λ) + P(μ)); the identity "truncated tetrahedron + reflected
+tetrahedron = truncated octahedron" found below is a case of it, and was not found stated in the sources checked. New here: the exact table of all 114 cap
+solids of the 13 Archimedean solids in symmetric positions (39 equal-edged, 1 regular-faced, 21 with Dehn invariant zero), with the 46 of the Platonic solids.
+**113 of the 114 Archimedean rows were not found named or described in the sources checked** (the exception is the truncated octahedron).
+
+**Definition used (#49 §5, quoted).** "Instead of sliding along a line, put a dodecahedron at each corner of a triangle or a tetrahedron and wrap them
+together." Corollary: "Wrapping dodecahedra placed at the corners of an equilateral triangle or a regular tetrahedron of side 1, in the directions of
+neighbouring cubes of Euclid's lattice, at distance 1, gives solids with every edge 1 ..." So: n caps on a solid P of edge e is
+S = hull(P + k₁, …, P + kₙ) = P ⊕ K, K the equilateral triangle (three caps) or regular tetrahedron (four caps) of side e with corners kᵢ. #49 leaves the
+position of K free (cube directions for the dodecahedron; "turned the other way", "turned against its base" for the tetrahedron).
+
+**Which positions (classes by symmetry).** A position of K is listed when the symmetries of P that keep K (up to a shift) leave only finitely many
+positions with that symmetry: the kept group has two elements with different axes (rotation axis or mirror normal). For the triangle (symmetry D3h) such a
+group contains D3, C3v or C2v; for the tetrahedron (Td) it contains D2, C3v or C2v. So every such position is one of:
+- triangle ⊥ a 3-fold axis of P with its corners on 2-fold axes (D3) or in mirror planes (C3v); triangle in a mirror plane of P with one corner on a 2-fold
+  axis of that plane (C2v);
+- tetrahedron with its three 2-fold axes on three perpendicular 2-fold axes of P (D2 or more: the inscribed position, and that position turned 45° about a
+  4-fold axis); with one 3-fold axis on a 3-fold axis of P and mirror planes shared (C3v); with one 2-fold axis on a 2-fold axis of P and both mirror planes
+  through it shared (C2v).
+
+`caps.py` builds all of these over every axis and mirror of P, and takes classes under the full symmetry group of P. Counts (also derived by hand from the
+subgroups, and checked): tetrahedral solids 4 + 4 (triangle + tetrahedron), octahedral 6 + 4, icosahedral 4 + 4, snub cube 2 + 2, snub dodecahedron 2 + 2.
+#49's own position (K inscribed in the cube of the three perpendicular 2-fold axes, or one face of that tetrahedron) is added for every solid. For the
+tetrahedral and octahedral solids it is one of the symmetric positions. For the icosahedral solids and the snubs its triangle keeps only C3 and is **not**
+fixed by symmetry; these 10 rows (8 Archimedean) are marked. Positions with less symmetry form continuous families and are not listed (see "Not done").
+
+**Method (exact; scripts `nfext.py`, `caps.py`, `caps_merge.py`, `caps_dehn.py`).**
+- K has exact corners in the field of P or a quadratic extension by √2, √3 or √6 (`nfext.py`: the extension as a simple field with its minimal
+  polynomial from exact linear algebra, irreducibility checked; fields up to degree 6). Each K is checked exactly to be regular.
+- **Proposition 1′.** The face structure of P ⊕ λK is the same for every λ > 0 (normal fan = common refinement of the fans of P and K). So the exact hull
+  for a rational λ near e/side(K) gives the face structure of the true caps; a float hull at the true size is a cross-check (160/160 agree).
+- Every face is read exactly as F_P(n) + F_K(n): a face of P, a cap triangle, a parallelogram edge + edge (a rhombus at the true size, cos² exact; a
+  square iff perpendicular), or a face of one widened by an edge or a face of the other. Every edge is an edge of P (e), an edge of K (e) or both merged
+  (2e). S is equal-edged iff it has no merged edge.
+- Regular faces are decided exactly at the true size without leaving the field: a face is regular iff no side is merged and all turning cosines agree;
+  a cosine between an edge of P and an edge of K is compared by its exact square (d·k)²/(e²s²) and sign.
+- Symmetry kept: the elements of Sym(P) that keep K, exact. The full symmetry of the true solid is counted numerically.
+- Identity: regular-faced results against the app's 124 reference solids (92 Johnson, Platonic, Archimedean, prisms, antiprisms), as for the stretches.
+- Runs on the compute host, short runs: `caps.py` about 3 min in all (two runs), `caps_merge.py` seconds, `caps_dehn.py` 52 s.
+  Logs: `results/caps.log` (17/17, FINAL ok), `results/caps/*.log` (one per solid, FINAL ok), `results/caps_dehn.log` (16/16, FINAL ok).
+
+**Controls (all behave as they must).**
+- #49 reproduced: tetrahedron with three caps on a triangle turned against its base = J3; with four caps on the tetrahedron turned the other way =
+  cuboctahedron; octahedron with four caps = truncated tetrahedron; dodecahedron in the cube position: 12 pentagons, 15 rhombi, 2 triangles (29 faces) and
+  12 pentagons, 18 rhombi, 4 triangles (34 faces), every edge e; icosahedron with three and four caps in the cube position: every edge e (Figure 6).
+- Must fail, and do: the tetrahedron with the triangle turned the same way as its base is rejected as J3 (one face of side 2e); a cap triangle of side
+  3e/2 is rejected (edge lengths e and 1.5e); the J3 triangle turned by a rational (3, 4, 5) rotation is rejected as a symmetric position (kept group C1); a
+  triangle that is not equilateral is refused; the cuboctahedron has the face counts of J27 but is not congruent to it.
+
+**Results.** Full table: `results/caps-table.md` (114 Archimedean and 46 Platonic rows: position, kept symmetry, faces, V, E, F, edges, regular faces,
+identity, Dehn); all data with corners and faces: `results/caps.json`. Per solid:
+
+| solid | three caps: classes | equal-edged | four caps: classes | equal-edged | regular-faced | Dehn zero | faces (min–max) |
+|---|---|---|---|---|---|---|---|
+| truncated tetrahedron | 4 | 0 | 4 | 1 | 1 (truncated octahedron) | 4 (all four caps) | 8–20 |
+| cuboctahedron | 6 | 3 | 4 | 1 | 0 | 0 | 14–26 |
+| truncated cube | 6 | 1 | 4 | 0 | 0 | 0 | 14–32 |
+| truncated octahedron | 6 | 3 | 4 | 1 | 0 | 6 (all three caps) | 14–34 |
+| rhombicuboctahedron | 6 | 1 | 4 | 1 | 0 | 0 | 26–38 |
+| truncated cuboctahedron | 6 | 1 | 4 | 0 | 0 | 6 (all three caps) | 26–46 |
+| snub cube | 3 | 3 | 2 | 2 | 0 | 0 (numerical only) | 38–58 |
+| icosidodecahedron | 5 | 2 | 4 | 1 | 0 | 0 | 32–48 |
+| truncated dodecahedron | 5 | 2 | 4 | 1 | 0 | 0 | 35–65 |
+| truncated icosahedron | 5 | 2 | 4 | 1 | 0 | 0 | 35–57 |
+| rhombicosidodecahedron | 5 | 2 | 4 | 1 | 0 | 0 | 62–90 |
+| truncated icosidodecahedron | 5 | 2 | 4 | 1 | 0 | 5 (all three caps) | 62–102 |
+| snub dodecahedron | 4 | 4 | 2 | 2 | 0 | 0 (numerical only) | 107–122 |
+| **13 Archimedean solids** | **66** | **26** | **48** | **13** | **1** | **21** | |
+| tetrahedron | 4 | 2 | 4 | 2 | 2 (J3, cuboctahedron) | 0 | 4–14 |
+| cube | 6 | 4 | 4 | 2 | 0 | 6 (all three caps) | 8–19 |
+| octahedron | 6 | 3 | 4 | 2 | 1 (truncated tetrahedron) | 0 | 8–20 |
+| dodecahedron | 5 | 2 | 4 | 1 | 0 | 0 | 17–34 |
+| icosahedron | 5 | 2 | 4 | 2 | 0 | 0 | 23–35 |
+| **5 Platonic solids** | **26** | **13** | **20** | **9** | **3** | **6** | |
+
+**Summary.**
+- 114 cap solids on the Archimedean solids (66 with three caps, 48 with four), 106 in positions fixed by symmetry and 8 in #49's cube position;
+  **39 equal-edged** (26 + 13). The other 75 have an edge of K along an edge of P.
+- **Regular-faced: exactly 1 of 114.** The truncated tetrahedron with four caps at the corners of a tetrahedron turned the other way (the caps point at the
+  hexagon faces) is the **truncated octahedron**: 6 squares, 8 hexagons, every edge e; its full symmetry (order 48) is larger than the kept group Td (24),
+  the only such row. No cap solid of an Archimedean solid is a Johnson solid. Among the Platonic rows the regular-faced ones are the three #49 already
+  names (J3, cuboctahedron, truncated tetrahedron).
+- Kept symmetry of the 114: C2v 42, C3v 29, D3 14, Td 7, T 8, D2d 5, D2 1, C3 8 (the rows not fixed by symmetry).
+- Other identities (not regular-faced): the cube with four caps in the inscribed position is the equilateral chamfered tetrahedron (4 triangles, 6
+  equilateral hexagons; matched by face counts, Td and equal edges; no reference corners to compare). The tetrahedron with four caps turned the same way is
+  the tetrahedron of edge 2e. The truncated tetrahedron with four caps turned the same way as the tetrahedron it was cut from (corners towards the triangles) is the
+  tetrahedron of edge 4e with its four corners of edge e cut off (4 triangles, 4 hexagons with sides 2e, e, 2e, e, 2e, e). The cube with three caps in a mirror plane ⊥ a 4-fold axis is a right prism of
+  height e over a hexagon (corner on a 4-fold axis) or a heptagon (corner on a 2-fold axis).
+
+**Dehn invariant.** **Proposition 3.** For convex P and K (K may be flat), D(P ⊕ K) = D(P) + D(K). *Proof.* The normal arc of an edge d of P (the great-circle
+arc of outward normals, of length π − θ_d) is cut by the normal fan of K into m pieces. Each piece is the normal arc of one edge of P ⊕ K parallel to d, of
+length |d|, or |d| + |k| where the piece is shared with the normal arc of a parallel edge k of K. The pieces have exterior angles summing to π − θ_d, so their
+dihedral angles sum to mπ − (π − θ_d) ≡ θ_d modulo π. The same holds for the edges of K, and a shared piece splits linearly:
+(|d| + |k|) ⊗ α = |d| ⊗ α + |k| ⊗ α. Every edge of P ⊕ K arises this way. For a flat triangle each edge has a half-circle of normals, dihedral angle 0, so D(K) = 0. ∎
+(Again Minkowski additivity of a degree-1 valuation, McMullen; not claimed as new. Proposition 2 is the case K = a segment.)
+- **Three caps:** D = D(P). Zero exactly for the cube, truncated octahedron, truncated cuboctahedron and truncated icosidodecahedron in every position
+  (6 + 6 + 6 + 5 rows), nonzero for the others.
+- **Four caps:** D = D(P) + 6e ⊗ T, T = arccos(1/3). With the Dehn table (edge 1: tetrahedron 6, octahedron −12, cuboctahedron 12, truncated tetrahedron −6,
+  truncated cube 12, rhombicuboctahedron −12 on T; the icosahedral solids on A and B) this is zero iff D(P) = −6e ⊗ T: **the truncated tetrahedron alone,
+  in all four positions.** One of them is the truncated octahedron; the other three are new Dehn-zero solids.
+- Exact for every row except the two snubs. The rhombicosidodecahedron, numerical only in the stretch step, is now exact: D = −60 ⊗ A − 60 ⊗ B at edge 1
+  (`caps_dehn.py`, all angle relations certified), so nonzero. Snub cube and snub dodecahedron: no rational relation between π and the sum of the dihedral
+  angles, or that sum plus 6T, with coefficients up to 10⁶ at 80 digits: nonzero numerically only.
+- Exact engine controls (`caps_dehn.py`, corners of S only, true size): D(S) = D(P) + D(K) in 13 of 13 cases: cuboctahedron, truncated tetrahedron, all four
+  truncated-tetrahedron four-caps (each exactly 0), cube and truncated octahedron with three caps (0) and four caps (12 and 6√2 on T), dodecahedron with
+  three caps in #49's position (= D(dodecahedron)), icosahedron with four caps. Must be nonzero, and is: the truncated tetrahedron plus a tetrahedron of
+  side 3e/2 (6√2 ⊗ T at edge 2√2).
+- **Screen of the 27 Dehn-zero cap solids** (edge-angle test of the next section; necessary for any tiling by congruent copies): 17 fail, so they fill
+  space in no arrangement: all 6 three-caps of the truncated cuboctahedron, all 5 of the truncated icosidodecahedron, 5 of the 6 of the truncated octahedron,
+  and the truncated tetrahedron with four caps in the C3v position with the corner towards a triangle. **10 pass:** the truncated octahedron (known space-filler: must
+  pass, does), and 9 leads: the six three-caps of the cube, the truncated octahedron with three caps ⊥ a 3-fold axis with corners in mirror planes (14
+  faces), and the truncated tetrahedron with four caps turned the same way (the cut tetrahedron above) and in the C3v position with the corner towards a hexagon (14 faces).
+  None of the 9 is centrally symmetric, so none tiles by translations alone (Venkov–McMullen); with turned copies: not tested.
+
+**Prior art (sources checked, 29 Dec 2026).** Reference library, four meaning searches (`results/ask-library-caps.txt`: Minkowski sum of a polyhedron and a
+regular tetrahedron; and an equilateral triangle; truncated octahedron as a sum of truncated tetrahedron and tetrahedron; equilateral chamfered
+tetrahedron): no hit describes a cap solid. The 28 Dec searches and #49's Appendix C stand. Web, five searches: MathWorld "Cuboctahedron" (the Minkowski sum
+of a regular tetrahedron and its reflection is a cuboctahedron); MathWorld "Chamfered Tetrahedron" (equilateral form); Wikipedia (cube + truncated
+octahedron = truncated cuboctahedron); Backman–Castillo, arXiv 2608.22541 (polytopal bases; abstract read, no cap identity). These are read from the search
+results except the arXiv abstract; Hart–Picciotto's sums of tetrahedra (#49 [6]) did not come up. No source found describes the sum of an Archimedean solid with a triangle or a tetrahedron as a family, or the truncated
+octahedron as truncated tetrahedron + tetrahedron. Since the constructions are simple they may exist unnamed; the 113 rows are presented on that understanding.
+**Consequence for #49:** at its next version, credit MathWorld for tetrahedron + reflected tetrahedron = cuboctahedron, and answer open question 1 with this table.
+
+## Tiling tests of the Dehn-zero stretches (29 Dec)
+
+DICTO, 29 Dec 2026: tiling tests unparked. The 12 stretches with Dehn invariant zero (cube, truncated octahedron, truncated cuboctahedron, truncated
+icosidodecahedron; 3 axes each). **All 12 are settled: 4 fill space by translations (lattice given), 8 fill space in no arrangement at all.**
+
+**Known / new.** Known: the three theorems used (below); the four tilers (box, hexagonal prism, the rhombic-dodecahedron-type zonohedron, the truncated
+octahedron with a lengthened zone: Fedorov's parallelohedra with unequal zones). New here: the eight negative verdicts, each a two-line exact check; they are
+elementary consequences of the edge-angle condition and are not claimed beyond that.
+
+**Method (`tiling.py`, exact).**
+1. **Translations.** Venkov 1954 and McMullen 1980 (Convex bodies which tile space by translation, Mathematika 27; in the reference library): a convex
+   polytope tiles space by translations iff it is centrally symmetric, its faces are centrally symmetric, and every belt (the faces with an edge parallel
+   to a given edge) has 4 or 6 faces; it then tiles by a lattice, face to face. (For lattice tilings of 3-space the conditions go back to Minkowski 1897;
+   the five types are Fedorov's.) All three conditions are checked exactly. They depend only on the face structure, so they hold or fail for every slide
+   length (Proposition 1). This settles translations completely: where a belt has 8 or more faces there is no tiling by translations, lattice or not.
+2. **The lattice, where the answer is yes**, at the true slide e (field extended by √2 or √3). The lattice is generated by the face vectors
+   t_f = 2 (centre of face f − centre of S). Exact checks: a basis of three face vectors with |det| = volume of S; every face vector an integer combination;
+   every face is the opposite face moved by t_f; a face plane of S separates S from S + t for all 728 lattice vectors t ≠ 0 with coefficients up to 4 (longer
+   ones cannot reach S: norm bound); 1331 rational points of a box are each inside a translate (exact point tests). No overlap for every lattice vector
+   together with volume = det proves the tiling; the point tests are a second check.
+3. **Any arrangement of congruent copies** (turned, mirrored, not face to face): the **edge-angle test.** Take a point x on an edge of one tile, not a corner
+   of any tile and not on an edge of another tile in a different direction (all but finitely many points of the edge). The tiles meeting x are wedges along
+   that edge, or one half-space (x inside a face). So the dihedral angle θ of every edge must satisfy θ + (a sum of dihedral angles of the solid, repeats
+   allowed) = 2π, or = π. If one dihedral angle has no such completion, no tiling by congruent copies exists. Dihedral angles do not depend on the slide
+   length (the face normals do not), so they are exact in the field of P (cos² exact; evaluated at 60 digits). All multisets are searched; a miss by more than
+   10⁻⁹ in floats is a proof that the sum is not 2π or π. The test is necessary only: passing proves nothing.
+
+**Results** (`results/tiling.json`, `results/tiling.log`: 20/20, FINAL ok, 11 s).
+
+| stretch | faces | belts | parallelohedron | dihedral angles (°) | angles with no completion | verdict |
+|---|---|---|---|---|---|---|
+| cube 4-fold (box) | 6 | 4, 4, 4 | yes | 90 | none | **tiles by translations** |
+| cube 3-fold | 12 | 6, 6, 6, 6 | yes | 90, 120, 135 | none | **tiles by translations** |
+| cube 2-fold (hexagonal prism) | 8 | 4, 4, 4, 6 | yes | 90, 135 | none | **tiles by translations** |
+| truncated octahedron 4-fold | 18 | 6, 6, 6, 6, 8, 8, 8 | no | 109.47, 125.26, 135, 144.74 | 135, 144.74 | **no tiling in any arrangement** |
+| truncated octahedron 3-fold | 26 | 8 × 6, 12 | no | 109.47, 125.26, 144.74, 150, 160.53 | 144.74, 150, 160.53 | **no tiling in any arrangement** |
+| truncated octahedron 2-fold | 14 | 6 × 6 | yes | 109.47, 125.26 | none | **tiles by translations** |
+| truncated cuboctahedron 4-fold | 26 | 8 × 9 | no | 125.26, 135, 144.74 | all | **no tiling in any arrangement** |
+| truncated cuboctahedron 3-fold | 32 | 8 × 6, 10 × 3, 12 | no | 125.26, 135, 144.74, 150, 160.53 | all | **no tiling in any arrangement** |
+| truncated cuboctahedron 2-fold | 26 | 8 × 9 | no | 125.26, 135, 144.74 | all | **no tiling in any arrangement** |
+| truncated icosidodecahedron 5-fold | 72 | 12 × 10, 14 × 5, 20 | no | 142.62, 148.28, 153.43, 159.09, 162, 169.19 | all | **no tiling in any arrangement** |
+| truncated icosidodecahedron 3-fold | 80 | 12 × 6, 14 × 9, 24 | no | 142.62, 148.28, 155.91, 157.76, 159.09, 166.72, 169.19, 172.24 | all | **no tiling in any arrangement** |
+| truncated icosidodecahedron 2-fold | 62 | 12 × 15 | no | 142.62, 148.28, 159.09 | all | **no tiling in any arrangement** |
+
+("8 × 6" = six belts of 8 faces. All 12 are centrally symmetric with centrally symmetric faces; only the belts decide.)
+
+Why the eight fail, by hand: every dihedral angle of these solids is above 109°, so an edge can only be shared by three wedges (θ + θ′ + θ″ = 360°; two
+wedges give at most 345°, four at least 437°, and beside a face θ + θ′ = 180° would need θ′ < 71°). For the truncated octahedron stretches the new belt edges have 135° or 144.74° (4-fold),
+144.74°, 150° or 160.53° (3-fold), and no two of the available angles add to 225°, 215.26°, 210° or 199.47°. So the two leads of the stretch step (truncated
+octahedron 3-fold and 4-fold) are closed: they do not fill space, with or without turned copies.
+
+**The four lattices** (exact; coordinates of `geom.py`, cube corners (±1, ±1, ±1) with e = 2, truncated octahedron corners the permutations of (0, ±1, ±2) with e = √2):
+
+| stretch | slide vector | lattice basis | volume = det |
+|---|---|---|---|
+| cube 4-fold | (2, 0, 0) | (4, 0, 0), (0, 2, 0), (0, 0, 2) | 16 |
+| cube 3-fold | (2/√3)(1, 1, 1) | (2/√3, 2/√3, 2 + 2/√3), (−2, 0, 2), (0, −2, 2) | 8 + 8√3 |
+| cube 2-fold | (0, √2, √2) | (2, 0, 0), (0, 2 + √2, √2), (0, √2, 2 + √2) | 8 + 8√2 |
+| truncated octahedron 2-fold | (0, 1, 1) | (−2, 2, −2), (0, 5, 1), (−4, 0, 0) | 48 |
+
+(Signs of basis vectors as in `tiling.json`, up to ±. Each basis vector is a face vector; the tiling is face to face.)
+
+**Controls.** Must pass, and do: the cube and the truncated octahedron themselves are parallelohedra and pass the edge-angle test; every stretch that is a
+parallelohedron passes the edge-angle test; the four classical tilers get an exact lattice. Must fail, and do: the truncated cuboctahedron and truncated
+icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without completion), which do not fill space alone.
+
+## Not done (named obstacles; updated 29 Dec)
+- Cap positions not fixed by symmetry: only #49's cube position is listed among them (10 rows). The others form continuous families (three turning
+  angles of K). Obstacle: the same as for general stretch directions, one dimension up: a routine for the face-structure cells of the rotation space of K
+  against P.
+- The nine Dehn-zero cap solids that pass the edge-angle test (six three-caps of the cube, one three-cap of the truncated octahedron, two four-caps of the
+  truncated tetrahedron): not tested for space-filling. None tiles by translations alone (not centrally symmetric). Obstacle: a tiling needs turned copies,
+  and a search over crystallographic arrangements has not been written; the edge-angle test cannot decide them.
+- Dehn invariant of the caps of the two snubs: nonzero numerically only. Obstacle: their dihedral angles lie outside the certified basis π, T, A, B; an
+  exact answer needs a proof that the angle sum is not a rational multiple of π.
+- Identity of the cube with four caps as the equilateral chamfered tetrahedron rests on face counts, symmetry and equal edges; no reference corners were
+  compared (the app's reference set has no chamfered tetrahedron).
+- No figures of the cap solids yet (corners and faces of all 160 are in `results/caps.json`, ready for `render.py`).
+- Stretch directions other than rotation axes (e.g. mirror-plane directions, face diagonals of the cube for the icosahedral solids as in #49): not listed.
+  Here the axis classes are finite; general directions give a continuum. Next: the finitely many face-structure types of #49's direction sphere per solid.
+- Exact coordinates of the equal-edged stretch itself (λ = e/|a|) are not stored for all 52 rows. Proposition 1 makes the face structure exact without
+  them; `tiling.py` builds them exactly (field extended by √2 or √3) for the four tilers.
 
 ## Files
 `scripts/` (nf.py, geom.py, sd_find.py, stretch.py, dehn_check.py, render.py, tables.py, dehn_engine/), `results/` (stretches.json: all 52 with exact
 axis vectors, face lists, corners of S_e; stretch.log; dehn_check.*; sd_point.json; table.md; ask-library.txt; app_solids.json = reference corners copied from
 studies/2026-12-09-dehn-zero-census), `figures/` (sheet-platonic, sheet-octahedral, sheet-icosahedral, regular-faced, five-fold), `summary/` (PDF source).
+29 Dec: `scripts/` nfext.py, caps.py, caps_merge.py, caps_dehn.py, tiling.py; `results/` caps.json (all 160 cap solids with position, corners, faces,
+dihedral angles), caps-table.md, caps.log, caps/ (one log per solid, CTRL = controls), caps_dehn.log/.json, tiling.json, tiling.log, ask-library-caps.txt.
+Run 29 Dec: `cd scripts; python caps.py ../results T C O D I TT CO TC TO RCO TCO SC ID TD TI RID TID SD CTRL; python caps_merge.py ../results;
+python caps_dehn.py ../results; python tiling.py ../results` (caps.py writes one json per solid to results/caps/, merged into caps.json; the per-solid json are not kept).
 Run: `cd scripts; python sd_find.py; python stretch.py ../results; python dehn_check.py ../results; python render.py ../results ../figures; python tables.py ../results`.
