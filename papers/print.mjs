@@ -49,6 +49,21 @@ import fs from 'node:fs';
 const b = await chromium.launch({ args: ['--allow-file-access-from-files'] });   // file:// figures may be read back from a canvas (light print)
 const page = await b.newPage();
 await page.goto('file://' + path.join(here, dir, 'paper.html'), { waitUntil: 'load' });
+// Google Scholar layout (DICTO 29 Dec 2026): title the largest text on page 1 at >= 24 pt, then DICTO on its own line at 16 pt
+// directly after the title (before any subtitle paragraph); the meta line keeps the details. OLD_TITLE_STYLE=1 reprints the old layout.
+if (!process.env.OLD_TITLE_STYLE) await page.evaluate(() => {
+  const h1 = document.querySelector('h1'); if (!h1) return;
+  if (parseFloat(getComputedStyle(h1).fontSize) < 32) h1.style.fontSize = '24pt';   // 24 pt = 32 px
+  const meta = document.querySelector('.meta'), b = meta && meta.firstElementChild;
+  const lead = meta && [...meta.childNodes].find(n => n.nodeType !== 3 || n.textContent.trim());
+  if (b && b === lead && b.tagName === 'B' && b.textContent.trim() === 'DICTO') {
+    const by = document.createElement('p'); by.className = 'byline'; by.textContent = 'DICTO';
+    by.style.cssText = 'font: 600 16pt/1.2 "DejaVu Sans", sans-serif; margin: 2pt 0 8pt; color: #111;';
+    h1.after(by); b.remove();
+    const t = [...meta.childNodes].find(n => n.nodeType === 3 && n.textContent.trim());
+    if (t) t.textContent = t.textContent.replace(/^\s*\(([^)]*)\)\s*/, (m, x) => x.charAt(0).toUpperCase() + x.slice(1) + ' ');
+  }
+});
 if (!process.env.FULL_RES) {
   // measure each figure's printed width on a second page laid out at the printed column width (print media), then resample on the real page
   const mm = v => { const m = String(v).match(/^([\d.]+)\s*(mm|in)$/); return m ? (m[2] === 'in' ? m[1] * 25.4 : +m[1]) : NaN; };
