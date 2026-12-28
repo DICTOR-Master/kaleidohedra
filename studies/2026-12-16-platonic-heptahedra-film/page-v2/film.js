@@ -44,7 +44,10 @@ const SHADE = { 0: 0, 1: 0.25, hex: 0.35, facePit: -0.45, cornerPit: -0.3 };   /
 const POINT = { 0: 0.18, 1: -0.3 };   // 0 moved (outward points, the core included), 1 turned (inward points)
 const mixHex = (e, t) => { const ch = [16, 8, 0].map((b) => (e >> b) & 255), to = t > 0 ? 255 : 0, a = Math.abs(t);
   return ch.reduce((h, x) => (h << 8) | Math.round(x + (to - x) * a), 0); };
-const shadeOf = (k, c, tu = 0) => mixHex(mixHex(ELEMENT[k], POINT[tu]), SHADE[c]);
+// DICTO 28 Dec: in the tetrahedron and octahedron the darker inward pieces read as gaps on the black ground (the fill is exact,
+// whole-shells study: 0 overlaps, 0 uncovered points), so their inward shade is only slightly darker than the colour itself
+const POINT_BY = { T: { 0: 0.18, 1: -0.06 }, O: { 0: 0.18, 1: -0.06 } };
+const shadeOf = (k, c, tu = 0) => mixHex(mixHex(ELEMENT[k], (POINT_BY[k] || POINT)[tu]), SHADE[c]);
 
 // ---------- helpers ----------
 function rng(seed) { return () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }

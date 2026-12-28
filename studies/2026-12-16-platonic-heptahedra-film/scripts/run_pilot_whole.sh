@@ -8,14 +8,14 @@
 # the mp4 has exactly the passage's frame count at 1280x720 and decodes with no errors, and the PDF exists.
 # Usage: run_pilot_whole.sh <three package dir r185> <ffmpeg dir> <playwright node_modules> <work dir> [stills-only]
 set -u
-THREE=$1; FF=$2; export PW_MODULES=$3; WORK=$4; ONLY=${5:-}
+THREE=$1; FF=$2; export PW_MODULES=$3; WORK=$4; ONLY=${5:-}; export SOLID=${SOLID:-I}   # SOLID=T or O: that solid's passage (28 Dec)
 HERE=$(cd "$(dirname "$0")/.." && pwd)
 W=1280; H=720; K=6
 mkdir -p "$WORK"
 node "$HERE/scripts/render_v2.mjs" "$THREE" --timeline "$HERE/data/events-whole.json" > "$WORK/timeline.log" 2>&1 || { cat "$WORK/timeline.log"; echo "FINAL FAIL (timeline)"; exit 1; }
 grep -E "^FILM|written|error" "$WORK/timeline.log" | cut -c1-2000
 read -r STILLS CAPS A B < <(python3 -c "
-import json; T = json.load(open('$HERE/data/events-whole.json')); P = T['passages']['I']; E = [e for e in T['events'] if e['solid'] == 'I']
+import json; T = json.load(open('$HERE/data/events-whole.json')); P = T['passages']['$SOLID']; E = [e for e in T['events'] if e['solid'] == '$SOLID']
 f = lambda s: round(s * 30)
 tl = lambda n: sorted(e['t'] for e in E if e['shell'] == n and e['turned'] == 1)
 s = [(tl(1)[0] + 0.1, 'whole shell 1: first turned window piece lands'), (tl(1)[len(tl(1)) // 2], 'whole shell 1: turned pieces filling the windows'),
@@ -52,7 +52,7 @@ w, h, g, top = 1280, 720, 40, 120
 S = Image.new('RGB', (2 * w + 3 * g, 3 * (h + 60) + top + g), 'white'); D = ImageDraw.Draw(S)
 try: F = ImageFont.truetype('DejaVuSans.ttf', 30); T = ImageFont.truetype('DejaVuSans.ttf', 40)
 except OSError: F = T = ImageFont.load_default()
-D.text((g, 40), 'Rebuilt Platonic heptahedra film, PILOT: the icosahedron on whole shells (turned window pieces filling)', fill='black', font=T)
+D.text((g, 40), 'Rebuilt Platonic heptahedra film, PILOT: solid ' + __import__('os').environ['SOLID'] + ' on whole shells, inward pieces lightened (28 Dec)', fill='black', font=T)
 for i, f in enumerate(frames):
     x, y = g + (i % 2) * (w + g), top + (i // 2) * (h + 60)
     S.paste(Image.open(f'{d}/f{f:05d}.png').convert('RGB'), (x, y)); D.text((x, y + h + 10), f'{caps[i]} (clip {(f - A) / 30:.1f} s)', fill='black', font=F)
