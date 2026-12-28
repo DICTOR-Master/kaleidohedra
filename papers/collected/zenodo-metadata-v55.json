@@ -1,0 +1,802 @@
+{
+ "title": "DICTO: Collected Geometric Works",
+ "publication_date": "2026-12-29",
+ "description": "<p>DICTO is a geometric sculptor in Osaka. This is the collected edition of his geometric work: every paper and book in one PDF, in order, each with its own DICTO DOI. The work grows out of building sculptures with recycled PET bottles and from three open apps on one shared geometry: Kaleidohedra, Rhombiverse and Polyhedraverse.</p>\n<p>Its main themes: solids that fill space alone or in mixtures, and the pieces that cut them, among them the DICTO Heptahedra; nested golden cycles of icosahedral solids; stackings of spheres, atoms and crystals and the laws that count them; four-dimensional regular solids built from Aristotle's pyramids; and fair dice (the Aequi). The work is constructive, experimental and formally verified: results are exact, most of them machine-checked in Lean 4 with Mathlib, several registered with Palomar.</p>\n<p>The introduction places the papers in one story; the list of papers gives each title, number and DICTO DOI. For a guide to every named solid and result, see The DICTO Concordance; for the exact data, the data set DICTO Solids: Exact Geometry; for all records, the Zenodo community zenodo.org/communities/dicto.</p>\n<p>Each version adds the newest papers and the new versions of earlier ones; the version notes list them. Computation, proofs, verification and drafting with Claude (Anthropic).</p>",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "DICTO",
+   "affiliation": "Independent artist, Osaka, Japan",
+   "orcid": "0009-0001-2620-2036"
+  }
+ ],
+ "keywords": [
+  "DICTO",
+  "polyhedra",
+  "space-filling",
+  "icosahedral order",
+  "golden ratio",
+  "geometric sculpture",
+  "Kaleidohedra",
+  "Rhombiverse",
+  "Polyhedraverse",
+  "quanta of space",
+  "atomism",
+  "Platonic solids",
+  "periodic and aperiodic order"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23754454",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23753305",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23752452",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23737639",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23731359",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23730421",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23728921",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23728287",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23726064",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23723565",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23721038",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23719275",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23718636",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23717687",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23716140",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23709753",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23690856",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23687223",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23682596",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23647898",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23635823",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23633365",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23496353",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23497702",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23532013",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23529497",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23529499",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23413184",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23407107",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23405029",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23404688",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23396361",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23378070",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23360857",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23345502",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23333183",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23332821",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23311353",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23310833",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23310541",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23357896",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23351291",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23376320",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23376317",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23284213",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23284281",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23284106",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23173809",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23457016",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23566671",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23551326",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23596362",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23629252",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23606967",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23631140",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23632358",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23665944",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23677485",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23678750",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23780068",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23779962",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23782577",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23822905",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23822907",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23846772",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23848271",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23848832",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23850490",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23867732",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23896076",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23896015",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23896439",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23917931",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23931136",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23931389",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23931608",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23933666",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23934349",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23968270",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23968272",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23966395",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23966535",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23966554",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23898027",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23934363",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23430870",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23488944",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23463305",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23606828",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23484012",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23490114",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23429911",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23430866",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23430864",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23430868",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23451210",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23606894",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23464021",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24005567",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24005929",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24012439",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24028641",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24030227",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24030229",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24030326",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24030328",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24037664",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24037666",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24037668",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24037670",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24037672",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24052633",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24111864",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24121177",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24126400",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24126800",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24126802",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24272473",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24272477",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24379796",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24383314",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24383552",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24384789",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24389006",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24393967",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24221378",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24239019",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24241612",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24698637",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24628032",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24603133",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24587124",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24523529",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24522000",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24521888",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24518897",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24491405",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24411660",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24816785",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24885695",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24962886",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24962888",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24972604",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24973585",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24992920",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25150971",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25179192",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25442870",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25602215",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25641965",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25677901",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25677903",
+   "relation": "hasPart",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25677905",
+   "relation": "hasPart",
+   "scheme": "doi"
+  }
+ ],
+ "version": "55",
+ "language": "eng",
+ "license": "cc-by-sa-4.0",
+ "imprint_publisher": "Zenodo",
+ "notes": "<p>Version 55: added #138, #139, #140, #141, #142, #143; new versions of 8 papers, of The DICTO Concordance and of the data set.<br>Version 54: added #127, #129, #130, #131, #132, #133, #134, #135, #136; new versions of 32 papers.<br>Version 53: added #117, #118, #119, #120, #121, #122, #123, #124, #125, #126; new versions of 10 papers and of The DICTO Concordance.<br>Version 52: added #104, #105, #106, #107, #108, #109, #110, #111, #112, #113, #114, #115, #116; new versions of 28 papers; new books and book versions.<br>Version 51: added #103, #97, #98, #99, #100, #101, #102; new versions of 8 papers; new books and book versions.<br>Version 50: added #86, #87, #88, #89, #90, #91, #92, #93, #94, #95, #96; new versions of 6 papers; new books and book versions.<br>Version 49: added #81, #83, #84, #85 and the book Star Cores; new versions of HexOct, The Golden Cycle and #79.<br>Version 48: added #79, #80; new versions of Alicia in Wonderland and HexOct: The Hexagonality Law.<br>Version 47: added #76, #77, #78; new versions of all four books.<br>Version 46: added #75 and the books The Golden Cycle, Alicia in Wonderland and Quanta of Space.<br>Version 45: added the book The Laws of Stacking.<br>Version 44: added #74.<br>Version 43: added #73.<br>Version 42: added #72.<br>Version 41: added #71.<br>Version 40: added #70; new version of #69.<br>Version 39: added #69.<br>Version 38: added #68.<br>Version 37: added #67.<br>Version 36: added #66; new versions of #63 and #65.<br>Version 35: added #64, #65; introduction §3 renamed Aristotle’s pyramids.<br>Version 34: lists Version 2 of #63, The White Queen 600-cell, and Version 4 of the data set DICTO Solids: Exact Geometry.<br>Version 33: added #62, #63.<br>Version 32: added #61.<br>Version 31: added #60; #59 is now at version 2.<br>Version 30: added #58, #59.<br>Version 29: added #57.<br>Version 28: added #56.<br>Version 27: added #54.<br>Version 26: added #55.<br>Version 25: added #53.<br>Version 24: added #52; newest papers first, with a What’s new box.<br>Version 23: added #50.<br>Version 22: added #51.<br>Version 21: added #48; new version of #37.<br>Version 20: added #49, #47.<br>Version 19: opens with the essay Quanta of Space; four chapters: Atoms, Bonds, Shells and Cycles.<br>Version 18: added #45, #44, #43, #42, #41.<br>Version 17: added #40, #39, #38, #37a.<br>Version 16: listed the Version 3 updates of #37a and #31a.<br>Version 15: added #37a.<br>Version 14: added #38a; every paper released under CC BY-SA 4.0 from 20 October 2026.<br>Version 13: added #38.<br>Version 12: added #37.<br>Version 11: added #36.<br>Version 10: corrected the paper count and named the seven findings published with the app.<br>Version 9: added #34a, #31a.<br>Version 8: added #35b.<br>Version 7: added #35a.<br>Version 6: added #35.<br>Version 5: added #34.<br>Version 4: lists the Version 2 updates of #28, #31, #32 and #33.<br>Version 3: added #33.<br>Version 2: added the twelve papers published or given their own DOI since Version 1.</p>",
+ "upload_type": "publication",
+ "publication_type": "other"
+}
