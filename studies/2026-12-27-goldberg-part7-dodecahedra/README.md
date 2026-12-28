@@ -187,5 +187,9 @@ with poses fixed to the cell axes (scripts/p7_fixedpose.py, job p7fig7b; the sea
 Fig. 7 fixed-pose fits (scripts/p7_fixedpose.py): 12-V 4.41 px (control 7.40; over the 4 px bar: no match). Overlay
 figures/p7-fig7-12V-fit.png: outline on the lines in all three views; the inner apex (where the four cap faces meet) is drawn nearer
 the long parallel side than ours. Our 12-V is Part IV's rebuild with the apex at the trapezoid's circumcentre (equal cap slopes);
-Goldberg's honeycomb text says the crossing point "need not be the center". LEAD: 12-V with the apex off the circumcentre; first
-prove such cells tile (Part IV's exact_12v_tiling.py covers the circumcentre only), then refit. 12-V-0, 12-VII running.
+Goldberg's honeycomb text says the crossing point "need not be the center". Checked the same day: Part IV's derivation (exact_12v_tiling.py docstring) shows that in his
+arrangement (layer 2 at right angles) the caps meet face to face only when layer 2's corners lie over layer 1's circumcentres, so
+the apex must be the circumcentre. His top view measured by hand: parallel sides 205 and 95 px at distance 148 px, so c = 1.385,
+g = 0.642, c + g = 2.03 (the tiling condition, to drawing accuracy), circumcentre 46 px below the long side; he draws the apex at
+about 32 px. So the drawing's apex is about 14 px off the only tiling position in his arrangement: outline exact, one inner point
+not (drawing accuracy, like 12-IX's front heights). Not a different member. 12-V-0, 12-VII running.

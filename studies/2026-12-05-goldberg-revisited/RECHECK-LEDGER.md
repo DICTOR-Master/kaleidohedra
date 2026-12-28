@@ -401,3 +401,6 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   is the single edge from the apex to (647,465), and the sector is 120.2 degrees, as a third about the viewing axis must be.
   Resolved by reading all 13 corners across the three views: they are our third's corners; Goldberg's front view omits the
   axis edge his side view draws. Front-view heights still miss by up to 25 px (open; re-read at 600 dpi).
+- 28 Dec, 12-V (Fig. 7): fit 4.41 px (control 7.40); his inner apex is about 14 px off the trapezoid's circumcentre, the only tiling
+  position in his arrangement (Part IV derivation); outline matches (c + g = 2.03 measured). First read as "another member" (lead);
+  resolved the same day as drawing accuracy. OPEN only as a drawing tolerance, not a solid.
