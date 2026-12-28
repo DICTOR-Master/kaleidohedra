@@ -433,3 +433,12 @@ truth's after scaling to 0.5 % (12-V) and 1.2 % (12-VII) of the largest. Reading
 search for five-parameter models) is removed in these pilots: 4 of 5 random drawings recovered, both wrong models rejected, control
 passes. No claim until the full runs; trials with e near pi/2 (front view almost the top view) carry little depth in the triples and
 are expected to be the hard cases.
+
+### Three-view corner recovery (job p7rec_cn1, 28 Dec, seed 51, 6 trials per row): FINAL ok
+| row | result |
+|---|---|
+| 12-VIII corners | control 0.00 px; random poses 6 of 6 (0.01-0.43 px) |
+| RDhex corners | control 0.00 px; random poses 6 of 6 (0.15-0.93 px) |
+| RDhex drawn, 12-VIII fitted | rejected 6 of 6 (15.1-19.7 px) |
+| 12-VIII drawn, RDhex fitted | rejected 6 of 6 (17.0-29.5 px) |
+The corner method is cleared for the one-parameter cells; real refit of 12-VIII (VIII_UP=x) and 12-IV next (script being written).
