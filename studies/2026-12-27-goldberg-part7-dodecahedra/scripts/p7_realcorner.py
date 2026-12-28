@@ -14,7 +14,10 @@ The Fig. 8 panel is reduced to 300 dpi (S8 = 2, any-ink pooling) so that all pan
 Fig. 6 panels and below the test's 800 x 900); at 600 dpi (1076 x 1234 px, 137 corners) the corner stage alone ran past a 5-min pilot.
 Overlay per row: rc_PANEL_MODEL[_UP].png (drawing grey, fitted exact model red).
 Use: p7_realcorner.py [ROWS]. Honours JOB_DEADLINE (a row is not started if the slowest row so far would not finish; PARTIAL).
-No verdicts here: the script prints scores and the control comparisons only. With Claude (Anthropic)."""
+No verdicts here: the script prints scores and the control comparisons only.
+STRIP (29 Dec; default 1): Goldberg's projection and base lines are removed from every panel before corner extraction and scoring
+(p7_strip.strip, one rule for all panels, controls included); the before/after mask is saved as strip_PANEL.png (kept black,
+removed red) and the row's overlay gets the suffix _strip. STRIP=0 reproduces the runs before 29 Dec. With Claude (Anthropic)."""
 import sys, os, time, numpy as np
 rows = (sys.argv[1] if len(sys.argv) > 1 else
         '12-VIII:12-VIII:x,12-IV:RDhex,12-I:12-I,12-VIII:RDhex,12-IV:12-VIII:x,12-VIII:12-VIII:z').split(',')
@@ -24,6 +27,8 @@ AXIS = False; PHI = False
 exec(open('p7_cornerpose.py').read())
 from PIL import Image
 KEEP = int(os.environ.get('KEEP', 4)); DEADLINE = float(os.environ.get('JOB_DEADLINE', 0)) or None
+STRIP = os.environ.get('STRIP', '1') != '0'
+from p7_strip import strip, overlay as overlay_strip
 P8 = os.environ.get('P8', '../v8b/p8-08.png'); S8 = int(os.environ.get('S8', 2))
 PAGES = {}
 def page(path):
@@ -38,7 +43,13 @@ def panel(name):                      # same cut as p7_fig6_fit.py
     f = S8 if name == '12-VIII' else 1
     if f > 1:                         # 600 dpi -> 300 dpi (as Fig. 6): a pixel is ink when any of its f x f source pixels is
         H, W = D.shape[0] // f * f, D.shape[1] // f * f; D = D[:H, :W].reshape(H // f, f, W // f, f).any(axis=(1, 3))
-    return D[:D.shape[0] // 2 * 2, :D.shape[1] // 2 * 2]
+    D = D[:D.shape[0] // 2 * 2, :D.shape[1] // 2 * 2]
+    if STRIP:
+        K, info = strip(D); overlay_strip(D, K, f'strip_{name}.png')
+        print(f'STRIP {name}: {info["removed"]} of {info["ink"]} ink px removed ({info["far"]} away from the views, {info["connector"]} on '
+              f'connector branches up to the views; {info["branches"]} branches; {info["views"]} view regions); mask strip_{name}.png', flush=True)
+        D = K
+    return D
 def overlay_grey(pan, P, x, path):
     Rr = pan.raster(P, x); im = np.full(pan.D.shape + (3,), 255, np.uint8); im[pan.D] = [150, 150, 150]; im[Rr] = [220, 40, 40]
     Image.fromarray(im).save(path)
@@ -57,7 +68,7 @@ for row in rows:
     dt = time.time() - t0; slow = max(slow, dt)
     pp = tuple(best.x[:npar]); x = best.x[npar:]
     res[row] = best.fun
-    tag = f'rc_{pname}_{mname}' + (f'_{up}' if up else '') + '.png'
+    tag = f'rc_{pname}_{mname}' + (f'_{up}' if up else '') + ('_strip' if STRIP else '') + '.png'
     overlay_grey(pan, mk(pp), x, tag)
     print(f'SCORE {row}: {best.fun:.2f} px = {100 * best.fun / size:.2f} % of drawing size; {"under" if best.fun < 1.5 else "at or above"} '
           f'1.5 px; params {np.round(pp, 4)}, tilt {x[3]:.3f}, turn {x[4]:.3f}, scale {x[5]:.1f}; overlay {tag} ({dt:.0f} s)', flush=True)

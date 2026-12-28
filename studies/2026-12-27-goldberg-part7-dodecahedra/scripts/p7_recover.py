@@ -15,7 +15,8 @@ relaxation of the shape, shape and pose fitted to the paired corners, then the s
 inside the panel, as in Goldberg's figures (scale from the views' extents); default: the old fixed layout (views may overlap or run off).
 Wrong-model control: MODEL written DRAWN:FITTED (e.g. RDhex:12-VIII) draws with one model and fits with another; every such trial must
 stay at or above 1.5 px (REJECTED), else FINAL FAIL.
-Use: p7_recover.py MODEL[,MODEL] STRATEGY[,STRATEGY] NTRIALS SEED. Honours JOB_DEADLINE (stops, prints PARTIAL). With Claude (Anthropic)."""
+STRIP=1 (29 Dec) applies the real panels' projection-line step p7_strip.strip to each synthetic drawing and prints the ink removed
+(must be 0: rendered drawings have no projection lines). Use: p7_recover.py MODEL[,MODEL] STRATEGY[,STRATEGY] NTRIALS SEED. Honours JOB_DEADLINE (stops, prints PARTIAL). With Claude (Anthropic)."""
 import sys, os, time, numpy as np
 models = sys.argv[1].split(','); strategies = sys.argv[2].split(','); ntr = int(sys.argv[3]); seed = int(sys.argv[4])
 sys.argv = [sys.argv[0], 'p6-06.png', 'none']
@@ -23,6 +24,8 @@ src = open('p7_fig6_fit.py').read(); exec(src[:src.index('res = {}; ok = True')]
 from scipy.spatial.transform import Rotation as Rot
 DEADLINE = float(os.environ.get('JOB_DEADLINE', 0)) or None
 W_, H_ = 800, 900; KEEP = int(os.environ.get('KEEP', 4))
+STRIP = os.environ.get('STRIP') == '1'   # 29 Dec: apply p7_strip to the synthetic drawing (check that it is a no-op there)
+if STRIP: from p7_strip import strip, overlay as overlay_strip
 FIRST = int(os.environ.get('FIRST', 0))   # pilots only: FIRST=1 skips the control trial (then FINAL cannot be ok)
 def fixed_starts(W, H):
     out = []
@@ -65,7 +68,12 @@ for name in models:
             if DEADLINE and time.time() + SLOW.get((name, strat), 0) * (1 if k else 4) > DEADLINE: partial = True; break
             ctl = k == 0
             p, P, x = truth(mk, ps, pb, control_x=XS[int(rng.integers(len(XS)))] if ctl else None)
-            pan = Panel6(Panel6(np.zeros((H_, W_), bool)).raster(P, x), hidden=False)
+            Dsyn = Panel6(np.zeros((H_, W_), bool)).raster(P, x)
+            if STRIP:   # the real panels' projection-line step (p7_strip); a rendered drawing has no projection lines: must remove nothing
+                Ks, si = strip(Dsyn); print(f'STRIP trial {k}: {si["removed"]} of {si["ink"]} ink px removed ({si["views"]} view regions)', flush=True)
+                if si['removed']: overlay_strip(Dsyn, Ks, f'strip_rec_{name.replace(":", "_")}_{k}.png')
+                Dsyn = Ks
+            pan = Panel6(Dsyn, hidden=False)
             t0 = time.time(); note = ''
             if strat == 'c3d':
                 if ctl:

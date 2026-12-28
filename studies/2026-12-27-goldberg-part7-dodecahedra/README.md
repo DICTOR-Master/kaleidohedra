@@ -525,3 +525,41 @@ Verdicts:
 - 12-V: CLOSE, not matched. The own model beats the wrong one by 3.2 px and the outline follows Goldberg's drawing, but at 3.49 px against the control's 1.82 px the inner edges do not sit on his lines. UNDECIDED between a drawing inaccuracy and a fit stuck near the answer.
 - 12-VII: no fit found (pose search failed on the real panel; own and wrong models both 8-9 px). UNDECIDED; method obstacle, no evidence about the drawing.
 Obstacle on real panels: the vote for the view tilt and turn is weak (11 vs 10 triples), and projection and base lines add ink.
+
+## Projection lines removed from the panels: pilots (29 Dec; scripts/p7_strip.py), full run pending
+One input-cleaning step, the same for every panel (controls included), applied before corner extraction and scoring in p7_realc3d.py
+and p7_realcorner.py (STRIP=1, the default; STRIP=0 gives the runs before 29 Dec). No model or fit setting changed. Rule (p7_strip.py
+docstring): views = closed outlines filled (gaps up to ~6 px bridged) and opened with a 7-px disk; ink more than 10 px from a view
+is removed, with the rest of its skeleton branch up to the junction where the line meets a view; ink joined to the panel edge is never
+removed (no panel here has ink on its edge). Before/after masks results/strip/mask-PANEL.png (black kept, red removed, blue = kept
+corner tips); pilot overlays results/strip/pilot-*.png (drawing after the step grey, model red); lines in results/strip/pilots.log.
+
+| panel | ink removed | corners before / after |
+|---|---|---|
+| 12-I | 626 of 8822 px | 41 / 33 |
+| 12-IV | 997 of 15993 px | 58 / 49 |
+| 12-V | 1187 of 10229 px | 57 / 50 |
+| 12-VII | 799 of 9520 px | 53 / 46 |
+| 12-VIII (Fig. 8 at 300 dpi) | 1794 of 9674 px | 74 / 52 |
+
+On 12-VIII the removed ink also includes the broken octagon outline around the top view (not a projection line; it is not a closed
+outline, so the rule removes it like the projection lines). Every edge of the three drawn views is kept on all five panels (masks).
+
+Recovery drawings: on all 26 synthetic drawings of p7rec_c3d1 (seed 61, LAYOUT=sep, both controls included; fits skipped) the step
+removes 0 px (results/strip/noop-recovery-drawings.log), so the recovery results stand unchanged with the step on.
+
+Pilots, 5-min cap each, run side by side (times longer than alone). 12-I: KEEP=4 (full setting, one deterministic run). 12-IV: KEEP=1.
+12-VIII: KEEP=1, CP_NREF=2, CP_ROUNDS=1. 12-V and 12-VII: KEEP=1, one start per pilot (full run: KEEP=4, six starts). Start numbers
+are ranks of the views' hypotheses, which are new after the step, so start i is not the same pose as before. Scores in px.
+
+| panel : model | before (same pilot setting) | with the step |
+|---|---|---|
+| 12-I : 12-I (positive control) | 1.82 | 0.73 |
+| 12-IV : RDhex | 2.02 | 1.13 |
+| 12-VIII : 12-VIII, axis x | 5.97 | 1.62 |
+| 12-V : 12-V, starts 0 / 1 / 2 / 3 | 10.68 / 10.67 / 8.55 / 3.49 | 1.78 / 13.67 / 15.77 / 13.01 |
+| 12-V : 12-VII (wrong), starts 0 / 1 | - / 12.02 | 7.39 / 12.02 |
+| 12-VII : 12-VII, starts 0 / 1 / 2 / 3 | 9.44 / 10.16 / 11.48 / 8.81 | 8.43 / 7.65 / 10.07 / 9.22 |
+| 12-VII : 12-V (wrong), starts 0 / 1 | - / 11.49 | cut by the 5-min cap / 7.67 |
+
+Numbers only; full run pending (no verdict).

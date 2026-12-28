@@ -19,7 +19,10 @@ FINAL ok only from the real controls: each wrong model's best worse than the own
 control at or under CTL_MAX px (default 2.0: the corner refit's control 1.82 px and the 12-IV match 2.00 px it was judged against).
 No verdicts on 12-V or 12-VII here. Overlay per row: rc3_PANEL_MODEL.png (drawing grey, best fitted exact model red).
 Use: p7_realc3d.py [ROWS]. Env: NSTART (default 4), KEEP (default 4), CTL_MAX, C3_* as p7_corner3d. Honours JOB_DEADLINE: a start is
-not begun if the slowest start so far would not finish before it (then PARTIAL; FINAL cannot be ok). With Claude (Anthropic)."""
+not begun if the slowest start so far would not finish before it (then PARTIAL; FINAL cannot be ok).
+STRIP (29 Dec; default 1): Goldberg's projection and base lines are removed from every panel before corner extraction and scoring
+(p7_strip.strip, one rule for all panels, controls included); the before/after mask is saved as strip_PANEL.png (kept black,
+removed red) and the row's overlay gets the suffix _strip. STRIP=0 reproduces the runs before 29 Dec. With Claude (Anthropic)."""
 import sys, os, time, numpy as np
 rows = (sys.argv[1] if len(sys.argv) > 1 else '12-V:12-V,12-VII:12-VII,12-V:12-VII,12-VII:12-V,12-I:12-I').split(',')
 sys.argv = [sys.argv[0], 'p6-06.png', 'none']
@@ -37,6 +40,8 @@ from PIL import Image
 KEEP = int(os.environ.get('KEEP', 4)); NSTART = int(os.environ.get('NSTART', 4)); CTL_MAX = float(os.environ.get('CTL_MAX', 2.0))
 START0 = int(os.environ.get('START0', 0))   # pilots only: first start index (a pilot can run one later start alone)
 DEADLINE = float(os.environ.get('JOB_DEADLINE', 0)) or None
+STRIP = os.environ.get('STRIP', '1') != '0'
+from p7_strip import strip, overlay as overlay_strip
 PAGES = {}
 def page(path):
     if path not in PAGES: PAGES[path] = np.array(Image.open(path).convert('L')) < 128
@@ -45,7 +50,13 @@ BOXES = {'12-I': ('p6-06.png', 2.036, (130, 255, 375, 435)),           # p7_fig6
          '12-V': ('p7-07.png', 2.083, (148, 262, 362, 447)), '12-VII': ('p7-07.png', 2.083, (178, 878, 372, 1032))}
 def panel(name):
     pg, k, box = BOXES[name]; x0, y0, x1, y1 = (int(v * k) for v in box); D = page(pg)[y0:y1, x0:x1]
-    return D[:D.shape[0] // 2 * 2, :D.shape[1] // 2 * 2]
+    D = D[:D.shape[0] // 2 * 2, :D.shape[1] // 2 * 2]
+    if STRIP:
+        K, info = strip(D); overlay_strip(D, K, f'strip_{name}.png')
+        print(f'STRIP {name}: {info["removed"]} of {info["ink"]} ink px removed ({info["far"]} away from the views, {info["connector"]} on '
+              f'connector branches up to the views; {info["branches"]} branches; {info["views"]} view regions); mask strip_{name}.png', flush=True)
+        D = K
+    return D
 def overlay_grey(pan, P, x, path):
     Rr = pan.raster(P, x); im = np.full(pan.D.shape + (3,), 255, np.uint8); im[pan.D] = [150, 150, 150]; im[Rr] = [220, 40, 40]
     Image.fromarray(im).save(path)
@@ -68,7 +79,7 @@ for row in rows:
         if best is None or b.fun < best.fun: best = b
     if best is None: continue
     res[row] = best.fun; allsc[row] = scores; pp = tuple(best.x[:npar]); x = best.x[npar:]
-    tag = f'rc3_{pname}_{mname}.png'; overlay_grey(pan, mk(pp), x, tag)
+    tag = f'rc3_{pname}_{mname}' + ('_strip' if STRIP else '') + '.png'; overlay_grey(pan, mk(pp), x, tag)
     print(f'SCORE {row}: best of {len(scores)} {best.fun:.2f} px = {100 * best.fun / size:.2f} % of drawing size; spread min '
           f'{min(scores):.2f} / median {np.median(scores):.2f} / max {max(scores):.2f} px; params {np.round(pp, 4)}, tilt {x[3]:.3f}, '
           f'turn {x[4]:.3f}, scale {x[5]:.1f}; overlay {tag}', flush=True)

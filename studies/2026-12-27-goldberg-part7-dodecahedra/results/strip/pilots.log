@@ -1,0 +1,71 @@
+== pilot ctl_I
+STRIP 12-I: 626 of 8822 ink px removed (579 away from the views, 47 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-I.png
+ROW 12-I:12-I: panel 498 x 366 px, ink 4.5 %, drawing size 409 px, 33 corners, 40 links
+START 12-I:12-I 0: 0.73 px = 0.18 %; params [0.9534], tilt 1.601, turn -1.579, scale 54.7 (202 s)
+SCORE 12-I:12-I: best of 1 0.73 px = 0.18 % of drawing size; spread min 0.73 / median 0.73 / max 0.73 px; params [0.9534], tilt 1.601, turn -1.579, scale 54.7; overlay rc3_12-I_12-I_strip.png
+== pilot iv
+STRIP 12-IV: 997 of 15993 ink px removed (890 away from the views, 107 on connector branches up to the views; 7 branches; 3 view regions); mask strip_12-IV.png
+ROW 12-IV:RDhex: panel 528 x 590 px, ink 4.8 %, drawing size 554 px, 49 corners, 59 links
+SCORE 12-IV:RDhex: 1.13 px = 0.20 % of drawing size; under 1.5 px; params [0.5521], tilt 3.091, turn -2.596, scale 66.6; overlay rc_12-IV_RDhex_strip.png (167 s)
+== pilot viii
+STRIP 12-VIII: 1794 of 9674 ink px removed (1716 away from the views, 78 on connector branches up to the views; 11 branches; 3 view regions); mask strip_12-VIII.png
+ROW 12-VIII:12-VIII:x: panel 538 x 616 px, ink 2.4 %, drawing size 460 px, 52 corners, 59 links
+SCORE 12-VIII:12-VIII:x: 1.62 px = 0.35 % of drawing size; at or above 1.5 px; params [-0.249], tilt -0.007, turn 1.478, scale 54.5; overlay rc_12-VIII_12-VIII_x_strip.png (142 s)
+== pilot v_s0
+STRIP 12-V: 1187 of 10229 ink px removed (1043 away from the views, 144 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-V.png
+ROW 12-V:12-V: panel 446 x 386 px, ink 5.3 %, drawing size 419 px, 50 corners, 63 links
+START 12-V:12-V 0: 1.78 px = 0.42 %; params [1.3843 0.2686 0.3489 0.3456 0.2393], tilt -0.046, turn 1.594, scale 75.8 (243 s)
+SCORE 12-V:12-V: best of 1 1.78 px = 0.42 % of drawing size; spread min 1.78 / median 1.78 / max 1.78 px; params [1.3843 0.2686 0.3489 0.3456 0.2393], tilt -0.046, turn 1.594, scale 75.8; overlay rc3_12-V_12-V_strip.png
+== pilot v_s1
+STRIP 12-V: 1187 of 10229 ink px removed (1043 away from the views, 144 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-V.png
+ROW 12-V:12-V: panel 446 x 386 px, ink 5.3 %, drawing size 419 px, 50 corners, 63 links
+START 12-V:12-V 1: 13.67 px = 3.26 %; params [1.4756 0.7365 0.8638 0.6439 1.3841], tilt 0.842, turn 1.130, scale 115.0 (273 s)
+SCORE 12-V:12-V: best of 1 13.67 px = 3.26 % of drawing size; spread min 13.67 / median 13.67 / max 13.67 px; params [1.4756 0.7365 0.8638 0.6439 1.3841], tilt 0.842, turn 1.130, scale 115.0; overlay rc3_12-V_12-V_strip.png
+== pilot v_s2
+STRIP 12-V: 1187 of 10229 ink px removed (1043 away from the views, 144 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-V.png
+ROW 12-V:12-V: panel 446 x 386 px, ink 5.3 %, drawing size 419 px, 50 corners, 63 links
+START 12-V:12-V 2: 15.77 px = 3.76 %; params [1.01   0.1243 0.2206 0.08   1.2219], tilt 1.548, turn -1.106, scale 114.1 (257 s)
+SCORE 12-V:12-V: best of 1 15.77 px = 3.76 % of drawing size; spread min 15.77 / median 15.77 / max 15.77 px; params [1.01   0.1243 0.2206 0.08   1.2219], tilt 1.548, turn -1.106, scale 114.1; overlay rc3_12-V_12-V_strip.png
+== pilot v_s3
+STRIP 12-V: 1187 of 10229 ink px removed (1043 away from the views, 144 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-V.png
+ROW 12-V:12-V: panel 446 x 386 px, ink 5.3 %, drawing size 419 px, 50 corners, 63 links
+START 12-V:12-V 3: 13.01 px = 3.10 %; params [1.8692 0.0179 0.3866 0.7106 0.0613], tilt 1.625, turn -1.569, scale 116.9 (276 s)
+SCORE 12-V:12-V: best of 1 13.01 px = 3.10 % of drawing size; spread min 13.01 / median 13.01 / max 13.01 px; params [1.8692 0.0179 0.3866 0.7106 0.0613], tilt 1.625, turn -1.569, scale 116.9; overlay rc3_12-V_12-V_strip.png
+== pilot vii_s0
+STRIP 12-VII: 799 of 9520 ink px removed (653 away from the views, 146 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-VII.png
+ROW 12-VII:12-VII: panel 404 x 320 px, ink 6.7 %, drawing size 381 px, 46 corners, 58 links
+START 12-VII:12-VII 0: 8.43 px = 2.21 %; params [-0.7457  1.1551  0.8742  0.9155  1.1813], tilt 0.051, turn 1.443, scale 78.8 (199 s)
+SCORE 12-VII:12-VII: best of 1 8.43 px = 2.21 % of drawing size; spread min 8.43 / median 8.43 / max 8.43 px; params [-0.7457  1.1551  0.8742  0.9155  1.1813], tilt 0.051, turn 1.443, scale 78.8; overlay rc3_12-VII_12-VII_strip.png
+== pilot vii_s1
+STRIP 12-VII: 799 of 9520 ink px removed (653 away from the views, 146 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-VII.png
+ROW 12-VII:12-VII: panel 404 x 320 px, ink 6.7 %, drawing size 381 px, 46 corners, 58 links
+START 12-VII:12-VII 1: 7.65 px = 2.01 %; params [-0.2039  1.368   1.829   0.9539  1.9142], tilt -0.072, turn 1.584, scale 38.2 (193 s)
+SCORE 12-VII:12-VII: best of 1 7.65 px = 2.01 % of drawing size; spread min 7.65 / median 7.65 / max 7.65 px; params [-0.2039  1.368   1.829   0.9539  1.9142], tilt -0.072, turn 1.584, scale 38.2; overlay rc3_12-VII_12-VII_strip.png
+== pilot vii_s2
+STRIP 12-VII: 799 of 9520 ink px removed (653 away from the views, 146 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-VII.png
+ROW 12-VII:12-VII: panel 404 x 320 px, ink 6.7 %, drawing size 381 px, 46 corners, 58 links
+START 12-VII:12-VII 2: 10.07 px = 2.64 %; params [0.4516 0.2786 0.1852 1.0276 0.4173], tilt 2.456, turn -0.778, scale 172.8 (167 s)
+SCORE 12-VII:12-VII: best of 1 10.07 px = 2.64 % of drawing size; spread min 10.07 / median 10.07 / max 10.07 px; params [0.4516 0.2786 0.1852 1.0276 0.4173], tilt 2.456, turn -0.778, scale 172.8; overlay rc3_12-VII_12-VII_strip.png
+== pilot vii_s3
+STRIP 12-VII: 799 of 9520 ink px removed (653 away from the views, 146 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-VII.png
+ROW 12-VII:12-VII: panel 404 x 320 px, ink 6.7 %, drawing size 381 px, 46 corners, 58 links
+START 12-VII:12-VII 3: 9.22 px = 2.42 %; params [-0.7411  1.94    1.9985  0.4169  1.9838], tilt 1.610, turn -0.278, scale 54.8 (134 s)
+SCORE 12-VII:12-VII: best of 1 9.22 px = 2.42 % of drawing size; spread min 9.22 / median 9.22 / max 9.22 px; params [-0.7411  1.94    1.9985  0.4169  1.9838], tilt 1.610, turn -0.278, scale 54.8; overlay rc3_12-VII_12-VII_strip.png
+== pilot vw_s0
+STRIP 12-V: 1187 of 10229 ink px removed (1043 away from the views, 144 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-V.png
+ROW 12-V:12-VII: panel 446 x 386 px, ink 5.3 %, drawing size 419 px, 50 corners, 63 links
+START 12-V:12-VII 0: 7.39 px = 1.76 %; params [-0.3546  0.3617  0.1276  0.1391  0.1096], tilt 2.927, turn -0.993, scale 189.1 (187 s)
+SCORE 12-V:12-VII: best of 1 7.39 px = 1.76 % of drawing size; spread min 7.39 / median 7.39 / max 7.39 px; params [-0.3546  0.3617  0.1276  0.1391  0.1096], tilt 2.927, turn -0.993, scale 189.1; overlay rc3_12-V_12-VII_strip.png
+== pilot vw_s1
+STRIP 12-V: 1187 of 10229 ink px removed (1043 away from the views, 144 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-V.png
+ROW 12-V:12-VII: panel 446 x 386 px, ink 5.3 %, drawing size 419 px, 50 corners, 63 links
+START 12-V:12-VII 1: 12.02 px = 2.87 %; params [0.3309 0.1113 0.5186 1.3731 0.0763], tilt 1.344, turn 2.447, scale 152.2 (208 s)
+SCORE 12-V:12-VII: best of 1 12.02 px = 2.87 % of drawing size; spread min 12.02 / median 12.02 / max 12.02 px; params [0.3309 0.1113 0.5186 1.3731 0.0763], tilt 1.344, turn 2.447, scale 152.2; overlay rc3_12-V_12-VII_strip.png
+== pilot viiw_s0
+STRIP 12-VII: 799 of 9520 ink px removed (653 away from the views, 146 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-VII.png
+ROW 12-VII:12-V: panel 404 x 320 px, ink 6.7 %, drawing size 381 px, 46 corners, 58 links
+== pilot viiw_s1
+STRIP 12-VII: 799 of 9520 ink px removed (653 away from the views, 146 on connector branches up to the views; 4 branches; 3 view regions); mask strip_12-VII.png
+ROW 12-VII:12-V: panel 404 x 320 px, ink 6.7 %, drawing size 381 px, 46 corners, 58 links
+START 12-VII:12-V 1: 7.67 px = 2.01 %; params [1.4415 1.3494 0.6899 1.2507 0.3755], tilt 2.535, turn -1.544, scale 46.4 (234 s)
+SCORE 12-VII:12-V: best of 1 7.67 px = 2.01 % of drawing size; spread min 7.67 / median 7.67 / max 7.67 px; params [1.4415 1.3494 0.6899 1.2507 0.3755], tilt 2.535, turn -1.544, scale 46.4; overlay rc3_12-VII_12-V_strip.png
