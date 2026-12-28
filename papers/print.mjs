@@ -123,5 +123,11 @@ w.write(p + '.tmp'); os.replace(p + '.tmp', p)`, out]);
   const big = rows.filter(r => r.w * r.h > 4e6), huge = rows.filter(r => r.w * r.h > 16777216);
   if (big.length) console.warn('SIZE: figure(s) above 4 Mpx: ' + big.map(r => `p${r.page} ${r.w}x${r.h}`).join(', '));
   if (huge.length) { fs.unlinkSync(out); console.error('SIZE GUARD: figure(s) above 16.7 Mpx (iPad canvas cap), PDF not kept: ' + huge.map(r => `p${r.page} ${r.w}x${r.h}`).join(', ')); process.exit(11); }
+  // SCHOLAR GUARD (DICTO 29 Dec 2026): Google Scholar asks for PDFs under 5 MB and no Type 3 fonts (text drawn as pictures).
+  if (bytes > 5e6) console.warn(`SCHOLAR: ${(bytes / 1e6).toFixed(2)} MB is above Google Scholar's 5 MB: the works page will carry no PDF`);
+  try { const { execFileSync } = await import('node:child_process');
+    const t3 = execFileSync('pdffonts', [out]).toString().split('\n').filter(l => /Type 3/.test(l));
+    if (t3.length) console.warn(`SCHOLAR: ${t3.length} Type 3 font(s) (usually figure labels; export figures with pdf.fonttype 42): ` + t3.map(l => l.split(/\s+/)[0]).join(', '));
+  } catch { console.warn('SCHOLAR: pdffonts not found; Type 3 fonts not checked'); }
 }
 console.log(dir + '/' + pdf + ' written');
