@@ -264,4 +264,4 @@ row = x cross (image down); checked det R = det F = det S = +1 on random poses. 
 is reopened until rerun: 12-IV (all), 12-V and 12-V-0 apex offset, 12-VII side, 12-VIII, 12-IX fit3/4, and Fig. 6 (to confirm the
 matches). Reruns running: p7v8 (12-VIII), p7v7 (12-V, 12-V-0, 12-VII), p7v4rd / p7v4hex / p7v4trd (12-IV). The corner fits of 12-IX
 (cornerfit) use projected positions only and are not affected. Parts V and VI fit each view separately (p5/p6_drawfit): no
-cross-view mismatch possible; their single-view handedness to be tested on a chiral control.
+cross-view mismatch possible; their single-view frame checked from the code: screen right x screen up = d (toward the viewer), visible n.d > 0: proper, not mirrored; Parts V and VI stand.

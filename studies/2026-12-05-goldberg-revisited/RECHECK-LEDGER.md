@@ -417,3 +417,4 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   12-VIII's top view came out mirror-reversed with both mirror forms allowed. Resolved: frame fixed and checked (+1); all Part VII
   drawing verdicts from views() reopened and rerun. Guard: determinant test of every view frame before a fitter is used. Part V/VI
   single-view fitters: handedness test on a chiral control pending.
+  Part V/VI single-view fitters checked from the code 28 Dec: proper frame (right x up = toward viewer, visible n.d > 0); they stand.
