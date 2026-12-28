@@ -221,3 +221,8 @@ isCompact/convex_cell12 (P4Cell12), the point reflection isoR negI negI_ortho 0 
 are closed under negation, as sigZ_cell12's case split) and is an involution; fillsSpace_half (HeptaHalf) with d = 0 and
 hswap: inner n (-z) = -inner n z. New module name to check free first (ls on mirror and build host), then full lake build in the
 entry's gate. The face structure (10, 7, 7, 5, 5, 5, 4, 3, 3, 3, 3, 3) stays an exact Python fact (newtypes_check.py).
+12-IV fit 6 (job p7fig6f): hit its 1 h cap (exit 124) before finishing (24 spins x 8 refinements, model and control); covered by
+fit 7 (8 spins), the sphere scan and the swept-RD fits (DICTO's Polyhedral Stretching Theorem #49: RD swept along a 3-fold axis,
+20 faces; along a 4-fold axis = Fedorov's elongated dodecahedron, 12 faces, 4 hexagons; judged against the affine stretch's 5.59 px).
+Fig. 8 (12-VIII): fixed-pose fit running (job p7fig8; model = truncated octahedron cut through the 4-fold axis, angle free; 20
+corners, his row).

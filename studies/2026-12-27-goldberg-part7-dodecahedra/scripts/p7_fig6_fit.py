@@ -19,6 +19,8 @@ BOX = {'12-I': (130, 255, 375, 435), '12-II': (510, 235, 745, 440), '12-II-0': (
 # (parallelogram honeycomb cell); 12-VI, 12-VI-0, 12-VII-0 were fitted on 27 Dec (steps 1 and 7)
 if 'p7-07' in (sys.argv[1] if len(sys.argv) > 1 else ''):
     K = 2.083; BOX = {'12-V': (148, 262, 362, 447), '12-V-0': (528, 268, 742, 432), '12-VII': (178, 878, 372, 1032)}
+if 'p8-08' in (sys.argv[1] if len(sys.argv) > 1 else ''):   # Fig. 8 (page 86 at 600 dpi): 12-VIII, half the truncated octahedron
+    K = 5700 / 900; BOX = {'12-VIII': (205, 105, 375, 300)}
 from scipy.spatial import HalfspaceIntersection
 from scipy.optimize import linprog
 sys.path.insert(0, 'p4')
@@ -39,6 +41,11 @@ def sweep(axis):         # DICTO's Polyhedral Stretching Theorem (#49): the soli
         from scipy.spatial import ConvexHull as CH
         return W[np.unique(CH(W).vertices)]
     return mk
+def halfto(p):            # 12-VIII: truncated octahedron (perms of (0, +-1, +-2)) halved by a plane through the 4-fold z-axis at angle p[0]
+    H = [((sx, 0, 0), 2) for sx in (1, -1)] + [((0, sy, 0), 2) for sy in (1, -1)] + [((0, 0, sz), 2) for sz in (1, -1)]
+    H += [((a, b, c), 3) for a in (1, -1) for b in (1, -1) for c in (1, -1)]
+    H += [((np.cos(p[0]), np.sin(p[0]), 0.0), 0.0)]
+    return hpoly(H)
 def pencil(p):          # Goldberg's pencil cube: cube [-1,1]^3 + pyramids of height 1 (cube exploded from its centre), apexes (0,0,+-2);
     # his family: compressed or expanded by factor p[0] along x = y = z (Fig. 1 compressed; p[0] = 1 the plain pencil cube)
     V = np.array([(sx, sy, sz) for sx in (-1, 1) for sy in (-1, 1) for sz in (-1, 1)] + [(0, 0, 2), (0, 0, -2)], float)
@@ -70,6 +77,7 @@ MODELS = {'12-I': (pencil, [(0.7,), (1.0,), (1.4,)], [(0.2, 3)]),
           '12-IV': (rd, [(1.0,), (0.7,)], [(0.2, 3)]),
           'RDsweep3': (sweep((1, 1, 1)), [(0.8,), (1.6,)], [(0.01, 4)]),
           'RDsweep4': (sweep((0, 0, 1)), [(0.8,), (1.6,)], [(0.01, 4)]),
+          '12-VIII': (halfto, [(0.25,), (0.4,)], [(0.01, np.pi / 4 - 0.01)]),
           '12-V': (trap, [(1.5, 1.0, 1.0, 0.33, 0.33), (1.3, 0.6, 0.6, 0.4, 0.4)], [(1.01, 1.99), (0.01, 3), (0.01, 3), (0.05, 2), (0.05, 2)]),
           '12-V-0': (lambda p: trap((p[0], 0, 0, p[1], p[2])), [(1.5, 0.33, 0.33), (1.3, 0.4, 0.4)], [(1.01, 1.99), (0.05, 2), (0.05, 2)]),
           '12-VII': (para, [(0.5, 0.6, 0.3, 0.4, 0.4), (0.3, 0.5, 0.2, 0.3, 0.3)], [(-1, 1), (0.1, 2), (0.01, 2), (0.05, 2), (0.05, 2)])}
