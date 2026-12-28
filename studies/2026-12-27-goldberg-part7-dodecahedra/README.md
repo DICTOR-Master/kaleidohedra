@@ -226,3 +226,7 @@ fit 7 (8 spins), the sphere scan and the swept-RD fits (DICTO's Polyhedral Stret
 20 faces; along a 4-fold axis = Fedorov's elongated dodecahedron, 12 faces, 4 hexagons; judged against the affine stretch's 5.59 px).
 Fig. 8 (12-VIII): fixed-pose fit running (job p7fig8; model = truncated octahedron cut through the 4-fold axis, angle free; 20
 corners, his row).
+12-IV swept-RD fits (28 Dec, sphere scan, control stretched RD 9.73 px): RD swept along a 3-fold axis 6.15 px (sweep 0.67), worse
+than the affine stretch (5.59 px); RD swept along a 4-fold axis (Fedorov's elongated dodecahedron) 10.14 px, worse than the
+control. Neither is a match (FINAL FAIL both). The sweep's straight belt does not explain the front view; 12-IV stays "no match",
+cause open (drawing or a different member). Note: both runs wrote the same overlay file, so only the later overlay survives.
