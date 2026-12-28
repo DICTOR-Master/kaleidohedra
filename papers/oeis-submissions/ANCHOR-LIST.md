@@ -12,6 +12,10 @@ posting, OEIS searched first, one entry complete per edit, MAX 3 OPEN (one in, o
 4. Heptahedra angle shells, reading 1, CUBE, TETRAHEDRON, OCTAHEDRON (one at a time) — worksheets to build.
    2-4 wait for: #126 Version 5 (section on the angles round the axis, shell by shell) released, and the Palomar
    entry heptahedra-angle-shells-lean; reading 2 is named in a Comment only.
+   ANCHORS (DICTO 29 Dec: notes that match other materials, "as anchors"): each heptahedra entry carries its materials
+   anchors in Comments/Crossrefs, facts only, proved or sourced: D and I skins = carbon cages GP(n+1, n+1) / GP(n+1, 0)
+   (proved, Lean, #126; crossrefs to the fullerene / Goldberg polyhedra sequences); T = MgCu2 copper sites (C15 Laves) ONLY
+   after the copper/crystal study confirms them exactly; C, O only if that study finds a known structure.
 
 ## Set aside for the moment (not queued)
 - 6H Entries 4 and 5: terms not printed in a released paper.
