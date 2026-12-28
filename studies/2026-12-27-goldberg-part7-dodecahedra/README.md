@@ -345,4 +345,16 @@ strategies is no evidence against Goldberg's solid; it shows only that the orien
 verdicts for 12-V, 12-V-0, 12-VII, 12-VIII, 12-IX, 12-III and 12-III-0 are reopened as UNDECIDED (not
 failed). The matches stand: their overlays agree line for line, which a wrong solid cannot do. Refits will
 solve the pose from Goldberg's corners paired across his three views (the method that worked for 12-IX),
-not from blind starts. The all-orientation (sphere) rows follow when job p7rec_sph ends.
+not from blind starts.
+
+All-orientation search (sphere strategy, job p7rec_sph, seed 13, p7_recover_v2.py):
+
+| model | control | random orientations recovered |
+|---|---|---|
+| 12-VIII | 0.00 px | 0 of 2 (4.0, 5.1 px) |
+| RDhex (12-IV) | 0.00 px | 0 of 2 (3.7, 5.6 px) |
+| 12-V | 0.00 px | 0 of 2 (5.8, 1.7 px) |
+
+No random drawing is recovered, but every miss is 1.7 to 5.8 px against 4 to 23 px for the other two
+strategies: the sphere search reaches the right neighbourhood and its final refinement stops short. So no
+strategy we have recovers an unknown orientation (1 of 31 in all); the verdicts above stay UNDECIDED.
