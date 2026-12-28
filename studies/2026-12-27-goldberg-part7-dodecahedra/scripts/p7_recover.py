@@ -25,7 +25,7 @@ def fixed_starts(W, H):
     return out
 STRAT = {'fixed': fixed_starts, 'xstarts': xstarts, 'sphere': sphere_starts}
 globals()['AXIS'] = os.environ.get('AXIS') == '1'; globals()['PHI'] = False
-rng = np.random.default_rng(seed); res = []; partial = False
+rng = np.random.default_rng(seed); res = []; partial = False; SLOW = {}
 def truth(mk, ps, pb, control_x=None):
     for _ in range(50):
         p = tuple(rng.uniform(lo + 0.15 * (hi - lo), hi - 0.15 * (hi - lo)) for lo, hi in pb)
@@ -42,13 +42,14 @@ for name in models:
     for strat in strategies:
         XS = STRAT[strat](W_, H_)
         for k in range(ntr + 1):          # trial 0 = control: the truth is one of the strategy's own starts
-            if DEADLINE and time.time() > DEADLINE: partial = True; break
+            # do not start a trial the slowest so far would not finish (pilot p7rec_sphpilot: a 4-shape random trial ran past the cap)
+            if DEADLINE and time.time() + SLOW.get((name, strat), 0) * (1 if k else 4) > DEADLINE: partial = True; break
             ctl = k == 0
             p, P, x = truth(mk, ps, pb, control_x=XS[int(rng.integers(len(XS)))] if ctl else None)
             pan = Panel6(Panel6(np.zeros((H_, W_), bool)).raster(P, x), hidden=False)
             t0 = time.time()
             best, npar = fit(pan, mk, [p] if ctl else ps, XS, pb, keep=KEEP, log=lambda m: None)
-            ok = best.fun < 1.5
+            ok = best.fun < 1.5; SLOW[(name, strat)] = max(SLOW.get((name, strat), 0), (time.time() - t0) / (1 if k else 4))
             res.append((name, strat, ctl, ok))
             print(f'TRIAL {name} {strat} {"control" if ctl else k}: truth params {np.round(p, 3)}, tilt {x[3]:.2f}: recovered {best.fun:.2f} px '
                   f'{"OK" if ok else "MISS"} ({time.time() - t0:.0f} s)', flush=True)
