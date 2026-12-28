@@ -254,3 +254,14 @@ wrote through one link; scores stand, pictures lost (rerender when a candidate i
 views; the top view (three rhombi about a 3-fold axis) fits the true RD; the front view does not. Open: a drawing inaccuracy in the
 front/side views, or a member we have not built. No further freedom added (margin rule).
 Fig. 8 fit 1 (job p7fig8): 18.48 px (control 22.97): front and side views on the lines, top view mirror-reversed (figures/p7-fig8-12VIII-fit1-mirror.png). Cause: the half of the truncated octahedron at a general angle is chiral and the fit allowed one sign of the angle only. Refit with both mirror forms running (p7fig8b).
+
+### View-frame error found and fixed (28 Dec, from the Fig. 8 mirror top view)
+p7_views.views() (and p7_ix_fit3/4) built the front frame F = [x, sin e y + cos e z, cos e y - sin e z]: determinant -1 for every e.
+Projected positions were right, but the depth row had the wrong sign, so front and side views drew the faces seen from BEHIND
+(mirror visibility) while the top view was correct. Symmetric solids could hide this by another pose; a chiral or lopsided solid
+cannot fit all three views at once (12-VIII: front and side on the lines, top mirror-reversed, both mirror forms tried). Fixed: depth
+row = x cross (image down); checked det R = det F = det S = +1 on random poses. Every Part VII drawing verdict that used views()
+is reopened until rerun: 12-IV (all), 12-V and 12-V-0 apex offset, 12-VII side, 12-VIII, 12-IX fit3/4, and Fig. 6 (to confirm the
+matches). Reruns running: p7v8 (12-VIII), p7v7 (12-V, 12-V-0, 12-VII), p7v4rd / p7v4hex / p7v4trd (12-IV). The corner fits of 12-IX
+(cornerfit) use projected positions only and are not affected. Parts V and VI fit each view separately (p5/p6_drawfit): no
+cross-view mismatch possible; their single-view handedness to be tested on a chiral control.

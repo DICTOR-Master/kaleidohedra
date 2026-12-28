@@ -413,3 +413,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   heights after DICTO asked about the "perfect hexagon version". Resolved: true RD coordinates; 12-IV refitted with the true RD, the
   hexagonal-prism sweep (DICTO), the elongated dodecahedron and the twisted RD. Guard: every model's face counts AND symmetry axis
   checked on the host before a fit.
+- 28 Dec, Part VII view fitter: MISTAKE: front/side view frames had determinant -1 (seen from behind, mirror visibility). Found when
+  12-VIII's top view came out mirror-reversed with both mirror forms allowed. Resolved: frame fixed and checked (+1); all Part VII
+  drawing verdicts from views() reopened and rerun. Guard: determinant test of every view frame before a fitter is used. Part V/VI
+  single-view fitters: handedness test on a chiral control pending.

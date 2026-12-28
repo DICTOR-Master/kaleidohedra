@@ -51,7 +51,7 @@ def rotm(a,b,g):
     M=np.array([[cg,-sg,0],[sg,cg,0],[0,0,1]])@np.array([[cb,0,sb],[0,1,0],[-sb,0,cb]])@np.array([[ca,-sa,0],[sa,ca,0],[0,0,1]]); M[1]*=-1; return M
 def views(R,e,psi):
     x,y,z=R          # image right, image down, into the page (top view)
-    F=np.array([x, np.sin(e)*y+np.cos(e)*z, np.cos(e)*y-np.sin(e)*z])        # front: tilted, image-down ~ into the top page
+    F=np.array([x, np.sin(e)*y+np.cos(e)*z, -np.cos(e)*y+np.sin(e)*z])   # FIX 28 Dec: depth row = x cross (image down), det +1 (was -1: front and side were seen from behind, mirror visibility)        # front: tilted, image-down ~ into the top page
     S=np.array([np.cos(psi)*F[0]+np.sin(psi)*F[2], F[1], -np.sin(psi)*F[0]+np.cos(psi)*F[2]])   # side: turned about vertical
     return F,S
 def draw(dr,P,R,s,t2,outline):
