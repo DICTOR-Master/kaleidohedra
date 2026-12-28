@@ -15398,6 +15398,27 @@
     "since": "2026-12-29 (Claude, Fable study)",
     "why": "spherical tilings and the orbifold Euler count are not in the Lean library: a new formalisation",
     "unpark_when": "spherical polygon tilings in the library, or a decision to formalise them for the Goldberg book"
+   },
+   {
+    "what": "Archimedean stretches: caps (three and four caps on the Archimedean solids)",
+    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done in this step\")",
+    "since": "2026-12-29 (Claude, from the stretches study of 28 Dec)",
+    "why": "the first step was the stretches only",
+    "unpark_when": "the stretch results (52 classes, 95/95 checks) are written into #49's next version"
+   },
+   {
+    "what": "Archimedean stretches in general directions (mirror-plane and other non-axis directions; #49's direction sphere)",
+    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done in this step\")",
+    "since": "2026-12-29 (Claude, from the stretches study of 28 Dec)",
+    "why": "general directions give a continuum; needs the finitely many face-structure types of the direction sphere per solid first",
+    "unpark_when": "a routine for the face-structure cells of the direction sphere of a polytope"
+   },
+   {
+    "what": "Archimedean stretches: space-filling tests of the Dehn-zero leads (cube, truncated octahedron, tCO, tID stretches)",
+    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done in this step\")",
+    "since": "2026-12-29 (Claude, from the stretches study of 28 Dec)",
+    "why": "Dehn zero is necessary only; tiling search not started",
+    "unpark_when": "the next Dehn-zero study slot, or DICTO asks for the tiling tests"
    }
   ]
  }
