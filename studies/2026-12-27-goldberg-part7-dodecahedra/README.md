@@ -563,3 +563,17 @@ are ranks of the views' hypotheses, which are new after the step, so start i is 
 | 12-VII : 12-V (wrong), starts 0 / 1 | - / 11.49 | cut by the 5-min cap / 7.67 |
 
 Numbers only; full run pending (no verdict).
+
+## Stripped corner-path run p7realc2 (29 Dec)
+
+Same corner-path fitter, drawing ink passed through p7_strip.py first (KEEP=4 starts). Overlays in results/strip/full/.
+
+| Fit | Score | Reading |
+|---|---|---|
+| 12-I own model (positive control) | 0.73 px | matched (earlier 1.82 px unstripped) |
+| 12-IV own model (RDhex) | 1.07 px | matched (earlier 2.00 px unstripped) |
+| 12-IV against wrong model 12-VIII | 8.06 px | rejected (+6.98 px) |
+| 12-VIII own model, x / z | 1.57 / 1.51 px | NOT evidence: the strip step also removes 12-VIII's broken octagon outline |
+| 12-VIII against wrong model RDhex | 9.35 px | NOT evidence, same reason |
+
+Verdict: 12-IV matched more tightly on stripped ink, with its wrong-model control failing; 12-VIII stays judged on unstripped ink only (front and side matched, top view open, p7realc1).
