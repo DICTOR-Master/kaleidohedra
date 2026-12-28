@@ -320,3 +320,29 @@ g1, g2, g3, a g1 + b g2 + c g3, a, b, c > 0: translation tiling by 2(e_i + w), n
 Not reached: eccentric cap crossings, -0 forms with unequal caps, 12-V unequal caps and 12-V-0, 12-X/12-X-0 (mirrored-layer
 pinwheel tiling + grouping lemma + union-hull certificate needed), 12-I not taken up; face counts and drawing identification
 stay exact Python facts.
+
+## Fitter recovery test (28 Dec): can the fitter find a drawing whose answer is known?
+
+`scripts/p7_recover.py` draws a model at a random orientation with random shape parameters (Panel6 raster,
+800×900, jitter), then fits it blind. Trial 0 of each row is a control whose true pose is one of the starts.
+Recovered = under 1.5 px. Job p7rec_fx (seed 11), stopped at its deadline (PARTIAL, by design).
+
+| model | start strategy | control | random orientations recovered |
+|---|---|---|---|
+| 12-VIII | fixed poses | 0.00 px | 0 of 3 (8.6, 17.0, 6.6 px) |
+| 12-VIII | standard starts | 0.00 px | 1 of 3 (0.41; 16.2, 14.2 px) |
+| RDhex (12-IV) | fixed poses | 0.00 px | 0 of 3 (4.1, 9.1, 6.7 px) |
+| RDhex (12-IV) | standard starts | 0.00 px | 0 of 3 (4.2, 20.2, 11.0 px) |
+| 12-V | fixed poses | 0.00 px | 0 of 3 (14.2, 20.0, 23.3 px) |
+| 12-V | standard starts | 0.00 px | 0 of 3 (19.7, 21.7, 17.9 px) |
+| 12-VII | fixed poses | 0.00 px | 0 of 3 (16.5, 13.8, 17.1 px) |
+| 12-VII | standard starts | 0.00 px | 0 of 3 (15.0, 10.1, 16.6 px) |
+| 12-I | fixed poses | 0.00 px | 0 of 1 (13.4 px) |
+
+Every control was recovered exactly, so the test itself works. At an unknown orientation the fixed-pose and
+standard starts find the true solid 1 time in 25. **Consequence:** a Part VII "no match" reached with these
+strategies is no evidence against Goldberg's solid; it shows only that the orientation was not found. The
+verdicts for 12-V, 12-V-0, 12-VII, 12-VIII, 12-IX, 12-III and 12-III-0 are reopened as UNDECIDED (not
+failed). The matches stand: their overlays agree line for line, which a wrong solid cannot do. Refits will
+solve the pose from Goldberg's corners paired across his three views (the method that worked for 12-IX),
+not from blind starts. The all-orientation (sphere) rows follow when job p7rec_sph ends.

@@ -434,3 +434,4 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   541-2(12), 22 edges: the face formula is his, the edge count and vertex formula are the misprint (our reading). None of 361/442/523
   occurs among 13-I halves (361-3(10), 442-3(10) are 13-I-0 halves, outline unlike his drawing). Lean: ~/lean/gp6-tenX P6C13b
   (all planes through the axis at a = 1/6, h^2 = 1/20). Paper text to change in the next Part VI version.
+- 28 Dec (Part VII fitter): recovery test (p7_recover.py, p7rec_fx) shows fixed-pose and standard starts recover 1 of 25 random-orientation drawings (all controls exact). Every Part VII 'no match' from those strategies reopened as UNDECIDED: 12-V, 12-V-0, 12-VII, 12-VIII, 12-IX, 12-III, 12-III-0. Resolution: pose from corners paired across the three views; sphere rows pending (p7rec_sph).
