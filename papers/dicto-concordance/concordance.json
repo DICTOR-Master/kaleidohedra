@@ -14088,6 +14088,9 @@
   ],
   "91": [
    "Main Theorem (a) and Lemma 6 for the 600-cell × 120-cell family machine-checked (11 Dec 2026, dicto-geometry-lean Sweep.lean, Cells600/): every corner cut is P ∩ μP* at μ = R² − x e²/2; on its facet, a tetrahedral cell (15 corners over μ ∈ [r², 1]) and a dodecahedral cell (63) of S(μ) are cut by their own constraints alone (exact Farkas certificates for all 711 and 687 other constraints). One cell of each kind (symmetry not formalised)."
+  ],
+  "49": [
+   "Credit George W. Hart, 'Zonish Polyhedra' (1998), for stretching Platonic/Archimedean seeds along edge directions; add the stretch census (52 classes on rotation axes, exact face structures, 95/95 checks; regular-faced only J7, J15, J36, J43; Dehn zero only for cube, TO, tCO, tID stretches): studies/2026-12-28-archimedean-stretches. Open question 2 (five-fold stretch prior art) stays: not found in the sources checked. (29 Dec 2026)"
   ]
  },
  "waiting": [
