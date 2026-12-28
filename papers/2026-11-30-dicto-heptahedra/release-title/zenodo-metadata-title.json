@@ -1,124 +1,125 @@
 {
- "upload_type": "publication",
- "publication_type": "preprint",
- "creators": [
-  {
-   "name": "DICTO",
-   "affiliation": "Independent artist, Osaka, Japan",
-   "orcid": "0009-0001-2620-2036"
-  }
- ],
- "language": "eng",
- "license": "cc-by-sa-4.0",
- "access_right": "open",
- "version": "5",
- "publication_date": "2026-12-28",
- "title": "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space",
- "description": "<p>Cut three corners off any tetrahedron, each a third of the way along its edges, keeping the fourth: the heptahedron that remains fills space. Cut the centre tetrahedra of the Platonic solids this way and each solid's pieces build a body round its centre and grow in shells. The skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one piece per atom (C60, C240, …; C20, C80, …), and the cut corners gather into stars that fill 1/9 of space. Goldberg (1978) noted in general that such half-boxes fill space; DICTO found the pieces independently, from Aristotle's pyramid and Euclid's roofs. Machine-checked in part in Lean 4 with Mathlib.</p><p>Lean sources, scripts and every check: https://github.com/DICTOR-Master/kaleidohedra/tree/48e84416/studies/2026-11-30-heptahedron-spacefiller, https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3/studies/2026-12-03-heptahedra-goldberg and https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3/studies/2026-12-04-star-law (fixed commits).</p><p>Paper #126 of DICTO's series. DICTO: the heptahedron from the Cleo-Icos, the construction, the names, the shells and the carbon-cage skins, and the T and O heptahedra turning, from which the stars came. Proofs, computations, Lean formalisation and drafting with Claude (Anthropic).</p><p>Version 5: title shortened; no other change.</p><p>Version 4 corrects the credit in Section 8: the vertex star of the tetrahedral-octahedral honeycomb is the straight star of DICTO's #92 (Main theorem, Lemma 4).</p>",
- "keywords": [
-  "DICTO",
-  "DICTO Heptahedra",
-  "space-filling polyhedra",
-  "heptahedron",
-  "tetrahedron",
-  "tilings",
-  "Dehn invariant",
-  "golden rhombohedra",
-  "3D Penrose tiling",
-  "permutahedron",
-  "24-cell",
-  "Lean 4",
-  "Mathlib",
-  "Cleo-Icos",
-  "Goldberg polyhedra",
-  "fullerenes",
-  "star law",
-  "honeycombs",
-  "homothety",
-  "Voronoi cell"
- ],
- "subjects": [
-  {
-   "term": "MSC2020 52C22: Tilings in n dimensions",
-   "identifier": "https://zbmath.org/classification/?q=cc:52C22",
-   "scheme": "url"
-  },
-  {
-   "term": "MSC2020 52B10: Three-dimensional polytopes",
-   "identifier": "https://zbmath.org/classification/?q=cc:52B10",
-   "scheme": "url"
-  },
-  {
-   "term": "MSC2020 52B45: Dissections and valuations (Hilbert's third problem, etc.)",
-   "identifier": "https://zbmath.org/classification/?q=cc:52B45",
-   "scheme": "url"
-  },
-  {
-   "term": "MSC2020 28A80: Fractals",
-   "identifier": "https://zbmath.org/classification/?q=cc:28A80",
-   "scheme": "url"
-  }
- ],
- "related_identifiers": [
-  {
-   "identifier": "10.5281/zenodo.23345699",
-   "relation": "isPartOf",
-   "scheme": "doi"
-  },
-  {
-   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/48e844166a6d961cc094f2b68f6c294bfe49f9d6/studies/2026-11-30-heptahedron-spacefiller",
-   "relation": "isSupplementedBy",
-   "scheme": "url"
-  },
-  {
-   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3498e1a841846fbe4ec811e89bde3bf9d/studies/2026-12-03-heptahedra-goldberg",
-   "relation": "isSupplementedBy",
-   "scheme": "url"
-  },
-  {
-   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3498e1a841846fbe4ec811e89bde3bf9d/studies/2026-12-04-star-law",
-   "relation": "isSupplementedBy",
-   "scheme": "url"
-  },
-  {
-   "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3498e1a841846fbe4ec811e89bde3bf9d/studies/2026-12-02-og-heptahedra",
-   "relation": "isSupplementedBy",
-   "scheme": "url"
-  },
-  {
-   "identifier": "10.5281/zenodo.23896015",
-   "relation": "references",
-   "scheme": "doi"
-  },
-  {
-   "identifier": "10.5281/zenodo.23529497",
-   "relation": "references",
-   "scheme": "doi"
-  },
-  {
-   "identifier": "10.5281/zenodo.23284106",
-   "relation": "references",
-   "scheme": "doi"
-  },
-  {
-   "identifier": "10.5281/zenodo.23752452",
-   "relation": "references",
-   "scheme": "doi"
-  },
-  {
-   "identifier": "10.5281/zenodo.23968272",
-   "relation": "references",
-   "scheme": "doi"
-  },
-  {
-   "identifier": "10.5281/zenodo.23931608",
-   "relation": "references",
-   "scheme": "doi"
-  },
-  {
-   "identifier": "10.5281/zenodo.24816786",
-   "relation": "isReferencedBy",
-   "scheme": "doi"
-  }
- ]
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "DICTO",
+      "affiliation": "Independent artist, Osaka, Japan",
+      "orcid": "0009-0001-2620-2036"
+    }
+  ],
+  "language": "eng",
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "version": "5",
+  "publication_date": "2026-12-28",
+  "title": "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space",
+  "description": "<p>Cut three corners off any tetrahedron, each a third of the way along its edges, keeping the fourth: the heptahedron that remains fills space. Cut the centre tetrahedra of the Platonic solids this way and each solid's pieces build a body round its centre and grow in shells. The skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one piece per atom (C60, C240, …; C20, C80, …), and the cut corners gather into stars that fill 1/9 of space. Goldberg (1978) noted in general that such half-boxes fill space; DICTO found the pieces independently, from Aristotle's pyramid and Euclid's roofs. Machine-checked in part in Lean 4 with Mathlib.</p><p>Lean sources, scripts and every check: https://github.com/DICTOR-Master/kaleidohedra/tree/48e84416/studies/2026-11-30-heptahedron-spacefiller, https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3/studies/2026-12-03-heptahedra-goldberg and https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3/studies/2026-12-04-star-law (fixed commits).</p><p>Paper #126 of DICTO's series. DICTO: the heptahedron from the Cleo-Icos, the construction, the names, the shells and the carbon-cage skins, and the T and O heptahedra turning, from which the stars came. Proofs, computations, Lean formalisation and drafting with Claude (Anthropic).</p><p>Version 4 corrects the credit in Section 8: the vertex star of the tetrahedral-octahedral honeycomb is the straight star of DICTO's #92 (Main theorem, Lemma 4).</p>",
+  "keywords": [
+    "DICTO",
+    "DICTO Heptahedra",
+    "space-filling polyhedra",
+    "heptahedron",
+    "tetrahedron",
+    "tilings",
+    "Dehn invariant",
+    "golden rhombohedra",
+    "3D Penrose tiling",
+    "permutahedron",
+    "24-cell",
+    "Lean 4",
+    "Mathlib",
+    "Cleo-Icos",
+    "Goldberg polyhedra",
+    "fullerenes",
+    "star law",
+    "honeycombs",
+    "homothety",
+    "Voronoi cell"
+  ],
+  "subjects": [
+    {
+      "term": "MSC2020 52C22: Tilings in n dimensions",
+      "identifier": "https://zbmath.org/classification/?q=cc:52C22",
+      "scheme": "url"
+    },
+    {
+      "term": "MSC2020 52B10: Three-dimensional polytopes",
+      "identifier": "https://zbmath.org/classification/?q=cc:52B10",
+      "scheme": "url"
+    },
+    {
+      "term": "MSC2020 52B45: Dissections and valuations (Hilbert's third problem, etc.)",
+      "identifier": "https://zbmath.org/classification/?q=cc:52B45",
+      "scheme": "url"
+    },
+    {
+      "term": "MSC2020 28A80: Fractals",
+      "identifier": "https://zbmath.org/classification/?q=cc:28A80",
+      "scheme": "url"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23345699",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/48e844166a6d961cc094f2b68f6c294bfe49f9d6/studies/2026-11-30-heptahedron-spacefiller",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3498e1a841846fbe4ec811e89bde3bf9d/studies/2026-12-03-heptahedra-goldberg",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3498e1a841846fbe4ec811e89bde3bf9d/studies/2026-12-04-star-law",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/DICTOR-Master/kaleidohedra/tree/cb2dbdb3498e1a841846fbe4ec811e89bde3bf9d/studies/2026-12-02-og-heptahedra",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.23896015",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23529497",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23284106",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23752452",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23968272",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23931608",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24816786",
+      "relation": "isReferencedBy",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Version 5 (28 December 2026): title shortened; no other change."
 }
