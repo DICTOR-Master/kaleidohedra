@@ -295,3 +295,16 @@ offset 0). 12-IX (a third of 16-I) has no centre. So: the 12-IV and 12-I matches
 misfit is NOT explained by the convention; the candidates are 12-V, 12-V-0, 12-VIII, 12-IX (whose cross-view corner pairing assumed
 the side view seen from the right) and 12-III/12-III-0 if their fitted offsets are non-zero. Earlier Parts: almost all single views;
 13-I (Part V) was settled by exact face rows, not views. Refits with BELOW=1 follow the 12-VIII test (p7v8below3).
+
+12-VIII, the view-from-below test (dbb job p7v8below3, FINAL FAIL kept): with the upper view read as seen from below (BELOW=1),
+12-VIII scores 20.31 px against the RD control's 18.34 px: worse than the from-above reading (18.50 px). The first-angle hypothesis
+FAILS on the panel that suggested it; it is not used for the other panels. The overlay shows the real misfit: Goldberg's top view is
+the WHOLE octagon outline with the cut as a diagonal line, our model's top view a half-octagon (the cut plane seen edge-on).
+
+12-VIII, which axis (scripts/p7_viii_axes.py, host, FINAL ok): Goldberg (1981): "a plane cut through an axis of the 14-faced
+truncated octahedron"; his row, faces by sides 8,7,6,5,4,3 = 1,0,4,1,5,1, 30 edges (column order checked on 12-VII and 12-VII-0,
+whose printed edge counts it reproduces). Planes through the centre containing the 4-fold axis give exactly his row at 426 of 720
+angles; through a 3-fold or a 2-fold axis never. So 12-VIII is the half by a plane through a 4-fold axis, as modelled. The misfit was in
+the poses: the fixed-pose starts stand the cell's z-axis upright, and the cut plane contained z, so the top view could only ever be
+a half-octagon. Goldberg stands a 4-fold axis NOT in the cut plane upright. Refit with VIII_UP=x (plane through the x-axis): pilot
+p7v8xpilot running.

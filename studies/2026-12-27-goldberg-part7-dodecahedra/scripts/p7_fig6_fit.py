@@ -48,7 +48,10 @@ def sweep(axis):         # DICTO's Polyhedral Stretching Theorem (#49): the soli
 def halfto(p):            # 12-VIII: truncated octahedron (perms of (0, +-1, +-2)) halved by a plane through the 4-fold z-axis at angle p[0]
     H = [((sx, 0, 0), 2) for sx in (1, -1)] + [((0, sy, 0), 2) for sy in (1, -1)] + [((0, 0, sz), 2) for sz in (1, -1)]
     H += [((a, b, c), 3) for a in (1, -1) for b in (1, -1) for c in (1, -1)]
-    H += [((np.cos(p[0]), np.sin(p[0]), 0.0), 0.0)]
+    # 28 Dec: VIII_UP=x stands a 4-fold axis NOT in the cut plane upright (plane through the x-axis), as Goldberg's full-octagon top view
+    # of Fig. 8 needs; the fixed-pose starts only ever stand the cell's z-axis upright. Faces: Goldberg's row (1,0,4,1,5,1) either way.
+    n = (0.0, np.cos(p[0]), np.sin(p[0])) if os.environ.get('VIII_UP') == 'x' else (np.cos(p[0]), np.sin(p[0]), 0.0)
+    H += [(n, 0.0)]
     return hpoly(H)
 def trd(p):             # 12-IV twisted: trapezo-rhombic dodecahedron = Voronoi cell of hcp (RD with one half turned 60 deg about the
     # 3-fold axis z), stretched by p[0] along z; neighbours: 6 in the plane, 3 above and 3 below at the SAME xy (hcp; fcc would turn them)

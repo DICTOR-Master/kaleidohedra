@@ -422,3 +422,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   "perfect hexagon version"), 1.97 px vs control 9.79, line for line; Goldberg's text: the regular RD is "a special case of 12-IV".
   Our misreading (12-IV = the regular RD) corrected in the Concordance. Three of our errors stood in the way: squashed RD model,
   mirror front/side frame, tilt starts that never reached 0 or pi.
+- 28 Dec, Part VII 12-VIII: HYPOTHESIS TESTED AND DROPPED: Goldberg's upper view as the view from below (first-angle layout).
+  On 12-VIII it fits worse (20.31 px vs 18.50 px from above). Real cause of the misfit: OURS, the pose set: the fixed-pose fitter
+  only stood the cell's z-axis upright, and the cut plane of the model contained z, so the drawn full-octagon top view was out of
+  reach. Goldberg's axis confirmed from his face row: only the 4-fold axis gives 1,0,4,1,5,1 (p7_viii_axes.py). Refit running.
