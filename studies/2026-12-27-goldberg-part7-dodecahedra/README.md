@@ -308,3 +308,15 @@ angles; through a 3-fold or a 2-fold axis never. So 12-VIII is the half by a pla
 the poses: the fixed-pose starts stand the cell's z-axis upright, and the cut plane contained z, so the top view could only ever be
 a half-octagon. Goldberg stands a 4-fold axis NOT in the cut plane upright. Refit with VIII_UP=x (plane through the x-axis): pilot
 p7v8xpilot running.
+
+## Lean entry draft (28 Dec)
+Folder goldberg-revisited-part7-lean on the build host (library = Part IV entry with the unpushed 8-XXX commit, plus Part VI's
+P6Bee0.lean copied unchanged). 15 theorems, every one compiled file by file, no sorry, axioms propext/Classical.choice/Quot.sound;
+full lake build and comparator not yet run. Proved for every member of the stated families: honeycomb cells over every
+parallelogram with centred caps (equal caps H >= 0, so the -0 forms, and every linear image; unequal caps H > 0), every central
+half of the equal-caps cells; 12-IV as drawn (RD with one zone lengthened by any lam > 0) and as the type (every zonotope of
+g1, g2, g3, a g1 + b g2 + c g3, a, b, c > 0: translation tiling by 2(e_i + w), new proof P7Zono); 12-V equal caps; 12-VI and
+12-VI-0 with every linear image; 12-VIII every plane through the 4-fold axis; 12-IX every wedge at 120 deg about the 3-fold axis.
+Not reached: eccentric cap crossings, -0 forms with unequal caps, 12-V unequal caps and 12-V-0, 12-X/12-X-0 (mirrored-layer
+pinwheel tiling + grouping lemma + union-hull certificate needed), 12-I not taken up; face counts and drawing identification
+stay exact Python facts.
