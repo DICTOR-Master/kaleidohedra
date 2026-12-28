@@ -444,3 +444,5 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - 29 Dec, Part VII p7realc2: stripped-ink fits tightened 12-IV (1.07 px, wrong model 8.06) and 12-I control (0.73). 12-VIII stripped scores excluded as evidence because the strip removes its broken octagon outline (found on the strip pilot, 29 Dec); 12-VIII verdict stays on unstripped ink.
 
 - 29 Dec, film (not Goldberg; logged here as the session ledger): the first full jewel render went through the 23 Dec grade (saturation 0.62, gamma 0.714) tuned for the pale colours; the trial stills DICTO approved were ungraded, so the full film came out dark and muddy. Caught by comparing a film frame with the trial before deploy; nothing went live. Fix: grade = sharpening only for the jewel film; re-encoded from the kept frames. Guard: compare a frame of the final encode with the approved trial before any swap.
+
+- 29 Dec, Part VII p7realc3d2: 12-V scored 1.78 px (wrong model 6.93) but the overlay shows the inner edges off; the score is carried by the outline. Not claimed as a match (drawing-first rule); verdict CLOSE. 12-VII undecided (own 7.65, wrong 7.31).

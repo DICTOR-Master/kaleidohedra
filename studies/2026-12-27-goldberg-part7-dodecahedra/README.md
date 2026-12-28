@@ -577,3 +577,11 @@ Same corner-path fitter, drawing ink passed through p7_strip.py first (KEEP=4 st
 | 12-VIII against wrong model RDhex | 9.35 px | NOT evidence, same reason |
 
 Verdict: 12-IV matched more tightly on stripped ink, with its wrong-model control failing; 12-VIII stays judged on unstripped ink only (front and side matched, top view open, p7realc1).
+
+## Stripped 3-D corner fit p7realc3d2 (29 Dec)
+
+Corner-path 3-D fitter on stripped ink (KEEP=4, NSTART=6). Overlays in results/strip/c3d2/.
+- 12-V own model 1.78 px against wrong model 12-VII 6.93 px (+5.16). Overlay by eye: the outline of all three views lies on Goldberg's ink, but the inner edges do not (top view: the V of inner edges sits lower; side view: the inner ridge lines are displaced). The score is carried by the outline. Verdict: CLOSE, not matched (as p7realc3d1, now tighter).
+- 12-VII own 7.65 px against wrong 12-V 7.31 px: wrong NOT worse. UNDECIDED.
+- Positive control 12-I 0.73 px.
+Job FINAL FAIL on the 12-VII control, correctly. Next for 12-V: the inner edges point at a different member or a different inner construction; fit the inner-edge positions as their own parameters only if one parameter explains all of them (no margin stacking).
