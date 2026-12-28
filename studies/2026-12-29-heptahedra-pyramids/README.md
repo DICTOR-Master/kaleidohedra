@@ -16,4 +16,8 @@ Overlap with #126 (whole shells, its Theorem 7; studies/2026-12-21-heptahedra-wh
 every point of layer k, D at every point except the bottom layer) is #126's cone rule: moved pieces at a + b + c = k, turned window
 pieces at a + b + c = k - 1. Its counts are #126's per-cone counts (layer sums (k+1)^2, totals A000330); the octahedron grown from
 its own centre is #126's octahedron build (8 x A000330). Geometric identity of the chat's coordinates with #126's cone not yet checked.
-Not done yet: independent recount, proofs of the five fitted formulas.
+Independent recount (scripts/recount_indep.py, 29 Dec; written from the brief's definitions, not its script: corners cut a third
+along the edges, U = point reflection of D through its hexagon centre, exact x3 coordinates): solids, corners and copper sites of
+all three bodies for n = 1..14 agree with the fitted formulas (42 rows, FINAL ok; the chat's terms were to n = 9). The reflection
+definition of U agrees with the brief's "signs reversed at o + (2,2,2)" (hexagon centre o + (1,1,1)).
+Not done yet: proofs of the five fitted formulas; geometric identity of the triangular pyramid with #126's cone.
