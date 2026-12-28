@@ -15,7 +15,9 @@ posting, OEIS searched first, one entry complete per edit, MAX 3 OPEN (one in, o
    ANCHORS (DICTO 29 Dec: notes that match other materials, "as anchors"): each heptahedra entry carries its materials
    anchors in Comments/Crossrefs, facts only, proved or sourced: D and I skins = carbon cages GP(n+1, n+1) / GP(n+1, 0)
    (proved, Lean, #126; crossrefs to the fullerene / Goldberg polyhedra sequences); T = MgCu2 copper sites (C15 Laves) ONLY
-   after the copper/crystal study confirms them exactly; C, O only if that study finds a known structure.
+   after the copper/crystal study confirms them exactly; C, O only if that study finds a known structure AND DICTO takes it up.
+   RULE (DICTO 29 Dec): "it has to be my idea to go in oeis": every anchor traces to his stated idea (carbon cages #126; copper/pyramid
+   29 Dec; octahedron = four-sided pyramid grown from the centre 29 Dec); search finds are offered to him, never posted on their own.
 
 ## Set aside for the moment (not queued)
 - 6H Entries 4 and 5: terms not printed in a released paper.
