@@ -157,3 +157,18 @@ Two data faults in this concordance fixed: 7-VI to 7-IX held certificate data in
 prisms over tiling pentagons of types 6-8, R. B. Kershner, and type 9, Richard E. James III), and 12-I's stale "right prism?" (now
 the pencil cube, matched to Fig. 6). Lineage unchanged (pentagon prisms over types 6-9 stay TO CHECK with types 2-5: parent = prism
 over a plane tiling).
+
+## Goldberg's protocols (DICTO's question, 28 Dec: "he must have a system or protocols that ensure such outcomes")
+Read from his own texts across Parts I-VII; each move carries its own guarantee of space filling:
+1. Congruent division by the parent's symmetries (halves by central planes, thirds about a 3-fold axis, quarters, sixths): congruent
+   parts of a tile tile. His "1/n of X" captions; our atlas engine makes this move exhaustive per parent.
+2. Prisms (right or inclined) over plane tilings: tiling x line (7-I to 7-IX on the nine tiling pentagons, Kershner, James; hexagon types).
+3. Reshaped layer interfaces: "superimpose another layer ... the interface between the layers is corrugated" (honeycomb cells
+   12-II to 12-VII; caps of different heights with alternating layers): a shared surface, gain above = loss below.
+4. Cut and paste between neighbours by the tiling's symmetry: "explode this cube into six square pyramids ... attach these to the
+   adjacent cubes" (pencil cube; RD from the cube checkerboard; 16-I's caps).
+5. Families and limits: "a compression or an expansion along x = y = z will deform all the cells in the same way" (affine images
+   tile); lengths to zero give the -0 forms, truncations the -s forms.
+6. Joins of neighbouring cells or pieces across a face when the union is convex.
+What he lacked is a completeness test (type numbers name methods; lists not claimed complete). The Concordance adds it: the atlas
+(move 1 exhaustive), the lineage (moves 2-6 traced to a root), the recheck. Proposed opening for the final connecting paper.
