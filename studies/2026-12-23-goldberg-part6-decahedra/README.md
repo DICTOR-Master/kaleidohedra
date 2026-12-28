@@ -104,3 +104,8 @@ Reading: the corner solver recovered every random view (6 of 6, at most 0.15 px)
 search lands 0.9-2.6 px from an exact answer (its own score 0.8-1.6 %): its direction grid is too coarse to tell a right solid at a
 slightly wrong view from a wrong solid. So its "not matched" for the four drawings is not reliable evidence; they are UNDECIDED
 until refitted with the corners (the full recovery run first, then the refits).
+
+### Single-view recovery, opaque drawing (job p6rec1o, 28 Dec, seed 62, VISIBLE=1): FINAL ok
+| drawing | control | random views: old search | random views: corners | wrong model 10-XXVI |
+|---|---|---|---|---|
+| 10-XX | search 0.10 px, corners 0.17 px | 0 of 6 (1.7-5.4 px) | 6 of 6 (0.00-0.18 px) | rejected 6 of 6 by both (6.8-15.8 px) |
