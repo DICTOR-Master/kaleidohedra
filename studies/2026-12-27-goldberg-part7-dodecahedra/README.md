@@ -460,3 +460,21 @@ wrong-model rows also CP_NREF=2, CP_ROUNDS=1 (the full run uses the recovery tes
 
 Pilot numbers only; full run pending (no verdict). With free orientation the two 12-VIII axis options are the same solid turned, so
 they can differ only through the search.
+
+## Real-panel corner refit, full run (p7realc1, 28 Dec 2026)
+
+Same settings as the corner recovery test (KEEP=4). All six rows ran; overlays in results/realcorner/rc_*.png (grey = Goldberg's drawing, red = fitted model).
+
+| Panel : model | Fit | Share of drawing | By eye |
+|---|---|---|---|
+| 12-I : 12-I (positive control) | 1.82 px | 0.44 % | line for line |
+| 12-IV : RDhex | 2.00 px | 0.36 % | all three views on the lines, including the band in the front view |
+| 12-VIII : 12-VIII (axis x) | 5.97 px | 1.15 % | front and side views on the lines; top view off |
+| 12-VIII : 12-VIII (axis z) | 5.83 px | 1.12 % | same pose as axis x |
+| 12-VIII : RDhex (wrong model) | 10.46 px | 2.01 % | off |
+| 12-IV : 12-VIII (wrong model) | 9.38 px | 1.68 % | off |
+
+Verdicts (drawing first, by eye and score, the control as yardstick):
+- 12-IV: MATCHED. Fit 2.00 px against the control's 1.82 px; the wrong model is 7.38 px worse.
+- 12-VIII: front and side views MATCHED; top view NOT MATCHED. Goldberg's top view shows a long line across the face and an outline the model's top view does not have. Open: whether his top view is drawn from a different direction, or the model differs there. No claim beyond the two matched views.
+- The 1.5 px recovery threshold is not met even by the positive control on real panels (pen width and scan); real panels are judged against the control, not the synthetic threshold.
