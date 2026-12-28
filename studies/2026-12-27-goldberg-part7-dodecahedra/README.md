@@ -478,3 +478,16 @@ Verdicts (drawing first, by eye and score, the control as yardstick):
 - 12-IV: MATCHED. Fit 2.00 px against the control's 1.82 px; the wrong model is 7.38 px worse.
 - 12-VIII: front and side views MATCHED; top view NOT MATCHED. Goldberg's top view shows a long line across the face and an outline the model's top view does not have. Open: whether his top view is drawn from a different direction, or the model differs there. No claim beyond the two matched views.
 - The 1.5 px recovery threshold is not met even by the positive control on real panels (pen width and scan); real panels are judged against the control, not the synthetic threshold.
+
+## 3D corner recovery, full run (p7rec_c3d1, 28-29 Dec 2026)
+
+LAYOUT=sep, KEEP=4, six random poses per row. FINAL ok.
+
+| Row | Result |
+|---|---|
+| 12-V (five shape parameters) | control 0.00 px; random poses recovered 4 of 6 (0.28-0.40 px; misses 7.25, 12.29 px) |
+| 12-VII (five shape parameters) | control 0.00 px; random poses recovered 5 of 6 (0.10-0.32 px; miss 5.85 px) |
+| 12-V drawing, 12-VII model (wrong) | rejected 6 of 6 (2.64-6.30 px) |
+| 12-VII drawing, 12-V model (wrong) | rejected 6 of 6 (4.82-10.84 px) |
+
+Reading: no wrong model ever passed, so a match on a real panel is evidence; misses happen (3 of 12), so a failed fit alone is not evidence of mismatch (stays UNDECIDED unless repeated from fresh starts). Before the real refit: confirm Goldberg's 12-V and 12-VII panels show the three views apart (LAYOUT=sep).
