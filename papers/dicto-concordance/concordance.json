@@ -14095,6 +14095,9 @@
   ],
   "139": [
    "Division completeness (Fable, 29 Dec; studies/2026-12-28-goldberg-division-atlas): Theorems A and B: 8-XXXVI is not a symmetry division of 16-I at any fraction, nor of either symmetric half of 16-I; state as theorems with the complete division lists (TO 163, 16-I 73 pairs) and their limits (convex parts, central planar cuts, RUNNER reading for k >= 5 open, family step by hand until the sphere-cell routine lands). Also 8-XXX: no hexagonal prism is four copies (proved every member, Prism pairs by other motions, 29 Dec); '1/4' = by volume, column tiling Cmc2_1. (29 Dec 2026)"
+  ],
+  "concordance": [
+   "Loose ends (DICTO 29 Dec): a section 'Loose ends and ties' in the Concordance paper: the concept in his words, the ties made (study + outcome), the untied loose ends."
   ]
  },
  "waiting": [
@@ -15427,5 +15430,49 @@
     "unpark_when": "a face-neighbour enumeration routine for one tile (also useful for the nine Dehn-zero cap leads)"
    }
   ]
+ },
+ "loose_ends": {
+  "concept": "DICTO 29 Dec 2026: 'with concordances i would like concept of loose ends used as it is a metaphor that invites union of different gaps as tying loose ends together and the tie up becoming another study'. Every open gap, parked row or unproved step is a loose end; two or more loose ends tied together become a new study, recorded here as a tie (which loose ends, which study, outcome). Applies to every concordance (this one and the Goldberg concordance).",
+  "ties": [
+   {
+    "ties": [
+     "copper atoms and the pyramidal arrangement (DICTO 29 Dec)",
+     "materials anchors for the heptahedra OEIS entries (open)",
+     "real-world partners of the cube and octahedron builds (DICTO 29 Dec)"
+    ],
+    "study": "studies/2026-12-29-heptahedra-pyramids, 'Crystal parallels'",
+    "since": "2026-12-29",
+    "outcome": "T heptahedra = MgCu2 (C15) exactly; O = alpha-ReO3 / perovskite; I = Mackay shells; C none (commit 822866933)"
+   },
+   {
+    "ties": [
+     "8-XXX: Goldberg's '1/4 of the regular hexagonal prism' (no prism from four copies as built)",
+     "DICTO 29 Dec: a hexagonal prism sliced diagonally into four equal divisions"
+    ],
+    "study": "Part IV study, 'DICTO's diagonal quarters of the hexagonal prism'",
+    "since": "2026-12-29",
+    "outcome": "running"
+   },
+   {
+    "ties": [
+     "Dehn-zero cap solids: nine open leads (Archimedean stretches and caps)",
+     "DICTO 29 Dec: non-Dehn-zero solids filling space through their heptahedra",
+     "new sequences for deltahedra (DICTO 29 Dec)"
+    ],
+    "study": "studies/2026-12-29-deltahedra-heptahedra (item 5, first family)",
+    "since": "2026-12-29",
+    "outcome": "running"
+   },
+   {
+    "ties": [
+     "cube build matches no crystal (crystal parallels)",
+     "DICTO 29 Dec: is the cube built the optimal way; one heptahedron type only"
+    ],
+    "study": "item 6, one-type cube builds (queued)",
+    "since": "2026-12-29",
+    "outcome": "queued"
+   }
+  ],
+  "candidates_note": "Untied loose ends are the parked rows (c['parked']['rows']) and the open gaps; candidate ties (two loose ends that could become one study) are proposed to DICTO, never started without his yes."
  }
 }
