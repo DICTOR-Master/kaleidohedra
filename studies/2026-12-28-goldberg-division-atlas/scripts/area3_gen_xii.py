@@ -39,10 +39,10 @@ namespace GoldbergRevisited
 open Set
 
 /-- the 24 rotation matrices of the cube, as integers -/
-def rotZ : Fin 24 → Fin 3 → Fin 3 → ℤ := ![
+def rotZ24 : Fin 24 → Fin 3 → Fin 3 → ℤ := ![
   {rz}]
 
-/-- the 24 corners of the truncated octahedron, `vz24 k = rotZ k (0, 1, 2)` -/
+/-- the 24 corners of the truncated octahedron, `vz24 k = rotZ24 k (0, 1, 2)` -/
 def vz24 : Fin 24 → Fin 3 → ℤ := ![
   {vzs}]
 
@@ -50,24 +50,24 @@ def vz24 : Fin 24 → Fin 3 → ℤ := ![
 def pi24 : Fin 24 → Fin 24 → Fin 24 := ![
   {pi}]
 
-theorem rotZ_ortho : ∀ k, rotZ k 0 0 * rotZ k 0 0 + rotZ k 1 0 * rotZ k 1 0 + rotZ k 2 0 * rotZ k 2 0 = 1 ∧
-    rotZ k 0 1 * rotZ k 0 1 + rotZ k 1 1 * rotZ k 1 1 + rotZ k 2 1 * rotZ k 2 1 = 1 ∧
-    rotZ k 0 2 * rotZ k 0 2 + rotZ k 1 2 * rotZ k 1 2 + rotZ k 2 2 * rotZ k 2 2 = 1 ∧
-    rotZ k 0 0 * rotZ k 0 1 + rotZ k 1 0 * rotZ k 1 1 + rotZ k 2 0 * rotZ k 2 1 = 0 ∧
-    rotZ k 0 0 * rotZ k 0 2 + rotZ k 1 0 * rotZ k 1 2 + rotZ k 2 0 * rotZ k 2 2 = 0 ∧
-    rotZ k 0 1 * rotZ k 0 2 + rotZ k 1 1 * rotZ k 1 2 + rotZ k 2 1 * rotZ k 2 2 = 0 := by decide +kernel
+theorem rotZ24_ortho : ∀ k, rotZ24 k 0 0 * rotZ24 k 0 0 + rotZ24 k 1 0 * rotZ24 k 1 0 + rotZ24 k 2 0 * rotZ24 k 2 0 = 1 ∧
+    rotZ24 k 0 1 * rotZ24 k 0 1 + rotZ24 k 1 1 * rotZ24 k 1 1 + rotZ24 k 2 1 * rotZ24 k 2 1 = 1 ∧
+    rotZ24 k 0 2 * rotZ24 k 0 2 + rotZ24 k 1 2 * rotZ24 k 1 2 + rotZ24 k 2 2 * rotZ24 k 2 2 = 1 ∧
+    rotZ24 k 0 0 * rotZ24 k 0 1 + rotZ24 k 1 0 * rotZ24 k 1 1 + rotZ24 k 2 0 * rotZ24 k 2 1 = 0 ∧
+    rotZ24 k 0 0 * rotZ24 k 0 2 + rotZ24 k 1 0 * rotZ24 k 1 2 + rotZ24 k 2 0 * rotZ24 k 2 2 = 0 ∧
+    rotZ24 k 0 1 * rotZ24 k 0 2 + rotZ24 k 1 1 * rotZ24 k 1 2 + rotZ24 k 2 1 * rotZ24 k 2 2 = 0 := by decide +kernel
 
-theorem permZ : ∀ j k i, rotZ j i 0 * vz24 k 0 + rotZ j i 1 * vz24 k 1 + rotZ j i 2 * vz24 k 2 = vz24 (pi24 j k) i := by
+theorem permZ : ∀ j k i, rotZ24 j i 0 * vz24 k 0 + rotZ24 j i 1 * vz24 k 1 + rotZ24 j i 2 * vz24 k 2 = vz24 (pi24 j k) i := by
   decide +kernel
 
 theorem pi24_zero : ∀ j, pi24 j 0 = j := by decide +kernel
 
 theorem vz24_inj : Function.Injective vz24 := by decide +kernel
 
-def rotM24 (k : Fin 24) : Fin 3 → Fin 3 → ℝ := fun i l => (rotZ k i l : ℝ)
+def rotM24 (k : Fin 24) : Fin 3 → Fin 3 → ℝ := fun i l => (rotZ24 k i l : ℝ)
 
 theorem rotM24_ortho (k : Fin 24) : OrthoR (rotM24 k) := by
-  have h := rotZ_ortho k
+  have h := rotZ24_ortho k
   unfold OrthoR rotM24
   exact_mod_cast h
 
