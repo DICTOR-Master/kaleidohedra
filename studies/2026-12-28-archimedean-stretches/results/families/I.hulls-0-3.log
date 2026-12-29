@@ -1,0 +1,15 @@
+icosahedron | tri3 on a 5-fold axis  | field degree  4 | genuine walls   30, arcs   30 | classes: arcs   1, walls   1 | maps 60 | persistent zeros 20 | hull checks 1/1 | 0.8 s
+    arc  x 30 theta  -42.0000.. -30.0000: V=22 E=51 F=31 {'triangle (kept face of P)': 20, 'triangle (kept face of K)': 2, 'rhombus': 9}
+    wall x 30 theta  138.0000: V=21 E=48 F=29 2e=1 {'face of P parallel to an edge of K': 4} {'triangle (kept face of P)': 18, '4-gon from triangle widened by an edge of K (1 side 2e)': 2, 'triangle (kept face of K)': 2, 'rhombus': 6, 'square (parallelogram)': 1}
+icosahedron | tri2+ on a 5-fold axis | field degree  4 | genuine walls   40, arcs   40 | classes: arcs   2, walls   3 | maps 20 | persistent zeros 0 | hull checks 2/2 | 0.4 s
+    arc  x 20 theta  -72.0000.. -55.3169: V=22 E=51 F=31 {'triangle (kept face of P)': 20, 'triangle (kept face of K)': 2, 'rhombus': 9}
+    arc  x 20 theta  -54.0000.. -52.6831: V=23 E=53 F=32 {'triangle (kept face of P)': 20, 'triangle (kept face of K)': 2, 'rhombus': 10}
+    wall x 20 theta  -52.6831: V=22 E=50 F=30 2e=0 {'face of P parallel to an edge of K': 2} {'triangle (kept face of P)': 19, '5-gon from triangle widened by an edge of K': 1, 'triangle (kept face of K)': 2, 'rhombus': 8}
+    wall x 10 theta   90.0000: V=22 E=49 F=29 2e=0 {'face of K parallel to an edge of P': 8} {'triangle (kept face of P)': 20, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 6, 'square (parallelogram)': 1}
+    wall x 10 theta  108.0000: V=21 E=48 F=29 2e=1 {'face of P parallel to an edge of K': 4, 'face of K parallel to an edge of P': 4} {'triangle (kept face of P)': 18, '4-gon from triangle widened by an edge of K (1 side 2e)': 2, 'triangle (kept face of K)': 2, 'rhombus': 6, 'square (parallelogram)': 1}
+icosahedron | tet3+ on a 5-fold axis | field degree  8 | genuine walls   30, arcs   30 | classes: arcs   1, walls   2 | maps 30 | persistent zeros 10 | hull checks 1/1 | 6.3 s
+    arc  x 30 theta -114.0000..-102.0000: V=25 E=58 F=35 {'triangle (kept face of P)': 20, 'triangle (kept face of K)': 4, 'rhombus': 11}
+    wall x 15 theta   30.0000: V=24 E=55 F=33 2e=1 {'face of P parallel to an edge of K': 4, 'face of K parallel to an edge of P': 2} {'triangle (kept face of P)': 18, '4-gon from triangle widened by an edge of K (1 side 2e)': 2, 'triangle (kept face of K)': 4, 'rhombus': 8, 'square (parallelogram)': 1}
+    wall x 15 theta  138.0000: V=24 E=55 F=33 2e=1 {'face of P parallel to an edge of K': 4, 'face of K parallel to an edge of P': 2} {'triangle (kept face of P)': 19, '4-gon from triangle widened by an edge of K (1 side 2e)': 1, '4-gon from a face of K widened by an edge of P (1 side 2e)': 1, 'triangle (kept face of K)': 3, 'rhombus': 8, 'square (parallelogram)': 1}
+icosahedron families 0:3: hull checks 4/4
+FINAL ok

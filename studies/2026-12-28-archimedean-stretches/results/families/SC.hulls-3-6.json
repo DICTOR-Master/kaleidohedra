@@ -1,0 +1,42 @@
+[
+ {
+  "family": "tet2 on a 4-fold axis",
+  "hull_checks": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "family": "tri3 on a 3-fold axis",
+  "hull_checks": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "family": "tri2+ on a 3-fold axis",
+  "hull_checks": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+]

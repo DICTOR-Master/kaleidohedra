@@ -1,0 +1,21 @@
+dodecahedron | tet3+ on a 3-fold axis | field degree  4 | genuine walls   12, arcs   12 | classes: arcs   2, walls   3 | maps  6 | persistent zeros 6 | hull checks 2/2 | 0.4 s
+    arc  x  6 theta -127.7612..-121.0450: V=43 E=78 F=37 {'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 4, 'rhombus': 21}
+    arc  x  6 theta  172.2388.. 225.5225: V=40 E=72 F=34 {'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 4, 'rhombus': 18}
+    wall x  6 theta -121.0450: V=40 E=69 F=31 2e=0 {'face of K parallel to an edge of P': 6} {'pentagon (kept face of P)': 12, '5-gon from a face of K widened by an edge of P': 3, 'triangle (kept face of K)': 1, 'rhombus': 15}
+    wall x  3 theta  112.2388: V=34 E=57 F=25 2e=3 {'face of P parallel to an edge of K': 12, 'face of K parallel to an edge of P': 6} {'pentagon (kept face of P)': 6, '6-gon from pentagon widened by an edge of K (1 side 2e)': 6, 'triangle (kept face of K)': 4, 'rhombus': 6, 'square (parallelogram)': 3}
+    wall x  3 theta  172.2388: V=34 E=57 F=25 2e=3 {'face of P parallel to an edge of K': 12, 'face of K parallel to an edge of P': 6} {'pentagon (kept face of P)': 9, '6-gon from pentagon widened by an edge of K (1 side 2e)': 3, '4-gon from a face of K widened by an edge of P (1 side 2e)': 3, 'triangle (kept face of K)': 1, 'rhombus': 6, 'square (parallelogram)': 3}
+dodecahedron | tet2 on a 3-fold axis  | field degree  4 | genuine walls   60, arcs   60 | classes: arcs   3, walls   3 | maps 24 | persistent zeros 0 | hull checks 3/3 | 0.8 s
+    arc  x 24 theta   82.2388..  86.2286: V=42 E=76 F=36 {'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 4, 'rhombus': 20}
+    arc  x 24 theta   86.2286..  90.0000: V=41 E=74 F=35 {'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 4, 'rhombus': 19}
+    arc  x 12 theta  180.0000.. 194.4775: V=40 E=72 F=34 {'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 4, 'rhombus': 18}
+    wall x 24 theta   86.2286: V=40 E=71 F=33 2e=0 {'face of P parallel to an edge of K': 2} {'pentagon (kept face of P)': 11, '7-gon from pentagon widened by an edge of K': 1, 'triangle (kept face of K)': 4, 'rhombus': 17}
+    wall x 24 theta   90.0000: V=40 E=71 F=33 2e=0 {'face of K parallel to an edge of P': 4} {'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 16, 'square (parallelogram)': 1}
+    wall x 12 theta  172.2388: V=40 E=71 F=33 2e=1 {'face of P parallel to an edge of K': 4, 'face of K parallel to an edge of P': 4} {'pentagon (kept face of P)': 11, '6-gon from pentagon widened by an edge of K (1 side 2e)': 1, 'triangle (kept face of K)': 3, '4-gon from a face of K widened by an edge of P (1 side 2e)': 1, 'rhombus': 16, 'square (parallelogram)': 1}
+dodecahedron | tri3 on a 2-fold axis  | field degree  4 | genuine walls   24, arcs   24 | classes: arcs   2, walls   3 | maps 12 | persistent zeros 8 | hull checks 2/2 | 0.1 s
+    arc  x 12 theta   60.0000..  88.2825: V=36 E=61 F=27 {'pentagon (kept face of P)': 12, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 12, 'square (parallelogram)': 1}
+    arc  x 12 theta   90.0000..  91.7175: V=37 E=63 F=28 {'pentagon (kept face of P)': 12, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 12, 'square (parallelogram)': 2}
+    wall x  6 theta  -90.0000: V=34 E=56 F=24 2e=1 {'face of P parallel to an edge of K': 4} {'pentagon (kept face of P)': 10, '6-gon from pentagon widened by an edge of K (1 side 2e)': 2, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 8, 'square (parallelogram)': 2}
+    wall x  6 theta  -60.0000: V=32 E=53 F=23 2e=2 {'face of P parallel to an edge of K': 4} {'pentagon (kept face of P)': 10, '6-gon from pentagon widened by an edge of K (1 side 2e)': 2, '4-gon from a face of K widened by an edge of P (1 side 2e)': 2, 'rhombus': 8, 'square (parallelogram)': 1}
+    wall x 12 theta   91.7175: V=35 E=58 F=25 2e=0 {'face of P parallel to an edge of K': 2} {'pentagon (kept face of P)': 11, '7-gon from pentagon widened by an edge of K': 1, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 10, 'square (parallelogram)': 1}
+dodecahedron families 6:9: hull checks 7/7
+FINAL ok

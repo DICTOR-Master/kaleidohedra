@@ -1,0 +1,16 @@
+dodecahedron | tet2 on a 5-fold axis  | field degree  8 | genuine walls   60, arcs   60 | classes: arcs   2, walls   2 | maps 40 | persistent zeros 4 | hull checks 2/2 | 5.5 s
+    arc  x 20 theta -123.0000..-111.0000: V=40 E=70 F=32 {'7-gon from pentagon widened by an edge of K': 2, 'pentagon (kept face of P)': 10, 'triangle (kept face of K)': 4, 'rhombus': 16}
+    arc  x 40 theta   -3.0000..   0.0000: V=41 E=72 F=33 {'7-gon from pentagon widened by an edge of K': 2, 'pentagon (kept face of P)': 10, 'triangle (kept face of K)': 4, 'rhombus': 17}
+    wall x 40 theta  -15.0000: V=39 E=67 F=30 2e=0 {'face of P parallel to an edge of K': 2} {'7-gon from pentagon widened by an edge of K': 3, 'pentagon (kept face of P)': 9, 'triangle (kept face of K)': 4, 'rhombus': 14}
+    wall x 20 theta   90.0000: V=40 E=70 F=32 2e=1 {'face of P parallel to an edge of K': 2, 'face of K parallel to an edge of P': 4} {'7-gon from pentagon widened by an edge of K': 1, 'pentagon (kept face of P)': 10, '6-gon from pentagon widened by an edge of K (1 side 2e)': 1, 'triangle (kept face of K)': 3, '4-gon from a face of K widened by an edge of P (1 side 2e)': 1, 'rhombus': 16}
+dodecahedron | tri3 on a 3-fold axis  | field degree  2 | genuine walls    6, arcs    6 | classes: arcs   1, walls   1 | maps 12 | persistent zeros 12 | hull checks 1/1 | 0.1 s
+    arc  x  6 theta  -67.7612..  -7.7612: V=36 E=63 F=29 {'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 2, 'rhombus': 15}
+    wall x  6 theta  -67.7612: V=27 E=42 F=17 2e=3 {'face of P parallel to an edge of K': 12} {'6-gon from pentagon widened by an edge of K (1 side 2e)': 6, 'pentagon (kept face of P)': 6, 'triangle (kept face of K)': 2, 'square (parallelogram)': 3}
+dodecahedron | tri2+ on a 3-fold axis | field degree  4 | genuine walls   24, arcs   24 | classes: arcs   2, walls   3 | maps 12 | persistent zeros 0 | hull checks 2/2 | 0.2 s
+    arc  x 12 theta   52.2388..  62.9219: V=37 E=65 F=30 {'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 2, 'rhombus': 16}
+    arc  x 12 theta   82.2388.. 101.5556: V=36 E=63 F=29 {'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 2, 'rhombus': 15}
+    wall x  6 theta  -97.7612: V=32 E=53 F=23 2e=2 {'face of P parallel to an edge of K': 4, 'face of K parallel to an edge of P': 4} {'pentagon (kept face of P)': 10, '6-gon from pentagon widened by an edge of K (1 side 2e)': 2, '4-gon from a face of K widened by an edge of P (1 side 2e)': 2, 'rhombus': 8, 'square (parallelogram)': 1}
+    wall x  6 theta  -67.7612: V=36 E=61 F=27 2e=0 {'face of K parallel to an edge of P': 8} {'pentagon (kept face of P)': 12, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 12, 'square (parallelogram)': 1}
+    wall x 12 theta  101.5556: V=35 E=60 F=27 2e=0 {'face of P parallel to an edge of K': 2} {'pentagon (kept face of P)': 11, '7-gon from pentagon widened by an edge of K': 1, 'triangle (kept face of K)': 2, 'rhombus': 13}
+dodecahedron families 3:6: hull checks 5/5
+FINAL ok
