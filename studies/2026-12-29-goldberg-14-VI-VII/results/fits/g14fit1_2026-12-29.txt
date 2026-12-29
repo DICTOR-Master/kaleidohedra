@@ -18,3 +18,14 @@ ROW 13-III end -1 plan -1 side -1: 10.86 px
 WRONG MODEL 13-III (best of 8 senses): 4.05 px (G 1.001, nu 0.634)
 SUMMARY own 0.76 px; wrong senses from 3.12 px; wrong model 13-III 4.05 px; G profile lowest at 0.5
 FINAL ok
+ROW 14-VI:fig3: 5.27 px; G 0.5211, nu 1.1286; tilt 25.4 deg, scale 281.6; end -1, corner sense -1
+ROW 14-VI:free: 4.51 px; G 0.5730, nu 0.8382; tilt 30.3 deg, scale 286.5; end -1, corner sense -1
+ROW 14-VI:13III: 7.89 px; G 1.0003, nu 0.8675; tilt 20.3 deg, scale 266.6; end -1, corner sense -1
+ROW 14-VI:14VII: 6.03 px; G 0.5123, nu 0.8191; tilt 27.0 deg, scale 313.5; end -1, corner sense -1
+ROW 14-VII:14VII: 3.83 px; G 0.5217, nu 4.9488; tilt 6.6 deg, scale 244.9; end -1, corner sense -1
+ROW 14-VII:14VI: 6.65 px; G 0.7130, nu 1.0233; tilt 25.9 deg, scale 231.3; end -1, corner sense -1
+ROW 14-VII:13III: 5.99 px; G 1.0715, nu 1.0243; tilt 74.2 deg, scale 199.1; end -1, corner sense -1
+SUMMARY 14-VI:fig3 5.27; 14-VI:free 4.51; 14-VI:13III 7.89; 14-VI:14VII 6.03; 14-VII:14VII 3.83; 14-VII:14VI 6.65; 14-VII:13III 5.99
+FINAL ok
+FINAL ok
+[exit 0]

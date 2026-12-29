@@ -71,3 +71,10 @@ With Claude (Anthropic).
 (results/fits/fig3_own.png): the model lies on every drawn line in all four views; small remainder at the lower left corner of
 the plan and one slanted line of the bottom view (a few px, about the pen width). **Verdict 14-VI on Fig. 3: MATCHED.**
 Plate 2 fits (14-VI and 14-VII) follow in the same job.
+
+## Plate 2 fits (same job g14fit1; results/fits/)
+Plate 2 is a perspective photograph-like drawing. 14-VII own 3.83 px against 14-VI 6.65 and 13-III 5.99, but the overlay
+(results/fits/plate_14-VII_14VII.png), looked at: the outline follows, the inner lines (the Y-shaped front edges, the dashed back
+edges) do not lie on the model, and the fit ends at nu = 4.95, far from the other rows, a sign of a wrong pose. **Verdict 14-VII:
+UNDECIDED** (pose to be read from the page first, as for 12-VII). 14-VI on Plate 2: 5.27 px at the Fig. 3 member, 4.51 free;
+weaker than on Fig. 3; Fig. 3 (Goldberg's own orthographic views) stays the deciding drawing.
