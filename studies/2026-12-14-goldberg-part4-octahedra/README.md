@@ -947,3 +947,11 @@ such a triangle has 1/6, 1/3 or 1/2 of the hexagon, never 1/4.
   further family" and "no quartering has a 3113-(12) piece" stay open; items (a) and the rest of (b) of the section above are
   this same obstacle, item (c) is closed by Theorem G.
 - Waiting: the assembly run of item 5 (job queue).
+
+### Assembly census (job hexquarterasm1, 29 Dec, FINAL ok; results/hexquarterasm1_2026-12-29.txt)
+The 4612 volume-1/4 piece placements (cut planes through the 39 marked points, exact in Q(sqrt3), every height) assembled into
+divisions. A (kinds S path, X, two-stage): 392 equal-volume divisions; 132 with four congruent pieces, all known (15 carried by
+prism symmetries, 117 family Z), OTHER 0; 260 with one formula but never congruent; no special height. B (kind S star): none.
+D (kind YY): 91 equal-volume, 4 with one formula but never congruent, 0 congruent. No division anywhere contains a 3113-(12)
+piece. So within cut planes through the marked points every quartering is one already known; the general obstacle (congruences
+that turn outer surface into cut faces, planes off the marked points) stays as stated above.

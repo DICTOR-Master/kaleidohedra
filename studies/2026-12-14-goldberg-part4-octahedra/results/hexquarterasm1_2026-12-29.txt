@@ -1,0 +1,89 @@
+MODE pieces (half-height H = 1; planes stretch with the prism)
+CONTROLS pass: mirror quarters counted as congruent and symmetry-carried: True; float volume of a mirror quarter = 1/4: True; kind: C4, common set segment
+CONTROLS fail: two mirror quarters + two half-height halves (equal volumes, not congruent): congruent 0 (must be 0), equal 1 (must be 1); a piece used twice: equal 0 (must be 0)
+plane pool: 2313 planes that cut the prism, 124 classes under the 24 symmetries
+float candidates of volume 1/4 (one or two half-spaces): 2230
+exact pieces of volume 1/4: 4612 placements ({2: 4598, 1: 14} by number of cut faces)
+   formulas: F5 E9 V6 32-6 x24, F6 E11 V7 123-16 x120, F6 E11 V7 42-16 x312, F6 E12 V8 222-8 x264, F6 E12 V8 60-8 x450, F7 E12 V7 34-34 x48, F7 E13 V8 133-26 x408, F7 E13 V8 214-26 x96, F7 E13 V8 52-26 x24, F7 E14 V9 1123-18 x72, F7 E14 V9 151-18 x576, F7 E14 V9 232-18 x552, F7 E14 V9 313-18 x240, F7 E15 V10 1222-(10) x192, F7 E15 V10 2032-(10) x204, F7 E15 V10 250-(10) x204, F7 E15 V10 331-(10) x96, F8 E14 V8 44-44 x30, F8 E15 V9 224-117 x24, F8 E15 V9 224-36 x72, F8 E16 V10 1133-28 x24, F8 E16 V10 323-28 x24, F8 E16 V10 404-28 x24, F8 E17 V11 1232-1(10) x48, F8 E17 V11 1313-1(10) x24, F8 E17 V11 2042-1(10) x48, F8 E17 V11 2123-1(10) x96, F8 E17 V11 422-1(10) x24, F8 E18 V12 20042-(12) x120, F8 E18 V12 2060-(12) x4, F8 E18 V12 2222-(12) x120, F9 E19 V12 11124-2(10) x24, F9 E21 V14 110223-(14) x24
+   3113-(12) pieces of volume 1/4 with one or two cut faces: 0
+A: four pieces of one formula, pairwise separated (classes under the symmetries): 392
+SUMMARY A (kinds S path, X, two-stage; pieces with at most two cut faces): divisions into four pieces of equal volume 392; with one formula but not congruent at any height 260; congruent only at a special height 0; four congruent pieces 132
+   of the congruent: carried by prism symmetries 15; family Z 117; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+   congruent: carried by prism symmetries (Theorem G) | F6 E11 V7 42-16 | C4, common set segment | x2
+   congruent: carried by prism symmetries (Theorem G) | F6 E11 V7 42-16 | K4, common set point | x2
+   congruent: carried by prism symmetries (Theorem G) | F6 E12 V8 222-8 | C4, common set segment | x1
+   congruent: carried by prism symmetries (Theorem G) | F6 E12 V8 222-8 | K4, common set point | x1
+   congruent: carried by prism symmetries (Theorem G) | F6 E12 V8 60-8 | C4, common set segment | x2
+   congruent: carried by prism symmetries (Theorem G) | F6 E12 V8 60-8 | K4, common set point | x1
+   congruent: carried by prism symmetries (Theorem G) | F7 E15 V10 1222-(10) | C4, common set segment | x1
+   congruent: carried by prism symmetries (Theorem G) | F7 E15 V10 1222-(10) | K4, common set point | x1
+   congruent: carried by prism symmetries (Theorem G) | F7 E15 V10 250-(10) | C4, common set segment | x1
+   congruent: carried by prism symmetries (Theorem G) | F7 E15 V10 250-(10) | K4, common set point | x1
+   congruent: carried by prism symmetries (Theorem G) | F7 E15 V10 331-(10) | C4, common set segment | x1
+   congruent: carried by prism symmetries (Theorem G) | F7 E15 V10 331-(10) | K4, common set point | x1
+   congruent: mid-height section (family Z) | F7 E13 V8 133-26 | C4, common set segment | x1
+   congruent: mid-height section (family Z) | F7 E13 V8 133-26 | K4, common set point | x1
+   congruent: mid-height section (family Z) | F7 E13 V8 133-26 | K4-e, common set empty | x1
+   congruent: mid-height section (family Z) | F7 E13 V8 133-26 | K4-e, common set point | x1
+   congruent: mid-height section (family Z) | F7 E14 V9 151-18 | C4, common set segment | x5
+   congruent: mid-height section (family Z) | F7 E14 V9 151-18 | K4, common set point | x32
+   congruent: mid-height section (family Z) | F7 E14 V9 151-18 | K4-e, common set empty | x7
+   congruent: mid-height section (family Z) | F7 E14 V9 151-18 | K4-e, common set point | x6
+   congruent: mid-height section (family Z) | F7 E15 V10 2032-(10) | path, common set empty | x2
+   congruent: mid-height section (family Z) | F7 E15 V10 2032-(10) | path, common set point | x1
+   congruent: mid-height section (family Z) | F7 E15 V10 2032-(10) | path, common set segment | x1
+   congruent: mid-height section (family Z) | F7 E15 V10 250-(10) | C4, common set segment | x2
+   congruent: mid-height section (family Z) | F7 E15 V10 250-(10) | K4, common set point | x14
+   congruent: mid-height section (family Z) | F7 E15 V10 250-(10) | K4-e, common set empty | x2
+   congruent: mid-height section (family Z) | F7 E15 V10 250-(10) | K4-e, common set point | x2
+   congruent: mid-height section (family Z) | F8 E17 V11 2123-1(10) | C4, common set segment | x1
+   congruent: mid-height section (family Z) | F8 E17 V11 2123-1(10) | K4, common set point | x3
+   congruent: mid-height section (family Z) | F8 E17 V11 2123-1(10) | K4-e, common set empty | x4
+   congruent: mid-height section (family Z) | F8 E17 V11 2123-1(10) | K4-e, common set point | x2
+   congruent: mid-height section (family Z) | F8 E18 V12 2060-(12) | path, common set empty | x1
+   congruent: mid-height section (family Z) | F8 E18 V12 2222-(12) | C4, common set segment | x3
+   congruent: mid-height section (family Z) | F8 E18 V12 2222-(12) | K4, common set point | x13
+   congruent: mid-height section (family Z) | F8 E18 V12 2222-(12) | K4-e, common set empty | x5
+   congruent: mid-height section (family Z) | F8 E18 V12 2222-(12) | K4-e, common set point | x3
+   congruent: mid-height section (family Z) | F9 E21 V14 110223-(14) | C4, common set segment | x1
+   congruent: mid-height section (family Z) | F9 E21 V14 110223-(14) | K4-e, common set empty | x2
+   congruent: mid-height section (family Z) | F9 E21 V14 110223-(14) | K4-e, common set point | x1
+B: caps of volume 1/4: 14 placements
+B: triples of caps pairwise apart: 0
+SUMMARY B (kind S star): divisions into four pieces of equal volume 0; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+D: wedge pairs on coplanar chords completed by a strip plane (candidates with volume): 10116
+SUMMARY D (kind YY): divisions into four pieces of equal volume 91; with one formula but not congruent at any height 4; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+   equal volumes, different formulas: F5 E9 V6 32-6 | F6 E12 V8 60-8 | F8 E18 V12 2060-(12)
+   equal volumes, different formulas: F6 E11 V7 123-16 | F6 E11 V7 42-16
+   equal volumes, different formulas: F6 E11 V7 123-16 | F7 E12 V7 34-34
+   equal volumes, different formulas: F6 E11 V7 42-16 | F6 E12 V8 60-8
+   equal volumes, different formulas: F6 E11 V7 42-16 | F7 E13 V8 133-26
+   equal volumes, different formulas: F6 E11 V7 42-16 | F7 E13 V8 133-26 | F7 E14 V9 232-18
+   equal volumes, different formulas: F6 E12 V8 60-8 | F7 E13 V8 133-26 | F7 E14 V9 232-18
+   equal volumes, different formulas: F6 E12 V8 60-8 | F7 E14 V9 232-18
+   equal volumes, different formulas: F6 E12 V8 60-8 | F8 E14 V8 44-44
+   equal volumes, different formulas: F6 E12 V8 60-8 | F8 E18 V12 2060-(12)
+   equal volumes, different formulas: F7 E13 V8 133-107 | F7 E13 V8 133-26
+   equal volumes, different formulas: F7 E13 V8 133-26 | F7 E13 V8 52-26
+   equal volumes, different formulas: F7 E13 V8 133-26 | F7 E14 V9 151-18
+   equal volumes, different formulas: F7 E13 V8 133-26 | F7 E14 V9 232-18
+   equal volumes, different formulas: F7 E13 V8 133-26 | F8 E15 V9 224-117
+   equal volumes, different formulas: F7 E13 V8 133-26 | F8 E16 V10 161-28
+   equal volumes, different formulas: F7 E14 V9 1123-18 | F8 E17 V11 1232-1(10)
+   equal volumes, different formulas: F7 E14 V9 151-18 | F7 E15 V10 250-(10)
+   equal volumes, different formulas: F7 E14 V9 151-18 | F8 E16 V10 242-28
+   equal volumes, different formulas: F7 E14 V9 151-18 | F8 E17 V11 2042-1(10)
+   equal volumes, different formulas: F7 E14 V9 232-18 | F7 E15 V10 331-(10)
+   equal volumes, different formulas: F7 E14 V9 232-18 | F8 E15 V9 143-36
+   equal volumes, different formulas: F7 E14 V9 232-18 | F8 E16 V10 161-28
+   equal volumes, different formulas: F7 E15 V10 1222-(10) | F8 E17 V11 1232-1(10)
+   equal volumes, different formulas: F7 E15 V10 2032-(10) | F8 E16 V10 1133-28
+   equal volumes, different formulas: F7 E15 V10 2032-(10) | F9 E19 V12 11124-2(10)
+   equal volumes, different formulas: F7 E15 V10 250-(10) | F8 E17 V11 422-1(10)
+FINAL ok
+[exit 0]
