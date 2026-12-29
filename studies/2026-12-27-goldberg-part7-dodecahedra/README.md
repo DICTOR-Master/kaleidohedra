@@ -585,3 +585,81 @@ Corner-path 3-D fitter on stripped ink (KEEP=4, NSTART=6). Overlays in results/s
 - 12-VII own 7.65 px against wrong 12-V 7.31 px: wrong NOT worse. UNDECIDED.
 - Positive control 12-I 0.73 px.
 Job FINAL FAIL on the 12-VII control, correctly. Next for 12-V: the inner edges point at a different member or a different inner construction; fit the inner-edge positions as their own parameters only if one parameter explains all of them (no margin stacking).
+
+## 12-V and 12-VII drawings (29 Dec, Fable)
+
+Purpose: say exactly which inner edges of Fig. 7's 12-V are off, test whether ONE quantity explains all of them (no margin
+stacking), and settle 12-VII, whose pose the earlier jobs never found. Scripts: scripts/p7_v_inner.py, p7_v_fig4.py, p7_vii_pose.py
+(all reuse p7_fig6_fit.py, p7_views.py, p7_cornerpose.py, p7_strip.py unchanged; same stripped panels, same score, same Powell
+refinement). Overlays (drawing grey, model red, twice panel size) and logs: results/inner/. Every run FINAL ok, each under 3 minutes.
+
+**The pose, read from the page.** Both panels are the plain three views: top = plan from above, front = true elevation seen along the
+plan's vertical, side = that elevation turned 90 degrees (plan x = front x, front heights = side heights, side width = plan depth,
+checked corner by corner). Started there, the text's 12-V gives 1.66 px (p7realc3d2: 1.78) and 12-VII gives 0.80 px.
+
+### 12-V (text's cell: c, T, B, k, k'; apex over the circumcentre, equal slopes)
+
+Misfits of the text's cell on Fig. 7, corner by corner (drawn minus model, panel px; 37 drawn corners, all snapped to extracted ones):
+
+| where | what is off | size |
+|---|---|---|
+| top view, apex A | drawn nearer the long side C B; the two ridges A D, A F swing with it (84 and 79 degrees to the legs, text 90) | 14 px (9 % of the plan height) |
+| side view, top and bottom apex | drawn nearer the long side, as in the top view | 16 px and 22 px |
+| side view, ridge point F (top), F (bottom) | drawn lower: the line G F B is almost straight (F 6 px above the corners; model 28 px) | 17 px, 7 px |
+| front view, ridge points D, F (top and bottom) | drawn lower (16 px above the corners; model 28 px) | 5 to 9 px |
+| side view, E on the long side | drawn higher | 10 px |
+| outline corners, all views | on the lines | mean 3.9 px, max 7.9 px |
+
+Inner corners: mean 7.3 px, max 24.7 px, 13 of 21 over 4 px. Two separate things: the APEX PLACE and the RIDGE-POINT HEIGHTS.
+
+One quantity at a time (each family reduces to the text's cell exactly, checked; each started from the refined text cell too):
+
+| model | score | new quantity | inner corners over 4 px | what it leaves |
+|---|---|---|---|---|
+| text's cell | 1.66 px | - | 13 of 21 (max 24.7) | above |
+| + apex place a (apex moved along the axis, faces straight from corner to apex) | 1.27 px | a = +0.207 (15.6 px towards the long side) | 11 of 21 (max 16.1) | top view now on the lines; side-view F 16 px, front D, F 5 to 8 px, bottom apex 10 px |
+| + ridge height d (D, F at d of the apex rise, faces flat, both caps) | 1.35 px | d = 0.36 | 8 of 21 (max 21.0) | front D, F on the lines; apex 11 px (top), 13 and 21 px (side), side-view F 11 px |
+| + ridge height d, bottom cap 1 - d (the members of that family that tile) | 1.61 px | d = 0.47 | 13 of 21 (max 23.6) | everything |
+| wrong model 12-VII | 7.04 px (read pose), 6.93 px (p7realc3d2) | | | |
+
+No single quantity explains all the inner-edge misfits: NOT EXPLAINED, none adopted. The model stays the text's cell.
+
+Why not, from Goldberg's own pages (p7_v_fig4.py, plain arithmetic on corners read off the 300-dpi pages):
+- Fig. 4 (p. 82), his lettered drawing of this cell, agrees with the text and with our cell in plan: apex A 3 px (0.9 % of the
+  height) from the circumcentre of the drawn trapezoid, |AC| / |AH| = 0.98, ridges 88.5 and 89.4 degrees to the legs, D and F at
+  0.50 of the legs; the side view puts the apex at the same depth (0.30). Fig. 7's panel is a smaller redrawing with the apex
+  14 px (9.3 %) off, |AC| / |AH| = 0.86: it contradicts his sentence "A is equidistant from B, C, H and G" and his own Fig. 4.
+  The apex place a = 0.207 is also not a place the layers allow (the upper layer's corner must sit at the distance g from the
+  long side, the circumcentre: lattice argument, Part IV).
+- 12-V-0's top view in Fig. 7 is the same plan as 12-V's, corner for corner within about 3 px (by eye at twice size): one
+  drawing used twice, not two independent witnesses.
+- The ridge points are drawn low in BOTH figures: D, F at 0.34 of the apex rise in Fig. 4 (front and side agree) and 0.30 in
+  Fig. 7's front view, against 1/2 for equal slopes. But the drawn faces are then not flat: in Fig. 4, D lies 28 to 43 px (7 to
+  11 % of the plan height) off the plane through the other three corners of its own faces C E A D and H J A D; in Fig. 7, 19 to
+  23 px by the side view's heights. And Fig. 7's own views disagree: F stands 16 px above the corners in the front view, 6 px in
+  the side view. No flat-faced solid projects to these inner lines, so no member and no added quantity can match them.
+
+**Verdict 12-V: CLOSE.** Outline of all three views matched (1.66 px; wrong model 7.04 px); named misfits: apex place (14 to 22 px,
+Fig. 7 only; Fig. 4 has it right) and ridge-point heights (5 to 17 px, both figures). Both are in the drawing, shown from his own
+text, Fig. 4 and views; neither is explained by a quantity of the solid. Not claimed as matched. Overlays results/inner/
+inner_12-V_base.png, _apex.png, _ridge.png, _ridget.png.
+
+### 12-VII (p7_fig6_fit.para: a, B, H, rt, rb; centred)
+
+| fit, read pose | score | corners |
+|---|---|---|
+| 12-VII own model | 0.80 px | 35 drawn corners, mean 3.9 px, max 13.0 px |
+| 12-VII with equal caps rt = rb (Goldberg: "the top and bottom caps must be the same"), one quantity fewer | 0.81 px | mean 3.8 px, max 12.9 px |
+| wrong model 12-V on this panel | 5.78 px (read pose), 7.31 px (p7realc3d2) | mean 17.9 px, max 64.6 px |
+| pen-width yardstick 12-I | 0.73 px | |
+
+Shape: u = (1, 0), v = (0.274, 0.507), half-height 0.220, rises 0.277 and 0.275 (equal within 1 %); scale 90.9 px. By eye
+(results/inner/pose_12-VII_para.png): every drawn edge of the three views has its model edge on it. Named remainder: the slanted
+inner line of the top view and the apex in the front view are drawn 6 to 12 px left of the model's centred apex (the side view's
+apex is centred); no quantity added for it.
+
+**Verdict 12-VII: MATCHED** (0.80 px, at the pen-width level; wrong model +4.98 px). The UNDECIDED of p7realc3d1 and p7realc3d2 was
+our pose search, not the drawing: the 3D corner starts never held the plain pose that a corner-by-corner reading gives at once.
+
+Siblings (one study): no model changed, so Part IV 8-XX and Part VI 10-XX (children of 12-V) and the 12-II / 12-III / 12-VII-0 cells
+stand as they were. 12-V-0 not refitted here (same plan as 12-V; same reading expected, not claimed).
