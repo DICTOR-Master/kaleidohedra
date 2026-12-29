@@ -776,3 +776,9 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   segment between corners, which the ratio rule allows.
 - Breach of the working rules: one tool call ran two host fits in a loop (2 x 160 s) past the tool time limit and was moved to the
   background by the harness; it finished under its own host timeouts, nothing else was launched, and every later call ran one fit.
+
+## 30 Dec 2026: Part IV entry's 8-XXVII is the caption's reading, not the drawn solid
+
+- Found: famfit 30 Dec (b300a044a) shows Goldberg's 8-XXVII figure has the edge graph of V27, the hexagonal sixth (first clause of his caption). Part IV's Lean `goldberg8XXVII` is one sixth of 14-I (second clause); exact check x27_drawinv.py excludes it as his drawing. The two are not congruent but share the row 341-1(10).
+- Entry 5a080b2 (kit section 2, READY) is not wrong: its comment lists "the reading of each drawing" under Not formalised, and the README says "as rebuilt". Kept READY.
+- Resolution: Part IV version 2 names the reading (texts drafted on local branch v1-x27-note, 3227227: README and yaml line for goldberg8XXVII_fillsSpace, generator special case; CLAIMS unchanged) and adds a theorem that V27 fills space. Goldberg world already draws V27 (6618b109f).
