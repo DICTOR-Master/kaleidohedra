@@ -886,7 +886,7 @@ library computes dihedral terms only for tetrahedra (`IsTetraData.dehnSet_eq`); 
 dissection into tetrahedra and the independence over ℚ of arccos(-5/17) and 2 arccos(-11√17/51) + arccos(1/3) modulo
 π, which is not in the library (only the single-angle case used for the regular tetrahedron).
 
-**Part I chirality of the families with two or three parameters: proved** (`ChiralMulti.lean` the method,
+**Part I chirality of the multi-parameter families and the achiral sets of 5-I, 5-XIII-0, 5-XIV-0: proved** (`ChiralMulti.lean` the method,
 `ChiralMultiCerts.lean` the certificates from `gen_chiral_multi.py`, `ChiralPentaMulti.lean` the theorems, namespace
 `GoldbergRevisited.Multi`).
 
@@ -909,23 +909,46 @@ dissection into tetrahedra and the independence over ℚ of arccos(-5/17) and 2 
   the Part I entry (`g5XIII0_achiral_member`) this is the complete achiral set of 5-XIII-0.
 - `goldberg5XIV0_chiral`: every member (0 ≤ p, 0 ≤ q, 0 < p + q) other than p = q = √2/4; complete achiral set of
   5-XIV-0 likewise (`g5XIV0_diag`: on p = q the piece is 5-XIII-0 with h = 3a).
-- Not done: the achiral set of 5-I. Obstacle: 5-I has five parameters up to similarity and the certificate here
-  handles three; and its achiral set is a subfamily (it contains the right members, `g5I_right_achiral` of the Part I
-  entry), not a point, and has not been determined, even outside Lean. Each achiral subfamily must first be found
-  and given its own chart (as h = 3a was for 5-XIII-0) before boxes around it can be certified.
+- **5-I, the complete achiral set: proved, both directions** (`ChiralPrism.lean`; no box certificate needed).
+  Determined first outside Lean, exactly (`achiral_5I.py`, `achiral_5I.log`): an isometry of the prism onto itself
+  is affine, and because the lateral edges are equal vectors only 12 of the 720 corner maps come from affine maps;
+  6 of them reverse the orientation, and each keeps the distances only on a set given by two polynomial equations,
+  linear in the Gram matrix of b, c, d (base 0, b, c; lateral edge d). The four sets: the right prisms
+  d₁ = d₂ = 0 (three maps); |c| = |b| with d·(b − c) = 0; |c − b| = |b| with d·c = 0; |c − b| = |c| with d·b = 0
+  (an isosceles base with the lateral edge in its mirror plane, one set per apex). In Lean, for b₁, c₂, d₃ ≠ 0 (the
+  paper's range): `prism_maps` (the twelve maps, decided in the kernel), `goldberg5I_chiral` (chiral off the four
+  sets), `goldberg5I_achiral_right`, `_apex0`, `_apexB`, `_apexC` (explicit reflections on each set), and
+  `goldberg5I_achiral_iff` (Achiral ↔ one of the four conditions).
+- **Ranges against the paper** (Table 2 of #129, Goldberg's open ranges). 5-VIII-1 (h, c > 0, W > 3hc), 5-XI
+  (a > 0, 0 < λ < 1), 5-XII (a, h > 0), 5-XIV-1 (p, q, f > 0): the hypotheses are the printed ranges or wider.
+  5-XIII-1 (a, h > 0, 0 < k < h), 5-XIII-0 (a, h > 0), 5-XIV-0 (p, q > 0): covered, the theorems also take a = 0
+  (p = 0 or q = 0), with the exceptions named. 5-I: b₁, c₂, d₃ ≠ 0 as printed. No gap.
+- **Ends of the ranges** (`ChiralPentaEnds.lean`, certificates `ChiralMultiCerts2.lean`). k = 0 of 5-XIII-1 is the
+  piece 5-XIII-0 (`g5XIII1_k0`, equality of sets); f = 0 of 5-XIV-1 is 5-XIV-0 (`g5XIV1_f0`). k = h of 5-XIII-1 is
+  a different pyramid, not congruent to the k = 0 end: `goldberg5XIII1_kh_chiral`, chiral for every a ≥ 0, h > 0,
+  with no exception (the point a, h = √2/4, 3√2/4 was also checked exactly outside Lean: no improper symmetry).
+  `goldberg5XIII1_chiral_closed` (0 ≤ a, 0 ≤ k ≤ h, 0 < h; exceptions: the right prism a = 0, h = 2k, and k = 0 at
+  a, h = √2/4, 3√2/4), `goldberg5XIV1_chiral_closed` (f ≥ 0; exception p = q = √2/4, f = 0). The other ends are
+  outside the entries: W = 3hc is 5-VIII-0 (one parameter, proved in the Part I entry), a = 0 of 5-XII is a right
+  prism, h = 0 of 5-XII and λ = 0, 1 of 5-XI are tetrahedra.
+- Not proved in Lean: that the right prisms a = 0, h = 2k of 5-XIII-1 and a = 0 of 5-XII, p = q = 0 of 5-XIV-1 are
+  achiral (they are right prisms over an equilateral triangle; the mirror is the mid-plane). These are outside the
+  paper's ranges (a, p, q > 0), so no statement of the paper depends on them.
 - Controls (`ChiralMultiControls.lean`, kernel-decided `= false`): the sign test on a box with a zero; the search on
   boxes containing an achiral member (right prisms of 5-XII and 5-XIII-1, the achiral 5-XIII-0); the searches of
   5-XIV-1 and 5-XIII-1 without their combinations; a cover with a gap; the zero functional and foreign witnesses
   for extremality.
 
-**This pass (second point and chirality)**: branch `final-lean-gaps-2912`, commit d9a5d20 (on e9088b5, scratch clone,
-not pushed). No `sorry`, no `native_decide`; `#print axioms` on 47 further declarations gives `propext,
-Classical.choice, Quot.sound` only (`second-chiral-axioms.log`); eleven statements that must fail do fail
-(`SecondChiralNegControl.lean`, `second-chiral-negcontrol.log`: changed parameters, wrong certificates, the excluded
-achiral members and right prisms, the tests above claimed true). Each module was built singly (longest: the
-chirality certificates, 130 s); no full build, and nothing is wired into the root module, `Challenge`/`Solution`, or
-the Part I entry (branch `v3-table`, which has its own `ChiralPenta` module): that needs the full build and gate
-from the job queue.
+**This pass (second point and chirality)**: branch `final-lean-gaps-2912`, commits d9a5d20 and c4f80bf (on e9088b5,
+scratch clone, not pushed). No `sorry`, no `native_decide`; `#print axioms` on 47 + 21 further declarations gives
+`propext, Classical.choice, Quot.sound` only (`second-chiral-axioms.log`, `prism-ends-axioms.log`); eleven + seven
+statements that must fail do fail (`SecondChiralNegControl.lean`, `PrismEndsNegControl.lean` and their logs: changed
+parameters, wrong certificates, the excluded achiral members and right prisms, the tests claimed true). Controls of
+5-I (`ChiralPrismControls.lean`): a member of each of the four achiral sets is achiral, so no hypothesis of
+`goldberg5I_chiral` can be dropped; the paper's representative is chiral; the lattice relations without
+injectivity do not give the twelve maps. Each module was built singly (longest: the chirality certificates,
+130 s); no full build, and nothing is wired into the root module, `Challenge`/`Solution`, or the Part I entry
+(branch `v3-table`, which has its own `ChiralPenta` module): that needs the full build and gate from the job queue.
 
 **Counts n and p, table corrections (Part I); fractions, edge counts, corrections (Part II)**: already proved at the
 papers' scope (the printed representatives) before this pass: Part I branch `v3-table` (`table_pieces`,

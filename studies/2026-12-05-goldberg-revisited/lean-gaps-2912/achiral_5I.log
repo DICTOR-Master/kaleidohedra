@@ -1,0 +1,19 @@
+corner maps induced by affine maps: 12 of 720
+pi = (0, 1, 2, 3, 4, 5)  det M =  1  isometry iff: always
+pi = (0, 2, 1, 3, 5, 4)  det M = -1  isometry iff: -b1**2 + c1**2 + c2**2 = 0; -b1*d1 + c1*d1 + c2*d2 = 0; b1**2 - c1**2 - c2**2 = 0; b1*d1 - c1*d1 - c2*d2 = 0
+      reduced (b1 c2 d3 != 0): [-b1*d1 + c1*d1 + c2*d2, -c2*(b1*d2 + c1*d2 - c2*d1), -b1**2 + c1**2 + c2**2]
+pi = (1, 0, 2, 4, 3, 5)  det M = -1  isometry iff: -2*b1*d1 = 0; -b1*d1 = 0; b1*(b1 - 2*c1) = 0
+      reduced (b1 c2 d3 != 0): [b1*d1, -b1*(b1 - 2*c1)]
+pi = (1, 2, 0, 4, 5, 3)  det M =  1  isometry iff: -2*b1*c1 + c1**2 + c2**2 = 0; -2*b1*d1 + c1*d1 + c2*d2 = 0; -b1*d1 - c1*d1 - c2*d2 = 0; b1*(b1 - 2*c1) = 0; b1**2 - c1**2 - c2**2 = 0
+pi = (2, 0, 1, 5, 3, 4)  det M =  1  isometry iff: -2*b1*c1 + c1**2 + c2**2 = 0; -b1**2 + c1**2 + c2**2 = 0; -b1*d1 - c1*d1 - c2*d2 = 0; b1*(b1 - 2*c1) = 0; b1*d1 - 2*c1*d1 - 2*c2*d2 = 0
+pi = (2, 1, 0, 5, 4, 3)  det M = -1  isometry iff: -2*(c1*d1 + c2*d2) = 0; -2*b1*c1 + c1**2 + c2**2 = 0; -c1*d1 - c2*d2 = 0
+      reduced (b1 c2 d3 != 0): [c1*d1 + c2*d2, c2*(2*b1*d2 - c1*d2 + c2*d1), -2*b1*c1 + c1**2 + c2**2]
+pi = (3, 4, 5, 0, 1, 2)  det M = -1  isometry iff: -2*(c1*d1 + c2*d2) = 0; -2*b1*d1 = 0
+      reduced (b1 c2 d3 != 0): [c1*d1 + c2*d2, b1*d1, b1*c2*d2]
+pi = (3, 5, 4, 0, 2, 1)  det M =  1  isometry iff: -b1**2 + c1**2 + c2**2 = 0; -b1*d1 - c1*d1 - c2*d2 = 0; b1**2 - c1**2 - c2**2 = 0
+pi = (4, 3, 5, 1, 0, 2)  det M =  1  isometry iff: b1*(b1 - 2*c1) = 0; b1*d1 - 2*c1*d1 - 2*c2*d2 = 0
+pi = (4, 5, 3, 1, 2, 0)  det M = -1  isometry iff: -2*b1*c1 + c1**2 + c2**2 = 0; -c1*d1 - c2*d2 = 0; b1*(b1 - 2*c1) = 0; b1**2 - c1**2 - c2**2 = 0; b1*d1 - c1*d1 - c2*d2 = 0
+      reduced (b1 c2 d3 != 0): [c1*d1 + c2*d2, b1*d1, -c2*(c1*d2 - c2*d1), b1*c2*d2, -b1**2 + c1**2 + c2**2, -b1*(b1 - 2*c1), b1*(3*b1**2 - 4*c2**2)]
+pi = (5, 3, 4, 2, 0, 1)  det M = -1  isometry iff: -2*b1*c1 + c1**2 + c2**2 = 0; -b1**2 + c1**2 + c2**2 = 0; -b1*d1 = 0; -b1*d1 + c1*d1 + c2*d2 = 0; b1*(b1 - 2*c1) = 0
+      reduced (b1 c2 d3 != 0): [c1*d1 + c2*d2, b1*d1, -c2*(c1*d2 - c2*d1), b1*c2*d2, -b1**2 + c1**2 + c2**2, -b1*(b1 - 2*c1), b1*(3*b1**2 - 4*c2**2)]
+pi = (5, 4, 3, 2, 1, 0)  det M =  1  isometry iff: -2*b1*c1 + c1**2 + c2**2 = 0; -2*b1*d1 + c1*d1 + c2*d2 = 0

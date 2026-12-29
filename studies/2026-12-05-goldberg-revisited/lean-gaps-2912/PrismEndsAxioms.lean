@@ -1,0 +1,23 @@
+import GoldbergRevisited.ChiralPrismControls
+open GoldbergRevisited Multi
+#print axioms perm_of_iso
+#print axioms prism_maps
+#print axioms goldberg5I_chiral
+#print axioms goldberg5I_achiral_right
+#print axioms goldberg5I_achiral_apex0
+#print axioms goldberg5I_achiral_apexB
+#print axioms goldberg5I_achiral_apexC
+#print axioms goldberg5I_achiral_iff
+#print axioms g5XIII1_k0
+#print axioms g5XIV1_f0
+#print axioms goldberg5XIII1_kh_chiral
+#print axioms goldberg5XIII1_chiral_closed
+#print axioms goldberg5XIV1_chiral_closed
+#print axioms control_5I_rep
+#print axioms control_5I_right
+#print axioms control_5I_apex0
+#print axioms control_5I_apexB
+#print axioms control_5I_apexC
+#print axioms control_prism_const
+#print axioms control_prism_nonaffine
+#print axioms control_5XIII1_k0_line
