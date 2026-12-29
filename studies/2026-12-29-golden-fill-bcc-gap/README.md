@@ -179,3 +179,112 @@ Dehn (1903).
 - "Per cell" in paper #36 is the cell of one copy, not the cube of two; my first comparison doubled it.
 - I expected the four joint oblate classes to be the negative ones. The computation says the opposite: the
   joint classes get +9 and the six other oblate classes −11. The check was rewritten to the computed result.
+
+## Independent review (29 Dec)
+
+**PROOF HOLDS WITH FIXES.** Reviewer: a separate Claude Code session, asked to break the proof. The theorem
+and all 20 class numbers stand. The proof text of §3 has four steps that are stated too briefly to count as
+proved and one missing hypothesis; each is closed below. No step failed. Own code, exact in ℚ(√5), run on the
+compute host: `review/review_recompute.py` → `review/review-recompute.txt` (71 PASS, 0 FAIL).
+
+### The statement as it should read
+
+Let G′ be cut into parallelepipeds whose edges are parallel to the six five-fold axes of the packing, with
+**finitely many pieces in every bounded part** (pieces of any sizes, edges of one piece may differ in length,
+no face-to-face rule, no periodicity). Then for each of the 20 classes the volume of the pieces of that
+class, divided by the volume of the unit rhombohedron of the class, summed over a cube of N³ cells, equals
+N_class · N³ up to an error of order N². Six classes have N = −11, so no such cutting exists.
+
+Note that "lifted volume" ℓ₁ℓ₂ℓ₃ is just the ordinary volume of the piece divided by 2φ² (prolate) or 2φ
+(oblate). The theorem says: **the walls fix how much volume each of the 20 orientations must fill.**
+
+### The gaps, each named, and how each closes
+
+1. **Missing hypothesis: finitely many pieces in every bounded part.** "Cut in any way" must exclude pieces
+   shrinking towards a point or a face without end. Step 2 uses that a piecewise constant field whose part
+   along each shared face agrees on both sides has no curl; with pieces piling up this needs the total face
+   area in a bounded part to be finite. Add the hypothesis; it is the usual meaning of a tiling. Not proved
+   without it.
+2. **Step 2, the lift on the walls.** "Fixed by the walls themselves" needs a reason, and here it is: the six
+   axes are independent over the rationals (6 × 6 determinant non-zero, checked), and every wall edge has
+   rational length (3, 2 or 1). So along the walls the lift is the map "rational coordinates on the six
+   axes". This is one well-defined map on all wall corners, so it has no mismatch round any loop on the
+   walls; in particular the four bond lifts add to zero (checked). The step from wall loops to all loops of
+   G′ (Mayer–Vietoris) is right. The "shrinking loop" sentence is right but is better replaced by: the field
+   is constant on pieces and agrees along shared faces, so it has no curl.
+3. **Step 3, the comparison map.** A map with the same wall values that repeats with the packing has to be
+   shown to exist. It does: the wall values minus a linear map repeat with the packing, and they extend
+   inwards with a bounded stretch because no two envelopes touch except the bonded ones (second neighbours
+   are 2/φ apart, checked: no face, edge or point contacts). The Stokes step is then right: the difference
+   of the two counts is the integral of an exact form whose potential vanishes on the walls (both maps agree
+   there) and is bounded on the cut faces of the cube, so it is of order N².
+   **Per copy, non-periodic tiling:** nothing in this uses a repeating tiling; only the walls repeat. The
+   error is uniform, so the averages exist for every cutting and equal N_class.
+4. **Step 4, "27 for an envelope, 8 for an overlap".** The union of envelopes is not a union of whole
+   triacontahedra, so this needs the identity union = envelopes − overlaps on lifted surfaces: the lifts of
+   two bonded envelopes agree on the rim of their overlap (the rim edges are axis edges of both), so the
+   overlap's surface carries the lift of an oblate rhombohedron of edge 2. I computed all three terms as
+   surface integrals of x_i dx_j ∧ dx_k over the lifted surfaces rather than assuming them: 27 for every
+   class on RT(3); 8 for the overlap's own class, 0 for the other 19.
+5. **§4, other convex pieces.** Right, with one more line: a face needs two edge directions, two axes span a
+   golden plane, that plane holds no third axis, so every face is a parallelogram; a convex solid with all
+   faces centrally symmetric is a zonohedron (Alexandrov; Coxeter, Regular Polytopes §2.8); a zonohedron
+   cuts into one parallelepiped per triple of its edges (Shephard 1974). Edges of different lengths are
+   allowed; the pieces are then parallelepipeds, which the theorem covers. Weight +1 for every class holds.
+6. **Scope wording.** Every statement of the result must keep "set along the packing's five-fold axes".
+   "Golden rhombohedra of any sizes cannot fill G′" without that clause is **not proved**: a rhombohedron
+   turned in a wall plane has edges off the axes. §5 already says so; the verdict table and any paper must
+   too.
+
+Small slips, no effect on the result: the family label "(3, 3, 3, j, j, j)" should read
+(3, 3, 3, −j, −j, −j); in step 2 integer lengths are not needed, rational is enough. I did not recheck the
+family member j = 3 (corner contact only); j = 0, 1, 2 are confirmed (0, 6, 12 negative classes).
+
+### The lemma, and whose it is
+
+*Lemma.* Let a polyhedral region be cut into finitely many parallelepipeds with edges along vectors
+d₁…d_n, no plane through two of them holding a third. Then there is a continuous map X to ℝⁿ, linear on
+each piece, sending steps along dᵢ to steps along eᵢ; on each connected part of the boundary X is fixed by
+the boundary up to a constant; and for each triple the signed volume of the pieces of that triple is the
+integral of dxᵢ ∧ dxⱼ ∧ dxₖ over X, equal by Stokes to a boundary integral whenever X has no periods.
+
+This is not new in kind. The lift is de Bruijn (1981), Kramer–Neri (1984), Katz–Duneau (1986). That the
+boundary fixes the number of tiles of each kind is Thurston's height function (Conway's tiling groups,
+1990) and Conway–Lagarias (1990) in the plane; Kenyon, *Tiling a polygon with parallelograms* (1993) for
+parallelograms; Shephard (1974) for zonotopes; Linde, Moore and Nordahl (2001) for rhombohedra in higher
+dimension. Those works count tiles in face-to-face tilings of bounded, simply connected regions. What I did
+not find stated is the use here: pieces of any sizes without face-to-face contact, on an unbounded region
+with repeating walls, read as volume per class per copy. **These references are from memory and must be
+checked in the prior-art search before any credit line is written.**
+
+### Numbers recomputed
+
+All agree with §1 and §3: bond lift (3, 3, 3, −1, −1, −1) found as rational axis coordinates (a different
+route from the study's "three steps out, three back"); cell 672 + 1088φ, envelope 540 + 1080φ, overlaps 64φ,
+gap 132 + 72φ, share 0.102161; overlap = oblate rhombohedron of edge 2, exactly (cut out by one face of each
+envelope); only the 8 bonded neighbours overlap. Class numbers: prolate 9 (four) and 5 (six); joint oblate 9
+(four); other oblate **−11** (six); totals 66 and −30; volume reproduced; the four values are the four
+orbits of the packing's symmetries on the 20 classes. The OG data was rechecked against RT(3) (102 corners
+inside, all 30 faces reached, joint hexagons on |x| + |y| + |z| = 2φ/3).
+
+### New controls on actual tilings
+
+All tilings below use blocks of edge 1 with corners among the 64 lifted points of RT(1); the searches are
+complete within that set.
+- **Count fixed by the surface.** RT(1) has exactly 160 tilings by the 160 candidate blocks. Every one has
+  one block of each class, as the surface integral says (1 for every class).
+- **An actual tiling of space.** RT(1) less one corner block per diagonal can be tiled for 14 of the 16
+  choices of corners (1 or 4 tilings each). One of them, repeated on the bcc lattice, is a tiling of all
+  space by 16 blocks per cell (checked: full density, no overlaps with the 8 neighbour cells). Its count
+  per class equals the signed 3 × 3 minor of the lifted lattice for all 20 classes. This tests the "value"
+  step on a real tiling.
+- **A tiled gap.** Envelopes on the even sites, gap on the odd sites of that packing. Gap = whole RT(1):
+  formula gives 1 for all classes, as in all 160 tilings. Gap = the odd cells of the tiling above: formula
+  gives the actual count (0 for the four joint classes, 1 for the others).
+- **A gap that must fail, and does.** Gap = RT(1) less all 8 corner blocks: formula gives −1 for the four
+  joint classes; the complete search finds no tiling. This is the small model of G′: negative class, no
+  fill. Limit of this control: it rules out only unit blocks on the 64 points, not all sizes.
+
+### What stays open after review
+
+The hypothesis in 1 (pieces piling up); kit pieces turned out of the frame; the prior-art search.

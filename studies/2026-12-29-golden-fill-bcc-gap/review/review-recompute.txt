@@ -1,0 +1,141 @@
+== A. Frame
+  [PASS] no plane through two axes holds a third: all 20 triple determinants are non-zero
+  [PASS] |det| is 2 phi^2 for 10 triples (prolate) and 2 phi for 10 (oblate)
+  [PASS] d1..d6 are independent over Q (6x6 determinant non-zero): rational axis coordinates are unique
+== B. The source data (OG corners) against RT(3)
+  [PASS] u * phi^2 = 2/9
+  [PASS] all 102 OG corners lie in RT(3) (edge 3 units) and the OG reaches all 30 faces
+  [PASS] the 8 joint hexagons lie on |x|+|y|+|z| = 2 phi/3
+  [PASS] bond = (4 phi/9)(1,1,1) = 2 phi^3 units
+== C. G': RT(3) on bcc, bond 2 phi^3 (1,1,1)
+   bond lifts (rational axis coordinates): (3,3,3,-1,-1,-1); (-3,-1,1,1,3,-3); (1,-3,-1,-3,1,3); (-1,1,-3,3,-3,1)
+  [PASS] the four bonds add to zero in space and in the lift (so the wall lift has no period round any ring of bonds)
+  [PASS] only the 8 bonded neighbours overlap a copy
+   neighbours in face/edge/point contact only: []
+  [PASS] each bonded pair overlaps in exactly one rhombohedron on the three far axes, edge 2; its class: one per cube diagonal
+  [PASS] the overlap classes are oblate
+  [PASS] bond basis b1, b2, b3 is right-handed
+   cell (672 + 1088 phi); RT(3) (540 + 1080 phi); four overlaps (0 + 64 phi); gap (132 + 72 phi); share 0.102161
+  [PASS] surface integral over the lifted surface of RT(3): 27 for every class
+  [PASS] surface integral over the four overlaps per copy: 8 for its own class, 0 for the other 19
+  [PASS] class numbers reproduce the gap volume exactly
+   class 123 P      : N = 9
+   class 124 O      : N = -11
+   class 125 P      : N = 5
+   class 126 O joint: N = 9
+   class 134 P      : N = 5
+   class 135 O joint: N = 9
+   class 136 O      : N = -11
+   class 145 O      : N = -11
+   class 146 P      : N = 5
+   class 156 P      : N = 9
+   class 234 O joint: N = 9
+   class 235 O      : N = -11
+   class 236 P      : N = 5
+   class 245 P      : N = 5
+   class 246 P      : N = 9
+   class 256 O      : N = -11
+   class 345 P      : N = 9
+   class 346 O      : N = -11
+   class 356 P      : N = 5
+   class 456 O joint: N = 9
+  [PASS] gap per copy = 132 + 72 phi
+  [PASS] bond lift = (3,3,3,-1,-1,-1)
+  [PASS] prolate classes: 5 (six) and 9 (four)
+  [PASS] joint oblate classes: 9 (four)
+  [PASS] other oblate classes: -11 (six)
+  [PASS] totals 66 prolate, -30 oblate
+  [PASS] N is constant on orbits of the symmetries of the packing
+  [PASS] the 20 classes fall into exactly four orbits (4 + 6 prolate, 4 + 6 oblate)
+== D. Family: RT(3) with overlap edge 3, 2, 1
+==    overlap edge 3: bond (3 + 3 phi) (1,1,1)
+   bond lifts (rational axis coordinates): (3,3,3,0,0,0); (-3,0,0,0,3,-3); (0,-3,0,-3,0,3); (0,0,-3,3,-3,0)
+  [PASS] the four bonds add to zero in space and in the lift (so the wall lift has no period round any ring of bonds)
+  [PASS] only the 8 bonded neighbours overlap a copy
+   neighbours in face/edge/point contact only: [(-2, 0, 0), (0, -2, 0), (0, 0, -2), (0, 0, 2), (0, 2, 0), (2, 0, 0)]
+  [PASS] each bonded pair overlaps in exactly one rhombohedron on the three far axes, edge 3; its class: one per cube diagonal
+  [PASS] the overlap classes are oblate
+  [PASS] bond basis b1, b2, b3 is right-handed
+   cell (540 + 864 phi); RT(3) (540 + 1080 phi); four overlaps (0 + 216 phi); gap 0; share 0.000000
+  [PASS] surface integral over the lifted surface of RT(3): 27 for every class
+  [PASS] surface integral over the four overlaps per copy: 27 for its own class, 0 for the other 19
+  [PASS] class numbers reproduce the gap volume exactly
+   -> negative classes: 0; values [Fraction(0, 1)]
+==    overlap edge 2: bond (2 + 4 phi) (1,1,1)
+   bond lifts (rational axis coordinates): (3,3,3,-1,-1,-1); (-3,-1,1,1,3,-3); (1,-3,-1,-3,1,3); (-1,1,-3,3,-3,1)
+  [PASS] the four bonds add to zero in space and in the lift (so the wall lift has no period round any ring of bonds)
+  [PASS] only the 8 bonded neighbours overlap a copy
+   neighbours in face/edge/point contact only: []
+  [PASS] each bonded pair overlaps in exactly one rhombohedron on the three far axes, edge 2; its class: one per cube diagonal
+  [PASS] the overlap classes are oblate
+  [PASS] bond basis b1, b2, b3 is right-handed
+   cell (672 + 1088 phi); RT(3) (540 + 1080 phi); four overlaps (0 + 64 phi); gap (132 + 72 phi); share 0.102161
+  [PASS] surface integral over the lifted surface of RT(3): 27 for every class
+  [PASS] surface integral over the four overlaps per copy: 8 for its own class, 0 for the other 19
+  [PASS] class numbers reproduce the gap volume exactly
+   -> negative classes: 6; values [Fraction(-11, 1), Fraction(5, 1), Fraction(9, 1)]
+==    overlap edge 1: bond (1 + 5 phi) (1,1,1)
+   bond lifts (rational axis coordinates): (3,3,3,-2,-2,-2); (-3,-2,2,2,3,-3); (2,-3,-2,-3,2,3); (-2,2,-3,3,-3,2)
+  [PASS] the four bonds add to zero in space and in the lift (so the wall lift has no period round any ring of bonds)
+  [PASS] only the 8 bonded neighbours overlap a copy
+   neighbours in face/edge/point contact only: []
+  [PASS] each bonded pair overlaps in exactly one rhombohedron on the three far axes, edge 1; its class: one per cube diagonal
+  [PASS] the overlap classes are oblate
+  [PASS] bond basis b1, b2, b3 is right-handed
+   cell (804 + 1360 phi); RT(3) (540 + 1080 phi); four overlaps (0 + 8 phi); gap (264 + 288 phi); share 0.242965
+  [PASS] surface integral over the lifted surface of RT(3): 27 for every class
+  [PASS] surface integral over the four overlaps per copy: 1 for its own class, 0 for the other 19
+  [PASS] class numbers reproduce the gap volume exactly
+   -> negative classes: 12; values [Fraction(-22, 1), Fraction(-2, 1), Fraction(36, 1)]
+== E. Control: RT(1) on bcc, bond phi^2 (1,1,1) (space is filled)
+   bond lifts (rational axis coordinates): (1,1,1,0,0,0); (-1,0,0,0,1,-1); (0,-1,0,-1,0,1); (0,0,-1,1,-1,0)
+  [PASS] the four bonds add to zero in space and in the lift (so the wall lift has no period round any ring of bonds)
+  [PASS] only the 8 bonded neighbours overlap a copy
+   neighbours in face/edge/point contact only: [(-2, 0, 0), (0, -2, 0), (0, 0, -2), (0, 0, 2), (0, 2, 0), (2, 0, 0)]
+  [PASS] each bonded pair overlaps in exactly one rhombohedron on the three far axes, edge 1; its class: one per cube diagonal
+  [PASS] the overlap classes are oblate
+  [PASS] bond basis b1, b2, b3 is right-handed
+   cell (20 + 32 phi); RT(1) (20 + 40 phi); four overlaps (0 + 8 phi); gap 0; share 0.000000
+  [PASS] surface integral over the lifted surface of RT(1): 1 for every class
+  [PASS] surface integral over the four overlaps per copy: 1 for its own class, 0 for the other 19
+  [PASS] class numbers reproduce the gap volume exactly
+  [PASS] gap 0 and all 20 class numbers 0
+== F. Actual tilings of RT(1) and of RT(1) less corner blocks (exhaustive search, corners in the 64 lifted points)
+  [PASS] the 64 lifted points have 64 distinct images
+   160 candidate blocks; tables built in 1.7s
+   tilings of RT(1) into the 160 candidate blocks: 160 (complete)
+  [PASS] RT(1) has tilings
+  [PASS] every tiling found has exactly one block of each of the 20 classes (count fixed by the surface, as the surface integral says)
+  [PASS] the 8 corner blocks are exactly the overlaps of RT(1) with its 8 bonded neighbours
+   RT(1) less all 8 corner blocks: predicted class numbers 1 (16 classes), -1 (4 joint classes); tilings found: 0 (complete)
+  [PASS] control, negative classes: RT(1) less its 8 corner blocks has no tiling (search complete)
+   corners removed at signs (1, 1, 1, 1): 0 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (1, 1, 1, -1): 1 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (1, 1, -1, 1): 1 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (1, 1, -1, -1): 4 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (1, -1, 1, 1): 1 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (1, -1, 1, -1): 4 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (1, -1, -1, 1): 4 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (1, -1, -1, -1): 1 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (-1, 1, 1, 1): 1 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (-1, 1, 1, -1): 4 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (-1, 1, -1, 1): 4 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (-1, 1, -1, -1): 1 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (-1, -1, 1, 1): 4 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (-1, -1, 1, -1): 1 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (-1, -1, -1, 1): 1 tilings; census 1 per class and 0 for the joint classes: True
+   corners removed at signs (-1, -1, -1, -1): 0 tilings; census 1 per class and 0 for the joint classes: True
+  [PASS] control, tiled gap: RT(1) less one corner block per diagonal is tiled in at least one of the 16 choices
+  [PASS] every such tiling has the predicted census (0 for the four joint classes, 1 for the other sixteen)
+  [PASS] consistency: the tilings of RT(1) holding a given four corner blocks are the tilings of RT(1) less those corners
+== G. Periodic tiling of space built from one of these, and two gaps in it
+  [PASS] 16 blocks; their volume is the bcc cell volume
+  [PASS] blocks of one cell and of its 8 bonded neighbour cells have disjoint interiors: with full density this is a periodic tiling of space
+  [PASS] actual tiling: blocks per cell of each class = signed 3x3 minor of the lifted lattice (the "value" step of the proof)
+   lifts of the cubic translations: [[Fraction(0, 1), Fraction(1, 1), Fraction(1, 1), Fraction(0, 1), Fraction(1, 1), Fraction(-1, 1)], [Fraction(1, 1), Fraction(0, 1), Fraction(1, 1), Fraction(-1, 1), Fraction(0, 1), Fraction(1, 1)], [Fraction(1, 1), Fraction(1, 1), Fraction(0, 1), Fraction(1, 1), Fraction(-1, 1), Fraction(0, 1)]]
+  [PASS] cubic cell: signed minors are twice the bcc ones
+  [PASS] gap A (whole RT(1) at the odd sites): formula gives 1 for all 20 classes = census of every tiling of RT(1) found
+  [PASS] gap B (odd-site cells of the periodic tiling): formula gives the census of the actual tiling
+  [PASS] gap C (odd-site RT(1) less 8 corners): formula gives -1 for the four joint classes, and the search found no tiling
+
+71 PASS, 0 FAIL
