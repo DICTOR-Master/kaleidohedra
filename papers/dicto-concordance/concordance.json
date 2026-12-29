@@ -15234,7 +15234,8 @@
     "since": "2026-11-13 (DICTO, BOOKS FIRST)",
     "why": "books first",
     "unpark_when": "books done and the one-piece aim (keyed RD/TRD, any stacking) resumed",
-    "gap": "aim-one-piece-any-stacking"
+    "gap": "aim-one-piece-any-stacking",
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "whether Icosaxes lie on #57's own walk",
@@ -15258,7 +15259,8 @@
     "since": "2026-11-09 (DICTO, for #43)",
     "why": "#43 first",
     "unpark_when": "#43 finished",
-    "gap": null
+    "gap": null,
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "Ogdoecontahedron in 4D",
@@ -15266,7 +15268,8 @@
     "since": "2026-11-12",
     "why": "no result",
     "unpark_when": "a 4D method or the Vacuus 4D shadow paper (28 Dec)",
-    "gap": "Vacuus paper"
+    "gap": "Vacuus paper",
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "exact keying of the RD bridge",
@@ -15298,7 +15301,8 @@
     "since": "2026-11-24 (DICTO: app first)",
     "why": "app first",
     "unpark_when": "print run of Aequus dice",
-    "gap": "Aequus"
+    "gap": "Aequus",
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "search capped by the 48-state capacity bound",
@@ -15314,7 +15318,8 @@
     "since": "2026-12-10 (DICTO: \"moot point\")",
     "why": "cube self-similar at any scale",
     "unpark_when": "a non-cube host that needs heptahedra",
-    "gap": null
+    "gap": null,
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "yew cambium sample",
@@ -15322,7 +15327,8 @@
     "since": "2026-11-16 (DICTO: \"forget unless online\")",
     "why": "no own sample, ever (DICTO 16 Nov and 28 Dec: \"never going to happen unless it is available on internet\")",
     "unpark_when": "a public online dataset of serial tangential sections of yew (or conifer) cambium",
-    "gap": "scutoids in nature"
+    "gap": "scutoids in nature",
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "cosmic voids, bubbles, sea ice, Jupiter, butterfly eye, yew; granule tubes",
@@ -15330,7 +15336,8 @@
     "since": "2026-11-19",
     "why": "not tests or failed control",
     "unpark_when": "a dataset with a usable control",
-    "gap": "scutoids in nature"
+    "gap": "scutoids in nature",
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "Amber cells Build mode (6-step walk-through of the Fullerene-Amber Cell)",
@@ -15378,21 +15385,24 @@
     "since": "2026-12-28 (DICTO idea)",
     "why": "prior-art check first",
     "unpark_when": "Goldberg complete or DICTO's word",
-    "gap": "Scutoid-Frusta"
+    "gap": "Scutoid-Frusta",
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "Division completeness, RUNNER reading for k >= 5 (each part an image of the first under some parent symmetry, no permuting subgroup)",
     "where": "studies/2026-12-28-goldberg-division-atlas (README \"Division completeness (Fable, 29 Dec)\", scripts/dc_*.py)",
     "since": "2026-12-29 (Claude, Fable study)",
     "why": "needs the classification of all tilings of the sphere by k congruent convex tiles, not only isohedral ones; not known in general",
-    "unpark_when": "a classification of monohedral convex sphere tilings for the needed k, or a printed row only a non-isohedral division could give"
+    "unpark_when": "a classification of monohedral convex sphere tilings for the needed k, or a printed row only a non-isohedral division could give",
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "Division completeness: machine enumeration of the one-free-orbit families per subgroup (now a hand derivation from the Euler count)",
     "where": "studies/2026-12-28-goldberg-division-atlas (README \"Division completeness (Fable, 29 Dec)\", scripts/dc_*.py)",
     "since": "2026-12-29 (Claude, Fable study)",
     "why": "needs a cell decomposition of the free point's position first; the weakest link of the proof (the orientation fault was of this kind)",
-    "unpark_when": "a cell-decomposition routine for a symbolic point on the sphere under a point group"
+    "unpark_when": "a cell-decomposition routine for a symbolic point on the sphere under a point group",
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "Division completeness in Lean (central planar cuts, Euler count, family list, Theorems A and B on 8-XXXVI)",
@@ -15406,7 +15416,8 @@
     "where": "studies/2026-12-28-archimedean-stretches (README \"Not done\")",
     "since": "2026-12-29 (Claude, from the stretches study of 28 Dec)",
     "why": "general directions give a continuum; needs the finitely many face-structure types of the direction sphere per solid first",
-    "unpark_when": "a routine for the face-structure cells of the direction sphere of a polytope"
+    "unpark_when": "a routine for the face-structure cells of the direction sphere of a polytope",
+    "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
     "what": "Archimedean caps in positions not fixed by symmetry (only #49's cube position is listed among them; the others are continuous families)",
@@ -15427,7 +15438,8 @@
     "where": "studies/2026-12-14-goldberg-part4-octahedra (README \"Prism pairs by other motions (Fable, 29 Dec)\")",
     "since": "2026-12-29 (Claude, Fable study)",
     "why": "needs a full neighbour enumeration across all eight faces of 8-XXX; the column tiling (Cmc2_1) and the no-four-copies-make-a-prism theorem are proved",
-    "unpark_when": "a face-neighbour enumeration routine for one tile (also useful for the nine Dehn-zero cap leads)"
+    "unpark_when": "a face-neighbour enumeration routine for one tile (also useful for the nine Dehn-zero cap leads)",
+    "last_looked": "2026-12-29 (in a candidate tie)"
    }
   ]
  },
