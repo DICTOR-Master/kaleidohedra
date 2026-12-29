@@ -1,7 +1,7 @@
 # Archimedean stretches, first step: every Platonic and Archimedean solid stretched along every rotation axis (28 Dec 2026)
 
 Concordance gap #49, "Archimedean stretches and caps; prior art for the five-fold stretch" (open). DICTO, 28 Dec 2026: "yes ... try the stretches".
-With Claude (Anthropic). Status: stretches along symmetry axes done (28 Dec, exact); caps in symmetric positions done and the Dehn-zero stretches tested for space-filling (29 Dec, exact; two sections near the end). 29 Dec evening: general directions settled exactly by the angle bound (Lemma 3), one-parameter cap families (17 of 18 solids), tiling tests of the cap leads, snub caps' Dehn invariant proved nonzero, chamfered tetrahedron identity proved by corners, cap figures; draft UNFINISHED-archimedean-stretches-and-caps-3012-0212.pdf (three open items, section "Not done").
+With Claude (Anthropic). Status: stretches along symmetry axes done (28 Dec, exact); caps in symmetric positions done and the Dehn-zero stretches tested for space-filling (29 Dec, exact; two sections near the end). 29 Dec evening: general directions settled exactly by the angle bound (Lemma 3), one-parameter cap families (17 of 18 solids), tiling tests of the cap leads, snub caps' Dehn invariant proved nonzero, chamfered tetrahedron identity proved by corners, cap figures; draft UNFINISHED-archimedean-stretches-and-caps-3012-0215.pdf (three open items, section "Not done").
 
 **Known / new.** Known: the construction (P plus a segment, the Minkowski sum) is classical, and its use as a design tool on Platonic and
 Archimedean seeds is George Hart's *zonish polyhedra* (1998). Hart shows exactly one single-segment case: the icosidodecahedron plus one
@@ -375,8 +375,9 @@ icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without co
   the cube's three caps and the truncated tetrahedron's four caps off the symmetric positions (Dehn-zero in every position).
 - **Seven Dehn-zero cap leads undecided** (caps.json rows 9, 10, 11, 12, 13, 53, 75; row 8 is excluded, row 50 fills space since 30 Dec). Obstacle: no
   general method decides whether one polyhedron tiles space; edge configurations, length balance, prism sections and Lemma 3 do not decide them.
-- **Snub dodecahedron families and the hull cross-checks of eight solids** (SC D I ID TD TI RID TID): longer than one foreground run; queued
-  (`scripts/queue_families.sh`, parts a, b). Their face structures are exact by the overlay rule and their controls pass.
+- **Hull cross-checks of the snub dodecahedron's families** (313 arc classes): not run (its family runs, archfam4, used hulls=0; with hull
+  checks a run exceeds one foreground call, so it needs the queue). Its face structures are exact by the overlay rule and its controls pass (6/6).
+  Closed 30 Dec: SD families (archfam4) and the hull cross-checks of SC D I ID TD TI RID TID (500/500, 690/690 over 17 solids; section "Caps turned about an axis").
 - Exact coordinates of the equal-edged stretch itself (λ = e/|a|) are not stored for all 52 rows. Proposition 1 makes the face structure exact without
   them; `tiling.py` builds them exactly (field extended by √2 or √3) for the four tilers.
 - Closed 29 Dec evening: general directions (no exceptional set left), snub caps' Dehn invariant (exact proof), chamfered tetrahedron (exact corners),
@@ -507,7 +508,10 @@ the quadratic in τ). Summary (`results/families/SUMMARY.log`): 17 solids, 200 f
 regular-faced only the cuboctahedron (T arcs), truncated tetrahedron (O walls), truncated octahedron (TT walls). Controls: every stored cap position of
 the 17 solids (154) lies in a family with equal V, E, F and 2e count, 154/154; exact hull at the sample of every arc class on T C O TT CO TC TO RCO
 TCO: 190/190. Queued (`scripts/queue_families.sh`): SD families (field degree up to 24; family 2 needs dps=200 and > 165 s) and the hull checks of
-SC D I ID TD TI RID TID. Run: `python families.py ../results T C O TT CO TC TO hulls=99`, `... RCO TCO hulls=99`, `... SC hulls=0`, `... D I ID hulls=0`,
+SC D I ID TD TI RID TID. **Update 30 Dec (queue done):** SD's 12 families ran (archfam4; 2451 arcs, 313 arc / 311 wall classes, field degree ≤ 24,
+controls 6/6, no hull checks). `families_summary.py` now also reads the part files `<ABBR>.hulls-<i>-<j>.json` (a family checked in both places is an
+error): new totals 18 solids, 212 families, 10805 arcs, 1003 arc classes, 1131 wall classes, hull checks **690/690** (190 + SC 128, D 30, I 33, ID 50,
+TD 56, TI 52, RID 72, TID 79 = 500; control: the family lines of the 44 part logs (108 lines) sum to the same 500/500; SD 0/0, open in "Not done"). Run: `python families.py ../results T C O TT CO TC TO hulls=99`, `... RCO TCO hulls=99`, `... SC hulls=0`, `... D I ID hulls=0`,
 `... TD TI hulls=0`, `... RID TID hulls=0`; `python families_summary.py ../results`.
 
 ## Tiling tests of the cap leads (29 Dec evening)
@@ -676,6 +680,6 @@ Run: `cd scripts; python sd_find.py; python stretch.py ../results; python dehn_c
 29 Dec evening: `scripts/` angle_lemma.py, families.py, families_summary.py, queue_families.sh (queue job, not run here), tiling_leads.py,
 tile_search_tetoct.py, snub_dehn.py, chamfer.py, render_caps.py; `results/` angle_lemma.*, families/ (one json + log per solid, SUMMARY.*; SD.log is
 the partial first run, two families, until the queue job replaces it), tiling_leads.*, tile_search_tetoct.*, snub_dehn.*, chamfer.*; 30 Dec: `scripts/check_tiling_row50.py`, `results/check_tiling_row50.log/.json`; `figures/` and
-`summary/figures/` caps-platonic, caps-octahedral, caps-icosahedral, caps-leads; `summary/` UNFINISHED-archimedean-stretches-and-caps-3012-0212.pdf.
+`summary/figures/` caps-platonic, caps-octahedral, caps-icosahedral, caps-leads; `summary/` UNFINISHED-archimedean-stretches-and-caps-3012-0215.pdf.
 Run (compute host, scripts/): `python angle_lemma.py ../results; python snub_dehn.py ../results; python chamfer.py ../results;
 python tiling_leads.py ../results; python tile_search_tetoct.py ../results 3; python check_tiling_row50.py ../results; python render_caps.py ../results ../figures` (families: see its section).

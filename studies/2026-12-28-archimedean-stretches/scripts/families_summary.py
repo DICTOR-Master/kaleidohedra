@@ -1,5 +1,7 @@
-"""Summary table of the one-parameter cap families (results/families/*.json), written to results/families/SUMMARY.{log,json}."""
-import json, os, sys
+"""Summary table of the one-parameter cap families (results/families/*.json), written to results/families/SUMMARY.{log,json}.
+Hull checks: a family with none in <ABBR>.json takes them from the part files <ABBR>.hulls-<i>-<j>.json (families.py hulls=99 fams=i:j),
+keyed by family name; a family checked in both places is an error (no double count)."""
+import glob, json, os, sys
 D = os.path.join(sys.argv[1] if len(sys.argv) > 1 else '../results', 'families')
 ORDER = ['T', 'C', 'O', 'D', 'I', 'TT', 'CO', 'TC', 'TO', 'RCO', 'TCO', 'SC', 'ID', 'TD', 'TI', 'RID', 'TID', 'SD']
 rows, lines = [], []
@@ -15,7 +17,16 @@ for ab in ORDER:
     vef = {(c['V'], c['E'], c['F']) for r in R for c in r['arc_classes'] + r['wall_classes']}
     eq = sum(c['equal_edged'] for r in R for c in r['wall_classes'] + r['arc_classes'])
     reg = sum(c['regular_faced'] for r in R for c in r['wall_classes']) + sum(bool(c['regular_member']) for r in R for c in r['arc_classes'])
-    hc = [x for r in R for x in r['hull_checks']]
+    part = {}
+    for q in sorted(glob.glob(os.path.join(D, ab + '.hulls-*.json'))):
+        for e in json.load(open(q)):
+            assert e['family'] not in part, (q, e['family'])
+            part[e['family']] = e['hull_checks']
+    names = {r['family'] for r in R}
+    assert set(part) <= names, (ab, set(part) - names)
+    for r in R:
+        assert not (r['hull_checks'] and r['family'] in part), (ab, r['family'], 'hull checks in both places')
+    hc = [x for r in R for x in (r['hull_checks'] or part.get(r['family'], []))]
     row = dict(abbr=ab, solid=R[0]['solid'], families=len(R), arcs=sum(r['arcs'] for r in R), walls=sum(r['walls'] for r in R),
                arc_classes=acl, wall_classes=wcl, distinct_VEF=len(vef), equal_edged_classes=eq, regular_classes=reg,
                hull_checks=f'{sum(hc)}/{len(hc)}', max_field_degree=max(r['field_degree'] for r in R))

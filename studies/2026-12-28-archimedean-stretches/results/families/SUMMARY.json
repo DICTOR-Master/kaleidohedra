@@ -53,7 +53,7 @@
    "distinct_VEF": 32,
    "equal_edged_classes": 50,
    "regular_classes": 0,
-   "hull_checks": "0/0",
+   "hull_checks": "30/30",
    "max_field_degree": 8
   },
   {
@@ -67,7 +67,7 @@
    "distinct_VEF": 36,
    "equal_edged_classes": 57,
    "regular_classes": 0,
-   "hull_checks": "0/0",
+   "hull_checks": "33/33",
    "max_field_degree": 8
   },
   {
@@ -165,7 +165,7 @@
    "distinct_VEF": 54,
    "equal_edged_classes": 245,
    "regular_classes": 0,
-   "hull_checks": "0/0",
+   "hull_checks": "128/128",
    "max_field_degree": 12
   },
   {
@@ -179,7 +179,7 @@
    "distinct_VEF": 45,
    "equal_edged_classes": 89,
    "regular_classes": 0,
-   "hull_checks": "0/0",
+   "hull_checks": "50/50",
    "max_field_degree": 8
   },
   {
@@ -193,7 +193,7 @@
    "distinct_VEF": 59,
    "equal_edged_classes": 103,
    "regular_classes": 0,
-   "hull_checks": "0/0",
+   "hull_checks": "56/56",
    "max_field_degree": 8
   },
   {
@@ -207,7 +207,7 @@
    "distinct_VEF": 43,
    "equal_edged_classes": 95,
    "regular_classes": 0,
-   "hull_checks": "0/0",
+   "hull_checks": "52/52",
    "max_field_degree": 8
   },
   {
@@ -221,7 +221,7 @@
    "distinct_VEF": 54,
    "equal_edged_classes": 139,
    "regular_classes": 0,
-   "hull_checks": "0/0",
+   "hull_checks": "72/72",
    "max_field_degree": 8
   },
   {
@@ -235,7 +235,7 @@
    "distinct_VEF": 58,
    "equal_edged_classes": 153,
    "regular_classes": 0,
-   "hull_checks": "0/0",
+   "hull_checks": "79/79",
    "max_field_degree": 8
   },
   {
@@ -259,7 +259,7 @@
   "walls": 10805,
   "acl": 1003,
   "wcl": 1131,
-  "hull": 190,
-  "hull_ok": 190
+  "hull": 690,
+  "hull_ok": 690
  }
 }

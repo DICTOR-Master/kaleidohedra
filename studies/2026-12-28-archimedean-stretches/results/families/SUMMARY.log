@@ -1,19 +1,19 @@
 T    tetrahedron                  families 10 | arcs  101 walls  101 | classes: arcs  14 walls  16 | distinct V,E,F  14 | equal-edged classes  20 | regular 2 | field degree <=  4 | hull checks 14/14
 C    cube                         families 12 | arcs  123 walls  123 | classes: arcs  14 walls  20 | distinct V,E,F  19 | equal-edged classes  25 | regular 0 | field degree <=  4 | hull checks 14/14
 O    octahedron                   families 12 | arcs  178 walls  178 | classes: arcs  20 walls  22 | distinct V,E,F  21 | equal-edged classes  31 | regular 2 | field degree <=  4 | hull checks 20/20
-D    dodecahedron                 families 12 | arcs  435 walls  435 | classes: arcs  30 walls  36 | distinct V,E,F  32 | equal-edged classes  50 | regular 0 | field degree <=  8 | hull checks 0/0
-I    icosahedron                  families 12 | arcs  449 walls  449 | classes: arcs  33 walls  40 | distinct V,E,F  36 | equal-edged classes  57 | regular 0 | field degree <=  8 | hull checks 0/0
+D    dodecahedron                 families 12 | arcs  435 walls  435 | classes: arcs  30 walls  36 | distinct V,E,F  32 | equal-edged classes  50 | regular 0 | field degree <=  8 | hull checks 30/30
+I    icosahedron                  families 12 | arcs  449 walls  449 | classes: arcs  33 walls  40 | distinct V,E,F  36 | equal-edged classes  57 | regular 0 | field degree <=  8 | hull checks 33/33
 TT   truncated tetrahedron        families 10 | arcs  150 walls  150 | classes: arcs  16 walls  25 | distinct V,E,F  26 | equal-edged classes  26 | regular 2 | field degree <=  4 | hull checks 16/16
 CO   cuboctahedron                families 12 | arcs  242 walls  242 | classes: arcs  21 walls  29 | distinct V,E,F  28 | equal-edged classes  37 | regular 0 | field degree <=  4 | hull checks 21/21
 TC   truncated cube               families 12 | arcs  270 walls  270 | classes: arcs  23 walls  33 | distinct V,E,F  37 | equal-edged classes  35 | regular 0 | field degree <=  4 | hull checks 23/23
 TO   truncated octahedron         families 12 | arcs  268 walls  268 | classes: arcs  23 walls  32 | distinct V,E,F  27 | equal-edged classes  42 | regular 0 | field degree <=  4 | hull checks 23/23
 RCO  rhombicuboctahedron          families 12 | arcs  318 walls  318 | classes: arcs  28 walls  40 | distinct V,E,F  32 | equal-edged classes  49 | regular 0 | field degree <=  4 | hull checks 28/28
 TCO  truncated cuboctahedron      families 12 | arcs  362 walls  362 | classes: arcs  31 walls  43 | distinct V,E,F  33 | equal-edged classes  53 | regular 0 | field degree <=  4 | hull checks 31/31
-SC   snub cube                    families 12 | arcs  852 walls  852 | classes: arcs 128 walls 129 | distinct V,E,F  54 | equal-edged classes 245 | regular 0 | field degree <= 12 | hull checks 0/0
-ID   icosidodecahedron            families 12 | arcs  732 walls  732 | classes: arcs  50 walls  56 | distinct V,E,F  45 | equal-edged classes  89 | regular 0 | field degree <=  8 | hull checks 0/0
-TD   truncated dodecahedron       families 12 | arcs  840 walls  840 | classes: arcs  56 walls  64 | distinct V,E,F  59 | equal-edged classes 103 | regular 0 | field degree <=  8 | hull checks 0/0
-TI   truncated icosahedron        families 12 | arcs  784 walls  784 | classes: arcs  52 walls  60 | distinct V,E,F  43 | equal-edged classes  95 | regular 0 | field degree <=  8 | hull checks 0/0
-RID  rhombicosidodecahedron       families 12 | arcs 1054 walls 1054 | classes: arcs  72 walls  84 | distinct V,E,F  54 | equal-edged classes 139 | regular 0 | field degree <=  8 | hull checks 0/0
-TID  truncated icosidodecahedron  families 12 | arcs 1196 walls 1196 | classes: arcs  79 walls  91 | distinct V,E,F  58 | equal-edged classes 153 | regular 0 | field degree <=  8 | hull checks 0/0
+SC   snub cube                    families 12 | arcs  852 walls  852 | classes: arcs 128 walls 129 | distinct V,E,F  54 | equal-edged classes 245 | regular 0 | field degree <= 12 | hull checks 128/128
+ID   icosidodecahedron            families 12 | arcs  732 walls  732 | classes: arcs  50 walls  56 | distinct V,E,F  45 | equal-edged classes  89 | regular 0 | field degree <=  8 | hull checks 50/50
+TD   truncated dodecahedron       families 12 | arcs  840 walls  840 | classes: arcs  56 walls  64 | distinct V,E,F  59 | equal-edged classes 103 | regular 0 | field degree <=  8 | hull checks 56/56
+TI   truncated icosahedron        families 12 | arcs  784 walls  784 | classes: arcs  52 walls  60 | distinct V,E,F  43 | equal-edged classes  95 | regular 0 | field degree <=  8 | hull checks 52/52
+RID  rhombicosidodecahedron       families 12 | arcs 1054 walls 1054 | classes: arcs  72 walls  84 | distinct V,E,F  54 | equal-edged classes 139 | regular 0 | field degree <=  8 | hull checks 72/72
+TID  truncated icosidodecahedron  families 12 | arcs 1196 walls 1196 | classes: arcs  79 walls  91 | distinct V,E,F  58 | equal-edged classes 153 | regular 0 | field degree <=  8 | hull checks 79/79
 SD   snub dodecahedron            families 12 | arcs 2451 walls 2451 | classes: arcs 313 walls 311 | distinct V,E,F  81 | equal-edged classes 612 | regular 0 | field degree <= 24 | hull checks 0/0
-total: families 212, arcs 10805, walls 10805, arc classes 1003, wall classes 1131, hull checks 190/190
+total: families 212, arcs 10805, walls 10805, arc classes 1003, wall classes 1131, hull checks 690/690
