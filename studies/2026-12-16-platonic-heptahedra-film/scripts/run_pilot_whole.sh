@@ -25,7 +25,7 @@ print(','.join(str(f(t)) for t, _ in s), '|'.join(c.replace(' ', '_') for _, c i
 N=$((B - A)); echo "stills (frames) $STILLS; icosahedron passage frames $A..$((B - 1)) ($N frames, $(python3 -c "print($N / 30)") s)"
 node "$HERE/scripts/render_v2.mjs" "$THREE" "$WORK/stills" "$STILLS" 1 1 $W $H > "$WORK/stills.log" 2>&1 || { tail "$WORK/stills.log"; echo "FINAL FAIL (stills)"; exit 1; }
 grep -E "error" "$WORK/stills.log" | head
-if [ "$ONLY" = stills-only ]; then ls "$WORK/stills"; n=$(ls "$WORK/stills" | wc -l); [ "$n" = 6 ] && echo "FINAL ok (stills only)" || echo "FINAL FAIL (stills $n of 6)"; exit 0; fi
+if [ "$ONLY" = stills-only ]; then ls "$WORK/stills"; n=$(ls "$WORK/stills" | wc -l); [ "$n" = 6 ] && { echo "stills only: 6 of 6"; echo "FINAL ok"; } || echo "FINAL FAIL (stills $n of 6)"; exit 0; fi
 pids=()
 for w in $(seq 0 $((K - 1))); do
   a=$((A + w * N / K)); b=$((A + (w + 1) * N / K))
