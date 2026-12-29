@@ -15318,7 +15318,7 @@
     "why": "app first",
     "unpark_when": "print run of Aequus dice",
     "gap": "Aequus",
-    "last_looked": "2026-12-29 (in a candidate tie)"
+    "last_looked": "2026-12-29 (tie 2, studies/2026-12-29-heptahedra-scutoid-frusta, ff7ae6930: status unchanged since 28 Nov, set 0.5 mm measures 0.434 median, 0.144 narrowest; closable by corrected STL files with a measured-gap table, not made; print run stays the condition)"
    },
    {
     "what": "search capped by the 48-state capacity bound",
@@ -15403,7 +15403,7 @@
     "why": "prior-art check first",
     "unpark_when": "Goldberg complete or DICTO's word",
     "gap": "Scutoid-Frusta",
-    "last_looked": "2026-12-29 (in a candidate tie)"
+    "last_looked": "2026-12-29 (tie 2 done, studies/2026-12-29-heptahedra-scutoid-frusta, ff7ae6930: every DICTO heptahedron is a convex Scutoid-Frustum SF 3-5-2.2, three readings, ends parallel; core of the paper written; prior-art check still open, so still parked)"
    },
    {
     "what": "Division completeness, RUNNER reading for k >= 5 (each part an image of the first under some parent symmetry, no permuting subgroup)",
@@ -15501,6 +15501,16 @@
     "study": "item 6, one-type cube builds (queued)",
     "since": "2026-12-29",
     "outcome": "queued"
+   },
+   {
+    "ties": [
+     "frustum paper (Scutoid-Frusta, heptahedra as frusta; no MathWorld page)",
+     "printing the Aequus Vacuus scutoids (0.5 mm gap)",
+     "Cycles of Growth III ch 10-11 (fair dice, heptahedra as Scutoid-Frusta)"
+    ],
+    "study": "studies/2026-12-29-heptahedra-scutoid-frusta",
+    "since": "2026-12-29",
+    "outcome": "PROVED: every DICTO heptahedron (T, C, O, D, I of #126, the 11 deltahedra shapes, any tetrahedron, any cuts with c_i + c_j < 1) is a convex Scutoid-Frustum of type SF 3-5-2.2 in exactly three ways (a wall pentagon + the cut triangle opposite; ends parallel, areas 1 : 7); the hexagon is never an end, so centre-to-skin growth is not a reading; the space-filling is a stack of Scutoid-Frustum layers in three directions; two corners cut = the smallest proper Scutoid-Frustum. Fair dice: none built from heptahedra or from pieces of that type (40 stored cells, 0); every Aequus grows by heptahedra with c(n+1)^2 pieces per whole shell (c = 40 to 672 over the 1232 dice), fairness not used; Scutoid-Frusta layers round a die give N, N, N only; names: one syllable per digit of the die number (9, 90, 900, 233 dice with 1, 2, 3, 4 syllables). Print gap: status only, closable by corrected STL files, not made. Open: prior-art search; piece shapes per die (commit ff7ae6930)"
    }
   ],
   "candidates_note": "Untied loose ends are the parked rows (c['parked']['rows']) and the open gaps; candidate ties (two loose ends that could become one study) are proposed to DICTO, never started without his yes.",
