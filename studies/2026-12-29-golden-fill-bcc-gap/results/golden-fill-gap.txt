@@ -1,0 +1,85 @@
+== A. Frame: six five-fold axes, fifteen golden planes
+  [PASS] 15 golden planes pairwise non-parallel
+  [PASS] property P: each golden plane holds exactly two five-fold axes
+  [PASS] 20 triples: 10 prolate (|det| = 2 phi^2), 10 oblate (|det| = 2 phi)
+
+== B. The Ogdoecontahedron in this frame (exact corners from study 2026-11-05-og-pentagons)
+  [PASS] OG has 102 corners
+  [PASS] golden envelope of the OG = RT(3): the OG reaches every one of the 30 golden faces of RT(3) and no further
+  [PASS] RT(3) inradius = 2/3 in the OG frame
+  [PASS] joint hexagons on |x|+|y|+|z| = 2 phi/3
+  [PASS] neighbour centres (4 phi/9)(+-1,+-1,+-1) = 2 phi^3 u (+-1,+-1,+-1)
+
+== C. The gap G' = space minus the union of the uncut golden envelopes RT(3) (paper #36, section 6)
+  [PASS] each joined pair overlaps in exactly one rhombohedron, edge 2, oblate
+  [PASS] only the 8 joined neighbours overlap a copy (bcc has no triangles, so no three overlap)
+  per copy (units u^3): cell (672 + 1088*phi) ; RT(3) (540 + 1080*phi) ; four overlaps (0 + 64*phi) ; gap (132 + 72*phi)
+  [PASS] gap per copy = 132 + 72 phi (u^3)
+  [PASS] gap per cell (one copy) in OG units = 704/81 - 928 sqrt5/243, as paper #36
+  [PASS] cell (one copy) in OG units = (512 + 256 sqrt5)/729, as paper #36
+  [PASS] one overlap = (-704 + 320 sqrt5)/729, as paper #36
+  share of space = -831/8 + 93/2*sqrt5 = 0.102161
+  [PASS] share of space 10.22%
+
+== D. Walls, edges and normals of the gap
+  [PASS] per copy: 6 whole golden rhombi (edge 3) and 24 L-shaped hexagons (edge-3 rhombus less an edge-2 corner)
+  [PASS] the 6 whole rhombi face the six second neighbours (normals along the cube axes)
+  [PASS] all 15 golden normals occur, each with equal wall area on its two sides (parallel pairs)
+  [PASS] wall area per copy = 174 unit golden rhombi
+  [PASS] slab between second neighbours: thickness 2/phi (u) = 0.104919 true
+  [PASS] the 6 rim edges of each overlap are convex edges of the gap opening at 36 degrees (cos = phi/2), 24 per copy
+
+== E. Tests that give no obstruction
+  [PASS] normals: every wall normal is one of the 15 golden normals, the face normals of all five kit solids
+  [PASS] control (fail side): a three-fold joint normal (1,1,1) is not a golden normal (the star tips of G, paper #36)
+  volume, one size (edge 1 = phi|v|/9 of the paper): 66 prolate and -30 oblate (unique rational solution)
+  [PASS] volume: one-size count is 66 prolate and -30 oblate, as paper #36 (found there by Galois conjugation)
+  [PASS] volume: 46 prolate of edge 1 + 10 oblate of edge 1/phi have exactly the gap volume (volume alone allows mixed sizes)
+
+== F. Orientation classes: lifted volume per class of three axes, forced by the walls
+  lifts of the four bonds (coefficients of d1..d6): (3,3,3,-1,-1,-1); (-3,-1,1,1,3,-3); (1,-3,-1,-3,1,3); (-1,1,-3,3,-3,1)
+   class 123 P      : N = 9
+   class 124 O      : N = -11
+   class 125 P      : N = 5
+   class 126 O joint: N = 9
+   class 134 P      : N = 5
+   class 135 O joint: N = 9
+   class 136 O      : N = -11
+   class 145 O      : N = -11
+   class 146 P      : N = 5
+   class 156 P      : N = 9
+   class 234 O joint: N = 9
+   class 235 O      : N = -11
+   class 236 P      : N = 5
+   class 245 P      : N = 5
+   class 246 P      : N = 9
+   class 256 O      : N = -11
+   class 345 P      : N = 9
+   class 346 O      : N = -11
+   class 356 P      : N = 5
+   class 456 O joint: N = 9
+  [PASS] class numbers reproduce the gap volume exactly
+  [PASS] class numbers sum to 66 over prolate and -30 over oblate classes (agrees with the independent Galois count)
+  negative classes: ['124', '136', '145', '235', '256', '346']
+  [PASS] six classes are negative: exactly the six oblate classes that are not joint classes, N = -11 each
+  [PASS] the other classes: four joint oblate classes N = 9; prolate classes N = 9 (four) or 5 (six)
+
+== G. Controls of the class test
+  control 1 (must pass): RT(1) on bcc with bond d1+d2+d3 (the known 1/1 packing): overlap edge 1, gap 0
+  [PASS] control 1: gap volume is 0 and all 20 class numbers are 0 (no obstruction where space is filled)
+  [PASS] control 2: the same at three times the size, RT(3): all 20 class numbers 0
+  family j=0: RT(3), bond lift (3,3,3,0,0,0): overlap edge 3, gap share 0.0000, negative classes 0
+  family j=1: RT(3), bond lift (3,3,3,1,1,1): overlap edge 2, gap share 0.1022, negative classes 6
+  family j=2: RT(3), bond lift (3,3,3,2,2,2): overlap edge 1, gap share 0.2430, negative classes 12
+  family j=3: RT(3), bond lift (3,3,3,3,3,3): overlap edge 0, gap share 0.3750, negative classes 12
+  [PASS] family: j = 0 has no gap and no negative class; j = 1 is the OG packing
+  [PASS] control 3: the scaled 1/1 lift (2phi,2phi,2phi,0,0,0) projects to the same bond but differs from the wall lift (3,3,3,1,1,1)
+  control 3: with that (wrong) lift every non-joint class would get (-19 + 16*phi) = 6.889 and each joint class -19; totals 68.89 prolate, -34.67 oblate, not the 66 and -30 of the independent count
+  [PASS] control 3: the wrong lift still gives the right volume, so volume cannot tell the lifts apart; the 66 / -30 count can
+
+== H. The golden zonohedra kit as sums of classes
+  3 axes, golden rhombohedron: (prolate, oblate) classes [(0, 1), (1, 0)]
+  4 axes, Bilinski rhombic dodecahedron: (prolate, oblate) classes [(2, 2)]
+  5 axes, rhombic icosahedron: (prolate, oblate) classes [(5, 5)]
+  6 axes, rhombic triacontahedron: (prolate, oblate) classes [(10, 10)]
+  [PASS] kit: rhombohedra (1,0) and (0,1); Bilinski 2+2; icosahedron 5+5; triacontahedron 10+10; every class enters with weight +1

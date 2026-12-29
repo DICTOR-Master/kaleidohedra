@@ -15264,7 +15264,8 @@
     "gap": "loose 4 (#36)",
     "last_looked": "2026-12-29",
     "looked_note": "29 Dec: needs DICTO to define the golden fill; question put on the working board",
-    "unparked": "2026-12-29 DICTO 'Q4 C': golden fill = the golden zonohedra kit (two golden rhombohedra, Bilinski rhombic dodecahedron, rhombic icosahedron, rhombic triacontahedron; Kowalewski): fewest kinds and pieces filling the 10.22% bcc gap exactly; golden-rhombohedra-only (A) as first step. Queued after tie 8."
+    "unparked": "2026-12-29 DICTO 'Q4 C': golden fill = the golden zonohedra kit (two golden rhombohedra, Bilinski rhombic dodecahedron, rhombic icosahedron, rhombic triacontahedron; Kowalewski): fewest kinds and pieces filling the 10.22% bcc gap exactly; golden-rhombohedra-only (A) as first step. Queued after tie 8.",
+    "result": "29 Dec, study 2026-12-29-golden-fill-bcc-gap (exact, 35 checks; proof new, independent review pending): gap re-derived exactly (132 + 72φ unit volumes per copy, 10.2161% of space; walls 6 rhombi + 24 L-hexagons per copy, all golden). Golden rhombohedra alone: IMPOSSIBLE when set along the packing's five-fold axes, any sizes, face to face or not, periodic or not; the reason is not 'parallel faces in pairs' (the gap passes that test) but a count by orientation class: six oblate classes would need lifted volume −11 per copy. Full golden zonohedra kit: IMPOSSIBLE in the same scope (every kit solid is a sum of the same classes with weight +1); no smallest kit. Open: kit pieces turned out of the frame; the smallest set of extra pieces."
    },
    {
     "what": "20-yantra layout, then diamond yantras (two Cleo-Icos)",

@@ -1,0 +1,673 @@
+{
+ "checks": [
+  [
+   "15 golden planes pairwise non-parallel",
+   true
+  ],
+  [
+   "property P: each golden plane holds exactly two five-fold axes",
+   true
+  ],
+  [
+   "20 triples: 10 prolate (|det| = 2 phi^2), 10 oblate (|det| = 2 phi)",
+   true
+  ],
+  [
+   "OG has 102 corners",
+   true
+  ],
+  [
+   "golden envelope of the OG = RT(3): the OG reaches every one of the 30 golden faces of RT(3) and no further",
+   true
+  ],
+  [
+   "RT(3) inradius = 2/3 in the OG frame",
+   true
+  ],
+  [
+   "joint hexagons on |x|+|y|+|z| = 2 phi/3",
+   true
+  ],
+  [
+   "neighbour centres (4 phi/9)(+-1,+-1,+-1) = 2 phi^3 u (+-1,+-1,+-1)",
+   true
+  ],
+  [
+   "each joined pair overlaps in exactly one rhombohedron, edge 2, oblate",
+   true
+  ],
+  [
+   "only the 8 joined neighbours overlap a copy (bcc has no triangles, so no three overlap)",
+   true
+  ],
+  [
+   "gap per copy = 132 + 72 phi (u^3)",
+   true
+  ],
+  [
+   "gap per cell (one copy) in OG units = 704/81 - 928 sqrt5/243, as paper #36",
+   true
+  ],
+  [
+   "cell (one copy) in OG units = (512 + 256 sqrt5)/729, as paper #36",
+   true
+  ],
+  [
+   "one overlap = (-704 + 320 sqrt5)/729, as paper #36",
+   true
+  ],
+  [
+   "share of space 10.22%",
+   true
+  ],
+  [
+   "per copy: 6 whole golden rhombi (edge 3) and 24 L-shaped hexagons (edge-3 rhombus less an edge-2 corner)",
+   true
+  ],
+  [
+   "the 6 whole rhombi face the six second neighbours (normals along the cube axes)",
+   true
+  ],
+  [
+   "all 15 golden normals occur, each with equal wall area on its two sides (parallel pairs)",
+   true
+  ],
+  [
+   "wall area per copy = 174 unit golden rhombi",
+   true
+  ],
+  [
+   "slab between second neighbours: thickness 2/phi (u) = 0.104919 true",
+   true
+  ],
+  [
+   "the 6 rim edges of each overlap are convex edges of the gap opening at 36 degrees (cos = phi/2), 24 per copy",
+   true
+  ],
+  [
+   "normals: every wall normal is one of the 15 golden normals, the face normals of all five kit solids",
+   true
+  ],
+  [
+   "control (fail side): a three-fold joint normal (1,1,1) is not a golden normal (the star tips of G, paper #36)",
+   true
+  ],
+  [
+   "volume: one-size count is 66 prolate and -30 oblate, as paper #36 (found there by Galois conjugation)",
+   true
+  ],
+  [
+   "volume: 46 prolate of edge 1 + 10 oblate of edge 1/phi have exactly the gap volume (volume alone allows mixed sizes)",
+   true
+  ],
+  [
+   "class numbers reproduce the gap volume exactly",
+   true
+  ],
+  [
+   "class numbers sum to 66 over prolate and -30 over oblate classes (agrees with the independent Galois count)",
+   true
+  ],
+  [
+   "six classes are negative: exactly the six oblate classes that are not joint classes, N = -11 each",
+   true
+  ],
+  [
+   "the other classes: four joint oblate classes N = 9; prolate classes N = 9 (four) or 5 (six)",
+   true
+  ],
+  [
+   "control 1: gap volume is 0 and all 20 class numbers are 0 (no obstruction where space is filled)",
+   true
+  ],
+  [
+   "control 2: the same at three times the size, RT(3): all 20 class numbers 0",
+   true
+  ],
+  [
+   "family: j = 0 has no gap and no negative class; j = 1 is the OG packing",
+   true
+  ],
+  [
+   "control 3: the scaled 1/1 lift (2phi,2phi,2phi,0,0,0) projects to the same bond but differs from the wall lift (3,3,3,1,1,1)",
+   true
+  ],
+  [
+   "control 3: the wrong lift still gives the right volume, so volume cannot tell the lifts apart; the 66 / -30 count can",
+   true
+  ],
+  [
+   "kit: rhombohedra (1,0) and (0,1); Bilinski 2+2; icosahedron 5+5; triacontahedron 10+10; every class enters with weight +1",
+   true
+  ]
+ ],
+ "gap": {
+  "r": "3",
+  "scal": "(2 + 4*phi)",
+  "overlap_edge": "2",
+  "overlap_types": [
+   [
+    3,
+    4,
+    5
+   ],
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    0,
+    2,
+    4
+   ],
+   [
+    0,
+    1,
+    5
+   ]
+  ],
+  "overlap_kinds": [
+   "O",
+   "O",
+   "O",
+   "O"
+  ],
+  "overlapping_neighbours": 8,
+  "cell": "(672 + 1088*phi)",
+  "RT": "(540 + 1080*phi)",
+  "overlaps4": "(0 + 64*phi)",
+  "gap": "(132 + 72*phi)",
+  "gap_share": 0.10216095374022416,
+  "lift_diagonals": [
+   [
+    "3",
+    "3",
+    "3",
+    "-1",
+    "-1",
+    "-1"
+   ],
+   [
+    "-3",
+    "-1",
+    "1",
+    "1",
+    "3",
+    "-3"
+   ],
+   [
+    "1",
+    "-3",
+    "-1",
+    "-3",
+    "1",
+    "3"
+   ],
+   [
+    "-1",
+    "1",
+    "-3",
+    "3",
+    "-3",
+    "1"
+   ]
+  ],
+  "N": {
+   "123": [
+    "P",
+    "",
+    "9",
+    9.0
+   ],
+   "124": [
+    "O",
+    "",
+    "-11",
+    -11.0
+   ],
+   "125": [
+    "P",
+    "",
+    "5",
+    5.0
+   ],
+   "126": [
+    "O",
+    "A",
+    "9",
+    9.0
+   ],
+   "134": [
+    "P",
+    "",
+    "5",
+    5.0
+   ],
+   "135": [
+    "O",
+    "A",
+    "9",
+    9.0
+   ],
+   "136": [
+    "O",
+    "",
+    "-11",
+    -11.0
+   ],
+   "145": [
+    "O",
+    "",
+    "-11",
+    -11.0
+   ],
+   "146": [
+    "P",
+    "",
+    "5",
+    5.0
+   ],
+   "156": [
+    "P",
+    "",
+    "9",
+    9.0
+   ],
+   "234": [
+    "O",
+    "A",
+    "9",
+    9.0
+   ],
+   "235": [
+    "O",
+    "",
+    "-11",
+    -11.0
+   ],
+   "236": [
+    "P",
+    "",
+    "5",
+    5.0
+   ],
+   "245": [
+    "P",
+    "",
+    "5",
+    5.0
+   ],
+   "246": [
+    "P",
+    "",
+    "9",
+    9.0
+   ],
+   "256": [
+    "O",
+    "",
+    "-11",
+    -11.0
+   ],
+   "345": [
+    "P",
+    "",
+    "9",
+    9.0
+   ],
+   "346": [
+    "O",
+    "",
+    "-11",
+    -11.0
+   ],
+   "356": [
+    "P",
+    "",
+    "5",
+    5.0
+   ],
+   "456": [
+    "O",
+    "A",
+    "9",
+    9.0
+   ]
+  },
+  "sum_P": "66",
+  "sum_O": "-30",
+  "N_volume_identity": true,
+  "negative_types": [
+   "124",
+   "136",
+   "145",
+   "235",
+   "256",
+   "346"
+  ],
+  "all_zero": false,
+  "share_exact": "-831/8 + 93/2*sqrt5",
+  "per_copy_OG_units": "704/81 - 928/243*sqrt5"
+ },
+ "walls": {
+  "whole_rhombi": 6,
+  "L_hexagons": 24,
+  "unit_rhombi_per_copy": 174,
+  "convex_edges_per_copy": 24,
+  "convex_edge_angle_deg": 36,
+  "slab_thickness_u": "(-2 + 2*phi)",
+  "slab_thickness_true": 0.10491910111101777,
+  "normals": 15
+ },
+ "controls": {
+  "approximant": {
+   "r": "1",
+   "scal": "(1 + 1*phi)",
+   "overlap_edge": "1",
+   "overlap_types": [
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     1,
+     5
+    ]
+   ],
+   "overlap_kinds": [
+    "O",
+    "O",
+    "O",
+    "O"
+   ],
+   "overlapping_neighbours": 8,
+   "cell": "(20 + 32*phi)",
+   "RT": "(20 + 40*phi)",
+   "overlaps4": "(0 + 8*phi)",
+   "gap": "0",
+   "gap_share": 0.0,
+   "lift_diagonals": [
+    [
+     "1",
+     "1",
+     "1",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "-1",
+     "0",
+     "0",
+     "0",
+     "1",
+     "-1"
+    ],
+    [
+     "0",
+     "-1",
+     "0",
+     "-1",
+     "0",
+     "1"
+    ],
+    [
+     "0",
+     "0",
+     "-1",
+     "1",
+     "-1",
+     "0"
+    ]
+   ],
+   "N": {
+    "123": [
+     "P",
+     "",
+     "0",
+     0.0
+    ],
+    "124": [
+     "O",
+     "",
+     "0",
+     0.0
+    ],
+    "125": [
+     "P",
+     "",
+     "0",
+     0.0
+    ],
+    "126": [
+     "O",
+     "A",
+     "0",
+     0.0
+    ],
+    "134": [
+     "P",
+     "",
+     "0",
+     0.0
+    ],
+    "135": [
+     "O",
+     "A",
+     "0",
+     0.0
+    ],
+    "136": [
+     "O",
+     "",
+     "0",
+     0.0
+    ],
+    "145": [
+     "O",
+     "",
+     "0",
+     0.0
+    ],
+    "146": [
+     "P",
+     "",
+     "0",
+     0.0
+    ],
+    "156": [
+     "P",
+     "",
+     "0",
+     0.0
+    ],
+    "234": [
+     "O",
+     "A",
+     "0",
+     0.0
+    ],
+    "235": [
+     "O",
+     "",
+     "0",
+     0.0
+    ],
+    "236": [
+     "P",
+     "",
+     "0",
+     0.0
+    ],
+    "245": [
+     "P",
+     "",
+     "0",
+     0.0
+    ],
+    "246": [
+     "P",
+     "",
+     "0",
+     0.0
+    ],
+    "256": [
+     "O",
+     "",
+     "0",
+     0.0
+    ],
+    "345": [
+     "P",
+     "",
+     "0",
+     0.0
+    ],
+    "346": [
+     "O",
+     "",
+     "0",
+     0.0
+    ],
+    "356": [
+     "P",
+     "",
+     "0",
+     0.0
+    ],
+    "456": [
+     "O",
+     "A",
+     "0",
+     0.0
+    ]
+   },
+   "sum_P": "0",
+   "sum_O": "0",
+   "N_volume_identity": true,
+   "negative_types": [],
+   "all_zero": true
+  },
+  "approximant3": {
+   "gap": "0",
+   "all_zero": true
+  },
+  "family": {
+   "0": {
+    "overlap_edge": "3",
+    "gap": "0",
+    "share": 0.0,
+    "negative": [],
+    "sum_P": "0",
+    "sum_O": "0"
+   },
+   "1": {
+    "overlap_edge": "2",
+    "gap": "(132 + 72*phi)",
+    "share": 0.10216095374022416,
+    "negative": [
+     "124",
+     "136",
+     "145",
+     "235",
+     "256",
+     "346"
+    ],
+    "sum_P": "66",
+    "sum_O": "-30"
+   },
+   "2": {
+    "overlap_edge": "1",
+    "gap": "(264 + 288*phi)",
+    "share": 0.24296469198996395,
+    "negative": [
+     "124",
+     "125",
+     "134",
+     "136",
+     "145",
+     "146",
+     "235",
+     "236",
+     "245",
+     "256",
+     "346",
+     "356"
+    ],
+    "sum_P": "132",
+    "sum_O": "12"
+   },
+   "3": {
+    "overlap_edge": "0",
+    "gap": "(324 + 648*phi)",
+    "share": 0.375,
+    "negative": [
+     "124",
+     "125",
+     "134",
+     "136",
+     "145",
+     "146",
+     "235",
+     "236",
+     "245",
+     "256",
+     "346",
+     "356"
+    ],
+    "sum_P": "162",
+    "sum_O": "162"
+   }
+  }
+ },
+ "kit": {
+  "golden rhombohedron": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "Bilinski rhombic dodecahedron": [
+   [
+    2,
+    2
+   ]
+  ],
+  "rhombic icosahedron": [
+   [
+    5,
+    5
+   ]
+  ],
+  "rhombic triacontahedron": [
+   [
+    10,
+    10
+   ]
+  ]
+ },
+ "verdicts": {
+  "gap": "one connected region per packing; per copy 132 + 72 phi (u^3), 10.22% of space; walls 6 rhombi + 24 L-hexagons per copy, all golden",
+  "normals_test": "no obstruction",
+  "parallel_faces_test": "no obstruction",
+  "volume_test": "no obstruction for mixed sizes",
+  "class_test": "the six oblate classes off the joints must each have total lifted volume -11 per copy: impossible"
+ }
+}
