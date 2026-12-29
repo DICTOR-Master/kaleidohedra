@@ -1,0 +1,40 @@
+PROGRESS page 4
+PROGRESS page 5
+PROGRESS page 6
+grep: b6.log: input file is also the output
+FINAL ok
+; margin +1.64 px (11 s)
+BEST 10-II: own 4.17 wrong 5.82
+FINAL ok
+ROW 10-XII (187x195 px, 24 corners, flags "v"): own 10-XII 4.34 px; wrong 10-XIV 6.40 px; margin +2.06 px (7 s)
+BEST 10-XII: own 4.34 wrong 6.40
+ROW 10-XIII (281x175 px, 25 corners, flags "p"): own 10-XIII 2.33 px; wrong 10-XVIII 5.56 px; margin +3.23 px (9 s)
+BEST 10-XIII: own 2.33 wrong 5.56
+ROW 10-XIII-np (281x175 px, 25 corners, flags ""): own 10-XIII 3.62 px; wrong 10-XVIII 5.88 px; margin +2.26 px (13 s)
+BEST 10-XIII-np: own 3.62 wrong 5.88
+ROW 10-XIV (176x246 px, 63 corners, flags "p"): own 10-XIV 5.36 px; wrong 10-XVII 5.03 px; margin -0.33 px (17 s)
+BEST 10-XIV: own 5.36 wrong 5.03
+ROW 10-XV (175x299 px, 52 corners, flags "p"): own 10-XV 7.22 px; wrong 10-XVII 6.04 px; margin -1.18 px (23 s)
+BEST 10-XV: own 7.22 wrong 6.04
+ROW 10-XVI (172x236 px, 17 corners, flags "v"): own 10-XVI 5.72 px; wrong 10-XV 6.49 px; margin +0.76 px (10 s)
+BEST 10-XVI: own 5.72 wrong 6.49
+ROW 10-XVII (175x303 px, 47 corners, flags "p"): own 10-XVII 7.75 px; wrong 10-XIV 6.30 px; margin -1.45 px (10 s)
+BEST 10-XVII: own 7.75 wrong 6.30
+ROW 10-XVIII (150x144 px, 40 corners, flags ""): own 10-XVIII 3.39 px; wrong 10-XXVI 4.21 px; margin +0.82 px (4 s)
+BEST 10-XVIII: own 3.39 wrong 4.21
+ROW 10-XIX (169x187 px, 66 corners, flags "p"): own 10-XIX 3.30 px; wrong 10-XVIII 3.75 px; margin +0.45 px (8 s)
+BEST 10-XIX: own 3.30 wrong 3.75
+ROW 10-XX (106x140 px, 14 corners, flags "v"): own 10-XX 4.18 px; wrong 10-XXVI 5.51 px; margin +1.33 px (2 s)
+BEST 10-XX: own 4.18 wrong 5.51
+FINAL ok
+ROW 10-XXI (156x150 px, 36 corners, flags "p"): own 10-XXI 3.11 px; wrong 10-XX 4.01 px; margin +0.90 px (4 s)
+BEST 10-XXI: own 3.11 wrong 4.01
+ROW 10-XXII (294x302 px, 36 corners, flags "p"): own 10-XXII 1.37 px; wrong 10-XXVI 4.94 px; margin +3.57 px (13 s)
+BEST 10-XXII: own 1.37 wrong 4.94
+ROW 10-XXIII (167x238 px, 67 corners, flags "p"): own 10-XXIII 7.26 px; wrong 10-XII 5.20 px; margin -2.06 px (18 s)
+BEST 10-XXIII: own 7.26 wrong 5.20
+ROW 10-XXV (208x171 px, 53 corners, flags "p"): own 10-XXV 5.78 px; wrong 10-II 5.00 px; margin -0.78 px (14 s)
+BEST 10-XXV: own 5.78 wrong 5.00
+ROW 10-XXVI (206x207 px, 40 corners, flags ""): own 10-XXVI 1.63 px; wrong 10-XXII 5.57 px; margin +3.95 px (7 s)
+BEST 10-XXVI: own 1.63 wrong 5.57
+FINAL ok

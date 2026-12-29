@@ -950,3 +950,13 @@ labels and faces by eye, so none of the 19 has an earned drawing mark.
 - B1-B3 (Parts I-III), B7 (Part VII: read-pose three-view fitter p7_vii_pose.py has view boxes for 12-V and 12-VII only), B79
   (1979 plates; 14-VII Plate 2 running in the coordinator's queue): not piloted; prerequisites as above (crops, read poses,
   view boxes, models into models.json).
+
+### Batch B6 (Part VI) result, 29 Dec (job dsweepb6; results/dsweep_b6/)
+15 drawings fitted (own exact piece against a sibling with the same parent). Every overlay looked at (montage-own.png).
+No new MATCHED.
+- 10-XXII CLOSE: 1.37 px vs 4.94; outline and every visible inner line lie on his lines; his dashed back edges at the bottom are
+  not tested (the model draws visible edges only).
+- 10-XXVI CLOSE: 1.63 px vs 5.57; outline and square face on his lines; the two lower side corners miss by a few px.
+- Fit failed (wrong pose, own worse than or near the wrong model; no verdict): 10-XIV, 10-XV, 10-XVII, 10-XXIII, 10-XXV,
+  10-XVIII, 10-XIX, 10-XX, 10-XXI, 10-II. These need the pose read from the page, as for 12-VII.
+- 10-XIII: outline on his lines, our cut edges absent from his drawing: unchanged (null). 10-XII, 10-XVI stay not matched.
