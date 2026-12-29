@@ -1,0 +1,18 @@
+TRD squared radii of vertices: [0, 1/3]
+TRD heights after scaling (hexagon side 1): [-3*sqrt(2)/4, -sqrt(2)/2, -sqrt(2)/4, sqrt(2)/4, sqrt(2)/2, 3*sqrt(2)/4]
+member: L = sqrt(2)/2  d = sqrt(2)/4  check L - d == next height: True  d/L = 1/2
+edges 24 24
+TRD edge^2 (scaled): [1/2, 1/2, 1/2, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 2, 2, 2]
+12-VI edge^2: [1/2, 1/2, 1/2, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 9/8, 2, 2, 2]
+edge multisets equal: True
+TRD face angle cosines: [(-1/3, -1/3, 1/3, 1/3)]
+12-VI face angle cosines: [(-1/3, -1/3, 1/3, 1/3)]
+face angle multisets equal: True
+face side-length multisets equal: True
+TRD dihedral cosines: [-1/2]
+12-VI dihedral cosines: [-1/2]
+dihedral multisets equal: True
+isometries (degrees about z, kind) carrying the scaled TRD onto 12-VI(L, d): [(30, 'direct'), (90, 'mirror'), (150, 'direct'), (210, 'mirror'), (270, 'direct'), (330, 'mirror')]
+TRD similar to 12-VI member: YES, unique (L, d) = (sqrt(2)/2, sqrt(2)/4) at hexagon side 1
+control: 12-VI at (2, 1) congruent to scaled TRD? False
+FINAL ok
