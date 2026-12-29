@@ -15243,7 +15243,7 @@
     "why": "books first",
     "unpark_when": "books done and the one-piece aim (keyed RD/TRD, any stacking) resumed",
     "gap": "aim-one-piece-any-stacking",
-    "last_looked": "2026-12-29 (in a candidate tie)"
+    "last_looked": "2026-12-29 (tie 3 study: studies/2026-12-29-close-packing-surfaces)"
    },
    {
     "what": "whether Icosaxes lie on #57's own walk",
@@ -15273,7 +15273,7 @@
     "why": "#43 first",
     "unpark_when": "#43 finished",
     "gap": null,
-    "last_looked": "2026-12-29 (in a candidate tie)"
+    "last_looked": "2026-12-29 (tie 3 study: studies/2026-12-29-close-packing-surfaces)"
    },
    {
     "what": "Ogdoecontahedron in 4D",
@@ -15531,6 +15531,16 @@
     "study": "studies/2026-12-29-real-world-parallels",
     "since": "2026-12-29",
     "outcome": "one table of 29 rows, each with its kind of claim (exact / same type / counts / analogy / none), 45 of 45 exact checks. New exact matches: the sites of the regular T heptahedra = the pyrochlore lattice (spin ice), with the uncut centres the spinel cations, with the site-tetrahedron centres the oxygen net and bond midpoints of cubic ice; the body of 8 O heptahedra = the Voronoi cell of the body-centred cubic lattice (Kelvin's cell with flat faces) and the hexagon corners of all bodies = the sodalite framework positions (IZA); the Vacuus of the tetrahedron = the tetrahedral soap-film cone at every corner of a foam (Taylor 1976), no other Platonic Vacuus. Type or counts only: gas-hydrate cages (structure II: 16 + 8 cells, 136 corners) from the Voronoi cells of the T points; fullerene and virus-shell cages for the D and I skins; boron cages for the eight deltahedra. Natural systems: sea ice exact only at the crystal scale (already #127, #131); cosmic voids, Jupiter, butterfly eye, granule tubes analogy only; cambium none (pith-like tissue: the count 14 only). Both parked rows stay parked. Open: hydrate water positions, Weaire-Phelan (A15) against the site sets, three textbook rows with no source opened"
+   },
+   {
+    "ties": [
+     "NEW STUDY (DICTO 9 Nov): close packing on the surfaces of polyhedra, any shape or shapes: corners decide",
+     "heptahedra skins stand on Mackay shells (crystal parallels, 29 Dec)",
+     "20-yantra layout, then diamond yantras (two Cleo-Icos)"
+    ],
+    "study": "studies/2026-12-29-close-packing-surfaces",
+    "since": "2026-12-29",
+    "outcome": "PROVED: the cut corners of every skin of all eight convex deltahedra (tetrahedron, octahedron, icosahedron included) are a close packing of equal spheres on the skin (triangular lattice on each face, touching across edges, none overlapping; every n); cube skin = the face-centred cubic points on a cube surface (square packing, not close); dodecahedron skin no packing. Counts c k^2/2 + 2 all in the OEIS (A005893, A005918, A005899, A010001, A005897, A005919, A008527, A005901, A005914, A005903); icosahedron totals = Mackay 13, 55, 147; no Marks decahedra. Corners decide, proved: a triangular packing passes a corner only if its defect is a multiple of 60 degrees (cube 90, dodecahedron 36: never); for hard spheres every edge must be a lattice line. Yantra: the 20-yantra layout is skin 0 of the icosahedron build (circle tan = 1/phi^2 on every Mackay shell), the 81-triangle sphere is skin 1; lattice lines run on as great circles only on the 6 decagon circles, k even; no yantra line is a lattice line (numerical). Open: 'several shapes matching', 5/7 defects, diamond yantras (still parked)"
    }
   ],
   "candidates_note": "Untied loose ends are the parked rows (c['parked']['rows']) and the open gaps; candidate ties (two loose ends that could become one study) are proposed to DICTO, never started without his yes.",

@@ -1,0 +1,78 @@
+[
+	{
+		"number": 5902,
+		"id": "M4898",
+		"data": "1,13,55,147,309,561,923,1415,2057,2869,3871,5083,6525,8217,10179,12431,14993,17885,21127,24739,28741,33153,37995,43287,49049,55301,62063,69355,77197,85609,94611,104223,114465,125357,136919,149171,162133,175825,190267,205479",
+		"name": "Centered icosahedral (or cuboctahedral) numbers, also crystal ball sequence for f.c.c. lattice.",
+		"comment": [
+			"Called \"magic numbers\" in some chemical contexts.",
+			"Partial sums of A005901(n). - _Lekraj Beedassy_, Oct 30 2003",
+			"Equals binomial transform of [1, 12, 30, 20, 0, 0, 0, ...]. - _Gary W. Adamson_, Aug 01 2008",
+			"Crystal ball sequence for A_3 lattice. - _Michael Somos_, Jun 03 2012"
+		],
+		"reference": [
+			"H. S. M. Coxeter, Polyhedral numbers, pp. 25-35 of R. S. Cohen, J. J. Stachel and M. W. Wartofsky, eds., For Dirk Struik: Scientific, historical and political essays in honor of Dirk J. Struik, Reidel, Dordrecht, 1974.",
+			"Elena Deza and Michel Marie Deza, Figurate numbers, World Scientific Publishing (2012), page 134.",
+			"N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+		],
+		"link": [
+			"T. D. Noe, \u003ca href=\"/A005902/b005902.txt\"\u003eTable of n, a(n) for n = 0..1000\u003c/a\u003e",
+			"S. Bjørnholm, \u003ca href=\"https://doi.org/10.1080/00107519008213781\"\u003eClusters, condensed matter in embryonic form\u003c/a\u003e, Contemp. Phys. (1990) Vol. 31, 309-324.",
+			"John H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (\u003ca href=\"http://neilsloane.com/doc/Me220.pdf\"\u003epdf\u003c/a\u003e).",
+			"Nicolas Gastineau and Olivier Togni, \u003ca href=\"https://arxiv.org/abs/1806.08136\"\u003eColoring of the d-th power of the face-centered cubic grid\u003c/a\u003e, arXiv:1806.08136 [cs.DM], 2018.",
+			"David R. Herrick, \u003ca href=\"https://web.archive.org/web/20170114053348/https://chemistry.uoregon.edu/profile/dherrick/\"\u003eHome Page\u003c/a\u003e (displays these numbers as sizes of clusters in chemistry).",
+			"Michael K.-H. Kiessling and David J. Wales, \u003ca href=\"https://doi.org/10.17863/CAM.123236\"\u003eA note on the minimal pairwise distance in optimal Lennard-Jones N-body clusters\u003c/a\u003e, Molec. Phys. (2025). See p. 15. See also \u003ca href=\"https://arxiv.org/abs/2511.15008\"\u003earXiv:2511.15008\u003c/a\u003e [physics.atm-clus], 2025. See p. 15.",
+			"Xiaogang Liang, Ilyar Hamid, and Haiming Duan, \u003ca href=\"https://doi.org/10.1063/1.4954741\"\u003eDynamic stabilities of icosahedral-like clusters and their ability to form quasicrystals\u003c/a\u003e,\u003e, AIP Advances (2016) Vol. 6, Art. 065017.",
+			"T. Patrick Martin, \u003ca href=\"https://doi.org/10.1016/0370-1573(95)00083-6\"\u003eShells of atoms\u003c/a\u003e, Phys. Reports (1996) Vol. 273, 199-241, eq. (11).",
+			"Simon Plouffe, \u003ca href=\"https://arxiv.org/abs/0911.4975\"\u003eApproximations de séries génératrices et quelques conjectures\u003c/a\u003e, Dissertation, Université du Québec à Montréal, 1992; arXiv:0911.4975 [math.NT], 2009.",
+			"Simon Plouffe, \u003ca href=\"/A000051/a000051_2.pdf\"\u003e1031 Generating Functions\u003c/a\u003e, Appendix to Thesis, Montreal, 1992.",
+			"Boon K. Teo and N. J. A. Sloane, \u003ca href=\"https://doi.org/10.1021/ic00220a025\"\u003eMagic numbers in polygonal and polyhedral clusters\u003c/a\u003e, Inorgan. Chem. (1985) Vol. 24, Issue 26, 4545-4558.",
+			"Kirby Urner, \u003ca href=\"http://www.4dsolutions.net/ocn/sphpack2.html\"\u003eCuboctahedral Sphere Packing\u003c/a\u003e, 2001.",
+			"\u003ca href=\"/index/Cor#crystal_ball\"\u003eIndex entries for crystal ball sequences\u003c/a\u003e",
+			"\u003ca href=\"/index/Fa#fcc\"\u003eIndex entries for sequences related to f.c.c. lattice\u003c/a\u003e",
+			"\u003ca href=\"/index/Rec#order_04\"\u003eIndex entries for linear recurrences with constant coefficients\u003c/a\u003e, signature (4,-6,4,-1)."
+		],
+		"formula": [
+			"a(n) = (2*n+1)*(5*n^2+5*n+3)/3.",
+			"For n \u003e 0, n*a(n) = (Sum_{i=0..n-1} a(i)) + 2*A005891(n)*A000217(n). - _Bruno Berselli_, Feb 02 2011",
+			"a(-1 - n) = -a(n). - _Michael Somos_, Jun 03 2012",
+			"From _Indranil Ghosh_, Apr 08 2017: (Start)",
+			"G.f.: (x^3 + 9x^2 + 9x + 1)/(x - 1)^4.",
+			"E.g.f.: (1/3)*exp(x)*(10x^3 + 45x^2 + 36x + 3). (End)",
+			"a(n) = A100171(n+1) - A008778(n-1) = A100174(n+1) - A000290(n) = A005917(n+1) - A006331(n) = A051673(n+1) + A000578(n). - _Bruce J. Nicholson_, Jul 05 2018"
+		],
+		"example": [
+			"a(4) = 147 = (1, 3, 3, 1) dot (1, 12, 30, 20) = (1 + 36 + 90 + 20). - _Gary W. Adamson_, Aug 01 2008",
+			"G.f. = 1 + 13*x + 55*x^2 + 147*x^3 + 309*x^4 + 561*x^5 + 923*x^6 + 1415*x^7 + ..."
+		],
+		"maple": [
+			"A005902 := n -\u003e (2*n+1)*(5*n^2+5*n+3)/3;",
+			"A005902:=(z+1)*(z**2+8*z+1)/(z-1)**4; # _Simon Plouffe_ in his 1992 dissertation"
+		],
+		"mathematica": [
+			"f[n_] := (2n + 1)(5n^2 + 5n + 3)/3; Array[f, 36, 0] (* _Robert G. Wilson v_, Feb 02 2011 *)",
+			"LinearRecurrence[{4,-6,4,-1},{1,13,55,147},50] (* _Harvey P. Dale_, Oct 08 2015 *)",
+			"CoefficientList[Series[(x^3 + 9*x^2 + 9*x + 1)/(x - 1)^4, {x, 0, 50}], x] (* _Indranil Ghosh_, Apr 08 2017 *)"
+		],
+		"program": [
+			"(PARI) {a(n) = (2*n + 1) * (5*n^2 + 5*n + 3) / 3}; /* _Michael Somos_, Jun 03 2012 */",
+			"(PARI) x='x+O('x^50); Vec((x^3 + 9*x^2 + 9*x + 1)/(x - 1)^4) \\\\ _Indranil Ghosh_, Apr 08 2017",
+			"(Magma) [(2*n+1)*(5*n^2+5*n+3)/3: n in [0..30]]; // _G. C. Greubel_, Dec 01 2017",
+			"(Python)",
+			"def a(n): return (2*n+1)*(5*n**2+5*n+3)//3",
+			"print([a(n) for n in range(40)]) # _Michael S. Branicky_, Jan 13 2021"
+		],
+		"xref": [
+			"(1/12)*t*(2*n^3-3*n^2+n)+2*n-1 for t = 2, 4, 6, ... gives A049480, A005894, A063488, A001845, A063489, A005898, A063490, A057813, A063491, A005902, A063492, A005917, A063493, A063494, A063495, A063496.",
+			"The 28 uniform 3D tilings: cab: A299266, A299267; crs: A299268, A299269; fcu: A005901, A005902; fee: A299259, A299265; flu-e: A299272, A299273; fst: A299258, A299264; hal: A299274, A299275; hcp: A007899, A007202; hex: A005897, A005898; kag: A299256, A299262; lta: A008137, A299276; pcu: A005899, A001845; pcu-i: A299277, A299278; reo: A299279, A299280; reo-e: A299281, A299282; rho: A008137, A299276; sod: A005893, A005894; sve: A299255, A299261; svh: A299283, A299284; svj: A299254, A299260; svk: A010001, A063489; tca: A299285, A299286; tcd: A299287, A299288; tfs: A005899, A001845; tsi: A299289, A299290; ttw: A299257, A299263; ubt: A299291, A299292; bnn: A007899, A007202. See the Proserpio link in A299266 for overview.",
+			"Cf. A100171, A100174, A051673."
+		],
+		"keyword": "nonn,easy,nice",
+		"offset": "0,2",
+		"author": "_N. J. A. Sloane_",
+		"references": 85,
+		"revision": 128,
+		"time": "2026-02-10T15:54:43-05:00",
+		"created": "1991-07-11T03:00:00-04:00"
+	}
+]

@@ -1,0 +1,33 @@
+control squares|1,4,9,16,25,36,49,64
+tetrahedron : spheres per skin|4,10,20,34,52,74,100,130
+triangular bipyramid (J12) : spheres per skin|5,14,29,50,77,110,149,194
+octahedron : spheres per skin|6,18,38,66,102,146,198,258
+pentagonal bipyramid (J13) : spheres per skin|7,22,47,82,127,182,247,322
+snub disphenoid (J84) : spheres per skin|8,26,56,98,152,218,296,386
+triaugmented triangular prism (J51) : spheres per skin|9,30,65,114,177,254,345,450
+gyroelongated square bipyramid (J17) : spheres per skin|10,34,74,130,202,290,394,514
+icosahedron : spheres per skin|12,42,92,162,252,362,492,642
+cube : spheres per skin|14,50,110,194,302,434,590,770
+dodecahedron : spheres per skin|32,122,272,482,752,1082
+truncated tetrahedron (control) : spheres per skin|16,58,128,226,352
+tetrahedron : centre + skins 1..k|5,15,35,69,121,195,295,425
+triangular bipyramid (J12) : centre + skins 1..k|6,20,49,99,176,286,435,629
+octahedron : centre + skins 1..k|7,25,63,129,231,377,575,833
+pentagonal bipyramid (J13) : centre + skins 1..k|8,30,77,159,286,468,715,1037
+snub disphenoid (J84) : centre + skins 1..k|9,35,91,189,341,559,855,1241
+triaugmented triangular prism (J51) : centre + skins 1..k|10,40,105,219,396,650,995,1445
+gyroelongated square bipyramid (J17) : centre + skins 1..k|11,45,119,249,451,741,1135,1649
+icosahedron : centre + skins 1..k|13,55,147,309,561,923,1415,2057
+cube : centre + skins 1..k|15,65,175,369,671,1105,1695,2465
+dodecahedron : centre + skins 1..k|33,155,427,909,1661,2743,4215,6137
+tetrahedron : touching pairs per skin|6,24,60,108,168,240,324,420
+triangular bipyramid (J12) : touching pairs per skin|9,39,90,159,246,351,474,615
+octahedron : touching pairs per skin|12,48,108,192,300,432,588,768
+pentagonal bipyramid (J13) : touching pairs per skin|15,60,135,240,375,540,735,960
+snub disphenoid (J84) : touching pairs per skin|18,72,162,288,450,648,882,1152
+triaugmented triangular prism (J51) : touching pairs per skin|21,84,189,336,525,756,1029,1344
+gyroelongated square bipyramid (J17) : touching pairs per skin|24,96,216,384,600,864,1176,1536
+icosahedron : touching pairs per skin|30,120,270,480,750,1080,1470,1920
+cube : touching pairs per skin|36,120,252,432,660,936,1260,1632
+dodecahedron : touching pairs per skin|60,240,540,960,1500,2160
+truncated tetrahedron (control) : touching pairs per skin|48,180,396,696,1080

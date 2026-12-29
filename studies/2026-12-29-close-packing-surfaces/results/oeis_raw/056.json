@@ -1,0 +1,47 @@
+[
+	{
+		"number": 64762,
+		"data": "0,21,84,189,336,525,756,1029,1344,1701,2100,2541,3024,3549,4116,4725,5376,6069,6804,7581,8400,9261,10164,11109,12096,13125,14196,15309,16464,17661,18900,20181,21504,22869,24276,25725,27216,28749",
+		"name": "a(n) = 21*n^2.",
+		"comment": [
+			"Number of edges in a complete 7-partite graph of order 7n, K_n,n,n,n,n,n,n."
+		],
+		"link": [
+			"\u003ca href=\"/index/Rec#order_03\"\u003eIndex entries for linear recurrences with constant coefficients\u003c/a\u003e, signature (3,-3,1)."
+		],
+		"formula": [
+			"a(n) = 42*n + a(n-1) - 21 for n \u003e 0, a(0)=0. - _Vincenzo Librandi_, Aug 07 2010",
+			"a(n) = 21*A000290(n) = 7*A033428(n) = 3*A033582(n). - _Omar E. Pol_, Jul 03 2014",
+			"a(n) = t(7*n) - 7*t(n), where t(i) = i*(i+k)/2 for any k. Special case (k=1): a(n) = A000217(7*n) - 7*A000217(n). - _Bruno Berselli_, Aug 31 2017",
+			"From _Elmo R. Oliveira_, Nov 30 2024: (Start)",
+			"G.f.: 21*x*(1 + x)/(1-x)^3.",
+			"E.g.f.: 21*x*(1 + x)*exp(x).",
+			"a(n) = n*A008603(n) = A195049(2*n).",
+			"a(n) = 3*a(n-1) - 3*a(n-2) + a(n-3) for n \u003e 2. (End)",
+			"From _Amiram Eldar_, Oct 30 2026: (Start)",
+			"Sum_{n\u003e=1} 1/a(n) = Pi^2/126.",
+			"Sum_{n\u003e=1} (-1)^(n+1)/a(n) = Pi^2/252. (End)"
+		],
+		"mathematica": [
+			"21 Range[0, 50]^2 (* _Wesley Ivan Hurt_, Jul 04 2014 *)",
+			"(* Alternative: *)",
+			"LinearRecurrence[{3,-3,1},{0,21,84},40] (* _Harvey P. Dale_, Jul 29 2019 *)"
+		],
+		"program": [
+			"(Magma) [21*n^2 : n in [0..50]]; // _Wesley Ivan Hurt_, Jul 04 2014",
+			"(PARI) a(n)=21*n^2 \\\\ _Charles R Greathouse IV_, Jun 17 2017"
+		],
+		"xref": [
+			"Similar sequences are listed in A244630.",
+			"Cf. A000217, A000290, A033428, A033581, A033582, A033583.",
+			"Cf. A008603, A195049."
+		],
+		"keyword": "nonn,easy",
+		"offset": "0,2",
+		"author": "_Roberto E. Martinez II_, Oct 18 2001",
+		"references": 6,
+		"revision": 40,
+		"time": "2026-10-30T08:55:59-04:00",
+		"created": "2003-05-16T03:00:00-04:00"
+	}
+]

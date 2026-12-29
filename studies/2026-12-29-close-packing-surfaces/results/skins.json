@@ -1,0 +1,3053 @@
+{
+ "tetrahedron": {
+  "V": 4,
+  "E": 6,
+  "F": 4,
+  "cones": 4,
+  "lattice": "triangular (cone faces equilateral)",
+  "corner_types": [
+   {
+    "angles": [
+     60,
+     60,
+     60
+    ],
+    "count": 4,
+    "defect": 180,
+    "tri": true,
+    "sq": true
+   }
+  ],
+  "all_face_angles_60_120": true,
+  "skins": [
+   {
+    "k": 1,
+    "n": 0,
+    "pieces": 4,
+    "spheres": 4,
+    "touching_pairs": 6,
+    "contact_histogram": {
+     "3": 4
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": null,
+    "overlaps": 0
+   },
+   {
+    "k": 2,
+    "n": 1,
+    "pieces": 16,
+    "spheres": 10,
+    "touching_pairs": 24,
+    "contact_histogram": {
+     "3": 4,
+     "6": 6
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 3,
+    "n": 2,
+    "pieces": 36,
+    "spheres": 20,
+    "touching_pairs": 60,
+    "contact_histogram": {
+     "3": 4,
+     "6": 12,
+     "9": 4
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 4,
+    "n": 3,
+    "pieces": 64,
+    "spheres": 34,
+    "touching_pairs": 108,
+    "contact_histogram": {
+     "3": 4,
+     "6": 18,
+     "8": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 5,
+    "n": 4,
+    "pieces": 100,
+    "spheres": 52,
+    "touching_pairs": 168,
+    "contact_histogram": {
+     "3": 4,
+     "6": 24,
+     "7": 12,
+     "8": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 6,
+    "n": 5,
+    "pieces": 144,
+    "spheres": 74,
+    "touching_pairs": 240,
+    "contact_histogram": {
+     "3": 4,
+     "6": 34,
+     "7": 24,
+     "8": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 7,
+    "n": 6,
+    "pieces": 196,
+    "spheres": 100,
+    "touching_pairs": 324,
+    "contact_histogram": {
+     "3": 4,
+     "6": 48,
+     "7": 36,
+     "8": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 8,
+    "n": 7,
+    "pieces": 256,
+    "spheres": 130,
+    "touching_pairs": 420,
+    "contact_histogram": {
+     "3": 4,
+     "6": 66,
+     "7": 48,
+     "8": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   }
+  ],
+  "spheres": [
+   4,
+   10,
+   20,
+   34,
+   52,
+   74,
+   100,
+   130
+  ],
+  "touching_pairs": [
+   6,
+   24,
+   60,
+   108,
+   168,
+   240,
+   324,
+   420
+  ],
+  "close_packing_on_every_skin_tested": true,
+  "edges_with_dihedral_arccos_1_3": 6,
+  "edge_pairs_at_60_not_in_a_face": 0,
+  "edge_over_least_centre_to_corner": 1.632993161855452,
+  "spheres_formula": "2 k^2 + 2",
+  "spheres_40": [
+   4,
+   10,
+   20,
+   34,
+   52,
+   74,
+   100,
+   130,
+   164,
+   202,
+   244,
+   290,
+   340,
+   394,
+   452,
+   514,
+   580,
+   650,
+   724,
+   802,
+   884,
+   970,
+   1060,
+   1154,
+   1252,
+   1354,
+   1460,
+   1570,
+   1684,
+   1802,
+   1924,
+   2050,
+   2180,
+   2314,
+   2452,
+   2594,
+   2740,
+   2890,
+   3044,
+   3202
+  ],
+  "centre_plus_skins_1_to_k": [
+   5,
+   15,
+   35,
+   69,
+   121,
+   195,
+   295,
+   425,
+   589,
+   791,
+   1035,
+   1325,
+   1665,
+   2059,
+   2511,
+   3025,
+   3605,
+   4255,
+   4979,
+   5781,
+   6665,
+   7635,
+   8695,
+   9849,
+   11101,
+   12455,
+   13915,
+   15485,
+   17169,
+   18971,
+   20895,
+   22945,
+   25125,
+   27439,
+   29891,
+   32485,
+   35225,
+   38115,
+   41159,
+   44361
+  ]
+ },
+ "triangular bipyramid (J12)": {
+  "V": 5,
+  "E": 9,
+  "F": 6,
+  "cones": 6,
+  "lattice": "triangular (cone faces equilateral)",
+  "corner_types": [
+   {
+    "angles": [
+     60,
+     60,
+     60
+    ],
+    "count": 2,
+    "defect": 180,
+    "tri": true,
+    "sq": true
+   },
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 3,
+    "defect": 120,
+    "tri": true,
+    "sq": false
+   }
+  ],
+  "all_face_angles_60_120": true,
+  "skins": [
+   {
+    "k": 1,
+    "n": 0,
+    "pieces": 6,
+    "spheres": 5,
+    "touching_pairs": 9,
+    "contact_histogram": {
+     "3": 2,
+     "4": 3
+    },
+    "contacts_at_corners": [
+     3,
+     4
+    ],
+    "least_contacts_elsewhere": null,
+    "overlaps": 0
+   },
+   {
+    "k": 2,
+    "n": 1,
+    "pieces": 24,
+    "spheres": 14,
+    "touching_pairs": 39,
+    "contact_histogram": {
+     "3": 2,
+     "4": 3,
+     "6": 6,
+     "8": 3
+    },
+    "contacts_at_corners": [
+     3,
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 3,
+    "n": 2,
+    "pieces": 54,
+    "spheres": 29,
+    "touching_pairs": 90,
+    "contact_histogram": {
+     "3": 2,
+     "4": 3,
+     "6": 12,
+     "7": 6,
+     "8": 6
+    },
+    "contacts_at_corners": [
+     3,
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 4,
+    "n": 3,
+    "pieces": 96,
+    "spheres": 50,
+    "touching_pairs": 159,
+    "contact_histogram": {
+     "3": 2,
+     "4": 3,
+     "6": 21,
+     "7": 18,
+     "8": 6
+    },
+    "contacts_at_corners": [
+     3,
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 5,
+    "n": 4,
+    "pieces": 150,
+    "spheres": 77,
+    "touching_pairs": 246,
+    "contact_histogram": {
+     "3": 2,
+     "4": 3,
+     "6": 36,
+     "7": 30,
+     "8": 6
+    },
+    "contacts_at_corners": [
+     3,
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 6,
+    "n": 5,
+    "pieces": 216,
+    "spheres": 110,
+    "touching_pairs": 351,
+    "contact_histogram": {
+     "3": 2,
+     "4": 3,
+     "6": 57,
+     "7": 42,
+     "8": 6
+    },
+    "contacts_at_corners": [
+     3,
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 7,
+    "n": 6,
+    "pieces": 294,
+    "spheres": 149,
+    "touching_pairs": 474,
+    "contact_histogram": {
+     "3": 2,
+     "4": 3,
+     "6": 84,
+     "7": 54,
+     "8": 6
+    },
+    "contacts_at_corners": [
+     3,
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 8,
+    "n": 7,
+    "pieces": 384,
+    "spheres": 194,
+    "touching_pairs": 615,
+    "contact_histogram": {
+     "3": 2,
+     "4": 3,
+     "6": 117,
+     "7": 66,
+     "8": 6
+    },
+    "contacts_at_corners": [
+     3,
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   }
+  ],
+  "spheres": [
+   5,
+   14,
+   29,
+   50,
+   77,
+   110,
+   149,
+   194
+  ],
+  "touching_pairs": [
+   9,
+   39,
+   90,
+   159,
+   246,
+   351,
+   474,
+   615
+  ],
+  "close_packing_on_every_skin_tested": true,
+  "edges_with_dihedral_arccos_1_3": 6,
+  "edge_pairs_at_60_not_in_a_face": 3,
+  "edge_over_least_centre_to_corner": 1.7320508075688772,
+  "spheres_formula": "3 k^2 + 2",
+  "spheres_40": [
+   5,
+   14,
+   29,
+   50,
+   77,
+   110,
+   149,
+   194,
+   245,
+   302,
+   365,
+   434,
+   509,
+   590,
+   677,
+   770,
+   869,
+   974,
+   1085,
+   1202,
+   1325,
+   1454,
+   1589,
+   1730,
+   1877,
+   2030,
+   2189,
+   2354,
+   2525,
+   2702,
+   2885,
+   3074,
+   3269,
+   3470,
+   3677,
+   3890,
+   4109,
+   4334,
+   4565,
+   4802
+  ],
+  "centre_plus_skins_1_to_k": [
+   6,
+   20,
+   49,
+   99,
+   176,
+   286,
+   435,
+   629,
+   874,
+   1176,
+   1541,
+   1975,
+   2484,
+   3074,
+   3751,
+   4521,
+   5390,
+   6364,
+   7449,
+   8651,
+   9976,
+   11430,
+   13019,
+   14749,
+   16626,
+   18656,
+   20845,
+   23199,
+   25724,
+   28426,
+   31311,
+   34385,
+   37654,
+   41124,
+   44801,
+   48691,
+   52800,
+   57134,
+   61699,
+   66501
+  ]
+ },
+ "octahedron": {
+  "V": 6,
+  "E": 12,
+  "F": 8,
+  "cones": 8,
+  "lattice": "triangular (cone faces equilateral)",
+  "corner_types": [
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 6,
+    "defect": 120,
+    "tri": true,
+    "sq": false
+   }
+  ],
+  "all_face_angles_60_120": true,
+  "skins": [
+   {
+    "k": 1,
+    "n": 0,
+    "pieces": 8,
+    "spheres": 6,
+    "touching_pairs": 12,
+    "contact_histogram": {
+     "4": 6
+    },
+    "contacts_at_corners": [
+     4
+    ],
+    "least_contacts_elsewhere": null,
+    "overlaps": 0
+   },
+   {
+    "k": 2,
+    "n": 1,
+    "pieces": 32,
+    "spheres": 18,
+    "touching_pairs": 48,
+    "contact_histogram": {
+     "4": 6,
+     "6": 12
+    },
+    "contacts_at_corners": [
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 3,
+    "n": 2,
+    "pieces": 72,
+    "spheres": 38,
+    "touching_pairs": 108,
+    "contact_histogram": {
+     "4": 6,
+     "6": 32
+    },
+    "contacts_at_corners": [
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 4,
+    "n": 3,
+    "pieces": 128,
+    "spheres": 66,
+    "touching_pairs": 192,
+    "contact_histogram": {
+     "4": 6,
+     "6": 60
+    },
+    "contacts_at_corners": [
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 5,
+    "n": 4,
+    "pieces": 200,
+    "spheres": 102,
+    "touching_pairs": 300,
+    "contact_histogram": {
+     "4": 6,
+     "6": 96
+    },
+    "contacts_at_corners": [
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 6,
+    "n": 5,
+    "pieces": 288,
+    "spheres": 146,
+    "touching_pairs": 432,
+    "contact_histogram": {
+     "4": 6,
+     "6": 140
+    },
+    "contacts_at_corners": [
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 7,
+    "n": 6,
+    "pieces": 392,
+    "spheres": 198,
+    "touching_pairs": 588,
+    "contact_histogram": {
+     "4": 6,
+     "6": 192
+    },
+    "contacts_at_corners": [
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 8,
+    "n": 7,
+    "pieces": 512,
+    "spheres": 258,
+    "touching_pairs": 768,
+    "contact_histogram": {
+     "4": 6,
+     "6": 252
+    },
+    "contacts_at_corners": [
+     4
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   }
+  ],
+  "spheres": [
+   6,
+   18,
+   38,
+   66,
+   102,
+   146,
+   198,
+   258
+  ],
+  "touching_pairs": [
+   12,
+   48,
+   108,
+   192,
+   300,
+   432,
+   588,
+   768
+  ],
+  "close_packing_on_every_skin_tested": true,
+  "edges_with_dihedral_arccos_1_3": 0,
+  "edge_pairs_at_60_not_in_a_face": 0,
+  "disjoint_face_distance": 0.8164965809277259,
+  "edge_over_least_centre_to_corner": 1.4142135623730951,
+  "spheres_formula": "4 k^2 + 2",
+  "spheres_40": [
+   6,
+   18,
+   38,
+   66,
+   102,
+   146,
+   198,
+   258,
+   326,
+   402,
+   486,
+   578,
+   678,
+   786,
+   902,
+   1026,
+   1158,
+   1298,
+   1446,
+   1602,
+   1766,
+   1938,
+   2118,
+   2306,
+   2502,
+   2706,
+   2918,
+   3138,
+   3366,
+   3602,
+   3846,
+   4098,
+   4358,
+   4626,
+   4902,
+   5186,
+   5478,
+   5778,
+   6086,
+   6402
+  ],
+  "centre_plus_skins_1_to_k": [
+   7,
+   25,
+   63,
+   129,
+   231,
+   377,
+   575,
+   833,
+   1159,
+   1561,
+   2047,
+   2625,
+   3303,
+   4089,
+   4991,
+   6017,
+   7175,
+   8473,
+   9919,
+   11521,
+   13287,
+   15225,
+   17343,
+   19649,
+   22151,
+   24857,
+   27775,
+   30913,
+   34279,
+   37881,
+   41727,
+   45825,
+   50183,
+   54809,
+   59711,
+   64897,
+   70375,
+   76153,
+   82239,
+   88641
+  ]
+ },
+ "pentagonal bipyramid (J13)": {
+  "V": 7,
+  "E": 15,
+  "F": 10,
+  "cones": 10,
+  "lattice": "triangular (cone faces equilateral)",
+  "corner_types": [
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 5,
+    "defect": 120,
+    "tri": true,
+    "sq": false
+   },
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 2,
+    "defect": 60,
+    "tri": true,
+    "sq": false
+   }
+  ],
+  "all_face_angles_60_120": true,
+  "skins": [
+   {
+    "k": 1,
+    "n": 0,
+    "pieces": 10,
+    "spheres": 7,
+    "touching_pairs": 15,
+    "contact_histogram": {
+     "4": 5,
+     "5": 2
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": null,
+    "overlaps": 0
+   },
+   {
+    "k": 2,
+    "n": 1,
+    "pieces": 40,
+    "spheres": 22,
+    "touching_pairs": 60,
+    "contact_histogram": {
+     "4": 5,
+     "5": 2,
+     "6": 15
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 3,
+    "n": 2,
+    "pieces": 90,
+    "spheres": 47,
+    "touching_pairs": 135,
+    "contact_histogram": {
+     "4": 5,
+     "5": 2,
+     "6": 40
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 4,
+    "n": 3,
+    "pieces": 160,
+    "spheres": 82,
+    "touching_pairs": 240,
+    "contact_histogram": {
+     "4": 5,
+     "5": 2,
+     "6": 75
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 5,
+    "n": 4,
+    "pieces": 250,
+    "spheres": 127,
+    "touching_pairs": 375,
+    "contact_histogram": {
+     "4": 5,
+     "5": 2,
+     "6": 120
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 6,
+    "n": 5,
+    "pieces": 360,
+    "spheres": 182,
+    "touching_pairs": 540,
+    "contact_histogram": {
+     "4": 5,
+     "5": 2,
+     "6": 175
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 7,
+    "n": 6,
+    "pieces": 490,
+    "spheres": 247,
+    "touching_pairs": 735,
+    "contact_histogram": {
+     "4": 5,
+     "5": 2,
+     "6": 240
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 8,
+    "n": 7,
+    "pieces": 640,
+    "spheres": 322,
+    "touching_pairs": 960,
+    "contact_histogram": {
+     "4": 5,
+     "5": 2,
+     "6": 315
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   }
+  ],
+  "spheres": [
+   7,
+   22,
+   47,
+   82,
+   127,
+   182,
+   247,
+   322
+  ],
+  "touching_pairs": [
+   15,
+   60,
+   135,
+   240,
+   375,
+   540,
+   735,
+   960
+  ],
+  "close_packing_on_every_skin_tested": true,
+  "edges_with_dihedral_arccos_1_3": 0,
+  "edge_pairs_at_60_not_in_a_face": 0,
+  "disjoint_face_distance": 0.7246170400674469,
+  "edge_over_least_centre_to_corner": 1.902113032590307,
+  "spheres_formula": "5 k^2 + 2",
+  "spheres_40": [
+   7,
+   22,
+   47,
+   82,
+   127,
+   182,
+   247,
+   322,
+   407,
+   502,
+   607,
+   722,
+   847,
+   982,
+   1127,
+   1282,
+   1447,
+   1622,
+   1807,
+   2002,
+   2207,
+   2422,
+   2647,
+   2882,
+   3127,
+   3382,
+   3647,
+   3922,
+   4207,
+   4502,
+   4807,
+   5122,
+   5447,
+   5782,
+   6127,
+   6482,
+   6847,
+   7222,
+   7607,
+   8002
+  ],
+  "centre_plus_skins_1_to_k": [
+   8,
+   30,
+   77,
+   159,
+   286,
+   468,
+   715,
+   1037,
+   1444,
+   1946,
+   2553,
+   3275,
+   4122,
+   5104,
+   6231,
+   7513,
+   8960,
+   10582,
+   12389,
+   14391,
+   16598,
+   19020,
+   21667,
+   24549,
+   27676,
+   31058,
+   34705,
+   38627,
+   42834,
+   47336,
+   52143,
+   57265,
+   62712,
+   68494,
+   74621,
+   81103,
+   87950,
+   95172,
+   102779,
+   110781
+  ]
+ },
+ "snub disphenoid (J84)": {
+  "V": 8,
+  "E": 18,
+  "F": 12,
+  "cones": 12,
+  "lattice": "triangular (cone faces equilateral)",
+  "corner_types": [
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 4,
+    "defect": 120,
+    "tri": true,
+    "sq": false
+   },
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 4,
+    "defect": 60,
+    "tri": true,
+    "sq": false
+   }
+  ],
+  "all_face_angles_60_120": true,
+  "skins": [
+   {
+    "k": 1,
+    "n": 0,
+    "pieces": 12,
+    "spheres": 8,
+    "touching_pairs": 18,
+    "contact_histogram": {
+     "4": 4,
+     "5": 4
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": null,
+    "overlaps": 0
+   },
+   {
+    "k": 2,
+    "n": 1,
+    "pieces": 48,
+    "spheres": 26,
+    "touching_pairs": 72,
+    "contact_histogram": {
+     "4": 4,
+     "5": 4,
+     "6": 18
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 3,
+    "n": 2,
+    "pieces": 108,
+    "spheres": 56,
+    "touching_pairs": 162,
+    "contact_histogram": {
+     "4": 4,
+     "5": 4,
+     "6": 48
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 4,
+    "n": 3,
+    "pieces": 192,
+    "spheres": 98,
+    "touching_pairs": 288,
+    "contact_histogram": {
+     "4": 4,
+     "5": 4,
+     "6": 90
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 5,
+    "n": 4,
+    "pieces": 300,
+    "spheres": 152,
+    "touching_pairs": 450,
+    "contact_histogram": {
+     "4": 4,
+     "5": 4,
+     "6": 144
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 6,
+    "n": 5,
+    "pieces": 432,
+    "spheres": 218,
+    "touching_pairs": 648,
+    "contact_histogram": {
+     "4": 4,
+     "5": 4,
+     "6": 210
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 7,
+    "n": 6,
+    "pieces": 588,
+    "spheres": 296,
+    "touching_pairs": 882,
+    "contact_histogram": {
+     "4": 4,
+     "5": 4,
+     "6": 288
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 8,
+    "n": 7,
+    "pieces": 768,
+    "spheres": 386,
+    "touching_pairs": 1152,
+    "contact_histogram": {
+     "4": 4,
+     "5": 4,
+     "6": 378
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   }
+  ],
+  "spheres": [
+   8,
+   26,
+   56,
+   98,
+   152,
+   218,
+   296,
+   386
+  ],
+  "touching_pairs": [
+   18,
+   72,
+   162,
+   288,
+   450,
+   648,
+   882,
+   1152
+  ],
+  "close_packing_on_every_skin_tested": true,
+  "edges_with_dihedral_arccos_1_3": 0,
+  "edge_pairs_at_60_not_in_a_face": 0,
+  "disjoint_face_distance": 0.7901495589312267,
+  "edge_over_least_centre_to_corner": 1.4780477335503188,
+  "spheres_formula": "6 k^2 + 2",
+  "spheres_40": [
+   8,
+   26,
+   56,
+   98,
+   152,
+   218,
+   296,
+   386,
+   488,
+   602,
+   728,
+   866,
+   1016,
+   1178,
+   1352,
+   1538,
+   1736,
+   1946,
+   2168,
+   2402,
+   2648,
+   2906,
+   3176,
+   3458,
+   3752,
+   4058,
+   4376,
+   4706,
+   5048,
+   5402,
+   5768,
+   6146,
+   6536,
+   6938,
+   7352,
+   7778,
+   8216,
+   8666,
+   9128,
+   9602
+  ],
+  "centre_plus_skins_1_to_k": [
+   9,
+   35,
+   91,
+   189,
+   341,
+   559,
+   855,
+   1241,
+   1729,
+   2331,
+   3059,
+   3925,
+   4941,
+   6119,
+   7471,
+   9009,
+   10745,
+   12691,
+   14859,
+   17261,
+   19909,
+   22815,
+   25991,
+   29449,
+   33201,
+   37259,
+   41635,
+   46341,
+   51389,
+   56791,
+   62559,
+   68705,
+   75241,
+   82179,
+   89531,
+   97309,
+   105525,
+   114191,
+   123319,
+   132921
+  ]
+ },
+ "triaugmented triangular prism (J51)": {
+  "V": 9,
+  "E": 21,
+  "F": 14,
+  "cones": 14,
+  "lattice": "triangular (cone faces equilateral)",
+  "corner_types": [
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 3,
+    "defect": 120,
+    "tri": true,
+    "sq": false
+   },
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 6,
+    "defect": 60,
+    "tri": true,
+    "sq": false
+   }
+  ],
+  "all_face_angles_60_120": true,
+  "skins": [
+   {
+    "k": 1,
+    "n": 0,
+    "pieces": 14,
+    "spheres": 9,
+    "touching_pairs": 21,
+    "contact_histogram": {
+     "4": 3,
+     "5": 6
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": null,
+    "overlaps": 0
+   },
+   {
+    "k": 2,
+    "n": 1,
+    "pieces": 56,
+    "spheres": 30,
+    "touching_pairs": 84,
+    "contact_histogram": {
+     "4": 3,
+     "5": 6,
+     "6": 21
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 3,
+    "n": 2,
+    "pieces": 126,
+    "spheres": 65,
+    "touching_pairs": 189,
+    "contact_histogram": {
+     "4": 3,
+     "5": 6,
+     "6": 56
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 4,
+    "n": 3,
+    "pieces": 224,
+    "spheres": 114,
+    "touching_pairs": 336,
+    "contact_histogram": {
+     "4": 3,
+     "5": 6,
+     "6": 105
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 5,
+    "n": 4,
+    "pieces": 350,
+    "spheres": 177,
+    "touching_pairs": 525,
+    "contact_histogram": {
+     "4": 3,
+     "5": 6,
+     "6": 168
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 6,
+    "n": 5,
+    "pieces": 504,
+    "spheres": 254,
+    "touching_pairs": 756,
+    "contact_histogram": {
+     "4": 3,
+     "5": 6,
+     "6": 245
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 7,
+    "n": 6,
+    "pieces": 686,
+    "spheres": 345,
+    "touching_pairs": 1029,
+    "contact_histogram": {
+     "4": 3,
+     "5": 6,
+     "6": 336
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 8,
+    "n": 7,
+    "pieces": 896,
+    "spheres": 450,
+    "touching_pairs": 1344,
+    "contact_histogram": {
+     "4": 3,
+     "5": 6,
+     "6": 441
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   }
+  ],
+  "spheres": [
+   9,
+   30,
+   65,
+   114,
+   177,
+   254,
+   345,
+   450
+  ],
+  "touching_pairs": [
+   21,
+   84,
+   189,
+   336,
+   525,
+   756,
+   1029,
+   1344
+  ],
+  "close_packing_on_every_skin_tested": true,
+  "edges_with_dihedral_arccos_1_3": 0,
+  "edge_pairs_at_60_not_in_a_face": 0,
+  "disjoint_face_distance": 0.816496580927726,
+  "edge_over_least_centre_to_corner": 1.3093073414159542,
+  "spheres_formula": "7 k^2 + 2",
+  "spheres_40": [
+   9,
+   30,
+   65,
+   114,
+   177,
+   254,
+   345,
+   450,
+   569,
+   702,
+   849,
+   1010,
+   1185,
+   1374,
+   1577,
+   1794,
+   2025,
+   2270,
+   2529,
+   2802,
+   3089,
+   3390,
+   3705,
+   4034,
+   4377,
+   4734,
+   5105,
+   5490,
+   5889,
+   6302,
+   6729,
+   7170,
+   7625,
+   8094,
+   8577,
+   9074,
+   9585,
+   10110,
+   10649,
+   11202
+  ],
+  "centre_plus_skins_1_to_k": [
+   10,
+   40,
+   105,
+   219,
+   396,
+   650,
+   995,
+   1445,
+   2014,
+   2716,
+   3565,
+   4575,
+   5760,
+   7134,
+   8711,
+   10505,
+   12530,
+   14800,
+   17329,
+   20131,
+   23220,
+   26610,
+   30315,
+   34349,
+   38726,
+   43460,
+   48565,
+   54055,
+   59944,
+   66246,
+   72975,
+   80145,
+   87770,
+   95864,
+   104441,
+   113515,
+   123100,
+   133210,
+   143859,
+   155061
+  ]
+ },
+ "gyroelongated square bipyramid (J17)": {
+  "V": 10,
+  "E": 24,
+  "F": 16,
+  "cones": 16,
+  "lattice": "triangular (cone faces equilateral)",
+  "corner_types": [
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 2,
+    "defect": 120,
+    "tri": true,
+    "sq": false
+   },
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 8,
+    "defect": 60,
+    "tri": true,
+    "sq": false
+   }
+  ],
+  "all_face_angles_60_120": true,
+  "skins": [
+   {
+    "k": 1,
+    "n": 0,
+    "pieces": 16,
+    "spheres": 10,
+    "touching_pairs": 24,
+    "contact_histogram": {
+     "4": 2,
+     "5": 8
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": null,
+    "overlaps": 0
+   },
+   {
+    "k": 2,
+    "n": 1,
+    "pieces": 64,
+    "spheres": 34,
+    "touching_pairs": 96,
+    "contact_histogram": {
+     "4": 2,
+     "5": 8,
+     "6": 24
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 3,
+    "n": 2,
+    "pieces": 144,
+    "spheres": 74,
+    "touching_pairs": 216,
+    "contact_histogram": {
+     "4": 2,
+     "5": 8,
+     "6": 64
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 4,
+    "n": 3,
+    "pieces": 256,
+    "spheres": 130,
+    "touching_pairs": 384,
+    "contact_histogram": {
+     "4": 2,
+     "5": 8,
+     "6": 120
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 5,
+    "n": 4,
+    "pieces": 400,
+    "spheres": 202,
+    "touching_pairs": 600,
+    "contact_histogram": {
+     "4": 2,
+     "5": 8,
+     "6": 192
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 6,
+    "n": 5,
+    "pieces": 576,
+    "spheres": 290,
+    "touching_pairs": 864,
+    "contact_histogram": {
+     "4": 2,
+     "5": 8,
+     "6": 280
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 7,
+    "n": 6,
+    "pieces": 784,
+    "spheres": 394,
+    "touching_pairs": 1176,
+    "contact_histogram": {
+     "4": 2,
+     "5": 8,
+     "6": 384
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 8,
+    "n": 7,
+    "pieces": 1024,
+    "spheres": 514,
+    "touching_pairs": 1536,
+    "contact_histogram": {
+     "4": 2,
+     "5": 8,
+     "6": 504
+    },
+    "contacts_at_corners": [
+     4,
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   }
+  ],
+  "spheres": [
+   10,
+   34,
+   74,
+   130,
+   202,
+   290,
+   394,
+   514
+  ],
+  "touching_pairs": [
+   24,
+   96,
+   216,
+   384,
+   600,
+   864,
+   1176,
+   1536
+  ],
+  "close_packing_on_every_skin_tested": true,
+  "edges_with_dihedral_arccos_1_3": 0,
+  "edge_pairs_at_60_not_in_a_face": 0,
+  "disjoint_face_distance": 0.816496580927726,
+  "edge_over_least_centre_to_corner": 1.2155625241313246,
+  "spheres_formula": "8 k^2 + 2",
+  "spheres_40": [
+   10,
+   34,
+   74,
+   130,
+   202,
+   290,
+   394,
+   514,
+   650,
+   802,
+   970,
+   1154,
+   1354,
+   1570,
+   1802,
+   2050,
+   2314,
+   2594,
+   2890,
+   3202,
+   3530,
+   3874,
+   4234,
+   4610,
+   5002,
+   5410,
+   5834,
+   6274,
+   6730,
+   7202,
+   7690,
+   8194,
+   8714,
+   9250,
+   9802,
+   10370,
+   10954,
+   11554,
+   12170,
+   12802
+  ],
+  "centre_plus_skins_1_to_k": [
+   11,
+   45,
+   119,
+   249,
+   451,
+   741,
+   1135,
+   1649,
+   2299,
+   3101,
+   4071,
+   5225,
+   6579,
+   8149,
+   9951,
+   12001,
+   14315,
+   16909,
+   19799,
+   23001,
+   26531,
+   30405,
+   34639,
+   39249,
+   44251,
+   49661,
+   55495,
+   61769,
+   68499,
+   75701,
+   83391,
+   91585,
+   100299,
+   109549,
+   119351,
+   129721,
+   140675,
+   152229,
+   164399,
+   177201
+  ]
+ },
+ "icosahedron": {
+  "V": 12,
+  "E": 30,
+  "F": 20,
+  "cones": 20,
+  "lattice": "triangular (cone faces equilateral)",
+  "corner_types": [
+   {
+    "angles": [
+     60,
+     60,
+     60,
+     60,
+     60
+    ],
+    "count": 12,
+    "defect": 60,
+    "tri": true,
+    "sq": false
+   }
+  ],
+  "all_face_angles_60_120": true,
+  "skins": [
+   {
+    "k": 1,
+    "n": 0,
+    "pieces": 20,
+    "spheres": 12,
+    "touching_pairs": 30,
+    "contact_histogram": {
+     "5": 12
+    },
+    "contacts_at_corners": [
+     5
+    ],
+    "least_contacts_elsewhere": null,
+    "overlaps": 0
+   },
+   {
+    "k": 2,
+    "n": 1,
+    "pieces": 80,
+    "spheres": 42,
+    "touching_pairs": 120,
+    "contact_histogram": {
+     "5": 12,
+     "6": 30
+    },
+    "contacts_at_corners": [
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 3,
+    "n": 2,
+    "pieces": 180,
+    "spheres": 92,
+    "touching_pairs": 270,
+    "contact_histogram": {
+     "5": 12,
+     "6": 80
+    },
+    "contacts_at_corners": [
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 4,
+    "n": 3,
+    "pieces": 320,
+    "spheres": 162,
+    "touching_pairs": 480,
+    "contact_histogram": {
+     "5": 12,
+     "6": 150
+    },
+    "contacts_at_corners": [
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 5,
+    "n": 4,
+    "pieces": 500,
+    "spheres": 252,
+    "touching_pairs": 750,
+    "contact_histogram": {
+     "5": 12,
+     "6": 240
+    },
+    "contacts_at_corners": [
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 6,
+    "n": 5,
+    "pieces": 720,
+    "spheres": 362,
+    "touching_pairs": 1080,
+    "contact_histogram": {
+     "5": 12,
+     "6": 350
+    },
+    "contacts_at_corners": [
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 7,
+    "n": 6,
+    "pieces": 980,
+    "spheres": 492,
+    "touching_pairs": 1470,
+    "contact_histogram": {
+     "5": 12,
+     "6": 480
+    },
+    "contacts_at_corners": [
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   },
+   {
+    "k": 8,
+    "n": 7,
+    "pieces": 1280,
+    "spheres": 642,
+    "touching_pairs": 1920,
+    "contact_histogram": {
+     "5": 12,
+     "6": 630
+    },
+    "contacts_at_corners": [
+     5
+    ],
+    "least_contacts_elsewhere": 6,
+    "overlaps": 0
+   }
+  ],
+  "spheres": [
+   12,
+   42,
+   92,
+   162,
+   252,
+   362,
+   492,
+   642
+  ],
+  "touching_pairs": [
+   30,
+   120,
+   270,
+   480,
+   750,
+   1080,
+   1470,
+   1920
+  ],
+  "close_packing_on_every_skin_tested": true,
+  "edges_with_dihedral_arccos_1_3": 0,
+  "edge_pairs_at_60_not_in_a_face": 0,
+  "disjoint_face_distance": 0.8506508083520398,
+  "edge_over_least_centre_to_corner": 1.0514622242382672,
+  "spheres_formula": "10 k^2 + 2",
+  "spheres_40": [
+   12,
+   42,
+   92,
+   162,
+   252,
+   362,
+   492,
+   642,
+   812,
+   1002,
+   1212,
+   1442,
+   1692,
+   1962,
+   2252,
+   2562,
+   2892,
+   3242,
+   3612,
+   4002,
+   4412,
+   4842,
+   5292,
+   5762,
+   6252,
+   6762,
+   7292,
+   7842,
+   8412,
+   9002,
+   9612,
+   10242,
+   10892,
+   11562,
+   12252,
+   12962,
+   13692,
+   14442,
+   15212,
+   16002
+  ],
+  "centre_plus_skins_1_to_k": [
+   13,
+   55,
+   147,
+   309,
+   561,
+   923,
+   1415,
+   2057,
+   2869,
+   3871,
+   5083,
+   6525,
+   8217,
+   10179,
+   12431,
+   14993,
+   17885,
+   21127,
+   24739,
+   28741,
+   33153,
+   37995,
+   43287,
+   49049,
+   55301,
+   62063,
+   69355,
+   77197,
+   85609,
+   94611,
+   104223,
+   114465,
+   125357,
+   136919,
+   149171,
+   162133,
+   175825,
+   190267,
+   205479,
+   221481
+  ]
+ },
+ "cube": {
+  "V": 8,
+  "E": 12,
+  "F": 6,
+  "cones": 24,
+  "lattice": "square (cone faces right-angled, two equal sides)",
+  "corner_types": [
+   {
+    "angles": [
+     90,
+     90,
+     90
+    ],
+    "count": 8,
+    "defect": 90,
+    "tri": false,
+    "sq": true
+   }
+  ],
+  "all_face_angles_60_120": false,
+  "skins": [
+   {
+    "k": 1,
+    "n": 0,
+    "pieces": 24,
+    "spheres": 14,
+    "touching_pairs": 36,
+    "contact_histogram": {
+     "3": 8,
+     "8": 6
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 8,
+    "overlaps": 0
+   },
+   {
+    "k": 2,
+    "n": 1,
+    "pieces": 96,
+    "spheres": 50,
+    "touching_pairs": 120,
+    "contact_histogram": {
+     "3": 8,
+     "4": 18,
+     "6": 24
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   },
+   {
+    "k": 3,
+    "n": 2,
+    "pieces": 216,
+    "spheres": 110,
+    "touching_pairs": 252,
+    "contact_histogram": {
+     "3": 8,
+     "4": 54,
+     "5": 24,
+     "6": 24
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   },
+   {
+    "k": 4,
+    "n": 3,
+    "pieces": 384,
+    "spheres": 194,
+    "touching_pairs": 432,
+    "contact_histogram": {
+     "3": 8,
+     "4": 114,
+     "5": 48,
+     "6": 24
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   },
+   {
+    "k": 5,
+    "n": 4,
+    "pieces": 600,
+    "spheres": 302,
+    "touching_pairs": 660,
+    "contact_histogram": {
+     "3": 8,
+     "4": 198,
+     "5": 72,
+     "6": 24
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   },
+   {
+    "k": 6,
+    "n": 5,
+    "pieces": 864,
+    "spheres": 434,
+    "touching_pairs": 936,
+    "contact_histogram": {
+     "3": 8,
+     "4": 306,
+     "5": 96,
+     "6": 24
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   },
+   {
+    "k": 7,
+    "n": 6,
+    "pieces": 1176,
+    "spheres": 590,
+    "touching_pairs": 1260,
+    "contact_histogram": {
+     "3": 8,
+     "4": 438,
+     "5": 120,
+     "6": 24
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   },
+   {
+    "k": 8,
+    "n": 7,
+    "pieces": 1536,
+    "spheres": 770,
+    "touching_pairs": 1632,
+    "contact_histogram": {
+     "3": 8,
+     "4": 594,
+     "5": 144,
+     "6": 24
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   }
+  ],
+  "spheres": [
+   14,
+   50,
+   110,
+   194,
+   302,
+   434,
+   590,
+   770
+  ],
+  "touching_pairs": [
+   36,
+   120,
+   252,
+   432,
+   660,
+   936,
+   1260,
+   1632
+  ],
+  "close_packing_on_every_skin_tested": false,
+  "spheres_formula": "12 k^2 + 2",
+  "spheres_40": [
+   14,
+   50,
+   110,
+   194,
+   302,
+   434,
+   590,
+   770,
+   974,
+   1202,
+   1454,
+   1730,
+   2030,
+   2354,
+   2702,
+   3074,
+   3470,
+   3890,
+   4334,
+   4802,
+   5294,
+   5810,
+   6350,
+   6914,
+   7502,
+   8114,
+   8750,
+   9410,
+   10094,
+   10802,
+   11534,
+   12290,
+   13070,
+   13874,
+   14702,
+   15554,
+   16430,
+   17330,
+   18254,
+   19202
+  ],
+  "centre_plus_skins_1_to_k": [
+   15,
+   65,
+   175,
+   369,
+   671,
+   1105,
+   1695,
+   2465,
+   3439,
+   4641,
+   6095,
+   7825,
+   9855,
+   12209,
+   14911,
+   17985,
+   21455,
+   25345,
+   29679,
+   34481,
+   39775,
+   45585,
+   51935,
+   58849,
+   66351,
+   74465,
+   83215,
+   92625,
+   102719,
+   113521,
+   125055,
+   137345,
+   150415,
+   164289,
+   178991,
+   194545,
+   210975,
+   228305,
+   246559,
+   265761
+  ]
+ },
+ "dodecahedron": {
+  "V": 20,
+  "E": 30,
+  "F": 12,
+  "cones": 60,
+  "lattice": "neither triangular nor square: cone face with sides^2 1.105573, 1.527864, 1.105573, apex angle 72.0000 deg",
+  "corner_types": [
+   {
+    "angles": [
+     108,
+     108,
+     108
+    ],
+    "count": 20,
+    "defect": 36,
+    "tri": false,
+    "sq": false
+   }
+  ],
+  "all_face_angles_60_120": false,
+  "skins": [
+   {
+    "k": 1,
+    "n": 0,
+    "pieces": 60,
+    "spheres": 32,
+    "touching_pairs": 60,
+    "contact_histogram": {
+     "3": 20,
+     "5": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 5,
+    "overlaps": 0
+   },
+   {
+    "k": 2,
+    "n": 1,
+    "pieces": 240,
+    "spheres": 122,
+    "touching_pairs": 240,
+    "contact_histogram": {
+     "3": 20,
+     "4": 90,
+     "5": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   },
+   {
+    "k": 3,
+    "n": 2,
+    "pieces": 540,
+    "spheres": 272,
+    "touching_pairs": 540,
+    "contact_histogram": {
+     "3": 20,
+     "4": 240,
+     "5": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   },
+   {
+    "k": 4,
+    "n": 3,
+    "pieces": 960,
+    "spheres": 482,
+    "touching_pairs": 960,
+    "contact_histogram": {
+     "3": 20,
+     "4": 450,
+     "5": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   },
+   {
+    "k": 5,
+    "n": 4,
+    "pieces": 1500,
+    "spheres": 752,
+    "touching_pairs": 1500,
+    "contact_histogram": {
+     "3": 20,
+     "4": 720,
+     "5": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   },
+   {
+    "k": 6,
+    "n": 5,
+    "pieces": 2160,
+    "spheres": 1082,
+    "touching_pairs": 2160,
+    "contact_histogram": {
+     "3": 20,
+     "4": 1050,
+     "5": 12
+    },
+    "contacts_at_corners": [
+     3
+    ],
+    "least_contacts_elsewhere": 4,
+    "overlaps": 0
+   }
+  ],
+  "spheres": [
+   32,
+   122,
+   272,
+   482,
+   752,
+   1082
+  ],
+  "touching_pairs": [
+   60,
+   240,
+   540,
+   960,
+   1500,
+   2160
+  ],
+  "close_packing_on_every_skin_tested": false,
+  "spheres_formula": "30 k^2 + 2",
+  "spheres_40": [
+   32,
+   122,
+   272,
+   482,
+   752,
+   1082,
+   1472,
+   1922,
+   2432,
+   3002,
+   3632,
+   4322,
+   5072,
+   5882,
+   6752,
+   7682,
+   8672,
+   9722,
+   10832,
+   12002,
+   13232,
+   14522,
+   15872,
+   17282,
+   18752,
+   20282,
+   21872,
+   23522,
+   25232,
+   27002,
+   28832,
+   30722,
+   32672,
+   34682,
+   36752,
+   38882,
+   41072,
+   43322,
+   45632,
+   48002
+  ],
+  "centre_plus_skins_1_to_k": [
+   33,
+   155,
+   427,
+   909,
+   1661,
+   2743,
+   4215,
+   6137,
+   8569,
+   11571,
+   15203,
+   19525,
+   24597,
+   30479,
+   37231,
+   44913,
+   53585,
+   63307,
+   74139,
+   86141,
+   99373,
+   113895,
+   129767,
+   147049,
+   165801,
+   186083,
+   207955,
+   231477,
+   256709,
+   283711,
+   312543,
+   343265,
+   375937,
+   410619,
+   447371,
+   486253,
+   527325,
+   570647,
+   616279,
+   664281
+  ]
+ },
+ "truncated tetrahedron (control)": {
+  "spheres": [
+   16,
+   58,
+   128,
+   226,
+   352
+  ],
+  "touching_pairs": [
+   48,
+   180,
+   396,
+   696,
+   1080
+  ],
+  "skins": [
+   {
+    "k": 1,
+    "spheres": 16,
+    "contact_histogram": {
+     "5": 12,
+     "9": 4
+    }
+   },
+   {
+    "k": 2,
+    "spheres": 58,
+    "contact_histogram": {
+     "5": 12,
+     "6": 22,
+     "7": 24
+    }
+   },
+   {
+    "k": 3,
+    "spheres": 128,
+    "contact_histogram": {
+     "5": 12,
+     "6": 80,
+     "7": 36
+    }
+   },
+   {
+    "k": 4,
+    "spheres": 226,
+    "contact_histogram": {
+     "5": 12,
+     "6": 166,
+     "7": 48
+    }
+   },
+   {
+    "k": 5,
+    "spheres": 352,
+    "contact_histogram": {
+     "5": 12,
+     "6": 280,
+     "7": 60
+    }
+   }
+  ]
+ },
+ "_magic": {
+  "tetrahedron": {
+   "face-centred cubic tetrahedron (1, 4, 10, 20, ...)": {
+    "skin_counts": [
+     20
+    ],
+    "running_totals": [
+     35
+    ]
+   },
+   "Marks decahedra with p >= 2 (75, 101, 146, 192, ...)": {
+    "skin_counts": [
+     100,
+     514
+    ],
+    "running_totals": []
+   }
+  },
+  "triangular bipyramid (J12)": {
+   "face-centred cubic tetrahedron (1, 4, 10, 20, ...)": {
+    "skin_counts": [],
+    "running_totals": [
+     20,
+     286
+    ]
+   },
+   "Marks decahedra with p >= 2 (75, 101, 146, 192, ...)": {
+    "skin_counts": [
+     29,
+     434
+    ],
+    "running_totals": [
+     49,
+     176
+    ]
+   },
+   "Ino decahedra with n != m, p = 1": {
+    "skin_counts": [
+     302
+    ],
+    "running_totals": [
+     49
+    ]
+   }
+  },
+  "octahedron": {
+   "face-centred cubic octahedron (1, 6, 19, 44, ...)": {
+    "skin_counts": [
+     146
+    ],
+    "running_totals": [
+     231
+    ]
+   },
+   "truncated octahedron clusters (38, 201, 586, ...)": {
+    "skin_counts": [
+     38
+    ],
+    "running_totals": []
+   },
+   "Marks decahedra with p >= 2 (75, 101, 146, 192, ...)": {
+    "skin_counts": [
+     18,
+     146
+    ],
+    "running_totals": [
+     231,
+     1561
+    ]
+   },
+   "Ino decahedra with n != m, p = 1": {
+    "skin_counts": [
+     258
+    ],
+    "running_totals": [
+     25
+    ]
+   }
+  },
+  "pentagonal bipyramid (J13)": {
+   "face-centred cubic tetrahedron (1, 4, 10, 20, ...)": {
+    "skin_counts": [],
+    "running_totals": [
+     286
+    ]
+   },
+   "Marks decahedra with p >= 2 (75, 101, 146, 192, ...)": {
+    "skin_counts": [
+     127,
+     247,
+     1127
+    ],
+    "running_totals": [
+     468
+    ]
+   }
+  },
+  "snub disphenoid (J84)": {
+   "face-centred cubic tetrahedron (1, 4, 10, 20, ...)": {
+    "skin_counts": [
+     56
+    ],
+    "running_totals": [
+     35
+    ]
+   },
+   "Marks decahedra with p >= 2 (75, 101, 146, 192, ...)": {
+    "skin_counts": [
+     602,
+     1016
+    ],
+    "running_totals": [
+     559
+    ]
+   },
+   "Ino decahedra with n != m, p = 1": {
+    "skin_counts": [],
+    "running_totals": [
+     1241
+    ]
+   }
+  },
+  "triaugmented triangular prism (J51)": {
+   "pentagonal-bipyramid decahedron (1, 7, 23, 54, ...)": {
+    "skin_counts": [],
+    "running_totals": [
+     105
+    ]
+   },
+   "Marks decahedra with p >= 2 (75, 101, 146, 192, ...)": {
+    "skin_counts": [
+     1794,
+     2529,
+     2802,
+     3390,
+     4034,
+     5490
+    ],
+    "running_totals": [
+     40,
+     2014
+    ]
+   },
+   "Ino decahedra with n != m, p = 1": {
+    "skin_counts": [
+     569
+    ],
+    "running_totals": []
+   }
+  },
+  "gyroelongated square bipyramid (J17)": {
+   "Marks decahedra with p >= 2 (75, 101, 146, 192, ...)": {
+    "skin_counts": [
+     514
+    ],
+    "running_totals": []
+   },
+   "Ino decahedra with n != m, p = 1": {
+    "skin_counts": [],
+    "running_totals": [
+     119,
+     1135
+    ]
+   }
+  },
+  "icosahedron": {
+   "Mackay icosahedron / cuboctahedron / Ino decahedron with m = n (1, 13, 55, 147, ...)": {
+    "skin_counts": [],
+    "running_totals": [
+     55,
+     147,
+     309,
+     561,
+     923,
+     1415,
+     2057,
+     2869,
+     3871,
+     5083,
+     6525,
+     8217,
+     10179,
+     12431,
+     14993,
+     17885,
+     21127,
+     24739,
+     28741,
+     33153,
+     37995,
+     43287,
+     49049,
+     55301,
+     62063,
+     69355,
+     77197,
+     85609,
+     94611
+    ]
+   },
+   "pentagonal-bipyramid decahedron (1, 7, 23, 54, ...)": {
+    "skin_counts": [
+     1442
+    ],
+    "running_totals": []
+   },
+   "Marks decahedra with p >= 2 (75, 101, 146, 192, ...)": {
+    "skin_counts": [
+     492,
+     2252
+    ],
+    "running_totals": [
+     309,
+     1415
+    ]
+   },
+   "Ino decahedra with n != m, p = 1": {
+    "skin_counts": [],
+    "running_totals": [
+     55
+    ]
+   }
+  },
+  "cube": {
+   "Marks decahedra with p >= 2 (75, 101, 146, 192, ...)": {
+    "skin_counts": [
+     434
+    ],
+    "running_totals": []
+   },
+   "Ino decahedra with n != m, p = 1": {
+    "skin_counts": [
+     302
+    ],
+    "running_totals": [
+     1695
+    ]
+   }
+  },
+  "dodecahedron": {}
+ }
+}

@@ -1,0 +1,46 @@
+
+=== (a) the twenty circles ===
+ok    inscribed circle of an icosahedron face seen from the centre: tan^2 = (inradius of the face)^2 / (centre to face)^2 = 1/phi^4, the Cleo circle (20.9052 deg); the same for every Mackay shell (similar figures) : 20.9052 deg
+ok    the circle touches the three sides at their midpoints (centre-to-midpoint distance^2 = inradius^2), so neighbouring circles touch there: 30 touching points, 12 gaps at the corners
+
+=== (b) lattice lines of the skins as great circles ===
+ok    skin n=0 (Mackay shell 1, 12 sites): 15 great circles carry lattice lines; 0 of them are lattice lines all the way round; edge midpoints are sites: False; face centres are sites: False : (faces crossed, faces where the circle is a lattice line): number of circles = {(8, 4): 15}
+ok    skin n=1 (Mackay shell 2, 42 sites): 21 great circles carry lattice lines; 6 of them are lattice lines all the way round (each through 10 edge midpoints: the 6 decagon circles of the icosidodecahedron); edge midpoints are sites: True; face centres are sites: False : (faces crossed, faces where the circle is a lattice line): number of circles = {(8, 4): 15, (10, 10): 6}
+ok    skin n=2 (Mackay shell 3, 92 sites): 75 great circles carry lattice lines; 0 of them are lattice lines all the way round; edge midpoints are sites: False; face centres are sites: True : (faces crossed, faces where the circle is a lattice line): number of circles = {(8, 4): 15, (10, 2): 60}
+ok    skin n=3 (Mackay shell 4, 162 sites): 81 great circles carry lattice lines; 6 of them are lattice lines all the way round (each through 10 edge midpoints: the 6 decagon circles of the icosidodecahedron); edge midpoints are sites: True; face centres are sites: False : (faces crossed, faces where the circle is a lattice line): number of circles = {(8, 4): 15, (10, 2): 60, (10, 10): 6}
+ok    skin n=4 (Mackay shell 5, 252 sites): 135 great circles carry lattice lines; 0 of them are lattice lines all the way round; edge midpoints are sites: False; face centres are sites: False : (faces crossed, faces where the circle is a lattice line): number of circles = {(8, 4): 15, (10, 2): 120}
+ok    skin n=5 (Mackay shell 6, 362 sites): 141 great circles carry lattice lines; 6 of them are lattice lines all the way round (each through 10 edge midpoints: the 6 decagon circles of the icosidodecahedron); edge midpoints are sites: True; face centres are sites: True : (faces crossed, faces where the circle is a lattice line): number of circles = {(8, 4): 15, (10, 2): 120, (10, 10): 6}
+ok    skin n=6 (Mackay shell 7, 492 sites): 195 great circles carry lattice lines; 0 of them are lattice lines all the way round; edge midpoints are sites: False; face centres are sites: False : (faces crossed, faces where the circle is a lattice line): number of circles = {(8, 4): 15, (10, 2): 180}
+ok    skin n=7 (Mackay shell 8, 642 sites): 201 great circles carry lattice lines; 6 of them are lattice lines all the way round (each through 10 edge midpoints: the 6 decagon circles of the icosidodecahedron); edge midpoints are sites: True; face centres are sites: False : (faces crossed, faces where the circle is a lattice line): number of circles = {(8, 4): 15, (10, 2): 180, (10, 10): 6}
+
+=== (c) the 81-triangle sphere and the hexagram network of 9 Nov ===
+ok    Mackay shell 2 = the 81-triangle sphere of 8 Nov seen flat: 80 triangles (20 central, 60 corner), 42 corners, 120 edges; with the centre, 81; skin n = 1 of the build has 80 pieces, one on each triangle
+ok    its 30 sites that are not icosahedron corners are the edge midpoints = the corners of the icosidodecahedron; the 20 central triangles are the icosidodecahedron triangles of the hexagram network of 9 Nov
+ok    the 20-yantra layout itself is skin n = 0: 20 pieces, one on each of the 20 faces (Mackay shell 1, 12 sites); skin n carries 20 (n+1)^2 triangles: 20, 80, 180, 320
+
+=== (e) diamonds (two neighbouring faces) ===
+ok    30 diamonds (one per edge); the 20 faces can be paired into 10 diamonds in 36 ways (perfect matchings of the dodecahedron graph); unfolded flat, a diamond is a 60-120 rhombus of one triangular lattice ((k+1)^2 sites at frequency k)
+
+=== (d) lines of the stored yantras against the lattice lines (NUMERICAL: 40-digit decimals, not exact) ===
+      triangle 1: base at fraction 0.609776 of the altitude (nearest whole multiple for k <= 12: off by 0.0489 at k = 5); leg angle 59.3265 deg
+      triangle 2: base at fraction 0.500843 of the altitude (nearest whole multiple for k <= 12: off by 0.0017 at k = 2); leg angle 66.1558 deg
+      triangle 3: base at fraction 0.432266 of the altitude (nearest whole multiple for k <= 12: off by 0.0259 at k = 7); leg angle 53.6327 deg
+      triangle 4: base at fraction 0.393893 of the altitude (nearest whole multiple for k <= 12: off by 0.0305 at k = 5); leg angle 67.3890 deg
+      triangle 5: base at fraction 0.352502 of the altitude (nearest whole multiple for k <= 12: off by 0.0575 at k = 3); leg angle 55.9057 deg
+      triangle 6: base at fraction 0.295759 of the altitude (nearest whole multiple for k <= 12: off by 0.0424 at k = 10); leg angle 61.4433 deg
+      triangle 7: base at fraction 0.233235 of the altitude (nearest whole multiple for k <= 12: off by 0.0671 at k = 4); leg angle 53.7377 deg
+      triangle 8: base at fraction 0.157462 of the altitude (nearest whole multiple for k <= 12: off by 0.0552 at k = 6); leg angle 65.4811 deg
+      triangle 9: base at fraction 0.043223 of the altitude (nearest whole multiple for k <= 12: off by 0.0432 at k = 1); leg angle 67.1229 deg
+ok    perfect yantra V1 (viewpoint.json): the 9 bases are parallel to the lattice lines of every skin (top at a face corner), but none lies on a lattice line for k <= 12 (least distance 0.0017 of a row spacing); no leg is at 60 deg (nearest 0.674 deg off)
+      triangle 1: base at fraction 0.637348 of the altitude (nearest whole multiple for k <= 12: off by 0.0108 at k = 11); leg angle 68.9414 deg
+      triangle 2: base at fraction 0.527629 of the altitude (nearest whole multiple for k <= 12: off by 0.0553 at k = 2); leg angle 70.9991 deg
+      triangle 3: base at fraction 0.449526 of the altitude (nearest whole multiple for k <= 12: off by 0.0457 at k = 9); leg angle 55.2002 deg
+      triangle 4: base at fraction 0.401973 of the altitude (nearest whole multiple for k <= 12: off by 0.0099 at k = 5); leg angle 73.6648 deg
+      triangle 5: base at fraction 0.351661 of the altitude (nearest whole multiple for k <= 12: off by 0.0550 at k = 3); leg angle 65.4376 deg
+      triangle 6: base at fraction 0.282326 of the altitude (nearest whole multiple for k <= 12: off by 0.0237 at k = 7); leg angle 69.8659 deg
+      triangle 7: base at fraction 0.210506 of the altitude (nearest whole multiple for k <= 12: off by 0.0525 at k = 5); leg angle 55.8110 deg
+      triangle 8: base at fraction 0.126706 of the altitude (nearest whole multiple for k <= 12: off by 0.0136 at k = 8); leg angle 71.0803 deg
+      triangle 9: base at fraction 0.021154 of the altitude (nearest whole multiple for k <= 12: off by 0.0212 at k = 1); leg angle 74.7415 deg
+ok    DICTO Yantra GF1 (golden_family.json): the 9 bases are parallel to the lattice lines of every skin (top at a face corner), but none lies on a lattice line for k <= 12 (least distance 0.0099 of a row spacing); no leg is at 60 deg (nearest 4.189 deg off)
+
+FINAL ok (16 of 16 checks, 10 s)

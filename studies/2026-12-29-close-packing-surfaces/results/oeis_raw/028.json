@@ -1,0 +1,47 @@
+[
+	{
+		"number": 63488,
+		"data": "1,6,20,49,99,176,286,435,629,874,1176,1541,1975,2484,3074,3751,4521,5390,6364,7449,8651,9976,11430,13019,14749,16626,18656,20845,23199,25724,28426,31311,34385,37654,41124,44801,48691,52800,57134,61699,66501,71546,76840",
+		"name": "a(n) = (2*n-1)*(n^2 -n +2)/2.",
+		"comment": [
+			"Sum of two consecutive terms of A006003(n) = n*(n^2+1)/2. a(n) = A006003(n-1) + A006003(n). - _Alexander Adamchuk_, Jun 03 2006",
+			"If a 2-set Y and a 3-set Z are disjoint subsets of an n-set X then a(n-4) is the number of 5-subsets of X intersecting both Y and Z. - _Milan Janjic_, Sep 08 2007"
+		],
+		"reference": [
+			"Elena Deza and Michel Marie Deza, Figurate numbers, World Scientific Publishing (2012), page 129."
+		],
+		"link": [
+			"Harry J. Smith, \u003ca href=\"/A063488/b063488.txt\"\u003eTable of n, a(n) for n = 1..1000\u003c/a\u003e",
+			"Milan Janjic, \u003ca href=\"https://old.pmf.unibl.org/wp-content/uploads/2017/10/enumfor.pdf\"\u003eTwo Enumerative Functions\u003c/a\u003e",
+			"Milan Janjic and Boris Petkovic, \u003ca href=\"https://arxiv.org/abs/1301.4550\"\u003eA Counting Function\u003c/a\u003e, arXiv 1301.4550 [math.CO], 2013.",
+			"T. P. Martin, \u003ca href=\"https://doi.org/10.1016/0370-1573(95)00083-6\"\u003eShells of atoms\u003c/a\u003e, Phys. Rep., 273 (1996), 199-241, eq. (10).",
+			"\u003ca href=\"/index/Rec#order_04\"\u003eIndex entries for linear recurrences with constant coefficients\u003c/a\u003e, signature (4,-6,4,-1)."
+		],
+		"formula": [
+			"G.f.: (1 + x)*(1 + x + x^2)/(1 - x)^4. - _Jaume Oliver Lafont_, Aug 30 2009",
+			"a(n) = A000217(A000217(n)) - A000217(A000217(n-2)). - _Bruno Berselli_, Oct 14 2016",
+			"E.g.f.: (-2 + 4*x + 3*x^2 + 2*x^3)*exp(x)/2 + 1. - _G. C. Greubel_, Dec 01 2017"
+		],
+		"mathematica": [
+			"Table[(2 n - 1) (n^2 - n + 2)/2, {n, 1, 40}] (* _Bruno Berselli_, Oct 14 2016 *)",
+			"LinearRecurrence[{4,-6,4,-1}, {1,6,20,49}, 50] (* _G. C. Greubel_, Dec 01 2017 *)"
+		],
+		"program": [
+			"(PARI) a(n) = { (2*n - 1)*(n^2 - n + 2)/2 } \\\\ _Harry J. Smith_, Aug 23 2009",
+			"(PARI) my(x='x+O('x^30)); Vec(serlaplace((-2 + 4*x + 3*x^2 + 2*x^3)*exp(x)/2 + 1)) \\\\ _G. C. Greubel_, Dec 01 2017",
+			"(Magma) [(2*n-1)*(n^2 -n +2)/2: n in [1..30]]; // _G. C. Greubel_, Dec 01 2017"
+		],
+		"xref": [
+			"1/12*t*n*(2*n^2 - 3*n + 1) + 2*n - 1 for t = 2, 4, 6, ... gives A049480, A005894, A063488, A001845, A063489, A005898, A063490, A057813, A063491, A005902, A063492, A005917, A063493, A063494, A063495, A063496.",
+			"Cf. A000217, A006003.",
+			"Partial sums of A005918."
+		],
+		"keyword": "nonn,easy",
+		"offset": "1,2",
+		"author": "_N. J. A. Sloane_, Aug 01 2001",
+		"references": 21,
+		"revision": 49,
+		"time": "2026-05-30T16:40:07-04:00",
+		"created": "2003-05-16T03:00:00-04:00"
+	}
+]

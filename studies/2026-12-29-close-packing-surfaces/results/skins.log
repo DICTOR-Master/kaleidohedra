@@ -1,0 +1,289 @@
+
+=== tetrahedron ===
+ok    tetrahedron: convex, V - E + F = 4 - 6 + 4 = 2; 4 cones
+      lattice on each cone face: triangular (cone faces equilateral)
+      corners: 4 with face angles (60, 60, 60), sum 180, defect 180 deg: a multiple of 60; a multiple of 90
+ok    tetrahedron: the defects add to 720 deg (Descartes)
+ok    tetrahedron skin n=0: 4 pieces; cut corners = the lattice points of frequency 1: 4 = 4*1^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 6; contacts {3: 4}
+ok    tetrahedron skin n=1: 16 pieces; cut corners = the lattice points of frequency 2: 10 = 4*2^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 24; contacts {3: 4, 6: 6}
+ok    tetrahedron skin n=2: 36 pieces; cut corners = the lattice points of frequency 3: 20 = 4*3^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 60; contacts {3: 4, 6: 12, 9: 4}
+ok    tetrahedron skin n=3: 64 pieces; cut corners = the lattice points of frequency 4: 34 = 4*4^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 108; contacts {3: 4, 6: 18, 8: 12}
+ok    tetrahedron skin n=4: 100 pieces; cut corners = the lattice points of frequency 5: 52 = 4*5^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 168; contacts {3: 4, 6: 24, 7: 12, 8: 12}
+ok    tetrahedron skin n=5: 144 pieces; cut corners = the lattice points of frequency 6: 74 = 4*6^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 240; contacts {3: 4, 6: 34, 7: 24, 8: 12}
+ok    tetrahedron skin n=6: 196 pieces; cut corners = the lattice points of frequency 7: 100 = 4*7^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 324; contacts {3: 4, 6: 48, 7: 36, 8: 12}
+ok    tetrahedron skin n=7: 256 pieces; cut corners = the lattice points of frequency 8: 130 = 4*8^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 420; contacts {3: 4, 6: 66, 7: 48, 8: 12}
+      VERDICT tetrahedron: CLOSE PACKING on every skin tested (triangular lattice on each face, spheres of diameter one lattice step, none overlapping, every sphere away from the corners touches at least 6)
+ok    tetrahedron: every dihedral angle has cosine <= 1/3 (angle >= arccos(1/3) = 70.53 deg); equal to 1/3 on 6 of 6 edges; smallest angle 70.529 deg
+ok    tetrahedron: at every corner any two edges make an angle >= 60 deg (cosine <= 1/2); exactly 60 deg for two sides of one face and in 0 other cases
+ok    tetrahedron: no two faces are disjoint
+
+=== triangular bipyramid (J12) ===
+ok    triangular bipyramid (J12): convex, V - E + F = 5 - 9 + 6 = 2; 6 cones
+      lattice on each cone face: triangular (cone faces equilateral)
+      corners: 2 with face angles (60, 60, 60), sum 180, defect 180 deg: a multiple of 60; a multiple of 90
+      corners: 3 with face angles (60, 60, 60, 60), sum 240, defect 120 deg: a multiple of 60
+ok    triangular bipyramid (J12): the defects add to 720 deg (Descartes)
+ok    triangular bipyramid (J12) skin n=0: 6 pieces; cut corners = the lattice points of frequency 1: 5 = 6*1^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 9; contacts {3: 2, 4: 3}
+ok    triangular bipyramid (J12) skin n=1: 24 pieces; cut corners = the lattice points of frequency 2: 14 = 6*2^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 39; contacts {3: 2, 4: 3, 6: 6, 8: 3}
+ok    triangular bipyramid (J12) skin n=2: 54 pieces; cut corners = the lattice points of frequency 3: 29 = 6*3^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 90; contacts {3: 2, 4: 3, 6: 12, 7: 6, 8: 6}
+ok    triangular bipyramid (J12) skin n=3: 96 pieces; cut corners = the lattice points of frequency 4: 50 = 6*4^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 159; contacts {3: 2, 4: 3, 6: 21, 7: 18, 8: 6}
+ok    triangular bipyramid (J12) skin n=4: 150 pieces; cut corners = the lattice points of frequency 5: 77 = 6*5^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 246; contacts {3: 2, 4: 3, 6: 36, 7: 30, 8: 6}
+ok    triangular bipyramid (J12) skin n=5: 216 pieces; cut corners = the lattice points of frequency 6: 110 = 6*6^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 351; contacts {3: 2, 4: 3, 6: 57, 7: 42, 8: 6}
+ok    triangular bipyramid (J12) skin n=6: 294 pieces; cut corners = the lattice points of frequency 7: 149 = 6*7^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 474; contacts {3: 2, 4: 3, 6: 84, 7: 54, 8: 6}
+ok    triangular bipyramid (J12) skin n=7: 384 pieces; cut corners = the lattice points of frequency 8: 194 = 6*8^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 615; contacts {3: 2, 4: 3, 6: 117, 7: 66, 8: 6}
+      VERDICT triangular bipyramid (J12): CLOSE PACKING on every skin tested (triangular lattice on each face, spheres of diameter one lattice step, none overlapping, every sphere away from the corners touches at least 6)
+ok    triangular bipyramid (J12): every dihedral angle has cosine <= 1/3 (angle >= arccos(1/3) = 70.53 deg); equal to 1/3 on 6 of 9 edges; smallest angle 70.529 deg
+ok    triangular bipyramid (J12): at every corner any two edges make an angle >= 60 deg (cosine <= 1/2); exactly 60 deg for two sides of one face and in 3 other cases
+ok    triangular bipyramid (J12): no two faces are disjoint
+
+=== octahedron ===
+ok    octahedron: convex, V - E + F = 6 - 12 + 8 = 2; 8 cones
+      lattice on each cone face: triangular (cone faces equilateral)
+      corners: 6 with face angles (60, 60, 60, 60), sum 240, defect 120 deg: a multiple of 60
+ok    octahedron: the defects add to 720 deg (Descartes)
+ok    octahedron skin n=0: 8 pieces; cut corners = the lattice points of frequency 1: 6 = 8*1^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 12; contacts {4: 6}
+ok    octahedron skin n=1: 32 pieces; cut corners = the lattice points of frequency 2: 18 = 8*2^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 48; contacts {4: 6, 6: 12}
+ok    octahedron skin n=2: 72 pieces; cut corners = the lattice points of frequency 3: 38 = 8*3^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 108; contacts {4: 6, 6: 32}
+ok    octahedron skin n=3: 128 pieces; cut corners = the lattice points of frequency 4: 66 = 8*4^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 192; contacts {4: 6, 6: 60}
+ok    octahedron skin n=4: 200 pieces; cut corners = the lattice points of frequency 5: 102 = 8*5^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 300; contacts {4: 6, 6: 96}
+ok    octahedron skin n=5: 288 pieces; cut corners = the lattice points of frequency 6: 146 = 8*6^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 432; contacts {4: 6, 6: 140}
+ok    octahedron skin n=6: 392 pieces; cut corners = the lattice points of frequency 7: 198 = 8*7^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 588; contacts {4: 6, 6: 192}
+ok    octahedron skin n=7: 512 pieces; cut corners = the lattice points of frequency 8: 258 = 8*8^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 768; contacts {4: 6, 6: 252}
+      VERDICT octahedron: CLOSE PACKING on every skin tested (triangular lattice on each face, spheres of diameter one lattice step, none overlapping, every sphere away from the corners touches at least 6)
+ok    octahedron: every dihedral angle has cosine <= 1/3 (angle >= arccos(1/3) = 70.53 deg); equal to 1/3 on 0 of 12 edges; smallest angle 109.471 deg
+ok    octahedron: at every corner any two edges make an angle >= 60 deg (cosine <= 1/2); exactly 60 deg for two sides of one face and in 0 other cases
+ok    octahedron: disjoint faces are at least 0.816497 edges apart, so their points are further than one step for k >= 2; the direct test above covers k <= 8
+
+=== pentagonal bipyramid (J13) ===
+ok    pentagonal bipyramid (J13): convex, V - E + F = 7 - 15 + 10 = 2; 10 cones
+      lattice on each cone face: triangular (cone faces equilateral)
+      corners: 5 with face angles (60, 60, 60, 60), sum 240, defect 120 deg: a multiple of 60
+      corners: 2 with face angles (60, 60, 60, 60, 60), sum 300, defect 60 deg: a multiple of 60
+ok    pentagonal bipyramid (J13): the defects add to 720 deg (Descartes)
+ok    pentagonal bipyramid (J13) skin n=0: 10 pieces; cut corners = the lattice points of frequency 1: 7 = 10*1^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 15; contacts {4: 5, 5: 2}
+ok    pentagonal bipyramid (J13) skin n=1: 40 pieces; cut corners = the lattice points of frequency 2: 22 = 10*2^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 60; contacts {4: 5, 5: 2, 6: 15}
+ok    pentagonal bipyramid (J13) skin n=2: 90 pieces; cut corners = the lattice points of frequency 3: 47 = 10*3^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 135; contacts {4: 5, 5: 2, 6: 40}
+ok    pentagonal bipyramid (J13) skin n=3: 160 pieces; cut corners = the lattice points of frequency 4: 82 = 10*4^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 240; contacts {4: 5, 5: 2, 6: 75}
+ok    pentagonal bipyramid (J13) skin n=4: 250 pieces; cut corners = the lattice points of frequency 5: 127 = 10*5^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 375; contacts {4: 5, 5: 2, 6: 120}
+ok    pentagonal bipyramid (J13) skin n=5: 360 pieces; cut corners = the lattice points of frequency 6: 182 = 10*6^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 540; contacts {4: 5, 5: 2, 6: 175}
+ok    pentagonal bipyramid (J13) skin n=6: 490 pieces; cut corners = the lattice points of frequency 7: 247 = 10*7^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 735; contacts {4: 5, 5: 2, 6: 240}
+ok    pentagonal bipyramid (J13) skin n=7: 640 pieces; cut corners = the lattice points of frequency 8: 322 = 10*8^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 960; contacts {4: 5, 5: 2, 6: 315}
+      VERDICT pentagonal bipyramid (J13): CLOSE PACKING on every skin tested (triangular lattice on each face, spheres of diameter one lattice step, none overlapping, every sphere away from the corners touches at least 6)
+ok    pentagonal bipyramid (J13): every dihedral angle has cosine <= 1/3 (angle >= arccos(1/3) = 70.53 deg); equal to 1/3 on 0 of 15 edges; smallest angle 74.755 deg
+ok    pentagonal bipyramid (J13): at every corner any two edges make an angle >= 60 deg (cosine <= 1/2); exactly 60 deg for two sides of one face and in 0 other cases
+ok    pentagonal bipyramid (J13): disjoint faces are at least 0.724617 edges apart, so their points are further than one step for k >= 2; the direct test above covers k <= 8
+
+=== snub disphenoid (J84) ===
+ok    snub disphenoid (J84): convex, V - E + F = 8 - 18 + 12 = 2; 12 cones
+      lattice on each cone face: triangular (cone faces equilateral)
+      corners: 4 with face angles (60, 60, 60, 60), sum 240, defect 120 deg: a multiple of 60
+      corners: 4 with face angles (60, 60, 60, 60, 60), sum 300, defect 60 deg: a multiple of 60
+ok    snub disphenoid (J84): the defects add to 720 deg (Descartes)
+ok    snub disphenoid (J84) skin n=0: 12 pieces; cut corners = the lattice points of frequency 1: 8 = 12*1^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 18; contacts {4: 4, 5: 4}
+ok    snub disphenoid (J84) skin n=1: 48 pieces; cut corners = the lattice points of frequency 2: 26 = 12*2^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 72; contacts {4: 4, 5: 4, 6: 18}
+ok    snub disphenoid (J84) skin n=2: 108 pieces; cut corners = the lattice points of frequency 3: 56 = 12*3^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 162; contacts {4: 4, 5: 4, 6: 48}
+ok    snub disphenoid (J84) skin n=3: 192 pieces; cut corners = the lattice points of frequency 4: 98 = 12*4^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 288; contacts {4: 4, 5: 4, 6: 90}
+ok    snub disphenoid (J84) skin n=4: 300 pieces; cut corners = the lattice points of frequency 5: 152 = 12*5^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 450; contacts {4: 4, 5: 4, 6: 144}
+ok    snub disphenoid (J84) skin n=5: 432 pieces; cut corners = the lattice points of frequency 6: 218 = 12*6^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 648; contacts {4: 4, 5: 4, 6: 210}
+ok    snub disphenoid (J84) skin n=6: 588 pieces; cut corners = the lattice points of frequency 7: 296 = 12*7^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 882; contacts {4: 4, 5: 4, 6: 288}
+ok    snub disphenoid (J84) skin n=7: 768 pieces; cut corners = the lattice points of frequency 8: 386 = 12*8^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1152; contacts {4: 4, 5: 4, 6: 378}
+      VERDICT snub disphenoid (J84): CLOSE PACKING on every skin tested (triangular lattice on each face, spheres of diameter one lattice step, none overlapping, every sphere away from the corners touches at least 6)
+ok    snub disphenoid (J84): every dihedral angle has cosine <= 1/3 (angle >= arccos(1/3) = 70.53 deg); equal to 1/3 on 0 of 18 edges; smallest angle 96.198 deg
+ok    snub disphenoid (J84): at every corner any two edges make an angle >= 60 deg (cosine <= 1/2); exactly 60 deg for two sides of one face and in 0 other cases
+ok    snub disphenoid (J84): disjoint faces are at least 0.790150 edges apart, so their points are further than one step for k >= 2; the direct test above covers k <= 8
+
+=== triaugmented triangular prism (J51) ===
+ok    triaugmented triangular prism (J51): convex, V - E + F = 9 - 21 + 14 = 2; 14 cones
+      lattice on each cone face: triangular (cone faces equilateral)
+      corners: 3 with face angles (60, 60, 60, 60), sum 240, defect 120 deg: a multiple of 60
+      corners: 6 with face angles (60, 60, 60, 60, 60), sum 300, defect 60 deg: a multiple of 60
+ok    triaugmented triangular prism (J51): the defects add to 720 deg (Descartes)
+ok    triaugmented triangular prism (J51) skin n=0: 14 pieces; cut corners = the lattice points of frequency 1: 9 = 14*1^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 21; contacts {4: 3, 5: 6}
+ok    triaugmented triangular prism (J51) skin n=1: 56 pieces; cut corners = the lattice points of frequency 2: 30 = 14*2^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 84; contacts {4: 3, 5: 6, 6: 21}
+ok    triaugmented triangular prism (J51) skin n=2: 126 pieces; cut corners = the lattice points of frequency 3: 65 = 14*3^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 189; contacts {4: 3, 5: 6, 6: 56}
+ok    triaugmented triangular prism (J51) skin n=3: 224 pieces; cut corners = the lattice points of frequency 4: 114 = 14*4^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 336; contacts {4: 3, 5: 6, 6: 105}
+ok    triaugmented triangular prism (J51) skin n=4: 350 pieces; cut corners = the lattice points of frequency 5: 177 = 14*5^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 525; contacts {4: 3, 5: 6, 6: 168}
+ok    triaugmented triangular prism (J51) skin n=5: 504 pieces; cut corners = the lattice points of frequency 6: 254 = 14*6^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 756; contacts {4: 3, 5: 6, 6: 245}
+ok    triaugmented triangular prism (J51) skin n=6: 686 pieces; cut corners = the lattice points of frequency 7: 345 = 14*7^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1029; contacts {4: 3, 5: 6, 6: 336}
+ok    triaugmented triangular prism (J51) skin n=7: 896 pieces; cut corners = the lattice points of frequency 8: 450 = 14*8^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1344; contacts {4: 3, 5: 6, 6: 441}
+      VERDICT triaugmented triangular prism (J51): CLOSE PACKING on every skin tested (triangular lattice on each face, spheres of diameter one lattice step, none overlapping, every sphere away from the corners touches at least 6)
+ok    triaugmented triangular prism (J51): every dihedral angle has cosine <= 1/3 (angle >= arccos(1/3) = 70.53 deg); equal to 1/3 on 0 of 21 edges; smallest angle 109.471 deg
+ok    triaugmented triangular prism (J51): at every corner any two edges make an angle >= 60 deg (cosine <= 1/2); exactly 60 deg for two sides of one face and in 0 other cases
+ok    triaugmented triangular prism (J51): disjoint faces are at least 0.816497 edges apart, so their points are further than one step for k >= 2; the direct test above covers k <= 8
+
+=== gyroelongated square bipyramid (J17) ===
+ok    gyroelongated square bipyramid (J17): convex, V - E + F = 10 - 24 + 16 = 2; 16 cones
+      lattice on each cone face: triangular (cone faces equilateral)
+      corners: 2 with face angles (60, 60, 60, 60), sum 240, defect 120 deg: a multiple of 60
+      corners: 8 with face angles (60, 60, 60, 60, 60), sum 300, defect 60 deg: a multiple of 60
+ok    gyroelongated square bipyramid (J17): the defects add to 720 deg (Descartes)
+ok    gyroelongated square bipyramid (J17) skin n=0: 16 pieces; cut corners = the lattice points of frequency 1: 10 = 16*1^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 24; contacts {4: 2, 5: 8}
+ok    gyroelongated square bipyramid (J17) skin n=1: 64 pieces; cut corners = the lattice points of frequency 2: 34 = 16*2^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 96; contacts {4: 2, 5: 8, 6: 24}
+ok    gyroelongated square bipyramid (J17) skin n=2: 144 pieces; cut corners = the lattice points of frequency 3: 74 = 16*3^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 216; contacts {4: 2, 5: 8, 6: 64}
+ok    gyroelongated square bipyramid (J17) skin n=3: 256 pieces; cut corners = the lattice points of frequency 4: 130 = 16*4^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 384; contacts {4: 2, 5: 8, 6: 120}
+ok    gyroelongated square bipyramid (J17) skin n=4: 400 pieces; cut corners = the lattice points of frequency 5: 202 = 16*5^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 600; contacts {4: 2, 5: 8, 6: 192}
+ok    gyroelongated square bipyramid (J17) skin n=5: 576 pieces; cut corners = the lattice points of frequency 6: 290 = 16*6^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 864; contacts {4: 2, 5: 8, 6: 280}
+ok    gyroelongated square bipyramid (J17) skin n=6: 784 pieces; cut corners = the lattice points of frequency 7: 394 = 16*7^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1176; contacts {4: 2, 5: 8, 6: 384}
+ok    gyroelongated square bipyramid (J17) skin n=7: 1024 pieces; cut corners = the lattice points of frequency 8: 514 = 16*8^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1536; contacts {4: 2, 5: 8, 6: 504}
+      VERDICT gyroelongated square bipyramid (J17): CLOSE PACKING on every skin tested (triangular lattice on each face, spheres of diameter one lattice step, none overlapping, every sphere away from the corners touches at least 6)
+ok    gyroelongated square bipyramid (J17): every dihedral angle has cosine <= 1/3 (angle >= arccos(1/3) = 70.53 deg); equal to 1/3 on 0 of 24 edges; smallest angle 109.471 deg
+ok    gyroelongated square bipyramid (J17): at every corner any two edges make an angle >= 60 deg (cosine <= 1/2); exactly 60 deg for two sides of one face and in 0 other cases
+ok    gyroelongated square bipyramid (J17): disjoint faces are at least 0.816497 edges apart, so their points are further than one step for k >= 2; the direct test above covers k <= 8
+
+=== icosahedron ===
+ok    icosahedron: convex, V - E + F = 12 - 30 + 20 = 2; 20 cones
+      lattice on each cone face: triangular (cone faces equilateral)
+      corners: 12 with face angles (60, 60, 60, 60, 60), sum 300, defect 60 deg: a multiple of 60
+ok    icosahedron: the defects add to 720 deg (Descartes)
+ok    icosahedron skin n=0: 20 pieces; cut corners = the lattice points of frequency 1: 12 = 20*1^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 30; contacts {5: 12}
+ok    icosahedron skin n=1: 80 pieces; cut corners = the lattice points of frequency 2: 42 = 20*2^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 120; contacts {5: 12, 6: 30}
+ok    icosahedron skin n=2: 180 pieces; cut corners = the lattice points of frequency 3: 92 = 20*3^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 270; contacts {5: 12, 6: 80}
+ok    icosahedron skin n=3: 320 pieces; cut corners = the lattice points of frequency 4: 162 = 20*4^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 480; contacts {5: 12, 6: 150}
+ok    icosahedron skin n=4: 500 pieces; cut corners = the lattice points of frequency 5: 252 = 20*5^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 750; contacts {5: 12, 6: 240}
+ok    icosahedron skin n=5: 720 pieces; cut corners = the lattice points of frequency 6: 362 = 20*6^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1080; contacts {5: 12, 6: 350}
+ok    icosahedron skin n=6: 980 pieces; cut corners = the lattice points of frequency 7: 492 = 20*7^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1470; contacts {5: 12, 6: 480}
+ok    icosahedron skin n=7: 1280 pieces; cut corners = the lattice points of frequency 8: 642 = 20*8^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1920; contacts {5: 12, 6: 630}
+      VERDICT icosahedron: CLOSE PACKING on every skin tested (triangular lattice on each face, spheres of diameter one lattice step, none overlapping, every sphere away from the corners touches at least 6)
+ok    icosahedron: every dihedral angle has cosine <= 1/3 (angle >= arccos(1/3) = 70.53 deg); equal to 1/3 on 0 of 30 edges; smallest angle 138.190 deg
+ok    icosahedron: at every corner any two edges make an angle >= 60 deg (cosine <= 1/2); exactly 60 deg for two sides of one face and in 0 other cases
+ok    icosahedron: disjoint faces are at least 0.850651 edges apart, so their points are further than one step for k >= 2; the direct test above covers k <= 8
+
+=== cube ===
+ok    cube: convex, V - E + F = 8 - 12 + 6 = 2; 24 cones
+      lattice on each cone face: square (cone faces right-angled, two equal sides)
+      corners: 8 with face angles (90, 90, 90), sum 270, defect 90 deg: NOT a multiple of 60; a multiple of 90
+ok    cube: the defects add to 720 deg (Descartes)
+ok    cube skin n=0: 24 pieces; cut corners = the lattice points of frequency 1: 14 = 24*1^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 36; contacts {3: 8, 8: 6}
+ok    cube skin n=1: 96 pieces; cut corners = the lattice points of frequency 2: 50 = 24*2^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 120; contacts {3: 8, 4: 18, 6: 24}
+ok    cube skin n=2: 216 pieces; cut corners = the lattice points of frequency 3: 110 = 24*3^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 252; contacts {3: 8, 4: 54, 5: 24, 6: 24}
+ok    cube skin n=3: 384 pieces; cut corners = the lattice points of frequency 4: 194 = 24*4^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 432; contacts {3: 8, 4: 114, 5: 48, 6: 24}
+ok    cube skin n=4: 600 pieces; cut corners = the lattice points of frequency 5: 302 = 24*5^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 660; contacts {3: 8, 4: 198, 5: 72, 6: 24}
+ok    cube skin n=5: 864 pieces; cut corners = the lattice points of frequency 6: 434 = 24*6^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 936; contacts {3: 8, 4: 306, 5: 96, 6: 24}
+ok    cube skin n=6: 1176 pieces; cut corners = the lattice points of frequency 7: 590 = 24*7^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1260; contacts {3: 8, 4: 438, 5: 120, 6: 24}
+ok    cube skin n=7: 1536 pieces; cut corners = the lattice points of frequency 8: 770 = 24*8^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1632; contacts {3: 8, 4: 594, 5: 144, 6: 24}
+      VERDICT cube: NOT a close packing: square (cone faces right-angled, two equal sides)
+
+=== dodecahedron ===
+ok    dodecahedron: convex, V - E + F = 20 - 30 + 12 = 2; 60 cones
+      lattice on each cone face: neither triangular nor square: cone face with sides^2 1.105573, 1.527864, 1.105573, apex angle 72.0000 deg
+      corners: 20 with face angles (108, 108, 108), sum 324, defect 36 deg: NOT a multiple of 60
+ok    dodecahedron: the defects add to 720 deg (Descartes)
+ok    dodecahedron skin n=0: 60 pieces; cut corners = the lattice points of frequency 1: 32 = 60*1^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 60; contacts {3: 20, 5: 12}
+ok    dodecahedron skin n=1: 240 pieces; cut corners = the lattice points of frequency 2: 122 = 60*2^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 240; contacts {3: 20, 4: 90, 5: 12}
+ok    dodecahedron skin n=2: 540 pieces; cut corners = the lattice points of frequency 3: 272 = 60*3^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 540; contacts {3: 20, 4: 240, 5: 12}
+ok    dodecahedron skin n=3: 960 pieces; cut corners = the lattice points of frequency 4: 482 = 60*4^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 960; contacts {3: 20, 4: 450, 5: 12}
+ok    dodecahedron skin n=4: 1500 pieces; cut corners = the lattice points of frequency 5: 752 = 60*5^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 1500; contacts {3: 20, 4: 720, 5: 12}
+ok    dodecahedron skin n=5: 2160 pieces; cut corners = the lattice points of frequency 6: 1082 = 60*6^2/2 + 2; smallest distance = the lattice step, no pair closer; touching pairs 2160; contacts {3: 20, 4: 1050, 5: 12}
+      VERDICT dodecahedron: NOT a close packing: neither triangular nor square: cone face with sides^2 1.105573, 1.527864, 1.105573, apex angle 72.0000 deg
+
+=== verdicts and controls ===
+ok    tetrahedron: close packing on every skin tested
+ok    triangular bipyramid (J12): close packing on every skin tested
+ok    octahedron: close packing on every skin tested
+ok    pentagonal bipyramid (J13): close packing on every skin tested
+ok    snub disphenoid (J84): close packing on every skin tested
+ok    triaugmented triangular prism (J51): close packing on every skin tested
+ok    gyroelongated square bipyramid (J17): close packing on every skin tested
+ok    icosahedron: close packing on every skin tested
+ok    control (must fail, fails): cube skin is not a close packing (square lattice; every sphere away from the corners and face centres touches 4)
+ok    control (must fail, fails): dodecahedron skin is not a close packing (cone faces 72-54-54)
+ok    control (must fail, fails): tetrahedron, frequency 4, spheres 1 per cent larger than the step: overlaps are found : 108 overlapping pairs
+ok    control (must fail, fails): the count F k^2/2 + 3 is rejected
+
+=== the skins as surfaces of known sphere clusters (point sets, exact) ===
+ok    octahedron skin k=1: the whole-number points with |x|+|y|+|z| = 1 (6), all of one parity class: the surface of the face-centred cubic octahedron of 2 spheres per edge (6 spheres = skin + 0 inside = the octahedron of 0 per edge)
+ok    octahedron skin k=2: the whole-number points with |x|+|y|+|z| = 2 (18), all of one parity class: the surface of the face-centred cubic octahedron of 3 spheres per edge (19 spheres = skin + 1 inside = the octahedron of 1 per edge)
+ok    octahedron skin k=3: the whole-number points with |x|+|y|+|z| = 3 (38), all of one parity class: the surface of the face-centred cubic octahedron of 4 spheres per edge (44 spheres = skin + 6 inside = the octahedron of 2 per edge)
+ok    octahedron skin k=4: the whole-number points with |x|+|y|+|z| = 4 (66), all of one parity class: the surface of the face-centred cubic octahedron of 5 spheres per edge (85 spheres = skin + 19 inside = the octahedron of 3 per edge)
+ok    octahedron skin k=5: the whole-number points with |x|+|y|+|z| = 5 (102), all of one parity class: the surface of the face-centred cubic octahedron of 6 spheres per edge (146 spheres = skin + 44 inside = the octahedron of 4 per edge)
+ok    cube skin k=1: the face-centred cubic points on the surface of the cube of 1 cells per edge (14 = 12*1^2 + 2; the whole cube cluster has 14 = 4k^3 + 6k^2 + 3k + 1)
+ok    cube skin k=2: the face-centred cubic points on the surface of the cube of 2 cells per edge (50 = 12*2^2 + 2; the whole cube cluster has 63 = 4k^3 + 6k^2 + 3k + 1)
+ok    cube skin k=3: the face-centred cubic points on the surface of the cube of 3 cells per edge (110 = 12*3^2 + 2; the whole cube cluster has 172 = 4k^3 + 6k^2 + 3k + 1)
+ok    cube skin k=4: the face-centred cubic points on the surface of the cube of 4 cells per edge (194 = 12*4^2 + 2; the whole cube cluster has 365 = 4k^3 + 6k^2 + 3k + 1)
+ok    cube skin k=5: the face-centred cubic points on the surface of the cube of 5 cells per edge (302 = 12*5^2 + 2; the whole cube cluster has 666 = 4k^3 + 6k^2 + 3k + 1)
+ok    tetrahedron skin k=1: the surface of the face-centred cubic tetrahedron of 2 spheres per edge (4 spheres = skin 4 + 0 inside = the tetrahedron of 0 per edge)
+ok    tetrahedron skin k=2: the surface of the face-centred cubic tetrahedron of 3 spheres per edge (10 spheres = skin 10 + 0 inside = the tetrahedron of 0 per edge)
+ok    tetrahedron skin k=3: the surface of the face-centred cubic tetrahedron of 4 spheres per edge (20 spheres = skin 20 + 0 inside = the tetrahedron of 0 per edge)
+ok    tetrahedron skin k=4: the surface of the face-centred cubic tetrahedron of 5 spheres per edge (35 spheres = skin 34 + 1 inside = the tetrahedron of 1 per edge)
+ok    tetrahedron skin k=5: the surface of the face-centred cubic tetrahedron of 6 spheres per edge (56 spheres = skin 52 + 4 inside = the tetrahedron of 2 per edge)
+ok    tetrahedron skin k=6: the surface of the face-centred cubic tetrahedron of 7 spheres per edge (84 spheres = skin 74 + 10 inside = the tetrahedron of 3 per edge)
+ok    triangular bipyramid skin k=1: the surface of two face-centred cubic tetrahedra on a common face (a twin): 5 spheres = P(2) (square pyramidal number) = skin 5 + 0 inside = P(0)
+ok    triangular bipyramid skin k=2: the surface of two face-centred cubic tetrahedra on a common face (a twin): 14 spheres = P(3) (square pyramidal number) = skin 14 + 0 inside = P(0)
+ok    triangular bipyramid skin k=3: the surface of two face-centred cubic tetrahedra on a common face (a twin): 30 spheres = P(4) (square pyramidal number) = skin 29 + 1 inside = P(1)
+ok    triangular bipyramid skin k=4: the surface of two face-centred cubic tetrahedra on a common face (a twin): 55 spheres = P(5) (square pyramidal number) = skin 50 + 5 inside = P(2)
+ok    triangular bipyramid skin k=5: the surface of two face-centred cubic tetrahedra on a common face (a twin): 91 spheres = P(6) (square pyramidal number) = skin 77 + 14 inside = P(3)
+ok    triangular bipyramid skin k=6: the surface of two face-centred cubic tetrahedra on a common face (a twin): 140 spheres = P(7) (square pyramidal number) = skin 110 + 30 inside = P(4)
+      pentagonal bipyramid: axis / edge = 1.051462 (the five tetrahedra round the axis are not regular)
+ok    pentagonal bipyramid skin k=1: the surface of the decahedron of five tetrahedra round the axis: 7 = m(5m^2+1)/6 at m = 2; skin 7; inside 0 = the decahedron of m = 0
+ok    pentagonal bipyramid skin k=2: the surface of the decahedron of five tetrahedra round the axis: 23 = m(5m^2+1)/6 at m = 3; skin 22; inside 1 = the decahedron of m = 1
+ok    pentagonal bipyramid skin k=3: the surface of the decahedron of five tetrahedra round the axis: 54 = m(5m^2+1)/6 at m = 4; skin 47; inside 7 = the decahedron of m = 2
+ok    pentagonal bipyramid skin k=4: the surface of the decahedron of five tetrahedra round the axis: 105 = m(5m^2+1)/6 at m = 5; skin 82; inside 23 = the decahedron of m = 3
+ok    pentagonal bipyramid skin k=5: the surface of the decahedron of five tetrahedra round the axis: 181 = m(5m^2+1)/6 at m = 6; skin 127; inside 54 = the decahedron of m = 4
+ok    pentagonal bipyramid skin k=6: the surface of the decahedron of five tetrahedra round the axis: 287 = m(5m^2+1)/6 at m = 7; skin 182; inside 105 = the decahedron of m = 5
+ok    icosahedron skin k=1: Mackay shell 1, 12 = 10*1^2 + 2; centre + shells 1..1 = 13 (Mackay total)
+ok    icosahedron skin k=2: Mackay shell 2, 42 = 10*2^2 + 2; centre + shells 1..2 = 55 (Mackay total)
+ok    icosahedron skin k=3: Mackay shell 3, 92 = 10*3^2 + 2; centre + shells 1..3 = 147 (Mackay total)
+ok    icosahedron skin k=4: Mackay shell 4, 162 = 10*4^2 + 2; centre + shells 1..4 = 309 (Mackay total)
+ok    icosahedron skin k=5: Mackay shell 5, 252 = 10*5^2 + 2; centre + shells 1..5 = 561 (Mackay total)
+ok    icosahedron skin k=6: Mackay shell 6, 362 = 10*6^2 + 2; centre + shells 1..6 = 923 (Mackay total)
+ok    icosahedron: edge^2 / (centre to corner)^2 = (10 - 2 r5)/5 > 1, so the step along a skin is longer than the step from skin to skin (ratio 1.0515): spheres touching in a skin would overlap the next skin at the corners : 1.051462
+ok    tetrahedron: edge > least centre-to-corner distance (ratio 1.6330): consecutive skins, as hard spheres of one size, overlap along that corner ray; each skin is a packing by itself
+ok    triangular bipyramid (J12): edge > least centre-to-corner distance (ratio 1.7321): consecutive skins, as hard spheres of one size, overlap along that corner ray; each skin is a packing by itself
+ok    octahedron: edge > least centre-to-corner distance (ratio 1.4142): consecutive skins, as hard spheres of one size, overlap along that corner ray; each skin is a packing by itself
+ok    pentagonal bipyramid (J13): edge > least centre-to-corner distance (ratio 1.9021): consecutive skins, as hard spheres of one size, overlap along that corner ray; each skin is a packing by itself
+ok    snub disphenoid (J84): edge > least centre-to-corner distance (ratio 1.4780): consecutive skins, as hard spheres of one size, overlap along that corner ray; each skin is a packing by itself
+ok    triaugmented triangular prism (J51): edge > least centre-to-corner distance (ratio 1.3093): consecutive skins, as hard spheres of one size, overlap along that corner ray; each skin is a packing by itself
+ok    gyroelongated square bipyramid (J17): edge > least centre-to-corner distance (ratio 1.2156): consecutive skins, as hard spheres of one size, overlap along that corner ray; each skin is a packing by itself
+ok    icosahedron: edge > least centre-to-corner distance (ratio 1.0515): consecutive skins, as hard spheres of one size, overlap along that corner ray; each skin is a packing by itself
+
+=== corner rule, control that passes: truncated tetrahedron (faces with angles 60 and 120 only) ===
+ok    truncated tetrahedron: 12 corners, each with face angles (60, 120, 120): sum 300, defect 60
+ok    truncated tetrahedron, edge 1 steps: 16 = 14*1^2 + 2 spheres on its surface, triangular lattice on hexagons and triangles, no overlap, least contacts 5 (the 12 corners: 5), contacts {5: 12, 9: 4}
+ok    truncated tetrahedron, edge 2 steps: 58 = 14*2^2 + 2 spheres on its surface, triangular lattice on hexagons and triangles, no overlap, least contacts 5 (the 12 corners: 5), contacts {5: 12, 6: 22, 7: 24}
+ok    truncated tetrahedron, edge 3 steps: 128 = 14*3^2 + 2 spheres on its surface, triangular lattice on hexagons and triangles, no overlap, least contacts 5 (the 12 corners: 5), contacts {5: 12, 6: 80, 7: 36}
+ok    truncated tetrahedron, edge 4 steps: 226 = 14*4^2 + 2 spheres on its surface, triangular lattice on hexagons and triangles, no overlap, least contacts 5 (the 12 corners: 5), contacts {5: 12, 6: 166, 7: 48}
+ok    truncated tetrahedron, edge 5 steps: 352 = 14*5^2 + 2 spheres on its surface, triangular lattice on hexagons and triangles, no overlap, least contacts 5 (the 12 corners: 5), contacts {5: 12, 6: 280, 7: 60}
+
+=== counts against the magic numbers of sphere clusters ===
+ok    recalled Marks formula reproduces 1, 7, 23, 54 (pentagonal bipyramid), 13, 55, 147 (Ino, m = n) and 75 (Marks (2,2,2))
+ok    truncated octahedron formula reproduces 38, 201, 586 (recalled, the regular truncated octahedron of the face-centred cubic packing; not re-read)
+      tetrahedron: skins [4, 10, 20, 34, 52, 74, 100, 130] (2 k^2 + 2); centre + skins [5, 15, 35, 69, 121, 195, 295, 425]
+          equal numbers in face-centred cubic tetrahedron (1, 4, 10, 20, ...): skin counts [20], running totals [35]
+          equal numbers in Marks decahedra with p >= 2 (75, 101, 146, 192, ...): skin counts [100, 514], running totals []
+      triangular bipyramid (J12): skins [5, 14, 29, 50, 77, 110, 149, 194] (3 k^2 + 2); centre + skins [6, 20, 49, 99, 176, 286, 435, 629]
+          equal numbers in face-centred cubic tetrahedron (1, 4, 10, 20, ...): skin counts [], running totals [20, 286]
+          equal numbers in Marks decahedra with p >= 2 (75, 101, 146, 192, ...): skin counts [29, 434], running totals [49, 176]
+          equal numbers in Ino decahedra with n != m, p = 1: skin counts [302], running totals [49]
+      octahedron: skins [6, 18, 38, 66, 102, 146, 198, 258] (4 k^2 + 2); centre + skins [7, 25, 63, 129, 231, 377, 575, 833]
+          equal numbers in face-centred cubic octahedron (1, 6, 19, 44, ...): skin counts [146], running totals [231]
+          equal numbers in truncated octahedron clusters (38, 201, 586, ...): skin counts [38], running totals []
+          equal numbers in Marks decahedra with p >= 2 (75, 101, 146, 192, ...): skin counts [18, 146], running totals [231, 1561]
+          equal numbers in Ino decahedra with n != m, p = 1: skin counts [258], running totals [25]
+      pentagonal bipyramid (J13): skins [7, 22, 47, 82, 127, 182, 247, 322] (5 k^2 + 2); centre + skins [8, 30, 77, 159, 286, 468, 715, 1037]
+          equal numbers in face-centred cubic tetrahedron (1, 4, 10, 20, ...): skin counts [], running totals [286]
+          equal numbers in Marks decahedra with p >= 2 (75, 101, 146, 192, ...): skin counts [127, 247, 1127], running totals [468]
+      snub disphenoid (J84): skins [8, 26, 56, 98, 152, 218, 296, 386] (6 k^2 + 2); centre + skins [9, 35, 91, 189, 341, 559, 855, 1241]
+          equal numbers in face-centred cubic tetrahedron (1, 4, 10, 20, ...): skin counts [56], running totals [35]
+          equal numbers in Marks decahedra with p >= 2 (75, 101, 146, 192, ...): skin counts [602, 1016], running totals [559]
+          equal numbers in Ino decahedra with n != m, p = 1: skin counts [], running totals [1241]
+      triaugmented triangular prism (J51): skins [9, 30, 65, 114, 177, 254, 345, 450] (7 k^2 + 2); centre + skins [10, 40, 105, 219, 396, 650, 995, 1445]
+          equal numbers in pentagonal-bipyramid decahedron (1, 7, 23, 54, ...): skin counts [], running totals [105]
+          equal numbers in Marks decahedra with p >= 2 (75, 101, 146, 192, ...): skin counts [1794, 2529, 2802, 3390, 4034, 5490], running totals [40, 2014]
+          equal numbers in Ino decahedra with n != m, p = 1: skin counts [569], running totals []
+      gyroelongated square bipyramid (J17): skins [10, 34, 74, 130, 202, 290, 394, 514] (8 k^2 + 2); centre + skins [11, 45, 119, 249, 451, 741, 1135, 1649]
+          equal numbers in Marks decahedra with p >= 2 (75, 101, 146, 192, ...): skin counts [514], running totals []
+          equal numbers in Ino decahedra with n != m, p = 1: skin counts [], running totals [119, 1135]
+      icosahedron: skins [12, 42, 92, 162, 252, 362, 492, 642] (10 k^2 + 2); centre + skins [13, 55, 147, 309, 561, 923, 1415, 2057]
+          equal numbers in Mackay icosahedron / cuboctahedron / Ino decahedron with m = n (1, 13, 55, 147, ...): skin counts [], running totals [55, 147, 309, 561, 923, 1415, 2057, 2869]
+          equal numbers in pentagonal-bipyramid decahedron (1, 7, 23, 54, ...): skin counts [1442], running totals []
+          equal numbers in Marks decahedra with p >= 2 (75, 101, 146, 192, ...): skin counts [492, 2252], running totals [309, 1415]
+          equal numbers in Ino decahedra with n != m, p = 1: skin counts [], running totals [55]
+      cube: skins [14, 50, 110, 194, 302, 434, 590, 770] (12 k^2 + 2); centre + skins [15, 65, 175, 369, 671, 1105, 1695, 2465]
+          equal numbers in Marks decahedra with p >= 2 (75, 101, 146, 192, ...): skin counts [434], running totals []
+          equal numbers in Ino decahedra with n != m, p = 1: skin counts [302], running totals [1695]
+      dodecahedron: skins [32, 122, 272, 482, 752, 1082, 1472, 1922] (30 k^2 + 2); centre + skins [33, 155, 427, 909, 1661, 2743, 4215, 6137]
+ok    icosahedron: centre + skins = the Mackay totals at every k <= 30 (and no other solid of the ten has that)
+ok    cube: centre + skins 1..k = (k+1)^4 - k^4 (1, 15, 65, 175: the same numbers as the rhombic dodecahedral numbers)
+ok    dodecahedron: centre + skins 1..k = (2k+1)(5k^2+5k+1) (1, 33, 155, 427)
+
+FINAL ok (188 of 188 checks, 8 s)

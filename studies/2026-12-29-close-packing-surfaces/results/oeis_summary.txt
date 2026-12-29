@@ -1,0 +1,66 @@
+control squares | all | 1,4,9,16,25,36,49,64 -> A000290 The squares: a(n) = n^2.; A003132 Sum of squares of digits of n.; A057147 a(n) = n times sum of digits of n.; A052041 Squares lacking the digit zero in their decimal expansion.; A061205 a(n) = n times R(n) where R(n) (A004086) is the digit reversal of n.
+control squares | from2 | 4,9,16,25,36,49,64 -> A000290 The squares: a(n) = n^2.; A003132 Sum of squares of digits of n.; A057147 a(n) = n times sum of digits of n.; A052041 Squares lacking the digit zero in their decimal expansion.; A061205 a(n) = n times R(n) where R(n) (A004086) is the digit reversal of n.
+tetrahedron : spheres per skin | all | 4,10,20,34,52,74,100,130 -> A005893 Number of points on surface of tetrahedron; coordination sequence for ; A271624 a(n) = 2*n^2 - 4*n + 4.; A301030 Coordination sequence T1 for Zeolite Code FRA.; A301034 Coordination sequence T5 for Zeolite Code FRA.
+tetrahedron : spheres per skin | from2 | 10,20,34,52,74,100,130 -> A005893 Number of points on surface of tetrahedron; coordination sequence for ; A271624 a(n) = 2*n^2 - 4*n + 4.; A301030 Coordination sequence T1 for Zeolite Code FRA.; A301034 Coordination sequence T5 for Zeolite Code FRA.
+triangular bipyramid (J12) : spheres per skin | all | 5,14,29,50,77,110,149,194 -> A005918 Number of points on surface of square pyramid: 3*n^2 + 2 (n>0).; A120328 Sum of three consecutive squares: a(n) = n^2 + (n + 1)^2 + (n + 2)^2.
+triangular bipyramid (J12) : spheres per skin | from2 | 14,29,50,77,110,149,194 -> A005918 Number of points on surface of square pyramid: 3*n^2 + 2 (n>0).; A120328 Sum of three consecutive squares: a(n) = n^2 + (n + 1)^2 + (n + 2)^2.
+octahedron : spheres per skin | all | 6,18,38,66,102,146,198,258 -> A005899 Number of points on surface of octahedron; also coordination sequence 
+octahedron : spheres per skin | from2 | 18,38,66,102,146,198,258 -> A005899 Number of points on surface of octahedron; also coordination sequence 
+pentagonal bipyramid (J13) : spheres per skin | all | 7,22,47,82,127,182,247,322 -> A010001 a(0) = 1, a(n) = 5*n^2 + 2 for n>0.
+pentagonal bipyramid (J13) : spheres per skin | from2 | 22,47,82,127,182,247,322 -> A010001 a(0) = 1, a(n) = 5*n^2 + 2 for n>0.
+snub disphenoid (J84) : spheres per skin | all | 8,26,56,98,152,218,296,386 -> A005897 a(n) = 6*n^2 + 2 for n > 0, a(0)=1.
+snub disphenoid (J84) : spheres per skin | from2 | 26,56,98,152,218,296,386 -> A005897 a(n) = 6*n^2 + 2 for n > 0, a(0)=1.; A273981 Erroneous version of A005897.
+triaugmented triangular prism (J51) : spheres per skin | all | 9,30,65,114,177,254,345,450 -> A005919 Number of points on surface of tricapped prism: a(n) = 7*n^2 + 2 for n
+triaugmented triangular prism (J51) : spheres per skin | from2 | 30,65,114,177,254,345,450 -> A005919 Number of points on surface of tricapped prism: a(n) = 7*n^2 + 2 for n
+gyroelongated square bipyramid (J17) : spheres per skin | all | 10,34,74,130,202,290,394,514 -> A008527 Coordination sequence for body-centered tetragonal lattice.; A108100 a(n) = (2*n-1)^2 + (2*n+1)^2.
+gyroelongated square bipyramid (J17) : spheres per skin | from2 | 34,74,130,202,290,394,514 -> A008527 Coordination sequence for body-centered tetragonal lattice.; A108100 a(n) = (2*n-1)^2 + (2*n+1)^2.
+icosahedron : spheres per skin | all | 12,42,92,162,252,362,492,642 -> A005901 Number of points on surface of cuboctahedron (or icosahedron): a(0) = 
+icosahedron : spheres per skin | from2 | 42,92,162,252,362,492,642 -> A005901 Number of points on surface of cuboctahedron (or icosahedron): a(0) = 
+cube : spheres per skin | all | 14,50,110,194,302,434,590,770 -> A005914 Number of points on surface of hexagonal prism: 12*n^2 + 2 for n > 0 (
+cube : spheres per skin | from2 | 50,110,194,302,434,590,770 -> A005914 Number of points on surface of hexagonal prism: 12*n^2 + 2 for n > 0 (
+dodecahedron : spheres per skin | all | 32,122,272,482,752,1082 -> A005903 Number of points on surface of dodecahedron: a(n) = 30*n^2 + 2 for n >
+dodecahedron : spheres per skin | from2 | 122,272,482,752,1082 -> A005903 Number of points on surface of dodecahedron: a(n) = 30*n^2 + 2 for n >
+truncated tetrahedron (control) : spheres per skin | all | 16,58,128,226,352 -> A005905 Number of points on surface of truncated tetrahedron: a(n) = 14*n^2 + 
+truncated tetrahedron (control) : spheres per skin | from2 | 58,128,226,352 -> A005905 Number of points on surface of truncated tetrahedron: a(n) = 14*n^2 + 
+tetrahedron : centre + skins 1..k | all | 5,15,35,69,121,195,295,425 -> A005894 Centered tetrahedral numbers.
+tetrahedron : centre + skins 1..k | from2 | 15,35,69,121,195,295,425 -> A005894 Centered tetrahedral numbers.
+triangular bipyramid (J12) : centre + skins 1..k | all | 6,20,49,99,176,286,435,629 -> A063488 a(n) = (2*n-1)*(n^2 -n +2)/2.
+triangular bipyramid (J12) : centre + skins 1..k | from2 | 20,49,99,176,286,435,629 -> A063488 a(n) = (2*n-1)*(n^2 -n +2)/2.
+octahedron : centre + skins 1..k | all | 7,25,63,129,231,377,575,833 -> A001845 Centered octahedral numbers (crystal ball sequence for cubic lattice).
+octahedron : centre + skins 1..k | from2 | 25,63,129,231,377,575,833 -> A001845 Centered octahedral numbers (crystal ball sequence for cubic lattice).
+pentagonal bipyramid (J13) : centre + skins 1..k | all | 8,30,77,159,286,468,715,1037 -> A063489 a(n) = (2*n-1)*(5*n^2-5*n+6)/6.
+pentagonal bipyramid (J13) : centre + skins 1..k | from2 | 30,77,159,286,468,715,1037 -> A063489 a(n) = (2*n-1)*(5*n^2-5*n+6)/6.
+snub disphenoid (J84) : centre + skins 1..k | all | 9,35,91,189,341,559,855,1241 -> A005898 Centered cube numbers: n^3 + (n+1)^3.
+snub disphenoid (J84) : centre + skins 1..k | from2 | 35,91,189,341,559,855,1241 -> A005898 Centered cube numbers: n^3 + (n+1)^3.
+triaugmented triangular prism (J51) : centre + skins 1..k | all | 10,40,105,219,396,650,995,1445 -> A063490 a(n) = (2*n - 1)*(7*n^2 - 7*n + 6)/6.
+triaugmented triangular prism (J51) : centre + skins 1..k | from2 | 40,105,219,396,650,995,1445 -> A063490 a(n) = (2*n - 1)*(7*n^2 - 7*n + 6)/6.
+gyroelongated square bipyramid (J17) : centre + skins 1..k | all | 11,45,119,249,451,741,1135,1649 -> A057813 a(n) = (2*n+1)*(4*n^2+4*n+3)/3.
+gyroelongated square bipyramid (J17) : centre + skins 1..k | from2 | 45,119,249,451,741,1135,1649 -> A057813 a(n) = (2*n+1)*(4*n^2+4*n+3)/3.
+icosahedron : centre + skins 1..k | all | 13,55,147,309,561,923,1415,2057 -> A005902 Centered icosahedral (or cuboctahedral) numbers, also crystal ball seq
+icosahedron : centre + skins 1..k | from2 | 55,147,309,561,923,1415,2057 -> A005902 Centered icosahedral (or cuboctahedral) numbers, also crystal ball seq
+cube : centre + skins 1..k | all | 15,65,175,369,671,1105,1695,2465 -> A005917 Rhombic dodecahedral numbers: a(n) = n^4 - (n - 1)^4.
+cube : centre + skins 1..k | from2 | 65,175,369,671,1105,1695,2465 -> A005917 Rhombic dodecahedral numbers: a(n) = n^4 - (n - 1)^4.
+dodecahedron : centre + skins 1..k | all | 33,155,427,909,1661,2743,4215,6137 -> A005904 Centered dodecahedral numbers.
+dodecahedron : centre + skins 1..k | from2 | 155,427,909,1661,2743,4215,6137 -> A005904 Centered dodecahedral numbers.
+tetrahedron : touching pairs per skin | all | 6,24,60,108,168,240,324,420 -> no hits
+tetrahedron : touching pairs per skin | from2 | 24,60,108,168,240,324,420 -> no hits
+triangular bipyramid (J12) : touching pairs per skin | all | 9,39,90,159,246,351,474,615 -> no hits
+triangular bipyramid (J12) : touching pairs per skin | from2 | 39,90,159,246,351,474,615 -> no hits
+octahedron : touching pairs per skin | all | 12,48,108,192,300,432,588,768 -> A135453 a(n) = 12*n^2.; A256695 Integer areas A of integer-sided triangles (a, b, c) such that the are
+octahedron : touching pairs per skin | from2 | 48,108,192,300,432,588,768 -> A135453 a(n) = 12*n^2.; A256695 Integer areas A of integer-sided triangles (a, b, c) such that the are
+pentagonal bipyramid (J13) : touching pairs per skin | all | 15,60,135,240,375,540,735,960 -> A064761 a(n) = 15*n^2.
+pentagonal bipyramid (J13) : touching pairs per skin | from2 | 60,135,240,375,540,735,960 -> A064761 a(n) = 15*n^2.
+snub disphenoid (J84) : touching pairs per skin | all | 18,72,162,288,450,648,882,1152 -> A195321 a(n) = 18*n^2.
+snub disphenoid (J84) : touching pairs per skin | from2 | 72,162,288,450,648,882,1152 -> A195321 a(n) = 18*n^2.
+triaugmented triangular prism (J51) : touching pairs per skin | all | 21,84,189,336,525,756,1029,1344 -> A064762 a(n) = 21*n^2.
+triaugmented triangular prism (J51) : touching pairs per skin | from2 | 84,189,336,525,756,1029,1344 -> A064762 a(n) = 21*n^2.
+gyroelongated square bipyramid (J17) : touching pairs per skin | all | 24,96,216,384,600,864,1176,1536 -> A195824 a(n) = 24*n^2.
+gyroelongated square bipyramid (J17) : touching pairs per skin | from2 | 96,216,384,600,864,1176,1536 -> A195824 a(n) = 24*n^2.
+icosahedron : touching pairs per skin | all | 30,120,270,480,750,1080,1470,1920 -> A244636 a(n) = 30*n^2.
+icosahedron : touching pairs per skin | from2 | 120,270,480,750,1080,1470,1920 -> A244636 a(n) = 30*n^2.
+cube : touching pairs per skin | all | 36,120,252,432,660,936,1260,1632 -> no hits
+cube : touching pairs per skin | from2 | 120,252,432,660,936,1260,1632 -> no hits
+dodecahedron : touching pairs per skin | all | 60,240,540,960,1500,2160 -> no hits
+dodecahedron : touching pairs per skin | from2 | 240,540,960,1500,2160 -> no hits
+truncated tetrahedron (control) : touching pairs per skin | all | 48,180,396,696,1080 -> no hits
+truncated tetrahedron (control) : touching pairs per skin | from2 | 180,396,696,1080 -> no hits
