@@ -1,0 +1,18 @@
+edges 15 cos(interior dihedral) = sign*sqrt(c2): [(-1, '1/9'), (1, '1/9')]
+volume: 2 pieces = 16 = one cell of L (regular tiling fills space by volume count + #127)
+  T1     meets triQ1  of the translate     involution False order on patch None stacking plane True
+  T2     meets triQ2  of the translate     involution False order on patch None stacking plane False
+  T3     meets triQ3  of the translate     involution False order on patch None stacking plane False
+  X      meets X      of the inverted copy involution True order on patch 2 stacking plane False
+  hexQ1  meets hexQ1  of the inverted copy involution True order on patch 2 stacking plane True
+  hexQ2  meets hexQ2  of the inverted copy involution True order on patch 2 stacking plane False
+  hexQ3  meets hexQ3  of the inverted copy involution True order on patch 2 stacking plane False
+  triQ1  meets T1     of the translate     involution False order on patch None stacking plane True
+  triQ2  meets T2     of the translate     involution False order on patch None stacking plane False
+  triQ3  meets T3     of the translate     involution False order on patch None stacking plane False
+pinned key (i design): 7 bumps, 7 dents, marks per sub-face {'X': 2, 'hexQ1': 2, 'triQ1': 1, 'T1': 1, 'hexQ2': 2, 'triQ2': 1, 'T2': 1, 'hexQ3': 2, 'triQ3': 1, 'T3': 1}, mates per mark [1]
+  in-layer contacts (7 sub-faces): reach the layer lattice (2,2,0),(2,0,2) and the inverted copies, stay in the layer: True
+pinned key (C2 design): 7 bumps, 7 dents, marks per sub-face {'X': 2, 'hexQ1': 2, 'triQ1': 1, 'T1': 1, 'hexQ2': 2, 'triQ2': 1, 'T2': 1, 'hexQ3': 2, 'triQ3': 1, 'T3': 1}, mates per mark [1]
+  in-layer contacts (7 sub-faces): reach the layer lattice (2,2,0),(2,0,2) and the inverted copies, stay in the layer: True
+controls: mirror contact keyable: False | contact inversion*C3 (order 6 on the patch) keyable: True | contact C3 (order 3) keyable: False
+FINAL ok

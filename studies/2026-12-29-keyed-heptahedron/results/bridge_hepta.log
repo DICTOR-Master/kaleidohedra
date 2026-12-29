@@ -1,0 +1,4 @@
+4 {'chairs': 4096, 'cube_states': 168, 'rd_centre_types': 7, 'hepta_types_diag_(1, 1, 1)': 56, 'hepta_types_diag_(1, 1, -1)': 56, 'hepta_types_diag_(1, -1, 1)': 56, 'hepta_types_diag_(-1, 1, 1)': 56, 'chair_face_contacts_seen_through_cube_pairs': 30, 'inside_P0': True, 'inside_Pstar': True, 'cube_pair_rules': 2664, 'mate_rule_single_valued': True, 'mate_keeps_frame': True} 1s
+stable 3 -> 4: True; cube states 168 (7 cells x 24 frames); marked RDs for the same information 7; marked heptahedra [56]
+one keyed heptahedron, tiling pinned: 6 states per position (3 without mirror copies); needed per position: 168 -> not one piece
+FINAL ok

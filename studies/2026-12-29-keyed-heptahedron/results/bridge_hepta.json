@@ -1,0 +1,32 @@
+{
+ "3": {
+  "chairs": 512,
+  "cube_states": 168,
+  "rd_centre_types": 7,
+  "hepta_types_diag_(1, 1, 1)": 56,
+  "hepta_types_diag_(1, 1, -1)": 56,
+  "hepta_types_diag_(1, -1, 1)": 56,
+  "hepta_types_diag_(-1, 1, 1)": 56,
+  "chair_face_contacts_seen_through_cube_pairs": 30,
+  "inside_P0": true,
+  "inside_Pstar": true,
+  "cube_pair_rules": 2664,
+  "mate_rule_single_valued": true,
+  "mate_keeps_frame": true
+ },
+ "4": {
+  "chairs": 4096,
+  "cube_states": 168,
+  "rd_centre_types": 7,
+  "hepta_types_diag_(1, 1, 1)": 56,
+  "hepta_types_diag_(1, 1, -1)": 56,
+  "hepta_types_diag_(1, -1, 1)": 56,
+  "hepta_types_diag_(-1, 1, 1)": 56,
+  "chair_face_contacts_seen_through_cube_pairs": 30,
+  "inside_P0": true,
+  "inside_Pstar": true,
+  "cube_pair_rules": 2664,
+  "mate_rule_single_valued": true,
+  "mate_keeps_frame": true
+ }
+}

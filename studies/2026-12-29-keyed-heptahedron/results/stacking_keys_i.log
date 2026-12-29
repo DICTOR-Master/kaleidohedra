@@ -1,0 +1,52 @@
+[i] letters: placement R^k and R^k m is h for odd k, c for even k (computed for all 12); plain class of R^k and R^k m = k (computed)
+[i] demand R0   (c): allowed set ['R0'] other motions 0 marks 2
+[i] demand R0m  (c): allowed set ['R0m'] other motions 0 marks 2
+[i] demand R1   (h): CONTRADICTION (no key)
+[i] demand R1m  (h): allowed set ['R1m'] other motions 0 marks 2
+[i] demand R2   (c): allowed set ['R0', 'R2', 'R4'] other motions 0 marks 6
+[i] demand R2m  (c): allowed set ['R2m'] other motions 0 marks 2
+[i] demand R3   (h): CONTRADICTION (no key)
+[i] demand R3m  (h): allowed set ['R3m'] other motions 0 marks 2
+[i] demand R4   (c): allowed set ['R0', 'R2', 'R4'] other motions 0 marks 6
+[i] demand R4m  (c): allowed set ['R4m'] other motions 0 marks 2
+[i] demand R5   (h): CONTRADICTION (no key)
+[i] demand R5m  (h): allowed set ['R5m'] other motions 0 marks 2
+[i] closures run 107, contradictions 24, achievable allowed sets 22 (32s)
+[i] ACHIEVABLE ['R0']: letters c; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R0'], 2 marks per seed)
+[i] ACHIEVABLE ['R0m']: letters c; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R0m'], 2 marks per seed)
+[i] ACHIEVABLE ['R1m']: letters h; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R1m'], 2 marks per seed)
+[i] ACHIEVABLE ['R2m']: letters c; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R2m'], 2 marks per seed)
+[i] ACHIEVABLE ['R3m']: letters h; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R3m'], 2 marks per seed)
+[i] ACHIEVABLE ['R4m']: letters c; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R4m'], 2 marks per seed)
+[i] ACHIEVABLE ['R5m']: letters h; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R5m'], 2 marks per seed)
+[i] ACHIEVABLE ['R0', 'R0m']: letters c; one tiling per word False; plain family = #127 False; contains #127 False (demand ['R0m', 'R0'], 4 marks per seed)
+[i] ACHIEVABLE ['R0', 'R1m']: letters ch; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R1m', 'R0'], 4 marks per seed)
+[i] ACHIEVABLE ['R0', 'R2m']: letters c; one tiling per word False; plain family = #127 False; contains #127 False (demand ['R2m', 'R0'], 4 marks per seed)
+[i] ACHIEVABLE ['R0', 'R3m']: letters ch; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R3m', 'R0'], 4 marks per seed)
+[i] ACHIEVABLE ['R0', 'R4m']: letters c; one tiling per word False; plain family = #127 False; contains #127 False (demand ['R4m', 'R0'], 4 marks per seed)
+[i] ACHIEVABLE ['R0', 'R5m']: letters ch; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R5m', 'R0'], 4 marks per seed)
+[i] ACHIEVABLE ['R0m', 'R3m']: letters ch; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R3m', 'R0m'], 4 marks per seed)
+[i] ACHIEVABLE ['R1m', 'R4m']: letters ch; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R4m', 'R1m'], 4 marks per seed)
+[i] ACHIEVABLE ['R2m', 'R5m']: letters ch; one tiling per word True; plain family = #127 False; contains #127 False (demand ['R5m', 'R2m'], 4 marks per seed)
+[i] ACHIEVABLE ['R0', 'R2', 'R4']: letters c; one tiling per word False; plain family = #127 False; contains #127 False (demand ['R2'], 6 marks per seed)
+[i] ACHIEVABLE ['R0m', 'R2m', 'R4m']: letters c; one tiling per word False; plain family = #127 False; contains #127 False (demand ['R4m', 'R0m'], 6 marks per seed)
+[i] ACHIEVABLE ['R1m', 'R3m', 'R5m']: letters h; one tiling per word False; plain family = #127 False; contains #127 False (demand ['R5m', 'R1m'], 6 marks per seed)
+[i] ACHIEVABLE ['R0', 'R0m', 'R2', 'R2m', 'R4', 'R4m']: letters c; one tiling per word False; plain family = #127 False; contains #127 False (demand ['R4m', 'R2'], 12 marks per seed)
+[i] ACHIEVABLE ['R0', 'R1m', 'R2', 'R3m', 'R4', 'R5m']: letters ch; one tiling per word False; plain family = #127 False; contains #127 True (demand ['R5m', 'R2'], 12 marks per seed)
+[i] ACHIEVABLE ['R0m', 'R1m', 'R2m', 'R3m', 'R4m', 'R5m']: letters ch; one tiling per word False; plain family = #127 False; contains #127 True (demand ['R5m', 'R0m'], 12 marks per seed)
+[i] key for ['R0'] with three seeds: 6 marks {'hexQ1': 2, 'triQ1': 2, 'T1': 2}; allowed set recomputed over all plane motions ['R0'], others 0: ok
+[i] key for ['R0m'] with three seeds: 6 marks {'hexQ1': 2, 'triQ1': 2, 'T1': 2}; allowed set recomputed over all plane motions ['R0m'], others 0: ok
+[i] key for ['R1m'] with three seeds: 6 marks {'hexQ1': 2, 'triQ1': 2, 'T1': 2}; allowed set recomputed over all plane motions ['R1m'], others 0: ok
+[i] key for ['R2m'] with three seeds: 6 marks {'hexQ1': 2, 'triQ1': 2, 'T1': 2}; allowed set recomputed over all plane motions ['R2m'], others 0: ok
+[i] key for ['R3m'] with three seeds: 6 marks {'hexQ1': 2, 'triQ1': 2, 'T1': 2}; allowed set recomputed over all plane motions ['R3m'], others 0: ok
+[i] key for ['R4m'] with three seeds: 6 marks {'hexQ1': 2, 'triQ1': 2, 'T1': 2}; allowed set recomputed over all plane motions ['R4m'], others 0: ok
+[i] key for ['R5m'] with three seeds: 6 marks {'hexQ1': 2, 'triQ1': 2, 'T1': 2}; allowed set recomputed over all plane motions ['R5m'], others 0: ok
+[i] key for ['R0', 'R1m'] with three seeds: 12 marks {'hexQ1': 4, 'triQ1': 4, 'T1': 4}; allowed set recomputed over all plane motions ['R0', 'R1m'], others 0: ok
+[i] key for ['R0', 'R3m'] with three seeds: 12 marks {'hexQ1': 4, 'triQ1': 4, 'T1': 4}; allowed set recomputed over all plane motions ['R0', 'R3m'], others 0: ok
+[i] key for ['R0', 'R5m'] with three seeds: 12 marks {'hexQ1': 4, 'triQ1': 4, 'T1': 4}; allowed set recomputed over all plane motions ['R0', 'R5m'], others 0: ok
+[i] key for ['R0m', 'R3m'] with three seeds: 12 marks {'hexQ1': 4, 'triQ1': 4, 'T1': 4}; allowed set recomputed over all plane motions ['R0m', 'R3m'], others 0: ok
+[i] key for ['R1m', 'R4m'] with three seeds: 12 marks {'hexQ1': 4, 'triQ1': 4, 'T1': 4}; allowed set recomputed over all plane motions ['R1m', 'R4m'], others 0: ok
+[i] key for ['R2m', 'R5m'] with three seeds: 12 marks {'hexQ1': 4, 'triQ1': 4, 'T1': 4}; allowed set recomputed over all plane motions ['R2m', 'R5m'], others 0: ok
+[i] controls on the key for ['R0']: its own placement mates True (must be True); the same slid by (1/7,1/7,0) False (False); placement R0m False (False); no stacking marks at all, slid layer True (True: the plain plane is free)
+34s
+FINAL ok

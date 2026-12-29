@@ -1,0 +1,50 @@
+{
+ "placements_per_core": {
+  "per_corner": 6,
+  "corners": 4,
+  "total": 24,
+  "proper_only": 12
+ },
+ "torus_counts_one_network": {
+  "2": 272,
+  "3": 7515136
+ },
+ "flippable_ring_example": {
+  "period": 3,
+  "corner_taken_per_core": {
+   "(0, 0, 0)": 0,
+   "(0, 0, 1)": 0,
+   "(0, 0, 2)": 0,
+   "(0, 1, 0)": 0,
+   "(0, 1, 1)": 0,
+   "(0, 1, 2)": 0,
+   "(0, 2, 0)": 0,
+   "(0, 2, 1)": 0,
+   "(0, 2, 2)": 0,
+   "(1, 0, 0)": 0,
+   "(1, 0, 1)": 0,
+   "(1, 0, 2)": 0,
+   "(1, 1, 0)": 0,
+   "(1, 1, 1)": 0,
+   "(1, 1, 2)": 0,
+   "(1, 2, 0)": 0,
+   "(1, 2, 1)": 0,
+   "(1, 2, 2)": 0,
+   "(2, 0, 0)": 0,
+   "(2, 0, 1)": 0,
+   "(2, 0, 2)": 2,
+   "(2, 1, 0)": 3,
+   "(2, 1, 1)": 2,
+   "(2, 1, 2)": 3,
+   "(2, 2, 0)": 0,
+   "(2, 2, 1)": 3,
+   "(2, 2, 2)": 2
+  },
+  "ring_cores": {
+   "(2, 0, 1)": 0,
+   "(2, 2, 1)": 3,
+   "(2, 2, 2)": 2
+  }
+ },
+ "consequence": "flip any subset of the translates of the ring: uncountably many tilings by the plain piece with the cubic diamond cores"
+}

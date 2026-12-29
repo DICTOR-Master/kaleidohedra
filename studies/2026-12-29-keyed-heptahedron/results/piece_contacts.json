@@ -1,0 +1,942 @@
+{
+ "dihedral_cos": [
+  "+1/3 (70.53 deg)",
+  "-1/3 (109.47 deg)"
+ ],
+ "sector_control": "the two angles add to exactly 180 degrees: the RD sector lemma of 12 Nov (120+120+120 only) FAILS for this piece",
+ "contacts": [
+  {
+   "design": "i",
+   "face": "T1",
+   "partner_face": "triQ1",
+   "motion": "translate",
+   "lattice": [
+    "0",
+    "2",
+    "2"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": true
+  },
+  {
+   "design": "i",
+   "face": "T2",
+   "partner_face": "triQ2",
+   "motion": "translate",
+   "lattice": [
+    "2",
+    "0",
+    "2"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "i",
+   "face": "T3",
+   "partner_face": "triQ3",
+   "motion": "translate",
+   "lattice": [
+    "2",
+    "2",
+    "0"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "i",
+   "face": "X",
+   "partner_face": "X",
+   "motion": "inverted copy",
+   "lattice": [
+    "0",
+    "0",
+    "0"
+   ],
+   "involution": true,
+   "order_on_patch": 2,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "i",
+   "face": "hexQ1",
+   "partner_face": "hexQ1",
+   "motion": "inverted copy",
+   "lattice": [
+    "0",
+    "-2",
+    "-2"
+   ],
+   "involution": true,
+   "order_on_patch": 2,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": true
+  },
+  {
+   "design": "i",
+   "face": "hexQ2",
+   "partner_face": "hexQ2",
+   "motion": "inverted copy",
+   "lattice": [
+    "-2",
+    "0",
+    "-2"
+   ],
+   "involution": true,
+   "order_on_patch": 2,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "i",
+   "face": "hexQ3",
+   "partner_face": "hexQ3",
+   "motion": "inverted copy",
+   "lattice": [
+    "-2",
+    "-2",
+    "0"
+   ],
+   "involution": true,
+   "order_on_patch": 2,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "i",
+   "face": "triQ1",
+   "partner_face": "T1",
+   "motion": "translate",
+   "lattice": [
+    "0",
+    "-2",
+    "-2"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": true
+  },
+  {
+   "design": "i",
+   "face": "triQ2",
+   "partner_face": "T2",
+   "motion": "translate",
+   "lattice": [
+    "-2",
+    "0",
+    "-2"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "i",
+   "face": "triQ3",
+   "partner_face": "T3",
+   "motion": "translate",
+   "lattice": [
+    "-2",
+    "-2",
+    "0"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "C2",
+   "face": "T1",
+   "partner_face": "triQ1",
+   "motion": "translate",
+   "lattice": [
+    "0",
+    "2",
+    "2"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": true
+  },
+  {
+   "design": "C2",
+   "face": "T2",
+   "partner_face": "triQ2",
+   "motion": "translate",
+   "lattice": [
+    "2",
+    "0",
+    "2"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "C2",
+   "face": "T3",
+   "partner_face": "triQ3",
+   "motion": "translate",
+   "lattice": [
+    "2",
+    "2",
+    "0"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "C2",
+   "face": "X",
+   "partner_face": "X",
+   "motion": "inverted copy",
+   "lattice": [
+    "0",
+    "0",
+    "0"
+   ],
+   "involution": true,
+   "order_on_patch": 2,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "C2",
+   "face": "hexQ1",
+   "partner_face": "hexQ1",
+   "motion": "inverted copy",
+   "lattice": [
+    "0",
+    "-2",
+    "-2"
+   ],
+   "involution": true,
+   "order_on_patch": 2,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": true
+  },
+  {
+   "design": "C2",
+   "face": "hexQ2",
+   "partner_face": "hexQ3",
+   "motion": "inverted copy",
+   "lattice": [
+    "-2",
+    "0",
+    "-2"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "C2",
+   "face": "hexQ3",
+   "partner_face": "hexQ2",
+   "motion": "inverted copy",
+   "lattice": [
+    "-2",
+    "-2",
+    "0"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "C2",
+   "face": "triQ1",
+   "partner_face": "T1",
+   "motion": "translate",
+   "lattice": [
+    "0",
+    "-2",
+    "-2"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": true
+  },
+  {
+   "design": "C2",
+   "face": "triQ2",
+   "partner_face": "T2",
+   "motion": "translate",
+   "lattice": [
+    "-2",
+    "0",
+    "-2"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  },
+  {
+   "design": "C2",
+   "face": "triQ3",
+   "partner_face": "T3",
+   "motion": "translate",
+   "lattice": [
+    "-2",
+    "-2",
+    "0"
+   ],
+   "involution": false,
+   "order_on_patch": null,
+   "fixes_patch_pointwise": false,
+   "on_stacking_plane": false
+  }
+ ],
+ "pinned_key_i": {
+  "bumps": 7,
+  "dents": 7,
+  "per_subface": {
+   "X": 2,
+   "hexQ1": 2,
+   "triQ1": 1,
+   "T1": 1,
+   "hexQ2": 2,
+   "triQ2": 1,
+   "T2": 1,
+   "hexQ3": 2,
+   "triQ3": 1,
+   "T3": 1
+  },
+  "every_mark_has_exactly_one_mate": true,
+  "triples": [
+   [
+    "T3",
+    1,
+    [
+     [
+      "493/210",
+      "353/150",
+      "368/525"
+     ],
+     [
+      "283/120",
+      "209/90",
+      "49/72"
+     ],
+     [
+      "242/105",
+      "47/20",
+      "55/84"
+     ]
+    ]
+   ],
+   [
+    "T3",
+    -1,
+    [
+     [
+      "73/210",
+      "53/150",
+      "368/525"
+     ],
+     [
+      "43/120",
+      "29/90",
+      "49/72"
+     ],
+     [
+      "32/105",
+      "7/20",
+      "55/84"
+     ]
+    ]
+   ],
+   [
+    "T2",
+    1,
+    [
+     [
+      "493/210",
+      "368/525",
+      "353/150"
+     ],
+     [
+      "283/120",
+      "49/72",
+      "209/90"
+     ],
+     [
+      "242/105",
+      "55/84",
+      "47/20"
+     ]
+    ]
+   ],
+   [
+    "T2",
+    -1,
+    [
+     [
+      "73/210",
+      "368/525",
+      "53/150"
+     ],
+     [
+      "43/120",
+      "49/72",
+      "29/90"
+     ],
+     [
+      "32/105",
+      "55/84",
+      "7/20"
+     ]
+    ]
+   ],
+   [
+    "T1",
+    1,
+    [
+     [
+      "368/525",
+      "493/210",
+      "353/150"
+     ],
+     [
+      "49/72",
+      "283/120",
+      "209/90"
+     ],
+     [
+      "55/84",
+      "242/105",
+      "47/20"
+     ]
+    ]
+   ],
+   [
+    "T1",
+    -1,
+    [
+     [
+      "368/525",
+      "73/210",
+      "53/150"
+     ],
+     [
+      "49/72",
+      "43/120",
+      "29/90"
+     ],
+     [
+      "55/84",
+      "32/105",
+      "7/20"
+     ]
+    ]
+   ],
+   [
+    "hexQ3",
+    1,
+    [
+     [
+      "71/70",
+      "176/175",
+      "101/50"
+     ],
+     [
+      "41/40",
+      "347/360",
+      "179/90"
+     ],
+     [
+      "34/35",
+      "439/420",
+      "121/60"
+     ]
+    ]
+   ],
+   [
+    "hexQ3",
+    -1,
+    [
+     [
+      "69/70",
+      "174/175",
+      "99/50"
+     ],
+     [
+      "39/40",
+      "373/360",
+      "181/90"
+     ],
+     [
+      "36/35",
+      "401/420",
+      "119/60"
+     ]
+    ]
+   ],
+   [
+    "hexQ2",
+    1,
+    [
+     [
+      "71/70",
+      "101/50",
+      "176/175"
+     ],
+     [
+      "41/40",
+      "179/90",
+      "347/360"
+     ],
+     [
+      "34/35",
+      "121/60",
+      "439/420"
+     ]
+    ]
+   ],
+   [
+    "hexQ2",
+    -1,
+    [
+     [
+      "69/70",
+      "99/50",
+      "174/175"
+     ],
+     [
+      "39/40",
+      "181/90",
+      "373/360"
+     ],
+     [
+      "36/35",
+      "119/60",
+      "401/420"
+     ]
+    ]
+   ],
+   [
+    "hexQ1",
+    1,
+    [
+     [
+      "141/70",
+      "51/50",
+      "174/175"
+     ],
+     [
+      "81/40",
+      "89/90",
+      "373/360"
+     ],
+     [
+      "69/35",
+      "61/60",
+      "401/420"
+     ]
+    ]
+   ],
+   [
+    "hexQ1",
+    -1,
+    [
+     [
+      "139/70",
+      "49/50",
+      "176/175"
+     ],
+     [
+      "79/40",
+      "91/90",
+      "347/360"
+     ],
+     [
+      "71/35",
+      "59/60",
+      "439/420"
+     ]
+    ]
+   ],
+   [
+    "X",
+    1,
+    [
+     [
+      "141/70",
+      "351/175",
+      "99/50"
+     ],
+     [
+      "81/40",
+      "707/360",
+      "181/90"
+     ],
+     [
+      "69/35",
+      "859/420",
+      "119/60"
+     ]
+    ]
+   ],
+   [
+    "X",
+    -1,
+    [
+     [
+      "139/70",
+      "349/175",
+      "101/50"
+     ],
+     [
+      "79/40",
+      "733/360",
+      "179/90"
+     ],
+     [
+      "71/35",
+      "821/420",
+      "121/60"
+     ]
+    ]
+   ]
+  ]
+ },
+ "layer_connected_i": true,
+ "pinned_key_C2": {
+  "bumps": 7,
+  "dents": 7,
+  "per_subface": {
+   "X": 2,
+   "hexQ1": 2,
+   "triQ1": 1,
+   "T1": 1,
+   "hexQ2": 2,
+   "triQ2": 1,
+   "T2": 1,
+   "hexQ3": 2,
+   "triQ3": 1,
+   "T3": 1
+  },
+  "every_mark_has_exactly_one_mate": true,
+  "triples": [
+   [
+    "T3",
+    1,
+    [
+     [
+      "493/210",
+      "353/150",
+      "368/525"
+     ],
+     [
+      "283/120",
+      "209/90",
+      "49/72"
+     ],
+     [
+      "242/105",
+      "47/20",
+      "55/84"
+     ]
+    ]
+   ],
+   [
+    "T3",
+    -1,
+    [
+     [
+      "73/210",
+      "53/150",
+      "368/525"
+     ],
+     [
+      "43/120",
+      "29/90",
+      "49/72"
+     ],
+     [
+      "32/105",
+      "7/20",
+      "55/84"
+     ]
+    ]
+   ],
+   [
+    "T2",
+    1,
+    [
+     [
+      "493/210",
+      "368/525",
+      "353/150"
+     ],
+     [
+      "283/120",
+      "49/72",
+      "209/90"
+     ],
+     [
+      "242/105",
+      "55/84",
+      "47/20"
+     ]
+    ]
+   ],
+   [
+    "T2",
+    -1,
+    [
+     [
+      "73/210",
+      "368/525",
+      "53/150"
+     ],
+     [
+      "43/120",
+      "49/72",
+      "29/90"
+     ],
+     [
+      "32/105",
+      "55/84",
+      "7/20"
+     ]
+    ]
+   ],
+   [
+    "T1",
+    1,
+    [
+     [
+      "368/525",
+      "493/210",
+      "353/150"
+     ],
+     [
+      "49/72",
+      "283/120",
+      "209/90"
+     ],
+     [
+      "55/84",
+      "242/105",
+      "47/20"
+     ]
+    ]
+   ],
+   [
+    "T1",
+    -1,
+    [
+     [
+      "368/525",
+      "73/210",
+      "53/150"
+     ],
+     [
+      "49/72",
+      "43/120",
+      "29/90"
+     ],
+     [
+      "55/84",
+      "32/105",
+      "7/20"
+     ]
+    ]
+   ],
+   [
+    "hexQ3",
+    1,
+    [
+     [
+      "71/70",
+      "176/175",
+      "101/50"
+     ],
+     [
+      "41/40",
+      "347/360",
+      "179/90"
+     ],
+     [
+      "34/35",
+      "439/420",
+      "121/60"
+     ]
+    ]
+   ],
+   [
+    "hexQ3",
+    -1,
+    [
+     [
+      "69/70",
+      "99/50",
+      "174/175"
+     ],
+     [
+      "39/40",
+      "181/90",
+      "373/360"
+     ],
+     [
+      "36/35",
+      "119/60",
+      "401/420"
+     ]
+    ]
+   ],
+   [
+    "hexQ2",
+    1,
+    [
+     [
+      "71/70",
+      "101/50",
+      "176/175"
+     ],
+     [
+      "41/40",
+      "179/90",
+      "347/360"
+     ],
+     [
+      "34/35",
+      "121/60",
+      "439/420"
+     ]
+    ]
+   ],
+   [
+    "hexQ2",
+    -1,
+    [
+     [
+      "69/70",
+      "174/175",
+      "99/50"
+     ],
+     [
+      "39/40",
+      "373/360",
+      "181/90"
+     ],
+     [
+      "36/35",
+      "401/420",
+      "119/60"
+     ]
+    ]
+   ],
+   [
+    "hexQ1",
+    1,
+    [
+     [
+      "141/70",
+      "51/50",
+      "174/175"
+     ],
+     [
+      "81/40",
+      "89/90",
+      "373/360"
+     ],
+     [
+      "69/35",
+      "61/60",
+      "401/420"
+     ]
+    ]
+   ],
+   [
+    "hexQ1",
+    -1,
+    [
+     [
+      "139/70",
+      "176/175",
+      "49/50"
+     ],
+     [
+      "79/40",
+      "347/360",
+      "91/90"
+     ],
+     [
+      "71/35",
+      "439/420",
+      "59/60"
+     ]
+    ]
+   ],
+   [
+    "X",
+    1,
+    [
+     [
+      "141/70",
+      "351/175",
+      "99/50"
+     ],
+     [
+      "81/40",
+      "707/360",
+      "181/90"
+     ],
+     [
+      "69/35",
+      "859/420",
+      "119/60"
+     ]
+    ]
+   ],
+   [
+    "X",
+    -1,
+    [
+     [
+      "139/70",
+      "101/50",
+      "349/175"
+     ],
+     [
+      "79/40",
+      "179/90",
+      "733/360"
+     ],
+     [
+      "71/35",
+      "121/60",
+      "821/420"
+     ]
+    ]
+   ]
+  ]
+ },
+ "layer_connected_C2": true,
+ "controls": {
+  "mirror_contact_keyable": false,
+  "order6_contact_keyable": true,
+  "order3_contact_keyable": false
+ }
+}

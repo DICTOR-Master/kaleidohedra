@@ -1,0 +1,10 @@
+placements of H on one core, by corner taken: [6, 6, 6, 6] total 24
+corner tetrahedra of one core differ by 0 and the three lattice basis vectors: tetrahedron y is shared by the cores y, y-e1, y-e2, y-e3
+regular tiling: alternating closed paths up to 16 edges: 0
+torus n = 2: 8 cores per network, coverings of one network 272; tilings on this torus (both networks) 73984; geometric mean of choices per core 2.0152
+torus n = 3: 27 cores per network, coverings of one network 7515136; tilings on this torus (both networks) 56477269098496; geometric mean of choices per core 1.7975
+control n = 1: 1 (expected 1: one core, one tetrahedron class; the four directions coincide)
+true rings of six (with a choice of alternate edges) in the n = 3 torus graph: 648
+first 20000 coverings of the n = 3 torus: 18809 contain a flippable true ring of six; the regular covering has 0 (control: must be 0)
+example: periodic covering (period 3 in each lattice direction) with a flippable ring; corner taken by the three ring cores: {'(2, 0, 1)': 0, '(2, 2, 1)': 3, '(2, 2, 2)': 2}
+FINAL ok
