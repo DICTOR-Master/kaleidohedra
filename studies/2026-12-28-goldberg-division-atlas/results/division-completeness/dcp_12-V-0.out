@@ -1,0 +1,33 @@
+== parent 12-V-0: F12 E24 (12)0-68, one exact member (dc_parents.json), 6 x volume 20; symmetry group |4|2-x2,2+x1 of order 4 (all isometries; signed permutations about the centre ('0', '1/14', '0'))
+== 5 subgroups in 5 classes
+   class  0 |1|                                          1 conjugate(s), 0 axis points, 0 mirrors, inversion no
+   class  1 |2|2+x1                                      1 conjugate(s), 2 axis points, 0 mirrors, inversion no
+   class  2 |2|2-x1                                      1 conjugate(s), 0 axis points, 1 mirrors, inversion no
+   class  3 |2|2-x1                                      1 conjugate(s), 0 axis points, 1 mirrors, inversion no
+   class  4 |4|2-x2,2+x1                                 1 conjugate(s), 2 axis points, 2 mirrors, inversion no
+== class D: 0 cones (up to G, by fraction): 
+== L-B wedges with reflective walls: 2 mirrors, 1 two-fold axes, 3 wall pairs, 1 cones up to G: 1/4 [(0, 0, 1), (1, 0, 0)]
+== 1/2 H half-space, plane through the 2-fold axis (0, 1, 0): 14 forms, 5 strata samples, 0 degenerate, every other member certified by the tiling test
+== 1/2 H half-space, plane through the 2-fold axis (0, 1, 0): 14 forms, 5 strata samples, 0 degenerate, every other member certified by the tiling test
+== 1/2 H half-space, normal (1, 0, 0) reversed by a symmetry: 0 forms, 1 strata samples, 0 degenerate, every other member certified by the tiling test
+== 1/2 H half-space, normal (0, 0, 1) reversed by a symmetry: 0 forms, 1 strata samples, 0 degenerate, every other member certified by the tiling test
+== F (one free corner orbit): 0 candidate symbols, 0 realised, cells left open 0
+== COMPLETE LIST for 12-V-0: 6 (fraction, formula) pairs, 6 combinatorial types with their fraction; by fraction: 1/2: 5, 1/4: 1
+   1/2   F10 E20 1072-48                = 10-XV                                      [H] subgroup classes [1]
+   1/2   F10 E21 1090-3(10)             = 10-XVI                                     [H] subgroup classes [1]
+   1/2   F11 E24 100343-3(12)           (no printed row)                             [H] subgroup classes [1]
+   1/2   F8 E16 1052-28                 = 8-VIII, 8-XIV, 8-XXI-1, 8-XXII-1, 8-XXIII-1 [H] subgroup classes [1, 2, 4]
+   1/2   F9 E16 54-54                   = 9-I-1, 9-I-2, 9-I-3, 9-II, 9-X-2, 9-XI-0, 9-XII-0 [H] subgroup classes [1, 3, 4]
+   1/4   F7 E13 133-26                  (no printed row)                             [L-B] subgroup classes [4]
+== control 1 (must fail): pairs left when one subgroup class is not allowed to carry a division
+   without class 1 |2|2+x1: 3 pairs, not 6
+   without class 4 |4|2-x2,2+x1: 5 pairs, not 6
+   control 1 can fail, as it must: 2 of 5 classes change the count
+== control 2: atlas run 1 has 5 pairs; in the complete list 5; atlas pairs NOT in the list: []; in the list and not in the atlas run: 1
+== control 3: hand families F1-F3 of dc_families.py that exist in G in the fixed frame: 0 pairs with a free corner, not found by the machine: []; 0 with the corner on an axis, not in the list: []
+== control 4: brute force over convex polygons with 3 to 5 corners on 40 sample orbits (all classes of order >= 3): 0 tilings, pairs not in the list: none [0s]
+== control 5: Part IV/V engine (parent F12 E24 (12)0-68): 6 type examples agree in formula and volume, 0 differ, 0 with walls in a quadratic field not rebuilt
+== Goldberg rows with this parent and a printed formula (the formula at the fraction, for THIS member of the parent):
+   9-XI-0: 1/2, 54-54: FOUND at its fraction
+== every listed part has exactly 1/k of the parent volume (exact) and a subgroup that permutes its k images (exact tiling test): 6 of 6 types; samples 13
+FINAL ok (0s)

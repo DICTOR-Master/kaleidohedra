@@ -49,6 +49,9 @@ def quad_samples(fam, V, E):
         assert f(2, 3) == ev(2, 3) and f(-5, 7) == ev(-5, 7) and f(Fr(1, 3), -4) == ev(Fr(1, 3), -4), 'not of degree two'
         c = (c0, c1, c2, c3, c4, c5)
         if not any(c[1:]): continue
+        A0_ = (dot(e1, e1), 2 * dot(e1, e2), dot(e2, e2))
+        if c0 == 0 and c1 == 0 and c2 == 0 and c3 != 0 and c3 * A0_[1] == c4 * A0_[0] and c3 * A0_[2] == c5 * A0_[0]:
+            continue    # a multiple of |x e1 + y e2|^2: zero at the origin only (p on the axis, not a free corner), one sign elsewhere (29 Dec, pencil cube)
         L = 1
         for x in c: L = L * x.denominator // math.gcd(L, x.denominator)
         w = [int(x * L) for x in c]; g = 0

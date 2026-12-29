@@ -3474,7 +3474,8 @@
    "7-xiv",
    "double rhombic dodecahedron",
    "TO CHECK"
-  ]
+  ],
+  "note": "Census 29 Dec 2026: a part of Federico type F25 (the number printed for this row; the rebuild is F22) occurs as 1/24 of the truncated octahedron and 1/12 of 16-I."
  },
  "7-XXVII": {
   "symbol": "7-XXVII",
@@ -3751,7 +3752,8 @@
   "root_chain": [
    "rectangular cell 12-ii",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": "Division completeness (29 Dec 2026, one member, cell12H(1, 3/2, 1/2, 1/3, 1)): 33 (fraction, formula) pairs; a half by a central plane is 12-faced with formula 10020315-1(18), not printed by Goldberg; candidate, prior art not cleared (Koch 1973, Engel 1981 unread)."
  },
  "12-II-0": {
   "symbol": "12-II-0",
@@ -3769,7 +3771,8 @@
    "12-ii-0",
    "rectangular cell 12-ii",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": "Division completeness (29 Dec 2026, one member): 22 pairs; a half by a central plane is 12-faced with formula 10000434-3(14), not printed by Goldberg; candidate, prior art not cleared."
  },
  "12-III": {
   "symbol": "12-III",

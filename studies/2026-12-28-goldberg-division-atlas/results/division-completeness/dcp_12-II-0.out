@@ -1,0 +1,67 @@
+== parent 12-II-0: F12 E24 (12)0-68, one exact member (dc_parents.json), 6 x volume 30; symmetry group |8|2-x4,2+x3 of order 8 (all isometries; signed permutations about the centre ('0', '0', '0'))
+== 16 subgroups in 16 classes
+   class  0 |1|                                          1 conjugate(s), 0 axis points, 0 mirrors, inversion no
+   class  1 |2|2-x1                                      1 conjugate(s), 0 axis points, 0 mirrors, inversion yes
+   class  2 |2|2+x1                                      1 conjugate(s), 2 axis points, 0 mirrors, inversion no
+   class  3 |2|2+x1                                      1 conjugate(s), 2 axis points, 0 mirrors, inversion no
+   class  4 |2|2-x1                                      1 conjugate(s), 0 axis points, 1 mirrors, inversion no
+   class  5 |2|2+x1                                      1 conjugate(s), 2 axis points, 0 mirrors, inversion no
+   class  6 |2|2-x1                                      1 conjugate(s), 0 axis points, 1 mirrors, inversion no
+   class  7 |2|2-x1                                      1 conjugate(s), 0 axis points, 1 mirrors, inversion no
+   class  8 |4|2-x2,2+x1                                 1 conjugate(s), 2 axis points, 1 mirrors, inversion yes
+   class  9 |4|2-x2,2+x1                                 1 conjugate(s), 2 axis points, 1 mirrors, inversion yes
+   class 10 |4|2-x2,2+x1                                 1 conjugate(s), 2 axis points, 1 mirrors, inversion yes
+   class 11 |4|2+x3                                      1 conjugate(s), 6 axis points, 0 mirrors, inversion no
+   class 12 |4|2-x2,2+x1                                 1 conjugate(s), 2 axis points, 2 mirrors, inversion no
+   class 13 |4|2-x2,2+x1                                 1 conjugate(s), 2 axis points, 2 mirrors, inversion no
+   class 14 |4|2-x2,2+x1                                 1 conjugate(s), 2 axis points, 2 mirrors, inversion no
+   class 15 |8|2-x4,2+x3                                 1 conjugate(s), 6 axis points, 3 mirrors, inversion yes
+== class D: 1 cones (up to G, by fraction): 1/8 [(-1, 0, 0), (0, -1, 0), (0, 0, -1)]
+== L-B wedges with reflective walls: 3 mirrors, 3 two-fold axes, 9 wall pairs, 3 cones up to G: 1/4 [(0, 1, 0), (1, 0, 0)], 1/4 [(0, 0, 1), (1, 0, 0)], 1/4 [(0, 0, 1), (0, 1, 0)]
+== H (inversion in G: every central plane): 7 great circles (corners of the parent), cells (v, a, f) (34, 72, 40), one sample each
+== 1/4 L-C quarter: half n = (-1, 0, 0) (2-fold axis), halved by any plane through the axis: 9 forms, 7 strata samples, 0 degenerate, every other member certified by the tiling test
+== 1/4 L-C quarter: half n = (-1, 0, 0) (2-fold axis), halved by any plane through the axis: 9 forms, 7 strata samples, 0 degenerate, every other member certified by the tiling test
+== 1/4 L-C quarter: half n = (0, -1, 0) (2-fold axis), halved by any plane through the axis: 9 forms, 7 strata samples, 0 degenerate, every other member certified by the tiling test
+== 1/4 L-C quarter: half n = (0, -1, 0) (2-fold axis), halved by any plane through the axis: 9 forms, 7 strata samples, 0 degenerate, every other member certified by the tiling test
+== 1/4 L-C quarter: half n = (0, 0, -1) (2-fold axis), halved by any plane through the axis: 9 forms, 5 strata samples, 0 degenerate, every other member certified by the tiling test
+== 1/4 L-C quarter: half n = (0, 0, -1) (2-fold axis), halved by any plane through the axis: 9 forms, 5 strata samples, 0 degenerate, every other member certified by the tiling test
+== F class 11 |4|2+x3: 1 symbols, realised 1, cells (v, a, f) (6, 12, 8), OPEN 0, parent samples 568 (0 in a quadratic field), pairs 3 [1s]
+      generic p (p, g0.p, g1.p): parts [4]
+== F class 15 |8|2-x4,2+x3: 9 symbols, realised 0, cells (v, a, f) (6, 12, 8), OPEN 0, parent samples 0 (0 in a quadratic field), pairs 0 [1s]
+== F (one free corner orbit): 10 candidate symbols, 1 realised, cells left open 0
+== COMPLETE LIST for 12-II-0: 22 (fraction, formula) pairs, 22 combinatorial types with their fraction; by fraction: 1/2: 11, 1/4: 10, 1/8: 1
+   1/2   F10 E19 1054-56                = 10-XIV                                     [H] subgroup classes [1]
+   1/2   F10 E20 1072-129               (no printed row)                             [H] subgroup classes [1]
+   1/2   F10 E20 1072-48                = 10-XV                                      [H] subgroup classes [1, 3, 5, 9, 10]
+   1/2   F10 E20 1153-48                = 10-XVII                                    [H] subgroup classes [1, 2, 8]
+   1/2   F10 E21 1090-3(10)             = 10-XVI                                     [H] subgroup classes [1, 3, 5, 9, 10]
+   1/2   F11 E23 100244-4(10)           (no printed row)                             [H] subgroup classes [1]
+   1/2   F11 E24 100343-3(12)           (no printed row)                             [H] subgroup classes [1, 3, 5, 9, 10]
+   1/2   F12 E27 10000434-3(14)         (no printed row)                             [H] subgroup classes [1]
+   1/2   F8 E16 1052-28                 = 8-VIII, 8-XIV, 8-XXI-1, 8-XXII-1, 8-XXIII-1 [H] subgroup classes [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15]
+   1/2   F9 E16 54-54                   = 9-I-1, 9-I-2, 9-I-3, 9-II, 9-X-2, 9-XI-0, 9-XII-0 [H] subgroup classes [1, 2, 3, 5, 7, 8, 9, 10, 11, 13, 14, 15]
+   1/2   F9 E18 1062-38                 (no printed row)                             [H] subgroup classes [1]
+   1/4   F10 E22 12124-2(12)            (no printed row)                             [F] subgroup classes [11]
+   1/4   F6 E11 42-16                   (no printed row)                             [L-B, L-C] subgroup classes [9, 10, 11, 12, 15]
+   1/4   F7 E11 16-42                   (no printed row)                             [L-C] subgroup classes [8, 11]
+   1/4   F7 E13 133-26                  (no printed row)                             [L-B, L-C] subgroup classes [8, 9, 10, 11, 13, 14, 15]
+   1/4   F7 E13 52-26                   (no printed row)                             [L-C] subgroup classes [9, 10, 11]
+   1/4   F7 E14 151-18                  (no printed row)                             [L-C] subgroup classes [9, 10, 11]
+   1/4   F8 E15 143-36                  = 8-VII-1, 8-VII-2, 8-VII-3, 8-XIII, 8-XXXII [L-C] subgroup classes [8, 11]
+   1/4   F8 E17 1232-1(10)              = 8-XV                                       [L-C] subgroup classes [9, 10, 11]
+   1/4   F9 E17 153-46                  = 9-XXII                                     [F] subgroup classes [11]
+   1/4   F9 E19 270-2(10)               = 9-XI-2, 9-XXI-1, 9-XXII-1                  [F] subgroup classes [11]
+   1/8   F6 E11 42-16                   (no printed row)                             [D] subgroup classes [15]
+== control 1 (must fail): pairs left when one subgroup class is not allowed to carry a division
+   without class 1 |2|2-x1: 17 pairs, not 22
+   without class 11 |4|2+x3: 19 pairs, not 22
+   without class 15 |8|2-x4,2+x3: 21 pairs, not 22
+   control 1 can fail, as it must: 3 of 16 classes change the count
+== control 2: atlas run 1 has 13 pairs; in the complete list 13; atlas pairs NOT in the list: []; in the list and not in the atlas run: 9
+== control 3: hand families F1-F3 of dc_families.py that exist in G in the fixed frame: 3 pairs with a free corner, not found by the machine: []; 0 with the corner on an axis, not in the list: []
+== control 4: brute force over convex polygons with 3 to 5 corners on 584 sample orbits (all classes of order >= 3): 216 tilings, pairs not in the list: none [2s]
+== control 5: Part IV/V engine (parent F12 E24 (12)0-68): 22 type examples agree in formula and volume, 0 differ, 0 with walls in a quadratic field not rebuilt
+== Goldberg rows with this parent and a printed formula (the formula at the fraction, for THIS member of the parent):
+   9-X-2: 1/2, 54-54: FOUND at its fraction
+== every listed part has exactly 1/k of the parent volume (exact) and a subgroup that permutes its k images (exact tiling test): 22 of 22 types; samples 756
+FINAL ok (2s)

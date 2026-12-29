@@ -602,3 +602,135 @@ dc_list_TO.json, dc_discrete_Oh.json (86 s). Needs sympy (factoring only).
 
 **Credits.** As in the section above; arrangements of great circles: classical (Grünbaum, Arrangements and Spreads, 1972).
 With Claude (Anthropic).
+
+## Division completeness for the other eight parents, and the new-types census (29 Dec)
+DICTO, 29 Dec 2026: "have we done every cut of Goldberg in every combination... have we found many new solids unmentioned by
+Goldberg in this manner, but perhaps discovered by others". Purpose: (A) the complete list of divisions for the eight atlas
+parents that had only the atlas search; (B) a count, by face number, of the part types Goldberg did not print, with a
+prior-art check. Result in one line: **the eight lists are complete under the STRICT reading (179 pairs in all); over the ten
+parents there are 337 different combinatorial types of parts, of which 246 are not printed by Goldberg in the rows we hold;
+no later source we could read lists any of them; Koch 1973 and Engel 1981 could not be read, so "found by others" stays open.**
+
+**Known / new.** Known: the method (isohedral tilings of the sphere, Grünbaum and Shephard 1981; orbit count, Thurston,
+Conway; the theorem and its proof are those of the two sections above, unchanged). New here: the same routine run for the
+eight further parents, the type of every part by an exact canonical code, and the census. Every part is a congruent part of a
+space-filler, so it fills space; that is all that is claimed of a "new" type.
+
+**Scope (say so).** Each parent is ONE exact member of its family, the member the atlas used (scripts/dc_parents.json,
+written from the Part V engine): pencil cube (corners (+-1, +-1, +-1), (0, 0, +-2)), symmetric hexagonal prism
+hexprismH(1, 1/2, 1/2, 2), ten-of-diamonds, 12-II = cell12H(1, 3/2, 1/2, 1/3, 1), 12-II-0 (same with L = 0), 12-V = trapH(2, 2),
+12-V-0 = trapH(0, 0), and the 11-faced half of 16-I by a coordinate plane (type 2036-66). Another member of a family can have
+another list. Reading: STRICT (k convex congruent parts permuted transitively by a subgroup of the parent's symmetry group);
+central planes by Lemma 1. The full isometry group of each member was computed independently (all maps fixing the centre that
+permute the corners) and equals its group of signed permutations: orders 16, 8, 8, 8, 8, 4, 4, 4.
+Classes H, L-A, L-B, L-C (half-spaces and wedges) rest on the hand Lemma 3, as before; every listed cone of these classes
+is certified by the exact tiling test. Classes D and F are machine enumerations (every subgroup class; sphere_cells.py).
+One addition to the routine: with the inversion in the group every central plane halves, and the halves are read at one
+sample in every cell of the arrangement of the great circles v-perp (v a corner), on the whole sphere.
+
+**(A) The lists (scripts/dc_parents.py; results/division-completeness/dcp_<parent>.out and .json; FINAL ok for all).**
+
+| parent (one member) | group, order | volume | subgroups / classes | pairs (fraction, formula) | types | by fraction |
+|---|---|---|---|---|---|---|
+| 11-faced half of 16-I | C2v, 4 | 32 | 5 / 5 | 7 | 7 | 1/2: 6, 1/4: 1 |
+| pencil cube | D4h, 16 | 32/3 | 35 / 27 | 35 | 37 | 1/2: 7, 1/4: 18, 1/8: 9, 1/16: 1 |
+| symmetric hexagonal prism | D2h, 8 | 6 | 16 / 16 | 26 | 26 | 1/2: 10, 1/4: 15, 1/8: 1 |
+| ten-of-diamonds | D2d, 8 | 4/3 | 10 / 8 | 41 | 47 | 1/2: 6, 1/4: 30, 1/8: 5 |
+| 12-II | D2h, 8 | 17 | 16 / 16 | 33 | 36 | 1/2: 19, 1/4: 13, 1/8: 1 |
+| 12-II-0 | D2h, 8 | 5 | 16 / 16 | 22 | 22 | 1/2: 11, 1/4: 10, 1/8: 1 |
+| 12-V | C2v, 4 | 58/3 | 5 / 5 | 9 | 9 | 1/2: 8, 1/4: 1 |
+| 12-V-0 | C2v, 4 | 10/3 | 5 / 5 | 6 | 6 | 1/2: 5, 1/4: 1 |
+
+Volumes are exact, in the units of dc_parents.json; every listed part has exactly 1/k of it. The pairs, each with its class,
+the subgroup classes that carry it and the printed rows with the same formula, are in the .out files (section COMPLETE LIST).
+Against atlas run 1: every atlas pair is in the list (6, 15, 16, 9, 20, 13, 5, 5); the lists add 1, 20, 10, 32, 13, 9, 4, 1.
+Printed rows of these parents with a formula: all found at their fraction for these members (8-XII, 8-XXXV, 9-II, 9-II-0,
+10-XIII; 8-IV, 9-III; 8-X, 8-XI, 9-VII; 8-IX, 9-X, 9-X-1, 10-XXI; 9-X-2; 8-XX, 9-XI-1, 9-XI-2, 10-XX; 9-XI-0; 9-XX), except
+8-XXXVI (2024-28), which occurs at no fraction of the 11-faced half, as Theorem B above says. 8-X and 8-XI (quarters of the
+ten-of-diamonds), which atlas run 1 did not reach, are found. The four seven-faced pencil-cube rows without a printed formula
+are found as Federico types: 7-XXXII (F18) at 1/2, 7-XXXIII (F22) and 7-XXXV (F40) at 1/4, 7-XXXIV (F36) at 1/8.
+
+**Controls.** Pass: FINAL ok for the eight; no open cell; exact volumes; every atlas pair found; the hand families F1-F3
+give nothing outside the lists; brute force over polygons on sample orbits (40 to 2188 orbits per parent) finds no tiling
+outside the lists; one example of every type rebuilt by the Part IV/V engine agrees in formula and volume (190 of 190, none
+with irrational walls). Regression: the same script on the truncated octahedron and on 16-I gives exactly the recorded lists
+(163 and 73 pairs; 183 and 75 types). Must fail, and do (a subgroup class not allowed to carry a division): 11-faced half
+without C2: 3 not 7; pencil cube without D2 (class 11): 32 not 35, without D4: 32; hexagonal prism without the inversion
+class: 24 not 26, without D2: 17; ten-of-diamonds without D2: 30 not 41, without S4: 33; 12-II without the inversion class:
+22 not 33; 12-II-0: 17 not 22; 12-V without C2: 3 not 9; 12-V-0: 3 not 6.
+
+**(B) Census (scripts/dc_census.py; results/division-completeness/census.out, census.json; FINAL ok).** A type is the
+combinatorial type of a part: the canonical code of its edge graph with its embedding, mirror images identified (exact).
+Compared with Goldberg by structure where we hold the structure, by formula otherwise: 5 faces (both types are his); 6 faces
+(the rebuilt rows of the 5 Dec study); 7 faces (Federico number, read exactly from Federico 1975 Table I by faces,
+vertices, automorphisms and spanning trees, against Goldberg's sixteen numbers); 8 faces (rebuilt rows by the same four
+invariants, the other rows by printed formula); 9 to 12 faces (printed formulas of Parts V to VII); 13 and more (1979 table
+with the corrected rows).
+
+| faces | types | Goldberg's type | formula printed, type not decided | new, formula printed | new formula | NEW |
+|---|---|---|---|---|---|---|
+| 5 | 2 | 2 | 0 | 0 | 0 | 0 |
+| 6 | 6 | 6 | 0 | 0 | 0 | 0 |
+| 7 | 19 | 15 | 0 | 1 | 3 | 4 |
+| 8 | 47 | 16 | 7 | 7 | 17 | 24 |
+| 9 | 78 | 0 | 26 | 0 | 52 | 52 |
+| 10 | 95 | 0 | 15 | 0 | 80 | 80 |
+| 11 | 61 | 0 | 0 | 0 | 61 | 61 |
+| 12 | 23 | 0 | 2 | 0 | 21 | 21 |
+| 13 | 6 | 0 | 2 | 0 | 4 | 4 |
+| all | 337 | 39 | 52 | 8 | 238 | 246 |
+
+As different formulas the new ones number 3, 18, 35, 61, 50, 21, 4 for 7 to 13 faces. 65 of the 246 occur only in the eight
+parents of part (A) (7 faces: 1; 8: 10; 9: 21; 10: 21; 11: 10; 12: 2). What "NEW" means, exactly: not printed by Goldberg in
+the rows we hold. Cautions: (1) "formula printed, type not decided" (52 types) are counted as NOT new although two types can
+share a formula; for 9 faces and more we hold Goldberg's formulas, not his structures. (2) 15 new formulas have the face
+vector of a printed row with another vertex vector (marked "near" in census.out): a special member or a misprint is possible;
+each is a drawing question. (3) Goldberg had no table for 11 faces, so all 61 are new by default. (4) One member per parent.
+- Seven faces: parts of Federico types F14, F15, F25, F26, which are not among Goldberg's sixteen. F15 occurs widely (1/8 of
+  the truncated octahedron, 1/6 and 1/8 of 16-I, 1/4 of the hexagonal prism, 1/8 of the ten-of-diamonds, 1/4 of the 11-faced
+  half). F25 (1/24 of the truncated octahedron, 1/12 of 16-I) is the number Goldberg PRINTED for 7-XXVI, whose rebuild is F22
+  (table traps S2); so F25 may be his after all, a drawing question for Part III.
+- Twelve faces: 21 new formulas. From the eight parents: the half of 12-II (10020315-1(18), 29 edges, the candidate of
+  28 Dec) and a half of 12-II-0 (10000434-3(14), 27 edges: one decagon, four pentagons, three quadrilaterals, four
+  triangles). The other 19 are quarters of 16-I (12) and halves, quarters and sixths of the truncated octahedron (7).
+  12-VIII and 12-IX are found as printed.
+- 8-XXX: the list has 1331-(12) (quarter of the hexagonal prism, eighth of the truncated octahedron), the formula the table
+  traps study gives as the possible correction of the printed 3113-(12); status of that row unchanged.
+
+**Prior art (sources read 29 Dec; library first: only Koch 1973 as a link, Federico 1975, and the facet-number papers of
+Bochis, Sabariego and Santos, which give bounds and no type lists).**
+- E. Schulte, Combinatorial Space Tiling (arXiv 1005.3836; read in full). A survey of combinatorial tilings; no list of
+  space-fillers by face number, Goldberg not cited; cites Engel's 38-faced examples. Lists none of our types.
+- W. Ghang, Z. Martin, S. Waruhiu, Surface-area-minimizing n-hedral tiles (arXiv 1305.1590; read in full). Its candidates for
+  n = 8, 12, 13 are Goldberg's own (8-VI, 12-VIII, 13-IV); competitors named: rhombic and elongated dodecahedron, 13-I,
+  13-II. No tile outside Goldberg's lists, none with a decagon.
+- MathWorld, Space-Filling Polyhedron (page read). Names the classical fillers and Goldberg's counts ("16 of the 34"
+  heptahedra; pre-1980 counts 16 dodecahedra, 4 thirteen-hedra); Engel's 172 with 17 to 38 faces. None of our types.
+- M. Bernhard, The Josehedron (arXiv 2604.07160; abstract page). A new 12-faced plesiohedron with 4 triangles and 8
+  quadrilaterals, 12 corners, 22 edges. Not one of our 12-faced types (none has only triangles and quadrilaterals).
+- O. Delgado-Friedrichs and M. O'Keeffe, Isohedral simple tilings (Acta Cryst. A61, 2005; abstract through a search record):
+  no isohedral simple tiling has a tile with fewer than 14 faces, so that catalogue holds none of our types (all have at
+  most 13 faces).
+- Wikipedia, Plesiohedron (page read): no counts by face number, none of our types.
+- NOT REACHED: E. Koch, Z. Kristallogr. 138 (1973) 196-215 (117 types of Dirichlet cells of cubic orbits, up to 23 faces, by
+  a secondary source) and P. Engel, Z. Kristallogr. 154 (1981) 199-215: publisher pages refuse or show the abstract only.
+  These are the likeliest places for parts of the truncated octahedron and of 16-I under cubic groups to have appeared.
+  B. Schmitt's thesis (2016) not opened.
+- Two web searches (a convex 12-faced space-filler with a decagonal face; space-filling heptahedra beyond Goldberg's 16
+  types): nothing found.
+Verdict per type, for all 242 new types with at most 12 faces and both 12-faced candidates of the eight parents: NOT FOUND in
+the sources read; NOT CLEARED, because Koch 1973 and Engel 1981 are unread. No type is claimed as a discovery; each stays a
+CANDIDATE "not printed by Goldberg". Credits due if found there: Koch, Engel.
+Correction of the 28 Dec note above: arXiv 1005.3836 is by Egon Schulte, not by Deza and Dutour Sikirić (ledger).
+
+**Not proved, obstacles named.** (1) Other members of each parent family: the lists are for one member; a family-wide list
+needs the parameters as symbols in the cell arrangement. (2) RUNNER reading for k >= 5, non-convex parts, Lean: as in the
+sections above. (3) Type identity with Goldberg for 9 faces and more: needs his solids rebuilt with their codes (the Part V
+to VII galleries hold them; not done here). (4) Prior art: Koch 1973, Engel 1981 to be read from a library copy.
+
+**Run** (compute host, from scripts/): `python3 dc_parents.py "<parent>" outdir path/to/fractions9.py` (0.4 s to 11 s for
+the eight; 34 s for 16-I, 119 s for the truncated octahedron); `python3 dc_census.py outdir census.json` (1 s). One change to
+an earlier script: dc_quad.py now skips a curve that is zero at the axis point only (a multiple of x^2 + y^2; met first at the
+pencil cube, whose apex lies on the axis); the two recorded lists are unchanged by it (regression above).
+**Credits.** As in the two sections above; P. J. Federico, Polyhedra with 4 to 8 faces (1975), for the type numbers.
+With Claude (Anthropic).

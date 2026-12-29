@@ -496,3 +496,15 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   prism cannot have three hexagons said a cut end has at most five sides (one corner cut off leaves seven); corrected (at most
   one end part is a hexagon). Not proved, obstacles named in the README: completeness outside these families.
 - 29 Dec (deltahedra paper draft): the deltahedra study README said "each cone carries its own lattice"; #136 Section 8 Table 2 already shows lattices continuing across 6/9/12/5 walls for the deltahedra parents. The paper cites #136 as known and qualifies the sentence. Also: the study's circumscribed_sphere field only tested equidistance from O; Proposition 4 now closes that case by uniqueness of the circumsphere.
+- 29 Dec, division completeness for the other eight atlas parents and the new-types census (division atlas README, "Division
+  completeness for the other eight parents, and the new-types census (29 Dec)"). OUTCOME: complete STRICT lists for one member
+  of each parent (7, 35, 26, 41, 33, 22, 9, 6 pairs); every atlas pair found; 8-X and 8-XI found (atlas run 1 had not reached
+  them); 8-XXXVI again at no fraction of the 11-faced half. Census: 337 types over the ten parents, 246 not printed by
+  Goldberg in the rows we hold; candidates only, prior art not cleared (Koch 1973, Engel 1981 unread). OURS: (a) the README
+  note of 28 Dec gave arXiv 1005.3836 to Deza and Dutour Sikirić; it is Egon Schulte's survey and lists no space-fillers by
+  face number; corrected in the new section. (b) dc_quad.py failed (division by zero) on a curve that is zero at the axis
+  point only, first met at the pencil cube; such curves are now skipped; the recorded lists (163, 73) are reproduced unchanged.
+  (c) The "1 dodecahedron" of atlas run 1 undercounted: the complete lists hold 21 twelve-faced formulas Goldberg did not
+  print (2 from the eight parents). Goldberg: a part of Federico type F25, the number he printed for 7-XXVI (rebuilt F22),
+  occurs as 1/24 of the truncated octahedron: a drawing question for Part III, not a claim. STATUS: resolved as stated; open
+  items with obstacles in the README section.

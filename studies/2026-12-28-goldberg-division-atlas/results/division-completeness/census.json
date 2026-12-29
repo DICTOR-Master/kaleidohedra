@@ -1,0 +1,6623 @@
+[
+{
+"type": "bc0d001aa9ba",
+"F": 5,
+"E": 8,
+"formula": "14-14",
+"automorphisms": 8,
+"spanning_trees": 45,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "quadrilateral pyramid type (5-III)",
+"occurrences": [
+[
+"pencil cube",
+8,
+"F"
+],
+[
+"ten-of-diamonds",
+8,
+"F"
+]
+]
+},
+{
+"type": "37ca83487ba7",
+"F": 5,
+"E": 9,
+"formula": "32-6",
+"automorphisms": 12,
+"spanning_trees": 75,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "triangular prism type (5-I)",
+"occurrences": [
+[
+"14-I",
+48,
+"D"
+],
+[
+"16-I",
+24,
+"D"
+],
+[
+"pencil cube",
+4,
+"L-A/L-B/L-C"
+],
+[
+"pencil cube",
+8,
+"D/F/L-B"
+],
+[
+"pencil cube",
+16,
+"D"
+]
+]
+},
+{
+"type": "8f286dc3c145",
+"F": 6,
+"E": 9,
+"formula": "6-32",
+"automorphisms": 12,
+"spanning_trees": 75,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "6-VI, 6-IX, 6-XI, 6-XVI",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "c6fcedacde50",
+"F": 6,
+"E": 10,
+"formula": "24-24",
+"automorphisms": 2,
+"spanning_trees": 130,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "6-X, 6-XVII",
+"occurrences": [
+[
+"14-I",
+24,
+"F"
+],
+[
+"16-I",
+12,
+"F"
+],
+[
+"pencil cube",
+4,
+"L-C"
+],
+[
+"ten-of-diamonds",
+4,
+"L-A/L-B"
+],
+[
+"ten-of-diamonds",
+8,
+"F"
+]
+]
+},
+{
+"type": "bf474d7ec392",
+"F": 6,
+"E": 11,
+"formula": "123-16",
+"automorphisms": 2,
+"spanning_trees": 209,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "6-VIII, 6-XIV",
+"occurrences": [
+[
+"14-I",
+24,
+"D/F"
+],
+[
+"16-I",
+8,
+"L-B"
+],
+[
+"16-I",
+12,
+"D/F"
+],
+[
+"pencil cube",
+4,
+"L-B/L-C"
+],
+[
+"ten-of-diamonds",
+8,
+"L-B"
+]
+]
+},
+{
+"type": "f0fa1a385987",
+"F": 6,
+"E": 11,
+"formula": "42-16",
+"automorphisms": 4,
+"spanning_trees": 224,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "6-II-0, 6-III-0, 6-IV-0, 6-V-0",
+"occurrences": [
+[
+"12-II-0",
+4,
+"L-B/L-C"
+],
+[
+"12-II-0",
+8,
+"D"
+],
+[
+"symmetric hexagonal prism",
+4,
+"L-C"
+],
+[
+"ten-of-diamonds",
+8,
+"F"
+]
+]
+},
+{
+"type": "af98cf8c5d73",
+"F": 6,
+"E": 12,
+"formula": "222-8",
+"automorphisms": 4,
+"spanning_trees": 336,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "6-VII, 6-XIII, 6-XV, 6-XVIII",
+"occurrences": [
+[
+"14-I",
+16,
+"D"
+],
+[
+"14-I",
+24,
+"D"
+],
+[
+"16-I",
+8,
+"F"
+],
+[
+"16-I",
+12,
+"D"
+],
+[
+"pencil cube",
+8,
+"F"
+],
+[
+"symmetric hexagonal prism",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "e3faf0283734",
+"F": 6,
+"E": 12,
+"formula": "60-8",
+"automorphisms": 48,
+"spanning_trees": 384,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "6-I, 6-II-1, 6-III-1, 6-IV-1",
+"occurrences": [
+[
+"12-II",
+4,
+"L-B/L-C"
+],
+[
+"12-II",
+8,
+"D"
+],
+[
+"14-I",
+24,
+"D"
+],
+[
+"symmetric hexagonal prism",
+2,
+"H"
+],
+[
+"symmetric hexagonal prism",
+4,
+"L-B/L-C"
+],
+[
+"symmetric hexagonal prism",
+8,
+"D"
+]
+]
+},
+{
+"type": "02acaff1b65a",
+"F": 7,
+"E": 11,
+"formula": "16-123",
+"automorphisms": 2,
+"spanning_trees": 209,
+"federico": 43,
+"verdict": "PRINTED TYPE",
+"note": "Federico F43: 7-XXIV",
+"occurrences": [
+[
+"ten-of-diamonds",
+2,
+"H"
+]
+]
+},
+{
+"type": "d2d935e5499e",
+"F": 7,
+"E": 11,
+"formula": "16-42",
+"automorphisms": 4,
+"spanning_trees": 224,
+"federico": 44,
+"verdict": "PRINTED TYPE",
+"note": "Federico F44: 7-XIII-0, 7-XIV-0, 7-XV-0",
+"occurrences": [
+[
+"12-II-0",
+4,
+"L-C"
+],
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "6f1e4a8609c0",
+"F": 7,
+"E": 12,
+"formula": "34-34",
+"automorphisms": 6,
+"spanning_trees": 392,
+"federico": 40,
+"verdict": "PRINTED TYPE",
+"note": "Federico F40: 7-XXXV",
+"occurrences": [
+[
+"pencil cube",
+4,
+"L-C"
+],
+[
+"pencil cube",
+8,
+"F"
+]
+]
+},
+{
+"type": "ef7443b77aeb",
+"F": 7,
+"E": 12,
+"formula": "34-34",
+"automorphisms": 1,
+"spanning_trees": 386,
+"federico": 42,
+"verdict": "PRINTED TYPE",
+"note": "Federico F42: 7-XXVII, 7-XXVIII, 7-XXIX",
+"occurrences": [
+[
+"symmetric hexagonal prism",
+4,
+"F"
+],
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "f805cd8dc3ea",
+"F": 7,
+"E": 13,
+"formula": "1024-26",
+"automorphisms": 4,
+"spanning_trees": 576,
+"federico": 18,
+"verdict": "PRINTED TYPE",
+"note": "Federico F18: 7-XIV, 7-XXXII",
+"occurrences": [
+[
+"pencil cube",
+2,
+"H"
+],
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "57d7808a22f9",
+"F": 7,
+"E": 13,
+"formula": "133-107",
+"automorphisms": 2,
+"spanning_trees": 615,
+"federico": 29,
+"verdict": "PRINTED TYPE",
+"note": "Federico F29: 7-XXIII",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "2261111939fb",
+"F": 7,
+"E": 13,
+"formula": "133-26",
+"automorphisms": 2,
+"spanning_trees": 644,
+"federico": 30,
+"verdict": "PRINTED TYPE",
+"note": "Federico F30: 7-XII-0, 7-XX-0, 7-XXV",
+"occurrences": [
+[
+"12-II-0",
+4,
+"L-B/L-C"
+],
+[
+"12-V-0",
+4,
+"L-B"
+],
+[
+"14-I",
+24,
+"F"
+],
+[
+"symmetric hexagonal prism",
+2,
+"H"
+],
+[
+"ten-of-diamonds",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "95b528186cac",
+"F": 7,
+"E": 13,
+"formula": "214-26",
+"automorphisms": 1,
+"spanning_trees": 593,
+"federico": 26,
+"verdict": "NEW FORMULA",
+"note": "Federico F26",
+"occurrences": [
+[
+"16-I",
+8,
+"F"
+]
+]
+},
+{
+"type": "02b1a2e1e645",
+"F": 7,
+"E": 13,
+"formula": "52-26",
+"automorphisms": 4,
+"spanning_trees": 672,
+"federico": 36,
+"verdict": "PRINTED TYPE",
+"note": "Federico F36: 7-XIII, 7-XXXIV, 7-XXXIV-1, 7-XXXIV-2",
+"occurrences": [
+[
+"12-II-0",
+4,
+"L-C"
+],
+[
+"16-I",
+12,
+"D"
+],
+[
+"pencil cube",
+8,
+"D/F"
+]
+]
+},
+{
+"type": "63a1e6814b5f",
+"F": 7,
+"E": 14,
+"formula": "1123-18",
+"automorphisms": 2,
+"spanning_trees": 935,
+"federico": 14,
+"verdict": "NEW FORMULA",
+"note": "Federico F14",
+"occurrences": [
+[
+"ten-of-diamonds",
+8,
+"F"
+]
+]
+},
+{
+"type": "b0fbf1d99a8a",
+"F": 7,
+"E": 14,
+"formula": "1123-18",
+"automorphisms": 1,
+"spanning_trees": 928,
+"federico": 15,
+"verdict": "NEW FORMULA",
+"note": "Federico F15",
+"occurrences": [
+[
+"11-faced half of 16-I",
+4,
+"L-B"
+],
+[
+"14-I",
+8,
+"F"
+],
+[
+"16-I",
+6,
+"L-B"
+],
+[
+"16-I",
+8,
+"F"
+],
+[
+"symmetric hexagonal prism",
+4,
+"F"
+],
+[
+"ten-of-diamonds",
+8,
+"F"
+]
+]
+},
+{
+"type": "e797f7598c08",
+"F": 7,
+"E": 14,
+"formula": "151-18",
+"automorphisms": 2,
+"spanning_trees": 1102,
+"federico": 28,
+"verdict": "PRINTED TYPE",
+"note": "Federico F28: 7-XXII-0, 7-XXVII-1, 7-XXVIII-1, 7-XXIX-1",
+"occurrences": [
+[
+"12-II",
+4,
+"L-C"
+],
+[
+"12-II-0",
+4,
+"L-C"
+],
+[
+"14-I",
+8,
+"F"
+],
+[
+"14-I",
+12,
+"F"
+],
+[
+"14-I",
+24,
+"F"
+],
+[
+"symmetric hexagonal prism",
+2,
+"H"
+],
+[
+"symmetric hexagonal prism",
+4,
+"F"
+]
+]
+},
+{
+"type": "bb4a0f8301cd",
+"F": 7,
+"E": 14,
+"formula": "232-18",
+"automorphisms": 1,
+"spanning_trees": 1015,
+"federico": 25,
+"verdict": "NEW, SAME FORMULA",
+"note": "Federico F25; Goldberg has F24 with this formula",
+"occurrences": [
+[
+"14-I",
+24,
+"F"
+],
+[
+"16-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "877d7f9a16c2",
+"F": 7,
+"E": 14,
+"formula": "313-18",
+"automorphisms": 2,
+"spanning_trees": 986,
+"federico": 22,
+"verdict": "PRINTED TYPE",
+"note": "Federico F22: 7-X-0, 7-XV, 7-XXVI, 7-XXXIII",
+"occurrences": [
+[
+"12-II",
+4,
+"L-C"
+],
+[
+"14-I",
+12,
+"F/L-B"
+],
+[
+"pencil cube",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "98497e8325c1",
+"F": 7,
+"E": 15,
+"formula": "1222-(10)",
+"automorphisms": 2,
+"spanning_trees": 1488,
+"federico": 13,
+"verdict": "PRINTED TYPE",
+"note": "Federico F13: 7-XIX",
+"occurrences": [
+[
+"symmetric hexagonal prism",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "081392f887a8",
+"F": 7,
+"E": 15,
+"formula": "1303-(10)",
+"automorphisms": 6,
+"spanning_trees": 1445,
+"federico": 12,
+"verdict": "PRINTED TYPE",
+"note": "Federico F12: 7-XVI, 7-XVII",
+"occurrences": [
+[
+"14-I",
+8,
+"D/F/L-B"
+],
+[
+"16-I",
+4,
+"D/F"
+]
+]
+},
+{
+"type": "fbe5028182ed",
+"F": 7,
+"E": 15,
+"formula": "2032-(10)",
+"automorphisms": 4,
+"spanning_trees": 1463,
+"federico": 11,
+"verdict": "PRINTED TYPE",
+"note": "Federico F11: 7-XI, 7-XXX, 7-XXXI",
+"occurrences": [
+[
+"14-I",
+8,
+"F"
+],
+[
+"symmetric hexagonal prism",
+2,
+"H"
+]
+]
+},
+{
+"type": "54c309fa7f2b",
+"F": 7,
+"E": 15,
+"formula": "250-(10)",
+"automorphisms": 20,
+"spanning_trees": 1805,
+"federico": 23,
+"verdict": "PRINTED TYPE",
+"note": "Federico F23: 7-I, 7-II, 7-III, 7-IV",
+"occurrences": [
+[
+"12-II",
+4,
+"L-B/L-C"
+],
+[
+"12-V",
+4,
+"L-B"
+],
+[
+"14-I",
+12,
+"D/F"
+],
+[
+"symmetric hexagonal prism",
+2,
+"H"
+],
+[
+"symmetric hexagonal prism",
+4,
+"L-B/L-C"
+]
+]
+},
+{
+"type": "5319595a3ac0",
+"F": 7,
+"E": 15,
+"formula": "331-(10)",
+"automorphisms": 6,
+"spanning_trees": 1682,
+"federico": 20,
+"verdict": "PRINTED TYPE",
+"note": "Federico F20: 7-X, 7-XXII",
+"occurrences": [
+[
+"14-I",
+8,
+"D/F"
+],
+[
+"14-I",
+12,
+"F"
+],
+[
+"symmetric hexagonal prism",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "00a843386b21",
+"F": 8,
+"E": 13,
+"formula": "26-133",
+"automorphisms": 2,
+"spanning_trees": 644,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 8-XXXV",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+],
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "3dfa7036c108",
+"F": 8,
+"E": 13,
+"formula": "26-133",
+"automorphisms": 1,
+"spanning_trees": 608,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 8-XXXV",
+"occurrences": [
+[
+"16-I",
+4,
+"L-A"
+]
+]
+},
+{
+"type": "2569c428e040",
+"F": 8,
+"E": 13,
+"formula": "26-52",
+"automorphisms": 4,
+"spanning_trees": 672,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XXXV",
+"occurrences": [
+[
+"pencil cube",
+2,
+"H"
+],
+[
+"pencil cube",
+8,
+"F"
+]
+]
+},
+{
+"type": "00ecd44421d4",
+"F": 8,
+"E": 14,
+"formula": "125-125",
+"automorphisms": 1,
+"spanning_trees": 1060,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 8-XXI, 8-XXII, 8-XXIII, 8-XXXIV",
+"occurrences": [
+[
+"ten-of-diamonds",
+2,
+"H"
+]
+]
+},
+{
+"type": "06f6d692144e",
+"F": 8,
+"E": 14,
+"formula": "125-125",
+"automorphisms": 1,
+"spanning_trees": 1066,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 8-XXI, 8-XXII, 8-XXIII, 8-XXXIV",
+"occurrences": [
+[
+"14-I",
+24,
+"F"
+]
+]
+},
+{
+"type": "946714f4d765",
+"F": 8,
+"E": 14,
+"formula": "125-44",
+"automorphisms": 2,
+"spanning_trees": 1122,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XXI, 8-XXII, 8-XXIII",
+"occurrences": [
+[
+"16-I",
+12,
+"F"
+],
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "9e17b8e4601d",
+"F": 8,
+"E": 14,
+"formula": "125-44",
+"automorphisms": 2,
+"spanning_trees": 1008,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XXXIV",
+"occurrences": [
+[
+"11-faced half of 16-I",
+2,
+"H"
+],
+[
+"16-I",
+4,
+"L-A/L-B/L-C"
+]
+]
+},
+{
+"type": "9aa401eea286",
+"F": 8,
+"E": 14,
+"formula": "44-44",
+"automorphisms": 2,
+"spanning_trees": 1166,
+"federico": null,
+"verdict": "NEW, SAME FORMULA",
+"note": "formula of 8-VI-0, 8-XII (all rebuilt; none has this structure)",
+"occurrences": [
+[
+"12-II",
+4,
+"F"
+]
+]
+},
+{
+"type": "c3b32b4e3698",
+"F": 8,
+"E": 14,
+"formula": "44-44",
+"automorphisms": 8,
+"spanning_trees": 1152,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XII",
+"occurrences": [
+[
+"pencil cube",
+4,
+"L-A/L-B/L-C"
+]
+]
+},
+{
+"type": "0da307f8a1a8",
+"F": 8,
+"E": 15,
+"formula": "143-117",
+"automorphisms": 1,
+"spanning_trees": 1852,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XI",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "58c05c003dd7",
+"F": 8,
+"E": 15,
+"formula": "143-117",
+"automorphisms": 1,
+"spanning_trees": 1852,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XI",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"L-B/L-C"
+]
+]
+},
+{
+"type": "b474adcfd855",
+"F": 8,
+"E": 15,
+"formula": "143-117",
+"automorphisms": 2,
+"spanning_trees": 1885,
+"federico": null,
+"verdict": "NEW, SAME FORMULA",
+"note": "formula of 8-XI (all rebuilt; none has this structure)",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "16bc75accd0a",
+"F": 8,
+"E": 15,
+"formula": "143-36",
+"automorphisms": 2,
+"spanning_trees": 1947,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-VII-1, 8-VII-2, 8-VII-3, 8-XXXIX",
+"occurrences": [
+[
+"pencil cube",
+4,
+"L-B/L-C"
+]
+]
+},
+{
+"type": "6efc21702b82",
+"F": 8,
+"E": 15,
+"formula": "143-36",
+"automorphisms": 1,
+"spanning_trees": 1930,
+"federico": null,
+"verdict": "NEW, SAME FORMULA",
+"note": "formula of 8-VII-1, 8-VII-2, 8-VII-3, 8-XIII, 8-XXXII (all rebuilt; none has this structure)",
+"occurrences": [
+[
+"12-II-0",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "75aed680b6aa",
+"F": 8,
+"E": 15,
+"formula": "143-36",
+"automorphisms": 2,
+"spanning_trees": 1920,
+"federico": null,
+"verdict": "NEW, SAME FORMULA",
+"note": "formula of 8-VII-1, 8-VII-2, 8-VII-3, 8-XIII, 8-XXXII (all rebuilt; none has this structure)",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "b98b0b2574ed",
+"F": 8,
+"E": 15,
+"formula": "143-36",
+"automorphisms": 1,
+"spanning_trees": 1920,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XXXII",
+"occurrences": [
+[
+"16-I",
+12,
+"F"
+],
+[
+"pencil cube",
+8,
+"F"
+]
+]
+},
+{
+"type": "768817f3cf5b",
+"F": 8,
+"E": 15,
+"formula": "224-117",
+"automorphisms": 1,
+"spanning_trees": 1789,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 8-XXVII-0, 8-XXXIII",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "c66bcbd55e6e",
+"F": 8,
+"E": 15,
+"formula": "224-36",
+"automorphisms": 2,
+"spanning_trees": 1633,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XXXIII",
+"occurrences": [
+[
+"11-faced half of 16-I",
+2,
+"H"
+],
+[
+"16-I",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "ac3e3a54d3af",
+"F": 8,
+"E": 15,
+"formula": "305-117",
+"automorphisms": 2,
+"spanning_trees": 1653,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+],
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "dc5cb6755ad3",
+"F": 8,
+"E": 16,
+"formula": "1052-109",
+"automorphisms": 2,
+"spanning_trees": 2982,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-X",
+"occurrences": [
+[
+"14-I",
+24,
+"F"
+],
+[
+"ten-of-diamonds",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "9f76b767ac89",
+"F": 8,
+"E": 16,
+"formula": "1052-28",
+"automorphisms": 4,
+"spanning_trees": 3120,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "8-VIII, 8-XIV, 8-XXI-1, 8-XXII-1, 8-XXIII-1 (rows not rebuilt: 8-XIV)",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+],
+[
+"12-V-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "519877bd85c1",
+"F": 8,
+"E": 16,
+"formula": "1214-28",
+"automorphisms": 1,
+"spanning_trees": 2736,
+"federico": null,
+"verdict": "NEW, SAME FORMULA",
+"note": "formula of 8-XVI, 8-XVIII (all rebuilt; none has this structure)",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "7630ba0d9d57",
+"F": 8,
+"E": 16,
+"formula": "1214-28",
+"automorphisms": 2,
+"spanning_trees": 2805,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XVIII, 8-XVI",
+"occurrences": [
+[
+"14-I",
+6,
+"L-A/L-B"
+],
+[
+"pencil cube",
+8,
+"F"
+]
+]
+},
+{
+"type": "d6fb17b5e24d",
+"F": 8,
+"E": 16,
+"formula": "1214-28",
+"automorphisms": 2,
+"spanning_trees": 2730,
+"federico": null,
+"verdict": "NEW, SAME FORMULA",
+"note": "formula of 8-XVI, 8-XVIII (all rebuilt; none has this structure)",
+"occurrences": [
+[
+"12-II",
+4,
+"F"
+]
+]
+},
+{
+"type": "c17f1c8b0a39",
+"F": 8,
+"E": 16,
+"formula": "161-28",
+"automorphisms": 2,
+"spanning_trees": 3363,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XXXI",
+"occurrences": [
+[
+"14-I",
+6,
+"D/F"
+]
+]
+},
+{
+"type": "e1d991cd60ad",
+"F": 8,
+"E": 16,
+"formula": "242-109",
+"automorphisms": 2,
+"spanning_trees": 3108,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"L-A/L-B/L-C"
+]
+]
+},
+{
+"type": "16e688808106",
+"F": 8,
+"E": 16,
+"formula": "242-28",
+"automorphisms": 1,
+"spanning_trees": 3195,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+],
+[
+"14-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "f2f85acc4573",
+"F": 8,
+"E": 16,
+"formula": "242-28",
+"automorphisms": 1,
+"spanning_trees": 3219,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "723f3707c065",
+"F": 8,
+"E": 16,
+"formula": "323-28",
+"automorphisms": 1,
+"spanning_trees": 3036,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"symmetric hexagonal prism",
+4,
+"F"
+],
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "037e0efb6ede",
+"F": 8,
+"E": 16,
+"formula": "404-28",
+"automorphisms": 4,
+"spanning_trees": 2640,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"L-A/L-B"
+]
+]
+},
+{
+"type": "0195bfa4f47b",
+"F": 8,
+"E": 17,
+"formula": "1232-1(10)",
+"automorphisms": 1,
+"spanning_trees": 4779,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "8-XV (rows not rebuilt: 8-XV)",
+"occurrences": [
+[
+"14-I",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "89d5e95a2d43",
+"F": 8,
+"E": 17,
+"formula": "1232-1(10)",
+"automorphisms": 2,
+"spanning_trees": 4784,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "8-XV (rows not rebuilt: 8-XV)",
+"occurrences": [
+[
+"12-II-0",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "debafcda8597",
+"F": 8,
+"E": 17,
+"formula": "2042-1(10)",
+"automorphisms": 4,
+"spanning_trees": 4680,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-I-s-0, 8-I-1-0, 8-I-2-0",
+"occurrences": [
+[
+"symmetric hexagonal prism",
+2,
+"H"
+]
+]
+},
+{
+"type": "8be0b59c3c6b",
+"F": 8,
+"E": 17,
+"formula": "2123-1(10)",
+"automorphisms": 1,
+"spanning_trees": 4331,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+24,
+"F"
+],
+[
+"symmetric hexagonal prism",
+2,
+"H"
+]
+]
+},
+{
+"type": "a30f33396f9a",
+"F": 8,
+"E": 17,
+"formula": "2123-1(10)",
+"automorphisms": 1,
+"spanning_trees": 4310,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+],
+[
+"16-I",
+8,
+"F"
+]
+]
+},
+{
+"type": "1d4ebe361322",
+"F": 8,
+"E": 17,
+"formula": "2204-1(10)",
+"automorphisms": 4,
+"spanning_trees": 4200,
+"federico": null,
+"verdict": "NEW, SAME FORMULA",
+"note": "formula of 8-XXIV, 8-XXV, 8-XXVI (all rebuilt; none has this structure)",
+"occurrences": [
+[
+"symmetric hexagonal prism",
+4,
+"F"
+]
+]
+},
+{
+"type": "dd8e28f6a781",
+"F": 8,
+"E": 17,
+"formula": "260-1(10)",
+"automorphisms": 4,
+"spanning_trees": 5544,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"D/F"
+]
+]
+},
+{
+"type": "36110235d022",
+"F": 8,
+"E": 17,
+"formula": "341-1(10)",
+"automorphisms": 1,
+"spanning_trees": 5256,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "8-XXVII (rows not rebuilt: 8-XXVII)",
+"occurrences": [
+[
+"12-II",
+4,
+"L-C"
+],
+[
+"14-I",
+6,
+"F"
+],
+[
+"14-I",
+8,
+"F"
+],
+[
+"14-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "7327313066e7",
+"F": 8,
+"E": 17,
+"formula": "341-1(10)",
+"automorphisms": 2,
+"spanning_trees": 5184,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "8-XXVII (rows not rebuilt: 8-XXVII)",
+"occurrences": [
+[
+"14-I",
+6,
+"L-A"
+]
+]
+},
+{
+"type": "09671349146f",
+"F": 8,
+"E": 18,
+"formula": "11213-(12)",
+"automorphisms": 1,
+"spanning_trees": 6235,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "8-XXVIII (rows not rebuilt: 8-XXVIII)",
+"occurrences": [
+[
+"14-I",
+8,
+"F"
+]
+]
+},
+{
+"type": "197fcd9dbdb1",
+"F": 8,
+"E": 18,
+"formula": "1331-(12)",
+"automorphisms": 2,
+"spanning_trees": 7797,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+8,
+"F"
+],
+[
+"symmetric hexagonal prism",
+4,
+"F"
+]
+]
+},
+{
+"type": "ce0463e79e30",
+"F": 8,
+"E": 18,
+"formula": "1412-(12)",
+"automorphisms": 4,
+"spanning_trees": 7280,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "8-XVII (rows not rebuilt: 8-XVII)",
+"occurrences": [
+[
+"12-II",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "ce7a95ccabed",
+"F": 8,
+"E": 18,
+"formula": "2060-(12)",
+"automorphisms": 24,
+"spanning_trees": 8100,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-IX, 8-I, 8-II, 8-III, 8-I-s",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+],
+[
+"12-V",
+2,
+"H"
+],
+[
+"symmetric hexagonal prism",
+2,
+"H"
+]
+]
+},
+{
+"type": "0fa4fb4bf0fb",
+"F": 8,
+"E": 18,
+"formula": "2141-(12)",
+"automorphisms": 2,
+"spanning_trees": 7344,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "631f2ec0459c",
+"F": 8,
+"E": 18,
+"formula": "2222-(12)",
+"automorphisms": 4,
+"spanning_trees": 7140,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-IV",
+"occurrences": [
+[
+"14-I",
+4,
+"L-B/L-C"
+],
+[
+"14-I",
+12,
+"F"
+],
+[
+"symmetric hexagonal prism",
+2,
+"H"
+],
+[
+"symmetric hexagonal prism",
+4,
+"F"
+]
+]
+},
+{
+"type": "512198113757",
+"F": 8,
+"E": 18,
+"formula": "4004-(12)",
+"automorphisms": 24,
+"spanning_trees": 6000,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"L-A/L-B/L-C"
+]
+]
+},
+{
+"type": "c07e6f100201",
+"F": 8,
+"E": 18,
+"formula": "440-(12)",
+"automorphisms": 8,
+"spanning_trees": 8640,
+"federico": null,
+"verdict": "PRINTED TYPE",
+"note": "8-XIX, 8-VI",
+"occurrences": [
+[
+"14-I",
+4,
+"L-C"
+],
+[
+"14-I",
+6,
+"F/L-A/L-B"
+],
+[
+"14-I",
+8,
+"F"
+],
+[
+"symmetric hexagonal prism",
+4,
+"F"
+]
+]
+},
+{
+"type": "e172318a431c",
+"F": 9,
+"E": 15,
+"formula": "117-1034",
+"automorphisms": 1,
+"spanning_trees": 1632,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "0d64e85ee868",
+"F": 9,
+"E": 15,
+"formula": "117-143",
+"automorphisms": 1,
+"spanning_trees": 1852,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "819599775fe8",
+"F": 9,
+"E": 15,
+"formula": "36-143",
+"automorphisms": 2,
+"spanning_trees": 1947,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-II-0",
+"occurrences": [
+[
+"pencil cube",
+2,
+"H"
+]
+]
+},
+{
+"type": "fc5367e54b4e",
+"F": 9,
+"E": 16,
+"formula": "1026-1026",
+"automorphisms": 2,
+"spanning_trees": 2601,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "e000fbbfa5dd",
+"F": 9,
+"E": 16,
+"formula": "1026-216",
+"automorphisms": 2,
+"spanning_trees": 2960,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+2,
+"H"
+]
+]
+},
+{
+"type": "4d817826e816",
+"F": 9,
+"E": 16,
+"formula": "135-54",
+"automorphisms": 2,
+"spanning_trees": 3404,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XXI",
+"occurrences": [
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "d8538f2bfcdc",
+"F": 9,
+"E": 16,
+"formula": "135-54",
+"automorphisms": 1,
+"spanning_trees": 2928,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XXI",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "55ce250b9c58",
+"F": 9,
+"E": 16,
+"formula": "54-54",
+"automorphisms": 8,
+"spanning_trees": 3509,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-I-1, 9-I-2, 9-I-3, 9-II, 9-X-2, 9-XI-0",
+"occurrences": [
+[
+"pencil cube",
+2,
+"H"
+]
+]
+},
+{
+"type": "b9d90cc89e78",
+"F": 9,
+"E": 16,
+"formula": "54-54",
+"automorphisms": 8,
+"spanning_trees": 3600,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-I-1, 9-I-2, 9-I-3, 9-II, 9-X-2, 9-XI-0",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+],
+[
+"12-V-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "0e57840a6fa5",
+"F": 9,
+"E": 17,
+"formula": "1044-127",
+"automorphisms": 1,
+"spanning_trees": 5296,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 9-VII, 9-XXX",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "b58b08494129",
+"F": 9,
+"E": 17,
+"formula": "1044-127",
+"automorphisms": 1,
+"spanning_trees": 5188,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 9-VII, 9-XXX",
+"occurrences": [
+[
+"16-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "bd0f1f9a4478",
+"F": 9,
+"E": 17,
+"formula": "1044-127",
+"automorphisms": 1,
+"spanning_trees": 5326,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 9-VII, 9-XXX",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "76948a9095f6",
+"F": 9,
+"E": 17,
+"formula": "1044-208",
+"automorphisms": 4,
+"spanning_trees": 5200,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-VII",
+"occurrences": [
+[
+"ten-of-diamonds",
+2,
+"H"
+]
+]
+},
+{
+"type": "adcaa574b1ed",
+"F": 9,
+"E": 17,
+"formula": "1044-46",
+"automorphisms": 2,
+"spanning_trees": 4641,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XXX",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "3ecb299e809c",
+"F": 9,
+"E": 17,
+"formula": "1125-127",
+"automorphisms": 1,
+"spanning_trees": 4386,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XX",
+"occurrences": [
+[
+"11-faced half of 16-I",
+2,
+"H"
+],
+[
+"16-I",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "6d275693e20c",
+"F": 9,
+"E": 17,
+"formula": "153-127",
+"automorphisms": 2,
+"spanning_trees": 5254,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 9-XXII",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "d631f87bc6a2",
+"F": 9,
+"E": 17,
+"formula": "153-127",
+"automorphisms": 1,
+"spanning_trees": 5611,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 9-XXII",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "62e7cc1cd9db",
+"F": 9,
+"E": 17,
+"formula": "153-46",
+"automorphisms": 1,
+"spanning_trees": 5746,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XXII",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "c1aa3dfb62f7",
+"F": 9,
+"E": 17,
+"formula": "153-46",
+"automorphisms": 1,
+"spanning_trees": 5944,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XXII",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "fdede00b18d0",
+"F": 9,
+"E": 17,
+"formula": "153-46",
+"automorphisms": 1,
+"spanning_trees": 6016,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XXII",
+"occurrences": [
+[
+"12-II-0",
+4,
+"F"
+]
+]
+},
+{
+"type": "240e76fc6f04",
+"F": 9,
+"E": 17,
+"formula": "234-127",
+"automorphisms": 1,
+"spanning_trees": 5389,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "48b1256db3cc",
+"F": 9,
+"E": 17,
+"formula": "234-127",
+"automorphisms": 1,
+"spanning_trees": 5419,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "c8dcc632d5c2",
+"F": 9,
+"E": 17,
+"formula": "234-127",
+"automorphisms": 1,
+"spanning_trees": 5380,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "2b956d87ef67",
+"F": 9,
+"E": 17,
+"formula": "234-46",
+"automorphisms": 1,
+"spanning_trees": 5704,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "9be9ca198e69",
+"F": 9,
+"E": 17,
+"formula": "234-46",
+"automorphisms": 1,
+"spanning_trees": 5656,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "2a7354005763",
+"F": 9,
+"E": 18,
+"formula": "1062-38",
+"automorphisms": 2,
+"spanning_trees": 9555,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+8,
+"F"
+]
+]
+},
+{
+"type": "b6d4aa4d7605",
+"F": 9,
+"E": 18,
+"formula": "1062-38",
+"automorphisms": 1,
+"spanning_trees": 9480,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "f08cac0518bc",
+"F": 9,
+"E": 18,
+"formula": "1143-119",
+"automorphisms": 1,
+"spanning_trees": 8675,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "6e260e6efd9b",
+"F": 9,
+"E": 18,
+"formula": "1143-38",
+"automorphisms": 1,
+"spanning_trees": 9099,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "d0cd532569be",
+"F": 9,
+"E": 18,
+"formula": "1143-38",
+"automorphisms": 2,
+"spanning_trees": 9048,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "ff190cdf8114",
+"F": 9,
+"E": 18,
+"formula": "1143-38",
+"automorphisms": 1,
+"spanning_trees": 9136,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"pencil cube",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "faf6b364a933",
+"F": 9,
+"E": 18,
+"formula": "1224-119",
+"automorphisms": 1,
+"spanning_trees": 8176,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "2fbdbcc0c1cf",
+"F": 9,
+"E": 18,
+"formula": "1224-38",
+"automorphisms": 1,
+"spanning_trees": 7250,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"11-faced half of 16-I",
+2,
+"H"
+],
+[
+"16-I",
+4,
+"F/L-C"
+]
+]
+},
+{
+"type": "4fa834dd766a",
+"F": 9,
+"E": 18,
+"formula": "1224-38",
+"automorphisms": 1,
+"spanning_trees": 8448,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"pencil cube",
+8,
+"F"
+]
+]
+},
+{
+"type": "e6cd0ef0d16f",
+"F": 9,
+"E": 18,
+"formula": "1224-38",
+"automorphisms": 1,
+"spanning_trees": 8475,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "5deff2d9da16",
+"F": 9,
+"E": 18,
+"formula": "171-38",
+"automorphisms": 2,
+"spanning_trees": 10416,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-X-1",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+],
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "cc38a4c3e3c9",
+"F": 9,
+"E": 18,
+"formula": "2034-38",
+"automorphisms": 1,
+"spanning_trees": 8299,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "ea1b665176c2",
+"F": 9,
+"E": 18,
+"formula": "2115-119",
+"automorphisms": 1,
+"spanning_trees": 7720,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "29e1300cdc90",
+"F": 9,
+"E": 18,
+"formula": "252-38",
+"automorphisms": 2,
+"spanning_trees": 9792,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "3a6d82912ddb",
+"F": 9,
+"E": 18,
+"formula": "252-38",
+"automorphisms": 2,
+"spanning_trees": 9723,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "9cccfbf985d1",
+"F": 9,
+"E": 18,
+"formula": "252-38",
+"automorphisms": 1,
+"spanning_trees": 9507,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+8,
+"F"
+]
+]
+},
+{
+"type": "a75b69e5ca33",
+"F": 9,
+"E": 18,
+"formula": "252-38",
+"automorphisms": 2,
+"spanning_trees": 9768,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "2f3e9242b5c0",
+"F": 9,
+"E": 18,
+"formula": "333-38",
+"automorphisms": 6,
+"spanning_trees": 8214,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-VI",
+"occurrences": [
+[
+"16-I",
+4,
+"D/F"
+]
+]
+},
+{
+"type": "d5630b6a6289",
+"F": 9,
+"E": 18,
+"formula": "333-38",
+"automorphisms": 1,
+"spanning_trees": 9516,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-VI",
+"occurrences": [
+[
+"12-II",
+4,
+"F"
+]
+]
+},
+{
+"type": "2a0e5aaa41da",
+"F": 9,
+"E": 19,
+"formula": "101034-2(10)",
+"automorphisms": 2,
+"spanning_trees": 10991,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"11-faced half of 16-I",
+2,
+"H"
+],
+[
+"16-I",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "1b958784e756",
+"F": 9,
+"E": 19,
+"formula": "10233-10(11)",
+"automorphisms": 2,
+"spanning_trees": 12900,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "8e91b29fdee9",
+"F": 9,
+"E": 19,
+"formula": "10314-10(11)",
+"automorphisms": 1,
+"spanning_trees": 12067,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "985e2a346316",
+"F": 9,
+"E": 19,
+"formula": "1161-10(11)",
+"automorphisms": 2,
+"spanning_trees": 15275,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "e9e49285b298",
+"F": 9,
+"E": 19,
+"formula": "1242-10(11)",
+"automorphisms": 1,
+"spanning_trees": 14291,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 9-XVII",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "403b4c499659",
+"F": 9,
+"E": 19,
+"formula": "2133-10(11)",
+"automorphisms": 2,
+"spanning_trees": 13376,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-IX",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "5149b0fbc63d",
+"F": 9,
+"E": 19,
+"formula": "2133-10(11)",
+"automorphisms": 2,
+"spanning_trees": 13376,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-IX",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+],
+[
+"ten-of-diamonds",
+4,
+"F/L-C"
+]
+]
+},
+{
+"type": "05a559018b20",
+"F": 9,
+"E": 19,
+"formula": "2133-2(10)",
+"automorphisms": 1,
+"spanning_trees": 13691,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 9-IX",
+"occurrences": [
+[
+"12-II",
+4,
+"F"
+]
+]
+},
+{
+"type": "e4b8cdfdb8bd",
+"F": 9,
+"E": 19,
+"formula": "2133-2(10)",
+"automorphisms": 1,
+"spanning_trees": 13796,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 9-IX",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "7e1437157660",
+"F": 9,
+"E": 19,
+"formula": "270-2(10)",
+"automorphisms": 4,
+"spanning_trees": 17280,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XI-2, 9-XXI-1, 9-XXII-1",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+],
+[
+"12-II-0",
+4,
+"F"
+],
+[
+"12-V",
+2,
+"H"
+],
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "9a00da4fd61b",
+"F": 9,
+"E": 19,
+"formula": "3024-10(11)",
+"automorphisms": 1,
+"spanning_trees": 11840,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 9-XII",
+"occurrences": [
+[
+"14-I",
+24,
+"F"
+]
+]
+},
+{
+"type": "5c37247e0422",
+"F": 9,
+"E": 19,
+"formula": "3024-2(10)",
+"automorphisms": 4,
+"spanning_trees": 12540,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XII",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "9663443d1b9a",
+"F": 9,
+"E": 19,
+"formula": "3105-2(10)",
+"automorphisms": 2,
+"spanning_trees": 11136,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-VIII",
+"occurrences": [
+[
+"16-I",
+3,
+"L-A/L-B"
+]
+]
+},
+{
+"type": "2d847a60a93f",
+"F": 9,
+"E": 19,
+"formula": "351-10(11)",
+"automorphisms": 2,
+"spanning_trees": 15656,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+],
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "895726cd0a69",
+"F": 9,
+"E": 20,
+"formula": "1260-1(12)",
+"automorphisms": 1,
+"spanning_trees": 25845,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+8,
+"F"
+]
+]
+},
+{
+"type": "26e21550605e",
+"F": 9,
+"E": 20,
+"formula": "1341-1(12)",
+"automorphisms": 2,
+"spanning_trees": 24453,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "38ce16c048d3",
+"F": 9,
+"E": 20,
+"formula": "1341-1(12)",
+"automorphisms": 2,
+"spanning_trees": 24205,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "c0194ea7a6e7",
+"F": 9,
+"E": 20,
+"formula": "1341-1(12)",
+"automorphisms": 1,
+"spanning_trees": 24756,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "c675d1531e5a",
+"F": 9,
+"E": 20,
+"formula": "1422-1(12)",
+"automorphisms": 2,
+"spanning_trees": 23584,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "6e9dfcc61f34",
+"F": 9,
+"E": 20,
+"formula": "1503-1(12)",
+"automorphisms": 1,
+"spanning_trees": 21073,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "7c031ce14374",
+"F": 9,
+"E": 20,
+"formula": "2151-1(12)",
+"automorphisms": 2,
+"spanning_trees": 23712,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+],
+[
+"14-I",
+4,
+"F"
+],
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "cc8d746862bc",
+"F": 9,
+"E": 20,
+"formula": "2232-1(12)",
+"automorphisms": 1,
+"spanning_trees": 22429,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+4,
+"F"
+]
+]
+},
+{
+"type": "ca92704872ad",
+"F": 9,
+"E": 20,
+"formula": "3123-1(12)",
+"automorphisms": 1,
+"spanning_trees": 20440,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XIX",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "f4aacae62492",
+"F": 9,
+"E": 20,
+"formula": "3123-1(12)",
+"automorphisms": 2,
+"spanning_trees": 19912,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-XIX",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "43f963d74f5e",
+"F": 9,
+"E": 20,
+"formula": "450-1(12)",
+"automorphisms": 2,
+"spanning_trees": 26880,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-X, 9-XI-1",
+"occurrences": [
+[
+"14-I",
+4,
+"L-A"
+]
+]
+},
+{
+"type": "82a5a88ccba8",
+"F": 9,
+"E": 20,
+"formula": "450-1(12)",
+"automorphisms": 8,
+"spanning_trees": 27216,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-X, 9-XI-1",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+],
+[
+"12-II",
+4,
+"F"
+],
+[
+"12-V",
+2,
+"H"
+],
+[
+"14-I",
+6,
+"D/F"
+]
+]
+},
+{
+"type": "1349e7d45b73",
+"F": 9,
+"E": 21,
+"formula": "102204-(14)",
+"automorphisms": 4,
+"spanning_trees": 25935,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "5922a5d429ce",
+"F": 9,
+"E": 21,
+"formula": "110223-(14)",
+"automorphisms": 2,
+"spanning_trees": 26397,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-III",
+"occurrences": [
+[
+"symmetric hexagonal prism",
+2,
+"H"
+]
+]
+},
+{
+"type": "525db27452b0",
+"F": 9,
+"E": 21,
+"formula": "11322-(14)",
+"automorphisms": 2,
+"spanning_trees": 32763,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+8,
+"F"
+]
+]
+},
+{
+"type": "51d4e95d6c18",
+"F": 9,
+"E": 21,
+"formula": "12132-(14)",
+"automorphisms": 1,
+"spanning_trees": 30933,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"L-A"
+]
+]
+},
+{
+"type": "2d163a8a81cf",
+"F": 9,
+"E": 21,
+"formula": "1440-(14)",
+"automorphisms": 4,
+"spanning_trees": 40480,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F/L-C"
+],
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "4ab11bdd69d7",
+"F": 9,
+"E": 21,
+"formula": "22014-(14)",
+"automorphisms": 2,
+"spanning_trees": 25645,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"symmetric hexagonal prism",
+4,
+"F"
+]
+]
+},
+{
+"type": "fe6face0b1db",
+"F": 9,
+"E": 21,
+"formula": "4032-(14)",
+"automorphisms": 4,
+"spanning_trees": 32589,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-V",
+"occurrences": [
+[
+"14-I",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "dcc0a70baf02",
+"F": 9,
+"E": 21,
+"formula": "630-(14)",
+"automorphisms": 12,
+"spanning_trees": 42336,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "9-IV",
+"occurrences": [
+[
+"14-I",
+4,
+"L-A/L-B/L-C"
+]
+]
+},
+{
+"type": "4a3b7122469e",
+"F": 10,
+"E": 18,
+"formula": "1036-64",
+"automorphisms": 4,
+"spanning_trees": 9660,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XII, 10-XIII",
+"occurrences": [
+[
+"pencil cube",
+2,
+"H"
+]
+]
+},
+{
+"type": "f55f15761b0f",
+"F": 10,
+"E": 18,
+"formula": "1036-64",
+"automorphisms": 1,
+"spanning_trees": 9565,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XII, 10-XIII",
+"occurrences": [
+[
+"pencil cube",
+2,
+"H"
+]
+]
+},
+{
+"type": "4434c6233787",
+"F": 10,
+"E": 18,
+"formula": "145-145",
+"automorphisms": 1,
+"spanning_trees": 9205,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+3,
+"L-A"
+]
+]
+},
+{
+"type": "5ae0f4afb096",
+"F": 10,
+"E": 19,
+"formula": "1054-56",
+"automorphisms": 2,
+"spanning_trees": 17220,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XIV",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "11ee243af597",
+"F": 10,
+"E": 19,
+"formula": "244-56",
+"automorphisms": 4,
+"spanning_trees": 16905,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-VI",
+"occurrences": [
+[
+"16-I",
+6,
+"D"
+]
+]
+},
+{
+"type": "e45dab665e86",
+"F": 10,
+"E": 19,
+"formula": "325-56",
+"automorphisms": 2,
+"spanning_trees": 14541,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+3,
+"L-A/L-B"
+]
+]
+},
+{
+"type": "dbf9055c0cf9",
+"F": 10,
+"E": 20,
+"formula": "100054-20(10)",
+"automorphisms": 4,
+"spanning_trees": 22572,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XXV",
+"occurrences": [
+[
+"ten-of-diamonds",
+2,
+"H"
+]
+]
+},
+{
+"type": "1b74d581e940",
+"F": 10,
+"E": 20,
+"formula": "100135-20(10)",
+"automorphisms": 1,
+"spanning_trees": 21097,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+2,
+"H"
+]
+]
+},
+{
+"type": "547bd3631a40",
+"F": 10,
+"E": 20,
+"formula": "10225-129",
+"automorphisms": 1,
+"spanning_trees": 19375,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "d87062a21a0f",
+"F": 10,
+"E": 20,
+"formula": "1072-129",
+"automorphisms": 2,
+"spanning_trees": 28512,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "near: face vector of 10-XV",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "e7fa71b8f1a7",
+"F": 10,
+"E": 20,
+"formula": "1072-48",
+"automorphisms": 2,
+"spanning_trees": 30096,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XV",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+],
+[
+"12-V-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "c4f8c840458e",
+"F": 10,
+"E": 20,
+"formula": "11035-129",
+"automorphisms": 1,
+"spanning_trees": 19000,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "1fec16927c59",
+"F": 10,
+"E": 20,
+"formula": "1153-48",
+"automorphisms": 2,
+"spanning_trees": 28126,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XVII",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "e1522d24740d",
+"F": 10,
+"E": 20,
+"formula": "1315-129",
+"automorphisms": 1,
+"spanning_trees": 19839,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "b9511efc39c1",
+"F": 10,
+"E": 20,
+"formula": "1315-48",
+"automorphisms": 1,
+"spanning_trees": 25245,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "4d9fa35a8dc7",
+"F": 10,
+"E": 20,
+"formula": "20026-48",
+"automorphisms": 2,
+"spanning_trees": 19885,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "8c69b1696b11",
+"F": 10,
+"E": 20,
+"formula": "2044-129",
+"automorphisms": 1,
+"spanning_trees": 24256,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "f1637c5ff690",
+"F": 10,
+"E": 20,
+"formula": "424-48",
+"automorphisms": 1,
+"spanning_trees": 24822,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"L-A"
+]
+]
+},
+{
+"type": "56691f983247",
+"F": 10,
+"E": 21,
+"formula": "10162-3(10)",
+"automorphisms": 2,
+"spanning_trees": 44232,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+],
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "00120cca1d97",
+"F": 10,
+"E": 21,
+"formula": "10324-3(10)",
+"automorphisms": 1,
+"spanning_trees": 31975,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "f7739097c651",
+"F": 10,
+"E": 21,
+"formula": "1090-3(10)",
+"automorphisms": 6,
+"spanning_trees": 52272,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XVI",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+],
+[
+"12-V-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "01803e4bd1cd",
+"F": 10,
+"E": 21,
+"formula": "11134-3(10)",
+"automorphisms": 1,
+"spanning_trees": 31400,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "001e095fc60c",
+"F": 10,
+"E": 21,
+"formula": "1252-3(10)",
+"automorphisms": 1,
+"spanning_trees": 45960,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "9952796b2c96",
+"F": 10,
+"E": 21,
+"formula": "1252-3(10)",
+"automorphisms": 1,
+"spanning_trees": 47244,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "1e3a3d25628d",
+"F": 10,
+"E": 21,
+"formula": "1333-3(10)",
+"automorphisms": 1,
+"spanning_trees": 43699,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "26f272c08b8e",
+"F": 10,
+"E": 21,
+"formula": "1333-3(10)",
+"automorphisms": 1,
+"spanning_trees": 43805,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "c84071aa8fde",
+"F": 10,
+"E": 21,
+"formula": "1333-3(10)",
+"automorphisms": 1,
+"spanning_trees": 45184,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "a5fd587513c0",
+"F": 10,
+"E": 21,
+"formula": "1414-3(10)",
+"automorphisms": 1,
+"spanning_trees": 40401,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "fa9c7d966a44",
+"F": 10,
+"E": 21,
+"formula": "2062-3(10)",
+"automorphisms": 2,
+"spanning_trees": 44541,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "d8cef18e39ad",
+"F": 10,
+"E": 21,
+"formula": "2143-3(10)",
+"automorphisms": 1,
+"spanning_trees": 43405,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "08fa7891ba41",
+"F": 10,
+"E": 21,
+"formula": "3034-3(10)",
+"automorphisms": 2,
+"spanning_trees": 39576,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+],
+[
+"pencil cube",
+4,
+"F"
+]
+]
+},
+{
+"type": "c4261fc3dad5",
+"F": 10,
+"E": 21,
+"formula": "3115-3(10)",
+"automorphisms": 1,
+"spanning_trees": 36192,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "36c693515651",
+"F": 10,
+"E": 21,
+"formula": "604-3(10)",
+"automorphisms": 1,
+"spanning_trees": 41157,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "9fd890cd0d6d",
+"F": 10,
+"E": 22,
+"formula": "100333-10(13)",
+"automorphisms": 1,
+"spanning_trees": 58586,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "3260258c1401",
+"F": 10,
+"E": 22,
+"formula": "1010044-2(12)",
+"automorphisms": 2,
+"spanning_trees": 46443,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "9b4986aa1e24",
+"F": 10,
+"E": 22,
+"formula": "101143-10(13)",
+"automorphisms": 1,
+"spanning_trees": 55893,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "7c82a7c8c3a6",
+"F": 10,
+"E": 22,
+"formula": "102115-10(13)",
+"automorphisms": 1,
+"spanning_trees": 49800,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "464c017f9409",
+"F": 10,
+"E": 22,
+"formula": "10342-2(12)",
+"automorphisms": 1,
+"spanning_trees": 68944,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "45e6e1ceb7be",
+"F": 10,
+"E": 22,
+"formula": "10423-10(13)",
+"automorphisms": 1,
+"spanning_trees": 62700,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "d8c34f09afc9",
+"F": 10,
+"E": 22,
+"formula": "10423-2(12)",
+"automorphisms": 1,
+"spanning_trees": 63589,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "3d59ef167732",
+"F": 10,
+"E": 22,
+"formula": "10504-10(13)",
+"automorphisms": 1,
+"spanning_trees": 56925,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+12,
+"F"
+]
+]
+},
+{
+"type": "5e4e2bf5889f",
+"F": 10,
+"E": 22,
+"formula": "12043-10(13)",
+"automorphisms": 1,
+"spanning_trees": 58132,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "00d7eb4b6078",
+"F": 10,
+"E": 22,
+"formula": "12124-2(12)",
+"automorphisms": 1,
+"spanning_trees": 56662,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "982c5ca8a21a",
+"F": 10,
+"E": 22,
+"formula": "12124-2(12)",
+"automorphisms": 1,
+"spanning_trees": 58206,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II-0",
+4,
+"F"
+]
+]
+},
+{
+"type": "d7e00ed38767",
+"F": 10,
+"E": 22,
+"formula": "1270-2(12)",
+"automorphisms": 1,
+"spanning_trees": 81972,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "e3ac517197bc",
+"F": 10,
+"E": 22,
+"formula": "1351-2(12)",
+"automorphisms": 1,
+"spanning_trees": 75378,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "fe3111601f57",
+"F": 10,
+"E": 22,
+"formula": "1351-2(12)",
+"automorphisms": 2,
+"spanning_trees": 78080,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "1f26d990723c",
+"F": 10,
+"E": 22,
+"formula": "1432-2(12)",
+"automorphisms": 1,
+"spanning_trees": 72412,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "28ba6826d179",
+"F": 10,
+"E": 22,
+"formula": "1432-2(12)",
+"automorphisms": 1,
+"spanning_trees": 70420,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "7e446e4c9fdb",
+"F": 10,
+"E": 22,
+"formula": "1432-2(12)",
+"automorphisms": 1,
+"spanning_trees": 73267,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "66f7d69a5d85",
+"F": 10,
+"E": 22,
+"formula": "21115-10(13)",
+"automorphisms": 1,
+"spanning_trees": 49725,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "b866830141b1",
+"F": 10,
+"E": 22,
+"formula": "2161-2(12)",
+"automorphisms": 1,
+"spanning_trees": 75317,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "cdce2ad6f291",
+"F": 10,
+"E": 22,
+"formula": "2161-2(12)",
+"automorphisms": 2,
+"spanning_trees": 74712,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+],
+[
+"12-V",
+2,
+"H"
+]
+]
+},
+{
+"type": "3d583f929f97",
+"F": 10,
+"E": 22,
+"formula": "2242-2(12)",
+"automorphisms": 1,
+"spanning_trees": 69201,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-V",
+2,
+"H"
+]
+]
+},
+{
+"type": "70159ba9a76a",
+"F": 10,
+"E": 22,
+"formula": "2242-2(12)",
+"automorphisms": 2,
+"spanning_trees": 71104,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+3,
+"L-A/L-B"
+]
+]
+},
+{
+"type": "a08f9a5b2061",
+"F": 10,
+"E": 22,
+"formula": "2242-2(12)",
+"automorphisms": 4,
+"spanning_trees": 72600,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "dedbc92b26c6",
+"F": 10,
+"E": 22,
+"formula": "2242-2(12)",
+"automorphisms": 1,
+"spanning_trees": 70133,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "ba86cfb21bc1",
+"F": 10,
+"E": 22,
+"formula": "2323-10(13)",
+"automorphisms": 1,
+"spanning_trees": 61831,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"ten-of-diamonds",
+4,
+"F"
+]
+]
+},
+{
+"type": "6810b93cd569",
+"F": 10,
+"E": 22,
+"formula": "2323-2(12)",
+"automorphisms": 1,
+"spanning_trees": 66583,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "f67edf75129b",
+"F": 10,
+"E": 22,
+"formula": "3052-2(12)",
+"automorphisms": 1,
+"spanning_trees": 68173,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XXI",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "faf0b9cfea96",
+"F": 10,
+"E": 22,
+"formula": "3052-2(12)",
+"automorphisms": 2,
+"spanning_trees": 68962,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XXI",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "174f77ef9831",
+"F": 10,
+"E": 22,
+"formula": "3133-2(12)",
+"automorphisms": 1,
+"spanning_trees": 61728,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "5e2eb05ba797",
+"F": 10,
+"E": 22,
+"formula": "3133-2(12)",
+"automorphisms": 1,
+"spanning_trees": 61728,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "6526daaea4dd",
+"F": 10,
+"E": 22,
+"formula": "3133-2(12)",
+"automorphisms": 1,
+"spanning_trees": 62430,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "e4c1f308884d",
+"F": 10,
+"E": 22,
+"formula": "3214-2(12)",
+"automorphisms": 1,
+"spanning_trees": 59838,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "9a288a16eb58",
+"F": 10,
+"E": 22,
+"formula": "4024-2(12)",
+"automorphisms": 1,
+"spanning_trees": 57078,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "c0cef54e33c9",
+"F": 10,
+"E": 23,
+"formula": "10360-1(14)",
+"automorphisms": 2,
+"spanning_trees": 118976,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "85f9e87791a6",
+"F": 10,
+"E": 23,
+"formula": "110233-1(14)",
+"automorphisms": 1,
+"spanning_trees": 85760,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "14bc735e6cee",
+"F": 10,
+"E": 23,
+"formula": "111205-1(14)",
+"automorphisms": 1,
+"spanning_trees": 75135,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "3f04188062cc",
+"F": 10,
+"E": 23,
+"formula": "11251-1(14)",
+"automorphisms": 1,
+"spanning_trees": 104993,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XXIV (printed 11251-(15), corrected)",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "f0be8af57387",
+"F": 10,
+"E": 23,
+"formula": "11332-1(14)",
+"automorphisms": 1,
+"spanning_trees": 102052,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "2f69198e3dee",
+"F": 10,
+"E": 23,
+"formula": "12223-1(14)",
+"automorphisms": 1,
+"spanning_trees": 91463,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+8,
+"F"
+]
+]
+},
+{
+"type": "7311591faaa3",
+"F": 10,
+"E": 23,
+"formula": "12223-1(14)",
+"automorphisms": 1,
+"spanning_trees": 95263,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+8,
+"F"
+]
+]
+},
+{
+"type": "52875cf18dcc",
+"F": 10,
+"E": 23,
+"formula": "13033-1(14)",
+"automorphisms": 2,
+"spanning_trees": 90272,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "c1a96e7ad400",
+"F": 10,
+"E": 23,
+"formula": "1450-1(14)",
+"automorphisms": 1,
+"spanning_trees": 125966,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "28dd7466c408",
+"F": 10,
+"E": 23,
+"formula": "1531-1(14)",
+"automorphisms": 1,
+"spanning_trees": 121643,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+3,
+"L-A"
+],
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "bfc7a90f13f3",
+"F": 10,
+"E": 23,
+"formula": "1531-1(14)",
+"automorphisms": 1,
+"spanning_trees": 116268,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "dd81281b9d65",
+"F": 10,
+"E": 23,
+"formula": "1531-1(14)",
+"automorphisms": 1,
+"spanning_trees": 117812,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "d97e4b75f681",
+"F": 10,
+"E": 23,
+"formula": "21214-1(14)",
+"automorphisms": 1,
+"spanning_trees": 85375,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+4,
+"F"
+]
+]
+},
+{
+"type": "1ba43b7a9dcb",
+"F": 10,
+"E": 23,
+"formula": "2260-1(14)",
+"automorphisms": 4,
+"spanning_trees": 124872,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XX",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+],
+[
+"12-V",
+2,
+"H"
+]
+]
+},
+{
+"type": "028bd4aa4780",
+"F": 10,
+"E": 23,
+"formula": "2341-1(14)",
+"automorphisms": 1,
+"spanning_trees": 116363,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "043a9d354bab",
+"F": 10,
+"E": 23,
+"formula": "2341-1(14)",
+"automorphisms": 1,
+"spanning_trees": 114907,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-V",
+2,
+"H"
+]
+]
+},
+{
+"type": "6739dc546c62",
+"F": 10,
+"E": 23,
+"formula": "2341-1(14)",
+"automorphisms": 1,
+"spanning_trees": 114708,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "0a008f2b33ca",
+"F": 10,
+"E": 23,
+"formula": "2422-1(14)",
+"automorphisms": 1,
+"spanning_trees": 109212,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "aeaa9ad9e048",
+"F": 10,
+"E": 23,
+"formula": "3151-1(14)",
+"automorphisms": 1,
+"spanning_trees": 113213,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "f575c8556668",
+"F": 10,
+"E": 23,
+"formula": "3151-1(14)",
+"automorphisms": 2,
+"spanning_trees": 113240,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "70950d740baa",
+"F": 10,
+"E": 23,
+"formula": "3232-1(14)",
+"automorphisms": 1,
+"spanning_trees": 102420,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "b181827e663f",
+"F": 10,
+"E": 24,
+"formula": "104014-(16)",
+"automorphisms": 8,
+"spanning_trees": 122880,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XXVI",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "fffb23e9f80e",
+"F": 10,
+"E": 24,
+"formula": "12403-(16)",
+"automorphisms": 2,
+"spanning_trees": 141021,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "ab48ea0e6b0d",
+"F": 10,
+"E": 24,
+"formula": "1630-(16)",
+"automorphisms": 6,
+"spanning_trees": 201571,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XVIII, 10-XIX",
+"occurrences": [
+[
+"14-I",
+3,
+"L-A/L-B"
+],
+[
+"14-I",
+4,
+"D/F"
+]
+]
+},
+{
+"type": "a35fbf98d42f",
+"F": 10,
+"E": 24,
+"formula": "20422-(16)",
+"automorphisms": 2,
+"spanning_trees": 153120,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "f204b9caa411",
+"F": 10,
+"E": 24,
+"formula": "2440-(16)",
+"automorphisms": 2,
+"spanning_trees": 190302,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "20e3675281bb",
+"F": 10,
+"E": 24,
+"formula": "2521-(16)",
+"automorphisms": 2,
+"spanning_trees": 180180,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "c07c5821c009",
+"F": 10,
+"E": 24,
+"formula": "3250-(16)",
+"automorphisms": 4,
+"spanning_trees": 185640,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "10-XXII",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+],
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "faa665762200",
+"F": 10,
+"E": 24,
+"formula": "4141-(16)",
+"automorphisms": 2,
+"spanning_trees": 169955,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"L-A"
+]
+]
+},
+{
+"type": "82ee8ad74d01",
+"F": 11,
+"E": 20,
+"formula": "1127-155",
+"automorphisms": 1,
+"spanning_trees": 21440,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "c3557a8176f5",
+"F": 11,
+"E": 21,
+"formula": "1226-66",
+"automorphisms": 1,
+"spanning_trees": 42314,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "dd41f5c6d721",
+"F": 11,
+"E": 21,
+"formula": "1226-66",
+"automorphisms": 1,
+"spanning_trees": 45189,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "2c44d92de699",
+"F": 11,
+"E": 21,
+"formula": "2036-66",
+"automorphisms": 4,
+"spanning_trees": 34944,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "4bc790b3d90a",
+"F": 11,
+"E": 22,
+"formula": "100064-58",
+"automorphisms": 2,
+"spanning_trees": 74661,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"pencil cube",
+2,
+"H"
+]
+]
+},
+{
+"type": "14333dc0fc8f",
+"F": 11,
+"E": 22,
+"formula": "100226-58",
+"automorphisms": 2,
+"spanning_trees": 65819,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"pencil cube",
+2,
+"H"
+]
+]
+},
+{
+"type": "961124a028c5",
+"F": 11,
+"E": 22,
+"formula": "11207-58",
+"automorphisms": 2,
+"spanning_trees": 54352,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "ad30dee034c3",
+"F": 11,
+"E": 22,
+"formula": "1244-58",
+"automorphisms": 1,
+"spanning_trees": 78984,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "204236479d04",
+"F": 11,
+"E": 23,
+"formula": "100244-4(10)",
+"automorphisms": 1,
+"spanning_trees": 114405,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "859bc86142e0",
+"F": 11,
+"E": 23,
+"formula": "3044-4(10)",
+"automorphisms": 1,
+"spanning_trees": 105061,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "6c722e65a9e8",
+"F": 11,
+"E": 23,
+"formula": "3125-4(10)",
+"automorphisms": 1,
+"spanning_trees": 102552,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "aed752a7cafc",
+"F": 11,
+"E": 23,
+"formula": "3125-4(10)",
+"automorphisms": 1,
+"spanning_trees": 109293,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "37bfaf9ef377",
+"F": 11,
+"E": 24,
+"formula": "100343-3(12)",
+"automorphisms": 2,
+"spanning_trees": 193200,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+],
+[
+"12-V-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "93ac1c41d74c",
+"F": 11,
+"E": 24,
+"formula": "1010054-3(12)",
+"automorphisms": 1,
+"spanning_trees": 145562,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"11-faced half of 16-I",
+2,
+"H"
+],
+[
+"16-I",
+4,
+"L-C"
+]
+]
+},
+{
+"type": "6a8a0d8c3436",
+"F": 11,
+"E": 24,
+"formula": "101234-3(12)",
+"automorphisms": 1,
+"spanning_trees": 167715,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "0e4caba3d894",
+"F": 11,
+"E": 24,
+"formula": "102125-3(12)",
+"automorphisms": 2,
+"spanning_trees": 153500,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "09fd84fd032e",
+"F": 11,
+"E": 24,
+"formula": "102206-3(12)",
+"automorphisms": 2,
+"spanning_trees": 147825,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "c14fdd03166a",
+"F": 11,
+"E": 24,
+"formula": "3143-3(12)",
+"automorphisms": 1,
+"spanning_trees": 188766,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "ee3c69c422aa",
+"F": 11,
+"E": 25,
+"formula": "101414-2(14)",
+"automorphisms": 1,
+"spanning_trees": 268866,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "64d5c3d356e8",
+"F": 11,
+"E": 25,
+"formula": "102224-2(14)",
+"automorphisms": 1,
+"spanning_trees": 270861,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "a1490e9de042",
+"F": 11,
+"E": 25,
+"formula": "111134-2(14)",
+"automorphisms": 1,
+"spanning_trees": 248948,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "ba2c757cb7c5",
+"F": 11,
+"E": 25,
+"formula": "112025-2(14)",
+"automorphisms": 2,
+"spanning_trees": 224480,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "7d52c8ef4cb5",
+"F": 11,
+"E": 25,
+"formula": "11423-2(14)",
+"automorphisms": 1,
+"spanning_trees": 303868,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "a68252443750",
+"F": 11,
+"E": 25,
+"formula": "12233-2(14)",
+"automorphisms": 1,
+"spanning_trees": 296428,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "414ce4c6f12f",
+"F": 11,
+"E": 25,
+"formula": "13124-2(14)",
+"automorphisms": 1,
+"spanning_trees": 273472,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "125dce246156",
+"F": 11,
+"E": 25,
+"formula": "31106-2(14)",
+"automorphisms": 1,
+"spanning_trees": 211856,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "768375fcfc23",
+"F": 11,
+"E": 25,
+"formula": "31106-2(14)",
+"automorphisms": 1,
+"spanning_trees": 219311,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "ae3984a5cb3f",
+"F": 11,
+"E": 25,
+"formula": "3242-2(14)",
+"automorphisms": 1,
+"spanning_trees": 344050,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "35835f81cdc9",
+"F": 11,
+"E": 25,
+"formula": "4052-2(14)",
+"automorphisms": 2,
+"spanning_trees": 326325,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "341f3cb8af50",
+"F": 11,
+"E": 26,
+"formula": "101432-1(16)",
+"automorphisms": 1,
+"spanning_trees": 459167,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "13fa6f15d7c8",
+"F": 11,
+"E": 26,
+"formula": "102242-1(16)",
+"automorphisms": 1,
+"spanning_trees": 440140,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "a437b055cc35",
+"F": 11,
+"E": 26,
+"formula": "102242-1(16)",
+"automorphisms": 1,
+"spanning_trees": 466183,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "a59f8bb5c3d2",
+"F": 11,
+"E": 26,
+"formula": "102242-1(16)",
+"automorphisms": 2,
+"spanning_trees": 438955,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "2c8bef535e86",
+"F": 11,
+"E": 26,
+"formula": "102323-1(16)",
+"automorphisms": 2,
+"spanning_trees": 428248,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "a7001082e301",
+"F": 11,
+"E": 26,
+"formula": "102323-1(16)",
+"automorphisms": 1,
+"spanning_trees": 407259,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "9cf5c1bfc858",
+"F": 11,
+"E": 26,
+"formula": "110342-1(16)",
+"automorphisms": 1,
+"spanning_trees": 436624,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-V",
+2,
+"H"
+]
+]
+},
+{
+"type": "ebd1534270f5",
+"F": 11,
+"E": 26,
+"formula": "110423-1(16)",
+"automorphisms": 2,
+"spanning_trees": 426087,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "2a447bc0b9e2",
+"F": 11,
+"E": 26,
+"formula": "111152-1(16)",
+"automorphisms": 1,
+"spanning_trees": 426256,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "1f5ace275ec3",
+"F": 11,
+"E": 26,
+"formula": "11603-1(16)",
+"automorphisms": 2,
+"spanning_trees": 450765,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "42eaa2b8751b",
+"F": 11,
+"E": 26,
+"formula": "12332-1(16)",
+"automorphisms": 1,
+"spanning_trees": 495230,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "b03c790e38b3",
+"F": 11,
+"E": 26,
+"formula": "22214-1(16)",
+"automorphisms": 1,
+"spanning_trees": 415400,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "9c0b69fc6855",
+"F": 11,
+"E": 26,
+"formula": "23024-1(16)",
+"automorphisms": 2,
+"spanning_trees": 406560,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "e7f2e9d8714f",
+"F": 11,
+"E": 26,
+"formula": "23024-1(16)",
+"automorphisms": 1,
+"spanning_trees": 391553,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "689ac4477577",
+"F": 11,
+"E": 26,
+"formula": "31124-1(16)",
+"automorphisms": 1,
+"spanning_trees": 359536,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "be483f8b4f51",
+"F": 11,
+"E": 26,
+"formula": "31124-1(16)",
+"automorphisms": 1,
+"spanning_trees": 360304,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "cc9abea6d7f2",
+"F": 11,
+"E": 26,
+"formula": "31124-1(16)",
+"automorphisms": 1,
+"spanning_trees": 375721,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "b026b279435e",
+"F": 11,
+"E": 26,
+"formula": "31205-1(16)",
+"automorphisms": 1,
+"spanning_trees": 348761,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "ab1f4b186eca",
+"F": 11,
+"E": 26,
+"formula": "3260-1(16)",
+"automorphisms": 2,
+"spanning_trees": 594664,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "299b2bb84d71",
+"F": 11,
+"E": 26,
+"formula": "3341-1(16)",
+"automorphisms": 1,
+"spanning_trees": 564586,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "a774cb0d6737",
+"F": 11,
+"E": 26,
+"formula": "4151-1(16)",
+"automorphisms": 1,
+"spanning_trees": 536800,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "4d69cb1d14fb",
+"F": 11,
+"E": 27,
+"formula": "111332-(18)",
+"automorphisms": 1,
+"spanning_trees": 681791,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "eceaee890e07",
+"F": 11,
+"E": 27,
+"formula": "12431-(18)",
+"automorphisms": 1,
+"spanning_trees": 817091,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "081e41c828ff",
+"F": 11,
+"E": 27,
+"formula": "13322-(18)",
+"automorphisms": 1,
+"spanning_trees": 726416,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "3de99c31289d",
+"F": 11,
+"E": 27,
+"formula": "13322-(18)",
+"automorphisms": 1,
+"spanning_trees": 725931,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+3,
+"L-A"
+]
+]
+},
+{
+"type": "47b9e89e35ab",
+"F": 11,
+"E": 27,
+"formula": "13322-(18)",
+"automorphisms": 1,
+"spanning_trees": 727264,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "fd6d63b4c4f4",
+"F": 11,
+"E": 27,
+"formula": "22232-(18)",
+"automorphisms": 1,
+"spanning_trees": 710785,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "b408745ebe5c",
+"F": 11,
+"E": 27,
+"formula": "23042-(18)",
+"automorphisms": 4,
+"spanning_trees": 695200,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "5ffe9377e1c6",
+"F": 11,
+"E": 27,
+"formula": "23123-(18)",
+"automorphisms": 1,
+"spanning_trees": 640233,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "0082555e4816",
+"F": 11,
+"E": 27,
+"formula": "33005-(18)",
+"automorphisms": 2,
+"spanning_trees": 521904,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "3781e6ffb448",
+"F": 11,
+"E": 27,
+"formula": "3440-(18)",
+"automorphisms": 4,
+"spanning_trees": 936768,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "d4c5dfbcbbdf",
+"F": 11,
+"E": 27,
+"formula": "5060-(18)",
+"automorphisms": 12,
+"spanning_trees": 864000,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "28e89c4c758b",
+"F": 12,
+"E": 25,
+"formula": "102036-5(10)",
+"automorphisms": 1,
+"spanning_trees": 274788,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "809a91e533d6",
+"F": 12,
+"E": 25,
+"formula": "11235-5(10)",
+"automorphisms": 1,
+"spanning_trees": 340604,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "8b281b67bbe7",
+"F": 12,
+"E": 25,
+"formula": "200046-5(10)",
+"automorphisms": 1,
+"spanning_trees": 264708,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "78f9d768800b",
+"F": 12,
+"E": 25,
+"formula": "3054-5(10)",
+"automorphisms": 1,
+"spanning_trees": 332246,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "48e747092525",
+"F": 12,
+"E": 25,
+"formula": "3135-5(10)",
+"automorphisms": 1,
+"spanning_trees": 333759,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "12-IX",
+"occurrences": [
+[
+"16-I",
+3,
+"L-A"
+]
+]
+},
+{
+"type": "c79d4ebe98af",
+"F": 12,
+"E": 26,
+"formula": "110316-4(12)",
+"automorphisms": 1,
+"spanning_trees": 465224,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "59da6ca0e955",
+"F": 12,
+"E": 26,
+"formula": "13035-4(12)",
+"automorphisms": 1,
+"spanning_trees": 517352,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "3d410e0c3456",
+"F": 12,
+"E": 26,
+"formula": "13116-4(12)",
+"automorphisms": 1,
+"spanning_trees": 478694,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "f2a0437dd5e6",
+"F": 12,
+"E": 27,
+"formula": "10000434-3(14)",
+"automorphisms": 2,
+"spanning_trees": 718454,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II-0",
+2,
+"H"
+]
+]
+},
+{
+"type": "7080d1d9ba0b",
+"F": 12,
+"E": 27,
+"formula": "10100064-3(14)",
+"automorphisms": 1,
+"spanning_trees": 608004,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "86f759ce4bdc",
+"F": 12,
+"E": 27,
+"formula": "120054-3(14)",
+"automorphisms": 1,
+"spanning_trees": 651684,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "116253b73961",
+"F": 12,
+"E": 27,
+"formula": "13134-3(14)",
+"automorphisms": 1,
+"spanning_trees": 865744,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "3909e6cdd8e5",
+"F": 12,
+"E": 27,
+"formula": "21153-3(14)",
+"automorphisms": 1,
+"spanning_trees": 776944,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "c5f96a5c2847",
+"F": 12,
+"E": 27,
+"formula": "31035-3(14)",
+"automorphisms": 1,
+"spanning_trees": 646386,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "294758e796a2",
+"F": 12,
+"E": 29,
+"formula": "10020315-1(18)",
+"automorphisms": 2,
+"spanning_trees": 1460000,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"12-II",
+2,
+"H"
+]
+]
+},
+{
+"type": "92cee5b9453e",
+"F": 12,
+"E": 29,
+"formula": "104133-1(18)",
+"automorphisms": 1,
+"spanning_trees": 2101341,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "e79d45648248",
+"F": 12,
+"E": 29,
+"formula": "1101324-1(18)",
+"automorphisms": 1,
+"spanning_trees": 1594819,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "8fe96ac63d69",
+"F": 12,
+"E": 29,
+"formula": "112233-1(18)",
+"automorphisms": 1,
+"spanning_trees": 1989141,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "940ecc18d5f1",
+"F": 12,
+"E": 29,
+"formula": "311007-1(18)",
+"automorphisms": 2,
+"spanning_trees": 1171275,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+6,
+"F"
+]
+]
+},
+{
+"type": "e2d8edf4fe2e",
+"F": 12,
+"E": 30,
+"formula": "104151-(20)",
+"automorphisms": 2,
+"spanning_trees": 3606892,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "12-VIII",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "09f72d511e52",
+"F": 12,
+"E": 30,
+"formula": "112332-(20)",
+"automorphisms": 1,
+"spanning_trees": 3251043,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "6f1c29e2af85",
+"F": 12,
+"E": 30,
+"formula": "221115-(20)",
+"automorphisms": 1,
+"spanning_trees": 2265765,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "df4b8042ec02",
+"F": 12,
+"E": 30,
+"formula": "33033-(20)",
+"automorphisms": 1,
+"spanning_trees": 2883584,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"14-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "3f9ae39e6926",
+"F": 13,
+"E": 27,
+"formula": "110227-6(10)",
+"automorphisms": 1,
+"spanning_trees": 725312,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "13-V (1979 table as printed)",
+"occurrences": [
+[
+"16-I",
+2,
+"H"
+]
+]
+},
+{
+"type": "867550696934",
+"F": 13,
+"E": 30,
+"formula": "1021126-3(16)",
+"automorphisms": 1,
+"spanning_trees": 2872008,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "793220e5418d",
+"F": 13,
+"E": 30,
+"formula": "1102126-3(16)",
+"automorphisms": 1,
+"spanning_trees": 2855808,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "2ad488ac2cbe",
+"F": 13,
+"E": 30,
+"formula": "112144-3(16)",
+"automorphisms": 1,
+"spanning_trees": 3547450,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "8513a9bcca36",
+"F": 13,
+"E": 30,
+"formula": "31144-3(16)",
+"automorphisms": 1,
+"spanning_trees": 3585226,
+"federico": null,
+"verdict": "NEW FORMULA",
+"note": "",
+"occurrences": [
+[
+"16-I",
+4,
+"F"
+]
+]
+},
+{
+"type": "c2df96df2b46",
+"F": 13,
+"E": 33,
+"formula": "10022224-(22)",
+"automorphisms": 2,
+"spanning_trees": 11415500,
+"federico": null,
+"verdict": "PRINTED FORMULA",
+"note": "13-IV (row as read 29 Dec)",
+"occurrences": [
+[
+"14-I",
+2,
+"H"
+]
+]
+}
+]
