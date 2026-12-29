@@ -970,8 +970,8 @@ a = 3, 5-VIII-1 with W below 3hc, a changed offset claimed true, 6-I and 6-II-1 
 
 Files in `lean-gaps-3to6-2912/` (new files only; no entry repository was changed). Each file was compiled alone, one
 `lean` run under five minutes, against an already built entry library (`compile.sh`; `recompile_all.sh` runs all of
-them in order). Lean v4.35.0-rc2 with Mathlib. No `sorry`, no `native_decide`; `#print axioms` of 67 theorems
-(`Gaps36Axioms1` to `5`, logs in `logs/`) gives `propext`, `Classical.choice`, `Quot.sound` or fewer. Built
+them in order). Lean v4.35.0-rc2 with Mathlib. No `sorry`, no `native_decide`; `#print axioms` of 79 theorems
+(`Gaps36Axioms1` to `6`, logs in `logs/`) gives `propext`, `Classical.choice`, `Quot.sound` or fewer. Built
 libraries used: the Part V entry at daea0f8 (Dirichlet, Cell13, the identification of 13-I and 13-I-0; the first two
 were first compiled against the Part VI entry at 5333b06), the Part VII entry at e7b10ab (it holds the Part III
 and Part IV statements and the face-data lemmas), the Part III entry at 80482ab (Proposition 5 bridge). Scratch branch
@@ -1001,15 +1001,26 @@ and Part IV statements and the face-data lemmas), the Part III entry at 80482ab 
   (3,0,1,−1), (3,0,1,0), (2,0,0,0), (2,1,1,0)); every other orbit point is farther from every corner (`corner_near`:
   a finite check of 900 orbit points and an estimate for the rest). `Gaps36CutBase6.lean` holds the hull-cut lemmas
   copied from the Part IV modules, which the Part V library does not contain.
-- Remaining, no obstacle known: the neighbour list as a function of (a, h). At the two members it is the same list;
-  the paper reads 13-I-0 as a transition member (faces become quadrilaterals; the entry's solid has 19 corners
-  against 21), so the row changes within the family. What is needed is the chain of cuts of `gen_c13id.py` with a and h² as real
-  parameters (each `ratHull_cut` check becomes a list of polynomial sign conditions in a and h²) and the region of
-  (a, h²) where all of them hold; the paper states the ranges from spot checks, not intervals. Not started.
-  A computed map, not a proof (`scan_c13.py`, exact arithmetic, a = 1/24 to 11/24, h² from 1/100 to 2, 99 points):
-  the row of 13-I, 1(10)20-1(20) with 21 corners, at 48 points (at every a tried except 1/4); the row of 13-I-0,
-  850-3(16), at 4 points ((1/8, 1/4), (1/6, 1/6), (1/3, 1/6), (3/8, 1/4)); 14-VIII, 8060-(24), at 13 points
-  (a from 1/6 to 1/3, h² ≤ 1/4); a twelve-faced region 4080-2(16) at 33 points; (12)0-68 at (1/4, 1/4).
+- One member proved in each row of the family (`Gaps36Cell14a`, `14b`, `12a`, `12b`, same generator; each has
+  `cell_eq_C13`: the hull of the listed rational corners is the Dirichlet region in the coordinates (x, y, z/h);
+  `cell_dirichlet`: the link to `cell13 a h`; `cell_faces`: its faces, edges and formula): a = 1/4, h² = 1/20 and
+  a = 5/24, h² = 1/10: 24 corners, 14 faces, 36 edges, 8060-(24), the row of Goldberg's 14-VIII (CANDIDATES for
+  14-VIII: the row matches, the drawing has not been compared); a = 1/6, h² = 1/2: 12 faces, 28 edges, 4080-2(16);
+  a = 1/4, h² = 1/4: 12 rhombs, 24 edges, (12)0-68. At these members one more neighbour, (2, 1, 0, 0), cuts the box
+  (twelve neighbours beyond the box). Each of them fills space by `cell13_fillsSpace`. Compiled against the
+  Part VII library (Dirichlet and Cell13 recompiled there, build directory `build7`).
+- The regions, COMPUTED, not proved (`curve_c13.py`, `phase_c13.py`, `logs/phase_c13.txt`; exact arithmetic). With
+  t = |1/2 − 2a| and D = h²: D < t gives the row of 13-I; D = t the row of 13-I-0; t < D < 1/4 + t² the row
+  8060-(24) of 14-VIII; D = 1/4 + t² the twelve rhombs (12)0-68; D > 1/4 + t² the twelve-faced 4080-2(16). The first
+  curve is exact for one corner (sympy: a corner of 13-I reaches the bisector plane of one more orbit point exactly
+  when 2D + 4a − 1 = 0); the second was found by bracketing. Both were then tested at ten values of a, five values
+  of D each (below, on, between, on, above): all fifty rows as stated. The Lean members above lie one in each of
+  the five sets (13-I: a = 1/6, D = 1/20 < t = 1/6; 13-I-0: a = 1/8, D = 1/4 = t; and the four of this item).
+- Remaining, no obstacle known: the five regions proved for all real a and h. It needs the chain of cuts of
+  `gen_c13id.py` with a and D as real parameters (`hull_cut_le` and `faceData_of_slack` with weights that are
+  rational functions of a and D, signs fixed by the two inequalities of each region), and the estimate for the far
+  orbit points with a and D free (the present one uses the box and D ≥ 1/100). Not started. An earlier scan
+  (`scan_c13.py`, 99 points) agrees with the regions.
 
 **Part III, Table 2 (Section 5), table check and shape counts: proved for the 56 exact pieces of the study.**
 - `faceData_of_rat` (`Gaps36FaceRat.lean`): face data (corners, faces, edges, faces by number of sides, corners by

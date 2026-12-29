@@ -1,0 +1,13 @@
+'GoldbergRevisited.M14a.cell_eq_C13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M14a.cell_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M14a.cell_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M14b.cell_eq_C13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M14b.cell_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M14b.cell_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M12a.cell_eq_C13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M12a.cell_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M12a.cell_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M12b.cell_eq_C13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M12b.cell_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M12b.cell_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

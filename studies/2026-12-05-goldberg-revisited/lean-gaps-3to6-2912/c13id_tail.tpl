@@ -84,11 +84,11 @@ theorem c13U_entry : ratHull c13U@N@ = @SOLID@ := by
 def rl13 : List ℤ := [-2, -1, 0, 1, 2]
 def rn13 : List ℤ := [-4, -3, -2, -1, 0, 1, 2, 3, 4]
 def chk13 : Bool := (List.finRange 4).all fun k => rl13.all fun l => rl13.all fun m => rn13.all fun n =>
-  (List.finRange 21).all fun j => decide (dotQ (bn13 (oq13 k l m n)) (c13U@N@ j) ≤ bd13 (oq13 k l m n))
+  (List.finRange @NC@).all fun j => decide (dotQ (bn13 (oq13 k l m n)) (c13U@N@ j) ≤ bd13 (oq13 k l m n))
 
 theorem chk13_ok : chk13 = true := by decide +kernel
 
-theorem corner_box (j : Fin 21) : (@XL@ : ℚ) ≤ c13U@N@ j 0 ∧ c13U@N@ j 0 ≤ @XH@ ∧ (@YL@ : ℚ) ≤ c13U@N@ j 1 ∧ c13U@N@ j 1 ≤ @YH@ ∧
+theorem corner_box (j : Fin @NC@) : (@XL@ : ℚ) ≤ c13U@N@ j 0 ∧ c13U@N@ j 0 ≤ @XH@ ∧ (@YL@ : ℚ) ≤ c13U@N@ j 1 ∧ c13U@N@ j 1 ≤ @YH@ ∧
     -(1 : ℚ) ≤ c13U@N@ j 2 ∧ c13U@N@ j 2 ≤ 1 := by
   revert j; decide +kernel
 
@@ -123,7 +123,7 @@ theorem tail13 (o c : Q3) (hc : (@XL@ : ℚ) ≤ c 0 ∧ c 0 ≤ @XH@ ∧ (@YL@ 
   · have : 64 ≤ (c 2 - o 2) ^ 2 := by nlinarith
     nlinarith
 
-theorem corner_near (j : Fin 21) (k : Fin 4) (l m n : ℤ) :
+theorem corner_near (j : Fin @NC@) (k : Fin 4) (l m n : ℤ) :
     dotQ (bn13 (oq13 k l m n)) (c13U@N@ j) ≤ bd13 (oq13 k l m n) := by
   by_cases hb : ((-2 ≤ l ∧ l ≤ 2) ∧ (-2 ≤ m ∧ m ≤ 2)) ∧ (-4 ≤ n ∧ n ≤ 4)
   · obtain ⟨⟨⟨l1, l2⟩, m1, m2⟩, n1, n2⟩ := hb

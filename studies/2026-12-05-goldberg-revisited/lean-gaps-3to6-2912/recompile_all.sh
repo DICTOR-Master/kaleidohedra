@@ -7,3 +7,6 @@ L="Gaps36Dirichlet:gp5-mem Gaps36Cell13:gp5-mem Gaps36Axioms1:gp5-mem Gaps36CutB
 go=${1:-}; for x in $L; do f=${x%%:*}; lib=${x##*:}
   if [ -n "$go" ] && [ "$f" != "$go" ]; then continue; fi; go=
   ./compile.sh $f $lib 400 > logs/$f.log 2>&1; echo "$f $(tail -1 logs/$f.log)"; done
+# the members of the 13-I family without an entry solid: Dirichlet and Cell13 again, against the Part VII library, in build7
+for f in Gaps36Dirichlet Gaps36Cell13 Gaps36Cell14a Gaps36Cell14b Gaps36Cell12a Gaps36Cell12b Gaps36Axioms6; do
+  BUILD=build7 ./compile.sh $f $A 400 > logs/$f.build7.log 2>&1; echo "$f (build7) $(tail -1 logs/$f.build7.log)"; done
