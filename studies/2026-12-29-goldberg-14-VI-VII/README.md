@@ -78,3 +78,36 @@ Plate 2 is a perspective photograph-like drawing. 14-VII own 3.83 px against 14-
 edges) do not lie on the model, and the fit ends at nu = 4.95, far from the other rows, a sign of a wrong pose. **Verdict 14-VII:
 UNDECIDED** (pose to be read from the page first, as for 12-VII). 14-VI on Plate 2: 5.27 px at the Fig. 3 member, 4.51 free;
 weaker than on Fig. 3; Fig. 3 (Goldberg's own orthographic views) stays the deciding drawing.
+
+## 14-VIII on Fig. 5 (29 Dec 2026; scripts/g8*.py, results/fits14viii/) — **MATCHED** (Fig. 5); Plate 2 not fitted
+Question: is Goldberg's 14-VIII (1979, p. 495 text, Fig. 5 "Two layers of 14-VIII", p. 496) a member of region 3 (t < D < 1/4 + t^2,
+t = |1/2 - 2a|) of the 13-I Dirichlet family? Region 3 is proved in Lean (`c13_region3`, row 8060-(24); `r3_rhombs`, `r3_kites`,
+`r3_equal_incline`: his face kinds; scratch branch, not yet in a Palomar entry). The family has two shape numbers (a, D = h^2);
+fitting them picks his member of the family his construction fixes, not an added freedom.
+- Fig. 5 read: an orthographic plan of six cells of one layer, three with the kite's tail down the page and three (the half-turn)
+  below them across a vertical face seen edge-on (the long horizontal lines), the layer below hatched where it shows. Lattice unit
+  390.7 px (the two upper kites, sqrt 2 apart), read on 2x gridded crops of the 300 dpi page.
+- **Invariants first** (`g8bands.py`, exact formulas `g8exactinv.py`; U = 1/4 + t^2, a <= 1/4; readings in lattice units, sd of one
+  reading): tan(spoke angle) = 1 - 4a, read 20.9 deg +- 0.5 -> a = 0.1547 (depends on a only); kite width (U - D)/(sqrt2 U), read
+  0.169; kite short part a(U - D)/(sqrt2 (1 - 2a) U), read 0.034; kite tail (1 - 2a)(U - D)/(4 sqrt2 a U), read 0.191; kite tip to
+  the shared vertical face (D - t)/(2 sqrt2 a), read 0.067; short kite corner to the far end, read 0.415. Two more are constant
+  1/sqrt2 on the whole region and serve as checks of the drawing: axial length (read 0.707) and spoke ends apart (read 0.714).
+  All six curves meet at ONE member: a = 0.1545, D = 0.2185, chi^2 = 1.25 on 8; leaving out any one: a 0.1545..0.1556, D
+  0.2172..0.2189 (results/fits14viii/inv_bands.png). Ratios free of D give a again: width/tail = 4a/(1 - 2a) -> a = 0.153.
+- **Drawing fit** (`g8fit.py`; six upper cells, their top-visible edges; ink scored only inside their plan outlines, so the hatching is
+  not scored; similarity placement; mean of model->ink and ink->model distance, px at 300 dpi): own region 3 free 1.41 px at
+  a = 0.158, D = 0.214 (scale 392.2 px/unit, rotation -0.2 deg); exact member a = 5/32, D = 7/32 (t = 3/16, U = 73/256; exact cell,
+  row 8060-(24) rechecked) 1.49 px. Controls, same scoring: kite turned the other way 13.4 and 14.6 px; region 3 at the earlier
+  candidates M14a (1/4, 1/20) 14.5 px and M14b (5/24, 1/10) 11.4 px; region 5 with (a, D) free 3.79 px (no kites, corners
+  wrong in the overlay); the earlier rebuild (Part V attempt13, offset (1/4, -1/4)) at eight of its 14-faced members, placement only,
+  9.9 to 13.9 px (its cells are about half the drawn size against the lattice: four cells per layer and unit square, not two).
+- **Overlays looked at**: fit_own_free.png and fit_own_exact.png: every line of the six cells lies on a drawn line, kites, spokes,
+  outlines, the vertical faces seen edge-on, also the outer corners left and right that first looked like unhatched slivers;
+  fit_own_exact_full.png (layer below in blue, z-buffer): the hatched regions follow the cells of the layer below line for line,
+  the top centre one and the two at the bottom with their inner lines (a few px off at the lower left, the pen width; one short
+  drawn segment at the lower right junction a few px from the model corner). Controls' overlays: fit_ctrl_M14a/M14b/r5/att_*.png.
+- **Verdict 14-VIII on Fig. 5: MATCHED** to the region-3 cell at about a = 0.155, D = 0.218 (exact member used: a = 5/32, D = 7/32):
+  the invariants agree on one member within reading error, the own model beats every control by a factor of 2.5 or more, and the
+  overlay is line for line, the hatched layer included. Not done: Plate 2 (perspective view; by eye a small kite at top and bottom,
+  as the member has); a Lean statement at the member (any rational member of region 3 is covered by `c13_region3`).
+- Mistakes of this task: results/../../2026-12-05-goldberg-revisited/RECHECK-LEDGER.md, 29 Dec "14-VIII drawing fit".

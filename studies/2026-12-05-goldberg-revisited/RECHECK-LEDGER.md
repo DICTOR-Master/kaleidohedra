@@ -672,3 +672,19 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   Guard added to dbbjob.sh (after each job, only when no comparator/kernel/export process runs: delete lean4export dumps in
   /tmp). Slip: I edited dbbjob.sh in place while p1v4comp1's waiter ran (its EDIT RULE says write .new and mv). The waiter sits
   in the one-line loop at line 47 and the insertion is after line 53, so its lazy read stays valid; checked with bash -n.
+
+## 29 Dec 2026: 14-VIII drawing fit (Fig. 5; studies/2026-12-29-goldberg-14-VI-VII, scripts g8*.py)
+- The README note "top views look like his Fig. 5 near the upper curve (by eye only)" was wrong: the fitted member
+  (a = 0.155, D = 0.218) lies in the lower third of region 3 ((D - t)/(U - t) = 0.29). Resolution: invariants and the fit
+  replace the eye judgement; the README item now points to the fit.
+- The control fit of the earlier rebuild first gave 0.96 px (better than the own model) at a = 9/50, h^2 = 1/40: the overlay
+  showed the cells shrunk to a few px on one ink junction, a degenerate placement. Resolution: scale bounded to 330..460 px per
+  lattice unit (the unit is read from the page, 390.7 px); earlier-rebuild rows rerun: 9.9 to 13.9 px. The other fits lie
+  inside the bound (own 392.2 px/unit; region-5 and M14 overlays looked at, not collapsed).
+- Breaches of the working rules in this task: (1) one empty interpreter call on the interface machine (a here-document with no
+  content, typed by mistake into a grep command; nothing computed, no result depends on it); (2) the first own-model fit
+  (127 s) ran past the tool's 120 s default and was moved to the background by the harness; the remote side was bounded by
+  `timeout 160`, no second copy was started, it finished by itself; later calls set the tool limit explicitly.
+- Fig. 5 reading: the corners at the outer left and right of the upper cells were first taken for unhatched slivers of the
+  layer below; the overlay shows them on the region-3 cell outline. Drawing scatter (the two upper kites differ by 9 px in
+  height; the centre cell is 3% off the square lattice) is carried as reading error (sd of the readings, floor 2 px).

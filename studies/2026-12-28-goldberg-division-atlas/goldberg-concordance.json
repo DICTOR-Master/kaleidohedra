@@ -4370,8 +4370,8 @@
    "pentagon prism type 4",
    "fedorov: hexagonal prism"
   ],
-  "note": " Lean (29 Dec 2026): c13_region3: the region t < D < 1/4 + t^2 of the 13-I Dirichlet family (every 0 < a < 1/2) has 24 corners, 14 faces, 36 edges, 8060-(24), the row of 14-VIII; r3_rhombs, r3_kites, r3_equal_incline (a <= 1/4): four vertical rhombs, two horizontal kites, eight equally inclined hexagons, as in his text (p. 495); scratch branch, not yet in a Palomar entry. NOT established: congruence or affine equivalence with his drawing (two-parameter family; drawing fit B79 not made); the cell outline is an octagon, not the projected type-4 pentagon. The earlier two-layer rebuild (Part V attempt13) has the same row but vertical kites and unequal inclinations: it does not match his text.",
-  "drawing": null
+  "note": " Lean (29 Dec 2026): c13_region3: the region t < D < 1/4 + t^2 of the 13-I Dirichlet family (every 0 < a < 1/2) has 24 corners, 14 faces, 36 edges, 8060-(24), the row of 14-VIII; r3_rhombs, r3_kites, r3_equal_incline (a <= 1/4): four vertical rhombs, two horizontal kites, eight equally inclined hexagons, as in his text (p. 495); scratch branch, not yet in a Palomar entry. Drawing (29 Dec 2026, studies/2026-12-29-goldberg-14-VI-VII, scripts g8*.py): Fig. 5 MATCHED to the region-3 cell at a = 0.155, D = 0.218 (exact member a = 5/32, D = 7/32): six invariants of the plan (spoke angle tan = 1 - 4a, kite width, short part, tail, tip to shared face, short corner to far end) meet at one member (chi2 1.25 on 8), drawing fit 1.41 px free, 1.49 px at the exact member, against controls 3.79 px (region 5), 11.4 and 14.5 px (M14b, M14a), 9.9 px and more (earlier rebuild), overlay line for line including the hatched lower layer; Plate 2 not fitted; the cell outline is an octagon, not the projected type-4 pentagon. The earlier two-layer rebuild (Part V attempt13) has the same row but vertical kites and unequal inclinations: it does not match his text.",
+  "drawing": "MATCHED (Fig. 5 plan, a = 5/32, D = 7/32; Plate 2 not fitted)"
  },
  "13-III": {
   "symbol": "13-III",

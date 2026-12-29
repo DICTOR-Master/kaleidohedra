@@ -1,0 +1,42 @@
+Goldberg 1979 14-VIII on Fig. 5 (p. 496), 29 Dec 2026. All runs on the compute host (geom python), foreground, under 165 s each.
+Scripts: ../../scripts/g8*.py (crop: page 496 at 300 dpi, crop box (380, 310, 1510, 1180) -> crop_fig5.png).
+
+g8bands.py (invariants; reading sd = one reading, floor 2 px):
+kite width                 read 0.1689 +- 0.0062; model range on region 0.0000 .. 0.7068
+kite short part            read 0.0343 +- 0.0051; model range 0.0000 .. 0.3534
+kite tail                  read 0.1913 +- 0.0080; model range 0.0000 .. 0.3534
+tip to shared face         read 0.0668 +- 0.0065; model range 0.0000 .. 0.3534
+axial length               read 0.7070 +- 0.0099; model 0.7071 on the whole region (constant 1/sqrt2: a check)
+short corner to far end    read 0.4152 +- 0.0153; model range 0.0002 .. 0.7043
+spoke angle deg            read 20.8750 +- 0.5188; model range 0 .. 44.77 (depends on a only)
+spoke ends apart           read 0.7135 +- 0.0136; model 0.7071 on the whole region (constant 1/sqrt2: a check)
+BEST (all invariants): a = 0.1545, D = 0.2185 (t = 0.1909, U = 0.2865), chi2 = 1.25 on 8 invariants
+   kite width -0.20 sd; kite short part +0.62; kite tail -0.49; tip to shared face -0.55; axial length +0.01;
+   short corner to far end +0.25; spoke angle +0.05; spoke ends apart -0.47
+leave one out: a 0.1545 .. 0.1556, D 0.2172 .. 0.2189, chi2 0.71 .. 1.25
+
+g8exactinv.py (exact, region 3, a <= 1/4, t = 1/2 - 2a, U = 1/4 + t^2 = (8a^2 - 4a + 1)/2):
+kite width = (U - D)/(sqrt2 U); kite short part = a (U - D)/(sqrt2 (1 - 2a) U); kite tail = (1 - 2a)(U - D)/(4 sqrt2 a U);
+tip to shared face = (D - t)/(2 sqrt2 a); tan(spoke angle) = 1 - 4a = 2t.
+kite corners (x, y, zeta): ((2D-1)/(4(2a-1)), (-2D+4a-1)/(4(2a-1)), 1); ((4Da-2D+8a^2-4a+1)/(2Q), (-4Da+8a^2-4a+1)/(2Q), 1);
+((2D+4a-1)/(8a), -(2D-1)/(8a), 1); (2Da/Q, -D(2a-1)/Q, 1), Q = 8a^2 - 4a + 1.
+
+g8fit.py own:
+ROW sense ey = +1 mir, refl 0: placement only at the invariant member 13.39 px
+ROW sense ey = +1 mir, refl 1: placement only at the invariant member 14.60 px
+ROW sense ey = -1 mir, refl 0: placement only at the invariant member 1.72 px
+ROW sense ey = -1 mir, refl 1: placement only at the invariant member 1.53 px
+OWN region 3 free: 1.405 px (model->ink 1.10, ink->model 1.72); a = 0.1578, D = 0.2138 (t 0.1844, U 0.2840); scale 392.2 px/unit, rotation -0.20 deg
+g8fit.py exact 5/32 7/32:
+exact member 5/32 7/32 F14 V24 E36 faces {4: 6, 6: 8} degrees {3: 24} region 3: True
+EXACT MEMBER a = 5/32, D = 7/32: 1.492 px (model->ink 1.17, ink->model 1.82); scale 392.2, rot -0.21 deg
+g8fit.py m14 (placement only, best of 4 senses):
+CONTROL region 3 at M14a (a = 1/4, D = 1/20, F14 V24 E36): 14.541 px
+CONTROL region 3 at M14b (a = 5/24, D = 1/10, F14 V24 E36): 11.378 px
+g8fit.py r5 0 / r5 1 (shape and placement free):
+CONTROL region 5 free: 3.794 px at a = 0.1595, D = 0.6951; 3.787 px at a = 0.1606, D = 0.7781 (second start)
+g8fit.py att (earlier rebuild, Part V attempt13, offset (1/4, -1/4), placement only, best of 4 senses, scale within 330..460 px/unit):
+a = 9/50, h^2 = 1/40: 11.617 px; 9/50, 1/100: 11.892; 1/5, 1/100: 9.929; 11/50, 1/40: 11.857; 6/25, 7/100: 13.926;
+(before the scale bound) 1/5, 1/20: 12.034; 11/50, 7/100: 13.626; 6/25, 1/100: 12.867. All F14 V24 E36 8060-(24).
+(before the scale bound, 9/50, 1/40 gave 0.957 px with the cells shrunk onto one ink junction: degenerate, discarded; ledger.)
+g8full.py: fit_own_exact_full.png (upper six cells red, lower layer blue, z-buffer).

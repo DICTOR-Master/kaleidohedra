@@ -1048,9 +1048,10 @@ and Part IV statements and the face-data lemmas), the Part III entry at 80482ab 
   projected orbit (a type-4 pentagon); the fifth edge direction carries one vertical rhomb. What differs from a literal
   reading of his construction: the cell's horizontal outline is an octagon, not that pentagon, and three of the four
   vertical rhombs do not lie on its edges, so the "prism" of his sentence is not the plane cell of the projection.
-  Congruence or affine equivalence with his Plate drawing is NOT established: region 3 is a two-parameter family and
-  the drawing fit (drawing sweep, batch B79) has not been made; top views in the scratch `figs/` look like his Fig. 5
-  near the upper curve (small central kite, four spokes), by eye only. The earlier rebuild (Part V `attempt13.py`,
+  Drawing (29 Dec, later): Fig. 5 MATCHED to the region-3 cell at a = 0.155, D = 0.218 (exact member a = 5/32,
+  D = 7/32): six plan invariants meet at one member, fit 1.41 px against controls from 3.79 px, overlay line for line
+  including the hatched lower layer (studies/2026-12-29-goldberg-14-VI-VII, section "14-VIII on Fig. 5"); Plate 2 not
+  fitted. (An earlier by-eye note here put the member near the upper curve: wrong, it lies in the lower third.) The earlier rebuild (Part V `attempt13.py`,
   two layers moved by (t, −t)) has the same row 8060-(24) but a different cell: its four vertical faces are kites, the
   horizontal faces are neither rhombs nor kites, and the hexagons have three different inclinations
   (`c13_vs_attempt13b.py`); it does not match Goldberg's text. M14a and M14b (a = 1/4, D = 1/20; a = 5/24, D = 1/10)
