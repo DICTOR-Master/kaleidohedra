@@ -604,6 +604,46 @@ centroids on β-tin, space group I4₁/amd, two tiles per period). The row 50 re
   and the concordance. Web (standard mode, 2 searches): MathWorld Truncated Tetrahedron, Wikipedia Truncated tetrahedron, arXiv 1109.1323,
   arXiv 1107.2300 (Jiao-Torquato), PRE 86 041141 accepted version.
 
+## Prior art: the open cap leads (30 Dec)
+
+The seven leads of "Not done" (caps.json rows 9, 10, 11, 12, 13, 53, 75) given the row-50 check. **No lead was found known.** Each lead was
+rebuilt from its definition S = P ⊕ K (`scripts/prior_art_leads.py`, compute host, exact: P in geom.py's frame, K from caps.json
+scaled to side e; every caps.json face checked planar and supporting, every point P_i + K_j inside). Each was then compared with every
+solid of the same face-vertex row: incidence-graph isomorphism, then similarity (an isomorphism scaling all squared distances by one
+factor; mirror images included). Candidates were every rebuilt Goldberg solid in goldberg-builds.json (`results/prior_art_leads_builds.log`)
+and the exact cells of our other Goldberg studies (`results/prior_art_leads_extras.log`): atlas parents, the 16 Area3Row Lean cells,
+14-II, 14-VI, 14-VIII, 8-XX, the Part VII honeycomb cells, 12-X/12-VI, the rhombic and trapezo-rhombic dodecahedra. Both logs FINAL ok.
+Controls: a turned, mirrored and scaled copy of each lead is found similar, and a stretched copy is not (7/7). The 12-X membership
+test accepts two Euclidean members and rejects an affine one. Exact symmetry orders: rows 9, 53, 75 have 6 (C3v); rows 10 to 13 have 4 (C2v).
+None of the seven is centrally symmetric.
+
+| row | lead | face-vertex row | verdict |
+|---|---|---|---|
+| 9 | cube, 3 caps, C3v (#49): 2 triangles, 3 hexagons, 6 squares | 3062-3(12), F11 | **not found.** Goldberg has no 11-faced table, and no rebuilt Goldberg solid or atlas parent has this row. In k-research the row occurs only as a half of a truncated-octahedron third that is not a sixth (Part V `sixth19`): a search piece, not a known solid. |
+| 10 | cube, 3 caps, C2v: right prism of height e over the hexagon H (2,1,1,1,1,1 / 90,90,150,120,120,150) | 2060-(12) | **not found.** The row is shared with Goldberg's 8-I, 8-II, 8-III, 8-I-s, 8-II-s, 8-III-s, 8-I-1, 8-I-2, 8-IX, 8-XX and the symmetric hexagonal prism. All 15 members built are combinatorially isomorphic to row 10 and none is similar. **Whole families:** a solid congruent to row 10 is a right prism whose six edges joining the two hexagons are parallel, with cross-section H. (i) 8-I to 8-III are right prisms, and the -s, -1, -2 forms are truncated prisms (Part IV `exact_hexprisms.py`, `exact_i_slices.py`). Their cross-section across the lateral edges is a hexagon of Reinhardt type 1 to 3 (regular for 8-I-1, 8-I-2), and H is of no Reinhardt type (section "Tiling tests of the cap leads"). (ii) 8-IX: the joining edges run along (1, 0, −p) three times and (1, 0, p′) three times, with p, p′ > 0, so they are never all parallel. (iii) 8-XX: the top joining edges on y = 1 and y = −1 have slopes −kc and −kg with c > g, so they are not parallel. At the members built, the largest parallel class of 8-IX and 8-XX has 4 edges. |
+| 11 | cube, 3 caps, C2v: right prism over an equilateral heptagon | 20070-(14), F9 | **not found.** No Goldberg enneahedron has the row (9-rows of the concordance), and no rebuilt solid has it. |
+| 12 | cube, 3 caps, C2v: 5 squares, 1 hexagon, 2 pentagons, 4 rhombi | 1290-4(12) | **not found.** No Goldberg dodecahedron (12-I to 12-X-0) has the row, and no rebuilt solid has it. |
+| 13 | cube, 3 caps, C2v: 4 squares, 2 rectangles e × 2e, 4 rhombi, 2 trapezoids | (12)0-68 | **not found.** The row is shared with 12-II-0, 12-III-0, 12-IV, 12-V-0, 12-VI, 12-VII-0 and 12-X. Row 13 has the trapezo-rhombic combinatorial type. It is not combinatorially isomorphic to the rhombic-dodecahedron-type cells: 12-II-0 (two builds), 12-III-0 (two), 12-V-0, 12-VII-0 (every member an affine RD, Part VII) and 12-IV. It is combinatorially isomorphic to 12-VI, 12-X and the trapezo-rhombic dodecahedron. **Exact test over the whole Euclidean 12-X family** (every P, L, d; 12-VI is P at the centre): no incidence isomorphism gives seven parallel top-bottom pairs with a mid-plane mirror, an equilateral E-triangle and O = reflections of P. So row 13 is no member. |
+| 53 | truncated tetrahedron, 4 caps, C3v, corner towards a hexagon | 4064-6(12), F14 | **not found.** This is the row of Goldberg's 14-V-0 (1979; Area3Row14V0.lean). The two are **not combinatorially isomorphic**, so row 53 is no member of 14-V-0's combinatorial type. No other candidate has the row. |
+| 75 | truncated octahedron, 3 caps, C3v (#49) | 8060-(24) | **not found in the sources checked; one possible source not compared** (below). The row is shared with 14-I, 14-II, 14-IV, 14-VI and 14-VIII. All built members are combinatorially isomorphic to row 75 and none is similar. Row 75 has the truncated octahedron's normal fan: its 14 faces form 7 antiparallel pairs. **Whole families:** 14-I (a parallelohedron) and 14-IV (its tiling certificate uses translations only, Lean `c14_linR`) are centrally symmetric (Minkowski–Venkov; checked exactly on the stored members), and row 75 is not. 14-II: none of the 8 diagonal neighbours (±1, ±1, ±1 − s) has an antiparallel partner for 0 < s < 1, so at most 3 pairs (3 at three members); it also has a 4-fold axis for every s, c. 14-VI: 4 pairs at three members. In the Dirichlet frame, antiparallelism depends only on the face-generating sites, so the count holds wherever the face set is the same. 14-VIII (region 3 of the 13-I family, one face set on the open region): an exact count over every a gives 2 pairs, and 7 only at a = 1/4. There the site set is centrally symmetric about the site, so the cell is centrally symmetric (exact at two members). |
+
+- **Possible prior art not compared (row 75):** M. E. Rosa, M. A. Fortes, "New types of space-filling polyhedra with fourteen faces",
+  Acta Cryst. A 42 (1986) 282-286, doi:10.1107/S0108767386099300. The abstract (Crossref) describes polyhedra "topologically isomorphic to the
+  truncated octahedron", with two per lattice point related by a rotation and "compatible with a range of convex shapes", from staggered
+  packings of hexagonal prisms. Row 75 has that topology. Obstacle: the full text is not free (the IUCr page returned 403; no paid papers),
+  and it is not in the library. Until it is read, row 75 stays "not found in the sources checked", not "new".
+- **Our own studies:** k-research was searched for each lead's description and face-vertex row. Only #49's Platonic caps appear (dual sweeps,
+  permutohedron study), plus the row-9 search piece above. None of the seven leads has been met before.
+- **Sources checked.** Reference library first: nine meaning searches (`results/ask-library-leads.txt`) and a text search of all 7730
+  library passages for heptagonal prism, stereohedra, tetrakaidecahedra/tetradecahedra and Minkowski sums with a cube. No hit describes
+  a lead; the passages name only Delone–Sandakova 1961, Bochiş–Santos 2002 and Schmitt 2016 (stereohedra, link entries) and Fedorov 1885. Goldberg:
+  goldberg-builds.json (196 symbols), goldberg-concordance.json printed rows (5 to 16 faces, including the 1979 13-, 14- and 16-rows), Part IV
+  `exact_xx.py`, Part VII `p7_honeycomb.py` and `p7_x.py`, study 2026-12-29-goldberg-14-VI-VII (`g14lib`, `g23lib`, `g8lib`), division-atlas
+  `dc_parents.json` and Area3Row Lean cells. Web, standard mode, 12 searches (rows 9, 53, 75 two each; 10, 11, 12, 13 one each; the cube and
+  truncated-tetrahedron sum queries also serve rows 10 to 13 and 53). Results read: Wikipedia "Space-filling polyhedron", "Trapezo-rhombic
+  dodecahedron", "Truncated tetrahedron", "Truncated octahedron", "Heptagonal prism", "Tetradecahedron"; MathWorld "Rhombo-Hexagonal Dodecahedron"
+  (the elongated dodecahedron, another row); Crossref record of Rosa–Fortes 1986. None describes a lead.
+
 ## Snub caps: Dehn invariant nonzero (exact, 29 Dec evening)
 
 `scripts/snub_dehn.py` (`results/snub_dehn.log/.json`, 6/6, FINAL ok). All edges e, so D = e ⊗ γ (γ = sum of dihedral angles, + 6 arccos(1/3) for four
