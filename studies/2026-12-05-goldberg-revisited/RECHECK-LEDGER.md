@@ -607,3 +607,9 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   (48 theorems); check-lean-sources pass. Study: entry/ generators synced to the entry's, gen_p5_zero.py fixed, checkers in
   scripts/docgeom. Guard: the docgeom checkers run on every docstring change before a kit block returns. Open: full build,
   axioms and comparator on ea5ac0f (queue job); the Part IV entry's three docstrings.
+
+- 29 Dec 2026 ~20:55, compute host global OOM: Part IV gate + Tetrahedra v2 check + Part I comparator rerun (p1v4comp1) +
+  Part V full rebuild (p5wedgebuild1, all modules in parallel, ~45 GB at peak) ran together; the kernel killed con-ron of
+  p1v4comp1 (exit 143 again). Preflight memory estimates (13-20 GB a job) were far below the parallel rebuild's peak.
+  Resolution: I stopped my own p5wedgebuild1 (its pid file); host back to 37 GB free. Order from now: one full Lean rebuild
+  or comparator at a time beside a gate. p1v4comp1 and p5wedgebuild1 rerun one after the other.
