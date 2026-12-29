@@ -1,0 +1,1432 @@
+{
+ "study": "2026-12-29-heptahedra-scutoid-frusta",
+ "definition": "convex tier, settled 25 Nov 2026",
+ "same_solid_other_ends": [
+  [
+   "SF 3-3-2",
+   "SF 3-4-1"
+  ],
+  [
+   "SF 3-5-2.1",
+   "SF 4-4-2.1"
+  ],
+  [
+   "SF 4-4-2.3",
+   "SF 5-5-0"
+  ],
+  [
+   "SF 4-6-2.2",
+   "SF 5-5-2.3"
+  ],
+  [
+   "SF 4-6-2.3",
+   "SF 5-5-2.1"
+  ]
+ ],
+ "why_two_triangles_fail": "lateral face(s) [6] meet no end",
+ "pieces": [
+  {
+   "piece": "H(T) in the coordinates of T (any tetrahedron)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 6,
+   "readings_up_to_symmetry": 1,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "#126 T: the tetrahedron's heptahedron (4 in the body)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 6,
+   "readings_up_to_symmetry": 1,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "#126 C: the cube's heptahedron (24 in the body)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 2,
+   "readings_up_to_symmetry": 2,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "#126 O: the octahedron's heptahedron (8 in the body)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 6,
+   "readings_up_to_symmetry": 1,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "#126 D: the dodecahedron's heptahedron (60 in the body)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 2,
+   "readings_up_to_symmetry": 2,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "#126 I: the icosahedron's heptahedron (20 in the body)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 6,
+   "readings_up_to_symmetry": 1,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "tetrahedron, shape 1 of 1 (4 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 6,
+   "readings_up_to_symmetry": 1,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "triangular bipyramid (J12), shape 1 of 1 (6 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 2,
+   "readings_up_to_symmetry": 2,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "octahedron, shape 1 of 1 (8 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 6,
+   "readings_up_to_symmetry": 1,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "pentagonal bipyramid (J13), shape 1 of 1 (10 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 2,
+   "readings_up_to_symmetry": 2,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "snub disphenoid (J84), shape 1 of 2 (8 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 2,
+   "readings_up_to_symmetry": 2,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "snub disphenoid (J84), shape 2 of 2 (4 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 2,
+   "readings_up_to_symmetry": 2,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "triaugmented triangular prism (J51), shape 1 of 2 (2 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 6,
+   "readings_up_to_symmetry": 1,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "triaugmented triangular prism (J51), shape 2 of 2 (12 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 2,
+   "readings_up_to_symmetry": 2,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "gyroelongated square bipyramid (J17), shape 1 of 2 (8 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 6,
+   "readings_up_to_symmetry": 1,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "gyroelongated square bipyramid (J17), shape 2 of 2 (8 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 2,
+   "readings_up_to_symmetry": 2,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  },
+  {
+   "piece": "icosahedron, shape 1 of 1 (20 faces)",
+   "corners": 10,
+   "edges": 15,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "convex": true,
+   "three_edges_at_every_corner": true,
+   "readings": [
+    {
+     "ends": "pentagon on the wall opposite outer corner 1 + triangle cut at outer corner 1",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 2 + triangle cut at outer corner 2",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    },
+    {
+     "ends": "pentagon on the wall opposite outer corner 3 + triangle cut at outer corner 3",
+     "n": 3,
+     "m": 5,
+     "k": 2,
+     "type": "SF 3-5-2.2"
+    }
+   ],
+   "number_of_readings": 3,
+   "ends_parallel": true,
+   "end_areas_1_to_7": true,
+   "symmetries_fixing_O": 6,
+   "readings_up_to_symmetry": 1,
+   "hexagon_touches_all_other_faces": true,
+   "convex_scutoid_frustum": true
+  }
+ ],
+ "octahedron_pairs_without_three_edge_rule": 4,
+ "controls": [
+  {
+   "solid": "tetrahedron cut at three corners by 1/4, 1/4, 1/4 (c_i + c_j < 1)",
+   "corners": 10,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "SF 3-5-2.2",
+     3
+    ]
+   ]
+  },
+  {
+   "solid": "tetrahedron cut at three corners by 2/5, 2/5, 2/5 (c_i + c_j < 1)",
+   "corners": 10,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "SF 3-5-2.2",
+     3
+    ]
+   ]
+  },
+  {
+   "solid": "tetrahedron cut at three corners by 1/2, 1/4, 1/4 (c_i + c_j < 1)",
+   "corners": 10,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "SF 3-5-2.2",
+     3
+    ]
+   ]
+  },
+  {
+   "solid": "tetrahedron cut at three corners by 1/10, 1/5, 3/5 (c_i + c_j < 1)",
+   "corners": 10,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "SF 3-5-2.2",
+     3
+    ]
+   ]
+  },
+  {
+   "solid": "half parallelepiped s1 + s2 + s3 <= 3/2 (Proposition 3 of #126)",
+   "corners": 10,
+   "faces": [
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    6
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "SF 3-5-2.2",
+     3
+    ]
+   ]
+  },
+  {
+   "solid": "control: uncut tetrahedron",
+   "corners": 4,
+   "faces": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": []
+  },
+  {
+   "solid": "tetrahedron, one corner cut (a triangular frustum)",
+   "corners": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    4
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "SF 3-3-0",
+     1
+    ]
+   ]
+  },
+  {
+   "solid": "tetrahedron, two corners cut",
+   "corners": 8,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    5
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "SF 3-3-2",
+     1
+    ],
+    [
+     "SF 3-4-1",
+     2
+    ]
+   ]
+  },
+  {
+   "solid": "control: tetrahedron cut at three corners by a half (cuts meet: corners with four edges)",
+   "corners": 7,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4
+   ],
+   "three_edges_at_every_corner": false,
+   "readings": []
+  },
+  {
+   "solid": "truncated tetrahedron (all four corners cut)",
+   "corners": 12,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    6,
+    6,
+    6,
+    6
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "n 3, m 6, k 3 (outside the table)",
+     4
+    ]
+   ]
+  },
+  {
+   "solid": "triangular prism",
+   "corners": 6,
+   "faces": [
+    3,
+    3,
+    4,
+    4,
+    4
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "SF 3-3-0",
+     1
+    ]
+   ]
+  },
+  {
+   "solid": "cube",
+   "corners": 8,
+   "faces": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "SF 4-4-0",
+     3
+    ]
+   ]
+  },
+  {
+   "solid": "pentagonal prism",
+   "corners": 10,
+   "faces": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "SF 4-4-2.3",
+     5
+    ],
+    [
+     "SF 5-5-0",
+     1
+    ]
+   ]
+  },
+  {
+   "solid": "regular dodecahedron",
+   "corners": 20,
+   "faces": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "three_edges_at_every_corner": true,
+   "readings": [
+    [
+     "n 5, m 5, k 10 (outside the table)",
+     6
+    ]
+   ]
+  },
+  {
+   "solid": "control: octahedron (four edges at every corner)",
+   "corners": 6,
+   "faces": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "three_edges_at_every_corner": false,
+   "readings": []
+  }
+ ],
+ "checks": [
+  {
+   "name": "the 45 stored types: re-read; ids as in type_list.json; codes written here pairwise different (45 types)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: the five \"same solid, other ends\" groups of the enumeration study are found again by the code written here",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "unit tetrahedron: 10 corners, 15 edges, faces 3 3 3 5 5 5 6, convex, three edges at every corner",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "unit tetrahedron: exactly three readings, each pentagon wall + the triangle cut opposite, each SF 3-5-2.2 (n 3, m 5, k 2)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "unit tetrahedron: the two ends of every reading are parallel",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "unit tetrahedron: end areas 1 : 7 in every reading",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "the same solid from its seven face planes (independent build): three readings, all SF 3-5-2.2",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: the hexagon as an end fails with every other face (it shares a corner with each)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "control: two cut triangles as ends fail (the third triangle meets neither)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "T (tetrahedron): 4 tetrahedra from the centre, one shape (centre-to-corner distances)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "T: every one of the 4 pieces: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "C (cube (control)): 24 tetrahedra from the centre, one shape (centre-to-corner distances)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "C: every one of the 24 pieces: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "O (octahedron): 8 tetrahedra from the centre, one shape (centre-to-corner distances)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "O: every one of the 8 pieces: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "D (dodecahedron): 60 tetrahedra from the centre, one shape (centre-to-corner distances)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "D: every one of the 60 pieces: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "I (icosahedron): 20 tetrahedra from the centre, one shape (centre-to-corner distances)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "I: every one of the 20 pieces: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: 4 faces, 1 piece shape(s) as in the deltahedra study",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: every piece: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): 6 faces, 1 piece shape(s) as in the deltahedra study",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): every piece: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: 8 faces, 1 piece shape(s) as in the deltahedra study",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: every piece: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): 10 faces, 1 piece shape(s) as in the deltahedra study",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): every piece: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): 12 faces, 2 piece shape(s) as in the deltahedra study",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): every piece: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): 14 faces, 2 piece shape(s) as in the deltahedra study",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): every piece: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): 16 faces, 2 piece shape(s) as in the deltahedra study",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): every piece: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: 20 faces, 1 piece shape(s) as in the deltahedra study",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: every piece: convex, simple, exactly three readings, all SF 3-5-2.2, ends parallel, areas 1 : 7",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "deltahedra: 11 piece shapes in all",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron cut at three corners by 1/4, 1/4, 1/4 (c_i + c_j < 1): readings SF 3-5-2.2 x 3",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron cut at three corners by 2/5, 2/5, 2/5 (c_i + c_j < 1): readings SF 3-5-2.2 x 3",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron cut at three corners by 1/2, 1/4, 1/4 (c_i + c_j < 1): readings SF 3-5-2.2 x 3",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron cut at three corners by 1/10, 1/5, 3/5 (c_i + c_j < 1): readings SF 3-5-2.2 x 3",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "half parallelepiped s1 + s2 + s3 <= 3/2 (Proposition 3 of #126): readings SF 3-5-2.2 x 3",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "slab: in the unit cell, H: sum <= 3/2: the ends of the three readings are exactly its faces in the planes s_i = 0 and s_i = 1 (i = 1, 2, 3)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "slab: in the unit cell, H': sum >= 3/2: the ends of the three readings are exactly its faces in the planes s_i = 0 and s_i = 1 (i = 1, 2, 3)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: uncut tetrahedron: readings none",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron, one corner cut (a triangular frustum): readings SF 3-3-0 x 1",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron, two corners cut: readings SF 3-3-2 x 1, SF 3-4-1 x 2",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: tetrahedron cut at three corners by a half (cuts meet: corners with four edges): readings none",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "truncated tetrahedron (all four corners cut): readings n 3, m 6, k 3 (outside the table) x 4",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular prism: readings SF 3-3-0 x 1",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "cube: readings SF 4-4-0 x 3",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal prism: readings SF 4-4-2.3 x 5, SF 5-5-0 x 1",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "regular dodecahedron: readings n 5, m 5, k 10 (outside the table) x 6",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: octahedron (four edges at every corner): readings none",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "control: icosahedron: no pair of faces passes \"every lateral face meets an end\", even dropping the three-edge rule",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  }
+ ],
+ "final": "ok"
+}
