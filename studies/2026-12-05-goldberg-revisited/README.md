@@ -822,3 +822,72 @@ proved: 5-IX a = 1, right prisms of 5-I, 5-XIII-0 at a, h = √2/4, 3√2/4 (= 5
 solved. gr1d-comp on 70 theorems: three kernels accept, peak 0.86 GB.
 Official Palomar gate on 86bb5aa (request gr129chiral5): pass, peak 16.25 GiB, con-ron (47,633 declarations) and NanoDa accepted.
 Official Palomar gate on c77c45d (two README sentences changed; request gr129readme6): pass, peak 16.11 GiB, con-ron and NanoDa accepted.
+
+## Lean gaps Parts I-II (29 Dec)
+
+Purpose: close the Part I and Part II rows of the 28 Dec inventory "Goldberg Lean gaps, provable now". Files in
+`lean-gaps-2912/` (copies; the working branch is `final-lean-gaps-2912`, commit f3b34f1, on top of the Part II
+v3-release sources 62c1eb1, in a scratch clone, not pushed). Lean 4.35.0-rc2 with Mathlib; no `sorry`, no
+`native_decide`; `#print axioms` on 51 declarations gives `propext, Classical.choice, Quot.sound` only (`axioms.log`).
+The six modules build on the existing library in seconds; no full build was run and nothing is wired into
+`Challenge`/`Solution` yet (that step needs the full build and gate from the job queue).
+
+**New general theorems** (`DehnPeriodic.lean`, `DehnPrism.lean`; Dehn invariant = `dehnSet` of the DehnCanon library)
+
+- `dehnSet_eq_zero_of_periodic`, `dehnSet_eq_zero_of_isTiling`: a convex polytope with a lattice-periodic tiling of
+  space by congruent copies (finitely many classes modulo a lattice) has Dehn invariant zero. Proof: the tiles and a
+  fundamental parallelepiped are two dissections of the same region up to lattice translations, so `m · D(P)` equals the
+  invariant of the parallelepiped, which is zero (`Frame.dehnSet_cell`, by doubling: `2 D = 8 D`). This is the
+  periodic case of Debrunner's theorem (H. E. Debrunner, 1980), proved here without the general theory.
+- `dehnSet_eq_zero_of_parts`: `n ≥ 1` congruent copies of `P` making a polytope of Dehn invariant zero force `D(P) = 0`.
+- `Cert.dehnSet_piece`, `Cert.dehnSet_conj`: the piece of a checked tiling certificate, and its image under a linear
+  map commuting with the motions, have Dehn invariant zero.
+- `tp_isPoly`, `dehnSet_tp_prism`, `dehnSet_tp_split`, `dehnSet_tp_stack3`, `dehnSet_split2`: truncated triangular
+  prisms are polytopes; a prism with parallel ends has invariant zero; two or three congruent truncated prisms
+  stacked into one of invariant zero have invariant zero.
+- `isPoly_of_split2` (`DehnHexa.lean`): a convex half of a polytope is a polytope (separating plane).
+
+**Part I, Dehn invariants (Proposition 4): proved for every member of all 19 entries** (`DehnPenta.lean`), in the
+ranges of the fills-space theorems; the paper states them at the Table 4 representatives only.
+`goldberg5I_dehnSet`, `goldberg5II1_dehnSet`, `goldberg5II0_dehnSet`, `goldberg5III_dehnSet`, `goldberg5IV_dehnSet`,
+`goldberg5V_dehnSet`, `goldberg5VI1_dehnSet`, `goldberg5VI0_dehnSet`, `goldberg5VII_dehnSet`,
+`goldberg5VIII1_dehnSet`, `goldberg5VIII0_dehnSet`, `goldberg5IX_dehnSet`, `goldberg5X_dehnSet`,
+`goldberg5XI_dehnSet`, `goldberg5XII_dehnSet`, `goldberg5XIII1_dehnSet`, `goldberg5XIII0_dehnSet`,
+`goldberg5XIV1_dehnSet`, `goldberg5XIV0_dehnSet`. No dihedral angle is computed: each proof follows the proof that the
+piece fills space.
+
+**Part II, Dehn invariants (Proposition 6): proved for 19 of the 26 hexahedra** (`DehnHexa.lean`, half-space
+certificates in `DehnHexaCerts.lean`, generator `gen_piece_pcerts.py`). At the representatives: 6-I, 6-III-1,
+6-III-0, 6-IV-1, 6-IV-0, 6-X, 6-XVIII, 6-XIX. Single solids: 6-VI, 6-IX, 6-XIII, 6-XVI, 6-XX. Every member: 6-II-0,
+6-VII, 6-XV, 6-XVII, 6-XX-0, 6-XXI. Theorem names `goldberg6…_dehnSet`.
+
+Not done, Part II: 6-II-1, 6-V-1, 6-V-0, 6-VIII, 6-XI, 6-XII, 6-XIV. Their tilings are built by prism stacking, a
+cube-cut transfer or a rotated octahedron certificate, not by one `Cert`; each needs a half-space certificate of the
+piece and its tiling put in the periodic form of `dehnSet_eq_zero_of_isTiling` (or the Dehn invariant of the parent
+of `goldberg_fractions`). The method is in place; no mathematical obstacle is known. Also not done: the "second
+rational point" of Proposition 6 for the eight chiral representatives (needs tiling certificates at those points).
+
+Not done, Part II Proposition 4 (the sixteen-faced solid at ρ = 1/3 has non-zero Dehn invariant). Obstacle: the
+library computes dihedral terms only for tetrahedra (`IsTetraData.dehnSet_eq`); the solid needs a certified
+dissection into tetrahedra and the independence over ℚ of arccos(-5/17) and 2 arccos(-11√17/51) + arccos(1/3) modulo
+π, which is not in the library (only the single-angle case used for the regular tetrahedron).
+
+**Part I chirality of the multi-parameter families** (5-VIII-1, 5-XI, 5-XII, 5-XIII-1, 5-XIV-1; achiral sets of 5-I,
+5-XIII-0, 5-XIV-0): not done. Obstacle unchanged: the existing test (`posI`, `chk5`/`chk6`) certifies signs of
+one-variable polynomials on an interval; these families need, for each corner permutation, a sign certificate in two
+or three parameters (some with √3), which the library does not have.
+
+**Counts n and p, table corrections (Part I); fractions, edge counts, corrections (Part II)**: already proved at the
+papers' scope (the printed representatives) before this pass: Part I branch `v3-table` (`table_pieces`,
+`table_edges`, `table_cells`, `table_counts`, `table_sums`, `g5VIII0_angleSum`, `g5VI0_radicals`, `g5I_lateral`);
+Part II `v3-release` (`goldberg_table`, `goldberg6XIV_edges`, `goldberg6III_cases`, `cubeDiagonalPart_faces`,
+`truncOctPart_edges`, `goldberg_fractions`, `goldberg6XV_half`, `goldberg6XVII_half`, `goldberg6XXI_third`,
+`truncOctPart_not_fraction`). Nothing added. The every-member versions of the angle-sum cells stay open (arccos
+identities of algebraic functions with sign conditions).
+
+**Controls** (`DehnControls.lean`, `DehnNegControl.lean`, `negcontrol.log`): the regular tetrahedron (non-zero
+invariant in DehnCanon) has no lattice-periodic tiling (`tetra_no_periodic_tiling`), so the theorem is not vacuous; a
+half-space certificate with one changed offset or one changed corner is rejected by the kernel
+(`control_pcert_offset`, `control_pcert_corner`); the corners of one piece fail against another piece's certificate
+(`control_sameQ`); four statements that must fail do fail (5-IX at a = 3, 5-VIII-1 with W below 3hc, a changed
+offset claimed true, 6-I with a changed parameter).

@@ -1,0 +1,33 @@
+checks-2912/DehnNegControl.lean:5:78: error: unsolved goals
+⊢ False
+checks-2912/DehnNegControl.lean:7:118: error: unsolved goals
+⊢ False
+checks-2912/DehnNegControl.lean:9:104: error: Tactic `decide` failed to reduce
+  @decide
+    ((let __src := pp_hvi;
+        { rc := __src.rc, o := __src.o, fa := __src.fa, fb := (pp_hvi.fb.getD 0 0 + 1) :: pp_hvi.fb.tail,
+          fl := __src.fl, fe := __src.fe }).check =
+      true)
+    (instDecidableEqBool
+      (let __src := pp_hvi;
+        { rc := __src.rc, o := __src.o, fa := __src.fa, fb := (pp_hvi.fb.getD 0 0 + 1) :: pp_hvi.fb.tail,
+          fl := __src.fl, fe := __src.fe }).check
+      true)
+to `true` or `false`.
+
+Reduction got stuck at
+  match
+    ((let __src := pp_hvi;
+            { rc := __src.rc, o := __src.o, fa := __src.fa, fb := (pp_hvi.fb.getD 0 0 + 1) :: pp_hvi.fb.tail,
+              fl := __src.fl, fe := __src.fe }).B
+          0).num -
+      (0 + 1) with
+  | Int.ofNat m => isTrue ⋯
+  | Int.negSucc i => isFalse ⋯
+checks-2912/DehnNegControl.lean:12:2: error: invalid `▸` notation, expected result type of cast is 
+  dehnSet (goldberg6I 4 5 3 1 2 1 1 4) = 0
+however, the equality 
+  d6ICert_piece
+of type 
+  d6ICert.piece = goldberg6I 4 5 3 1 2 1 1 3
+does not contain the expected result type on either the left or the right hand side
