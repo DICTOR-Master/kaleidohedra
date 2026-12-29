@@ -30,7 +30,10 @@ a shared root found by exact polynomial gcd, or the exact value at the rational 
 sample point of an arc class is a cross-check (caps.py's exact routine).
 Regular faces in an arc: possible only if every face is a kept face of P or K or a parallelogram and every parallelogram is a square
 (d . R k = 0): a linear system in (c, s') solved exactly, then c^2 + L s'^2 = 1 and the arc are checked.
-usage: python families.py RESULTS_DIR ABBR [ABBR ...] [hulls=N]      (writes RESULTS_DIR/families/<ABBR>.json and .log)
+usage: python families.py RESULTS_DIR ABBR [ABBR ...] [hulls=N] [dps=D] [fams=i:j] [hullmode=full|counts]
+       (writes RESULTS_DIR/families/<ABBR>.json and .log; with fams=i:j only the hull checks of families i..j-1, <ABBR>.hulls-i-j.*)
+hullmode=counts (30 Dec): the hull check compares V, E, F and the 2e edges of the exact hull with the rule, as in full mode, but
+skips caps.cap's face types, dihedral angles and symmetry (in degree 24 these take about 10 minutes per sample; the counts about 12 s).
 """
 import sys, os, json, itertools, math, time
 from fractions import Fraction as Fr
@@ -50,6 +53,8 @@ RDIR = ARGS[0]
 OUTD = os.path.join(RDIR, 'families')
 os.makedirs(OUTD, exist_ok=True)
 NHULL = int(OPTS.get('hulls', 2))
+HMODE = OPTS.get('hullmode', 'full')   # 'counts' (30 Dec): exact hull + exact edge kinds only, see caps.cap(counts_only)
+assert HMODE in ('full', 'counts')
 
 
 # ---- general quadratic extension F(sqrt r), r in F ------------------------------------------------------------------
@@ -876,9 +881,10 @@ def hull_check(fam, A_, st_row, name, sol):
             pass
         X = X_()
         X.emb = emb
-        C._CTX[(name, tag)] = dict(F=fam.E, X=X, k=tag, verts=[ev(v) for v in sol['verts']], G=[tuple(ev(r) for r in g) for g in sol['G']],
-                                   faces=H['faces'], normals=[ev(n) for n in H['normals']], edges=H['edges'], e2=emb(sol['e2']))
-    r = C.cap(name, sol, dict(kind='triangle' if len(K) == 3 else 'tetrahedron', k=tag, K=K, how='family sample'))
+        full = HMODE == 'full'   # counts mode: caps.cap uses only verts, faces, edges, e2 (G and normals serve the steps it skips)
+        C._CTX[(name, tag)] = dict(F=fam.E, X=X, k=tag, verts=[ev(v) for v in sol['verts']], G=[tuple(ev(r) for r in g) for g in sol['G']] if full else None,
+                                   faces=H['faces'], normals=[ev(n) for n in H['normals']] if full else None, edges=H['edges'], e2=emb(sol['e2']))
+    r = C.cap(name, sol, dict(kind='triangle' if len(K) == 3 else 'tetrahedron', k=tag, K=K, how='family sample'), counts_only=(HMODE == 'counts'))
     return (r['V'], r['E'], r['F']) == (st_row['V'], st_row['E'], st_row['F']) and (r['edges_by_kind']['merged'] == st_row['merged_edges']), r
 
 
@@ -935,7 +941,7 @@ def main():
             fams_done.append((fam, r, label))
         if SUB is not None:  # a part run (hull checks of some families): no controls, own output file
             json.dump([dict(family=x["family"], hull_checks=x["hull_checks"]) for x in res], open(os.path.join(OUTD, f"{ab}.hulls-{SUB.replace(chr(58), chr(45))}.json"), "w"), indent=1)
-            say(f"{name} families {SUB}: hull checks {nh_ok}/{nh}")
+            say(f"{name} families {SUB}: hull checks {nh_ok}/{nh} (hull mode {HMODE})")
             say("FINAL ok" if nh_ok == nh else "FINAL FAIL")
             continue
         # CONTROL: every stored cap position of this solid (caps.json) must sit in a family with the same V, E, F

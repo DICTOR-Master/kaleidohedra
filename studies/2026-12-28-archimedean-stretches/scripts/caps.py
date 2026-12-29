@@ -389,8 +389,10 @@ def classes(name, sol, cands):
 
 
 # ---- one cap solid ---------------------------------------------------------------------------------------------------
-def cap(name, sol, cl, scale=None):
-    """cl: dict(kind, k, K).  scale: optional Fraction multiplying the true size (controls only)."""
+def cap(name, sol, cl, scale=None, counts_only=False):
+    """cl: dict(kind, k, K).  scale: optional Fraction multiplying the true size (controls only).
+    counts_only (30 Dec, families.py hullmode=counts): stop after the exact hull and the exact edge classification and return
+    only V, E, F and the edges by kind (what the family hull check compares); face types, dihedrals and symmetry are skipped."""
     C = context(name, sol, cl['k'])
     F, P, K = C['F'], C['verts'], cl['K']
     nK = len(K)
@@ -431,6 +433,8 @@ def cap(name, sol, cl, scale=None):
         else:
             assert parallel(u, w) and dot(u, w).sign() > 0 and vkey(u) in Pedge_keys, 'merged edge not explained'
             ekind['merged'] += 1
+    if counts_only:
+        return dict(V=V, E=E, F=Fc, edges_by_kind=ekind)
 
     def support(pts_, N):
         vals = [dot(N, p) for p in pts_]

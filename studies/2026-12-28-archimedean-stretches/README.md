@@ -378,6 +378,8 @@ icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without co
 - **Hull cross-checks of the snub dodecahedron's families** (313 arc classes): not run (its family runs, archfam4, used hulls=0; with hull
   checks a run exceeds one foreground call, so it needs the queue). Its face structures are exact by the overlay rule and its controls pass (6/6).
   Closed 30 Dec: SD families (archfam4) and the hull cross-checks of SC D I ID TD TI RID TID (500/500, 690/690 over 17 solids; section "Caps turned about an axis").
+  30 Dec: SD 229/229 on 9 of 12 families (sdhull1). Open: families 2, 3, 10 (84 classes). Family 10's stop was a fault in exact_hull, now fixed; the slowness was caps.cap's face description.
+  Pilot 84/84 on the stored samples; queued as `scripts/queue_sd_hulls.sh` (hullmode=counts).
 - Exact coordinates of the equal-edged stretch itself (λ = e/|a|) are not stored for all 52 rows. Proposition 1 makes the face structure exact without
   them; `tiling.py` builds them exactly (field extended by √2 or √3) for the four tilers.
 - Closed 29 Dec evening: general directions (no exceptional set left), snub caps' Dehn invariant (exact proof), chamfered tetrahedron (exact corners),
@@ -513,6 +515,27 @@ controls 6/6, no hull checks). `families_summary.py` now also reads the part fil
 error): new totals 18 solids, 212 families, 10805 arcs, 1003 arc classes, 1131 wall classes, hull checks **690/690** (190 + SC 128, D 30, I 33, ID 50,
 TD 56, TI 52, RID 72, TID 79 = 500; control: the family lines of the 44 part logs (108 lines) sum to the same 500/500; SD 0/0, open in "Not done"). Run: `python families.py ../results T C O TT CO TC TO hulls=99`, `... RCO TCO hulls=99`, `... SC hulls=0`, `... D I ID hulls=0`,
 `... TD TI hulls=0`, `... RID TID hulls=0`; `python families_summary.py ../results`.
+**Update 30 Dec (SD hull checks, sdhull1; tool fault fixed):** sdhull1 checked 9 of SD's 12 families, 229/229 (summary total 919/919). Families 2
+and 3 (field degree 24) passed 20000 s without ending; family 10 (tet3+ on a 2-fold axis, degree 24) stopped in `geom.exact_hull` with "face corner
+off its exact plane". **Cause:** arc class 15 (θ −105.2294°..−105.0000°, sample τ = −167/512, θ = −105.0620°, exact in the field). At that sample two
+faces meet at a dihedral angle within about 10⁻⁶ of 180° (the sample is 0.062° from the wall at −105°, and the offset grows with the square of that
+distance). The old exact_hull grouped float facets by their float normal rounded to 6 digits and took as corners every point within 10⁻⁶ of the
+float plane. It merged the two faces into one proposed face (a corner lies 3.3 × 10⁻⁷ off the plane, measured at 200 digits), and the exact test
+refused it, as it should. No float or rounded sample was involved. The other 48 classes have no such near-merge (a 200-digit scan of the float proposal at every sample).
+**Fix (`geom.exact_hull`, 30 Dec):** no tolerance decides anything now. Each float hull triangle proposes the exact plane through its three corners;
+the face's corners are the points with exact value zero; every other point must be strictly inside. Signs are first certified from the points'
+numerical values with nf's error bound (10⁻⁸⁵ per term, accepted above 10⁶ × bound, the rule of `nf.El.sign`); a value not certified that way is
+computed exactly in the field (exact zero test). In degree 24 the hull took more than 65 s in the old code (unfinished when the profile stopped) and takes about 10 s now. **Second cost found:** after the hull, `caps.cap`
+classifies faces, dihedral angles and symmetry with field divisions, about 10 min per degree-24 sample. That, not the families, made families 2 and 3 run so long (profile of
+their first class: the field embedding of the symmetry group alone about 90 s, then one `turn` with a field division per face side, about 1 s each). New option `hullmode=counts`
+(`families.py`; `caps.cap(counts_only=True)`): the same exact hull and exact edge classification, compared with the rule on the same V, E, F and 2e
+edges, without the face types, dihedrals and symmetry, which the check does not compare: 5 to 12 s per degree-24 sample. **Controls:** stretch.py rerun with the new
+exact_hull: stretch.log identical, stretches.json identical except the listing order of faces (same faces, same orientation, 52/52 rows);
+SD families 4 (full and counts), 8 (counts), 9 (counts) rerun: logs identical to the stored ones (times aside). **Pilot** (counts mode, the stored
+samples from SD.json, foreground calls of 160 s, `/tmp` diagnostic scripts, not study results): family 10 49/49 including class 15 (V 94, E 219,
+F 127, no 2e edge, as the rule says), family 3 18/18, family 2 17/17. **Queued** (`scripts/queue_sd_hulls.sh`, not run by an agent): families 2, 3 and
+10 with `hullmode=counts` through families.py itself (about 15 to 20 min each, mostly the family runs of SD.log: 724, 470, 450 s); expected total
+1003/1003, of which 84 checks in counts mode.
 
 ## Tiling tests of the cap leads (29 Dec evening)
 
@@ -679,7 +702,7 @@ python caps_dehn.py ../results; python tiling.py ../results` (caps.py writes one
 Run: `cd scripts; python sd_find.py; python stretch.py ../results; python dehn_check.py ../results; python render.py ../results ../figures; python tables.py ../results`.
 29 Dec evening: `scripts/` angle_lemma.py, families.py, families_summary.py, queue_families.sh (queue job, not run here), tiling_leads.py,
 tile_search_tetoct.py, snub_dehn.py, chamfer.py, render_caps.py; `results/` angle_lemma.*, families/ (one json + log per solid, SUMMARY.*; SD.log is
-the partial first run, two families, until the queue job replaces it), tiling_leads.*, tile_search_tetoct.*, snub_dehn.*, chamfer.*; 30 Dec: `scripts/check_tiling_row50.py`, `results/check_tiling_row50.log/.json`; `figures/` and
+the partial first run, two families, until the queue job replaces it), tiling_leads.*, tile_search_tetoct.*, snub_dehn.*, chamfer.*; 30 Dec: `scripts/check_tiling_row50.py`, `results/check_tiling_row50.log/.json`; `scripts/queue_sd_hulls.sh` (queue job, not run here; geom.py, caps.py, families.py changed, see "Caps turned about an axis"); `figures/` and
 `summary/figures/` caps-platonic, caps-octahedral, caps-icosahedral, caps-leads; `summary/` UNFINISHED-archimedean-stretches-and-caps-3012-0215.pdf.
 Run (compute host, scripts/): `python angle_lemma.py ../results; python snub_dehn.py ../results; python chamfer.py ../results;
 python tiling_leads.py ../results; python tile_search_tetoct.py ../results 3; python check_tiling_row50.py ../results; python render_caps.py ../results ../figures` (families: see its section).

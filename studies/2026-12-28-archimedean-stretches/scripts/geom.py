@@ -5,9 +5,9 @@ the snub dodecahedron from an exact point of Q(xi) (found by sd_find.py, verifie
 Every solid is checked exactly after construction: all hull edges of one squared length, every face a regular polygon
 (equal sides and equal skip-one diagonals), expected vertex and face counts.
 
-exact_hull(points): float hull (scipy) only PROPOSES faces; each face is then verified exactly: its corners lie on the
-exact plane, every other point lies strictly inside (certified sign), collinear points dropped exactly, every edge in
-exactly two faces with opposite orientation, Euler V - E + F = 2.
+exact_hull(points): float hull (scipy) only PROPOSES faces (one exact plane per float hull triangle, 30 Dec); each face is then
+verified exactly: its corners are the points with exact value zero on the exact plane, every other point lies strictly inside
+(certified sign), collinear points dropped exactly, every edge in exactly two faces with opposite orientation, Euler V - E + F = 2.
 """
 import itertools, json, os
 from fractions import Fraction as Fr
@@ -212,56 +212,101 @@ def sym_group(sol):
 
 
 # ---- exact convex hull -----------------------------------------------------------------------------------------
+# 30 Dec 2026 (fault: SD family 10, arc class 15): the earlier version grouped the float hull's facets by their float normal
+# rounded to 6 digits and took as a face's corners every point within 1e-6 of the float plane.  Two distinct faces meeting at a
+# dihedral angle within ~1e-6 of 180 degrees (a sample point 0.06 degrees from a wall) were merged into one proposed face, and the
+# exact test then refused it ("face corner off its exact plane").  Now no tolerance decides anything: each face plane is the
+# exact plane through the three corners of one float hull triangle, and its corners are the points with an exact zero value.
+# Signs: a value is first evaluated from the points' numerical values with an explicit error bound (the bound nf.El.sign uses,
+# 10^-85 per term, accepted only above 10^6 times the bound); a value not certified that way is computed exactly in the field
+# (exact zero test, else nf's certified sign).  This only avoids exact multiplications for values that are clearly nonzero.
+_MARGIN = mp.mpf(10) ** 6
+_TERM = mp.mpf(10) ** -85
+
+
+def _ap(x):
+    """(value, error bound) of a field element, the bound of nf.El.sign: sum |c_k| |g^k| * 10^-85."""
+    if x.is_zero():
+        return (mp.mpf(0), mp.mpf(0))
+    return (x.val(), sum(abs(mp.mpf(a.numerator) / a.denominator) * abs(p) for a, p in zip(x.c, x.F.pw)) * _TERM)
+
+
+def _apv(v):
+    return [_ap(x) for x in v]
+
+
+def _csign(NA, DA, exact):
+    """sign of sum_j N_j D_j: certified from (value, bound) pairs if possible, else exact() (field arithmetic)."""
+    v = e = mp.mpf(0)
+    for (nv, ne), (dv, de) in zip(NA, DA):
+        v += nv * dv
+        e += abs(nv) * de + abs(dv) * ne + ne * de
+    if abs(v) > e * _MARGIN:
+        return 1 if v > 0 else -1
+    return exact().sign()
+
+
+def _dsub(A1, A2):
+    return [(x[0] - y[0], x[1] + y[1]) for x, y in zip(A1, A2)]
+
+
 def exact_hull(pts):
     """pts: list of exact 3-vectors (distinct). Returns dict(faces=[ordered index lists, outward], normals, edges, verts)."""
     F = pts[0][0].F
     n = len(pts)
     X = np.array([vfloat(p) for p in pts])
     h = ConvexHull(X)
-    groups = {}
-    for eq in h.equations:
-        k = tuple(np.round(eq / np.linalg.norm(eq[:3]), 6))
-        groups[k] = eq / np.linalg.norm(eq[:3])
+    A = [_apv(p) for p in pts]
     cen = tuple(sum((p[k] for p in pts), F.zero) / n for k in range(3))
-    faces, normals = [], []
-    seen_on = set()
-    for eq in groups.values():
-        on = [i for i in range(n) if abs(X[i] @ eq[:3] + eq[3]) < 1e-6]
-        if frozenset(on) in seen_on:  # one plane split by rounding
+    cenA = _apv(cen)
+    faces, normals, onsets = [], [], []
+    for simplex in h.simplices:     # each float hull triangle PROPOSES a face plane: the exact plane through its corners
+        tri = [int(t) for t in simplex]
+        if any(set(tri) <= s for s in onsets):   # three corners of a face already found: same plane
             continue
-        seen_on.add(frozenset(on))
-        # extreme points of the face, proposed by a float 2D hull (drops interior and collinear points), then checked exactly
+        ia = tri[0]
+        a = pts[ia]
+        N = cross(vsub(pts[tri[1]], a), vsub(pts[tri[2]], a))
+        assert not vzero(N), 'degenerate hull triangle'
+        NA = _apv(N)
+        sgn = _csign(NA, _dsub(cenA, A[ia]), lambda: dot(N, vsub(cen, a)))
+        assert sgn != 0
+        if sgn > 0:  # want outward: centroid on the negative side
+            N = vneg(N)
+            NA = _apv(N)
+        # exact verification against every point: on the plane (exact zero) or strictly inside
+        sv = [0 if i in tri else _csign(NA, _dsub(A[i], A[ia]), lambda i=i: dot(N, vsub(pts[i], a))) for i in range(n)]
+        assert all(s <= 0 for s in sv), 'point not strictly inside a face plane'
+        on = [i for i in range(n) if sv[i] == 0]
+        # extreme points of the face, ordered by a float 2D hull (proposal: drops interior and collinear points), then checked exactly
+        nn = np.array(vfloat(N))
+        nn /= np.linalg.norm(nn)
         c = X[on].mean(axis=0)
-        nn = eq[:3]
         e1 = X[on[0]] - c
         e1 /= np.linalg.norm(e1)
         e2 = np.cross(nn, e1)
         Y2 = np.array([[(X[i] - c) @ e1, (X[i] - c) @ e2] for i in on])
         h2 = ConvexHull(Y2)
-        cyc = [on[k] for k in h2.vertices]  # counter-clockwise about nn
-        a, b, c2 = pts[cyc[0]], pts[cyc[1]], pts[cyc[2]]
-        N = cross(vsub(b, a), vsub(c2, a))
-        assert not vzero(N)
-        sgn = dot(N, vsub(cen, a)).sign()
-        assert sgn != 0
-        if sgn > 0:  # want outward: centroid on the negative side
-            N = vneg(N)
-            cyc = cyc[::-1]
+        cyc = [on[k] for k in h2.vertices]  # counter-clockwise about the outward normal
         k = len(cyc)
+
+        def turn(i0, i1, i2):
+            u, w = vsub(pts[i1], pts[i0]), vsub(pts[i2], pts[i1])
+            UA, WA = _dsub(A[i1], A[i0]), _dsub(A[i2], A[i1])
+            CA = [(UA[1][0] * WA[2][0] - UA[2][0] * WA[1][0], abs(UA[1][0]) * WA[2][1] + abs(WA[2][0]) * UA[1][1] + UA[1][1] * WA[2][1]
+                   + abs(UA[2][0]) * WA[1][1] + abs(WA[1][0]) * UA[2][1] + UA[2][1] * WA[1][1]),
+                  (UA[2][0] * WA[0][0] - UA[0][0] * WA[2][0], abs(UA[2][0]) * WA[0][1] + abs(WA[0][0]) * UA[2][1] + UA[2][1] * WA[0][1]
+                   + abs(UA[0][0]) * WA[2][1] + abs(WA[2][0]) * UA[0][1] + UA[0][1] * WA[2][1]),
+                  (UA[0][0] * WA[1][0] - UA[1][0] * WA[0][0], abs(UA[0][0]) * WA[1][1] + abs(WA[1][0]) * UA[0][1] + UA[0][1] * WA[1][1]
+                   + abs(UA[1][0]) * WA[0][1] + abs(WA[0][0]) * UA[1][1] + UA[1][1] * WA[0][1])]
+            return _csign(NA, CA, lambda: dot(N, cross(u, w)))
         for j in range(k):  # strictly convex, counter-clockwise about the outward normal
-            assert dot(N, cross(vsub(pts[cyc[(j + 1) % k]], pts[cyc[j]]), vsub(pts[cyc[(j + 2) % k]], pts[cyc[(j + 1) % k]]))).sign() > 0
+            assert turn(cyc[j], cyc[(j + 1) % k], cyc[(j + 2) % k]) > 0
         for i in on:  # every other point of the plane inside the polygon or on its boundary
             if i not in cyc:
                 for j in range(k):
-                    assert dot(N, cross(vsub(pts[cyc[(j + 1) % k]], pts[cyc[j]]), vsub(pts[i], pts[cyc[j]]))).sign() >= 0
-        # exact verification against every point
-        onset = set(on)
-        for i in range(n):
-            sv = dot(N, vsub(pts[i], a)).sign()
-            if i in onset:
-                assert sv == 0, 'face corner off its exact plane'
-            else:
-                assert sv < 0, 'point not strictly inside a face plane'
+                    assert turn(cyc[j], cyc[(j + 1) % k], i) >= 0
+        onsets.append(set(on))
         faces.append(cyc)
         normals.append(N)
     # edges: each directed edge once, reversed once
