@@ -14,8 +14,11 @@ posting, OEIS searched first, one entry complete per edit, MAX 3 OPEN (one in, o
    entry heptahedra-angle-shells-lean; reading 2 is named in a Comment only.
    ANCHORS (DICTO 29 Dec: notes that match other materials, "as anchors"): each heptahedra entry carries its materials
    anchors in Comments/Crossrefs, facts only, proved or sourced: D and I skins = carbon cages GP(n+1, n+1) / GP(n+1, 0)
-   (proved, Lean, #126; crossrefs to the fullerene / Goldberg polyhedra sequences); T = MgCu2 copper sites (C15 Laves) ONLY
-   after the copper/crystal study confirms them exactly; C, O only if that study finds a known structure.
+   (proved, Lean, #126; crossrefs to the fullerene / Goldberg polyhedra sequences); T = MgCu2 copper sites (C15 Laves): CONFIRMED
+   exactly 29 Dec (study 2026-12-29-heptahedra-pyramids, 'Crystal parallels', commit 822866933: all corners on Cu 16d, one Mg 8a
+   inside each piece, one heptahedron per MgCu2; credit AFLOW prototype library, Mehl et al. 2017). O = alpha-ReO3 point set
+   (cubic perovskite with hexagon centres); I = Mackay icosahedron shells (Mackay 1962; cite via the study). C: no known structure,
+   no anchor.
    (DICTO 29 Dec, corrected: anchors and sequences we find may go in, as N. J. A. Sloane added others' sequences; each credited
    truthfully: carbon cages #126, copper/pyramid and the octahedron as the pyramid grown from the centre are DICTO's, 29 Dec.)
 
