@@ -1,0 +1,252 @@
+
+=== (a) the regular piece and MgCu2 (C15) ===
+ok    brief arrangement, per primitive cell: 2 solids, 4 copper-site classes, 2 centre classes : ([(1, 1, 5), (1, 3, 7), (3, 1, 7), (3, 3, 5)], [(0, 0, 0), (2, 2, 2)])
+ok    corners alone already give every copper-site class (long-edge sites are corners of neighbouring solids)
+ok    ONE similarity takes copper sites onto Cu 16d AND centres onto Mg 8a (x = (P + t)/8 in units of a) : 48 maps in all (48 = the point group order, as expected); pure translations t = [(3, 3, 7)]
+ok    copper sites alone onto Cu 16d
+ok    control (known structure recovered): AFLOW C15 moved by a hidden isometry is found again
+ok    control (wrong structure rejected): Mg on 8b (centres of the small Cu4 tetrahedra) with Cu 16d
+ok    control (wrong structure rejected): Cu on 16c with Mg 8a
+ok    control (wrong structure rejected): all points of the fine face-centred lattice (copper metal, A1)
+ok    control (wrong site rejected): "Mg" at the centre of the limb tetrahedron instead
+ok    that translation is t = (-1,-1,-1) modulo the lattice: x = (P - (1,1,1))/8 in units of a
+ok    all 10 corners of a solid are Cu; none is Mg
+ok    the 3 long-edge sites are Cu
+ok    Cu positions of C15 in the closed solid = exactly its 13 sites (10 corners + 3 long-edge)
+ok    Mg positions of C15 in the closed solid = exactly one, the centre of the uncut tetrahedron, strictly inside
+ok    Mg to its 12 Cu neighbours (all sites but the tip): squared distance 11 (a sqrt(11)/8); tip at 27 : [11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 27]
+ok    shortest Cu-Cu = the short edge: squared 8, a sqrt(2)/4
+ok    in the MgCu2 arrangement a point is the tip of at most 2 solids (exactly 2 at every tip) : [2]
+      per primitive cell: 2 heptahedra, 2 Mg, 4 Cu  ->  one heptahedron per formula unit MgCu2
+
+=== controls for the symmetry finder: AFLOW structures typed in, then one wrong structure ===
+  AFLOW Cu2Mg (C15): lattice isometries 48; point group m-3m (order 48); lattice cF; not symmorphic; space group Fd-3m (No. 227)
+      orbit Mg: 2 per primitive cell, site symmetry -43m (order 24), e.g. (1/8, 1/8, 1/8)
+      orbit Cu: 4 per primitive cell, site symmetry -3m (order 12), e.g. (1/2, 1/2, 1/2)
+ok    control: C15 recovered as Fd-3m, Mg site -43m, Cu site -3m
+  AFLOW alpha-ReO3 (D0_9): lattice isometries 48; point group m-3m (order 48); lattice cP; symmorphic; space group Pm-3m (No. 221)
+      orbit Re: 1 per primitive cell, site symmetry m-3m (order 48), e.g. (0, 0, 0)
+      orbit O: 3 per primitive cell, site symmetry 4/mmm (order 16), e.g. (1/2, 0, 0)
+ok    control: ReO3 recovered as Pm-3m, 1 + 3 sites
+  AFLOW cubic perovskite (E2_1): lattice isometries 48; point group m-3m (order 48); lattice cP; symmorphic; space group Pm-3m (No. 221)
+      orbit Ca: 1 per primitive cell, site symmetry m-3m (order 48), e.g. (0, 0, 0)
+      orbit Ti: 1 per primitive cell, site symmetry m-3m (order 48), e.g. (1/2, 1/2, 1/2)
+      orbit O: 3 per primitive cell, site symmetry 4/mmm (order 16), e.g. (0, 1/2, 1/2)
+ok    control: perovskite recovered as Pm-3m
+  AFLOW CuTi3 (L6_0), c/a = 1.3: lattice isometries 16; point group 4/mmm (order 16); lattice tP; symmorphic; space group P4/mmm (No. 123)
+      orbit Cu: 1 per primitive cell, site symmetry 4/mmm (order 16), e.g. (0, 0, 0)
+      orbit Ti: 1 per primitive cell, site symmetry 4/mmm (order 16), e.g. (1/2, 1/2, 0)
+      orbit Ti2: 2 per primitive cell, site symmetry mmm (order 8), e.g. (0, 1/2, 1/2)
+ok    control: CuTi3 recovered as P4/mmm
+  body-centred cubic (A2): lattice isometries 48; point group m-3m (order 48); lattice cI; symmorphic; space group Im-3m (No. 229)
+      orbit W: 1 per primitive cell, site symmetry m-3m (order 48), e.g. (0, 0, 0)
+ok    control: A2 recovered as Im-3m
+  C15 with one Cu moved (wrong): lattice isometries 48; point group m (order 2); lattice ?; symmorphic; space group ?
+      orbit Mg: 1 per primitive cell, site symmetry m (order 2), e.g. (1/8, 1/8, 1/8)
+      orbit Mg: 1 per primitive cell, site symmetry m (order 2), e.g. (7/8, 7/8, 7/8)
+      orbit Cu: 1 per primitive cell, site symmetry m (order 2), e.g. (5/8, 5/8, 3/8)
+      orbit Cu: 1 per primitive cell, site symmetry m (order 2), e.g. (1/2, 1/2, 0)
+      orbit Cu: 2 per primitive cell, site symmetry 1 (order 1), e.g. (1/2, 0, 1/2)
+ok    control: the wrong structure is rejected (not Fd-3m)
+
+=== (c) the periodic tilings of #126 Corollary 2 (piece + turned piece on the lattice a1, a2, a3): site sets and symmetry ===
+ok    centroid of the piece = (35/96)(a1+a2+a3)
+
+ T regular (the brief; #126 Theorem 1): Gram matrix of a1, a2, a3 = [[8, 4, 4], [4, 8, 4], [4, 4, 8]]
+  sites, all alike: lattice isometries 48; point group m-3m (order 48); lattice cF; not symmorphic; space group Fd-3m (No. 227)
+      orbit site: 4 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+  the tiling itself (sites + piece centroids): lattice isometries 48; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit centroid of a piece: 2 per primitive cell, site symmetry 3m (order 6), e.g. (35/96, 35/96, 35/96)
+  sites + hexagon centres: lattice isometries 48; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit hexagon centre: 1 per primitive cell, site symmetry -3m (order 12), e.g. (1/2, 1/2, 1/2)
+  sites + centres of the uncut tetrahedra: lattice isometries 48; point group m-3m (order 48); lattice cF; not symmorphic; space group Fd-3m (No. 227)
+      orbit site: 4 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit centre of the uncut tetrahedron: 2 per primitive cell, site symmetry -43m (order 24), e.g. (3/8, 3/8, 3/8)
+
+ T of #126 (centre to face of the tetrahedron): Gram matrix of a1, a2, a3 = [[12, -4, -4], [-4, 12, -4], [-4, -4, 12]]
+  sites, all alike: lattice isometries 48; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+  the tiling itself (sites + piece centroids): lattice isometries 48; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit centroid of a piece: 2 per primitive cell, site symmetry 3m (order 6), e.g. (35/96, 35/96, 35/96)
+  sites + hexagon centres: lattice isometries 48; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit hexagon centre: 1 per primitive cell, site symmetry -3m (order 12), e.g. (1/2, 1/2, 1/2)
+  sites + centres of the uncut tetrahedra: lattice isometries 48; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit centre of the uncut tetrahedron: 2 per primitive cell, site symmetry 3m (order 6), e.g. (3/8, 3/8, 3/8)
+
+ O (centre to face of the octahedron): Gram matrix of a1, a2, a3 = [[4, 0, 0], [0, 4, 0], [0, 0, 4]]
+  sites, all alike: lattice isometries 48; point group m-3m (order 48); lattice cP; symmorphic; space group Pm-3m (No. 221)
+      orbit site: 1 per primitive cell, site symmetry m-3m (order 48), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 4/mmm (order 16), e.g. (1/2, 0, 0)
+  the tiling itself (sites + piece centroids): lattice isometries 48; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit centroid of a piece: 2 per primitive cell, site symmetry 3m (order 6), e.g. (35/96, 35/96, 35/96)
+  sites + hexagon centres: lattice isometries 48; point group m-3m (order 48); lattice cP; symmorphic; space group Pm-3m (No. 221)
+      orbit site: 1 per primitive cell, site symmetry m-3m (order 48), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 4/mmm (order 16), e.g. (1/2, 0, 0)
+      orbit hexagon centre: 1 per primitive cell, site symmetry m-3m (order 48), e.g. (1/2, 1/2, 1/2)
+  sites + centres of the uncut tetrahedra: lattice isometries 48; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit centre of the uncut tetrahedron: 2 per primitive cell, site symmetry 3m (order 6), e.g. (3/8, 3/8, 3/8)
+
+ C (centre, face centre, two ends of an edge): Gram matrix of a1, a2, a3 = [[1, 1, 1], [1, 3, 1], [1, 1, 3]]
+  sites, all alike: lattice isometries 16; point group 4/mmm (order 16); lattice tP; symmorphic; space group P4/mmm (No. 123)
+      orbit site: 1 per primitive cell, site symmetry 4/mmm (order 16), e.g. (0, 0, 0)
+      orbit site: 1 per primitive cell, site symmetry 4/mmm (order 16), e.g. (1/2, 0, 0)
+      orbit site: 2 per primitive cell, site symmetry mmm (order 8), e.g. (0, 1/2, 0)
+  the tiling itself (sites + piece centroids): lattice isometries 16; point group 2/m (order 4); lattice mC; symmorphic; space group C2/m (No. 12)
+      orbit site: 1 per primitive cell, site symmetry 2/m (order 4), e.g. (0, 0, 0)
+      orbit site: 1 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit site: 2 per primitive cell, site symmetry -1 (order 2), e.g. (0, 1/2, 0)
+      orbit centroid of a piece: 2 per primitive cell, site symmetry m (order 2), e.g. (35/96, 35/96, 35/96)
+  sites + hexagon centres: lattice isometries 16; point group 4/mmm (order 16); lattice tP; symmorphic; space group P4/mmm (No. 123)
+      orbit site: 1 per primitive cell, site symmetry 4/mmm (order 16), e.g. (0, 0, 0)
+      orbit site: 1 per primitive cell, site symmetry 4/mmm (order 16), e.g. (1/2, 0, 0)
+      orbit site: 2 per primitive cell, site symmetry mmm (order 8), e.g. (0, 1/2, 0)
+      orbit hexagon centre: 1 per primitive cell, site symmetry 4/mmm (order 16), e.g. (1/2, 1/2, 1/2)
+  sites + centres of the uncut tetrahedra: lattice isometries 16; point group 2/m (order 4); lattice mC; symmorphic; space group C2/m (No. 12)
+      orbit site: 1 per primitive cell, site symmetry 2/m (order 4), e.g. (0, 0, 0)
+      orbit site: 1 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit site: 2 per primitive cell, site symmetry -1 (order 2), e.g. (0, 1/2, 0)
+      orbit centre of the uncut tetrahedron: 2 per primitive cell, site symmetry m (order 2), e.g. (3/8, 3/8, 3/8)
+
+ I (centre to face of the icosahedron: Cleo-Icos): Gram matrix of a1, a2, a3 = [[(10/9+2/9r5), (2/9+2/9r5), (2/9+2/9r5)], [(2/9+2/9r5), (10/9+2/9r5), (2/9+2/9r5)], [(2/9+2/9r5), (2/9+2/9r5), (10/9+2/9r5)]]
+  sites, all alike: lattice isometries 12; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+  the tiling itself (sites + piece centroids): lattice isometries 12; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit centroid of a piece: 2 per primitive cell, site symmetry 3m (order 6), e.g. (35/96, 35/96, 35/96)
+  sites + hexagon centres: lattice isometries 12; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit hexagon centre: 1 per primitive cell, site symmetry -3m (order 12), e.g. (1/2, 1/2, 1/2)
+  sites + centres of the uncut tetrahedra: lattice isometries 12; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit centre of the uncut tetrahedron: 2 per primitive cell, site symmetry 3m (order 6), e.g. (3/8, 3/8, 3/8)
+
+ D (centre, face centre, two ends of an edge): Gram matrix of a1, a2, a3 = [[(4/9+8/45r5), (4/9+8/45r5), (4/9+8/45r5)], [(4/9+8/45r5), 4/3, (0+4/9r5)], [(4/9+8/45r5), (0+4/9r5), 4/3]]
+  sites, all alike: lattice isometries 8; point group mmm (order 8); lattice oC; symmorphic; space group Cmmm (No. 65)
+      orbit site: 1 per primitive cell, site symmetry mmm (order 8), e.g. (0, 0, 0)
+      orbit site: 1 per primitive cell, site symmetry mmm (order 8), e.g. (1/2, 0, 0)
+      orbit site: 2 per primitive cell, site symmetry 2/m (order 4), e.g. (0, 1/2, 0)
+  the tiling itself (sites + piece centroids): lattice isometries 8; point group 2/m (order 4); lattice mC; symmorphic; space group C2/m (No. 12)
+      orbit site: 1 per primitive cell, site symmetry 2/m (order 4), e.g. (0, 0, 0)
+      orbit site: 1 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit site: 2 per primitive cell, site symmetry -1 (order 2), e.g. (0, 1/2, 0)
+      orbit centroid of a piece: 2 per primitive cell, site symmetry m (order 2), e.g. (35/96, 35/96, 35/96)
+  sites + hexagon centres: lattice isometries 8; point group mmm (order 8); lattice oC; symmorphic; space group Cmmm (No. 65)
+      orbit site: 1 per primitive cell, site symmetry mmm (order 8), e.g. (0, 0, 0)
+      orbit site: 1 per primitive cell, site symmetry mmm (order 8), e.g. (1/2, 0, 0)
+      orbit site: 2 per primitive cell, site symmetry 2/m (order 4), e.g. (0, 1/2, 0)
+      orbit hexagon centre: 1 per primitive cell, site symmetry mmm (order 8), e.g. (1/2, 1/2, 1/2)
+  sites + centres of the uncut tetrahedra: lattice isometries 8; point group 2/m (order 4); lattice mC; symmorphic; space group C2/m (No. 12)
+      orbit site: 1 per primitive cell, site symmetry 2/m (order 4), e.g. (0, 0, 0)
+      orbit site: 1 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit site: 2 per primitive cell, site symmetry -1 (order 2), e.g. (0, 1/2, 0)
+      orbit centre of the uncut tetrahedron: 2 per primitive cell, site symmetry m (order 2), e.g. (3/8, 3/8, 3/8)
+ok    T regular: sites + uncut centres = Fd-3m, sites one orbit (-3m), centres one orbit (-43m): the C15 arrangement
+ok    T regular: the tiling itself (which limb is kept) has only R-3m
+ok    O: sites = Pm-3m, orbits 1 (m-3m) + 3 (4/mmm)
+ok    O: sites + hexagon centres = Pm-3m
+ok    O: the tiling itself has only R-3m; uncut centres break the cubic symmetry
+ok    C: sites = P4/mmm, orbits 1 + 1 + 2
+ok    I and T of #126: sites = R-3m; D: sites = Cmmm
+  summary: T regular: sites Fd-3m (No. 227), tiling R-3m (No. 166); T of #126: sites R-3m (No. 166), tiling R-3m (No. 166); O: sites Pm-3m (No. 221), tiling R-3m (No. 166); C: sites P4/mmm (No. 123), tiling C2/m (No. 12); I: sites R-3m (No. 166), tiling R-3m (No. 166); D: sites Cmmm (No. 65), tiling C2/m (No. 12)
+
+=== (c) octahedron: comparison with AFLOW prototypes (same point set, species by kind of corner) ===
+ok    O sites = AFLOW ReO3 positions literally (Re 1a = lattice points, O 3d = edge midpoints) : {'L': 'Re', 'M': 'O'}
+ok    O sites + hexagon centres = AFLOW cubic perovskite after the origin shift (1/2,1/2,1/2) : (('1/2', '1/2', '1/2'), {'L': 'Ti', 'M': 'O', 'X': 'Ca'})
+ok    control (wrong structure rejected): O sites are not Cu3Au (L1_2)
+ok    control (wrong structure rejected): lattice points + hexagon centres with the midpoints left in are not CsCl (B2)
+ok    a closed piece holds exactly 13 sites of the tiling (its 10 corners and 3 long-edge sites): true for every piece, by the affine map
+
+=== (c) octahedron: the tiling by bodies (truncated octahedra, 8 pieces each) and the build of #126 ===
+ok    8 pieces have their tip at a body centre; their hexagon corners are the 24 corners (+-1, +-1/2, 0) of the truncated octahedron
+ok    in the body tiling every site has one kind only (tip, cut corner, hexagon corner or long-edge site)
+  body tiling, sites coloured by kind: lattice isometries 48; point group m-3m (order 48); lattice cI; symmorphic; space group Im-3m (No. 229)
+      orbit tip: 1 per primitive cell, site symmetry m-3m (order 48), e.g. (0, 0, 0)
+      orbit cut corner: 3 per primitive cell, site symmetry 4/mmm (order 16), e.g. (0, 1/2, 1/2)
+      orbit hexagon corner: 6 per primitive cell, site symmetry -42m (order 8), e.g. (1/4, 1/2, 3/4)
+      orbit long-edge site: 6 per primitive cell, site symmetry 4mm (order 8), e.g. (0, 1/4, 1/4)
+ok    body tiling: Im-3m; orbits per primitive cell 1 tip, 3 cut corners, 6 hexagon corners, 6 long-edge sites
+ok    body tiling: its sites, kinds forgotten, are again the ReO3 point set of the unit cube
+ok    body tiling, tips + cut corners = AFLOW high-pressure H3S (A3B_cI8_229_b_a): S 2a (0,0,0) on the tips, H 6b (1/2,0,0), ... on the cut corners
+ok    body tiling, tips + hexagon corners = positions 2a + 12d (1/4,0,1/2), ... of Im-3m: the label AB6_cI14_229_a_d of high-pressure cubic CaH6 (Ca on the tips, H on the hexagon corners)
+ok    control (wrong sites rejected): the long-edge sites are 12e (x,0,0) with x = 1/4, not 12d
+ok    #126 octahedron build, depth 0: 8 pieces; all 37 sites lie in ONE periodic set, the ReO3 set of the unit cube
+ok    #126 octahedron build, depth 1: 40 pieces; all 141 sites lie in ONE periodic set, the ReO3 set of the unit cube
+ok    #126 octahedron build, depth 2: 112 pieces; all 345 sites lie in ONE periodic set, the ReO3 set of the unit cube
+ok    #126 octahedron build, depth 3: 240 pieces; all 681 sites lie in ONE periodic set, the ReO3 set of the unit cube
+
+=== (c) cube: the tetragonal cell, comparison with AFLOW P4/mmm prototypes, and the build of #126 ===
+ok    cube piece: a1 = (1,0,0), a2 = (1,1,1), a3 = (1,1,-1) in units of a third of the cube edge
+ok    tetragonal cell t1 = a2 - a1, t2 = a3 - a1, c = a1: right angles, |t1|^2 = |t2|^2 = 2, |c|^2 = 1, same lattice (det 1)
+      cube sites in the tetragonal cell: [('0', '0', '0'), ('0', '0', '1/2'), ('0', '1/2', '1/2'), ('1/2', '0', '1/2')]
+ok    cube sites = 1a (0,0,0), 1b (0,0,1/2), 2e (0,1/2,1/2), (1/2,0,1/2) of P4/mmm
+ok    cube sites = the ReO3 positions in a cell compressed along one fourfold axis to c/a = 1/sqrt(2) (shift (0,0,1/2): "Re" on the a1 midpoints) : [(0, ('0', '0', '1/2')), (1, ('0', '0', '1/2'))]
+ok    ... and c^2/a^2 = 1/2 exactly, so it is NOT similar to cubic ReO3 (which needs 1)
+ok    control (wrong structures rejected): cube sites are not the CuTi3 (L6_0) positions, nor the CaCuO2 positions
+ok    control (known structure recovered): the same test finds CaCuO2 in a shifted copy of itself
+ok    cube: the hexagon centres fall on (1/2,1/2,1/2) of the tetragonal cell, the empty place of the layer z = 1/2
+ok    cube, sites + hexagon centres: not the CaCuO2 and not the CuTi3 positions either
+ok    cube build: the 24 cones carry 3 different periodic site sets, 8 cones each (one per fourfold axis)
+ok    cube build (depth 2): every site is a whole-number point, a body centre or an edge midpoint of the unit grid (a third of the cube edge) : {'body centre': 504, 'edge midpoint': 258, 'whole-number point': 247}
+
+=== (b) #126's octahedron build against octahedra of T heptahedra ===
+ok    one affine map A (phi of PROOFS Section 7, then s-coordinates) sends the whole MgCu2 arrangement onto the unit cubes, each cut across the SAME diagonal (1,1,1): U -> half H, D -> half H'
+ok    so A sends the copper sites onto the ReO3 point set of the unit cube (all sites of the octahedron-piece tiling)
+ok    depth 0: of the 8 pieces of #126's octahedron build, exactly 2 are pieces of that one tiling: the cones +++ and ---
+ok    depth 1: of the 40 pieces of #126's octahedron build, exactly 10 are pieces of that one tiling: the cones +++ and ---
+ok    depth 2: of the 112 pieces of #126's octahedron build, exactly 28 are pieces of that one tiling: the cones +++ and ---
+ok    depth 3: of the 240 pieces of #126's octahedron build, exactly 60 are pieces of that one tiling: the cones +++ and ---
+ok    #126's octahedron build: 8 pieces have their tip at the centre
+ok    a linear map making the cone +++ regular (e_i -> f_i) makes the cone of signs s regular only for s = +++ and ---
+ok    eight regular triangular pyramids, one in each octant, apex at the centre, depth 0: 8 pieces, each cone inside its own octant (no overlaps)
+ok    eight regular triangular pyramids, one in each octant, apex at the centre, depth 1: 40 pieces, each cone inside its own octant (no overlaps)
+ok    eight regular triangular pyramids, one in each octant, apex at the centre, depth 2: 112 pieces, each cone inside its own octant (no overlaps)
+ok    eight regular triangular pyramids, one in each octant, apex at the centre, depth 3: 240 pieces, each cone inside its own octant (no overlaps)
+ok    ... but they leave the six axis directions uncovered (the point (1,0,0) is in none of the eight cones): not a filled octahedron
+      exact: eight regular corners have solid angle 8 (3 arccos(1/3) - pi) < 4 pi, since arccos(1/3) < pi/2
+
+=== (d) icosahedron and dodecahedron builds: Mackay and Bergman ===
+ok    control (known cluster recovered): Mackay icosahedron, 0 shells: 1 sites; outer shell 1
+ok    control (known cluster recovered): Mackay icosahedron, 1 shells: 13 sites; outer shell 12
+ok    control (known cluster recovered): Mackay icosahedron, 2 shells: 55 sites; outer shell 42
+ok    control (known cluster recovered): Mackay icosahedron, 3 shells: 147 sites; outer shell 92
+ok    control (known cluster recovered): Mackay icosahedron, 4 shells: 309 sites; outer shell 162
+ok    icosahedron filled build, depth 0: tips + cut corners = the Mackay icosahedron of 1 shells (13 sites) plus 0 face points of the next shell : 13 points; midpoint sites 72
+ok    icosahedron filled build, depth 1: tips + cut corners = the Mackay icosahedron of 2 shells (55 sites) plus 20 face points of the next shell : 75 points; midpoint sites 264
+ok    icosahedron filled build, depth 2: tips + cut corners = the Mackay icosahedron of 3 shells (147 sites) plus 60 face points of the next shell : 207 points; midpoint sites 636
+ok    icosahedron skin 0: its 20 pieces stand on the 20 triangles of Mackay shell 1 (12 sites), three cut corners on three neighbouring sites
+ok    icosahedron skin 1: its 80 pieces stand on the 80 triangles of Mackay shell 2 (42 sites), three cut corners on three neighbouring sites
+ok    icosahedron skin 2: its 180 pieces stand on the 180 triangles of Mackay shell 3 (92 sites), three cut corners on three neighbouring sites
+ok    icosahedron skin 3: its 320 pieces stand on the 320 triangles of Mackay shell 4 (162 sites), three cut corners on three neighbouring sites
+ok    control (wrong cluster rejected): dodecahedron body, tips + cut corners = 33 points (centre, 12, 20), not a Mackay icosahedron (13, 55, ...)
+ok    control (wrong cluster rejected): ALL sites of the icosahedron body (85) are not the 55-site Mackay icosahedron of half spacing: 25 of its sites, the 30 edge-midpoint sites missing
+ok    dodecahedron: cut corners of skin 0 = 32 points (the count 10T + 2 of the class (k,k), T = 3k^2), on the flat faces of a dodecahedron
+ok    dodecahedron: cut corners of skin 1 = 122 points (the count 10T + 2 of the class (k,k), T = 3k^2), on the flat faces of a dodecahedron
+ok    dodecahedron: cut corners of skin 2 = 272 points (the count 10T + 2 of the class (k,k), T = 3k^2), on the flat faces of a dodecahedron
+      icosahedron body, shells of sites (count at radius / innermost radius): 12 at 1.000, 12 at 2.000, 60 at 2.606 ; hexagon centres (not sites): 20 at 2.384
+      dodecahedron body: 12 at 1.000, 20 at 1.258, 12 at 2.000, 20 at 2.517, 60 at 3.096, 60 at 3.367, 60 at 3.555 ; hexagon centres (not sites): 60 at 3.245
+ok    icosahedron body: sites 12, 12, 60 at radii 1 : 2 : 2.606 (icosahedron, icosahedron, truncated icosahedron); the 20 hexagon centres at 2.384
+      Bergman cluster round the 2a site of Mg32(Al,Zn)49 (AFLOW parameters): 12 Zn 24g I at 1.000, 12 Mg 24g at 1.810, 8 Mg 16f at 1.813, 12 Zn 24g II at 1.983, 24 Zn 48h at 2.663, 24 Zn 48h at 2.706, 6 Mg 12e (x3) at 2.907, 6 Mg 12e (x2) at 3.029, 8 Mg 16f at 3.124
+ok    control (known cluster recovered): Bergman cluster as published: 12 at 1, 20 (12 + 8) at 1.81, 12 at 1.98, 60 (24 + 24 + 6 + 6) at 2.66 to 3.03 : [(12, 1.0), (12, 1.81), (8, 1.813), (12, 1.983), (24, 2.663), (24, 2.706), (6, 2.907), (6, 3.029), (8, 3.124)]
+ok    icosahedron body against the Bergman cluster: both have 12 at 1, 12 at about 2 (2 exactly against 1.983) and a shell of 60; but the body has no site between the two icosahedra where Bergman has 20, and its 60 are at 2.606, below the Bergman range 2.663 to 3.029: NOT the same point set
+ok    dodecahedron body against the Bergman cluster: 12, 20, 12 at 1 : 1.258 : 2 against 1 : 1.81 : 1.98: NOT the same point set
+
+FINAL ok (92 of 92 checks)
