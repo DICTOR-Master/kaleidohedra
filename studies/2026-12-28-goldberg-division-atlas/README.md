@@ -511,6 +511,95 @@ the union lemma; the layer lemma last. Every step is a file of the existing kind
 Dependency graph for the paper: parent theorem -> lemma -> symbol, read off the table above and the root chains of
 goldberg-concordance.json.
 
+## Area 3 Lean: built (29 Dec)
+Purpose: the connections of the concordance ("1/k of a parent") as Lean theorems, each an instance of one of a few lemmas, on
+top of the built Part VII library. Files lean/Area3*.lean (new files; no file of the published entries is changed). Compiled
+on the compute host file by file against the built library with scripts/area3_compile.sh (no lake build; longest file about 100 s).
+Every theorem below: axioms propext, Classical.choice, Quot.sound; no sorry. Rows (faces, edges, formula, 1/k of the volume)
+of every piece as typed in Lean: scripts/area3_rows.py -> results/area3_rows.out, exact, FINAL ok (not Lean).
+
+**Lemmas (lean/Area3Lemmas.lean).**
+| theorem | statement |
+|---|---|
+| fillsSpace_centralHalf | Q fills space, compact, convex, symmetric in the point c (z in Q gives 2c - z in Q): the half of Q on one side of any plane through c fills space. (fillsSpace_half with the point reflection.) |
+| fillsSpace_centralHalf0 | the same for c = 0: Q = -Q gives every central half. |
+| fillsSpace_orbitCone | orbit-cone lemma. Q fills space; isometries t_0..t_n fixing the origin map Q onto itself and map the distinct points u_0..u_n among themselves, with t_j(u_0) = u_j. Then Q cut by the cone {z : u_k.z <= u_0.z for all k} fills space. One lemma for thirds, quarters, sixths, 24ths: cover and disjointness are proved once (the cones are the regions nearest to each u_j; two of them are separated by the plane (u_k - u_j).z = 0). |
+| isTiling_union, fillsSpace_cellUnion | union lemma. If the tiles of a tiling by P are grouped by a bijection into clusters h_a(K), K the union of finitely many placed copies of P, and K is convex, the clusters tile; second form: for a lattice tiling whose fundamental cluster is convex, the cluster fills space. |
+| inner_isoR0, image_eq_of_inv | helpers: matrix isometries fixing 0 keep the inner product; an isometry mapping Q into Q with an inverse doing so maps Q onto Q. |
+| fillsSpace_centralHalf_frame (Area3Cell14.lean) | central-half lemma in a frame: E linear, E(P) fills space, P = -P: E of every central half of P fills space. |
+
+**Instances.** Parent theorems truncOct_fillsSpace (14-I) and cell16_fillsSpace (16-I) of the library.
+| symbol | theorem (file) | statement | lemma | row checked (area3_rows.py) |
+|---|---|---|---|---|
+| all central halves of 14-I | area3_truncOct_centralHalf (Area3Instances) | truncOct cut by n.z <= 0 fills space, every n != 0 | central-half | |
+| 12-VIII | area3_12VIII (Area3Instances); also the library's goldberg12VIII_fillsSpace (every t) | n = (0, 1, 3) | central-half | 104151-(20), 30 edges |
+| 10-XXII | area3_10XXII (Area3Instances) | n = (1, 2, 2) | central-half | 3250-(16), 24 edges |
+| 10-XXVI | area3_10XXVI (Area3Instances) | n = (0, 0, 1) | central-half | 104014-(16), 24 edges |
+| halves of 16-I through a 2-fold axis | area3_cell16_axisHalf (Area3Instances) | cell16 cut by n.z <= 0, every n != 0 perpendicular to the x-axis | fillsSpace_half, half-turn c16HX | |
+| 13-V | area3_13V (Area3Instances) | n = (0, 1, -2) | the line above | 110227-6(10), 27 edges |
+| thirds of 14-I and of 16-I about (1,1,1), any turn | area3_truncOct_third, area3_cell16_third (Area3Instances) | Q cut by the 120 degree wedge p7cone a b c, a + b + c = 0 | p7_third of Part VII (fillsSpace_inter_of_cover) | |
+| 10-XIX | area3_10XIX (Area3Instances) | the third y >= z, y >= x of 14-I | the line above | 1630-(16), 24 edges |
+| 12-IX | area3_12IX, area3_12IX_eq (Area3Instances) | the third of 16-I of Part VII, every t; equal to the library's goldberg12IX t | the line above | 3135-5(10), 25 edges (t = 1/6) |
+| 10-XVIII | area3_10XVIII, orbitCone_a3u4 (Area3Instances) | the quarter of 14-I in the cone x + y <= 0, x <= z, y <= z (on the rays (-1,-1,-1), (-1,1,1), (1,-1,1)); group: the half-turns about the three coordinate axes | orbit-cone, n = 4 | 1630-(16), 24 edges |
+| 10-VI | area3_10VI, orbitCone_a3u6 (Area3Instances) | the sixth of 16-I over the cube face x = -1 (|y| <= -x, |z| <= -x); six rotations of the tetrahedral group | orbit-cone, n = 6 | 244-56, 19 edges |
+| 6-XII | area3_6XII, orbitCone_vtx24, goldberg6XII_subset (Area3XII) | the 24th of 14-I nearest to the corner (0,1,2) (sector |x| <= y <= z) fills space; the eight-corner solid goldberg6XII of Part II lies in it | orbit-cone, n = 24 (rotation table checked on integers by decide) | 60-8, 6 faces, 12 edges; corners equal to those of goldberg6XII |
+| 8-XVIII, 8-XIX, 8-XXVII, 8-XXXI | area3_8XVIII, area3_8XIX, area3_8XXVII, area3_8XXXI (Area3Instances) | truncOct cut by the cones of Part IV: the library theorems restated with the parent visible | fillsSpace_inter_of_cover (Part IV) | 1214-28 (16), 440-(12) (18), 341-1(10) (17), 161-28 (16) |
+| 14-IV | c14Cert_check, cell14IV_image, area3_14IV (Area3Cell14) | the double Fejes Toth cell with parallel ridges, in lattice coordinates (u, v, w), tiles by its lattice of translations (certificate of Part I, one placed copy); every linear image fills space; the true cell hexF(cell14IV), lattice step 1, layer distance 1 | Cert.tiles_conj | 8 hexagons, 6 quadrilaterals, 36 edges, 24 corners of degree 3; corners = cell of fa2_1979.py |
+| 13-IV | cell14IV_neg, area3_14IV_centralHalf, area3_13IV (Area3Cell14) | 14-IV is symmetric in its centre; every central half of every linear image fills space; 13-IV = the half by the plane 7u + 5v = 0 of Fig. 8 | central-half in a frame | faces 10,7,7,6,6,5,5,4,4,3,3,3,3; 33 edges; 22 corners |
+| 14-V, 14-V-0 | area3_14V, area3_14V_image, area3_14V0_image (Area3Layers14V) | crossed ridges (top shift a1/2, bottom shift a2/2); stacking = the cell, its point reflection, a lattice of translations; every linear image fills space; 14-V-0 is the frame cell at d^2 = 1/4 | Cert.tiles_conj, two placed copies | 14-V: 6 hexagons, 4 pentagons, 4 quadrilaterals, 36 edges, 24 corners (the true row of area 2); 14-V-0: 4, 6, 4 triangles; 30 edges; 18 corners |
+| 13-II, 13-II-0 | area3_13II, area3_13II_image, area3_13II0_image (Area3Layers13II) | bee end and Fejes Toth end; same stacking; 13-II-0 at d^2 = 7/24 | Cert.tiles_conj, two placed copies | 13-II: 2 hexagons, 4 pentagons, 7 quadrilaterals, 30 edges, 19 corners (the true row of area 2); 13-II-0: 2, 9, 2 triangles; 27 edges; 16 corners |
+| 12-X, P off the medians | c12xCert_check, area3_12X (Area3Cell12Xa, b, c) | the member P = (1/5, 1/3, 7/15), L = 3, d = 1/2 of area 4's cell, placed with the layer normal along (1, 1, 1): triangle E1 = 0, E2 = (1, -1, 0), E3 = (1, 0, -1); it fills space by six placed copies (the cell, its two 120 degree turns about E1, and their images by the half-turn about the line E1E2 at height L) and the lattice (1, -2, 1), (2, -1, -1), 4L(1, 1, 1) | Cert.fillsSpace (certificate of Part I on the solid itself; check assembled row by row, Cert.check_of_rows) | 12 quadrilaterals, 24 edges, corners 6 of degree 4 and 8 of degree 3; corners = area 4's cell (area3_gen_12x.py) |
+| 12-X-0, P off the medians | c12x0Cert_check, area3_12X0 (Area3Cell12X0a, b, c) | the reduced member, same P, d = L = 3/2 | the same | 6 quadrilaterals, 6 triangles, 21 edges, 11 corners |
+| 12-X, P on a median | c12xmCert_check, area3_12Xmed (Area3Cell12Xmeda, b, c) | P = (1/4, 1/2, 1/4), L = 2, d = 1 (the union of four 7-XXIX-1), by the same certificate: a control of the method on a known case | the same | 12 quadrilaterals, 24 edges |
+
+**Controls.** lean/Area3Controls.lean (proved): cell16_not_central (16-I is not symmetric in its centre, so the central-half
+lemma cannot be used on it); wrongNormal_13V (for the normal (1, 1, -2) the half-turn does not exchange the sides: the swap
+hypothesis fails); wrongPoint_10XVIII (one of the four points moved off its axis: the half-turns no longer permute them).
+lean/Area3ControlFail.lean applies the lemmas in these three cases and is rejected by Lean with three errors, as it must be.
+lean/Area3Cell12XControl.lean (proved): c12xBad_row0_fails, the certificate of 12-X with the half-turn taken at height L + 1/2: the
+separation check fails. area3_rows.py: seven wrong cuts give rows that differ from the printed ones.
+
+**How to rebuild.** scripts/area3_gen_xii.py, area3_gen_14iv.py, area3_gen_layers.py, area3_gen_12x.py write Area3XII.lean,
+Area3Cell14.lean, Area3Layers14V.lean, Area3Layers13II.lean and the nine Area3Cell12X*.lean (the certificates come from
+gencert_core.py of Part III; each generator also checks its data in Python, exactly: no two placed copies overlap, volumes add
+up to the lattice cell; area3_gen_12x.py on the compute host, 6 s, output results/area3_gen_12x.out).
+scripts/area3_compile.sh <file> compiles one file against the built library; order Area3Lemmas, Area3Instances, Area3XII,
+Area3Controls, Area3Cell14, Area3Layers14V, Area3Layers13II, then for each of Area3Cell12X, Area3Cell12X0, Area3Cell12Xmed
+the parts a, b, c, and Area3Cell12XControl. Times: 3 s, 4 s, 25 s, 4 s, 16 s, 65 s, 44 s; the 12-X parts 50 to 100 s each
+(about 11 minutes for the nine), the control 40 s. The 12-X check in one piece (decide +kernel on the whole certificate, six
+placed copies) did not go through the kernel; split into the small checks and the six separation rows it does. For an entry
+the files go into the library folder as modules (`module` / `public import` / `@[expose] public section` headers as in the
+other files) and one `lake build` of those targets is needed; that build has not been run.
+
+**Left, with the obstacle.**
+1. Rows in Lean. The rows are certified by exact Python (area3_rows.py), not by the kernel. Obstacle: the face-data certificates
+   of Parts IV and VI (faceData_of_slack, P4FamCert.lean) need one generated file per solid (corners, faces, incidence, slack
+   table) and their generator is part of those studies; not taken up here. No mathematical obstacle.
+2. Drawing match. Each piece has Goldberg's row and the stated fraction of its parent; identity with the member Goldberg drew
+   (10-VI as two 7-XIII; 10-XVIII, 10-XIX, 10-XXII, 10-XXVI, 13-V against their figures) is the drawing-first check of each
+   paper and is not done here, so the theorems carry the names area3_..., not goldberg..._fillsSpace, and
+   scripts/concordance.py does not pick them up.
+3. 6-XII: equality of goldberg6XII (eight corners) with the 24th. Proved: inclusion (goldberg6XII_subset) and, in Python, equal
+   corner sets. Obstacle for the other inclusion: the library has the truncated octahedron as a hull of 24 corners only, and
+   the inclusion needs its description by 14 inequalities (or a volume comparison). Also found: Part II's HexaXII.lean
+   (goldberg6XII_fillsSpace) cannot be imported together with the files of Parts III to VII, because HexaClam.lean and
+   HeptaHalf.lean both declare GoldbergRevisited.fillsSpace_half; the 24 rotations are therefore typed again in Area3XII.lean.
+4. 12-X and 12-X-0 on the medians as unions of four 7-XXIX-1. The union lemma is proved, the instance is not (the member on a
+   median is proved by its own certificate instead, area3_12Xmed). Obstacle: goldberg7XXIX1_fillsSpace is a bare existence
+   statement; the instance needs the tiling of 7-XXIX-1 as an explicit family with its grouping into fours (the bijection e of
+   isTiling_union), which the library does not export.
+5. 12-X and 12-X-0 for EVERY inner point P and every 0 < d <= L (the theorem of area 4). Proved in Lean: three members (above).
+   Not proved: the family. Obstacle: the certificate needs rational corners, one member at a time; the theorem for every P
+   needs a new general lemma for a layer between the graphs of a function m and -m over a plane tiling, with m unchanged by
+   the layer group and m(x) + m(s x) = 0 for the reflections s (the kite identity of area 4). Not started.
+6. 14-VI, 14-VII, 14-VIII, 13-I-0, 13-III-0 (restating the certificates of Parts IV and V): not taken up; no obstacle known.
+   The 1979 cells are proved for one layer distance each (rational d^2), with all linear images; the family over every layer
+   distance is not one theorem, because the corners depend on d^2 and Cert needs rational data.
+7. The general sixths about (1,1,1) with any turn (class L-A of area 1) as one theorem: not done; it is the orbit-cone lemma
+   with the six points of an orbit of the group S6 in the plane x + y + z = 0, and needs only the 6 x 6 table for a symbolic
+   point. The other printed parts of 14-I and 16-I (9-IV, 9-V, 9-XIX, 7-XXI, 7-XXII; 8-XXXII to 9-XX) are not restated here.
+With Claude (Anthropic).
+
 ## Division completeness: machine enumeration (sphere cells, 29 Dec)
 DICTO, 29 Dec 2026: the parked item "machine enumeration of the one-free-orbit families per subgroup" unparked. Purpose:
 replace the one hand step of the completeness proof (which families F1, F2, F3 exist; obstacle 3 above) by an enumeration
