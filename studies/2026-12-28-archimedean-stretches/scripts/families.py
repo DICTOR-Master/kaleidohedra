@@ -86,6 +86,17 @@ class ExtR:
             r0 = F.root + c * mp.sqrt(rv)
             with mp.workdps(2 * mp.mp.dps + 60):   # refine the real root on its minimal polynomial (nested fields lose digits)
                 r0 = mp.findroot(lambda x: sum(mp.mpf(co.numerator) / co.denominator * x ** k for k, co in enumerate(minpoly)), r0)
+            # x^2 - r may split over F (sqrt r already in F but missed by sqrt_in): then the minimal polynomial of
+            # h = g + c sqrt r is reducible; keep the irreducible factor that vanishes at h (exact afterwards: asserts below)
+            import sympy as _sp
+            _x = _sp.Symbol("x")
+            _P = sum(_sp.Rational(co.numerator, co.denominator) * _x ** k for k, co in enumerate(minpoly))
+            _fl = _sp.factor_list(_P)[1]
+            if len(_fl) > 1 or _fl[0][1] > 1:
+                _best = min((f for f, _ in _fl), key=lambda f: abs(mp.mpf(str(_sp.N(f.subs(_x, _sp.Float(str(r0), 120)), 110)))))
+                _co = _sp.Poly(_best, _x).all_coeffs()[::-1]
+                _lc = _co[-1]
+                minpoly = [Fr(int(_sp.fraction(c / _lc)[0]), int(_sp.fraction(c / _lc)[1])) for c in _co]
             E = Field(f'{F.name}[sqrt]{len(_EXT)}', minpoly, r0)
             G = E.from_poly(gG)
             S = E.from_poly(gS)
