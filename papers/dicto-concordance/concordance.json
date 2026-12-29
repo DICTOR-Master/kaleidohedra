@@ -15473,6 +15473,77 @@
     "outcome": "queued"
    }
   ],
-  "candidates_note": "Untied loose ends are the parked rows (c['parked']['rows']) and the open gaps; candidate ties (two loose ends that could become one study) are proposed to DICTO, never started without his yes."
+  "candidates_note": "Untied loose ends are the parked rows (c['parked']['rows']) and the open gaps; candidate ties (two loose ends that could become one study) are proposed to DICTO, never started without his yes.",
+  "candidate_ties": [
+   {
+    "n": 1,
+    "ties": [
+     "heptahedra placement on cube outside",
+     "item 6: cube builds from one heptahedron type (queued)"
+    ],
+    "would_be": "one study: the cube's heptahedra, inside and out, one type, with crystal matches",
+    "state": "proposed to DICTO 29 Dec"
+   },
+   {
+    "n": 2,
+    "ties": [
+     "frustum paper (Scutoid-Frusta, heptahedra as frusta; no MathWorld page)",
+     "printing the Aequus Vacuus scutoids (0.5 mm gap)",
+     "Cycles of Growth III ch 10-11 (fair dice, heptahedra as Scutoid-Frusta)"
+    ],
+    "would_be": "one study: heptahedra as Scutoid-Frusta and the fair dice built from them (the frustum paper)",
+    "state": "proposed to DICTO 29 Dec"
+   },
+   {
+    "n": 3,
+    "ties": [
+     "NEW STUDY (DICTO 9 Nov): close packing on the surfaces of polyhedra, any shape or shapes —",
+     "heptahedra skins stand on Mackay shells (crystal parallels, 29 Dec)",
+     "20-yantra layout, then diamond yantras (two Cleo-Icos)"
+    ],
+    "would_be": "one study: close packing on the surfaces of polyhedra, with the heptahedra skins as one family",
+    "state": "proposed to DICTO 29 Dec"
+   },
+   {
+    "n": 4,
+    "ties": [
+     "cosmic voids, bubbles, sea ice, Jupiter, butterfly eye, yew; granule tubes",
+     "yew cambium sample",
+     "crystal parallels (MgCu2, ReO3, Mackay)"
+    ],
+    "would_be": "one study: real-world parallels of the DICTO shapes, crystals and nature together",
+    "state": "proposed to DICTO 29 Dec"
+   },
+   {
+    "n": 5,
+    "ties": [
+     "Ogdoecontahedron in 4D",
+     "Cleo-Icos and the 600-cell (12 Dec)",
+     "whole-shells avenue 5: growth on the 120-cell and 600-cell"
+    ],
+    "would_be": "one study: heptahedra growth in four dimensions",
+    "state": "proposed to DICTO 29 Dec"
+   },
+   {
+    "n": 6,
+    "ties": [
+     "8-XXX: is every tiling by 8-XXX made of hexagonal-prism columns, and can a column be fille",
+     "DICTO's diagonal quarters of the hexagonal prism (running)"
+    ],
+    "would_be": "folded into the prism-quarters study when it reports",
+    "state": "proposed to DICTO 29 Dec"
+   },
+   {
+    "n": 7,
+    "ties": [
+     "Division completeness, RUNNER reading for k >= 5 (each part an image of the first under so",
+     "Division completeness: machine enumeration of the one-free-orbit families per subgroup (no",
+     "Archimedean stretches in general directions (mirror-plane and other non-axis directions; #",
+     "sphere-cell routine (item 2, running)"
+    ],
+    "would_be": "already joined: item 2 is their tie",
+    "state": "running"
+   }
+  ]
  }
 }
