@@ -117,6 +117,30 @@
    true
   ],
   [
+   "step 2: the six axes are independent over the rationals, so rational axis coordinates are unique",
+   true
+  ],
+  [
+   "step 2: the four bond lifts found on the surfaces equal the unique rational axis coordinates of the bonds, are (3,3,3,-1,-1,-1) and turns, and add to zero",
+   true
+  ],
+  [
+   "step 3: no envelope touches a copy except its 8 bonded neighbours (strict separation on a golden normal for every other lattice translate)",
+   true
+  ],
+  [
+   "step 3: the least separation is that of second neighbours, 2/phi along a cube axis",
+   true
+  ],
+  [
+   "step 4: surface integral over the lifted surface of RT(3) = +-27 for every class",
+   true
+  ],
+  [
+   "step 4: surface integral over the lifted surface of an overlap (edge 2) = +-8 for its own class, 0 for the other 19",
+   true
+  ],
+  [
    "control 1: gap volume is 0 and all 20 class numbers are 0 (no obstruction where space is filled)",
    true
   ],
@@ -129,7 +153,19 @@
    true
   ],
   [
-   "control 3: the scaled 1/1 lift (2phi,2phi,2phi,0,0,0) projects to the same bond but differs from the wall lift (3,3,3,1,1,1)",
+   "family: bond lifts are (3,3,3,-j,-j,-j) for j = 0..3",
+   true
+  ],
+  [
+   "family j = 3: envelopes meet at corners only (overlap edge 0, no overlapping neighbours); class numbers reproduce its gap volume; 12 negative classes",
+   true
+  ],
+  [
+   "family j = 2: 12 negative classes",
+   true
+  ],
+  [
+   "control 3: the scaled 1/1 lift (2phi,2phi,2phi,0,0,0) projects to the same bond but differs from the wall lift (3,3,3,-1,-1,-1)",
    true
   ],
   [
@@ -567,6 +603,16 @@
   },
   "family": {
    "0": {
+    "vol_ok": true,
+    "lift0": [
+     "3",
+     "3",
+     "3",
+     "0",
+     "0",
+     "0"
+    ],
+    "overlapping": 8,
     "overlap_edge": "3",
     "gap": "0",
     "share": 0.0,
@@ -575,6 +621,16 @@
     "sum_O": "0"
    },
    "1": {
+    "vol_ok": true,
+    "lift0": [
+     "3",
+     "3",
+     "3",
+     "-1",
+     "-1",
+     "-1"
+    ],
+    "overlapping": 8,
     "overlap_edge": "2",
     "gap": "(132 + 72*phi)",
     "share": 0.10216095374022416,
@@ -590,6 +646,16 @@
     "sum_O": "-30"
    },
    "2": {
+    "vol_ok": true,
+    "lift0": [
+     "3",
+     "3",
+     "3",
+     "-2",
+     "-2",
+     "-2"
+    ],
+    "overlapping": 8,
     "overlap_edge": "1",
     "gap": "(264 + 288*phi)",
     "share": 0.24296469198996395,
@@ -611,6 +677,16 @@
     "sum_O": "12"
    },
    "3": {
+    "vol_ok": true,
+    "lift0": [
+     "3",
+     "3",
+     "3",
+     "-3",
+     "-3",
+     "-3"
+    ],
+    "overlapping": 0,
     "overlap_edge": "0",
     "gap": "(324 + 648*phi)",
     "share": 0.375,

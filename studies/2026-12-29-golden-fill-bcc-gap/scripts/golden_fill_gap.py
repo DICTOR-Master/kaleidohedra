@@ -297,6 +297,63 @@ check('six classes are negative: exactly the six oblate classes that are not joi
 check('the other classes: four joint oblate classes N = 9; prolate classes N = 9 (four) or 5 (six)',
       all(G['N'][t] == Q(9) for t in G['Atypes']) and sorted(G['N'][t].a for t in TRIPLES if KIND[t] == 'P') == [5] * 6 + [9] * 4)
 
+
+say('\n== F2. The steps of the proof that rest on a computation')
+rows6 = []
+for c in range(3):
+    rows6.append([D[i][c].a for i in range(6)]); rows6.append([D[i][c].b for i in range(6)])
+def detq(M):
+    M = [list(r) for r in M]; n = len(M); d = Fr(1)
+    for c in range(n):
+        piv = next((r for r in range(c, n) if M[r][c] != 0), None)
+        if piv is None: return Fr(0)
+        if piv != c: M[c], M[piv] = M[piv], M[c]; d = -d
+        d *= M[c][c]
+        for r in range(c + 1, n):
+            f = M[r][c] / M[c][c]
+            M[r] = [x - f * y for x, y in zip(M[r], M[c])]
+    return d
+d6 = detq(rows6)
+say(f'  6 x 6 determinant of the six axes over the rationals: {d6}')
+check('step 2: the six axes are independent over the rationals, so rational axis coordinates are unique', d6 != 0)
+check('step 2: the four bond lifts found on the surfaces equal the unique rational axis coordinates of the bonds, are (3,3,3,-1,-1,-1) and turns, and add to zero',
+      all(G['lifts'][m][i] == Q(solve_lift_int(G['Ls'][m])[i]) for m in range(4) for i in range(6))
+      and sorted(abs(x).a for x in G['lifts'][0]) == [1, 1, 1, 3, 3, 3]
+      and all(sum((G['lifts'][m][i] for m in range(4)), Z) == Z for i in range(6)))
+# step 3: only bonded envelopes meet; all others are apart by a positive distance
+touching = 0
+for k in itertools.product(range(-3, 4), repeat=3):
+    if k == (0, 0, 0): continue
+    c = [Z, Z, Z]
+    for m in range(3): c = add(c, mul(G['B'][m], Q(k[m])))
+    if any(veq(c, L) or veq(c, mul(L, Q(-1))) for L in G['Ls']): continue
+    if not any((abs(dot(NORM[p], c)) - Q(2) * H[p]).sign() > 0 for p in PAIRS): touching += 1
+best = None
+for k in itertools.product(range(-3, 4), repeat=3):
+    if k == (0, 0, 0): continue
+    c = [Z, Z, Z]
+    for m in range(3): c = add(c, mul(G['B'][m], Q(k[m])))
+    if any(veq(c, L) or veq(c, mul(L, Q(-1))) for L in G['Ls']): continue
+    sep2 = max(((abs(dot(NORM[p], c)) - Q(2) * H[p]) * abs(abs(dot(NORM[p], c)) - Q(2) * H[p]) / dot(NORM[p], NORM[p]) for p in PAIRS), key=lambda x: x.f())
+    if best is None or sep2 < best: best = sep2
+check('step 3: no envelope touches a copy except its 8 bonded neighbours (strict separation on a golden normal for every other lattice translate)', touching == 0)
+check('step 3: the least separation is that of second neighbours, 2/phi along a cube axis', best == (Q(2) / PHI) * (Q(2) / PHI))
+# step 4: surface integrals of x_i dx_j ^ dx_k over lifted zonotope surfaces
+def surf(axes, rr, t):
+    i, j, k = t; tot = Z
+    for (ii, (jj, kk)) in [(i, (j, k)), (j, (i, k)), (k, (i, j))]:
+        if jj not in axes or kk not in axes: continue
+        n = NORM[(jj, kk)]
+        perm = 1 if ii == i else -1 if ii == j else 1          # x_i dx_j dx_k summed in its three cyclic forms, each a third
+        for s in (1, -1):
+            ci = sum((Q(Fr(1, 2)) * rr * (dot(n, D[a]).sign() * s) for a in axes if a == ii), Z)   # lift coordinate ii on that face
+            tot = tot + ci * rr * rr * s * perm
+    return tot * Q(Fr(1, 3))
+check('step 4: surface integral over the lifted surface of RT(3) = +-27 for every class',
+      all(surf(range(6), R3, t) == Q(27) * SG[t] for t in TRIPLES))
+check('step 4: surface integral over the lifted surface of an overlap (edge 2) = +-8 for its own class, 0 for the other 19',
+      all(surf(A, Q(2), t) == (Q(8) * SG[t] if t == A else Z) for A in G['Atypes'] for t in TRIPLES))
+
 say('\n== G. Controls of the class test')
 RC, C = analyse('approximant', ONE, PHI * PHI)
 say(f"  control 1 (must pass): RT(1) on bcc with bond d1+d2+d3 (the known 1/1 packing): overlap edge {RC['overlap_edge']}, gap {RC['gap']}")
@@ -306,12 +363,17 @@ check('control 2: the same at three times the size, RT(3): all 20 class numbers 
 fam = {}
 for j, sc in [(0, Q(3) * PHI * PHI), (1, SC), (2, Q(3) * PHI * PHI + Q(2) / PHI), (3, Q(6) * PHI)]:
     Rj, _ = analyse(f'family{j}', R3, sc)
-    fam[j] = dict(overlap_edge=Rj['overlap_edge'], gap=Rj['gap'], share=Rj['gap_share'], negative=Rj['negative_types'], sum_P=Rj['sum_P'], sum_O=Rj['sum_O'])
-    say(f"  family j={j}: RT(3), bond lift (3,3,3,{j},{j},{j}): overlap edge {Rj['overlap_edge']}, gap share {Rj['gap_share']:.4f}, negative classes {len(Rj['negative_types'])}")
+    fam[j] = dict(vol_ok=Rj['N_volume_identity'], lift0=Rj['lift_diagonals'][0], overlapping=Rj['overlapping_neighbours'], overlap_edge=Rj['overlap_edge'], gap=Rj['gap'], share=Rj['gap_share'], negative=Rj['negative_types'], sum_P=Rj['sum_P'], sum_O=Rj['sum_O'])
+    say(f"  family j={j}: RT(3), bond lift (3,3,3,{-j},{-j},{-j}): overlap edge {Rj['overlap_edge']}, gap share {Rj['gap_share']:.4f}, negative classes {len(Rj['negative_types'])}")
 check('family: j = 0 has no gap and no negative class; j = 1 is the OG packing', fam[0]['gap'] == '0' and fam[0]['negative'] == [] and fam[1]['gap'] == repr(gap))
+check('family: bond lifts are (3,3,3,-j,-j,-j) for j = 0..3', all(fam[j]['lift0'] == ['3', '3', '3'] + [str(-j) if j else '0'] * 3 for j in fam))
+say(f"  family j=3: totals {fam[3]['sum_P']} prolate, {fam[3]['sum_O']} oblate; volume identity {fam[3]['vol_ok']}; negative {fam[3]['negative']}")
+check('family j = 3: envelopes meet at corners only (overlap edge 0, no overlapping neighbours); class numbers reproduce its gap volume; 12 negative classes',
+      fam[3]['overlap_edge'] == '0' and fam[3]['overlapping'] == 0 and fam[3]['vol_ok'] and len(fam[3]['negative']) == 12)
+check('family j = 2: 12 negative classes', len(fam[2]['negative']) == 12)
 # control 3 (must fail): the lift of the 1/1 packing scaled to this lattice, RT edge 2 phi, is NOT the lift the walls give
 wrong = [Q(2) * PHI if i in (0, 1, 2) else Z for i in range(6)]
-check('control 3: the scaled 1/1 lift (2phi,2phi,2phi,0,0,0) projects to the same bond but differs from the wall lift (3,3,3,1,1,1)',
+check('control 3: the scaled 1/1 lift (2phi,2phi,2phi,0,0,0) projects to the same bond but differs from the wall lift (3,3,3,-1,-1,-1)',
       veq(proj(wrong), G['Ls'][0]) and any(wrong[i] != G['lifts'][0][i] for i in range(6)))
 PP = Q(8) * PHI * PHI * PHI - Q(27)
 say(f'  control 3: with that (wrong) lift every non-joint class would get {PP} = {PP.f():.3f} and each joint class -19; totals {(Q(10)*PP).f():.2f} prolate, {(Q(6)*PP - Q(76)).f():.2f} oblate, not the 66 and -30 of the independent count')
