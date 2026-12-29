@@ -688,3 +688,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Fig. 5 reading: the corners at the outer left and right of the upper cells were first taken for unhatched slivers of the
   layer below; the overlay shows them on the region-3 cell outline. Drawing scatter (the two upper kites differ by 9 px in
   height; the centre cell is 3% off the square lattice) is carried as reading error (sd of the readings, floor 2 px).
+- 29 Dec 2026 21:55: p1v4comp1 killed a fourth time with the host otherwise empty: Part I's NanoDa grows past every limit
+  (30.6, 41.5, 55.9 GB resident on successive runs). The local verify-comparator.sh demands all three kernels; Palomar's gate counts
+  a NanoDa out-of-memory as advisory (as for Part V). Decision: no more local comparator runs for Part I; after its Fable review and
+  fixes, push and run Palomar's own gate (Lean kernel + con-ron decide), as for Parts II, IV, V.
