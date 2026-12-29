@@ -574,3 +574,36 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   checked) and by final review 8. Fix: branch v1-wedge-doc 793ba34 (docstrings only, compare_statements FINAL ok); kit block
   set to HOLD; rebuild + gate + re-review before the block returns. Guard: reviews check every direction/normal stated in a
   docstring against the definition's vectors.
+
+- 29 Dec 2026, Part V entry, docstring geometry recheck (after the 9-VIII wedge finding above). Every geometric claim in the
+  docstrings of Challenge.lean (Part V block, namespace Octahedra, Parts I-II block; mirrored in Statement.lean), the P5*.lean
+  module headers, README.md, CLAIMS.md and formalization.yaml checked against the definitions in exact rational arithmetic on
+  the compute host (scripts/docgeom of the Part V study: hulls, cuts, face/vertex symbols, volume fractions, 2-fold axes and
+  mirrors, wedge directions; Dirichlet regions proved exactly: point inside, every facet a bisector with an orbit point, every
+  bisector keeps every corner; the space groups generated and closed mod the lattice). About 190 checks RIGHT, among them:
+  all Part V planes, normals, half-planes and wedges (p5w8cone as fixed, p19cone, p9ixcone at 60/180 degrees); all fractions
+  (halves, thirds, quarters, sixths); 9-XVII/9-XVIII as 7-XXIX hexagonal cuts joined in their bases (frame z = -1 and -4/5);
+  the T frame and the stated lattices; the eleven/twelve-faced unions (74-74, 10(10)0-4(10), 66-92) and their 2-fold axes;
+  9-XXIII to 9-XXVII, 153-127, 13-I, 13-I-0 and the five GoldbergFurther regions as Dirichlet regions of the stated points and
+  groups, with the stated corners, edges, symbols and orbit counts; every computed symbol equals its p5Table row.
+  WRONG, all texts only: (1) hexT: "corners on the x- and y-axes"; the map puts two corners on the y-axis and two side
+  midpoints on the x-axis. (2) pent7II: the docstring pentagon has (-11/8, 1/2), (-3/8, -1/2); the definition gives
+  (-9/8, 1/2), (-1/8, -1/2) (only these have the mirror x - y = -5/8 that 8-XXVIII's plane uses). (3) goldberg8V: "stretched
+  along its 3-fold axis"; the square bipyramid has no 3-fold axis (the apexes are the only corners at distance 1); stretch111
+  is along (1,1,1). (1)-(3) are Part IV docstrings carried word for word; the Part IV entry and its generators still carry
+  them (not changed here). (4) README/formalization.yaml/P5Ennea: 9-VI "the quarter of 16-I nearest one hexagon";
+  cell16Quarter holds no whole hexagon: it is the part nearest the corner (2, 2, 2), one of the four corners of degree 3.
+  (5) P5Trap12z header: "four planes of equal slope 1/3"; the planes are z = (X - K).(A - K)/3, A = (0, 1/2) the circumcentre,
+  slope sqrt 10/6. Also: the entry's make_entry5.py still wrote the 9-VIII wedge towards (-1,2,-1) after 793ba34, and the
+  study's tracked entry/make_entry5.py and make_entry_meta5.py were older than the entry's own. Noted, not errors: the
+  Octahedra goldberg8XXVII (a truncated-octahedron sixth) and the 8-XXVII of the 9-XVII docstring (the 7-XXIX hexagonal cut)
+  are different solids of the same type 341-1(10). Mistakes of this check, caught before any verdict: axis directions
+  compared without sign (5 false WRONG); 8-III tested with the wrong side labelling; 5-X and 6-XIV sampled outside their
+  parameter ranges (t in [0, 1]; -1 < a < 0). Fix: entry ea5ac0f on v1-wedge-doc (not pushed): the three docstrings in
+  Challenge.lean and Statement.lean, the module doc, README and formalization.yaml now say the Octahedra block is word for
+  word except those three docstrings; 9-VI and 12-V-0 texts; make_entry5.py (wedge; applies the three corrections to the
+  Part IV block it reads) and make_entry_meta5.py; regenerated Statement.lean identical, documents identical to the
+  generator's output. Comments stripped, every changed .lean file is term-identical to aff474a; compare_statements FINAL ok
+  (48 theorems); check-lean-sources pass. Study: entry/ generators synced to the entry's, gen_p5_zero.py fixed, checkers in
+  scripts/docgeom. Guard: the docgeom checkers run on every docstring change before a kit block returns. Open: full build,
+  axioms and comparator on ea5ac0f (queue job); the Part IV entry's three docstrings.

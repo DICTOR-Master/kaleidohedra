@@ -2,7 +2,7 @@
 sorry), GoldbergRevisited/Statement5.lean (the Enneahedra definitions, copied word for word from Challenge.lean), Solution.lean
 (proofs from the library) and comparator.json. The definitions block of Challenge.lean is the Part I-IV block of the Part IV entry
 (verbatim: Statement.lean and Statement4.lean), then namespace Enneahedra. Corner lists and cones are copied verbatim from the library
-modules that define them (P5VIII, P5IX, P5Cell13z, P5Trap12z, P5XIX, P5Join, P5Stretch, P5Tri17, P5Tri18, P5Tri30, P5K23b, P5K24b, P5K25g, P5K26b, P5K27j, P5KAf); the table rows from the study's table_check.py.
+modules that define them (P5VIII, P5IX, P5Cell13z, P5Trap12z, P5XIX, P5Join, P5Stretch, P5Tri17, P5Tri18, P5Tri30, P5K23b, P5K24b, P5K25g, P5K26b, P5K27j, P5KAf, P5C13b, P5C130b); the table rows from the study's table_check.py.
 Usage (in the entry directory): python3 make_entry5.py <path of table_check.py>. With Claude (Anthropic)."""
 import re, os, sys, json
 LIB = 'GoldbergRevisited'
@@ -21,6 +21,12 @@ old = subprocess.run(['git', 'show', 'b2d10a0:Challenge.lean'], capture_output=T
 i0 = old.index('namespace GoldbergRevisited'); i1 = old.index('-- END DEFINITIONS')
 defs4 = old[i0:i1].rstrip()
 assert defs4.endswith('end Octahedra')
+# docstring corrections of the 29 Dec 2026 geometry recheck (texts only, no definition term changed): the Part IV block as
+# carried here; the definitions themselves stay word for word
+for _old, _new in (('(corners on the x- and y-axes as in 8-XXVII-0)', '(two corners on the y-axis and the midpoints of two sides on the x-axis, as in 8-XXVII-0)'),
+                   ('`(0, 3/8), (-1/4, 5/8), (-11/8, 1/2), (-1, -3/8), (-3/8, -1/2)`', '`(0, 3/8), (-1/4, 5/8), (-9/8, 1/2), (-1, -3/8), (-1/8, -1/2)`'),
+                   ('**8-V: the square bipyramid stretched along its 3-fold axis**', '**8-V: the square bipyramid stretched along `(1,1,1)`**')):
+    assert defs4.count(_old) == 1, _old; defs4 = defs4.replace(_old, _new)
 HDR = '''module
 
 public import Mathlib
@@ -39,16 +45,20 @@ is countable; the copies `g i '' P` cover space; they have pairwise disjoint int
 convex space-filling enneahedra, 9-I to 9-XXX. Each piece is the convex hull of its corners, or the part of a parent solid
 cut off by planes or half-planes through its centre, rebuilt from Goldberg's constructions and from the parents he defines in
 his other papers (namespace `GoldbergRevisited.Enneahedra` below; the parents of Part IV are reused from the namespace
-`GoldbergRevisited.Octahedra`). Families are stated for every member where the proof covers every member (9-II and 9-II-0
-for every stretch along `(1,1,1)`, 9-III, 9-X, 9-X-1, 9-XII); one member elsewhere. The parents 13-III and 13-III-0 and their
+`GoldbergRevisited.Octahedra`). Stated for every parameter value in the hypotheses: 9-II and 9-II-0
+(every stretch along `(1,1,1)`), 9-III, 9-X, 9-X-1 and 9-XII (every prism or cell, with one cutting plane each), and 9-XVII,
+9-XVIII, 9-XXX as said below; one member elsewhere. The parents 13-III and 13-III-0 and their
 thirds are given in the triangular frame `hexMap : (u, v, z) ↦ (u + v/2, √3/2 · v, z)`. The table facts are statements about
 Goldberg's printed rows, given as data (`p5Table`). 9-XVII, 9-XVIII and the union behind 9-XXX are pieces of the equilateral
 triangular prism; they are given as the member of height `√6/2` (circumradius 1), scaled by `√2` and placed with the axis of the
 prism along `(1,1,1)`, where all corners are rational; the theorems are for the image of that member under every stretch
 `Octahedra.stretch111 a`, `a > 0`, along the axis, that is for every height of the prism. 9-XXIII to
-9-XXVII are E. Koch's Dirichlet regions (Dissertation, Marburg 1972), rebuilt as the Dirichlet region of one point of an orbit
-of a cubic space group, one member each; `further_fillsSpace` is for three nine-faced solids that are not in Goldberg's table. The definitions block begins with the definitions of the Part I to Part IV
-entries that the statements use, word for word, because the statements use `Space`, `FillsSpace` and the parents from them.
+9-XXVII are convex hulls of the exact corners of the Dirichlet region of one point of an orbit of a cubic space group, one
+member each, matched to E. Koch's regions (Dissertation, Marburg 1972) by Goldberg's rows. Where a definition below says "the
+Dirichlet region", it is this hull; that the hull is the region, the match with Koch's numbers, the numbers of faces and edges,
+and that the rebuilt 13-I and 13-I-0 are Goldberg's, are not Lean statements. 9-XIII to 9-XVI are the halves of Goldberg's 13-I and 13-I-0 (1979), rebuilt from
+interlocking layers, one member each, given in the coordinates `(x, y, z/h)` where the corners are rational; `further_fillsSpace` is for three nine-faced solids that are not in Goldberg's table. The definitions block begins with the Parts I-II block and the namespace
+`Octahedra` of the Part IV entry, word for word except three corrected docstrings (`hexT`, `pent7II`, `goldberg8V`), because the statements use `Space`, `FillsSpace` and the parents from them.
 -/
 
 '''
@@ -99,7 +109,7 @@ def goldberg9VI : Set Space :=
 def goldberg9VII : Set Space :=
   Octahedra.tenOfDiamonds ∩ {H('1, -3, 0')}
 
-/-- the 120-degree wedge about `(1,1,1)` between the half-planes towards `(2,-1,-1)` and `(-1,2,-1)` -/
+/-- the 120-degree wedge about `(1,1,1)` between the half-planes towards `(2,-1,-1)` and `(-1,-1,2)` -/
 def p5w8cone : Set Space :=
   {lit('p5w8cone', 'P5VIII.lean')}
 
@@ -224,6 +234,26 @@ def goldberg9XXVIII : Set Space := {def_rhs('goldberg9XXVIII', 'P5K23b.lean')}
 /-- **9-XXIX**: the half of 9-XXIV by the plane `2x + y + 2z = 5/4` through its 2-fold axis -/
 def goldberg9XXIX : Set Space := {def_rhs('goldberg9XXIX', 'P5K24b.lean')}
 
+/-- **13-I** (Goldberg 1979, Fig. 6), rebuilt from interlocking layers: the Dirichlet region of `(1/6, 1/3, 0)` in the orbit of the p4g points
+`(a, 1/2 - a)`, `(a - 1/2, a)`, `(-a, a - 1/2)`, `(1/2 - a, -a)` (`a = 1/6`), the second and fourth raised by one layer of height `h`,
+`h^2 = 1/20`; in the coordinates `(x, y, z/h)` (rational corners; the same numbers of faces, edges and corners) -/
+def goldberg13I : Set Space := convexHull ℝ {hull_lit('goldberg13I', 'P5C13b.lean')}
+
+/-- **13-I-0** (Goldberg 1979, Fig. 7), rebuilt in the same way with `a = 1/8`, `h^2 = 1/4`; coordinates `(x, y, z/h)` -/
+def goldberg13I0 : Set Space := convexHull ℝ {hull_lit('goldberg13I0', 'P5C130b.lean')}
+
+/-- **9-XIII**: the half of 13-I-0 by the horizontal mirror `z = 0` -/
+def goldberg9XIII : Set Space := {def_rhs('goldberg9XIII', 'P5C130b.lean')}
+
+/-- **9-XIV**: the half of 13-I-0 by the vertical mirror `x + y = 1/2` -/
+def goldberg9XIV : Set Space := {def_rhs('goldberg9XIV', 'P5C130b.lean')}
+
+/-- **9-XV**: the half of 13-I by the horizontal mirror `z = 0` -/
+def goldberg9XV : Set Space := {def_rhs('goldberg9XV', 'P5C13b.lean')}
+
+/-- **9-XVI**: the half of 13-I by the vertical mirror `x + y = 1/2` -/
+def goldberg9XVI : Set Space := {def_rhs('goldberg9XVI', 'P5C13b.lean')}
+
 /-- not in Goldberg's table (11124-2(10), 19 edges): the half of 9-XXIII by the plane `-2y + z = 1/4` through its 2-fold axis -/
 def ennea11124_2_10 : Set Space := {def_rhs('ennea11124_2_10', 'P5K23b.lean')}
 /-- not in Goldberg's table (10053-119, 18 edges): the half of 9-XXIV by the plane `x - y + z = 1/4` through its 2-fold axis -/
@@ -270,6 +300,12 @@ THMS = [
  ('goldberg9XII_fillsSpace', ' {u L p q : ℝ} (hu : 0 < u) (hL : 0 ≤ L) (hp : p ≠ 0) (hq : q ≠ 0)', 'FillsSpace (goldberg9XII u L p q)',
   'have hpq : p * q - (-p) * q ≠ 0 := by\n    rw [show p * q - (-p) * q = 2 * (p * q) by ring]; exact mul_ne_zero two_ne_zero (mul_ne_zero hp hq)\n'
   '  have h := _root_.GoldbergRevisited.goldberg9XII_fillsSpace hu hL hpq\n  rw [_root_.GoldbergRevisited.goldberg9XII, _root_.GoldbergRevisited.rhomb12, p5E_image] at h\n  exact h'),
+ ('goldberg13I_fillsSpace', '', 'FillsSpace goldberg13I', 'exact _root_.GoldbergRevisited.goldberg13I_fillsSpace'),
+ ('goldberg13I0_fillsSpace', '', 'FillsSpace goldberg13I0', 'exact _root_.GoldbergRevisited.goldberg13I0_fillsSpace'),
+ ('goldberg9XIII_fillsSpace', '', 'FillsSpace goldberg9XIII', 'exact _root_.GoldbergRevisited.goldberg9XIII_fillsSpace'),
+ ('goldberg9XIV_fillsSpace', '', 'FillsSpace goldberg9XIV', 'exact _root_.GoldbergRevisited.goldberg9XIV_fillsSpace'),
+ ('goldberg9XV_fillsSpace', '', 'FillsSpace goldberg9XV', 'exact _root_.GoldbergRevisited.goldberg9XV_fillsSpace'),
+ ('goldberg9XVI_fillsSpace', '', 'FillsSpace goldberg9XVI', 'exact _root_.GoldbergRevisited.goldberg9XVI_fillsSpace'),
  ('goldberg9XVII_fillsSpace', ' {a : ℝ} (ha : 0 < a)', "FillsSpace (Octahedra.stretch111 a '' goldberg9XVII)", 'exact _root_.GoldbergRevisited.goldberg9XVII_stretch_fillsSpace ha'),
  ('goldberg9XVIII_fillsSpace', ' {a : ℝ} (ha : 0 < a)', "FillsSpace (Octahedra.stretch111 a '' goldberg9XVIII)", 'exact _root_.GoldbergRevisited.goldberg9XVIII_stretch_fillsSpace ha'),
  ('goldberg9XIX_fillsSpace', '', 'FillsSpace goldberg9XIX', 'exact _root_.GoldbergRevisited.goldberg9XIX_fillsSpace'),
