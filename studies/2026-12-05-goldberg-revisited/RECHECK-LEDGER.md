@@ -786,3 +786,8 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 ## 30 Dec 2026: board timestamps guessed
 
 - Three board updates (29-30 Dec) showed times written without reading the clock (01:40, 02:10, 03:20 JST; real about 00:00-00:40). Fixed at 00:40 from `date`; rule: every timestamp from `date`.
+
+## 30 Dec 2026: Archimedean stretches, cap row 50 tiling (independent check)
+
+- Claim: tile_search_tetoct.py found a periodic tiling by cap solid row 50 and its point reflection at index 60. New checker check_tiling_row50.py (no study imports, exact) confirms it: all 180 cell classes covered once; controls (shifted piece, index 40) fail. No mistake in the claim.
+- Mismatch: the study README still said "index 60 queued" (table row 50 and "Not done") after the index-60 run had written its log. Resolved: README now records the result and the check.

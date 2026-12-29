@@ -373,9 +373,8 @@ icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without co
   sweep), not written. Done instead: the one-parameter families (K turned about one axis, section "Caps turned about an axis"), and space filling
   for the truncated octahedron, truncated cuboctahedron and truncated icosidodecahedron in EVERY position (section "Angle bound"). Open: tiling of
   the cube's three caps and the truncated tetrahedron's four caps off the symmetric positions (Dehn-zero in every position).
-- **Eight Dehn-zero cap leads undecided** (caps.json rows 9, 10, 11, 12, 13, 50, 53, 75; row 8 is now excluded). Obstacle: no general method decides
-  whether one polyhedron tiles space; edge configurations, length balance, prism sections, Lemma 3 and the honeycomb search (index <= 40) do not decide
-  them. Queued: row 50 with period index 60 (`scripts/queue_families.sh`, part c).
+- **Seven Dehn-zero cap leads undecided** (caps.json rows 9, 10, 11, 12, 13, 53, 75; row 8 is excluded, row 50 fills space since 30 Dec). Obstacle: no
+  general method decides whether one polyhedron tiles space; edge configurations, length balance, prism sections and Lemma 3 do not decide them.
 - **Snub dodecahedron families and the hull cross-checks of eight solids** (SC D I ID TD TI RID TID): longer than one foreground run; queued
   (`scripts/queue_families.sh`, parts a, b). Their face structures are exact by the overlay rule and their controls pass.
 - Exact coordinates of the equal-edged stretch itself (λ = e/|a|) are not stored for all 52 rows. Proposition 1 makes the face structure exact without
@@ -528,12 +527,32 @@ the labelling of the Reinhardt test checked on the regular hexagon and the hexag
 | 11 | cube, 3 caps, C2v, right prism over an equilateral heptagon | open; tilings with all axes parallel excluded (Niven) |
 | 12 | cube, 3 caps, C2v, 16/26/12 | open |
 | 13 | cube, 3 caps, C2v, 14/24/12 | open |
-| 50 | truncated tetrahedron, 4 caps, Td, 12/18/8 | open; no honeycomb-aligned periodic tiling of index ≤ 40; index 60 queued |
+| 50 | truncated tetrahedron, 4 caps, Td, 12/18/8 | **fills space** (convex): periodic tiling by 3 copies and 3 point-reflected copies per period of index 60 (none of index ≤ 40), confirmed by an independent exact check (section "Row 50 fills space") |
 | 53 | truncated tetrahedron, 4 caps, C3v, 18/30/14 | open |
 | 75 | truncated octahedron, 3 caps, C3v, 24/36/14 | open; only configuration 109.47 + 2 × 125.26 at every edge (Lemma 3) |
 
 The earlier note "row 10's hexagon satisfies Reinhardt type 2 under one convention" is withdrawn: in the Grünbaum–Shephard labelling (corner A
 between sides a = FA and b = AB, fixed by type 3: A = C = E = 120°, a = b, c = d, e = f) no labelling fits any type (RECHECK-LEDGER).
+
+## Row 50 fills space: independent check (30 Dec)
+
+`tile_search_tetoct.py ../results 3` found one tiling at index 60 (`results/tile_search_tetoct.log/.json`). `scripts/check_tiling_row50.py`
+(`results/check_tiling_row50.log/.json`, FINAL ok, compute host, seconds) checks it without importing any study script, in exact rationals.
+- U built from the definition quoted in section "Caps" ("S = hull(P + k₁, …, P + kₙ) = P ⊕ K, K the … regular tetrahedron (four caps) of side e"): P = the
+  truncated tetrahedron of `geom.py` (permutations of (3, 1, 1), even number of minus signs), K = caps.json row 50's tetrahedron (1,1,1), (1,−1,−1),
+  (−1,1,−1), (−1,−1,1); own exact hull; its corners equal caps.json row 50's corners.
+- **U is convex** (a hull by definition; every face plane has all corners on one side): 12 corners (permutations of (4, 2, 2) with an even number of
+  minus signs, e = 2√2), 18 edges, 8 faces: 4 equilateral triangles of side e and 4 hexagons with sides 2e, e, 2e, e, 2e, e; volume 160 = 60
+  tetrahedra of edge e (the tetrahedron of edge 4e with its four corners of edge e cut off).
+- The search's reference copy (its inequalities) is exactly −U/2 + (2, 2, 2) (honeycomb edge √2), so congruent to U. U is achiral: −U is a rotation of U
+  (a quarter turn about the x axis, (x, y, z) ↦ (x, z, −y), then the shift (−4, −4, 0), in the search's frame), so the three "−1" pieces are mirror images and also proper motions of U.
+- Period lattice: FCC basis (1,1,0), (1,0,1), (0,1,1), columns (10,0,0), (1,2,0), (1,1,3), i.e. periods (10,10,0), (3,1,2), (2,4,4), det −120, index 60.
+  Each of the 6 copies (signs +, −, +, −, +, − at (0,0,0), (3,2,1), (5,5,2), (5,6,1), (7,9,2), (10,11,3)) contains exactly 30 honeycomb cells of total volume
+  20 = vol(U) (so each copy is a union of cells); reduced mod the lattice, the 180 cells hit all 120 tetrahedron classes and 60 octahedron classes of
+  R³/L exactly once. **Verdict: exact periodic tiling of space by congruent copies of the convex solid U; confirmed.**
+- Controls, must fail and do: piece 2 shifted by (1, 1, 0) (166 classes hit, 14 missed, some twice); index 40 with the first four pieces and third column
+  (1, 1, 2) (81 classes hit, 39 missed).
+- Prior art for this space-filler not checked yet (it is a convex 8-faced solid; Goldberg's space-filling octahedra are the first place to look).
 
 ## Snub caps: Dehn invariant nonzero (exact, 29 Dec evening)
 
@@ -566,7 +585,7 @@ python caps_dehn.py ../results; python tiling.py ../results` (caps.py writes one
 Run: `cd scripts; python sd_find.py; python stretch.py ../results; python dehn_check.py ../results; python render.py ../results ../figures; python tables.py ../results`.
 29 Dec evening: `scripts/` angle_lemma.py, families.py, families_summary.py, queue_families.sh (queue job, not run here), tiling_leads.py,
 tile_search_tetoct.py, snub_dehn.py, chamfer.py, render_caps.py; `results/` angle_lemma.*, families/ (one json + log per solid, SUMMARY.*; SD.log is
-the partial first run, two families, until the queue job replaces it), tiling_leads.*, tile_search_tetoct.*, snub_dehn.*, chamfer.*; `figures/` and
+the partial first run, two families, until the queue job replaces it), tiling_leads.*, tile_search_tetoct.*, snub_dehn.*, chamfer.*; 30 Dec: `scripts/check_tiling_row50.py`, `results/check_tiling_row50.log/.json`; `figures/` and
 `summary/figures/` caps-platonic, caps-octahedral, caps-icosahedral, caps-leads; `summary/` UNFINISHED-archimedean-stretches-and-caps-2912-2259.pdf.
 Run (compute host, scripts/): `python angle_lemma.py ../results; python snub_dehn.py ../results; python chamfer.py ../results;
-python tiling_leads.py ../results; python tile_search_tetoct.py ../results 2; python render_caps.py ../results ../figures` (families: see its section).
+python tiling_leads.py ../results; python tile_search_tetoct.py ../results 3; python check_tiling_row50.py ../results; python render_caps.py ../results ../figures` (families: see its section).
