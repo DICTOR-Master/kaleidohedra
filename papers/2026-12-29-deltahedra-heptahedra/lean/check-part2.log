@@ -1,0 +1,5 @@
+control 's/(shellPieces F n).card = F \* (n + 1) ^ 2/(shellPieces F n).card = F * (n + 1) ^ 2 + 1/': rejected, as expected
+control 's/F \* ((n + 1) \* (n + 2) \* (2 \* n + 3)) := by$/F * ((n + 1) * (n + 2) * (2 * n + 4)) := by/': rejected, as expected
+control 's/2 \* (wall3 m).card = (m + 2) \* (3 \* m + 5)/2 * (wall3 m).card = (m + 2) * (3 * m + 6)/': rejected, as expected
+control 's/(ray1 m).card = m + 2 := by/(ray1 m).card = m + 3 := by/': rejected, as expected
+PART 2 FINAL ok

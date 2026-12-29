@@ -1,0 +1,6 @@
+'DehnTable.Frame.dehnSet_centralHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.Frame.heptahedron_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.Frame.dehnSet_heptahedron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.exists_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.dehnSet_dicto_heptahedron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DehnTable.uncut_tetra_control' depends on axioms: [propext, Classical.choice, Quot.sound]
