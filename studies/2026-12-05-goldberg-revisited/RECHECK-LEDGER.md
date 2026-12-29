@@ -805,3 +805,9 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Gap found: Rosa and Fortes, Acta Cryst. A 42 (1986) 282, 14-faced space-fillers with the truncated octahedron's topology, two per lattice point related by a rotation. This is possible prior art for row 75. It is not in the library or in any earlier source list, and its full text is not free. Resolution: row 75 stays "not found in the sources checked" until it is read; add it to the library as a link entry.
 - Near miss, resolved before any verdict: 14-VIII (region 3) has only 2 antiparallel face pairs at three generic members, but the exact count over every a gives 7 at a = 1/4. Checking the stored members alone would have missed it. At a = 1/4 the site set is centrally symmetric, so the cell is too, and row 75 is not.
 - My own faults, fixed before any verdict: two script errors on the first runs (import path; a sympy gcd call on Poly objects); exact_parts.py printed its own checks, including a "FINAL ok", into the log on import, now silenced; one empty local python3 heredoc call (computed nothing; the rule is no Python on this machine).
+
+## 30 Dec 2026: Part V default lake build fails on a carried module
+
+- Found by p5v2build1: the default targets (GoldbergRevisited glob, Challenge, Solution) include GoldbergRevisited/HexaClam.lean (carried from Part II, 9 Dec), which no longer compiles: `fillsSpace_half` is declared twice (once in the shared library), and HexaColumn, HexaCube and HexaTriPrism import it. Same at v1 cfb6983. Palomar gate gp5gate00013 built Solution/Challenge only, so its pass stands, but a plain `lake build` of the public repo fails.
+- Missed because every check (ours and the gate) built named targets, never the default.
+- Resolution: kit Part V on HOLD (06:00); remove or repair the module; check the default build of every kit entry; add the default build to the check chain from now on.
