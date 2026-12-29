@@ -1265,7 +1265,8 @@
    "truncated octahedron",
    "fedorov: truncated octahedron"
   ],
-  "drawing": null
+  "drawing": null,
+  "note": " Two readings (29 Dec): Part IV's Lean goldberg8XXVII is 1/6 of the truncated octahedron; Goldberg's hexagonal sixth (gen_p5_tri.py V27) has the same row 341-1(10) but is not congruent (volumes 1 and 16/3); the world draws the hexagonal sixth."
  },
  "8-XXVII-0": {
   "symbol": "8-XXVII-0",
@@ -3148,7 +3149,7 @@
   "fraction": "built from",
   "parent": "pentagon prism, symmetric type 2",
   "printed": null,
-  "lean": null,
+  "lean": "goldberg7IIs_fillsSpace (Part III, every k)",
   "siblings": [],
   "root_chain": [
    "pentagon prism, symmetric type 2",
@@ -4139,7 +4140,7 @@
    24,
    "(12)0-68"
   ],
-  "lean": null,
+  "lean": "goldberg12VI_fillsSpace (Part VII)",
   "siblings": [],
   "root_chain": [
    "double bee-cell",
@@ -4331,13 +4332,13 @@
   "fraction": "built from",
   "parent": "pentagon prism type 4",
   "printed": null,
-  "lean": "goldberg13I_dirichlet, cell13_fillsSpace (scratch branch, not yet in a Palomar entry)",
+  "lean": "goldberg13I_dirichlet, cell13_fillsSpace, c13_region1, c13_region1_hull (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "pentagon prism type 4",
    "fedorov: hexagonal prism"
   ],
-  "note": " Lean (29 Dec 2026): goldberg13I_dirichlet, cell13_fillsSpace: the entry's 13-I is the Dirichlet cell of Goldberg's 4_2 group at a = 1/6, h^2 = 1/20; every member of the family fills space; rows by region computed (D < t), proof for all members open.",
+  "note": " Lean (29 Dec 2026): goldberg13I_dirichlet, cell13_fillsSpace: the entry's 13-I is the Dirichlet cell of Goldberg's 4_2 group at a = 1/6, h^2 = 1/20; every member of the family fills space; region D < t, t = |1/2 - 2a|, D = h^2. Lean (29 Dec 2026): c13_region1: for every 0 < a < 1/2, h > 0 with D < t the cell has 21 corners, 13 faces, 32 edges, faces 6:1 5:10 4:2, corners 4:1 3:20; c13_region1_hull: hull of the symbolic corners (a < 1/4); controls fail on the wrong side of D = t; scratch branch, not yet in a Palomar entry.",
   "drawing": null
  },
  "13-I-0": {
@@ -4347,13 +4348,13 @@
   "fraction": "built from",
   "parent": "pentagon prism type 4",
   "printed": null,
-  "lean": "goldberg13I0_dirichlet (scratch branch, not yet in a Palomar entry)",
+  "lean": "goldberg13I0_dirichlet, c13_region2, c13_region2_hull (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "pentagon prism type 4",
    "fedorov: hexagonal prism"
   ],
-  "note": " Lean (29 Dec 2026): goldberg13I0_dirichlet: Dirichlet cell at a = 1/8, h^2 = 1/4 (region D = t).",
+  "note": " Lean (29 Dec 2026): goldberg13I0_dirichlet: Dirichlet cell at a = 1/8, h^2 = 1/4 (region D = t). Lean (29 Dec 2026): c13_region2: for every 0 < a < 1/2, h > 0 with h^2 = |1/2 - 2a| the cell has 19 corners, 13 faces, 30 edges, faces 5:8 4:5, corners 4:3 3:16; scratch branch, not yet in a Palomar entry.",
   "drawing": null
  },
  "14-VIII": {
@@ -4363,13 +4364,13 @@
   "fraction": "built from",
   "parent": "pentagon prism type 4",
   "printed": null,
-  "lean": null,
+  "lean": "c13_region3, c13_region3_hull, r3_rhombs, r3_kites, r3_equal_incline (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "pentagon prism type 4",
    "fedorov: hexagonal prism"
   ],
-  "note": " Candidate (29 Dec): the 14-faced region t < D < 1/4 + t^2 of the 13-I Dirichlet family has 14-VIII's row (M14a, Gaps36Cell14a.lean); not yet compared with his drawing or the earlier rebuild.",
+  "note": " Lean (29 Dec 2026): c13_region3: the region t < D < 1/4 + t^2 of the 13-I Dirichlet family (every 0 < a < 1/2) has 24 corners, 14 faces, 36 edges, 8060-(24), the row of 14-VIII; r3_rhombs, r3_kites, r3_equal_incline (a <= 1/4): four vertical rhombs, two horizontal kites, eight equally inclined hexagons, as in his text (p. 495); scratch branch, not yet in a Palomar entry. NOT established: congruence or affine equivalence with his drawing (two-parameter family; drawing fit B79 not made); the cell outline is an octagon, not the projected type-4 pentagon. The earlier two-layer rebuild (Part V attempt13) has the same row but vertical kites and unequal inclinations: it does not match his text.",
   "drawing": null
  },
  "13-III": {
