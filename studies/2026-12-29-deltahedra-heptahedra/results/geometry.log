@@ -1,0 +1,199 @@
+
+=== tetrahedron  (field degree 2: r2) ===
+ok   tetrahedron: coordinate field is a field
+ok   tetrahedron: convex, every vertex on the hull, Euler V - E + F = 2 (4, 6, 4)
+ok   tetrahedron: all faces triangles, all edges of one length (deltahedron)
+ok   tetrahedron: symmetry group of order 24 (12 rotations) fixes exactly one point, the centre O = centroid of the vertices
+ok   tetrahedron: O strictly inside (on the inner side of every face plane)
+   corners (exact coordinates), whole shells 0..8: [17, 66, 150, 270, 426, 618, 846, 1110, 1410]; filled build depth 0..8: [17, 67, 167, 333, 581, 927, 1387, 1977, 2713]
+   faces 4 in 1 orbits [4]; piece shapes 1: 4 faces, dist^2/edge^2 ['0.375', '0.375', '0.375'], mirror plane
+   dihedral classes: 6 x 70.5287793655 deg (cos = 1/3)
+   S = 423.172676193 deg; exp(2iS) root of unity: NO (tested powers 1..12); minimal polynomial of 2cos(2S): 531441*x + 629918
+ok   tetrahedron: Dehn invariant NOT zero (exp(2iS) is not a root of unity)
+ok   tetrahedron: 2cos(2S) is not an algebraic integer (leading coefficient 531441): second proof
+   S = 6 * arccos(1/3) modulo rational multiples of pi
+ok   tetrahedron: piece (4 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   tetrahedron: piece (4 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)
+ok   tetrahedron: control, corners cut at a quarter: coefficients all 0 (-1/3, -1/3, 1/2, -1/3, 1/2, 1/2)  [control: fails as it must]
+ok   tetrahedron: control, uncut tetrahedron: coefficients all 0 (-1, -1, 1, -1, 1, 1)  [control: fails as it must]
+   distinct distances from O, whole shells 0..24: [3, 6, 14, 16, 29, 29, 47, 48, 77, 69, 102, 95, 131, 125, 184, 158, 212, 196, 254, 232, 333, 274, 360, 321, 415]
+
+=== triangular bipyramid (J12)  (field degree 2: r2) ===
+ok   triangular bipyramid (J12): coordinate field is a field
+ok   triangular bipyramid (J12): convex, every vertex on the hull, Euler V - E + F = 2 (5, 9, 6)
+ok   triangular bipyramid (J12): all faces triangles, all edges of one length (deltahedron)
+ok   triangular bipyramid (J12): symmetry group of order 12 (6 rotations) fixes exactly one point, the centre O = centroid of the vertices
+ok   triangular bipyramid (J12): O strictly inside (on the inner side of every face plane)
+   corners (exact coordinates), whole shells 0..8: [24, 97, 223, 403, 637, 925, 1267, 1663, 2113]; filled build depth 0..8: [24, 98, 247, 495, 866, 1384, 2073, 2957, 4060]
+   faces 6 in 1 orbits [6]; piece shapes 1: 6 faces, dist^2/edge^2 ['0.333333333333333', '0.333333333333333', '0.666666666666667'], mirror plane
+   dihedral classes: 6 x 70.5287793655 deg (cos = 1/3); 3 x 141.057558731 deg (cos = -7/9)
+   S = 846.345352386 deg; exp(2iS) root of unity: NO (tested powers 1..12); minimal polynomial of 2cos(2S): 282429536481*x + 168062386238
+ok   triangular bipyramid (J12): Dehn invariant NOT zero (exp(2iS) is not a root of unity)
+ok   triangular bipyramid (J12): 2cos(2S) is not an algebraic integer (leading coefficient 282429536481): second proof
+   S = 12 * arccos(1/3) modulo rational multiples of pi
+ok   triangular bipyramid (J12): piece (6 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   triangular bipyramid (J12): piece (6 faces): Dehn invariant 0, every edge-class coefficient 0 (4 classes)
+ok   triangular bipyramid (J12): control, corners cut at a quarter: coefficients all 0 (1/2, -1/3, 1/2, 1/2)  [control: fails as it must]
+ok   triangular bipyramid (J12): control, uncut tetrahedron: coefficients all 0 (1, -1, 1, 1)  [control: fails as it must]
+   distinct distances from O, whole shells 0..24: [6, 15, 27, 37, 57, 84, 100, 131, 166, 182, 229, 282, 284, 333, 423, 437, 496, 589, 591, 663, 803, 734, 820, 1022, 989]
+
+=== octahedron  (field degree 2: r2) ===
+ok   octahedron: coordinate field is a field
+ok   octahedron: convex, every vertex on the hull, Euler V - E + F = 2 (6, 12, 8)
+ok   octahedron: all faces triangles, all edges of one length (deltahedron)
+ok   octahedron: symmetry group of order 48 (24 rotations) fixes exactly one point, the centre O = centroid of the vertices
+ok   octahedron: O strictly inside (on the inner side of every face plane)
+   corners (exact coordinates), whole shells 0..8: [31, 128, 296, 536, 848, 1232, 1688, 2216, 2816]; filled build depth 0..8: [31, 129, 327, 657, 1151, 1841, 2759, 3937, 5407]
+   faces 8 in 1 orbits [8]; piece shapes 1: 8 faces, dist^2/edge^2 ['0.5', '0.5', '0.5'], mirror plane
+   dihedral classes: 12 x 109.471220634 deg (cos = -1/3)
+   S = 1313.65464761 deg; exp(2iS) root of unity: NO (tested powers 1..12); minimal polynomial of 2cos(2S): 282429536481*x + 168062386238
+ok   octahedron: Dehn invariant NOT zero (exp(2iS) is not a root of unity)
+ok   octahedron: 2cos(2S) is not an algebraic integer (leading coefficient 282429536481): second proof
+   S = -12 * arccos(1/3) modulo rational multiples of pi
+ok   octahedron: piece (8 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   octahedron: piece (8 faces): Dehn invariant 0, every edge-class coefficient 0 (3 classes)
+ok   octahedron: control, corners cut at a quarter: coefficients all 0 (1/2, 1/2, 1/2)  [control: fails as it must]
+ok   octahedron: control, uncut tetrahedron: coefficients all 0 (1, 1, 1)  [control: fails as it must]
+   distinct distances from O, whole shells 0..24: [3, 8, 13, 18, 25, 33, 42, 51, 64, 70, 87, 101, 115, 130, 141, 159, 183, 202, 218, 233, 271, 275, 307, 333, 343]
+
+=== pentagonal bipyramid (J13)  (field degree 4: r5, u) ===
+ok   pentagonal bipyramid (J13): coordinate field is a field
+ok   pentagonal bipyramid (J13): convex, every vertex on the hull, Euler V - E + F = 2 (7, 15, 10)
+ok   pentagonal bipyramid (J13): all faces triangles, all edges of one length (deltahedron)
+ok   pentagonal bipyramid (J13): symmetry group of order 20 (10 rotations) fixes exactly one point, the centre O = centroid of the vertices
+ok   pentagonal bipyramid (J13): O strictly inside (on the inner side of every face plane)
+   corners (exact coordinates), whole shells 0..8: [38, 159, 369, 669, 1059, 1539, 2109, 2769, 3519]; filled build depth 0..8: [38, 160, 407, 819, 1436, 2298, 3445, 4917, 6754]
+   faces 10 in 1 orbits [10]; piece shapes 1: 10 faces, dist^2/edge^2 ['0.276393202250021', '0.723606797749979', '0.723606797749979'], mirror plane
+   dihedral classes: 5 x 74.7547362813 deg (cos = -1/3 + 4/15*r5); 10 x 138.189685104 deg (cos = -1/3*r5)
+   S = 1755.67053245 deg; exp(2iS) root of unity: NO (tested powers 1..30); minimal polynomial of 2cos(2S): 413976155031408237444281574228515625*x**2 + 124964920875494600735478626367337500*x - 6756329606976171702110587051132124
+ok   pentagonal bipyramid (J13): Dehn invariant NOT zero (exp(2iS) is not a root of unity)
+ok   pentagonal bipyramid (J13): 2cos(2S) is not an algebraic integer (leading coefficient 413976155031408237444281574228515625): second proof
+ok   pentagonal bipyramid (J13): piece (10 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   pentagonal bipyramid (J13): piece (10 faces): Dehn invariant 0, every edge-class coefficient 0 (4 classes)
+ok   pentagonal bipyramid (J13): control, corners cut at a quarter: coefficients all 0 (1/3, 1/2, 1/2, 1/2)  [control: fails as it must]
+ok   pentagonal bipyramid (J13): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1)  [control: fails as it must]
+   distinct distances from O, whole shells 0..24: [6, 18, 34, 55, 80, 110, 144, 183, 226, 274, 326, 383, 444, 510, 579, 655, 734, 818, 906, 999, 1095, 1198, 1304, 1415, 1529]
+
+=== snub disphenoid (J84)  (field degree 6: q, r) ===
+ok   snub disphenoid (J84): coordinate field is a field
+ok   snub disphenoid (J84): convex, every vertex on the hull, Euler V - E + F = 2 (8, 18, 12)
+ok   snub disphenoid (J84): all faces triangles, all edges of one length (deltahedron)
+ok   snub disphenoid (J84): symmetry group of order 8 (4 rotations) fixes exactly one point, the centre O = centroid of the vertices
+ok   snub disphenoid (J84): O strictly inside (on the inner side of every face plane)
+   corners (exact coordinates), whole shells 0..8: [45, 190, 442, 802, 1270, 1846, 2530, 3322, 4222]; filled build depth 0..8: [45, 191, 487, 981, 1721, 2755, 4131, 5897, 8101]
+   faces 12 in 2 orbits [8, 4]; piece shapes 2: 8 faces, dist^2/edge^2 ['0.457744442643956', '0.457744442643956', '0.864547693968121'], mirror plane; 4 faces, dist^2/edge^2 ['0.457744442643956', '0.864547693968121', '0.864547693968121'], mirror plane
+   dihedral classes: 6 x 96.198328941 deg (cos = -1/3 + 4/3*q); 8 x 121.743157297 deg (cos = -3*q - 2/3*q^2); 4 x 166.440552298 deg (cos = -1/3 - 11/3*q - 2/3*q^2)
+   S = 2216.89744121 deg; exp(2iS) root of unity: NO (tested powers 1..42); minimal polynomial of 2cos(2S): 3381391913522726342930221472392241170198527451848561*x**3 - 9343915795418759355562395870358793330392114522009180710*x**2 + 57526538881377615985697802625951349317159339419205496652*x + 52505619491554965351416101628006092337728179874103922296
+ok   snub disphenoid (J84): Dehn invariant NOT zero (exp(2iS) is not a root of unity)
+ok   snub disphenoid (J84): 2cos(2S) is not an algebraic integer (leading coefficient 3381391913522726342930221472392241170198527451848561): second proof
+ok   snub disphenoid (J84): piece (8 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   snub disphenoid (J84): piece (8 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)
+ok   snub disphenoid (J84): control, corners cut at a quarter: coefficients all 0 (-1/3, 1/3, 1/2, 1/3, 1/2, 1/2)  [control: fails as it must]
+ok   snub disphenoid (J84): control, uncut tetrahedron: coefficients all 0 (-1, 1, 1, 1, 1, 1)  [control: fails as it must]
+ok   snub disphenoid (J84): piece (4 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   snub disphenoid (J84): piece (4 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)
+ok   snub disphenoid (J84): control, corners cut at a quarter: coefficients all 0 (1/3, 1/3, 1/2, 1/3, 1/2, 1/2)  [control: fails as it must]
+ok   snub disphenoid (J84): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, 1, 1)  [control: fails as it must]
+   distinct distances from O, whole shells 0..24: [7, 25, 50, 84, 127, 184, 240, 311, 393, 479, 574, 684, 789, 922, 1058, 1195, 1331, 1509, 1670, 1852, 2047, 2228, 2426, 2655, 2857]
+
+=== triaugmented triangular prism (J51)  (field degree 4: r2, r3) ===
+ok   triaugmented triangular prism (J51): coordinate field is a field
+ok   triaugmented triangular prism (J51): convex, every vertex on the hull, Euler V - E + F = 2 (9, 21, 14)
+ok   triaugmented triangular prism (J51): all faces triangles, all edges of one length (deltahedron)
+ok   triaugmented triangular prism (J51): symmetry group of order 12 (6 rotations) fixes exactly one point, the centre O = centroid of the vertices
+ok   triaugmented triangular prism (J51): O strictly inside (on the inner side of every face plane)
+   corners (exact coordinates), whole shells 0..8: [52, 221, 515, 935, 1481, 2153, 2951, 3875, 4925]; filled build depth 0..8: [52, 222, 567, 1143, 2006, 3212, 4817, 6877, 9448]
+   faces 14 in 3 orbits [2, 6, 6]; piece shapes 2: 2 faces, dist^2/edge^2 ['0.583333333333333', '0.583333333333333', '0.583333333333333'], mirror plane; 12 faces, dist^2/edge^2 ['0.583333333333333', '0.583333333333333', '0.991581623797196'], mirror plane
+   dihedral classes: 12 x 109.471220634 deg (cos = -1/3); 6 x 144.735610317 deg (cos = -1/3*r2*r3); 3 x 169.471220634 deg (cos = -1/6 - 1/3*r2*r3)
+   S = 2690.48197141 deg; exp(2iS) root of unity: NO (tested powers 1..30); minimal polynomial of 2cos(2S): 150094635296999121*x - 283772970975307042
+ok   triaugmented triangular prism (J51): Dehn invariant NOT zero (exp(2iS) is not a root of unity)
+ok   triaugmented triangular prism (J51): 2cos(2S) is not an algebraic integer (leading coefficient 150094635296999121): second proof
+   S = -18 * arccos(1/3) modulo rational multiples of pi
+ok   triaugmented triangular prism (J51): piece (2 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   triaugmented triangular prism (J51): piece (2 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)
+ok   triaugmented triangular prism (J51): control, corners cut at a quarter: coefficients all 0 (1/3, 1/3, 1/2, 1/3, 1/2, 1/2)  [control: fails as it must]
+ok   triaugmented triangular prism (J51): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, 1, 1)  [control: fails as it must]
+ok   triaugmented triangular prism (J51): piece (12 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   triaugmented triangular prism (J51): piece (12 faces): Dehn invariant 0, every edge-class coefficient 0 (5 classes)
+ok   triaugmented triangular prism (J51): control, corners cut at a quarter: coefficients all 0 (1/3, 1/2, 1/3, 1/2, 1/2)  [control: fails as it must]
+ok   triaugmented triangular prism (J51): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, 1)  [control: fails as it must]
+   distinct distances from O, whole shells 0..24: [6, 20, 39, 63, 94, 127, 170, 219, 264, 329, 395, 448, 536, 619, 679, 796, 895, 970, 1103, 1222, 1302, 1460, 1595, 1676, 1870]
+
+=== gyroelongated square bipyramid (J17)  (field degree 4: g) ===
+ok   gyroelongated square bipyramid (J17): coordinate field is a field
+ok   gyroelongated square bipyramid (J17): convex, every vertex on the hull, Euler V - E + F = 2 (10, 24, 16)
+ok   gyroelongated square bipyramid (J17): all faces triangles, all edges of one length (deltahedron)
+ok   gyroelongated square bipyramid (J17): symmetry group of order 16 (8 rotations) fixes exactly one point, the centre O = centroid of the vertices
+ok   gyroelongated square bipyramid (J17): O strictly inside (on the inner side of every face plane)
+   corners (exact coordinates), whole shells 0..8: [59, 252, 588, 1068, 1692, 2460, 3372, 4428, 5628]; filled build depth 0..8: [59, 253, 647, 1305, 2291, 3669, 5503, 7857, 10795]
+   faces 16 in 2 orbits [8, 8]; piece shapes 2: 8 faces, dist^2/edge^2 ['0.676776695296637', '0.676776695296637', '0.676776695296637'], mirror plane; 8 faces, dist^2/edge^2 ['0.676776695296637', '0.676776695296637', '1.271380252798'], mirror plane
+   dihedral classes: 8 x 109.471220634 deg (cos = -1/3); 8 x 127.551602906 deg (cos = 1/3 - 2/3*g^2); 8 x 158.571770797 deg (cos = 1/3 - 2/3*g - 1/3*g^2)
+   S = 3164.7567547 deg; exp(2iS) root of unity: NO (tested powers 1..30); minimal polynomial of 2cos(2S): 6362685441135942358474828762538534230890216321*x**4 + 30982676812520628890242963057526853875747892216*x**3 + 417774130947979451860328386904996492346100704280*x**2 - 225690847065142092411641530417043679169632604192*x - 1553394442130477567498322625663613308830752212976
+ok   gyroelongated square bipyramid (J17): Dehn invariant NOT zero (exp(2iS) is not a root of unity)
+ok   gyroelongated square bipyramid (J17): 2cos(2S) is not an algebraic integer (leading coefficient 6362685441135942358474828762538534230890216321): second proof
+   S = no whole multiple with |k| <= 30 of * arccos(1/3) modulo rational multiples of pi
+ok   gyroelongated square bipyramid (J17): piece (8 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   gyroelongated square bipyramid (J17): piece (8 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)
+ok   gyroelongated square bipyramid (J17): control, corners cut at a quarter: coefficients all 0 (1/3, 1/3, 1/2, 1/3, 1/2, 1/2)  [control: fails as it must]
+ok   gyroelongated square bipyramid (J17): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, 1, 1)  [control: fails as it must]
+ok   gyroelongated square bipyramid (J17): piece (8 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   gyroelongated square bipyramid (J17): piece (8 faces): Dehn invariant 0, every edge-class coefficient 0 (5 classes)
+ok   gyroelongated square bipyramid (J17): control, corners cut at a quarter: coefficients all 0 (1/3, 1/2, 1/3, 1/2, -1/2)  [control: fails as it must]
+ok   gyroelongated square bipyramid (J17): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, -1)  [control: fails as it must]
+   distinct distances from O, whole shells 0..24: [6, 20, 39, 63, 94, 132, 170, 219, 276, 329, 395, 473, 536, 619, 719, 796, 895, 1018, 1103, 1222, 1366, 1460, 1595, 1766, 1870]
+
+=== icosahedron  (field degree 2: r5) ===
+ok   icosahedron: coordinate field is a field
+ok   icosahedron: convex, every vertex on the hull, Euler V - E + F = 2 (12, 30, 20)
+ok   icosahedron: all faces triangles, all edges of one length (deltahedron)
+ok   icosahedron: symmetry group of order 120 (60 rotations) fixes exactly one point, the centre O = centroid of the vertices
+ok   icosahedron: O strictly inside (on the inner side of every face plane)
+   corners (exact coordinates), whole shells 0..8: [73, 314, 734, 1334, 2114, 3074, 4214, 5534, 7034]; filled build depth 0..8: [73, 315, 807, 1629, 2861, 4583, 6875, 9817, 13489]
+   faces 20 in 1 orbits [20]; piece shapes 1: 20 faces, dist^2/edge^2 ['0.904508497187474', '0.904508497187474', '0.904508497187474'], mirror plane
+   dihedral classes: 30 x 138.189685104 deg (cos = -1/3*r5)
+   S = 4145.69055312 deg; exp(2iS) root of unity: NO (tested powers 1..12); minimal polynomial of 2cos(2S): 42391158275216203514294433201*x - 83115182548909857530437114402
+ok   icosahedron: Dehn invariant NOT zero (exp(2iS) is not a root of unity)
+ok   icosahedron: 2cos(2S) is not an algebraic integer (leading coefficient 42391158275216203514294433201): second proof
+ok   icosahedron: piece (20 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges
+ok   icosahedron: piece (20 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)
+ok   icosahedron: control, corners cut at a quarter: coefficients all 0 (1/3, 1/3, 1/2, 1/3, 1/2, 1/2)  [control: fails as it must]
+ok   icosahedron: control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, 1, 1)  [control: fails as it must]
+   distinct distances from O, whole shells 0..24: [3, 8, 14, 20, 29, 40, 47, 60, 77, 85, 102, 126, 131, 151, 184, 189, 212, 254, 254, 283, 333, 328, 360, 423, 415]
+
+=== expected structure ===
+ok   tetrahedron: V, E, F, symmetry order = 4, 6, 4, 24 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)
+ok   tetrahedron: 1 piece shape(s), every piece with a mirror plane
+ok   triangular bipyramid (J12): V, E, F, symmetry order = 5, 9, 6, 12 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)
+ok   triangular bipyramid (J12): 1 piece shape(s), every piece with a mirror plane
+ok   octahedron: V, E, F, symmetry order = 6, 12, 8, 48 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)
+ok   octahedron: 1 piece shape(s), every piece with a mirror plane
+ok   pentagonal bipyramid (J13): V, E, F, symmetry order = 7, 15, 10, 20 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)
+ok   pentagonal bipyramid (J13): 1 piece shape(s), every piece with a mirror plane
+ok   snub disphenoid (J84): V, E, F, symmetry order = 8, 18, 12, 8 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)
+ok   snub disphenoid (J84): 2 piece shape(s), every piece with a mirror plane
+ok   triaugmented triangular prism (J51): V, E, F, symmetry order = 9, 21, 14, 12 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)
+ok   triaugmented triangular prism (J51): 2 piece shape(s), every piece with a mirror plane
+ok   gyroelongated square bipyramid (J17): V, E, F, symmetry order = 10, 24, 16, 16 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)
+ok   gyroelongated square bipyramid (J17): 2 piece shape(s), every piece with a mirror plane
+ok   icosahedron: V, E, F, symmetry order = 12, 30, 20, 120 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)
+ok   icosahedron: 1 piece shape(s), every piece with a mirror plane
+ok   tetrahedron: one tile (all cones congruent)
+ok   octahedron: one tile (all cones congruent)
+ok   icosahedron: one tile (all cones congruent)
+ok   triangular bipyramid (J12): one tile (all cones congruent)
+ok   pentagonal bipyramid (J13): one tile (all cones congruent)
+ok   snub disphenoid (J84): one cone shape is possible for some centre (must fail: two shapes needed from ANY centre)  [control: fails as it must]
+ok   triaugmented triangular prism (J51): one cone shape is possible for some centre (must fail: two shapes needed from ANY centre)  [control: fails as it must]
+ok   gyroelongated square bipyramid (J17): one cone shape is possible for some centre (must fail: two shapes needed from ANY centre)  [control: fails as it must]
+ok   control #126: tetrahedron dihedral arccos(1/3), octahedron arccos(-1/3), icosahedron arccos(-sqrt5/3)
+ok   control: S(tetrahedron) = 6 alpha, S(octahedron) = -12 alpha, S(triangular bipyramid) = 12 alpha (two tetrahedra), S(J51) = -18 alpha (prism + three half octahedra), alpha = arccos(1/3), modulo pi Q
+ok   control: cube (control) has Dehn invariant 0 (exp(2iS) a root of unity, order 1)
+ok   control: triangular prism (control) has Dehn invariant 0 (exp(2iS) a root of unity, order 1)
+ok   control: octahedron + 2 tetrahedra (the tetrahedral-octahedral honeycomb) has Dehn invariant 0
+ok   control: octahedron + 1 tetrahedron has Dehn invariant 0  [control: fails as it must]
+ok   control (24 Dec study): tetrahedron distinct distances per whole shell begin [3, 6, 14, 16, 29, 29]
+ok   control (24 Dec study): octahedron distinct distances per whole shell begin [3, 8, 13, 18, 25, 33]
+ok   control (24 Dec study): icosahedron distinct distances per whole shell begin [3, 8, 14, 20, 29, 40]
+
+133 checks, 0 not as expected; 9.6 s
+FINAL ok

@@ -1,0 +1,84 @@
+control: squares A000290 | from n=0 | 1,4,9,16,25,36,49,64 -> A000290 The squares: a(n) = n^2.; A003132 Sum of squares of digits of n.; A057147 a(n) = n times sum of digits of n.; A052041 Squares lacking the digit zero in their decimal expansion.
+control: squares A000290 | n=1..7 | 4,9,16,25,36,49,64 -> A000290 The squares: a(n) = n^2.; A003132 Sum of squares of digits of n.; A057147 a(n) = n times sum of digits of n.; A052041 Squares lacking the digit zero in their decimal expansion.
+tetrahedron | pieces per whole shell | from n=0 | 4,16,36,64,100,144,196,256 -> A016742 Even squares: a(n) = (2*n)^2.; A055808 a(n) and floor(a(n)/4) are both squares; i.e., squares that remain squ; A221285 Square values taken by totient function phi(m) = A000010(m).; A352598 a(n) is the product of the squares of the nonzero digits of n.
+tetrahedron | pieces per whole shell | n=1..7 | 16,36,64,100,144,196,256 -> A016742 Even squares: a(n) = (2*n)^2.; A055808 a(n) and floor(a(n)/4) are both squares; i.e., squares that remain squ; A221285 Square values taken by totient function phi(m) = A000010(m).; A144916 Integers k for which |A144912| attains a new maximal odd value.
+tetrahedron | pieces, filled build | from n=0 | 4,20,56,120,220,364,560,816 -> A002492 Sum of the first n even squares: a(n) = 2*n*(n+1)*(2*n+1)/3.; A035007 Duplicate of A002492.; A047810 Duplicate of A002492.
+tetrahedron | pieces, filled build | n=1..7 | 20,56,120,220,364,560,816 -> A002492 Sum of the first n even squares: a(n) = 2*n*(n+1)*(2*n+1)/3.; A035007 Duplicate of A002492.; A047810 Duplicate of A002492.
+tetrahedron | corners per whole shell | from n=0 | 17,66,150,270,426,618,846,1110 -> no hits
+tetrahedron | corners per whole shell | n=1..7 | 66,150,270,426,618,846,1110 -> no hits
+tetrahedron | corners, filled build | from n=0 | 17,67,167,333,581,927,1387,1977 -> no hits
+tetrahedron | corners, filled build | n=1..7 | 67,167,333,581,927,1387,1977 -> no hits
+tetrahedron | distinct distances per whole shell | from n=0 | 3,6,14,16,29,29,47,48 -> no hits
+tetrahedron | distinct distances per whole shell | n=1..7 | 6,14,16,29,29,47,48 -> no hits
+triangular bipyramid (J12) | pieces per whole shell | from n=0 | 6,24,54,96,150,216,294,384 -> A033581 a(n) = 6*n^2.
+triangular bipyramid (J12) | pieces per whole shell | n=1..7 | 24,54,96,150,216,294,384 -> A033581 a(n) = 6*n^2.
+triangular bipyramid (J12) | pieces, filled build | from n=0 | 6,30,84,180,330,546,840,1224 -> A055112 a(n) = n*(n+1)*(2*n+1).; A337995 T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= 
+triangular bipyramid (J12) | pieces, filled build | n=1..7 | 30,84,180,330,546,840,1224 -> A055112 a(n) = n*(n+1)*(2*n+1).; A337995 T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= 
+triangular bipyramid (J12) | corners per whole shell | from n=0 | 24,97,223,403,637,925,1267,1663 -> no hits
+triangular bipyramid (J12) | corners per whole shell | n=1..7 | 97,223,403,637,925,1267,1663 -> no hits
+triangular bipyramid (J12) | corners, filled build | from n=0 | 24,98,247,495,866,1384,2073,2957 -> no hits
+triangular bipyramid (J12) | corners, filled build | n=1..7 | 98,247,495,866,1384,2073,2957 -> no hits
+triangular bipyramid (J12) | distinct distances per whole shell | from n=0 | 6,15,27,37,57,84,100,131 -> no hits
+triangular bipyramid (J12) | distinct distances per whole shell | n=1..7 | 15,27,37,57,84,100,131 -> no hits
+octahedron | pieces per whole shell | from n=0 | 8,32,72,128,200,288,392,512 -> A139098 a(n) = 8*n^2.
+octahedron | pieces per whole shell | n=1..7 | 32,72,128,200,288,392,512 -> A139098 a(n) = 8*n^2.
+octahedron | pieces, filled build | from n=0 | 8,40,112,240,440,728,1120,1632 -> no hits
+octahedron | pieces, filled build | n=1..7 | 40,112,240,440,728,1120,1632 -> no hits
+octahedron | corners per whole shell | from n=0 | 31,128,296,536,848,1232,1688,2216 -> no hits
+octahedron | corners per whole shell | n=1..7 | 128,296,536,848,1232,1688,2216 -> no hits
+octahedron | corners, filled build | from n=0 | 31,129,327,657,1151,1841,2759,3937 -> no hits
+octahedron | corners, filled build | n=1..7 | 129,327,657,1151,1841,2759,3937 -> no hits
+octahedron | distinct distances per whole shell | from n=0 | 3,8,13,18,25,33,42,51 -> no hits
+octahedron | distinct distances per whole shell | n=1..7 | 8,13,18,25,33,42,51 -> no hits
+pentagonal bipyramid (J13) | pieces per whole shell | from n=0 | 10,40,90,160,250,360,490,640 -> A033583 a(n) = 10*n^2.; A060317 a(n) = n * next number greater than n with same first digit as n.
+pentagonal bipyramid (J13) | pieces per whole shell | n=1..7 | 40,90,160,250,360,490,640 -> A033583 a(n) = 10*n^2.; A060317 a(n) = n * next number greater than n with same first digit as n.
+pentagonal bipyramid (J13) | pieces, filled build | from n=0 | 10,50,140,300,550,910,1400,2040 -> no hits
+pentagonal bipyramid (J13) | pieces, filled build | n=1..7 | 50,140,300,550,910,1400,2040 -> no hits
+pentagonal bipyramid (J13) | corners per whole shell | from n=0 | 38,159,369,669,1059,1539,2109,2769 -> no hits
+pentagonal bipyramid (J13) | corners per whole shell | n=1..7 | 159,369,669,1059,1539,2109,2769 -> no hits
+pentagonal bipyramid (J13) | corners, filled build | from n=0 | 38,160,407,819,1436,2298,3445,4917 -> no hits
+pentagonal bipyramid (J13) | corners, filled build | n=1..7 | 160,407,819,1436,2298,3445,4917 -> no hits
+pentagonal bipyramid (J13) | distinct distances per whole shell | from n=0 | 6,18,34,55,80,110,144,183 -> no hits
+pentagonal bipyramid (J13) | distinct distances per whole shell | n=1..7 | 18,34,55,80,110,144,183 -> no hits
+snub disphenoid (J84) | pieces per whole shell | from n=0 | 12,48,108,192,300,432,588,768 -> A135453 a(n) = 12*n^2.; A256695 Integer areas A of integer-sided triangles (a, b, c) such that the are
+snub disphenoid (J84) | pieces per whole shell | n=1..7 | 48,108,192,300,432,588,768 -> A135453 a(n) = 12*n^2.; A256695 Integer areas A of integer-sided triangles (a, b, c) such that the are
+snub disphenoid (J84) | pieces, filled build | from n=0 | 12,60,168,360,660,1092,1680,2448 -> A300758 a(n) = 2n*(n+1)*(2n+1).; A337995 T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= 
+snub disphenoid (J84) | pieces, filled build | n=1..7 | 60,168,360,660,1092,1680,2448 -> A300758 a(n) = 2n*(n+1)*(2n+1).; A337995 T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= 
+snub disphenoid (J84) | corners per whole shell | from n=0 | 45,190,442,802,1270,1846,2530,3322 -> no hits
+snub disphenoid (J84) | corners per whole shell | n=1..7 | 190,442,802,1270,1846,2530,3322 -> no hits
+snub disphenoid (J84) | corners, filled build | from n=0 | 45,191,487,981,1721,2755,4131,5897 -> no hits
+snub disphenoid (J84) | corners, filled build | n=1..7 | 191,487,981,1721,2755,4131,5897 -> no hits
+snub disphenoid (J84) | distinct distances per whole shell | from n=0 | 7,25,50,84,127,184,240,311 -> no hits
+snub disphenoid (J84) | distinct distances per whole shell | n=1..7 | 25,50,84,127,184,240,311 -> no hits
+triaugmented triangular prism (J51) | pieces per whole shell | from n=0 | 14,56,126,224,350,504,686,896 -> A144555 a(n) = 14*n^2.
+triaugmented triangular prism (J51) | pieces per whole shell | n=1..7 | 56,126,224,350,504,686,896 -> A144555 a(n) = 14*n^2.
+triaugmented triangular prism (J51) | pieces, filled build | from n=0 | 14,70,196,420,770,1274,1960,2856 -> no hits
+triaugmented triangular prism (J51) | pieces, filled build | n=1..7 | 70,196,420,770,1274,1960,2856 -> no hits
+triaugmented triangular prism (J51) | corners per whole shell | from n=0 | 52,221,515,935,1481,2153,2951,3875 -> no hits
+triaugmented triangular prism (J51) | corners per whole shell | n=1..7 | 221,515,935,1481,2153,2951,3875 -> no hits
+triaugmented triangular prism (J51) | corners, filled build | from n=0 | 52,222,567,1143,2006,3212,4817,6877 -> no hits
+triaugmented triangular prism (J51) | corners, filled build | n=1..7 | 222,567,1143,2006,3212,4817,6877 -> no hits
+triaugmented triangular prism (J51) | distinct distances per whole shell | from n=0 | 6,20,39,63,94,127,170,219 -> no hits
+triaugmented triangular prism (J51) | distinct distances per whole shell | n=1..7 | 20,39,63,94,127,170,219 -> no hits
+gyroelongated square bipyramid (J17) | pieces per whole shell | from n=0 | 16,64,144,256,400,576,784,1024 -> A016802 a(n) = (4*n)^2.; A352598 a(n) is the product of the squares of the nonzero digits of n.
+gyroelongated square bipyramid (J17) | pieces per whole shell | n=1..7 | 64,144,256,400,576,784,1024 -> A016802 a(n) = (4*n)^2.; A352598 a(n) is the product of the squares of the nonzero digits of n.
+gyroelongated square bipyramid (J17) | pieces, filled build | from n=0 | 16,80,224,480,880,1456,2240,3264 -> no hits
+gyroelongated square bipyramid (J17) | pieces, filled build | n=1..7 | 80,224,480,880,1456,2240,3264 -> no hits
+gyroelongated square bipyramid (J17) | corners per whole shell | from n=0 | 59,252,588,1068,1692,2460,3372,4428 -> no hits
+gyroelongated square bipyramid (J17) | corners per whole shell | n=1..7 | 252,588,1068,1692,2460,3372,4428 -> no hits
+gyroelongated square bipyramid (J17) | corners, filled build | from n=0 | 59,253,647,1305,2291,3669,5503,7857 -> no hits
+gyroelongated square bipyramid (J17) | corners, filled build | n=1..7 | 253,647,1305,2291,3669,5503,7857 -> no hits
+gyroelongated square bipyramid (J17) | distinct distances per whole shell | from n=0 | 6,20,39,63,94,132,170,219 -> no hits
+gyroelongated square bipyramid (J17) | distinct distances per whole shell | n=1..7 | 20,39,63,94,132,170,219 -> no hits
+icosahedron | pieces per whole shell | from n=0 | 20,80,180,320,500,720,980,1280 -> A195322 a(n) = 20*n^2.
+icosahedron | pieces per whole shell | n=1..7 | 80,180,320,500,720,980,1280 -> A195322 a(n) = 20*n^2.
+icosahedron | pieces, filled build | from n=0 | 20,100,280,600,1100,1820,2800,4080 -> A188050 a(n) = A016755(n) - A001845(n).
+icosahedron | pieces, filled build | n=1..7 | 100,280,600,1100,1820,2800,4080 -> A188050 a(n) = A016755(n) - A001845(n).
+icosahedron | corners per whole shell | from n=0 | 73,314,734,1334,2114,3074,4214,5534 -> no hits
+icosahedron | corners per whole shell | n=1..7 | 314,734,1334,2114,3074,4214,5534 -> no hits
+icosahedron | corners, filled build | from n=0 | 73,315,807,1629,2861,4583,6875,9817 -> no hits
+icosahedron | corners, filled build | n=1..7 | 315,807,1629,2861,4583,6875,9817 -> no hits
+icosahedron | distinct distances per whole shell | from n=0 | 3,8,14,20,29,40,47,60 -> no hits
+icosahedron | distinct distances per whole shell | n=1..7 | 8,14,20,29,40,47,60 -> no hits
+shape count 2(n+1)^2 (J51 end faces) | from n=0 | 2,8,18,32,50,72,98,128 -> A001105 a(n) = 2*n^2.; A368522 Triangular array T, read by rows: T(n,k) = number of sums |x-y| + |y-z; A379803 A377091(k) for k in A379802.
+shape count 2(n+1)^2 (J51 end faces) | n=1..7 | 8,18,32,50,72,98,128 -> A001105 a(n) = 2*n^2.; A368522 Triangular array T, read by rows: T(n,k) = number of sums |x-y| + |y-z; A184636 a(n) = floor(1/{(n^4+2*n)^(1/4)}), where {}=fractional part.; A379803 A377091(k) for k in A379802.

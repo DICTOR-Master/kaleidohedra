@@ -1,0 +1,1470 @@
+{
+ "control: squares A000290 | from n=0": {
+  "terms": [
+   1,
+   4,
+   9,
+   16,
+   25,
+   36,
+   49,
+   64
+  ],
+  "hits": [
+   {
+    "number": "A000290",
+    "name": "The squares: a(n) = n^2.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,100,121,144,169,196,225,256,289,324,361,400,441,484,529,576,625,676,729,784,841,900,961,1024,1"
+   },
+   {
+    "number": "A003132",
+    "name": "Sum of squares of digits of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,1,2,5,10,17,26,37,50,65,82,4,5,8,13,20,29,40,53,68,85,9,10,13,18,25,34,45,58,73,90,16,17,20,25"
+   },
+   {
+    "number": "A057147",
+    "name": "a(n) = n times sum of digits of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,22,36,52,70,90,112,136,162,190,40,63,88,115,144,175,208,243,280,319,90,124,160,198,238,280,"
+   },
+   {
+    "number": "A052041",
+    "name": "Squares lacking the digit zero in their decimal expansion.",
+    "offset": "1,2",
+    "data": "1,4,9,16,25,36,49,64,81,121,144,169,196,225,256,289,324,361,441,484,529,576,625,676,729,784,841,961,1156,1225,1296,1369,"
+   },
+   {
+    "number": "A061205",
+    "name": "a(n) = n times R(n) where R(n) (A004086) is the digit reversal of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,121,252,403,574,765,976,1207,1458,1729,40,252,484,736,1008,1300,1612,1944,2296,2668,90,403,"
+   },
+   {
+    "number": "A048385",
+    "name": "In base-10 notation replace digits of n with their squared values (Version 1).",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,11,14,19,116,125,136,149,164,181,40,41,44,49,416,425,436,449,464,481,90,91,94,99,916,925,93"
+   }
+  ]
+ },
+ "control: squares A000290 | n=1..7": {
+  "terms": [
+   4,
+   9,
+   16,
+   25,
+   36,
+   49,
+   64
+  ],
+  "hits": [
+   {
+    "number": "A000290",
+    "name": "The squares: a(n) = n^2.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,100,121,144,169,196,225,256,289,324,361,400,441,484,529,576,625,676,729,784,841,900,961,1024,1"
+   },
+   {
+    "number": "A003132",
+    "name": "Sum of squares of digits of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,1,2,5,10,17,26,37,50,65,82,4,5,8,13,20,29,40,53,68,85,9,10,13,18,25,34,45,58,73,90,16,17,20,25"
+   },
+   {
+    "number": "A057147",
+    "name": "a(n) = n times sum of digits of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,22,36,52,70,90,112,136,162,190,40,63,88,115,144,175,208,243,280,319,90,124,160,198,238,280,"
+   },
+   {
+    "number": "A052041",
+    "name": "Squares lacking the digit zero in their decimal expansion.",
+    "offset": "1,2",
+    "data": "1,4,9,16,25,36,49,64,81,121,144,169,196,225,256,289,324,361,441,484,529,576,625,676,729,784,841,961,1156,1225,1296,1369,"
+   },
+   {
+    "number": "A061205",
+    "name": "a(n) = n times R(n) where R(n) (A004086) is the digit reversal of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,121,252,403,574,765,976,1207,1458,1729,40,252,484,736,1008,1300,1612,1944,2296,2668,90,403,"
+   },
+   {
+    "number": "A048385",
+    "name": "In base-10 notation replace digits of n with their squared values (Version 1).",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,11,14,19,116,125,136,149,164,181,40,41,44,49,416,425,436,449,464,481,90,91,94,99,916,925,93"
+   }
+  ]
+ },
+ "tetrahedron | pieces per whole shell | from n=0": {
+  "terms": [
+   4,
+   16,
+   36,
+   64,
+   100,
+   144,
+   196,
+   256
+  ],
+  "hits": [
+   {
+    "number": "A016742",
+    "name": "Even squares: a(n) = (2*n)^2.",
+    "offset": "0,2",
+    "data": "0,4,16,36,64,100,144,196,256,324,400,484,576,676,784,900,1024,1156,1296,1444,1600,1764,1936,2116,2304,2500,2704,2916,313"
+   },
+   {
+    "number": "A055808",
+    "name": "a(n) and floor(a(n)/4) are both squares; i.e., squares that remain squares when written in base 4 and last digit is removed.",
+    "offset": "0,3",
+    "data": "0,1,4,16,36,64,100,144,196,256,324,400,484,576,676,784,900,1024,1156,1296,1444,1600,1764,1936,2116,2304,2500,2704,2916,3"
+   },
+   {
+    "number": "A221285",
+    "name": "Square values taken by totient function phi(m) = A000010(m).",
+    "offset": "1,2",
+    "data": "1,4,16,36,64,100,144,196,256,324,400,576,676,784,900,1024,1296,1600,1764,1936,2304,2500,2704,2916,3136,3600,4096,4356,46"
+   },
+   {
+    "number": "A352598",
+    "name": "a(n) is the product of the squares of the nonzero digits of n.",
+    "offset": "1,2",
+    "data": "1,4,9,16,25,36,49,64,81,1,1,4,9,16,25,36,49,64,81,4,4,16,36,64,100,144,196,256,324,9,9,36,81,144,225,324,441,576,729,16,"
+   }
+  ]
+ },
+ "tetrahedron | pieces per whole shell | n=1..7": {
+  "terms": [
+   16,
+   36,
+   64,
+   100,
+   144,
+   196,
+   256
+  ],
+  "hits": [
+   {
+    "number": "A016742",
+    "name": "Even squares: a(n) = (2*n)^2.",
+    "offset": "0,2",
+    "data": "0,4,16,36,64,100,144,196,256,324,400,484,576,676,784,900,1024,1156,1296,1444,1600,1764,1936,2116,2304,2500,2704,2916,313"
+   },
+   {
+    "number": "A055808",
+    "name": "a(n) and floor(a(n)/4) are both squares; i.e., squares that remain squares when written in base 4 and last digit is removed.",
+    "offset": "0,3",
+    "data": "0,1,4,16,36,64,100,144,196,256,324,400,484,576,676,784,900,1024,1156,1296,1444,1600,1764,1936,2116,2304,2500,2704,2916,3"
+   },
+   {
+    "number": "A221285",
+    "name": "Square values taken by totient function phi(m) = A000010(m).",
+    "offset": "1,2",
+    "data": "1,4,16,36,64,100,144,196,256,324,400,576,676,784,900,1024,1296,1600,1764,1936,2304,2500,2704,2916,3136,3600,4096,4356,46"
+   },
+   {
+    "number": "A144916",
+    "name": "Integers k for which |A144912| attains a new maximal odd value.",
+    "offset": "1,1",
+    "data": "4,7,16,36,64,100,144,196,256,324,400,484,576,676,784,900,1024,1156,1296,1444,1600,1764,1936,2116,2304,2500,2704,2916,313"
+   },
+   {
+    "number": "A215285",
+    "name": "Numbers m such that Sum_{k=1..m} (m - k | k) = phi(m), where (i|j) is the Kronecker symbol and phi(m) is the Euler totient function.",
+    "offset": "1,2",
+    "data": "1,2,3,4,6,9,16,36,64,100,144,196,256,324,400,484,576,676,784,900,1024,1156,1296,1444,1600,1764,1936,2116,2304,2500,2704,"
+   },
+   {
+    "number": "A352598",
+    "name": "a(n) is the product of the squares of the nonzero digits of n.",
+    "offset": "1,2",
+    "data": "1,4,9,16,25,36,49,64,81,1,1,4,9,16,25,36,49,64,81,4,4,16,36,64,100,144,196,256,324,9,9,36,81,144,225,324,441,576,729,16,"
+   }
+  ]
+ },
+ "tetrahedron | pieces, filled build | from n=0": {
+  "terms": [
+   4,
+   20,
+   56,
+   120,
+   220,
+   364,
+   560,
+   816
+  ],
+  "hits": [
+   {
+    "number": "A002492",
+    "name": "Sum of the first n even squares: a(n) = 2*n*(n+1)*(2*n+1)/3.",
+    "offset": "0,2",
+    "data": "0,4,20,56,120,220,364,560,816,1140,1540,2024,2600,3276,4060,4960,5984,7140,8436,9880,11480,13244,15180,17296,19600,22100"
+   },
+   {
+    "number": "A035007",
+    "name": "Duplicate of A002492.",
+    "offset": "1,2",
+    "data": "0,4,20,56,120,220,364,560,816,1140,1540,2024,2600,3276,4060,4960,5984"
+   },
+   {
+    "number": "A047810",
+    "name": "Duplicate of A002492.",
+    "offset": "0,2",
+    "data": "0,4,20,56,120,220,364,560,816,1140,1540,2024,2600,3276,4060,4960,5984"
+   }
+  ]
+ },
+ "tetrahedron | pieces, filled build | n=1..7": {
+  "terms": [
+   20,
+   56,
+   120,
+   220,
+   364,
+   560,
+   816
+  ],
+  "hits": [
+   {
+    "number": "A002492",
+    "name": "Sum of the first n even squares: a(n) = 2*n*(n+1)*(2*n+1)/3.",
+    "offset": "0,2",
+    "data": "0,4,20,56,120,220,364,560,816,1140,1540,2024,2600,3276,4060,4960,5984,7140,8436,9880,11480,13244,15180,17296,19600,22100"
+   },
+   {
+    "number": "A035007",
+    "name": "Duplicate of A002492.",
+    "offset": "1,2",
+    "data": "0,4,20,56,120,220,364,560,816,1140,1540,2024,2600,3276,4060,4960,5984"
+   },
+   {
+    "number": "A047810",
+    "name": "Duplicate of A002492.",
+    "offset": "0,2",
+    "data": "0,4,20,56,120,220,364,560,816,1140,1540,2024,2600,3276,4060,4960,5984"
+   }
+  ]
+ },
+ "tetrahedron | corners per whole shell | from n=0": {
+  "terms": [
+   17,
+   66,
+   150,
+   270,
+   426,
+   618,
+   846,
+   1110
+  ],
+  "hits": []
+ },
+ "tetrahedron | corners per whole shell | n=1..7": {
+  "terms": [
+   66,
+   150,
+   270,
+   426,
+   618,
+   846,
+   1110
+  ],
+  "hits": []
+ },
+ "tetrahedron | corners, filled build | from n=0": {
+  "terms": [
+   17,
+   67,
+   167,
+   333,
+   581,
+   927,
+   1387,
+   1977
+  ],
+  "hits": []
+ },
+ "tetrahedron | corners, filled build | n=1..7": {
+  "terms": [
+   67,
+   167,
+   333,
+   581,
+   927,
+   1387,
+   1977
+  ],
+  "hits": []
+ },
+ "tetrahedron | distinct distances per whole shell | from n=0": {
+  "terms": [
+   3,
+   6,
+   14,
+   16,
+   29,
+   29,
+   47,
+   48
+  ],
+  "hits": []
+ },
+ "tetrahedron | distinct distances per whole shell | n=1..7": {
+  "terms": [
+   6,
+   14,
+   16,
+   29,
+   29,
+   47,
+   48
+  ],
+  "hits": []
+ },
+ "triangular bipyramid (J12) | pieces per whole shell | from n=0": {
+  "terms": [
+   6,
+   24,
+   54,
+   96,
+   150,
+   216,
+   294,
+   384
+  ],
+  "hits": [
+   {
+    "number": "A033581",
+    "name": "a(n) = 6*n^2.",
+    "offset": "0,2",
+    "data": "0,6,24,54,96,150,216,294,384,486,600,726,864,1014,1176,1350,1536,1734,1944,2166,2400,2646,2904,3174,3456,3750,4056,4374,"
+   }
+  ]
+ },
+ "triangular bipyramid (J12) | pieces per whole shell | n=1..7": {
+  "terms": [
+   24,
+   54,
+   96,
+   150,
+   216,
+   294,
+   384
+  ],
+  "hits": [
+   {
+    "number": "A033581",
+    "name": "a(n) = 6*n^2.",
+    "offset": "0,2",
+    "data": "0,6,24,54,96,150,216,294,384,486,600,726,864,1014,1176,1350,1536,1734,1944,2166,2400,2646,2904,3174,3456,3750,4056,4374,"
+   }
+  ]
+ },
+ "triangular bipyramid (J12) | pieces, filled build | from n=0": {
+  "terms": [
+   6,
+   30,
+   84,
+   180,
+   330,
+   546,
+   840,
+   1224
+  ],
+  "hits": [
+   {
+    "number": "A055112",
+    "name": "a(n) = n*(n+1)*(2*n+1).",
+    "offset": "0,2",
+    "data": "0,6,30,84,180,330,546,840,1224,1710,2310,3036,3900,4914,6090,7440,8976,10710,12654,14820,17220,19866,22770,25944,29400,3"
+   },
+   {
+    "number": "A337995",
+    "name": "T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= k <= n.",
+    "offset": "0,3",
+    "data": "1,0,2,0,3,15,0,6,30,84,0,2,10,28,60,0,12,60,168,360,660,0,3,15,42,90,165,273,0,2,10,28,60,110,182,280,0,6,30,84,180,330,"
+   }
+  ]
+ },
+ "triangular bipyramid (J12) | pieces, filled build | n=1..7": {
+  "terms": [
+   30,
+   84,
+   180,
+   330,
+   546,
+   840,
+   1224
+  ],
+  "hits": [
+   {
+    "number": "A055112",
+    "name": "a(n) = n*(n+1)*(2*n+1).",
+    "offset": "0,2",
+    "data": "0,6,30,84,180,330,546,840,1224,1710,2310,3036,3900,4914,6090,7440,8976,10710,12654,14820,17220,19866,22770,25944,29400,3"
+   },
+   {
+    "number": "A337995",
+    "name": "T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= k <= n.",
+    "offset": "0,3",
+    "data": "1,0,2,0,3,15,0,6,30,84,0,2,10,28,60,0,12,60,168,360,660,0,3,15,42,90,165,273,0,2,10,28,60,110,182,280,0,6,30,84,180,330,"
+   }
+  ]
+ },
+ "triangular bipyramid (J12) | corners per whole shell | from n=0": {
+  "terms": [
+   24,
+   97,
+   223,
+   403,
+   637,
+   925,
+   1267,
+   1663
+  ],
+  "hits": []
+ },
+ "triangular bipyramid (J12) | corners per whole shell | n=1..7": {
+  "terms": [
+   97,
+   223,
+   403,
+   637,
+   925,
+   1267,
+   1663
+  ],
+  "hits": []
+ },
+ "triangular bipyramid (J12) | corners, filled build | from n=0": {
+  "terms": [
+   24,
+   98,
+   247,
+   495,
+   866,
+   1384,
+   2073,
+   2957
+  ],
+  "hits": []
+ },
+ "triangular bipyramid (J12) | corners, filled build | n=1..7": {
+  "terms": [
+   98,
+   247,
+   495,
+   866,
+   1384,
+   2073,
+   2957
+  ],
+  "hits": []
+ },
+ "triangular bipyramid (J12) | distinct distances per whole shell | from n=0": {
+  "terms": [
+   6,
+   15,
+   27,
+   37,
+   57,
+   84,
+   100,
+   131
+  ],
+  "hits": []
+ },
+ "triangular bipyramid (J12) | distinct distances per whole shell | n=1..7": {
+  "terms": [
+   15,
+   27,
+   37,
+   57,
+   84,
+   100,
+   131
+  ],
+  "hits": []
+ },
+ "octahedron | pieces per whole shell | from n=0": {
+  "terms": [
+   8,
+   32,
+   72,
+   128,
+   200,
+   288,
+   392,
+   512
+  ],
+  "hits": [
+   {
+    "number": "A139098",
+    "name": "a(n) = 8*n^2.",
+    "offset": "0,2",
+    "data": "0,8,32,72,128,200,288,392,512,648,800,968,1152,1352,1568,1800,2048,2312,2592,2888,3200,3528,3872,4232,4608,5000,5408,583"
+   }
+  ]
+ },
+ "octahedron | pieces per whole shell | n=1..7": {
+  "terms": [
+   32,
+   72,
+   128,
+   200,
+   288,
+   392,
+   512
+  ],
+  "hits": [
+   {
+    "number": "A139098",
+    "name": "a(n) = 8*n^2.",
+    "offset": "0,2",
+    "data": "0,8,32,72,128,200,288,392,512,648,800,968,1152,1352,1568,1800,2048,2312,2592,2888,3200,3528,3872,4232,4608,5000,5408,583"
+   }
+  ]
+ },
+ "octahedron | pieces, filled build | from n=0": {
+  "terms": [
+   8,
+   40,
+   112,
+   240,
+   440,
+   728,
+   1120,
+   1632
+  ],
+  "hits": []
+ },
+ "octahedron | pieces, filled build | n=1..7": {
+  "terms": [
+   40,
+   112,
+   240,
+   440,
+   728,
+   1120,
+   1632
+  ],
+  "hits": []
+ },
+ "octahedron | corners per whole shell | from n=0": {
+  "terms": [
+   31,
+   128,
+   296,
+   536,
+   848,
+   1232,
+   1688,
+   2216
+  ],
+  "hits": []
+ },
+ "octahedron | corners per whole shell | n=1..7": {
+  "terms": [
+   128,
+   296,
+   536,
+   848,
+   1232,
+   1688,
+   2216
+  ],
+  "hits": []
+ },
+ "octahedron | corners, filled build | from n=0": {
+  "terms": [
+   31,
+   129,
+   327,
+   657,
+   1151,
+   1841,
+   2759,
+   3937
+  ],
+  "hits": []
+ },
+ "octahedron | corners, filled build | n=1..7": {
+  "terms": [
+   129,
+   327,
+   657,
+   1151,
+   1841,
+   2759,
+   3937
+  ],
+  "hits": []
+ },
+ "octahedron | distinct distances per whole shell | from n=0": {
+  "terms": [
+   3,
+   8,
+   13,
+   18,
+   25,
+   33,
+   42,
+   51
+  ],
+  "hits": []
+ },
+ "octahedron | distinct distances per whole shell | n=1..7": {
+  "terms": [
+   8,
+   13,
+   18,
+   25,
+   33,
+   42,
+   51
+  ],
+  "hits": []
+ },
+ "pentagonal bipyramid (J13) | pieces per whole shell | from n=0": {
+  "terms": [
+   10,
+   40,
+   90,
+   160,
+   250,
+   360,
+   490,
+   640
+  ],
+  "hits": [
+   {
+    "number": "A033583",
+    "name": "a(n) = 10*n^2.",
+    "offset": "0,2",
+    "data": "0,10,40,90,160,250,360,490,640,810,1000,1210,1440,1690,1960,2250,2560,2890,3240,3610,4000,4410,4840,5290,5760,6250,6760,"
+   },
+   {
+    "number": "A060317",
+    "name": "a(n) = n * next number greater than n with same first digit as n.",
+    "offset": "1,1",
+    "data": "10,40,90,160,250,360,490,640,810,110,132,156,182,210,240,272,306,342,1900,420,462,506,552,600,650,702,756,812,5800,930,9"
+   }
+  ]
+ },
+ "pentagonal bipyramid (J13) | pieces per whole shell | n=1..7": {
+  "terms": [
+   40,
+   90,
+   160,
+   250,
+   360,
+   490,
+   640
+  ],
+  "hits": [
+   {
+    "number": "A033583",
+    "name": "a(n) = 10*n^2.",
+    "offset": "0,2",
+    "data": "0,10,40,90,160,250,360,490,640,810,1000,1210,1440,1690,1960,2250,2560,2890,3240,3610,4000,4410,4840,5290,5760,6250,6760,"
+   },
+   {
+    "number": "A060317",
+    "name": "a(n) = n * next number greater than n with same first digit as n.",
+    "offset": "1,1",
+    "data": "10,40,90,160,250,360,490,640,810,110,132,156,182,210,240,272,306,342,1900,420,462,506,552,600,650,702,756,812,5800,930,9"
+   }
+  ]
+ },
+ "pentagonal bipyramid (J13) | pieces, filled build | from n=0": {
+  "terms": [
+   10,
+   50,
+   140,
+   300,
+   550,
+   910,
+   1400,
+   2040
+  ],
+  "hits": []
+ },
+ "pentagonal bipyramid (J13) | pieces, filled build | n=1..7": {
+  "terms": [
+   50,
+   140,
+   300,
+   550,
+   910,
+   1400,
+   2040
+  ],
+  "hits": []
+ },
+ "pentagonal bipyramid (J13) | corners per whole shell | from n=0": {
+  "terms": [
+   38,
+   159,
+   369,
+   669,
+   1059,
+   1539,
+   2109,
+   2769
+  ],
+  "hits": []
+ },
+ "pentagonal bipyramid (J13) | corners per whole shell | n=1..7": {
+  "terms": [
+   159,
+   369,
+   669,
+   1059,
+   1539,
+   2109,
+   2769
+  ],
+  "hits": []
+ },
+ "pentagonal bipyramid (J13) | corners, filled build | from n=0": {
+  "terms": [
+   38,
+   160,
+   407,
+   819,
+   1436,
+   2298,
+   3445,
+   4917
+  ],
+  "hits": []
+ },
+ "pentagonal bipyramid (J13) | corners, filled build | n=1..7": {
+  "terms": [
+   160,
+   407,
+   819,
+   1436,
+   2298,
+   3445,
+   4917
+  ],
+  "hits": []
+ },
+ "pentagonal bipyramid (J13) | distinct distances per whole shell | from n=0": {
+  "terms": [
+   6,
+   18,
+   34,
+   55,
+   80,
+   110,
+   144,
+   183
+  ],
+  "hits": []
+ },
+ "pentagonal bipyramid (J13) | distinct distances per whole shell | n=1..7": {
+  "terms": [
+   18,
+   34,
+   55,
+   80,
+   110,
+   144,
+   183
+  ],
+  "hits": []
+ },
+ "snub disphenoid (J84) | pieces per whole shell | from n=0": {
+  "terms": [
+   12,
+   48,
+   108,
+   192,
+   300,
+   432,
+   588,
+   768
+  ],
+  "hits": [
+   {
+    "number": "A135453",
+    "name": "a(n) = 12*n^2.",
+    "offset": "0,2",
+    "data": "0,12,48,108,192,300,432,588,768,972,1200,1452,1728,2028,2352,2700,3072,3468,3888,4332,4800,5292,5808,6348,6912,7500,8112"
+   },
+   {
+    "number": "A256695",
+    "name": "Integer areas A of integer-sided triangles (a, b, c) such that the area of the triangle (a+b, a+c, b+c) is also an integer.",
+    "offset": "1,1",
+    "data": "12,48,108,192,300,432,588,768,972,1008,1200,1452,1728,2028,2352,2448,2520,2700,2772,3060,3072,3468,3888,4032,4332,4800,5"
+   }
+  ]
+ },
+ "snub disphenoid (J84) | pieces per whole shell | n=1..7": {
+  "terms": [
+   48,
+   108,
+   192,
+   300,
+   432,
+   588,
+   768
+  ],
+  "hits": [
+   {
+    "number": "A135453",
+    "name": "a(n) = 12*n^2.",
+    "offset": "0,2",
+    "data": "0,12,48,108,192,300,432,588,768,972,1200,1452,1728,2028,2352,2700,3072,3468,3888,4332,4800,5292,5808,6348,6912,7500,8112"
+   },
+   {
+    "number": "A256695",
+    "name": "Integer areas A of integer-sided triangles (a, b, c) such that the area of the triangle (a+b, a+c, b+c) is also an integer.",
+    "offset": "1,1",
+    "data": "12,48,108,192,300,432,588,768,972,1008,1200,1452,1728,2028,2352,2448,2520,2700,2772,3060,3072,3468,3888,4032,4332,4800,5"
+   }
+  ]
+ },
+ "snub disphenoid (J84) | pieces, filled build | from n=0": {
+  "terms": [
+   12,
+   60,
+   168,
+   360,
+   660,
+   1092,
+   1680,
+   2448
+  ],
+  "hits": [
+   {
+    "number": "A300758",
+    "name": "a(n) = 2n*(n+1)*(2n+1).",
+    "offset": "0,2",
+    "data": "0,12,60,168,360,660,1092,1680,2448,3420,4620,6072,7800,9828,12180,14880,17952,21420,25308,29640,34440,39732,45540,51888,"
+   },
+   {
+    "number": "A337995",
+    "name": "T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= k <= n.",
+    "offset": "0,3",
+    "data": "1,0,2,0,3,15,0,6,30,84,0,2,10,28,60,0,12,60,168,360,660,0,3,15,42,90,165,273,0,2,10,28,60,110,182,280,0,6,30,84,180,330,"
+   }
+  ]
+ },
+ "snub disphenoid (J84) | pieces, filled build | n=1..7": {
+  "terms": [
+   60,
+   168,
+   360,
+   660,
+   1092,
+   1680,
+   2448
+  ],
+  "hits": [
+   {
+    "number": "A300758",
+    "name": "a(n) = 2n*(n+1)*(2n+1).",
+    "offset": "0,2",
+    "data": "0,12,60,168,360,660,1092,1680,2448,3420,4620,6072,7800,9828,12180,14880,17952,21420,25308,29640,34440,39732,45540,51888,"
+   },
+   {
+    "number": "A337995",
+    "name": "T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= k <= n.",
+    "offset": "0,3",
+    "data": "1,0,2,0,3,15,0,6,30,84,0,2,10,28,60,0,12,60,168,360,660,0,3,15,42,90,165,273,0,2,10,28,60,110,182,280,0,6,30,84,180,330,"
+   }
+  ]
+ },
+ "snub disphenoid (J84) | corners per whole shell | from n=0": {
+  "terms": [
+   45,
+   190,
+   442,
+   802,
+   1270,
+   1846,
+   2530,
+   3322
+  ],
+  "hits": []
+ },
+ "snub disphenoid (J84) | corners per whole shell | n=1..7": {
+  "terms": [
+   190,
+   442,
+   802,
+   1270,
+   1846,
+   2530,
+   3322
+  ],
+  "hits": []
+ },
+ "snub disphenoid (J84) | corners, filled build | from n=0": {
+  "terms": [
+   45,
+   191,
+   487,
+   981,
+   1721,
+   2755,
+   4131,
+   5897
+  ],
+  "hits": []
+ },
+ "snub disphenoid (J84) | corners, filled build | n=1..7": {
+  "terms": [
+   191,
+   487,
+   981,
+   1721,
+   2755,
+   4131,
+   5897
+  ],
+  "hits": []
+ },
+ "snub disphenoid (J84) | distinct distances per whole shell | from n=0": {
+  "terms": [
+   7,
+   25,
+   50,
+   84,
+   127,
+   184,
+   240,
+   311
+  ],
+  "hits": []
+ },
+ "snub disphenoid (J84) | distinct distances per whole shell | n=1..7": {
+  "terms": [
+   25,
+   50,
+   84,
+   127,
+   184,
+   240,
+   311
+  ],
+  "hits": []
+ },
+ "triaugmented triangular prism (J51) | pieces per whole shell | from n=0": {
+  "terms": [
+   14,
+   56,
+   126,
+   224,
+   350,
+   504,
+   686,
+   896
+  ],
+  "hits": [
+   {
+    "number": "A144555",
+    "name": "a(n) = 14*n^2.",
+    "offset": "0,2",
+    "data": "0,14,56,126,224,350,504,686,896,1134,1400,1694,2016,2366,2744,3150,3584,4046,4536,5054,5600,6174,6776,7406,8064,8750,946"
+   }
+  ]
+ },
+ "triaugmented triangular prism (J51) | pieces per whole shell | n=1..7": {
+  "terms": [
+   56,
+   126,
+   224,
+   350,
+   504,
+   686,
+   896
+  ],
+  "hits": [
+   {
+    "number": "A144555",
+    "name": "a(n) = 14*n^2.",
+    "offset": "0,2",
+    "data": "0,14,56,126,224,350,504,686,896,1134,1400,1694,2016,2366,2744,3150,3584,4046,4536,5054,5600,6174,6776,7406,8064,8750,946"
+   }
+  ]
+ },
+ "triaugmented triangular prism (J51) | pieces, filled build | from n=0": {
+  "terms": [
+   14,
+   70,
+   196,
+   420,
+   770,
+   1274,
+   1960,
+   2856
+  ],
+  "hits": []
+ },
+ "triaugmented triangular prism (J51) | pieces, filled build | n=1..7": {
+  "terms": [
+   70,
+   196,
+   420,
+   770,
+   1274,
+   1960,
+   2856
+  ],
+  "hits": []
+ },
+ "triaugmented triangular prism (J51) | corners per whole shell | from n=0": {
+  "terms": [
+   52,
+   221,
+   515,
+   935,
+   1481,
+   2153,
+   2951,
+   3875
+  ],
+  "hits": []
+ },
+ "triaugmented triangular prism (J51) | corners per whole shell | n=1..7": {
+  "terms": [
+   221,
+   515,
+   935,
+   1481,
+   2153,
+   2951,
+   3875
+  ],
+  "hits": []
+ },
+ "triaugmented triangular prism (J51) | corners, filled build | from n=0": {
+  "terms": [
+   52,
+   222,
+   567,
+   1143,
+   2006,
+   3212,
+   4817,
+   6877
+  ],
+  "hits": []
+ },
+ "triaugmented triangular prism (J51) | corners, filled build | n=1..7": {
+  "terms": [
+   222,
+   567,
+   1143,
+   2006,
+   3212,
+   4817,
+   6877
+  ],
+  "hits": []
+ },
+ "triaugmented triangular prism (J51) | distinct distances per whole shell | from n=0": {
+  "terms": [
+   6,
+   20,
+   39,
+   63,
+   94,
+   127,
+   170,
+   219
+  ],
+  "hits": []
+ },
+ "triaugmented triangular prism (J51) | distinct distances per whole shell | n=1..7": {
+  "terms": [
+   20,
+   39,
+   63,
+   94,
+   127,
+   170,
+   219
+  ],
+  "hits": []
+ },
+ "gyroelongated square bipyramid (J17) | pieces per whole shell | from n=0": {
+  "terms": [
+   16,
+   64,
+   144,
+   256,
+   400,
+   576,
+   784,
+   1024
+  ],
+  "hits": [
+   {
+    "number": "A016802",
+    "name": "a(n) = (4*n)^2.",
+    "offset": "0,2",
+    "data": "0,16,64,144,256,400,576,784,1024,1296,1600,1936,2304,2704,3136,3600,4096,4624,5184,5776,6400,7056,7744,8464,9216,10000,1"
+   },
+   {
+    "number": "A352598",
+    "name": "a(n) is the product of the squares of the nonzero digits of n.",
+    "offset": "1,2",
+    "data": "1,4,9,16,25,36,49,64,81,1,1,4,9,16,25,36,49,64,81,4,4,16,36,64,100,144,196,256,324,9,9,36,81,144,225,324,441,576,729,16,"
+   }
+  ]
+ },
+ "gyroelongated square bipyramid (J17) | pieces per whole shell | n=1..7": {
+  "terms": [
+   64,
+   144,
+   256,
+   400,
+   576,
+   784,
+   1024
+  ],
+  "hits": [
+   {
+    "number": "A016802",
+    "name": "a(n) = (4*n)^2.",
+    "offset": "0,2",
+    "data": "0,16,64,144,256,400,576,784,1024,1296,1600,1936,2304,2704,3136,3600,4096,4624,5184,5776,6400,7056,7744,8464,9216,10000,1"
+   },
+   {
+    "number": "A352598",
+    "name": "a(n) is the product of the squares of the nonzero digits of n.",
+    "offset": "1,2",
+    "data": "1,4,9,16,25,36,49,64,81,1,1,4,9,16,25,36,49,64,81,4,4,16,36,64,100,144,196,256,324,9,9,36,81,144,225,324,441,576,729,16,"
+   }
+  ]
+ },
+ "gyroelongated square bipyramid (J17) | pieces, filled build | from n=0": {
+  "terms": [
+   16,
+   80,
+   224,
+   480,
+   880,
+   1456,
+   2240,
+   3264
+  ],
+  "hits": []
+ },
+ "gyroelongated square bipyramid (J17) | pieces, filled build | n=1..7": {
+  "terms": [
+   80,
+   224,
+   480,
+   880,
+   1456,
+   2240,
+   3264
+  ],
+  "hits": []
+ },
+ "gyroelongated square bipyramid (J17) | corners per whole shell | from n=0": {
+  "terms": [
+   59,
+   252,
+   588,
+   1068,
+   1692,
+   2460,
+   3372,
+   4428
+  ],
+  "hits": []
+ },
+ "gyroelongated square bipyramid (J17) | corners per whole shell | n=1..7": {
+  "terms": [
+   252,
+   588,
+   1068,
+   1692,
+   2460,
+   3372,
+   4428
+  ],
+  "hits": []
+ },
+ "gyroelongated square bipyramid (J17) | corners, filled build | from n=0": {
+  "terms": [
+   59,
+   253,
+   647,
+   1305,
+   2291,
+   3669,
+   5503,
+   7857
+  ],
+  "hits": []
+ },
+ "gyroelongated square bipyramid (J17) | corners, filled build | n=1..7": {
+  "terms": [
+   253,
+   647,
+   1305,
+   2291,
+   3669,
+   5503,
+   7857
+  ],
+  "hits": []
+ },
+ "gyroelongated square bipyramid (J17) | distinct distances per whole shell | from n=0": {
+  "terms": [
+   6,
+   20,
+   39,
+   63,
+   94,
+   132,
+   170,
+   219
+  ],
+  "hits": []
+ },
+ "gyroelongated square bipyramid (J17) | distinct distances per whole shell | n=1..7": {
+  "terms": [
+   20,
+   39,
+   63,
+   94,
+   132,
+   170,
+   219
+  ],
+  "hits": []
+ },
+ "icosahedron | pieces per whole shell | from n=0": {
+  "terms": [
+   20,
+   80,
+   180,
+   320,
+   500,
+   720,
+   980,
+   1280
+  ],
+  "hits": [
+   {
+    "number": "A195322",
+    "name": "a(n) = 20*n^2.",
+    "offset": "0,2",
+    "data": "0,20,80,180,320,500,720,980,1280,1620,2000,2420,2880,3380,3920,4500,5120,5780,6480,7220,8000,8820,9680,10580,11520,12500"
+   }
+  ]
+ },
+ "icosahedron | pieces per whole shell | n=1..7": {
+  "terms": [
+   80,
+   180,
+   320,
+   500,
+   720,
+   980,
+   1280
+  ],
+  "hits": [
+   {
+    "number": "A195322",
+    "name": "a(n) = 20*n^2.",
+    "offset": "0,2",
+    "data": "0,20,80,180,320,500,720,980,1280,1620,2000,2420,2880,3380,3920,4500,5120,5780,6480,7220,8000,8820,9680,10580,11520,12500"
+   }
+  ]
+ },
+ "icosahedron | pieces, filled build | from n=0": {
+  "terms": [
+   20,
+   100,
+   280,
+   600,
+   1100,
+   1820,
+   2800,
+   4080
+  ],
+  "hits": [
+   {
+    "number": "A188050",
+    "name": "a(n) = A016755(n) - A001845(n).",
+    "offset": "0,2",
+    "data": "0,20,100,280,600,1100,1820,2800,4080,5700,7700,10120,13000,16380,20300,24800,29920,35700,42180,49400,57400,66220,75900,8"
+   }
+  ]
+ },
+ "icosahedron | pieces, filled build | n=1..7": {
+  "terms": [
+   100,
+   280,
+   600,
+   1100,
+   1820,
+   2800,
+   4080
+  ],
+  "hits": [
+   {
+    "number": "A188050",
+    "name": "a(n) = A016755(n) - A001845(n).",
+    "offset": "0,2",
+    "data": "0,20,100,280,600,1100,1820,2800,4080,5700,7700,10120,13000,16380,20300,24800,29920,35700,42180,49400,57400,66220,75900,8"
+   }
+  ]
+ },
+ "icosahedron | corners per whole shell | from n=0": {
+  "terms": [
+   73,
+   314,
+   734,
+   1334,
+   2114,
+   3074,
+   4214,
+   5534
+  ],
+  "hits": []
+ },
+ "icosahedron | corners per whole shell | n=1..7": {
+  "terms": [
+   314,
+   734,
+   1334,
+   2114,
+   3074,
+   4214,
+   5534
+  ],
+  "hits": []
+ },
+ "icosahedron | corners, filled build | from n=0": {
+  "terms": [
+   73,
+   315,
+   807,
+   1629,
+   2861,
+   4583,
+   6875,
+   9817
+  ],
+  "hits": []
+ },
+ "icosahedron | corners, filled build | n=1..7": {
+  "terms": [
+   315,
+   807,
+   1629,
+   2861,
+   4583,
+   6875,
+   9817
+  ],
+  "hits": []
+ },
+ "icosahedron | distinct distances per whole shell | from n=0": {
+  "terms": [
+   3,
+   8,
+   14,
+   20,
+   29,
+   40,
+   47,
+   60
+  ],
+  "hits": []
+ },
+ "icosahedron | distinct distances per whole shell | n=1..7": {
+  "terms": [
+   8,
+   14,
+   20,
+   29,
+   40,
+   47,
+   60
+  ],
+  "hits": []
+ },
+ "shape count 2(n+1)^2 (J51 end faces) | from n=0": {
+  "terms": [
+   2,
+   8,
+   18,
+   32,
+   50,
+   72,
+   98,
+   128
+  ],
+  "hits": [
+   {
+    "number": "A001105",
+    "name": "a(n) = 2*n^2.",
+    "offset": "0,2",
+    "data": "0,2,8,18,32,50,72,98,128,162,200,242,288,338,392,450,512,578,648,722,800,882,968,1058,1152,1250,1352,1458,1568,1682,1800"
+   },
+   {
+    "number": "A368522",
+    "name": "Triangular array T, read by rows: T(n,k) = number of sums |x-y| + |y-z| - |x-z| = 2n-2-k, where x,y,z are in {1,2,...,n}.",
+    "offset": "1,2",
+    "data": "1,2,6,2,8,17,2,8,18,36,2,8,18,32,65,2,8,18,32,50,106,2,8,18,32,50,72,161,2,8,18,32,50,72,98,232,2,8,18,32,50,72,98,128,3"
+   },
+   {
+    "number": "A379803",
+    "name": "A377091(k) for k in A379802.",
+    "offset": "1,1",
+    "data": "2,8,-18,-32,50,72,-98,-128,-162,200,242,288,338,512,-578,722,800,882,968,-1058,1152,1250,1352,1458,-1568,1682,1800,1922,"
+   }
+  ]
+ },
+ "shape count 2(n+1)^2 (J51 end faces) | n=1..7": {
+  "terms": [
+   8,
+   18,
+   32,
+   50,
+   72,
+   98,
+   128
+  ],
+  "hits": [
+   {
+    "number": "A001105",
+    "name": "a(n) = 2*n^2.",
+    "offset": "0,2",
+    "data": "0,2,8,18,32,50,72,98,128,162,200,242,288,338,392,450,512,578,648,722,800,882,968,1058,1152,1250,1352,1458,1568,1682,1800"
+   },
+   {
+    "number": "A368522",
+    "name": "Triangular array T, read by rows: T(n,k) = number of sums |x-y| + |y-z| - |x-z| = 2n-2-k, where x,y,z are in {1,2,...,n}.",
+    "offset": "1,2",
+    "data": "1,2,6,2,8,17,2,8,18,36,2,8,18,32,65,2,8,18,32,50,106,2,8,18,32,50,72,161,2,8,18,32,50,72,98,232,2,8,18,32,50,72,98,128,3"
+   },
+   {
+    "number": "A184636",
+    "name": "a(n) = floor(1/{(n^4+2*n)^(1/4)}), where {}=fractional part.",
+    "offset": "1,1",
+    "data": "3,8,18,32,50,72,98,128,162,200,242,288,338,392,450,512,578,648,722,800,882,968,1058,1152,1250,1352,1458,1568,1682,1800,1"
+   },
+   {
+    "number": "A379803",
+    "name": "A377091(k) for k in A379802.",
+    "offset": "1,1",
+    "data": "2,8,-18,-32,50,72,-98,-128,-162,200,242,288,338,512,-578,722,800,882,968,-1058,1152,1250,1352,1458,-1568,1682,1800,1922,"
+   }
+  ]
+ }
+}

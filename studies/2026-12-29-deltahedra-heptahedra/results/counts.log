@@ -1,0 +1,139 @@
+
+=== tetrahedron (F = 4) ===
+ok   tetrahedron: pieces per whole shell = F(n+1)^2, n = 0..40 ([4, 16, 36, 64, 100, 144] ...)
+ok   tetrahedron: pieces of the filled build = F(n+1)(n+2)(2n+3)/6 ([4, 20, 56, 120, 220, 364] ...)
+ok   tetrahedron: corners of whole shell n = F(9n^2+15n+5)/2 + 2V (n >= 1), 3F + V + 1 (n = 0) ([17, 66, 150, 270, 426, 618] ...)
+ok   tetrahedron: corners of the filled build of depth n = F c(n) - E w(n) + V (n+2) - 1 ([17, 67, 167, 333, 581, 927] ...)
+ok   tetrahedron: control, corner formula with one ray more  [control: fails as it must]
+ok   tetrahedron: control, shells WITHOUT the turned window pieces have the same corner counts (first difference at n = 1)  [control: fails as it must]
+ok   tetrahedron: independent recount in exact coordinates (geometry.py), whole shells and filled build 0..8
+ok   tetrahedron: on every wall the two neighbouring cones show the same faces (filled build, depths 0..6; 42 wall tests)
+ok   tetrahedron: the same for each whole shell 0..6 alone
+ok   tetrahedron: control, neighbour without its window pieces shows the same wall faces (depths 1..6)  [control: fails as it must]
+   pieces/shell [4, 16, 36, 64, 100, 144, 196, 256, 324, 400]
+   pieces filled [4, 20, 56, 120, 220, 364, 560, 816, 1140, 1540]
+   corners/shell [17, 66, 150, 270, 426, 618, 846, 1110, 1410, 1746]
+   corners filled [17, 67, 167, 333, 581, 927, 1387, 1977, 2713, 3611]
+
+=== triangular bipyramid (J12) (F = 6) ===
+ok   triangular bipyramid (J12): pieces per whole shell = F(n+1)^2, n = 0..40 ([6, 24, 54, 96, 150, 216] ...)
+ok   triangular bipyramid (J12): pieces of the filled build = F(n+1)(n+2)(2n+3)/6 ([6, 30, 84, 180, 330, 546] ...)
+ok   triangular bipyramid (J12): corners of whole shell n = F(9n^2+15n+5)/2 + 2V (n >= 1), 3F + V + 1 (n = 0) ([24, 97, 223, 403, 637, 925] ...)
+ok   triangular bipyramid (J12): corners of the filled build of depth n = F c(n) - E w(n) + V (n+2) - 1 ([24, 98, 247, 495, 866, 1384] ...)
+ok   triangular bipyramid (J12): control, corner formula with one ray more  [control: fails as it must]
+ok   triangular bipyramid (J12): control, shells WITHOUT the turned window pieces have the same corner counts (first difference at n = 1)  [control: fails as it must]
+ok   triangular bipyramid (J12): independent recount in exact coordinates (geometry.py), whole shells and filled build 0..8
+ok   triangular bipyramid (J12): on every wall the two neighbouring cones show the same faces (filled build, depths 0..6; 63 wall tests)
+ok   triangular bipyramid (J12): the same for each whole shell 0..6 alone
+ok   triangular bipyramid (J12): control, neighbour without its window pieces shows the same wall faces (depths 1..6)  [control: fails as it must]
+   pieces/shell [6, 24, 54, 96, 150, 216, 294, 384, 486, 600]
+   pieces filled [6, 30, 84, 180, 330, 546, 840, 1224, 1710, 2310]
+   corners/shell [24, 97, 223, 403, 637, 925, 1267, 1663, 2113, 2617]
+   corners filled [24, 98, 247, 495, 866, 1384, 2073, 2957, 4060, 5406]
+
+=== octahedron (F = 8) ===
+ok   octahedron: pieces per whole shell = F(n+1)^2, n = 0..40 ([8, 32, 72, 128, 200, 288] ...)
+ok   octahedron: pieces of the filled build = F(n+1)(n+2)(2n+3)/6 ([8, 40, 112, 240, 440, 728] ...)
+ok   octahedron: corners of whole shell n = F(9n^2+15n+5)/2 + 2V (n >= 1), 3F + V + 1 (n = 0) ([31, 128, 296, 536, 848, 1232] ...)
+ok   octahedron: corners of the filled build of depth n = F c(n) - E w(n) + V (n+2) - 1 ([31, 129, 327, 657, 1151, 1841] ...)
+ok   octahedron: control, corner formula with one ray more  [control: fails as it must]
+ok   octahedron: control, shells WITHOUT the turned window pieces have the same corner counts (first difference at n = 1)  [control: fails as it must]
+ok   octahedron: independent recount in exact coordinates (geometry.py), whole shells and filled build 0..8
+ok   octahedron: on every wall the two neighbouring cones show the same faces (filled build, depths 0..6; 84 wall tests)
+ok   octahedron: the same for each whole shell 0..6 alone
+ok   octahedron: control, neighbour without its window pieces shows the same wall faces (depths 1..6)  [control: fails as it must]
+   pieces/shell [8, 32, 72, 128, 200, 288, 392, 512, 648, 800]
+   pieces filled [8, 40, 112, 240, 440, 728, 1120, 1632, 2280, 3080]
+   corners/shell [31, 128, 296, 536, 848, 1232, 1688, 2216, 2816, 3488]
+   corners filled [31, 129, 327, 657, 1151, 1841, 2759, 3937, 5407, 7201]
+
+=== pentagonal bipyramid (J13) (F = 10) ===
+ok   pentagonal bipyramid (J13): pieces per whole shell = F(n+1)^2, n = 0..40 ([10, 40, 90, 160, 250, 360] ...)
+ok   pentagonal bipyramid (J13): pieces of the filled build = F(n+1)(n+2)(2n+3)/6 ([10, 50, 140, 300, 550, 910] ...)
+ok   pentagonal bipyramid (J13): corners of whole shell n = F(9n^2+15n+5)/2 + 2V (n >= 1), 3F + V + 1 (n = 0) ([38, 159, 369, 669, 1059, 1539] ...)
+ok   pentagonal bipyramid (J13): corners of the filled build of depth n = F c(n) - E w(n) + V (n+2) - 1 ([38, 160, 407, 819, 1436, 2298] ...)
+ok   pentagonal bipyramid (J13): control, corner formula with one ray more  [control: fails as it must]
+ok   pentagonal bipyramid (J13): control, shells WITHOUT the turned window pieces have the same corner counts (first difference at n = 1)  [control: fails as it must]
+ok   pentagonal bipyramid (J13): independent recount in exact coordinates (geometry.py), whole shells and filled build 0..8
+ok   pentagonal bipyramid (J13): on every wall the two neighbouring cones show the same faces (filled build, depths 0..6; 105 wall tests)
+ok   pentagonal bipyramid (J13): the same for each whole shell 0..6 alone
+ok   pentagonal bipyramid (J13): control, neighbour without its window pieces shows the same wall faces (depths 1..6)  [control: fails as it must]
+   pieces/shell [10, 40, 90, 160, 250, 360, 490, 640, 810, 1000]
+   pieces filled [10, 50, 140, 300, 550, 910, 1400, 2040, 2850, 3850]
+   corners/shell [38, 159, 369, 669, 1059, 1539, 2109, 2769, 3519, 4359]
+   corners filled [38, 160, 407, 819, 1436, 2298, 3445, 4917, 6754, 8996]
+
+=== snub disphenoid (J84) (F = 12) ===
+ok   snub disphenoid (J84): pieces per whole shell = F(n+1)^2, n = 0..40 ([12, 48, 108, 192, 300, 432] ...)
+ok   snub disphenoid (J84): pieces of the filled build = F(n+1)(n+2)(2n+3)/6 ([12, 60, 168, 360, 660, 1092] ...)
+ok   snub disphenoid (J84): corners of whole shell n = F(9n^2+15n+5)/2 + 2V (n >= 1), 3F + V + 1 (n = 0) ([45, 190, 442, 802, 1270, 1846] ...)
+ok   snub disphenoid (J84): corners of the filled build of depth n = F c(n) - E w(n) + V (n+2) - 1 ([45, 191, 487, 981, 1721, 2755] ...)
+ok   snub disphenoid (J84): control, corner formula with one ray more  [control: fails as it must]
+ok   snub disphenoid (J84): control, shells WITHOUT the turned window pieces have the same corner counts (first difference at n = 1)  [control: fails as it must]
+ok   snub disphenoid (J84): independent recount in exact coordinates (geometry.py), whole shells and filled build 0..8
+ok   snub disphenoid (J84): on every wall the two neighbouring cones show the same faces (filled build, depths 0..6; 126 wall tests)
+ok   snub disphenoid (J84): the same for each whole shell 0..6 alone
+ok   snub disphenoid (J84): control, neighbour without its window pieces shows the same wall faces (depths 1..6)  [control: fails as it must]
+   pieces/shell [12, 48, 108, 192, 300, 432, 588, 768, 972, 1200]
+   pieces filled [12, 60, 168, 360, 660, 1092, 1680, 2448, 3420, 4620]
+   corners/shell [45, 190, 442, 802, 1270, 1846, 2530, 3322, 4222, 5230]
+   corners filled [45, 191, 487, 981, 1721, 2755, 4131, 5897, 8101, 10791]
+
+=== triaugmented triangular prism (J51) (F = 14) ===
+ok   triaugmented triangular prism (J51): pieces per whole shell = F(n+1)^2, n = 0..40 ([14, 56, 126, 224, 350, 504] ...)
+ok   triaugmented triangular prism (J51): pieces of the filled build = F(n+1)(n+2)(2n+3)/6 ([14, 70, 196, 420, 770, 1274] ...)
+ok   triaugmented triangular prism (J51): corners of whole shell n = F(9n^2+15n+5)/2 + 2V (n >= 1), 3F + V + 1 (n = 0) ([52, 221, 515, 935, 1481, 2153] ...)
+ok   triaugmented triangular prism (J51): corners of the filled build of depth n = F c(n) - E w(n) + V (n+2) - 1 ([52, 222, 567, 1143, 2006, 3212] ...)
+ok   triaugmented triangular prism (J51): control, corner formula with one ray more  [control: fails as it must]
+ok   triaugmented triangular prism (J51): control, shells WITHOUT the turned window pieces have the same corner counts (first difference at n = 1)  [control: fails as it must]
+ok   triaugmented triangular prism (J51): independent recount in exact coordinates (geometry.py), whole shells and filled build 0..8
+ok   triaugmented triangular prism (J51): on every wall the two neighbouring cones show the same faces (filled build, depths 0..6; 147 wall tests)
+ok   triaugmented triangular prism (J51): the same for each whole shell 0..6 alone
+ok   triaugmented triangular prism (J51): control, neighbour without its window pieces shows the same wall faces (depths 1..6)  [control: fails as it must]
+   pieces/shell [14, 56, 126, 224, 350, 504, 686, 896, 1134, 1400]
+   pieces filled [14, 70, 196, 420, 770, 1274, 1960, 2856, 3990, 5390]
+   corners/shell [52, 221, 515, 935, 1481, 2153, 2951, 3875, 4925, 6101]
+   corners filled [52, 222, 567, 1143, 2006, 3212, 4817, 6877, 9448, 12586]
+
+=== gyroelongated square bipyramid (J17) (F = 16) ===
+ok   gyroelongated square bipyramid (J17): pieces per whole shell = F(n+1)^2, n = 0..40 ([16, 64, 144, 256, 400, 576] ...)
+ok   gyroelongated square bipyramid (J17): pieces of the filled build = F(n+1)(n+2)(2n+3)/6 ([16, 80, 224, 480, 880, 1456] ...)
+ok   gyroelongated square bipyramid (J17): corners of whole shell n = F(9n^2+15n+5)/2 + 2V (n >= 1), 3F + V + 1 (n = 0) ([59, 252, 588, 1068, 1692, 2460] ...)
+ok   gyroelongated square bipyramid (J17): corners of the filled build of depth n = F c(n) - E w(n) + V (n+2) - 1 ([59, 253, 647, 1305, 2291, 3669] ...)
+ok   gyroelongated square bipyramid (J17): control, corner formula with one ray more  [control: fails as it must]
+ok   gyroelongated square bipyramid (J17): control, shells WITHOUT the turned window pieces have the same corner counts (first difference at n = 1)  [control: fails as it must]
+ok   gyroelongated square bipyramid (J17): independent recount in exact coordinates (geometry.py), whole shells and filled build 0..8
+ok   gyroelongated square bipyramid (J17): on every wall the two neighbouring cones show the same faces (filled build, depths 0..6; 168 wall tests)
+ok   gyroelongated square bipyramid (J17): the same for each whole shell 0..6 alone
+ok   gyroelongated square bipyramid (J17): control, neighbour without its window pieces shows the same wall faces (depths 1..6)  [control: fails as it must]
+   pieces/shell [16, 64, 144, 256, 400, 576, 784, 1024, 1296, 1600]
+   pieces filled [16, 80, 224, 480, 880, 1456, 2240, 3264, 4560, 6160]
+   corners/shell [59, 252, 588, 1068, 1692, 2460, 3372, 4428, 5628, 6972]
+   corners filled [59, 253, 647, 1305, 2291, 3669, 5503, 7857, 10795, 14381]
+
+=== icosahedron (F = 20) ===
+ok   icosahedron: pieces per whole shell = F(n+1)^2, n = 0..40 ([20, 80, 180, 320, 500, 720] ...)
+ok   icosahedron: pieces of the filled build = F(n+1)(n+2)(2n+3)/6 ([20, 100, 280, 600, 1100, 1820] ...)
+ok   icosahedron: corners of whole shell n = F(9n^2+15n+5)/2 + 2V (n >= 1), 3F + V + 1 (n = 0) ([73, 314, 734, 1334, 2114, 3074] ...)
+ok   icosahedron: corners of the filled build of depth n = F c(n) - E w(n) + V (n+2) - 1 ([73, 315, 807, 1629, 2861, 4583] ...)
+ok   icosahedron: control, corner formula with one ray more  [control: fails as it must]
+ok   icosahedron: control, shells WITHOUT the turned window pieces have the same corner counts (first difference at n = 1)  [control: fails as it must]
+ok   icosahedron: independent recount in exact coordinates (geometry.py), whole shells and filled build 0..8
+ok   icosahedron: on every wall the two neighbouring cones show the same faces (filled build, depths 0..6; 210 wall tests)
+ok   icosahedron: the same for each whole shell 0..6 alone
+ok   icosahedron: control, neighbour without its window pieces shows the same wall faces (depths 1..6)  [control: fails as it must]
+   pieces/shell [20, 80, 180, 320, 500, 720, 980, 1280, 1620, 2000]
+   pieces filled [20, 100, 280, 600, 1100, 1820, 2800, 4080, 5700, 7700]
+   corners/shell [73, 314, 734, 1334, 2114, 3074, 4214, 5534, 7034, 8714]
+   corners filled [73, 315, 807, 1629, 2861, 4583, 6875, 9817, 13489, 17971]
+ok   control #126 / 21 Dec study: pieces to depth 3 are T 120, O 240, I 600
+ok   control, 24 Dec study: tetrahedron corners of whole shell n (n >= 1) = its proved formula
+ok   control, 24 Dec study: octahedron corners of whole shell n (n >= 1) = its proved formula
+ok   control, 24 Dec study: icosahedron corners of whole shell n (n >= 1) = its proved formula
+ok   control, 29 Dec pyramids study: octahedron build 8, 40, 112, 240 pieces
+ok   control #126 Theorem 8: icosahedron skins 20, 80, 180, 320 pieces
+ok   one cone: every test point with s1+s2+s3 < d+1 lies in exactly one piece of the filled build, d = 0..3 (1060 points)
+ok   one cone: control, the same with the bound d+2  [control: fails as it must]
+
+88 checks, 0 not as expected; 30.3 s
+FINAL ok

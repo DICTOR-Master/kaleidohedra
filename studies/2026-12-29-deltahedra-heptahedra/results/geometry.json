@@ -1,0 +1,3318 @@
+{
+ "tetrahedron": {
+  "name": "tetrahedron",
+  "field_degree": 2,
+  "field_generators": [
+   "r2"
+  ],
+  "V": 4,
+  "E": 6,
+  "F": 4,
+  "symmetry_order": 24,
+  "rotations": 12,
+  "vertex_orbits": [
+   4
+  ],
+  "centrally_symmetric": false,
+  "centre_vertex_dist2_over_edge2": [
+   "0.375"
+  ],
+  "circumscribed_sphere": true,
+  "face_orbits": [
+   4
+  ],
+  "shapes": [
+   {
+    "faces": 4,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.375",
+     "0.375",
+     "0.375"
+    ],
+    "equal_distances": 3
+   }
+  ],
+  "n_shapes": 1,
+  "faces": [
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    0,
+    2,
+    3
+   ],
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  "face_shape": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "recount_corners_per_whole_shell": [
+   17,
+   66,
+   150,
+   270,
+   426,
+   618,
+   846,
+   1110,
+   1410
+  ],
+  "recount_corners_cumulative": [
+   17,
+   67,
+   167,
+   333,
+   581,
+   927,
+   1387,
+   1977,
+   2713
+  ],
+  "all_pieces_have_mirror_plane": true,
+  "one_shape_colourings": {
+   "all_equal": true,
+   "one_odd_corner_per_face": 0,
+   "three_distinct_per_face": 0
+  },
+  "one_shape_possible_for_some_centre": true,
+  "dihedral_classes": [
+   {
+    "count": 6,
+    "cos": "1/3",
+    "cos_decimal": "0.333333333333333",
+    "theta_deg": "70.5287793655",
+    "cos_minpoly": "3*x - 1"
+   }
+  ],
+  "S_sum_of_dihedral_angles_deg": "423.172676193",
+  "Z_root_of_unity_order": 0,
+  "unity_bound": 12,
+  "dehn_zero": false,
+  "minpoly_2cos2S": "531441*x + 629918",
+  "minpoly_2cos2S_leading": 531441,
+  "Z_numeric_check": "1.9496e-12",
+  "S_as_multiple_of_alpha_mod_piQ": 6,
+  "pieces": [
+   {
+    "faces_of_solid": 4,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "60.0",
+      "60.0",
+      "35.26438968",
+      "60.0",
+      "35.26438968",
+      "35.26438968"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "-1/3",
+      "-1/3",
+      "1/2",
+      "-1/3",
+      "1/2",
+      "1/2"
+     ],
+     "theta0_deg": [
+      "60.0",
+      "60.0",
+      "35.26438968",
+      "60.0",
+      "35.26438968",
+      "35.26438968"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "-1",
+      "-1",
+      "1",
+      "-1",
+      "1",
+      "1"
+     ],
+     "theta0_deg": [
+      "60.0",
+      "60.0",
+      "35.26438968",
+      "60.0",
+      "35.26438968",
+      "35.26438968"
+     ],
+     "all_zero": false
+    }
+   }
+  ],
+  "distinct_distances_per_whole_shell": [
+   3,
+   6,
+   14,
+   16,
+   29,
+   29,
+   47,
+   48,
+   77,
+   69,
+   102,
+   95,
+   131,
+   125,
+   184,
+   158,
+   212,
+   196,
+   254,
+   232,
+   333,
+   274,
+   360,
+   321,
+   415
+  ],
+  "gram_classes": 1
+ },
+ "triangular bipyramid (J12)": {
+  "name": "triangular bipyramid (J12)",
+  "field_degree": 2,
+  "field_generators": [
+   "r2"
+  ],
+  "V": 5,
+  "E": 9,
+  "F": 6,
+  "symmetry_order": 12,
+  "rotations": 6,
+  "vertex_orbits": [
+   2,
+   3
+  ],
+  "centrally_symmetric": false,
+  "centre_vertex_dist2_over_edge2": [
+   "0.333333333333333",
+   "0.666666666666667"
+  ],
+  "circumscribed_sphere": false,
+  "face_orbits": [
+   6
+  ],
+  "shapes": [
+   {
+    "faces": 6,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.333333333333333",
+     "0.333333333333333",
+     "0.666666666666667"
+    ],
+    "equal_distances": 2
+   }
+  ],
+  "n_shapes": 1,
+  "faces": [
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    0,
+    2,
+    3
+   ],
+   [
+    1,
+    2,
+    4
+   ],
+   [
+    1,
+    3,
+    4
+   ],
+   [
+    2,
+    3,
+    4
+   ]
+  ],
+  "face_shape": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "recount_corners_per_whole_shell": [
+   24,
+   97,
+   223,
+   403,
+   637,
+   925,
+   1267,
+   1663,
+   2113
+  ],
+  "recount_corners_cumulative": [
+   24,
+   98,
+   247,
+   495,
+   866,
+   1384,
+   2073,
+   2957,
+   4060
+  ],
+  "all_pieces_have_mirror_plane": true,
+  "one_shape_colourings": {
+   "all_equal": false,
+   "one_odd_corner_per_face": 1,
+   "three_distinct_per_face": 0
+  },
+  "one_shape_possible_for_some_centre": true,
+  "dihedral_classes": [
+   {
+    "count": 6,
+    "cos": "1/3",
+    "cos_decimal": "0.333333333333333",
+    "theta_deg": "70.5287793655",
+    "cos_minpoly": "3*x - 1"
+   },
+   {
+    "count": 3,
+    "cos": "-7/9",
+    "cos_decimal": "-0.777777777777778",
+    "theta_deg": "141.057558731",
+    "cos_minpoly": "9*x + 7"
+   }
+  ],
+  "S_sum_of_dihedral_angles_deg": "846.345352386",
+  "Z_root_of_unity_order": 0,
+  "unity_bound": 12,
+  "dehn_zero": false,
+  "minpoly_2cos2S": "282429536481*x + 168062386238",
+  "minpoly_2cos2S_leading": 282429536481,
+  "Z_numeric_check": "3.8992e-12",
+  "S_as_multiple_of_alpha_mod_piQ": 12,
+  "pieces": [
+   {
+    "faces_of_solid": 6,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "70.52877937",
+      "60.0",
+      "35.26438968",
+      "35.26438968"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "1/2",
+      "-1/3",
+      "1/2",
+      "1/2"
+     ],
+     "theta0_deg": [
+      "70.52877937",
+      "60.0",
+      "35.26438968",
+      "35.26438968"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "1",
+      "-1",
+      "1",
+      "1"
+     ],
+     "theta0_deg": [
+      "70.52877937",
+      "60.0",
+      "35.26438968",
+      "35.26438968"
+     ],
+     "all_zero": false
+    }
+   }
+  ],
+  "distinct_distances_per_whole_shell": [
+   6,
+   15,
+   27,
+   37,
+   57,
+   84,
+   100,
+   131,
+   166,
+   182,
+   229,
+   282,
+   284,
+   333,
+   423,
+   437,
+   496,
+   589,
+   591,
+   663,
+   803,
+   734,
+   820,
+   1022,
+   989
+  ],
+  "gram_classes": 1
+ },
+ "octahedron": {
+  "name": "octahedron",
+  "field_degree": 2,
+  "field_generators": [
+   "r2"
+  ],
+  "V": 6,
+  "E": 12,
+  "F": 8,
+  "symmetry_order": 48,
+  "rotations": 24,
+  "vertex_orbits": [
+   6
+  ],
+  "centrally_symmetric": true,
+  "centre_vertex_dist2_over_edge2": [
+   "0.5"
+  ],
+  "circumscribed_sphere": true,
+  "face_orbits": [
+   8
+  ],
+  "shapes": [
+   {
+    "faces": 8,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.5",
+     "0.5",
+     "0.5"
+    ],
+    "equal_distances": 3
+   }
+  ],
+  "n_shapes": 1,
+  "faces": [
+   [
+    0,
+    2,
+    4
+   ],
+   [
+    0,
+    2,
+    5
+   ],
+   [
+    0,
+    3,
+    4
+   ],
+   [
+    0,
+    3,
+    5
+   ],
+   [
+    1,
+    2,
+    4
+   ],
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    1,
+    3,
+    4
+   ],
+   [
+    1,
+    3,
+    5
+   ]
+  ],
+  "face_shape": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "recount_corners_per_whole_shell": [
+   31,
+   128,
+   296,
+   536,
+   848,
+   1232,
+   1688,
+   2216,
+   2816
+  ],
+  "recount_corners_cumulative": [
+   31,
+   129,
+   327,
+   657,
+   1151,
+   1841,
+   2759,
+   3937,
+   5407
+  ],
+  "all_pieces_have_mirror_plane": true,
+  "one_shape_colourings": {
+   "all_equal": true,
+   "one_odd_corner_per_face": 3,
+   "three_distinct_per_face": 2
+  },
+  "one_shape_possible_for_some_centre": true,
+  "dihedral_classes": [
+   {
+    "count": 12,
+    "cos": "-1/3",
+    "cos_decimal": "-0.333333333333333",
+    "theta_deg": "109.471220634",
+    "cos_minpoly": "3*x + 1"
+   }
+  ],
+  "S_sum_of_dihedral_angles_deg": "1313.65464761",
+  "Z_root_of_unity_order": 0,
+  "unity_bound": 12,
+  "dehn_zero": false,
+  "minpoly_2cos2S": "282429536481*x + 168062386238",
+  "minpoly_2cos2S_leading": 282429536481,
+  "Z_numeric_check": "2.0554e-10",
+  "S_as_multiple_of_alpha_mod_piQ": -12,
+  "pieces": [
+   {
+    "faces_of_solid": 8,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "54.73561032",
+      "54.73561032",
+      "54.73561032"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     "theta0_deg": [
+      "54.73561032",
+      "54.73561032",
+      "54.73561032"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "1",
+      "1",
+      "1"
+     ],
+     "theta0_deg": [
+      "54.73561032",
+      "54.73561032",
+      "54.73561032"
+     ],
+     "all_zero": false
+    }
+   }
+  ],
+  "distinct_distances_per_whole_shell": [
+   3,
+   8,
+   13,
+   18,
+   25,
+   33,
+   42,
+   51,
+   64,
+   70,
+   87,
+   101,
+   115,
+   130,
+   141,
+   159,
+   183,
+   202,
+   218,
+   233,
+   271,
+   275,
+   307,
+   333,
+   343
+  ],
+  "gram_classes": 1
+ },
+ "pentagonal bipyramid (J13)": {
+  "name": "pentagonal bipyramid (J13)",
+  "field_degree": 4,
+  "field_generators": [
+   "r5",
+   "u"
+  ],
+  "V": 7,
+  "E": 15,
+  "F": 10,
+  "symmetry_order": 20,
+  "rotations": 10,
+  "vertex_orbits": [
+   5,
+   2
+  ],
+  "centrally_symmetric": false,
+  "centre_vertex_dist2_over_edge2": [
+   "0.276393202250021",
+   "0.723606797749979"
+  ],
+  "circumscribed_sphere": false,
+  "face_orbits": [
+   10
+  ],
+  "shapes": [
+   {
+    "faces": 10,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.276393202250021",
+     "0.723606797749979",
+     "0.723606797749979"
+    ],
+    "equal_distances": 2
+   }
+  ],
+  "n_shapes": 1,
+  "faces": [
+   [
+    0,
+    1,
+    5
+   ],
+   [
+    0,
+    1,
+    6
+   ],
+   [
+    0,
+    4,
+    5
+   ],
+   [
+    0,
+    4,
+    6
+   ],
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    1,
+    2,
+    6
+   ],
+   [
+    2,
+    3,
+    5
+   ],
+   [
+    2,
+    3,
+    6
+   ],
+   [
+    3,
+    4,
+    5
+   ],
+   [
+    3,
+    4,
+    6
+   ]
+  ],
+  "face_shape": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "recount_corners_per_whole_shell": [
+   38,
+   159,
+   369,
+   669,
+   1059,
+   1539,
+   2109,
+   2769,
+   3519
+  ],
+  "recount_corners_cumulative": [
+   38,
+   160,
+   407,
+   819,
+   1436,
+   2298,
+   3445,
+   4917,
+   6754
+  ],
+  "all_pieces_have_mirror_plane": true,
+  "one_shape_colourings": {
+   "all_equal": false,
+   "one_odd_corner_per_face": 1,
+   "three_distinct_per_face": 0
+  },
+  "one_shape_possible_for_some_centre": true,
+  "dihedral_classes": [
+   {
+    "count": 5,
+    "cos": "-1/3 + 4/15*r5",
+    "cos_decimal": "0.262951460666611",
+    "theta_deg": "74.7547362813",
+    "cos_minpoly": "45*x**2 + 30*x - 11"
+   },
+   {
+    "count": 10,
+    "cos": "-1/3*r5",
+    "cos_decimal": "-0.74535599249993",
+    "theta_deg": "138.189685104",
+    "cos_minpoly": "9*x**2 - 5"
+   }
+  ],
+  "S_sum_of_dihedral_angles_deg": "1755.67053245",
+  "Z_root_of_unity_order": 0,
+  "unity_bound": 30,
+  "dehn_zero": false,
+  "minpoly_2cos2S": "413976155031408237444281574228515625*x**2 + 124964920875494600735478626367337500*x - 6756329606976171702110587051132124",
+  "minpoly_2cos2S_leading": 413976155031408237444281574228515625,
+  "Z_numeric_check": "7.7178e-11",
+  "pieces": [
+   {
+    "faces_of_solid": 10,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "72.0",
+      "69.09484255",
+      "69.09484255",
+      "37.37736814"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "1/3",
+      "1/2",
+      "1/2",
+      "1/2"
+     ],
+     "theta0_deg": [
+      "72.0",
+      "69.09484255",
+      "69.09484255",
+      "37.37736814"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "theta0_deg": [
+      "72.0",
+      "69.09484255",
+      "69.09484255",
+      "37.37736814"
+     ],
+     "all_zero": false
+    }
+   }
+  ],
+  "distinct_distances_per_whole_shell": [
+   6,
+   18,
+   34,
+   55,
+   80,
+   110,
+   144,
+   183,
+   226,
+   274,
+   326,
+   383,
+   444,
+   510,
+   579,
+   655,
+   734,
+   818,
+   906,
+   999,
+   1095,
+   1198,
+   1304,
+   1415,
+   1529
+  ],
+  "gram_classes": 1
+ },
+ "snub disphenoid (J84)": {
+  "name": "snub disphenoid (J84)",
+  "field_degree": 6,
+  "field_generators": [
+   "q",
+   "r"
+  ],
+  "V": 8,
+  "E": 18,
+  "F": 12,
+  "symmetry_order": 8,
+  "rotations": 4,
+  "vertex_orbits": [
+   4,
+   4
+  ],
+  "centrally_symmetric": false,
+  "centre_vertex_dist2_over_edge2": [
+   "0.457744442643956",
+   "0.864547693968121"
+  ],
+  "circumscribed_sphere": false,
+  "face_orbits": [
+   8,
+   4
+  ],
+  "shapes": [
+   {
+    "faces": 8,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.457744442643956",
+     "0.457744442643956",
+     "0.864547693968121"
+    ],
+    "equal_distances": 2
+   },
+   {
+    "faces": 4,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.457744442643956",
+     "0.864547693968121",
+     "0.864547693968121"
+    ],
+    "equal_distances": 2
+   }
+  ],
+  "n_shapes": 2,
+  "faces": [
+   [
+    0,
+    2,
+    4
+   ],
+   [
+    0,
+    2,
+    6
+   ],
+   [
+    0,
+    3,
+    4
+   ],
+   [
+    0,
+    3,
+    7
+   ],
+   [
+    0,
+    6,
+    7
+   ],
+   [
+    1,
+    2,
+    5
+   ],
+   [
+    1,
+    2,
+    6
+   ],
+   [
+    1,
+    3,
+    5
+   ],
+   [
+    1,
+    3,
+    7
+   ],
+   [
+    1,
+    6,
+    7
+   ],
+   [
+    2,
+    4,
+    5
+   ],
+   [
+    3,
+    4,
+    5
+   ]
+  ],
+  "face_shape": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "recount_corners_per_whole_shell": [
+   45,
+   190,
+   442,
+   802,
+   1270,
+   1846,
+   2530,
+   3322,
+   4222
+  ],
+  "recount_corners_cumulative": [
+   45,
+   191,
+   487,
+   981,
+   1721,
+   2755,
+   4131,
+   5897,
+   8101
+  ],
+  "all_pieces_have_mirror_plane": true,
+  "one_shape_colourings": {
+   "all_equal": false,
+   "one_odd_corner_per_face": 0,
+   "three_distinct_per_face": 0
+  },
+  "one_shape_possible_for_some_centre": false,
+  "dihedral_classes": [
+   {
+    "count": 6,
+    "cos": "-1/3 + 4/3*q",
+    "cos_decimal": "-0.107970360767766",
+    "theta_deg": "96.198328941",
+    "cos_minpoly": "27*x**3 + 225*x**2 + 237*x + 23"
+   },
+   {
+    "count": 8,
+    "cos": "-3*q - 2/3*q^2",
+    "cos_decimal": "-0.526112364298873",
+    "theta_deg": "121.743157297",
+    "cos_minpoly": "27*x**3 + 27*x**2 - 75*x - 43"
+   },
+   {
+    "count": 4,
+    "cos": "-1/3 - 11/3*q - 2/3*q^2",
+    "cos_decimal": "-0.972127183914991",
+    "theta_deg": "166.440552298",
+    "cos_minpoly": "27*x**3 - 45*x**2 - 24*x + 44"
+   }
+  ],
+  "S_sum_of_dihedral_angles_deg": "2216.89744121",
+  "Z_root_of_unity_order": 0,
+  "unity_bound": 42,
+  "dehn_zero": false,
+  "minpoly_2cos2S": "3381391913522726342930221472392241170198527451848561*x**3 - 9343915795418759355562395870358793330392114522009180710*x**2 + 57526538881377615985697802625951349317159339419205496652*x + 52505619491554965351416101628006092337728179874103922296",
+  "minpoly_2cos2S_leading": 3381391913522726342930221472392241170198527451848561,
+  "Z_numeric_check": "1.5696e-10",
+  "pieces": [
+   {
+    "faces_of_solid": 8,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "80.26902571",
+      "73.09965504",
+      "48.09916447",
+      "73.09965504",
+      "48.09916447",
+      "83.22027615"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "-1/3",
+      "1/3",
+      "1/2",
+      "1/3",
+      "1/2",
+      "1/2"
+     ],
+     "theta0_deg": [
+      "80.26902571",
+      "73.09965504",
+      "48.09916447",
+      "73.09965504",
+      "48.09916447",
+      "83.22027615"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "-1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "theta0_deg": [
+      "80.26902571",
+      "73.09965504",
+      "48.09916447",
+      "73.09965504",
+      "48.09916447",
+      "83.22027615"
+     ],
+     "all_zero": false
+    }
+   },
+   {
+    "faces_of_solid": 4,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "80.26902571",
+      "80.26902571",
+      "48.09916447",
+      "67.60137986",
+      "73.64399283",
+      "73.64399283"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/3",
+      "1/2",
+      "1/2"
+     ],
+     "theta0_deg": [
+      "80.26902571",
+      "80.26902571",
+      "48.09916447",
+      "67.60137986",
+      "73.64399283",
+      "73.64399283"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "theta0_deg": [
+      "80.26902571",
+      "80.26902571",
+      "48.09916447",
+      "67.60137986",
+      "73.64399283",
+      "73.64399283"
+     ],
+     "all_zero": false
+    }
+   }
+  ],
+  "distinct_distances_per_whole_shell": [
+   7,
+   25,
+   50,
+   84,
+   127,
+   184,
+   240,
+   311,
+   393,
+   479,
+   574,
+   684,
+   789,
+   922,
+   1058,
+   1195,
+   1331,
+   1509,
+   1670,
+   1852,
+   2047,
+   2228,
+   2426,
+   2655,
+   2857
+  ],
+  "gram_classes": 2
+ },
+ "triaugmented triangular prism (J51)": {
+  "name": "triaugmented triangular prism (J51)",
+  "field_degree": 4,
+  "field_generators": [
+   "r2",
+   "r3"
+  ],
+  "V": 9,
+  "E": 21,
+  "F": 14,
+  "symmetry_order": 12,
+  "rotations": 6,
+  "vertex_orbits": [
+   6,
+   3
+  ],
+  "centrally_symmetric": false,
+  "centre_vertex_dist2_over_edge2": [
+   "0.583333333333333",
+   "0.991581623797196"
+  ],
+  "circumscribed_sphere": false,
+  "face_orbits": [
+   2,
+   6,
+   6
+  ],
+  "shapes": [
+   {
+    "faces": 2,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.583333333333333",
+     "0.583333333333333",
+     "0.583333333333333"
+    ],
+    "equal_distances": 3
+   },
+   {
+    "faces": 12,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.583333333333333",
+     "0.583333333333333",
+     "0.991581623797196"
+    ],
+    "equal_distances": 2
+   }
+  ],
+  "n_shapes": 2,
+  "faces": [
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    0,
+    1,
+    6
+   ],
+   [
+    0,
+    2,
+    8
+   ],
+   [
+    0,
+    3,
+    6
+   ],
+   [
+    0,
+    3,
+    8
+   ],
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    1,
+    4,
+    6
+   ],
+   [
+    1,
+    4,
+    7
+   ],
+   [
+    2,
+    5,
+    7
+   ],
+   [
+    2,
+    5,
+    8
+   ],
+   [
+    3,
+    4,
+    5
+   ],
+   [
+    3,
+    4,
+    6
+   ],
+   [
+    3,
+    5,
+    8
+   ],
+   [
+    4,
+    5,
+    7
+   ]
+  ],
+  "face_shape": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1
+  ],
+  "recount_corners_per_whole_shell": [
+   52,
+   221,
+   515,
+   935,
+   1481,
+   2153,
+   2951,
+   3875,
+   4925
+  ],
+  "recount_corners_cumulative": [
+   52,
+   222,
+   567,
+   1143,
+   2006,
+   3212,
+   4817,
+   6877,
+   9448
+  ],
+  "all_pieces_have_mirror_plane": true,
+  "one_shape_colourings": {
+   "all_equal": false,
+   "one_odd_corner_per_face": 0,
+   "three_distinct_per_face": 0
+  },
+  "one_shape_possible_for_some_centre": false,
+  "dihedral_classes": [
+   {
+    "count": 12,
+    "cos": "-1/3",
+    "cos_decimal": "-0.333333333333333",
+    "theta_deg": "109.471220634",
+    "cos_minpoly": "3*x + 1"
+   },
+   {
+    "count": 6,
+    "cos": "-1/3*r2*r3",
+    "cos_decimal": "-0.816496580927726",
+    "theta_deg": "144.735610317",
+    "cos_minpoly": "3*x**2 - 2"
+   },
+   {
+    "count": 3,
+    "cos": "-1/6 - 1/3*r2*r3",
+    "cos_decimal": "-0.983163247594393",
+    "theta_deg": "169.471220634",
+    "cos_minpoly": "36*x**2 + 12*x - 23"
+   }
+  ],
+  "S_sum_of_dihedral_angles_deg": "2690.48197141",
+  "Z_root_of_unity_order": 0,
+  "unity_bound": 30,
+  "dehn_zero": false,
+  "minpoly_2cos2S": "150094635296999121*x - 283772970975307042",
+  "minpoly_2cos2S_leading": 150094635296999121,
+  "Z_numeric_check": "3.0831e-10",
+  "S_as_multiple_of_alpha_mod_piQ": -18,
+  "pieces": [
+   {
+    "faces_of_solid": 2,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "82.81924422",
+      "82.81924422",
+      "60.0",
+      "82.81924422",
+      "60.0",
+      "60.0"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/3",
+      "1/2",
+      "1/2"
+     ],
+     "theta0_deg": [
+      "82.81924422",
+      "82.81924422",
+      "60.0",
+      "82.81924422",
+      "60.0",
+      "60.0"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "theta0_deg": [
+      "82.81924422",
+      "82.81924422",
+      "60.0",
+      "82.81924422",
+      "60.0",
+      "60.0"
+     ],
+     "all_zero": false
+    }
+   },
+   {
+    "faces_of_solid": 12,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "69.29518895",
+      "54.73561032",
+      "69.29518895",
+      "54.73561032",
+      "84.73561032"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "1/3",
+      "1/2",
+      "1/3",
+      "1/2",
+      "1/2"
+     ],
+     "theta0_deg": [
+      "69.29518895",
+      "54.73561032",
+      "69.29518895",
+      "54.73561032",
+      "84.73561032"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "theta0_deg": [
+      "69.29518895",
+      "54.73561032",
+      "69.29518895",
+      "54.73561032",
+      "84.73561032"
+     ],
+     "all_zero": false
+    }
+   }
+  ],
+  "distinct_distances_per_whole_shell": [
+   6,
+   20,
+   39,
+   63,
+   94,
+   127,
+   170,
+   219,
+   264,
+   329,
+   395,
+   448,
+   536,
+   619,
+   679,
+   796,
+   895,
+   970,
+   1103,
+   1222,
+   1302,
+   1460,
+   1595,
+   1676,
+   1870
+  ],
+  "gram_classes": 2
+ },
+ "gyroelongated square bipyramid (J17)": {
+  "name": "gyroelongated square bipyramid (J17)",
+  "field_degree": 4,
+  "field_generators": [
+   "g"
+  ],
+  "V": 10,
+  "E": 24,
+  "F": 16,
+  "symmetry_order": 16,
+  "rotations": 8,
+  "vertex_orbits": [
+   8,
+   2
+  ],
+  "centrally_symmetric": false,
+  "centre_vertex_dist2_over_edge2": [
+   "0.676776695296637",
+   "1.271380252798"
+  ],
+  "circumscribed_sphere": false,
+  "face_orbits": [
+   8,
+   8
+  ],
+  "shapes": [
+   {
+    "faces": 8,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.676776695296637",
+     "0.676776695296637",
+     "0.676776695296637"
+    ],
+    "equal_distances": 3
+   },
+   {
+    "faces": 8,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.676776695296637",
+     "0.676776695296637",
+     "1.271380252798"
+    ],
+    "equal_distances": 2
+   }
+  ],
+  "n_shapes": 2,
+  "faces": [
+   [
+    0,
+    1,
+    4
+   ],
+   [
+    0,
+    1,
+    8
+   ],
+   [
+    0,
+    2,
+    6
+   ],
+   [
+    0,
+    2,
+    8
+   ],
+   [
+    0,
+    4,
+    6
+   ],
+   [
+    1,
+    3,
+    7
+   ],
+   [
+    1,
+    3,
+    8
+   ],
+   [
+    1,
+    4,
+    7
+   ],
+   [
+    2,
+    3,
+    5
+   ],
+   [
+    2,
+    3,
+    8
+   ],
+   [
+    2,
+    5,
+    6
+   ],
+   [
+    3,
+    5,
+    7
+   ],
+   [
+    4,
+    6,
+    9
+   ],
+   [
+    4,
+    7,
+    9
+   ],
+   [
+    5,
+    6,
+    9
+   ],
+   [
+    5,
+    7,
+    9
+   ]
+  ],
+  "face_shape": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "recount_corners_per_whole_shell": [
+   59,
+   252,
+   588,
+   1068,
+   1692,
+   2460,
+   3372,
+   4428,
+   5628
+  ],
+  "recount_corners_cumulative": [
+   59,
+   253,
+   647,
+   1305,
+   2291,
+   3669,
+   5503,
+   7857,
+   10795
+  ],
+  "all_pieces_have_mirror_plane": true,
+  "one_shape_colourings": {
+   "all_equal": false,
+   "one_odd_corner_per_face": 0,
+   "three_distinct_per_face": 0
+  },
+  "one_shape_possible_for_some_centre": false,
+  "dihedral_classes": [
+   {
+    "count": 8,
+    "cos": "-1/3",
+    "cos_decimal": "-0.333333333333333",
+    "theta_deg": "109.471220634",
+    "cos_minpoly": "3*x + 1"
+   },
+   {
+    "count": 8,
+    "cos": "1/3 - 2/3*g^2",
+    "cos_decimal": "-0.60947570824873",
+    "theta_deg": "127.551602906",
+    "cos_minpoly": "9*x**2 - 6*x - 7"
+   },
+   {
+    "count": 8,
+    "cos": "1/3 - 2/3*g - 1/3*g^2",
+    "cos_decimal": "-0.930875930792846",
+    "theta_deg": "158.571770797",
+    "cos_minpoly": "9*x**4 - 12*x**3 + 2*x**2 + 12*x - 7"
+   }
+  ],
+  "S_sum_of_dihedral_angles_deg": "3164.7567547",
+  "Z_root_of_unity_order": 0,
+  "unity_bound": 30,
+  "dehn_zero": false,
+  "minpoly_2cos2S": "6362685441135942358474828762538534230890216321*x**4 + 30982676812520628890242963057526853875747892216*x**3 + 417774130947979451860328386904996492346100704280*x**2 - 225690847065142092411641530417043679169632604192*x - 1553394442130477567498322625663613308830752212976",
+  "minpoly_2cos2S_leading": 6362685441135942358474828762538534230890216321,
+  "Z_numeric_check": "6.0292e-11",
+  "S_as_multiple_of_alpha_mod_piQ": null,
+  "pieces": [
+   {
+    "faces_of_solid": 8,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "78.04714411",
+      "78.04714411",
+      "63.77580145",
+      "78.04714411",
+      "63.77580145",
+      "63.77580145"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/3",
+      "1/2",
+      "1/2"
+     ],
+     "theta0_deg": [
+      "78.04714411",
+      "78.04714411",
+      "63.77580145",
+      "78.04714411",
+      "63.77580145",
+      "63.77580145"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "theta0_deg": [
+      "78.04714411",
+      "78.04714411",
+      "63.77580145",
+      "78.04714411",
+      "63.77580145",
+      "63.77580145"
+     ],
+     "all_zero": false
+    }
+   },
+   {
+    "faces_of_solid": 8,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "62.92928384",
+      "54.73561032",
+      "62.92928384",
+      "54.73561032",
+      "85.20403066"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "1/3",
+      "1/2",
+      "1/3",
+      "1/2",
+      "-1/2"
+     ],
+     "theta0_deg": [
+      "62.92928384",
+      "54.73561032",
+      "62.92928384",
+      "54.73561032",
+      "85.20403066"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "-1"
+     ],
+     "theta0_deg": [
+      "62.92928384",
+      "54.73561032",
+      "62.92928384",
+      "54.73561032",
+      "85.20403066"
+     ],
+     "all_zero": false
+    }
+   }
+  ],
+  "distinct_distances_per_whole_shell": [
+   6,
+   20,
+   39,
+   63,
+   94,
+   132,
+   170,
+   219,
+   276,
+   329,
+   395,
+   473,
+   536,
+   619,
+   719,
+   796,
+   895,
+   1018,
+   1103,
+   1222,
+   1366,
+   1460,
+   1595,
+   1766,
+   1870
+  ],
+  "gram_classes": 2
+ },
+ "icosahedron": {
+  "name": "icosahedron",
+  "field_degree": 2,
+  "field_generators": [
+   "r5"
+  ],
+  "V": 12,
+  "E": 30,
+  "F": 20,
+  "symmetry_order": 120,
+  "rotations": 60,
+  "vertex_orbits": [
+   12
+  ],
+  "centrally_symmetric": true,
+  "centre_vertex_dist2_over_edge2": [
+   "0.904508497187474"
+  ],
+  "circumscribed_sphere": true,
+  "face_orbits": [
+   20
+  ],
+  "shapes": [
+   {
+    "faces": 20,
+    "mirror_plane": true,
+    "hand": 0,
+    "centre_corner_dist2_over_edge2": [
+     "0.904508497187474",
+     "0.904508497187474",
+     "0.904508497187474"
+    ],
+    "equal_distances": 3
+   }
+  ],
+  "n_shapes": 1,
+  "faces": [
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    0,
+    1,
+    7
+   ],
+   [
+    0,
+    2,
+    6
+   ],
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    0,
+    5,
+    7
+   ],
+   [
+    1,
+    2,
+    8
+   ],
+   [
+    1,
+    3,
+    7
+   ],
+   [
+    1,
+    3,
+    8
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    2,
+    4,
+    8
+   ],
+   [
+    3,
+    7,
+    11
+   ],
+   [
+    3,
+    8,
+    9
+   ],
+   [
+    3,
+    9,
+    11
+   ],
+   [
+    4,
+    6,
+    10
+   ],
+   [
+    4,
+    8,
+    9
+   ],
+   [
+    4,
+    9,
+    10
+   ],
+   [
+    5,
+    6,
+    10
+   ],
+   [
+    5,
+    7,
+    11
+   ],
+   [
+    5,
+    10,
+    11
+   ],
+   [
+    9,
+    10,
+    11
+   ]
+  ],
+  "face_shape": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "recount_corners_per_whole_shell": [
+   73,
+   314,
+   734,
+   1334,
+   2114,
+   3074,
+   4214,
+   5534,
+   7034
+  ],
+  "recount_corners_cumulative": [
+   73,
+   315,
+   807,
+   1629,
+   2861,
+   4583,
+   6875,
+   9817,
+   13489
+  ],
+  "all_pieces_have_mirror_plane": true,
+  "one_shape_colourings": {
+   "all_equal": true,
+   "one_odd_corner_per_face": 0,
+   "three_distinct_per_face": 0
+  },
+  "one_shape_possible_for_some_centre": true,
+  "dihedral_classes": [
+   {
+    "count": 30,
+    "cos": "-1/3*r5",
+    "cos_decimal": "-0.74535599249993",
+    "theta_deg": "138.189685104",
+    "cos_minpoly": "9*x**2 - 5"
+   }
+  ],
+  "S_sum_of_dihedral_angles_deg": "4145.69055312",
+  "Z_root_of_unity_order": 0,
+  "unity_bound": 12,
+  "dehn_zero": false,
+  "minpoly_2cos2S": "42391158275216203514294433201*x - 83115182548909857530437114402",
+  "minpoly_2cos2S_leading": 42391158275216203514294433201,
+  "Z_numeric_check": "2.3185e-10",
+  "pieces": [
+   {
+    "faces_of_solid": 20,
+    "heptahedron": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "theta0_deg": [
+      "72.0",
+      "72.0",
+      "69.09484255",
+      "72.0",
+      "69.09484255",
+      "69.09484255"
+     ],
+     "all_zero": true
+    },
+    "control_cut_quarter": {
+     "faces": [
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6
+     ],
+     "n_vertices": 10,
+     "n_edges": 15,
+     "coefficients": [
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/3",
+      "1/2",
+      "1/2"
+     ],
+     "theta0_deg": [
+      "72.0",
+      "72.0",
+      "69.09484255",
+      "72.0",
+      "69.09484255",
+      "69.09484255"
+     ],
+     "all_zero": false
+    },
+    "control_uncut": {
+     "faces": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "n_vertices": 4,
+     "n_edges": 6,
+     "coefficients": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "theta0_deg": [
+      "72.0",
+      "72.0",
+      "69.09484255",
+      "72.0",
+      "69.09484255",
+      "69.09484255"
+     ],
+     "all_zero": false
+    }
+   }
+  ],
+  "distinct_distances_per_whole_shell": [
+   3,
+   8,
+   14,
+   20,
+   29,
+   40,
+   47,
+   60,
+   77,
+   85,
+   102,
+   126,
+   131,
+   151,
+   184,
+   189,
+   212,
+   254,
+   254,
+   283,
+   333,
+   328,
+   360,
+   423,
+   415
+  ],
+  "gram_classes": 1
+ },
+ "_checks": [
+  {
+   "name": "tetrahedron: coordinate field is a field",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: convex, every vertex on the hull, Euler V - E + F = 2 (4, 6, 4)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: all faces triangles, all edges of one length (deltahedron)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: symmetry group of order 24 (12 rotations) fixes exactly one point, the centre O = centroid of the vertices",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: O strictly inside (on the inner side of every face plane)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: Dehn invariant NOT zero (exp(2iS) is not a root of unity)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: 2cos(2S) is not an algebraic integer (leading coefficient 531441): second proof",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: piece (4 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: piece (4 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: control, corners cut at a quarter: coefficients all 0 (-1/3, -1/3, 1/2, -1/3, 1/2, 1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: control, uncut tetrahedron: coefficients all 0 (-1, -1, 1, -1, 1, 1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): coordinate field is a field",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): convex, every vertex on the hull, Euler V - E + F = 2 (5, 9, 6)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): all faces triangles, all edges of one length (deltahedron)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): symmetry group of order 12 (6 rotations) fixes exactly one point, the centre O = centroid of the vertices",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): O strictly inside (on the inner side of every face plane)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): Dehn invariant NOT zero (exp(2iS) is not a root of unity)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): 2cos(2S) is not an algebraic integer (leading coefficient 282429536481): second proof",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): piece (6 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): piece (6 faces): Dehn invariant 0, every edge-class coefficient 0 (4 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): control, corners cut at a quarter: coefficients all 0 (1/2, -1/3, 1/2, 1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): control, uncut tetrahedron: coefficients all 0 (1, -1, 1, 1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: coordinate field is a field",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: convex, every vertex on the hull, Euler V - E + F = 2 (6, 12, 8)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: all faces triangles, all edges of one length (deltahedron)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: symmetry group of order 48 (24 rotations) fixes exactly one point, the centre O = centroid of the vertices",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: O strictly inside (on the inner side of every face plane)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: Dehn invariant NOT zero (exp(2iS) is not a root of unity)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: 2cos(2S) is not an algebraic integer (leading coefficient 282429536481): second proof",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: piece (8 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: piece (8 faces): Dehn invariant 0, every edge-class coefficient 0 (3 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: control, corners cut at a quarter: coefficients all 0 (1/2, 1/2, 1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: control, uncut tetrahedron: coefficients all 0 (1, 1, 1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): coordinate field is a field",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): convex, every vertex on the hull, Euler V - E + F = 2 (7, 15, 10)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): all faces triangles, all edges of one length (deltahedron)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): symmetry group of order 20 (10 rotations) fixes exactly one point, the centre O = centroid of the vertices",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): O strictly inside (on the inner side of every face plane)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): Dehn invariant NOT zero (exp(2iS) is not a root of unity)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): 2cos(2S) is not an algebraic integer (leading coefficient 413976155031408237444281574228515625): second proof",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): piece (10 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): piece (10 faces): Dehn invariant 0, every edge-class coefficient 0 (4 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): control, corners cut at a quarter: coefficients all 0 (1/3, 1/2, 1/2, 1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): coordinate field is a field",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): convex, every vertex on the hull, Euler V - E + F = 2 (8, 18, 12)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): all faces triangles, all edges of one length (deltahedron)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): symmetry group of order 8 (4 rotations) fixes exactly one point, the centre O = centroid of the vertices",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): O strictly inside (on the inner side of every face plane)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): Dehn invariant NOT zero (exp(2iS) is not a root of unity)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): 2cos(2S) is not an algebraic integer (leading coefficient 3381391913522726342930221472392241170198527451848561): second proof",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): piece (8 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): piece (8 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): control, corners cut at a quarter: coefficients all 0 (-1/3, 1/3, 1/2, 1/3, 1/2, 1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): control, uncut tetrahedron: coefficients all 0 (-1, 1, 1, 1, 1, 1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): piece (4 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): piece (4 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): control, corners cut at a quarter: coefficients all 0 (1/3, 1/3, 1/2, 1/3, 1/2, 1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, 1, 1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): coordinate field is a field",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): convex, every vertex on the hull, Euler V - E + F = 2 (9, 21, 14)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): all faces triangles, all edges of one length (deltahedron)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): symmetry group of order 12 (6 rotations) fixes exactly one point, the centre O = centroid of the vertices",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): O strictly inside (on the inner side of every face plane)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): Dehn invariant NOT zero (exp(2iS) is not a root of unity)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): 2cos(2S) is not an algebraic integer (leading coefficient 150094635296999121): second proof",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): piece (2 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): piece (2 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): control, corners cut at a quarter: coefficients all 0 (1/3, 1/3, 1/2, 1/3, 1/2, 1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, 1, 1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): piece (12 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): piece (12 faces): Dehn invariant 0, every edge-class coefficient 0 (5 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): control, corners cut at a quarter: coefficients all 0 (1/3, 1/2, 1/3, 1/2, 1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, 1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): coordinate field is a field",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): convex, every vertex on the hull, Euler V - E + F = 2 (10, 24, 16)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): all faces triangles, all edges of one length (deltahedron)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): symmetry group of order 16 (8 rotations) fixes exactly one point, the centre O = centroid of the vertices",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): O strictly inside (on the inner side of every face plane)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): Dehn invariant NOT zero (exp(2iS) is not a root of unity)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): 2cos(2S) is not an algebraic integer (leading coefficient 6362685441135942358474828762538534230890216321): second proof",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): piece (8 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): piece (8 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): control, corners cut at a quarter: coefficients all 0 (1/3, 1/3, 1/2, 1/3, 1/2, 1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, 1, 1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): piece (8 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): piece (8 faces): Dehn invariant 0, every edge-class coefficient 0 (5 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): control, corners cut at a quarter: coefficients all 0 (1/3, 1/2, 1/3, 1/2, -1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, -1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: coordinate field is a field",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: convex, every vertex on the hull, Euler V - E + F = 2 (12, 30, 20)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: all faces triangles, all edges of one length (deltahedron)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: symmetry group of order 120 (60 rotations) fixes exactly one point, the centre O = centroid of the vertices",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: O strictly inside (on the inner side of every face plane)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: Dehn invariant NOT zero (exp(2iS) is not a root of unity)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: 2cos(2S) is not an algebraic integer (leading coefficient 42391158275216203514294433201): second proof",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: piece (20 faces): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 corners, 15 edges",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: piece (20 faces): Dehn invariant 0, every edge-class coefficient 0 (6 classes)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: control, corners cut at a quarter: coefficients all 0 (1/3, 1/3, 1/2, 1/3, 1/2, 1/2)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: control, uncut tetrahedron: coefficients all 0 (1, 1, 1, 1, 1, 1)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: V, E, F, symmetry order = 4, 6, 4, 24 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: 1 piece shape(s), every piece with a mirror plane",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): V, E, F, symmetry order = 5, 9, 6, 12 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): 1 piece shape(s), every piece with a mirror plane",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: V, E, F, symmetry order = 6, 12, 8, 48 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: 1 piece shape(s), every piece with a mirror plane",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): V, E, F, symmetry order = 7, 15, 10, 20 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): 1 piece shape(s), every piece with a mirror plane",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): V, E, F, symmetry order = 8, 18, 12, 8 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): 2 piece shape(s), every piece with a mirror plane",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): V, E, F, symmetry order = 9, 21, 14, 12 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): 2 piece shape(s), every piece with a mirror plane",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): V, E, F, symmetry order = 10, 24, 16, 16 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): 2 piece shape(s), every piece with a mirror plane",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: V, E, F, symmetry order = 12, 30, 20, 120 (Td, D3h, Oh, D5h, D2d, D3h, D4d, Ih)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: 1 piece shape(s), every piece with a mirror plane",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "tetrahedron: one tile (all cones congruent)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "octahedron: one tile (all cones congruent)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "icosahedron: one tile (all cones congruent)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "triangular bipyramid (J12): one tile (all cones congruent)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): one tile (all cones congruent)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "snub disphenoid (J84): one cone shape is possible for some centre (must fail: two shapes needed from ANY centre)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "triaugmented triangular prism (J51): one cone shape is possible for some centre (must fail: two shapes needed from ANY centre)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "gyroelongated square bipyramid (J17): one cone shape is possible for some centre (must fail: two shapes needed from ANY centre)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "control #126: tetrahedron dihedral arccos(1/3), octahedron arccos(-1/3), icosahedron arccos(-sqrt5/3)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: S(tetrahedron) = 6 alpha, S(octahedron) = -12 alpha, S(triangular bipyramid) = 12 alpha (two tetrahedra), S(J51) = -18 alpha (prism + three half octahedra), alpha = arccos(1/3), modulo pi Q",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: cube (control) has Dehn invariant 0 (exp(2iS) a root of unity, order 1)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: triangular prism (control) has Dehn invariant 0 (exp(2iS) a root of unity, order 1)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: octahedron + 2 tetrahedra (the tetrahedral-octahedral honeycomb) has Dehn invariant 0",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: octahedron + 1 tetrahedron has Dehn invariant 0",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "control (24 Dec study): tetrahedron distinct distances per whole shell begin [3, 6, 14, 16, 29, 29]",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control (24 Dec study): octahedron distinct distances per whole shell begin [3, 8, 13, 18, 25, 33]",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control (24 Dec study): icosahedron distinct distances per whole shell begin [3, 8, 14, 20, 29, 40]",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  }
+ ],
+ "_final": "ok"
+}
