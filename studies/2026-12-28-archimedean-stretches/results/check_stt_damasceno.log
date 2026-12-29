@@ -1,0 +1,16 @@
+  ok    (1) Table S1 corners = U corners (12 = 12), identical sets
+  ok    vol(U) = 160 = 160 (60 tetrahedra of edge 2 sqrt2, 8/3 each)
+  lattice (half frame) [(Fraction(3, 1), Fraction(-1, 1), Fraction(-2, 1)), (Fraction(-1, 1), Fraction(-3, 1), Fraction(2, 1)), (Fraction(-3, 1), Fraction(1, 1), Fraction(-2, 1))], det 40; FCC index 20; Table S1 det (full frame) 320 = 2 vol(U)
+(2) Table S1 packing, half frame, shifted by -(1,1/2,1/2)
+  -- Damasceno-Engel-Glotzer Table S1: index 20; corners and periods on the honeycomb: True; copies (cells, cell volume, own volume) [(30, Fraction(20, 1), Fraction(20, 1)), (30, Fraction(20, 1), Fraction(20, 1))]
+     classes 40 T (2n) + 20 O (n); hit 60, multiplicities [1], missed 0, outside 0
+  ok    Damasceno-Engel-Glotzer Table S1: exact tiling
+  ok    particle 2 = point reflection of particle 1 + (Fraction(2, 1), Fraction(1, 1), Fraction(1, 1)) (so the pair is one copy of U and one of -U, as in tile_search_tetoct.py)
+(3) controls (must fail)
+  -- control A: particle 2 not rotated: index 20; corners and periods on the honeycomb: True; copies (cells, cell volume, own volume) [(30, Fraction(20, 1), Fraction(20, 1)), (30, Fraction(20, 1), Fraction(20, 1))]
+     classes 40 T (2n) + 20 O (n); hit 44, multiplicities [1, 2], missed 16, outside 0
+  ok    control A: particle 2 not rotated: NOT a tiling
+  -- control B: particle 2 shifted by (1,1,0): index 20; corners and periods on the honeycomb: True; copies (cells, cell volume, own volume) [(30, Fraction(20, 1), Fraction(20, 1)), (30, Fraction(20, 1), Fraction(20, 1))]
+     classes 40 T (2n) + 20 O (n); hit 50, multiplicities [1, 2], missed 10, outside 0
+  ok    control B: particle 2 shifted by (1,1,0): NOT a tiling
+FINAL ok

@@ -517,7 +517,7 @@ polynomials of ∏(cos θ + i sin θ)^n), length balance (weights w_c ≥ 0 with
 ball), prism sections (all axes parallel ⇒ plane tiling by the base; Reinhardt 1918 types 1–3, complete by Bollobás 1963; Niven 1978 for ≥ 7 sides;
 the labelling of the Reinhardt test checked on the regular hexagon and the hexagon 2,1,1,2,1,1). `scripts/tile_search_tetoct.py`
 (`results/tile_search_tetoct.log/.json`): row 50 = 16 + 4 tetrahedra and 10 octahedra of the tetrahedral-octahedral honeycomb; honeycomb placements
-= translates of it and of its point reflection; period index 20p; exact cover over every period lattice of index 20 (1085) and 40 (4805): none.
+= translates of it and of its point reflection; period index 20p; exact cover over the period lattices of index 20 (1085) and 40 (4805): none reported, **withdrawn 30 Dec** (the lattice enumeration had wrong off-diagonal ranges and missed lattices; with them corrected, 6 lattices of index 20 carry a tiling; section "Prior art: row 50").
 
 | caps.json row | solid | verdict |
 |---|---|---|
@@ -527,7 +527,7 @@ the labelling of the Reinhardt test checked on the regular hexagon and the hexag
 | 11 | cube, 3 caps, C2v, right prism over an equilateral heptagon | open; tilings with all axes parallel excluded (Niven) |
 | 12 | cube, 3 caps, C2v, 16/26/12 | open |
 | 13 | cube, 3 caps, C2v, 14/24/12 | open |
-| 50 | truncated tetrahedron, 4 caps, Td, 12/18/8 | **fills space** (convex): periodic tiling by 3 copies and 3 point-reflected copies per period of index 60 (none of index ≤ 40), confirmed by an independent exact check (section "Row 50 fills space") |
+| 50 | truncated tetrahedron, 4 caps, Td, 12/18/8 | **fills space** (convex): periodic tiling by 3 copies and 3 point-reflected copies per period of index 60, confirmed by an independent exact check (section "Row 50 fills space"); **known**: the space-filling truncated tetrahedron of Damasceno, Engel, Glotzer 2012, whose tiling has index 20 (section "Prior art: row 50") |
 | 53 | truncated tetrahedron, 4 caps, C3v, 18/30/14 | open |
 | 75 | truncated octahedron, 3 caps, C3v, 24/36/14 | open; only configuration 109.47 + 2 × 125.26 at every edge (Lemma 3) |
 
@@ -552,7 +552,57 @@ between sides a = FA and b = AB, fixed by type 3: A = C = E = 120°, a = b, c = 
   R³/L exactly once. **Verdict: exact periodic tiling of space by congruent copies of the convex solid U; confirmed.**
 - Controls, must fail and do: piece 2 shifted by (1, 1, 0) (166 classes hit, 14 missed, some twice); index 40 with the first four pieces and third column
   (1, 1, 2) (81 classes hit, 39 missed).
-- Prior art for this space-filler not checked yet (it is a convex 8-faced solid; Goldberg's space-filling octahedra are the first place to look).
+- Prior art: see section "Prior art: row 50" (known since 2012).
+
+## Prior art: row 50 (30 Dec)
+
+**Verdict: known.** U is the space-filling truncated tetrahedron ("STT") of **P. F. Damasceno, M. Engel, S. C. Glotzer, "Crystalline
+assemblies and densest packings of a family of truncated tetrahedra and the role of directional entropic forces", ACS Nano 6 (2012)
+609-614, doi:10.1021/nn204012y, arXiv:1109.1323** (truncation t = 1/2; "the STT is a previously unrecognized space-filling polyhedron";
+centroids on β-tin, space group I4₁/amd, two tiles per period). The row 50 result is a rediscovery; the credit is theirs.
+- **Same solid, exactly** (`scripts/check_stt_damasceno.py`, `results/check_stt_damasceno.log`, compute host, Fractions, FINAL ok): the
+  twelve corners of their Table S1 (arXiv version, p. 17) are, as a set, the corners of U (permutations of (4, 2, 2), even number of minus
+  signs): identical coordinates, no motion or scaling needed. Their tiling (lattice b₁ = (6, −2, −4), b₂ = (−2, −6, 4), b₃ = (−6, 2, −4);
+  particle 1 at (2, 1, 1); particle 2 at (−2, −1, −1) turned a quarter turn about x) is an exact tiling: halved and shifted onto the
+  honeycomb, the two copies (one U, one −U + (2, 1, 1)) are unions of 30 cells each and hit all 40 tetrahedron and 20 octahedron classes
+  of R³/L once (index 20). Controls fail: particle 2 not turned (44 classes hit, 16 missed); shifted by (1, 1, 0) (50 hit, 10 missed).
+- **Also known as a union of honeycomb cells:** R. Gabbrielli, Y. Jiao, S. Torquato, "Families of tessellations of space by elementary
+  polyhedra via retessellations of face-centered-cubic and related tilings", Phys. Rev. E 86 (2012) 041141, Sec. V and Fig. 15: the
+  β-tin tiling's "irregular truncated tetrahedron is obtained by chopping the four corners of a regular tetrahedron with edge length
+  1/4 of that of the original", "each truncated tetrahedron contains 20 tetrahedra and 10 octahedra" (our 16 + 4 and 10).
+- **MathWorld, "Truncated Tetrahedron"** (web search result text, page not opened): removing corner tetrahedra of edge 1 from a
+  tetrahedron of edge 4 "gives a nonuniform truncation that is a space-filling polyhedron". Wikipedia "Truncated tetrahedron" says a
+  slightly smaller truncation than the Archimedean one fills space.
+- **Already in our own library and studies:** the library entry for Damasceno et al. (filed 14 Oct, FUJI family study) says "one member
+  is a new space-filling polyhedron"; studies/2026-10-14-fuji-family (README lines 55-58, paper section 5.2) and
+  studies/2026-12-11-heptahedron-rings (README line 121) cite the STT. The stretches study did not check before calling row 50 a lead
+  (RECHECK-LEDGER, 30 Dec).
+- **Search bug found by this check:** tile_search_tetoct.py reported no tiling at index 20 or 40, yet the 2012 tiling has index 20.
+  Cause: `hnfs` enumerated the off-diagonal entries of the period basis with the ranges d < b, e < c, f < c instead of d < a, e < a,
+  f < b. The count (1085 at index 20) is the same, but some lattices are repeated and others missed. With the ranges corrected
+  (`results/tile_search_tetoct_hnffix.log/.json`, index 20 only, 10 s), 6 of the 1085 lattices of index 20 carry a tiling (one U and one
+  −U per period). The index-60 tiling and its independent check stand; only the "none at index 20, 40" statements were wrong. The script
+  itself is not yet changed (index 40 and 60 reruns exceed one 160 s call).
+- **Goldberg 1981 (Part IV octahedra), by face-vertex row:** U's row is 4004-(12) (4 hexagons, 4 triangles; 12 corners of degree 3). No
+  row of Goldberg's table has it (the (12) rows are 2060, 2222, 440, 1412, 11213, 3113). Exact comparison with every rebuilt Goldberg solid
+  in goldberg-builds.json (`scripts/prior_art_row50.py`, `results/prior_art_row50.log`, sympy, compute host; sliders families at two
+  members each; face sizes, corner degrees and the scaled distance multiset): no rebuilt solid has U's face-vertex type, so none is
+  congruent or similar (FINAL ok). Not rebuilt, compared by printed row only: 8-II-s, 8-III-s and their -0, 8-XIV, 8-XV, 8-XVII, 8-XX,
+  8-XXVII, 8-XXVII-0, 8-XXVIII, 8-XXX, 8-XXXVI: none is 4004-(12). Goldberg's paper does not contain the STT (Damasceno et al. cite it as
+  ref. 27, "missed in previous searches").
+- **Related known solids:** the Archimedean truncated tetrahedron (edge-3 tetrahedron, edge-1 corners) does not tile alone; its densest
+  known packing has density 207/208 (Damasceno-Engel-Glotzer 2012; Y. Jiao, S. Torquato, J. Chem. Phys. 135 (2011) 151101); with regular
+  tetrahedra it tiles (Conway-Jiao-Torquato, PNAS 108 (2011) 11009, link only; Gabbrielli-Jiao-Torquato 2012 "TT" tiling). Its
+  plesiohedron with tetrahedra shared out is Föppl's 16-faced space-filler (triakis truncated tetrahedron; Grünbaum-Shephard 1980,
+  Fig. 8). Jiao and Torquato 2011 argue that truncated tetrahedra cannot tile because the dihedral angle arccos(1/3) does not divide 2π;
+  the STT has the same dihedral angles and tiles, so that argument holds only for face-to-face arrangements (not ours to settle here).
+- **Sources checked.** Reference library first: six meaning searches (`results/ask-library-row50.txt`); full texts read or grepped:
+  Damasceno-Engel-Glotzer 2012, Gabbrielli-Jiao-Torquato 2012, Grünbaum-Shephard 1980, Federico 1975, Torquato-Jiao 2009 (two
+  versions), Dutour Sikirić-Schürmann-Vallentin 2008; library entries without a file (link only, not read): Conway-Jiao-Torquato 2011,
+  M. W. Schmitt (dissertation, FU Berlin), E. Koch (Wirkungsbereichspolyeder), Delgado Friedrichs-Deza-Dutour Sikirić and Dutour
+  Sikirić-Delgado-Friedrichs-Deza (space fullerenes), Grünbaum-Shephard "Tilings and Patterns". Goldberg 1981 via the Part IV README table
+  and the concordance. Web (standard mode, 2 searches): MathWorld Truncated Tetrahedron, Wikipedia Truncated tetrahedron, arXiv 1109.1323,
+  arXiv 1107.2300 (Jiao-Torquato), PRE 86 041141 accepted version.
 
 ## Snub caps: Dehn invariant nonzero (exact, 29 Dec evening)
 

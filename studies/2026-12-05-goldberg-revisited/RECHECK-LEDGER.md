@@ -791,3 +791,10 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 
 - Claim: tile_search_tetoct.py found a periodic tiling by cap solid row 50 and its point reflection at index 60. New checker check_tiling_row50.py (no study imports, exact) confirms it: all 180 cell classes covered once; controls (shifted piece, index 40) fail. No mistake in the claim.
 - Mismatch: the study README still said "index 60 queued" (table row 50 and "Not done") after the index-60 run had written its log. Resolved: README now records the result and the check.
+
+## 30 Dec 2026: Archimedean stretches, cap row 50 is a known space-filler; tiling search missed lattices
+
+- Found: U (row 50, tetrahedron of edge 4e with edge-e corners cut off) is the space-filling truncated tetrahedron of Damasceno, Engel, Glotzer, ACS Nano 6 (2012) 609 (arXiv 1109.1323). Their Table S1 corners equal U's corners exactly; their two-tile tiling (index 20) checked exactly (check_stt_damasceno.py, FINAL ok, controls fail). Gabbrielli-Jiao-Torquato, PRE 86 (2012) 041141 Fig. 15, give the same 20 + 10 cell decomposition.
+- My mistake: the study called row 50 a lead and searched for tilings without first checking the library, which has held Damasceno et al. since 14 Oct (FUJI family study: "one member is a new space-filling polyhedron"; also cited in the 11 Dec heptahedron-rings study). Resolution: README section "Prior art: row 50" credits them; table row 50 says "known".
+- Bug: tile_search_tetoct.py reported "no tiling at index 20 or 40". Its `hnfs` used off-diagonal ranges d < b, e < c, f < c instead of d < a, e < a, f < b: same count, but lattices repeated and others missed. With the ranges corrected, 6 index-20 lattices carry a tiling (results/tile_search_tetoct_hnffix.log). Resolution: both "none" statements withdrawn in the README; index-60 tiling and its independent check stand. Open: fix the script itself and rerun p = 2, 3 (each past one 160 s call).
+- Goldberg 1981: no octahedron has U's row 4004-(12); exact comparison with every rebuilt Goldberg solid finds none of U's type (prior_art_row50.py, FINAL ok). No mistake there.
