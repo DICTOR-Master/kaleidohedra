@@ -669,3 +669,6 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   did not clean up; with them the host had ~39 GB available, below NanoDa's need. Resolution: deleted the 62 export dumps (each
   checked to be a lean4export file open by no process); host 54 GB available; comparator rerun alone. Guard: after every
   comparator/gate job, remove lean4export dumps in /tmp not open by a process (followups line).
+  Guard added to dbbjob.sh (after each job, only when no comparator/kernel/export process runs: delete lean4export dumps in
+  /tmp). Slip: I edited dbbjob.sh in place while p1v4comp1's waiter ran (its EDIT RULE says write .new and mv). The waiter sits
+  in the one-line loop at line 47 and the insertion is after line 53, so its lazy read stays valid; checked with bash -n.
