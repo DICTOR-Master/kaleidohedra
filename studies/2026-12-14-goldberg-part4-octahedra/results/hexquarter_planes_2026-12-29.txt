@@ -1,0 +1,363 @@
+CONTROLS congruence: mirror quarters True (must be True); mirror quarter against a wedge False (must be False); two unequal wedges False (must be False)
+CONTROLS special heights: mirror quarters ['all'] (must be ['all']); boxes 1x2x3H against 1x1x6H ['(1/9 + 0*sqrt(3))'] (must be H^2 = 1/9 only); boxes 1x2x3H against 1x3x5H [] (must be none)
+H = 1 (h = 2.0000) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 1/8 (h = 0.2500) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 1/4 (h = 0.5000) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 1/3 (h = 0.6667) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 3/8 (h = 0.7500) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 1/2 (h = 1.0000) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 3/4 (h = 1.5000) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 3/2 (h = 3.0000) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 2 (h = 4.0000) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 0,1/4 (h = 0.8660) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 0,1/2 (h = 1.7321) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 0,1 (h = 3.4641) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 0,1/6 (h = 0.5774) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 0,1/3 (h = 1.1547) base: central planes 61, pairs up to symmetry 184, divisions into four pieces 184; equal volumes 10; four congruent pieces 8, of them carried by a symmetry of the prism 8
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x2, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x1, F7 E15 V10 331-(10) x1
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+TOTAL base: congruent divisions with 3113-(12): 0; congruent divisions not carried by a prism symmetry: 0; same-formula equal-volume divisions congruent at a special height: 0
+FINAL ok
+
+CONTROLS congruence: mirror quarters True (must be True); mirror quarter against a wedge False (must be False); two unequal wedges False (must be False)
+CONTROLS special heights: mirror quarters ['all'] (must be ['all']); boxes 1x2x3H against 1x1x6H ['(1/9 + 0*sqrt(3))'] (must be H^2 = 1/9 only); boxes 1x2x3H against 1x3x5H [] (must be none)
+H = 1 (h = 2.0000) rich: central planes 337, pairs up to symmetry 4872, divisions into four pieces 4872; equal volumes 22; four congruent pieces 16, of them carried by a symmetry of the prism 16
+   pieces with 3113-(12): 259; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x4, F7 E15 V10 1222-(10) x3, F7 E15 V10 250-(10) x3, F7 E15 V10 331-(10) x3
+   equal volumes, not congruent: A F7 E15 V10 250-(10) | B F7 E14 V9 151-18
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F6 E12 V8 222-8 | B F6 E12 V8 222-8 | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F8 E17 V11 1151-1(10) | B F7 E15 V10 2032-(10)
+   equal volumes, not congruent: A F7 E15 V10 250-(10) | B F6 E12 V8 60-8
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 1/4 (h = 0.5000) rich: central planes 337, pairs up to symmetry 4872, divisions into four pieces 4872; equal volumes 22; four congruent pieces 16, of them carried by a symmetry of the prism 16
+   pieces with 3113-(12): 259; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x4, F7 E15 V10 1222-(10) x3, F7 E15 V10 250-(10) x3, F7 E15 V10 331-(10) x3
+   equal volumes, not congruent: A F7 E15 V10 250-(10) | B F7 E14 V9 151-18
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F6 E12 V8 222-8 | B F6 E12 V8 222-8
+   equal volumes, not congruent: A F8 E17 V11 1151-1(10) | B F7 E15 V10 2032-(10)
+   equal volumes, not congruent: A F7 E15 V10 250-(10) | B F6 E12 V8 60-8
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 0,1/2 (h = 1.7321) rich: central planes 337, pairs up to symmetry 4872, divisions into four pieces 4872; equal volumes 22; four congruent pieces 16, of them carried by a symmetry of the prism 16
+   pieces with 3113-(12): 259; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x4, F7 E15 V10 1222-(10) x3, F7 E15 V10 250-(10) x3, F7 E15 V10 331-(10) x3
+   equal volumes, not congruent: A F7 E15 V10 250-(10) | B F7 E14 V9 151-18
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F6 E12 V8 222-8 | B F6 E12 V8 222-8
+   equal volumes, not congruent: A F8 E17 V11 1151-1(10) | B F7 E15 V10 2032-(10)
+   equal volumes, not congruent: A F7 E15 V10 250-(10) | B F6 E12 V8 60-8
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+TOTAL rich: congruent divisions with 3113-(12): 0; congruent divisions not carried by a prism symmetry: 0; same-formula equal-volume divisions congruent at a special height: 0
+FINAL ok
+
+CONTROLS congruence: mirror quarters True (must be True); mirror quarter against a wedge False (must be False); two unequal wedges False (must be False)
+CONTROLS special heights: mirror quarters ['all'] (must be ['all']); boxes 1x2x3H against 1x1x6H ['(1/9 + 0*sqrt(3))'] (must be H^2 = 1/9 only); boxes 1x2x3H against 1x3x5H [] (must be none)
+H = 1 (h = 2.0000) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 25; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 31; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x8, F7 E15 V10 1222-(10) x2, F7 E15 V10 250-(10) x7, F7 E15 V10 331-(10) x4
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 1/8 (h = 0.2500) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 24; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 0; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E12 V8 60-8 x12, F7 E15 V10 250-(10) x5, F7 E15 V10 331-(10) x7
+H = 1/4 (h = 0.5000) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 25; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 7; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x1, F6 E12 V8 60-8 x10, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x5, F7 E15 V10 331-(10) x7
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 1/3 (h = 0.6667) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 24; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 10; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 60-8 x9, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x5, F7 E15 V10 331-(10) x7
+H = 3/8 (h = 0.7500) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 24; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 26; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E12 V8 60-8 x10, F7 E15 V10 1222-(10) x2, F7 E15 V10 250-(10) x5, F7 E15 V10 331-(10) x7
+H = 1/2 (h = 1.0000) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 25; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 7; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x9, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x5, F7 E15 V10 331-(10) x6
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 3/4 (h = 1.5000) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 28; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 40; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x1, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x9, F7 E15 V10 1222-(10) x2, F7 E15 V10 250-(10) x6, F7 E15 V10 331-(10) x5
+   equal volumes, not congruent: A F6 E12 V8 222-8 | B F6 E12 V8 222-8
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+TOTAL grid3: congruent divisions with 3113-(12): 0; congruent divisions not carried by a prism symmetry: 0; same-formula equal-volume divisions congruent at a special height: 0
+FINAL ok
+
+CONTROLS congruence: mirror quarters True (must be True); mirror quarter against a wedge False (must be False); two unequal wedges False (must be False)
+CONTROLS special heights: mirror quarters ['all'] (must be ['all']); boxes 1x2x3H against 1x1x6H ['(1/9 + 0*sqrt(3))'] (must be H^2 = 1/9 only); boxes 1x2x3H against 1x3x5H [] (must be none)
+H = 3/2 (h = 3.0000) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 25; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 40; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x9, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x8, F7 E15 V10 331-(10) x3
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 2 (h = 4.0000) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 24; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 25; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 60-8 x9, F7 E15 V10 1222-(10) x1, F7 E15 V10 250-(10) x9, F7 E15 V10 331-(10) x3
+H = 0,1/4 (h = 0.8660) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 24; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 20; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E12 V8 60-8 x10, F7 E15 V10 1222-(10) x2, F7 E15 V10 250-(10) x5, F7 E15 V10 331-(10) x7
+H = 0,1/2 (h = 1.7321) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 25; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 66; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E12 V8 60-8 x9, F7 E15 V10 1222-(10) x3, F7 E15 V10 250-(10) x7, F7 E15 V10 331-(10) x5
+   equal volumes, not congruent: A F7 E15 V10 331-(10) | B F7 E15 V10 331-(10)
+H = 0,1 (h = 3.4641) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 26; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 53; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E12 V8 60-8 x10, F7 E15 V10 1222-(10) x2, F7 E15 V10 250-(10) x9, F7 E15 V10 331-(10) x3
+   equal volumes, not congruent: A F7 E15 V10 331-(10) | B F7 E15 V10 331-(10)
+   equal volumes, not congruent: A F7 E15 V10 250-(10) | B F7 E15 V10 250-(10)
+H = 0,1/6 (h = 0.5774) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 24; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 18; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E12 V8 60-8 x10, F7 E15 V10 1222-(10) x2, F7 E15 V10 250-(10) x5, F7 E15 V10 331-(10) x7
+H = 0,1/3 (h = 1.1547) grid3: central planes 301, pairs up to symmetry 3980, divisions into four pieces 3980; equal volumes 29; four congruent pieces 24, of them carried by a symmetry of the prism 24
+   pieces with 3113-(12): 27; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E12 V8 60-8 x10, F7 E15 V10 1222-(10) x2, F7 E15 V10 250-(10) x6, F7 E15 V10 331-(10) x6
+   equal volumes, not congruent: A F7 E15 V10 250-(10) | B F7 E15 V10 250-(10)
+   equal volumes, not congruent: A F7 E15 V10 331-(10) | B F7 E15 V10 331-(10)
+TOTAL grid3: congruent divisions with 3113-(12): 0; congruent divisions not carried by a prism symmetry: 0; same-formula equal-volume divisions congruent at a special height: 0
+FINAL ok
+
+CONTROLS congruence: mirror quarters True (must be True); mirror quarter against a wedge False (must be False); two unequal wedges False (must be False)
+CONTROLS special heights: mirror quarters ['all'] (must be ['all']); boxes 1x2x3H against 1x1x6H ['(1/9 + 0*sqrt(3))'] (must be H^2 = 1/9 only); boxes 1x2x3H against 1x3x5H [] (must be none)
+H = 1 (h = 2.0000) grid4: central planes 637, pairs up to symmetry 17372, divisions into four pieces 17372; equal volumes 37; four congruent pieces 36, of them carried by a symmetry of the prism 36
+   pieces with 3113-(12): 148; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x2, F6 E12 V8 222-8 x1, F6 E12 V8 60-8 x12, F7 E15 V10 1222-(10) x2, F7 E15 V10 250-(10) x12, F7 E15 V10 331-(10) x7
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+H = 0,1/2 (h = 1.7321) grid4: central planes 637, pairs up to symmetry 17372, divisions into four pieces 17372; equal volumes 40; four congruent pieces 36, of them carried by a symmetry of the prism 36
+   pieces with 3113-(12): 220; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E12 V8 60-8 x13, F7 E15 V10 1222-(10) x3, F7 E15 V10 250-(10) x12, F7 E15 V10 331-(10) x8
+   equal volumes, not congruent: A F7 E15 V10 331-(10) | B F7 E15 V10 331-(10)
+   equal volumes, not congruent: A F7 E15 V10 250-(10) | B F7 E15 V10 250-(10)
+TOTAL grid4: congruent divisions with 3113-(12): 0; congruent divisions not carried by a prism symmetry: 0; same-formula equal-volume divisions congruent at a special height: 0
+FINAL ok
+
+CONTROLS congruence: mirror quarters True (must be True); mirror quarter against a wedge False (must be False); two unequal wedges False (must be False)
+CONTROLS special heights: mirror quarters ['all'] (must be ['all']); boxes 1x2x3H against 1x1x6H ['(1/9 + 0*sqrt(3))'] (must be H^2 = 1/9 only); boxes 1x2x3H against 1x3x5H [] (must be none)
+H = 1 (h = 2.0000) guil: first cuts 10 (classes of 61 central planes), second cuts 2319, divisions into four pieces 21733; equal volumes 240; four congruent pieces 169, of them carried by a symmetry of the prism 25
+   pieces with 3113-(12): 48; in equal-volume divisions: 0; in congruent divisions: 0
+   congruent divisions by formula: F6 E11 V7 42-16 x6, F6 E12 V8 222-8 x3, F6 E12 V8 60-8 x6, F7 E13 V8 133-26 x6, F7 E14 V9 151-18 x60, F7 E15 V10 1222-(10) x3, F7 E15 V10 2032-(10) x6, F7 E15 V10 250-(10) x28, F7 E15 V10 331-(10) x3, F8 E17 V11 2123-1(10) x12, F8 E18 V12 2222-(12) x30, F9 E21 V14 110223-(14) x6
+   congruent divisions whose second cut misses the centre: 144
+   equal volumes, not congruent: A F7 E15 V10 1222-(10) | B F7 E15 V10 1222-(10) | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F7 E14 V9 1123-18 | B F7 E14 V9 1123-18 | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 123-16 | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F6 E11 V7 123-16 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F7 E15 V10 2032-(10) | B F7 E15 V10 2032-(10) | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F6 E11 V7 42-16 | B F6 E11 V7 123-16
+   equal volumes, not congruent: A F6 E12 V8 222-8 | B F6 E12 V8 222-8 | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F8 E18 V12 20042-(12) | B F8 E18 V12 20042-(12) | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F8 E17 V11 1232-1(10) | B F7 E14 V9 1123-18
+   equal volumes, not congruent: A F7 E14 V9 1123-18 | B F8 E17 V11 1232-1(10)
+   equal volumes, not congruent: A F7 E14 V9 232-18 | B F7 E15 V10 331-(10)
+   equal volumes, not congruent: A F7 E15 V10 331-(10) | B F7 E14 V9 232-18
+   equal volumes, not congruent: A F6 E11 V7 42-16 | B F6 E12 V8 60-8
+   equal volumes, not congruent: A F6 E12 V8 60-8 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F6 E12 V8 60-8 | B F6 E12 V8 60-8 | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F7 E15 V10 2032-(10) | B F9 E19 V12 11124-2(10)
+   equal volumes, not congruent: A F6 E12 V8 60-8 | B F7 E14 V9 232-18
+   equal volumes, not congruent: A F7 E14 V9 232-18 | B F7 E14 V9 232-18 | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F7 E13 V8 133-26 | B F7 E13 V8 133-26 | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F7 E13 V8 133-26 | B F7 E14 V9 232-18
+   equal volumes, not congruent: A F8 E17 V11 2123-1(10) | B F8 E17 V11 2123-1(10) | same formula; H^2 at which A, B are congruent: none
+   equal volumes, not congruent: A F7 E14 V9 232-18 | B F7 E13 V8 133-26
+   equal volumes, not congruent: A F7 E15 V10 2032-(10) | B F8 E16 V10 1133-28
+   equal volumes, not congruent: A F8 E16 V10 1133-28 | B F7 E15 V10 2032-(10)
+   equal volumes, not congruent: A F7 E13 V8 133-26 | B F6 E11 V7 42-16
+   equal volumes, not congruent: A F6 E11 V7 42-16 | B F7 E13 V8 133-26
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 2032-(10)', 'F7 E15 V10 2032-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.5773502691896257, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -4.041451884327381, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E13 V8 133-26', 'F7 E13 V8 133-26', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.7320508075688772, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E13 V8 133-26', 'F7 E13 V8 133-26', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.7320508075688772, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -2.8867513459481287, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 2032-(10)', 'F7 E15 V10 2032-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.5773502691896257, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 2.8867513459481287, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 4.041451884327381, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -8.660254037844386, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.1547005383792515, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -3.4641016151377544, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.1547005383792515, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -5.196152422706632, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 5.196152422706632, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 3.4641016151377544, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 8.660254037844386, -2.0], -1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.9622504486493763, 0.6666666666666666], 0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.19245008972987523, 0.6666666666666666], 0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.19245008972987523, 0.6666666666666666], 0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.9622504486493763, 0.6666666666666666], 0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -2.501851166488378, 0.6666666666666666], 0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.38490017945975047, 0.6666666666666666], 0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.38490017945975047, 0.6666666666666666], 0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 2.501851166488378, 0.6666666666666666], 0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E13 V8 133-26', 'F7 E13 V8 133-26', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.7320508075688772, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 2.8867513459481287, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 2032-(10)', 'F7 E15 V10 2032-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.5773502691896257, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 2032-(10)', 'F7 E15 V10 2032-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.5773502691896257, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 4.041451884327381, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E13 V8 133-26', 'F7 E13 V8 133-26', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.7320508075688772, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -4.041451884327381, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -2.8867513459481287, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 5.196152422706632, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.1547005383792515, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 3.4641016151377544, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.1547005383792515, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 8.660254037844386, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -8.660254037844386, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -3.4641016151377544, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -5.196152422706632, 2.0], 1.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 2032-(10)', 'F7 E15 V10 2032-(10)', True, True, False, [[0.0, 0.0, 1.0], [0.0, 1.0, -1.7320508075688772], -0.8660254037844386], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.28867513459481287, -0.5], -0.25], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E13 V8 133-26', 'F7 E13 V8 133-26', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.0, -1.0], -0.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.19245008972987523, -0.6666666666666666], -0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.1547005383792515, 1.0], 0.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.7423074889580902, 0.2857142857142857], 0.14285714285714285], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.4330127018922193, -0.25], -0.125], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -2.8867513459481287, 4.0], 2.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.24743582965269673, -0.5714285714285714], -0.2857142857142857], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.19245008972987523, -1.3333333333333333], -0.6666666666666666], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.34641016151377546, -0.4], -0.2], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.8660254037844386, 0.5], 0.25], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.0392304845413263, 0.8], 0.4], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.28867513459481287, 0.5], 0.25], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.1547005383792515, 1.0], 0.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.2701705922171764, -0.4], -0.2], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.14433756729740643, 0.25], 0.125], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.808290376865476, 0.8], 0.4], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 6.350852961085883, 4.0], 2.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E13 V8 133-26', 'F7 E13 V8 133-26', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.0, 1.0], 0.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.1547005383792515, -1.0], -0.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 2032-(10)', 'F7 E15 V10 2032-(10)', True, True, False, [[0.0, 0.0, 1.0], [0.0, 1.0, 1.7320508075688772], 0.8660254037844386], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.9622504486493763, -0.6666666666666666], -0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.28867513459481287, 0.5], 0.25], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.34641016151377546, 0.4], 0.2], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.8660254037844386, -0.5], -0.25], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.19245008972987523, 1.3333333333333333], 0.6666666666666666], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.0392304845413263, -0.8], -0.4], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -2.8867513459481287, -4.0], -2.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.7423074889580902, -0.2857142857142857], -0.14285714285714285], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.4330127018922193, 0.25], 0.125], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.24743582965269673, 0.5714285714285714], 0.2857142857142857], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.9622504486493763, -0.6666666666666666], -0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.1547005383792515, -1.0], -0.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 2.8867513459481287, -4.0], -2.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.24743582965269673, 0.5714285714285714], 0.2857142857142857], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.19245008972987523, 1.3333333333333333], 0.6666666666666666], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.4330127018922193, 0.25], 0.125], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.7423074889580902, -0.2857142857142857], -0.14285714285714285], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.0392304845413263, -0.8], -0.4], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.8660254037844386, -0.5], -0.25], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.34641016151377546, 0.4], 0.2], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.808290376865476, -0.8], -0.4], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -6.350852961085883, -4.0], -2.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.14433756729740643, -0.25], -0.125], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.2701705922171764, 0.4], 0.2], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.19245008972987523, -0.6666666666666666], -0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.28867513459481287, -0.5], -0.25], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.19245008972987523, -1.3333333333333333], -0.6666666666666666], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.0392304845413263, 0.8], 0.4], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E17 V11 2123-1(10)', 'F8 E17 V11 2123-1(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 2.8867513459481287, 4.0], 2.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.8660254037844386, 0.5], 0.25], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.34641016151377546, -0.4], -0.2], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.24743582965269673, -0.5714285714285714], -0.2857142857142857], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.4330127018922193, -0.25], -0.125], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E14 V9 151-18', 'F7 E14 V9 151-18', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.7423074889580902, 0.2857142857142857], 0.14285714285714285], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -2.501851166488378, -0.6666666666666666], -0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.38490017945975047, -0.6666666666666666], -0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.38490017945975047, -0.6666666666666666], -0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 2.501851166488378, -0.6666666666666666], -0.3333333333333333], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.2701705922171764, 0.4], 0.2], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.14433756729740643, -0.25], -0.125], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 6.350852961085883, -4.0], -2.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.808290376865476, -0.8], -0.4], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -6.350852961085883, 4.0], 2.0], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.808290376865476, 0.8], 0.4], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.14433756729740643, 0.25], 0.125], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.2701705922171764, -0.4], -0.2], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F9 E21 V14 110223-(14)', 'F9 E21 V14 110223-(14)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.7320508075688772, -3.0], -1.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.0392304845413263, -0.6], -0.3], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.5773502691896257, -1.0], -0.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [0.0, 1.0, -0.8660254037844386], -0.4330127018922193], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.8660254037844386, -0.75], -0.375], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F9 E21 V14 110223-(14)', 'F9 E21 V14 110223-(14)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.0, -1.5], -0.75], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -5.196152422706632, 3.0], 1.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -3.4641016151377544, 1.5], 0.75], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.24743582965269673, 0.42857142857142855], 0.21428571428571427], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.34641016151377546, 0.6], 0.3], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.8660254037844386, 0.75], 0.375], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 3.4641016151377544, 1.5], 0.75], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.5773502691896257, 1.0], 0.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -5.196152422706632, -3.0], -1.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F9 E21 V14 110223-(14)', 'F9 E21 V14 110223-(14)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.7320508075688772, 3.0], 1.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F9 E21 V14 110223-(14)', 'F9 E21 V14 110223-(14)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.0, 1.5], 0.75], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -3.4641016151377544, -1.5], -0.75], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [0.0, 1.0, 0.8660254037844386], 0.4330127018922193], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.0392304845413263, 0.6], 0.3], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.8660254037844386, 0.75], 0.375], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F9 E21 V14 110223-(14)', 'F9 E21 V14 110223-(14)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.7320508075688772, 3.0], 1.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.24743582965269673, -0.42857142857142855], -0.21428571428571427], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.5773502691896257, -1.0], -0.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.34641016151377546, -0.6], -0.3], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.34641016151377546, 0.6], 0.3], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.0392304845413263, 0.6], 0.3], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 5.196152422706632, 3.0], 1.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.5773502691896257, 1.0], 0.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.34641016151377546, -0.6], -0.3], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F9 E21 V14 110223-(14)', 'F9 E21 V14 110223-(14)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -1.7320508075688772, -3.0], -1.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, -0.24743582965269673, -0.42857142857142855], -0.21428571428571427], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.24743582965269673, 0.42857142857142855], 0.21428571428571427], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 3.4641016151377544, -1.5], -0.75], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 5.196152422706632, -3.0], -1.5], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F8 E18 V12 2222-(12)', 'F8 E18 V12 2222-(12)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 0.8660254037844386, -0.75], -0.375], None, False)
+   CONGRUENT, NOT BY A PRISM SYMMETRY: ('F7 E15 V10 250-(10)', 'F7 E15 V10 250-(10)', True, True, False, [[0.0, 0.0, 1.0], [1.0, 1.0392304845413263, -0.6], -0.3], None, False)
+TOTAL guil: congruent divisions with 3113-(12): 0; congruent divisions not carried by a prism symmetry: 144; same-formula equal-volume divisions congruent at a special height: 0
+FINAL ok
+

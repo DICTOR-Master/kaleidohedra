@@ -1,0 +1,16 @@
+(i) axis through two corners, planes z = +-(H/Y) y, Y = (3/4)(2 sqrt3 - sqrt6) = 0.760959 (meets the end face at y = +-Y)
+    2Y^2 - 6 sqrt3 Y + 27/4 = 0: True ; 0 < Y < sqrt3/2: True
+    end piece  : F7 E13 V8 1024-26  volume = V/4: True
+    side piece : F7 E15 V10 250-(10)  volume = V/4: True
+    control (must fail): Y = sqrt3/2: end piece volume = V/4: False ; larger: True
+    four equal volumes, two shapes (formulas differ), so NOT four congruent pieces.
+(ii) axis through two edge midpoints, planes z = +-(H/X) x, X = 1/2 + d, 16 d^3 - 24 d^2 - 6 d + 3 = 0, d in (349247/1310720, 5457/20480), X = 0.766454
+    end piece  at X1, X2: F9 E21 V14 102204-(14) | F9 E21 V14 102204-(14)  volume - V/4 changes sign: -1 1
+    side piece at X1, X2: F8 E18 V12 4004-(12) | F8 E18 V12 4004-(12)  volume - V/4 changes sign: 1 -1
+    control: at X = 1/2 and X = 1 (planes through end corners) end piece volume - V/4: -1 1 (must be -1, +1: one root, inside 1/2 < X < 1, where no corner is met)
+    four equal volumes at the root, two shapes (formulas differ), so NOT four congruent pieces.
+(iii) L = 3, ridge height 3/4: piece F8 E18 V12 3113-(12), mirror F8 E18 V12 3113-(12), volumes V/4: True True; four end pieces ['F7 E15 V10 1222-(10)'], each V/8: True; sum = V: True
+(iii) L = 2, ridge height 3/5: piece F8 E18 V12 3113-(12), mirror F8 E18 V12 3113-(12), volumes V/4: True True; four end pieces ['F7 E15 V10 1222-(10)'], each V/8: True; sum = V: True
+(iii) L = 5, ridge height 9/10: piece F8 E18 V12 3113-(12), mirror F8 E18 V12 3113-(12), volumes V/4: True True; four end pieces ['F7 E15 V10 1222-(10)'], each V/8: True; sum = V: True
+    one prism of length L holds two whole copies of 8-XXX and four half copies (the two turned copies are cut by the ends).
+FINAL ok

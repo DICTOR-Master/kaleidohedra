@@ -641,3 +641,152 @@ faces (a neighbour enumeration), which this section did not attempt; the parked 
 opposite lateral edges and by the tent surface of period L; group Cmc2_1, full group Cmcm. Entered in the Goldberg Concordance row
 (studies/2026-12-28-goldberg-division-atlas/goldberg-concordance.json: printed row, Lean theorem, note; root_chain unchanged and now
 confirmed). The parked row "prism pairs fitted by other motions" is removed from concordance.json.
+
+## DICTO's diagonal quarters of the hexagonal prism (29 Dec)
+
+DICTO, 29 Dec 2026: "you could take a hexagonal prism and slice it diagonally to produce four equal divisions".
+Purpose: Goldberg's row is "8-XXX: F50, 18 edges, 3113-(12), 1/4 of regular hexagonal prism". The 26 Dec build (from his drawing)
+is a quarter by volume only; the section above proved its four copies never make one prism. DICTO's idea asks for a second
+reading: a true quartering of one prism by diagonal cuts. Questions: (1) which divisions of the regular hexagonal prism (any
+height) into four congruent convex pieces by planes exist, and what are the pieces; (2) is any of them 3113-(12) and like the drawing.
+
+**Verdict.** DICTO's quarterings exist and are listed below (his result): true divisions of one prism into four congruent convex
+pieces, in five families, two of them by diagonal cuts with eight-faced pieces. None has Goldberg's row: no piece is 3113-(12),
+in every family where the list is complete (proved) and in every census run. 8-XXX stays as built on 26 Dec. What his slicing
+does give, exactly as he said it, is four equal volumes: the two-plane diagonal slicing of the pilot (two shapes, not congruent),
+and 8-XXX itself, which is the diagonal slicing of the column (item 6).
+Not proved: that no other division into four congruent convex pieces exists (obstacles named in item 7).
+
+Scripts (exact, Q(sqrt3) and Q(sqrt2, sqrt3), no floats; run on the compute host, each under 3 min): scripts/hexquarter_lib.py,
+hexquarter_sym.py, hexquarter_planes.py, hexquarter_pilot.py; results/hexquarter_sym_2026-12-29.txt,
+hexquarter_planes_2026-12-29.txt, hexquarter_pilot_2026-12-29.txt (all FINAL ok). Frame: hexagon side 1, corners (+-1, 0),
+(+-1/2, +-sqrt3/2); x axis through corners, y axis through edge midpoints; prism axis z, -H <= z <= H, h = 2H.
+Goldberg's formula, read from other rows of his table (8-V "8-60", the prism "2060-(12)", 8-XXVIII "11213-(12)", 8-XXIX
+"1034-36"): face counts from the largest polygon down to triangles, then corner counts from the highest degree down to 3. So
+3113-(12) = 3 hexagons, 1 pentagon, 1 quadrilateral, 3 triangles; 12 corners of degree 3; 18 edges. (3113 is a palindrome, so
+the order cannot be misread for this row.)
+
+**1. Two general facts.** (a) Stretching along the axis keeps planes, incidences and volume ratios, so formulas and "equal
+volume" do not depend on the height once the cuts are tied to the prism; congruence can. (b) If planes cut the prism into four
+pieces of equal volume and a plane has two pieces on each side, it halves the volume, so it passes through the centre (the volume
+on one side grows strictly as the plane moves, and the central plane halves by the point reflection). So two crossing planes that
+quarter the prism both pass through the centre, and the pieces are A, B, -A, -B around the common line.
+
+**2. Theorem S (divisions carried by a group; complete).** Let the four convex pieces be the images of one piece R under a group
+G of four symmetries of the prism (the prism's group has order 24 and no element of order 4; its 19 subgroups of order 4 fall into
+7 classes: {C2z, i, sh}, D2 = {C2z, C2', C2''}, {C2z, sv, sd}, {C2', i, s}, {C2'', i, s}, {C2', sh, s}, {C2'', sh, s}). Then R is
+one of:
+- P1: half-height prism over half the hexagon cut by any line through its centre; P2: full-height prism over a quarter hexagon;
+- W1, W2 (right-angle wedges): the prism cut by a mirror plane through the axis and by any plane through the 2-fold axis at right
+  angles to that mirror. W1 = {x >= 0, z >= t y}, W2 = {y >= 0, z >= t x}. "One plane through the axis plus one diagonal plane";
+- D (disphenoid cones, group D2): choose a point (a, b), a, b > 0, in the plane of the upper end face; the four points
+  (a, b, H), (-a, -b, H), (-a, b, -H), (a, -b, -H) are the corners of a disphenoid centred at the prism's centre; the four cones
+  from the centre over its faces cut the prism into four congruent pieces (and the mirror family). Three diagonal cuts meet at
+  the centre; no cut is a whole plane.
+Proof. (i) If R and gR share a face, its plane separates them, and it contains the fixed set of g (mirror: the plane is the
+mirror; half-turn: it contains the axis; point reflection: it contains the centre): write R within {n.x <= c} and gR within
+{n.x >= c}; the shared face lies in both planes n.x = c and (gn).x = c, so gn = -n and c = 0. (ii) R n gR is convex, so each g
+gives at most one inner face; and for every g, R lies in a half-space H_g bounded by a plane through the fixed set of g (a
+convex R cannot have a fixed point of g inside). So R = prism n H_a n H_b n H_ab, and conversely such a region is a quarter
+exactly when its volume is 1/4 (its images are disjoint). (iii) Class by class: with a mirror in G the half-spaces of the other
+two elements already give 1/4 or are forced, which gives P1, P2, W1, W2. For D2: on the unit sphere R is a triangle of area pi
+with one side through each axis point; a side whose great circle holds only its own axis is carried to itself by that half-turn,
+so the axis point is its midpoint; three such sides give corners P, C2z P, C2y P (the disphenoid); if a side lies in a coordinate
+plane, R is that half cut by a plane through the axis at right angles (W1, W2, P1). QED.
+Formulas (hexquarter_sym.py: exact volume 1/4 and no common interior of the four images for every sample; one or more exact
+samples in every cell of the critical lines, three heights h = 2, 1/2, 3, formula constant in all 39 cells):
+
+| family | where | piece |
+|---|---|---|
+| P1 | line through two corners / any other line | 60-8 / 250-(10), 7 faces |
+| P2 | | 60-8 |
+| W1 | plane misses the ends / through an end edge / cuts the ends | 250-(10) / 222-8 / 331-(10), 7 faces |
+| W2 | plane meets the end plane at x = 1/t: x > 1 / x = 1 / 1/2 < x < 1 / x = 1/2 / x < 1/2 | 60-8 / 42-16 / 1222-(10) / 42-16 / 60-8 |
+| D | (a, b) inside the hexagon, a < 1/2 | **2222-(12)**, 8 faces, 18 edges |
+| D | (a, b) inside the hexagon, a > 1/2 | 22014-(14), 9 faces, 21 edges |
+| D | outside the hexagon, b > sqrt3 a | **1331-(12)**, 8 faces, 18 edges |
+| D | outside the hexagon, b < sqrt3 a | **440-(12)**, 8 faces, 18 edges |
+| D | a = 1/2, b < sqrt3/2 | 2204-1(10), 8 faces, 17 edges |
+| D | on the slanted edge b = sqrt3 (1 - a), 1/2 < a < 1 | 323-28, 8 faces, 16 edges |
+| D | on the edge b = sqrt3/2, a < 1/2 / outside on b = sqrt3 a / at the corner (1/2, sqrt3/2) | 1123-18 / 151-18 / 34-34, 7 faces |
+
+Critical lines of D (where a corner of the prism lies on a cone plane or a ray meets an edge of the prism): b = sqrt3 a,
+b = sqrt3/2, a = 1, a = 1/2, b = sqrt3 (1 - a); 27 cells, 309 samples. Controls that must fail, and do: a cone with one ray moved
+off the disphenoid; two diagonal planes z >= y, z >= x under D2 (they overlap their images: two diagonal planes through the two
+axes do not quarter); a wedge on a plane that is no mirror. Controls that must pass: the mirror quarter; the 26 Dec build prints
+3113-(12) with the same routine. This settles exactly the float reading of 16 Dec (15-degree grid, h = 0.5: 2204-1(10),
+1331-(12), 2222-(12), 440-(12)) and adds the boundary pieces; the 1331-(12) quarter of 23 Dec (hypothesis X4) is the D family.
+
+**3. Family Z (found by the census of item 5; not carried by one group of the prism).** Cut the prism across the middle; each
+half is a regular hexagonal prism of half the height, and by 1(b) one plane cuts it into two congruent convex pieces exactly when
+the plane passes through its own centre. Any such plane for the upper half, and the same cut carried to the lower half by any
+of the 24 symmetries of a half onto the other, give four congruent pieces. Formulas (61 cells of the six lines "the plane
+passes through a corner", 678 samples, exact): plane misses the ends: 2060-(12); cuts the ends, cutting off two corners of an end:
+**2222-(12)**; three corners: 250-(10); one corner: 110223-(14) (9 faces); through corners: 2042-1(10), 2032-(10),
+2123-1(10), 151-18, 133-26. These are Goldberg's own halves of the hexagonal prism (rows 8-I-s 2060-(12), 8-I-s-0 2042-1(10),
+8-IV 2222-(12)), here quarters of the prism of double height. No piece of Z can be 3113-(12): the lateral parts have at most
+five sides, and of the two end parts at most one is a hexagon (a line cuts the hexagon into parts whose side numbers add to at
+most 8), so at most two faces (the cut face and one end part) are hexagons; the 61 cells show the same.
+
+**4. Two planes (item 1(b): both through the centre; this covers "two planes in all relative positions", "one plane through the
+axis plus one diagonal plane" and "a diagonal plane pair through opposite edges").** Theorem T. If the congruence A -> B carries
+the two cut faces of A onto the two cut faces of B, the division is P1, P2, W1 or W2. Proof: it keeps the common edge and its
+midpoint, the centre, so it is a rotation or reflection about the centre carrying one right-angled quadrant to the next: the
+reflection in the second plane or the half-turn about the normal of the first (then it exchanges A and B, commutes with the
+point reflection, hence is a symmetry of the prism: Theorem S), or a quarter-turn or 4-fold rotary reflection about the common
+line u. The last two would carry face normals of the prism to face normals, so (n.u)^2 would lie in {0, 1/2, 1} for all eight
+normals n; with the six lateral normals 60 degrees apart (their squares of cosines add to 3/2 times the horizontal part of u)
+this leaves only u = the axis, where a quarter-turn carries no lateral face to a lateral face. QED.
+Not proved: the case where the congruence carries a cut face of A to an outer face of B (obstacle in item 7).
+
+**5. Exact censuses (hexquarter_planes.py; exact volume, exact congruence test by a distance-keeping bijection of the corners,
+mirror image allowed; one division per orbit of the prism's symmetries).**
+
+| census | planes | divisions | equal volumes | four congruent | by a prism symmetry | 3113-(12) pieces met | of them in equal-volume divisions |
+|---|---|---|---|---|---|---|---|
+| base: central planes through two of the corners, edge midpoints, face centres | 61 | 184 | 10 | 8 | 8 | 0 | 0 |
+| rich: the same plus the quarter points of the edges | 337 | 4872 | 22 | 16 | 16 | 259 | 0 |
+| grid3: normals (i, j sqrt3, k), entries up to 3, with all images; 14 heights h from 1/4 to 4 | 301 | 3980 each | 24 to 29 | 24 | 24 | 0 to 66 | 0 |
+| grid4: entries up to 4; h = 2, sqrt3 | 637 | 17372 each | 37, 40 | 36 | 36 | 148, 220 | 0 |
+| two-stage: first cut one of the base planes (10 classes), second cut any plane through three of the 39 marked points | 10 x 2319 | 21733 | 240 | 169 | 25 | 48 | 0 |
+
+The planes of base, rich and two-stage stretch with the prism, so by 1(a) their rows hold for every height: divisions whose two
+pieces have different formulas are congruent at no height, and for each equal-volume division with equal formulas that is not
+congruent the script solves for the heights at which it could be (each squared distance is p + H^2 q): none. So in these three
+families, at every height, the congruent quarterings are exactly those found; every one is P1, P2, W1, W2 (two planes) or
+has the mid-height plane as first cut (all 144 two-stage divisions not carried by a prism symmetry: family Z). 3113-(12) pieces
+do occur as wedges (259 in rich), never with volume 1/4. grid3 and grid4 hold at the listed heights. Controls: congruence test
+passes on the mirror quarters and fails on two unequal wedges; the height solver returns "all" for the mirror quarters, H^2 = 1/9
+only for boxes 1 x 2 x 3H against 1 x 1 x 6H, none for 1 x 2 x 3H against 1 x 3 x 5H.
+
+**6. The pilot's slicing, exact, and what it has to do with 8-XXX (hexquarter_pilot.py).** Two planes through a horizontal
+axis through the centre, tilted +-phi (the float pilot hexquarter2.py):
+- axis through two corners: four equal volumes exactly when the planes meet the end faces at y = +-Y, Y = (3/4)(2 sqrt3 - sqrt6)
+  = 0.7610 (root of 2Y^2 - 6 sqrt3 Y + 27/4 = 0; checked in Q(sqrt2, sqrt3)), for every height; end pieces 1024-26, side pieces
+  250-(10);
+- axis through two edge midpoints: exactly when they meet the end faces at x = +-X, X = 1/2 + d, 16 d^3 - 24 d^2 - 6 d + 3 = 0,
+  X = 0.76645 (one root in 1/2 < X < 1; volumes change sign across a rational bracket of width 10^-6 with constant formulas);
+  end pieces 102204-(14) (an octagon, 9 faces), side pieces **4004-(12)**, 8 faces, 18 edges: four hexagons and four triangles.
+In both, four equal volumes in two shapes, so not four congruent pieces; and since the end piece grows with the tilt position,
+the equal-volume position is the only one in each case, so no tilt of this slicing gives four congruent pieces.
+The side piece 4004-(12) is the full "tent" under two diagonal planes; 8-XXX as built is half of such a tent (cut by the
+mirror through the axis) with the ridge moved off the centre line (height k = -z9 between 1/2 and 1 instead of 0): that
+is where its three hexagons, pentagon, quadrilateral and three triangles come from. In ONE prism of length L the two diagonal
+planes of the 26 Dec build (z = m(x - L/4), z = m(3L/4 - x)) and the mirror leave two whole copies of 8-XXX (volume 1/4 each)
+and four end pieces 1222-(10) of volume 1/8, each half of a turned copy cut by the end of the prism (exact, three members).
+So DICTO's sentence describes Goldberg's piece correctly as a slicing of the column, "four equal divisions" per length L, two of
+them closing up across the ends; it is not a division of one prism with flat ends, which is the theorem of the section above.
+
+**7. The drawing (p. 334, looked at again at 300 dpi) against the true quarters.** The drawn piece runs the whole length of the
+prism along one lateral edge, has a triangle on each end face, and two cut faces meeting in a short ridge at mid-length, away
+from the centre. P and W pieces have at most seven faces. Z pieces lie in one half of the length. D pieces have a corner at the
+centre of the prism where three cut faces meet. None of the eight-faced true quarters (2222, 1331, 440, 2060, 2204-1(10),
+2042-1(10), 2123-1(10), 323-28) has more than two hexagons; the drawing shows two hexagons in front and needs a third behind.
+No match, by the formula and by eye.
+Not decided, obstacles named: (a) two planes, congruence carrying a cut face to an outer face: no argument found that excludes
+it for all positions (4 parameters and the height); the censuses of item 5 found none; (b) divisions that are not two planes, not
+group-carried and not two-stage (for example one piece cut off first, or cuts that stop at other cuts in other ways), and
+two-stage divisions outside the marked planes: no classification; a complete answer needs a theorem on all divisions of the
+prism into four congruent convex pieces, which this section does not have; (c) divisions invariant under a group of order 4
+that does not move one piece to all four (pieces with a symmetry of their own): only those inside the lists above are covered.
+Recorded: Goldberg Concordance row 8-XXX (note); concordance.json waiting row; RECHECK-LEDGER 29 Dec.

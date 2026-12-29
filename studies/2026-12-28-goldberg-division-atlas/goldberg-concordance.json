@@ -1358,7 +1358,7 @@
    "hexagonal prism (column)",
    "fedorov: hexagonal prism"
   ],
-  "note": "Root confirmed 29 Dec 2026 (Part IV README, \"Prism pairs by other motions\"): Goldberg 1981 gives no reference and no construction for 8-XXX (p. 327 list line and p. 334 row with drawing only); built from the drawing 26 Dec. Copies fill the regular hexagonal column, four per length L, by mirror, glide and screw half-turn with shift L/2 (space group Cmc2_1, full group Cmcm); proved: four copies never fill one right regular hexagonal prism, so 1/4 is by volume (scripts/x30_noprism.py)."
+  "note": "Root confirmed 29 Dec 2026 (Part IV README, \"Prism pairs by other motions\"): Goldberg 1981 gives no reference and no construction for 8-XXX (p. 327 list line and p. 334 row with drawing only); built from the drawing 26 Dec. Copies fill the regular hexagonal column, four per length L, by mirror, glide and screw half-turn with shift L/2 (space group Cmc2_1, full group Cmcm); proved: four copies never fill one right regular hexagonal prism, so 1/4 is by volume (scripts/x30_noprism.py). DICTO's diagonal quarters (29 Dec 2026, Part IV README, \"DICTO's diagonal quarters of the hexagonal prism (29 Dec)\"): the true divisions of one prism into four congruent convex pieces carried by a group (prisms, right-angle wedges, disphenoid cones 2222-(12), 1331-(12), 440-(12)), the mid-height cut with central cuts of each half (2222-(12), 2060-(12)), and every division in the exact censuses have no 3113-(12) piece; 8-XXX stays as built."
  },
  "9-I-1": {
   "symbol": "9-I-1",

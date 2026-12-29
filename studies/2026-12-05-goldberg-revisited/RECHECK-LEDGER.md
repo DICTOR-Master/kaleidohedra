@@ -486,3 +486,12 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   stretch with the next row failed falsely for the truncated cuboctahedron (two rows have equal counts; the control now counts
   such rows); a first comparison counted hand family members with the free corner on an axis as "missed" (they are class D).
   RESOLVED. Must-fail controls recorded (class T or S4 left out: 156 not 163, 49 not 73).
+- 29 Dec, Part IV 8-XXX, DICTO's second reading ("you could take a hexagonal prism and slice it diagonally to produce four equal
+  divisions": a true quartering of one prism instead of a quarter by volume). Checked exactly (Part IV README, "DICTO's diagonal
+  quarters of the hexagonal prism (29 Dec)"; scripts hexquarter_*.py, FINAL ok): all divisions into four congruent convex pieces
+  carried by a group of four symmetries (complete, proved: prisms, right-angle wedges, disphenoid cones), the mid-height cut with
+  central cuts of the halves, and exact censuses of two central planes and of two-stage cuts: no piece 3113-(12); the eight-faced
+  quarters have at most two hexagons and do not look like the drawing. NO MISMATCH: the 26 Dec build stands; nothing to change
+  in Part IV. His quarterings recorded as his result. OURS, caught before any claim: my first argument that a half of a hexagonal
+  prism cannot have three hexagons said a cut end has at most five sides (one corner cut off leaves seven); corrected (at most
+  one end part is a hexagon). Not proved, obstacles named in the README: completeness outside these families.

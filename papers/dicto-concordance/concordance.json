@@ -8177,6 +8177,13 @@
     "goes_to": "Goldberg Revisited Part III (section 4.8)",
     "date": "2026-12-13",
     "status": "in draft 13 Dec"
+   },
+   {
+    "result": "DICTO's diagonal quarters of the regular hexagonal prism (DICTO 29 Dec 2026: \"you could take a hexagonal prism and slice it diagonally to produce four equal divisions\"): every division into four congruent convex pieces carried by a group of four symmetries is a prism (60-8, 250-(10)), a right-angle wedge (mirror + plane through the 2-fold axis at right angles: 250-(10), 222-8, 331-(10), 60-8, 42-16, 1222-(10)) or four central cones over the faces of a disphenoid (2222-(12), 1331-(12), 440-(12), 2204-1(10), 323-28, 22014-(14), boundary 1123-18, 151-18, 34-34); further the mid-height cut with a central cut of each half (2222-(12), 2060-(12), 250-(10), 110223-(14), ...). The two-plane slicing through a horizontal axis gives four equal volumes in two shapes (4004-(12) with 102204-(14); 250-(10) with 1024-26), never four congruent pieces. None is Goldberg's 8-XXX 3113-(12), which stays as built 26 Dec. Not proved: completeness beyond these families (obstacles in the README section)",
+    "study": "2026-12-14-goldberg-part4-octahedra",
+    "goes_to": "not placed yet (DICTO to say); candidate: Goldberg Revisited Part IV, remark at 8-XXX",
+    "date": "2026-12-29",
+    "status": "waiting"
    }
   ]
  },
