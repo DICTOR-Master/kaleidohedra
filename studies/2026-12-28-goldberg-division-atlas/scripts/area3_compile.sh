@@ -4,7 +4,9 @@
 # usage: area3_compile.sh Area3Lemmas [lines]. Order: Area3Lemmas, Area3Instances, Area3XII, Area3Controls, Area3Cell14,
 # Area3Layers14V, Area3Layers13II, then Area3Cell12Xa, b, c, Area3Cell12X0a, b, c, Area3Cell12Xmeda, b, c, Area3Cell12XControl
 # (each imports the .olean of the earlier ones from build/); Area3ControlFail must be rejected.
-# Each call is one foreground `lean` run under 5 minutes (longest: Area3Cell12Xa, about 100 s).
+# then Area3XFam, Area3XFamVol, Area3XFamTiling, Area3XFamRow (12-X for every inner point), Area3Sixths, Area3XIIVolume,
+# and P5Cell13z (the file of the Part V library, copied unchanged), Area3Cell13III0.
+# Each call is one foreground `lean` run under 5 minutes (longest: Area3XFamRow, about 130 s).
 export PATH=$HOME/.elan/bin:$PATH
 LP=$(cd ~/lean/goldberg-revisited-part7-lean && lake env printenv LEAN_PATH)
 cd ~/lean/goldberg-area3-scratch && mkdir -p build

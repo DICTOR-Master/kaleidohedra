@@ -514,7 +514,7 @@ goldberg-concordance.json.
 ## Area 3 Lean: built (29 Dec)
 Purpose: the connections of the concordance ("1/k of a parent") as Lean theorems, each an instance of one of a few lemmas, on
 top of the built Part VII library. Files lean/Area3*.lean (new files; no file of the published entries is changed). Compiled
-on the compute host file by file against the built library with scripts/area3_compile.sh (no lake build; longest file about 100 s).
+on the compute host file by file against the built library with scripts/area3_compile.sh (no lake build; longest file about 130 s).
 Every theorem below: axioms propext, Classical.choice, Quot.sound; no sorry. Rows (faces, edges, formula, 1/k of the volume)
 of every piece as typed in Lean: scripts/area3_rows.py -> results/area3_rows.out, exact, FINAL ok (not Lean).
 
@@ -571,33 +571,53 @@ placed copies) did not go through the kernel; split into the small checks and th
 the files go into the library folder as modules (`module` / `public import` / `@[expose] public section` headers as in the
 other files) and one `lake build` of those targets is needed; that build has not been run.
 
+**Second pass (29 Dec): 12-X for every inner point, sixths, volumes, rows in Lean.** All axioms: propext, Classical.choice,
+Quot.sound; no sorry.
+| item | theorems (file) | statement | how |
+|---|---|---|---|
+| 12-X, every P, every d | cellX_isTiling, area3_12X_family (Area3XFam, Area3XFamVol, Area3XFamTiling) | for every inner point P = a E2 + b E3 of the triangle (0 < a, 0 < b, a + b < 1), every L > 0 and every 0 <= d <= L, the cell cellX a b L d (the hull of its 14 corners E_i +- L N, O_ij +- (L - d) N, P +- (L + d) N; layer normal N = (1, 1, 1), E1 = 0, E2 = (1, -1, 0), E3 = (1, 0, -1)) fills space: six copies (the cell, its two turns about the axis through E1, and the three followed by the half-turn about the line E1E2 at height L) and the lattice (1, -2, 1), (2, -1, -1), 4L(1, 1, 1) | tiling_of_cells of Part II (the method of Part III's 7-XXIX with symbolic parameters): (i) 36 reductions of a pair of copies to the pair (cell, one copy); (ii) the cell against every other copy: layers two apart and far translates by fixed planes, the 48 near copies by a plane each (36 fixed lattice planes, 6 side planes and 6 face planes of the cell); (iii) the volume from below by 18 tetrahedra (153 separations), equal to a sixth of the lattice cell. Every inequality is a polynomial inequality in (a, b, L, d), proved by linarith from products of the constraints; the products are found by a linear programme in the generator |
+| 12-X-0, every P | area3_12X0_family (Area3XFamTiling) | the same with d = L | corollary |
+| rows of 12-X and 12-X-0 in Lean | cellX_faceData, cellX0_faceData (Area3XFamRow) | FaceData of Part IV for every inner point: 12-X (0 < d < L) has 14 corners, 12 faces, 24 edges, all faces quadrilaterals, 6 corners on 4 faces and 8 on 3; 12-X-0 has 11 corners, 12 faces, 21 edges, 6 quadrilaterals and 6 triangles, 9 corners on 4 faces and 2 on 3 | faceData_of_slack (Part IV) with symbolic slacks |
+| sixths about (1, 1, 1), any turn | area3_truncOct_sixth (Area3Sixths) | for every direction u = (s, t, -s-t), not zero, the part of the truncated octahedron nearest to u among its six images under S6 (a wedge of 60 degrees about the axis, turned by any angle) fills space | orbit-cone lemma with a symbolic point |
+| volumes | volume_half, volume_orbitCone (Area3Sixths) | a half cut off by a plane that a symmetry of Q reverses has half the volume of Q; an orbit cone of n + 1 points has 1/(n+1) | measure of a finite union with null overlaps |
+| 1/k of the volume, pieces | area3_truncOct_centralHalf_volume (12-VIII, 10-XXII, 10-XXVI and every central half), area3_cell16_axisHalf_volume (13-V), area3_10XVIII_volume (1/4), area3_10VI_volume (1/6), area3_truncOct_sixth_volume (1/6), area3_6XII_volume (1/24; Area3XIIVolume) | k times the volume of the piece = the volume of the parent | the two lemmas |
+| 13-III-0 | area3_13III0 (Area3Cell13III0) | Part V's theorem goldberg13III_fillsSpaceZ restated; P5Cell13z.lean of the Part V library, copied unchanged, compiles against the Part VII library (80 s) | restatement |
+
+Checks of the data (scripts/area3_12xfam_check.py -> results/area3_12xfam_check.out, exact, FINAL ok): the corners of cellX equal
+the corners of area 4's cell (fa4_12x.py) for the three certified members and 200 random rational (P, L, d); control: with the
+half-turn lowered to height L - 1/4 the generator finds no separating plane for the copy above the cell. The generator
+(scripts/area3_gen_12xfam.py with area3_12xfam_lib.py and the three area3_12xfam_*.lean text parts; compute host, 60 s) reports
+"certificates not found: 0". Compile times: Area3XFam 48 s, Area3XFamVol 15 s, Area3XFamTiling 7 s, Area3XFamRow 130 s,
+Area3Sixths 6 s, Area3XIIVolume 3 s. The layer lemma as a separate general statement (a layer between the graphs of m and -m)
+was not needed and is not written: the family is proved directly.
+
 **Left, with the obstacle.**
-1. Rows in Lean. The rows are certified by exact Python (area3_rows.py), not by the kernel. Obstacle: the face-data certificates
-   of Parts IV and VI (faceData_of_slack, P4FamCert.lean) need one generated file per solid (corners, faces, incidence, slack
-   table) and their generator is part of those studies; not taken up here. No mathematical obstacle.
-2. Drawing match. Each piece has Goldberg's row and the stated fraction of its parent; identity with the member Goldberg drew
-   (10-VI as two 7-XIII; 10-XVIII, 10-XIX, 10-XXII, 10-XXVI, 13-V against their figures) is the drawing-first check of each
-   paper and is not done here, so the theorems carry the names area3_..., not goldberg..._fillsSpace, and
-   scripts/concordance.py does not pick them up.
-3. 6-XII: equality of goldberg6XII (eight corners) with the 24th. Proved: inclusion (goldberg6XII_subset) and, in Python, equal
-   corner sets. Obstacle for the other inclusion: the library has the truncated octahedron as a hull of 24 corners only, and
-   the inclusion needs its description by 14 inequalities (or a volume comparison). Also found: Part II's HexaXII.lean
-   (goldberg6XII_fillsSpace) cannot be imported together with the files of Parts III to VII, because HexaClam.lean and
-   HeptaHalf.lean both declare GoldbergRevisited.fillsSpace_half; the 24 rotations are therefore typed again in Area3XII.lean.
-4. 12-X and 12-X-0 on the medians as unions of four 7-XXIX-1. The union lemma is proved, the instance is not (the member on a
-   median is proved by its own certificate instead, area3_12Xmed). Obstacle: goldberg7XXIX1_fillsSpace is a bare existence
-   statement; the instance needs the tiling of 7-XXIX-1 as an explicit family with its grouping into fours (the bijection e of
-   isTiling_union), which the library does not export.
-5. 12-X and 12-X-0 for EVERY inner point P and every 0 < d <= L (the theorem of area 4). Proved in Lean: three members (above).
-   Not proved: the family. Obstacle: the certificate needs rational corners, one member at a time; the theorem for every P
-   needs a new general lemma for a layer between the graphs of a function m and -m over a plane tiling, with m unchanged by
-   the layer group and m(x) + m(s x) = 0 for the reflections s (the kite identity of area 4). Not started.
-6. 14-VI, 14-VII, 14-VIII, 13-I-0, 13-III-0 (restating the certificates of Parts IV and V): not taken up; no obstacle known.
-   The 1979 cells are proved for one layer distance each (rational d^2), with all linear images; the family over every layer
-   distance is not one theorem, because the corners depend on d^2 and Cert needs rational data.
-7. The general sixths about (1,1,1) with any turn (class L-A of area 1) as one theorem: not done; it is the orbit-cone lemma
-   with the six points of an orbit of the group S6 in the plane x + y + z = 0, and needs only the 6 x 6 table for a symbolic
-   point. The other printed parts of 14-I and 16-I (9-IV, 9-V, 9-XIX, 7-XXI, 7-XXII; 8-XXXII to 9-XX) are not restated here.
+1. Rows in Lean for the other pieces (faces and edges of the halves, thirds, quarter, sixths, 24th, and of the certificate
+   cells 14-IV, 13-IV, 14-V, 13-II). In Lean now: the complete rows of 12-X and 12-X-0 (every P) and the 1/k volumes listed
+   above. Not in Lean: faces and edges of the others (exact Python, area3_rows.py), and the 1/3 volume of the thirds 10-XIX
+   and 12-IX (p7_third of Part VII is not an orbit cone). Obstacle, not mathematical: each cut piece is typed as "parent cut
+   by half-spaces"; FaceData needs it as the hull of its corners, i.e. one more generated file per piece (the cut hull by
+   convexHull_inter_halfSpace of Part IV, then the slack table). Not done.
+2. Drawing match. Outside this task; the theorems keep the names area3_..., and scripts/concordance.py does not pick them up.
+3. 6-XII: equality of goldberg6XII (eight corners) with the 24th. Proved: inclusion (goldberg6XII_subset), the 1/24 volume,
+   and, in Python, equal corner sets. The other inclusion needs the truncated octahedron by its 14 inequalities; not done.
+   Part II's HexaXII.lean cannot be imported together with Parts III to VII (HexaClam.lean and HeptaHalf.lean both declare
+   GoldbergRevisited.fillsSpace_half).
+4. The union-lemma instance (12-X on a median as four 7-XXIX-1). The fact itself (12-X on a median fills space, every member)
+   is now a case of area3_12X_family. The instance of isTiling_union is not built. What exists: the explicit tiling of
+   7-XXIX-1 (pin3_isTiling of Part III: 12 copies and a lattice, so the family is not only existential) and the union lemma.
+   Obstacle: the lemma needs the union of the four pieces to be convex, i.e. equal to the hull of the 14 corners; "hull inside
+   the union" is a covering statement with symbolic (f, g) in the root-3 coordinates of Part III, which needs a second
+   separation proof of the size of the one above (the hull against every other pinwheel piece). Not mathematical; not done.
+5. 14-VI and 14-VII: no solid exists to state a theorem about. The atlas has their rows only (rows1979.py); Goldberg's text
+   says "similar to" 13-III (triangular honeycomb); no coordinates have been rebuilt in any study. Obstacle: the rebuild from
+   the 1979 figures comes first (drawing-first rule), then a certificate as for 14-V.
+6. 14-VIII and 13-I-0 (and 13-I): the same obstacle. Part V's thirteen-I study has a floating-point cell family being fitted
+   to Goldberg's Figs. 5 to 7 (open14.py, cell_family.py), no exact solid yet.
+7. 14-V, 14-V-0, 13-II, 13-II-0 over every layer distance: proved for one layer distance each with all linear images; the
+   family is not one theorem because Cert needs rational corners. The symbolic method used for 12-X would apply (parameters:
+   the layer distance); not done.
+8. The other printed parts of 14-I and 16-I (9-IV, 9-V, 9-XIX, 7-XXI, 7-XXII; 8-XXXII to 9-XX) are not restated here.
 With Claude (Anthropic).
 
 ## Division completeness: machine enumeration (sphere cells, 29 Dec)
