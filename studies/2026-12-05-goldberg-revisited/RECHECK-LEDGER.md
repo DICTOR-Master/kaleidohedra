@@ -540,3 +540,21 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   tool (the host was at load 57); both ended under their own timeout (295 s; one row cut off and rerun with lighter settings).
   Guard: each call now holds one or two rows under timeout 165. STATUS: verdicts entered; open: the drawn bee-cell parents'
   proportions (one parameter for 10-XII, XIV, XV, XVI, XVII, XXIII, untested), 10-XIX parent corners, 10-XXIII drawn parent.
+
+- 29 Dec, Part VI drawing sweep, one cap parameter for the bee-cell drawings (division atlas README, "One cap parameter for the
+  bee-cell drawings"; scripts capfam_theory.py, capfam_drawn.py, capfam_fit.py; results/capfam/). OUTCOME: the double bee-cell
+  fills space for every cap ratio 0 < c <= 1/2 (Voronoi cells of hcp stretched along its axis; c = 1/2 is 12-VI-0), with 10-XV,
+  10-XVI, 10-XVII, 8-VIII for every c < 1/2 and 10-XII, 10-XIV only at c = 1/2; but no drawing is a view of any member: every
+  drawn cap face misses the parallelogram condition by 23-39 px, so no c explains them. 10-XIV UNDECIDED -> NOT MATCHED (forced
+  c = 1/2, drawn 0.421, parallelogram 32 px off); others unchanged. Mistakes, all caught before any verdict: (a) the recheck's
+  closing line called one parameter for all six drawings possible; 10-XII and 10-XIV exist only at c = 1/2 and 10-XV, XVI, XVII
+  only at c < 1/2, so one c for all six was impossible from the start. (b) the cap-ratio test alone (K) could not decide: the
+  same drawings give c = 0.11-0.36 by other invariants; the parallelogram test (no c) decides. (c) the recheck's hand corners
+  for 10-XV differ by up to 8 px from the 4x-grid re-reading (right long-edge top 568 -> 576, middle 567 -> 572; K top 0.284 ->
+  0.312): reading spread of K about 0.03. OURS: (d) first hcp point set held a wrong third sublattice (p - T), caught by the
+  12-neighbour assertion; (e) first cap-ratio reader paired the two apexes as a lateral edge; caught (c read back 0 at c = 1/4)
+  and fixed; (f) a first 3x-crop reading put the right far corner of 10-XV at (1438, 630) instead of (1445, 638) (it coincides
+  with the cut corner); fixed on the 4x grid before any number was used; (g) a trivial python3 print chained before a grep
+  on the interface machine, against the compute-host rule; refused by the permission check, nothing ran. STATUS: verdicts entered (README,
+  goldberg-concordance.json); drawing-sweep.json still lists 10-XIV as undecided (not named in the brief; left for the
+  coordinator); open: 10-XXIII against its recorded parent 74-74.

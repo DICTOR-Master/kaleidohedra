@@ -1,0 +1,73 @@
+== c = 1/20: 12-plane cell 14 corners, F12 E24 (12)0-68, volume 2; other hcp bisectors redundant: True; c read off the corners: 1/20; lateral edge lengths (s units) [Fraction(9, 5), Fraction(2, 1)]
+   horizontal mirror: F10 21 1090-3(10) 10-XVI share 1/2
+   vertical mirror: F8 16 1052-28 8-VIII share 1/2
+   planes through a 2-fold axis (3 axes): F8 16 1052-28 [through] x3; F10 20 1072-48 [through] x6; F10 20 1153-48 [through] x6; F10 21 1090-3(10) [between] x3; F11 24 100343-3(12) [between] x12
+   10-XV: 6 planes, e.g. through axis (-2, 1, 1) normal ('10/19', '1/19', '1') corner ('-19/30', '-19/30', '11/30')
+   10-XVI: 3 planes, e.g. between axis (-2, 1, 1) normal ('20/19', '20/19', '20/19') corner None
+   10-XVII: 6 planes, e.g. through axis (-2, 1, 1) normal ('1/2', '0', '1') corner ('0', '-1', '0')
+   8-VIII: 3 planes, e.g. through axis (-2, 1, 1) normal ('0', '-1', '1') corner ('-1', '0', '0')
+== c = 1/8: 12-plane cell 14 corners, F12 E24 (12)0-68, volume 2; other hcp bisectors redundant: True; c read off the corners: 1/8; lateral edge lengths (s units) [Fraction(3, 2), Fraction(2, 1)]
+   horizontal mirror: F10 21 1090-3(10) 10-XVI share 1/2
+   vertical mirror: F8 16 1052-28 8-VIII share 1/2
+   planes through a 2-fold axis (3 axes): F8 16 1052-28 [through] x3; F10 20 1072-48 [through] x6; F10 20 1153-48 [through] x6; F10 21 1090-3(10) [between] x3; F11 24 100343-3(12) [between] x12
+   10-XV: 6 planes, e.g. through axis (-2, 1, 1) normal ('4/7', '1/7', '1') corner ('-7/12', '-7/12', '5/12')
+   10-XVI: 3 planes, e.g. between axis (-2, 1, 1) normal ('8/7', '8/7', '8/7') corner None
+   10-XVII: 6 planes, e.g. through axis (-2, 1, 1) normal ('1/2', '0', '1') corner ('0', '-1', '0')
+   8-VIII: 3 planes, e.g. through axis (-2, 1, 1) normal ('0', '-1', '1') corner ('-1', '0', '0')
+== c = 1/5: 12-plane cell 14 corners, F12 E24 (12)0-68, volume 2; other hcp bisectors redundant: True; c read off the corners: 1/5; lateral edge lengths (s units) [Fraction(6, 5), Fraction(2, 1)]
+   horizontal mirror: F10 21 1090-3(10) 10-XVI share 1/2
+   vertical mirror: F8 16 1052-28 8-VIII share 1/2
+   planes through a 2-fold axis (3 axes): F8 16 1052-28 [through] x3; F10 20 1072-48 [through] x6; F10 20 1153-48 [through] x6; F10 21 1090-3(10) [between] x3; F11 24 100343-3(12) [between] x12
+   10-XV: 6 planes, e.g. through axis (-2, 1, 1) normal ('5/8', '1/4', '1') corner ('-8/15', '-8/15', '7/15')
+   10-XVI: 3 planes, e.g. between axis (-2, 1, 1) normal ('5/4', '5/4', '5/4') corner None
+   10-XVII: 6 planes, e.g. through axis (-2, 1, 1) normal ('1/2', '0', '1') corner ('0', '-1', '0')
+   8-VIII: 3 planes, e.g. through axis (-2, 1, 1) normal ('0', '-1', '1') corner ('-1', '0', '0')
+== c = 1/4: 12-plane cell 14 corners, F12 E24 (12)0-68, volume 2; other hcp bisectors redundant: True; c read off the corners: 1/4; lateral edge lengths (s units) [Fraction(1, 1), Fraction(2, 1)]
+   horizontal mirror: F10 21 1090-3(10) 10-XVI share 1/2
+   vertical mirror: F8 16 1052-28 8-VIII share 1/2
+   planes through a 2-fold axis (3 axes): F8 16 1052-28 [through] x3; F10 20 1072-48 [through] x6; F10 20 1153-48 [through] x6; F10 21 1090-3(10) [between] x3; F11 24 100343-3(12) [between] x12
+   10-XV: 6 planes, e.g. through axis (-2, 1, 1) normal ('2/3', '1/3', '1') corner ('-1/2', '-1/2', '1/2')
+   10-XVI: 3 planes, e.g. between axis (-2, 1, 1) normal ('4/3', '4/3', '4/3') corner None
+   10-XVII: 6 planes, e.g. through axis (-2, 1, 1) normal ('1/2', '0', '1') corner ('0', '-1', '0')
+   8-VIII: 3 planes, e.g. through axis (-2, 1, 1) normal ('0', '-1', '1') corner ('-1', '0', '0')
+== c = 2/7: 12-plane cell 14 corners, F12 E24 (12)0-68, volume 2; other hcp bisectors redundant: True; c read off the corners: 2/7; lateral edge lengths (s units) [Fraction(6, 7), Fraction(2, 1)]
+   horizontal mirror: F10 21 1090-3(10) 10-XVI share 1/2
+   vertical mirror: F8 16 1052-28 8-VIII share 1/2
+   planes through a 2-fold axis (3 axes): F8 16 1052-28 [through] x3; F10 20 1072-48 [through] x6; F10 20 1153-48 [through] x6; F10 21 1090-3(10) [between] x3; F11 24 100343-3(12) [between] x12
+   10-XV: 6 planes, e.g. through axis (-2, 1, 1) normal ('7/10', '2/5', '1') corner ('-10/21', '-10/21', '11/21')
+   10-XVI: 3 planes, e.g. between axis (-2, 1, 1) normal ('7/5', '7/5', '7/5') corner None
+   10-XVII: 6 planes, e.g. through axis (-2, 1, 1) normal ('1/2', '0', '1') corner ('0', '-1', '0')
+   8-VIII: 3 planes, e.g. through axis (-2, 1, 1) normal ('0', '-1', '1') corner ('-1', '0', '0')
+== c = 3/10: 12-plane cell 14 corners, F12 E24 (12)0-68, volume 2; other hcp bisectors redundant: True; c read off the corners: 3/10; lateral edge lengths (s units) [Fraction(4, 5), Fraction(2, 1)]
+   horizontal mirror: F10 21 1090-3(10) 10-XVI share 1/2
+   vertical mirror: F8 16 1052-28 8-VIII share 1/2
+   planes through a 2-fold axis (3 axes): F8 16 1052-28 [through] x3; F10 20 1072-48 [through] x6; F10 20 1153-48 [through] x6; F10 21 1090-3(10) [between] x3; F11 24 100343-3(12) [between] x12
+   10-XV: 6 planes, e.g. through axis (-2, 1, 1) normal ('5/7', '3/7', '1') corner ('-7/15', '-7/15', '8/15')
+   10-XVI: 3 planes, e.g. between axis (-2, 1, 1) normal ('10/7', '10/7', '10/7') corner None
+   10-XVII: 6 planes, e.g. through axis (-2, 1, 1) normal ('1/2', '0', '1') corner ('0', '-1', '0')
+   8-VIII: 3 planes, e.g. through axis (-2, 1, 1) normal ('0', '-1', '1') corner ('-1', '0', '0')
+== c = 2/5: 12-plane cell 14 corners, F12 E24 (12)0-68, volume 2; other hcp bisectors redundant: True; c read off the corners: 2/5; lateral edge lengths (s units) [Fraction(2, 5), Fraction(2, 1)]
+   horizontal mirror: F10 21 1090-3(10) 10-XVI share 1/2
+   vertical mirror: F8 16 1052-28 8-VIII share 1/2
+   planes through a 2-fold axis (3 axes): F8 16 1052-28 [through] x3; F10 20 1072-48 [through] x6; F10 20 1153-48 [through] x6; F10 21 1090-3(10) [between] x3; F11 24 100343-3(12) [between] x12
+   10-XV: 6 planes, e.g. through axis (-2, 1, 1) normal ('5/6', '2/3', '1') corner ('-2/5', '-2/5', '3/5')
+   10-XVI: 3 planes, e.g. between axis (-2, 1, 1) normal ('5/3', '5/3', '5/3') corner None
+   10-XVII: 6 planes, e.g. through axis (-2, 1, 1) normal ('1/2', '0', '1') corner ('0', '-1', '0')
+   8-VIII: 3 planes, e.g. through axis (-2, 1, 1) normal ('0', '-1', '1') corner ('-1', '0', '0')
+== c = 9/20: 12-plane cell 14 corners, F12 E24 (12)0-68, volume 2; other hcp bisectors redundant: True; c read off the corners: 9/20; lateral edge lengths (s units) [Fraction(1, 5), Fraction(2, 1)]
+   horizontal mirror: F10 21 1090-3(10) 10-XVI share 1/2
+   vertical mirror: F8 16 1052-28 8-VIII share 1/2
+   planes through a 2-fold axis (3 axes): F8 16 1052-28 [through] x3; F10 20 1072-48 [through] x6; F10 20 1153-48 [through] x6; F10 21 1090-3(10) [between] x3; F11 24 100343-3(12) [between] x12
+   10-XV: 6 planes, e.g. through axis (-2, 1, 1) normal ('10/11', '9/11', '1') corner ('-11/30', '-11/30', '19/30')
+   10-XVI: 3 planes, e.g. between axis (-2, 1, 1) normal ('20/11', '20/11', '20/11') corner None
+   10-XVII: 6 planes, e.g. through axis (-2, 1, 1) normal ('1/2', '0', '1') corner ('0', '-1', '0')
+   8-VIII: 3 planes, e.g. through axis (-2, 1, 1) normal ('0', '-1', '1') corner ('-1', '0', '0')
+== c = 1/2: 12-plane cell 11 corners, F12 E21 66-92, volume 2; other hcp bisectors redundant: True; c read off the corners: 1/2; lateral edge lengths (s units) [Fraction(2, 1)]
+   horizontal mirror: F10 18 1036-64 10-XII share 1/2
+   vertical mirror: F8 14 125-44  share 1/2
+   planes through a 2-fold axis (3 axes): F8 14 125-44 [through] x3; F9 17 1044-46 [through] x6; F10 18 1036-64 [through] x3; F10 19 1054-56 [between] x6; F11 22 100145-58 [between] x6
+   10-XII: 3 planes, e.g. through axis (-2, 1, 1) normal ('1', '1', '1') corner ('-1/3', '-1/3', '2/3')
+   10-XIV: 6 planes, e.g. between axis (-2, 1, 1) normal ('1/2', '-1', '2') corner None
+== c = 11/20: 12-plane cell 14 corners, F12 E24 606-68, volume 7261/3630; other hcp bisectors redundant: False (cut by (Fraction(4, 3), Fraction(4, 3), Fraction(4, 3))); c read off the corners: None; lateral edge lengths (s units) []
+   (beyond 1/2: expected NOT redundant; the point straight above cuts a face)
+FINAL ok

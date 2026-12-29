@@ -727,6 +727,7 @@
    "double bee-cell",
    "fedorov: hexagonal prism"
   ],
+  "note": "Cap family (29 Dec, atlas README 'One cap parameter for the bee-cell drawings'; exact, capfam_theory.py): the double bee-cell fills space for every cap ratio 0 < c <= 1/2 (c = cap height : long lateral edge, an affine invariant): it is the Voronoi cell of hcp stretched along its axis, c = 1 / (4 (1 + 3 mu)); c = 1/4 is ours (ideal hcp), c = 1/2 is 12-VI-0. This half (vertical mirror, 1052-28) exists for every c < 1/2. Recorded as a note, not a name; the drawing is not compared here.",
   "drawing": null
  },
  "8-IX": {
@@ -2160,6 +2161,7 @@
    "double bee-cell",
    "fedorov: hexagonal prism"
   ],
+  "note": "Cap family (29 Dec, atlas README 'One cap parameter for the bee-cell drawings'): 12-VI-0 is the end member c = 1/2 of the double bee-cell family DB(c) (Voronoi cells of hcp stretched along its axis; c = cap height : long lateral edge). 1036-64 occurs only at c = 1/2, so c is not free for this piece and the drawing verdict (not matched, 14.7 % rms) cannot change by c.",
   "drawing": "not matched"
  },
  "10-XIII": {
@@ -2208,8 +2210,8 @@
    "double bee-cell",
    "fedorov: hexagonal prism"
   ],
-  "note": "Drawing (29 Dec, read-pose recheck): UNDECIDED. Read pose from 12 hand corners, control the same-parent sibling 10-XII (B6 used 10-XVII, other parent): own 5.09 px, wrong 5.00 px, overlay not on the lines. No invariant found. The earlier 'not matched' (p6refit1) rested on an overlay only. Likely cause, not proved: the drawn parent has other proportions, as proved for 10-XII, 10-XV, 10-XVI, 10-XVII.",
-  "drawing": "undecided"
+  "note": "Drawing (29 Dec, read-pose recheck): UNDECIDED. Read pose from 12 hand corners, control the same-parent sibling 10-XII (B6 used 10-XVII, other parent): own 5.09 px, wrong 5.00 px, overlay not on the lines. No invariant found. The earlier 'not matched' (p6refit1) rested on an overlay only. Likely cause, not proved: the drawn parent has other proportions, as proved for 10-XII, 10-XV, 10-XVI, 10-XVII. Cap family (29 Dec, atlas README 'One cap parameter for the bee-cell drawings'): NOT MATCHED by invariants. 12-VI-0 is the end member c = 1/2 of the double bee-cell family DB(c) (c = cap height : long lateral edge); 1054-56 occurs only at c = 1/2. His drawn parent: cap height : long edge 0.421 (forced 1/2), and the top-left cap face, a parallelogram in every parallel view of every affine image, misses by 32 px (A + S - P - Q).",
+  "drawing": "not matched"
  },
  "10-XV": {
   "symbol": "10-XV",
@@ -2231,7 +2233,7 @@
    "double bee-cell",
    "fedorov: hexagonal prism"
   ],
-  "note": "Drawing (29 Dec, read-pose recheck, dsweep_invariants): NOT MATCHED. Parent double bee-cell: cap height (apex to the mean of its three neighbours) : long lateral edge is 1/4 in our parent in every parallel view; drawn 0.284 (top cap) and 0.274 (bottom cap). Read-pose fit 6.39 px against 10-XVII 6.06 px, overlay off.",
+  "note": "Drawing (29 Dec, read-pose recheck, dsweep_invariants): NOT MATCHED. Parent double bee-cell: cap height (apex to the mean of its three neighbours) : long lateral edge is 1/4 in our parent in every parallel view; drawn 0.284 (top cap) and 0.274 (bottom cap). Read-pose fit 6.39 px against 10-XVII 6.06 px, overlay off. Cap family (29 Dec, atlas README 'One cap parameter for the bee-cell drawings'): the double bee-cell fills space for every cap ratio 0 < c <= 1/2 (Voronoi cells of hcp stretched along its axis; c = 1/4 ours, c = 1/2 is 12-VI-0), and this piece (plane through a 2-fold axis and a short-edge corner, 1072-48) exists for every c < 1/2. The drawing is no view of any member: all four cap faces, parallelograms in every parallel view of every affine image, miss by 25-39 px; its invariants ask for c = 0.26-0.36; best shared c with 10-XVII 0.328 leaves 13.5 px rms (16.3 at 1/4) and loses to sibling 10-XVII in the control. Not matched for every c.",
   "drawing": "not matched"
  },
  "10-XVI": {
@@ -2255,6 +2257,7 @@
    "double bee-cell",
    "fedorov: hexagonal prism"
   ],
+  "note": "Cap family (29 Dec, atlas README 'One cap parameter for the bee-cell drawings'): the double bee-cell fills space for every cap ratio 0 < c <= 1/2 (c = cap height : long lateral edge; Voronoi cells of hcp stretched along its axis; c = 1/4 ours), and this half (horizontal mirror, 1090-3(10)) exists for every c < 1/2. Its cut hexagon is the footprint hexagon for every c, so the 1 : 4 : 1 against 1 : 2 : 1 invariant (ledger, 27 Dec) holds for every member: not matched for every c.",
   "drawing": "not matched"
  },
  "10-XVII": {
@@ -2277,7 +2280,7 @@
    "double bee-cell",
    "fedorov: hexagonal prism"
   ],
-  "note": "Drawing (29 Dec, read-pose recheck, dsweep_invariants): NOT MATCHED. Same parent as 10-XV: cap height : long lateral edge 1/4 ours, drawn 0.305 (top) and 0.289 (bottom). No read pose places the hand corners (best 7 of 13 within 10 px).",
+  "note": "Drawing (29 Dec, read-pose recheck, dsweep_invariants): NOT MATCHED. Same parent as 10-XV: cap height : long lateral edge 1/4 ours, drawn 0.305 (top) and 0.289 (bottom). No read pose places the hand corners (best 7 of 13 within 10 px). Cap family (29 Dec, atlas README 'One cap parameter for the bee-cell drawings'): this piece (plane through a 2-fold axis and a long-edge corner, 1153-48) exists for every cap ratio 0 < c < 1/2 of the double bee-cell family, which fills space. The drawing is no view of any member: the four cap faces miss the parallelogram condition by 23-38 px; the cut meets the cap edges M -> S at drawn c = 0.11 (top) and 0.275 (bottom), equal in every member; best c 0.340, shared with 10-XV 0.328, leaves 12.7 px rms (16.8 at 1/4). Not matched for every c.",
   "drawing": "not matched"
  },
  "10-XVIII": {
@@ -2445,7 +2448,7 @@
    "7-xxvii",
    "fedorov: parallelepiped"
   ],
-  "note": "Drawing (29 Dec, read-pose recheck): UNDECIDED. 5.47 px vs 10-XII 5.46 px. Obstacle: his dashed parent is drawn as a double bee-cell outline, not as our recorded parent (1/2 of four 7-XXVII), which reaches far outside his outline; the fit cannot start until the drawn parent is identified.",
+  "note": "Drawing (29 Dec, read-pose recheck): UNDECIDED. 5.47 px vs 10-XII 5.46 px. Obstacle: his dashed parent is drawn as a double bee-cell outline, not as our recorded parent (1/2 of four 7-XXVII), which reaches far outside his outline; the fit cannot start until the drawn parent is identified. Cap family (29 Dec, atlas README 'One cap parameter for the bee-cell drawings'): 10144-48 is a half of the double bee-cell DB(c) (any cap ratio 0 < c <= 1/2, all planes through 2-fold axes and the mirrors) at no c tested, and the drawn parent is no view of any DB(c) (cap faces miss the parallelogram condition by 29-32 px; drawn cap ratio 0.41). Still UNDECIDED: the recorded parent 74-74 is not yet compared with the drawing.",
   "drawing": "undecided"
  },
  "10-XXV": {

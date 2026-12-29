@@ -1,0 +1,41 @@
+construction check (frame = exact Voronoi cell and exact 10-XV, 10-XVII cut corners, c = 1/10, 1/4, 3/10, 2/5): True
+== 10-XV
+   P  cap t face (A, L, SLM, M): A + S - P - Q = (+25.0, -2.2) px, |.| 25.1 (every member, every parallel view: 0)
+   P  cap t face (A, M, SMR, R): A + S - P - Q = (-38.5, +6.0) px, |.| 39.0 (every member, every parallel view: 0)
+   P  cap b face (A, L, SLM, M): A + S - P - Q = (+26.8, -13.8) px, |.| 30.1 (every member, every parallel view: 0)
+   P  cap b face (A, M, SMR, R): A + S - P - Q = (-28.8, -9.5) px, |.| 30.3 (every member, every parallel view: 0)
+   K  cap t: cap height : long lateral edge = 0.312  -> c = 0.312   (long edges 194, 185 px)
+   K  cap b: cap height : long lateral edge = 0.275  -> c = 0.275   (long edges 194, 185 px)
+   H  short edge SLM : long edge L = 0.336  -> c = 0.332
+   H  short edge SMR : long edge R = 0.281  -> c = 0.359
+   X  10-XV cut on edge R at t = 0.260 from the top -> c = 0.260; on edge L at 0.687 -> c = 0.313
+== 10-XVII
+   P  cap t face (A, L, SLM, M): A + S - P - Q = (+22.2, +7.0) px, |.| 23.3 (every member, every parallel view: 0)
+   P  cap t face (A, M, SMR, R): A + S - P - Q = (-36.5, +9.5) px, |.| 37.7 (every member, every parallel view: 0)
+   P  cap b face (A, L, SLM, M): A + S - P - Q = (+25.0, -8.8) px, |.| 26.5 (every member, every parallel view: 0)
+   P  cap b face (A, M, SMR, R): A + S - P - Q = (-31.2, +5.0) px, |.| 31.6 (every member, every parallel view: 0)
+   K  cap t: cap height : long lateral edge = 0.327  -> c = 0.327   (long edges 191, 179 px)
+   K  cap b: cap height : long lateral edge = 0.295  -> c = 0.295   (long edges 191, 179 px)
+   H  short edge SLM : long edge L = 0.314  -> c = 0.343
+   H  short edge SMR : long edge R = 0.329  -> c = 0.336
+   X  10-XVII cut on cap edge M -> SMR (t) at p = 0.821 from M -> c = 0.109
+   X  10-XVII cut on cap edge M -> SLM (b) at p = 0.645 from M -> c = 0.275
+== 10-XIV (parent 12-VI-0, c = 1/2 forced)
+   P  cap t face (A, L, SLM, M): A + S - P - Q = (+25.8, +19.2) px, |.| 32.1 (every member, every parallel view: 0)
+   K  cap t: cap height : long lateral edge = 0.421  -> c = 0.421   (long edges 131, 127 px)
+== 10-XXIII (drawn parent)
+   P  cap t face (A, L, SLM, M): A + S - P - Q = (+25.9, +12.5) px, |.| 28.8 (every member, every parallel view: 0)
+   P  cap t face (A, M, SMR, R): A + S - P - Q = (-29.4, +11.2) px, |.| 31.5 (every member, every parallel view: 0)
+   K  cap t: cap height : long lateral edge = 0.409  -> c = 0.409   (long edges 135, 122 px)
+== labelled affine fit, 10-XV: best c = 0.3175, rms 13.49 px; at c = 1/4 rms 16.29 px; 1.5 px corner noise: sd 0.0030; leave-one-corner-out: 0.3075 to 0.3250
+   10-XV residual px at c = 0.3175: A_t 3.8, L_t 12.4, M_t 3.2, R_t 13.9, SLM_t 18.5, SMR_t 22.0, A_b 5.0, L_b 12.7, M_b 2.5, R_b 10.8, SLM_b 15.4, SMR_b 20.0, cutR 15.4, cutL 12.9
+== labelled affine fit, 10-XVII: best c = 0.3400, rms 12.65 px; at c = 1/4 rms 16.80 px; 1.5 px corner noise: sd 0.0039; leave-one-corner-out: 0.3350 to 0.3475
+   10-XVII residual px at c = 0.3400: A_t 6.0, L_t 12.2, M_t 8.0, R_t 19.0, SLM_t 13.7, SMR_t 14.4, A_b 6.1, L_b 17.5, M_b 4.0, R_b 12.8, SLM_b 12.2, SMR_b 17.5, cutMS_t 14.9, cutMS_b 5.8
+== labelled affine fit, shared (10-XV + 10-XVII): best c = 0.3275, rms 13.16 px; at c = 1/4 rms 16.55 px; 1.5 px corner noise: sd 0.0023; leave-one-corner-out: 0.3225 to 0.3325
+   10-XV residual px at c = 0.3275: A_t 3.9, L_t 12.5, M_t 3.1, R_t 14.0, SLM_t 19.0, SMR_t 21.3, A_b 6.2, L_b 12.6, M_b 2.3, R_b 10.9, SLM_b 15.0, SMR_b 19.7, cutR 16.3, cutL 13.6
+   10-XVII residual px at c = 0.3275: A_t 7.1, L_t 12.2, M_t 7.7, R_t 19.1, SLM_t 13.9, SMR_t 14.8, A_b 4.3, L_b 17.5, M_b 4.3, R_b 13.0, SLM_b 11.8, SMR_b 17.2, cutMS_t 15.6, cutMS_b 6.8
+FINAL ok
+   overlay results/capfam/cd-10-XV-c0.3275.png (piece F10 E20 1072-48)
+   overlay results/capfam/cd-10-XV-c0.2500.png (piece F10 E20 1072-48)
+   overlay results/capfam/cd-10-XVII-c0.3275.png (piece F10 E20 1153-48)
+   overlay results/capfam/cd-10-XVII-c0.2500.png (piece F10 E20 1153-48)

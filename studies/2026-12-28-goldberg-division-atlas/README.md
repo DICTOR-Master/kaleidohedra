@@ -996,3 +996,78 @@ Pattern: the bee-cell drawings (10-XII, 10-XVI proved; 10-XV, 10-XVII proved her
 the parent with other proportions than our cells. One parameter (cap height : prism length) might explain them all; not tested (the pieces would have to
 be rebuilt in a stretched parent, a different member). Crops: 10-XXV box extended to y 783 (the B6 box cut off the lower dashed
 apex); 10-XXI: the connector line to the next figure on p. 44 masked.
+
+#### One cap parameter for the bee-cell drawings, 29 Dec (scripts/capfam_theory.py, capfam_drawn.py, capfam_fit.py; results/capfam/)
+Purpose (coordinator, 29 Dec): test ONE shared parameter, c = cap height : long lateral edge (apex above the tops of the long
+lateral edges, over the long lateral edge; both are parallel to the axis, so c is kept by every parallel view of every affine
+image), against Goldberg's Part VI bee-cell drawings 10-XII, 10-XIV, 10-XV, 10-XVI, 10-XVII, 10-XXIII. Ours: c = 1/4. Rule: a new
+freedom only if one parameter explains several drawings and beats the control. Result: **the family exists, but it explains no
+drawing**; no verdict improves, and 10-XIV moves from UNDECIDED to NOT MATCHED by an invariant.
+
+**Step 1, theory (exact; capfam_theory.py, results/capfam/capfam_theory.out, FINAL ok).**
+- *Family.* Let hcp be stretched along its axis (Part IV frame, metric I + mu J, J the all-ones matrix; stretch k = sqrt(1 + 3 mu)).
+  Its Voronoi cell is the intersection of the 12 neighbour half-spaces, a double bee-cell DB(c) with **c = 1 / (4 (1 + 3 mu))**:
+  hexagon footprint fixed, long lateral edges +-1, short +-(1 - 2c), apexes +-(1 + 2c) (s units). For 0 < c < 1/2 it is (12)0-68;
+  at c = 1/2 the short edges shrink to points and it is the reduced cell 66-92, i.e. Goldberg's **12-VI-0**; for c > 1/2 the point
+  straight above cuts a new face (c = 11/20: 606-68). Proof that the 12 planes suffice, for every c in (0, 1/2] (unit in-plane
+  spacing, layer spacing e, c = 1/(6 e^2), footprint radius r = 1/sqrt 3, so e >= r): a corner v lies in the half-space of a
+  point q at height m e iff |v_xy|^2 - dist(v_xy, layer m)^2 <= (m e)^2 - 2 v_z m e; for m = 0 and m = +-1 this is the
+  in-layer hexagon and the cap planes (equality at the hexagon corners); for m = +-2 the left side is 0 at every corner and the
+  right side is 2 e^2 > 0 (hexagon corners, v_z <= e/2) or 2 (e^2 - r^2) >= 0 (apex); for |m| >= 3 the right side is at least
+  3 (2 e^2 - r^2) > r^2 >= the left side. Checked exactly at c = 1/20, 1/8, 1/5, 1/4, 2/7, 3/10, 2/5, 9/20, 1/2 against every
+  hcp point of a box (no other bisector cuts), with c read back off the corners. A Voronoi cell of a point set whose isometry
+  group is transitive fills space, so **every DB(c), 0 < c <= 1/2, and every affine image of it, fills space**; c = 1/4 is ideal
+  hcp (Part IV's P4Bee), c = 1/2 is 12-VI-0 (Part VI's rbee, gen_bee0.py).
+- *Pieces.* DB(c) keeps its 12 symmetries (D3h) for every c, so every half by a plane through a 2-fold axis or by a mirror fills
+  space. All critical planes through each 2-fold axis (through each corner) and one between each two, plus both mirrors, at
+  each c above: for **every 0 < c < 1/2**: 10-XV 1072-48 (plane through the 2-fold axis and a short-edge corner), 10-XVII 1153-48
+  (through the 2-fold axis and a long-edge corner), 10-XVI 1090-3(10) (horizontal mirror; also the generic plane of the pencil),
+  8-VIII 1052-28 (vertical mirror), and 100343-3(12). **Only at c = 1/2**: 10-XII 1036-64 (horizontal mirror) and 10-XIV
+  1054-56 (planes between the critical ones); no c < 1/2 gives either type. So **10-XII and 10-XIV force c = 1/2**: their parent
+  12-VI-0 has no freedom in c. **10-XXIII** (10144-48) is a half of DB(c) at no c tested (its recorded parent is four 7-XXVII,
+  74-74). Hence no single c can carry all six drawings: 10-XV, 10-XVI, 10-XVII need c < 1/2, 10-XII, 10-XIV need c = 1/2.
+
+**Step 2, the drawings (capfam_drawn.py, results/capfam/capfam_drawn.out, FINAL ok).** Corners re-read by hand on 4x gridded
+enlargements (results/capfam/grid-*.png; grid 10 page px), labelled from the drawn edges. Model in an affine frame of DB(c),
+checked exactly against the Voronoi construction and the exact 10-XV / 10-XVII cut corners (one affine map carries all corners,
+c = 1/10, 1/4, 3/10, 2/5). Invariants of DB(c) in every parallel view of every affine image, and what his drawings give:
+- **P (no c): each cap face is a parallelogram, A + S - P - Q = 0** (apex A, sides P, Q, far corner S). Drawn: 10-XV 25, 39, 30,
+  30 px; 10-XVII 23, 38, 27, 32 px (all four cap faces, caps about 55 px tall and 170 px wide); the parent drawn with 10-XIV 32 px;
+  with 10-XXIII 29, 32 px. His far corners (and the short lateral edges under them) sit 20-40 px inside the place every parallel
+  view puts them (on the lines of the long edges, in his views with the apex over the middle long edge). Reading error 1-2 px.
+- **K: cap height : long edge = c.** 10-XV 0.312 (top), 0.275 (bottom); 10-XVII 0.327, 0.295 (the recheck's readings: 0.284,
+  0.274, 0.305, 0.289); parent with 10-XIV 0.421 (12-VI-0 forces 1/2); with 10-XXIII 0.409.
+- **H: short edge : long edge = 1 - 2c.** 10-XV gives c = 0.332, 0.359; 10-XVII 0.343, 0.336.
+- **X: where the cut meets an edge.** 10-XV meets edge R at t = c from the top and edge L at 1 - c: drawn c = 0.260, 0.313.
+  10-XVII meets the cap edges M -> S at p = 1/(1 + 2c) from M (top and bottom alike, by the half-turn): drawn c = 0.109 (top),
+  0.275 (bottom).
+So within one drawing the invariants ask for c from 0.11 to 0.36, and the parallelogram test fails for every c.
+- **Labelled affine fit** (all read corners, a general parallel view of a general affine image per drawing, 8 numbers, plus c):
+  10-XV best c = 0.318 (rms 13.5 px; at c = 1/4: 16.3 px); 10-XVII best c = 0.340 (12.7 px; 16.8 px); **shared c = 0.328**
+  (13.2 px; at 1/4: 16.6 px). Spread of the best c: 1.5 px corner noise sd 0.003 / 0.004 / 0.002; leave one corner out 0.308-0.325 /
+  0.335-0.348 / 0.323-0.333. The spread is small because the fit is decided by the 12-22 px misfits, not by reading error: at the
+  shared c, residuals of 12-22 px remain at 17 of the 28 corners (the far corners, the long-edge ends, the cut corners).
+- **Control** (capfam_fit.py; robust unlabelled affine fit, same treatment; paired within 6 px of 13 hand corners / chamfer px of
+  all edges against the ink): 10-XV own 8/13, 8.28 px at c = 0.328 and 8/13, 9.47 px at 1/4; siblings 10-XVII 9/13, 7.75 and
+  10-XVI 8/13, 7.95 (c = 0.328). 10-XVII own 8/13, 6.47 (0.328) and 7.53 (1/4); siblings 10-XV 7.96, 10-XVI 7.85 (0.328). The
+  shared c does not beat the sibling for 10-XV and beats it by 1.4 px for 10-XVII; CLOSE rows of the sweep score 1.3-2.3 px.
+- **Overlays looked at** (results/capfam/cd-10-XV-c0.3275.png, cd-10-XV-c0.2500.png, cd-10-XVII-c0.3275.png,
+  cd-10-XVII-c0.2500.png): at both c the fitted model's long edges fall between his long and short edges, his short edges and far
+  corners lie inside the model's, the cut lines cross at other heights; not line for line at either c.
+
+**Step 3, verdicts.**
+
+| row | verdict | what decides |
+|---|---|---|
+| 10-XV | NOT MATCHED (unchanged) | P fails by 25-39 px at all four cap faces for every c; invariants K, H, X give c = 0.26-0.36; shared c 0.328 leaves 13.5 px rms, loses to sibling 10-XVII (7.75 vs 8.28 px) |
+| 10-XVII | NOT MATCHED (unchanged) | P fails by 23-38 px for every c; X gives c = 0.11 (top) and 0.275 (bottom), which the half-turn makes equal; shared c leaves 12.7 px rms |
+| 10-XVI | NOT MATCHED (unchanged) | its cut is the horizontal mirror, whose hexagon is the footprint for every c: the 1 : 4 : 1 against 1 : 2 : 1 test (ledger, 27 Dec) does not depend on c |
+| 10-XII | NOT MATCHED (unchanged) | 1036-64 exists only at c = 1/2 (12-VI-0); c is not free, so the family cannot change the 14.7 % rms result |
+| 10-XIV | NOT MATCHED (was UNDECIDED) | parent 12-VI-0 forces c = 1/2: drawn K = 0.421, and P fails by 32 px on the drawn parent; no parallel view of any affine image of our solid draws his parent |
+| 10-XXIII | UNDECIDED (unchanged) | 10144-48 is a half of DB(c) at no c; the drawn parent is no DB(c) either (P fails by 29-32 px); its recorded parent 74-74 still to be compared |
+
+**Conclusion.** The family is real (every 0 < c <= 1/2 fills space, with the pieces as Goldberg states for c < 1/2, and 12-VI-0
+as its end member c = 1/2), but the drawings are not views of any member: their cap faces are not parallelograms, a defect no
+choice of c removes, and the cap heights he drew scatter (0.28-0.33 for 12-VI, 0.42 for 12-VI-0, 0.41 for 10-XXIII's parent).
+The taller caps of the recheck are part of the same freehand distortion, not a different member. No new member set is claimed
+for any drawing; the family is recorded as a concordance note on 8-VIII, 10-XII, 10-XIV, 10-XV, 10-XVI, 10-XVII (not as a name).
