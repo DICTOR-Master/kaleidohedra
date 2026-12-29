@@ -15244,7 +15244,9 @@
     "since": "2026-10-27",
     "why": "side question",
     "unpark_when": "next #57 version or a walk study",
-    "gap": null
+    "gap": null,
+    "last_looked": "2026-12-29",
+    "looked_note": "29 Dec: kept, a side question for the next #57 version"
    },
    {
     "what": "golden fill G' of the bcc gap (10.22%)",
@@ -15252,7 +15254,9 @@
     "since": "2026-11-09",
     "why": "definition open (golden rhombohedra only, or any piece)",
     "unpark_when": "DICTO defines the golden fill",
-    "gap": "loose 4 (#36)"
+    "gap": "loose 4 (#36)",
+    "last_looked": "2026-12-29",
+    "looked_note": "29 Dec: needs DICTO to define the golden fill; question put on the working board"
    },
    {
     "what": "20-yantra layout, then diamond yantras (two Cleo-Icos)",
@@ -15278,7 +15282,8 @@
     "since": "2026-11-12 (DICTO)",
     "why": "until another hopeful piece",
     "unpark_when": "a new hopeful keyed piece",
-    "gap": "aim-one-piece-any-stacking"
+    "gap": "aim-one-piece-any-stacking",
+    "last_looked": "2026-12-29"
    },
    {
     "what": "keying search",
@@ -15286,7 +15291,8 @@
     "since": "2026-11-12 (DICTO)",
     "why": "\"until another hopeful piece comes to us\"",
     "unpark_when": "a new hopeful keyed piece",
-    "gap": "aim-one-piece-any-stacking"
+    "gap": "aim-one-piece-any-stacking",
+    "last_looked": "2026-12-29"
    },
    {
     "what": "Fullerene-Amber Cell as keyed piece",
@@ -15294,7 +15300,8 @@
     "since": "2026-11-21",
     "why": "study says it is not the piece",
     "unpark_when": "a new hopeful keyed piece",
-    "gap": "aim-one-piece-any-stacking"
+    "gap": "aim-one-piece-any-stacking",
+    "last_looked": "2026-12-29"
    },
    {
     "what": "printing the Aequus Vacuus scutoids (0.5 mm gap)",
@@ -15311,7 +15318,8 @@
     "since": "2026-12-04",
     "why": "capacity bound of 12 Nov",
     "unpark_when": "a piece with more states per site",
-    "gap": "aim-one-piece-any-stacking"
+    "gap": "aim-one-piece-any-stacking",
+    "last_looked": "2026-12-29"
    },
    {
     "what": "heptahedra placement on cube outside",
@@ -15556,6 +15564,18 @@
     ],
     "would_be": "already joined: item 2 is their tie",
     "state": "running"
+   },
+   {
+    "n": 8,
+    "ties": [
+     "exact keying of the RD bridge",
+     "keying search",
+     "Fullerene-Amber Cell as keyed piece",
+     "search capped by the 48-state capacity bound",
+     "#127: one heptahedron piece in every diamond stacking"
+    ],
+    "would_be": "one study: the DICTO heptahedron as the hopeful keyed piece the four keying loose ends wait for (keys on its faces forcing or allowing each stacking; 48-state capacity bound vs its states per site)",
+    "state": "proposed to DICTO 29 Dec"
    }
   ]
  }
