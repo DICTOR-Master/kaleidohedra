@@ -40,10 +40,10 @@ EARNED = {
     '12-IV': ('matched', P7R + ' "Stripped corner-path run p7realc2": RDhex 1.07 px vs wrong model 12-VIII 8.06 px; overlay line for line (p7realc1 2.00 vs 9.38)'),
     '12-VII': ('matched', P7R + ' "12-VII (p7_fig6_fit.para ...)": read pose 0.80 px vs wrong model 12-V 5.78 px, overlay read; ledger 29 Dec'),
     '12-V': ('close', P7R + ' "Verdict 12-V: CLOSE": outline 1.66 px vs wrong 7.04 px, inner edges off and no flat-faced solid draws them'),
-    '10-XIV': ('not matched', P6R + ' "Real drawings refitted with the corner solver (p6refit1)": 5.57 px, overlay disagrees; solver recovered 24 of 24 known views; control 10-XIX 3.28 px'),
+    '10-XIV': ('undecided', P6R + ' "Real drawings refitted with the corner solver (p6refit1)": 5.57 px, overlay disagrees; solver recovered 24 of 24 known views; control 10-XIX 3.28 px; lowered 29 Dec (readpose recheck): overlay only, no invariant'),
     '10-XV': ('not matched', P6R + ' p6refit1: 7.04 px, outline and inner edges disagree'),
     '10-XVII': ('not matched', P6R + ' p6refit1: 8.04 px, outline and inner edges disagree'),
-    '10-XX': ('not matched', P6R + ' p6refit1: 4.17 px (VISIBLE), the grey inner edges have no red partner'),
+    '10-XX': ('undecided', P6R + ' p6refit1: 4.17 px (VISIBLE), the grey inner edges have no red partner; lowered 29 Dec (readpose recheck): overlay only, no invariant'),
     '14-VI': ('matched', 'studies/2026-12-29-goldberg-14-VI-VII README; job g14fit1: Fig. 3 read pose 0.76 px vs 13-III 4.05 px, overlay checked (coordinator commit 8b262ca5e)'),
     # new in this sweep (taken from records, not from new fits):
     '10-XII': ('not matched', LED + ' "Part VI: every rebuilt decahedron compared" (10-XII): his drawing has our combinatorial type 1036-64, but the best parallel projection of our member over all 6 labellings leaves 14.7 % rms; our member\'s three corners lie over hexagon corners along (1,1,1), his inner corners lie strictly inside. Same type, other proportions'),
