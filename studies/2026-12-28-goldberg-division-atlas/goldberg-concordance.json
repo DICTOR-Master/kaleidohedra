@@ -2137,7 +2137,8 @@
    "ten-of-diamonds",
    "TO CHECK"
   ],
-  "drawing": null
+  "note": "Drawing (29 Dec, read-pose recheck, dsweep_readpose + dsweep_invariants): NOT MATCHED. Parallel segments keep their length ratio in every parallel view: EF : AD (both along y) is 1/2 in our member, 0.274 drawn; GH : BC (both along x) is 1/2 ours, 0.769 drawn; his top face AGDH is not drawn as a parallelogram (diagonal midpoints 21 px apart). No member with our 4-fold rotoreflection gives both ratios.",
+  "drawing": "not matched"
  },
  "10-XII": {
   "symbol": "10-XII",
@@ -2207,7 +2208,8 @@
    "double bee-cell",
    "fedorov: hexagonal prism"
   ],
-  "drawing": "not matched"
+  "note": "Drawing (29 Dec, read-pose recheck): UNDECIDED. Read pose from 12 hand corners, control the same-parent sibling 10-XII (B6 used 10-XVII, other parent): own 5.09 px, wrong 5.00 px, overlay not on the lines. No invariant found. The earlier 'not matched' (p6refit1) rested on an overlay only. Likely cause, not proved: the drawn parent has other proportions, as proved for 10-XII, 10-XV, 10-XVI, 10-XVII.",
+  "drawing": "undecided"
  },
  "10-XV": {
   "symbol": "10-XV",
@@ -2229,6 +2231,7 @@
    "double bee-cell",
    "fedorov: hexagonal prism"
   ],
+  "note": "Drawing (29 Dec, read-pose recheck, dsweep_invariants): NOT MATCHED. Parent double bee-cell: cap height (apex to the mean of its three neighbours) : long lateral edge is 1/4 in our parent in every parallel view; drawn 0.284 (top cap) and 0.274 (bottom cap). Read-pose fit 6.39 px against 10-XVII 6.06 px, overlay off.",
   "drawing": "not matched"
  },
  "10-XVI": {
@@ -2274,6 +2277,7 @@
    "double bee-cell",
    "fedorov: hexagonal prism"
   ],
+  "note": "Drawing (29 Dec, read-pose recheck, dsweep_invariants): NOT MATCHED. Same parent as 10-XV: cap height : long lateral edge 1/4 ours, drawn 0.305 (top) and 0.289 (bottom). No read pose places the hand corners (best 7 of 13 within 10 px).",
   "drawing": "not matched"
  },
  "10-XVIII": {
@@ -2306,8 +2310,8 @@
    "truncated octahedron",
    "fedorov: truncated octahedron"
   ],
-  "note": " Lean (29 Dec 2026): area3_10XVIII: orbit cone; 1/4 volume and face row in Lean.",
-  "drawing": null
+  "note": " Lean (29 Dec 2026): area3_10XVIII: orbit cone; 1/4 volume and face row in Lean. Drawing (29 Dec, read-pose recheck, dsweep_invariants): NOT MATCHED. A long edge of each rectangle (a whole edge of the truncated octahedron) is parallel to the segment joining the two hexagon centres beside it, ratio 1/2 in every parallel view of any affine image of the truncated octahedron; drawn 0.38 (top), 0.31-0.36 (left), 0.28-0.34 (right, also 13 deg out of parallel). Fit 3.35 px vs 10-XXVI 4.33 px, overlay not line for line.",
+  "drawing": "not matched"
  },
  "10-XIX": {
   "symbol": "10-XIX",
@@ -2339,8 +2343,8 @@
    "truncated octahedron",
    "fedorov: truncated octahedron"
   ],
-  "note": " Lean (29 Dec 2026): area3_10XIX: 1/3 volume and face row in Lean.",
-  "drawing": null
+  "note": " Lean (29 Dec 2026): area3_10XIX: 1/3 volume and face row in Lean. Drawing (29 Dec, read-pose recheck): UNDECIDED. 3.58 px vs 10-XVIII 3.68 px; the read pose places 11 of 18 hand corners but the dashed truncated-octahedron outline is not on its lines. Obstacle: the parent's outline corners (dashed) must be read and the pose taken on the parent alone.",
+  "drawing": "undecided"
  },
  "10-XX": {
   "symbol": "10-XX",
@@ -2363,7 +2367,8 @@
    "trapezoid prism",
    "fedorov: parallelepiped"
   ],
-  "drawing": "not matched"
+  "note": "Drawing (29 Dec, read-pose recheck): UNDECIDED. 2.44 px vs 10-XXVI 4.45 px and 10-XXI 5.48 px (no member shares its parent); outline, the horizontal line and the upper inner line on his lines, but his lower inner line (junction to the bottom edge) is not drawn by our member and the model adds a second horizontal line. No invariant found; the earlier 'not matched' (p6refit1) rested on an overlay only.",
+  "drawing": "undecided"
  },
  "10-XXI": {
   "symbol": "10-XXI",
@@ -2385,7 +2390,8 @@
    "rectangular cell 12-ii",
    "fedorov: parallelepiped"
   ],
-  "drawing": null
+  "note": "Drawing (29 Dec, read-pose recheck): UNDECIDED. 2.95 px vs 10-XX 5.82 px (no member shares its parent); the parent outline is on his lines, his long diagonal cut line is not: our cut corners land 17-37 px from his in every read pose. No invariant found. Crop: connector line to the next figure masked.",
+  "drawing": "undecided"
  },
  "10-XXII": {
   "symbol": "10-XXII",
@@ -2417,7 +2423,7 @@
    "truncated octahedron",
    "fedorov: truncated octahedron"
   ],
-  "note": " Lean (29 Dec 2026): area3_10XXII: central half of the truncated octahedron; volume and face row in Lean. Drawing (29 Dec, batch B6): CLOSE: 1.37 px vs 4.94; outline and every visible inner line on his; dashed back edges not tested.",
+  "note": " Lean (29 Dec 2026): area3_10XXII: central half of the truncated octahedron; volume and face row in Lean. Drawing (29 Dec, batch B6): CLOSE: 1.37 px vs 4.94; outline and every visible inner line on his; dashed back edges not tested. Read-pose recheck (29 Dec): still CLOSE, 1.33 px vs 10-XXVI 4.98 px. Outline, top rhombus, vertical edge and cut line line for line; dashed back edges now tested (B6 said they were not; they were drawn): all on his lines but one, the dashed edge from the hidden corner below the vertical to the lower left outline, drawn 5-9 px beside ours, its foot 12 px along the outline.",
   "drawing": "close"
  },
  "10-XXIII": {
@@ -2439,7 +2445,8 @@
    "7-xxvii",
    "fedorov: parallelepiped"
   ],
-  "drawing": null
+  "note": "Drawing (29 Dec, read-pose recheck): UNDECIDED. 5.47 px vs 10-XII 5.46 px. Obstacle: his dashed parent is drawn as a double bee-cell outline, not as our recorded parent (1/2 of four 7-XXVII), which reaches far outside his outline; the fit cannot start until the drawn parent is identified.",
+  "drawing": "undecided"
  },
  "10-XXV": {
   "symbol": "10-XXV",
@@ -2457,7 +2464,8 @@
    "ten-of-diamonds",
    "TO CHECK"
   ],
-  "drawing": null
+  "note": "Drawing (29 Dec, read-pose recheck): CLOSE. Outline, the cut octagon's visible edges and both near vertical edges on his lines; misfit: the hidden corners (+-3/4, 0, 1/2) drawn 10-12 px inside ours, the near rhombus corner (0, 1/2, 0) 10 px off. Score 2.28 px vs 2.27 px for 10-XXV's parent 10-II (which also draws his dashed apex stubs): no margin. Crop box extended to y 783 (B6 box cut off the lower apex).",
+  "drawing": "close"
  },
  "10-XXVI": {
   "symbol": "10-XXVI",
@@ -2489,7 +2497,7 @@
    "truncated octahedron",
    "fedorov: truncated octahedron"
   ],
-  "note": " Lean (29 Dec 2026): area3_10XXVI: central half of the truncated octahedron; volume and face row in Lean. Drawing (29 Dec, batch B6): CLOSE: 1.63 px vs 5.57; outline and square face on his; two lower side corners off by a few px.",
+  "note": " Lean (29 Dec 2026): area3_10XXVI: central half of the truncated octahedron; volume and face row in Lean. Drawing (29 Dec, batch B6): CLOSE: 1.63 px vs 5.57; outline and square face on his; two lower side corners off by a few px. Read-pose recheck (29 Dec): still CLOSE, 1.60 px vs 10-XXII 5.63 px. Outline, square and top and bottom edges on his lines; misfit: the two lower side corners and the right corner 9-16 px off, and his dashed lower-left edge is not drawn by our member.",
   "drawing": "close"
  },
  "6-I": {

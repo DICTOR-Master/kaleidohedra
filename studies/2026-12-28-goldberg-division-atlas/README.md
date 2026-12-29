@@ -960,3 +960,35 @@ No new MATCHED.
 - Fit failed (wrong pose, own worse than or near the wrong model; no verdict): 10-XIV, 10-XV, 10-XVII, 10-XXIII, 10-XXV,
   10-XVIII, 10-XIX, 10-XX, 10-XXI, 10-II. These need the pose read from the page, as for 12-VII.
 - 10-XIII: outline on his lines, our cut edges absent from his drawing: unchanged (null). 10-XII, 10-XVI stay not matched.
+
+#### B6 recheck with the pose read from the page, 29 Dec (scripts/dsweep_readpose.py, dsweep_readpose_rows.json, dsweep_invariants.py; overlays results/dsweep_rp/)
+Purpose (coordinator, 29 Dec): the ten B6 rows fitted at a wrong pose, and the two CLOSE rows, refitted from the pose read off
+Goldberg's drawing, as for 12-VII. Method: corners read by hand from 3x gridded enlargements (page px); each model's pose solved
+from those corners alone (closed-form three-corner views over every assignment, refined by nearest-corner robust least squares;
+recovery test on synthetic views 12 of 12, max 0.9-2.8 px with 1 px noise), then the sweep's own chamfer score from that pose,
+rigid model, no shape freedom. Control: a sibling with the same parent (10-XIV now against 10-XII, 10-XVII against 10-XV and
+10-XVI; B6 had used siblings of another parent), given both the read poses and the automatic starts (the better reported).
+Where a fit fails, a parallel-projection invariant (ratio of parallel segments; any oblique view and any affine image of the
+solid keep it) decides NOT MATCHED. Goldberg's drawings are true to a few px (even 10-XXVI, surely our solid, leaves corners 9-16
+px off), so hand-corner counts are not used as evidence. Every overlay listed was looked at. Scores: own px vs wrong px.
+
+| row | verdict | own vs wrong (px) | what decides |
+|---|---|---|---|
+| 10-II | NOT MATCHED | 4.17 vs 5.90 (10-XXV) | EF : AD = 1/2 ours, 0.274 drawn; GH : BC = 1/2 ours, 0.769 drawn; his top face not a parallelogram (21 px). No member with our 4-fold rotoreflection gives both |
+| 10-XV | NOT MATCHED | 6.39 vs 6.06 (10-XVII) | parent double bee-cell: cap height : long lateral edge = 1/4 ours; drawn 0.284 and 0.274 (top, bottom cap) |
+| 10-XVII | NOT MATCHED | no read pose (best 7 of 13 corners within 10 px) | same parent: 1/4 ours, drawn 0.305 and 0.289 |
+| 10-XVIII | NOT MATCHED | 3.35 vs 4.33 (10-XXVI) | rectangle long edge : parallel segment of the two hexagon centres beside it = 1/2 for any affine image of the truncated octahedron; drawn 0.38, 0.31-0.36, 0.28-0.34 |
+| 10-XXII | CLOSE | 1.33 vs 4.98 (10-XXVI) | all solid lines line for line; dashed back edges tested (B6's "not tested" was wrong: flag p draws all edges): one dashed edge 5-9 px beside ours, its foot 12 px along the outline |
+| 10-XXVI | CLOSE | 1.60 vs 5.63 (10-XXII) | two lower side corners and the right corner 9-16 px off; his dashed lower-left edge not in our member |
+| 10-XXV | CLOSE | 2.28 vs 2.27 (10-II) | outline, cut octagon and near verticals on his lines; hidden corners (+-3/4, 0, 1/2) 10-12 px inside ours, corner (0, 1/2, 0) 10 px off; no score margin (10-II also draws his dashed apex stubs) |
+| 10-XX | UNDECIDED | 2.44 vs 4.45 (10-XXVI), 5.48 (10-XXI) | his lower inner line not drawn by our member, an extra horizontal line drawn; no invariant found (no member shares its parent) |
+| 10-XXI | UNDECIDED | 2.95 vs 5.82 (10-XX) | parent outline on his lines, his long diagonal cut is not: our cut corners 17-37 px from his in every read pose; no invariant found |
+| 10-XIV | UNDECIDED | 5.09 vs 5.00 (10-XII) | no read pose fits; likely the drawn parent's proportions (proved for 10-XII, 10-XV, 10-XVI, 10-XVII), not proved here |
+| 10-XIX | UNDECIDED | 3.58 vs 3.68 (10-XVIII) | the dashed truncated-octahedron outline is not on its lines; obstacle: read the parent's dashed corners and take the pose on the parent alone |
+| 10-XXIII | UNDECIDED | 5.47 vs 5.46 (10-XII) | his dashed parent is a double bee-cell outline, not our recorded parent (1/2 of four 7-XXVII); the drawn parent must be identified first |
+
+No MATCHED. 10-XIV and 10-XX were "not matched" from p6refit1 (overlay only); now UNDECIDED, since no invariant was found.
+Pattern: the bee-cell drawings (10-XII, 10-XVI proved; 10-XV, 10-XVII proved here, with taller caps; likely 10-XIV, 10-XXIII) draw
+the parent with other proportions than our cells. One parameter (cap height : prism length) might explain them all; not tested (the pieces would have to
+be rebuilt in a stretched parent, a different member). Crops: 10-XXV box extended to y 783 (the B6 box cut off the lower dashed
+apex); 10-XXI: the connector line to the next figure on p. 44 masked.
