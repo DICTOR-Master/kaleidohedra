@@ -754,3 +754,25 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Breaches of the working rules: (1) one local `jq` read of goldberg-concordance.json ran on this machine (a JSON read, no Python,
   but a local check that belonged on the host; the host's json.load check followed). (2) A host guard `pgrep -f genall` matched its
   own ssh command and reported RUNNING; nothing ran on that pass; the guard was rerun with the anchored pattern `^bash genall.sh`.
+
+## 30 Dec 2026: 8-XXVII, 10-XXIII drawings; 8-XXXIX row (atlas scripts/dsweep_famfit.py, Part IV x27_drawinv.py, Part VI x23_drawinv.py)
+- 8-XXVII: the concordance held two non-congruent readings of row 341-1(10) and no drawing verdict (the sweep listed the model as
+  "not located"). Fitted both to Goldberg's p. 333 figure: neither matches. Reading (a) (Lean goldberg8XXVII, 1/6 TO) cannot show his
+  figure in any parallel view (at most four parallel piece edges on distinct lines; he draws five). Reading (b) (V27, the world's) has
+  his parent and his edge graph corner for corner, but not his proportions (verticals s, s, m, 1/2, 1 - m for every f; drawn medium +
+  long = 0.72). Resolution: his figure is reading (b), drawn with other proportions; concordance drawing "not matched"; the world's
+  choice stands.
+- 10-XXIII: the 29 Dec record said the recorded parent 74-74 was not yet compared with the drawing. Compared now over f and every
+  plane sector: best 3.68 px against controls 3.73 (9-XXII's half) and 3.88 px (8-XXXIX's half), and an exact invariant for every
+  member (edges parallel to the apex line = 1/2 of the apex span; drawn 0.54-0.59). Resolution: NOT MATCHED; his cluster is drawn with
+  lower caps. The Part VI README's "the hexagonal outline is what 74-74 shows seen near its axis" holds for the topology only.
+- 8-XXXIX had no concordance row (noted 29 Dec). Added: the half of 74-74 by a diagonal plane, 143-36, fills space by the half-turn
+  argument; Lean none; no figure found.
+- My own mistakes, corrected before any verdict: (1) the first 8-XXVII fits read the pose on the eleven piece corners alone and landed
+  at wrong poses (scores 3.25 / 7.58 px at a view that put the piece off his lines); redone with the pose read on the triangular prism
+  first and the piece placed by the prism's twelve symmetries. (2) A first 10-XXIII run without dsweep_fit's automatic starts gave
+  5.5 px at wrong poses; the automatic starts were added for every model alike. (3) The first count of 74-74's edges parallel to z
+  assumed three; there are two (the segment between (1, 1, 0) and (1, 1, -2) lies in a face, not an edge); the invariant uses it as a
+  segment between corners, which the ratio rule allows.
+- Breach of the working rules: one tool call ran two host fits in a loop (2 x 160 s) past the tool time limit and was moved to the
+  background by the harness; it finished under its own host timeouts, nothing else was launched, and every later call ran one fit.

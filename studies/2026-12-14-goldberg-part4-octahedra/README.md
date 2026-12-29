@@ -955,3 +955,32 @@ prism symmetries, 117 family Z), OTHER 0; 260 with one formula but never congrue
 D (kind YY): 91 equal-volume, 4 with one formula but never congruent, 0 congruent. No division anywhere contains a 3113-(12)
 piece. So within cut planes through the marked points every quartering is one already known; the general obstacle (congruences
 that turn outer surface into cut faces, planes off the marked points) stays as stated above.
+
+## 8-XXVII drawing: which reading did Goldberg draw? (30 Dec)
+Purpose (coordinator, 30 Dec): two readings share the row 341-1(10) and are not congruent: (a) Lean goldberg8XXVII, 1/6 of the
+regular truncated octahedron (gen_lean_to.py, volume 16/3); (b) the hexagonal sixth V27 (Part V gen_p5_tri.py: Part III's 7-XXIX
+in the triangular prism cut by the regular hexagonal prism of the trisection points; family: pinwheel f and prism height), which
+the Goldberg world draws. Both fitted to his figure (1981, p. 333; PDF page 11 at 400 dpi, ink at 200 dpi), drawing first, against
+a control (7-XXIX itself, same parent, same grid), no freedom beyond each reading's own parameters.
+**Method.** atlas scripts/dsweep_famfit.py (dsweep_readpose.py's pose machinery unchanged): 21 corners read by hand off 2x and 3x
+gridded enlargements (11 piece corners, 10 of the dashed parent); the pose of (b) and of the control read on the five
+triangular-prism corners alone (max 6.6 px at height 1.44 x circumradius), the piece then placed by each of the prism's twelve
+symmetries; (a), which cannot draw the prism, posed on the piece corners (8 anchors). Scores: FULL = chamfer with each reading's own
+drawn parent; WIN = piece edges against the ink inside the piece's hand corners (same window for all). Invariants:
+Part IV scripts/x27_drawinv.py, results/x27_drawinv_2026-12-30.txt (exact, FINAL ok). Overlays (all looked at):
+atlas results/famfit/x27-*.png.
+
+| reading | best FULL | best WIN | piece corners at the read pose | invariant |
+|---|---|---|---|---|
+| (a) 1/6 TO, rigid | 7.93 px | 4.52 px | max 46 px | no parallel view draws five parallel piece edges on five lines (at most four, over every plane of edge directions); he draws five |
+| (b) V27, f = 1/10 ... 3/10, height 1.2-1.8 x circumradius (screened 1.0-4.8) | 4.14 px (f = 1/4) | 3.19 px | rms 19 px (max 35-65) | verticals s, s, m, 1/2, 1 - m of the prism height, longest > 0.67 for every f; drawn 0.12, 0.16, 0.17, 0.50, 0.55 |
+| control 7-XXIX | 4.74 px | 2.90 px | rms 41-45 px | |
+
+**Verdicts.** (a) NOT MATCHED: by the invariant no view of the TO sixth can show the figure. (b) NOT MATCHED: the parent is its
+own (triangular prism, hexagonal prism inside), and his 17 edges are V27's edge graph corner for corner (the axis edge D-I, the two
+short verticals at the tops K, G next to it, the medium vertical E-F, the long vertical B-L through the hidden bottom corner L), but
+the drawn proportions are not any member's: medium + long must equal the prism height for every f, drawn 0.72; the drawn long
+vertical 0.55 against at least 0.67. WIN does not separate the readings (the control scores best there); FULL beats the control by
+0.6 px only, with the piece off his lines. **Which is his:** reading (b), by parent and edge graph; reading (a) cannot be drawn so.
+The world draws (b): nothing to change there. Not shown: a member outside the family (other hexagon, other parent) that fits
+his proportions; not sought (no new freedom).

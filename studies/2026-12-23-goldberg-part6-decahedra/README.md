@@ -171,3 +171,27 @@ x - 2z = 3; certificate from gen_p5_join.py's copies, exact, passes; controls 9-
 second half all fail), src/app/goldberg-data-parts.js regenerated (commit 946c83d5d, not pushed).
 **Drawing:** still UNDECIDED (no overlay made in this step). The hexagonal outline is what 74-74 shows seen near its axis
 direction y (its projection on the xz-plane is the hexagon (-1, +-1), (0, +-2), (1, +-1) about the axis); not a verdict.
+
+## 30 Dec 2026: 10-XXIII drawing (74-74 compared) and 8-XXXIX
+**10-XXIII drawing: NOT MATCHED.** atlas scripts/dsweep_famfit.py (dsweep_readpose.py's machinery; box and 15 hand corners as
+dsweep_readpose_rows.json row 10-XXIII; pose read on the parent's corners per f, then Powell, plus dsweep_fit's automatic starts for
+every model alike). Members: f = 1/8, 1/6, 1/4, 1/3, 3/8, 9/20 and planes (a, 0, b) with |a/b| = 1/8 ... 7/8, both signs (row 10144-48
+checked for each); controls on the same f grid: 9-XXII's half (|b/a| = 1/8 ... 7/8, 153-46) and 8-XXXIX's half (diagonal planes,
+143-36); parent drawn in all. Best: own 3.68 px (f = 1/4, plane (-1/4, 0, 1)); 9-XXII 3.73 px (f = 9/20); 8-XXXIX 3.88 px
+(f = 9/20). No margin. Overlays looked at (atlas results/famfit/x23-*.png): the hexagonal outline lies near his, his straight cut
+and upper corners do not lie on ours (hand corners up to 32 px off). Invariant (scripts/x23_drawinv.py, results/x23_drawinv.out,
+exact, FINAL ok): for every f the apexes of 74-74 are (1, 1 - 2f, 1), (1, 1 - 2f, -3) on one line parallel to z, and its two edges
+parallel to z and the segment between the corners (1, 1, 0), (1, 1, -2) (his two Y junctions) are 1/2 of the apex span; any plane
+through the axis keeps the parent, and ratios of parallel segments are kept by every parallel view and every affine map. Drawn:
+0.593, 0.537, 0.571 (8.5, 16.5, 21.6 px longer than ours): his cluster has lower caps (cap : lateral edge 0.42 drawn, 1/2 ours), as
+in the bee-cell drawings 10-XII to 10-XVII. His figure is a near-axis view of 74-74 (apexes on one vertical, Y junctions at those two
+corners), drawn with other proportions.
+
+**8-XXXIX** (143-36; p. 41: "Another family of cutting planes produces eight-faced space-fillers, 143-36, not previously
+reported, now designated as 8-XXXIX, F 235, to supplement (Goldberg; to appear (b))"). The half of 74-74 by a diagonal plane through
+its axis, normal (1, 0, +-1): x23_halves.py lists it (critical planes) and checks that the half-turn (2 - x, y, -2 - z) exchanges
+the halves; dsweep_famfit.py rebuilt it at f = 1/8 ... 9/20, F8 E15 143-36 each time. Fills space by the half-turn argument of
+9-XXII and 10-XXIII (74-74 fills space: p5union0_fillsSpace at f = 1/4, the reflection argument above for every f;
+fillsSpace_half). Lean: none (as goldberg9XXII_fillsSpace; not written). Drawing: no figure found (pp. 39-44 read: the figures are
+the decahedra; the paper "to appear (b)" is not in the library). Concordance row added (atlas goldberg-concordance.json, after
+8-XXX; siblings of 9-XXII and 10-XXIII now list it).
