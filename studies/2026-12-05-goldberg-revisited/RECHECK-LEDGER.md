@@ -541,6 +541,13 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   Guard: each call now holds one or two rows under timeout 165. STATUS: verdicts entered; open: the drawn bee-cell parents'
   proportions (one parameter for 10-XII, XIV, XV, XVI, XVII, XXIII, untested), 10-XIX parent corners, 10-XXIII drawn parent.
 
+- 29 Dec 2026, Part II v4 final review (final8-p2v4): my brief called it "version 4"; the registry holds version 1 only
+  (PALOMAR-2026-12-12-000015, 823768b, 26 theorems), so this submission is Palomar's version 2 with 81 new theorems for its
+  reviewer. BLOCKING: the documents' claims on 6-XX-1 / 6-XX-2 (corner and edge counts, four copies per square prism, volume
+  equality, the 1/4 caption) rest on library lemmas or comments, not compared theorems. Resolution: documents corrected to claim
+  only compared statements (fix agent), 11 SMALL applied, then re-review. Guard: briefs for a version name the registry's last
+  registered version and commit, not the repository's own numbering.
+
 - 29 Dec, Part VI drawing sweep, one cap parameter for the bee-cell drawings (division atlas README, "One cap parameter for the
   bee-cell drawings"; scripts capfam_theory.py, capfam_drawn.py, capfam_fit.py; results/capfam/). OUTCOME: the double bee-cell
   fills space for every cap ratio 0 < c <= 1/2 (Voronoi cells of hcp stretched along its axis; c = 1/2 is 12-VI-0), with 10-XV,

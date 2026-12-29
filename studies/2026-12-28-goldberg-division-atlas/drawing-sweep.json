@@ -1767,7 +1767,8 @@
    "verdict": "not matched",
    "verdict_source": "studies/2026-12-23-goldberg-part6-decahedra/README.md \"Real drawings refitted with the corner solver (p6refit1)\": 5.57 px, overlay disagrees; solver recovered 24 of 24 known views; control 10-XIX 3.28 px",
    "needs_fit": false,
-   "batch": null
+   "batch": null,
+   "note": "29 Dec capfam: c = 1/2 forced; drawn cap ratio 0.421; parallelogram test 32 px off."
   },
   "10-XV": {
    "symbol": "10-XV",
