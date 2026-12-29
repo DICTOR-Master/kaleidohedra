@@ -1,7 +1,7 @@
 """Part V (23 Dec 2026): compose the Palomar-style entry files of goldberg-revisited-part5-lean: Challenge.lean (statements with
 sorry), GoldbergRevisited/Statement5.lean (the Enneahedra definitions, copied word for word from Challenge.lean), Solution.lean
-(proofs from the library) and comparator.json. The definitions block of Challenge.lean is the Part I-IV block of the Part IV entry
-(verbatim: Statement.lean and Statement4.lean), then namespace Enneahedra. Corner lists and cones are copied verbatim from the library
+(proofs from the library) and comparator.json. The definitions block of Challenge.lean is the Part I-IV block of the Part IV repository at commit b2d10a0
+(verbatim but for three docstrings: Statement.lean and Statement4.lean), then namespace Enneahedra. Corner lists and cones are copied verbatim from the library
 modules that define them (P5VIII, P5IX, P5Cell13z, P5Trap12z, P5XIX, P5Join, P5Stretch, P5Tri17, P5Tri18, P5Tri30, P5K23b, P5K24b, P5K25g, P5K26b, P5K27j, P5KAf, P5C13b, P5C130b); the table rows from the study's table_check.py.
 Usage (in the entry directory): python3 make_entry5.py <path of table_check.py>. With Claude (Anthropic)."""
 import re, os, sys, json
@@ -58,7 +58,7 @@ member each, matched to E. Koch's regions (Dissertation, Marburg 1972) by Goldbe
 Dirichlet region", it is this hull; that the hull is the region, the match with Koch's numbers, the numbers of faces and edges,
 and that the rebuilt 13-I and 13-I-0 are Goldberg's, are not Lean statements. 9-XIII to 9-XVI are the halves of Goldberg's 13-I and 13-I-0 (1979), rebuilt from
 interlocking layers, one member each, given in the coordinates `(x, y, z/h)` where the corners are rational; `further_fillsSpace` is for three nine-faced solids that are not in Goldberg's table. The definitions block begins with the Parts I-II block and the namespace
-`Octahedra` of the Part IV entry, word for word except three corrected docstrings (`hexT`, `pent7II`, `goldberg8V`), because the statements use `Space`, `FillsSpace` and the parents from them.
+`Octahedra` taken from the Part IV entry (the terms word for word; some docstrings are worded differently; `axisMap` is from an earlier commit of that entry), because the statements use `Space`, `FillsSpace` and the parents from them.
 -/
 
 '''
