@@ -658,3 +658,8 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - 29 Dec 2026 21:16: p1v4comp1 (Part I comparator rerun, d79834c) killed again by global OOM: its NanoDa kernel reached 30.6 GB
   resident while the Part IV gate's own NanoDa ran. Part I's comparator needs the host to itself. Resolution: run it alone
   after gp4gate00009 ends, no other Lean job beside it.
+
+- 29 Dec 2026: goldberg-concordance "12-VI-0" said "reduced double bee-cell (trapezo-rhombic dodecahedron)": wrong shape named.
+  Exact check (scripts/trd_vs_12vi.py, 2790ea5e6): the TRD is 12-VI itself, member d = L/2 (L = hexagon side/sqrt2); Goldberg's
+  12-VI-0 is the REDUCED trapezo-rhombic dodecahedron (d = L end, 21 edges). Fixed in concordance.py, goldberg-concordance.json,
+  goldberg-builds.json; the world module picks it up at its next regenerate.

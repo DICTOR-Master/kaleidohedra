@@ -4133,7 +4133,7 @@
  "12-VI": {
   "symbol": "12-VI",
   "part": "VII",
-  "construction": "double bee-cell (bee-cell hexagonal prism capped both ends)",
+  "construction": "double bee-cell (bee-cell hexagonal prism capped both ends; the trapezo-rhombic dodecahedron is its member d = L/2)",
   "fraction": "built from",
   "parent": "double bee-cell",
   "printed": [
@@ -4151,7 +4151,7 @@
  "12-VI-0": {
   "symbol": "12-VI-0",
   "part": "VII",
-  "construction": "reduced double bee-cell (trapezo-rhombic dodecahedron)",
+  "construction": "reduced double bee-cell (Goldberg: reduced trapezo-rhombic dodecahedron)",
   "fraction": "built from",
   "parent": "12-vi-0",
   "printed": [
