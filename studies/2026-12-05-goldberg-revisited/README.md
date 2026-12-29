@@ -869,19 +869,63 @@ certificates in `DehnHexaCerts.lean`, `DehnHexaCerts2.lean`, generators `gen_pie
   library certificate `octCert`); 6-V-1, 6-VIII, 6-XIV (their parents are those of 6-IV-1, 6-VII, 6-XIII, whose
   Dehn invariant is zero by additivity: `FracCert.dehn_up`, then `FracCert.dehn_down`).
 
-Not done: the "second rational point" of Proposition 6 for the eight chiral representatives. Obstacle: no tiling
-certificate exists at those points; one must be generated per piece before the same proof applies. The
-every-member versions of 6-II-1, 6-V-1, 6-V-0, 6-VIII, 6-XI, 6-XIV are beyond the paper's statement and not done.
+**Part II, Proposition 6 at the second rational point: proved for the eight chiral representatives**
+(`DehnSecond.lean`; certificates `DehnSecondCerts.lean`, generator `gen_second_point.py`, data `second_point.json`).
+At the paper's second parameter point of each entry (6-I (3,4,4,-1,2,2,-1,4); 6-III-1 (4,3,3,1,1); 6-III-0
+(4,3,3,1); 6-IV-1 (1/3,1/5,3/2); 6-IV-0 (1/3,1/5); 6-X (3,1,1/4); 6-XVIII (2,1,3,2,1); 6-XIX (2,1,3,1,1)) a tiling
+certificate was generated with the study's own builder (`hexahedra.py`, second representative; its verifier and
+its exact Dehn computation agree), and Lean proves `goldberg6…_second_direct : FillsSpaceDirect (…)` (direct
+copies only) and `goldberg6…_second_dehnSet : dehnSet (…) = 0`, sixteen theorems, by the same route as the first
+point. Controls (`DehnSecondControls.lean`): the corners of one second-point piece against another's certificate, a
+changed period vector, a changed corner, the mirror-image motions (not proper), a foreign half-space certificate:
+all rejected by the kernel. The every-member versions of 6-II-1, 6-V-1, 6-V-0, 6-VIII, 6-XI, 6-XIV are beyond the
+paper's statement and not done.
 
 Not done, Part II Proposition 4 (the sixteen-faced solid at ρ = 1/3 has non-zero Dehn invariant). Obstacle: the
 library computes dihedral terms only for tetrahedra (`IsTetraData.dehnSet_eq`); the solid needs a certified
 dissection into tetrahedra and the independence over ℚ of arccos(-5/17) and 2 arccos(-11√17/51) + arccos(1/3) modulo
 π, which is not in the library (only the single-angle case used for the regular tetrahedron).
 
-**Part I chirality of the multi-parameter families** (5-VIII-1, 5-XI, 5-XII, 5-XIII-1, 5-XIV-1; achiral sets of 5-I,
-5-XIII-0, 5-XIV-0): not done. Obstacle unchanged: the existing test (`posI`, `chk5`/`chk6`) certifies signs of
-one-variable polynomials on an interval; these families need, for each corner permutation, a sign certificate in two
-or three parameters (some with √3), which the library does not have.
+**Part I chirality of the families with two or three parameters: proved** (`ChiralMulti.lean` the method,
+`ChiralMultiCerts.lean` the certificates from `gen_chiral_multi.py`, `ChiralPentaMulti.lean` the theorems, namespace
+`GoldbergRevisited.Multi`).
+
+- Method. A sign certificate for polynomials in up to three parameters on a box whose sides are `lo < t < hi`,
+  `lo < t` or `t = c`: substitute `t = (lo + hi s)/(1 + s)` (or `t = lo + s`) in each variable; if all coefficients of
+  the result are nonnegative and one is positive, the polynomial is positive on the box (`posB_sound`, `nzB_sound`;
+  the Bernstein/Pólya coefficient test, exact rationals, run by `decide +kernel`). The search over corner maps
+  (`chk6M`, `chk5M`) closes a branch when some squared-distance difference has no zero on the box; at a full
+  distance-keeping map it may use a combination Σ q·(d(πi,πj) − d(i,j)) with polynomial multipliers q
+  (Positivstellensatz type; multipliers found by a linear programme, then checked exactly in Lean), and otherwise
+  the orientation determinant must be positive. Boxes are covered by a tree of cuts (`Tr`, `chkT`, `chkT5`); the
+  final theorems are `chiral6M`, `chiral5M`. √3 never enters the polynomials: the hexagonal frame is carried by its
+  rational Gram form (`gH`; `gL` for heights in units of √2/4).
+- `goldberg5VIII1_chiral`: every member (0 < h, 0 < c, 3hc < W).
+- `goldberg5XI_chiral`: every member (0 < a, 0 < l < 1); three boxes, cuts at l = 1/4 and 1/2.
+- `goldberg5XII_chiral`: every member with 0 < a, 0 < h (a = 0 is a right prism).
+- `goldberg5XIII1_chiral`: every member with 0 ≤ a, 0 < k < h except the right prism a = 0, h = 2k (three charts).
+- `goldberg5XIV1_chiral`: every member with 0 ≤ p, 0 ≤ q, 0 < p + q, 0 < f (p = q = 0 is a right prism).
+- `goldberg5XIII0_chiral`: every member (0 ≤ a, 0 < h) other than a = √2/4, h = 3√2/4. With the achiral member of
+  the Part I entry (`g5XIII0_achiral_member`) this is the complete achiral set of 5-XIII-0.
+- `goldberg5XIV0_chiral`: every member (0 ≤ p, 0 ≤ q, 0 < p + q) other than p = q = √2/4; complete achiral set of
+  5-XIV-0 likewise (`g5XIV0_diag`: on p = q the piece is 5-XIII-0 with h = 3a).
+- Not done: the achiral set of 5-I. Obstacle: 5-I has five parameters up to similarity and the certificate here
+  handles three; and its achiral set is a subfamily (it contains the right members, `g5I_right_achiral` of the Part I
+  entry), not a point, and has not been determined, even outside Lean. Each achiral subfamily must first be found
+  and given its own chart (as h = 3a was for 5-XIII-0) before boxes around it can be certified.
+- Controls (`ChiralMultiControls.lean`, kernel-decided `= false`): the sign test on a box with a zero; the search on
+  boxes containing an achiral member (right prisms of 5-XII and 5-XIII-1, the achiral 5-XIII-0); the searches of
+  5-XIV-1 and 5-XIII-1 without their combinations; a cover with a gap; the zero functional and foreign witnesses
+  for extremality.
+
+**This pass (second point and chirality)**: branch `final-lean-gaps-2912`, commit d9a5d20 (on e9088b5, scratch clone,
+not pushed). No `sorry`, no `native_decide`; `#print axioms` on 47 further declarations gives `propext,
+Classical.choice, Quot.sound` only (`second-chiral-axioms.log`); eleven statements that must fail do fail
+(`SecondChiralNegControl.lean`, `second-chiral-negcontrol.log`: changed parameters, wrong certificates, the excluded
+achiral members and right prisms, the tests above claimed true). Each module was built singly (longest: the
+chirality certificates, 130 s); no full build, and nothing is wired into the root module, `Challenge`/`Solution`, or
+the Part I entry (branch `v3-table`, which has its own `ChiralPenta` module): that needs the full build and gate
+from the job queue.
 
 **Counts n and p, table corrections (Part I); fractions, edge counts, corrections (Part II)**: already proved at the
 papers' scope (the printed representatives) before this pass: Part I branch `v3-table` (`table_pieces`,
