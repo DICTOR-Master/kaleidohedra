@@ -476,3 +476,13 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   rows were all "to check" because lineage.py had not been rerun after they were added; rerun, 68 -> 36 to check. STATUS:
   resolved as stated; open items listed with obstacles in the README sections.
 - 29 Dec: stills-only film runs printed 'FINAL ok (stills only)'; dbbjob.sh needs a plain 'FINAL ok' line, so five good runs raised failure alerts. Fixed in run_pilot_whole.sh (plain FINAL ok after a 'stills only' line).
+- 29 Dec, division completeness, machine enumeration (division atlas README, "Division completeness: machine enumeration
+  (sphere cells, 29 Dec)"). The hand step (which one-free-orbit families exist per subgroup) is replaced by an enumeration of
+  symbols (34 for Td, 281 for Oh) with exact realisation cells. OUTCOME: the lists stand exactly, 163 (truncated octahedron) and
+  73 (16-I); no pair missed, none added; the four sixths of the earlier orientation fault are found. OURS, one gap: the chart of
+  the S6 family in dc_formulas.py (p = N + x e1 + y e2) cannot reach p at right angles to the 3-fold axis; there the kite is a
+  triangle and tiles; those members had not been sampled. All their formulas are in the list (one, 1/6 161-28, only through
+  another family), so no row changes. In this session, caught by controls before any claim: a control that compared each axis
+  stretch with the next row failed falsely for the truncated cuboctahedron (two rows have equal counts; the control now counts
+  such rows); a first comparison counted hand family members with the free corner on an axis as "missed" (they are class D).
+  RESOLVED. Must-fail controls recorded (class T or S4 left out: 156 not 163, 49 not 73).

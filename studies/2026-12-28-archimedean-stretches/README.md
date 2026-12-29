@@ -369,8 +369,8 @@ icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without co
 
 ## Not done (named obstacles; updated 29 Dec)
 - Cap positions not fixed by symmetry: only #49's cube position is listed among them (10 rows). The others form continuous families (three turning
-  angles of K). Obstacle: the same as for general stretch directions, one dimension up: a routine for the face-structure cells of the rotation space of K
-  against P.
+  angles of K). The routine for the direction sphere now exists (section "General directions (sphere cells, 29 Dec)"); its extension to the rotation
+  space of K is described there and is not done: the walls are quadric surfaces, not great circles.
 - The nine Dehn-zero cap solids that pass the edge-angle test (six three-caps of the cube, one three-cap of the truncated octahedron, two four-caps of the
   truncated tetrahedron): not tested for space-filling. None tiles by translations alone (not centrally symmetric). Obstacle: a tiling needs turned copies,
   and a search over crystallographic arrangements has not been written; the edge-angle test cannot decide them.
@@ -379,15 +379,120 @@ icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without co
 - Identity of the cube with four caps as the equilateral chamfered tetrahedron rests on face counts, symmetry and equal edges; no reference corners were
   compared (the app's reference set has no chamfered tetrahedron).
 - No figures of the cap solids yet (corners and faces of all 160 are in `results/caps.json`, ready for `render.py`).
-- Stretch directions other than rotation axes (e.g. mirror-plane directions, face diagonals of the cube for the icosahedral solids as in #49): not listed.
-  Here the axis classes are finite; general directions give a continuum. Next: the finitely many face-structure types of #49's direction sphere per solid.
+- Stretch directions other than rotation axes: done 29 Dec, section "General directions (sphere cells, 29 Dec)" below.
 - Exact coordinates of the equal-edged stretch itself (λ = e/|a|) are not stored for all 52 rows. Proposition 1 makes the face structure exact without
   them; `tiling.py` builds them exactly (field extended by √2 or √3) for the four tilers.
+
+## General directions (sphere cells, 29 Dec)
+
+DICTO, 29 Dec 2026: the parked item "Archimedean stretches in general directions" unparked. Purpose: list, for each of the 18 solids, every face
+structure a stretch S = hull(P ∪ (P + e·u)) can have, for u anywhere on the sphere of directions, and say which stretches of the four Dehn-zero solids
+can fill space.
+
+**Known / new.** Known: the normal fan of a Minkowski sum is the common refinement of the fans of the summands (classical; Ziegler, Lectures on
+Polytopes, Prop. 7.12); so the face structure of P + [0, e·u] changes only when u becomes parallel to a face plane of P. Parallelohedra: Venkov 1954,
+McMullen 1980; the five types: Fedorov. The stretches of the cube are the classical cuboid, hexagonal prism and rhombic dodecahedron type. New here:
+the exact list of cells for all 18 solids (417 classes), the face structure of each, the proof that no regular-faced stretch exists outside the axes,
+and the space-filling verdicts for the truncated octahedron, truncated cuboctahedron and truncated icosidodecahedron in general directions. The lists
+were not found in the sources checked (reference library query in results; MathWorld and Wikipedia pages of the solids as on 28 Dec).
+
+**The routine (scripts/sphere_cells.py; the same file serves the Goldberg division atlas).** Input: great circles n·x = 0 with exact normals. Output:
+every cell of the arrangement (open cells, arcs, vertices) with its sign vector and one exact sample point, and the classes of the cells under a group
+permuting the circles. Controls built in: all sign vectors different, Euler V − E + F = 2. Signs are exact in the number field of the solid
+(a float value decides only when it is far from zero by a proved margin; otherwise the field decides).
+
+**Sign rule (proved, and checked against the exact hull in every class).** Let s_f = sign(n_f · u) for each face f of P. Then S keeps every face of P;
+a face in whose plane u lies is widened from an n-gon to an
+(n + 2 − z)-gon, z = number of its edges parallel to u; every edge whose two faces have opposite signs gives a belt parallelogram; an edge whose two
+faces both have sign 0 (u parallel to the edge) becomes an edge of length 2e; corners: each corner of P counts once if all its faces have signs of
+one kind (≥ 0 or ≤ 0) and twice otherwise. Proof: Proposition 1 applied to the refinement of the normal fan by the great circle u⊥. So the face
+structure is constant on each cell of the arrangement of the face-plane circles {u : n_f · u = 0}, and u and −u give the same solid.
+
+**Counts (scripts/stretch_cells.py; results/stretch-cells-table.md, stretch_cells.json, stretch_cells.log).** Classes are taken under the symmetry
+group of the solid together with u → −u (the two snubs: rotations only).
+
+| solid | circles | cells: vertices, arcs, open | classes: vertices, arcs, open | face-count types |
+|---|---|---|---|---|
+| tetrahedron | 4 | 12, 24, 14 | 1, 1, 2 | 4 |
+| cube | 3 | 6, 12, 8 | 1, 1, 1 | 3 |
+| octahedron | 4 | 12, 24, 14 | 1, 1, 2 | 4 |
+| dodecahedron | 6 | 30, 60, 32 | 1, 1, 2 | 4 |
+| icosahedron | 10 | 90, 180, 92 | 2, 2, 3 | 7 |
+| truncated tetrahedron | 4 | 12, 24, 14 | 1, 1, 2 | 4 |
+| cuboctahedron | 7 | 18, 48, 32 | 2, 2, 2 | 6 |
+| truncated cube | 7 | 18, 48, 32 | 2, 2, 2 | 6 |
+| truncated octahedron | 7 | 18, 48, 32 | 2, 2, 2 | 5 |
+| rhombicuboctahedron | 13 | 50, 144, 96 | 4, 5, 2 | 9 |
+| truncated cuboctahedron | 13 | 50, 144, 96 | 4, 5, 2 | 8 |
+| snub cube | 31 | 762, 1608, 848 | 22, 36, 22 | 22 |
+| icosidodecahedron | 16 | 90, 240, 152 | 2, 3, 4 | 8 |
+| truncated dodecahedron | 16 | 90, 240, 152 | 2, 3, 4 | 8 |
+| truncated icosahedron | 16 | 90, 240, 152 | 2, 3, 4 | 6 |
+| rhombicosidodecahedron | 31 | 242, 720, 480 | 6, 9, 4 | 15 |
+| truncated icosidodecahedron | 31 | 242, 720, 480 | 6, 9, 4 | 10 |
+| snub dodecahedron | 76 | 5550, 11160, 5612 | 55, 94, 57 | 38 |
+
+Total: **417 classes of cells (116 vertices, 180 arcs, 121 open)**. "Face-count types" counts different lists (kept, widened, belt, long edges, V, E,
+F) within a solid; it is not a count up to combinatorial isomorphism (two classes with equal lists may still differ; not tested).
+
+**Where the 52 axis stretches sit.** Of the 52 axes, 28 are vertices of the arrangement, 1 lies on an arc (the 2-fold axis of the cube) and 23 lie
+inside open cells. So an axis stretch is often only
+the most symmetric member of an open cell, with the same face structure as its neighbours; and 88 vertex classes are not axes.
+
+**Equal edges and regular faces.** Every stretch by e of a solid of edge e has all edges e, except in the 25 classes where u is parallel to an edge
+(those edges become 2e). A stretch is regular-faced only if every belt parallelogram is a square and every widened face regular: u perpendicular to
+every edge of the outline. The script solves this exactly in each class. Result: **the only regular-faced stretches are the four on axes already
+listed (tetrahedron 3-fold = J7, octahedron 4-fold = J15, cuboctahedron 3-fold = J36, icosidodecahedron 5-fold = J43); none in a general direction.**
+
+**Dehn invariant and space filling.** By Proposition 2 the Dehn invariant does not change, so only the cube, truncated octahedron, truncated
+cuboctahedron and truncated icosidodecahedron can give space-fillers. Translations: Venkov's conditions (central symmetry of solid and faces, belts
+of 4 or 6), exact, at the sample of each class; every class that fails has a belt of 8 or more faces, which is read from the face structure alone, so it
+fails on the whole cell. Any arrangement:
+the edge-angle test of the tiling section (every edge must be surrounded by dihedral angles of the solid summing to 2π, or π at a face).
+- **Cube: every stretch in every direction is a parallelohedron** (3 classes: cuboid at the 4-fold axes; hexagonal prism for u in a face plane;
+  the rhombic dodecahedron type, 12 faces, for all other u).
+- **Truncated octahedron:** u parallel to an edge (the 2-fold axis, 12 directions): the elongated truncated octahedron, a parallelohedron, as
+  found on 28 Dec. u on a 4-fold axis: no tiling in any arrangement (exact). Both arc classes and both open classes: not parallelohedra (a belt
+  of 8 or more), and no tiling in any arrangement for almost every direction of the cell.
+- **Truncated cuboctahedron:** no class is a parallelohedron; the 4 vertex classes are excluded exactly; the 5 arc and 2 open classes for almost
+  every direction.
+- **Truncated icosidodecahedron:** no class is a parallelohedron; the 6 vertex classes are excluded exactly; the 9 arc and 4 open classes for almost
+  every direction.
+
+"Almost every direction": in a class of positive dimension the dihedral angles vary with u. The script finds an edge whose angle has no completion
+to 2π or π at the sample, using the relations among the angle classes that hold at three exact points of the cell. A relation that fails at one
+point of a connected cell holds only on a set of measure zero in it (the angles are analytic in u); finitely many relations, so the exceptional set
+has measure zero. **Not decided: the directions of that exceptional set** (curves in open cells, points on arcs) where an accidental angle relation
+holds. Obstacle: each such relation is a transcendental equation in u (sums of arccosines equal to a multiple of π); listing their solution sets
+needs the rational points of these curves or a different argument. For translation tilings nothing is left open: Venkov's conditions fail on the
+whole cell.
+
+**Controls.** Pass: the exact hull (corners in the number field, face planes, counts) agrees with the sign rule in 417 of 417 classes; the 52 rows
+of stretches.json are recovered at the cells that hold the axes (52 of 52); cube = three classical solids. Must fail, and does: comparing each
+axis with the next row of stretches.json gives no match (except the rows whose counts are truly equal, counted and expected by the script).
+The parallelohedron test passes the elongated truncated octahedron and rejects its neighbours.
+
+**Caps in general positions: how the routine extends (not done).** For a cap solid P ⊕ R·K (K triangle or tetrahedron, R a rotation) the face
+structure changes when an edge of R·K becomes parallel to a face plane of P or an edge of P to a face plane of R·K: n_f · R k = 0 or
+(R m) · a = 0. With R written by a unit quaternion these are quadratic forms in four variables: the walls are quadric surfaces in the
+3-dimensional rotation space, not great circles. The sphere routine splits convex cells by linear forms and does not apply. What is needed:
+(1) a cell decomposition of an arrangement of real quadrics in projective 3-space (cylindrical algebraic decomposition, or a sweep), exact;
+(2) one sample per cell and the same sign rule, which carries over (signs of n_f · R k and (R m) · a decide the faces). One-parameter families
+(K turned about one fixed axis) are within reach of the present tools: the walls are then finitely many angles, roots of quadratics in tan(θ/2).
+Not straightforward in three parameters, so not done; the row stays parked with this as its unpark step.
+
+**Run** (compute host, from scripts/; each call under 3 minutes): `python stretch_cells.py ../results T C O D I TT CO TC TO RCO TCO SC ID TD TI RID
+TID` (2 min); `python stretch_cells.py ../results SD:0/6` ... `SD:5/6`, then `SD:merge/6` (the snub dodecahedron in six parts);
+`python stretch_cells_table.py ../results`.
+
+**Credits.** Stretch: #49. Fan of a Minkowski sum: classical (Ziegler). Parallelohedra: Fedorov, Venkov, McMullen. Dehn invariant under stretching:
+Proposition 2 (Sydler, Jessen for the converse). With Claude (Anthropic).
 
 ## Files
 `scripts/` (nf.py, geom.py, sd_find.py, stretch.py, dehn_check.py, render.py, tables.py, dehn_engine/), `results/` (stretches.json: all 52 with exact
 axis vectors, face lists, corners of S_e; stretch.log; dehn_check.*; sd_point.json; table.md; ask-library.txt; app_solids.json = reference corners copied from
 studies/2026-12-09-dehn-zero-census), `figures/` (sheet-platonic, sheet-octahedral, sheet-icosahedral, regular-faced, five-fold), `summary/` (PDF source).
+29 Dec (sphere cells): `scripts/` sphere_cells.py, stretch_cells.py, stretch_cells_table.py; `results/` stretch_cells.json, stretch-cells-table.md, stretch_cells.log, ask-library-cells.txt.
 29 Dec: `scripts/` nfext.py, caps.py, caps_merge.py, caps_dehn.py, tiling.py; `results/` caps.json (all 160 cap solids with position, corners, faces,
 dihedral angles), caps-table.md, caps.log, caps/ (one log per solid, CTRL = controls), caps_dehn.log/.json, tiling.json, tiling.log, ask-library-caps.txt.
 Run 29 Dec: `cd scripts; python caps.py ../results T C O D I TT CO TC TO RCO TCO SC ID TD TI RID TID SD CTRL; python caps_merge.py ../results;

@@ -312,11 +312,9 @@ at 1/4 of the truncated octahedron; 9-XXI, 9-XXX, 10-VI for 16-I); these are for
    classification of ALL tilings of the sphere by k congruent convex tiles, not only the isohedral ones, and that is not known in
    general (known: triangles, Davies 1967 and Ueno-Agaoka 2002; partial results for quadrangles and pentagons).
 2. Non-convex parts: outside Lemma 1.
-3. The enumeration of the families with a free vertex orbit (which F1, F2, F3 types exist for each subgroup) is a hand
-   derivation from Lemma 2; the machine checks that every family tiles and the brute-force control finds nothing outside the
-   list at the sampled points, but an exhaustive machine enumeration for a symbolic point p is not done. Obstacle: it is a
-   search over K-invariant geodesic graphs with a parameter; it needs a cell decomposition of the position of p first. One
-   orientation fault of exactly this kind was caught above.
+3. (Closed 29 Dec by the machine enumeration, section "Division completeness: machine enumeration (sphere cells, 29 Dec)"
+   below.) The enumeration of the families with a free vertex orbit was a hand derivation from Lemma 2. It is now done by
+   machine for every subgroup and every position of the free point; the result is the same list.
 4. Not in Lean. The proof is on paper with an exact computer certificate. A Lean version would need spherical tilings and the
    Euler count; no such library exists in ours yet.
 
@@ -512,3 +510,95 @@ Order: central-half lemma; 12-VIII, 10-XXII, 10-XXVI, 13-V; 12-IX and the cone p
 the union lemma; the layer lemma last. Every step is a file of the existing kind; none needs a build over the usual gate.
 Dependency graph for the paper: parent theorem -> lemma -> symbol, read off the table above and the root chains of
 goldberg-concordance.json.
+
+## Division completeness: machine enumeration (sphere cells, 29 Dec)
+DICTO, 29 Dec 2026: the parked item "machine enumeration of the one-free-orbit families per subgroup" unparked. Purpose:
+replace the one hand step of the completeness proof (which families F1, F2, F3 exist; obstacle 3 above) by an enumeration
+that a machine carries out for every subgroup and every position of the free point. Result in one line: **the lists stand
+exactly, 163 pairs for the truncated octahedron and 73 for 16-I; the hand step missed nothing and added nothing.** One gap
+in the earlier certificate was found and closed (the S6 family at the equator; no pair changes).
+
+**Known / new.** Known: isohedral tilings of the sphere and their types (Grünbaum and Shephard 1981); the Euler count per
+orbit (orbifold method, Thurston, Conway); arrangements of great circles and their cells (classical). New here: the
+enumeration by symbols for all 33 + 11 subgroup classes with the realisation regions computed exactly, and with it the
+confirmation of the two lists. Nothing about the tilings themselves is claimed as new.
+
+**The routine (scripts/sphere_cells.py; the same file serves the Archimedean stretch study).** Input: great circles
+n_i . x = 0 with exact normals. Output: every cell of the arrangement, of every dimension (open cells, arcs, vertices),
+with its sign vector and one exact sample point, and the orbits of the cells under a group that permutes the circles.
+Method: three independent circles cut the sphere into 8 triangles; each further circle splits the convex cells it
+crosses; every vertex is +-(n_i x n_j) brought to a canonical multiple, so numbers do not grow. Built-in controls: all
+sign vectors different, no zero sign in an open cell, exactly one in an arc, Euler V - E + F = 2. It can also work inside
+one convex region (used below to refine a cell).
+
+**Step 1, the symbols (scripts/dc_symbols.py).** For a subgroup K and a kind of free point p (stabiliser trivial, or p
+on one mirror of K; every mirror of K taken separately) a symbol is the cyclic list of all map vertices on the boundary
+of one tile, written as labels: axis points of K and cosets g.p. Conditions read from the labels alone: 3 to 5 places
+(Euler); the tile stabiliser S is the set of elements carrying the list to itself; the number of tiles at each vertex is
+an integer of at least 3; the Euler equation of Lemma 2; every edge is shared with a second tile g.T, g outside S,
+reversed for a rotation and in the same sense for an improper element. The three kinds of Lemma 2 (free point: 3 places,
+S trivial; point on a mirror: 2 places with S trivial, or 3 places with |S| = 2) are re-derived by the script from the
+Euler inequality. Every sequence admitted by the Euler equation is tried: 74,073 for Td, 1,740,580 for Oh.
+Candidates: **34 symbols for Td, 281 for Oh** (up to K, rotation and reversal).
+**Step 2, where a symbol is realised (scripts/dc_cells.py).**
+- A symbol is VALID at p if its corner points form a convex polygon in the given order (straight corners allowed, at
+  least three true corners). This depends only on the signs of the determinants D_ijk(p) of triples of corner points.
+- Lemma (covering). On a connected set of positions of one kind on which a symbol stays valid, the K-images of the tile
+  fill the sphere everywhere or nowhere. Proof: the abstract tiles glued by the symbol map to the sphere, each tile onto
+  its polygon; neighbours lie on opposite sides of a shared edge, so the map is a covering branched at most at the
+  vertices; its degree and the angle sum at each vertex are integers that vary continuously, hence constant.
+- So the question is decided on each cell of the arrangement of: the mirror circles of K; the great circles that are
+  linear factors of the D_ijk (each D_ijk is factored over Q); two circles through each special point (every axis point
+  of K, the zero lines of semidefinite quadratic factors, rational zeros on a mirror, points where two corners coincide
+  or are opposite). Factors that are indefinite conics (they occur for T and O) or have irrational zeros on a mirror
+  (Th, the golden ratio) are certified to keep one sign on the cell by an exact sufficient test; a cell where this failed
+  would be printed as OPEN. **No cell is open** in any of the 44 classes.
+- At the exact sample of every cell: valid or not, then the exact tiling test of dc_lib.py.
+- Inside every cell where a symbol tiles, the arrangement is refined by the forms that fix the part of the parent (walls
+  against parent corners, cone edges against parent edges): great circles in open cells; points along arcs, rational or
+  in one quadratic field; for the two groups with conic walls (S4, S6) the exact line-and-conic chart of dc_quad.py, one
+  hemisphere at a time, after the script has checked that the symbol tiles on every cell of that hemisphere. The formula
+  is read at one exact sample of every refined cell, and every new pair is checked to have exactly 1/k of the parent's
+  volume.
+
+**Results (results/division-completeness/dc_symbols_*.out, dc_cells_TO.out, dc_cells_P16.out; FINAL ok both).**
+
+| parent | group | candidate symbols | realised | pairs from the free-orbit families | list rebuilt with the machine families |
+|---|---|---|---|---|---|
+| truncated octahedron | Oh, 98 subgroups in 33 classes | 281 | 145 | 131 (1/4: 34, 1/6: 55, 1/8: 14, 1/12: 19, 1/24: 9) | 163 = the list |
+| 16-I | Td, 30 subgroups in 11 classes | 34 | 30 | 51 (1/4: 38, 1/8: 4, 1/12: 9) | 73 = the list |
+
+Groups whose symbols are realised, with the hand class they reproduce: D2 (both classes in Oh), D3, D4, T, O (F1 tripods,
+both mirror-image triangles); S4, S6 (F1); C4h, D2d (both classes), D3d, Th with p on a mirror (F2); D3d, Th, D2d with p on
+a mirror and |S| = 2 (F3). Candidate symbols that are never realised: all 18 of the two D2h classes, all 35 of D4h, the
+generic-point symbols of C4h, D2d and D3d, one of the two mirror symbols of C4h, 4 of the 12 of D4, 48 of the 96 of O,
+12 of the 48 of Th. The hand list has none of them; the machine excludes them by the exact tiling test on every cell.
+The four sixths that the first hand list had missed (110233-1(14), 111205-1(14), 2133-2(10), 2151-1(12); the orientation
+fault) are found by the machine.
+
+**Against the hand list.** Machine pairs not in the list: none. Pairs of the hand families F1, F2, F3 (free corner off the
+axes: 130 and 51) not found by the machine: none. List entries tagged F1/F2/F3 (117 and 47): all found. Hand family members
+with the free corner on a rotation axis (8 and 3 pairs) are of class D or reflective wedges, as they must be.
+**One gap closed.** The chart used for the S6 family (p = N + x e1 + y e2) cannot reach the positions of p at right angles
+to the 3-fold axis. There the kite (N, p, -R^2 p, R p) has a straight corner and is the triangle (N, p, R p); it tiles
+(machine: 4 arcs and 4 vertices of the equator per symbol). These members were not sampled by dc_formulas.py. Their
+formulas are all in the list; one of them (1/6, 161-28) was in the list only through another family.
+
+**Controls.** Pass: both parents FINAL ok; no open cell; every new pair has exact volume 1/k. Must fail, and do:
+with the class T left out (`... 0 999 27`) 8 hand pairs are reported missing and the rebuilt list has 156 pairs, not 163;
+with S4 left out for 16-I the rebuilt list has 49, not 73 (dc_cells_TO_control.out, dc_cells_P16_control.out).
+The brute-force sampling control dc_random.py of the earlier section stays as an independent check.
+
+**Run** (compute host, from scripts/, each under 2 minutes): `python3 dc_symbols.py Td|Oh symbols.json` (1 s, 11 s);
+`python3 dc_cells.py Td symbols_Td.json dc_list_P16.json dc_discrete_Td.json out.json` (30 s) and the same for Oh with
+dc_list_TO.json, dc_discrete_Oh.json (86 s). Needs sympy (factoring only).
+
+**Scope, and what is still not machine-enumerated (obstacles named).**
+1. Tiles with fewer than three corners (half-spaces and wedges, classes H, L-A, L-B, L-C) are outside this enumeration;
+   they rest on Lemma 3 as before. Obstacle: a wedge has two opposite corners, so the convex-polygon test does not apply;
+   a separate symbol calculus for lunes is needed. Class D (no free orbit) was already a machine search.
+2. The covering lemma and conditions (n) to (g) are proved on paper, not in Lean.
+3. Obstacles 1, 2 and 4 of the section above are unchanged (runner reading for k >= 5, non-convex parts, Lean).
+
+**Credits.** As in the section above; arrangements of great circles: classical (Grünbaum, Arrangements and Spreads, 1972).
+With Claude (Anthropic).

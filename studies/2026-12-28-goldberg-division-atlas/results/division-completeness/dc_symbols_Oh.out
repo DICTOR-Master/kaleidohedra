@@ -1,0 +1,372 @@
+== Oh: 98 subgroups in 33 conjugacy classes; kinds of free orbit (Lemma 2): trivial stabiliser: 3 places, S trivial; on a mirror: 2 places, S trivial, or 3 places, |S| = 2
+   kinds allowed by the Euler count for n <= 5, |S| <= 48 (stabiliser of p, |S|, places): [(1, 1, 3), (2, 1, 2), (2, 2, 3)]
+   class  0 |1|                                          generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  1 |2|2-x1                                      generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  2 |2|2+x1                                      generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  3 |2|2-x1                                      generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  3 |2|2-x1                                      p on the mirror with normal (1, 0, 0)  Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  4 |2|2+x1                                      generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  5 |2|2-x1                                      generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  5 |2|2-x1                                      p on the mirror with normal (0, 1, 1)  Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  6 |3|3+x2                                      generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  7 |4|2-x2,2+x1                                 generic p                              Euler-admissible corner patterns  1, sequences tried        3, symbols 0 [15s]
+   class  7 |4|2-x2,2+x1                                 p on the mirror with normal (0, 0, 1)  Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  8 |4|2-x2,2+x1                                 generic p                              Euler-admissible corner patterns  1, sequences tried        3, symbols 0 [15s]
+   class  8 |4|2-x2,2+x1                                 p on the mirror with normal (0, 1, -1) Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class  9 |4|2+x3                                      generic p                              Euler-admissible corner patterns  1, sequences tried        3, symbols 1 [15s]
+        (p, g0.p, g1.p)  |S| = 1, parts 4
+   class 10 |4|2-x2,2+x1                                 generic p                              Euler-admissible corner patterns  1, sequences tried        3, symbols 0 [15s]
+   class 10 |4|2-x2,2+x1                                 p on the mirror with normal (1, 0, 0)  Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 10 |4|2-x2,2+x1                                 p on the mirror with normal (0, 1, 0)  Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 11 |4|2+x3                                      generic p                              Euler-admissible corner patterns  1, sequences tried        3, symbols 1 [15s]
+        (p, g0.p, g2.p)  |S| = 1, parts 4
+   class 12 |4|2-x2,2+x1                                 generic p                              Euler-admissible corner patterns  1, sequences tried        3, symbols 0 [15s]
+   class 12 |4|2-x2,2+x1                                 p on the mirror with normal (1, 1, 0)  Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 12 |4|2-x2,2+x1                                 p on the mirror with normal (1, -1, 0) Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 13 |4|2+x1,4-x2                                 generic p                              Euler-admissible corner patterns  1, sequences tried        3, symbols 1 [15s]
+        (p, g0.p, g2.p)  |S| = 1, parts 4
+   class 14 |4|2+x1,4+x2                                 generic p                              Euler-admissible corner patterns  1, sequences tried        3, symbols 0 [15s]
+   class 15 |4|2-x2,2+x1                                 generic p                              Euler-admissible corner patterns  1, sequences tried        3, symbols 0 [15s]
+   class 15 |4|2-x2,2+x1                                 p on the mirror with normal (1, 0, 0)  Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 15 |4|2-x2,2+x1                                 p on the mirror with normal (0, 1, 1)  Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 16 |6|2-x1,3+x2,6-x2                            generic p                              Euler-admissible corner patterns  1, sequences tried       60, symbols 2 [15s]
+        (p, (-1, -1, -1), g3.p, g4.p)  |S| = 1, parts 6
+        (p, (1, 1, 1), g3.p, g4.p)  |S| = 1, parts 6
+   class 17 |6|2+x3,3+x2                                 generic p                              Euler-admissible corner patterns  1, sequences tried       60, symbols 6 [15s]
+        (p, (-1, -1, -1), g3.p, g1.p)  |S| = 1, parts 6
+        (p, (-1, -1, -1), g3.p, g2.p)  |S| = 1, parts 6
+        (p, (-1, -1, -1), g3.p, g5.p)  |S| = 1, parts 6
+        (p, (1, 1, 1), g3.p, g1.p)  |S| = 1, parts 6
+        (p, (1, 1, 1), g3.p, g2.p)  |S| = 1, parts 6
+        (p, (1, 1, 1), g3.p, g5.p)  |S| = 1, parts 6
+   class 18 |6|2-x3,3+x2                                 generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 18 |6|2-x3,3+x2                                 p on the mirror with normal (0, 1, 1)  Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 18 |6|2-x3,3+x2                                 p on the mirror with normal (1, 1, 0)  Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 18 |6|2-x3,3+x2                                 p on the mirror with normal (1, 0, -1) Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 19 |8|2-x4,2+x3                                 generic p                              Euler-admissible corner patterns  3, sequences tried      378, symbols 6 [15s]
+        (p, (-1, 0, 0), g4.p, g1.p)  |S| = 1, parts 8
+        (p, (0, -1, 0), g2.p, g1.p)  |S| = 1, parts 8
+        (p, (0, 0, -1), g1.p, g2.p)  |S| = 1, parts 8
+        (p, (0, 0, 1), g1.p, g2.p)  |S| = 1, parts 8
+        (p, (0, 1, 0), g2.p, g1.p)  |S| = 1, parts 8
+        (p, (1, 0, 0), g4.p, g1.p)  |S| = 1, parts 8
+   class 19 |8|2-x4,2+x3                                 p on the mirror with normal (1, 0, 0)  Euler-admissible corner patterns  4, sequences tried       21, symbols 1 [15s]
+        (p, g0.p, g1.p)  |S| = 2, parts 4
+   class 19 |8|2-x4,2+x3                                 p on the mirror with normal (0, 1, 0)  Euler-admissible corner patterns  4, sequences tried       21, symbols 1 [15s]
+        (p, g0.p, g1.p)  |S| = 2, parts 4
+   class 19 |8|2-x4,2+x3                                 p on the mirror with normal (0, 0, 1)  Euler-admissible corner patterns  4, sequences tried       21, symbols 1 [15s]
+        (p, g0.p, g2.p)  |S| = 2, parts 4
+   class 20 |8|2-x4,2+x3                                 generic p                              Euler-admissible corner patterns  3, sequences tried      378, symbols 6 [15s]
+        (p, (-1, -1, 0), g6.p, g1.p)  |S| = 1, parts 8
+        (p, (-1, 1, 0), g4.p, g1.p)  |S| = 1, parts 8
+        (p, (0, 0, -1), g1.p, g4.p)  |S| = 1, parts 8
+        (p, (0, 0, 1), g1.p, g4.p)  |S| = 1, parts 8
+        (p, (1, -1, 0), g4.p, g1.p)  |S| = 1, parts 8
+        (p, (1, 1, 0), g6.p, g1.p)  |S| = 1, parts 8
+   class 20 |8|2-x4,2+x3                                 p on the mirror with normal (0, 0, 1)  Euler-admissible corner patterns  4, sequences tried       21, symbols 1 [15s]
+        (p, g0.p, g4.p)  |S| = 2, parts 4
+   class 20 |8|2-x4,2+x3                                 p on the mirror with normal (1, 1, 0)  Euler-admissible corner patterns  4, sequences tried       21, symbols 1 [15s]
+        (p, g0.p, g1.p)  |S| = 2, parts 4
+   class 20 |8|2-x4,2+x3                                 p on the mirror with normal (1, -1, 0) Euler-admissible corner patterns  4, sequences tried       21, symbols 1 [15s]
+        (p, g0.p, g1.p)  |S| = 2, parts 4
+   class 21 |8|2-x2,2+x1,4-x2,4+x2                       generic p                              Euler-admissible corner patterns  1, sequences tried      126, symbols 2 [15s]
+        (p, (0, 0, -1), g1.p, g4.p)  |S| = 1, parts 8
+        (p, (0, 0, 1), g1.p, g4.p)  |S| = 1, parts 8
+   class 21 |8|2-x2,2+x1,4-x2,4+x2                       p on the mirror with normal (0, 0, 1)  Euler-admissible corner patterns  2, sequences tried        9, symbols 2 [15s]
+        (p, (0, 0, -1), g4.p)  |S| = 1, parts 8
+        (p, g0.p, g4.p)  |S| = 2, parts 4
+   class 22 |8|2+x5,4+x2                                 generic p                              Euler-admissible corner patterns  1, sequences tried      126, symbols 12 [15s]
+        (p, (-1, 0, 0), g2.p, g0.p)  |S| = 1, parts 8
+        (p, (-1, 0, 0), g2.p, g4.p)  |S| = 1, parts 8
+        (p, (-1, 0, 0), g6.p, g0.p)  |S| = 1, parts 8
+        (p, (-1, 0, 0), g6.p, g1.p)  |S| = 1, parts 8
+        (p, (-1, 0, 0), g6.p, g4.p)  |S| = 1, parts 8
+        (p, (-1, 0, 0), g6.p, g5.p)  |S| = 1, parts 8
+        (p, (1, 0, 0), g2.p, g0.p)  |S| = 1, parts 8
+        (p, (1, 0, 0), g2.p, g4.p)  |S| = 1, parts 8
+        (p, (1, 0, 0), g6.p, g0.p)  |S| = 1, parts 8
+        (p, (1, 0, 0), g6.p, g1.p)  |S| = 1, parts 8
+        (p, (1, 0, 0), g6.p, g4.p)  |S| = 1, parts 8
+        (p, (1, 0, 0), g6.p, g5.p)  |S| = 1, parts 8
+   class 23 |8|2-x2,2+x3,4-x2                            generic p                              Euler-admissible corner patterns  1, sequences tried      126, symbols 4 [15s]
+        (p, (-1, 0, 0), g2.p, g0.p)  |S| = 1, parts 8
+        (p, (-1, 0, 0), g2.p, g4.p)  |S| = 1, parts 8
+        (p, (1, 0, 0), g2.p, g0.p)  |S| = 1, parts 8
+        (p, (1, 0, 0), g2.p, g4.p)  |S| = 1, parts 8
+   class 23 |8|2-x2,2+x3,4-x2                            p on the mirror with normal (0, 1, 1)  Euler-admissible corner patterns  2, sequences tried        9, symbols 2 [15s]
+        (p, (-1, 0, 0), g0.p)  |S| = 1, parts 8
+        (p, g0.p, g1.p)  |S| = 2, parts 4
+   class 23 |8|2-x2,2+x3,4-x2                            p on the mirror with normal (0, 1, -1) Euler-admissible corner patterns  2, sequences tried        9, symbols 2 [15s]
+        (p, (-1, 0, 0), g0.p)  |S| = 1, parts 8
+        (p, g0.p, g1.p)  |S| = 2, parts 4
+   class 24 |8|2-x2,2+x3,4-x2                            generic p                              Euler-admissible corner patterns  1, sequences tried      126, symbols 4 [15s]
+        (p, (0, 0, -1), g0.p, g4.p)  |S| = 1, parts 8
+        (p, (0, 0, -1), g0.p, g5.p)  |S| = 1, parts 8
+        (p, (0, 0, 1), g0.p, g4.p)  |S| = 1, parts 8
+        (p, (0, 0, 1), g0.p, g5.p)  |S| = 1, parts 8
+   class 24 |8|2-x2,2+x3,4-x2                            p on the mirror with normal (1, 0, 0)  Euler-admissible corner patterns  2, sequences tried        9, symbols 2 [15s]
+        (p, (0, 0, -1), g4.p)  |S| = 1, parts 8
+        (p, g0.p, g4.p)  |S| = 2, parts 4
+   class 24 |8|2-x2,2+x3,4-x2                            p on the mirror with normal (0, 1, 0)  Euler-admissible corner patterns  2, sequences tried        9, symbols 2 [15s]
+        (p, (0, 0, -1), g4.p)  |S| = 1, parts 8
+        (p, g0.p, g4.p)  |S| = 2, parts 4
+   class 25 |8|2-x4,2+x1,4+x2                            generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [15s]
+   class 25 |8|2-x4,2+x1,4+x2                            p on the mirror with normal (1, 0, 0)  Euler-admissible corner patterns  1, sequences tried        3, symbols 0 [15s]
+   class 25 |8|2-x4,2+x1,4+x2                            p on the mirror with normal (0, 1, 0)  Euler-admissible corner patterns  1, sequences tried        3, symbols 0 [15s]
+   class 25 |8|2-x4,2+x1,4+x2                            p on the mirror with normal (1, 1, 0)  Euler-admissible corner patterns  1, sequences tried        3, symbols 0 [15s]
+   class 25 |8|2-x4,2+x1,4+x2                            p on the mirror with normal (1, -1, 0) Euler-admissible corner patterns  1, sequences tried        3, symbols 0 [15s]
+   class 26 |12|2-x4,2+x3,3+x2,6-x2                      generic p                              Euler-admissible corner patterns  1, sequences tried      330, symbols 8 [15s]
+        (p, (-1, -1, -1), g7.p, g2.p)  |S| = 1, parts 12
+        (p, (-1, -1, -1), g7.p, g4.p)  |S| = 1, parts 12
+        (p, (-1, -1, -1), g7.p, g8.p)  |S| = 1, parts 12
+        (p, (-1, -1, -1), g7.p, g10.p)  |S| = 1, parts 12
+        (p, (1, 1, 1), g7.p, g2.p)  |S| = 1, parts 12
+        (p, (1, 1, 1), g7.p, g4.p)  |S| = 1, parts 12
+        (p, (1, 1, 1), g7.p, g8.p)  |S| = 1, parts 12
+        (p, (1, 1, 1), g7.p, g10.p)  |S| = 1, parts 12
+   class 26 |12|2-x4,2+x3,3+x2,6-x2                      p on the mirror with normal (0, 1, -1) Euler-admissible corner patterns  2, sequences tried       70, symbols 3 [15s]
+        (p, (-1, -1, -1), g4.p)  |S| = 1, parts 12
+        (p, (-1, -1, -1), g5.p, g6.p)  |S| = 2, parts 6
+        (p, (1, 1, 1), g5.p, g6.p)  |S| = 2, parts 6
+   class 26 |12|2-x4,2+x3,3+x2,6-x2                      p on the mirror with normal (1, -1, 0) Euler-admissible corner patterns  2, sequences tried       70, symbols 3 [15s]
+        (p, (-1, -1, -1), g2.p)  |S| = 1, parts 12
+        (p, (-1, -1, -1), g3.p, g8.p)  |S| = 2, parts 6
+        (p, (1, 1, 1), g3.p, g8.p)  |S| = 2, parts 6
+   class 26 |12|2-x4,2+x3,3+x2,6-x2                      p on the mirror with normal (1, 0, -1) Euler-admissible corner patterns  2, sequences tried       70, symbols 3 [15s]
+        (p, (-1, -1, -1), g2.p)  |S| = 1, parts 12
+        (p, (-1, -1, -1), g3.p, g4.p)  |S| = 2, parts 6
+        (p, (1, 1, 1), g3.p, g4.p)  |S| = 2, parts 6
+   class 27 |12|2+x3,3+x8                                generic p                              Euler-admissible corner patterns  1, sequences tried    10560, symbols 24 [15s]
+        (p, (-1, -1, -1), g7.p, (-1, -1, 1), g1.p)  |S| = 1, parts 12
+        (p, (-1, -1, -1), g7.p, (-1, 1, -1), g2.p)  |S| = 1, parts 12
+        (p, (-1, -1, -1), g7.p, (1, -1, -1), g0.p)  |S| = 1, parts 12
+        (p, (-1, -1, -1), g7.p, g4.p, (-1, 1, -1))  |S| = 1, parts 12
+        (p, (-1, -1, -1), g7.p, g5.p, (1, -1, -1))  |S| = 1, parts 12
+        (p, (-1, -1, -1), g7.p, g6.p, (-1, -1, 1))  |S| = 1, parts 12
+        (p, (-1, -1, 1), g6.p, (-1, -1, -1), g1.p)  |S| = 1, parts 12
+        (p, (-1, -1, 1), g6.p, (1, -1, 1), g0.p)  |S| = 1, parts 12
+        (p, (-1, -1, 1), g6.p, g4.p, (1, -1, 1))  |S| = 1, parts 12
+        (p, (-1, -1, 1), g6.p, g5.p, (-1, 1, 1))  |S| = 1, parts 12
+        (p, (-1, 1, -1), g4.p, (-1, -1, -1), g2.p)  |S| = 1, parts 12
+        (p, (-1, 1, -1), g4.p, (-1, 1, 1), g1.p)  |S| = 1, parts 12
+        (p, (-1, 1, -1), g4.p, g5.p, (-1, 1, 1))  |S| = 1, parts 12
+        (p, (-1, 1, -1), g4.p, g6.p, (1, 1, -1))  |S| = 1, parts 12
+        (p, (-1, 1, 1), g5.p, (-1, 1, -1), g1.p)  |S| = 1, parts 12
+        (p, (-1, 1, 1), g5.p, g7.p, (1, 1, 1))  |S| = 1, parts 12
+        (p, (1, -1, -1), g5.p, (-1, -1, -1), g0.p)  |S| = 1, parts 12
+        (p, (1, -1, -1), g5.p, (1, 1, -1), g2.p)  |S| = 1, parts 12
+        (p, (1, -1, -1), g5.p, g4.p, (1, -1, 1))  |S| = 1, parts 12
+        (p, (1, -1, -1), g5.p, g6.p, (1, 1, -1))  |S| = 1, parts 12
+        (p, (1, -1, 1), g4.p, (-1, -1, 1), g0.p)  |S| = 1, parts 12
+        (p, (1, -1, 1), g4.p, g7.p, (1, 1, 1))  |S| = 1, parts 12
+        (p, (1, 1, -1), g6.p, (1, -1, -1), g2.p)  |S| = 1, parts 12
+        (p, (1, 1, -1), g6.p, g7.p, (1, 1, 1))  |S| = 1, parts 12
+   class 28 |16|2-x6,2+x5,4-x2,4+x2                      generic p                              Euler-admissible corner patterns  1, sequences tried      630, symbols 14 [15s]
+        (p, (-1, 0, 0), g4.p, g1.p)  |S| = 1, parts 16
+        (p, (-1, 0, 0), g4.p, g8.p)  |S| = 1, parts 16
+        (p, (-1, 0, 0), g4.p, g9.p)  |S| = 1, parts 16
+        (p, (-1, 0, 0), g13.p, g1.p)  |S| = 1, parts 16
+        (p, (-1, 0, 0), g13.p, g2.p)  |S| = 1, parts 16
+        (p, (-1, 0, 0), g13.p, g8.p)  |S| = 1, parts 16
+        (p, (-1, 0, 0), g13.p, g11.p)  |S| = 1, parts 16
+        (p, (1, 0, 0), g4.p, g1.p)  |S| = 1, parts 16
+        (p, (1, 0, 0), g4.p, g8.p)  |S| = 1, parts 16
+        (p, (1, 0, 0), g4.p, g9.p)  |S| = 1, parts 16
+        (p, (1, 0, 0), g13.p, g1.p)  |S| = 1, parts 16
+        (p, (1, 0, 0), g13.p, g2.p)  |S| = 1, parts 16
+        (p, (1, 0, 0), g13.p, g8.p)  |S| = 1, parts 16
+        (p, (1, 0, 0), g13.p, g11.p)  |S| = 1, parts 16
+   class 28 |16|2-x6,2+x5,4-x2,4+x2                      p on the mirror with normal (1, 0, 0)  Euler-admissible corner patterns  2, sequences tried      140, symbols 1 [15s]
+        (p, (-1, 0, 0), g9.p)  |S| = 1, parts 16
+   class 28 |16|2-x6,2+x5,4-x2,4+x2                      p on the mirror with normal (0, 1, 0)  Euler-admissible corner patterns  2, sequences tried      140, symbols 5 [15s]
+        (p, (-1, 0, 0), g4.p, g0.p)  |S| = 2, parts 8
+        (p, (-1, 0, 0), g4.p, g8.p)  |S| = 2, parts 8
+        (p, (-1, 0, 0), g8.p)  |S| = 1, parts 16
+        (p, (1, 0, 0), g4.p, g0.p)  |S| = 2, parts 8
+        (p, (1, 0, 0), g4.p, g8.p)  |S| = 2, parts 8
+   class 28 |16|2-x6,2+x5,4-x2,4+x2                      p on the mirror with normal (0, 0, 1)  Euler-admissible corner patterns  2, sequences tried      140, symbols 5 [15s]
+        (p, (-1, 0, 0), g4.p, g0.p)  |S| = 2, parts 8
+        (p, (-1, 0, 0), g4.p, g8.p)  |S| = 2, parts 8
+        (p, (-1, 0, 0), g8.p)  |S| = 1, parts 16
+        (p, (1, 0, 0), g4.p, g0.p)  |S| = 2, parts 8
+        (p, (1, 0, 0), g4.p, g8.p)  |S| = 2, parts 8
+   class 28 |16|2-x6,2+x5,4-x2,4+x2                      p on the mirror with normal (0, 1, 1)  Euler-admissible corner patterns  2, sequences tried      140, symbols 5 [15s]
+        (p, (-1, 0, 0), g1.p)  |S| = 1, parts 16
+        (p, (-1, 0, 0), g4.p, g0.p)  |S| = 2, parts 8
+        (p, (-1, 0, 0), g4.p, g1.p)  |S| = 2, parts 8
+        (p, (1, 0, 0), g4.p, g0.p)  |S| = 2, parts 8
+        (p, (1, 0, 0), g4.p, g1.p)  |S| = 2, parts 8
+   class 28 |16|2-x6,2+x5,4-x2,4+x2                      p on the mirror with normal (0, 1, -1) Euler-admissible corner patterns  2, sequences tried      140, symbols 5 [15s]
+        (p, (-1, 0, 0), g1.p)  |S| = 1, parts 16
+        (p, (-1, 0, 0), g4.p, g0.p)  |S| = 2, parts 8
+        (p, (-1, 0, 0), g4.p, g1.p)  |S| = 2, parts 8
+        (p, (1, 0, 0), g4.p, g0.p)  |S| = 2, parts 8
+        (p, (1, 0, 0), g4.p, g1.p)  |S| = 2, parts 8
+   class 29 |24|2-x4,2+x3,3+x8,6-x8                      generic p                              Euler-admissible corner patterns  1, sequences tried   145728, symbols 0 [15s]
+   class 29 |24|2-x4,2+x3,3+x8,6-x8                      p on the mirror with normal (1, 0, 0)  Euler-admissible corner patterns  2, sequences tried    20064, symbols 16 [15s]
+        (p, (-1, -1, -1), g14.p, (-1, -1, 1), g2.p)  |S| = 2, parts 12
+        (p, (-1, -1, -1), g14.p, (0, -1, 0))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g14.p, (0, 1, 0))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g14.p, g10.p, (1, -1, -1))  |S| = 2, parts 12
+        (p, (-1, -1, 1), g12.p, (-1, -1, -1), g2.p)  |S| = 2, parts 12
+        (p, (-1, -1, 1), g12.p, (0, -1, 0))  |S| = 1, parts 24
+        (p, (-1, -1, 1), g12.p, (0, 1, 0))  |S| = 1, parts 24
+        (p, (-1, -1, 1), g12.p, g8.p, (1, -1, 1))  |S| = 2, parts 12
+        (p, (-1, 1, -1), g8.p, (-1, 1, 1), g2.p)  |S| = 2, parts 12
+        (p, (-1, 1, -1), g8.p, (0, -1, 0))  |S| = 1, parts 24
+        (p, (-1, 1, -1), g8.p, (0, 1, 0))  |S| = 1, parts 24
+        (p, (-1, 1, -1), g8.p, g12.p, (1, 1, -1))  |S| = 2, parts 12
+        (p, (-1, 1, 1), g10.p, (-1, 1, -1), g2.p)  |S| = 2, parts 12
+        (p, (-1, 1, 1), g10.p, (0, -1, 0))  |S| = 1, parts 24
+        (p, (-1, 1, 1), g10.p, (0, 1, 0))  |S| = 1, parts 24
+        (p, (-1, 1, 1), g10.p, g14.p, (1, 1, 1))  |S| = 2, parts 12
+   class 29 |24|2-x4,2+x3,3+x8,6-x8                      p on the mirror with normal (0, 1, 0)  Euler-admissible corner patterns  2, sequences tried    20064, symbols 16 [15s]
+        (p, (-1, -1, -1), g11.p, (0, 0, -1))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g11.p, (0, 0, 1))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g11.p, (1, -1, -1), g1.p)  |S| = 2, parts 12
+        (p, (-1, -1, -1), g11.p, g9.p, (-1, 1, -1))  |S| = 2, parts 12
+        (p, (-1, -1, 1), g8.p, (0, 0, -1))  |S| = 1, parts 24
+        (p, (-1, -1, 1), g8.p, (0, 0, 1))  |S| = 1, parts 24
+        (p, (-1, -1, 1), g8.p, (1, -1, 1), g1.p)  |S| = 2, parts 12
+        (p, (-1, -1, 1), g8.p, g10.p, (-1, 1, 1))  |S| = 2, parts 12
+        (p, (-1, 0, 0), g16.p, (1, -1, -1))  |S| = 1, parts 24
+        (p, (-1, 0, 0), g20.p, (1, -1, 1))  |S| = 1, parts 24
+        (p, (0, 0, -1), g8.p, (1, 1, -1))  |S| = 1, parts 24
+        (p, (0, 0, 1), g9.p, (1, -1, 1))  |S| = 1, parts 24
+        (p, (1, -1, -1), g10.p, (-1, -1, -1), g1.p)  |S| = 2, parts 12
+        (p, (1, -1, -1), g10.p, g8.p, (1, 1, -1))  |S| = 2, parts 12
+        (p, (1, -1, 1), g9.p, (-1, -1, 1), g1.p)  |S| = 2, parts 12
+        (p, (1, -1, 1), g9.p, g11.p, (1, 1, 1))  |S| = 2, parts 12
+   class 29 |24|2-x4,2+x3,3+x8,6-x8                      p on the mirror with normal (0, 0, 1)  Euler-admissible corner patterns  2, sequences tried    20064, symbols 16 [16s]
+        (p, (-1, -1, -1), g13.p, (-1, 0, 0))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g13.p, (-1, 1, -1), g4.p)  |S| = 2, parts 12
+        (p, (-1, -1, -1), g13.p, (1, 0, 0))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g13.p, g12.p, (-1, -1, 1))  |S| = 2, parts 12
+        (p, (-1, 0, 0), g8.p, (-1, 1, 1))  |S| = 1, parts 24
+        (p, (-1, 0, 0), g8.p, (1, -1, -1))  |S| = 1, parts 24
+        (p, (-1, 0, 0), g12.p, (1, 1, -1))  |S| = 1, parts 24
+        (p, (-1, 1, -1), g9.p, (-1, -1, -1), g4.p)  |S| = 2, parts 12
+        (p, (-1, 1, -1), g9.p, (1, 0, 0))  |S| = 1, parts 24
+        (p, (-1, 1, -1), g9.p, g8.p, (-1, 1, 1))  |S| = 2, parts 12
+        (p, (0, -1, 0), g16.p, (1, -1, 1))  |S| = 1, parts 24
+        (p, (0, 1, 0), g18.p, (1, 1, -1))  |S| = 1, parts 24
+        (p, (1, -1, -1), g8.p, (1, 1, -1), g4.p)  |S| = 2, parts 12
+        (p, (1, -1, -1), g8.p, g9.p, (1, -1, 1))  |S| = 2, parts 12
+        (p, (1, 1, -1), g12.p, (1, -1, -1), g4.p)  |S| = 2, parts 12
+        (p, (1, 1, -1), g12.p, g13.p, (1, 1, 1))  |S| = 2, parts 12
+   class 30 |24|2+x9,3+x8,4+x6                           generic p                              Euler-admissible corner patterns  1, sequences tried   145728, symbols 96 [16s]
+        (p, (-1, -1, -1), g15.p, (-1, 0, 0), g11.p)  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, (0, -1, 0), g5.p)  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, (0, 0, -1), g22.p)  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, (0, 0, 1), g22.p)  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, (0, 1, 0), g5.p)  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, (1, 0, 0), g11.p)  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, g6.p, (-1, 0, 0))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, g6.p, (1, 0, 0))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, g9.p, (0, 0, -1))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, g9.p, (0, 0, 1))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, g23.p, (0, -1, 0))  |S| = 1, parts 24
+        (p, (-1, -1, -1), g15.p, g23.p, (0, 1, 0))  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, (-1, 0, 0), g11.p)  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, (0, -1, 0), g4.p)  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, (0, 0, -1), g20.p)  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, (0, 0, 1), g20.p)  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, (0, 1, 0), g4.p)  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, (1, 0, 0), g11.p)  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, g7.p, (-1, 0, 0))  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, g7.p, (1, 0, 0))  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, g9.p, (0, 0, -1))  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, g9.p, (0, 0, 1))  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, g21.p, (0, -1, 0))  |S| = 1, parts 24
+        (p, (-1, -1, 1), g14.p, g21.p, (0, 1, 0))  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, (-1, -1, 1), g20.p)  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, (-1, 1, 1), g8.p)  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, (1, -1, -1), g8.p)  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, (1, -1, 1), g22.p)  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, (1, 1, -1), g20.p)  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, (1, 1, 1), g11.p)  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, g13.p, (-1, 1, 1))  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, g13.p, (1, -1, -1))  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, g15.p, (1, 1, 1))  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, g17.p, (1, 1, -1))  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, g18.p, (-1, 1, -1))  |S| = 1, parts 24
+        (p, (-1, 0, 0), g6.p, g18.p, (1, -1, 1))  |S| = 1, parts 24
+        (p, (-1, 1, -1), g12.p, (-1, 0, 0), g8.p)  |S| = 1, parts 24
+        (p, (-1, 1, -1), g12.p, (0, -1, 0), g4.p)  |S| = 1, parts 24
+        (p, (-1, 1, -1), g12.p, (0, 0, 1), g22.p)  |S| = 1, parts 24
+        (p, (-1, 1, -1), g12.p, (0, 1, 0), g4.p)  |S| = 1, parts 24
+        (p, (-1, 1, -1), g12.p, (1, 0, 0), g8.p)  |S| = 1, parts 24
+        (p, (-1, 1, -1), g12.p, g7.p, (1, 0, 0))  |S| = 1, parts 24
+        (p, (-1, 1, -1), g12.p, g10.p, (0, 0, -1))  |S| = 1, parts 24
+        (p, (-1, 1, -1), g12.p, g10.p, (0, 0, 1))  |S| = 1, parts 24
+        (p, (-1, 1, -1), g12.p, g23.p, (0, -1, 0))  |S| = 1, parts 24
+        (p, (-1, 1, -1), g12.p, g23.p, (0, 1, 0))  |S| = 1, parts 24
+        (p, (-1, 1, 1), g13.p, (-1, 0, 0), g8.p)  |S| = 1, parts 24
+        (p, (-1, 1, 1), g13.p, (0, -1, 0), g5.p)  |S| = 1, parts 24
+        (p, (-1, 1, 1), g13.p, (0, 0, -1), g20.p)  |S| = 1, parts 24
+        (p, (-1, 1, 1), g13.p, (0, 1, 0), g5.p)  |S| = 1, parts 24
+        (p, (-1, 1, 1), g13.p, (1, 0, 0), g8.p)  |S| = 1, parts 24
+        (p, (-1, 1, 1), g13.p, g6.p, (1, 0, 0))  |S| = 1, parts 24
+        (p, (-1, 1, 1), g13.p, g10.p, (0, 0, -1))  |S| = 1, parts 24
+        (p, (-1, 1, 1), g13.p, g10.p, (0, 0, 1))  |S| = 1, parts 24
+        (p, (-1, 1, 1), g13.p, g21.p, (0, -1, 0))  |S| = 1, parts 24
+        (p, (-1, 1, 1), g13.p, g21.p, (0, 1, 0))  |S| = 1, parts 24
+        (p, (0, -1, 0), g21.p, (-1, -1, 1), g4.p)  |S| = 1, parts 24
+        (p, (0, -1, 0), g21.p, (-1, 1, 1), g5.p)  |S| = 1, parts 24
+        (p, (0, -1, 0), g21.p, (1, -1, 1), g8.p)  |S| = 1, parts 24
+        (p, (0, -1, 0), g21.p, (1, 1, 1), g11.p)  |S| = 1, parts 24
+        (p, (0, -1, 0), g21.p, g13.p, (1, -1, -1))  |S| = 1, parts 24
+        (p, (0, -1, 0), g21.p, g14.p, (1, 1, -1))  |S| = 1, parts 24
+        (p, (0, -1, 0), g21.p, g18.p, (1, -1, 1))  |S| = 1, parts 24
+        (p, (0, -1, 0), g21.p, g19.p, (1, 1, 1))  |S| = 1, parts 24
+        (p, (0, 0, -1), g9.p, (-1, 1, -1), g4.p)  |S| = 1, parts 24
+        (p, (0, 0, -1), g9.p, (-1, 1, 1), g5.p)  |S| = 1, parts 24
+        (p, (0, 0, -1), g9.p, (1, 1, -1), g20.p)  |S| = 1, parts 24
+        (p, (0, 0, -1), g9.p, (1, 1, 1), g22.p)  |S| = 1, parts 24
+        (p, (0, 0, -1), g9.p, g14.p, (1, 1, -1))  |S| = 1, parts 24
+        (p, (0, 0, -1), g9.p, g15.p, (1, 1, 1))  |S| = 1, parts 24
+        (p, (0, 0, -1), g9.p, g16.p, (1, -1, -1))  |S| = 1, parts 24
+        (p, (0, 0, -1), g9.p, g18.p, (1, -1, 1))  |S| = 1, parts 24
+        (p, (0, 0, 1), g9.p, (-1, 1, -1), g4.p)  |S| = 1, parts 24
+        (p, (0, 0, 1), g9.p, (-1, 1, 1), g5.p)  |S| = 1, parts 24
+        (p, (0, 0, 1), g9.p, (1, 1, -1), g20.p)  |S| = 1, parts 24
+        (p, (0, 0, 1), g9.p, (1, 1, 1), g22.p)  |S| = 1, parts 24
+        (p, (0, 0, 1), g9.p, g14.p, (1, 1, -1))  |S| = 1, parts 24
+        (p, (0, 0, 1), g9.p, g15.p, (1, 1, 1))  |S| = 1, parts 24
+        (p, (0, 0, 1), g9.p, g16.p, (1, -1, -1))  |S| = 1, parts 24
+        (p, (0, 0, 1), g9.p, g18.p, (1, -1, 1))  |S| = 1, parts 24
+        (p, (0, 1, 0), g21.p, (-1, -1, 1), g4.p)  |S| = 1, parts 24
+        (p, (0, 1, 0), g21.p, (-1, 1, 1), g5.p)  |S| = 1, parts 24
+        (p, (0, 1, 0), g21.p, (1, -1, 1), g8.p)  |S| = 1, parts 24
+        (p, (0, 1, 0), g21.p, (1, 1, 1), g11.p)  |S| = 1, parts 24
+        (p, (0, 1, 0), g21.p, g13.p, (1, -1, -1))  |S| = 1, parts 24
+        (p, (0, 1, 0), g21.p, g14.p, (1, 1, -1))  |S| = 1, parts 24
+        (p, (0, 1, 0), g21.p, g18.p, (1, -1, 1))  |S| = 1, parts 24
+        (p, (0, 1, 0), g21.p, g19.p, (1, 1, 1))  |S| = 1, parts 24
+        (p, (1, -1, -1), g13.p, (0, 0, -1), g20.p)  |S| = 1, parts 24
+        (p, (1, -1, -1), g13.p, g6.p, (1, 0, 0))  |S| = 1, parts 24
+        (p, (1, -1, 1), g12.p, (0, 0, 1), g22.p)  |S| = 1, parts 24
+        (p, (1, -1, 1), g12.p, g7.p, (1, 0, 0))  |S| = 1, parts 24
+        (p, (1, 0, 0), g6.p, (1, -1, 1), g22.p)  |S| = 1, parts 24
+        (p, (1, 0, 0), g6.p, (1, 1, 1), g11.p)  |S| = 1, parts 24
+        (p, (1, 0, 0), g6.p, g15.p, (1, 1, 1))  |S| = 1, parts 24
+        (p, (1, 0, 0), g6.p, g17.p, (1, 1, -1))  |S| = 1, parts 24
+   class 31 |24|2-x6,2+x3,3+x8,4-x6                      generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [16s]
+   class 31 |24|2-x6,2+x3,3+x8,4-x6                      p on the mirror with normal (0, 1, 1)  Euler-admissible corner patterns  1, sequences tried    10560, symbols 0 [16s]
+   class 31 |24|2-x6,2+x3,3+x8,4-x6                      p on the mirror with normal (0, 1, -1) Euler-admissible corner patterns  1, sequences tried    10560, symbols 0 [16s]
+   class 31 |24|2-x6,2+x3,3+x8,4-x6                      p on the mirror with normal (1, 1, 0)  Euler-admissible corner patterns  1, sequences tried    10560, symbols 0 [16s]
+   class 31 |24|2-x6,2+x3,3+x8,4-x6                      p on the mirror with normal (1, -1, 0) Euler-admissible corner patterns  1, sequences tried    10560, symbols 0 [16s]
+   class 31 |24|2-x6,2+x3,3+x8,4-x6                      p on the mirror with normal (1, 0, 1)  Euler-admissible corner patterns  1, sequences tried    10560, symbols 0 [16s]
+   class 31 |24|2-x6,2+x3,3+x8,4-x6                      p on the mirror with normal (1, 0, -1) Euler-admissible corner patterns  1, sequences tried    10560, symbols 0 [16s]
+   class 32 |48|2-x10,2+x9,3+x8,4-x6,4+x6,6-x8           generic p                              Euler-admissible corner patterns  0, sequences tried        0, symbols 0 [16s]
+   class 32 |48|2-x10,2+x9,3+x8,4-x6,4+x6,6-x8           p on the mirror with normal (1, 0, 0)  Euler-admissible corner patterns  1, sequences tried   145728, symbols 0 [17s]
+   class 32 |48|2-x10,2+x9,3+x8,4-x6,4+x6,6-x8           p on the mirror with normal (0, 1, 0)  Euler-admissible corner patterns  1, sequences tried   145728, symbols 0 [18s]
+   class 32 |48|2-x10,2+x9,3+x8,4-x6,4+x6,6-x8           p on the mirror with normal (0, 0, 1)  Euler-admissible corner patterns  1, sequences tried   145728, symbols 0 [18s]
+   class 32 |48|2-x10,2+x9,3+x8,4-x6,4+x6,6-x8           p on the mirror with normal (0, 1, 1)  Euler-admissible corner patterns  1, sequences tried   145728, symbols 0 [19s]
+   class 32 |48|2-x10,2+x9,3+x8,4-x6,4+x6,6-x8           p on the mirror with normal (0, 1, -1) Euler-admissible corner patterns  1, sequences tried   145728, symbols 0 [20s]
+   class 32 |48|2-x10,2+x9,3+x8,4-x6,4+x6,6-x8           p on the mirror with normal (1, 1, 0)  Euler-admissible corner patterns  1, sequences tried   145728, symbols 0 [21s]
+   class 32 |48|2-x10,2+x9,3+x8,4-x6,4+x6,6-x8           p on the mirror with normal (1, -1, 0) Euler-admissible corner patterns  1, sequences tried   145728, symbols 0 [21s]
+   class 32 |48|2-x10,2+x9,3+x8,4-x6,4+x6,6-x8           p on the mirror with normal (1, 0, 1)  Euler-admissible corner patterns  1, sequences tried   145728, symbols 0 [22s]
+   class 32 |48|2-x10,2+x9,3+x8,4-x6,4+x6,6-x8           p on the mirror with normal (1, 0, -1) Euler-admissible corner patterns  1, sequences tried   145728, symbols 0 [23s]
+== Oh: 1740580 sequences tried, 281 candidate symbols (up to K, rotation and reversal; every mirror of K taken separately) [23s]
+FINAL ok

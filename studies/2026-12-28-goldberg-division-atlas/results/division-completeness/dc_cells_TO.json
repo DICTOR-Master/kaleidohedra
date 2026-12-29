@@ -1,0 +1,1874 @@
+{
+"parent": "TO",
+"group": "Oh",
+"classes": [
+{
+"cls": 9,
+"group": "|4|2+x3",
+"order": 4,
+"symbols": 1,
+"realised": 1,
+"tiling_cells": 8,
+"open": 0,
+"samples": 1592
+},
+{
+"cls": 11,
+"group": "|4|2+x3",
+"order": 4,
+"symbols": 1,
+"realised": 1,
+"tiling_cells": 24,
+"open": 0,
+"samples": 1160
+},
+{
+"cls": 13,
+"group": "|4|2+x1,4-x2",
+"order": 4,
+"symbols": 1,
+"realised": 1,
+"tiling_cells": 16,
+"open": 0,
+"samples": 2040
+},
+{
+"cls": 16,
+"group": "|6|2-x1,3+x2,6-x2",
+"order": 6,
+"symbols": 2,
+"realised": 2,
+"tiling_cells": 32,
+"open": 0,
+"samples": 3624
+},
+{
+"cls": 17,
+"group": "|6|2+x3,3+x2",
+"order": 6,
+"symbols": 6,
+"realised": 6,
+"tiling_cells": 332,
+"open": 0,
+"samples": 2328
+},
+{
+"cls": 19,
+"group": "|8|2-x4,2+x3",
+"order": 8,
+"symbols": 9,
+"realised": 0,
+"tiling_cells": 0,
+"open": 0,
+"samples": 0
+},
+{
+"cls": 20,
+"group": "|8|2-x4,2+x3",
+"order": 8,
+"symbols": 9,
+"realised": 0,
+"tiling_cells": 0,
+"open": 0,
+"samples": 0
+},
+{
+"cls": 21,
+"group": "|8|2-x2,2+x1,4-x2,4+x2",
+"order": 8,
+"symbols": 4,
+"realised": 1,
+"tiling_cells": 8,
+"open": 0,
+"samples": 32
+},
+{
+"cls": 22,
+"group": "|8|2+x5,4+x2",
+"order": 8,
+"symbols": 12,
+"realised": 8,
+"tiling_cells": 64,
+"open": 0,
+"samples": 1792
+},
+{
+"cls": 23,
+"group": "|8|2-x2,2+x3,4-x2",
+"order": 8,
+"symbols": 8,
+"realised": 4,
+"tiling_cells": 20,
+"open": 0,
+"samples": 148
+},
+{
+"cls": 24,
+"group": "|8|2-x2,2+x3,4-x2",
+"order": 8,
+"symbols": 8,
+"realised": 4,
+"tiling_cells": 20,
+"open": 0,
+"samples": 116
+},
+{
+"cls": 26,
+"group": "|12|2-x4,2+x3,3+x2,6-x2",
+"order": 12,
+"symbols": 17,
+"realised": 9,
+"tiling_cells": 114,
+"open": 0,
+"samples": 282
+},
+{
+"cls": 27,
+"group": "|12|2+x3,3+x8",
+"order": 12,
+"symbols": 24,
+"realised": 24,
+"tiling_cells": 192,
+"open": 0,
+"samples": 5712
+},
+{
+"cls": 28,
+"group": "|16|2-x6,2+x5,4-x2,4+x2",
+"order": 16,
+"symbols": 35,
+"realised": 0,
+"tiling_cells": 0,
+"open": 0,
+"samples": 0
+},
+{
+"cls": 29,
+"group": "|24|2-x4,2+x3,3+x8,6-x8",
+"order": 24,
+"symbols": 48,
+"realised": 36,
+"tiling_cells": 84,
+"open": 0,
+"samples": 372
+},
+{
+"cls": 30,
+"group": "|24|2+x9,3+x8,4+x6",
+"order": 24,
+"symbols": 96,
+"realised": 48,
+"tiling_cells": 192,
+"open": 0,
+"samples": 4800
+}
+],
+"pairs": [
+{
+"k": 4,
+"formula": "F10 E21 1252-3(10)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-2",
+"-6",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E21 1333-3(10)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-1/8",
+"-3/8",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E22 1270-2(12)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-42/5",
+"16/5",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E22 1351-2(12)",
+"cls": "9 |4|2+x3",
+"symbol": "(p, g0.p, g1.p)",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"8",
+"3",
+"1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E22 1432-2(12)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-9/20",
+"-1/20",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E22 2323-2(12)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-1/10",
+"-3/10",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E23 1531-1(14)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-1/5",
+"-3/5",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E23 2341-1(14)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"1/20",
+"3/20",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E23 2422-1(14)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"5/13",
+"1/13",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E23 3151-1(14)",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"3",
+"1",
+"2"
+]
+},
+{
+"k": 4,
+"formula": "F10 E24 1630-(16)",
+"cls": "9 |4|2+x3",
+"symbol": "(p, g0.p, g1.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"12",
+"5",
+"2"
+]
+},
+{
+"k": 4,
+"formula": "F10 E24 2440-(16)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-1/16",
+"-3/2",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E24 2521-(16)",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"3",
+"1",
+"9"
+]
+},
+{
+"k": 4,
+"formula": "F10 E24 3250-(16)",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"12",
+"4",
+"9"
+]
+},
+{
+"k": 4,
+"formula": "F11 E25 11423-2(14)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-4",
+"1",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E25 12233-2(14)",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"4",
+"1",
+"1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E25 13124-2(14)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-1/6",
+"-1/3",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E26 12332-1(16)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"3",
+"9",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E26 22214-1(16)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-1/10",
+"-1/5",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E26 23024-1(16)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"1/9",
+"1/3",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E27 111332-(18)",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"8",
+"3",
+"2"
+]
+},
+{
+"k": 4,
+"formula": "F11 E27 12431-(18)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"51/16",
+"143/16",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E27 13322-(18)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-3/10",
+"-3/5",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E27 22232-(18)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"79/1280",
+"187/1280",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E27 23042-(18)",
+"cls": "9 |4|2+x3",
+"symbol": "(p, g0.p, g1.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"9",
+"3",
+"1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E27 23123-(18)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"229/2304",
+"259/768",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F11 E27 33005-(18)",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"5",
+"0",
+"1"
+]
+},
+{
+"k": 4,
+"formula": "F12 E30 221115-(20)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"91/576",
+"61/192",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F12 E30 33033-(20)",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"5",
+"1",
+"1"
+]
+},
+{
+"k": 4,
+"formula": "F9 E18 252-38",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"1",
+"0",
+"2"
+]
+},
+{
+"k": 4,
+"formula": "F9 E19 2133-10(11)",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"2",
+"0",
+"1"
+]
+},
+{
+"k": 4,
+"formula": "F9 E20 1341-1(12)",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"3",
+"1",
+"8"
+]
+},
+{
+"k": 4,
+"formula": "F9 E20 2151-1(12)",
+"cls": "11 |4|2+x3",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"1",
+"0",
+"1"
+]
+},
+{
+"k": 4,
+"formula": "F9 E21 1440-(14)",
+"cls": "13 |4|2+x1,4-x2",
+"symbol": "(p, g0.p, g2.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-2/5",
+"-6/5",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F10 E20 1315-48",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"2",
+"(5-1/4*sqrt(336))",
+"(-4+1/4*sqrt(336))"
+]
+},
+{
+"k": 6,
+"formula": "F10 E21 10162-3(10)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"4",
+"-1",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F10 E21 1252-3(10)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"(1-1/52*sqrt(208))",
+"(0-3/52*sqrt(208))",
+"(2+1/13*sqrt(208))"
+]
+},
+{
+"k": 6,
+"formula": "F10 E21 1333-3(10)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"2",
+"1/5",
+"4/5"
+]
+},
+{
+"k": 6,
+"formula": "F10 E21 1414-3(10)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"0",
+"(6+1/4*sqrt(288))",
+"(-3-1/4*sqrt(288))"
+]
+},
+{
+"k": 6,
+"formula": "F10 E21 3115-3(10)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"42/31",
+"24/31",
+"27/31"
+]
+},
+{
+"k": 6,
+"formula": "F10 E21 604-3(10)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"0",
+"9/5",
+"6/5"
+]
+},
+{
+"k": 6,
+"formula": "F10 E22 10342-2(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"72/7",
+"-45/7",
+"-6/7"
+]
+},
+{
+"k": 6,
+"formula": "F10 E22 10423-2(12)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"4",
+"0",
+"-3"
+]
+},
+{
+"k": 6,
+"formula": "F10 E22 12124-2(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"9654/32209",
+"48654/32209",
+"38319/32209"
+]
+},
+{
+"k": 6,
+"formula": "F10 E22 1351-2(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"42271/18091",
+"4675/18091",
+"7327/18091"
+]
+},
+{
+"k": 6,
+"formula": "F10 E22 1432-2(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"3",
+"-1",
+"1"
+]
+},
+{
+"k": 6,
+"formula": "F10 E22 3133-2(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"12/7",
+"3/7",
+"6/7"
+]
+},
+{
+"k": 6,
+"formula": "F10 E22 3214-2(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"2/7",
+"11/7",
+"8/7"
+]
+},
+{
+"k": 6,
+"formula": "F10 E22 4024-2(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"(18/13-3/52*sqrt(160))",
+"(2/13+1/13*sqrt(160))",
+"(19/13-1/52*sqrt(160))"
+]
+},
+{
+"k": 6,
+"formula": "F10 E23 10360-1(14)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"3",
+"-1",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F10 E23 110233-1(14)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"5",
+"2",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F10 E23 111205-1(14)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"5",
+"4",
+"3"
+]
+},
+{
+"k": 6,
+"formula": "F10 E23 11251-1(14)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"3",
+"1",
+"0"
+]
+},
+{
+"k": 6,
+"formula": "F10 E23 11332-1(14)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"4",
+"0",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F10 E23 13033-1(14)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"-1",
+"-2",
+"-2"
+]
+},
+{
+"k": 6,
+"formula": "F10 E23 1450-1(14)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"17/7",
+"-1/7",
+"5/7"
+]
+},
+{
+"k": 6,
+"formula": "F10 E23 1531-1(14)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-1/4",
+"2",
+"5/4"
+]
+},
+{
+"k": 6,
+"formula": "F10 E23 3232-1(14)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"5/4",
+"3/4",
+"1"
+]
+},
+{
+"k": 6,
+"formula": "F10 E24 12403-(16)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"1",
+"7",
+"-8"
+]
+},
+{
+"k": 6,
+"formula": "F11 E24 101234-3(12)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"6",
+"2",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F11 E24 102206-3(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"4",
+"1",
+"1"
+]
+},
+{
+"k": 6,
+"formula": "F11 E25 101414-2(14)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"7",
+"1",
+"-4"
+]
+},
+{
+"k": 6,
+"formula": "F11 E25 31106-2(14)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"(1+1/52*sqrt(208))",
+"(0+3/52*sqrt(208))",
+"(2-1/13*sqrt(208))"
+]
+},
+{
+"k": 6,
+"formula": "F11 E26 101432-1(16)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"13",
+"2",
+"-8"
+]
+},
+{
+"k": 6,
+"formula": "F11 E26 102242-1(16)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"10",
+"1",
+"1"
+]
+},
+{
+"k": 6,
+"formula": "F11 E26 102323-1(16)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"8",
+"-1",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F11 E26 11603-1(16)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"57/16",
+"-23/16",
+"7/8"
+]
+},
+{
+"k": 6,
+"formula": "F11 E26 31124-1(16)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"13/7",
+"11/35",
+"29/35"
+]
+},
+{
+"k": 6,
+"formula": "F11 E26 31205-1(16)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"1/7",
+"59/35",
+"41/35"
+]
+},
+{
+"k": 6,
+"formula": "F12 E29 1101324-1(18)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"9",
+"3",
+"-2"
+]
+},
+{
+"k": 6,
+"formula": "F12 E29 311007-1(18)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"3",
+"2",
+"2"
+]
+},
+{
+"k": 6,
+"formula": "F8 E16 1214-28",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "vertex",
+"p": [
+"2",
+"1",
+"0"
+]
+},
+{
+"k": 6,
+"formula": "F8 E16 161-28",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"0",
+"1",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F8 E16 242-28",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g5.p)",
+"kind": "generic p",
+"where": "vertex",
+"p": [
+"2",
+"1",
+"0"
+]
+},
+{
+"k": 6,
+"formula": "F8 E17 341-1(10)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g5.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"5",
+"2",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F8 E18 440-(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"-1",
+"4",
+"-3"
+]
+},
+{
+"k": 6,
+"formula": "F9 E17 153-46",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"2",
+"0",
+"1"
+]
+},
+{
+"k": 6,
+"formula": "F9 E17 234-46",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"6",
+"-3",
+"0"
+]
+},
+{
+"k": 6,
+"formula": "F9 E18 1143-38",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"2",
+"0",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F9 E18 171-38",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"-2",
+"4",
+"1"
+]
+},
+{
+"k": 6,
+"formula": "F9 E18 252-38",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"0",
+"-1",
+"-1"
+]
+},
+{
+"k": 6,
+"formula": "F9 E19 2133-2(10)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"5",
+"1",
+"-3"
+]
+},
+{
+"k": 6,
+"formula": "F9 E19 270-2(10)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"7",
+"-5",
+"1"
+]
+},
+{
+"k": 6,
+"formula": "F9 E20 1341-1(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"1",
+"0",
+"0"
+]
+},
+{
+"k": 6,
+"formula": "F9 E20 1422-1(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"1",
+"4",
+"-5"
+]
+},
+{
+"k": 6,
+"formula": "F9 E20 2151-1(12)",
+"cls": "17 |6|2+x3,3+x2",
+"symbol": "(p, (1, 1, 1), g3.p, g2.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"6",
+"1",
+"-4"
+]
+},
+{
+"k": 6,
+"formula": "F9 E20 3123-1(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (1, 1, 1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "chart of the hemisphere (lines and conics)",
+"p": [
+"6/13",
+"15/13",
+"18/13"
+]
+},
+{
+"k": 6,
+"formula": "F9 E20 450-1(12)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"3",
+"-2",
+"-2"
+]
+},
+{
+"k": 6,
+"formula": "F9 E21 1440-(14)",
+"cls": "16 |6|2-x1,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g3.p, g4.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"1",
+"3",
+"-4"
+]
+},
+{
+"k": 8,
+"formula": "F10 E23 12223-1(14)",
+"cls": "22 |8|2+x5,4+x2",
+"symbol": "(p, (1, 0, 0), g6.p, g5.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"9",
+"3",
+"1"
+]
+},
+{
+"k": 8,
+"formula": "F7 E14 1123-18",
+"cls": "22 |8|2+x5,4+x2",
+"symbol": "(p, (1, 0, 0), g6.p, g1.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"1",
+"2",
+"0"
+]
+},
+{
+"k": 8,
+"formula": "F7 E14 151-18",
+"cls": "21 |8|2-x2,2+x1,4-x2,4+x2",
+"symbol": "(p, (0, 0, -1), g4.p)",
+"kind": "p on a mirror",
+"where": "point of an arc",
+"p": [
+"1",
+"2",
+"0"
+]
+},
+{
+"k": 8,
+"formula": "F7 E15 1303-(10)",
+"cls": "21 |8|2-x2,2+x1,4-x2,4+x2",
+"symbol": "(p, (0, 0, -1), g4.p)",
+"kind": "p on a mirror",
+"where": "vertex",
+"p": [
+"0",
+"1",
+"0"
+]
+},
+{
+"k": 8,
+"formula": "F7 E15 2032-(10)",
+"cls": "22 |8|2+x5,4+x2",
+"symbol": "(p, (1, 0, 0), g6.p, g1.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"1",
+"1",
+"0"
+]
+},
+{
+"k": 8,
+"formula": "F7 E15 331-(10)",
+"cls": "21 |8|2-x2,2+x1,4-x2,4+x2",
+"symbol": "(p, (0, 0, -1), g4.p)",
+"kind": "p on a mirror",
+"where": "point of an arc",
+"p": [
+"1",
+"1",
+"0"
+]
+},
+{
+"k": 8,
+"formula": "F8 E17 341-1(10)",
+"cls": "22 |8|2+x5,4+x2",
+"symbol": "(p, (1, 0, 0), g6.p, g0.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"4",
+"1",
+"1"
+]
+},
+{
+"k": 8,
+"formula": "F8 E18 11213-(12)",
+"cls": "22 |8|2+x5,4+x2",
+"symbol": "(p, (1, 0, 0), g6.p, g1.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"1",
+"5",
+"0"
+]
+},
+{
+"k": 8,
+"formula": "F8 E18 1331-(12)",
+"cls": "21 |8|2-x2,2+x1,4-x2,4+x2",
+"symbol": "(p, (0, 0, -1), g4.p)",
+"kind": "p on a mirror",
+"where": "arc",
+"p": [
+"1",
+"5",
+"0"
+]
+},
+{
+"k": 8,
+"formula": "F8 E18 440-(12)",
+"cls": "22 |8|2+x5,4+x2",
+"symbol": "(p, (1, 0, 0), g6.p, g0.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"2",
+"1",
+"1"
+]
+},
+{
+"k": 8,
+"formula": "F9 E18 1062-38",
+"cls": "22 |8|2+x5,4+x2",
+"symbol": "(p, (1, 0, 0), g6.p, g5.p)",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"3",
+"8",
+"1"
+]
+},
+{
+"k": 8,
+"formula": "F9 E18 252-38",
+"cls": "22 |8|2+x5,4+x2",
+"symbol": "(p, (1, 0, 0), g6.p, g5.p)",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"8",
+"3",
+"1"
+]
+},
+{
+"k": 8,
+"formula": "F9 E20 1260-1(12)",
+"cls": "22 |8|2+x5,4+x2",
+"symbol": "(p, (1, 0, 0), g6.p, g5.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"19",
+"12",
+"5"
+]
+},
+{
+"k": 8,
+"formula": "F9 E21 11322-(14)",
+"cls": "22 |8|2+x5,4+x2",
+"symbol": "(p, (1, 0, 0), g6.p, g0.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"9",
+"1",
+"1"
+]
+},
+{
+"k": 12,
+"formula": "F10 E22 10504-10(13)",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, 1, -1), g6.p, (1, -1, -1), g2.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"28",
+"11",
+"4"
+]
+},
+{
+"k": 12,
+"formula": "F7 E14 151-18",
+"cls": "26 |12|2-x4,2+x3,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g2.p)",
+"kind": "p on a mirror",
+"where": "point of an arc",
+"p": [
+"1",
+"1",
+"-4"
+]
+},
+{
+"k": 12,
+"formula": "F7 E14 313-18",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, 1, -1), g6.p, (1, -1, -1), g2.p)",
+"kind": "generic p",
+"where": "vertex",
+"p": [
+"1",
+"1",
+"0"
+]
+},
+{
+"k": 12,
+"formula": "F7 E15 250-(10)",
+"cls": "26 |12|2-x4,2+x3,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g2.p)",
+"kind": "p on a mirror",
+"where": "point of an arc",
+"p": [
+"2",
+"2",
+"-1"
+]
+},
+{
+"k": 12,
+"formula": "F7 E15 331-(10)",
+"cls": "26 |12|2-x4,2+x3,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g4.p)",
+"kind": "p on a mirror",
+"where": "vertex",
+"p": [
+"1",
+"0",
+"0"
+]
+},
+{
+"k": 12,
+"formula": "F8 E13 26-133",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, 1, -1), g6.p, (1, -1, -1), g2.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"2",
+"1",
+"0"
+]
+},
+{
+"k": 12,
+"formula": "F8 E15 305-117",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, 1, -1), g6.p, (1, -1, -1), g2.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"3",
+"2",
+"0"
+]
+},
+{
+"k": 12,
+"formula": "F8 E16 242-28",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, -1, 1), g4.p, g7.p, (1, 1, 1))",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"4",
+"1",
+"1"
+]
+},
+{
+"k": 12,
+"formula": "F8 E17 2123-1(10)",
+"cls": "26 |12|2-x4,2+x3,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g4.p)",
+"kind": "p on a mirror",
+"where": "point of an arc",
+"p": [
+"4",
+"1",
+"1"
+]
+},
+{
+"k": 12,
+"formula": "F8 E17 260-1(10)",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, -1, 1), g4.p, g7.p, (1, 1, 1))",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"5",
+"1",
+"1"
+]
+},
+{
+"k": 12,
+"formula": "F8 E17 341-1(10)",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, -1, 1), g4.p, g7.p, (1, 1, 1))",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"2",
+"1",
+"1"
+]
+},
+{
+"k": 12,
+"formula": "F8 E18 2141-(12)",
+"cls": "26 |12|2-x4,2+x3,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g4.p)",
+"kind": "p on a mirror",
+"where": "arc",
+"p": [
+"8",
+"1",
+"1"
+]
+},
+{
+"k": 12,
+"formula": "F8 E18 2222-(12)",
+"cls": "26 |12|2-x4,2+x3,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g2.p)",
+"kind": "p on a mirror",
+"where": "point of an arc",
+"p": [
+"2",
+"2",
+"1"
+]
+},
+{
+"k": 12,
+"formula": "F9 E17 234-127",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, 1, -1), g6.p, (1, -1, -1), g2.p)",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"8",
+"3",
+"1"
+]
+},
+{
+"k": 12,
+"formula": "F9 E18 1143-119",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, 1, -1), g6.p, (1, -1, -1), g2.p)",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"12",
+"5",
+"2"
+]
+},
+{
+"k": 12,
+"formula": "F9 E19 1242-10(11)",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, 1, -1), g6.p, (1, -1, -1), g2.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"16",
+"7",
+"3"
+]
+},
+{
+"k": 12,
+"formula": "F9 E19 351-10(11)",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, 1, -1), g6.p, (1, -1, -1), g2.p)",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"12",
+"3",
+"1"
+]
+},
+{
+"k": 12,
+"formula": "F9 E20 1503-1(12)",
+"cls": "27 |12|2+x3,3+x8",
+"symbol": "(p, (1, -1, 1), g4.p, g7.p, (1, 1, 1))",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"7",
+"2",
+"2"
+]
+},
+{
+"k": 12,
+"formula": "F9 E21 102204-(14)",
+"cls": "26 |12|2-x4,2+x3,3+x2,6-x2",
+"symbol": "(p, (-1, -1, -1), g4.p)",
+"kind": "p on a mirror",
+"where": "point of an arc",
+"p": [
+"3",
+"2",
+"2"
+]
+},
+{
+"k": 24,
+"formula": "F6 E10 24-24",
+"cls": "29 |24|2-x4,2+x3,3+x8,6-x8",
+"symbol": "(p, (0, 1, 0), g18.p, (1, 1, -1))",
+"kind": "p on a mirror",
+"where": "point of an arc",
+"p": [
+"2",
+"1",
+"0"
+]
+},
+{
+"k": 24,
+"formula": "F6 E11 123-16",
+"cls": "29 |24|2-x4,2+x3,3+x8,6-x8",
+"symbol": "(p, (0, 1, 0), g18.p, (1, 1, -1))",
+"kind": "p on a mirror",
+"where": "point of an arc",
+"p": [
+"3",
+"2",
+"0"
+]
+},
+{
+"k": 24,
+"formula": "F7 E13 133-26",
+"cls": "30 |24|2+x9,3+x8,4+x6",
+"symbol": "(p, (1, 0, 0), g6.p, (1, -1, 1), g22.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"4",
+"1",
+"1"
+]
+},
+{
+"k": 24,
+"formula": "F7 E14 151-18",
+"cls": "30 |24|2+x9,3+x8,4+x6",
+"symbol": "(p, (1, 0, 0), g6.p, (1, -1, 1), g22.p)",
+"kind": "generic p",
+"where": "point of an arc",
+"p": [
+"3",
+"1",
+"1"
+]
+},
+{
+"k": 24,
+"formula": "F7 E14 232-18",
+"cls": "29 |24|2-x4,2+x3,3+x8,6-x8",
+"symbol": "(p, (0, 1, 0), g18.p, (1, 1, -1))",
+"kind": "p on a mirror",
+"where": "point of an arc",
+"p": [
+"3",
+"1",
+"0"
+]
+},
+{
+"k": 24,
+"formula": "F8 E14 125-125",
+"cls": "30 |24|2+x9,3+x8,4+x6",
+"symbol": "(p, (1, 0, 0), g6.p, g15.p, (1, 1, 1))",
+"kind": "generic p",
+"where": "arc inside an open cell",
+"p": [
+"8",
+"3",
+"1"
+]
+},
+{
+"k": 24,
+"formula": "F8 E16 1052-109",
+"cls": "30 |24|2+x9,3+x8,4+x6",
+"symbol": "(p, (1, 0, 0), g6.p, g15.p, (1, 1, 1))",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"20",
+"8",
+"3"
+]
+},
+{
+"k": 24,
+"formula": "F8 E17 2123-1(10)",
+"cls": "30 |24|2+x9,3+x8,4+x6",
+"symbol": "(p, (1, 0, 0), g6.p, (1, -1, 1), g22.p)",
+"kind": "generic p",
+"where": "arc",
+"p": [
+"8",
+"1",
+"1"
+]
+},
+{
+"k": 24,
+"formula": "F9 E19 3024-10(11)",
+"cls": "30 |24|2+x9,3+x8,4+x6",
+"symbol": "(p, (1, 0, 0), g6.p, g15.p, (1, 1, 1))",
+"kind": "generic p",
+"where": "open cell",
+"p": [
+"20",
+"7",
+"2"
+]
+}
+],
+"machine_not_in_list": [],
+"hand_not_in_machine": [],
+"ok": true
+}

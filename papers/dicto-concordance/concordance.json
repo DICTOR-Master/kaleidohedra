@@ -15406,12 +15406,12 @@
     "last_looked": "2026-12-29 (in a candidate tie)"
    },
    {
-    "what": "Division completeness: machine enumeration of the one-free-orbit families per subgroup (now a hand derivation from the Euler count)",
-    "where": "studies/2026-12-28-goldberg-division-atlas (README \"Division completeness (Fable, 29 Dec)\", scripts/dc_*.py)",
-    "since": "2026-12-29 (Claude, Fable study)",
-    "why": "needs a cell decomposition of the free point's position first; the weakest link of the proof (the orientation fault was of this kind)",
-    "unpark_when": "a cell-decomposition routine for a symbolic point on the sphere under a point group",
-    "last_looked": "2026-12-29 (in a candidate tie)"
+    "what": "Division completeness: machine enumeration of the wedge and half-space classes (H, L-A, L-B, L-C), still by Lemma 3 by hand",
+    "where": "studies/2026-12-28-goldberg-division-atlas (README \"Division completeness: machine enumeration (sphere cells, 29 Dec)\", scope 1)",
+    "since": "2026-12-29 (Claude, sphere cells step)",
+    "why": "a wedge has two opposite corners, so the convex-polygon symbols of dc_symbols.py do not apply; the polygon families (F1, F2, F3) are machine-enumerated and confirm the 163 and 73 lists",
+    "unpark_when": "a symbol calculus for lunes, or a doubt about a wedge row",
+    "last_looked": "2026-12-29"
    },
    {
     "what": "Division completeness in Lean (central planar cuts, Euler count, family list, Theorems A and B on 8-XXXVI)",
@@ -15421,19 +15421,20 @@
     "unpark_when": "spherical polygon tilings in the library, or a decision to formalise them for the Goldberg book"
    },
    {
-    "what": "Archimedean stretches in general directions (mirror-plane and other non-axis directions; #49's direction sphere)",
-    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done\")",
-    "since": "2026-12-29 (Claude, from the stretches study of 28 Dec)",
-    "why": "general directions give a continuum; needs the finitely many face-structure types of the direction sphere per solid first",
-    "unpark_when": "a routine for the face-structure cells of the direction sphere of a polytope",
-    "last_looked": "2026-12-29 (in a candidate tie)"
+    "what": "General-direction stretches of the truncated octahedron, truncated cuboctahedron and truncated icosidodecahedron: the exceptional directions (measure zero in each cell) where an accidental dihedral-angle relation could allow a tiling by other motions",
+    "where": "studies/2026-12-28-archimedean-stretches (README \"General directions (sphere cells, 29 Dec)\")",
+    "since": "2026-12-29 (Claude, sphere cells step)",
+    "why": "each relation is a transcendental equation in the direction (arccosines summing to a multiple of pi); translation tilings are fully excluded, other motions only for almost every direction",
+    "unpark_when": "a method for the solution sets of such angle relations on a cell, or a use for one of these solids",
+    "last_looked": "2026-12-29"
    },
    {
     "what": "Archimedean caps in positions not fixed by symmetry (only #49's cube position is listed among them; the others are continuous families)",
-    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done\")",
+    "where": "studies/2026-12-28-archimedean-stretches (README \"General directions (sphere cells, 29 Dec)\", last part; \"Not done\")",
     "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
-    "why": "three turning angles of the triangle or tetrahedron give a continuum; needs the finitely many face-structure types first",
-    "unpark_when": "the routine for the face-structure cells of the direction sphere (row above) exists; extend it to the rotation space"
+    "why": "the direction-sphere routine exists (29 Dec) but does not carry over: with three turning angles the walls are quadric surfaces in rotation space, not great circles",
+    "unpark_when": "an exact cell decomposition of an arrangement of quadrics in rotation space (or a decision to do the one-parameter families, K turned about one axis, which the present tools reach)",
+    "last_looked": "2026-12-29 (sphere cells step)"
    },
    {
     "what": "Archimedean caps: space-filling tests of the nine Dehn-zero cap solids that pass the edge-angle test (six three-caps of the cube, one three-cap of the truncated octahedron, two four-caps of the truncated tetrahedron)",
