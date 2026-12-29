@@ -663,3 +663,9 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   Exact check (scripts/trd_vs_12vi.py, 2790ea5e6): the TRD is 12-VI itself, member d = L/2 (L = hexagon side/sqrt2); Goldberg's
   12-VI-0 is the REDUCED trapezo-rhombic dodecahedron (d = L end, 21 edges). Fixed in concordance.py, goldberg-concordance.json,
   goldberg-builds.json; the world module picks it up at its next regenerate.
+
+- 29 Dec 2026 21:37: p1v4comp1 killed a third time (NanoDa 41.5 GB resident). Cause found: the compute host's /tmp is RAM
+  (tmpfs) and held 15 GB of lean4export dumps (tmp.XX*, 62 files from 20-29 Dec) left by comparator runs that were killed or
+  did not clean up; with them the host had ~39 GB available, below NanoDa's need. Resolution: deleted the 62 export dumps (each
+  checked to be a lean4export file open by no process); host 54 GB available; comparator rerun alone. Guard: after every
+  comparator/gate job, remove lean4export dumps in /tmp not open by a process (followups line).
