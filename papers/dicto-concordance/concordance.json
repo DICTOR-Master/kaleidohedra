@@ -15292,7 +15292,7 @@
     "why": "until another hopeful piece",
     "unpark_when": "a new hopeful keyed piece",
     "gap": "aim-one-piece-any-stacking",
-    "last_looked": "2026-12-29"
+    "last_looked": "2026-12-29 (tie 8, studies/2026-12-29-keyed-heptahedron, b23395b3a: the bridge goes over to the regular heptahedron as a marked set, 56 marked heptahedra for what 7 marked RDs carry, strongly aperiodic by Kamenetsky's Theorem A, all layers c; one keyed heptahedron has 6 states per position against 168 needed; exact bump keying of the 56 not run; not a hopeful piece, stays parked)"
    },
    {
     "what": "keying search",
@@ -15301,7 +15301,7 @@
     "why": "\"until another hopeful piece comes to us\"",
     "unpark_when": "a new hopeful keyed piece",
     "gap": "aim-one-piece-any-stacking",
-    "last_looked": "2026-12-29"
+    "last_looked": "2026-12-29 (tie 8, studies/2026-12-29-keyed-heptahedron, b23395b3a: one keyed regular heptahedron forces cubic, forces hexagonal, or allows every stacking exactly once; every layer-pinned key has a periodic tiling; a mixed or non-periodic word forced is not decided beyond the layer-pinned and all-pieces-alike keys; no hopeful piece, stays parked)"
    },
    {
     "what": "Fullerene-Amber Cell as keyed piece",
@@ -15310,7 +15310,7 @@
     "why": "study says it is not the piece",
     "unpark_when": "a new hopeful keyed piece",
     "gap": "aim-one-piece-any-stacking",
-    "last_looked": "2026-12-29"
+    "last_looked": "2026-12-29 (tie 8, studies/2026-12-29-keyed-heptahedron, b23395b3a: the regular heptahedron is not shown to be a hopeful keyed piece; trigger not met, stays parked)"
    },
    {
     "what": "printing the Aequus Vacuus scutoids (0.5 mm gap)",
@@ -15328,7 +15328,7 @@
     "why": "capacity bound of 12 Nov",
     "unpark_when": "a piece with more states per site",
     "gap": "aim-one-piece-any-stacking",
-    "last_looked": "2026-12-29"
+    "last_looked": "2026-12-29 (tie 8, studies/2026-12-29-keyed-heptahedron, b23395b3a: the regular heptahedron does not exceed the 48-state bound: 6 states per pinned piece, 36 per RD volume; free corners give at most 576 coupled choices, below the 2160 of the certified marking; stays parked)"
    },
    {
     "what": "heptahedra placement on cube outside: one size CLOSED 29 Dec (impossible; studies/2026-12-29-cube-one-heptahedron); other sizes parked as before",
@@ -15552,6 +15552,19 @@
     "study": "studies/2026-12-29-heptahedra-4d-growth",
     "since": "2026-12-29",
     "outcome": "4D growth defined and proved round all six regular polytopes: the piece is the 4-simplex cut at its four outer corners by a half (#126 Proposition 9(a); 4 heptahedra, 4 tetrahedra, 1 octahedron as cells), whole shells of N(d+1)(d+2)(2d+3)/6 pieces (N = 5, 16, 192, 192, 600, 7200; square pyramidal numbers), filling space. New law: the squares of the cuts sum to one (Dehn–Hadwiger invariant (1 − Σc²) D(T)), which with disjoint corners leaves only the half cut; forced for the 5-cell and 600-cell, nothing forced for the other four (D(T) = 0). Shadow and section: the 3D whole-shell growth of T, O, I is the shadow of the regular piece grown on the cell hyperplanes through a vertex (every shell), and the 4D growth cut along the wall hypersurface s = 1/2 and projected gives the whole shells of all five heptahedra (T, O, I at vertices of the 5-cell, 16-cell, 600-cell; C, O, D at cells of the tesseract, 24-cell, 120-cell), scaled 3/4; that hypersurface is bent, except for the 16-cell where it is the flat slice at a quarter height; DICTO's flat slices of the 600-cell are not made of heptahedra. Counts: corners per whole shell and of the filled build by closed formulas, not in the OEIS (56 searches); scaled-polytope corners are multiples of known sequences (A004068, A005900, A008412, A004006). Ogdoecontahedron: no slice (1,187) and no shadow (15) of the uniform polytopes of the 600-cell family has 102 corners, exact. Not done: angle sequence of the 4D shells; cuts with overlapping corners."
+   },
+   {
+    "ties": [
+     "exact keying of the RD bridge (parked 12 Nov)",
+     "keying search for a hopeful piece (parked 12 Nov)",
+     "Fullerene-Amber Cell as keyed piece (parked 21 Nov)",
+     "search capped by the 48-state capacity bound (parked 4 Dec)",
+     "#127 One Piece in Every Diamond Stacking",
+     "aim: one piece, any stacking"
+    ],
+    "study": "studies/2026-12-29-keyed-heptahedron",
+    "since": "2026-12-29",
+    "outcome": "tie 8 (b23395b3a), exact. One keyed regular heptahedron: cubic forced (7 bumps, 7 dents, the regular tiling its only tiling); hexagonal forced (#127's all-h tiling its only tiling); every c/h word exactly once (a key whose tilings correspond one-to-one to the words). Impossible for layer-pinned keys: a forced word with both letters, a forced non-periodic word, #127's own family as the exact set (22 achievable sets per design, computed). A tiling with all pieces alike has a constant word. Not decided: a mixed or non-periodic word forced by keys outside those classes (needs pieces in two roles; needs layers that never repeat in their plane). 48-state bound not exceeded (6 per pinned piece, 36 per RD volume). RD bridge: 56 marked heptahedra for 7 marked RDs, strongly aperiodic by Kamenetsky's Theorem A, not one piece (168 states needed, 6 available). Also: with cubic cores the plain piece's tilings are the dimer coverings of two diamond networks (272 and 7 515 136 per network on the tori n = 2, 3). All four parked rows stay parked."
    }
   ],
   "candidates_note": "Untied loose ends are the parked rows (c['parked']['rows']) and the open gaps; candidate ties (two loose ends that could become one study) are proposed to DICTO, never started without his yes.",
