@@ -130,3 +130,44 @@ Page g10m-5-5, overlays in results/refit/ (red = our exact piece at the fitted v
 | 10-XX (VISIBLE) | 4.17 px = 2.98 % | the grey inner edges have no red partner |
 Verdict: the four stay NOT MATCHED, now by a method that recovers known answers (single-view tests 24 of 24) and matches the
 real control on the same page. No new freedom added (no-margin-stacking rule).
+
+## 29 Dec 2026: 10-XXIII fills space
+
+**Goldberg's words** (1982, p. 44, caption, read from the page image g10m-6-6): "10-XXIII. 10144-48, 20 edges, 1/2 of 11-faced
+cluster of four 7-XXVII (two opposite-hand). (20 arêtes, 1/2 d'un assemblage à onze faces fait de quatre 7-XXVII, deux
+enantiamorphes)." Text p. 41: "Four 7-XXVII (two-opposite-hand) can be combined by joining lateral faces and bases to produce an
+eleven-faced space-filler, 74-74. This polyhedron has an axis of symmetry. One class of plane cuts through this axis divides it into
+two congruent nine-faced space-fillers. Another family of cutting planes produces eight-faced space-fillers, 143-36, not previously
+reported, now designated as 8-XXXIX, F 235 ... Still another family divides it into two-congruent space-fillers shown as 10-XXIII
+(10 144-48)." Figure: a hexagonal outline; the lower part drawn solid (the kept half), the upper part dashed (the other half), the
+cut a straight line across the middle; inside the solid part a V of two edges from the lowest corner.
+
+**Rebuilt** (scripts/x23_halves.py, results/x23_halves.out, FINAL ok; exact). Part III's pinwheel eighth P = pin f of the cube
+[-1,1]^3 (corners (1-2f, 1, -1), (1, 2f-1, -1), (0, 0, 0), (1, 1, 0), (1, 1-2f, 1), (1, 1, -1), (0, 0, -1)), its mirror images in
+the cube faces x = 1 and z = -1 and in both: the union has volume 4 vol P (convex), 11 faces, 20 edges, 74-74, at f = 1/8, 1/6,
+1/4, 1/3, 3/8 (at f = 1/2 the eighth has six faces: control). At f = 1/4 its corners are exactly Part V's p5union0
+(P5Join.lean p5u0Corners). Its symmetries: the mirrors x = 1, z = -1 and the half-turn (2 - x, y, -2 - z) about the axis
+{x = 1, z = -1}. Seen from the axis, the corners lie only in the four directions of the planes with normals (1, 0, -1), (1, 0, 0),
+(1, 0, 1), (0, 0, 1), so these are the only critical planes, and one plane per open sector gives the complete list of halves:
+normal (1, 0, 0): 125-44 (two 7-XXVII); (0, 0, 1): 135-54 = 9-XXI; (1, 0, +-1): 143-36 = Goldberg's 8-XXXIX; (a, 0, b) with
+0 < |b| < |a|: 153-46 = 9-XXII; **0 < |a| < |b|: 10144-48 = 10-XXIII**, 10 faces (one heptagon, one pentagon, four quadrilaterals,
+four triangles), 20 edges, 12 corners (four of degree four), volume half of the cluster, at every member tested. Example: x - 2z <= 3
+at f = 1/4, corners (0, 0, -3/2), (0, 0, 0), (1/3, 2/3, -4/3), (1/2, 1, -1), (3/5, 1, -6/5), (1, -1/2, -1), (1, 1/2, 1), (1, 1, 0),
+(7/5, 1, -4/5), (5/3, 2/3, -2/3), (2, 0, -1/2), (2, 0, 0). Goldberg's row agrees cell by cell; the half-turn exchanges the halves.
+
+**Fills space: proved.** (1) Lean, at f = 1/4: p5union0_fillsSpace (Part V, P5Join.lean, certificate p5u0Cert checked by
+decide +kernel: the eight symmetries of the central prism, lattice (2, -2, 0), (2, 2, 0), (0, 0, 4)); the half-turn p5u0S carries
+p5union0 onto itself and turns the normal (1, 0, -2) over, so fillsSpace_half gives the half x - 2z <= 3, exactly as
+goldberg9XXII_fillsSpace does for 2x - z <= 3. The five-line theorem goldberg10XXIII_fillsSpace is not written or built here
+(no Lean builds in this step). (2) Every 0 < f < 1/2, by hand: the eight pieces of Part III's tiling T1 (quarter turns about z,
+half-turns about x) tile the cube (x23_halves.py, exact; Lean Hepta7XXVII for every f); reflected in the cube faces, the cubes and
+their pieces tile space; the tiles are g w P with w in the reflection group W and g in T1's eight motions, each tile once, and
+g normalizes W, so grouping each tile with its images in the two cube faces that g carries x = 1, z = -1 to partitions the
+tiling into copies of g(74-74). Hence 74-74 fills space and each half through its axis does.
+**What went wrong before:** Section 4.4 and Section 6 of the paper (#141) and the rows cluster_lattice.py, cluster_search2.py above
+record the tiling of 74-74 as open; Part V had proved it on 23 Dec (RECHECK-LEDGER, 29 Dec). The paper needs a new version.
+**World:** kaleidohedra goldberg-world, scripts/goldberg_rest.py entry 10-XXIII (corners from Lean p5u0Corners and the plane
+x - 2z = 3; certificate from gen_p5_join.py's copies, exact, passes; controls 9-XXII's plane, the diagonal plane and a translated
+second half all fail), src/app/goldberg-data-parts.js regenerated (commit 946c83d5d, not pushed).
+**Drawing:** still UNDECIDED (no overlay made in this step). The hexagonal outline is what 74-74 shows seen near its axis
+direction y (its projection on the xz-plane is the hexagon (-1, +-1), (0, +-2), (1, +-1) about the axis); not a verdict.

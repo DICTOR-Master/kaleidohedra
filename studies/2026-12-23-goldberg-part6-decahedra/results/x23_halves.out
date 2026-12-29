@@ -1,0 +1,66 @@
+f = 1/4: eighth (7, 12, '34-34') vol 1; T1 tiles the cube exactly: True; union of four: vol 4 (convex: True) (11, 20, '74-74'); corners = Lean p5u0Corners: True
+   critical normals (a corner on the plane): [('1', '-1'), ('1', '0'), ('1', '1'), ('0', '1')]
+   critical normal (1, 0, -1): 8 faces, 15 edges, 143-36; vol 2; the half-turn exchanges the halves: True
+   sector   normal (2, 0, -1): 9 faces, 17 edges, 153-46; vol 2; the half-turn exchanges the halves: True
+   critical normal (1, 0, 0): 8 faces, 14 edges, 125-44; vol 2; the half-turn exchanges the halves: True
+   sector   normal (2, 0, 1): 9 faces, 17 edges, 153-46; vol 2; the half-turn exchanges the halves: True
+   critical normal (1, 0, 1): 8 faces, 15 edges, 143-36; vol 2; the half-turn exchanges the halves: True
+   sector   normal (1, 0, 2): 10 faces, 20 edges, 10144-48; vol 2; the half-turn exchanges the halves: True
+   critical normal (0, 0, 1): 9 faces, 16 edges, 135-54; vol 2; the half-turn exchanges the halves: True
+   sector   normal (-1, 0, 2): 10 faces, 20 edges, 10144-48; vol 2; the half-turn exchanges the halves: True
+   check normal (1, 0, -2): 10144-48, 20 edges; expected 10144-48: True
+   check normal (2, 0, -1): 153-46, 17 edges; expected 153-46: True
+   check normal (51, 0, 52): 10144-48, 20 edges; expected 10144-48: True
+   10-XXIII = cluster with x - 2z <= 3, corners: [('0', '0', '-3/2'), ('0', '0', '0'), ('1/3', '2/3', '-4/3'), ('1/2', '1', '-1'), ('3/5', '1', '-6/5'), ('1', '-1/2', '-1'), ('1', '1/2', '1'), ('1', '1', '0'), ('7/5', '1', '-4/5'), ('5/3', '2/3', '-2/3'), ('2', '0', '-1/2'), ('2', '0', '0')]
+      face 4 [('0', '0', '-3/2'), ('0', '0', '0'), ('1/2', '1', '-1'), ('1/3', '2/3', '-4/3')]
+      face 3 [('0', '0', '-3/2'), ('0', '0', '0'), ('1', '-1/2', '-1')]
+      face 3 [('1/2', '1', '-1'), ('1/3', '2/3', '-4/3'), ('3/5', '1', '-6/5')]
+      face 4 [('0', '0', '0'), ('1', '1', '0'), ('1', '1/2', '1'), ('1/2', '1', '-1')]
+      face 4 [('0', '0', '0'), ('1', '-1/2', '-1'), ('1', '1/2', '1'), ('2', '0', '0')]
+      face 4 [('1', '1', '0'), ('1/2', '1', '-1'), ('3/5', '1', '-6/5'), ('7/5', '1', '-4/5')]
+      face 3 [('1', '-1/2', '-1'), ('2', '0', '-1/2'), ('2', '0', '0')]
+      face 5 [('1', '1', '0'), ('1', '1/2', '1'), ('2', '0', '0'), ('5/3', '2/3', '-2/3'), ('7/5', '1', '-4/5')]
+      face 3 [('2', '0', '-1/2'), ('2', '0', '0'), ('5/3', '2/3', '-2/3')]
+      face 7 [('0', '0', '-3/2'), ('1', '-1/2', '-1'), ('1/3', '2/3', '-4/3'), ('2', '0', '-1/2'), ('3/5', '1', '-6/5'), ('5/3', '2/3', '-2/3'), ('7/5', '1', '-4/5')]
+f = 1/8: eighth (7, 12, '34-34') vol 1; T1 tiles the cube exactly: True; union of four: vol 4 (convex: True) (11, 20, '74-74')
+   critical normals (a corner on the plane): [('1', '-1'), ('1', '0'), ('1', '1'), ('0', '1')]
+   critical normal (1, 0, -1): 8 faces, 15 edges, 143-36; vol 2; the half-turn exchanges the halves: True
+   sector   normal (2, 0, -1): 9 faces, 17 edges, 153-46; vol 2; the half-turn exchanges the halves: True
+   critical normal (1, 0, 0): 8 faces, 14 edges, 125-44; vol 2; the half-turn exchanges the halves: True
+   sector   normal (2, 0, 1): 9 faces, 17 edges, 153-46; vol 2; the half-turn exchanges the halves: True
+   critical normal (1, 0, 1): 8 faces, 15 edges, 143-36; vol 2; the half-turn exchanges the halves: True
+   sector   normal (1, 0, 2): 10 faces, 20 edges, 10144-48; vol 2; the half-turn exchanges the halves: True
+   critical normal (0, 0, 1): 9 faces, 16 edges, 135-54; vol 2; the half-turn exchanges the halves: True
+   sector   normal (-1, 0, 2): 10 faces, 20 edges, 10144-48; vol 2; the half-turn exchanges the halves: True
+f = 1/6: eighth (7, 12, '34-34') vol 1; T1 tiles the cube exactly: True; union of four: vol 4 (convex: True) (11, 20, '74-74')
+   critical normals (a corner on the plane): [('1', '-1'), ('1', '0'), ('1', '1'), ('0', '1')]
+   critical normal (1, 0, -1): 8 faces, 15 edges, 143-36; vol 2; the half-turn exchanges the halves: True
+   sector   normal (2, 0, -1): 9 faces, 17 edges, 153-46; vol 2; the half-turn exchanges the halves: True
+   critical normal (1, 0, 0): 8 faces, 14 edges, 125-44; vol 2; the half-turn exchanges the halves: True
+   sector   normal (2, 0, 1): 9 faces, 17 edges, 153-46; vol 2; the half-turn exchanges the halves: True
+   critical normal (1, 0, 1): 8 faces, 15 edges, 143-36; vol 2; the half-turn exchanges the halves: True
+   sector   normal (1, 0, 2): 10 faces, 20 edges, 10144-48; vol 2; the half-turn exchanges the halves: True
+   critical normal (0, 0, 1): 9 faces, 16 edges, 135-54; vol 2; the half-turn exchanges the halves: True
+   sector   normal (-1, 0, 2): 10 faces, 20 edges, 10144-48; vol 2; the half-turn exchanges the halves: True
+f = 1/3: eighth (7, 12, '34-34') vol 1; T1 tiles the cube exactly: True; union of four: vol 4 (convex: True) (11, 20, '74-74')
+   critical normals (a corner on the plane): [('1', '-1'), ('1', '0'), ('1', '1'), ('0', '1')]
+   critical normal (1, 0, -1): 8 faces, 15 edges, 143-36; vol 2; the half-turn exchanges the halves: True
+   sector   normal (2, 0, -1): 9 faces, 17 edges, 153-46; vol 2; the half-turn exchanges the halves: True
+   critical normal (1, 0, 0): 8 faces, 14 edges, 125-44; vol 2; the half-turn exchanges the halves: True
+   sector   normal (2, 0, 1): 9 faces, 17 edges, 153-46; vol 2; the half-turn exchanges the halves: True
+   critical normal (1, 0, 1): 8 faces, 15 edges, 143-36; vol 2; the half-turn exchanges the halves: True
+   sector   normal (1, 0, 2): 10 faces, 20 edges, 10144-48; vol 2; the half-turn exchanges the halves: True
+   critical normal (0, 0, 1): 9 faces, 16 edges, 135-54; vol 2; the half-turn exchanges the halves: True
+   sector   normal (-1, 0, 2): 10 faces, 20 edges, 10144-48; vol 2; the half-turn exchanges the halves: True
+f = 3/8: eighth (7, 12, '34-34') vol 1; T1 tiles the cube exactly: True; union of four: vol 4 (convex: True) (11, 20, '74-74')
+   critical normals (a corner on the plane): [('1', '-1'), ('1', '0'), ('1', '1'), ('0', '1')]
+   critical normal (1, 0, -1): 8 faces, 15 edges, 143-36; vol 2; the half-turn exchanges the halves: True
+   sector   normal (2, 0, -1): 9 faces, 17 edges, 153-46; vol 2; the half-turn exchanges the halves: True
+   critical normal (1, 0, 0): 8 faces, 14 edges, 125-44; vol 2; the half-turn exchanges the halves: True
+   sector   normal (2, 0, 1): 9 faces, 17 edges, 153-46; vol 2; the half-turn exchanges the halves: True
+   critical normal (1, 0, 1): 8 faces, 15 edges, 143-36; vol 2; the half-turn exchanges the halves: True
+   sector   normal (1, 0, 2): 10 faces, 20 edges, 10144-48; vol 2; the half-turn exchanges the halves: True
+   critical normal (0, 0, 1): 9 faces, 16 edges, 135-54; vol 2; the half-turn exchanges the halves: True
+   sector   normal (-1, 0, 2): 10 faces, 20 edges, 10144-48; vol 2; the half-turn exchanges the halves: True
+f = 1/2: the eighth has 6 faces (6, 11, '42-16') (not 7-XXVII: the family ends here; control)
+FINAL ok
