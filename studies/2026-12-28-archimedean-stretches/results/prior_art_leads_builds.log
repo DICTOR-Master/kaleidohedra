@@ -1,0 +1,190 @@
+lead row 9: cube, ⊥ 3-fold axis, corners in mirror planes (#49's position); F=11 V=15; row 3062-3(12); exact symmetry order 6; antiparallel face pairs 4; parallel edge classes [5, 5, 5, 3, 3, 3]; centrally symmetric False
+lead row 10: cube, in a mirror plane ⊥ 4-fold axis, one corner on a 4-fold axis; F=8 V=12; row 2060-(12); exact symmetry order 4; antiparallel face pairs 3; parallel edge classes [6, 4, 4, 2, 2]; centrally symmetric False
+lead row 11: cube, in a mirror plane ⊥ 4-fold axis, one corner on a 2-fold axis; F=9 V=14; row 20070-(14); exact symmetry order 4; antiparallel face pairs 3; parallel edge classes [7, 4, 4, 2, 2, 2]; centrally symmetric False
+lead row 12: cube, in a mirror plane ⊥ 2-fold axis, one corner on a 4-fold axis; F=12 V=16; row 1290-4(12); exact symmetry order 4; antiparallel face pairs 4; parallel edge classes [6, 6, 6, 3, 3, 2]; centrally symmetric False
+lead row 13: cube, in a mirror plane ⊥ 2-fold axis, one corner on a 2-fold axis; F=12 V=14; row (12)0-68; exact symmetry order 4; antiparallel face pairs 4; parallel edge classes [6, 6, 6, 3, 3]; centrally symmetric False
+lead row 53: truncated tetrahedron, one 3-fold axis on a 3-fold axis, mirror planes shared; corner towards hexagon; F=14 V=18; row 4064-6(12); exact symmetry order 6; antiparallel face pairs 4; parallel edge classes [5, 5, 5, 3, 3, 3, 2, 2, 2]; centrally symmetric False
+lead row 75: truncated octahedron, ⊥ 3-fold axis, corners in mirror planes (#49's position); F=14 V=24; row 8060-(24); exact symmetry order 6; antiparallel face pairs 7; parallel edge classes [6, 6, 6, 6, 6, 6]; centrally symmetric False
+control lead 9: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 10: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 11: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 12: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 13: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 53: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 75: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+8-I example                                                F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 4; parallel edge classes [6, 4, 4, 4]; centrally symmetric True; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+8-II example                                               F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 1; parallel edge classes [6, 2, 2, 2, 2, 2, 2]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+8-III example                                              F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 4; parallel edge classes [6, 4, 4, 4]; centrally symmetric True; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+8-I-s example                                              F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 1; parallel edge classes [6, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+8-I-s-0 example                                            F=8 V=11 2042-1(10)
+8-I-1 mid                                                  F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 3; parallel edge classes [6, 2, 2, 2, 2, 2, 2]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+8-I-1 lo+                                                  F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 3; parallel edge classes [6, 2, 2, 2, 2, 2, 2]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+8-I-2 example                                              F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 3; parallel edge classes [6, 2, 2, 2, 2, 2, 2]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+8-I-1-0 example                                            F=8 V=11 2042-1(10)
+8-IV example                                               F=8 V=12 2222-(12)
+8-V mid                                                    F=8 V=6 8-60
+8-V lo+                                                    F=8 V=6 8-60
+8-VI example                                               F=8 V=12 440-(12)
+8-VI-0 example                                             F=8 V=8 44-44
+8-VII-1 mid                                                F=8 V=9 143-36
+8-VII-1 lo+                                                F=8 V=9 143-36
+8-VII-2 mid                                                F=8 V=9 143-36
+8-VII-2 lo+                                                F=8 V=9 143-36
+8-VII-3 mid                                                F=8 V=9 143-36
+8-VII-3 lo+                                                F=8 V=9 143-36
+8-VIII example                                             F=8 V=10 1052-28
+8-IX mid                                                   F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 2; parallel edge classes [4, 4, 4, 3, 3]; centrally symmetric False; its largest parallel edge class (4 edges) can go to parallel edges of the lead: True
+8-IX lo+                                                   F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 2; parallel edge classes [4, 4, 4, 3, 3]; centrally symmetric False; its largest parallel edge class (4 edges) can go to parallel edges of the lead: True
+8-X example                                                F=8 V=10 1052-109
+8-XI example                                               F=8 V=9 143-117
+8-XII example                                              F=8 V=8 44-44
+8-XIII mid                                                 F=8 V=9 143-36
+8-XIII lo+                                                 F=8 V=9 143-36
+8-XVI example                                              F=8 V=10 1214-28
+8-XVIII example                                            F=8 V=10 1214-28
+8-XIX example                                              F=8 V=12 440-(12)
+8-XXXI example                                             F=8 V=10 161-28
+8-XXI example                                              F=8 V=8 125-44
+8-XXII example                                             F=8 V=8 125-44
+8-XXIII example                                            F=8 V=8 125-44
+8-XXI-1 example                                            F=8 V=10 1052-28
+8-XXII-1 example                                           F=8 V=10 1052-28
+8-XXIII-1 example                                          F=8 V=10 1052-28
+8-XXIV mid                                                 F=8 V=11 2204-1(10)
+8-XXIV lo+                                                 F=8 V=11 2204-1(10)
+8-XXV example                                              F=8 V=11 2204-1(10)
+8-XXVI example                                             F=8 V=11 2204-1(10)
+8-XXIX example                                             F=8 V=9 1034-36
+8-XXXII mid                                                F=8 V=9 143-36
+8-XXXII lo+                                                F=8 V=9 143-36
+8-XXXIII mid                                               F=8 V=9 224-36
+8-XXXIII lo+                                               F=8 V=9 224-36
+8-XXXIV example                                            F=8 V=8 125-44
+8-XXXV example                                             F=8 V=7 26-52
+6-I example                                                F=6 V=8 60-8
+6-II-1 mid                                                 F=6 V=8 60-8
+6-II-1 lo+                                                 F=6 V=8 60-8
+6-II-0 mid                                                 F=6 V=7 42-16
+6-II-0 lo+                                                 F=6 V=7 42-16
+6-III-1 mid                                                F=6 V=8 60-8
+6-III-1 lo+                                                F=6 V=8 60-8
+6-III-0 mid                                                F=6 V=7 42-16
+6-III-0 lo+                                                F=6 V=7 42-16
+6-IV-1 mid                                                 F=6 V=8 60-8
+6-IV-1 lo+                                                 F=6 V=8 60-8
+6-IV-0 mid                                                 F=6 V=7 42-16
+6-IV-0 lo+                                                 F=6 V=7 42-16
+6-V-1 mid                                                  F=6 V=8 60-8
+6-V-1 lo+                                                  F=6 V=8 60-8
+6-V-0 mid                                                  F=6 V=7 42-16
+6-V-0 lo+                                                  F=6 V=7 42-16
+6-VI example                                               F=6 V=5 6-32
+6-VII example                                              F=6 V=8 222-8
+6-VIII mid                                                 F=6 V=7 123-16
+6-VIII lo+                                                 F=6 V=7 123-16
+6-IX example                                               F=6 V=5 6-32
+6-X mid                                                    F=6 V=6 24-24
+6-X lo+                                                    F=6 V=6 24-24
+6-XI mid                                                   F=6 V=5 6-32
+6-XI lo+                                                   F=6 V=5 6-32
+6-XII example                                              F=6 V=8 60-8
+6-XIII example                                             F=6 V=8 222-8
+6-XIV mid                                                  F=6 V=7 123-16
+6-XIV lo+                                                  F=6 V=7 123-16
+6-XV mid                                                   F=6 V=8 222-8
+6-XV lo+                                                   F=6 V=8 222-8
+6-XVI example                                              F=6 V=5 6-32
+6-XVII mid                                                 F=6 V=6 24-24
+6-XVII lo+                                                 F=6 V=6 24-24
+6-XVIII example                                            F=6 V=8 222-8
+6-XIX example                                              F=6 V=8 222-8
+6-XX example                                               F=6 V=5 6-32
+6-XX-0 mid                                                 F=6 V=5 6-32
+6-XX-0 lo+                                                 F=6 V=5 6-32
+6-XXI mid                                                  F=6 V=8 60-8
+6-XXI lo+                                                  F=6 V=8 60-8
+7-I example                                                F=7 V=10 250-(10)
+7-II example                                               F=7 V=10 250-(10)
+7-III mid                                                  F=7 V=10 250-(10)
+7-III lo+                                                  F=7 V=10 250-(10)
+7-IV mid                                                   F=7 V=10 250-(10)
+7-IV lo+                                                   F=7 V=10 250-(10)
+7-V example                                                F=7 V=10 250-(10)
+7-I-s mid                                                  F=7 V=10 250-(10)
+7-I-s lo+                                                  F=7 V=10 250-(10)
+7-III-s mid                                                F=7 V=10 250-(10)
+7-III-s lo+                                                F=7 V=10 250-(10)
+7-IV-s mid                                                 F=7 V=10 250-(10)
+7-IV-s lo+                                                 F=7 V=10 250-(10)
+7-III-s-0 example                                          F=7 V=9 232-18
+7-X mid                                                    F=7 V=10 331-(10)
+7-X lo+                                                    F=7 V=10 331-(10)
+7-X-0 example                                              F=7 V=9 313-18
+7-XI mid                                                   F=7 V=10 2032-(10)
+7-XI lo+                                                   F=7 V=10 2032-(10)
+7-XII mid                                                  F=7 V=10 250-(10)
+7-XII lo+                                                  F=7 V=10 250-(10)
+7-XII-0 mid                                                F=7 V=8 133-26
+7-XII-0 lo+                                                F=7 V=8 133-26
+7-XIII mid                                                 F=7 V=8 52-26
+7-XIII lo+                                                 F=7 V=8 52-26
+7-XIII-0 mid                                               F=7 V=6 16-42
+7-XIII-0 lo+                                               F=7 V=6 16-42
+7-XIV mid                                                  F=7 V=8 1024-26
+7-XIV lo+                                                  F=7 V=8 1024-26
+7-XIV-0 example                                            F=7 V=6 16-42
+7-XV example                                               F=7 V=9 313-18
+7-XV-0 example                                             F=7 V=6 16-42
+7-XVI example                                              F=7 V=10 1303-(10)
+7-XVII mid                                                 F=7 V=10 1303-(10)
+7-XVII lo+                                                 F=7 V=10 1303-(10)
+7-XIX example                                              F=7 V=10 1222-(10)
+7-XX example                                               F=7 V=10 250-(10)
+7-XX-0 example                                             F=7 V=8 133-26
+7-XXI example                                              F=7 V=10 250-(10)
+7-XXII mid                                                 F=7 V=10 331-(10)
+7-XXII lo+                                                 F=7 V=10 331-(10)
+7-XXII-0 example                                           F=7 V=9 151-18
+7-XXIII example                                            F=7 V=8 133-107
+7-XXIV example                                             F=7 V=6 16-123
+7-XXV mid                                                  F=7 V=8 133-26
+7-XXV lo+                                                  F=7 V=8 133-26
+7-XXVI example                                             F=7 V=9 313-18
+7-XXVII mid                                                F=7 V=7 34-34
+7-XXVII lo+                                                F=7 V=7 34-34
+7-XXVII-1 mid                                              F=7 V=9 151-18
+7-XXVII-1 lo+                                              F=7 V=9 151-18
+7-XXVIII mid                                               F=7 V=7 34-34
+7-XXVIII lo+                                               F=7 V=7 34-34
+7-XXVIII-1 mid                                             F=7 V=9 151-18
+7-XXVIII-1 lo+                                             F=7 V=9 151-18
+7-XXIX mid                                                 F=7 V=7 34-34
+7-XXIX lo+                                                 F=7 V=7 34-34
+7-XXIX-1 mid                                               F=7 V=9 151-18
+7-XXIX-1 lo+                                               F=7 V=9 151-18
+7-XXX example                                              F=7 V=10 2032-(10)
+7-XXXI example                                             F=7 V=10 2032-(10)
+7-XXXII example                                            F=7 V=8 1024-26
+7-XXXIII mid                                               F=7 V=9 313-18
+7-XXXIII lo+                                               F=7 V=9 313-18
+7-XXXIV mid                                                F=7 V=8 52-26
+7-XXXIV lo+                                                F=7 V=8 52-26
+7-XXXIV-1 mid                                              F=7 V=8 52-26
+7-XXXIV-1 lo+                                              F=7 V=8 52-26
+7-XXXIV-2 mid                                              F=7 V=8 52-26
+7-XXXIV-2 lo+                                              F=7 V=8 52-26
+7-XXXV example                                             F=7 V=7 34-34
+7-XXXVI example                                            F=7 V=8 52-26
+same face-vertex row as a lead: [('8-I example', 10), ('8-II example', 10), ('8-III example', 10), ('8-I-s example', 10), ('8-I-1 mid', 10), ('8-I-1 lo+', 10), ('8-I-2 example', 10), ('8-IX mid', 10), ('8-IX lo+', 10)]
+combinatorially isomorphic: [('8-I example', 10), ('8-II example', 10), ('8-III example', 10), ('8-I-s example', 10), ('8-I-1 mid', 10), ('8-I-1 lo+', 10), ('8-I-2 example', 10), ('8-IX mid', 10), ('8-IX lo+', 10)]
+similar (lead = known solid): []
+FINAL ok

@@ -1,0 +1,105 @@
+lead row 9: cube, ⊥ 3-fold axis, corners in mirror planes (#49's position); F=11 V=15; row 3062-3(12); exact symmetry order 6; antiparallel face pairs 4; parallel edge classes [5, 5, 5, 3, 3, 3]; centrally symmetric False
+lead row 10: cube, in a mirror plane ⊥ 4-fold axis, one corner on a 4-fold axis; F=8 V=12; row 2060-(12); exact symmetry order 4; antiparallel face pairs 3; parallel edge classes [6, 4, 4, 2, 2]; centrally symmetric False
+lead row 11: cube, in a mirror plane ⊥ 4-fold axis, one corner on a 2-fold axis; F=9 V=14; row 20070-(14); exact symmetry order 4; antiparallel face pairs 3; parallel edge classes [7, 4, 4, 2, 2, 2]; centrally symmetric False
+lead row 12: cube, in a mirror plane ⊥ 2-fold axis, one corner on a 4-fold axis; F=12 V=16; row 1290-4(12); exact symmetry order 4; antiparallel face pairs 4; parallel edge classes [6, 6, 6, 3, 3, 2]; centrally symmetric False
+lead row 13: cube, in a mirror plane ⊥ 2-fold axis, one corner on a 2-fold axis; F=12 V=14; row (12)0-68; exact symmetry order 4; antiparallel face pairs 4; parallel edge classes [6, 6, 6, 3, 3]; centrally symmetric False
+lead row 53: truncated tetrahedron, one 3-fold axis on a 3-fold axis, mirror planes shared; corner towards hexagon; F=14 V=18; row 4064-6(12); exact symmetry order 6; antiparallel face pairs 4; parallel edge classes [5, 5, 5, 3, 3, 3, 2, 2, 2]; centrally symmetric False
+lead row 75: truncated octahedron, ⊥ 3-fold axis, corners in mirror planes (#49's position); F=14 V=24; row 8060-(24); exact symmetry order 6; antiparallel face pairs 7; parallel edge classes [6, 6, 6, 6, 6, 6]; centrally symmetric False
+control 12-X test: Euclidean 12-X member, P=(1/4,1/2,1/4), L=2, d=1 -> True (must be True)
+control 12-X test: Euclidean 12-VI (P at the centre), L=5/2, d=1/3 -> True (must be True)
+control 12-X test: 12-X in the affine frame (not Euclidean), must fail -> False (must be False)
+lead 13 a member of the 12-X / 12-VI family (Euclidean, every P, L, d): False
+14-VIII region 3: 14 faces; antiparallel face pairs for every a: 2; extra pairs at single values of a in (0, 1/2): {'1/4': 5}; most pairs at any one a: 7 (row 75 needs 7)
+control lead 9: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 10: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 11: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 12: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 13: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 53: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+control lead 75: turned+mirrored+scaled copy similar True (must be True); stretched copy similar False (must be False) ok
+atlas parent 14-I                                          F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 7; parallel edge classes [6, 6, 6, 6, 6, 6]; centrally symmetric True; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+atlas parent pencil cube                                   F=12 V=10 48-(10)0
+atlas parent ten-of-diamonds                               F=10 V=8 28-404
+atlas parent 16-I                                          F=16 V=16 400(12)-(12)4
+atlas parent 11-faced half of 16-I                         F=11 V=12 2036-66
+atlas parent 12-II                                         F=12 V=18 4080-2(16)
+atlas parent 12-II-0                                       F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic False, similar False
+atlas parent 12-V                                          F=12 V=18 4080-2(16)
+atlas parent 12-V-0                                        F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic False, similar False
+atlas parent symmetric hexagonal prism                     F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 4; parallel edge classes [6, 4, 4, 4]; centrally symmetric True; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+Area3Row10VI (rv10VI_5)                                    F=10 V=11 244-56
+Area3Row10XIX (rv10XIX_2)                                  F=10 V=16 1630-(16)
+Area3Row10XVIII (rv10XVIII_3)                              F=10 V=16 1630-(16)
+Area3Row10XXII (rv10XXII_1)                                F=10 V=16 3250-(16)
+Area3Row10XXVI (rv10XXVI_1)                                F=10 V=16 104014-(16)
+Area3Row12IX (rv12IX_2)                                    F=12 V=15 3135-5(10)
+Area3Row12VIII (rv12VIII_1)                                F=12 V=20 104151-(20)
+Area3Row13II (rv13II_0)                                    F=13 V=19 2470-3(16)
+Area3Row13II0 (rv13II0_0)                                  F=13 V=16 2092-6(10)
+Area3Row13IV (rv13IV_1)                                    F=13 V=22 10022224-(22)
+Area3Row13V (rv13V_1)                                      F=13 V=16 110227-6(10)
+Area3Row14IV (rv14IV_0)                                    F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 7; parallel edge classes [6, 6, 6, 6, 6, 6]; centrally symmetric True; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+Area3Row14V (rv14V_0)                                      F=14 V=24 6440-(24)
+Area3Row14V0 (rv14V0_0)                                    F=14 V=18 4064-6(12)
+    <- lead 53: combinatorially isomorphic False, similar False
+Area3Row6XII (rv6XII_3)                                    F=6 V=8 60-8
+Area3RowControlFail (rv6XII_3)                             F=6 V=8 60-8
+14-II (g23lib, c=9/4, s=9/20)                              F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 3; parallel edge classes [6, 6, 3, 3, 3, 3, 3, 3, 3, 3]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+14-II (g23lib, c=1, s=1/4)                                 F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 3; parallel edge classes [6, 6, 3, 3, 3, 3, 3, 3, 3, 3]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+14-II (g23lib, c=4, s=1/10)                                F=12 V=18 4080-2(16)
+14-II (g23lib, c=1/4, s=3/4)                               F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 3; parallel edge classes [6, 6, 3, 3, 3, 3, 3, 3, 3, 3]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+14-VI (g14lib, D=3/4, G=1/2)                               F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 4; parallel edge classes [6, 6, 6, 3, 3, 3, 3, 3, 3]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+14-VI (g14lib, D=3/4, G=1/3)                               F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 4; parallel edge classes [6, 6, 6, 3, 3, 3, 3, 3, 3]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+14-VI (g14lib, D=1/2, G=1/2)                               F=14 V=21 6062-3(18)
+14-VI (g14lib, D=1, G=3/4)                                 F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 4; parallel edge classes [6, 6, 6, 3, 3, 3, 3, 3, 3]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+8-XX (Part IV exact_xx, c,g,T,B,k,k' = 3/2,1/2,2,2,1/3,1/3) F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 1; parallel edge classes [4, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; centrally symmetric False; its largest parallel edge class (4 edges) can go to parallel edges of the lead: True
+8-XX (Part IV exact_xx, c,g,T,B,k,k' = 5/4,3/4,3,3,1/4,1/4) F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 1; parallel edge classes [4, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; centrally symmetric False; its largest parallel edge class (4 edges) can go to parallel edges of the lead: True
+8-XX (Part IV exact_xx, c,g,T,B,k,k' = 3/2,1/2,2,5/2,1/3,1/5) F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 1; parallel edge classes [4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; centrally symmetric False; its largest parallel edge class (4 edges) can go to parallel edges of the lead: True
+8-XX (Part IV exact_xx, c,g,T,B,k,k' = 7/5,3/5,5/2,2,2/7,1/2) F=8 V=12 2060-(12)
+    <- lead 10: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 1; parallel edge classes [4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; centrally symmetric False; its largest parallel edge class (4 edges) can go to parallel edges of the lead: True
+14-VIII (g8lib region 3, a=5/32, D=7/32)                   F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 2; parallel edge classes [3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]; centrally symmetric False; its largest parallel edge class (3 edges) can go to parallel edges of the lead: True
+14-VIII (g8lib region 3, a=1/8, D=9/32)                    F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 2; parallel edge classes [3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]; centrally symmetric False; its largest parallel edge class (3 edges) can go to parallel edges of the lead: True
+14-VIII (g8lib region 3, a=3/16, D=3/16)                   F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 2; parallel edge classes [3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]; centrally symmetric False; its largest parallel edge class (3 edges) can go to parallel edges of the lead: True
+14-VIII (g8lib region 3, a=1/4, D=1/8)                     F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 7; parallel edge classes [6, 6, 6, 6, 6, 6]; centrally symmetric True; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+14-VIII (g8lib region 3, a=1/4, D=3/16)                    F=14 V=24 8060-(24)
+    <- lead 75: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 7; parallel edge classes [6, 6, 6, 6, 6, 6]; centrally symmetric True; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+12-II-0 (p7 honeycomb, rectangle)                          F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic False, similar False
+12-III-0 (p7 honeycomb, rhomb, eccentric)                  F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic False, similar False
+12-III-0 (p7 honeycomb, rhomb, eccentric, unequal caps)    F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic False, similar False
+12-VII-0 (p7 honeycomb, parallelogram)                     F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic False, similar False
+12-X (p7_x, affine frame, P=(1/4,1/2,1/4), L=2, d=1)       F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 0; parallel edge classes [6, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+12-X (p7_x, affine frame, P=(1/5,1/3,7/15), L=3, d=1/2)    F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 0; parallel edge classes [6, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+12-VI as 12-X with P at the centre (affine frame, L=2, d=1) F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 3; parallel edge classes [6, 3, 3, 3, 3, 3, 3]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+rhombic dodecahedron (12-IV control)                       F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic False, similar False
+trapezo-rhombic dodecahedron (hcp Voronoi; 12-VI member d = L/2) F=12 V=14 (12)0-68
+    <- lead 13: combinatorially isomorphic True, similar False; candidate: antiparallel face pairs 3; parallel edge classes [6, 3, 3, 3, 3, 3, 3]; centrally symmetric False; its largest parallel edge class (6 edges) can go to parallel edges of the lead: True
+same face-vertex row as a lead: [('atlas parent 14-I', 75), ('atlas parent 12-II-0', 13), ('atlas parent 12-V-0', 13), ('atlas parent symmetric hexagonal prism', 10), ('Area3Row14IV (rv14IV_0)', 75), ('Area3Row14V0 (rv14V0_0)', 53), ('14-II (g23lib, c=9/4, s=9/20)', 75), ('14-II (g23lib, c=1, s=1/4)', 75), ('14-II (g23lib, c=1/4, s=3/4)', 75), ('14-VI (g14lib, D=3/4, G=1/2)', 75), ('14-VI (g14lib, D=3/4, G=1/3)', 75), ('14-VI (g14lib, D=1, G=3/4)', 75), ("8-XX (Part IV exact_xx, c,g,T,B,k,k' = 3/2,1/2,2,2,1/3,1/3)", 10), ("8-XX (Part IV exact_xx, c,g,T,B,k,k' = 5/4,3/4,3,3,1/4,1/4)", 10), ("8-XX (Part IV exact_xx, c,g,T,B,k,k' = 3/2,1/2,2,5/2,1/3,1/5)", 10), ("8-XX (Part IV exact_xx, c,g,T,B,k,k' = 7/5,3/5,5/2,2,2/7,1/2)", 10), ('14-VIII (g8lib region 3, a=5/32, D=7/32)', 75), ('14-VIII (g8lib region 3, a=1/8, D=9/32)', 75), ('14-VIII (g8lib region 3, a=3/16, D=3/16)', 75), ('14-VIII (g8lib region 3, a=1/4, D=1/8)', 75), ('14-VIII (g8lib region 3, a=1/4, D=3/16)', 75), ('12-II-0 (p7 honeycomb, rectangle)', 13), ('12-III-0 (p7 honeycomb, rhomb, eccentric)', 13), ('12-III-0 (p7 honeycomb, rhomb, eccentric, unequal caps)', 13), ('12-VII-0 (p7 honeycomb, parallelogram)', 13), ('12-X (p7_x, affine frame, P=(1/4,1/2,1/4), L=2, d=1)', 13), ('12-X (p7_x, affine frame, P=(1/5,1/3,7/15), L=3, d=1/2)', 13), ('12-VI as 12-X with P at the centre (affine frame, L=2, d=1)', 13), ('rhombic dodecahedron (12-IV control)', 13), ('trapezo-rhombic dodecahedron (hcp Voronoi; 12-VI member d = L/2)', 13)]
+combinatorially isomorphic: [('atlas parent 14-I', 75), ('atlas parent symmetric hexagonal prism', 10), ('Area3Row14IV (rv14IV_0)', 75), ('14-II (g23lib, c=9/4, s=9/20)', 75), ('14-II (g23lib, c=1, s=1/4)', 75), ('14-II (g23lib, c=1/4, s=3/4)', 75), ('14-VI (g14lib, D=3/4, G=1/2)', 75), ('14-VI (g14lib, D=3/4, G=1/3)', 75), ('14-VI (g14lib, D=1, G=3/4)', 75), ("8-XX (Part IV exact_xx, c,g,T,B,k,k' = 3/2,1/2,2,2,1/3,1/3)", 10), ("8-XX (Part IV exact_xx, c,g,T,B,k,k' = 5/4,3/4,3,3,1/4,1/4)", 10), ("8-XX (Part IV exact_xx, c,g,T,B,k,k' = 3/2,1/2,2,5/2,1/3,1/5)", 10), ("8-XX (Part IV exact_xx, c,g,T,B,k,k' = 7/5,3/5,5/2,2,2/7,1/2)", 10), ('14-VIII (g8lib region 3, a=5/32, D=7/32)', 75), ('14-VIII (g8lib region 3, a=1/8, D=9/32)', 75), ('14-VIII (g8lib region 3, a=3/16, D=3/16)', 75), ('14-VIII (g8lib region 3, a=1/4, D=1/8)', 75), ('14-VIII (g8lib region 3, a=1/4, D=3/16)', 75), ('12-X (p7_x, affine frame, P=(1/4,1/2,1/4), L=2, d=1)', 13), ('12-X (p7_x, affine frame, P=(1/5,1/3,7/15), L=3, d=1/2)', 13), ('12-VI as 12-X with P at the centre (affine frame, L=2, d=1)', 13), ('trapezo-rhombic dodecahedron (hcp Voronoi; 12-VI member d = L/2)', 13)]
+similar (lead = known solid): []
+FINAL ok
