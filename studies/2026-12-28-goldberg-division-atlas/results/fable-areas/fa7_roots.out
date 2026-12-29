@@ -1,0 +1,13 @@
+Sommerville No. 1 (half scale): squared edges ['3/4', '3/4', '3/4', '3/4', '1', '1']; images with the origin as corner: 24; pairs with a common interior point: 0; total volume 2; hull F 12 faces(8..3) 0,0,0,0,12,0 | vertices(6,5,4,3) 0,0,6,8 | E 24 V 14, volume 2
+   => union of the images = rhombic dodecahedron: True 
+   rhombic dodecahedron against its 18 nearest translates (x + y + z even): common interior points 0; volume 2 = cell volume 2: True
+control that must fail: Hill tetrahedron (1/6 of the cube): squared edges ['1', '1', '1', '2', '2', '3']; images with the origin as corner: 48; pairs with a common interior point: 0; total volume 8; hull F 6 faces(8..3) 0,0,0,0,6,0 | vertices(6,5,4,3) 0,0,0,8 | E 12 V 8, volume 8
+   => union of the images = rhombic dodecahedron: False 
+cube centre pyramid: images 6, total volume 8, hull F 6 faces(8..3) 0,0,0,0,6,0 | vertices(6,5,4,3) 0,0,0,8 | E 12 V 8: six make the cube: True
+bipyramid of Part IV = union of 4 No. 1 tetrahedra around a long edge (volumes add up: True)
+8-V at stretch 1 along (1,1,1): six pieces make a centrally symmetric solid with the rows of the rhombic dodecahedron: True; the six pieces congruent: True
+8-V at stretch 1/2 along (1,1,1): six pieces make a centrally symmetric solid with the rows of the rhombic dodecahedron: True; the six pieces congruent: True
+8-V at stretch 2 along (1,1,1): six pieces make a centrally symmetric solid with the rows of the rhombic dodecahedron: True; the six pieces congruent: True
+8-V at stretch 7/3 along (1,1,1): six pieces make a centrally symmetric solid with the rows of the rhombic dodecahedron: True; the six pieces congruent: True
+control that must fail, stretch 2 along (1,0,0): union True; six pieces congruent: False
+FINAL ok

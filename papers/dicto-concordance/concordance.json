@@ -15354,11 +15354,11 @@
     "gap": "OEIS"
    },
    {
-    "what": "Fable areas 1-7a of the Goldberg study (incl. pentagon prism types 2-5 roots)",
+    "what": "Goldberg study, left after Fable areas 1-7a (29 Dec): Lean entry for the connections (area 3, plan written); 36 root steps to check (ten-of-diamonds, pentagon types 6-9, symmetric members, six parents to rebuild); joins 10-III, 10-IV, 10-V, 10-VIII; 10-VI identity with two 7-XIII; Lean counts for the 1979 rows",
     "where": "studies/2026-12-28-goldberg-division-atlas/README.md",
     "since": "2026-12-26",
-    "why": "Fable budget",
-    "unpark_when": "Fable reset 29 Dec",
+    "why": "each needs a source read or a new lemma; obstacles in the README sections (Fable, 29 Dec)",
+    "unpark_when": "DICTO names the next Goldberg item, or the Part VII entry needs a connection",
     "gap": "Goldberg lineage TO CHECK"
    },
    {

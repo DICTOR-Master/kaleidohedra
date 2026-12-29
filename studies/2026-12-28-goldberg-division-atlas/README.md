@@ -328,3 +328,187 @@ of the quotient: the orbifold method of W. Thurston and J. H. Conway. Fundamenta
 pentagons, tetartoid and pentagonal icositetrahedron types of the tripod family); nothing about them is claimed as new. What
 is new here is their intersection with the two Goldberg parents and the resulting complete lists. Engine and formula
 conventions: Parts IV and V (fractions9.py). With Claude (Anthropic).
+
+## Area 2: the 1979 printing faults (Fable, 29 Dec)
+scripts/fa_lib.py, fa2_1979.py -> results/fable-areas/fa2_1979.out (FINAL ok, exact rationals); pictures fa2_render.py ->
+fa2_render.png (floats, pictures only). The two-layer construction is rebuilt exactly: lattice coordinates (u, v), form
+u^2 + uv + v^2, layer distance d with d^2 rational; a cell is the hexagon prism between the bisector surfaces of its layer and the
+layers above and below. Shifts: Fejes Toth = half a lattice step, bee = a hexagon corner.
+- Controls that pass: bee/bee = 12-VI's row (12 quadrilaterals, 24 edges, corners 6 of degree four, 8 of degree three); Fejes Toth
+  with parallel ridges = 14-IV's row (8 hexagons, 6 quadrilaterals, 36 edges, 24 corners of degree three). Control that fails as it
+  must: a wrong row. Volume of every cell = hexagon area x layer distance, in all seven stackings; every cell of a period is
+  congruent to the first; the rows do not depend on the layer distance (three distances).
+- 14-V (crossed ridges, four shift pairs): faces 6 hexagons, 4 pentagons, 4 quadrilaterals (as printed and as his text), 36 edges,
+  24 corners of degree three. TRUE ROW: 36 edges, vertices 0,0,0,24. The printed 32 edges and 20 corners satisfy Euler's formula
+  but not the edge count from the faces (6x6 + 4x5 + 4x4 = 72 = 2 x 36). 14-V is chiral (four proper symmetries, none improper);
+  the stacking that alternates two ridge directions uses both hands, the stacking that turns through three ridge directions uses
+  one hand.
+- 14-V-0 (all six prism edges zero, d = 1/2 of the lattice step): 4 hexagons, 6 quadrilaterals, 4 triangles; 30 edges; 18 corners
+  (6 of degree four, 12 of degree three). The lateral faces go from 5,5,5,5,6,6 to 3,3,3,3,4,4: four pentagons become triangles
+  and two hexagons become quadrilaterals (his text says "the six pentagons become triangles").
+- 13-II (bee end and Fejes Toth end; six combinations, all congruent): 2 hexagons, 4 pentagons, 7 quadrilaterals (= his text);
+  30 edges; 19 corners (3 of degree four, 16 of degree three); one mirror. TRUE ROW: faces 0,0,2,4,7,0; 30 edges; vertices 0,0,3,16.
+  The printed row (2, 6, 5; 31 edges; 0,0,0,10) is wrong in the faces, the edges and the vertices.
+- 13-II-0 (d^2 = 7/24: three prism edges zero): 2 hexagons, 9 quadrilaterals, 2 triangles; 27 edges; 16 corners (6 of degree
+  four, 10 of degree three); lateral faces 4,4,5,5,5,5 -> 3,3,4,4,4,4 as his text says.
+- 13-IV (half of 14-IV): 14-IV is centrally symmetric. Central planes through no corner: 128 classes; those that cut ten faces
+  give three types of 13-faced halves, all with 33 edges and 22 corners of degree three. Goldberg's Fig. 8 plane (vertical,
+  through the prism axis, leaving the hexagon about a quarter of a side from a corner) gives face sizes
+  10, 7, 7, 6, 6, 5, 5, 4, 4, 3, 3, 3, 3: this IS the printed eight-entry row 1,0,0,2,2,2,2,4 read as decagons down to triangles.
+  The printed row is RIGHT; only the table heading (six columns) is too short. The two halves are congruent by the half-turn
+  about the axis. Planes through the axis that cut ten faces give only this type.
+- Drawings (300 dpi crops of Plates 1, 2 and Fig. 8 against fa2_render.png, by eye): 14-IV, 14-V (front face a pentagon), 13-II
+  (Fejes Toth end up, bee end down), 13-IV plan and front view agree in structure; our 13-IV side view is seen from the other side.
+- Corrected here: the 28 Dec line above "printed 32 edges, 20 corners, which fit 14-V-0's faces" is false (14-V-0 has 30 edges and
+  18 corners).
+- Not done: Lean count lemmas for these rows (not attempted in this session). No obstacle is known: the counts do not change
+  under an affine map, so the face-data generator of Parts IV and VI can take the cells in the rational lattice coordinates used
+  here; it needs one generated file per solid and a build. The counts above are exact (Python Fractions), not kernel-checked.
+
+## Area 6: the chipless 10-faced union of Part III Fig. 11 (Fable, 29 Dec)
+scripts/fa6_chipless.py -> results/fable-areas/fa6_chipless.out; fa6_angles.py -> fa6_angles.out (both FINAL ok). The search of
+Part III was rebuilt from scratch, exactly: three pentagon prisms (types 2, 9, 3), the chipped half (8 faces at every slope
+tested) and the chipless heptahedron, the convex unions U of the chipless heptahedron with its image in one face.
+- Nine 10-faced convex unions exist: type 2 at slopes 5/2, 3, 13/4, 15/4 and type 9 at slopes 9/16, 5/8, 3/4, 7/8, 15/16; none
+  for type 2 at 5/4, 7/4, 2 and none for type 3. In each the two parts are NOT congruent by the map used (a mirror in the wall
+  composed with an affine flip); U has no symmetry but the identity and is not centrally symmetric.
+- Edge test (proved: at an inner point of an edge of a tile in a tiling, the dihedral angles around the edge add up to pi or
+  2 pi; so every dihedral angle of a space-filler is a term of such a sum of its own dihedral angles). Angles to 50 digits,
+  candidate sums checked exactly. Controls pass (the three prisms, three chipped halves); controls fail as they must (regular
+  tetrahedron, regular octahedron).
+- RESULT: all nine 10-faced unions have a dihedral angle that no sum completes. NONE OF THE NINE FILLS SPACE.
+- Chipless heptahedra themselves: 18 of the 30 built fail the same test (all six of type 3; type 2: one chip at slopes 2, 5/2, 3,
+  13/4, 15/4, the other at 5/2, 13/4, 15/4; type 9: one at 9/16, the other at 5/8, 3/4, 7/8). The other 12 are not decided by
+  this test (every angle can be completed; a tiling would still have to be found or excluded by another argument).
+- Scope: proved for the nine members listed. For the whole family: on an interval of slopes where the structure is constant the
+  angles are analytic in the slope, so a failure at one slope is a failure at all but countably many slopes of that interval;
+  the exceptional slopes are not listed.
+
+## Area 7a: pentagon prisms of types 2 to 5 (Fable, 29 Dec)
+scripts/fa7a_pentagons.py -> results/fable-areas/fa7a_pentagons.out (all types, unions of at most 16 tiles) and
+fa7a_pentagons_60.out (types 2 and 5, at most 60 tiles); FINAL ok. Exact (rationals; type 3 and 5 in Q(sqrt 3)). Each tiling is
+verified first (no overlaps; cell area = orientations x pentagon area); the search lists EVERY convex union of tiles containing
+one tile (closure under convex hull), and asks for a parallelogram or a centrally symmetric hexagon.
+- Type 3: GROUPS, every member. Three copies about the 120-degree corner make a REGULAR hexagon (proof: B + E = 180 degrees and
+  d = c + e make the three outer sides straight). So 7-III and its parts root at Fedorov's hexagonal prism.
+- Type 4: GROUPS, every member. Four copies (quarter turns about the two right-angle corners) make a centrally symmetric hexagon
+  with sides a + b, c + d, e. So 7-IV roots at Fedorov's hexagonal prism.
+- Type 2 with c = e: GROUPS (four copies make a centrally symmetric hexagon, two ways).
+- Type 2, generic member (c not e): the only convex union of up to 60 tiles is the single tile. Type 5, generic member: the same.
+  Hand argument for the standard tiling of each: a convex union of two or more tiles forces, corner by corner, infinitely many
+  tiles (type 2: vertex figures (A,B,D), (C,E on a side), (C,C,E,E); type 5: a tile forces the six-tile flower at A and the
+  three-tile group at C, and so on). So in its standard tiling a generic type 2 or type 5 prism is no part of a parallelohedron:
+  its root is its own plane tiling.
+- Control: type 1 groups with two tiles (as 28 Dec).
+- Corrected here: the 28 Dec float lead "types 3, 4: no union" (pentaroot.py) is false; types 3 and 4 group for every member.
+  Cause not traced (its convexity test rejects unions with collinear corners: suspected, not shown).
+- Not proved: (i) other tilings by the same generic type 2 or type 5 pentagon (needs the list of all tilings by that pentagon);
+  (ii) special members of types 2 and 5 other than c = e; (iii) unions of prisms with non-parallel axes; (iv) types 6 to 9
+  (7-VI to 7-IX): their tilings were not built here.
+
+## Area 4: 12-X with P off the medians (Fable, 29 Dec)
+scripts/fa4_12x.py -> results/fable-areas/fa4_12x.out (FINAL ok).
+- Theorem (every inner point P, every 0 < d <= L). The cell is {x in the type 3 hexagon E1 O12 E2 O23 E3 O31, |z| <= L + d m(x)},
+  m(x) = min over k of w_k(x)/p_k (w the barycentric coordinates of the triangle, p those of P). Proof: the layer group (120
+  degree turns about the lattice points E) leaves m unchanged; for the reflection s in a triangle side, m(x) + m(s x) = 0 on each
+  kite, hence everywhere; so the layer {|z| <= L + d m} and its image by the half-turn about a line E1E2 at height L fit exactly,
+  with period 4L. Volume = 2L x hexagon area.
+- Certificate: the kite identity and the volume, symbolic (sympy), True; five exact members (one on the medians as control, three
+  off, one 12-X-0): printed rows (12 quadrilaterals, 24 edges, 6 and 8; reduced 6 quadrilaterals + 6 triangles, 21 edges, 9 and 2),
+  18 touching cells (6 in the layer, 6 above, 6 below), none with a common inner point. Control that must fail (outer corners a
+  quarter too high): fails.
+- Not done: (i) Lean. Obstacle: the library has no lemma for a layer bounded by a group-invariant cap function with real
+  parameters; tiling_of_cells needs one rational cell. A member-by-member Lean proof is an instance of tiling_of_cells; the
+  theorem for every P needs the new lemma (plan in the area 3 section). (ii) "Not a union of 7-XXIX off the medians" is used as
+  context from Part VII; it is not proved here as a theorem.
+
+## Area 5: the eleven open Part VI symbols (Fable, 29 Dec)
+scripts/fa5_open10.py -> results/fable-areas/fa5_open10.out (FINAL ok); picture fa5_render.py -> fa5_render.png. Every printed
+formula of the eleven was looked up in the COMPLETE division lists of the truncated octahedron and 16-I (area 1) and in the atlas
+runs of the ten parents.
+| symbol | formula, edges | Goldberg's derivation | result |
+|---|---|---|---|
+| 10-I | 28-161, 16 | Koch 10/8-2 | in no list. Open: Koch's tables are not on file |
+| 10-III | 46-72, 17 | two 7-XIV or 7-XVIII | in no list. A join; its parent (7-XIV: the double rhombic dodecahedron) is in the concordance; the join itself not built |
+| 10-IV | 64-145, 18 | two opposite-hand 7-XXVII | in no list; join not built |
+| 10-V | 64-226, 18 | two opposite-hand 7-XIV | in no list; join not built |
+| 10-VI | 244-56, 19 | two opposite-hand 7-XIII | FOUND as a division: 1/6 of 16-I (see below) |
+| 10-VII | 244-137, 19 | Koch 10/11-2 | in no list; Koch's tables not on file |
+| 10-VIII | 244-137, 19 | two opposite-hand 7-XIII | in no list; join not built |
+| 10-IX | (10)0-48, 20 | Koch 10/12-1 | in no list; Koch's tables not on file |
+| 10-X | 541-3(10), 21 (row impossible; reading 541-2(12), 22) | half of the cluster of four 7-XXIX | half of 13-I (Part VI, 28 Dec); no division of the truncated octahedron or 16-I |
+| 10-XXIII | 10144-48, 20 | half of the cluster of four 7-XXVII | in no list; the cluster (74-74) is not a parent in the concordance |
+| 10-XXIV | 11251-(15), 23 (row impossible) | part of the 18-faced Loeckenhoff-Hellner filler | in no list; that parent is not in the concordance |
+- 10-VI: 16-I cut by the four planes through its centre and the cube diagonals around one coordinate axis (the cone over a cube
+  face) gives six parts carried onto one another by symmetries of 16-I; each has 10 faces, 19 edges, formula 244-56 = the printed
+  row of 10-VI. Each part is halved by a mirror of 16-I into two mirror-image twelfths of formula 52-26 (7 faces, 13 edges): the
+  formula of 7-XIII, and "two opposite-hand" as Goldberg says. So a space-filler with 10-VI's row is 1/6 of 16-I, and it fills
+  space by the division rule.
+  Drawing (Structural Topology 7, p. 42, against fa5_render.png, by eye): both are a shallow boat with one long edge across the
+  top and the point below; the faces were not matched one by one. NOT established: that this sixth is a member of Goldberg's
+  metric family "two 7-XIII" (7-XIII is 1/3 of the skewed double bee-cell; the twelfth of 16-I is 7-XXXVI in the concordance,
+  with the same formula). Status: row and structure matched; identity with his solid open until 7-XIII and 7-XXXVI are compared.
+- Count: of the eleven, 1 found as a division (10-VI), 1 already a half of 13-I (10-X), 9 not divisions of any parent searched:
+  3 need Koch's tables, 4 are joins not yet built (10-III, 10-IV, 10-V, 10-VIII), 2 need parents not in the concordance.
+
+## Area 7: the to-check root steps, one lemma each (Fable, 29 Dec)
+scripts/fa7_roots.py -> results/fable-areas/fa7_roots.out; fa7_hexagons.py -> fa7_hexagons.out; fa7a_pentagons.py (area 7a);
+all FINAL ok, exact. Steps entered in scripts/lineage.py; results/lineage.out and goldberg-concordance.json regenerated.
+Before: 68 symbols ended at "to check". After: 36.
+Settled:
+- Lemma S1. Sommerville's tetrahedron No. 1 = 1/24 of the rhombic dodecahedron: its 24 images about one corner have no common
+  inner points and their union is the rhombic dodecahedron (12 rhombs, 24 edges, corners 6 + 8; no overlap with its 18 nearest
+  translates; volume = lattice cell). Control that fails: the Hill tetrahedron (its images make the cube). Roots 5-V, 5-VI-1,
+  5-VI-0, 5-VII, 5-X at Fedorov's rhombic dodecahedron (the steps 5-V = 1/2 of No. 1 and special 5-IV = two No. 1 are Part I's).
+- Lemma V1. 8-V (the stretched square bipyramid) = 1/6 of the rhombic dodecahedron stretched along a threefold axis, for every
+  stretch: the bipyramid of Part IV is four No. 1 tetrahedra around a long edge; six bipyramids about a lattice point make the
+  rhombic dodecahedron; the stretch commutes with the six symmetries used, so the six stretched pieces stay congruent. Checked
+  at stretches 1, 1/2, 2, 7/3. Control that fails: a stretch along a fourfold axis (pieces not congruent). Roots 8-V, 8-XXIX.
+- Lemma C1. The cube's centre pyramid: six make the cube. Roots 5-IX.
+- Pentagon prisms (area 7a): type 3 (7-III, 7-III-s, 7-III-s-0) and type 4 (7-IV, 7-IV-s, 13-I, 13-I-0, 14-VIII) root at
+  Fedorov's hexagonal prism; type 1 (7-I, 7-I-s) as on 28 Dec. Type 2 (7-II) and type 5 (7-V), generic member in the standard
+  tiling: root = their own plane tiling (no convex union of up to 60 tiles but the tile itself).
+- Hexagon prisms: type 1 (8-I) and type 2 (8-II), generic member: the only convex union of up to 40 tiles is the single tile
+  (tilings verified; control: a centrally symmetric member reports itself). Root = their own plane tiling; the centrally
+  symmetric members are Fedorov hexagonal prisms.
+- By name only (no check needed): parallelepiped (5-I), rhombohedron (5-III, 5-IV), trapezoidal prism (5-VIII), the triangular
+  prism of 5-XII (5-XII, 5-XIII, 5-XIV, 6-XV) end at Fedorov's parallelepiped by steps already in the table.
+Still to check (36 symbols), each with its obstacle:
+- ten-of-diamonds (8-X, 8-XI, 9-VII, 10-II, 10-XXV, 7-XXIII, 7-XXIV): no convex pair by a point reflection or a mirror in a face
+  (28 Dec); unions of three or more copies in its tiling not searched (needs the three-dimensional form of the union search).
+- pentagon prisms of types 6 to 9 (7-VI to 7-IX, 7-IX-s, 7-IX-s-0): tilings not built in area 7a.
+- symmetric type 2 pentagon (7-II-s, 7-II-s-0) and symmetric hexagons (8-I-s, 8-I-s-0, 8-II-s, 8-II-s-0): a symmetric member is
+  special and may group; the members were not read off the Part III and IV builds.
+- rows that do not state the pentagon type (7-X, 7-X-0, 8-XXVIII, 6-XVIII).
+- double rhombic dodecahedron, double rhombic honeycomb, diamond-seven (7-XIV, 7-XIV-0, 7-XXV, 7-XXVI, 6-XX), double triangular
+  pyramid (6-XVI, 6-XVII), space-filling octahedron of 1977 (6-XI), capped quadrilateral prism (7-XXXIV-1, 7-XXXIV-2), doubly
+  truncated rhombic prism (5-II-1, 5-II-0), symmetric tetrahedron of the first family (5-XI): the parent solids were not rebuilt
+  from Goldberg's text in this area; each needs its source read and one exact build before a lemma can be stated.
+Limits of the "own plane tiling" roots: one generic member each, the standard tiling, unions of prisms with parallel axes.
+
+## Area 3: one Lean entry for the connections: pilot and plan (Fable, 29 Dec; entry NOT built)
+Pilot (lean/Area3Pilot.lean, compiled against the built Part VII library in 32 s, axioms propext, Classical.choice, Quot.sound):
+13-V as an instance of fillsSpace_half: `pilot13V = cell16 ∩ {(0,1,-2)·z ≤ 0}`, proof three lines from cell16_fillsSpace and the
+half-turn c16HX. That the half has Goldberg's row is build13v.py (exact Python), not Lean.
+Lemmas in the library (names as they stand): fillsSpace_half (HeptaHalf), fillsSpace_half_frame (P4HexPrisms),
+fillsSpace_of_split and fillsSpace_of_split2, fillsSpace_inter_of_cover and fillsSpace_frame_inter_of_cover (Hepta7XXII),
+fillsSpace_image, fillsSpace_conj, fillsSpace_image_of_conj, fillsSpace_slice, tiling_of_cells. Parents proved: truncOct,
+cell16, cell16Half, cell16Quarter, goldberg13I, goldberg13III, the heptahedra and octahedra of Parts III and IV.
+Instances, in order of cost:
+| symbol | lemma | parent theorem | symmetry / data | new work |
+|---|---|---|---|---|
+| 13-V | fillsSpace_half | cell16_fillsSpace | c16HX, normal (0,1,-2) | done in the pilot |
+| 12-VIII | fillsSpace_half | truncOct_fillsSpace | point reflection, the Part VII plane | one new lemma "central half": Q = -Q gives every central half; then one line |
+| 10-XXII, 10-XXVI | the same central-half lemma | truncOct_fillsSpace | their planes | one line each |
+| 12-IX | fillsSpace_of_split, n = 3 | cell16_fillsSpace | threefold turn of 16-I, wedge of Part VII | the wedge as an intersection of two half-spaces; cover and overlap by linarith |
+| 10-VI (sixth of 16-I) | fillsSpace_inter_of_cover | cell16_fillsSpace | the six cube-face cones | six cones, as the sixths of Part IV |
+| 10-XVIII, 10-XIX, 8-XVIII, 8-XIX, 8-XXXI, 8-XXVII, 6-XII | fillsSpace_inter_of_cover | truncOct_fillsSpace | cones of the area 1 list | cone normals from dc_formulas_TO.out |
+| 12-X, 12-X-0 on the medians | fillsSpace_of_split read backwards is not available: needs a UNION lemma | goldberg7XXIX1_fillsSpace | four pieces about the axis | new lemma: if the tiles of a tiling group into congruent convex clusters, the cluster fills space (the pinwheel files of Part IV prove single cases) |
+| 12-X, 12-X-0, every P | tiling_of_cells per member, or a new layer lemma | none | area 4 proof | new lemma: layer between graphs of a group-invariant function f and its negative; the proof of area 4 line by line |
+| 14-IV, 14-V, 13-II and reduced forms | tiling_of_cells in the hexagonal frame (fillsSpace_conj) | none | exact cells of area 2 | generator of the cell certificate in the hexagonal frame; then 13-IV by the central-half lemma |
+| 13-IV | central-half lemma | 14-IV | Fig. 8 plane | after 14-IV |
+| 14-VI, 14-VII, 14-VIII, 13-I-0, 13-III-0 | as Parts IV and V (two-layer cells) | goldberg13I, goldberg13III | | restate from the existing certificates |
+Order: central-half lemma; 12-VIII, 10-XXII, 10-XXVI, 13-V; 12-IX and the cone parts; hexagonal-frame cells (14-IV first);
+the union lemma; the layer lemma last. Every step is a file of the existing kind; none needs a build over the usual gate.
+Dependency graph for the paper: parent theorem -> lemma -> symbol, read off the table above and the root chains of
+goldberg-concordance.json.

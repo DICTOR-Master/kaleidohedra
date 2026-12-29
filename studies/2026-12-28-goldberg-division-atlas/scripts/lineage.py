@@ -101,11 +101,52 @@ STEP['pentagon prism'] = ('to check', 'types 2-5: no convex centrally symmetric 
 STEP['hexagon prism type 1'] = ('to check', 'to check: type-1 hexagons (opposite sides parallel and equal when centrally symmetric) pair into a parallelogon?', '')
 STEP['parallelogram cell 12-vii'] = ('Fedorov: parallelepiped', 'two layers of parallelogram prisms, corrugated', 'Goldberg 1981d')
 for k in ('9-XXIII', '9-XXIV', '9-XXV', '9-XXVI', '9-XXVII', '9-XXVIII', '9-XXIX'): SYM[k] = 'Voronoi: orbits of cubic space groups (Koch)'
+# ---- Fable areas 2, 5, 7, 7a (29 Dec 2026): steps settled by exact checks (fa7a_pentagons.py, fa7_hexagons.py, fa7_roots.py) ----
+ROOTS |= {'plane tiling: type 2 pentagon', 'plane tiling: type 5 pentagon', 'plane tiling: type 1 hexagon', 'plane tiling: type 2 hexagon'}
+STEP['pentagon prism type 2'] = ('plane tiling: type 2 pentagon', 'generic member (c not e), standard tiling: the only convex union of up to 60 tiles is the single tile; members with c = e group by fours into a centrally symmetric hexagon (Fedorov: hexagonal prism)', 'this study, area 7a')
+STEP['pentagon prism type 3'] = ('Fedorov: hexagonal prism', 'three copies about the 120 degree corner make a regular hexagon, every member', 'this study, area 7a')
+STEP['pentagon prism type 4'] = ('Fedorov: hexagonal prism', 'four copies (quarter turns about the two right-angle corners) make a centrally symmetric hexagon, every member', 'this study, area 7a')
+STEP['pentagon prism type 5'] = ('plane tiling: type 5 pentagon', 'generic member, standard tiling: the only convex union of up to 60 tiles is the single tile', 'this study, area 7a')
+STEP['pentagon prism types 6 to 9'] = ('to check', 'to check: the tilings of types 6 to 9 were not built in area 7a', '')
+STEP['pentagon prism, symmetric type 2'] = ('to check', 'to check: a symmetric member is special; whether it has c = e (then it groups by fours) was not read off the Part III build', '')
+STEP['pentagon prism'] = ('to check', 'to check: the row does not state the pentagon type (types 1, 3, 4 lead to the hexagonal prism; generic 2 and 5 to their own plane tiling)', '')
+STEP['hexagon prism type 1'] = ('plane tiling: type 1 hexagon', 'generic member: the only convex union of up to 40 tiles is the single tile; the centrally symmetric members are themselves Fedorov hexagonal prisms', 'this study, area 7')
+STEP['hexagon prism type 2'] = ('plane tiling: type 2 hexagon', 'generic member: the only convex union of up to 40 tiles is the single tile', 'this study, area 7')
+STEP['8-v'] = ('Fedorov: rhombic dodecahedron', '1/6 of the rhombic dodecahedron stretched along a threefold axis: six congruent copies about its centre, every stretch (Lemma V1)', 'this study, area 7')
+STEP['sommerville’s tetrahedron no. 1'] = ('Fedorov: rhombic dodecahedron', '1/24: the 24 images about a corner make the rhombic dodecahedron (Lemma S1)', 'this study, area 7')
+STEP['5-v'] = ('sommerville’s tetrahedron no. 1', '1/2 (cut midway between its two long edges)', 'Part I')
+STEP['special 5-iv (two of sommerville’s tetrahedra no. 1)'] = ('sommerville’s tetrahedron no. 1', 'join of two (Part I build, not rebuilt in area 7)', 'Part I')
+STEP['cube’s centre pyramid (a special 5-iii)'] = ('cube', '1/6: six about the centre make the cube (Lemma C1)', 'this study, area 7')
+STEP['parallelepiped'] = ('Fedorov: parallelepiped', 'is', '')
+STEP['trapezoidal prism'] = ('trapezoid prism', 'is', '')
+STEP['triangular prism (one 120° screw period of the column)'] = ('triangular prism', 'is', 'Part I')
+STEP['5-xii'] = ('triangular prism (one 120° screw period of the column)', '1/3', 'Part I')
+STEP['five-faced space-filler 5-xii'] = ('5-xii', 'is', '')
+STEP['doubly truncated rhombic prism'] = ('to check', 'to check: Part I build not re-read in area 7 (expected: a part of a rhombic prism)', '')
+STEP['symmetric tetrahedron of goldberg’s first family'] = ('to check', 'to check: expected 1/3 of a triangular prism (Goldberg 1974, first family); not rebuilt in area 7', '')
+STEP['ten-of-diamonds'] = ('to check', 'to check: no convex pair by a point reflection or a mirror in a face (28 Dec); unions of three or more in its tiling were not searched (needs the three-dimensional union search)', '')
+STEP['hexagon prism, symmetric type 1'] = ('to check', 'to check: a mirror-symmetric member is special; whether it or a union of copies is a parallelogon was not read off the Part IV build', '')
+STEP['hexagon prism, symmetric type 2'] = ('to check', 'to check: a mirror-symmetric member is special; not read off the Part IV build', '')
+STEP['symmetric 8-ii'] = ('hexagon prism, symmetric type 2', 'is', '')
+PENTA = {'7-II': 2, '7-III': 3, '7-IV': 4, '7-V': 5, '7-III-s': 3, '7-III-s-0': 3, '7-IV-s': 4, '7-I-s': 1, '13-I': 4, '13-I-0': 4, '14-VIII': 4}
 C = json.load(open(os.path.join(HERE, '..', 'goldberg-concordance.json')))
 C['7-I']['parent'] = 'pentagon prism type 1'; C['12-I']['parent'] = 'pencil cube'; C['12-IV']['parent'] = 'rhombic dodecahedron'
 for k, first in SYM.items():
     if k in C and not C[k]['parent']: C[k]['parent'] = first; C[k]['fraction'] = 'built from'
     elif k not in C: C[k] = dict(symbol=k, part='1979' if k[:2] in ('13', '14', '16') else '?', construction=first, fraction='built from', parent=first, printed=None, lean=None, siblings=[])
+for k, t in PENTA.items(): C[k]['parent'] = 'pentagon prism type %d' % t
+for k in ('7-VI', '7-VII', '7-VIII', '7-IX', '7-IX-s', '7-IX-s-0'): C[k]['parent'] = 'pentagon prism types 6 to 9'
+for k in ('7-II-s', '7-II-s-0'): C[k]['parent'] = 'pentagon prism, symmetric type 2'
+for k in ('8-I-s', '8-I-s-0'): C[k]['parent'] = 'hexagon prism, symmetric type 1'
+C['8-II-s-0']['parent'] = 'hexagon prism, symmetric type 2'
+C['14-V']['note'] = 'Fable area 2 (29 Dec 2026, exact): true row faces 0,0,6,4,4,0 (6 hexagons, 4 pentagons, 4 quadrilaterals), 36 edges, 24 corners of degree three; the printed 32 edges and 20 corners are wrong. Chiral (four proper symmetries). 14-V-0: 4 hexagons, 6 quadrilaterals, 4 triangles, 30 edges, 18 corners (6 of degree four, 12 of degree three).'
+C['13-II']['note'] = 'Fable area 2 (29 Dec 2026, exact): true row faces 0,0,2,4,7,0 (2 hexagons, 4 pentagons, 7 quadrilaterals, as his text), 30 edges, vertices 0,0,3,16; the printed row (2, 6, 5; 31 edges; 0,0,0,10) is wrong. 13-II-0: 2 hexagons, 9 quadrilaterals, 2 triangles, 27 edges, 16 corners (6 of degree four, 10 of degree three).'
+C['13-IV']['note'] = 'Fable area 2 (29 Dec 2026, exact): half of 14-IV by the vertical plane of Fig. 8 through the prism axis; face sizes 10,7,7,6,6,5,5,4,4,3,3,3,3 = the printed eight entries 1,0,0,2,2,2,2,4 read as decagons down to triangles (row right, table heading too short); 33 edges, 22 corners of degree three.'
+C['13-IV']['fraction'] = '1/2'; C['13-IV']['parent'] = '14-IV'; C['13-IV']['construction'] = '1/2 of 14-IV (double Fejes Toth cell)'
+STEP['14-iv'] = ('Fedorov: hexagonal prism', 'two layers of hexagonal prisms, Fejes Toth ends', 'Goldberg 1979')
+C['12-X']['note'] = 'Fable area 4 (29 Dec 2026): fills space for every inner point P and every 0 < d <= L (layer proof; exact certificate at five members, fa4_12x.py). Off the medians it is not a union of 7-XXIX (Part VII), so the parent named here holds for the members on the medians only.'
+C['10-VI'] = dict(symbol='10-VI', part='VI', construction='two opposite-hand 7-XIII (Goldberg); a solid with this row is 1/6 of 16-I', fraction='1/6', parent='16-I', printed=[19, '244-56'], lean=None, siblings=[],
+                  note='Fable area 5 (29 Dec 2026, exact): the cone over a cube face cuts 16-I into six congruent parts of formula 244-56, 19 edges; each is two mirror-image twelfths 52-26. Row and structure match; identity with Goldberg\'s metric family (two 7-XIII) not established.')
 out = {}
 for sym, r in C.items():
     if not r['parent']: continue

@@ -10,7 +10,7 @@
   "siblings": [],
   "root_chain": [
    "parallelepiped",
-   "TO CHECK"
+   "fedorov: parallelepiped"
   ]
  },
  "5-II-1": {
@@ -58,7 +58,7 @@
   ],
   "root_chain": [
    "rhombohedron",
-   "TO CHECK"
+   "fedorov: parallelepiped"
   ]
  },
  "5-IV": {
@@ -74,7 +74,7 @@
   ],
   "root_chain": [
    "rhombohedron",
-   "TO CHECK"
+   "fedorov: parallelepiped"
   ]
  },
  "5-V": {
@@ -87,8 +87,8 @@
   "lean": "goldberg5V_fillsSpace (Challenge.lean)",
   "siblings": [],
   "root_chain": [
-   "Sommerville’s tetrahedron No. 1",
-   "TO CHECK"
+   "sommerville’s tetrahedron no. 1",
+   "fedorov: rhombic dodecahedron"
   ]
  },
  "5-VI-1": {
@@ -104,8 +104,9 @@
    "5-VII"
   ],
   "root_chain": [
-   "5-V",
-   "TO CHECK"
+   "5-v",
+   "sommerville’s tetrahedron no. 1",
+   "fedorov: rhombic dodecahedron"
   ]
  },
  "5-VI-0": {
@@ -121,8 +122,9 @@
    "5-VII"
   ],
   "root_chain": [
-   "5-V",
-   "TO CHECK"
+   "5-v",
+   "sommerville’s tetrahedron no. 1",
+   "fedorov: rhombic dodecahedron"
   ]
  },
  "5-VII": {
@@ -138,8 +140,9 @@
    "5-VI-0"
   ],
   "root_chain": [
-   "5-V",
-   "TO CHECK"
+   "5-v",
+   "sommerville’s tetrahedron no. 1",
+   "fedorov: rhombic dodecahedron"
   ]
  },
  "5-VIII-1": {
@@ -155,7 +158,8 @@
   ],
   "root_chain": [
    "trapezoidal prism",
-   "TO CHECK"
+   "trapezoid prism",
+   "fedorov: parallelepiped"
   ]
  },
  "5-VIII-0": {
@@ -171,7 +175,8 @@
   ],
   "root_chain": [
    "trapezoidal prism",
-   "TO CHECK"
+   "trapezoid prism",
+   "fedorov: parallelepiped"
   ]
  },
  "5-IX": {
@@ -184,8 +189,9 @@
   "lean": "goldberg5IX_fillsSpace (Challenge.lean)",
   "siblings": [],
   "root_chain": [
-   "cube’s centre pyramid (a special 5-III)",
-   "TO CHECK"
+   "cube’s centre pyramid (a special 5-iii)",
+   "cube",
+   "fedorov: parallelepiped"
   ]
  },
  "5-X": {
@@ -198,8 +204,9 @@
   "lean": "goldberg5X_fillsSpace (Challenge.lean)",
   "siblings": [],
   "root_chain": [
-   "special 5-IV (two of Sommerville’s tetrahedra No. 1)",
-   "TO CHECK"
+   "special 5-iv (two of sommerville’s tetrahedra no. 1)",
+   "sommerville’s tetrahedron no. 1",
+   "fedorov: rhombic dodecahedron"
   ]
  },
  "5-XI": {
@@ -212,7 +219,7 @@
   "lean": "goldberg5XI_fillsSpace (Challenge.lean)",
   "siblings": [],
   "root_chain": [
-   "symmetric tetrahedron of Goldberg’s first family",
+   "symmetric tetrahedron of goldberg’s first family",
    "TO CHECK"
   ]
  },
@@ -230,7 +237,8 @@
   ],
   "root_chain": [
    "triangular prism (one 120° screw period of the column)",
-   "TO CHECK"
+   "triangular prism",
+   "fedorov: parallelepiped"
   ]
  },
  "5-XIII-1": {
@@ -245,8 +253,10 @@
    "5-XIII-0"
   ],
   "root_chain": [
-   "5-XII",
-   "TO CHECK"
+   "5-xii",
+   "triangular prism (one 120° screw period of the column)",
+   "triangular prism",
+   "fedorov: parallelepiped"
   ]
  },
  "5-XIII-0": {
@@ -261,8 +271,10 @@
    "5-XIII-1"
   ],
   "root_chain": [
-   "5-XII",
-   "TO CHECK"
+   "5-xii",
+   "triangular prism (one 120° screw period of the column)",
+   "triangular prism",
+   "fedorov: parallelepiped"
   ]
  },
  "5-XIV-1": {
@@ -279,7 +291,8 @@
   ],
   "root_chain": [
    "triangular prism (one 120° screw period of the column)",
-   "TO CHECK"
+   "triangular prism",
+   "fedorov: parallelepiped"
   ]
  },
  "5-XIV-0": {
@@ -296,7 +309,8 @@
   ],
   "root_chain": [
    "triangular prism (one 120° screw period of the column)",
-   "TO CHECK"
+   "triangular prism",
+   "fedorov: parallelepiped"
   ]
  },
  "8-I": {
@@ -313,7 +327,7 @@
   "siblings": [],
   "root_chain": [
    "hexagon prism type 1",
-   "TO CHECK"
+   "plane tiling: type 1 hexagon"
   ]
  },
  "8-II": {
@@ -330,7 +344,7 @@
   "siblings": [],
   "root_chain": [
    "hexagon prism type 2",
-   "TO CHECK"
+   "plane tiling: type 2 hexagon"
   ]
  },
  "8-III": {
@@ -356,7 +370,7 @@
   "part": "IV",
   "construction": "truncated hexagonal prism",
   "fraction": "built from",
-  "parent": "hexagon prism type 1",
+  "parent": "hexagon prism, symmetric type 1",
   "printed": [
    18,
    "2060-(12)"
@@ -364,7 +378,7 @@
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "hexagon prism type 1",
+   "hexagon prism, symmetric type 1",
    "TO CHECK"
   ]
  },
@@ -373,7 +387,7 @@
   "part": "IV",
   "construction": "8-I-s, shortest edge zero",
   "fraction": "built from",
-  "parent": "hexagon prism type 1",
+  "parent": "hexagon prism, symmetric type 1",
   "printed": [
    17,
    "2042-1(10)"
@@ -381,7 +395,7 @@
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "hexagon prism type 1",
+   "hexagon prism, symmetric type 1",
    "TO CHECK"
   ]
  },
@@ -399,7 +413,7 @@
   "siblings": [],
   "root_chain": [
    "symmetric 8-ii",
-   "hexagon prism type 2",
+   "hexagon prism, symmetric type 2",
    "TO CHECK"
   ]
  },
@@ -408,7 +422,7 @@
   "part": "IV",
   "construction": "8-II-s, shortest edge zero",
   "fraction": "built from",
-  "parent": "hexagon prism type 2",
+  "parent": "hexagon prism, symmetric type 2",
   "printed": [
    17,
    "2042-1(10)"
@@ -416,7 +430,7 @@
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "hexagon prism type 2",
+   "hexagon prism, symmetric type 2",
    "TO CHECK"
   ]
  },
@@ -540,7 +554,7 @@
   "siblings": [],
   "root_chain": [
    "8-v",
-   "TO CHECK"
+   "fedorov: rhombic dodecahedron"
   ]
  },
  "8-VI": {
@@ -1221,7 +1235,7 @@
   "siblings": [],
   "root_chain": [
    "8-v",
-   "TO CHECK"
+   "fedorov: rhombic dodecahedron"
   ]
  },
  "8-XXXII": {
@@ -2661,7 +2675,10 @@
   "siblings": [],
   "root_chain": [
    "five-faced space-filler 5-xii",
-   "TO CHECK"
+   "5-xii",
+   "triangular prism (one 120° screw period of the column)",
+   "triangular prism",
+   "fedorov: parallelepiped"
   ]
  },
  "6-XVI": {
@@ -2787,13 +2804,13 @@
   "part": "III",
   "construction": "Pentagonal prism (right or inclined), F23, 15 edges, Type 2; A + B + D = 2 pi, a = d",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism type 2",
   "printed": null,
   "lean": "goldberg7II_fillsSpace (Hepta7II.lean)",
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 2",
+   "plane tiling: type 2 pentagon"
   ]
  },
  "7-III": {
@@ -2801,13 +2818,13 @@
   "part": "III",
   "construction": "Pentagonal prism (right or inclined), F23, 15 edges, Type 3; A = C = D = 2 pi/3, a = b, d = c + e",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism type 3",
   "printed": null,
   "lean": "goldberg7III_fillsSpace (Hepta7III.lean)",
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 3",
+   "fedorov: hexagonal prism"
   ]
  },
  "7-IV": {
@@ -2815,13 +2832,13 @@
   "part": "III",
   "construction": "Pentagonal prism (right or inclined), F23, 15 edges, Type 4; A = C = pi/2, a = b, c = d",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism type 4",
   "printed": null,
   "lean": "goldberg7IV_fillsSpace (Hepta7IV.lean)",
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 4",
+   "fedorov: hexagonal prism"
   ]
  },
  "7-V": {
@@ -2829,13 +2846,13 @@
   "part": "III",
   "construction": "Pentagonal prism (right or inclined), F23, 15 edges, Type 5; A = pi/3, C = 2 pi/3, a = b, c = d",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism type 5",
   "printed": null,
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 5",
+   "plane tiling: type 5 pentagon"
   ]
  },
  "7-VI": {
@@ -2843,12 +2860,12 @@
   "part": "III",
   "construction": "Pentagonal prism (right or inclined), 15 edges, based on pentagon of Type 6 (R. B. Kershner) [Goldberg 1978]",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism types 6 to 9",
   "printed": null,
   "lean": "goldberg7VI_fillsSpace (Hepta7VI.lean)",
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
+   "pentagon prism types 6 to 9",
    "TO CHECK"
   ]
  },
@@ -2857,12 +2874,12 @@
   "part": "III",
   "construction": "Pentagonal prism (right or inclined), 15 edges, based on pentagon of Type 7 (R. B. Kershner) [Goldberg 1978]",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism types 6 to 9",
   "printed": null,
   "lean": "goldberg7VII_fillsSpace (Hepta7VII.lean)",
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
+   "pentagon prism types 6 to 9",
    "TO CHECK"
   ]
  },
@@ -2871,12 +2888,12 @@
   "part": "III",
   "construction": "Pentagonal prism (right or inclined), 15 edges, based on pentagon of Type 8 (R. B. Kershner) [Goldberg 1978]",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism types 6 to 9",
   "printed": null,
   "lean": "goldberg7VIII_fillsSpace (Hepta7VIII.lean)",
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
+   "pentagon prism types 6 to 9",
    "TO CHECK"
   ]
  },
@@ -2885,12 +2902,12 @@
   "part": "III",
   "construction": "Pentagonal prism (right or inclined), 15 edges, based on pentagon of Type 9 (Richard E. James, III) [Goldberg 1978]",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism types 6 to 9",
   "printed": null,
   "lean": "goldberg7IX_fillsSpace (Hepta7IX.lean)",
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
+   "pentagon prism types 6 to 9",
    "TO CHECK"
   ]
  },
@@ -2899,7 +2916,7 @@
   "part": "III",
   "construction": "Truncated pentagonal prism, F23, 15 edges, symmetric Type 1, 1/2 of pentagonal prism",
   "fraction": "1/2",
-  "parent": "pentagonal prism",
+  "parent": "pentagon prism type 1",
   "printed": null,
   "lean": null,
   "siblings": [
@@ -2909,9 +2926,8 @@
    "7-X-0"
   ],
   "root_chain": [
-   "pentagonal prism",
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 1",
+   "fedorov: hexagonal prism"
   ]
  },
  "7-II-s": {
@@ -2919,12 +2935,12 @@
   "part": "III",
   "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism, symmetric type 2",
   "printed": null,
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
+   "pentagon prism, symmetric type 2",
    "TO CHECK"
   ]
  },
@@ -2933,7 +2949,7 @@
   "part": "III",
   "construction": "Truncated pentagonal prism, F23, 15 edges, symmetric Type 3, 1/2 of pentagonal prism",
   "fraction": "1/2",
-  "parent": "pentagonal prism",
+  "parent": "pentagon prism type 3",
   "printed": null,
   "lean": null,
   "siblings": [
@@ -2943,9 +2959,8 @@
    "7-X-0"
   ],
   "root_chain": [
-   "pentagonal prism",
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 3",
+   "fedorov: hexagonal prism"
   ]
  },
  "7-IV-s": {
@@ -2953,7 +2968,7 @@
   "part": "III",
   "construction": "Truncated pentagonal prism, F23, 15 edges, symmetric Type 4, 1/2 of pentagonal prism",
   "fraction": "1/2",
-  "parent": "pentagonal prism",
+  "parent": "pentagon prism type 4",
   "printed": null,
   "lean": null,
   "siblings": [
@@ -2963,9 +2978,8 @@
    "7-X-0"
   ],
   "root_chain": [
-   "pentagonal prism",
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 4",
+   "fedorov: hexagonal prism"
   ]
  },
  "7-IX-s": {
@@ -2973,12 +2987,12 @@
   "part": "III",
   "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism types 6 to 9",
   "printed": null,
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
+   "pentagon prism types 6 to 9",
    "TO CHECK"
   ]
  },
@@ -2987,12 +3001,12 @@
   "part": "III",
   "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism, symmetric type 2",
   "printed": null,
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
+   "pentagon prism, symmetric type 2",
    "TO CHECK"
   ]
  },
@@ -3001,13 +3015,13 @@
   "part": "III",
   "construction": "Truncated pentagonal prism, F24, 14 edges, symmetric Type 3, 1/2, eliminate one edge",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism type 3",
   "printed": null,
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 3",
+   "fedorov: hexagonal prism"
   ]
  },
  "7-IX-s-0": {
@@ -3015,12 +3029,12 @@
   "part": "III",
   "construction": "{'metric_G': [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], 'certificate_d",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism types 6 to 9",
   "printed": null,
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
+   "pentagon prism types 6 to 9",
    "TO CHECK"
   ]
  },
@@ -3987,7 +4001,8 @@
    "7-xxix",
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": "Fable area 4 (29 Dec 2026): fills space for every inner point P and every 0 < d <= L (layer proof; exact certificate at five members, fa4_12x.py). Off the medians it is not a union of 7-XXIX (Part VII), so the parent named here holds for the members on the medians only."
  },
  "12-X-0": {
   "symbol": "12-X-0",
@@ -4032,13 +4047,13 @@
   "part": "1979",
   "construction": "pentagon prism",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism type 4",
   "printed": null,
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 4",
+   "fedorov: hexagonal prism"
   ]
  },
  "13-I-0": {
@@ -4046,13 +4061,13 @@
   "part": "1979",
   "construction": "pentagon prism",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism type 4",
   "printed": null,
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 4",
+   "fedorov: hexagonal prism"
   ]
  },
  "14-VIII": {
@@ -4060,13 +4075,13 @@
   "part": "1979",
   "construction": "pentagon prism",
   "fraction": "built from",
-  "parent": "pentagon prism",
+  "parent": "pentagon prism type 4",
   "printed": null,
   "lean": null,
   "siblings": [],
   "root_chain": [
-   "pentagon prism",
-   "TO CHECK"
+   "pentagon prism type 4",
+   "fedorov: hexagonal prism"
   ]
  },
  "13-III": {
@@ -4125,7 +4140,8 @@
   "siblings": [],
   "root_chain": [
    "fedorov: hexagonal prism"
-  ]
+  ],
+  "note": "Fable area 2 (29 Dec 2026, exact): true row faces 0,0,6,4,4,0 (6 hexagons, 4 pentagons, 4 quadrilaterals), 36 edges, 24 corners of degree three; the printed 32 edges and 20 corners are wrong. Chiral (four proper symmetries). 14-V-0: 4 hexagons, 6 quadrilaterals, 4 triangles, 30 edges, 18 corners (6 of degree four, 12 of degree three)."
  },
  "13-II": {
   "symbol": "13-II",
@@ -4139,20 +4155,23 @@
   "root_chain": [
    "double bee-cell",
    "fedorov: hexagonal prism"
-  ]
+  ],
+  "note": "Fable area 2 (29 Dec 2026, exact): true row faces 0,0,2,4,7,0 (2 hexagons, 4 pentagons, 7 quadrilaterals, as his text), 30 edges, vertices 0,0,3,16; the printed row (2, 6, 5; 31 edges; 0,0,0,10) is wrong. 13-II-0: 2 hexagons, 9 quadrilaterals, 2 triangles, 27 edges, 16 corners (6 of degree four, 10 of degree three)."
  },
  "13-IV": {
   "symbol": "13-IV",
   "part": "1979",
-  "construction": "Fedorov: hexagonal prism",
-  "fraction": "built from",
-  "parent": "Fedorov: hexagonal prism",
+  "construction": "1/2 of 14-IV (double Fejes Toth cell)",
+  "fraction": "1/2",
+  "parent": "14-IV",
   "printed": null,
   "lean": null,
   "siblings": [],
   "root_chain": [
+   "14-iv",
    "fedorov: hexagonal prism"
-  ]
+  ],
+  "note": "Fable area 2 (29 Dec 2026, exact): half of 14-IV by the vertical plane of Fig. 8 through the prism axis; face sizes 10,7,7,6,6,5,5,4,4,3,3,3,3 = the printed eight entries 1,0,0,2,2,2,2,4 read as decagons down to triangles (row right, table heading too short); 33 edges, 22 corners of degree three."
  },
  "13-V": {
   "symbol": "13-V",
@@ -4341,6 +4360,24 @@
   "siblings": [],
   "root_chain": [
    "voronoi: orbits of cubic space groups (koch)"
+  ]
+ },
+ "10-VI": {
+  "symbol": "10-VI",
+  "part": "VI",
+  "construction": "two opposite-hand 7-XIII (Goldberg); a solid with this row is 1/6 of 16-I",
+  "fraction": "1/6",
+  "parent": "16-I",
+  "printed": [
+   19,
+   "244-56"
+  ],
+  "lean": null,
+  "siblings": [],
+  "note": "Fable area 5 (29 Dec 2026, exact): the cone over a cube face cuts 16-I into six congruent parts of formula 244-56, 19 edges; each is two mirror-image twelfths 52-26. Row and structure match; identity with Goldberg's metric family (two 7-XIII) not established.",
+  "root_chain": [
+   "16-i",
+   "voronoi: diamond (16-i)"
   ]
  }
 }

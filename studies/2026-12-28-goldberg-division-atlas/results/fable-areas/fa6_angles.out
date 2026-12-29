@@ -1,0 +1,457 @@
+control: type 2 pentagon prism: 15 edges, 3 distinct dihedral angles (degrees): 126.8699 x2, 106.2602, 90.0000 x12
+    angle  126.8699: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  106.2602: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. pi = 2*90.0000
+  => control: type 2 pentagon prism: every dihedral angle can be completed (the test gives no obstruction)
+control: type 2 grey half, k = 5/2: 18 edges, 9 distinct dihedral angles (degrees): 137.9689, 126.8699 x2, 123.8545, 111.8014, 106.2602, 90.0000 x9, 68.1986, 56.1455, 42.0311
+    angle  137.9689: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*137.9689 + 1*42.0311
+    angle  126.8699: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  123.8545: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*123.8545 + 1*56.1455
+    angle  111.8014: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*111.8014 + 1*68.1986
+    angle  106.2602: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 2*90.0000
+    angle   68.1986: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*111.8014 + 1*68.1986
+    angle   56.1455: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*123.8545 + 1*56.1455
+    angle   42.0311: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*137.9689 + 1*42.0311
+  => control: type 2 grey half, k = 5/2: every dihedral angle can be completed (the test gives no obstruction)
+control: type 9 pentagon prism: 15 edges, 2 distinct dihedral angles (degrees): 135.0000 x2, 90.0000 x13
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle   90.0000: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. pi = 2*90.0000
+  => control: type 9 pentagon prism: every dihedral angle can be completed (the test gives no obstruction)
+control: type 9 grey half, k = 3/4: 18 edges, 6 distinct dihedral angles (degrees): 143.1301, 135.0000 x2, 115.1041 x2, 90.0000 x10, 64.8959 x2, 36.8699
+    angle  143.1301: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*143.1301 + 1*36.8699
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  115.1041: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*115.1041 + 1*64.8959
+    angle   90.0000: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 2*90.0000
+    angle   64.8959: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*115.1041 + 1*64.8959
+    angle   36.8699: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*143.1301 + 1*36.8699
+  => control: type 9 grey half, k = 3/4: every dihedral angle can be completed (the test gives no obstruction)
+control: type 3 pentagon prism: 15 edges, 2 distinct dihedral angles (degrees): 120.0000 x3, 90.0000 x12
+    angle  120.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 3*120.0000
+    angle   90.0000: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. pi = 2*90.0000
+  => control: type 3 pentagon prism: every dihedral angle can be completed (the test gives no obstruction)
+control: type 3 grey half, k = 5/12: 18 edges, 8 distinct dihedral angles (degrees): 140.1944, 123.6705, 120.0000 x3, 108.6685, 90.0000 x9, 71.3315, 56.3295, 39.8056
+    angle  140.1944: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*140.1944 + 1*39.8056
+    angle  123.6705: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*123.6705 + 1*56.3295
+    angle  120.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 3*120.0000
+    angle  108.6685: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*108.6685 + 1*71.3315
+    angle   90.0000: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 2*90.0000
+    angle   71.3315: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*108.6685 + 1*71.3315
+    angle   56.3295: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*123.6705 + 1*56.3295
+    angle   39.8056: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*140.1944 + 1*39.8056
+  => control: type 3 grey half, k = 5/12: every dihedral angle can be completed (the test gives no obstruction)
+control that must fail: regular tetrahedron: 6 edges, 1 distinct dihedral angles (degrees): 70.5288 x6
+    angle   70.5288: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => control that must fail: regular tetrahedron: 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+control that must fail: regular octahedron: 12 edges, 1 distinct dihedral angles (degrees): 109.4712 x12
+    angle  109.4712: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => control that must fail: regular octahedron: 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+
+#### the 10-faced unions
+union U (type 2, k = 5/2, chip 1 left off): 24 edges, 16 distinct dihedral angles (degrees): 146.1455, 143.1301, 142.3985, 137.9689, 129.9807, 126.8699 x2, 121.9585, 116.5651, 111.8014, 97.9696, 90.0000 x8, 73.3008, 68.1986, 63.4349, 44.3124, 42.0311
+    angle  146.1455: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  143.1301: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. 2pi = 1*143.1301 + 1*126.8699 + 1*90.0000
+    angle  142.3985: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  137.9689: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*137.9689 + 1*42.0311
+    angle  129.9807: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  126.8699: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. 2pi = 1*143.1301 + 1*126.8699 + 1*90.0000
+    angle  121.9585: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  116.5651: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*116.5651 + 1*63.4349
+    angle  111.8014: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*111.8014 + 1*68.1986
+    angle   97.9696: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   90.0000: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 2*90.0000
+    angle   73.3008: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   68.1986: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*111.8014 + 1*68.1986
+    angle   63.4349: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*116.5651 + 1*63.4349
+    angle   44.3124: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   42.0311: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*137.9689 + 1*42.0311
+  => union U (type 2, k = 5/2, chip 1 left off): 7 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+union U (type 2, k = 3, chip 1 left off): 24 edges, 16 distinct dihedral angles (degrees): 145.3048, 143.1301, 142.6185, 139.3714, 129.0939, 126.8699 x2, 123.3711, 112.6199, 108.4349, 96.6544, 90.0000 x8, 75.9638, 71.5651, 67.3801, 42.3995, 40.6286
+    angle  145.3048: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. 2pi = 1*145.3048 + 1*143.1301 + 1*71.5651
+    angle  143.1301: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. 2pi = 1*145.3048 + 1*143.1301 + 1*71.5651
+    angle  142.6185: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  139.3714: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*139.3714 + 1*40.6286
+    angle  129.0939: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  126.8699: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. 2pi = 1*143.1301 + 1*126.8699 + 1*90.0000
+    angle  123.3711: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  112.6199: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*112.6199 + 1*67.3801
+    angle  108.4349: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*108.4349 + 1*71.5651
+    angle   96.6544: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   90.0000: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 2*90.0000
+    angle   75.9638: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   71.5651: sums to pi or 2 pi containing it: 8 (candidates within 1e-9: 8)  e.g. pi = 1*108.4349 + 1*71.5651
+    angle   67.3801: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*112.6199 + 1*67.3801
+    angle   42.3995: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   40.6286: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*139.3714 + 1*40.6286
+  => union U (type 2, k = 3, chip 1 left off): 6 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+union U (type 2, k = 13/4, chip 1 left off): 24 edges, 16 distinct dihedral angles (degrees): 145.0076, 143.1301, 142.6931, 139.8735, 128.7840, 126.8699 x2, 123.8622, 111.0375, 107.1027, 96.1466, 90.0000 x8, 77.0054, 72.8973, 68.9625, 41.6967, 40.1265
+    angle  145.0076: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  143.1301: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*143.1301 + 1*126.8699 + 1*90.0000
+    angle  142.6931: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  139.8735: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*139.8735 + 1*40.1265
+    angle  128.7840: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  126.8699: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*143.1301 + 1*126.8699 + 1*90.0000
+    angle  123.8622: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  111.0375: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*111.0375 + 1*68.9625
+    angle  107.1027: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*107.1027 + 1*72.8973
+    angle   96.1466: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   90.0000: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 2*90.0000
+    angle   77.0054: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   72.8973: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*107.1027 + 1*72.8973
+    angle   68.9625: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*111.0375 + 1*68.9625
+    angle   41.6967: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   40.1265: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*139.8735 + 1*40.1265
+  => union U (type 2, k = 13/4, chip 1 left off): 7 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+union U (type 2, k = 15/4, chip 1 left off): 24 edges, 16 distinct dihedral angles (degrees): 144.5677, 143.1301, 142.8008, 140.6230, 128.3288, 126.8699 x2, 124.5815, 108.4349, 104.9314, 95.3322, 90.0000 x8, 78.6901, 75.0686, 71.5651, 40.6286, 39.3770
+    angle  144.5677: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  143.1301: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. 2pi = 1*143.1301 + 1*126.8699 + 1*90.0000
+    angle  142.8008: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  140.6230: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*140.6230 + 1*39.3770
+    angle  128.3288: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  126.8699: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. 2pi = 1*143.1301 + 1*126.8699 + 1*90.0000
+    angle  124.5815: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  108.4349: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*108.4349 + 1*71.5651
+    angle  104.9314: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*104.9314 + 1*75.0686
+    angle   95.3322: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   90.0000: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 2*90.0000
+    angle   78.6901: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   75.0686: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*104.9314 + 1*75.0686
+    angle   71.5651: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*108.4349 + 1*71.5651
+    angle   40.6286: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   39.3770: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*140.6230 + 1*39.3770
+  => union U (type 2, k = 15/4, chip 1 left off): 7 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+union U (type 9, k = 9/16, chip 0 left off): 24 edges, 12 distinct dihedral angles (degrees): 159.7164, 158.3099, 135.0000 x4, 111.6901 x2, 110.2836 x2, 105.1494, 90.0000 x8, 74.8506, 69.7164, 68.3099, 30.2988, 29.3578
+    angle  159.7164: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*159.7164 + 1*110.2836 + 1*90.0000
+    angle  158.3099: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*158.3099 + 1*111.6901 + 1*90.0000
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  111.6901: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 1*111.6901 + 1*68.3099
+    angle  110.2836: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 1*110.2836 + 1*69.7164
+    angle  105.1494: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*105.1494 + 1*74.8506
+    angle   90.0000: sums to pi or 2 pi containing it: 9 (candidates within 1e-9: 9)  e.g. pi = 2*90.0000
+    angle   74.8506: sums to pi or 2 pi containing it: 11 (candidates within 1e-9: 11)  e.g. pi = 1*105.1494 + 1*74.8506
+    angle   69.7164: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*110.2836 + 1*69.7164
+    angle   68.3099: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*111.6901 + 1*68.3099
+    angle   30.2988: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 2*74.8506 + 1*30.2988
+    angle   29.3578: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => union U (type 9, k = 9/16, chip 0 left off): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+union U (type 9, k = 5/8, chip 1 left off): 24 edges, 12 distinct dihedral angles (degrees): 157.9902, 156.1574, 135.0000 x4, 113.8426 x2, 112.0098 x2, 106.6085, 90.0000 x8, 73.3915, 67.9902, 66.1574, 33.2171, 32.0054
+    angle  157.9902: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*157.9902 + 1*112.0098 + 1*90.0000
+    angle  156.1574: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*156.1574 + 1*113.8426 + 1*90.0000
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  113.8426: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 1*113.8426 + 1*66.1574
+    angle  112.0098: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 1*112.0098 + 1*67.9902
+    angle  106.6085: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*106.6085 + 1*73.3915
+    angle   90.0000: sums to pi or 2 pi containing it: 9 (candidates within 1e-9: 9)  e.g. pi = 2*90.0000
+    angle   73.3915: sums to pi or 2 pi containing it: 11 (candidates within 1e-9: 11)  e.g. pi = 1*106.6085 + 1*73.3915
+    angle   67.9902: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*112.0098 + 1*67.9902
+    angle   66.1574: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*113.8426 + 1*66.1574
+    angle   33.2171: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 2*73.3915 + 1*33.2171
+    angle   32.0054: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => union U (type 9, k = 5/8, chip 1 left off): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+union U (type 9, k = 3/4, chip 1 left off): 24 edges, 12 distinct dihedral angles (degrees): 154.8959, 152.0616, 135.0000 x4, 117.9384 x2, 115.1041 x2, 109.3474, 90.0000 x8, 70.6526, 64.8959, 62.0616, 38.6947, 36.8699
+    angle  154.8959: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*154.8959 + 1*115.1041 + 1*90.0000
+    angle  152.0616: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*152.0616 + 1*117.9384 + 1*90.0000
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  117.9384: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 1*117.9384 + 1*62.0616
+    angle  115.1041: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 1*115.1041 + 1*64.8959
+    angle  109.3474: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*109.3474 + 1*70.6526
+    angle   90.0000: sums to pi or 2 pi containing it: 9 (candidates within 1e-9: 9)  e.g. pi = 2*90.0000
+    angle   70.6526: sums to pi or 2 pi containing it: 11 (candidates within 1e-9: 11)  e.g. pi = 1*109.3474 + 1*70.6526
+    angle   64.8959: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*115.1041 + 1*64.8959
+    angle   62.0616: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*117.9384 + 1*62.0616
+    angle   38.6947: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 2*70.6526 + 1*38.6947
+    angle   36.8699: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => union U (type 9, k = 3/4, chip 1 left off): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+union U (type 9, k = 7/8, chip 1 left off): 24 edges, 12 distinct dihedral angles (degrees): 152.2488, 148.2542, 135.0000 x4, 121.7458 x2, 117.7512 x2, 111.8418, 90.0000 x8, 68.1582, 62.2488, 58.2542, 43.6837, 41.1859
+    angle  152.2488: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*152.2488 + 1*117.7512 + 1*90.0000
+    angle  148.2542: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*148.2542 + 1*121.7458 + 1*90.0000
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  121.7458: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 1*121.7458 + 1*58.2542
+    angle  117.7512: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 1*117.7512 + 1*62.2488
+    angle  111.8418: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*111.8418 + 1*68.1582
+    angle   90.0000: sums to pi or 2 pi containing it: 9 (candidates within 1e-9: 9)  e.g. pi = 2*90.0000
+    angle   68.1582: sums to pi or 2 pi containing it: 11 (candidates within 1e-9: 11)  e.g. pi = 1*111.8418 + 1*68.1582
+    angle   62.2488: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*117.7512 + 1*62.2488
+    angle   58.2542: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*121.7458 + 1*58.2542
+    angle   43.6837: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 2*68.1582 + 1*43.6837
+    angle   41.1859: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => union U (type 9, k = 7/8, chip 1 left off): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+union U (type 9, k = 15/16, chip 1 left off): 24 edges, 10 distinct dihedral angles (degrees): 151.0779 x2, 146.4591, 136.8476, 135.0000 x4, 118.9221 x2, 90.0000 x9, 67.0020, 61.0779, 43.1524 x2, 33.5409
+    angle  151.0779: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*151.0779 + 1*118.9221 + 1*90.0000
+    angle  146.4591: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*146.4591 + 1*33.5409
+    angle  136.8476: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*136.8476 + 1*43.1524
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  118.9221: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*118.9221 + 1*61.0779
+    angle   90.0000: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 2*90.0000
+    angle   67.0020: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   61.0779: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*118.9221 + 1*61.0779
+    angle   43.1524: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*136.8476 + 1*43.1524
+    angle   33.5409: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*146.4591 + 1*33.5409
+  => union U (type 9, k = 15/16, chip 1 left off): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+
+#### the chipless heptahedra (one small face of the grey half left off)
+chipless heptahedron (type 2, k = 5/4, chip 0): 15 edges, 7 distinct dihedral angles (degrees): 128.6598, 126.8699 x2, 117.9384, 106.2602, 90.0000 x7, 62.0616, 51.3402 x2
+    angle  128.6598: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*128.6598 + 1*51.3402
+    angle  126.8699: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  117.9384: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*117.9384 + 1*62.0616
+    angle  106.2602: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   62.0616: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*117.9384 + 1*62.0616
+    angle   51.3402: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*128.6598 + 1*51.3402
+  => chipless heptahedron (type 2, k = 5/4, chip 0): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 2, k = 5/4, chip 1): 15 edges, 7 distinct dihedral angles (degrees): 128.6598, 126.8699, 117.9384, 106.2602, 90.0000 x8, 62.0616, 51.3402 x2
+    angle  128.6598: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*128.6598 + 1*51.3402
+    angle  126.8699: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  117.9384: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*117.9384 + 1*62.0616
+    angle  106.2602: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   62.0616: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*117.9384 + 1*62.0616
+    angle   51.3402: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*128.6598 + 1*51.3402
+  => chipless heptahedron (type 2, k = 5/4, chip 1): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 2, k = 7/4, chip 0): 15 edges, 8 distinct dihedral angles (degrees): 126.8699, 121.3957, 119.7449, 106.2602, 90.0000 x8, 60.2551, 58.6043, 46.0051
+    angle  126.8699: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  121.3957: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*121.3957 + 1*58.6043
+    angle  119.7449: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*119.7449 + 1*60.2551
+    angle  106.2602: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   60.2551: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*119.7449 + 1*60.2551
+    angle   58.6043: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*121.3957 + 1*58.6043
+    angle   46.0051: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*60.2551 + 1*46.0051
+  => chipless heptahedron (type 2, k = 7/4, chip 0): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 2, k = 7/4, chip 1): 15 edges, 8 distinct dihedral angles (degrees): 133.9949, 126.8699 x2, 121.3957, 106.2602, 90.0000 x7, 60.2551, 58.6043, 46.0051
+    angle  133.9949: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*133.9949 + 1*46.0051
+    angle  126.8699: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  121.3957: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*121.3957 + 1*58.6043
+    angle  106.2602: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   60.2551: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*60.2551 + 1*46.0051
+    angle   58.6043: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*121.3957 + 1*58.6043
+    angle   46.0051: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*133.9949 + 1*46.0051
+  => chipless heptahedron (type 2, k = 7/4, chip 1): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 2, k = 2, chip 0): 15 edges, 8 distinct dihedral angles (degrees): 126.8699, 122.4563, 116.5651, 106.2602, 90.0000 x8, 63.4349, 57.5437, 44.3124
+    angle  126.8699: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  122.4563: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*122.4563 + 1*57.5437
+    angle  116.5651: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*116.5651 + 1*63.4349
+    angle  106.2602: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   63.4349: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*116.5651 + 1*63.4349
+    angle   57.5437: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*122.4563 + 1*57.5437
+    angle   44.3124: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 2, k = 2, chip 0): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 2, k = 2, chip 1): 15 edges, 8 distinct dihedral angles (degrees): 135.6876, 126.8699 x2, 122.4563, 106.2602, 90.0000 x7, 63.4349, 57.5437, 44.3124
+    angle  135.6876: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*135.6876 + 1*44.3124
+    angle  126.8699: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  122.4563: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*122.4563 + 1*57.5437
+    angle  106.2602: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   63.4349: sums to pi or 2 pi containing it: 2 (candidates within 1e-9: 2)  e.g. 2pi = 1*126.8699 + 1*106.2602 + 2*63.4349
+    angle   57.5437: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*122.4563 + 1*57.5437
+    angle   44.3124: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*135.6876 + 1*44.3124
+  => chipless heptahedron (type 2, k = 2, chip 1): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 2, k = 5/2, chip 0): 15 edges, 8 distinct dihedral angles (degrees): 126.8699, 123.8545, 111.8014, 106.2602, 90.0000 x8, 68.1986, 56.1455, 42.0311
+    angle  126.8699: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  123.8545: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*123.8545 + 1*56.1455
+    angle  111.8014: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*111.8014 + 1*68.1986
+    angle  106.2602: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   68.1986: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*111.8014 + 1*68.1986
+    angle   56.1455: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*123.8545 + 1*56.1455
+    angle   42.0311: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 2, k = 5/2, chip 0): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 2, k = 5/2, chip 1): 15 edges, 7 distinct dihedral angles (degrees): 137.9689, 126.8699 x2, 111.8014, 90.0000 x8, 68.1986, 56.1455, 42.0311
+    angle  137.9689: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*137.9689 + 1*42.0311
+    angle  126.8699: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  111.8014: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*111.8014 + 1*68.1986
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   68.1986: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*111.8014 + 1*68.1986
+    angle   56.1455: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   42.0311: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*137.9689 + 1*42.0311
+  => chipless heptahedron (type 2, k = 5/2, chip 1): 2 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 2, k = 3, chip 0): 15 edges, 8 distinct dihedral angles (degrees): 126.8699, 124.6952, 108.4349, 106.2602, 90.0000 x8, 71.5651, 55.3048, 40.6286
+    angle  126.8699: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  124.6952: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 1*124.6952 + 1*55.3048
+    angle  108.4349: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*108.4349 + 1*71.5651
+    angle  106.2602: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 7 (candidates within 1e-9: 7)  e.g. pi = 2*90.0000
+    angle   71.5651: sums to pi or 2 pi containing it: 8 (candidates within 1e-9: 8)  e.g. pi = 1*108.4349 + 1*71.5651
+    angle   55.3048: sums to pi or 2 pi containing it: 8 (candidates within 1e-9: 8)  e.g. pi = 1*124.6952 + 1*55.3048
+    angle   40.6286: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 2, k = 3, chip 0): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 2, k = 3, chip 1): 15 edges, 7 distinct dihedral angles (degrees): 139.3714, 126.8699 x2, 108.4349, 90.0000 x8, 71.5651, 55.3048, 40.6286
+    angle  139.3714: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*139.3714 + 1*40.6286
+    angle  126.8699: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*126.8699 + 1*90.0000 + 2*71.5651
+    angle  108.4349: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*108.4349 + 1*71.5651
+    angle   90.0000: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 2*90.0000
+    angle   71.5651: sums to pi or 2 pi containing it: 6 (candidates within 1e-9: 6)  e.g. pi = 1*108.4349 + 1*71.5651
+    angle   55.3048: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 1*90.0000 + 3*71.5651 + 1*55.3048
+    angle   40.6286: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*139.3714 + 1*40.6286
+  => chipless heptahedron (type 2, k = 3, chip 1): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 2, k = 13/4, chip 0): 15 edges, 8 distinct dihedral angles (degrees): 126.8699, 124.9924, 107.1027, 106.2602, 90.0000 x8, 72.8973, 55.0076, 40.1265
+    angle  126.8699: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  124.9924: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*124.9924 + 1*55.0076
+    angle  107.1027: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*107.1027 + 1*72.8973
+    angle  106.2602: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   72.8973: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*107.1027 + 1*72.8973
+    angle   55.0076: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*124.9924 + 1*55.0076
+    angle   40.1265: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 2, k = 13/4, chip 0): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 2, k = 13/4, chip 1): 15 edges, 7 distinct dihedral angles (degrees): 139.8735, 126.8699 x2, 107.1027, 90.0000 x8, 72.8973, 55.0076, 40.1265
+    angle  139.8735: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*139.8735 + 1*40.1265
+    angle  126.8699: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  107.1027: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*107.1027 + 1*72.8973
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   72.8973: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*107.1027 + 1*72.8973
+    angle   55.0076: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   40.1265: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*139.8735 + 1*40.1265
+  => chipless heptahedron (type 2, k = 13/4, chip 1): 2 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 2, k = 15/4, chip 0): 15 edges, 8 distinct dihedral angles (degrees): 126.8699, 125.4323, 106.2602, 104.9314, 90.0000 x8, 75.0686, 54.5677, 39.3770
+    angle  126.8699: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  125.4323: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*125.4323 + 1*54.5677
+    angle  106.2602: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*126.8699 + 1*106.2602
+    angle  104.9314: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*104.9314 + 1*75.0686
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   75.0686: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*104.9314 + 1*75.0686
+    angle   54.5677: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*125.4323 + 1*54.5677
+    angle   39.3770: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 2, k = 15/4, chip 0): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 2, k = 15/4, chip 1): 15 edges, 7 distinct dihedral angles (degrees): 140.6230, 126.8699 x2, 104.9314, 90.0000 x8, 75.0686, 54.5677, 39.3770
+    angle  140.6230: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*140.6230 + 1*39.3770
+    angle  126.8699: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle  104.9314: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*104.9314 + 1*75.0686
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   75.0686: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*104.9314 + 1*75.0686
+    angle   54.5677: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   39.3770: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*140.6230 + 1*39.3770
+  => chipless heptahedron (type 2, k = 15/4, chip 1): 2 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 3, k = 3/8, chip 0): 15 edges, 7 distinct dihedral angles (degrees): 121.3064, 120.0000 x3, 107.4576, 90.0000 x7, 72.5424, 58.6936, 36.8699
+    angle  121.3064: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*121.3064 + 1*58.6936
+    angle  120.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 3*120.0000
+    angle  107.4576: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*107.4576 + 1*72.5424
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   72.5424: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*107.4576 + 1*72.5424
+    angle   58.6936: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*121.3064 + 1*58.6936
+    angle   36.8699: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 3, k = 3/8, chip 0): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 3, k = 3/8, chip 1): 15 edges, 7 distinct dihedral angles (degrees): 143.1301, 120.0000 x2, 107.4576, 90.0000 x8, 72.5424, 58.6936, 36.8699
+    angle  143.1301: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*143.1301 + 1*36.8699
+    angle  120.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 3*120.0000
+    angle  107.4576: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*107.4576 + 1*72.5424
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   72.5424: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*107.4576 + 1*72.5424
+    angle   58.6936: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   36.8699: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*143.1301 + 1*36.8699
+  => chipless heptahedron (type 3, k = 3/8, chip 1): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 3, k = 5/12, chip 0): 15 edges, 7 distinct dihedral angles (degrees): 140.1944, 120.0000 x2, 108.6685, 90.0000 x8, 71.3315, 56.3295, 39.8056
+    angle  140.1944: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*140.1944 + 1*39.8056
+    angle  120.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 3*120.0000
+    angle  108.6685: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*108.6685 + 1*71.3315
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   71.3315: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*108.6685 + 1*71.3315
+    angle   56.3295: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   39.8056: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*140.1944 + 1*39.8056
+  => chipless heptahedron (type 3, k = 5/12, chip 0): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 3, k = 5/12, chip 1): 15 edges, 7 distinct dihedral angles (degrees): 123.6705, 120.0000 x3, 108.6685, 90.0000 x7, 71.3315, 56.3295, 39.8056
+    angle  123.6705: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*123.6705 + 1*56.3295
+    angle  120.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 3*120.0000
+    angle  108.6685: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*108.6685 + 1*71.3315
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   71.3315: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*108.6685 + 1*71.3315
+    angle   56.3295: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*123.6705 + 1*56.3295
+    angle   39.8056: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 3, k = 5/12, chip 1): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 3, k = 11/24, chip 0): 15 edges, 7 distinct dihedral angles (degrees): 137.4896, 120.0000 x2, 109.7467, 90.0000 x8, 70.2533, 54.1833, 42.5104
+    angle  137.4896: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*137.4896 + 1*42.5104
+    angle  120.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 3*120.0000
+    angle  109.7467: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*109.7467 + 1*70.2533
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   70.2533: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*109.7467 + 1*70.2533
+    angle   54.1833: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+    angle   42.5104: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*137.4896 + 1*42.5104
+  => chipless heptahedron (type 3, k = 11/24, chip 0): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 3, k = 11/24, chip 1): 15 edges, 7 distinct dihedral angles (degrees): 125.8167, 120.0000 x3, 109.7467, 90.0000 x7, 70.2533, 54.1833, 42.5104
+    angle  125.8167: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*125.8167 + 1*54.1833
+    angle  120.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 3*120.0000
+    angle  109.7467: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*109.7467 + 1*70.2533
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   70.2533: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*109.7467 + 1*70.2533
+    angle   54.1833: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*125.8167 + 1*54.1833
+    angle   42.5104: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 3, k = 11/24, chip 1): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 9, k = 9/16, chip 0): 15 edges, 5 distinct dihedral angles (degrees): 135.0000 x2, 110.2836 x2, 90.0000 x8, 69.7164 x2, 29.3578
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  110.2836: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. pi = 1*110.2836 + 1*69.7164
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   69.7164: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. pi = 1*110.2836 + 1*69.7164
+    angle   29.3578: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 9, k = 9/16, chip 0): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 9, k = 9/16, chip 1): 15 edges, 6 distinct dihedral angles (degrees): 150.6422, 135.0000, 110.2836, 90.0000 x9, 69.7164 x2, 29.3578
+    angle  150.6422: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*150.6422 + 1*29.3578
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  110.2836: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*110.2836 + 1*69.7164
+    angle   90.0000: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 2*90.0000
+    angle   69.7164: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*110.2836 + 1*69.7164
+    angle   29.3578: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*150.6422 + 1*29.3578
+  => chipless heptahedron (type 9, k = 9/16, chip 1): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 9, k = 5/8, chip 0): 15 edges, 6 distinct dihedral angles (degrees): 147.9946, 135.0000, 112.0098, 90.0000 x9, 67.9902 x2, 32.0054
+    angle  147.9946: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*147.9946 + 1*32.0054
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  112.0098: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*112.0098 + 1*67.9902
+    angle   90.0000: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 2*90.0000
+    angle   67.9902: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*112.0098 + 1*67.9902
+    angle   32.0054: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*147.9946 + 1*32.0054
+  => chipless heptahedron (type 9, k = 5/8, chip 0): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 9, k = 5/8, chip 1): 15 edges, 5 distinct dihedral angles (degrees): 135.0000 x2, 112.0098 x2, 90.0000 x8, 67.9902 x2, 32.0054
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  112.0098: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. pi = 1*112.0098 + 1*67.9902
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   67.9902: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. pi = 1*112.0098 + 1*67.9902
+    angle   32.0054: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 9, k = 5/8, chip 1): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 9, k = 3/4, chip 0): 15 edges, 6 distinct dihedral angles (degrees): 143.1301, 135.0000, 115.1041, 90.0000 x9, 64.8959 x2, 36.8699
+    angle  143.1301: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*143.1301 + 1*36.8699
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  115.1041: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*115.1041 + 1*64.8959
+    angle   90.0000: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 2*90.0000
+    angle   64.8959: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*115.1041 + 1*64.8959
+    angle   36.8699: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*143.1301 + 1*36.8699
+  => chipless heptahedron (type 9, k = 3/4, chip 0): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 9, k = 3/4, chip 1): 15 edges, 5 distinct dihedral angles (degrees): 135.0000 x2, 115.1041 x2, 90.0000 x8, 64.8959 x2, 36.8699
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  115.1041: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. pi = 1*115.1041 + 1*64.8959
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   64.8959: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. pi = 1*115.1041 + 1*64.8959
+    angle   36.8699: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 9, k = 3/4, chip 1): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 9, k = 7/8, chip 0): 15 edges, 6 distinct dihedral angles (degrees): 138.8141, 135.0000, 117.7512, 90.0000 x9, 62.2488 x2, 41.1859
+    angle  138.8141: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*138.8141 + 1*41.1859
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  117.7512: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*117.7512 + 1*62.2488
+    angle   90.0000: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 2*90.0000
+    angle   62.2488: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*117.7512 + 1*62.2488
+    angle   41.1859: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*138.8141 + 1*41.1859
+  => chipless heptahedron (type 9, k = 7/8, chip 0): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 9, k = 7/8, chip 1): 15 edges, 5 distinct dihedral angles (degrees): 135.0000 x2, 117.7512 x2, 90.0000 x8, 62.2488 x2, 41.1859
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  117.7512: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. pi = 1*117.7512 + 1*62.2488
+    angle   90.0000: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 2*90.0000
+    angle   62.2488: sums to pi or 2 pi containing it: 3 (candidates within 1e-9: 3)  e.g. pi = 1*117.7512 + 1*62.2488
+    angle   41.1859: sums to pi or 2 pi containing it: 0 (candidates within 1e-9: 0)   <== NONE
+  => chipless heptahedron (type 9, k = 7/8, chip 1): 1 dihedral angle(s) cannot be completed: DOES NOT FILL SPACE
+chipless heptahedron (type 9, k = 15/16, chip 0): 15 edges, 6 distinct dihedral angles (degrees): 136.8476, 135.0000, 118.9221, 90.0000 x9, 61.0779 x2, 43.1524
+    angle  136.8476: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*136.8476 + 1*43.1524
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  118.9221: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*118.9221 + 1*61.0779
+    angle   90.0000: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 2*90.0000
+    angle   61.0779: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*118.9221 + 1*61.0779
+    angle   43.1524: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*136.8476 + 1*43.1524
+  => chipless heptahedron (type 9, k = 15/16, chip 0): every dihedral angle can be completed (the test gives no obstruction)
+chipless heptahedron (type 9, k = 15/16, chip 1): 15 edges, 6 distinct dihedral angles (degrees): 136.8476, 135.0000 x2, 118.9221, 90.0000 x8, 61.0779 x2, 43.1524
+    angle  136.8476: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*136.8476 + 1*43.1524
+    angle  135.0000: sums to pi or 2 pi containing it: 1 (candidates within 1e-9: 1)  e.g. 2pi = 2*135.0000 + 1*90.0000
+    angle  118.9221: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*118.9221 + 1*61.0779
+    angle   90.0000: sums to pi or 2 pi containing it: 5 (candidates within 1e-9: 5)  e.g. pi = 2*90.0000
+    angle   61.0779: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*118.9221 + 1*61.0779
+    angle   43.1524: sums to pi or 2 pi containing it: 4 (candidates within 1e-9: 4)  e.g. pi = 1*136.8476 + 1*43.1524
+  => chipless heptahedron (type 9, k = 15/16, chip 1): every dihedral angle can be completed (the test gives no obstruction)
+FINAL ok ; unions with an angle that cannot be completed: 9 of 9; chipless heptahedra: 18 of 30

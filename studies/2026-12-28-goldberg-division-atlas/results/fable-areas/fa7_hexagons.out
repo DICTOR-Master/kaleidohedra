@@ -1,0 +1,12 @@
+hexagon type 1, generic member (0,0) (4,0) (6,2) (5,5) (1,5) (-2,1): 942 tiles in the window; overlaps 0; orientations 2; cell area 59 = 2 x pentagon area 59/2: True
+   convex unions of at most 40 tiles containing the seed: 1  (tiles, corners): count  (1, 6): 1; branches cut above 40 tiles: 6; branches leaving the window: 0
+   => hexagon type 1, generic member (0,0) (4,0) (6,2) (5,5) (1,5) (-2,1): no parallelogram and no centrally symmetric hexagon among the convex unions of at most 40 tiles
+hexagon type 1 control: centrally symmetric member (must group, one tile): 769 tiles in the window; overlaps 0; orientations 1; cell area 28 = 1 x pentagon area 28: True
+   convex unions of at most 40 tiles containing the seed: 1  (tiles, corners): count  (1, 6): 1; branches cut above 40 tiles: 6; branches leaving the window: 0
+   GROUPS: 1 tiles make a centrally symmetric hexagon, corners (-1.0000, 3.0000) (0.0000, 0.0000) (4.0000, 0.0000) (6.0000, 2.0000) (5.0000, 5.0000) (1.0000, 5.0000)
+   => hexagon type 1 control: centrally symmetric member (must group, one tile): groups (sizes [1])
+type 2 hexagon member: (-3, 1) (-4, -3) (-1, -2) (0, -1) (-1, 3) (-2, 4)
+hexagon type 2, generic member: 1511 tiles in the window; overlaps 0; orientations 4; cell area 60 = 4 x pentagon area 15: True
+   convex unions of at most 40 tiles containing the seed: 1  (tiles, corners): count  (1, 6): 1; branches cut above 40 tiles: 6; branches leaving the window: 0
+   => hexagon type 2, generic member: no parallelogram and no centrally symmetric hexagon among the convex unions of at most 40 tiles
+FINAL ok

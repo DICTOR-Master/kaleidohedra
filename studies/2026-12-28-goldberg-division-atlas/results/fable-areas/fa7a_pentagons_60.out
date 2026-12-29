@@ -1,0 +1,8 @@
+type 2 member: a = d = 1, b = 262/375, c = 709/1500, e = 3/4
+type 2, generic member (c != e): 1950 tiles in the window; overlaps 0; orientations 4; cell area 179732/46875 = 4 x pentagon area 44933/46875: True
+   convex unions of at most 60 tiles containing the seed: 1  (tiles, corners): count  (1, 5): 1; branches cut above 60 tiles: 6; branches leaving the window: 0
+   => type 2, generic member (c != e): no parallelogram and no centrally symmetric hexagon among the convex unions of at most 60 tiles
+type 5, member a = 3, C = (5, 1): 2623 tiles in the window; overlaps 0; orientations 6; cell area (0+39*sqrt(3)) = 6 x pentagon area (0+13/2*sqrt(3)): True
+   convex unions of at most 60 tiles containing the seed: 1  (tiles, corners): count  (1, 5): 1; branches cut above 60 tiles: 8; branches leaving the window: 0
+   => type 5, member a = 3, C = (5, 1): no parallelogram and no centrally symmetric hexagon among the convex unions of at most 60 tiles
+FINAL ok

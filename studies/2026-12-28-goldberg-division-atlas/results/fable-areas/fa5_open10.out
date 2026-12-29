@@ -1,0 +1,18 @@
+complete list, truncated octahedron: entries 163
+atlas parents searched: 11-faced_half_of_16-I, 12-II-0, 12-II, 12-V-0, 12-V, 14-I, 16-I, pencil_cube, symmetric_hexagonal_prism, ten-of-diamonds
+  10-I      28-161      E16  Goldberg: Dirichlet region (Koch 10/8-2)                                 -> in no list
+  10-III    46-72       E17  Goldberg: two 7-XIV or 7-XVIII                                           -> in no list
+  10-IV     64-145      E18  Goldberg: two opposite-hand 7-XXVII                                      -> in no list
+  10-V      64-226      E18  Goldberg: two opposite-hand 7-XIV                                        -> in no list
+  10-VI     244-56      E19  Goldberg: two opposite-hand 7-XIII                                       -> P16
+  10-VII    244-137     E19  Goldberg: Dirichlet region (Koch 10/11-2)                                -> in no list
+  10-VIII   244-137     E19  Goldberg: two opposite-hand 7-XIII                                       -> in no list
+  10-IX     (10)0-48    E20  Goldberg: Dirichlet region (Koch 10/12-1)                                -> in no list
+  10-X      541-3(10)   E21  Goldberg: half of 13-I (row impossible; reading 541-2(12), 22 edges)     -> in no list
+  10-XXIII  10144-48    E20  Goldberg: half of the cluster of four 7-XXVII                            -> in no list
+  10-XXIV   11251-(15)  E23  Goldberg: sixth of the 18-faced Loeckenhoff-Hellner filler (row impossible) -> in no list
+1/6 of 16-I, cone over the cube face x = -1: F10 E19 244-56 volume share 1/6
+images of the cone under the symmetries of 16-I: 6 (they are the six cube-face cones; 6 x 1/6 = the whole)
+   halved by the mirror y = z: F7 E13 52-26 and F7 E13 52-26; volumes 1/12, 1/12; the mirror is a symmetry of 16-I: True
+   halved by the mirror y = -z: F6 E12 222-8 and F6 E12 222-8; volumes 1/12, 1/12; the mirror is a symmetry of 16-I: True
+FINAL ok

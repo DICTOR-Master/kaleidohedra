@@ -457,3 +457,21 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   conclusion stands: a quarter by volume, four per length L of the column. (c) Motions named exactly: mirror, glide and screw
   half-turn with shift L/2, group Cmc2_1, full group Cmcm. (d) Goldberg Concordance row 8-XXX had "printed": null and "lean": null
   after the piece was found and proved (stale); filled. RESOLVED. (Part IV README, "Prism pairs by other motions (Fable, 29 Dec)".)
+
+- 29 Dec, Fable areas 2, 6, 7a, 4, 5, 7 of the division atlas (studies/2026-12-28-goldberg-division-atlas README, sections
+  "(Fable, 29 Dec)"). GOLDBERG's (1979 table and text): (a) 14-V printed 32 edges and 20 corners; exact build gives 36 edges and
+  24 corners of degree three (faces as printed). (b) 13-II printed faces 2, 6, 5, 31 edges, vertices 0,0,0,10; exact build gives
+  2 hexagons, 4 pentagons, 7 quadrilaterals (as his own text), 30 edges, 3 corners of degree four and 16 of degree three.
+  (c) 13-IV's eight face entries are RIGHT (decagon down to triangles); only the heading has six columns. (d) text for 14-V-0
+  "the six pentagons become triangles": four pentagons become triangles and two hexagons become quadrilaterals. RESOLVED by exact
+  builds with controls (fa2_1979.py); Concordance rows noted. OURS: (e) the atlas README of 28 Dec said the printed 32 edges and
+  20 corners "fit 14-V-0's faces": false (14-V-0 has 30 edges, 18 corners); corrected in the area 2 section. (f) the float lead
+  of pentaroot.py "types 3, 4: no union" was false: types 3 and 4 pentagons group into a hexagon for every member (three and
+  four copies); cause not traced (suspected: its convexity test rejects unions with collinear corners); superseded by the exact
+  search fa7a_pentagons.py; root chains corrected. (g) Part III chipless_half_test.py recognises only 7-faced prisms in its
+  prism test; no result depended on it; the chipless search was rebuilt exactly (fa6_chipless.py). (h) in this session: first
+  expected degrees for the elongated dodecahedron control were wrong (2 of degree four, 16 of degree three is right), caught by
+  FINAL FAIL; first 13-IV mirror normal drew a different cut, caught on the picture; a first type-2 hexagon tiling had the glide
+  matching reversed, caught by the tiling check (overlaps). All fixed before any claim. (i) the root chains of the 19 Part I
+  rows were all "to check" because lineage.py had not been rerun after they were added; rerun, 68 -> 36 to check. STATUS:
+  resolved as stated; open items listed with obstacles in the README sections.
