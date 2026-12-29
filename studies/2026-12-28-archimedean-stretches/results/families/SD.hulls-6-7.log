@@ -1,4 +1,4 @@
-snub dodecahedron | tet3+ on a 3-fold axis | field degree 12 | genuine walls   84, arcs   84 | classes: arcs  28, walls  28 | maps  3 | persistent zeros 12 | hull checks 0/0 | 61.6 s
+snub dodecahedron | tet3+ on a 3-fold axis | field degree 12 | genuine walls   84, arcs   84 | classes: arcs  28, walls  28 | maps  3 | persistent zeros 12 | hull checks 28/28 | 61.5 s
     arc  x  3 theta   69.5515..  71.7567: V=93 E=216 F=125 {'triangle (kept face of P)': 79, '6-gon from triangle and a face of K': 1, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 3, 'rhombus': 30}
     arc  x  3 theta   71.7567..  72.3946: V=93 E=216 F=125 {'triangle (kept face of P)': 79, '6-gon from triangle and a face of K': 1, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 3, 'rhombus': 30}
     arc  x  3 theta   72.3946..  72.4685: V=96 E=222 F=128 {'triangle (kept face of P)': 79, '6-gon from triangle and a face of K': 1, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 3, 'rhombus': 33}
@@ -55,5 +55,5 @@ snub dodecahedron | tet3+ on a 3-fold axis | field degree 12 | genuine walls   8
     wall x  3 theta  166.0893: V=96 E=219 F=125 2e=0 {'face of P parallel to an edge of K': 3} {'triangle (kept face of P)': 76, '5-gon from triangle widened by an edge of K': 3, '6-gon from triangle and a face of K': 1, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 3, 'rhombus': 30}
     wall x  3 theta  170.5263: V=96 E=219 F=125 2e=0 {'face of K parallel to an edge of P': 3} {'triangle (kept face of P)': 79, '6-gon from triangle and a face of K': 1, 'pentagon (kept face of P)': 12, '5-gon from a face of K widened by an edge of P': 3, 'rhombus': 30}
     wall x  3 theta  172.2388: V=87 E=198 F=113 2e=0 {'face of P parallel to an edge of K': 18} {'triangle (kept face of P)': 76, '5-gon from triangle widened by an edge of K': 3, '6-gon from triangle and a face of K': 1, 'pentagon (kept face of P)': 9, '7-gon from pentagon widened by an edge of K': 3, 'triangle (kept face of K)': 3, 'rhombus': 18}
-snub dodecahedron families 6:7: hull checks 0/0
+snub dodecahedron families 6:7: hull checks 28/28
 FINAL ok

@@ -1,6 +1,21 @@
 [
  {
   "family": "tri3 on a 3-fold axis",
-  "hull_checks": []
+  "hull_checks": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
  }
 ]

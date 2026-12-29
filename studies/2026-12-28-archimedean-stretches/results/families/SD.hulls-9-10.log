@@ -1,4 +1,4 @@
-snub dodecahedron | tri2+ on a 2-fold axis | field degree 12 | genuine walls   82, arcs   82 | classes: arcs  41, walls  41 | maps  2 | persistent zeros 0 | hull checks 0/0 | 18.6 s
+snub dodecahedron | tri2+ on a 2-fold axis | field degree 12 | genuine walls   82, arcs   82 | classes: arcs  41, walls  41 | maps  2 | persistent zeros 0 | hull checks 41/41 | 21.9 s
     arc  x  2 theta    4.9651..  14.9180: V=84 E=199 F=117 {'triangle (kept face of P)': 80, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 2, 'rhombus': 23}
     arc  x  2 theta   14.9180..  15.0656: V=86 E=203 F=119 {'triangle (kept face of P)': 80, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 2, 'rhombus': 25}
     arc  x  2 theta   15.0656..  20.9052: V=88 E=207 F=121 {'triangle (kept face of P)': 80, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 2, 'rhombus': 27}
@@ -81,5 +81,5 @@ snub dodecahedron | tri2+ on a 2-fold axis | field degree 12 | genuine walls   8
     wall x  2 theta  178.9998: V=90 E=209 F=121 2e=0 {'face of P parallel to an edge of K': 2} {'triangle (kept face of P)': 78, '5-gon from triangle widened by an edge of K': 2, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 2, 'rhombus': 27}
     wall x  2 theta  179.6042: V=90 E=209 F=121 2e=0 {'face of P parallel to an edge of K': 2} {'triangle (kept face of P)': 78, '5-gon from triangle widened by an edge of K': 2, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 2, 'rhombus': 27}
     wall x  2 theta  180.0000: V=84 E=193 F=111 2e=0 {'face of P parallel to an edge of K': 8, 'face of K parallel to an edge of P': 4} {'triangle (kept face of P)': 78, '5-gon from triangle widened by an edge of K': 2, 'pentagon (kept face of P)': 10, '7-gon from pentagon widened by an edge of K': 2, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 17}
-snub dodecahedron families 9:10: hull checks 0/0
+snub dodecahedron families 9:10: hull checks 41/41
 FINAL ok

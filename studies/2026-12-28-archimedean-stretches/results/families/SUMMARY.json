@@ -249,7 +249,7 @@
    "distinct_VEF": 81,
    "equal_edged_classes": 612,
    "regular_classes": 0,
-   "hull_checks": "0/0",
+   "hull_checks": "229/229",
    "max_field_degree": 24
   }
  ],
@@ -259,7 +259,7 @@
   "walls": 10805,
   "acl": 1003,
   "wcl": 1131,
-  "hull": 690,
-  "hull_ok": 690
+  "hull": 919,
+  "hull_ok": 919
  }
 }

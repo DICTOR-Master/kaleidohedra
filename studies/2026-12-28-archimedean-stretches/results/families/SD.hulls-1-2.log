@@ -1,4 +1,4 @@
-snub dodecahedron | tri2+ on a 5-fold axis | field degree 12 | genuine walls  200, arcs  200 | classes: arcs  20, walls  20 | maps 10 | persistent zeros 2 | hull checks 0/0 | 17.0 s
+snub dodecahedron | tri2+ on a 5-fold axis | field degree 12 | genuine walls  200, arcs  200 | classes: arcs  20, walls  20 | maps 10 | persistent zeros 2 | hull checks 20/20 | 21.9 s
     arc  x 10 theta   78.5927..  78.9965: V=87 E=204 F=119 {'triangle (kept face of P)': 80, '7-gon from pentagon widened by an edge of K': 1, 'pentagon (kept face of P)': 11, 'triangle (kept face of K)': 2, 'rhombus': 25}
     arc  x 10 theta   78.9965..  81.0968: V=88 E=206 F=120 {'triangle (kept face of P)': 80, '7-gon from pentagon widened by an edge of K': 1, 'pentagon (kept face of P)': 11, 'triangle (kept face of K)': 2, 'rhombus': 26}
     arc  x 10 theta   81.0968..  81.7872: V=89 E=208 F=121 {'triangle (kept face of P)': 80, '7-gon from pentagon widened by an edge of K': 1, 'pentagon (kept face of P)': 11, 'triangle (kept face of K)': 2, 'rhombus': 27}
@@ -39,5 +39,5 @@ snub dodecahedron | tri2+ on a 5-fold axis | field degree 12 | genuine walls  20
     wall x 10 theta  102.1992: V=85 E=199 F=116 2e=0 {'face of P parallel to an edge of K': 1} {'triangle (kept face of P)': 79, '5-gon from triangle widened by an edge of K': 1, '7-gon from pentagon widened by an edge of K': 1, 'pentagon (kept face of P)': 11, 'triangle (kept face of K)': 2, 'rhombus': 22}
     wall x 10 theta  105.6153: V=86 E=201 F=117 2e=0 {'face of P parallel to an edge of K': 1} {'triangle (kept face of P)': 79, '5-gon from triangle widened by an edge of K': 1, '7-gon from pentagon widened by an edge of K': 1, 'pentagon (kept face of P)': 11, 'triangle (kept face of K)': 2, 'rhombus': 23}
     wall x 10 theta  108.0000: V=85 E=197 F=114 2e=0 {'face of P parallel to an edge of K': 6} {'triangle (kept face of P)': 78, '5-gon from triangle widened by an edge of K': 2, '7-gon from pentagon widened by an edge of K': 2, 'pentagon (kept face of P)': 10, 'triangle (kept face of K)': 2, 'rhombus': 20}
-snub dodecahedron families 1:2: hull checks 0/0
+snub dodecahedron families 1:2: hull checks 20/20
 FINAL ok
