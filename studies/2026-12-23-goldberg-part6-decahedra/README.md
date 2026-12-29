@@ -195,3 +195,5 @@ the halves; dsweep_famfit.py rebuilt it at f = 1/8 ... 9/20, F8 E15 143-36 each 
 fillsSpace_half). Lean: none (as goldberg9XXII_fillsSpace; not written). Drawing: no figure found (pp. 39-44 read: the figures are
 the decahedra; the paper "to appear (b)" is not in the library). Concordance row added (atlas goldberg-concordance.json, after
 8-XXX; siblings of 9-XXII and 10-XXIII now list it).
+**DICTO Concordance** (papers/dicto-concordance/concordance.json, gaps.waiting, 30 Dec): row 246 = 8-XXXIX, row 247 = 10-XXIII,
+each pointing back to this README and to its atlas row.

@@ -8184,6 +8184,20 @@
     "goes_to": "not placed yet (DICTO to say); candidate: Goldberg Revisited Part IV, remark at 8-XXX",
     "date": "2026-12-29",
     "status": "waiting"
+   },
+   {
+    "result": "Goldberg 8-XXXIX (Goldberg's symbol; 143-36, 15 edges; Goldberg 1982, Part VI p. 41: 'Another family of cutting planes produces eight-faced space-fillers, 143-36, not previously reported, now designated as 8-XXXIX, F 235'): the half of the 74-74 cluster (four 7-XXVII, two of each hand) by a diagonal plane through its 2-fold axis {x = 1, z = -1}, normal (1, 0, 1) or (1, 0, -1); rebuilt exactly at f = 1/8, 1/6, 1/4, 1/3, 3/8, 9/20, F8 E15 143-36 each time (Part VI scripts/x23_halves.py, atlas scripts/dsweep_famfit.py). Fills space by the half-turn argument of 9-XXII and 10-XXIII: 74-74 fills space (Part V's p5union0_fillsSpace at f = 1/4; Part III's pinwheel tiling reflected in the cube faces for every 0 < f < 1/2), and the half-turn (2 - x, y, -2 - z) carries 74-74 onto itself and exchanges the two halves (fillsSpace_half). Lean: none (not written). Drawing: no figure found (Part VI pp. 39-44 read; the paper 'to appear (b)' is not in the library). Siblings 9-XXII, 10-XXIII.",
+    "study": "2026-12-23-goldberg-part6-decahedra (README '30 Dec 2026: 10-XXIII drawing (74-74 compared) and 8-XXXIX'); row 8-XXXIX of 2026-12-28-goldberg-division-atlas/goldberg-concordance.json",
+    "goes_to": "#141 Goldberg Revisited Part VI next version",
+    "date": "2026-12-30",
+    "status": "waiting (Lean theorem not written)"
+   },
+   {
+    "result": "Goldberg 10-XXIII (10144-48, 20 edges; Goldberg 1982, Part VI p. 44: '1/2 of 11-faced cluster of four 7-XXVII (two opposite-hand)'): the half of the 74-74 cluster by any plane through its 2-fold axis {x = 1, z = -1} with normal (a, 0, b), 0 < |a| < |b| (example x - 2z <= 3 at f = 1/4); 10 faces, 12 corners, rebuilt exactly at f = 1/8, 1/6, 1/4, 1/3, 3/8 (Part VI scripts/x23_halves.py). Fills space: at f = 1/4 the cluster 74-74 is exactly Part V's p5union0 (kernel-checked certificate p5u0Cert, p5union0_fillsSpace), and the half-turn (2 - x, y, -2 - z) exchanges the halves (fillsSpace_half, as goldberg9XXII_fillsSpace); for every 0 < f < 1/2 by Part III's pinwheel tiling reflected in the cube faces. The earlier 'tiling of 74-74 open' (#141 Sections 4.4 and 6) was wrong: Part V had proved it. Lean: theorem for 10-XXIII itself not written in the study. Drawing: NOT MATCHED (30 Dec, atlas scripts/dsweep_famfit.py: best 3.68 px against controls 9-XXII 3.73 px and 8-XXXIX 3.88 px, no margin; Part VI scripts/x23_drawinv.py: the segments parallel to the apex line are 1/2 of the apex span for every member, drawn 0.54 to 0.59: his cluster is drawn with lower caps). Siblings 9-XXII, 8-XXXIX.",
+    "study": "2026-12-23-goldberg-part6-decahedra (README '29 Dec 2026: 10-XXIII fills space' and '30 Dec 2026: 10-XXIII drawing (74-74 compared) and 8-XXXIX'); row 10-XXIII of 2026-12-28-goldberg-division-atlas/goldberg-concordance.json",
+    "goes_to": "#141 Goldberg Revisited Part VI next version (Sections 4.4 and 6: the tiling of 74-74 is no longer open)",
+    "date": "2026-12-30",
+    "status": "waiting (Lean theorem not written; drawing not matched)"
    }
   ]
  },
