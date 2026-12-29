@@ -1,0 +1,20 @@
+ROW 14-VI end -1 plan sense +1 side sense +1: 11.47 px, G 0.2147, nu 2.2144
+ROW 14-VI end -1 plan sense +1 side sense -1: 12.24 px, G 0.2337, nu 2.6261
+ROW 14-VI end -1 plan sense -1 side sense +1: 7.90 px, G 0.5298, nu 1.1892
+ROW 14-VI end -1 plan sense -1 side sense -1: 10.01 px, G 0.4910, nu 1.1580
+OWN 14-VI (end +1, plan +1, side +1): 0.76 px; G = 0.5211, nu = 1.1286, scale 151.83 px per unit; per view top 0.72, front 0.76, side 0.74, bottom 0.83; wrong senses 3.12 to 12.24 px
+FINAL ok
+PROFILE G = 0.7: 2.17 px (nu 0.856)
+PROFILE G = 0.8: 5.05 px (nu 1.137)
+PROFILE G = 0.9: 5.86 px (nu 1.227)
+ROW 13-III end +1 plan +1 side +1: 4.05 px
+ROW 13-III end +1 plan +1 side -1: 5.49 px
+ROW 13-III end +1 plan -1 side +1: 12.65 px
+ROW 13-III end +1 plan -1 side -1: 11.57 px
+ROW 13-III end -1 plan +1 side +1: 15.46 px
+ROW 13-III end -1 plan +1 side -1: 15.00 px
+ROW 13-III end -1 plan -1 side +1: 9.86 px
+ROW 13-III end -1 plan -1 side -1: 10.86 px
+WRONG MODEL 13-III (best of 8 senses): 4.05 px (G 1.001, nu 0.634)
+SUMMARY own 0.76 px; wrong senses from 3.12 px; wrong model 13-III 4.05 px; G profile lowest at 0.5
+FINAL ok

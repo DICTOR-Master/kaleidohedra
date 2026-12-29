@@ -64,3 +64,10 @@ cell(Fr(1,2), Fr(1,2)) for 14-VII (frame coordinates, rational).
 3. Exact corner lists and the two congruence statements to results/; ledger lines; then the Lean certificate as for 14-V
    (two placed copies, lattice above, in the frame (x, Y, Z)).
 With Claude (Anthropic).
+
+## Fig. 3 fit through the queue (job g14fit1, 29 Dec; results/fits/)
+14-VI on Goldberg's Fig. 3 (plan, front, side and bottom views): own model 0.76 px (top 0.72, front 0.76, side 0.74, bottom
+0.83); wrong senses from 3.12 px; wrong model 13-III, best of 8 senses, 4.05 px; G profile lowest at 1/2. Overlay looked at
+(results/fits/fig3_own.png): the model lies on every drawn line in all four views; small remainder at the lower left corner of
+the plan and one slanted line of the bottom view (a few px, about the pen width). **Verdict 14-VI on Fig. 3: MATCHED.**
+Plate 2 fits (14-VI and 14-VII) follow in the same job.
