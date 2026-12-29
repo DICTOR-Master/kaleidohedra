@@ -495,3 +495,4 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   in Part IV. His quarterings recorded as his result. OURS, caught before any claim: my first argument that a half of a hexagonal
   prism cannot have three hexagons said a cut end has at most five sides (one corner cut off leaves seven); corrected (at most
   one end part is a hexagon). Not proved, obstacles named in the README: completeness outside these families.
+- 29 Dec (deltahedra paper draft): the deltahedra study README said "each cone carries its own lattice"; #136 Section 8 Table 2 already shows lattices continuing across 6/9/12/5 walls for the deltahedra parents. The paper cites #136 as known and qualifies the sentence. Also: the study's circumscribed_sphere field only tested equidistance from O; Proposition 4 now closes that case by uniqueness of the circumsphere.
