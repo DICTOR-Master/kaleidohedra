@@ -15415,6 +15415,13 @@
     "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
     "why": "none is centrally symmetric, so no translation tiling; a tiling needs turned copies and no search over crystallographic arrangements is written",
     "unpark_when": "a crystallographic tiling search for a single convex solid exists, or DICTO asks for these nine"
+   },
+   {
+    "what": "8-XXX: is every tiling by 8-XXX made of hexagonal-prism columns, and can a column be filled a second way?",
+    "where": "studies/2026-12-14-goldberg-part4-octahedra (README \"Prism pairs by other motions (Fable, 29 Dec)\")",
+    "since": "2026-12-29 (Claude, Fable study)",
+    "why": "needs a full neighbour enumeration across all eight faces of 8-XXX; the column tiling (Cmc2_1) and the no-four-copies-make-a-prism theorem are proved",
+    "unpark_when": "a face-neighbour enumeration routine for one tile (also useful for the nine Dehn-zero cap leads)"
    }
   ]
  }
