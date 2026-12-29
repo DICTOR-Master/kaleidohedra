@@ -887,3 +887,66 @@ goldberg-concordance.json (this folder) is the symbol-by-symbol Goldberg record;
 (papers/dicto-concordance/concordance.json, section lean.goldberg_concordance) points here, and its parked rows,
 loose ends and book homes for Goldberg point to symbols here. Rule from 29 Dec: every Goldberg result is entered in both at
 the same commit (symbol row here: lean, note; Concordance: parked/loose-end/next_versions as it applies).
+
+## Drawing sweep (29 Dec)
+
+Purpose (DICTO 29 Dec, "do the drawing sweep"): a recorded drawing verdict for every Goldberg symbol that has a drawing, so that
+the concordance field `drawing` is complete and the app's drawing mark is true only where earned. Rule applied (FIRM): MATCHED
+needs an overlay against Goldberg's drawing with a px score that beats a wrong-model control AND the overlay looked at; pose read
+off the page before any pose search; no margin stacking; exact models only. Full record per symbol: drawing-sweep.json (source of
+every drawing, where the exact model is, earlier comparisons, verdict and the line it rests on, batch). Scripts (all run on the
+compute host): scripts/dsweep_inventory.py (steps 1-2), dsweep_models.py (one model file, 168 exact models: Parts II-IV from the
+app's build file, Part V from p5_drawfit's loader, Part VI from p6_drawfit's loader), dsweep_fit.py (single view: our model AND a
+wrong model on the same crop, Part VII's corner pose solver as Part VI's p6_recover1 uses it, rigid model, overlays),
+dsweep_crops.py (crop boxes for one-drawing-per-row table pages, checked on a montage), dsweep_b6.sh, dsweep_b5.sh (batches).
+
+**Step 1, inventory (concordance rows; counts by dsweep_inventory.py).**
+
+| Part | rows | drawn | no drawing | drawing unknown | verdict recorded | needs fit | model not in models.json | model not located |
+|---|---|---|---|---|---|---|---|---|
+| I (pentahedra) | 19 | 19 | 0 | 0 | 0 | 19 | 19 | 0 |
+| II (hexahedra) | 26 | 26 | 0 | 0 | 0 | 26 | 0 | 0 |
+| III (heptahedra) | 57 | 38 | 18 | 1 | 0 | 38 | 1 | 1 |
+| IV (octahedra) | 51 | 51 | 0 | 0 | 0 | 51 | 12 | 11 |
+| V (enneahedra) + Koch rows | 37 | 37 | 0 | 0 | 0 | 37 | 0 | 0 |
+| VI (decahedra) | 16 | 16 | 0 | 0 | 6 | 10 | 1 | 0 |
+| VII (dodecahedra) | 16 | 16 | 0 | 0 | 4 | 12 | 12 | 0 |
+| 1979 (13+ faces) | 16 | 16 | 0 | 0 | 1 | 15 | 15 | 0 |
+
+"Model not in models.json": the exact model is held elsewhere (Part I README table, Part VII fitters, 1979 builds, atlas
+fa5_open10.py for 10-VI); "not located": 8-II-s, 8-II-s-0, 8-III-s, 8-III-s-0, 8-XIV, 8-XV, 8-XVII, 8-XX, 8-XXVII, 8-XXVII-0,
+8-XXVIII (Part IV builds exist in its study and Lean entry, but not in the app's build file or a fitter-ready form) and 7-XVIII.
+Drawn but not concordance rows (in drawing-sweep.json): 6-XX-1, 6-XX-2, 8-XXXVI, 9-XIII to 9-XVI, 10-X, 10-XI.
+Drawing unknown: 7-XXXVI (a list line of the 1981 octahedra paper, p. 326).
+
+**Earlier comparisons that are NOT verdicts under the rule** (kept as history in drawing-sweep.json): Parts I-IV once-overs by
+eye (ledger, 26 Dec; Part I: "labelled edges and faces match", no overlay, score or control); Part V's 41 and Part VI's first
+fits (p6_drawfit grid search, overlays read but no wrong model, and the search failed its recovery test, 0.9-2.6 px off known
+answers); Part VII fits made with views() before the frame fix or with a view missing (12-II, 12-II-0, 12-III, 12-III-0,
+12-VI, 12-VI-0, 12-VII-0, 12-VIII, 12-IX).
+
+**Step 2, verdicts in the concordance.** Kept as found: 12-I, 12-IV, 12-VII, 14-VI matched (14-VI entered by the coordinator,
+commit 8b262ca5e); 12-V close; 10-XIV, 10-XV, 10-XVII, 10-XX not matched. Entered now (20), each from a record:
+- 10-XII not matched: same type 1036-64, but over all six labellings the best parallel projection of our member leaves 14.7 %
+  rms (ledger, "Part VI: every rebuilt decahedron compared"). 10-XVI not matched: his top line divides 1 : 4 : 1, every edge-on
+  affine image of a regular hexagon divides 1 : 2 : 1, so no view of any affine image of our member draws as his (same entry).
+  Both are statements about our member: same type, other proportions.
+- no drawing (18): 7-I to 7-IX, 7-I-s, 7-II-s, 7-III-s, 7-IV-s, 7-IX-s, 7-II-s-0, 7-III-s-0, 7-IX-s-0, 7-XVIII-0 (ledger,
+  "Part III drawing once-over").
+Every other drawn symbol stays null: a fit is still needed. Part I in particular: no drawing match was ever made beyond letter
+labels and faces by eye, so none of the 19 has an earned drawing mark.
+
+**Step 3, batches (pilots 29 Dec, foreground, each under 30 s).**
+- B6, Part VI (16 rows on pp. 42-44, crops p6_drawcrops.py; wrong model = a sibling, same parent where there is one):
+  pilot 10-XIII with parent 2.33 px vs wrong 10-XVIII 5.56 px, overlay: outline on the lines but the model's cut edges are not in
+  the drawing (no match claimed); 10-XIX with parent 3.30 vs 3.75 px (the shared parent dominates; the inner cut decides).
+  READY: `bash ~/scratch/dsweep/studies/2026-12-28-goldberg-division-atlas/scripts/dsweep_b6.sh`.
+- B5, Part V (41 rows): HELD. Pilot 9-VII 3.29 px vs wrong 9-VIII 4.45 px, overlay not line for line; 9-IV pose not found (its
+  drawing shows the dashed truncated octahedron, which the model file does not hold). Obstacle: parents for the in-parent
+  drawings (p5_inparent.py) and the pose read from the page. dsweep_b5.sh is written for after that.
+- B4, Part IV: HELD. Crops work (p. 331: 7 blobs, 7 symbols, montage checked); pilots 8-XIII (3.50 vs 3.65 px) and 8-XVIII (4.06
+  vs 4.87 px) both at wrong poses by eye. Obstacle: pose search on axis views (8-XIII is a plan along the 4-fold axis); next =
+  pose read from the page, as for 12-VII.
+- B1-B3 (Parts I-III), B7 (Part VII: read-pose three-view fitter p7_vii_pose.py has view boxes for 12-V and 12-VII only), B79
+  (1979 plates; 14-VII Plate 2 running in the coordinator's queue): not piloted; prerequisites as above (crops, read poses,
+  view boxes, models into models.json).
